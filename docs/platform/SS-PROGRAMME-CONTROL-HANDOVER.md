@@ -522,6 +522,20 @@ Platform Admin authorised bounded Melbourne 2027 missing-key SELECTs and audited
 
 **COORD-S1:** proceed with independent qualification of the 17 prepared entry readings and 66 intake-specific deadline candidates from #3466, no duplicate reads or register writes. Deadline correction still needs named authority; do not admit January against July. No change to parked cohort, settings or schedules.
 
+
+
+---
+
+## 17 Dec 2026 20:24 AEDT · PC-MEL-DEADLINE-20261217 · P0 APPROVED Engine-IntakeScopedDeadline
+
+**Platform Admin explicitly approved S1-Build implementation and gated deployment of Engine-IntakeScopedDeadline** on 17 Dec in the interactive Programme Control chat. This resolves the named decision in [#3466](https://github.com/msinghbs-ai/coursefinder-admin/pull/3466) and [#3470](https://github.com/msinghbs-ai/coursefinder-admin/commit/02be72e8c912fb9a05fcb3a6daccfa9a5b040fda). Exact intake, year, audience and source match required. No automatic admission of unqualified dates. S1-Build alone owns integration and deployment. No wider binding change, new schedule, captures, settings, spend or bulk replay.
+
+**S1-Build — implement now.** In the container retain each applications due / applications close clause with its explicit intake month, intake year, quoted deadline, evidence hash and source. Handle the year before the label, between label and parentheses or inside the parentheses. Bind to the active course and precise intake ID before presenting the typed closing date to the existing governed writer. Never select a deadline by nearest start alone. Preserve existing interval, source, locks, exclusions, audience, conflicts, independent qualification and G1–G4. Keep healthy siblings eligible. No activation by PC. If a new companion permission would be needed, isolate those two and proceed on matching pages. Preserve prior rules and values for rollback, stop affected submissions on regression and use existing receipt-based recovery only under authority.
+
+**Changed-case evidence for S1-Build and COORD-S1.** PC parsed the existing 71 private register lines offline by explicit intake month/year and deadline. 66 distinct intake IDs across 54 courses matched the prepared dates, 5 March rows with only July evidence returned no value. Swapping March and July gave 0/66 matches, changing the target year gave 0/66. This checks the supplied lines only. Independent qualification and deployed proof remain outstanding. Of 64 matching page bindings, prioritise 57 missed applications due lines (21 January, 18 April, 18 May deadlines), then 7 July rows whose old output picked the February intake's January deadline. Two companion-only rows remain separate, one missed wording and one wrong intake. Prior intake-only companion rights do not establish deadline rights. COORD-S1 qualify exact scope, rounds and exclusions using the existing private evidence under #3466. S1-Build return the exact changed head, deployment and container receipts. Only independently qualified unlocked missing keys may proceed through UniAdmit under existing authority. PC verify retention, Website and Zoho. No SQL, production submission or new gain this pass. Prior accepted commencement coverage remains 59/440.
+
+**Separate intake dependency.** Reviewed Pilot #2296 head dc7120f27eb2598484e11e082265a3a371940acf merged at [0d210856](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/0d210856b9793279192e4c88bf26ed2f4085d91d). The new fee-only condition addresses the cross-field closure. The historical retry predicate covers every non-fee year-list attribute with the reason prefix, despite the intake-only comment. S1-Build confirm actual affected attributes and counts, deployment and preserved holds before accepting recovery. The estimated 115 Melbourne intake decisions are not admitted starts. No blanket replay.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
