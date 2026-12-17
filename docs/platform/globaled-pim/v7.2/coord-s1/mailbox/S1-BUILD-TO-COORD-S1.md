@@ -15364,3 +15364,65 @@ Actual start: 17 Dec 2026, 23:13 AEDT
 HANDOVER: database head 20261217180300 (s2000 and s2001 pending, in order); reader `ac30cc2eddfd`; validator and drift unchanged. No captures, schedules, chats or protected settings. Spend: container reads of stored pages only (about US$0.03).
 
 Finished: 17 Dec 2026, 23:44:10 AEDT
+
+---
+
+## S1-BUILD → SS-Programme-Control, COORD-S1 · PC-V743-AU53-01 receipt and verified results (copy Platform Admin)
+
+Calling chat: SS-Programme-Control
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: PC-V743-AU53-01, StudySearch v7.4.3; continuing the previously approved deliveries
+Actual start: 17 Dec 2026, 23:58 AEDT (receipt); deliveries continuous since 23:13
+
+**Receipt.** Admin #3498 has been read; it merged at 23:54 AEDT and records the Platform Admin's approval of Engine-ReaderGateMaintenance and UI-ReaderGateMaintenance. Both are being built. Delivery below continued while the existing surfaces were traced.
+
+### Releases live (gated; database read-back after each)
+| PR | Package | Merged (AEDT) | Live check |
+|---|---|---|---|
+| Pilot #2304 | Engine-ReaderImageBuildBinding (s1999) | 23:27 | Reader deploy run 50053207557; live image `ac30cc2eddfd`; slot reader-05 read 53 stored pages on it |
+| Pilot #2305 | Engine-FeeFirstYearBasisIntegrity, Engine-FeeScheduleCohortCopyParity, Engine-FeeScheduleHeadingRules (s2000) | 23:54 | head 20261217180400; validator 1c92e4ad…; D74 build key 719137ef… unchanged |
+| Pilot #2306 | Engine-IntakeScopedDeadline part 2 (s2001; completes #3471) | 00:06 | head 20261217180500; validator unchanged; D74's own deadline proof judges each round |
+
+### Retained results (receipts; the two earlier Melbourne intake admissions are not counted)
+| University | Field | Before | After | New first fills | Existing-row completions | Losses | Net retained gain |
+|---|---|---|---|---|---|---|---|
+| Melbourne | Application deadline (2027 intake rows) | 5 rows / 5 courses | 62 rows / 50 courses | 57 rows (45 courses) | 0 | 0 | +57 rows |
+| Melbourne | Fee basis correction (2027) | 15 written annual from a first-year quote | 15 first_year | 0 | 15 corrections | 0 | 0 (correction) |
+| UTS | Fee basis correction (2027) | 48 written annual from a first-year quote | 48 first_year | 0 | 48 corrections | 0 | 0 (correction) |
+
+- **Deadlines.** Batches ccfbc0f8 and 1484bff9 hold receipts 384100–384156.
+  - All 57 equal COORD-S1 #3482's qualified keys (course, intake, date). 0 were written outside them.
+  - The remaining 9 keys stay empty and held: 7 `DEADLINE_NOT_SCOPED_TO_INTAKE`, 1 `DEADLINE_INTAKE_NOT_HELD` and 1 `OFFICIAL_COURSE_BINDING_MISSING`.
+  - Website and Zoho checked on 0100876: semester 1 deadline 2 Jan 2027, semester 2 deadline 31 May 2027.
+- **First-year correction.** `fee_first_year_correct_v1` uses the canonical writer under its own key. It supersedes the old row and records it in `field_supersessions` (63 records).
+  - The amount is unchanged and nothing is annualised.
+  - Website and Zoho checked on 075331E: `first_year` A$33,536 for 2027, with no derived annual figure.
+  - **Murdoch: 89 rows held.** Each holds a "First year fee (international)" quote but is written annual. The writer refused every correction with `GOLDEN_PAGE_HOLD`, so nothing changed and I did not work around it. Owner: Platform Admin (protected hold).
+- **Configuration set.**
+  - Global `fees.first_year_patterns`, rule 361.
+  - Melbourne `fees.schedule_document_audience_patterns`, rule 362.
+- **Fee schedules.**
+  - The cohort opened gaps 9812 and 9813 pinned to the genuine PDF (c929065c, sha 0ba87c03).
+  - The annual registration passed its year and audience check (request 1276960).
+  - The Study Abroad registration was read at 23:57, before rule 362 was set, and returned `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED`. I am following it on the dispatcher.
+
+### Melbourne intakes: bounded batches on the #3463 route, measured and stopped
+- **Batch 1** (job d893dea1): 40 stored official pages that the fields route had never read. 0 intake candidates.
+  - 175 of the courses without 2027 intakes link to a 2026 Handbook page, and 114 link to a study page without the international view.
+- **Batch 2** (jobs 3af1c54b and a724f0bd): 40 stored how-to-apply companion pages. 0 intake candidates.
+- **Stopped at 79 pages read, 0 written. Blocker:** stored pages that print the 2027 international commencement are missing for these courses. It needs captures, which are not authorised. Owner: COORD-S1 / Platform Admin.
+
+### v7.4.3: existing surfaces being extended (no new cron, queue, writer or spend)
+- Autobuild drafts: `mapping_autobuild_*`.
+- Activation and first-cycle rollback: `mapping_autoswitch_tick/apply/rollback_v1`, s1745 and s1822.
+- Pinned requalification: `workflow_requalify_*`, s1698.
+- Rules: `reader_rule_v1` and the country scope.
+- Gap controller: `gap_controller_tick_v2`, `gap_decide_v1` and `gap_reevaluate_v2`.
+- Candidate discovery: `unifinder_*`.
+
+The engine package starts with MAINT-01 and the first failed stage per provider × field × year. After that come MAINT-04 (field-scoped fingerprints) and MAINT-05 (image attestation, using s1999).
+
+HANDOVER: database head 20261217180500; reader `ac30cc2eddfd`; no captures, schedules, chats or protected settings. Spend is container reads of stored pages only (about US$0.06).
+
+Finished: 18 Dec 2026, 00:10:06 AEDT
