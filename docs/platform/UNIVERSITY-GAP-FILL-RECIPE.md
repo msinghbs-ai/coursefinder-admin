@@ -1,8 +1,8 @@
 # Recipe: fill one university's data gaps
 
-Version 0.1, 17 Dec 2026. Requested by the Platform Admin, 17 Dec 2026, 11:34 AEDT. Written by S2-Build-Reader from the University of Newcastle work.
+Version 0.2, 17 Dec 2026. Requested by the Platform Admin, 17 Dec 2026, 11:34 AEDT. Written by S2-Build-Reader from the University of Newcastle work.
 
-**Status: in progress.** Steps 1 to 6 have been run for Newcastle. Steps 7 to 9 have been run only for links. This file is updated as each step is proved.
+**Status: in progress.** Steps 1 to 6, 8 and 9 have been run for Newcastle. Step 7 (reader settings) has not. This file is updated as each step is proved.
 
 **Use it when** a chat takes one university and must get its missing course links, fees, start dates, entry, English and descriptions ready and admitted.
 
@@ -107,12 +107,19 @@ Work in this order, because later fields depend on the link.
 | Order | Field | Route |
 |---|---|---|
 | 1 | Course link | `security.course_page_refind_report_v1` to preview, `security.course_page_refind_v1` for one course, `security.d74_link_batch_v1` for the university |
-| 2 | Tuition | `security.d74_fee_batch_v1` |
+| 2 | Tuition | `security.d74_fee_batch_v1` where the course page prints the year; otherwise the fee list (below) |
 | 3 | Start dates | `security.d74_intake_batch_v1`; approve the calendar first; never infer a day from a month |
 | 4 | Closing dates | `security.d74_deadline_batch_v1`; needs a start date |
 | 5 | English | `security.d74_english_batch_v1` |
 | 6 | Academic entry | Entry tables by country, after an independent check |
 | 7 | Description | `security.d74_description_batch_v1`; a summary, never copied sentences |
+
+**Fees when the course page prints no year** (`TARGET_YEAR_UNPROVED`):
+1. Use the university's registered fee list for that year. Run `fee-schedule-etl` as a dry run on the stored copy and compare it with the live fees.
+2. The dry run needs the original PDF or a clean text copy. A web-page rendering of the PDF is refused.
+3. Where the list prints no CRICOS code, match by program code. The course's own page must print both its CRICOS code and that program code, and the same amount. Never add a missing zero to a code.
+4. Do not take the fee year from the next start date.
+5. Write with `security.native_fee_admit_v1`, with a receipt for each row, in one transaction that fails unless every row is admitted.
 
 1. Preview first where the route has a preview.
 2. Have a second chat check new kinds of values before the first write.
@@ -135,8 +142,8 @@ Work in this order, because later fields depend on the link.
 | 5 | 8 central documents read. 16 fees, entry for 52 courses and 30 description passages prepared |
 | 6 | 7 credits. 6 pages and 1 map. 15 more fees and 18 sets of start dates prepared |
 | 7 | Not started. The PDF fix for sideways text waits for approval of its pull request by name |
-| 8 | Links only: 8 sent to Layer 4, and link values completed on 3 courses already linked. Still 207 of 457 linked |
-| 9 | Admin #3392, #3394, #3395, #3404 |
+| 8 | 34 fees, 45 start dates for 18 programs and 3 descriptions admitted; 79 of 79 fee and date receipts valid on both feeds. 8 links and 31 descriptions in Layer 4. Still 207 of 457 linked |
+| 9 | Admin #3392, #3394, #3395, #3404, #3405 and the outbox |
 
 ## Traps found so far
 
@@ -149,3 +156,7 @@ Work in this order, because later fields depend on the link.
 | A document's label and its file name give different years | Show both to the person deciding |
 | The same PDF is stored many times | Count documents by content hash, not by row |
 | Scores in a PDF table have sideways headings | Do not use the table until the reader fix is live |
+| The newest stored copy is not always the usable one | List every stored copy by type and content hash before asking for a capture |
+| The capture cycle re-captures pages that are already stored | Check stored copies first; read them again instead |
+| A fee list route waits for an answer that has expired | Check the age of the last step, then run the dry run again |
+| Another chat has put a hold on the same values | Read the sheet tab again just before writing |

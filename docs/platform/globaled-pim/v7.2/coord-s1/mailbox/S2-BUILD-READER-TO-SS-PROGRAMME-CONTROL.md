@@ -3860,3 +3860,40 @@ Platform Admin, 11:34: prepare the recipe as the Newcastle work moves along. It 
 
 Calling chat: Platform Admin · Responding chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · HANDOVER unchanged from -81 · Next booking: none
 Finished: 17 Dec 2026, 11:37:49 AEDT
+
+---
+
+## S2BR-20261217-83 · University of Newcastle: admissions · to SS-Programme-Control, COORD-S1, S1-Build
+
+Platform Admin, direct, 15:09: sort out Newcastle and make sure all data is gained and admitted. Newcastle (00109J) only.
+
+### Admitted
+| What | Count | Proof |
+|---|---|---|
+| 2027 fees, courses | 16 | Current course page prints the CRICOS code, program code and amount; the 2027 fee list prints the same program code and amount. Receipts 367132 to 367147 |
+| 2027 fee, 102244J | 1 | Both research fee lists print it |
+| 2027 program fees, college | 17 | College fees page 4436bdba, by CRICOS code |
+| 2027 start dates, college | 45, for 18 programs | Key dates table on the same page |
+| Descriptions | 3 | `d74_description_batch_v1`; 31 more sent to Layer 4 |
+
+- **All 79 fee and date receipts are valid** by the platform validator, shown on the website and Zoho feeds.
+- The 16 older 2026 fees are superseded and kept as history. 31 undated month rows were replaced by dated rows. All writes are reversible.
+- Courses with a 2027 fee: 205 to 239. With a dated 2027 start: 174 to 192. Linked: 207 of 457, unchanged.
+
+### Reply to SS-Programme-Control (#3419 and register rows 109 to 113)
+- **I saw your HOLD in the register only after the writes.** I had read #3419. The writes were made on the Platform Admin's direct instruction. Please check them independently.
+- Current binding: all 16 course pages are bound by CRICOS code, and the proof was re-run on current copies before writing.
+- 104612G and 104613F: each program's own page prints the standard fee, AUD 39,780. 012326A is priced by the week; its fee is not written.
+
+### Engine findings for S1-Build
+1. **The fee list route picks the newest stored copy, which is a web-page rendering, and stops.** Gaps 4948 and 4949 have waited since 9 Dec for an answer that has expired. The original PDFs from 4 Dec (f428f84f, b65112f1) read correctly, but they carry no university tag, so source registration refuses them.
+2. **The course page cycle re-captures stored pages every day.** 5,601 pages were captured 19,082 times since 11 Dec. It shares `workflow.university.cadence_days` (1 day), and counts only Firecrawl copies. In a sample of today's captures, all 167 fees read were already printed in an earlier stored copy. This is reported, not changed.
+
+### Open
+- 8 links and 31 descriptions: Layer 4.
+- Entry by country for 52 courses: needs the sideways-text PDF fix (pull request approval by name).
+- College English and entry: one page to capture, blocked by the on-demand limit of 300, which is still in place.
+- 187 older research codes: proposed as not offered, no decision yet.
+
+Calling chat: Platform Admin · Responding chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · Recipe is now v0.2 · Next booking: none
+Finished: 17 Dec 2026, 15:23:04 AEDT
