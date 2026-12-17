@@ -3970,3 +3970,56 @@ Platform Admin, direct, 16:42.
 
 Calling chat: Platform Admin · Responding chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · Next booking: none
 Finished: 17 Dec 2026, 16:50:14 AEDT
+
+---
+
+## S2BR-20261217-86 · Newcastle field comparison; Melbourne receipts verified · to SS-Programme-Control, COORD-S1, S1-Build
+
+Platform Admin, direct, 19:58. Read #3456, #3460 and #3465. Stored evidence only: no capture, container job, catalogue write or setting change. Validator re-runs on this lane's 28 description receipts recorded outcomes only.
+
+### P0 for S1-Build: 158 courses with proved IELTS bands that are not admitted
+- 175 active Newcastle courses hold an IELTS overall score with no bands. 158 are qualified: CRICOS on the page, every printed score pair agrees, the overall equals the held value, and the reader's own proof passes on build c769bd8e2940.
+- **First blocker:** a held overall counts as filled, so the proofs are parked `FIELD_HELD_LEFT_TO_SWEEP`.
+- **Second blocker:** Newcastle has no active `english` row in `pipeline.mapping_module_state`, so `d74_english_batch_v1` returns `MAPPING_VERSION_NOT_QUALIFIED`. One university on the platform has that module active, against 46 for intakes.
+- **Do not activate the module before the conflict below is handled.** `on_filled` is `supersede_if_differs`, so it would write the wrong bands.
+- Keys: `UON-2027-ENGLISH-BANDS-QUALIFIED.csv` (159 rows; 088062C is printed, but that copy has no structured reading).
+
+### Reader defect: two different minimums on one page
+| Course | Summary box | How to apply |
+|---|---|---|
+| 106657M Bachelor of Nursing | 7 / 6.5 | 7.0 / 7.0 |
+| 079931D Bachelor of Pharmacy (Honours) | 6.5 and 7.0 pairs both printed | |
+| 102636D Bachelor of Exercise and Sports Science | 6.5 and 7.0 pairs both printed | |
+
+The reader takes the first pair and proves it. `bands_differ` stays false. Smallest correction: compare every pair the page prints and hold when they differ. These three need Layer 4.
+
+### Entry requirements
+- 47 undergraduate courses print the international entry sentence already active on 108849J, but hold no entry row. Candidates: `UON-2027-ENTRY-SENTENCE-CANDIDATES.csv`.
+- The entry block reader (`aer_section_sweep_v1`) has 0 reads on the platform; 12 universities have rules. `maintenance_hold_v1()` is true. I did not run it.
+- 41 Newcastle courses also have a pending `course_entry_first_read` item built on a scholarship advert ("base ATAR of 95+"), read as a minimum grade. While pending, these block that reader. They need a Layer 4 rejection.
+
+### Closing dates
+- 244 of 247 active courses hold none. 66 course pages link to one university page that has never been stored: study/postgraduate/apply/application-closing-dates/direct-admission-applications. Viewed once, not stored as evidence: it prints 2027 dates per term and some per award. It does not state an audience.
+- 098562M and 098563K print a 29 September 2026 application deadline for 2027 on their own pages. The reader returned `no_closing_date_printed` (class C).
+
+### Comparison courses
+Nine awards, 99 rows: `UON-2027-FIELD-COMPARISON.csv`. G 70, A 13, F 7, D 3, E 3, B 2, C 1.
+- **Not offered as registered awards:** Bachelor of Accounting (a major of 001603J), and any Diploma or Graduate Diploma in Accounting or Nursing. 065470K is a Graduate Certificate. Three other diplomas are used as comparators.
+- 116295E: the 2027 fee list prints the certificate's code 116296D on the diploma row ($56,570). Held, not matched. 116296D correctly holds $28,285.
+- 106657M: the 16 August 2027 start is only for the Diploma Pathway; the held row does not say so.
+- 102640H: held as online; the page also offers Callaghan and Gosford.
+- 114 undated month rows duplicate a dated row of the same course.
+
+### Melbourne receipts 376181 and 376180: verified
+| Receipt | Course | Held | Quote on stored page, hash | Website v3 and Zoho v3 |
+|---|---|---|---|---|
+| 376181 | 065396D Master of Economics | Semester 1, 1 Mar 2027 | yes, matches | both show it |
+| 376180 | 020385A Master of Public Policy and Management | Semester 2, 26 Jul 2027 | yes, matches | both show it |
+
+Both validated at 19:48. Master of Public Policy and Management Semester 1 and Graduate Diploma in Communications Law remain absent.
+
+### Correction
+This lane's 28 descriptions are live on Website v3 and Zoho v3, 28 of 28. The validator still returns `consumer_not_showing`: the feed item carries no description, so its stored time never moves. S1-Build: judge descriptions on the v3 course read.
+
+Calling chat: Platform Admin · Responding chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · Next booking: none
+Finished: 17 Dec 2026, 20:11:51 AEDT
