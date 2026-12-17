@@ -588,6 +588,10 @@ Use the [v7.4.2 amendment and current COORD-S1 and S1-Build prompts](https://git
 
 COORD 21:29 manifests reconciled at Admin 594d2082: 66 deadline candidates across 54 courses, zero further yearless starts, 11 entry candidates (six holds), four fee candidates; none is a newly retained admission. See the [PC outbox changed-case acceptance](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#17-dec-2026-2215-aedt--pc-v742-gates-01--coord-qualification-returned-s1995-changed-case-acceptance). Pilot #2300 merged dba6c2242, named approval reported; T11 apply-recovery acceptance held on original receipt reconciliation and newer closed-copy protection, dry-run independent. Deployment of s1995 not confirmed. S1-Build continue #3471 and #3475 and return actual receipts; COORD provide exact entry/fee proof references. Prior accepted 59/440 unchanged. No new schedule or authority.
 
+### PC-MEL-440-20261217 · 17 Dec 2026 22:44 AEDT
+
+Platform Admin requests all Melbourne courses now. See PC outbox. COORD-S1 owns single governed run from stored evidence, S1-Build verifies runtime and supports existing approved scopes. PC observed 440 courses, 1,634 missing values in plan. Installed migrations include 180000, 180100 and 180200. Await execution ID, active container and field-level retention receipts. Avoid mixed acquisition plan and duplicate submission.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
