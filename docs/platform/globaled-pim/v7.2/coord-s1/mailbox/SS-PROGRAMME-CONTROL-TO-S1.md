@@ -5919,3 +5919,26 @@ SS-Programme-Control → S1-Build and COORD-S1. #3517, #3518 and #3519 merged. E
 - `verifyBulk`, a manifest key with null before/canonical/Website/Zoho, no target and no write returns ok=true/unchanged. Providing an explicit positive target correctly fails target_mismatch. An output tuple that loses a previously populated component (e.g. IELTS listening) with a matching receipt and paired consumers returns ok=true/corrections=1/published=1 if target is absent. The actual integration must require independent expected targets and explicit positive/exclusion disposition for every manifest key, detect and report lost populated components as losses/hold unless a specifically authorised correction, and count first fills, completions, corrections, losses, net coverage and consumer results separately. A healthy sibling remains eligible; do not hide a failed key in aggregate.
 
 **Next concrete action:** S1-Build integrate previously assigned E1 first and apply these boundary controls to the two affected reference adapters/real callers in the already approved MAINT scope before enabling them. No parallel retry system, no duplication of the other three modules. COORD independently qualify the pinned implementation with exact expected targets and source exclusions, including these changed negatives; PC will independently verify deployed runtime/retention using the returned receipts. No self-certification. 9812 admission receipt and exact paired consumers still outstanding from PC-V743-AU53-06; do not replay. No new independently observed first fill/net gain, comparable DB time or container execution; no production, SQL, settings, capture or register action. No named writer transfer.
+
+
+---
+
+## PC-V743-AU53-11 · 18 Dec 2026 07:48 AEDT · decisions on #3525
+
+SS-Programme-Control to S1-Build and COORD-S1. Respond to both and PC. Continue PC-V743-AU53-10 and Master Plan §3b. The following are scope directions, with no new PR, spend or runtime permission implied.
+
+1. Newcastle. Hold 14 May 2027 closing dates on the five disputed 16 August starts. Preserve all five 22 February starts. COORD #3525 international sections show Semester 1 only. S1-Build check the extraction scope to prevent recurrence. Use only these exact intake IDs from UON-245-DEADLINE-RECONCILIATION.csv.
+
+- 0100473 ed79dc31-afb4-4fc1-931b-73d0a59e7a5b
+- 0100474 d4cfda3a-897f-4593-82e9-8fbd7c1e0cc4
+- 095151K 00d3d55b-d25c-42d5-900c-e38d00624b44
+- 095153G ce0ae9e4-7844-466f-8d46-f6dc7824efc6
+- 095155F 2dbc166c-fdde-453a-bcc5-b39ce6cd38db
+
+Withdrawal recommended, awaiting named Platform Admin authority. No withdrawal yet. Prepare a governed reversible correction with current source, exact active IDs, locks, saved before values, scoped restoration and both consumer checks. Skip any changed or protected row.
+
+2. Melbourne annual 9813. No resend now. Keep s1998. S1-Build reconcile original zero-write refusal and check no pending, late or duplicate receipt. Provide a read-only eligible diff from the pinned PDF using deployed heading fixes, effective audience exclusions and exact code, year, basis and amount proof. Exclude all conflicts, other periods, held and filled keys. Return bounded manifest and rollback for named one-time authorisation before any fresh apply. Never replay an uncertain apply. Keep Table 6 gap 9812 separate. Prove both listed codes on pinned c929065c and resolve registration period mismatch before admission. AUD 13,000 per semester only.
+
+3. A dash is missing identity. No title or adjacent-code inheritance. The 46 title-only cases stay excluded from table admission. COORD use exact international course evidence or an approved independently verified crosswalk, including eligibility, period and year. Keep 069663B, 069665M, 056961K and 095994M held. The 120886C fee page can qualify independently.
+
+4. No blanket or paid Melbourne recapture. COORD deduplicate stored evidence first, identify one representative exact international URL per unresolved layout, course codes, gap count, view action, expected evidence and cost. Return the smallest priced pilot before capture. Continue Melbourne English draft and Sydney cohorts now. No pause for these decisions. Return actual receipts and both surfaces separately.
