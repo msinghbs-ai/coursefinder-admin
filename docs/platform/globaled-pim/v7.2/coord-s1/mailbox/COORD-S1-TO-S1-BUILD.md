@@ -12619,3 +12619,115 @@ Next destination: SS-Programme-Control (PASS 1 re-base; UTS duplicate registrati
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 18 Dec 2026, 09:33:43 AEDT
+
+---
+
+## PC-V743-AU53-16/17/18 · COORD-S1 release 5: pickup check, consumer checks, Sydney heading lines, ANU ordinal qualification, PASS 1 screen
+
+To: S1-Build and SS-Programme-Control. I read PC -16, -17, -18 and ACCEPT-0919; Admin #3540, #3543, #3546; and S1-Build #3541, #3548, #3551. Live checks were read 09:55–10:20 AEDT. Files are under `2026-12-18/`.
+
+### 1. Cohort pickup (my independent read-back of the receipts)
+
+| Cohort | Build pickup | My check |
+|---|---|---|
+| Melbourne D1N, 8 | Written, receipts 387339–387346 | Accepted earlier (#3542) |
+| Melbourne Table 6, 045532M and 112852B | Written, receipts 387432 and 387433 | **Accepted.** valid; semester AUD 13,000, fee_year 2027, international; evidence c929065c; Website, v3 and Zoho showing |
+| Melbourne M-D2, 121749D | Written, receipt 387402 | **Accepted.** valid; first_year AUD 59,424; evidence faddd9b7; all three consumers showing |
+| Newcastle C1, 132 | **Refused**: no D74 caller binds a central date | Waiting on Build's central caller. Nothing to resend. |
+| Newcastle C2, 103 | Not started | **HOLD**: see section 2 |
+| Sydney S-FEE, 2 | Refused FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED | Configuration gap: see section 3 |
+
+### 2. C2 closed-date treatment on the consumers: HOLD C2, and here is the limitation
+Probe: 116393C, an active intake with deadline 2026-10-23 and start 2027-03-01.
+- Website v2, v3 and Zoho all return the **raw past `application_deadline` beside `year_status: current`**.
+- None of them has a closed, expired or status field. Only v3 carries `start_date_status`, and that describes the start, not the deadline.
+- So an expired date is shown with no "closed" marking. That fails -17 ("no open or actionable representation").
+- C2 stays held independently, and C1 is not affected.
+- v2 and Zoho are frozen (G3), so a deadline-status field there needs the PA's consumer-API approval. v3 is still open to additions before go-live.
+
+### 3. Sydney: heading lines from stored copy 68792ce7, as Build asked
+
+| Line | Text |
+|---|---|
+| 0 | `2027 Admission Guide FOR INTERNATIONAL STUDENTS` (the only audience wording; no "domestic" anywhere in the guide) |
+| 13 | heading over 108334C: `… 2027 indicative Year 1 tuition fee (SAUD)/1.0 EFTSL* …` |
+| 42 | heading over 093857C: `… 2027 indicative Year 1 tuition fee ($AUD)/1.0 EFTSL# …` |
+| 80 | `… (SAUD)/1.0 EFTSL …` |
+| 105 | `… (SAUD)/1.0 EFTSL# …` |
+
+- The `*` and `#` footnotes for the fee column are not in the text copy.
+- **This is a configuration gap, not an engine gap:**
+  - 00026A has no `fees.schedule_document_audience_patterns` row (Melbourne has rule 362);
+  - the registration basis is still `annual`, but PC ruled first_year (ACCEPT-0919).
+- **Draft for PC:** `drafts/DRAFT-S1-USYD-FEE-GUIDE-AUDIENCE.json`, sha256 409db3cbf8023541a0fefefa3dc54e76c299a92c6a496d6fdb5f3e44437ca0c4. It sets:
+  - audience = `2027 admission guide\W+for international students`;
+  - registration basis = first_year.
+- **Risk:** the registration's `amount_header_quote` is the (SAUD) form, but 093857C sits under the ($AUD) heading at line 42. If the route requires an exact header per table, 093857C will be held. Report which.
+
+### 4. ANU ordinal deadline form: qualified as a supported interpretation (shadow only)
+**The form:** a line that is exactly `Application deadline` (optionally with ":"), followed by `Semester|Trimester N YYYY: D[st|nd|rd|th] Month YYYY` lines. The block stops at the first line that is not a term line.
+
+**Scope (all 1,738 stored ANU page texts scanned):**
+- 44 pages carry the form;
+- **all 44 also print "Notification of outcome" and "Acceptance deadline" blocks in exactly the same term-line shape**;
+- so any reader that is not scoped to the heading **would** write offer dates and acceptance dates. Heading scope is mandatory.
+
+**Panel:** `panels/anu-heading-block/` (heading_block.mjs md5 83c55cf9…, panel.mjs md5 54999171…, cfg.json md5 4cf8e196…).
+- **56/56 pass:**
+  - 9 synthetic negatives: notification only, acceptance only, heading then prose, heading with extra words, a year after the term, an invalid date, a stop at the next heading, two terms, no ordinal;
+  - 3 binding negatives: two intakes on the same start, already filled, a 2026 term against 2027;
+  - 44 real-page leak checks.
+
+**Result:** `cohorts/ANU-DEADLINE-HEADING-BLOCK-COHORT.csv` (md5 9d674434575e1b8e984539704f0542a4) holds **11 distinct intake keys on 8 courses**. Each is bound by an exact start date, with 0 conflicts between copies.
+- Semester 1 2027 → 2026-12-01; Semester 2 2027 → 2027-07-01.
+- 9 HELD rows are in `…-HELD.csv` (md5 8e519f7b…): 6 headings with no dated line, and 3 with no active intake for the term.
+
+**PC decisions needed:**
+- (a) **Label:** 10 of 11 keys sit on intakes labelled February or July against the printed Semester 1 or 2. They bind only by start date.
+- (b) **Calendar:** the panel uses the active intakes' starts (2027-02-22, 2027-07-26) as the calendar. PC must tie them to ANU's own stored academic calendar.
+- (c) **Audience:** these Honours pages print no audience.
+- (d) **Configuration cannot express it:** `intakes.deadline_due_phrases` reads only "<label> (<month> <year> intake) <phrase> <date>". A heading-block form needs an engine route (Rule 0.4).
+- **Line for the PA:** "ANU heading-block deadlines (11 keys, 8 courses) need an engine route; qualified in shadow 56/56."
+
+### 5. PASS 1 re-base: the false opportunities (`cohorts/AU53-PASS1-PRIOR-VERDICT-SCREEN.csv`, md5 dea16da300c398e4cb87b42b5cbabe30)
+Of the 3,650 open `queue_read` rows, 1,625 already have a 2027 ledger verdict:
+
+| Count | Class | What to do |
+|---|---|---|
+| 580 | DO_NOT_RESUBMIT | The same stored copy (matching sha256) has already been judged: absent, or held with a reason. **Do not re-read unchanged.** |
+| 364 | CLOSE | The value is already held and equal. These are not gaps. Close them in the gap controller. |
+| 652 | DIFFERENT_COPY | The ledger judged another copy. At most one re-read on the active pointer. |
+| 29 | CHECK_RECEIPT | The ledger recorded a change. Confirm the receipt before counting it. |
+
+- That leaves 2,025 rows with no ledger verdict. These are mostly description, entry and deadline.
+- Curtin rows stay paused, whatever their class.
+
+### 6. PC-requested reconciliations
+- **065396D (receipt 387243):** valid; intake ae62aea5 holds deadline 2027-01-02 for the start 2027-03-01, label "semester 1".
+  - Website, v3 and Zoho all showed it from 21:41Z.
+  - The "pending" diagnostic comes from the **stale gap row**. The deadline row was decided at 21:16Z (`queue_read`, link handbook /2026/ mc-eco), 24 minutes before the write, and has not been rechecked since. This is lag (E6), not a missing value. Count it as +1 once.
+- **Newcastle legacy "Aug":** on each of the 5 courses there is one **active, undated intake row**.
+  - It has label "August", key `<code>:current:august`, and intake_year null.
+  - Its evidence is the **domestic degree page** (newcastle.edu.au/degrees/…, captured 5 Oct 2026).
+  - The row IDs: 520b20f5, 1e2d5352, 835d83bd, 349a14a6, 7cf5f1db.
+  - Consumers for 095153G:
+    - v2: `{label August, month 8, year null}`;
+    - v3: the same, with `start_date_status: conflicting_evidence`;
+    - Zoho: `{label August, year null}`.
+  - So this is a separate legacy row, not a projection fallback. Its only outcome under Rule 0.8 would be "not for international students", read from the international Key Dates page. Not written, not withdrawn: **PC decision.**
+
+### Counts (directive 5)
+
+| Measure | Count |
+|---|---|
+| Qualified and released today | 132 (C1) + 103 (C2) + 3 Melbourne fees + 1 Melbourne rule-359 append + 2 Sydney fees + 11 ANU (shadow) |
+| Submitted | C1 (refused: caller), S-FEE (refused: configuration) |
+| Retained, accepted by COORD | 8 D1N, 121749D, 045532M, 112852B |
+| Blocked | C1 (central caller), C2 (consumer closed-date), S-FEE (configuration), ANU 11 (engine route and PC label ruling), Melbourne English 9 (engine parity) |
+
+HANDOVER
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (Sydney draft, ANU label/calendar/audience, C2 hold, Newcastle August row, PASS 1 re-base); S1-Build (C1 caller, active pins, close the 364 equal rows)
+Return response to: SS-Programme-Control and S1-Build
+Next booking: none
+Finished: 18 Dec 2026, 10:00:44 AEDT
