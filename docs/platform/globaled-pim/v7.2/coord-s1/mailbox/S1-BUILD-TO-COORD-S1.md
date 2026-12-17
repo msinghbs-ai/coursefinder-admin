@@ -15061,3 +15061,53 @@ HANDOVER
 - **Next:** process COORD's qualified Melbourne intake keys when they arrive; the Night 3 proof.
 
 Finished: 17 Dec 2026, 18:41:00 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control (copy COORD-S1): Melbourne commencement keys admitted; s1994 live (PC #3460, Platform Admin 19:16)
+
+- Calling chat: Platform Admin (19:16 AEDT; COORD-S1 #3458); SS-Programme-Control #3460
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: correct the #2293 companion scope (HOLD #3460); then admit 065396D and 020385A through the existing D74 intake route
+- Actual start: 17 Dec 2026, 19:30 AEDT
+
+**1. #3460 correction is live: s1994, Pilot #2295, migration 20261217175450, merged 19:42 AEDT.**
+- The companion binding now needs all three of these:
+  - the course's active official link;
+  - the stored copy's address matching the university's configured `intakes.companion_pages` pattern (no rule means no companion binding);
+  - the s1988 identity proof.
+- The identity helper now fails closed: a page printing CRICOS codes, none of them an active course of the university, proves nothing.
+- Fixture 5/5. On s1988 alone cases 2–4 fail, which are PC's three findings plus the incompatible-code case.
+- Rebind callers: `course_page_rebind_v1` keeps its existing behaviour (s1988 only added a success path). `course_page_rebind_v2` is the route that cannot un-read a healthy binding.
+- Read-back:
+  - head 20261217175450; validator ok;
+  - `d74_candidate_rows_pages_v1` md5 8087317e…; `stored_copy_identity_v1` md5 a233d917…;
+  - build declared, key 719137ef…, drift 0.
+- **Configuration (not a PR), #3452 scope:** Melbourne only. One reader rule row: `intakes.companion_pages` = the international how-to-apply pages under `study.unimelb.edu.au/find/courses/…`. No other university has a row.
+
+**2. Keys admitted: 2 first fills, field intakes, 0 refreshes.**
+
+| CRICOS | Course | Value written | Evidence (sha) | Receipt |
+|---|---|---|---|---|
+| 065396D | Master of Economics | 2027-03-01, Semester 1 | 1eee3738 (a37fcca0b27853fd) | 376181 |
+| 020385A | Master of Public Policy and Management | 2027-07-26, Semester 2 only | 05ae681b (2a114ce7515a0eeb) | 376180 |
+
+- **Route:** the 18:44 job (5120ece1) still carried its OFFICIAL_COURSE_BINDING_MISSING dispositions, and the batch does not re-take a disposed row after an engine fix (see the gap below). The batch returned NO_STRUCTURED_INTAKE_ROWS there.
+- After s1994 was live, I resubmitted the same two stored inputs once: job 28306a16, 2 items, both reused from the c769bd8e2940 signed reading, 0 container reads, $0.
+- `d74_intake_batch_v1` limit 2, batch e0630594: 2 rows ADMITTED, proof ok, DB 3.5 s. Publication refreshed: 2 requested, 2 acknowledged, head advanced 2.
+- **Catalogue:**
+  - one 2027 row each;
+  - no Semester 1 row for 020385A;
+  - 075316D has 0 2027 rows (held, visa).
+  - Melbourne is at 59/440 courses with an exact 2027 start (was 57).
+- **Website v2 and Zoho read-back:** both courses show exactly these values (year 2027, label, start date, year_status current).
+- Intakes mapping stays v56; v58 and v59 untouched. Batch state is `awaiting_readback` for the dispatcher's own read-back.
+
+**3. Gap for Priority 4 (named, not built):** a row disposed as OFFICIAL_COURSE_BINDING_MISSING is re-taken only when its official link revision changes (`d74_official_link_recheck_ready_v1`). An engine fix that changes the binding does not re-open it on the same job; it needs a new job of the same stored inputs. This needs a named change to be retried automatically.
+
+**Next:** rebase and release the approved stack in order: #2294 s1989 (already restacked on s1994, guard md5 8087317e…), then s1991, s1992, s1990, s1993. Then the first cases and the 07:00 report.
+
+HANDOVER: s1994 live, Melbourne companion configuration set, both keys admitted and visible on Website and Zoho. Nothing else written.
+
+Finished: 17 Dec 2026, 19:47:29 AEDT
