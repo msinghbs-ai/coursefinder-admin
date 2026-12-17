@@ -1,6 +1,6 @@
 # Recipe: fill one university's data gaps
 
-Version 0.4, 17 Dec 2026. Requested by the Platform Admin, 17 Dec 2026, 11:34 AEDT. Written by S2-Build-Reader from the University of Newcastle work.
+Version 0.5, 17 Dec 2026. Follows StudySearch v7.4.2 (PC-V742-GATES-01). Requested by the Platform Admin, 17 Dec 2026, 11:34 AEDT. Written by S2-Build-Reader from the University of Newcastle work.
 
 **Status: in progress.** Every step has been run for Newcastle except parts of step 7 that need an engine change. This file is updated as each step is proved.
 
@@ -11,6 +11,9 @@ Version 0.4, 17 Dec 2026. Requested by the Platform Admin, 17 Dec 2026, 11:34 AE
 - University work is configuration and data. It is never a Pilot pull request (Rule 0).
 - Every value comes from the university's own stored page or document. Match by CRICOS code, then the university's own course code, then an exact unique title. Anything less goes to Layer 4.
 - If no source proves a value, leave it empty.
+- Each fact keeps its own source. Never join two quotes into one proof. A link from one page to another does not prove who the second page is for.
+- A setting can change how a page is read. It can never switch off identity, audience, year, lock or review checks.
+- Whoever prepares a list cannot be its independent checker. Name the checker before asking for approval to write.
 - A chat needs the Platform Admin's direct approval for paid captures, live writes, settings and bulk changes. A note from another chat is not approval.
 - Read every write back before reporting it.
 
@@ -153,9 +156,12 @@ Work in this order, because later fields depend on the link.
 5. Publish, then validate every receipt on both feeds.
 
 **Closing dates on a central page:**
-1. Follow the link from the course page's international section. Capture that page once.
-2. Match by the term's label, never by the nearest start. An award's own date beats the general date.
-3. If the central page names no audience, have it checked independently before admission.
+1. Look for every page on the university's site that gives closing dates, and read who each one is for. Newcastle has a postgraduate page and an international page, and their dates differ by months.
+2. Use only a page that names international students as its audience. If two pages for the same audience differ, hold.
+3. Bind a date only when the page's term and start date both match what the course's own international page prints.
+4. Hold named exceptions, conditional intakes and starts that differ.
+5. Never use orientation, payment or arrival dates.
+6. Check how many closing dates have already passed, and tell the Platform Admin before writing them.
 
 1. Preview first where the route has a preview.
 2. Have a second chat check new kinds of values before the first write.
@@ -178,9 +184,9 @@ Work in this order, because later fields depend on the link.
 | 5 | 8 central documents read. 16 fees, entry for 52 courses and 30 description passages prepared |
 | 5a | 9 courses, 99 field checks: 70 held, 29 gaps with a cause |
 | 6 | 7 credits. 6 pages and 1 map. 15 more fees and 18 sets of start dates prepared |
-| 7 | No missing field can be fixed by a setting alone. 14 test cases are ready. The changes needed are in `UON-BLOCKER-PROMPTS.md` |
-| 8 | 34 fees, 45 start dates for 18 programs and 3 descriptions admitted; 79 of 79 fee and date receipts valid on both feeds. Later: 38 links, 31 descriptions in all, IELTS for 17 college programs. 210 courses not offered were archived. 242 of 247 active courses are linked. IELTS bands completed for 158 courses, all valid on both feeds |
-| 9 | Outbox entries -78 to -87 and their evidence files |
+| 7 | No missing field can be fixed by a setting alone. 17 test cases are ready. The changes needed are in `UON-BLOCKER-PROMPTS.md` |
+| 8 | 34 fees, 45 start dates for 18 programs and 3 descriptions admitted; 79 of 79 fee and date receipts valid on both feeds. Later: 38 links, 31 descriptions in all, IELTS for 17 college programs. 210 courses not offered were archived. 242 of 247 active courses are linked. IELTS bands completed for 158 courses, all valid on both feeds. 157 general closing dates withdrawn before writing; 245 international closing dates checked, not written |
+| 9 | Outbox entries -78 to -88 and their evidence files |
 
 ## Traps found so far
 
@@ -211,3 +217,8 @@ Work in this order, because later fields depend on the link.
 | The validator says "not showing" for a description | Read the course on Website v3 and Zoho v3. The feed item it checks has no description |
 | Two chats use the same migration number | Check open pull requests and the live head just before numbering |
 | "Not read" is reported as "missing" | Check the held value first. Two closing dates reported as missed were already held |
+| A closing dates page is linked from the international section, but is not for international students | Search the site for a second page before asking for approval. All 157 Newcastle dates from the first page were wrong |
+| The person approving is asked to accept a weak proof | Treat that as a warning. Look for stronger proof first |
+| A paused job reports success | Count what it read, not its status. One reader had 138 "successful" runs in a day and had never read a page |
+| A pause covers far more than the job you need | List what a release would switch on before recommending it |
+| A prompt already handed out turns out to be wrong | Replace it, mark the old version as not to be used, and say so in the reply |
