@@ -5599,3 +5599,74 @@ Four current copies lacking same-hash page text processed on reader-03 c769bd8e2
 **Evidence boundary.** S1-Build reports deployed 20261217175900, D74 719137ef2ba5062606911eb48a9f99fa, drift zero, intake v56. 117 Melbourne closures reopened, no new gain inferred. Two previously accepted starts remain the only confirmed gains. T11 fee recovery held. No fresh production action by PC.
 
 **Separate decision requests pending at publication.** Engine-MelbourneScopedIntakeEvidence would require an explicit matching course, stream, campus, international audience, intake and year across stored sources with hashes and quotes before applying the calendar. Engine-FeeScheduleLostResponseRetry would permit one bounded retry with proof of safety. A binding-change retry and fees-only membership fingerprint would need to avoid mass invalidation. Do not implement any of these from this proposal alone. Keep prior retained values and roll back the affected change on regression. [Source return](https://github.com/msinghbs-ai/coursefinder-admin/blob/8654547cbb687e70095d02abdc1569b3cd3152cb/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md).
+
+
+---
+
+## PC-V742-GATES-01
+
+**StudySearch v7.4.2 — Configurable proof gates** · 17 Dec 2026 AEDT. This amendment takes precedence for gate design over the linked v7.4.1 plan. Keep PC-CONSOLIDATE-20261216-01 and the three active roles. The [original role briefs](https://github.com/msinghbs-ai/coursefinder-admin/blob/4bfcab9138edc963c9b26b37962268a82fcd36df/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/V74-ROLE-BRIEFS.md) are historical. Use the prompts below. S1-Build is the sole integrator and deployer. Programme Control owns independent acceptance. No new schedule or scope follows.
+
+**Current design · 17 December 2026 · PC-V742-GATES-01 · Engine-ConfigurableProofGateRegistry.** This amends the [frozen v7.4.1 baseline](https://github.com/msinghbs-ai/coursefinder-admin/blob/4bfcab9138edc963c9b26b37962268a82fcd36df/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/V74-DELIVERY.md) within PC-V74-PARALLEL-01. Retain the four layers, nine capabilities, release path, migration order, G1–G4 and protected decisions. This is the Programme Control design amendment. Engineering, deployment, configuration activation and production admission each retain their existing approval boundaries. No deployment or new authority is implied.
+
+**Decision.** Operators can change how a supported source expresses a fact through independently qualified configuration. The engine owns what constitutes sufficient proof and who may commit a change. Use a logical registry over existing reader rules, mappings, qualifications and diagnostics. Introduce no second queue, scheduler, writer or general-purpose scripting language.
+
+| Gate | Configurable within approved scope | Engine must enforce |
+|---|---|---|
+| Course identity | Title and main-heading selectors, suffixes, configured identifiers and matching order | Resolve one active course and offering. Exact unique title can qualify without a printed code where permitted. Conflicting, unknown or shared printed codes, ambiguous titles and different majors cannot fall back to title. |
+| Evidence and audience | Approved source roles, URL patterns, companion relationships, international markers and freshness limits | Enforce authorised hosts, provenance, retained hashes, scope, audience and visa exclusions. A URL parameter alone proves no audience. No implicit reuse across courses. |
+| Intakes and deadlines | Intake labels, date roles, application-round phrases, calendar references and allowed proof combinations | Require explicit offering, year, period, campus and stream applicability. Apply D11 and Rule B. Deadlines, orientation, rankings and fee years never establish commencement. |
+| Fees | Currency labels, schedule selectors, load, year and period vocabulary | Require identity, tuition role, currency, edition, amount and basis. Preserve first-year, annual, semester, whole-course and range semantics. No inferred conversion. |
+| Entry and English | Section boundaries, qualification labels, alternatives, prerequisite and band wording | Preserve AER53, country, scale, AND/OR logic, course overrides and every component score. Hold contradictory requirements. Keep description preview and consumer contracts protected. |
+| Recovery | Relevant dependency classes, freshness and bounded retry intervals within caps | Enforce expiry, leases, pauses, hard limits, idempotency, prior receipts and the prohibition on blanket replay. Settings cannot waive locks, human review, spend or access controls. |
+
+### Resolution and lifecycle
+
+1. Identify each gate by stable ID, field, schema version, scope, applicability, allowed source roles, typed inputs, bounded match predicates, required checks, alternative proof groups, refusal reason, recovery action, owner and approval class. Predicates use allowlisted operations, bounded regex evaluation and validated field types. Reject unknown operations, unsafe expressions, cycles and conflicting definitions.
+2. Resolve only explicitly inherited defaults in global → country → provider → course/variant order within the field. A narrower rule can refine permitted interpretation. It cannot weaken mandatory protections or silently override an exclusion. Require a unique applicable rule and the active module pointer. A missing required pointer, ambiguous scope or invalid digest holds that key. Never select the highest version by number.
+3. Save immutable drafts with author, reason, parent, diff, examples and digest. Preview stored evidence without writes. COORD independently qualifies the exact draft against positive and negative cases. Where COORD authored it, Programme Control reviews independently. Bind qualification to scope, hashes, dependencies and build. Only the authorised operator may activate through the audited route after required approvals. A draft or qualified version has no live effect.
+4. Pin the effective version and digest per field at dispatch. Recheck at commit. Reject stale callbacks and retain the last valid value. Retire superseded versions without erasing history. Roll back by restoring the previous qualified pointer with an audit reason, then reconcile only affected keys. Any correction to committed data requires its own governed receipt and authority.
+5. A new wording or selector using supported operations follows the configuration path without a Pilot build. New operators, source relationships outside approved limits, altered proof semantics or integrity changes require named Rule 0 clearance and gated release. Until migration, the established protected checks remain authoritative.
+
+### Missing map and execution
+
+Extend the indexed course_completeness and gap_controller_state records. Key each parent by provider, course, field and reporting year, and each child by applicable award, registration, audience, campus, stream and offering/period. Preserve country, state, scheme/code where present, course title, delivery, visa scope, expected type and precision. Unknown scope is never a wildcard. Keep distinct missing, unread, held, unavailable, rejected, retained and publication-pending outcomes.
+
+- UniScout and UniFinder attach official and companion URLs, role, selected view, evidence ID, hash, capture and read times, quote location, identity basis and applicability. A newer discovery becomes eligible only after qualification for that scope.
+- UniRead performs extraction, source joins and rule evaluation in the existing D82 container. Group compatible missing keys by content hash, effective reader context, field dependencies and build. Preserve per-course proof even when sharing a read. Emit signed typed candidates with source references for each fact. Never stitch unrelated quotes into one asserted source.
+- UniAdmit and UniGovern use bounded indexed checks for current scope, proof digest, locks, prior dispositions and claims. UniWrite commits once through the existing transactional writer. UniValidate checks retention and UniPublish verifies Website and Zoho against the committed revision. Recover publication separately. One malformed or held child cannot stop healthy siblings.
+- UniTrace records gate ID/version, expected and observed comparison, first failed stage, reason, applicable rule, input fingerprint, evidence references, next owner, retry trigger, attempts, receipt and both consumer revisions. Keep private excerpts in controlled evidence only. Distinguish a missing source from a present source that did not pass.
+- Invalidate only dependent keys when evidence, active policy, binding, calendar, lifecycle or protection changes. A fee-list revision must not invalidate an intake. Reuse valid signed output when only the binding changed and the proof contract permits it. An absent response is an unknown outcome. Check lease, nonce, receipts and in-flight work before any authorised bounded retry. No global reset or replay of the 18,453 parked rows.
+
+### Melbourne example and rollout
+
+For an international July start, prove the exact course and offering first. The application page can explicitly name July 2027. A separately approved cross-source rule could instead use a stored companion explicitly confirming July 2027 for the same international stream and campus. Only then may the approved calendar resolve the day. A 2027 Handbook heading plus a July label and a May 2027 application deadline alone fails year proof. A stream-specific restriction remains attached to that stream. Keep the deadline as a separate candidate keyed to the exact intake.
+
+Start with Melbourne stored evidence. Inventory each existing comparison and its owner, preserve current behaviour in shadow comparison, then qualify one field at a time. Do not delay already authorised independent fixes. Wider AU53 use requires provider-specific qualification and existing activation authority. Never infer a global switch from a Melbourne pass.
+
+### Acceptance additions to T01–T20
+
+| Case | Required result |
+|---|---|
+| GATE-01 · precedence | Active per-field pointer wins over newer drafts. Invalid or conflicting scope holds only that key. Protected checks cannot be disabled. |
+| GATE-02 · identity | Unique title without a code passes where allowed. Shared title, conflicting registration and unmatched printed code fail. |
+| GATE-03 · source join | Same-offering positive passes after approval. Edition-only, deadline-only, wrong stream, domestic and suspended controls fail with specific reasons. |
+| GATE-04 · isolation | Malformed child, lock or stale callback leaves healthy siblings eligible. Active-rule change retries only affected keys. Unchanged replay writes zero. |
+| GATE-05 · rollback | Prior qualified digest restored, receipts preserved, no automatic reversal of retained data. Lost response cannot cause a duplicate write. |
+| GATE-06 · production | Independent QA verifies deployed revision, actual container execution vs reuse, comparable DB time and failures, first fills vs refreshes/corrections, net coverage and both consumers. Unknown evidence stays held. |
+
+### COORD-S1
+
+```text
+SS-Programme-Control to COORD-S1 | PC-V742-GATES-01 | StudySearch v7.4.2
+Read msinghbs-ai/coursefinder-admin main AGENT-OPERATING-MODEL.md under docs/platform, then SS-PROGRAMME-CONTROL-HANDOVER.md and the registered PC outbox section PC-V742-GATES-01. Keep the existing three-chat claims.
+Map each Melbourne proof failure to the exact active rule, evidence, scope, owner and retry trigger. Separate configurable interpretation from mandatory integrity. Independently qualify the stored intake lines in #3477, deadlines in #3471, entry evidence in #3466 and first-year fee candidates in #3475. Preserve alternative pathways, conditional streams and conflicting codes. Never use an application deadline as proof of intake year. Return qualified keys and specific holds privately through existing evidence references. Record only the changed decision in COORD-S1-TO-S1-BUILD.md for S1-Build and SS-Programme-Control. No new bookings, captures, register writes, self-certification or activation from this prompt.
+```
+
+### S1-Build
+
+```text
+SS-Programme-Control to S1-Build | PC-V742-GATES-01 | StudySearch v7.4.2
+Read msinghbs-ai/coursefinder-admin main docs/platform/AGENT-OPERATING-MODEL.md, SS-PROGRAMME-CONTROL-HANDOVER.md, registered PC outbox PC-V742-GATES-01 and Pilot CLAUDE.md Rule 0. Continue the already authorised #3471 and #3475 scopes independently. Map each comparison to the existing rule, mapping, container evaluator, typed proof, writer and diagnostic. Identify the smallest missing operator and its rollback. Reuse the existing controls and signed route. No provider-specific engine branch. Keep admission protections in the engine.
+Separate approved work from proposed registry, cross-source year proof, fee lost-response retry and fingerprint changes. Verify named clearance before implementation or deployment. Return exact head, changed cases GATE-01–06 as applicable, deployment and compute receipts, retained first fills, net coverage, both consumers, comparable DB time and failures in S1-BUILD-TO-COORD-S1.md for COORD-S1 and SS-Programme-Control. No parked replay or widened runtime authority.
+```
