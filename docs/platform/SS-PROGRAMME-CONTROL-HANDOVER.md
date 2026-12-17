@@ -228,6 +228,12 @@ Open IR-028 course-page-cycle first-link boundary (selected by Platform Admin), 
 
 - Exact Admin main 935f2504ecc5dee72302853cae91bf9836fd64fc, #3400 merged; Pilot main bf6a65828b7175ad089bcae62c35b8254415b32e unchanged. Owner live 174600, no new typed activation or rule qualification. 11:15 Admin Scheduled jobs: bulk-admit last success elapsed 36.8 s (20 s displayed budget); 24 h 1,417/1,417 unmeasured, 0 classified failed/deferred, mean elapsed 12.1 s. Not DB time or container proof; no comparison to prior owner 4.2 s DB measurement. 11:08 Autonomous PIM narrow measured gains 0 academic-entry first active courses and 0 enrich items (13 fields); no new keyed retained gain or both-consumer changed-key proof. Existing aggregate consumer matches not qualification. D82 bulk production acceptance HOLD; S1-Build reconcile precise 11:15 run using existing telemetry and typed first field receipt, COORD independent scope qualification; parked replay held, Melbourne ownership/preparation unchanged. No new job or mutation. Existing next intended 12:16 AEDT.
 
+
+
+### Checkpoint delta — 17 Dec 2026 11:34 AEDT · Melbourne source capture and distinct allowance gate
+
+- #3401 merged at 97d3f86d49fc0c680f13c83f157c223fe6404f81. Existing 7 Dec stored central 2027 calendar preview/hash/path read back (1 March/26 July; course applicability still required); no duplicate capture. Admin narrow service-invocation approval only: four exact postgraduate companion pages now saved and hashes/path/content independently read back, all four render Domestic despite international URL. 20 credits reserved, settlement unverified; scope HOLD, not admission-ready. Four linked exact 2027 Handbook URLs not found in index; expressly approved fallback captures all four refused pre-fetch `spend ondemand_allowance`. No repeat/bypass/settings. COORD reconcile platform allowance; SS-PC retains Melbourne preparation, exact private register updates/readback with named writer transfer. Reader must prove rendered scope, year, AND/OR and award identity, not query text. No new container receipt, retained key, coverage, comparable DB time, both-consumer proof or release. Prior 174600 owner-deployed, Pilot bf6a65828b7175ad089bcae62c35b8254415b32e, typed and parked hold unchanged. Existing hourly :16 (next 12:16 AEDT).
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
