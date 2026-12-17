@@ -1,3 +1,5 @@
+s2012 scoped fee registration inherits the identical document's qualification with typed row provenance; contiguous heading block
+
 s2011 D74 deadline proof accepts the candidate route's configured companion binding (printed code only)
 
 s2010 fee-schedule-etl v0.9.22: code-only multi-code cell is one row per code; codes printed elsewhere and mixed cells held
