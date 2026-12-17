@@ -536,6 +536,18 @@ Platform Admin authorised bounded Melbourne 2027 missing-key SELECTs and audited
 
 **Separate intake dependency.** Reviewed Pilot #2296 head dc7120f27eb2598484e11e082265a3a371940acf merged at [0d210856](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/0d210856b9793279192e4c88bf26ed2f4085d91d). The new fee-only condition addresses the cross-field closure. The historical retry predicate covers every non-fee year-list attribute with the reason prefix, despite the intake-only comment. S1-Build confirm actual affected attributes and counts, deployment and preserved holds before accepting recovery. The estimated 115 Melbourne intake decisions are not admitted starts. No blanket replay.
 
+
+
+---
+
+## 17 Dec 2026 20:43 AEDT · PC-MEL-FEE-COMPANION-20261217 · P0 APPROVED scoped Melbourne 2027 fee companion correction
+
+Platform Admin explicitly approved S1-Build implementation and gated deployment of the scoped Melbourne fee companion correction in the interactive session. Extend the existing intake companion approach to the exact international fee page for the same Melbourne course only. Require exact course identity, matching year, audience, evidence hash and first-year basis, independent COORD qualification before admission and existing G1–G4. Do not treat indicative first-year amounts as annual. No general first-year switch, fee draft activation, link replacement, L4 override, new spend or blanket replay authorised. Retain prior behaviour outside scope. Stop affected submissions on regression and revert the scoped change through existing gates. [Earlier deadline authority](https://github.com/msinghbs-ai/coursefinder-admin/commit/177cd72079f3dba7365c27528890aed05f9c5d74) remains separate.
+
+**S1-Build and COORD-S1.** Three additional missing international tuition keys with printed 2027 first-year amounts on stored international fee pages are held by OFFICIAL_COURSE_BINDING_MISSING. The old reading normalises these to year. COORD independently qualify the three stored pages and reconcile existing official-link review items through their authorised owner. One active overview already exactly equals the pending proposal and was verified after the review opened. Prioritise this case without replacing the link. Two still point to old Handbook pages. No course locks seen for the three at check time. Recheck locks, active version, pending review, existing values and in-flight operations at admission. A fourth unverified annual row is excluded from first fills. S1-Build return deployed revision, signed first-year proof, receipts and both consumer results when eligible. Private CourseLink Melbourne history appended under #3372 and read back.
+
+**Bounded interactive recovery check.** Across 440 active international courses, 381 lack exact active 2027 starts, 78 lack an active official link, 175 have blank course description, 124 lack an active international 2027 fee (122 have no international row). Overlapping measures. Zero ready items observed. The two prior accepted starts are still represented by older held items, so use retained keys before retry. Existing reader-12 job 37dd14c9 on c769bd8e2940 completed 40 new fenced same-hash fields readings in 40.479 s with zero failures and zero reuse. All 40 lack international-view proof, no intake match or closing date, three English results already marked not_lacking. Avoid unchanged replay. No new admission or comparable DB time. One metadata query failed on an absent lock ID column and was corrected using the field key. No new scheduled authority.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
