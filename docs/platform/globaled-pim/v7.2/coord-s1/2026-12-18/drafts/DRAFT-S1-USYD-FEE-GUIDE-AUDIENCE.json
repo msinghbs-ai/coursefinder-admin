@@ -1,0 +1,58 @@
+{
+ "draft": "DRAFT-S1-USYD-FEE-GUIDE-AUDIENCE",
+ "status": "draft for SS-Programme-Control review; not set live by COORD",
+ "provider": {
+  "cricos": "00026A",
+  "id": "68022bdf-43e8-44b3-ac14-e9eed9f71e83"
+ },
+ "changes": [
+  {
+   "kind": "reader_rule",
+   "field": "fees",
+   "rule_key": "schedule_document_audience_patterns",
+   "value": [
+    "2027 admission guide\\W+for international students"
+   ],
+   "current": "none for 00026A",
+   "proof": "stored text copy 68792ce7 (sha ffcb17c0...) line 0 prints '2027 Admission Guide FOR INTERNATIONAL STUDENTS', before the first table row (line 15); matches only line 0; no 'domestic', 'Australian citizen' or 'permanent resident' wording anywhere in the guide, so schedule_other_audience_patterns needs no row"
+  },
+  {
+   "kind": "registration",
+   "schedule_key": "usyd_intl_ug_admission_guide_2027",
+   "field": "basis",
+   "from": "annual",
+   "to": "first_year",
+   "fee_period": "unchanged unless the route requires it",
+   "proof": "PC-V743-AU53-ACCEPT-0919 ruling: column '2027 indicative Year 1 tuition fee ($AUD)/1.0 EFTSL' is first_year, never annual or dual"
+  }
+ ],
+ "table_headings_on_copy": {
+  "line_13": "... 2027 indicative Year 1 tuition fee (SAUD)/1.0 EFTSL* ...",
+  "line_42": "... 2027 indicative Year 1 tuition fee ($AUD)/1.0 EFTSL# ...",
+  "line_80": "... (SAUD)/1.0 EFTSL ...",
+  "line_105": "... (SAUD)/1.0 EFTSL# ..."
+ },
+ "notes": [
+  "registration amount_header_quote is the (SAUD) form; 093857C sits under the line 42 ($AUD)/EFTSL# heading, 108334C under the line 13 (SAUD)/EFTSL* heading: if the route requires an exact header quote per table, 093857C will be held, report which",
+  "the * and # footnote texts for the fee column are not in the text copy; 'Year 1' period wording is the heading's own",
+  "no catalogue value enters code; both are configuration rows"
+ ],
+ "positive_keys": [
+  {
+   "cricos": "093857C",
+   "course_id": "f1a627ee-0a86-406d-8ea8-d27d020ab61e",
+   "expected": "first_year AUD 63,600 fee_year 2027 international"
+  },
+  {
+   "cricos": "108334C",
+   "course_id": "454bb36d-1050-45dc-956a-ca69a949f6db",
+   "expected": "first_year AUD 55,100 fee_year 2027 international"
+  }
+ ],
+ "negative_controls": [
+  "107888K already filled (59,100): no write",
+  "the 7 multi-row codes 000705M 003336G 093856D 083109M 117620M 068569G 000719E: held",
+  "the 94 fee_list gap rows not in the guide: no write",
+  "no annual row, no dual write"
+ ]
+}

@@ -1,0 +1,1 @@
+{"heading":"^Application deadline:?$","term_line":"^(Semester|Trimester) ([12]) (20\\d{2}): (\\d{1,2})(?:st|nd|rd|th)? ([A-Za-z]+) (20\\d{2})\\b"}
