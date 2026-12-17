@@ -1,3 +1,5 @@
+- 17 Dec 2026 · **s1997** (Pilot #2303, migration 20261217180300; PC #3475, Platform Admin approval): a course's exact international fee page configured as its fee companion binds when the stored copy proves the one course; such an amount is proved and written first-year, never annual; no general first-year switch.
+
 - 17 Dec 2026 · **s1998** (Pilot #2302, migration 20261217180200; PC #3480, within the s1995 approval): a lost fee-schedule apply reply is never re-requested; the gap holds for a person.
 
 - 17 Dec 2026 · **s1996** (Pilot #2301, migration 20261217180100; PC #3471, Platform Admin approval): application-round clauses are read with their own intake (month and one printed year) and bound only to that intake; a configured university's unscoped deadline is never bound by nearest start; unconfigured universities unchanged.
