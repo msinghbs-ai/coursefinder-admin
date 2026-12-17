@@ -27,6 +27,13 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 <!-- PC-CHECKPOINT:START -->
 
+### Checkpoint delta — 18 Dec 2026 04:19 AEDT (PC-V743-AU53-09)
+
+- #3517/#3518/#3519 merged; PC modules handed to existing owners, no Pilot change or live deployment; live schema 20261217180700. Exact new reference code: seven additional synthetic source controls (5 unexpected, 2 expected). Legacy nonempty old hash incorrectly schedules pass 1 even on unchanged/unknown comparable evidence; domestic/conditional alternates reach pass 2; absent positive target and partial tuple withdrawal can appear accepted. Hold affected integration until caller/adapter enforces hash schema, exact source scope/holds, explicit targets and losses. No new code authority or self-certification. See own outbox -09. COORD independent module qualification, S1-Build sole integration, E1 first, 9812 receipts still pending.
+- Existing :16 active; next nominal 05:16 AEDT, scheduler reports current 04:16 slot. No private register or PC production action.
+
+
+
 ### Checkpoint delta — 18 Dec 2026 03:21 AEDT (PC-V743-AU53-06)
 
 - #3516 merged/readback. Pilot head and live migration 20261217180700 unchanged. Targeted signed Admin live readback after the expected 9812 turns shows both Study Abroad codes 045532M and 112852B still lack university-published 2027 fee; both Website v3 previews use A$26,000/year CRICOS fallback. No evidence of A$13,000/semester retention or Zoho parity. Await exact existing registration/apply result, no duplicate invocation. CASA's unrecorded-basis stored outbound page is not an admitted official course URL; separate identity hold, no substitution for central listed-code fee identity. No new verified gain; MAINT-07 remains held. See own outbox PC-V743-AU53-06.
