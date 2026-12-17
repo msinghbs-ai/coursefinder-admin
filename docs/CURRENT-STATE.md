@@ -1,3 +1,5 @@
+- 17 Dec 2026 · **s1984 R8** (Pilot #2290, migration 20261217175100; COORD-S1 #3438 under the #2264 approval): `svc_course_link_search_next` picks and claims only active courses; retired, inactive and suspended rows stay queued and untouched.
+
 - 17 Dec 2026: Pilot #2289 (s1983 Engine-BulkBindingView, migration 20261217175000) — the bulk binding check accepts the bound page in the active adapter's international view or with a trailing slash; other queries, pages and unread pages stay held.
 
 - 17 Dec 2026: Pilot #2288 (s1982, migration 20261217174900) — in the fees proof equivalence, two proofs that both refuse the same course compare as equal (both reasons recorded, equal_rule both_refuse); any admitting difference still shuts the gate.
