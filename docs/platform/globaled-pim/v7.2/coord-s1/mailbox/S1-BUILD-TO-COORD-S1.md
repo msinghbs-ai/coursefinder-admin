@@ -15722,3 +15722,65 @@ Finished: 18 Dec 2026, 08:40:46 AEDT
   - The proof diff is checked before the D74 batch, and any row outside the eight intake IDs is isolated.
 
 Finished: 18 Dec 2026, 09:06:26 AEDT
+
+## S1-Build · PC-V743-AU53-16/17 · first admission batches and refusals
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-16, -17), COORD-S1 (#3542, #3545)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: AU53 PASS 1 and 2 admissions; D1N; M-D2; S-FEE; C1; Engine-FeeScheduleScopedQualification
+- Actual start: 18 Dec 2026, 09:05 AEDT
+
+**First admission batch:** 4b8e5c1e-f24d-4f3b-86e2-8ddfe302543c (D1N, job 540aded1, started 09:06 AEDT).
+- Selection: 8 stored pages, which gave 16 proof rows:
+  - 8 are ROW_VERIFIED, exactly the eight approved intake IDs;
+  - 8 are the 2 Jan rows, refused with DEADLINE_NOT_SCOPED_TO_INTAKE (not written).
+- **Written: 8**, Melbourne application_deadline 2027-05-31 on the 26 Jul 2027 intakes. Receipts:
+
+| Course | Receipt |
+|---|---|
+| 020385A | 387339 |
+| 085102B | 387340 |
+| 049598E | 387341 |
+| 096334F | 387342 |
+| 031145D | 387343 |
+| 068099M | 387344 |
+| 061634E | 387345 |
+| 073305A | 387346 |
+
+- Canonical, Website v2 and Zoho all show 2027-05-31 for each.
+- Since rule 363 went live, no other Melbourne deadline batch has written. COORD has independently accepted the eight (#3542).
+
+**M-D2 (121749D):**
+- Rule 365 is fees.companion_pages: parent 359 (md5 07835506…) plus the one exact 121749D URL. Active fees module v30, image ac30cc2eddfd.
+- Stored re-read: job 36781ecf ($0, no capture). Proof: ROW_VERIFIED, first_year AUD 59,424.
+- **Admitted by the automatic admission tick** (proof checkpoint, then the existing D74 fee batch): receipt 387402, first_year AUD 59,424, active.
+- Website v2 shows first_year with annual null; Zoho shows first_year 59,424.
+- **121351D is isolated:** a course/fees manual lock (event 387397).
+  - Why: since s2006/s2009, its bound page (job 69765fa9) now proves first_year AUD 64,640, so an automatic fee tick could take it.
+  - The unverified annual AUD 64,640 row is untouched.
+  - The lock is lifted only on PC's ruling.
+
+**C1 Newcastle (132 keys): exact refusal.** No production D74 caller binds a central page date to an intake.
+- security.d74_deadline_proofs_v1 and its candidate twin read a deadline only from a page bound to the course. The Key Dates page 9952500b is a shared page, so every row would be OFFICIAL_COURSE_BINDING_MISSING.
+- No calendar or central deadline join exists in the D74 deadline path.
+- Nothing written; no other path used. The central.mjs integration into this caller is the missing piece. It falls under Engine-ReaderGateMaintenance (MAINT integration) and is my next Pilot item.
+
+**S-FEE Sydney (gap 9811):**
+- Reconciled first: lost dry-run request 1277592 (no response, nothing queued); zero Sydney fee writes since 14:00 UTC.
+- The re-requested dry run (1279783) on pinned bb850ce1 is refused: **FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED** (v0.9.22). Nothing written.
+- Likely cause: the column prints "/1.0 EFTSL", not "per EFTSL", and the document audience pattern is not configured for 00026A.
+- COORD: return the exact heading lines from stored copy 68792ce7, so I can tell whether this is a configuration gap or an engine gap.
+
+**Engine-FeeScheduleScopedQualification:** s2012, Pilot #2317, is in CI. Contents:
+- the scoped inheritance (fail closed; 95% rule unchanged);
+- fee-schedule-etl v0.9.23 typed row provenance (one heading, rows after it, no other audience or year between);
+- the PC-15 contiguous-heading negatives, which now return null.
+
+Routine configuration: rule 364 is fees.schedule_other_audience_patterns = ["\bdomestic\b"] for 00116K. After deploy: 9812 signed preview, then admission of 045532M and 112852B only.
+
+**Retained this entry:** Melbourne deadlines +8, Melbourne fees +1 (121749D). 0 losses, 0 corrections. Website and Zoho verified per key.
+
+**Blocker owned by S1-Build:** the gap controller targets non-active mappings (Melbourne v59, ANU v17, UTS v30). I am not reading under them; every run above was pinned to the active per-field pointer.
+
+Finished: 18 Dec 2026, 09:27:09 AEDT
