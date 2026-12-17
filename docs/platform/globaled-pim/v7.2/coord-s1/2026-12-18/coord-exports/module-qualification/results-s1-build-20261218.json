@@ -1,0 +1,1210 @@
+[
+ {
+  "module": "repair",
+  "id": "031145D",
+  "split": "train",
+  "category": "reader_with_narrow_literal",
+  "expected": [
+   "2|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "049598E",
+  "split": "train",
+  "category": "reader_with_narrow_literal",
+  "expected": [
+   "2|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "061634E",
+  "split": "train",
+  "category": "reader_with_narrow_literal",
+  "expected": [
+   "2|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "068099M",
+  "split": "train",
+  "category": "reader_with_narrow_literal",
+  "expected": [
+   "2|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "096334F",
+  "split": "validation",
+  "category": "reader_with_narrow_literal",
+  "expected": [
+   "2|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "085102B",
+  "split": "validation",
+  "category": "reader_with_narrow_literal",
+  "expected": [
+   "2|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "073305A",
+  "split": "validation",
+  "category": "reader_with_narrow_literal",
+  "expected": [
+   "2|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "020385A",
+  "split": "validation",
+  "category": "reader_with_narrow_literal",
+  "expected": [
+   "2|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": "source match only; D74 keeps OFFICIAL_COURSE_BINDING_MISSING"
+ },
+ {
+  "module": "repair",
+  "id": "085948M-prev",
+  "split": "validation",
+  "category": "reader_with_narrow_literal",
+  "expected": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": "July already retained (FIELD_ALREADY_FILLED); Feb has no Feb 2027 intake"
+ },
+ {
+  "module": "repair",
+  "id": "023190K-prev",
+  "split": "validation",
+  "category": "reader_with_narrow_literal",
+  "expected": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": "July already retained"
+ },
+ {
+  "module": "repair",
+  "id": "neg-feb-close",
+  "split": "negative",
+  "category": "reader_with_narrow_literal",
+  "expected": [],
+  "actual": [],
+  "pass": true,
+  "note": "broad phrase would read a February round"
+ },
+ {
+  "module": "repair",
+  "id": "neg-domestic-page",
+  "split": "negative",
+  "category": "reader_with_narrow_literal",
+  "expected": [],
+  "actual": [],
+  "pass": true,
+  "note": "domestic view: CSP and Australian full fee rounds"
+ },
+ {
+  "module": "repair",
+  "id": "neg-late-window",
+  "split": "negative",
+  "category": "reader_with_narrow_literal",
+  "expected": [],
+  "actual": [],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "neg-domestic-fee-type",
+  "split": "negative",
+  "category": "reader_with_narrow_literal",
+  "expected": [],
+  "actual": [],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "neg-direct-round",
+  "split": "negative",
+  "category": "reader_with_narrow_literal",
+  "expected": [],
+  "actual": [],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "neg-wrong-year",
+  "split": "negative",
+  "category": "reader_with_narrow_literal",
+  "expected": [],
+  "actual": [],
+  "pass": true,
+  "note": "096348M: March 2028 start; no intake year"
+ },
+ {
+  "module": "repair",
+  "id": "neg-summer-january",
+  "split": "negative",
+  "category": "reader_with_narrow_literal",
+  "expected": [],
+  "actual": [],
+  "pass": true,
+  "note": "January exception (094596M family) kept separate"
+ },
+ {
+  "module": "repair",
+  "id": "031145D/broad",
+  "split": "train",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "049598E/broad",
+  "split": "train",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "061634E/broad",
+  "split": "train",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "068099M/broad",
+  "split": "train",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "096334F/broad",
+  "split": "validation",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "085102B/broad",
+  "split": "validation",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "073305A/broad",
+  "split": "validation",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "020385A/broad",
+  "split": "validation",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "085948M-prev/broad",
+  "split": "validation",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "023190K-prev/broad",
+  "split": "validation",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "actual": [
+   "2|February|2027|2027-01-02",
+   "3|July|2027|2027-05-31"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "neg-feb-close/broad",
+  "split": "negative",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [
+   "2|February|2027|2027-01-02"
+  ],
+  "actual": [
+   "2|February|2027|2027-01-02"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "neg-domestic-page/broad",
+  "split": "negative",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [],
+  "actual": [],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "neg-late-window/broad",
+  "split": "negative",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [],
+  "actual": [],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "neg-domestic-fee-type/broad",
+  "split": "negative",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [],
+  "actual": [],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "neg-direct-round/broad",
+  "split": "negative",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [],
+  "actual": [],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "neg-wrong-year/broad",
+  "split": "negative",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [],
+  "actual": [],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "neg-summer-january/broad",
+  "split": "negative",
+  "category": "reader_with_broad_literal_must_differ_only_on_negatives",
+  "expected": [],
+  "actual": [],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "proposeRepair-narrow",
+  "split": "all",
+  "category": "draft",
+  "expected": {
+   "hold": null,
+   "append": "- applications close",
+   "recovered": [
+    "031145D",
+    "049598E",
+    "061634E",
+    "068099M",
+    "096334F",
+    "085102B",
+    "073305A",
+    "020385A"
+   ]
+  },
+  "actual": {
+   "hold": null,
+   "append": "- applications close",
+   "recovered": [
+    "031145D",
+    "049598E",
+    "061634E",
+    "068099M",
+    "096334F",
+    "085102B",
+    "073305A",
+    "020385A"
+   ]
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "proposeRepair-broad-only",
+  "split": "all",
+  "category": "regression",
+  "expected": "regression_or_incomplete",
+  "actual": "regression_or_incomplete",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "proposeRepair-narrow-without-prev",
+  "split": "all",
+  "category": "draft",
+  "expected": {
+   "hold": null,
+   "append": "- applications close",
+   "recovered": [
+    "031145D",
+    "049598E",
+    "061634E",
+    "068099M",
+    "096334F",
+    "085102B",
+    "073305A",
+    "020385A"
+   ]
+  },
+  "actual": {
+   "hold": null,
+   "append": "- applications close",
+   "recovered": [
+    "031145D",
+    "049598E",
+    "061634E",
+    "068099M",
+    "096334F",
+    "085102B",
+    "073305A",
+    "020385A"
+   ]
+  },
+  "pass": true,
+  "note": "module accepts only empty-or-equal baselines"
+ },
+ {
+  "module": "repair",
+  "id": "proposeRepair-broad-only-without-prev",
+  "split": "all",
+  "category": "regression",
+  "expected": "regression_or_incomplete",
+  "actual": "regression_or_incomplete",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "repair",
+  "id": "self-certification",
+  "split": "all",
+  "category": "independence",
+  "expected": "invalid_panel",
+  "actual": "invalid_panel",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "central",
+  "id": "045532M",
+  "split": "train",
+  "category": "positive",
+  "expected": {
+   "amount": 13000,
+   "period": "semester",
+   "currency": "AUD",
+   "id": "c929065c-dcc4-46de-bf76-ebe6401ecb57"
+  },
+  "actual": {
+   "amount": 13000,
+   "period": "semester",
+   "currency": "AUD",
+   "id": "c929065c-dcc4-46de-bf76-ebe6401ecb57"
+  },
+  "pass": true,
+  "note": "never annualised; standard 4-subject load"
+ },
+ {
+  "module": "central",
+  "id": "112852B",
+  "split": "validation",
+  "category": "positive",
+  "expected": {
+   "amount": 13000,
+   "period": "semester",
+   "currency": "AUD",
+   "id": "c929065c-dcc4-46de-bf76-ebe6401ecb57"
+  },
+  "actual": {
+   "amount": 13000,
+   "period": "semester",
+   "currency": "AUD",
+   "id": "c929065c-dcc4-46de-bf76-ebe6401ecb57"
+  },
+  "pass": true,
+  "note": "same row prints both codes"
+ },
+ {
+  "module": "central",
+  "id": "pro-rata-3-subjects",
+  "split": "negative",
+  "category": "ambiguous_fee_period",
+  "expected": {
+   "hold": "conflicting_values"
+  },
+  "actual": {
+   "hold": "conflicting_values"
+  },
+  "pass": true,
+  "note": "load variant must not be chosen silently"
+ },
+ {
+  "module": "central",
+  "id": "annual-request",
+  "split": "negative",
+  "category": "ambiguous_fee_period",
+  "expected": {
+   "hold": "pinned_source_unavailable"
+  },
+  "actual": {
+   "hold": "pinned_source_unavailable"
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "central",
+  "id": "domestic-row",
+  "split": "negative",
+  "category": "domestic_variation",
+  "expected": {
+   "hold": "pinned_source_unavailable"
+  },
+  "actual": {
+   "hold": "pinned_source_unavailable"
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "central",
+  "id": "year-2026",
+  "split": "negative",
+  "category": "incorrect_year",
+  "expected": {
+   "hold": "pinned_source_unavailable"
+  },
+  "actual": {
+   "hold": "pinned_source_unavailable"
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "central",
+  "id": "wrong-code",
+  "split": "negative",
+  "category": "incorrect_identity",
+  "expected": {
+   "hold": "pinned_source_unavailable"
+  },
+  "actual": {
+   "hold": "pinned_source_unavailable"
+  },
+  "pass": true,
+  "note": "GD-COMMGT prints no CRICOS in Table 3"
+ },
+ {
+  "module": "central",
+  "id": "gd-commgt-no-cricos",
+  "split": "negative",
+  "category": "restricted_eligibility",
+  "expected": {
+   "hold": "pinned_source_unavailable"
+  },
+  "actual": {
+   "hold": "pinned_source_unavailable"
+  },
+  "pass": true,
+  "note": "row CRICOS is \"-\"; never bind by title from a central table"
+ },
+ {
+  "module": "central",
+  "id": "conflicting-hash",
+  "split": "negative",
+  "category": "conflicting_central_evidence",
+  "expected": {
+   "hold": "conflicting_evidence"
+  },
+  "actual": {
+   "hold": "conflicting_evidence"
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "central",
+  "id": "pinned-elsewhere",
+  "split": "negative",
+  "category": "pinned_source",
+  "expected": {
+   "hold": "pinned_source_unavailable"
+  },
+  "actual": {
+   "hold": "pinned_source_unavailable"
+  },
+  "pass": true,
+  "note": "text copy of 6 Dec is not the pinned PDF"
+ },
+ {
+  "module": "central",
+  "id": "missing-target",
+  "split": "negative",
+  "category": "missing_target",
+  "expected": {
+   "hold": "incomplete_scope"
+  },
+  "actual": {
+   "hold": "incomplete_scope"
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "central",
+  "id": "uncertain-receipt",
+  "split": "negative",
+  "category": "duplicate_or_uncertain_receipt",
+  "expected": {
+   "hold": "reconcile_receipt"
+  },
+  "actual": {
+   "hold": "reconcile_receipt"
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "central",
+  "id": "already-applied",
+  "split": "negative",
+  "category": "duplicate_or_uncertain_receipt",
+  "expected": {
+   "hold": "reconcile_receipt"
+  },
+  "actual": {
+   "hold": "reconcile_receipt"
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "central",
+  "id": "conditional",
+  "split": "negative",
+  "category": "conditional_intake",
+  "expected": {
+   "hold": "protected_or_exception"
+  },
+  "actual": {
+   "hold": "protected_or_exception"
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "central",
+  "id": "056961K-duplicate-row",
+  "split": "negative",
+  "category": "conflicting_central_evidence",
+  "expected": {
+   "hold": "conflicting_values"
+  },
+  "actual": {
+   "hold": "conflicting_values"
+  },
+  "pass": true,
+  "note": "same CRICOS printed twice with different amounts"
+ },
+ {
+  "module": "central",
+  "id": "095994M-two-courses",
+  "split": "negative",
+  "category": "incorrect_identity",
+  "expected": {
+   "hold": "conflicting_values"
+  },
+  "actual": {
+   "hold": "conflicting_values"
+  },
+  "pass": true,
+  "note": "one CRICOS on two different courses"
+ },
+ {
+  "module": "central",
+  "id": "uon-s2-unproved-start",
+  "split": "negative",
+  "category": "unsupported_commencement",
+  "expected": {
+   "hold": "course_start_unproved"
+  },
+  "actual": {
+   "hold": "course_start_unproved"
+  },
+  "pass": true,
+  "note": "international section prints Semester 1 only"
+ },
+ {
+  "module": "passes",
+  "id": "fresh-key",
+  "split": "train",
+  "category": "positive",
+  "expected": {
+   "action": "read_stored",
+   "reason": null,
+   "pass": 1
+  },
+  "actual": {
+   "action": "read_stored",
+   "reason": null,
+   "pass": 1
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "passes",
+  "id": "image-mismatch",
+  "split": "negative",
+  "category": "attestation",
+  "expected": {
+   "action": "hold",
+   "reason": "image_mismatch",
+   "pass": null
+  },
+  "actual": {
+   "action": "hold",
+   "reason": "image_mismatch",
+   "pass": null
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "passes",
+  "id": "uncertain-receipt",
+  "split": "negative",
+  "category": "duplicate_or_uncertain_receipt",
+  "expected": {
+   "action": "hold",
+   "reason": "reconcile_receipt",
+   "pass": null
+  },
+  "actual": {
+   "action": "hold",
+   "reason": "reconcile_receipt",
+   "pass": null
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "passes",
+  "id": "legacy-old-digest-equal",
+  "split": "negative",
+  "category": "previously_successful",
+  "expected": {
+   "action": "hold",
+   "reason": "baseline_only",
+   "pass": null
+  },
+  "actual": {
+   "action": "hold",
+   "reason": "baseline_only",
+   "pass": null
+  },
+  "pass": true,
+  "note": "PC-09: must seed baseline, not read"
+ },
+ {
+  "module": "passes",
+  "id": "legacy-old-digest-unknown",
+  "split": "negative",
+  "category": "previously_successful",
+  "expected": {
+   "action": "hold",
+   "reason": "await_comparable_evidence",
+   "pass": null
+  },
+  "actual": {
+   "action": "hold",
+   "reason": "await_comparable_evidence",
+   "pass": null
+  },
+  "pass": true,
+  "note": "PC-09"
+ },
+ {
+  "module": "passes",
+  "id": "legacy-no-digest-equal",
+  "split": "validation",
+  "category": "previously_successful",
+  "expected": {
+   "action": "hold",
+   "reason": "baseline_only",
+   "pass": null
+  },
+  "actual": {
+   "action": "hold",
+   "reason": "baseline_only",
+   "pass": null
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "passes",
+  "id": "alternate-domestic-view",
+  "split": "negative",
+  "category": "domestic_variation",
+  "expected": {
+   "action": "hold",
+   "reason": "no_qualified_draft",
+   "pass": null
+  },
+  "actual": {
+   "action": "hold",
+   "reason": "no_qualified_draft",
+   "pass": null
+  },
+  "pass": true,
+  "note": "PC-09: a domestic alternate must never be pass 2"
+ },
+ {
+  "module": "passes",
+  "id": "alternate-conditional",
+  "split": "negative",
+  "category": "conditional_intake",
+  "expected": {
+   "action": "hold",
+   "reason": "no_qualified_draft",
+   "pass": null
+  },
+  "actual": {
+   "action": "hold",
+   "reason": "no_qualified_draft",
+   "pass": null
+  },
+  "pass": true,
+  "note": "PC-09"
+ },
+ {
+  "module": "passes",
+  "id": "alternate-protected",
+  "split": "validation",
+  "category": "protected",
+  "expected": {
+   "action": "hold",
+   "reason": "no_qualified_draft",
+   "pass": null
+  },
+  "actual": {
+   "action": "hold",
+   "reason": "no_qualified_draft",
+   "pass": null
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "passes",
+  "id": "candidate-verify",
+  "split": "validation",
+  "category": "previously_successful",
+  "expected": {
+   "action": "verify_existing_candidate",
+   "reason": null,
+   "pass": null
+  },
+  "actual": {
+   "action": "verify_existing_candidate",
+   "reason": null,
+   "pass": null
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "passes",
+  "id": "duplicate-window",
+  "split": "negative",
+  "category": "duplicate_or_uncertain_receipt",
+  "expected": [
+   "duplicate_key",
+   "duplicate_key",
+   "read_stored"
+  ],
+  "actual": [
+   "duplicate_key",
+   "duplicate_key",
+   "read_stored"
+  ],
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "bulk",
+  "id": "deadline-first-fill",
+  "split": "train",
+  "category": "positive",
+  "expected": {
+   "ok": true,
+   "counts": {
+    "firstFills": 1,
+    "completions": 0,
+    "corrections": 0,
+    "published": 1,
+    "unchanged": 0,
+    "protected": 0,
+    "failed": 0
+   },
+   "reasons": []
+  },
+  "actual": {
+   "ok": true,
+   "counts": {
+    "firstFills": 1,
+    "completions": 0,
+    "corrections": 0,
+    "published": 1,
+    "unchanged": 0,
+    "protected": 0,
+    "failed": 0
+   },
+   "reasons": []
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "bulk",
+  "id": "ielts-band-completion",
+  "split": "validation",
+  "category": "positive",
+  "expected": {
+   "ok": true,
+   "counts": {
+    "firstFills": 0,
+    "completions": 1,
+    "corrections": 0,
+    "published": 1,
+    "unchanged": 0,
+    "protected": 0,
+    "failed": 0
+   },
+   "reasons": []
+  },
+  "actual": {
+   "ok": true,
+   "counts": {
+    "firstFills": 0,
+    "completions": 1,
+    "corrections": 0,
+    "published": 1,
+    "unchanged": 0,
+    "protected": 0,
+    "failed": 0
+   },
+   "reasons": []
+  },
+  "pass": true,
+  "note": "counted as a completion, not a first fill"
+ },
+ {
+  "module": "bulk",
+  "id": "ielts-exclusion",
+  "split": "validation",
+  "category": "protected",
+  "expected": {
+   "ok": true,
+   "counts": {
+    "firstFills": 0,
+    "completions": 0,
+    "corrections": 0,
+    "published": 0,
+    "unchanged": 0,
+    "protected": 1,
+    "failed": 0
+   },
+   "reasons": []
+  },
+  "actual": {
+   "ok": true,
+   "counts": {
+    "firstFills": 0,
+    "completions": 0,
+    "corrections": 0,
+    "published": 0,
+    "unchanged": 0,
+    "protected": 1,
+    "failed": 0
+   },
+   "reasons": []
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "bulk",
+  "id": "manifest-key-without-target",
+  "split": "negative",
+  "category": "missing_target",
+  "expected": {
+   "ok": false,
+   "counts": null,
+   "reasons": [
+    "target_required"
+   ]
+  },
+  "actual": {
+   "ok": false,
+   "counts": null,
+   "reasons": [
+    "target_required"
+   ]
+  },
+  "pass": true,
+  "note": "PC-09: every manifest key needs a target or explicit disposition"
+ },
+ {
+  "module": "bulk",
+  "id": "lost-component",
+  "split": "negative",
+  "category": "loss",
+  "expected": {
+   "ok": false,
+   "counts": null,
+   "reasons": [
+    "component_lost"
+   ]
+  },
+  "actual": {
+   "ok": false,
+   "counts": null,
+   "reasons": [
+    "component_lost"
+   ]
+  },
+  "pass": true,
+  "note": "PC-09: a lost band is a loss, not a correction"
+ },
+ {
+  "module": "bulk",
+  "id": "ledger-recheck-not-a-gain",
+  "split": "negative",
+  "category": "duplicate_or_uncertain_receipt",
+  "expected": {
+   "ok": false,
+   "counts": null,
+   "reasons": [
+    "missing_receipt"
+   ]
+  },
+  "actual": {
+   "ok": false,
+   "counts": null,
+   "reasons": [
+    "missing_receipt"
+   ]
+  },
+  "pass": true,
+  "note": "receipt time, never ledger re-check time"
+ },
+ {
+  "module": "bulk",
+  "id": "wrong-intake-target",
+  "split": "negative",
+  "category": "incorrect_identity",
+  "expected": {
+   "ok": false,
+   "counts": null,
+   "reasons": [
+    "target_mismatch"
+   ]
+  },
+  "actual": {
+   "ok": false,
+   "counts": null,
+   "reasons": [
+    "target_mismatch"
+   ]
+  },
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "templates",
+  "id": "scope-required",
+  "split": "negative",
+  "category": "missing_target",
+  "expected": "missing_scope",
+  "actual": "missing_scope",
+  "pass": true,
+  "note": ""
+ },
+ {
+  "module": "templates",
+  "id": "hint-only",
+  "split": "validation",
+  "category": "positive",
+  "expected": "hint_only",
+  "actual": "hint_only",
+  "pass": true,
+  "note": ""
+ }
+]

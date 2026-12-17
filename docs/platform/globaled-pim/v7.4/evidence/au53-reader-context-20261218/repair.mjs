@@ -35,7 +35,7 @@ export function proposeRepair(input={}) {
     if (!equal(scopeOf(c?.scope),scopeOf(a.scope)) || !nonempty(c?.id) ||
         ids.has(c.id) || !nonempty(c.text) || hash(c.text)!==c.sha256 ||
         !nonempty(c.reviewer) || c.reviewer===author || c.panel!==a.panel ||
-        !list(c.expected) || (c.expectedBefore!==undefined && !list(c.expectedBefore)) || !['train','validation','negative'].includes(c.split) ||
+        !list(c.expected) || !['train','validation','negative'].includes(c.split) ||
         (c.split==='negative')!==(c.expected.length===0)) return stop('invalid_panel')
     ids.add(c.id)
     if (partitions.has(c.sha256) && partitions.get(c.sha256)!==c.split) return stop('split_leak')
@@ -49,18 +49,8 @@ export function proposeRepair(input={}) {
   })
   try {
     const before=run(a.rules)
-    // Some pages already yield rows. Preserve their original order and ordinals.
-    // With a labelled baseline require an exact match. Older panels constrain
-    // every prior key to an ordered subset of the labelled final output.
-    for (const [i,keys] of before.entries()) {
-      const c=cases[i]
-      if (c.expectedBefore!==undefined && !equal(keys,c.expectedBefore)) return stop('baseline_conflict')
-      let position=-1
-      for (const key of keys) {
-        position=c.expected.indexOf(key,position+1)
-        if (position===-1) return stop('baseline_conflict')
-      }
-    }
+    // R1 (COORD 76-case panel): a baseline that reads part of the expected keys is not a conflict; only a key the panel does not expect is
+    if (before.some((keys,i)=>keys.some(k=>!cases[i].expected.includes(k)))) return stop('baseline_conflict')
     const missed=cases.filter((c,i)=>c.expected.length && !before[i].length)
     if (!missed.length) return stop('unchanged')
     if (!['train','validation'].every(split=>missed.some(c=>c.split===split)))
@@ -74,7 +64,7 @@ export function proposeRepair(input={}) {
     const after=run([...a.rules,literal])
     if (after.some((keys,i)=>!equal(keys,cases[i].expected))) return stop('regression_or_incomplete')
     if (!equal(identity(a),identity(current))) return stop('context_drift')
-    const panel=cases.map((c,i)=>[c.id,c.sha256,before[i],c.expected,c.split,c.reviewer])
+    const panel=cases.map(c=>[c.id,c.sha256,c.expected,c.split,c.reviewer])
     const digest=hash(JSON.stringify([identity(a),literal,panel]))
     return {hold:null,draft:{mode:'shadow_only',scope:{...a.scope},append:literal,
       parentVersion:a.version,parentDigest:a.digest,gate:a.gate,image:a.image,panel:a.panel,

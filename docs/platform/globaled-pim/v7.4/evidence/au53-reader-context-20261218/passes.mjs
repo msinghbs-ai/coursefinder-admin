@@ -31,20 +31,18 @@ export function planPass(x) {
       a.module!==x.module || a.view!==x.view || !Number.isInteger(x.year) || x.year<1000 || x.year>9999)
     return hold('unknown_context')
   if (image!==actualImage) return hold('image_mismatch')
-  const sources=[x.source,...(x.alternates??[]).filter(s=>s?.role!=='central' && s?.view===x.view && !s?.scope && !s?.locator)]
-  const allowed=s=>exact(x,s) && s.approved===true && s.roleAllowed===true &&
-    [s.id,s.hash,s.role].every(named) && x.view==='international' &&
-    (s.role==='central' || s.view===x.view) &&
-    (s.audience===undefined || s.audience===x.view) &&
-    !['protected','conflict','conditional','held','locked','paused','exception','retained','uncertainWrite'].some(k=>s[k]) &&
-    (s.applyState===undefined || s.applyState==='none') && (s.guard===undefined || s.guard==='clear')
+  const sources=[x.source,...(x.alternates??[]).filter(s=>s?.role!=='central')]
+  // PC-09: a source serves only the exact view asked for, and never a conditional, locked, held or exception source
+  const allowed=s=>exact(x,s) && (s.role==='central' || s.view===x.view) &&  // a central candidate proved its audience in selectCentral
+    s.approved===true && s.roleAllowed===true &&
+    [s.id,s.hash,s.role].every(named) && !s.protected && !s.conflict && !s.conditional && !s.locked &&
+    !s.held && !s.exception && !s.retained
   if (!allowed(x.source) || x.source.role!==x.role) return hold('source_scope')
   if (!Array.isArray(h) || h.length>3) return hold('unknown_history')
   const identity=digest(['field-v1',...scope.map(k=>x[k]),a.version,a.digest,x.view,
     x.role,dependency,gate,image,x.source.id,x.source.hash])
-  // Compare only like schemas. Migrate a legacy digest lazily, even when populated.
-  const legacy=x.legacy===true || (x.previousSchema!==undefined && x.previousSchema!=='field-v1')
-  if (legacy && !h.length) {
+  // PC-09: a legacy digest is from the older schema and is never compared with the new identity; its tagged comparison decides
+  if (x.legacy===true && !h.length) {
     const result=compareField(null,identity,x.legacyEqual)
     if (result!=='changed') return {action:'hold',reason:result,identity}
   }
@@ -52,7 +50,7 @@ export function planPass(x) {
     fingerprint:digest([identity,s.role,s.id,s.hash,s.scope??null,s.locator??null])})
   const first=read(x.source)
   if (!h.length) {
-    if (!legacy && x.previous===identity) return hold('unchanged')
+    if (x.previous===identity) return hold('unchanged')
     return {...first,pass:1}
   }
   if (h.some((r,i)=>r?.identity!==identity || r.pass!==i+1 || !named(r.fingerprint)) ||

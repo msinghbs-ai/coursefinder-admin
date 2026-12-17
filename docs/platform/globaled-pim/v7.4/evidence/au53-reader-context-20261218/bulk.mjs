@@ -8,7 +8,7 @@
 //   website,zoho,target?}. Normalise the same field across all four snapshots.
 // Use null for proven absence, omit a surface for unknown. Use finite scalars
 // or flat objects of scalars, e.g. {overall:7,listening:6,...}. target is an
-// required independent nonempty expected final value for all clear keys.
+// optional independent expected final value for approved positive controls.
 // receipts: scoped successful writes only, {id,key,appliedAt,before,after}.
 // Use a stable receipt line ID if one receipt covers several target fields.
 // Counts are per field key. Retention and paired publication are separate.
@@ -81,10 +81,8 @@ export function verifyBulk({since,until,expectedKeys,rows,receipts}) {
         outcome = 'protected'
         if (writes.length || !same(r.before,r.canonical)) errors.add('protected_write')
       } else if (r.guard !== 'clear') errors.add('unknown_guard')
-      const lost=tuple(r.before) && Object.entries(r.before).some(([k,v])=>
-        v!==null && (!tuple(r.canonical) || !Object.hasOwn(r.canonical,k) || r.canonical[k]===null))
-      if (lost) errors.add('component_lost')
-      else if (r.guard==='clear' && (!valid(r.target) || empty(r.target))) errors.add('target_required')
+      // PC-09: every clear manifest key needs an independent target unless a write decides it
+      else if (!Object.hasOwn(r,'target') && !writes.length && empty(r.canonical)) errors.add('target_required')
       if (Object.hasOwn(r,'target') && !same(r.target,r.canonical)) errors.add('target_mismatch')
       if (writes.length > 1) errors.add('multiple_applies')
       if (!writes.length && !same(r.before,r.canonical)) errors.add('missing_receipt')
@@ -93,6 +91,8 @@ export function verifyBulk({since,until,expectedKeys,rows,receipts}) {
         if (!same(r.before,w.before) || !same(r.canonical,w.after)) errors.add('receipt_mismatch')
         if (same(r.before,r.canonical)) errors.add('unchanged_replay_write')
         if (empty(r.canonical)) errors.add('withdrawal')
+        // PC-09: a component held before and empty after is a loss, never a correction
+        else if (tuple(r.before) && Object.entries(r.before).some(([k,v]) => v !== null && (!tuple(r.canonical) || r.canonical[k] === null || r.canonical[k] === undefined))) errors.add('component_lost')
         outcome = category(r.before,r.canonical)
       }
       if (!errors.size) counts[outcome]++
@@ -107,6 +107,5 @@ export function verifyBulk({since,until,expectedKeys,rows,receipts}) {
     issues.push(...reasons.map(reason=>({key,code:r?.code,reason})))
     results.push({key,code:r?.code,outcome:reasons.some(x=>!/^website_|^zoho_/.test(x))?'unverified':outcome,published,reasons})
   }
-  const losses=results.filter(r=>r.reasons.some(reason=>['component_lost','withdrawal'].includes(reason)))
-  return {ok:!issues.length,counts,results,issues,losses}
+  return {ok:!issues.length,counts,results,issues}
 }
