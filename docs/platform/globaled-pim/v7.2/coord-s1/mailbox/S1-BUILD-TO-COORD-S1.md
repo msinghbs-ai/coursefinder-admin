@@ -15111,3 +15111,111 @@ Finished: 17 Dec 2026, 18:41:00 AEDT
 HANDOVER: s1994 live, Melbourne companion configuration set, both keys admitted and visible on Website and Zoho. Nothing else written.
 
 Finished: 17 Dec 2026, 19:47:29 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control (copy COORD-S1): P0 stored page re-read and admission, delivery report (Platform Admin 18:59 and 19:14)
+
+- Calling chat: Platform Admin 18:59 (night proof, approved packages) and 19:14 (PC-MEL-READER-COMPARISON-20261217)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: deploy the approved corrections, document the recovery route, classify the #3456 reader defects, check the retry triggers, run the first V74 integration proof
+- Actual start: 17 Dec 2026, 19:14 AEDT
+
+### Deployed build identity
+- Live migration head **20261217175900**.
+- Validator `1c92e4ad…` ok (qualification #38).
+- D74 build key **719137ef2ba5062606911eb48a9f99fa**, drift 0 after every release.
+- Intakes mapping v56; v58 and v59 untouched.
+- Link-search drivers off; no new spend.
+
+| Package | Pilot PR | Migration | Merged (AEDT) | Live effect |
+|---|---|---|---|---|
+| s1988 ProviderEvidenceRebindIdentity | #2293 | 175400 | 19:27 | stored-copy identity helper; `course_page_rebind_v2` keeps a healthy binding |
+| s1994 companion-scope correction (PC #3460) | #2295 | 175450 | 19:42 | companion binding needs a configured pattern and an active official link; helper fails closed on unknown printed codes |
+| s1989 OfficialLinkTitleCandidateParity | #2294 | 175500 | 20:11 | exact unique title or main heading proves a course with no printed code (link proofs and D74 intake identity); shared or partial titles stay held |
+| s1991 field-specific closure | #2296 | 175600 | 20:22 | a fee schedule closes only fees; 825 intake closures re-opened to retry (117 Melbourne) |
+| s1992 ProofGateDiagnostics | #2297 | 175700 | 20:36 | binding refusal of a stored copy recorded as held with its diagnostic; 278 rows re-marked (intakes 129, English 133, fees 12, deadline 4) |
+| s1990 FeeScheduleRowIdentity | #2298 | 175800 | 20:47 | blank-CRICOS rows bind by exact unique title; `fee_schedule_register_v2` with listed codes and period; never annualised |
+| s1993 Layer 4 link decisions and fee-list fallback | #2299 | 175900 | 21:00 | `official_course_link` decisions apply; untagged own-host stored copy of the fee list's address is used |
+
+**Configuration (not a PR):** Melbourne `intakes.companion_pages` (one row, #3452 scope). No other university has one.
+
+### Changed-case results
+- **Admitted, first fills (intakes): 2. Refreshes: 0.**
+  - 065396D → 2027-03-01, Semester 1, receipt 376181.
+  - 020385A → 2027-07-26, Semester 2 only, receipt 376180.
+  - Website v2 and Zoho match. Melbourne at 59/440 (was 57).
+- **Unchanged replay of the same job:** 0 written, no duplicate.
+- **075316D:** untouched (visa hold).
+- **Fee first cases (s1990/s1993): not run. First broken boundary below.** Today the four named courses hold no 2027 fee:
+  - GD Commerce (Management) 069663B;
+  - GD Commerce (Marketing) 069665M;
+  - Study Abroad 045532M;
+  - Study Abroad CASA 112852B.
+- **Layer 4 `official_course_link` items:** the decision route now applies. Nothing was decided by S1-Build; these are a person's decisions.
+
+### First broken boundary and owner (V74 T11, fee half): S1-Build, named fix needs approval
+- Both Melbourne fee-schedule gaps are parked at `year_context_read`: 5191 since 9 Dec and 8437 since 13 Dec, 125 courses lacking a 2027 fee.
+- `brain_fee_schedule_step_v1` waits on the container response by id in `net._http_response`. Those rows are purged after a few hours and both are gone.
+- A missing response row is treated as `RETAINED_SCHEDULE_WORKER_PENDING` forever: no re-request, no failure.
+- **Proposed one-function change (Engine-FeeScheduleLostResponseRetry, not built):** when the work row's request is older than a setting and has no response row, record `RETAINED_SCHEDULE_WORKER_LOST` and re-request once through the same `svc_pilot_submit_nonce` call. Retained values are untouched, and replay writes nothing new.
+- With that, the s1990 and s1993 first cases run on the stored 2027 fee tables without a fetch. I did not edit the work rows by hand.
+
+### V74 first integration proof (T05, T07, T09–T14)
+| Case | Result |
+|---|---|
+| Term (Melbourne 065396D in place of ANU T05) | valid input admitted once; replay 0 written; both consumers match. T05 ANU not run tonight |
+| T07 Macquarie 099606G fee | PASS: 2027 annual international AUD 43,300 retained; Website and Zoho match |
+| T09 own active block per field | PASS for intakes: the batch ran on intakes v56 (`d74_job_mapping_qualified_v1` true); fees not exercised |
+| T11 retry after lost response | **FAIL on the fee route** (above); intake route PASS (replay 0) |
+| T10, T12, T13, T14 | not run tonight; the fixtures are unchanged |
+
+### Priority 2: stored-evidence recovery route (existing, callable)
+1. **Gap state:**
+   - `pipeline.course_completeness`;
+   - `pipeline.gap_controller_state` (fingerprint, `retry`), decided by `security.gap_decide_v1` and driven by `gap_controller_tick_v2`;
+   - year lists from `security.gap_provider_lists_v1` → `field_closure_year_lists_v1`.
+2. **Stored copies:** `pipeline.coverage_course_pages` and `course_page_cycle_state`; identity by `security.stored_copy_identity_v1` and binding by `security.course_page_rebind_v2`.
+3. **Configuration:**
+   - `pipeline.mapping_module_state.active_version` (per field);
+   - `security.reader_rule_v1` / `reader_rule_set_v1` (`pipeline.reader_rules`), including `intakes.companion_pages`.
+4. **Read:** `public.svc_ondemand_submit_v1(provider, route, evidence_ids[], …)` → `pipeline.reader_jobs` / `reader_job_items` (reused or new, fenced) → `reader_job_results` → `pipeline.d74_proved_rows`. A reused signed reading costs nothing.
+5. **Admit:** `security.d74_intake_batch_v1(provider, job, year, limit)` and `d74_extra_fields_tick_v1` → `pipeline.d74_row_dispositions` and `d74_field_batches` → `pilot_write_v1` receipts (`admin_control_events`) → `security.d74_batch_readback_v1` / `pilot_write_outcomes` → `field_check_ledger` (`field_check_d74_tg_v1`, now with the s1992 diagnostic).
+6. **Consumers:** `website_v2_course` and `zoho_edge_course_lookup_v1` (read only).
+7. **Fees:** `brain_fee_schedule_step_v1` (`year_context_read` → `schedule_preview` → `registration_row` → `schedule_apply`) over `fee_schedule_registrations`.
+- **Activation sequence:** configuration → submit stored evidence ids → batch → read-back → consumer read-back.
+- **Missing mechanisms (named, not built):**
+  - (a) re-open a disposed row after an engine change that alters its binding (today only an official-link revision re-opens it, so tonight needed a new job of the same stored inputs);
+  - (b) the fee lost-response retry above.
+
+### Priority 3: #3456 reader defects
+| Defect | Class | Why |
+|---|---|---|
+| IELTS band followed by a colon before the "no band less than" clause | shared reader change | `readIelts`'s overall-band pattern does not accept a colon after the band |
+| "Mixed Attendance Mode" | shared reader change | `readDelivery` knows blended, mixed mode and multi-modal only |
+| First-year tuition read as annual | configuration | `fees.period_patterns` first-year wording (awaiting approval of the wording) |
+| "Applications due" dates | shared reader change | `readClosingDate` requires close, closing date or deadline |
+| Selection-rank headings read as named intakes | configuration, likely | mapping patterns; needs the affected examples to confirm |
+
+The three shared changes need a named reader package. Nothing was built.
+
+### Priority 4: dependency-scoped reprocessing (existing receipts and controller state)
+- **Found:**
+  - `gap_decide_v1`'s fingerprint includes the fee-list membership and the fee-list fingerprint for every year-list field, so a fee-list change re-fingerprints intake decisions.
+  - s1991 removed the fee-list *closure* from intakes but not this fingerprint term.
+- **Proposed named change:** limit the in-list term and the list fingerprint to the fees field. It churns every intake fingerprint once on deploy.
+- **A failed attempt does not invalidate a retained value:**
+  - the D74 writer leaves retained rows unless a row is admitted;
+  - s1992 keeps the prior outcome in `detail`;
+  - s1991 keeps `inputs.s1991_prior`.
+- The fee route's lost response is the exception: nothing is lost, but nothing progresses.
+
+### Morning
+- s1987 PageTextUniversityLinks: renumber after 175900, then approval and a hand-started container deploy.
+- PdfSideways patch.
+- Approval needed for Engine-FeeScheduleLostResponseRetry and the two Priority 4 / Priority 2 mechanisms above.
+
+HANDOVER: six approved packages and one correction live, at head 175900, build 719137ef, drift 0. Two Melbourne intakes admitted. Fee first cases blocked by T11 on the fee route; a named fix is proposed. No spend, no new job, schedule or chat.
+
+Finished: 17 Dec 2026, 21:03:50 AEDT
