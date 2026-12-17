@@ -11258,3 +11258,70 @@ Next destination: S1-Build (item 1, then the re-proof); SS-Programme-Control (Sy
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 12:33:16 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · The University of Newcastle 2027 readiness, and a coverage finding across 28 providers (next deliverable, Platform Admin 12:32)
+
+**Per-course file:** `2026-12-17/coord-exports/UON-2027-COURSE-READINESS.csv` (md5 `2b24ac7a…`, 457 rows). Each row has the identity state, the link outcome and the status of each field.
+
+**Newcastle in force:** fees v49 active; intakes v31 active; no golden fee pages; site list mapped 28 Nov (268 degree URLs); no-page trust **confirmed (5 of 5)**.
+
+| Link outcome | Courses |
+|---|---|
+| Linked to own page | 170 |
+| **Already confirmed not offered (no page), 27 Oct to 5 Nov, still active and counted** | **198** |
+| No current page: not in the degree list, CRICOS on no captured page | 43 |
+| Special or exit registration | 5 |
+| Reopened no-page decision | 4 |
+| Link is not a current degree page | 18 |
+| Superseded older CRICOS (the page prints the newer code) | 8 |
+| Linked page prints no CRICOS | 7 |
+| Link points at another course page | 4 |
+
+**Superseded pairs (8):**
+
+| Older code | Newer code on the page |
+|---|---|
+| 018786B | 111301H |
+| 098283G | 113848A |
+| 092849M | 111310G |
+| 098284F | 113849M |
+| 098285E | 113850G |
+| 032765A | 111375A |
+| 003693G | 111308A |
+| 096509K | 111378J |
+
+**Own pages (170): what is left.**
+
+| Field | Gap | State |
+|---|---|---|
+| Fees | 0 | All filled |
+| Closing dates | 168 | Absent on page |
+| Academic entry | 96 | Entry module not active |
+| Description | 31 | |
+| Delivery | 11 | |
+| Intakes | 8 | Absent on page: research and exit pages print no period |
+| English | 1 | |
+
+### Coverage finding (platform-wide)
+**`security.course_completeness_build_v1` ignores `course_no_page`, `field_check_ledger` and absent-on-page outcomes.**
+- **1,460 active international courses at 28 providers** have a confirmed no-page decision (`confirmed` or `confirmed_auto`). Each is still counted as missing every field: **13,842 missing values in total**.
+- The 3,352 closing-date absences S1-Build recorded today still count as missing too.
+
+The gap figures in every report are therefore inflated. The real remaining work is much smaller.
+
+**Two fixes:**
+1. **Engine (S1-Build, under the 12:32 standing approval; reporting only, no data change).**
+   - `course_completeness` counts a field as **accounted** when its latest outcome is absent on page or not offered.
+   - Confirmed no-page courses are reported separately, outside the active denominator.
+2. **Scope (Platform Admin).** Retire the 1,460 confirmed no-page courses from the international catalogue through the existing lifecycle route (as Decision E did for 435). This is a bulk withdrawal, so it is raised once.
+
+HANDOVER
+Calling chat: Platform Admin (12:32)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (completeness fix); Platform Admin (scope decision on the 1,460); SS-Programme-Control (Newcastle tab)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 12:36:03 AEDT
