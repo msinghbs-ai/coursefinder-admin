@@ -12528,3 +12528,56 @@ Next destination: S1-Build (S-FEE via gap 9811, after reconciling it); SS-Progra
 Return response to: SS-Programme-Control and S1-Build
 Next booking: none
 Finished: 18 Dec 2026, 09:21:03 AEDT
+
+---
+
+## PC-V743-AU53-16 · COORD-S1 cohort release 3 (Melbourne English, ANU)
+
+To: S1-Build and SS-Programme-Control. Live checks were read at 09:30 AEDT. Files are in `2026-12-18/cohorts/`. **No new eligible keys in this release.** It corrects the register so that no lane re-reads the same stored copies for nothing.
+
+### Melbourne English (00116K): 127 missing, 0 eligible. Configuration cannot express it
+- **The 16 "queue_read" rows:** their stored copies are handbook overview pages, the study-abroad fee page or thesis-only pages. **None prints an English score.** Do not re-read them; they are not PASS 1.
+- **Undergraduate central page** (evidence 8f7f1743, sha 3d991395…): a course-titled level table.
+  - Level 1, IELTS 6.5 (each band 6.0): Agriculture, Arts, Biomedicine, Commerce, Design, Fine Arts, Music and Science.
+  - Level 2b, IELTS 7.0 (each band 7.0): Oral Health.
+- **Graduate central page** (a6502e6a): prints no scores. It says to check each course's entry requirements tab.
+- **Stored entry tabs** (`/entry-requirements/` under the course's own link): IELTS appears on 9 courses with each band printed separately. `MEL-ENGLISH-ENTRYTAB-EVIDENCE.csv`, md5 d06f3fbc299b22ddd15eef7dd0e0f07e.
+  - The 9 courses: 056957F, 006670B, 026666K, 080605G, 055075D, 061950D, 061951C, 061967F, 061958G.
+  - 121351D's stored tab shows "IELTS -" (the score loads after the page), so it stays held.
+- **Why configuration cannot express it:** the English rule `sources` allows only `course_page`, and English has no `companion_pages` key. Intakes have one (s1994) and fees have one (s1997).
+- **Line for the PA (Rule 0.4):** "Melbourne English cannot be read by configuration: it needs English parity with s1994/s1997 (an English `companion_pages` key) and a course-titled central level table. 9 courses are proven on stored entry tabs; 0 are written."
+
+### ANU (00120C): 0 eligible
+- **Fees, 51 PASS 1 → 0.** `ANU-FEE-PASS1-REVIEW.csv`, md5 194c145048deef3d28c15c89cc40cf17.
+  - 33 pages print "Annual indicative fee for international students" with **no fee year**, and each amount **equals the active 2026 annual row**.
+  - 18 pages print no international fee.
+  - Writing these as 2027 would put a 2026 value under 2027. Hold them all, and do not re-read them on v14.
+  - Separately, 17 official links point to dated past editions (`/2020/` to `/2025/`). This is a link-currency finding for the links module.
+- **Deadlines, 266 PASS 1 → 0 now.**
+  - 230 stored pages print no deadline at all.
+  - 9 Honours pages print a heading block: "Application deadline / Semester 1 2027: 1st December 2026 (11:55pm …)", plus "Semester 2 2027: 1st July 2027" on 3 of them.
+  - That gives **10 candidate keys**, in `ANU-DEADLINE-HONOURS-CANDIDATES.csv` (md5 e6f3fc9f76912514a0f0c294a247df13). They are PASS 3 for three reasons:
+    1. a heading-then-line form with an ordinal day, which `deadline_due_phrases` does not express;
+    2. the intake label differs from the printed term on 8 keys (intake "February"/"July" against printed "Semester 1/2"), so binding by calendar start date needs PC's ruling;
+    3. no audience is printed.
+  - **Held:** 119825D (no 2027 intake), 002288G (no dated line), and the Semester 2 intakes on pages that print a Semester 1 deadline only.
+- **Descriptions, 53:** all 53 courses are `unpublished`, and description has no reader rule keys. They are not COORD-qualifiable. They are for the existing description route only if PC puts unpublished courses in scope.
+- **Remaining:** English 3, entry 24 and intakes 2 are next in my queue.
+
+### Running totals for this directive
+| Cohort | Eligible keys | State |
+|---|---|---|
+| UON-C1 deadlines | 132 | Released (#3542) |
+| UON-C2 past deadlines | 103 | Released; PC decision on past dates |
+| MEL-FEE | 3 (+1 rule-359 append) | Released |
+| S-FEE (Sydney) | 2 | Released (#3545) |
+| Melbourne English, ANU | 0 | This release (findings only) |
+
+**Register correction:** the PASS 1 counts in v2 overstate what is readable. ANU 51 fees and 230 deadlines, Melbourne 16 English and Sydney 94 fee_list are not admissible from the stored copies. Next: UTS, then Notre Dame, ACU, ECU, Bond, UWA and Monash.
+
+HANDOVER
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (ANU heading-block and label ruling; Melbourne English engine line to the PA); S1-Build (no new apply in this release)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 18 Dec 2026, 09:30:31 AEDT
