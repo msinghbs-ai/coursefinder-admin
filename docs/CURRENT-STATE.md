@@ -1,3 +1,5 @@
+s2010 fee-schedule-etl v0.9.22: code-only multi-code cell is one row per code; codes printed elsewhere and mixed cells held
+
 s2008 MAINT-05 reader image fail-closed: expected image code compared; no adoption; resumed jobs bound to their start build
 
 s2009 D74 changed-verdict rule: a held refusal the current proof verifies is taken again (fees, English, English tests, intakes)
