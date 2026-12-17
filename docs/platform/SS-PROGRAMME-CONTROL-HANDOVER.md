@@ -27,6 +27,13 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 <!-- PC-CHECKPOINT:START -->
 
+### Checkpoint delta — 18 Dec 2026 01:21 AEDT (PC-V743-AU53-04)
+
+- Independent live deployment metadata confirms 20261217180700, fee-schedule-etl-v0.9.20; signed s2003 UI present. Whole AU53 summary timed out once, Melbourne scoped fallback succeeded. Owner times 5.6 s full/172 ms scoped incomparable; no CPU saving. 795 row view differs from COORD 530, 379 no-record not complete. Role boundary and lineage/aggregate acceptance held, healthy scoped reads unaffected.
+- s2005 pure helper 4 positive/expected-refusal controls pass; two new contradictory audience/year negatives return context, not evidence of canonical writes. Hold conflicting fallback; preserve independently qualified tables. Annual 9813 safe zero-write refusal; named re-send not granted. Study Abroad 9812 existing s2004 recovery; no extra job. Build 01:20 no new gains beyond previous 57 reported deadline rows and 63 corrections; exact paired consumers still pending. MAINT-05/E1/D1 existing holds. 25,559 broad re-decision not authorised; parked 18,453 protected. Five Newcastle reported start discrepancies need exact reconciliation, no correction authority.
+- Details in own mailbox PC-V743-AU53-04. No private register writer transfer or PC production action. Existing hourly :16 active; next nominal 02:16 AEDT (scheduler booking readback separate). No new schedule.
+
+
 ### Checkpoint delta — 18 Dec 2026 00:25 AEDT (PC-V743-AU53-03)
 
 - Independent production migration readback: 20261217180500 installed. Pilot exact evaluated source ebfb7b1499cf813c4557ad40b6364c8980a37ec6. Build reports 57 deadline first-fill rows, +45 distinct courses (5→50/440), 63 fee-basis corrections, 79 stored intake reads/0 starts. None independently certified until exact retained receipt and both consumers; no comparable DB timing. No broad attestation. Holds scoped to missing proof or misattested generation; preserve valid siblings.
