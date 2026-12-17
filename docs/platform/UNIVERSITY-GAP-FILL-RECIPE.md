@@ -1,8 +1,8 @@
 # Recipe: fill one university's data gaps
 
-Version 0.3, 17 Dec 2026. Requested by the Platform Admin, 17 Dec 2026, 11:34 AEDT. Written by S2-Build-Reader from the University of Newcastle work.
+Version 0.4, 17 Dec 2026. Requested by the Platform Admin, 17 Dec 2026, 11:34 AEDT. Written by S2-Build-Reader from the University of Newcastle work.
 
-**Status: in progress.** Steps 1 to 6, 8 and 9 have been run for Newcastle. Step 7 (reader settings) has not. This file is updated as each step is proved.
+**Status: in progress.** Every step has been run for Newcastle except parts of step 7 that need an engine change. This file is updated as each step is proved.
 
 **Use it when** a chat takes one university and must get its missing course links, fees, start dates, entry, English and descriptions ready and admitted.
 
@@ -23,6 +23,7 @@ Version 0.3, 17 Dec 2026. Requested by the Platform Admin, 17 Dec 2026, 11:34 AE
 | 3 | Sort courses by identity | Every course has one identity state |
 | 4 | Create the university's sheet tabs | The gap table adds up to the baseline |
 | 5 | Use stored copies first | Every stored central document has been read |
+| 5a | Compare a few courses field by field | Every gap has a class and a cause |
 | 6 | Capture only what is missing | Each new page is stored and read |
 | 7 | Update the reader settings | The mapping passes on stored samples |
 | 8 | Admit | Each value has a receipt and is read back |
@@ -82,6 +83,26 @@ select public.svc_ondemand_submit_v1('<provider id>', 'page_text_v1',
 4. Check the year printed on each document. Newcastle had 11 fees for 2027 stored as 2026.
 5. Check that a `fields_v1` read cannot trigger scheduled admission before you have approval to write.
 
+### 5a. Compare a few courses field by field
+Do this before any large read. Nine courses were enough to explain most of Newcastle's gaps.
+
+1. Pick one bachelor, one diploma and one master in the same subject. If an award is not offered, record that and use the nearest one as a comparator.
+2. For each field, put the printed words, the reader's output, the proof result and the held value side by side.
+3. Give each gap one class. The class decides the next step.
+
+| Class | Meaning | Next step |
+|---|---|---|
+| A | No stored page has it | Capture that one page |
+| B | Stored, never read | Run the reader on the stored copy |
+| C | Reader missed it | Change a setting, or prompt S1-Build |
+| D | Read as the wrong thing | Correct it, and add a test case |
+| E | Refused on proof or identity | Layer 4 |
+| F | Proved, not admitted | Find what blocks the writer |
+| G | Already held | Nothing |
+
+4. Check class F across the whole university at once. One cause usually covers many courses.
+5. A field can look filled and still be incomplete. Check the parts, such as the four IELTS bands.
+
 ### 6. Capture only what is missing
 1. Check the credit the platform sees: `select security.on_demand_credit_left_v1();`. If it says 0, check the meter before assuming the account is empty. On 17 Dec the meter was wrong.
 2. Check the daily limit `firecrawl.ondemand_credits_per_day`. It is enforced and shared by every university.
@@ -101,7 +122,8 @@ select public.svc_ondemand_submit_v1('<provider id>', 'page_text_v1',
 3. Test the draft on stored copies, including one page that must fail: `security.uni_adapter_mapping_qualify_v2`.
 4. Record the mapping version and reader build with the result. A pass on one build is not a pass on another.
 5. Activation is a separate approval. A pass never switches anything on.
-6. If no setting can express the case, write one line to the Platform Admin and stop. The value stays empty. Code changes go to S1-Build after the Platform Admin approves the pull request by name.
+6. Prepare test cases from the stored pages: the expected value, and at least one page that must be held. Newcastle's are in `UON-READER-CASES.json`.
+7. If no setting can express the case, write one line to the Platform Admin and stop. The value stays empty. Code changes go to S1-Build after the Platform Admin approves the pull request by name.
 
 ### 8. Admit
 Work in this order, because later fields depend on the link.
@@ -112,7 +134,7 @@ Work in this order, because later fields depend on the link.
 | 2 | Tuition | `security.d74_fee_batch_v1` where the course page prints the year; otherwise the fee list (below) |
 | 3 | Start dates | `security.d74_intake_batch_v1`; approve the calendar first; never infer a day from a month |
 | 4 | Closing dates | `security.d74_deadline_batch_v1`; needs a start date |
-| 5 | English | `security.d74_english_batch_v1` |
+| 5 | English | `security.d74_english_batch_v1`, only where the university has an active `english` module. Otherwise by exact key (below) |
 | 6 | Academic entry | Entry tables by country, after an independent check |
 | 7 | Description | `security.d74_description_batch_v1`; a summary, never copied sentences |
 
@@ -122,6 +144,18 @@ Work in this order, because later fields depend on the link.
 3. Where the list prints no CRICOS code, match by program code. The course's own page must print both its CRICOS code and that program code, and the same amount. Never add a missing zero to a code.
 4. Do not take the fee year from the next start date.
 5. Write with `security.native_fee_admit_v1`, with a receipt for each row, in one transaction that fails unless every row is admitted.
+
+**IELTS bands when the overall is held but the bands are missing:**
+1. List active IELTS rows with no bands.
+2. Keep a course only if its own page prints its CRICOS code, every IELTS pair on the page gives the same numbers, the overall equals the held value, and the reader's own proof passes.
+3. Hold a page that prints two different minimums. The reader takes the first one without a warning.
+4. With approval, write by exact key in one transaction that checks each key again and fails unless all are written. Keep the old row in the receipt.
+5. Publish, then validate every receipt on both feeds.
+
+**Closing dates on a central page:**
+1. Follow the link from the course page's international section. Capture that page once.
+2. Match by the term's label, never by the nearest start. An award's own date beats the general date.
+3. If the central page names no audience, have it checked independently before admission.
 
 1. Preview first where the route has a preview.
 2. Have a second chat check new kinds of values before the first write.
@@ -142,10 +176,11 @@ Work in this order, because later fields depend on the link.
 |---|---|
 | 1 to 4 | 457 courses, 1,478 missing values, two sheet tabs |
 | 5 | 8 central documents read. 16 fees, entry for 52 courses and 30 description passages prepared |
+| 5a | 9 courses, 99 field checks: 70 held, 29 gaps with a cause |
 | 6 | 7 credits. 6 pages and 1 map. 15 more fees and 18 sets of start dates prepared |
-| 7 | Not started. The PDF fix for sideways text waits for approval of its pull request by name |
-| 8 | 34 fees, 45 start dates for 18 programs and 3 descriptions admitted; 79 of 79 fee and date receipts valid on both feeds. Later: 38 links, 31 descriptions in all, IELTS for 17 college programs. 210 courses not offered were archived. 242 of 247 active courses are linked |
-| 9 | Outbox entries -78 to -84 and their evidence files |
+| 7 | No missing field can be fixed by a setting alone. 14 test cases are ready. The changes needed are in `UON-BLOCKER-PROMPTS.md` |
+| 8 | 34 fees, 45 start dates for 18 programs and 3 descriptions admitted; 79 of 79 fee and date receipts valid on both feeds. Later: 38 links, 31 descriptions in all, IELTS for 17 college programs. 210 courses not offered were archived. 242 of 247 active courses are linked. IELTS bands completed for 158 courses, all valid on both feeds |
+| 9 | Outbox entries -78 to -87 and their evidence files |
 
 ## Traps found so far
 
@@ -166,3 +201,13 @@ Work in this order, because later fields depend on the link.
 | The capture cycle re-captures pages that are already stored | Check stored copies first; read them again instead |
 | A fee list route waits for an answer that has expired | Check the age of the last step, then run the dry run again |
 | Another chat has put a hold on the same values | Read the sheet tab again just before writing |
+| A field counts as filled when only part of it is held | Check the parts. 158 courses had an IELTS overall and no bands |
+| A proved value is never written and no error shows | Check `pipeline.mapping_module_state` for that field, then `pipeline.admit_ready_items` for the parked reason |
+| A page prints two different values for one field | Hold both. Compare every printed value, not only the first |
+| A reader with rules has never run | Check `security.maintenance_hold_v1()` and the count of its reads before blaming the rule |
+| An advert is read as an entry requirement | Read the quote before trusting a pending item. 41 items came from one scholarship advert |
+| Old pending items stop a newer reader | Clear them first. Entry items need the Platform Admin, one at a time, or a registered adapter |
+| A fee list prints one code on two awards | Hold the second row. Never match it to the other award |
+| The validator says "not showing" for a description | Read the course on Website v3 and Zoho v3. The feed item it checks has no description |
+| Two chats use the same migration number | Check open pull requests and the live head just before numbering |
+| "Not read" is reported as "missing" | Check the held value first. Two closing dates reported as missed were already held |

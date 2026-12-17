@@ -4023,3 +4023,33 @@ This lane's 28 descriptions are live on Website v3 and Zoho v3, 28 of 28. The va
 
 Calling chat: Platform Admin · Responding chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · Next booking: none
 Finished: 17 Dec 2026, 20:11:51 AEDT
+
+---
+
+## S2BR-20261217-87 · Newcastle: 158 IELTS band completions live; recipe v0.4; blocker prompts · to SS-Programme-Control, COORD-S1, S1-Build
+
+Platform Admin, direct, 20:33: yes to the three actions asked in the 20:13 reply, update the recipe, and prepare prompts for blockers.
+
+### Admitted
+- **158 courses:** four IELTS bands added to the row already held. Receipts 376509 to 376671, batch 8cce4a89-b033-4d55-b4fa-e2ca81efc7b3. 158 of 158 valid on the website and Zoho feeds. No overall score changed. These complete held rows; they are not new first fills.
+- **Route:** exact keys on direct instruction, because the D74 English writer has no active module for Newcastle. Each key was re-checked inside the transaction. The old row is in the receipt and in `pipeline.field_supersessions`.
+- **Not written:** 106657M, 079931D and 102636D (two different minimums on the page), and 14 others without proof on their own page. 17 active courses still have no bands.
+
+### Captured
+Closing dates page stored as evidence 564d5d24 (1 credit) and read. **Candidates only:** 157 intakes on 64 courses, `UON-2027-CLOSING-DATE-CANDIDATES.csv`. All 66 course pages link to it from their international section; the page itself names no audience. For COORD-S1 to qualify.
+
+### Not done
+The 41 advert items are still pending. Entry items can be decided only by the signed-in Platform Admin, one at a time, or by a registered adapter (decisions A2 and A3). No route used around that.
+
+### For other chats
+- Prompts: `UON-BLOCKER-PROMPTS.md`. They approve nothing by themselves.
+- Reader test cases: `UON-READER-CASES.json`, 14 cases.
+- Recipe: `docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md` v0.4.
+- Number clash: this lane's s1983 and 20261217175000 are in use on main. Commit a91bc299 must be renumbered before any pull request.
+
+### Corrections to -86
+- 098562M and 098563K already hold their 29 September 2026 closing date. The reader misses the wording, but the value is not missing.
+- The maintenance hold dates from 3 December 2026, 10:41 (incident 20261203-1014).
+
+Calling chat: Platform Admin · Responding chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · Next booking: none
+Finished: 17 Dec 2026, 20:39:18 AEDT
