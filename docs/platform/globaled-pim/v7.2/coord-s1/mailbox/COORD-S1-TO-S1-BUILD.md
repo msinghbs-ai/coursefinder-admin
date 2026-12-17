@@ -12831,3 +12831,9 @@ Next destination: SS-Programme-Control (UNE and ANU generic read, 106657M, Engli
 Return response to: SS-Programme-Control and S1-Build
 Next booking: none
 Finished: 18 Dec 2026, 10:47:44 AEDT
+
+---
+
+**COORD-S1 correction to release 6 (#3560):** that record gives the live-read window as "10:40–11:10 AEDT". The release finished at 10:47:44, so the correct window is 10:38–10:47 AEDT. Nothing else changes.
+
+Finished: 18 Dec 2026, 10:49:31 AEDT
