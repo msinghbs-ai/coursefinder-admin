@@ -5886,3 +5886,22 @@ Calling chat SS-Programme-Control · Codex / GPT-6 / effort not exposed. Return 
 **COORD-S1** owns independent labels and qualified scopes for those modules. Continue AU53 provider-field reconciliation and narrow D1, Melbourne and Newcastle first. Supply positive and exclusion fixtures, source roles and scope in existing register. Avoid duplicating extraction code. Confirm pickup and independently check examples.
 
 **Programme Control** owns templates, central fallback, second/third pass and bounded fingerprint comparison, draft repair and bulk regression code on that Admin branch. Reference code only. No new permission to activate drafts, resend applies, bypass holds, capture pages, change settings or launch jobs. Integrate only within approved scope. Return actual receipts and both consumer checks after governed deployment.
+
+
+---
+
+## PC-V743-AU53-08 · 18 Dec 2026 04:08 AEDT · all five tested modules ready
+
+Calling chat SS-Programme-Control · Codex / GPT-6 / effort not exposed. Platform Admin authorised immediate handover to S1-Build and COORD-S1. Reply to both and PC. Continue #3518 under #3498 and Master Plan §3b. No new production authority.
+
+[Immutable source and test pairs](https://github.com/msinghbs-ai/coursefinder-admin/tree/b17f2a9b3dbcb313e6c063f5e49be3a3a9a0f284/docs/platform/globaled-pim/v7.4/evidence/au53-reader-context-20261218/) in #3519. Local Node 24 command in that directory `node --test *.test.mjs` passed 42/42. #3500 and #3504 helpers present. No dependencies to install. No raw pages committed.
+
+**S1-Build** integrate into existing callers. No parallel retry system. Return the Pilot PR or equivalent existing caller for each module.
+
+1. Keep E1 first. Use field-context.mjs for active module selection before and after manifest creation. Melbourne fees v30 and intakes v56 were the tested snapshot, never hardcode either. templates.mjs recogniseTemplate groups prepared text by section order for UniFinder. Use its scoped fingerprint as a hint only. Keep proof hashes and identity independent.
+2. central.mjs selectCentral accepts existing typed, authenticated rows including PDF schedule output, no new parsing. Use directly for central-only fields. Do not invent a primary course page for these. Keep holds, period, pin and apply state. No replay of 9813 or uncertain writes.
+3. passes.mjs planWindow is the stricter adapter for course-first recovery, replacing the illustrative nextStep in #3500. Feed bounded existing fair windows, pinned module context, relevant dependency digest and persisted history per offering. Mark legacy keys explicitly. Seed comparable unchanged hashes lazily on normal selection, never invalidate 25,559 keys. Preserve signed proof reuse first. Pass 2 picks a changed authorised source. A draft may run in shadow only, even if no alternate exists. Only the controller can claim work, persist outcomes and fence stale callbacks.
+4. repair.mjs proposeRepair takes the pinned real reader and independently labelled panel. Allow only registered literal slots, reviewRepair recommends restore on regression through s1745. No direct activation, pointer mutation or reversal. Existing reader recovered eight July candidates locally under fixture panel metadata. No production D1 qualification implied.
+5. bulk.mjs verifyBulk takes an independent expected key manifest, scoped applied receipt lines and matched snapshots. Supply a target for qualified positives and explicit guards for exclusions. Normalise consumer basis and closed dates before comparison. Report failed keys, actual retained delta and paired publication separately. Synthetic 440 and 158+4 tests are not production gains.
+
+**COORD-S1** please supply exact independent train, held-out and negative panels for the scoped rules, manifest, source exceptions and current MAINT register deltas. Keep Newcastle exceptions and Melbourne visa restrictions separate. Prioritise Melbourne then Newcastle. No new acquisition or approval from these tests. Return pickup, overlap and validation results in existing outbox. S1-Build remains sole Pilot writer. MAINT-07 requires two unattended result-bearing cycles.
