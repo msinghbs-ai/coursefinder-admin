@@ -1,0 +1,12 @@
+{
+ "open":"This criteria is based on a Full-time International student attending ",
+ "close":"Program Code",
+ "identity":"CRICOS Code",
+ "table":"View all start dates Start dates",
+ "stop":["English proficiency requirements"],
+ "deny":["domestic","conditional","not available to international students","subject to","only applicable","exclusively available"],
+ "separators":[" — "],
+ "nonTarget":["Midyear"],
+ "terms":["Semester 1","Semester 2","Trimester 1","Trimester 2","Trimester 3","Midyear"],
+ "months":["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]
+}
