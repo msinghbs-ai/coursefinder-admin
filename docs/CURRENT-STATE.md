@@ -1,3 +1,5 @@
+- 17 Dec 2026 · **s1998** (Pilot #2302, migration 20261217180200; PC #3480, within the s1995 approval): a lost fee-schedule apply reply is never re-requested; the gap holds for a person.
+
 - 17 Dec 2026 · **s1996** (Pilot #2301, migration 20261217180100; PC #3471, Platform Admin approval): application-round clauses are read with their own intake (month and one printed year) and bound only to that intake; a configured university's unscoped deadline is never bound by nearest start; unconfigured universities unchanged.
 
 - 17 Dec 2026 · **s1995** (Pilot #2300, migration 20261217180000; Platform Admin approval by name 21:25): a fee-schedule step whose container reply expired re-requests it once from the same stored copy; a second loss holds; an older gap of the same schedule holds as superseded.
