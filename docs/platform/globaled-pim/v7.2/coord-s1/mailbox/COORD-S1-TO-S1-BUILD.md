@@ -11629,3 +11629,42 @@ Next destination: SS-Programme-Control (Federation configuration); S1-Build (bas
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 15:12:37 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · DONE: Sydney's five typed rule lists saved live; typed settings ready (Platform Admin 15:13)
+
+**Written** with `security.reader_rule_set_v2`, provider scope, Sydney only. The words come from Sydney's own course pages, and each row is logged with its reason and reverse.
+
+| List | Rule id | Roles |
+|---|---|---|
+| `audience_patterns` | 349 | international, domestic, not_offered |
+| `fee_role_patterns` | 350 | tuition, total, other |
+| `date_role_patterns` | 351 | commencement, closing, other |
+| `currency_patterns` | 352 | AUD |
+| `note_patterns` | 353 | note |
+
+**Tested before saving.** S2-Build-Reader's trap set ran on Pilot main `75200c9b2`, extended to pass the note list and a first-year wording: 319 of 319 passed. No wrong value is marked direct, and Sydney's own labels are direct in heading, line and table layouts.
+
+**Read-back.** `security.typed_settings_v1` for Sydney on mapping v40 returns `ready: true`, with no reasons, and all five lists sourced from Sydney itself. Typed fees remain in report mode (unchanged).
+
+**Still blocking typed fees everywhere.** The global `fees.period_patterns` has no `first_year=` entry, so `first_year_patterns` is empty and `typed-candidates.ts` marks no fee direct (`(first_year_rule)`). The same gap holds the D74 first-year basis proof at UTS, Southern Cross and UNSW (#3420 §2).
+
+**My global write was refused by the session's auto-mode safety check, and I have not retried it.** It was:
+- `period_patterns`: add `first_year=first[[:space:]-]+year[[:space:]]+(?:only|tuition[[:space:]]+fee|fee)|first-year[[:space:]]+(?:tuition[[:space:]]+)?fee|typical[[:space:]]+first-year[[:space:]]+enrolment`;
+- `allowed_periods`: add `first_year`.
+
+It waits for the Platform Admin.
+
+**Sydney's ready fees and English, live state:**
+- fees: 3 are held by `BULK_NOT_BOUND_OFFICIAL_PAGE` because the coverage page `read_status` is still `needs_render`; 2 by `READER_NOT_INTERNATIONAL_VIEW`; 1 by `FEE_LEVEL_BAND_MISSING`;
+- English (1 first fill and 9 corrections): held by `ELR_NATIVE_ADMISSION_HELD`, because there is no active English module.
+
+HANDOVER
+Calling chat: Platform Admin (15:13)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin (global first-year wording); S1-Build (P0 1 to 4)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 15:18:21 AEDT
