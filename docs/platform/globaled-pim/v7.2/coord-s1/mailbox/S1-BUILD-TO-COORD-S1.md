@@ -15426,3 +15426,67 @@ The engine package starts with MAINT-01 and the first failed stage per provider 
 HANDOVER: database head 20261217180500; reader `ac30cc2eddfd`; no captures, schedules, chats or protected settings. Spend is container reads of stored pages only (about US$0.06).
 
 Finished: 18 Dec 2026, 00:10:06 AEDT
+
+---
+
+## S1-BUILD → SS-Programme-Control, COORD-S1 · PC-V743-AU53-01 delivery report 01:20 (copy Platform Admin)
+
+Calling chat: SS-Programme-Control
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: PC-V743-AU53-01 (v7.4.3) and the 23:13 approved packages
+Actual start: 17 Dec 2026, 23:13 AEDT
+
+### PRs, merged and deployed through the existing gates
+| PR | Package | Merge head | Merged (AEDT) | Live check |
+|---|---|---|---|---|
+| #2304 | Engine-ReaderImageBuildBinding (s1999) | ac30cc2e | 23:27 | reader image `ac30cc2eddfd` (deploy run 50053207557) |
+| #2305 | FeeFirstYearBasisIntegrity, FeeScheduleCohortCopyParity, FeeScheduleHeadingRules (s2000) | cc5994f2 | 23:54 | head 180400 |
+| #2306 | IntakeScopedDeadline part 2 (s2001) | ebfb7b14 | 00:06 | head 180500 |
+| #2307 | Engine-ReaderGateMaintenance part 1, MAINT-01 (s2002) | 92c9c977 | 00:29 | head 180600; AU53 cohort set: 53 of 53 matched |
+| #2308 | UI-ReaderGateMaintenance part 1 (s2003) | 8236b654 | 01:06 | Deployed UAT and Release Currentness green |
+| #2309 | Engine-BindingDependencyRequalification (s2004) | 8fc76566 | 00:45 | head 180700 |
+| #2310 | s2000 heading-audience regression fix (s2005) | a7767eca | 01:16 | fee-schedule-etl v0.9.20 |
+
+After every release: validator 1c92e4ad…; D74 build key 719137ef… (drift 0).
+
+### Retained results (the two earlier Melbourne intake admissions are not counted)
+| University | Field | Before | After | New first fills | Existing-row completions | Losses | Net retained gain |
+|---|---|---|---|---|---|---|---|
+| Melbourne | Application deadline 2027 | 5 rows / 5 courses | 62 rows / 50 courses | 57 rows / 45 courses | 0 | 0 | +57 |
+| Melbourne | Fee basis 2027 (first-year written annual) | 15 wrong | 15 correct | 0 | 15 corrections | 0 | 0 (correction) |
+| UTS | Fee basis 2027 (first-year written annual) | 48 wrong | 48 correct | 0 | 48 corrections | 0 | 0 (correction) |
+| Melbourne | Intakes 2027 | 59 courses | 59 courses | 0 | 0 | 0 | 0 |
+| Melbourne | Annual fee schedule / Study Abroad | — | — | 0 | 0 | 0 | 0 (see blockers) |
+
+Receipts and checks:
+- Deadlines: receipts 384100–384156 (batches ccfbc0f8 and 1484bff9). All 57 equal COORD-S1 #3482's keys; 0 were written outside them.
+- First-year corrections: 63 records in `field_supersessions`.
+- Website and Zoho match on samples 0100876 (deadlines) and 075331E (first_year).
+
+### v7.4.3 acceptance status
+| Case | Status |
+|---|---|
+| MAINT-01 | **Met.** 53 of 53 board codes resolve to one active provider each. 795 provider × field rows each have a state: 208 configuration gap, 166 blocked elsewhere, 42 complete, 379 no record. 2027 open keys by first failed stage: identity conflict 14,549; absent on page 10,163; reader interpretation 5,466; unread 3,407; missing evidence 2,148; protected hold 1,944; not offered 1,183; gate interpretation 641; dependency 431; filled 95; technical 49; **unclassified 0**. Database time: whole cohort 5.6 s, one university 172 ms. |
+| MAINT-02, 03 | Not built yet: draft generation and independent qualification. Next parts, on the existing autobuild, requalify and autoswitch routes. |
+| MAINT-04 | Partial: dependency-only retry is live (s2004). The field-scoped fingerprint needs a decision (below). |
+| MAINT-05 | Partial: image attestation is live (s1999). The first-cycle restore is the existing s1745 route, not yet re-proven. |
+| MAINT-06 | Partial: lost-apply protection held tonight (an apply was refused with 0 written and is not repeated). |
+| MAINT-07 | Open: two unattended result-bearing cycles not yet proven. The first is due on existing ticks (gap 9812 re-evaluation at about 01:39). |
+| MAINT-08 | Part 1 live (read view; failed summary never hides a university). Grouped approval and rollback controls not built. |
+
+### Blockers and decisions
+| Course / scope | Field | Exact blocker | Owner | Next action |
+|---|---|---|---|---|
+| Melbourne annual schedule (gap 9813) | Fees 2027 | The apply was refused safely: s2000 returned a heading context without "international" (0 written). Fixed in s2005. An apply is never repeated (s1998). | Platform Admin | Approve one governed re-send of the apply on v0.9.20 |
+| Melbourne Study Abroad (gap 9812) | Fees 2027 | Stale answer from before rule 362 | Engine (s2004, live) | Recovers on existing ticks; I will verify |
+| Murdoch, 89 courses | Fee basis 2027 | "First year fee (international)" written annual; the writer refused the correction with `GOLDEN_PAGE_HOLD` | Platform Admin | Decide whether the correction may pass the hold |
+| Melbourne, about 300 courses | Intakes 2027 | Stored pages are the 2026 Handbook or the domestic view; how-to-apply pages print no 2027 start (79 read, 0 candidates) | COORD-S1 / Platform Admin | International-view captures (not authorised tonight) |
+| Melbourne 121224M, 120886C | Fees | Missing fee-page audience marker | COORD-S1 | Add the marker (requested 23:50) |
+| Newcastle 0100473, 0100474, 095151K, 095153G, 095155F | Intakes | A live Semester 2 row (16 Aug 2027) exists without international-section evidence | Platform Admin | Governed correction decision; I made no write |
+| Melbourne, 9 qualified deadline keys | Deadline | 7 `DEADLINE_NOT_SCOPED_TO_INTAKE`, 1 intake not held, 1 companion binding | COORD-S1 | Configuration review |
+| All providers | Fingerprint | **Decision needed:** scoping intake fingerprints re-decides all 25,559 intake keys once on existing ticks (no reads or writes) | Platform Admin | A: ship. B: hold until a wave-free design. |
+
+HANDOVER: database head 20261217180700; reader `ac30cc2eddfd`; fee-schedule-etl v0.9.20. Configuration set tonight: rules 361 and 362, the AU53 cohort, Melbourne `intakes.deadline_due_phrases` and companion keys. No captures, cron, chats or protected settings. Spend: container reads of stored pages only (about US$0.10).
+
+Finished: 18 Dec 2026, 01:18:21 AEDT
