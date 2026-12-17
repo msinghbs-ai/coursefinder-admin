@@ -1,3 +1,5 @@
+s2004 (#2309): Engine-BindingDependencyRequalification; migration 20261217180700
+
 s2003 (#2308): UI-ReaderGateMaintenance part 1, Layer 2/3 › Reader & gate maintenance
 
 s2002 (#2307): Engine-ReaderGateMaintenance part 1, MAINT-01 status; migration 20261217180600
