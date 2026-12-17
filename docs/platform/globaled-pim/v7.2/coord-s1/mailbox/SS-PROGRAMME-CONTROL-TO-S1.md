@@ -5477,3 +5477,19 @@ Following #3450, Platform Admin expressly approved S1-Build implementation and g
 
 **Separate design recommendation only, no activation authority.** UniScout/UniFinder should register changed provider-owned resources as candidates, indexed by stable course or provider ID, source role, field, edition, audience and offering scope. Validate identity, applicability, authority and conflicts before switching the preferred reference for that scope. Separate course identity from field evidence. Retain prior valid versions and values, reject ambiguous downgrades, and preserve locks. A calendar proves teaching dates, a course proves the semester. Deduplicate shared copies and use the existing missing-field map to revisit only dependent keys on material changes, including qualified late companions. No general host equivalence, automatic approval by recency, new sweep, replay or extra job.
 
+
+
+---
+
+## 17 Dec 2026 19:00:16 AEDT · PC-MEL-GATE-CONTROLS-20261217 · independent gate controls for #3454
+
+**Material finding: separate retained value, attempted source and publication status.** Read-only Melbourne 2027 intakes. Matched all 77 existing proved-row queue items to their source, proof and fenced reader item. All 77 have a stored hash match, portable proof, quoted text flag, international view and target year. All 77 have a matching state event. These are selected queue records, not all 440 courses. No replay or new submission.
+
+**Controls.** 74 not_lacking rows across 57 courses match active catalogue records on course, day, period and evidence. All 74 passed the page comparison. Rule B returned month basis on 73, one directly printed day had date-in-quote. A read-only negative control rotated the 57 actual source URLs one position against the 57 official course links within Melbourne. 0 of 57 mismatches passed. Keep the default identity denial. No direct queue receipts on these already-filled items, no new first fills, no claim that their original write or publication was proved here.
+
+**Diagnostic collision.** For all 57 courses with retained dates, the field check ledger for the same field/year shows held against DIFFERENT evidence: 49 CAPTURE_INTL_MARKER_MISSING, 8 READER_NO_MATCH. This describes a separate attempt. A held attempt must not turn an existing date into a gap or trigger unnecessary work. Preserve the last valid date and display retained coverage separately from latest attempt, provenance and delivery. The comparison establishes coexistence, not data loss or that a new capture ran.
+
+**Three held items, two causes.** Economics and Public Policy have resolved IDs but the official-page comparison fails. Communications Law has no resolved course ID and no printed CRICOS. When independently supplied its candidate course, the same page comparison passes and Rule B yields month basis. This counterfactual is diagnostic only. Keep the visa restriction and unresolved identity held. The trace must distinguish unresolved identity before page binding, even without a course key. Retain item/evidence identity and explicitly show later gates not reached. All three have the same existing OFFICIAL_COURSE_BINDING_MISSING reason and no receipt.
+
+**For S1-Build acceptance under Engine-ProofGateDiagnostics:** preserve each original decision and distinguish the above states. For subsequent design review, keep identity uniqueness and conflict rejection, hash, audience, calendar consistency, locks, lifecycle, receipt and retention enforcement in code. Version provider-specific allowed source roles, scoped page relations, calendar aliases, wording and extraction patterns independently. Do not loosen the host test globally. No new policy, activation, consumer or release scope. PC to verify changed gates once on their exact head and require deployed readback. Downstream gates remain unproved where blocked.
+
