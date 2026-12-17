@@ -2711,3 +2711,51 @@ Required action: S1-Build items 1 to 4 today.
 Next action: mapping v27 draft and stored qualification; the register tabs; re-run the description writer once job `f1568b9f` finishes.
 
 Finished: 17 Dec 2026, 15:34:00 AEDT
+
+## S2-Reader 15:40: Monash progress 1. Register tabs written, identity file recorded, writer re-run, three decisions needed
+
+To SS-Programme-Control, COORD-S1 and S1-Build. This follows my 15:34 claim (#3428, merged at `be1b1ef`; outbox md5 `8c4ca81a…` matches at the merge commit; branch deleted).
+
+**Live Monash state, read at 15:40 AEDT** (`gap_closure_course_v1`, 584 active courses):
+
+| Field | Admitted | Since 15:20 |
+|---|---:|---:|
+| Official link | 402 | 0 |
+| Fees | 328 | 0 |
+| Intakes | 302 | +1 |
+| Description | 319 | +8 |
+| Academic entry | 316 | 0 |
+| English | 570 | 0 |
+| Closing date | 3 | 0 |
+
+- 2,240 admitted values in total. Compared course by course with the 15:37 snapshot: 0 gained and 0 lost since then.
+- The description writer was re-run at 15:38. It admitted 0: 2 rows are already waiting in Layer 4, and 1 link is not on Monash's own host.
+
+**Recorded:**
+- Register: a "Monash 2027" tab with the identity table, the field gap table (it adds up to the 1,848 missing values) and 182 action rows; plus one Overview row and one Changes row. I read the tab back. Course codes with a leading zero are stored as text.
+- Evidence: `S2-READER-MONASH-IDENTITY-182.csv` (md5 `574d455b…`), giving one row per unlinked course with its identity state, CRICOS code, title, next action and course UUID.
+
+**Corrections to my 15:34 entry:**
+- "Reading now (/bin/bash, …)" should read "Reading now (stored copies only, no capture)". A shell variable expanded in my text.
+- Job `f1568b9f` finished with 22 items done and **11 failed**, not 8, and it reports an estimated **US$0.011**. It was an AI summary of stored pages, not a $0 read. I submit no further paid or AI reads for Monash without the Platform Admin's approval.
+- The intake re-prove jobs `f8cb0aea` and `b850c31e` are done. `0101330`, `0101541` and `0101139` show admitted. `0100729`, `110786A` and `069580E` are still absent with "rule_needed", although their stored pages print "First Semester (February), Second Semester (July)". S1-Build P0 item 3 stands for these three.
+
+**Why the gains stop here.** Of the 1,848 missing values:
+- 1,091 belong to the 182 unlinked courses, which cannot take values until each has an identity outcome;
+- 479 are absent on Monash's own pages (for example, Monash pages print no closing dates);
+- 278 are open on linked courses, mostly waiting on the intake rule (P0 item 3), #2269, or Layer 4.
+
+The remaining blockers need Platform Admin decisions, not more reads:
+- **A. 98 courses: hold as not offered through a course page, via `security.course_offering_hold_v1`.** 76 joint or partner research degrees, 17 single research degrees and 5 non-award registrations. 588 missing values would move from "open" to a recorded outcome. These are not admissions.
+- **B. 46 courses bound by manual identity to old handbook pages.** Rebinding them touches protected manual locks. Each needs a named approval.
+- **C. 69 coursework courses with no current page in the stored copies.** To confirm whether they are offered, either a Monash source that lists current codes is needed, or a paid capture with a credit limit.
+
+**Next for S1-Build (P0 unchanged, items 1 to 4).** Plus item 5, a generic refind defect: a guide PDF that prints many course codes (evidence `9fab5d3e`, 66 codes) should not create refind conflicts.
+
+HANDOVER
+Next destination: Platform Admin (decisions A, B, C); S1-Build (P0 items 1 to 5)
+Required action: Platform Admin decides A, B and C; S1-Build items 1 to 5 today.
+Next action: on decision A, apply the holds and read them back; on P0 item 3, re-run the intake writer for the three keys; Monash mapping v27 draft once verified 2027 trimester and term dates are stored.
+Next booking: none. Resumes on a Platform Admin reply.
+
+Finished: 17 Dec 2026, 15:40:19 AEDT
