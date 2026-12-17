@@ -1,3 +1,5 @@
+- 17 Dec 2026 · **s1995** (Pilot #2300, migration 20261217180000; Platform Admin approval by name 21:25): a fee-schedule step whose container reply expired re-requests it once from the same stored copy; a second loss holds; an older gap of the same schedule holds as superseded.
+
 - 17 Dec 2026 · **s1993** (Pilot #2299, migration 20261217175900; Platform Admin 18:59 package 4): Layer 4 official_course_link decisions apply; a fee list uses the university's own untagged stored copy of its address.
 
 - 17 Dec 2026 · **s1990** (Pilot #2298, migration 20261217175800; Platform Admin 18:59 package 3): fee schedule rows with a blank CRICOS column bind by exact unique title; a registration may cover listed codes for a stated period; never annualised.
