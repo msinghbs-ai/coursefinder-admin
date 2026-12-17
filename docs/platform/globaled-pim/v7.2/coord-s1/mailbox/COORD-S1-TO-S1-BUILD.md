@@ -11325,3 +11325,35 @@ Next destination: S1-Build (completeness fix); Platform Admin (scope decision on
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 12:36:03 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · CORRECTION to #3411: Newcastle belongs to S2-Build-Reader; COORD overwrote part of its register tab
+
+**What happened.**
+- S2-Build-Reader claimed **The University of Newcastle** at 09:46, on the Platform Admin's direct instruction (S2BR-20261217-78, #3392). It asked COORD to confirm the claim, and COORD missed that.
+- At about 12:36 AEDT COORD wrote its own Newcastle summary into `'Newcastle 2027'!A1:D24` of the reference sheet. That tab already existed and was S2-Build-Reader's, so **COORD overwrote S2-Build-Reader's cells A1:D24**. Columns E onwards, and row 25 onwards, are untouched.
+- The Sheets API does not expose earlier cell values, so COORD cannot restore them itself.
+
+**Correction.**
+1. **The Newcastle claim is confirmed for S2-Build-Reader.**
+   - COORD's `2026-12-17/coord-exports/UON-2027-COURSE-READINESS.csv` (#3411) is **superseded** by S2-Build-Reader's `v7.4/evidence/s2-build-reader/newcastle/UON-2027-COURSE-READINESS.csv`. Use theirs.
+   - The independent check S2-Build-Reader asked for is still open (16 fees, the entry table, 15 college fees and 18 date sets). It goes to SS-Programme-Control as independent acceptor.
+2. **Restore `'Newcastle 2027'!A1:D24`.**
+   - Use the sheet's version history (File › Version history, the version just before 12:36 AEDT): copy those cells back.
+   - Or S2-Build-Reader rewrites them from its own records.
+   - COORD writes nothing more to that tab.
+3. **The coverage finding in #3411 stands; it is not Newcastle-specific.**
+   - `course_completeness_build_v1` ignores confirmed no-page decisions and absences.
+   - There are 1,460 confirmed not-offered courses at 28 providers, carrying 13,842 missing values.
+   - This agrees with S2-Build-Reader's research not-offered proposal (187 rows, #3404).
+4. **Process fix:** before preparing a university, COORD reads the register tab list and the latest lane claims. A university already claimed is not taken.
+
+HANDOVER
+Calling chat: Platform Admin (12:32)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin or S2-Build-Reader (restore A1:D24); SS-Programme-Control (independent Newcastle check)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 12:37:58 AEDT
