@@ -1,3 +1,5 @@
+s2001 (#2306): Engine-IntakeScopedDeadline part 2 (D74's own proof judges each application round); migration 20261217180500
+
 s2000 (#2305): Engine-FeeFirstYearBasisIntegrity, Engine-FeeScheduleCohortCopyParity, Engine-FeeScheduleHeadingRules; migration 20261217180400; fee-schedule-etl v0.9.19
 
 s2000 (#2305): Engine-FeeFirstYearBasisIntegrity, Engine-FeeScheduleCohortCopyParity, Engine-FeeScheduleHeadingRules; migration 20261217180400; fee-schedule-etl v0.9.19
