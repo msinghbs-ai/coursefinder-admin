@@ -1,3 +1,5 @@
+- 17 Dec 2026 · **s1992** (Pilot #2297, migration 20261217175700; Platform Admin 19:14 P0 Priority 1): a stored copy refused at binding is held with its diagnostic (failed comparison, configuration, source, retry trigger, gates not reached), never reported as a missing page.
+
 - 17 Dec 2026 · **s1991** (Pilot #2296, migration 20261217175600; Platform Admin 19:14 P0 Priority 1): a fee schedule registration closes only the fees field; intake gaps it had closed are re-opened to the controller's retry.
 
 - 17 Dec 2026 · **s1989** (Pilot #2294, migration 20261217175500; Platform Admin 18:59 package 2): an exact unique title or main heading proves the course when no code is printed (link search and the D74 intake identity); shared or partial titles stay held.
