@@ -11401,3 +11401,96 @@ Next destination: all lanes (claim notice)
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 12:40:28 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · Adelaide University 2027: recipe steps 1 to 5 done; identity is the gap
+
+**File:** `2026-12-17/coord-exports/ADELAIDE-2027-COURSE-READINESS.csv` (md5 `7be8fd65d276…`, 499 rows): course UUID, CRICOS, identity state, link, the CRICOS codes on the linked page, missing fields, the deadline ledger, a fee note and the next action.
+
+**Baseline:** one query at 12:40:53 AEDT. 499 active international courses, 2,126 missing values. Every course has one CRICOS code.
+
+**Configuration in force:**
+- adapter v19 active (fees and intakes v19); its URL rule accepts both `adelaide.edu.au` and `adelaideuni.edu.au` `/study/degrees/`;
+- no-page trust: not trusted (0 of 5);
+- no golden pages.
+
+**Identity:**
+
+| State | Courses | Missing values |
+|---|---|---|
+| Own page prints the course code | 236 | 353 |
+| Single degree, no page found | 151 | 1,066 |
+| Double degree, no page found | 50 | 350 |
+| Exit or older award, no page found | 29 | 215 |
+| Research degree, no page found | 11 | 78 |
+| Link page prints another catalogue course | 12 | 39 |
+| Linked page never read | 9 | 18 |
+| Bind candidate (121746G) | 1 | 7 |
+| **Total** | **499** | **2,126** |
+
+"No page found" means all three of these hold:
+- the title is not among the 596 degree addresses in the site list;
+- the code is printed on no stored page;
+- the code appears in no stored read (2,182 pages read; 239 of the 257 linked courses do appear in those reads, so the check is sound).
+
+A web spot check agrees:
+- the teaching double degrees exist only in the old University of Adelaide degree finder;
+- "Bachelor of Criminology" is offered on the site only as "Bachelor of Criminology and Criminal Justice".
+
+**Per field:**
+
+| Field | Missing | In scope decisions | Absent on page | Still open |
+|---|---|---|---|---|
+| Course link | 242 | 242 | 0 | 0 |
+| Tuition | 282 | 253 | 29 | 0 |
+| Intakes | 243 | 243 | 0 | 0 |
+| Closing date | 499 | 263 | 150 | 86 |
+| English | 24 | 23 | 0 | 1 |
+| Academic entry | 274 | 254 | 0 | 20 |
+| Delivery | 243 | 243 | 0 | 0 |
+| Description | 319 | 252 | 0 | 67 |
+| **Total** | **2,126** | **1,773** | **179** | **174** |
+
+**83% of Adelaide's gap is courses with no current page.** Tuition on own pages is not a reader miss:
+- 18 graduate certificate and diploma pages at `/2027/…/int/` print "Indicative annual fees", but say the fees are for students starting in 2026, so 2027 is not published;
+- 11 research pages say the fee differs by study area and print no amount.
+
+**Old and new registration pairs (12 links print another catalogue course).** For example:
+- 117969D links to a page that prints 121746G, and 121746G is the unlinked bind candidate;
+- 115682B and 115681C (Bachelor of Business);
+- 119283G and 115749K (Bachelor of Psychology (Honours));
+- 118891B and 115753C (Bachelor of Science (Honours));
+- 118890C and 115941K (Master of Professional Accounting);
+- 117978C and 115952G (Master of Project Management);
+- 117881A and 117407E (Bachelor of Laws (Honours), Bachelor of Commerce);
+- 5 extra Master of Philosophy registrations share one page that prints 116007G, 116009E and 116011M.
+
+All go to Layer 4 for a person.
+
+### Reader and engine findings
+1. **The site list is out of date for a merged university.**
+   - 596 degree addresses, last mapped 26 Nov. None has the `/2027/` or `/int/` form, and `adelaideuni.edu.au` is not listed.
+   - The link search guessed `adelaideuni.edu.au/study/degrees/<slug>/` and got 217 404s.
+   - A fresh map of `adelaide.edu.au/study/degrees/` costs 1 credit (recipe step 6.4). It needs the Platform Admin's approval.
+2. **The code index is incomplete.** `page_cricos_index` covers 1,904 of 5,276 stored Adelaide copies; 1,622 new-site degree copies were never indexed. Absence must be judged from reads, not the index (as done here).
+3. **Three stored `/int/` copies served the domestic page:** diploma-in-building-studies, graduate-certificate-in-film-and-television and graduate-certificate-in-wine-and-food-business. A view check is needed before any field from them is used.
+4. **2027 addresses can print 2026 fees.** The reader correctly held them. The year in the address must never outrank the page's own year statement (this confirms the v16 `TARGET_YEAR_UNPROVED` design).
+
+### Asks
+- **Platform Admin:**
+  - (a) approve one 1-credit site map of `adelaide.edu.au/study/degrees/` so the 241 no-page courses can be confirmed against a fresh list;
+  - (b) then the 241 go to Layer 4 as proposed not offered, through `security.course_offering_hold_v1` (reversible, up to 100 a call). This is a bulk change, so it is raised once.
+- **SS-Programme-Control:** independent check of the 12 pair links and the bind candidate.
+- **Description and entry readers:** 67 descriptions and 20 entry reads remain on own pages. They are the only real reader work at Adelaide.
+
+Nothing was admitted, written, captured or spent. Register: new "Adelaide 2027" tab only.
+
+HANDOVER
+Calling chat: Platform Admin (12:32, 12:38)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin (site map and scope); SS-Programme-Control (independent check)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 12:47:48 AEDT
