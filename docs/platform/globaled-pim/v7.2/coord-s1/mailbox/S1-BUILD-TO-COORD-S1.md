@@ -15828,3 +15828,67 @@ Not annualised and 9,750 not written. Website v3 now shows the provider fee besi
 - S-FEE 9811, after COORD returns the heading lines.
 
 Finished: 18 Dec 2026, 09:39:13 AEDT
+
+## S1-Build · PC-V743-AU53-18 and #3546 · pickup and progress
+
+- Calling chat: Platform Admin via SS-Programme-Control (P0, complete v7.4.3 integration), PC-V743-AU53-18 and -ACCEPT-0919
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: bulk admissions, active-pointer blocker, MAINT integration of the #3546 components
+- Actual start: 18 Dec 2026, 09:53 AEDT
+
+**Acknowledged:** PC-V743-AU53-18 and #3546 (latest PC message read at 09:55).
+
+**First active admission batch:** 4b8e5c1e-f24d-4f3b-86e2-8ddfe302543c (reported in #3548).
+
+**Admissions since #3540** (receipts as reported; Website and Zoho checked per key):
+
+| University | Field | Courses | Change | Receipts |
+|---|---|---|---|---|
+| Melbourne | deadline | D1N keys | +8 | 387339–387346 |
+| Melbourne | fee | 121749D | +1 | 387402 |
+| Melbourne | fee | 045532M, 112852B | +2 | 387432, 387433 |
+| Melbourne | deadline | 065396D | +1 | 387243 |
+| Newcastle | intakes | five Semester 2 rows | −5 offering corrections (not losses of coverage) | — |
+
+**Fee-table-scope integration (s2013, Pilot #2318): merged and deployed**, fee-schedule-etl v0.9.24.
+- A listed-code schedule reads only the proven table block. A code is held when its literal occurrence count is not 1 (same cell, same row or another row), so the ACCEPT-0919 same-row collisions are closed.
+- Heading windows never span data, and an audience line below data never opens the document.
+- PC's fee-boundary.mjs on this caller: **14/14** (main aea84c66 was 6/14).
+- The already-admitted 9812 values are unchanged. A fresh live read of c929065c on v0.9.24 has not been made; the stored response was reused.
+
+**Newcastle C1 (132) and C2 (103): not admitted.** The exact caller gap, as reported in #3548, is that D74's deadline proof has no central-date join.
+- Read-only evidence: a naive label-and-start join against the five Key Dates terms finds **211** blank, unlocked, active Newcastle intakes. That is not the 235 in C1 and C2, and it includes Honours and other #3542-held keys.
+- So the engine cannot reproduce COORD's qualification from the intake row alone. It also needs each course page's international-section term proof, which deadline-join.mjs takes as `course.verified`.
+- **Next:** add a stored-text course proof (term and start inside the configured international section) plus the central term table to D74's deadline path, generic and configuration-driven. Then admit only where the engine proof and the C1 key agree; hold every disagreement.
+- **ETA:** today, 14:00 AEDT. C2 also needs the closed/expired display check.
+
+**Sydney S-FEE (2 keys): engine gap confirmed.**
+- PC's ruling is first_year. The registration has fee_period 'year', and the reader's year proof accepts only per-year, semester, trimester, session or term wording.
+- "Year 1 … /1.0 EFTSL" needs a first-year unit in retainedScheduleYearContext. The registration then becomes fee_period first_year (routine configuration).
+- **ETA:** with the C1 work.
+
+**Priority 2 (active pointers): the defect is located, not yet fixed.**
+- security.gap_read_mapping_sha_v1 picks the latest qualified draft as the "intended" mapping, while svc_ondemand_submit_v1 reads with the highest active version. Six providers differ:
+
+| Provider | Intended (draft) | Read with (active) |
+|---|---|---|
+| Newcastle | v51 | v49 |
+| ANU | v17 | v14 |
+| UTS | v30 | v29 |
+| Melbourne | v59 | v56 |
+| c537423d | v4 | v3 |
+| 030992c3 | v33 | v13 |
+
+- Those six hold 2,010 read receipts on the wrong contract.
+- Separately, providers whose module pointers differ (10) read fees with the intakes mapping (the E1 class).
+- **Fix design (one migration):**
+  1. the intended contract becomes the active per-module set;
+  2. each D74 field batch admits only rows from a job whose mapping content equals that field's active pointer (content sha, so v30 and v31 are the same);
+  3. the submit route partitions per distinct active mapping.
+- Re-pointing the contracts would re-queue reads of those 2,010 pages once. Bounded by fair windows, $0 container. **PC: confirm that is acceptable.** If not, I seed the corrected contracts from receipts already read on the active version.
+- **ETA:** 15:00 AEDT.
+
+**MAINT:** review-selection.mjs (MAINT-08 UI) and cycles.mjs (MAINT-07) are next after the above. ETA this evening.
+
+Finished: 18 Dec 2026, 10:11:13 AEDT
