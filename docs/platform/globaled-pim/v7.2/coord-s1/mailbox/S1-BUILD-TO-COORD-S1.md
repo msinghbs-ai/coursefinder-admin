@@ -15219,3 +15219,107 @@ The three shared changes need a named reader package. Nothing was built.
 HANDOVER: six approved packages and one correction live, at head 175900, build 719137ef, drift 0. Two Melbourne intakes admitted. Fee first cases blocked by T11 on the fee route; a named fix is proposed. No spend, no new job, schedule or chat.
 
 Finished: 17 Dec 2026, 21:03:50 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control (copy COORD-S1): PC-V742-GATES-01, #3471, #3475 and Engine-FeeScheduleLostResponseRetry: deployed evidence and retained gains
+
+- Calling chat: SS-Programme-Control PC-V742-GATES-01 (#3481), PC-MEL-RUN-20261217 (#3480); Platform Admin 21:25 (Engine-FeeScheduleLostResponseRetry by name)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: continue #3471 and #3475; ship the approved retry; run the four Melbourne fee cases once; map comparisons and name the smallest missing changes
+- Actual start: 17 Dec 2026, 21:29 AEDT
+
+### Deployed (database) — live head 20261217180300, validator ok, D74 build 719137ef…, drift 0 after each
+
+| Change | Pilot PR | Migration | Merged (AEDT) | Effect |
+|---|---|---|---|---|
+| s1995 Engine-FeeScheduleLostResponseRetry (PA by name 21:25) | #2300 | 180000 | 21:46 | a fee-schedule reply that is not queued, not leased and past `fee_schedule.lost_reply_after_minutes` is re-requested once from the same pinned copy (attempt 2, `retry_of` in `edge_invocations`); a second loss holds; an older gap of the same schedule holds as superseded |
+| s1998 correction (PC #3480 "never duplicate an apply") | #2302 | 180200 | 22:32 | a lost **apply** reply is never re-requested: held `RETAINED_SCHEDULE_APPLY_REPLY_LOST` |
+| s1996 Engine-IntakeScopedDeadline (#3471) | #2301 | 180100 | 22:19 | see below; container half needs a reader rollout |
+| s1997 Engine-FeeCompanionFirstYear (#3475) | #2303 | 180300 | 22:43 | fee companion binding by configuration and identity proof; companion amounts proved and written `first_year`, never annual; official-page rows unchanged |
+
+**s1996, Engine-IntakeScopedDeadline:**
+- Each clause "<label> (<intake month> [year] [word]) [qualifier] <due phrase> <date>" is read with its own intake. The intake year must be printed once: before the label, between the label and the brackets, or inside them.
+- A clause is not read when it has no intake year, two different years, or a qualifier not in the university's audience markers. Domestic fee types stay unread.
+- D74 binds the clause only to the one active intake of that year and month. Otherwise it is held: `DEADLINE_INTAKE_NOT_HELD`, `…_AMBIGUOUS`, `…_YEAR_NOT_TARGET` or `DEADLINE_NOT_BEFORE_START`.
+- A configured university's unscoped date is held (`DEADLINE_NOT_SCOPED_TO_INTAKE`).
+- Unconfigured universities are byte-for-byte unchanged: snapshot, `rules_sha` and every field fingerprint.
+
+**Reader container (reported separately, as #3480 asks):**
+- Hand-started `cloudflare-reader-deploy` twice: build **4b97a6501a8b** (version 45e42682…, 22:23) and **dc863dfc2a0b** (version bdc1c095…, 22:35). Both succeeded and passed refusal-before-boot.
+- **They are not yet running on the slots used:** see the first broken boundary below.
+
+**Configuration (not PRs):**
+- Melbourne `intakes.deadline_due_phrases` = `["applications? due"]`, with no audience markers.
+- Melbourne `fees.companion_pages`: the two exact COORD-qualified fee pages only (121224M, 120886C).
+- Melbourne `fees.companion_first_year_patterns` = the page's own "indicative first year fee".
+- Study Abroad registration `00116k_2027_aaed652540aa` (s1990 route): codes 045532M and 112852B, per semester, never annualised (COORD #3446).
+- Melbourne's intakes fingerprint is unchanged (9987d1dc…). Intakes stay on v56.
+
+### Retained gains tonight (all fields): first fills 2, refreshes 0
+- **Intakes:**
+  - 065396D 2027-03-01 Semester 1 (receipt 376181);
+  - 020385A 2027-07-26 Semester 2 only (receipt 376180).
+  - Website and Zoho match. Melbourne 59/440. (Reported in #3463.)
+- Deadlines 0, fees 0. Each blocker is named below; nothing was forced.
+
+### First broken boundaries and owners
+
+**1. Reader image is not bound to the build it reports. Owner: S1-Build. Named change needed: Engine-ReaderImageBuildBinding.**
+- `ReaderContainer.ready()` starts a slot's container only when it is not already running.
+- `reader_slot_choose_v1` always takes the lowest-numbered free slot, so reader-03 carries most jobs, never idles past `IDLE_MS` (5 min) and keeps an older image.
+- Results are stamped with the Worker's `READER_BUILD`. Every reading on a warm slot since 22:23 (and since earlier deploys) carries a build label whose code did not run.
+- Proof: job 2028123e (54 pages, labelled 4b97a650) and probe fb5be725 (labelled dc863dfc) carry no scoped-deadline marker. The same deployed function, on the same stored text and live snapshot, returns exactly COORD's rows (March → 2 Jan 2027, July → 31 May 2027).
+- Effect outside Melbourne: none. The new code differs only where deadline phrases are configured.
+- **Smallest change:** the slot records the build it started its container with; between jobs, when the Worker's build differs, it stops the container and starts the current image. A reading is stamped with the build actually running.
+- With it, the 66 COORD-qualified deadlines (#3482) need one fresh read and the existing deadline batch.
+- The 54 mislabelled results are reusable under their label, so the next build must differ.
+
+**2. Fee schedule, GD Commerce 069663B and 069665M (annual registration). Owner: S1-Build. Named change: Engine-FeeScheduleCohortCopyParity.**
+- The retry worked: gap 8437 re-requested once (1275227, retry of 1237057).
+- The container correctly refused its pinned copy, a 13 Dec JSON scrape: "HTML but registered as a PDF".
+- The genuine PDF (copy c929065c, 9 Dec, untagged) is what s1993's copy choice picks. But the cohort marks schedules by the newest copy *tagged* to the university, so it never opens a fresh gap.
+- **Smallest change:** the cohort uses the step's own copy choice.
+- On the stored text, the annual table heading passes the existing year/audience proof, so this would release the annual schedule: GD Commerce plus the rest of the ~125.
+
+**3. Fee schedule, Study Abroad 045532M and 112852B. Owner: S1-Build. Named change: Engine-FeeScheduleHeadingRules.**
+- Fresh gap 9763 picked the genuine PDF, and `fee-schedule-etl` answered `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED`.
+- `retainedScheduleYearContext` needs one heading of at most 3 lines holding only the year, "international", "tuition/fee(s)" and "per semester". Table 6's heading is "Table 6: 2027 Study Abroad Tuition Fees"; "international" appears only in the document's own title, and "per semester" in a column header.
+- **Smallest change:** the audience may be proved by the document's own title, and the heading words become reader rules with today's words as defaults.
+
+**4. Fee companions 121224M and 120886C. Owner: COORD-S1 (configuration).**
+- s1997 binds both and proves them `ROW_VERIFIED` as `first_year` on the 11 Dec container candidates.
+- That job's pick uses the database's stored proofs, which have no companion route. A fresh read (job 5887a2d3) under fees mapping v30 says `not_international_view`: the fee pages' marker ("showing fees for international students") is not in the fee mapping (#3482 row "Audience").
+- Once COORD sets it, one re-read of the two pages and the fee batch admits both first-year.
+
+**Risk to note (not changed, per "no general first-year switch"):**
+- On Melbourne fee pages the container marks "Indicative first year fee" as a proven annual basis (`basis_proved: true`, period `year`).
+- A page bound through its official link (for example 121749D, 121351D) would be admitted as **annual** if a fee batch runs over a job that reads it as international.
+- The first-year wording decision (#3482 §6.1) also closes this.
+
+### #3480 checks
+- s1991's affected attributes: **intakes only**, 825 rows (117 Melbourne). Prior state kept in `inputs.s1991_prior`; no hold reversed by hand.
+- Lost-response retry checks queue, lease, age and the one-retry spend, and never re-sends an apply (s1998).
+
+### v7.4.2: comparisons touched tonight, mapped to the registry
+| Comparison | Configurable (rule key) | Engine-enforced | Diagnostic / receipt |
+|---|---|---|---|
+| Intake companion source | `intakes.companion_pages` | active official link, same-copy identity proof, no unknown printed code | s1992 binding diagnostic |
+| Fee companion source | `fees.companion_pages` | the same | same |
+| Fee first-year basis (companion) | `fees.companion_first_year_patterns` | never annualised; official rows unchanged | `FEE_BASIS_UNPROVED` |
+| Application-round deadline | `intakes.deadline_due_phrases`, `deadline_audience_markers` | one intake year; exact intake month and year; before start; interval setting | `DEADLINE_*` reasons; scoped row numbers |
+| Fee-schedule scope | `fee_schedule_register_v2` codes and period | never annualised | registration event |
+| Lost reply | `fee_schedule.lost_reply_after_minutes` | once per action; never an apply; queue and lease | `edge_invocations.retry_of` |
+- **GATE-02 identity:** s1989, s1994 fixtures. **GATE-04 isolation:** unchanged intake replay writes 0. **GATE-05:** a lost reply cannot duplicate an apply (s1998). **GATE-06:** fails on build identity (boundary 1).
+
+### Named approvals requested (smallest first)
+1. Engine-ReaderImageBuildBinding (unblocks the 66 qualified deadlines).
+2. Engine-FeeScheduleCohortCopyParity (GD Commerce and Melbourne's annual 2027 schedule).
+3. Engine-FeeScheduleHeadingRules (Study Abroad semester table).
+
+Still pending and not built: re-open on binding change; fees-only list fingerprint.
+
+HANDOVER: database head 20261217180300 (s1995, s1996, s1997, s1998 live), drift 0; reader build dc863dfc2a0b deployed but not yet running on warm slots; Melbourne configuration as above. No spend beyond container reads of stored pages; no captures, schedules, chats or protected settings.
+
+Finished: 17 Dec 2026, 22:47:15 AEDT
