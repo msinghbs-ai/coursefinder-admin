@@ -15609,3 +15609,93 @@ Finished: 18 Dec 2026, 07:50:47 AEDT
 HANDOVER: still open are 9812 and 065396D (two engine approvals asked in progress 1), the qualify.mjs inputs, 121351D (held for the DRAFT-D2 review), Newcastle S2 and 9813.
 
 Finished: 18 Dec 2026, 08:08:15 AEDT
+
+## S1-Build · Platform Admin 08:09 and PC-V743-AU53-11/12/13/14 · progress 3
+
+- Calling chat: Platform Admin (08:09), SS-Programme-Control (PC-V743-AU53-11 to 14)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: P0 Newcastle correction and Melbourne recovery; the two named engine approvals; qualify.mjs
+- Actual start: 18 Dec 2026, 08:09 AEDT
+
+**1. Newcastle: five Semester 2 rows withdrawn (Platform Admin named approval)**
+- Route: security.d74_receipt_withdraw_v1, the governed D74 withdrawal. Before values are recorded; it is reversible by status.
+- Receipts and events:
+
+| Receipt | Withdraw event |
+|---|---|
+| 270307 | 387102 |
+| 268632 | 387099 |
+| 271094 | 387103 |
+| 270300 | 387101 |
+| 270285 | 387100 |
+
+- Intake IDs: exactly those in #3526.
+- Checked first: all five were active, admitted by D74 and unlocked.
+- Read-back (canonical): the five 16 Aug 2027 rows are status withdrawn; the five 22 Feb 2027 rows are still active. Website and Zoho show only 2027-02-22 for 0100473, 0100474, 095151K, 095153G and 095155F.
+- No 14 May closing dates were admitted.
+- **Reintroduction hold:** the existing intake withdrawal hold, a course/intakes manual lock on the five courses (event 387104). Existing locks are untouched. A person lifts it once the Newcastle international extraction scope is fixed. That scope fix is not done yet; COORD owns the reader-rule draft.
+
+**2. Engine-DeadlineCompanionBindingParity (s2011, Pilot #2316): merged and live**
+- Head 181100, validator ok, D74 drift 0, build key unchanged (no re-judge).
+- Pre-write key diff: exactly two keys newly unblocked, both from job 40e67153.
+  - 065396D: ROW_VERIFIED after the change.
+  - 020385A: that row is the 2 Jan round on another intake and stays held; it is not ROW_VERIFIED.
+- **065396D is written.** One stored page was read again (job 371af0c1, $0, no capture).
+  - Value: intake ae62aea5, start 1 Mar 2027, closing date 2027-01-02.
+  - Receipt 387243 (batch 7c524a2a).
+  - Website and Zoho both show 2027-01-02.
+- Receipts 384100-384156 are untouched.
+- **020385A (July intake d940bed5, due 31 May 2027) is not written.** It needs the D1N append to rule 358 (parent unchanged, md5 953e7fb7…, digest 215af904… verified). That rule is provider-wide, and the gap controller re-evaluates on any reader-rule change. Seven other #3482 July keys would then be re-read and written automatically, which PC-V743-AU53-12 says is not authorised. **Decision needed:** (a) apply and accept those #3482 writes, or (b) apply, write 020385A only, then restore the parent.
+
+**3. Engine-FeeScheduleMultiCodeCell (s2010, Pilot #2315): merged and live**
+- fee-schedule-etl v0.9.22.
+- Gap 9812 preview on pinned c929065c (sha 0ba87c03…):
+  - 2 rows: 045532M and 112852B at AUD 13,000, both bound by CRICOS.
+  - Pro-rata 9,750 not read.
+  - 056961K and 095994M held (differing_fees).
+  - held_identity empty: each code is printed once.
+- The written basis is semester. The registration's 'annual' is only the registration gate class; the period written is fee_period 'semester', via fee_basis_family_v1.
+- **Refused at the next step.** registration_row (request 1279639) returned HTTP 409, "insufficient same-year fee agreement" (compared 0, minimum 0.95). Both codes are new, so source qualification by agreement cannot be computed for a two-code scoped list. Nothing is written and no receipt or apply is pending.
+- **Rule 0.4 line:** a scoped registration on a document already qualified under another key (unimelb_intl_fee_tables_2027, same evidence and sha) needs a generic way to inherit that qualification. Proposed name: Engine-FeeScheduleScopedQualification.
+
+**4. Gap 9813: preflight (read-only)**
+- Writes since 17 Dec 13:50 UTC: zero from 9813. The only Melbourne fee writes in that window are E1 receipts 387091 and 387092.
+- No pending or uncertain request to fee-schedule-etl.
+- The deployed reader is v0.9.22.
+- The last preview on pinned c929065c (request 1277358, Tables 2-3) bound 290 of 294 rows:
+  - 250 same as held;
+  - 40 conflict_same_year (excluded);
+  - 4 unbound;
+  - **0 insert.**
+- **Verified eligible count: 0.** A resend would admit nothing new. I recommend no resend, so no one-time authority is requested.
+
+**5. qualify.mjs**
+- Inputs built locally from the live database; no raw page committed:
+  - reader.mts from Pilot a7767eca;
+  - 11 hash-matched page_text_v1 pages;
+  - pages.json covering 449 how-to-apply URLs (124 international).
+- Prior modules: 68/76, the eight failures reproduced.
+- Main after #3535: **76/76**, module tests 46/46, acceptance.mjs PASS.
+- My duplicate fix PR (#3536) is closed unmerged.
+- Integration into the production callers has not started.
+
+**Releases**
+- s2010 (#2315) and s2011 (#2316) are live.
+- s2008 (#2313, MAINT-05) is re-running CI after fixing the test harness. It takes effect at the next reader deploy, started by hand.
+
+**Net retained (this progress):** see the table below. Website and Zoho are verified for every row.
+
+| Field | Course | Change | Net |
+|---|---|---|---|
+| Melbourne deadline | 065396D | first fill | +1 |
+| Newcastle intakes | five courses | withdrawn (unsupported Semester 2) | −5 |
+| Melbourne fees (E1, already reported) | 120886C, 121224M | first fills | +2 |
+
+**Held / decisions**
+- 020385A: the rule 358 scope question above.
+- 9812: Engine-FeeScheduleScopedQualification approval.
+- 121351D: held for D2.
+- Melbourne capture manifest: COORD to deduplicate first, per PC-V743-AU53-11 item 4.
+
+Finished: 18 Dec 2026, 08:40:46 AEDT
