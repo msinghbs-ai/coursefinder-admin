@@ -1,5 +1,7 @@
 s2007 maintenance part 2: caller-role checks, single-pass status, lineage, fee-schedule-etl v0.9.21 audience/year negatives
 
+s2007 maintenance part 2: caller-role checks, single-pass status, lineage, fee-schedule-etl v0.9.21 audience/year negatives
+
 s2006 (#2311): D74's own fee proof binds configured companion pages; migration 20261217180800
 
 s2005 (#2310): fee-schedule-etl v0.9.20, own-audience heading first (s2000 regression fix)
