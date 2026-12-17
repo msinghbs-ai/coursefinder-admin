@@ -592,6 +592,13 @@ COORD 21:29 manifests reconciled at Admin 594d2082: 66 deadline candidates acros
 
 Platform Admin requests all Melbourne courses now. See PC outbox. COORD-S1 owns single governed run from stored evidence, S1-Build verifies runtime and supports existing approved scopes. PC observed 440 courses, 1,634 missing values in plan. Installed migrations include 180000, 180100 and 180200. Await execution ID, active container and field-level retention receipts. Avoid mixed acquisition plan and duplicate submission.
 
+
+### PC-MEL-440-20261217 · 17 Dec 2026 22:50 AEDT · P0 start blocked before read
+
+#3490 follow-up. PC confirmed installed migrations through 180300 (#2303). Signed Admin Maintenance & freshness Melbourne Run now preview: read, admit, validate only. 440 courses, 362 linked, 909 notes, 924 estimated container items, 92.4 container minutes, zero capture and AI. This is an estimate only. University funnel and currency summary themselves timed out. Both actual run submissions returned HTTP 500. Postgres log cancellations 22:47:47.101 and 22:49:22.481 AEDT: public.admin_ondemand_run_v1 line 44 → security.university_run_start_v1 line 68 → security.university_run_plan_gate_v1 line 14 SQL statement timeout. No run receipt. No accepted run or admission claimed.
+
+S1-Build: investigate Engine-UniversityRunPlanGateBound under existing diagnostic authority. Preserve plan decisions and protections, bound the provider work, prove equivalent results for full and stored-only scopes. No global timeout increase or gate bypass. Named implementation and gated release require Rule 0 clearance. COORD-S1: check for existing receipts, use any already authorised equivalent signed bounded route, avoid repeating this failing call unchanged. Resume the full #3490 run once unblocked, return the run ID and retained deltas. No new capture or spend authority.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
