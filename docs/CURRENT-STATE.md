@@ -1,3 +1,5 @@
+- 17 Dec 2026: Pilot #2288 (s1982, migration 20261217174900) — in the fees proof equivalence, two proofs that both refuse the same course compare as equal (both reasons recorded, equal_rule both_refuse); any admitting difference still shuts the gate.
+
 - 17 Dec 2026: Pilot #2287 (s1981, migration 20261217174800) — typed admission classifies the fee basis from the page's own quote (D74 rules; the fee row compared only); report mode records outcomes without filtering the writers.
 
 - 17 Dec 2026: Pilot #2286 (s1980, migration 20261217174700) — Firecrawl meter reads the v2 credit-usage endpoint (address a setting), records failed reads, counts on the vendor billing period with the reading's age; firecrawl-credit job back on; plan_note corrected.
