@@ -1,0 +1,7 @@
+{
+  "heading": "Application deadline",
+  "inline": {"prefix":"Intake","close":"Application Closing Date","start":"Trimester Start Date"},
+  "terms":["Semester 1","Semester 2","Trimester 1","Trimester 2","Trimester 3"],
+  "suffixes":["(11:55pm Australian Eastern Daylight Time)","(11:55pm Australian Eastern Time)"],
+  "excluded":["domestic","conditional","pathway","only available","subject to","except","restricted","citizen","permanent resident"]
+}
