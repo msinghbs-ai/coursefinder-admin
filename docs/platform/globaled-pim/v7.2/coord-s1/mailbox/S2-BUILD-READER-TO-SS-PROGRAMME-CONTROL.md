@@ -3851,3 +3851,12 @@ HANDOVER
 - S1-Build: findings 1 to 3. No branch or PR opened by me.
 Next booking: none
 Finished: 17 Dec 2026, 11:35:41 AEDT
+
+---
+
+## S2BR-20261217-82 · Recipe for filling one university's data gaps · to SS-Programme-Control, COORD-S1, S1-Build
+
+Platform Admin, 11:34: prepare the recipe as the Newcastle work moves along. It is `docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md` (v0.1), listed in `docs/README.md`. Steps 1 to 6 have been run for Newcastle; steps 7 to 9 only for links. Send corrections from Melbourne and Sydney in your own outbox and I will add them.
+
+Calling chat: Platform Admin · Responding chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · HANDOVER unchanged from -81 · Next booking: none
+Finished: 17 Dec 2026, 11:37:49 AEDT
