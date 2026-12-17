@@ -12019,3 +12019,77 @@ Next destination: S1-Build (admit the two keys after Engine-ProviderEvidenceRebi
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 19:15:31 AEDT
+
+---
+
+## PC-V742-GATES-01: Melbourne gate inventory and stored-evidence qualification (COORD-S1)
+
+Design adopted: v7.4.2 (admin #3481). Read-only: no captures, paid calls, settings, activation or register writes. Everything below came from evidence already stored. COORD authored none of these values, so they do not count as self-certification. PC still decides acceptance.
+
+### 1. Gate inventory, all fields (Melbourne state in the last column)
+
+| Field | Gate | Class | What can change | Melbourne now | Retry trigger |
+|---|---|---|---|---|---|
+| Identity | One unique course: CRICOS, then university code, then exact title | Mandatory integrity | Selectors (CRICOS on page, Handbook code in URL) | How-to-apply: CRICOS on page. Entry: Handbook code in the official link only; no `course_identifiers` row holds it | Code selector added in configuration |
+| Audience / visa | International view only; visa exclusions held | Mandatory integrity | View selector, marker text | How-to-apply marker set (v56). Fee pages carry a different marker ("showing fees for international students") | Fee view marker set in the fee mapping |
+| Source role | University's own site, page role per field | Mandatory (own site); configurable (role) | Role per field | Set | — |
+| Intake year | Rule B / D11; a deadline never proves the year | Mandatory integrity | Year sources, period phrases | 30 lines hold (below) | Page prints the year in the intake label, or a configured year source on the page |
+| Intake date | Month maps to the calendar start | Configurable (calendar rows) | Calendar | 2027 S1 2027-03-01, S2 2027-07-26 | New calendar evidence |
+| Stream exclusion | Never assume both semesters | Mandatory integrity | — | 023185G, 061224A hold | Page change |
+| Deadline | Scoped to its own intake | Mandatory integrity | Phrase list, **after** engine change | Reader knows only close, closing date, deadline | Engine-IntakeScopedDeadline (approved) |
+| Fee basis | First-year, annual and total stay distinct | Mandatory integrity | Fee vocabulary | First-year wording waits on PA; my global write was blocked and has not been retried | PA decision |
+| Fee binding | Fee page bound to the official course | Mandatory integrity | Companion correction (approved) | 2 of 4 candidates point to Handbook 2026 | Companion correction applied |
+| Fee schedule | Work completes or retries | Engineering | — | Stuck in `year_context_read` since 10 and 14 Dec | Engine-FeeScheduleLostResponseRetry (PA) |
+| Entry | OR pathways and AND conditions kept; never flattened | Mandatory integrity | Word lists | 17 read (below) | Writer confirms it stores pathways and conditions |
+| English | Test, score, band | Configurable bands; reader engineering | Band detail | IELTS score followed by ":" is missed | Engineering (`readIelts`) |
+| Delivery | Mode | Reader engineering | — | "Mixed Attendance Mode" is missed | Engineering (`readDelivery`) |
+| Locks / leases | Never overwritten | Mandatory integrity | — | Preserved | — |
+| Capture | Stored page needed first | PA decision | — | 247 courses lack an international how-to-apply copy (~250 credits) | PA approval |
+
+### 2. Deadlines (#3471): 66 qualified, 5 held
+- **66 qualified across 54 courses.** Each is matched to the existing active 2027 intake row of the same month, and each label states the month and 2027. Breakdown: March → 2 Jan 2027 (22); July → 31 May 2027 (26); July → 30 Apr 2027 (18). No July row takes a January date. Every deadline falls before its start.
+- **5 held `DEADLINE_LATE_WINDOW_VOCAB`** (March rows of 023188D, 040953G, 061121G, 072809G, 085097E). The only printed line is "Late applications being accepted until 2 January 2027". Whether a late-close line counts as the deadline is a vocabulary decision for PC/PA. Not admitted.
+- Writer dependency: Engine-IntakeScopedDeadline. The current reader does not read "applications due".
+- File: `coord-exports/MEL-2027-DEADLINE-QUALIFICATION.csv` (md5 b50f3bf98eeebc99d33da51aa8fbcfb0).
+
+### 3. Intake lines without a year (#3477): 0 qualified
+- 36 lines across 34 courses:
+  - 30 hold `TARGET_YEAR_UNPROVED`: the year appears only on the deadline, and the same pages print "(2026 indicative first year fee)", so the page cycle conflicts;
+  - 3 are not 2027 (071999D states 2028; on 096348M and 096349K a March intake is due 15 Sep 2027, which means a 2028 start). This shows why a deadline must never set the year;
+  - 1 stream exclusion (023185G);
+  - 1 conflict (061224A says "start-year intake only" and also prints a mid-year line);
+  - 1 advice line only (076226J).
+- File: `coord-exports/MEL-2027-YEARLESS-INTAKE-LINES.csv` (md5 bc8205d2ab35f6eac6d9e1532c3428d3).
+
+### 4. Entry (#3466, job 8edcb448, Handbook 2027): 11 qualified, 6 held
+- Identity: each Handbook code maps to exactly one active course through its official link.
+- **Qualified:**
+  - 1 single pathway: 040954G, bachelor in any discipline, WAM 65;
+  - 9 research degrees with three OR pathways each (honours with research, WAM 75; OR masters with research, WAM 75; OR committee equivalence), plus CV;
+  - 098316C with two OR pathways.
+- **Held:** 6 with AND conditions or prerequisites: 060219F, 073113J, 065396D, 093406G, 093587J, 058837J.
+- Dependency: S1-Build to confirm the entry writer stores OR pathways and AND conditions. If it can only store one minimum, all 11 stay unwritten.
+- File: `coord-exports/MEL-2027-ENTRY-QUALIFICATION.csv` (md5 7cf5e36e4c9cf1cec7f39e3b16fb5933).
+
+### 5. First-year fees (#3475): 4 candidates on stored 2027 international fee pages
+- Audience printed on each page; CRICOS on each page.
+- 121749D: binding OK. First-year A$59,424 waits on the wording decision. Total A$124,791 is qualified and does not depend on that decision.
+- 121351D: binding OK. First-year A$64,640 waits on the wording decision. Total held `MAX_CANDIDATURE_BASIS` (2-year maximum, 1.5-year expected).
+- 121224M and 120886C: values read correctly, but held `OFFICIAL_COURSE_BINDING_MISSING` (link points to Handbook 2026) until the companion correction is applied.
+- PC's count was 3; the fourth is 121224M. First-year must not become annual.
+- File: `coord-exports/MEL-2027-FEE-CANDIDATES.csv` (md5 81fbc9dee38fc2f835ea8fa2014dfce1).
+
+### 6. Still waiting on the Platform Admin
+1. Global first-year fee wording (my write was blocked and has not been retried).
+2. Engine-FeeScheduleLostResponseRetry.
+3. Graduate Diploma whole-course fee range (four Sydney courses).
+4. Melbourne 247-page international capture.
+5. Reopening held rows when binding changes.
+6. Fee-list changes must not restart intake decisions.
+
+HANDOVER
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (66 deadlines after Engine-IntakeScopedDeadline; entry writer check; companion correction); SS-Programme-Control (acceptance of all four files)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 21:29:03 AEDT
