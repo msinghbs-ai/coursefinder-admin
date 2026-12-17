@@ -31,14 +31,20 @@ export function planPass(x) {
       a.module!==x.module || a.view!==x.view || !Number.isInteger(x.year) || x.year<1000 || x.year>9999)
     return hold('unknown_context')
   if (image!==actualImage) return hold('image_mismatch')
-  const sources=[x.source,...(x.alternates??[]).filter(s=>s?.role!=='central')]
+  const sources=[x.source,...(x.alternates??[]).filter(s=>s?.role!=='central' && s?.view===x.view && !s?.scope && !s?.locator)]
   const allowed=s=>exact(x,s) && s.approved===true && s.roleAllowed===true &&
-    [s.id,s.hash,s.role].every(named) && !s.protected && !s.conflict
+    [s.id,s.hash,s.role].every(named) && x.view==='international' &&
+    (s.role==='central' || s.view===x.view) &&
+    (s.audience===undefined || s.audience===x.view) &&
+    !['protected','conflict','conditional','held','locked','paused','exception','retained','uncertainWrite'].some(k=>s[k]) &&
+    (s.applyState===undefined || s.applyState==='none') && (s.guard===undefined || s.guard==='clear')
   if (!allowed(x.source) || x.source.role!==x.role) return hold('source_scope')
   if (!Array.isArray(h) || h.length>3) return hold('unknown_history')
   const identity=digest(['field-v1',...scope.map(k=>x[k]),a.version,a.digest,x.view,
     x.role,dependency,gate,image,x.source.id,x.source.hash])
-  if (x.legacy===true && !h.length && !named(x.previous)) {
+  // Compare only like schemas. Migrate a legacy digest lazily, even when populated.
+  const legacy=x.legacy===true || (x.previousSchema!==undefined && x.previousSchema!=='field-v1')
+  if (legacy && !h.length) {
     const result=compareField(null,identity,x.legacyEqual)
     if (result!=='changed') return {action:'hold',reason:result,identity}
   }
@@ -46,7 +52,7 @@ export function planPass(x) {
     fingerprint:digest([identity,s.role,s.id,s.hash,s.scope??null,s.locator??null])})
   const first=read(x.source)
   if (!h.length) {
-    if (x.previous===identity) return hold('unchanged')
+    if (!legacy && x.previous===identity) return hold('unchanged')
     return {...first,pass:1}
   }
   if (h.some((r,i)=>r?.identity!==identity || r.pass!==i+1 || !named(r.fingerprint)) ||

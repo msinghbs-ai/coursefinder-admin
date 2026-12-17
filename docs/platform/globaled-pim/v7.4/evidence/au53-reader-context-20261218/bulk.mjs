@@ -8,7 +8,7 @@
 //   website,zoho,target?}. Normalise the same field across all four snapshots.
 // Use null for proven absence, omit a surface for unknown. Use finite scalars
 // or flat objects of scalars, e.g. {overall:7,listening:6,...}. target is an
-// optional independent expected final value for approved positive controls.
+// required independent nonempty expected final value for all clear keys.
 // receipts: scoped successful writes only, {id,key,appliedAt,before,after}.
 // Use a stable receipt line ID if one receipt covers several target fields.
 // Counts are per field key. Retention and paired publication are separate.
@@ -81,6 +81,10 @@ export function verifyBulk({since,until,expectedKeys,rows,receipts}) {
         outcome = 'protected'
         if (writes.length || !same(r.before,r.canonical)) errors.add('protected_write')
       } else if (r.guard !== 'clear') errors.add('unknown_guard')
+      const lost=tuple(r.before) && Object.entries(r.before).some(([k,v])=>
+        v!==null && (!tuple(r.canonical) || !Object.hasOwn(r.canonical,k) || r.canonical[k]===null))
+      if (lost) errors.add('component_lost')
+      else if (r.guard==='clear' && (!valid(r.target) || empty(r.target))) errors.add('target_required')
       if (Object.hasOwn(r,'target') && !same(r.target,r.canonical)) errors.add('target_mismatch')
       if (writes.length > 1) errors.add('multiple_applies')
       if (!writes.length && !same(r.before,r.canonical)) errors.add('missing_receipt')
@@ -103,5 +107,6 @@ export function verifyBulk({since,until,expectedKeys,rows,receipts}) {
     issues.push(...reasons.map(reason=>({key,code:r?.code,reason})))
     results.push({key,code:r?.code,outcome:reasons.some(x=>!/^website_|^zoho_/.test(x))?'unverified':outcome,published,reasons})
   }
-  return {ok:!issues.length,counts,results,issues}
+  const losses=results.filter(r=>r.reasons.some(reason=>['component_lost','withdrawal'].includes(reason)))
+  return {ok:!issues.length,counts,results,issues,losses}
 }

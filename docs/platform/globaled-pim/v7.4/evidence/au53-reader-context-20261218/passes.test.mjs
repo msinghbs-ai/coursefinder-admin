@@ -68,3 +68,20 @@ test('unrelated provider, hash reuse and denied roles never cause another pass',
  for (const change of [{provider:'other'},{hash:'hash'},{approved:false},{roleAllowed:false},{year:2026}])
    assert.equal(planPass({...advance(one),alternates:[{...source,id:'new',hash:'different',...change}]}).action,'hold')
 })
+
+test('legacy digest present, unchanged or unknown, must not enqueue a read',()=>{
+ for(const flags of [{legacy:true},{previousSchema:'prior'}]) {
+   const x={...one,...flags,previous:'old'}
+   assert.equal(planPass(x).reason,'await_comparable_evidence')
+   assert.equal(planPass({...x,legacyEqual:true}).reason,'baseline_only')
+   assert.equal(planPass({...x,legacyEqual:false}).action,'read_stored')
+ }
+})
+test('alternate must retain explicit scope and clear source-level restrictions',()=>{
+ const alt={...source,id:'other',hash:'other'}
+ const run=change=>planPass({...advance(one),alternates:[{...alt,...change}]})
+ assert.equal(run({}).pass,2)
+ for(const change of [{view:'domestic'},{view:undefined},{conditional:true},{held:true},{locked:true},
+  {audience:'domestic'},{exception:true},{applyState:'unknown'},{guard:'held'},{role:'central'}])
+   assert.equal(run(change).action,'hold')
+})

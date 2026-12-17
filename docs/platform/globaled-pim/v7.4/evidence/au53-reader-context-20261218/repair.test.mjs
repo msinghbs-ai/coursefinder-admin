@@ -43,3 +43,18 @@ test('rollback recommendation only for exact deployed change',()=>{
  live.digest='newer'
  assert.equal(reviewRepair(pair).recommendation,'hold')
 })
+
+test('prior rows require stable ordinal, exact labelled before and after',()=>{
+ const x=fixture()
+ const c=x.cases[0]
+ c.expectedBefore=['A']
+ c.expected=['A','B']
+ const read=x.read
+ x.read=(t,r)=>t===c.text && r.length>1?['A','B']:read(t,r)
+ assert.deepEqual(proposeRepair(x).draft.recovered,['1','2'])
+ c.expectedBefore=['B']
+ assert.equal(proposeRepair(x).hold,'baseline_conflict')
+ c.expectedBefore=['A']
+ x.read=(t,r)=>t===c.text && r.length>1?['B','A']:read(t,r)
+ assert.equal(proposeRepair(x).hold,'regression_or_incomplete')
+})

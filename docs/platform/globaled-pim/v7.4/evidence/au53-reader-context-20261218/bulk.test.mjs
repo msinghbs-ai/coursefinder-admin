@@ -10,6 +10,8 @@ const batch=rows=>({since,until,expectedKeys:rows.map(r=>r.key),rows,receipts:ro
 test('440 synthetic Melbourne-style courses, first fills, basis corrections and sibling protection',()=>{
   const rows=Array.from({length:440},(_,i)=>i<57?row('M'+i,null,'2027-05-31'):
     i<72?row('M'+i,{amount:50720,basis:'annual'},{amount:50720,basis:'first_year'}):row('M'+i,null,null,'held'))
+  for (const r of rows.slice(0,57)) r.target="2027-05-31"
+  for (const r of rows.slice(57,72)) r.target={amount:50720,basis:"first_year"}
   const b=batch(rows)
   b.receipts.push({...b.receipts[0]})
   assert.deepEqual(verifyBulk(b).counts,{firstFills:57,completions:0,corrections:15,published:72,unchanged:0,protected:368,failed:0})
@@ -40,7 +42,7 @@ test('Newcastle-style 158 completions, four exclusions, unchanged overall as a t
   assert.ok(bad.issues.some(x=>x.reason==='target_mismatch'))
 })
 test('window uses receipt time, excludes old rechecks, detects unchanged replay',()=>{
-  const b=batch([row('A',42,42)])
+  const b=batch([{...row('A',42,42),target:42}])
   b.receipts[0].appliedAt=since
   assert.equal(verifyBulk(b).counts.unchanged,1)
   b.receipts[0].appliedAt='2026-12-17T12:54:08.000001Z'
@@ -49,7 +51,7 @@ test('window uses receipt time, excludes old rechecks, detects unchanged replay'
   assert.equal(verifyBulk(b).issues[0].reason,'invalid_receipt')
 })
 test('missing and duplicate rows, receipt collision, replay with fresh id, unscoped apply',()=>{
-  const b=batch(['A','B','C','D','E','F'].map(k=>row(k,null,1)))
+  const b=batch(['A','B','C','D','E','F'].map(k=>({...row(k,null,1),target:1})))
   b.rows.pop()
   b.rows.push(b.rows[3])
   b.receipts[1].id=b.receipts[0].id
@@ -63,4 +65,18 @@ test('missing and duplicate rows, receipt collision, replay with fresh id, unsco
 test('empty manifest and invalid window cannot pass',()=>{
   assert.throws(()=>verifyBulk(batch([])))
   assert.throws(()=>verifyBulk({...batch([row('A',null,1)]),since:until}))
+})
+
+test('clear keys require a positive target and lost components cannot count as corrections',()=>{
+ const empty=row('a',null,null)
+ const b=batch([empty])
+ b.receipts=[]
+ assert.deepEqual(verifyBulk(b).results[0].reasons,['target_required'])
+ for(const after of [{overall:7},{overall:7,listening:null}]){
+   const r=verifyBulk(batch([row('b',{overall:7,listening:7},after)]))
+   assert.equal(r.counts.corrections,0)
+   assert.equal(r.counts.published,0)
+   assert.equal(r.losses.length,1)
+   assert.deepEqual(r.results[0].reasons,['component_lost'])
+ }
 })
