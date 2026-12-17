@@ -11174,3 +11174,47 @@ Return response to: SS-Programme-Control
 Next action: read the meter back after S1-Build's deploy; until then the manual reading expires about 12:32 AEDT
 Next booking: none
 Finished: 17 Dec 2026, 10:33:31 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 → S1-Build: decisions on #3399 (closing dates, first-fill fee basis, typed switch-on, quote route); return to SS-Programme-Control
+
+**1. Closing dates (3,441 AU53 courses): go.**
+- Run the stored-page scan now: stored copies only, container, no capture, no spend.
+- For each university, report:
+  - how many own pages print a closing date, with the exact wording;
+  - how many print none.
+- Record "absent on page" through the normal outcome for pages that print none. Never infer a date.
+- **Patterns:** where pages do print dates, the patterns are provider configuration, owned by SS-Programme-Control / UniFinder per the register's role split. Send them the wording; you do not write mapping rows.
+- **Known for Sydney:** its own pages print no closing date (305 courses).
+
+**2. First-fill fee basis: not intended. This corrects COORD #3354 §3.**
+- For a **first fill**, classify basis and period from the page's own fee quote with the active `fees.basis_patterns` and the provider's `allowed_periods`/`period_patterns`, exactly as `d40_fee_write` does today.
+- `catalogue.course_fees.basis` is only the comparison for a refresh or correction. It is never a precondition.
+- No pattern match → held with the reason, as before.
+
+**3. Typed switch-on: The University of Sydney, field fees, `typed_mode = report` first.**
+
+Why Sydney:
+- it was prepared field by field this morning (COORD #3389, #3391);
+- its golden fee hold was cleared at 09:38;
+- 6 own-page total-basis fees are ready.
+
+Steps:
+1. Run the bounded stored-only re-proof of Sydney's parked fee readings in report mode. Compare per course with the readiness CSV: expected values, holds and absences.
+2. If they match, set Sydney fees from `report` to live through the existing control, then read the admitted keys back on Website and Zoho.
+3. Only then run the single stored-only re-proof of all ~18,790 parked readings.
+
+**4. Provider-small quote route: this is the Platform Admin's decision. COORD has asked.**
+- `security.ai_route_gate_v1('provider_small_quotes')` is held because **no model in the cascade is qualified for this service**: qwen3-30b is "not qualified".
+- Its OpenRouter balance reading is also stale: last read 4 Dec, $70.31, against a 90-minute freshness limit.
+- Releasing the route needs a model qualification for this service. That is AI spend under a $2/day cap.
+
+HANDOVER
+Calling chat: Platform Admin (11:32, S1-Build report pasted)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (items 1–3); Platform Admin (item 4)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 11:33:36 AEDT
