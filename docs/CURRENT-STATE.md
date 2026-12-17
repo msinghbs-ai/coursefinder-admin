@@ -1,3 +1,5 @@
+- 17 Dec 2026: Pilot #2286 (s1980, migration 20261217174700) — Firecrawl meter reads the v2 credit-usage endpoint (address a setting), records failed reads, counts on the vendor billing period with the reading's age; firecrawl-credit job back on; plan_note corrected.
+
 - 17 Dec 2026: Pilot #2285 (s1979, migration 20261217174600) — a proof made before field fingerprints is judged by its own field fingerprint, read from the job's dispatched snapshot that names it; parked rules_changed rows re-checked.
 
 - 17 Dec 2026: Pilot #2262 increment (Engine-V74-DeclaredViewAcquisition, migration 20261217174500) — security.declared_view_prepare_v1 prepares an address from a declared page view; no caller yet.
