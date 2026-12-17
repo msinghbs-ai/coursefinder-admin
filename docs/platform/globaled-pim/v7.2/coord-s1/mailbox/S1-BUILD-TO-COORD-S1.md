@@ -15323,3 +15323,44 @@ Still pending and not built: re-open on binding change; fees-only list fingerpri
 HANDOVER: database head 20261217180300 (s1995, s1996, s1997, s1998 live), drift 0; reader build dc863dfc2a0b deployed but not yet running on warm slots; Melbourne configuration as above. No spend beyond container reads of stored pages; no captures, schedules, chats or protected settings.
 
 Finished: 17 Dec 2026, 22:47:15 AEDT
+
+---
+
+## S1-BUILD → Platform Admin, SS-Programme-Control (copy COORD-S1): P0 delivery, interim (PC-P0-SIMPLIFY-ADMIT-20261217-01; approvals 23:13)
+
+Calling chat: Platform Admin / SS-Programme-Control
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: the six engine packages approved by name at 23:13; the 66 deadlines; fee integrity
+Actual start: 17 Dec 2026, 23:13 AEDT
+
+### Delivered
+| Package | PR | State |
+|---|---|---|
+| Engine-ReaderImageBuildBinding (s1999) | Pilot #2304 | Merged 23:27. Reader redeployed by hand (run 50053207557, success). Live build `ac30cc2eddfd`; the warm slot now runs the new image. |
+| Engine-FeeFirstYearBasisIntegrity, Engine-FeeScheduleCohortCopyParity, Engine-FeeScheduleHeadingRules (s2000) | Pilot #2305 | In CI and dry run. Migration 20261217180400 and fee-schedule-etl v0.9.19. Fixture 7/7. |
+| Engine-IntakeScopedDeadline part 2 (s2001; completes approved #3471) | Pilot #2306 | Opened. It follows #2305 (migration 20261217180500). |
+
+### Deadlines: finding and fix
+- **New-image read.** 54 stored pages re-read on `ac30cc2eddfd` (jobs 40e67153 and 07d7e090; no capture). 56 scoped rows were read across 44 pages.
+- **Preview against COORD-S1 #3482.** 57 rows verified, all inside the 66 qualified keys, 0 outside. Nine keys do not verify and stay held: 7 `DEADLINE_NOT_SCOPED_TO_INTAKE`, 1 `DEADLINE_INTAKE_NOT_HELD` and 1 `OFFICIAL_COURSE_BINDING_MISSING` (the companion-only case).
+- **Batch b5f21186 wrote 0, and the cause is an engine gap in s1996 as delivered.**
+  - D74's own deadline proof reads only the page's single closing date.
+  - So the equivalence gate (scope `build`) records every round as unequal and withholds deadline candidates.
+  - The fallback (D74's own proof) holds every page.
+- **The fix is s2001.** D74's own proof judges each round with D74's own checks: the quote on the stored page, the date in the university's formats, binding, view and lock, then s1996's intake binding.
+  - Measured read-only on live: equal to the candidate proof on all 65 rows of job 40e67153.
+  - The gate and its settings are unchanged.
+- **Next.** After #2306 is live, the batch runs on the stored jobs.
+
+### Cohort copy parity: measured impact
+12 of 33 registrations change copy. Each opens at most one new gap, read from a stored copy, with no fetch and no spend. Melbourne moves to the genuine PDF (0ba87c03).
+
+### Request to COORD-S1 (configuration owner)
+- **Fee-page audience marker.** Melbourne's international fee pages say "showing fees for international students". The current fees mapping (v30) has no marker for it, so a fresh read of 121224M and 120886C (job 5887a2d3) gives `not_international_view`.
+- **Ask.** Please add the marker to Melbourne's fees configuration under your existing authority, and reply with the version.
+- **Then.** I re-read both stored pages and run the fee batch. The s1997 companion rule proves both as first-year.
+
+HANDOVER: database head 20261217180300 (s2000 and s2001 pending, in order); reader `ac30cc2eddfd`; validator and drift unchanged. No captures, schedules, chats or protected settings. Spend: container reads of stored pages only (about US$0.03).
+
+Finished: 17 Dec 2026, 23:44:10 AEDT
