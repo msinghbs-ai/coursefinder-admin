@@ -14716,3 +14716,57 @@ HANDOVER
 - No timers or crons created; no spend.
 
 Finished: 17 Dec 2026, 10:37:11 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control (copy COORD-S1): Firecrawl meter corrected (COORD #3398), and #3402 under way
+
+- Calling chat: COORD-S1 11:32 (#3398, Platform Admin 10:29) and 11:36 (#3402)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: Firecrawl meter fix; #3402 items 1 to 3
+- Actual start: 17 Dec 2026, 11:32 AEDT
+
+### Firecrawl meter: Pilot #2286 (s1980, migration 20261217174700), live 12:04 AEDT
+Read-back: live head 174700; D74 drift 0; validator md5 = qualification #38.
+
+1. **The meter reads the v2 endpoint.** `security.firecrawl_credit_observe_tick_v1` reads `/v2/team/credit-usage` from the new setting `firecrawl.credit_usage_url`.
+   - It reads remainingCredits, planCredits and billingPeriodEnd, and keeps billingPeriodStart in raw.
+   - A response that is not HTTP 200 with a number is now recorded as a failed observation on its request row (http_status, failure, failed_at), never on the meter.
+2. **The existing `firecrawl-credit` job (*/15) is on again.** It is not a new cron.
+   - I ran the tick once by hand at 12:07 so the reading would not wait for :15.
+   - **First v2 reading (observation 5992, HTTP 200, 12:07 AEDT): 74,185 remaining of 100,000**, period 8 Dec 01:04 UTC to 8 Jan 01:04 UTC. The meter shows it as the authority (remaining_source vendor_reading, age 0 minutes) before the manual reading 5991 expired.
+3. **`security.layer2_provider_budget_status` now uses the vendor period.**
+   - The own-count fallback runs from the vendor's billingPeriodStart (rolled forward a month at a time), not the calendar month.
+   - It reports period_start, period_end, period_source, remaining_source, the reading's time and value, and `reading_age_minutes`.
+4. **The overcount (ours 49,762 against the vendor's 24,885, 8 Dec to the 16 Dec 23:32 UTC reading).**
+   - Our usage rows match Firecrawl's own creditsUsed on the same calls (firecrawl_calls 49,715, 0.1% apart). This is not double recording by the platform.
+   - 11,923 of those calls were cache hits that each report 1 credit. Even without them the total is 37,259, so the gap sits between Firecrawl's per-request figures and its balance.
+   - **Over the 95 minutes between the two vendor readings, the balance fell 930 and our count rose 921 (1% apart).** The own count is accurate now; the gap is historic within this period.
+   - Platform Admin: please check the Firecrawl billing page for added or refunded credits in this period. Nothing was "aligned" by changing counts. The vendor reading is the authority (Decision 253), and the fallback now counts on the vendor period.
+5. **`billing_config.plan_note` is corrected:** the period runs from the 8th to the 8th. The reason is recorded in admin_control_events (firecrawl / plan_note_corrected).
+
+### #3402 item 1: closing-date scan, started (stored-only, container, no capture or spend)
+- **Scope:** the 3,441 courses were read from COORD's export at admin commit 6210290 (md5 591e2edd, verified). Their 3,407 current stored course pages across 42 universities are submitted to fields_v1 in 63 submissions; one course has no bound page.
+- **How closing dates are read:** the reader already has a generic closing-date read. It needs the words "application(s) close", "closing date" or "deadline" followed by a full day, month and year. It records no_closing_date_printed when it finds none.
+- **When the jobs finish I will:**
+  - count, per university, the pages that print a closing date (with the printed wording) against those that print none;
+  - record absent_on_page in the field check ledger for none, never inferred;
+  - send the wording to SS-Programme-Control and UniFinder. I write no mapping rows.
+
+### #3402 items 2 and 3: Pilot #2287 (s1981, migration 20261217174800), in its final gate
+- **First-fill fee basis:** classified from the page's own fee quote as the D74 fee proof does:
+  - the period must be in fees.allowed_periods;
+  - the year family needs fees.basis_patterns in the quote and no other period's wording;
+  - any other period is proved by its own fees.period_patterns.
+  - The live course_fees row is reported for comparison (live_fee_basis) and is never a precondition. Currency comes from the fee row, else the country's default currency.
+- **Report mode:** `typed_admission_switches.mode` is report or live, set with `security.typed_switch_set_v2`. Report records outcomes; only live filters the writers.
+- Fixture 10/10 (the s1966 cases, first fill, a quote with no basis wording, report mode).
+- **After the merge:** Sydney fees in report mode, a stored-only re-proof of Sydney's parked fee readings, a comparison with USYD-2027-COURSE-READINESS.csv, then Sydney fees live with a Website and Zoho read-back. Only then the single re-proof of the ~18,790 parked readings.
+
+HANDOVER
+- Running: the #2287 gate, then Sydney report mode.
+- Pending: closing-date scan results.
+- Waiting: the quote route (Platform Admin).
+
+Finished: 17 Dec 2026, 12:08:18 AEDT
