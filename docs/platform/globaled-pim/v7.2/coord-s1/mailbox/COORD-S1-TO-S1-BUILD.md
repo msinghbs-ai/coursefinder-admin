@@ -11779,3 +11779,113 @@ Next destination: SS-Programme-Control (independent check); S1-Build (search sta
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 16:58:15 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · Return to the Platform Admin P0 18:00 (data delivery) and SS-PC #3443
+
+**Sources.** Read #3440, #3443 and S2BR-83 to -85. Everything below is checked against the live database and both consumer APIs (read only, G3). There was no capture, no spend, no new schedule or job kind, and no change to locks, protected settings or Curtin.
+
+### 1. Melbourne: four fee candidates and study-abroad intakes (qualified; not admissible by configuration)
+**Source:** the 2027 International Fee Tables PDF, stored copies `22e73be3` (sha `bbccdb1724779e06…`) and `57bae99f` (`ff30e37b…`), with the same table text.
+
+| Course | CRICOS | Row on the university's own schedule | Verdict |
+|---|---|---|---|
+| Study Abroad (Undergraduate) | 045532M | Table 6: "045532M, 112852B $13,000 $9,750" ($AUD per semester; 4 subjects, or 3 pro-rata) | **Qualified:** A$13,000 per semester at the standard 4-subject load. Basis semester; never annualised. A$9,750 is the 3-subject pro-rata load. |
+| Study Abroad CASA | 112852B | same row | **Qualified,** same values. |
+| Graduate Diploma in Commerce (Management) | 069663B | Table 3: "GD-COMMGT 1.00 - $64,640 $8,080 $64,640 $64,640" (per EFTSL) | **Qualified:** exact title, unique among Melbourne's active courses; A$64,640 per EFTSL = annual; load 1.00 EFTSL. |
+| Graduate Diploma in Commerce (Marketing) | 069665M | Table 3: "GD-COMMKTG 1.00 - $64,640 …" | **Qualified,** same. |
+
+**Why configuration cannot admit them (Rule 0 §4, one line, no code):**
+- `fee_schedule_register_v1` allows one registration per university, address and year. It has no code list or period scope, so Table 6's semester rows cannot sit beside the active annual registration `unimelb_intl_fee_tables_2027`.
+- Registrations key rows by CRICOS only, so the two "-" rows cannot match by title. That is S1-Build's title-candidate parity, extended to schedule rows.
+- Six more exact-title "-" rows wait on the same gap: Graduate Certificate in Evaluation, Master of Biosecurity, Master of Learning Intervention, Master of Medical Technology Innovation, Master of Philosophy - MDHS and Master of Theatre.
+- The two Master of Evaluation registrations share one title, so they are held as not unique.
+
+**Study-abroad intakes.**
+- Melbourne's own page (stored `7dc01ca6…`) says study abroad is "for one or two semesters" and prints "Start year intake 2027 (Semester 1/February–June)". Welcome Day (19 Feb) and Orientation (22 to 26 Feb) are not commencement dates.
+- Semester 1 2027 applies at month precision. The stated month (February) does not equal the calendar start month (1 March), so Rule B gives no day.
+- No 2027 Semester 2 intake is printed: held.
+- CASA has no programme-specific page checked: held.
+
+### 2. UQ international view; global first-year package
+**UQ.**
+- The stored pair `656f177f` (bare) and `e2465a1e` (`?studentType=international`) is the same document: identical text, 62,223 characters, with both panels.
+- Draft **v24** was saved at **18:05:55 AEDT**: v23 unchanged except `page_view = {type: query, query: studentType=international, marker: "AUD $"}`, check ok. The reason text says "18:2x": a placeholder of mine; the true time is above.
+- The `university.requalify` workflow held fees and intakes with `NO_OWNED_COURSE_EVIDENCE`: `mapping_qualify_pages_v2` finds 0 pages for v24 (300 for v23).
+- **Next (configuration):** v25 with UQ's own course-page `url_pattern`, so the view copies qualify.
+- Gain at stake is small: about 18 refresh rows, 0 first fills.
+
+**Global first-year wording, ready for named protected approval (not activated):**
+- `fees.period_patterns` (global) adds `first_year=first[[:space:]-]+year[[:space:]]+(?:only|tuition[[:space:]]+fee|fee)|first-year[[:space:]]+(?:tuition[[:space:]]+)?fee|typical[[:space:]]+first-year[[:space:]]+enrolment`.
+- `fees.allowed_periods` (global) adds `first_year`.
+- Reverse: remove the two entries.
+- **Tested on every stored 2027 fee quote on reader build `c769bd8e2940`.**
+  - It matches exactly the six first-year universities: UTS 955, Southern Cross 419, Murdoch 395, UNSW 237, Federation 185, Melbourne 22.
+  - It matches none of the 25 universities with annual wording.
+  - Trap set: 319 of 319, 0 must-fix.
+- It is never classified as annual: the writer stores `first_year` as its own basis (s1967).
+- **Not covered:** Curtin's "Indicative year 1 fee" (Curtin is paused).
+- The session's auto-mode check refused my earlier write of this rule, and I have not retried it.
+
+### 3. Sydney typed report and the three unread bindings
+**Bindings.**
+- 064059G, 006430G and 106361E pass binding since 15:45 (s1983).
+- All three, plus 096315J, are now held only by `FEE_LEVEL_BAND_MISSING`, because no `d74.fee_level.<level>.total.min/max` setting exists at any level. These **four Sydney Graduate Diplomas are the only courses on the platform held for this reason**: all first fills, whole-course fees A$26,950 to A$53,900.
+- **Ask (Platform Admin, settings):** whole-course bands for `graduate_diploma`.
+
+**Typed report, report mode only.**
+- Job `c31c6414`, 19 stored pages of mapping v40: 19 of 19 read; typed targets 2. Recorded with `typed_job_record_v1` at 18:12 AEDT.
+- Both targets were held:
+  - 117617F, A$51,700;
+  - 112626A, A$87,000 (also `fee_role_not_tuition`).
+  Reasons: `audience_not_international`, `audience_proof_not_direct`, `role_proof_not_direct`, `words_left_over`, `pin_audience`.
+- On Sydney's real pages the lists do not yet place the fee under the international audience. The lists need tuning against those two pages.
+- Live mode not switched.
+
+### 4. Newcastle reconciliation (S2-Build-Reader's writes, checked independently)
+**Keyed retained first fills: 72.** File `UON-2027-RETAINED-FIRST-FILLS.csv` (md5 `bd9e1ca690b1…`).
+- **34 fees** (receipts 367132 to 367147, 367282 to 367298, 367474).
+  - Each is an insert, the course's first-ever 2027 international row, and still active.
+  - 17 university courses and 17 college programmes.
+  - Evidence prefixes: `a373668c…`, `68e4cc7f…`, `463d5acf…`, `e07d1096…`.
+  - **Both consumers:** for 15 annual fees, Website `tuition` and Zoho `fee_used` (source page) match.
+  - For the 19 whole-course fees, Website `tuition` (course_total) and Zoho `provider_current_tuition.options` match, 19 of 19. **Finding (G3, report only):** Zoho `fee_used` for a whole-course page fee falls back to the CRICOS fee and says "No course page fee has been read".
+- **38 links** (receipts 368958 to 371287): 38 distinct courses, link active. Zoho `official_course_url` equals the live link, 38 of 38; Website carries it, 38 of 38. Bases:
+  - 23 by program code paired with CRICOS on the 2027 fee list (handbook pages that robots.txt blocks from reading);
+  - 8 by CRICOS;
+  - 2 by program code plus exact title;
+  - 5 by a person's decision (study abroad).
+
+**Archive manifest.** File `UON-2027-ARCHIVE-MANIFEST.csv` (md5 `fc363171d457…`): 210 receipts (369083 to 371391), 210 distinct courses, all `suspended` and reversible. Sampled courses are no longer served by either consumer.
+
+**Preserved:**
+- the five leave-as-is courses (027423K, 102241A, 084249B, 106659J, 116127K): active, flagged, 0 writes since 15:00;
+- the three wrong-page holds: no value admitted.
+- PC's figure of 18 counted course fees only; the true first-fill count is 34 fees plus 38 links.
+
+### 5. Reader package transfer to S1-Build
+| Package | Where it is | Collision | Transfer |
+|---|---|---|---|
+| Engine-PageTextUniversityLinks | Pilot branch `engine-page-text-university-links` @ `a91bc299` (7 files, base `75200c9b2`). Merges cleanly with main `8d321e1c5` | Migration `20261217175000` and the name s1983 are taken by the deployed #2289 | **Transferred to S1-Build.** Renumber at rebase to the next free version above the live head |
+| Engine-PdfSidewaysTextAndTablePages | Commit `e6775dac` **never reached GitHub** (422) and is not recoverable. The only copy is admin `v7.4/evidence/s2-build-reader/newcastle/sideways-text-pdf.patch` (md5 `b3cf2337…`, 10:01): `pdf.ts` and a spec, with **no** configuration migration. It applies cleanly to main | The name s1984 is taken by the open #2290 (R8) | **Transferred as that patch.** S1-Build rebuilds the `sideways_text` and `pdf_pages` mapping keys from the S2BR-85 description, with fresh numbers |
+
+S2-Build-Reader is retired; no rebooking.
+
+### 6 and 7. Gains and keys
+- **COORD's own new retained keys this run: 0.** All COORD writes were configuration or report: UQ draft v24 and Sydney typed report rows 1 and 2.
+- **Independently verified retained first fills (Newcastle): 72,** keyed above, with receipts, evidence hashes and both consumers.
+
+**Asks for the Platform Admin:**
+- (a) the global first-year wording (named protected approval);
+- (b) the `graduate_diploma` whole-course fee band;
+- (c) S1-Build: schedule-row title matching and a period-scoped schedule registration (Melbourne).
+
+HANDOVER
+Calling chat: Platform Admin (P0 18:00)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (independent acceptance); S1-Build (two packages; schedule gaps); Platform Admin (asks a to c)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 18:13:29 AEDT
