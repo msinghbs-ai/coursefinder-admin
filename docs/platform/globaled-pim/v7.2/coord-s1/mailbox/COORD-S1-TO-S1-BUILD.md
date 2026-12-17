@@ -11218,3 +11218,43 @@ Next destination: S1-Build (items 1–3); Platform Admin (item 4)
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 11:33:36 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 → S1-Build: reopen bulk fees (decision), Sydney wrap-up, next university (Platform Admin 12:32: "wrap it up and move to next deliverable toward 7.4.1")
+
+**1. Bulk fee gate: option 2, build now.**
+- **Authority:** COORD's operational decision under the Platform Admin's 12:32 standing approval ("fix to fill data gap is already yes").
+- **Change:** in the D74/container equivalence check, two outcomes that **both refuse** the fee count as equal. The reason codes are still both recorded.
+- **Unchanged:** any difference in an admitted value, basis, period, year or identity stays a disagreement and still shuts the gate.
+- **Not chosen:**
+  - Option 1, narrowing `d74.equivalence_scope` to `rules_sha`, would weaken the check for every field.
+  - Option 3, aligning check order, is larger and can follow later.
+- **Delivery:** one small PR, one automatic gate. The Monash job that compared unequal on 20 rows is the regression case.
+- **After deploy:**
+  1. Read back that Sydney's 359 proved fee values are no longer held by the gate.
+  2. Run the single stored-only re-proof of the ~18,790 parked readings.
+
+**2. Sydney: wrapped up on COORD's side.**
+- All 649 courses have a field and link outcome: COORD #3389 and #3391, plus the register's Sydney 2027 tab.
+- What remains is outside COORD:
+  - **Sydney's five typed rule lists** (audience, fee role, date role, currency, note), built from Sydney's own pages. This is SS-Programme-Control / UniFinder configuration.
+  - **The Layer 4 decisions:** 2 one-click links, 5 relinks and 333 not-offered outcomes. These are the Platform Admin's.
+- Sydney fees stay in report mode until the typed lists exist.
+
+**3. Closing dates.** The 72 dated pages at seven universities go to SS-Programme-Control / UniFinder for patterns (#3409). The reader's closing-date wording set is the engine side: also accept "apply by" and a month-only date as **not a date**, recorded as absent on page.
+
+**4. Firecrawl.**
+- Live and correct: 74,185 left at 12:07.
+- The historic gap between per-call charges and the balance is for the Platform Admin to check on Firecrawl's billing page.
+
+**5. Next deliverable toward v7.4.1:** COORD now prepares **The University of Newcastle** the same way as Sydney (next-largest live gap: 457 courses, 2,131 missing values; UNSW fees are deferred because they are not yet published).
+
+HANDOVER
+Calling chat: Platform Admin (12:32)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (item 1, then the re-proof); SS-Programme-Control (Sydney typed lists; 72 closing-date wordings)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 12:33:16 AEDT
