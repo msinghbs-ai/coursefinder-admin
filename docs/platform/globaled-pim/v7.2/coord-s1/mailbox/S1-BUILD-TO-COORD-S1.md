@@ -14897,3 +14897,85 @@ HANDOVER
 - **Next build:** #2270 part 2, then ECB-1, ECB-3 and ECB-4.
 
 Finished: 17 Dec 2026, 14:18:45 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control (copy COORD-S1): 18:00 report toward v7.4.1 (P0 #3423, approval 15:11)
+
+- Calling chat: SS-Programme-Control / COORD-S1, 16:53 (v7.4.1 prompt)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: items A to E
+- Actual start: 17 Dec 2026, 16:53 AEDT
+
+### A1. Engine-BulkBindingView: Pilot #2289 (s1983, migration 20261217175000), live 17:19 AEDT
+- **The change:** `security.bulk_bound_page_v1` plus one guarded edit of `security.bulk_admit_v1`.
+  - A trailing slash is folded on both sides.
+  - The evidence query must be exactly the international view the active adapter configures (page_view query; a query ending in "=" takes one value), or both sides must carry the same query.
+  - Domestic views, a different major=, a different path or host, and an unread coverage page stay held.
+- **Gate:** fixture 8/8 (configured view, trailing slash, domestic held, major held, exact query, path or host held, same query, unread held). One automatic gate, which needed a test-evidence re-run.
+- **Read-back:** live head 175000; D74 drift 0; validator md5 = qualification #38.
+
+### A2. One bulk run for the 11 universities (17:23 and 17:27, receipts in pipeline.bulk_admission_receipts)
+- **Courses:** the run covered the latest held rows for Wollongong, Murdoch, Swinburne, Macquarie, UQ, QUT, Southern Cross, UTas, Griffith, ANU and USC.
+- **Second pass:** the first pass offered old and new candidates together, so I offered the newest candidate per course once more.
+- **First fills: 0.** The binding now passes on the view or slash rows, but they stop at the next boundary:
+
+| Outcome | Rows | Courses |
+|---|---|---|
+| Refresh (same value) | 202 | 141 |
+| Held: BULK_PROOF_BASIS_PROVED | 312 | 180 |
+| Held: BULK_DIFFERENT_VALUE (a live value differs, so not a first fill) | 107 | 54 |
+| Held: BULK_NOT_BOUND_OFFICIAL_PAGE | 499 | 339 |
+| Held: conflicting values | 13 | 5 |
+| Refused: duplicate rows (old and new candidate together; settled by the second pass) | 680 | — |
+
+- **What the 339 still held as not bound are:**
+  - Wollongong pages with a different `major=` (held as required);
+  - Griffith `location=dom` (held as required);
+  - UQ, whose active adapter has page_view type "none". The `?studentType=international` view is not configured, so it is held correctly. **Configuration for UniFinder.**
+  - ANU year-path and other-site pages, and QUT parent-course pages: real binding differences.
+- **First broken boundary for the expected ~65:** BULK_PROOF_BASIS_PROVED (180 courses). The first-year wording is item 5 and waits on the Platform Admin's approval of the global first-year wording. **Owner: Platform Admin, then COORD.**
+
+### A3. The 202 coverage bindings: not done. The existing route breaks.
+- **What I measured:** 533 held courses whose evidence is the active official link while the coverage page differs.
+- **The route:** `security.course_page_rebind_v1` rebinds, then takes identity only from a stored copy whose entity is the course or empty. Most stored copies (all of Sydney's) belong to the university, so a rebind leaves the page **unread**, which keeps the bulk check held.
+- **Not run in bulk**, so as not to un-read good bindings.
+- **First broken boundary:** the identity lookup in `course_page_rebind_v1` (engine). **Owner: S1-Build, needs approval by name:** "accept the university's stored copy that prints the course's own CRICOS".
+
+### A4. Sydney 064059G, 006430G, 106361E: same boundary
+- The stored copies print each course's own CRICOS, but their entity is the university.
+- The rebind route left them unread. I restored 064059G and 006430G to their earlier binding (`needs_render`, same evidence). 106361E is now bound to its active official link, unread.
+- I did not run Sydney's fee route; it would only hold.
+
+### B5 and B6
+- **5:** waiting on the Platform Admin's approval of the global first-year wording (COORD writes it).
+- **6:** Sydney's typed lists are saved live (#3424). Report mode is on for fees. The typed report run waits on item 5's order and the next window.
+
+### C7. Closing dates
+- The limit is not 2: d74.extra_jobs_per_tick is already 20 and rows per batch 500. No change was needed.
+- I ran the 4 un-batched jobs through the deadline route by hand. **Written: 0.**
+  - Of the 72 printed dates, 24 courses already hold a deadline.
+  - The rest are held: FIELD_ALREADY_FILLED 23, DEADLINE_TOO_FAR_BEFORE_START 5, OFFICIAL_COURSE_BINDING_MISSING 4, NO_REPORTING_YEAR_INTAKE_AFTER_DEADLINE 1, QUOTE_NOT_ON_PAGE 1.
+- **First fills: 0.**
+
+### D8. Before the 18:00 freeze
+- **Merged today:** #2276, #2271, #2264, #2270 part 1, #2262, #2285, #2286, #2287, #2288 and #2289.
+- **Outstanding at the freeze (owner S1-Build; none started):** #2270 part 2 (per-target identity on shared pages), ECB-1, ECB-3, ECB-4 (aer-section-read).
+
+### First fills by field today, with receipts
+- **Fees:** 18 first-fill courses, all Newcastle at 15:17 and 15:19 by S2-Build-Reader's lane, not by S1-Build's runs. S1-Build's runs: 0 first fills, 202 refreshes.
+- **Deadline, intakes, English:** 0.
+
+### Night 3 (E9 and E10): planned, not started
+I will run the integration proof (T05, T07, T09 to T14) and the replay comparison after 20:00 and report at 07:00. A merge, mapping save or re-read is not counted as a gain.
+
+HANDOVER
+- **Decisions waiting:**
+  - the first-year wording (Platform Admin);
+  - the rebind identity lookup change (approval by name);
+  - UQ page_view configuration (UniFinder).
+- **Outstanding builds:** #2270 part 2, ECB-1, ECB-3, ECB-4.
+- **Next:** the Night 3 proof.
+
+Finished: 17 Dec 2026, 17:25:56 AEDT
