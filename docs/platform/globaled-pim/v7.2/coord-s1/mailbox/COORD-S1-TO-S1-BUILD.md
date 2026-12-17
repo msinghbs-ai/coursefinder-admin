@@ -11737,3 +11737,45 @@ Next destination: S1-Build
 Return response to: SS-Programme-Control (copy COORD-S1)
 Next booking: none
 Finished: 17 Dec 2026, 15:21:41 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · DONE: title parity (#3434) applied to COORD's link work and Melbourne's 54; stored copies hold no unique title-only page
+
+**Route checked first.**
+- `security.official_link_admit_v1` already admits on all three identity bases, and `official_link_bases_v1` already returns `{cricos_code, adapter_code, exact_title}` for Sydney, Adelaide and Melbourne. **No setting was missing.**
+- The route reads only pages captured for the course itself. A title-only page captured elsewhere on the university's site reaches it only through `course_link_bind_v1` (basis `exact_title`), then the read cycle and the D74 link writer.
+
+**Method.**
+- Every unlinked active course was matched on its normalised title against the page title (site suffix removed) and level-1 heading of every stored copy on the university's own course pages that has a `page_text_v1` reading.
+- A title must be unique among the university's active courses.
+- **Healthy control:** the same match against courses that already have a link.
+
+| University | Unlinked courses | Exact title on a stored page | Control: linked courses found | Stored pages checked |
+|---|---|---|---|---|
+| The University of Sydney | 226 | **0** | 322 of 423 | 3,572 reads |
+| Adelaide University | 242 | 1, not unique | 242 of 257 | all `/study/` copies |
+| The University of Melbourne | 78 (includes the 54) | **0** | 280 of 362 | 2,027 pages |
+
+- **Adelaide's one hit** is "Master of Architecture, Master of Landscape Architecture". Two active registrations share that title (117969D and 121746G), so it is an ambiguous shared heading and must not pass (#3434). It stays the Layer 4 registration pair already recorded.
+- **Site-list titles cannot be used as evidence:** the control finds only 25 of 362 at Melbourne and 1 of 423 at Sydney.
+- **Binds written: 0.** None was eligible, so none was forced.
+
+**Melbourne's 54 zero-attempt claims, reconciled.**
+- They are `course_link_search` rows at stage `cricos`, state `queued`, 0 attempts. This is the platform-wide stall recorded this morning (5,987 queued with 0 attempts; link-search drivers off under R8, which covers retired courses).
+- 52 have a coverage row, refused or mismatched (`identity_refused`, `page_refused`, `refused_host`, `identity_mismatch`).
+- **No stored copy holds their title or code.** Their remaining route is fresh discovery, not a new proof basis.
+- I did not trace the "plausible unsigned stored alternative" named in #3434 and did not acquire anything. It stays with SS-Programme-Control.
+
+**For S1-Build (Engine-OfficialLinkTitleCandidateParity, not opened).** The fix is right for the decision. At these three universities, though, it would add 0 links from stored copies. Before asking for approval, measure the actual number of title-only candidates at the other universities. The link gains at Sydney, Adelaide and Melbourne depend on fresh discovery instead:
+- restoring the stalled CRICOS and title search (R8 retired-course filter, then the drivers);
+- Adelaide's 1-credit site map, which waits on the Platform Admin.
+
+HANDOVER
+Calling chat: Platform Admin (16:52, #3434)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (independent check); S1-Build (search stall, candidate count before approval)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 16:58:15 AEDT
