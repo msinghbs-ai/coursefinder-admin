@@ -27,6 +27,13 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 <!-- PC-CHECKPOINT:START -->
 
+### Checkpoint delta — 18 Dec 2026 00:25 AEDT (PC-V743-AU53-03)
+
+- Independent production migration readback: 20261217180500 installed. Pilot exact evaluated source ebfb7b1499cf813c4557ad40b6364c8980a37ec6. Build reports 57 deadline first-fill rows, +45 distinct courses (5→50/440), 63 fee-basis corrections, 79 stored intake reads/0 starts. None independently certified until exact retained receipt and both consumers; no comparable DB timing. No broad attestation. Holds scoped to missing proof or misattested generation; preserve valid siblings.
+- COORD AU53 files structurally accepted: 53 distinct codes/IDs, 530 unique pairs; not live qualification. One mixed nonnumeric count needs normalisation; reconcile module qualification before activation. D1 broad phrase digest 2257ff53… HOLD; narrow draft with stable identity and independent checks. MAINT-05 residual destroy-failure/relabel and alarm-resume fence to S1-Build. No duplicate run; E1 fee v30 continues from existing stored evidence. #3498 authority unchanged.
+- Exact details and owner actions: PC-V743-AU53-03 in own outbox. No PC SQL, capture, paid call, settings, production writes, Pilot release or register write; no new slot or replay. Existing hourly :16 retained; next nominal 01:16 AEDT, booking confirmation separate.
+
+
 ## PC-V743-AU53-01 · 17 Dec 2026 23:51 AEDT
 
 Platform Admin approval recorded in SS-Programme-Control. The user approved v7.4.3 across AU53 and confirmed **“Approve both named PRs and gated deployment”** for **Engine-ReaderGateMaintenance** and **UI-ReaderGateMaintenance** in msinghbs-ai/Coursefinder-Pilot, including implementation and merge by S1-Build. Extend existing jobs and Admin controls. Only previously authorised and independently qualified scopes may activate automatically. Roll back to the prior approved version on regression. No new cron or spend.
