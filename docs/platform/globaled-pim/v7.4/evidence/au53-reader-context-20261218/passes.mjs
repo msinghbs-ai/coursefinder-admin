@@ -40,10 +40,16 @@ export function planPass(x) {
     (s.applyState===undefined || s.applyState==='none') && (s.guard===undefined || s.guard==='clear')
   if (!allowed(x.source) || x.source.role!==x.role) return hold('source_scope')
   if (!Array.isArray(h) || h.length>3) return hold('unknown_history')
-  const identity=digest(['field-v1',...scope.map(k=>x[k]),a.version,a.digest,x.view,
+  // a.digest is the verified effective field content, excluding version metadata.
+  // The key includes the exact field and offering even for inherited page rules.
+  // Equal content may suppress a read. It never authorises reuse of a signed
+  // decision or a stale callback: recheck active pointer and proof at admission.
+  const schema='field-v2'
+  const identity=schema+':'+digest([schema,...scope.map(k=>x[k]),a.digest,x.view,
     x.role,dependency,gate,image,x.source.id,x.source.hash])
   // Compare only like schemas. Migrate a legacy digest lazily, even when populated.
-  const legacy=x.legacy===true || (x.previousSchema!==undefined && x.previousSchema!=='field-v1')
+  const legacy=x.legacy===true || (x.previousSchema!==undefined && x.previousSchema!==schema) ||
+    (x.previous!=null && (typeof x.previous!=='string' || !/^field-v2:[0-9a-f]{64}$/.test(x.previous)))
   if (legacy && !h.length) {
     const result=compareField(null,identity,x.legacyEqual)
     if (result!=='changed') return {action:'hold',reason:result,identity}
