@@ -1,3 +1,5 @@
+- 17 Dec 2026 · **s1988 Engine-ProviderEvidenceRebindIdentity** (Pilot #2293, migration 20261217175400; Platform Admin by name 18:59; #3452): university-filed stored copies prove one course (signed, same bytes, unique CRICOS, own code or exact title); rebind v2 never un-reads; intakes bind an own-host companion copy proving the identified course.
+
 - 17 Dec 2026 · **s1988 Engine-ProviderEvidenceRebindIdentity** (Pilot #2293, migration 20261217175400; Platform Admin by name 18:59): a university-filed stored copy proves one course only with a signed same-bytes reading and a unique CRICOS, own code or exact title; course_page_rebind_v2 never un-reads a healthy binding.
 
 - 17 Dec 2026 · **s1986** (Pilot #2292, migration 20261217175300; correction of s1982 under the 12:32 approval, PC HOLD on #2288): two fee refusals compare equal only for the same named course; null/null refusals stay unequal; 125 live both_refuse rows all name a course (none re-marked).
