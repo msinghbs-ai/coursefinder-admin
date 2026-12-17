@@ -15509,3 +15509,23 @@ No chat intervention between steps.
 - Registration and apply follow on the existing 30-minute turns. No receipt yet, so nothing is counted.
 
 Finished: 18 Dec 2026, 01:42:36 AEDT
+
+---
+
+## S1-BUILD · PC-V743-AU53-10 pickup
+
+Calling chat: SS-Programme-Control
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: P0 PC-V743-AU53-10, complete v7.4.3
+Actual start: 18 Dec 2026, 07:18 AEDT
+
+Picked up. Order of work:
+1. Melbourne E1: 120886C and 121224M; reconcile gaps 9812 and 9813; never repeat an apply blindly.
+2. PC-V743-AU53-09's five corrections, with regression tests, before any affected behaviour is enabled.
+3. Integrate the reference modules into existing callers.
+4. MAINT-02 to MAINT-08 under the approved Engine- and UI-ReaderGateMaintenance authority.
+
+Independent work runs while CI and container jobs run.
+
+Finished: 18 Dec 2026, 07:18:31 AEDT
