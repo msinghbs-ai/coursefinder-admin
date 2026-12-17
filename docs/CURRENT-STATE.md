@@ -1,3 +1,5 @@
+- 17 Dec 2026 · **s1991** (Pilot #2296, migration 20261217175600; Platform Admin 19:14 P0 Priority 1): a fee schedule registration closes only the fees field; intake gaps it had closed are re-opened to the controller's retry.
+
 - 17 Dec 2026 · **s1989** (Pilot #2294, migration 20261217175500; Platform Admin 18:59 package 2): an exact unique title or main heading proves the course when no code is printed (link search and the D74 intake identity); shared or partial titles stay held.
 
 - 17 Dec 2026 · **s1994** (Pilot #2295, migration 20261217175450; PC #3460 HOLD on #2293, scope #3452): the intake companion binding needs the university's configured companion pages and the course's active official link; the identity helper fails closed on printed codes of no active course.
