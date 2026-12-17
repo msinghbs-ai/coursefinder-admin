@@ -1,3 +1,5 @@
+s2008 MAINT-05 reader image fail-closed: expected image code compared; no adoption; resumed jobs bound to their start build
+
 s2009 D74 changed-verdict rule: a held refusal the current proof verifies is taken again (fees, English, English tests, intakes)
 
 s2007 maintenance part 2: caller-role checks, single-pass status, lineage, fee-schedule-etl v0.9.21 audience/year negatives
