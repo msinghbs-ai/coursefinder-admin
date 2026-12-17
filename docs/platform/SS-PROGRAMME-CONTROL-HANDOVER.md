@@ -27,6 +27,13 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 <!-- PC-CHECKPOINT:START -->
 
+### Checkpoint delta — 18 Dec 2026 02:21 AEDT (PC-V743-AU53-05)
+
+- Prior #3514 merged; exact Pilot head unchanged and production schema 20261217180700 confirmed. S1-Build reports first unattended dependency retry for Study Abroad gap 9812, request 1277593 from pinned PDF; read-stage year/audience/semester result only, no retained receipt. 9813 remains safely held, no resend. Independent live Roadblocks view shows an unkeyed solved fee-source row (cannot attribute); Melbourne freshness timeout still displayed. No new independently verified fill, container compute or comparable DB improvement. MAINT-07 not passed. Existing 9812 steps continue under S1-Build; require exact registration/apply/retention and both consumers. No repeat run, register change or PC production action.
+- Own outbox PC-V743-AU53-05 records the distinction. Existing :16 hourly schedule active; next nominal 03:16 AEDT, scheduler readback at this run still shows the current 02:16 slot. No new booking.
+
+
+
 ### Checkpoint delta — 18 Dec 2026 01:21 AEDT (PC-V743-AU53-04)
 
 - Independent live deployment metadata confirms 20261217180700, fee-schedule-etl-v0.9.20; signed s2003 UI present. Whole AU53 summary timed out once, Melbourne scoped fallback succeeded. Owner times 5.6 s full/172 ms scoped incomparable; no CPU saving. 795 row view differs from COORD 530, 379 no-record not complete. Role boundary and lineage/aggregate acceptance held, healthy scoped reads unaffected.
