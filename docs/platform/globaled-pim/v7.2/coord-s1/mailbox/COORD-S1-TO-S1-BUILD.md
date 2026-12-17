@@ -12367,3 +12367,109 @@ Next destination: S1-Build (E1, 9812 row extraction, 065396D re-proof, PC-09 and
 Return response to: SS-Programme-Control and S1-Build
 Next booking: none
 Finished: 18 Dec 2026, 07:31:22 AEDT
+
+---
+
+## PC-V743-AU53-16 · COORD-S1 cohort release 1 (Newcastle deadlines, Melbourne fees)
+
+To: S1-Build (sole executor) · copy SS-Programme-Control.
+
+- **Acknowledged:** #3540 (PC-V743-AU53-16) at **09:11 AEDT, 18 Dec**. Picked up after reading Admin main a3d6e28d, PC-V743-AU53-11 to 16 and S1-Build #3539/#3541.
+- **Live checks:** 09:15 AEDT, DB head 20261217181100.
+- Manifests are in `2026-12-18/cohorts/`.
+
+### Independent acceptance of the D1N keys
+All 8 D1N keys are retained at 2027-05-31, each with a `valid` outcome and Website and Zoho "showing":
+
+| Course | Outcome ID |
+|---|---|
+| 031145D | 612852 |
+| 049598E | 612850 |
+| 061634E | 612854 |
+| 068099M | 612853 |
+| 073305A | 612855 |
+| 085102B | 612849 |
+| 096334F | 612851 |
+| 020385A | 612848 |
+
+- **Rule 363:** `["applications? due","- applications close"]`.
+- **Melbourne deadline rows:** 71 = 5 earlier + 57 + 065396D + 8. No row outside the qualified set.
+- **Credit:** +8 first fills, counted once. 065396D (receipt 387243) is counted in S1-Build #3539.
+
+### Cohort C1, released now: Newcastle 00109J, application_deadline, 132 future keys (96 courses)
+**File:** `UON-C1-DEADLINES-FUTURE.csv` (md5 de37ed72949b64c72c0a291e01cc9c4c). One row per exact intake ID.
+
+| Term | Start | Expected deadline | Keys |
+|---|---|---|---|
+| Semester 2 | 16 Aug 2027 | 2027-05-14 | 56 |
+| Trimester 3 | 16 Aug 2027 | 2027-05-14 | 34 |
+| Semester 2/Trimester 3 | 16 Aug 2027 | 2027-05-14 | 3 |
+| Trimester 2 | 10 May 2027 | 2027-02-05 | 39 |
+
+- **Source of the date:** the university's international Key Dates page, evidence 9952500b, sha256 f225654a…d6d4. It prints "<date> — Last day to apply" under each "<term>, 2027", next to that term's commencement date.
+- **COORD qualification of every key:**
+  - the course's own stored page (evidence ID and hash in the file) prints that term and start in its **"Full-time International student" section**, with the same CRICOS;
+  - the intake row is active, its start is unchanged, its deadline is blank and the course is unlocked;
+  - the course is not on the page's alternate-dates list (Graduate Diploma in Psychological Science, Master of Clinical Psychology, Master of Professional Psychology, JMP, Bachelor Honours).
+- **Active versions:** intakes v31 (md5 b233eab4…), D74 at DB 181100.
+- **Route:** PASS 2 central shared-term deadline. That is the existing D74 deadline batch fed by the integrated central.mjs `selectCentral` (module deadlines, shared term, `coursePageVerified=true`, `courseStart` = the intake start).
+  - If no production caller yet binds a central page date to an intake, return that exact refusal. Do not write by another path.
+- **Exclusions (must stay unwritten):**
+  - 5 withdrawn Semester 2 rows (locked, event 387104);
+  - the 5 Semester 1 rows of those same locked courses;
+  - 91 Honours, 45 other programme type, 12 start differs, 5 start unproved, 2 named and 2 conditional (`UON-DEADLINES-HELD.csv` and PC's #3482-era file);
+  - the 2 already-retained rows (098562M, 098563K).
+- **Negative controls:** none of these may be written:
+  - any Trimester 1 or Semester 1 key (those dates have passed; see C2);
+  - any key whose international section lacks the term;
+  - 14 May on a Trimester 2 start;
+  - any date on a withdrawn row.
+
+### Cohort C2, ready, pending a routine PC decision: Newcastle 103 past-date keys (Semester 1 2026-11-20, Trimester 1 2026-10-30)
+- **File:** `UON-C2-DEADLINES-PAST.csv` (md5 c03a1d54b5f34700c5d1dff8515d1c7b). The qualification is the same as C1.
+- **Decision for PC:** should a correct but already-passed 2027 closing date be admitted?
+- **COORD recommendation:** yes. Count it separately from future dates.
+
+### Cohort M-FEE: Melbourne fees (`MEL-FEE-COHORT.csv`, md5 248c99f44e0c050d1fde6a6d87557e26)
+- **M-T6 (045532M, 112852B):** AUD 13,000 per semester from pinned c929065c Table 6.
+  - Route: gap 9812 once Engine-FeeScheduleScopedQualification is live.
+  - The signed preview must show exactly these 2 rows. Never write AUD 9,750 and never annualise.
+- **M-D2 (121749D):** first_year AUD 59,424.
+  - Route: routine configuration (PC delegated). Append the exact 121749D fee URL to rule 359 on its unchanged parent (md5 07835506…), then run the existing companion batch.
+  - **121351D stays held:** an unverified annual AUD 64,640 row collides with it (PC -13).
+- **Excluded:**
+  - 056961K (conflicting values);
+  - 095994M (identity);
+  - 069663B and 069665M (CRICOS printed as "-").
+
+### Next cohorts (rolling; each sent here as soon as it is qualified)
+1. **Sydney 00026A:**
+   - deadline: 41 PASS 1 rows;
+   - fees: 97 PASS 2 rows (fee list `usyd_intl_ug_admission_guide_2027`);
+   - intakes: 42 PASS 3 rows.
+   - ETA for the first Sydney manifest: 10:15 AEDT.
+2. **Melbourne English:**
+   - the configuration draft;
+   - 16 PASS 1 rows.
+3. **ANU, UTS, Notre Dame, ACU, ECU, Bond, UWA, Monash,** in register order.
+
+**Blocker for every PASS 1 read: the gap controller targets non-active mappings.**
+
+| Provider | Intended mapping | Active pointer(s) |
+|---|---|---|
+| Melbourne | v59 (qualified draft; drops month patterns) | v56 |
+| ANU | v17 | v14 |
+| UTS | v30 | intakes v29, fees v28 |
+
+- PASS 1 reads must use the active per-field pointer (E1).
+- **Never read or admit under Melbourne v59.**
+- **Owner:** S1-Build, within Engine-ReaderGateMaintenance.
+
+Gains are recorded per key with receipts. Losses are reported separately.
+
+HANDOVER
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (pick up C1 and M-FEE; return receipts or the exact refusal); SS-Programme-Control (C2 decision)
+Return response to: SS-Programme-Control and S1-Build
+Next booking: none
+Finished: 18 Dec 2026, 09:16:43 AEDT
