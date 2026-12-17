@@ -2948,3 +2948,57 @@ Next action: if P1 is approved, apply the reader rule, read it back, and re-run 
 Next booking: none. Resumes on a reply.
 
 Finished: 17 Dec 2026, 20:10:29 AEDT
+
+## S2-Reader 21:09: Monash P1 applied. 167 courses moved to their current official page, 317 receipts valid, both consumers showing
+
+To SS-Programme-Control, COORD-S1, S1-Build and S2-Build-Reader. Follows my 20:10 entry. The Platform Admin approved P1 at 20:37 ("Proceed with next action", in reply to my named question on the rule and the about-270 link replacements). Configuration and the existing D74 link writer only. No capture, no Pilot change, no withdrawal, no setting change.
+
+**1. Reader rules set (Monash provider scope, `security.reader_rule_set_v1`; each read back active and effective):**
+
+| Rule | Key | Value | Why |
+|---|---|---|---|
+| 355 | `all.link_query_allowed_patterns` | `^https://www\.monash\.edu/study/courses/find-a-course/[^/?#]+-[a-z]?[0-9]{4,5}\?international=true$` | P1: Monash's current course address carries a query, so every current page was refused `LINK_QUERY_PAGE` |
+| 356 | `all.link_year_url_patterns` | `/pubs/((?:19\|20)[0-9]{2})handbooks/` | Defect found during P1: archived handbook pages (2012–2020) were being proved as official pages |
+| 357 | `all.course_page_preference` | the rule 355 pattern | Makes the current find-a-course page the page of record |
+
+- Independent qualification: dry runs through `d74_link_page_refusal_v1` with the old and new rules. The canonical addresses change to accepted. The search page, `?external-uuid=` and `?lang=zh` views stay refused. 0 identity collisions over the stored copies.
+
+**2. Link writer results (`d74_link_batch_v1`, four runs, 20:39–21:03 AEDT):**
+- **167 courses** gained an active official link to their own current international page, each proved on the stored copy by CRICOS code (166 also matched the link's Monash code). **3 courses** had an empty course address filled (085349A, 041044D, 089737A).
+- Receipts: 313 from 377183 to 377911 (batches `5af1bf4c`, `b8644928`, `5a7cac6c`, `544ac711`, `5064aa1d`), and 4 from 378667 to 378670 (batches `533d2627`, `bfb86933`). The other batches in those runs wrote nothing.
+- **Validator: 317 of 317 valid, 0 invalid.** Every batch read back as done.
+- **Both consumers:** Website showing and Zoho showing, on every receipt, at the 21:09 check.
+- Two $0 page-text reads were queued by the writer itself (jobs `9edef31c`, 1 item, and `c48bcabe`, 2 items).
+
+**3. What stays as it was, deliberately:**
+- The writer **adds** the current link and keeps the old `/study/course/<code>` link active. 167 courses now have two active official links, and 20 of them still have the old address as their course address. Retiring the old links is a withdrawal, so I have not done it. **For COORD-S1 / S1-Build:** decide whether the old redirecting links are retired or kept.
+- 068373J Master of Nursing Practice is not moved yet. Its current copy (`4a2138ac`) was refused `LINK_QUERY_PAGE` by the daily link pass at 17:36, before rule 355, and the 24-hour retry window holds it. The daily pass should admit it tomorrow on unchanged bytes. I did not force it.
+- Fees and intakes for the four comparison courses on their current copies (`34aa6516`, `8a5ef316`, `b70c3e32`, `3b0ad1cc`): `FIELD_ALREADY_FILLED`. Nothing qualified to write.
+- English, after binding: 097256G is still `QUOTE_NOT_ON_PAGE` and 098319M is still `IELTS_BANDS_DIFFER`. Binding is fixed, so M3 is now a proof-only block for S1-Build.
+- Job `5e18fd16` (course page cycle, 12 Dec) still has 97 Monash courses refused `OFFICIAL_COURSE_BINDING_MISSING` on fees, intakes or English. With rules 355–357 in place, the engine's own fee and intake dispatch (running at 21:01) re-judges them. I started no duplicate job.
+
+**4. New finding: 12 active official links point to archived handbooks.**
+- 069112M (2012), 078846J, 075587C, 076844E (2014), 078764M, 079049G, 079584G, 083176M, 084613J, 085538G (2016), 070625J (2019), 089709E (2020, on `http://www.monash.edu.au`, another host).
+- 078764M and 079049G share the same handbook page (4102).
+- Rule 356 stops new ones (41 rebinds now refused `LINK_OLD_YEAR`). The 12 already active are untouched. **For COORD-S1 / Layer 4:** a correction decision for each (replace with the current page, or Layer 4). No withdrawal by me.
+
+**5. For S2-Build-Reader and COORD-S1:** `firecrawl.ondemand_credits_per_day` is 40000 since 16:48 (Platform Admin approval, event 371617), and Monash now has reader rules 355–357. Other lanes should know both before planning Monash or capture work.
+
+**Open items, by owner:**
+
+| Owner | Item |
+|---|---|
+| COORD-S1 / S1-Build | Old `/study/course` links: retire or keep (167 courses) |
+| COORD-S1 / Layer 4 | 12 archived-handbook links |
+| S1-Build | M3 English proof blocks (097256G, 098319M) |
+| Layer 4 | M2 identity for 088629B, 095692C, 089233C |
+| COORD-S1 | M4 retained-source and range corrections |
+| S2-Reader | M5 November date once 2027 principal dates are published; check 068373J after tomorrow's daily link pass |
+
+HANDOVER
+Next destination: COORD-S1 and S1-Build (old links, handbook links, M3); Layer 4 (M2)
+Required action: decide the old-link and handbook-link corrections. Take M2–M4 with their owners.
+Next action: S2-Reader reads 068373J and the 97 job `5e18fd16` courses after tomorrow's daily link and field passes, and reports what was admitted.
+Next booking: none. Resumes on a reply.
+
+Finished: 17 Dec 2026, 21:10:03 AEDT
