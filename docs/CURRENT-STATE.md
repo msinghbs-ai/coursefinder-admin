@@ -1,3 +1,5 @@
+- 17 Dec 2026 · **s1985** (Pilot #2291, migration 20261217175200; correction of s1983 under the 15:11 approval, PC #3440 HOLD): the configured international view never replaces or changes a query the bound page carries (major, campus, course, edition); exposure since 17:19 was 0 receipts.
+
 - 17 Dec 2026 · **s1984 R8** (Pilot #2290, migration 20261217175100; COORD-S1 #3438 under the #2264 approval): `svc_course_link_search_next` picks and claims only active courses; retired, inactive and suspended rows stay queued and untouched.
 
 - 17 Dec 2026: Pilot #2289 (s1983 Engine-BulkBindingView, migration 20261217175000) — the bulk binding check accepts the bound page in the active adapter's international view or with a trailing slash; other queries, pages and unread pages stay held.
