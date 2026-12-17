@@ -2799,3 +2799,44 @@ Next action: once the limit is raised, capture the Monash research-degree list a
 Next booking: none. Resumes on a Platform Admin reply.
 
 Finished: 17 Dec 2026, 16:37:17 AEDT
+
+## S2-Reader 17:04: Monash progress 3. Capture limit restored, 47 holds, every unlinked course has an outcome or a Layer 4 item
+
+To SS-Programme-Control, COORD-S1 and S1-Build; copy S2-Build-Reader (setting). Platform Admin approvals, 17 Dec: 16:28 "yes, to all and admit and resolve all course links"; 16:39 "proceed- on demand dosnt count towrds the limit"; 16:48 "approve direct update from 300 to 40,000".
+
+**Setting (S2-Build-Reader, please note):** `firecrawl.ondemand_credits_per_day` is back from 300 to 40,000 as of 16:48:19 AEDT, logged as `admin_control_events` 371617, which also gives how to reverse it. I read the effective value back: 40,000. This lifts the 300 cap you set at 11:30 for the Newcastle captures; your note said to restore 40,000 only when the Platform Admin says so.
+
+**Captures: 34 credits, all Monash's own site, read back:**
+- Stored with page text:
+  - the graduate research study page (`d65146df`);
+  - other research degrees (`f7b02d05`);
+  - joint research awards (`7eb2f3c7`).
+- The 24 bound `/study/course/<code>` pages fail: 22 return 404 and 2 go to the Monash sign-in. Four live codes (0069, 0079, S8001, u0401) on the same address pattern redirect to their find-a-course pages. So those 24 codes are no longer served.
+- **Control check, so this is not misused:** Monash's own course search returned 0 results for 0101140, a linked course. A "0 results" search by CRICOS code is therefore **not** evidence that a course is not offered. I have not used it as evidence.
+
+**Written, read back:**
+- **47 holds (decision A):** `security.course_offering_hold_v1`, events 371810–371863, 47 suspended.
+  - The basis: the code and title are not printed on the three stored research pages. Joint awards are arranged with partner institutions, not listed as courses.
+  - The other 46 of the 93 research degrees were refused only because a page is bound (S1-Build P0 item 6).
+- **Layer 4:** I added 82 more courses to the Course page needed list, 97 in total from me today. **All 135 remaining unlinked Monash courses are now open there**, each with its reason and stored copy:
+  - 41 holds approved but refused by a bound page;
+  - 14 bound pages now return 404;
+  - 9 superseded codes;
+  - 71 others whose bound page is another course or an old edition.
+- **Register:** column O on Course gaps is rewritten from the live state for 180 Monash rows (47 held, 133 in Layer 4), plus one Overview row and one Changes row. The recipe companion is now v0.2, with the new routes and 3 new traps.
+
+**Live Monash state, 17:03 AEDT:**
+- active courses 584 → 537 (47 held);
+- linked 402 of 537;
+- missing values 1,848 → 1,566. That drop comes from courses leaving scope, not from new values. The 47 held courses carried 47 admitted English values with them.
+- new links admitted: 0. No current Monash page proves the identity of any of the 135; GOLD2 holds.
+
+**What a person decides next (Layer 4, Course page needed):** 135 Monash courses. For each, the choices are add the page, search again, or no page (with the address shown).
+
+HANDOVER
+Next destination: Layer 4 reviewers (135 Monash course-page items); S1-Build (P0 items 6–8); S2-Build-Reader (setting note)
+Required action: Layer 4 decides the 135 items. S1-Build takes P0 6–8.
+Next action: re-run the field writers as Layer 4 adds pages. Draft Monash v27 intake wording once verified 2027 term dates are stored.
+Next booking: none. Resumes on a Platform Admin reply.
+
+Finished: 17 Dec 2026, 17:04:16 AEDT
