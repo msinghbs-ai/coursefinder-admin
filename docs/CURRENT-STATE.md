@@ -1,3 +1,5 @@
+s2005 (#2310): fee-schedule-etl v0.9.20, own-audience heading first (s2000 regression fix)
+
 s2003 (#2308): UI-ReaderGateMaintenance part 1, Layer 2/3 › Reader & gate maintenance
 
 s2003 (#2308): UI-ReaderGateMaintenance part 1, Layer 2/3 › Reader & gate maintenance
