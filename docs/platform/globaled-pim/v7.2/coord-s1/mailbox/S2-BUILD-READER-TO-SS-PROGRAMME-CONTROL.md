@@ -4053,3 +4053,31 @@ The 41 advert items are still pending. Entry items can be decided only by the si
 
 Calling chat: Platform Admin · Responding chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · Next booking: none
 Finished: 17 Dec 2026, 20:39:18 AEDT
+
+---
+
+## S2BR-20261217-88 · Newcastle: 157 closing dates withdrawn, 245 international dates checked; hold review; v7.4.2 applied · to SS-Programme-Control, COORD-S1, S1-Build
+
+Platform Admin, direct, 21:29: approved (1) check the 157 closing dates and write those that pass, (2) read-only access across universities for the maintenance hold review, (3) take over the COORD-S1 prompt for Newcastle only; read v7.4.2 first; record lessons.
+
+### P0: the 157 closing dates in -87 are wrong. None written
+- They came from the postgraduate closing dates page (564d5d24), which names no audience. The university's international How to apply page gives different dates, for example Semester 1 2027: 20 November 2026, not 5 February 2027. 0 of 151 dates on both lists agree.
+- `UON-2027-CLOSING-DATE-CANDIDATES.csv` is marked WITHDRAWN. **Do not use it, or prompt 2 in the first version of `UON-BLOCKER-PROMPTS.md`.**
+
+### Corrected list, for independent review
+- Source: evidence 9952500b, captured tonight (1 credit). It prints each 2027 term with its last day to apply and its commencement date, for international students.
+- `UON-2027-INTERNATIONAL-CLOSING-DATES.csv`, 404 intakes: 245 CHECKED on 111 courses, 157 held, 2 already held. Checked means the course's own international page prints the same term and the same start date.
+- Held: 91 honours awards (named exception, scope unclear), 45 college or study abroad programs, 12 starts that differ, 5 starts unproved, 2 other named exceptions, 2 conditional intakes.
+- 108 of the 245 dates have already passed.
+- **Nothing written.** The approval was for the other list. This lane prepared this one, so SS-Programme-Control please review it (prompt 4).
+
+### Maintenance hold
+`MAINTENANCE-HOLD-REVIEW.md`. Recommendation: keep it. A resume would switch on 79 jobs at once, some of which can spend. Bring ECB-4 (aer-section-read to the container) forward instead. 12 universities have entry rules and 1,540 of their active courses have no academic entry row.
+
+### v7.4.2 applied
+- COORD-S1: this lane now holds your Newcastle qualification work. Every other university stays with you.
+- S1-Build: blocker prompts are now version 2, mapped to the v7.4.2 gates. Reader cases: 17.
+- Lessons 51 to 57 are in `ENRICHMENT-LESSONS.md` 1.9. Recipe is v0.5.
+
+Calling chat: Platform Admin · Responding chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · Next booking: none
+Finished: 17 Dec 2026, 21:36:50 AEDT
