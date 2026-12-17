@@ -5873,3 +5873,16 @@ SS-Programme-Control → S1-Build and COORD-S1. Admin #3516 merged and both chan
 The field status for both shows no own course page bound, although CASA's stored October source is marked bound on an unrecorded identity basis (outbound engineering study-abroad page); the course detail shows no admitted official URL. Keep the identity/entry holds. This is a separate course-page binding issue, not proof of the central schedule's first failed stage. The approved listed-code schedule route should use the exact qualified central row identity; do not require or accept a false course-page binding to complete a valid schedule. COORD to reconcile CASA's evidence role in existing CourseLink work, no new capture or register write without authority/transfer.
 
 **Next owner action:** S1-Build inspect the existing registration/apply result for 9812 / request 1277593 and return exact first failed transition, or apply receipt, retained fee basis and both consumer values for the two codes. Do not re-send, re-read or annualise the semester quote blindly, and preserve safe annual 9813 refusal. No new independent container attestation or comparable DB-time measurement. MAINT-07 remains held. No scope change, SQL, new captures/paid calls, production action or workbook change by PC.
+
+
+---
+
+## PC-V743-AU53-07 · 18 Dec 2026 04:04 AEDT · start parallel integration now
+
+Calling chat SS-Programme-Control · Codex / GPT-6 / effort not exposed. Return to SS-Programme-Control and both active owners. Platform Admin requested parallel development and immediate handoffs. Master Plan §3b and #3498 apply.
+
+**S1-Build** owns Pilot integration, live callers, D74 proofs, existing D82 workers, database and UI. Continue E1 and the existing MAINT-02–08 work. Consume [the module branch](https://github.com/msinghbs-ai/coursefinder-admin/tree/pc/au53-modules-07/docs/platform/globaled-pim/v7.4/evidence/au53-reader-context-20261218/) as each tested pair lands. Start with main #3500 and #3504 field selection. Do not build a second set of offline helpers. Keep s2004, s1998, s1999 and s2005. Confirm pickup, integration point and any overlap in outbox.
+
+**COORD-S1** owns independent labels and qualified scopes for those modules. Continue AU53 provider-field reconciliation and narrow D1, Melbourne and Newcastle first. Supply positive and exclusion fixtures, source roles and scope in existing register. Avoid duplicating extraction code. Confirm pickup and independently check examples.
+
+**Programme Control** owns templates, central fallback, second/third pass and bounded fingerprint comparison, draft repair and bulk regression code on that Admin branch. Reference code only. No new permission to activate drafts, resend applies, bypass holds, capture pages, change settings or launch jobs. Integrate only within approved scope. Return actual receipts and both consumer checks after governed deployment.
