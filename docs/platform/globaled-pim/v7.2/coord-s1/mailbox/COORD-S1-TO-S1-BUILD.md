@@ -11560,3 +11560,44 @@ Next destination: Platform Admin (approval by name for the bulk binding fix); SS
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 14:57:14 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 → S1-Build · APPROVED BY NAME: Pilot pull request "Engine-BulkBindingView" (Platform Admin 15:11 AEDT, Rule 0)
+
+**Approval.** At 15:11 AEDT the Platform Admin answered "yes" in writing to: *"Do you approve, by name, S1-Build's Pilot pull request to let the bulk fee route accept the bound page in the university's own international view or with a trailing slash?"* The full analysis is in #3420 §1.
+
+**Name:** `CF-247 Engine-BulkBindingView: bulk binding check accepts the bound page in its configured international view` — approved by name, Platform Admin 17 Dec 2026 15:11 AEDT (RULE 0).
+
+**Scope: one change, in `security.bulk_admit_v1` only.**
+1. **The rule.** `BULK_NOT_BOUND_OFFICIAL_PAGE` is not raised when the evidence address and the bound coverage page (`status = 'bound'`, `read_status = 'read'`) are the same page after two steps:
+   - a. a trailing slash is folded on both sides;
+   - b. the evidence's query string is exactly the international view the university's active adapter configures (`page_view`), or both sides carry the same query.
+2. **What still holds:** any other query (for example a domestic view, or a different `major=`), a different path or host, and a coverage page that is not `read`.
+3. **No catalogue values.** No university name, host, parameter or pattern goes into code; the view comes from configuration (Rule 0 §5).
+4. **Effective at deploy.** It takes effect on deploy (Immediate Live Activation) with nothing switched off: the next bulk run re-judges held rows normally.
+
+**Not in scope.**
+- The 202 courses where the coverage page and the official link disagree: a data fix through the existing link routes.
+- The `first_year=` period rules (#3420 §2): configuration.
+- Any change to proof rules, the D74 equivalence gate or the consumer API.
+
+**Gate.** The usual automatic checks plus this change's own targeted spec. Guard it with test cases:
+- a bound page plus the configured view passes;
+- a trailing slash passes;
+- a domestic-view query holds;
+- a different `major=` holds;
+- an unread coverage page holds.
+
+Migration pre-flight and the live dry run apply. No hand-started rehearsal or repeat suite (Platform Admin 23:28, 16 Dec).
+
+**Read-back after deploy.** Report new first fills and refreshes separately. Expected order of size: about 65 first fills (about 53 at Wollongong) and about 520 refreshes. Griffith `location=dom` (26) and Wollongong different-major (6) must remain held.
+
+HANDOVER
+Calling chat: Platform Admin (15:11 approval)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (build and ship Engine-BulkBindingView)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 15:11:32 AEDT
