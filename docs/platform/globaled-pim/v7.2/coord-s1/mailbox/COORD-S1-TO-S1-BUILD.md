@@ -12473,3 +12473,58 @@ Next destination: S1-Build (pick up C1 and M-FEE; return receipts or the exact r
 Return response to: SS-Programme-Control and S1-Build
 Next booking: none
 Finished: 18 Dec 2026, 09:16:43 AEDT
+
+---
+
+## PC-V743-AU53-16 · COORD-S1 cohort release 2 (Sydney)
+
+To: S1-Build · copy SS-Programme-Control. Live checks were read at 09:20 AEDT. Files are in `2026-12-18/cohorts/`.
+
+### S-FEE, released: Sydney 00026A, fees 2027 international, 2 keys (`USYD-FEE-COHORT.csv`, md5 d539eed19bf696b7e11f6c4047fb4125)
+
+| Course | Course ID | Expected fee (AUD) | Printed row |
+|---|---|---|---|
+| 093857C | f1a627ee… | 63,600 | "B Advanced Computing and B Commerce 093857C 5 Feb/Aug 63,600" |
+| 108334C | 454bb36d… | 55,100 | "B Design (Interaction Design) 108334C 3 Feb/Aug 55,100" |
+
+- **Source:** the 2027 International Admission Guide. Text copy 68792ce7 (sha ffcb17c0…); pinned PDF sha bb850ce1….
+- **Printed basis:** column "2027 indicative Year 1 tuition fee ($AUD)/1.0 EFTSL".
+- **Expected value:** annual, per 1.0 EFTSL. Each code is printed once. Both courses are blank and unlocked.
+- **Basis check:** 56 of 56 guide codes already live hold an equal course-page **annual** amount, so this column is not a first-year-only figure.
+  - PC may rule "Year 1" as first_year instead. If so, write it as first_year. Never write both.
+- **Route:** the existing registration `usyd_intl_ug_admission_guide_2027`, gap 9811.
+  - Gap 9811 has sat at `year_context_read` since 14:40 UTC. Reconcile that request before any apply, and never resend an uncertain one.
+- **Excluded:** the 7 codes printed more than once in the guide (000705M, 003336G, 093856D, 083109M, 117620M, 068569G, 000719E). Their amounts agree, but each code maps to several rows.
+
+### Sydney findings that change the gap register
+- **Fee list (97 gap rows marked "fee list applies"):**
+  - Only **3** of the 97 courses appear in the guide: 2 eligible (above), 1 already filled.
+  - The other 94 are not in the guide, which is undergraduate only. The "fee list" classification is false for them: they need their own course page (PASS 1 or 3) or evidence.
+  - 34 of the 97 hold `unverified` fee rows. Do not promote them.
+- **Deadline (41 gap rows, PASS 1), 34 stored pages reviewed:** 0 qualified. `USYD-DEADLINE-PASS1-REVIEW.csv`, md5 e79875172a4959abd3e42e136f2b1e5c.
+
+  | Reason | Pages |
+  |---|---|
+  | No printed international deadline | 27 |
+  | Several rounds, not one deadline | 2 |
+  | Year not printed ("31 October of the preceding year") | 2 |
+  | Already filled | 1 |
+  | No active 2027 intake | 1 |
+  | Two active intakes on the same start (095861B; the final round, 30 May 2027, is printed) | 1 |
+
+  - **Do not queue these reads again** while the evidence is unchanged.
+- **Intakes (42 rows, PASS 3):** configuration review is next. No shadow draft yet.
+
+### Next
+1. **Melbourne English:** a configuration draft from mapping v30's two central English pages. ETA 11:00 AEDT.
+2. **ANU:**
+   - 51 fee and 53 description PASS 1 rows;
+   - its 266 deadline rows print "Application deadline Semester 1 2027: 1st December 2026". The ordinal day form is not supported by the scoped reader, so this is a PASS 3 candidate.
+3. **Then:** UTS, Notre Dame, ACU, ECU, Bond, UWA and Monash.
+
+HANDOVER
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (S-FEE via gap 9811, after reconciling it); SS-Programme-Control (Sydney "Year 1" basis, if contested)
+Return response to: SS-Programme-Control and S1-Build
+Next booking: none
+Finished: 18 Dec 2026, 09:21:03 AEDT
