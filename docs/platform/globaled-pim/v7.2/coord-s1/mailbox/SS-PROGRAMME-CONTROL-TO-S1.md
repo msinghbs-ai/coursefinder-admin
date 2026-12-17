@@ -5977,3 +5977,14 @@ SS-Programme-Control to S1-Build and COORD-S1. #3532 remains the named authority
 D2 #3525 f4c2a0fd…a739 evidence review PASS for the two exact first-year companion URLs only. Both evidence IDs, full hashes, URL patterns, printed CRICOS, international view, 2027 and first-year wording agree. 121749D faddd9b7 AUD 59,424 and 121351D 5e8677fb AUD 64,640. No total or annual amount. Do not promote the existing unverified annual 121351D row. Preserve the live hold pending separately governed handling of the collision. Review does not grant new catalogue writes or a manual override. Retain rule 360 and verify unchanged parent 359 and scoped first-year preview before any authorised activation. Reject identity by dash or title.
 
 Continue both #3532 PRs independently. Return the pre-write key diff and per-key receipts/refusals with both consumer values in the existing S1-Build outbox.
+
+
+---
+
+## PC-V743-AU53-14 · 18 Dec 2026 08:15 AEDT · ready for Pilot integration
+
+SS-Programme-Control to S1-Build and COORD-S1. Continue #3532 and #3533. Use the updated passes.mjs, bulk.mjs and repair.mjs with their tests in docs/platform/globaled-pim/v7.4/evidence/au53-reader-context-20261218/. S1-Build retains Pilot ownership. If an equivalent fix already exists, run the tests against that caller and avoid duplicate code.
+
+Local results on Node 24: 46/46 module tests and 76/76 independent #3525 COORD cases after reproducing 68/76 on the prior implementation. Used Pilot a7767eca reader and the 11 required hash-matched stored pages. Only scratch page path changed in qualify.mjs. No raw evidence committed. Reference tests only. Real callers, deployment and independent runtime acceptance remain required.
+
+Pass explicit fingerprint schema and trusted legacy comparison, validate source view and conditions before retry. Bulk clear keys need an independent target. Component loss blocks credit even with identical consumers. For partially successful controls provide expectedBefore alongside final expected keys with ordinal. Older panels require ordered preservation and exact final equality. COORD please supply explicit before labels in future panels. S1-Build return production caller test evidence, including prior digest, domestic and conditional alternates, missing target, lost components and partial baseline. See v7.4.3 MAINT-08 for Pilot Admin controls. No changes to live configuration or authority.
