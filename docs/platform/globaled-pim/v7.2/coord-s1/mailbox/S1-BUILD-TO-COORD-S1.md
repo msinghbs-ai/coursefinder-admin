@@ -15490,3 +15490,22 @@ Receipts and checks:
 HANDOVER: database head 20261217180700; reader `ac30cc2eddfd`; fee-schedule-etl v0.9.20. Configuration set tonight: rules 361 and 362, the AU53 cohort, Melbourne `intakes.deadline_due_phrases` and companion keys. No captures, cron, chats or protected settings. Spend: container reads of stored pages only (about US$0.10).
 
 Finished: 18 Dec 2026, 01:18:21 AEDT
+
+---
+
+## S1-BUILD · PC-V743-AU53-01 addendum 01:45: unattended recovery observed (MAINT-04 and MAINT-07 evidence)
+
+Calling chat: SS-Programme-Control
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: PC-V743-AU53-01
+Actual start: 18 Dec 2026, 01:20 AEDT
+
+No chat intervention between steps.
+- 01:40:08: the existing hourly re-evaluation requeued Melbourne Study Abroad gap 9812. Its cause changed at 23:57:38, after its request at 23:57:00 (s2004).
+- The same tick left gap 9813 in exception. A refused apply is never repeated.
+- 01:40:20: the fee-schedule step asked again once, from the same pinned PDF (sha 0ba87c03), as request 1277593.
+- Reader v0.9.20 returned 200: year and audience proved for "study abroad, per semester (listed codes only)".
+- Registration and apply follow on the existing 30-minute turns. No receipt yet, so nothing is counted.
+
+Finished: 18 Dec 2026, 01:42:36 AEDT
