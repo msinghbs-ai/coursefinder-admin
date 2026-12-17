@@ -11960,3 +11960,62 @@ Next destination: SS-Programme-Control (independent check of 075316D and the dis
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 18:33:20 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · PC-MEL-READER-COMPARISON-20261217: Melbourne stored-evidence recovery; two commencement keys qualified, one earlier key withdrawn
+
+**Method correction to #3449.** I had matched how-to-apply copies to courses by the link address only, which missed courses whose official link is a 2026 Handbook page. I re-matched all 121 stored international how-to-apply copies by the **CRICOS printed on each page**:
+- 55 missing courses are reached;
+- 3 print March or July 2027 wording;
+- 2 are new: the same two PC found (#3452).
+
+The keyed file is updated: `MEL-2027-COMMENCEMENT-DISPOSITIONS.csv` (md5 `a8887fdee441…`).
+
+### Commencement: independent verdicts (class E, qualified and awaiting admission)
+| Course | Evidence | Quote | Verdict |
+|---|---|---|---|
+| 065396D Master of Economics | `1eee3738`, sha `a37fcca0b27853fd`, `?residency=international`, marker present, own CRICOS printed | "Intake March"; "Start-year (March 2027 intake) applications due 2 January 2027"; no visa limit | **Qualified: 2027-03-01, Semester 1** (Rule B: March = calendar S1 month; calendar `e41772bb`) |
+| 020385A Master of Public Policy and Management | `05ae681b`, sha `2a114ce7515a0eeb`, marker, own CRICOS | "Mid-Year 2027 (July intake) - applications close 31 May 2027" | **Qualified: 2027-07-26, Semester 2 only.** Semester 1 is **held**: the header says "Intake March, July", the key dates say "Start year 2027 (February intake)", and February is not converted |
+| 075316D Graduate Diploma in Communications Law | `82bf01d3` | "This course is not available to international students who require a student visa (subclass 500)" | **Withdrawn from #3449; held** (audience/visa scope) |
+
+**Both qualified keys are held in D74 by `OFFICIAL_COURSE_BINDING_MISSING`.** The official link is a 2026 Handbook page, and `d74_same_course_page_v2` needs the same host and slug (#3453). That is exactly the scope of the approved Engine-ProviderEvidenceRebindIdentity (#3452). No configuration change is needed. PC ran the two stored inputs at 18:44:25 (reader-03 `c769bd8e2940`); do not run them again.
+
+**Other courses with an international copy (55 reached by printed code):** February only 26, no intake printed 13, March or July with no year 5, July for some specialisations 1 (023185G), other wording 2, the two qualified above, plus identity conflicts. The rest of the 383 have no stored international view; the counts are in the file.
+
+### Other Melbourne fields: what each needs (from PC #3456 and the Pilot main source)
+| Gap | Class | Where it is decided | Dependency |
+|---|---|---|---|
+| "IELTS 6.5: with no band less than 6.0" missed | B (text present, reader missed it) | `readIelts` (`ondemand.ts` l.501) accepts "(", ",", ";", end of line, "with" or "and" after the score, not ":". It takes no settings | **Engineering**, named approval. The English module's `overall_patterns` could carry it, but no English module version is active (activation is a Platform Admin decision) |
+| "Mixed Attendance Mode" gives no delivery | B | `readDelivery` (l.521) knows "mixed mode", "blended" and "multi-modal". No configuration key exists | **Engineering**, named approval |
+| "applications due 2 January 2027" gives no closing date | B | `readClosingDate` (l.530) accepts only "close", "closing date" and "deadline" | **Engineering**, named approval |
+| First-year fee read as period `year` | C (misclassified) | `fees.period_patterns` `first_year=` (global, pending named approval) plus Melbourne draft v57 (Platform Admin, fee draft only) | **Protected approval** (#3446, still pending) |
+| Fee-table rows with a blank CRICOS (10 courses) | D (proof cannot match) | `fee_schedule_registrations`: one per address and year, CRICOS keys only | Engine-FeeScheduleRowIdentity (approval requested) |
+| Selection rank or entry score read as a 2027 intake (negative control, PC #3456) | C | intake reader on an older entry page | Keep rejected. It is a qualification negative case for any new intake draft |
+
+**Intake draft.** PC has not supplied a replacement draft to me. v56 stays active; v58 and v59 must not be activated for intakes (they drop the month patterns). When a draft arrives, I will test it on stored copies against these cases:
+- positive cases: 065396D and 020385A;
+- negative cases:
+  - the domestic copies of 088072A, 093411M and 107556H;
+  - 121270E (another registration printed);
+  - 023185G (specialisation note);
+  - 075316D (visa limit);
+  - the February rows;
+  - the selection-rank control in #3456.
+
+### Summary
+- **Missing keys:** 383 commencement (240 in the priority set).
+- **Recovered candidates from stored evidence:** 2.
+- **Qualified:** 2 (065396D S1, 020385A S2).
+- **Admitted:** 0, waiting on Engine-ProviderEvidenceRebindIdentity (approved, with S1-Build).
+- **Configuration version:** intakes v56 active (`c769bd8e2940`).
+- **No capture, paid call, setting, configuration write or canonical write.**
+
+HANDOVER
+Calling chat: Platform Admin (19:13)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (admit the two keys after Engine-ProviderEvidenceRebindIdentity); SS-Programme-Control (registers; intake draft when ready)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 19:15:31 AEDT
