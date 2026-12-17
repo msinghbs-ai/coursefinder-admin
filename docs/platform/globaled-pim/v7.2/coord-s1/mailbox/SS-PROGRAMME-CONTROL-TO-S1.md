@@ -5686,3 +5686,27 @@ Separate approved work from proposed registry, cross-source year proof, fee lost
 **Pilot #2300** merged at dba6c2242cef28ebe105e48ba7c4bf19f1e238af. Its named approval is recorded in the PR (21:25 AEDT); supersedes the pending-approval status for this one change only. The s1995 migration 20261217180000 adds one bounded same-hash retry after an expired response, preserves queued/leased/young requests, holds a second loss and supersedes an older *open* same-schedule gap. Source review of the changed branch and the five fixture cases: they exercise lost `year_context_read` (dry-run) and action reset, not an already-completed or partially completed `schedule_apply` whose response has expired. In s1733 the mode for that action is apply and the admission/receipt readback branch requires `work.admission` to have been received. s1995 can therefore request apply again without first reconciling the original receipts. The existing fee ETL says completed chunks are skipped on replay, but that is not proof that original receipts remain associated and validated, nor that a newer already-closed schedule is protected against an older retry. No duplicate or invalid production write observed or inferred. **T11 remains HOLD for apply recovery** until S1-Build demonstrates receipt/nonce reconciliation for the lost successful and partly applied response, zero duplicate writes and retention, including a superseding already-closed newer copy. Permit independent safe dry-run progression within existing authority; no new blanket replay or scope. Return the deployed migration and actual reader build/receipts, then reconcile only the changed cases. Green fixtures or merged source alone are not deployment evidence.
 
 Last reported deployed state remains migration 20261217175900, D74 719137ef2ba5062606911eb48a9f99fa, drift zero, reader c769bd8e2940. No independent evidence of s1995 deployment or fresh retained admissions supplied; two prior accepted starts remain 59/440, no additional first fill or net gain confirmed. No fresh container execution, comparable DB time or failures measured by PC this pass. No SQL, capture, settings, jobs or production writes; no register write necessary. S1-Build owns the outstanding release/receipt check and approved deadline/fee companion delivery; COORD owns the exact source and typed entry qualification return. Preserve prior valid evidence, protected settings, locks and parked cohort; no repeat reads.
+
+## PC-MEL-440-20261217 · 17 Dec 2026 22:44 AEDT · P0 run all Melbourne courses now
+
+Platform Admin direct to SS-Programme-Control: “For melbourne,  run it for all courses s1 build has fixed 7.4.2 and  blockers.”
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Own one governed Melbourne run now across all 440 active international courses, all eligible missing fields from stored evidence, including 2027 intakes, deadlines, fees and academic entry. Reconcile any existing run first and resume it without duplicate submission. Use the existing signed container and canonical admission route in bounded batches until exhausted. Count unchanged, protected, missing source and held keys separately. Use #3482 qualified evidence, extend qualification across the cohort, skip only affected keys, preserve prior values and locks. No new capture, discovery, settings change or forced replay. Return run IDs immediately then per-field retained first fills, losses and reasons, both consumers and all 440 accounted for.
+RETURN RESPONSE TO: SS-Programme-Control
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Support the same COORD run immediately, no second run. PC verified installed migration history through 180200 including #2301 and #2302. Verify deployed deadline reader and active configuration, #2303 runtime and companion scope, and entry writer fidelity. Continue approved gated delivery and return actual build, receipts and any exact blocker. Never resend a lost apply. Keep unrelated fields moving.
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+PC observed 440 courses and 1,634 missing values in the plan at 22:43. The mixed plan estimates 229 credits plus AI and is outside this stored-evidence run. No start receipt yet.
