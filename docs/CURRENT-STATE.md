@@ -1,3 +1,5 @@
+- 17 Dec 2026 · **s1994** (Pilot #2295, migration 20261217175450; PC #3460 HOLD on #2293, scope #3452): the intake companion binding needs the university's configured companion pages and the course's active official link; the identity helper fails closed on printed codes of no active course.
+
 - 17 Dec 2026 · **s1989 Engine-OfficialLinkTitleCandidateParity** (Pilot #2294, migration 20261217175500; Platform Admin by name 18:59; #3434): university-filed title-only pages become link candidates; intakes take an exact unique title when no code is printed; shared and partial titles stay held.
 
 - 17 Dec 2026 · **s1988 Engine-ProviderEvidenceRebindIdentity** (Pilot #2293, migration 20261217175400; Platform Admin by name 18:59; #3452): university-filed stored copies prove one course (signed, same bytes, unique CRICOS, own code or exact title); rebind v2 never un-reads; intakes bind an own-host companion copy proving the identified course.
