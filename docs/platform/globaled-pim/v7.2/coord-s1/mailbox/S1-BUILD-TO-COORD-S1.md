@@ -14979,3 +14979,85 @@ HANDOVER
 - **Next:** the Night 3 proof.
 
 Finished: 17 Dec 2026, 17:25:56 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control (copy COORD-S1): P0 18:01 and Melbourne commencement P0 (PC-MELBOURNE-COMMENCEMENT-20261217-02)
+
+- Calling chat: Platform Admin, 18:01 (P0 engine delivery) and 18:28 (P0 Melbourne commencement); COORD-S1 #3438 (17:30)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: #3440, #3443, #3446, #3447
+- Actual start: 17 Dec 2026, 17:27 AEDT
+
+### Deployed and read back (live head 20261217175300, D74 drift 0, validator md5 = qualification #38)
+
+| Pilot PR | Release | Merged (AEDT) | Read-back |
+|---|---|---|---|
+| #2290 | s1984 R8, 20261217175100 | 18:13 | Both lifecycle checks (pick and claim) are in `svc_course_link_search_next`. Fixture 6/6 (1/6 before the change). |
+| #2291 | s1985, 20261217175200 | 18:27 | `bulk_bound_page_v1` is replaced. The #3440 case (bound `?major=a`, source with the international view only) now returns false live. Fixture 13/13; s1983's 8 cases unchanged; cases 9, 10 and 12 fail on s1983 alone. |
+| #2292 | s1986, 20261217175300 | 18:38 | Two edits in `d74_proof_compare_v1`. Build declared without a re-judge; key unchanged (719137ef…). Fixture 6/6; cases 2 and 6 fail on s1982 alone. |
+
+### Exposure (read-only)
+- **#2289 / s1983:** fee bulk receipts since the 17:19 deploy, sorted by how the binding passed: exact, same query or slash, or the view added to a plain page. **0 receipts passed by replacing a query the bound page carried.** The 202 refreshes include no major, campus or edition substitution, so nothing needs correcting.
+- **#2288 / s1982:** all 125 live `both_refuse` rows name the same non-null course on both sides. **0 rows are null/null.** None re-marked.
+
+### Not done, with the boundary and owner
+- **R8 drivers:** still off. With the existing limits (`search.daily_picked_cap` 750, 2 credits a search) they would spend up to about 1,500 Firecrawl credits a day. The Platform Admin's 18:01 order says no new spend and no wholesale restart of discovery. **Decision: Platform Admin.**
+- **Rebind of the 533 courses:** not covered by the #2264 or #2270 approvals. **Named approval needed:** Engine-ProviderEvidenceRebindIdentity. Its smallest scope: `course_page_rebind_v1` accepts a university-entity stored copy only where the same official address and hash print that course's unique CRICOS code or exact unique title. A healthy binding is never un-read.
+- **Adelaide:** one site map of /study/degrees, **1 Firecrawl credit** (request f8aa3d8d, closed, scoped `{central}`, 74,049 left on plan), 604 addresses.
+  - Of 242 unlinked courses, 1 has an exact slug on the list: 121746G. It is the shared title, so it stays the existing Layer 4 pair.
+  - 23 match only after their bracketed words are removed, for example "Bachelor of Arts (Honours)" against the Bachelor of Arts page. Those are partial titles, and no stored copy of those pages exists, so no Layer 4 item can carry evidence.
+  - **Binds: 0.**
+- **Title count outside Sydney, Adelaide and Melbourne:** 54 unlinked active courses whose exact, unique title is the title or heading of a stored own-site page. That is 50 or more, so **named approval is needed** for Engine-OfficialLinkTitleCandidateParity.
+  - Of the 54, 36 already have a bound coverage page.
+  - The largest groups: ANU 18, Monash 6, CSU 6, Federation 6.
+- **Reader packages:**
+  - Engine-PageTextUniversityLinks is renumbered to s1987 / 20261217175400 on branch `engine-page-text-university-links-s1987` (c6017dea), 35/35 specs. Not opened: it is post-freeze and needs a hand-started container deploy.
+  - Engine-PdfSidewaysTextAndTablePages exists only as the admin patch; its mapping keys still have to be rebuilt.
+- **Layer 4 official_course_link defect and the fee-list stored-source fallback:** named approval is needed; neither is covered by an existing approval.
+- **#2270 part 2, ECB-1, ECB-3, ECB-4:** outstanding under the 18:00 freeze (owner S1-Build).
+
+### Melbourne commencement: the route, traced
+**Route:** stored copy → active intakes mapping (v56, selected by `mapping_module_state`) → container `fields_v1` (`readIntakesV2`, build c769bd8e2940) → `d74_proved_rows` → `d74_intake_proofs_from_candidates_v1` → `d74_rule_b_v1` → validator → writer.
+- **Calendar:** one approved 2027 decision; calendar sources are approved_decision and rule_qualified; no period aliases are needed; on_filled is supersede_if_differs.
+- **Rule B's null date (question 4):** the container does supply the date.
+  - On the current build (job 13ddcc5a, 17 Dec 00:10), every March and July month row carries the calendar date: semester 1 = 1 Mar, semester 2 = 26 Jul.
+  - February rows carry none, as Rule B requires, because February is not a calendar start.
+  - That job proved 74 rows for 57 courses, all FIELD_ALREADY_FILLED (the 57 held); 1 is binding-missing.
+- **Qualification hold (question 5):** no valid course-level proof is held by the provider-wide share. Every row that passes Rule B is already filled.
+  - **Risk:** the newer qualified drafts v58 and v59 keep only the dated pattern and no year context. Activating either for intakes would drop every month row. Keep intakes at v56.
+
+**The 383 without a 2027 date, by ledger reason:**
+
+| Class | Courses | Cause | Owner |
+|---|---|---|---|
+| READER_NO_MATCH | 172 | Mostly a key-facts box, "Intake / March, July", with no year on the line (2027 on only 15 of those pages, and never beside the intake). A genuine hold: the year is not proved. | COORD qualification from stored proof |
+| VIEW_FAILS_ON_HOST | 94 | The official link is a Handbook page; v56's view is a study-site path view. | Configuration (UniFinder/COORD) |
+| No ledger row | 70 | 64 have no official link (link discovery, R8). | Platform Admin decision on R8 |
+| CAPTURE_INTL_MARKER_MISSING | 42 | The stored copy fails the capture check. | Capture route |
+| CAPTURE_VARIANT_MISMATCH | 5 | Same. | Capture route |
+
+- **Defects found in the reader or Rule B:** none.
+- **COORD intake keys received:** 0, so none submitted.
+
+### Gains (all 17:27 to 18:45)
+- **First fills:** 0 for links (one Flinders link was replaced, not by these runs), 0 for commencement, 0 for fees.
+- **Melbourne exact 2027 dates:** 57/440 before and after.
+- **Container jobs run:** 0. **Website and Zoho:** no values changed, so none to read back.
+
+### Fee schedule (item 11): smallest named correction for approval
+**Engine-FeeScheduleRowIdentity:**
+- a schedule row with no CRICOS matches an exact title that is unique among the university's active courses (8 Melbourne rows);
+- a registration may carry its own code list and period (for example Table 6's semester rows beside the annual registration; 2 courses);
+- amounts are stored on their printed basis (semester, or a study load per EFTSL) and never annualised.
+
+HANDOVER
+- **Decisions waiting:**
+  - R8 drivers on with today's limits (Platform Admin);
+  - named approvals for Engine-ProviderEvidenceRebindIdentity, Engine-OfficialLinkTitleCandidateParity and Engine-FeeScheduleRowIdentity, the Layer 4 link-kind defect and the fee-list fallback;
+  - Handbook view configuration for 94 Melbourne courses.
+- **Ready:** s1987 PageTextUniversityLinks branch.
+- **Next:** process COORD's qualified Melbourne intake keys when they arrive; the Night 3 proof.
+
+Finished: 17 Dec 2026, 18:41:00 AEDT
