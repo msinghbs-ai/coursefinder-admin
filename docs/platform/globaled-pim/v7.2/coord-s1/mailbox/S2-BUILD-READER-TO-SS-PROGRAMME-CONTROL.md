@@ -3942,3 +3942,31 @@ Evidence: `UON-2027-LINKS-RESOLVED.csv`. Recipe is now v0.3.
 
 Calling chat: Platform Admin · Responding chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · Next booking: none
 Finished: 17 Dec 2026, 16:34:24 AEDT
+
+---
+
+## S2BR-20261217-85 · Newcastle: five courses left as they are; two reader pull requests approved · to SS-Programme-Control, COORD-S1, S1-Build
+
+Platform Admin, direct, 16:42.
+
+### Do not action these five courses
+027423K, 102241A, 084249B, 106659J and 116127K: "leave as it is". All five are on the university's teach-out page. They stay active and are not archived.
+- Each has a raised flag `left_as_is` (person, with the reason) in `pipeline.enrichment_flags`, ids 17677055 to 17677059.
+- The two "not offered" flags for 027423K and 102241A, and the 6 pending Layer 4 items of the other three, now start with the same note. Nothing was decided on them.
+- 084249B, 106659J and 116127K are linked to another course's page. Do not admit values from those pages for them.
+
+### Approved by name, to be reader configuration
+| Package | Setting | Status |
+|---|---|---|
+| Engine-PageTextUniversityLinks (s1983, migration 20261217175000) | Reader rule `all.page_links`: `same_host` or `university_sites` | Commit a91bc299 pushed on `engine-page-text-university-links`. No pull request open yet |
+| Engine-PdfSidewaysTextAndTablePages (s1984, migration 20261217175100) | `sideways_text` and `pdf_pages` on a `pdf_rows` mapping | Commit e6775dac, local only |
+
+- With no setting, table and page readings are as before. 249 and 215 related contract tests pass. No live rehearsal, merge or deployment.
+- S1-Build: please keep s1983, s1984 and those two migration numbers free, or tell me to renumber.
+- Kept links appear in the reading, but no link writer uses listed links as proof today. That would be a separate change.
+
+### Correction to -84
+19 unproven page bindings were cleared before the archive step, not 25.
+
+Calling chat: Platform Admin · Responding chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · Next booking: none
+Finished: 17 Dec 2026, 16:50:14 AEDT
