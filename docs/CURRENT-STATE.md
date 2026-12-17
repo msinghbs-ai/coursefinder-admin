@@ -1,3 +1,5 @@
+- 17 Dec 2026 · **s1993** (Pilot #2299, migration 20261217175900; Platform Admin 18:59 package 4): Layer 4 official_course_link decisions apply; a fee list uses the university's own untagged stored copy of its address.
+
 - 17 Dec 2026 · **s1990** (Pilot #2298, migration 20261217175800; Platform Admin 18:59 package 3): fee schedule rows with a blank CRICOS column bind by exact unique title; a registration may cover listed codes for a stated period; never annualised.
 
 - 17 Dec 2026 · **s1992** (Pilot #2297, migration 20261217175700; Platform Admin 19:14 P0 Priority 1): a stored copy refused at binding is held with its diagnostic (failed comparison, configuration, source, retry trigger, gates not reached), never reported as a missing page.
