@@ -1,0 +1,365 @@
+provider,course_id,attribute,publication,active_2027_intakes,with_deadline,deadline_blank,fee27_basis,locks,classification,note
+Adelaide University,877d735b-de7c-4d88-b735-54d2f63d08d1,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+Adelaide University,8a799e76-a43d-4806-a09b-371497ef3a05,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+Adelaide University,8a799e76-a43d-4806-a09b-371497ef3a05,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+Adelaide University,bfce4e69-6492-4336-95ce-9796e69f77e4,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+Alphacrucis College,624c11fc-3fb6-4d05-bb5d-e02e3376280f,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Alphacrucis College,b03774d0-f53d-469b-a9c4-50b2eda37766,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Alphacrucis College,e0887851-dcf1-491d-b441-9a7dd4e05450,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Central Queensland University,0dd2c178-c980-40f7-8cb3-054136421cea,intakes,unpublished,3,0,3,,,ALREADY_RETAINED,close gap: 3 active 2027 dated intakes
+Central Queensland University,788ddc38-065e-4578-a358-32171d256385,intakes,unpublished,3,0,3,,,ALREADY_RETAINED,close gap: 3 active 2027 dated intakes
+Charles Darwin University,0e224671-9463-49c5-bcc0-c663d38af609,intakes,unpublished,3,0,3,annual,,ALREADY_RETAINED,close gap: 3 active 2027 dated intakes
+Charles Darwin University,0ec1adb6-e893-44b2-b474-2818c99d11e8,intakes,unpublished,3,0,3,annual,,ALREADY_RETAINED,close gap: 3 active 2027 dated intakes
+Charles Darwin University,5a6f26f4-195c-4974-9154-b0a36cf3cfce,intakes,unpublished,2,0,2,total,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Charles Darwin University,73623805-eca3-41f4-a017-e12fe3e3426b,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Charles Darwin University,78540ea9-15cf-46fd-9f1e-131393aed38a,intakes,unpublished,3,0,3,annual,,ALREADY_RETAINED,close gap: 3 active 2027 dated intakes
+Charles Darwin University,9ff39505-cc12-40aa-a16c-a2d404537c5e,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Charles Darwin University,b429834d-a166-4411-b7a5-4a8d0ddc546e,intakes,unpublished,3,0,3,,,ALREADY_RETAINED,close gap: 3 active 2027 dated intakes
+Curtin University,2708828b-3efd-4b82-9eae-93eb80d9071c,intakes,unpublished,2,0,2,annual,,PROTECTED_HOLD,Curtin paused
+Excelsia University College,22d568ab-f261-4f28-a8c4-b00521409665,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Excelsia University College,ba2b061c-42e6-4cbf-b357-501416cc40f8,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Federation University Australia,15a602a3-b8f2-4f57-9c95-fe6a32459c0a,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Federation University Australia,7dbc6781-3c96-4012-abc0-d9c933a51480,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Flinders University,00d8bdff-ffe7-4cf3-ae6a-9a0f32193bab,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,0ece6747-2cc3-4fb1-877e-c350a61da1a1,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,14e5a1e9-baf3-4a0e-8ef9-3d81f0c6a68c,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,2a5ebbdb-e453-4bdc-a248-6efb2e0c9167,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,33add1c1-87ba-437b-8c4f-5c627222aa0a,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,3499517a-0d91-4e85-9eb0-923c587c6eae,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+Flinders University,42fca4cf-a134-44e7-a016-76692930707e,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,45e089ac-77fb-44e3-96bb-d895958f4cfd,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,4b47e038-9d5c-42d4-8c36-2f5cd61b7477,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,4c0670fc-9b1d-4fb2-95ab-d1e9a86fc9dc,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,6423deff-c9c8-4695-afc3-b6ffb027ffc7,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+Flinders University,65c63913-c0d1-4864-9a1b-8a343e44e1dc,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,8cddc63d-4bd9-449d-888d-13295aa62b87,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,900c83c4-78f3-40ad-95b0-15c8ddada9b0,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,93be734f-b54f-46f3-ab6f-2cf20fa93642,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+Flinders University,9aa38e8a-5549-4cb9-af87-3fca8c50388f,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+Flinders University,a72f9a11-7059-47f7-ae55-2f52c376ec72,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,b1b82b87-ddf1-44e4-b05d-509c1a4bc1b3,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,bcfbd30f-e1a2-4a64-8e0f-9070f99d6baa,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,c5967a40-faa4-4a78-bcda-75c204c37538,intakes,unpublished,1,0,1,,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+Flinders University,e66005ae-7525-445e-aa08-d88c4915dede,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,efc27a20-6992-4663-8a71-ba80d4158aa2,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,f0e7c079-b5c8-4dd6-a480-ee1ab5068212,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Flinders University,fed53f5f-08e0-4fde-a79d-a0d1ca11c676,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+James Cook University,00074842-7a3d-42b5-811b-48ef32c99c77,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+James Cook University,13052bb3-0ab0-43d2-a09c-88bb216261ed,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+James Cook University,3b80a8cb-3443-4b73-9abc-3bacf0ee2200,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+James Cook University,8ad3639f-4e8d-417c-a337-b18473f051e3,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+James Cook University,8ec64a63-3e07-4bd2-b7da-61c054b22a84,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+James Cook University,e3675416-968d-4bc7-a10f-f794145693f8,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+La Trobe University,00bcfe3b-9189-47d7-8bce-92a214109218,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,0406c0c9-8848-425d-bebf-52eef8bedfe9,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,04cd4146-9ecd-4f6b-9a66-bb4dd4ce754f,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+La Trobe University,05799278-6f4c-4b3d-8487-2df2c058dd58,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,0a4cdde9-560c-4045-8bb9-6b68434d325a,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,0a77ebc3-b4dd-47bb-a9d0-84eb6c271da2,intakes,unpublished,3,0,3,annual,,ALREADY_RETAINED,close gap: 3 active 2027 dated intakes
+La Trobe University,0ee63c64-7b80-455e-a1a8-aac9226c525c,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,0f1e6a59-ad11-4aa8-b371-10d21eaab723,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,116ebfcb-a2db-4ff3-89e5-91045284a555,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,1534b41b-e083-4beb-b515-dcf74c0bbb8a,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,160b3ffe-6e03-4825-85b2-3e8f9954ab27,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,173c8911-2023-48a9-a520-4b292f76578b,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,177afbc1-a342-435a-99c5-ea198383974f,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+La Trobe University,1b1559e4-920f-4d10-9e69-9da9dd386b89,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,1c77dca5-67d8-409b-b400-29302b6e3421,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,1d6edd10-46c2-410c-a34b-5109fa6fc4ef,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,1e19b713-9acc-4c4a-ab1d-846cd444075f,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,1f1d7e0f-e33e-4083-a827-e6db144587ed,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,208b6083-34c5-44ad-9cfa-3aa5da63c457,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,21032d43-31a4-4d50-89f9-024630ec0e07,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,242cc785-ad57-4462-a5de-26fe81748f7c,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+La Trobe University,24bf8a82-c261-4d03-8a72-4c337d43bb78,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,25c2a344-859b-42bf-b73f-1ce9c9dd54f2,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,2cc090ff-e7cd-4681-abac-244622030562,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+La Trobe University,2dafc869-2e42-4e63-a13a-0d0e6e00d8fc,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+La Trobe University,2e80a010-f9aa-4f12-afe2-8cbd1b8ea7a7,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,3181cde4-02cf-43a5-95eb-8907f0e6133c,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+La Trobe University,31eed2bc-0790-45ad-9cc0-5b608b019008,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,325da0a0-5391-4856-943f-f0cd0d7704ad,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,361c7931-8632-4cf4-98bb-757c93cb70d8,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,368e0681-3560-40d2-b74c-6ad335ce23d2,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,3acbaad2-36f1-4663-b486-d5ae5b7725e8,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,45e2987a-45db-4d69-8025-7e6bbdb3a9bd,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,4a17eeeb-e34b-45f2-a6b6-d3c4951a834f,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,4b53428c-99d1-4a5c-accf-4b34131cdd1e,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,4bda6794-93ed-42aa-9900-48e3ae69059c,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,4e4a14e7-0e86-4a68-8858-211ff1d02045,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,50a7c5a8-8188-42d8-9442-a467bb1a4779,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+La Trobe University,51f1650b-83c4-49a6-8d80-fef46e9ec9c4,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,5626f9cd-6985-42c2-8333-309c9f77e6a2,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,56e2c292-cd14-4581-b8fc-a22e337302ae,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,594dbce3-34d4-42a8-9384-1a273f914561,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,59edc93e-c482-47bd-b978-cdf342f74a73,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+La Trobe University,5ab7ec88-1ea6-4eb0-94af-97966d51f12b,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,65e35f46-8bf4-4863-bc3b-de9e00895e70,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,6aac6d83-60c3-496f-96aa-083baa7fce59,intakes,unpublished,4,0,4,annual,,ALREADY_RETAINED,close gap: 4 active 2027 dated intakes
+La Trobe University,6addb474-9f5d-4e54-84c4-eb3bf5c4dd4a,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,6f900ad7-a37f-4db8-8f91-ff995e39ce72,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,6faad3cd-2abf-4ff3-bdd9-af04e55c8e39,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,7077fb2b-5705-4a16-b1f1-555dacaa7f06,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,777c6b4c-b979-48e3-8ed0-8afac8f92817,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,79184898-9cb4-4990-9b2a-901c53989880,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,7e65513b-7ece-40b4-8628-e978b9541bae,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,804c2be6-9650-4c59-a7e8-5cf12ed68d74,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,82f5845e-b2c6-40c1-aa44-777288d2c554,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+La Trobe University,885b9b10-0529-428e-a187-52c930dfa179,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,8fdc1517-f197-4a8e-8a98-60407974f0a3,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,96c7501d-ea94-4cc5-9dab-86a1b4a6ab3d,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,9787c2cb-2dfd-4516-aaa1-00c1e8061a20,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,9c2121c8-0329-4812-8ad5-8699c23efd37,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,9cfc8cae-b150-4e15-8bf6-cd66835ac3dd,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,9fac777a-3efc-4bab-998b-291abf598727,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,a0a554cb-e421-490c-8f09-61c6be20a09c,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,a3d27575-aeb0-43fc-ae2a-07111daac7eb,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,a3f3ce2d-ebdd-4df5-b5eb-79041e1b4d30,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,ab0ff50f-59bc-4ce7-8ad6-af213988d4ab,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,ab254bfa-a3fc-414e-b70b-b2dd98c58204,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+La Trobe University,b07ff7f6-a45a-4fff-a805-19fc52ce7980,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,b7f499ab-761e-4d77-8739-cbbeb64a0c3e,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,be891932-952c-43e7-bda9-65bb2bf4d6e0,intakes,unpublished,1,0,1,,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,bf8dd977-b939-4138-a6cc-744cd5e3dedf,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,c0675c7c-c0c1-4482-a8c5-c2bc155c3adf,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,c1628b74-3b23-4c09-a9df-15edf3cc2ab8,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,c2365f77-d0a2-4895-a541-63ca2010b37b,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,c5e4cea4-0243-494a-8e3e-3a50d0623ada,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+La Trobe University,c677a436-0699-4140-be9e-069d07784f95,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,c79f141b-0507-4806-ad7d-8a5d9a905612,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,cd0e0477-07fe-40cc-a938-585110d8444c,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,d074c6f4-fe7c-483a-9302-a9f13da347f5,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,d3a3b6f0-6f1f-4702-9c9e-1aa83890e237,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,d528cd2a-3871-4ee5-a3c0-c33e597299c7,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,d91d8e3a-4162-47a6-8ae9-ca6c9574cd04,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,d9ca8152-6a22-404a-aab7-49837ea705d6,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,dce0ee8c-3113-4e3b-bbe7-028c6de0aba1,intakes,unpublished,4,0,4,annual,,ALREADY_RETAINED,close gap: 4 active 2027 dated intakes
+La Trobe University,dd9f1686-ceab-428e-b901-044e86a8de8e,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,e291be4a-c6e3-4f20-9d61-ba2d4df7d295,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,e53b9d16-e14e-4a4f-a468-592dd7a1f90c,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,e63788a3-69a5-43a6-892a-0c4ca7431b52,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,ea1f49dd-b17d-4b6e-8911-9a9251c5a85f,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,ebaa935a-375d-481f-9344-b0965ec5947b,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+La Trobe University,ebf586fa-78b9-4053-9185-7d618606914a,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,f591ac8a-bdd7-4384-8758-41a7b120d59b,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,f6f5e5ae-b383-4924-8dd5-295aa8c53efd,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+La Trobe University,fb00ba29-cdaf-4ded-adff-0e15d9422e1c,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+La Trobe University,fcba44e0-f8a3-42d6-a7e8-9f48e4fd91ac,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+Macquarie University,05e15d56-7f4a-46a0-b562-1fb1ba0428de,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Macquarie University,078d95f4-2545-4d76-825b-4cb7ac93c01a,deadline,unpublished,1,1,0,annual,,ALREADY_RETAINED,"close gap: 1 with deadline, 0 blank"
+Macquarie University,0a892e5a-f77a-48f9-a0e7-315e8afc13c8,deadline,unpublished,1,1,0,annual,,ALREADY_RETAINED,"close gap: 1 with deadline, 0 blank"
+Macquarie University,10223683-d40a-4a99-9a61-7f7a230966f1,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Macquarie University,102578a3-56bf-4fa7-9a78-282a4e3b041d,deadline,unpublished,1,1,0,annual,,ALREADY_RETAINED,"close gap: 1 with deadline, 0 blank"
+Macquarie University,169406c9-c932-4b31-93dd-a17005257b0d,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Macquarie University,19036f89-b4f0-4807-b0e7-e4c20c19a2b2,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Macquarie University,2061d992-a5e0-4194-bea9-af74e8b2e46d,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Macquarie University,25a998eb-74d4-4ba2-be93-925bee7920d5,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Macquarie University,262cd2ec-937f-464b-b3fd-a69b62668835,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Macquarie University,3ef626e2-4b91-41ae-8fb4-a062f2482c6a,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Macquarie University,41f8d676-8172-41a6-a547-2595c96d49d8,deadline,unpublished,1,1,0,annual,,ALREADY_RETAINED,"close gap: 1 with deadline, 0 blank"
+Macquarie University,5686273a-4117-4f5d-82cc-253abc7bee4f,deadline,unpublished,1,1,0,annual,,ALREADY_RETAINED,"close gap: 1 with deadline, 0 blank"
+Macquarie University,59c12ad8-1e4e-4a29-86cb-d709e7a49057,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Macquarie University,71518391-d9a5-4f9d-8789-17ec6b8d1d14,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Macquarie University,77f68e74-a946-4d2a-a50e-3b018e3dc2bd,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Macquarie University,78e315cf-94ce-435f-80a6-1b62d15ad516,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Macquarie University,915d12b1-3373-4b24-bcdc-257208c63513,deadline,unpublished,1,1,0,annual,,ALREADY_RETAINED,"close gap: 1 with deadline, 0 blank"
+Macquarie University,d658044f-77dc-4495-ba0c-83a4da471cc3,deadline,unpublished,1,1,0,annual,,ALREADY_RETAINED,"close gap: 1 with deadline, 0 blank"
+Macquarie University,ddb307c0-a3a4-44dc-ae6d-df5465e29bfc,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Macquarie University,e2d4daf2-3079-4f48-b462-e2d0dcccae4f,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+Monash University,4efa71b9-a249-4025-b60f-0a5d416cbcb5,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+Monash University,574b7154-2a9c-419d-aaaf-0e3ad84c58d0,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+Monash University,677c641b-4a87-4c4e-ba61-40e748059fbf,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+Monash University,68190b51-af0e-4e8c-86ed-3ce9481d8479,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+Monash University,8e853485-195b-4cfa-9e94-f28fe5914097,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+Monash University,df4ef3f1-b5d5-4420-8d6c-ea856399b4ef,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+Monash University,faba460e-25db-4db5-9a2c-1776a3fbbf56,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+Murdoch University,3cf2b6e0-1ce9-4dad-8b23-2eeadda9be0d,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Murdoch University,5d3d9484-ef74-456e-92ee-8915a65c3d47,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Murdoch University,fc4f9d36-7f2b-49e5-a1be-9d1623f3dc77,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+National Institute of Dramatic Art,03beb0bb-a44b-4e71-b9ed-8b814da5af61,deadline,unpublished,2,1,1,,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+National Institute of Dramatic Art,2babfc06-3e73-4262-81b0-6dbf364b987a,deadline,unpublished,2,1,1,,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+National Institute of Dramatic Art,551e81ca-c783-4d20-af5c-b0bc15cddd91,deadline,unpublished,2,1,1,,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+National Institute of Dramatic Art,984379a4-aa9e-4131-966e-a6a5a3a08bfd,deadline,unpublished,2,1,1,,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+National Institute of Dramatic Art,afff5e2f-304c-4de9-bda1-7804d9a4ef18,deadline,unpublished,2,1,1,,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+National Institute of Dramatic Art,da37e81a-1530-42ff-86a8-c141ec3612a0,deadline,unpublished,2,1,1,,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+RMIT University (RMIT),1392f713-be38-46b7-b47e-c707253d1ab8,intakes,unpublished,1,0,1,total,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),1bd2d482-9af7-4f32-a34e-d0d6d98df726,intakes,unpublished,1,0,1,total,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),404ab90e-3e7a-40d7-a282-0b0c2858ce28,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),4920ff2d-8072-483d-bb10-8e538499d57e,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),4d497f19-9e5a-4ecb-8405-d4639d7e0285,intakes,unpublished,1,0,1,"annual,total",,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),4f14c7dd-e6fe-462e-b6dc-d4e6183e635d,intakes,unpublished,1,0,1,total,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),59363449-98d3-4d95-b1a2-42b62db01953,intakes,unpublished,1,0,1,total,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),7d05d938-a333-42a4-bd89-3f9371796882,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),8043a0cb-449c-48f5-8e17-7e52ae308c11,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),8b6ee9e1-1133-427e-96fc-6b7de6bfad60,intakes,unpublished,1,0,1,"annual,total",,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),ad1cde75-fc0c-4db1-a11e-2996609bb067,intakes,unpublished,1,0,1,total,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),b365fde8-d003-4ef6-80c3-4136fbd5587a,intakes,unpublished,1,0,1,total,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),bb264a02-83ea-4429-81d2-85e4fbe7fe11,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),c327af16-c5df-4354-bf5b-5d2b09babed9,intakes,unpublished,1,0,1,"annual,total",,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),c8c9e414-6609-42f4-8715-35aad3e6cfb3,intakes,unpublished,1,0,1,total,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),dea63f4c-c45c-4d14-acfd-73ddd05ab67b,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+RMIT University (RMIT),e87ada4e-3570-4de5-b3c0-f58edc2f8fa7,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+Swinburne University of Technology,3d6c5585-730e-4638-9690-870da52c9880,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Swinburne University of Technology,4f94051c-8f65-4845-a325-252bfe1fea74,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Swinburne University of Technology,5e72694d-5a89-4b8b-b1f3-9ad1acedd72a,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Swinburne University of Technology,79782aca-dc8d-48ab-b013-aa697235d1cb,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Swinburne University of Technology,994ee51d-e12c-416e-99a9-8f8ce597a10c,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+Swinburne University of Technology,f784f0c5-c6db-4f65-817e-1d368745b437,intakes,unpublished,2,0,2,,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Queensland,0ab2aa03-4f75-4071-a29d-5f4e315b8e5a,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,11da8e2a-def7-4be3-b53c-8b196d55f6a5,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,1979b131-48c2-46de-84f6-e8965eb988b6,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,1d07d2b2-ee5e-4799-891e-d1d469143dd7,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,2775a41b-ac68-4f8b-a2b9-caa99918f385,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,2861942e-e90c-4c55-99fe-ca0a8e16318d,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,2b48bc42-e5a6-4c80-9884-5c3840ac22b3,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,2bf7ba27-3051-4fe0-8a21-1d479da5571e,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,35e94dfc-ee9c-4537-b1c9-88f277c9478c,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,37ea6d03-903c-4607-9f21-59c40f5619ee,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,38082124-954c-46fa-a05c-18f6593cc0a4,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,42fb96db-2d7b-4d05-aa7a-67fe16f54cc4,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,44545346-ceca-47ef-b610-6fe2c4c8dc48,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,466ed189-4463-4333-9180-d122ef327398,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,4eaafb02-51ec-47cd-a57c-af642eaa7a68,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,52f9deac-b3a2-4bfc-b683-4c6606028fcb,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,53229571-8a14-4654-a4af-f747f9071e9d,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,5befef7b-bf6b-42a1-9043-17911db064c9,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,5e9ebf48-f2c3-438e-849c-e1727f9a848e,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,602ee4f1-4abd-4838-bcf2-506a15910f8d,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,622d7eae-1fe5-4d6b-9180-0851548bc3c8,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,682bab60-e7f6-422e-99ac-26aa729bce5c,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,685366b5-7720-42b4-8fb4-c181881b5175,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,6aa4655d-b505-4177-b797-d2b9c123aa4e,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,72206efb-8897-4034-8e6e-fd9e594a4daf,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,7486f523-c6d5-41c6-913f-c9fdf6b37723,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,75218de2-3b9a-499c-a5c9-561072abbd40,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,783f3917-7628-41df-aea5-5390cf20c81a,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,7c6870eb-92a9-4c7d-9088-1e7eb3bf3199,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,7e4f5816-03eb-4713-9e1d-44d9c8408fa6,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,7ea9937d-0d6d-48b6-bd11-5274f669b23d,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,7f91ca00-42aa-446a-a557-32d90187571e,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,81cdd8b0-6b3a-476b-b0c1-ff6d4615e180,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,826466f4-5128-46ce-a205-53a5dff086b2,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,8547b997-96e4-47da-a0cf-1a6a98097fbd,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,86e8d122-4a64-4b74-aeb8-1077811f3b9e,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,8b5baf15-df0b-4226-9062-e8ae522bef10,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,8be0671b-75ea-4fd6-9e3c-32ad419d650a,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,909d7431-10ba-46ab-b305-540dc57ba567,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,928588f3-7c2b-4047-a6d3-d45d4189db1e,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,92e70a5e-be80-499c-9e2a-d9bec99f9f6c,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,95eeba9c-4e39-4708-a82c-6da4f0bb13b1,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,9648c5eb-eaa8-4fa0-a82e-43b25c3a3891,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,97e66ed4-4504-4897-a9a9-e1b143ca793a,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,9976d97a-0ee4-41c6-b77c-756e0c099e62,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,9d2fc996-5432-4925-9fca-606614c13ba7,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,a1aeeab3-aa4c-4c9f-8950-dda562e1738d,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,a54c9c85-ee36-4702-94ba-e18691e8e847,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,a6ce8142-48bf-4913-80a9-c99aee62d19d,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,ad8728a9-bde8-48bb-8505-4357faf98407,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,ad8ad2fe-5e2d-4475-85d3-25d766a11cec,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,ae9fffd6-e450-4d69-a591-fd553ffcf37a,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,afd86f01-a6e4-4346-a813-d765930d60e2,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,b065da61-c1a5-48ca-a08d-f689abe2614f,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,b6bca967-de76-4724-ae34-af9a564bb429,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,b7d4b47d-f62c-4cb4-b6d1-a287aa9f3bf2,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,be97175e-a5c1-4d26-9028-49a2f7167de1,provider_tuition,unpublished,3,0,3,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,c09abfe5-5a04-426c-84c0-1d6871296307,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,c94b762d-078c-4c9f-9343-8cf28166c345,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,cb583b48-a6d1-46e8-a072-08c755ee7f7a,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,d6e0eb66-6021-4a4f-96f0-af7abc4fe348,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,d7966e57-382f-4acd-af9e-b926b176257e,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,d79d8a42-4500-4310-8ad9-8ff531b96f4f,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,e3c84df0-788e-4517-98ae-9c871de289c6,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,e4b43763-5df7-46b6-ace8-4bb41223e860,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,eb0c6f69-45ef-45a5-a74f-9be6afde1fc2,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,eb7c1320-fb3f-4839-8185-350db3d1b436,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,f0dc7f3d-6e7d-49fb-bfb6-c379973fedbc,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Queensland,f3d5c137-8d41-4396-9ff3-5e4a6a4fb30f,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Sydney,28aec589-e73b-4131-b148-e4c34e3311b5,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Sydney,51d28ea8-d3de-4f9a-bb20-8a132712cc6f,provider_tuition,unpublished,2,0,2,total,,ALREADY_RETAINED,close gap: active 2027 provider fee basis total
+The University of Sydney,6729f3f1-9dd2-4164-bfd4-eeb6365f196a,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Sydney,6d034a06-186f-4e2e-b8b8-4ecbaf6c8d22,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Sydney,7693e36d-b76b-4944-9ddb-acc7dda2a0d9,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Sydney,7f1865ab-14b7-43af-b9be-865f4fb5cb2b,deadline,unpublished,1,1,0,annual,,ALREADY_RETAINED,"close gap: 1 with deadline, 0 blank"
+The University of Sydney,ce6eab9b-6296-43ad-8c85-2659ef518079,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Sydney,d0516537-641d-4330-8a82-1f1b5578cdcb,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+The University of Western Australia,009ab14b-a184-47c2-aab6-5999abaef7e9,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+The University of Western Australia,0baef372-21e3-430f-ae13-480cdf72545b,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+The University of Western Australia,0fd54f1f-d612-4bfd-a946-62500ba0dc6d,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+The University of Western Australia,114c98c8-bb73-47c6-9093-d782884ca06a,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,144f7085-edb3-4c72-9d1f-965ba2585ee7,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,1781b8ef-861c-4b13-bfc6-6ffe3fc5d1b7,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+The University of Western Australia,1abbd08c-0977-4bf7-abd1-baf48f9a83fe,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,1cb0c9ad-b66e-4a98-9d0b-d83115f88522,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+The University of Western Australia,1d54bac6-3504-4750-bff9-99a62b0763df,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+The University of Western Australia,3e05fbe4-1c25-4874-a0cd-9d855deddd71,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,41ae6c1f-bf19-488e-a2b7-5d169ff9b877,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,49cce4ff-1ce4-42a8-adae-a973892e014e,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,52d2e486-f0be-401c-a325-2cf7796d2f42,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,5b80c0ea-157d-4bc1-b854-8cd75f7cf96a,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,5de493c3-751c-4eb4-90e0-773f16e00866,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,63019e19-08d0-4117-bea8-c2dfbe667e9c,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,672f14f4-8c79-4236-a881-80bc42031c28,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,72d7ceb7-00d3-4b7a-a0c1-64aedaa0c34f,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,77609ea4-0eec-4ad7-84bf-23b85ff68d2e,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,7ae157ed-0c6a-4dd1-9c92-5dd8438a40ad,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,8002e66f-d206-42a5-9f81-6523bec8572c,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,8891edf7-8f78-496f-892d-8ec1074c3b9d,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,8df4c7ee-cd95-4fd2-b393-e8444c715d01,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,949ec382-8ee9-4cc4-9390-21b46c4e7499,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,94b513e5-b545-4337-aa96-dd6f35d46cdd,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+The University of Western Australia,9a80d431-2f68-4a78-bea9-7c709fbf6289,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,9c648942-4d13-4e1f-bd4d-90078b9d21be,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,a17d8190-bed4-4f86-a071-537532e31045,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,af6d5522-9e14-425b-bb01-d6571f6d20ab,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,b236f417-71f4-4d9a-ab1e-5705c15d8d81,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,be4ea402-8c34-4d58-83c7-1173a43149bb,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+The University of Western Australia,c1657297-794f-4066-b3a1-cba6519fc405,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,c47c6303-1e39-485e-a92f-bf89154aa323,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,c7111e29-cf37-4c0d-820e-8cb2679a218c,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,c7e4b8c8-4ea6-4905-b08b-e8ef7bf98f2e,intakes,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: 1 active 2027 dated intakes
+The University of Western Australia,caa4c01c-e752-4ef5-8616-bd5941237213,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,e04f0550-63b5-45e3-8b2d-b42437f0468b,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,ebd666d5-3313-4efd-bda8-a50465e51c69,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,f1686010-d2e4-4470-97b5-736629f4edf1,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,f9b6a3e9-e8b2-4975-9503-66113955443b,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,fbe70494-b748-45af-8cc6-901e42598c16,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+The University of Western Australia,ff3285ca-bf42-4b02-a879-181d57945e93,intakes,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+University of Canberra,0ce23872-2b3a-4877-a6a9-06a4f75b96fb,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+University of Canberra,64f2e83a-05c3-47dc-9f7c-ad0cc639f7d2,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+University of Canberra,6a4cec92-ef58-4c82-83df-434c410d498b,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+University of Canberra,72c18956-020e-4069-b014-568587e882b8,provider_tuition,unpublished,0,0,0,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+University of Canberra,91333a7d-3e38-4ac3-a40b-29ea26c43b27,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+University of Canberra,94fa756f-4783-43c2-9c83-a838fdd21c71,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+University of Canberra,9b530250-32a8-44e0-868e-5c5a6d029d35,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+University of Canberra,9ec401a2-c493-445a-b118-411634c9cc1a,provider_tuition,unpublished,9,0,9,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+University of Canberra,a1b9451c-af83-49bf-9d6f-e55c16106430,provider_tuition,unpublished,1,0,1,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+University of Canberra,a3a9f4ac-be57-4fe2-acea-bc4298983840,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+University of Canberra,a3ffb5df-7516-4d2b-96b2-331975c51db3,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+University of Canberra,a518e2e0-15d9-4df3-880e-30f1e88d4251,provider_tuition,unpublished,2,0,2,annual,,ALREADY_RETAINED,close gap: active 2027 provider fee basis annual
+University of New England,044bda8c-940d-40a9-94dc-1be0c944a7a1,deadline,unpublished,3,1,2,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 2 blank"
+University of New England,12bd63f1-0989-4509-9c2c-30fc2991ae37,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,24fadcfa-fd8e-49dc-9a5a-290745c3aa7a,deadline,unpublished,2,1,1,total,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,41f8afb2-5950-4355-8ebc-7b9ae4d68658,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,48ce32ae-c20b-4d59-9979-bcbb533a7cdc,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,48ce32ae-c20b-4d59-9979-bcbb533a7cdc,intakes,unpublished,2,1,1,annual,,ALREADY_RETAINED,close gap: 2 active 2027 dated intakes
+University of New England,4cbeb761-e391-4c98-b301-fd8a4efd1e6f,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,520a57ee-829a-4cb2-ac8a-f9479df58014,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,811a01bf-c056-4ac2-af4f-d591c2f654ce,deadline,unpublished,1,1,0,annual,,ALREADY_RETAINED,"close gap: 1 with deadline, 0 blank"
+University of New England,81c494f5-e4f3-47f4-b3bb-a7e8537cb7ed,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,8ad9e89b-d8bc-4189-ab1b-66f1472e7fa6,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,90420e8e-bc3b-46d9-8a80-1c4e467d92e5,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,98c6b612-8a37-48d5-bbdb-b9c0f13d2ea9,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,9b0d4735-5949-4f36-83c3-25d595662d7a,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,b6d33dd5-53a8-429d-8adf-bcec85555396,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,be9db7c8-8ac2-4c75-9d7c-640a454426ae,deadline,unpublished,2,1,1,total,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,c687b8e7-aa66-4cd9-9a5a-0ab60318370b,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,c936acad-64d0-4bd4-af38-7d7a4c5863a3,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,e6a7b68d-8f3b-4b13-81ce-fc6ed0cae314,deadline,unpublished,3,1,2,,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 2 blank"
+University of New England,ea60eb4b-9dee-43f9-ac72-974f0f09ee36,deadline,unpublished,1,1,0,annual,,ALREADY_RETAINED,"close gap: 1 with deadline, 0 blank"
+University of New England,edc129fe-bba1-4d4a-ae4d-cc9885e74d44,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of New England,ee5426a0-a6fb-404d-93f1-0543a18fd647,deadline,unpublished,2,1,1,annual,,READY_CHECK_PARTIAL,"some intakes still blank: 1 with deadline, 1 blank"
+University of Southern Queensland,f9932b06-b11e-46b4-bb3d-a3d2b3fdf6c3,deadline,unpublished,1,1,0,annual,,ALREADY_RETAINED,"close gap: 1 with deadline, 0 blank"
+Victoria University,13e85b87-fe63-4bd2-8d63-ac7a289af095,provider_tuition,unpublished,2,0,2,semester,,ALREADY_RETAINED,close gap: active 2027 provider fee basis semester
+Victoria University,272a8517-482d-40e2-a8ff-feaf7fe29608,provider_tuition,unpublished,0,0,0,semester,,ALREADY_RETAINED,close gap: active 2027 provider fee basis semester
+Victoria University,52b8eee3-681c-4508-87cf-8029cb729830,deadline,unpublished,1,1,0,,,ALREADY_RETAINED,"close gap: 1 with deadline, 0 blank"
+Victoria University,70c45a66-c4f5-4cab-9b2e-dedc7779faac,deadline,unpublished,1,1,0,,,ALREADY_RETAINED,"close gap: 1 with deadline, 0 blank"
