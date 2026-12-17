@@ -223,6 +223,11 @@ Open IR-028 course-page-cycle first-link boundary (selected by Platform Admin), 
 - COORD owner v2 balance 75,115 through approx 12:32; Platform Admin direct approval exact five missing captures within previous 500 ceiling. AER attach check official host but queues retired matrix route; no attachment or new capture to date, no SQL exception assumed. Retain Global/IB v1 pending, no sample resubmit.
 - Owner reports live 174600 plus #2264/#2270 label/#2262 no caller; #2285 repository merge confirmed. Typed route remains switched off; no rules-stability proof, parked replay HOLD. Zero new verified retained keys/net coverage, container receipts or DB-time/consumer check, no new booking.
 
+
+### Checkpoint delta — 17 Dec 2026 11:19 AEDT · Independent bulk-route telemetry
+
+- Exact Admin main 935f2504ecc5dee72302853cae91bf9836fd64fc, #3400 merged; Pilot main bf6a65828b7175ad089bcae62c35b8254415b32e unchanged. Owner live 174600, no new typed activation or rule qualification. 11:15 Admin Scheduled jobs: bulk-admit last success elapsed 36.8 s (20 s displayed budget); 24 h 1,417/1,417 unmeasured, 0 classified failed/deferred, mean elapsed 12.1 s. Not DB time or container proof; no comparison to prior owner 4.2 s DB measurement. 11:08 Autonomous PIM narrow measured gains 0 academic-entry first active courses and 0 enrich items (13 fields); no new keyed retained gain or both-consumer changed-key proof. Existing aggregate consumer matches not qualification. D82 bulk production acceptance HOLD; S1-Build reconcile precise 11:15 run using existing telemetry and typed first field receipt, COORD independent scope qualification; parked replay held, Melbourne ownership/preparation unchanged. No new job or mutation. Existing next intended 12:16 AEDT.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
