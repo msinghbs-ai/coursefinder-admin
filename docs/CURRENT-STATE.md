@@ -1,3 +1,5 @@
+s2011 D74 deadline proof accepts the candidate route's configured companion binding (printed code only)
+
 s2010 fee-schedule-etl v0.9.22: code-only multi-code cell is one row per code; codes printed elsewhere and mixed cells held
 
 s2008 MAINT-05 reader image fail-closed: expected image code compared; no adoption; resumed jobs bound to their start build
