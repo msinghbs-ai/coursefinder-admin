@@ -1,6 +1,6 @@
 # Recipe: fill one university's data gaps
 
-Version 0.2, 17 Dec 2026. Requested by the Platform Admin, 17 Dec 2026, 11:34 AEDT. Written by S2-Build-Reader from the University of Newcastle work.
+Version 0.3, 17 Dec 2026. Requested by the Platform Admin, 17 Dec 2026, 11:34 AEDT. Written by S2-Build-Reader from the University of Newcastle work.
 
 **Status: in progress.** Steps 1 to 6, 8 and 9 have been run for Newcastle. Step 7 (reader settings) has not. This file is updated as each step is proved.
 
@@ -49,6 +49,8 @@ select count(*) courses,
 
 ### 3. Sort courses by identity
 Do this before looking for values. At Newcastle, 995 of 1,478 missing values sat in 207 courses that may not be offered at all.
+
+Look for the university's own teach-out page and its full degree list first. Together they settled most of Newcastle's unlinked courses.
 
 | State | What to do |
 |---|---|
@@ -142,8 +144,8 @@ Work in this order, because later fields depend on the link.
 | 5 | 8 central documents read. 16 fees, entry for 52 courses and 30 description passages prepared |
 | 6 | 7 credits. 6 pages and 1 map. 15 more fees and 18 sets of start dates prepared |
 | 7 | Not started. The PDF fix for sideways text waits for approval of its pull request by name |
-| 8 | 34 fees, 45 start dates for 18 programs and 3 descriptions admitted; 79 of 79 fee and date receipts valid on both feeds. 8 links and 31 descriptions in Layer 4. Still 207 of 457 linked |
-| 9 | Admin #3392, #3394, #3395, #3404, #3405 and the outbox |
+| 8 | 34 fees, 45 start dates for 18 programs and 3 descriptions admitted; 79 of 79 fee and date receipts valid on both feeds. Later: 38 links, 31 descriptions in all, IELTS for 17 college programs. 210 courses not offered were archived. 242 of 247 active courses are linked |
+| 9 | Outbox entries -78 to -84 and their evidence files |
 
 ## Traps found so far
 
@@ -152,7 +154,11 @@ Work in this order, because later fields depend on the link.
 | A fee list is offered as a course page | Reject it. It prints many courses |
 | A pathway page lists the degrees it leads to | The automatic check calls it a conflict. Send it to Layer 4 |
 | Two fees under one code (standard and accelerated) | Hold both until a person decides which applies |
-| A site map saves only the addresses it can classify | Do not treat the link inventory as complete after a map |
+| The link inventory holds only the addresses a site map could classify | Read the full list in `pipeline.site_map_returns` too. Version 0.2 said those addresses were lost; they are kept |
+| `page_text_v1` drops links to any other host, including the university's own handbook site | Check the degree list for handbook addresses before saying a course has no page |
+| A search guess is stored as a bound page | Do not trust it without a proven identity. At Newcastle many guessed program codes were wrong |
+| `official_course_link` items have no decision branch in Layer 4 | They cannot be approved on the screen. 444 were waiting on 17 Dec, none ever decided |
+| PTE and TOEFL scores without all four bands are kept as unverified | Expect only IELTS to show |
 | A document's label and its file name give different years | Show both to the person deciding |
 | The same PDF is stored many times | Count documents by content hash, not by row |
 | Scores in a PDF table have sideways headings | Do not use the table until the reader fix is live |
