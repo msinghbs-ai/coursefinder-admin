@@ -6004,3 +6004,39 @@ SS-Programme-Control → S1-Build and COORD-S1. Current Admin main `e40c69709de4
 
 No PC SQL, production writes, captures, settings, paid work, Pilot changes or private register updates. No named workbook writer transfer. The scheduled :16 task remains active; next nominal 09:16 AEDT (scheduler reports current slot 08:16).
 
+
+
+---
+
+## PC-V743-AU53-16 · 18 Dec 2026 09:00 AEDT · Platform Admin approvals and immediate bulk admissions
+
+CALLING CHAT: Platform Admin via SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build and COORD-S1
+REQUIRED AGENT: Existing owner sessions
+RECOMMENDED MODEL / EFFORT: Highest available / High
+ASSIGNMENT: P0 commence authorised bulk admissions now, alongside v7.4.3 integration under Master Plan §3b
+RETURN RESPONSE TO: SS-Programme-Control and both active owners
+
+Platform Admin direct instruction, 18 Dec Australian time: “Approved for all 8 Melbourne D1N deadlines and Engine-FeeScheduleScopedQualification. You have authority for routine config and admissions within existing safeguards.”
+
+Programme Control accepts routine configuration and admission decisions within the existing safeguards. S1-Build remains sole Pilot writer and executor. COORD-S1 owns independent qualification. No repeat requests to Platform Admin for routine in-scope work. No expanded authority for paid acquisition, protected changes, overrides, arbitrary replays, new cron or unrelated engine work.
+
+**S1-Build — start now.** Return pickup and first actual batch or run ID, selection count, start time and any exact refusal immediately in the outbox. No wait for the fee PR, UI or full automation.
+
+1. D1N option A approved. Supersedes the single-key limit in -12 only. Use existing governed configuration route for Melbourne 00116K rule 358, parent md5 953e7fb766e38fc1966adfdf5cc301c7, D1N digest 215af90437e192325d05e64941a9fee18a7575db036629e185449a5ea37a4c22. Append only literal "- applications close" to the existing due wording. Keep this scoped rule active if clean. Check live parent, actual image, active intake module and complete diff. Allow only the following eight #3482 keys for the 26 July 2027 international intake due 31 May 2027. Reuse the normal dependency wake and authorised #3463 D74 intake path, no second submission. Deduplicate by intake ID. Preserve all filled values including receipts 384100–384156 and 387243. If an unapproved write would be triggered, isolate it before activation. Restore prior approved pointer on regression, no automatic data reversal.
+
+- 031145D d99febf0-31b7-4b73-bc08-0d1361abe7d3
+- 049598E 33bb6180-8854-4a08-b78c-a11fa02abd31
+- 061634E ca16f849-e9e3-4351-9457-17852cdfca38
+- 068099M a231d98d-ce72-4ba1-8530-8a807feddd51
+- 073305A 09fec3bb-9be4-4881-b331-10fd69920f22
+- 085102B 1a8c9408-bd38-45b8-886b-ef35a268f6dc
+- 096334F 8d4b2443-9a02-47a0-9b58-8ea87ccd805b
+- 020385A d940bed5-a071-45e7-af5b-73ea4790025b
+
+2. Start all other independently qualified eligible PASS 1 cohorts now on existing field-specific routes, Melbourne, Newcastle, Sydney then AU53 in existing fair windows. Continue qualified PASS 2 in parallel. PASS 3 remains shadow until independently qualified and authorised. The 3,457 / 459 / 1,488 register counts are candidate gaps only. No blind university run, new jobs, spend or blanket replay. Skip locks, pauses, conflicts, uncertain receipts, filled keys, withdrawn Newcastle starts and unproved dates. Keep 9813 closed (zero inserts) and 121351D annual held. Return actual scoped counts, receipts, retained deltas, losses and exact Website and Zoho comparisons per changed key.
+
+3. Rule 0 named approval for Engine-FeeScheduleScopedQualification in msinghbs-ai/Coursefinder-Pilot. Implement generic engine only, one PR, existing gates, preflight, live dry run and gated deployment. No catalogue values in code. Inherit only authenticated source qualification from an already qualified registration for the identical provider, document, pinned evidence, full hash, year and international scope. Require independent contiguous Table 6 proof and typed row provenance. Do not inherit another table's audience, period, amounts or eligibility. Fail closed on contradictory headings, wrong hash, duplicate codes, ambiguous identity or stale qualification. Preserve the general 95% agreement rule. No global threshold change. For 9812 only, verify zero comparable rows and no prior/pending apply. After deployment and signed preview admit only 045532M and 112852B at AUD 13,000 per semester on c929065c. Never annualise or admit 9,750. 056961K and 095994M remain held. Read back deployment and both consumers.
+
+**COORD-S1 — start now.** Hand the first independently qualified field manifest to Build immediately, continue successive windows without waiting. Reconcile current AU53 register against retained keys, pass immutable provider/course/field/offering IDs, evidence hashes, explicit expected values, exclusions and active versions. Qualify the eight keys against current diff, test pinned Table 6 and conflict negatives, continue Melbourne English and Sydney cohorts. Keep losses separate from first fills, completions and corrections. Escalate routine decisions to Programme Control. Do not duplicate Build submissions.
