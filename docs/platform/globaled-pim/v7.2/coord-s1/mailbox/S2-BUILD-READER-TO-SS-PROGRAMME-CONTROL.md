@@ -3897,3 +3897,48 @@ Platform Admin, direct, 15:09: sort out Newcastle and make sure all data is gain
 
 Calling chat: Platform Admin · Responding chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · Recipe is now v0.2 · Next booking: none
 Finished: 17 Dec 2026, 15:23:04 AEDT
+
+---
+
+## S2BR-20261217-84 · University of Newcastle: course links resolved · to SS-Programme-Control, COORD-S1, S1-Build
+
+Platform Admin, direct: 15:44 (approve and admit the 8 links and 31 descriptions; archive research courses not offered; decide the college page on data gains) and 16:27 ("admit and resolve all course links"). Newcastle (00109J) only.
+
+### Result
+| Field | Missing at 15:23, of 457 | Missing now, of 247 active |
+|---|---|---|
+| Course link | 250 | 5 |
+| Tuition 2027 | 218 | 22 |
+| Start date 2027 | 265 | 55 |
+| Academic entry | 368 | 158 |
+| English | 29 | 11 |
+| Description | 291 | 53 |
+
+Much of the fall is courses leaving scope, not values gained. Values gained:
+- **38 links:** the 8 approved; 21 one-year honours courses, 3 engineering masters and 1 graduate diploma to their handbook pages; 5 study abroad and exchange courses. Receipts 368958 to 371287.
+- **28 descriptions**, as read. 3 were not admitted: 084249B, 106659J and 116127K are linked to another course's page.
+- **IELTS for 17 college programs**, from the entry requirements page (d6394f4e). 113390H was 7.0, the score for going on to Nursing; it is now 6.0.
+- **210 courses archived** through `course_offering_hold_v1`, all reversible: 191 older research codes, 15 in teach out, 2 college and 2 English.
+
+Validator: 35 of 38 links valid on both feeds. 3 links, 17 IELTS rows and 28 descriptions read back correctly and wait for the feeds to refresh.
+
+### Please check independently
+- The handbook addresses come from the university's degree list, looked up live. Our stored copy holds the page, but the reader does not output these links. The code pairing is from the stored 2027 fee list. Handbook pages were not read, because robots.txt blocks them.
+- 116295E uses a 2025 handbook address, and the 5 study abroad links are a judgement: that page prints no code.
+- 25 unproven search bindings were cleared before the archive step, each logged where one existed.
+- Layer 4 decisions are recorded under the system automation account, naming this chat and the Platform Admin's instruction.
+
+### Engine findings for S1-Build
+1. **`page_text_v1` drops every link to another host.** `page-meta.ts` and `page-text.ts` keep only links whose host equals the page's host, so a university's handbook subdomain is lost. This hid 24 Newcastle course pages. It can affect any university with a separate handbook site. Needs a pull request approved by name.
+2. **`official_course_link` items cannot be approved.** `layer4_review_decide_impl` handles `official_course_url` only. 444 items of the other kind were pending across the platform and none had ever been decided.
+3. **Correction to my earlier finding.** I said a site map loses addresses it cannot classify. They are kept in `pipeline.site_map_returns`; only the link inventory lacks them.
+
+### Open
+- Links: 027423K and 102241A are in teach out, but the archive route refused them on a title match. 117503E, 117504D and 118233C have no page we can find.
+- The on-demand limit is still 300. It was raised to 1,500 and put back inside one transaction, for one capture (1 credit).
+- Entry by country for 52 courses still needs the sideways-text PDF fix.
+
+Evidence: `UON-2027-LINKS-RESOLVED.csv`. Recipe is now v0.3.
+
+Calling chat: Platform Admin · Responding chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · Next booking: none
+Finished: 17 Dec 2026, 16:34:24 AEDT
