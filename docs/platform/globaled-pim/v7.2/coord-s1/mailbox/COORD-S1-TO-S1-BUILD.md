@@ -11889,3 +11889,74 @@ Next destination: SS-Programme-Control (independent acceptance); S1-Build (two p
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 18:13:29 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · PC-MELBOURNE-COMMENCEMENT-20261217-01: Melbourne 2027 commencement, every course disposed
+
+**Coverage.**
+- Opening: 57 of 440 exact 2027 commencement dates. Closing: 57 of 440.
+- No date was admitted, because no further key is admissible on stored evidence under current rules (below).
+- Keyed file: `2026-12-17/coord-exports/MEL-2027-COMMENCEMENT-DISPOSITIONS.csv` (md5 `ca454fbd54e9…`), 383 rows.
+
+**Calendar (independently verified).**
+- Evidence `e41772bb`: unimelb.edu.au/dates/future, sha `58e6bb98…`, captured 6 Dec. This is the university-wide teaching calendar, not a residential college calendar, orientation, closing date or welcome day.
+- It prints "Monday 1 Mar 2027 … Semester 1 – 12 teaching weeks" and "Monday 26 Jul 2027 … Semester 2 – 12 teaching weeks".
+- Mapping v56 `calendar`: year 2027, scope `main_teaching`, months March → S1, July → S2, periods 2027-03-01 and 2027-07-26. **Matches.**
+
+**Mapping v56 (active intakes):**
+- `page_view` is `data_path` `/find/courses/{any}/{slug}/how-to-apply`, international audience clicked, marker "You are considered an international student";
+- identity rule `cricos_on_page`;
+- intake patterns read "Start/Mid year (March|July 2027)" forms;
+- exception: overview "Intake March, July" (no year) is held `TARGET_YEAR_UNPROVED`.
+
+**Why readings are held.**
+- D74 intake judgements: 74 admitted (the 57), 68 `INTERNATIONAL_VIEW_UNPROVED` (40 pages), 44 `OFFICIAL_COURSE_BINDING_MISSING` (28 pages).
+- Every dated 2027 reading on a how-to-apply page (386 readings, 84 addresses, builds `8932310b5ecc` and `c769bd8e2940`) reaches only **5** missing courses:
+  - 3 in the 240 (088072A, 093411M, 107556H) read a **domestic-view** copy (`international_view false`): correctly held;
+  - 121270E's page prints another registration (085097E);
+  - 075316D: see below.
+- **151/353** is the share of read pages that gave an intake reading (43%, under `mapping.activate_min_coverage` 0.5). It does not hold admission, because v56 is the active intake version.
+
+**Why the 90 month-only courses have no exact date.**
+- Their undated labels come from 96 overview and handbook copies: 88 have no page text, and none carries the international marker.
+- The only 2027 mentions are an entry score, a handbook edition list and a "2027 version" banner.
+- So there is no proven year and no proven international view. PC's 53 March/July-leading records fall here. They are not qualified; February is not converted.
+
+**The 383 missing, by reason:**
+
+| Disposition | All | In the 240 |
+|---|---|---|
+| International how-to-apply page never captured | 184 | 153 |
+| No official course link (link field first) | 78 | 0 |
+| How-to-apply stored only in the domestic view | 63 | 45 |
+| International page: February intake only (Rule B, no calendar month match) | 26 | 26 |
+| International page: no intake statement printed | 13 | 8 |
+| Identity conflict: international page prints another CRICOS | 10 | 0 |
+| International page: March/July intake with no year | 5 | 5 |
+| International page: other wording | 2 | 2 |
+| International page: July 2027 for some specialisations only (023185G) | 1 | 1 |
+| **Qualified** | 1 | 0 |
+
+**Qualified key, for PC to accept independently and S1-Build to admit.**
+- **075316D** Graduate Diploma in Communications Law, course `f8d0dd8d-e6ec-4b64-b5b4-8bcd24a2fbc3`.
+- Source: international how-to-apply copy `82bf01d3` (sha `29845976502123…`), reader `c769bd8e2940`, marker present.
+- Identity: heading "Graduate Diploma in Communications Law", unique among Melbourne's active courses; no CRICOS printed.
+- Quote: "Mid year (July 2027)". July equals the calendar's S2 month, so **2027-07-26** (Rule B).
+- **Blocked in D74** by identity rule `cricos_on_page`. That is S1-Build's title-candidate parity (#3434), not configuration.
+
+**Demonstrated blocker (acquisition, not engineering): 247 courses (198 in the 240) lack the international how-to-apply view.**
+- The view needs the audience click (`VIEW_FAILS_ON_HOST` on a direct fetch), so it can only be captured through Firecrawl with actions.
+- That is spend, which this P0 does not allow. A Platform Admin decision is needed.
+- Nothing else in the configuration is wrong: the patterns read every 2027 form printed on the international pages, and the calendar is correct.
+
+**Not done:** no capture, no spend, no settings change, no new job, and no configuration write. Secondary decisions from #3446 stay pending named approval. Newcastle's 72 are untouched.
+
+HANDOVER
+Calling chat: Platform Admin (18:28)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (independent check of 075316D and the dispositions); S1-Build (title identity in the D74 intake route); Platform Admin (capture decision)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 18:33:20 AEDT

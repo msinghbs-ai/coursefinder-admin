@@ -1,0 +1,384 @@
+course_uuid,cricos,title,in_240,ledger,disposition
+a29b53a7-1b9a-445f-92c1-d2fd2f1b1da3,093406G,Master of Teaching (Secondary),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+01b2d737-cfd8-49a4-bd9e-e8077ea888e0,119129F,Graduate Diploma in Medical Studies,False,,no official course link (link field first)
+1645cc03-7118-414d-a37c-3bbb1f20619d,022054D,Diploma in Music (Practical),False,READER_NO_MATCH,no official course link (link field first)
+fe4f81a5-9262-41f8-82c7-8fd2c1dee621,041484B,Graduate Diploma in Food Science,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+8c91c37e-488b-4021-ada0-db9cd013ce78,060219F,Bachelor of Music (Honours),True,READER_NO_MATCH,how-to-apply page never captured
+db0df5f0-f06e-4020-ac16-e7ef4e73c66e,075321G,Master of Fine Arts,False,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+40de2631-9261-4f70-aad1-282f5d61dced,094595A,Master of Science (Computer Science),True,READER_NO_MATCH,how-to-apply page never captured
+b444c1b8-9820-4cc9-a1b0-cb92beb56be1,040954G,Graduate Diploma in Environment,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+f651ebac-cd64-479c-ba1e-5df187ff0f45,093577M,Master of Fine Arts (Music Theatre),False,,no official course link (link field first)
+64237b26-7c31-45b8-88ed-d15f45b52743,093581D,Master of Fine Arts (Visual Art),False,,no official course link (link field first)
+6743c67d-b84f-44ce-b645-da9be2bc1f2b,094124K,Study Abroad - Research (Fee Band 1),False,READER_NO_MATCH,how-to-apply page never captured
+4e03e469-8f00-472b-93a5-04a39673d76b,054325K,Master of Engineering Management,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+a766b439-d38a-4b9f-a3a6-d6a03b22782a,093003E,Graduate Diploma in Pedagogy,False,,no official course link (link field first)
+b464c419-3d05-4ec8-8396-a6e9a12f9d4b,085429A,Master of Design for Performance,False,,no official course link (link field first)
+c0aff03b-c6c7-461e-9b55-7f7a88b66717,121407D,Master of Actuarial Science and Risk Analytics,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+d231f02a-dc86-46b0-9b35-f34603ae409f,092762G,Master of Commerce (Finance),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+f00826a2-81e9-4073-aa99-f7c2bc105985,074683M,Master of Design,False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+389dcdab-4f4c-45c8-b090-6998a98e3cd1,075326B,Graduate Diploma in International Law,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+fb8eefd7-cd86-45a2-b287-699c28fd6b1c,094599G,Master of Science (Mathematics and Statistics),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+8f84a4e0-4b65-49dc-a8ee-5bdcc72a89f9,094597K,Master of Science (Ecosystem Science),False,,no official course link (link field first)
+5e8102fe-e613-478f-a8b5-c5051dad99dc,075494G,Master of Contemporary Art,True,READER_NO_MATCH,international page: no intake statement printed (absent on international view)
+d2fd4e0a-24a7-45aa-b463-52c5bc452764,089646D,Master of Entrepreneurship,False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+a55811b2-8785-4391-bbe7-006db6d5eb80,064484A,Graduate Diploma in Management,False,,no official course link (link field first)
+3e597ef7-9088-4465-b186-beff75e16375,093574C,Master of Fine Arts (Dance),False,,no official course link (link field first)
+e76c8b1e-4c99-45ec-be52-4c58fbac9b3f,055846K,Master of Information Systems,False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+9e352371-a1ad-4ace-8978-34a77d015359,061225M,Graduate Diploma in Teaching,False,,no official course link (link field first)
+e9ec6e0b-52d2-4831-9982-1f5e0b99f41e,059250F,Graduate Diploma in Performance Creation,False,,no official course link (link field first)
+a0d21b29-a190-44fd-88a8-810fe162dfdd,080338M,Master of Enterprise,False,,no official course link (link field first)
+01066012-d275-4791-a1ad-b812054d5274,045530B,Study Abroad (Postgraduate 1),False,,no official course link (link field first)
+c9a4f605-fdc4-4d89-bed6-a971f8869bd0,056410G,Master of Agribusiness,False,,no official course link (link field first)
+2849d987-1bc2-4773-9c20-a2d36e587fd5,096133D,Master of Commerce (Economics),True,READER_NO_MATCH,how-to-apply page never captured
+1ee0c7d6-7563-4d35-b958-3eb1ce82c2eb,077472J,Master of English in a Global Context,False,,no official course link (link field first)
+c2609fe7-ad55-46e8-8733-44cd3562e404,079649F,Master of Research (Population and Global Health),False,,no official course link (link field first)
+219b6863-67d1-4f77-aa79-b44e117cd924,031945E,Graduate Certificate in Arts (Advanced),True,READER_NO_MATCH,how-to-apply page never captured
+d9a7e3ac-8501-4edd-b520-d22ce2ef9396,064486K,Graduate Certificate in Management,False,,no official course link (link field first)
+b9c381a9-f5d0-4a89-aeeb-a6583d8de1e9,085430G,Master of Dance,False,READER_NO_MATCH,identity conflict: international page prints another CRICOS (105697M)
+43d4b660-127d-4223-ae25-e4ce0a14be7b,075332D,Graduate Diploma in Corporations and Securities Law,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+f0052042-998a-4f05-843f-467ff76a021c,075333C,Graduate Diploma in Construction Law,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+88b3b1ca-4459-4cac-ba6e-68b3f6e93ac5,075500D,Master of Producing,False,,no official course link (link field first)
+b7763575-3bb9-4ea4-9b53-178be1d9ecc2,092763F,Master of Commerce (Accounting),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+e5882227-c5ae-4d64-a249-67c05b97cb93,107113B,Graduate Certificate in Entrepreneurship,True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+59692822-d168-490b-92dc-8ab9e469149d,085100D,Graduate Diploma in Agricultural Sciences,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+88100987-b04a-4e1f-8d86-8e90afde8e93,098270A,Graduate Diploma in Enterprise (Exit Award),False,,no official course link (link field first)
+8c317304-0728-42ca-8e14-0b308a5ffbb2,075504M,Graduate Diploma in Transnational Arts,False,,no official course link (link field first)
+754a145a-151c-4cc5-85e4-a8249a0892bd,093575B,Master of Fine Arts (Film and Television),False,,no official course link (link field first)
+d70cf04b-f76a-4548-b908-2bda4d8d1076,075491M,Graduate Diploma in Arts and Community Practice,False,,no official course link (link field first)
+8a7a7b24-6ba1-4140-ac35-651552220afd,075492K,Graduate Diploma in Film and Television,False,,no official course link (link field first)
+457f2adb-c533-47df-8a6d-d55c38b51150,007306C,Master of Arts,False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+b202b0f1-9300-4ea1-ab5c-3464da3b7092,007317M,Master of Medicine,True,CAPTURE_VARIANT_MISMATCH,how-to-apply page never captured
+9c7f483d-be83-419a-9dd8-d630895339c2,007318K,Graduate Diploma in Clinical Dentistry,False,READER_NO_MATCH,how-to-apply page never captured
+2a371721-e7ea-42bd-8e53-c99388a8e080,009645A,Bachelor of Arts (Degree with Honours),True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+00ef82b1-4bca-4764-ae9e-31cfae5bc902,009681G,Master of Psychology,True,READER_NO_MATCH,how-to-apply page never captured
+b27d2511-02e4-4f6e-bcef-af4f2d74170f,009699J,Master of Psychology (Educational and Developmental),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+60050616-9f0b-4c7f-a7c7-cbdc354e2d99,0100137,Master of Analytics Management,False,READER_NO_MATCH,how-to-apply page never captured
+6e7f10e1-d242-41e7-b1ef-f75c1b458b40,0100878,Graduate Diploma in Finance (exit award only),False,,no official course link (link field first)
+88bb0ad8-f4cb-4b1a-a30d-2a6044735f5d,0100884,Master of Computer Science,True,READER_NO_MATCH,how-to-apply page never captured
+8f4cddfa-0e97-4a13-9c95-72eeda8872b9,0100967,Master of Theatre (Voice),False,,no official course link (link field first)
+1f103b08-e06c-4eae-99a6-0b4a422fa684,0100983,Master of Creative Arts Therapy,True,READER_NO_MATCH,how-to-apply page never captured
+ca768ac4-af78-4fef-b10d-3fad39fdb005,0101669,Master of Business Administration,False,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+860e23bb-c7fa-498d-879f-192cb1da808a,014791D,Bachelor of Science (Degree with Honours),True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+24d4672d-a718-4197-9b02-08c413e4ca39,014798G,Bachelor of Commerce (Degree with Honours),True,READER_NO_MATCH,how-to-apply page never captured
+7a844cfd-8feb-4315-9105-ec2a5ea544e9,020358D,Master of Public Health,True,READER_NO_MATCH,how-to-apply page never captured
+cde37ebf-c7aa-47cd-a5b2-76a3b1d7ab75,020385A,Master of Public Policy and Management,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+e22ce468-064a-4b49-bbf7-22cfcda0e3b3,023185G,Graduate Diploma in Arts (Advanced),True,CAPTURE_INTL_MARKER_MISSING,international page: July 2027 only for some specialisations (exclusion note)
+7c2fa5f9-a363-4f72-ada6-f20590de7821,023203K,Master of Information Systems,False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+b7a5f7dc-94fe-44b9-9533-0641b6cc19ed,024749A,Graduate Diploma in Information Systems,False,,no official course link (link field first)
+eee0a981-873a-47bf-b6a3-2e3f98d9063e,026666K,Graduate Diploma in Psychology (Advanced),True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+9dd0856e-19e1-4906-8d84-677bc7e46d8d,041630G,Exchange program (Postgraduate),False,READER_NO_MATCH,no official course link (link field first)
+3ea2650f-7fb2-4859-9a34-a82029f4e2d8,041631G,Exchange Program (Undergraduate),False,,no official course link (link field first)
+26f9b73e-f6e3-41bc-8ff0-b7df8a2ef428,042903B,Graduate Certificate in Food Science,True,READER_NO_MATCH,how-to-apply page never captured
+67009ae1-bfa1-4bbd-b94d-c036d640c4fa,045345C,Master of Global Media Communication,True,READER_NO_MATCH,how-to-apply page never captured
+2588c123-6f66-4475-bb95-ad91c09f7644,045531A,Study Abroad (Postgraduate 2),False,,no official course link (link field first)
+99df4bf7-58a3-4d55-bab7-6cd06f49a141,045532M,Study Abroad (Undergraduate),False,,no official course link (link field first)
+dd194132-6be7-4b09-8ccc-bc49aa8ff289,045957G,Master of Engineering Project Management,False,,no official course link (link field first)
+9f50f886-8d83-40b9-8607-28a5d46b44a4,045960B,Graduate Certificate in Engineering,False,,no official course link (link field first)
+7e2b0a42-87f7-4041-8122-2e111d013db5,046262J,Master of Primary Health Care,False,,how-to-apply page never captured
+d5e7c833-7912-4046-8b6a-da966520a7c4,049410M,Graduate Diploma in Urban Planning,False,,no official course link (link field first)
+72974652-166b-4d2c-bc5a-ccf05cb5703d,051658B,Doctor of Education,True,READER_NO_MATCH,how-to-apply page never captured
+2b4166c3-c76a-4f70-9117-d77ec7c2080b,052669B,Graduate Diploma in Property Valuation,True,READER_NO_MATCH,how-to-apply page never captured
+731a07fa-5e4e-46a7-aab6-680f4d7d6c12,053176D,Bachelor of Oral Health,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+7c4373c3-177d-455f-bad4-a0a68dd22575,053177C,Bachelor of Science (Honours) Psychology,False,,no official course link (link field first)
+2dcc8a24-ef7b-417e-b7f4-d44a2d96950e,053178B,Bachelor of Arts (Honours) Psychology,False,,no official course link (link field first)
+5025b56d-d824-4e2d-84e6-3e8d8e435dca,053355A,Master of Engineering Structures,True,READER_NO_MATCH,international page: February intake only (Rule B: no calendar month match; not converted)
+75a0c944-9770-4274-a1b6-1b08ad5144ee,053838D,Master of Psychology (Clinical),False,READER_NO_MATCH,how-to-apply page never captured
+40178ba4-1fd5-4ca9-84a2-364da8dae179,055074E,Master of Criminology,True,READER_NO_MATCH,how-to-apply page never captured
+7e916b5f-b7c7-4c2b-8ed0-2d8e4ec4d610,055075D,Master of Marketing,False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+cfee2639-6c38-485d-873b-f934d4c08a97,055550D,Master of Music Therapy,True,READER_NO_MATCH,international page: other wording (Start year (February 2028 intake) due date announced 8 March)
+aaab82d3-0129-4239-ad74-7f39988903c1,055847J,Master of Information Systems,True,READER_NO_MATCH,international page: February intake only (Rule B: no calendar month match; not converted)
+dfae185f-e7fe-404a-8b67-52a48f9e788e,056965F,Doctor of Philosophy - Veterinary Science,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+9cc43af1-68cd-4bbf-89d2-d9a0179592ba,056966E,Doctor of Philosophy - Melbourne Business School,False,READER_NO_MATCH,no official course link (link field first)
+cf2ecf8d-1218-41e6-a33a-f37be0c9bc0a,056968C,Doctor of Philosophy - Education,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+5845dc86-e9bf-49db-98a7-112ff1c5289c,057850J,Master of Law (Juris Doctor)/Master of Business Administration,False,,no official course link (link field first)
+05051cd0-ac38-4a0d-b139-6ef136586fe4,058718E,"Master of Creative Writing, Publishing and Editing",True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+5d2215ba-8cd3-4958-ba18-2068fda7faf7,058837J,Bachelor of Music,True,READER_NO_MATCH,how-to-apply page never captured
+23d47ab5-0634-40a3-bb31-376dbed3370b,058838G,Bachelor of Biomedicine,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+11360d6b-811b-4159-bfaa-2febf782576e,058839G,Bachelor of Environments,False,,how-to-apply page never captured
+4d0d9dcd-30da-4bf6-9a00-3cb3d6f330a7,059249K,Doctor of Philosophy - Victorian College of the Arts,True,READER_NO_MATCH,how-to-apply page never captured
+6b1bf2ea-9fbd-4fe4-89cd-1ec5bf97027d,061122G,Graduate Diploma in Urban Horticulture,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+260a21bf-d845-48e3-be89-f7985b7a2dc9,061195A,Master of Property,True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+d879ab76-4310-4c5d-ba60-3c93c9f66ff6,061196M,Master of Property,False,READER_NO_MATCH,identity conflict: international page prints another CRICOS (061195A)
+75cc2d06-015f-49e0-b4c0-32daad78a04b,061198J,Master of Construction Management,True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+4b5c00c4-f7ad-42a7-85a8-81c8c2fb73e5,061208A,Master of Landscape Architecture,False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+8dc49d0a-fe9a-471c-8d98-18c3bdfbce8c,061209M,Master of Landscape Architecture,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+047dcae8-8ad9-4b88-9260-7b9e45b7f807,061210G,Master of Construction Management,False,READER_NO_MATCH,identity conflict: international page prints another CRICOS (061198J)
+cc0fff03-b35b-472d-ab3d-c1fa28ef4c09,061211F,Master of Nursing Science,True,READER_NO_MATCH,how-to-apply page never captured
+c757e996-9ac1-493c-b467-7cee376493ff,061212E,Master of Social Work,True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+8545832b-8b5b-4b03-a164-f9724bbc2227,061213D,Master of Social Work,False,READER_NO_MATCH,identity conflict: international page prints another CRICOS (061212E)
+3e529b1b-c462-4e45-86cb-dfbeff1f0612,061224A,Master of Architecture,True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+9ac2d4ae-b2d7-4151-b3c0-0a876345e808,061638A,Master of Cultural Material Conservation,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+e9c2b0f3-e1b7-4cea-9003-260b8df88d69,061969D,Master of Genetic Counselling,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+0f66f70e-668c-4c36-9e9b-b5915058331f,061970M,Master of Food Science,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+8cdbb0e3-55eb-4f1b-9506-b53d9b4f2d96,062905A,Master of Clinical Audiology,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+422a71e9-31ba-4380-8cf9-7b526ef639a3,064990E,Master of Advanced Social Work (Research),True,READER_NO_MATCH,how-to-apply page never captured
+e5139c89-9527-4e91-87c2-0c481816b882,065143C,Diploma in Languages,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+db0fc69a-4039-4b5a-9b51-9f7375413641,065917F,Master of Philosophy - Health Sciences,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+a4657a3d-0b2a-4f69-b126-be183ab596de,065918E,Master of Philosophy - Population and Global Health,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+03ddb60c-df24-428e-b04c-7a667fe3854e,066156A,Doctor of Medical Science,True,READER_NO_MATCH,how-to-apply page never captured
+66356771-cfd7-4082-ad1b-b7d1837fdf27,066157M,Doctor of Medical Science (Thesis by Compilation),False,,no official course link (link field first)
+ab415d33-2ffc-43fc-bc61-75bfd50e45a4,067211B,Master of Philosophy - Veterinary Science,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+0d23b108-c58f-4715-b18e-ab06ff8f54fd,068096C,Master of International Relations,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+cff08010-b592-43a7-be8e-c87c96768568,069275C,Master of Engineering,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+35674bc0-1dfb-4104-8859-d0a9202bb014,069663B,Graduate Diploma in Commerce (Management),False,,no official course link (link field first)
+b7832a02-36f0-4c34-9275-a9cf0675c395,069664A,Master of Commerce (Marketing),False,READER_NO_MATCH,how-to-apply page never captured
+72fcf4b5-72c7-4481-bd88-050a99552e78,069665M,Graduate Diploma in Commerce (Marketing),False,READER_NO_MATCH,no official course link (link field first)
+81cbe543-a201-4755-8e69-eb8eec8bb304,069831B,Diploma in Informatics,False,,no official course link (link field first)
+36dee075-e560-41da-9ef8-810f83980dbd,070381B,Graduate Certificate in Educational Research,True,READER_NO_MATCH,how-to-apply page never captured
+16a6dccf-e0d0-4bfb-9fbb-4ed22e70367f,071302J,Doctor of Physiotherapy,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+e462ad7d-364f-4a40-9124-85af0e0b363b,071303G,Doctor of Dental Surgery,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+e39b8043-8b2a-4e6b-b806-a05102572ee4,071304G,Doctor of Medicine,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+893440a7-14ef-4813-a2f9-92e87444b033,071999D,Doctor of Veterinary Medicine,True,CAPTURE_INTL_MARKER_MISSING,international page: other wording ( the Doctor of Veterinary Medicine 2028 Start year intake du)
+3ff146ee-1a80-4a96-aebc-7fa65d70e737,072811B,Doctor of Optometry,True,READER_NO_MATCH,international page: February intake only (Rule B: no calendar month match; not converted)
+dd07a407-7525-45b5-bb5a-c7d073579437,072812A,Master of Urban Design,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+b61793d2-71de-423a-8931-88c2c8734b80,073112K,Bachelor of Environments (Honours),False,,how-to-apply page never captured
+f7870e48-8c3d-4b16-a4cb-823c8e29eb3f,073113J,Bachelor of Biomedicine (Honours),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+9757980e-4c4f-4d52-999d-7dfd0c8b7b83,073114G,Graduate Certificate in Bushfire Planning and Management,False,READER_NO_MATCH,international page: no intake statement printed (absent on international view)
+aa6a7e23-8f57-428f-b30f-1dacf753ede5,073115G,Master of Speech Pathology,True,READER_NO_MATCH,how-to-apply page never captured
+3958c700-5954-4996-8384-7285580cad2b,073303C,Juris Doctor,True,READER_NO_MATCH,international page: no intake statement printed (absent on international view)
+bd34b37f-9d64-47b0-a128-5b76b0633718,073589F,Master of Evaluation,False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+8177a0bf-255a-4702-bfcf-773e622db90e,073590B,Master of Evaluation,False,READER_NO_MATCH,international page: no intake statement printed (absent on international view)
+6af64271-a4c4-40e5-b995-aef91af177a3,073591A,Graduate Certificate in Evaluation,False,READER_NO_MATCH,international page: no intake statement printed (absent on international view)
+33d96438-f21f-4c33-8e2b-4071d06b4e9d,074998C,Master of Construction Law,True,READER_NO_MATCH,how-to-apply page never captured
+9fe7037b-25fc-4561-a37a-da5307e53f88,075000B,Master of Intellectual Property Law,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+3ba269b4-83ec-4810-98ff-660ae9e22805,075001A,Master of Public and International Law,True,READER_NO_MATCH,how-to-apply page never captured
+d3ef96d4-c1ce-4dc4-bc7a-ebb6273787d9,075103F,Master of Commerce,False,READER_NO_MATCH,how-to-apply page never captured
+eba42438-3d3b-4aaa-b268-677c6d6e3ce7,075124A,Master of Energy Systems,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+0396ce6e-4db3-4048-a04a-10ec5033bf43,075125M,Graduate Diploma in Arts and Cultural Management (Advanced),True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+55044060-5644-4f0e-83b0-41ecc81eb5a8,075300A,Graduate Certificate in Education,True,READER_NO_MATCH,how-to-apply page never captured
+cf65ef1d-1434-4819-941b-262e8073ca53,075493J,Master of Arts and Community Practice,False,,no official course link (link field first)
+e2f602ad-5b65-45c8-b243-b9a431a71bad,075498D,Master of Film and Television,True,READER_NO_MATCH,international page: no intake statement printed (absent on international view)
+a057620d-4ea1-489b-9c7e-225c9623019d,075501C,Master of Screenwriting,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+25a6a7c1-ee77-45fd-9788-9c9d70cc71ed,075502B,Master of Theatre (Writing),True,READER_NO_MATCH,how-to-apply page never captured
+20f2aa2c-1e7f-44c6-950c-47afa7881428,075503A,Graduate Diploma in Contemporary Art,False,,no official course link (link field first)
+95197341-a04d-40bf-841f-f25a45958dc3,075506J,Master of Transnational Arts,False,,no official course link (link field first)
+8bd4e86d-4a3b-43db-8f5c-e26443f4d3c2,076196K,Doctor of Clinical Dentistry,True,READER_NO_MATCH,how-to-apply page never captured
+c2dc6d3f-0443-4187-bb49-d53fbb98f6fc,076197J,Master of Environment,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+2e14c604-b54c-4fd9-a2a8-5c36f3e4e123,076224M,Master of Private Law,True,READER_NO_MATCH,how-to-apply page never captured
+c94a3f58-dcb2-4831-8e12-a236d20f4f70,076225K,Master of Music (Opera Performance),True,READER_NO_MATCH,international page: no intake statement printed (absent on international view)
+f4455c95-d77a-4f01-b3b7-b39110628b85,076226J,Master of Music (Performance Teaching),True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+99c928df-1fb9-4e52-8147-cb7b75a2c96f,077475F,Master of Information Technology,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+51d90d23-2a99-4413-894f-89b87bf95cd5,077764G,Master of Information Technology,False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+a6cd79ea-1c30-4fae-be9a-55e620b78b7f,077766F,Master of Information Technology,False,READER_NO_MATCH,identity conflict: international page prints another CRICOS (077475F)
+c315ea3b-2397-433f-b62d-69206245faac,077928D,Master of Applied Linguistics,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+4446ee27-e527-490a-82fe-6d7f733ff961,078389G,Graduate Certificate in Information Systems,False,,no official course link (link field first)
+a72db84d-771b-40bb-b4cf-a78a25466c55,079279E,Master of Applied Positive Psychology,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+397f8fa8-9b64-4c59-a479-e8b615006dbc,079405D,Master of Biomedical Science,True,READER_NO_MATCH,international page: February intake only (Rule B: no calendar month match; not converted)
+b67daa94-958a-4f3c-a49b-b5680cf43409,079406C,Master of Psychiatry,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+2874d674-ea07-44f3-bf3e-b5bb14be1427,079645K,Master of Research (Dental Science),False,READER_NO_MATCH,no official course link (link field first)
+ba0d9779-9a87-48b5-b33d-5cd334d9999a,079646J,Master of Research (MDHS),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+24dc1b32-8ae3-4564-be3f-09563de3ffdb,079647G,Master of Research (Psychological Sciences),False,,no official course link (link field first)
+076049d3-3b47-40a3-83db-193fa8330ef8,079650B,Master of Research (Health Sciences),False,,no official course link (link field first)
+4af8736f-22d3-4094-969a-d13d58f0e3e0,079651A,Master of Research (Medicine),False,,no official course link (link field first)
+0a3917c4-bc1f-442e-8bd1-acdf9c5824fb,080604J,Master of Arts (Thesis),True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+ea89136a-3569-45ba-91a4-821720173f97,080605G,Master of Arts (Advanced Seminar and Shorter Thesis),True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+04ccbde9-04b3-4478-9bd8-1566258c3a30,080606G,Master of Commerce (Accounting),False,READER_NO_MATCH,how-to-apply page never captured
+50f9197b-98b5-4534-b810-0850f758c7e0,080610M,Graduate Diploma in Built Environments (Advanced),True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+29024067-5784-478b-b2b5-04d11163b604,080611K,Graduate Diploma in Built Environments,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+c10e82e9-10c7-4dc1-a33b-88a83059d4d0,082253M,Master of Urban and Cultural Heritage,True,READER_NO_MATCH,international page: February intake only (Rule B: no calendar month match; not converted)
+f24ef342-13ba-4ca9-bcab-3a9049a05d82,083118K,Master of Food and Packaging Innovation,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+e7869b7b-031f-4183-951c-0d0b37141128,084058J,Master of Business Analytics,False,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+1d6e80c1-0420-4b8b-8a48-1e85f4f46a84,085609G,Graduate Diploma in Science,False,READER_NO_MATCH,international page: no intake statement printed (absent on international view)
+35b2417e-c0fd-4ea2-b669-24a14a2ec161,085949K,Graduate Certificate in Publishing and Communications (Advanced),True,READER_NO_MATCH,how-to-apply page never captured
+fa955ff0-37d1-4c91-826a-89c812cde021,085950F,Graduate Certificate in Science (Advanced),True,CAPTURE_VARIANT_MISMATCH,how-to-apply page never captured
+b273981f-88be-4731-832a-d1a5f0667257,085952D,Graduate Diploma in Publishing and Communication (Advanced),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+0576fbd9-ce62-4b27-a193-37ae91919bad,088072A,Master of Human Rights Law,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+925ea381-ea73-43d1-8e8d-99dc220008b4,088478A,Master of Biostatistics,True,CAPTURE_INTL_MARKER_MISSING,international page: March/July intake with no year (year context missing)
+c264f2e1-faa1-410c-b103-20414f204a76,088479M,Graduate Diploma in Biostatistics,True,CAPTURE_INTL_MARKER_MISSING,international page: March/July intake with no year (year context missing)
+79a86b37-37aa-4c82-b8c6-af1cda5fd96a,088481F,Graduate Diploma in Veterinary Professional Leadership and Management,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+88bc7b5e-ad58-4251-8338-12853fc5b828,089358A,Master of Geoscience,True,READER_NO_MATCH,how-to-apply page never captured
+4bb9b6de-c07d-418c-b3de-a74a87cc40ad,089359M,Master of Business Administration/Master of Marketing,False,READER_NO_MATCH,how-to-apply page never captured
+9b97a631-22fa-4bf5-8a07-4ccbea15b034,089647C,Graduate Certificate in Entrepreneurship,False,READER_NO_MATCH,identity conflict: international page prints another CRICOS (107113B)
+aa0fe51f-ea30-4dd6-b1e7-99b6340d8ced,089660F,Master of Architectural Engineering,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+131cf0b9-2bda-48ad-a15f-072ac020d110,090744C,Bachelor of Design,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+8a08ec2b-44ad-4c0a-b747-971967b734a2,091556K,Master of Philosophy (Biomedical Science),True,READER_NO_MATCH,how-to-apply page never captured
+19d4eaf4-1d36-4b98-8bab-bd28d0e46d22,092759B,Master of Applied Econometrics,True,CAPTURE_VARIANT_MISMATCH,how-to-apply stored only in domestic view (international view not captured)
+2109ea6c-4270-4c03-8958-8d8aa179c962,092760J,Graduate Diploma in Applied Econometrics,False,READER_NO_MATCH,no official course link (link field first)
+f6a44452-2088-4fc0-bbfa-5f4816c7fa8e,092761G,"Master of Commerce (Decision, Risk and Financial Sciences)",True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+74a8651c-b3f5-4dee-905c-975d421680ba,092764E,Graduate Diploma in Commerce (Accounting),False,,no official course link (link field first)
+670b7ce1-719e-4cdb-91e1-4111d0eba767,092765D,Graduate Diploma in Commerce (Finance),False,,no official course link (link field first)
+646a5836-2af7-4e62-b7b6-38a8cb5a1f3c,092791B,Master of Data Science,True,READER_NO_MATCH,how-to-apply page never captured
+dd3c8159-cdfa-44b7-9584-fdccca24744e,092792A,Master of Geography,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+52161b01-82e4-4a87-b04a-262a795a74c3,092793M,Master of Environmental Science,True,READER_NO_MATCH,how-to-apply page never captured
+5bfe7322-5814-4451-9610-191e68e5fb20,093002F,Master of Teaching (Early Childhood and Primary),False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+c32cbc21-1c27-4712-820d-67599bf29a69,093410A,Master of Teaching (Early Childhood),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+03e3c17b-26e7-458b-b443-008a9781e3c1,093411M,Master of Teaching (Primary),True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+3efc9d20-85da-4e6b-9557-a5981f4994b7,093417E,Graduate Diploma in Educational Studies,False,,no official course link (link field first)
+0ca996fc-f821-4a51-a72d-b9ac640f54c5,093576A,Master of Fine Arts (Indigenous Arts and Culture),False,,no official course link (link field first)
+a3123a35-eab2-4388-84b3-1aedd0b4f6dc,093578K,Master of Fine Arts (Interdisciplinary Arts Practice),False,READER_NO_MATCH,how-to-apply page never captured
+19fa8aba-d1cc-4ef7-bd0c-efc11c811084,093579J,Master of Fine Arts (Production),False,,how-to-apply page never captured
+66bd77ac-136b-464b-903e-f5300afb4a89,093580E,Master of Fine Arts (Theatre),False,,no official course link (link field first)
+2ff04dc5-a341-4930-a7db-ad24ff53fa37,093582C,Bachelor of Fine Arts (Animation),True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+f1a4fe2e-f245-4959-9edf-f3ea4fc3d5e7,093583B,Bachelor of Fine Arts (Dance),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+4501b9d9-0b88-4ee2-9623-449c502014e7,093584A,Bachelor of Fine Arts (Film and Television),True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+27000cf5-d75c-4de8-836d-fc9638f14520,093585M,Bachelor of Fine Arts (Music Theatre),False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+c226bcc5-c417-44ad-96eb-e835f84249f9,093586K,Bachelor of Fine Arts (Production),True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+2bb25a05-f903-4f28-af8f-4a3c74f6d511,093587J,Bachelor of Fine Arts (Screenwriting),True,READER_NO_MATCH,how-to-apply page never captured
+964cbc6c-9b3e-4a02-9f5a-86223305e276,093588G,Bachelor of Fine Arts (Theatre Practice),False,,no official course link (link field first)
+46e56749-2abf-4c61-973c-68d60c60736a,093589G,Bachelor of Fine Arts (Visual Art),True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+21cf707c-aa62-4ae1-a951-b38057fc8dfc,093590C,Graduate Certificate in Professional Skills for Scientists,True,READER_NO_MATCH,how-to-apply page never captured
+a8edbc10-b932-495a-b91f-2f103dcdb4c4,094125J,Study Abroad - Research (Fee Band 2),False,READER_NO_MATCH,how-to-apply page never captured
+32f34a69-16b7-45e7-8337-dc417a7619dd,094127G,Exchange - Research,False,READER_NO_MATCH,no official course link (link field first)
+87f92d4d-9477-42fb-ad86-9b66e959cb9e,094592D,Master of Science (Bioinformatics),True,READER_NO_MATCH,how-to-apply page never captured
+2abc9067-39fd-49d5-83b8-8c7ade3ab260,094593C,Master of Science (Biosciences),True,READER_NO_MATCH,how-to-apply page never captured
+63ba7bd7-c6b1-46ed-a5e2-baedcb057f62,094594B,Master of Science (Chemistry),True,READER_NO_MATCH,how-to-apply page never captured
+d669be48-92b9-4439-a011-cdac8e204ad2,094598J,Master of Science (Epidemiology),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+daa5e4e2-d5cf-4800-9620-e781ef4c6432,094600J,Master of Science (Physics),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+f08d43f1-0f16-4456-9555-4c130dfe94ba,094859D,Master of Music (Orchestral Performance),True,CAPTURE_INTL_MARKER_MISSING,international page: no intake statement printed (absent on international view)
+9d95d0e0-054b-4ff6-b20e-e2b28fd40ba9,094860M,Bachelor of Fine Arts (Theatre),True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+2f7dac54-db01-4d26-bdcc-b8cc4afce2bb,094861K,Bachelor of Fine Arts (Acting),True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+196e5344-ba90-48f5-bd1f-8fa19aaafcc7,094863G,Master of Commerce (Marketing),False,READER_NO_MATCH,how-to-apply page never captured
+769c46ad-cabb-4144-9733-3d1dde4d5904,094864G,Master of Commerce (Management),False,READER_NO_MATCH,how-to-apply page never captured
+d09ace59-430c-4922-989e-e4222b892439,098272K,Graduate Diploma in Supply Chain Management (Exit Award),False,,no official course link (link field first)
+f7ca6568-4aa4-4519-80ac-bda83ee282d7,098316C,Master of Industrial Research (Chemistry),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+3656bbea-3453-4abf-8e7a-023d474dc039,098317B,Master of Ecosystem Management and Conservation,True,READER_NO_MATCH,how-to-apply page never captured
+e4f8c997-dde4-4310-b86a-1f3eb6a67dc2,098522G,Master of Commerce (Management),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+b8bfa53f-427a-4513-9ccc-0eea823ea8c6,098523G,Master of Commerce (Marketing),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+bb872d97-1f2e-4ace-b4cc-d3860f956f6e,099323G,Doctor of Philosophy - Fine Arts and Music,True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+ecd592b9-ba50-4442-a706-35cea4450f59,099324F,Master of Fine Arts,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+4a5a7ea0-edb0-4291-8bb1-a059a277d49b,099325E,Master of Music (Research),True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+77b8f16c-8c7d-42d9-898a-35818fea389e,099421E,Graduate Diploma in Computer Science,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+304cf714-4594-472b-8bec-803cf95f065d,099422D,Graduate Certificate in Computer Science,False,,how-to-apply page never captured
+c76a7ad4-042a-4817-b97b-8c1953ee94d0,102808M,Master of Industrial Engineering,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+f71d217b-1ec7-4501-818b-ce4470c255d7,103161D,Master of Digital Marketing,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+27730860-c0eb-4a3b-8260-c55b4c2a0201,103338F,Master of Translation and Interpreting,True,READER_NO_MATCH,how-to-apply page never captured
+be616d3e-9b12-41cf-9704-881001ef8b32,103430K,Master of Design and Production,True,READER_NO_MATCH,international page: no intake statement printed (absent on international view)
+117a644c-d7b1-4ae9-ba19-0a6cfc29de2a,105512C,Master of Architecture / Master of Construction Management,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+f71e2fd9-ca0c-4976-86b9-34e4b4976677,105513B,Master of Architecture / Master of Urban Cultural Heritage,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+71f46ce3-d400-4704-a1e3-63376104e11c,105514A,Master of Architecture / Master of Property,True,READER_NO_MATCH,how-to-apply page never captured
+33c6286c-751b-45cc-9789-dfecc548a0cf,105515M,Master of Architecture / Master of Urban Design,True,READER_NO_MATCH,how-to-apply page never captured
+d37eabe2-ac09-418c-b0fa-cbf4b361031d,105516K,Master of Architecture / Master of  Urban Planning,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+585516b5-b431-41dd-a09f-dac8a97a0c62,105517J,Master of Construction Management / Master of Property,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+618469ad-efe2-4d08-bb46-9bec87cc1bf7,105518H,Master of Property / Master of Urban Planning,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+30a38167-1172-488e-883c-a3c8ac127545,105520C,Master of Architecture / Master of Landscape Architecture,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+1051cad6-95fd-46c4-83ec-511388369f4d,105521B,Master of Landscape  Architecture / Master of Urban Design,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+731653f2-1abc-4ef0-ba0e-beb2c96773b8,105522A,Master of Landscape  Architecture / Master of Urban Planning,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+4c6f22e0-0cb5-4aca-bbb0-620b1c2e1652,105697M,Master of Dance,True,READER_NO_MATCH,how-to-apply page never captured
+3e10d08f-25ba-464c-a5af-b0dd11af8d71,107115M,Master of Entrepreneurship (Enhanced),True,CAPTURE_VARIANT_MISMATCH,how-to-apply page never captured
+d663bfe2-2b25-4073-b12f-f4c0923df0e5,107132K,Bachelor of Design (Degree with Honours),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+c6f56e9f-e9b5-4c61-917c-8431419e078a,107556H,Master of Teaching (Early Childhood and Primary),True,CAPTURE_INTL_MARKER_MISSING,international page: no intake statement printed (absent on international view)
+ca9c3671-51c6-4732-bee9-14e18f3b2002,108720D,Master of Digital Infrastructure Engineering,True,READER_NO_MATCH,international page: February intake only (Rule B: no calendar month match; not converted)
+c00dabcf-aa8d-48c7-9003-3ab3fd85495f,110761K,Master of Screen Producing,False,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+d1836334-482a-4fbd-9e15-11c4c6f7a16d,111031C,Master of Biostatistics (Enhanced),True,READER_NO_MATCH,international page: March/July intake with no year (year context missing)
+844476a5-5c02-4029-b099-988e0020ccb9,111523E,Doctor of Philosophy - Indigenous Knowledge,True,READER_NO_MATCH,how-to-apply page never captured
+3745b5d6-9fcc-455e-82d7-030968008569,112780B,Bachelor of Science Advanced (Honours),True,,how-to-apply page never captured
+f618ee1f-8b0a-426e-a285-90b0c5459aa5,112851C,Exchange CASA,False,READER_NO_MATCH,no official course link (link field first)
+6954dac7-e1d0-4c00-9122-10f5c5dbc573,112852B,Study Abroad CASA,False,READER_NO_MATCH,no official course link (link field first)
+2c3df827-cd18-4128-a766-7c41e793b002,113015J,Master of Social Change Leadership,True,READER_NO_MATCH,how-to-apply page never captured
+bb5ac1d1-7252-4ddc-8449-f248a8e4ba9a,114286M,Master of Contemporary Chinese Studies,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+6bc847c1-5ed6-4e42-bd6c-8d8e1467d83b,121224M,Master of Medical Technology Innovation,False,READER_NO_MATCH,how-to-apply page never captured
+29519fb6-8a7c-4ee2-bfff-5e460fd19f7b,121269J,Bachelor of Science Integrated (Honours),False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+150ea08b-ac14-4141-a8b1-b3060ced02b6,094126G,Study Abroad - Research (Fee Band 3),False,READER_NO_MATCH,how-to-apply page never captured
+e5480ee7-cb09-4280-b53a-bb29dfba2d84,059231J,Graduate Diploma in Nursing Practice,False,,no official course link (link field first)
+ab5f8658-40af-4858-b390-6e67097527f8,119130B,Master of Medical Studies (Exit Only),False,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+10a2b7ae-cf29-47f3-a948-7b2010e51efc,098271M,Graduate Certificate in Supply Chain Management (Exit Award),False,,no official course link (link field first)
+b63962aa-917b-48d5-b887-d496b3db5e76,032293F,Master of Environmental Engineering,False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+ffac6d2a-f50d-4ce5-8b9e-609d903615ec,085101C,Graduate Certificate in Agricultural Sciences,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+acea9463-4b79-4dcd-8033-da73f89b3e3e,075490A,Bachelor of Fine Arts,False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+5262dae2-09e9-42ab-8d89-530910ee5975,081322M,Master of Production Design for Screen,False,,no official course link (link field first)
+7f06e7a6-737e-44c1-8f9b-b8b8e3f074c0,069829G,Diploma in Mathematical Sciences,False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+5300869e-8c44-456e-8581-bfb3269f3837,121270E,Master of Agricultural Sciences,False,READER_NO_MATCH,identity conflict: international page prints another CRICOS (085097E)
+80f9f90f-538b-4840-9d9f-d6441693fdc5,061197K,Master of Architecture,False,READER_NO_MATCH,identity conflict: international page prints another CRICOS (061224A)
+32aafb9b-aecd-43f7-ba0f-5c7bea00a6d4,049961B,Bachelor of Film and Television (Degree with Honours),False,READER_NO_MATCH,no official course link (link field first)
+b7146045-9576-476f-83a3-04cd51340561,065142D,Master of Engineering,False,READER_NO_MATCH,identity conflict: international page prints another CRICOS (054325K)
+75baa499-9631-493c-9b4d-31e21d66d5b1,094862J,Graduate Diploma in Orchestral Studies,False,,no official course link (link field first)
+aade6b94-8f55-4005-b110-c5d545fb4ee9,105519G,Master of Urban Planning / Master of Urban Design,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+dec81cf4-b5a6-40a1-916f-7f49ae93d191,065396D,Master of Economics,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+ae028385-9a8a-43b1-a299-b47af94ff8f3,002127B,Master of Education,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+f9692ae9-9e11-49a5-bda7-c0bfa62a7f58,002143B,Bachelor of Commerce,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+23ecb16d-ea9e-4ec1-bd73-bdacff9ddd10,002153M,Bachelor of Science,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+404a13d9-0bf3-44f3-82bb-fd66c91f66f8,002167E,Bachelor of Arts,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+6876cd92-17f1-4113-8ec1-8d1dc4a360d4,002524M,Master of Urban Planning,True,READER_NO_MATCH,how-to-apply page never captured
+3e78970b-4653-4ce3-adcf-33db5911386b,003626G,Bachelor of Engineering,False,,no official course link (link field first)
+3e927c65-3b4e-49de-ba1b-5101bcada5dc,006654B,Master of Commerce,False,READER_NO_MATCH,how-to-apply page never captured
+b42f9c08-4422-43c6-97f8-dd9d2db45172,006666J,Master of Surgery,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+443df8b1-25b6-4654-b30a-d2eb206dfb39,006670B,"Doctor of Philosophy (Medicine, Dentistry & Health Sciences)",True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+4e40e942-49a4-4360-bed7-513173a7deec,006671A,Master of Music,False,READER_NO_MATCH,identity conflict: international page prints another CRICOS (076226J)
+ef59d4fb-1898-49fd-ba33-f321c8d2ea42,027565G,Master of Art Curatorship,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+3b6627a1-3ebb-4ac0-a86b-28864f97997d,027900G,Master of Telecommunications Engineering,False,,no official course link (link field first)
+6d386d99-475a-48fd-ae07-4a3f4fc1d24b,029294J,Bachelor of Fine Arts (Honours),True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+b86828bb-9b14-46b4-a9bc-50a8de61fa39,031944F,Graduate Certificate in Arts,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+21d52d2e-a640-4011-ad1f-0ad20b1b1818,035407K,Graduate Certificate in Information Systems (Advanced),False,,no official course link (link field first)
+977cb99c-cbdb-48f7-97e5-8fe4ed3a3e52,037218K,Bachelor of Dance (Degree with Honours),False,READER_NO_MATCH,no official course link (link field first)
+7f3060c0-49d6-42e7-b34d-9c37afbf3f27,037228G,Bachelor of Agriculture,True,READER_NO_MATCH,how-to-apply page never captured
+6b3d7370-d9da-4b6a-92aa-144066eb78e6,037229G,Bachelor of Agriculture (Degree with Honours),True,READER_NO_MATCH,how-to-apply page never captured
+9466b4c9-ea50-4cea-8056-93a01d5467d4,037232A,Master of Psychology (Clinical Psychology)/Doctor of Philosophy,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+d0025f72-921e-4740-8f0a-5976d65e345b,055848G,Master of Clinical Research (by Coursework),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+3250ef70-6afd-4451-9648-562fa00b78fa,056280B,Graduate Certificate in Music,False,,no official course link (link field first)
+b0dd8eb9-c443-4e94-9199-e569403b0e4a,056297D,Graduate Diploma in Music,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+aac83db4-693f-4a09-8e9d-8bde9d617b51,056954J,Doctor of Philosophy - Arts,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+7123914e-7773-4d14-bea8-17beea1eed41,056955G,Doctor of Philosophy - Business and Economics,True,READER_NO_MATCH,how-to-apply page never captured
+9bc1901f-8019-47f1-ad2b-2a8367255e0f,056956G,Doctor of Philosophy - Law,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+e9872773-72bb-419e-bf79-cf81d2906c6e,106103A,Master of Biomedical Engineering,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+64d1e45e-3b7c-476b-b683-418b2a05e327,056957F,Doctor of Philosophy - Engineering and IT,True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+553b4d1b-6811-42c8-a0c3-e351935de0c2,056958E,Doctor of Philosophy - Science,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+9d60d539-a8c1-4ccd-9696-0fa33cb06381,056959D,"Doctor of Philosophy - Medicine, Health Sciences",True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+ccb352be-405a-4b56-bafd-976565760104,056960M,Doctor of Philosophy - Music,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+60560bc4-5d6e-4010-9720-898003da9a97,056961K,"Doctor of Philosophy - Architecture, Building and Planning",False,READER_NO_MATCH,how-to-apply page never captured
+3bd08f95-db10-4ad5-bf0b-8e402f6ff7d3,056962J,Master of Psychology (Educational and Developmental)/Doctor of Philosophy,True,READER_NO_MATCH,how-to-apply page never captured
+adcaba93-3bb3-4939-b166-25cd8d88717a,056964G,Doctor of Philosophy - Agricultural Sciences,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+67a1783a-9026-49c8-abda-3e4e1e571875,106104M,Master of Chemical Engineering,True,READER_NO_MATCH,international page: February intake only (Rule B: no calendar month match; not converted)
+cfed50d9-325a-4686-85f6-848fe142bd28,061720G,Graduate Diploma in Psychology,True,CAPTURE_INTL_MARKER_MISSING,international page: no intake statement printed (absent on international view)
+d66204ea-a445-4aa5-8679-90a5db4fe193,061947K,"Master of Philosophy - Architecture, Building and Planning",True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+5ee99dc9-7493-4b43-a8e0-cff2affad166,061949G,Master of Philosophy - Economics and Commerce,False,,no official course link (link field first)
+d99876b2-e623-48c7-b798-a70cb20fb9bd,061950D,Master of Philosophy - Education,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+73b24bef-026f-4e67-8acf-74616e633380,061951C,Master of Philosophy - Engineering and IT,True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+ec90e0e5-4ad1-44ca-85c1-ce71e5055cb5,061954M,Master of Philosophy - Psychological Sciences,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+fde045ed-96b3-4cd0-93ae-3f6c5e297a8a,061955K,Master of Philosophy - Dental Science,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+5553fc43-b3b2-4b68-9f5e-2d11a5f2ec76,061956J,Master of Philosophy - Medicine,True,READER_NO_MATCH,how-to-apply page never captured
+c0659343-6ded-41f1-b54d-6778b16a1f4b,061957G,Master of Philosophy - Music,False,,no official course link (link field first)
+18e3f80e-8987-47a7-9f97-d9a0ca2057f0,061958G,Master of Philosophy - Science,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+e60e6a20-ca47-4aac-ac5a-0ef560da45db,061961A,Master of Philosophy - Arts,False,,no official course link (link field first)
+a313a667-4166-4c35-80aa-ffdfd45e531a,061966G,Master of Philosophy - Agricultural Sciences,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+62cbe676-10e7-4f42-981a-09bc3098c2ef,061967F,Master of Philosophy - Law,True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
+4fc073f0-4255-4c44-a2b5-38ea438f2409,061968E,Master of Philosophy - Victorian College of Arts,False,,no official course link (link field first)
+76339427-bad5-499f-94f0-3b158b6ff057,075314F,Graduate Diploma in Human Rights Law,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+f8d0dd8d-e6ec-4b64-b5b4-8bcd24a2fbc3,075316D,Graduate Diploma in Communications Law,False,READER_NO_MATCH,"QUALIFIED: July 2027 -> 2027-07-26 (S2); title identity, no printed CRICOS"
+7248c13e-9528-4f6d-a256-728d15b5b909,075317C,Graduate Diploma in International Economic Law,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+bb95a1dc-beb5-4466-b807-ef672feec49c,075318B,Graduate Diploma in Sports Law,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+90915116-039b-4c16-a5b4-20793cec69d7,075319A,Graduate Diploma in Legal Studies,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+2bdf84a5-a806-469e-83a1-5e500559dfe4,075327A,Graduate Diploma in Intellectual Property Law,True,READER_NO_MATCH,how-to-apply page never captured
+894b038b-5f85-4def-8c08-e6cae27474ac,075330F,Graduate Diploma in Government Law,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+bb377d76-2e83-42b2-ac1b-52fdaa196dba,075335A,Graduate Diploma in Asian Law,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+3967e57b-fd39-4339-a9b3-52105ab0b8c2,075464C,Master of Journalism,True,READER_NO_MATCH,how-to-apply page never captured
+b20c4d70-d3a4-4ca3-81e0-18f867ecd768,084959E,Master of Instructional Leadership,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+8173cd0a-c4a2-4748-9299-5d1261bfcdb4,106105K,Master of Civil Engineering,True,READER_NO_MATCH,international page: February intake only (Rule B: no calendar month match; not converted)
+0257e629-9f60-4603-86c2-eebc59dbb8cc,085104M,Master of Learning Intervention,False,CAPTURE_VARIANT_MISMATCH,international page: no intake statement printed (absent on international view)
+a8e2761b-6cc9-4b70-b919-03b2d120a589,085109F,Graduate Certificate in Science,False,READER_NO_MATCH,how-to-apply page never captured
+0d292ae1-286f-4f49-a81b-f30565257926,085339C,Master of Advanced Nursing,True,READER_NO_MATCH,how-to-apply page never captured
+c168a53c-f546-4269-9851-5b0526b770ea,085431G,Master of Theatre (Dramaturgy),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+b34112b4-d088-4984-8b46-91a0c224143b,085432F,Master of Theatre (Directing),True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+c9e3a620-5eb8-4565-adac-0d031fd1e356,085608J,Study Abroad (Postgraduate 3),False,READER_NO_MATCH,no official course link (link field first)
+9e099418-107c-47e2-81ac-bc195f4880fb,095802B,Master of Education,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+6fadb294-437d-4137-91e8-38cf5798b399,095990D,Master of Modern Languages Education,True,READER_NO_MATCH,how-to-apply page never captured
+43cb1105-82cd-4479-a1ed-48478514b94f,095991C,Graduate Certificate in Modern Languages Education,True,READER_NO_MATCH,how-to-apply page never captured
+30b7e46a-fcc9-4020-9be8-6fba1d8e97a6,095992B,Master of TESOL,True,READER_NO_MATCH,how-to-apply page never captured
+5b6f8b6d-40c3-42ab-9d5a-52fb01f25c58,095993A,Graduate Certificate in TESOL,True,READER_NO_MATCH,how-to-apply page never captured
+54f5818e-c5fa-4ea2-b9db-154207264823,095994M,Graduate Diploma in Foundational Data Science,False,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+352434ea-302a-44f6-868b-c1666fdbd372,096346B,Graduate Certificate in Port Engineering,False,READER_NO_MATCH,no official course link (link field first)
+4e6f8c56-07cc-468b-97ff-5264276360ce,096347A,Graduate Certificate in Genomics and Health,True,READER_NO_MATCH,how-to-apply page never captured
+cf249e94-25fd-4636-bc6e-a3e837428c46,096348M,Graduate Diploma in Genomics and Health,True,CAPTURE_INTL_MARKER_MISSING,international page: March/July intake with no year (year context missing)
+2ea006c9-b323-492a-b492-8ffb46e9ec79,096349K,Master of Genomics and Health,True,READER_NO_MATCH,international page: March/July intake with no year (year context missing)
+1688e4db-f84c-490a-b1f1-9137177146c2,096378E,Master of Applied Psychology,True,READER_NO_MATCH,international page: February intake only (Rule B: no calendar month match; not converted)
+a3f6886e-b303-401a-aa4b-39924b575fef,097031B,Bachelor of Oral Health (Degree with Honours),False,,no official course link (link field first)
+f00d6cf9-e7a0-4861-a0c9-9afea9585759,106106J,Master of Electrical Engineering,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+594c4932-0b33-443e-9934-777cba3ef1df,106107H,Master of Environmental Engineering,True,CAPTURE_INTL_MARKER_MISSING,international page: February intake only (Rule B: no calendar month match; not converted)
+19dd4bb6-dd1f-4017-9a96-24b1c52ae42f,106108G,Master of Mechanical Engineering,True,READER_NO_MATCH,international page: February intake only (Rule B: no calendar month match; not converted)
+3d7ba7aa-e6e3-4f96-8d23-39fe836d29f0,106109F,Master of Mechatronics Engineering,True,READER_NO_MATCH,how-to-apply page never captured
+3f6e70ab-ff43-4064-afe3-eefb4b31cec4,106110B,Master of Software Engineering,True,READER_NO_MATCH,how-to-apply page never captured
+a028feb0-3d1d-484f-a3d9-efc0a275cfa4,106111A,Master of Spatial Engineering,False,READER_NO_MATCH,how-to-apply page never captured
+c18a8012-f3a8-4d94-8134-705d314a5c81,106187C,Master of Environmental Systems Engineering,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+6a0880ea-9d92-45d5-97b2-b7f949951c53,106786B,Master of Climate Science,True,READER_NO_MATCH,how-to-apply page never captured
+79c95a6e-f8eb-4919-bd35-4c2984982211,107110E,Graduate Diploma in Applied Econometrics,False,READER_NO_MATCH,no official course link (link field first)
+d708ef2e-e477-4800-8c82-b0fcf9dbd6dc,114365A,Master of Clinical Dentistry,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+b3e1159d-4382-4e67-8963-5d6713ac96d7,114388E,Graduate Certificate in Translation,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+4d9863d6-6040-496a-807d-7fb4dacf116a,114963A,Master of Advanced Nursing Practice/Master of Public Health,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+f0915699-e186-406e-898d-1748b9fbf1e9,115435F,Diploma in Computing,False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+f5ea7cbb-946e-475c-9991-fabf5576ca0b,118471M,Master of Psychology (Clinical Neuropsychology)/Doctor of Philosophy,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+c363f52f-d36e-487d-8fb3-3e1b30e5c318,119131A,Master of Medical Studies (Enhanced),False,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+8bdf836f-7de2-4570-be80-d87864c3e7e2,120129G,Graduate Certificate in Public Health,True,READER_NO_MATCH,how-to-apply page never captured
+49a85933-c334-4a32-b736-1cae4cc2f890,120163E,Graduate Diploma in Early Childhood Teaching,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+6313260d-90f4-4553-ab90-814e6d1c32f1,120886C,Master of Theatre,False,READER_NO_MATCH,how-to-apply page never captured
+b6a98c3a-7a5d-4b9a-ae62-3155e9e64d1b,121351D,"Master of Philosophy - Medicine, Dentistry and Health Sciences",False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
+b631fd3a-f7f9-4416-a095-05f90ea43d3c,121352C,Master of Global Indigenous Studies,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+b94db022-4600-4746-89b3-6867640774d5,113001D,Bachelor of Medical Science (Degree with Honours),False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
