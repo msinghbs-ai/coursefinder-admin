@@ -15784,3 +15784,47 @@ Routine configuration: rule 364 is fees.schedule_other_audience_patterns = ["\bd
 **Blocker owned by S1-Build:** the gap controller targets non-active mappings (Melbourne v59, ANU v17, UTS v30). I am not reading under them; every run above was pinned to the active per-field pointer.
 
 Finished: 18 Dec 2026, 09:27:09 AEDT
+
+## S1-Build · PC-V743-AU53-16 item 3 · s2012 live, gap 9812 admitted
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-16)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: Engine-FeeScheduleScopedQualification and gap 9812
+- Actual start: 18 Dec 2026, 09:05 AEDT
+
+**s2012 (Pilot #2317): merged and deployed.**
+- Head 20261217181200, validator ok, D74 drift 0, four s2012 markers read back.
+- fee-schedule-etl v0.9.23 is answering.
+
+**Gap 9812 on pinned c929065c (sha 0ba87c03…)**
+- **Reconciled before apply:** zero comparable rows, no prior admission, nothing pending.
+- **Signed preview (request 1279825, v0.9.23):** 2 inserts, both bound by CRICOS:
+  - 045532M and 112852B at AUD 13,000;
+  - 056961K and 095994M held (differing_fees);
+  - held_identity empty; 9,750 not read.
+- **Registration (request 1279827):** registered on route scoped_inherited_qualification. Inherited from unimelb_intl_fee_tables_2027: same evidence and hash, agreement 0.962. The table block is Table 6, which prints the cost per semester enrolled. The 95% rule is unchanged.
+- **Apply (request 1279828):** 2 applied, receipts 387432 and 387433. D57 read-back: valid 2, invalid 0, unresolved 0. The gap is solved.
+
+| Course | Canonical | Website v2 and v3 | Zoho |
+|---|---|---|---|
+| 045532M | AUD 13,000, basis semester, 2027, international | basis_label semester, annual null | semester 13,000 |
+| 112852B | AUD 13,000, basis semester, 2027, international | basis_label semester, annual null | semester 13,000 |
+
+Not annualised and 9,750 not written. Website v3 now shows the provider fee beside the separate regulatory registered total of 26,000.
+
+**Retained:** Melbourne fees +2 first fills. 0 losses.
+
+**Running total since PC-V743-AU53-16 (09:00):** see the table below. All Website and Zoho checks passed.
+
+| Field | Keys | Credit |
+|---|---|---|
+| Melbourne deadlines | 8 (D1N) | first fills |
+| Melbourne fees | 121749D and the two Table 6 codes | +3 first fills |
+
+**Next (S1-Build):**
+- the C1 central-date caller (the exact refusal is in #3548);
+- active-pointer selection in the gap controller (v59, v17, v30 blocker);
+- S-FEE 9811, after COORD returns the heading lines.
+
+Finished: 18 Dec 2026, 09:39:13 AEDT
