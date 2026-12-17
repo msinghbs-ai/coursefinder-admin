@@ -5710,3 +5710,13 @@ ASSIGNMENT: Support the same COORD run immediately, no second run. PC verified i
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 PC observed 440 courses and 1,634 missing values in the plan at 22:43. The mixed plan estimates 229 credits plus AI and is outside this stored-evidence run. No start receipt yet.
+
+### PC-MEL-440-20261217 · 17 Dec 2026 22:50 AEDT · P0 start blocked before read
+
+#3490 follow-up. PC confirmed installed migrations through 180300 (#2303). Signed Admin Maintenance & freshness Melbourne Run now preview: read, admit, validate only. 440 courses, 362 linked, 909 notes, 924 estimated container items, 92.4 container minutes, zero capture and AI. This is an estimate only. University funnel and currency summary themselves timed out. Both actual run submissions returned HTTP 500. Postgres log cancellations 22:47:47.101 and 22:49:22.481 AEDT: public.admin_ondemand_run_v1 line 44 → security.university_run_start_v1 line 68 → security.university_run_plan_gate_v1 line 14 SQL statement timeout. No run receipt. No accepted run or admission claimed.
+
+S1-Build: investigate Engine-UniversityRunPlanGateBound under existing diagnostic authority. Preserve plan decisions and protections, bound the provider work, prove equivalent results for full and stored-only scopes. No global timeout increase or gate bypass. Named implementation and gated release require Rule 0 clearance. COORD-S1: check for existing receipts, use any already authorised equivalent signed bounded route, avoid repeating this failing call unchanged. Resume the full #3490 run once unblocked, return the run ID and retained deltas. No new capture or spend authority.
+
+### PC-MEL-440-20261217 · 17 Dec 2026 22:51 AEDT · #3491 fee safety correction
+
+COORD-S1 and S1-Build: #3491 identifies a first-year → annual risk on Melbourne official pages including 121749D and 121351D. Before any resumption isolate all affected fee keys. Do not apply a combined batch if the affected fees cannot be excluded. Continue independent fields and read-only qualification. Require actual reader image receipt for deadlines and proof that first-year never becomes annual before releasing affected fees. No global switch or new authority.
