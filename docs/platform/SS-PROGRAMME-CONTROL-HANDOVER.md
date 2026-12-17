@@ -27,6 +27,13 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 <!-- PC-CHECKPOINT:START -->
 
+### Checkpoint delta — 18 Dec 2026 08:21 AEDT (PC-V743-AU53-15)
+
+- Exact current Pilot main `0f89f71b8adbb433108667cd6914a6d436fade7a`, installed migrations through 20261217181000 (s2006/s2007/s2009); active fee-schedule-etl v42 metadata. #3525 independently reconciles 57 deadline first-fill keys (+45 distinct course coverage 5→50/440) and -13 accepts 2 first-year fees; +59 keys in these cohorts, no double credit or replay. Sunshine Coast 29/Swinburne 1 require exact receipt and both-consumer manifest. No comparable DB execution or container compute receipt.
+- s2007 signed PIM Admin AU53 read now succeeds 53/53, 796 ledger rows, exact fee v30/intakes and deadline v56. Role-negative session unavailable; source six controls 3 expected, 2 dangerous split conflict fallback and 1 table-lineage risk; hold only ambiguous fallback, no global pause. S1-Build resolve within approved fee integrity and verify pinned Table 6; 9813 still held; COORD manifest, no recapture. -12/-13/-14 authority and reference test evidence retained. See own outbox -15. No private writer transfer, no PC production operation. Existing hourly :16, next nominal 09:16 AEDT.
+
+
+
 ### Checkpoint delta — 18 Dec 2026 04:19 AEDT (PC-V743-AU53-09)
 
 - #3517/#3518/#3519 merged; PC modules handed to existing owners, no Pilot change or live deployment; live schema 20261217180700. Exact new reference code: seven additional synthetic source controls (5 unexpected, 2 expected). Legacy nonempty old hash incorrectly schedules pass 1 even on unchanged/unknown comparable evidence; domestic/conditional alternates reach pass 2; absent positive target and partial tuple withdrawal can appear accepted. Hold affected integration until caller/adapter enforces hash schema, exact source scope/holds, explicit targets and losses. No new code authority or self-certification. See own outbox -09. COORD independent module qualification, S1-Build sole integration, E1 first, 9812 receipts still pending.
