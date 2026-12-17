@@ -27,6 +27,12 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-AU53-ACCEPT-1016 · 18 Dec 2026 10:16 AEDT
+
+- #3544 merged; both owners picked up #3546. Pilot 3d8795ef, installed s2012 20261217181200, fee ETL ACTIVE v45 / owner v0.9.24. +3 new Melbourne fee first fills (387402/387432/387433) independently reconciled; +1 previously uncredited 065396D deadline. 71 retained keys across accepted cohorts, not completed courses. All three PIM summary cards still say no course-page fee despite correct canonical values: presentation HOLD, no G3 change. s2013 10/12 actual-source controls pass, row-local contradictory audience/year selection fails; isolate affected rows. See outbox ACCEPT-1016.
+- Seed active field-content receipts, no 2,010 blanket requeue or parked replay. 1,625-screen classes verified; close equal only current proof, reconcile 29 receipts, no Curtin. Sydney narrow audience draft conditional, first_year period caller blocked; C1 central join 132 (14:00 owner estimate), C2 103 held closed-date display; Newcastle legacy five month rows require governed source-scoped outcome without lock bypass. ANU 11 shadow and Melbourne English 9 stored positives held exact engine/authority and source gaps. No register writer transfer; MAINT-07, live CPU/comparable timing remain held. No PC production mutation. Next nominal 11:16 AEDT.
+
+
 ### PC-V743-AU53-ACCEPT-0919 · 18 Dec 2026 09:19 AEDT
 
 - +8 independently qualified and retained D1N deadline offering keys (612848–612855), both consumers; prior +59 retained, no double count. +1 065396D owner-reported, exact consumer parity/diagnostic reconciliation outstanding. Five Newcastle invalid dated starts withdrawn, valid February retained; residual undated August remains in UI, full acceptance HOLD. No blanket loss or withdrawal. See outbox ACCEPT-0919. 
