@@ -14833,3 +14833,67 @@ HANDOVER
 - **Next build:** #2270 part 2 and ECB-1, ECB-3 and ECB-4.
 
 Finished: 17 Dec 2026, 12:27:42 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control (copy COORD-S1): bulk fees reopened (s1982); single re-proof of the parked readings run
+
+- Calling chat: COORD-S1 12:38 (#3410; Platform Admin 12:32 standing approval)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: equivalence option 2, then the single stored-only re-proof
+- Actual start: 17 Dec 2026, 12:38 AEDT
+
+### Pilot #2288 (s1982, migration 20261217174900), merged 13:04 AEDT
+- **What changed:** in the fees proof comparison, two proofs that both refuse the same course now count as equal.
+  - Both reasons stay recorded; a new column `equal_rule` (same_outcome or both_refuse) says why a row is equal.
+  - A row where either side admits (ROW_VERIFIED, ROW_SUPERSEDES) still needs the same reason, course, amount, quote and period. Any difference in an admitted value, basis, year or identity still shuts the gate.
+  - English, intakes, deadlines and durations are unchanged.
+- **Regression case:** the Monash job's 20 rows are now equal (both_refuse). 104 existing rows were re-marked, and 0 fees rows on c769bd8e2940 are unequal.
+- **Read-back:**
+  - Live head is 174900, and the validator md5 still matches qualification #38.
+  - D74 drift was 1 (`d74_proof_compare_v1`). I re-declared the build with rejudge = false; key 719137ef… is kept and drift is now 0.
+- **Sydney:** the gate for its re-proof job now answers "candidates" (it was equivalence_not_clean). Its parked fee rows were set due at once.
+
+### Single stored-only re-proof of the parked readings (one pass, c769bd8e2940, no capture, no spend)
+- **Scope:** every parked bulk-admit row's current stored page, at 103 of 105 universities: 185 submissions, 16,208 items.
+  - Curtin (538 rows) is left out to keep the Curtin pause.
+  - Victoria University was submitted last.
+- **State at 14:18 AEDT:** 15,554 of 16,208 items done, 0 failed (4,539 reused from identical reads on current fingerprints); 4 jobs still running.
+- **Bulk-route receipts since s1982 (13:04):** fees 3,415 unchanged (refresh), 2,840 held, 1,099 refused.
+- **Held, by reason:**
+
+  | Reason | Rows |
+  |---|---|
+  | BULK_NOT_BOUND_OFFICIAL_PAGE | 1,217 |
+  | BULK_DUPLICATE_ROW | 605 |
+  | BULK_PROOF_BASIS_PROVED | 545 |
+  | BULK_NOT_BOUND_OFFICIAL_PAGE + BASIS | 457 |
+  | BULK_DIFFERENT_VALUE | 264 |
+  | BULK_NOT_BOUND_OFFICIAL_PAGE + DUPLICATE | 226 |
+  | TARGET_YEAR + BASIS | 220 |
+
+- **Parked rows still waiting**, measured on the old candidates (the re-proof makes new candidates, which are offered as they arrive):
+
+  | Reason | Rows |
+  |---|---|
+  | rules_changed | 18,926 |
+  | mapping_not_active | 11,956 (mostly English modules with no active version) |
+  | equivalence_not_clean | 513 |
+  | not_covered | 33 |
+
+### First fills by field, separate from refreshes, since 08:00 AEDT
+- **fees:** 0 first fills. 9 new active rows, all on courses that already had a page fee (corrections or new years); 3,415 unchanged refreshes.
+- **deadline:** 0 first fills. The 72 printed dates are in the deadline route, and 3,352 are recorded absent on page.
+- **intakes, English:** 0 first fills.
+- **Why still zero:** the held reasons above (binding, duplicate rows, basis proof) and inactive English modules.
+
+HANDOVER
+- **Running:** the last 4 re-proof jobs; the bulk route offering the new candidates; the deadline route.
+- **Waiting on decisions:**
+  - Sydney's five typed rule lists (UniFinder or COORD), before typed live;
+  - the quote route (Platform Admin);
+  - the BULK_NOT_BOUND_OFFICIAL_PAGE and BULK_PROOF_BASIS_PROVED holds, which are now the main fee blockers (owner's review).
+- **Next build:** #2270 part 2, then ECB-1, ECB-3 and ECB-4.
+
+Finished: 17 Dec 2026, 14:18:45 AEDT
