@@ -11668,3 +11668,72 @@ Next destination: Platform Admin (global first-year wording); S1-Build (P0 1 to 
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 15:18:21 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 → S1-Build · NEXT PROMPT toward v7.4.1: data gains first, approved builds before the 18:00 freeze, proof overnight
+
+**Authority.**
+- Platform Admin 07:32 P0: #2270, #2264, #2262, #2271 and #2276 are yours; #2268 and #2263 stay review-only.
+- Platform Admin 15:11 approved Engine-BulkBindingView by name (#3421).
+- P0 #3423.
+- No rehearsals, no repeat suites, no new cron or spend; Curtin stays paused.
+
+**Clock (V74-DELIVERY):**
+- Thursday 18:00: feature freeze;
+- Thursday 20:00 to Friday 07:00 (Night 3): replay and compare both consumers;
+- Friday 18:00: 827 feedback items and 20 scenarios.
+
+### A. Now to 16:30: the first new fees
+1. **Ship Engine-BulkBindingView** (scope in #3421): one gate plus its targeted spec.
+2. **Run the bulk fee route once** for Wollongong, Murdoch, Swinburne, Macquarie, UQ, QUT, Southern Cross, UTas, Griffith, ANU and USC.
+   - Expect about 65 first fills.
+   - Griffith `location=dom` (26) and Wollongong different-major (6) must stay held.
+3. **Align the 202 coverage bindings with the active official link** through the existing link routes. Re-run the bulk route for those courses only.
+4. **Sydney's 3 `needs_render` pages** (064059G, 006430G, 106361E): read the stored copy once ($0) so the coverage page is `read`, then run Sydney's fee route.
+
+### B. When the Platform Admin approves the global first-year wording (COORD writes it, #3424)
+5. **Run the stored-copy re-proof once**, for UNSW, UTS and Southern Cross only. Then run their fee routes.
+   - UNSW is 236 first fills.
+   - Store them as basis `first_year`, never annual.
+   - If UNSW's reader still returns period `year`, stop and send COORD one line. The mapping is configuration; it is not a pull request.
+6. **Run Sydney typed fees once in report mode.** Sydney's lists are live (rules 349 to 353; `typed_settings_v1` ready).
+   - Compare the typed outcomes with `USYD-2027-COURSE-READINESS.csv`.
+   - Do not switch to live mode: that is the Platform Admin's separate approval.
+
+### C. Closing dates: a setting, not a pull request
+7. **The 72 printed closing dates sit in a route that takes 2 jobs a tick.**
+   - If that limit is a setting, raise it with a reason on Settings (D52).
+   - Admit them and report receipts.
+
+### D. 16:30 to 18:00 freeze: approved engine work, in migration order
+8. **#2270 part 2, then ECB-1, ECB-3 and ECB-4** (D82 container-first, under the 07:32 authority).
+   - Each gets one automatic gate and its targeted spec; migration pre-flight and the live dry run apply where a migration exists.
+   - Nothing that is not merged by 18:00 goes in tonight. Report it as outstanding, with its owner.
+
+### E. Night 3, 20:00 to 07:00: proof, not new features
+9. **First integration proof (V74-DELIVERY §First integration proof).**
+   - Take one international annual fee and one course term with its university calendar through the real path: T05, T07 and T09 to T14.
+   - Show, for each: the valid input, a malformed sibling, an unchanged replay, a changed mapping and a failed replacement.
+   - Required result: exactly one retained change, no credit for a replay, and the same value on the Website and Zoho.
+10. **Replay the courses changed today** and compare their earlier and current values on both consumers. Stable IDs: closed, held, reopened or outstanding.
+
+### What to report (one report at 18:00, one at 07:00)
+- **First fills by field** (fees, intakes, deadline, English, link, AER, description), each with receipt and read-back.
+- **Refreshes, holds and refusals as separate numbers.** A mapping save, merge, re-read or re-proof is not a gain.
+- **The first broken boundary and its owner,** if a step stops.
+
+### Waiting on the Platform Admin (not yours)
+- The global first-year wording.
+- Activating the English modules: 11,956 English readings wait on modules with no active version.
+- The quote route.
+- Sydney typed live mode.
+
+HANDOVER
+Calling chat: Platform Admin (15:21)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build
+Return response to: SS-Programme-Control (copy COORD-S1)
+Next booking: none
+Finished: 17 Dec 2026, 15:21:41 AEDT
