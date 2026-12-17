@@ -1,3 +1,5 @@
+- 17 Dec 2026 · **s1990** (Pilot #2298, migration 20261217175800; Platform Admin 18:59 package 3): fee schedule rows with a blank CRICOS column bind by exact unique title; a registration may cover listed codes for a stated period; never annualised.
+
 - 17 Dec 2026 · **s1992** (Pilot #2297, migration 20261217175700; Platform Admin 19:14 P0 Priority 1): a stored copy refused at binding is held with its diagnostic (failed comparison, configuration, source, retry trigger, gates not reached), never reported as a missing page.
 
 - 17 Dec 2026 · **s1991** (Pilot #2296, migration 20261217175600; Platform Admin 19:14 P0 Priority 1): a fee schedule registration closes only the fees field; intake gaps it had closed are re-opened to the controller's retry.
