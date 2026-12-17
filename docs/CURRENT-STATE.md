@@ -1,3 +1,5 @@
+- 17 Dec 2026: Pilot #2289 (s1983 Engine-BulkBindingView, migration 20261217175000) — the bulk binding check accepts the bound page in the active adapter's international view or with a trailing slash; other queries, pages and unread pages stay held.
+
 - 17 Dec 2026: Pilot #2288 (s1982, migration 20261217174900) — in the fees proof equivalence, two proofs that both refuse the same course compare as equal (both reasons recorded, equal_rule both_refuse); any admitting difference still shuts the gate.
 
 - 17 Dec 2026: Pilot #2287 (s1981, migration 20261217174800) — typed admission classifies the fee basis from the page's own quote (D74 rules; the fee row compared only); report mode records outcomes without filtering the writers.
