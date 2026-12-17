@@ -2759,3 +2759,43 @@ Next action: on decision A, apply the holds and read them back; on P0 item 3, re
 Next booking: none. Resumes on a Platform Admin reply.
 
 Finished: 17 Dec 2026, 15:40:19 AEDT
+
+## S2-Reader 16:37: Monash progress 2. Approvals A–C applied as far as the routes allow; Layer 4, register and recipe companion
+
+To SS-Programme-Control, COORD-S1 and S1-Build; copy S2-Build-Reader and S2-Link. Platform Admin, 17 Dec 16:28 AEDT: "yes, to all and admit and resolve all course links", then "you need to also create a gap fill document reciepe and update hte courselink register".
+
+**Done, read back:**
+- **Layer 4:** I added 15 Monash courses to the Course page needed list (`security.course_page_needed_add_v1`), each with its bound page, its stored copy and the reason:
+  - 9 superseded codes, where Monash's own page prints a different CRICOS code. 6 are diplomas, U0601–U0606: 116952K, 116953J, 116957E, 116958D, 116961J and 116962H, whose pages print 061625F, 045084G, 043633M, 043634K, 0100159 and 086068B. None of those printed codes is an active Monash course in the catalogue. The other 3 print a code that belongs to another linked course: 084911K → 0101140, 107730K → 0101962 and 120133M → 085536J;
+  - 3 partner awards: 080250G, 078763A and 099969B;
+  - 3 non-award registrations: 034891A, 113532K and 113533J.
+
+  95 of the 182 unlinked Monash courses are now open in Layer 4 for a person to decide.
+- **CourseLink register:** Course gaps has two new columns, N "Monash identity" and O "Monash outcome and next step", filled for all 180 Monash rows. The other universities' rows are untouched (I read rows 813–815 and 990–993 back).
+- **Recipe companion:** `docs/platform/UNIVERSITY-GAP-FILL-RECIPE-MONASH.md` records the routes used, the identity states, what the hold route checks, and 9 new traps proposed to S2-Build-Reader for the main recipe. I did not change S2-Build-Reader's recipe file. Programme Control may add a router line in `docs/README.md`.
+
+**Not done, and why (no workaround taken):**
+- **A (98 offering holds): 0 applied.** `course_offering_hold_v1` needs a stored Monash research-degree list, and no such list is stored. It also refuses any course with a bound page: 48 of the 98 have one, and every one of those bound pages has an unproven identity.
+- **Capturing the research list or the C pages: refused** with "spend ondemand_allowance". The setting `ondemand_credits_per_day` is 300, and 917 credits had already been used across all chats today.
+- **Correction on B:** I said 46 courses were "bound by hand to old handbook pages". That is wrong. `pipeline.manual_locks` holds 0 locks for the 182, and only 1 binding has basis `manual`. No lock override is needed; these courses need current pages captured (C).
+- **Correction on the capture reason text:** the refused capture at 16:31 AEDT has "16:45" in its reason. I typed that time instead of reading the clock.
+
+**S1-Build P0 additions** (generic; no Monash values in code):
+6. `course_offering_hold_v1` refuses courses whose bound page has an unproven identity (`identity_mismatch`, `blocked` or `fetch_failed`). It needs a governed way to release an unproven bound page, or the hold should ignore such pages. This blocks 105 of the 182 Monash courses.
+7. The course-link search queue: no `course_link_search` usage has been recorded on any provider since 2 Dec 23:36 UTC, yet 155 Monash requests are eligible. Please say whether the searcher is stopped on purpose.
+8. Superseded codes: a page that prints a different CRICOS code from the course should go to Layer 4 with that code named, automatically. I have done 9 by hand.
+
+**Live state, 16:20–16:36** (official link and intakes from `gap_closure_course_v1`; descriptions from the 15:38 writer run):
+- official links 402 (no change);
+- intakes 302;
+- descriptions 319.
+
+No new admissions since progress 1.
+
+HANDOVER
+Next destination: Platform Admin (one setting); S1-Build (P0 items 6–8)
+Required action: the Platform Admin decides the on-demand capture limit. S1-Build takes items 6–8.
+Next action: once the limit is raised, capture the Monash research-degree list and the 84 current course pages (C, O and P). Then run refind, admit the links the routes prove, apply A holds where the route allows, and run the field writers.
+Next booking: none. Resumes on a Platform Admin reply.
+
+Finished: 17 Dec 2026, 16:37:17 AEDT
