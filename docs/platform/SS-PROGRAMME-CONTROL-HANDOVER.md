@@ -599,6 +599,12 @@ Platform Admin requests all Melbourne courses now. See PC outbox. COORD-S1 owns 
 
 S1-Build: investigate Engine-UniversityRunPlanGateBound under existing diagnostic authority. Preserve plan decisions and protections, bound the provider work, prove equivalent results for full and stored-only scopes. No global timeout increase or gate bypass. Named implementation and gated release require Rule 0 clearance. COORD-S1: check for existing receipts, use any already authorised equivalent signed bounded route, avoid repeating this failing call unchanged. Resume the full #3490 run once unblocked, return the run ID and retained deltas. No new capture or spend authority.
 
+
+
+### 23:22 AEDT · PC-MEL-440-20261217 · independent acceptance delta
+
+[PC outbox 23:22](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#17-dec-2026-2322-aedt--pc-mel-440-20261217--independent-changed-case-acceptance-reader-identity-and-deadline-fail-closed). Production migration history independently confirms 20261217180300; actual deployed image identity fails on warm slots. New source counterexample: old container echoes current field fingerprint but omits scoped_config; s1996 can use legacy deadline fallback even when active rule is scoped. Alarm continuation also lacks repeated pin attestation. HOLD affected configured deadline admission; S1-Build owns running-image/active-rule fail-closed correction and precise affected-receipt reconciliation, named approval boundary unchanged. #2302 source guards lost apply from resend; original receipts and production recovery remain held. COORD single full stored-only run remains blocked before read at plan gate, no run receipt or new first fill. 59/440 prior accepted starts; no fresh compute or comparable DB benchmark. Keep healthy independently qualified siblings eligible, no duplicate job or parked replay.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
