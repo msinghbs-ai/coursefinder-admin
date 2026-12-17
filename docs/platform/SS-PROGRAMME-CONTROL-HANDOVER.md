@@ -27,6 +27,12 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-AU53-ACCEPT-0919 · 18 Dec 2026 09:19 AEDT
+
+- +8 independently qualified and retained D1N deadline offering keys (612848–612855), both consumers; prior +59 retained, no double count. +1 065396D owner-reported, exact consumer parity/diagnostic reconciliation outstanding. Five Newcastle invalid dated starts withdrawn, valid February retained; residual undated August remains in UI, full acceptance HOLD. No blanket loss or withdrawal. See outbox ACCEPT-0919. 
+- Both owners picked up #3540. Retain merged -17 C1/C2/M-D2 decisions and -18 reference evidence, qualified pools not admissions. Sydney 2 first-year fees eligible, not annual; 94 of 97 fee-list labels absent from guide, 9811 reconcile; no unchanged retry. S1-Build correct same-row multi-code occurrence collision and active per-field pins, integrate -18 modules; #2317 open at read, Admin #3547 record not deployment. 9812 no admitted receipt; 9813 no resend. No independently attested new container compute or comparable DB time. No parked replay, no named writer transfer, no PC production action. Existing :16, next nominal 10:16 AEDT.
+
+
 ### PC-V743-AU53-16 · 18 Dec 2026 09:00 AEDT
 
 Platform Admin delegated routine config and admission decisions to PC within existing safeguards and approved all eight D1N deadlines and Engine-FeeScheduleScopedQualification by name. See PC outbox -16 for exact scope. S1-Build is sole Pilot writer. COORD independently qualifies. Begin existing qualified cohorts now. Dispatch is not a receipt. Verify batch start, retained changes and both surfaces. E1 and 065396D already retained. Newcastle five unsupported S2 rows withdrawn, locks preserved. 9813 zero eligible inserts, no resend.
