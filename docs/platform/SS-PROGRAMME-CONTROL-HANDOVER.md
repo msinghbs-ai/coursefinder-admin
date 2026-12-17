@@ -383,6 +383,16 @@ S1-Build — Pilot #2290 0da84feebc51a937d5cd9437092989a3617b1503, #2291 7b6c4f0
 
 Melbourne — Pilot main 8d321e1c559d5adc247efdf0a976ca4e124816ce supabase/functions/fee-schedule-etl/index.ts lines 113–153, 369–384. Offline exact parseRows with reconstructed cells and permissive dollar rules. Both Table 3 Commerce rows with a dash silently skipped (zero rejects). Table 6 paired codes in one cell silently skipped. Separate cells reject the first segment and assign only the first price to the second code, losing the alternative load. Single-code graduate control parsed. This is parser evidence only. Amount patterns cannot fix identity segmentation. COORD-S1 — check existing typed route for unique official title plus local code and unambiguous year/basis, and separately for load-specific semester amounts. Preserve conflicts and hold both load options if not representable. No annual conversion, invented code, annual registration expansion or calendar-only start. If unsupported, S1-Build identify the smallest missing capability for named decision before new scope. No production gain inferred.
 
+
+
+---
+
+## 17 Dec 2026 18:24:40 AEDT · PC-MEL-START-20261217 · commencement only
+
+Live Pilot Courses, active UniMelb, nine pages joined by 440 distinct course codes. 57 with exact 2027 starts, 383 without. Missing split 127 month/label only with no year, 141 validation-held, 97 missing, 4 review, 13 pending extraction, 1 failed. Of 240 with 2027 fee and official link but no day, 90 month-only, 123 validation-held, 24 missing, 3 review. Within 90 all stored, 57 CRICOS and 32 exact title, 1 mismatch excluded. First visible month 55 March, 2 July, 30 February, 3 January. Multiple labels may be collapsed. Four March-leading cases have prior conflicting February intake evidence. Adapter still shows 151/353 under required share. This is a second measure, not additive.
+
+COORD-S1 — within the existing claim, independently qualify the 53 March/July-leading records left after those four conflicts from existing stored proof first (including single-label 21 March and 2 July). No new capture or work queue. Check all secondary labels separately, including Commerce July. Keep Study Abroad month-only per COORD. S1-Build — use only authorised existing intake route for independently supported keys. Where read_date is absent isolate that before retry. Pilot source d83599472cc99ec1c626118ba9b9d08b337f650b s1760 Rule B rejects null p_date before calendar comparison. A display month cannot supply a day. Require course quote, audience and identity, approved unique teaching calendar match and matching date, current locks and fingerprint. No blanket rule, settings change or replay. PC retains acceptance pending keyed signed execution, retained first fills, net coverage and both consumers. Zero new gains verified here.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
