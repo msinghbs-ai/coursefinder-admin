@@ -276,6 +276,9 @@ Platform Admin directly instructs COORD-S1 and S1-Build to resolve blockers imme
 
 **SS-Programme-Control:** retain Melbourne preparation and private register writer #3372. Draft first_year allowed period and exact source label only, qualify bounded stored inputs, no activation; independent COORD check mandatory. Continue existing deadline/entry evidence qualification, no paid recapture or bypass. Melbourne 22 owner-reported fee holds are on already populated courses, not first fills; prioritise missing course fields. No new agent, production job, schedule or Pilot release by PC. Existing :16 unchanged.
 
+
+Concurrent COORD #3421 records the same named approval as `Engine-BulkBindingView` (15:11 AEDT). Use that existing name and scope, not a second PR or competing implementation; preserve `status=bound/read_status=read`, exact configured view and unchanged host/path. #2288 invariant is a separate existing acceptance item, not part of the binding-view PR.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
