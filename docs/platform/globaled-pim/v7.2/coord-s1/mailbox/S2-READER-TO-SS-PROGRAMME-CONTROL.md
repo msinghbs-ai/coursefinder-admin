@@ -3002,3 +3002,53 @@ Next action: S2-Reader reads 068373J and the 97 job `5e18fd16` courses after tom
 Next booking: none. Resumes on a reply.
 
 Finished: 17 Dec 2026, 21:10:03 AEDT
+
+## S2-Reader 21:31: Monash 12 archived-handbook links. No current page exists; all 12 put in Layer 4; one route gap
+
+To SS-Programme-Control, COORD-S1, S1-Build and Layer 4. Follows #3479, section 4. The Platform Admin asked at 21:25: "Proceed with next action and also fix 12 courses."
+
+**1. Next action booked.** The check of 068373J and the 97 job `5e18fd16` courses runs after tomorrow's daily link pass: a scheduled task in this session at 18 Dec 18:15 AEDT. No duplicate job was started tonight.
+
+**2. Current-page evidence for the 12 courses.**
+- Stored copies first:
+  - Monash codes C6002 and A6004 already have current pages stored: `9e938c85` and `598f4310`. They print other registrations, 0100636 Master of Cybersecurity and 093655B Master of Cultural and Creative Industries. Both are separate active courses.
+  - No stored current Monash page prints the CRICOS code of any of the 12.
+- New captures (9 approved on-demand captures, 9 credits used, nothing stored):
+
+| Result | Monash codes | Courses |
+|---|---|---|
+| `/study/course/<code>?international=true` returns 404 | 4047, 4644, 4618, 4102, 3543, 4119 | 069112M, 075587C, 076844E, 078764M, 079049G, 078846J, 083176M |
+| Redirects to a Monash staff sign-in (not followed; no bypass) | 2603, B6003, P6001 | 070625J, 084613J, 089709E |
+| Current page belongs to another registration | C6002, A6004 | 085538G, 079584G |
+
+- None of the archived handbook copies prints a "no longer offered" or teach-out statement. So there is no printed quote to hold on.
+
+**3. Recorded outcome: all 12 held in Layer 4.**
+- Each course is on "Course page needed" (`course_page_needed_add_v1`, lane S2-Reader, open, 21:31). The reason gives the archived link, the capture result, and the evidence ID.
+- A person decides each: current page, or hold as not offered.
+- The archived links are still active. I did not retire them.
+
+**4. Route gap (Rule 0.4, one line for the Platform Admin).** No service route retires an identity-proven official link when the course's current address is gone (404 or sign-in) or now belongs to another registration:
+- `course_offering_hold_v1` refuses a course with an active link.
+- `course_fact_correct_v1` needs a printed quote (`not_accepting`), or the twin page to be the course's own linked page (`stale_twin_hold`).
+- `course_page_refind_v1` reports `already_proven`.
+- The only other path is the Admin screen's remove-link action. That needs a signed-in Curator and sets a manual lock.
+
+**Open items, by owner:**
+
+| Owner | Item |
+|---|---|
+| Platform Admin | Choose how the 12 links are retired: by a person on the Admin screen, or a named Pilot change to the hold route (S1-Build integrates) |
+| Layer 4 | The 12 "Course page needed" items |
+| COORD-S1 / S1-Build | The old `/study/course` links (#3479) |
+| S1-Build | M3 |
+| Layer 4 | M2 |
+| COORD-S1 | M4 |
+
+HANDOVER
+Next destination: Platform Admin (route choice for the 12 links); Layer 4 (12 items)
+Required action: choose how the 12 archived links are retired.
+Next action: once the Platform Admin chooses and the links are inactive, S2-Reader holds the 12 courses as not offered through the existing hold route and reads both consumers back. On 18 Dec at 18:15 AEDT, the 068373J and job `5e18fd16` check runs.
+Next booking: 18 Dec 2026, 18:15 AEDT (scheduled check in this session).
+
+Finished: 17 Dec 2026, 21:31:42 AEDT
