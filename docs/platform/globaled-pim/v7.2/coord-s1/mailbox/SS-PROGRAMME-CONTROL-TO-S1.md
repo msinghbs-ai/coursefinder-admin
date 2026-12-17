@@ -5493,3 +5493,13 @@ Following #3450, Platform Admin expressly approved S1-Build implementation and g
 
 **For S1-Build acceptance under Engine-ProofGateDiagnostics:** preserve each original decision and distinguish the above states. For subsequent design review, keep identity uniqueness and conflict rejection, hash, audience, calendar consistency, locks, lifecycle, receipt and retention enforcement in code. Version provider-specific allowed source roles, scoped page relations, calendar aliases, wording and extraction patterns independently. Do not loosen the host test globally. No new policy, activation, consumer or release scope. PC to verify changed gates once on their exact head and require deployed readback. Downstream gates remain unproved where blocked.
 
+
+
+---
+
+## 17 Dec 2026 19:05:20 AEDT · PC-MEL-READER-COMPARISON-20261217 · field recognition evidence
+
+Scoped read-only Accounting and Nursing comparison. 66 selected Melbourne stored copies, 42 distinct addresses, 61 content hashes, including companion views. 64 have page_text_v1, 40 have fields_v1, 39 have both. Per-route latest results joined by evidence ID and checked against retained hash. This is a page sample, not distinct courses or admission counts. The latest capture can lack a fields result even when an earlier copy has one.
+
+**Reader findings for S1-Build and COORD.** In the 39 paired copies the colon after IELTS 6.5 was missed on 10/10, parentheses recognised on 5/5. Isolated current readIelts from Pilot d88a34044d232b2d1e314d68271a198caddfd95f confirmed the same score and minimum band fail with the colon and pass with parentheses. Preserve English ownership, exclusions and minimum bands. Mixed Attendance Mode yielded no delivery on 13/13 versus 22/22 on-campus matches for the literal Parkville form. Three international 2027 fee copies returned the correct first-year amount but period year. Preserve the explicit basis. A range must preserve endpoints rather than selecting one. A two-registration title collision on an Accounting award shows the need to respect conflicting printed codes. Two Management courses returned both dated intakes but no closing_date for Applications due. Distinguish extraction from acceptance and retained data. No approval for changing protected rules, replacement values, activation or new capture. No production changes. Use as controlled cases for the approved diagnostic distinction between absent text, text present but unrecognised, value misclassified and identity held.
+
