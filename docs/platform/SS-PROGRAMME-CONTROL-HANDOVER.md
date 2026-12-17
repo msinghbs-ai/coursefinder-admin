@@ -436,6 +436,16 @@ Following #3450, Platform Admin expressly approved S1-Build implementation and g
 
 **Proposed diagnostic contract.** Reuse existing trace/item identity. At each first refusal include job, course and scoped field/year, candidate ordinal, stage and rule/version, fixed or configured basis, effective mapping and build, compared evidence and link references, result and specific cause, untested downstream gates, permitted owner/action, retry dependency and last valid value status. Retain structured candidate history even when no eligible rows reach the writer. Show one causal chain in ledger and operator view. Deduplicate unchanged failures, wake only on material dependency changes and keep private details in protected diagnostics. Acceptance requires trace and ledger agreement, no recapture of the two stored pages, cross-course and domestic rejection retained, and real receipts before any admission claim.
 
+
+
+---
+
+## 17 Dec 2026 18:55:12 AEDT · PC-PROOF-DIAGNOSTICS-20261217 · named Platform Admin decision after #3453
+
+**Approved for S1-Build implementation and gated deployment: Engine-ProofGateDiagnostics.** Preserve the original admission decision. Show the specific failed comparison, rule and retry trigger in the existing diagnostic ledger and operator view. Stored evidence must not be labelled missing because binding failed. No changes to eligibility, captures, schedules, permissions or protected settings. Use the two exact existing #3453 cases for independent acceptance. Both D74 dispositions retain proposed values, proof_ok false, binding reason, null writer_reason and null receipt. They stopped at proof, not a failed database write. Preserve audit history. Report downstream gates not reached, and keep the outcome distinct from true source absence and a successful write. S1-Build owns gated implementation. PC independently verifies after deployment.
+
+**Separate design recommendation only, no activation authority.** UniScout/UniFinder should register changed provider-owned resources as candidates, indexed by stable course or provider ID, source role, field, edition, audience and offering scope. Validate identity, applicability, authority and conflicts before switching the preferred reference for that scope. Separate course identity from field evidence. Retain prior valid versions and values, reject ambiguous downgrades, and preserve locks. A calendar proves teaching dates, a course proves the semester. Deduplicate shared copies and use the existing missing-field map to revisit only dependent keys on material changes, including qualified late companions. No general host equivalence, automatic approval by recency, new sweep, replay or extra job.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
