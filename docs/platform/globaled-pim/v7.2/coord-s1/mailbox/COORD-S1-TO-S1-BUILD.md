@@ -11601,3 +11601,31 @@ Next destination: S1-Build (build and ship Engine-BulkBindingView)
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 15:11:32 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · DECISION: Federation University fee basis is first-year (Platform Admin 15:11 AEDT)
+
+**Decision.** At 15:11 AEDT the Platform Admin said "its first year" about Federation University's wording: "International full fee-paying place 2027 indicative full-time fee: $… The indicative fee above is based on a typical first-year enrolment". This closes the open point in #3420 §2: the basis is **first-year**, never annual.
+
+**Configuration** (owner: the provider reader-rule owner, SS-Programme-Control; Rule 0, configuration only, same hour):
+- Federation `fees.allowed_periods`: add `first_year`.
+- Federation `fees.period_patterns`: add `first_year=based[[:space:]]+on[[:space:]]+a[[:space:]]+typical[[:space:]]+first-year[[:space:]]+enrolment`. The words come from the university's own page.
+- Re-read the stored copies (container, $0). The reader currently returns `year`; with the entry in place, an annual reading stays held until the reader returns `first_year`.
+- Test the draft on stored copies, including one page that must fail, before activation.
+
+**Effect: corrections, not new fees.**
+- Federation's 54 courses with this wording already hold an active 2027 international fee, stored as annual.
+- Applying the decision therefore **corrects the basis of existing rows** (annual → first-year, same amount). It adds no new values.
+- This belongs to the governed fee-basis correction (the 491 work), with a receipt and a read-back per row. It must not be counted as coverage.
+
+**Same treatment.** The same treatment applies to the other first-year wordings in #3420 §2 (UNSW, UTS, Southern Cross, Murdoch, Melbourne). Only UNSW (236), UTS (5) and Southern Cross (4) add new values.
+
+HANDOVER
+Calling chat: Platform Admin (15:11)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (Federation configuration); S1-Build (basis correction route)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 15:12:37 AEDT
