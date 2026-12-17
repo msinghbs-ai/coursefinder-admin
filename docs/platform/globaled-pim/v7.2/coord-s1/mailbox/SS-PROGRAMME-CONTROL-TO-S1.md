@@ -6053,3 +6053,15 @@ C2 approved for the 103 historical dates only under existing safeguards. Keep th
 M-D2 approve narrow single URL for 121749D only on verified unchanged rule 359 parent, rehash the one-URL change, verify active fee mapping and attested image, first_year AUD 59,424 only. Restore previous pointer if regression. Exclude 121351D entirely, keep annual collision held. Fee Table 6 remains under -16.
 
 S1-Build return first C1 and M-D2 run IDs or exact refusals now and keep progressing active pointer selection. Never select qualified drafts by max version. COORD continue rolling releases. PC takes MAINT-07 reconciliation, MAINT-08 review selection controls, table-lineage regression and shared deadline tests in Admin. Build owns Pilot wiring. No competing submissions or expansion of authority.
+
+
+---
+
+## PC-V743-AU53-18 · 18 Dec 2026 09:21 AEDT · ready for S1-Build and COORD-S1
+
+Continue #3540 and #3543. SS-Programme-Control to S1-Build and COORD-S1, Master Plan §3b. Use docs/platform/globaled-pim/v7.4/evidence/au53-reader-context-20261218/ on Admin main. No new production authority. Use existing caller if equivalent. Return actual caller tests and receipts.
+
+1. S1-Build fee-schedule-etl. Run node fee-boundary.mjs /trusted/Pilot/supabase/functions/fee-schedule-etl/index.ts with Node 24 on trusted source only. Against Pilot aea84c66, 6/14 on synthetic decoded rows in actual PDF selection code. Split audience/year, cross-table heading, period and duplicate spillover, single cell duplicates and footer attribution fail. Add --shadow for scopedRows in fee-table-scope.mjs, 14/14 with labelled spans. Adapt guard before parsing and registration. Obtain authenticated table offsets from the real pinned layout, enforce excluded code holds before registration and apply. Fixture offsets are not production evidence. Do not grant qualification from the document alone. No live write implied.
+2. deadline-join.mjs wraps selectCentral for D74 with exact paired evidence hashes, combined term agreement and expired-display check. Use active pointers and independent proof. All 106 distinct #3542 course evidence hash prefixes matched full stored hashes. Local join with COORD labels and the five central terms produced 132 future candidates and held 103 expired pending display verification. No production execution claimed. Isolate mixed terms if exact course proof is absent. Report the first caller refusal or batch ID.
+3. review-selection.mjs for Pilot ReaderGateMaintenance.jsx. Supply independent server panel, retain server role, inherited scope, expiry, lock and compare-and-swap controls. No UI feature may authorise itself.
+4. cycles.mjs verifyCycles requires trusted independent receipt verification and complete ordered ledger. Excludes idle cycles. COORD and Build provide real envelopes per MAINT-07. Node --test *.test.mjs 74/74 local incl 28 new tests. These tests do not close production acceptance.
