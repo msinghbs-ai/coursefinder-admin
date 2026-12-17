@@ -61,7 +61,7 @@ ca768ac4-af78-4fef-b10d-3fad39fdb005,0101669,Master of Business Administration,F
 860e23bb-c7fa-498d-879f-192cb1da808a,014791D,Bachelor of Science (Degree with Honours),True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
 24d4672d-a718-4197-9b02-08c413e4ca39,014798G,Bachelor of Commerce (Degree with Honours),True,READER_NO_MATCH,how-to-apply page never captured
 7a844cfd-8feb-4315-9105-ec2a5ea544e9,020358D,Master of Public Health,True,READER_NO_MATCH,how-to-apply page never captured
-cde37ebf-c7aa-47cd-a5b2-76a3b1d7ab75,020385A,Master of Public Policy and Management,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+cde37ebf-c7aa-47cd-a5b2-76a3b1d7ab75,020385A,Master of Public Policy and Management,True,VIEW_FAILS_ON_HOST,"QUALIFIED (COORD): 2027-07-26 Semester 2 only; 05ae681b sha 2a114ce7515a0eeb, own CRICOS, ""Mid-Year 2027 (July intake)""; Semester 1 HELD: header March vs key dates ""Start year 2027 (February intake)""; D74 held OFFICIAL_COURSE_BINDING_MISSING -> Engine-ProviderEvidenceRebindIdentity"
 e22ce468-064a-4b49-bbf7-22cfcda0e3b3,023185G,Graduate Diploma in Arts (Advanced),True,CAPTURE_INTL_MARKER_MISSING,international page: July 2027 only for some specialisations (exclusion note)
 7c2fa5f9-a363-4f72-ada6-f20590de7821,023203K,Master of Information Systems,False,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
 b7a5f7dc-94fe-44b9-9533-0641b6cc19ed,024749A,Graduate Diploma in Information Systems,False,,no official course link (link field first)
@@ -283,7 +283,7 @@ acea9463-4b79-4dcd-8033-da73f89b3e3e,075490A,Bachelor of Fine Arts,False,READER_
 b7146045-9576-476f-83a3-04cd51340561,065142D,Master of Engineering,False,READER_NO_MATCH,identity conflict: international page prints another CRICOS (054325K)
 75baa499-9631-493c-9b4d-31e21d66d5b1,094862J,Graduate Diploma in Orchestral Studies,False,,no official course link (link field first)
 aade6b94-8f55-4005-b110-c5d545fb4ee9,105519G,Master of Urban Planning / Master of Urban Design,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
-dec81cf4-b5a6-40a1-916f-7f49ae93d191,065396D,Master of Economics,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
+dec81cf4-b5a6-40a1-916f-7f49ae93d191,065396D,Master of Economics,True,VIEW_FAILS_ON_HOST,"QUALIFIED (COORD 19:15): 2027-03-01 Semester 1; international how-to-apply 1eee3738 sha a37fcca0b27853fd, own CRICOS printed, ""Start-year (March 2027 intake)""; D74 held OFFICIAL_COURSE_BINDING_MISSING (link is 2026 Handbook) -> Engine-ProviderEvidenceRebindIdentity"
 ae028385-9a8a-43b1-a299-b47af94ff8f3,002127B,Master of Education,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
 f9692ae9-9e11-49a5-bda7-c0bfa62a7f58,002143B,Bachelor of Commerce,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
 23ecb16d-ea9e-4ec1-bd73-bdacff9ddd10,002153M,Bachelor of Science,True,READER_NO_MATCH,how-to-apply stored only in domestic view (international view not captured)
@@ -333,7 +333,7 @@ a313a667-4166-4c35-80aa-ffdfd45e531a,061966G,Master of Philosophy - Agricultural
 62cbe676-10e7-4f42-981a-09bc3098c2ef,061967F,Master of Philosophy - Law,True,CAPTURE_INTL_MARKER_MISSING,how-to-apply stored only in domestic view (international view not captured)
 4fc073f0-4255-4c44-a2b5-38ea438f2409,061968E,Master of Philosophy - Victorian College of Arts,False,,no official course link (link field first)
 76339427-bad5-499f-94f0-3b158b6ff057,075314F,Graduate Diploma in Human Rights Law,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
-f8d0dd8d-e6ec-4b64-b5b4-8bcd24a2fbc3,075316D,Graduate Diploma in Communications Law,False,READER_NO_MATCH,"QUALIFIED: July 2027 -> 2027-07-26 (S2); title identity, no printed CRICOS"
+f8d0dd8d-e6ec-4b64-b5b4-8bcd24a2fbc3,075316D,Graduate Diploma in Communications Law,False,READER_NO_MATCH,HELD (correction): page says not available to international students who require a student visa (subclass 500); no CRICOS printed
 7248c13e-9528-4f6d-a256-728d15b5b909,075317C,Graduate Diploma in International Economic Law,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
 bb95a1dc-beb5-4466-b807-ef672feec49c,075318B,Graduate Diploma in Sports Law,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
 90915116-039b-4c16-a5b4-20793cec69d7,075319A,Graduate Diploma in Legal Studies,True,VIEW_FAILS_ON_HOST,how-to-apply page never captured
