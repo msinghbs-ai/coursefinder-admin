@@ -1,0 +1,62 @@
+{
+ "draft_id": "COORD-S1-D1-MEL-DEADLINE-PHRASE",
+ "assignment": "PC-V743-AU53-01",
+ "author": "COORD-S1",
+ "state": "draft (no live effect; not written to pipeline.reader_rules)",
+ "scope": {
+  "level": "provider",
+  "provider_id": "de6d32b0-f91b-4dd0-a3da-a542f1aba5f2",
+  "cricos_provider": "00116K",
+  "field": "intakes",
+  "rule_key": "deadline_due_phrases",
+  "year": 2027
+ },
+ "parent": {
+  "reader_rules_id": 358,
+  "value": [
+   "applications? due"
+  ]
+ },
+ "proposed_value": [
+  "applications? due",
+  "applications close"
+ ],
+ "reason": "Seven COORD-qualified July 2027 deadlines (#3482) print 'applications close' instead of 'applications due'; under the active rule they fall to the legacy branch and D74 holds them DEADLINE_TOO_FAR_BEFORE_START.",
+ "operation": "append one phrase to an existing registered key (supported operation; no new operator)",
+ "comparison_stored_lines": {
+  "qualified_keys_unchanged": 58,
+  "qualified_keys_newly_read": 8,
+  "late_window_holds_still_unread": 5,
+  "yearless_negative_controls_still_unread": 36
+ },
+ "comparison_stored_pages": {
+  "pages": 274,
+  "rows_before": 161,
+  "rows_after": 183,
+  "pages_changed": 13,
+  "rows_removed": 0,
+  "rows_added_on_non_international_pages": 0,
+  "expected_holds_after": "9 'February 2027' rounds have no active February 2027 intake: D74 must hold them DEADLINE_INTAKE_NOT_HELD (never bound to March); 4 courses already filled stay FIELD_ALREADY_FILLED; 020385A stays OFFICIAL_COURSE_BINDING_MISSING"
+ },
+ "positive_keys": [
+  "031145D July 2027 -> 2027-05-31",
+  "049598E July 2027 -> 2027-05-31",
+  "061634E July 2027 -> 2027-05-31",
+  "068099M July 2027 -> 2027-05-31",
+  "073305A July 2027 -> 2027-05-31",
+  "085102B July 2027 -> 2027-05-31",
+  "096334F July 2027 -> 2027-05-31"
+ ],
+ "excluded": [
+  "020385A (binding held)",
+  "5 late-window March rows",
+  "all 36 year-less lines"
+ ],
+ "dependencies": [
+  "s2001 migration 20261217180500 installed (not installed at 18 Dec 00:06 AEDT; live head 20261217180400)",
+  "attested reader image (PC #3494)"
+ ],
+ "rollback": "restore reader_rules id 358 value; no automatic reversal of retained data",
+ "review": "SS-Programme-Control independent review required (COORD authored); activation by authorised operator only",
+ "digest_sha256": "2257ff53952aa85f7ab7a45db9a340b0979a56ca1383639c8a433e184f829797"
+}

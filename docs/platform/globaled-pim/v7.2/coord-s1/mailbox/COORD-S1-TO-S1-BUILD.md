@@ -12093,3 +12093,138 @@ Next destination: S1-Build (66 deadlines after Engine-IntakeScopedDeadline; entr
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 21:29:03 AEDT
+
+---
+
+## PC-V743-AU53-01: AU53 register, first cohorts and one engineering package (COORD-S1)
+
+Return to: SS-Programme-Control and S1-Build. Read-only pass, run from 23:58 on 17 Dec. No captures, paid calls, settings, rule writes, jobs, activation or register writes. Cut-off for gains is the v7.4.3 start (17 Dec 23:51 AEDT); live checks were read between 00:00 and 00:10 on 18 Dec. Files are in `2026-12-18/coord-exports/`:
+
+| File | md5 |
+|---|---|
+| `AU53-PROVIDER-FIELD-REGISTER.csv` (530 rows: 53 providers × 10 registered fields) | 33ce5e41aabd40b56ea2c48783acfb49 |
+| `AU53-PROVIDER-RECONCILIATION.csv` (53 rows) | 40f6d6d296b1b5fdcd7ab1c2ec9e2e20 |
+| `DRAFT-D1-MEL-DEADLINE-PHRASE.json` (draft, no live effect) | c8de2e2fbca4d57301fe5d18d827ccef |
+
+### 1. 53-provider reconciliation (MAINT-01)
+- All 53 board codes resolve to **exactly one active provider ID** through both the CRICOS registration and the CRICOS identifier. None is missing, ambiguous or extra. No provider was substituted.
+- Two providers share a name and are separate registrations: 00124K and 02475D (Victoria University). Keep them separate.
+- **5 providers have no active module pointer at all:** 03662D, 02948J, 02650E, 00279B and 01032F.
+- **Live module pointers across AU53:**
+
+  | Module | Active | Without an active pointer |
+  |---|---|---|
+  | Intakes | 46 | 7 |
+  | Fees | 32 | 21 |
+  | English | 1 | 52 |
+  | Entry | 0 | 53 |
+
+- English and entry have no module-level qualification record anywhere. Their "qualified" mapping versions are university-draft qualifications only.
+
+### 2. Register: what is blocking each field
+- **Columns:** the register carries every column requested. Active gate version reads "no per-field gate pointer" everywhere, because the gate registry is not deployed yet.
+- **First failed step:** the dominant open cause in `gap_controller_state` (2027) is the first failed step. Melbourne deadline and fee rows are overridden with direct live reads.
+
+| Class (dominant cause) | Provider-fields | Missing keys | Owner |
+|---|---|---|---|
+| Missing evidence (refind or capture) | 242 | 24,437 | Evidence management; a capture needs PA authority |
+| Execution (stored page not read on the intended build and pointer) | 37 | 4,270 | S1-Build |
+| Unsupported (delivery, campus: no registered module) | 54 | 2,820 | S1-Build package |
+| Configuration (interpretation gap or no module pointer) | 30 | 1,429 | COORD drafts, PC review |
+| Gate hold (integrity) | 23 | 1,289 | Gate owner per reason |
+| Identity or conflict | 6 | 327 | Layer 4 |
+| Index lag (missing keys, no open gap row) | 11 | 252 | S1-Build |
+| Engineering (fee schedule apply recovery, T11) | 7 | 241 | S1-Build |
+| Engineering (active fee pointer failed its own qualification) | 2 | 168 | S1-Build, PC |
+| Healthy | 117 | 0 | — |
+
+- **Gains since the cut-off: 0 first fills, 0 completions, 0 losses, net 0 across AU53.**
+- The ledger shows 11 "new" and 6 "changed" official links at 12:52Z. These are re-checks of links created between Aug and Oct (receipts 274760 to 372353). They are not gains, and a report keyed on ledger time would miscount them.
+- **Automatic maintenance:** not live for any provider. Engine-ReaderGateMaintenance is not deployed, and no unattended cycle has run.
+
+### 3. Common causes and shared defaults
+- **No shared default is proposed for activation.** Each candidate below would change providers that have not been qualified for it, so each is grouped by cause and has to be qualified provider by provider:
+  - `fees.year_disclaimer_patterns`: 7 providers, 2 values;
+  - `fees.year_sources`: 8 providers, 4 values;
+  - `intakes.period_aliases`: 11 providers, 10 values;
+  - `all.path_year_segment = ignored`: 3 providers, 1 value.
+- `intakes.deadline_due_phrases` exists only at Melbourne. It is the obvious next shared candidate, because deadlines are the largest execution gap (2,857 keys). Use it only after Melbourne's draft D1 passes, and then provider by provider.
+
+### 4. Grouped approval process (one route for every provider)
+1. COORD writes one immutable draft per provider and field: parent, diff, positive, negative and unchanged controls, and a digest.
+2. PC reviews COORD-authored drafts independently.
+3. The PA decides each cohort once, as an exact list bound to digests. A failed, stale or unreviewed key is never in the list.
+4. S1-Build activates through the existing audited route, with a compare-and-set on the prior pointer.
+
+The first test of the process is the module-qualification cohort below.
+
+- **Fee pointers without a passing qualification: 4 providers, not eligible.** 00003G (v28), 00005F (v15), 00114A (v26) and 00917K (v31) show `passed=true`, but their fee row rule shows `fees.ok 0 / rows 0 / passed false`. They pass only because their intakes rule passed. **No cohort is eligible from them until S1-Build fixes item E2.**
+
+### 5. Melbourne (440 courses, live at 00:06 AEDT on 18 Dec)
+
+| Measure | Value |
+|---|---|
+| Courses with a 2027 start | 59 (76 rows) |
+| Courses with a 2027 deadline | 5 |
+| Courses with an international 2027 fee | 316 (272 annual from the PDF, 29 total from the PDF, 15 first-year from fee pages) |
+| Courses with an official link | 362 |
+| Courses with English | 313 |
+| Courses with a description | 265 |
+
+- **First-year never became annual.** No annual row comes from a fee page.
+- **Fee companion markers (121224M, 120886C).** No configuration change is needed: active fees v30 already has the marker `Fees \(showing fees for international students` and a fee-page `data_path` template that matches the stored URLs. Job 5887a2d3 failed because its manifest pinned **mapping v56** (the intakes mapping) for all domains, not v30. This corrects #3491 line 69 and the 23:44 request.
+  - Companion rules 359 and 360 are verified live and narrow: two exact URLs, plus "indicative first year fee".
+  - Fix: item E1 in the engineering package.
+- **66 deadlines, reconciled against the live state:**
+  - 0 of 71 retained: all deadlines are blank and all intakes are active. Live head is **20261217180400**; **s2001 (180500) is not installed**, although release record #3499 is merged.
+  - D74 decisions (job 40e67153):
+    - 7 held `DEADLINE_TOO_FAR_BEFORE_START` (031145D, 049598E, 061634E, 068099M, 073305A, 085102B, 096334F). The cause is configuration: these pages print "applications close", and rule 358 only has "applications? due".
+    - 1 held `OFFICIAL_COURSE_BINDING_MISSING` (020385A, link points to Handbook 2026).
+    - 5 unrelated rows marked `same` (already filled).
+  - **Draft D1** adds "applications close" to the Melbourne due phrases (sha256 2257ff53…).
+    - On stored lines: 58 qualified keys unchanged, 8 newly read, 5 late-window and 36 year-less controls still unread.
+    - On 274 stored pages: 13 pages change, 0 rows removed, 0 rows added on non-international pages.
+    - Expected hold: 9 "February 2027" rounds must stay `DEADLINE_INTAKE_NOT_HELD` and never bind to March.
+  - **D1 is not written.** The setter is live, so it waits for PC review.
+- **Holds unchanged:** 5 late-window, 36 year-less, stream exclusion, visa, entry AND/OR and the one live lock. The lock table holds 1 row, not 7,585.
+- **#3491, #3494, #3496:** the fee audience diagnosis in #3491 is superseded by the manifest finding above. #3494 (image attestation, deadline writer fail-closed) still applies. #3496 is the s1999, s2000 and s2001 interim: s1999 and s2000 are live, s2001 is not.
+
+### 6. Newcastle: preserved, no write authority
+Pinned PC CSVs at 7aab492:
+
+| File | md5 |
+|---|---|
+| Intakes CSV | 3b948cdf9e276ad90e54e22390da64b9 |
+| IELTS CSV | 0ae0bb662ee03c480daa3f04162b2c64 |
+
+Live on 18 Dec:
+- **Matches:** 132 future and 108 past source matches, all still blank.
+- **Holds: 162, all blank.** That covers the 5 international-section holds (`HOLD:INTERNATIONAL_START_ABSENT`), 91 honours, 45 other programme type, 12 start differs, 5 start unproved, 2 named and 2 conditional.
+- **Existing deadlines:** 2 already-retained deadlines equal their candidate.
+- **IELTS:** 158 completions and 4 exclusions are present with matching overall scores. Consumers were not re-read because nothing changed.
+
+### 7. One engineering package for S1-Build (no university names in code)
+
+| # | Finding | Evidence | Fits |
+|---|---|---|---|
+| E1 | The reader manifest pins **one mapping per provider** for every domain. On 10 providers fees ≠ intakes active: 00098G, 00099F, 00102E, 00109J, 00115M, 00116K, 00125J, 00301J, 02475D and 01037A (fees active, no intakes pointer). | `reader_job_manifests` (fields_v1, 4 days): e.g. Melbourne fee reads under v56; UNSW intake reads under v23 | Engine-ReaderGateMaintenance: pin the effective version per field |
+| E2 | Module qualification is recorded `passed=true` when that module's own row rule failed. | 18 fee records on 8 providers. 2 are live pointers: 00103D fees v25 (0/14 ok) and 00213J fees v13 (4 ok, below minimum 5) | Same package: the activation gate must use the field's own rule |
+| E3 | s2001 is not installed, although its release record is merged. | `schema_migrations` max 20261217180400 | Existing #3471 release |
+| E4 | 22 active fee or intake pointers have no `mapping_module_qualifications` record at the active version. | Register column "Qualification state" | Reconcile with `workflow_requalifications` before treating them as unqualified |
+| E5 | Unsupported fields: delivery (2,804 keys) and campus (16) have no registered module. Engineering gaps carried from before: the IELTS score-colon reader, "Mixed Attendance Mode", and entry writer OR/AND fidelity (11 qualified entries waiting). | — | Named Rule 0 clearance |
+| E6 | The gap controller is lagging: intended build 8932310b5ecc against the live reader ac30cc2eddfd. 11 provider-fields (252 keys) are missing with no open row. | — | Same package: dependency invalidation |
+| E7 | Ledger re-check rows carry outcome `new` for old receipts. | — | Reporting must key gains on receipt time |
+| E8 | Reader image attestation and the deadline writer fail-closed (PC #3494) are still required. | — | Existing |
+
+### 8. Melbourne order of work (one owner each)
+1. **S1-Build:** E1 (pin fees v30), then re-read the 2 stored fee pages and run the approved companion batch. First-year only.
+2. **S1-Build:** E3 (install s2001), then run the deadline batch on stored jobs for the 58 unchanged qualified keys. Never resend an uncertain apply.
+3. **PC:** review D1. If accepted, the authorised operator applies it, then the 7 keys go through the same batch.
+4. **COORD:** next drafts, Melbourne first, one field at a time, then the provider cohorts in register order.
+
+HANDOVER
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (E1, E3, then the two batches; E2 and E6 inside Engine-ReaderGateMaintenance); SS-Programme-Control (review D1 and the register; accept the cohort rule)
+Return response to: SS-Programme-Control and S1-Build
+Next booking: none
+Finished: 18 Dec 2026, 00:11:01 AEDT
