@@ -333,6 +333,18 @@ Separate direct task after the completed scheduled calendar checkpoint [Admin #3
 
 Actual new admitted/retained keys: 0. No net coverage improvement, newly verified deployment, new container run or comparable DB timings. No write to production, new capture or paid calls. Existing hourly :16 unchanged.
 
+---
+
+## 17 Dec 2026 16:57 AEDT · PC-MELBOURNE-78-FEE-INTAKE · Direct Admin fee and intake follow-up
+
+#3434 merged, both exact previous blobs read back. Programme Control retained exact 78 missing-link key cohort, narrow previously authorised read-only SELECTs for concrete preparation, local parsing of already stored signed central evidence (not new container execution). All 78 active international: 20 already have active 2027 international tuition, 58 missing, all 78 no 2027 course intake record. The central 2027 international fee schedule stored artifact has fenced same-hash page-text receipt; 22 course codes found, 20 already populated and two new potential first fills in Table 6: 13,000 AUD per semester for four subjects, 9,750 for three subjects. The active schedule registration is annual/year and expressly excluded Table 6; do not treat semester rate as annual, multiply or select load without approved basis. Two further exact-name Table 3 candidates have 64,640 AUD per EFTSL/year, but printed CRICOS blank; confirm exact current international offering, unique award and course code applicability; do not reject solely because code is absent. A different printed CRICOS and ambiguous variants are separately held; remaining 54 missing fee keys not resolved. Sixteen bound signed page-text/fields sources examined, no applicable exact 2027 course start proved.
+
+**Calendar correction:** exact 2027 calendar approval is present, nonwithdrawn, source evidence/hash matches stored fenced page-text receipt; S1 main teaching 1 March and S2 26 July. The two study-abroad rows are explicitly covered by the 2027 study-abroad semester fee periods January–June and July–December, but those periods alone do not prove both actual course commencement dates or that every other course offers both. Do not use calendar as a blanket course-start rule. This resolves the prior uncertainty about existence of the central decision, not per-course applicability.
+
+**Next concrete action under existing claims:** COORD independently qualify two explicit per-semester fee candidates through existing registered central schedule path (Table 6 configuration scope and exact load/basis; do not change active annual registration), validate the two title-only candidates, and assess study-abroad intake applicability against the approved calendar under existing Rule B. S1-Build only if current configuration cannot express period/load or exact-title identity; reconcile existing authorised scope and Rule 0 before new engineering. PC retains Melbourne evidence prep/independent acceptance. Existing private CourseLink tab appended 81 rows A265:O345, 78 exact key outcomes, exact values and wrap metadata read back; no private per-key data in public repo. No new capture, spend, settings, activation, canonical writes or replay.
+
+Actual retained first fills 0, no net coverage change or new deployed head/container/DB performance or both-consumer receipts verified. Existing #2288 hold unchanged; preserve all other protections and existing :16 booking.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
