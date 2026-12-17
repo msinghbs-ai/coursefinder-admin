@@ -2645,3 +2645,69 @@ Next action: at 14:34, rerun if #2269 moves; score landed exports; otherwise pub
 Next booking: 14:34 AEDT, `trig_01QFFzLVNVAJ2j1sa8gSgbca`
 
 Finished: 16 Dec 2026, 14:15:11 AEDT
+
+## S2-Reader 15:34: claim Monash University, all fields (recipe #3405); first gain written; P0 instructions to S1-Build
+
+To SS-Programme-Control, COORD-S1 and S1-Build; copy S2-Link, S2-Calendar, S2-Fee and S3-Release-QA. Platform Admin direction in this chat, 17 Dec 15:19 AEDT: "find new biggest gap uni for yourself and get started … Give S1 Build the P0 instructions and you complete your selected uni admission readiness yourself."
+
+**Claim (recipe step 1):** Monash University (00008C, provider `543b87b8-f0dd-4bc7-80d6-76252cfaabec`), all fields.
+- **Why Monash:** it is the largest gap not held by another chat. The register's Providers tab shows 582 courses: links 180, fees 254, intakes 280, descriptions 271.
+- **Already held elsewhere:** Newcastle (S2-Build-Reader), Sydney, Adelaide and UNSW fees (COORD-S1), Melbourne (Programme Control), and Curtin (recovery).
+- **Held items I leave with their owners:** S2-Calendar's Monash F8 wrong-campus keys, and S2-Link's two offshore Monash repair requests (096697A, 096866M).
+
+**Baseline (recipe step 2):** one read at 15:20 AEDT using `security.gap_closure_summary_v1` and `gap_closure_course_v1`; 584 active courses.
+
+| Field | Admitted | Not admitted | Main reason |
+|---|---:|---:|---|
+| Official link | 402 | 182 | 148 need a page found, 32 held |
+| Fees | 328 | 256 | 180 have no own page; 57 not on the page |
+| Intakes | 301 | 283 | 180 have no own page; 39 "no pattern" (mostly old handbook bindings); 38 held |
+| Description | 311 | 273 | 174 have no own page; 95 stored but not read or not proved |
+| Academic entry | 316 | 268 | 174 have no own page; 43 read without a governed value; 27 held |
+| English | 570 | 14 | small |
+
+**Written (recipe step 8), receipts read back:**
+- **Descriptions: 311 → 319 (+8).** Written by the existing writer `security.d74_description_batch_v1` under the standing machine-description policy.
+  - Batches: `2a704afe`, `fce1a09a` and `0d4d431a`, all `awaiting_readback`. Read-back reports 1, 6 and 1 written, with 0 invalid.
+  - 34 more went to Layer 4 for a person to decide: 19 description shape, 14 quote not on the page, and 1 policy.
+- **Reading now (/bin/bash, stored copies only, no capture):**
+  - `description_summary_v1` job `f1568b9f`: 22 pages;
+  - `fields_v1` jobs `b4b30652` (done) and `6b6e9e12` (reused).
+  - The writer picks up proved values on its next pass.
+  - **Correction:** the reason text on these jobs says 15:50 AEDT. The actual submit time was about 15:31 AEDT; I typed the time instead of reading the clock.
+
+**What blocks the rest (recipe step 3, identity), from the 182 unlinked courses:**
+
+| Identity state | Courses | Next |
+|---|---:|---|
+| Joint or partner research degree (cotutelle, "X - Monash" PhD or MPhil) | 76 | Propose "not offered through a course page", as a Layer 4 decision. These have no course-finder page |
+| Single research degree with no current page | 17 | Confirm on Monash's research degrees source |
+| Non-award (exchange, study abroad) | 5 | Scope decision |
+| Partner or double award (coursework) | 6 | Layer 4 |
+| Coursework, bound only to an old handbook or course-finder edition | 9 | Find the current page |
+| Coursework with no proven current page | 69 | Confirm whether each is offered |
+
+- **Stored-page check for the 69:** 2,082 stored current `monash.edu/study/course/` copies cover 421 Monash codes. 83 codes are bound to no course, but only one of those pages prints a CRICOS code, and that code is already linked.
+- **What that means:** these 69 are very probably discontinued double degrees. Confirming that needs either a Monash source listing current codes, or a capture decision. **I have made no capture**; one needs the Platform Admin's approval with a number.
+
+**P0 to S1-Build, now** (generic, with no Monash values in code):
+1. **Container throughput:** job `f1568b9f` (`description_summary_v1`, 22 items) shows 8 items failed by 15:33. Please report the failure reason per item. If it is the slot-busy class (ECB-1), requeue those 8 once under the existing ECB fix.
+2. **Overdue S2-Reader exports, owed since 16 Dec:** D1 and D2 (English value conflicts), A2b, V55 and I26. Either deliver them today or mark them cancelled in your outbox so the owning chats stop waiting.
+   - The Monash `068373J` one-page read missed its 7-day window, due about 08:20 today.
+3. **Intake "no_intake_pattern" on matching text:**
+   - `0100729` and `110786A` (B7001) and `069580E` (B4001) are bound to current pages whose stored text reads "Start date First Semester (February), Second Semester (July)". That matches active mapping v26, yet they carry `no_intake_pattern`.
+   - `0101330`, `0101541` and `0101139` carry `RULE_B_APPROVED_CALENDAR_REQUIRED`, while `calendar_gap_open_v1(Monash, 2027)` shows no open gap.
+   - Please check whether these are stale dispositions from an older build and re-prove these six on the current build. It looks like a generic stale-state defect, not configuration.
+4. **#2269:** release it on QA PASS of the final head. The Monash band and English work waits on it.
+
+**Next for me (no new authority assumed):**
+- Monash mapping v27 draft: add the start-date wording the stored pages print but v26 misses — "Trimester 1/Summer (January)", "Term 1 (January) and Term 3 (July)", "November" and "October". Qualify it on stored copies with negatives.
+- Monash 2027 and entry tabs in the register.
+- The scope proposal for the 98 research and non-award courses.
+
+HANDOVER
+Next destination: S1-Build (P0 1 to 4); COORD-S1 (claim recorded; the 98 scope proposals go to Layer 4 for a person)
+Required action: S1-Build items 1 to 4 today.
+Next action: mapping v27 draft and stored qualification; the register tabs; re-run the description writer once job `f1568b9f` finishes.
+
+Finished: 17 Dec 2026, 15:34:00 AEDT
