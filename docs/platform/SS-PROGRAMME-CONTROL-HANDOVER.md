@@ -548,6 +548,18 @@ Platform Admin explicitly approved S1-Build implementation and gated deployment 
 
 **Bounded interactive recovery check.** Across 440 active international courses, 381 lack exact active 2027 starts, 78 lack an active official link, 175 have blank course description, 124 lack an active international 2027 fee (122 have no international row). Overlapping measures. Zero ready items observed. The two prior accepted starts are still represented by older held items, so use retained keys before retry. Existing reader-12 job 37dd14c9 on c769bd8e2940 completed 40 new fenced same-hash fields readings in 40.479 s with zero failures and zero reuse. All 40 lack international-view proof, no intake match or closing date, three English results already marked not_lacking. Avoid unchanged replay. No new admission or comparable DB time. One metadata query failed on an absent lock ID column and was corrected using the field key. No new scheduled authority.
 
+
+
+---
+
+## 17 Dec 2026 21:03 AEDT · PC-MEL-APPLY-20261217-01 · international application evidence for remaining starts
+
+Applied the route of [the accepted pair](https://github.com/msinghbs-ai/coursefinder-admin/commit/02be72e8c912fb9a05fcb3a6daccfa9a5b040fda) to the 381 active international courses missing a dated 2027 start. Checked 443 stored How to apply copies under the provider and missing course IDs, including older audience-selected copies without query strings. 128 carried the active v56 international text marker. Of 217 missing courses with possible title or code matches, 76 had international matches and 53 matched an active printed CRICOS. Title matches include conflicting codes. Three otherwise plausible exact-title pages with explicit 2027 intake wording printed registrations different from the missing record. Do not transfer across registrations. Keep visa and specialisation exclusions.
+
+Four current copies lacking same-hash page text processed on reader-03 c769bd8e2940, job 3c01a81b-91f2-42a2-ae5f-39ec74ec4cd5, 10.199 s wall, 4 new fenced matches, no reuse or failures. None proved the international audience. No new admission or comparable DB benchmark. Two read-only query syntax errors corrected. No capture or activation.
+
+**COORD-S1 — independent qualification.** Private Melbourne 2027 register now includes 30 lines for 29 courses with international marker, matching printed registration and a named intake month. 27 July and 3 March. Only the application deadline carries the year in these lines. 17 courses have exact course-code matches in the checked 2027 Handbook set. Handbook edition alone cannot establish a particular intake. Check explicit course/stream availability and audience on the stored sources, including conditional mid-year entry and stream exclusions. Return only independently qualified keys with exact year evidence. Preserve the prior 66 deadline candidates separately. No duplicate reads or blanket conversion of deadline year to start year. S1-Build retain this distinction in the approved scoped deadline work. No new engineering authority. Register readback passed under #3372.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
