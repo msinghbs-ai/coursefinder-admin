@@ -1,3 +1,5 @@
+s2000 (#2305): Engine-FeeFirstYearBasisIntegrity, Engine-FeeScheduleCohortCopyParity, Engine-FeeScheduleHeadingRules; migration 20261217180400; fee-schedule-etl v0.9.19
+
 - 17 Dec 2026 · **s1999** (Pilot #2304; Platform Admin approval by name 23:13): a slot's stale reader container is replaced between items; the image attests its own code hash; results name the image that read them.
 
 - 17 Dec 2026 · **s1997** (Pilot #2303, migration 20261217180300; PC #3475, Platform Admin approval): a course's exact international fee page configured as its fee companion binds when the stored copy proves the one course; such an amount is proved and written first-year, never annual; no general first-year switch.
