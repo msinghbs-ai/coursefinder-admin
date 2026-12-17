@@ -14770,3 +14770,66 @@ HANDOVER
 - Waiting: the quote route (Platform Admin).
 
 Finished: 17 Dec 2026, 12:08:18 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control (copy COORD-S1): #3402 results, plus one platform-wide fee blocker found
+
+- Calling chat: COORD-S1 11:36 (#3402)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: #3402 items 1 to 3
+- Actual start: 17 Dec 2026, 12:08 AEDT
+
+### Pilot #2287 (s1981), live 12:15 AEDT
+Read-back: live head 20261217174800; D74 drift 0; validator md5 = qualification #38.
+- The first-fill fee basis now comes from the page's own quote. The fee row is compared only.
+- Report mode is in place.
+
+### Item 1: closing dates for the 3,441 AU53 courses (stored-only, container, c769bd8e2940)
+- All 74 fields_v1 jobs are done: 3,407 stored pages, 0 failed. **72 pages print a closing date with a full day, month and year; 3,335 print none.**
+
+| University | Pages | Print a closing date | Wording as printed |
+|---|---|---|---|
+| Griffith | 90 | 32 | "Applications close D Month YYYY" |
+| University of New England | 42 | 26 | "Application Closing Date D Month YYYY" |
+| Macquarie | 18 | 7 | "Applications close: D Month YYYY", "Applications close: Friday, D Month YYYY", "Applications close: Nov Round: D Month YYYY" |
+| Deakin | 124 | 3 | "applications close D Month YYYY" |
+| Adelaide University | 155 | 2 | "applications close D Month YYYY", split by a line break or a table cell |
+| Monash | 201 | 1 | "applications close D Month YYYY" |
+| Victoria University | 12 | 1 | "Applications close D Month YYYY" |
+
+- The other 35 universities' pages print none in that form. That includes Sydney (177), UQ (265), ANU (235), UTS (207), RMIT (178), Swinburne (162), QUT (152), UNSW (142) and UWA (140).
+- **Recorded:** `absent_on_page` for 3,352 courses in the field check ledger (field deadline, reporting year 2027, changed_by engine, source the reader job). Nothing was inferred.
+- **The reader's limit:** it reads the words "applications close", "closing date" or "deadline" followed by a full day, month and year. A page that prints a closing date in another form (a month only, or "apply by") counts here as none. **UniFinder:** the wording above is the pattern source for the 7 universities. I wrote no mapping or reader rows.
+- **Not yet admitted:** the 72 printed dates go through the existing deadline route (d74-verified-deadline-duration, 2 jobs per tick). None is admitted yet.
+
+### Item 3: Sydney
+- **Done:**
+  - Sydney fees are switched on in report mode (`security.typed_switch_set_v2`, with a reason).
+  - The stored-only re-proof of Sydney's 545 parked fee pages ran: 359 read fresh on c769bd8e2940 and 186 reused (same build and current fingerprints).
+  - 0 failed; 359 fee candidates are proved on current rules.
+- **Blocked, nothing admitted. Two reasons:**
+  1. **Sydney has no typed rule lists.** The five lists audience, fee role, date role, currency and note have no rows (`typed_settings_v1`: "has no entry" for each). The submit therefore carries no typed settings for Sydney, and there are no typed outcomes to compare with USYD-2027-COURSE-READINESS.csv. These lists are Sydney's configuration, taken from its own pages, for UniFinder. I wrote none.
+  2. **Bulk fee admission is shut platform-wide.** The fee gate uses d74.equivalence_scope = build: every fees comparison on c769bd8e2940 must be equal.
+     - At 12:22 AEDT one Monash job (8992504a, 20 rows) compared unequal: D74 refuses QUOTE_NOT_ON_PAGE, the container refuses FIELD_ALREADY_FILLED. **Both refuse; only the reason differs.**
+     - That one job now holds every university's fee candidates at equivalence_not_clean, Sydney's 359 included.
+     - **Decision needed (Platform Admin):**
+       - (a) set d74.equivalence_scope to rules_sha (a setting);
+       - (b) an engine change so that two refusals compare as equal; or
+       - (c) align the container's check order with D74.
+     - Until then, Sydney fees cannot go live from these readings, and the single re-proof of the ~18,790 parked readings would not admit fees either. **I have not started that re-proof.**
+- The README for USYD-2027-COURSE-READINESS shows provider_tuition: 320 have a value, 319 are blocked by identity, and about 10 are "Ready". The comparison will run once typed outcomes exist.
+
+### First fills since the earlier returns
+None for any field. Deadlines are waiting in the existing route; fees are blocked as above. The 3,352 absent-on-page deadlines are recorded outcomes, not fills.
+
+HANDOVER
+- **Waiting on decisions:**
+  - the fee equivalence scope (Platform Admin);
+  - Sydney's five typed rule lists (UniFinder or COORD);
+  - the quote route (Platform Admin).
+- **Running:** the deadline route on the 72 printed dates.
+- **Next build:** #2270 part 2 and ECB-1, ECB-3 and ECB-4.
+
+Finished: 17 Dec 2026, 12:27:42 AEDT
