@@ -1,3 +1,5 @@
+- **18 Dec 2026, s2037 (Pilot #2342):** MAINT-03 (admin #3498; PC-V743-AU53-26). Grouped review judges lineage by the module's active start, counts only an exact passed qualification of the draft's own version, and names each row's blocking reason (AU53: 28 drafts, 0 reviewable: 13 not qualified, 7 carried, 4 identical, 3 newer exists, 1 stale).
+
 - **18 Dec 2026, s2036 (Pilot #2341):** AER per-course audience correction (#3664; PC-V743-ACCEPT-1812, -AU53-26 negatives). Markers and edition count only in the entry block's context (`marker_lines=` 0–20, default 0); `boundaries=unique` uses the parser's start and stop predicates. No live rule uses the s2034 roles.
 
 - **18 Dec 2026, s2035 (Pilot #2340):** Engine-EnglishScopedCompanion (Platform Admin approval by name, #3664). `english.companion_pages` (default off): a companion copy binds only for a course in the current authorised English scope, with its active official link, proving that one course; no page text scanned in the database. The shared exact-key setter takes D74 course scopes for english and delivery.
