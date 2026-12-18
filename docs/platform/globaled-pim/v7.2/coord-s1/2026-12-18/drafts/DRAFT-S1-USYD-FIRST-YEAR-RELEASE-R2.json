@@ -1,0 +1,112 @@
+{
+ "draft": "DRAFT-S1-USYD-FIRST-YEAR-RELEASE-R2",
+ "supersedes": "DRAFT-S1-USYD-FIRST-YEAR-RELEASE (sha256 da31e805...; combined registration held by PC #3588/#3590/#3592)",
+ "author": "COORD-S1",
+ "reviewer": "SS-Programme-Control (independent)",
+ "status": "draft for PC review; not set live by COORD; activation only by the authorised operator after Engine-AuthorisedKeyScope is deployed and the scoped registration is qualified on the pinned PDF",
+ "decoded_rows_basis": "rows rebuilt from the stored pdf.js items of the pinned PDF (evidence 7fb14f06, route pdf_tables, sha bb850ce1...) with the ETL's own pdfRows rule: items within 2 y-units share a row, sorted by x, joined with ' | '. Reconstruction, not an ETL run; the operator's signed preview must show the same rows.",
+ "decoded_rows": {
+  "p1": {
+   "2": "2027 Admission | Guide",
+   "5": "FOR INTERNATIONAL STUDENTS | scores published are indicative only. ATAR-equivalent | qualifications and entry scores lis",
+   "11_header": "CRICOS | Duration (full time in years) | Commencing semester(s) | 2027 indicative Year 1 tuition | fee ($AUD)/1.0 EFTSL | English - IELTS Academic | English - T",
+   "12_section": "Architecture, design and planning",
+   "14_108334C": "B Design (Interaction Design) | 108334C | 3 | Feb/Aug | 55,100 | 7.0 (6.0) | 96 (17/19) | "
+  },
+  "p2": {
+   "2_header": "CRICOS | Duration (full time in years) | Commencing semester(s) | 2027 indicative Year 1 tuition | fee ($AUD)/1.0 EFTSL | English - IELTS Academic | English - T",
+   "3_section": "Education and social work",
+   "30_093857C": "B Advanced Computing and B Commerce | 093857C | 5 | Feb/Aug | 63,600 | 7.0 (6.0) | 96 (17/"
+  }
+ },
+ "findings": [
+  "The amount header is printed as two cells. The registration quotes only the currency cell 'fee ($AUD)/1.0 EFTSL', which is one printed cell.",
+  "The document title is split across rows: '2027 Admission | Guide' (p1 row 2) and 'FOR INTERNATIONAL STUDENTS | ...' (p1 row 5). documentAudienceLine tests one row at a time, so the accepted pattern '2027 admission guide\\W+for international students' matches no decoded row. A revised pattern is proposed below (needs PC re-review).",
+  "The same header row is printed on pages 1-4. Under s2021 the first table whose header prints the declared header is chosen and the next identical heading ends it (PC #3588: the second key selects zero). No registration field distinguishes the page-2 table: 'header' is used for HTML schedules only, and printed section labels are not a registration locator."
+ ],
+ "changes": [
+  {
+   "order": 1,
+   "kind": "reader_rule",
+   "field": "fees",
+   "rule_key": "schedule_document_audience_patterns",
+   "provider": "00026A",
+   "new_value": [
+    "^for international students\\b"
+   ],
+   "note": "REVISED. The ETL compiles this key as a JavaScript RegExp with flag i and tests each opening row on its own (documentAudienceLine). Local test on the decoded rows: R1 pattern matches nothing; this pattern matches p1 row 5 only, before the first code row (p1 row 13). No year on the row (s2007)."
+  },
+  {
+   "order": 2,
+   "kind": "reader_rule",
+   "field": "fees",
+   "rule_key": "period_patterns",
+   "parent_rule_id": 306,
+   "parent_md5": "af0f2057aba919d33c5aba0cd31ad72d",
+   "new_value": [
+    "semester=per[[:space:]]+semester",
+    "session=per[[:space:]]+session",
+    "trimester=per[[:space:]]+trimester",
+    "total=indicative[[:space:]]+total[[:space:]]+tuition[[:space:]]+fee",
+    "first_year=indicative[[:space:]]+year[[:space:]]+1[[:space:]]+tuition"
+   ],
+   "note": "unchanged from R1 (PC PASS); matches inside the single cell '2027 indicative Year 1 tuition'"
+  },
+  {
+   "order": 3,
+   "kind": "registration_new_scoped",
+   "schedule_key": "usyd_intl_ug_admission_guide_2027_y1_108334c",
+   "parent_untouched": "usyd_intl_ug_admission_guide_2027 (annual, year, unrestricted 329 keys) is NOT changed",
+   "fields": {
+    "url": "https://www.sydney.edu.au/dam/corporate/documents/study/how-to-apply/international-admission-guide.pdf",
+    "fee_year": 2027,
+    "basis": "first_year",
+    "printed_period": "first_year (through the s2021 setter; base fee_period untouched)",
+    "amount_header_quote": "fee ($AUD)/1.0 EFTSL",
+    "codes": [
+     "108334C"
+    ],
+    "bare_amounts": true,
+    "provider_cricos": "00026A"
+   },
+   "qualification": "its own qualification on the pinned PDF bb850ce1 (no inheritance from the annual parent or from the text copy ffcb17c0)",
+   "authorised_key_scope": "Engine-AuthorisedKeyScope list [108334C], authority PC-V743-KEYS-01, expiry per operator",
+   "header_note": "One printed cell, so no cell separator is needed. Local test with the deployed scheduleHeaderPrinted logic on p1 rows 0-12: 'fee ($AUD)/1.0 EFTSL' true; '... tuition | fee ...' true in the bare matcher (PC #3588 found null in the scoped path, so it is not used); '... tuition fee ...' without separator false. The period comes from rule 306's first_year pattern on the adjacent cell '2027 indicative Year 1 tuition'."
+  }
+ ],
+ "isolated": [
+  {
+   "cricos": "093857C",
+   "reason": "second table block (p2) prints the identical header; the supported registration cannot select it. Existing generic table-scoping limitation under the approved Engine-FeeScheduleFirstYearPeriod: the first matching header wins and the next identical heading ends the table. Held; value 63,600 first_year stays qualified."
+  }
+ ],
+ "expected": [
+  {
+   "cricos": "108334C",
+   "course_id": "454bb36d-1050-45dc-956a-ca69a949f6db",
+   "amount": 55100,
+   "currency": "AUD",
+   "basis": "first_year",
+   "fee_year": 2027,
+   "audience": "international",
+   "page": 1,
+   "decoded_row": "B Design (Interaction Design) | 108334C | 3 | Feb/Aug | 55,100 | 7.0 (6.0) | 96 (17/19) | "
+  }
+ ],
+ "negative_controls": [
+  "082879K (same table, adjacent row, 55,100): parked by the code list; the scope list makes it OUT_OF_AUTHORISED_SCOPE",
+  "093857C: not selected (isolated)",
+  "107888K filled; 7 multi-row codes held",
+  "no annual row; the parent registration stays annual and unrestricted, so no automatic dispatch may use the new scope without the key list"
+ ],
+ "dependencies": [
+  "Engine-AuthorisedKeyScope deployed (no fallback to unrestricted)",
+  "9811 reconciled: no preview, registration row, admission or receipt (S1-Build #3591)",
+  "rule 374 retired (S1-Build #3591)"
+ ],
+ "rollback": {
+  "audience_rule": "retire the new row",
+  "rule_306": "restore md5 af0f2057aba919d33c5aba0cd31ad72d",
+  "scoped_registration": "set state inactive"
+ }
+}
