@@ -1,3 +1,5 @@
+s2019 Reader & gate maintenance: effective field configuration, inheritance, versions, failures, recovery, activations
+
 s2018 central term join interpretation moved to configuration (PC-V743-CONFIG-FIRST)
 
 s2016 provider-scoped central key dates lookup (fix of s2014)
