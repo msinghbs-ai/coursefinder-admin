@@ -1,4 +1,4 @@
-# S1-Build · v7.4.3 · PC-V743-AU53-32
+# S1-Build · v7.4.3 · PC-V743-AU53-34
 
 ```text
 CALLING CHAT: SS-Programme-Control
@@ -7,8 +7,10 @@ PASSING TO CHAT: S1-Build
 REQUIRED AGENT: Claude Code
 RECOMMENDED MODEL: Highest available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: P0 PC-V743-AU53-32 | Prove configuration-first onboarding from source to publication
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-V743-AU53-32 · shared engineering under existing approvals
 RETURN RESPONSE TO: SS-Programme-Control and COORD-S1
+
+PC-V743-AU53-34 takes priority. Read docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md “Trace a real key”, “India and Nepal entry priority” and “Continue after a tool limit”. Resume the latest verified key. Continue #3762 and the existing holds. Trace reproducible shared failures through actual callers, including AER resolution, country panels and consumer differences. Reconcile AU gain counts with #3705. Stay within named authority. No admissions. Use the AU53-33 line at the first failure, continue unaffected work and leave a filled copyable restart block before any limit. Earlier examples do not restart closed work.
 
 Start now from your last verified engineering checkpoint. Read msinghbs-ai/coursefinder-admin main docs/platform/AGENT-OPERATING-MODEL.md, SS-PROGRAMME-CONTROL-HANDOVER.md, globaled-pim/v7.4/README.md, FIELD-CONFIGURATION.md, this brief and all five active outboxes. Reconcile current Pilot main, open work, deployment and runtime evidence under Coursefinder-Pilot/CLAUDE.md Rule 0 and Master Plan §3b. Use the existing lane.
 

@@ -7,8 +7,10 @@ PASSING TO CHAT: COORD-S1
 REQUIRED AGENT: Claude Code
 RECOMMENDED MODEL: Highest available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V743-AU53-01 | StudySearch v7.4.3 | Operate qualification for all 53 AU providers
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-V743-AU53-31 · nine universities and independent S3 review
 RETURN RESPONSE TO: SS-Programme-Control and S1-Build
+
+PC-V743-AU53-34 takes priority. Read docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md “Trace a real key”, “India and Nepal entry priority” and “Continue after a tool limit”. Resume the latest verified key. Keep the nine. Check #3774–75 binding and possible exposure with PC now. Own the UNE selector draft under #3776. Review S3 cases independently. Reconcile ANU and UWA India/Nepal proposals first, then Melbourne and Flinders controls. Return exact receipts or first stops. Use the AU53-33 line at the first failure, continue unaffected work and leave a filled copyable restart block before any limit. Earlier examples do not restart closed work.
 
 P0 PC-V743-AU53-32. Read “Own the whole university” in docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md. S3 keeps its 22 + 22 investigations and prepares both rule sets. Review exact changes as they arrive, sequence permitted activation and return a single keyed decision under the existing claim. Where S3 reports inaccessible evidence, use existing permitted exports to return the missing source IDs, hashes, current offering and field state, effective parent and digest, qualification or rejection and scope status as one grouped response. Identify what remains unavailable. Keep the standing access issue with PC. Under release 36 distinguish a mismatched qualification set from an interpretation gap. Give Build only the shared operation or caller, once. Continue the accessible portion of each group. Preserve automatic processing, avoid duplicate submissions and continue your nine independently. No new authority. Historical examples and queue positions below yield to current outboxes and holds.
 

@@ -7080,3 +7080,96 @@ RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Read PC-V743-AU53-33 in the Programme Control outbox on Admin main now. Report the first failed step immediately and continue unaffected work. Retain all 22. Reuse #3769 decisions. Check changed proof for WSU 4756 and the two unlinked fees, then the 64 changed deadline copies. Keep the access gap with PC and progress accessible groups.
 ```
+
+## PC-V743-AU53-34 · Trace a real key and prioritise India and Nepal
+
+19 Dec 2026 10:14 AEDT · P0 now · DR-19 and Master Plan §3b · Retain all current claims, roles and permissions.
+
+Use the [module-by-module trace](../../../../UNIVERSITY-GAP-FILL-RECIPE.md#trace-a-real-key), [India and Nepal order](../../../../UNIVERSITY-GAP-FILL-RECIPE.md#india-and-nepal-entry-priority) and [restart block](../../../../UNIVERSITY-GAP-FILL-RECIPE.md#continue-after-a-tool-limit). The 18 December HTML cases are controls. Use current evidence and the actual platform route for every live decision.
+
+- **First failure now.** Keep the same key from UniScout through UniPublish. Record the last proved pass and first stop with AU53-33 in your own outbox immediately. If a trace cannot be observed, say exactly what is missing. Never infer approval from a preview or a displayed status.
+- **Apply the remedy to the whole matching group.** Keep research and both rule sets with the owner. Send COORD only independent review or unavailable inputs. Send Build an evidenced shared failure with the caller, version, controls and affected keys. Use existing authorised routes immediately for current eligible work. Preserve independent qualification, #3762 boundaries, #3744, ACCEPT-0026, reader HOLD, F7, locks, scope and consumer protections.
+- **106 country checks.** India and Nepal separately across 9 + 22 + 22 providers. Reconcile the historical 100 combined proposals at eight providers first. Do not infer a current blank, restore a withdrawal or copy a minimum across boards or qualifications. Keep Global and prerequisites visible. Continue every other eligible field in parallel.
+- **Open binding alert.** [#3774–75](https://github.com/msinghbs-ai/coursefinder-admin/blob/0206480a9590d8dedb1ea27b4eaac4619133f54d/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md) now covers nine UTS registration differences and one delivery signal. Correctness of the served values remains unverified. Keep them held. COORD and PC trace any supersession, active link, signed scope, affected receipts and actual consumer exposure. Preserve #3773 and the separate Pharmacy comparison. Do not switch links, change held values or assume bad writes.
+- **Configuration example.** [#3776](https://github.com/msinghbs-ai/coursefinder-admin/blob/75fb9c739119a4243e980eb7303fb91b6f2d48fb/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) shows 46 UNE English cases with unreadable selector forms. COORD owns the scoped rule draft and controls. PC reviews it. Build retains the separate s2059 engineering change.
+- **Before a limit**, post one filled, copyable restart prompt with the current record and next executable key, plus an independent alternative. Include unknown outcomes and any unsaved changes. A session ending leaves unresolved work open.
+
+### AU53-34 COORD-S1
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 · Master Plan §3b
+RETURN RESPONSE TO: SS-Programme-Control and S1-Build
+
+Resume Admin main AU53-34 now. Use “Trace a real key” in the gap-fill recipe. Keep the nine. Check #3774–75 binding and possible exposure with PC now. Own the UNE selector draft under #3776. Review S3 cases independently. Reconcile ANU and UWA India/Nepal proposals first, then Melbourne and Flinders controls. Return exact receipts or first stops.
+Report the first blocker immediately. Continue other work. Save a filled restart block before any tool limit.
+```
+
+### AU53-34 S3-FieldConfig
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldConfig
+REQUIRED AGENT: Existing S3-FieldConfig chat
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 · Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume Admin main AU53-34 now. Use “Trace a real key” in the gap-fill recipe. Keep the 22 and #3773–75 claims. Compare the nine flagged UTS bindings without relinking. Prioritise Adelaide India/Nepal proposals and Wollongong board, group and scale controls. Extend both rules across each matching group.
+Report the first blocker immediately. Continue other work. Save a filled restart block before any tool limit.
+```
+
+### AU53-34 S3-FieldEvidence
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldEvidence
+REQUIRED AGENT: Existing S3-FieldEvidence chat
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 · Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume Admin main AU53-34 now. Use “Trace a real key” in the gap-fill recipe. Keep the 22 and #3769 cursor. Reconcile India/Nepal proposals at Charles Sturt, Canberra, ACU, Macquarie and Swinburne. Trace CDU board and certificate differences. Continue all accessible groups while a specific input is missing.
+Report the first blocker immediately. Continue other work. Save a filled restart block before any tool limit.
+```
+
+### AU53-34 S1-Build
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 · Master Plan §3b
+RETURN RESPONSE TO: SS-Programme-Control and COORD-S1
+
+Resume Admin main AU53-34 now. Use “Trace a real key” in the gap-fill recipe. Continue #3762 and the existing holds. Trace reproducible shared failures through actual callers, including AER resolution, country panels and consumer differences. Reconcile AU gain counts with #3705. Stay within named authority. No admissions.
+Report the first blocker immediately. Continue other work. Save a filled restart block before any tool limit.
+```
+
+### AU53-34 SS-Programme-Control
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: SS-Programme-Control
+REQUIRED AGENT: ChatGPT
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 · Master Plan §3b
+RETURN RESPONSE TO: Platform Admin
+
+Resume Admin main AU53-34 now. Use “Trace a real key” in the gap-fill recipe. Investigate #3773–75 possible exposure and #3769 access. Review COORD changes independently. Verify India, Nepal and Global results by exact key on both consumers. Reconcile all 53 and keep this handover current.
+Report the first blocker immediately. Continue other work. Save a filled restart block before any tool limit.
+```
