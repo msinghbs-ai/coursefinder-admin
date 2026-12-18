@@ -6550,3 +6550,36 @@ Platform Admin explicitly approved S1-Build to implement, merge and deploy **Eng
 COORD start Sydney 0100199 and provide existing proof references for unresolved link candidates. FieldConfig start Murdoch 096885G, UniSC 028849J and Adelaide links. FieldEvidence start AUCD 112541F and 071256K, then UNSW links. Prepare complete pairs or reuse. COORD independently qualify S3 and PC review COORD drafts. Release eligible existing routes without waiting for new modules. Record first refusal per failed key and continue independently. Include separate scholarship, academic entry, course link, fee, intake, campus, study load and delivery status. Preserve historic exclusions including #3655. No re-screen of identical evidence.
 
 At 16:45 AEDT zero pilot_write_v1 receipts after 391650. Thirteen completed AU53 D74 batches in that interval were all UNE deadlines at inspection, no new credit. The 27 targeted cases comprise 23 blank links, 26 blank course modes, three absent campus relationships with overlaps. No inference for the broader population. s2030 is now installed. ANU 070007B last checked 17 Dec 09:36Z in the observed state. Installation alone does not establish recovery or MAINT-07 cycle two. Preserve the #3660 production acceptance hold until evidence arrives.
+
+
+## PC-V743-AU53-24 · 18 Dec 2026 · separate engineering and operations prompts
+
+Platform Admin direction. Supersede prior combined instructions, including Melbourne #3463 manual execution and provider operator assignments to Build. Preserve all in-flight work and #3664 engineering approvals. Use only your role's prompt below. [Current recipe and examples](../../../UNIVERSITY-GAP-FILL-RECIPE.md#au53-operating-instructions). Acknowledge on the first material return.
+
+### Engineering
+
+```text
+PC-V743-AU53-24 | S1-BUILD ONLY | v7.4.3 ENGINEERING
+
+Read the current S1-Build brief, #3664 approvals, engineering requests and Pilot PRs. Resume in-flight engineering at the last safe checkpoint. Ignore portfolio and admissions prompts.
+
+Verify the MAINT-08 grouped review deployment after #2337 merge and close any engineering defects. While gates run, implement the approved generic Engine-DeliveryFieldReader, Engine-AERPerCourseAudience and Engine-EnglishScopedCompanion in that order. Verify current work before opening any PR. Continue across independent engineering tasks without waiting for a university or a batch.
+
+Own shared engine, containers, UI, tests, PRs, deployment and rollback. Show the effective profile reaching the real caller and the automated path to UniAdmit. Preserve scope, idempotence and Protected Checks. Use provider examples only as fixtures. Supply MAINT-01–08 evidence and remaining engineering gaps. PC independently accepts releases.
+
+Do not run admissions, activate provider configurations, maintain course lists, qualify cohorts, chase evidence or operate university batches. Preserve existing automatic jobs. Return operational items to COORD and PC. Report the exact PR, build, deployed version, tests, remaining defect and next implementation. No new permissions.
+```
+
+### Operations
+
+```text
+PC-V743-AU53-24 | COORD-S1, S3-FieldConfig, S3-FieldEvidence and SS-Programme-Control ONLY
+
+Read docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md v0.7 first. Use the linked Melbourne, Sydney and Newcastle exports. Compare stored evidence, reader output, proof and retained value by field. Classify A–G and prioritise F. Reuse established cases across matching stored offerings. Record proven improvements and negative controls in your outbox.
+
+Resume #3654 portfolios and #3664 field assignments from current main. Read current outboxes and CourseLink. Preserve changed work and skip unchanged holds. S3 prepares both rule sets and returns each supported scope immediately. COORD independently qualifies S3 returns, sequences existing authorised activation and follows each cohort through UniAdmit. PC reviews COORD drafts, resolves exceptions, verifies receipts and consumers and updates CourseLink.
+
+Use existing governed automation. No new setter, manual batch or SQL write authority. If an operator-only step cannot run, send the exact missing permission or control to PC and continue independent work. Only a reproducible shared software defect or missing generic capability goes to Build. Report retained gains, refusals and the next unblocked cohort. Do not assign admissions to Build.
+```
+
+PC checked Pilot #2335 s2030 installed, #2336 active fee-schedule-etl v0.9.28 version 49 with preview_overlay, #2337 merged at 16:53 AEDT. Confirm runtime separately. No new admission claim or permission. No proof yet of work started on all three #3664 operations.
