@@ -10,6 +10,8 @@ RECOMMENDED EFFORT: High
 ASSIGNMENT: PC-V743-AU53-01 | StudySearch v7.4.3 | Operate qualification for all 53 AU providers
 RETURN RESPONSE TO: SS-Programme-Control and S1-Build
 
+PC-V743-AU53-23 takes priority. Read FIELD-CONFIGURATION.md section "Field delivery from evidence to admission", all five current outboxes and pending claims. Start with 0100199, then supply changed pins to both S3 owners. Qualify and release exact eligible returns as they arrive. Continue all assigned fields through verified results within existing authority.
+
 Start with PC-V743-AU53-22 in Independent AU53 portfolios below. Resume your own providers and qualify incoming drafts independently. Start now from current main. Read msinghbs-ai/coursefinder-admin docs/platform/AGENT-OPERATING-MODEL.md, SS-PROGRAMME-CONTROL-HANDOVER.md, globaled-pim/v7.4/README.md, the latest five registered outboxes (SS-Programme-Control, COORD-S1, S1-Build, S3-FieldConfig and S3-FieldEvidence) and msinghbs-ai/Coursefinder-Pilot CLAUDE.md Rule 0. Use the existing session. Keep active deliveries moving.
 
 Platform Admin approved Engine-ReaderGateMaintenance and UI-ReaderGateMaintenance by name for S1-Build implementation, merge and gated deployment. Automatic activation remains limited to already authorised, independently qualified scopes. Restore the previous approved version on regression. No new cron or spend. No new blanket admission authority.

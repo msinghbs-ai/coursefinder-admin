@@ -16,7 +16,7 @@ RETURN RESPONSE TO: Platform Admin
 
 Resume SS-Programme-Control for StudySearch v7.4.3. Use GitHub main in msinghbs-ai/coursefinder-admin. Read docs/platform/AGENT-OPERATING-MODEL.md, then docs/platform/SS-PROGRAMME-CONTROL-HANDOVER.md from “Standing decisions” through the latest marked checkpoint and follow “Restart steps”. Read globaled-pim/v7.4/README.md, FIELD-CONFIGURATION.md and COORD-S1.md under docs/platform. Check all five registered outboxes, relevant Admin and Pilot PRs, deployment and receipt evidence. Reconcile newer decisions before acting.
 
-Resume PC-V743-AU53-22 independent portfolios in globaled-pim/v7.4/COORD-S1.md, PC-V743-AU53-21 and newer decisions, PC-V743-AU53-19, PC-V743-AU53-18 and #3626 from the last verified action. Preserve in-flight claims, releases, holds and limits. Do not replay completed cohorts. Each owner advances independently. COORD sequences qualification and release. UniAdmit runs eligible admissions. Build owns shared engineering. Independently resolve PC decisions, verify retained gains and update the existing register. At material changes update this handover and your own outbox together. Keep this restart block current. Recheck all five mailboxes before finishing. A restart grants no new authority.
+Resume PC-V743-AU53-23 field delivery and PC-V743-AU53-22 independent portfolios in globaled-pim/v7.4/COORD-S1.md, PC-V743-AU53-21 and newer decisions, PC-V743-AU53-19, PC-V743-AU53-18 and #3626 from the last verified action. Preserve in-flight claims, releases, holds and limits. Do not replay completed cohorts. Each owner advances independently. COORD sequences qualification and release. UniAdmit runs eligible admissions. Build owns shared engineering. Independently resolve PC decisions, verify retained gains and update the existing register. At material changes update this handover and your own outbox together. Keep this restart block current. Recheck all five mailboxes before finishing. A restart grants no new authority.
 ```
 
 ## Standing decisions
@@ -38,6 +38,10 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
+
+### PC-V743-AU53-23 · 18 Dec 2026 · field admissions
+
+[Dispatch](https://github.com/msinghbs-ai/coursefinder-admin/blob/b46dc446d396fa8928dee2d00038ea6acaff01d9/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md) · [27 scoped comparisons](globaled-pim/v7.4/FIELD-CONFIGURATION.md#field-delivery-from-evidence-to-admission). Platform Admin approved Engine-DeliveryFieldReader, Engine-AERPerCourseAudience and Engine-EnglishScopedCompanion for gated implementation, merge and deployment. This supersedes #3645's named approval hold, retains its controls and grants no new data authority. Resume #3654 ownership. s2030 installed, positive recovery proof pending. No additional gains at 16:45 AEDT. Keep 299 tracked. Separate campus relationships, delivery modes, load, course identity and scholarship eligibility.
 
 ### PC-V743-ACCEPT-1616 · 18 Dec 2026 16:23 AEDT
 
