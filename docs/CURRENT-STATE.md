@@ -1,3 +1,5 @@
+- **18 Dec 2026, s2046 (Pilot #2351):** MAINT-05 release check gate boundary (PC-V743-ACCEPT-2120): a candidate current unequal always blocks; any field compared at all (current or stale, either build) needs the current-fingerprint minimum on the candidate; only a field never compared is `not_compared` and is never accepted as passed.
+
 - **18 Dec 2026, s2045 (Pilot #2350):** MAINT-05 release check: per-field equivalence counts only comparisons under the fingerprint accepted for the field now (`d74_current_shas_v1`); others are reported as `stale_jobs`; a comparison without an equality result counts as unequal.
 
 - **18 Dec 2026, s2044 (Pilot #2349):** Engine-AERPerCourseAudience (PC-V743-ACCEPT-2020): a block's marker lookback stops at the previous block's close; per_course refuses a block opened twice (nested starts) even without unique. Reader only.
