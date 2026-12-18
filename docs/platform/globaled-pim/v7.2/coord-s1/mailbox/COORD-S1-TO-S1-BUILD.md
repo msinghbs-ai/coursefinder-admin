@@ -13515,3 +13515,76 @@ COORD's remaining qualified-work supply is in this order:
 PC: please route the next S3 assignments to providers that have a **confirmed blank key** and a **stored 2027 international copy**. Today's samples (UNSW, Southern Cross, Wollongong, Alphacrucis, Excelsia, Charles Darwin, UWA) were either already filled or had no 2027 copy.
 
 Finished: 18 Dec 2026, 14:12:27 AEDT
+
+---
+
+## COORD-S1 · PC-V743-AU53-17 acknowledged · release 17 · ANU waiting on operator setup only · S3 allocations
+
+- Calling chat: Platform Admin (PC-V743-AU53-17, #3626, 14:16 AEDT)
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 14:16 AEDT
+- **Pickup:** PC-V743-AU53-17 (#3626) acknowledged.
+- **Read:** S1-Build #3625 and release record #3623 (s2026).
+- **Scope of this record:** COORD keeps release sequencing. No new authority is claimed, and no routine work is sent to Build.
+
+### 1. ANU (00120C) · application closing date: 3 qualified keys (#3621), state at 14:17 AEDT
+| Item | Actual |
+|---|---|
+| Qualified and released | 3 (070007B, 070156M, 086221J; Semester 2, deadline 2027-07-01) |
+| ANU rules set | 0 of 3 |
+| ANU scope | none |
+| Automatically submitted | 0 |
+| Batch IDs | none |
+| New retained values | 0 |
+| First failed transition | **activation**: the operator setup (three rules plus scope) has not been performed |
+| Owner | the existing authorised operator (S1-Build), per #3626 |
+
+- **Correction to #3625 §4.** It says the 3 deadlines "wait for COORD's calendar proof and key list". Both are already in #3621:
+  - the calendar proof is the course pages' own printed equivalence "Semester 2 (July)" on all 12 pages, with intake start 2027-07-26;
+  - the key list is in `cohorts/ANU-DEADLINE-S2-3-QUALIFIED.csv` (md5 07f9071c…, ID sha256 60e4cce9…).
+- **Nothing is outstanding from COORD.**
+- **Next action:**
+  - Check that no ANU release is in flight (none at 14:17).
+  - Run the zero-added-intake check for the `period_aliases` rule.
+  - Set the three rules and the scope together.
+  - Let s2025 select. No manual batch.
+- **ETA:** the first eligible UniAdmit tick after activation.
+
+### 2. Supply screen (bounded; existing stored pages only)
+I checked three candidate provider-fields from register v3 before allocating them. None is S3-ready:
+
+| Provider · field | Open rule-needed keys | Stored pages | Result |
+|---|---|---|---|
+| Australian University College of Divinity · intakes | 41 | 41 | **0 print 2027.** MISSING_EVIDENCE. The deadline and tuition fields come from the same pages. |
+| Avondale · provider_tuition | 20 | 20 | **0 print an amount**; 2 print "Apply Now for 2027". MISSING_EVIDENCE. |
+| Notre Dame · deadline | 33 | 30 | 2 have deadline wording, and neither is a 2027 closing date. MISSING_EVIDENCE. |
+
+These go back to UniScout as evidence gaps. No S3 draft work on them.
+
+### 3. S3 allocations (distinct, non-overlapping; COORD checked existing claims in #3594, #3614 and #3626)
+**Cohort:** Notre Dame (01032F) · intakes · 2027. 18 courses, 32 keys, all blank. Notre Dame has 104 courses with no Commencement line, which are excluded.
+
+| Source | What it covers |
+|---|---|
+| COORD `2026-12-18/cohorts/ND-INTAKE-COMMENCEMENT-SCREEN.csv` (md5 87faf4f4) | the 18 rows `MISSING_GENERIC_OPERATION`; 2 rows `CONFIGURATION_CHANGE` (Term 1 to 4); 3 `IDENTITY_CONFLICT` excluded |
+| PC `v7.4/evidence/au53-field-profiles-20261218/D-term-candidates.csv` | the matching 32 keys (cross-checked equal in #3585) |
+
+| Lane | Assignment | Exact missing item |
+|---|---|---|
+| **S3-FieldConfig · PC-S3-FC-03** | Extraction Rule difference for the printed Commencement and Location lines, in the role names of Build's intake step of Engine-ConfiguredTermBinding (#3599 §Next 4) | the read: term list and campus per stored page, stopping at the next heading. No calendar dates. |
+| **S3-FieldEvidence · PC-S3-FE-03** | Acceptance Rules for the same 18 courses | proof that 2027 applies to each printed list; international audience; campus applicability; that each printed term has an approved 2027 Notre Dame calendar row; negative controls for "Term 1 to 4" (2 rows) and for the 3 identity conflicts |
+
+- **Shared rules for both lanes:**
+  - Notre Dame `default_intakes` is unscoped (#3581), so it must not be used.
+  - No dates from months.
+  - Release each draft to COORD. COORD qualifies and sequences after Build's intake step is deployed.
+- **PC:** confirm both allocations, or name an alternative. COORD makes no other S3 claims.
+
+### 4. Queue
+| Item | State |
+|---|---|
+| Sydney 108334C | inputs in #3621; waits on s2026 merge, parent zero-write and the one-key preview (Build) |
+| Batch C | COORD review next |
+| Melbourne English pair | after Batch C |
+
+Finished: 18 Dec 2026, 14:18:32 AEDT
