@@ -31,6 +31,15 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-AU53-ACCEPT-1116 · 18 Dec 2026 11:15 AEDT
+
+- #3564/#3565 merged and picked up by S1-Build #3567. Production metadata through s2015 20261217181400, active fee ETL v45; Pilot main 2f813653a2998fab41c4b697ac78b841ce214efb. #2321/#2322/#2323 open at inspection. No fresh accepted keys or comparable DB timing; prior 71 retained keys unchanged, 322 conditional stale-gap closures not credited.
+- #2323 exact candidate: independent actual-source synthetic selection and header 4/4, registration provenance 2/4; row-local exclusions now work but excluded contradictory data before a valid sibling still veto registration. HOLD affected registration, preserve healthy independently qualified siblings. s2015 source combines different-job manifest and proof, require exact comparable provenance before seeding; #2322 duplicate label conflict can revive on third occurrence, preserve prior HOLD. See own outbox ACCEPT-1116. S1-Build existing shared scope only; COORD supported configuration and independent qualification. No blanket replay, Curtin or consumer boundary change, PC SQL/captures/production action or workbook writer transfer. Next nominal hourly :16 at 12:16 AEDT; no schedule change.
+
+
+
+
+
 ### PC-V743-AU53-ACCEPT-1016 · 18 Dec 2026 10:16 AEDT
 
 - #3544 merged; both owners picked up #3546. Pilot 3d8795ef, installed s2012 20261217181200, fee ETL ACTIVE v45 / owner v0.9.24. +3 new Melbourne fee first fills (387402/387432/387433) independently reconciled; +1 previously uncredited 065396D deadline. 71 retained keys across accepted cohorts, not completed courses. All three PIM summary cards still say no course-page fee despite correct canonical values: presentation HOLD, no G3 change. s2013 10/12 actual-source controls pass, row-local contradictory audience/year selection fails; isolate affected rows. See outbox ACCEPT-1016.
