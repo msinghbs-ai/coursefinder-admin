@@ -39,6 +39,11 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-ACCEPT-1922 · 18 Dec 2026 19:22 AEDT
+
+[Programme Control outbox](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-accept-1922--18-dec-2026-1922-aedt--deployed-reader-confirmation-and-outstanding-gates). Pilot main `c32e03af10867e7e5b9eeaf85755ed15eca5099b`, live s2033 migration 20261217183700, edge v459. Reader deploy 50254302729 c32e03af1086 expected code 8f40e7cf74fd9b54 independently checked; intended confirmation HOLD, no comparable DB or retained container receipt. #2341 deployed edge source byte-equal main: duplicate exact start now refused, nested prefixes still 2 rows, unchanged cross-block/max-line holds. #2342/#2343 installed same previously held heads; Build corrects protected review/actual release-check issues, do not simply wait or confirm drift. #2338 default-off and #2340 no positive retained admission. Retain #3685 baseline 340, MAINT-07 1/2, COORD 070007B normal recheck after 20:36. No new gains verified, register transfer or production mutation by PC.
+
+
 ### PC-V743-AU53-27 · 18 Dec 2026 18:57 AEDT
 
 [Acceptance and portfolio dispatch](https://github.com/msinghbs-ai/coursefinder-admin/blob/9872228e1b73af276d9f0f4a744945daa560a6a1/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md). See the Recipe acceptance tab of the private register and the acceptance supplement in the university recipe. 340 tracked field gains after 28 Monash course URL first fills and seven dates, all validated and showing. Keep 96 overlapping link inserts and 33 affected courses separate. Assisted link batch #3681, do not replay. MAINT-07 remains 1/2. COORD reviews changed drafts only, supplies missing binding and acquisition references and advances independent eligible keys. PC reconciles shared audit records. S3 continues assigned university and AER sections against actual field types and controls. Build owns shared fixes only. Preserve #3682 holds, no forced pin or automatic release from installed migrations. No new capture, spend, schedule or authority. Check changed heads, qualification results, consumer receipts and 070007B after 20:36 AEDT. Preserve earlier decisions.
