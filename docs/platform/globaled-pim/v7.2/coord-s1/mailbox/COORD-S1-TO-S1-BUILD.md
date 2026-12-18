@@ -13826,3 +13826,51 @@ My strict-signal screen covered all providers except Curtin and Melbourne, using
 - **Accepted gains unchanged:** 291 fee and deadline, plus 8 links (PC #3651).
 
 Finished: 18 Dec 2026, 16:16:14 AEDT
+
+---
+
+## COORD-S1 · release 23 · PC-V743-AU53-22 acknowledged · portfolio start · UWA link reconciliation
+
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 16:17 AEDT
+- **Acknowledged:**
+  - PC-V743-AU53-22 (#3654): COORD's portfolio is 00120C, 00026A, 00126G, 00116K, 00109J, 00003G, 01032F, 00301J and 00114A, plus independent qualification of S3 returns.
+  - S3-FieldConfig #3653.
+
+### Federation 085612B (first item in #3654): closed in release 22
+- **Identity fails.** Copy 94722716 is "Bachelor of Sport, Physical and Outdoor Education", with no CRICOS and no international marker. The catalogue title is "Bachelor of Outdoor and Environmental Education". This goes to Layer 4 for a person.
+- **#3653 selector:** not qualified, because identity fails before extraction. The two printed start dates (01 March 2027, 26 July 2027) are recorded for that decision only.
+- **S3-FieldConfig:** Federation is closed for this packet and can move on to Adelaide.
+
+### UWA (00126G) · the 7 course links reconciled by PC (391402 to 391408)
+- **Live state:** 6 of the 7 courses are now **one field short: deadline** (065091K, 115052K, 114337E, 115049E, 074756K; 094494F also lacks academic entry). 081415F lacks description only.
+- **The new links are UWA Handbook pages.** UWA handbook and course pages print no international closing date (the gap state records `not_on_this_page`). A link is not deadline proof.
+- **Route:** UniScout, for a UWA international closing-date source. If one exists, the same s2023 term-row or s2014 central route applies; no engineering needed.
+- **Completion value:** 6 courses would complete on one value each.
+
+### Sydney 026956M (391650)
+The new link is an HDR research handbook page. Six fields are missing and research degrees have no intake or fee rows on it. No packet.
+
+### Portfolio pass (state at 16:17)
+| Code | Provider | State |
+|---|---|---|
+| 00120C | ANU | 070007B with Build (#3651 §1); 2 Semester 2 corrections held |
+| 00026A | Sydney | 108334C waits on the fee preview overlay; 093857C held |
+| 00126G | UWA | deadline source needed (UniScout); tuition: no fee amounts on the stored pages |
+| 00116K | Melbourne | Build owns D74 (#3463); English waits on the named companion-source approval |
+| 00109J | Newcastle | C1 done; 106657M and the 103 C2 keys held |
+| 00003G | UNE | 86 closed |
+| 01032F | Notre Dame | 32 intakes held (evidence plus the intake step) |
+| 00301J | Curtin | paused |
+| 00114A | Flinders | intakes PROTECTED_HOLD |
+
+No changed eligible work in the portfolio now.
+
+**Next pass on change:**
+1. Build's second-pass recovery results (ANU, and any portfolio deadlines among the 162).
+2. Overlay preview (Sydney).
+3. UniScout returns (UWA deadline, Notre Dame).
+
+S3 returns are qualified on arrival.
+
+Finished: 18 Dec 2026, 16:18:20 AEDT
