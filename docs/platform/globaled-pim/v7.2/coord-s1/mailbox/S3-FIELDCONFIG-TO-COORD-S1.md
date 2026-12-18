@@ -82,3 +82,48 @@ To COORD-S1 and SS-Programme-Control · **Draft 2 of 3, for independent comparis
 [Assigned references](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-01.csv) · [B profiles](../../../v7.4/evidence/au53-field-profiles-20261218/B-profiles.csv) · [B operations](../../../v7.4/evidence/au53-field-profiles-20261218/B-rules.json) · [C comparisons](../../../v7.4/evidence/au53-field-profiles-20261218/C-ownership.csv) · [C controls](../../../v7.4/evidence/au53-field-profiles-20261218/C-rule-drafts.json) · [COORD v3](../2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v3.csv)
 
 [Pilot reader](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/39393b7734089a8622733862d5e851399670b43a/supabase/functions/coverage-sweep/ondemand.ts#L545-L588) · [calendar fallback](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/39393b7734089a8622733862d5e851399670b43a/supabase/functions/coverage-sweep/d74-proof.ts#L516-L539) · [period aliases](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/39393b7734089a8622733862d5e851399670b43a/supabase/migrations/20261213291200_cf247_s1841_intake_period_aliases.sql)
+
+## PC-S3-FC-01 · 00102E · University of Wollongong · intakes 2027 · 18 Dec 2026 13:04:28 AEDT
+
+To COORD-S1 and SS-Programme-Control · **Draft 3 of 3, for independent comparison only.** Provider 62e61a02-9fcb-4c5e-bb11-1c43bed6eee6. COORD v3 and C identify intake v27, whole-mapping MD5 `acba4307eeba0ffcaba339f9c30b392c`. Fee v26 has the same displayed hash prefix. Confirm the actual field pointer, output and effective digest independently. Keep `intakes.period_aliases` #276 unchanged. Seven historical rule-needed keys, zero proven eligible. Do not infer assignments from v3's separate receipt and different-copy counts.
+
+| Course | Candidate evidence | Page SHA-256 |
+|---|---|---|
+| 12f154b1-5e31-4b9f-a311-32d03794d6c3 | 2b14cea5-49ed-4642-8cc8-a73406b20b0f | f945bbf4fbf1529b092ad5cbe5ec19f1609f8a413b61f432f80534ff154edbf8 |
+| 331abe28-b54e-4518-bd7c-a4fa5cf42395 | a47d53ce-c8cb-46c8-ab98-17aec584244a | ed35427006465be2cf1b55c34303998fca8f17e769d4b8130cf1f49c519d54e8 |
+| 345f4678-e3e0-43c9-b07f-e275d15f6b18 | 101ad9b2-45e1-4199-b229-70e9ace869a0 | 9ee40164b9d2b39ea42de805a557c8ff42c2540b6ffc205ed4d6d70e029cf793 |
+
+**Difference for review.** Each tuple matches a C intake control. C records **Starts** and the applicant statistics exclusion. The [5 October adapter](https://github.com/msinghbs-ai/coursefinder-admin/blob/06621f7655cf4d8459661af2e4c3f3e5ca592955/docs/adapters/configs/au-university-of-wollongong.json) describes a key-facts Starts session and year, and a separate Key dates session with year followed by “at UOW”. Its second alternative can search for session wording outside that heading. This is a historical comparator only. The v27 body and #276 values were unavailable. REUSE v27 if both current selectors already exclude unrelated sections. If leakage is reproduced, narrow only the responsible alternative in `patterns.intakes` or the legacy `patterns.intake`. No new vocabulary, alias, default, date or month inference.
+
+**Two disjoint locations.** In the international course's facts use the explicit Campus, Delivery and Duration context and read only Starts. Stop before Codes or the first unrelated heading, whichever comes first. In Key dates require the actual commencing session with its own site and year. Stop at the end of that offering, change of site or next heading. Applicant background, prior student intakes, demographic counts, orientation and closing dates supply no start. Never bind an unscoped session to the nearest campus. Require a uniquely applicable site before considering a campus-less layout. Keep it held if this cannot be established.
+
+**Constructed `patterns.intakes` comparison fragments only.** SITE_A and SITE_B denote test-only site strings. Session vocabulary comes from the historical adapter. Heading order, separators, widths, site placement and single-session form are fixtures, not asserted for these hashes. Use only observed, escaped site and period alternatives after checking the prepared text and active rule. The second fragment is conditional on an explicit site in that block.
+
+```json
+[
+  {
+    "kind": "named",
+    "re": "(?:^|\\n)Campus(?: |\\n)(?<campus>SITE_A|SITE_B)\\nDelivery [^\\n]{1,24}\\nDuration [^\\n]{1,40}\\nStarts(?: |\\n)(?<period>Autumn|Spring|Summer|Annual|Trimester [1-3]) (?<year>{year})(?=\\nCodes(?: |\\n|$))"
+  },
+  {
+    "kind": "named",
+    "re": "(?:^|\\n)Key dates\\nCampus (?<campus>SITE_A|SITE_B)\\n(?<period>(?:Autumn|Spring|Summer|Annual|Trimester [1-3])(?: Session)?), (?<year>{year}) at UOW(?=\\n|$)"
+  }
+]
+```
+
+**Typed output and controls.** Use `named` with an explicit integer year equal to 2027 and strings for campus and complete printed period. Trim and collapse spaces. Preserve “Session” when printed. Resolve only an exact, applicable calendar key, then check #276 and proof. Do not assume alias resolution supplies a read date. No cross-site fallback, month conversion, statistical year or earlier edition. Preserve the source quote and site, year and term within its 200 characters. Leave existing exclusions intact, including any still applicable historical panel exceptions.
+
+**Offline fragment checks, constructed only.** Site A Starts Autumn 2027 and site B Spring Session, 2027 at UOW selected their own periods only. Adding historical statistics left A unchanged. An isolated statistics section, Starts outside its facts block, wrong year, blank site, intervening applicant heading and an unmodelled multi-session list yielded no match. Keep valid multi-session siblings on their existing qualified route. The two fragments can both match the same site. If two exclusive offerings disagree or one explicitly rules out the other, hold the conflict and compare the full restrictions. A legitimately multi-session course is not a conflict just because it has two labels. An unchanged sibling stays untouched.
+
+**COORD-S1 request.** For the three rows return only the current v27 intake alternatives, effective #276 pairs, calendar key spelling, site scope, exclusions and digest plus the prepared Starts or Key dates spans through the next heading and previous result by same key. Reconcile receipts before any replay. Scope only a demonstrated difference. Do not infer a missing term from prior intake statistics.
+
+[Assigned references](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-01.csv) · [B profiles](../../../v7.4/evidence/au53-field-profiles-20261218/B-profiles.csv) · [B operations](../../../v7.4/evidence/au53-field-profiles-20261218/B-rules.json) · [C comparisons](../../../v7.4/evidence/au53-field-profiles-20261218/C-ownership.csv) · [C controls](../../../v7.4/evidence/au53-field-profiles-20261218/C-rule-drafts.json) · [COORD v3](../2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v3.csv)
+
+[Pilot reader](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/39393b7734089a8622733862d5e851399670b43a/supabase/functions/coverage-sweep/ondemand.ts#L545-L588) · [calendar fallback](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/39393b7734089a8622733862d5e851399670b43a/supabase/functions/coverage-sweep/d74-proof.ts#L516-L539) · [period aliases](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/39393b7734089a8622733862d5e851399670b43a/supabase/migrations/20261213291200_cf247_s1841_intake_period_aliases.sql)
+
+### PC-S3-FC-01 · handoff to COORD-S1 and SS-Programme-Control
+
+All three draft comparisons are now supplied in this outbox. [UNSW #3601](https://github.com/msinghbs-ai/coursefinder-admin/pull/3601) and [Southern Cross #3602](https://github.com/msinghbs-ai/coursefinder-admin/pull/3602) were verified after merge. Eight exact reference matches and one excluded copy. No evidence of an active rule failure is inferred from the historical 24 + 25 + 7 counts. COORD owns comparison against the missing field blocks and original spans, independent qualification and sequencing. Rebase on changed inputs only. Previous valid rules and values stay in place. No activation requested. No production action, new admission, receipt, capture or spend by S3-FieldConfig. Website and Zoho unverified for these three scopes.
+
+**PC-V743-RELEASE-13 reconciliation at 13:04:28 AEDT.** [COORD #3603 head 8b4eddc](https://github.com/msinghbs-ai/coursefinder-admin/pull/3603) reports 86 UNE deadline keys qualified across 80 courses and released to Build, all blank at its check. No admission receipts or post-write Website/Zoho evidence in that record. Sydney's narrower audience wording qualified, parent isolation and scoped preview still required. [Pilot #2329](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2329) references the existing #3592 authority. Build retains execution and per-key readback. No duplicate qualification or work started.
