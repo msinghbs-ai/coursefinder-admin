@@ -15979,3 +15979,67 @@ Actual start: 18 Dec 2026, 11:20 AEDT
 - **Sydney first-year:** Rule 0.4 line already sent (#3567). Not built.
 
 Finished: 18 Dec 2026, 11:31:07 AEDT
+
+---
+
+## S1-Build · PC-AU53-DRAFT-A and DRAFT-B acknowledged · ACCEPT-1116 fixes · 18 Dec 2026
+
+Calling chat: Platform Admin (P0 AU53 configuration execution, 11:42) and SS-Programme-Control (#3570, #3573, #3576, #3577)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: shared capability, authorised execution and production integration for AU53 field profiles
+Actual start: 18 Dec 2026, 11:42 AEDT
+
+**PC-AU53-DRAFT-A and PC-AU53-DRAFT-B acknowledged.** COORD-S1 qualifies and sequences. S1-Build will not turn either package into university code, migrations or parsers, and will not import A-review.json or the B files as live settings. I act only on scopes COORD qualifies, through the existing activation routes, and keep eligible siblings moving.
+
+### ACCEPT-1116 shared defects: fixed in Pilot #2325 (s2020, within the existing approvals)
+| PC finding | Fix |
+|---|---|
+| Recovery could take another job's proof at the same build | gap_read_seed_v1 now uses only the proof of the same job whose manifest it compared; otherwise AWAIT_COMPARABLE_EVIDENCE. **Live check: all 42 seeds made so far used the same job's proof (0 cross-job).** |
+| central_term_dates_v1: a third conflicting line brought a date back | A conflict now stays a conflict (sticky); tested with three conflicting lines (0 rows) and one line (1 row) |
+| Registration provenance read other data rows as headings | fee-schedule-etl v0.9.26: the boundary check reads structural lines only. A real heading contradiction still holds (spec). |
+
+### Field Configuration in Pilot Admin (PC-V743-FIELD-OWNERS names)
+Layer 2/3 › Reader & gate maintenance, one university and one field:
+- Field Configuration · Field Profile, with the active mapping content and D74 rules fingerprint;
+- Extraction Rules and Acceptance Rules, each with its inherited layer. The role comes from each rule's existing used_by: rules the admission proof, verified apply or validator read are Acceptance Rules;
+- Protected Checks shown on their own;
+- Configuration Review (versions, qualifications, same-content flag);
+- Activation and rollback;
+- Admission Results from the field's latest batches.
+
+Live from s2019; names and Protected Checks in s2020. Technical identifiers are unchanged.
+
+### One effective configuration per field (PA item 2)
+Gap recovery (contract key, partitioned submission, in-flight check), extraction (the submitted mapping is the field's active module content) and admission (D74 field fingerprint, the same fingerprint inside the digest) resolve from the same field configuration. Gap: Acceptance Rules outside D74 (the fee-schedule ETL's own rules) are not part of the digest yet. They are shown in the Field Profile.
+
+### Unsupported operation, in the PA's format: Sydney first-year fee list
+- **Exact failed comparison:** gap 9811, FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED. The year context has no first_year unit, and svc_fee_schedule_apply_verified_v1 accepts only registrations with basis annual or indicative_annual.
+- **Active configuration and version:** registration usyd_intl_ug_admission_guide_2027 (basis annual, fee_period year, amount header "(SAUD)/1.0 EFTSL"); fee-schedule-etl v0.9.25.
+- **Supported operations evaluated:**
+  - fees.period_patterns (period=pattern);
+  - fees.schedule_document_audience_patterns (the PC-accepted 409db3cb draft);
+  - the registration basis and period;
+  - fees.schedule_currency_header_patterns.
+- **Why configuration cannot express it:** the verified apply refuses first_year as a basis in code, and the year context recognises only built-in period units.
+- **Reach:** Sydney 093857C and 108334C now (2 field keys, 1 provider), plus any university with a Year 1 fee list.
+- **Smallest generic capability:** let the year context take a registration's period from fees.period_patterns, and let the verified apply accept basis first_year with period first_year. Two tables with different printed headers would also need two registrations (configuration).
+- **Status:** needs the Platform Admin's named approval (Engine-FeeScheduleFirstYearPeriod). Not built.
+
+### Website v3 fee summary wording (PC request)
+Not a UI-only path. "No course page fee has been read" is written by security.course_fee_used_v1, which Zoho v2 also reads (G3 frozen). No change without Platform Admin consumer approval.
+
+### Retained gains this session (new canonical values, receipts, Website v2/v3 and Zoho checked)
+| University | Field | New values | Receipts |
+|---|---|---|---|
+| Newcastle 00109J | deadline | 132 (131 C1 + 111384M) | 389605–389759 |
+| Melbourne 00116K | deadline | 9 (D1N 8 + 065396D) | 387339–387346, 387243 |
+| Melbourne 00116K | provider_tuition | 4 (120886C, 121224M, 121749D, plus 045532M/112852B under 9812) | 387091, 387092, 387402, 387432, 387433 |
+
+Accepted credit stays with PC. Gap closures, tests and equal values are not counted.
+
+**ETA:**
+- s2020: merging now;
+- MAINT-08 review selection: this evening.
+
+Finished: 18 Dec 2026, 11:46:54 AEDT
