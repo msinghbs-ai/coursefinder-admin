@@ -1,3 +1,5 @@
+- **18 Dec 2026, s2032 (Pilot #2337):** MAINT-08 grouped review (Engine/UI-ReaderGateMaintenance, admin #3498). `security.reader_gate_review_v1` (immutable active vs draft snapshot per cohort university and field, reads only) and `security.reader_gate_review_activate_v1` (Platform Admin; whole group refused on a changed snapshot or any unreviewable, repeated, unknown or own selection; activates through `mapping_module_activate_v1`). Setting `maintenance.review_qualification_days`. Admin › Reader & gate maintenance › Configuration Review, grouped.
+
 - **18 Dec 2026, s2031 (Pilot #2336):** Engine-FeeSchedulePreviewOverlay (Platform Admin approval by name, PC-V743-AU53-21). `fee-schedule-etl` v0.9.28 adds mode `preview_overlay`: request-scoped candidate fee rules and a candidate registration in memory, retained copy only, existing read-only catalogue preview, `writes: 0`, overlay and parent digests. No migration; other modes unchanged.
 
 s2030: gap controller reconsiders pre-contract queue_read markers through the contract path (bounded). Pilot #2335.
