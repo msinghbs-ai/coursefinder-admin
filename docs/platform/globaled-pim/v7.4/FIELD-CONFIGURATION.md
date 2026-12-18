@@ -13,7 +13,7 @@ Under [PC-V743-AU53-22](COORD-S1.md#independent-au53-portfolios) one assigned ow
 | Source evidence | UniScout with UniFinder | Identify the official view, source role, edition and stored copy. COORD-S1 owns unresolved source work. |
 | Field configuration | UniFinder | COORD-S1 owns both rule sets across AU53. UniFinder drafts both. Programme Control can prepare draft pairs and tests from evidence. Where no separate author is active COORD-S1 drafts. |
 | Qualification | Existing requalification route | COORD-S1 independently reviews UniFinder or Programme Control drafts. SS-Programme-Control independently reviews COORD-authored drafts. If authorship overlaps, require an independent authorised reviewer. No self-approval. |
-| Activation | Existing authorised switch or operator | COORD-S1 sequences release. Verify authority for each rule set separately. Only supported, authorised activation may change the effective pair. S1-Build performs an operator step only where assigned. |
+| Activation | Existing authorised switch or operator | COORD-S1 sequences release. Verify authority for each rule set separately. Only supported, authorised activation may change the effective pair. Use existing authorised automation or operator permissions. Refer access gaps to PC. Build is engineering-only. |
 | Extraction | UniRead | Read pinned evidence in the container with the effective profile and return typed candidates and source spans. |
 | Admission and protection | UniAdmit and UniGovern | Check the signed candidate against original evidence and effective acceptance rules. Enforce identity, current scope, locks, authority and idempotency. A refusal identifies the specific comparison. |
 | Commit and verification | UniWrite, UniValidate, UniPublish | Commit once, verify canonical retention and check Website and Zoho. Recover only the failed stage. |
@@ -23,6 +23,8 @@ Under [PC-V743-AU53-22](COORD-S1.md#independent-au53-portfolios) one assigned ow
 Delivery acceptance is separate from a field's acceptance rules. No additional chat, queue or routine PC approval stage is required.
 
 ## Field delivery from evidence to admission
+
+PC-V743-AU53-24. Begin with the [University gap-fill recipe v0.7](../../UNIVERSITY-GAP-FILL-RECIPE.md#au53-operating-instructions). Follow the Melbourne, Sydney and Newcastle evidence examples, classify A–G and release eligible F cases first. Include lessons in existing handoffs.
 
 PC-V743-AU53-23 · 18 Dec 2026 · applies across [all portfolios](COORD-S1.md#independent-au53-portfolios). A queue of strict fee and date phrases covers only part of the work. Reconcile the actual offering, field, configuration and consumer path. Do not treat missing module support, a closed gap, a blank, or a historical count as proof of completion or eligibility.
 
