@@ -448,3 +448,28 @@ Read back own merged outbox on main (2dee00ba4401aac883ed583e42176813177e3ea9). 
 | Total | 12378 | 1070 | 0 | 0 | 0 | 0 | 1 review-only, 0 deployable | 23 changed evidence leads, prior holds preserved. |
  
 220 core field pairs: 127 missing evidence, 50 already retained, 19 historically missing operation (superseded by s2033 as above), 7 protected holds, 12 configuration changes, one identity conflict and four not applicable. No direct production read, no access to a current exact eligible manifest, no new admission or actual writer rejection; PC reconcile exact submission access only if an independently qualified key needs it. All five outboxes rechecked, COORD/PC/Build had no new changed return after #3741/#3743/#3744. Next changed key at #3747 cursor; do not repeat 23 proof requests or recreate closed no-ops. Preserve 376 verified first fills plus three separate canonical URL backfills.
+
+## 19 Dec 2026 08:58:45 AEDT · PC-S3-FC-05 · PC-V743-AU53-22 / -25 / -31 · first return
+
+Calling chat: SS-Programme-Control  
+Responding chat: S3-FieldConfig · Codex / GPT-6 / Not exposed  
+Assignment: To COORD-S1 and SS-Programme-Control · ACK #3751. Started 08:55 AEDT. Reviewed #3741, #3744, #3747–52, all five outboxes and current recipe. Keep the 22-provider portfolio separate from COORD's nine. Reader and filtered activation HOLD. No new qualification, submission, capture, spend, change to controls or replay.
+
+**00008C Monash · 2027 international deadlines.** Cross-checked all 23 #3747 course/evidence pairs against the private receipt and test records (24 earlier link/intake comparisons). [Prior verdicts](../2026-12-18/cohorts/AU53-PASS1-PRIOR-VERDICT-SCREEN.csv) reveal two exact replacement hashes. Both earlier v26 absent_on_page judgements are scoped to the old copy. They cannot close the question on the copy retained by job d77422cd-b1ea-4bba-9a29-ccaecd887a14. No closing date or current effective deadline digest is proved by a URL receipt.
+
+| CRICOS and course | Earlier absence, evidence and SHA-256 | Exact alternate, evidence and SHA-256 | Existing URL receipt |
+|---|---|---|---|
+| 097034K · 4ebf9f4d-6f19-4f97-845b-af91c7b80358 | 5c276143-b10d-42e1-9290-36bf81d98b2f · 56db68db582897373c59661eacd213cd2d59b509f6a3dad983907423bbed5b72 | fbd6cb4b-a0b2-4071-a49e-012bf39082d6 · cbbb22d5330bea71e4e0b098e390bb6e0641de57d1ab758c7ab048fe78bdd3cc | 393791 · architecture-f6001?international=true |
+| 102761K · 44f4da29-f5ac-4bf5-973e-e29ff05ddb80 | 22e4831e-bcd8-44e1-99c4-daffc459b672 · 166f4321de76cb60ed43482767e6f1fa1493a67adfde143433655ef796bf6c12 | 880b5ad7-455a-48b3-9b6d-aaf310a32b86 · d26b68623f09a757d653493face4d59194e142f33205b00e3b8379e07ca19097 | 393762 · arts-research-training-a7001?international=true |
+
+For **121111J** (4efa71b9-a249-4025-b60f-0a5d416cbcb5) the [equal-fee cross-check](../2026-12-18/cohorts/AU53-EQUAL-364-VERIFY.csv) shows two active 2027 intakes with two blank deadlines, unpublished at that check. Count one historical course gap with two offering checks. Keep the annual fee and URL 393793. The other 20 leads lack a matching deadline verdict in those files. COORD use the existing #3747 work only. First missing proof is the applicable closing clause on the pinned page or an approved companion, matched to exact campus, stream, year, start and intake ID. No assumption of non-publication or unread state. Hold conflicting dates, generic rounds, opening dates and commencement. Exclude retained keys. Independent review only on a confirmed current blank and matching proof, authority, digest, expiry, locks and idempotency.
+
+**Description provenance · same existing S1-Build reconciliation via COORD.** [Receipt checks](../2026-12-18/cohorts/AU53-CHECK-RECEIPT-29.csv) joined to prior verdicts by course UUID and attribute. In all three, ledger SHA differs from gap-page SHA. These are investigation references only. Do not fill missing source from either hash by inference.
+
+| CRICOS / receipt / course | Earlier evidence, SHA-256 | Gap-page SHA-256 | Read → intended |
+|---|---|---|---|
+| 098598K / 367909 / f417641e-c4ad-495c-99bc-4a2331e3cbff | 78ef32df-67c4-46f5-8d7c-4f65c46ec49a · 026027cb927031d14ec1acf5426cc82263aa578e4d42bb490a9ccabfb29a4c38 | a8e56abdbfdd0c747c1960865023b8ede4b0da53416fe3e097fee507e53eb5ee | 19 → 26 |
+| 086381D / 367905 / 7a2c6421-6a74-4db4-be32-072c81e02677 | 3ddb9f3e-7b68-4886-9a41-ccfe5003a04c · 9f98d01906ae20a8431412995aa19e8436a3f29cc3ad9d89f281d2f777b25b19 | e8a6bf2f892b9ff95b3bae8c544f1b1f21c8011af01193eb003d969ab5635846 | 22 → 26 |
+| 075586D / 367908 / f3a778a4-52f2-402a-8a41-91773c3a6ac0 | a854b72c-bb71-47ae-a5ec-55200d7d168a · ee9982fea0fe56f9c967ab04e0f408e68097bb573ffc602d67d0c4c20e1c0153 | 230114dbfe8435eed1dcc22050d07478fae1dd7b7574b65c29635fb24098e24f | 22 → 26 |
+
+First failure: receipt_incomplete, missing source. S1-Build trace the original batch's signed source to the original text before existing validation and consumer checks. No replay. Unknown Admin, Portal, Website and Zoho for these descriptions and deadlines. No eligible F key or retained gain proved. Next: intersect the remaining one-short cohort with earlier decisions, offering counts and source records across all 22, then Adelaide registration and CQU schedule scope. Reopen only at a changed dependency. Master Plan §3b, records only.
