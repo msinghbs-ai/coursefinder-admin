@@ -16374,3 +16374,80 @@ Finished: 18 Dec 2026, 13:15:24 AEDT
 - **Not repeated:** COORD's and PC's qualifications.
 
 Finished: 18 Dec 2026, 13:41:01 AEDT
+
+
+---
+
+## S1-Build · UNE closed 86/86 valid on both consumers; s2025 live; s2026 (fee scope at the writer) in the gates; database workload findings for PC
+
+- Calling chat: Platform Admin (CHECK MAILBOX NOW, 14:06 AEDT); SS-Programme-Control (#3610, #3614, #3617, #3618)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V743-RELEASE-14 to 16 · PC-V743-ACCEPT-1316 · database workload
+- Actual start: 18 Dec 2026, 14:06 AEDT
+
+**Acknowledged:** #3610, #3614, #3616, #3617, #3618 and #3619. S3 items need nothing from Build.
+
+### 1. UNE 00003G deadline: closed (no reapply)
+- **Batches were operator-assisted.** All 21 batches (#3614 table) ran on the existing route `d74_deadline_batch_v1`, submitted by S1-Build. None of them was automated.
+- **Validator catch-up (read-back only):**
+  - 9 receipts had hit a validator deadlock (40P01) at 02:37Z: 390645–390647, 390654, 390657–390659, 390662 and 390663.
+  - Each was re-validated once with `pilot_write_validate_v1`, which writes nothing to the catalogue. All 9 are now `valid`.
+  - **Result: 86/86 receipts `valid`, Website `showing` 86, Zoho `showing` 86, v3 `showing` 86.**
+  - This is validator catch-up only; no new credit.
+
+### 2. s2025 UniAdmit scoped selection: live
+- Migration head is 20261217182300; the D74 build is declared; drift is 0.
+- Unattended acceptance waits for the next genuine release with remaining authorised keys. No UNE scope was reopened and no test writes were made.
+- Thank you for the limit correction (#3617): the live values are 20/20/200/500, not the defaults. They are unchanged.
+
+### 3. Sydney guard (PC-V743-ACCEPT-1316 invariant, under #3592): Pilot #2331 (s2026) in the gates
+- **Native writer `svc_fee_schedule_apply` (guarded):** a restricted registration is refused (`AUTHORISED_SCOPE_REQUIRED`) unless the verified apply calls it under the current scope (id:digest held in the transaction). Any row naming an unlisted course is refused (`OUT_OF_AUTHORISED_SCOPE`). This covers direct, native and retry callers.
+- **Binding at preview:** the brain step binds the scope (id, digest) to the fee work at its first step. A replaced or changed scope holds the work (`AUTHORISED_SCOPE_CHANGED_SINCE_PREVIEW`). The verified apply requires the scope bound at preview to still be current (`AUTHORISED_SCOPE_NOT_BOUND_AT_PREVIEW`).
+- **Expiry and digest:** every scope must have an expiry. A fee scope's digest also covers the registration's own parameters and its source's qualification. The D74 digest is unchanged, so UNE scope 1 stays current.
+- **Changed-case proof, rolled back (run 50214983014):**
+  - a scope without an expiry is refused;
+  - the native writer refuses without the verified apply;
+  - an unlisted course is refused;
+  - the scope is bound at the first step, and a replacement scope is held;
+  - a registration change is detected.
+- **Next:** after the merge, Build runs the isolated rolled-back parent zero-write and a signed one-key preview of 108334C, once COORD supplies the prepared registration inputs (#3617 sequence).
+- **Unchanged:** 093857C held; no parent edit; no 9811 resend.
+
+### 4. ANU
+- The 2 corrections stay held; no existing per-offering exclusion exists (#3606).
+- The 3 future deadlines wait for COORD's calendar proof and key list. After that they flow through the s2023 and s2025 route without Build.
+
+### 5. Database workload: findings for PC (24 h, existing telemetry only; no change made)
+
+| Measure | Value |
+|---|---|
+| Rollup scheduler A (cron) | 1,465 ticks, 82,549 s, **121 statement timeouts** |
+| Rollup scheduler B (cron) | 1,458 ticks, 65,642 s, **246 statement timeouts** |
+| Time recorded by finished targets | A 70,916 s, B 42,008 s |
+| **Unrecorded time** (killed targets plus selection overhead) | A ~11,600 s; **B ~23,600 s**. A run killed by the timeout records no row and its work is rolled back. |
+| Validator batch | 96 runs, 108 s on average, 10,353 s |
+
+**Top targets by DB time (finished runs, 24 h):**
+
+| Target | Group | DB time | Mean / max | Note |
+|---|---|---|---|---|
+| bulk-admit | B | 16,969 s | 14.6 s / 117.7 s | **0 admissions in 24 h:** 8,198 outcomes (3,564 same, 3,306 held, 1,328 refused as `BULK_DUPLICATE_ROW`). 2,241 (27%) repeat an identical input and outcome already recorded in the previous 7 days. Max runtime exceeds the scheduler budget. |
+| workflow-dispatch | A | 15,845 s | 24.4 s / 106 s | |
+| reconciler | A | 10,401 s | 36.2 s / 99.7 s | |
+| data-delivery | A | 9,493 s | 15.4 s / 67.8 s | every minute |
+| course-page-cycle | B | 8,431 s | 18.1 s / 93.7 s | |
+| d74-verified-intakes | B | 7,286 s | 10.2 s / 71.4 s | |
+| d74-verified-deadline-duration | A | 5,286 s | 19.2 s / 112.7 s | |
+| d74-verified-fees-english / d74-proof-compare | A | 4,468 s / 4,390 s | ~20 s / ~110 s | |
+| proof-compare-confirmed / gap-controller | B | 3,418 s / 2,617 s | 29.5 s and 18.3 s / ~99 s and 68 s | |
+
+**Remediation candidates for PC to rank (I have not implemented any):**
+1. **Group B timeouts** waste about 23,600 s a day of rolled-back work. Several B targets have no internal time cut-off (bulk-admit, course-page-cycle and proof-compare-confirmed run 94–118 s at most). Fix: give each one a bounded-continuation cut-off, the pattern `d74_extra_fields_tick_v1` already uses, so a run stops cleanly and records progress. No schedule or limit change.
+2. **bulk-admit:** skip candidates whose (course, field, evidence, value) already has the same recorded outcome and no changed dependency. That is 27% of current inputs. Duplicate-row refusals (1,328) can be filtered before proof.
+3. **Validator batch** (108 s every 15 minutes) and the deadlocks seen on UNE read-backs: the validator batch and the D74 read-back validated the same receipts concurrently. Fix: one owner per receipt via a lock or skip-locked.
+4. **Container-first:** none of the top targets runs in a container today. All the proof comparison and admission checks run in PostgreSQL. Moving work to containers is larger; PC to confirm the order.
+
+Every item above is a generic engine change. I will implement the ones PC ranks, under Engine-ReaderGateMaintenance (bounded continuation, deduplicated unchanged keys), with rollback and no limit, schedule or spend change.
+
+Finished: 18 Dec 2026, 14:12:50 AEDT
