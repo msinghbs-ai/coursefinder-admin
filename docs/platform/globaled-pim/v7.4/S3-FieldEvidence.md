@@ -10,6 +10,8 @@ RECOMMENDED EFFORT: High
 ASSIGNMENT: PC-S3-FE-05 | PC-V743-AU53-22 | Own complete configuration drafts for 22 providers
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
+Use “Combined evidence for COORD-S1” in docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md. Address reusable findings to COORD-S1 in your own outbox, with the exact course, offering, field, source, result and retry trigger. Cross-reference PC-V743-AU53-31 where relevant. Preserve your 22-provider scope and progress independently authorised keys immediately.
+
 PC-V743-AU53-25 takes priority. Read FIELD-CONFIGURATION.md section “Workbook and scoped submission” and recipe v0.8. In private Drive open “StudySearch AU 2027 — Course links and academic entry register”, Field Configuration AU53 S:T. Update your assigned university and academic entry sections. Progress unchanged independently qualified, authorised rows or exact field manifests immediately via existing permitted UniAdmit controls. Preserve automatic processing and protected validation. No blanket batch, direct SQL or self-approval.
 
 PC-V743-AU53-24 continues. Start with docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md v0.8 and the linked Melbourne, Sydney and Newcastle exports. Use A–G field comparisons, F first. Include a reusable lesson and negative control with material results. Build handles shared engineering only. Continue #3664. Read FIELD-CONFIGURATION.md section "Field delivery from evidence to admission", all five current outboxes and pending claims. Start with 112541F, 071256K and the UNSW link cluster. Return each supported rule pair or exact unresolved dependency immediately. Continue all assigned fields through verified results within existing authority.
