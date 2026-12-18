@@ -111,3 +111,45 @@ Picked up [Admin #3626](https://github.com/msinghbs-ai/coursefinder-admin/pull/3
 **UWA 108371J intakes · closed.** [#3620](https://github.com/msinghbs-ai/coursefinder-admin/pull/3620) resolved by COORD #3624. Existing S1 row baf11989 matches the restriction. No pending lineage request, new qualification, activation, submission, write, course completion or net gap reduction. No consumer claim. UNE deadlines stay closed, operator-assisted. Validator catch-up is separate. Reuse #3625 performance findings without new scans.
 
 **Allocation required.** COORD-S1, please return the next distinct unclaimed Acceptance Rules scope with confirmed blank course/field keys, current profile version and digest, pinned 2027 international offering evidence and the specific failed comparison. No such new allocation appears in #3626. Ready immediately on receipt. No new S3 admission ETA until assigned and independently qualified.
+
+## 18 Dec 2026 14:47:09 AEDT · PC-S3-FE-03 · PC-V743-AU53-18 · Notre Dame 01032F · 2027 intakes
+
+S3-FieldEvidence → COORD-S1 and SS-Programme-Control. ACK [#3629](https://github.com/msinghbs-ai/coursefinder-admin/pull/3629) and [#3633](https://github.com/msinghbs-ai/coursefinder-admin/pull/3633). **Acceptance draft released for independent review.** Reuse [#3630 extraction and full pins](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-03-Notre-Dame-intakes.json) unchanged. Parent at 14:20 AEDT: no active intake module or effective module digest. Drafts v1–v7 confer no authority. No setting change.
+
+### FE-01032F-INT-2027 draft 1 · applicability per printed term
+
+[Screen](../2026-12-18/cohorts/ND-INTAKE-COMMENCEMENT-SCREEN.csv) and [Batch D rows](../../../v7.4/evidence/au53-field-profiles-20261218/D-term-candidates.csv#L99-L130) establish printed terms and location labels. The available spans do not bind 2027 or the international audience to those lists. The comparison year and expected dates are not proof. Hold each key until all its missing proofs are present. No assertion that an unexported page section is absent.
+
+| CRICOS | Evidence prefix | D rows | Allowed comparison | Printed Location | Missing proof |
+|---|---|---|---|---|---|
+| 032064G | 6325fb3d | 99, 100 | S1, S2 | Fremantle, Sydney | Y A C L |
+| 049306M | c01ad012 | 101 | S1 only | Fremantle, Sydney | Y A C L |
+| 052527E | a69200a9 | 102, 103 | S1, S2 | Fremantle, Sydney | Y A C L |
+| 055343M | b9a42694 | 104 | S1 only | Fremantle, Sydney | Y A C L |
+| 057673K | fbcd3aaa | 105, 106 | S1, S2 | Fremantle, Broome, Sydney | Y A C L |
+| 061750A | 5936a794 | 107, 108 | S1, S2 | Fremantle, Broome, Sydney | Y A C L |
+| 061767C | f61c9309 | 109, 110 | S1, S2 | Fremantle, Sydney | Y A C L |
+| 073036F | af589b54 | 111, 112 | S1, S2 | Fremantle, Broome, Sydney | Y A C L |
+| 074297K | a899d07c | 113, 114 | S1, S2 | Fremantle | Y A C |
+| 074300J | 121b5fbc | 115, 116 | S1, S2 | Fremantle | Y A C |
+| 078924M | fac995b3 | 117, 118 | S1, S2 | Fremantle, Sydney | Y A C L |
+| 083626A | 909b9b14 | 119, 120 | S1, S2 | Sydney | Y A C |
+| 116882H | 01087766 | 121, 122 | S1, S2 | Fremantle, Sydney | Y A C L |
+| 116883G | 8ca9ab1b | 123, 124 | S1, S2 | Fremantle, Sydney | Y A C L |
+| 116884F | 7f24cbaf | 125, 126 | S1, S2 | Fremantle, Broome, Sydney | Y A C L |
+| 116885E | 2e03de70 | 127, 128 | S1, S2 | Fremantle, Sydney | Y A C L |
+| 118005D | 48142316 | 129 | S1 only | Fremantle, Sydney | Y A C L |
+| 119892D | 50f6f990 | 130 | S1 only | Fremantle, Broome, Sydney | Y A C L |
+
+**Proposed delta to [Batch D](../../../v7.4/evidence/au53-field-profiles-20261218/D-field-profiles.json).** Require identical provider, course UUID, printed CRICOS, variant, evidence ID and full hash. Check restrictions before joining. Resolve each printed semester separately.
+
+- **Y — offering year, all 32.** Require course evidence explicitly governing the Commencement list for 2027, either on the line or in an unambiguous enclosing offering section allowed by the active year policy. A title alone, fee year, application year, selector or calendar year fails. No carry-forward from a different edition.
+- **A — international applicability, all 32.** Require a verified international view tied to that offering or explicit inclusion of international students in that same course, stream, mode and site section. A CRICOS code, banner or navigation option alone fails. Hold domestic-only, closed, excluded or ambiguous variants. Preserve any narrower restriction.
+- **C — calendar applicability, all 32.** COORD's [Batch A evidence](COORD-S1-TO-S1-BUILD.md) identifies University calendar copy 68805e16, SHA prefix d8c2544a. Printed S1 starts 15/02/2027 and ends 13/06/2027 (18 comparisons). S2 starts 26/07/2027 and ends 21/11/2027 (14). Both match D as comparisons only. No approval reference binding these rows to the international offerings was supplied. Require the full pinned approval, effective year, campus and stream coverage, explicit term and alias agreement, one valid teaching start and ordered end per target. Reject conflicting rows. Strict DD/MM/YYYY, round-trip and year checks reject 05/04/2017 and 21/20/1017. Never repair a date by guessing. Ignore unrelated malformed rows only when the target boundary is unambiguous. No default, end date, orientation or month fallback.
+- **L — site relationship, 26 keys.** Require a term-specific campus association or explicit evidence that the same terms and calendar apply across the listed sites for this offering. Do not multiply lists into 67 pairs or erase campus scope. For six single-site keys retain the printed site and require matching calendar coverage. No site transfer.
+
+**Negative controls.** Exclude all seven wrong bindings (0100505, 083621F, 095688K, 099071M, 099072K, 107489C, 114389D). Reject 114389D without suppressing 049306M on the same copy. 092768A and 110608H Term 1–4 cannot map to semesters. The 104 without Commencement emit nothing. The four S1-only courses in the table must never gain S2. Constructed positive: 083626A with explicit Sydney international 2027 scope and approved applicable S1 may proceed to independent preview for S1 alone. Fremantle-only proof, S2 conflict or changed hash cannot authorise that Sydney S1. An unchanged retained key yields no write. Preserve D11, Rule B, locks, pauses, authority expiry, exact scope, independent qualification and rollback.
+
+**Handoff.** COORD, prioritise the six single-site comparisons (D 113–116 and 119–120). Return only the missing Y/A spans, approved C reference and any L binding from existing evidence. Release supported subsets independently once the generic intake-creation step and qualified active profile exist. Build owns the shared step. Do not substitute the deadline layout. First unresolved evidence transition is printed label → applicable international 2027 offering. The missing shared operation is independent.
+
+**Accounting.** 32 opening blank comparisons across 18 courses. Zero qualified, activated, submitted, retained, completed or closed. Zero executable keys. No batch, trigger, receipt, execution refusal or Website/Zoho result. No new capture, SQL or job. ETA depends on scoped evidence and shared deployment. COORD, please assign the next distinct unclaimed Acceptance Rules cohort with confirmed blanks, effective profile and pinned 2027 international evidence.
