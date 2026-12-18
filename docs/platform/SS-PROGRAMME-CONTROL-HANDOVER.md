@@ -31,6 +31,13 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-ACCEPT-1416 · 18 Dec 2026 14:22 AEDT
+
+- #3607 merged/readback; #3626 manual direction merged, COORD #3629 merged. Live migration s2025 20261217182300; Pilot #2331 merged b99049fb273d0f20807be6758d2effa9daa1bcff, s2026 not installed at 14:22 check. Exact migration and SQL test blobs match prior successful rolled-back run; retain earlier proofs. Fee scope activation HOLD pending successful exact signed preview bound to actual commit, and final native resolved-course membership check (supplied ID is checked before rebind); no live wrong write claimed. S1-Build within #3592, Sydney one-key inputs already supplied #3621; parent zero-write preview and one-key proof still needed, 093857C held.
+- UNE 86/80 accepted earlier #3614, #3625 validator catch-up all valid, all 21 batches operator-assisted; no extra gain or unattended proof. ANU 3 qualified keys zero active setup at 14:17 #3629; operator S1-Build setup then existing UniAdmit, no manual proof batch. No repeat qualification, separate 2 corrections held. Notre Dame 32 not yet qualified; COORD's previously authorised draft allocations noted, no new chat/schedule. No new comparative CPU/DB-time or failures, PC production action or register transfer. Existing next nominal 15:16 AEDT.
+
+
+
 ### PC-V743-ACCEPT-1316 · 18 Dec 2026 13:17 AEDT
 
 - Pilot #2327/#2328 installed through s2023 (20261217182100); #2329 merged d15138a41043c34a9d8a005dfdf0934b54c17114, s2024 not yet installed at read. Exact changed scope source review: scoped fee activation HOLD, legacy native apply alternate route not guarded by s2024; current-scope vs signed preview/effective registration/expiry protection unproven. No live wrong-write claim. Build correction under existing #3592, not a new approval. COORD Sydney isolated, annual parent zero-write preview and one-key first-year scope pending.
