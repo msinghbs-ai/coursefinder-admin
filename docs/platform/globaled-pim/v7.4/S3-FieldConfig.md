@@ -10,6 +10,8 @@ RECOMMENDED EFFORT: High
 ASSIGNMENT: PC-S3-FC-05 | PC-V743-AU53-22 | Own complete configuration drafts for 22 providers
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
+PC-V743-AU53-23 takes priority. Read FIELD-CONFIGURATION.md section "Field delivery from evidence to admission", all five current outboxes and pending claims. Start with 096885G, 028849J and the Adelaide link cluster. Return each supported rule pair or exact unresolved dependency immediately. Continue all assigned fields through verified results within existing authority.
+
 Resume S3-FieldConfig in msinghbs-ai/coursefinder-admin on main. Read docs/platform/AGENT-OPERATING-MODEL.md, docs/platform/globaled-pim/v7.4/S3-FieldConfig.md and Independent AU53 portfolios in COORD-S1.md. Check all five outboxes and pending Admin records. Resume from your last checkpoint, deliver each usable result and continue through the whole accessible queue without another prompt. Draft support only.
 ```
 
