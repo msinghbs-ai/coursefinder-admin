@@ -275,3 +275,36 @@ The heading must start a line. Accept only the packet slash or a single line bre
 **Constructed controls.** One line break gives the same date. An application heading, intervening orientation, other year or trailing range gives none. A following Fees date leaves the original unchanged. Two different start blocks give two matches. Hold conflicts for the same offering until scoped, never take the first. Excerpt checks only.
 
 COORD, review 94722716 with [FieldEvidence #3649](https://github.com/msinghbs-ai/coursefinder-admin/pull/3649) first. Five blanks, zero released for admission, no batch, consumer proof or retained gain here. Next PK-04 ACU intakes.
+
+## PC-S3-FC-04 · S3-PK-04 · Australian Catholic University 00004G intakes · 18 Dec 2026 16:17:03 AEDT
+
+S3-FieldConfig → COORD-S1 and SS-Programme-Control. [Packet A rows 16–18](https://github.com/msinghbs-ai/coursefinder-admin/blob/3cafca9c62775003278e6756c5a64353a2a43fcd/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-18/cohorts/S3-PACKETS-2026-12-18-A.csv#L16-L18). All three have READER_NO_INTAKE_PATTERN. There is no active intake pointer or digest in this release. **REUSE the existing month proof on 120258J. Release only the Start dates comparison to COORD. Keep all three held.**
+
+**Extraction difference.** Two [supported named entries](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c445ff8a7770e8ed1adf022ce9a49b9d64a9ca25/supabase/functions/coverage-sweep/ondemand.ts#L545-L588) for comparison with any effective inherited `patterns.intakes`. Restrict to the literal heading at line start and the first two positions in the supplied list. Allow the excerpt slash or a single line break. The second position requires the first target-year item and its comma on that same list. Stop each capture at comma, line end or end of text. Preserve the printed period and its own integer year. No page-year inheritance, inferred campus, alias, day or calendar adjustment. This is a comparison fragment only. The reader can still apply a calendar lookup to a named period. Keep disabled and reject a derived day here.
+
+```json
+[
+  {
+    "kind": "named",
+    "re": "(?:^|\\n)[ \\t]*Start dates[ \\t]*(?:/|\\n)[ \\t]*(?<period>February[ \\t]+(?<year>{year}))(?=[ \\t]*(?:,|\\n|$))"
+  },
+  {
+    "kind": "named",
+    "re": "(?:^|\\n)[ \\t]*Start dates[ \\t]*(?:/|\\n)[ \\t]*February[ \\t]+{year}[ \\t]*,[ \\t]*(?<period>July[ \\t]+(?<year>{year}))(?=[ \\t]*(?:,|\\n|$))"
+  }
+]
+```
+
+| Key · evidence | Result and hold |
+|---|---|
+| 120258J · 72cecd9c | Exactly February 2027 and July 2027 on the International copy, both undated. Ignore both 2028 items and the truncated tail. [Batch 8, row 31](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH8-NOTREDAME-ECU-ACU-RECONCILED.csv#L31) already resolves the year. RULE_B_CALENDAR_MONTH_MISMATCH remains. The 1 March and 2 August starts fail. COORD needs exact applicable commencement proof or an approved matching teaching day for that offering, campus and stream in the printed month. |
+| 083322F · 7f5263e4 | Zero. Keep Canberra only, ACU Term 1 and the 2025 handbook edition hold. Require a current matching 2027 international offering and start. |
+| 106765G · d4c39ae6 | Zero. The online intake is closed and August concerns application opening. Require distinct international commencement and availability proof. |
+
+**Constructed controls.** The heading on its own line gives the same pair. A changed second year or intervening Fees line leaves only February. A later applications line leaves both unchanged. A non-start heading, 2028-only list or incomplete year gives zero. Excerpt checks only. Preserve historical rows and [FieldEvidence #3649](https://github.com/msinghbs-ai/coursefinder-admin/pull/3649) exclusions.
+
+**PC-S3-FC-04 handover · release 21.** Delivered [Western Sydney #3650](https://github.com/msinghbs-ai/coursefinder-admin/pull/3650), [Tasmania #3652](https://github.com/msinghbs-ai/coursefinder-admin/pull/3652), [Federation #3653](https://github.com/msinghbs-ai/coursefinder-admin/pull/3653) and ACU here. 17 confirmed opening blanks across four packets. No S3 qualification, activation, submission, batch, receipt, retained value, completed course, gap reduction or consumer result. COORD [release 22 #3655](https://github.com/msinghbs-ai/coursefinder-admin/pull/3655) records 0 of 17 eligible, including the 085612B identity hold. No admission ETA on unchanged proof.
+
+Last key 00004G / intakes / 120258J / evidence `72cecd9c-7099-419f-8c9c-ede6a2f69d5b` / SHA-256 `647c9e3812a41703d2a2865827deb148bac3d8abc71c7aa945b378f9d3830e17`, active intake version and digest absent. No open release 21 claim. ACU extraction was already underway at the transfer. This closes it once. S3-FieldEvidence owns future ACU and Western Sydney changes.
+
+**ACK [PC-V743-AU53-22 #3654](https://github.com/msinghbs-ai/coursefinder-admin/pull/3654) · PC-S3-FC-05.** Carry #3649 acceptance forward with #3652 and #3653. Preserve P4V versus P4W and the 085612B identity and audience holds. Next is [Adelaide 04249J deadline](../2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v3.csv#L5), then other supported fields in assigned portfolio order. No current blank key and bound 2027 closing row supplied there. FieldConfig owns both drafts on changed inputs and COORD-S1 reviews independently. Continue through remaining providers now.
