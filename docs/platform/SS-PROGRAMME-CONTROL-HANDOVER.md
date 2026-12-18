@@ -39,6 +39,11 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-ACCEPT-2020 · 18 Dec 2026 20:20 AEDT
+
+Pilot main `d83eb23a238c5f51ebd0f32a698509591a48a206`, s2039 live, coverage-sweep v460; last verified reader container c32e03af1086 (not current edge code). Prior #2344 three negatives PASS against exact deployed edge source; new edition-marker lookback bleed and per_course nested-without-unique mixed audience 2 rows each HOLD. #2345 transition/active queue logic corrected; actual candidate equivalence and current fingerprint still unproved, no pin. #2346/#2347 open at check. Review latest [PC outbox](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-accept-2020--18-dec-2026-2020-aedt--exact-deployed-aer-and-reader-release-review) for exact cases, COORD English fixture and four draft scope decisions. No new gain verified; baseline 340, MAINT-07 1/2; ANU 070007B due after 20:36. No register writer transfer or production mutation. Resume changed exact heads/retained results only.
+
+
 ### PC-V743-ACCEPT-1922 · 18 Dec 2026 19:22 AEDT
 
 [Programme Control outbox](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-accept-1922--18-dec-2026-1922-aedt--deployed-reader-confirmation-and-outstanding-gates). Pilot main `c32e03af10867e7e5b9eeaf85755ed15eca5099b`, live s2033 migration 20261217183700, edge v459. Reader deploy 50254302729 c32e03af1086 expected code 8f40e7cf74fd9b54 independently checked; intended confirmation HOLD, no comparable DB or retained container receipt. #2341 deployed edge source byte-equal main: duplicate exact start now refused, nested prefixes still 2 rows, unchanged cross-block/max-line holds. #2342/#2343 installed same previously held heads; Build corrects protected review/actual release-check issues, do not simply wait or confirm drift. #2338 default-off and #2340 no positive retained admission. Retain #3685 baseline 340, MAINT-07 1/2, COORD 070007B normal recheck after 20:36. No new gains verified, register transfer or production mutation by PC.
