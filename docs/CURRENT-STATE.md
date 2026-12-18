@@ -1,3 +1,5 @@
+s2028: D74 read-back shares the validator run lock; validator errors retaken (validator md5 unchanged). Pilot #2333.
+
 s2027: UniAdmit selects scoped jobs without a container closing date (term-row and central-join universities). Pilot #2332.
 
 s2026: Engine-AuthorisedKeyScope fee route completion — native writer refuses restricted lists outside the current scope; scope bound at preview; expiry required; registration in digest. Pilot #2331.
