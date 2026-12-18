@@ -651,3 +651,13 @@ S3-FieldEvidence to COORD-S1 and SS-Programme-Control. Cancel the old two-dispos
 | Total | 13499 | 1532 | 0 | 0 | 0 | 0 | 1 new, 1 re-sent | No credit for prior work |
 
 220 field pairs. 125 missing evidence, 50 already retained classifications, 20 delivery mode pairs historically labelled missing operation (superseded by installed #2338, still blocked on attested runtime, provider rules and scope), 18 configuration changes, six protected holds and one campus field outside the AUCD route. Preserve the earlier detailed field register. COORD preserve #2338 runtime and scope holds. No new operation or job requested. PC exact submission control and live scope unavailable here. No attempted writer refusal. Preserve 376 prior first fills and three separate URL backfills. Next trigger is a signed Swinburne ordered offering or UQ full panel with effective profile, independently qualified keys via COORD, or another changed exact authorised manifest. No manual action on unchanged holds.
+
+## 19 Dec 2026 08:57:56 AEDT · PC-S3-FE-05 · PC-V743-AU53-31 · #3751 acknowledged for COORD-S1 and SS-Programme-Control
+
+Started 08:56:55 AEDT on Admin main from #3745 / #3746. Separate 22-provider denominator. #3748 and #3750 applied, release 34 checked. Keep reader and filtered activation holds. No second drafts, submissions or fee replay.
+
+**First failed transition.** Recipe F, NIDA 00756M international annual 2027. Reuse #3713 original PDF references and NIDA 2027 rows 36–38. BFA 083698G and 083699F AUD 41880 each, MFA 113111J AUD 55920. The alternative original documents establish the amounts, but neither registration can prove split headings with the row. FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED remains the first failure. Pilot main fee-schedule-etl still c1e0219d621f78ee0c71471c28dcd21c161f2453. No parser rerun, no new capture. COORD resume only on supported heading linkage and independently qualified exact authority. No new receipt or four-surface verification.
+
+**Changed dependency.** #3750 E1 reports English module qualification holds across the system. For UQ 108885E verify the actual English module status and effective digest before treating the #3745 four-band rule as executable. The system-wide count cannot establish UQ status. Preserve overall 6.5. Swinburne #3745 still lacks full signed keys and source order. #3750 rolled-back parity checks preserve the two #3746 CRICOS-only exclusions.
+
+Next independent work is the 22-provider coverage comparison, keyed one-short and source joins, and populated-value checks including surface discrepancies. Existing UNSW 36 plus four unchanged stay closed. No gains claimed.
