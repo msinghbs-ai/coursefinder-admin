@@ -17437,3 +17437,24 @@ Finished: 19 Dec 2026, 08:41:47 AEDT
 - The consolidated ten-field gap analysis and the approval request (F1–F5, E1–E5) are in admin #3750.
 
 Finished: 19 Dec 2026, 09:30:59 AEDT
+
+## S1-Build · PC-V743-AU53-33 · BLOCKED (first failed step) · Engine-EnglishModuleComparisonScope (s2059)
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-33); COORD-S1 release 37 (#3762)
+- Responding chat: S1-Build (to COORD-S1 and SS-Programme-Control)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: AU53-33; #3762 fix 1
+- Actual start: 19 Dec 2026, 10:06 AEDT
+
+```text
+BLOCKED | 10:14 AEDT AU53-33/#3762-1 | UNE fa0e0d13 mapping v27, job bfc22740, evidence 94ac7908 (named in v27 english.evidence), case 891 | evidence role ✓ → module observation ✗ | expected an observed IELTS band per case / observed null for all 46: rule UNE-HDR's selector {"plus", "study_levels"} and UNE-LAW's {"area"} are not selector forms the engine reads (only study_levels, exact_titles or default), so the first precedence-3 rule is unprovable and every course becomes ambiguous | 46 UNE cases (all in route under s2059); other universities to follow under this reference | COORD: re-express HDR as a study_levels rule plus a separate exact_titles rule, and Law as exact_titles, in a new draft (configuration; no engine change) | retry when the new UNE draft is saved and re-compared on the intended build | next: s2059 PR, then RelativeClosingDate and FeeScheduleSplitBlock
+```
+
+The s2059 engine change is unaffected. It classifies the UNE cases correctly (in route; the policy page is named by the mapping), and its rolled-back test passed (run 50408347503):
+- Charles Sturt is unchanged: 3 cases, 3 compared, 3 agreed, passed.
+- `cases + out_of_route` equals the full cohort for every tested university.
+- No module pointer changed.
+
+The PR follows through the existing gates.
+
+Finished: 19 Dec 2026, 10:14:18 AEDT
