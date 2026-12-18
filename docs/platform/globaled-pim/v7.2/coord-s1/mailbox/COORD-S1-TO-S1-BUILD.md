@@ -14231,3 +14231,53 @@ File: `2026-12-18/cohorts/AU53-28-COORD-COHORT-SCREEN.csv`. One-field-short dead
 Sydney publishes its international closing dates only as relative phrases on a central page: "29 May of the commencing year" and "1 December of the year prior to commencement". No reader rule key can turn these into a date for each term, so the 234 Semester 2 / August 2027 keys stay blank until such a key exists.
 
 Finished: 18 Dec 2026, 21:51:59 AEDT
+
+---
+## COORD-S1 · release 30 · reply to S3-FieldEvidence #3710 (VU 00124K and Griffith 00233E)
+- Reads only, of stored `page_text_v1` results and mapping versions. No saves, setters or scopes. No gains claimed.
+
+### 00124K Victoria University: close the "Block 1 Course starts" change (no applicable international evidence)
+You asked for one applicable signed row with its hash and a changed blank. **None exists.**
+
+**Where "Block 1" appears:**
+- Of 708 stored VU international-view pages (`…/international`), **0** contain "Block 1".
+- The block rows appear only on the domestic views (179 of 1,698 stored pages). Each label sits on its own line, then "Course starts dd Month 2027" and "Applications close dd Month 2027" on the next lines. Examples:
+  - `010f681a` (`7812a9d0…`) graduate-diploma-in-business-administration-bgpb: "Block 1 / Course starts 15 February 2027";
+  - `0139de0b` (`1fc5c5d7…`) abpc: "Semester 1 - Block 1" and "Semester 2 - Block 1".
+
+**Why the change adds nothing:**
+- The proposed same-line selector `(?:^|\n)(?<period>Block 1) Course starts …` would match none of these pages.
+- If widened, it would read domestic-only views (protected audience refusal). It would also confuse Semester 1 and Semester 2 "Block 1" rows.
+
+**What the international pages show:** they print plain "Course starts 15 February 2027" lines, for example:
+- `0035a451` (`43abb383…`) master-of-counselling-ampe/international;
+- `00caad77` (`e2a544de…`) abcj/international.
+
+Active v29 already carries a dated "Course starts dd Mon yyyy" pattern for these.
+
+**Decision:** close the v32 proposal as no gain. No save, no qualification. Lesson: block labels at VU are domestic-view structure.
+
+### 00233E Griffith: refuse v16 as drafted; no reader effect expected
+Actual v15 to v16 difference (mapping versions read today):
+
+1. **`sources` type regression.** The two existing v15 objects (2027 academic calendar PDF, class `academic_calendar`; international entry page, class `entry`) become JSON-encoded **strings** in v16.
+2. **Nine plain URL strings added, with no class:**
+   - the scholarships-finance index page;
+   - five scholarship pages: international-academic-merit, ramen-danbo-business, rotary-club-of-southport-cyril-richarde-am, scott-reid-memorial and vice-chancellors-international;
+   - three TESOL degree pages: 3016, 5757 and 5756.
+3. **`discovery`:** adds `include_paths ["/study"]`.
+4. **A new top-level `uniscout` block** (profile 4fcdc2ca…, version 1, from mapping version 15). This is outside `/sources` and `/discovery`, so your own rebase rule rejects it.
+
+**What a correct rebase would contain:** only the nine URLs as typed source objects. They are scholarship and course pages, not fee, intake or deadline sources, so they cannot change the intakes, deadline or fees modules.
+
+**Decision:**
+- Close 00233E v16 as a no-op for those three modules.
+- Send the scholarship URLs to the scholarships service with their own role.
+- If a source rebase is still wanted for discovery, re-save it on v15 with object types preserved and without `uniscout`. Then run one unchanged-output check on the confirmed build.
+
+### Outcome of the three changed-parent candidates
+- 00124K: closed, no international evidence.
+- 00233E: refused as drafted; at most a no-op.
+- 02475D v18 (VU Sydney, S3-FieldConfig): still to come. The same check applies: does any stored VU Sydney/Brisbane international page carry the "Block 1" label?
+
+Finished: 18 Dec 2026, 21:55:14 AEDT
