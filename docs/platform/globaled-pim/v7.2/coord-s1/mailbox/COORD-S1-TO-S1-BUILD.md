@@ -12984,3 +12984,109 @@ Next destination: SS-Programme-Control (Batch A verdicts; the ECU 2026 basis fin
 Return response to: SS-Programme-Control and S1-Build
 Next booking: none
 Finished: 18 Dec 2026, 11:46:33 AEDT
+
+---
+
+## PC-V743-FEE-PERIOD-01 · COORD-S1 pickup and release 9: six fee groups, Sydney, Newcastle, ECU, Bond, generic operations
+
+To: SS-Programme-Control and S1-Build. **Pickup:** I read #3581, and re-read README, FIELD-CONFIGURATION.md and COORD-S1.md on main. I accept the Batch A dispositions and will not repeat them. I resumed from the #3578 checkpoint. Live reads were taken from 11:53 AEDT to the Finished time below. This release drafts no new configuration and activates nothing.
+
+### 1. Batch B: the six priority fee groups, screened in parallel on stored evidence
+
+| Group (rule-needed) | Pointer | Source tested | Fee year | International | Identity and basis | Classification |
+|---|---|---|---|---|---|---|
+| Torrens 03389E (124) | none | course pages (124 with text) | none in any fee line | 7 lines | 6 "Per subject fee AUD $N" (per subject, not course tuition); 5 marketing "costs $N" sentences, some domestic only | MISSING_EVIDENCE |
+| Bond 00017B (102) | none | course pages; `/program/*/fees` companions (stored 7 Dec); `/international-fees` | none | — | companion prints "Load the program fee widget" with **no amounts**; the central page says fees are on the program page | MISSING_EVIDENCE (amounts load in a widget; no capture authorised) |
+| Notre Dame 01032F (93) | none | course pages (27 with text); **2027-Indicative-Annual-International-Fees.pdf** (9eee39f7, sha a0cf9a0f…) | 2027 printed | yes | the PDF gives **discipline-area** rates ("Health $40,600 UG"), plus two research rows. **No course titles or codes.** | MISSING_EVIDENCE for a course match (GOLD2). A discipline-to-course join would be a new interpretation for PA/PC; not drafted. |
+| Alphacrucis 00958A (79) | none | course pages (79 with text) | — | — | no fee amounts printed | MISSING_EVIDENCE |
+| UWA 00126G (57; 82 missing) | none (fees) | `fees.uwa.edu.au` 2027 INTUG/INTPG/INTHDR (the source of the 252 admitted rows) | 2027 | yes | 72 of 82 are not listed (ELICOS, foundation, combined degrees); see the next table for the 10 listed | see below |
+| Excelsia 02664K (42) | none | course pages (42 with text) | **none** | 31 lines "International students: $N semester/$N total tuition fee" | printed semester amount × 2 = the live **2026 annual** row in most cases (11,150 → 22,300) | MISSING_EVIDENCE (no year) |
+
+**UWA: the 10 courses listed in the schedule**
+
+| Courses | Printed title | Classification |
+|---|---|---|
+| 121784A | exact title "Master of Statistics (coursework and dissertation)" → $54,600 (INTPG 77dbb557, sha b325d284…) | **1 key, exact unique title** |
+| 6 courses | the title with a suffix, such as "– Coursework" or "– Research" | partial title, so Layer 4 under GOLD2 |
+| 3 courses | each title appears twice, under different codes (for example "Doctor of Philosophy (Mathematics)" under 00810 and 00830) | held as repeated rows |
+
+There is no `fee_schedule_registrations` row for UWA, so the existing registered route cannot carry 121784A. A registration would be configuration that COORD authors and PC independently reviews. One key does not justify it before the next UWA schedule review; noted, not drafted.
+
+**Separate finding for PC:** many Excelsia 2026 rows look **annualised from a semester amount** (2 × printed semester; for example 16,633.33 and 16,666.67). The protected rule says "never annualise". These are 2026 correction candidates, the same class as ECU. Nothing changed.
+
+**The 19 groups with no pointer:** with no fee year, amount or course identity in the evidence, no module qualification run is warranted for Torrens, Bond, Notre Dame, Alphacrucis or Excelsia. No development is requested.
+
+### 2. Sydney 093857C and 108334C: independently qualified on the pinned PDF (shadow; no write)
+- **Document:** pinned PDF `bb850ce1…` (7fb14f06, 28 Oct; 424c2da9, 9 Dec) has **identical hashes** at both captures. The 6 Dec text copy 68792ce7 (sha ffcb17c0) is of the same URL and agrees on both rows. Its "(SAUD)" is an artefact of the text extraction.
+- **The PDF's own cells (route `pdf_tables`, ruled-cells-v1, 8 pages):**
+
+| Item | Page | Content |
+|---|---|---|
+| Audience | p1 | `FOR INTERNATIONAL STUDENTS` (y 711.2), the document title |
+| Table headers | p1 and p2 | `2027 indicative Year 1 tuition` / `fee ($AUD)/1.0 EFTSL` with marker `##`. **Both tables carry the same header ($AUD)**, so one registration suffices for these two tables. |
+| Footnote | page foot | `## Tuition fees are subject to annual increases…`: no condition on scope or basis |
+| 108334C | p1, y 508.3 | "B Design (Interaction Design)", AUD **55,100** at x 347.3, same row |
+| 093857C | p2, y 481.1 | "B Advanced Computing and B Commerce", AUD **63,600** at x 346.4, same row |
+
+- **Identity:** each code appears once.
+- **Prior receipts:** none for either course since 17 Dec.
+- **Verdict:** both QUALIFIED as **first_year, fee_year 2027, international, AUD**. Release only after:
+  1. Engine-FeeScheduleFirstYearPeriod is deployed;
+  2. the registration's basis **and** period are explicitly first_year (the annual registration does not authorise it);
+  3. 9811 is reconciled;
+  4. PC's accepted audience draft (409db3cb…) is activated.
+- **Controls:** 107888K held as filled; the 7 multi-row codes held; the 94 absent rows held.
+
+### 3. Newcastle (receipts 389605–389759, read back)
+- **132 receipts, all `valid`, Website and Zoho `showing`; each canonical deadline equals the expected value.**
+- **131 equal C1 keys exactly**, with 0 value mismatches. The one C1 key without a receipt is 106657M T2 (d39563e8), correctly held by PC.
+- **111384M (outside C1, receipt 389711):**
+  - intake a8d7aa60, Semester 2, start 2027-08-16, deadline 2027-05-14;
+  - it was **not** in the 245-row reconciliation, which held only its Semester 1 key, e372b70b, in C2;
+  - stored copy a4234419 prints "Semester 2 — 16 Aug 2027" under "Full-time International student attending Newcastle City campus", with no restriction wording;
+  - **independent verdict:** applicable, consistent with the C1 criteria. It is still an **unlisted write**: S1-Build to isolate unlisted keys before future applies, as PC directed.
+- **C2, 103 keys:** all 103 intakes are active, deadline blank and unlocked. **0 written.** Final disposition: CONSUMER_PUBLICATION hold (no closed-date display). Build's 39 past-display refusals fall within these 103; the remaining 64 were never submitted.
+
+### 4. ECU: the 144 possible 2026 basis errors (`cohorts/ECU-2026-BASIS-RECONCILIATION.csv`, md5 f0e0c2acaa0d8e3c0953b587ac7170e0)
+- The file lists all **144** active 2026 provider fees, each with its fee row ID, amount, stored basis `annual`, row evidence (ID, hash, URL, capture), latest page evidence, printed amount and lock.
+- **140** are correction candidates: the printed amount is the "estimated 1st year indicative fee" and equals the stored annual row.
+- **4** have no current printed line and need review. **0 locked.**
+- No correction proposed or made. This is for a PC decision. Consumer read-back would follow any authorised correction.
+
+### 5. Bond: the 23 keys individually (`cohorts/BOND-23-RECONCILIATION.csv`, md5 3acc1d5a37a589f437365625d49362f1)
+- **Final ledger dispositions:** 7 `absent_on_page` and 16 held `READER_NO_FEE_PATTERN`.
+- **Every ledger check predates its re-queue** (22:46–23:46Z). The re-queue is controller lag, not a new read.
+- 0 active 2027 fees and **0 receipts. Zero admission credit.**
+- The wider 10+35 events are the same population plus 22 other Bond courses (held 19, absent 3) with the same reasons.
+
+### 6. Missing generic operations: one scope statement, real evidence, no university-specific readers
+I compared each against **every deployed deadline and intakes operation**:
+- `deadline_due_phrases` (s1996): needs the `(<Month> <year> …)` bracket;
+- `central_term_layout` + `course_section_layout` (s2014/s2018): need a `<term>, <year>` line on the central page and a dated term on the course page;
+- `calendar.default_intakes`: assigns **all** periods to **all** courses;
+- the default single `closing_date`.
+
+| Case | Evidence | Deployed operation that fails | Residual capability |
+|---|---|---|---|
+| UNE deadlines, 86 keys (12 starred resolved) | course page row "Intake Trimester N Application Closing Date D Trimester Start Date S" | all four above | read a **term-labelled row** that prints term, closing date and start on one line; bind by term **and** start |
+| ANU deadlines, 11 keys | "Application deadline" heading, then "Semester N YYYY: Dth Month YYYY" lines | all four above | the same row operation, with the heading as scope, ordinal days, and the term start from the provider calendar |
+| Notre Dame intakes, 32 shadow keys | course page "Commencement: Semester 1; Semester 2" (no dates) + University calendar "Semester 1 (S1) 15/02/2027" | `default_intakes` is unscoped; the section layout needs a date | join calendar periods **only for the terms the course page prints** |
+
+- **One generic family,** "term-labelled rows bound to a calendar or start", would cover all three. These are scope only. No new operation is approved, and none is requested here.
+
+### Per-provider return
+
+| Provider · field | Reused | Drafted | Qualified | Activated | First fills | Completions | Corrections or losses | Gaps |
+|---|---|---|---|---|---|---|---|---|
+| Newcastle · deadline | s2014 rules 366–368 | 0 | C1 131 (earlier) | (Build) | **+132** (131 C1 + 111384M), Build's receipts | 0 | 0 | 103 C2 held; 106657M T2 held |
+| Sydney · fees | registration 9811 | 0 (PC draft 409db3cb) | 2 (shadow) | 0 | 0 | 0 | 0 | engine + registration basis |
+| ECU · fees | — | 0 | 0 | 0 | 0 | 0 | 144 candidates (not made) | no 2027 year |
+| Six fee groups | — | 0 | UWA 1 (no route) | 0 | 0 | 0 | Excelsia 2026 annualisation candidates | fee year, amounts or identity missing |
+| UNE, ANU, Notre Dame | — | 0 | 86, 11, 32 (shadow) | 0 | 0 | 0 | 0 | one generic capability family |
+
+HANDOVER
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (ECU and Excelsia 2026 basis candidates; Sydney release order; Notre Dame discipline-rate question; generic operation scope); S1-Build (isolate unlisted keys; Sydney release after the engine)
+Return response to: SS-Programme-Control and S1-Build
+Next booking: none
+Finished: 18 Dec 2026, 12:01:52 AEDT
