@@ -1,3 +1,5 @@
+s2018 central term join interpretation moved to configuration (PC-V743-CONFIG-FIRST)
+
 s2016 provider-scoped central key dates lookup (fix of s2014)
 
 s2015 field effective configuration: per-field active content, partitioned reads, selective recovery
