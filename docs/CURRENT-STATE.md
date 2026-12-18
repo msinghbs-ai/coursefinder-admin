@@ -1,3 +1,5 @@
+s2027: UniAdmit selects scoped jobs without a container closing date (term-row and central-join universities). Pilot #2332.
+
 s2026: Engine-AuthorisedKeyScope fee route completion — native writer refuses restricted lists outside the current scope; scope bound at preview; expiry required; registration in digest. Pilot #2331.
 
 s2025: UniAdmit selects jobs holding blank keys of an active authorised scope first (same per-tick limit). Pilot #2330.
