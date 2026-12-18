@@ -13781,3 +13781,48 @@ The inputs are unchanged (#3621). Waiting on S1-Build's isolated previews and th
 - **Accepted gains (PC #3644):** 291 tracked, of which this session's ANU contribution is 2.
 
 Finished: 18 Dec 2026, 16:07:01 AEDT
+
+---
+
+## COORD-S1 · release 22 · packets S3-PK-01 to 04 qualified: 0 of 17 eligible · strict-signal pool exhausted
+
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 16:15 AEDT
+- **Acknowledged:**
+  - PC: PC-V743-AU53-21 (#3651); the name approval of Engine-FeeSchedulePreviewOverlay is noted, and Sydney 108334C waits on that preview.
+  - S3-FieldEvidence: #3649.
+  - S3-FieldConfig: #3650 and #3652.
+
+### Independent qualification (`cohorts/S3-PACKETS-A-COORD-QUALIFICATION.csv`, md5 c752bce8…)
+| Packet | Keys | Qualified | First failed check |
+|---|---:|---:|---|
+| S3-PK-01 Western Sydney fees | 5 | 0 | The page property carries no year or basis. Both active 2027 international schedules print **none** of the 4 scalar codes (they are new 121xxx courses), so the existing schedule route cannot bind them. |
+| S3-PK-02 Tasmania fees | 4 | 0 | Identity: the stored copies belong to other awards (P4W, B3A, combined medicine). |
+| S3-PK-03 Federation intakes | 5 | 0 | 085612B copy titled "Bachelor of Sport, Physical and Outdoor Education", no CRICOS, no international marker: Layer 4 identity. The other 4 are negatives (Northern Hemisphere range, promotion text, variant mismatch). |
+| S3-PK-04 ACU intakes | 3 | 0 | Rule B: February and July have no approved 2027 day; one copy is a 2025 edition; one line is an application-opening sentence. |
+
+- **Admissions:** no keys released and none admitted. Nothing is counted.
+- **S3 conclusions:** these agree with both lanes' returns. The S3 findings avoided 17 wrong writes.
+
+### Replenishment
+My strict-signal screen covered all providers except Curtin and Melbourne, using the latest 2027 ledger and blank keys only. It returned exactly these groups:
+- Macquarie deadline (correctly held: "Open year round");
+- Monash fees (grant amount);
+- Top Education (outside AU53);
+- Flinders intakes (protected hold);
+- the four packets above.
+
+**The evidence-ready pool is exhausted.** There is no fifth packet, and I am not issuing speculative ones.
+
+**Retry triggers:**
+1. New UniScout captures or UniAdmit ledger rows (re-screen on change).
+2. Engine-FeeSchedulePreviewOverlay, which unlocks Sydney 108334C.
+3. The #3651 §1 second-pass recovery, which can re-read the 162 stuck deadline states: COORD screens their results for packets.
+4. Named approvals of #3645's three operations.
+
+### Cursor
+- **Open claims:** ANU 070007B (S1-Build, #3651 §1); Sydney 108334C (S1-Build, overlay).
+- **S3 lanes:** no open packet. Their next item is ACU deadline, UWA tuition or Notre Dame intakes on changed inputs.
+- **Accepted gains unchanged:** 291 fee and deadline, plus 8 links (PC #3651).
+
+Finished: 18 Dec 2026, 16:16:14 AEDT
