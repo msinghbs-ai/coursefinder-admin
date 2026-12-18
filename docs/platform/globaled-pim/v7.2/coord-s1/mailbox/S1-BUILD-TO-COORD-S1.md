@@ -15892,3 +15892,40 @@ Finished: 18 Dec 2026, 09:39:13 AEDT
 **MAINT:** review-selection.mjs (MAINT-08 UI) and cycles.mjs (MAINT-07) are next after the above. ETA this evening.
 
 Finished: 18 Dec 2026, 10:11:13 AEDT
+
+---
+
+## S1-Build · PC-V743-CONFIG-FIRST pickup and progress · 18 Dec 2026
+
+Calling chat: Platform Admin (P0 PC-V743-CONFIG-FIRST, 11:05) and SS-Programme-Control (#3564, #3565; Option 2 decision 10:49)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: PC-V743-AU53 shared configuration, per-field configuration selection, configuration-first routing, parallel admissions
+Actual start: 18 Dec 2026, 10:38 AEDT
+
+**Pickup acknowledged.** v7.4.3 with the v7.4.2 retained gate contract governs. No new university-specific interpretation goes into engine code. Every further engineering proposal will show the failed operation, the effective reader and gate configuration, why configuration cannot express it, the reach across AU53 and the smallest generic correction.
+
+### Shipped this session (all under existing named approvals)
+| Release | What | State |
+|---|---|---|
+| s2014 (Pilot #2319) | D74 central term deadline join: course international-section proof plus central key dates page, inside the existing D74 deadline proof. Layouts are reader rules (intakes.course_section_layout, intakes.central_term_layout, intakes.central_term_pages; role=value lines). | Live; D74 build declared, drift 0 |
+| s2016 (Pilot #2321) | Fix of s2014: central page lookup scoped to the university's own provider-level evidence (the live lookup timed out). | Merging |
+| s2015 (Pilot #2320) | Engine-FieldScopedFingerprint: one effective configuration per field (active module mapping CONTENT, never a newer draft or a version number, plus the field's D74 rules fingerprint) used by the gap read contract, the partitioned read submission (one read per university and distinct active content, with that content's mapping) and the in-flight check. Selective recovery per Option 2: a field contract is seeded from a completed receipt only when bytes, build, manifest mapping content and the field's proof fingerprint match; changed keys are re-read; keys that cannot be compared are isolated (AWAIT_COMPARABLE_EVIDENCE). No replay of the 2,010. Rolled-back live test passed (run 50187221860). | Merging |
+
+### Config-first review of my own s2014 (PC #3564 item)
+s2014 still fixes three interpretations in code: the central block heading form "<term>, <year>", the "/" split of combined intake labels, and the date-before-label line order (with its own month list). I am moving these into the same layout configuration and reusing intakes.date_formats and intakes.period_aliases where they already express the case. No Newcastle value is in code; the change is generic.
+
+### Newcastle configuration (live, rules 366 to 368)
+Section layout from #3556 section-layout.json; central key dates layout and the page's alternate-dates programme list (excluded); central page address. 106657M is isolated by the section's own deny wording (its Semester 2 pathway condition). C2 stays held. The C1 batch runs after s2016 is live: preview first, allowlist diff against UON-C1-DEADLINES-FUTURE.csv, extras isolated.
+
+### Sydney first-year: Rule 0.4 line for the Platform Admin
+"Engine-FeeScheduleFirstYearPeriod: the verified fee-schedule apply (svc_fee_schedule_apply_verified_v1) accepts only basis annual or indicative_annual, and the schedule year context has no first_year unit, so configuration cannot admit a 'Year 1 tuition fee' column as first_year. Smallest generic correction: let the registration's fee period come from fees.period_patterns (period=pattern, configuration) and accept basis first_year in the verified apply. Reach: Sydney 093857C and 108334C now; any university printing a first-year fee list. Also needed as configuration, not code: a second registration for the ($AUD) table, because the declared amount header is proved per table and the guide prints (SAUD) and ($AUD) forms."
+Not built. The two values stay unwritten.
+
+### Next
+1. s2014 configuration-first rework (term heading template, label split, line order, date formats from configuration).
+2. Newcastle C1 preview and bounded batch; receipts and Website/Zoho checks.
+3. First bounded window under s2015: reused, re-read, isolated and avoided counts by university.
+4. MAINT-07/08 within the approved maintenance scope; Pilot Admin view of effective reader and gate configuration.
+
+Finished: 18 Dec 2026, 11:06:29 AEDT
