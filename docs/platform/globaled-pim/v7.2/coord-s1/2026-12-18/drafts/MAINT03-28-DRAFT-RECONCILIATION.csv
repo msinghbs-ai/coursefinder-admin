@@ -1,0 +1,25 @@
+provider_code,field_module,draft_version,active_version,gate_blocking_reason,what_the_draft_changes,coord_disposition,precise_reason,owner,retry_trigger
+00003G,intakes+deadline,32,30,identical_to_active,nothing,CLOSE no-op,Draft content equals active; nothing to qualify,none,none
+00109J,fees,51,49,identical_to_active,nothing,CLOSE no-op,Draft content equals active fees pointer,none,none
+01037A,fees,7,5,identical_to_active,nothing,CLOSE no-op,Rebind copy of v5,none,none
+02664K,intakes+deadline,4,3,identical_to_active,nothing,CLOSE no-op,Draft content equals active; Excelsia 108831H hold unchanged,none,none
+00005F,english,14,7,newer_version_exists,adds unanchored dated pattern {month} {day}  {year},REFUSE stale,Superseded by a newer version; the added pattern reads any date on the page as an intake (date role confusion),S3-FieldEvidence,none (no replay)
+00098G,intakes+deadline,22,14,newer_version_exists,fee pattern and period year,REFUSE stale,Superseded; UNSW 110654B already retained by receipt 392258,S3-FieldEvidence,none
+00115M,fees,18,16,newer_version_exists,fee_page_year and year_context text,REFUSE stale,Superseded by a newer version,S3-FieldConfig,none
+00125J,intakes+deadline,31,30,built_before_current_active,adds Open Universities Australia campus alternative,REFUSE stale base,Built before the current active; OUA is not an international offering,S3-FieldConfig,rebuild on active v30 without OUA
+00125J,fees,31,24,not_qualified,intakes patterns only (fees reader unchanged),REFUSE wrong module,Fees module output unchanged by an intakes-only change; no fee gain possible,S3-FieldConfig,none
+00099F,intakes+deadline,31,29,not_qualified,removes all 10 approved calendar periods; adds dated rows with month=Autumn/Spring,REFUSE,Removing calendar.periods breaks Rule B dating of every named session; a season name is not a month,S3-FieldConfig,draft that keeps calendar.periods
+00099F,fees,31,28,not_qualified,intakes patterns only,REFUSE wrong module,No fee reader change,S3-FieldConfig,none
+00111D,intakes+deadline,25,24,not_qualified,adds unanchored {day}-{month}-{year} dated pattern,REFUSE,Any dated text (closing date or census) would be read as a start; requires the Start date label,S3-FieldEvidence,anchored draft
+00111D,fees,25,24,not_qualified,intakes patterns only,REFUSE wrong module,No fee reader change,S3-FieldEvidence,none
+00219C,intakes+deadline,37,34,qualification_carried_from_another_version,adds unanchored {month} {day} - {year} dated pattern,HOLD,Pattern has no start label; carried v35 qualification does not cover it,S3-FieldConfig,anchored draft then exact qualification
+00124K,intakes+deadline,32,29,qualification_carried_from_another_version,adds Block 1 Course starts {day} {month} {year} row,CANDIDATE,Narrow labelled start; needs exact qualification of v32 itself,S3-FieldEvidence,reader build confirmation (S1-Build) then exact v32 run
+02475D,intakes+deadline,18,15,not_qualified,adds the same Block 1 Course starts row,CANDIDATE,Narrow labelled start; needs exact qualification,S3-FieldConfig,reader build confirmation then exact v18 run
+02475D,fees,18,17,not_qualified,intakes patterns only,REFUSE wrong module,No fee reader change,S3-FieldConfig,none
+00233E,intakes+deadline+fees,16,15,not_qualified,UniScout sources and discovery only,CANDIDATE unchanged-output,No reader pattern change; qualifies only by an unchanged-output run,S3-FieldEvidence,unchanged-output run after build confirmation
+00025B,intakes+deadline+fees,24,23,not_qualified,page_view query studentType=international and AUD $ marker,PC REVIEW (COORD own draft),COORD-authored 17 Dec; refer to Programme Control,PC,PC review
+00109J,intakes+deadline,51,31,qualification_carried_from_another_version,fee pattern and window_chars only,PC REVIEW (COORD own draft),Intakes output unchanged expected; fees side already active at v49,PC,PC review
+00116K,fees,59,30,qualification_carried_from_another_version,first_year period rule,PC REVIEW (COORD own draft),Melbourne fee locks and Build claims preserved,PC,PC review
+00116K,intakes+deadline,59,56,qualification_carried_from_another_version,switches page view to the fees tab and drops Start/Mid-year month pattern,REFUSE for intakes,Applying the fees draft to the intakes module would read the wrong tab and lose dated intakes,COORD-S1,keep intakes at v56
+00120C,intakes+deadline+fees,17,14,qualification_carried_from_another_version,entry table header ANU Entrance Rank to Entrance Rank,PC REVIEW (COORD own draft),Entry-only change; no fee or intake effect,PC,PC review with AER positive
+00301J,intakes+deadline+fees,36,35/28,not_qualified,widens session patterns,NO PROCESSING,Curtin paused,PC,Platform Admin unpause
