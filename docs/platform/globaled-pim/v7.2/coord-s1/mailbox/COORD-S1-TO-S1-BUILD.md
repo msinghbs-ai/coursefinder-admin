@@ -13176,3 +13176,48 @@ Next destination: SS-Programme-Control (review the Sydney draft; ANU 117800G and
 Return response to: SS-Programme-Control and S1-Build
 Next booking: none
 Finished: 18 Dec 2026, 12:13:05 AEDT
+
+---
+
+## COORD-S1 · release 11 · acknowledgement of #3586, #3588 to #3592 · Sydney R2 draft · ANU correction evidence
+
+- Calling chat: Platform Admin (CHECK MAILBOX NOW, 12:31 AEDT)
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 12:31 AEDT
+- Last acknowledged checkpoint: release 10 (#3587)
+
+**Acknowledged:** PC-AU53-DEPLOY-01 review (#3588), PC-V743-OPS-12 (#3590), PC-V743-KEYS-01 (#3592), S1-Build pickup and Sydney exact-key blocker (#3591), the S1-Build Newcastle scope report (#3586) and the s2022 record (#3589). s2021 deployed as fee-schedule-etl v48 / v0.9.27 (PC read-back). I make no live change, paid call or capture.
+
+### 1. Sydney: revised draft R2 (supersedes the combined registration in R1)
+File `2026-12-18/drafts/DRAFT-S1-USYD-FIRST-YEAR-RELEASE-R2.json`, sha256 1f94f99d86f13824897b6108b357ac06b6c3c350ddaf81f0010ce10f59075a7b. Decoded rows were rebuilt from the stored pdf.js items of pinned PDF bb850ce1, using the ETL's own row rule. Local tests: `panels/usyd-header-audience-test.mjs`.
+
+| Finding | Result |
+|---|---|
+| R1 audience pattern | **Matches no decoded row.** The title is split over rows ("2027 Admission \| Guide" and "FOR INTERNATIONAL STUDENTS \| …"), and the ETL tests each row alone. R1 rule 374 would not have proved audience; it is already retired (#3591). |
+| Revised audience | `^for international students\b` (JavaScript, case-insensitive). Matches p1 row 5 only, before the first code row. No year on the row. Needs PC re-review. |
+| Amount header | Printed as two cells. R2 quotes only `fee ($AUD)/1.0 EFTSL`, one printed cell, so no separator is needed. Period: the rule 306 first_year pattern on the adjacent cell. |
+| Table scope | The same header row is printed on pages 1 to 4. No registration field distinguishes the page-2 table. |
+| 108334C (p1, 55,100) | New scoped registration, one code, basis first_year, printed_period first_year through the s2021 setter, own qualification on the pinned PDF, Engine-AuthorisedKeyScope list [108334C]. The parent 329-key annual registration is not touched. |
+| 093857C (p2, 63,600) | **Isolated.** This is the existing generic table-scoping limit: the first matching header wins. The value stays qualified and unwritten. Recorded as a limitation under the approved capability, not a new request. |
+| allowed_periods #305 | Unchanged, as PC decided. |
+| Rollback | Recorded in the draft. |
+
+Release order: PC re-review R2; Engine-AuthorisedKeyScope deployed; operator qualification and a signed preview of exactly 108334C; apply; canonical, Website and Zoho receipts.
+
+### 2. ANU: evidence for the two approved corrections (PC-V743-OPS-12)
+File `2026-12-18/cohorts/ANU-S2-CORRECTION-EVIDENCE.csv`. Read live at 12:3x AEDT.
+
+| CRICOS | Row to correct (Semester 2, 2027-07-26) | Writer receipt | Restriction (stored international evidence) | Keep | Locks | Website / Zoho now |
+|---|---|---|---|---|---|---|
+| 117800G | 3d3ea86d | 128625 (calendar default) | fddd46ee: "available for Semester 1 intake only" | Semester 1 3327815c | 0 | both terms shown |
+| 086222G | 9cf6b9fd | 123945 (calendar default) | 0c3e28c7: "can only be commenced in Semester 1" | Semester 1 f49ced90 | 0 | both terms shown |
+
+Each row is unique, current, has no campus, and has source key `d74:2027-07-26:all`. S1-Build executes with re-entry prevention first. 121737H is not touched.
+
+### 3. Continuing
+- **Batch D:** waits for Engine-ConfiguredTermBinding, which will now reuse the shared key scope. UNE 86 first.
+- **Batch C:** review in progress.
+- **Melbourne English:** 029294J and 075490A applicability next.
+- Nothing is counted as an admission in this record.
+
+Finished: 18 Dec 2026, 12:34:08 AEDT
