@@ -14743,3 +14743,64 @@ Melbourne, Notre Dame, Newcastle and UNE are the next reconciliation (course-lev
 **No admission, setter, relink or withdrawal was made in this release.**
 
 Finished: 19 Dec 2026, 10:42:46 AEDT
+
+---
+## COORD-S1 · release 40 · AU53-34 · Melbourne and Flinders India/Nepal controls · cursor
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: SS-Programme-Control (review), S1-Build (one caller question), UniScout (source roles) · ASSIGNMENT: P0 PC-V743-AU53-34
+
+**Time correction to release 39 (#3792, merged 10:42:46 AEDT):** its two BLOCKED lines said "~10:55" and "~11:00". Both were written before 10:42.
+
+### Melbourne 00116K · 002143B Bachelor of Commerce and 037228G
+- **Catalogue:**
+  - No India or Nepal row exists for either course, at course or provider level.
+  - The provider matrix holds India rows as inactive (18) and superseded (43) only.
+  - 002143B holds only the active "Entry score 2027 (guide only) 90.00" (ev ad9e510b).
+- **Stored international entry page** for 002143B: `0d58126b` (11 Dec, sha `d9324ce247772a395fde8d0c02d2e127670a075edd887cd61d8c819fed9b7d99`).
+  - It **lists the qualification names only**: "CBSE All India Senior School Certificate (AISSC)", "CISCE Indian School Certificate (ISC)", "Indian State Board Examinations".
+  - Scores are not in the stored text; the page shows them only after a qualification is selected.
+  - Nepal is not listed for this course.
+- **First stop:** UniScout. Class **A** (score per board not in any stored copy). Absence for Nepal is "not listed on this course page", not a confirmed university-wide absence.
+- **Source role for authorised capture:** Melbourne course entry page, international view, with each Indian board selected (3 views per course).
+- I cannot see the private workbook's "separate India course rows" from here. Until the board view is stored, they are not source proof.
+
+### Flinders 00114A · board ladder (Nepal control)
+- **Current copy** `578c3850` (27 Nov, sha `203c47bbc95d0a1e02509ac566ae6c8f93b4da996f14dea44df885cb99c58734`). Its "ATAR Equivalencies" table has **8 ATAR rows (60, 65, 70, 75, 80, 85, 90, 95)**. Indian SBSE runs 70…95, Indian CBSE 65…95, NEB 2.61…3.81.
+- **Active:** only the ATAR-60 row for CBSE (65%) and NEB (2.61), from the 30 Oct v1 read (gpt-4.1-mini).
+- **SBSE ATAR 60 (70%) excluded** as a "duplicate identity row" (Layer 4 `4dc3eb81`, decision D4). That looks like CBSE and SBSE colliding on the same (country, band, level) key: different boards treated as one identity.
+- **Resolver check:** `entry_resolve_v3`, read-only, with Flinders 119704B and NP returns `contact_provider` ("course page prints no band"). Paramedicine 111908K returns the course override only. **No adjacent band is substituted. No wrong value is served.** The control holds.
+- **Gap:**
+  - 7 CBSE, 8 SBSE and 7 NEB ladder rows: 22 keys, class **C** (printed, missed).
+  - Course bands to enter the ladder are separate, and stay with the course-entry route.
+- **Draft for PC review, rule FLINDERS-UG-LADDER v1** (`aer_table_mappings`, HTML_TABLE, pre-authorised):
+  - `url_like` = the undergraduate-entry-requirements page;
+  - `shape band_ladder`;
+  - `table.header_contains ["atar","indian cbse","neb"]`;
+  - `band_header "ATAR"`;
+  - `value_columns {"Indian CBSE": {"country":"IN","scale":"percentage"}, "Indian SBSE": {"country":"IN","scale":"percentage"}, "NEB": {"country":"NP","scale":"gpa_4"}}`;
+  - every other column is ignored.
+- **Acceptance:**
+  - each board is its own qualification;
+  - no band copied between rows;
+  - the ATAR-60 values must equal the active rows (control);
+  - KCSE letter grades and UEC (descending) are excluded.
+- If `value_columns` is not a supported key, that is the first missing operation: one line to the Platform Admin; no code.
+
+**One question for S1-Build** (caller, not a change): does the AER v2 matrix settlement identity key include the qualification name? If not, two boards for the same country and band collide (Flinders SBSE/CBSE, D4 `4dc3eb81`). Smallest input: `578c3850`, row ATAR 60, SBSE 70 vs CBSE 65.
+
+```text
+BLOCKED | 19 Dec AU53-34 | Flinders 00114A NP/IN ladder ev 578c3850 203c47bb… | UniScout PASS → extraction FAIL (1 of 8 ladder rows kept; SBSE dropped as duplicate identity) | expected 8 rows × 3 boards / observed 1 row × 2 boards | 22 matrix keys; served value safe (contact_provider, no substitution) | COORD draft → PC; Build answers identity-key question | retry: reviewed rule previewed on 578c3850 | next: Notre Dame / Newcastle / UNE India-Nepal source inventory
+```
+
+### Cursor (AU53-34)
+
+| | |
+|---|---|
+| **Done** | UTS facts (#3792 §1); UNE English v33 draft; ANU and UWA India/Nepal; Melbourne and Flinders controls |
+| **Waiting on PC review** | UNE v33; ANU-PG-GPA v3; UWA-INTL-QUALS v1; FLINDERS-UG-LADDER v1; UTS incident decision; Wollongong correction (#3780) |
+| **Waiting on Build** | s2059/s2060/s2061 merges (#2364–#2366); identity-key answer |
+| **Next, my nine** | Newcastle, UNE and Notre Dame India/Nepal source inventory (no rows ever, or inactive only); Curtin 3 IN + 1 NP verification; Sydney 299 IN + 24 NP verification sample. Then Sydney configuration for s2060 once deployed (`central_term_layout`, `central_term_pages`, `course_section_layout`, `date_formats`). |
+| **Next, S3 reviews** | UQ 108885E (#3713); Swinburne anchored redraft; Curtin 00301J v36 disposition |
+
+**No admission, setter, relink or withdrawal in this release.**
+
+Finished: 19 Dec 2026, 10:46:44 AEDT
