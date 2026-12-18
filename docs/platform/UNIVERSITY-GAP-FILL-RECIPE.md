@@ -1,10 +1,43 @@
 # Recipe: fill one university's data gaps
 
-Version 0.6, 17 Dec 2026. Follows [StudySearch v7.4.3](globaled-pim/v7.4/README.md) (PC-V743-AU53-01). Requested by the Platform Admin, 17 Dec 2026, 11:34 AEDT. Written by S2-Build-Reader from the University of Newcastle work.
+Version 0.7, 18 Dec 2026. Based on version 0.6 of 17 Dec 2026. Follows [StudySearch v7.4.3](globaled-pim/v7.4/README.md) (PC-V743-AU53-01). Requested by the Platform Admin, 17 Dec 2026, 11:34 AEDT. Written by S2-Build-Reader from the University of Newcastle work.
 
 **Status: in progress.** Every step has been run for Newcastle except parts of step 7 that need an engine change. This file is updated as each step is proved.
 
 **Use it when** a chat takes one university and must get its missing course links, fees, start dates, entry, English and descriptions ready and admitted.
+
+## AU53 operating instructions
+
+PC-V743-AU53-24 · 18 December 2026. This is the current entry point for [the four operations chats](globaled-pim/v7.4/COORD-S1.md#independent-au53-portfolios). Keep the 17 December evidence and lessons below. In a conflict this section and [current field controls](globaled-pim/v7.4/FIELD-CONFIGURATION.md#field-delivery-from-evidence-to-admission) govern. University examples are fixtures. Never import a past verdict as live authority.
+
+**Scope.** S3 and COORD own their existing portfolios. Each owner drafts both rule sets. COORD reviews S3 work and sequences releases. PC independently checks COORD drafts and maintains CourseLink. UniAdmit executes through existing governed routes. Build delivers shared software only. Treat historic SQL, capture, setting, direct writer and tab creation steps below as reference for authorised services or operators only. Do not duplicate Sheet tabs, grant access, bypass the engine or introduce new work queues. Route missing operator permissions to PC. No new captures or spend.
+
+### Reuse the actual exports
+
+| Reference | Source files | What to reuse |
+|---|---|---|
+| Melbourne | [Entry](globaled-pim/v7.2/coord-s1/2026-12-17/coord-exports/MEL-2027-ENTRY-QUALIFICATION.csv) · [Deadlines](globaled-pim/v7.2/coord-s1/2026-12-17/coord-exports/MEL-2027-DEADLINE-QUALIFICATION.csv) · [Fees](globaled-pim/v7.2/coord-s1/2026-12-17/coord-exports/MEL-2027-FEE-CANDIDATES.csv) · [Commencements](globaled-pim/v7.2/coord-s1/2026-12-17/coord-exports/MEL-2027-COMMENCEMENT-DISPOSITIONS.csv) · [Yearless lines](globaled-pim/v7.2/coord-s1/2026-12-17/coord-exports/MEL-2027-YEARLESS-INTAKE-LINES.csv) | Compare the exact offering, printed line and typed result. Preserve the intake ID. Bind each closing clause to its own term. Distinguish first-year from total tuition. A yearless line needs independent applicable year proof. |
+| Sydney | [Course readiness](globaled-pim/v7.2/coord-s1/2026-12-17/coord-exports/USYD-2027-COURSE-READINESS.csv) | Use the 649-course identity and link baseline, field state, route and next action. Resolve changed links first. Preserve exact fee scope and the first-year period. An unrestricted schedule cannot substitute for a scoped release. |
+| Newcastle | [Course readiness](globaled-pim/v7.4/evidence/s2-build-reader/newcastle/UON-2027-COURSE-READINESS.csv) · [Field comparison](globaled-pim/v7.4/evidence/s2-build-reader/newcastle/UON-2027-FIELD-COMPARISON.csv) · [English bands](globaled-pim/v7.4/evidence/s2-build-reader/newcastle/UON-2027-ENGLISH-BANDS-QUALIFIED.csv) · [Closing dates](globaled-pim/v7.4/evidence/s2-build-reader/newcastle/UON-2027-INTERNATIONAL-CLOSING-DATES.csv) · [Links](globaled-pim/v7.4/evidence/s2-build-reader/newcastle/UON-2027-LINKS-RESOLVED.csv) · [Fees](globaled-pim/v7.4/evidence/s2-build-reader/newcastle/UON-2027-FEES-READY.csv) | Use the S2-Build-Reader 457-course baseline instead of the superseded COORD export. Use the field comparison schema below. Match central terms to the course international block and exact start. Separate Honours, exceptions and past deadlines. Count new IELTS bands on a retained overall as completions. |
+
+### Execute one provider pass
+
+1. Reuse the existing provider export, latest authorised changes and pinned stored evidence. Reconcile active courses by provider, course ID and offering. For each supported field distinguish present, partial, missing, excluded and unknown. Missing information about a field is not a confirmed blank. Keep scholarships in a related award and eligibility file. Keep campus links, mode and study load separate. Do not infer live coverage from historical row counts.
+2. Start with proved but unwritten F cases across the whole provider. Trace the first failed transition through effective module, qualification, activation, selection, proof, write and publication. Release changed eligible keys immediately without waiting for other fields. In parallel inspect unresolved examples across award levels as in 5a, reuse unchanged comparisons and extend each proven pattern to every matching stored offering. Refuse conflicting siblings individually.
+3. Use the Newcastle comparison columns in the existing evidence location. Add a companion manifest keyed by course, field and offering for live dependencies where needed. Record only permitted excerpts and references. Never commit raw pages, secrets or student data.
+
+```csv
+course_code,award,level_in_comparison,field,key_state,evidence_id,evidence_sha256,captured_at_utc,extracted_at_utc,printed_value,reader_rule_or_mapping,reader_output,proof_or_validator,retained_value,reason,corrective_action,class
+```
+
+Include provider, course ID, offering or intake ID, reporting year, effective profile version and digest, source role, extraction and acceptance differences or reuse, positive and negative controls, exact held keys, reviewer, retry event and receipt links. If the source only has a short hash, resolve the full pinned hash before qualification. An owner without live access returns exact unresolved dependencies to COORD and continues other work.
+
+4. For each independently supported group send a narrow versioned draft or reuse record immediately. Require a current blank, correct source identity and authority, then compare old and proposed output. Verify coverage of matching siblings, negatives, unchanged controls and rollback. A proposed rule is never a write instruction. Keep the active rule on failure.
+5. Reconcile qualifying keys against receipts and remaining refusals. Separate first fills, partial completions, corrections, equals and unresolved publication. Confirm the actual value, Website and Zoho before acceptance. Where a result is missing, return the exact failure and owner. Avoid a fresh university scan for one changed input.
+
+### Lessons after each material result
+
+Append one short lesson to the existing role outbox alongside the result. Include provider and field, evidence hash and profile digest, previous failure, smallest change, affected keys, negative control, actual result or hold, reuse boundary and retry trigger. Link the prior lesson when revising it. COORD checks independent evidence. PC promotes proven lessons here and updates CourseLink in the same material checkpoint. Keep provider wording in configuration and avoid new PRs solely for unchanged results.
 
 ## Automatic maintenance comes first
 
@@ -99,10 +132,10 @@ Do this before any large read. Nine courses were enough to explain most of Newca
 
 | Class | Meaning | Next step |
 |---|---|---|
-| A | No stored page has it | Capture that one page |
-| B | Stored, never read | Run the reader on the stored copy |
-| C | Reader missed it | Change a setting, or prompt S1-Build |
-| D | Read as the wrong thing | Correct it, and add a test case |
+| A | No stored page has it | Record the missing source for UniScout under current permission |
+| B | Stored, never read | Use existing authorised stored-read recovery |
+| C | Reader missed it | Draft a supported rule and isolate a generic defect only if necessary |
+| D | Read as the wrong thing | Hold the wrong result, propose a correction and add a test |
 | E | Refused on proof or identity | Layer 4 |
 | F | Proved, not admitted | Find what blocks the writer |
 | G | Already held | Nothing |
@@ -111,6 +144,8 @@ Do this before any large read. Nine courses were enough to explain most of Newca
 5. A field can look filled and still be incomplete. Check the parts, such as the four IELTS bands.
 
 ### 6. Capture only what is missing
+
+Historical instructions for an authorised acquisition operator. No current capture approval is implied.
 1. Check the credit the platform sees: `select security.on_demand_credit_left_v1();`. If it says 0, check the meter before assuming the account is empty. On 17 Dec the meter was wrong.
 2. Check the daily limit `firecrawl.ondemand_credits_per_day`. It is enforced and shared by every university.
 3. Check whether the site was already crawled. A full crawl has a 30-day cooldown. At Newcastle 3,186 addresses were already on file.
@@ -133,6 +168,8 @@ Do this before any large read. Nine courses were enough to explain most of Newca
 7. If no setting can express the case, write one line to the Platform Admin and stop. The value stays empty. Code changes go to S1-Build after the Platform Admin approves the pull request by name.
 
 ### 8. Admit
+
+Route reference only. Use the current governed engine and exact scope. Do not invoke legacy direct writers or submit manual batches from this guide.
 Work in this order, because later fields depend on the link.
 
 | Order | Field | Route |
