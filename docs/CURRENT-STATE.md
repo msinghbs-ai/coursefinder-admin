@@ -1,3 +1,5 @@
+- **18 Dec 2026, s2038 (Pilot #2343):** MAINT-05 reader image release check (read-only `security.reader_build_release_check_v1`, setting `reader.release_check_hours`). Found: running build ac30cc2eddfd differs from intended c769bd8e2940.
+
 - **18 Dec 2026, s2037 (Pilot #2342):** MAINT-03 (admin #3498; PC-V743-AU53-26). Grouped review judges lineage by the module's active start, counts only an exact passed qualification of the draft's own version, and names each row's blocking reason (AU53: 28 drafts, 0 reviewable: 13 not qualified, 7 carried, 4 identical, 3 newer exists, 1 stale).
 
 - **18 Dec 2026, s2036 (Pilot #2341):** AER per-course audience correction (#3664; PC-V743-ACCEPT-1812, -AU53-26 negatives). Markers and edition count only in the entry block's context (`marker_lines=` 0–20, default 0); `boundaries=unique` uses the parser's start and stop predicates. No live rule uses the s2034 roles.
