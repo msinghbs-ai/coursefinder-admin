@@ -1,0 +1,660 @@
+{
+  "assignment": "PC-S3-FC-03",
+  "instruction": "PC-V743-AU53-17",
+  "from": "S3-FieldConfig",
+  "to": "COORD-S1",
+  "status": "OFFLINE_DRAFT_ONLY",
+  "provider": "01032F",
+  "provider_id": "dce54a01-39c1-4bdf-877d-b67da3afc81e",
+  "field": "intakes",
+  "review_year": 2027,
+  "scope": "Read only the listed course copies. The review year specifies the target cohort. The extracted lines alone do not establish a year, date, stream, audience or campus applicability.",
+  "baseline": {
+    "source": "PIM Admin v2.17.0 / Reader & gate maintenance / AU53 / 01032F / intakes",
+    "read_at": "2026-12-18T14:20:00+11:00",
+    "time_precision": "minute",
+    "active_module": null,
+    "active_content": null,
+    "profile_digest": null,
+    "drafts": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "university_rules": 0,
+    "global_rules": 29,
+    "observed": {
+      "intakes.term_row_layout": null,
+      "intakes.course_section_layout": null,
+      "intakes.period_aliases": [],
+      "intakes.campus_aliases": {},
+      "intakes.year_sources": [
+        "quote"
+      ]
+    },
+    "handling": "No active module. Do not treat a draft as the parent. Reconcile the effective pointer and supported configuration vocabulary at independent qualification."
+  },
+  "sources": {
+    "admin_commit": "8c56b6060c6c8074ee7547b2f3b4d8b4e9aad02e",
+    "screen": {
+      "path": "docs/platform/globaled-pim/v7.2/coord-s1/2026-12-18/cohorts/ND-INTAKE-COMMENCEMENT-SCREEN.csv",
+      "md5": "87faf4f4e5017d0a8ff4127bf1f56662"
+    },
+    "terms": {
+      "path": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/D-term-candidates.csv",
+      "md5": "c2dbe1db7c40529627b633f147cb6eac"
+    },
+    "profile": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/D-field-profiles.json",
+    "rows": "One-based CSV rows including the header. Bind by course ID, matching CRICOS, evidence ID, SHA-256 and printed term. Row numbers are references only."
+  },
+  "extraction_difference": {
+    "purpose": "Keep the Batch D Commencement scope and delimiter. Add an independent Location read on the same offering and evidence. Preserve both source spans.",
+    "format": "Review notation using Batch D scope and split and the term vocabulary in #3599. Two separate reads within one profile. No live rule key or setter payload is proposed before the intake contract is available.",
+    "reads": [
+      {
+        "source_column": "commencement",
+        "roles": [
+          "scope=Commencement",
+          "split=;",
+          "term=Semester 1",
+          "term=Semester 2"
+        ],
+        "result": "terms",
+        "type": "list of printed semester labels"
+      },
+      {
+        "source_column": "location",
+        "roles": [
+          "scope=Location",
+          "split=;"
+        ],
+        "result": "locations",
+        "type": "list of printed campus names"
+      }
+    ],
+    "boundary": "Match each complete heading in the same bound course summary. Read only its immediately following value line. Stop at the line end or next heading, whichever comes first. Never scan through an empty field, into another offering, into narrative, or into a later section. Preserve the original heading, value and source offsets when the reader runs.",
+    "normalisation": "Trim each token and collapse internal whitespace. Keep order, spelling and distinct list boundaries. Compare whole semester labels only. Hold an empty, repeated, mixed or unknown term list, a missing location or conflicting blocks. No ranges, fuzzy matches, alias additions or month inference.",
+    "binding": "Output each printed term once per course and carry the complete same-page list of locations as context. A location list states no individual term-to-campus relationship. Do not cross-join or pair by ordinal. Require separate offering proof. Never emit an all-campus value from these lines.",
+    "scope_controls": "A conflicting course identity excludes that binding only. Do not exclude a correct sibling just because the evidence is shared. Keep all existing holds, locks and exclusions. Leave defaults, global rules, year sources and acceptance settings unchanged. No fallback from an absent term.",
+    "blocked_on": "Engine-ConfiguredTermBinding intake creation and approved offering evidence. s2023 term_row_layout requires {close} and an existing dated intake. Its label_split applies to the existing intake label. Neither line can be registered as a deadline row. No default_intakes, dummy dates or calendar output.",
+    "next": "COORD-S1 reviews alongside PC-S3-FE-03. Verify the original headings and spans on the pinned copies with the supported intake operation when available. Check each resulting offering separately. No authority to activate, submit or write."
+  },
+  "comparison": {
+    "basis": "COORD's exported columns and PC's comparison rows only. No raw page replay or live qualification.",
+    "courses": 18,
+    "course_term_pairs": 32,
+    "semester_1": 18,
+    "semester_2": 14,
+    "semester_1_only": [
+      "049306M",
+      "055343M",
+      "118005D",
+      "119892D"
+    ],
+    "by_location_count": {
+      "1": {
+        "courses": 3,
+        "terms": 6
+      },
+      "2": {
+        "courses": 10,
+        "terms": 17
+      },
+      "3": {
+        "courses": 5,
+        "terms": 9
+      }
+    },
+    "invalid_cartesian_pair_count": 67,
+    "calendar_dates_emitted": 0,
+    "qualified_by_this_draft": 0
+  },
+  "expected_by_course": [
+    {
+      "cricos": "032064G",
+      "course_id": "e84f8c52-7ff3-49b8-b000-7059c2b727b3",
+      "evidence_id": "6325fb3d-cdc1-47e1-88e0-bb36c2876c15",
+      "sha256": "ab8e22d4c41104300faee3a7d14918dc27b71aadff2b30d6b02214432f02a8f1",
+      "screen_row": 16,
+      "term_rows": [
+        99,
+        100
+      ],
+      "printed": {
+        "Commencement": "Semester 1; Semester 2",
+        "Location": "Fremantle; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "locations": [
+          "Fremantle",
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "049306M",
+      "course_id": "663f02bb-bf48-48e3-aad9-f2b1558c41b3",
+      "evidence_id": "c01ad012-c95e-4939-85a8-b177698db8e9",
+      "sha256": "4847861b9a402d434aeef0b850d3da1ff28c08655a4331244bd163c9f078eca7",
+      "screen_row": 42,
+      "term_rows": [
+        101
+      ],
+      "printed": {
+        "Commencement": "Semester 1",
+        "Location": "Fremantle; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1"
+        ],
+        "locations": [
+          "Fremantle",
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "052527E",
+      "course_id": "fff491ea-85e2-4d48-b25b-ebe48a9e64ab",
+      "evidence_id": "a69200a9-4112-4bab-bb23-08ff178ef82f",
+      "sha256": "a0fea2e0bd735ef546036dc83b319b81918cdcd07c06de3d66c5452818b765e9",
+      "screen_row": 44,
+      "term_rows": [
+        102,
+        103
+      ],
+      "printed": {
+        "Commencement": "Semester 1; Semester 2",
+        "Location": "Fremantle; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "locations": [
+          "Fremantle",
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "055343M",
+      "course_id": "73ae6ed2-7855-45be-bc57-8aea2deb5457",
+      "evidence_id": "b9a42694-f40a-4fbd-b7b8-f6eb2918ca1c",
+      "sha256": "1d35ea0e5f8635fd4be545dc51b110700edea8a21096a2ac76e0871429b56d3b",
+      "screen_row": 45,
+      "term_rows": [
+        104
+      ],
+      "printed": {
+        "Commencement": "Semester 1",
+        "Location": "Fremantle; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1"
+        ],
+        "locations": [
+          "Fremantle",
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "057673K",
+      "course_id": "a453e8f0-20fd-4b80-9ba2-0842b68d317c",
+      "evidence_id": "fbcd3aaa-4e0c-41f7-a18c-811a345c4ff1",
+      "sha256": "621922d6a9a6e20b4a905d960f5d425aa5f945ff6e1cb5a5ac0fb90c1eee069e",
+      "screen_row": 49,
+      "term_rows": [
+        105,
+        106
+      ],
+      "printed": {
+        "Commencement": "Semester 1; Semester 2",
+        "Location": "Fremantle; Broome; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "locations": [
+          "Fremantle",
+          "Broome",
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "061750A",
+      "course_id": "9f0385fd-58ac-4490-b494-42f9e00c0ac8",
+      "evidence_id": "5936a794-5709-4ba5-9da6-4dfe558bc92e",
+      "sha256": "d3dced7ded0e73112c705558247fd9423a75db2e7f779de6448874631e4ac202",
+      "screen_row": 53,
+      "term_rows": [
+        107,
+        108
+      ],
+      "printed": {
+        "Commencement": "Semester 1; Semester 2",
+        "Location": "Fremantle; Broome; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "locations": [
+          "Fremantle",
+          "Broome",
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "061767C",
+      "course_id": "be92a3fe-a98e-4ff5-b3bf-0c7f03b1efa7",
+      "evidence_id": "f61c9309-f859-407e-be48-08bce25915d1",
+      "sha256": "26592d5ee24a867bcee047b29110add9cd607722b9f2268fb8a7900fb3685784",
+      "screen_row": 55,
+      "term_rows": [
+        109,
+        110
+      ],
+      "printed": {
+        "Commencement": "Semester 1; Semester 2",
+        "Location": "Fremantle; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "locations": [
+          "Fremantle",
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "073036F",
+      "course_id": "c5be32fd-02c3-412f-ad82-188b425cd93f",
+      "evidence_id": "af589b54-03fe-4b66-9a54-2eb00f285a7a",
+      "sha256": "6d780cfd24b9ba6dbdfac494e8c4377a671f261982f3dba3b0dba85c8af0b3cd",
+      "screen_row": 60,
+      "term_rows": [
+        111,
+        112
+      ],
+      "printed": {
+        "Commencement": "Semester 1; Semester 2",
+        "Location": "Fremantle; Broome; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "locations": [
+          "Fremantle",
+          "Broome",
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "074297K",
+      "course_id": "f6bbbef0-99a1-4143-a61a-4d6baba11bd7",
+      "evidence_id": "a899d07c-f88c-4db3-bf9d-6c78f855c2c6",
+      "sha256": "60f41fead2878e29be10b70be04d7c2be84d83fc7636da92ec6724a36fc774de",
+      "screen_row": 70,
+      "term_rows": [
+        113,
+        114
+      ],
+      "printed": {
+        "Commencement": "Semester 1; Semester 2",
+        "Location": "Fremantle"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "locations": [
+          "Fremantle"
+        ]
+      }
+    },
+    {
+      "cricos": "074300J",
+      "course_id": "20dc0559-deb0-4228-9588-9b815b95cc75",
+      "evidence_id": "121b5fbc-53f1-4fe0-80ce-516243ad68f6",
+      "sha256": "1e255676eb8ac3cb1fe9cf423c8b475fce2cd18d1484017600ee3dc7343f338e",
+      "screen_row": 72,
+      "term_rows": [
+        115,
+        116
+      ],
+      "printed": {
+        "Commencement": "Semester 1; Semester 2",
+        "Location": "Fremantle"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "locations": [
+          "Fremantle"
+        ]
+      }
+    },
+    {
+      "cricos": "078924M",
+      "course_id": "b916e61b-70b5-4cbb-854e-d249eb519284",
+      "evidence_id": "fac995b3-517d-42dc-9466-1cb8936a5fe3",
+      "sha256": "13ef12674fbe88c5cc60cf51941e5031723137c0d23aad0c621322c1500886d4",
+      "screen_row": 81,
+      "term_rows": [
+        117,
+        118
+      ],
+      "printed": {
+        "Commencement": "Semester 1; Semester 2",
+        "Location": "Fremantle; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "locations": [
+          "Fremantle",
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "083626A",
+      "course_id": "43b4d87a-ff80-49bc-a6eb-bdc8e76059b1",
+      "evidence_id": "909b9b14-88b8-41b9-b384-85f53741beb6",
+      "sha256": "5502b94e03fa801bf3ef7c56fbd8a085268c5de11ea7631e5ff5457a7a761fc2",
+      "screen_row": 84,
+      "term_rows": [
+        119,
+        120
+      ],
+      "printed": {
+        "Commencement": "Semester 1; Semester 2",
+        "Location": "Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "locations": [
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "116882H",
+      "course_id": "bbca31f4-5e7a-450c-b39e-6eabb2b55415",
+      "evidence_id": "01087766-0941-4961-b8b6-4171a67dd889",
+      "sha256": "b38f1649c4f7bc9714a6a6d3a2c125fe36a537f79198bc5fdad238dc5a92ef67",
+      "screen_row": 120,
+      "term_rows": [
+        121,
+        122
+      ],
+      "printed": {
+        "Commencement": "Semester 1; Semester 2",
+        "Location": "Fremantle; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "locations": [
+          "Fremantle",
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "116883G",
+      "course_id": "55103c94-9742-40dd-8793-ac0f569d9cc3",
+      "evidence_id": "8ca9ab1b-c2eb-4f47-80ae-230538b47d49",
+      "sha256": "e651726fdf6815b00b59a242a8f4f00f334e42849e059a1bbc6447180a876975",
+      "screen_row": 121,
+      "term_rows": [
+        123,
+        124
+      ],
+      "printed": {
+        "Commencement": "Semester 1; Semester 2",
+        "Location": "Fremantle; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "locations": [
+          "Fremantle",
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "116884F",
+      "course_id": "d3a83f24-b7d2-4d35-8558-5c3a398e38f6",
+      "evidence_id": "7f24cbaf-54da-4be2-898f-66050d09e8bd",
+      "sha256": "832ef20647d1a949d54181bb785a6adb06629837ec0eb50ac808326b1d84adfa",
+      "screen_row": 122,
+      "term_rows": [
+        125,
+        126
+      ],
+      "printed": {
+        "Commencement": "Semester 1; Semester 2",
+        "Location": "Fremantle; Broome; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "locations": [
+          "Fremantle",
+          "Broome",
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "116885E",
+      "course_id": "a898459d-d2a8-4df2-813e-f55dc430f048",
+      "evidence_id": "2e03de70-ed62-429b-a746-de2dee550d63",
+      "sha256": "411cd6b388737bcc636a8d39faad2dce6f7ebec561202641f4f15a6c2f8c677b",
+      "screen_row": 123,
+      "term_rows": [
+        127,
+        128
+      ],
+      "printed": {
+        "Commencement": "Semester 1; Semester 2",
+        "Location": "Fremantle; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1",
+          "Semester 2"
+        ],
+        "locations": [
+          "Fremantle",
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "118005D",
+      "course_id": "c96c4d2e-b3f6-4a57-9491-48e35e0e223f",
+      "evidence_id": "48142316-84e8-4050-b065-510c3b3e0bd3",
+      "sha256": "46340162e79a5b7242230427ec0ea82ed18c4cf66bde94533f0a32eedf1ab924",
+      "screen_row": 129,
+      "term_rows": [
+        129
+      ],
+      "printed": {
+        "Commencement": "Semester 1",
+        "Location": "Fremantle; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1"
+        ],
+        "locations": [
+          "Fremantle",
+          "Sydney"
+        ]
+      }
+    },
+    {
+      "cricos": "119892D",
+      "course_id": "17e1c5a9-70a2-4346-98b8-b5b69b7b9ab2",
+      "evidence_id": "50f6f990-2d74-4dd0-8ba7-4769cf174257",
+      "sha256": "9ef72da1d8b1d0037c90456fc921af9c8acb5b5b8bb371bd676e7134fa25a19d",
+      "screen_row": 131,
+      "term_rows": [
+        130
+      ],
+      "printed": {
+        "Commencement": "Semester 1",
+        "Location": "Fremantle; Broome; Sydney"
+      },
+      "expected": {
+        "terms": [
+          "Semester 1"
+        ],
+        "locations": [
+          "Fremantle",
+          "Broome",
+          "Sydney"
+        ]
+      }
+    }
+  ],
+  "excluded": {
+    "no_commencement": {
+      "count": 104,
+      "screen_class": "MISSING_EVIDENCE",
+      "expect": "No term and no calendar fallback."
+    },
+    "other_term_lists": [
+      {
+        "screen_row": 93,
+        "cricos": "092768A",
+        "printed": "Term 1; Term 2; Term 3; Term 4"
+      },
+      {
+        "screen_row": 111,
+        "cricos": "110608H",
+        "printed": "Term 1; Term 2; Term 3; Term 4"
+      }
+    ],
+    "identity_conflicts": [
+      {
+        "screen_row": 2,
+        "excluded_cricos": "0100505",
+        "printed_cricos": "110608H",
+        "shared_copy_row": 111,
+        "evidence_id": "2f5ed51d-86c7-481e-8c19-e86cc542694d"
+      },
+      {
+        "screen_row": 83,
+        "excluded_cricos": "083621F",
+        "printed_cricos": "116884F",
+        "shared_copy_row": 122,
+        "evidence_id": "7f24cbaf-54da-4be2-898f-66050d09e8bd"
+      },
+      {
+        "screen_row": 102,
+        "excluded_cricos": "095688K",
+        "printed_cricos": "119892D",
+        "shared_copy_row": 131,
+        "evidence_id": "50f6f990-2d74-4dd0-8ba7-4769cf174257"
+      },
+      {
+        "screen_row": 104,
+        "excluded_cricos": "099071M",
+        "printed_cricos": "116882H",
+        "shared_copy_row": 120,
+        "evidence_id": "01087766-0941-4961-b8b6-4171a67dd889"
+      },
+      {
+        "screen_row": 105,
+        "excluded_cricos": "099072K",
+        "printed_cricos": "116883G",
+        "shared_copy_row": 121,
+        "evidence_id": "8ca9ab1b-c2eb-4f47-80ae-230538b47d49"
+      },
+      {
+        "screen_row": 109,
+        "excluded_cricos": "107489C",
+        "printed_cricos": "119892D",
+        "shared_copy_row": 131,
+        "evidence_id": "50f6f990-2d74-4dd0-8ba7-4769cf174257"
+      },
+      {
+        "screen_row": 113,
+        "excluded_cricos": "114389D",
+        "printed_cricos": "049306M",
+        "shared_copy_row": 42,
+        "evidence_id": "c01ad012-c95e-4939-85a8-b177698db8e9"
+      }
+    ],
+    "observed_counts": "The source CSV contains seven conflicting bindings. All seven are excluded, including the four omitted from the count of three in #3629. Correctly bound siblings still follow their own printed lists."
+  },
+  "controls": [
+    {
+      "kind": "recorded",
+      "case": "083626A",
+      "expect": "Two semester labels, Sydney only."
+    },
+    {
+      "kind": "recorded",
+      "case": "114389D and 049306M share the same evidence",
+      "expect": "Exclude 114389D. Keep 049306M at Semester 1 only with Fremantle and Sydney as context."
+    },
+    {
+      "kind": "recorded",
+      "case": "057673K",
+      "expect": "Two semester labels and one three-location list. Never six offering rows."
+    },
+    {
+      "kind": "constructed",
+      "case": "A Semester 1 line is followed by a new heading and later Semester 2 prose",
+      "expect": "Semester 1 only. Ignore all subsequent prose."
+    },
+    {
+      "kind": "constructed",
+      "case": "Two conflicting Commencement blocks for the same bound offering",
+      "expect": "Hold the affected offering. Other independently bound offerings are unchanged."
+    }
+  ]
+}
