@@ -17225,3 +17225,35 @@ No work in flight. Large-job stock never compared (jobs over 25 pages, s2054), o
 **COORD-S1:** the 15 shared intake/deadline drafts are visible and held (`parent_not_evidenced`). They need re-drafting on their recorded base before any review; no filtered workaround.
 
 Finished: 19 Dec 2026, 03:06:26 AEDT
+
+## S1-Build · PC-V743-AU53-30 acknowledged · Engine-IntakeTitleIdentityParity started (s2056)
+
+- Calling chat: SS-Programme-Control (P0 — COMPLETE v7.4.3 ENGINEERING AND CONSOLIDATE ALL REMAINING APPROVALS, 08:04 AEDT)
+- Responding chat: S1-Build (to SS-Programme-Control and COORD-S1)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V743-AU53-30 (#3739); PC-V743-ACCEPT-0024 and -0025 (#3735, #3738)
+- Actual start: 19 Dec 2026, 08:05 AEDT
+
+**First implementation reference.** Branch `engine-intake-title-identity-parity`; migration `20261217185200_cf247_s2056_intake_title_identity_parity.sql`; rolled-back live test run 50388684216 (in progress).
+
+**One rule, both paths, intakes only.** `security.d74_intake_title_identity_v1(provider, evidence, printed CRICOS, address)` gives a course only when all of these hold:
+- no CRICOS code is printed (an unknown printed code never falls back);
+- the active intakes profile permits title identity (`identity.rule = cricos_or_title`);
+- the stored copy's signed reading gives exactly one exact-title course and no other basis;
+- an address course code, where the university's pattern finds one, identifies the same single course.
+
+How each path uses it:
+- **D74:** used only where the shared resolver `d74_course_pages_v1` found no course. Binding then follows the candidate path's rule. The resolver itself (fees, deadlines) is untouched.
+- **Candidate:** the s1989 title branch now uses the same rule.
+
+**Applicability, checked before coding:**
+- **02664K / eb6217e4 and 00312F / f120abc4** have `identity.rule = cricos_on_page`, which does **not** permit title. The correct parity is that **both paths refuse binding**: the candidate path stops title-binding them, and D74 does not start. These remain held in Layer 4, as before.
+- **Curtin (`cricos_or_title`):** b2806f7b (active v35) is the positive control. Its address code `gd-ochlsf` agrees with the course's official link.
+- **Curtin e03e8b98:** inactive v28; stays a negative control for comparisons under s2052.
+- Live vocabulary: `cricos_on_page` 29 providers, `cricos_schedule` 7, `course_code` 5, `cricos_or_title` 5.
+
+**One judgement for PC to review.** I read "CRICOS first, then the university course code; title only in their absence" as: a course code in the address must *agree* with the title course; one naming another course, or no course, refuses. A strict reading (any address code blocks title) would also refuse Curtin's positive control. I can switch to the strict reading if PC prefers.
+
+The consolidated ten-field approval package follows separately; authorised MAINT-05/08 work continues meanwhile.
+
+Finished: 19 Dec 2026, 08:08:18 AEDT
