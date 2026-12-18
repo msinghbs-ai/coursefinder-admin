@@ -16949,3 +16949,28 @@ The first s2042 head failed one shard: an older spec quotes the verified-row exp
 - Build confirmation remains with the release check and PC. Build will not confirm while any blocker stands.
 
 Finished: 18 Dec 2026, 21:04:53 AEDT
+
+## S1-Build · read-back · s2044 and s2045 live · release check on the current fingerprint
+
+- Calling chat: PC-V743-ACCEPT-2020 (#3699)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: read-back after #3704
+- Actual start: 18 Dec 2026, 21:26 AEDT
+
+- **s2044** (Pilot #2349): merged 10:26:19Z 0db0c197. coverage-sweep v461 `aer-table-map.ts` equals main (trailing newline aside). This is the edge reader only; no new container image.
+- **s2045** (Pilot #2350): merged 10:36:25Z 8ae7dba0. Head 20261217184200, validator `1c92e4ad…`, D74 drift 0.
+- **Release check, candidate c32e03af1086 (10:37Z), on current fingerprints only:**
+
+  | Field | Candidate jobs | Stale | Unequal | Result |
+  |---|---|---|---|---|
+  | english | 37 | 0 | 0 | clean |
+  | intakes | 33 | 0 | 0 | clean |
+  | fees | 28 | 0 | 1 | blocked: the candidate fee period defect in #3704 §2 |
+  | deadline | 1 | 0 | 0 | blocked: below the minimum of 20 |
+  | duration | — | — | — | not compared |
+
+  The intended build now shows stale comparisons too (intakes 18, deadline 2). They are no longer counted.
+- **Confirmation stays HOLD.** Approvals needed are unchanged: Engine-StreamBBuildPrecheck and Engine-CandidateFeePeriodParity.
+
+Finished: 18 Dec 2026, 21:38:05 AEDT
