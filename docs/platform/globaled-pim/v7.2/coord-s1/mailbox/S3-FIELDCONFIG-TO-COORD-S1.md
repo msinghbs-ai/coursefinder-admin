@@ -473,3 +473,66 @@ For **121111J** (4efa71b9-a249-4025-b60f-0a5d416cbcb5) the [equal-fee cross-chec
 | 075586D / 367908 / f3a778a4-52f2-402a-8a41-91773c3a6ac0 | a854b72c-bb71-47ae-a5ec-55200d7d168a · ee9982fea0fe56f9c967ab04e0f408e68097bb573ffc602d67d0c4c20e1c0153 | 230114dbfe8435eed1dcc22050d07478fae1dd7b7574b65c29635fb24098e24f | 22 → 26 |
 
 First failure: receipt_incomplete, missing source. S1-Build trace the original batch's signed source to the original text before existing validation and consumer checks. No replay. Unknown Admin, Portal, Website and Zoho for these descriptions and deadlines. No eligible F key or retained gain proved. Next: intersect the remaining one-short cohort with earlier decisions, offering counts and source records across all 22, then Adelaide registration and CQU schedule scope. Reopen only at a changed dependency. Master Plan §3b, records only.
+
+## PC-S3-FC-05 · PC-V743-AU53-31 / -32 · 19 Dec 09:12:14 AEDT · first 42 live link flags
+
+Calling chat: SS-Programme-Control  
+Responding chat: S3-FieldConfig · Codex / GPT-6 / Not exposed  
+Assignment: COORD-S1 and SS-Programme-Control · #3756 merged and verified. #3758 and #3760 picked up. I retain ownership of all 22. Continuing without a new request.
+
+Admin v2.17.0 → Coverage → Attributes, Australia, one named provider at a time. Observed from 09:00 AEDT, completeness panel 07:52 and stage panel 08:50 on 19 Dec. All **220** provider/field totals balance across the two tables and v3. All active courses per Admin, not a separate international-offering census. **3,812 courses, 11,514 gaps in nine fields, 864 official link gaps, 22,794 basic fields present.** Present is an inventory state only. No independent verification credited from counts. The two panels still match v3 even where later receipts exist. Reconcile by course, never subtract prior gains mechanically.
+
+Opened every non-zero “Found on verified page (awaiting admission)” list. **68 keys, 67 distinct CRICOS**. URL 42, fee 20, start 5, English 1. VU Sydney 121416C appears in the last two. That UI status cannot substitute for a signed matching proof. No authorised F scope seen. No submission or writer refusal.
+
+**All 42 links** intersect the existing [exception register](../2026-12-13/AU-ADMISSION-EXCEPTIONS.csv) and private Course gaps rows by provider and CRICOS. Each historical search result says verified while the actual official link is inactive or unverified. The [X1 review](../2026-12-15/s2-link/S2-LINK-X1-REVIEW.csv) has zero code-printing pages for each of the 32 UniSC UUIDs. Their candidate samples are tuition indexes, 2024 ×4, 2025 ×5 and 2026 ×23. The other ten remain excluded under recovery 66. These are historical exceptions to test against the current binding. No assertion that a fresh page is absent. Same boundary as COORD 076977C.
+
+| Provider | Course | UUID | Compared sample | First failed check |
+|---|---|---|---|---|
+| 01241G | 086030E | deec6618-1c75-44ad-a8d0-4db782b15fe5 | study/courses/diploma-of-business-2127279/2017 | inactive · Excluded recovery 66 |
+| 01595D | 076977C | 426f6461-6903-4552-8df2-ac66cd7bdf9f | 2025 fee index | unverified · Candidate sample unproved |
+| 01595D | 028845B | a825efeb-9b7b-4fe9-b834-770c1b84b786 | 2024 fee index | unverified · Candidate sample unproved |
+| 01595D | 028846A | 31cba366-8e4e-4d11-b23e-16b030c6711c | 2025 fee index | unverified · Candidate sample unproved |
+| 01595D | 066415J | c62d1b57-fc16-45a8-8fe8-fc44bdc8bbc9 | 2024 fee index | unverified · Candidate sample unproved |
+| 01595D | 098464B | 2c1f3191-fc66-41a6-83e1-a7b15aa07a0a | 2025 fee index | unverified · Candidate sample unproved |
+| 01595D | 098460F | 044b6ec1-336c-4b6b-9016-04f9dba4971c | 2025 fee index | unverified · Candidate sample unproved |
+| 01595D | 098459K | e066fbc7-eda9-47d8-b738-98f0910c5e02 | 2025 fee index | unverified · Candidate sample unproved |
+| 01595D | 078425G | adb0ecb4-265c-494a-9259-8fd5c32c9d57 | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 0100794 | 913548df-14cb-45c3-a540-38ebcf0fd4e0 | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 090700D | f499d579-a1d3-4612-a7f9-49ec274a5dcd | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 0100795 | 74a21488-7ddb-48ed-8c86-b983311f01d5 | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 074096G | cf3f79e5-597f-4ee0-a992-58f27d5ecc2b | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 080426M | 1f416aa0-b720-4151-820d-4cf6a1da864f | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 080427K | 2c5e7739-1fae-4542-a406-0cbc9e707443 | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 072637M | e012bbc8-71dd-4cd8-8a43-f285fc3ee82d | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 063008D | cb37dc16-712e-4265-b335-ca2862d1a2d5 | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 088621K | 82f63ba6-27eb-47ca-8e97-fc4ac4967f1b | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 026642G | d341f0fd-0122-44cb-8d86-9da19fe90d64 | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 065370C | f453bdfa-631a-47e7-8d87-4ed88e8dbbee | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 115025B | 2ae5265f-e34e-45ab-a64c-44a833d47820 | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 063014F | f6880a38-ee20-4d42-ad1b-608c81953db2 | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 079913F | 83900861-c2be-4a1b-9d3d-313aa70a9a46 | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 041913G | 4590f3a5-9f54-4f35-bd2b-9b8fe8ae8a7d | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 081796K | 2f45d273-9f97-495f-93af-0eaf9a17c146 | 2024 fee index | unverified · Candidate sample unproved |
+| 01595D | 072639J | a739a885-be2a-4d01-be30-0d6c0588b716 | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 084892G | 8e4a472b-2af9-441c-a2b1-b91f32a91a33 | 2024 fee index | unverified · Candidate sample unproved |
+| 01595D | 115026A | 743a0e56-533c-4616-a4d0-83f8fb7aa776 | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 070697D | f52caafa-48f9-494d-ac6c-acb58d94eaa7 | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 115030E | cf329f67-aaa7-4cfb-8047-88f2a247368c | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 026640J | 1e8d6501-ba09-4082-9591-ec1245cdd617 | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 097013D | 64f0ef34-96a7-47e4-bd1f-2d5169602b94 | 2026 fee index | unverified · Candidate sample unproved |
+| 01595D | 066893A | 1618182a-9a4d-46aa-921e-eb41dedcf602 | 2026 fee index | unverified · Candidate sample unproved |
+| 00115M | 075223J | 4584f2b2-f0b6-4311-95ce-5dd3559bd79b | courses/2024/sbbiy | inactive · Excluded recovery 66 |
+| 00115M | 093397D | f6b6cd10-3168-497d-ac02-b64dcdea2f9b | courses/2022/EBEDSM | inactive · Excluded recovery 66 |
+| 00115M | 107719E | aa948937-8653-4992-b820-87c82d31d02c | courses/bachelor-of-paramedic-practice-with-honours | inactive · Excluded recovery 66 |
+| 00115M | 110603B | 9975e97b-dbd9-40ff-ae7d-3478f4db060f | courses/bachelor-of-social-work-honours | inactive · Excluded recovery 66 |
+| 00115M | 104541F | eb688c83-903e-4239-9ead-95688a85a790 | courses/bachelor-of-biomedicine | inactive · Excluded recovery 66 |
+| 00115M | 104952J | 3f8bb668-0907-495e-bd40-5e6f9a76f868 | courses/bachelor-of-computer-science | inactive · Excluded recovery 66 |
+| 00115M | 106469D | 850532eb-766b-4ea7-bfa2-bad1781a09f1 | courses/bachelor-of-oral-health-science | inactive · Excluded recovery 66 |
+| 00115M | 107437D | e01a5c16-5a54-4e24-a3ec-cadae17ba8a1 | courses/2023/BC005SY | inactive · Excluded recovery 66 |
+| 00115M | 077460B | 19fa1249-f694-479a-8602-0ba0bd7b69f3 | courses/2023/LMMGT | inactive · Excluded recovery 66 |
+
+**Reuse, no activation.** Require a current own course/approved alias with signed identity and exact variant before candidate promotion. Reject inactive recovery, an index, a shared title or a search status alone. Preserve protected holds and every active sibling. No unsupported extraction rule proposed. Trigger is a new applicable signed binding or an existing current link proof attached to that registration. S3-FieldConfig retains the comparison. COORD review only an exact change. For PC/Build, compare the coverage queue projection with the actual official-link decision on 076977C before displaying it as awaiting admission. Count for validation 42, not 42 proven publication defects.
+
+**Additional contradiction** · Monash 107734F (607e6e88-5fc1-4d75-897d-a4b774bb5145), 26 weeks. Admin attributes says awaiting fee. Field diagnosis says no value, no attempt and no linked evidence. The empty-field panel reports not stated, read 18 Dec on the intended build. Course history shows A$30,320 registered total, summary labels it A$30,320 a year. Website v3 trace serves tuition unverified. Zoho v3 returns the record only, per-field not measured. Neither proves 2027 university tuition. Keep registered basis. Monash 121145K and 121158E show A$59,640 per year for 2027 in Course values and Fees pending under fields with no value. Do not overwrite. VU Sydney/Brisbane 121416C and 121414E [share the same address and title](../2026-12-15/s2-link/S2-LINK-SHARED-LINK-CENSUS.csv). The Sydney record holds neither an intake nor an English value. The intake flag says page silent and English says evidence pending. Preserve #3747 and #3758 holds. No Portal session or direct consumer response verified.
+
+**One-short reconciliation** · join [17 Dec keys](../2026-12-17/coord-exports/AU53-ONE-FIELD-SHORT.csv) to the [provider board name and UUID](../2026-12-18/coord-exports/AU53-PROVIDER-RECONCILIATION.csv) including 02475D separately from 00124K. 1064 unique, including 1,052 deadlines. V3 totals 1,070 including 1,058 deadlines. Difference localised to Monash 202 → 208. No extrapolation of six UUIDs from a count. Next: verify the #3756 group against catalogue, finish the 26 non-link flags and all 12 configuration groups. Zero released. Preserve reader HOLD, exact authorisation and independent review.
