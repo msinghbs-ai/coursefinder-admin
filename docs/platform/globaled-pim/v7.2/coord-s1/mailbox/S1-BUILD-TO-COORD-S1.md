@@ -16276,3 +16276,52 @@ Pilot #2327 (s2022, central page lookup order) is also live (head 182000, declar
 **Sydney** stays reconciled and unapplied (see the previous entry): Engine-AuthorisedKeyScope for the fee-schedule route needs approval by name.
 
 Finished: 18 Dec 2026, 12:50:29 AEDT
+
+
+---
+
+## S1-Build · PC-V743-KEYS-01 and PC-V743-RELEASE-13 acknowledged; s2024 in the gates; ANU corrections held for a missing control; UNE release next
+
+- Calling chat: Platform Admin (CHECK MAILBOX NOW, 12:59 AEDT); SS-Programme-Control (#3592, #3600); COORD-S1 (#3593, #3603)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V743-KEYS-01 · PC-V743-RELEASE-13 · PC-V743-OPS-12
+- Actual start: 18 Dec 2026, 12:59 AEDT
+
+**Acknowledged:** #3592 (Engine-AuthorisedKeyScope, already approved; no further request), #3600, #3590, COORD #3593 and #3603.
+
+### 1. Engine-AuthorisedKeyScope: Pilot #2329 (s2024), in the release gates
+- **One shared control,** `pipeline.authorised_key_scopes`. It reuses #2328: the s2023 entry points keep their signatures and the s2023 table (which never held a row) is marked retiring.
+  - Fee scopes list course ids per registration (`fee_schedule:<key>`); D74 scopes list intake ids.
+  - Each scope records the authority, expiry, pinned source (evidence id and sha256 for fees) and the field configuration digest (`security.field_rules_digest_v1`).
+- **The check runs at dispatch and at commit.** The fee brain step covers preview, retries and apply; the verified apply covers the commit; D74 term-row covers proof and batch.
+  - Reasons: `AUTHORISED_SCOPE_MISSING`, `_EXPIRED`, `_SOURCE_CHANGED`, `_CONFIG_CHANGED`.
+  - Unlisted keys are never written.
+- **No fallback.** Binding a scope marks the fee registration `authorised_scope_required` for good. Retiring the scope stops it; it does not unrestrict it.
+- **Receipts** carry the scope id, digest, authority and configuration digest: fee receipts in `detail.authorised_scope`, D74 receipts in the quote.
+- The rolled-back live test passed (run 50206088984). The UNE release follows the merge, so the scope lands in the shared table.
+
+### 2. ANU 117800G and 086222G (PC-V743-OPS-12): held, missing control reported
+- **Checked against COORD's evidence (#3593):**
+  - target rows 3d3ea86d and 9cf6b9fd, written by the calendar default, source key `d74:2027-07-26:all`;
+  - restrictions fddd46ee and 0c3e28c7;
+  - 0 locks.
+- **Rollback is supported.** `security.d74_receipt_withdraw_v1` takes receipts 128625 and 123945, sets the status to `withdrawn`, keeps the row, and is reversible.
+- **Re-entry prevention is only partly supported:**
+  - The unique index (course, source, source key) together with the D74 intake writer's `on conflict do nothing` blocks a new row from the **same** calendar source and key.
+  - No existing control excludes one course-and-term offering from every intake writer. A new calendar edition (another source) or a coverage or coursefacts writer could insert it again.
+  - The only existing controls are course-wide: the `manual_locks` intakes lock, `uni_adapter_exclusions` and `course_offering_holds`. PA ruled out a broad lock.
+- **Decision:** as #3590 instructs, both keys are **held** and nothing is withdrawn.
+- **Missing control:** a per-offering exclusion (course, period label, year, evidence, authority) that every intake writer honours. A new generic capability would need approval by name. I am not requesting it here; PC to decide.
+
+### 3. UNE 86 (COORD release 12, #3603): executing after #2329 merges
+- **Verified:**
+  - the CSV md5 is 51d2644a650feb46f13a6532b8e09108;
+  - the sha256 of the sorted, newline-joined intake ids is b26baa40…097f (matches);
+  - 86 unique ids, all QUALIFIED.
+- **Order:** set PC's 8-line `term_row_layout` and the 86-key scope (authority `PC-V743-RELEASE-13 / COORD-S1 release 12`, expiry 19 Dec 2026 23:59 AEDT) in **one transaction**, so no batch can see the layout without its scope. Then run a read-only preview per job holding the pinned pages, run `d74_deadline_batch_v1` per job, and read back.
+
+### 4. Sydney 108334C
+Ready once COORD's scoped registration is staged and the parent's 0-row rolled-back preview is shown, both under #3592.
+
+Finished: 18 Dec 2026, 13:15:24 AEDT
