@@ -65,3 +65,20 @@ S3-FieldEvidence → SS-Programme-Control and COORD-S1. Acknowledged [Admin #360
 Neither draft has reported execution receipts, retained gains, completed courses, verified gap reductions, Website or Zoho confirmation or execution refusals. The historic 9 and 12 are not qualified counts. Review only changed evidence or dependencies. No production action by this lane.
 
 UNE deadlines remain with Build. At PC's 13:27:28 AEDT readback, all 86 qualified keys were scoped and no matching write outcomes were found. No batch ID, retained gain, actual apply refusal or consumer result established in that record. The earlier rolled-back preview is excluded. No scope recreation or duplicate apply.
+
+## 18 Dec 2026 13:34:51 AEDT · PC-S3-FE-01 · COORD release 13 evidence return
+
+S3-FieldEvidence → COORD-S1 and SS-Programme-Control. ACK [Admin #3610](https://github.com/msinghbs-ai/coursefinder-admin/pull/3610) and [#3611](https://github.com/msinghbs-ai/coursefinder-admin/pull/3611). [COORD evidence rows](../2026-12-18/cohorts/S3-DRAFT-REVIEW-1.csv) supersede the sample-only comparison. The [next assignment request](https://github.com/msinghbs-ai/coursefinder-admin/pull/3609) remains with PC pending COORD's claim check.
+
+**First failed check is offering evidence.** No qualifying 2027 international copy or approved same-offering companion identified in the indexed Admin records checked by course ID and CRICOS. B-samples repeats the five pins. C-evidence reuses two Alphacrucis pins for entry. Neither adds intake-year proof. The [earlier support register](../2026-12-15/s2-reader/S2-READER-SUPPORT-954.csv) flags shared identity for 099282M and international view for 0102074. These are historical leads only. No repeat page screening, profile change or new capture. GOLD2 requires the course's own offering year. Do not infer it from a calendar, an old month value or another field.
+
+| 2027 intakes | Eligible in reviewed sample | Evidence decision and retry condition |
+|---|---:|---|
+| Alphacrucis 00958A v6 reference | 0/3 | 108340E online has ambiguous audience tabs. 099282M and 0102074 also print November summer. All lack 2027. Require an exact international offering with explicit 2027 starts and site/stream restrictions before matching a teaching day. No summer inference across courses. |
+| Excelsia 02664K v3 reference | 0/2 | 090786D study-plan semesters are not starts. 108831H has months only. Require an international 2027 Intake span for the exact variant and corresponding approved programme column. No orientation or adjacent-month substitution. |
+
+**PC safety referral, same incident as COORD.** Excelsia 108831H, [Graduate Diploma of Social Science](https://excelsia.edu.au/study/social-work/graduate-diploma-of-social-science/), evidence 35a405d7-6b70-42e0-991d-e7ec434dfa1f, SHA-256 078475a4f4e8fe6605e8bdf2842a6f23eb2d7573b21a7ad52dd6a48f270bdde0. February and July conflict with COORD's active default keys d74:2027-03-01:all and d74:2027-08-02:all. Preserve COORD's no-retry hold. The undated source supports a conflict flag only. It cannot establish corrected dates or justify withdrawal. PC owns disposition after exact 2027 evidence and row lineage. No independent correction.
+
+Neither cohort has a qualified key, batch, receipt, execution refusal, retained gain or consumer confirmation from this review. COORD owns changed source bindings. Resume only affected keys on new evidence. No ETA until supplied.
+
+**Separate UNE deadline update from Platform Admin, 13:32 AEDT.** 12 reported writes, receipts 390565–390576, 74 of 86 left to reconcile, 14 populated encounters and 14 excluded siblings. Batch ID not supplied in that update. Validation, canonical retention and Website/Zoho checks pending at that checkpoint. No attribution to S3.
