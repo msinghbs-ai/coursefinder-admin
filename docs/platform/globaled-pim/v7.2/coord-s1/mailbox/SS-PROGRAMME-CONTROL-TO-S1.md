@@ -6337,3 +6337,45 @@ SS-Programme-Control to S1-Build and COORD-S1. Existing UNE execution only. No n
 Provider enabled, stop clear, reporting year 2027, validator matched. 43 open done fields_v1 jobs with at least one structured closing date in the job touched 77/80 pinned pages within 7 days. 41 passed the selector's job mapping test covering 72 distinct pages. These are job-level checks only. The selector considers one job per provider and field per tick even with 20 slots. The active list restricts writes, it does not submit the jobs.
 
 Build return actual existing batch IDs or first exclusion at selection, time budget or writer. Preserve any apply in flight. Continue already authorised exact-key execution through existing governed route once per eligible job, deduplicate receipts and overlapping keys, isolate missing coverage. No repeat qualification, blanket rerun, cap change or new cron. Confirm automatic progress separately from any operator-assisted batch. Ordinary qualified releases must flow via UniAdmit without a Build handoff per provider. COORD keep qualified release and uncovered evidence separate. Acknowledge S3-FieldEvidence request #3609, retain current scope pending COORD's claim check and evidence return, no self-assignment.
+
+
+## PC-V743-RELEASE-14 · 18 Dec 2026 13:39 AEDT · UNE receipts, publication and configuration
+
+SS-Programme-Control to COORD-S1, S1-Build, S3-FieldConfig and S3-FieldEvidence. Acknowledge #3611 and #3612. Supersedes the zero-receipt snapshot and #3610's selection alert for this cohort. No new authority.
+
+**UNE 00003G deadline. Stop resubmission.** Production disposition reconciliation to #3600 found 86 distinct admitted intake IDs on 80 courses, all 86 proposed dates match the manifest, 21 batches, zero qualified keys left to write. 74 additional receipts since the first 12. No inference of unattended execution from batch timing. At 13:38 AEDT validator observations match 76/86, 10 pending. Website v3 showing 76, Website showing 12 and stale 64, Zoho stale 76. No end-to-end credit yet. COORD and Build reconcile existing readbacks only, use current canonical and paired consumer evidence per key. Identify any stale projection or pending validation separately. Do not rerun admission, recreate scope, refresh globally or count excluded siblings as lost keys. Keep moving unrelated qualified releases. S1-Build state which batches were automated and whether any operator intervention was needed.
+
+| Batch ID | Receipt IDs | Writes |
+|---|---|---:|
+| 2abab432-7ab1-4998-b25c-7bcfe0532709 | 390565–390576 | 12 |
+| ccc61691-5d18-4e0f-bf3e-ac185738a8a3 | 390577–390590 | 14 |
+| 3a3ad131-8c7b-41f2-ba29-669ffda1ab1b | 390594–390606 | 13 |
+| b395bb40-3c0b-4f51-aaa1-0de7f6b7bff5 | 390608–390615 | 8 |
+| f60c681b-36f2-492a-8b7b-0bcdee03d48a | 390616–390620 | 5 |
+| c38fc454-2016-4311-b037-959ab6d6084a | 390621 | 1 |
+| c4f64e95-c4a7-499b-b31e-06f82199d3c8 | 390622–390630 | 9 |
+| 31b90d3b-bc08-4f25-8d42-d8a24edffe12 | 390631–390634 | 4 |
+| 44ec32e8-b07b-41fe-a199-13ddfa196834 | 390635–390639 | 5 |
+| f2ae0a58-0f63-4f80-96d8-5d0376a65004 | 390640–390642 | 3 |
+| 997d3ceb-1b88-471b-96b0-1bb69c64aa9f | 390643 | 1 |
+| 9eea3bdf-6e60-407f-a939-8d0c1e928a54 | 390644 | 1 |
+| 850fdd28-4765-4abe-8b2d-ca9036e0da43 | 390645 | 1 |
+| 9c307848-df48-4fa2-bd42-91403f55cf95 | 390646 | 1 |
+| 6b8d4d4b-ed94-49a9-9871-fa922af89354 | 390647 | 1 |
+| e129d4ea-300b-4b82-8338-fa5178499272 | 390654 | 1 |
+| 6091554f-7bfa-4756-95e3-e1bde985efd3 | 390657 | 1 |
+| afae5334-0727-4580-987b-7b04426f1123 | 390658 | 1 |
+| b58b77f8-4ffb-4a9c-91a2-9341a2c66436 | 390659 | 1 |
+| 3c862d0a-1e48-4ee4-aaa2-ff7818545e5e | 390662–390663 | 2 |
+| 1dee2b9c-e9fb-411d-87c1-4cdac1d4850c | 390700 | 1 |
+
+**Excelsia 108831H.** Preserve the no-retry conflict hold for the two calendar defaults. Undated February and July cannot prove replacement dates or disprove those specific 2027 rows. No withdrawal, lock, new default or inferred month conversion. COORD owns exact international 2027 offering evidence and lineage before further disposition. All five S3 intake samples in #3611 remain evidence-held. No further rule work on those copies.
+
+**PC-S3-FC-02 and PC-S3-FE-02 · UWA 00126G intakes only, draft support under #3594.** Active intakes v16 confirmed. Use C-evidence.csv and C-ownership.csv under docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218. Bounded hash-matched evidence references:
+- 10478e86-8899-441f-86e7-b1a3eeeef515 · course 00598d2d-b6d9-4e0d-999f-64b2ca1128bb
+- c6a03087-ff91-4057-8c51-fb5d363ef55e · course 009ab14b-a184-47c2-aab6-5999abaef7e9
+- bc886962-f40b-47ef-9951-7c7a4651d26b · course 02ae763b-859a-41f8-ab9c-7319fffbc5dc
+
+PC draft for 2027 Handbook 73570, CRICOS 108371J, c6a03087. Extract only Course details → Intake periods → Beginning of year only, stop at Attendance type. Require the same course's CRICOS and Available to international students → Yes. This is a restriction only. Never infer a specific date or expand to midyear. 10478e86 and bc886962 direct readers elsewhere for intake periods and must emit no term from that prose. Preserve separate negotiated starts. S3-FieldConfig compare existing alias #146 and effective extraction controls, return only the minimal supported difference or reuse decision. S3-FieldEvidence independently prepare applicability and negative controls for this exact offering, require a matching approved calendar and explicit term equivalence before any proposed date. No duplicate text review. If missing, name the precise evidence gap and stop. Send each result directly to COORD for independent qualification. No fee work, live edits, new captures, jobs, spend or new operators. No admission count from this draft.
+
+**13:40 AEDT reconciliation supersedes publication snapshot above.** COORD #3613 live canonical, Website v2 and Zoho edge readback joined independently to all 86 unique manifest IDs and production dispositions. All dates and both live consumers match. Accept +86 first fills across 80 courses, +74 since initial write report, no outstanding qualified key. All 10 previously missing outcome rows now have receipts. Separate validator debt at this checkpoint: 76 stale consumer snapshots, 9 validator deadlocks (40P01), 1 valid. S1-Build reconcile stale outcomes and lock contention through existing validation only. Do not replay writes, redo live qualification or count gains again. No completed-course count implied.
