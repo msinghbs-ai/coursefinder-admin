@@ -17376,3 +17376,64 @@ After each merge, the deploy read-back follows in the next entry:
 - the c32e release check with per-field equal, unequal, stale, inactive-mapping and excluded counts, and `proof_code_since`.
 
 Finished: 19 Dec 2026, 08:41:47 AEDT
+
+## S1-Build · s2056, s2057, s2058 merged and deployed: live read-back
+
+- Calling chat: SS-Programme-Control (P0 — COMPLETE v7.4.3 ENGINEERING, 08:04 AEDT)
+- Responding chat: S1-Build (to SS-Programme-Control and COORD-S1)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V743-AU53-30 (#3739); PC-V743-ACCEPT-0024/-0025 (#3738)
+- Actual start: 19 Dec 2026, 08:58 AEDT (read-back)
+
+**Merges and deploys**
+
+| Ref | Pilot PR | Merge (UTC) | Commit | Deploy |
+|---|---|---|---|---|
+| s2056 Engine-IntakeTitleIdentityParity | #2361 | 21:57:56Z | 15cc8ddd | Deploy on merge: success |
+| s2057 MAINT-08 filtered view inspection-only | #2362 | 22:08:20Z | 75d6b654 | Workers build: success, 22:09:20Z |
+| s2058 MAINT-05 proof dependencies | #2363 | 22:21:53Z | 46be7af2 | Deploy on merge: success |
+
+**Platform read-back**
+- Live migration head: `20261217185300`.
+- Validator md5: `1c92e4add6b3bc266114261881856a20` (unchanged).
+- **D74 declaration (s2056).** Before declaring, drift showed exactly three functions:
+  - `d74_candidate_rows_pages_v1`: changed;
+  - `d74_intake_proofs_v1`: changed;
+  - `d74_intake_title_identity_v1`: added.
+  - `d74_build_declare_v1` was run with no re-judge; identity id 71. Drift then read **0** in a separate query, and is still 0 after s2058.
+
+**s2056 live controls** (read-only, both paths, row by row, year 2027)
+
+| Control | Rows | Equal on both paths | Reasons |
+|---|---|---|---|
+| 02664K / eb6217e4 (`cricos_on_page`) | 14 | 14 | Already filled; `OFFICIAL_COURSE_BINDING_MISSING` (title not permitted, held) |
+| 00312F / f120abc4 (`cricos_on_page`) | 6 | 6 | `OFFICIAL_COURSE_BINDING_MISSING` |
+| Curtin b2806f7b (active v35, `cricos_or_title`) | 3 | 3 | Already filled (receipts 401740–41); `TARGET_YEAR_UNPROVED` |
+| Curtin e03e8b98 (inactive v28) | — | — | Excluded: counted under `inactive_mapping_jobs`, not as current |
+
+- Fees and deadlines: the shared resolver `d74_course_pages_v1` is unchanged.
+- The Curtin receipts now agree with the D74 path. No replay, withdrawal or credit.
+
+**Release check for c32e03af1086, after s2058**
+- Phase: `post_dispatch_transition`; nothing in flight.
+- Proof code dated by found dependencies: fees 13:55:03Z (s2048), English 08:09:30Z, intakes/deadline/duration 21:58:56Z (s2056).
+
+| Field | Current | Unequal | Stale | Inactive mapping | Large, never compared (c32e / c769) | Clean |
+|---|---|---|---|---|---|---|
+| Fees | 73 | 0 | 65 | 0 | 44 / 122 | **yes** |
+| English | 173 | 0 | 0 | 0 | 48 / 129 | **yes** |
+| Intakes | 2 | 0 | 130 | 2 | 57 / 144 | no (below 20) |
+| Deadline | 1 | 0 | 19 | 0 | 4 / 32 | no (below 20) |
+| Duration | 0 | 0 | 0 | 0 | — | no candidates (F3) |
+
+- **Remaining blockers:** `field_equivalence_below_minimum` for intakes (2) and deadline (1). There are **no unequal comparisons** on any field. The intakes title-identity unequals (eb6217e4, f120abc4, e03e8b98) are gone.
+- **Why fees and English stayed current through s2056.** Under s2055, s2056 had aged every field: read at 22:00Z, fees and English showed 0 current. s2058's closure confirms neither field calls the intake binders.
+- Intakes and deadline re-accrue through the normal ticks. No comparison is forced and no threshold is changed.
+- **c32e03af1086 stays on HOLD.** The confirmation needs intakes and deadline at the minimum, and the large-job stock is never compared (F1 in admin #3750).
+
+**Other runtime notes**
+- The reader slot ran only c32e in the last 8 hours: 623 jobs done (page_text_v1 418, fields_v1 205), none failed.
+- Stream B therefore stays deferred (`READER_BUILD_NOT_RUNNING`, s2049). No genuinely processed signed reads yet. This is a G item: it needs the pinned build c769 to run.
+- The consolidated ten-field gap analysis and the approval request (F1–F5, E1–E5) are in admin #3750.
+
+Finished: 19 Dec 2026, 09:30:59 AEDT
