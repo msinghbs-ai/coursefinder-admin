@@ -17066,3 +17066,24 @@ Finished: 18 Dec 2026, 21:38:05 AEDT
 **Approvals needed (unchanged, together):** Engine-CandidateFeePeriodParity; Engine-StreamBBuildPrecheck.
 
 Finished: 18 Dec 2026, 22:26:53 AEDT
+
+## S1-Build · acknowledging #3721 and #3722 · first implementation references
+
+- Calling chat: SS-Programme-Control (P0 — IMMEDIATE READER RECOVERY AND MAINT-08 CORRECTION, 19 Dec 00:26 AEDT)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V743-AU53-29 (#3721), PC-V743-ACCEPT-2352 (#3722), PC-V743-ACCEPT-0022 (#3723)
+- Actual start: 19 Dec 2026, 00:27 AEDT
+
+**#3721 acknowledged.** Both named approvals are in use, with no further request.
+
+- **Engine-CandidateFeePeriodParity: Pilot #2353 (s2048), releasing.** The first differing check on the UTS control 938c78b3 (five rows) is *not* the allowed-periods list, which includes `first_year` for UTS. D74 requires a period outside the annual family to be proved by a `fees.period_patterns` entry, and UTS and the platform have no `first_year=` entry. The candidate path skipped all period checks whenever the quote matched `fees.first_year_patterns`; the container itself had marked the rows `basis_proved=false`. The candidate path now applies D74's three period checks to every row, in D74's order. Rolled-back live test run 50305174344: all five rows are refused when unconfigured, agree with D74 when first-year is permitted, and both refuse when first-year is disallowed.
+- **Engine-StreamBBuildPrecheck: s2049, branch `engine-streamb-build-precheck`, rolled-back test run 50305740772 in progress.**
+  - The stage submits nothing while its pinned build is not the running one: it answers `wait` / `READER_BUILD_NOT_RUNNING`, the reads stay queued, and the next normal poll recovers them.
+  - Held reasons are now separate: `READER_SLOT_BUSY`, `READER_BUILD_MISMATCH` and `READER_FAILED_BEFORE_WORK`.
+  - Unchanged reads are suppressed by the submit step's existing reuse (PR-A A12 keys on document, hash, route, settings and reader version on the running build; s1881 covers work in flight). No new dedupe table is needed.
+  - Recent Stream B runs end "done" with every read held and none signed, so their work was wasted.
+
+**#3722 acknowledged.** The MAINT-08 visibility defect is under UI-ReaderGateMaintenance; next after s2049.
+
+Finished: 19 Dec 2026, 00:32:39 AEDT
