@@ -1,3 +1,5 @@
+s2030: gap controller reconsiders pre-contract queue_read markers through the contract path (bounded). Pilot #2335.
+
 s2029: UniAdmit tick work cut-off starts at the first candidate; scoped selector reads only universities holding a scope. Pilot #2334.
 
 s2028: D74 read-back shares the validator run lock; validator errors retaken (validator md5 unchanged). Pilot #2333.
