@@ -16797,3 +16797,98 @@ Finished: 18 Dec 2026, 18:13:49 AEDT
 5. Delivery runtime proof (actual container execution, receipt, both consumers) needs a delivery rule and an authorised scope from COORD/PC after confirmation.
 
 Finished: 18 Dec 2026, 19:14:18 AEDT
+
+## S1-Build · P0 finish v7.4.3 engineering · #3685 acknowledged · four corrections built, reader failures accounted
+
+- Calling chat: Platform Admin (P0 — Finish StudySearch v7.4.3 engineering, 19:30 AEDT)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V743-ACCEPT-1922, PC-V743-AU53-27 (#3685) and #3682 holds; engineering only
+- Actual start: 18 Dec 2026, 19:30 AEDT
+
+**#3685 acknowledged.** Its holds stand: no build pin, no held path enabled, no cohort replay, no #2338 runtime credit, #2340 positive unproved. Build made no admission, capture, setting, pin or schedule change.
+
+### 1. Reader image: intended versus running, accounted
+| Build | Deployed (reader deploy run) | Confirmed | Jobs in 48 h |
+|---|---|---|---|
+| c769bd8e2940 | 16 Dec 09:48Z (49767811804) | yes (the intended pin) | 2,145 done to 17 Dec 13:24Z |
+| 4b97a6501a8b | 17 Dec 11:22Z (50041250058) | no | 33 |
+| dc863dfc2a0b | 17 Dec 11:34Z (50043300934) | no | 81 |
+| ac30cc2eddfd | 17 Dec 12:30Z (50053207557) | no | 1,484 |
+| c32e03af1086 | 18 Dec 08:10Z (50254302729) | no (held) | 63 to 08:39Z |
+
+- **Off-intended jobs.** The fields and page-text dispatchers pin `gap_read_intended_build_v1`, which follows the running image. Three reader deploys on 17 Dec were never followed by `reader_build_confirm_v1`, so every later job ran on a build other than the confirmed pin. No job ran on an unrecorded build. These jobs are not unexplained drift: each build is a recorded deploy of main.
+- **Failed jobs (1,698 of about 1,700): all in the Stream B small-provider read stage** (`small_provider_read_stage_v1`, reason "Stream B retained documents"). That stage pins `cycle.intended_reader_build` in the job's reader version. When the running image differs, the gateway refuses the job as BUILD_MISMATCH. The job is settled failed with every item "receipt missing", 0 ms and no build. No container time was spent and nothing was written.
+  - 1,549 failed jobs on 16 Dec 08–12Z were pinned to 8932310b5ecc while 9ad4666be590 and then c769bd8e2940 ran.
+  - 149 failed jobs from 17 Dec 11Z to now are pinned to c769bd8e2940 while the unconfirmed builds run.
+  - fields_v1 had 0 failures.
+- **Duplicate work (item 8).** The 5,744 failed items are 1,024 distinct documents, each submitted up to 16 times in 48 hours. 951 of those documents already have a reader result. The stage re-submits each run without checking whether the pinned build is the one running.
+- **Smallest fix (needs approval by name, proposed as Engine-StreamBBuildPrecheck):**
+  - hold the stage as `READER_BUILD_NOT_RUNNING` before any submission while the pinned build is not the running one;
+  - skip a document already read on the pinned build with the same sha-256 and settings.
+  - No setting, job or admission change. Until it is approved, the failures stop as soon as a build is confirmed.
+
+### 2. Release check corrected (s2039, Pilot #2345, releasing)
+- **Phases:** no candidate, candidate is intended, post-dispatch transition and pre-dispatch.
+- **Drift:** counts only builds that are neither intended nor the candidate.
+- **In flight:** counts only queued or dispatched work, or opened work whose job is not terminal. Terminal history no longer counts.
+- **Equivalence:** checked per field (fees, english, intakes, deadline, duration) for both builds against `d74.equivalence_min_jobs`.
+- **Failures:** grouped by route and cause.
+- **Rolled-back live probe** (run 50257769378), candidate c32e03af1086 in post-dispatch transition:
+  - blockers: work in flight (3 dispatched); every field below the minimum of 20 (fees 5, english 5, intakes 8, deadline 0; 0 unequal);
+  - no unexplained drift is reported.
+- **Confirmation stays HOLD** until the check reports no blockers. Build will not confirm with any blocker open.
+
+### 3. AER per-course audience (s2040, Pilot #2344, releasing, reader only)
+Blocks are now computed with the parser's own rules: a start or prefix opens, a nested start is counted, and a stop or the max_lines cut closes. Results for PC's three negatives:
+- **Cross-block:** markers and the edition are judged per block, never shared. per_course with two entry blocks refuses (`audience_multiple_blocks`).
+- **max_lines:** a marker after the cut proves nothing (`audience_unproved`).
+- **Nested starts:** under `unique` they refuse (`section_boundaries_ambiguous`).
+
+Positives still read:
+- one block with its marker;
+- the marker inside max_lines;
+- existing mappings;
+- pathway reading without `unique`.
+
+An edition must be printed in every block. 46 AER specs pass. No live rule uses the s2034 roles; they stay isolated until PC accepts. The container image picks this up only at the next reader deploy. That deploy is not requested here.
+
+### 4. MAINT-03 lineage and reviewer (s2041, Pilot #2346, releasing)
+- **Parent from a record.** New mapping versions record their module bases: the active version and md5 for each module, set by an insert trigger. The grouped review takes the parent only from that record. With no record, the draft is `parent_not_evidenced`.
+- **Named reviewer.** Only a module qualification names a reviewer. Otherwise the draft is `qualifier_not_auditable`. The literal-reviewer fallback and the inferred parent digest are gone.
+- **Rolled-back live test** (run 50258471772) proved:
+  - the base is recorded;
+  - unqualified drafts are not reviewable;
+  - a draft qualified by another actor is not blocked by lineage;
+  - self-qualified and unrecorded-base drafts are refused.
+- Expired, other-build and changed-rules checks are unchanged.
+- **Effect:** today's 28 drafts become `parent_not_evidenced` until they are re-drafted on the current base. Re-drafting is operational (COORD), not engineering.
+
+### 5. One Field Profile: fee-schedule rules in the digest (s2042, Pilot #2347, releasing)
+- **Digest.** The fee-schedule Acceptance Rules (`fees.schedule_*`, `fees.period_patterns`) are digested when fee-schedule-etl v0.9.29 reads them. The digest is carried on every verified row.
+- **Check before writing.** The verified apply refuses a missing digest (`FEE_RULES_DIGEST_MISSING`) or a changed one (`FEE_RULES_CHANGED_SINCE_READ`) before any write. It writes `rules_digest` on each receipt.
+- **Test.** Rolled-back live test run 50260043801 passed.
+- **Effect.** This closes the gap I named on 17 Dec: fee schedules were the one admission path outside the field digest.
+
+### Delivery report
+| Requirement | Existing | Remaining gap | PR / commit | CI | Deployed | Production evidence | Dependency | Next / ETA | Status |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 Reader image and container | c32e03af1086 deployed; protected fallback = confirmed c769bd8e2940 | Confirmation; Stream B duplicate refusals | #2345 (s2039) | releasing | head 20261217183700; image c32e03af1086 | §1 counts; probe 50257769378 | Field equivalence ≥20 jobs per field; approval for Stream B precheck | Read the release check after merge; confirm only with no blockers | IMPLEMENTED; confirmation BLOCKED |
+| 2 #2338 delivery | s2033 merged c32e03af | Runtime positive and negatives | #2338 | green | 20261217183700 | container path fails closed on build mismatch | Build confirmation; COORD delivery rule and authorised scope | After confirmation | DEPLOYED; runtime BLOCKED |
+| 3 #2339/#2341 AER | s2036 live (v459) | three PC negatives | #2344 (s2040) | releasing | not yet | specs only | reader deploy for the container copy | after merge | IMPLEMENTED |
+| 4 #2340 English companion | s2035 live | positive | — | — | 20261217183200 | none | COORD fixture: 055075D prints no international-only statement (COORD's own caveat) | on COORD fixture | DEPLOYED; positive BLOCKED |
+| 5 MAINT-03 | s2037 review | evidenced lineage and auditable reviewer | #2346 (s2041) | releasing | not yet | test 50258471772 | re-drafts on the current base (COORD) | after merge | IMPLEMENTED |
+| 6 One Field Profile | field-v2 digest for fields_v1 and D74 | fee schedules | #2347 (s2042) | releasing | not yet | test 50260043801 | none | after merge | IMPLEMENTED |
+| 7 Same protected chain | D74 batches, fee-schedule verified apply and gap recovery all write through pilot_write_v1 receipts and authorised scope | none found beyond item 6 | — | — | live | receipts carry contract, scope and evidence | — | — | DEPLOYED |
+| 8 Performance | reuse of identical reads (A12) | Stream B re-submission | proposal §1 | — | — | 1,024 documents × up to 16 submissions; 0 ms container | approval by name | about 1 h after approval | BLOCKED (approval) |
+| 9 MAINT-01 | met (53/53) | — | — | — | live | 15 Dec table | — | — | DEPLOYED |
+| MAINT-02 | draft generation routes | qualification coverage | — | — | live | 28 drafts | COORD re-drafts | — | BLOCKED (operational) |
+| MAINT-04 | dependency-only retry (s2004) | — | — | — | live | — | — | — | DEPLOYED |
+| MAINT-05 | attestation (s1999), release check | v2 corrections | #2345 | releasing | — | probe above | — | — | IMPLEMENTED |
+| MAINT-06 | lost-apply protection | — | — | — | live | — | — | — | DEPLOYED |
+| MAINT-07 | — | second unattended cycle | — | — | — | 1 of 2 | genuine eligible keys | not manufactured | BLOCKED |
+| MAINT-08 | grouped review s2032 | evidenced lineage | #2346 | releasing | — | — | — | — | IMPLEMENTED |
+
+**New approval needed (one item):** Engine-StreamBBuildPrecheck, as described in §1.
+
+Finished: 18 Dec 2026, 19:49:31 AEDT
