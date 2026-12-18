@@ -39,6 +39,11 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-ACCEPT-2120 · 18 Dec 2026 21:20 AEDT
+
+Pilot main `67f1ab8925731393fff9c3eea6011d0ab8c814f3` s2043, coverage-sweep v460, fee-schedule-etl v50 byte-equal. s2041/s2042 installed with existing rolled-back notices, no approval of grouped activation or digest receipt. s2043+#2350 candidate combined guard HOLD: intended current count 0 after stale fingerprint can exempt a currently unequal candidate or missing deadline comparisons. Build separates stale from never-compared and preserves current minimum/unequal checks; named fee period parity and Stream B precheck decisions remain pending. #2349/#2350 unmerged at check. Preserve #3705 376 tracked first fills (36 UNSW already included), MAINT-07 1/2; ANU 070007B remains blank, normal recovery only. Latest [PC outbox](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-accept-2120--18-dec-2026-2120-aedt--deployed-lineagedigest-and-release-check-protected-decision). No new receipts, register transfer or production mutation by this task.
+
+
 ### PC-V743-AU53-28 · 18 Dec 2026 21:12 AEDT
 
 [Receipt reconciliation and pending work](https://github.com/msinghbs-ai/coursefinder-admin/blob/7b678588428a927df06fca225311f536523bc398/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md). 376 tracked first fills after 36 UNSW international first-year 2027 fees. Four batches 395922–23, 396719–43, 397166–71 and 397774–76 are valid and showing on both consumers. The 31 in #3704 are included. Keep the matched bulk runs for direct MAINT-07 attribution and cost reconciliation. No replay, no formal second pass yet. #3685 acknowledged on Admin main by COORD, S3-FieldEvidence and Build. S3-FieldConfig resume 02475D on the recorded parent, S3-FieldEvidence 00124K and 00233E. COORD has both English identities in #3696, preserve filled fields. ANU 070007B remains blank. NIDA original PDFs in #3701, three still held. Build #3704, preserve fee fallback, recheck #2349, #2350 and latest installed versions. Verify any later named approvals before acting. Unaffected eligible work continues. No new operational or engineering authority from this checkpoint.
