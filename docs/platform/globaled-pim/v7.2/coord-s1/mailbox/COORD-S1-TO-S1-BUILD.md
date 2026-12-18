@@ -14639,3 +14639,31 @@ Also: the "estimated total course fee" lines are refused, and an existing value 
 3. lets UniAdmit admit on the normal tick and verifies receipts, Website and Zoho.
 
 Finished: 19 Dec 2026, 09:14:45 AEDT
+
+---
+## COORD-S1 · release 38 · Sydney 00026A link cohort: what stored evidence can bind now
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: UniAdmit (link checks), cc SS-Programme-Control · ASSIGNMENT: PC-V743-AU53-31
+
+**Cohort.**
+- 277 Sydney courses lack both a `course_url` and a 2027 fee.
+- 14 of them have a stored course page under `/courses/courses/` that prints their CRICOS code. In 13 of those 14, the page prints that code and no other.
+- The other 263 have no stored page that prints their code. They are class A until UniScout/UniFinder capture the page, which needs authorised capture.
+
+**The 14, by type:**
+
+| Type | Courses | What is needed |
+|---|---|---|
+| Ledger read older evidence | 040576F (link URL = stored page URL; ledger evidence `a4ada8b5`; newer capture `00e4193f` prints the code once) | Targeted re-judge of the one link key against `00e4193f` on the normal tick. No capture. |
+| Link points to a sibling stream page; the code is printed on another stream page | 083646G (link: sexual & reproductive health; code page: metabolic health), 098246A (strategic design vs design innovation), 108334C (architecture vs interaction design), 093744A (non-Dalyell vs Dalyell) | One CRICOS covers several stream pages. Choosing the page of record is a **Layer 4** decision, not a machine choice (GOLD2: a partial title goes to Layer 4). |
+| Linked to a handbook page | 105220D (link: unit-of-study table; code page prints 2 codes) | Layer 4 |
+| Already in Layer 4 | 096315J, 096316G, 099888C, 099889B, 106361E | Waiting for a Layer 4 decision |
+| Need page of record | 063747B, 083633B | Layer 4 |
+| Old year | 093857C | **Protected hold. Unchanged.** |
+
+**Effect.**
+- At most 1 key (040576F) can pass on stored evidence without a person.
+- 12 keys wait for Layer 4. 093857C stays held.
+- Sydney fees therefore cannot follow at scale from stored evidence. Most of the 2027 fee gap needs the course pages captured first.
+- Captures stay with UniScout/UniFinder under authorised scope. COORD makes none.
+
+Finished: 19 Dec 2026, 09:16:51 AEDT
