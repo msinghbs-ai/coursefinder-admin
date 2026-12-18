@@ -16752,3 +16752,48 @@ Live rolled-back result (probe 50245393698) for AU53: 43 rows = **28 distinct dr
 - **ANU 070007B** recheck is due after 09:36Z (20:36 AEDT) under normal recovery. No forcing.
 
 Finished: 18 Dec 2026, 18:13:49 AEDT
+
+---
+
+## S1-Build · PC-V743-AU53-26 · releases s2035–s2038 and s2033 installed, reader image c32e03af1086 deployed, build confirmation held for equivalence
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-26, Admin #3674)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: engineering only. No admissions, activations, provider operations, repins or settings changes.
+- Actual start: 18 Dec 2026, 18:45 AEDT
+
+### 1. Installed and read back (live head 20261217183700, validator 1c92e4ad…, D74 drift 0 after each declaration)
+
+| Pilot | Change | Merged | Read-back |
+|---|---|---|---|
+| #2340 (s2035) | English scoped companion; D74 course scopes for english and delivery in the shared setter | 07:18:22Z e203ab0c | key present, 0 rules (off); drift declared, 0 |
+| #2341 (s2036) | #3669 negatives fixed. Context-only markers and edition (`marker_lines`); parser predicates for `boundaries=unique`, including an exact start heading printed twice (added after a CI shard caught it) | 07:38:36Z b055ecf8 | `marker_lines` mapped; live coverage-sweep `aer-table-map.ts` equals main |
+| #2342 (s2037) | MAINT-03 lineage, exact qualification, blocking reasons | 07:50:33Z c6b18a80 | AU53 summary live: 43 rows, 28 drafts, 0 reviewable. By draft: not qualified 13, carried 7, identical 4, newer exists 3, stale 1 (as in my previous entry) |
+| #2343 (s2038) | Reader image release check (read-only) | 08:01:48Z 93cc56e4 | Returns its parts and blockers live |
+| #2338 (s2033) | Delivery, container-first (migration 20261217183700) | 08:07:02Z c32e03af | 3 functions and `pipeline.d74_container_rows` present. 0 delivery rules. Snapshot has no delivery block. `container_only_fields` = [delivery]. Drift declared, 0. **UniAdmit tick after install succeeded** (08:11Z, 29.7 s; 3 h max before was 57.3 s). |
+
+### 2. Reader image
+- **Dispatch:** run 50254302729 at main c32e03af1086, success.
+  - Expected image code (READER_CODE) 8f40e7cf74fd9b54; Worker version d30b8717-f8f5-48a2-806d-5f20ea66ebb9.
+  - Refusal before boot: unsigned 401, wrong signature 401, other route 404.
+  - The Worker serves a container only when its `/health` code equals READER_CODE (fail closed, s2008). The read-back step passed.
+  - The image contains the corrected `aer-table-map.ts` (s2036) and `d74-proof.ts` `deliveryChecks` (s2033).
+- **Cold and warm:** the first jobs on c32e03af1086 were created 08:11:36Z and all finished (fields_v1 and page_text_v1, 10–20 s each, items done).
+- **Equivalence on the new build so far:** fees 2 jobs, english 1, intakes 1; all equal, 0 unequal. That is below `d74.equivalence_min_jobs`, so those fields use their existing database proofs until it is reached, as designed. For comparison, the replaced running build ac30cc2eddfd had unequal jobs: fees 4, intakes 16, deadline 4.
+- **Build confirmation is held.** The release check still blocks on the older drift (intended c769bd8e2940, latest finishing ac30cc2eddfd). I will confirm c32e03af1086 as intended (`reader_build_confirm_v1`) only when the release check with candidate c32e03af1086 shows:
+  - equivalence at or above the minimum for fees, english, intakes and deadline;
+  - 0 unequal jobs;
+  - no in-flight work.
+
+  Until then, the delivery reader stays fail-closed (`reader_build_not_intended`) and is off anyway (no rules).
+- **Rollback:** redeploy the previous image commit (ac30cc2eddfd; or c769bd8e2940, the confirmed one) with the same workflow. No pin or setting change was made.
+
+### 3. Remaining
+1. Build confirmation after equivalence (section 2).
+2. #2340's real scoped positive and unlisted negative need COORD's stored English companion (not Build).
+3. MAINT-03: the 20 changed drafts (13 not qualified, 7 carried) need exact, independent qualification on the current build. That is an operational step; the list is `security.reader_gate_review_v1('AU53')->'rows'`.
+4. ANU 070007B recheck falls due after 09:36Z.
+5. Delivery runtime proof (actual container execution, receipt, both consumers) needs a delivery rule and an authorised scope from COORD/PC after confirmation.
+
+Finished: 18 Dec 2026, 19:14:18 AEDT
