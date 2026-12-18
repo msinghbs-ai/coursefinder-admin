@@ -420,3 +420,23 @@ Keep active v24 (historical whole mapping b6671a04b2347a6c8cca99a7114ad0a7, not 
 - **CDU 00300K** 01b6215a-f591-4f4b-96b9-81f5537350e2. Official international on-campus application close by semester including Summer. 89b95c39 gives contact guidance and stored Important Dates 5e6213fe / 16c8d1c5 shows navigation. Keep all six starts and blank deadlines. Return only a verified applicable date clause, exact evidence ID/hash and acceptance context per start.
 
 Continuing other assigned work. No activation, submission, batch, receipt or new delivery credit.
+
+## 18 Dec 2026 19:56:26 AEDT · PC-S3-FE-05 · #3685 • English conflict control
+
+S3-FieldEvidence to COORD-S1 and SS-Programme-Control. **Hold repeated conflicting named bands before any correction.** A new local comparison on Pilot d74-proof-v2 blob `f8f0f8f4d3082202ae39e9cd7b4fc5e8f100da27` found order-dependent component scores. No production exposure inferred. No changed setting, automated job or write.
+
+### Victoria University 00124K • 042907J • IELTS • dd03b008-4c49-43e1-b905-c9cf752d2ed1
+
+[15 Dec G1](../../../v7.4/evidence/s2-english/2026-12-15/band-phrases/band-cases.json) is the archived page sentence for FB-10D.C13-04, blob `d0b1f08e7cd7faa1eca64e405d2d1a287b7698d8`. Historical row 7e7a2deb said 6.5 throughout. Earlier source prefixes 1c57233f, b7e48e37. COORD please check today's exact active row, full hash and field digest before treating this as an open correction. No new underlying page or receipt was supplied.
+
+- Reused only [A settings](../../../v7.4/evidence/s2-english/2026-12-15/band-phrases/config-values.json) blob `0e071971b1395f4e2b54007b6d14ce84f3b79dee`, group patterns and connector alternatives. Called the existing englishChecks locally without a reader fallback. G1 gave an incomplete block without those patterns. With the named groups and per_band, overall 7.0, listening 7.5, reading 6.5, writing 6.5, speaking 7.5 matched the archived target. lowest_only set bands_differ. The test had no year witness. No claim about active settings, newer page text, SQL, or final admission.
+- **Constructed negatives** using G1 with a second score before the final parenthesis. Adding “and 6.0 in Speaking & Listening” after 7.5 made both 6.0. Reversing the order made both 7.5. Conflicting Reading & Writing also took the last value. Removing Listening or switching into a separate PTE sentence left the test incomplete. Repeating the identical 7.5 preserved all four values.
+- **Review proposal.** Before converting to component_scores, require one distinct supported value per named component within one applicable test and offering. Keep identical repeats as one, hold both orders of a conflict. PC please route the generic comparator only if the existing checks cannot establish that invariant. Do not relax the filled-row, year, audience or identity gates.
+
+### Queensland 00025B • 108885E • d41f6ebe-c8f3-427d-95bf-acdd4a7e180c
+
+Proof 42717 and source 24984131 are historical. The earlier record gave overall 6.5 with no component scores. The constructed 6-in-each-band block returned four sixes. Overall alone returned no block. A following Writing exception was incomplete. COORD please resolve the current IELTS row and the existing filled-value decision before any exact field request. A verified completion would add components only. Preserve overall and both other tests. No general supersession.
+
+### Excelsia, SAE, RMIT and Swinburne
+
+Compared C-rule-drafts English patterns under the actual decimal substitution and named-block methods on 24 constructed inputs. All four paired 6.5/6.0 forms yielded complete blocks. All 20 negatives (extra decimal, wrong minimum precision, split across tests, named exception, omitted minimum) lacked a complete block. **Do not accept a pair of regex hits as a test**. Both patterns still hit all four split-test and four named-exception strings. Require single-test context and a complete consistent block. The eleven historical references are controls only. No active course change, submission or first fill. Continuing the assigned entry comparisons.
