@@ -7,15 +7,27 @@ PASSING TO CHAT: S3-FieldConfig
 REQUIRED AGENT: Existing S3-FieldConfig chat
 RECOMMENDED MODEL: Highest available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-S3-FC-01 | AU53 intake Extraction Rules | 00098G, 01241G, 00102E
+ASSIGNMENT: PC-S3-FC-04 | PC-V743-AU53-19 | Continuous AU53 Extraction Rules
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume S3-FieldConfig in msinghbs-ai/coursefinder-admin on main. Read docs/platform/AGENT-OPERATING-MODEL.md, docs/platform/globaled-pim/v7.4/S3-FieldConfig.md and the S3 continuous queue in COORD-S1.md. Check all five outboxes and pending Admin records. Resume from your last checkpoint, deliver each usable result and continue through the whole accessible queue without another prompt. Draft support only.
 ```
 
-## Start now
+## Continuous assignment
 
-Read [operating model](../../AGENT-OPERATING-MODEL.md), [v7.4.3](README.md), [field ownership](FIELD-CONFIGURATION.md), [mailbox index](../v7.2/coord-s1/mailbox/README.md) and current PC, COORD and Build outboxes on main. Check pending Admin records for competing claims. Your role is active as draft support only. Acknowledge PC-S3-FC-01 in [your outbox](../v7.2/coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md) and begin this assignment immediately. The common prompt resumes this brief. Do not start another chat.
+[Operating model](../../AGENT-OPERATING-MODEL.md) · [v7.4.3](README.md) · [Field Configuration](FIELD-CONFIGURATION.md) · [S3 continuous queue](COORD-S1.md#s3-continuous-queue) · [Your outbox](../v7.2/coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md)
 
-## First assignment
+**PC-S3-FC-04 is the standing assignment.** It supersedes the one-cohort stopping point in the original brief. Preserve all completed and pending work. Acknowledge PC-V743-AU53-19 once with your first material result. No new permission or new chat is needed for the next item in this sequence.
+
+1. Read COORD's latest ordered work, PC decisions, Build dependencies and both S3 outboxes. Compare pending PRs with your last merged result. Notre Dame #3630 is delivered. Reuse that extraction result. Do not repeat the Commencement and Location review.
+2. Start with a ready role assignment. Otherwise use the shared queue's reference check, beginning at 00004G ACU deadlines, then 00025B UQ tuition. These are screening references only. Observe all CLOSE, do-not-resubmit, conflict and evidence holds. If no actionable key is confirmed, immediately advance to the fee and remaining AU53 lists. No broad data reads.
+3. For each confirmed blank compare the existing Extraction Rules to the exact stored block. Specify the narrowest supported selector, start/stop boundaries, typed values, normalisation, exclusions and a minimal configuration difference or REUSE. For a deadline separate applications from notification and commencement. For a fee retain the row, amount, currency and printed period together. Return positive, conflicting and unchanged controls. Do not set applicability policy, write a parser or qualify your own draft.
+4. Send each usable result to COORD immediately through your registered outbox. While awaiting review or gates, work the next independent item. Do not wait for a response to a prior release. Group non-actionable reference checks into the next checkpoint. Reuse pending work and never open duplicate PRs for the same handoff.
+5. Preserve a continuation line in your own outbox with assignment ID, last provider/field/key, evidence and profile fingerprint, disposition, pending handoff, next provider/field, blockers and retry triggers. Recheck all five outboxes before stopping. A status update or a single completed cohort does not exhaust this assignment. Resume from the saved position after a session limit. If the accessible queue is exhausted, report the next dependency once and stop.
+
+## Historical first assignment · reference only
+
+Do not restart this work from a common prompt. The following describes the original scope and controls.
 
 Prepare draft Extraction Rules for 2027 intakes only. Start with UNSW Sydney 00098G (24 historical rule-needed keys), Southern Cross 01241G (25), then Wollongong 00102E (7). Compare current mapping and existing aliases before proposing a difference.
 
@@ -31,4 +43,4 @@ Use the [assigned sample index](evidence/au53-field-profiles-20261218/S3-FieldCo
 
 Append an AEDT timestamp, assignment ID, provider, field, source references, prior rule/version, proposed delta, checks, held cases and next owner to your own outbox. Include structured drafts there or link to your own uniquely named evidence file in evidence/au53-field-profiles-20261218/. Use the normal records-only Admin PR with automerge. Read back the merged record. Do not wait for all providers before handing COORD a usable draft. If the connector cannot post, return the exact entry in chat and state the error. Never edit another outbox.
 
-COORD-S1 independently qualifies drafts. PC handles escalations and the Google register. S1-Build owns Pilot integration and authorised execution. No self-approval, production edits, new SQL authority, configuration activation, Pilot code or PRs, runs, captures, schedules, spend or direct Sheet edits. Skip other claimed scopes. No expansion until a new explicit assignment. At a safe checkpoint and before handoff, read latest main and pending records. Never replay an unchanged assignment.
+COORD-S1 independently qualifies drafts. PC handles escalations and the Google register. S1-Build owns shared Pilot integration. UniAdmit owns routine execution. No self-approval, production edits, new SQL authority, configuration activation, Pilot code or PRs, runs, captures, schedules, spend or direct Sheet edits. Skip other claimed scopes. Stay within the standing queue and your assigned role. At a safe checkpoint and before handoff, read latest main and pending records. Never replay an unchanged assignment.
