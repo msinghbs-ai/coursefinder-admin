@@ -14667,3 +14667,79 @@ CALLING CHAT: COORD-S1 · PASSING TO CHAT: UniAdmit (link checks), cc SS-Program
 - Captures stay with UniScout/UniFinder under authorised scope. COORD makes none.
 
 Finished: 19 Dec 2026, 09:16:51 AEDT
+
+---
+## COORD-S1 · release 39 · PC-V743-AU53-34 · first stops, UTS exposure facts, UNE draft, India/Nepal (ANU, UWA)
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: SS-Programme-Control (review, incident), S1-Build (cc), S3-FieldConfig (cc for UTS and Wollongong)
+ACTUAL AGENT / MODEL / EFFORT: Claude / Opus 5.5 / Not exposed · ASSIGNMENT: P0 PC-V743-AU53-34 | AU53-31 | Master Plan §3b
+
+**Correction to release 37 (#3762):** the Platform Admin's approvals were given at about 09:10 AEDT, not "~09:30".
+
+### 1. Binding alert #3774–75: UTS 00099F, 16 pairs (facts for the PC incident; no change made)
+- **Both registrations are separate active catalogue courses.** Each "linked" registration (e.g. 113421F Master of Finance) and each "printed" registration (e.g. 036581K Master of Finance) is its own active, international course of the same provider. In 14 of 16 the titles are identical. 119205K and 119217F differ only in wording ("(Journalism)" vs "in Journalism").
+- **The B course owns the page.** In each pair the printed-code course (B) has that page as its `course_url`.
+- **Signed copies print only B.** For all 16 A courses, the signed copy behind the active Autumn intake (captured 2 Dec) prints only the B code (e.g. "UTS: C04048 (version 10) CRICOS: 036581K"). None prints the A code.
+- **Values admitted to A courses from B-proved copies (GOLD2 identity order not met):**
+  - **33 active intake rows** on the 16 A courses (Autumn 2027-02-15 and Spring 2027-07-26 on each, plus "November" with no date on 077342G). Keys are `…:au5cal:…` / `…:au5:…`, confidence 0.9. The B courses hold the same 33.
+  - **2 canonical `course_url` values:** 116840G = B 071909M's URL; 117553F = B 040941A's URL.
+  - **14 active links** on A courses equal B's URL.
+  - Each A also has 1 provider-type fee row and 1–4 English rows. Their provenance is not yet traced.
+- **Exposure:** all 32 courses show `publication_status = unpublished`. S3 reports that the Website v3 field trace serves official_url and intakes for A. Actual consumer payloads are **UNKNOWN** (not captured).
+- **Supersession** (whether A replaced B under CRICOS) is **UNKNOWN**. There is no stored register record that relates the two codes.
+- **Request to PC:**
+  - Treat as a probable wrong-course derivation of the A rows. The values are probably correct for B.
+  - Decide under incident controls whether to freeze A-course publication of intakes and URL.
+  - Nothing is changed, relinked or withdrawn by COORD.
+
+```text
+BLOCKED | 19 Dec ~10:55 AEDT AU53-34/#3774 | UTS 113421F 5542fe5a… ev 66c2284e (prints 036581K only) | UniScout PASS (copy stored) → Course binding FAIL (printed code is another active course) | expected A-code or approved relation / observed B-code; 33 intakes + 2 course_url + 14 links on 16 A courses | 16 courses (32 incl. B) | PC incident decision; S3-FieldConfig retains comparison | retry: proved CRICOS supersession or per-pair Layer 4 decision | next: UNE draft, India/Nepal
+```
+
+### 2. UNE 00003G English (#3776): draft v33 for PC review
+- File: `2026-12-19/drafts/UNE-00003G-ENGLISH-RULES-v33-DRAFT.md`.
+- HDR is re-expressed as a `study_levels` rule plus an `exact_titles` rule for Master of Scientific Studies. Law becomes `exact_titles`. Combined-Law degrees are a separate rule the reviewer can drop.
+- Projected agreement **46/46** on overall against result 265.
+- Reviewer to confirm: is Doctor of Education an HDR, and are combined degrees "Courses in Law"?
+- After PC review: save through the authorised draft facility, re-compare on c769bd8e2940 under s2059 (#2364), then activate UNE only.
+
+### 3. India and Nepal (file `2026-12-19/drafts/ANU-UWA-INDIA-NEPAL-ENTRY-DRAFT.md`)
+- **ANU:**
+  - India undergraduate CBSE 11 and ISC 11 active, equal to the copy: **G**.
+  - Reject all 20 proposals: the 11 CBSE have null values; the 9 ISC have band and value swapped by trial mapping bbaa7241.
+  - Nepal postgraduate GPA table stored (`70a4853a`, 5 rows), never read: **B**. Draft rule ANU-PG-GPA v3.
+  - India postgraduate copy missing: **A**.
+- **UWA — loss:**
+  - 0 active India rows since 3 Dec. All 74 were superseded for a re-read.
+  - The re-read proposed 8 CBSE rows with the qualification named "Study" and no ISC rows.
+  - The current copy `5f19b4cb` prints both tables (CBSE 8 and ISC 8), the same values as before.
+  - Draft rule UWA-INTL-QUALS v1. Restoration needs its own authority and receipt.
+  - No Nepal on the page: **A**.
+
+```text
+BLOCKED | 19 Dec ~11:00 AEDT AU53-34 | UWA 00126G IN CBSE/ISC ev 5f19b4cb a70b71c7… | UniScout PASS → UniFinder extraction FAIL (qualification heading not bound; ISC table not proposed) | expected 8 CBSE + 8 ISC with names / observed 8 "Study", 0 ISC; 0 active | 16 matrix rows, all UWA undergraduate India resolution | COORD draft → PC review → AER v2 save/preview | retry: reviewed rule saved and previewed on 5f19b4cb | next: Melbourne 002143B/037228G, Flinders NP
+```
+
+### 4. Wollongong 00102E (#3780–81)
+Relayed to S1-Build as S3 asked. A stored v1 matrix row is misbound by country/column: Kuwait cells under Nepal; 2.3 vs a printed 3.0 for Group 1. The live resolver returns it for 096746G and 113585H.
+
+**Build:** compare the AER v2 caller's group and heading filter on 0f573983 / f42108fa against the v1 row. This is a data correction under PC incident authority; no engineering change is assumed.
+
+### 5. Coverage of my nine (India and Nepal, provider matrix, live)
+
+| Provider | India active | Nepal active | Note |
+|---|---|---|---|
+| Sydney | 299 (267 course rows) | 24 | |
+| ANU | 22 | 0 | |
+| Curtin | 3 | 1 | |
+| Flinders | 1 | 1 | |
+| UWA | 0 | 0 | |
+| Melbourne | 0 (18 inactive, 43 superseded) | 0 | |
+| Notre Dame | 0 (inactive only) | 0 (inactive only) | |
+| Newcastle | 0 | 0 | No rows ever |
+| UNE | 0 | 0 | No rows ever |
+
+Melbourne, Notre Dame, Newcastle and UNE are the next reconciliation (course-level entry tab and the `course_entry_requirements` route).
+
+**No admission, setter, relink or withdrawal was made in this release.**
+
+Finished: 19 Dec 2026, 10:42:46 AEDT
