@@ -4,6 +4,16 @@ PC-V743-FIELD-OWNERS · 18 December 2026 · [Approved contract](README.md#retain
 
 Use **Field configuration** as the heading in design and Pilot Admin. A **Field profile** shows the effective settings for one provider, field and applicable offering. Under it, **Extraction rules** describe where and how to read a value. **Acceptance rules** describe the evidence needed to accept it. **Protected checks** show requirements a profile cannot change. “Reader” and “gate” remain valid technical terms in existing APIs, audit history and tests. No service, schema or permission changes follow from these names.
 
+## Workbook and scoped submission
+
+PC-V743-AU53-25 · Platform Admin direction, 18 Dec 2026. Use the private Google Drive workbook “StudySearch AU 2027 — Course links and academic entry register”. Open Field Configuration AU53. Match provider code K and owner O, sequence P, reviewer Q and dependency R. S opens the university tab and T opens its academic entry tab at the current working section. Chat ownership row 34 contains the handover. Each portfolio owner may now update only their own two sections per provider. Preserve earlier rows, other owners and historic baselines. PC maintains the shared index and reconciles results. Never create duplicate tabs, publish the private address or change sharing permissions. If the connector lacks access, deliver the exact tab and keyed update to PC in the existing outbox and keep working.
+
+Use [recipe v0.8](../../UNIVERSITY-GAP-FILL-RECIPE.md) and existing container evidence. Compare every applicable field. Prioritise proved but unwritten F cases. Record course and offering IDs, field, printed evidence reference and hash, active profile and digest, typed result, acceptance, refusal or exact scope, next action, receipt, canonical retention, Website and Zoho. Keep one AER row per applicable course, country and qualification with scale, prerequisites and alternatives. References and old gaps need current checks before any submission.
+
+**Proceed without a new chat approval** for already independently qualified, current and authorised keys on an unchanged active profile. The assigned owner may submit through an existing permitted UniAdmit control for one exact row or an exact field manifest, or follow the existing automatic submission. Check in-flight work, scope digest, expiry, locks, exclusions and idempotency first. Use the same signed proof, validator and writer for both paths. Never substitute a provider batch for one row. If there is no exact permitted control, preserve automatic processing and report the missing transition to PC. Never use direct SQL, a manual batch, spreadsheet automation or a new credential. No new capture or spend.
+
+**Changed configuration** needs independent qualification and permitted activation. New field validation rules belong in the versioned Field Profile wherever supported. The container supplies typed proof. UniAdmit and UniGovern enforce the protected checks and UniValidate verifies the write. No spreadsheet or chat can mark a validation as passed by assertion. COORD reviews S3 work. PC reviews COORD changes. Continue other qualified work in parallel.
+
 ## Who owns a decision?
 
 Under [PC-V743-AU53-22](COORD-S1.md#independent-au53-portfolios) one assigned owner prepares both rule sets for each provider cohort. S3 chat names indicate their original specialities. Neither requires a parallel draft from the other. COORD independently reviews S3 work. Programme Control independently reviews COORD work. Existing activation and admission controls continue.
@@ -24,7 +34,7 @@ Delivery acceptance is separate from a field's acceptance rules. No additional c
 
 ## Field delivery from evidence to admission
 
-PC-V743-AU53-24. Begin with the [University gap-fill recipe v0.7](../../UNIVERSITY-GAP-FILL-RECIPE.md#au53-operating-instructions). Follow the Melbourne, Sydney and Newcastle evidence examples, classify A–G and release eligible F cases first. Include lessons in existing handoffs.
+PC-V743-AU53-24. Begin with the [University gap-fill recipe v0.8](../../UNIVERSITY-GAP-FILL-RECIPE.md#au53-operating-instructions). Follow the Melbourne, Sydney and Newcastle evidence examples, classify A–G and release eligible F cases first. Include lessons in existing handoffs.
 
 PC-V743-AU53-23 · 18 Dec 2026 · applies across [all portfolios](COORD-S1.md#independent-au53-portfolios). A queue of strict fee and date phrases covers only part of the work. Reconcile the actual offering, field, configuration and consumer path. Do not treat missing module support, a closed gap, a blank, or a historical count as proof of completion or eligibility.
 

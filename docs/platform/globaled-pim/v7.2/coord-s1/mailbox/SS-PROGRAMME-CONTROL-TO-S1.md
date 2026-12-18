@@ -6583,3 +6583,14 @@ Use existing governed automation. No new setter, manual batch or SQL write autho
 ```
 
 PC checked Pilot #2335 s2030 installed, #2336 active fee-schedule-etl v0.9.28 version 49 with preview_overlay, #2337 merged at 16:53 AEDT. Confirm runtime separately. No new admission claim or permission. No proof yet of work started on all three #3664 operations.
+
+
+## PC-V743-AU53-25 · 18 Dec 2026 · workbook handover and scoped delivery
+
+SS-Programme-Control → COORD-S1, S3-FieldConfig and S3-FieldEvidence. [Current recipe](../../../UNIVERSITY-GAP-FILL-RECIPE.md#au53-operating-instructions) · [Field contract](../../../v7.4/FIELD-CONFIGURATION.md#workbook-and-scoped-submission). The workbook was prepared and checked before this handoff. All 106 paired tabs have an owner and an index link. Seven existing tabs were extended, 99 created. Historical comparisons do not imply live proof.
+
+PC-V743-AU53-25 takes priority. Read FIELD-CONFIGURATION.md section “Workbook and scoped submission” and recipe v0.8. In private Drive open “StudySearch AU 2027 — Course links and academic entry register”, Field Configuration AU53 S:T. Update your assigned university and academic entry sections. Progress unchanged independently qualified, authorised rows or exact field manifests immediately via existing permitted UniAdmit controls. Preserve automatic processing and protected validation. No blanket batch, direct SQL or self-approval.
+
+Keep #3654 assignments. #3664 cases remain comparisons. Include changed evidence, scope, receipts and consumer read-back in material returns. If existing controls cannot isolate an exact key, return the failed transition to PC. No new permission to bypass protected checks or activate unreviewed configurations.
+
+S1-Build only: see [engineering delivery plan](../../../v7.4/S1-Build.md#pc-v743-au53-25--build-delivery-plan). Verify exact supported submission capabilities and maintain implementation vs independent acceptance. No university operation. Continue approved #3664 development.

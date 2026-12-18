@@ -46,3 +46,27 @@ Platform Admin explicitly approved S1-Build to implement, merge and deploy **Eng
 - Engine-AERPerCourseAudience. Bind aer.heading_sections to the course international view and offering. Reject domestic-only, stale and ambiguous evidence. Preserve AER53, country, scale, prerequisites and course overrides. Use #3645 reference cases.
 - Engine-EnglishScopedCompanion. Bind only independently qualified English companions to the exact course, audience and edition. Keep ambiguous 029294J and 075490A held, never infer bands or overwrite conflicts. Use the existing reference cases.
 - Preserve ongoing #2337 and Sydney isolation. Show the automated caller path using tests and existing runtime evidence. Separate unsupported or blocked cases from delivery results. No repeat checks on completed unchanged cohorts.
+
+
+## PC-V743-AU53-25 · Build delivery plan
+
+18 Dec 2026 snapshot. Maintain the evidence in the Build outbox on material changes. PC maintains the workbook mirror. Build owns engineering only. Verify the supported exact-row and field submission controls in existing callers. A provider or job filter alone is insufficient proof of isolation. Use existing authority for shared fixes, identify any new named approval required and never run university admissions.
+
+| Order | Deliverable | Implementation | Evidence | Remaining acceptance / next action | Owner |
+|---|---|---|---|---|---|
+| Live | Active field selection and scope | Implemented in part | Pilot #2330–33 | Prove one effective profile for extraction and admission, including fee lists. Reject unlisted siblings. | Build • PC verifies |
+| Live | Missing read contract recovery | Installed | Pilot #2335 • s2030 | Show a real legacy transition and no duplicate on unchanged replay. ANU 070007B remains a test case. | Build • PC verifies |
+| Live | Isolated fee preview | Installed | Pilot #2336 • v0.9.28 | Verify preview leaves parent and settings untouched. Hold live fees until exact proof and authority. | Build • PC verifies |
+| 1 | Engine-DeliveryFieldReader | In progress | Pilot #2338 • s2033 | Configurable delivery across offerings. Separate study load, campus mode and course mode. Preserve conflicting variants. | S1-Build |
+| 2 | Engine-AERPerCourseAudience | Approved • no PR seen | #3664 | Course-scoped international evidence. Preserve country scales, overrides and prerequisites. | S1-Build |
+| 3 | Engine-EnglishScopedCompanion | Approved • no PR seen | #3664 | Bind exact award and international source. No inferred bands or loss of retained scores. | S1-Build |
+| P0 | Row and field submission | Partial • route check | Scoped D74 and field batches | Prove exact candidate or field manifest, signed container result, active digest, idempotency, per-key receipt and publication. Report missing generic operation before widening scope. | Build • PC accepts |
+| MAINT-01 | 53 providers and field ownership | Register complete | 530 snapshot rows • 53 owners assigned by provider | Reconcile live field states, including inherited or unsupported modules. | COORD • PC |
+| MAINT-02 | Narrow configuration drafts | Acceptance pending | Existing reader maintenance | Show a supported wording change creates one draft. No write before independent qualification. | S1-Build |
+| MAINT-03 | Independent qualification | Partial | #2337 grouped checks | Prove failed descendants, expired approvals and stale callbacks cannot switch scope. | S1-Build |
+| MAINT-04 | Scoped retry and deduplication | Partial | #2330–35 | Prove unchanged replay produces zero drafts, reads and writes across fields. | S1-Build |
+| MAINT-05 | Container identity and rollback | Acceptance pending | Reader identity checks | Warm and cold image proof plus failure restoring only the affected pointer. | S1-Build |
+| MAINT-06 | Failure isolation | Partial | #2300, #2302, #2333 | Prove closed and mixed jobs, lost apply, concurrent leases and partial publication resume safely. | S1-Build |
+| MAINT-07 | Unattended cycles | In progress • 1 of 2 | ANU 391372–391373 | One further genuine result-bearing cycle with versions, timing, cost, receipts, Website and Zoho. No manufactured batch. | PC • UniAdmit |
+| MAINT-08 | Grouped configuration review | Migration installed | #2337 • s2032 | Confirm deployed UI matches the service. Verify authorisation, tamper rejection and failed-key exclusion. | Build • PC verifies |
+| Boundary | Campus and scholarship routes | Route confirmation | Existing services only | Confirm course-campus identity and separate award scope. No new writer or consumer changes approved. | COORD • Build if defect |

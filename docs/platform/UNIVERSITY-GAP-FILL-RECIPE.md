@@ -1,12 +1,20 @@
 # Recipe: fill one university's data gaps
 
-Version 0.7, 18 Dec 2026. Based on version 0.6 of 17 Dec 2026. Follows [StudySearch v7.4.3](globaled-pim/v7.4/README.md) (PC-V743-AU53-01). Requested by the Platform Admin, 17 Dec 2026, 11:34 AEDT. Written by S2-Build-Reader from the University of Newcastle work.
+Version 0.8, 18 Dec 2026. Based on version 0.6 of 17 Dec 2026. Follows [StudySearch v7.4.3](globaled-pim/v7.4/README.md) (PC-V743-AU53-01). Requested by the Platform Admin, 17 Dec 2026, 11:34 AEDT. Written by S2-Build-Reader from the University of Newcastle work.
 
 **Status: in progress.** Every step has been run for Newcastle except parts of step 7 that need an engine change. This file is updated as each step is proved.
 
 **Use it when** a chat takes one university and must get its missing course links, fees, start dates, entry, English and descriptions ready and admitted.
 
 ## AU53 operating instructions
+
+PC-V743-AU53-25 · Platform Admin direction, 18 Dec 2026. Use the private Google Drive workbook “StudySearch AU 2027 — Course links and academic entry register”. Open Field Configuration AU53. Match provider code K and owner O, sequence P, reviewer Q and dependency R. S opens the university tab and T opens its academic entry tab at the current working section. Chat ownership row 34 contains the handover. Each portfolio owner may now update only their own two sections per provider. Preserve earlier rows, other owners and historic baselines. PC maintains the shared index and reconciles results. Never create duplicate tabs, publish the private address or change sharing permissions. If the connector lacks access, deliver the exact tab and keyed update to PC in the existing outbox and keep working.
+
+Use the steps below and existing container evidence. Compare every applicable field. Prioritise proved but unwritten F cases. Record course and offering IDs, field, printed evidence reference and hash, active profile and digest, typed result, acceptance, refusal or exact scope, next action, receipt, canonical retention, Website and Zoho. Keep one AER row per applicable course, country and qualification with scale, prerequisites and alternatives. References and old gaps need current checks before any submission.
+
+**Proceed without a new chat approval** for already independently qualified, current and authorised keys on an unchanged active profile. The assigned owner may submit through an existing permitted UniAdmit control for one exact row or an exact field manifest, or follow the existing automatic submission. Check in-flight work, scope digest, expiry, locks, exclusions and idempotency first. Use the same signed proof, validator and writer for both paths. Never substitute a provider batch for one row. If there is no exact permitted control, preserve automatic processing and report the missing transition to PC. Never use direct SQL, a manual batch, spreadsheet automation or a new credential. No new capture or spend.
+
+**Changed configuration** needs independent qualification and permitted activation. New field validation rules belong in the versioned Field Profile wherever supported. The container supplies typed proof. UniAdmit and UniGovern enforce the protected checks and UniValidate verifies the write. No spreadsheet or chat can mark a validation as passed by assertion. COORD reviews S3 work. PC reviews COORD changes. Continue other qualified work in parallel.
 
 PC-V743-AU53-24 · 18 December 2026. This is the current entry point for [the four operations chats](globaled-pim/v7.4/COORD-S1.md#independent-au53-portfolios). Keep the 17 December evidence and lessons below. In a conflict this section and [current field controls](globaled-pim/v7.4/FIELD-CONFIGURATION.md#field-delivery-from-evidence-to-admission) govern. University examples are fixtures. Never import a past verdict as live authority.
 
@@ -61,7 +69,7 @@ Run the existing field-specific flow across all eligible providers. A manual per
 | 1 | Claim the university | No other chat is working on it |
 | 2 | Take one baseline | Every active course is in one file, with each field marked held or missing |
 | 3 | Sort courses by identity | Every course has one identity state |
-| 4 | Create the university's sheet tabs | The gap table adds up to the baseline |
+| 4 | Reconcile the existing university tabs | The gap table adds up to the baseline |
 | 5 | Use stored copies first | Every stored central document has been read |
 | 5a | Compare a few courses field by field | Every gap has a class and a cause |
 | 6 | Capture only what is missing | Each new page is stored and read |
@@ -101,12 +109,12 @@ Look for the university's own teach-out page and its full degree list first. Tog
 | In teach out, closed, or replaced by a new code | Propose as not offered |
 | On no source | Confirm whether it is offered |
 
-### 4. Create the university's sheet tabs
-Add two tabs to the reference sheet. Do not change another chat's rows.
+### 4. Maintain the university and academic entry tabs
+All 53 pairs already exist. Use the links in S:T. Update your assigned working sections only.
 
 - **"<University> 2027"**: identity states, then the gap table (missing, in scope decisions, prepared, still open, why), then one row per action with CRICOS code, evidence, next action and course UUID, then reader findings.
 - **"<University> entry 2027"**: one row per course and country.
-- Add one row to Overview and one to Changes.
+- Return material changes to PC for shared Overview and Changes reconciliation.
 - Prepared plus still open plus scope decisions must equal missing for every field.
 - The repository is public. Never put the sheet's address, raw pages or private data in it.
 
