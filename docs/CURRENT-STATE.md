@@ -1,3 +1,5 @@
+s2022: D74 central term page lookup by provider and configured page pattern first (performance; behaviour unchanged). Pilot #2327.
+
 s2021 Engine-FeeScheduleFirstYearPeriod: first_year through fees.period_patterns; verified apply, writer, registration, inheritance
 
 s2020 same-job recovery proof; sticky central conflicts; structural row provenance (ETL v0.9.26); Field Configuration names
