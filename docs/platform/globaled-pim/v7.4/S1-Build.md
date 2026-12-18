@@ -57,7 +57,7 @@ Platform Admin explicitly approved S1-Build to implement, merge and deploy **Eng
 | Live | Active field selection and scope | Implemented in part | Pilot #2330–33 | Prove one effective profile for extraction and admission, including fee lists. Reject unlisted siblings. | Build • PC verifies |
 | Live | Missing read contract recovery | Installed | Pilot #2335 • s2030 | Show a real legacy transition and no duplicate on unchanged replay. ANU 070007B remains a test case. | Build • PC verifies |
 | Live | Isolated fee preview | Installed | Pilot #2336 • v0.9.28 | Verify preview leaves parent and settings untouched. Hold live fees until exact proof and authority. | Build • PC verifies |
-| 1 | Engine-DeliveryFieldReader | Approved • no PR seen | #3664 | Configurable delivery across offerings. Separate study load, campus mode and course mode. Preserve conflicting variants. | S1-Build |
+| 1 | Engine-DeliveryFieldReader | In progress | Pilot #2338 • s2033 | Configurable delivery across offerings. Separate study load, campus mode and course mode. Preserve conflicting variants. | S1-Build |
 | 2 | Engine-AERPerCourseAudience | Approved • no PR seen | #3664 | Course-scoped international evidence. Preserve country scales, overrides and prerequisites. | S1-Build |
 | 3 | Engine-EnglishScopedCompanion | Approved • no PR seen | #3664 | Bind exact award and international source. No inferred bands or loss of retained scores. | S1-Build |
 | P0 | Row and field submission | Partial • route check | Scoped D74 and field batches | Prove exact candidate or field manifest, signed container result, active digest, idempotency, per-key receipt and publication. Report missing generic operation before widening scope. | Build • PC accepts |
