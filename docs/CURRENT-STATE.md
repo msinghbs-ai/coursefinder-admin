@@ -1,3 +1,5 @@
+- **18 Dec 2026, s2045 (Pilot #2350):** MAINT-05 release check: per-field equivalence counts only comparisons under the fingerprint accepted for the field now (`d74_current_shas_v1`); others are reported as `stale_jobs`; a comparison without an equality result counts as unequal.
+
 - **18 Dec 2026, s2044 (Pilot #2349):** Engine-AERPerCourseAudience (PC-V743-ACCEPT-2020): a block's marker lookback stops at the previous block's close; per_course refuses a block opened twice (nested starts) even without unique. Reader only.
 
 - **18 Dec 2026, s2043 (Pilot #2348):** MAINT-05 release check: a field the intended build never compares in the window (today `duration`) is listed under `not_compared` and does not block; compared fields still need `d74.equivalence_min_jobs` equal jobs on the candidate.
