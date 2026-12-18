@@ -1,3 +1,5 @@
+- **18 Dec 2026, s2044 (Pilot #2349):** Engine-AERPerCourseAudience (PC-V743-ACCEPT-2020): a block's marker lookback stops at the previous block's close; per_course refuses a block opened twice (nested starts) even without unique. Reader only.
+
 - **18 Dec 2026, s2043 (Pilot #2348):** MAINT-05 release check: a field the intended build never compares in the window (today `duration`) is listed under `not_compared` and does not block; compared fields still need `d74.equivalence_min_jobs` equal jobs on the candidate.
 
 - **18 Dec 2026, s2042 (Pilot #2347):** Engine-FieldScopedFingerprint: fee-schedule Acceptance Rules (`fees.schedule_*`, `fees.period_patterns`) digested when fee-schedule-etl v0.9.29 reads them, carried on every verified row, compared by the verified apply before any write (`FEE_RULES_DIGEST_MISSING`, `FEE_RULES_CHANGED_SINCE_READ`) and written on each receipt (`rules_digest`).
