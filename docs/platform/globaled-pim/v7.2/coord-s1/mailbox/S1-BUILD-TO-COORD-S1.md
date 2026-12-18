@@ -15929,3 +15929,53 @@ Not built. The two values stay unwritten.
 4. MAINT-07/08 within the approved maintenance scope; Pilot Admin view of effective reader and gate configuration.
 
 Finished: 18 Dec 2026, 11:06:29 AEDT
+
+---
+
+## S1-Build · Newcastle C1 admitted by configuration · selective recovery figures · 18 Dec 2026
+
+Calling chat: Platform Admin (P0 PC-V743-CONFIG-FIRST, 11:05; P0 AU53, 10:38) and SS-Programme-Control (Option 2, 10:49; #3564)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: Newcastle C1 central deadlines; per-field configuration and selective recovery; Pilot Admin configuration view
+Actual start: 18 Dec 2026, 11:20 AEDT
+
+### 1. Acceptance case: a refused field admitted by a configuration change on an unchanged deployed engine
+- Engine at migration head 20261217181600 (s2018, the configuration-first rework of s2014; D74 build declared, drift 0, validator 1c92e4ad…). No engine change after it.
+- **Before** (same jobs, same stored pages, 11:22): 0 rows verified. Reasons: COURSE_SECTION_INVALID_SCOPE 639, TERM_LABEL_UNSUPPORTED 335, CENTRAL_ALTERNATE_DATES 6.
+- **Configuration change only** (reader rules 369 and 370, then 371): row order, central block heading `{term}, {year}`, line order, label split; dates now from the existing intakes.date_formats.
+- **Negative control caught by configuration:** the first preview verified 10 Honours engineering degrees, because my exclusion `\(Hon(ou)?s\)` did not match "(Honours)". Corrected by configuration (rule 371, `\((Hons|Honours)\)`) before any write. Now 37 intakes are held CENTRAL_ALTERNATE_DATES.
+- **After:** 132 intakes ROW_VERIFIED, each with exactly one deadline. **All 131 C1 keys match PC's expected values (0 different, 0 missing).** One sibling outside the cohort, 111384M Semester 2 (no lock, not Honours, its own international section prints Semester 2 starting 16 Aug 2027), passes the same proof and was admitted as a verified sibling.
+
+### 2. Admission (existing D74 deadline batch; no new writer)
+| Batch | Job | Admitted | Receipts |
+|---|---|---|---|
+| 876b1ddd-756d-408e-aba8-d0ff74bf8f0b | bbe1ab45 | 115 | 389605–389719 |
+| 4e67398b-d69b-4bda-9d67-8f78a396abdd | 49037127 | 12 | 389720–389731 |
+| ac16fc34-aca6-40b2-9b77-2c19121a2807 | 4ce8161f | 5 | 389754–389759 |
+
+- **Total:** 132 first fills on 96 courses (2027-02-05 × 38 Trimester 2; 2027-05-14 × 94 Semester 2). Live catalogue equal to the proof for 132 of 132. 0 past dates.
+- **Consumers:** Website v2, Website v3 and Zoho return the new deadline (001133A Trimester 2 2027-02-05; 111384M 2027-05-14).
+- **Unchanged replay:** the same batch re-run on job bbe1ab45 wrote 0 (batch ce0579c8).
+- **Held as required:**
+  - 106657M: COURSE_SECTION_CONTRADICTION, from its own pathway wording; isolated, Trimester 2 included;
+  - C2 past dates: DEADLINE_PAST_DISPLAY_UNVERIFIED (39 intakes);
+  - Honours and the page's alternate-dates programmes: CENTRAL_ALTERNATE_DATES (37);
+  - the other refusals stay held with their reason (TERM_LABEL_UNSUPPORTED, COURSE_SECTION_NO_SECTION, CENTRAL_TERM_MISMATCH, COURSE_SECTION_DIFFERENT_START).
+
+### 3. Per-field configuration and selective recovery (s2015 live since 11:08)
+- **Preview on every completed 2027 read contract at the current reader build (1,518 field keys):**
+  - 1,320 reused with no read (1,235 seeded from a verified equivalent receipt, plus 85 sharing the same read);
+  - 197 changed keys to re-read: Melbourne deadline 170 (its deadline rules changed today), UTS fees 20 (fees active v29, read with v30), Newcastle 5, Melbourne fees 1, one other fee;
+  - 1 isolated for reconciliation (AWAIT_COMPARABLE_EVIDENCE).
+- **Duplicate page reads avoided: 844 pages reused; 196 pages to re-read.** No replay of the 2,010.
+- **Receipts from older reader builds** are not equivalent under the s1939 contract (the build is part of it). They are read only when the controller selects them, as before.
+- **First live cycle (run 1242, 11:17):** one partitioned submission (provider 551383f9, content 93daa227…), 2 field contracts on one read, 0 errors, 0 superseded.
+
+### 4. Releases
+- **s2016 and s2018:** merged and live (above).
+- **s2019:** Pilot Admin effective field configuration (Reader & gate maintenance; versions, inherited rule layers, failed comparisons, recovery, activations). Merging.
+- **s2017:** fee-schedule-etl v0.9.25, PC-ACCEPT-1016 negatives (row-local audience or year contradiction, amount header proved in the proven table). Merging.
+- **Sydney first-year:** Rule 0.4 line already sent (#3567). Not built.
+
+Finished: 18 Dec 2026, 11:31:07 AEDT
