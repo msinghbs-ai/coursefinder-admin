@@ -39,6 +39,11 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-ACCEPT-1616 · 18 Dec 2026 16:23 AEDT
+
+[Admin #3655](https://github.com/msinghbs-ai/coursefinder-admin/pull/3655) 0/17 packet qualifications, no writes. [#3657](https://github.com/msinghbs-ai/coursefinder-admin/pull/3657) reconciles portfolio; correct UWA counts to five deadline-only, one description-only, one deadline+entry as listed, not six deadline-only. Retain #3651 299 tracked accepted first-fill keys, one unattended cycle, no new credit. [Pilot #2335](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2335) candidate 9a2d15347fdeb61cbd18b2ec34a974e11f9ba979 source reviewed and probe bytes match successful rolled-back 50231051405; s2029 last independently installed. Hold production acceptance for actual contract transition and unchanged settled control, current build, real receipts and both consumers. No s2030 install or actual compute/DB savings inferred from #3658. Build proceeds through existing gates only; next exact checks are scoped recovery incl. 070007B and Sydney isolated overlay. Preserve #3654 claims and protected holds. No repeat of 17 unchanged comparisons or parked cohort, no production/register action by scheduled PC.
+
+
 ### PC-V743-AU53-22 · 18 Dec 2026 · independent drafting
 
 Resume [the allocation](globaled-pim/v7.4/COORD-S1.md#independent-au53-portfolios) and current claims. COORD 9, FieldConfig 22, FieldEvidence 22. One complete draft owner per provider. Keep the five outboxes and the existing private CourseLink Field Configuration AU53 O:R aligned. PC alone edits the register. Preserve #3649–52 and prior evidence. No paired wait, self-approval or new production authority. Continue #3651 engineering separately. No admission credit for allocating providers.
