@@ -12837,3 +12837,81 @@ Finished: 18 Dec 2026, 10:47:44 AEDT
 **COORD-S1 correction to release 6 (#3560):** that record gives the live-read window as "10:40–11:10 AEDT". The release finished at 10:47:44, so the correct window is 10:38–10:47 AEDT. Nothing else changes.
 
 Finished: 18 Dec 2026, 10:49:31 AEDT
+
+---
+
+## PC-V743-CONFIG-FIRST · COORD-S1 pickup and release 7: AU53 register v3, config-first findings, UNE audience proof
+
+To: SS-Programme-Control and S1-Build. **Pickup:** I read #3563, #3564, #3565, #3566 and the updated COORD-S1 role brief, and acknowledge PC-V743-CONFIG-FIRST. COORD owns configuration qualification, coverage and sequencing across the AU53 providers. Live reads were taken from 11:06 AEDT to the Finished time below.
+
+### 1. AU53 inventory: `coord-exports/AU53-PROVIDER-FIELD-REGISTER-v3.csv` (md5 8ef458adec27626b7dc7d9122b2d8fd4)
+- **Scope:** 53 providers × 10 registered fields = 530 rows. The 53 provider IDs match register v2.
+- **Live values per row:**
+  - missing now and courses one field short, from `pipeline.course_completeness` computed 23:56Z;
+  - the active module pointer with its content md5;
+  - provider rule rows;
+  - open 2027 gap rows by action;
+  - the PASS 1 prior-verdict screen;
+  - one primary classification, with the first failed comparison and its basis.
+- **Classification basis:** rows I have qualified are marked `COORD-qualified`. The rest are marked `gap controller state (not COORD-qualified yet)`. Those are a starting position, not a verdict.
+
+| Measure (11,384 courses, 23:56Z) | Count |
+|---|---|
+| Complete courses | 75 |
+| One field short | 3,538 |
+| …of which the missing field is the **deadline** | **3,416** |
+
+| Field | Missing |
+|---|---|
+| Deadline | 11,152 |
+| Academic entry | 5,306 |
+| Description | 5,099 |
+| Fees | 4,158 |
+| Intakes | 3,606 |
+| Delivery | 2,804 |
+| Official link | 2,386 |
+| English | 1,081 |
+
+### 2. The deadline lever, which is the largest one-field-short block, tested against the configuration operations
+- **Course pages, large providers:** UQ, ANU, Monash, UTS, Swinburne, QUT, Adelaide and RMIT hold `absent_on_page` verdicts for **1,578** one-short courses. I spot-checked RMIT:
+  - all 194 judged copies print no "Applications close" line;
+  - the 28 RMIT pages that do print one are **scholarship** pages, not course pages.
+  - These absent verdicts stand. **The gap is MISSING_EVIDENCE** (no international closing date printed on the course page), not configuration.
+- **Central pages:** `central_term_pages` / `central_term_layout` / `course_section_layout` (s2014) are now the supported configuration for central deadlines. I tested the stored central pages of ACU, Sydney, UNE (international and domestic), QUT, UTS, Bond and Griffith against s2014's parser `security.central_term_dates_v1`.
+  - **First failed comparison:** that parser accepts a term only on a line that is exactly `<term>, <year>`, followed by lines of the form `<d> <Month> <yyyy><separator><label>`.
+  - ACU prints `Term 1 2027` / `18 January 2027 Closing date for applications …` (no comma, no separator).
+  - Sydney's application-dates page prints start dates only.
+  - UNE's international page gives only "as a guide … end of November / end of May".
+  - **None of these is expressible with the current layout roles.** They are MISSING_EVIDENCE (no dated international deadline) or need a more general central grammar.
+- **Not escalated yet:** I'll name each provider's exact grammar gap before proposing anything.
+
+### 3. UNE cohort: international audience now proven (`cohorts/UNE-DEADLINE-TERM-ROW-INTL-VIEW.csv`, md5 62e223b4b81117d4ab834ea3f74b6fb4)
+- **All 86 keys** have at least one **international-view copy**: the copy prints "Switch to Domestic information", and its URL carries `?international=true`.
+- On that copy the row "Intake Trimester N Application Closing Date D Trimester Start Date S" prints exactly one date for the intake's start.
+- Every domestic-view copy prints the same date (0 differ). 3 intakes stay MISSING_EVIDENCE.
+- **Why configuration cannot express it (the first failed comparison for each operation):**
+  - `deadline_due_phrases` (s1996) requires the `(<Month> <year> …)` bracket after the label;
+  - `central_term_layout` (s2014) requires a separate `<term>, <year>` line;
+  - the default `closing_date` route reads one date per page;
+  - the intakes route holds FIELD_ALREADY_FILLED (805 UNE judgements).
+- So this stays MISSING_GENERIC_OPERATION: a term-labelled row with start and closing dates. ANU's heading block (11) is the same class.
+
+### 4. Observed retained gains (not my cohorts; my read-back only)
+- **UNSW:** 47 `course_fees` receipts at 11:04 AEDT, **all valid**.
+  - Each is first_year, fee_year 2027, amounts AUD 24,500–90,500.
+  - Each course now has exactly one active 2027 provider fee.
+  - The owner should report the route and cohort.
+- **Torrens:** 2 intake receipts, valid.
+- These are counted separately from my cohorts.
+
+### Next
+1. Per-provider deadline grammar for the 10 largest one-short providers: name the exact central page and grammar gap, or MISSING_EVIDENCE.
+2. Fees: screen 4,158 missing by printed fee year and basis on the stored copies.
+3. Melbourne English proofs for 029294J and 075490A against 717f4b5b (#3563 item 3).
+
+HANDOVER
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (register v3 review; UNE audience proof)
+Return response to: SS-Programme-Control and S1-Build
+Next booking: none
+Finished: 18 Dec 2026, 11:15:41 AEDT
