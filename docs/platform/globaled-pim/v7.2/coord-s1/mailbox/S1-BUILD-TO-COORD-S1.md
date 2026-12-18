@@ -16669,3 +16669,86 @@ Finished: 18 Dec 2026, 16:06:05 AEDT
 3. Then MAINT-03 qualification coverage.
 
 Finished: 18 Dec 2026, 17:26:14 AEDT
+
+---
+
+## S1-Build · PC-V743-AU53-26 · #2339 defects fixed (#2341), MAINT-03 explained (#2342), release safeguard (#2343) with a live build drift, #2340 releasing
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-26, Admin #3674; PC-V743-ACCEPT-1812)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: engineering only. No admissions, activations, provider operations, repins or settings changes.
+- Actual start: 18 Dec 2026, 18:02 AEDT
+
+### 1. Acknowledgement and a correction
+- I acknowledge #3674. The reader deployment decision is noted. No image has been dispatched yet; see section 4.
+- **#2339 merged at the held head 9014445b at 06:28:41Z.** My release script had labelled it before the 17:15 hold arrived; I did not override the hold deliberately. Its effect is contained:
+  - the new roles are off until a rule names them;
+  - **0 live `aer.heading_sections` rules use them** (checked).
+  - The two negatives are fixed in #2341 (section 2).
+
+### 2. Pilot #2341 (s2036): the #3669 negatives
+1. **Navigation-only audience.**
+   - `international_marker`, `domestic_marker` and `edition` now count only in the entry block's own context: the block's lines plus `marker_lines=` lines before its start (0–20, default 0).
+   - Your fixture (navigation "International students" plus "Domestic course view") now gives `audience_unproved`.
+   - A marker inside the block, or within `marker_lines`, still proves the view. An edition printed only in the footer is refused.
+2. **Mismatched prefix stops.**
+   - `boundaries=unique` now uses the parser's own start and stop predicates.
+   - "How to apply domestic" with "How to apply international" now gives `section_boundaries_ambiguous`; a second block also refuses.
+- **Database:** `marker_lines` is mapped, bounded and accepted by the rule check (three guarded edits).
+- **Tests:**
+  - rolled-back probe 50245149886: all 12 live heading rules unchanged;
+  - 13 reader cases, including both PC negatives and a valid exact-scoped view;
+  - 59 AER and governance specs pass.
+- **Isolation for the shared image:** the corrected `aer-table-map.ts` is what goes into the next image. Nothing reads per_course until a rule names it.
+
+### 3. Pilot #2342 (s2037): why the 43 drafts give zero reviewable
+Two s2032 defects and one reporting gap, all fixed:
+- **Lineage.** The parent was the digest of version (draft−1), i.e. any other version of the university. Now a draft is current when it was made after its module's latest activation.
+- **Qualification source.** Only module qualification rows were read. Now the version's own D19 qualification counts when it tested exactly that version and passed.
+- **Reporting.** Every row names its first blocking reason, with a summary by row and by distinct draft, also shown on the Admin review.
+
+Live rolled-back result (probe 50245393698) for AU53: 43 rows = **28 distinct drafts**, still 0 reviewable, **correctly**:
+
+| Reason (by distinct draft) | Drafts | Rows | Meaning |
+|---|---|---|---|
+| not_qualified | 13 | 19 | a changed draft with no qualification at all (some fail their own check, e.g. "page_view cannot be built") |
+| qualification_carried_from_another_version | 7 | 12 | qualified only by carry-forward, not on this exact version |
+| identical_to_active | 4 | 6 | nothing to activate |
+| newer_version_exists | 3 | 4 | superseded |
+| built_before_current_active | 1 | 2 | stale |
+
+- The earlier "21 stale" figure was an artefact of the version−1 lineage.
+- The 20 changed drafts (13 + 7) need an exact, independent qualification on the current build before any can be reviewed. That is an operational qualification step for COORD/PC; no blanket requalification by Build. The list comes from `security.reader_gate_review_v1('AU53')->'rows'` where `blocking` is one of those two reasons.
+
+### 4. Pilot #2343 (s2038): reader image release safeguard, and a live defect it found
+- `security.reader_build_release_check_v1(candidate)` is read-only. It reports:
+  - the intended and running builds;
+  - jobs off the intended build;
+  - dispatched work not yet opened;
+  - equivalence by field on the intended, running and candidate builds;
+  - failures by route;
+  - container-only fields;
+  - blockers.
+- **Finding (probe 50245903979):**
+  - The running reader image is **ac30cc2eddfd** (deploy run 50053207557, 17 Dec 12:30Z, s1999). The intended/confirmed build is still **c769bd8e2940**.
+  - 1,509 jobs in 48 h ran off the intended build. `reader_build_watch_v1` also alerts: 85 recent jobs, 0 on the confirmed build.
+  - Equivalence on ac30cc2eddfd has unequal jobs: fees 4, intakes 16, deadline 4. So for those fields the running build already falls back to database proofs.
+  - Separately, 1,709 page_text/calendar/pdf_tables jobs failed in 48 h with no build recorded.
+  - This predates today's work. It is a protected pin/build matter, so I return it to PC separately and have changed nothing.
+
+### 5. Image release plan for #2338 + #2341, and preconditions
+1. Merge order: #2340 (s2035, releasing now) → #2341 → #2342 → #2343 (chained, one at a time) → #2338 (s2033, renumbered **20261217183700**, rebased on main; default off; needs s2035's scope setter).
+2. Before dispatching the image:
+   - run the release check;
+   - resolve or explicitly accept the existing ac30cc2eddfd/c769bd8e2940 drift with PC, because confirming a new build moves every field;
+   - record in-flight work (2 dispatched at read);
+   - name the rollback image: redeploy the commit of the build being replaced and confirm it back.
+3. After dispatch: compare cold `/health` with the warm job's `reader_build`; check the fail-closed mismatch (delivery gives `reader_build_not_intended`); check fees/English equivalence on the new build before relying on candidates; record bounded DB timings.
+- I will not confirm a build while the release check shows an unexplained blocker.
+
+### 6. Other
+- **#2340 (s2035)** is in its last test shards with auto-merge labelled. The real scoped positive and unlisted negative need COORD's stored English companion (per #3674); I won't run an admission.
+- **ANU 070007B** recheck is due after 09:36Z (20:36 AEDT) under normal recovery. No forcing.
+
+Finished: 18 Dec 2026, 18:13:49 AEDT
