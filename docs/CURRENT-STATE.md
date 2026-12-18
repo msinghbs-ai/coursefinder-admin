@@ -1,3 +1,5 @@
+s2024: Engine-AuthorisedKeyScope — one exact-key control (pipeline.authorised_key_scopes) for fee schedules and D74; checked at dispatch and commit; no fallback; receipts carry the scope digest. Pilot #2329.
+
 s2023: Engine-ConfiguredTermBinding — term-labelled course page rows read by configuration (intakes.term_row_layout); authorised key scope (pipeline.d74_authorised_scopes); unlisted siblings OUT_OF_AUTHORISED_SCOPE. Pilot #2328.
 
 s2022: D74 central term page lookup by provider and configured page pattern first (performance; behaviour unchanged). Pilot #2327.
