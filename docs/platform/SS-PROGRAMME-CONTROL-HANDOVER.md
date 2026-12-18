@@ -16,10 +16,12 @@ RETURN RESPONSE TO: Platform Admin
 
 Resume SS-Programme-Control for StudySearch v7.4.3. Use GitHub main in msinghbs-ai/coursefinder-admin. Read docs/platform/AGENT-OPERATING-MODEL.md, then docs/platform/SS-PROGRAMME-CONTROL-HANDOVER.md from “Standing decisions” through the latest marked checkpoint and follow “Restart steps”. Read globaled-pim/v7.4/README.md, FIELD-CONFIGURATION.md and COORD-S1.md under docs/platform. Check all five registered outboxes, relevant Admin and Pilot PRs, deployment and receipt evidence. Reconcile newer decisions before acting.
 
-Resume PC-V743-AU53-18 and #3626 from the last verified action. Preserve in-flight claims, releases, holds and limits. Do not replay completed cohorts. COORD owns the continuous queue. UniAdmit runs eligible admissions. Build owns shared engineering. Independently resolve PC decisions, verify retained gains and update the existing register. At material changes update this handover and your own outbox together. Keep this restart block current. Recheck all five mailboxes before finishing. A restart grants no new authority.
+Resume PC-V743-AU53-19, PC-V743-AU53-18 and #3626 from the last verified action. Preserve in-flight claims, releases, holds and limits. Do not replay completed cohorts. COORD owns the continuous queue. UniAdmit runs eligible admissions. Build owns shared engineering. Independently resolve PC decisions, verify retained gains and update the existing register. At material changes update this handover and your own outbox together. Keep this restart block current. Recheck all five mailboxes before finishing. A restart grants no new authority.
 ```
 
 ## Standing decisions
+
+[Restart S3-FieldConfig](globaled-pim/v7.4/S3-FieldConfig.md) · [Restart S3-FieldEvidence](globaled-pim/v7.4/S3-FieldEvidence.md) · [Shared S3 queue](globaled-pim/v7.4/COORD-S1.md#s3-continuous-queue). Use the first block in each brief. PC-V743-AU53-19 extends the continuous assignment to both S3 chats. Resume the last outbox position, never the historical first assignment.
 
 PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rotations. [Current v7.4.3 contract](globaled-pim/v7.4/README.md) · [field ownership](globaled-pim/v7.4/FIELD-CONFIGURATION.md) · [five outboxes](globaled-pim/v7.2/coord-s1/mailbox/) · [continuous COORD queue](globaled-pim/v7.4/COORD-S1.md#continuous-queue). Numbers below refer to Admin PRs unless labelled Pilot. Use the dated history below for context, then the newest applicable decision and current source evidence. Older counts and retired lane assignments do not restart work.
 
@@ -36,6 +38,12 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
+
+### PC-V743-AU53-19 · 18 Dec 2026 14:50 AEDT · continuous S3 delivery
+
+PC-S3-FC-04 and PC-S3-FE-04 are standing draft-only assignments. COORD maintains the reserve and qualifies independently. Each role drains its actionable queue during a session, releases results individually, checkpoints in its own outbox and advances without asking for another prompt. Resume at the first changed, eligible reference. No background process or new authority.
+
+[COORD release 19](https://github.com/msinghbs-ai/coursefinder-admin/pull/3637) supersedes the earlier queue. Both Notre Dame drafts (#3630, #3636) delivered. 32 comparisons held pending applicable dated international evidence, campus and calendar binding, and shared intake creation. No repeat of Batch C, Melbourne pair, UWA or ACU screening on unchanged sources. No ready S3 packet reported. See the shared queue for preassigned returns. Preserve Excelsia #3614 conflict-only hold. COORD reported s2027 installed and zero ANU receipts at 14:48 AEDT. Verify subsequent ticks before judging the selection outcome. Do not rerun setup. Sydney guard and existing protected holds continue.
 
 ### PC-V743-AU53-18 · 18 Dec 2026 14:31 AEDT · continue from here
 
