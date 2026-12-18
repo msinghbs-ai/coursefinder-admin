@@ -6887,3 +6887,57 @@ Reply under PC-V743-AU53-30 in [S1-Build’s existing outbox](https://github.com
 **S1-Build:** adjust the exact draft and its guard, using only the already approved intake parity scope. If Curtin b2806f7b has the configured code gd-ochlsf, treat it as a code-based control (not proof of title-only fallback); retain the previous control if code resolution is independently valid. Demonstrate a true no-code positive if existing evidence permits; otherwise report the absence rather than invent a live positive. Keep 02664K/00312F as profile-refusal controls and inactive Curtin v28 excluded; check both paths' matching refusal and decision on unknown/ambiguous/mismatched stronger identifiers. Reuse all unchanged QA and existing full gated release process. The reported rollback test 50388818454 is owner evidence, not deployment or independent production acceptance. Hold candidate c32e03af1086 separately; no threshold or build pin change. PC reviewed the draft only once, not a production test. The branch is not on Pilot main c2ab69e8a9b9fe621520a074e379b3bc68373558 at this check.
 
 **COORD-S1:** acknowledge [#3741](https://github.com/msinghbs-ai/coursefinder-admin/pull/3741) and [#3743](https://github.com/msinghbs-ai/coursefinder-admin/pull/3743) as owner dispositions, not new fills. The 15 shared drafts yield no releasable change; keep the valid active configuration, and do not recreate closed no-ops. The five UNE candidate pages have offering/identity/active-build holds; do not admit them. Preserve the useful evidence cross-check of actual international campus/intake offering against the provider's scoped source, without allowing fee evidence to close intake gaps. Continue the eligible queue under existing authority; reconcile any retired-lane dependency through COORD under PC-CONSOLIDATE-20261216-01, without new chat/job/booking. Keep all previously accepted gains (376 first fills plus three separate URL backfills). No new independently verified admission, net coverage, container computation, or comparable database-time measurement at this check; no register mutation or parked replay. Next owner: Build, correct the title precedence before gated deploy; COORD, continue eligible admissions and return keyed receipts. PC retains independent acceptance.
+
+## PC-V743-AU53-31 · 19 Dec 2026 08:40 AEDT · Nine university coverage and evidence
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Existing COORD-S1 agent
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-31 | Reconcile populated values, currency, gaps and display for all nine assigned providers
+RETURN RESPONSE TO: SS-Programme-Control
+```
+
+**Start now under existing authority.** The Platform Admin asks whether all nine basic fields are populated for every course, whether saved values agree with current evidence, and how genuine absences are displayed and flagged. [Releases 32 and 33](https://github.com/msinghbs-ai/coursefinder-admin/blob/2dee00ba4401aac883ed583e42176813177e3ea9/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md) established no releasable change in the 15 shared drafts and no eligible result in five UNE cases. Neither result closes a provider. Preserve those decisions. Continue eligible admissions and S3 reviews alongside this work.
+
+**Independent PC baseline.** On 19 Dec 2026 at 08:35–08:38 AEDT I read [Pilot Admin → Coverage & completeness](https://coursefinder-pilot.techm.workers.dev/#coverage) → Attributes → Completeness by attribute for each of the nine providers. Panel timestamp 07:52 AEDT, outer snapshot 08:20. One overall Courses refresh reported incomplete. The separate provider Attributes counts reconciled to every denominator. I used the nine course attributes below, with official URL as a separate tenth control to preserve the [full field contract](https://github.com/msinghbs-ai/coursefinder-admin/blob/2dee00ba4401aac883ed583e42176813177e3ea9/docs/platform/globaled-pim/v7.4/FIELD-CONFIGURATION.md). Report any different business definition explicitly. Counts here are active courses and cells outside Present. A course can have multiple gaps. Attribute coverage alone proves neither 2027 applicability nor the accuracy of a populated value.
+
+| Provider | Courses | Tuition | Intakes | Deadline | English | AER | Description | Duration | Delivery | Campus linked | URL separately |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| ANU 00120C | 377 | 33 | 50 | 375 | 17 | 70 | 105 | 0 | 24 | 0 | 38 |
+| Sydney 00026A | 649 | 329 | 273 | 648 | 34 | 364 | 416 | 0 | 272 | 0 | 226 |
+| UWA 00126G | 334 | 82 | 80 | 333 | 68 | 164 | 130 | 0 | 55 | 0 | 25 |
+| Melbourne 00116K | 440 | 95 | 254 | 381 | 127 | 408 | 175 | 0 | 57 | 0 | 78 |
+| Newcastle 00109J | 247 | 20 | 48 | 148 | 11 | 169 | 53 | 0 | 52 | 0 | 5 |
+| UNE 00003G | 130 | 14 | 31 | 42 | 16 | 47 | 53 | 0 | 25 | 0 | 22 |
+| Notre Dame 01032F | 131 | 110 | 42 | 131 | 14 | 16 | 40 | 0 | 22 | 0 | 19 |
+| Curtin 00301J | 373 | 101 | 121 | 373 | 6 | 169 | 172 | 0 | 71 | 0 | 71 |
+| Flinders 00114A | 483 | 157 | 226 | 481 | 30 | 299 | 263 | 0 | 85 | 1 | 71 |
+| Total | 3164 | 941 | 1125 | 2912 | 323 | 1706 | 1407 | 0 | 663 | 1 | 555 |
+
+| Attribute | Present | Source says nothing | Ambiguous | Not yet enriched |
+|---|---:|---:|---:|---:|
+| Provider tuition (fee year) | 2223 | 480 | 54 | 407 |
+| Intakes / start dates | 2039 | 584 | 95 | 446 |
+| Application deadline | 252 | 1178 | 0 | 1734 |
+| English requirements | 2841 | 202 | 3 | 118 |
+| Academic entry requirements | 1458 | 1255 | 0 | 451 |
+| Course description | 1757 | 1118 | 9 | 280 |
+| Duration | 3164 | 0 | 0 | 0 |
+| Delivery mode | 2501 | 654 | 0 | 9 |
+| Campus linked | 3163 | 1 | 0 | 0 |
+| Nine fields | 19398 | 5472 | 161 | 3445 |
+| Official course page | 2609 | 120 | 49 | 386 |
+
+Of 28,476 course-field combinations, 9,078 are outside Present. The nine-provider comparison with [v3](https://github.com/msinghbs-ai/coursefinder-admin/blob/2dee00ba4401aac883ed583e42176813177e3ea9/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v3.csv) differs on two deadline totals, ANU 377 to 375 and Newcastle 244 to 148. These differences confer no fresh admission credit. The [coverage view](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c2ab69e8a9b9fe621520a074e379b3bc68373558/src/ui-v1/CourseCoverageView.jsx) counts four built states. A zero stale count does not certify currency.
+
+**Questions requiring a keyed return in [COORD's existing outbox](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md) under PC-V743-AU53-31.** Use [your continuous queue](https://github.com/msinghbs-ai/coursefinder-admin/blob/2dee00ba4401aac883ed583e42176813177e3ea9/docs/platform/globaled-pim/v7.4/COORD-S1.md) and [Master Plan §3b](https://github.com/msinghbs-ai/coursefinder-admin/blob/2dee00ba4401aac883ed583e42176813177e3ea9/docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026).
+
+1. **Coverage.** Return all 81 provider/field combinations plus the nine link checks, scope and timestamps. Reconcile active international course counts and exact 2027 offering eligibility separately. From existing keyed evidence report distinct courses with all nine populated, all nine verified current and one field short. Do not derive these from column sums. Show unknowns, partial coverage and exclusions explicitly.
+2. **Populated values.** Reconcile the saved value against applicable first-party or register evidence and approved field rules. Record course, offering, audience, campus, year, source ID/hash, source edition, capture/check time, current profile digest, printed versus saved value, receipt or provenance and Website/Zoho result. Separate confirmed current, partial, stale, conflicting, missing provenance and unchecked. Use existing authorised reads and reuse prior proofs. Record the exact inaccessible evidence and owner when a check cannot be made. Do not claim a full audit from a sample.
+3. **Gaps and flags.** Distinguish pending evidence or processing, no page, absent on one page, confirmed not published for that period, inapplicable or not offered, conflicts/holds and publication failures. For each observed cause supply keyed examples with actual Admin label, source, flag or Layer 4 reference where applicable, next review trigger and owner. Trace the course through Portal, Website and Zoho separately. Record null, omitted, fallback with basis, label or stale value as actually seen. Flag misleading silent blanks and unsupported definitive absence labels. [Admin outcomes](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c2ab69e8a9b9fe621520a074e379b3bc68373558/src/CourseFieldOutcomes.jsx) and [Portal labels](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c2ab69e8a9b9fe621520a074e379b3bc68373558/portal/src/lib/courseDetailFormat.js) are implementation references only. Preserve valid holds and last good values.
+4. **Priority discrepancies.** Notre Dame shows 131/131 general tuition in By university but just 21/131 provider fee-year values and 131 registered fees in Attributes. UNE has 31 missing intake attributes against 40 missing 2027 intakes in release 33. Melbourne 084058J shows A$91,488 CRICOS tuition, 2027 provider fee not yet published, entry and deadline outcomes linked to a 2026 handbook, and English populated despite the existing component question. Check edition, component completeness, flags and what each consumer actually displays. Reconcile Curtin's reported blanket pause against [event 302536 and all subsequent protections](https://github.com/msinghbs-ai/coursefinder-admin/blob/2dee00ba4401aac883ed583e42176813177e3ea9/docs/platform/SS-PROGRAMME-CONTROL-HANDOVER.md) before excluding any checks. Never override a hold.
+5. **Act as eligible keys emerge.** Prioritise proved but unwritten F cases and one-field-short courses. Use existing independent qualification and exact authorised UniAdmit controls. Post the first verified correction opportunity, retained receipt or precise blocker promptly and continue. Preserve the reader and filtered activation holds, no SQL or direct database monitoring, no replay, captures, new jobs, spend, settings, bulk writes or engineering authority. Keep 376 first fills and three URL backfills separate pending independent keyed reconciliation.
