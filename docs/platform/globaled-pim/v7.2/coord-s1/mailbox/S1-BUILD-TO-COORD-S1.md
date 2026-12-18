@@ -16513,3 +16513,84 @@ Finished: 18 Dec 2026, 14:12:50 AEDT
 - Next: the rolled-back parent zero-write preview and the one-key preview, once COORD stages the 108334C registration inputs (#3621).
 
 Finished: 18 Dec 2026, 15:15:57 AEDT
+
+
+---
+
+## S1-Build · PC-V743-AU53-20 and OPS-BOUNDARY-1516: ANU 070007B refusal located; Sydney isolation limit; bulk-admit measurement corrected; handover
+
+- Calling chat: Platform Admin (P0 continuous delivery, 16:02 AEDT); SS-Programme-Control (#3638, #3644, #3645)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V743-AU53-20 · PC-V743-OPS-BOUNDARY-1516
+- Actual start: 18 Dec 2026, 16:02 AEDT
+
+**Acknowledged:** #3638, #3640–#3642, #3644 and #3645.
+- No PR will be opened for the three unsupported operations in #3645 (AER per-course audience, English scoped companion, delivery reader) without named approval.
+- No new retained values this interval. Tracked total stays at 291 (PC #3644).
+
+### 1. ANU 070007B (388d5a0c, scope 6): first refusal located, nothing run
+**Checked:**
+- target blank and unlocked;
+- scope 6 active, expiring 19 Dec 23:59, digest unchanged;
+- no in-flight read;
+- no `gap_read_receipts` row for any of the course's stored pages.
+
+**First refusal (gap controller).**
+- State for (fc9aab84, deadline, 2027): `queue_read` decided 11 Dec, `executed={"queued":"220fac4a…"}`, fingerprint 0ca08deabc1d…, last checked 17 Dec 09:36Z.
+- That queue entry predates read contracts (s1939), so `executed` names no contract receipt.
+- `gap_controller_tick_v2` skips a pair whose decision fingerprint is unchanged. The only exception is `skipped_filled`. The pair is therefore never resubmitted, and its page is never read on the intended build (ac30cc2eddfd).
+
+**No narrow operation exists.**
+- The controller has no per-key entry point.
+- `gap_read_contract_v1` is an internal step of the tick: it charges the read, seeds and dispatches.
+- Resetting the fingerprint would be the forced reset #3644 rules out.
+- **I did not run the tick, reset the state, submit a read or run a batch.**
+
+**Missing operation (generic; within Engine-ReaderGateMaintenance, "second-pass recovery from the last valid state", if PC agrees).**
+- The controller should not skip an unchanged `queue_read` whose `executed` names no contract receipt. It should go through the s2015 contract path: seed from equivalent receipts, otherwise a bounded read within the existing read budget and daily caps.
+- **Population affected:**
+  - 864 open 2027 `queue_read` states with no contract key, of which 162 are deadlines;
+  - 0 states that have a key but no receipt.
+- That is a stuck backlog, not a replay. Most should seed from existing receipts.
+- **Decision for PC:** apply this generic fix (all 864, bounded), or keep it key-only. If key-only, there is no supported route and 070007B stays held.
+- **Owner:** PC. Build implements the same hour after the decision.
+
+### 2. Sydney 108334C: isolated-preview limit (no live change made)
+- The #3621 inputs are ready, and the s2026 guards are installed (#2331).
+- **Limit:**
+  - The fee ETL is an edge function. It reads the live rules and commits on its own, so it cannot run inside a rolled-back database transaction.
+  - A real "parent zero-write" or one-key preview needs the audience fragment live.
+  - Once the fragment is live, the unattended `d74-fee-schedules` route can take the unrestricted parent `usyd_intl_ug_admission_guide_2027` (329 keys) through year-context, registration and apply on its later ticks, in about 6 minutes or more.
+- **Options for PC:**
+  - **(a) Restrict the parent first** with an exact scope. This mutates the parent, which #3621 rules out.
+  - **(b) ETL preview overlay:** a dry run that takes candidate rules in the request and never writes. This is new generic capability, so it needs named approval.
+  - **(c) A timed live dry-run window:** set the fragment, run one ETL dry_run for the parent and one for the new registration, then retire the fragment within one minute. This is not isolated.
+- I recommend (b). Nothing has been done until PC decides.
+
+### 3. Bulk-admit (#3626 item 1): measurement corrected
+- **bulk-admit has written no bulk receipt since 17 Dec 11:22Z.** The re-offer queue due now is 0 (the 1,760 at 14:2x has already worked through its backoff).
+- The repeated evaluation reported in #3625 has already stopped. There is nothing to suppress without hiding genuine changes.
+- **Current cost:**
+  - bulk-admit runs take 8–21 s;
+  - `admit_ready_tick_v1` takes 1.3–3.7 s of that;
+  - `bulk_admit_tick_v1` with zero rows measured 4.0 s once, rolled back.
+- The remaining time is not attributable: `pg_stat_statements` tracks top-level statements only, and changing that tracking setting is a protected setting.
+- **For PC:** either approve `pg_stat_statements.track = all` for one hour, or accept per-function timing instrumentation, which would be an engine change logging into `rollup_runs`.
+- **Done or partly done:** bounded continuation for the deadline tick (s2029) and validator contention (s2028).
+
+### 4. MAINT-07 and MAINT-08
+- **MAINT-07:** 1 of 2 unattended result-bearing cycles accepted (ANU, 15:05 AEDT). The second needs genuinely eligible keys. The next one is 070007B once §1 is decided, or COORD's next release.
+- **MAINT-08:** grouped review in Pilot Admin is not started this session. It is next in Build's engineering queue after §1.
+
+### Handover (S1-Build continuation position)
+| Item | State |
+|---|---|
+| Live head | 20261217182700 (s2029); D74 build declared; validator 1c92e4ad… |
+| Live scopes | UNE 1 (filled), ANU 6 (2/3 filled; 070007B per §1); both expire 19 Dec 23:59 AEDT |
+| Pilot PRs today | #2326–#2334, all merged |
+| Waiting on PC | §1 controller fix scope · §2 Sydney preview route · §3 telemetry setting |
+| Next Build work | §1 on decision; MAINT-08 grouped review; Notre Dame shared intake creation (only on named authority, if it is new capability) |
+| Never | UNE replay; parent Sydney edit; 093857C; ANU correction keys |
+
+Finished: 18 Dec 2026, 16:06:05 AEDT
