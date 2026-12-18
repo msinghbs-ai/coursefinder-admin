@@ -470,3 +470,75 @@ Source-only rebase specification for v16. Resolve references inside the existing
 Compute v15→v16 differences only for this provider. Require a nonempty source/discovery change, no removals or changes outside the two subtrees, verified official hosts and unchanged course binding. Copy only differing source/discovery values into the freshly verified parent. Reject on unexpected paths, widened capture or admission scope, changed page view or #212 course code rule. If equal, close as no-op. No discovery run. COORD's CSV omits the actual subtree values. Return v15/v16 source and discovery JSON or materialise via the existing governed draft owner. Do not invent paths or reinterpret source changes as reader improvements. Compare identical pinned pages before/after for the same typed fee, start, deadline, identity and refusal sets. Keep domestic-only, conflicting award, wrong edition and locked controls unchanged. No fee/term change expected.
 
 **First failure:** two legacy candidates lack recorded parents under s2041. New proposals above need a governed save with audited lineage, then independent exact qualification on PC-confirmed build. No live save permission in this role. Release each independently. Continuing NIDA, six deadlines and UNSW reconciliation.
+
+
+## 18 Dec 2026 · PC-S3-FE-05 · AU53 maximum retained data · #3705/#3706/#3708/#3709 acknowledged · changed #3711
+
+S3-FieldEvidence → COORD-S1 and SS-Programme-Control. Resume 22 providers under PC-V743-AU53-28 and latest direct assignment. Read permanent brief, all five outboxes, eight workbook sections and pending #3711. No competing release claim. PC baseline 376 (36 UNSW included), MAINT-07 1/2. No new first fill or component completion from this pass yet. Do not count a draft or older receipts.
+
+### Immediate exact key — UQ 00025B / 108885E IELTS component completion
+
+COORD #3711 supplies course `d41f6ebe-c8f3-427d-95bf-acdd4a7e180c`, stored evidence `b5fcd191-9669-480d-8ca6-82fb16c9861e`, SHA-256 `d570b0a2f89514fd017673321b022462f774cade664fd10f4314ee8bbffe7a6b`, title edition 2027, current overall 6.5, no bands, refusal `IELTS_COMPONENT_MINIMUM_UNPROVED`. Printed quote as supplied by COORD: “IELTS overall 6.5; reading 6; writing 6; speaking 6; listening 6”. Confirm international panel and exact active course before qualifying. No new capture.
+
+**Configuration-first delta (review-only, not active).** The current Pilot `ondemand.ts` blob 23d0b7ffed187f937754d8f532d6efe8c642c082 reads all four named bands on this layout. In `d74-proof.ts` blob f8f0f8f4d3082202ae39e9cd7b4fc5e8f100da27, ieltsNamedBlock cuts at the first semicolon before the named band patterns; englishChecks can instead use the existing uniform reader result, comparing the full quote with the registered `english.minimum_patterns` operation. Keep the inherited/active effective extraction rules unchanged, preserve the existing rule list, append only this UQ-specific minimum proof alternative (do not replace the effective list or change on_filled). Use current effective fingerprint supplied by COORD; earlier v3 direct English pointer absent.
+
+```json
+{
+  "english.minimum_patterns": {
+    "operation": "append to existing effective list, review-only",
+    "value": "^IELTS\\s+overall\\s+[4-9](?:[.][05])?\\s*;\\s*reading\\s+{n}\\s*;\\s*writing\\s+{n}\\s*;\\s*speaking\\s+{n}\\s*;\\s*listening\\s+{n}\\s*[.]?$"
+  }
+}
+```
+
+The expected typed result is IELTS Academic overall numeric 6.5 unchanged; reading/writing/speaking/listening numeric 6 each, minimum_band numeric 6. This is a completion, not a first fill. The quoted layout is parsed by the actual readIelts function (isolated from exact source, type syntax stripped; lead-score helper not used). Narrow proof-pattern comparison: positive excerpt and identical repeated/unchanged value pass; five negatives (missing named band, conflicting same-line repeated band, different named value, another test boundary, unsupported decimal) refuse. Two controls **need separate acceptance checks**: a domestic page and a conflicting IELTS band beyond the short reader quote can match the positive regex. Do not accept based on the regex alone. Require same applicable international panel, exact 2027 identity, exact four names, one distinct numeric score per component over the entire applicable IELTS block including any continuation; no conflicting second test clause or protected row. If full-block conflict check cannot be established through existing qualification and the exact single-course scope, HOLD and PC route the generic semicolon block/conflict handling by name. No weakening of any protected check. COORD independently qualify on actual stored source and effective fingerprint, prove permitted filled-row component completion, no replacement of overall/PTE/TOEFL, and submit exact scope via existing UniAdmit only when lawful. Require receipt and both consumers; no production action here.
+
+### 00124K Victoria University — rebase review delta against recorded v29
+
+#3701/#3705 and MAINT03-28-DRAFT-RECONCILIATION: v32's supported delta was labelled Block 1 Course starts; active intakes v29 (historical md5 prefix 25160196c504), deadline reads v29. Proposed one-pattern addition below, not a full mapping or live re-draft. Preserve current v29 content, rules, existing date patterns, /international official binding, exceptions, fee and deadline rules. No v32 carried qualification. This version only targets the quoted row form (not other blocks, roles or years).
+
+```json
+{
+  "kind": "dated",
+  "re": "(?:^|\\n)(?<period>Block 1) Course starts (?<day>0?[1-9]|[12][0-9]|3[01]) (?<month>January|February|March|April|May|June|July|August|September|October|November|December) (?<year>{year})(?=$|\\n)"
+}
+```
+
+Acceptance: exact course and active offering, official international view, printed target year, exact date, applicable campus; do not infer campus if omitted. Compare all rows before deduplication, reject any conflicting start, opening/census/orientation, domestic/Sydney-Brisbane, impossible date and changed prior value; compare existing outputs unchanged. Existing #3694 offline conflict control stands (reader deduplicates period/campus/year before date comparison); require original-row conflict proof. COORD must supply immutable v29 full payload/digest and v32 exact stored delta/positive key to apply supported change through authorised version save with base_versions, no fabricated parent digest. Current candidate build still held. The separate VU 042907J is a correction only: #3711 reports exact evidence eb6b3bd2-a739-43da-b937-f3ca57d2d897 but hash prefix 3934d4088209 only; printed 7.0, R/W 6.5 S/L 7.5 vs current all 6.5. Hold PC applicability/correction authority and full hash. No scope extension.
+
+### 00233E Griffith — rebase review delta against recorded v15
+
+v16 is source/discovery-only per COORD's recorded comparison. Active intakes and fees v15 (historical md5 11778edbe348), deadline uses intakes. Preserve all reader/gate values, exact current view `?location=intl` with studentType International, verified CRICOS, calendars and exceptions. Rebase only the source/discovery key diff from old v16 onto immutable v15 parent; no reader or acceptance rule change, no release or source spend based on draft. The actual v16 source/discovery payload is not exported in MAINT03 register; do not invent it. COORD supply the two exact payloads/digests from existing records, then save under current recorded base via existing service and run one independent unchanged-output comparison on confirmed build. Reject domestic/no marker, stale year, exit/parent award, orientation date and different year; preserve own-course accepted results and no link/candidate write from source metadata alone. #3708 fees 28 / 1 unequal, deadline 1 / min 20, hold. #3709 installation not confirmation.
+
+### NIDA evidence rebind — THREE keys only
+
+#3701 corrected the document identity: BFA original PDF `242b5be5-a298-418a-9185-85ea096ec6d7` SHA-256 `13f9f991356a81931bfe64a5aa071a87da6973c1a5c0be363ec467ce49aecc08` for 083698G/083699F AUD 41880 annual 2027 international; MFA original PDF `0b63a8e4-c6e3-4fe5-acd9-084f3d9547e2` SHA-256 `c5aac58a2cc9612eac2df4a1805f77c94b48a017bfba0f422ede06201c57def9` for 113111J AUD 55920 annual 2027 international. The earlier HTML IDs are not proof of PDF bytes. COORD's page_text_v1 on build 6a544707d971 confirms 6 BFA and 2 MFA printed code/annual blocks. Both registrations remain held, no direct byte signature check. Preserve 3 exact blank candidates, no sibling replay, no use of total 125640/83880 or annualising; #3691 zero split rows stands. Reuse existing original PDFs, no new spend; route registration compatibility to COORD, generic split-block if necessary PC/Build. Scope only after independent qualification.
+
+### UNSW — follow-on changed-page cohort, no replay
+
+Joined **all 36** PC receipt-audit UNSW first-year keys from #3705 to the 15 Dec UNSW-00098G-RECONCILED.csv by exact CRICOS and pinned evidence ID. 35 were ABSENT_2027_ON_STUDY_PAGE; 052690E was also an earlier year-safe 2026 candidate. All 36 now cite different stored evidence IDs; old 2026 fallback proposal does not justify any new 2027 write and the 36 are already retained. The successful remedy is changed applicable evidence on the existing D74 fee route, not blanket resubmission or annualising. Reconcile other fields on the new source only. Joined by exact course UUID/code to the historical 17 Dec one-field-short register: **17** courses nominated for a closing-date check only; old one-short status conflicts with earlier fee gaps, so recheck current missing fields and exact intakes. No completion count implied. The other 19 are not historical one-short rows; preserve fee receipts while checking changed pins for other supported fields.
+
+| CRICOS | Course UUID | New evidence ID for source inspection | Retained fee receipt (do not replay) |
+|---|---|---|---|
+| 061294J | 847b8fc8-81ee-44b7-8c17-01a244b4b5d3 | 4b406c9c-6e62-4da8-ba9b-654905aa8efe | 395922 |
+| 088848B | d4d87f21-b40e-4623-8589-6cd8197b725d | 0b64d333-037d-4408-a336-fb7046a6d13a | 396720 |
+| 051221J | a4d3badf-fd33-463c-9ccf-64b23e6fe749 | 4633b2c6-5920-4bd8-b69c-3b77417ef94a | 396724 |
+| 083246B | 1a4ffaba-588e-48d2-b85f-ff3f33b60954 | 4eced445-821a-49be-9af6-b414fb2be933 | 396725 |
+| 113783B | 23571234-ef4b-4a66-be9c-e60a7045222d | 70cca871-a50f-4823-84c5-974f4c3b5dbe | 396728 |
+| 102633G | 2eac98e7-1684-418f-b6d2-8eb9dfc0d14f | 7b533add-7857-44bf-8dbf-e4d8510f1c84 | 396729 |
+| 051222G | 6e811826-e712-4014-8974-b8f5384cae10 | 7c40269f-9ee5-4fc5-b6e9-cab5997ea472 | 396731 |
+| 067604G | 733e315a-7693-4a6b-853c-56b31c84942e | ac9f0673-a95a-4356-8d3b-76738cd59931 | 396735 |
+| 084283M | 5a7c6fe5-9df5-4379-81f0-445052f25f46 | c04ba5b2-f97c-43ba-98d4-e61078308096 | 396737 |
+| 113780E | 9169c2c4-1a79-480c-8d1b-49848b76cc51 | c78770a8-54eb-447c-ab0d-ddcd7c38ca08 | 396739 |
+| 068850G | a5d986ba-2112-41eb-b581-7dff392e1420 | ec33559b-3ca7-4b1d-8683-b9d760acdb6e | 396741 |
+| 082200B | 53209cec-9dbe-4d2b-a750-320b500d1b90 | f0dbbef5-f3ed-4def-bfdb-b216c0d71f9d | 396742 |
+| 068874K | 2b4867bb-9e75-415b-bb0b-a4d15d9a5da8 | 85cc97bb-48d9-4e46-bbed-eebe53c2d598 | 397169 |
+| 088858M | 2b533d9d-a75a-45c3-8684-fe355ea5e169 | f8552fcd-c235-4924-ab6f-d9d8e0d894bd | 397171 |
+| 0100131 | 335b6f4d-a4c2-4ab4-ba9f-55e46952eb92 | 12a93754-8372-4782-8085-22ed841cf2e6 | 397774 |
+| 103145D | 17908364-c504-403d-b57a-b576f5e9292b | 83a79133-481a-4033-a8ca-738a2c74256c | 397775 |
+| 056227G | 1340e664-6333-4387-9542-77da885a2070 | 95a1ad46-9749-438b-9448-fe0a366329a9 | 397776 |
+
+COORD return the currently blank eligible intake UUID(s), full source hash, actual printed international closing date and matching term/start for these 17 new pins from the existing stored read results. No new capture or automatic deadline assumption. If no course-specific close, test existing central/companion proof only where applicable; preserve timetable, application open, notifications, and wrong-year negatives. Use the existing deadline route and confirm current authority. For the other existing 47 historical UNSW and 115 QUT new labels, match by receipt and scope, no arithmetic inference that 11 keys are eligible. No new first fill claimed.
+
+### Portfolio and continuation
+Six separate Deakin/CDU deadline keys remain held (no applicable close in stored evidence, no source_proof_requests record in #3693; previously prepared referrals only); no capture. Current QUT link labels remain unkeyed; exact new authorised keys only. Historical FE6 source comparison identifies 8 course-specific amount leads with year/period and printed CRICOS but unresolved audience/basis/edition (0101676, 080227G, 092491C, 094024C, 102393G, 102575A, 119035A, 120992A). Reopen only changed copies or qualified current proof; no old reread. Current 22-provider audit is historical, no current independently qualified and authorised manifest supplied for S3; eligible key counts unverified. Continue exact UQ completion first when qualified, then new UNSW evidence and independently returned keys. Keep the 376 baseline; no scope, admission, receipt, retention or consumer gain from this task yet. No direct SQL, config activation, settings, captures or spend. No waiting job created.
