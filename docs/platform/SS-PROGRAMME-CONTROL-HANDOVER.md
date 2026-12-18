@@ -39,6 +39,11 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-ACCEPT-2217 · 18 Dec 2026 22:17 AEDT
+
+Pilot main `e15aee14f7d1282d51436c307861488d59d4db0f`, s2046, coverage-sweep v461 byte-equal. #2349 two remaining AER negatives and adjacent positives PASS on deployed edge source only; new reader image/roles/runtime admission not accepted. #2350/#2351 stale vs never-compared and unequal guard corrected, changed-case source PASS, rollback notice read; actual candidate fees/deadline still HOLD, #2352 not installed at check. COORD closes VU 00124K/02475D and Griffith 00233E changes; UQ component and VU correction exact scope proof held. Sydney relative closing-date capability pending named decision; 17 UNSW leads no additional receipt. [PC outbox](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-accept-2217--18-dec-2026-2217-aedt--installed-aer-boundary-and-release-gate-corrections). Preserve 376, MAINT-07 1/2, no register transfer or production mutation. Next normal field-share comparisons and exact current candidate proofs; Build owns release, COORD eligible keys.
+
+
 ### PC-V743-ACCEPT-2120 · 18 Dec 2026 21:20 AEDT
 
 Pilot main `67f1ab8925731393fff9c3eea6011d0ab8c814f3` s2043, coverage-sweep v460, fee-schedule-etl v50 byte-equal. s2041/s2042 installed with existing rolled-back notices, no approval of grouped activation or digest receipt. s2043+#2350 candidate combined guard HOLD: intended current count 0 after stale fingerprint can exempt a currently unequal candidate or missing deadline comparisons. Build separates stale from never-compared and preserves current minimum/unequal checks; named fee period parity and Stream B precheck decisions remain pending. #2349/#2350 unmerged at check. Preserve #3705 376 tracked first fills (36 UNSW already included), MAINT-07 1/2; ANU 070007B remains blank, normal recovery only. Latest [PC outbox](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-accept-2120--18-dec-2026-2120-aedt--deployed-lineagedigest-and-release-check-protected-decision). No new receipts, register transfer or production mutation by this task.
