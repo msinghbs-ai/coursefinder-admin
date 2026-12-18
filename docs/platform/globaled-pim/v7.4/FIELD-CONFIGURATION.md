@@ -22,6 +22,40 @@ Under [PC-V743-AU53-22](COORD-S1.md#independent-au53-portfolios) one assigned ow
 
 Delivery acceptance is separate from a field's acceptance rules. No additional chat, queue or routine PC approval stage is required.
 
+## Field delivery from evidence to admission
+
+PC-V743-AU53-23 · 18 Dec 2026 · applies across [all portfolios](COORD-S1.md#independent-au53-portfolios). A queue of strict fee and date phrases covers only part of the work. Reconcile the actual offering, field, configuration and consumer path. Do not treat missing module support, a closed gap, a blank, or a historical count as proof of completion or eligibility.
+
+### First bounded assignments
+
+The 16:45 AEDT sample selected up to three active international courses per provider with missing course delivery mode or campus relationships. This is an exception list for review. L means course_url null, M means course delivery_mode null and C means no course_campuses row. The letters refer to different targets. Recheck scope, publication, existing claims, proof and locks before release. Use the exact CRICOS code including leading zeroes.
+
+| Draft owner | Provider | Course and comparison |
+|---|---|---|
+| S3-FieldConfig | 04249J | 115657C LM, 115656D LM, 115659A LM |
+| COORD-S1 | 00026A | 093857C LM, 099884G LM, 0100199 M |
+| S3-FieldEvidence | 00098G | 088869G LM, 088868J LM, 083509F LM |
+| COORD-S1 | 00114A | 093041K LM, 0100140 LM, 090298J LM |
+| S3-FieldConfig | 00099F | 119209F LM, 063721A LM, 119210B LM |
+| S3-FieldConfig | 01595D | 064652A LM, 028849J LMC, 076977C LM |
+| S3-FieldConfig | 01241G | 096003C C, 081532A LM, 102201J LM |
+| S3-FieldConfig | 00125J | 072172F LM, 079340E LM, 096885G M |
+| S3-FieldEvidence | 02948J | 071256K LMC, 114817M LM, 112541F M |
+
+1. COORD supply the existing source ID, hash, active digest, latest failed comparison and current eligibility for changed candidate keys through the existing outbox. Check previously qualified sources and the register before any new work. S3 starts from available records in parallel. Distinguish a missing official link from an absent usable source. For the former, resolve the official-link route first. Continue any independently bound fields without waiting.
+2. Prioritise 0100199, 096885G and 112541F for a course versus campus delivery comparison. 24 sampled courses have a campus mode and a blank course mode. Establish whether the consumer already projects that value and whether all relevant offerings support it. Preserve more specific campus values. Never copy a campus default to a course. UNSW 028076E and Adelaide 117889D have a combined course mode and an on-campus relationship in the sample. Preserve both as controls.
+3. Reconcile 028849J and 096003C where a closed campus state coexists with no campus relationship. Keep Southern Cross integrity holds and the 2024 page exclusion. Route 071256K missing campus mapping separately. Preserve Flinders intake protection, Sydney 093857C hold and all existing pauses. A held case is a control only.
+4. For each provider in your portfolio continue beyond this sample across the fields below. Use current changes and stored material. Record a specific source or operation gap and trigger once if blocked. Where an official source is missing, send UniScout the exact provider, course, field, missing source type and failed existing pins via COORD. No new capture authority. Avoid repeating unchanged screens.
+
+### Field-specific checks and release
+
+- **Course links.** Try existing official course, handbook and approved aliases by course and provider. Confirm course, variant, audience, edition and unique binding. Exclude search, navigation, shared ambiguity and mismatched codes. Separate blank first links from repairs. Use the existing official-link writer and verify the resolved URL. Reopen only dependent fields on a changed binding.
+- **Fees and starts.** Inspect the exact course block and independently approved schedule or calendar. Bind year, currency, amount, basis and audience to a single fee row. Preserve the printed period. For intakes bind only printed terms, actual commencement dates, campus and stream. Exclude fee ranges, marketing amounts, application opening, orientation and unsupported defaults. Keep the deadline tied to the specific active intake. Reuse the verified Melbourne, UNE and Newcastle patterns solely where evidence matches.
+- **Delivery, study load and location.** Resolve course mode, campus-specific mode, full/part-time load and physical campus as separate properties. Match the explicit offering and approved campus ID against the existing registry and Layer 1 relationship. No inference from postal addresses, duration, online applications or a provider-wide campus list. Verify the actual supported writer and consumer fields. Keep unsupported relationship changes held. No new campus writer is approved here.
+- **Academic entry and English.** Check course-level prerequisites and alternatives before any applicable provider minimum. Keep India, Nepal and global qualifications separate with scale, equivalence and audience. Test the resolved consumer result. Bind IELTS overall and each explicitly printed band to the same requirement group. Count band additions as completions separately.
+- **Scholarships.** Reconcile the existing scholarship source, admission log and publication path separately from the ten course fields. Match award, cycle, audience, amount or benefit, closing status, eligible courses, explicit exclusions and existing award identity. Distinguish provider-wide eligibility from a named course. No invented links or course-field writer. Continue description and duration using the table below.
+- **Release.** Return exact keys, current blank or correction status, pinned proof, effective version and digest, minimal supported pair or reuse, positive and negative tests and first refusal. COORD independently qualifies S3 drafts and PC reviews COORD drafts. Release each qualified authorised scope immediately through existing controls. UniAdmit handles supported admissions and the existing scholarship service handles awards. Never infer authority from a draft. Check trigger, batch, receipt, canonical value, validator and both consumers. If no receipt, identify selection, proof, writer or publication failure and owner. Resume only the failed transition. No routine Build batch, blanket replay or repeated status PR.
+
 ## Starter profiles for the AU53 register
 
 Join by exact Field in the [COORD snapshot](../v7.2/coord-s1/2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v2.csv). All 530 rows map to one of these ten designs. They are review guidance, never executable defaults. A registered field does not imply an available module. Use only supported operations and independently qualified scopes.
