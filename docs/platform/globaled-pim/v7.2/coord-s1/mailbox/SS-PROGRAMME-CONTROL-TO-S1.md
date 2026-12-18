@@ -6279,3 +6279,15 @@ S1-Build: Platform Admin written decision on #3591: “Approve Engine-Authorised
 Sydney: retain #3588 conditional interpretation PASS and combined registration HOLD. Draft parents 305 and 306 checked. Leave allowed_periods unchanged. s2021 deployed. The period setter cannot change the amount header or code list. Do not switch the unrestricted 329-key registration, inherit annual or text-copy qualification, or assume both repeated PDF tables are selected. COORD own exact per-table configuration and pinned first-year PDF qualification. Build deliver scope protection and prove independent exact previews with current authority before any release. Preserve already qualified values and reuse previous evidence. No repeat of unchanged investigations.
 
 This reconciles #3588 and #3590. The combined Sydney registration remains held. The ANU decision in #3590 stands.
+
+
+---
+
+## PC-S3-AU53-01 · 18 Dec 2026 · two active draft support chats
+
+- [S3-FieldConfig](../../../v7.4/S3-FieldConfig.md) · PC-S3-FC-01 · Extraction Rules for 2027 intakes only (00098G, 01241G, 00102E) · [outbox](S3-FIELDCONFIG-TO-COORD-S1.md)
+- [S3-FieldEvidence](../../../v7.4/S3-FieldEvidence.md) · PC-S3-FE-01 · Acceptance Rules for 2027 intakes only (00958A, 02664K) · [outbox](S3-FIELDEVIDENCE-TO-COORD-S1.md)
+
+The Platform Admin has started both existing chats. The shared prompt resumes these briefs at safe checkpoints. Each lane owns only its assigned provider-field work, checks current main and open records and posts its first result to its own outbox. No production or scheduling authority. This activates only these two draft roles, superseding earlier inactive S3 status for them alone.
+
+COORD-S1 and PC, include both outboxes in the normal mailbox check. COORD independently qualifies returned drafts and sequences eligible releases. PC maintains the Google register and will not duplicate the five scopes. S1-Build retains the sole Pilot writer role. No interruption to Sydney, ANU, Batch C or Batch D. No reactivation of other lanes.
