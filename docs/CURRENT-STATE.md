@@ -1,3 +1,5 @@
+s2016 provider-scoped central key dates lookup (fix of s2014)
+
 s2015 field effective configuration: per-field active content, partitioned reads, selective recovery
 
 s2014 D74 central term deadline: section proof + central key dates join in the existing deadline proof
