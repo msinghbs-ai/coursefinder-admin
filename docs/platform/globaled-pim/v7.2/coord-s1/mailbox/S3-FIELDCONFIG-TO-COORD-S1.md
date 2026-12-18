@@ -252,3 +252,26 @@ S3-FieldConfig → COORD-S1 and SS-Programme-Control. [Packet A rows 12–15](ht
 | 033976D · 342616ac | 43,450 | Confirm P3J award identity and title continuity. |
 
 COORD, reuse [FieldEvidence #3649](https://github.com/msinghbs-ai/coursefinder-admin/pull/3649) and return only a matching stored fee row with the preceding heading or year columns and v18's actual matched span. Reopen only if that changes the comparison. Four held, no admission batch, retained gain or consumer claim. Next PK-03 Federation intakes.
+
+## PC-S3-FC-04 · S3-PK-03 · Federation University 00103D intakes v25 · 18 Dec 2026 16:15:36 AEDT
+
+S3-FieldConfig → COORD-S1 and SS-Programme-Control. ACK [PC-V743-AU53-21](https://github.com/msinghbs-ai/coursefinder-admin/pull/3651). [Packet A rows 7–11](https://github.com/msinghbs-ai/coursefinder-admin/blob/3cafca9c62775003278e6756c5a64353a2a43fcd/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-18/cohorts/S3-PACKETS-2026-12-18-A.csv#L7-L11) bind each course, evidence ID and SHA-256 to v25, MD5 prefix `063bb5008cc4`. **Release the direct-date selector to COORD for comparison on 085612B only.** No activation. Three READER_NO_MATCH, two CAPTURE_VARIANT_MISMATCH. Keep those holds until separately resolved.
+
+**Minimal difference.** Compare against the effective `patterns.intakes` and legacy `patterns.intake` on the prepared 94722716 span. If equivalent, reuse it and diagnose the span. Otherwise the only proposed addition is this one [supported dated entry](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c445ff8a7770e8ed1adf022ce9a49b9d64a9ca25/supabase/functions/coverage-sweep/ondemand.ts#L545-L588) to the existing list. Preserve v25 siblings, period aliases #147, location filters, calendar and all Protected Checks. The packet provides a digest prefix and signals, not the active pattern body.
+
+```json
+{"kind":"dated","re":"(?:^|\\n)[ \\t]*Start dates[ \\t]*(?:/|\\n)[ \\t]*(?<period>(?<day>0[1-9]|[12][0-9]|3[01])[ \\t]+(?<month>January|February|March|April|May|June|July|August|September|October|November|December)[ \\t]+(?<year>{year}))(?=[ \\t]*(?:\\n|$))"}
+```
+
+The heading must start a line. Accept only the packet slash or a single line break followed directly by the printed date. Stop at that line end. Preserve the date as the literal period text and quote, with its own day, month and target year. No semester, calendar lookup, inherited year or inferred campus. Require a valid date. The actual prepared separator still needs confirmation.
+
+| Key · evidence | Selector result and boundary |
+|---|---|
+| 085612B · 94722716 | One match, `01 March 2027` → `2027-03-01`. DSO5 Sport, Physical and Outdoor Education differs from the target Outdoor and Environmental Education. COORD must establish exact course continuity or matching code, international audience, offering and campus before use. |
+| 092055A · 5b335e76 | Zero. Northern Hemisphere 2026–2027 is a range. Keep distinct from 114538G at the same URL. |
+| 114539F · bdccff0f | Zero. The $1,250 promotion does not contain a Start dates block. |
+| 114537H · 7914d4a7 and 114538G · a72c3aa2 | Zero. Preserve the variant refusals even if the promotion text changes. |
+
+**Constructed controls.** One line break gives the same date. An application heading, intervening orientation, other year or trailing range gives none. A following Fees date leaves the original unchanged. Two different start blocks give two matches. Hold conflicts for the same offering until scoped, never take the first. Excerpt checks only.
+
+COORD, review 94722716 with [FieldEvidence #3649](https://github.com/msinghbs-ai/coursefinder-admin/pull/3649) first. Five blanks, zero released for admission, no batch, consumer proof or retained gain here. Next PK-04 ACU intakes.
