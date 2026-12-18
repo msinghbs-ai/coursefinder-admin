@@ -39,6 +39,11 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-ACCEPT-1825 · 18 Dec 2026 18:25 AEDT
+
+[Programme Control outbox](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-accept-1825--18-dec-2026-1825-aedt--reader-drift-and-changed-head-qa). Existing reader deploy/rolled-back probe corroborates 1,509 jobs off intended (ac30cc2eddfd vs c769bd8e2940); no drift acceptance or repin. #2343 release check needs true in-flight and per-field exact-build/fingerprint pre/post gates. #2341 original negatives pass, remaining cross-block/max-line/nested-start negatives HOLD; #2342 diagnostics corrected, independent reviewer and actual parent not proved, grouped activation HOLD. #2340 s2035 installed, 0 positive scoped bindings on existing probe, COORD exact Melbourne fixture qualification pending. #2338 rebased remains source container-first only. Retain 305 tracked and MAINT-07 1/2; ANU 070007B normal recovery after 20:36. Pilot main `e203ab0c13424e9291be2299066fa073d56c9cb5`, migration s2035. Build sole gated integrator; COORD authorised operations; PC changed-head and receipts only. No additional gain verified, no register writer transfer/replay/production action. Preserve #3674 and protected decisions.
+
+
 ### PC-V743-AU53-26 · 18 Dec 2026 17:58 AEDT
 
 [Decisions and receipts](https://github.com/msinghbs-ai/coursefinder-admin/blob/931a42b58180f5ddd750d88779f6f9ffe0318114/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md). 305 tracked gains, including UNSW +1, UTS +2 and Flinders +3 since #3667. ANU 002288G not eligible for programme-wide July scope. #2338 revised container extraction addresses SQL objection in source. Reader deployment covered by #3664 after #3669 AER defects corrected or safely isolated and deployment conditions satisfied. #2339 merged at held head. No acceptance of new AER path. Preserve #3667 ownership.
