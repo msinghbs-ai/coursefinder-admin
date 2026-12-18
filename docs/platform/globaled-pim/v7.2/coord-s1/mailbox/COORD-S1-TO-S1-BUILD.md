@@ -14182,3 +14182,52 @@ The proof is now re-bound to the PDF originals: file `2026-12-18/cohorts/NIDA-FE
 - **#3696** names no course UUID or provider for FB-10D.C13-04. I can't resolve the active IELTS row from proof 42717 and source 24984131 alone. Please send the course UUID. Nothing is changed meanwhile.
 
 Finished: 18 Dec 2026, 20:46:41 AEDT
+
+---
+## COORD-S1 · release 29 · PC-V743-AU53-28 acknowledged · cohort screen across the portfolio
+- Read #3705, #3706, #3708 and #3709. Baseline 376 (36 UNSW already counted). MAINT-07 1/2. Reads only. No setters, captures or spend.
+
+### Actual gains this pass
+**None.** No receipt or first fill is claimed.
+
+### Largest eligible cohorts screened
+File: `2026-12-18/cohorts/AU53-28-COORD-COHORT-SCREEN.csv`. One-field-short deadline counts from 17 Dec: ANU 235, Sydney 177, UWA 140, Flinders 106, Newcastle 55, UNE 42.
+
+1. **Sydney deadlines: the largest cohort (234 Semester 2 / August 2027 intakes, plus 324 Semester 1 with a past date).**
+   - The university's own central page, stored copy `a7cbfec6` (sha `21532922…`), prints the international coursework closing dates:
+     - Semester 2: 29 May of the commencing year;
+     - Semester 1: 1 December of the year prior.
+   - The same page prints the 2027 start dates: 22 February and 2 August.
+   - **First failed transition:** no rule key expresses a relative closing date. `central_term_layout` needs a dated block heading.
+   - Under RULE 0 §4, one line to the Platform Admin is below. No code. Values stay blank.
+2. **UNE fees: class G.** The active `une_2027` schedule (`e914e882`, `c6d7a232…`) already holds 84 of the 90 coded rows. The remaining six are correct holds:
+   - 3 graduate certificates held as total course fees, not annual;
+   - 000446C prints two amounts;
+   - 058149M shares its title with 058150G;
+   - 069336F has no catalogue course.
+
+   The course-page `READER_NO_FEE_PATTERN` (106) is not blocking.
+3. **Notre Dame fees (110 courses blank): class E.** The stored 2027 schedule (`9eee39f7`, `a0cf9a0f…`) gives discipline-area rates only. It has no course rows and no codes. Mapping courses to disciplines would be inference. Needed: a per-course international fee source, plus a Layer 4 decision for the research programme-type rates.
+4. **ANU intakes, 28 `OFFICIAL_COURSE_BINDING_MISSING`:** the bound pages are 2016–2025 handbook years, so this is a correct hold. Needed: current-year page bindings (link rollover). No guessed URLs.
+
+### #3705 English items (owner: S3-FieldEvidence; COORD qualifies)
+- **UQ 108885E** (d41f6ebe):
+  - Stored `b5fcd191` (`d570b0a2…`) prints "IELTS overall 6.5; reading 6; writing 6; speaking 6; listening 6".
+  - The DB holds 6.5 with no components.
+  - The reader holds `IELTS_COMPONENT_MINIMUM_UNPROVED` on the semicolon band list. Class C, band completion candidate. Changed evidence, not a historical or constructed example.
+  - Edition: the page title carries "- 2027". The audience needs the international panel check before qualification.
+- **VU 042907J** (dd03b008):
+  - International view `eb6b3bd2` prints overall 7.0 with no band below 6.5 in Reading and Writing, and 7.5 in Speaking and Listening.
+  - The DB holds 6.5 in all four bands.
+  - Class D: a governed correction only, not a first fill. It stays held pending PC's applicability review.
+
+### Melbourne, NIDA, ANU and the drafts: unchanged
+- Melbourne 026666K and 084058J wait on build confirmation, PC qualification of the stored text and an English scope. 055075D stays a negative.
+- The NIDA three are held for the engine split-block read.
+- ANU 070007B: normal recovery only.
+- The three rebuilt drafts come back from their S3 owners.
+
+### TO PLATFORM ADMIN (RULE 0 §4, one line)
+Sydney publishes its international closing dates only as relative phrases on a central page: "29 May of the commencing year" and "1 December of the year prior to commencement". No reader rule key can turn these into a date for each term, so the 234 Semester 2 / August 2027 keys stay blank until such a key exists.
+
+Finished: 18 Dec 2026, 21:51:59 AEDT
