@@ -590,3 +590,28 @@ Joined all 36 Recipe test log rows 45–80 to Receipt audit 41–76. Unique cour
 - Preserve #3712 and #3717 closed draft decisions. #3718 keeps build confirmation held. No stale qualification. No new reader request for unchanged extraction.
 - **PC shared register delta** for Evidence requests row 63. Supersede source discovery with #3701 PDF proof for the three NIDA keys. Keep both registrations held until the split-block reader, authority and signed proofs are in place. Do not order these PDFs. Rows 59–60 remain six separate international deadline needs per #3715.
 - **Cursor PC-S3-FE-05** 02225M academic entry 082459G, 40887347-a454-42fb-95f7-969cf3cb337f, eda7612f-019d-4c91-b75e-ee6333c7c1fb SHA-256 754c7b8ca912df14288b103cf65439a68f53373f073c2277dbb7d0178337b892. C-rule-drafts e8afc659, no active entry pointer in v3, effective digest pending. Held on same-copy applicability. Next changed result first, UQ 108885E component-only proof #3713 pending COORD and the two UNSW item dispositions above. Keep VU 042907J a correction under PC review. No self-approval.
+
+## 19 Dec 2026 08:33:39 AEDT · PC-S3-FE-05 · #3739, #3741, #3743 and #3744 acknowledged · immediate return to COORD-S1 and Programme Control
+
+**00111D Swinburne intake.** First failure before submission. v25 parent_not_evidenced and unsafe unanchored date also reads Last date to apply. Preserve v24, historical mapping md5 b6671a04b2347a6c8cca99a7114ad0a7 only. Release 32 reports 225 missing intake courses and 439 blank deadlines. Of 43 gap pages, 13 dated at most. Only 14e3df9b / b4fff608… supplied. Zero exact authorised keys identified. Request the keyed subset from COORD with complete UUID, SHA-256, original signed block order, active v24 digest, offering, campus, current blank and international schedule exceptions. No capture.
+
+**Review-only delta on v24.** Append once to patterns.intakes for target 2027 only, no deadline or calendar change. The CSV requires preceding intake label. Do not reorder evidence if the actual label follows the date. This replaces the proposed Semester/Hawthorn assumption for this layout only.
+
+```json
+{"kind":"dated","re":"(?:^|\\n)(?<period>VET Feb Intake)[ \\n]Start dates[ \\n](?<day>0[1-9]|1[0-9]|2[0-8])-(?<month>February)-(?<year>{year})(?=$|\\n)"}
+```
+
+Expected VET Feb Intake, 2027-02-01 DATE, no campus inferred. Offline Pilot ondemand.ts 23d0b7ffed187f937754d8f532d6efe8c642c082 prepareText and readIntakesV2 stripped of types, isolated pattern on reconstructed excerpts, no live or full-page pass. Four positives (lines, flat, separate application block, HTML table) returned only that date. Fourteen exclusions returned zero including application dates, orientation, registration, event, guide qualifier, interrupted label, wrong year, invalid day, wrong month, research label and reversed order. Exact repeat collapsed to one. **Four unsafe contexts** require separate qualification. Conflicting 1 and 8 February in both orders yield whichever occurs first. Domestic and research guide-only headings above an otherwise valid block still extract. Check complete section and distinct dates before deduplication. Hold any ambiguous block, separate event, wrong audience, adverse schedule entry, course or campus mismatch. Require actual teaching commencement and unique international offering. CRICOS first, then configured course code. No title fallback in this draft. Preserve 098496E receipts 280167/280168 and all locks. If pre-deduplication proof cannot be established, exclude the key and return the unsupported check. Do not activate v25.
+
+**00025B UQ 108885E** release 32 §7. Existing #3713 is ready for independent review. Same alternative reproduced for routing, no second version. Preserve readIelts and overall 6.5. Append to the effective list once only.
+
+```json
+{"english.minimum_patterns": {
+    "operation": "append to existing effective list, review-only",
+    "value": "^IELTS\\s+overall\\s+[4-9](?:[.][05])?\\s*;\\s*reading\\s+{n}\\s*;\\s*writing\\s+{n}\\s*;\\s*speaking\\s+{n}\\s*;\\s*listening\\s+{n}\\s*[.]?$"
+  }}
+```
+
+Course d41f6ebe-c8f3-427d-95bf-acdd4a7e180c. Evidence b5fcd191-9669-480d-8ca6-82fb16c9861e SHA-256 d570b0a2f89514fd017673321b022462f774cade664fd10f4314ee8bbffe7a6b. IELTS_COMPONENT_MINIMUM_UNPROVED at semicolon. #3715 proved a narrow equivalent on excerpt only. Require full international 2027 panel, confirmed effective profile, four explicit 6.0 scores and no later exception. Component JSONB only. Preserve filled-row gate. COORD independently qualify or return the exact unsupported component-only writer check.
+
+**PC access** No verified scoped UniAdmit control or authorised manifest supplied here. No manual submission, receipt, gain or activation. Preserve 376 and three URL backfills separately. Continue UNSW b94cc0c9 / 065dfbbc without replay and changed evidence after 02225M.
