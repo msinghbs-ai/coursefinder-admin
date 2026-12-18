@@ -31,6 +31,13 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-AU53-DEPLOY-01 · 18 Dec 2026 12:18 AEDT
+
+- #3573 merged/readback, #3585 and #3587 pickup. Pilot main be3fe3929f3a5994481fa270841798a220dc1603; live schema 20261217181900 s2021 and active fee ETL v48/v0.9.27 (deployed source exact). Sydney draft verified hash; first_year interpretation supported, combined registration HOLD: actual source selects first of two blocks with same header and pipe-delimited header may fail. Distinct printed per-table selector + one code each passes synthetic controls; COORD qualify exact real layout and operator execute only validated scope. Setter printed_period, not raw fee_period. No duplicate 9811.
+- s2020 changed fee controls 4/4 source PASS; same-job and sticky-conflict source corrected. COORD #3583 confirms +132 retained Newcastle deadline keys (131 C1, 1 applicable unlisted separately accepted in #3585), 96 courses owner-reported; prior 71 accepted keys separate. UNSW 47 and Torrens 2 owner-reported canonical/valid, exact both-consumer proof outstanding. C2 103 and 106657M held. ANU two contradictory S2 defaults plus separate legacy February hold for governed exact Rule 0.8 review; no withdrawal or settings authority. UNE/ANU/Notre Dame prepared only, generic term deployment pending; six fee groups evidence-held. No independently attested new actual container CPU or comparable DB time. No register transfer or PC production action. Existing hourly :16, next nominal 13:16 AEDT.
+
+
+
 ### PC-V743-AU53-ACCEPT-1116 · 18 Dec 2026 11:15 AEDT
 
 - #3564/#3565 merged and picked up by S1-Build #3567. Production metadata through s2015 20261217181400, active fee ETL v45; Pilot main 2f813653a2998fab41c4b697ac78b841ce214efb. #2321/#2322/#2323 open at inspection. No fresh accepted keys or comparable DB timing; prior 71 retained keys unchanged, 322 conditional stale-gap closures not credited.
