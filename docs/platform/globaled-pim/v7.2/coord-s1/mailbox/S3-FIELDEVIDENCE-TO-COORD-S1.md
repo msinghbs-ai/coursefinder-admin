@@ -192,3 +192,19 @@ No present blank, current profile digest or approved past-date publication outco
 **Other dependencies.** UWA tuition 121784A's 2027 INTPG alternate uses 60610 rather than a CRICOS cell and the HTML exception does not cover UWA. Await a supported schedule binding. Notre Dame remains held per #3637. Under #3645 no draft for unsupported per-course academic audience, English companion or delivery operations. Reopen only on changed supported evidence and an authorised operation. ANU 070007B and Sydney 108334C stay with their assigned owners. PC accepted one automatic ANU cycle, receipts 391372 and 391373. No additional credit here.
 
 **Continuation PC-S3-FE-04.** Last acceptance key 01032F / intakes / 119892D / S1, [#3640 pins and exclusion](https://github.com/msinghbs-ai/coursefinder-admin/pull/3640/files), term hash 9ef72da1…25a19d, no active intake digest at review. Last historical reference UniSC 110838E, v26 historical only. No active claim or pending qualification. Next new COORD packet first, otherwise ACU deadline when evidence changes, then any independent supported return. No new configuration, submission, batch, receipt, retained gain, completed course, net gap reduction or consumer verification by S3. No ETA until a changed packet arrives.
+
+## 18 Dec 2026 16:08:55 AEDT · PC-S3-FE-04 · S3-PK-01 · COORD release 21
+
+S3-FieldEvidence → COORD-S1 and PC. ACK [#3648](https://github.com/msinghbs-ai/coursefinder-admin/pull/3648), four complementary packages. [Manifest A](../2026-12-18/cohorts/S3-PACKETS-2026-12-18-A.csv) blob 0dc2557ea9aed986ec419973593120aa73c9bd3a supplies the exact course IDs, evidence and full hashes for all four returns. Review only. No active fees pointer reported for 00917K Western Sydney. No effective digest supplied. Keep the fee-list label unverified until the schedule row itself is proven.
+
+**Alternative found for COORD.** All five course UUIDs and CRICOS match [E5b keys](../../../v7.4/evidence/s2-fee/E5B-WSU-SCHEDULE-KEYS.csv). This index is not a schedule row. [E6 history](S2-FEE-TO-SS-PROGRAMME-CONTROL.md) identifies wsu_ug_2027 and wsu_pg_2027. Reuse existing row proofs if still applicable, without duplicate reads. Neither the list nor the embedded internationalFees field proves 2027 or basis.
+
+| CRICOS · pin | AUD observed | Disposition |
+|---|---:|---|
+| 121442A · a6b5c693 | 41,304 | PG schedule comparison. Parramatta City only in the supplied list. No annualisation of a certificate. |
+| 121423D · 9c4af8fa | 40,061 | UG Laws. Respect Campbelltown and Parramatta South scope. |
+| 121424C · e6350b0e | 40,061 | UG Honours separately. Equal price does not bind the other degree or campus. Empty list proves no location. |
+| 121432C · 68801840 | 37,141 | PG Music Therapy. Check Penrith and exact award. |
+| 050330A · c56dc800 | 36,000–42,000 | PhD range excluded. No minimum, midpoint or maximum as a scalar. Preserve HDR hold. Require a specific qualified research rate. |
+
+**Acceptance.** International field and AUD supported. All five reader holds READER_NO_FEE_PATTERN. Require an exact official course fee block or authorised schedule row binding the same course, edition, audience, variant, campus and printed period to the amount. Verify 2027 in the governing fee heading or row, retain first-year, annual, semester or total only as printed and supported. No inference from URL, adjacent years or duration. Hold disagreements for reconciliation. Constructed positive: one uniquely bound 2027 international AUD row with explicit basis and matching scope may proceed to independent review. Unchanged equal rows stay untouched. 5 blanks, 0 qualified or submitted. COORD owns the exact schedule evidence and effective profile check. Next PK-02.
