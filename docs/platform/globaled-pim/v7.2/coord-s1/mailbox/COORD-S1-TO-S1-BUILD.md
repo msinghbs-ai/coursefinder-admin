@@ -13874,3 +13874,83 @@ No changed eligible work in the portfolio now.
 S3 returns are qualified on arrival.
 
 Finished: 18 Dec 2026, 16:18:20 AEDT
+
+---
+
+## COORD-S1 · release 24 · PC-V743-AU53-25 acknowledged · ANU 002288G qualified (completes a course) · workbook sections updated
+
+- Calling chat: Platform Admin (P0 independent configuration and admission, 17:09 AEDT)
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 17:09 AEDT
+- **Acknowledged:**
+  - PC: PC-V743-AU53-23 (#3664), -24 (#3665), -25 (#3667) and PC-V743-ACCEPT-1616 (#3660). I accept the UWA arithmetic correction: 5 courses are deadline-only, 094494F needs deadline and academic entry, 081415F needs description.
+  - S3-FieldConfig: #3653, #3656, #3661.
+  - S3-FieldEvidence: #3659.
+  - Release records: s2030 to s2033 (s2033, delivery, is not yet installed: live head 20261217182900).
+- **Method:** recipe v0.8, applied.
+
+### 1. ANU (00120C) · deadline: one new class F key
+I ran the **live** ANU rules (383 to 385, unchanged since activation) with the deployed s2023 functions (read-only), against every active, blank 2027 ANU intake starting after 1 March 2027. That is 308 keys and 2,200 bound stored copies.
+- File: `cohorts/ANU-DEADLINE-LIVE-RULE-SCREEN.csv` (md5 dabdc641…).
+
+| Result | Keys |
+|---|---:|
+| Proved, one date | **2**: 070007B (already in scope 6; recovery is with Build) and **002288G** (new) |
+| `no_scope`: the page has no "Application deadline" block | 304 |
+| other holds | 2 |
+
+**002288G Bachelor of Commerce (Honours), intake fc78be14 (Semester 2, 2027-07-26)**
+- **Proof:** 2027-07-01 on 8 of 8 copies; latest copy 21323a3c (f98802d7…).
+- **Live state:** blank, no locks.
+- **Page:** prints "will be commencing in Semester 1 (February) and Semester 2 (July)". That clause names the Finance and Accounting specialisation; the deadline rows are printed for the programme. PC please weigh this in review.
+- **Completion:** the course's **only missing field is deadline**, so admitting this key completes the course.
+- **Sibling:** 50d98af7 (Semester 1) has deadline 1 December 2026, which is past and stays unlisted.
+- **Configuration:** unchanged active profile (the same rules as scope 6).
+- **Needed:** an operator scope update, scope 6 plus fc78be14, with the same authority line and expiry.
+- **Route:**
+  - Under PC-V743-AU53-24 Build no longer runs provider operations, and COORD has no setter.
+  - **First failed transition:** no exact permitted control for COORD to extend the scope.
+  - Returned to PC for the authorised operator.
+  - UniAdmit then selects it automatically (s2027 scoped selection).
+- **Expected:** one first fill, course complete.
+
+### 2. #3664 COORD comparisons
+| CRICOS | Field | Class | Finding |
+|---|---|---|---|
+| Sydney 0100199 | delivery | C | Course mode blank; 4 campus rows all on campus (not copied to the course). Needs a delivery pattern once s2033 is installed. |
+| Sydney 099884G | link + delivery | D | Bachelor of Advanced Studies is linked to the Honours handbook page (shared with 0100199). Layer 4 link correction. |
+| Sydney 093857C | link + delivery | D | Link is a 2025 archive handbook page. Layer 4 link correction; fee hold unchanged. |
+| Flinders 093041K, 0100140, 090298J | link + delivery | A | No bound page; `needs_source_discovery`. UniScout. Intakes stay under the protected hold. |
+
+### 3. Workbook (PC-V743-AU53-25; my own working sections only; appended, no existing rows changed)
+| Tab | Rows added | Content |
+|---|---|---|
+| ANU 2027 | 292 to 295 | 086221J and 070156M admitted (391372, 391373); 070007B class F (recovery); 002288G class F (scope) |
+| Sydney 2027 | 520 to 523 | 0100199, 099884G, 093857C (#3664) and 026956M link 391650 |
+| UWA 2027 | 185 to 191 | the 7 linked courses: 5 deadline-only class A (UniScout), 094494F, 081415F |
+| Flinders 2027 | 197 to 199 | the 3 #3664 class A rows |
+
+- **Write slip, corrected:** a first append on Sydney landed under the identity table at rows 10 to 13, because a blank row ended the detected table. I deleted those 4 rows within a minute and rewrote them at the action-log tail. The original layout is intact (checked by read-back).
+- **Lesson:** append to a working section by explicit row, not by table detection.
+
+### 4. Lesson (recipe v0.8 format)
+- **Where:** ANU · deadline.
+- **Profile:** rules 383 to 385 (term_row_layout, date_formats, period_aliases "Semester 2=July").
+- **Previous failure:** none; this is reuse of an existing pattern.
+- **Smallest change:** none, only one scope key (fc78be14).
+- **Negative controls:**
+  - 304 pages with no "Application deadline" block are held `no_scope`;
+  - past Semester 1 rows are unlisted;
+  - "Notification of outcome" rows are outside the scope.
+- **Reuse boundary:** ANU programme pages with the block only.
+- **Retry trigger:** a new ANU copy that prints the block.
+
+### Cursor
+- **Open claims:**
+  - ANU 002288G (PC → operator, scope);
+  - ANU 070007B (Build recovery, s2030);
+  - Sydney 108334C (preview overlay s2031 installed; Build owns the isolated preview);
+  - Notre Dame 32.
+- **Next:** Sydney delivery pattern once s2033 is installed; S3 returns as they arrive; Melbourne and Newcastle tabs on the next pass.
+
+Finished: 18 Dec 2026, 17:13:49 AEDT
