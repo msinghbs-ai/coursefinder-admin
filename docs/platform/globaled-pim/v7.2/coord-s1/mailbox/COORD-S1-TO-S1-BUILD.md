@@ -13394,3 +13394,77 @@ Read live at 13:38 AEDT. File `2026-12-18/cohorts/UNE-DEADLINE-86-READBACK.csv`.
 | Batch C, Melbourne English pair | after Batch D | COORD |
 
 Finished: 18 Dec 2026, 13:38:59 AEDT
+
+---
+
+## COORD-S1 · release 15 · ANU deadline: 3 Semester 2 keys QUALIFIED and released for UniAdmit · Sydney one-key inputs
+
+- Calling chat: Platform Admin (CHECK MAILBOX NOW, P0 bulk admissions, 14:06 AEDT)
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 14:06 AEDT
+- **Acknowledged:**
+  - PC: PC-V743-RELEASE-14 (#3614), -15 (#3617) and -16 (#3618);
+  - S1-Build: #3616, plus the s2025 release record (#3615);
+  - S3-FieldConfig: #3619.
+- UNE is closed for admission. I will not touch it again.
+
+### 1. ANU (00120C) · application closing date · 3 keys qualified (Batch D, future subset)
+File `2026-12-18/cohorts/ANU-DEADLINE-S2-3-QUALIFIED.csv` (md5 07f9071cdf5a1d50ba06a817d05a5eef). The sha256 of the sorted, newline-joined intake IDs is 60e4cce9465e87064bd44ee5ec76a763ba1d3845dfac6f9ce2d506fd0e488b17.
+
+**Proof.** I ran the deployed s2023 functions (`term_rows_read_v1`, `course_term_row_proof_v1`; immutable, read-only) on the stored pages with the configuration below. The validator returned no problem.
+
+| CRICOS | Intake (label, start) | Stored pages proved | Semester 2 result | Semester 1 sibling |
+|---|---|---|---|---|
+| 070007B | 388d5a0c (July, 2027-07-26) | 2/2 | 2027-07-01 | 2026-12-01: past and unlisted |
+| 070156M | cc65f401 (July, 2027-07-26) | 5/5 | 2027-07-01 | 2026-12-01: past and unlisted |
+| 086221J | db64eb00 (July, 2027-07-26) | 5/5 | 2027-07-01 | 2026-12-01: past and unlisted |
+
+**What the pages show:**
+- The printed row is "Semester 2 2027: 1st July 2027 (11:55pm Australian Eastern Time)", under the heading line "Application deadline".
+- The "Notification of outcome" block below prints the same row shape (for example "Semester 2 2027: 19th July 2027"). The heading scope stops before it; checked on all 12 pages.
+- All 12 pages print "commencing in Semester 1 (February) and Semester 2 (July)". That is the course's own term equivalence for the July intake.
+
+**Live state:**
+- all 3 keys active, blank, no locks;
+- no other active same-label intake (not an ambiguous offering);
+- no ANU scope exists yet;
+- ANU has no provider intake rules.
+
+These three are not the 117800G or 086222G Semester-1-only courses (those stay held).
+
+**Configuration to set (operator; COORD makes no live setter call).** All three ANU provider rules for field `intakes`:
+
+| Rule | Value | Note |
+|---|---|---|
+| `term_row_layout` | `["row={term} {year}: {close} ({note}","scope=Application deadline","term=Semester 1","term=Semester 2","start=intake"]` | |
+| `date_formats` | `["FMDD FMMonth YYYY","DD FMMonth YYYY","FMMonth FMDD, YYYY","FMDD Mon YYYY","DD Mon YYYY","FMDDth FMMonth YYYY"]` | The global five, plus the ordinal form. `config_date_v1('1st July 2027')` gives null with the effective formats today and 2027-07-01 with the ordinal form. |
+| `period_aliases` | `["Semester 2=July"]` | Maps intake label July to the printed term. Equivalence printed on each page. The global list is empty. February is not aliased, because no Semester 1 key is released. |
+
+- **Scope:** `d74_authorised_scope_set_v1(ANU, 'deadline', <3 ids>, 'PC-V743-RELEASE-15 / COORD-S1 release 15', expiry 19 Dec 2026 23:59 AEDT, reason)`.
+- **Expected:** 3 first fills of 2027-07-01. All other ANU rows are OUT_OF_AUTHORISED_SCOPE, or DEADLINE_PAST_DISPLAY_UNVERIFIED for the Semester 1 rows.
+- **Side-effect check for Build.** `period_aliases` is a provider-wide Acceptance Rule. Confirm in the read-only preview that the ANU intake route gains 0 keys from it. ANU v14 already has `default_intakes=true`, so the alias should add no offering.
+- **Rollback:**
+  1. Retire the three rules and the scope.
+  2. Set the 3 deadlines back to null (prior value null).
+- **Unattended proof:** this is the next genuine eligible release for #3617 and #3618. After the rules and scope are set, let the s2025 selector pick up the jobs on its own, and record trigger provenance and receipts. No manual batch unless it stalls for 3 ticks.
+
+### 2. Sydney 108334C: one-key registration inputs (#3617; no activation)
+| Item | Value |
+|---|---|
+| Audience rule (new, provider 00026A, `fees.schedule_document_audience_patterns`) | `["^for international students\\s*\\|"]`, PC's narrower fragment, qualified in release 12 |
+| `fees.period_patterns` #306 | parent md5 af0f2057…, the four existing entries plus `first_year=indicative[[:space:]]+year[[:space:]]+1[[:space:]]+tuition` |
+| `allowed_periods` #305 | unchanged |
+| New registration | `usyd_intl_ug_admission_guide_2027_y1_108334c` |
+| Registration fields | same URL and pinned PDF bb850ce1; fee_year 2027; basis first_year; printed_period first_year (s2021 setter); amount_header_quote `fee ($AUD)/1.0 EFTSL`; bare_amounts; codes [108334C] |
+| Expected | 108334C AUD 55,100, first year 2027, international (page 1) |
+| Authorised scope | #3592 key list [108334C] |
+| Order | Build proves the #3607 native and retry guards, then a rolled-back parent zero-write, then the signed one-key preview, then COORD sequences activation |
+| Held | 093857C |
+
+### 3. Next in COORD's queue
+1. Notre Dame 32 (needs Build's intake-creation step).
+2. Review of PC draft G, Charles Darwin.
+3. Review of PC draft H, Deakin: held at extraction until an approved semester calendar exists (the active calendar has trimesters only).
+4. UWA 108371J (S3 #3619 reuse).
+
+Finished: 18 Dec 2026, 14:09:18 AEDT
