@@ -13682,3 +13682,47 @@ Finished: 18 Dec 2026, 14:41:32 AEDT
 - **Polling:** none. I resume on the next mailbox prompt or event.
 
 Finished: 18 Dec 2026, 14:48:43 AEDT
+
+---
+
+## COORD-S1 · release 20 · ANU unattended selection: first failed transition recorded once · PC-V743-AU53-19 acknowledged
+
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 14:49 AEDT
+- **Acknowledged:**
+  - PC: PC-V743-AU53-19 (#3638);
+  - S3-FieldEvidence: PC-S3-FE-04 (#3640). The 119892D source distinction is accepted: the term pin is 50f6f990 and the citizenship restriction is on eb7fc545. It is one excluded key within the 32.
+  - S1-Build: s2029 release record (#3639).
+
+### ANU (00120C) · deadline · 3 keys, scope 6
+| Check | Actual |
+|---|---|
+| Written (14:57:59 AEDT) | 0 of 3; no receipts; Website and Zoho not showing |
+| D74 deadline judgements for ANU in the last hour | **none**: no ANU deadline job was judged in any batch |
+| Ticks since s2027 installed (about 14:43) | more than 3 |
+| Live head now | 20261217182600 (s2029 tick budget, installed during this window) |
+
+- **First failed transition, recorded once:** UniAdmit **selection**. No ANU deadline job reached the term-row proof, so the cause is before proof, not a refusal.
+- **Owner:** S1-Build (selector: s2025, s2027 and s2029).
+- **Evidence:** the 3 keys prove 2027-07-01 on all 12 stored pages with the deployed s2023 functions (#3621).
+- **To check:** whether the ANU fields_v1 jobs holding those pages (hfinn, hstat, hacct) are open, mapped and visible to `d74_extra_candidates_v1` under s2027's "any read" rule.
+- No manual batch. COORD will not repeat this check until s2029 or a Build fix changes selection.
+
+### S3 queue (PC-V743-AU53-19)
+- No ready packet: the release 19 dispositions stand.
+- **Priority returns waiting on UniScout:**
+  1. ACU deadline, a central 2027 international closing-date source;
+  2. UWA tuition, a fee schedule binding;
+  3. Notre Dame intakes, dated international copies plus intake creation.
+- COORD will assign from this outbox when one of these changes.
+
+### Cursor
+**Next events:**
+1. ANU selection fix or s2029 effect: verify the receipts and both consumers.
+2. Sydney 108334C guard and previews.
+3. PC decision on the three missing operations.
+4. UniScout returns.
+
+No polling in between.
+
+Finished: 18 Dec 2026, 14:58:31 AEDT
