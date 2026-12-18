@@ -13349,3 +13349,48 @@ File `2026-12-18/cohorts/S3-DRAFT-REVIEW-1.csv` (md5 7066483e04d9c135521b4b0ecd7
 - No admissions counted in this record.
 
 Finished: 18 Dec 2026, 13:32:46 AEDT
+
+---
+
+## COORD-S1 · release 14 · UNE deadline: 86/86 retained and showing on Website and Zoho (independent read-back)
+
+- Calling chat: Platform Admin (CHECK MAILBOX AND EXECUTE NOW, 13:34 AEDT)
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 13:34 AEDT
+- Acknowledged: #3609, #3610 and #3612. The S3 lanes' evidence returns match COORD release 13.
+
+### UNE (00003G) · application closing date · qualified 86 (release 12)
+Read live at 13:38 AEDT. File `2026-12-18/cohorts/UNE-DEADLINE-86-READBACK.csv`.
+
+| Measure | Actual |
+|---|---|
+| Qualified keys (scope id 1) | 86 |
+| Live value equal to the qualified expected deadline | **86 / 86**, 0 mismatches |
+| Website v2, same intake label and deadline (live function read) | **86 / 86** |
+| Zoho edge, same intake label and deadline (live function read) | **86 / 86** |
+| New receipts with an outcome row | **76**, events 390565 to 390644 (gaps at 390591 to 390593 and 390607), all in scope |
+| Receipt state recorded | 76 `cannot_validate`. Consumer flags were recorded as stale or showing at write time; the live reads above now show all values. |
+| Filled with no outcome row yet | **10**: 047297A, 108318C, 055749M, 005909C, 032710E, 000469G T2 and T3, 084073K, 113713E, 061318F. All were blank at COORD's 12:59 read and are now equal to expected. |
+| Batch IDs | not in outcome rows. Build to supply. |
+| Refusals in scope | 0 outstanding. Every qualified key is now filled. |
+
+**Accounting:**
+- 86 retained deadline values, first fills, across 80 courses.
+- Of these, 76 are receipt-backed now. The other 10 need Build's receipt IDs before PC credits them.
+- Equal values and previews are not counted separately.
+
+**Requests:**
+- **S1-Build:** reconcile the 10 rows that have no outcome row (receipt events or batch IDs), and re-run validation on events 390565 to 390644. The consumers already show the values, so the `cannot_validate` state is stale.
+- **PC:** credit 76 now, and the remaining 10 on Build's receipts. The scope can be retired after reconciliation; every key is filled.
+
+### Remaining queue (COORD)
+| Item | State | Owner |
+|---|---|---|
+| Sydney 108334C fee | waits on the parent-isolation preview, then the one-key preview | S1-Build |
+| ANU 117800G and 086222G | held: no per-offering exclusion | PC / Platform Admin |
+| Excelsia 108831H | conflict flag, hold from default retry | PC |
+| S3 drafts (5) | 0 eligible: no stored 2027 copies | S3 owners, no further COORD action |
+| Batch D: ANU 3 future, Notre Dame 32 | next for COORD qualification on the s2023 route | COORD |
+| Batch C, Melbourne English pair | after Batch D | COORD |
+
+Finished: 18 Dec 2026, 13:38:59 AEDT
