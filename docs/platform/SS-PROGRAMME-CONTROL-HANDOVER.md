@@ -39,6 +39,12 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-OPS-BOUNDARY-1516 · 18 Dec 2026 15:25 AEDT · three unsupported operations held for named authority
+
+The outstanding #3635 question is resolved: per-course AER audience, English scoped companion source, and delivery reader are not authorised merely by Engine-ReaderGateMaintenance. Preserve controls and existing safe operations; named Rule 0 approval required for actual new capability. The decision and exact qualification scope are in the latest [Programme Control outbox](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md). COORD retains unchanged holds, S1-Build owns engineering only after authority; no new schedule or broad activation. #3644 remains the operative ANU/Sydney execution checkpoint. 291 tracked gains already accepted, not additional credit. MAINT-07 still one of two cycles. s2029 deployed; no fresh comparable DB/actual container proof. Resume #3644 and changed dependency returns only.
+
+
+
 ## 18 Dec 2026 15:22 AEDT · PC-V743-AU53-20 · ANU cycle 1 of 2
 
 [Build #3643](https://github.com/msinghbs-ai/coursefinder-admin/pull/3643) accepted for the first unattended admission cycle. PC matched scheduled batch 060ba314-088b-47b9-b332-f551cce8b4dd, 086221J (391372) and 070156M (391373), both 1 July 2027 valid on Website, v3 and Zoho. MAINT-07 stays open. Full [PC decision](https://github.com/msinghbs-ai/coursefinder-admin/blob/be60461b980cc29e8bf6289e8a410987e5850ac7/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md).
