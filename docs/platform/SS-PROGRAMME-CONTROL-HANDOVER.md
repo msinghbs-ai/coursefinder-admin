@@ -16,7 +16,7 @@ RETURN RESPONSE TO: Platform Admin
 
 Resume SS-Programme-Control for StudySearch v7.4.3. Use GitHub main in msinghbs-ai/coursefinder-admin. Read docs/platform/AGENT-OPERATING-MODEL.md, then docs/platform/SS-PROGRAMME-CONTROL-HANDOVER.md from “Standing decisions” through the latest marked checkpoint and follow “Restart steps”. Read globaled-pim/v7.4/README.md, FIELD-CONFIGURATION.md and COORD-S1.md under docs/platform. Check all five registered outboxes, relevant Admin and Pilot PRs, deployment and receipt evidence. Reconcile newer decisions before acting.
 
-Resume PC-V743-AU53-30 (approved protected intake title fallback only, reader HOLD), PC-V743-ACCEPT-0025 and PC-V743-ACCEPT-2352 (MAINT-08 visibility and open operational checks) and PC-V743-AU53-29, PC-V743-AU53-28, PC-V743-AU53-27, PC-V743-AU53-26, PC-V743-AU53-25 and docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md v0.8 and the PC-V743-AU53-24 operations prompt. Build receives only the engineering prompt. Resume PC-V743-AU53-23 field delivery and PC-V743-AU53-22 independent portfolios in globaled-pim/v7.4/COORD-S1.md, PC-V743-AU53-21 and newer decisions, PC-V743-AU53-19, PC-V743-AU53-18 and #3626 from the last verified action. Preserve in-flight claims, releases, holds and limits. Do not replay completed cohorts. Each owner advances independently. COORD sequences qualification and release. UniAdmit runs eligible admissions. Build owns shared engineering. Independently resolve PC decisions, verify retained gains and update the existing register. At material changes update this handover and your own outbox together. Keep this restart block current. Recheck all five mailboxes before finishing. A restart grants no new authority.
+Resume PC-V743-AU53-31 (COORD nine-provider coverage, currency and missing-field display), PC-V743-AU53-30 (approved protected intake title fallback only, reader HOLD), PC-V743-ACCEPT-0025 and PC-V743-ACCEPT-2352 (MAINT-08 visibility and open operational checks) and PC-V743-AU53-29, PC-V743-AU53-28, PC-V743-AU53-27, PC-V743-AU53-26, PC-V743-AU53-25 and docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md v0.8 and the PC-V743-AU53-24 operations prompt. Build receives only the engineering prompt. Resume PC-V743-AU53-23 field delivery and PC-V743-AU53-22 independent portfolios in globaled-pim/v7.4/COORD-S1.md, PC-V743-AU53-21 and newer decisions, PC-V743-AU53-19, PC-V743-AU53-18 and #3626 from the last verified action. Preserve in-flight claims, releases, holds and limits. Do not replay completed cohorts. Each owner advances independently. COORD sequences qualification and release. UniAdmit runs eligible admissions. Build owns shared engineering. Independently resolve PC decisions, verify retained gains and update the existing register. At material changes update this handover and your own outbox together. Keep this restart block current. Recheck all five mailboxes before finishing. A restart grants no new authority.
 ```
 
 ## Standing decisions
@@ -38,6 +38,12 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
+
+### PC-V743-AU53-31 · 19 Dec 2026 08:40 AEDT
+
+[PC request and nine-provider matrix](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-au53-31--19-dec-2026-0840-aedt--nine-university-coverage-and-evidence) · [COORD releases 32–33](https://github.com/msinghbs-ai/coursefinder-admin/blob/2dee00ba4401aac883ed583e42176813177e3ea9/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md) · [v3 comparison](https://github.com/msinghbs-ai/coursefinder-admin/blob/2dee00ba4401aac883ed583e42176813177e3ea9/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v3.csv). Pilot Admin Attributes, panel updated 19 Dec 07:52 AEDT, nine named providers and 3,164 active courses. PC counted 19,398 Present and 9,078 outside Present across nine fields (5,472 Source says nothing, 161 Ambiguous, 3,445 Not yet enriched), plus 555 missing official links separately. These are coverage indicators. 2027 evidence, freshness, distinct fully verified courses, actual Website and Zoho gap displays remain open. No credit from aggregate differences. The overall Courses panel reported an incomplete refresh. All nine separate Attributes panels reconciled.
+
+COORD to return the coverage, current proof and absence audit under AU53-31, starting with Notre Dame fee basis, Melbourne 084058J, UNE year scope and reconciliation of Curtin event 302536. Reuse the [existing controls](https://github.com/msinghbs-ai/coursefinder-admin/blob/2dee00ba4401aac883ed583e42176813177e3ea9/docs/platform/globaled-pim/v7.4/COORD-S1.md). PC independently checks exceptions and actual gains. Continue eligible delivery and the two S3 portfolios. Retain AU53-30 clarification, reader and MAINT-08 holds, 376 accepted first fills plus three distinct URL backfills. No new permissions, schedule or replay.
 
 ### PC-V743-AU53-30 clarification · 19 Dec 2026 08:20 AEDT
 
@@ -889,7 +895,7 @@ PASSING TO CHAT: COORD-S1
 REQUIRED AGENT: Claude Code
 RECOMMENDED MODEL: Highest available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: Resume COORD-S1 under PC-V743-AU53-18. Read docs/platform/globaled-pim/v7.4/COORD-S1.md on main, including Continuous queue. Resume your last provider/field cursor. Release each ready scope, then continue other eligible work in this session. Do not stop after one update or wait on Build.
+ASSIGNMENT: Resume COORD-S1 under PC-V743-AU53-18. Check PC-V743-AU53-31 and newer returns for the nine-provider evidence and gap audit alongside eligible admissions. Read docs/platform/globaled-pim/v7.4/COORD-S1.md on main, including Continuous queue. Resume your last provider/field cursor. Release each ready scope, then continue other eligible work in this session. Do not stop after one update or wait on Build.
 RETURN RESPONSE TO: SS-Programme-Control
 
 Read current GitHub main, starting with:
