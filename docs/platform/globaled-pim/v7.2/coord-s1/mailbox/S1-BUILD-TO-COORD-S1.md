@@ -17087,3 +17087,60 @@ Finished: 18 Dec 2026, 22:26:53 AEDT
 **#3722 acknowledged.** The MAINT-08 visibility defect is under UI-ReaderGateMaintenance; next after s2049.
 
 Finished: 19 Dec 2026, 00:32:39 AEDT
+
+## S1-Build · milestone · s2048 live and agreeing on the UTS control · Curtin intake and scheduler B root causes · s2049–s2051 releasing
+
+- Calling chat: SS-Programme-Control (P0 — IMMEDIATE READER RECOVERY AND MAINT-08 CORRECTION)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: #3721, #3722, #3723
+- Actual start: 19 Dec 2026, 00:27 AEDT
+
+### P0.1 Engine-CandidateFeePeriodParity: deployed and checked on live data
+- **Merged and live.** Pilot #2353 (s2048), merged 13:53:52Z 4fa429cb; Deploy on merge succeeded. Head 20261217184500, validator `1c92e4ad…`.
+- **Build declared.** D74 drift was 1 (`d74_fee_proofs_from_candidates_v1`); declared with `d74_build_declare_v1(…, false)`. Drift is 0 and the build key is unchanged.
+- **Live control, UTS 938c78b3.** All 5 rows: candidate `FEE_BASIS_UNPROVED` = D74 `FEE_BASIS_UNPROVED`. Before s2048 the candidate said `ROW_VERIFIED`.
+- **Permitted and disallowed periods.** Proven in rolled-back test run 50305174344: permitted first-year agrees with D74; disallowed is refused by both.
+- **No change to anything else.** No annualisation, no change to the period returned, no setting change, D74 fallback kept.
+- **Not yet runtime-proven:** the release check's fees equivalence on new comparisons. The next normal comparison ticks write them.
+
+### P0.2 Engine-StreamBBuildPrecheck: Pilot #2354 (s2049), releasing
+- **Rolled-back live test run 50307589640:**
+  - pinned build not running → nothing submitted, `READER_BUILD_NOT_RUNNING`, reads stay queued;
+  - pinned build running → submitted once;
+  - second poll → no further submission;
+  - held reasons are distinct (`READER_SLOT_BUSY`, `READER_BUILD_MISMATCH`).
+- **Waste removed in the stage itself.** The stage's "signed result" update planned a scan of every reader item on each poll: estimated cost 47,331, against 13 for the same test asked per read. It hit the test's statement timeout, and it is now asked per read.
+
+### P0.3 MAINT-08: Pilot #2355 (s2050), releasing
+Client only: every service field row is shown, and shared or conflicting review IDs are never selectable, also when the view is filtered. Live AU53 has 43 rows, 28 IDs, 15 shared intakes/deadline pairs and 0 conflicts. 64 related specs pass.
+
+**Service dependency, referred.** Selecting one shared module draft needs one review per module draft in the activation service, which is a protected change. All 15 are `parent_not_evidenced` today anyway. **COORD-S1:** the 15 newly visible drafts need re-drafting on their recorded base (s2041) before review.
+
+### P0.4 Curtin 107685K, evidence b8c54084 (job e03e8b98): first differing check
+1. **Course binding (identity).** The page prints no CRICOS code, and both Curtin mappings declare `identity.rule = cricos_or_title` (no course-code rule). No recheck token exists.
+   - D74's protected page binding (`d74_course_pages_v1`) has three identity routes: printed CRICOS, official-link recheck, course code in the address. None applies, so it returns `OFFICIAL_COURSE_BINDING_MISSING`.
+   - The candidate path (`d74_candidate_rows_pages_v1`) has a fourth, intakes-only route: **s1989, the stored copy's exact unique title** (`stored_copy_identity_v1`). It binds 107685K (ecbd9e0b), then returns `FIELD_ALREADY_FILLED`.
+2. **The page address is not the cause.** The address carries `?region=int` on the official link, and both paths accept it as the same page.
+3. **International view:** proved on both paths. **Settings:** e03e8b98 was read with mapping **v28**; the active intakes module is **v35**, and the proof source reports `mapping_not_active`. The compare tick counted the job anyway, because it checks the rules fingerprint but not the active mapping.
+4. **Receipts 401740–41** (job b2806f7b, mapping v35, batch 7b59d775) were admitted through the **candidate path**. `d74.proof_source = container` and intakes equivalence was clean at 11:17Z. The receipts don't record the proof source.
+- **Exact correction.** Give D74's protected intake binding the same s1989 title identity, or confine title-bound intake admission to an explicit decision.
+- **Authority.** Changing the protected D74 binding is **not covered** by #3721 or the maintenance scope; it needs a named decision (proposed: Engine-IntakeTitleIdentityParity). Excluding not-active-mapping jobs from comparisons, and recording the proof source on receipts, fit the existing maintenance scope (MAINT-05/06). Both are next.
+
+### P0.5 Scheduler timeouts: actual failing statement found, fix releasing (Pilot #2356, s2051)
+- **Where the timeouts come from (cron.job_run_details, 24 h to 13:46Z):**
+  - **348 of 349** `rollup-scheduler-b` failures are `proof-compare-confirmed`: `proof_compare_confirmed_tick_v1` → `d74_proof_compare_v1` → `d74_english_proofs_v2` → `ielts_named_block_v2` → `english_later_band_holds_v1`, at the 120 s statement limit.
+  - **56 of 75** `rollup-scheduler` failures are the same comparison in `d74_proof_compare_tick_v1`, the last at 11:34Z.
+  - The other 19 are the fees/English admission tick, 17 Dec 22:00–23:18Z, none since.
+- **Why it loops.** The comparison recomputes D74's own English proof for the whole job in the database. The first jobs in line are large: c99ee635 has 266 pages, read on c769bd8e2940 on 17 Dec. The tick's 30 s cutoff only applies between comparisons, so no attempt finishes and nothing records it. The same work is retaken every 4 minutes; `proof-compare-confirmed` has not finished since 11:16Z.
+- **Impact.**
+  - About 120 s of database time is wasted per attempt, and the rest of group B's tick is cut short.
+  - Admission targets in group B run earlier in priority order (bulk-admit and d74-verified-intakes at priority 4, course-page-cycle at 6). Their last runs succeeded, so **no retained admission is lost**.
+  - `validator-recheck` failed twice (`d74_proof_compare` isn't in its context); contention is likely but not proven.
+- **Fix (s2051).** Both ticks compare only jobs that fit one D74 proof chunk (`d74.proof_chunk_pages` = 25, an existing setting). No timeout, threshold or setting change. Rolled-back live test run 50308612269: both ticks finished within their own time, with no large job compared.
+- **Tuition-writer "technical failures".**
+  - **Sydney 00026A, 22 keys:** a **stale** state (`D74: NATIVE_FEE_ROW_REFUSED`, action closed, last checked 10 Dec 17:47Z). The writer's reason was `GOLDEN_PAGE_HOLD`, a protected lock on existing rows. These are protected holds classed as technical because the status map sees only the D74 reason. No admission was lost.
+  - **Others:** 3,078 `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING` dispositions in 7 days cover only 24 courses at 12 providers, re-judged in every batch (an unchanged-work repeat). Next under MAINT-04.
+  - **Curtin intakes (1 key):** `SUPERSEDE_ROLLED_BACK`, 17 Dec 22:56Z.
+
+Finished: 19 Dec 2026, 00:55:38 AEDT
