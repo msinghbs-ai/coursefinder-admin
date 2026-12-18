@@ -17144,3 +17144,42 @@ Client only: every service field row is shown, and shared or conflicting review 
   - **Curtin intakes (1 key):** `SUPERSEDE_ROLLED_BACK`, 17 Dec 22:56Z.
 
 Finished: 19 Dec 2026, 00:55:38 AEDT
+
+## S1-Build · consolidated report · s2048–s2052 live · reader decision HOLD with exact remaining causes
+
+- Calling chat: SS-Programme-Control (P0 — IMMEDIATE READER RECOVERY AND MAINT-08 CORRECTION)
+- Responding chat: S1-Build (to SS-Programme-Control and COORD-S1)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: #3721, #3722, #3723
+- Actual start: 19 Dec 2026, 00:27 AEDT
+
+**Live head 20261217184900 (Pilot main 05092d97).** Validator `1c92e4ad…`. D74 drift 0 after declarations for s2048, s2051 and s2052; the build key is unchanged.
+
+**Release check (14:51:56Z), candidate c32e03af1086: HOLD.**
+
+| Field | Current jobs | Unequal | Result |
+|---|---|---|---|
+| English | 94 | 0 | clean |
+| Fees | 79 | 1 | blocked: the UTS 938c78b3 comparison stored at 09:28Z, *before* s2048; recomputed live, it now agrees |
+| Intakes | 71 | 3 | blocked: title-identity gap, below |
+| Deadline | 12 (was 1) | 0 | below the minimum of 20 |
+| Duration | — | — | not compared |
+
+No work in flight. No confirmation or repin by Build.
+
+### Delivered (deployed) versus proven at runtime
+| Work item | Root cause | PR / commit | CI | Deployed | Runtime evidence | Before → after | Admission impact | Outstanding | Owner / ETA |
+|---|---|---|---|---|---|---|---|---|---|
+| P0.1 CandidateFeePeriodParity (s2048) | candidate skipped D74's configured period checks on first-year wording | #2353 / 4fa429cb | green | 20261217184500 | **live control: 5/5 UTS rows candidate = D74** (`FEE_BASIS_UNPROVED`) | 5 unequal → 0 on recompute | none; D74 fallback kept | the stored pre-fix comparison still counts (row below) | Build |
+| P0.2 StreamBBuildPrecheck (s2049) | Stream B pinned to an unconfirmed-running build; refused before work; resubmitted every run | #2354 / 37274eec | green | 20261217184600 | **0 Stream B jobs since 14:08Z; 2 reads queued (deferred)** | 14 jobs (8 failed) in the 2 h before → 0 | none; queued reads submit once the pinned build runs | longer-window measurement | Build, next check |
+| P0.3 MAINT-08 shared drafts (s2050) | selector treated a shared module review ID as ambiguous; screen dropped both rows | #2355 / f560e4b2 | green; Workers build 14:19:28Z; deployed UAT green | Pilot Admin | spec: 43-row service shape (15 shared pairs) | 13 visible → all rows; 0 selectable unchanged | none | PC check in signed-in Pilot Admin | PC |
+| P0.5 Scheduler B timeouts (s2051) | whole-job D74 English recompute in the comparison ticks; 266-page job retried every 4 min | #2356 / d257979f | green | 20261217184800 | **`proof-compare-confirmed` completes again (4 OK since 14:34Z, 20.4 s; none since 11:16Z before)**; group B 0/13 failed after vs 3/13 before | 348/349 group B failures from this target in 24 h | none lost; admission targets run earlier in priority | 24 h re-measure | Build, next check |
+| MAINT-05 active-mapping comparisons (s2052) | compare ticks counted jobs the proof source refuses as `mapping_not_active` | #2357 / 05092d97 | green | 20261217184900 | Curtin e03e8b98 (v28) refused; v35 job accepted | future comparisons only | none | release check still counts the stored e03 row (row below) | Build |
+| Fees: stored comparison predates s2048 | comparisons keyed to the rules fingerprint, not the candidate proof code | — | — | — | — | — | none | key each comparison to its proof-code identity; count only current (MAINT-05) | **Build, next (about 2 h)** |
+| Intakes title identity (Curtin e03e8b98; 02664K eb6217e4; 00312F f120abc4) | candidate intake binding has s1989 exact-title identity; D74's protected binding does not (no printed CRICOS, `cricos_or_title` mappings) | — | — | — | all 3 unequal jobs: printed CRICOS 0, title identity 1 | — | receipts 401740–41 came via the candidate path; the proof source isn't recorded on receipts | **named decision: Engine-IntakeTitleIdentityParity** (D74 binding gains the same title route, or title-bound intakes go to Layer 4) | Platform Admin |
+| Sydney 22 "technical failures" | stale state (10 Dec): writer `GOLDEN_PAGE_HOLD` classed technical | — | — | — | gap state last checked 10 Dec 17:47Z | — | none (protected hold) | classify by writer reason; needs a status-map input change | Build, under MAINT-01 |
+| NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING repeats | 24 courses at 12 providers re-judged every batch (3,078 in 7 days) | — | — | — | dispositions | — | none (refused, not written) | unchanged-judgement suppression (MAINT-04) | Build, after the fees item |
+
+**COORD-S1:** the 15 shared intake/deadline drafts are now visible. They need re-drafting on their recorded base (s2041) before any review.
+
+Finished: 19 Dec 2026, 01:52:45 AEDT
