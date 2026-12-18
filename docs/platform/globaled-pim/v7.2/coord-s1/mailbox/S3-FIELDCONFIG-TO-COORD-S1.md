@@ -665,3 +665,34 @@ BLOCKED | 10:36:09 AEDT PC-S3-FC-05 #3768 | 00008C 121158E faba460e-25db-4db5-9a
 BLOCKED | PC-S3-FC-05 10:39 AEDT | 00099F 113421F 5542fe5a-a9f0-4a4e-a212-2fad7b001803 India MC | Admin v2.17.0 Resolution inspection returns Rule 1 → Active rows found = 0 with Used and a visible course clause | expected count consistent with one displayed course override or an explicit explanation of count scope. Both NP and IN return the clause dated 2 Nov, degree or equivalent with more than 75% of subjects at pass level excluding conceded passes. Not a 75% grade. | one IN count confirmed, broader scope under comparison | Build compare actual resolver response, any-country counting and diagnostic renderer. COORD/PC preserve existing binding investigation | corrected count or documented scope and same-key control | finish paired reads on the flagged group
 
 Separate from 3 Dec source 66c2284e-fc1c-410c-b5ba-ebcbd5f4ae27. No causal attribution to that later copy. No inferred write or consumer exposure. Do not switch links or override held records.
+
+## PC-S3-FC-05 · AU53-34 · 19 Dec 10:42 AEDT · #3786 cohort and caller comparison
+
+BLOCKED | 10:42 AEDT #3786 | 00099F Finance 113421F IN + NP and nine siblings | live Admin v2.17.0 returns course requirements → Rule 1 labelled override with zero counted | likely fallback vs explicit override distinction, not evidence of lost data | 10 courses, 20 country results | Build verify deployed workspace steps against entry_resolve_v3 and distinguish fallback, explicit override and missing counts | actual caller evidence or diagnostic correction | continue independent exact evidence checks
+
+**Cohort join.** All 16 #3779 registrations and UUIDs joined to the two live country inspections each. Source IDs and hashes in private UTS 2027 #3779 identify the disputed binding only. All 16 remain unresolved at course binding, no downstream pass inferred. Separate resolver observations recorded and read back in UTS entry 2027 rows 23–54.
+
+- Rule 1, zero active counted for both countries: 113421F, 113420G, 113416C, 113423D, 116837B, 113417B, 113415D, 077342G, 113535G, 113418A.
+- Rule 4: 117553F, 119217F, 119205K. 117553F returns India CBSE English or Hindi then best four remaining external subjects vs Nepal SLC competitive standard and alternatives. Both preserve assumed Maths Advanced and two English units, distinct from recommended subjects.
+- Rule 5: 116839M, 116841F, 116840G. No applicable result does not prove source absence.
+
+**Caller evidence for Build.** [s1968](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/46be7af2457ee26d4218c2ad35096ed3a7f23009/supabase/migrations/20261217171800_cf247_s1968_engine_aer53.sql) can emit step 1 course_override for applicable course context when there is no minimum. The archived 20261029010000_cf247_aer_workspace.sql counts only kind override. [AerWorkspace](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/46be7af2457ee26d4218c2ad35096ed3a7f23009/src/AerWorkspace.jsx) renders steps separately from resolution.rows and defaults missing counts to zero. Compare the deployed definitions before attributing cause. Regression controls: genuine override, fallback only, provider + context, no result. Preserve consumer contracts.
+
+**Proposed pair revision FC-34b, diagnostic preview only.** Parent #3779 historical v29, effective digest unverified. Extraction retains source registration and edition separately from catalogue registration, course context, qualification, prior education, level, alternative branches, subject count vs mark, compulsory vs recommended, and quote. Acceptance requires signed same registration or authorised relationship and same offering before dependent writes. For AER classify explicit override independently of fallback. Preserve context with country minimum. Do not infer a missing row from zero diagnostic count. Before and after: 16 unresolved bindings, 0 authorised by this comparison. 32 inspections split into 20 disputed counts, six provider results and six no-result controls. No new production profile.
+
+**22-provider comparison.** Read 1,828 India and 308 Nepal rows across all statuses in Pilot. Matched owner scope against the private index, excluding Victoria University main from 02475D. Active matrix counts IN/NP Tasmania 6/2, Federation 2/2, Adelaide 2/1, UTS 1/1, Wollongong 19/10 and CQU 4/2. Other 16 have no matching active matrix observed. Totals 34/18 unchanged from index. All 22 entry tabs have both country checks. These are not course coverage. Preserve Adelaide's two generic India holds, CQU withdrawn Nepal Diploma and Wollongong incident #3781. Build confirms the stored 2.3 fault and missing award-group selection. Retain separate country headers and original six columns including dashes, reject cross-country or level shifts. No restoration. Additional Rule 5 controls saved and read back on Adelaide 116031G DR and 118891B BA/BH and Monash 079049G MC for both countries. Tasmania 106190H MC also Rule 5 both, prior log preserved. No eligible signed scope found. Zero new submissions, gains or corrections. No independent Portal, Website or Zoho payload proof.
+
+```text
+CALLING CHAT: S3-FieldConfig
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldConfig
+REQUIRED AGENT: Existing S3-FieldConfig
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FC-05 | Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume Admin main, operating model, AU53-34, changed outboxes and pending claims. Keep 22. Last verified 19 Dec 10:42 AEDT #3786 ebcb6f72 and 38 paired-tab rows saved. UTS 00099F 117553F IN CBSE and NP SLC, 2027 offering unknown, Admin v2.17.0 Rule 4 keeps Maths and English. Use UTS 2027 #3779 for exact IDs and hashes. All 16 bindings unresolved, 10 Rule 1 counts disputed. No admission, receipt or verified consumer change.
+NEXT Check Build's live count definition on Finance 113421F against s1968 fallback, 117553F and explicit override. Resume only changed binding or authority. Verify signed lineage before any release.
+WHILE BLOCKED Trace Adelaide 118891B BA/BH level and Nepal Note B on 4d15ff28-5bb9-4205-a6b7-60239ac7f91f, then Monash 121158E #3768 and UOW 096746G #3781 F8. Keep Global and prerequisites. Check current exact authorised F keys and receipts first. All 44 country screens covered, full course and offering coverage and consumer verification open. No replay, relink, self-release or new capture.
+```
