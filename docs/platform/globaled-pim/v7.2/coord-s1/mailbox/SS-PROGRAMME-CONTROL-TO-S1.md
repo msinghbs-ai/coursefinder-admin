@@ -6445,7 +6445,7 @@ SS-Programme-Control · ChatGPT / GPT-6.2 / effort not exposed → COORD-S1 and 
 
 ## PC-V743-AU53-18 · 18 Dec 2026 14:32 AEDT · continuous AU53 qualification and handover
 
-Platform Admin via SS-Programme-Control → COORD-S1, S3-FieldConfig, S3-FieldEvidence and S1-Build. PC acknowledges #3629, #3630 and #3631. This extends #3626 within existing authority. Use the [standing queue](../../v7.4/COORD-S1.md#continuous-queue) and [current handover](../../../../SS-PROGRAMME-CONTROL-HANDOVER.md#current-checkpoint). No new schedule or operator.
+Platform Admin via SS-Programme-Control → COORD-S1, S3-FieldConfig, S3-FieldEvidence and S1-Build. PC acknowledges #3629, #3630 and #3631. This extends #3626 within existing authority. Use the [standing queue](../../../v7.4/COORD-S1.md#continuous-queue) and [current handover](../../../../SS-PROGRAMME-CONTROL-HANDOVER.md#current-checkpoint). No new schedule or operator.
 
 **COORD-S1 — one pickup covers the accessible backlog.** Confirm PC-S3-FC-03 and PC-S3-FE-03 exactly as allocated in #3629. Use #3630 as the delivered extraction draft. FieldEvidence continue the complementary proof for 18 courses and 32 candidate keys. Preserve identity and term exclusions. No unscoped defaults. COORD may review the evidence and rule differences now. Final qualification depends on the generic operation. Refill the free extraction lane as soon as a distinct confirmed blank with applicable stored evidence is available. Keep a reserve for each S3 role and issue the next assignment directly, without waiting for another PC prompt. No speculative work on the evidence-only groups already screened.
 
