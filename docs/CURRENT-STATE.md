@@ -1,3 +1,5 @@
+- **19 Dec 2026, s2050 (Pilot #2355):** MAINT-08 (PC-V743-ACCEPT-2352): Configuration Review, grouped shows every service field row, including both fields of a shared intakes-module draft, with the fields it serves; totals count field rows and distinct drafts; shared or conflicting review IDs are never selectable, also in a filtered view.
+
 - **19 Dec 2026, s2049 (Pilot #2354):** Engine-StreamBBuildPrecheck (Admin #3721): the Stream B read stage submits nothing while its pinned build is not the running one (wait, READER_BUILD_NOT_RUNNING; queued reads recover on the next poll); held reasons READER_SLOT_BUSY, READER_BUILD_MISMATCH, READER_FAILED_BEFORE_WORK; the signed-result update is asked per read (index lookups instead of a scan of every reader item).
 
 - **19 Dec 2026, s2048 (Pilot #2353):** Engine-CandidateFeePeriodParity (Admin #3721): the container-candidate fee proof applies D74's configured period checks (allowed periods; annual reading with another period's wording; non-annual period proved by fees.period_patterns) to every row. Control UTS 938c78b3: candidate and D74 agree.
