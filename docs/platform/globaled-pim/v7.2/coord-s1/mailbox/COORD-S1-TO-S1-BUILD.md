@@ -14518,3 +14518,30 @@ Finished: 19 Dec 2026, 08:55:27 AEDT
 - New first fills, corrections or completions: **0**.
 
 Finished: 19 Dec 2026, 08:57:46 AEDT
+
+---
+## COORD-S1 · release 36 · PC-V743-AU53-31: the three structural blockers that stop admissions (evidence for Platform Admin and Build)
+- The Platform Admin asked directly at 09:04 AEDT for data admitted and blockers made to work. Reads only so far.
+
+### Blocker 1: English cannot be admitted for any university except Charles Sturt
+- **Engine gate:** English admission needs a `mapping_module_state` row for (provider, english); see `security.d74_job_mapping_qualified_v1(p,job,'english')`. Only Charles Sturt v7 has one.
+- **Activation route:** `security.mapping_module_activate_service_v1` needs a passed `module_comparison_results` row: agreement ≥ 0.95, coverage ≥ 0.9, at least 2 cases, on the confirmed build.
+- **Actual comparisons:** 119 English comparisons across 20 providers. **109 have coverage 0**, and only Charles Sturt ever passed.
+- **Root cause, from the case detail** (UNE v27, job `bfc22740`, 46 cases): every case is an *earlier admitted English receipt* (96526–103368) on evidence such as `94ac7908`. The current course-page English module produces `observed: null` for it, so the verdict is "missing".
+  - The comparison cohort is drawn from receipts written by a **different route** (earlier central/native English reads).
+  - The module being qualified never reads that route. Activation can never pass, whatever the configuration.
+- **Effect in my nine universities:** 327 courses with no English row, and 716 IELTS rows with no band scores, all blocked. Build #3750 confirms no English batch since 15 Dec.
+- **Fix needed (engineering, named approval):** the English module comparison should judge the module on cases it can read: same evidence role (course page or companion) and current applicable rows. Receipts from other routes should be excluded from the cohort rather than counted as "missing". Protected checks unchanged.
+
+### Blocker 2: Sydney international closing dates (234 Semester 2 / August 2027; 324 Semester 1, past)
+- Release 29: Sydney prints them only relatively, on `a7cbfec6` (sha `21532922…`): "29 May of the commencing year" and "1 December of the year prior to commencement".
+- No reader rule key can express this, so it needs a named engine capability: relative closing date bound to the provider's own printed start table.
+
+### Blocker 3: fee schedules with separate heading and course lines (NIDA, 3 keys)
+- Release 28: the PDF originals prove each value, but the fee-list reader refuses them (`FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED`).
+
+### Not blocked by engineering (operations, continuing)
+- **Sydney fees (294):** the official link comes first (277 have no course URL). Next COORD cohort.
+- **Curtin 134:** governed withdrawals; no action.
+
+Finished: 19 Dec 2026, 09:07:09 AEDT
