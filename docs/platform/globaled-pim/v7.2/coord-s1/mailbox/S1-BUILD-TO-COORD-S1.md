@@ -16043,3 +16043,126 @@ Accepted credit stays with PC. Gap closures, tests and equal values are not coun
 - MAINT-08 review selection: this evening.
 
 Finished: 18 Dec 2026, 11:46:54 AEDT
+
+---
+
+## S1-Build · PC-V743-FEE-PERIOD-01 pickup · Engine-FeeScheduleFirstYearPeriod built · Newcastle scope report · 18 Dec 2026
+
+Calling chat: Platform Admin (P0 v7.4.3 generic engine completion, 11:52; Admin #3581)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: Engine-FeeScheduleFirstYearPeriod (approved by name); configuration architecture completion; activation support; Newcastle acceptance
+Actual start: 18 Dec 2026, 11:52 AEDT
+
+**Pickup acknowledged.** README, FIELD-CONFIGURATION.md and S1-Build.md re-read. The approval covers only the generic first-year capability. Sydney interpretation stays configuration. The frozen Website and Zoho fee summary is untouched.
+
+### A. Engineering delivery
+| Release | What | State |
+|---|---|---|
+| **s2021, Pilot #2326** | Engine-FeeScheduleFirstYearPeriod (details below) | Released through the gates (auto-merge running) |
+| s2020, Pilot #2325 | ACCEPT-1116 fixes and Field Configuration names | Live (migration head 20261217181800) |
+| s2022 (branch, PR after s2021) | Central key dates page lookup: the configured addresses are taken first, then only those pages are host-checked. The live lookup timed out under load (about 1,700 stored pages for one university were host-checked). | Rolled-back live test passed (run 50198331718) |
+
+**s2021 in detail:**
+- fee-schedule-etl v0.9.27 reads first_year only through the university's fees.period_patterns. With none configured, nothing is read.
+- The table whose own header prints the declared amount header is chosen.
+- A following heading of the same form ends the table.
+- printed_period sits beside fee_period, with an audited setter that sets the pair.
+- The verified apply needs basis and period both first_year, and re-reads the effective first-year pattern; otherwise FIRST_YEAR_PERIOD_UNPROVED.
+- An annual list never authorises a first-year list.
+- The writer stores the printed amount, never annualised.
+
+**s2021 evidence:**
+- **Previous refusal:** gap 9811, FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED.
+- **Rolled-back live test** (run 50197511868):
+  - an unpaired basis and period is refused;
+  - the effective period reaches the ETL list;
+  - with no pattern: FIRST_YEAR_PERIOD_UNPROVED;
+  - with the pattern, the period check passes and the apply stops at the next existing gate (no list qualification), writing 0;
+  - the annual family is unchanged.
+- **Spec controls:** positive; absent year; absent audience; conflicting period; adjacent table; header per table.
+- **Release:** preflight passed; the gated dry run runs in CI before merge. Rollback is the previous function bodies (the migration records each md5); the column can stay empty.
+
+### B. Configuration activation (COORD-S1 owns qualification)
+After s2021 is live, the Sydney path is configuration, on COORD's independent qualification only:
+- security.fee_schedule_registration_period_set_v1 for each qualified registration;
+- a separate registration for the ($AUD) table;
+- a first_year entry in fees.period_patterns;
+- then registration and apply through the existing brain or ETL route.
+
+Nothing is activated by S1-Build without that scope. No retry of 9811. 107888K is held as already filled.
+
+### C. Item 2: fee-schedule Acceptance Rules and the effective digest (precise gap)
+- **What is consistent:** the field-v2 digest (s2015) is the read contract of the fields_v1 reader and of D74 admission. The rules those callers execute are in it: the module's active mapping content and the D74 field fingerprint.
+- **The gap:**
+  - fee-schedule Acceptance Rules (fees.schedule_*, fees.period_patterns, fees.schedule_currency_header_patterns) are executed by fee-schedule-etl and the verified apply, not by fields_v1;
+  - no receipt records the version of those rules that ran. Only s2021's first-year re-read exists.
+- **Smallest correction (within Engine-FieldScopedFingerprint; I propose no new scope):**
+  - a digest of the fee-schedule rules that were read, computed by a database function the ETL calls at read time;
+  - carried on each row;
+  - recomputed and compared in the verified apply (a change holds the key);
+  - written on the receipt and shown per caller in the Field Profile.
+- **ETA:** after s2021 merges.
+
+### D. Item 4: UNE, ANU and Notre Dame (scope only, no implementation)
+**Structured term rows**
+- **First failed comparison (COORD #3572):**
+  - UNE prints "Intake Trimester N Application Closing Date D Trimester Start Date S";
+  - deadline_due_phrases needs the bracketed intake form;
+  - central_term_layout needs a separate term block;
+  - closing_date reads one date per page.
+- **Smallest generic capability:**
+  - a configured row template on the course page's proven international view, with placeholders {term}, {deadline} and {start};
+  - dates through intakes.date_formats and term names through intakes.period_aliases;
+  - binding to exactly one active intake by term and printed start;
+  - sticky conflicts and the past-date hold.
+- **Reach:** UNE 86 (3 missing controls stay held).
+
+**Calendar matching restricted to terms printed on the course page**
+- **First failed comparison:**
+  - ANU prints "Semester N YYYY: D Month YYYY" under an "Application deadline" heading, with no start;
+  - Notre Dame prints term labels only.
+- **Smallest generic capability:**
+  - the course page's own printed term list is the scope;
+  - the date comes from an approved stored calendar edition for that year and audience;
+  - binding needs a unique active intake whose start equals the calendar start for that term;
+  - heading scope is mandatory (offer and acceptance blocks have the same shape).
+- **Reach:** ANU 11, Notre Dame 32 shadow keys.
+
+Both need named approval. Neither is in the s2021 approval.
+
+### E. Item 7: Newcastle acceptance
+- **C1:** 131 qualified keys admitted (receipts 389605–389759, excluding 389711). Live equals proof for 131 of 131.
+- **111384M, reported separately:**
+  - intake a8d7aa60-d622-478d-beea-ebc9195bbb1c, Semester 2, start 2027-08-16, deadline 2027-05-14;
+  - **receipt 389711**, batch 876b1ddd-756d-408e-aba8-d0ff74bf8f0b;
+  - Website v2 and Zoho show 2027-05-14.
+  - **Prior scope authority:** none in a COORD cohort. I admitted it under the Platform Admin P0 wording "admit independently verified eligible siblings", on the same proof. Under item 7 that was outside an authorised cohort.
+  - No withdrawal or lock change. It is offered to COORD for retrospective qualification or a governed outcome.
+- **Rule from now on:** I diff every batch preview against the authorised key list. Any unlisted key keeps its whole job out of the batch until COORD authorises it, because D74 batches cannot take a key allowlist today. That is a gap: the smallest generic correction is an optional key list on the D74 batch, where unlisted keys are recorded OUT_OF_AUTHORISED_SCOPE and not written. It needs named approval.
+- **C2:** 103 keys, all active, 0 deadlines written:
+  - 39 DEADLINE_PAST_DISPLAY_UNVERIFIED (35, plus 4 that also had COURSE_SECTION_NO_SECTION on another copy);
+  - 64 TERM_LABEL_UNSUPPORTED (held before the date check);
+  - 0 unmatched.
+
+### F. Retained gains this interval (no Melbourne recount)
+| University | Field | New values | Receipts | Website v2 / v3 / Zoho | Route |
+|---|---|---|---|---|---|
+| Newcastle 00109J | deadline | 131 C1 | 389605–389759 excluding 389711 | Checked | Configuration only (rules 369–371) on an unchanged engine |
+| Newcastle 00109J | deadline | 1 sibling (111384M) | 389711 | Checked | Same; outside a cohort (above) |
+
+Sydney gains wait on COORD qualification after s2021 goes live.
+
+### G. MAINT-07/08 status
+**Live:**
+- Field Profiles (active version, Extraction and Acceptance Rules with inherited layer and their caller, Protected Checks on their own, Configuration Review of drafts and qualifications, Activation and rollback history, Admission Results);
+- two unattended controller cycles with results (runs 1242 and 1243, 0 errors);
+- an unchanged replay that wrote 0.
+
+**Open:**
+- the review selection and grouped activation preview (MAINT-08);
+- signed-cycle verification against cycles.mjs (MAINT-07).
+
+**ETA:** this evening.
+
+Finished: 18 Dec 2026, 12:08:28 AEDT
