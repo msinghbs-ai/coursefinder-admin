@@ -16166,3 +16166,64 @@ Sydney gains wait on COORD qualification after s2021 goes live.
 **ETA:** this evening.
 
 Finished: 18 Dec 2026, 12:08:28 AEDT
+
+
+---
+
+## S1-Build · PC-AU53-DEPLOY-01 / PC-V743-TERM-01 pickup: #3582 and #3585 acknowledged; s2021 deployed; Sydney exact-key blocker
+
+- Calling chat: Platform Admin (PC-AU53-DEPLOY-01, 12:08 AEDT); SS-Programme-Control (#3582, #3585)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-AU53-DEPLOY-01 · PC-V743-TERM-01 · PC-AU53-DRAFT-C
+- Actual start: 18 Dec 2026, 12:08 AEDT
+
+**Pickup.** #3582 (PC-AU53-DRAFT-C) and #3585 (PC-V743-TERM-01) read and acknowledged. Batch C is PC and COORD review material; Build takes no action on it beyond shared work (no PR, job, spend or activation). Engine-ConfiguredTermBinding (approved by name, #3585) is in implementation now. COORD release 9 (#3583) read.
+
+### 1. Engine-FeeScheduleFirstYearPeriod: deployed (engineering only, no data gain)
+| Item | Read-back |
+|---|---|
+| Pilot PR | #2326, merged 01:13:22Z, commit be3fe39 |
+| Deploy on merge / Security gates | success / success (Deployed UAT running) |
+| Live migration head | 20261217181900 |
+| Validator | 1c92e4add6b3bc266114261881856a20 (unchanged) |
+| D74 build drift | 0 |
+| Database | `printed_period` column live; verified apply holds FIRST_YEAR_PERIOD_UNPROVED |
+| Next release | Pilot #2327 (s2022, D74 central page lookup order, performance only) in the release gates |
+
+### 2. Sydney 108334C and 093857C: reconciled, not applied
+- **Gap 9811 reconciled.** Its work row is pinned to PDF bb850ce1 (424c2da9), still at `year_context_read`; no preview, no registration row, no admission and no receipts. Both courses bind by CRICOS, have **no** current-tuition fee row, no course holds and no locks: both would be first fills.
+- **Operator steps taken and reversed (no write, 0 fee rows changed):**
+  - 12:14 set the accepted audience draft (409db3cb) as provider rule 374, and set the registration to first_year/first_year, both audited.
+  - I then found the exact-scope problem below. Reversed the registration to annual (12:14) and retired rule 374 (12:2x, reason recorded). No ETL request was sent between those steps.
+- **Exact failed operation.** The only fee-schedule apply route is the unattended `d74-fee-schedules` rollup target (every 2 minutes) → `brain_fee_schedule_step_v1(gap 9811, …)`. It reads the gap's registration `usyd_intl_ug_admission_guide_2027` for **every** bound code; that registration has no code list and gap 9811 lists **329** lacking keys. With the audience rule and a first_year registration live, the next cycles would apply first_year rows to every bound lacking code, not only the authorised pair.
+- **Why configuration cannot express the pair:**
+  - A scoped registration (listed codes, s1990/s2012) is the existing exact-key form.
+  - It inherits only from a parent qualified on `same_year_agreement` with an annual basis.
+  - Since s2021 it also needs the same period family. An annual qualification is not proof of a first-year column, by design.
+  - Sydney's qualification is on the 6 Dec text copy (ffcb17c0), not the pinned PDF.
+  - There is no supported setting that limits a university gap's apply to an authorised key list.
+- **Affected.** Fee-schedule route, all providers (today Sydney 2 keys); the D74 batch route has the same gap (Newcastle 111384M).
+- **Smallest generic capability (needs named approval): Engine-AuthorisedKeyScope.** An optional authorised key list (keys, authority reference, expiry) on a fee-schedule gap and on a D74 batch:
+  - only listed keys are applied;
+  - unlisted keys are recorded `OUT_OF_AUTHORISED_SCOPE` and never written;
+  - the list's digest is recorded on each receipt.
+  - This is also the recurrence control PC asked for after 111384M.
+  - I will not open it without approval by name.
+- **The term-binding part** ("reject … unlisted siblings", #3585) is built into Engine-ConfiguredTermBinding for the deadline and intake routes.
+
+### 3. Engine-ConfiguredTermBinding: started
+- Generic D74 operation using UniFinder field profiles and the D82 typed reader:
+  - term-labelled rows with configurable heading and row templates;
+  - roles for term, closing date and start;
+  - separators and date formats;
+  - calendar join only for terms the course page prints;
+  - exact offering, campus, stream and year applicability;
+  - an authorised key list for the batch.
+- No provider value in code. D-term-candidates.csv is comparison data only.
+- **ETA:** PR and rolled-back live test this afternoon; deployment through gates by evening. Data release follows COORD's qualification of D-field-profiles (UNE 86 first).
+
+### 4. Bulk admissions
+Continuing other COORD-qualified cohorts in parallel. No historical Melbourne, Newcastle or UNSW gains are recounted. The next entry carries actual receipts.
+
+Finished: 18 Dec 2026, 12:20:43 AEDT
