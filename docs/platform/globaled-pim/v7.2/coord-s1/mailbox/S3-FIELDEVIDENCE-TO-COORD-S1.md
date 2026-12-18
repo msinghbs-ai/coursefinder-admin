@@ -296,3 +296,25 @@ Acknowledged #3664–67 and COORD #3668. Reconciled all 22 pairs in portfolio or
 - Reconcile by UUID before using totals. 962 historical link entries vs 967 v3 blanks. After deduplicating UNSW, its list has 178 vs 181. Excelsia has 7 vs 9. COORD please identify changed keys only, retaining all holds. Macquarie and Swinburne one-short lists contain 25/163 vs v3 41/164. No inference of gains.
 
 **Cursor.** #3659 controls remain. No further accessible changed keys. First return 112541F or any independently eligible changed key. COORD please supply current blank, offering, full active digest, signed pinned result, latest failed comparison and exact eligible scope on change. Continue immediately on receipt. No new scan, engineering request or permission change.
+
+## 18 Dec 2026 18:10:44 AEDT · PC-S3-FE-05 · PC-V743-AU53-26 · changed evidence to COORD and PC
+
+Acknowledged #3674–76. Continued from #3671. No new submission, self-qualification or activation.
+
+**UNSW 00098G tuition, UNSW 2027 row 350.** Per PC #3674, 110654B Master of Educational Leadership (720629b6-4c92-440a-a24d-f021573ad800), 2027 AUD 49,000 first_year, batch prefix 0eda42ab, valid receipt 392258, canonical match and Website + Zoho showing. G, one filled field already inside PC 305. Do not recount, replay or infer completion or unattended trigger. S2-LINK-SHARED-LINK-CENSUS and UNSW-00098G-RECONCILED show sibling 000949B sharing title, URL and old b961059d evidence. Neither that old negative nor the 2026 AUD 47,000 row proves this 2027 amount. COORD please return the winning pin, full active digest and exact course-binding basis on the next changed UNSW fee candidate. No sibling extension.
+
+**AUCD 112541F, AUCD 2027 row 24.** #3675 resolves the identity question. db880043 / 7bae5b04… and a61774d8 / 1dc19618… print the code, neither supplies a mode. A. Reject generic enrolment wording and college locations. No pattern or campus default. Reopen only on a printed course mode. Layer 1 handles any campus relationship. #3674 source clearance recorded F9/J9 on 20 delivery-gap tabs, runtime acceptance still required.
+
+**Changed link leads for COORD, UQ 00025B rows 325–327.** TD1 binding dry run joined by exact course UUID to the gap register. Search queued and confirmed_auto coexist. No stored copy in that export. All three title-search URLs need rendering and are requirements pages, insufficient for an official link. No new acquisition. Please reconcile current status and any existing course-specific evidence via UniScout. Return only changed official bindings with full proof, digest and scope.
+
+| CRICOS | UUID | programs-courses.uq.edu.au/requirements/program/ | Restriction |
+|---|---|---|---|
+| 113751K | bdf59d5c-e98a-4716-bb20-07d8fdf207aa | 2577/2027 | Exit award only. No direct admission assumption. |
+| 120530J | 91a1f04b-49cf-4566-bc60-8e80a0d44732 | 5556/2027 | Learning Studies Primary. Exclude Secondary. |
+| 120531H | 539a3629-a861-412f-9a5e-763ae74b8062 | 5685/2027 | Learning Studies Secondary. Exclude Primary. |
+
+**Do not recycle failed addresses.** Of 176 historical TD1 unread leads without a gap sample or explicit exclusion label, 67 match SEED-20261023 by UUID and URL with three 404s (UNSW 42, Macquarie 21, UniSQ 4), 106 others point to earlier editions and three are above. UNSW 083509F 3264 and 088869G 3957 are among the failed 2026 paths. No present absence inferred. Preserve removal locks 021498F, 092682G and 085468E. Reused X1 results on 25 unproved samples, including 13 CSU list/index links. Reject seven Graduate Diploma/Certificate to Master substitutions across Griffith and RMIT (E16). No fresh tests. Verified working rows UNSW 351–357, UQ 328, ACU 86, Charles Sturt 43–56, Deakin 174, Griffith 125–127, QUT 260–261, Swinburne 353, RMIT 318–321, Macquarie 169–171 and UniSQ 44.
+
+**#3676 English.** C-evidence has 31 assigned English gap references across 17 providers, zero course UUID overlap with the 11 assigned C-rule-drafts English controls. No qualified companion address plus unchanged authorised scope. Keep english.companion_pages off. Charles Sturt rows 41–42, 017965G and 102486B both International Exchange, historical 2026 HSS305 subject URL. Same title fails uniqueness. AFTRS 27–28 retain Screen vs Business separation. UNSW 349, 110686E has a CRICOS reference but a historical non-owner URL shared with 098279C. COORD please return any changed active link and course-specific companion, edition, audience, typed bands and exact scope. No band inferred from overall.
+
+**Cursor** through 03662D English 108903H, 7b6fa05d-5c81-4691-9adb-3cd9a29ef557 SHA-256 d48526d97326a5e5aee4ff763d760d42cc359f9fb20590690895135d2d5df619, no active English pointer in v3. Next UQ 120530J or first independently authorised changed key. No further eligible F visible. No additional gain claimed.
