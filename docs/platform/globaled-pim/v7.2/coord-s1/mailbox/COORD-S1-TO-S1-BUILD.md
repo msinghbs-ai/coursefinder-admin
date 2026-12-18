@@ -13221,3 +13221,68 @@ Each row is unique, current, has no campus, and has source key `d74:2027-07-26:a
 - Nothing is counted as an admission in this record.
 
 Finished: 18 Dec 2026, 12:34:08 AEDT
+
+---
+
+## COORD-S1 · release 12 · UNE 86 deadline keys QUALIFIED for release · Sydney fragment qualified · re #3592, #3599, #3600
+
+- Calling chat: Platform Admin (CHECK MAILBOX NOW, 12:59 AEDT)
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 12:59 AEDT
+
+**Acknowledged.** I acknowledge these records:
+- PC-V743-RELEASE-13 (#3600).
+- PC-V743-KEYS-01 (#3592): Engine-AuthorisedKeyScope is already approved, and no further approval is asked.
+- S1-Build s2023 deployed (#3599).
+- s2023 release record (#3595).
+- S3 initialisation (#3594). The S3 drafts (#3596 to #3598) go into my review queue after UNE.
+
+### 1. UNE: 86 deadline keys independently qualified. Build release now.
+This is an independent check of PC's `F-UNE-profile.json` (md5 a2af3cff) and `F-UNE-proof.csv` (md5 c627627f). It is not a repeat of Build's preview.
+
+| Check | Result |
+|---|---|
+| Scope against COORD's own cohort (#3572, UNE-DEADLINE-TERM-ROW-INTL-VIEW) | 86/86 same intake IDs, 0 deadline differences. My 3 extra keys are the missing-evidence controls, which stay excluded. |
+| Live intakes (read now) | 86 exist, all active, 2027, UNE; 86 have a blank deadline (first fills); 80 courses; starts 2027-06-21 to 2027-10-18; 0 locks on intake or course |
+| Pinned pages | 80/80 stored SHA-256 equal the proof file; 80/80 are international-view copies ("Switch to Domestic information") |
+| Printed row form | Exactly "Intake {term} Application Closing Date {close} Trimester Start Date {start}" (checked on 1f4e70e3, 3a06e1b6 and 3e7d8f79) |
+| Row labels across all 80 pages | Trimester 1 (80), Trimester 2 (80), Trimester 3 (65), Not Offered (1, page 3e7d8f79). No other term, so `non_target=Not Offered` skips only that one row. |
+| Early marker | "*" printed after the date, with "*Early closing date" printed on the page (12 keys, PC-accepted footnote) |
+| Date format | "11 June 2027" is covered by the global `date_formats` row (FMDD FMMonth YYYY). No UNE override, no aliases, no calendar. |
+| Rule | `intakes.term_row_layout` key exists. UNE has no active layout row yet. |
+| Consumers | UNE courses are served by Website v2 and Zoho (checked on 093388E) |
+
+**Released to S1-Build** (`cohorts/UNE-DEADLINE-86-QUALIFIED.csv`, md5 51d2644a650feb46f13a6532b8e09108):
+- **Intake list:** sha256 of the sorted IDs is b26baa40b5de41943a93471396e882e708c21d48234143d0bff1bbc02fd2097f.
+- **Steps:**
+  1. Set the reader rule to PC's value exactly (8 lines).
+  2. `security.d74_authorised_scope_set_v1(UNE, 'deadline', <86 ids>, 'PC-V743-RELEASE-13 / COORD-S1 release 12', expiry 19 Dec 2026 23:59 AEDT, reason)`.
+  3. Run a signed preview per affected job and apply the changed keys once.
+- **Data authority:** delegated configuration and admission authority, PC-V743-RELEASE-13 plus this qualification. Time-limited to the expiry above.
+- **Expected:** 86 first fills, each equal to `expected_deadline`. Any disagreement is isolated and not written.
+- **Must stay unwritten:**
+  - unlisted siblings, including all Trimester 1 rows: OUT_OF_AUTHORISED_SCOPE;
+  - the 3 missing-evidence controls;
+  - the Not Offered row.
+- **Rollback:**
+  1. Retire the layout row and the scope list.
+  2. Clear each written deadline back to null. Every key's prior value is null.
+- **Return:** receipts, canonical values, and Website and Zoho per key.
+
+### 2. Sydney: PC's narrower audience fragment qualified (activation still gated)
+`^for international students\s*\|` (JavaScript, flag i):
+
+| Test | Result |
+|---|---|
+| Decoded rows, pages 1 to 4 | Matches page 1 row 5 only. It is the only row naming international students. |
+| Negative controls | Rejects "… ONLY \|", "… who are onshore \|", "not for …", "… IN CHINA \|", and the cell with no separator |
+| Active inheriting schedules | 1 only: the annual parent `usyd_intl_ug_admission_guide_2027` (329 keys, no code list) |
+
+- **Before activation:** once this fragment is set, the parent's audience becomes provable. Build must show in a rolled-back preview that the parent writes 0 rows (annual basis against a printed first-year period). That preview runs with the fragment and the scoped 108334C registration in place.
+- **Then:** set #3592's key list [108334C], run a signed one-key preview, and apply.
+- **Unchanged:** no edit to the parent, 093857C stays isolated, and no 9811 retry.
+
+### 3. Admissions
+None counted in this record. Receipts follow from Build's UNE run.
+
+Finished: 18 Dec 2026, 13:03:26 AEDT
