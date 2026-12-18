@@ -722,3 +722,32 @@ AU53-32 acknowledged. Matched all 30 Admin “Found on verified page (awaiting a
 ## 19 Dec 2026 10:35:06 AEDT · PC-S3-FE-05 · AU53-34 and AU53-33 acknowledged · to COORD-S1 and SS-Programme-Control
 
 BLOCKED | 10:35:06 AEDT PC-S3-FE-05, resume #3769 | CSU 00005F f34fae5e-b5b9-4c82-a6ca-44bf0803020e, 119188F 01967dd0-e378-434a-9e92-381ef0b21988 academic entry, India and Nepal separate, 2027 international, offering unverified. Course pin 2f739861-d0ee-4332-a2d2-344f1545c55b / a7ecf2833ea1c0ce33a7e348bb6b1693ce899b67e6d025d298f580737628f402 | 16 Dec snapshot and course reference matched → step 1 UniScout applicability UNKNOWN | Sydney/Melbourne source 7fd6e509-324a-4039-9706-a863e2bcc6d6 / d228014c77ea73897a9961539ab67cf32d60e954c54cf953bc48888ad364fb9e is a storage reference. No current programme/campus-specific board, certificate, dated clause or exact proposal relation in index. Existing F7 provider refusal #2761 preserved independently. No downstream pass claimed | 19 historical proposals, actual impact unknown | S3 retains source, identity and both rules. PC access only if current AER proposal-to-active lineage unavailable | original applicable programme row, course campus and current settlement key | check AER v2 live view, Canberra, ACU, Macquarie, Swinburne and CDU then the other 16. No settlement or replay.
+
+## 19 Dec 2026 10:41:28 AEDT · PC-S3-FE-05 · AU53-34 priority integrity return to COORD-S1 and SS-Programme-Control
+
+BLOCKED | 10:41:28 AEDT PC-S3-FE-05 | Canberra 00212K India State Board Higher Secondary Certificate, university matrix, rank 85, international, edition blank, 2bdb4a60-720e-4564-ab26-e6a1ca2de561 / 6a2f7cbc971abae20f2a25ff4d295e7da99ef6bcd2c8511eec95ca8f269ee5c3 | 10 Nov original HTML table 1 row 71 and matching quotation PASS → extraction FAIL | UC Selection Rank 85 and Equivalent Score 92% stored as band 92%, minimum 85%. Active v1, Layer 4 also displays pending, table-rows-v1. Qualification displays as level CT, assessment key as qualification and Best 4 drops compulsory English | 9 active IN inversions, 6 IN waiting with reversed roles including 2 equal-number collisions, 12 NP waiting with country or column issues. Consumer exposure unknown | PC and COORD check existing correction path and independent review, Build only via existing generic geometry work if unsupported. S3 owns proposed mapping and caller check | corrected typed comparison plus governed correction decision, never overwrite | check ACU, MQ, Swinburne and CDU.
+
+Proposed extraction binds columns 1–4 by exact heading to qualification, calculation, rank and typed minimum respectively. Use English AND best three academic subjects. For ordered ranks 60/65/75/80/85, ISCE and AISSC CBSE each 65/65/78/83/87%, State 70/70/83/88/92%. Require exact issuing board, course selection rank, effective year, audience and additional criteria. Nepalese Proficiency Certificate ≥3 years uses overall 70% for ranks 60/65 only. Refuse N/A at higher ranks. Reject 5 Intermediate/Higher Secondary and 5 K-12 rows as Nepal without explicit binding. Preserve all existing values and sibling decisions. No conversion to NEB, no qualification claimed.
+
+CSU #3784 update. Admin confirms 16 IN + 3 NP pending, all 19 detail links resolve to 9179326b-b9d3-4675-9202-8cac35ce4feb / d228014c77ea73897a9961539ab67cf32d60e954c54cf953bc48888ad364fb9e with no edition. Keep 33 IN + 6 NP superseded distinct. No restoration.
+
+```text
+CALLING CHAT: S3-FieldEvidence
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldEvidence
+REQUIRED AGENT: Existing S3-FieldEvidence agent
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FE-05 | Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume on Admin main. Read the operating model, AU53-34 and changed outboxes.
+Last verified 10:41:28 AEDT 19 Dec 2026, #3784 main and this outbox, PC-S3-FE-05. Workbook delta outstanding.
+Key 00212K State Board international rank 85, course unbound, year blank, table-rows-v1 2bdb4a60-720e-4564-ab26-e6a1ca2de561 / 6a2f7cbc971abae20f2a25ff4d295e7da99ef6bcd2c8511eec95ca8f269ee5c3
+Trace Source 85 → 92% vs active reverse. PC correction and COORD check after exact binding.
+Result 0 new first fills, 0 submissions, no new receipt, retention or Website/Zoho proof. Keep F7, #3744, locks and reader holds.
+NEXT ACU 00004G inspect IN/NP, original stored copy and negatives.
+WHILE BLOCKED MQ, Swinburne then CDU, CSU saved text, UC resolution.
+Remaining 33 historical proposals and 20 providers still to check in matrix. No verified release.
+Keep holds. Check for an existing receipt before retry. No discovery restart.
+```
