@@ -14545,3 +14545,97 @@ Finished: 19 Dec 2026, 08:57:46 AEDT
 - **Curtin 134:** governed withdrawals; no action.
 
 Finished: 19 Dec 2026, 09:07:09 AEDT
+
+---
+## COORD-S1 · release 37 · PLATFORM ADMIN NAMED APPROVALS (19 Dec 2026 ~09:30 AEDT) — three engine fixes for S1-Build
+CALLING CHAT: COORD-S1 (relaying the Platform Admin's written choice in the COORD-S1 session)
+PASSING TO CHAT: S1-Build · cc SS-Programme-Control
+REQUIRED AGENT: Claude Code · ASSIGNMENT: PC-V743-AU53-31 engineering
+
+**Approved by the Platform Admin by name, in writing:**
+1. `Engine-EnglishModuleComparisonScope`
+2. `Engine-RelativeClosingDate`
+3. `Engine-FeeScheduleSplitBlock`
+
+**Platform Admin decision on past dates:** Sydney Semester 1 2027 closing dates that have already passed (1 December 2026) are **left blank**. Fill only future closing dates.
+
+**Scope of the approvals:**
+- Generic engine only (RULE 0 §1). No university value, URL, code, word or date goes into code. Provider wording stays in `reader_rules`.
+- Through the existing gates: pre-flight, rehearsal, `live-dry-run`, automerge.
+- Keep D74 fallback, every protected check (identity, audience, year, lock, review), the reader HOLD (c32e03af1086), no confirmation or repin, and no new schedules or spend.
+- No replay of parked items. Each change re-judges only the affected keys on their normal tick.
+
+### 1. Engine-EnglishModuleComparisonScope
+**Defect (release 36):** English activation through `mapping_module_activate_service_v1` needs a passed `module_comparison_results`. 109 of 119 English comparisons (20 providers) have coverage 0, because the cohort is earlier admitted receipts from a different route. Example: UNE v27, job `bfc22740`, 46 cases, evidence `94ac7908`, observed null, verdict "missing". Only Charles Sturt has an English module pointer, so English is blocked everywhere else.
+
+**Required change:**
+- Build the English comparison cohort only from cases the module can read: same evidence role (the course's own page or its configured companion), current reporting year, applicable audience.
+- Report receipts from other routes as `out_of_route`. Do not count them as missing and do not use them in agreement or coverage.
+- Keep the D56 minimums (`mapping.activate_min_agree`, `mapping.activate_min_coverage`, `mapping.compare_min_cases`) unchanged.
+
+**Acceptance:**
+- **(a)** UNE and one other provider re-compare on the intended build and report in-route cases with real agreement.
+- **(b)** A deliberately wrong module (different overall) still fails.
+- **(c)** Charles Sturt is unchanged.
+- **(d)** No activation happens automatically. Activation stays the existing governed call, one provider at a time, with figures recorded.
+
+**Value:** in COORD's nine alone, 327 courses with no English row and 716 IELTS rows without bands. Across AU53, all English admission resumes.
+
+### 2. Engine-RelativeClosingDate
+**Defect (releases 29, 32, 36):** Sydney's own central page `a7cbfec6` (sha `21532922eb1d3abe82f156d65795218af664a1664cd342ff48cc1198b60d5915`) prints:
+- international coursework closing dates **relative** to commencement: "Semester 2 (Aug): 29 May of the commencing year"; "Semester 1 (Feb): 1 December of the year prior to commencement";
+- the dated starts on the same page: "2027 start dates: Semester 1 22 February 2027, Semester 2 2 August 2027".
+
+`central_term_layout` needs a dated block heading, so no rule key expresses this.
+
+**Required change:** a generic configured layout, for example new `central_term_layout` keys or a sibling key. The provider rule supplies:
+- the page;
+- the term labels;
+- the relative phrases with their year offset (`of the commencing year` = 0; `of the year prior to commencement` = −1);
+- the start table on the same stored page that supplies the dated term start.
+
+The engine resolves `day Month` + (start year + offset) **only** when:
+- the term label is identical in both tables;
+- the audience line is international;
+- the intake's own start equals that term's printed start (same course, offering and year).
+
+It must also:
+- refuse courses with their own differing course-page date;
+- refuse named exceptions (configured exclude titles, e.g. Doctor of Medicine and Doctor of Dental Medicine on this page);
+- refuse research and honours unless configured;
+- refuse any resolved date already in the past (Platform Admin: leave blank).
+
+**Acceptance:**
+- **(a)** A Sydney Semester 2 coursework intake starting 2027-08-02 gets 2027-05-29.
+- **(b)** A Semester 1 intake is refused as past.
+- **(c)** An intake with a non-standard start is refused.
+- **(d)** Honours, research, MD and DMD are refused.
+- **(e)** A domestic-only line is never used.
+
+**Value:** up to 234 Sydney Semester 2 / August 2027 deadlines. Reusable for any university that publishes relative closing rules.
+
+### 3. Engine-FeeScheduleSplitBlock
+**Defect (releases 27–28):** the fee-list reader refuses `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED` when the document-level year and audience lines are separate from each course block.
+
+**Required change:** a generic configured layout where:
+- the document's own title line and audience line prove year and international audience once for the whole document;
+- each course block is delimited by a printed CRICOS code and closed by the next code or a configured end marker;
+- each block yields exactly one configured fee line (e.g. "{year} annual tuition fee").
+
+Refuse a block with zero or more than one fee line, a different year, or an intervening course heading. Totals and unit rows are excluded.
+
+**Acceptance on the PDF originals:**
+
+| Evidence | Sha256 | Expected |
+|---|---|---|
+| BFA `242b5be5` | `13f9f991356a81931bfe64a5aa071a87da6973c1a5c0be363ec467ce49aecc08` | 6 codes; 083698G and 083699F at AUD 41,880 |
+| MFA `0b63a8e4` | `c5aac58a2cc9612eac2df4a1805f77c94b48a017bfba0f422ede06201c57def9` | 2 codes; 113111J at AUD 55,920 |
+
+Also: the "estimated total course fee" lines are refused, and an existing value is never overwritten.
+
+**After each fix is live:** S1-Build reports the release record. COORD then:
+1. sets the provider rule rows (configuration, RULE 0 §2);
+2. qualifies independently, or PC does for COORD-authored rules;
+3. lets UniAdmit admit on the normal tick and verifies receipts, Website and Zoho.
+
+Finished: 19 Dec 2026, 09:14:45 AEDT
