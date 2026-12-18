@@ -1,3 +1,5 @@
+- **19 Dec 2026, s2054 (Pilot #2359):** MAINT-05 (PC-V743-ACCEPT-0023): the release check lists large_jobs_not_compared per field and build (jobs over d74.proof_chunk_pages that carry candidate proofs and are never compared).
+
 - **19 Dec 2026, s2053 (Pilot #2358):** MAINT-08 (PC-V743-ACCEPT-0023): a field-filtered Configuration Review row is selectable only when the same-scope all-fields review lists that exact draft with the row's field; an empty, incomplete or mismatched all-fields response selects nothing.
 
 - **19 Dec 2026, s2052 (Pilot #2357):** MAINT-05: both comparison ticks take only jobs read on the field's active module mapping (the proof source's mapping_not_active test), so a job like Curtin e03e8b98 (mapping v28, active v35) no longer counts toward equivalence.
