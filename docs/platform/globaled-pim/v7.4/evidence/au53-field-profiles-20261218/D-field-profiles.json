@@ -1,0 +1,33 @@
+{
+  "mode": "review only, not a live setting or write allow-list",
+  "authority": "PC-V743-TERM-01",
+  "protected": [
+    "Require approved host, evidence ID and hash, international view and one offering with year, campus, stream and variant. Exclude conflicting, unlisted, paused, locked and already filled keys.",
+    "Calendar evidence must be independently applicable. Reject missing, repeated, malformed or conflicting target rows. Never transfer a date between terms or courses. Re-evaluate expiry at commit.",
+    "Use the effective field's qualified Extraction and Acceptance Rules together. Recheck current versions before write. Keep unaffected siblings moving."
+  ],
+  "profiles": [
+    {
+      "provider": "00003G",
+      "scope": "international course intake table",
+      "row": "Intake {term} Application Closing Date {close} Trimester Start Date {start}",
+      "date": "D Month YYYY",
+      "marker": "*Early closing date",
+      "accept": "Exact active term AND printed start. Require marker footnote if starred. Exclude Not offered. Keep 3 missing controls held."
+    },
+    {
+      "provider": "00120C",
+      "scope": "Application deadline",
+      "row": "{term} {year}: {ordinal_day} {month} {deadline_year} ({time_zone_clause})",
+      "accept": "Match actual course term and independent approved calendar to one active start. Preserve date and time context. Reject curriculum rows, invalid ordinals and term exclusions. Resolve each stored hash by evidence ID. Never assume ordered lists. Hold expired dates until publication approved."
+    },
+    {
+      "provider": "01032F",
+      "scope": "Commencement",
+      "split": ";",
+      "calendar": "{term} ({alias}) {start} {end}",
+      "date": "DD/MM/YYYY",
+      "accept": "Require explicit course term and matching official calendar term and alias. Only matching course CRICOS and independently confirmed campus, stream, year and international applicability. Reject invalid or wrong-year dates. No default expansion. Keep 104 no-term, 7 mismatched codes and 2 non-semester courses excluded."
+    }
+  ]
+}
