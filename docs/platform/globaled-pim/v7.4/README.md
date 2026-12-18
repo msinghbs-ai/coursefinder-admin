@@ -17,6 +17,8 @@ The Platform Admin approved S1-Build to implement, merge and deploy **Engine-Rea
 | SS-Programme-Control | Independently review COORD-authored drafts, exceptions, regression results and delivered gains. Record acceptance once per head. |
 | Platform Admin | Decide protected changes and new authority once per bounded cohort. Review excluded scopes separately. |
 
+See [Field configuration and ownership](FIELD-CONFIGURATION.md) for the ten field profiles. COORD-S1 owns Extraction rules and Acceptance rules through UniFinder. Protected checks remain mandatory. Drafting, independent qualification and activation are distinct responsibilities.
+
 ## One maintenance cycle
 
 1. **Find changes.** Join the 53 fixed CRICOS identities to current active provider IDs. Flag non-unique or missing matches without substituting other providers. Derive fields from the existing module registry. Reconcile active, inactive, missing, inapplicable and unqualified fields. Use the provider board only for membership. Ignore historical counts and staffing. No provider-specific production branches.
