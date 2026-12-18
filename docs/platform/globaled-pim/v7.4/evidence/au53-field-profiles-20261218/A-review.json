@@ -1,0 +1,177 @@
+{
+  "status": "OFFLINE_DRAFT_ONLY",
+  "author": "SS-Programme-Control",
+  "reviewer": "COORD-S1",
+  "scope": "2027. No activation or admission permission. Recheck live rules, module and gate provenance and independently test all siblings before applying. Only an authorised operator can activate through existing services.",
+  "profiles": [
+    {
+      "code": "00279B",
+      "field": "provider_tuition",
+      "provider_id": "fac03540-a412-4c76-a5ab-cd338d7760db",
+      "rules": {
+        "key": "fees.first_year_patterns",
+        "operation": "review additive provider fragment preserving inherited rules",
+        "fragment": "international[[:space:]]+students[[:space:]]+(-[[:space:]]+)?estimated[[:space:]]+1st[[:space:]]+year[[:space:]]+indicative[[:space:]]+fee",
+        "basis": "first_year",
+        "extract": "Match a single line. Read the explicitly associated AUD amount in either order. Collapse identical repetitions only.",
+        "accept": "Require separate target-year tuition proof, exact course and international offering. Preserve indicative status. No annualisation. The fragment proves wording only.",
+        "negative": "Domestic fee paying, Commonwealth supported, conflicting amounts, no proven 2027 fee year. New in 2027 elsewhere does not qualify.",
+        "observed": "Two label hits per page on 3/3. Inherited first-year fragment 0. No domestic or Commonwealth lines matched. No active fees pointer in v3."
+      },
+      "samples": [
+        {
+          "course": "0075f074-9c7e-434e-a5bd-94fc87d21464",
+          "evidence": "28499737-1a82-41c2-b600-5de59276551b",
+          "sha256": "6e866e12a581ddf10e34a2718595f7ff8f4c7aa0a2be91c753853136fee1b2f1",
+          "comparison": {
+            "code": "00279B",
+            "id": "28499737-1a82-41c2-b600-5de59276551b",
+            "fee_hits": 2,
+            "bad": 0,
+            "base_hits": 0,
+            "term": false,
+            "about": true
+          }
+        },
+        {
+          "course": "0208b0ca-6ec7-48c2-bac4-c3aa8577781e",
+          "evidence": "c58bcc44-15a9-4932-aa60-0cb84ff3c5fb",
+          "sha256": "dfbabcbc2aa65895859425acc0541b99d41853233e0b2c509c8faf8a9c93364c",
+          "comparison": {
+            "code": "00279B",
+            "id": "c58bcc44-15a9-4932-aa60-0cb84ff3c5fb",
+            "fee_hits": 2,
+            "bad": 0,
+            "base_hits": 0,
+            "term": false,
+            "about": true
+          }
+        },
+        {
+          "course": "02272fa7-b062-40dd-bb1e-d284f5e41763",
+          "evidence": "01a28224-f34d-43c2-9f8c-e1ba0a697063",
+          "sha256": "529970dc7be36f9412b1d9ebf3a209fe4675be1361bf4bfdf85edf680bca84c5",
+          "comparison": {
+            "code": "00279B",
+            "id": "01a28224-f34d-43c2-9f8c-e1ba0a697063",
+            "fee_hits": 2,
+            "bad": 0,
+            "base_hits": 0,
+            "term": false,
+            "about": true
+          }
+        }
+      ]
+    },
+    {
+      "code": "01032F",
+      "field": "intakes",
+      "provider_id": "dce54a01-39c1-4bdf-877d-b67da3afc81e",
+      "rules": {
+        "extract": "Under the exact Commencement heading, split the next line on semicolons into trimmed Semester 1 or Semester 2 terms. Stop at next heading.",
+        "accept": "Each printed term requires an independently approved calendar start for that exact year, campus, international course and stream. Check exclusions before matching.",
+        "negative": "A semester number alone cannot create a date. Hold course guide without section, closed applications or unmatched campus.",
+        "observed": "2/3 printed heading with semester. Remaining example lacks that match. Verify supported field mapping and calendar before change."
+      },
+      "samples": [
+        {
+          "course": "00a567d3-e1a5-49b1-990a-953001a34926",
+          "evidence": "3c40f264-0add-4697-a546-776b3112929a",
+          "sha256": "3c9f7539df71ab26a8539cf746b30014752b8b1a5deded353391c976bab66342",
+          "comparison": {
+            "code": "01032F",
+            "id": "3c40f264-0add-4697-a546-776b3112929a",
+            "fee_hits": 0,
+            "bad": 0,
+            "base_hits": 0,
+            "term": true,
+            "about": false
+          }
+        },
+        {
+          "course": "02b7510d-c2f2-4ffd-a08a-a3b29b76924a",
+          "evidence": "bab1ad84-dcb6-4f1b-8656-341535f9e7c4",
+          "sha256": "a6a464f21efcd341d381bda19000d45e24ca5d568df90f9406137a3aaada3d34",
+          "comparison": {
+            "code": "01032F",
+            "id": "bab1ad84-dcb6-4f1b-8656-341535f9e7c4",
+            "fee_hits": 0,
+            "bad": 0,
+            "base_hits": 0,
+            "term": false,
+            "about": false
+          }
+        },
+        {
+          "course": "02c8ac53-2a2f-41c7-b799-b4d88a721da1",
+          "evidence": "1ae4a45d-5240-465f-888e-f6cba82bb28b",
+          "sha256": "69c91def7292afd365a6dccee8f63435f0012537aa1c80557e11047bebefdb18",
+          "comparison": {
+            "code": "01032F",
+            "id": "1ae4a45d-5240-465f-888e-f6cba82bb28b",
+            "fee_hits": 0,
+            "bad": 0,
+            "base_hits": 0,
+            "term": true,
+            "about": false
+          }
+        }
+      ]
+    },
+    {
+      "code": "02948J",
+      "field": "description",
+      "provider_id": "11e427cd-da7a-4f6f-b18a-99426b4d3b25",
+      "rules": {
+        "extract": "Within the course body select the first substantive overview paragraph immediately after About this course. End at next heading or Entry Requirements, whichever comes first.",
+        "accept": "Verify unique course, title, language and variant. Require descriptive prose and authorised preview and publication route.",
+        "negative": "Hold navigation, sibling headings, entry requirements, ambiguous variant and missing boundaries. Never bypass preview.",
+        "observed": "3/3 contain the heading before Entry Requirements. Heading detection only. Verify supported selector before change."
+      },
+      "samples": [
+        {
+          "course": "3f5e889c-413a-4c63-a278-ebf545584ff0",
+          "evidence": "1b1ce3be-2be4-435e-a50e-74391e918b21",
+          "sha256": "c4ed8273d0603c234f210bdfc37338a59b7e3879bb6d67d1203b91b3f3bc0c63",
+          "comparison": {
+            "code": "02948J",
+            "id": "1b1ce3be-2be4-435e-a50e-74391e918b21",
+            "fee_hits": 0,
+            "bad": 0,
+            "base_hits": 0,
+            "term": false,
+            "about": true
+          }
+        },
+        {
+          "course": "45fbc6d8-20c4-4679-bfe0-977ba0942a96",
+          "evidence": "387f811a-040b-48ba-9b3c-da889ef961eb",
+          "sha256": "ae7465f8866418f7b9a6795d06f805a73f539c0dce046cd2e4ff86335dc944be",
+          "comparison": {
+            "code": "02948J",
+            "id": "387f811a-040b-48ba-9b3c-da889ef961eb",
+            "fee_hits": 0,
+            "bad": 0,
+            "base_hits": 0,
+            "term": false,
+            "about": true
+          }
+        },
+        {
+          "course": "51533051-4ea1-469a-8209-ca63f4c284b8",
+          "evidence": "d2d7b260-10c3-428f-bca6-9b1443029ab2",
+          "sha256": "c095097b8452385bb80f2c58c0b4d7e83950c42ee878716b3d155cf84dc160a4",
+          "comparison": {
+            "code": "02948J",
+            "id": "d2d7b260-10c3-428f-bca6-9b1443029ab2",
+            "fee_hits": 0,
+            "bad": 0,
+            "base_hits": 0,
+            "term": false,
+            "about": true
+          }
+        }
+      ]
+    }
+  ]
+}
