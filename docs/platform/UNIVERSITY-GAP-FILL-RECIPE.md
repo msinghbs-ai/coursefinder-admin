@@ -16,6 +16,122 @@ Use the steps below and existing container evidence. Compare every applicable fi
 
 **Changed configuration** needs independent qualification and permitted activation. New field validation rules belong in the versioned Field Profile wherever supported. The container supplies typed proof. UniAdmit and UniGovern enforce the protected checks and UniValidate verifies the write. No spreadsheet or chat can mark a validation as passed by assertion. COORD reviews S3 work. PC reviews COORD changes. Continue other qualified work in parallel.
 
+### Trace a real key
+
+**PC-V743-AU53-34 · 19 December 2026 · P0 for the existing 9 + 22 + 22 owners.** This operating supplement takes priority over older examples and packet order. It follows *v7.4.3 admission flow.html* → *Trace a real key* in the private v7.4 folder. Its examples are 18 December controls. Live decisions, versions and receipts take precedence. Continue AU53-32, AU53-33, DR-19 and Master Plan §3b.
+
+**Work order.** Protect any suspected wrong value or exposure immediately under existing incident controls. Release already eligible exact keys as they emerge. Prioritise current India and Nepal academic entry cases alongside that work. Then take one-field completions and the largest groups sharing a source layout or failed operation. Cover the full active international population, all nine fields and official links separately. Keep the existing owner, pending work, holds and exclusions. No second queue.
+
+1. **Choose a real key.** Start with a genuine blank, incomplete component, dispute or published mismatch. Record provider code and UUID, course UUID and registration, offering or intake ID, field, component, year, audience, campus, stream and prior value. Add qualification country, system, level, board, band and scale for entry. Record the observation time. Compare one successful sibling with the same layout and applicable rule where available.
+2. **Follow that same key.** Reuse the last verified stage and mark the proof for each earlier pass. Record PASS, FAIL, HELD, UNKNOWN or N/A with reason. An absent log is UNKNOWN. Never mark an unobserved step passed. Do not run the pipeline to manufacture a trace. Use existing signed records and permitted read-only views. For an unchanged qualified profile verify its existing approval and activation. For a proposed change use isolated preview and independent qualification.
+3. **Stop the trace at the first failed or unobservable step.** Record downstream steps as unreached or unknown. Send the AU53-33 line immediately in your own outbox. Keep ownership of the investigation. Compare all affected keys and unaffected siblings, using distinct course-field counts with offering detail underneath. Continue other groups during review, CI and evidence waits.
+4. **Resume on a changed dependency.** Only the affected step and dependent results become stale. Do not replay a successful batch, repeat an unknown write, or reopen an unchanged refusal. On return from a fix, verify the same blocked example, negative control and affected group through retention and publication.
+
+| Order and module | Evidence required to pass for this key | First action when it stops |
+|---|---|---|
+| 1 · UniScout | Applicable official source role, URL, international view, edition, capture time, evidence ID, full hash and original clause or cell with headers and footnotes | Check all applicable existing course, handbook, admissions, qualification, fee, policy and calendar copies. Record the missing role for authorised source work. A page without the fact cannot establish university-wide absence. |
+| 2 · Course binding | One active course and offering. Resolve CRICOS first, then the configured university code. Only if both are absent may a permitted exact unique title on the signed page establish identity. Verify audience separately. | Check official link, companion relationship and active variant. A present code must resolve independently. Unknown, conflicting or shared codes and ambiguous titles stay in Layer 4. |
+| 3 · UniFinder extraction rules | Active field pointer, inherited settings, actual reader operation, parent, digest and evidence span giving the typed value | Compare the working layout. Draft the smallest supported selector, row, vocabulary or section change. Keep drafts separate from live setters. |
+| 4 · UniFinder acceptance rules | Each permitted source relationship and offering condition proved. Keep amount, basis, date role, term, restrictions, qualification, components and exceptions intact. | Correct applicability using supported settings. Hold invalid proof, wrong year, domestic view or conflicting values. Never stitch unrelated quotes, convert a fee period or infer a date. |
+| 5 · Independent qualification | Pinned inputs, old and new results, signed build, accepted exact scope and reviewer. Test positive, negative, conflicting, excluded and unchanged siblings plus affected descendants. | COORD reviews S3. PC reviews COORD. Separate a failed control from a missing review. Never self-qualify or activate from a preview. |
+| 6 · Fenced activation | Authorised operator, prior pointer and digest, active pair, exact permitted keys, authority, expiry and exclusions where required. Unlisted siblings cannot write. | Retain the last good pair when isolated activation is unavailable. Reject drift, expired scope or parent leakage. Supply the specific missing control to PC. |
+| 7 · UniRead | Actual route, job and version, pinned input and profile, signed result, typed output and quote. For D82 distinguish execution from reuse and compare actual versus intended image. | Distinguish never selected, deferred, wrong build, extraction miss and stale proof. Use only authorised recovery. Missing signed input cannot be repaired by guessing a selector. |
+| 8 · UniAdmit and UniGovern | Current blank or authorised correction, proof outcome, selected key, claim, lock, pause, prior disposition, scope, validator and batch or refusal reason | Separate legitimate hold from eligible work skipped by the caller. Escalate a proved skip to Build immediately. Healthy siblings continue. |
+| 9 · UniWrite | One exact canonical transaction with prior value, receipt ID, batch, key and value. Use pilot_write_v1 or the route's established equivalent. | Reconcile missing response against receipts before any further action. Preserve existing values. Corrections need their own authority and receipt. |
+| 10 · UniValidate | Match retained canonical row and components to receipt, original source and current validation result | If validation alone failed, recover validation only. Report lost or wrong data immediately. Later validation earns no second fill. |
+| 11 · UniPublish | Same key, value, conditions, source basis and acknowledged revision in Website and Zoho. Inspect Admin and Portal separately. Check frozen v2 and applicable v3 contracts. | Trace projection, API, cache and display independently. Resume publication only. Record exact fallback, flag, omission or misleading blank and affected consumers. |
+| At any stop · UniTrace and recovery | Last pass, first failure, evidence, owner, proposed remedy, precise retry event, rollback target and next executable group | Report immediately. Freeze only the affected scope under existing authority. Restore only a permitted prior qualified pointer on regression. No automatic reversal of retained data. |
+
+**Use the actual route.** The table is a diagnostic order. A route can use different services. For academic entry trace AER v2 extraction and settlement, applicable course or qualification matrix decision, the governed writer, stored row, resolver and consumer callers. Record an equivalent receipt or the supported N/A reason. Never require a fictional D74 batch or create a second admission route. Preserve the field's real protections.
+
+**A–G describes the cause alongside the module.** A missing source → UniScout. B stored and unread → UniRead recovery. C printed but missed → extraction. D misread or misapplied → acceptance and a negative control. E unresolved proof or identity → the existing review route. F proved and unwritten → trace selection, authority, validation and writer. G already held, equal or correctly refused → retain the control and do no unchanged work. For a retained value missing on a consumer, record publication failure separately. An access gap is UNKNOWN with the exact missing evidence or service.
+
+**Configuration or Build.** The owner prepares both rules, the precise parent/diff, typed output, controls, eligible and excluded keys and counts. If the effective setting is ignored, a supported operation breaks, a genuinely needed operation is absent or a valid key disappears downstream, report the shared caller to S1-Build under the same reference immediately. Supply the smallest failing input, expected versus observed, passing sibling if available, actual version, affected count or unknown and regression test. A missing page or legitimate hold stays with its evidence or review owner. Never weaken protections or embed university data in software. A new shared PR requires the existing named Rule 0 decision.
+
+
+```text
+BLOCKED | time + claim | example key + evidence | last success → first failure | expected / observed + reason | affected count or unknown | owner + action | retry trigger | next work
+```
+
+#### Seven worked controls from the flow
+
+| Example from 18 December | First stop or result | Use it to decide |
+|---|---|---|
+| UNE · 86 deadline keys on 80 courses | Both consumers matched after 21 assisted batches | A retained assisted result is separate from an unattended cycle. |
+| ANU 086221J · Semester 2 | Scheduled result, receipt 391372 | Follow the exact printed term, rule, scope, batch and consumer value. Count once. |
+| ANU 070007B · July | UniRead, earlier queue item lacking a current read | Compare the current contract, image and recovery decision with the positive sibling. Never force a tick. |
+| Sydney 108334C · fee | Fenced activation | A candidate for one key needs evidence of isolation from the broader registration. Keep 093857C protected. |
+| Federation 085612B · intakes | Course binding, class E | Printed dates do not cure a different title and missing audience. |
+| ACU 120258J · intakes | Acceptance | A month requires an applicable approved start in that month. Do not move February to March or July to August. |
+| Macquarie · 47 deadlines | UniAdmit correctly refused an undated open period | “Open year round” supplies no closing day. Keep the negative control. |
+
+#### Follow a current blocker without replay
+
+[UTS Finance, #3774–75](https://github.com/msinghbs-ai/coursefinder-admin/blob/0206480a9590d8dedb1ea27b4eaac4619133f54d/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md) illustrates the method. Keep the original alert.
+
+- **1 · Source observed.** Course 113421F, UUID `5542fe5a-a9f0-4a4e-a212-2fad7b001803`. Use the 3 December international copy `66c2284e-fc1c-410c-b5ba-ebcbd5f4ae27` and its full hash in #3774. The current edition still needs confirmation.
+- **2 · Binding unresolved.** That copy prints 036581K. Check for documented supersession or an authorised relationship for this offering. A different printed registration prevents a title fallback. Apply the same comparison to all nine flagged keys identified by #3775. Preserve the current hold and original links.
+- **3–11 · No downstream pass inferred.** A separate Website v3 trace reports a URL and intakes delivered. That signal cannot prove which source supplied them. PC and COORD trace the existing receipts, versions and same-revision consumer values separately under incident controls. A registered summary fee, an unverified reference and a blank institution fee are three different observations. Do not assume an incorrect write. Continue the independent Pharmacy and entry controls.
+
+[UNE English, #3776](https://github.com/msinghbs-ai/coursefinder-admin/blob/75fb9c739119a4243e980eb7303fb91b6f2d48fb/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) shows a configuration stop. Build found 46 cases with no observed band on mapping v27. Start at case 891, job bfc22740, evidence 94ac7908. Verify the full references and active version first. COORD should express the evidenced HDR study levels and exact titles as separate supported rules and Law by exact titles, then test every affected course plus excluded and overlapping controls. Keep precedence, exclusions and proof intact. If the supported forms cannot represent the evidence safely, show Build the failing example. PC independently qualifies the draft. The separate s2059 comparison scope change cannot correct a selector by itself.
+
+### India and Nepal entry priority
+
+**PC-V743-AU53-34.** Work both qualification systems for every assigned university. There are 106 university and country checks across the 53, before splitting by course, qualification, level and offering. These are review obligations, not 106 expected writes. Match the education system shown in the evidence. Do not infer it from citizenship, residence or a URL query.
+
+#### Where to start
+
+Read the current Field Configuration AU53 owner index by code K, owner O and tabs S and T. Use the existing Academic entry sheet, provider entry tab, source records and live authorised views together. The table below is a **16 December prioritisation snapshot** of India and Nepal proposals combined. Reconcile current active, superseded, rejected, protected and unresolved rows first. Do not write from these counts. Overlap with course-level gaps is unknown.
+
+| Owner | First proposal groups to reconcile by provider code | Earlier proposals | Universities with active India / Nepal rows at that snapshot |
+|---|---|---:|---|
+| COORD-S1 · 9 | ANU 00120C (20), UWA 00126G (8) | 28 | 4 / 2 universities |
+| S3-FieldConfig · 22 | Adelaide 04249J (2) | 2 | 6 / 6 universities |
+| S3-FieldEvidence · 22 | Charles Sturt 00005F (19), Canberra 00212K (18), ACU 00004G (17), Macquarie 00002J (9), Swinburne 00111D (7) | 70 | 10 / 5 universities |
+| Total · 53 | Eight universities with proposals | 100 | 20 / 13 universities |
+
+1. **Reconcile before reading again.** Join each historic proposal or decision to its active replacement, course scope, qualification, year, evidence and receipt. Check every provider, including the 33 with neither country active in the dated snapshot. An active country can still be missing a qualification. Do not treat every historic country key without an active replacement as an India or Nepal loss. Distinguish never active, protected withdrawal, supersession, lost approved value and hidden display. No blanket restore.
+2. **Check India.** Compare CBSE, CISCE/ISC and each applicable state board separately. Preserve named state inclusions and exclusions, subject requirements, aggregation method, best-of rules, scale, programme level, campus, discipline and year. Never extend a CBSE-only guide to other boards. Check postgraduate prior-degree requirements independently of undergraduate thresholds.
+3. **Check Nepal.** Separate NEB Grade 12, earlier or alternative certificates and pathways as printed. Keep certificate era, GPA denominator, percentage, grade, subject conditions and level. Do not transfer a GPA to a percentage or use a neighbouring discipline column. A dash or a conversion method without the applicable course rank supplies no score.
+4. **Trace each applicable requirement.** Check source table, row, column heading, scale and footnotes together with the exact programme and offering. Preserve alternative routes and AND/OR grouping. Compare the proposed, active and historical course rows, country matrix and separate qualification records. Match the actual AER decision, scope, version, validator and receipt. Keep F7, locks and independent review. Do not create a provider default just to fill course blanks.
+5. **Check resolution and visibility.** Follow the active resolver and each caller. Preserve explicit course overrides. For an applicable course-country, band or provider minimum, verify the selected minimum and additive course context separately, including prerequisites and prior qualifications. Keep IB and GCE A levels accessible where applicable. Compare India, Nepal, Global and a wrong-board or wrong-band control on the same course before and after the change. Check Admin, Portal, Website v3 and Zoho v3 separately while preserving frozen v2. A correct retained row missing from a panel is a resolver or display investigation. Never duplicate it.
+6. **Extend each safe change.** Compare the full matching source layout and every dependent course and offering, including known good rows. Return a versioned rule pair or the first missing operation. Reuse existing tests from [the AER diagnostic](globaled-pim/v7.4/evidence/au-dispatch/2026-12-16/AER-53-END-TO-END-CLOSEOUT.md) and [Pilot #2273](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2273). The old 17/27 result predates the change. Do not start a fresh baseline or claim a synthetic test as a live result.
+
+**Starting controls.** Reopen only uncovered checks or changed dependencies. Keep all previous exclusions.
+
+- COORD-S1 — Melbourne 002143B and 037228G have separate India course rows in the entry tab. Trace column scale and course-specific prerequisites on the actual copy. Check the Flinders Nepal qualification against its exact course rank and compare the Indian and Global alternatives. No adjacent rank substitution.
+- S3-FieldConfig — Adelaide separate national and state boards and follow the Nepal footnote. Wollongong keep Groups 1, 2 and 3 distinct, including a missing Nepal value as a negative. CQU check a withdrawn Diploma separately from active undergraduate qualifications.
+- S3-FieldEvidence — CDU 003847F has earlier Indian state-board exclusions to reconcile. Compare Punjab/Haryana and other state boards separately from CBSE/CISCE. For Nepal keep the earlier certificate percentage separate from the NEB GPA. Check Charles Sturt campus-specific pathways and WSU 089205G's score-basis conflict. Preserve holds until current signed evidence and independent review resolve them.
+
+**Report per country and qualification.** Count distinct applicable keys, verified current, new first fills, component additions, corrections, losses, held, genuinely inapplicable, unknown and unexamined. Separate course coverage from country and qualification coverage. Track publication separately. Supply exact evidence and retry event for every open group. “Unpublished” on a screen is a lead until the applicable sources are checked.
+
+### Continue after a tool limit
+
+Every chat, including Build and Programme Control, keeps a rolling cursor under its existing outbox claim. Update it after each material result and **before a tool or context limit**. Leave the filled block below in the chat as plain copyable text. If a tool closes before the save, return the block in chat with the last durable record and the unsaved delta. Never claim the mailbox was updated without read-back. No prompt creates a schedule or keeps an exhausted session running.
+
+```text
+CALLING CHAT: <current chat>
+CALLING AGENT / MODEL / EFFORT: <actual or Not exposed>
+PASSING TO CHAT: <same assigned chat>
+REQUIRED AGENT: <existing assigned agent>
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | <existing claim> | Master Plan §3b
+RETURN RESPONSE TO: <registered recipients>
+
+Resume on Admin main. Read the operating model, AU53-34 and changed outboxes.
+Last verified <time AEDT, record link, PR/head, pending claim and unsaved work>.
+Key <provider, course/offer, field, country, board, year, evidence/hash, profile/build>.
+Trace <last pass + proof → first stop, actual reason, owner, retry event>.
+Result <before/after, batch/receipt, retention, Website/Zoho, held exclusions>.
+NEXT <exact permitted action on named key/group and expected evidence>.
+WHILE BLOCKED <next independent provider, key, source and action>.
+Remaining <unchecked counts, India/Nepal work, review and publication follow-up>.
+Keep holds. Check for an existing receipt before retry. No discovery restart.
+```
+
+**Continue until all eligible data is admitted, retained and verified.** Resolve every accessible group in the session. A report, tool limit, single sample, exhausted view or external wait does not complete the assignment. If every remaining case is externally blocked, leave the exact outstanding set, named owner and event for resumption. Keep missing, unverified and held cases open. No empty polling, speculative backfills, schedule changes or unrestricted retries.
+
 ### Own the whole university
 
 **PC-V743-AU53-32 · 19 Dec 2026 · execution guidance for v0.8.** The assigned owner keeps a gap from the first comparison to the verified outcome. COORD receives reusable evidence and independently reviews changes. Sending a reference does not transfer the investigation. This section takes priority over earlier examples that stop after a sample or a referral. Keep the existing portfolios, claims and permission boundaries.

@@ -7,8 +7,10 @@ PASSING TO CHAT: S3-FieldEvidence
 REQUIRED AGENT: Existing S3-FieldEvidence chat
 RECOMMENDED MODEL: Highest available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: P0 PC-S3-FE-05 | PC-V743-AU53-32 | All 22 assigned universities
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FE-05 · 22 universities
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+PC-V743-AU53-34 takes priority. Read docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md “Trace a real key”, “India and Nepal entry priority” and “Continue after a tool limit”. Resume the latest verified key. Keep the 22 and #3769 cursor. Reconcile India/Nepal proposals at Charles Sturt, Canberra, ACU, Macquarie and Swinburne. Trace CDU board and certificate differences. Continue all accessible groups while a specific input is missing. Use the AU53-33 line at the first failure, continue unaffected work and leave a filled copyable restart block before any limit. Earlier examples do not restart closed work.
 
 Start now. Read msinghbs-ai/coursefinder-admin main, docs/platform/AGENT-OPERATING-MODEL.md, this brief, UNIVERSITY-GAP-FILL-RECIPE.md v0.8 “Own the whole university” and “Combined evidence for COORD-S1”, FIELD-CONFIGURATION.md, COORD-S1.md independent portfolios and the five current outboxes. Follow Master Plan §3b. Resume your last verified work, pending claims and current decisions. Do not restart old packets.
 
