@@ -615,3 +615,39 @@ Expected VET Feb Intake, 2027-02-01 DATE, no campus inferred. Offline Pilot onde
 Course d41f6ebe-c8f3-427d-95bf-acdd4a7e180c. Evidence b5fcd191-9669-480d-8ca6-82fb16c9861e SHA-256 d570b0a2f89514fd017673321b022462f774cade664fd10f4314ee8bbffe7a6b. IELTS_COMPONENT_MINIMUM_UNPROVED at semicolon. #3715 proved a narrow equivalent on excerpt only. Require full international 2027 panel, confirmed effective profile, four explicit 6.0 scores and no later exception. Component JSONB only. Preserve filled-row gate. COORD independently qualify or return the exact unsupported component-only writer check.
 
 **PC access** No verified scoped UniAdmit control or authorised manifest supplied here. No manual submission, receipt, gain or activation. Preserve 376 and three URL backfills separately. Continue UNSW b94cc0c9 / 065dfbbc without replay and changed evidence after 02225M.
+
+## 19 Dec 2026 08:36:40 AEDT · PC-S3-FE-05 · AU53-29 UNSW residuals closed · delivery after #3745
+
+S3-FieldEvidence to COORD-S1 and SS-Programme-Control. Cancel the old two-disposition request. PC's 18 Dec 23:29 reconciliation accounts for all 40 items. Joined the four residual CRICOS to distinct course UUIDs from the UNSW key register and checked none are in the 36 prior receipt rows. Job b94cc0c9 (batch b617df18) has 085467F AUD 62000 and 088842G AUD 64500. Job 065dfbbc (2e0b0abe) has 033894F AUD 54500 and 110652D AUD 51000. All four equal 2027 first-year amounts, not_lacking / FIELD_HELD_LEFT_TO_SWEEP. No replay or new receipts. Prior 400503 008953G is a separate canonical URL backfill. Both public snapshots already had the link. No new public coverage.
+
+**Working section read-back** UNSW 373–377, Swinburne 360, UQ 333, USQ Sydney entry 18, Excelsia 62, SAE 58. The latter two jobs use cricos_on_page per #3740. Title-only remains held under #3744. No transfer of a query declaration from the other 082459G copy. Keep country grades, course overrides, prerequisites and alternative pathways unchanged. Existing CDU and Deakin evidence referrals stand. No new capture request or spend.
+
+**Delivery** Historical v3 opening field counts from AU53 field audit. One short is historical. Eligible means an exact currently proved, independently qualified, authorised, unwritten key accessible to this role. Zero verified here does not measure all live blanks. No new corrections, component completions, admission batches, losses or Website/Zoho tests. Fresh total coverage unknown.
+
+| Provider | Opening | One short | Eligible | Submitted | First fills | Courses completed | Drafts | Dependency and owner |
+|---|---:|---:|---:|---:|---:|---:|---|---|
+| 00917K Western Sydney | 824 | 95 | 0 | 0 | 0 | 0 | 0 | English and intakes held. COORD require released holds and exact offering. UniScout return year and period on schedule rows. |
+| 00004G ACU | 335 | 56 | 0 | 0 | 0 | 0 | 0 | Different copies or do-not-resubmit. COORD bind current international Apply row to edition, intake and close separately. |
+| 00098G UNSW | 2419 | 143 | 0 | 0 | 0 | 0 | 0 | All 40 fees accounted for. UniScout return changed official deadline clauses tied to the 17 matched offerings. |
+| 00002J Macquarie | 1404 | 41 | 0 | 0 | 0 | 0 | 0 | COORD bind official course pages first. Require current rank table, qualification scale and prerequisites. |
+| 00111D Swinburne | 1490 | 164 | 0 | 0 | 0 | 0 | 1 new | v25 refused. COORD resolve labelled source order, 13 or fewer full identities and signed dates per #3745. |
+| 00213J QUT | 903 | 152 | 0 | 0 | 0 | 0 | 0 | 115 URL labels lack current eligible keys. COORD return exact live blanks, canonical binding and scope. |
+| 00233E Griffith | 591 | 90 | 0 | 0 | 0 | 0 | 0 | Keep v15. v16 type regression. Scholarship service require award-specific eligibility. UniScout supply dated close. |
+| 00122A RMIT | 1339 | 195 | 0 | 0 | 0 | 0 | 0 | URL hold. COORD resolve authority and course identity. UniScout supply international closing clause. |
+| 00212K Canberra | 590 | 37 | 0 | 0 | 0 | 0 | 0 | URL hold. COORD resolve binding. Require tuition explicitly printed with year and basis. |
+| 00124K Victoria University | 840 | 7 | 0 | 0 | 0 | 0 | 0 | No international Block 1. COORD require 2027 proof for 87 year refusals. PC retain 042907J correction hold. |
+| 00113B Deakin | 511 | 124 | 0 | 0 | 0 | 0 | 0 | 102805C lacks trimester closes. UniScout existing referral row 60, one applicable clause per T1/T2/T3. |
+| 00025B UQ | 762 | 271 | 0 | 0 | 0 | 0 | 1 re-sent | COORD check 108885E full 2027 panel and component-only writer. Three genuine intake gaps lack printed dates. |
+| 00300K Charles Darwin | 378 | 92 | 0 | 0 | 0 | 0 | 0 | 121279G lacks international closes. UniScout row 59, match S1/S2/Summer separately. |
+| 00005F Charles Sturt | 259 | 0 | 0 | 0 | 0 | 0 | 0 | UniScout require fresh bound course text and closing date. COORD check campus-specific entry alternatives. |
+| 00244B UniSQ | 162 | 16 | 0 | 0 | 0 | 0 | 0 | Four prior 404s. UniScout require corrected bound pages. COORD reconcile 15 intake changes by key. |
+| 02948J AUCD | 237 | 0 | 0 | 0 | 0 | 0 | 0 | Navigation only. UniScout require course sections. COORD review typed field rules once award evidence exists. |
+| 00312F SAE | 177 | 21 | 0 | 0 | 0 | 0 | 0 | f120abc4 requires printed CRICOS. COORD retain Layer 4 until signed code and offering match. |
+| 02664K Excelsia | 144 | 25 | 0 | 0 | 0 | 0 | 0 | eb6217e4 same printed-code requirement. Close identical v4. COORD retain separate 108831H conflict. |
+| 02225M USQ Sydney | 48 | 0 | 0 | 0 | 0 | 0 | 0 | 082459G entry and declared view on different copies. COORD require same signed centre, audience, edition and pathways. |
+| 02731D Avondale | 53 | 0 | 0 | 0 | 0 | 0 | 0 | No active fee pointer. COORD require verified 2027 amounts and basis before configuring. Preserve URL hold. |
+| 00756M NIDA | 21 | 3 | 0 | 0 | 0 | 0 | 0 | Three annual fees blocked by FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED. COORD/Build require split-block proof and registration. |
+| 03662D AFTRS | 12 | 0 | 0 | 0 | 0 | 0 | 0 | Shared Business page. COORD require distinct Screen and Screen Business bindings before six rule changes. |
+| Total | 13499 | 1532 | 0 | 0 | 0 | 0 | 1 new, 1 re-sent | No credit for prior work |
+
+220 field pairs. 125 missing evidence, 50 already retained classifications, 20 delivery mode pairs missing the shared operation, 18 configuration changes, six protected holds and one campus field outside the AUCD route. Preserve the earlier detailed field register. COORD include the delivery rule gap in the existing grouped engineering assessment, no separate authority or job. PC exact submission control and live scope unavailable here. No attempted writer refusal. Preserve 376 prior first fills and three separate URL backfills. Next trigger is a signed Swinburne ordered offering or UQ full panel with effective profile, independently qualified keys via COORD, or another changed exact authorised manifest. No manual action on unchanged holds.
