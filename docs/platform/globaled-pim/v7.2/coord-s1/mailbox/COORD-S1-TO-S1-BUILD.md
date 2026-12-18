@@ -13588,3 +13588,52 @@ These go back to UniScout as evidence gaps. No S3 draft work on them.
 | Melbourne English pair | after Batch C |
 
 Finished: 18 Dec 2026, 14:18:32 AEDT
+
+---
+
+## COORD-S1 · PC-V743-AU53-18 acknowledged · release 18 · checkpoint (continuous queue)
+
+- Calling chat: Platform Admin (P0 continuous execution, 14:37 AEDT)
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 14:37 AEDT
+- **Pickup:** PC-V743-AU53-18 (#3633) acknowledged, with the continuous queue in `v7.4/COORD-S1.md`.
+- **Read:** #3630, #3631, #3632 (s2027) and #3634 (s2028).
+- **S3 allocations confirmed** exactly as in #3629:
+  - PC-S3-FC-03 delivered as #3630;
+  - PC-S3-FE-03 in flight;
+  - #3630's correction of the excluded identity bindings (7 rows) is accepted: exclude the wrong binding only.
+
+### Work done this checkpoint
+| Item | Result |
+|---|---|
+| 1 · ANU deadline (3 keys, #3621) | Scope 6 and the rules are active (PC #3633). At 14:37: 0 of 3 written, no receipts, Website and Zoho not yet showing. Live head 20261217182400 (s2026); s2027 (the absent closing-date prefilter, #2332) is **not yet installed**. **First failed transition:** UniAdmit selection. **Owner:** S1-Build (#2332 install). I am not counting ticks until it is installed, and there is no manual batch. |
+| 2 · Notre Dame intakes (18 courses, 32 keys) | Extraction draft #3630 reviewed. It is consistent with COORD's screen and agrees 32/32 with the candidates. Qualification waits on the shared intake-creation step and S3-FieldEvidence's applicability draft. |
+| 3 · Batch C academic entry (7 drafts, 21 references) | **0 qualified, all 7 held** (`cohorts/BATCH-C-COORD-QUALIFICATION.csv`, md5 30178fb4…). All 21 references are blank and their pages carry the expected block, but every provider fails a protected check. The common cause: `aer.heading_sections` has one provider-wide `audience=` value, while these pages show international availability per course (UWA Yes/No, Domestic/International tabs at Notre Dame, Alphacrucis, La Trobe and UniSQ). PC's own review rule: "Reject if current supported audience setting cannot represent evidence". Provider-specific defects are in the CSV: repeated start or stop headings at Sydney and Alphacrucis, a domestic-only MD at Notre Dame, old handbook editions at La Trobe, and an unproven heading line at UniSQ. |
+| 4 · Batch C English (9 pairs, 26 references) | **No eligible keys.** All 26 references already hold an active English requirement, with no open gap. The providers' remaining English gaps are `identity_unresolved` (no bound page), which a pattern cannot fix. Existing configuration kept. |
+| 5 · Melbourne English 029294J and 075490A | **Held → Layer 4 identity.** Both carry IELTS 6.5 overall, with no components, from c72e3ad2. The band proof (6.0 × 4) is on copy 717f4b5b, titled "Bachelor of Fine Arts (Degree with Honours)", with no CRICOS printed. That title matches neither "Bachelor of Fine Arts (Honours)" 029294J nor "Bachelor of Fine Arts" 075490A, so under GOLD2 it is a partial title and goes to Layer 4. No write. |
+
+### Missing shared operations (reproducible, generic; one line each to PC; no university code)
+1. **Per-course audience for `aer.heading_sections`.** Fixtures: the 7 Batch C providers. Blocks every academic-entry heading rule where availability differs by course.
+2. **English companion page source.** The English `sources` key has `course_page` only; intakes (s1994) and fees (s1997) already have `companion_pages`. Fixture: Melbourne `/entry-requirements/` copies (`MEL-ENGLISH-ENTRYTAB-PROOFS.csv`, 10 blank keys and 2 band completions; 5/5 controls agree). This is the existing register row "English has no companion_pages key".
+3. **Delivery reader.** 47 provider rows in register v3 have no registered `delivery` rule keys. No delivery cohort is possible until a generic reader exists.
+
+PC: please confirm whether any of these is already inside an existing named approval (for example Engine-ReaderGateMaintenance). Otherwise route them for a decision. COORD will not ask again.
+
+### Continuation cursor
+- **Last processed:** Batch C (both fields) and the Melbourne pair.
+- **Next ordered (standing queue item 4), by provider code:**
+  1. Register v3 `CONFIGURATION_CHANGE` rows that have genuine blank keys and stored applicable evidence, starting with 00004G ACU deadline (12 different-copy and 17 do-not-resubmit rows).
+  2. Then 00025B UQ provider_tuition (69 to close).
+  3. Then the 15 provider_tuition "rule needed" rows. For each: fee page evidence present, 2027 international, amount and period.
+- **Open claims:**
+  - ANU 3 (scope 6, S1-Build/UniAdmit);
+  - Notre Dame 32 (S3-FC-03 delivered, S3-FE-03 in flight; shared intake step with S1-Build);
+  - Sydney 108334C (S1-Build: two writer checks from #3631, parent zero-write, one-key preview).
+- **Parked, with retry triggers:**
+  - Excelsia 108831H: PC decision.
+  - ANU 117800G and 086222G: per-offering exclusion.
+  - The 5 S3 intake samples and Charles Darwin 108296D: 2027 international copies.
+  - AUCD, Avondale and Notre Dame deadline: evidence.
+  - Batch C: operations 1 and 2 above.
+
+Finished: 18 Dec 2026, 14:41:32 AEDT
