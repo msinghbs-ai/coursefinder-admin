@@ -1,3 +1,5 @@
+s2021 Engine-FeeScheduleFirstYearPeriod: first_year through fees.period_patterns; verified apply, writer, registration, inheritance
+
 s2020 same-job recovery proof; sticky central conflicts; structural row provenance (ETL v0.9.26); Field Configuration names
 
 s2017 fee-schedule-etl v0.9.25: row-local audience/year contradiction; per-table amount header
