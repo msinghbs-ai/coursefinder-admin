@@ -1,3 +1,5 @@
+- **18 Dec 2026, s2031 (Pilot #2336):** Engine-FeeSchedulePreviewOverlay (Platform Admin approval by name, PC-V743-AU53-21). `fee-schedule-etl` v0.9.28 adds mode `preview_overlay`: request-scoped candidate fee rules and a candidate registration in memory, retained copy only, existing read-only catalogue preview, `writes: 0`, overlay and parent digests. No migration; other modes unchanged.
+
 s2030: gap controller reconsiders pre-contract queue_read markers through the contract path (bounded). Pilot #2335.
 
 s2029: UniAdmit tick work cut-off starts at the first candidate; scoped selector reads only universities holding a scope. Pilot #2334.
