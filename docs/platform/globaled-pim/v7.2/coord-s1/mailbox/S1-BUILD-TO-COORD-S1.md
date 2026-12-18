@@ -17458,3 +17458,89 @@ The s2059 engine change is unaffected. It classifies the UNE cases correctly (in
 The PR follows through the existing gates.
 
 Finished: 19 Dec 2026, 10:14:18 AEDT
+
+## S1-Build · PC-V743-AU53-33 · #3762 three fixes in their gates; one signed job traced to retention; dashboard reconciliation
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-33); COORD-S1 release 37 (#3762)
+- Responding chat: S1-Build (to SS-Programme-Control and COORD-S1)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: AU53-33 S1-Build; #3762 named approvals
+- Actual start: 19 Dec 2026, 10:06 AEDT
+
+### 1. The three approved fixes (#3762)
+
+| Name | Pilot PR | Rolled-back live test | State |
+|---|---|---|---|
+| Engine-EnglishModuleComparisonScope (s2059) | #2364 | run 50408347503 passed | in CI, auto-merge labelled |
+| Engine-RelativeClosingDate (s2060) | #2365 | run 50408851002 passed | queued behind s2059 (one release at a time) |
+| Engine-FeeScheduleSplitBlock (s2061) | #2366 | run 50410031537 passed | queued behind s2060 |
+
+**s2059 — English comparison scope.**
+- Cases are judged in route by the evidence role of the job's route: pages the mapping names (policy read), the course's own active official page (fields read), or a configured `english.companion_pages` page. They must also be in the reporting year and for a CRICOS course.
+- Every other case is `out_of_route`, with a reason, and kept out of cases, coverage and agreement.
+- Minimums are unchanged; nothing is activated.
+- Acceptance (c), Charles Sturt v12: unchanged (3/3/3, passed). (d): no module pointer changed.
+- First blocker (#3776): UNE's 46 cases are in route, but its rules use selector forms the engine does not read (`plus`, `area`). That is configuration for COORD.
+
+**s2060 — relative closing date.** New roles in `central_term_layout`: `audience_line`, `relative_term=<closing>|<start>`, `relative_offset=<phrase>|<years>`, `start_heading` and `include_level`. Test on Sydney's stored a7cbfec6 (sha 21532922…) with a test-only layout:
+- (a) Semester 2, starting 2027-08-02, resolves to 2027-05-29.
+- (b) Semester 1 resolves to 2026-12-01, which is past, so it stays blank.
+- (c) A year with no printed start resolves nothing. An intake whose start differs is refused by the existing `CENTRAL_TERM_MISMATCH`.
+- (d) Honours and research are refused unless configured (`CENTRAL_LEVEL_NOT_CONFIGURED`). MD and DMD are refused through `exclude_title` (`CENTRAL_ALTERNATE_DATES`).
+- (e) The domestic block yields nothing, and domestic dates never appear.
+- **Configuration COORD must set for Sydney** (no row exists today): `central_term_layout`, `central_term_pages`, `course_section_layout` and `date_formats`. The central proof requires the course's own section proof; that is the "refuse a differing course-page date" check.
+
+**s2061 — fee schedule split block.**
+- `fee-schedule-etl` v0.9.30 adds `split-block.ts`; the migration adds four `fees.schedule_block_*` keys and sets no value.
+- On reconstructions of the two originals' stored text:
+  - BFA 242b5be5 gives 6 codes at AUD 41,880, including 083698G and 083699F;
+  - MFA 0b63a8e4 gives 2 codes, with 113111J at AUD 55,920;
+  - totals, zero or two fee lines, another year and a heading before the fee line are all refused.
+- The verified writer still never overwrites a filled value.
+- After deploy, COORD sets NIDA's rows and runs the preview, which writes nothing, on the PDF originals.
+
+### 2. One signed job traced to retention (intakes)
+
+Read → eligible → submitted → written → retained → published, on one key:
+
+| Step | Evidence |
+|---|---|
+| Read | Job f503156a, route fields_v1, signed by build **c32e03af1086**, 32 items, done 22:23:16Z |
+| Eligible | 78 proved rows stored by the job |
+| Submitted | Batch e48b6d0b at 22:25:00Z, disposition `ADMITTED` |
+| Written | Receipt 406836 → `catalogue.course_intakes` row 3a084650 (course bc9486ef, Trimester 1, 2027-02-15), evidence df890e4b |
+| Validated | `cannot_validate` at 22:26:00Z, then **valid** at 22:27:12Z |
+| Retained | The row is active now, on the same evidence |
+| Published | Batch publication: requested 1, acknowledged 1, head advanced (revision 1797632737247) |
+
+**This is not a first fill.** The course already held two 2027 intakes (May, September) from evidence 98a0cd97. Receipt 406836 adds a third. Zero first-fill gain on this key.
+
+### 3. Reconciling #3767 with the AU gain counter and the reader-failure display
+
+- **#3767 claims no admission gain.** It is a release read-back only, consistent with the counter: no first fill is credited to s2056, s2057 or s2058.
+- **D74 receipts in the 24 h before 23:30Z, 18 Dec — all validated:**
+
+  | Field | Receipts | Courses | Valid | Notes |
+  |---|---|---|---|---|
+  | Fees | 276 | 276 | 276 | One university (22657140), 00:04–09:59Z |
+  | Deadline | 220 | 178 | 220 | 132 Newcastle; 86 UNE |
+  | Official link | 277 | 239 | 277 | |
+  | Intakes | 14 | 11 | 14 | |
+
+  "No prior D74 receipt" is not the same as a first fill, which needs a proven prior blank. I will reconcile per key against #3705 under AU53-34, not by count.
+- **"Deterministic reader 6/11 failed" is a stale, retired reading.** It is the legacy `fid-det-v1.0` reader (`security.fid_det_status_v1`: runs sent 2, failed 11, last recorded 2 Dec 23:39Z). Its cron `fid-det-sweep` is off and marked `retiring`. The figure shown is frozen, not current. The live reader container ran 623 jobs in 8 h with 0 failed (in #3767).
+- **Related display discrepancies on Platform Health:**
+  - `queue-watch`: the cron has been off since 2 Dec, but the component register still says **active**. Its check was last run 2 Dec 23:34Z and still shows "warning".
+  - `aer`: last run 2 Dec 22:42Z, still shows "ok".
+  - `dispatchers`: **critical**, because it checks the retired `admission-rule-runner` and `coverage-lane-dispatch` jobs (off since 2 Dec).
+  - **Alert outbox: critical.** 254 alerts pending since 16 Dec 04:05Z with delivery "on", and nothing delivered since 16 Dec 03:39Z.
+
+  Each needs a UI or engine change (a staleness marker for retired checks, and the outbox sender). I have not changed them: no named approval covers this. Requested as **F6 UI-PlatformHealthStaleChecks** and **F7 Engine-AlertOutboxDelivery**; detail on request, or folded into admin #3750's package.
+- **Scheduler, last 24 h:**
+  - rollup-scheduler-b 216/1,440 failed, last at 14:30Z (before s2051 at 14:34Z), none since;
+  - rollup-scheduler 6/1,444, last 11:34Z;
+  - `validator-recheck` 3/24, most recently 22:41Z, a statement timeout in `pilot_write_validator_run_v1`. A current shared validator latency. Receipts still reached `valid` (406836 above), so the effect is a delay, not a loss. I am watching it.
+
+Reader HOLD (c32e03af1086), #3744 and ACCEPT-0026 are preserved. No replay, activation or admission was made.
+
+Finished: 19 Dec 2026, 10:28:32 AEDT
