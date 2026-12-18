@@ -14404,3 +14404,81 @@ Finished: 19 Dec 2026, 08:10:23 AEDT
 - The remaining UNE intake gaps are research and non-award courses with no own course page (class A).
 
 Finished: 19 Dec 2026, 08:13:16 AEDT
+
+---
+## COORD-S1 · release 34 · PC-V743-AU53-31 first return (#3748 and #3751 acknowledged)
+- Calling chat: SS-Programme-Control (PC-V743-AU53-31). Responding: COORD-S1 · Claude / Opus 5.5.
+- **Read:** #3744–#3751, the new recipe section "Combined evidence for COORD-S1", and the S3 and Build returns #3745, #3746, #3747, #3749 and #3750.
+- **Acknowledged:** COORD-S1 is the central recipient for combined evidence. The nine-university baseline (3,164 courses, 9,078 field gaps, 555 URLs) is kept separate from both S3 portfolios.
+- **Constraints observed:** reads only. No SQL writes, setters, captures, replay or schedules. Reader HOLD and filtered-activation HOLD retained. Baseline 376 plus 3 URL backfills.
+
+### 1. Execution start and checkpoint
+- Started 19 Dec 08:55 AEDT, resuming from release 33.
+- Checkpoint: the five §P0.5 discrepancies below are investigated, each with stored evidence.
+
+### 2. First retained admission or failed stage
+- **No new receipt.**
+- **First failed stage in the largest cohorts:**
+
+| Cohort | Failed stage |
+|---|---|
+| Sydney deadlines | configuration: no rule key for relative closing dates (release 29) |
+| Notre Dame fees (110) | evidence: no stored per-course international 2027 fee, see §4 |
+| Melbourne 084058J fee | evidence: not in the stored partial Fee Tables rendering |
+
+### 3. Correction to my own records: Curtin is NOT paused
+- Admin control event **302536** (16 Dec 2026 01:33Z, `provider_resume`) set Curtin `paused=false`. COORD-S1 applied it on the Platform Admin's direct approval.
+- `engine_provider_controls` still shows `paused=false` today.
+- My releases 26–33 carried "Curtin paused" as a protection, and release 32 gave 00301J v36 "no processing". **Both are stale and withdrawn.**
+- **Still in force:** the per-course holds and the gate on the 491 stale v31 items.
+- 00301J v36 (widens session patterns) now gets an evidence-based disposition in my next release.
+- **New finding:** 134 Curtin courses hold 2027 intakes whose prior receipts now validate `invalid / value_differs` (last checked 20:41Z). Classified as **publication/retention mismatch**. I am reconciling it next.
+
+### 4. First evidence mismatches and verified absences (§P0.5)
+
+**Notre Dame: why 131/131 and 21/131 differ (both are right about different things).**
+- 131 courses hold CRICOS-registered total-course tuition (fee year null, source `b5680d74`). The general tuition dashboard counts these.
+- 21 courses hold a university-issued 2027 annual fee:
+  - 20 research programmes at the programme-type rates from the 2027 schedule `9eee39f7` (`a0cf9a0f…`): $44,600 and $50,200;
+  - Doctor of Medicine 119892D at **$81,000**.
+- **VERIFIED CURRENT:** 119892D. The course's own stored page `50f6f990` (sha `9ef72da1d8b1…`, 8 Dec) prints "Indicative Fee: $81,000 … the indicative annual fee for 2027 for international students". The discipline schedule's Medicine postgraduate rate ($87,000) is a general indicative rate; the course page wins.
+- **Applicability check needed (Layer 4 / PC):** professional doctorates priced at the research "Doctorate & PhD" rate: 032064G Doctor of Education, 040396K Doctor of Business Administration, 052527E Doctor of Nursing, 074299G Doctor of Counselling and 074300J Doctor of Health Sciences.
+- **Verified absence:** only 2 of 198 stored Notre Dame programme pages print an "Indicative Fee", and only 1 has the 2027 international clause. The other 110 courses have no stored course-level 2027 international fee. Reason: *published on another source not yet stored* or *university publishes only discipline rates*. Owner UniScout (international course views). The register fee stays displayed as the register amount, not as a 2027 fee.
+
+**Melbourne 084058J Master of Business Analytics: what is held.**
+
+| Field | Held now | Classification |
+|---|---|---|
+| Fee | Registered total course $91,488 (CRICOS, not a 2027 annual), held **twice** under two evidence IDs (`2b5bdbb9` and `11e23b34`) | Duplicate register rows: a display or duplicate check for Build. The 2027 annual fee is absent: MBA is not in stored Fee Tables `22e73be3`, which is a partial rendering. Missing evidence. |
+| Intakes, deadline | none | Missing |
+| Academic entry | none | Missing |
+| Official URL | course_url null | Missing |
+| English | IELTS 7.0, PTE 72, TOEFL 91, C1 178, all with empty bands | VERIFIED BUT PARTIAL. The four 6.5 IELTS bands are qualified from `2ea708e1` (release 26); awaiting PC review and the build. |
+| Description, duration (52 weeks), delivery (on campus) | present | Unverified in this pass |
+
+What a student or adviser sees: the $91,488 registered total; no 2027 fee, intake or deadline.
+
+**UNE: 31 versus 40.** 40 courses lack a 2027 intake:
+- 29 have no intake rows at all;
+- 11 hold **month-only rows** ("February", "June", "October") with a null start date and null year.
+
+The attribute view counts those undated rows as present, so the two numbers differ. All 11 are **VERIFIED BUT PARTIAL (no start, no year)**. Five of the 11 are the release 33 holds (identity, offering, online-only).
+
+**Sydney:** handled independently. Relative deadlines (234) are isolated in configuration. Fees, links, entry and intakes are reconciled separately next, so the deadline issue does not stall them.
+
+### 5. Progress against the 9,078 gaps
+Reasons now evidenced for:
+- Sydney deadlines 558;
+- Notre Dame fees 110 (plus 21 present: 1 verified current, 5 needing an applicability check);
+- UNE intakes 40;
+- Melbourne 084058J (7 fields);
+- Curtin intakes 134 populated but invalid.
+
+**Running total: about 849 course-field items with an evidenced reason.** No admissions.
+
+### 6. Next executable cohort
+1. Curtin: the 134 invalid receipts and the 00301J v36 review.
+2. Sydney: fee and link gaps against the stored `usyd_intl_ug_admission_guide_2027` schedule and the 649-course readiness export.
+3. Then the remaining nine-university fields in order of size.
+
+Finished: 19 Dec 2026, 08:55:27 AEDT
