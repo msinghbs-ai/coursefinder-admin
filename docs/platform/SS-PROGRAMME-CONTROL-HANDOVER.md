@@ -16,7 +16,7 @@ RETURN RESPONSE TO: Platform Admin
 
 Resume SS-Programme-Control for StudySearch v7.4.3. Use GitHub main in msinghbs-ai/coursefinder-admin. Read docs/platform/AGENT-OPERATING-MODEL.md, then docs/platform/SS-PROGRAMME-CONTROL-HANDOVER.md from “Standing decisions” through the latest marked checkpoint and follow “Restart steps”. Read globaled-pim/v7.4/README.md, FIELD-CONFIGURATION.md and COORD-S1.md under docs/platform. Check all five registered outboxes, relevant Admin and Pilot PRs, deployment and receipt evidence. Reconcile newer decisions before acting.
 
-Start with PC-V743-AU53-27, PC-V743-AU53-26, PC-V743-AU53-25 and docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md v0.8 and the PC-V743-AU53-24 operations prompt. Build receives only the engineering prompt. Resume PC-V743-AU53-23 field delivery and PC-V743-AU53-22 independent portfolios in globaled-pim/v7.4/COORD-S1.md, PC-V743-AU53-21 and newer decisions, PC-V743-AU53-19, PC-V743-AU53-18 and #3626 from the last verified action. Preserve in-flight claims, releases, holds and limits. Do not replay completed cohorts. Each owner advances independently. COORD sequences qualification and release. UniAdmit runs eligible admissions. Build owns shared engineering. Independently resolve PC decisions, verify retained gains and update the existing register. At material changes update this handover and your own outbox together. Keep this restart block current. Recheck all five mailboxes before finishing. A restart grants no new authority.
+Start with PC-V743-AU53-28, PC-V743-AU53-27, PC-V743-AU53-26, PC-V743-AU53-25 and docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md v0.8 and the PC-V743-AU53-24 operations prompt. Build receives only the engineering prompt. Resume PC-V743-AU53-23 field delivery and PC-V743-AU53-22 independent portfolios in globaled-pim/v7.4/COORD-S1.md, PC-V743-AU53-21 and newer decisions, PC-V743-AU53-19, PC-V743-AU53-18 and #3626 from the last verified action. Preserve in-flight claims, releases, holds and limits. Do not replay completed cohorts. Each owner advances independently. COORD sequences qualification and release. UniAdmit runs eligible admissions. Build owns shared engineering. Independently resolve PC decisions, verify retained gains and update the existing register. At material changes update this handover and your own outbox together. Keep this restart block current. Recheck all five mailboxes before finishing. A restart grants no new authority.
 ```
 
 ## Standing decisions
@@ -38,6 +38,11 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
+
+### PC-V743-AU53-28 · 18 Dec 2026 21:12 AEDT
+
+[Receipt reconciliation and pending work](https://github.com/msinghbs-ai/coursefinder-admin/blob/7b678588428a927df06fca225311f536523bc398/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md). 376 tracked first fills after 36 UNSW international first-year 2027 fees. Four batches 395922–23, 396719–43, 397166–71 and 397774–76 are valid and showing on both consumers. The 31 in #3704 are included. Keep the matched bulk runs for direct MAINT-07 attribution and cost reconciliation. No replay, no formal second pass yet. #3685 acknowledged on Admin main by COORD, S3-FieldEvidence and Build. S3-FieldConfig resume 02475D on the recorded parent, S3-FieldEvidence 00124K and 00233E. COORD has both English identities in #3696, preserve filled fields. ANU 070007B remains blank. NIDA original PDFs in #3701, three still held. Build #3704, preserve fee fallback, recheck #2349, #2350 and latest installed versions. Verify any later named approvals before acting. Unaffected eligible work continues. No new operational or engineering authority from this checkpoint.
+
 
 ### PC-V743-ACCEPT-2020 · 18 Dec 2026 20:20 AEDT
 
