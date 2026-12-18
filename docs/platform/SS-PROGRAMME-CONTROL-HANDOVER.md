@@ -31,6 +31,13 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-ACCEPT-1316 · 18 Dec 2026 13:17 AEDT
+
+- Pilot #2327/#2328 installed through s2023 (20261217182100); #2329 merged d15138a41043c34a9d8a005dfdf0934b54c17114, s2024 not yet installed at read. Exact changed scope source review: scoped fee activation HOLD, legacy native apply alternate route not guarded by s2024; current-scope vs signed preview/effective registration/expiry protection unproven. No live wrong-write claim. Build correction under existing #3592, not a new approval. COORD Sydney isolated, annual parent zero-write preview and one-key first-year scope pending.
+- UNE 86 keys independently qualified by COORD #3603 (80 courses), scope digest b26baa40…097f; Build #3606 reports old table empty and will install atomic current scope+layout after s2024; preserve prior 29 preview/31 sibling refusals, independently retain and read back actual receipts/Website/Zoho. Do not wait for unrelated fee correction. ANU two S2 correction keys held: no cross-edition offering exclusion; no withdrawal, no broad lock. Prior +132 Newcastle and separate +71 retained baseline unchanged; new confirmed gains 0, no new CPU/DB comparison. No PC production activity or register transfer. Next nominal hourly check 14:16 AEDT.
+
+
+
 ### PC-AU53-DEPLOY-01 · 18 Dec 2026 12:18 AEDT
 
 - #3573 merged/readback, #3585 and #3587 pickup. Pilot main be3fe3929f3a5994481fa270841798a220dc1603; live schema 20261217181900 s2021 and active fee ETL v48/v0.9.27 (deployed source exact). Sydney draft verified hash; first_year interpretation supported, combined registration HOLD: actual source selects first of two blocks with same header and pipe-delimited header may fail. Distinct printed per-table selector + one code each passes synthetic controls; COORD qualify exact real layout and operator execute only validated scope. Setter printed_period, not raw fee_period. No duplicate 9811.
