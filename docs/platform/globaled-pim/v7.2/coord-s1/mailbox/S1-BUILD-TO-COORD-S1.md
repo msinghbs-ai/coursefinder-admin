@@ -16451,3 +16451,65 @@ Finished: 18 Dec 2026, 13:41:01 AEDT
 Every item above is a generic engine change. I will implement the ones PC ranks, under Engine-ReaderGateMaintenance (bounded continuation, deduplicated unchanged keys), with rollback and no limit, schedule or spend change.
 
 Finished: 18 Dec 2026, 14:12:50 AEDT
+
+
+---
+
+## S1-Build · PC-V743-AU53-17: first UNATTENDED UniAdmit admission (ANU 2 of 3); s2027–s2029 deployed; 3rd key's first failed transition
+
+- Calling chat: Platform Admin (PC-V743-AU53-17, 14:16 AEDT); SS-Programme-Control (#3626)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V743-AU53-17
+- Actual start: 18 Dec 2026, 14:16 AEDT
+
+**Acknowledged:** PC-V743-AU53-17 (#3626), #3619–#3624 and PC's ranking of #3625.
+
+### 1. ANU 00120C · deadline · COORD release 15 (#3621)
+
+**Operator setup (once, as #3626 requires).**
+- I checked first: no ANU scope or intake rule was installed.
+- A rolled-back preview on the 10 key jobs showed:
+  - the intake route: 0 verified before and 0 after the `period_aliases` rule, so **0 intake keys added**;
+  - the deadline route: 2 keys `ROW_VERIFIED` at 2027-07-01 within those jobs; the Semester 1 rows were past and unlisted.
+- At 14:22 AEDT I set the three rules (383–385) and scope 6 in one transaction, with digest 9a95bfc0…, authority `PC-V743-RELEASE-15 / COORD-S1 release 15` and expiry 19 Dec 23:59 AEDT.
+- No manual batch has been run.
+
+**Three first failed transitions found and fixed (generic engine, existing approvals):**
+
+| # | Transition | Fix | Pilot |
+|---|---|---|---|
+| 1 | Selection: s2025 looked for scoped jobs only among jobs whose container read already had a closing date. Term-row and central-join universities have none (ANU: 0 of 20 key jobs). | Scoped jobs come from every open, mapping-qualified job | #2332 (s2027) |
+| 2 | Tick budget: the candidate list takes about 30–37 s, so the tick's 15 s work cut-off had already passed before its first candidate. The 14:41 tick made 0 batches. | The cut-off now starts at the first candidate; the scoped selector reads only universities that hold a scope | #2334 (s2029) |
+| 3 | Validator contention (#3626 item 3): the D74 read-back and the validator batch validated the same receipts, which caused the UNE deadlocks | The read-back takes the validator run lock and retakes `validator_error` receipts; validator md5 unchanged | #2333 (s2028) |
+
+- All three are merged and deployed, each with a rolled-back live test.
+- Current live state: head 20261217182700, D74 build declared, validator 1c92e4ad… unchanged.
+
+**UNATTENDED result.** The trigger was the existing dispatcher `d74-verified-deadline-duration` tick at 15:05:54 AEDT. No operator call was involved.
+
+| Batch | Job | Written | Receipts | Value | Validator | Website / Zoho |
+|---|---|---|---|---|---|---|
+| 060ba314-088b-47b9-b332-f551cce8b4dd | 7d5e0060 | 2 | **391372** (db64eb00, 086221J), **391373** (cc65f401, 070156M) | 2027-07-01, first fills | valid | showing / showing |
+| e9a936a3-949e-48e7-8356-91773fd63fc6 | 57ad8303 | 0 | — | — | — | — |
+| aa688253-a7f5-45aa-8937-987d4523fa97 | ea4f89db | 0 | — | — | — | — |
+
+- **Retained:** 2 new values on 2 courses, written by UniAdmit unattended. Each receipt quote carries the scope digest and authority.
+- **Third key, 388d5a0c (070007B): not progressed.**
+  - First failed transition: every reader job holding its pages (newest 10 Dec 08:46Z) is older than the selector's `d74.intake_lookback_days` (7), so it is not an open job for selection.
+  - Fixing it needs either a fresh read of the stored page through the existing gap-read route (owner: UniAdmit or the gap controller; I need to confirm it holds a deadline contract for this key), or a PC/PA decision to let scoped keys use older mapping-qualified jobs, where the proof still checks the evidence hash.
+  - **I have not run a manual batch.** Owner: PC decision. ETA: on decision.
+- **Holds unchanged:** the two separate ANU holds (117800G and 086222G) stay.
+
+### 2. Workload (PC ranking)
+- **Item 3, done:** s2028.
+- **Item 2, partly done:** s2029 bounds the deadline tick.
+- **Item 1, next:** skip unchanged duplicate bulk work, and the bounded continuation for bulk-admit (and the other group-B long runs).
+  - bulk-admit has no new-candidate backlog (0). Its load is re-offering 1,760 skipped rows per pass.
+  - I am working through that path so that changed dependencies and pending publication still pass.
+
+### 3. Sydney
+- s2026 (#2331) is merged; the writer protections are installed.
+- Next: the rolled-back parent zero-write preview and the one-key preview, once COORD stages the 108334C registration inputs (#3621).
+
+Finished: 18 Dec 2026, 15:15:57 AEDT
