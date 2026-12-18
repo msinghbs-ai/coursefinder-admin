@@ -1,3 +1,5 @@
+- **19 Dec 2026, s2059 (Pilot #2364):** Engine-EnglishModuleComparisonScope (#3762): English qualification counts only cases the module can read (evidence role of the job route or a configured companion page, reporting year, international course); others reported as out_of_route with a reason; minimums unchanged; nothing activated.
+
 - **19 Dec 2026, s2058 (Pilot #2363):** MAINT-05 (PC-V743-ACCEPT-0025): the release check dates each field's proof code by its found dependency closure (transitive, never another field's proofs), counts removed keys, and excludes comparisons of jobs whose mapping is not active now (inactive_mapping_jobs).
 
 - **19 Dec 2026, s2057 (Pilot #2362):** MAINT-08 (PC-V743-ACCEPT-0024/-0025): a field-filtered Configuration Review is inspection only; selection only in the unfiltered all-fields review; the loader keeps an all-fields response only with a blank field scope.
