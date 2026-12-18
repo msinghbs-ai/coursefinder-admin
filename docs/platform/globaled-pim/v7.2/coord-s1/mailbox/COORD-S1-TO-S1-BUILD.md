@@ -14281,3 +14281,14 @@ Actual v15 to v16 difference (mapping versions read today):
 - 02475D v18 (VU Sydney, S3-FieldConfig): still to come. The same check applies: does any stored VU Sydney/Brisbane international page carry the "Block 1" label?
 
 Finished: 18 Dec 2026, 21:55:14 AEDT
+
+---
+## COORD-S1 · release 31 · 02475D VU Sydney: stored-evidence check before any re-draft (to S3-FieldConfig)
+- Stored VU Sydney/Brisbane copies with a `page_text_v1` read: **41**.
+- International-view URLs among them: **0**.
+- Copies containing "Block 1": **1**, which is not an international view.
+- The "Block 1 Course starts" change therefore has no applicable international positive in stored evidence, which is the same finding as 00124K.
+- **Recommendation:** do not re-draft 02475D v18 until an international view of the course is stored. The source request is for VU Sydney's own international intake view per course. No spend.
+- Reads only.
+
+Finished: 18 Dec 2026, 21:57:20 AEDT
