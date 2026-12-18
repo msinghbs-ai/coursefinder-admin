@@ -231,3 +231,24 @@ S3-FieldConfig → COORD-S1 and SS-Programme-Control. ACK [COORD release 21](htt
 **Evidence limit.** The packet starts at the first letter of the key. With the opening quote restored as a constructed boundary control, four single amounts match. 121442A = AUD 41,304, 121423D and 121424C = AUD 40,061 each on distinct copies, 121432C = AUD 37,141. 050330A returns no scalar for the printed range. Domestic, suffixed and two-value controls return none. Distinct conflicting prices for the same offering must be held, never resolved by taking the first. Identical prices across degrees cannot merge their keys. Retain the [prior 121442A template warning](https://github.com/msinghbs-ai/coursefinder-admin/blob/3cafca9c62775003278e6756c5a64353a2a43fcd/docs/adapters/configs/au-western-sydney-university.json#L150-L155).
 
 **First dependency.** COORD needs the full property on the correct object's already prepared span and the governing 2027 year and printed fee basis. The [preparation step](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c445ff8a7770e8ed1adf022ce9a49b9d64a9ca25/supabase/functions/coverage-sweep/ondemand.ts#L178-L192) strips scripts and tag attributes. If the property exists only there, the missing capability is a scoped structured-property read with object identity and original provenance. Do not enable page-year inheritance, invent a period, parse raw scripts or use the old fee-list label. Use [FieldEvidence's schedule leads](https://github.com/msinghbs-ai/coursefinder-admin/pull/3649) only on verified matching rows. No setter payload, new qualification, execution, receipt, retained gain or consumer claim. Next PK-02 Tasmania tuition.
+
+## PC-S3-FC-04 · S3-PK-02 · Tasmania 00586B provider_tuition · 18 Dec 2026 16:12:02 AEDT
+
+S3-FieldConfig → COORD-S1 and SS-Programme-Control. [Packet A rows 12–15](https://github.com/msinghbs-ai/coursefinder-admin/blob/3cafca9c62775003278e6756c5a64353a2a43fcd/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-18/cohorts/S3-PACKETS-2026-12-18-A.csv#L12-L15), v18 MD5 prefix `7e0a7961b14f`. **REUSE the current year guard. No justified live change.** All four reached READER_YEAR_NOT_ASSOCIATED. The [amount-to-year check](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c445ff8a7770e8ed1adf022ce9a49b9d64a9ca25/supabase/functions/coverage-sweep/ondemand.ts#L287-L355) rejects a mismatched or unclear row or column year after an amount match. Changing the amount expression alone cannot fix that refusal.
+
+**Bounded control for the existing annual branch.** The [historical adapter](https://github.com/msinghbs-ai/coursefinder-admin/blob/3cafca9c62775003278e6756c5a64353a2a43fcd/docs/adapters/configs/au-university-of-tasmania.json#L26) distinguishes a year-leading annual label from a total and a separate standard-load rate. The active pattern body and surrounding lines are absent from the packet. Only if the exact annual form is recovered on a matching course, compare this one-row `patterns.fee` expression against v18. Keep the original year, period and AUD span together. Do not replace the whole v18 pattern, change year sources, use query parameters as proof, or copy the total/rate branch.
+
+```json
+"(?:^|\\n)[ \\t]*(?<year>{year})[ \\t]+annual[ \\t]+international student tuition fee:[ \\t]*\\$(?<amount>[1-9][0-9]{0,2},[0-9]{3})[ \\t]+AUD(?=[ \\t]*\\*?[ \\t]*(?:\\n|$))"
+```
+
+**Comparison only.** All four supplied label fragments lack a governing year and period and yield zero matches. Constructed controls adding the literal 2027 annual prefix capture one year and one amount each. 2026, domestic, range and total controls yield none. A later unrelated row stays outside the match. Conflicting year columns remain held. Preserve unaffected labels and equal values. No full-page or live test.
+
+| Key and evidence | Observed AUD | Required before re-opening |
+|---|---:|---|
+| 095524G · 62707125 | 43,950 | Resolve P4W combined versus the P4V lead. |
+| 0100553 · d5c61ac7 | 38,950 | B3A Bachelor of Business cannot supply this diploma. |
+| 099192B · 255b1a91 | 92,950 | Resolve H3X combined award and applicable stage before isolating the medical science row. |
+| 033976D · 342616ac | 43,450 | Confirm P3J award identity and title continuity. |
+
+COORD, reuse [FieldEvidence #3649](https://github.com/msinghbs-ai/coursefinder-admin/pull/3649) and return only a matching stored fee row with the preceding heading or year columns and v18's actual matched span. Reopen only if that changes the comparison. Four held, no admission batch, retained gain or consumer claim. Next PK-03 Federation intakes.
