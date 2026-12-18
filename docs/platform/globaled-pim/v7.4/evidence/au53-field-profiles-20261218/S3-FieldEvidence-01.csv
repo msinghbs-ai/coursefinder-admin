@@ -1,0 +1,7 @@
+"provider","field","course_id","candidate_evidence_id","expected_page_sha256","comparison"
+"00958A","intakes","0fc447db-85d8-4b0c-9d03-7f4b7292e854","49a19b5a-bb15-41cc-9644-a85e94652bdc","0c8b53754dd50cc9a40ab639ecb30d20897f2bd5f9daac471445a107073197a1","TEXT_MATCHED"
+"00958A","intakes","2a879824-63f7-40c3-8fe5-9c7bff4fba86","d6c31ddc-6055-4bd8-b595-049714d8dc45","94d568e62cd54865ddd494d7792f6e1b230afe2d7e27b690025d98e63a302a8f","TEXT_MATCHED"
+"00958A","intakes","41e5310f-c1ca-494e-bfe6-a1cf6e8ee9ff","01a9eb51-0277-4053-b65c-2206457d3cd4","455092524fef08595d59881449131693a134ea50809092bff39c3b46a2fbd77f","TEXT_MATCHED"
+"02664K","intakes","0abee670-510d-464c-a859-1e780c5c81c0","047c213f-a8bf-4c22-abbb-fa89c1d53f1d","e45f4fbafb6fb1404b87fd1feb60d9fbfaafa5487fcb1f471dbfcf649a083b66","UNVERIFIED_DO_NOT_USE"
+"02664K","intakes","1848e5e8-07d4-4a2b-ae20-2c728d6062b5","7ab8f8cb-556d-4dfe-8290-414ac0c9291c","1abef0b983fb302c8a886150412da71f61f491a7d14ecd3684b6588d4dd2f153","TEXT_MATCHED"
+"02664K","intakes","1b773d76-88f7-4a65-a92c-31d842453b6e","35a405d7-6b70-42e0-991d-e7ec434dfa1f","078475a4f4e8fe6605e8bdf2842a6f23eb2d7573b21a7ad52dd6a48f270bdde0","TEXT_MATCHED"

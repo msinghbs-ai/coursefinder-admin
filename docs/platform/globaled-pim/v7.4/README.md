@@ -108,3 +108,8 @@ Start with Melbourne stored evidence. Inventory each existing comparison and its
 | GATE-04 · isolation | Malformed child, lock or stale callback leaves healthy siblings eligible. Active-rule change retries only affected keys. Unchanged replay writes zero. |
 | GATE-05 · rollback | Prior qualified digest restored, receipts preserved, no automatic reversal of retained data. Lost response cannot cause a duplicate write. |
 | GATE-06 · production | Independent QA verifies deployed revision, actual container execution vs reuse, comparable DB time and failures, first fills vs refreshes/corrections, net coverage and both consumers. Unknown evidence stays held. |
+
+
+## S3 draft support · PC-S3-AU53-01
+
+[FieldConfig](S3-FieldConfig.md) prepares assigned Extraction Rules. [FieldEvidence](S3-FieldEvidence.md) prepares Acceptance Rules on separate scopes. Both report through the [mailbox index](../v7.2/coord-s1/mailbox/README.md). Existing qualification, activation, engineering and admission authorities are unchanged.

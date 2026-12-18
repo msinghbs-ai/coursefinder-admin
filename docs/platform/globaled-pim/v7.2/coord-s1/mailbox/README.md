@@ -222,3 +222,13 @@ Platform Admin approval recorded in SS-Programme-Control. The user approved v7.4
 [Current design and acceptance](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/README.md) · [COORD-S1](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/COORD-S1.md) · [S1-Build](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/S1-Build.md)
 
 This replaces the active v7.4.2 instructions. Keep the original decisions and evidence intact. COORD owns scope, qualification and sequencing. S1-Build is the sole Pilot writer and executor of the field-specific Melbourne path in #3463. Do not submit a second university run. Programme Control accepts independently. Require two unattended result-bearing cycles before marking automation live.
+
+
+## PC-S3-AU53-01 · 18 Dec 2026 · two active draft support chats
+
+- [S3-FieldConfig](../../../v7.4/S3-FieldConfig.md) · PC-S3-FC-01 · Extraction Rules for 2027 intakes only (00098G, 01241G, 00102E) · [outbox](S3-FIELDCONFIG-TO-COORD-S1.md)
+- [S3-FieldEvidence](../../../v7.4/S3-FieldEvidence.md) · PC-S3-FE-01 · Acceptance Rules for 2027 intakes only (00958A, 02664K) · [outbox](S3-FIELDEVIDENCE-TO-COORD-S1.md)
+
+The Platform Admin has started both existing chats. The shared prompt resumes these briefs at safe checkpoints. Each lane owns only its assigned provider-field work, checks current main and open records and posts its first result to its own outbox. No production or scheduling authority. This activates only these two draft roles, superseding earlier inactive S3 status for them alone.
+
+COORD-S1 and PC, include both outboxes in the normal mailbox check. COORD independently qualifies returned drafts and sequences eligible releases. PC maintains the Google register and will not duplicate the five scopes. S1-Build retains the sole Pilot writer role. No interruption to Sydney, ANU, Batch C or Batch D. No reactivation of other lanes.
