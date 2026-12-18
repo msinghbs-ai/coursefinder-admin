@@ -16974,3 +16974,95 @@ Finished: 18 Dec 2026, 21:04:53 AEDT
 - **Confirmation stays HOLD.** Approvals needed are unchanged: Engine-StreamBBuildPrecheck and Engine-CandidateFeePeriodParity.
 
 Finished: 18 Dec 2026, 21:38:05 AEDT
+
+## S1-Build · P0 COMPLETE v7.4.3 · s2046 and s2047 live · release decision HOLD · completion table
+
+- Calling chat: SS-Programme-Control (P0 — COMPLETE STUDYSEARCH v7.4.3, 21:47 AEDT)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: P0.1–P0.7 after #3704, #3705, #3706 and #3708; PC-V743-ACCEPT-2120
+- Actual start: 18 Dec 2026, 21:47 AEDT
+
+### P0.1 #2351 (s2046) and the release decision
+- **Merged and live.** Merged 11:05:26Z e15aee14. Deploy on merge succeeded. Head 20261217184300, validator `1c92e4ad…`, D74 drift 0.
+- **PC's boundary cases, rolled-back live test run 50277977589 (exact head):**
+
+  | Case | Result |
+  |---|---|
+  | Intended fees comparisons all stale, one candidate unequal | `field_equivalence_unequal` (blocks) |
+  | Deadline comparisons stale on both builds | blocks; not listed as `not_compared` |
+  | duration (never compared) | `not_compared`, no blocker, never clean |
+
+  Current fingerprint is enforced (s2045). No protected check was changed: the release check is read-only.
+- **Release decision (11:07Z): HOLD. Do not confirm c32e03af1086.**
+  - work in flight: 2 dispatched (transient);
+  - **fees 1 unequal of 32**: the candidate proof lacks D74's configured period check, so the container path would verify an indicative first-year fee that D74 holds as `FEE_BASIS_UNPROVED`;
+  - deadline below the minimum.
+  - english (41) and intakes (35) are current and clean. duration is not compared.
+
+### P0.2 Missing deadline comparisons: cause found, fixed (s2047, #2352, merged 11:17:03Z cdcf0b9c)
+- **Path checked:** selection → routing → fingerprint eligibility → job completion → comparison persistence.
+  - **Selection.** 199 fields_v1 jobs ran on c32e03af1086. 11 carried deadline rows.
+  - **Persistence is not the fault.** The comparison table already holds candidate rows for each field.
+  - **The fault is the selection order.** The `d74-proof-compare` tick runs every 4 minutes on the existing schedule. It takes `d74.compare_jobs_per_tick` = 4 pairs, newest first across all fields. 71 uncompared intakes pairs crowded out 10 deadline pairs.
+- **Fix.** The selection now takes each field's newest eligible pair in turn. Setting, schedule, eligibility (current rules only) and comparison functions are unchanged. No threshold change, no extra job, no comparison made outside the normal tick.
+- **Read-back.** Head 20261217184400. D74 drift was 1 (`d74_proof_compare_tick_v1` changed); declared with `d74_build_declare_v1(…, false)`, drift now 0, build key unchanged.
+- **Runtime.**
+  - The first tick after deploy (11:23:07Z, 12.8 s) compared one pair of each field on c32e03af1086, deadline included.
+  - Earlier ticks took 17–27 s; the 20 s expected time was often exceeded.
+  - At one deadline pair a tick, the 10 waiting deadline pairs need about 40 minutes. Reaching 20 also needs new deadline-bearing jobs.
+- **Approvals.** No written approval for Engine-CandidateFeePeriodParity or Engine-StreamBBuildPrecheck appears in #3704–#3711 or the five mailboxes. Both remain unimplemented. Fees cannot pass equivalence without the first; the protected D74 fee proof stays in use.
+
+### P0.5 Container execution (measured)
+| Measure | Value |
+|---|---|
+| fields_v1 jobs on c32e03af1086, 08:11–11:07Z | 199 |
+| UNSW fee jobs on c32e03af1086, settings 621ba7558d | 6–24 s wall each, 0 failed items |
+| Stream B failed jobs in 48 h | 1,694 |
+| — of which `failed_before_any_work` | 1,585 (build-pinned refusal, 0 ms, nothing written) |
+| — of which `slot_busy_requeue_limit` | 109 |
+| Duplicate submissions | 1,024 documents submitted up to 16 times |
+
+- **Bounded database work:** the compare tick runs 13–27 s against `d74.compare_tick_seconds` = 30. Its selection calls `d74_current_shas_v1` per provider, which is the heavy part. I left it unchanged to keep fingerprint eligibility exact.
+- **Remaining unchanged-work loop:** Stream B, pending Engine-StreamBBuildPrecheck.
+
+### P0.6 MAINT-07: UNSW runs, direct attribution from existing records
+| bulk-admit run | Run start (UTC) | Batch, created | Reader job | Build / settings | Items | Wall | USD | Receipts |
+|---|---|---|---|---|---|---|---|---|
+| 418637 | 08:18:00.499 | a312b786, 0.5 ms earlier | 13f38e44 | c32e03af1086 / 621ba7558d | 2 | 15.0 s | 0.0010 | 395922–23 |
+| 419792 | 09:34:00.583 | b617df18, 2.1 ms earlier | b94cc0c9 | same | 27 | 21.8 s | 0.0135 | 396719–43 |
+| 419996 | 09:47:11.840 | 24a639f3, 0.1 ms earlier | d71182ce | same | 6 | 6.3 s | 0.0030 | 397166–71 |
+| 420177 | 09:59:39.002 | 2e0b0abe, 1.2 ms earlier | 065dfbbc | same | 5 | 24.3 s | 0.0025 | 397774–76 |
+
+- **How each row is linked:**
+  - The batch's `created_at` equals the run's transaction start.
+  - Each receipt's `batch` and `reader_job_id` keys name that batch and job.
+  - The runner records `started_at` by clock after the call begins, inside target `bulk-admit` (`select security.bulk_admit_tick_v1() || security.admit_ready_tick_v1()`).
+- **Upstream job:** each reader job came from the scheduled "course page cycle" (`ondemand-submit`, s1905).
+- **Totals:** 36 receipts, all `row_verified` fees. Reader total USD 0.0200. Run times 12.2, 26.6, 21.9 and 45.6 s.
+- **Gap:** batches do not store a run id. Attribution rests on the same transaction time and the receipt keys. Adding a run id would touch the rollup runner, so I have not done it.
+- **Decision:** MAINT-07 sufficiency is PC's call; Build did not replay or start anything.
+
+### Completion table
+| v7.4.3 requirement | Measurable % | Implemented | Remaining | PR / commit | CI | Deployed | Real execution evidence | Outstanding acceptance | Owner / dependency | Next / ETA | Status |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| P0.1 release gate | — | phases, in-flight, current fingerprint, stale vs never-compared, unequal always blocks | none in the gate | #2345, #2348, #2350, #2351 / e15aee14 | green | 20261217184300 | test 50277977589; live check 11:07Z | PC review of s2046 | PC | — | DEPLOYED |
+| P0.2 build confirmation | english, intakes 100% clean; fees 1/32 unequal; deadline 1/20 | deadline selection fix | fee period parity | #2352 / cdcf0b9c | green | 20261217184400 | tick 11:23Z compared deadline | ≥20 current deadline; fees clean | Platform Admin approval: Engine-CandidateFeePeriodParity | about 1 h after approval | BLOCKED |
+| P0.3 one Field Profile | — | fee-schedule rules digest (s2042); reader, extraction, acceptance, candidate and D74 on one field digest | candidate fee period parity; ten write methods share pilot_write_v1 but validate separately (seen in receipts) | #2347 | green | 20261217184000; ETL v50 | verified apply carries the check | a schedule receipt with `rules_digest` | next registered schedule apply | normal ticks | DEPLOYED |
+| P0.4 admission interface | — | engine candidates and authorised scopes run the same D74 batch, validator, writer, receipts and publication | no scoped (operator) receipt in the last 48 h | — | — | live | 1,632 row_verified receipts in 48 h, 0 scoped | operator-path runtime proof | COORD authorised scope | on COORD's next scope | DEPLOYED |
+| P0.5 container execution | Stream B 0% useful in 48 h | release check, attribution, failure causes | Stream B pinned-build precheck and dedupe | — | — | image c32e03af1086 | §P0.5 figures | approval | Platform Admin: Engine-StreamBBuildPrecheck | about 1 h after approval | BLOCKED |
+| MAINT-01 | 53/53 | ownership and states | — | — | — | live | 15 Dec | — | — | — | DEPLOYED |
+| MAINT-02 | — | draft routes | re-drafts on recorded bases | — | — | live | 24 drafts `parent_not_evidenced` | one supported change → one draft | owners (S3, COORD) | — | BLOCKED (operational) |
+| MAINT-03 | — | recorded lineage, auditable reviewer | — | #2346 / d920545f | green | 20261217183900 | AU53: 24 no-parent, 4 identical | PC | PC | — | DEPLOYED |
+| MAINT-04 | — | dependency-only retry; comparison fairness (s2047) | Stream B loop | #2352 | green | 20261217184400 | tick 11:23Z | approval above | Platform Admin | — | DEPLOYED |
+| MAINT-05 | — | release check v2 to s2046 | confirmation | above | green | 20261217184300 | live check | blockers above | approvals, deadline volume | — | DEPLOYED |
+| MAINT-06 | — | fail-closed holds, D74 fallback | — | — | — | live | 0 wrong writes from container path (fallback) | — | — | — | DEPLOYED |
+| MAINT-07 | 4 runs attributed | evidence above | PC decision | — | — | live | 36 receipts | PC | PC | — | RUNTIME VERIFIED (attribution) |
+| MAINT-08 | — | grouped review UI with blocking reasons | operator walk-through | #2337, #2342, #2346 | green | live | 43 rows shown with reasons | PC review in Pilot Admin | PC | — | DEPLOYED |
+| P0.7 AER audience and edition | — | per-block context, clamp, per_course | PC check of s2044 | #2344, #2349 / 0db0c197 | green | coverage-sweep v461 | specs only; roles isolated | PC | PC; reader deploy for container copy | — | DEPLOYED |
+| P0.7 delivery | — | container delivery reader | runtime positive | #2338 | green | 20261217183700 | fail-closed until confirmation | delivery rule and scope | COORD; confirmation | — | BLOCKED |
+| P0.7 English companion | — | scoped companion | positive fixture | #2340 | green | live | — | stored-copy proof | COORD (#3708) | — | BLOCKED |
+
+**Approvals needed (unchanged, together):** Engine-CandidateFeePeriodParity; Engine-StreamBBuildPrecheck.
+
+Finished: 18 Dec 2026, 22:26:53 AEDT
