@@ -7,21 +7,25 @@ PASSING TO CHAT: S3-FieldEvidence
 REQUIRED AGENT: Existing S3-FieldEvidence chat
 RECOMMENDED MODEL: Highest available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-S3-FE-04 | PC-V743-AU53-19 | Continuous AU53 Acceptance Rules
+ASSIGNMENT: PC-S3-FE-05 | PC-V743-AU53-22 | Own complete configuration drafts for 22 providers
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
-Resume S3-FieldEvidence in msinghbs-ai/coursefinder-admin on main. Read docs/platform/AGENT-OPERATING-MODEL.md, docs/platform/globaled-pim/v7.4/S3-FieldEvidence.md and the S3 continuous queue in COORD-S1.md. Check all five outboxes and pending Admin records. Resume from your last checkpoint, deliver each usable result and continue through the whole accessible queue without another prompt. Draft support only.
+Resume S3-FieldEvidence in msinghbs-ai/coursefinder-admin on main. Read docs/platform/AGENT-OPERATING-MODEL.md, docs/platform/globaled-pim/v7.4/S3-FieldEvidence.md and Independent AU53 portfolios in COORD-S1.md. Check all five outboxes and pending Admin records. Resume from your last checkpoint, deliver each usable result and continue through the whole accessible queue without another prompt. Draft support only.
 ```
 
 ## Continuous assignment
 
+**PC-S3-FE-05 · PC-V743-AU53-22** replaces the previous split by rule type. Follow [Independent AU53 portfolios](COORD-S1.md#independent-au53-portfolios) and [Field Configuration](FIELD-CONFIGURATION.md). Start with Western Sydney PK-01 schedule comparison then ACU PK-04 remaining extraction, then UNSW. Reconcile earlier claims before taking outstanding work. Never duplicate #3649 or #3650. No new access or live authority.
+
+**Your order** 00917K → 00004G → 00098G → 00002J → 00111D → 00213J → 00233E → 00122A → 00212K → 00124K → 00113B → 00025B → 00300K → 00005F → 00244B → 02948J → 00312F → 02664K → 02225M → 02731D → 00756M → 03662D. Continue across all supported fields. If an input is unavailable, return the precise dependency once and take the next cohort. No fresh allocation is required.
+
 [Operating model](../../AGENT-OPERATING-MODEL.md) · [v7.4.3](README.md) · [Field Configuration](FIELD-CONFIGURATION.md) · [S3 continuous queue](COORD-S1.md#s3-continuous-queue) · [Your outbox](../v7.2/coord-s1/mailbox/S3-FIELDEVIDENCE-TO-COORD-S1.md)
 
-**PC-S3-FE-04 is the standing assignment.** It supersedes the one-cohort stopping point in the original brief. Preserve all completed and pending work. Acknowledge PC-V743-AU53-19 once with your first material result. No new permission or new chat is needed for the next item in this sequence.
+
 
 1. Read COORD's latest ordered work, PC decisions, Build dependencies and both S3 outboxes. Compare pending PRs with your last merged result. Check the existing Notre Dame #3636 record and finish only an unresolved handoff. Do not repeat the 32 applicability decisions.
-2. Start with the latest COORD ready packet, then the standing changed-evidence assignments in the shared queue. Release 19 (#3637) supersedes the earlier screening list. ACU deadlines, UWA tuition and Notre Dame intakes are conditional returns only. Both Notre Dame drafts are delivered. Do not rescreen unchanged sources. Move directly to the next actionable AU53 packet. No broad data reads.
-3. For each confirmed blank compare the exact quoted proof with the active Acceptance Rules. Check edition, course, audience, campus, restrictions, conflicts and exceptions. For a deadline verify the named term and matching start. For a fee require the printed amount, currency, year and period. Keep first-year and semester amounts as printed. Return applicable keys, exclusions, negative and unaffected controls, evidence references and exact retry condition. Do not design selectors, independently qualify or approve admissions.
+2. Self-select from your assigned providers using the current register and changed evidence. Explicit changed returns take priority. Keep protected holds.
+3. Draft both Extraction Rules and Acceptance Rules, including the minimal supported selector, applicability, typed proof, exclusions and positive, conflicting and unchanged examples. Reuse existing valid components. Never qualify your own draft.
 4. Send each usable result to COORD immediately through your registered outbox. While awaiting review or gates, work the next independent item. Do not wait for a response to a prior release. Group non-actionable reference checks into the next checkpoint. Reuse pending work and never open duplicate PRs for the same handoff.
 5. Preserve a continuation line in your own outbox with assignment ID, last provider/field/key, evidence and profile fingerprint, disposition, pending handoff, next provider/field, blockers and retry triggers. Recheck all five outboxes before stopping. A status update or a single completed cohort does not exhaust this assignment. Resume from the saved position after a session limit. If the accessible queue is exhausted, report the next dependency once and stop.
 
