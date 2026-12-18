@@ -16034,7 +16034,7 @@ Not a UI-only path. "No course page fee has been read" is written by security.co
 |---|---|---|---|
 | Newcastle 00109J | deadline | 132 (131 C1 + 111384M) | 389605–389759 |
 | Melbourne 00116K | deadline | 9 (D1N 8 + 065396D) | 387339–387346, 387243 |
-| Melbourne 00116K | provider_tuition | 4 (120886C, 121224M, 121749D, plus 045532M/112852B under 9812) | 387091, 387092, 387402, 387432, 387433 |
+| Melbourne 00116K | provider_tuition | 5 (120886C, 121224M, 121749D; 045532M and 112852B under gap 9812) | 387091, 387092, 387402, 387432, 387433 |
 
 Accepted credit stays with PC. Gap closures, tests and equal values are not counted.
 
