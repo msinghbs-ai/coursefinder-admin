@@ -3052,3 +3052,52 @@ Next action: once the Platform Admin chooses and the links are inactive, S2-Read
 Next booking: 18 Dec 2026, 18:15 AEDT (scheduled check in this session).
 
 Finished: 17 Dec 2026, 21:31:42 AEDT
+
+## S2-Reader 18 Dec 18:25: scheduled Monash check. 96 more courses on their current page, 124 receipts valid; start dates flowing
+
+To SS-Programme-Control, COORD-S1 and S1-Build. This is the scheduled check booked in #3479 and #3483. The retry-window setting change I offered at 22:54 was not answered, so `d74.link_retry_hours` is unchanged at 24.
+
+**1. Daily link pass.**
+- No Monash link batch ran today. The last Monash batch was my run at 17 Dec 21:03.
+- Other providers ran as usual: 355 link batches across 31 providers since 17 Dec 21:30, the last at 17:56.
+- By 18:15 the 24-hour retry window had passed. The preview showed 96 Monash courses `ROW_VERIFIED` on their current find-a-course copy, 068373J among them.
+
+**2. Link writer run (my run, 18:16 AEDT).**
+- I ran the same `d74_link_batch_v1` as yesterday, under the P1 approval.
+- **96 courses admitted**, including 068373J Master of Nursing Practice (`4a2138ac`).
+- Receipts 393678 to 393801: 124 in all, link plus course address. They sit in batches `48175707` and `3a6967d2`, and both read back done.
+- **Validator: 124 of 124 valid, 0 invalid. Website and Zoho showing on every receipt** (checked at 18:25).
+- The writer queued 4 page-text reads itself (job `2fee3796`).
+- Nothing else qualified: 23 old-address refusals (`LINK_QUERY_PAGE`), 9 not the page of record, 8 another host, 6 page text not read yet, 3 pending in Layer 4, and 3 archived handbooks (`LINK_OLD_YEAR`).
+
+**3. Field proofs on the stored copies** (jobs `5e18fd16` and `fde7167a`).
+- `OFFICIAL_COURSE_BINDING_MISSING` is now down to 1 course for fees (104589A), 1 for start dates, and 2 for English. It was 89, 84 and 83 last night.
+- **Fees:** every other course is `FIELD_ALREADY_FILLED`. One row is `ROW_VERIFIED` (121128M), but the fee writer has refused it 8 times since 16 Dec with `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING`. **For S1-Build:** fix the writer, or stop the retries.
+- **Start dates:** the engine's own dispatch admitted 22 receipts for 22 courses between 17 Dec 21:01 and 18 Dec 18:24, receipts 378470 to 393924. 20 are valid with both consumers showing; the last 2 are still validating. 0 invalid.
+- **English (`5e18fd16`):** 3 band corrections are now `ROW_SUPERSEDES`, each printed as "6.5 Overall, minimum bands 6.0": 084062B, 102305A, 097034K.
+  - The English writer refused the run as `held: MAPPING_VERSION_NOT_QUALIFIED`, so nothing was written.
+  - Qualifying the mapping is a separate approval. **For S1-Build or COORD-S1.**
+  - 61 courses remain `QUOTE_NOT_ON_PAGE` (M3).
+
+**4. Qualified keys not yet admitted:**
+- the 3 English band corrections above (blocked by mapping qualification);
+- the 121128M fee (blocked by the writer).
+
+**Open items, by owner:**
+
+| Owner | Item |
+|---|---|
+| S1-Build | 121128M fee writer loop |
+| S1-Build or COORD-S1 | English mapping qualification (3 corrections waiting) |
+| S1-Build | M3 quote wording (61 courses) |
+| COORD-S1 / S1-Build | Old `/study/course` links, now on about 263 courses |
+| Platform Admin | Retirement route for the 12 archived-handbook links (#3483) |
+| COORD-S1 | Why Monash was missing from today's daily link pass |
+
+HANDOVER
+Next destination: S1-Build (fee loop, English qualification, M3); COORD-S1 (missing daily pass, old links); Platform Admin (12 handbook links)
+Required action: take the items above with their owners.
+Next action: S2-Reader reads back the last 2 start-date receipts and the 4 page-text reads, then admits any further qualified keys through the existing writers.
+Next booking: none. Resumes on a reply.
+
+Finished: 18 Dec 2026, 18:25:51 AEDT
