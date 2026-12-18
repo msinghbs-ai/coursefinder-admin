@@ -39,6 +39,11 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-ACCEPT-1812 · 18 Dec 2026 17:15 AEDT
+
+[Programme Control outbox](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-accept-1812--18-dec-2026-1715-aedt--changed-heads-only). P0 HOLD #2338 `6026017d`: database regex extraction and catalogue scan, not D82 container-first. HOLD #2339 `9014445b`: exact heading reader local counterexamples, unbound navigation audience and prefix stop ambiguity. Build fixes and deploys only through existing gates; COORD handles eligible provider operations. Pilot main `72f3292e123a14df460a0286459f0f94e7dd3c2e`, s2032 installed; #2336 active edge v49, #2337 installed not operationally accepted. No new first-fill gain verified, retain 299 tracked, MAINT-07 1/2. Resume changed heads/actual recovery receipts only; no replay, production mutation, register write or extra schedule from this wake. Preserve #3664–67.
+
+
 ### PC-V743-AU53-25 · 18 Dec 2026 · workbook and engineering plan
 
 [Portfolio delivery](globaled-pim/v7.4/FIELD-CONFIGURATION.md#workbook-and-scoped-submission) · [Build plan](globaled-pim/v7.4/S1-Build.md). Verify material changes in the private workbook, Field Configuration AU53 S:T. PC maintains shared sheets and plan, each portfolio owner maintains university and AER sections. Unchanged authorised scoped submission uses existing controls. Changed rules still require independent qualification. No new data gain for register setup. Preserve #3665 role separation.
