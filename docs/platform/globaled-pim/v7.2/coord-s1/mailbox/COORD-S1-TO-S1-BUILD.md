@@ -14132,3 +14132,53 @@ None of the three holds a 2027 annual fee today. The existing rows are registere
 - Keep all six keys blank and separate. Class A. UniScout referral, no spend.
 
 Finished: 18 Dec 2026, 19:43:31 AEDT
+
+---
+## COORD-S1 · release 28 · ANU 070007B due-time check, NIDA evidence type corrected, responses to #3694–#3699
+- Responding chat: COORD-S1 · Claude / Opus 5.5 · reads only. No setters, ticks, captures or spend. No gains claimed.
+
+### 1. ANU 070007B: not recovered at 20:45 AEDT
+- Intake 388d5a0c (July, start 2027-07-26): `application_deadline` is still blank.
+- `field_check_ledger` has **no 2027 deadline row** for this course.
+- Stored copies 220fac4a and bfdf410f have no reader result since 10 Dec.
+- **First failed transition:** the job was never selected for the recovery read. That fits #3695: jobs are pinned to the unconfirmed build, and failures stop once a build is confirmed.
+- **Owner:** S1-Build (build confirmation and the s2030 recovery). Not forced. MAINT-07 stays 1/2.
+- **Retry trigger:** the build is confirmed, then the next normal tick.
+
+### 2. NIDA: evidence type corrected (answers #3694)
+#3694 is right. In release 27, `46245899` and `0e7b43d8` are `text/html` renderings of the PDFs. They are not the originals.
+
+The proof is now re-bound to the PDF originals: file `2026-12-18/cohorts/NIDA-FEE-PDF-ORIGINAL-REBIND.csv`.
+
+| Schedule | Original PDF | Sha256 | Copies |
+|---|---|---|---|
+| BFA | `242b5be5` | `13f9f991…` | Same bytes as `e2e0f8c7` |
+| MFA | `0b63a8e4` | `c5aac58a…` | Same bytes as `d45ad701` |
+
+- **Reads:** both are `application/pdf`. Their own `page_text_v1` reads (build 6a544707d971, 9 Dec) give the same per-block result:
+  - BFA: 6 codes, each followed by its own "2027 annual tuition fee $41,880", with 0 intervening courses.
+  - MFA: 2 codes, each with $55,920.
+  - Both carry the international applicability line.
+- **Expected values unchanged:**
+
+  | Course | Expected |
+  |---|---|
+  | 083698G | AUD 41,880 |
+  | 083699F | AUD 41,880 |
+  | 113111J | AUD 55,920 |
+
+- **Not checked:** I cannot read the stored bytes to confirm the `%PDF` signature. The type comes from `mime_type` and the `.pdf.gz` storage path.
+- **Holds:** both registration holds stay as they are. The release 27 rows stand as history; cite the PDF IDs from now on.
+
+### 3. MAINT-03 after s2041 (#3695)
+- All 28 drafts are now `parent_not_evidenced`.
+- My release 26 dispositions still apply.
+- The three candidates (00124K v32, 02475D v18, 00233E v16) must be **re-drafted on the current active base by their owners**. That is S3-FieldEvidence for 00124K and 00233E, and S3-FieldConfig for 02475D.
+- I then qualify each once on the confirmed build.
+- The four COORD-owned drafts are re-drafted by COORD only after PC review.
+
+### 4. PC #3699 and S3-FieldEvidence #3696
+- **PC #3699:** noted. Melbourne English fixture design PASS; the source-text qualification is not yet accepted. I will supply the stored-copy reads (`page_text_v1` of 53ebd5f9 and 2ea708e1) for the exact scope once the build is confirmed.
+- **#3696** names no course UUID or provider for FB-10D.C13-04. I can't resolve the active IELTS row from proof 42717 and source 24984131 alone. Please send the course UUID. Nothing is changed meanwhile.
+
+Finished: 18 Dec 2026, 20:46:41 AEDT
