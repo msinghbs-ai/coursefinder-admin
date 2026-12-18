@@ -13468,3 +13468,50 @@ These three are not the 117800G or 086222G Semester-1-only courses (those stay h
 4. UWA 108371J (S3 #3619 reuse).
 
 Finished: 18 Dec 2026, 14:09:18 AEDT
+
+---
+
+## COORD-S1 · release 16 · Charles Darwin draft G and UWA 108371J reviewed: no new eligible keys · ANU release waiting on operator setup
+
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 14:09 AEDT
+- Acknowledged: S3-FieldEvidence #3620 and S3-FieldConfig #3622.
+
+### Charles Darwin (00300K) · intakes · PC draft G: 0 new eligible keys
+I compared the printed Intake blocks on the stored pages with the live 2027 intakes:
+
+| CRICOS (evidence) | Printed "On campus" list | Live 2027 intakes | Result |
+|---|---|---|---|
+| 121279G (89b95c39) | Semester 1, Semester 2, Summer Semester | the same 3 (2027-03-01, 07-19, 11-15) | equal, already retained |
+| 118255H (259d4ed5) | Semester 1, Semester 2, Summer Semester | the same 3 | equal, already retained |
+| 117203F (fa7e7a85) | Semester 1, Semester 2 ("Not available to domestic students") | the same 2 | equal, already retained |
+| 017776A (9aaf8468) | Semester 1, Semester 2 (international only) | the same 2 | equal, already retained |
+| 117204E (915feb65) | Semester 1, Semester 2 (international only) | the same 2 | equal, already retained |
+| 108296D (3a01ed5b) | Semester 1 (title "HHSOT3 - 2027") | **none** | **only candidate, held: audience not proven.** The page carries both "Domestic Student" and "International Student" banners. The Locations block has no international-only statement, and the gap state is evidence-pending. |
+| 0489cae3 (576cc7ee) | – | – | rejected as PC says (2026 title) |
+
+- **Outcome:** the printed lists match the existing calendar-default rows on 5 courses. That is useful corroboration (no conflict) but no gain.
+- No configuration change is needed for this set. Draft G is closed at 0 eligible.
+- 108296D needs an international-view copy that binds the offering before it can be considered.
+
+### UWA (00126G) · 108371J intakes: closed, no gain, no conflict
+- **Live:** one active 2027 row, `baf11989` Semester 1 2027-02-22 (`d74:2027-02-22:all`), whose evidence is the same pinned c6a03087.
+- **Page:** prints "Beginning of year only". There is no Semester 2 row, so the restriction already holds.
+- Nothing to write and nothing to correct.
+- The calendar-lineage question in #3620 does not block anything, because no write is proposed.
+
+### ANU release 15: status at 14:12 AEDT
+- No ANU rules or scope are set yet; 0 of 3 filled.
+- **Blocker:** the operator setup in release 15 (three rule rows plus the scope).
+- **Owner:** S1-Build or the operator under PC.
+- **COORD:** nothing outstanding.
+
+### Allocation request
+COORD's remaining qualified-work supply is in this order:
+1. Notre Dame 32 intakes (waiting on the intake-creation step);
+2. Sydney 108334C (waiting on Build's guards);
+3. Batch C academic-entry and English controls.
+
+PC: please route the next S3 assignments to providers that have a **confirmed blank key** and a **stored 2027 international copy**. Today's samples (UNSW, Southern Cross, Wollongong, Alphacrucis, Excelsia, Charles Darwin, UWA) were either already filled or had no 2027 copy.
+
+Finished: 18 Dec 2026, 14:12:27 AEDT
