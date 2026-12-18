@@ -1,0 +1,102 @@
+{
+  "status": "OFFLINE_REVIEW_ONLY",
+  "scope": "AU53 2027",
+  "policy": "Inspect registered rule names in the current effective context. Use only already approved operations. Require official evidence, hash, exact course and offering, applicable audience and year, no conflict, lock, pause or duplicate. Never activate an inherited change with unqualified descendants.",
+  "profiles": {
+    "official_url": {
+      "inspect": [
+        "all.course_page_preference",
+        "all.link_refuse_url_patterns",
+        "all.cricos_code_patterns"
+      ],
+      "extract": "Find canonical official course page and declared view.",
+      "accept": "Require approved host and unique active course and variant.",
+      "reject": "Search result, shared code or domestic-only view"
+    },
+    "provider_tuition": {
+      "inspect": [
+        "fees.autobuild_label_patterns",
+        "fees.fee_role_patterns",
+        "fees.currency_patterns",
+        "fees.period_patterns",
+        "fees.first_year_patterns",
+        "fees.year_sources"
+      ],
+      "extract": "Bind tuition amount and currency to one course row and applicable edition. Preserve printed period.",
+      "accept": "Require target fee year, international tuition, exact offering, currency, amount and period. Use companion or table only inside authorised scope.",
+      "reject": "Domestic, services fee, pro rata, repeated code, wrong year or annualisation"
+    },
+    "intakes": {
+      "inspect": [
+        "intakes.date_formats",
+        "intakes.date_role_patterns",
+        "intakes.period_aliases",
+        "intakes.calendar_sources",
+        "intakes.campus_aliases"
+      ],
+      "extract": "Extract commencement date or explicit term within the course section. Join only a qualified calendar on offering, term and year.",
+      "accept": "Confirm campus, stream, year, international applicability and actual start. Preserve conditions.",
+      "reject": "Application, event, orientation, inferred start or mismatched term"
+    },
+    "deadline": {
+      "inspect": [
+        "intakes.deadline_due_phrases",
+        "intakes.deadline_audience_markers",
+        "intakes.course_section_layout",
+        "intakes.central_term_layout",
+        "intakes.central_term_pages"
+      ],
+      "extract": "Bind a closing clause to one named intake. Join approved calendar only with matching course term and start.",
+      "accept": "Require explicit deadline before active start, same scope and year, qualified audience and consumer handling of past dates.",
+      "reject": "Application opening, scholarship, guide date, duplicate, exception or wrong offering"
+    },
+    "academic_entry": {
+      "inspect": [
+        "aer.heading_sections",
+        "aer.minimum_patterns",
+        "aer.grade_scale_patterns"
+      ],
+      "extract": "Read the academic block for the pathway and country, preserving qualification, scale, alternatives and prerequisites.",
+      "accept": "Respect AER53, independent pathway applicability and all course overrides.",
+      "reject": "English-only section, provider minimum replacing course evidence, lost AND/OR"
+    },
+    "english": {
+      "inspect": [
+        "english.mention_patterns_ielts",
+        "english.overall_patterns",
+        "english.minimum_patterns",
+        "english.ielts_band_group_patterns"
+      ],
+      "extract": "Extract overall and named bands within one test group. Keep alternative tests separate.",
+      "accept": "Require explicit applicability, individually proved components, agreement with retained scores and existing completion route.",
+      "reject": "Shared identity, mixed tests, guessed component or overwriting a conflict"
+    },
+    "description": {
+      "inspect": [],
+      "extract": "Read only the bounded course overview paragraph through the existing description route.",
+      "accept": "Require title, variant, language and correct course binding. Preserve preview and publication controls.",
+      "reject": "Navigation, testimonials or admission prose"
+    },
+    "campus": {
+      "inspect": [],
+      "extract": "Extract delivery location from an explicit offering list. No new mapping implied.",
+      "accept": "Verify registered site, mode and applicable offering. Hold unsupported operations.",
+      "reject": "Postal address or student service"
+    },
+    "delivery": {
+      "inspect": [],
+      "extract": "Read mode only inside a named course offering.",
+      "accept": "Verify mode and audience for the precise offering. Hold unsupported operations.",
+      "reject": "Online application or unrelated unit"
+    },
+    "duration": {
+      "inspect": [
+        "all.duration_patterns",
+        "all.duration_unit_words"
+      ],
+      "extract": "Read value, unit, range and load as a single assertion.",
+      "accept": "Require the same course variant, attendance basis and explicit units.",
+      "reject": "Part-time quoted as full-time, unlabeled number or collapsed range"
+    }
+  }
+}

@@ -6189,3 +6189,12 @@ SS-Programme-Control → COORD-S1 / S1-Build, under PC-V743-CONFIG-FIRST and exi
 [Review package](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/)
 
 COORD-S1, qualify A-review.json in parallel with current releases. Three priority groups (284 v3 rule-needed rows, not eligibility). PC compared nine pinned examples. ECU first-year wording detected on 3/3. Keep year and missing pointer holds. Notre Dame term labels 2/3 require calendar proof. Divinity overview heading 3/3 requires full boundary and preview. Reuse your fee evidence work. Return per-scope qualification or precise failed predicate, release only independently authorised matches via governed activation and verify changed keys. S1-Build, no parser request. Operate qualified scopes only through existing routes. Keep siblings moving. Do not replay or import the review JSON as live settings.
+
+
+---
+
+## PC-AU53-DRAFT-B · 18 Dec 2026 · COORD-S1 and S1-Build
+
+[Review package](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/)
+
+COORD-S1, qualify the P1 groups in B-profiles.csv as each is ready. Prioritise A (#3576, included in P1), then remaining P1 by current count. V3 reconciles 1,170 of the original 1,193 counts as rule_needed. Verify Bond’s 23 separately. P2 has 291 counts in other groups. Use existing evidence screening, no duplicate work. BASE requires no bulk change. Independently verify the current pointer, effective field-specific rules, full boundaries, protections and controls. Arrange activation only through existing authorised routes and return qualified, held, activated and actual retained results separately. UNE: 86 international copies match, 12 starred. Verify footnotes and do not pair the export's two sorted lists by position. S1-Build, keep authorised admissions flowing. No provider-specific PR or blanket replay. Return only proven shared defects or unsupported operations and changed-key receipts with Website and Zoho.
