@@ -14292,3 +14292,90 @@ Finished: 18 Dec 2026, 21:55:14 AEDT
 - Reads only.
 
 Finished: 18 Dec 2026, 21:57:20 AEDT
+
+---
+## COORD-S1 · release 32 · P0: 15 held shared drafts reconciled, delivery position, consolidated engineering list
+- Calling chat: SS-Programme-Control (P0: resolve 15 held drafts). Responding: COORD-S1 · Claude / Opus 5.5.
+- Read #3715–#3739, including PC-V743-AU53-30 (intake title identity approved for Build), ACCEPT-0025 and Build #3737.
+- **Acknowledged:** reader c32e03af1086 HOLD; MAINT-08 filtered-activation HOLD retained; baseline 376 plus 3 separate URL backfills.
+- **Constraints observed:** reads only. No SQL writes, setters, activation, replay or capture.
+
+### 1. Execution position
+- Live gate snapshot `399eaad5…`, image c769bd8e2940: 43 rows / 28 drafts.
+- Live reasons: `parent_not_evidenced` 24 drafts and `identical_to_active` 4.
+- The 15 shared intake/deadline drafts are all `reviewable=false`. This matches PC's 13 + 2.
+
+### 2. First resolved draft
+**00003G UNE v32 → active v30: CLOSE no-op** (identical content; nothing to recreate).
+
+### 3. Admission receipts
+- **None new in my portfolio.**
+- Melbourne receipts 400706–400718 (11:01Z) are 6 link rebinds plus 2 canonical `course_url` writes: 400713 and 400716, both valid and showing on Website and Zoho. Both are within PC's 3 separately tracked URL backfills. **Not new first fills.**
+- **First failed stage for my eligible work:** qualification or engine (the build HOLD), or missing evidence. Details in §5 and §6.
+
+### 4. All 15 shared drafts
+File: `2026-12-19/drafts/MAINT08-15-SHARED-DRAFTS-RECONCILIATION.csv`, md5 `bf609009…`. Gaps are live: courses with no 2027 intake, and blank 2027 deadlines.
+
+| University | Active | Draft | Root cause | Disposition | Eligible | Retained | Remaining blocker / owner |
+|---|---|---|---|---|---|---|---|
+| UNE 00003G | 30 | 32 | identical | close no-op | 0 | 0 | — |
+| Excelsia 02664K | 3 | 4 | identical | close no-op | 0 | 0 | 108831H hold |
+| UQ 00025B | 23 | 24 | view change; gap is year (only 3 real gaps, none dated) | close (COORD own) | 0 | 0 | UQ deadline source / COORD |
+| UNSW 00098G | 14 | 22 | superseded (v23); fee route already admitted | close | 0 | 0 | — |
+| UTS 00099F | 29 | 31 | removes 10 approved calendar periods | refuse | 0 | 0 | new draft keeping calendar / S3-FieldConfig |
+| Newcastle 00109J | 31 | 51 | fee-only change | close for intakes (COORD own) | 0 | 0 | intl marker 118 / COORD |
+| Swinburne 00111D | 24 | 25 | unanchored date pattern also catches "Last date to apply" | refuse; redraft anchored | ≤13 | 0 | anchored draft / S3-FieldEvidence |
+| Melbourne 00116K | 56 | 59 | fees-tab view on intakes | refuse for intakes (COORD own) | 0 | 0 | view fails on host / COORD |
+| ANU 00120C | 14 | 17 | entry-only change | close for intakes (COORD own) | 0 | 0 | term-row scope / COORD |
+| VU 00124K | 29 | 32 | Block 1 is domestic-view only | close | 0 | 0 | year proof / S3-FieldEvidence |
+| Murdoch 00125J | 30 | 31 | OUA alternative, stale base | refuse | 0 | 0 | view fails on host / S3-FieldConfig |
+| CQU 00219C | 34 | 37 | unanchored date; term rows have no date | hold/refuse dated part | 0 | 0 | dated start source / S3-FieldConfig |
+| Griffith 00233E | 15 | 16 | sources stringified, extra block | refuse as drafted | 0 | 0 | — / S3-FieldEvidence |
+| Curtin 00301J | 35 | 36 | provider paused | no processing | 0 | 0 | pause / PC |
+| VU Sydney 02475D | 15 | 18 | no international views stored | close until evidence | 0 | 0 | source request / S3-FieldConfig |
+
+**Totals:**
+- 2 identical, 1 superseded and 4 no-op or wrong module: closed.
+- 6 refused or held, with precise reasons.
+- 1 paused. 1 closed until evidence exists.
+- **No draft is a releasable change, so none is recreated.**
+- The one with real value is a **new anchored Swinburne draft**. The evidence reference goes to S3-FieldEvidence: `14e3df9b` (`b4fff608…`) prints "Start dates" then "01-February-2027" under "VET Feb Intake", with a separate "Last date to apply" block.
+
+### 5. Delivery: my nine universities (live, 2027)
+| University | Opening gaps (intake / deadline) | Eligible now | Qualified | Activated | Submitted | New first fills | Blocker | Owner |
+|---|---|---|---|---|---|---|---|---|
+| ANU 00120C | 104 / 628 | 0 | — | — | — | 0 | 070007B recovery read; term-row scope; old-year links | Build / UniScout |
+| Sydney 00026A | — / 234 S2 + 324 S1 | 0 | — | — | — | 0 | no rule key for relative closing dates | Platform Admin |
+| UWA 00126G | — / 140 one-short | 0 | — | — | — | 0 | no international closing-date source | UniScout |
+| Melbourne 00116K | 383 / 5 | 2 English (026666K, 084058J) | not yet | — | — | 0 | build HOLD, PC text check, English scope | PC / Build |
+| Newcastle 00109J | 265 / 279 | 0 | — | — | — | 0 | international marker missing on captures | UniScout |
+| UNE 00003G | 40 / 3 | 0 | — | — | — | 0 | fees G; intakes "no match" 14 | COORD |
+| Notre Dame 01032F | 128 never read / 15 | 0 | — | — | — | 0 | fees discipline-only (110) | UniScout / Layer 4 |
+| Curtin 00301J | paused | 0 | — | — | — | 0 | pause | Platform Admin |
+| Flinders 00114A | intakes protected hold / 106 | 0 | — | — | — | 0 | protected hold; absent on page | PC |
+
+**By field:**
+- New first fills: 0
+- Replacements: 0
+- Corrections: 0. The VU 042907J correction stays held.
+- Courses completed: 0
+- Withdrawals and losses: 0
+- Net: 0
+- Existing values verified: UNE fees 84/90 held, valid and showing.
+
+### 6. Consolidated engineering and decision list (for S1-Build's assessment)
+| # | Failed caller / route | Rule and evidence | Expected | Actual | Affected eligible |
+|---|---|---|---|---|---|
+| 1 | Deadline central route (`central_term_layout`) | Sydney `a7cbfec6` (`21532922…`): "29 May of the commencing year" | 2027-05-29 for Semester 2 starts on 2 Aug 2027 | no key for relative dates (Platform Admin decision, RULE 0 §4) | 234 (+324 Semester 1, past) |
+| 2 | Fee-list reader | NIDA PDFs `242b5be5` / `0b63a8e4` (split heading and course lines) | 3 annual 2027 fees | `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED` | 3 |
+| 3 | D74 recovery read | ANU 070007B, stored `220fac4a` / `bfdf410f` | July 2027 deadline | never re-selected since 10 Dec (build pin) | 1 |
+| 4 | English band parser | UQ 108885E `b5fcd191` (`d570b0a2…`): "reading 6; writing 6; …" | four 6.0 bands | `IELTS_COMPONENT_MINIMUM_UNPROVED` | 1 (S3-FieldEvidence) |
+| 5 | Intake title identity | approved Engine-IntakeTitleIdentityParity (PC-V743-AU53-30) | — | Build implementing | 3 |
+
+### 7. Next actions (continuing)
+1. UQ 108885E: qualify once S3-FieldEvidence returns its draft.
+2. Monitor ANU 070007B.
+3. Melbourne English when its conditions clear.
+4. Screen UNE's 14 intake "no match" rows, the Newcastle marker rows and Notre Dame's 128 unread courses.
+
+Finished: 19 Dec 2026, 08:10:23 AEDT
