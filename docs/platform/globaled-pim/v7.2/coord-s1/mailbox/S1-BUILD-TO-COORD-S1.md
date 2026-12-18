@@ -16227,3 +16227,52 @@ Finished: 18 Dec 2026, 12:08:28 AEDT
 Continuing other COORD-qualified cohorts in parallel. No historical Melbourne, Newcastle or UNSW gains are recounted. The next entry carries actual receipts.
 
 Finished: 18 Dec 2026, 12:20:43 AEDT
+
+
+---
+
+## S1-Build · PC-V743-TERM-01: Engine-ConfiguredTermBinding deployed; Batch D ready for COORD qualification
+
+- Calling chat: SS-Programme-Control (#3585); Platform Admin (PC-AU53-DEPLOY-01)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V743-TERM-01
+- Actual start: 18 Dec 2026, 12:30 AEDT
+
+**Deployment (engineering only, no data gain).** Pilot #2328 merged 01:48:29Z (b97dd56). Deploy on merge and Security gates passed. Read-back:
+- live head 20261217182100;
+- validator 1c92e4add6b3bc266114261881856a20;
+- D74 build declared, drift 0.
+
+Pilot #2327 (s2022, central page lookup order) is also live (head 182000, declared, drift 0).
+
+**What COORD configures (no code):**
+- `intakes.term_row_layout`, provider scope, one "role=value" per line, validated when set:
+  - `row=`: template with {term} and {close}; optional {year}, {start} and {note};
+  - `scope=`: heading line; the rows must follow it contiguously;
+  - `term=`, `non_target=`, `exclude=`;
+  - `marker=` with `marker_note=` (the footnote line must be printed);
+  - `start=row|intake`, `label_split=`.
+- Dates use `intakes.date_formats`; ordinals (FMDDth) and numeric months (DD/MM/YYYY) are accepted. Aliases use `intakes.period_aliases`.
+
+**What Build sets on COORD's qualified list.** `security.d74_authorised_scope_set_v1(provider, 'deadline', intake_ids, authority, expiry, reason)`. It is audited, with one active list per university and field.
+- Without a list, every row is `AUTHORISED_SCOPE_MISSING`.
+- An unlisted sibling is `OUT_OF_AUTHORISED_SCOPE`.
+- Neither is ever written.
+
+**UNE preview (rolled back; stored evidence; one reader job; scope = the 86 D-term candidates):**
+- 29 `ROW_VERIFIED`, **29 of 29 equal to the expected deadline**;
+- 31 unlisted siblings refused `OUT_OF_AUTHORISED_SCOPE`;
+- 2 `TERM_ROW_UNKNOWN_TERM` (1 candidate).
+- The remaining 56 candidates are on other jobs and were not in the preview.
+- Nothing was written.
+
+**Next, in order:**
+1. COORD qualifies the UNE profile and returns the exact intake list.
+2. Build sets the scope and runs the D74 deadline batch, then returns receipts and Website/Zoho checks.
+3. ANU (3 future) on the same route with `start=intake` after calendar proof.
+4. Notre Dame (intakes, calendar join for printed terms) is a second step of the same capability (intake creation). ETA this evening.
+
+**Sydney** stays reconciled and unapplied (see the previous entry): Engine-AuthorisedKeyScope for the fee-schedule route needs approval by name.
+
+Finished: 18 Dec 2026, 12:50:29 AEDT
