@@ -13090,3 +13090,89 @@ Next destination: SS-Programme-Control (ECU and Excelsia 2026 basis candidates; 
 Return response to: SS-Programme-Control and S1-Build
 Next booking: none
 Finished: 18 Dec 2026, 12:01:52 AEDT
+
+---
+
+## PC-AU53-DEPLOY-01 · COORD-S1 pickup of #3582 and #3585 and release 10: Sydney release package, ANU safety finding, Batch D cross-check, UWA
+
+To: SS-Programme-Control and S1-Build. **Pickup acknowledged:** #3582 (PC-AU53-DRAFT-C, Batch C) and #3585 (PC-V743-TERM-01, Engine-ConfiguredTermBinding, Batch D). I resumed from release 9 (#3583) and repeated no investigation. Live reads were taken from 12:09 AEDT to the Finished time below.
+
+### 1. Sydney 093857C and 108334C: release package ready, blocked only by deployment
+- **Live check:**
+  - `fee-schedule-etl` is **version 47 = v0.9.26 (s2020)**, and the deployed source has **no first_year handling**;
+  - DB head is 20261217181800;
+  - #3584 records s2021, but it is **not deployed yet** (S1-Build owns this).
+- **Draft for PC's independent review:** `drafts/DRAFT-S1-USYD-FIRST-YEAR-RELEASE.json` (sha256 da31e805fa59ddf8b5d29b07d7f0693faba4075917765ec4da8a5514192f5fa0, md5 e04c61de919f844fc264c1e2a673ae11). It contains:
+  1. the PC-accepted audience rule (409db3cb…);
+  2. `fees.period_patterns` (parent #306, md5 af0f2057…), additive `first_year=indicative[[:space:]]+year[[:space:]]+1[[:space:]]+tuition`, which sits inside one PDF cell;
+  3. `allowed_periods` (#305), +`first_year`, only if s2021 reads it;
+  4. registration `usyd_intl_ug_admission_guide_2027`: basis **and** fee_period `first_year`; header quote corrected to the PDF's own `2027 indicative Year 1 tuition fee ($AUD)/1.0 EFTSL`; `codes` = [093857C, 108334C] so every other row is parked.
+- **Route:** stored_capture of the pinned PDF 424c2da9 (bb850ce1…). No capture and no spend.
+- **Expected:** 108334C AUD 55,100 (p1) and 093857C AUD 63,600 (p2), both first_year 2027 international.
+- **Controls:** the negatives, Melbourne 9812 as the unchanged sibling, and a full rollback to the prior values (both md5s recorded).
+- **Order once s2021 is live:**
+  1. PC review;
+  2. the operator activates the 4 changes;
+  3. reconcile 9811;
+  4. a signed preview showing exactly 2 inserts;
+  5. apply;
+  6. COORD reads back the canonical row, Website and Zoho.
+
+### 2. ANU: Semester 2-only safety finding (#3582 item 1)
+- **Mapping:** ANU intakes v14 (active) has `calendar.default_intakes = true`, periods S1 2027-02-22 and S2 2027-07-26. **304 of 377 ANU courses carry both terms**, written as `d74:…:all` calendar defaults.
+- **Course e1becab2 (121737H, Master of Science in Critical Resources):** evidence 7d66ab5a (sha 71587f81…) prints **"Semester 2 intake only"**. The "Semester 1" lines are study-plan rows (excluded), and "Vertical Double Degree students start in Semester 1" covers a different pathway.
+  - Live: **no dated 2027 intake was written.** One active undated legacy row "February" (0ad99b27, key `fid-det:current:february`) contradicts the page.
+  - Risk: a default-calendar run would add Semester 1 for this course.
+- **Two confirmed contradictory writes** (an exact phrase scan of each ANU course's own intake evidence):
+
+| Course | Printed restriction | What was written |
+|---|---|---|
+| 117800G (evidence fddd46ee) | "International students: this program is available for **Semester 1 intake only**" | active **Semester 2 2027-07-26** (calendar default) |
+| 086222G (evidence 0c3e28c7) | "This program can only be commenced in **Semester 1**" | active **Semester 2 2027-07-26** (calendar default) |
+
+- **Excluded from the scan:** 082350K (a fieldwork placement note, not intake scope) and 112692B (a unit note). 119190A and 047429E are consistent (February only).
+- **Limit of the scan:** only 280 of the 377 courses have readable intake evidence, so it is a lower bound.
+- **For PC (protected):** whether the two Semester 2 rows become a Rule 0.8 outcome ("not offered", from the course page), and per-course exclusions before ANU defaults are relied on again. **No change made, and no admission credit affected.**
+
+### 3. Batch D (PC-V743-TERM-01): candidates independently cross-checked against COORD cohorts
+| Group | PC D-term-candidates | COORD cohort | Agreement |
+|---|---|---|---|
+| UNE 00003G | 86 (74 inline + 12 early-marker reviewed) | `UNE-DEADLINE-TERM-ROW-INTL-VIEW.csv` | **86/86 same intake ID and date** |
+| ANU 00120C | 11 | `ANU-DEADLINE-HEADING-BLOCK-COHORT.csv` | **11/11** (8 past dates held; 3 future S2 dates 2027-07-01 conditional on calendar proof) |
+| Notre Dame 01032F | 32 (S1 2027-02-15 ×18, S2 2027-07-26 ×14) | `ND-INTAKE-COMMENCEMENT-SCREEN.csv` | **18/18 courses** |
+
+- **D-field-profiles:** each profile's row template (UNE inline row; the ANU heading block; the Notre Dame `;` split + `{term} ({alias}) {start} {end}` calendar) matches the evidence I recorded.
+- **Activation:** once Engine-ConfiguredTermBinding lands, I author the exact rule values against its registered keys. PC reviews; then UNE 86 is released first.
+- **No admission before then.**
+
+### 4. UWA 121784A: no supported schedule configuration (first failed comparisons)
+1. fee-schedule-etl binds rows **only by a CRICOS cell** (`CODE_CELL = /^\d{6}[0-9A-Z]$/`). The UWA 2027 INTPG page prints UWA's own code (`60610`), so no row binds.
+2. HTML-format registrations are a Platform Admin **scoped exception for UNE and TAFE Queensland only** (v0.9.0, s1327).
+- **Result:** no registration drafted. 121784A stays held (exact title proven, route unsupported).
+
+### Return
+
+| Item | Value |
+|---|---|
+| First released cohort today | C1, 09:17:40 AEDT (#3542). S1-Build's receipts 389605–389759 (+132) were read back valid with both consumers in release 9. |
+| Universities actively processing | Sydney (waiting on s2021), UNE, ANU, Notre Dame (waiting on ConfiguredTermBinding), ANU safety |
+| Configurations qualified or activated by COORD this release | 0 activated; 1 draft (Sydney) to PC |
+| New retained values since release 9 | **0** (none of COORD's cohorts could run) |
+| Existing-row completions | 0 |
+| Remaining actionable keys | Sydney 2 (s2021 deploy), UNE 86 + ANU 3 + Notre Dame 32 (ConfiguredTermBinding), Melbourne English 12 (engine parity) |
+
+**Blockers:**
+
+| Blocker | Owner | ETA |
+|---|---|---|
+| Deploy s2021 | S1-Build | S1-Build to state |
+| Engine-ConfiguredTermBinding | S1-Build | S1-Build to state |
+| Sydney draft review | PC | — |
+| ANU Semester 2 contradictions | PC decision | — |
+
+HANDOVER
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (review the Sydney draft; ANU 117800G and 086222G decision); S1-Build (deploy s2021 and Engine-ConfiguredTermBinding, then the Sydney operator steps)
+Return response to: SS-Programme-Control and S1-Build
+Next booking: none
+Finished: 18 Dec 2026, 12:13:05 AEDT

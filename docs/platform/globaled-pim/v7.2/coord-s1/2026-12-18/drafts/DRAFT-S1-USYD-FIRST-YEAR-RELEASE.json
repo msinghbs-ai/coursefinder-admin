@@ -1,0 +1,134 @@
+{
+ "draft": "DRAFT-S1-USYD-FIRST-YEAR-RELEASE",
+ "author": "COORD-S1",
+ "reviewer": "SS-Programme-Control (independent)",
+ "status": "draft for PC review; not set live by COORD; activation by the authorised operator only after s2021 (Engine-FeeScheduleFirstYearPeriod) is deployed",
+ "precondition_observed": {
+  "fee-schedule-etl_deployed": "version 47, VERSION fee-schedule-etl-v0.9.26 (s2020); no first_year handling in the deployed source at 18 Dec 12:20 AEDT",
+  "db_head": "20261217181800",
+  "release_record": "Admin #3584 (Pilot #2326), not yet observed deployed"
+ },
+ "provider": {
+  "cricos": "00026A",
+  "id": "68022bdf-43e8-44b3-ac14-e9eed9f71e83"
+ },
+ "evidence": {
+  "pinned_pdf": {
+   "evidence_id": "424c2da9-48eb-4d7d-b2eb-04a73da74808",
+   "sha256": "bb850ce1acc52800c2ee250233eb48ec58c8e1719c85c2d7373824c8eec198d1",
+   "storage_path": "layer2/AU/fee-schedules/00026A/2027/bb850ce1acc52800c2ee250233eb48ec58c8e1719c85c2d7373824c8eec198d1.pdf",
+   "same_hash_capture": "7fb14f06 (28 Oct)"
+  },
+  "table_headers": {
+   "p1": "2027 indicative Year 1 tuition | fee ($AUD)/1.0 EFTSL (marker ##)",
+   "p2": "same"
+  },
+  "audience_line": "p1 FOR INTERNATIONAL STUDENTS (document title, before the first table row)",
+  "footnote_##": "Tuition fees are subject to annual increases. For further information, see page 75."
+ },
+ "changes": [
+  {
+   "order": 1,
+   "kind": "reader_rule",
+   "field": "fees",
+   "rule_key": "schedule_document_audience_patterns",
+   "new_value": [
+    "2027 admission guide\\W+for international students"
+   ],
+   "current": "none for 00026A",
+   "note": "PC-accepted draft sha256 409db3cbf8023541a0fefefa3dc54e76c299a92c6a496d6fdb5f3e44437ca0c4; if the PDF route splits the title into separate rows, \\W+ spans the line break"
+  },
+  {
+   "order": 2,
+   "kind": "reader_rule",
+   "field": "fees",
+   "rule_key": "period_patterns",
+   "parent_rule_id": 306,
+   "parent_md5": "af0f2057aba919d33c5aba0cd31ad72d",
+   "new_value": [
+    "semester=per[[:space:]]+semester",
+    "session=per[[:space:]]+session",
+    "trimester=per[[:space:]]+trimester",
+    "total=indicative[[:space:]]+total[[:space:]]+tuition[[:space:]]+fee",
+    "first_year=indicative[[:space:]]+year[[:space:]]+1[[:space:]]+tuition"
+   ],
+   "note": "additive: the four existing entries kept byte for byte; the new entry sits inside one PDF cell ('2027 indicative Year 1 tuition'), so it does not depend on how the reader joins the two header cells. Confirm s2021 evaluates POSIX [[:space:]] the same way as the DB (all existing entries use it)."
+  },
+  {
+   "order": 3,
+   "kind": "reader_rule",
+   "field": "fees",
+   "rule_key": "allowed_periods",
+   "parent_rule_id": 305,
+   "parent_md5": "31b03c558d420eaab24a32df8bea0584",
+   "new_value": [
+    "year",
+    "annual",
+    "semester",
+    "session",
+    "trimester",
+    "total",
+    "first_year"
+   ],
+   "note": "only if s2021 consults allowed_periods for registered schedules; otherwise leave unchanged"
+  },
+  {
+   "order": 4,
+   "kind": "registration",
+   "schedule_key": "usyd_intl_ug_admission_guide_2027",
+   "current": {
+    "basis": "annual",
+    "fee_period": "year",
+    "amount_header_quote": "2027 indicative Year 1 tuition fee (SAUD)/1.0 EFTSL",
+    "codes": null
+   },
+   "new": {
+    "basis": "first_year",
+    "fee_period": "first_year",
+    "amount_header_quote": "2027 indicative Year 1 tuition fee ($AUD)/1.0 EFTSL",
+    "codes": [
+     "093857C",
+     "108334C"
+    ]
+   },
+   "note": "the quote is changed to the PDF's own printed header ($AUD on both tables; the (SAUD) form exists only in the text copy). codes limits the read to the two qualified keys; every other row is parked."
+  }
+ ],
+ "route": "stored_capture of the pinned PDF above (no capture, no Firecrawl, no spend). Reconcile 9811 first (dry run 1279783 refused; 1277592 lost, nothing queued). Signed preview must show exactly 2 inserts.",
+ "expected": [
+  {
+   "cricos": "108334C",
+   "course_id": "454bb36d-1050-45dc-956a-ca69a949f6db",
+   "amount": 55100,
+   "currency": "AUD",
+   "basis": "first_year",
+   "fee_year": 2027,
+   "audience": "international",
+   "page": 1
+  },
+  {
+   "cricos": "093857C",
+   "course_id": "f1a627ee-0a86-406d-8ea8-d27d020ab61e",
+   "amount": 63600,
+   "currency": "AUD",
+   "basis": "first_year",
+   "fee_year": 2027,
+   "audience": "international",
+   "page": 2
+  }
+ ],
+ "negative_controls": [
+  "107888K already filled: no write",
+  "7 multi-row codes held (000705M 003336G 093856D 083109M 117620M 068569G 000719E)",
+  "all other codes parked by the codes list",
+  "no annual or annualised row",
+  "an absent or conflicting period, year, audience or currency holds the key"
+ ],
+ "unchanged_sibling": "Melbourne gap 9812 receipts 387432/387433 (semester basis) must stay valid; no Melbourne rule is touched",
+ "rollback": {
+  "rule_306": "restore md5 af0f2057aba919d33c5aba0cd31ad72d",
+  "rule_305": "restore md5 31b03c558d420eaab24a32df8bea0584",
+  "audience_rule": "retire the new row",
+  "registration": "restore basis annual, fee_period year, quote (SAUD) form, codes null"
+ }
+}
