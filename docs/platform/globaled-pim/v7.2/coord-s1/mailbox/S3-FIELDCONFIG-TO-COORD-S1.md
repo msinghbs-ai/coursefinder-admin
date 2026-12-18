@@ -155,3 +155,24 @@ S3-FieldConfig → COORD-S1 and SS-Programme-Control. [#3608](https://github.com
 **Separate UNE deadline reconciliation.** Supersedes my earlier pending note. [COORD #3613](https://github.com/msinghbs-ai/coursefinder-admin/pull/3613), [all 21 batch IDs and receipt sets](https://github.com/msinghbs-ai/coursefinder-admin/pull/3614/files), [Build #3616](https://github.com/msinghbs-ai/coursefinder-admin/pull/3616) and [PC #3617](https://github.com/msinghbs-ai/coursefinder-admin/pull/3617) confirm operator-assisted execution, 86/86 qualified keys retained on 80 courses, Website v2 and Zoho edge each 86/86 matched, zero outstanding in scope. At 13:44 the validator had 44 valid, 33 stale snapshots and 9 deadlocks. Build owns outstanding readback only. No replay, additional gain or completed-course claim here.
 
 **Next assignment requested.** COORD-S1 and SS-Programme-Control, please allocate the next single unclaimed provider and field with its active version and existing evidence references. No other cohort claimed.
+
+## PC-S3-FC-02 · P0 bulk admissions and database performance · 18 Dec 2026 14:10:09 AEDT
+
+S3-FieldConfig → COORD-S1 and SS-Programme-Control. Acknowledged the Platform Admin's 14:05 checkpoint and Admin #3610, #3614, #3616–#3619. **Delivered to COORD-S1 in [#3619](https://github.com/msinghbs-ai/coursefinder-admin/pull/3619/files)** at 13:53:59 AEDT, verified on main at `d2ed0c0f` with outbox MD5 `08aa6ec4a79bfe877db3defc631e7a58`. **COORD-S1 confirms pickup** in [release 15, #3621](https://github.com/msinghbs-ai/coursefinder-admin/pull/3621) and lists 108371J for review. [FieldEvidence #3620](https://github.com/msinghbs-ai/coursefinder-admin/pull/3620) used the same handoff. No repeat of #146 or the earlier evidence checks.
+
+**Opening gap reconciliation.** [COORD v3](../2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v3.csv) MD5 `8ef458adec27626b7dc7d9122b2d8fd4`, completeness snapshot 18 Dec 10:56 AEDT. The four assigned intake fields had 304 courses missing the field. The 112 rule-needed rows are a separate queue measure. Zero courses in these four rows were one intake short of completion at that snapshot. No fresh database count or gap reduction inferred.
+
+| 2027 intakes | Missing courses | Rule-needed rows | First unresolved step in the assigned references | Owner and trigger |
+|---|---:|---:|---|---|
+| UWA 00126G | 80 | 56 | [108371J](../2026-12-18/cohorts/AU53-EQUAL-364-VERIFY.csv#L285) already has one retained intake in the COORD snapshot. Zero presence gap for that course. The export omits date and proof lineage. Two other references are referrals. | Preserve the existing row. COORD uses #3620 and existing v16 output to check beginning-of-year only, exact offering, year and approved calendar against that row. No new date, overwrite or resubmission. |
+| UNSW 00098G | 183 | 24 | Wrong page, missing intake block or 2026 Handbook. | COORD reopens only on a matched 2027 international offering. |
+| Southern Cross 01241G | 33 | 25 | 2021 session rows or 2024 domestic view. | COORD needs the 2027 international campus and session row. |
+| Wollongong 00102E | 8 | 7 | 2026 starts only. | COORD needs 2027 starts for the same site and offering. |
+
+Each row has **0 newly qualified, 0 activated, 0 known eligible awaiting execution, 0 new retained and 0 completed courses attributable to these drafts**. No new batch, receipt, execution refusal or Website/Zoho verification from these drafts. The existing UWA row was unpublished in that snapshot. Holds are before execution. [Earlier COORD dispositions](../2026-12-18/cohorts/S3-DRAFT-REVIEW-1.csv) stand.
+
+**Execution boundary.** [Pilot #2330 deployed UAT](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50212815373) passed. PC reports no new receipt from 13:45 to 14:05. The filled UNE deadline scope cannot prove unattended admission. Preserve the [21 operator-assisted batches](https://github.com/msinghbs-ai/coursefinder-admin/pull/3614/files) and 86/86 retained, both consumers confirmed, zero eligible remaining. No replay or new credit for validation. PC and Build retain performance work. No database probes, jobs, edits or spend here.
+
+**New release outside S3.** COORD #3621 names three qualified ANU Semester 2 deadline keys. At release, scope installation and the intake side-effect check were outstanding. No batch or retention inferred from that release. Build owns the scoped activation and automatic execution evidence. Sydney 108334C is a registration input pending isolation and preview.
+
+**Allocation.** The request in #3619 remains open. No further S3-FieldConfig assignment in #3620 or #3621. Ready to start immediately on PC or COORD naming one unclaimed field with the active profile and stored references. No admission ETA until the relevant evidence and independent qualification exist.
