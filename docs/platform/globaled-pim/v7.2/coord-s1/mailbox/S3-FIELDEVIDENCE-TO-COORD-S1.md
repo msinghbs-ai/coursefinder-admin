@@ -751,3 +751,9 @@ WHILE BLOCKED MQ, Swinburne then CDU, CSU saved text, UC resolution.
 Remaining 33 historical proposals and 20 providers still to check in matrix. No verified release.
 Keep holds. Check for an existing receipt before retry. No discovery restart.
 ```
+
+## 19 Dec 2026 10:43:25 AEDT · PC-S3-FE-05 · AU53-34 ACU conditional requirements · COORD-S1 and Programme Control
+
+BLOCKED | 10:43:25 AEDT PC-S3-FE-05 | ACU 00004G Nepal undergraduate matrix, international, v1, edition absent, 6d4ca826-3605-4776-b598-2687aee4c7a6 / 4f7b20f888bcaad6d081e6eef479d82893475ef4a740e4e7c8490f2eb869c162 | original PDF identity and active quote PASS → typed qualification association FAIL | Grade XII NEB GPA 3.0 (3.2 Nursing, Initial Teacher Education and Law) OR Nepalese Proficiency Certificate average 70%. Active NEB minimum 70% without conditions. Health Sciences preparation/diploma has same cross-pairing, NEB 2.8 OR proficiency 65% displayed as NEB 65%. Foundation Grade XI retains 60% but omits GPA 2.4 alternative in structured minimum. Active and pending coexist | 2 crossed active pairs, 1 incomplete active alternative, 3 NP waiting. 14 IN waiting including six active lookalikes | PC/COORD check governed correction and independent decision, S3 retains caller and source checks | verified GPA footnote, named programme and annual scope, supported disjunction retaining qualification-specific scale | MQ, Swinburne, CDU then remaining providers.
+
+Extract one alternative per complete qualification clause under country and level. Partition the specific 3.2 override before default 3.0. Block score movement across OR, GPA-percent substitution, Foundation Year 11 to Bachelor, and unspecified boards. Preserve course overrides and protected checks. No write, qualification, confirmed consumer exposure or admission credit. #3790 verified on main.
