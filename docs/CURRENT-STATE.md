@@ -1,3 +1,5 @@
+- **19 Dec 2026, s2060 (Pilot #2365):** Engine-RelativeClosingDate (#3762): configured relative international closing dates (audience line, closing and start labels, phrases with year offsets, start heading, levels) resolved against the printed start on the same page; protected checks kept; past dates left blank.
+
 - **19 Dec 2026, s2059 (Pilot #2364):** Engine-EnglishModuleComparisonScope (#3762): English qualification counts only cases the module can read (evidence role of the job route or a configured companion page, reporting year, international course); others reported as out_of_route with a reason; minimums unchanged; nothing activated.
 
 - **19 Dec 2026, s2058 (Pilot #2363):** MAINT-05 (PC-V743-ACCEPT-0025): the release check dates each field's proof code by its found dependency closure (transitive, never another field's proofs), counts removed keys, and excludes comparisons of jobs whose mapping is not active now (inactive_mapping_jobs).
