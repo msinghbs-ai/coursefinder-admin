@@ -1,0 +1,755 @@
+{
+  "mode": "OFFLINE_TEST_ONLY",
+  "author": "SS-Programme-Control",
+  "qualifier": "COORD-S1",
+  "academic_entry": [
+    {
+      "code": "01032F",
+      "field": "aer.heading_sections",
+      "draft": [
+        "start=Entry requirements",
+        "stop=Fees and costs",
+        "kind:prior_qualification=hold a bachelor degree",
+        "max_lines=40"
+      ],
+      "review": "No inferred audience. Check catalogue identity, international applicability and all alternatives and prerequisites before a Layer 4 proposal. Reject if current supported audience setting cannot represent evidence. Never derive a standalone course minimum.",
+      "controls": [
+        {
+          "course": "071db760-f4b0-4afc-a434-b3ddbcad4192",
+          "evidence": "92099016-ffd1-489c-b96c-b5109d07ea90",
+          "sha256": "238fa9fccb537d50b4b14ad616974af73c85a5f4808b102ebd0845b7faee4429",
+          "binding": "exact_title",
+          "headings": 1,
+          "sectionsWithPhrase": 1
+        },
+        {
+          "course": "17e1c5a9-70a2-4346-98b8-b5b69b7b9ab2",
+          "evidence": "eb7fc545-35f5-4360-81e6-0acab41bb53e",
+          "sha256": "432800c4fe2acfe9ccad6af94ef6d8be636c8f621112972c427eae35c29a6bf7",
+          "binding": "cricos_code",
+          "headings": 1,
+          "sectionsWithPhrase": 0
+        },
+        {
+          "course": "a453e8f0-20fd-4b80-9ba2-0842b68d317c",
+          "evidence": "fbcd3aaa-4e0c-41f7-a18c-811a345c4ff1",
+          "sha256": "621922d6a9a6e20b4a905d960f5d425aa5f945ff6e1cb5a5ac0fb90c1eee069e",
+          "binding": "cricos_code",
+          "headings": 1,
+          "sectionsWithPhrase": 0
+        }
+      ]
+    },
+    {
+      "code": "00958A",
+      "field": "aer.heading_sections",
+      "draft": [
+        "start=Entry Requirements",
+        "stop=How to Apply",
+        "kind:prior_qualification=Completion of an AQF Level 7 Bachelor degree",
+        "max_lines=28"
+      ],
+      "review": "No inferred audience. Check catalogue identity, international applicability and all alternatives and prerequisites before a Layer 4 proposal. Reject if current supported audience setting cannot represent evidence. Never derive a standalone course minimum.",
+      "controls": [
+        {
+          "course": "0fc447db-85d8-4b0c-9d03-7f4b7292e854",
+          "evidence": "49a19b5a-bb15-41cc-9644-a85e94652bdc",
+          "sha256": "0c8b53754dd50cc9a40ab639ecb30d20897f2bd5f9daac471445a107073197a1",
+          "binding": "host_page",
+          "headings": 1,
+          "sectionsWithPhrase": 1
+        },
+        {
+          "course": "2a879824-63f7-40c3-8fe5-9c7bff4fba86",
+          "evidence": "d6c31ddc-6055-4bd8-b595-049714d8dc45",
+          "sha256": "94d568e62cd54865ddd494d7792f6e1b230afe2d7e27b690025d98e63a302a8f",
+          "binding": "host_page",
+          "headings": 0,
+          "sectionsWithPhrase": 0
+        },
+        {
+          "course": "2f641364-77a7-4349-b9a8-3e7371fe96d9",
+          "evidence": "172047b6-5744-407f-bd31-5057ebc57fe5",
+          "sha256": "a3370ae342c1846d9a3a95cf6d071d320ef43237b11aafbf36ceb24be19ad7fa",
+          "binding": "cricos_code",
+          "headings": 1,
+          "sectionsWithPhrase": 0
+        }
+      ]
+    },
+    {
+      "code": "00115M",
+      "field": "aer.heading_sections",
+      "draft": [
+        "start=Academic entry requirement",
+        "stop=Selection criteria",
+        "kind:prior_qualification=Successful completion of an Australian bachelor degree",
+        "max_lines=12"
+      ],
+      "review": "No inferred audience. Check catalogue identity, international applicability and all alternatives and prerequisites before a Layer 4 proposal. Reject if current supported audience setting cannot represent evidence. Never derive a standalone course minimum.",
+      "controls": [
+        {
+          "course": "01a2bd0c-aebc-45ec-ac72-63faf18a785a",
+          "evidence": "033749fd-1622-419d-ba93-83b21e7cb312",
+          "sha256": "02fdee404a680016e4c423fa06ffb48e31d4bdb45d4852b765fb70bbccc894bf",
+          "binding": "exact_title",
+          "headings": 1,
+          "sectionsWithPhrase": 1
+        },
+        {
+          "course": "030b3f1c-277a-463b-8522-46d0d74d8b30",
+          "evidence": "ca4d9a46-1ec2-4488-9070-b02e728eeb60",
+          "sha256": "f3d96a6692aba69b11da710e5e2538dbfced697692cabfb92a9720e0709e70c3",
+          "binding": "cricos_code",
+          "headings": 0,
+          "sectionsWithPhrase": 0
+        },
+        {
+          "course": "0345dedc-8c16-44a5-9b79-614a9990ac7f",
+          "evidence": "5bb944cf-8eaa-4513-bf75-079513d84014",
+          "sha256": "6656be5a67b3e3ae2d6fd1a72a4332dd387a7f64b60ae780fc464c5828e17295",
+          "binding": "cricos_code",
+          "headings": 0,
+          "sectionsWithPhrase": 0
+        }
+      ]
+    },
+    {
+      "code": "00026A",
+      "field": "aer.heading_sections",
+      "draft": [
+        "start=Entry requirements",
+        "stop=English Language Requirements",
+        "kind:prior_qualification=Australian bachelor's degree",
+        "max_lines=14"
+      ],
+      "review": "No inferred audience. Check catalogue identity, international applicability and all alternatives and prerequisites before a Layer 4 proposal. Reject if current supported audience setting cannot represent evidence. Never derive a standalone course minimum.",
+      "controls": [
+        {
+          "course": "0051d618-36c5-49b6-923e-fb1669ec6b99",
+          "evidence": "bdd63071-bbb2-4db4-b0a1-824ba276b9fc",
+          "sha256": "24e30da80c3fd774b2e51763bcb850d49005d4b9d5595c6f73861eacd791e4ce",
+          "binding": "exact_title",
+          "headings": 1,
+          "sectionsWithPhrase": 1
+        },
+        {
+          "course": "05b20e91-d157-4ead-ac87-1df7d0f9be50",
+          "evidence": "0b233c3e-3144-4ac6-94dd-f6d11cb2bddf",
+          "sha256": "5b3d5c3c48892e747ec010cb6c52d099d18537c436eec22f9cf09360c7b46646",
+          "binding": "exact_title",
+          "headings": 1,
+          "sectionsWithPhrase": 0
+        },
+        {
+          "course": "08a3232a-c4bb-4264-a3e6-e5e8cd6a86c2",
+          "evidence": "c8626b85-cbbb-464f-b1ea-d646277dcdf2",
+          "sha256": "ab8b5b8f70c653d9f99d0fa07ffdee9e18da4781411f0cd710cbd6f43f04fa16",
+          "binding": "cricos_code",
+          "headings": 2,
+          "sectionsWithPhrase": 0
+        }
+      ]
+    },
+    {
+      "code": "00126G",
+      "field": "aer.heading_sections",
+      "draft": [
+        "start=Admission requirements",
+        "stop=Admission ranking and selection",
+        "kind:prior_qualification=bachelor",
+        "max_lines=8"
+      ],
+      "review": "No inferred audience. Check catalogue identity, international applicability and all alternatives and prerequisites before a Layer 4 proposal. Reject if current supported audience setting cannot represent evidence. Never derive a standalone course minimum.",
+      "controls": [
+        {
+          "course": "00598d2d-b6d9-4e0d-999f-64b2ca1128bb",
+          "evidence": "10478e86-8899-441f-86e7-b1a3eeeef515",
+          "sha256": "d545bea07961836dd6a6953c474d589ab8ec8d2538bb5c673c39eb7fd93bcd18",
+          "binding": "cricos_code",
+          "headings": 1,
+          "sectionsWithPhrase": 1
+        },
+        {
+          "course": "009ab14b-a184-47c2-aab6-5999abaef7e9",
+          "evidence": "c6a03087-ff91-4057-8c51-fb5d363ef55e",
+          "sha256": "0aaf382623cb1070daeb8b49db3788d480cfbee2437a21c705180c1dee1fa9ca",
+          "binding": "cricos_code",
+          "headings": 1,
+          "sectionsWithPhrase": 0
+        },
+        {
+          "course": "0271442e-fa80-400c-9404-7c7fd5cc8dc5",
+          "evidence": "b23feab8-06ce-49f3-a7fc-72bc6994be77",
+          "sha256": "da900fd2f6805467e68483136e5562d915dcf15f14139ada4285b27b77c927ed",
+          "binding": "cricos_code",
+          "headings": 6,
+          "sectionsWithPhrase": 0
+        }
+      ]
+    },
+    {
+      "code": "02225M",
+      "field": "aer.heading_sections",
+      "draft": [
+        "start=Academic entry requirements",
+        "stop=English language requirements",
+        "kind:prior_qualification=Australian university bachelor's degree",
+        "max_lines=20"
+      ],
+      "review": "No inferred audience. Check catalogue identity, international applicability and all alternatives and prerequisites before a Layer 4 proposal. Reject if current supported audience setting cannot represent evidence. Never derive a standalone course minimum.",
+      "controls": [
+        {
+          "course": "40887347-a454-42fb-95f7-969cf3cb337f",
+          "evidence": "eda7612f-019d-4c91-b75e-ee6333c7c1fb",
+          "sha256": "754c7b8ca912df14288b103cf65439a68f53373f073c2277dbb7d0178337b892",
+          "binding": "manual",
+          "headings": 1,
+          "sectionsWithPhrase": 1
+        },
+        {
+          "course": "84e74443-f894-4596-9764-4e19725956ab",
+          "evidence": "8893ef76-1617-4bf7-8239-2a484768cbb1",
+          "sha256": "3b4d39be877b2bdcde8b1f4ab06ac3bf4cd7a8cfbdfecb9ee83a5aa62e8564c4",
+          "binding": "exact_title",
+          "headings": 1,
+          "sectionsWithPhrase": 0
+        },
+        {
+          "course": "973cc122-f172-4ef6-a2f4-b9450faab781",
+          "evidence": "5a46553d-a058-4087-84bc-ebf41daa3a7d",
+          "sha256": "d0df68c3d34539ab8590d625a2a66068be0b9466ff3cda9706fceb262aadda46",
+          "binding": "manual",
+          "headings": 1,
+          "sectionsWithPhrase": 0
+        }
+      ]
+    },
+    {
+      "code": "00682B",
+      "field": "aer.heading_sections",
+      "draft": [
+        "start=Admission Requirements",
+        "stop=English Language Proficiency",
+        "kind:prior_qualification=An undergraduate degree in any field",
+        "max_lines=24"
+      ],
+      "review": "No inferred audience. Check catalogue identity, international applicability and all alternatives and prerequisites before a Layer 4 proposal. Reject if current supported audience setting cannot represent evidence. Never derive a standalone course minimum.",
+      "controls": [
+        {
+          "course": "2209e50e-ebad-4763-89bb-2d792af532cc",
+          "evidence": "92e7c584-463c-4e91-a135-a4161f13b585",
+          "sha256": "7e647cb6b3e5e02230dc36edbea07746d5bbdbd129c55200b5534187096d74ad",
+          "binding": "cricos_code",
+          "headings": 1,
+          "sectionsWithPhrase": 1
+        },
+        {
+          "course": "3689b344-680a-4c87-9a59-07b5f426b670",
+          "evidence": "01d2338b-4b6d-4a0e-b173-7f7559e6933a",
+          "sha256": "a6dbe5992072adbc967df36c936bcb53f68075d6e22551606eac9f7d95908791",
+          "binding": "cricos_code",
+          "headings": 1,
+          "sectionsWithPhrase": 0
+        },
+        {
+          "course": "4aeae98b-b332-4352-b67c-1f88b055bf74",
+          "evidence": "9ddec204-7294-4b19-8675-a562006a3792",
+          "sha256": "61ffef5ccc778b40d4d4bc16ae1bef6394ee0aa816ffe19f5f798528f2927f92",
+          "binding": "cricos_code",
+          "headings": 1,
+          "sectionsWithPhrase": 1
+        }
+      ]
+    }
+  ],
+  "english": [
+    {
+      "code": "00279B",
+      "field": "english",
+      "overall_patterns": [
+        "\\mIELTS[[:space:]]+Academic[[:space:]]+Overall[[:space:]]+band[[:space:]]+minimum[[:space:]]+score[[:space:]]+of[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "minimum_patterns": [
+        "\\mno[[:space:]]+individual[[:space:]]+band[[:space:]]+less[[:space:]]+than[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "mode": "Compare only. Retain existing vocabulary. Test with exact decimal score substitution in real caller. A general minimum cannot populate four band values.",
+      "controls": [
+        {
+          "course": "0a1dbe8f-32a9-40eb-b588-39a7cac58b0b",
+          "evidence": "b7112d4f-7536-4e22-a031-3248aeb5be57",
+          "sha256": "d23ef485cda48e75a461417ef277a3e772828b9b4458fa2f7533950bc3db68bd",
+          "baselineLines": 0,
+          "pairedLines": 2
+        },
+        {
+          "course": "0bc33f95-6d2a-40cf-88bb-6c4847a602c5",
+          "evidence": "c17a1e96-0c71-4385-aa73-5296c2801751",
+          "sha256": "8a7b852ed131913dfedbb6fd4ae9ab8bd33024000ee1d6976aaff3a0892cac3b",
+          "baselineLines": 0,
+          "pairedLines": 2
+        },
+        {
+          "course": "1464a469-f7f1-45f6-a5c2-5f0332b158fd",
+          "evidence": "2af9631d-a040-459e-82b1-733a6852391b",
+          "sha256": "facb403a9fb2f0e3d7c59877a901cb2869dd4e59735cc238afd9a31b511b6e32",
+          "baselineLines": 0,
+          "pairedLines": 2
+        }
+      ]
+    },
+    {
+      "code": "03389E",
+      "field": "english",
+      "overall_patterns": [
+        "\\mAcademic[[:space:]]+IELTS[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "minimum_patterns": [
+        "\\mno[[:space:]]+band[[:space:]]+less[[:space:]]+than[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "mode": "Compare only. Retain existing vocabulary. Test with exact decimal score substitution in real caller. A general minimum cannot populate four band values.",
+      "controls": [
+        {
+          "course": "07e66354-d259-4c2e-a663-6b8dd3835c38",
+          "evidence": "77acb068-aa8c-4e69-b36e-be4adc190dc3",
+          "sha256": "46f32560ab930bb71f956da0832bae7b0c0df2b00743caf64e573ac912d0532f",
+          "baselineLines": 0,
+          "pairedLines": 1
+        },
+        {
+          "course": "0809ef84-9900-4f8f-b3c8-2ad75571d19a",
+          "evidence": "855e0100-9133-4b13-ad42-fbf198cdd0e1",
+          "sha256": "2cbcdf37895850de35820a00d0be2d538f26ca03098ecc1dcab103f778cc6110",
+          "baselineLines": 0,
+          "pairedLines": 1
+        },
+        {
+          "course": "0867e7e7-2b1c-47d1-9dd2-f686ecdd0644",
+          "evidence": "a66fe58f-3158-4507-9be5-54fa9d5a52be",
+          "sha256": "c7c890deb886ec7c84732e9e423fefd58fa71e9c093e6050a6e700932ce95da2",
+          "baselineLines": 0,
+          "pairedLines": 1
+        }
+      ]
+    },
+    {
+      "code": "00958A",
+      "field": "english",
+      "overall_patterns": [
+        "\\mIELTS[[:space:]]+\\(or[[:space:]]+equivalent\\)[[:space:]]+Score[[:space:]]+of[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "minimum_patterns": [
+        "\\mno[[:space:]]+score[[:space:]]+below[[:space:]]+{n}[[:space:]]+in[[:space:]]+any[[:space:]]+of[[:space:]]+the[[:space:]]+four[[:space:]]+skills[[:space:]]+areas(?![0-9]|\\.[0-9])"
+      ],
+      "mode": "Compare only. Retain existing vocabulary. Test with exact decimal score substitution in real caller. A general minimum cannot populate four band values.",
+      "controls": [
+        {
+          "course": "0e738631-6621-4213-abdb-b32beee46be6",
+          "evidence": "28955390-285f-498b-9513-3dc028fcf074",
+          "sha256": "f1edb59de47edc6eb703686bd70bc98bf632a487a3b5565b8719f0820514bd83",
+          "baselineLines": 0,
+          "pairedLines": 0
+        },
+        {
+          "course": "15ce89df-e561-4de8-b864-0586ef91dd98",
+          "evidence": "cd183a9a-0598-4f09-8c82-199fdc2be4f2",
+          "sha256": "35d1ac4e60b55d8549edcffab2b0e87bb1f089134504fcb6acfe7d64c570a096",
+          "baselineLines": 0,
+          "pairedLines": 1
+        },
+        {
+          "course": "1f5263ae-c6dc-4ed1-a33d-5efb7b288985",
+          "evidence": "a27253d5-8e9b-4411-95f1-631ab2ee1100",
+          "sha256": "c3f2faa5c7aaa991f886e653bc19df3b3e87846f42afb604dc8a843f3e1c3b27",
+          "baselineLines": 0,
+          "pairedLines": 1
+        }
+      ]
+    },
+    {
+      "code": "02664K",
+      "field": "english",
+      "overall_patterns": [
+        "\\mIELTS:?[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "minimum_patterns": [
+        "\\mno[[:space:]]+band[[:space:]]+less[[:space:]]+than[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "mode": "Compare only. Retain existing vocabulary. Test with exact decimal score substitution in real caller. A general minimum cannot populate four band values.",
+      "controls": [
+        {
+          "course": "229de6ae-c09c-4cca-81f4-4b62b4a64b0a",
+          "evidence": "988a4b8d-d6c5-4d80-9a08-c7f9381f4e6b",
+          "sha256": "371c159bcd4785a984e7fb9afef2f666636c016c46e92d6096417c0622e71c42",
+          "baselineLines": 0,
+          "pairedLines": 2
+        },
+        {
+          "course": "22a8c67f-9104-4b20-b90a-f4db64f1e9c9",
+          "evidence": "4a6cd811-03f9-4ab6-bcc2-a3525170a56c",
+          "sha256": "bd035b1f87be24ef7520615dba353d2e6cab3329d4fde63d483e5b40b5fba97b",
+          "baselineLines": 0,
+          "pairedLines": 2
+        },
+        {
+          "course": "22d568ab-f261-4f28-a8c4-b00521409665",
+          "evidence": "b32d37a6-8024-47b6-98e0-7ebec1a69385",
+          "sha256": "d92db382854d2797934b46f808e5a78d0c783a3789d39ec12ab6a228683005e5",
+          "baselineLines": 0,
+          "pairedLines": 2
+        }
+      ]
+    },
+    {
+      "code": "01328A",
+      "field": "english",
+      "overall_patterns": [
+        "\\mAcademic[[:space:]]+IELTS[[:space:]]+minimum[[:space:]]+overall[[:space:]]+band[[:space:]]+of[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "minimum_patterns": [
+        "\\mno[[:space:]]+individual[[:space:]]+band[[:space:]]+below[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "mode": "Compare only. Retain existing vocabulary. Test with exact decimal score substitution in real caller. A general minimum cannot populate four band values.",
+      "controls": [
+        {
+          "course": "3154f778-b5a5-4b62-9a7f-576a956da087",
+          "evidence": "f887bf99-7ddd-41ff-a9dc-ca59e141fbc6",
+          "sha256": "75c030ec98f1ee56517e9abb8c8ff04e3e490a633537febea61ae075ea72565b",
+          "baselineLines": 0,
+          "pairedLines": 1
+        },
+        {
+          "course": "3333415c-4d3e-49fa-aaa2-3cf2f1b56151",
+          "evidence": "9a4669d5-6edf-4c2b-9623-3ab51cd32193",
+          "sha256": "dee9bb97e39833a333bd316d6cc9ab20e902f1f6f4019dbce657dd68f3418804",
+          "baselineLines": 0,
+          "pairedLines": 1
+        },
+        {
+          "course": "3af1926f-2a86-4376-ae00-7351be4dbb37",
+          "evidence": "5e560616-6b28-4012-bb34-799d134cf260",
+          "sha256": "d675f4311965ea9010598931ceccdd7b84666df563014fa2b7cdd24980fcafb2",
+          "baselineLines": 0,
+          "pairedLines": 0
+        }
+      ]
+    },
+    {
+      "code": "00312F",
+      "field": "english",
+      "overall_patterns": [
+        "\\mAcademic[[:space:]]+IELTS[[:space:]]+minimum[[:space:]]+overall[[:space:]]+band[[:space:]]+of[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "minimum_patterns": [
+        "\\mno[[:space:]]+individual[[:space:]]+band[[:space:]]+below[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "mode": "Compare only. Retain existing vocabulary. Test with exact decimal score substitution in real caller. A general minimum cannot populate four band values.",
+      "controls": [
+        {
+          "course": "0fc25b95-1cf6-4436-afcd-fb7d959a5010",
+          "evidence": "a36c39bd-db30-4689-9a92-b069a5e97ea1",
+          "sha256": "f6bb92c7c0aa33c041e2a331f69909a0e4463e2693aa1ab963e40f00672b7a30",
+          "baselineLines": 0,
+          "pairedLines": 1
+        },
+        {
+          "course": "14342015-ee7a-40ed-b882-23939f2321ff",
+          "evidence": "c8041c8a-3885-47d5-81cc-c815a9fe6900",
+          "sha256": "084cf244c24265843f94e77f951d063986feb511cb1d78a4acab4d95e3a2d2a6",
+          "baselineLines": 0,
+          "pairedLines": 1
+        },
+        {
+          "course": "14889eac-42e3-44ab-9e8d-780e180b309a",
+          "evidence": "a91e7810-6cfe-4958-9b7d-153bc3526cac",
+          "sha256": "ec44bda44f748337aa34ebf2d5ad10b3f98ab9da5a4a885d072a48f8095a1b02",
+          "baselineLines": 0,
+          "pairedLines": 1
+        }
+      ]
+    },
+    {
+      "code": "00122A",
+      "field": "english",
+      "overall_patterns": [
+        "\\mIELTS[[:space:]]+\\(Academic\\):[[:space:]]+minimum[[:space:]]+overall[[:space:]]+band[[:space:]]+of[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "minimum_patterns": [
+        "\\mno[[:space:]]+individual[[:space:]]+band[[:space:]]+below[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "mode": "Compare only. Retain existing vocabulary. Test with exact decimal score substitution in real caller. A general minimum cannot populate four band values.",
+      "controls": [
+        {
+          "course": "0016729d-0de8-4744-9d8b-b0bfbe6f8788",
+          "evidence": "67ba3eef-7db9-4907-a196-b8b6c140db49",
+          "sha256": "37ad2448670a80cd405b024f29b046dbf5ba67d675b545336ffd1353d96fc1cb",
+          "baselineLines": 0,
+          "pairedLines": 1
+        },
+        {
+          "course": "004b6c5c-4a6a-4b65-9f8d-1093049ea150",
+          "evidence": "14c68548-6d6a-4daf-b27c-81efa52a6c62",
+          "sha256": "403bb0073368b82c88a416676309de498b3e365a42e2784936046276b8e559bc",
+          "baselineLines": 0,
+          "pairedLines": 0
+        },
+        {
+          "course": "0079a892-7906-468f-9c78-a9d8f83c57ec",
+          "evidence": "2707ea62-c95a-451e-84bd-abe306d4b7e1",
+          "sha256": "daa40fcf27910e607da5da35270e1a3ce459d2b831f4aad636e72d8449019582",
+          "baselineLines": 0,
+          "pairedLines": 1
+        }
+      ]
+    },
+    {
+      "code": "00111D",
+      "field": "english",
+      "overall_patterns": [
+        "\\mIELTS[[:space:]]+overall[[:space:]]+band[[:space:]]+of[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "minimum_patterns": [
+        "\\mno[[:space:]]+individual[[:space:]]+band[[:space:]]+below[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "mode": "Compare only. Retain existing vocabulary. Test with exact decimal score substitution in real caller. A general minimum cannot populate four band values.",
+      "controls": [
+        {
+          "course": "02ff0df9-dd81-4f80-b41e-3725f279b128",
+          "evidence": "1e0a066a-402c-4ff2-9253-f44030cb54fb",
+          "sha256": "f9472e3d7647e452cab879af9257dea2178d75061a721eb95375c4cf7a3335a5",
+          "baselineLines": 0,
+          "pairedLines": 1
+        },
+        {
+          "course": "051f8ba1-7f90-444e-a366-4861bcc67e20",
+          "evidence": "85fd0db4-da73-4bcd-b4c4-c10916af5feb",
+          "sha256": "e3ce88bfef97566faa79d481585e1c61fd4d2c34ffdcebc9f168e2d48a217e3e",
+          "baselineLines": 0,
+          "pairedLines": 1
+        }
+      ]
+    },
+    {
+      "code": "00586B",
+      "field": "english",
+      "overall_patterns": [
+        "\\mIELTS[[:space:]]+\\(Academic\\)[[:space:]]+of[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "minimum_patterns": [
+        "\\mno[[:space:]]+individual[[:space:]]+band[[:space:]]+less[[:space:]]+than[[:space:]]+{n}(?![0-9]|\\.[0-9])"
+      ],
+      "mode": "Compare only. Retain existing vocabulary. Test with exact decimal score substitution in real caller. A general minimum cannot populate four band values.",
+      "controls": [
+        {
+          "course": "04f68cb9-e35b-4929-a51f-209461c293cc",
+          "evidence": "a33e421c-0929-4c9e-be8a-30f52694f77e",
+          "sha256": "05abcb4d800ea26e04fbc155af2c94e8fbc32c86927033e16771c65cd4744598",
+          "baselineLines": 0,
+          "pairedLines": 1
+        },
+        {
+          "course": "06202879-03a1-4d2d-863a-5d904846ec7c",
+          "evidence": "4d9d7c58-c44e-4415-8e8c-6d80eed24985",
+          "sha256": "399cead963d71ddee5303fc5d3dd1460268a0b544d9207c5147f156b498168f8",
+          "baselineLines": 0,
+          "pairedLines": 1
+        },
+        {
+          "course": "06f64293-ee95-4b57-b2aa-156425df2f5f",
+          "evidence": "d09dc904-f85c-4188-ab1b-e5f5afab338c",
+          "sha256": "2ffdf046ad6ab666ac64587e6ef72dc04f998ae6ec568e5b197decf020f5a450",
+          "baselineLines": 0,
+          "pairedLines": 1
+        }
+      ]
+    }
+  ],
+  "intake_controls": [
+    {
+      "provider": "04249J",
+      "evidence": "d2d29ce5-42b7-42d4-885d-7c1eea6e7220",
+      "sha256": "b25adf41b8a539ec8f33310e270914317946e8202f9d90df0768de63f0100e21",
+      "course": "206dcb7d-15be-4854-94ff-5ff38413ad62"
+    },
+    {
+      "provider": "04249J",
+      "evidence": "b24227b2-558d-4f0b-8504-9ec12a58164b",
+      "sha256": "d7f55a2f84b3c9d6a534d590d47cf3753aaf13f4f48874be5ad3ced6b3c8300c",
+      "course": "41bafe75-bea8-452a-ae73-4bd8749df7a7"
+    },
+    {
+      "provider": "04249J",
+      "evidence": "eff32708-12c6-4210-b45f-122be70f1f9f",
+      "sha256": "5f84fc239da8c714071c41c8ae90b8fa3c7254c5635026c8a615f1683f5428e8",
+      "course": "4c678db2-ddfa-4c22-9a52-ba041b3c46e8"
+    },
+    {
+      "provider": "00958A",
+      "evidence": "49a19b5a-bb15-41cc-9644-a85e94652bdc",
+      "sha256": "0c8b53754dd50cc9a40ab639ecb30d20897f2bd5f9daac471445a107073197a1",
+      "course": "0fc447db-85d8-4b0c-9d03-7f4b7292e854"
+    },
+    {
+      "provider": "00958A",
+      "evidence": "d6c31ddc-6055-4bd8-b595-049714d8dc45",
+      "sha256": "94d568e62cd54865ddd494d7792f6e1b230afe2d7e27b690025d98e63a302a8f",
+      "course": "2a879824-63f7-40c3-8fe5-9c7bff4fba86"
+    },
+    {
+      "provider": "00958A",
+      "evidence": "01a9eb51-0277-4053-b65c-2206457d3cd4",
+      "sha256": "455092524fef08595d59881449131693a134ea50809092bff39c3b46a2fbd77f",
+      "course": "41e5310f-c1ca-494e-bfe6-a1cf6e8ee9ff"
+    },
+    {
+      "provider": "00120C",
+      "evidence": "7d66ab5a-6667-4247-8f3d-7d8c84d1a9a5",
+      "sha256": "71587f81014db1985c9e4b1367a4526756d9b1b751c928f82a00c2c026700b87",
+      "course": "e1becab2-2b97-4bce-be77-5aa54d96e18c"
+    },
+    {
+      "provider": "02948J",
+      "evidence": "a514e1f5-9e3e-43f5-8cb2-c6e859550ef6",
+      "sha256": "de436dec8317998c9d675c1bb17c102e5f448ad92404a99c8f465dbee4736773",
+      "course": "01287d89-c50d-43c2-ba6a-d94896290008"
+    },
+    {
+      "provider": "02948J",
+      "evidence": "9b6748ee-a05b-40c8-a8c2-97c08e31a0a2",
+      "sha256": "b2de22b9f19eff4b009fabb66c167c0eaa46f807a1f160c91b8c632fc5768c63",
+      "course": "0f3e21a9-743d-4f17-b1ee-0f8e0182b7ce"
+    },
+    {
+      "provider": "02948J",
+      "evidence": "b9296aca-ea8c-42fa-a6d2-f13be3f7f5bb",
+      "sha256": "617dcc51e94bcd39ad1f672a2823396f9ce8d9368a7a2e143c805747793e6c6d",
+      "course": "13c998e5-5725-40f7-b002-bcfa2451a777"
+    },
+    {
+      "provider": "00300K",
+      "evidence": "41594fec-e4de-490e-8da1-871a3f4331e9",
+      "sha256": "fd2145dd3f8299c81f473b22c0b757413efb6e1b3dc157e035e0f6d79e78c551",
+      "course": "427d5f4c-e11c-42fd-8e12-59dce20d24e4"
+    },
+    {
+      "provider": "00113B",
+      "evidence": "68827de4-df63-4015-9670-79f8eee76248",
+      "sha256": "e1c1c27dd5373027e7bbe0930b3de43ce66d740e18fccb5fca3dcf7c734cbd9e",
+      "course": "032b65b1-831d-4606-8808-092351796c66"
+    },
+    {
+      "provider": "00113B",
+      "evidence": "f41333ca-5acf-4676-84ac-613804e6d764",
+      "sha256": "d337acbc2b70ebe1165db88c1fd5c58d55ade78f5c8ee69aae0c88d83338489a",
+      "course": "3ae014d6-5a21-41bb-956a-8d693a1aa4b2"
+    },
+    {
+      "provider": "02664K",
+      "evidence": "7ab8f8cb-556d-4dfe-8290-414ac0c9291c",
+      "sha256": "1abef0b983fb302c8a886150412da71f61f491a7d14ecd3684b6588d4dd2f153",
+      "course": "1848e5e8-07d4-4a2b-ae20-2c728d6062b5"
+    },
+    {
+      "provider": "02664K",
+      "evidence": "35a405d7-6b70-42e0-991d-e7ec434dfa1f",
+      "sha256": "078475a4f4e8fe6605e8bdf2842a6f23eb2d7573b21a7ad52dd6a48f270bdde0",
+      "course": "1b773d76-88f7-4a65-a92c-31d842453b6e"
+    },
+    {
+      "provider": "00008C",
+      "evidence": "bbf37516-76bc-4bc6-8b00-556bf12d5980",
+      "sha256": "a9ce55b419a59b0d838c52dcd04a3a3c56713833218d2a47822d463e13d25e10",
+      "course": "00e4f8d6-eef4-4b4f-934b-849de2604659"
+    },
+    {
+      "provider": "00008C",
+      "evidence": "3edf85ab-f89f-47c7-aaee-d2393bb2f4a2",
+      "sha256": "ad0837375cb258fcc78f644d9597634627781b7bf631ad632cefbcee448c9eac",
+      "course": "019a35a8-b010-4ee4-a7bd-221f6cf49125"
+    },
+    {
+      "provider": "00213J",
+      "evidence": "50c7ace2-b020-4489-9160-02f3a5071045",
+      "sha256": "6294b787a03081e00be8638a11dfaef801408f0be4ae23de3baf0a6db3fdefd5",
+      "course": "3568bf32-b7b3-4199-a864-78d14db3b577"
+    },
+    {
+      "provider": "00213J",
+      "evidence": "c87929e1-6d96-4c2a-8dab-6838d591475a",
+      "sha256": "ca5e9761cd9d09048b1c9f09d8697d3443c752b06500666480cd9b223d1cef3e",
+      "course": "36b5187f-89dc-4d91-915b-052c25f56968"
+    },
+    {
+      "provider": "01241G",
+      "evidence": "0bcc9323-f546-47e3-8b13-1c91432059a9",
+      "sha256": "831fe3d7e55f4cb7f0f1bc6ed7e8ca2183ee2e82844c9ddd455fecacd87311e9",
+      "course": "14cac806-060c-456e-8d2f-a2c8ac70b168"
+    },
+    {
+      "provider": "01241G",
+      "evidence": "6bb3dc1f-c8cd-412b-b6ba-f3b4428141a3",
+      "sha256": "a7b8450920ad8520bfe72a675bb34ffdb9d45d16bc77e0bb1fc4bab1ed911973",
+      "course": "1df66b2c-ea0c-4319-ad5c-847b021a1a45"
+    },
+    {
+      "provider": "00026A",
+      "evidence": "b5bfa9e8-0205-4a0d-a41a-66c4000a034e",
+      "sha256": "45d6ca566c975c112e2e6a9b970616a722089f2954c065d549eaaaa1a4e31419",
+      "course": "0aad6506-ae71-4356-8763-be4f5c9807a6"
+    },
+    {
+      "provider": "00126G",
+      "evidence": "b23feab8-06ce-49f3-a7fc-72bc6994be77",
+      "sha256": "da900fd2f6805467e68483136e5562d915dcf15f14139ada4285b27b77c927ed",
+      "course": "0458067a-7b64-4bd2-a36d-42e34f1de214"
+    },
+    {
+      "provider": "00126G",
+      "evidence": "b23feab8-06ce-49f3-a7fc-72bc6994be77",
+      "sha256": "da900fd2f6805467e68483136e5562d915dcf15f14139ada4285b27b77c927ed",
+      "course": "0458067a-7b64-4bd2-a36d-42e34f1de214"
+    },
+    {
+      "provider": "00098G",
+      "evidence": "6f8fc08a-5c6d-4a87-b399-78ab18b7ab94",
+      "sha256": "96f6e2a664f62ce9dfa2c69a17a90f05a5384edc1a13b7d33867f25268bb7295",
+      "course": "172fe687-513c-4c0b-bece-0372cab52560"
+    },
+    {
+      "provider": "00098G",
+      "evidence": "031f9fd2-69ce-402c-81e9-463942142f97",
+      "sha256": "e843b8fe31fbf5a163a42fc06551f9dea520d95254e188f19d56e262f953d3d2",
+      "course": "1b1bd33b-c473-4384-b4e7-7fd85ae35074"
+    },
+    {
+      "provider": "00098G",
+      "evidence": "a6ac2e02-1d4a-4881-b1f3-d8ebb24fe5ea",
+      "sha256": "2b1136c935877b591aefc4b45e602a5864bc2f546c2621c41166215f2978c743",
+      "course": "31dfc317-f6c0-4df3-a683-7f25271b2e44"
+    },
+    {
+      "provider": "00102E",
+      "evidence": "2b14cea5-49ed-4642-8cc8-a73406b20b0f",
+      "sha256": "f945bbf4fbf1529b092ad5cbe5ec19f1609f8a413b61f432f80534ff154edbf8",
+      "course": "12f154b1-5e31-4b9f-a311-32d03794d6c3"
+    },
+    {
+      "provider": "00102E",
+      "evidence": "a47d53ce-c8cb-46c8-ab98-17aec584244a",
+      "sha256": "ed35427006465be2cf1b55c34303998fca8f17e769d4b8130cf1f49c519d54e8",
+      "course": "331abe28-b54e-4518-bd7c-a4fa5cf42395"
+    },
+    {
+      "provider": "00102E",
+      "evidence": "101ad9b2-45e1-4199-b229-70e9ace869a0",
+      "sha256": "9ee40164b9d2b39ea42de805a557c8ff42c2540b6ffc205ed4d6d70e029cf793",
+      "course": "345f4678-e3e0-43c9-b07f-e275d15f6b18"
+    },
+    {
+      "provider": "01595D",
+      "evidence": "b4c59a27-b764-4aee-88fd-c582b0a37848",
+      "sha256": "1de2d334162fbbce19dff886ce0bb6c0214d7e0002c908c366ebffaf6be4f59d",
+      "course": "110584a7-6d31-4041-a847-16d5125f1637"
+    }
+  ]
+}

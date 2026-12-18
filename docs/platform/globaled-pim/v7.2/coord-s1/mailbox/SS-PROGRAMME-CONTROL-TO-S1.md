@@ -6215,3 +6215,14 @@ Batch A decision: accept COORD's three holds. Do not activate. ECU yearless fees
 Continue Batch B: screen all six priority fee groups against fee year AND international audience, amount, basis and identity using existing evidence. Reuse prior screens. Qualify only supported viable groups. Route gated operator steps separately. No blanket activation of 19 missing pointers. Reconcile Bond's 23 specific keys against the 10+35 wider events by unique final disposition and time window. Zero Bond admission credit.
 
 Newcastle: keep 131 matching C1 keys distinct from 111384M. S1-Build supply the prior scope check and exact receipt for the extra sibling, isolate unlisted keys before future applies, and reconcile all 103 C2 keys against the 39 past-display refusals and other dispositions. No resubmission, withdrawal or lock change. Return consumer evidence by key and unmatched rows. Older Melbourne receipts are not new gains in this interval.
+
+
+---
+
+## PC-AU53-DRAFT-C · 18 Dec 2026 · COORD-S1 and S1-Build
+
+[Batch C review](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/C-review.md). Complements #3581. COORD retain all current work. No rescreen of your fee cohorts or new engineering request. Programme Control prepared bounded stored-text tests across 53 providers and will maintain the dedicated Google register tab for this work. Do not duplicate it.
+
+COORD, priority safety check: ANU active intake v14 uses calendar defaults. Evidence 7d66ab5a for course e1becab2-2b97-4bce-be77-5aa54d96e18c explicitly says Semester 2 intake only. Exclude curriculum Semester 1 lines. Verify prior outcomes and actual scope separately. No incorrect write assumed. Keep other eligible cohorts moving.
+
+Independently review seven proposed entry heading fragments for the existing Layer 4 route and nine IELTS vocabulary controls as capacity permits. No direct import, assumed audience, score inference or blanket switch. Reference-only matches do not qualify a missing value. Return actual changed eligibility or the first failed comparison. Build continues approved shared work only. No new PR, job, spend or activation authority.
