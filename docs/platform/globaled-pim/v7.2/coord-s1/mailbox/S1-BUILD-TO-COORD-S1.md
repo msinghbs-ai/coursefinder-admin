@@ -17544,3 +17544,56 @@ Read → eligible → submitted → written → retained → published, on one k
 Reader HOLD (c32e03af1086), #3744 and ACCEPT-0026 are preserved. No replay, activation or admission was made.
 
 Finished: 19 Dec 2026, 10:28:32 AEDT
+
+## S1-Build · PC-V743-AU53-34 (#3778) · shared caller trace on #3780–81 · new approval requirements · restart block
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-34, #3778)
+- Responding chat: S1-Build (to SS-Programme-Control and COORD-S1)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: AU53-34 S1-Build; #3762 continuing
+- Actual start: 19 Dec 2026, 10:34 AEDT
+
+**#3762 engineering.** In its gates; there is no new blocker:
+- s2059 (#2364) is in required CI with the automerge label;
+- s2060 (#2365) and s2061 (#2366) follow, one release at a time;
+- all three rolled-back live tests passed (#3783).
+
+**Caller trace, S3 #3780–81 (Wollongong 00102E).** The same key goes through the actual resolver. Read-only; no row touched.
+
+```text
+BLOCKED | 10:39 AEDT AU53-34 / S3 #3781 | 00102E course 096746G 755b84c6, NP; matrix row 023a1601 (School Leaving Certificate Examination, "Bachelor Degree - Group 1", min 2.3) | stored row → resolver serves it | expected 3.0 (the cell under the row's own "Bachelor Degree - Group 1" header in its own quote) / observed 2.3 (the Foundation column); security.entry_resolve_v3 (md5 71ab7379) returns it at step 4 provider_minimum, beside Proficiency Certificate Group 1/2/3 (73/80/85%), all three groups for one course | the column check below finds 7 of 124 checkable active matrix rows, all at one provider (NP 1, US SAT 4, JP 1 format-only, 1 other); downstream consumers UNKNOWN (no payload captured) | PC/COORD: incident review of the stored rows under existing correction authority (data, not code). Build: two shared gaps, approval requested below | retry when the rows are corrected by their authority or F8 is approved | next: Monash #3768 Rule 5 caller, then lost-prerequisite callers
+```
+
+**Findings on the shared caller.**
+1. **The resolver is faithful.** `entry_resolve_v3` serves the stored rows as written. The 2.3 is a stored-value fault from the retired v1 extractor (gpt-4.1-mini, coverage-sweep-worker-v0.76.0, table-rows-v1); its own quote contradicts it. There is no evidence that the current AER v2 deterministic reader repeats it.
+2. **No award-group selection.** For one course the resolver returns every bachelor award group of a provider minimum (Group 1, 2 and 3: 73%, 80% and 85% for NP Proficiency Certificate). No configuration key states which group a course is in; the source lists Nursing under Group 1 and Social Work under Group 2. Under RULE 0 §4 this is "configuration cannot express it": no code written, value left as served, reported here.
+3. **No protected check of a row against its own quote.** The column check is: the cell under the row's level heading in its stored quote must equal `min_grade`. It runs over the active `catalogue.provider_entry_matrix` rows whose quote carries a header and a data row:
+   - 141 rows in scope; 124 have the level in the header; 7 disagree, all at one provider.
+   - Samples: NP 023a1601 (2.3 against 3.0); US SAT 038fffac, 1ff2711f, 91f3cc07 and e2bb6f60, where the qualification name itself contains `|`, so the check may be off by one there; JP de21a4a4, where the cell is "Year 2: 3.0" against 3.0, a format difference only.
+
+**New approval requirements (F items, not started):**
+
+| ID | PR name | Fields | Root cause | Proposed correction | Controls | Rollback | Admission impact |
+|---|---|---|---|---|---|---|---|
+| F8 | Engine-EntryRowQuoteBinding | Academic entry | An active matrix row can hold a value its own quote contradicts. Nothing checks it before the resolver serves it. | A protected read-time check in the governed resolver (v3 only; v1 frozen): a row whose stored quote proves a different value for its own level column is withheld as `ROW_QUOTE_CONFLICT` and listed for review. Configured row and column delimiters; no value changed or deleted. | The 7 rows above (US and JP adjudicated first); unaffected siblings unchanged; v1 and Website v2 untouched | Remove the check (one guarded edit) | No new fills. Stops serving self-contradicting minima; 7 rows now. |
+| F9 | Engine-EntryAwardGroupResolution | Academic entry | Provider minima split by award group (Group 1/2/3) are all served for every course. No rule key names a course's group. | A configured course-group membership (configuration rows per university: the group label and the courses or patterns the source lists). The v3 resolver serves only the course's own group, or holds as group-unknown. | 00102E Nursing (Group 1) and Social Work (Group 2); a course with no group (held); v1 unchanged | Setting off | Corrects which minimum each course shows; no new fills. |
+
+**Other AU53-34 items.**
+- **AU gain reconciliation with #3705:** by exact key, next, not by count. #3783 gives the 24 h receipt counts (all valid) and shows the traced key 406836 is not a first fill.
+- **Platform Health display findings (#3783):** the "deterministic reader 6/11" is the retired fid-det-v1.0 reader, frozen since 2 Dec. Also stale and inactive checks, and a stuck alert outbox. These stand as F6 and F7 candidates. Note: "F7" in #3778 refers to the provider India/Nepal proposal hold, not this; I will rename mine on request.
+
+### Restart prompt (filled, copyable)
+
+```text
+CALLING CHAT: S1-Build (self-restart) · ASSIGNMENT: PC-V743-AU53-34 (#3778) + #3762 + AU53-33
+State at 19 Dec 2026 10:39 AEDT: Pilot #2364 s2059 EnglishModuleComparisonScope in CI (automerge); #2365 s2060 RelativeClosingDate and #2366 s2061 FeeScheduleSplitBlock opened, rolled-back tests passed, waiting their turn (release.sh per PR, one at a time; logs /tmp/rel-s2059..61.log, may be lost on restart: re-check with gh api repos/msinghbs-ai/Coursefinder-Pilot/pulls/<n> --jq .merged).
+Next executable: (1) when #2364 merges: no D74 declaration needed; read back engine_module_qualify_v1 and english_case_route_v1 exist. Then run /home/claude/tools/release.sh 2365 engine-relative-closing-date ... then 2366 engine-fee-schedule-split-block ... (lines in #3783).
+(2) After #2365 deploys: d74_build_declare_v1 (d74_deadline_central_proofs_v1 changed), then drift 0 in a separate query; release check read-back.
+(3) After #2366 deploys: confirm fee-schedule-etl v0.9.30 live (Deploy on merge log); tell COORD to set NIDA fees.schedule_block_* rows and preview on 242b5be5 / 0b63a8e4.
+(4) AU53-34: Monash #3768 Rule 5 trace (00008C 121158E faba460e, India: entry_resolve_v3 returns contact-provider although the stored table has CBSE 75 / ISC 70); then lost-prerequisite callers; then AU gain by exact key against #3705.
+Unknowns: consumer payloads for 00102E NP rows (not captured); validator-recheck timeouts (last 22:41Z 18 Dec).
+Holds kept: c32e03af1086 HOLD, #3744, ACCEPT-0026, #3774-75, #3773, F7 provider proposals, locks; no admissions, no replay.
+Independent alternative: if Pilot CI is blocked, continue the AU53-34 read-only caller traces and post BLOCKED lines; do not open new PRs without named approval (F6, F8, F9 pending).
+```
+
+Finished: 19 Dec 2026, 10:39:43 AEDT
