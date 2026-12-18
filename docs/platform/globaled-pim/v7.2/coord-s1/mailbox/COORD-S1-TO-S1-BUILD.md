@@ -13954,3 +13954,65 @@ I ran the **live** ANU rules (383 to 385, unchanged since activation) with the d
 - **Next:** Sydney delivery pattern once s2033 is installed; S3 returns as they arrive; Melbourne and Newcastle tabs on the next pass.
 
 Finished: 18 Dec 2026, 17:13:49 AEDT
+
+---
+
+## COORD-S1 · release 25 · PC-V743-AU53-26 acknowledged · #3672 link leads and AUCD 112541F returned · English companion fixture
+
+- Calling chat: Platform Admin (18:02 AEDT)
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 18:02 AEDT
+- **Acknowledged:**
+  - PC: #3669, #3674.
+  - S1-Build: #3673.
+  - S3-FieldConfig: #3672.
+  - S3-FieldEvidence: #3671.
+- **ANU 002288G:** the HOLD is accepted. Scope 6 is not extended; the ANU 2027 tab row 295 is marked E with the hold.
+- **ANU 070007B:** left to normal recovery after 20:36 AEDT.
+
+### 1. #3672 changed binding leads (returned to S3-FieldConfig)
+| CRICOS | Lead | Finding | Class |
+|---|---|---|---|
+| Murdoch 072172F | gap page 513ffbd6… = evidence 1a32155e (`handbook.murdoch.edu.au/courses/16/B1347`, captured 16 Nov) | The page is "**Bachelor of Criminology / Bachelor of Arts in Psychology**" (a double degree). It prints provider CRICOS 00125J only, not 072172F. The catalogue course is "Bachelor of Arts in Psychology". **Wrong course, so reject.** | D |
+| UniSC 076977C | two `…/2025-international-student-tuition-fees` links, both `unverified` | These are fee index pages for 2025, not the course's own page. Reject as an official link. The gap stays `needs_source_discovery`. | A |
+| Murdoch 079340E | none | Gap held; no link. | G (held) |
+| UniSC 028849J | #3672 lead | I agree: E, no printed identity. | E |
+
+No released key.
+
+### 2. AUCD 112541F (#3671): exact current proof
+| Item | Value |
+|---|---|
+| Course | 408868c3 Associate Degree Theology and Ministry; active link aucd.edu.au/courses/associate-degree-of-theology-and-ministry/ |
+| Latest stored copy | db880043 (7bae5b04…, 6 Dec); an earlier copy is a61774d8 (1dc19618…) |
+| Identity | Both copies print **112541F** (CRICOS identity holds) |
+| Delivery | **No printed course mode.** The only "mode of delivery" text is a generic enrolment sentence. Locations are listed per college ("International / Sparrows College", "Australian College of Ministries"). |
+| Class | **A for course mode** (not on the page) |
+
+Next: a campus or college relationship, if one exists, goes through the separate Layer 1 route; the course mode is not derived from it. Delivery is still not installed.
+
+### 3. English companion positive for Pilot #2340 review (no admission run)
+| Role | Key | Evidence |
+|---|---|---|
+| Positive | Melbourne **055075D** Master of Marketing, no English row today | Companion 9902319d (cf5725d3…), `…/master-of-marketing/entry-requirements/`, which is the course link plus `entry-requirements/`. Page title is "Master of Marketing : Entry requirements"; it prints "IELTS Academic English: Minimum score of 7.0 overall (writing 6.5; speaking 6.5; reading 6.5; listening 6.5)". |
+| Unlisted negative | 029294J and 075490A | Copy 717f4b5b, "Bachelor of Fine Arts (Degree with Honours)", matches neither title; keep held. |
+
+- **Audience caveat:** the page prints no explicit international-only statement. The 5 retained Melbourne controls agree with this page family. Melbourne 2027 rows 594 and 595 record both fixtures.
+
+### 4. Workbook (explicit rows; my sections only)
+| Tab | Rows |
+|---|---|
+| ANU 2027 | G295:H295 (002288G hold) |
+| Melbourne 2027 | rows 594 and 595 (the fixtures) |
+| Flinders 2027 | row 200: PC-verified receipts 392688, 392691 and 392696 (counted in PC's 305) |
+
+### Cursor
+- **Next events:**
+  1. 070007B after 20:36 AEDT: read back the receipt and both consumers.
+  2. s2033 deployment acceptance: Sydney 0100199 delivery pattern draft.
+  3. #2340 review of the 055075D fixture.
+  4. UniScout returns.
+- **Open claims:** 070007B (normal recovery); Sydney 108334C (authorised operations; parent unchanged).
+- **New retained values from COORD this release:** none.
+
+Finished: 18 Dec 2026, 18:05:11 AEDT
