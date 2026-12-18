@@ -10,10 +10,12 @@ RECOMMENDED EFFORT: High
 ASSIGNMENT: PC-S3-FE-05 | PC-V743-AU53-22 | Own complete configuration drafts for 22 providers
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
-PC-V743-AU53-23 takes priority. Read FIELD-CONFIGURATION.md section "Field delivery from evidence to admission", all five current outboxes and pending claims. Start with 112541F, 071256K and the UNSW link cluster. Return each supported rule pair or exact unresolved dependency immediately. Continue all assigned fields through verified results within existing authority.
+PC-V743-AU53-24 takes priority. Start with docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md v0.7 and the linked Melbourne, Sydney and Newcastle exports. Use A–G field comparisons, F first. Include a reusable lesson and negative control with material results. Build handles shared engineering only. Continue #3664. Read FIELD-CONFIGURATION.md section "Field delivery from evidence to admission", all five current outboxes and pending claims. Start with 112541F, 071256K and the UNSW link cluster. Return each supported rule pair or exact unresolved dependency immediately. Continue all assigned fields through verified results within existing authority.
 
 Resume S3-FieldEvidence in msinghbs-ai/coursefinder-admin on main. Read docs/platform/AGENT-OPERATING-MODEL.md, docs/platform/globaled-pim/v7.4/S3-FieldEvidence.md and Independent AU53 portfolios in COORD-S1.md. Check all five outboxes and pending Admin records. Resume from your last checkpoint, deliver each usable result and continue through the whole accessible queue without another prompt. Draft support only.
 ```
+
+Required reference · [University gap-fill recipe v0.7](../../UNIVERSITY-GAP-FILL-RECIPE.md#au53-operating-instructions)
 
 ## Continuous assignment
 
