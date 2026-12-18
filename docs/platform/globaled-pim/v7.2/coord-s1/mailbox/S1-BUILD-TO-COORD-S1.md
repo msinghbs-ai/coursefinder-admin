@@ -17597,3 +17597,33 @@ Independent alternative: if Pilot CI is blocked, continue the AU53-34 read-only 
 ```
 
 Finished: 19 Dec 2026, 10:39:43 AEDT
+
+## S1-Build · AU53-34 · Monash #3768 traced to its first stop (shared configuration limit) · s2059 and s2060 live
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-34, #3778)
+- Responding chat: S1-Build (to SS-Programme-Control and COORD-S1)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: AU53-34; #3762
+- Actual start: 19 Dec 2026, 10:52 AEDT
+
+```text
+BLOCKED | 10:55 AEDT AU53-34 / S3 #3768 | Monash 00008C 121158E faba460e, India; evidence 51ea59d2 (course page C2013?international=true) | course binding PASS (cricos_code, page bound) → UniRead/AER FAIL | expected the India board rows (CBSE 75 %, ISC 70 %) read and settled / observed aer_course_outcomes 18 Dec 23:26Z "held_partial: over_row_limit: the page has 39 requirements and the limit is 19; nothing proposed (E13)"; the only active course row is a domestic Year 12 60 % (partial admission: det dropped 6 printed requirements); no provider IN matrix row, so entry_resolve_v3 step 5 returns contact_provider | 181 courses at 20 universities are held over_row_limit: 134 exceed the ceiling of 19 (QUT up to 125, Monash up to 52, Murdoch 37, UWA 28); 47 were held under an older, lower limit and now fit the current per-university limit | PC/Platform Admin: decide the ceiling (entry.max_rows_per_course range max 19, which bounds entry.max_rows_by_provider), or route these pages to the AER v2 table reader. COORD: the 47 now within limit are a resume of the read step only, through the existing replay plan (aer_replay_plan_v1, over_row_limit replayed once) | retry when the ceiling decision is made or an AER v2 route is configured; for the 47, when COORD runs the replay plan | next: lost-prerequisite callers; AU gain vs #3705 by exact key
+```
+
+- **Configuration, not code.** The limit is the pipeline setting `entry.max_rows_by_provider` (Monash = 19), bounded by `entry.max_rows_per_course` with range 1–19. Lifting the ceiling changes the setting's own range, a protected decision, so I have made no change.
+- **The other 9 Monash Rule 1 courses** (generic output without the named boards) follow the same read route. I have not yet traced them key by key.
+
+**#3762 releases.**
+
+| Ref | Pilot PR | Merge (UTC) | Commit | Live read-back |
+|---|---|---|---|---|
+| s2059 | #2364 | 23:39:32Z | b762abba | Head 20261217185400, validator md5 unchanged, drift 0. `english_case_route_v1` live; UNE v27: 46 of 46 cases in route, so the remaining stop is the selector configuration in #3776. |
+| s2060 | #2365 | 23:51:48Z | b77b095d | Deploy ok, head 20261217185500. D74 drift showed only `d74_deadline_central_proofs_v1`; declared (no re-judge), drift then 0. `central_term_relative_dates_v1` live; `reader_layout_v1` reads the new roles. |
+| s2061 | #2366 | — | — | In its release turn now. |
+
+- **Release check after s2060** (c32e03af1086):
+  - fees: 81 current, 0 unequal, clean;
+  - deadline: 3 current, 19 stale, 0 unequal, still below the minimum.
+- **Deadline comparisons were not aged by s2060.** The changed central proof is called only from the deadline pick function, not from the compared proof, so the compared deadline proof did not change.
+
+Finished: 19 Dec 2026, 10:55:34 AEDT
