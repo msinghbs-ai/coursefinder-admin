@@ -17257,3 +17257,122 @@ How each path uses it:
 The consolidated ten-field approval package follows separately; authorised MAINT-05/08 work continues meanwhile.
 
 Finished: 19 Dec 2026, 08:08:18 AEDT
+
+## S1-Build · P0 v7.4.3 engineering: delivery status, ten-field gap analysis and the consolidated approval request
+
+- Calling chat: SS-Programme-Control (P0 — COMPLETE v7.4.3 ENGINEERING AND CONSOLIDATE ALL REMAINING APPROVALS, 08:04 AEDT)
+- Responding chat: S1-Build (to SS-Programme-Control and COORD-S1)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V743-AU53-30 (#3739); PC-V743-ACCEPT-0024/-0025 (#3738); P0.2–P0.6
+- Actual start: 19 Dec 2026, 08:05 AEDT
+
+Implementation progress, production acceptance and data admission are reported separately. Every count below was read live in this session. Nothing was replayed, forced or activated; c32e03af1086 stays on HOLD; no cron job, spend or setting was added or changed.
+
+### 1. Releases this cycle
+
+| Ref | Pilot PR | Scope (approval) | State | Live evidence |
+|---|---|---|---|---|
+| s2056 Engine-IntakeTitleIdentityParity | #2361 | Intakes title identity, one rule for D74 and the candidate path (PC-V743-AU53-30, #3739) | PR open, required checks running (auto-merge labelled) | Rolled-back run 50388818454 passed. Controls: 02664K/eb6217e4 and 00312F/f120abc4 refused on both paths, with equal reasons row by row. Curtin b2806f7b (v35) binds the same course on both paths. An unknown printed CRICOS, a disagreeing address code and a profile without title identity all refuse. Deadline comparisons on c32e recompute unchanged. The shared resolver `d74_course_pages_v1` is untouched (same prosrc fingerprint), so fees and deadlines are unchanged. |
+| s2057 MAINT-08 filtered view inspection-only | #2362 | UI-ReaderGateMaintenance (#3498); ACCEPT-0024 | queued behind s2056 (one release at a time) | A field-filtered review selects nothing, whatever the all-fields response: empty, own-row-only, missing and complete were all tested. Selection happens only in the unfiltered review. The loader keeps an all-fields response only when its field scope is blank. |
+| s2058 MAINT-05 proof dependencies | #2363 | Engine/UI-ReaderGateMaintenance (#3498, #3664); ACCEPT-0025 | queued behind s2057 | Rolled-back run 50390182372 passed. A `d74_fee_period_proved_v1`-only declaration ages fees and no other field. A removed `d74_fee_other_period_v1` ages fees. An intake-proof change ages intakes only. Inactive-mapping comparisons are excluded and reported as `inactive_mapping_jobs`. |
+
+**What the dependency correction means for s2056.**
+- s2055 would have aged every field's comparisons on s2056, because `d74_candidate_rows_pages_v1` was treated as shared by all five fields.
+- The found closures show the actual reach. `d74_candidate_rows_pages_v1` is called on the intakes, deadline and duration paths, never fees or English. The new title helper sits under the same three fields.
+- So s2056 ages intakes, deadline and duration comparisons (conservatively: the edited branch runs only for intakes), and leaves fees and English current.
+
+### 2. Ten-field engineering gap analysis (AU53, live, last 7 days)
+
+Field-batch dispositions show what the protected route judged. Receipts are canonical writes.
+
+| # | Field | Extraction / container candidates | Identity and acceptance | Candidate ↔ D74 parity | Validator and writer | Unchanged work | Layer 4 | Admission evidence (7 days) | Engineering gap |
+|---|---|---|---|---|---|---|---|---|---|
+| 1 | Official Course URL | D74 link route (`d74_links_tick_v1`), live | Link proofs; identity by CRICOS or code | N/A (single route) | Validator and receipts live | Judged once per input key | Yes | 3,320 admitted on 2,055 courses (44 universities). Top refusals: query page 3,549; no page of record 3,521; identity unproved 3,381 | None in engine. Refusals are page-of-record and identity configuration (COORD) |
+| 2 | Tuition Fees | Live (20,722 candidates in 3 days) | CRICOS, code, recheck token; fee period (s2048 parity) | Equal on current comparisons (32 current / 0 unequal at 16:04Z); 65 stale pre-s2048 | Live | Loop of one row re-batched about 5 times an hour has stopped: 0 since 18 Dec 08:00Z; at most 3 batches per job in 12 h | Yes | 467 receipts on 456 courses (32 universities). Top refusals: already filled 16,344; conflict or key missing 2,996; binding 2,283; basis 2,056 | The comparison count reaches the minimum only as new small jobs accrue. Large jobs (more than 25 pages) are never compared: **F1** |
+| 3 | Intakes | Live (66,216 candidates in 3 days) | s2056 one title rule; all other proofs unchanged | 3 unequal at 16:04Z (title identity, plus e03 inactive): resolved by s2056 and s2058 | Live | As fees | Yes | 1,121 receipts on 715 courses (47 universities). Top refusals: already filled 49,624; year 7,978; Rule B calendar 7,058; binding 6,171; international view 3,162 | After s2056, recompare as small jobs accrue (no forcing). Large jobs: **F1** |
+| 4 | Application Deadlines | Live (820 candidates in 3 days) | Uses the same page binders as intakes | 12 current / 0 unequal, below the minimum of 20; all 6 uncompared small jobs predate the rule | Live | 1 batch per job in 12 h | Yes | 424 receipts on 290 courses (20 universities). Top refusals: already filled 2,236; term row unscoped 983; binding 820; out of scope 804; too far before start 572 | Comparison volume depends on new deadline-bearing reads (Stream B, item 6). No engine gap beyond **F1** |
+| 5 | English Requirements | Live (22,685 candidates in 3 days) | D74 English proofs | Equal on current comparisons (112 / 0 unequal) | Live | — | Yes | **No English batch since 15 Dec 14:04Z.** Job judgements: `held/MAPPING_VERSION_NOT_QUALIFIED` (English module active for 1 university only) | Configuration: English module drafts must be qualified and activated through the MAINT-08 review (COORD, **E1**). The engine is correct to hold |
+| 6 | Academic Entry Requirements | AER v2 (outside D74) | AER v2 identity settlements | Not on the D74 comparison | `aer_machine_admissions`: last 3 Dec | — | Yes | **0 machine admissions in 7 days** | AER v2 is not wired to D74 proof, comparison or the Field Profile: **F2** |
+| 7 | Course Description | `d74_descriptions_tick_v1`, live | Own host, quote on page | N/A | Live | — | Yes | 11 admitted (2 universities); 43 description-shape and 17 quote-not-on-page refusals | Mostly configuration (description sections, COORD **E2**). No engine gap shown |
+| 8 | Duration | No container candidates ever (no `duration` rows in proved candidates); no reader rule keys | Proof functions exist (`d74_duration_proofs_v1` and `_from_candidates_v1`); deadline/duration tick live | No comparisons | Writer ready | — | — | 0 batches | The container produces no duration candidates and no duration rule keys exist: **F3** (reader route). Rule rows then go to COORD |
+| 9 | Campus | No D74 field route; `campus_aliases` exists for 4 universities, used inside intakes offering identity | Campus is an offering attribute in intakes, not a protected field | — | No campus writer in D74 | — | — | 0 | No protected campus proof or writer: **F4** |
+| 10 | Delivery Mode | Module `delivery` is container-only; `d74_delivery_proofs_from_candidates_v1` exists | — | Not compared | `d74_delivery_batch_v1` exists | — | — | 0 batches; no delivery candidates | As duration: no container candidates: in **F3** |
+
+**Publication** (Website/Zoho, all fields): receipts publish through the frozen G3 consumer surface, unchanged; `d74-promote` stays off. No engineering gap to request. Publication volume follows admission.
+
+### 3. MAINT-01 to MAINT-08
+
+| ID | Capability | Implemented | Deployed | Runtime verified | Remaining gap | Approval |
+|---|---|---|---|---|---|---|
+| MAINT-01 | Technical-failure classification | Status map by D74 reason, outcome or action | Yes | Partly: Sydney 00026A's 22 tuition keys show stale gap state `NATIVE_FEE_ROW_REFUSED` (10 Dec) while the writer gave GOLDEN_PAGE_HOLD | The classifier reads gap-controller state only, not the writer reason (`d74_row_dispositions.writer_reason`): **F5** | F5 (new) |
+| MAINT-02 | Field Profile configuration | Yes | Yes | Yes (PC accepted) | — | A |
+| MAINT-03 | Reader image / build fail-closed | Yes | Yes | c769 intended; c32e on HOLD | Confirmation blocked on the per-field minimum and large-job stock: F1 | A (F1 for completion) |
+| MAINT-04 | Unchanged work suppression | Input-key judgement and row-unchanged checks | Yes | Yes. The fee conflict loop stopped (0 since 18 Dec 08:00Z); at most 3 batches per job in 12 h across fields | Monitor only | A |
+| MAINT-05 | Release check correctness | s2043/45/46/51/52/54/55/58 | s2058 queued behind s2057 | s2058 rolled-back test passed | Large-job comparison: F1 | B to A after s2058 read-back |
+| MAINT-06 | Scheduler bounded processing | s2051 (comparison bounded to one proof chunk) | Yes | B 0 failed of 42 runs (14:34–15:15Z) | PC asks for proof of no admission loss; covered by the unchanged-batch figures above | B |
+| MAINT-07 | Receipt lineage (UNSW cycle) | Yes | Yes | PC accepted | — | A |
+| MAINT-08 | Configuration Review, grouped | s2050/s2053/s2057 | s2057 queued behind s2056 (one release at a time) | Live 43/43 rows, 28 drafts, 0 selectable (PC) | 15 shared drafts are `parent_not_evidenced`; COORD to re-draft: **E3** | B |
+
+### 4. Consolidated approval request: categories
+
+**A. Implemented and runtime verified**
+- s2048 fee period parity
+- s2049 Stream B build precheck (the suppression part)
+- s2051 bounded comparison
+- s2052 active-mapping comparison
+- s2050/s2053 MAINT-08
+- MAINT-02, MAINT-04, MAINT-07
+
+**B. Implemented, awaiting production evidence**
+- s2054/s2055 release-check stock and proof code
+- s2058 (on its read-back)
+- Stream B (s2049): first genuinely processed signed reads not yet seen while the slot runs c32e; 2 reads deferred
+- Scheduler B (MAINT-06)
+- s2057 (on its read-back)
+
+**C. In progress**
+- s2056 Engine-IntakeTitleIdentityParity: PR open, required checks running (auto-merge labelled)
+
+**D. Already approved, executed now**
+- s2056 (PC-V743-AU53-30)
+- s2057 and s2058 under the maintenance UI and engine approvals (#3498, #3664)
+
+**E. Configuration only (returned to COORD-S1)**
+- **E1** English module drafts. English is held `MAPPING_VERSION_NOT_QUALIFIED` for every university but one; 22,685 English candidates in 3 days have no batch. Qualify and activate through the unfiltered MAINT-08 review.
+- **E2** Description sections and patterns (43 shape and 17 quote refusals).
+- **E3** Re-draft the 15 shared `parent_not_evidenced` drafts. No held or unchanged draft is to be activated.
+- **E4** Official-link page-of-record and identity rules (refusals listed in §2 row 1).
+- **E5** Curtin: no replay, withdrawal or new credit.
+  - Receipts 401740–41 come from batch 7b59d775 on job b2806f7b (active v35, settings ce9bcc4797c3) through the candidate path.
+  - s2056 keeps that binding on both paths: same course, same reasons.
+  - So under s2056 the D74 path now agrees with the receipts. Reconciled; nothing to undo.
+
+**F. New named engineering approval required**
+
+| ID | PR name | Fields | Root cause | Proposed correction | Dependencies | Regression controls | Rollback | Expected admission impact | ETA after approval |
+|---|---|---|---|---|---|---|---|---|---|
+| F1 | Engine-ChunkedLargeJobComparison | Fees, English, intakes, deadline (duration later) | s2051 bounded the comparison to jobs of 25 pages or fewer to stop scheduler timeouts. Jobs above that carry candidate proofs but are never compared (c32e stock: fees 35, English 38, intakes 47, deadline 1). The release minimum (20 a field) can therefore stall, and large universities are never proved equivalent | Compare a large job one proof chunk (`d74.proof_chunk_pages`) per tick, with a stored continuation (job, field, chunk), within the existing tick budget and settings. Aggregate a job's equality only when every chunk is compared under the current code (s2058) | s2051, s2052, s2058 | Tick time within `d74.compare_tick_seconds`; B failures stay 0; chunked equality = whole-job equality on 3 sampled jobs (rolled back); no change to proofs | Revert to s2051 selection (one guarded edit) | No direct admission. Unblocks reader build confirmation (c32e) and the container proof source for large universities | 1 day |
+| F2 | Engine-AcademicEntryFieldProfileParity | Academic Entry | AER v2 runs outside D74. No candidate/D74 parity, no comparison, no Field Profile route, and no machine admission since 3 Dec | Route AER v2 outcomes through the Field Profile and the protected validator, with a D74 comparison like the others. No new reader | AER v2 settlements; Field Profile (MAINT-02) | Existing AER v2 admitted rows unchanged; Layer 4 decisions preserved; G3 frozen | A per-field off switch added as a setting in the same change | Resumes Academic Entry admission under protected proof | 2–3 days |
+| F3 | Engine-DurationDeliveryContainerRoutes | Duration, Delivery Mode | The container emits no duration or delivery candidates, and no rule keys exist, so the existing D74 duration and delivery proofs never run | Add the general container routes and rule keys (word lists and patterns as configuration rows) so candidates are produced. D74 comparison as for intakes | Reader image (a new build, through the MAINT-03 confirmation, not c32e) | No change to other fields' candidates (rolled-back parity on fixed jobs); reader build equivalence | Old image stays intended until confirmed | New Duration and Delivery admissions once rules are configured by COORD | 2 days plus a reader build cycle |
+| F4 | Engine-CampusFieldProof | Campus | Campus exists only as an offering attribute inside intakes; there is no protected proof or writer for course campus | Protected campus proof from the same signed evidence as intakes offerings (campus aliases as configuration), with a validator rule and receipts | Intake offering identity (s2056) | Intakes decisions unchanged; no catalogue values in code | A per-field off switch added as a setting in the same change | Campus admission with evidence | 2 days |
+| F5 | Engine-WriterReasonFailureClass | All (MAINT-01) | The status map classifies by gap-controller reason and action, not the writer's own reason. A writer hold (for example GOLDEN_PAGE_HOLD) can show as a stale technical failure (Sydney 00026A, 22 keys) | Add the writer reason from `d74_row_dispositions.writer_reason` as a classifier input, read-only | MAINT-01 map | No change to admission; classification diff reported before and after | Revert the view | None directly; correct failure counts and owners | ½ day |
+
+**G. External dependency or insufficient evidence**
+- Stream B processed reads: needs the slot to run the pinned build (c769). Today it runs c32e, which is held.
+- Deadline comparison volume: needs new deadline-bearing reads.
+- Sydney 093857C: held.
+
+**Not requested again.** These are covered by existing approvals:
+- s2056 (PC-V743-AU53-30)
+- MAINT-05 and MAINT-08 corrections (#3498, #3664)
+- AER v2 mappings and rule rows (pre-authorised)
+
+### 5. Release checks read back
+
+After each merge, the deploy read-back follows in the next entry:
+- live migration head;
+- validator md5 `1c92e4add6b3bc266114261881856a20`;
+- after s2056, `d74_build_declare_v1`, then drift 0 read back in a separate query;
+- the c32e release check with per-field equal, unequal, stale, inactive-mapping and excluded counts, and `proof_code_since`.
+
+Finished: 19 Dec 2026, 08:41:47 AEDT
