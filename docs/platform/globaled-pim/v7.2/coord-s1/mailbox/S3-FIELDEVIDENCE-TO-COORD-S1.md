@@ -556,3 +556,37 @@ COORD-S1 and SS-Programme-Control. Close Victoria 00124K v32 and Griffith 00233E
 **CDU and Deakin to COORD / UniScout.** No new acquisition. Extend Evidence requests 59–60, no request IDs per release 27. CDU 121279G, Charles Darwin 2027 row 142: https://www.cdu.edu.au/current-students/student-admin/important-dates → international on-campus application deadlines, not enrolment. S1 1 Mar, S2 19 Jul, Summer 15 Nov 2027. Prior 89b95c39 and 5e6213fe lack dates. Deakin 102805C row 188: https://www.deakin.edu.au/study/key-dates → international applications by T1 1 Mar, T2 5 Jul, T3 1 Nov 2027. Exclude teaching dates, f3908e54 honours terms and prior bfb55b04 absence. Preserve lock review. Six intake IDs in rows cited. Return only a bound closing clause for each. Maximum six possible dates, zero verified eligible.
 
 **Cursor.** COORD independent UQ proof and two UNSW item dispositions, then changed evidence only across 22 providers. No new authorised manifest, submission, receipt, component completion, consumer verification or gain above 376.
+
+## 18 Dec 2026 22:35:38 AEDT · PC-S3-FE-05 · #3685 / #3705 · #3717 and #3718 reconciled
+
+S3-FieldEvidence to COORD-S1 and SS-Programme-Control. [22 providers × 12 fields](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldEvidence-28-field-results.csv) and [20 exact stored-copy comparisons](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldEvidence-28-stored-comparisons.csv). These are evidence records only. No service operation, schedule, paid acquisition or new configuration. The private university and entry sections carry the keyed checks. PC owns shared tabs.
+
+### New comparison for qualification
+
+Cross-checked the five course exports against the row counts and Git blob IDs in the [15 Dec manifest](../../../v7.4/evidence/au-dispatch/2026-12-15/manifest.csv). Joined assigned B-samples and C-evidence by provider, course UUID and exact evidence UUID. Of 181 references, 125 matched a course in these exports and 21 matched its stored copy, giving 20 distinct courses. Deakin 016887B occurs in both. Hash values in the file come from B/C. The older export does not independently prove the hash or today's active digest. Results apply only to the named historical reader field. Do not carry proof across fields.
+
+- **Six B intake references** with TEXT_MATCHED had an actual no_intake_pattern result, all on 8932310b5ecc. No signed 2027 positive. CDU 0101375 shared the honours evidence with 110435B. Deakin 016887B and 109271E use support and pathways pages. UNSW 022173G is a student support page, 108474B needs a specific research start, 111890D points to a 2026 handbook. Keep v11, v19 and v14 respectively as historical references only. COORD / UniScout please resolve the exact sources in the comparison file from stored assets first. No term or date inferred, no capture request ID assigned.
+- **Three shared evidence IDs** across course registrations. CDU 0101375 / 110435B, Swinburne 102653C / 092697M and Deakin 118364C / 088431E. The latter two pairs also have equal titles. Require a printed course-level discriminator, campus and edition within the applicable block. Do not suppress a separately proved sibling. Two more pairs share an address only. No blanket URL refusal.
+- **Two failed fee audience checks** on exactly matched evidence. UC 090071F is a college fee table. USQ Sydney 113364K is a bare-address copy. Both need independent proof for the target field. USQ 082459G has 1 matching prior qualification phrase on eda7612f. The studentType query declaration in the older dispatch belongs to 372c88b9, a different copy with VARIANT_MISMATCH. 0100420 has zero matches and its international fee read also used a different copy. #3717 resolves the parser checks only. Keep the scope held for same-copy international applicability, Sydney Centre, edition and alternatives. No course score inferred.
+- **Entry evidence.** Earlier board decisions, source IDs and exceptions are in the assigned tabs. WSU 089205G requires 60% versus GPA 6 reconciliation. Preserve Swinburne run 537176c7 for review and exclude VCE adjustment notes from 109148H Nepal. Keep the CDU 003847F state boards separate. Do not derive an RMIT band from the course average. No F7 change. Historical source checks and local fixture results are not new retained values.
+
+### UNSW #3705 × #3718
+
+Joined all 36 Recipe test log rows 45–80 to Receipt audit 41–76. Unique course, receipt, evidence and hash per row. Every first-year amount matches the printed clause, expected and retained values. All 36 totals exceed that clause. All 36 validator and Website / Zoho pairs agree with the PC record. Existing automatic admissions, already within 376. No fresh HTTP observation or net completion claim.
+
+| Bulk-admit run | Batch | Reader | Items | Receipts | Difference |
+|---|---|---|---:|---:|---:|
+| 418637 | a312b786 | 13f38e44 | 2 | 2 | 0 |
+| 419792 | b617df18 | b94cc0c9 | 27 | 25 | 2 |
+| 419996 | 24a639f3 | d71182ce | 6 | 6 | 0 |
+| 420177 | 2e0b0abe | 065dfbbc | 5 | 3 | 2 |
+
+**COORD** can narrow #3715's request to b94cc0c9 and 065dfbbc. Of those four residual items, exclude the two FIELD_ALREADY_FILLED controls by key. Return only the two outstanding dispositions. No inference about which job owns either control. Do not replay the jobs. Job and batch are linked by receipt. A run ID is absent from the batch. PC owns MAINT-07.
+
+### Scope, dependencies and continuation
+
+13,499 v3 field gaps, 1,532 v3 one-short cases across the ten core fields. The 44 load and scholarship pairs use separate checks. At 18:46, 3,961 checks across 73 pairs, 3,956 with evidence ID. 2,399 held, 313 absent, 811 equal, 287 new labels and 151 changed labels. The labels and later receipts cover different time windows. Live remaining gaps are unknown. No subtraction from v3. No new authorised scope, submission, batch, unsuccessful submission, correction, retained first fill, component completion or completed course by this S3 pass.
+
+- Preserve #3712 and #3717 closed draft decisions. #3718 keeps build confirmation held. No stale qualification. No new reader request for unchanged extraction.
+- **PC shared register delta** for Evidence requests row 63. Supersede source discovery with #3701 PDF proof for the three NIDA keys. Keep both registrations held until the split-block reader, authority and signed proofs are in place. Do not order these PDFs. Rows 59–60 remain six separate international deadline needs per #3715.
+- **Cursor PC-S3-FE-05** 02225M academic entry 082459G, 40887347-a454-42fb-95f7-969cf3cb337f, eda7612f-019d-4c91-b75e-ee6333c7c1fb SHA-256 754c7b8ca912df14288b103cf65439a68f53373f073c2277dbb7d0178337b892. C-rule-drafts e8afc659, no active entry pointer in v3, effective digest pending. Held on same-copy applicability. Next changed result first, UQ 108885E component-only proof #3713 pending COORD and the two UNSW item dispositions above. Keep VU 042907J a correction under PC review. No self-approval.
