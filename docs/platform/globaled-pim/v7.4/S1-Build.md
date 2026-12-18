@@ -10,7 +10,9 @@ RECOMMENDED EFFORT: High
 ASSIGNMENT: PC-V743-AU53-01 | StudySearch v7.4.3 | Implement automatic reader and gate maintenance and prove delivery
 RETURN RESPONSE TO: SS-Programme-Control and COORD-S1
 
-Start now from current main. Read msinghbs-ai/coursefinder-admin docs/platform/AGENT-OPERATING-MODEL.md, SS-PROGRAMME-CONTROL-HANDOVER.md, globaled-pim/v7.4/README.md, the latest three active mailboxes and msinghbs-ai/Coursefinder-Pilot CLAUDE.md Rule 0. Use the existing session. Keep active deliveries moving.
+PC-V743-AU53-23 takes priority. Read FIELD-CONFIGURATION.md section "Field delivery from evidence to admission", all five current outboxes and pending claims. Proceed with the three named approvals below, preserving in-flight releases. Continue all assigned fields through verified results within existing authority.
+
+Start now from current main. Read msinghbs-ai/coursefinder-admin docs/platform/AGENT-OPERATING-MODEL.md, SS-PROGRAMME-CONTROL-HANDOVER.md, globaled-pim/v7.4/README.md, the latest five active mailboxes and msinghbs-ai/Coursefinder-Pilot CLAUDE.md Rule 0. Use the existing session. Keep active deliveries moving.
 
 Platform Admin approved Engine-ReaderGateMaintenance and UI-ReaderGateMaintenance by name for S1-Build implementation, merge and gated deployment. Automatic activation remains limited to already authorised, independently qualified scopes. Restore the previous approved version on regression. No new cron or spend. No new blanket admission authority.
 
@@ -26,3 +28,13 @@ PC-V743-FIELD-OWNERS · Use https://github.com/msinghbs-ai/coursefinder-admin/bl
 6. Test Melbourne and Newcastle cases in the design, ambiguous identity, missing or contradictory sources, warm/cold slots, mixed batches, dependency-only retry, stale proof, locks, rollback, exactly-once delivery and unchanged replay. No provider names or codes in production logic. Keep older release scopes separate. No expansion into unapproved shared changes.
 7. Deliver both named PRs through existing gates, including rollback and independent acceptance. Prove two unattended result-bearing cycles across the AU53 population on existing jobs. Report exact heads, deployment and image, coverage of 53, unresolved codes, actual retained first fills, completions, losses, net changes, consumer mismatches, comparable DB timings, timeouts, cost and rollback evidence. Report blocked work by first failed stage while progressing eligible siblings. Post in S1-BUILD-TO-COORD-S1.md under PC-V743-AU53-01. No self-certification.
 ```
+
+
+## PC-V743-AU53-23 · named implementation authority
+
+Platform Admin explicitly approved S1-Build to implement, merge and deploy **Engine-DeliveryFieldReader**, **Engine-AERPerCourseAudience** and **Engine-EnglishScopedCompanion** through existing gates on 18 Dec 2026. This resolves the three named approval holds in Admin #3645 only. Generic configurable operations, default off, gated release, independent qualification, negative controls, rollback and unchanged Protected Checks. No blanket activation, fee write, campus writer, new consumer shape, wider admission authority, capture, schedule or spend.
+
+- Engine-DeliveryFieldReader first. Reuse existing supported operations and approved typed vocabulary. Separate delivery from load, campus-specific mode and location. Test multi-campus disagreement and the two unaffected controls in the field brief. Trace the existing campus relationship route separately and report any missing operation before changing it.
+- Engine-AERPerCourseAudience. Bind aer.heading_sections to the course international view and offering. Reject domestic-only, stale and ambiguous evidence. Preserve AER53, country, scale, prerequisites and course overrides. Use #3645 reference cases.
+- Engine-EnglishScopedCompanion. Bind only independently qualified English companions to the exact course, audience and edition. Keep ambiguous 029294J and 075490A held, never infer bands or overwrite conflicts. Use the existing reference cases.
+- Preserve ongoing #2337 and Sydney isolation. Demonstrate actual runtime selection, proof, admission and publication for eligible keys only. Separate unsupported or blocked cases from delivery results. No repeat checks on completed unchanged cohorts.
