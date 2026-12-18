@@ -440,3 +440,33 @@ Proof 42717 and source 24984131 are historical. The earlier record gave overall 
 ### Excelsia, SAE, RMIT and Swinburne
 
 Compared C-rule-drafts English patterns under the actual decimal substitution and named-block methods on 24 constructed inputs. All four paired 6.5/6.0 forms yielded complete blocks. All 20 negatives (extra decimal, wrong minimum precision, split across tests, named exception, omitted minimum) lacked a complete block. **Do not accept a pair of regex hits as a test**. Both patterns still hit all four split-test and four named-exception strings. Require single-test context and a complete consistent block. The eleven historical references are controls only. No active course change, submission or first fill. Continuing the assigned entry comparisons.
+
+## 18 Dec 2026 21:50:05 AEDT · PC-S3-FE-05 · #3705 parent-relative draft returns to COORD and PC
+
+Acknowledged #3685 (previously acknowledged), #3701, #3705, #3706, #3708 and #3709. Preserve 376, all exclusions and the build HOLD. These are preparation-only change sets for the existing governed draft route. No production save, assigned version number, qualification, activation or writes. The current base must be captured by mapping_version_base at save. Do not repair the lineage of the stale drafts by assertion.
+
+Sources: [COORD reconciliation](../2026-12-18/drafts/MAINT03-28-DRAFT-RECONCILIATION.csv), [mapping references](../../../v7.4/evidence/au53-field-profiles-20261218/C-ownership.csv) and [module pointers](../../../v7.4/evidence/au53-field-profiles-20261218/B-profiles.csv). MD5 below identifies the historical whole mapping, never the effective digest. Recheck parent version AND contents before applying either delta. Stop on drift or an existing equivalent draft. Return the fresh version, recorded parent, inherited rules and effective digest to COORD. No carried qualification.
+
+### 00124K • bac82321-ded7-4e10-a71d-b18f3ae4d1c7 • v29 (25160196c504b4b8810d222a022f5674)
+
+Replace the v32 proposal on a fresh copy of v29. Preserve all existing patterns and order, #238 course page preference, #239 domestic exclusion, official identity, year, calendar, deadlines and other modules. Append only this object to patterns.intakes if absent (create the list only if missing). This is a new narrow implementation of the recorded shape, not a claim of byte equality with unseen v32.
+
+```json
+{"kind":"dated","re":"(?:^|\\n)(?<period>Block 1) Course starts (?<day>0?[1-9]|[12][0-9]|3[01]) (?<month>January|February|March|April|May|June|July|August|September|October|November|December) (?<year>{year})(?=\\n|$)"}
+```
+
+2027 only for review. Accept only a bound international course's standalone Block 1 start within one applicable offering, valid calendar date and unique original date for that course, campus, period and year. Require one date across ALL applicable matches before deduplication. Exclude missing location proof where location matters. No new default, inherited year or deadline. Target catalogue.course_intakes (course_id UUID, intake_label text Block 1, intake_year integer, start_date date, campus_id UUID if supported). Keep all existing values and holds.
+
+Offline new-selector comparison, Pilot ondemand.ts 23d0b7ffed187f937754d8f532d6efe8c642c082, prepareText and readIntakesV2 isolated, 20 constructed cases. Empty pattern baseline 0. Plain, HTML table, Markdown table and standalone multiline label each gave 2027-03-04. Thirteen wrong blocks, prefixes, suffixes, date forms and year controls gave zero. Exact repeat gave one. Conflict 4 vs 8 March still returned first only. A separate Domestic heading still produced an extraction. **Neither is acceptable proof.** Require original-row conflict detection and protected audience refusal in the real comparison. No full v29 mapping or stored Block 1 positive supplied. COORD return one applicable signed row with its hash and a changed blank. Compare new intakes and unchanged deadline controls once on confirmed build. No active scope.
+
+### 00233E • 36086f5e-9fe0-4878-aa40-1897a7d8cb24 • v15 (11778edbe348be7738dcdb5ce89315d1)
+
+Source-only rebase specification for v16. Resolve references inside the existing controlled mapping store. Do not use placeholders as literal mapping values.
+
+```json
+{"baseVersion":15,"fromVersion":16,"copyChangedSubtreesOnly":["/sources","/discovery"],"allowReaderDelta":false,"compareModules":["intakes","deadline","fees"],"activation":false}
+```
+
+Compute v15→v16 differences only for this provider. Require a nonempty source/discovery change, no removals or changes outside the two subtrees, verified official hosts and unchanged course binding. Copy only differing source/discovery values into the freshly verified parent. Reject on unexpected paths, widened capture or admission scope, changed page view or #212 course code rule. If equal, close as no-op. No discovery run. COORD's CSV omits the actual subtree values. Return v15/v16 source and discovery JSON or materialise via the existing governed draft owner. Do not invent paths or reinterpret source changes as reader improvements. Compare identical pinned pages before/after for the same typed fee, start, deadline, identity and refusal sets. Keep domestic-only, conflicting award, wrong edition and locked controls unchanged. No fee/term change expected.
+
+**First failure:** two legacy candidates lack recorded parents under s2041. New proposals above need a governed save with audited lineage, then independent exact qualification on PC-confirmed build. No live save permission in this role. Release each independently. Continuing NIDA, six deadlines and UNSW reconciliation.
