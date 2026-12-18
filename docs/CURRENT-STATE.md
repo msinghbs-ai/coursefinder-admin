@@ -1,3 +1,5 @@
+- **19 Dec 2026, s2055 (Pilot #2360):** MAINT-05: the release check counts a comparison only when made after the field's proof code last changed (D74 build declarations of its proof functions or the shared page binding); earlier ones are stale; proof_code_since reported.
+
 - **19 Dec 2026, s2054 (Pilot #2359):** MAINT-05 (PC-V743-ACCEPT-0023): the release check lists large_jobs_not_compared per field and build (jobs over d74.proof_chunk_pages that carry candidate proofs and are never compared).
 
 - **19 Dec 2026, s2053 (Pilot #2358):** MAINT-08 (PC-V743-ACCEPT-0023): a field-filtered Configuration Review row is selectable only when the same-scope all-fields review lists that exact draft with the row's field; an empty, incomplete or mismatched all-fields response selects nothing.
