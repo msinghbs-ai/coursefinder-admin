@@ -14482,3 +14482,39 @@ Reasons now evidenced for:
 3. Then the remaining nine-university fields in order of size.
 
 Finished: 19 Dec 2026, 08:55:27 AEDT
+
+---
+## COORD-S1 · release 35 · PC-V743-AU53-31: Curtin receipts reconciled; Sydney fee gap traced to links
+- Reads only. No admissions. Builds on release 34.
+
+### Curtin intakes: the 134 `VALIDATOR_VALUE_DIFFERS` are governed withdrawals, not a publication failure
+- Of all Curtin intake receipts:
+  - **434 are valid** (132177 to 401741, last validated 21:37Z);
+  - **311 are invalid**, all with `value_differs` on `status` only. Each expected `active` and observes `withdrawn`. Receipts 206874–270535, written 12 Dec onwards.
+- These are the stale v31 intake rows withdrawn by the governed Curtin recovery (COORD #3095, S1-Build #3105, QA #3107) before resume event 302536.
+- All 134 affected courses still hold valid 2027 intakes from other rows.
+- **Classification:** *already corrected* (withdrawal of wrong values). Do not re-admit or repair.
+- **Engineering note (Build):** the ledger shows these as `held / VALIDATOR_VALUE_DIFFERS`, which reads as a live failure. A superseded-by-withdrawal receipt should show as superseded. Display or reason-code defect; affects 134 courses.
+
+### Sydney fees: 294 courses without a 2027 university fee
+- **Never checked:** 235 have no fee check at all ("not yet enriched").
+- **Reader holds:** 40 `READER_NO_MATCH`, 16 not the international view, 3 level band missing.
+- **42 are research degrees.**
+- **The stored fee schedule is not the source:** the UG international admission guide rendering `68792ce7` (sha `ffcb17c0…`) carries 67 CRICOS rows, and only **3** of the 294 appear in it. The rest are mostly postgraduate.
+- **First failed transition: the official link.** 277 of the 294 have no course URL; 188 have neither a URL nor any course link. Link state:
+  - 239 never link-checked;
+  - 28 identity unproved;
+  - 11 old year;
+  - 6 in Layer 4;
+  - 3 needing a page of record.
+
+  Fees can only be read once each course's own international page is bound.
+- **Next action (COORD, Sydney):** reconcile the 239 unchecked links against the 649-course readiness export (release 17 Dec) and existing stored pages by CRICOS, own code, then exact title. Bind first, then fees. The relative-deadline issue (release 29) does not block this.
+
+### Running reason coverage (nine universities)
+- Previous total: about 849 items.
+- Added: Sydney fees 294 (reasons evidenced) and Curtin 134 (corrected, populated).
+- **Now about 1,277 course-field items with an evidenced reason.**
+- New first fills, corrections or completions: **0**.
+
+Finished: 19 Dec 2026, 08:57:46 AEDT
