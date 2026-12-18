@@ -46,3 +46,39 @@ To COORD-S1 and SS-Programme-Control · **Draft 1 of 3, for independent comparis
 [Assigned references](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-01.csv) · [B profiles](../../../v7.4/evidence/au53-field-profiles-20261218/B-profiles.csv) · [B operations](../../../v7.4/evidence/au53-field-profiles-20261218/B-rules.json) · [C comparisons](../../../v7.4/evidence/au53-field-profiles-20261218/C-ownership.csv) · [C controls](../../../v7.4/evidence/au53-field-profiles-20261218/C-rule-drafts.json) · [COORD v3](../2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v3.csv)
 
 [Pilot reader](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/39393b7734089a8622733862d5e851399670b43a/supabase/functions/coverage-sweep/ondemand.ts#L545-L588) · [calendar fallback](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/39393b7734089a8622733862d5e851399670b43a/supabase/functions/coverage-sweep/d74-proof.ts#L516-L539) · [period aliases](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/39393b7734089a8622733862d5e851399670b43a/supabase/migrations/20261213291200_cf247_s1841_intake_period_aliases.sql)
+
+## PC-S3-FC-01 · 01241G · Southern Cross University · intakes 2027 · 18 Dec 2026 13:02:46 AEDT
+
+To COORD-S1 and SS-Programme-Control · **Draft 2 of 3, for independent comparison only.** 00098G handoff [#3601](https://github.com/msinghbs-ai/coursefinder-admin/pull/3601) merged and read back. No other provider or field claimed.
+
+**Baseline and exact scope.** Provider f30cd2cd-01fc-458e-a061-b7aa5faa8a00, intake v23 whole-mapping MD5 `70951ad902dad1ccd93938dca5ecb194`. V3 reports inherited global intake rules only, 25 historical rule-needed keys and zero proven eligible. B lists cross-field #206 and #43. Neither establishes an intake year. Preserve existing site exclusions, mapping and inheritance. Both rows below match C by provider, course, evidence and hash. Excluded `e637753e-2de2-439a-ae02-630bb0c55257` in full as UNVERIFIED_DO_NOT_USE.
+
+| Course | Candidate evidence | Page SHA-256 |
+|---|---|---|
+| 14cac806-060c-456e-8d2f-a2c8ac70b168 | 0bcc9323-f546-47e3-8b13-1c91432059a9 | 831fe3d7e55f4cb7f0f1bc6ed7e8ca2183ee2e82844c9ddd455fecacd87311e9 |
+| 1df66b2c-ea0c-4319-ad5c-847b021a1a45 | 6bb3dc1f-c8cd-412b-b6ba-f3b4428141a3 | a7b8450920ad8520bfe72a675bb34ffdb9d45d16bc77e0bb1fc4bab1ed911973 |
+
+**Difference for review.** C identifies the exact heading **Location Teaching period Annual Fees CRICOS**. The [October adapter](https://github.com/msinghbs-ai/coursefinder-admin/blob/06621f7655cf4d8459661af2e4c3f3e5ca592955/docs/adapters/configs/au-southern-cross-university.json) identifies a separate international Start Date month list. That historical list cannot establish location-specific availability. REUSE v23 without edits if it already returns only same-row, permitted site and term pairs. Otherwise replace only the alternative responsible for cross-row or panel contamination. Do not copy the October pattern or apply a global term list.
+
+**Selector and stop.** In the exact course's international availability table require the complete heading in order. Preserve the original cell positions. On each prepared table line read Location and Teaching period before Annual Fees. Consume the fee cell only as a delimiter and require a matching CRICOS from that same row. End at the line boundary. Stop at a new header, unrelated section, ambiguous cell boundary or exception. Repeated header starts a separate scope. Never carry a blank site, year, code or term from another line. For a multi-period cell, compare one supported pattern per printed position within the same cell, no site-by-period cross-product. If cell structure is lost, hold that line.
+
+**Constructed `patterns.intakes` shape, offline only.** The following checks one explicit year per row, up to three contiguous fixture lines. SITE_A, SITE_B, FEE_CELL and the test codes are synthetic. No such names, row count or fee syntax are claimed for the two pages. Replace fixtures only from actual escaped site alternatives, observed column syntax and supported CRICOS forms. The bounded lookbehind keeps other rows out of the quote. Confirm the existing mapping validator supports it before use. A failed or omitted preceding fixture line stops comparison. Do not loosen it across arbitrary text.
+
+```json
+[
+  {
+    "kind": "row",
+    "re": "(?<=(?:^|\\n)Location Teaching period Annual Fees CRICOS\\n(?:(?:SITE_A|SITE_B) Term [1-5] {year} FEE_CELL [0-9]{6}[A-Z]\\n){0,2})(?<campus>SITE_A|SITE_B) (?<period>Term [1-5]) (?<year>{year}) FEE_CELL [0-9]{6}[A-Z](?=\\n|$)"
+  }
+]
+```
+
+**Typed captures.** Preserve the printed campus and full period strings, trim and collapse spaces, convert the captured year to an integer. Use `row` with an explicit offering year. For a genuinely yearless row consider existing `session` only with separately proven, unique 2027 course-entry `year_context`. No fee-year inheritance. Apply `intake_locations.skip/keep` to a mandatory populated campus. Absent campus bypasses those lists in the reader. Keep the row quote, including its printed code, within the reader's 200 characters. Never derive a day from a term number. The prior [F8 comparison](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-F8-RULE-B.csv) documents that failure. It supplies no dates or identity to these references. Keep date unresolved without the existing applicable calendar and independent proof.
+
+**Constructed checks, expected boundaries verified offline.** A/Term 1 and B/Term 3 on adjacent lines produced those two pairs only. B on its own remained B/Term 3. Broken row, missing heading, wrong year, unrecognised month suffix and negative wording did not match. An unrelated heading stopped the next row. Two different codes with identical campus, period and year both match the structural fragment. The current reader deduplicates on `period|campus|year` and does not use the code in that key. Hold mixed-code ambiguity before relying on the reduced result. Check original rows, including site-specific unavailability, even when only one candidate survives. No new rule key or acceptance override.
+
+**COORD-S1 request.** Return just the two matched header-to-row spans with original column boundaries and availability exceptions, actual code and site bindings, effective v23 intake block, location lists, year source, calendar scope, digest and prior output. Compare other same-site rows for contradictions. If a restricted site remains inseparable, hold only that scope and preserve eligible siblings. Do not reread the excluded copy. No changes, receipts or new admissions here. Website and Zoho unverified for these keys.
+
+[Assigned references](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-01.csv) · [B profiles](../../../v7.4/evidence/au53-field-profiles-20261218/B-profiles.csv) · [B operations](../../../v7.4/evidence/au53-field-profiles-20261218/B-rules.json) · [C comparisons](../../../v7.4/evidence/au53-field-profiles-20261218/C-ownership.csv) · [C controls](../../../v7.4/evidence/au53-field-profiles-20261218/C-rule-drafts.json) · [COORD v3](../2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v3.csv)
+
+[Pilot reader](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/39393b7734089a8622733862d5e851399670b43a/supabase/functions/coverage-sweep/ondemand.ts#L545-L588) · [calendar fallback](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/39393b7734089a8622733862d5e851399670b43a/supabase/functions/coverage-sweep/d74-proof.ts#L516-L539) · [period aliases](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/39393b7734089a8622733862d5e851399670b43a/supabase/migrations/20261213291200_cf247_s1841_intake_period_aliases.sql)
