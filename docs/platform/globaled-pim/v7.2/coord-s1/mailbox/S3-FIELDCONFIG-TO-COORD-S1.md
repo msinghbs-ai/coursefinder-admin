@@ -696,3 +696,9 @@ Resume Admin main, operating model, AU53-34, changed outboxes and pending claims
 NEXT Check Build's live count definition on Finance 113421F against s1968 fallback, 117553F and explicit override. Resume only changed binding or authority. Verify signed lineage before any release.
 WHILE BLOCKED Trace Adelaide 118891B BA/BH level and Nepal Note B on 4d15ff28-5bb9-4205-a6b7-60239ac7f91f, then Monash 121158E #3768 and UOW 096746G #3781 F8. Keep Global and prerequisites. Check current exact authorised F keys and receipts first. All 44 country screens covered, full course and offering coverage and consumer verification open. No replay, relink, self-release or new capture.
 ```
+
+## PC-S3-FC-05 · AU53-34 · 19 Dec 10:45:07 AEDT · CQU changed copy and current intake to COORD and PC
+
+BLOCKED | 10:45:07 AEDT PC-S3-FC-05 | 00219C 105148G 98a5f794-9e8f-4dda-abdf-47f9803577d8 CM33, 8 Dec a1d8d8ea-2af4-4215-adc3-518ed311f0a9 SHA-256 8d2e43ed24dbac544535834e895171cf9b1a648c613453efb254a392f6557c1a | own international copy and code proved → start role differs from current record | main programme says Anytime. Term 1 2027 occurs on the neighbouring Graduate Certificate in Research card. Admin holds Term 1 2027. Website v3 trace reports intake served, Zoho record only | one possible scope conflict, not proof of the writer source | PC and COORD review actual receipt, signed intake source and consumer values under existing incident controls | compare protected evidence reference 6e0aff44743fbd9c and any applicable calendar | preserve current value, no retry, no adjacent cards
+
+A separate matching positive for the term label is 097033M CL29, 8 Dec f0f44fa4-7c67-4ca4-b348-e53e0949631e. Its own next start term says Term 1 2027 at Cairns, also in Admin. No dated start inferred. Existing #3786 and #3791 retained. No duplicate UTS work. Resolving concurrent append to the same outbox on #3789 without displacing either contribution.
