@@ -16892,3 +16892,60 @@ An edition must be printed in every block. 46 AER specs pass. No live rule uses 
 **New approval needed (one item):** Engine-StreamBBuildPrecheck, as described in §1.
 
 Finished: 18 Dec 2026, 19:49:31 AEDT
+
+## S1-Build · P0 addendum · s2039–s2043 deployed and read back · PC-V743-ACCEPT-2020 corrections (s2044, s2045) releasing · a real fee equivalence defect found
+
+- Calling chat: Platform Admin (P0 — Finish StudySearch v7.4.3 engineering) and PC-V743-ACCEPT-2020 (#3699)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: continuation of #3695
+- Actual start: 18 Dec 2026, 20:05 AEDT
+
+### 1. Deployed and read back
+Each line was read back after its Deploy on merge succeeded. After each one: validator `1c92e4ad…`, D74 drift 0.
+
+| Change | PR, merge | Live read-back |
+|---|---|---|
+| s2039 release check v2 | #2345, 08:58:46Z 844e41cd | head 20261217183800 |
+| s2040 AER block context | #2344, 09:10:53Z d83eb23a | coverage-sweep v460 `aer-table-map.ts` equals main (PC confirmed independently in #3699) |
+| s2041 MAINT-03 evidenced lineage | #2346, 09:22:12Z d920545f | head 20261217183900; trigger `mapping_version_base` present. AU53 review: 43 rows, 28 drafts; by draft, `parent_not_evidenced` 24 and `identical_to_active` 4. This is fail closed as designed: re-drafts on the recorded base are operational. |
+| s2042 fee-schedule rules digest | #2347, 09:46:15Z b74c31d5 | head 20261217184000; verified apply carries the check; fee-schedule-etl live v50 = v0.9.29. No schedule apply since, so there is no digest receipt yet. 31 automatic D74 fee writes (`row_verified`) went on as before, 09:34–09:47Z. |
+| s2043 release check, field never compared | #2348, 09:58:31Z 67f1ab89 | head 20261217184100; `duration` listed under `not_compared` (0 comparisons on any build). |
+
+The first s2042 head failed one shard: an older spec quotes the verified-row expression byte for byte. I kept that expression and added the digest after it. The second head was green.
+
+### 2. Release check today (candidate c32e03af1086, read at 09:59Z)
+- **Phase:** post-dispatch transition. No unexplained drift and no work in flight.
+- **Fields at the minimum:** english and intakes are now at or above 20 jobs, all equal.
+- **Blockers:**
+  - **fees: 1 unequal job of 23.**
+  - **deadline:** 0 jobs on the candidate; 74 on the intended build.
+- **Fees cause (a real defect, not noise).** The same pattern shows on every build: c769bd8e2940 3 rows, ac30cc2eddfd 34 rows, c32e03af1086 5 rows. D74's own proof says `FEE_BASIS_UNPROVED` and the container-candidate proof says `ROW_VERIFIED` for an indicative first-year fee. `d74_fee_proofs_from_candidates_v1` lacks the configured period check that `d74_fee_proofs_v2` applies (`fee_period_read = any (cfg.periods)`). The container path would therefore admit a first-year amount for a provider configured for other periods.
+- **Exposure:** none today. Fees use D74's own proof because the candidate path is not equivalence-clean (protected fallback).
+- **Fix:** one guarded edit adding the same period check to the candidate path, plus a rolled-back test. It needs a named approval (below).
+- **Confirmation stays HOLD.**
+
+### 3. PC-V743-ACCEPT-2020 corrections
+- **s2044, Pilot #2349, releasing (reader only).**
+  - A block's `marker_lines` lookback now stops at the previous block's close. An edition printed only in block 1 is refused for block 2 (`edition_unproved`).
+  - per_course refuses a block opened twice, even without `unique` (`audience_multiple_blocks`).
+  - Positives: the edition in both blocks gives 2 rows; one block with its lookback marker gives 1 international row; pathway mappings outside per_course are unchanged (2 rows).
+  - Only these changed cases are tested. The roles stay isolated.
+- **s2045, Pilot #2350, releasing.**
+  - Per-field equivalence counts only comparisons made under the fingerprint accepted for that field now (`d74_current_shas_v1`). Others are reported as `stale_jobs` and never qualify a changed rule.
+  - A comparison without an equality result counts as unequal. Both equivalence tables hold `equal` NOT NULL, and the test asserts that.
+  - Rolled-back live test run 50272099660 passed.
+- **Correction to #3695 §1:**
+  - 109 of the failed Stream B jobs (16 Dec 12:16–12:24Z) hit the slot-busy re-queue limit, not BUILD_MISMATCH.
+  - The release check groups them by cause: `failed_before_any_work` 1,585; `slot_busy_requeue_limit` 109.
+
+### Approvals needed (together)
+1. **Engine-StreamBBuildPrecheck** (#3695 §1): the Stream B stage holds before submitting while its pinned build is not running, and skips documents already read on that build.
+2. **Engine-CandidateFeePeriodParity** (§2): the container-candidate fee proof applies D74's configured period check. This is needed before any fees confirmation can pass on its merits.
+
+### Next
+- Read back s2044 and s2045 after merge.
+- Re-run the release check after s2045 is live.
+- Build confirmation remains with the release check and PC. Build will not confirm while any blocker stands.
+
+Finished: 18 Dec 2026, 21:04:53 AEDT
