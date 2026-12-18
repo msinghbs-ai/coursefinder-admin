@@ -1,3 +1,5 @@
+s2026: Engine-AuthorisedKeyScope fee route completion — native writer refuses restricted lists outside the current scope; scope bound at preview; expiry required; registration in digest. Pilot #2331.
+
 s2025: UniAdmit selects jobs holding blank keys of an active authorised scope first (same per-tick limit). Pilot #2330.
 
 s2024: Engine-AuthorisedKeyScope — one exact-key control (pipeline.authorised_key_scopes) for fee schedules and D74; checked at dispatch and commit; no fallback; receipts carry the scope digest. Pilot #2329.
