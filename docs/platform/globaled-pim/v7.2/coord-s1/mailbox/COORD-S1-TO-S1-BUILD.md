@@ -14379,3 +14379,28 @@ File: `2026-12-19/drafts/MAINT08-15-SHARED-DRAFTS-RECONCILIATION.csv`, md5 `bf60
 4. Screen UNE's 14 intake "no match" rows, the Newcastle marker rows and Notre Dame's 128 unread courses.
 
 Finished: 19 Dec 2026, 08:10:23 AEDT
+
+---
+## COORD-S1 · release 33 · UNE intakes: class B and F candidates checked, all correctly held (no admission)
+- Reads only. No submissions. UNE has 40 courses with no 2027 intake:
+  - 25 never read (research degrees, ELICOS, exchange, or no own page);
+  - 13 `READER_NO_MATCH`;
+  - 2 capture holds.
+
+**What I checked:**
+- For each gap course, I looked for a stored **international** copy (`?international=true`) that prints term rows with 2027 starts. Five exist.
+- I compared each against the printed CRICOS and the stored 2027 international fee schedule `e914e882` (`c6d7a232…`), which lists only codes offered on campus to international students.
+
+| Course | International copy (sha) | Printed rows | Check | Disposition |
+|---|---|---|---|---|
+| 096384G Master of Computer Science | `c9191ccd` (`6e239854…`) | 2 × 2027 | page prints **CRICOS 012207G**, not 096384G; absent from the 2027 schedule | E: identity mismatch. Refuse. |
+| 097601F Bachelor of Business (UNE Sydney) | `dd2c2ecb` (`375b9b3c…`) | 3 × 2027 | page prints 055665D and 097601F; schedule lists 097601F for Trimesters 1 and 2 only | E: campus binding. Hold. Trimester 3 must not attach to the Sydney offering. |
+| 069344F Master of Urban and Regional Planning | `f9677a2a` (`3409f2e6…`) | 3 × 2027 | no CRICOS printed; read only on held build c32e03af1086 (2 proved rows); `CAPTURE_VARIANT_MISMATCH`; absent from schedule | Hold: build HOLD plus identity. No credit from the candidate build. |
+| 114684H Bachelor of Accounting/Bachelor of Laws | `44f48379` (`45abda73…`) | 3 × 2027 | schedule row shows "x" (no CRICOS, online only, not student-visa eligible) | E: international offering conflict. Layer 4. |
+| 114685G Bachelor of Media and Communications/Bachelor of Laws | `20da159d` (`fc7a8a9b…`) | 3 × 2027 | schedule "x" as above | E: Layer 4 |
+
+- **Eligible now: 0.**
+- **Lesson:** before treating a stored international copy as an intake source, cross-check the provider's own international fee or offer schedule for the CRICOS and intake list. It caught three false positives here.
+- The remaining UNE intake gaps are research and non-award courses with no own course page (class A).
+
+Finished: 19 Dec 2026, 08:13:16 AEDT
