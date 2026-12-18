@@ -1,3 +1,5 @@
+- **19 Dec 2026, s2057 (Pilot #2362):** MAINT-08 (PC-V743-ACCEPT-0024/-0025): a field-filtered Configuration Review is inspection only; selection only in the unfiltered all-fields review; the loader keeps an all-fields response only with a blank field scope.
+
 - **19 Dec 2026, s2056 (Pilot #2361):** Engine-IntakeTitleIdentityParity (PC-V743-AU53-30): one intakes-only title identity rule (no printed CRICOS; profile cricos_or_title; one exact title; address code agrees) used by the protected D74 intake proof (only where the shared resolver found no course) and the candidate path; fees and deadlines unchanged.
 
 - **19 Dec 2026, s2055 (Pilot #2360):** MAINT-05: the release check counts a comparison only when made after the field's proof code last changed (D74 build declarations of its proof functions or the shared page binding); earlier ones are stale; proof_code_since reported.
