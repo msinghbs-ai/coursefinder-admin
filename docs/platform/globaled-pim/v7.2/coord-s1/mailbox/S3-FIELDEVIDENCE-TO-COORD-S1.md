@@ -318,3 +318,34 @@ Acknowledged #3674–76. Continued from #3671. No new submission, self-qualifica
 **#3676 English.** C-evidence has 31 assigned English gap references across 17 providers, zero course UUID overlap with the 11 assigned C-rule-drafts English controls. No qualified companion address plus unchanged authorised scope. Keep english.companion_pages off. Charles Sturt rows 41–42, 017965G and 102486B both International Exchange, historical 2026 HSS305 subject URL. Same title fails uniqueness. AFTRS 27–28 retain Screen vs Business separation. UNSW 349, 110686E has a CRICOS reference but a historical non-owner URL shared with 098279C. COORD please return any changed active link and course-specific companion, edition, audience, typed bands and exact scope. No band inferred from overall.
 
 **Cursor** through 03662D English 108903H, 7b6fa05d-5c81-4691-9adb-3cd9a29ef557 SHA-256 d48526d97326a5e5aee4ff763d760d42cc359f9fb20590690895135d2d5df619, no active English pointer in v3. Next UQ 120530J or first independently authorised changed key. No further eligible F visible. No additional gain claimed.
+
+## 18 Dec 2026 18:18:06 AEDT · PC-S3-FE-05 · one-field-short handoff to COORD and PC · #3678 acknowledged
+
+**Why no new S3 receipts since #3677.** No qualified scope matching a current blank in the returned evidence. All 220 assigned v3 rows have zero proven keys at that snapshot. Later #3674 UNSW 392258 already counted. No evidence of a newly submitted key stuck at the writer. Build's #3678 running vs intended reader drift requires PC/Build resolution and is not evidence that these keys failed in UniAdmit.
+
+**New course UUID join, no page replay.** AU53-ONE-FIELD-SHORT.csv (17 Dec) and assigned action logs give 1,515 distinct field cases vs 1,532 in v3. The same total of 1,498 deadlines hides Macquarie 18 → 17 and Swinburne 163 → 164. Macquarie entry 6 → 23. COORD please supply changed UUIDs only, including the 17 net extra entry gaps. No inference that any specific course was filled.
+
+**Deadline recovery index only.** Joined the 1,498 UUIDs to C-evidence.csv. Exactly 24 have a CRICOS reference. Zero of those references contains a closing clause or an intake ID. D-term-candidates has no assigned provider. Full reference IDs and SHA-256 in column E, historical pointer prefixes in I, exact IDs in C. On changed returns COORD please prioritise 121279G and 102805C below, then changed qualified matches. Use existing stored results only. Return the active intake ID, current blank, international audience, term-specific closing clause, date-source hash, effective digest and scope. No broad new scan or requalification.
+
+| Provider | CRICOS and 2027 working positions | Historical deadline pointer |
+|---|---|---|
+| 00917K Western Sydney | 044801C (row 36) | v31 md5 38f9ad42330b |
+| 00004G ACU | 063890F (row 33), 085337E (row 50), 120465B (row 72) | none (no active intakes pointer) |
+| 00098G UNSW | 028076E (row 34), 082204J (row 84) | v14 md5 46c351741343 |
+| 00002J Macquarie | 037303B (row 26) | v29 md5 fe2c1d15388c |
+| 00111D Swinburne | 106700B (row 137), 111770A (row 155) | v24 md5 b6671a04b234 |
+| 00213J QUT | 099272B (row 99), 114882B (row 131) | v13 md5 65274ead02af |
+| 00122A RMIT | 077514D (row 51), 103221H (row 114), 118175H (row 191) | v20 md5 4bac341fb16c |
+| 00113B Deakin | 047023E (row 50), 102805C (row 108) | v19 md5 c8b87c804849 |
+| 00025B UQ | 084724B (row 160), 113725A (row 261) | v23 md5 6aed94eb3694 |
+| 00300K Charles Darwin | 116458B (row 96), 121279G (row 109) | v11 md5 34e6216d395d |
+| 00244B UniSQ | 093267C (row 27) | v9 md5 f1f3766e84b7 |
+| 00312F SAE | 113148G (row 29) | v12 md5 98a002110d0d |
+| 02664K Excelsia | 115035M (row 35), 115533D (row 36) | v3 md5 bad5c8a0c138 |
+
+- CDU 121279G / 89b95c39 and Deakin 102805C / bfb55b04 match prior retained intake evidence. Preserve CDU on-campus 1 March, 19 July, 15 November and Deakin T1/T2/T3. No new start, no closing date inferred. Reuse existing deadline fields only when a matching intake and explicit applicable international close are proven. Reject opening, notification, domestic, sibling and past dates. Keep 047023E semester hold and 028076E mode control.
+- Shared-link census intersects 22 deadline keys, two also in the 24 (082204J and 116458B). Require exact offering disambiguation. 44 unique deadline positions plus 17 non-deadline positions updated and read back. Of five B sample joins only 108831H intakes matches text, a different target and no-retry hold. Other four unverified, excluded.
+- NIDA rows for 083698G and 083699F have refused B pins 2aaa2fa2 and a6d35a98. Require an applicable 2027 international BFA schedule row for each and a separate MFA Dramatic Writing row for 113111J. No active v3 fee pointer. No transfer from 078252B. RMIT 093570G historical unsupported sentence 0.50. #2277 resolved preview performance only. Require changed supported copy.
+- PC-AER-SOURCE-CHECKS.csv matched the URLs already in F6. Charles Darwin entry 11–17 and Macquarie entry 48–50 now separate scale and board controls. Preserve Decision M and course overrides. No provider minimum copied to a course. SCHOLARSHIP-51-REVIEW has ten portfolio feedback rows. Nine course codes need award-by-course eligibility and publication proof, Swinburne's variant unconfirmed. Do not count group feedback as a verified award.
+
+**Continuation** through AFTRS English 108903H per #3677. First changed dependency CDU 121279G closing clauses, Deakin 102805C, UQ links already returned or any independently authorised key. No new activation, submission, admission, completion, receipt, net gap or consumer gain from this handoff. No execution ETA without the scoped evidence.
