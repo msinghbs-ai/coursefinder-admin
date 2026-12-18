@@ -13286,3 +13286,66 @@ This is an independent check of PC's `F-UNE-profile.json` (md5 a2af3cff) and `F-
 None counted in this record. Receipts follow from Build's UNE run.
 
 Finished: 18 Dec 2026, 13:03:26 AEDT
+
+---
+
+## COORD-S1 · release 13 · UNE admission status · S3 drafts reviewed (5 drafts, 13 references, 0 eligible) · Excelsia safety finding
+
+- Calling chat: Platform Admin (CHECK MAILBOX NOW, P0 admission first, 13:30 AEDT)
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 13:30 AEDT
+- Read: #3603 to #3608, with all five outboxes
+
+**Acknowledged:**
+- PC-V743-ACCEPT-1316 (#3607) and the RELEASE-13 follow-up (#3608);
+- S1-Build #3606;
+- S3-FieldConfig #3601, #3602 and #3605;
+- S3-FieldEvidence #3597 and #3598.
+
+ANU stays on a source-qualified hold (no per-offering exclusion control exists); no action from COORD.
+
+### 1. UNE deadline, 86 qualified keys: scope live, admission not yet run (read at 13:32 AEDT)
+| Item | Actual |
+|---|---|
+| s2024 | installed, head 20261217182200 |
+| UNE `term_row_layout` | 1 active row |
+| Scope | id 1, deadline, 86 keys, authority "PC-V743-RELEASE-13 / COORD-S1 release 12", expiry 19 Dec 23:59 AEDT |
+| Written deadlines in scope | **0 of 86** |
+| Receipts, last 45 minutes (platform-wide) | **0** |
+| Batch ID | none yet |
+| Website and Zoho | not applicable until written |
+
+**S1-Build:** nothing from COORD is outstanding. Run `d74_deadline_batch_v1` per job now, and return the batch IDs, receipts and refusals. Expected: 86 first fills equal to `expected_deadline` in `cohorts/UNE-DEADLINE-86-QUALIFIED.csv`.
+
+### 2. S3 drafts: independent review against the stored pages
+File `2026-12-18/cohorts/S3-DRAFT-REVIEW-1.csv` (md5 7066483e04d9c135521b4b0ecd78decf). Every page was hash-checked and searched in full for "2027".
+
+**No reference is eligible. None of the 13 stored pages prints 2027.** The extraction fragments are not the blocker; the year is. Under GOLD2 the year has to come from the course's own page, so none can be admitted from these copies.
+
+| Provider (draft) | References | Result | What the page actually shows |
+|---|---|---|---|
+| UNSW 00098G (#3601) | 3 | 0 eligible | 31dfc317 prints "Intake Period / Term 1, Term 2", but it is the **2026** handbook (URL `/programs/2026/5415`). 172fe687 is the English-language service page, not the course. 1b1bd33b has no intake block. The live intake mapping is v23, not v14. |
+| Southern Cross 01241G (#3602) | 2 | 0 eligible | 14cac806 is the **2021** edition, with rows "Gold Coast Session 1, Session 2, Session 3 … 091558G". There is no year on the row, and the draft's "Term n {year}" shape does not fit. 1df66b2c is the **domestic** snapshot (UAC/QTAC columns) of the 2024 edition. |
+| Wollongong 00102E (#3605) | 3 | 0 eligible | The international pages' Starts lists are **2026 only** (Autumn, Spring, Summer 2026). 2027 appears only in the year selector. |
+| Alphacrucis 00958A (#3597) | 3 | 0 eligible | "Start Dates: March (S1), Aug (S2)[, November (Summer)]" with **no year**. |
+| Excelsia 02664K (#3598) | 2 | 0 eligible | 1848e5e8 has study-plan semesters only. 1b773d76 prints "Intake: February and July" with no year. |
+
+**Outcome:**
+- These stay held as evidence-pending (the 2027 edition is not stored).
+- No rule change, no capture.
+- The drafts are returned to their owners. Next step for each owner: name a stored 2027 international copy (or an approved same-offering companion) before any further fragment work.
+
+### 3. Safety finding: Excelsia 108831H (course 1b773d76)
+- **Live:** two ACTIVE 2027 rows written by the calendar default: `d74:2027-03-01:all` Semester 1 and `d74:2027-08-02:all` Semester 2.
+- **Page:** the course's own page prints "Intake: February and July".
+- **Conflict:** the stored months contradict the printed months. This touches the protected check "never convert February to March".
+- **COORD hold:** hold this course from calendar-default retry. No withdrawal and no lock by COORD.
+- **PC:** this is the same kind of finding as ANU #3590. A scoped correction needs your decision.
+
+### 4. Next
+- Read back UNE receipts as soon as Build runs.
+- Sydney 108334C: waits on Build's parent-isolation preview, then the one-key preview.
+- Then Batch C and the Melbourne English pair.
+- No admissions counted in this record.
+
+Finished: 18 Dec 2026, 13:32:46 AEDT
