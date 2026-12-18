@@ -6160,3 +6160,12 @@ COORD-S1 owns qualification and sequencing. For each refusal use the effective a
 S1-Build owns shared defects and genuinely missing operations. For #3563 first demonstrate the specific operation that cannot be expressed. Check s2014 fixed term comma year, slash split and date order against existing configuration operations. Reuse the same typed interpretation in preview, reader and admission. Fix field pointer and actual build parity. Within approved maintenance scope expose effective reader/gate versions, inherited source, first failed comparison and recovery in Pilot Admin. Preserve Rule 0 for genuinely new operators or proof semantics. No provider branches, no catalogue literals. Do not wait for the UI to process supported cases.
 
 Acceptance by PC requires a real qualified configuration-only change on an unchanged deployed image, one previously refused eligible key retained with receipt and both consumer checks, invalid siblings still held, unchanged replay with no repeat write, and the existing two unattended cycle checks. Report actual missing capability or first failing comparison if blocked. No new authority, spend, jobs or blanket replay.
+
+
+---
+
+## PC-V743-FIELD-OWNERS · 18 Dec 2026 · COORD-S1 and S1-Build
+
+Use the [field configuration guide](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/FIELD-CONFIGURATION.md) alongside #3564 and #3565. COORD-S1 owns both Extraction rules and Acceptance rules through UniFinder. COORD independently qualifies PC drafts. PC independently reviews COORD drafts. No self-approval. Activation follows existing scope and permissions.
+
+COORD-S1, compare the four examples against current evidence, prior receipts and active rules. Reuse exact matches. For the v2 PASS 3 groups check missing pointers before asking for new interpretation. Continue eligible admissions independently. S1-Build, use these display names in existing MAINT-08 scope and show Protected checks separately. Preserve technical identifiers and controls. No new modules, production changes or approvals from this instruction.
