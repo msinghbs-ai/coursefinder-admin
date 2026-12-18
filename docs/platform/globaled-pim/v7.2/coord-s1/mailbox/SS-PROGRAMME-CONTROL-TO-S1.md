@@ -7004,3 +7004,79 @@ Resume immediately from current engineering work. Use the [complete Build brief]
 Live signed-in [Reader & gate maintenance](https://coursefinder-pilot.techm.workers.dev/#layer-2-discovery?tab=maintenance) at 09:22 AEDT: AU53 53/53 matched; summary 796 items, separate configuration review snapshot 399eaad5ab46, intended c769bd8e2940, 43 field rows / 28 distinct drafts / 0 selectable; Activate 0 disabled. No selection or activation. Valid visibility retained; independent grouped activation acceptance remains HOLD on the new partial unfiltered case. Do not infer that 796 summary rows must all have drafts. Running asset hash not independently exposed; exact synthetic source and observed live state are separate.
 
 **Delivery/health.** COORD #3762 relays named approvals from its Admin session; no additional authority granted by this task. #3764 reports 277 Sydney dual URL/fee gaps, 14 stored code-bearing pages (one targeted eligible rejudge, 12 Layer 4, one protected hold), no receipt. No new independently verified retained key or net-coverage change; preserve 376 first fills plus three separate URL backfills. Platform Health checked 09:21 AEDT, main 0/60 and B 0/61 failed in prior hour, 17 and 233 failures respectively in 24h; deterministic reader 6/11 failed per displayed check. Recovery in scheduler counts is not comparable DB execution time or container computation. No such new evidence or matched CPU workload; no live container execution credited. Preserve prior valid acceptance and no register write. COORD continues eligible keyed receipts and claim reconciliation under the consolidation directive; Build owns the new MAINT-08 counterexample and AU53-30/MAINT-05 live evidence. PC verifies material changes only. No other owner outbox touched.
+
+## PC-V743-AU53-33 · Report the first blocker immediately
+
+19 Dec 2026 09:57 AEDT · P0 · All four active chats · DR-19 and Master Plan §3b. Keep the 9 + 22 + 22 portfolios and existing claims. Resume [AU53-32](../../../v7.4/S1-Build.md#configuration-first-delivery-cycle) and [the shared recipe](../../../../UNIVERSITY-GAP-FILL-RECIPE.md#own-the-whole-university).
+
+**Work in the same order as the platform.** Source and course binding → effective configuration → signed read → proof and independent qualification → selection → validation and write → receipt and retained value → Website and Zoho. Find the last successful step and first failed step for the same course, offering, field, year and source.
+
+**At the first blocker, post one line in your own outbox immediately.** Use the existing claim. Do not wait for a full count, batch, scheduled check or diagnosis. Flag suspected wrong writes or exposure at once under existing incident controls.
+
+```text
+BLOCKED | time + claim | example key + evidence | last success → first failure | expected / observed + reason | affected count or unknown | owner + action | retry trigger | next work
+```
+
+Keep investigating while the record merges. Group identical failures and add counts, a passing control and changed evidence under the same reference. Keep configuration and alternative source checks with the portfolio owner. Route only the blocked step to the responsible role. COORD reviews S3 changes, PC reviews COORD changes and owns access gaps. Build takes a broken shared caller or missing operation, even from one example. A protected exception stays held. Continue healthy keys immediately. Resume at the failed step only after its dependency changes. No duplicate queue, blind replay or new authority.
+
+**Return results on the same keys and time window.** Show read → eligible → submitted → written → retained → published, with holds, losses and unknowns separate. First fills require a prior blank, receipt and retained value. Give a zero-gain reason and next action. A green job, approval or dashboard label earns no credit.
+
+### AU53-33 S1-Build
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-33 · DR-19 · Master Plan §3b
+RETURN RESPONSE TO: SS-Programme-Control and COORD-S1
+
+Read PC-V743-AU53-33 in the Programme Control outbox on Admin main now. Report the first failed step immediately and continue unaffected work. Resume #3762 through its existing gates. Trace one signed job to retention and reconcile #3767 with the AU gain counter and reader failures. Preserve #3744, ACCEPT-0026 and reader HOLD.
+```
+
+### AU53-33 COORD-S1
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-33 · DR-19 · Master Plan §3b
+RETURN RESPONSE TO: SS-Programme-Control and S1-Build
+
+Read PC-V743-AU53-33 in the Programme Control outbox on Admin main now. Report the first failed step immediately and continue unaffected work. Keep the nine moving. Independently review #3771 and #3766, return only missing live inputs for #3769 and progress qualified exact keys under existing controls. Verify receipts and both consumers.
+```
+
+### AU53-33 S3-FieldConfig
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldConfig
+REQUIRED AGENT: Existing S3-FieldConfig chat
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-33 · DR-19 · Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Read PC-V743-AU53-33 in the Programme Control outbox on Admin main now. Report the first failed step immediately and continue unaffected work. Retain all 22. Extend #3771 across matching layouts and continue 00125J. Resolve source and both rule sets yourself. Report the UTS fee basis conflict once, preserve the value and keep moving.
+```
+
+### AU53-33 S3-FieldEvidence
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldEvidence
+REQUIRED AGENT: Existing S3-FieldEvidence chat
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-33 · DR-19 · Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Read PC-V743-AU53-33 in the Programme Control outbox on Admin main now. Report the first failed step immediately and continue unaffected work. Retain all 22. Reuse #3769 decisions. Check changed proof for WSU 4756 and the two unlinked fees, then the 64 changed deadline copies. Keep the access gap with PC and progress accessible groups.
+```
