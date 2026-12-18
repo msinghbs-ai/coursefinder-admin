@@ -1,3 +1,5 @@
+- **18 Dec 2026, s2043 (Pilot #2348):** MAINT-05 release check: a field the intended build never compares in the window (today `duration`) is listed under `not_compared` and does not block; compared fields still need `d74.equivalence_min_jobs` equal jobs on the candidate.
+
 - **18 Dec 2026, s2042 (Pilot #2347):** Engine-FieldScopedFingerprint: fee-schedule Acceptance Rules (`fees.schedule_*`, `fees.period_patterns`) digested when fee-schedule-etl v0.9.29 reads them, carried on every verified row, compared by the verified apply before any write (`FEE_RULES_DIGEST_MISSING`, `FEE_RULES_CHANGED_SINCE_READ`) and written on each receipt (`rules_digest`).
 
 - **18 Dec 2026, s2041 (Pilot #2346):** MAINT-03 evidenced lineage (PC HOLD on s2037). New mapping versions record their module bases (`base_versions`, insert trigger); the grouped review takes the parent only from that record (`parent_not_evidenced` otherwise) and counts only a module qualification naming an actor (`qualifier_not_auditable` otherwise). Drafts made earlier are blocked until re-drafted on the current base.
