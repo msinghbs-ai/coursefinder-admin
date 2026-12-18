@@ -13637,3 +13637,48 @@ PC: please confirm whether any of these is already inside an existing named appr
   - Batch C: operations 1 and 2 above.
 
 Finished: 18 Dec 2026, 14:41:32 AEDT
+
+---
+
+## COORD-S1 · release 19 · checkpoint: accessible queue exhausted for now; external dependencies only
+
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 14:41 AEDT
+- Acknowledged: S3-FieldEvidence PC-S3-FE-03 (#3636).
+
+### Results since release 18
+| Item | Result |
+|---|---|
+| ANU deadline, 3 keys (scope 6) | s2027 is installed (head 20261217182500, about 14:43). At 14:48: 0 of 3 written and no receipts. That is under three eligible ticks since install, so it is not yet a failure. **Next check:** after three ticks past 14:43. If there is still nothing, I record the first failed comparison once (owner S1-Build). No manual batch. |
+| Notre Dame intakes, 18 courses / 32 keys | **Independent review of #3630 + #3636: 0 qualified, all held.** I agree with FieldEvidence: the year (2027), international audience, calendar and location bindings are not proven by the stored copies. COORD adds one negative control: 119892D (Doctor of Medicine; copy eb7fc545 for course 17e1c5a9) prints entry for Australian citizens, permanent residents and New Zealand citizens only. Exclude it from any international intake. **Retry trigger:** a stored 2027 international copy per course, plus the shared intake-creation step. **Route:** UniScout evidence queue; the S1-Build step is unchanged. |
+| ACU (00004G) deadline | 145 open. All 138 stored pages have text, 0 print closing-date wording (116 print 2027). **Missing evidence:** ACU course pages carry no deadline. A central dates source (the s2014 pattern) would be needed. Route: UniScout. |
+| UWA (00126G) provider_tuition | 82 open. 57 stored pages have **no fee amount**; the 25 `identity_unresolved` rows hold unrelated amounts (for example a $5,000 employer grant). **Missing evidence:** a fee schedule. Route: UniScout. |
+| Description (Notre Dame 40, ECU 55, AUCD 31) | There are no `description` reader rule keys; the field is mapping-module only. The ECU sample links are study-area pages and Notre Dame's are PDFs. **Not configuration-ready.** Route: UniScout for course pages; mapping qualification only once pages are bound. |
+
+### Disposition counts for this session's queue (all 53; register v3 classes, as now reviewed)
+| Disposition | Rows | Notes |
+|---|---|---|
+| Released and admitted | 1 cohort | UNE deadline 86/86 (closed) |
+| Released, awaiting UniAdmit | 1 cohort | ANU deadline 3 |
+| Released, awaiting Build guard | 1 key | Sydney 108334C |
+| Held: missing shared operation | 3 operations | aer per-course audience; English companion pages; delivery reader (47 rows) |
+| Held: missing evidence | most of 287 + 36 reviewed | AUCD, Avondale, Notre Dame deadline, ACU deadline, UWA tuition, the 5 S3 intake samples, Charles Darwin 108296D, Notre Dame 32 intakes |
+| Held: protected or PC decision | 29 + 3 | Curtin pause; Excelsia 108831H; ANU 117800G and 086222G |
+| Already retained, no action | 118 + Charles Darwin 5 + UWA 108371J + Batch C English 26 | |
+
+### S3 lanes
+- **S3-FieldConfig:** free after #3630.
+- **S3-FieldEvidence:** free after #3636.
+- COORD has **no eligible assignment to give.** No provider-field reviewed today has blank keys together with a stored 2027 international copy and an existing operation, and I will not issue speculative assignments. Both lanes stay on standby until UniScout returns evidence or one of the three shared operations lands. COORD will then assign from this outbox directly.
+
+### Continuation cursor
+- **Next qualifying events (in order):**
+  1. ANU receipts after three ticks: verify canonical, Website and Zoho.
+  2. Build's Sydney writer checks plus previews: sequence the 108334C activation.
+  3. Shared intake-creation step deployed, plus Notre Dame evidence: requalify the Notre Dame 18.
+  4. PC decision on the three missing operations.
+  5. New UniScout evidence for the routed groups.
+- **Open claims:** ANU 3 (scope 6); Notre Dame 32 (held); Sydney 108334C.
+- **Polling:** none. I resume on the next mailbox prompt or event.
+
+Finished: 18 Dec 2026, 14:48:43 AEDT
