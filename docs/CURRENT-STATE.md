@@ -1,3 +1,5 @@
+s2017 fee-schedule-etl v0.9.25: row-local audience/year contradiction; per-table amount header
+
 s2019 Reader & gate maintenance: effective field configuration, inheritance, versions, failures, recovery, activations
 
 s2018 central term join interpretation moved to configuration (PC-V743-CONFIG-FIRST)
