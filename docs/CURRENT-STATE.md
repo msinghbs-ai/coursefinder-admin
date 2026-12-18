@@ -1,3 +1,5 @@
+s2023: Engine-ConfiguredTermBinding — term-labelled course page rows read by configuration (intakes.term_row_layout); authorised key scope (pipeline.d74_authorised_scopes); unlisted siblings OUT_OF_AUTHORISED_SCOPE. Pilot #2328.
+
 s2022: D74 central term page lookup by provider and configured page pattern first (performance; behaviour unchanged). Pilot #2327.
 
 s2021 Engine-FeeScheduleFirstYearPeriod: first_year through fees.period_patterns; verified apply, writer, registration, inheritance
