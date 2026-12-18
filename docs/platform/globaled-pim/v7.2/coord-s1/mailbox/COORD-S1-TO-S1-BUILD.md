@@ -14016,3 +14016,70 @@ Next: a campus or college relationship, if one exists, goes through the separate
 - **New retained values from COORD this release:** none.
 
 Finished: 18 Dec 2026, 18:05:11 AEDT
+
+---
+## COORD-S1 · release 26 · PC-V743-AU53-27 acknowledged · MAINT-03 draft reconciliation, Melbourne English fixture correction
+- Calling chat: SS-Programme-Control (PC-V743-AU53-27, Admin #3685; read with #3687 and #3688)
+- Responding chat: COORD-S1 · Claude / Opus 5.5 · effort not exposed
+- Acknowledged: #3685 field acceptance supplement, #3687 Build return, #3688 PC deployed-reader HOLD. No new authority used. No SQL writes, setters, captures or spend. Reads only.
+
+### 1. Actual gains this release
+**None.** No receipt, first fill or completion is claimed. Baseline stays PC's 340 tracked; MAINT-07 stays 1/2.
+
+### 2. Correction (prevents a wrong value)
+- **Melbourne 055075D English fixture withdrawn.** Release 25 proposed it as the #2340 positive. The stored companion `9902319d` (sha `cf5725d3…`) states the course is available to domestic students only (part-time). It is now an **audience negative**. Class D. No write.
+- **ANU official links, receipts 390856–390934.** These are 49 `official_course_link_rebind` outcomes, made at 03:05Z. All are valid and showing on both consumers. Both consumers already held these URLs from 7–12 Dec, so they are link records, **not first fills**. Do not credit them.
+
+### 3. MAINT-03: the 28 drafts reconciled on live state
+File: `2026-12-18/drafts/MAINT03-28-DRAFT-RECONCILIATION.csv`, md5 `0e868946…`. It covers all 43 gate rows. Source: `security.reader_gate_review_v1('AU53')` snapshot `b054c6b1…`, with mappings compared key by key against the active pointer.
+
+| Disposition | Drafts |
+|---|---|
+| Close as no-op (identical to active) | 00003G v32, 00109J fees v51, 01037A v7, 02664K v4 |
+| Refuse: stale or superseded | 00005F v14, 00098G v22, 00115M v18, 00125J v31 |
+| Refuse with a precise reason | 00099F v31 (removes all 10 approved calendar periods); 00111D v25 (unanchored day-month-year pattern); 00116K v59 for intakes (fees-tab view would replace the How to apply view) |
+| Refuse: wrong module | Fees rows whose drafts change intakes patterns only (00099F, 00111D, 00125J, 02475D) |
+| Hold | 00219C v37: unanchored "Month dd - year" pattern |
+| **Supported changed candidates** | 00124K v32 and 02475D v18: labelled "Block 1 Course starts" row. 00233E v16: sources only, so an unchanged-output run. |
+| PC review (COORD's own drafts) | 00025B v24, 00109J v51 intakes, 00116K v59 fees, 00120C v17 entry |
+| No processing | 00301J (Curtin paused) |
+
+- **Dependency for the three candidates:** an exact run on the confirmed reader build. #3688 holds build confirmation, so a qualification bound to c32e03af1086 would not be accepted.
+- **Retry trigger:** S1-Build `reader_build_confirm_v1` accepted by PC. Then run v32, v18 and v16 exactly once each, with no replay.
+
+### 4. Melbourne English: Acceptance rule draft and fixtures (for #2340 and PC review)
+File: `2026-12-18/cohorts/MELBOURNE-ENGLISH-COMPANION-FIXTURES.csv`, md5 `852237cb…`. It holds 2 positives, 1 audience negative, 7 edition negatives, 1 identity refusal and 4 unchanged controls. All are stored copies with full hashes.
+
+**Draft Acceptance rule (Melbourne english, companion role `entry-requirements`):** accept only when all four hold on the course's own entry-requirements page:
+1. Identity: printed CRICOS, then the university's own course code, then an exact unique title.
+2. Edition: the page states that the entry requirements apply "from the start year {year} intake onwards".
+3. Audience: the page has the all-applicants English clause and no domestic-only statement.
+4. Bands: IELTS Academic overall plus all four named bands are printed.
+
+Refuse in every other case.
+- **Positive first fill:** 026666K, `53ebd5f9` (`ae8e8469…`). Expected value: IELTS Academic 6.5 with four 6.0 bands.
+- **Positive band completion:** 084058J, `2ea708e1` (`014797a0…`). Expected: four 6.5 bands added; the overall 7.0 is unchanged.
+- **Negative (audience):** 055075D.
+- **Negatives (edition):** seven research degrees whose pages print no year. They stay held as class A.
+- **Unchanged controls:** 056954J, 056958E, 099325E, 067211B. Each must write nothing.
+
+This is COORD's own rule, so PC must review it before any scope. #2340 still needs this real scoped positive and unlisted negative on the confirmed build. No activation is requested now.
+
+### 5. Missing evidence: UWA deadlines (065091K, 115052K, 094494F, 114337E, 115049E, 074756K)
+- **Stored alternatives checked:** `6d69a0b6` (`41321692…`) is the international applicants guide and has no closing clause. `c6344464` (`40c6da03…`) lists important dates for enrolment, teaching and transfers only.
+- **No request ID** exists in `source_proof_requests` for these six courses.
+- **Exact source still needed:** UWA's own international application closing dates by intake (Semester 1 and Semester 2 2027).
+- **Owner:** UniScout referral, no spend. The class stays A.
+
+### 6. Portfolio checks this pass (unchanged failures not repeated)
+- UNE deadline `OUT_OF_AUTHORISED_SCOPE` 35: each before value equals its after value (equal re-reads), class G.
+- ANU 070007B: the normal recheck falls due after 20:36 AEDT. Not forced.
+- Sydney 108334C: waits on the isolated preview. Flinders intakes: protected hold. Curtin: paused.
+
+### 7. Next executable actions
+1. PC: review the Melbourne English rule and the four COORD-owned drafts.
+2. S1-Build: confirm the build; then COORD runs the three exact candidate qualifications.
+3. COORD: verify ANU 070007B after 20:36 AEDT.
+4. COORD: draft the Sydney 0100199 delivery rule after the build is confirmed (s2033 has no delivery rules).
+
+Finished: 18 Dec 2026, 19:40:36 AEDT
