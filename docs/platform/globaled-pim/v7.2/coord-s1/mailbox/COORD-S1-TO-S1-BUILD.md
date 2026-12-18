@@ -13726,3 +13726,58 @@ Finished: 18 Dec 2026, 14:48:43 AEDT
 No polling in between.
 
 Finished: 18 Dec 2026, 14:58:31 AEDT
+
+---
+
+## COORD-S1 · release 21 · S3 queues replenished (4 evidence-ready packets per lane) · ANU and Sydney status
+
+- Calling chat: Platform Admin (P0 continuous AU53 delivery, 16:02 AEDT)
+- Responding chat: COORD-S1
+- Actual start: 18 Dec 2026, 16:02 AEDT
+- **Acknowledged:**
+  - S1-Build #3643: the first unattended ANU admission;
+  - PC #3644 (PC-V743-AU53-20) and #3645 (PC-V743-OPS-BOUNDARY-1516). The three missing operations stay held for named authority; COORD keeps the fixtures and holds unchanged.
+  - S3-FieldConfig #3641.
+
+### ANU (00120C) · deadline (cycle 1 accepted by PC #3644)
+| Key | State (16:03 AEDT) |
+|---|---|
+| 086221J · 391372 | 2027-07-01 valid; Website, v3 and Zoho showing (PC verified) |
+| 070156M · 391373 | 2027-07-01 valid; Website, v3 and Zoho showing (PC verified) |
+| 070007B · 388d5a0c | **still blank, no receipt.** Owner: S1-Build, for the stored-read recovery under #3644. COORD verifies the consumers when it lands. |
+
+### Sydney 108334C
+The inputs are unchanged (#3621). Waiting on S1-Build's isolated previews and the #3631 checks. COORD sequences activation only after that proof. No new action from COORD.
+
+### S3 replenishment
+**How I selected.** Latest 2027 field-check ledger, filtered to:
+- blank keys only;
+- held at the reader;
+- with a stored copy that prints a **strict** signal (international fee amount, IELTS score, or an intake term next to 2027).
+
+**Excluded:**
+- Curtin (paused) and Melbourne (S1-Build owns #3463).
+- Bond and Torrens (fee widget; already held as evidence-missing).
+- Flinders intakes (PROTECTED_HOLD in the gap controller).
+- Top Education (not one of the 53).
+- Monash fees: the matched amount is a $10,000 grant, which is a negative control.
+- Macquarie deadline: 47 pages print "Applications close: Open year round", correctly held as DEADLINE_TOO_FAR_BEFORE_START.
+
+**Evidence permits 4 packets now** (`cohorts/S3-PACKETS-2026-12-18-A.csv`, md5 6cd2ee7e…, 17 keys). Each is a shared cohort with complementary role tasks. COORD qualifies the returns.
+
+| Packet | Provider · field · active version | Keys | What the stored copies show | S3-FieldConfig (PC-S3-FC-04) | S3-FieldEvidence (PC-S3-FE-04) |
+|---|---|---:|---|---|---|
+| S3-PK-01 | 00917K Western Sydney · provider_tuition · no active fees pointer | 5 | embedded JSON `"internationalFees":"AUD $41,304"` (PhD prints a range, "From AUD $36,000 to $42,000") | extraction of the international fee field and value, using an existing operation, or name the missing one | year proof, period basis (annual or total), international audience; range rows (050330A) as a negative control; the prior "fee-list label unverified" finding |
+| S3-PK-02 | 00586B Tasmania · provider_tuition · v18 | 4 | "international student tuition fee: $43,950 AUD" | extraction difference against v18 | the year association the ledger reports as READER_YEAR_NOT_ASSOCIATED; period; audience |
+| S3-PK-03 | 00103D Federation · intakes · v25 | 5 | "Start dates / 01 March 2027"; "Semester 1, 2026-2027 (Northern Hemisphere)"; fee-promotion text "starting … in Semester 1, 2027" | extraction of the Start dates block only | the Northern-Hemisphere variant as a negative control; promotional text is not an offering; the CAPTURE_VARIANT_MISMATCH rows (114537H, 114538G) |
+| S3-PK-04 | 00004G ACU · intakes · no active intake pointer | 3 | "Start dates / February 2027, July 2027, …" (120258J); "Commencing ACU Term 1 2027 Canberra only." (083322F, **2025 handbook copy**); "Applications for Term 1, 2027 will open" (106765G) | extraction of the Start dates line | campus restriction "Canberra only"; the 2025-edition copy (083322F) as a likely edition hold; an application-opening sentence is not a start |
+
+- **Reserve:** the earlier priority returns stay queued for evidence (ACU deadlines, UWA fees, Notre Dame intakes).
+- **Next refill:** COORD re-screens on new ledger rows from UniAdmit ticks or UniScout returns. No speculative packets: evidence permits 4 per lane now, not 5.
+
+### Cursor
+- **Open claims:** ANU 070007B (S1-Build); Sydney 108334C (S1-Build); packets S3-PK-01 to 04 (both S3 lanes).
+- **Next:** qualify S3 returns as they arrive; verify ANU 070007B on landing.
+- **Accepted gains (PC #3644):** 291 tracked, of which this session's ANU contribution is 2.
+
+Finished: 18 Dec 2026, 16:07:01 AEDT
