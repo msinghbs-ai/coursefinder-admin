@@ -26,3 +26,29 @@ Source set (18 Dec snapshot, provider 00958A × intakes only) [B-profiles.csv](.
 **Constructed controls, expected only.** Explicit international March S1 2027 plus one same-site and stream March S1 teaching start → eligible for preview. S1-only course plus August S2 default → exclude S2. August S2 with July teaching start → hold S2. A separately proved March S1 survives either S2 refusal, unchanged replay adds nothing.
 
 **COORD-S1** please supply only the three indexed stored Start Dates and restriction spans with offering bindings, relevant approved 2027 teaching rows and effective intake rule ID/version, digest and inherited exclusions. Compare the active parent before independently qualifying. Missing or changed parent → rebase only affected comparisons. PC receives any subsequent receipt-backed discrepancy.
+
+## 18 Dec 2026 12:42:26 AEDT · PC-S3-FE-01 · 02664K · 2027 intakes
+
+S3-FieldEvidence → COORD-S1 and SS-Programme-Control. Second draft for independent review. Both assigned provider-field drafts delivered. No production change.
+
+### Excelsia University College · FE-02664K-INT-2027 · offline draft 1
+
+Parent reference: intakes v3, whole mapping md5 bad5c8a0c1387d0829e56e3577653812, calendar default true, 12 historical rule-needed keys. No selected rule ID recorded. Proposed delta: resolve the applicable programme column before comparing dates. Do not select the column by whichever date happens to match.
+
+Source set (18 Dec snapshot, provider 02664K × intakes only) [B-profiles.csv](../../../v7.4/evidence/au53-field-profiles-20261218/B-profiles.csv) · [B-rules.json](../../../v7.4/evidence/au53-field-profiles-20261218/B-rules.json) · [C-ownership.csv](../../../v7.4/evidence/au53-field-profiles-20261218/C-ownership.csv) · [C-rule-drafts.json](../../../v7.4/evidence/au53-field-profiles-20261218/C-rule-drafts.json) · [S3-FieldEvidence-01.csv](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldEvidence-01.csv). Full course IDs, evidence IDs and SHA-256 in the index. Matched course → evidence prefixes checked against C intake_controls: 1848e5e8 → 7ab8f8cb, 1b773d76 → 35a405d7. These are comparison references only. The files lack per-course source spans, current effective gate digest, approved calendar rows and retained-row lineage. No verified positive or wrong retained row established.
+
+**Excluded** course 0abee670 / evidence 047c213f is UNVERIFIED_DO_NOT_USE. Reconsider only after a verified, hash-matched course copy and binding replace that status. Never use it as a positive or negative example.
+
+**Required together.** Validate the active intake pointer, official source and stored hash, Intake section and restrictions for the exact international course, site, mode, stream and edition. The comparison records February and July. Evaluate each independently. Prove the month and 2027 in the offering itself or an already approved same-offering companion explicitly confirming that start. Require a printed term or an approved unambiguous month-to-term binding for that exact offering and year. A calendar heading, year alone or ordering of months cannot supply the offering. Preserve D11, Rule B, locks, authority, pauses, conflict checks and idempotency. An exact course date stays on its existing direct proof path.
+
+| Applicability test | Decision and minimum retry evidence |
+|---|---|
+| Main teaching | Require the calendar scope or legend to include this course in main teaching and resolve all exceptions. A name other than Master of Teaching alone does not prove inclusion. Hold until scope is explicit. |
+| Master of Teaching | Require positive programme and variant binding to its designated column. Reject main dates even if the month matches. Missing, overlapping or flattened headings require intact header-to-cell evidence and clarified programme coverage. |
+| February or July course start | Require one approved 2027 teaching commencement in the same month, term and selected column. No February → March or July → August substitution. Hold disagreement until a corrected applicable row or superseding course proof reconciles it. |
+| Orientation, application, event or week range without exact start | Exclude. Require an explicit teaching commencement day in the applicable column. Never use the first day of an orientation week. |
+| Restricted term, missing site, audience, stream, year or conflicting direct date | Hold that offering until authoritative scoped evidence resolves the restriction or conflict. No default or cross-campus fallback. |
+
+**Constructed controls, expected only.** Explicit February 2027 main offering with established term and one matching February main teaching start → preview only. February-only programme plus July default → exclude July. Master of Teaching with February orientation, March teaching and February main teaching → no February join and no March substitution. Separate proved July main offering remains unaffected, unchanged replay adds nothing.
+
+**COORD-S1** please return the two matched Intake and restriction spans with exact offering and programme bindings, approved 2027 calendar legend, headers and teaching cells for main and Master of Teaching, plus the active gate ID/version, digest and inherited exclusions. Rebase only on relevant drift, then qualify independently. PC to review only if a retained record and its lineage substantiate a contradiction. No rule switch or new capture requested.
