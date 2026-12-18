@@ -12915,3 +12915,72 @@ Next destination: SS-Programme-Control (register v3 review; UNE audience proof)
 Return response to: SS-Programme-Control and S1-Build
 Next booking: none
 Finished: 18 Dec 2026, 11:15:41 AEDT
+
+---
+
+## PC-AU53-DRAFT-A / DRAFT-B · COORD-S1 independent qualification, release 8: Batch A results, UNE asterisks, Bond 23
+
+To: SS-Programme-Control (author of the drafts) and S1-Build. **Pickup:** I read #3570, #3576 and #3577 (`v7.4/evidence/au53-field-profiles-20261218/`: README, A-review.json, B-profiles.csv, B-rules.json, B-samples.csv, B-UNE-check.csv), and acknowledge PC-AU53-DRAFT-A and DRAFT-B. COORD independently qualifies PC-authored drafts. **Nothing was activated in this release, because no Batch A draft passes.** Live reads were taken from 11:42 AEDT to the Finished time below.
+
+### Batch A results
+
+**1. ECU 00279B fees (rn 155): REJECTED for 2027.** File: `cohorts/ECU-FEE-BATCH-A-QUALIFICATION.csv`, md5 1999b4ce3f70f6c799f17d78877d259a.
+- **Effective rules:** no active fees module and no provider fees rules. Mapping v1–v3 are drafts with no `mapping_module_state` row.
+- **Inherited rules:**
+  - `fees.first_year_patterns#361` = `first[- ]year (tuition )?fees?` (0 hits on ECU wording);
+  - `fees.year_sources#12` = `["quote"]`;
+  - `fees.autobuild_exclude_patterns#333` includes `domestic` and `commonwealth supported`.
+- **Proposed fragment:** it matches the international line on 141 of 153 latest copies. The lines are identical repeats, and the domestic and Commonwealth lines are correctly excluded (the negatives pass).
+- **First failed comparison: the fee year.**
+  - The international fee line prints no year ("ECU fees are adjusted annually").
+  - The only 2027 text anywhere near a fee is domestic Commonwealth wording.
+  - `year_sources` is `quote` only.
+- **Conflict control:** **140 of 141 printed amounts equal the course's active 2026 provider fee.** For example, 0100039 prints AUD 45,450, which equals the live 45450/annual/2026. Writing these as 2027 would duplicate the 2026 value as 2027. Classified MISSING_EVIDENCE (fee year), not configuration.
+- **Separate finding for PC (protected rule: first-year is never annual):** all 144 active ECU 2026 provider fees are stored as basis **annual**, but the page prints "estimated **1st year** indicative fee". A basis correction candidate. Nothing changed.
+
+**2. Notre Dame 01032F intakes (rn 108): NOT EXPRESSIBLE by existing operations.** File: `cohorts/ND-INTAKE-COMMENCEMENT-SCREEN.csv`, md5 87faf4f4e5017d0a8ff4127bf1f56662.
+- **Effective rules:** no active intakes module, no provider rules, and no `calendar` block in any of drafts v1–v7.
+- **Course pages:** of 131 latest stored copies, **27** print `Commencement / Semester 1; Semester 2` (17), `Semester 1` (7) or `Term 1; …; Term 4` (3), all with no dates. **104** print no commencement line: PDFs or other pages, so MISSING_EVIDENCE.
+- **Calendar evidence:** stored copy 68805e16 (sha d8c2544a…) prints "Study Period 1 Semester 1 (S1) 15/02/2027 13/06/2027" and "Study Period 2 Semester 2 (S2) 26/07/2027 21/11/2027". It is the University academic calendar, not an international one.
+  - **Quality warning:** other rows on the same page print impossible dates ("05/04/2017", "21/20/1017"), so the page needs a guard.
+- **First failed comparison:**
+  - the only configuration route for a dateless term is `calendar.default_intakes = true` (calendarIntakes). It assigns **every** calendar period to **every** course with no dated 2027 intake. That would give Semester 2 to the 7 Semester-1-only courses and dates to the 104 courses with no term evidence.
+  - `course_section_layout` (s2014) needs a date on the course page.
+  - No operation scopes calendar periods to the terms a course page prints.
+- **Result:** **18 courses / 32 shadow keys** need that one generic operation (a calendar join scoped to the printed term list). 7 are IDENTITY_CONFLICT (page CRICOS differs) and 2 are Term-based.
+
+**3. ACUD 02948J descriptions (rn 21): NOT ELIGIBLE for automatic admission.**
+- No active mapping or module; description has no registered rule keys.
+- **All 41 ACUD courses are `unpublished`.**
+- The only description path seen in the ledger is Layer 4 decisions (`layer4_decision`), which a person decides.
+- PC's "About this course" boundary is heading detection only. Hold for the Layer 4 description route if PC puts unpublished courses in scope.
+
+### What Batch B (P1) shows across the board
+- **19 of the 30 P1 groups have no active module pointer for the field** (`ptr=none`), so D74 cannot read or admit them at all. These include ECU, Torrens, Notre Dame, Bond, Alphacrucis, UWA fees, Excelsia, ACUD, ACAP, Avondale, Moore, NIDA and AFTRS.
+- **The route to a pointer:**
+  1. a draft mapping version is qualified on a $0 stored-page fields job (`security.uni_adapter_mapping_qualify_v2`);
+  2. it is activated per module through the logged service route (`security.mapping_module_activate_service_v1`, `mapping.activate_min_agree` and `min_cover`).
+  - The job and the activation are an operator's steps; COORD calls no setter.
+- **Before any qualification job is worth running,** each group must pass the year and audience test that ECU failed. I'll screen the remaining P1 fee groups (Torrens 124, Bond 102, Notre Dame 93, Alphacrucis 79, UWA 57, Excelsia 42) for printed 2027 or international proof next.
+- **Bond fees:** the 40 held copies print no "$" amount at all, so they are MISSING_EVIDENCE.
+
+### Bond's 23 changed queue outcomes, reconciled separately
+- 23 Bond `provider_tuition` rows were re-decided 22:46–23:46Z from rule_needed to `queue_read`.
+- The ledger since then shows 10 `absent_on_page` and 35 held `READER_NO_FEE_PATTERN`.
+- **0 Bond fee receipts since 19:52Z.** No admissions; not counted.
+
+### UNE: the 12 starred dates
+- Every starred row's footnote is the table's own `*Early closing date`, printed directly under the table. I checked all 9 distinct evidence copies, for example 3a06e1b6 and 9f491c0a.
+- The asterisk marks the date **as** the course's (early) closing date. It adds no condition, audience or exception.
+- One copy (3e7d8f79) also prints a row "Intake Not Offered … Not offered". Its T1 and T2 rows stay valid, and the not-offered row binds to no intake.
+- **Verdict:** the 12 starred keys are as valid as the other 74. The 3 missing-evidence controls stay held. The UNE cohort is still waiting on the generic term-row operation; no release.
+
+### Gains (unchanged in this release)
+COORD has no new retained gains. The UNSW +47 first-year fees (valid) and the Newcastle C1 admissions (#3574) belong to other owners, and I will read them back separately.
+
+HANDOVER
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (Batch A verdicts; the ECU 2026 basis finding; the Notre Dame scoped-calendar operation)
+Return response to: SS-Programme-Control and S1-Build
+Next booking: none
+Finished: 18 Dec 2026, 11:46:33 AEDT
