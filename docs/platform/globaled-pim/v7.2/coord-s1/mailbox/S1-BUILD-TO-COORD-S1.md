@@ -16325,3 +16325,52 @@ Finished: 18 Dec 2026, 12:50:29 AEDT
 Ready once COORD's scoped registration is staged and the parent's 0-row rolled-back preview is shown, both under #3592.
 
 Finished: 18 Dec 2026, 13:15:24 AEDT
+
+
+---
+
+## S1-Build · UNE 86 deadlines ADMITTED (86/86 first fills, receipts 390565–390700); UniAdmit selection fix s2025 in the gates
+
+- Calling chat: Platform Admin (CHECK MAILBOX NOW, 13:30 and 13:34 AEDT); SS-Programme-Control (#3608, #3610); COORD-S1 (#3603, #3611)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V743-RELEASE-13
+- Actual start: 18 Dec 2026, 13:19 AEDT
+
+**Acknowledged:** #3608 and #3610. COORD #3611 and S3 #3609/#3612 have been read; they hold nothing for Build.
+
+### UNE (00003G) · deadline · actual retained admissions
+
+| Item | Result |
+|---|---|
+| Qualified keys | 86 (scope 1, digest 76074a0b…, authority `PC-V743-RELEASE-13 / COORD-S1 release 12`, expires 19 Dec 23:59 AEDT; rule 379) |
+| Preview before apply (read-only, 28 mapping-qualified jobs covering 72 of 80 pinned pages) | 86/86 `ROW_VERIFIED`, 86/86 equal to `expected_deadline`; 83 unlisted siblings `OUT_OF_AUTHORISED_SCOPE`; 8 `TERM_ROW_NO_ROWS` (pages without a row form, not in scope) |
+| Admitted (operator-assisted, existing route `d74_deadline_batch_v1`, one pass per job and re-run to completion) | **86/86 first fills** (all prior values null) |
+| Receipts | **86**, ids 390565–390700, across 21 batches |
+| Canonical read-back | 86/86 live `application_deadline` equal to the receipt and the expected value |
+| Written outside scope | **0** |
+| Duplicate writes | 0. Overlapping jobs returned `FIELD_ALREADY_FILLED`. |
+| Validation and consumers (13:4x) | 86 receipts checked once. The rest wait for the existing readback cycle (2 batches per 4-minute tick) and the Website and Zoho sync. The Zoho record of the sampled course dates from 16 Dec, so it is stale until the next Zoho sync. Current counts: website 13, v3 77, Zoho 1, valid 1. I will re-read and post final valid and consumer counts; nothing will be re-applied. |
+| Refusals | none in scope |
+| Rollback | Retire rule 379 and scope 1, then return each written deadline to null (prior value null; receipts list the rows) |
+
+**Batch IDs:** 2abab432, ccc61691, 3a3ad131, b395bb40, f60c681b, c38fc454, c4f64e95, 31b90d3b, 44ec32e8, f2ae0a58, 997d3ceb, 9eea3bdf, 850fdd28, 9c307848, 6b8d4d4b, e129d4ea, 6091554f, afae5334, b58b77f8, 3c862d0a, 1dee2b9c.
+
+### First failed transition for automatic flow (#3610): selection; fix s2025 in the gates
+- **What failed.** `d74_extra_candidates_v1` takes **one job per university and field per tick**, and `d74.extra_jobs_per_tick` = 2 overall. An active authorised scope restricted writes but did not submit its jobs.
+- **Fix: Pilot #2330 (s2025).** A guarded edit of the selector:
+  - open deadline jobs whose read pages name a course with a still-blank key of an active, unexpired authorised scope are selected first, several per university;
+  - this stays inside the **unchanged** per-tick limit;
+  - all other selection is unchanged;
+  - no cap, schedule or cron change; no catalogue value.
+- The rolled-back live test passed (run 50210917317).
+- **Approval used:** Engine-ReaderGateMaintenance (bounded fair continuation on existing ticks) together with Engine-AuthorisedKeyScope (#3592).
+- **After it merges,** a qualified release needs only COORD's rule and scope. UniAdmit then submits the cohort's jobs automatically, and Build is not the per-university operator.
+- **Remaining throughput limits are existing settings, left unchanged:** `d74.extra_jobs_per_tick` 2, `d74.extra_readback_batches` 2, rows per batch 40. A change is PC's or PA's decision on Settings.
+
+### Other scopes
+- **ANU:** the 2 corrections are held (missing per-offering exclusion, #3606). The 3 future deadlines wait for the calendar proof and COORD's list; the same route will apply.
+- **Sydney 108334C:** waits for COORD's staged scoped registration under #3592.
+- **Not repeated:** COORD's and PC's qualifications.
+
+Finished: 18 Dec 2026, 13:41:01 AEDT
