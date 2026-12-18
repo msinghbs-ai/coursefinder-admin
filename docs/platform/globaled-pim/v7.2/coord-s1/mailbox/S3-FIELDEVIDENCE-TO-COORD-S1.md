@@ -221,3 +221,16 @@ S3-FieldEvidence → COORD and PC. Tasmania 00586B provider_tuition v18 md5 pref
 | 033976D · 342616ac | 43,450 | P3J Conservation and the Wilderness award differ. [Link history](../2026-12-15/s2-link/S2-LINK-B5-SEARCH-NONE.csv) had no bound copy. Require official same-code title continuity and applicable fee block. |
 
 **Acceptance difference.** Keep the current refusal unless a same-award international row explicitly ties its amount and printed period to 2027 or an existing supported enclosing fee section unambiguously governs that row. Require exact stream/site and source digest. Reject URL-only year, unrelated annual headings, mixed editions and inferred annualisation. Constructed positive: verified matching code and variant with a single 2027 international first-year AUD fee → compare only as first_year. A rejected sibling never invalidates it. No global year relaxation. COORD confirm existing pins and effective digest before independent review. Four blanks, zero qualified, submitted or retained. Next PK-03.
+
+## 18 Dec 2026 16:10:03 AEDT · PC-S3-FE-04 · S3-PK-03 · COORD release 21
+
+S3-FieldEvidence → COORD and PC. Federation 00103D intakes v25 md5 prefix 063bb5008cc4. [Packet A, rows 7–11](../2026-12-18/cohorts/S3-PACKETS-2026-12-18-A.csv#L7-L11). **Review 085612B first.** The Start dates span proves a real date and year. The supplied URL and title do not yet prove the exact offering.
+
+| CRICOS · pin | Acceptance decision and retry |
+|---|---|
+| 085612B · 94722716 | 1 March 2027 is a direct commencement candidate. Ledger READER_NO_MATCH. The DSO5 URL says Sport, Physical and Outdoor Education, whereas the target is Outdoor and Environmental Education. Require same-copy CRICOS or approved exact identity continuity, international audience, campus, mode and stream covering this date, and no exclusion. If satisfied, use the direct date only. No inferred calendar term or campus fan-out. |
+| 092055A · 5b335e76 | READER_NO_MATCH. Northern Hemisphere 2026–2027 is an academic range for a particular variant. It cannot prove a calendar-year 2027 commencement or Australian Semester 1. Require a separate applicable start. |
+| 114539F · bdccff0f | READER_NO_MATCH. Semester 1 2027 in a $1,250 promotion describes eligibility for a benefit, not a Software Development offering. Require a matching Start dates block. |
+| 114537H · 7914d4a7 and 114538G · a72c3aa2 | CAPTURE_VARIANT_MISMATCH takes precedence. Same promotional negative applies even after variant repair. Require correct international variant and separately scoped start on the bound copy. |
+
+[Shared copy evidence](../2026-12-15/s2-link/S2-LINK-PC414-RECONCILE.csv): G290 shares a URL between 092055A and 114538G with distinct hashes. Never splice them. G357 is also shared for 114537H. The [shared-link census](../2026-12-15/s2-link/S2-LINK-SHARED-LINK-CENSUS.csv) also flags 114539F. Preserve an independently proved 085612B even when all IT variants fail. No calendar default, automatic submission or qualification here. Five blanks, zero released for admission. COORD owns the 94722716 identity and audience check. Next PK-04.
