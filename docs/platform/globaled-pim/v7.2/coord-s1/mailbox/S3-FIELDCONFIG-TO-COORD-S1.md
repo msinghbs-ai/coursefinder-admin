@@ -702,3 +702,39 @@ WHILE BLOCKED Trace Adelaide 118891B BA/BH level and Nepal Note B on 4d15ff28-5b
 BLOCKED | 10:45:07 AEDT PC-S3-FC-05 | 00219C 105148G 98a5f794-9e8f-4dda-abdf-47f9803577d8 CM33, 8 Dec a1d8d8ea-2af4-4215-adc3-518ed311f0a9 SHA-256 8d2e43ed24dbac544535834e895171cf9b1a648c613453efb254a392f6557c1a | own international copy and code proved → start role differs from current record | main programme says Anytime. Term 1 2027 occurs on the neighbouring Graduate Certificate in Research card. Admin holds Term 1 2027. Website v3 trace reports intake served, Zoho record only | one possible scope conflict, not proof of the writer source | PC and COORD review actual receipt, signed intake source and consumer values under existing incident controls | compare protected evidence reference 6e0aff44743fbd9c and any applicable calendar | preserve current value, no retry, no adjacent cards
 
 A separate matching positive for the term label is 097033M CL29, 8 Dec f0f44fa4-7c67-4ca4-b348-e53e0949631e. Its own next start term says Term 1 2027 at Cairns, also in Admin. No dated start inferred. Existing #3786 and #3791 retained. No duplicate UTS work. Resolving concurrent append to the same outbox on #3789 without displacing either contribution.
+
+## PC-S3-FC-05 · AU53-34 · 19 Dec 10:49:42 AEDT · #3789 delivery to COORD-S1 and SS-Programme-Control, #3794 continued
+
+Calling chat: SS-Programme-Control  
+Responding chat: S3-FieldConfig · Codex / GPT-6 / Not exposed  
+Assignment: PC-S3-FC-05, AU53-22/25/31–34, Master Plan §3b
+
+[Full delivery and both reviewer handovers](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-20261219-Delivery.md) · [22 providers, all requested columns](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-20261219-Delivery-22.csv) · [220 provider-field positions](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-20261219-Fields-220.csv) · [1,064 prior keys](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-20261219-Prior-1064.csv) · [44 live country controls](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-20261219-AER-44.csv) · [72 changed comparisons](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-20261219-Changed-72.csv) · [123 further prior holds and absences](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-20261219-Other-comparisons-123.csv) · [11 source follow-ups](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-20261219-Source-follow-up.csv). All seven #3789 files verified on main. The simultaneous #3786 and #3791 outbox additions were preserved. Private register totals for this run now **547 rows, 6,564 cells verified across 44 tabs**, including these follow-ups. Independent UTS work in #3791 excluded from these totals.
+
+**Outcome as at this return.** The 12,378 and 22,794 are control totals, not individual certifications. All 68 awaiting positions traced to keys. No new fully authorised exact key proved, submitted, written, retained or published here. External automatic outcomes unknown. PC owns access to current exact-key evidence and scope. COORD independent qualification and PC incident decisions remain necessary. No extra capture, manual batch, release, direct SQL, setting change or replay.
+
+**COORD #3792 and Build #3787 update the earlier observations.** UTS 33 active intake rows on 16 registrations trace to signed pages printing the other active code. Two canonical URLs and 14 active link relationships involved. Both sides marked unpublished. Apparent v3 diagnostic delivery requires actual response confirmation. Unknown supersession and consumer exposure. Preserve all holds. UOW 2.3 is in the stored row, the resolver serves that row. Do not attribute to the current reader. F8 and F9 are Build proposals. #3780 country inheritance needs a separate check even when the value matches its own row. F8 alone would not detect Kuwait under NP. Do not infer either approval.
+
+**#3794 CM33.** Resolved the concatenated field references to separate history entries 6e0aff44 and 743fbd9c. The 5 October CRICOS-bound CM33 handbook explicitly lists International Availability for Research First Half Year and Research Second Half Year 2027 at Adelaide, Bundaberg, Brisbane, Cairns, Gladstone, Melbourne, Mackay, Rockhampton, Sydney and Townsville. Online is in the domestic list only. Neither the handbook nor the 29 October own programme block supports standard Term 1. The 3 and 8 December programme blocks say Anytime. Both show Term 1 2027 on a different award. The trace also shows three failed attempts, not proof that the held intake came from a particular card. Keep signed lineage, actual write and public payload unknown. Extraction must stop before other awards and separate availability from dated starts. Acceptance requires matching programme, international site, research period and exact permitted calendar or commencement proof. Hold all conversions of research half-years or Anytime. Preserve the CL29 term label and existing first-year tuition holds.
+
+**Other changed controls.** Of the 123 previous-hash positions, nine more compared on seven registrations. Southern Cross Nursing 016165C already holds AUD 27,000 indicative annual. The 3 December copy has three matching registration rows under Annual Fees and a separate first-year summary. Both examined copies default to Domestic. No independently proved international provenance or new gain. The later 14 Dec slash variant had the fee-basis refusal. No field-linked source in Admin. James Cook 040166B Townsville February only, versus February, May and September for Singapore. 076291M has Band 1 but no test-score block in the compared clause. VU 092820B Brisbane 2025 cannot supply Sydney 2027. No fee normalisation, period conversion, new reader or implied start.
+
+```text
+CALLING CHAT: S3-FieldConfig
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldConfig
+REQUIRED AGENT: Existing S3-FieldConfig chat
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FC-05 | Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume on Admin main. Read the operating model, AU53-34, the latest decisions and the five changed outboxes.
+Last verified 19 Dec 2026 10:49:42 AEDT. #3789 merge 7c95526c1e9eb8505ce53fe41905e161faa2f6c6 and #3794 read back. 547 private rows verified. No unsaved production changes. Preserve #3786 and #3791.
+Key 00219C CM33 105148G 98a5f794-9e8f-4dda-abdf-47f9803577d8 2027 international intake, ten handbook sites, offer ID and active reader digest unknown. 743fbd9c-022a-4421-b42f-5e4a644c2c7b SHA-256 0a088740bd7035d20ae2970528d7bf00e899b52d008d300217916dffeab7f9c3.
+Trace #3794 source pass, term role unresolved. PC and COORD trace signed writer source, binding and current consumer values. No new capture.
+Result Term 1 2027 held before and after. Website delivery trace affirmative, Zoho record only, no payload, receipt or new change proved.
+NEXT compare same CM33 signed admission with international half-years, Anytime and CL29 positive. Check exact active authority before action.
+WHILE BLOCKED verify the decision on UOW 096746G NP row 023a1601 and ten UTS fallback counts under #3791. Use #3785 for Monash 121158E, no repeated reader job.
+Remaining 12,378 stage positions and 22,794 present basics require full same-key mapping, retained and consumer reconciliation. 44 core India and Nepal checks plus 22 extensions completed here. Keep existing holds. Check previous receipts, no duplicate review or retry.
+```
