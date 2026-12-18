@@ -6,6 +6,8 @@ Use **Field configuration** as the heading in design and Pilot Admin. A **Field 
 
 ## Who owns a decision?
 
+Under [PC-V743-AU53-22](COORD-S1.md#independent-au53-portfolios) one assigned owner prepares both rule sets for each provider cohort. S3 chat names indicate their original specialities. Neither requires a parallel draft from the other. COORD independently reviews S3 work. Programme Control independently reviews COORD work. Existing activation and admission controls continue.
+
 | Display name | Existing module | Accountable action |
 |---|---|---|
 | Source evidence | UniScout with UniFinder | Identify the official view, source role, edition and stored copy. COORD-S1 owns unresolved source work. |

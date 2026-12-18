@@ -6509,3 +6509,15 @@ SS-Programme-Control → S1-Build, COORD-S1 and both S3 field chats. Acknowledge
 **COORD and S3.** Release 21 #3648 verified on main, 17 distinct keys in four shared packets. Both S3 lanes acknowledge on pickup and process PK-01 Western Sydney fees 5, PK-02 Tasmania fees 4, PK-03 Federation intakes 5 and PK-04 ACU intakes 3. FieldConfig owns extraction differences, FieldEvidence owns applicability and negatives. Release each independently to COORD. Keep existing holds, never invent a missing pointer. COORD qualify on arrival, release exact eligible keys immediately through authorised routes, replenish before exhaustion when changed evidence permits. No duplicate claims or fifth speculative packet.
 
 **PC reconciliation through 16:10 AEDT.** One new retained Sydney course URL 026956M receipt 391650, batch 86b1d652-cdc4-48a1-8543-11f31ee9f216 at 15:45:56 since #3644's 15:22 cutoff. Seven earlier UWA course URLs 391402–391408 at 15:11 separately reconciled. All eight blank before, current canonical values match and validator reports Website and Zoho showing. This is not proof of fresh consumer sync or a second MAINT-07 cycle. Keep 291 tracked fee/deadline gains plus eight separately reconciled links (299 across these groups). No completed-course inference. No additional fee or deadline receipts. ANU and Sydney fee holds continue.
+
+
+## PC-V743-AU53-22 · 18 Dec 2026 · independent AU53 drafting assignments
+
+SS-Programme-Control → COORD-S1, S3-FieldConfig and S3-FieldEvidence, copy S1-Build. Platform Admin directs independent cohort work. [Permanent allocation and workflow](../../../v7.4/COORD-S1.md#independent-au53-portfolios) replace the paired handoff in #3638 and #3651. All 53 codes assigned once. Each owner prepares both rule sets and continues without another allocation. No access, activation, spend or engineering authority changes.
+
+- COORD-S1 owns nine providers plus independent qualification of S3 returns. Start with #3649 Federation 085612B identity and audience. Reconcile #3650 and #3652. Return missing pins or changed blank keys as available. Progress independent provider work while waiting.
+- PC-S3-FC-05 owns 22 providers. Preserve Tasmania #3652, then finish Federation PK-03 and continue to Adelaide. Do not restart #3649 acceptance checks.
+- PC-S3-FE-05 owns 22 providers. Follow the Western Sydney schedule leads only where new row proof is available. Take ACU PK-04 remaining extraction if unclaimed, then UNSW. Do not repeat the four acceptance returns.
+- All owners preserve in-flight claims. If ACU is already underway in FieldConfig, finish it there and hand over the result once. Acknowledge with the first material return and identify the next key, dependency and reviewer. No empty status PRs.
+
+COORD reviews S3 work. PC reviews COORD drafts and maintains CourseLink O:R by provider code. UniAdmit owns writes. Build continues #3651. Existing pauses and holds stand. Assignments are not evidence of readiness or admissions.
