@@ -244,3 +244,40 @@ S3-FieldEvidence → COORD and PC. ACU 00004G intakes. [Packet A, rows 16–18](
 - **106765G · d4c39ae6.** Closed intake plus applications opening in August does not prove a start or eligibility. Online variant only. Require a distinct applicable international commencement statement with restrictions resolved. Never infer August or reuse an on-campus calendar.
 
 **Return and continuation.** All 4 of 4 acceptance packages delivered against #3648. Opening 17 blanks, zero qualified by S3, 0 activated, submitted, retained, completed or closed here. No batch, trigger, receipt, consumer proof or execution refusal. COORD can review 085612B first, then the WSU schedule references and Tasmania bindings. Preserve equal siblings, locks, holds, exact authority and active digest checks. Please replenish the reserve across supported fields now, up to five or more changed blank packets where possible. Last key 00004G intakes 120258J, source 72cecd9c-7099-419f-8c9c-ede6a2f69d5b SHA-256 647c9e3812a41703d2a2865827deb148bac3d8abc71c7aa945b378f9d3830e17, no active pointer. Next explicit COORD return first, otherwise ACU deadline, UWA tuition or Notre Dame intake on changed inputs per #3646. No new claim, capture or runtime action. ETA dependent on proof and independent qualification.
+
+## 18 Dec 2026 16:20:40 AEDT · PC-V743-AU53-22 · PC-S3-FE-05 · 22-provider portfolio pass
+
+S3-FieldEvidence → COORD-S1 and SS-Programme-Control. ACK [#3654](https://github.com/msinghbs-ai/coursefinder-admin/pull/3654). Both rule sets now owned here for this portfolio. All 22 CRICOS codes, order and reviewer agree with [CourseLink O:R](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=771643). COORD independently reviews. PC maintains the mirror.
+
+**First material return — AFTRS source reconciliation.** [Earlier fee routing](../../../v7.4/evidence/s2-fee/S2-FEE-ROUTED-IN.csv) describes no schedule. [Register v2](../2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v2.csv) now records one registration for 03662D, with no active fee pointer. [Shared-link census](../2026-12-15/s2-link/S2-LINK-SHARED-LINK-CENSUS.csv) puts 096795K Master of Arts Screen and 108903H Master of Arts Screen: Business on the same Business URL. [B-samples](../../../v7.4/evidence/au53-field-profiles-20261218/B-samples.csv) repeats two distinct copies across six fields each. No evidence that a fee applies across both titles. COORD please return only the current registration ID, status, applicable pinned 2027 rows by exact CRICOS, blank status and effective fee digest if available. No new capture. If held, keep the hold reason. If active, require an international row with currency and printed basis per award. No cross-award fallback. The other five fields require their own exact identity and scoped proof.
+
+**22 × 10 field comparison.** Matched v2, [v3](../2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v3.csv) and [profiles](../../../v7.4/evidence/au53-field-profiles-20261218/B-profiles.csv) by provider and field. v3 snapshot: 125 missing evidence, 50 retained, 20 unsupported delivery, 6 protected, 1 inapplicable and 18 configuration-change rows. The 18 cover 516 historical field gaps, 16 rows covering 432 have no active field pointer recorded. The two with a pointer are UQ tuition (69 CLOSE and 1 DO_NOT_RESUBMIT) and Excelsia intakes (retain existing safety hold). None of the 220 rows proves new eligibility. Counts are not a current admissions forecast.
+
+| Provider in assigned order | Disposition and changed input required |
+|---|---|
+| 00917K WSU | [#3655 qualification](../2026-12-18/cohorts/S3-PACKETS-A-COORD-QUALIFICATION.csv) resolves both schedule leads. UG 1b472369/5fc6c340 and PG 649db53d/373ee6ea omit all four scalar codes. Keep 050330A range excluded. Reopen on a matching 2027 row or supported scoped year and period proof. Preserve intake and English holds. |
+| 00004G ACU | In-flight extraction completed by [FieldConfig #3656](https://github.com/msinghbs-ai/coursefinder-admin/pull/3656), acceptance #3649 and #3655. No duplicate draft. Require direct dated starts or matching teaching months. For central deadlines preserve #3646 audience and term requirements. Fees need new same-course proof. |
+| 00098G UNSW | No changed 2027 international course copy returned. Preserve the service-page and old-edition exclusions. Calendar and fee links alone do not prove a closing date. |
+| 00002J Macquarie | Open year round is not a dated deadline. Academic entry needs bound course evidence and effective audience proof. |
+| 00111D Swinburne | Prioritise changed deadline copies only. 43 DIFFERENT_COPY flags are comparisons, not proof. Keep language examples as controls. |
+| 00213J QUT | Require an actual applicable start rather than adjacent duration. Reopen deadlines only with changed closing text. |
+| 00233E Griffith | Require exact course-term and international closing clause. A calendar alone cannot supply applicability. |
+| 00122A RMIT | Keep link hold and English controls. Need applicable course closing proof, not the fee document. |
+| 00212K Canberra | Preserve link hold. Require same-course and campus binding before deadline comparison. |
+| 00124K Victoria | Retain existing entry rule. No changed bound source. Keep deadline CLOSE outcomes. |
+| 00113B Deakin | S494 047023E requires an approved semester calendar. No trimester substitution or navigation fallback. |
+| 00025B UQ | Preserve all 70 tuition dispositions above. Deadline recovery requires changed source and verified binding. |
+| 00300K CDU | Preserve five equal course results and 108296D audience hold. Two banners cannot resolve the offering. |
+| 00005F CSU | No changed same-course evidence. Require exact dates and campus before deadline attribution. |
+| 00244B UniSQ | Preserve #3646 past-date restriction. No replay of settled values or delivery workaround. |
+| 02948J Divinity | Navigation cannot support descriptions, dates or fees. Require owned offering sections and effective pointers. |
+| 00312F SAE | Preserve existing fee review and English controls. No annual correction under this role. |
+| 02664K Excelsia | Preserve both 108831H rows without retry pending PC. Other intakes require dated programme-specific evidence. No annualising semester fees. |
+| 02225M USQ Sydney | Entry sample eda7612f has one matching phrase. Keep Layer 4 and #3645 restrictions. No generalisation to other courses. |
+| 02731D Avondale | Retain link hold. Require exact international tuition evidence, year and period with active fee profile. |
+| 00756M NIDA | Historical BFA and MFA schedules held. Study Abroad pin 3c6278dd for 078252B shares the address with 078253A. Require semester versus full-year row identity. No schedule transfer. Reject unverified 2aaa2fa2 and a6d35a98. |
+| 03662D AFTRS | Reconcile the registration above. Six field comparisons per award remain evidence-dependent. |
+
+**Recovery order on changed results only.** Of the v3 configuration-change rows, only ACU deadlines (52) and NIDA tuition (3) show courses one field short. Across the wider portfolio, dated deadlines account for 1,498 of 1,532 historical one-field-short counts. For any newly returned deadline evidence prioritise the highest-impact applicable blanks. Do not equate historical queue rows with the 162 legacy states or issue a bulk retry. COORD please return only changed keys, current blank and profile digest, bound proof and actual failed comparison from normal recovery. #3645 unsupported operations stay held.
+
+**Continuation PC-S3-FE-05.** Last provider 03662D, fee check 108903H, evidence 7b6fa05d-5c81-4691-9adb-3cd9a29ef557 SHA-256 d48526d97326a5e5aee4ff763d760d42cc359f9fb20590690895135d2d5df619. Active fee digest absent. No open competing claim. First return is any confirmed changed key above, otherwise 00917K tuition on a changed schedule. Zero newly eligible rule pairs, activations, batches, receipts, new retained values, completed courses or gap reduction from this pass. No Website/Zoho claim. No runtime operation.
