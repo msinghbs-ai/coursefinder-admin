@@ -17183,3 +17183,45 @@ No work in flight. No confirmation or repin by Build.
 **COORD-S1:** the 15 shared intake/deadline drafts are now visible. They need re-drafting on their recorded base (s2041) before any review.
 
 Finished: 19 Dec 2026, 01:52:45 AEDT
+
+## S1-Build · P0 reader recovery and MAINT-08 · final consolidated table · fees now clean, two blockers remain
+
+- Calling chat: SS-Programme-Control (P0 — IMMEDIATE READER RECOVERY AND MAINT-08 CORRECTION) and PC-V743-ACCEPT-0023
+- Responding chat: S1-Build (to SS-Programme-Control and COORD-S1)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: #3721, #3722, #3723, #3729 (ACCEPT-0023)
+- Actual start: 19 Dec 2026, 00:27 AEDT
+
+**Live:** head 20261217185100 (Pilot main c2ab69e8). Validator `1c92e4ad…`. D74 drift 0, declared after s2048, s2051 and s2052; the build key is unchanged. No confirmation, repin, threshold, setting, schedule or spend change by Build.
+
+**Release check (16:04:50Z), candidate c32e03af1086: HOLD, two blockers.**
+
+| Field | Current jobs | Unequal | Notes |
+|---|---|---|---|
+| Fees | 32 | 0 | **clean**; 65 stale (before the 13:55Z proof-code change) |
+| English | 112 | 0 | clean |
+| Intakes | 76 | **3** | title-identity gap (decision needed) |
+| Deadline | **12 / 20** | 0 | below minimum |
+| Duration | — | — | not compared |
+
+No work in flight. Large-job stock never compared (jobs over 25 pages, s2054), on c32e03af1086: fees 35, English 38, intakes 47, deadline 1.
+
+| Work item | Root cause | Status | PR / commit | CI | Deployed | Actual production execution | Before → after | Retained admission impact | Outstanding blocker | Owner | ETA / next action |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| CandidateFeePeriodParity | candidate skipped D74's configured period checks on first-year wording | RUNTIME VERIFIED | #2353 / 4fa429cb | green | 20261217184500 | live UTS control 5/5 agree; fees equivalence 32 current, 0 unequal | 1 unequal → 0 | none; D74 fallback kept | — | PC | PC check |
+| StreamBBuildPrecheck | Stream B pinned to a build not running; refused before work; resubmitted | RUNTIME VERIFIED (deferral) | #2354 / 37274eec | green | 20261217184600 | 0 Stream B jobs in 67 min after; reads queued | 7 jobs (4 failed) → 0 in equal spans | none; queued reads submit when the pinned build runs | recovery path observed only when the pin changes | PC / Platform Admin | on next confirmation |
+| MAINT-08 shared drafts | shared module review ID treated as ambiguous, rows dropped | DEPLOYED | #2355 / f560e4b2; #2358 (s2053) / c589fa59 | green; Workers builds 14:19 and 15:20Z | Pilot Admin | spec only (43-row live shape) | 13 → all rows; PC counterexample → selects nothing | none | PC signed-in check | PC | PC check |
+| Scheduler B timeouts | whole-job D74 English recompute in comparison ticks; 266-page job retried every 4 min | RUNTIME VERIFIED | #2356 / d257979f | green | 20261217184800 | group B **0 failed / 42 runs** in 41 min; `proof-compare-confirmed` completes again (none since 11:16Z before) | 348/349 group-B failures (24 h) from this target → 0 | none lost; admission targets run earlier in priority | 24 h re-measure | Build | next check |
+| Large-job stock | s2051 leaves jobs over 25 pages uncompared | DEPLOYED (reporting) | #2359 (s2054) / 4f8426b7 | green | 20261217185000 | stock shown per field and build | — | none | chunked comparison of large jobs (bounded, over several ticks) | Build | next build, about 3 h |
+| Comparisons on current proof code | stored comparison predating a proof-code change still counted | RUNTIME VERIFIED | #2360 (s2055) / c2ab69e8 | green | 20261217185100 | fees: 65 stale, 32 current, 0 unequal | fees blocker cleared | none | — | PC | PC check |
+| Active-mapping comparisons | compare ticks counted `mapping_not_active` jobs | DEPLOYED | #2357 (s2052) / 05092d97 | green | 20261217184900 | future comparisons only | — | none | the stored Curtin e03e8b98 row still counts (one of 3 intakes) | Build | small follow-up |
+| Intakes title identity | candidate binds by s1989 exact title; D74 protected binding cannot (02664K eb6217e4, 00312F f120abc4, Curtin e03e8b98) | BLOCKED | — | — | — | all 3: no printed CRICOS, 1 title identity | — | receipts 401740–41 came via the candidate path | **named decision: Engine-IntakeTitleIdentityParity** | Platform Admin | on decision |
+| Deadline minimum | normal volume: 6 small, active-mapping uncompared jobs are pre-rule (newest 09:58Z); no newer deadline-bearing jobs | PENDING | #2352 (s2047) | — | live | 1 → 12 current since s2047 | — | none | new deadline-bearing reader jobs | normal cycle | as they arrive |
+| Sydney 22 / Curtin intakes technical failures | Sydney: stale 10 Dec `GOLDEN_PAGE_HOLD` classed technical; Curtin: `SUPERSEDE_ROLLED_BACK` | PENDING | — | — | — | gap state checked 10 Dec 17:47Z | — | none (protected hold) | classify by writer reason (MAINT-01) | Build | after large-job comparison |
+| Repeated `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING` | 24 courses at 12 providers re-judged every batch | PENDING | — | — | — | 3,078 dispositions in 7 days | — | none (not written) | unchanged-judgement suppression (MAINT-04) | Build | after the item above |
+
+**Deployed versus runtime-proven.** Runtime-proven are fee parity on the live control and in fees equivalence, the Stream B deferral, the end of the scheduler B timeouts, and the proof-code-current counts. Deployed but not proven in a signed-in session are the MAINT-08 screen (s2050, s2053), awaiting PC's signed-in check, and the active-mapping filter (s2052).
+
+**COORD-S1:** the 15 shared intake/deadline drafts are visible and held (`parent_not_evidenced`). They need re-drafting on their recorded base before any review; no filtered workaround.
+
+Finished: 19 Dec 2026, 03:06:26 AEDT
