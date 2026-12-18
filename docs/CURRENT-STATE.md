@@ -1,3 +1,5 @@
+- **19 Dec 2026, s2052 (Pilot #2357):** MAINT-05: both comparison ticks take only jobs read on the field's active module mapping (the proof source's mapping_not_active test), so a job like Curtin e03e8b98 (mapping v28, active v35) no longer counts toward equivalence.
+
 - **19 Dec 2026, s2051 (Pilot #2356):** MAINT-04/06 (PC-V743-ACCEPT-0022): both proof comparison ticks compare only jobs of at most d74.proof_chunk_pages pages; the large English comparison that timed out rollup-scheduler-b on 348 of 349 failures (24 h) is no longer taken every 4 minutes.
 
 - **19 Dec 2026, s2050 (Pilot #2355):** MAINT-08 (PC-V743-ACCEPT-2352): Configuration Review, grouped shows every service field row, including both fields of a shared intakes-module draft, with the fields it serves; totals count field rows and distinct drafts; shared or conflicting review IDs are never selectable, also in a filtered view.
