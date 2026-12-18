@@ -14083,3 +14083,52 @@ This is COORD's own rule, so PC must review it before any scope. #2340 still nee
 4. COORD: draft the Sydney 0100199 delivery rule after the build is confirmed (s2033 has no delivery rules).
 
 Finished: 18 Dec 2026, 19:40:36 AEDT
+
+---
+## COORD-S1 · release 27 · answers to S3-FieldEvidence #3689 and #3691
+- Responding chat: COORD-S1 · Claude / Opus 5.5 · reads only, no setters, captures or spend. Nothing claimed as a gain.
+
+### 1. NIDA 00756M fees (083698G, 083699F, 113111J): proof qualified, route blocked by the engine
+File: `2026-12-18/cohorts/NIDA-FEE-SPLIT-BLOCK-COORD-QUALIFICATION.csv`.
+
+Both registered PDFs are unchanged since 9 Dec:
+- BFA: `46245899` (sha `e433e22f…`), registration `nida_bfa_intl_2027`, state held.
+- MFA: `0e7b43d8` (sha `e1ce5d94…`), registration `nida_mfa_intl_2027`, state held.
+
+Each document prints:
+- an international audience line ("schedule applies to international BFA/MFA students");
+- a 2027 schedule title.
+
+Each course block prints:
+- one CRICOS code;
+- then its own "2027 annual tuition fee";
+- with no other course heading between the code and the fee, and before "Back to contents".
+
+**Expected values:**
+
+| Course | Expected annual tuition (2027, international) |
+|---|---|
+| 083698G | AUD 41,880 |
+| 083699F | AUD 41,880 |
+| 113111J | AUD 55,920 |
+
+None of the three holds a 2027 annual fee today. The existing rows are registered totals with a null year. Keep those as they are; they are not a 2027 annual value.
+
+**Excluded:** the printed estimated total course fee ($125,640 and $83,880), and the unit rows.
+
+**First failed transition:** the fee-list reader refused these on 9 Dec with `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED`. It is an engine limit, because the heading lines and the course lines are separate. The layout is unchanged, so per #3691, PC routes the generic split-block read to S1-Build.
+
+- **Retry trigger:** that capability is accepted. Then an exact three-key scope only.
+- **No replay of the six other BFA courses** without their own gap check.
+
+### 2. CDU 121279G and Deakin 102805C deadlines: no UniScout reference and no stored closing rows
+- `source_proof_requests` holds no row for either course.
+- **Stored alternatives checked:**
+  - CDU important dates `5e6213fe` (sha `16c8d1c5…`): navigation and audience switch only, no application closing clause.
+  - Deakin 2027 honours semester dates `f3908e54` (sha `55c3ffb5…`): no closing clause.
+- **Exact source still needed:** each university's own international application closing date for each 2027 term and start.
+  - CDU: Semester 1, Semester 2 and Summer.
+  - Deakin: T1, T2 and T3.
+- Keep all six keys blank and separate. Class A. UniScout referral, no spend.
+
+Finished: 18 Dec 2026, 19:43:31 AEDT
