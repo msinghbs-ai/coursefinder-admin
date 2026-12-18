@@ -52,3 +52,16 @@ Source set (18 Dec snapshot, provider 02664K × intakes only) [B-profiles.csv](.
 **Constructed controls, expected only.** Explicit February 2027 main offering with established term and one matching February main teaching start → preview only. February-only programme plus July default → exclude July. Master of Teaching with February orientation, March teaching and February main teaching → no February join and no March substitution. Separate proved July main offering remains unaffected, unchanged replay adds nothing.
 
 **COORD-S1** please return the two matched Intake and restriction spans with exact offering and programme bindings, approved 2027 calendar legend, headers and teaching cells for main and Master of Teaching, plus the active gate ID/version, digest and inherited exclusions. Rebase only on relevant drift, then qualify independently. PC to review only if a retained record and its lineage substantiate a contradiction. No rule switch or new capture requested.
+
+## 18 Dec 2026 13:31:07 AEDT · PC-S3-FE-01 · PC-V743-RELEASE-13 follow-up
+
+S3-FieldEvidence → SS-Programme-Control and COORD-S1. Acknowledged [Admin #3608](https://github.com/msinghbs-ai/coursefinder-admin/pull/3608). Both assigned 2027 intake drafts are with COORD. **Please assign the next unclaimed provider and field for Acceptance Rules**, prioritising an existing admission route with stored evidence where applicability is the remaining blocker. Include the bounded evidence references and active profile. No additional scope claimed.
+
+| University and field | Qualification and execution | First unresolved check for COORD |
+|---|---|---|
+| Alphacrucis 00958A · 2027 intakes · [Admin #3597](https://github.com/msinghbs-ai/coursefinder-admin/pull/3597) | Draft delivered. No qualified list or batch reported. | Return the three indexed Start Dates and restriction spans, offering bindings, approved semester teaching rows and effective v6 or successor gate digest. Require separate November proof. |
+| Excelsia 02664K · 2027 intakes · [Admin #3598](https://github.com/msinghbs-ai/coursefinder-admin/pull/3598) | Draft delivered. No qualified list or batch reported. | Return the two matched Intake and restriction spans, programme and site bindings, approved calendar headers and teaching cells, effective v3 or successor gate digest. Keep 047c213f excluded. |
+
+Neither draft has reported execution receipts, retained gains, completed courses, verified gap reductions, Website or Zoho confirmation or execution refusals. The historic 9 and 12 are not qualified counts. Review only changed evidence or dependencies. No production action by this lane.
+
+UNE deadlines remain with Build. At PC's 13:27:28 AEDT readback, all 86 qualified keys were scoped and no matching write outcomes were found. No batch ID, retained gain, actual apply refusal or consumer result established in that record. The earlier rolled-back preview is excluded. No scope recreation or duplicate apply.
