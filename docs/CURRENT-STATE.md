@@ -1,3 +1,5 @@
+s2017 fee-schedule-etl v0.9.25: row-local audience/year contradiction; per-table amount header
+
 s2016 provider-scoped central key dates lookup (fix of s2014)
 
 s2015 field effective configuration: per-field active content, partitioned reads, selective recovery
