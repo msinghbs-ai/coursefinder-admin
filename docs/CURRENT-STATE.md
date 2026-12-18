@@ -1,3 +1,5 @@
+- **19 Dec 2026, s2049 (Pilot #2354):** Engine-StreamBBuildPrecheck (Admin #3721): the Stream B read stage submits nothing while its pinned build is not the running one (wait, READER_BUILD_NOT_RUNNING; queued reads recover on the next poll); held reasons READER_SLOT_BUSY, READER_BUILD_MISMATCH, READER_FAILED_BEFORE_WORK; the signed-result update is asked per read (index lookups instead of a scan of every reader item).
+
 - **19 Dec 2026, s2048 (Pilot #2353):** Engine-CandidateFeePeriodParity (Admin #3721): the container-candidate fee proof applies D74's configured period checks (allowed periods; annual reading with another period's wording; non-annual period proved by fees.period_patterns) to every row. Control UTS 938c78b3: candidate and D74 agree.
 
 - **18 Dec 2026, s2047 (Pilot #2352):** MAINT-05: the d74-proof-compare tick takes each field's newest eligible pair in turn, so intakes volume no longer starves deadline comparisons on a candidate build. Same setting, eligibility and comparison functions.
