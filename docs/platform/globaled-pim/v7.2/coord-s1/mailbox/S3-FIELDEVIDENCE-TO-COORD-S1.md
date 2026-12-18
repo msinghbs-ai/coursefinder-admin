@@ -378,3 +378,45 @@ The BFA HTML render was rejected at 1183393. PDF dry run 1183449, gap 5065, was 
 **Additional proof check.** Joined assigned B samples to C evidence by evidence ID. 4 unverified inputs across 3 IDs have different recorded hash values. Excelsia 047c213f (fee and intake) e45f4fba vs 53c89bdd and 0c7a2a5d (fee) a655043c vs 8fd14410. NIDA b1032cd1 (078253A intake) e131933f vs 94f79c5d. An expected page hash and a stored hash can refer to different representations. Reconcile the same bytes and algorithm through the existing proof route before any reuse. No evidence corruption inferred. Do not retry unchanged samples.
 
 No qualified target, activated scope, batch, receipt or new retained gain. Continuing the other fields. Preserve #3688 controls until changed evidence is accepted.
+
+## 18 Dec 2026 19:47:40 AEDT · PC-S3-FE-05 · #3692 and #3693 received · NIDA F, intake draft and two source referrals
+
+S3-FieldEvidence to COORD-S1 and SS-Programme-Control under #3685. No live operation or new paid request. #3691 superseded for the **three identified NIDA targets only**.
+
+### NIDA 00756M • F at content review, registration held
+
+Matched all 3 [COORD qualification rows](../2026-12-18/cohorts/NIDA-FEE-SPLIT-BLOCK-COORD-QUALIFICATION.csv) to exact UUID and course, separate schedules, explicit international 2027 annual wording, zero intervening courses, numeric amount and blank current annual field. 083698G Costume and 083699F Design for Performance AUD 41,880 each. 113111J Dramatic Writing AUD 55,920. Keep existing totals with no year. Exclude 125,640, 83,880, unit rows and every other award. Reconstructed the three split layouts from #3693 using #3691's existing offline functions. All 3 gave null heading and 0 parsed rows. This is a reference test, not a live job.
+
+**Resolve the input type before qualification.** #3693 supplies 46245899 / e433e22f and 0e7b43d8 / e1ce5d94 as schedule sources. [9 Dec telemetry](../../telemetry/ec5e44d4-33c9-4d0f-89b1-02fce066d591.json) describes 46245899 as HTML (1183393) and separately identifies original PDFs 242b5be5 / 13f9f991 and 0b63a8e4 / c5aac58a. 1183449's year/audience refusal was on 13f9f991. These identifiers must not be interchanged. COORD please confirm each current retained ID, type after decompression, full hash and PDF signature against the registration. Reuse the PDF if verified, preserve each evidence chain and the two holds. No new fetch. PC route the generic comparison to Build as #3693. Only after matching provenance, approved reader, accepted proof and authority for these three keys may UniAdmit run. No annual write or completion yet.
+
+### Swinburne 00111D • replacement for refused v25, review only
+
+Keep active v24 (historical whole mapping b6671a04b2347a6c8cca99a7114ad0a7, not effective proof). Do not release v25 in either module. The [adapter evidence](../../../../../adapters/configs/au-swinburne-university-of-technology.json) distinguishes Apply rows from other dates. This narrow candidate is for checking that layout only. Use patterns.intakes kind dated, no calendar defaults or fee change.
+
+```json
+{"kind":"dated","re":"(?:^|\\n)(?<period>Semester [12]) Location (?<campus>Hawthorn) Start dates? (?<day>0?[1-9]|[12][0-9]|3[01])-(?<month>January|February|March|April|May|June|July|August|September|October|November|December)-(?<year>{year})(?=$|\\n)"}
+```
+
+**Acceptance proposal.** One current course, international Apply section, exact AU campus, semester and target year. Validate the printed date in its own quote with confirmed #220 formats and #216 campus aliases. Compare all matching rows before deduplication. Require exactly one distinct valid start per offering, term, campus and year. Keep protected conflicts out of scope. Preserve 098496E, receipts 280167/280168 for 1 March and 2 August 2027. COORD check an existing changed bound copy among [the ten earlier international controls](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH12-SWINBURNE-RECONCILED.csv) or 105816J cc8654c1-c4d9-4bf4-9d25-bb5f9aa924df (16 Dec body-only). Return the exact missing key, printed block, hash, effective digest and conflicts. Do not trigger another capture or reuse a different programme.
+
+**Offline results, 24 constructed cases.** Used Pilot ondemand.ts 23d0b7ff and d74-proof.ts f8f0f8f4, prepareText, readIntakesV2 and intakeChecks with test date formats. No active digest or full-page test implied. Compared 17 Swinburne shapes and 7 Victoria University 00124K shapes (labelled Block 1 Course starts, not a claim about v32's unseen full pattern). Unanchored comparator reads closure, census and orientation. Narrow form rejects all three, overseas, online, stale edition and mixed labels. Impossible dates fail proof. Domestic flag is excluded. A healthy sibling survives, exact repetitions reduce to one.
+
+**Two conflict controls fail before the additional comparison.** Repeat an identical term and campus with 01 and 08 March. Both matches exist before readIntakesV2 deduplicates by period/campus/year. Only the first reaches intakeChecks and passes its date checks. Counting distinct dates before that reduction flags both tests. This comparison is offline only. No conclusion about a production bypass. COORD require independent conflict proof on the original lines for each changed candidate. PC refer to Build only if the supported path cannot prove it. Confirm the exact build before VU v32 and Griffith v16 unchanged-output review. No self-qualification or stale replays.
+
+### Two targeted source referrals • prepared only
+
+#3693 confirms no source_proof_requests row for either course. COORD / UniScout first deduplicate existing returns and check retained date sources. No request ID, capture or spend claimed. If no applicable copy is available, these are the two requested Provider Firecrawl scopes for existing authority review. Each could address up to three empty date fields on one course. Zero course completions assumed.
+
+| Provider | CRICOS | Active start | Intake UUID |
+|---|---|---|---|
+| 00113B | 102805C | Trimester 1 • 2027-03-01 | 8eb79781-40d5-4a76-9fc0-95481186beb4 |
+| 00113B | 102805C | Trimester 2 • 2027-07-05 | b272c1fe-99e6-4591-a9ed-4f2b10dd0c31 |
+| 00113B | 102805C | Trimester 3 • 2027-11-01 | 1e4786c6-48c8-4514-8d58-5ddc23ef6c6a |
+| 00300K | 121279G | Semester 1 • 2027-03-01 | 18625420-45bb-46cf-b83c-208bf984ae70 |
+| 00300K | 121279G | Semester 2 • 2027-07-19 | 56146c9e-8da0-4d2e-a8fc-6803c8d35ad3 |
+| 00300K | 121279G | Summer Semester • 2027-11-15 | dc4b5502-f1cc-4d97-9276-9b16333c077a |
+
+- **Deakin 00113B** 006fc6a4-ce91-4e2f-b251-16fa46df8c74. Official 2027 international trimester application cut-offs by course and start. Course bfb55b04 lacks a clause, honours semester dates f3908e54 / 55c3ffb5 are not trimester proof. Check the already indexed study/key-dates role, never map teaching dates or domestic deadlines. Recheck #3689 protection.
+- **CDU 00300K** 01b6215a-f591-4f4b-96b9-81f5537350e2. Official international on-campus application close by semester including Summer. 89b95c39 gives contact guidance and stored Important Dates 5e6213fe / 16c8d1c5 shows navigation. Keep all six starts and blank deadlines. Return only a verified applicable date clause, exact evidence ID/hash and acceptance context per start.
+
+Continuing other assigned work. No activation, submission, batch, receipt or new delivery credit.
