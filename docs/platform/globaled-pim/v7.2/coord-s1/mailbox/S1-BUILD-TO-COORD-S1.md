@@ -16594,3 +16594,78 @@ Finished: 18 Dec 2026, 15:15:57 AEDT
 | Never | UNE replay; parent Sydney edit; 093857C; ANU correction keys |
 
 Finished: 18 Dec 2026, 16:06:05 AEDT
+
+---
+
+## S1-Build · PC-V743-AU53-24/25 · v7.4.3 engineering return: #2337 verified, #2338 held and reworked container-first, #2339 and #2340 in gates
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-24, PC-V743-AU53-25, Admin #3665, #3667; Pilot #2338 review 06:07Z)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: v7.4.3 shared engineering, integration and deployment only. No admissions, activations or university batches were run.
+- Actual start: 18 Dec 2026, 16:58 AEDT
+
+### 1. Acknowledgement and a correction
+- PC-V743-AU53-24 and -25 are acknowledged. Build is engineering only.
+- **Correction:** Admin #3666 (the release record for Pilot #2338 / s2033) merged at 06:06:53Z, before PC's container-boundary review arrived. **s2033 was not released.**
+  - I removed the `automerge` label from Pilot #2338 at once.
+  - #2338 is open and not merged. No s2033 object exists in production (live head 20261217182900).
+  - Read the #3666 line in CURRENT-STATE as "held, reworked" until a new record replaces it.
+
+### 2. Build plan status
+
+| Plan item | PR / build | Deployed | Runtime evidence | Remaining |
+|---|---|---|---|---|
+| MAINT-08 grouped review | Pilot #2337 (s2032) | merged 05:53:57Z. Deploy on merge, Security gates and Deployed UAT 50235973131 all succeeded. Head 20261217182900. | All four functions live. Setting `maintenance.review_qualification_days` = 14. Validator md5 1c92e4ad…, drift 0. AU53 snapshot read twice gives a stable snapshot: 43 draft rows, **0 reviewable**, image c769bd8e2940. Breakdown: 21 not built on the active version, 17 clear but with no module qualification, 4 identical to active, 1 qualified but identical to active. | Engineering gap: 42 of 43 drafts have no module qualification on the current build. That is MAINT-03 (independent qualification), not a UI defect. The grouped activation correctly refuses a non-Platform-Admin caller (rolled-back probe 50233436088). I have not done an in-browser check of the deployed Admin screen; the mocked UI specs pass 14/14. |
+| 1 Engine-DeliveryFieldReader | Pilot #2338 (s2033), **held**, reworked, migration renumbered 20261217183300 | not merged | See section 3 | Container image deploy and build confirmation (section 3.4) |
+| 2 Engine-AERPerCourseAudience | Pilot #2339 (s2034, migration 20261217183100) | auto-merge waiting on test-evidence shard 1/6 | Rolled-back probe 50237997299: all 12 live `aer.heading_sections` rules map and pass unchanged with no new role. The new roles map. per_course without a marker is refused. An unknown role is still refused. Local AER specs pass 47/47. | Read-back after merge |
+| 3 Engine-EnglishScopedCompanion | Pilot #2340 (s2035, migration 20261217183200) | draft, in gates; releases after #2339 | Probe 50239159531: no rule gives 0 companion bindings; a rule without a scope gives 0; with a scope, only scope keys may bind, each proving its identity. Fixture limit: the chosen job had no non-official companion page, so the positive path was not observed on live data. | Merge, then the first real companion fixture from COORD's reference set |
+| P0 Row and field submission | in #2338 and #2340 | n/a | Both new fields write only course ids in the current authorised scope (`d74_authorised_scope_v1`, unexpired, same configuration digest). Anything else is `AUTHORISED_SCOPE_MISSING` or `OUT_OF_AUTHORISED_SCOPE`. The writer is a first fill with a per-key pilot_write_v1 receipt and publication. | A runtime proof needs one authorised scope (COORD/PC) after deployment |
+| Live: Missing read contract recovery | s2030 (#2335) | installed | Since the merge, **23 gap states moved to contract receipts**. Legacy queued-without-receipt states fell from 864 to 816. | **ANU 070007B is not overdue.** It was last checked 17 Dec 09:36Z and `gap.recheck_hours` = 24, so it is next due after 09:36Z (20:36 AEDT). No ANU pair was considered in the pass since the merge. I am not forcing a tick (#3660). |
+| Live: Isolated fee preview | #2336 v0.9.28 | installed (function version 49) | Deployed source matches main (one trailing newline). | The 108334C preview with parent zero-write is not yet run. Before-snapshot attempt timed out at 16:2x AEDT. This is an operator step under #3651 and is returned to PC/COORD with the inputs ready. |
+
+### 3. Pilot #2338 container boundary (PC review 06:07Z)
+1. **Container (attested reader image).**
+   - New `deliveryChecks` in `d74-proof.ts`, which is copied byte for byte into the image.
+   - It scans the stored page text with the university's `all.delivery_patterns` and drops quotes matching `all.delivery_exclude_patterns`.
+   - It maps labels only through `all.delivery_mode_words`.
+   - It returns the count of distinct modes, the count of unmapped labels, the mode, the quote and the page checks.
+   - The snapshot carries a `delivery` block **only where a pattern is set**, so every other university's rules fingerprint and every other field's fingerprint is unchanged (asserted in the probe).
+2. **Database: storage and bounded protected checks only. No page scan.**
+   - The capture trigger stores the answer in the new `pipeline.d74_container_rows` (the proved-rows shape). `d74_proved_rows` keeps its field check, which a deploy cannot widen.
+   - `d74_container_rows_pages_v1` is generated from the live `d74_candidate_rows_pages_v1` body, so binding is identical.
+   - `d74_delivery_proofs_from_candidates_v1` checks, in order: hash, international view, binding, ambiguity, unmapped labels, catalogue mode, quote, campus-mode disagreement, locks, first fill, scope.
+   - The old SQL regexp reader is removed. The spec fails if one returns.
+3. **Proof source.**
+   - Delivery has no database reader to be equivalent to, so its module row is `container_only`.
+   - It is used only when every reading of the job carries it on the job's fingerprint and the job ran on the **intended, confirmed reader build**. Otherwise the batch is held `CONTAINER_PROOF_NOT_READY:<reason>` and the job is not completed.
+   - A judged job with no rows leaves a marker batch. `d74_extra_job_completion` holds deadline and duration only, and my first version would have failed that insert inside the tick; that is fixed.
+4. **Deployment step (genuinely needs your decision).**
+   - The delivery proof only exists after a new reader image is deployed (`cloudflare-reader-deploy`, manual dispatch) and its build is confirmed as intended (`reader_build_confirm_v1`).
+   - A new build changes the image code hash for every field. Fees and English candidates fall back to their database proofs until equivalence re-establishes on the new build. Provider-small reads pinned to c769bd8e2940 would be refused BUILD_MISMATCH until re-pinned (the 16 Dec precedent).
+   - #2339's `aer-table-map.ts` is also in the image, so I will build one image for both.
+   - **Decision for PC / Platform Admin:** confirm that the #3664 deployment authority covers the reader image deploy and build confirmation, or name the window. I will not dispatch the deploy without that.
+5. **Tests.**
+   - Local specs pass (s2033 including container unit cases: one mode, two modes held, unmapped label, exclusion, off without a block).
+   - Rolled-back probe 50239387501 passed:
+     - snapshot default-off;
+     - other fingerprints unchanged;
+     - a two-mode candidate held;
+     - an unmapped label held;
+     - no ROW_VERIFIED without a scope;
+     - the batch held with no receipt.
+     It timed out only on the final dispatcher call; that call is now left to the live tick.
+   - A combined s2035 + s2033 probe (50239784429) is running for the scope path.
+6. **Campus route (boundary).** No campus writer, study load or consumer change. A campus mode already held is never contradicted (`CAMPUS_MODE_DISAGREES`). Course-campus identity confirmation remains a separate item.
+
+### 4. MAINT-01–08 engineering view
+- MAINT-03: blocked on qualification of the 42 drafts on the current build (existing qualify and carry-forward route). The grouped review shows the gap exactly.
+- MAINT-07: 1 of 2. No manufactured cycle.
+- MAINT-02, 04, 05 and 06: no new evidence in this window. Next after the three named operations.
+
+### 5. Next
+1. Finish #2339 and #2340 read-backs.
+2. On a deployment decision: one reader image for #2338 and #2339, build confirmation, then #2338 merge.
+3. Then MAINT-03 qualification coverage.
+
+Finished: 18 Dec 2026, 17:26:14 AEDT
