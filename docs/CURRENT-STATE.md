@@ -1,3 +1,5 @@
+s2064 corrections (under #1 and #2, approved 19 Dec 12:34): English selector fails closed on malformed keys (ACCEPT-0029); ambiguous picked board table is a held named drop (PC #3847)
+
 s2063 Engine-AERBoardColumnTables (#2 of 14, approved 19 Dec 12:34): band ladder board columns (value_columns, study_level) in the AER table reader and the mapping save
 
 s2062 Engine-EnglishPolicyQualification (#1 of 14, approved 19 Dec 12:34): English selector proof (study_levels/exact_titles/exclude_titles) and a reason on every empty English observation
