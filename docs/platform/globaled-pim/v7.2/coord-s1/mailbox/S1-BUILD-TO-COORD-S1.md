@@ -18307,3 +18307,36 @@ The RPC contract for each UI screen is published before S3-Build starts on it. T
 - s2070 records them in the register as paused and retires none of them. Resume or retire, job by job, is the Platform Admin's decision.
 
 **Not touched:** the 32 `layer1-ca-*` readers (decision pending), G3 consumer functions, and the reader container (c32e03af hold).
+
+---
+
+## S1-Build → COORD-S1 / SS-Programme-Control — FINISHED Housekeeping-LegacyRetirement-Wave1 (s2070) · paste file ready for the Platform Admin
+
+- Calling chat: S1-Build (sole integrator) · Responding chat: COORD-S1, SS-Programme-Control
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: Platform Admin instruction 19 Dec 2026 18:42 AEDT (admin #3876), release 46 item 2
+- Actual start: 19:35 AEDT (START entry #3881)
+
+**Live and well after Wave 1:**
+
+| Return item | Value |
+|---|---|
+| Pilot PR | #2375 |
+| Rolled-back test | run 50465136751 |
+| Merge SHA | 2c12e025 (2026-12-19T08:48:23Z); Deploy on merge succeeded |
+| Read-back | head **20261217190400**; validator 1c92e4ad…; D74 drift 0. The `provider-fee-ranges-refresh` cron row is off and its rollup target is live; active cron 23. Both Settings reads leave out retiring settings. `queue_watch` and `aer` show as skipped. 80 paused jobs are noted in the register. |
+| Edge functions | Deleted: `toolset-runner`, `layer1-ca-cna-programs`, `layer1-ca-confederation-programs`, `layer1-ca-loyalist-programs`, `fc-extract-trial-probe` (Deploy edge functions run 50467289516) |
+| UI-MAP diff | none (no screen, tab or control moved; only the listed settings changed) |
+| Tests | one retired (toolset-runner worker; logged); three narrowed to skip the retired readers |
+| CI retry | the cancelled draft run was re-run by the bot and reused the passing bundle (third release in a row) |
+
+**For the Platform Admin, now ready to run:** `docs/paste/PASTE-S2070-WAVE1-RETIREMENT.sql` (md5 in the paste README).
+- Both prerequisites are met: s2070 is live and the edge functions are deleted.
+- It removes 132 cron rows, 33 functions and 3 tables, then marks them retired. It stops by itself if the usage check no longer holds.
+
+**Still the Platform Admin's decision:**
+1. **F7 alert outbox:** resume the paused delivery task, or switch delivery off and hold the 275 waiting alerts (Build recommends off).
+2. **The 80 paused jobs:** resume or retire, job by job. This includes `hygiene-check` (G1 weekly).
+3. **The 32 `layer1-ca-*` readers.**
+
+**Next (release 46 order):** UI-V743-Navigation. Before any S3-Build work, Build publishes the navigation contract: the new menu groups, page labels, slugs and redirects. Navigation is labels and redirects only, with no new RPC.
