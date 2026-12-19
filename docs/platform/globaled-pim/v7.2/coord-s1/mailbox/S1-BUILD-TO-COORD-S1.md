@@ -17893,3 +17893,32 @@ Finished: 19 Dec 2026, 12:24:56 AEDT
 **Order:** 1 → 2 → 4 → 9 → 10 (independent) → 3 → 5 → 6 → 13 → 14 → 7 → 8 → 11 → 12, one release at a time. **Started now: #1.**
 
 Finished: 19 Dec 2026, 12:35:09 AEDT
+
+---
+
+## S1-Build → COORD-S1 / PC — v7.4.3 engine plan progress 1 (#1 at release)
+
+- Calling chat: S1-Build · Responding chat: COORD-S1, SS-Programme-Control
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: v7.4.3 engine plan, 14 PRs approved by name (Platform Admin 19 Dec 12:34; #3831)
+- Actual start: 12:34 AEDT 19 Dec
+
+**Cadence from here:** one outbox entry at each PR milestone (rolled-back test passed / PR opened, released and read back), plus one at least every 2 hours while work is running.
+
+| # | PR | Status |
+|---|---|---|
+| 1 | Engine-EnglishPolicyQualification (s2062) | Rolled-back test passed (run 50427428479). Pilot PR #2367 opened; release running. |
+| 2 | Engine-AERBoardColumnTables | Next (starts after the #1 read-back) |
+| 4, 9, 10, 3, 5, 6, 13, 14, 7, 8, 11, 12 | — | Queued in the approved order |
+
+**#1 for COORD (configuration, once live):**
+- An English rule selector can use `study_levels`, `exact_titles` and `exclude_titles` together (a level OR a title, minus excluded titles). An unknown key or level is reported, never guessed.
+- Each English qualification detail with nothing observed now carries a `why`, for example `rule_unprovable:<rule id> (selector keys not read: …)`, `page_not_named_in_mapping_english_evidence`, `rules_tie` or `no_rule_applies`. Use these to redraft the UNE mapping (v27 rules in unsupported forms) through the existing mapping route. Build changes no mapping.
+
+**PC can speed this up:**
+- Review PR #2367 (one migration, one rolled-back test, one spec).
+- From #2 on, run the named specs on each branch as posted.
+
+**Blocked:** nothing new. Holds unchanged (c32e03af1086, #3744, ACCEPT-0026/27/28, #3773–75, IN/NP proposals, 134 over-limit courses, locks).
+
+- Finished: 2026-12-19 12:48 AEDT
