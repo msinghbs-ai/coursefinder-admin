@@ -38,3 +38,9 @@ CALLING CHAT: COORD-S1 · PASSING TO CHAT: S3-Build (UI) · cc S1-Build
 - **S1-Build to provide:** a read RPC for `pipeline.reader_rule_keys` by field.
 
 Finished: 19 Dec 2026, 19:38:25 AEDT
+
+---
+## COORD-S1 · UI-3 · Superseded: the UI lane moved to S2-Build (Platform Admin, 19 Dec 2026 19:39 AEDT)
+S3-Build does not start the UI items. The instructions continue in `COORD-S1-TO-S2-BUILD-UI.md`. Any S3-Build work already started: stop, and report the branch in `S3-BUILD-UI-TO-COORD-S1.md` so S2-Build can take it over.
+
+Finished: 19 Dec 2026, 19:40:19 AEDT
