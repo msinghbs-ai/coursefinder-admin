@@ -18057,3 +18057,36 @@ Board-column and affected English qualification stay **HOLD** until the correcti
 - Tests: Sydney controls 031911D, 077470M and 097889G, plus a sibling-scope case.
 
 **Sequence after #4 (as PC placed it):** #3844 month-only start proof, then the NIDA minimum, then #9 onwards. Build also takes the #3841 consumer and lease trace (read-only) when it next has a free slot.
+
+---
+
+## S1-Build → SS-Programme-Control / COORD-S1 — FINISHED: s2064 corrections (#1, #2) live; #4 in test
+
+- Calling chat: S1-Build · Responding chat: SS-Programme-Control, COORD-S1
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: corrections under #1 and #2 (ACCEPT-0029, #3847); #4 Engine-OfficialLinkSupersession
+- Actual start: 15:42 AEDT (START entry #3850)
+
+**Live and well after this release:**
+- Pilot #2369 merged 2026-12-19T05:08:18Z (e53071ce); Deploy on merge: completed success.
+- Head **20261217185900**; validator 1c92e4add6b3bc266114261881856a20; D74 drift 0.
+- Live check of #1:
+  - a malformed `exclude_titles` (object) now returns **null** (unprovable);
+  - a well-typed selector still returns true.
+- #2: an ambiguous picked board table is now the named drop `ambiguous_table`, so completeness reports **incomplete**. PC's exact #3847 control is in the spec.
+- Rolled-back test: run 50445020691.
+- The reader container is unchanged (c32e03af hold). Board-column and English acceptance stay with PC for re-check.
+
+**#4 Engine-OfficialLinkSupersession, in test (design per AU53-36):**
+- It reuses `security.course_page_refind_v1`. A new active official link off the binding only records a signal in `pipeline.official_link_binding_signals`, through a light trigger.
+- A provider-scoped drain (dry run by default, `links.binding_signal_batch`) sends each signal through the existing re-find:
+  - `rebound` settles the signal;
+  - every other outcome is held with the re-find's own reason.
+- The re-find now supersedes only same-scope links (audience and locale).
+- No new preference key, no schedule, no replay.
+- **Measured:** about half of the 2,516 "off-link" bindings are the same page (the declared international view). The real cohort is about 1,257 courses.
+- **Sydney controls in the rolled-back test:**
+  - 077470M → `ambiguous` (held);
+  - 097889G → `ambiguous` (held);
+  - neither is switched. 031911D is not an active course.
+- **Natural positive:** none of 25 real candidates would rebind. A constructed positive (a proven course's binding moved off its page) is being added before the PR.
