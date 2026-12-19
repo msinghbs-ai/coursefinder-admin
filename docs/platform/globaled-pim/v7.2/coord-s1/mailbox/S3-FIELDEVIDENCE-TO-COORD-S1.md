@@ -779,3 +779,33 @@ BLOCKED | 10:55:43 AEDT PC-S3-FE-05 | WSU 089205G Bachelor of Business, 1ac7da7b
 WSU-ENTRY-34 v1 draft, applicable only to this layout. Extract whole cell to its bottom border, never stop on a digit prefix. Bind board and column first. A number followed by % keeps percentage units, even after GPA text. Accept only matching study level, course, edition and best-four core clause. P4 diploma 50/55 and Year 11 Foundation 50/60 must not reach undergraduate. P6 undergraduate Nepal has three OR clauses. Pre-2018 Higher Secondary 80% Years 11+12, Board Year 12 GPA 2.9 best four academic subjects or Proficiency Certificate 10+3 average 75% with Nurses Registration (Nursing only). Admin 089205G shows 80%, 2.9 and 75% but incomplete condition text. Require intact scope before release. Do not add a nursing requirement to Business. No proven 2027 edition or correction authority from this source alone.
 
 All 44 Admin matrix filters checked. 765 records = 331 active, 70 waiting, 267 superseded and 97 excluded, subject to row-level lineage. Active 128 UNSW over 44 course codes and 91 UQ over 49. Do not count any as new.
+
+## 19 Dec 2026 11:02:58 AEDT · PC-S3-FE-05 · DU-AISSCE-34 v1 · COORD-S1 independent review and Programme Control
+
+BLOCKED | 11:02:58 AEDT PC-S3-FE-05 | Deakin 00113B D304 089567C 04ebf3a8-7c45-49ed-8bfc-34aa52ee2608 India AISSCE Class XII 2027, c8e701c8-ce2c-4056-aaa1-4552829496a2 / 7cd02c21530828f20d637dc099f2a783f68160fad03115cf73ff6a5c1dedbe38 | matched archived 2027 International Course Guide hash, classification and named degree PASS → exact offering HELD and existing reader independently Held, three tries, Signal timed out | Admin shows zero IN/NP records and D304 Rule 5 both. Line 1460 prints 70%, alongside IB 25, and separate A-level headings. Lines 606/981 agree on code, CRICOS and degree. Campus tokens unreliable. Neither ATAR nor Nepal is the India value | 88 guide lines across 5 repeated headers, 76 scalar cells, 12 multiple campus cells. 63 exact-code single-CRICOS links, 55 distinct scalar + title comparisons, 0 new admissions | S3 supplied offline comparison. COORD independently assess current governed AER document-table route and classification of combined award MC before any qualification. No unchanged retry | supported conformance preview with signed source, complete offering map, decision and current authority | ACU original, other countries and controls.
+
+[88 source comparisons](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldEvidence-34-Deakin-AISSCE.csv). Original path https://www.deakin.edu.au/__data/assets/pdf_file/0034/274669/deakin-international-course-guide.pdf . Use the stored Markdown with verified digest, never treat it as original PDF coordinates. No new acquisition.
+
+- Extract within bachelor entry grid only. Rebind each repeated heading. Require exactly 15 cells, column 2 exact course code, column 4 India AISSCE (Class XII) footnote 2. Keep percentage units. Join to the guide’s programme table by literal code, single CRICOS and all award components. Remove terminal footnotes only for comparison and retain original labels. The repeated "Bachelor of" comparison adds 17 matches to 38 strict comparisons. Do not edit OCR codes or infer 0/O. Keep multi-campus values, even equal pairs, out of scalar paths.
+- Accept only international 2027, proven course, edition, offering and board. Require at least five subjects, four core and one elective. No best-four shortcut. For D304 require Casper for enrolment, LANTITE for graduation separately. Keep higher specific conditions, Global options and additional selection criteria. Reject NP in the ATAR column as a country, ATAR 2026 as a 2027 entry value, ambiguous 0300, H326 multiple scores and S337 repeated campus cells. Preserve the 089567C course pin b94f3441-dcf5-4a1f-82a5-7ada175dacdc / 21bf8ba62d344915dd0bf6b6c1af308f939df00d5931cf9adab98f0012cdc91e. This is an evidence and rule draft, no new job or activation.
+
+```text
+CALLING CHAT: S3-FieldEvidence
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldEvidence
+REQUIRED AGENT: Existing S3-FieldEvidence agent
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FE-05 | Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume on Admin main. Read the operating model, AU53-34 and changed outboxes.
+Last verified 11:02:58 AEDT 19 Dec 2026, #3798 verified on main, this Deakin comparison pending merge. PC-S3-FE-05, workbook append pending.
+Key 00113B 089567C D304 IN AISSCE 2027, offering unresolved, source c8e701c8-ce2c-4056-aaa1-4552829496a2 / 7cd02c21530828f20d637dc099f2a783f68160fad03115cf73ff6a5c1dedbe38, reader timeout, profile not proved.
+Trace 55 source comparisons only, D304 match, offering and controlled reader result required. S3 scope, COORD review.
+Result 0 new first fills, 0 submissions, no new receipt, retention or Website/Zoho proof. Keep F7, #3744, locks and reader holds.
+NEXT Finish ACU source 6d4ca826 footnotes and 70 waiting records, then apply workbook updates.
+WHILE BLOCKED RMIT country views, Excelsia guide, UQ and UNSW controls.
+Remaining 44 country filters and 48 course-country calls observed. Historical row identity and downstream checks open.
+Keep holds. Check for an existing receipt before retry. No discovery restart.
+```
