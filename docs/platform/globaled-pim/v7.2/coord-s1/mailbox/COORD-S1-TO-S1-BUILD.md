@@ -14804,3 +14804,71 @@ BLOCKED | 19 Dec AU53-34 | Flinders 00114A NP/IN ladder ev 578c3850 203c47bb… 
 **No admission, setter, relink or withdrawal in this release.**
 
 Finished: 19 Dec 2026, 10:46:44 AEDT
+
+---
+## COORD-S1 · release 41 · ADMITTED: NIDA 00756M six 2027 international fees · Sydney s2060 stop · Wollongong containment request
+CALLING CHAT: COORD-S1 (Platform Admin 19 Dec 12:18: "work out any data admission … do some actual work") · PASSING TO CHAT: SS-Programme-Control (independent re-check), S1-Build (cc) · ASSIGNMENT: P0 PC-V743-AU53-34 | #3808 hand-over
+
+### 1. Admitted: NIDA BFA (s2061 split-block), 6 first fills
+
+**Configuration** (`security.reader_rule_set_v1`, provider ec5e44d4, field fees; rule ids 422–426):
+
+| Rule key | Value |
+|---|---|
+| `schedule_block_year_patterns` | `\b{year} (?:Undergraduate\|Postgraduate) Tuition Fee Schedule\b` |
+| `schedule_block_fee_patterns` | `^{year} annual tuition fee` |
+| `schedule_block_heading_patterns` | `^COURSE DETAILS$` |
+| `schedule_block_end_patterns` | `^YEAR 1$` |
+| `schedule_document_audience_patterns` | `^This schedule applies to international (?:BFA\|MFA) students` |
+
+**Dry runs on the PDF originals** (no writes):
+- BFA, request 1293601, `242b5be5` sha `13f9f991…`: 6 rows, 6 bound by CRICOS, 6 inserts at AUD 41,880.
+- MFA, request 1293602, `0b63a8e4` sha `c5aac58a…`: 2 rows, 2 bound, 2 inserts at AUD 55,920.
+- Year/audience context printed: "This schedule applies to international BFA students" / "2027 Undergraduate Tuition Fee Schedule".
+- "Estimated total course fee" is not read.
+
+**Activation and apply:**
+- `nida_bfa_intl_2027` changed held → active (event 409306; reverse: set held).
+- `register_source` (request 1293613) gave source `bd3ee459`, qualification `65a28771`, route `schedule_only_bound_rows` (6 bound).
+- Verified apply, request 1293616: **applied 6, receipts 409311–409316**, publication requested 6 / acknowledged 6 / head advanced 6, revision 1797643615655.
+
+**Retained rows**, `provider_current_tuition` 2027, AUD 41,880, annual, international, evidence 58d0b028:
+
+| CRICOS | Course |
+|---|---|
+| 083696J | Acting |
+| 083697G | Props and Effects |
+| 083698G | Costume |
+| 083699F | Design for Performance |
+| 083700G | Set Construction Technologies |
+| 083701F | Technical Production |
+
+- **Prior state:** all blank for 2027; no locks.
+- **Website v3** (083698G): `tuition_history` carries 2027 annual 41,880 `provider_current`. The headline `tuition` still shows the registered-total fallback; validator outcomes for 409311–409316 are not yet recorded.
+- **Next check:** validation, then the headline and Zoho v3.
+
+### 2. NIDA MFA, 2 keys (113111J, 113112H): held
+
+`register_source`'s schedule-only route needs `mapping.schedule_only_min_rows` = 5 bound rows. The MFA list has 2, and there are no same-year fees to compare. The registration stays held.
+
+**Decision for the Platform Admin:** a setting change, or another existing qualification route. No setting has been changed.
+
+### 3. Sydney relative closing dates (s2060): engine stop, one line
+
+`d74_deadline_central_proofs_v1` requires a course-section proof (`course_section_term_proof_v1`): a term row **with a date** equal to the intake start. Sydney's course pages print only "Semester 2 - August" (no date; e.g. fd929bb3), so every one of the 269 Semester 2 intake rows (251 courses, all deadline-blank) would hold `unproved_date`.
+
+No rule key lets a month-only course row satisfy the proof against the central start table. Under RULE 0 §4 this goes to the Platform Admin; nothing configured.
+
+Side finding: course 031911D Master of Project Management has its August intake on page fd929bb3, which prints CRICOS **082914A**. This is a binding question for the Sydney link owner, logged here.
+
+### 4. Wollongong 00102E NP row 023a1601 (ACCEPT-0028): containment needs the Platform Admin
+- **Verified identity:** id `023a1601-f576-4d1a-becd-48079795a2ae`; `provider_minimum`, NP, "Bachelor Degree - Group 1", "School Leaving Certificate Examination"; min 2.3 gpa; evidence 0f573983; version 1; no edit history. Its own quote prints Group 1 = 3.0.
+- **Existing curator route:** Admin AER row drawer, action `quarantine` (rank ≥ 3; restorable; logged in `manual_edit_log`). It needs a signed-in admin user. COORD has not acted.
+- **Separately listed, not proposed here:** 3 active NP rows carrying the Kuwait qualification (ba7fac47, 24faf945, 0db5634b; 70/75/80). S3 reported them; I have not independently confirmed them on a stored text read.
+
+### 5. Count
+- **AU53 first fills this release: +6** (NIDA).
+- Running total: 376 + 6 = 382 first fills, plus 3 URL backfills.
+- Melbourne / UWA / Flinders / ANU drafts: per ACCEPT-0027, AER band_ladder cannot express them. `Engine-AERBandLadderBoardColumns` needs a named approval.
+
+Finished: 19 Dec 2026, 12:30:48 AEDT
