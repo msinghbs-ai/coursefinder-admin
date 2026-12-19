@@ -1,0 +1,506 @@
+{
+  "assignment": "UNTETHER-01 / COORD-S1 release 59 / PC-S3-FE-05",
+  "stage": "1 • source and draft only",
+  "reviewer": "COORD-S1",
+  "field": "deadline",
+  "year": 2027,
+  "checked": "20 Dec 2026 AEDT",
+  "baseline": {
+    "admin": "1d1a44382702b771fc3cc5ce227907441ecf6ff8",
+    "audit": "docs/platform/globaled-pim/v7.2/coord-s1/2026-12-19/UNIADMIT-GO8-ONE-SHORT-AUDIT-20261220.csv",
+    "register": "docs/platform/globaled-pim/v7.2/coord-s1/2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v3.csv",
+    "related": "docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md at b44831d70a2c8b26a0b58dd800fe19236e86dec4 • release 59",
+    "pilot_ref": "e48778443ec40067afe5eddf548bc93d525d9ea9",
+    "inspected": [
+      "supabase/migrations/20261217185500_cf247_s2060_relative_closing_date.sql",
+      "supabase/migrations/20261217181600_cf247_s2018_central_term_config_first.sql"
+    ],
+    "method": "Audit matched by provider, deadline, CRICOS and UUID. Counts refer to 20 Dec one-short keys, not a live remeasurement. Blank or false latest proof is not a pass. No assignment of a deadline by provider alone."
+  },
+  "controls": [
+    "Draft fragments only. Do not import, activate or replace active arrays. Exact URL anchors tested against the reviewed sources, changed audience and extra suffix. Run against the stored representation before review.",
+    "One signed provider artifact at a time. Central proof uses the latest matching eligible page, not a union. Require original file, full hash, same-hash page_text_v1 and current approved mapping. No manual rewriting of source rows.",
+    "Preserve intakes.course_section_layout and intakes.period_aliases pending signed course examples. Prove the course section boundaries, CRICOS, start, offering, current international route, level and one unambiguous term. Keep manual locks, conflicts, programme exceptions and past-date checks.",
+    "No D74 preview run by this lane. COORD reviews only an exact dated, quoted AUTHORISED_SCOPE_MISSING proof for the given course and intake after source and layout checks. No active change, scope request or new admission."
+  ],
+  "sources": [
+    {
+      "provider": "The University of Queensland",
+      "id": "e55396d2-869a-46ef-9d17-841c7eab1313",
+      "cricos": "00025B",
+      "owner": "S3-FieldEvidence",
+      "audit": {
+        "keys": 271,
+        "distinct_id": 271,
+        "states": {
+          "not_on_page": 271
+        },
+        "proofs": {
+          "": 271
+        },
+        "signed_reads_nonzero": 262
+      },
+      "prior_v3_only": "v23 md5 6aed94eb3694",
+      "active_digest_confirmed": false,
+      "prior_rules": "Inherited in v3. Do not reuse the date of enrolment or fee due date.",
+      "workbench": "Pilot Admin 2.17.0 • Reader workbench 1.3 • Key dates (intakes) • 04:48 AEDT. Two URLs submitted once, pending 5 to 6 to 7. Preview displays only the first eight links. No exact artifact ID, SHA-256 or completed capture confirmed. Intake-evidence-only provider lookup showed 0. Broader path lookup timed out 23YW6B. Reconcile before any retry.",
+      "rules": [
+        {
+          "term": "Semester 1",
+          "day": 30,
+          "month": 11,
+          "offset_years": -1,
+          "comparison_only": "2026-11-30",
+          "hold": "past"
+        },
+        {
+          "term": "Semester 2",
+          "day": 31,
+          "month": 5,
+          "offset_years": 0,
+          "comparison_only": "2027-05-31",
+          "hold": "require verified standard start and applicability"
+        }
+      ],
+      "alternative_drafts": [
+        {
+          "url": "https://study.uq.edu.au/admissions/undergraduate/submit-your-application?studentType=international",
+          "scope": "International undergraduate, direct route from overseas schooling, exclude QTAC, Australian Year 12 and local IB pathways",
+          "anchor": "Step 4 / Closing dates",
+          "observed_clause_pairs": 2,
+          "intakes": {
+            "central_term_pages": [
+              "^https://study[.]uq[.]edu[.]au/admissions/undergraduate/submit-your-application[?]studentType=international$"
+            ],
+            "central_term_layout": [
+              "audience_line=## Your senior schooling is from outside Australia",
+              "relative_term=Semester 1:|Semester 1",
+              "relative_term=Semester 2:|Semester 2",
+              "relative_offset=of the previous year|-1",
+              "relative_offset=of the same year.|0",
+              "stop=###### UQ College courses",
+              "deny=QTAC"
+            ],
+            "date_formats": [
+              "FMDD FMMonth YYYY"
+            ]
+          }
+        },
+        {
+          "url": "https://study.uq.edu.au/admissions/postgraduate-coursework/submit-your-application?studentType=international",
+          "scope": "International postgraduate coursework, direct route excluding Doctor of Medicine and programme exceptions",
+          "anchor": "Step 4 / Closing dates",
+          "observed_clause_pairs": 1,
+          "intakes": {
+            "central_term_pages": [
+              "^https://study[.]uq[.]edu[.]au/admissions/postgraduate-coursework/submit-your-application[?]studentType=international$"
+            ],
+            "central_term_layout": [
+              "audience_line=Ready to apply? You need to apply online directly to UQ.",
+              "relative_term=Semester 1:|Semester 1",
+              "relative_term=Semester 2:|Semester 2",
+              "relative_offset=of the previous year|-1",
+              "relative_offset=of the same year.|0",
+              "stop=#### UQ College courses",
+              "deny=QTAC"
+            ],
+            "date_formats": [
+              "FMDD FMMonth YYYY"
+            ]
+          }
+        }
+      ],
+      "missing_roles": [
+        "start_heading deliberately omitted. No dated start table with year on either application page. Recheck bullet prefixes and stop line on stored text.",
+        "include_level deliberately empty. No automatic coverage of research, honours, College, special entry or nonstandard starts. Audience markers require the exact international URL and panel. Never activate both variants as one profile."
+      ],
+      "cross_checks": [
+        {
+          "url": "https://study.uq.edu.au/sites/default/files/2023-05/international-guide-undergraduate-postgraduate.pdf",
+          "location": "International UQ Guide 2027, PDF pages 3 and 34",
+          "facts": "Standard starts 22 February and 26 July 2027. Application dates agree. Month, date and event are separate calendar columns. No same-layout term and date row. Do not splice into HTML evidence."
+        },
+        {
+          "url": "https://study.uq.edu.au/university-life/getting-prepared-to-come-to-australia/important-dates-international-students",
+          "facts": "19 February 2027 is enrolment, 22 February classes start. Neither is an application deadline."
+        }
+      ],
+      "course_controls": {
+        "file": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FieldEvidence-32-UQ-56.csv",
+        "join": 56,
+        "outside_prior_screen": 215,
+        "disposition": "All 56 DO_NOT_RESUBMIT retained. First-review controls only, no clearance.",
+        "groups": [
+          {
+            "label": "Direct only • QTAC split required",
+            "course_codes": [
+              "001942A",
+              "001944K",
+              "001952K",
+              "025992D",
+              "027273G",
+              "087888B",
+              "088347A",
+              "088349K",
+              "096363A",
+              "098328K",
+              "098334A",
+              "098335M",
+              "103155B",
+              "113791B",
+              "113796H"
+            ]
+          },
+          {
+            "label": "Direct • review when supported",
+            "course_codes": [
+              "030134D",
+              "034026J",
+              "048758B",
+              "049209A",
+              "077438M",
+              "079378B",
+              "082602F",
+              "093732E",
+              "108885E"
+            ]
+          },
+          {
+            "label": "No S2 clause despite S2 start",
+            "course_codes": [
+              "037367G",
+              "094110E",
+              "121169B"
+            ]
+          },
+          {
+            "label": "UNVERIFIED • Admin says saved file no longer held",
+            "course_codes": [
+              "058542B"
+            ]
+          },
+          {
+            "label": "S1 only, past",
+            "course_codes": [
+              "062633J",
+              "070284C",
+              "081757F",
+              "082621C",
+              "082623A",
+              "082624M",
+              "082963C",
+              "085539F",
+              "092442A",
+              "116545C",
+              "116547A"
+            ]
+          },
+          {
+            "label": "Honours hold",
+            "course_codes": [
+              "079390F",
+              "080725M",
+              "080734K",
+              "081749F",
+              "081754J",
+              "082962D",
+              "084716B",
+              "092447G",
+              "094108K",
+              "094109J",
+              "102784C",
+              "113792A"
+            ]
+          },
+          {
+            "label": "Nonstandard June start • course-only exception",
+            "course_codes": [
+              "082609K",
+              "114237J"
+            ]
+          },
+          {
+            "label": "No matching S2 start",
+            "course_codes": [
+              "098330E",
+              "103154C",
+              "103165M"
+            ]
+          }
+        ],
+        "review": [
+          {
+            "code": "030134D",
+            "uuid": "b704bb80-776a-4f84-bf1e-899087edb9d8",
+            "course_evidence": "df7dd69d-d4ae-46d4-a304-72093153bc03",
+            "sha256": "7ffc320d501493e10f147801c13d7f5f2de36815452f753053eec5354b35fdf1",
+            "site": "External, Gatton",
+            "s2_start": "2027-07-26",
+            "expected_only": "2027-05-31"
+          },
+          {
+            "code": "034026J",
+            "uuid": "e7ff720d-b047-4665-89da-7c83ce3ac3f6",
+            "course_evidence": "53e1264e-b109-4aa0-8ca4-9c8130b01534",
+            "sha256": "a1a2571a65a7347bc23441df463a152d0c54781a38f464e62d8192ba21eb3aa5",
+            "site": "St Lucia",
+            "s2_start": "2027-07-26",
+            "expected_only": "2027-05-31"
+          },
+          {
+            "code": "048758B",
+            "uuid": "ee977427-844b-4bc7-a47f-46d65f1b88ce",
+            "course_evidence": "c841093c-832f-4b81-b47f-99506ebda95c",
+            "sha256": "4a94e270c9bbebfc27ca1c9c788f6f1748dbb912666f91e152f72c3695165747",
+            "site": "St Lucia",
+            "s2_start": "2027-07-26",
+            "expected_only": "2027-05-31"
+          },
+          {
+            "code": "049209A",
+            "uuid": "b53fbf41-0d16-4ffa-ab8b-0b461057332c",
+            "course_evidence": "e5d44bd9-651e-482a-8126-0d8baae2e4f1",
+            "sha256": "cb787b0a5ea3a1f77e058ac1ef1fe46679f2446d9b12591bce26db48ab4a06dd",
+            "site": "St Lucia",
+            "s2_start": "2027-07-26",
+            "expected_only": "2027-05-31"
+          },
+          {
+            "code": "077438M",
+            "uuid": "db0c570e-6545-49f0-90fa-816ef49e2ef3",
+            "course_evidence": "6e996065-c606-4531-8d45-ca7de6985029",
+            "sha256": "29083d33493042e83d743b7ac34231c8456d85e3c92e52d1e35d04bbcccce97d",
+            "site": "St Lucia",
+            "s2_start": "2027-07-26",
+            "expected_only": "2027-05-31"
+          },
+          {
+            "code": "079378B",
+            "uuid": "ea8dddc2-6ea1-47e1-ba8a-13b3a98d7efa",
+            "course_evidence": "21ad12f6-6b81-45e0-9f41-a936681e1126",
+            "sha256": "81ec30b871703674daa179c27503fff671fd851ccafa665d203099b0530cb102",
+            "site": "St Lucia",
+            "s2_start": "2027-07-26",
+            "expected_only": "2027-05-31"
+          },
+          {
+            "code": "082602F",
+            "uuid": "f5446c66-28cc-466c-8730-203b6973a8d2",
+            "course_evidence": "b793bf41-7adc-45a0-af43-d287517d01c0",
+            "sha256": "f277f4246010ed2d1ef2d73fb03a2f081a6e06ab20253b5de95d6dbe0455578b",
+            "site": "St Lucia",
+            "s2_start": "2027-07-26",
+            "expected_only": "2027-05-31"
+          },
+          {
+            "code": "093732E",
+            "uuid": "fd54cd36-2c16-4ec8-8793-f64aa8848d51",
+            "course_evidence": "563caebf-dc38-455f-a208-1d6d0d4faca0",
+            "sha256": "b304ffdf714102a3cdbb9a32150577d94837f1a70a112917643d15e6bc807fef",
+            "site": "St Lucia",
+            "s2_start": "2027-07-26",
+            "expected_only": "2027-05-31"
+          },
+          {
+            "code": "108885E",
+            "uuid": "d41f6ebe-c8f3-427d-95bf-acdd4a7e180c",
+            "course_evidence": "a0501699-f089-4788-83ec-499746866878",
+            "sha256": "3af3c34ae14bbda74ad725fb9aa191955a954d2cd66bc8bc2ca4fc3eebb8f474",
+            "site": "St Lucia",
+            "s2_start": "2027-07-26",
+            "expected_only": "2027-05-31"
+          }
+        ],
+        "negative": "Do not replace the June starts for 082609K or 114237J with a July start or a May closing date. Require campus check for 030134D. 058542B lacks verified bytes."
+      },
+      "decision": "Hold. Relative closing phrases corroborated, same-page start binding unproved."
+    },
+    {
+      "provider": "UNSW Sydney",
+      "id": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+      "cricos": "00098G",
+      "owner": "S3-FieldEvidence",
+      "audit": {
+        "keys": 152,
+        "distinct_id": 152,
+        "states": {
+          "not_on_page": 152
+        },
+        "proofs": {
+          "": 152
+        },
+        "signed_reads_nonzero": 145
+      },
+      "prior_v3_only": "v14 md5 46c351741343",
+      "active_digest_confirmed": false,
+      "prior_rules": "v3 calendar_year_heading_patterns #266, period_aliases #249 and year_sources #303. Prior 143 deadline keys superseded by audit count, no extrapolation.",
+      "url": "https://www.unsw.edu.au/study/international-students/admissions-info",
+      "scope": "UNSW Sydney international undergraduate and postgraduate coursework, standard calendar only. Rolling offers do not remove the application cut-offs.",
+      "evidence": {
+        "id": "497fcf84-7ae1-45c5-bc7d-b10686b65abf",
+        "sha256": "881bda9c1e7cf75d645c67617b958c1b0800b698a6b01c5403827cbe1c1c7b31",
+        "storage": "layer2/AU/intake-evidence/22657140-1cb0-4fa7-91df-90518ea8b35b/881bda9c1e7cf75d645c67617b958c1b0800b698a6b01c5403827cbe1c1c7b31.md.gz",
+        "captured_admin_display": "2 Dec 2026 15:57",
+        "kind": "intake_evidence_page",
+        "verification": "Pilot Admin v2.17.0 • Saved copies • full hash returned one record. Checked authority URL, storage path, checksum, evidence ID and saved Markdown. File stored, no reading rule or job shown. No confirmed page_text_v1 proof.",
+        "registration": "1.3 Attach submitted once. Refresh timeout TZ5B5Q and five pending on reselect. Exact new attachment status unknown. Use the existing stored copy, do not repeat."
+      },
+      "rows": [
+        {
+          "term": "Term 1",
+          "start": "2027-02-15",
+          "offshore": "2026-11-15",
+          "onshore": "2027-01-14"
+        },
+        {
+          "term": "Term 2",
+          "start": "2027-05-31",
+          "offshore": "2027-02-25",
+          "onshore": "2027-04-29"
+        },
+        {
+          "term": "Term 3",
+          "start": "2027-09-13",
+          "offshore": "2027-06-10",
+          "onshore": "2027-08-12"
+        }
+      ],
+      "offline_checks": "Three starts and all six application cells match the current official table and the stored Markdown. Printed weekday checked for each, both dates precede the start in every block. All three date pairs differ. Term 1 offshore is already past. No generic date survives.",
+      "drafts": [
+        {
+          "intakes": {
+            "central_term_pages": [
+              "^https://www[.]unsw[.]edu[.]au/study/international-students/admissions-info$"
+            ],
+            "central_term_layout": [
+              "block_heading=- {term} {year} application and offer key dates",
+              "term=Term 1",
+              "line_order=label_date",
+              "separator=|",
+              "deadline_label=Application closing date",
+              "start_label=Term start"
+            ],
+            "date_formats": [
+              "FMDay, FMDD FMMonth YYYY"
+            ]
+          }
+        },
+        {
+          "intakes": {
+            "central_term_pages": [
+              "^https://www[.]unsw[.]edu[.]au/study/international-students/admissions-info$"
+            ],
+            "central_term_layout": [
+              "block_heading=- **{term} {year} application and offer key dates**",
+              "term=Term 2",
+              "term=Term 3",
+              "line_order=label_date",
+              "separator=|",
+              "deadline_label=Application closing date",
+              "start_label=Term start"
+            ],
+            "date_formats": [
+              "FMDay, FMDD FMMonth YYYY"
+            ]
+          }
+        }
+      ],
+      "decision": "Hold both alternatives. One block_heading per layout. The raw pipe split produces five cells on the closing row and four on the shared start, including outside empty cells. Even stripped, closing has three cells. Existing two-cell match cannot select the proven audience. Keep the existing source unchanged.",
+      "acceptance": [
+        "Require a uniquely proved Offshore or Onshore applicant category and matching printed 2027 start, course and term. Do not choose by date order, visa guess, location of campus or an international flag alone.",
+        "No offer, documents, programme change, orientation, acceptance, commencement or census date as deadline. Exclude medicine, exceptions, closed cohorts, UAC and alternative calendars pending specific evidence.",
+        "Domestic applicant portal dates are negative controls only. https://www.unsw.edu.au/study/how-to-apply/application-deadline-dates"
+      ]
+    },
+    {
+      "provider": "Monash University",
+      "id": "543b87b8-f0dd-4bc7-80d6-76252cfaabec",
+      "cricos": "00008C",
+      "owner": "S3-FieldConfig",
+      "audit": {
+        "keys": 208,
+        "distinct_id": 208,
+        "states": {
+          "not_on_page": 207,
+          "page_found": 1
+        },
+        "proofs": {
+          "": 207,
+          "false": 1
+        },
+        "signed_reads_nonzero": 204
+      },
+      "prior_v3_only": "v26 md5 25716b7022d9",
+      "active_digest_confirmed": false,
+      "status": "S3-FieldConfig owner evidence corroborated only. No second claim or workbook write.",
+      "outcome": "absent on the page",
+      "scope": "Fixed international term deadline only. Year-round applications, with course and route exceptions.",
+      "review": [
+        {
+          "url": "https://www.monash.edu/admissions/apply/international-ug",
+          "anchor": "Non-year 12 applicants",
+          "finding": "Applications accepted year-round. Teaching months excluded. Exclude Year 12, VTAC, IB and course-specific processes."
+        },
+        {
+          "url": "https://www.monash.edu/admissions/apply/international-pg",
+          "anchor": "Application dates",
+          "finding": "General year-round applications. Faculty dates vary. Do not convert general opening months or approximate dates into closing dates."
+        }
+      ],
+      "protected": "Keep 102761K / 44f4da29-f5ac-4bf5-973e-e29ff05ddb80 page_found distinct. No blanket course absence.",
+      "route": "Existing signed reader/validator only. No production absence receipt confirmed."
+    },
+    {
+      "provider": "Adelaide University",
+      "id": "de2201a1-69ee-40ff-b6aa-0e54e535e6c0",
+      "cricos": "04249J",
+      "owner": "S3-FieldConfig",
+      "audit": {
+        "keys": 155,
+        "distinct_id": 155,
+        "states": {
+          "not_on_page": 155
+        },
+        "proofs": {
+          "": 153,
+          "false": 2
+        },
+        "signed_reads_nonzero": 150
+      },
+      "prior_v3_only": "v19 md5 6dc02538675c",
+      "active_digest_confirmed": false,
+      "status": "S3-FieldConfig owner evidence corroborated only. No second claim or workbook write.",
+      "scope": "No common deadline on these pages. Degree-specific route. Rolling admission not established.",
+      "review": [
+        {
+          "url": "https://adelaide.edu.au/study/international-students/how-to-apply/",
+          "anchor": "Step 5 / Check key dates",
+          "finding": "Check the chosen degree."
+        },
+        {
+          "url": "https://adelaide.edu.au/study/international-students/how-to-apply/apply-now/",
+          "anchor": "Closing date for the chosen degree",
+          "finding": "Deadlines may differ between degrees."
+        },
+        {
+          "url": "https://adelaide.edu.au/study/degrees/master-of-counselling-and-psychotherapy/int/",
+          "anchor": "International applicant rounds",
+          "finding": "14 August and 16 October 2026. Past rounds for this programme only, not standard term dates."
+        }
+      ],
+      "route": "Keep degree-level checks open. Exclude legacy 00123M, online-only calendars and domestic dates. No provider-wide absence or live change."
+    }
+  ],
+  "workbook": [
+    "UQ 2027 A451:L452",
+    "UNSW 2027 A420:L420"
+  ],
+  "result": {
+    "owned_keys": 423,
+    "other_owner_keys": 363,
+    "new_admissions": 0,
+    "verified_live_absence_changes": 0,
+    "new_scopes": 0,
+    "live_rule_edits": 0
+  }
+}
