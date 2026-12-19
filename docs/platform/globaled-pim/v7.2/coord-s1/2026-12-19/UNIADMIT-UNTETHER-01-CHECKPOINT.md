@@ -48,3 +48,69 @@ The v3 numeric eligible groups were Newcastle C1 131 deadlines and Sydney fees 2
 - Decision: continue all exact keys independently as they become eligible; never make cutover a prerequisite or block siblings. Retain the earlier checkpoint and no new engine request during UNTETHER-01. No new background job, and existing active tick unchanged.
 
 Return to COORD-S1/PC via this checkpoint only; no new PR for unchanged results and no duplicate admission. RM0 engagement ENG-UNIADMIT-20261219-UNTETHER01-AU53-BULK, 15 minutes minimum (human time only).
+
+## Go8 priority sweep · 20 Dec 2026, around 03:00 AEDT
+**Platform Admin → UniAdmit, UNTETHER-01 / RM0:** confirm and close Go8 gaps; interpret top eight as Adelaide University, ANU, Monash, Melbourne, UQ, Sydney, UWA and UNSW (exact provider CRICOS codes in table). Read release 53 and 54 on current Admin main 4e2aee792cc33a021b0085a97822197b799783d1. Gate A HOLD, no fenced switch; release 54 approves C3 slice 1 (Engine-FeeFirstSourcePublication), **not** an admission or activation authority. Existing controls only, no new capture/spend or replay. No pending new independently qualified exact scope was established in latest COORD, PC, Build, S3-FieldConfig and S3-FieldEvidence records.
+
+### Ten-field target register, 18 Dec v3 (historical ranking)
+| Provider CRICOS | Active courses | Links | Description | Intakes | Deadlines | Target fee | English | AER | Delivery | Duration | Campus | Raw missing | One short |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Sydney 00026A | 649 | 226 | 416 | 273 | 648 | 329 | 34 | 364 | 272 | 0 | 0 | 2,562 | 178 |
+| UNSW 00098G | 648 | 181 | 323 | 183 | 648 | 352 | 229 | 321 | 182 | 0 | 0 | 2,419 | 143 |
+| Adelaide 04249J | 499 | 242 | 319 | 243 | 499 | 282 | 24 | 274 | 243 | 0 | 0 | 2,126 | 155 |
+| Monash 00008C | 537 | 135 | 218 | 202 | 533 | 209 | 14 | 249 | 161 | 0 | 0 | 1,721 | 208 |
+| Melbourne 00116K | 440 | 78 | 175 | 254 | 381 | 95 | 127 | 408 | 57 | 0 | 0 | 1,575 | 59 |
+| UWA 00126G | 334 | 25 | 130 | 80 | 333 | 82 | 68 | 164 | 55 | 0 | 0 | 937 | 141 |
+| UQ 00025B | 386 | 32 | 80 | 49 | 386 | 70 | 12 | 79 | 54 | 0 | 0 | 762 | 271 |
+| ANU 00120C | 377 | 38 | 105 | 50 | 377 | 33 | 17 | 70 | 24 | 0 | 0 | 714 | 235 |
+| Total | 3,870 | 957 | 1,766 | 1,334 | 3,805 | 1,452 | 525 | 1,929 | 1,048 | 0 | 0 | 12,816 | 1,390 |
+
+These are all 80 v3 rows, not the latest canonical values. One-short by field: 1,341 deadlines, 47 AER, 2 descriptions. Prioritise validated one-short keys when current authority and proof exist. v3 classes: 44 missing evidence (9,691 raw), 18 already retained (476 raw), 11 missing generic operation (1,881), 1 not applicable (105 raw), 3 protected hold (257), 3 configuration change (406). Class summaries are not individual eligibility verdicts.
+
+### Signed Admin v2.17.0, Coverage & completeness → Pipeline & field ETA → By university
+All eight selected with matching provider names and active counts, 112 displayed provider × API-field rows (14 fields). Oldest part 19 Dec 19:16 AEDT for each, checked around 03:00 on 20 Dec; top-level daily snapshot built 02:50; not a fresh whole-catalogue read. Counts below preserve the UI categories, not individual receipt qualification. Fee basis and amount duplicate positions, locality and city overlap, scholarships course-coverage flags are not award detail quality. Same denominator as v3, different fields/year definitions.
+
+| Provider | Admitted positions | Trying | Needs source | Provider-not-published | Trying + needs source |
+|---|---:|---:|---:|---:|---:|
+| UNSW | 5,923 | 812 | 1,607 | 730 | 2,419 |
+| Adelaide | 4,376 | 216 | 1,813 | 581 | 2,029 |
+| Sydney | 7,012 | 735 | 768 | 571 | 1,503 |
+| Monash | 5,438 | 526 | 961 | 593 | 1,487 |
+| UQ | 4,007 | 404 | 846 | 147 | 1,250 |
+| Melbourne | 4,591 | 473 | 199 | 897 | 672 |
+| ANU | 4,618 | 463 | 16 | 181 | 479 |
+| UWA | 3,710 | 247 | 113 | 606 | 360 |
+| Total | 39,675 | 3,876 | 6,323 | 4,306 | 10,199 |
+
+All 54,180 positions accounted for; zero Wave 2 in this specific view. Provider-not-published is the UI label, not independently confirmed absence; do not treat these as zero gaps or invent values. No all-eight fully complete claim. No fee-year or India/Nepal AER detail or both-consumer parity inferred from nonblank API fields.
+
+| API field | Admitted | Trying | Needs source | Not possible in snapshot |
+|---|---:|---:|---:|---:|
+| Application deadlines | 67 | 1,818 | 593 | 1,392 |
+| Academic entry | 1,941 | 273 | 590 | 1,066 |
+| Intake dates | 2,136 | 404 | 592 | 738 |
+| Official URL | 2,913 | 279 | 591 | 87 |
+| Description | 2,104 | 904 | 156 | 706 |
+| English | 3,345 | 175 | 174 | 176 |
+| Tuition fee | 3,811 | 7 | 51 | 1 |
+| Fee basis | 3,811 | 7 | 51 | 1 |
+| Campus locality | 2,109 | 4 | 1,757 | 0 |
+| Destination city figures | 2,109 | 4 | 1,757 | 0 |
+| Study load | 3,858 | 1 | 11 | 0 |
+| Scholarships | 3,731 | 0 | 0 | 139 |
+| Duration | 3,870 | 0 | 0 | 0 |
+| Career outcomes | 3,870 | 0 | 0 | 0 |
+
+### First failed transition and exact disposition, keep existing claims
+- Sydney: 108334C fee first-year 55,100 needs isolated signed proof and receipt-specific first-source publication per release 54; preserve 093857C isolation. 000681C 29 May 2027 deadline after current independently cleared month_format, scope and intake. 109 central matches/81 one-short not qualified; 23 exclusions. PC owns Sydney and COORD independently reviews. No broad scope.
+- UNSW: 36 earlier first-year fees independently credited plus earlier 392258, 239 earlier candidate receipts require unique keyed both-consumer verification, not replay; 17 matched offerings await changed binding/closing clauses. 109397B India State HSSC preserve state and best-three plus English requirements. COORD existing claim.
+- Adelaide: 115940M description current blank and held outdated banned-word proposal; exact newer evidence pinned in S3 outbox. No automatic Remove best & Admit, require independently verified factual version, signed proof and scoped action. 48 own-page description candidates not yet qualified; 115820H/117963K identity conflict, fee year and rounds remain held. S3-FieldConfig claim.
+- Monash: retain 28 URL first fills and seven dates, never re-submit 96 overlapping link writes; current source/binding needed for remaining gaps. Deadline text silence not a date.
+- Melbourne: retain accepted 66 deadline and five fee gains; historic ten+two English shadow rows not qualified, AER course-specific evidence needed. Protect 121351D and existing negative controls; no basis conversion.
+- UQ: seven technical fee-stage positions without joined keys/reasons (#3804), 108885E component-only fee candidate conditional; no arbitrary assignment of failures to keys. 271 one-short deadline positions in v3 need independently supported rule and offering; no scope merely from count.
+- UWA: retain seven prior URL first fills (#3651) and no replay; 2027 fee rule and evidence remain dependencies, one description-only and deadline cohort need scoped proof.
+- ANU: exact scope 6 for 070007B, 070156M, 086221J expired 19 Dec 23:59 per PC. 070156M / 086221J retained 391373/391372; 070007B previously blank queue_read, no new scope or receipt established. No stale expiry bypass; 11 deadline shadow rows not released.
+
+Observed live operator surfaces: Scheduled jobs at 02:57 reported 23 active, 80 paused, 134 retired, rule runner 0/3 lanes and coverage dispatcher 0/3 lanes enabled; validator-recheck 10 failed/14 unmeasured in 24h. Enrich fields standing queue "On", latest 3 Dec 07:35 five settled / zero filled in seven days, last check failed 3 Dec 10:35; Check now is generic and includes AI and up to 200 new reads, not an exact-key stored-only route. Stalled fields actions are country/field and cannot restrict to these keys; do not release holds. Retain prior signed diagnostic discrepancy and avoid broad queue or scope change. No current approved exact manifest found; no eligible submission proven in existing permitted interface. New submissions 0, receipts 0, first fills 0, validation and both-consumer checks for new writes 0. No new job, SQL, capture, paid call or production mutation.
+
+Prioritisation for unaffected work: one-short deadlines (UQ, ANU, Monash, Sydney, Adelaide, UNSW, UWA, Melbourne; exact scope and explicit dates only) and AER/description; current 2027 target fees, links/dated starts then remaining delivery/locality and AER details/award details; reconcile not-published classifications with evidence, preserve blanks where absence is proved. First failed transition remains source identity/qualification and exact permitted scoped claim → signed receipt. No wait for cutover as a requirement; process independently released keys through existing routes. Return this in existing UniAdmit checkpoint to COORD/PC, no duplicate queue or new engine request. RM0 engagement ENG-UNIADMIT-20261220-GO8-PRIORITY, 15 min minimum.
