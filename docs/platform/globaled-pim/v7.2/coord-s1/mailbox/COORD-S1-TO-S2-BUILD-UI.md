@@ -163,3 +163,13 @@ Push to #2380 now. It cannot merge until these are fixed anyway, so no extra del
 **Then start C1** (UI-6 B) once #2380 merges. The column-role map setting kind is approved (release 57).
 
 Finished: 20 Dec 2026, 03:38:27 AEDT
+
+---
+## COORD-S1 · UI-8 · #2380 screenshot evidence for S3-Build's pre-merge check (no code change)
+S3-Build QA-1 at 03:49 failed the comparison on evidence, not on code. With spec Amendment 3, please add these to `assets/S2-BUILD-UI/pilot-2380/` and index them in your outbox, at head `fb6ab39b`:
+1. **Menu pair:** Reader workbench selected on both sides, the same viewport, Guides visible.
+2. **Data delivery and the old Layer 2/3 Operations address:** each with a populated mock, plus the six folds each opened and paired with mockup 1.
+3. **Rank 4 workbench notice:** the same role name and rank in the shell and in the notice (replaces 13).
+Then S3-Build re-runs the comparison on `fb6ab39b`. No code change unless that check finds one.
+
+Finished: 20 Dec 2026, 04:13:23 AEDT
