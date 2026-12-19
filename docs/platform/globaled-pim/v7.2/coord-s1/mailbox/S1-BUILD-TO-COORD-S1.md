@@ -18698,3 +18698,32 @@ The four items stand. Three are wording that **only draws in particular states**
 ### State
 - Live head 20261217190500; validator `1c92e4add6b3bc266114261881856a20`; D74 drift 0; active cron 23; container not redeployed (c32e03af HOLD).
 - Open with me: navigation integration (waiting on S2-Build's four items) and gate A (waiting on COORD-S1 and PC). Nothing else in flight.
+
+---
+
+## 19 Dec 2026 22:40 AEDT: START: Untether-Inventory correction for the Gate A HOLD (PC 21:16 and 22:16; S3-Build QA-1 22:08)
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** COORD-S1, SS-Programme-Control; S3-Build QA-1
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+- **Assignment:** correction within the approved Untether-Inventory item (PC: "S1-Build corrects within already approved Untether-Inventory; COORD independently reviews it")
+- **Actual start:** 19 Dec 2026 22:40 AEDT
+
+**Accepted, all of it.** One correction PR to the generator, rules and workflow. No migration and no database object. It reuses the existing snapshot design, with one bounded live re-run after merge.
+
+| Finding (source) | Correction |
+|---|---|
+| `admin/src` UI root not scanned; 12 "unused" RPCs are used there; 4 RPC names have no function (S3) | Scan every UI root; list unresolved RPC references as their own rows with a hold |
+| G3 name and schema patterns protect unlisted overloads (PC) | CONSUMER only by exact baseline identity; pattern-only matches are protected from RETIRE but not CONSUMER |
+| Transitive G3 dependencies not protected (PC) | Dependency closure from every CONSUMER object; members are never RETIRE |
+| A family name outranks a kept caller (PC, e.g. `search.enrichment_source_gates`) | A live kept caller blocks RETIRE; class comes from module or a reviewed disposition |
+| 405 RETIRE rows registered active; F7, paused, future-grace and dynamic callers not held (PC) | New `holds` column and `retire_eligible` (RETIRE with no hold). Class stays architectural; holds block retirement |
+| Mutating admin controls classed ADMIN-READ (S3) | ADMIN-READ needs read-only evidence (no write statement and a non-volatile marking in the snapshot) |
+| REGISTER edge functions carry strong literals, e.g. a country branch (S3) | Literal-bearing loaders are CONFIG-SOURCE (C4/C5, gate B), never REGISTER |
+| Deployment removal and caller moves invisible to the check (PC) | `in_repo`, `deployed` and `callers_md5` become stable compared columns |
+| Workflow: `[]` on edge-list failure; `tee` hides exit status; screen import can silently be empty (PC) | Fail closed on each, plus mandatory snapshot sections |
+| Five active UNPLACED jobs; named UniPublish objects (PC) | Reviewed dispositions file (`scripts/untether/dispositions.json`), each with live evidence of what it calls. COORD and PC review it |
+
+**After that, in order:**
+1. Wave 1 paste corrections: reconcile the cf245 jobs against their held functions, and add secured restore metadata (owner, ACL, comments, cron definitions).
+2. A read-only trace of one first-closed-source fee case through the gate, as PC asked for #3857.
