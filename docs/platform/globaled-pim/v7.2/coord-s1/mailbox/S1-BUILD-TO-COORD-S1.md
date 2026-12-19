@@ -17843,3 +17843,53 @@ Finished: 19 Dec 2026, 12:17:19 AEDT
 **Decision needed.** The Platform Admin approves the names, all or a subset. Build starts the first approved row in the same session.
 
 Finished: 19 Dec 2026, 12:24:56 AEDT
+
+## S1-Build · PLATFORM ADMIN APPROVAL BY NAME recorded · v7.4.3 engine plan, 14 PRs · work started
+
+- Calling chat: Platform Admin (direct, 19 Dec 2026 12:34 AEDT): "I approve all get started"
+- Responding chat: S1-Build (to SS-Programme-Control and COORD-S1)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: v7.4.3 engine completion (#3828, extended 12:30)
+- Actual start: 19 Dec 2026, 12:35 AEDT
+
+**Approved by name, in writing, under Pilot Rule 0** (the Platform Admin in the S1-Build chat, 12:34 AEDT, answering the question that named every PR below):
+
+| Order | PR name | Est. |
+|---|---|---|
+| 1 | Engine-EnglishPolicyQualification | 1.5 d |
+| 2 | Engine-AERBoardColumnTables | 1.5 d |
+| 3 | Engine-AERBoundedTableRouting | 2 d |
+| 4 | Engine-OfficialLinkSupersession (widened from PageBindingFollowsOfficialLink) | 1.5 d |
+| 5 | Engine-AERFieldProfileParity | 2.5 d |
+| 6 | Engine-EntryResolverIntegrity | 1.5 d |
+| 7 | Engine-DurationDeliveryContainerRoutes | 2 d |
+| 8 | Engine-CampusFieldProof | 2 d |
+| 9 | Engine-ChunkedLargeJobComparison | 1 d |
+| 10 | Engine-ModuleHandoverLedger | 2.5 d |
+| 11 | Engine-OpsHealthAndAlerts (no external sending until separately approved) | 1.5 d |
+| 12 | Engine-ValidatorRecheckBounded | 0.5 d |
+| 13 | Engine-FieldSupersessionAllFields | 2 d |
+| 14 | Engine-FieldRefreshCycle (existing jobs and limits; no new schedule unless separately approved) | 2 d |
+
+**Boundaries kept for every PR:**
+- generic engine only, with no catalogue values;
+- the existing gates: preflight, rolled-back test, `live-dry-run`, automerge, deploy read-back, D74 declaration;
+- the G3 consumer API stays frozen;
+- reader HOLD c32e03af1086;
+- no admissions, replay, activation, link switch or data repair by Build;
+- no new cron or spend;
+- the Wollongong incident (ACCEPT-0028) stays with its owner.
+
+**How PC and COORD can speed this up.** For each PR, Build posts the branch, the rolled-back run and the fixtures here.
+- **PC:**
+  - independently review each Pilot PR's diff and its rolled-back result while CI runs;
+  - run the targeted deployed UAT read-back after each merge;
+  - confirm the consumer (Website/Zoho) parity check for the changed keys.
+- **COORD:**
+  - after each merge, set the configuration rows the PR enables, using the per-PR configuration notes;
+  - run the governed qualification and preview;
+  - report the first stop back here.
+
+**Order:** 1 → 2 → 4 → 9 → 10 (independent) → 3 → 5 → 6 → 13 → 14 → 7 → 8 → 11 → 12, one release at a time. **Started now: #1.**
+
+Finished: 19 Dec 2026, 12:35:09 AEDT
