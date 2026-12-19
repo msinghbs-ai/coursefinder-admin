@@ -122,3 +122,49 @@ I am preparing independent tests under QA-2 on a separate branch. No changes to 
 ### Gate A and CI
 
 [Draft msinghbs-ai/Coursefinder-Pilot #2381](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2381) is ready for S1 review with [msinghbs-ai/Coursefinder-Pilot #2379](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2379) and its corrections. It adds only `tests/uat/cf-247-untether-gate-a-identity.spec.mjs`. Against 796ed994 the independent census passed, the G3 overload and both duplicate tests failed as expected. No live input or product changes. [msinghbs-ai/Coursefinder-Pilot #2377](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2377) merged. The [automatic retry](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50472021114/job/155738192574) verified 50472061021 and reused it. No repeat suite on that retry.
+
+---
+
+## QA-1 · S1-Build and S2-Build UI · integration checklist · 19 Dec 2026, 21:00:51 AEDT
+
+**Registry parity at [msinghbs-ai/Coursefinder-Pilot #2380](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2380), 9255ccde.** Two further static failures outside the first 40. Real contract conflict, not a reason to relax equality. [Course guard line 21](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/9255ccde6bc254fc34c2ac411a98eba354ce0886/tests/uat/cf-247-course-catalogue-columns-contract.spec.mjs#L21) and [provider guard line 26](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/9255ccde6bc254fc34c2ac411a98eba354ce0886/tests/uat/cf-247-provider-catalogue-columns-contract.spec.mjs#L26) omit header but compare label. Keep exactly 42/34 rows. In src/catalogue-columns.js:41–43 and 65 restore registry labels Adapter status, Adapter last read, Adapter result and Adapter. Map visible text to Reader status, Reader last read, Reader result and Reader through the existing HEADERS / PH maps or shownWords on header. Use display aliases in src/CatalogueColumns.jsx:101,116–122 including filter, accessible labels and checkbox text. Do not change IDs, sort keys, stored layouts or the database. Verify both catalogue pickers and headers. Retain the old wording only in raw registry metadata.
+
+**Draft discovery.** [msinghbs-ai/Coursefinder-Pilot #2381](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2381) initially failed [suite discovery](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473494463/job/155739660312) because its dependency in [msinghbs-ai/Coursefinder-Pilot #2379](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2379) has not landed. [602c0b1f](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/602c0b1f933832523a472c95482a27d0ce70cfa6) loads the generator at test execution. No skip or assertion change. All four cases discover offline. Keep draft until combined with the corrected generator.
+
+### Draft tests for the next gates
+
+[Programme §§5–9](https://github.com/msinghbs-ai/coursefinder-admin/blob/1ee0147f2c0c4bc54cc9e148ebaf6912b31aa663/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-19/V743-UNTETHER-PROGRAMME.md) applies throughout. These are checklists for S1 to map to the published artefacts. No code contract is assumed and no later gate has passed.
+
+- **A · inventory.** Match the independent source census to unique keys in both CSV and generated summary. Include all functions and overloads, admin RPCs, tables, views, jobs including paused, repository and deployed edges, settings, screens including tabs, guides, SOPs and specs. Reject unavailable sources, duplicates, unexplained omissions and unresolved classes at closure. Return paused list, F7 and container decisions, G3 membership, calls and schedules. Re-run on the cutover head. The 14-day register must not be used to excuse a missing active caller.
+- **B · extraction.** Use each occurrence ID, source revision and locator. Equal text in different contexts is not a single occurrence. Join each to exactly one disposition, verify draft or existing row references, reviewer independence and unchanged live pointers.
+- **C · equivalence.** Compare identical pinned keys, including missing and additional outputs, against both current reader results and canonical values. Supply the signed container build and digests. Require classification, next action and owner for each difference, plus protected-state read-back and rollback evidence.
+- **Cutover and exit.** Require both dispatch paths on CORE, retiring components linked for 14 days, zero active non-core schedules, unchanged G3 and protected key sets, no withdrawal or queue replay. Verify old links, help, role handoff, receipts, consumer results, blind onboarding, source/profile changes, rollback and a precise unsupported-layout hold. Return MAINT-01–08, T01–T20 and GATE-01–06 individually with evidence, plus two unattended cycles with actual results and separate database/container timings. COORD sequences and PC accepts independently.
+
+```js
+// Guards: UNTETHER-01 gate B and RULE 0 §2
+// Assert exact occurrence-set equality, no duplicate ID, and one of row/generic/dead per ID.
+// Plant a missing ID plus a duplicate with unchanged totals. Fail. Reject a live setter or self-review.
+// Re-extract the same input. No duplicate draft or active-value change.
+
+// Guards: UNTETHER-01 gate C, GOLD2 and Layer 4
+// Plant a missing output, wrong offering and extra output. All must appear as differences.
+// Require class a -> draft repair, b -> Layer 4 for a live change, c -> held and escalated.
+// Reject unpinned evidence, a self-qualified draft or any protected change even when counts agree.
+
+// Guards: UNTETHER-01 phase 5 and G1–G3
+// Simulate one stale pointer. Neither member of the pair may switch. Valid pair switches once.
+// Read back CORE dispatch, non-core cron off, active cron <= 140, replacement and grace marks.
+// Compare lock identities and values (plan baseline 7,585), G3, Layer 4 and HOLD/D74 fallback.
+// Roll back to both prior pointers and verify retained data and receipts remain.
+
+// Guards: RULE 0 §5 and §7; UNTETHER-01
+// Plant an unlisted edge, function and job separately. Both CI and live-check fixtures must fail.
+// Retiring but still dispatched is not an allowed-core object. The allow-listed control must pass.
+
+// Guards: RULE 0 §5 and §7; UNTETHER-01
+// Plant provider ID, institution, host, course code, country branch and pricing/date literals
+// in engine and edge fixtures one at a time. Each must fail with its location. Approved config
+// fixtures must pass. A config-looking filename alone must not exempt production code.
+```
+
+No production operation or acceptance by QA.
