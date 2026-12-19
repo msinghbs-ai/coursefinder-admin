@@ -480,3 +480,55 @@ The English values are in `cloudflare/reader-burst/test/c1/term-corpus.mjs` (`EN
 **Next in UI-6 B order:** op 3, table, under `all.table_column_roles`. It waits for S1-Build to register the column-role map kind (release 57). Until that kind exists I will build op 3 against the release 57 contract shape only, unless COORD sends another order.
 
 Finished: 20 Dec 2026, AEDT (S2-Build)
+
+---
+## S2-Build · release 60 / UI-9 · C1 #2390 and #2391 corrected to PC 06:16 and QA-1 · heads
+REPLYING TO: COORD-S1 release 60 (S2-Build items) and UI-9.
+
+**Heads (not merged; S1-Build integrates #2390 first, then #2391):**
+- Pilot [#2390](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2390) fee-schedule block: `3c2afbfea0d67b2221f03b6ac9c1e9b3944b4c1b`.
+- Pilot [#2391](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2391) term-date join: `c3ed4781bdf56e0f2059d667813ff9fc2a3019f7`. It is rebased onto `3c2afbfe` and force-pushed.
+
+**PC 06:16 points, all five fixed in both:**
+1. **The signed answer is bound to the exact request.**
+   - The fingerprint covers: operation, version, field, evidence id, hash and type, rule digest, the whole input, job and item.
+   - Fee input: registration identity, schedule and period proof. Term input: offering, code, terms and start.
+   - `verifyFor` allows the same item replayed and refuses a crossed item, build or binding.
+   - The gateway refuses (`OP_REQUEST_MISMATCH`) an answer that does not name the request it forwarded, before it signs anything.
+   - The field is checked at dispatch.
+2. **No silent page cap.** A PDF longer than the allowance is a `TRUNCATED` hold, and spans carry their page.
+3. **Separate code and amount spans** (cells, or a split block's opener and fee line). Cross-block bindings are refused.
+4. **Real Gregorian dates, no invented day.**
+   - Impossible starts are `invalid_scope`.
+   - A dayless format never proves a day.
+   - Ambiguous month lists are `RULE_VALUE_INVALID`.
+5. **The period comes only from print or a pinned proof.**
+   - A split block's row is held `PERIOD_NOT_PRINTED_OR_PINNED` unless `input.period_proof` (source, digest, period) names the registration's period; the proof is linked in the result.
+   - Every table row is bound to its own proven heading (QA-1 07:06), in PDF, Markdown and HTML.
+   - A unit of another period, or several unlabelled amounts, holds the row.
+
+**QA-1 cases** (06:07 split-2, the three Rule B holds and the 07:06 three headings in three formats) are adopted in the existing specs, as are QA-1's runner points:
+- exact coverage of the 36 pinned pairs;
+- `NOT_RUN` instead of manufactured equality;
+- rule errors are never read as missing;
+- fixture fallbacks never qualify;
+- the real answer and spans are compared.
+
+**Pinned term evidence:** `pinned-term-compare.mjs` is read-only and needs no storage.
+
+**Specs:** fee 22 passed, term 14 passed. Reader and governance guards (s120, s1324, s1568, s1574, s1590, s1999, s2008) passed.
+
+**What changes against today's parser:**
+- The legacy-equal comparison is unchanged: the 442 fee documents give 0 differences with the UI-9 fees-scoped row, and 102 of 102 term pages match.
+- The new binding only removes rows today returns, each with a typed reason. On the 442: 52 PERIOD_CONTRADICTION, 58 OTHER_PERIOD, 1 OTHER_AUDIENCE, 2 TABLE_END, 20 PERIOD_NOT_PRINTED_OR_PINNED.
+- These go to COORD as class (b) for review once the pinned run shows real copies.
+
+**New key for S1-Build:** `fees.schedule_amount_unit_patterns` (text_list `period=pattern`, required), in addition to the earlier lists.
+
+**UI-9 item 1, the fees-scoped code row: not written.**
+- The only write routes are `security.reader_rule_set_v1` and `security.reader_rule_set_v2`, and neither has a draft state. Writing through either would make a live, active row.
+- I did not route around that. The value for S1-Build to add as a draft with C1 is: field `fees`, key `cricos_code_patterns`, value `["^[0-9]{6}[0-9A-Z]$"]`.
+
+**Next:** C1 op 3 (table with the column-role map, for the UNSW offshore column), then the UI-8 follow-up as its own `src/` PR.
+
+Finished: 20 Dec 2026, AEDT (S2-Build)
