@@ -17799,3 +17799,47 @@ Finished: 19 Dec 2026, 11:56:14 AEDT
 Decision needed from the Platform Admin, by name. Rule 0 §4: no code, no branch.
 
 Finished: 19 Dec 2026, 12:17:19 AEDT
+
+## S1-Build · v7.4.3 engine completion plan · consolidated PRs for named approval (Platform Admin direction 19 Dec 12:24)
+
+- Calling chat: Platform Admin (direct): "plan the development and consolidate in PRs … prioritise what helps data admission fill data gaps"
+- Responding chat: S1-Build (to the Platform Admin, SS-Programme-Control and COORD-S1)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: v7.4.3 engine completion; replaces Build's per-university tracing
+- Actual start: 19 Dec 2026, 12:28 AEDT
+
+**What changes for Build.**
+- Build stops per-university tracing; that work goes to COORD and S3.
+- Universities are used only as regression fixtures.
+- Each PR below is generic, closes one module contract or one handover between modules, and makes admission configuration-only.
+- Order is by data-gap impact. Each needs approval by name (Rule 0); nothing is started.
+
+| # | PR (name for approval) | Module(s) | What it fixes (generic) | Data gap it unlocks | Depends on | Est. |
+|---|---|---|---|---|---|---|
+| 1 | Engine-EnglishPolicyQualification | UniFinder acceptance → qualification | The English observation reads only three selector forms; course-page modules can't be compared. Adds combined selectors (levels plus listed titles, listed areas) and course-page comparison. | English is held for every university but one; ~22,700 English candidates in 3 days with no batch | s2059 (live) | 1.5 d |
+| 2 | Engine-AERBoardColumnTables | UniFinder extraction (AER v2) | Table shapes hardcode Bachelor, points and the page title. Adds level, scale, country and qualification from configuration, column header, caption or table heading; conditions and caveats kept. | India/Nepal entry: board ladders and course × board tables (fixtures: Flinders, Deakin, ANU, UWA) | — | 1.5 d |
+| 3 | Engine-AERBoundedTableRouting | UniRead → extraction | Entry pages over 19 rows are never read. Adds a complete bounded read of the whole table (chunked, one result per signed input), with no partial settlement. | 181 courses at 20 universities held at the row limit | 2 | 2 d |
+| 4 | Engine-PageBindingFollowsOfficialLink | Course binding (UniScout → readers) | A new active official link never replaces an already-bound page. Opens the existing re-find automatically, one page of record per course; the older link is not switched. | Readers stuck on old copies (263 courses at one university; the platform-wide count is measured first) | — | 1 d |
+| 5 | Engine-AERFieldProfileParity | AER → Field Profile → UniValidate → D74 comparison | AER v2 runs outside the governed chain (no admissions since 3 Dec). Wires its outcomes through the Field Profile, validator, receipts and comparison. | All academic-entry admission | 2, 3 | 2.5 d |
+| 6 | Engine-EntryResolverIntegrity | Resolver → UniPublish | No check of a row against its own quote; every award group is served to every course. Adds a protected quote check and configured award-group membership in resolver v3 (v1/v2 frozen). | Stops wrong minima reaching Website/Zoho; correct group per course | 5 | 1.5 d |
+| 7 | Engine-DurationDeliveryContainerRoutes | UniRead → D74 proof | No container candidates and no rule keys for Duration and Delivery Mode. Adds general reader routes and rule keys; the existing proofs start working. | Duration and Delivery Mode (0 admissions) | Reader image release (row 9) | 2 d |
+| 8 | Engine-CampusFieldProof | Acceptance → UniWrite | Campus has no protected proof or writer. Adds a campus proof from intake offering evidence, a validator rule and receipts. | Campus field | s2056 (live) | 2 d |
+| 9 | Engine-ChunkedLargeJobComparison | UniRead → D74 comparison | Jobs over 25 pages are never compared, so the new reader build can't be confirmed. Adds chunk-by-chunk comparison within the existing tick budget. | Releases the held reader build; container proof for large universities (all D74 fields) | — | 1 d |
+| 10 | Engine-ModuleHandoverLedger | All modules → UniTrace | No common record of each key's journey. Each module writes one handover row (key, stage, result, reason, evidence, version); adds one Admin trace view. | Stops manual tracing; finds stuck keys automatically | — | 2.5 d |
+| 11 | Engine-OpsHealthAndAlerts | UniGovern / Health | Stale and retired checks show as current; the alert outbox is stuck; failures are classified without the writer's reason. Covers all three, with no external sending until approved. | Accurate failure counts and owners | — | 1.5 d |
+| 12 | Engine-ValidatorRecheckBounded | UniValidate | validator-recheck statement timeouts. Bounded batches. | Faster validation of receipts | — | 0.5 d |
+
+**Delivery approach.**
+- One release lane; existing gates; universities as fixtures only.
+- Rows 1, 2, 4, 9 and 10 can run back to back while the others wait on their dependencies.
+- About 21 working days in total for one Build lane.
+
+**Not engine work (stays with its owner):**
+- Wollongong row 023a1601 correction (incident owner, ACCEPT-0028);
+- COORD configuration for s2059–s2061 (UNE, Sydney, NIDA);
+- per-university source and rule drafting (S3);
+- page-of-record decisions until row 4 lands.
+
+**Decision needed.** The Platform Admin approves the names, all or a subset. Build starts the first approved row in the same session.
+
+Finished: 19 Dec 2026, 12:24:56 AEDT
