@@ -1,3 +1,5 @@
+s2068 provider-scoped mapping.schedule_only_min_rows (Platform Admin 19 Dec, #3832 item 2): a university's own reader rule fees.schedule_only_min_rows; global 5 unchanged
+
 Engine-TestEvidenceRetryReuse (V743-CI-RETRY-01, Platform Admin 19 Dec 16:07, #3858): an automatic retry reuses the verified bundle of a passing run of the same head; auto-merge re-runs a blocking cancelled run
 
 s2066 Engine-FeeScheduleOpenSearchGate (Platform Admin 19 Dec 16:03/16:12, #3857): the verified fee-schedule writer opens its qualified source's search gate on first validated apply and refreshes the written courses
