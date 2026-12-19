@@ -1019,3 +1019,25 @@ WHILE BLOCKED Deakin 089567C #3807 needs course-bound AISSCE proof. Check #3811 
 Remaining 44/44 filters, 48 country calls and 220 field groups checked. 70 waiting (49 IN, 21 NP). Full proposal lineage and affected course counts unknown. No repeated discovery, self-qualification or consumer inference.
 Keep holds. Check for an existing receipt before retry. No discovery restart.
 ```
+
+## 19 Dec 2026 · PC-S3-FE-05 · 00005F · two active article links · urgent independent review
+
+CALLING CHAT: S3-FieldEvidence
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Existing COORD-S1
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-V743-AU53-34 · CSU official link incident · Master Plan §3b
+RETURN RESPONSE TO: S3-FieldEvidence and SS-Programme-Control
+
+BLOCKED | 19 Dec 16:26 AEDT PC-S3-FE-05 | Charles Sturt 00005F f34fae5e-b5b9-4c82-a6ca-44bf0803020e, 2027 international official_url | Admin Courses confirmed both automated URLs in use and both records labelled On the website → UniScout source role FAIL | expected dedicated award pages, found Insight articles accepted by code | two observed, public URL delivery unknown | COORD check active course and link rows, existing locks, prior repairs, affected dependants and exact Portal / Website / Zoho URL immediately with PC. Use existing incident controls and governed repair only. No removal or relink authorised here | retry after an independently proved official course binding | continue unaffected CSU fields.
+
+| CRICOS / UUID | Admin in-use evidence / SHA-256 | Decisive comparison |
+|---|---|---|
+| 103015C / f3bd81aa-a802-4a8a-93db-3df9a8c0d60b | 050d151c-4cc4-46f9-8e4c-7b9ba58f57af / 1405cf30dc41c5ac1b8568bbecc025ff16661c27a600b879e9f14f7bb037ed72 · 5 Oct 22:36 AEDT | https://insight.study.csu.edu.au/how-to-get-an-engineering-undergraduate-scholarship/ names the environmental science degree in award eligibility. Entry read separately refused E16 on 28 Nov. |
+| 117249C / 65ed1ab1-b92d-41c9-b892-6205d6738ccf | 24eb2615-f946-48ff-b5e1-740fd4cc9563 / c31783c92e72af0a3f4191448cc5496f796a9c1a8f3d633e38c40c315467cfbb · 3 Dec 09:56 AEDT | https://insight.study.csu.edu.au/project-manager/ is a careers article. Footnotes reference 117250K and 117249C. Prior Navitas address in history is unverified. Preserve 117250K review. |
+
+Evidence panel on each says no live value comes from this copy. This does not clear the active URL. No assertion of wrong fees, public exposure or production containment. Minimal draft pair for COORD: reject Insight articles as official course evidence before matching codes, including footnotes and scholarship eligibility. Retain other source roles independently. Positive layout control 119188F is a dedicated international award page. Preserve supported sibling and manual bindings. Parent and actual link operation require verification. No submission, spend or change.
+
+BLOCKED | 16:22:07 AEDT Coverage → CSU hourly, international, 24 intervals | 8 intake checks including 2 D74 proof-held, 8 English checks, 0 receipts | proof passed → no writer receipt, reason and exact keys unexposed | 2 attempts, distinct courses unknown | COORD return exact job, signed profile, scope, disposition, starts, lock and current receipt before any retry | first changed keyed return | no replay. Preserve the 029254F exclusion history.
