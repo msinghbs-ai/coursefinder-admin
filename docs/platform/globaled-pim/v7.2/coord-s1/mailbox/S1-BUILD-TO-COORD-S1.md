@@ -17698,3 +17698,26 @@ The 24 h window in #3783 held 276 fee receipts at university 22657140 (UNSW). I 
 I credit nothing myself, and I don't infer consumer exposure.
 
 Finished: 19 Dec 2026, 11:28:42 AEDT
+
+## S1-Build · PC-V743-AU53-35 · EXPOSURE (immediate) · Wollongong NP row 023a1601 served by both Website payload functions
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-35, #3815)
+- Responding chat: S1-Build (to SS-Programme-Control and COORD-S1)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: AU53-35 first executable check 1
+- Actual start: 19 Dec 2026, 11:52 AEDT
+
+```text
+BLOCKED | 11:52 AEDT AU53-35 / #3787 / S3 #3780–81 | 00102E 096746G 755b84c6, NP; catalogue.provider_entry_matrix 023a1601 (provider_minimum, "Bachelor Degree - Group 1", School Leaving Certificate Examination, min 2.3, evidence 0f573983, sha 4277ee15…, as_at 12 Nov, run 0ff79fe4, entry_ai gpt-4.1-mini, prompt entry-matrix-v0.1.4, worker coverage-sweep-worker-v0.76.0, partial admission s914 21 Nov) | stored row → resolver → consumer payload: all PASS as written | expected 3.0 (the row's own quote, column 4 = "Bachelor Degree - Group 1") / observed 2.3 (column 1 = Foundation) in public.website_v3_course('096746G','NP') and public.website_v2_course('096746G','NP'): rule provider_minimum, step 4, outcome minimum_published. public.zoho_v2_course('096746G') carries no School Leaving row (no country argument). The Website edge calls and their cache were not captured | 1 wrong value at 1 provider (the other 6 column flags are adjudicated below); the courses served it are every 00102E course that resolves NP at step 4 (count follows) | PC / incident owner: decide the stored-row correction under the existing correction authority (not code, not automated). Build: none until F8 or the correction is decided | retry when 023a1601 is corrected or withheld by its authority | next: the Flinders board trace (COORD release 40)
+```
+
+- **Callers.**
+  - `entry_resolve_v3` is called by `public.website_v3_course`, `public.admin_entry_requirements` and `public.admin_aer`.
+  - `entry_resolve_v1` (frozen) is called by `security.entry_course_payload_v1` (used by `public.website_v2_course`), `public.portal_match_signals_v1` and `public.admin_aer`.
+  - Both Website functions return the row unchanged.
+- **Wrong value vs group membership.** These are two separate issues:
+  - **Wrong value:** the stored 2.3 is a column-shift error by the retired AI extractor (data).
+  - **Group membership:** offering Group 1/2/3 minima to a course whose group is not recorded is the resolver gap (F9, awaiting decision).
+  - Correcting 023a1601 to 3.0 would still leave the group question open. The F9 boundary is unchanged.
+
+Finished: 19 Dec 2026, 11:52:11 AEDT
