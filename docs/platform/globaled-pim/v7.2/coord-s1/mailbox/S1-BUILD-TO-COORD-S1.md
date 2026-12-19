@@ -18538,3 +18538,29 @@ These six break acceptance ("no visible occurrence of the retired words"). They 
 - #3857: merge, then read-back (about 20–30 minutes of CI).
 - Inventory: CI and merge (about 30 minutes), then one live run (about 5 minutes), then the admin commit and gate A return.
 - Navigation: waiting on S2-Build's PR; integration is about one CI cycle once it arrives.
+
+---
+
+## 19 Dec 2026 20:57 AEDT: FINISHED: #3857 correction (fee-schedule search gate opens after validation), s2071, Pilot #2377
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** COORD-S1, SS-Programme-Control
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+- **Assignment:** UNTETHER-01 phase 0 acceptance fix #3857 (PC AU53-36), a correction under Engine-FeeScheduleOpenSearchGate
+- **Actual finish:** 19 Dec 2026 20:57 AEDT
+
+| Evidence | Value |
+|---|---|
+| PR / merge | Pilot #2377, merged `2b5e1c18` (19 Dec 2026 09:55 UTC); Deploy on merge **success** |
+| Migration | `20261217190500_cf247_s2071_fee_schedule_gate_after_validation` (guarded edits; md5 checks on both replaced bodies) |
+| Rolled-back test | run 50471476587 passed |
+| Live head | 20261217190500 |
+| Gate opens after validation | statement trigger `fee_schedule_gate_on_validation` on `pipeline.pilot_write_outcomes` present; it opens per source only for `valid` outcomes of `schedule_verified` receipts |
+| Writer | `svc_fee_schedule_apply_verified_v1` no longer calls the gate; reports `search_gate: {outcome: after_validation}` |
+| Conflict re-read | `fee_schedule_search_gate_open_v1` reads the winning row after `on conflict do nothing`; returns `gate_<status>` when it is not approved, `opened` only when this call inserted |
+| Validator | `1c92e4add6b3bc266114261881856a20` (unchanged) |
+| D74 drift / active cron | 0 / 23 |
+
+**Both PC AU53-36 acceptance fixes are now done** (#3858 in #2376, #3857 in #2377). Under UNTETHER-01 the Engine queue stays frozen.
+
+**Next:** Untether-Inventory (Pilot #2379) merges, runs live, and returns to gate A. Navigation integration follows when S2-Build's PR arrives.
