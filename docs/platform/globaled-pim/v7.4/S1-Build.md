@@ -1,4 +1,4 @@
-# S1-Build · v7.4.3 · PC-V743-AU53-34
+# S1-Build · v7.4.3 · PC-V743-AU53-35
 
 ```text
 CALLING CHAT: SS-Programme-Control
@@ -7,17 +7,54 @@ PASSING TO CHAT: S1-Build
 REQUIRED AGENT: Claude Code
 RECOMMENDED MODEL: Highest available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: P0 PC-V743-AU53-34 | PC-V743-AU53-32 · shared engineering under existing approvals
+ASSIGNMENT: P0 PC-V743-AU53-35 · continue development and resolve first failures · Master Plan §3b
 RETURN RESPONSE TO: SS-Programme-Control and COORD-S1
 
-PC-V743-AU53-34 takes priority. Read docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md “Trace a real key”, “India and Nepal entry priority” and “Continue after a tool limit”. Resume the latest verified key. Continue #3762 and the existing holds. Trace reproducible shared failures through actual callers, including AER resolution, country panels and consumer differences. Reconcile AU gain counts with #3705. Stay within named authority. No admissions. Use the AU53-33 line at the first failure, continue unaffected work and leave a filled copyable restart block before any limit. Earlier examples do not restart closed work.
-
-Start now from your last verified engineering checkpoint. Read msinghbs-ai/coursefinder-admin main docs/platform/AGENT-OPERATING-MODEL.md, SS-PROGRAMME-CONTROL-HANDOVER.md, globaled-pim/v7.4/README.md, FIELD-CONFIGURATION.md, this brief and all five active outboxes. Reconcile current Pilot main, open work, deployment and runtime evidence under Coursefinder-Pilot/CLAUDE.md Rule 0 and Master Plan §3b. Use the existing lane.
-
-First reconcile #2361 with Admin #3744. Return the installed identity decision, route and exposure evidence under AU53-30. Keep acceptance and reader confirmation held. Preserve unrelated deliveries. Then follow the configuration-first delivery cycle below. Trace all ten fields, beginning with the actual operator path and the first failure for each reported gap. Use one evidence-backed list of generic gaps and existing named approvals. Never add a university exception to production code.
-
-Continue already authorised engineering under its exact scope and gates. This plan grants no new Pilot branch, PR, release, onboarding, settings, activation, reader confirmation or data authority. Do not run university admissions, captures or replays. Do not wait for an S3 handoff to trace shared callers. Return precise reusable findings once through S1-BUILD-TO-COORD-S1.md. PC independently verifies.
+Start now. Read the operating model and this first section on msinghbs-ai/coursefinder-admin main, the latest PC-V743-AU53-35 decision and replies in all five outboxes, and Pilot main CLAUDE.md Rule 0. Preserve the current lane and active work. #3762 shipped. Skip the completed UNSW count. Take the first actionable item below in this session, then the next. Start approved development as soon as its preconditions hold. While waiting on a decision, finish the Flinders board trace and Monash held-page route check. Post the first stop immediately. Show the next action and the work actually started in your visible reply, followed by a filled copyable restart. A link alone is insufficient.
 ```
+
+## Build continuation and handover
+
+**PC-V743-AU53-35 supersedes older work order.** Use [current decisions](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md), [the real-key trace](../../UNIVERSITY-GAP-FILL-RECIPE.md#trace-a-real-key), [Master Plan §3b](../../CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026) and [Rule 0](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/main/CLAUDE.md). Preserve AU53-32–34, ACCEPT-0026/27, #3744, manual protections and current holds. Check current main, open PRs, installed revision and existing claims before changing anything. Resume at the first unproved step. No competing branch, repeated release or second queue.
+
+### What to do in this session
+
+1. **Pick up the next development task.** Address a live safety or release failure first. Then start the highest-priority, explicitly approved, unblocked generic fix. Check the exact decision for each PR name. Prove the failing example and controls on the existing route, implement only that scope, follow normal gates, verify the installed change and return the changed dependency to COORD. Keep the single release lane. Continue independent work during CI, approval, configuration or consumer waits. A deployed fix closes its engineering step only.
+2. **If a change lacks authority**, post one AU53-33 line immediately under the original claim. State the affected keys, last pass, first failure, smallest missing operation, proposed PR name, controls, risk, rollback, estimate and decision needed. Stop that change before code or a branch. Consolidate unanswered names in one decision list and start the next permissible task now. Never repeat an already answered request. A setting, correction, data replay, API change or external delivery needs its own authority.
+3. **Do the independent work below without waiting.** Record the caller, version, evidence, expected and actual results, known impact and next retry event for each stop. Follow a changed dependency back through the original controls. Return an exact configuration instruction to COORD when supported. Keep a shared defect with Build through independent verification. Do not end the session simply because a release shipped or a handover was written.
+
+### First executable checks
+
+| Order | Actual starting point | Required result |
+|---|---|---|
+| 1 · Wollongong Nepal | [#3787](https://github.com/msinghbs-ai/coursefinder-admin/pull/3787), 00102E, 096746G, row 023a1601. The stored Group 1 value 2.3 conflicts with the quoted 3.0. The v3 resolver returned it. | Establish the column, group, qualification, source edition, actual v3 callers and both consumer revisions. Assess seven flags among 124 checkable rows separately. Check embedded delimiters, Japan formatting and the remaining unidentified case. Keep distinct the wrong stored value, group selection and the authorised data correction. No automated replacement. Return any exposure immediately. |
+| 2 · Flinders India and Nepal | [COORD release 40](https://github.com/msinghbs-ai/coursefinder-admin/blob/e630c6df1d0e90d651d5d566fd35ecf840ae7812/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md#L14748), evidence 578c3850, D4 4dc3eb81. ATAR 60 prints SBSE 70, CBSE 65 and NEB 2.61. | Trace one record per board through extraction, normalisation, identity, settlement, resolver and both consumers. Identify where the names first coincide or disappear. Check the eight ranks, one absent rank and an explicit course override. Reply directly to COORD with whether the existing route can express this safely. Preserve ACCEPT-0027. |
+| 3 · Monash and the 19-row limit | [#3800](https://github.com/msinghbs-ai/coursefinder-admin/pull/3800), 121158E. Compare Build's 51ea59d2 to [the portfolio register](https://github.com/msinghbs-ai/coursefinder-admin/blob/e630c6df1d0e90d651d5d566fd35ecf840ae7812/docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-20261219-Monash-44.csv) copy 29537176. Start the nine Rule 1 comparisons with 084690G / 4a2d057a. Check 121160M separately as the other Rule 5 case. | Match full IDs, hashes, signed jobs and active mappings before comparing results. For the reported 181 across 20 universities, separate the 47 that now fit from the 134 above 19. Classify pending stored recovery, first read, superseded, already retained, protected and unsupported separately. Return an exact eligible list or the missing proof. A held outcome alone cannot establish a pending recovery item. Do not replay. Prove whether the existing AER v2 route handles a whole 39-row table, with missing, duplicate, conflicting and oversized controls. No truncation, blanket increase or partial settlement. |
+| 4 · Other entry blockers | [ACCEPT-0027](https://github.com/msinghbs-ai/coursefinder-admin/blob/e630c6df1d0e90d651d5d566fd35ecf840ae7812/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#L7179), [Deakin 089567C](https://github.com/msinghbs-ai/coursefinder-admin/blob/e630c6df1d0e90d651d5d566fd35ecf840ae7812/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S3-FIELDEVIDENCE-TO-COORD-S1.md#L856), ANU postgraduate GPA, UWA board headings, and one course with a stored prerequisite. | Compare the actual reader shape with the evidence, then compare course and matrix rows to entry_resolve_v3 and its callers. Keep override precedence, alternatives, IN, NP, Global and additive prerequisites. Separate a protected omission or absent source from a broken operation. Return the exact supported setting or an evidenced missing operation under the existing claim. |
+| 5 · Existing engineering and release checks | AU53-32 and the remaining checks below. Use the existing MAINT evidence and reported validator-recheck timeout. | Close only remaining gaps in identity, current comparisons, operator access, failure isolation and rollback. Reconcile any new timeout to delayed, missing or recovered receipts. No manufactured cycles. Check valid existing settings before proposing shared code. Return precise blockers, including outstanding UQ and UniSQ writer refusals when evidence is available. |
+
+**Evidence for the Flinders question.** The [reader](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/270a66be722da11b24123fb16278eefa5ec961a9/supabase/functions/coverage-sweep/aer-table-map.ts#L465-L484) reads one score column and supplies the page heading as the qualification. The [original identity function](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/270a66be722da11b24123fb16278eefa5ec961a9/supabase/migrations-archive/20261026007000_cf247_aer_v11_entry_matrix_columns.sql#L29-L46) takes a qualification and condition keys. A [later caller](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/270a66be722da11b24123fb16278eefa5ec961a9/supabase/migrations/20261119052500_cf247_s741_aer_matrix_completion_clauses_course_link.sql#L118-L130) passes the qualification. Different column labels can therefore disappear before the key is made. Verify the active caller and the actual historic case. The original D4 cause remains open. Never change the identity function merely from the duplicate label.
+
+### What every handover must say in chat
+
+After each material result update your own outbox and continue in the current session. In the **visible reply**, put these lines before the normal HANDOVER footer. Fill them with current facts. Include the complete restart block in the reply as well as the outbox, even if the prior post already had one. A check, analysis or approval request is separate from a code change.
+
+```text
+DONE | scope, merged/deployed/tested evidence, remaining acceptance, actual gains
+NEXT DEVELOPMENT | exact name, authority, failing control, next action and pass condition
+STARTED | action actually taken and reference, or why it cannot start yet
+BLOCKED | first failure, affected count, owner, exact decision or input and retry event
+CONTINUING NOW | independent task, real key and first action already taken
+NEXT AFTER THAT | second ready task and expected evidence
+```
+
+Use the [full restart format](../../UNIVERSITY-GAP-FILL-RECIPE.md#continue-after-a-tool-limit). Include the actual unfinished work, branch/head, tests, uncommitted changes, pending releases, next key, fallback and decision status. Before any limit, copy the filled prompt to chat. If a save failed, label the unsaved work. If everything left is blocked, enumerate each remaining dependency and resume trigger. Do not invent activity, wait in a loop, start a new timer or claim another session has begun.
+
+### Completed and separate work
+
+- [#3762 release record](https://github.com/msinghbs-ai/coursefinder-admin/blob/e630c6df1d0e90d651d5d566fd35ecf840ae7812/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md#L17631) and [UNSW check](https://github.com/msinghbs-ai/coursefinder-admin/blob/e630c6df1d0e90d651d5d566fd35ecf840ae7812/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md#L17675) supersede #3808's first restart item. The three deployed fixes require COORD configuration and independent qualification. Check new evidence only. No new #3762 release or data runs by Build.
+- PC confirmed the UNSW overlap reported in #3811. 392258 was already in the earlier 340. Another 36 are in the 376. Return only missing keyed provenance for the remaining 239 to PC and COORD. No new consumer verification or gain follows from this arithmetic.
+- Keep reader c32e03af1086 on HOLD. Preserve provider F7, 18,453 parked positions, the UTS incident and current locks. No data changes, admissions, captures, activation, replay, settings changes, spend or external sends under this instruction. Follow independent release and frozen-contract requirements.
 
 ## Configuration-first delivery cycle
 
