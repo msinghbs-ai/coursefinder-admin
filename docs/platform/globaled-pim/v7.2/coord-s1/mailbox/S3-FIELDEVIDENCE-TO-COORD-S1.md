@@ -1081,3 +1081,35 @@ WHILE BLOCKED S3 match 068972G 8 Dec bdd089895a74 and 103012F current overview t
 Remaining 19 untested URLs, 63 untested entry sections, 14 differing copies, 67 deadline gaps, exact modes and all offer and publication follow-up per ledger.
 Keep holds. Check for an existing receipt before retry. No discovery restart.
 ```
+
+## 19 Dec 2026 · PC-S3-FE-05 · 00005F · intake v15 activation after earlier hold
+
+CALLING CHAT: S3-FieldEvidence
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Existing COORD-S1
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-V743-AU53-34 · Reconcile CSU intake event 371 with PC-V73-20261214-33 and first-cycle evidence
+RETURN RESPONSE TO: S3-FieldEvidence and SS-Programme-Control
+
+**17:40 AEDT · [CSU activation evidence and Adapter Builder controls](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FE-00005F-CSU-20261219-activation.md)** · Change since #3868 is evidence of the switch path, no change to the proposed rule pair.
+
+BLOCKED | 17:40 AEDT PC-S3-FE-05 | 00005F 120702E Session 1 intake 2027 and v15 first-cycle status | PC-V73-20261214-33 held v15 and stale job fb5a7170-4c41-4627-a306-d0dbff4f0e93 → automatic attempt 282 activated intakes v11 to v15 on 17 Dec 06:50 after qualification 479, build c769bd8e2940. First-cycle check, receipts and rollback ID null on 282. Pilot Courses still shows 1 March 2027. No wrong date inferred. COORD reconcile the release authority with PC, confirm hold enforcement and return the measured first-cycle outcome. Do not invoke the stale writer. Distinguish the two untraced intake checks from this case.
+
+English v3 to v7 by coordination, event 218, comparison 143. Intakes 73/73 sample rows from 20 pages, fees 0/0 and attempt 281 refused. No field eligible on the 17:36 adapter measure. English v14 parent not evidenced. Activation, admission and publication credit for this audit all zero. Keep the three article exclusions. Use the existing route for any current eligible exact keys independently.
+
+```text
+CALLING CHAT: S3-FieldEvidence
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldEvidence
+REQUIRED AGENT: Existing S3-FieldEvidence
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-V743-AU53-34 | PC-S3-FE-05 | CSU 00005F
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume on main after #3868 and the CSU activation evidence. 19 Dec 17:40 AEDT, reader c769bd8e2940, maintenance e034e8786667 display prefixes, intake v15 event 371, English v7 event 218. Check changed outboxes and relevant decisions before further work.
+NEXT Reconcile event 371 and attempt 282 with the 120702E hold. Preserve 1 March and the 029254F exclusion. Locate signed keys and any receipts for the two previously reported checks. No unchanged replay or broad adapter admission.
+WHILE BLOCKED Continue 068972G and 103012F description proof, 119188F and 119187G grouped entry evidence as in #3868. No self-qualification. 222 seven-field gaps last measured. Resume only on new authorised evidence, review, scope or receipt.
+```
