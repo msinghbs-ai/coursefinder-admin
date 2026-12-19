@@ -1,3 +1,5 @@
+s2069 Engine-CentralTermMonthOnlyProof (Platform Admin 19 Dec, #3832 item 4): a term-and-month row proves with configured month_formats, the page's own identity line and the start's own month
+
 s2068 provider-scoped mapping.schedule_only_min_rows (Platform Admin 19 Dec, #3832 item 2): a university's own reader rule fees.schedule_only_min_rows; global 5 unchanged
 
 Engine-TestEvidenceRetryReuse (V743-CI-RETRY-01, Platform Admin 19 Dec 16:07, #3858): an automatic retry reuses the verified bundle of a passing run of the same head; auto-merge re-runs a blocking cancelled run
