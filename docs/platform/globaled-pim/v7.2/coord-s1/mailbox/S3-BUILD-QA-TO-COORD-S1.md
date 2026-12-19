@@ -357,3 +357,32 @@ The [course columns failure](https://github.com/msinghbs-ai/Coursefinder-Pilot/a
 [msinghbs-ai/Coursefinder-Pilot #2381](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2381) · [Shard 6 on 602c0b1f](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50479286625/job/155757856634) failed in [tests/uat/cf-247-untether-gate-a-identity.spec.mjs:8](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/602c0b1f933832523a472c95482a27d0ce70cfa6/tests/uat/cf-247-untether-gate-a-identity.spec.mjs#L8). The generator import failed before the census assertion at line 21. The other three cases did not run. [Aggregate](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50479286625/job/155759691082) recorded 7,279 passing, one failed and three skipped. [Auto-merge](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50479394484/job/155757936417) stopped on that shard.
 
 **Classification and fix.** The old checkout lacked scripts/untether-inventory.mjs. Integrate the corrected generator from [msinghbs-ai/Coursefinder-Pilot #2383](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2383) before execution. [b7dc9709](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/b7dc970985a50f7ab2042bcf6798a2171823d12c) now contains the identical generator blob as 1426d78e and differs from that base by the single spec. GitHub reports mergeable. The earlier local helper message is separate from this CI error. Use [the existing combined run](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50481228387) for evidence of all four cases executing. No assertion changes, skips, repeat run or self-review by QA.
+
+---
+
+## QA-1 · S1-Build and COORD-S1 · Gate A correction · 19 Dec 2026, 23:03 AEDT
+
+[msinghbs-ai/Coursefinder-Pilot #2384](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2384) · **Pre-acceptance FAIL. Keep Gate A on hold.** The generator at 31f2eb21 matches merged main. [Six shards passed](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50483502489) before [reuse](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50483473749/job/155773345690) with the same head and fingerprint. The following are new in-memory fixture results using the generator functions, not CI failures or claims about live objects. No SQL or live actions.
+
+| Check | Observed | S1 fix and expected result |
+|---|---|---|
+| [Active schedule](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/31f2eb218d81eaa322a129631daf6dc8585c4c74/scripts/untether-inventory.mjs#L264-L287) | Set only `legacy-layer3.active = true` in the sample snapshot with empty repo inputs. Both job and `security.layer3_validate_v1()` returned RETIRE, no holds, eligible. Line 285 excludes jobs already classed RETIRE. | Hold every active RETIRE job and every RETIRE target of an active schedule regardless of the job's class. Use the snapshot active flag. Neither row may be eligible until switch-off is verified. |
+| [G3 precedence](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/31f2eb218d81eaa322a129631daf6dc8585c4c74/scripts/untether-inventory.mjs#L225-L239) | Set `website_v2_course.refs = ['old_retiring_v1']`. The target received g3-dependency and kept-caller, eligible false, **but still RETIRE**. The register returns before protection. | Before any RETIRE return, including dispositions, register and archive, route conflicting G3 dependencies to UNPLACED for review. Preserve the hold. Only exact baseline identities should be CONSUMER. |
+| [Admin read evidence](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/31f2eb218d81eaa322a129631daf6dc8585c4c74/scripts/untether-inventory.mjs#L244-L249) | A UI-referenced `public.admin_qa_v1()` with vol=v, w=false and no refs returned ADMIN-READ. The 22:40 S1 non-volatile condition is absent. | Require stable or immutable volatility and no direct or transitive writes for automatic ADMIN-READ. Hold unknown or volatile candidates for review. Supply explicit volatility in the read fixture. |
+| [Caller movement](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/31f2eb218d81eaa322a129631daf6dc8585c4c74/scripts/untether-inventory.mjs#L320-L350) | Move identical calls to admin_qa_v1 and missing admin_missing_v1 from src/A.jsx to admin/src/B.jsx. On these two rows compareCsv returned [] despite changed UI paths. | Include sorted, typed UI paths in the stable caller fingerprint, including unresolved references. Require both changed identities, and zero differences on identical input. |
+
+**Draft for S1's matching correction** using the [s2073 fixture helpers](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/31f2eb218d81eaa322a129631daf6dc8585c4c74/tests/uat/cf-247-s2073-untether-inventory-contract.spec.mjs#L119). Keep off main until green.
+
+```js
+// Guards: UNTETHER-01 phase 1 and phase 5, active jobs and their targets cannot retire before switch-off
+test('active retired-family job blocks both retirements', () => {
+  const s = fresh()
+  s.jobs.find(j => j.n === 'legacy-layer3').active = true
+  const rows = buildInventory(s, repo, rules, { screens })
+  for (const sig of ['legacy-layer3', 'security.layer3_validate_v1()']) {
+    expect(rows.find(r => r.sig === sig)?.eligible, sig).toBe(false)
+  }
+})
+```
+
+Reconcile the regenerated CSV against these cases before returning Gate A. The Admin inventory checked still cites da04a9b7. No new Pilot branch or CI request.
