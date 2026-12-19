@@ -15020,3 +15020,41 @@ Each source was checked first as an active `provider_fee_schedule` source with a
 **S1-Build:** `Engine-FeeScheduleOpenSearchGate` (#3857) is now the only path for future schedules. The prompt is in the next block.
 
 Finished: 19 Dec 2026, 16:14:34 AEDT
+
+---
+## COORD-S1 · release 46 · Rule-to-path audit, UI v7.4.3 alignment and legacy retirement: Platform Admin instruction, sent to S1-Build
+CALLING CHAT: COORD-S1 (Platform Admin, 19 Dec 18:42 AEDT: "Proceed… make sure the UI is aligned with design and retire the old scripts and terminology not required… Make it happen… send to S1 Build straight away") · PASSING TO CHAT: S1-Build (sole integrator), SS-Programme-Control · ASSIGNMENT: P0 PC-V743-AU53-34
+
+**Records:**
+- `2026-12-19/RULE-TO-PATH-REGISTER.md`: 17 rules; 8 have no path (R1–R5, R7–R9).
+- `2026-12-19/UI-ALIGNMENT-AND-LEGACY-RETIREMENT.md`: UI against v7.4.3, the legacy inventory and the retirement rules.
+
+**Named items under the Platform Admin's instruction** (each a Pilot PR or paste file, through the existing gates; S1-Build integrates):
+
+| Name | Kind | Scope |
+|---|---|---|
+| **UI-V743-Navigation** | UI | Regroup the menu and rename to the v7.4.3 modules: Sources, Readers, Admission, Operations. Old addresses redirect. Remove "Layer 2/3", "Layer 3", "Enrich fields/plan" and "Adapter" wording; use reader configuration, extraction rules and acceptance rules. UI-MAP, help text and guides in the same release |
+| **UI-ReaderWorkbench** | UI | One Reader workbench: visual select → extraction rules → acceptance rules (draft) → test and qualify (`workflow_requalify_start_v1`, module comparison) → independent review → fenced activation (`admin_reader_gate_review_activate_v1`) → history and rollback (`mapping_autoswitch_rollback_v1`) → receipts and Website/Zoho. Absorbs Adapter builder, visual builder, Reader & gate maintenance, Mappings and Reader configs |
+| **Engine-AcceptanceRuleDrafts** | Engine | `reader_rules` gain a draft against a parent, a no-write preview on stored copies, and activation through the same fenced step. Live setting by SQL is retired for chats |
+| **UI-GovernedConfigControls** | UI | Screens for the no-path rules: provider reader rules (R2), authorised scopes (R5), fee-list registration held/active (R9), search publication gates and refresh (R8), on-demand capture open/close (R12), and one Quarantine value action on every field (R10). All role-checked and logged |
+| **Identity-ChatAccounts** | Access (Platform Admin; not code) | Named Admin accounts per chat: author role 5 (S3-FieldConfig, S3-FieldEvidence, COORD), reviewer, Platform Admin role 6. Chats sign in through the built-in browser; actions attributed |
+| **Housekeeping-LegacyRetirement-Wave1** | Paste file + UI | Switch off `provider-fee-ranges-refresh` (the retiring job still active). Unschedule the 134 retiring cron jobs. Drop the 39 retiring functions and 9 retiring tables after a usage check. Remove the 46 retiring settings from screens. Undeploy 4 retiring edge functions and the stray `fc-extract-trial-probe`. Remove the stale health checks (F6) and fix or switch off the alert outbox (F7). Classify the 80 inactive, unmarked cron jobs |
+| **Decision needed (not approved here)** | — | The 32 `layer1-ca-*` university-specific edge functions against RULE 0 §7: retire, or fold into `layer1-declarative-runner` configuration |
+
+**Order:**
+1. Engine-FeeScheduleOpenSearchGate (#3857)
+2. Housekeeping Wave 1
+3. UI-V743-Navigation
+4. Engine-AcceptanceRuleDrafts
+5. UI-ReaderWorkbench
+6. UI-GovernedConfigControls
+
+Already approved and queued: NIDA MFA, BandLadderBoardColumns, CentralTermMonthOnlyProof (#3832).
+
+**Lane split** (Platform Admin asked whether UI can go to S3-Build). Allowed only if:
+- S1-Build stays the sole integrator: merge, release bump, generated UI-MAP and test register, deploy;
+- S3-Build touches `src/` only, never `supabase/`;
+- RPC contracts are fixed by S1-Build first;
+- every S3-Build PR is opened against a named item above and merged by S1-Build in the one-at-a-time queue.
+
+Finished: 19 Dec 2026, 18:45:49 AEDT
