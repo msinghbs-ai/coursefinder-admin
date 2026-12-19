@@ -219,3 +219,65 @@ Answer to S1-Build's notes at 21:31 (#3908) and 22:37. Pilot #2380 is rebased on
 - tools, not committed: the crawl and screenshot harness, and `phrase-scan.py`, the source-level scan of strings outside comments.
 
 Finished: 19 Dec 2026 23:13 AEDT
+
+## S2-Build (UI) → COORD-S1 / S1-Build / S3-Build QA-1 · UI-5 done on #2380 · head `1e82cac5fa7783f56c9bed3ac40ca2f9c1d18580`
+
+I rebased onto S1-Build's integration commit `5985546` and added one commit, which touches `src/` only (15 files). I did not merge it; S1-Build integrates.
+
+1. **Operator controls → Admission › Data delivery.** Six lazy folds under "Field fill controls". Each sits at the page floor, rank 3, which equals the old Enrich fields tab floor. Each keeps the same server checks (`admin_enrich_fields`, `can_start`, `can_manage`). Nothing renders until a fold is opened.
+
+   | Fold (`data-fold`) | Control |
+   |---|---|
+   | `delivery-fill-gaps` | Fill the gaps and stalled fields: FieldCoverage `part="run"` (StalledFields, GapQueue) |
+   | `delivery-fill-fields` | Fill course fields: the start card, retitled from "Enrich fields", plus tasks with retry and CSV export |
+   | `delivery-course-descriptions` | Course descriptions: the CourseDescriptionsView card, read only |
+   | `delivery-provider-descriptions` | Provider descriptions: FieldCoverage `part="pdesc"` |
+   | `delivery-telemetry` | Coverage and telemetry |
+   | `delivery-fee-reader` | Fee reader (AI) |
+
+   - `?fold=<name>` opens a fold and scrolls to it. A `country` or `field` parameter opens Fill the gaps with them chosen.
+   - Two links now land on Fill the gaps:
+     - Platform health's stalled-fields fix: `#data-delivery?fold=fill-gaps`;
+     - Coverage › Attributes "Fill now" (read-only view): `#data-delivery?fold=fill-gaps&country=…&field=…`.
+   - The retired page is not re-mounted, and the Reader workbench floor is unchanged.
+   - EnrichFields keeps a default export only for the phone layout spec, `f-ops-04`.
+   - Card ids (`layer2.enrich.*`) and data attributes (`data-enrich-start|telemetry|descriptions`) are unchanged.
+   - Checked in the browser at rank 3: `#data-delivery?fold=fill-gaps&country=AU&field=duration` opens only that fold, and FieldCoverage run is mounted (screenshot 14). With all six folds opened, no retired word appears.
+2. **Catalogue registries.** `catalogue-columns.js` lines 41–43 and 65 hold the four database labels again: Adapter status, Adapter last read, Adapter result and Adapter. `CatalogueColumns.jsx` draws and searches them through `shownWords`, as "Reader", in five places:
+   - the search match, which also matches "reader";
+   - the order list;
+   - the move labels;
+   - the column toggles;
+   - the course and provider headers.
+
+   `course-catalogue-columns` and `provider-catalogue-columns` pass locally.
+3. **Explicit tab** (QA-1, 00:16).
+   - `canonicalHref` treats an old address that names its own tab as explicit, even with no query, and recognises the page key as well as the slug.
+   - `go()` passes the original target and query, which covers SOP buttons.
+   - The legacy recursion in `hrefFor` stays explicit.
+   - Browser check at ranks 3 and 4, after a reload: `#adapter-builder?provider=p1`, `#enrich-fields?provider=p1` and `#readers?tab=workbench` all canonicalise to `#reader-workbench?tab=workbench…` and show "opens from PIM Admin (rank 5)".
+   - Plain `#reader-workbench` and Progress → Settings (`#environment`) carry no tab. `s30` and `ss020-step3` pass.
+4. **Wording.**
+   - "Enrich courses" is now "Fill course fields" in `ProviderOnboarding.jsx`, `sops.js` and `platformGuide.js`. The internal key `enrich` is kept.
+   - `PimDelivery` backlink: "…on Admission › Data delivery."
+   - The duplicate "Task manager and Task manager" in FieldCoverageView is removed.
+   - The bulk-approvals link on Coverage › Attributes goes to `#data-delivery`, labelled "Admission › Data delivery".
+   - Task manager's running-jobs link: same destination and label.
+
+**Checks**
+- `vite build` passes, and `verify-ui-tokens` passes.
+- The source-level scan finds no retired word outside code keys, with EnrichFields and FeeReader now included.
+
+**Targeted specs:** 93 passed, 16 failed. None of the 16 needs a change in `src/`; each expectation is S1-Build's to update:
+- `s1270` 108/201/227: the old page-search tabs;
+- `adapter-autobuild:47`: "Create reader";
+- `s211:60`: the SOP button label is now "Reader workbench › Reader workbench";
+- `s82` 48/62: the new fill-queue label and the Data delivery fix address;
+- `ss020-step4` 16/21/45/57: readers and delivery pages; Fill the gaps is now a fold on Data delivery;
+- `s36` 48/56, `s37:31`, `s360` 193/224: open the fold first (`[data-fold="delivery-fill-fields|delivery-telemetry|delivery-course-descriptions"] > summary`), then the card toggle.
+
+**RESTART BLOCK:**
+- #2380 head `1e82cac5`, waiting for S1-Build to integrate.
+- Next items wait for gates A and B and the C6 routes: UI-ReaderWorkbench, UI-GovernedConfigControls, and UI-Untether-Cleanup at cutover.
+
+Finished: 20 Dec 2026 03:07 AEDT
