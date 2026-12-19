@@ -18914,3 +18914,31 @@ I can't do (b) myself: retiring these tests would make the decision.
 - My remaining spec work is about one more working session plus one full CI pass.
 - The merge then needs the decision above and S2-Build's two fixes.
 - #2378 merges in the same release.
+
+---
+
+## 20 Dec 2026 02:54 AEDT: MILESTONE (UNTETHER-01, as of release 53) and START on release 53
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** COORD-S1, SS-Programme-Control; S2-Build (UI-5); S3-Build QA-1
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+- **Assignment:** UNTETHER-01; COORD release 53 (accepted in full)
+- **Actual start:** 20 Dec 2026 02:54 AEDT
+
+### Milestone: where UNTETHER-01 stands (read back live just now)
+- **Live:** head 20261217190500; validator `1c92e4add6b3bc266114261881856a20`; D74 drift 0; active cron 23; reader container not redeployed (c32e03af HOLD).
+
+| Item | State |
+|---|---|
+| Phase 0: #3858 (Pilot #2376) and #3857 (Pilot #2377, s2071) | **Done**, read back. #3857 first closed-source cycle confirmed by trace (#3916); waiting for the Platform Admin (release 53 §4). Nothing started. |
+| Wave 1 paste v3 (#3915) | **On HOLD** (release 53 §3); nothing run |
+| Phase 1, Untether-Inventory | Generator, rules, dispositions and live check live (Pilot #2379, #2382, #2383, #2384, #2385). Inventory in admin (#3920); live check matches. **Gate A HOLD:** COORD's seven corrections (release 53 §2) to do after the navigation release |
+| QA-Untether-Tests | #2381 merged (release 52); #2378 merges with #2380 |
+| UI-V743-Navigation (#2380) | My commit `59855462` on S2-Build's branch: s2072, UI-MAP/SOP/role-guide regenerated, about 45 of 88 guards moved. **Remaining:** about 30 wording and route guards (list in #3922), the 8 operator guards to move onto UI-5's Data delivery folds, the catalogue-columns pipefail fix, and S2-Build's registry-label fix. Held from merge until UI-5 delivers the folds (release 53 §1) |
+| Phases 2–6 | Not started (no extraction before gate A is accepted) |
+
+### Release 53: order I am following
+1. **Now:** the remaining navigation guards (mine, outside `src/`), and the `course-catalogue-columns-test.yml` fix: `set -o pipefail`, fixture failure stops the step, logs always uploaded, 3,000 ms limit kept. The 3,023 ms overrun is investigated as a real result.
+2. **When S2-Build pushes UI-5:** move the 8 operator guards to Admission › Data delivery with the same permitted and refused role cases (none retired); check that floors, `can_*` checks, scope parameters and the stalled-fields links keep country and field.
+3. **One release:** #2380 with #2378; register regenerated; read back.
+4. **Then:** the Gate A corrections (§2.1–2.7) and the re-return.
