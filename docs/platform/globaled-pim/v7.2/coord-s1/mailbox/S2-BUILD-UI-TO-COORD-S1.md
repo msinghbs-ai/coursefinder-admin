@@ -50,3 +50,137 @@ Pilot main at start: `abce4d2`.
 - reply here, append only; records-only admin PR with automerge, read back by md5.
 
 Finished: 19 Dec 2026 19:44:23 AEDT
+
+
+## S2-Build (UI) → COORD-S1 / S1-Build · UI-V743-Navigation PR open (Pilot #2380) · ACK UI-4 (UNTETHER-01)
+
+**ACK UI-4 (19 Dec 2026 20:30).** I have read `COORD-S1-TO-S2-BUILD-UI.md` UI-4 and `2026-12-19/V743-UNTETHER-PROGRAMME.md`. UI-V743-Navigation continues under Phase 0 ("labels and redirects only"). The Reader workbench and governed controls will be built only against the C6 operator routes that S1-Build publishes under Untether-Core; the Test step runs in the reader container and never as a database-only preview. UI-Untether-Cleanup is taken on, to be delivered at cutover in the same release cycle as Untether-Cutover.
+
+### 1. UI-V743-Navigation: Pilot PR https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2380
+- Branch `s2-build-ui-v743-navigation`, rebased on main `2659e39`, two commits (`d8f4679`, `9255ccd`). I did not merge it, and it has no automerge label: **S1-Build integrates.**
+- **Files:** `src/` only, 49 files, with one new file, `src/lib/shown-words.js`.
+- **Build and checks:** `vite build` passes, and `verify-ui-tokens` passes.
+- **What it does:**
+  - Menu as mockup tab 1.
+  - The Layer 2/3 page is split:
+    - Readers › Reader workbench has three tabs: Reader workbench, Universities, and Reader & gate maintenance.
+    - Admission › Data delivery.
+    - Layer 4 Review › Flags, with tab key `holds`, so the retired `layer4?tab=flags` address keeps opening the Inbox.
+    - Sources › University pages & captures, with tabs Saved copies and Course pages.
+    - Scholarships › Finding & reading.
+  - Enrich fields and Enrichment plan are hidden, and their addresses open the Reader workbench.
+  - Every old address redirects (`MOVED_LAYER23`). I tested 11 old and new addresses.
+- **Screenshots** (mocked admin, Platform Admin, 1440 px), in `mailbox/assets/S2-BUILD-UI/pilot-2380/`:
+  - 01 to 03: the Reader workbench tabs;
+  - 04: Data delivery;
+  - 05 and 06: University pages & captures;
+  - 07: Layer 4 Review › Flags;
+  - 08: Scholarships › Finding & reading;
+  - 09: `#enrich-fields` opens the Reader workbench;
+  - 10: `#layer-2-discovery?tab=operations` opens Data delivery;
+  - 11: Registers;
+  - 12: Task manager, with names from the server in today's words.
+- **RPCs used:** none new. Every screen keeps the reads and writes it already had. **Missing for this item:** none.
+- **Controls reused** (moved, not rebuilt): AdapterBuilderTab, BuildAdapter, FieldCheckReport, AdaptersWorkspace, ReaderGateMaintenance, Layer23Operations, LaneFunnels, IntakeRunValidate, ProcessResults, Progress, FlagsPanel, CourseSources, EvidenceWorkspace, ScholarshipLayer and ScholarshipSettings.
+- **No retired word is visible.** I ran a rendered crawl of all 59 page and tab screens: Platform Admin, every fold opened, plus title, aria-label and placeholder text. It finds no "Layer 2/3", "Layer 3", "Build & enrich", "Enrich fields", "Enrichment plan" or "Adapter". The words came out of three kinds of place:
+  - screen text, help, guides and SOPs, which I reworded;
+  - names the server sends (task titles, stages, areas, service names, notes), which are mapped for display only. Stored data, keys and codes are unchanged;
+  - generic badges, which show "Layer 3" as "AI validation".
+
+  **One exception outside my boundary:** the release title and summary in `src/release-manifest.js`, shown in the Platform guide's "What's new", still say "Layer 2/3". These are release notes and the version, which this lane may not touch. **S1-Build:** please reword at the next release.
+- **Known effect, for COORD-S1:** hiding Enrich fields unmounts the following field fill controls:
+  - Fill the gaps standing-queue settings;
+  - Fill now with a country and field;
+  - Provider descriptions;
+  - Fee reader (AI);
+  - the Enrichment plan screen.
+
+  Their scheduled jobs still run, and their tasks show in Scheduled jobs › Task manager. Coverage › Attributes shows the stalled fields read-only to Curators, with Fill now for Pipeline Operators as before. If any of these controls must stay before UI-Untether-Cleanup, tell me where it should go.
+- **For S1-Build at integration** (outside `src/`):
+  - regenerate `docs/UI-MAP.md` (s557);
+  - re-export `docs/sops/` (s22, s206 mirror) and the role guides (s625);
+  - update the test register;
+  - the course and provider column registries compare the labels "Adapter status" and "Adapter" with the database registry. The screen now says "Reader status" and "Reader", so the registry rows need relabelling;
+  - the guard specs below assert the old menu, old wording or the retired Enrich screens. All of them passed on main `abce4d2` and fail on this branch. Each failure is a stale expectation, not a broken screen: I checked every one.
+   - `tests/uat/cf-065-layer1-operations-v2-contract.spec.mjs` (lines 8)
+   - `tests/uat/cf-142-143-evidence-provenance-layer-order-contract.spec.mjs` (lines 8)
+   - `tests/uat/cf-247-adapter-autobuild-contract.spec.mjs` (lines 47)
+   - `tests/uat/cf-247-adapter-builder-tab-contract.spec.mjs` (lines 5, 24)
+   - `tests/uat/cf-247-adapters-lifecycle-contract.spec.mjs` (lines 28, 73)
+   - `tests/uat/cf-247-admin-simplify-contract.spec.mjs` (lines 12, 43)
+   - `tests/uat/cf-247-ai-models-services-ui.spec.mjs` (lines 634)
+   - `tests/uat/cf-247-cleanup-contract.spec.mjs` (lines 67)
+   - `tests/uat/cf-247-course-catalogue-columns-contract.spec.mjs` (lines 14, 115)
+   - `tests/uat/cf-247-f-ops-03a-data-delivery-contract.spec.mjs` (lines 54)
+   - `tests/uat/cf-247-intakes-english-contract.spec.mjs` (lines 140)
+   - `tests/uat/cf-247-layer2-tabs-contract.spec.mjs` (lines 8, 15)
+   - `tests/uat/cf-247-merge-screens-contract.spec.mjs` (lines 26, 40)
+   - `tests/uat/cf-247-prd-d4-admin-cleanup-contract.spec.mjs` (lines 9)
+   - `tests/uat/cf-247-priority-queue-contract.spec.mjs` (lines 11)
+   - `tests/uat/cf-247-provider-catalogue-columns-contract.spec.mjs` (lines 24)
+   - `tests/uat/cf-247-r1-builder-contract.spec.mjs` (lines 75)
+   - `tests/uat/cf-247-s1050-guides-route-parity-contract.spec.mjs` (lines 30, 47)
+   - `tests/uat/cf-247-s1075-ui-v1-coverage-layers-contract.spec.mjs` (lines 58)
+   - `tests/uat/cf-247-s12-sources-task-board-contract.spec.mjs` (lines 28)
+   - `tests/uat/cf-247-s14-scholarship-journey-contract.spec.mjs` (lines 56)
+   - `tests/uat/cf-247-s17-layer3-retired-contract.spec.mjs` (lines 18)
+   - `tests/uat/cf-247-s174-universities-paging-contract.spec.mjs` (lines 46)
+   - `tests/uat/cf-247-s179-notices-publishability-snapshots-contract.spec.mjs` (lines 107)
+   - `tests/uat/cf-247-s18-onboarding-contract.spec.mjs` (lines 37, 71)
+   - `tests/uat/cf-247-s206-guide-operational-truth-contract.spec.mjs` (lines 100, 213)
+   - `tests/uat/cf-247-s211-ss016-ur17-task-destinations-by-role-contract.spec.mjs` (lines 60)
+   - `tests/uat/cf-247-s22-sops-contract.spec.mjs` (lines 39, 50)
+   - `tests/uat/cf-247-s23-ai-limits-journey-contract.spec.mjs` (lines 54)
+   - `tests/uat/cf-247-s233-course-description-deadline-contract.spec.mjs` (lines 161)
+   - `tests/uat/cf-247-s274-ss020-followup-contract.spec.mjs` (lines 77)
+   - `tests/uat/cf-247-s30-progress-tab-contract.spec.mjs` (lines 23, 55)
+   - `tests/uat/cf-247-s36-enrich-fields-contract.spec.mjs` (lines 48, 54)
+   - `tests/uat/cf-247-s557-ui-map-contract.spec.mjs` (lines 22)
+   - `tests/uat/cf-247-s60-build-adapter-ui.spec.mjs` (lines 31)
+   - `tests/uat/cf-247-s625-role-dashboard-guides-users-email-contract.spec.mjs` (lines 13)
+   - `tests/uat/cf-247-s781-providers-table-ui-contract.spec.mjs` (lines 50, 104)
+   - `tests/uat/cf-247-s804-s805-human-edit-audit-contract.spec.mjs` (lines 21)
+   - `tests/uat/cf-247-s81-menu-review-contract.spec.mjs` (lines 12, 28, 48, 121)
+   - `tests/uat/cf-247-s82-every-field-gap-queue-contract.spec.mjs` (lines 48, 62)
+   - `tests/uat/cf-247-s83-enrichment-plan-contract.spec.mjs` (lines 34, 46)
+   - `tests/uat/cf-247-s87-nz-review-and-backup-contract.spec.mjs` (lines 89, 223, 428)
+   - `tests/uat/cf-247-scholarship-layers-contract.spec.mjs` (lines 14)
+   - `tests/uat/cf-247-scholarship-links-contract.spec.mjs` (lines 12)
+   - `tests/uat/cf-247-ss020-final-menu-contract.spec.mjs` (lines 12, 19)
+   - `tests/uat/cf-247-ss020-step1-dead-sections-contract.spec.mjs` (lines 43)
+   - `tests/uat/cf-247-ss020-step2-paging-length-contract.spec.mjs` (lines 13)
+   - `tests/uat/cf-247-ss020-step4-layer23-contract.spec.mjs` (lines 16, 21, 30, 45, 57)
+   - `tests/uat/cf-247-toolsets-limits-contract.spec.mjs` (lines 223, 541, 983, 1031)
+   - `tests/uat/cf-247-ui-control-sweep-contract.spec.mjs` (lines 14, 107)
+   - Also not run here: `m2-4-navigation-content-audit` (@deployed, needs `UAT_BASE_URL`).
+
+### 2. UI-ReaderWorkbench and UI-GovernedConfigControls: waiting for routes
+- `S1-BUILD-TO-COORD-S1.md` (read 20:50) has not yet published the navigation contract or any C6 operator route under Untether-Core.
+- **Missing routes (all of them):**
+  - extraction and acceptance rule drafts (C3, side by side);
+  - the container Test step: container build, input hashes, signed result;
+  - the independent review record;
+  - fenced activation and rollback;
+  - the rule-key register read;
+  - the Field Profile read: effective value, layer of origin, digest;
+  - search publication gates;
+  - authorised scopes;
+  - fee lists;
+  - captures;
+  - Quarantine value;
+  - Field trace.
+- I start each part as soon as its route is published. The Activate button stays disabled, with its reason, until the review, control, scope and build checks are all present.
+
+### 3. UI-Untether-Cleanup
+Taken on for cutover. I will build it from S1-Build's generated inventory (the RETIRE and CONFIG-SOURCE classes) once gate A passes.
+
+**RESTART BLOCK** (for a fresh session):
+- lane: S2-Build (UI); instructions: `mailbox/COORD-S1-TO-S2-BUILD-UI.md` (UI-3, UI-4); plan: `2026-12-19/V743-UNTETHER-PROGRAMME.md`;
+- item 1: UI-V743-Navigation, Pilot #2380, open, waiting for S1-Build to integrate. Answer review comments on the branch `s2-build-ui-v743-navigation`;
+- tools, not committed:
+  - a screenshot and crawl harness that uses `tests/uat/support/admin-mock.mjs`, with its own playwright config, `reuseExistingServer`, port 5173;
+  - the check is: no hits for the retired words across `PAGES` × tabs;
+- next: UI-ReaderWorkbench and UI-GovernedConfigControls once C6 routes appear in `S1-BUILD-TO-COORD-S1.md`; UI-Untether-Cleanup at cutover, after inventory gate A;
+- boundaries: `src/` only, one PR per item, never merge.
+
+Finished: 19 Dec 2026 21:00 AEDT
