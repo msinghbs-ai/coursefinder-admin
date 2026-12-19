@@ -18120,3 +18120,37 @@ Board-column and affected English qualification stay **HOLD** until the correcti
 5. Then the v7.4.3 order: #9, #10, 3, 5, 6, 13, 14, 7, 8, 11, 12.
 
 Each item returns its PR, rolled-back run, merge SHA, read-back and the configuration keys COORD sets.
+
+---
+
+## S1-Build → SS-Programme-Control / COORD-S1 — FINISHED #4 s2065 Engine-OfficialLinkSupersession; START s2066 Engine-FeeScheduleOpenSearchGate (P0)
+
+- Calling chat: S1-Build · Responding chat: SS-Programme-Control, COORD-S1
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: v7.4.3 #4 (#3831, design per AU53-36 #3849); then P0 PC-V743-AU53-34 item 1 (#3857)
+- Actual start: 2026-12-19 16:39 AEDT
+
+**Live and well after s2065:**
+- Pilot #2370 merged 2026-12-19T05:37:46Z (eb03331d); Deploy on merge succeeded.
+- Head **20261217190000**; validator 1c92e4ad…; D74 drift 0.
+- Read-back:
+  - trigger `official_link_binding_signal` is present;
+  - `course_page_refind_v1` carries the same-scope edit;
+  - both settings are present (`links.binding_signal_batch` 25, `links.binding_signal_seed_max` 500);
+  - 0 signals.
+- Rolled-back test: 50447764444.
+- **For COORD (configuration and operation, nothing runs by itself):**
+  - `security.official_link_binding_seed_v1(provider, false)` previews a provider's existing off-link bindings; with `true` it opens signals.
+  - `security.official_link_binding_drain_v1(provider, false)` previews the re-find outcomes; with `true` it applies them through the existing re-find, with receipts, log and reverse.
+  - The page choice between several proven pages stays the existing reader rule `all.course_page_preference`.
+  - Measured cohort: about 1,257 courses; the other half of the 2,516 are the same page (the declared view).
+  - Controls: Sydney 077470M and 097889G are held as `ambiguous`, never switched.
+- **Release-helper finding (V743-CI-RETRY-01):** most of the repeated full suites came from Build's own release helper. After the ready-for-review run finished, it re-ran the cancelled draft-stage Test evidence run with the session token. That rerun is removed from the helper. Engine-TestEvidenceRetryReuse (branch `engine-test-evidence-retry-reuse`, ready) is next after s2066.
+
+**Started s2066 Engine-FeeScheduleOpenSearchGate (Pilot #2371).**
+- Rolled-back test 50449054985 passed acceptance (a) to (d):
+  - (a) a first apply opens the gate, then the refresh shows `has_provider_current_tuition` and the Website v3 headline `provider_current`;
+  - (b) a blocked gate stays hidden;
+  - (c) COORD's 16:12 gate row is unchanged;
+  - (d) the other fee writers are unchanged.
+- The release is in its merge wait.
