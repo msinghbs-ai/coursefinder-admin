@@ -278,7 +278,69 @@
         "sha256": "162b7b28448511c3b50f4696e21a5288815cb1962d244344a340cbc6b533f0a0"
       }
     ],
-    "review": "No applicable India level and no Nepal country row on these three checks. Rule 5 fallback only. Do not map course requirements or percentages to a country minimum."
+    "review": "No applicable India level and no Nepal country row on these three checks. Rule 5 fallback only. Do not map course requirements or percentages to a country minimum.",
+    "section_review": {
+      "status": "BLOCKED before independent qualification. Do not save as live. Minimal proposed provider override of aer.heading_sections for comparison only. Never duplicate the three queued reads.",
+      "supersedes_for_this_test": "C-rule-drafts.json 00026A generic Entry requirements / English Language Requirements. Use the unique Qualifications heading. Mandatory for course entry occurs twice. Education route controls only.",
+      "field": "aer.heading_sections",
+      "extract_and_gate": [
+        "start=Qualifications",
+        "stop=International qualifications",
+        "kind:prior_qualification=(i) a bachelor degree or higher in a cognate discipline",
+        "kind:prior_qualification=(ii) a bachelor honours degree",
+        "kind:prior_qualification=(iii) a bachelor degree in a non-cognate discipline",
+        "kind:prior_qualification=(iii) A graduate certificate or a graduate diploma in the same stream",
+        "or=OR",
+        "audience=per_course",
+        "international_marker=Available to student visa holders",
+        "domestic_marker=Domestic students",
+        "domestic_marker=Not available to student visa holders",
+        "domestic_marker=Unavailable to student visa holders",
+        "edition=International students, 2027 entry",
+        "marker_lines=20",
+        "boundaries=unique",
+        "max_lines=8"
+      ],
+      "controls": [
+        {
+          "code": "118432G",
+          "course_id": "441b7b08-fdb4-472d-8adb-9ac589a15171",
+          "evidence": "529ce572-b13d-44b1-8523-2b24c739543c",
+          "sha256": "dc79aeff85941e517b89e3eb148fb7d2bd1ccf029c6e72c05169dacf36069692",
+          "rendered_lines_before_qualifications": 80,
+          "expected": "All three alternative routes in the same order with two OR links. Preserve every condition."
+        },
+        {
+          "code": "118468F",
+          "course_id": "61c680de-33e4-4dd0-a14c-7cfcb3519db7",
+          "evidence": "067317b5-1ac5-4256-9b21-dfa51f52bcf7",
+          "sha256": "b4f6f11e1eda9e7b74d32fa5cc591448a7a0036302a2e70a31da9c9d14ab6393",
+          "rendered_lines_before_qualifications": 76,
+          "expected": "All three alternative routes in the same order with two OR links. Preserve every condition."
+        },
+        {
+          "code": "055693M",
+          "course_id": "08a3232a-c4bb-4264-a3e6-e5e8cd6a86c2",
+          "evidence": "c8626b85-cbbb-464f-b1ea-d646277dcdf2",
+          "sha256": "ab8b5b8f70c653d9f99d0fa07ffdee9e18da4781411f0cd710cbd6f43f04fa16",
+          "rendered_lines_before_qualifications": 79,
+          "expected": "No educational studies pathways. Honours recency condition."
+        }
+      ],
+      "proof": {
+        "code": "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/51647f883fbd0ca38b3147e7d07c16fbcd5adfb6/supabase/functions/coverage-sweep/aer-table-map.ts",
+        "deployed": "Supabase coverage-sweep ACTIVE v462. Reader and index byte-matched Pilot #2368. Verified hashes of three displayed pages against the register. Local execution on reconstructed excerpts with measured distances, not raw page-text-v1 output or a live preview.",
+        "result": "Both spaced tests refused edition_unproved. All three pages have a nearby positive availability statement but no 2027 within the preceding 20 displayed lines or block. Do not infer a current entry year from tuition. The reader only accepts a lookback of 0–20.",
+        "counterfactual": "Moving the edition next to each block for a control returned three exact quotes each, all joined_by null. Separate OR lines in the control return null, or, or. Removing option ii returns two rows. Do not activate even if the edition becomes provable until alternatives and completeness pass.",
+        "negative_controls": "No rows on domestic, not available, stale edition, repeated section or a different honours clause. The constructed not-available case reports ambiguous because it also contains the positive phrase."
+      },
+      "acceptance": [
+        "Run the exact signed page-text-v1 input, check hash, correct printed CRICOS, active course, actual international view and matching edition. Keep lock, earlier value, duplicate, in-flight, and per-offering checks.",
+        "118432G must retain the third route's equivalent two years full-time professional experience condition. 118468F must retain the same-stream qualification requirement. Require exactly three complete alternatives and two OR joins for each. Check competing prerequisites and exceptions. No truncation or unmatched requirement lines.",
+        "Reject partial groups, other specialisations, ambiguous identity, stale edition, domestic, unavailable and mixed pages. Require no unintended provider-wide changes. One missing heading, condition or pathway blocks that course.",
+        "Only a new, independently qualified version may proceed. Layer 4 only. Do not infer an Indian or Nepalese score, approve, publish or resubmit."
+      ]
+    }
   },
   "delivery": {
     "use_existing": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-Sydney-20261219.json / delivery",
@@ -357,5 +419,52 @@
       "Require the full current signed copy, effective profile and mapping, no lock or existing value, current qualifying build, matching term, explicit close before start and existing unexpired scope. Any stale input or conflicting clause stops the affected key."
     ],
     "proof_dependency": "The s2023 term-row reader calls config_date_v1 on the close token. A relative phrase needs a proved year. s2060 uses a dated central table. Do not mistake #3832 month-only start matching for approval to synthesise the course deadline year. Check an existing protected course-relative proof first. If unavailable, return the narrow generic gap without implementing an unapproved change."
+  },
+  "activation_check": {
+    "observed": "2026-12-19 15:44–15:53 AEDT",
+    "status": "Release qualified Sydney controls immediately after independent verification. The draft in this record failed. No live save, activation or admission.",
+    "pilot_snapshot": {
+      "scope": "AU53 / 00026A only / all fields / 2027",
+      "prefixes_only": true,
+      "review": "d75171398898",
+      "review_reader": "c769bd8e2940",
+      "drafts": 0,
+      "selectable": 0,
+      "active_modules_reported_on_v40": [
+        "fees",
+        "intakes"
+      ],
+      "content": "12b5d33cab9b",
+      "field_digests": {
+        "academic_entry": "9334b46c951d",
+        "description": "9334b46c951d",
+        "delivery": "9334b46c951d",
+        "intakes": "eb755be39a91",
+        "deadline": "7c5a266ec199",
+        "english": "8a31b588cbf5"
+      },
+      "d74_rules": {
+        "intakes": "4c8e50c17577",
+        "deadline": "d26a2e8e1a22",
+        "english": "66c93023ac60"
+      },
+      "configuration_possible": {
+        "academic_entry_reader": 94,
+        "description_reader": 90,
+        "intakes_reader": 42,
+        "intakes_year": 21,
+        "english_reader": 1
+      },
+      "interpretation": "248 first-stage flags. Not distinct courses or proven recoveries. No change to the 649-course baseline. Field Profile prefixes cannot authorise a write. Verify full current inputs and actual confirmed build. Keep c32e03af1086 HOLD.",
+      "deadline": "No course_section_layout, central_term_layout or term_row_layout. Year sources quote only. Keep date_role_patterns. 255 not read, 226 identity, 166 absent on page, 2 interval. #3832 month proof must exist before first 000681C preview. No synthetic starts or blanket date.",
+      "delivery": "272 of 272 resolved in this maintenance view. This does not prove canonical delivery on 006430G or 064059G. Preserve both render holds and any campus fallback until direct proof.",
+      "description": "120793H prior 389-character text held by length on 5 Dec from cec2b2f6. The bound 12 Dec copy is 52e3609c. Do not relax length, truncate or retry stale work. Require a changed-input comparison before attributing any of the 90 maintenance flags to this cause."
+    },
+    "write_routes": {
+      "mappings": "Signed in as Platform Admin. C2 not switched on. UI requires admin_mapping_overview_v1 before opening draft editor.",
+      "rules": "Rules read admin_reader_rules_v1 failed twice before any edit. Service cause not proved. Direct Save rule affects the next read, not a qualification sandbox.",
+      "adapter": "International admission guide only. One sample is below the template's two-positive minimum. Not the course page heading route.",
+      "scheduler": "aer-section-read on, 15:40 AEDT success, Sydney aer.heading_sections absent. This is not the admin-jobs consumer for the 13:47 first reads."
+    }
   }
 }
