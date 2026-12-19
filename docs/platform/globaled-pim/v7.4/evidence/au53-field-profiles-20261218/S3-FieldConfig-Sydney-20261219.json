@@ -1,0 +1,626 @@
+{
+  "status": "EVIDENCE AND DRAFT ONLY. No activation, live proof, scope or authority represented.",
+  "provider": {
+    "name": "The University of Sydney",
+    "provider_code": "00026A",
+    "provider_id": "68022bdf-43e8-44b3-ac14-e9eed9f71e83"
+  },
+  "assignment": "PC-S3-FC-05 • AU53-34 • Master Plan §3b • Platform Admin direction, Sydney first",
+  "catalogue": {
+    "at": "2026-12-19T12:39:59+11:00",
+    "sha256": "5d285179970fdae9b7729149133394e73c61f357fb28123a3ae7f7ed00e7d916",
+    "fields": "Count non-populated field_states, including held, pending and review. Delivery column may resolve from a campus. Course publication flags do not prove consumer exposure.",
+    "courses": 649,
+    "positions": 6490,
+    "non_populated": 2562,
+    "one_field_short": 178,
+    "inspected_distinct_course_copies": 52,
+    "inspected_course_rows": 54,
+    "other_rows": "No source-text claim on rows with a blank SHA. The export has no offer or intake UUID, so this is not a submission file."
+  },
+  "release_check": "Independent COORD-S1 comparison with current profile and digest, exact year, enrolment, source, variant and audience. Require unexpired exact authority, no in-flight duplicate or pause, confirmed reader, blank canonical field, no lock or conflicting source, original accepted proof and a governed receipt. No replay. Check retained value, validator, Website and Zoho separately. Preserve old pair on failure. No manual run.",
+  "delivery": {
+    "prior": "No Sydney block verified. Last install report for s2033 had no active delivery rules. Recheck inherited rows before proposing any save. Preserve existing exclusions.",
+    "pilot": {
+      "reader_blob": "f8f0f8f4d3082202ae39e9cd7b4fc5e8f100da27",
+      "migration_blob": "a0853840cfabedcb86d43b4d35bd63fe46686327"
+    },
+    "extract_draft": {
+      "all.delivery_patterns": [
+        "\\mStudy\\s+mode\\s+(Face\\s+to\\s+face)\\s+Additional\\s+info\\M",
+        "\\mStudy\\s+mode\\s+((?!Face\\s+to\\s+face\\s+Additional\\s+info\\M)[A-Za-z]+)"
+      ],
+      "all.delivery_exclude_patterns": [
+        "\\m(?:apply|application|promotion)\\M"
+      ]
+    },
+    "accept_draft": {
+      "all.delivery_mode_words": [
+        "Face to face=on_campus"
+      ],
+      "restriction": "Only a complete Study mode label immediately before Additional info. A second unsupported or mixed mode must count as unknown and stop the row. Require one mapped mode, no unknown labels, accepted 2027 international CRICOS binding, quote, consistent campuses, blank course value, s2033 and s2035 checks."
+    },
+    "scope_proposal_only": [
+      {
+        "code": "006430G",
+        "id": "3c5162dd-a73f-42dc-9887-e31a9b1d4c5c",
+        "course": "Graduate Diploma in Urban & Regional Planning (Heritage Conservation/Housing Studies)",
+        "copy": "a33e8280-243e-4a29-8599-9885742b8b6b",
+        "sha256": "bcbd17b6f1b607ea5c74641e699a9b9b596934331e3ed08beb881b7815a8eda9"
+      },
+      {
+        "code": "064059G",
+        "id": "bf846a84-9179-4088-b6b3-0389620d8f7c",
+        "course": "Graduate Diploma in Interaction Design and Electronics Arts",
+        "copy": "65feb423-5493-43f2-aeec-c039bd099b9f",
+        "sha256": "60a6701a003861690e1bfe4b4d776aedfb2799935b041632946552a50c365eb5"
+      }
+    ],
+    "lifetime_if_separately_authorised": "24 hours from permitted activation, bound to the effective settings. Never extend or add keys from this report.",
+    "blockers": "Catalogue status needs_render on both older copies. Do not equate a fee read or campus fallback with eligible delivery proof. Check actual fields_v1 job, canonical delivery, locks, confirmed build and independent authorisation before any activation.",
+    "comparison": {
+      "delivery_gaps": 272,
+      "no_proved_identity": 263,
+      "archive_by_title": 5,
+      "restricted_pathway_or_stream": 2,
+      "proposed_for_review": 2,
+      "production_delta": 0
+    },
+    "actual_local_test": "Unmodified Pilot deliveryChecks and regex helpers on observed label snippets and constructed controls. Local text only. No live job and no database validation.",
+    "cases": [
+      [
+        "006430G + 064059G",
+        "Study mode Face to face Additional info Credit points : 48",
+        "on_campus, 1 mode and 0 unknown, quote on page"
+      ],
+      [
+        "054972A",
+        "Study mode Face to face Online Available only for non-international student visa holders.",
+        "no mapped mode, 1 unknown"
+      ],
+      [
+        "040576F",
+        "Study mode: On-campus day Study type: HONS",
+        "no match"
+      ],
+      [
+        "constructed",
+        "multi-line positive",
+        "on_campus"
+      ],
+      [
+        "constructed",
+        "positive plus a second Study mode Online section",
+        "one known plus one unknown, refuse"
+      ],
+      [
+        "constructed",
+        "Online only, mixed wording, missing right boundary",
+        "unknown on each"
+      ],
+      [
+        "constructed",
+        "apply online, campus only, block off",
+        "no candidate on each"
+      ]
+    ],
+    "preserve": [
+      "058180A already populated",
+      "0100199 lacks an inspected code-bound copy. Four campus relationships are insufficient.",
+      "108336A closed for this stream",
+      "055691B restricted cohort"
+    ]
+  },
+  "deadline": {
+    "prior": "Intakes v40 in register. Active digest unverified. Pilot #2365 supports the central relative layout. Admin #3832 records approval for the month-only course comparison. Verify release before use.",
+    "central_source": {
+      "id": "a7cbfec6-a017-4195-b2a3-f198c09de314",
+      "sha256": "21532922eb1d3abe82f156d65795218af664a1664cd342ff48cc1198b60d5915",
+      "url": "https://www.sydney.edu.au/study/applying/application-dates.html"
+    },
+    "central_draft": {
+      "intakes.central_term_pages": [
+        "^https://www[.]sydney[.]edu[.]au/study/applying/application-dates[.]html$"
+      ],
+      "intakes.central_term_layout": [
+        "audience_line=International students",
+        "stop=### Research",
+        "relative_term=Semester 1 (Feb)|Semester 1",
+        "relative_term=Semester 2 (Aug)|Semester 2",
+        "relative_offset=of the commencing year|0",
+        "relative_offset=of the year prior to commencement|-1",
+        "start_heading=### {year} start dates",
+        "include_level=masters_coursework",
+        "include_level=graduate_certificate",
+        "include_level=graduate_diploma",
+        "exclude_title=Doctor of (Dental Medicine|Medicine|Clinical Dentistry|Physiotherapy|Veterinary Medicine)",
+        "exclude_title=Clinical Dentistry|Graduate Certificate in Pharmacy Practice|Master of Speech Language Pathology|Master of Indigenous Languages Education",
+        "exclude_title=Honours|Research"
+      ]
+    },
+    "date_formats": "Reuse effective intakes.date_formats after comparing with the global s2060 fixture. Only masters_coursework was included by the earlier central fixture. Both graduate levels and exclusions need separate comparison.",
+    "course_section_layout": "No runnable row provided. Current proof requires a full date. Re-read actual line breaks in page_text_v1 before choosing identity and stop rows. Compare the course intake block between Intake/s and Check semester start dates, the own CRICOS line and the international view. Do not create a synthetic date, infer a separator or include August aliases.",
+    "accept": "Own Semester 2 - August and international 2027 closing clause must agree with the central term, month and 2027-08-02 start for an exact active offer. Target 2027-05-29 only where application route, course and stream all match. Require exact intake ID and no contrary or earlier deadline. Refuse domestic dates, open dates, scholarship dates, duplicate labels, unsupported pathways and past 2026-12-01. Preserve any existing deadline.",
+    "coverage": {
+      "active_aug2_courses": 247,
+      "intake_labels": 264,
+      "honours": 28,
+      "no_own_code": 59,
+      "dual_labels": 10,
+      "august_only": 1,
+      "needs_render": 2,
+      "internal_pathway": 1,
+      "other_ug": 14,
+      "pg_single_semester2_read": 132,
+      "pg_one_gap": 97,
+      "pg_matched_in_text": 15,
+      "pg_awaiting_text_comparison": 117
+    },
+    "checked_text": [
+      {
+        "code": "006430G",
+        "id": "3c5162dd-a73f-42dc-9887-e31a9b1d4c5c",
+        "course": "Graduate Diploma in Urban & Regional Planning (Heritage Conservation/Housing Studies)",
+        "copy": "a33e8280-243e-4a29-8599-9885742b8b6b",
+        "sha256": "bcbd17b6f1b607ea5c74641e699a9b9b596934331e3ed08beb881b7815a8eda9",
+        "catalogue_read": "needs_render",
+        "only_deadline": false
+      },
+      {
+        "code": "064059G",
+        "id": "bf846a84-9179-4088-b6b3-0389620d8f7c",
+        "course": "Graduate Diploma in Interaction Design and Electronics Arts",
+        "copy": "65feb423-5493-43f2-aeec-c039bd099b9f",
+        "sha256": "60a6701a003861690e1bfe4b4d776aedfb2799935b041632946552a50c365eb5",
+        "catalogue_read": "needs_render",
+        "only_deadline": false
+      },
+      {
+        "code": "120793H",
+        "id": "6a7cb4ad-2af0-421b-b9d1-d709657ec684",
+        "course": "Master of Heritage Conservation",
+        "copy": "52e3609c-2b8c-408c-bc14-753928658cbb",
+        "sha256": "162b7b28448511c3b50f4696e21a5288815cb1962d244344a340cbc6b533f0a0",
+        "catalogue_read": "read",
+        "only_deadline": false
+      },
+      {
+        "code": "053863C",
+        "id": "ec083471-dd0d-4bc1-a391-2a8f7b0a5730",
+        "course": "Master of Science in Medicine (Clinical Epidemiology)",
+        "copy": "42e112fa-a111-4a48-bcef-ce1084f3ddde",
+        "sha256": "44d09c8f288918f1e29dbd20fb8faef951d312314a02c993dc3e7ac986b9cc99",
+        "catalogue_read": "read",
+        "only_deadline": false
+      },
+      {
+        "code": "121051E",
+        "id": "1cffbfd1-1b33-452c-8cf8-13456cc3664f",
+        "course": "Master of Sustainability",
+        "copy": "319e662b-1585-4553-b9d4-3462c5291df5",
+        "sha256": "ed7e2528ca78f6b3f96540631f06ea07a1b8ced46506378e751efcc20c2569d3",
+        "catalogue_read": "read",
+        "only_deadline": false
+      },
+      {
+        "code": "118432G",
+        "id": "441b7b08-fdb4-472d-8adb-9ac589a15171",
+        "course": "Graduate Certificate in Educational Studies",
+        "copy": "529ce572-b13d-44b1-8523-2b24c739543c",
+        "sha256": "dc79aeff85941e517b89e3eb148fb7d2bd1ccf029c6e72c05169dacf36069692",
+        "catalogue_read": "read",
+        "only_deadline": false
+      },
+      {
+        "code": "058180A",
+        "id": "03f5aace-d444-4d6f-8156-133a1dd8e0b9",
+        "course": "Graduate Certificate in Publishing",
+        "copy": "3648bd15-0ff0-479a-9793-7d24cdbf5fa5",
+        "sha256": "18fef14367c7037df43b7871c1e9a52717dcbee9c43b41b7f9a58895589426a5",
+        "catalogue_read": "read",
+        "only_deadline": true
+      },
+      {
+        "code": "083650A",
+        "id": "51d28ea8-d3de-4f9a-bb20-8a132712cc6f",
+        "course": "Graduate Certificate in Science in Medicine",
+        "copy": "369d4b9a-68c9-4a63-bb53-f565033a357e",
+        "sha256": "e62727624630bef624224818fbd925c4587584a486a0375673202d8028defe38",
+        "catalogue_read": "read",
+        "only_deadline": false
+      },
+      {
+        "code": "083648F",
+        "id": "230af510-4d44-4839-b538-4b853a499518",
+        "course": "Graduate Diploma in Science in Medicine",
+        "copy": "779d160e-fef8-4f20-9502-0a4566614f37",
+        "sha256": "9be9e8931955405b96becb57cafbe29083ad22d01a28f6701ee1337387948832",
+        "catalogue_read": "read",
+        "only_deadline": false
+      },
+      {
+        "code": "020152G",
+        "id": "311a794b-7155-47c9-a2b8-785101ccc536",
+        "course": "Master of Administrative Law and Policy",
+        "copy": "3bd53c65-cdff-4ef1-b5d6-b50d1643ec19",
+        "sha256": "c9d5265e8b6659df6107f1bc4f58fb95ad22178812c93ca1bac15a9107bf6f25",
+        "catalogue_read": "read",
+        "only_deadline": true
+      },
+      {
+        "code": "084693D",
+        "id": "976091b8-346f-4a21-a23a-64078d6a235e",
+        "course": "Master of Agriculture and Environment",
+        "copy": "ae75677b-c870-4138-a009-8510cfa1e3fb",
+        "sha256": "f66bd7d8b9de9912e548e046004ccfe421592845917bb050791d16b2285d2b38",
+        "catalogue_read": "read",
+        "only_deadline": true
+      },
+      {
+        "code": "060904G",
+        "id": "e5d5a146-18cb-4a2f-9659-ada10fb52755",
+        "course": "Master of Architecture",
+        "copy": "587b1aa4-12b7-4840-80be-56f73e415cc0",
+        "sha256": "5711cbabac2e25b80a62475c2d7752faf681be6ce6071561b2ffc51efefce747",
+        "catalogue_read": "read",
+        "only_deadline": true
+      },
+      {
+        "code": "054972A",
+        "id": "8a661993-ec38-45b3-9668-f96214293039",
+        "course": "Master of Bioethics",
+        "copy": "16414e77-7e36-438b-9c9d-bb8d96bed538",
+        "sha256": "7099c41e409717764f182b7aa4f7710a49fde393f4782f34ce12bfc34b8f8048",
+        "catalogue_read": "read",
+        "only_deadline": true
+      },
+      {
+        "code": "118468F",
+        "id": "61c680de-33e4-4dd0-a14c-7cfcb3519db7",
+        "course": "Master of Education",
+        "copy": "067317b5-1ac5-4256-9b21-dfa51f52bcf7",
+        "sha256": "b4f6f11e1eda9e7b74d32fa5cc591448a7a0036302a2e70a31da9c9d14ab6393",
+        "catalogue_read": "read",
+        "only_deadline": false
+      },
+      {
+        "code": "083644K",
+        "id": "6729f3f1-9dd2-4164-bfd4-eeb6365f196a",
+        "course": "Master of Medicine (Advanced)",
+        "copy": "dbe8b737-079b-403b-9c10-26264fcc4740",
+        "sha256": "1c1870e5bcc96a78332b98f1df4f8d0606e35c96500fab5cc880a0baedc157a3",
+        "catalogue_read": "read",
+        "only_deadline": false
+      },
+      {
+        "code": "083645J",
+        "id": "77bc5bf5-3d52-4ea2-95c0-9792988b6261",
+        "course": "Master of Science in Medicine",
+        "copy": "4a6c4855-b600-4c3a-8393-ed594c64d0da",
+        "sha256": "d3348775dbb32bdda863ae814a3a0c4c9685d41279affc5ee41d609abbff943c",
+        "catalogue_read": "read",
+        "only_deadline": false
+      },
+      {
+        "code": "000677K",
+        "id": "75608756-f8d6-43f4-891f-b936ba4c7c6b",
+        "course": "Master of Urban and Regional Planning",
+        "copy": "91a34140-928f-4603-bc69-f564fdb9c564",
+        "sha256": "6a369228d6e5a58ac7011ec6a71c30eaa74ae4f228c168539cca3bc610a8118e",
+        "catalogue_read": "read",
+        "only_deadline": true
+      }
+    ],
+    "before_after": "17 own texts match the international August and closing wording including two with needs_render. Six only lack deadline. No live change. All are review controls, not a scope.",
+    "controls": [
+      "055691B / 036745F honours use 25 June",
+      "040576F no Semester 2",
+      "0102151 internal route",
+      "No alternate stream inheritance for 083644K, 083645J, 083648F, 083650A or 053863C.",
+      "No automatic filling of UG UAC exceptions or 2028. No substitution of 15 July domestic date."
+    ]
+  },
+  "fees": {
+    "rule": "Reuse the existing total tuition reading only where a matching 2027 international fee section states whole-course tuition. Keep year, currency, period, page and CRICOS together. Require accepted proof, including d74.fee_level.<level>.total.min and .max. No generated band.",
+    "history": "Signed admission diagnostics, 19 Dec 12:50 AEDT, seven-day filter FEE_LEVEL_BAND_MISSING. 40 results across six codes. Latest displayed filtered trace per course. No receipt from a hold. Prefixes below are the first 12 characters shown in the trace, not full hashes.",
+    "traces": [
+      {
+        "code": "006430G",
+        "course_id": "3c5162dd-a73f-42dc-9887-e31a9b1d4c5c",
+        "AUD_total": "52,200",
+        "held_traces": 10,
+        "latest_held": "ar:146121",
+        "proof_hash_prefix": "e90dcd7982b8",
+        "matched_14_dec_copy": "ar:21879"
+      },
+      {
+        "code": "064059G",
+        "course_id": "bf846a84-9179-4088-b6b3-0389620d8f7c",
+        "AUD_total": "53,900",
+        "held_traces": 11,
+        "latest_held": "ar:146132",
+        "proof_hash_prefix": "1bddbe768fb2",
+        "matched_14_dec_copy": "ar:21793"
+      },
+      {
+        "code": "106361E",
+        "course_id": "3f5ea962-da2d-4ca3-b9ee-ef6b42310c53",
+        "AUD_total": "53,900",
+        "held_traces": 15,
+        "latest_held": "ar:123586",
+        "proof_hash_prefix": "8601894386f1",
+        "matched_14_dec_copy": null
+      },
+      {
+        "code": "096315J",
+        "course_id": "a90f769e-9086-4936-a90f-3c8a3d4ba217",
+        "AUD_total": "53,900",
+        "held_traces": 2,
+        "latest_held": "ar:103",
+        "proof_hash_prefix": "4512e389f1b6",
+        "matched_14_dec_copy": null
+      },
+      {
+        "code": "096316G",
+        "course_id": "b6d1c38a-9f04-4b22-b080-34f5ad50030e",
+        "AUD_total": "26,950",
+        "held_traces": 1,
+        "latest_held": "ar:50",
+        "proof_hash_prefix": "d831228b376f",
+        "matched_14_dec_copy": null
+      },
+      {
+        "code": "023941J",
+        "course_id": "30dbbe19-f093-4c9d-8dbb-72ea2b85f3fb",
+        "AUD_total": "28,400",
+        "held_traces": 1,
+        "latest_held": "ar:155",
+        "proof_hash_prefix": "2a3d2842cdcc",
+        "matched_14_dec_copy": null
+      }
+    ],
+    "controls": "006430G and 064059G have matched international whole-course evidence on 14 Dec and the same amounts on newer 18 Dec proofs with different hashes. Both recent decisions were held and both bulk paths were blocked on binding. 55 Sydney graduate diploma totals are comparators only. Do not fit global limits to them. The other three inspected title-only pages lack applicable 2027 context. No bound copy on 106361E. Preserve 093857C and 108334C."
+  },
+  "english": {
+    "code": "007446B",
+    "prior": "No active English pointer in register",
+    "result": "Nine attempts held MAPPING_VERSION_NOT_QUALIFIED. ar:146227 has no overall, minimum band or component values. Do not insert 6.5 from an earlier sheet. Require actual matching component proof or an applicable independently qualified policy."
+  },
+  "academic_entry": {
+    "prior": "V40 entry held PDF_LAYOUT_UNPROVEN in prior record. No verified active pointer. Never use a course clause to qualify the international guide.",
+    "extract": "On independently bound 2027 international course copies isolate Qualifications / Mandatory for course entry. Stop before International qualifications, Recognition of prior learning, English or How to apply. Keep the separate prerequisites section and any earlier enrolment and applicant restrictions. Distinguish course requirements from alternative awards.",
+    "accept": "Use course-specific AER v2 settlement only if all alternatives, prerequisites, exceptions, evidence and registration or specialty survive preview. No new IN, NP, IB, A level or provider default from these clauses. Reject domestic and unavailable routes. Numeric cut-offs alone do not qualify.",
+    "checks": "30 CRICOS-tagged gaps have the heading. 29 show the matching code and international 2027 view. Three of these close for new entrants. 071754C is domestic without matching printed code despite its stored tag. 58 other gaps have only a title match and 276 lack a recorded identity.",
+    "local_reader": {
+      "blob": "c17401515c490aa759f210e9b61e27ed2007726a",
+      "scope": "Observed section excerpts checked against unmodified detRead in default and scoped mode. This is a fallback comparison, not live AER v2 settlement.",
+      "no_read": [
+        "079224J",
+        "121051E",
+        "120793H",
+        "116269G",
+        "036745F",
+        "118468F"
+      ],
+      "partial": "116243F gave bachelor_gpa 5 with null scale in both modes. Source states 5/7 and alternative test pathways. Reject partial extraction."
+    },
+    "course_controls": [
+      {
+        "code": "079224J",
+        "route": "Completed bachelor degree",
+        "score": "Minimum credit average 65",
+        "context": "One semester each of chemistry, biology and biochemistry at bachelor level. Preserve admission statement, relevant work and animal handling (30 days within five years), Kira Talent and Acuity Casper, and ranking.",
+        "decision": "Course only. No country score, substitute test date or inferred offer. Check the full criteria and separate prerequisites."
+      },
+      {
+        "code": "121051E",
+        "route": "Bachelor degree or higher",
+        "score": "No numeric minimum printed in this clause",
+        "context": "Sydney degree or equivalent qualification. Suggested graduate diploma and certificate are other applications.",
+        "decision": "First simple positive control for course-specific entry. Exclude alternative degrees from the minimum."
+      },
+      {
+        "code": "120793H",
+        "route": "Bachelor degree or higher, or embedded graduate diploma",
+        "score": "Credit average for either route",
+        "context": "Equivalent undergraduate or higher qualification accepted. Embedded graduate diploma must be completed.",
+        "decision": "Keep the alternative and credit wording. Do not assign 65 from another course."
+      },
+      {
+        "code": "117618E",
+        "route": "Prior Australian bachelor level or equivalent",
+        "score": "No numeric score in captured clause",
+        "context": "Non-nursing degree completed within ten years of applying. The source separately accepts overseas nursing qualifications.",
+        "decision": "Preserve the overseas exception before release."
+      },
+      {
+        "code": "053863C",
+        "route": "Health degree or medical study alternatives",
+        "score": "First or second class honours route",
+        "context": "Preserve pass-degree pathway, additional work or preliminary examination, accredited medical study and recommendation conditions.",
+        "decision": "Check entire Clinical Epidemiology section. Do not transfer to other streams."
+      },
+      {
+        "code": "110744M",
+        "route": "Bachelor, master or PhD, or equivalent",
+        "score": "Standard minimum average 65 or equivalent",
+        "context": "Completed before 1 January of commencing year. Separate exceptions and additional conditions apply.",
+        "decision": "Retain all alternative criteria in the source. Never apply the standard value across applicant groups."
+      },
+      {
+        "code": "118432G",
+        "route": "Three discipline and experience routes",
+        "score": "No common score",
+        "context": "Cognate bachelor or higher, non-cognate honours or postgraduate, or non-cognate bachelor with two years equivalent full-time relevant professional experience.",
+        "decision": "Review faculty criteria. Do not make work experience compulsory for all."
+      },
+      {
+        "code": "118468F",
+        "route": "Three degree and stream routes",
+        "score": "No common score",
+        "context": "Cognate bachelor or higher, non-cognate honours, or graduate certificate or diploma in the same stream, including recognised equivalents.",
+        "decision": "Keep stream test separate from 118432G."
+      },
+      {
+        "code": "083650A",
+        "route": "Health or science-related bachelor or postgraduate qualification",
+        "score": "Minimum 12 months relevant experience",
+        "context": "Metabolic Health page. Preserve professional registration and Australian or New Zealand jurisdiction conditions.",
+        "decision": "Check registration alternatives, stream ownership and full clause. No award-wide default."
+      },
+      {
+        "code": "083648F",
+        "route": "Embedded certificate or relevant bachelor or postgraduate qualification",
+        "score": "12-month rule in registration clause",
+        "context": "Metabolic Health page. Preserve embedded completion and professional registration route with experience.",
+        "decision": "Verify full conditions and stream coverage before applying to registration."
+      },
+      {
+        "code": "083645J",
+        "route": "Embedded qualification, honours or advanced study",
+        "score": "Credit average on embedded route",
+        "context": "Metabolic Health page. Preserve health or science disciplines, professional registration, experience and alternative pathways.",
+        "decision": "No generic degree or other stream substitution."
+      },
+      {
+        "code": "083644K",
+        "route": "Medical degree or equivalent",
+        "score": "Minimum 12 months relevant clinical experience",
+        "context": "Trauma-Informed Psychotherapy page. Mental health experience, relevant Australian indemnity cover and interview as required.",
+        "decision": "Cannot generalise the specialty across Master of Medicine (Advanced)."
+      },
+      {
+        "code": "116243F",
+        "route": "Bachelor or equivalent plus one test route",
+        "score": "GPA 5/7 or GAMSAT 55 with 50 each section or MCAT 8 old / 500 new",
+        "context": "Source labels requirements from 2026 in international 2027 view. Preserve full subject prerequisites and test versions.",
+        "decision": "Check effective year and prerequisites. Do not require all three scores."
+      },
+      {
+        "code": "071754C",
+        "route": "Juris Doctor",
+        "score": "Do not use",
+        "context": "Domestic 2027 view. No matching CRICOS line in displayed page text despite catalogue identity.",
+        "decision": "Reject this copy for international entry. Require a verified international copy of this degree."
+      },
+      {
+        "code": "055691B",
+        "route": "Completed Bachelor of Design Computing",
+        "score": "WAM at least 70",
+        "context": "Only Sydney combined Advanced Studies students who commenced before 1 July 2024. School criteria and competitive selection.",
+        "decision": "Restricted pathway. S2 honours 25 June differs from 29 May."
+      },
+      {
+        "code": "116269G",
+        "route": "International Studies degree or equivalent",
+        "score": "Sydney route minimum WAM 70",
+        "context": "Preserve equivalent qualification, 24 credit points of modern language study on the alternate route and required supervisor.",
+        "decision": "Do not collapse alternatives. Check paired August and Semester 2 records."
+      },
+      {
+        "code": "036745F",
+        "route": "Science degree or equivalent and relevant major",
+        "score": "WAM 65 or credit 65 on 48 relevant credit points",
+        "context": "Major includes 24 credit points at 3000 level. Preserve 2000/3000 units, discipline and faculty conditions.",
+        "decision": "Alternative calculations. Retain both."
+      },
+      {
+        "code": "082893A",
+        "route": "Pass degree in Architecture and Environments or acceptable equivalent",
+        "score": "WAM at least 70",
+        "context": "Graduated no more than four years earlier. Preserve school criteria.",
+        "decision": "Time restriction is mandatory context."
+      },
+      {
+        "code": "055693M",
+        "route": "Pass degree or acceptable similar degree",
+        "score": "WAM at least 70",
+        "context": "No more than four years since graduation. Approved thesis topic and academic staff supervisor before application.",
+        "decision": "Do not inherit the other architecture degree’s requirements."
+      },
+      {
+        "code": "075432M",
+        "route": "Honours in intended subject",
+        "score": "70% across eight senior units, 48 credit points",
+        "context": "For returning or current students who started the relevant course in 2017 or earlier.",
+        "decision": "Restricted pathway. Exclude from general entry."
+      },
+      {
+        "code": "074884B",
+        "route": "Liberal Arts and Science degree or equivalent and relevant major",
+        "score": "Science 65 alternatives. Arts major average 70",
+        "context": "Preserve faculty-specific alternatives, 48-credit calculation, advanced prerequisites and school conditions.",
+        "decision": "Do not apply either threshold across faculties."
+      },
+      {
+        "code": "075522J",
+        "route": "Pass degree route and senior units",
+        "score": "Credit wording and 70% across eight senior units",
+        "context": "2017 or earlier returning cohort. 48 senior credit points, ten-year completion limit and permission.",
+        "decision": "Do not simplify overlapping score statements. No general entry."
+      },
+      {
+        "code": "093741D",
+        "route": "Dalyell Scholars",
+        "score": "No new applications from Semester 1 2027",
+        "context": "Named variant ceases for new students. Current students unaffected.",
+        "decision": "Exclude the named stream. No change to parent registration or fee."
+      },
+      {
+        "code": "093743B",
+        "route": "Dalyell Scholars",
+        "score": "No new applications from Semester 1 2027",
+        "context": "Named variant ceases for new students. Current students unaffected.",
+        "decision": "Exclude the named stream. No change to parent registration or fee."
+      },
+      {
+        "code": "108336A",
+        "route": "Interaction Design",
+        "score": "No new applications from Semester 1 2027",
+        "context": "Named variant ceases for new students. Current students unaffected.",
+        "decision": "Exclude the named stream. No change to parent registration or fee."
+      },
+      {
+        "code": "064272B",
+        "route": "Dentistry, dental medicine, dental surgery, or accepted equivalent",
+        "score": "No common score inferred",
+        "context": "Keep dental recognition, curriculum, specialty commitment and selection conditions. Inspect the complete specialty-specific interview, examination and practice requirements.",
+        "decision": "No clinical dentistry generalisation or common commencement."
+      },
+      {
+        "code": "064281A",
+        "route": "Dentistry, dental medicine, dental surgery, or accepted equivalent",
+        "score": "No common score inferred",
+        "context": "Keep dental recognition, curriculum, specialty commitment and selection conditions. Inspect the complete specialty-specific interview, examination and practice requirements.",
+        "decision": "No clinical dentistry generalisation or common commencement."
+      },
+      {
+        "code": "064292J",
+        "route": "Dentistry, dental medicine, dental surgery, or accepted equivalent",
+        "score": "No common score inferred",
+        "context": "Keep dental recognition, curriculum, specialty commitment and selection conditions. Inspect the complete specialty-specific interview, examination and practice requirements.",
+        "decision": "No clinical dentistry generalisation or common commencement."
+      },
+      {
+        "code": "113098A",
+        "route": "Dentistry, dental medicine, dental surgery, or accepted equivalent",
+        "score": "No common score inferred",
+        "context": "Keep dental recognition, curriculum, specialty commitment and selection conditions. Inspect the complete specialty-specific interview, examination and practice requirements.",
+        "decision": "No clinical dentistry generalisation or common commencement."
+      },
+      {
+        "code": "105370A",
+        "route": "Dentistry, dental medicine, dental surgery, or accepted equivalent",
+        "score": "No common score inferred",
+        "context": "Keep dental recognition, curriculum, specialty commitment and selection conditions. Inspect the complete specialty-specific interview, examination and practice requirements.",
+        "decision": "No clinical dentistry generalisation or common commencement."
+      }
+    ]
+  },
+  "scope_exclusions": [
+    "093741D and 093743B Dalyell Scholars • no new applicants from Semester 1 2027. Current students unaffected. Preserve parent and fee records. No claim of consumer exposure.",
+    "108336A Interaction Design • no new applicants from Semester 1 2027. Current students unaffected. Preserve parent and fee records. No claim of consumer exposure.",
+    "0101565 Composition • no new applicants from Semester 1 2027. Current students unaffected. Preserve parent and fee records. No claim of consumer exposure.",
+    "0101564 Performance • no new applicants from Semester 1 2027. Current students unaffected. Preserve parent and fee records. No claim of consumer exposure."
+  ]
+}
