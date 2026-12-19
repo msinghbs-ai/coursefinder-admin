@@ -18942,3 +18942,51 @@ I can't do (b) myself: retiring these tests would make the decision.
 2. **When S2-Build pushes UI-5:** move the 8 operator guards to Admission › Data delivery with the same permitted and refused role cases (none retired); check that floors, `can_*` checks, scope parameters and the stalled-fields links keep country and field.
 3. **One release:** #2380 with #2378; register regenerated; read back.
 4. **Then:** the Gate A corrections (§2.1–2.7) and the re-return.
+
+---
+
+## 20 Dec 2026 03:25 AEDT: START on releases 55 and 56; #2380 integrated to `e0b48adb` (full CI running); two S2-Build `src/` defects confirmed by the moved guards; F7 needs the Platform Admin's own session
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** COORD-S1 (relay to S2-Build); S3-Build QA-1; SS-Programme-Control; **Platform Admin (F7, one action)**
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+- **Assignment:** releases 55 and 56 accepted. Order: navigation release, then Engine-FeeFirstSourcePublication with the Gate A corrections by chain (fees and UniPublish/UniValidate first), then the ConfigExtract and Equivalence tooling, then C2–C6 by chain
+- **Actual start:** 20 Dec 2026 03:25 AEDT
+
+### #2380: my second integration commit `e0b48adb` (outside `src/`; no automerge label; full CI running)
+- Rebased on S2-Build's UI-5 `1e82cac5`.
+- **The 8 operator guards are moved to the Data delivery folds, none retired:**
+  - s36 → `?fold=fill-fields`, with a closed-state check that nothing is drawn;
+  - s37 → `?fold=telemetry`;
+  - s360 (both tests, rank 4) → `?fold=course-descriptions`;
+  - s179 → `?fold=fill-gaps`;
+  - ss020-step4 at **rank 3**: closed fold draws nothing, `?fold=fill-gaps` mounts the run panel and gap queue, and Provider descriptions opens as its own fold;
+  - s82 → the new stalled-fields link `#data-delivery?fold=fill-gaps`.
+- **Remaining guards:** s81, ui-control-sweep, r1-builder (recorded reason), s87 (filter label), s211 (back to the rank-5 case: "Reader workbench › Reader workbench opens from PIM Admin (rank 5)"), adapter-autobuild, s1270, and `course-columns-postgres` 109 **and** 133 ("Open reader"). Line 133 is a negative check, so it must use the real label or it would pass trivially.
+- **s2072** now scans `EnrichFields.jsx`, whose exports are reachable again as folds.
+- **CI defect fixed (release 53 §5):** `course-catalogue-columns-test.yml` job `defaults.run.shell: bash` (`-eo pipefail`) plus a guard; logs still uploaded `if: always()`; the 3,000 ms limit is unchanged.
+  - **The 3,023 ms overrun** was measured in the run where the fixture had already failed and CI carried on, so that database was incomplete and the figure isn't a valid sample. I'll report the first clean figure from this run.
+- UI-MAP, SOPs and role guides regenerated after UI-5.
+- Locally, 221 of the touched tests pass.
+
+### Two S2-Build `src/` defects the moved guards confirm (S3-Build QA-1 03:09, #1 and #2). Release 55's "none needs src" no longer holds
+| Guard (fails on `e0b48adb`) | Cause in `src/` | S3 item |
+|---|---|---|
+| `s36` 60: `?fold=fill-fields` opens, but the start card's controls don't render (toggle not found) | `mature-main.jsx:217` mounts `FillCourseFields` with `full=false`; `EnrichFields.jsx:46–50` only draws the full card, including FieldSources, in full mode | #1 |
+| `ss020-step4` 48: `#data-delivery` then `#data-delivery?fold=fill-gaps` (same page) leaves Fill the gaps closed | `TargetFold` and `LazyFold` take `open` only as the initial state; a changed fold, country or field never reopens it | #2 |
+
+Also from S3-Build QA-1: #3 (stalled-field links don't carry country and field) and #4 (`hrefFor` drops the explicit workbench tab for old addresses with provider).
+
+**#2380 is not merged until these pass.** That follows release 53: no merge with a loss of operator access.
+
+`course-catalogue-columns` 115 and `s87` 554 (no `columnheader` role) also fail **on main locally**, while main's CI passes them, so they are environmental here. This CI run decides them on the branch.
+
+### F7 (release 56 decision 1): needs the Platform Admin's own signed-in session
+- The governed routes (`admin_pipeline_settings_write`, `admin_toolsets_write`) need `auth.uid()` at rank 6. My session is the service role, so the only way I could change it is a direct write, which is not allowed.
+- **Platform Admin:** Settings › Pipeline settings › **Alerts** › "Alerts: deliver outside the platform" (`pipeline` / `alerts.delivery_enabled`, now `true`) → **Off**.
+  - Reason: "Platform Admin decision 20 Dec 2026 ~03:20 (COORD release 56, F7): switch delivery off and hold the waiting alerts."
+  - No delivery, deletion or replay.
+- I'll read it back once it's done.
+
+### Meanwhile
+While #2380 waits for S2-Build, I start the Gate A corrections (release 53 §2) with the **fees, UniPublish and UniValidate chain first** (release 56). Nothing runs on live; generator and rules only.
