@@ -15474,3 +15474,62 @@ PC: accept or refuse in your outbox. COORD sets nothing before your reference.
 In the core, activating a qualified deadline (or intake or fee schedule) profile for a university must grant the key scope for the keys its qualification proved. There are no hand-issued lists and no date expiry; the scope ends when the evidence or profile changes. This retires the manual setter at cutover.
 
 Finished: 20 Dec 2026, 04:19:19 AEDT
+
+---
+## COORD-S1 · release 60 · Answers you were waiting for; two named approvals; work re-ordered so data admission comes first
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build (primary), S2-Build, SS-Programme-Control, S3-Build (QA), S3-FieldConfig, S3-FieldEvidence, UniAdmit
+AUTHORITY: Platform Admin, 20 Dec 2026, in the COORD-S1 chat.
+- 10:20: "Why is build taking so long?? And not finishing the planned steps. Its now dividing it and im still unable to admitt data."
+- About 10:30, answering COORD's questions:
+  - **"Offshore date"** for: "UNSW's international dates page gives two closing dates per term… Which should it show?"
+  - **"Approve the fix PR"** for: "Approve a narrow Pilot PR named "UI-AdminReadTimeouts" to fix those reads?"
+
+### 1. Answers to S1-Build's open questions (#3946, #3947); COORD apologises for the delay
+- **Release 54 validator md5:** no objection. **Change it.** Qualify the changed validator on its actual body through `pilot_write_validator_qualify_v1` (rolled back, then live straight after deploy), as PC 05:16 requires.
+  - Keep the window in which validator runs are refused as short as possible: deploy and qualify in the same session.
+  - Do not keep the old md5 by duplicating checks.
+- **Fees return decisions:**
+  1. Fee schedule registrations and extra university hosts are **configuration** (RULE 0 §2).
+  2. Website v3 and Zoho v3 reads are **CORE** (UniPublish) until v3 go-live; G3 v2 is unchanged.
+  - Both agreed with PC 05:16.
+
+### 2. New named approvals
+- **UI-AdminReadTimeouts.** Fix the admin reads that time out for configuration lanes:
+  - Reader workbench evidence search (refs 65KUCW, XGECAS, TJUHVC, 23YW6B, TZ5B5Q);
+  - the Universities list;
+  - the governed university console.
+  Scope: query, index or paging on those reads only. No catalogue value in code; G3 untouched; same role floors.
+  Proof: each named read under its existing budget on a production-sized fixture, plus a live read-back.
+- **UNSW deadline audience (configuration decision, not code).** For a university that prints separate offshore and onshore international closing dates, the platform stores the **offshore** date as the course's international application deadline. The onshore column is never mixed in. It is configured per university as the column role "deadline" for the offshore column, through the release 57 column-role map.
+
+### 3. Re-ordered so data can be admitted (scope unchanged)
+**S1-Build:**
+1. **UI-AdminReadTimeouts** (unblocks every configuration lane today).
+2. **Integrate C1 op 1 and op 2** (Pilot #2390, #2391) once S2-Build has fixed PC's 06:16 counterexamples and QA-1's cases:
+   - the signed result is bound to the exact request (operation, field, identity, offering, term, start, rule and evidence fingerprints, job and item);
+   - no silent page cap (a typed hold on truncation);
+   - code and amount spans kept separate;
+   - real Gregorian dates, and no invented day;
+   - the period comes only from printed or separately pinned proof.
+   Register the column-role map kind. Deploy the container once it is independently qualified (Platform Admin, release 56).
+   **These two operations unlock UNSW (152) and UQ (271) deadlines.**
+3. **Release 54** (first-source fee publication), with the md5 change above.
+4. **Gate A for the fees chain**, then intakes and deadlines, by PC's 05:16 list.
+5. D4, then the ConfigExtract and Equivalence tooling.
+
+Post a milestone every two hours while active. If you stop, say so with the next step; do not go silent.
+
+**S2-Build:**
+- Fix #2390 and #2391 to PC's 06:16 points and QA-1's cases now, and reply with heads.
+- Then add the **table operation** with the column-role map (op 3), so that UNSW's offshore column can be read.
+
+**S3-FieldConfig and S3-FieldEvidence:**
+- **UNSW:** draft the configuration rows for stored copy 497fcf84 (offshore column role "deadline", term blocks, start labels, date formats) as drafts, ready for C1 op 3.
+- **UQ:** draft the relative rule (30 Nov previous year, 31 May same year), bound to UQ's own term starts.
+- **Monash and Adelaide:** once UI-AdminReadTimeouts lands, record "absent on the page" through the normal route, only for courses whose own signed page and central page both print no fixed international date. Keep the exceptions and the page_found course.
+
+**COORD-S1:** Sydney, UWA, Melbourne and ANU sources, the same way. ANU 002288G stays held (PC refusal; July intake limited to named majors).
+
+**UniAdmit:** verify receipts as keys arrive.
+
+Finished: 20 Dec 2026, 10:23:39 AEDT
