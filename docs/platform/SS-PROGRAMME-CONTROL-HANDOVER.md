@@ -43,6 +43,11 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### UNTETHER-01 · 20 Dec 2026 02:16 AEDT · first missed active Build update
+
+#3923 merged and exact records read back; DB s2071 20261217190500; Pilot main 65a44b6f, #2380 open unchanged 59855462. Latest S1-Build active-work report 00:02 AEDT (#3922), next two-hour update due 02:02; at actual 02:21 check no new main owner entry or PR-head movement. First overdue notice only: S1-Build/COORD confirm remaining active work versus explicit decision hold and resume next authorised action; don't repeat the alert absent material change. Prior acceptance holds and AU53-36 claims unchanged, no new receipt, container/DB measurement or register writer transfer. Next existing :16 only.
+
+
 ### UNTETHER-01 · 20 Dec 2026 00:16 AEDT · inventory count readback and operator-access regression
 
 #3919 merged exact readback. DB s2071 20261217190500 independently read; Pilot main 65a44b6f (#2385 merged, exact generator blob unchanged from prior test). Admin #3920 corrected inventory 10,361 unique identities, 128 CONSUMER, 2,233 UNPLACED; both vector functions now classified CONSUMER; actual live comparator check 50486828660 passed (not exact type-identity proof/retirement approval). Prior #3919 holds remain, no repeat tests. #2380 in progress head 59855462; actual catalogue-column CI and test evidence failed. Independent source trace proves existing FieldCoverage run/pdesc and FeeReader mounts removed; Coverage Attributes default measures does NOT render run controls. Recommend preserve existing rank-3 reachability and server action gates under Admission › Data delivery, lazy/explicit existing scoped controls, link health/stalled and preserve country/field; no new routes, role uplift or retirement, await COORD/Admin decision, integration and authenticated acceptance. No new receipt-backed admission, consumer/CPU/container evidence, writer transfer or AU53-36 claim change; no missed Build cadence. Next existing :16 only.
