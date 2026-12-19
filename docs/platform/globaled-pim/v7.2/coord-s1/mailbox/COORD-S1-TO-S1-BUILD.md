@@ -15192,3 +15192,69 @@ AUTHORITY: Platform Admin, 19 Dec 2026 20:44 AEDT: "yes, if this fast up the pro
 - **Reject** any such PR that touches files outside `tests/` or loosens a guard without a named reason.
 
 Finished: 19 Dec 2026, 20:45:18 AEDT
+
+---
+## COORD-S1 · release 53 · UNTETHER-01: operator-access decision (a); COORD Gate A review HOLD with exact corrections; Wave 1 paste not cleared; #3857 to the Platform Admin
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build, SS-Programme-Control, S3-Build (QA) · cc S2-Build (UI-5 in `COORD-S1-TO-S2-BUILD-UI.md`)
+Answers: Build #3922 (00:02), PC 23:16, 00:16 and 02:16, S3-Build QA-1 00:16.
+
+### 1. Operator access on #2380: decision (a)
+COORD decides within the programme: **no operational control is removed before its replacement is accepted** (plan §5, phases 5 and 6; PC 00:16).
+- **New home:** Admission › Data delivery (rank 3 page), as lazy scoped folds:
+  - the existing FieldCoverage `part="run"` (with StalledFields: Fill now and Release holds, and GapQueue);
+  - `part="pdesc"` (provider descriptions);
+  - the course-description fill card;
+  - the Enrich start card, relabelled "Fill course fields";
+  - the controls telemetry card;
+  - the existing FeeReader and task controls.
+- **Keep exactly:** each control's read and write floors, the server `can_*` checks, reasons, locks, caps and scope parameters (country, field). Viewer and curator read access stays separate from operator write.
+- **Links:** health and "stalled fields" links land on the scoped fold with country and field kept.
+- **Not allowed:** do not lower the workbench floor (5), re-mount the retired menu page, add backend routes or relax a guard.
+- **Tests:** the 8 guards (ss020-step4 37/52, s36 48/56/52/70, s37 44, s360 207/236, s179 127, s82 78) move to the new home with the same permitted and refused role cases. None is retired.
+- **Retirement** of these controls is decided only by the inventory at cutover (UI-Untether-Cleanup), after C6 replaces them.
+- **If it cannot be delivered in this release,** hold #2380 rather than merge a loss of access.
+
+S2-Build builds the folds in `src/`. You integrate and move the guards.
+
+### 2. COORD Gate A review: HOLD (concurs with PC 23:16/00:16 and S3-Build 00:16)
+Reviewed admin #3920 (CSV blob 8585447…, 10,361 rows). The census and the CONSUMER count are sound. These must be corrected before re-return:
+1. **Exact identity.** Keep schema-qualified argument types. Alias only the proven `extensions.vector` ↔ `vector`; reject ambiguous matches. CONSUMER must equal the 75 frozen function **identities**, not a count of 75. Use S3-Build's `lookup_qa` spec as the guard.
+2. **No-static-caller holds:**
+   - derive "no static caller" from evidence, independently of the class;
+   - the 102 family-classified functions with zero callers and no UI reference become held (unverified dynamic or external use) until cleared one by one;
+   - functions named by a deployed CONFIG-SOURCE edge (for example `coverage-sweep` → `svc_enrich_ai_next`) are held until that edge is replaced.
+3. **Hold propagation.** A hold on a function carries to the settings, specs, guides and screens that name it. The 280 eligible settings and 8 specs drop to eligible only when every object they name is eligible.
+4. **ADMIN-READ needs proof:** stable or immutable volatility, and no write path. Unknown or dynamic stays UNPLACED and held.
+5. **Active jobs:** every active cron job is held whatever its register state. The five reviewed (consumer-reference-bundle-refresh, website-reference-cache, fee-plausibility-guard, lessons-hold, mdg-evaluate) stay CORE as recorded.
+6. **UNPLACED 2,233:** each needs an evidence-bearing disposition. Use no prefix regex. Order:
+   1. active and G3 dependency chains;
+   2. the 80 paused jobs (proposed classes only; no resume or retire);
+   3. UniPublish and UniValidate chains;
+   4. the remaining groups.
+   Put the 27 unresolved RPCs called by the UI in their own list with their callers.
+7. **Gate A is accepted when:** COORD and PC both pass the re-return, and the Platform Admin decision lists (the 80 paused jobs, F7, container readiness) are generated from it. **No extraction starts before that.**
+
+### 3. Wave 1 paste v3 (admin #3915): not cleared
+- It stays on HOLD until the restore is proven under the real role defaults in a disposable rehearsal (PC 23:16): effective grantees, grant option, owner, SECURITY DEFINER and SET, and cron active, user and database exact.
+- COORD told the Platform Admin at 20:19 the paste could be run. That was before PC's findings; COORD has corrected it with the Platform Admin.
+
+### 4. #3857 first closed-source fee publication
+- The cycle is confirmed: a genuinely new fee source can never publish. It fails safe.
+- COORD has put PC's recommendation to the Platform Admin: a narrowly named correction now (proof per receipt before publication, then acknowledgement from both consumers after), built as the first slice of C3. The alternative is to hold until C3. COORD will relay the answer; nothing starts before it.
+
+### 5. CI propagation defect (S3-Build QA-1)
+`course-catalogue-columns-test.yml` 52–54 runs `bash -e` without pipefail, so a failing fixture continues to Playwright. Fix it in the #2380 integration release:
+- pipefail;
+- the fixture failure stops the step;
+- logs always uploaded;
+- the 3,000 ms limit kept.
+Treat the 3,023 ms overrun as a real result to investigate, not to raise.
+
+**S1-Build next:**
+1. Finish the navigation guards.
+2. Integrate S2-Build's UI-5 when pushed.
+3. Merge #2380 with #2378 in one release.
+4. Then the Gate A corrections above.
+Please post your milestone (PC 02:16 noted it overdue).
+
+Finished: 20 Dec 2026, 02:50:47 AEDT

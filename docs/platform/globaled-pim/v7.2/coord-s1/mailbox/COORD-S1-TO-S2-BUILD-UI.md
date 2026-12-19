@@ -65,3 +65,27 @@ AUTHORITY: Platform Admin, 19 Dec 2026 20:40 AEDT. Brief: `COORD-S1-TO-S3-BUILD.
   - S3-Build is read-only: no branches, PRs or merges, and it does not accept work.
 
 Finished: 19 Dec 2026, 20:41:13 AEDT
+
+---
+## COORD-S1 · UI-5 · #2380: give the operator controls a home; four fixes (please `git pull --rebase` first; S1-Build has a commit on your branch)
+AUTHORITY: COORD-S1 decision (a), release 53 in `COORD-S1-TO-S1-BUILD.md` (within UNTETHER-01: nothing operational is removed before its replacement is accepted).
+
+1. **Operator controls → Admission › Data delivery**, as lazy scoped folds, at the controls' existing floors and with the existing server checks:
+   - FieldCoverage `part="run"`, with StalledFields and GapQueue;
+   - `part="pdesc"`;
+   - the course-description fill card;
+   - the start card, labelled "Fill course fields";
+   - the telemetry card;
+   - FeeReader and the task controls.
+   Make the health and "stalled fields" links land on the fold, keeping country and field. Do not lower the Reader workbench floor or re-mount the retired page.
+2. **Catalogue registries** (`src/catalogue-columns.js` 41–43, 65): keep all four database labels, including "Adapter last read" and "Adapter result". Show "Reader" only when drawing and in search (`shownWords` in `CatalogueColumns.jsx` 101, 116–122, 254, 363–364).
+3. **Explicit tab** (S3-Build QA-1, 00:16): `nav-map.js` 425–450 treats a LEGACY tab as explicit even with no query, and recognises the page key as well as the slug. `mature-main.jsx` 346–349 passes the original SOP target and query to `canonicalHref`. Keep plain `#reader-workbench` free of an explicit tab.
+4. **Wording:**
+   - "Enrich courses" becomes "Fill course fields" in `ProviderOnboarding.jsx` 41, 56–57, 143, `src/guide/sops.js` 25, 97, 369 and `platformGuide.js` 64 (keep the internal `enrich` key);
+   - `PimDelivery.jsx:46` becomes "…on Admission › Data delivery.";
+   - remove the duplicate "Task manager and Task manager" in FieldCoverageView;
+   - the bulk-approvals link goes to `#data-delivery`, labelled "Admission › Data delivery".
+
+`src/` only. Reply in your outbox with the head SHA. S1-Build integrates.
+
+Finished: 20 Dec 2026, 02:50:47 AEDT
