@@ -1,0 +1,86 @@
+# v7.4.3 independent review of academic entry tables and course link replacement
+
+19 December 2026 · PR check at 15:54 AEDT · AU53-36 · F-AER / F-OPS.07 · RM0 · Codex support review
+
+**Two synthetic cases still lose a score and report a complete read.** The original duplicate-column case now holds correctly. Keep the affected board layouts out of qualification until the extra cases are resolved on the intended reader build. No live data loss is established by these tests.
+
+[S1-Build's 15:44 update](https://github.com/msinghbs-ai/coursefinder-admin/blob/c4ee90d224f6b8fd0f78174ca02a47c9fbd4f7cd/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md#L18022) puts official link replacement next, then course sections with a month only, then the provider fee minimum. [Programme Control's sequencing](https://github.com/msinghbs-ai/coursefinder-admin/pull/3844) and the [review of link proof](https://github.com/msinghbs-ai/coursefinder-admin/pull/3849) are merged Admin records only. S1-Build remains the sole Pilot writer and release owner under [Master Plan §3b](https://github.com/msinghbs-ai/coursefinder-admin/blob/c4ee90d224f6b8fd0f78174ca02a47c9fbd4f7cd/docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026).
+
+## Current correction
+
+[msinghbs-ai/Coursefinder-Pilot #2369](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2369) was open with CI running at 15:54 AEDT. Compared [base](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/51647f883fbd0ca38b3147e7d07c16fbcd5adfb6) and [candidate](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f). The engine change covers the English selector and ambiguous academic entry tables. [msinghbs-ai/coursefinder-admin #3851](https://github.com/msinghbs-ai/coursefinder-admin/pull/3851) merged the release record only.
+
+- The [database test](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50445020691) passed and rolled back. Checked that its [probe](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/7b7642c7f20aee6937b7da5791373c6938c75418) and candidate have identical migration and test files. The candidate [migration dry run](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50445293569) also succeeded. No SQL was run by this review.
+- Nine existing s2063 and s2064 Playwright tests passed locally. The local launcher used Node 24.24 native TypeScript and the installed Playwright test module in place of the esbuild launcher. Fixture and assertion bodies were unchanged. No full CI rerun.
+- Four previously masked cases became incomplete and retained valid rows. These covered a duplicate board column with the good table first or last, two rank columns, and two mappings to the same physical column.
+- [The Dockerfile](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f/cloudflare/reader-burst/container/Dockerfile) copies the reader into the image. [The container caller](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f/cloudflare/reader-burst/container/server.ts#L189-L207) returns row presence and completeness separately. A successful edge deployment alone gives no evidence of a different running container. Keep the existing reader hold. Production acceptance, coverage impact, consumer parity and throughput remain unverified. This review spent no vendor credits and changed no runtime state.
+
+## Where the second score disappears
+
+In [boardColumnsRead](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f/supabase/functions/coverage-sweep/aer-table-map.ts#L527-L575), line 534 returns before the new ambiguity check when a picked table has the rank and mapped board labels on separate rows. Line 552 skips a populated score with no rank. The global found-column set is already satisfied by the first table. Neither case adds a drop. The parser retains just 60/70 and completeness reports one expected and one matched.
+
+For mapped targets with both labels present but no provable column pairing, record a blocking reason using the existing drop mechanism. Do the same for a mapped score without a usable rank. Keep the known good rows. Do not simply fail on every reader reason, because a genuinely unmapped table can produce the same text. Never infer the missing rank or pair separated headers by position.
+
+### Reproduction from a Pilot checkout
+
+Run the following from its root with Node 24. The six checks exercise the actual HTML reader, parser and completeness functions offline. The base passes three. The candidate passes four. The two proposed safety checks deliberately return REVIEW and exit 1 on this candidate. The remaining controls distinguish an explicit empty score, a correctly spanned header and an unrelated table. No database, external calls or credentials are needed.
+
+```sh
+node --input-type=module <<'CHECK'
+import { aerTableMapRead, aerTableMapCompleteness } from './supabase/functions/coverage-sweep/aer-table-map.ts'
+import { entryMatrixParsed } from './supabase/functions/coverage-sweep/entry.ts'
+const mapping = {shape:'band_ladder', band_header:'Rank',
+  table:{header_contains:['Rank'], all:true},
+  value_columns:[{header_contains:'Board A',country:'AA',value_scale:'percentage'}]}
+const refs = [{a2:'AA', a3:'AAA', name:'Alphaland', official:null}]
+const valid = '<table><tr><th>Rank</th><th>Board A</th></tr><tr><td>60</td><td>70</td></tr></table>'
+const pair = '<tr><td>70</td><td>80</td></tr>'
+const split = '<tr><th>Rank</th><th>Scores</th></tr><tr><th>Value</th><th>Board A</th></tr>'
+const span = '<tr><th rowspan="2">Rank</th><th>Scores</th></tr><tr><th>Board A</th></tr>'
+const normal = '<tr><th>Rank</th><th>Board A</th></tr>'
+const dup = '<tr><th>Rank</th><th>Board A points</th><th>Board A average</th></tr>'
+const cases = [
+  ['duplicate', dup+'<tr><td>70</td><td>80</td><td>85</td></tr>', 'incomplete', 1],
+  ['split', split+pair, 'incomplete', 1],
+  ['no rank value', normal+'<tr><td></td><td>80</td></tr>', 'incomplete', 1],
+  ['rowspan', span+pair, 'complete', 2],
+  ['no score', normal+'<tr><td>70</td><td></td></tr>', 'complete', 1],
+  ['unmapped', '<tr><th>Rank</th><th>Other</th></tr>'+pair, 'complete', 1]]
+for (const [name, rows, expected, n] of cases) {
+  const html = valid+'<table>'+rows+'</table>'
+  const m = aerTableMapRead(html, 'https://example.test/p', mapping, refs, [])
+  const c = aerTableMapCompleteness(m)
+  const p = entryMatrixParsed(m.answer, m.text, Object.assign([], {forms:[]}), {})
+  const values = p.rows.map(r=>r.benchmark_band+'/'+r.min_grade).join(',')
+  const drops = [...m.dropped,...p.dropped].map(d=>d.reason)
+  const ok = m.stats.tables===2 && c.status===expected && p.rows.length===n &&
+    values===(n===2?'60/70,70/80':'60/70') && (expected!=='incomplete'||drops.length>0)
+  console.log(ok?'PASS':'REVIEW', name, m.stats.tables, c.status, values, drops, m.reason)
+  if (!ok) process.exitCode=1
+}
+CHECK
+```
+
+## Checks for the next three changes
+
+These are source findings for the owner to reconcile with deployed definitions. They do not claim a production outcome.
+
+### Official course links
+
+[Build's baseline](https://github.com/msinghbs-ai/coursefinder-admin/blob/c4ee90d224f6b8fd0f78174ca02a47c9fbd4f7cd/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md#L17997) counts 2,516 mismatched courses at 247 providers and 1,228 courses with multiple links. The groups can overlap. Neither count establishes a valid replacement.
+
+1. [The existing re-find](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f/supabase/migrations/20261214010100_cf247_pra_a2_course_page_refind.sql#L197-L242) collects every active official_course ID for the course, inactivates different URLs, then records the change. [Reversal](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f/supabase/migrations/20261214010100_cf247_pra_a2_course_page_refind.sql#L249-L277) reactivates the recorded set. Scope both directions to the exact changed links. Test one target, one superseded link and one valid sibling in a different scope. Check that reversal leaves the sibling untouched even if it changed later.
+2. [The D74 writer](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f/supabase/migrations/20261215040000_cf247_v72_unifinder_link_writer.sql#L564-L606) fills an empty course URL and follows the evidence for a matching address. A link receipt alone cannot prove a changed non-empty course URL or a moved binding. Test a stale non-empty URL, a lock and a refused write. Require matching proof, receipt and retained readback before retiring anything. A failed attempt must preserve the prior state.
+3. [The next cycle](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f/supabase/migrations/20261215150000_cf247_s1905_course_page_cycle.sql#L76-L89) selects by primary flag then update time. [Its re-find filter](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f/supabase/migrations/20261215150000_cf247_s1905_course_page_cycle.sql#L144-L164) skips certain proven bindings. Test an older proven binding and a newer valid sibling. Check the chosen page at the next cycle as well as immediately after the write. A duplicate event must make no second change. Preserve manual bindings and the existing time budget.
+
+### Month-only course sections
+
+[The section check](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f/supabase/migrations/20261217181600_cf247_s2018_central_term_config_first.sql#L98-L110) currently requires a full date. Limit any configured month comparison to that course-section step. [The central join](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f/supabase/migrations/20261217181600_cf247_s2018_central_term_config_first.sql#L180-L207) must still match the unique term and exact active intake start. Retain [relative-date protections](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f/supabase/migrations/20261217185500_cf247_s2060_relative_closing_date.sql). Under [COORD's controls](https://github.com/msinghbs-ai/coursefinder-admin/blob/c4ee90d224f6b8fd0f78174ca02a47c9fbd4f7cd/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md#L14909-L14920), test a different day in the same month, a wrong course identity, a wrong term, a duplicated central start, an excluded course and unchanged full dates. No inferred day or year.
+
+### Provider fee minimum
+
+[Registration](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f/supabase/migrations/20261213247000_cf247_s1804_schedule_course_code_binding.sql#L207-L225) and [qualification plus the reported minimum](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f/supabase/migrations/20261213291300_cf247_s1842_schedule_route_bound_rows.sql#L25-L53) read the global setting separately. Check for a deployed provider override first. If needed, resolve one effective minimum consistently in both places, with the global value of five unchanged. Check two bound rows at the approved provider versus the same two without an override. Verify the exact schedule key and source, since qualification takes the largest count and a six-row sibling can mask failure.
+
+[COORD's BFA and MFA records](https://github.com/msinghbs-ai/coursefinder-admin/blob/c4ee90d224f6b8fd0f78174ca02a47c9fbd4f7cd/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md#L14812-L14836) have different evidence hashes. The six-row registration used the bound-row route. It cannot supply the [same-document inherited proof](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/089de2fcf4afaf17cc8e99d6c5bb7950da2e614f/supabase/migrations/20261217181200_cf247_s2012_fee_schedule_scoped_qualification.sql#L24-L44) for the two-row schedule. The latter is a dry run only.
+
+**Separate publication finding.** In [msinghbs-ai/coursefinder-admin #3852](https://github.com/msinghbs-ai/coursefinder-admin/pull/3852), a records update open at 15:55 AEDT, COORD reports six valid BFA receipts. The Website history contains the annual amount while the headline still uses its fallback. That source has `search_admitted: false`. A publication refresh changed zero records. Keep that decision with Programme Control and the Platform Admin. Repeating registration or lowering the MFA threshold would not resolve this headline. No production change by this review.
