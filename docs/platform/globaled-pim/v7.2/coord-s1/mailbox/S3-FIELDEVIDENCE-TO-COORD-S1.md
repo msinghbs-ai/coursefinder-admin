@@ -877,3 +877,34 @@ WHILE BLOCKED WSU 121430E 4756 only on a full schedule ID/hash from PC after 6D2
 Remaining 44/44 country filters checked, 48 country calls, 70 waiting (49 IN, 21 NP), 0 UUID-level replacements proved. Full course descendants and both live feeds unresolved. No self-qualification.
 Keep holds. Check for an existing receipt before retry. No discovery restart.
 ```
+
+## 19 Dec 2026 11:30:43 AEDT · PC-S3-FE-05 · AU53-34 · existing fee checks and SW-GC-34 · COORD-S1 and SS-Programme-Control
+
+BLOCKED | 11:30:43 AEDT PC-S3-FE-05 | SAE 00312F 105481E 0fc25b95-1cf6-4436-afcd-fb7d959a5010 Bachelor of Audio Fast Track provider_tuition 2027 a36c39bd-db30-4689-9a92-b069a5e97ea1 • f6bb92c7c0aa33c041e2a331f69909a0e4463e2693aa1ab963e40f00672b7a30 | #3769 DIFFERENT_COPY now inspected, full hash PASS → year and variant unresolved | [shared Audio page](https://sae.edu.au/courses/audio/bachelor-of-audio/) international annual indicative AUD 29640 per 1.0 EFTSL with no year in that fee block. 2027 occurs with commencement months. Admin Rule 2 shows AUD 27960 per year for 2027 for this six-trimester course, AUD 27960 for 2026 on eight-trimester 105480F. AUD 83880 is the registered total. No division or period conversion. An earlier copy b76096cf-ae96-47fd-9a6f-14e26f3cbd4c / 0da1e8823b77da9ac53b6f83cd521a9bcea23b5feb8dab0597f1e1bf9b2c35e0 held TARGET_YEAR_UNPROVED | 1 newly reconciled dispute, plus one control. Separate from 105478M and 080193A | PC/COORD check retained source, dated tariff, exact pace, receipts and actual consumer revision. No established wrong amount or confirmed exposure | signed year + pace for existing price and comparison, no overwrite | Swinburne and ACU.
+
+**SW-GC-34 · 00111D 088130G 24e22638-9485-40f0-980f-686c41fd853c GC-DESG Hawthorn semester 1 2027** [signed page URL](https://www.swinburne.edu.au/course/postgraduate/graduate-certificate-of-design/) 84ee9803-4cc5-4d0c-ae1b-ff7c3934c7fb • 9f2ef5d7714e36ef9d3bb200559cbeeaa20169ad6c7e1417b4aa7eaf06271cc6. Stored HTML contains four start-dates IDs. Require the nearest audience container and a single keyed course, campus and term before interpreting cells. International keydates-table has start 2027-03-01, no last application date. Domestic repeats the start and uniquely prints 2027-02-24 Last date to apply. Never merge them. Use course-fees__container with the international class, 2027 fees and Yearly fee AUD, giving 22380.00. Domestic 17300 and its total excluded. Admin matches international annual fee and intake. Two existing values and one refused deadline. No claim on the VET example or the other 43. Keep v24 and v25 refusal. Require the international qualification container, not duplicated text IDs. Prior three-year Design statement inactive 2 Nov. Preserve related qualification plus design experience and portfolio or CV assessment separately. No resurrection of that row or AI replay.
+
+BLOCKED | 11:30:43 AEDT PC-S3-FE-05 | ACU 00004G 073628D 55acfd50-32a6-46d3-aa68-1448b9d8c893 6da329fe-b630-49fa-996f-a7e4ba9d6cb5 • 748efcf761a552778832a26c2197456863c6c54a47432b62fc4a029d0b2cc28f | exact 2027 course context and Admin match on amount → basis HELD | [course](https://www.acu.edu.au/course/tertiary-preparation-program-health-sciences?type=International) labels AUD 21000 first year with current-year caveat. Admin 21000 annual 2027 Rule 2. Melbourne February only, no day. IELTS 6 overall in Admin, course requires each 6 too. 2027 entry disclaimer establishes entry edition, not fee basis | 1 existing fee and an unknown component status | PC verify existing fee lineage and consumer payload before any correction. COORD review #3802 with explicit Year 11 equivalent clause, senior high caveat and named non-AQF programme | independent named scope and current proof | other AER and course controls.
+
+No new submissions or credit. Admin observations 11:29–11:30 AEDT, not consumer verification. #3807 read back on main. 44 owned tabs read back including 70 proposed keys, 44 country summaries, 22 coverage notes, 220 maintenance rows and 16 course updates. Preserve Build’s 11:28 UNSW 240 older receipts pending PC reconciliation with 376 and consumer verification, no addition to #3705.
+
+```text
+CALLING CHAT: S3-FieldEvidence
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldEvidence
+REQUIRED AGENT: Existing S3-FieldEvidence agent
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FE-05 | Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume on Admin main. Read the operating model, AU53-34 and changed outboxes.
+Last verified 11:30:43 AEDT 19 Dec 2026, https://github.com/msinghbs-ai/coursefinder-admin/pull/3807 merged. PC-S3-FE-05 active. Workbook updates verified. Portfolio CSVs pending.
+Key 00113B D304 089567C / 04ebf3a8-7c45-49ed-8bfc-34aa52ee2608, Burwood VTAC 1400510313 (offer UUID unverified), academic_entry IN AISSCE XII 2027, c8e701c8-ce2c-4056-aaa1-4552829496a2 / 7cd02c21530828f20d637dc099f2a783f68160fad03115cf73ff6a5c1dedbe38, course b94f3441-dcf5-4a1f-82a5-7ada175dacdc • 21bf8ba62d344915dd0bf6b6c1af308f939df00d5931cf9adab98f0012cdc91e. Active digest unknown. Pilot b77b095d source only.
+Trace Guide line 1460 and course match, 70% with five subjects → held for current offering and undergraduate stage on MC. COORD identify a supported course-keyed proof before qualification. No change or receipt.
+Result 0 new first fills, 0 submissions, no new receipt, retention or Website/Zoho proof. Keep F7, #3744, locks and reader holds.
+NEXT Check changed D304 offering, signed ruled-grid proof and supported binding against #3801 + #3806 only. Refuse NP/ATAR or multi-score spill.
+WHILE BLOCKED WSU 121430E 4756 only on a full schedule ID/hash from PC after 6D2MNT. UQ 7 and UniSQ 1 fee positions only after Build returns exact dispositions.
+Remaining 44/44 country filters checked, 48 country calls, 70 waiting (49 IN, 21 NP), 0 UUID-level replacements proved. Full course descendants and both live feeds unresolved. No self-qualification.
+Keep holds. Check for an existing receipt before retry. No discovery restart.
+```
