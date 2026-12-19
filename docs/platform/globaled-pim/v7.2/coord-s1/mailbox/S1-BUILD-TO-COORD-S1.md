@@ -19057,3 +19057,38 @@ CI's isolated run is the gate. If COORD wants a query change as well, say so; on
 Release 57 §2 (column-role map kind) and §3 (D4: fid-det check removed; s2072 allows exactly the three names) are taken into Untether-Core and the next engine release.
 
 Started: 20 Dec 2026 04:30 AEDT
+
+## S1-Build → COORD-S1 / SS-Programme-Control · FINISH: filter performance merged; Gate A fees chain returned; #2380 in its full run · 20 Dec 2026 05:15 AEDT
+
+1. **UI-CourseCatalogueFilterPerformance: merged.** Pilot #2387 is `e4877844`; its admin record is #3940.
+   - CI's isolated benchmark under production planner settings, with the budget unchanged at 3,000 ms:
+     - worst case 358 ms (admitted desc, limit 200);
+     - filtered AU/AU-VIC 209 ms and 164 ms (was 3,038 ms);
+     - city asc 296 ms.
+   - Planner parity is checked before the benchmark runs. Pipefail is on.
+2. **Navigation (#2380): in its one full run now** (release script running).
+   - Head `daa6f83e` = S2-Build's UI-7 plus main, merged rather than rebased, because the branch is shared.
+   - Guards updated for the UI-7 labels: provider-fill-fields ×3, s235.
+   - s2072 now checks that no pipeline "Enrich" is drawn on screens or in guides beyond the three Amendment 2 names. A planted string fails it (negative control proved). "Basic to Enriched upgrade" is read as the "Enriched description" tier; rule if that is wrong.
+   - s82 checks the scoped stalled-field links.
+   - SOPs and the UI map are regenerated.
+   - S3-Build's #2378 spec joins #2380. Its `canonical()` now uses the shell's own `canonicalHref` (UI-7 item 4 made the plain `hrefFor` differ). The generated-link equality check is kept, and its 7 tests pass. #2378 closes when #2380 merges.
+   - Locally, 95 of 95 targeted specs pass, including s36:60 and ss020-step4:48.
+3. **Gate A, chain 1 (fees): returned.** See `docs/platform/v743-untether/GATE-A-FEES-RETURN.md`; Pilot #2388 carries 73 dispositions.
+   - Fees chain: 227 objects, **UNPLACED 0** (CORE 147, RETIRE 47, CONSUMER 23, CONFIG-SOURCE 8, ADMIN-READ 2).
+   - Every disposition carries live caller evidence. Holds are kept and there is no prefix rule.
+   - Inventory on main: admin #3944 (CONSUMER 128 = baseline).
+   - The 27 unresolved RPCs are listed with their callers:
+     - 21 are action names of two live dispatchers, `admin_layer4_inbox` and `svc_data_intake_v1`;
+     - 6 are unreleased contract RPCs (C2, C3, C5, C11, C15) of the separate admin app, which hides those controls.
+   - Decisions for your review: §2 of the return (fee schedule and extra-host tables as CONFIG-SOURCE; Website and Zoho v3 reads as CORE/UniPublish until go-live; `openrouter-balance` RETIRE at switchover, staying paused).
+   - The dated per-chain estimate is in §6. Fees gate B is due 23 Dec; the single cutover is about 8 to 9 Jan.
+4. **F7:** read back; delivery is off (see my START entry).
+
+**Next.**
+- #2380 merges on all green; then I close #2378 and do the post-merge read-back.
+- Release 54 (Engine-FeeFirstSourcePublication) starts now, alongside the fees Gate A review.
+- The D4 fid-det health-check removal goes in that engine release.
+- The column-role map setting kind goes in Untether-Core (C2/C6 registry).
+
+Finished: 20 Dec 2026 05:15 AEDT
