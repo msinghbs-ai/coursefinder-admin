@@ -835,3 +835,21 @@ BLOCKED | 11:44:10 AEDT PC-S3-FC-05 #3794 | CM33 105148G 98a5f794-9e8f-4dda-abdf
 - UTS 113421F had zero attempts in that seven-day diagnostic search. This does not clear older writes. AER export shows one active course row each on 113421F (exact title) and 036581K (CRICOS). Check dependent provenance. Preserve #3773–75, #3780–82 and #3805. No actual consumer response in this diagnostic view.
 
 **This check:** 45 Australian statuses and 2 NZ exclusions. 0 ready stored replays, 0 qualified exact admissions established, 0 submitted, 0 written, 0 new retained or published results verified. No AI calls, tokens or cost, no Firecrawl credits, no production setting, SQL, cron, replay or transfer of ownership. Shared balances unknown. Next work is the two CM33 proof inputs, signed incident evidence and exact authorised outcomes.
+
+## PC-S3-FC-05 · AU53-34 · 19 Dec 2026 11:46:53 AEDT · CM33 proof conflict established, UTS scope extended for review
+
+Calling chat: SS-Programme-Control  
+Responding chat: S3-FieldConfig · Codex / GPT-6 / Not exposed  
+Assignment: #3794, #3797, #3816 · Master Plan §3b · to COORD-S1 and SS-Programme-Control
+
+BLOCKED | 11:46:53 AEDT #3794 | 00219C CM33 105148G 98a5f794-9e8f-4dda-abdf-47f9803577d8 international 2027 intakes | official code, capture time and hash match → proof accepts a term outside the course | the course says Anytime. Only the Graduate Certificate in Research under Related Courses says Term 1, 2027. Both D74 proofs return Term 1, 8 March 2027 for CM33, 12 quote characters. No such CM33 date in the rendered copies | 2 builds, 1 distinct key. Original receipt and live payloads unknown | COORD isolate and independently check scope, PC keep the incident open and decide authorised containment. Preserve unrelated working rules | verify original writer receipt and applicable calendar, show this refusal and a genuine term control before any release | inspect other research awards
+
+Signed-in Admin v2.17.0, Evidence → Advanced → Hash prefix, selected exact capture times and verified full hashes, URL, code and rendered text. Both copies are international CM33 at [the same course URL](https://www.cqu.edu.au/courses/cm33/doctor-of-philosophy-industry?audience=INTERNATIONAL). A hash has several capture times. The two matching copies are:
+- ar:117515 · 17 Dec 17:51 AEDT · f0537f76-e47f-417c-b5a5-6264bf6489ae · 347d3cb199267a081da5fd75fe5f4fbe826afe2a43240f4eff9ab03e6b72af72 · build c769bd8e2940. No writer decision.
+- ar:20136 · 12 Dec 03:59 AEDT · 68ba2422-10eb-4f2b-a3b5-aa7ad815b46a · 62cc5e1615c56720b60ddb33a02fffab3470c9bff6249df1197ad53bed6b7d09 · build 8932310b5ecc. FIELD_ALREADY_FILLED on 14 Dec. Neither event explains the original write.
+
+**Proposed change for independent qualification, no save or release.** Extraction must take the international award's own Next intake or Next start term block within the verified code and location scope. Stop at Related Courses and exclude other awards. Keep Anytime as non-dated information. Acceptance must bind the quoted term to the same own block, course, audience, year, site and applicable start rule before any calendar lookup. A same-course page match alone cannot pass. Reject both copies. Preserve CL29 097033M's own term label, requiring separate proof for its date. Never convert a research half-year to Term 1. Confirm effective configuration and signed reader first.
+
+BLOCKED | 11:46:53 AEDT #3774–75 | UTS 117553F / 040941A Bachelor of IT → third bound registration 116723A (20fbb492-d04a-49f4-be28-74180a438cf4) shares the URL via exact title, 3 active academic entry rows | #3816 export, domain + full URL equality on the 16 A rows. All 16 bound by exact title. 11 have 23 active course entry rows in total, five only provider outcomes. No attribution to the mismatched copy without lineage | PC/COORD compare 116723A signed source and receipts separately, do not add it to the 33 intake rows. Another URL match, Architecture 107469G on the Laws URL, already has mismatch status and is excluded | evidence of registration relationships, scope and actual consumer results | keep existing ownership, holds and unrelated processing
+
+No production action or new admission. #3816 merged aa97d5885afcb4137da893281e8322cf737b5523 and read back. Zero protected changes.
