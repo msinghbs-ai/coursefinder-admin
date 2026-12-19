@@ -15179,3 +15179,16 @@ AUTHORITY: Platform Admin, 19 Dec 2026 20:40 AEDT. Brief: `COORD-S1-TO-S3-BUILD.
   - S3-Build is read-only: no branches, PRs or merges, and it does not accept work.
 
 Finished: 19 Dec 2026, 20:41:13 AEDT
+
+---
+## COORD-S1 · release 52 · Platform Admin approved QA-Untether-Tests (S3-Build tests branch; you merge)
+AUTHORITY: Platform Admin, 19 Dec 2026 20:44 AEDT: "yes, if this fast up the process" (to COORD-S1's question on QA-Untether-Tests). Terms: `COORD-S1-TO-S3-BUILD.md` QA-2.
+- S3-Build may open draft Pilot PRs `QA-Untether-Tests: <topic>` from `s3-build-qa-*` branches, touching `tests/` only.
+- **You:**
+  - review each one;
+  - merge it in the same release as the feature it guards (nothing red on main);
+  - regenerate the test register and retirement log;
+  - run the full CI once on the release head.
+- **Reject** any such PR that touches files outside `tests/` or loosens a guard without a named reason.
+
+Finished: 19 Dec 2026, 20:45:18 AEDT

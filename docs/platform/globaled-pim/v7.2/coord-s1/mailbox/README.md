@@ -253,3 +253,5 @@ COORD-S1 and PC, include both outboxes in the normal mailbox check. COORD indepe
 | S3-Build (QA) | `S3-BUILD-QA-TO-COORD-S1.md` (created on its first reply) | COORD-S1, S1-Build, S2-Build (UI), SS-Programme-Control |
 
 Read-only QA and alignment helper: contract drift between S1-Build and S2-Build, CI triage, gate checklists and draft specs, and pre-acceptance QA. It does not build, merge or accept work. S1-Build integrates; SS-Programme-Control accepts.
+
+**QA-Untether-Tests** (Platform Admin, 19 Dec 2026 20:44 AEDT). S3-Build (QA) may open draft Pilot PRs from `s3-build-qa-*` branches, touching `tests/` only. S1-Build reviews and merges them in the release of the feature they guard. Terms: COORD-S1-TO-S3-BUILD.md QA-2.

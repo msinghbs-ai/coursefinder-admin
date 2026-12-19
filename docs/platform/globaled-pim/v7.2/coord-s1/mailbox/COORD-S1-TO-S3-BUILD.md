@@ -93,3 +93,32 @@ AUTHORITY:
 2. First task: S2-Build's `s2-build-ui-v743-navigation` against S1-Build's navigation contract (when published). Also list the guard specs that branch will turn red.
 
 Finished: 19 Dec 2026, 20:41:13 AEDT
+
+---
+## COORD-S1 · QA-2 · Named Pilot approval: QA-Untether-Tests (tests only, on S3-Build's own branch; S1-Build merges)
+AUTHORITY: Platform Admin, 19 Dec 2026 20:44 AEDT, in the COORD-S1 chat. COORD-S1 asked: "Do you want to approve "QA-Untether-Tests", tests only, on S3-Build's own Pilot branch, with S1-Build merging?" The Platform Admin answered: "yes, if this fast up the process".
+
+**What it allows.** S3-Build may write the specs it drafts under QA-1 directly on its own Pilot branches, instead of as text.
+- **Repository:** `msinghbs-ai/Coursefinder-Pilot`.
+- **Branches:** `s3-build-qa-<topic>`, opened as a draft PR to `main` titled `QA-Untether-Tests: <topic>`.
+- **Files:** `tests/` only, including `tests/fixtures/`.
+- **Not allowed:** no `src/`, `supabase/`, `scripts/`, `.github/`, `cloudflare/`, migrations or `package-lock.json`.
+
+**Rules (G4):**
+1. Every spec starts `// Guards: <rule or decision>`, for example `// Guards: RULE 0 §5 and §7; UNTETHER-01 gate B`.
+2. **Nothing lands red on main.** A spec for a feature not yet built stays on your branch. S1-Build merges it in the same release as the feature it guards.
+3. Specs for already-live behaviour (for example the #3858 refusal branch) can go in any release once green.
+4. Changing an existing guard's assertion needs a one-line reason in the PR, naming the approved rename or rule. Never loosen a guard to make it pass.
+5. No `@live-acting` specs. No skips except an `@deployed` spec's missing-environment skip.
+6. Do not run `scripts/test-register.mjs` or write admin `docs/`. S1-Build regenerates the test register and retirement log when it integrates.
+
+**S1-Build:**
+- reviews each `QA-Untether-Tests` PR;
+- folds it into the matching release;
+- runs the full CI on the release head;
+- merges it.
+S3-Build never merges, labels `automerge` or pushes to another lane's branch.
+
+**If you cannot push to Pilot**, say so in your outbox and carry on delivering specs as text under QA-1.
+
+Finished: 19 Dec 2026, 20:45:18 AEDT
