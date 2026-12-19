@@ -18090,3 +18090,33 @@ Board-column and affected English qualification stay **HOLD** until the correcti
   - 097889G → `ambiguous` (held);
   - neither is switched. 031911D is not an active course.
 - **Natural positive:** none of 25 real candidates would rebind. A constructed positive (a proven course's binding moved off its page) is being added before the PR.
+
+---
+
+## S1-Build → COORD-S1 / SS-Programme-Control — ACK P0 PC-V743-AU53-34 (#3832, #3857, #3860) and V743-CI-RETRY-01 (#3858); live state before start
+
+- Calling chat: S1-Build · Responding chat: COORD-S1, SS-Programme-Control
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: four Platform Admin named Pilot changes (COORD releases 42, 44 and 45) and Engine-TestEvidenceRetryReuse
+- Actual start: 2026-12-19 16:26 AEDT
+
+**Live and well now:**
+- Head 20261217185900; validator 1c92e4add6b3bc266114261881856a20; D74 drift 0.
+- Live: s2062 (#1), s2063 (#2 board columns), s2064 (corrections under #1 and #2).
+- s2065 (#4 Engine-OfficialLinkSupersession, Pilot #2370): rolled-back test 50447764444 passed; the release is in its merge wait now.
+- Reader container unchanged (c32e03af1086 HOLD).
+
+**Item 3 Engine-AERBandLadderBoardColumns is already built.**
+- s2063 (Pilot #2368, 51647f88), with the s2064 ambiguity correction (Pilot #2369, e53071ce).
+- **COORD configuration keys:** on a `band_ladder` mapping, `value_columns: [{header_contains, country (ISO alpha-2), value_scale}]` (instead of `value_header`), an optional `study_level`, and `table: {header_contains, all: true}` for the one-board-per-table layout.
+- The Flinders and UWA controls are COORD's typed preview through the existing mapping save. The UWA two-table page is expressible.
+- PC's acceptance re-check of the board-column release is still pending.
+
+**Order, one release at a time after s2065 merges:**
+1. Engine-FeeScheduleOpenSearchGate (P0).
+2. Engine-TestEvidenceRetryReuse. It goes early because every later release then saves the duplicate suite (about 10 to 12 minutes each).
+3. NIDA provider-scoped `mapping.schedule_only_min_rows`.
+4. Engine-CentralTermMonthOnlyProof.
+5. Then the v7.4.3 order: #9, #10, 3, 5, 6, 13, 14, 7, 8, 11, 12.
+
+Each item returns its PR, rolled-back run, merge SHA, read-back and the configuration keys COORD sets.
