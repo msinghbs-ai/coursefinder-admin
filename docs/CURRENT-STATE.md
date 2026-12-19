@@ -1,3 +1,5 @@
+Engine-TestEvidenceRetryReuse (V743-CI-RETRY-01, Platform Admin 19 Dec 16:07, #3858): an automatic retry reuses the verified bundle of a passing run of the same head; auto-merge re-runs a blocking cancelled run
+
 s2066 Engine-FeeScheduleOpenSearchGate (Platform Admin 19 Dec 16:03/16:12, #3857): the verified fee-schedule writer opens its qualified source's search gate on first validated apply and refreshes the written courses
 
 s2065 Engine-OfficialLinkSupersession (#4 of 14, approved 19 Dec 12:34; design per PC AU53-36): official link signals, bounded dry-run-default drain through the course-scoped re-find, same-scope supersession
