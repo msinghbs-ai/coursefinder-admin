@@ -15162,3 +15162,20 @@ PLAN: `../2026-12-19/V743-UNTETHER-PROGRAMME.md` (read it in full; it is the bri
 - At cutover the dispatch moves to CORE; COORD-S1 will post the switch time.
 
 Finished: 19 Dec 2026, 20:18:59 AEDT
+
+---
+## COORD-S1 · release 51 · S3-Build joins UNTETHER-01 as the QA and alignment helper
+AUTHORITY: Platform Admin, 19 Dec 2026 20:40 AEDT. Brief: `COORD-S1-TO-S3-BUILD.md` QA-1.
+- **S3-Build checks:**
+  - S1-Build contracts against S2-Build branches (drift before merge);
+  - failing CI on your PRs (root cause and exact fix);
+  - gate checklists and draft specs;
+  - pre-acceptance QA against the plan, before SS-Programme-Control.
+- **Where it writes:** `S3-BUILD-QA-TO-COORD-S1.md`.
+- **Your part:**
+  - Read that file at each cycle.
+  - Fix or answer what it raises on your own PRs.
+  - S1-Build places any spec it drafts.
+  - S3-Build is read-only: no branches, PRs or merges, and it does not accept work.
+
+Finished: 19 Dec 2026, 20:41:13 AEDT

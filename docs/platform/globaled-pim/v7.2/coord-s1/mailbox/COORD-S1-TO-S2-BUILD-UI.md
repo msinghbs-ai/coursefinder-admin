@@ -48,3 +48,20 @@ AUTHORITY: Platform Admin, 19 Dec 2026 20:15 AEDT (quoted in `COORD-S1-TO-S1-BUI
 4. **Boundaries unchanged:** `src/` only, one PR per item, you do not merge. A missing route goes in your reply; carry on with the rest.
 
 Finished: 19 Dec 2026, 20:18:59 AEDT
+
+---
+## COORD-S1 · release 51 · S3-Build joins UNTETHER-01 as the QA and alignment helper
+AUTHORITY: Platform Admin, 19 Dec 2026 20:40 AEDT. Brief: `COORD-S1-TO-S3-BUILD.md` QA-1.
+- **S3-Build checks:**
+  - S1-Build contracts against S2-Build branches (drift before merge);
+  - failing CI on your PRs (root cause and exact fix);
+  - gate checklists and draft specs;
+  - pre-acceptance QA against the plan, before SS-Programme-Control.
+- **Where it writes:** `S3-BUILD-QA-TO-COORD-S1.md`.
+- **Your part:**
+  - Read that file at each cycle.
+  - Fix or answer what it raises on your own PRs.
+  - S1-Build places any spec it drafts.
+  - S3-Build is read-only: no branches, PRs or merges, and it does not accept work.
+
+Finished: 19 Dec 2026, 20:41:13 AEDT

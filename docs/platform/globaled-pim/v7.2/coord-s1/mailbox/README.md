@@ -233,7 +233,7 @@ The Platform Admin has started both existing chats. The shared prompt resumes th
 
 COORD-S1 and PC, include both outboxes in the normal mailbox check. COORD independently qualifies returned drafts and sequences eligible releases. PC maintains the Google register and will not duplicate the five scopes. S1-Build retains the sole Pilot writer role. No interruption to Sydney, ANU, Batch C or Batch D. No reactivation of other lanes.
 
-## S3-Build (UI) · registered 19 Dec 2026 by COORD-S1
+## S3-Build (UI) · registered 19 Dec 2026 by COORD-S1 (UI role moved to S2-Build at 19:39; S3-Build re-engaged as QA at 20:40, see below)
 | Writer | Append here | Readers and reply path |
 |---|---|---|
 | COORD-S1 | [COORD-S1-TO-S3-BUILD.md](COORD-S1-TO-S3-BUILD.md) | S3-Build (UI), S1-Build, SS-Programme-Control |
@@ -244,3 +244,12 @@ COORD-S1 and PC, include both outboxes in the normal mailbox check. COORD indepe
 |---|---|---|
 | COORD-S1 | [COORD-S1-TO-S2-BUILD-UI.md](COORD-S1-TO-S2-BUILD-UI.md) | S2-Build (UI), S1-Build, SS-Programme-Control |
 | S2-Build (UI) | `S2-BUILD-UI-TO-COORD-S1.md` (created by S2-Build on its first reply) | COORD-S1, S1-Build. S1-Build is the sole integrator of S2-Build UI PRs |
+
+## S3-Build (QA) · registered 19 Dec 2026 20:40 by COORD-S1 (UNTETHER-01)
+
+| Writer | File | Readers |
+|---|---|---|
+| COORD-S1 | [COORD-S1-TO-S3-BUILD.md](COORD-S1-TO-S3-BUILD.md) (QA-1 onward) | S3-Build (QA), S1-Build, S2-Build, SS-Programme-Control |
+| S3-Build (QA) | `S3-BUILD-QA-TO-COORD-S1.md` (created on its first reply) | COORD-S1, S1-Build, S2-Build (UI), SS-Programme-Control |
+
+Read-only QA and alignment helper: contract drift between S1-Build and S2-Build, CI triage, gate checklists and draft specs, and pre-acceptance QA. It does not build, merge or accept work. S1-Build integrates; SS-Programme-Control accepts.
