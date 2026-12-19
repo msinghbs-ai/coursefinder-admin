@@ -39,6 +39,11 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-AU53-36 · 19 Dec 2026 14:19 AEDT · Board-column acceptance and UNSW relay
+
+[PC decision and evidence](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-au53-36--19-dec-2026-1419-aedt--board-column-acceptance-and-unsw-claim-relay). Reviewed Admin `c799a2fbad6451dd3a9723cb1cb6d9082db02580`; #3846 merged, Build #3842 milestone 13:56 within cadence. Pilot #2368 exact head 24029390 open, dry-run passed, not deployed. PC targeted isolated board-column control proves ambiguous second selected table returns complete once same board found in first table. HOLD affected qualification; S1-Build correct within named #2, reconcile in-flight release, COORD preserve current values. Reader HOLD. #3844 sequence remains. COORD UNSW #3840 not acknowledged in latest outbox; relay once here. Sydney PC owner, 132 reviewed/23 exclusions, 178 one-gap reviewed/112 potential/65 S2 preview after proof, #3846 116442K lineage and both consumers held; three #3841 jobs last queued 14:07, no repeats. No new verified receipt, coverage, container compute or comparable DB time. No workbook write. Next check existing :16.
+
+
 ### PC-V743-AU53-36 · 19 Dec 2026 14:12 AEDT · Sydney intake integrity 116442K
 
 [PC decision and evidence](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-au53-36--sydney-intake-integrity-116442k). [Updated 178-course register](globaled-pim/v7.4/evidence/au53-field-profiles-20261218/PC-Sydney-20261219-one-gap-178.csv). 116442K has suspect undated January and June labels. Source has February and August starts. COORD trace exact rows and consumer payloads first. Keep both 2027 semesters. All eight checked Admin screens say On the website via the provider. Ignore the export flag for exposure conclusions. 012825D pending correct mapping and build. 009061C and 050922K display bare months. No removal or verified gain. Retain #3841 queued reads and #3844 sequencing.
