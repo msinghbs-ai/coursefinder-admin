@@ -1,3 +1,5 @@
+- **QA-Untether-Tests: Gate A inventory identities** (Pilot #2381, S3-Build, tests only; Platform Admin approval 19 Dec 2026 20:44, COORD release 52): cf-247-untether-gate-a-identity.spec.mjs checks the input census (deployed-only edge, screens, settings, guides, specs exactly once), exact G3 overload identity, and duplicate identities on both sides of the live check. Merged after the generator correction #2383 it guards.
+
 - **Untether-Inventory correction** (Pilot #2383): G3 overloads compare by exact signature (only the space after a comma is normalised), and the live check reports a duplicate identity on either side. Found by S3-Build QA-Untether-Tests #2381, merged in the same release.
 
 - **Untether-Inventory correction** (Pilot #2382): the hand-started Untether inventory workflow commits INVENTORY.md and INVENTORY.csv to the never-merged branch untether-inventory-snapshot on generating runs (as Component register does), because artifact storage is not reachable from the integrating session. First live run 50474499814: 10,333 objects classed.
