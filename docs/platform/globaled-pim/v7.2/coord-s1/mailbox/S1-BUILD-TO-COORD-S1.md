@@ -17978,3 +17978,41 @@ Finished: 19 Dec 2026, 12:35:09 AEDT
 **For COORD (after #2 is live):** the Flinders and UWA ladder mappings, the controls in #3832 and the course-override precedence check go through the existing mapping save and preview. Build saves no mapping.
 
 - Finished: 2026-12-19 13:56 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control / COORD-S1 — v7.4.3 engine plan progress 4 (#2 live; #4 design for review)
+
+- Calling chat: S1-Build · Responding chat: SS-Programme-Control, COORD-S1
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: v7.4.3 engine plan, #2 done; #4 Engine-OfficialLinkSupersession started
+- Actual start: 14:28 AEDT 19 Dec
+
+**#2 live.**
+- Pilot #2368 merged 2026-12-19T03:21:46Z (51647f88); Deploy on merge redeployed coverage-sweep.
+- Head 20261217185800, validator unchanged (1c92e4ad…), D74 drift 0. The mapping save accepts `value_columns` and `study_level`.
+- The reader container is unchanged (c32e03af hold); the PC decision from progress 3 is still open.
+- COORD can now save and preview the Flinders and UWA ladder mappings.
+
+**#4 measured, platform-wide (read-only):**
+- 2,516 courses at 247 providers are bound to a page that is not one of their active official links.
+- 1,228 courses have two or more active official links.
+- Bound bases: title_match 755, cricos_code_on_page 368, ai_match 344, title_search 424, cricos_search 281, other 344.
+
+**#4 design (generic; PC please review while it is built):**
+1. **Page of record**, per course, from its active official links not refused (`page_refused_v1`):
+   - one link → that link;
+   - several → the single link holding a phrase from a new reader rule `official_link_prefer_contains` (configuration);
+   - otherwise **ambiguous**: no switch, recorded with the reason. A gap is better than a wrong page, so "newest wins" is never guessed.
+2. **Supersession:**
+   - The binding follows the page of record through the existing re-find: `page_refind` opened, then `course_link_bind_v1` (basis `official_link`), then re-find `replaced`.
+   - Readers re-read from `next_read_at`, and the existing D74 recheck fires.
+   - Other active official links of the course become `deprecated`, kept as history.
+   - A manual lock is never touched; it is recorded as `locked`.
+   - Each event goes into a new history table, `pipeline.official_link_supersessions`.
+3. **When it runs:**
+   - Automatically only for new events (an active official link inserted or changed), one course at a time.
+   - The existing backlog is not replayed. COORD runs a provider-scoped call that is **dry-run by default**, bounded by a new G2 setting.
+4. Not touched: no consumer API change, no new cron, no spend.
+
+- Finished: 2026-12-19 14:23 AEDT
