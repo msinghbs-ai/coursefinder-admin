@@ -1,3 +1,5 @@
+s2070 Housekeeping-LegacyRetirement-Wave1 (Platform Admin 19 Dec 18:42, #3876): duplicate cron off, retiring settings off screens, stale checks, paused-job classification, 4 edge sources removed and 5 on the retired list; drops by PASTE-S2070-WAVE1-RETIREMENT.sql
+
 s2069 Engine-CentralTermMonthOnlyProof (Platform Admin 19 Dec, #3832 item 4): a term-and-month row proves with configured month_formats, the page's own identity line and the start's own month
 
 s2068 provider-scoped mapping.schedule_only_min_rows (Platform Admin 19 Dec, #3832 item 2): a university's own reader rule fees.schedule_only_min_rows; global 5 unchanged
