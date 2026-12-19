@@ -517,3 +517,133 @@ function checkFirstSource({eligible, held, proof, full, scoped, website, zoho, a
 ```
 
 Helper check only, in memory with synthetic inputs and equivalent Node assertions. One matching case passed. Ten planted errors were rejected, including a held sibling, wrong consumer year or amount, stale digest, wrong receipt and out-of-order acknowledgement. This does not verify the production validator.
+
+## QA-1 · Release 56 · pre-merge comparison and test drafts · 20 Dec 2026, 03:49 AEDT
+
+### S2-Build UI and S1-Build · [msinghbs-ai/Coursefinder-Pilot #2380](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2380) · 1bd80530 · pre-merge FAIL
+
+Compared [mockup tab 1](../2026-12-20/s2-build/mockup-1-navigation.png), [paired menu](../2026-12-20/s2-build/conf-2380-menu-side-by-side.png) and [14 located images](assets/S2-BUILD-UI/pilot-2380/) against [Amendments 1 and 2](../2026-12-19/mockups/V743-UI-SPEC-FOR-S3-BUILD.md). The paired menu is at 1e82cac5. No src delta through 1bd80530. The individual images span earlier revisions. S2's reference to 15 images needs an index or correction.
+
+- **Matches tab 1 as amended** · 01–03 and 09 Reader workbench with both interim tabs, 05/06 Course pages and Saved copies, 07 Flags, 08 Scholarships, 11 Registers, 12 Task manager under Scheduled jobs. Admission ordering and three deferred destinations agree. The brand in the top bar is covered by Amendment 2. Screenshot 14 shows six interim folds and only one open. These images do not prove the future workbench or C6 routes. No new C6 contract seen.
+- **Visual differences** · [src/nav-map.js](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/1bd80530d7a0b36bf5c75e40d8cd5e8e12a2ad44/src/nav-map.js#L69) 69/137 lack the two UniScout badges, 89 lacks “new”, 98 UniGovern and 95 UniWrite are absent. Do not create empty routes to display other badges. The comparison selects Dashboard on the left and Reader workbench on the right. Right-hand rows are taller and heavier, active styling differs and Guides falls below the captured viewport. Match the selection and viewport, then reconcile residual styling or obtain a recorded amendment. Recheck UI-7 pipeline wording with exactly the three Amendment 2 exceptions.
+- **Evidence gaps** · [04](assets/S2-BUILD-UI/pilot-2380/04-data-delivery.png) and [10](assets/S2-BUILD-UI/pilot-2380/10-old-layer23-operations-opens-delivery.png) both show “Data Delivery read returned no streams”. They establish the destination only. S2 should use a populated mock for both routes and pair the six fold states with tab 1. [13](assets/S2-BUILD-UI/pilot-2380/13-qa1-rank4-workbench-request-after-reload.png) shows Viewer in the shell and Pipeline Operator (rank 4) in the notice. Align mock identity, role label and rank and repeat separately from the Platform Admin comparison. No production permission defect inferred.
+- **Every UI PR before merge** · identify head, changed screens, corresponding tab, same role/example, viewport and selected state. Compare labels, grouping, density, badges, controls, error/empty states and redirects. Record every difference with a fix or COORD amendment. Require fresh pairs for changed screens, role floors, UI-MAP and retired-word guards. [msinghbs-ai/Coursefinder-Pilot #2263](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2263) is an older Coverage diagnostics draft. No screenshot pair or matching detail tab found in its PR evidence. Tab 1 covers placement only. If advanced, supply a COORD baseline for the changed detail views. No overlapping changed path found between these two PRs.
+
+**Integration evidence** · [e0b48adb run](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50510724465) had 7,293 passed and eight failed. [1bd80530](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/1bd80530d7a0b36bf5c75e40d8cd5e8e12a2ad44) corrects six stale assertions under tests/uat, in order of shard. intakes-english:144 → Admission › Data delivery, s12-sources-task-board:97 → #data-delivery, s1270-page-search:119 → Reader & gate maintenance (the test clicks maintenance), s18-onboarding:80 → 634 field fill values to review, s781-providers-table-ui:91 → Create reader, toolsets-limits:558 → Course page (reader). Preserve destination and count checks.
+
+- [s36:78](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50512555952/job/155860148576) start toggle times out and [ss020-step4:59](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50512555952/job/155860148503) run panel absent. These were the only two failures across all six shards on 1bd80530. Both are product defects. In src/mature-main.jsx:217 pass full to FillCourseFields, retain existing permissions. At 207, 212–216 and 224–226 synchronise open and scroll on target, country and field changes, preserving user toggling when unchanged. UI-7 must rebase over 1bd80530 so the six corrections survive.
+- [Course columns](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50510724460/job/155854201759) · real budget breach on this run, tests/fixtures/course-catalogue-columns/bench.sql:21 and 26, AU-VIC admitted descending 3,037.7 ms > 3,000. Keep pipefail and threshold. S1 release 57 targets the filtered courses_page read before #2380. The log alone cannot establish which query plan change fixes it. Require the same benchmark with margin including city and filtered course sorts. [Latest test-only head](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50512555866/job/155859851418) passed at 2,225.4 ms for the same filter, 1,888.3 ms city and 1,975.3 ms filtered course. This shows variability. No performance fix is in this diff.
+
+### S1-Build · fees first · [msinghbs-ai/Coursefinder-Pilot #2386](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2386) merged · Gate A evidence incomplete
+
+[Generator at 7322239b](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/7322239bd5220b81d6dcf3870daae336dc5c4198/scripts/untether-inventory.mjs#L286) and s2073 sample, isolated in memory with no live dispositions. Three ways a chain report can omit evidence.
+
+- L288 silently drops a missing root. A sole `missing_root` returned zero members without an error. Resolve each root against a reviewed kind and qualified identity, reject missing or ambiguous roots and require a non-empty result.
+- L294, 300, 363 and 415 assign only the first chain. Set fees root to `d74_check_v1` and intakes root to `reader_rule_set_v1` in the sample. Fees first gives intakes zero members. Reversing order moves the reader and `pipeline.reader_rules` out of fees. Record sorted chain memberships per key including jobs, and filter reports by membership. Keep one census row and class. Reverse the chains and require identical sets. This affects multi-chain reporting once chain 2 is added.
+- L290 with the two-hop limit drops `pipeline.reader_rules` from the sample path `fee_reader_one_uni_v1 → d74_check_v1 → reader_rule_set_v1 → reader_rules`. Walk to a fixed point with the existing seen set or explicitly reconcile every boundary dependency before return. L351–353 adds specs, guides and gaps after traversal. Reconcile those and settings to the chain separately. Replace s2073's exact `['fees']` assertion when chain 2 lands with the approved ordered prefix and a membership test for each chain. Reason is release 56 phased returns.
+
+The [published CSV](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/v743-untether/INVENTORY.csv) inspected still predates the chain column. I found all 13 fee root names, including **UNPLACED** `security.fee_readback_v2(uuid)` and `security.fee_plausibility_check_v1()`. Both refresh cores are CONFIG-SOURCE. Recheck exact identities, dispositions and literal destinations on the regenerated snapshot. Do not infer membership by name or treat the sample failures as missing live roots. [Initial run](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50511202957) initially showed cancelled with no assertion log available, subsequently returned success alongside [replacement](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50511250420). No retry requested.
+
+**QA-1 test draft.** Extend [S2 cases A and F-A](../2026-12-20/s2-build/GATE-A-CHAIN-SPECS-DRAFT.md) using the actual `classes.json` chain declarations. Feed the helper a separately reviewed manifest of fully qualified keys, all generator rows and the chain report keys. Independently reconcile the global census against the snapshot and repository first. Never derive expected membership from the report. Decisions are test inputs only, on a revision binding the inventory, rules and evidence.
+
+```js
+// Guards: UNTETHER-01 release 56 Gate A, fees with UniPublish and UniValidate first, one class per identity
+function checkChain(plan, rows, reported) {
+  const fail = why => { throw Error(plan.id + ' ' + why) }
+  const byKey = new Map(rows.map(r => [r.key, r]))
+  const classes = new Set(['CORE','CONSUMER','ADMIN-READ','REGISTER','CONFIG-SOURCE','RETIRE','CORE-GAP','UNPLACED'])
+  if (rows.length !== byKey.size || rows.some(r => !r.key || !classes.has(r.cls))) fail('census')
+  if (!plan.roots.length || !plan.evidence?.trim()) fail('no roots or evidence')
+  const want = new Set([...plan.roots, ...plan.dependencies, ...plan.jobs])
+  const got = new Set(reported)
+  if (got.size !== reported.length || got.size !== want.size) fail('membership')
+  for (const k of want) {
+    const r = byKey.get(k)
+    if (!got.has(k) || !r || r.cls === 'UNPLACED') fail('unresolved ' + k)
+    if (r.g3 && r.cls !== 'CONSUMER') fail('G3 ' + k)
+    if (r.eligible && (r.cls !== 'RETIRE' || r.holds.length)) fail('unsafe retirement ' + k)
+    if (r.kind === 'job' && !r.job.active &&
+        (!r.holds.includes('paused-until-switchover') || r.eligible)) fail('paused ' + k)
+  }
+  return true
+}
+function mayStartB(id, revision, decisions) {
+  return Boolean(id && revision && ['COORD-S1','SS-Programme-Control'].every(owner => {
+    const d = decisions.filter(x => x.owner === owner && x.id === id && x.revision === revision)
+    return d.length === 1 && d[0].accepted === true
+  }))
+}
+```
+
+Sample check passed a complete four-key chain. Rejected omitted member, duplicate member, duplicate census row, UNPLACED, unsafe retirement, empty root set and missing root. The decision helper rejected a different chain, stale revision and one reviewer. Additional cases for the matching release, in order, each with an independent positive manifest and one planted omission that must fail.
+
+| Gate A chain | Include in expected membership and plant |
+|---|---|
+| 1 · fees + UniPublish + UniValidate | All 13 roots, fee ETL, coverage fee reader, interim admin fee fold, receipt, proof, source gate, full and scoped refresh and consumer dependencies. Drop only scoped refresh, then only the validation trigger. Both fail. Link the 03:20 sibling receipt draft for C3. |
+| 2 · intakes + deadlines | Include term binding, month-only rules, deadline companions, separate writers and jobs. Omit only deadline binding while intake remains complete. |
+| 3 · English | Include policies, component minima, board mappings, validation and consumers. Remove a component rule behind a shared reader. |
+| 4 · academic entry | Include course and provider fallback, board cells, frozen v1 dependency and v2 readers. Substitute a same-name overload. |
+| 5 · official links | Include page identity, audience, canonical link writer and both consumer projections. Omit one consumer dependency. |
+| 6 · descriptions and remainder | Include course and provider descriptions, remaining jobs, screens, settings, specs and guides. Subtract the union of all memberships from the independent census. Plant one orphan guide and require failure. |
+
+Before each return check evidence for every disposition, G3 exact baseline, register/active-job holds, read-only proof for ADMIN-READ, and named CORE-GAP owners. Check the 80 paused jobs stay held off the decision list, F7 delivery off with 275 held and none sent, deleted or replayed, and the reader build HOLD until independent qualification and rollback proof. No live state asserted here. Only both reviewers on that chain unlock B and gap execution. B requires zero unaccounted literals, C requires zero unexplained differences and no protected change. One final cutover with CORE dispatch, non-core jobs off, register marks, unchanged G3 and locks and at most 140 active jobs.
+
+### S2-Build C1 and S1-Build · QA-1 operation drafts · pending implementation after [msinghbs-ai/Coursefinder-Pilot #2380](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2380)
+
+Adopt the positive and negative fixture families in [S2 C1 §§0–10](../2026-12-20/s2-build/C1-OPERATION-SPECS-DRAFT.md). Below is a parameterised Playwright test draft for all nine operations. The tuples are test projections in source order. `runPinned` is a test adapter for the matching implementation, with independently pinned input, expected spans, negative values and refusal reasons. No endpoint, wire schema or new key assumed. Bind each case to the corresponding release only. Keep G4 headers, no live action, skips or guard weakening.
+
+```js
+// Guards: UNTETHER-01 C1, UI-6 B and release 56, pinned evidence and signed typed results for each operation
+const cases = [
+  ['fee_schedule_block','shared-header', [['A',13000,'semester',2027],['B',13000,'semester',2027]], 'conflicting-A'],
+  ['term_date_join','month-format', [['T1','2027-03',null]], 'wrong-month'],
+  ['table','reordered-columns', [['A',12],['B',24]], 'two-equal-tables'],
+  ['accordion','collapsed-child', [['Entry','English','6.5']], 'body-only-match'],
+  ['pdf_cell_grid','repeated-header', [[1,'A',12],[2,'B',24]], 'no-text-layer'],
+  ['labelled_value','two-labels', [[12,null],[24,null]], 'neighbour-only'],
+  ['list','nested', [[0,'A'],[1,'B'],[0,'C']], 'outside-list'],
+  ['band_ladder','board-gap', [['X',75],['Z',85]], 'prose-only'],
+  ['relative_deadline','eight-weeks', [['2027-03-01',-56,'2027-01-04']], 'month-anchor']
+]
+function registerC1(test, expect, runPinned) {
+  for (const [op, good, expected, negative] of cases) {
+    test(op + ' preserves binding and refuses unsupported values', async () => {
+      for (const name of [good, negative]) {
+        const x = await runPinned(op, name)
+        expect(x.pinnedBinding.op).toBe(op)
+        expect(x.pinnedBinding.evidenceDigest).toBeTruthy()
+        expect(x.pinnedBinding.ruleDigest).toBeTruthy()
+        expect(x.pinnedBinding.build).toBeTruthy()
+        expect(x.signedBytes.length).toBeGreaterThan(0)
+        if (name === good) expect(x.pinnedSpans.length).toBeGreaterThan(0)
+        expect(x.signatureVerified).toBe(true)
+        expect(x.actualBinding).toStrictEqual(x.pinnedBinding)
+        expect(x.actualSpans).toStrictEqual(x.pinnedSpans)
+        expect(x.unbackedValues).toEqual([])
+        expect(x.sideEffects).toEqual([])
+        expect(x.replayBytes).toStrictEqual(x.signedBytes)
+        expect(x.probes).toStrictEqual(['changed-evidence','changed-rules','changed-result','changed-span','wrong-build','unknown-key','missing-key'])
+        expect(x.invalidInputsAccepted).toEqual([])
+        expect(x.values).toStrictEqual(name === good ? expected : x.negativeOracle.values)
+        expect(x.refusals).toStrictEqual(name === good ? [] : x.negativeOracle.refusals)
+      }
+    })
+  }
+}
+```
+
+**Fixture contract and negative oracles**
+
+1. **Fee schedule** · one international year and semester price shared by A and B, with header and row spans. Add a different price for A. Reject every conflicting A, preserve B at 13,000 per semester. No annualisation or inferred year.
+2. **Term join** · configured `month_format` and aliases bind March 2027 with no day. A conflicting month yields no join. Also reject ambiguous calendars.
+3. **Table** · swap amount and code columns under configured `all.table_column_roles`, keep the same tuples and remapped cell spans. Two equal matches yield no selection. Validate the generic map via the release 57 registry contract before qualification.
+4. **Accordion** · keep a collapsed child under its parent. Put the search term only in a sibling body and expect zero matches.
+5. **PDF grid** · break the table across pages, clip footer and repeated header, verify page and box for each value. Image-only page yields no cells or OCR.
+6. **Labelled value** · two matching labels preserve both amounts, no guessed currency. A neighbouring unrelated label supplies neither.
+7. **List** · preserve levels for A, child B and sibling C. Exclude a nearby paragraph outside the selected list.
+8. **Band ladder** · X, blank Y, Z stays X and Z. No left shift. Check overall 6.5 and every band 6.0 separately. Prose alone gives no board cells.
+9. **Relative deadline** · eight weeks before 1 March 2027 gives 4 January. Month-only anchor retains the offset with null resolved date and a recorded refusal to invent a day.
+
+**Pre-acceptance** · Verify signatures independently, re-slice each span, bind operation/version, evidence, rules and exact build. Run all seven invalid-input probes per fixture and trap network and persistence. Plant one forbidden catalogue literal and one unregistered key. Reconcile the 52 parser baselines plus coverage-sweep and fee-schedule-etl against pinned stored evidence with rolled-back comparison proof from the owning lane. Reject missing cases and unexplained differences. For (a) fix configuration, (b) route live-changing corrections to Layer 4, (c) report the design gap to Platform Admin and leave the value unwritten. No operation result authorises deployment.
+
+Synthetic assertion check only. Nine controls passed, 36 mutations failed as expected (wrong span, wrong build, unsupported output and failed signature verification across nine cases). No container, live parser, signed production output or deployment tested. QA-1 text drafts avoid a second CI run against unbuilt operations. No changes to #2378.
