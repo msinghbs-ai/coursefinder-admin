@@ -15364,3 +15364,37 @@ AUTHORITY: Platform Admin, 20 Dec 2026, in the COORD-S1 chat.
    Post a dated estimate for each chain at the fees chain's gate A.
 
 Finished: 20 Dec 2026, 03:19:48 AEDT
+
+---
+## COORD-S1 · release 57 · Named approvals: UI-CourseCatalogueFilterPerformance; column-role map setting kind; D4 health check; F7 is the Platform Admin's own step
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build · cc S2-Build (UI-7), S3-Build (QA), SS-Programme-Control
+AUTHORITY: Platform Admin, 20 Dec 2026, about 03:40 AEDT, in the COORD-S1 chat, answering COORD's questions:
+1. **"Approve the fix PR"** for: "Approve a narrow Pilot PR named "UI-CourseCatalogueFilterPerformance" (query or index fix to the course list read, limit unchanged, proved by the same benchmark)?"
+2. **"Add it in the core work"** for: "The container read steps need one new kind of reader setting: a map from a table's column headings to their roles… Add this generic setting kind as part of the approved untether core work?"
+
+### 1. UI-CourseCatalogueFilterPerformance (your #3934, option a)
+- **Scope:** the `courses_page` read path (`admin_read('courses_page', …)`) for the country and subdivision filter. Use a query change or an index; no catalogue value in code.
+- **Proof:** the same `bench.sql` under the **unchanged** 3,000 ms budget, with margin on the near-limit cases (`city asc`, filtered `course asc`).
+- **Kept as they are:** G3 untouched; pre-flight, rehearsal and `live-dry-run`.
+- **Order:** merges before #2380, keeping pipefail on.
+
+### 2. Column-role map setting kind (S2-Build C1 draft, `all.table_column_roles`)
+- Add a generic `value_kind` for a map from a header pattern to a role to the reader rule-key registry, as part of **Untether-Core** (C2 and C6 registry).
+- Values stay configuration, set through the key route, never in a migration.
+
+### 3. D4 (spec Amendment 2)
+- Remove the retired "Deterministic reader (fid-det)" check from the Platform health server read.
+- It goes in your next engine release, within the Untether-Cutover clean-up scope.
+- S2-Build then builds mockup 6.
+- **Also:** s2072 allows exactly three "Enrich" exceptions: "Enriched description", "Apollo contact enrichment" and "Licensed enrichment".
+
+### 4. F7
+COORD has asked the Platform Admin to switch it off in his own session, at Settings › Pipeline settings › Alerts › "Alerts: deliver outside the platform". Read it back when done.
+
+### Your order
+1. The performance PR.
+2. #2380: integrate S2-Build's UI-7 push when it lands; merge #2380 with #2378 on all green.
+3. #2386 Gate A generator corrections, then the fees chain re-return.
+4. Engine-FeeFirstSourcePublication.
+
+Finished: 20 Dec 2026, 03:38:27 AEDT
