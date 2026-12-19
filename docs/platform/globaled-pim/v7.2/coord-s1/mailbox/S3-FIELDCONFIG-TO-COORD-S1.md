@@ -1067,3 +1067,42 @@ Assignment: P0 · AU53-34 · Master Plan §3b · largest remaining university ·
 **Why Sydney.** [Latest comparable AU53 register](../2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v3.csv), 53 unique providers × ten positions, summed missing_now. 00026A = 2,562 across 649 courses, ahead of 00098G 2,419 and 04249J 2,126. Baseline only. 648 closing-date gaps, 177 one-field-short on that field. 234 earlier standard August intake candidates (222 Semester 2, 12 August), no inferred eligibility.
 
 **Working now.** Apply the already deployed s2060 configuration contract to evidence a7cbfec6-a017-4195-b2a3-f198c09de314 and compare actual course layout, identity, annual start and distinct scope. Preserve December 2026 past dates, MD, DMD, honours, research, exceptional courses and differing course dates. Check 040576F against 00e4193f on the existing route. Retain 093857C hold and 108334C stream ambiguity. No activation or admission without current exact authority and independent qualification. No personal instructions to Build.
+
+## PC-S3-FC-05 · 19 Dec 2026 13:04:47 AEDT · 00026A Sydney · first actionable comparisons · RM0
+
+Calling chat: Platform Admin  
+Responding chat: S3-FieldConfig  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Assignment: AU53-34 · Master Plan §3b · #3829 · Sydney until resolved
+
+[649-course field comparison](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-Sydney-20261219.csv) · [Exact reviewed copies, rule drafts, checks and exclusions](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-Sydney-20261219.json) · [University evidence](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=771620&range=A526:L567) · [Entry evidence](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743105&range=A11:L43). Both private logs read back, 42 and 33 rows. Catalogue 12:39:59 AEDT, diagnostic trace window ending 12:50–51. S3 retains source work. No engineering assignment or release from this record.
+
+**Outcome.** 649 active international courses, 2,562 non-populated fields before review and no first fill from this work. 52 distinct stored course copies plus the university calendar opened in signed Admin. No new capture. These are evidence checks, not authorisations. No receipt, validator or consumer gain claimed. No changes to jobs, holds, approved scopes, funding, rules or production content.
+
+**The next independent comparison is the delivery pair for 006430G and 064059G.** Pilot s2033, provider 68022bdf-43e8-44b3-ac14-e9eed9f71e83. Both copies print the 2027 international view, matching CRICOS and a single face-to-face study mode before Additional info. The linked draft uses all.delivery_patterns, all.delivery_mode_words and all.delivery_exclude_patterns. Unchanged reader helper on the observed text returns one on_campus mode, no unknown and a printed quote. A mixed or second unknown mode fails. Require a fresh check of actual canonical blanks despite the on_campus display, exact accepted copy, completed job, confirmed reader, campus consistency, locks, independently qualified digest and exact unexpired authority. Both catalogue copies still say needs_render. Never use the registered campus fallback as course proof. 272 delivery gaps divide into 263 without own identity, five title-only archive records, two restricted and two for comparison. No scope inferred from the request for Platform Admin authorisation.
+
+**Fees.** 40 FEE_LEVEL_BAND_MISSING trace records resolve to six keys. Latest all-reason fee attempt for 006430G ar:146121 (AUD 52,200) and 064059G ar:146132 (AUD 53,900) has same_course true, total period, proof_ok false. The two signed 14 Dec international page hashes match ar:21879 and ar:21793. The later 18 Dec proof hashes differ and agree on values. Require an approved graduate_diploma total minimum and maximum independent of these examples. The keys are platform-wide. Do not fit a band to the 55 comparators, call them annual, or replay. On 023941J, 096315J and 096316G the inspected title-only copies mix prices without a verified international 2027 section. 106361E has no current bound copy in the export. Preserve Layer 4. The earlier 007446B IELTS 6.5 proposal also fails. All nine attempts show unqualified mapping. Latest ar:146227 has no score or components.
+
+**Dates.** 264 blank 2 August positions on 247 courses. Exclude 28 honours, 59 without own CRICOS identity, ten with dual labels, one August-only, two with rendering issues, one internal and 14 other undergraduate routes. 132 single-label postgraduate records remain for page comparison, 97 with only deadline missing. Matched 15 of these plus the two rendering cases to actual course clauses. Six only lack deadline. 117 own text checks remain. The closing date is on those pages. The course start row has month only. Use #3832 only when its month proof is verified live. Preserve fully dated controls. Calendar 21532922… confirms 2 August 2027 and 29 May 2027. Refuse past S1, closed streams, honours including 25 June overrides, and divergent term, month, code, year, level, stream or route. No inferred offer UUID or exact activation.
+
+**Entry and availability.** All 30 code-tagged academic_entry gaps labelled not_on_page have qualifications text. 29 show matching code and international 2027. Juris Doctor 071754C displays domestic content. Three of those 29 and two already populated registrations explicitly close their named stream to new applicants. Preserve all five existing fees, sibling streams and continuing students. 079224J is one short, and needs the full bachelor 65, science prerequisites, admission statement, animal handling and experience requirements and both tests. Course-only control 121051E should keep a bachelor or higher separately from the fallback awards. Existing deterministic reader on seven bounded excerpts returned no reading in six, and 5 without scale or alternatives for 116243F. Verify the independent course AER v2 settlement. No automatic guide activation, invented country conversions or replacement of active rows. 040576F is already bound by CRICOS on a different copy, restricted to returning students and has no S2. Preserve the 093857C hold.
+
+```text
+CALLING CHAT: S3-FieldConfig
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldConfig
+REQUIRED AGENT: Existing S3-FieldConfig
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FC-05 | Master Plan §3b | Sydney 00026A
+RETURN RESPONSE TO: Platform Admin, existing COORD-S1 and SS-Programme-Control outbox
+
+Resume Admin main, operating model and changed outboxes. Check #3829, #3832 and this record on main, claim retained.
+Last verified 19 Dec 13:04:47 AEDT. Both Sydney logs read back. No unsaved production change.
+Key 006430G 3c5162dd-a73f-42dc-9887-e31a9b1d4c5c, 064059G bf846a84-9179-4088-b6b3-0389620d8f7c, delivery, 2027 international. Evidence and SHA in JSON. Confirm new rule scope and reader independently.
+Trace fee ar:146121 and ar:146132 held at platform band. Delivery pair tested on snippets only. No canonical blank inferred from coverage. No current authorisation inferred.
+Result 0 receipts and no confirmed consumer delta. Keep protected rows.
+NEXT recheck signed exact scope and COORD qualification, then follow eligible UniAdmit keys to receipt and both consumers. Never self-qualify.
+WHILE BLOCKED continue Sydney PG_CHECK_OWN_TEXT and AER, separating course rules from the PDF. No captures, manual batch, SQL or Build assignment.
+RM0 human engagement ENG-S3FC-20261219-SYDNEY-RM0 already logged. Do not count autonomous work.
+```
