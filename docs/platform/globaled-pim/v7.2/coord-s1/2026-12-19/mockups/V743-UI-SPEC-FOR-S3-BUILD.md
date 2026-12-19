@@ -49,6 +49,40 @@ COORD-S1 · 19 Dec 2026 · mockups in `v743-admin-ui-mockups.html` (same folder;
   - the scope changed since review;
   - the build is not the confirmed running build.
 
+## 2a · Visual reader builder (mockup tab 2a; step 2 "Select" of the Reader workbench)
+Extend the existing visual adapter builder (`FirecrawlWork.jsx`, the `data-adapter-builder` block). Do not build a second one.
+
+**Layout:**
+- university, field and year header;
+- 1–3 stored sample pages, with add / exclude / use as sample;
+- page image, with highlighted marks;
+- text blocks table;
+- "Proposed rules from the marks";
+- preview on every sample, including one negative control;
+- comments;
+- "Use these rules → draft".
+
+**Role menu.** The menu for a mark or text block lists the field's rule keys, read live from `pipeline.reader_rule_keys` through an S1-Build read RPC (*S1-Build to provide*), never typed into the screen. For fees, for example: year line, audience line, course code, fee line and basis, course heading, block end, do not read.
+
+**Proposal:**
+- Built first from the marks, with no AI.
+- "Ask for an AI proposal" is optional and shows today's allowance.
+- Page text goes to a model only inside untrusted-text fences (existing behaviour).
+
+**Saving and admission:**
+- **Remove "Test, then admit".** The builder saves extraction rules through `admin_mapping_config_save_v1` and acceptance rules through the draft API (*S1-Build to provide*) into the working draft, then hands over to step 5 Test.
+- Marks, comments and samples are saved with the draft and shown to the reviewer at step 6.
+- The builder never admits.
+
+**Screenshots:** a screenshot older than 7 days falls back to text blocks, with the existing message.
+
+**Identity:** CRICOS, then the university's own code, then exact title. A partial title goes to Layer 4.
+
+**Acceptance:**
+- marks on 3 NIDA samples produce the five fee rule values shown in the mockup;
+- the preview finds 3 of 3, and refuses the wrong-year negative control;
+- nothing is written to the catalogue from this screen.
+
 ## 3 · UI-GovernedConfigControls (mockup tab 4, and tab 5 Field trace)
 
 | Sub-tab | Closes rule | RPC |

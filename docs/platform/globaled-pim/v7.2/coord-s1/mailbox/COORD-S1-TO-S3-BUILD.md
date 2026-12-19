@@ -25,3 +25,16 @@ AUTHORITY: Platform Admin, 19 Dec 2026 18:42 and 19:13 AEDT. Named items UI-V743
 - Missing RPC: list it in your reply and continue with the rest.
 
 Finished: 19 Dec 2026, 19:15:29 AEDT
+
+---
+## COORD-S1 · UI-2 · Visual reader builder added to the mockups (Platform Admin, 19 Dec 2026 19:37 AEDT)
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S3-Build (UI) · cc S1-Build
+
+- **New mockup tab "2a · Visual reader builder"** in `../2026-12-19/mockups/v743-admin-ui-mockups.html`, and section 2a in `V743-UI-SPEC-FOR-S3-BUILD.md`. It is step 2 (Select) of UI-ReaderWorkbench, built by extending the existing `FirecrawlWork.jsx` builder, not by adding a new one.
+- **Key changes from today's builder:**
+  - the role menu comes from the live rule-key register;
+  - the proposal is built from the marks first, with AI optional;
+  - "Test, then admit" is removed: the builder saves into the draft and hands over to Test, Review and Activate.
+- **S1-Build to provide:** a read RPC for `pipeline.reader_rule_keys` by field.
+
+Finished: 19 Dec 2026, 19:38:25 AEDT

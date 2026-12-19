@@ -72,6 +72,7 @@
 <div class="tabs" id="tabs">
   <button data-s="nav" class="on">1 · Navigation (v7.4.3)</button>
   <button data-s="wb">2 · Reader workbench</button>
+  <button data-s="vb">2a · Visual reader builder</button>
   <button data-s="qa">3 · Qualify &amp; activate</button>
   <button data-s="gc">4 · Governed controls</button>
   <button data-s="tr">5 · Field trace</button>
@@ -206,6 +207,106 @@ YEAR 1   ← block ends</div>
       </div>
     </div>
     <div class="ann"><b>Roles:</b> Reader author (role 5) can do steps 1–5 and request review. A different person or chat reviews (6). Platform Admin, or auto-switch for an independently qualified scope, activates (7). Every action records who, when, reason and version.</div>
+  </main>
+</div>
+</section>
+
+<!-- ============ 2a VISUAL READER BUILDER ============ -->
+<section class="screen" id="vb">
+<div class="app">
+  <nav class="side">
+    <div class="brand">StudySearch<small>Admin v2.18</small></div>
+    <div class="grp">Readers</div><div class="it on">Reader workbench <span class="new">new</span></div><div class="it">Qualify &amp; activate</div>
+  </nav>
+  <main>
+    <div class="crumb">Readers › Reader workbench › Step 2 · Select (visual reader builder)</div>
+    <h1>Visual reader builder</h1>
+    <p class="sub">Mark where each fact sits on the university's own stored pages. The builder turns the marks into draft extraction and acceptance rules. It never admits anything: the draft goes to step 5 (Test).</p>
+    <div class="card row" style="justify-content:space-between">
+      <div class="row">
+        <span class="chip b">National Institute of Dramatic Art · 00756M</span><span class="chip b">Fees · 2027</span>
+        <span class="chip v">draft v16</span>
+        <span class="chip">International view ✓</span>
+      </div>
+      <div class="row small">
+        <span class="mut">Samples</span>
+        <span class="chip g">1 · Costume 083698G</span><span class="chip">2 · Acting 083696J</span><span class="chip">3 · MFA Directing 113112H</span>
+        <button class="btn">+ Add sample</button>
+      </div>
+    </div>
+    <div class="two">
+      <div class="card">
+        <h3>Sample 1 · stored copy 242b5be5 · captured 9 Dec 2026</h3>
+        <div style="border:1px solid var(--line);border-radius:10px;background:#fff;padding:12px;position:relative">
+          <div style="font:600 11px system-ui;color:#8a97ad;letter-spacing:.06em">PAGE IMAGE · PDF page 5 of 15</div>
+          <div style="margin-top:8px;border:1px solid #e6eaf2;border-radius:8px;padding:14px 16px;background:linear-gradient(#fff,#fafbfe)">
+            <div style="font:700 15px Georgia,serif;letter-spacing:.04em">COSTUME</div>
+            <div style="font:600 11px system-ui;color:#6b7891;margin:8px 0 4px">COURSE DETAILS</div>
+            <div style="font-size:12.5px;line-height:1.9">
+              AQF level <b>Level 7</b> &nbsp; Qualification <b>Bachelor of Fine Arts</b><br>
+              <span style="outline:2px solid #e0a800;background:#fff6d6;border-radius:4px;padding:1px 4px">CRICOS code 083698G</span> &nbsp; Mode of delivery In person<br>
+              Standard duration 3 years full-time &nbsp; NIDA course code COS7000025<br>
+              <span style="outline:2px solid #1a8a4a;background:#e3f5ea;border-radius:4px;padding:1px 4px">2027 annual tuition fee $41,880</span> &nbsp; <span style="outline:2px dashed #b42318;background:#fde8e6;border-radius:4px;padding:1px 4px">Estimated total course fee $125,640</span>
+            </div>
+            <div style="font:600 11px system-ui;color:#6b7891;margin:10px 0 4px">YEAR 1 · SEMESTER 1</div>
+            <div style="font-size:12px;color:#8a97ad">Subject table (not marked)</div>
+          </div>
+          <div class="small mut" style="margin-top:6px">Screenshots older than 7 days are removed; the page text stays and the builder falls back to text blocks.</div>
+        </div>
+        <h3 style="margin-top:14px">Text blocks (sample 1)</h3>
+        <table>
+          <tr><th>#</th><th>Text on the stored page</th><th>Role</th></tr>
+          <tr><td>3</td><td>2027 Undergraduate Tuition Fee Schedule</td><td><span class="chip g">Year line</span></td></tr>
+          <tr><td>6</td><td>This schedule applies to international BFA students.</td><td><span class="chip g">Audience line</span></td></tr>
+          <tr><td>41</td><td>COURSE DETAILS</td><td><span class="chip">Course heading</span></td></tr>
+          <tr><td>43</td><td>CRICOS code 083698G Mode of delivery In person</td><td><span class="chip a">Course code (opens block)</span></td></tr>
+          <tr><td>46</td><td>2027 annual tuition fee $41,880 Estimated total course fee $125,640</td><td><span class="chip g">Fee · annual</span></td></tr>
+          <tr><td>46b</td><td>Estimated total course fee $125,640</td><td><span class="chip r">Do not read</span></td></tr>
+          <tr><td>48</td><td>YEAR 1</td><td><span class="chip">Block ends</span></td></tr>
+        </table>
+        <div class="ann"><b>Interaction:</b> select a highlighted area or a text block, then choose a role from the menu. Roles come from the field's rule keys (fees: year line, audience line, course code, fee line and basis, course heading, block end, do not read). They are listed live from the engine's rule-key register, never typed into the screen.</div>
+      </div>
+      <div class="card">
+        <h3>Proposed rules from the marks</h3>
+        <div class="subtabs"><span class="on">From marks</span><span>AI proposal</span><span>Diff vs active v15</span></div>
+        <table>
+          <tr><th>Rule key</th><th>Proposed value</th><th>Seen on</th></tr>
+          <tr><td>schedule_block_year_patterns</td><td><code>\b{year} (Undergraduate|Postgraduate) Tuition Fee Schedule\b</code></td><td>3 / 3</td></tr>
+          <tr><td>schedule_document_audience_patterns</td><td><code>^This schedule applies to international (BFA|MFA) students</code></td><td>3 / 3</td></tr>
+          <tr><td>schedule_block_fee_patterns</td><td><code>^{year} annual tuition fee</code></td><td>3 / 3</td></tr>
+          <tr><td>schedule_block_heading_patterns</td><td><code>^COURSE DETAILS$</code></td><td>3 / 3</td></tr>
+          <tr><td>schedule_block_end_patterns</td><td><code>^YEAR 1$</code></td><td>3 / 3</td></tr>
+        </table>
+        <div class="note">The proposal is built from the marks first, with no AI and no cost. The AI proposal is optional and shows today's allowance (US$0.00 of US$0 · 0 of 0 proposals). Page text is sent to a model only inside untrusted-text fences.</div>
+        <h3 style="margin-top:10px">Preview on every sample (no write)</h3>
+        <table>
+          <tr><th>Sample</th><th>Year</th><th>Audience</th><th>Code</th><th>Fee</th><th>Result</th></tr>
+          <tr><td>Costume 083698G</td><td>✓</td><td>✓</td><td>✓</td><td>41,880</td><td><span class="chip g">Found</span></td></tr>
+          <tr><td>Acting 083696J</td><td>✓</td><td>✓</td><td>✓</td><td>41,880</td><td><span class="chip g">Found</span></td></tr>
+          <tr><td>MFA Directing 113112H</td><td>✓</td><td>✓</td><td>✓</td><td>55,920</td><td><span class="chip g">Found</span></td></tr>
+          <tr><td>Negative: 2026 schedule copy</td><td>✗ 2026</td><td>✓</td><td>✓</td><td>—</td><td><span class="chip g">Refused (wrong year)</span></td></tr>
+        </table>
+        <div class="row" style="margin-top:8px">
+          <span class="small mut">Comments for the model or reviewer</span>
+        </div>
+        <div style="border:1px solid var(--line);border-radius:8px;padding:8px;font-size:13px;color:var(--mut);min-height:46px">"Estimated total course fee" is a three-year total; never read it as annual.</div>
+        <div class="row" style="margin-top:10px">
+          <button class="btn">Keep marks</button><button class="btn">Ask for an AI proposal</button>
+          <button class="btn p">Use these rules → draft v16</button>
+        </div>
+        <div class="ann"><b>Changed from today's builder:</b> "Test, then admit" is removed. The builder saves extraction rules (<code>admin_mapping_config_save_v1</code>) and acceptance rules (draft API, S1-Build) into draft v16, then hands over to step 5 Test, step 6 independent review and step 7 activation. Marks, comments and samples are saved with the draft and shown to the reviewer.</div>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Samples and exclusions</h3>
+      <table>
+        <tr><th>Course</th><th>Status</th><th></th></tr>
+        <tr><td>Costume 083698G</td><td><span class="chip g">Sample 1</span></td><td><button class="btn">Exclude</button></td></tr>
+        <tr><td>Study Abroad (Undergraduate) 078252B</td><td><span class="chip a">Excluded · no fee block in this list</span></td><td><button class="btn">Stop excluding</button></td></tr>
+        <tr><td>MFA Dramatic Writing 113111J</td><td><span class="chip">Candidate</span></td><td><button class="btn">Use as sample</button></td></tr>
+      </table>
+      <div class="ann"><b>Field coverage:</b> the same builder serves intakes, deadlines, English, fees, entry tables and links. Only the role menu changes per field (from the rule-key register). Course identity is always CRICOS, then the university's own code, then exact title; a partial title goes to Layer 4.</div>
+    </div>
   </main>
 </div>
 </section>
