@@ -1,0 +1,292 @@
+{
+  "case_id": "PC-V743-AU53-36",
+  "provider": {
+    "name": "The University of Sydney",
+    "provider_code": "00026A",
+    "provider_id": "68022bdf-43e8-44b3-ac14-e9eed9f71e83"
+  },
+  "decision": "REVIEW ONLY. No authorisation to import or activate this document. No live mapping saved. Use a bounded independent preview on current signed evidence.",
+  "as_of": "19 Dec 2026 AEDT",
+  "inputs": {
+    "register": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-Sydney-20261219.csv",
+    "general_decisions": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-Sydney-20261219-S2.csv",
+    "base_exclusions": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-Sydney-20261219-S2.json",
+    "additional_checks": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/PC-Sydney-20261219-additional-14.csv",
+    "admin_commit": "29095ec9351d2af6f16bb7552a3e557b045b8df6",
+    "catalogue": "5d285179970fdae9b7729149133394e73c61f357fb28123a3ae7f7ed00e7d916",
+    "central": {
+      "id": "a7cbfec6-a017-4195-b2a3-f198c09de314",
+      "sha256": "21532922eb1d3abe82f156d65795218af664a1664cd342ff48cc1198b60d5915",
+      "url": "https://www.sydney.edu.au/study/applying/application-dates.html"
+    },
+    "pilot_proof": "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/344b33529d699622fdab5cba033ccd9cfd709ac0/supabase/migrations/20261217181600_cf247_s2018_central_term_config_first.sql",
+    "relative_dates": "supabase/migrations/20261217185500_cf247_s2060_relative_closing_date.sql",
+    "pilot_main_reviewed": "344b33529d699622fdab5cba033ccd9cfd709ac0"
+  },
+  "scope": {
+    "rule": "Use only the existing 132 decisions from #3840. Keep the 14 new controls separate. Never merge intake labels just because a start date matches.",
+    "reconciliation": "All 117 PC checks matched course UUID, evidence UUID, 12-character hash prefix and original gap count. 028448D initially matched on term and deadline but the later availability clause restricts international entry to Semester 1. Final 97 general, 9 earlier, 11 held. Prior 15 add 12 general and 3 held.",
+    "general_109": {
+      "first_65_deadline_only_in_person_unique_export_title": [
+        "000681C",
+        "000694J",
+        "008401G",
+        "008404D",
+        "008407A",
+        "016226F",
+        "016239A",
+        "019181A",
+        "028450K",
+        "029880B",
+        "053429K",
+        "053430F",
+        "055324C",
+        "055325B",
+        "058179E",
+        "061140E",
+        "061141D",
+        "061297F",
+        "061298E",
+        "061793A",
+        "063099G",
+        "064138G",
+        "068692E",
+        "074172A",
+        "074173M",
+        "074731G",
+        "077328F",
+        "079198F",
+        "079200F",
+        "079201E",
+        "079203C",
+        "079204B",
+        "079205A",
+        "079206M",
+        "079207K",
+        "079208J",
+        "079209G",
+        "079210D",
+        "079212B",
+        "079214M",
+        "079640D",
+        "079643A",
+        "079644M",
+        "082900G",
+        "083318B",
+        "083651M",
+        "084694C",
+        "087980F",
+        "088746G",
+        "088747G",
+        "096314K",
+        "097886K",
+        "106003E",
+        "106004D",
+        "108761F",
+        "108762E",
+        "108763D",
+        "108764C",
+        "108765B",
+        "112627M",
+        "116198F",
+        "116199E",
+        "118314B",
+        "118413K",
+        "118415H"
+      ],
+      "another_gap_in_person_unique_export_title": [
+        "008405C",
+        "031432G",
+        "064058G",
+        "064060C",
+        "064137J",
+        "079202D",
+        "079213A",
+        "082877A",
+        "099890J",
+        "102403K",
+        "111673B",
+        "116200F",
+        "118316M",
+        "118414J"
+      ],
+      "same_title_other_code": [
+        [
+          "082909J",
+          "016228D"
+        ],
+        [
+          "083950M",
+          "053963K"
+        ],
+        [
+          "079642B",
+          "064136K"
+        ]
+      ],
+      "online_restricted_verify_face_to_face": [
+        "006457G",
+        "031912C",
+        "031913B",
+        "053869G",
+        "054971B",
+        "081031M",
+        "097038F",
+        "107852M",
+        "097037G",
+        "107850B",
+        "107851A",
+        "107854J",
+        "107855H",
+        "107856G",
+        "107857F"
+      ],
+      "prior_12_keep_for_separate_mode_check": [
+        "000677K",
+        "020152G",
+        "054972A",
+        "058180A",
+        "060904G",
+        "084693D",
+        "083644K",
+        "083648F",
+        "118432G",
+        "118468F",
+        "120793H",
+        "121051E"
+      ]
+    },
+    "priorities": "Start with 000681C and require a before/after proof against the same evidence. The 65 are evidence priorities only, including 000681C. Keep the remaining 44 general clauses separate. Earlier and held decisions persist. No gain until first fill, proof, receipt, validator, retention and both consumer readbacks are separated.",
+    "one_short_snapshot": {
+      "total": 178,
+      "entry": "079224J",
+      "deadlines": 177,
+      "within_132": 97,
+      "additional_14": 12,
+      "remaining_68": {
+        "honours_separate": 11,
+        "undergraduate_channel": 9,
+        "no_2027_intake": 9,
+        "no_blank_2_Aug": 39
+      },
+      "next": "Of the 39, 38 have only February labels with an already past general closing date. Check actual individual exceptions. Check 086047G GAS5weeks May and December separately. Examine the 11 honours cases against their own dates first. No blanket 25 June."
+    }
+  },
+  "extraction_review": {
+    "intakes.central_term_pages": [
+      "^https://www[.]sydney[.]edu[.]au/study/applying/application-dates[.]html$"
+    ],
+    "intakes.central_term_layout": [
+      "audience_line=International students",
+      "stop=### Research",
+      "relative_term=Semester 1 (Feb)|Semester 1",
+      "relative_term=Semester 2 (Aug)|Semester 2",
+      "relative_offset=of the commencing year|0",
+      "relative_offset=of the year prior to commencement|-1",
+      "start_heading=### {year} start dates",
+      "include_level=masters_coursework",
+      "include_level=graduate_certificate",
+      "include_level=graduate_diploma",
+      "exclude_title=Doctor of (Dental Medicine|Medicine|Clinical Dentistry|Physiotherapy|Veterinary Medicine)",
+      "exclude_title=Clinical Dentistry|Graduate Certificate in Pharmacy Practice|Master of Speech Language Pathology|Master of Indigenous Languages Education",
+      "exclude_title=Honours|Research",
+      "exclude_title=^Master of Laws$",
+      "exclude_title=^Graduate Diploma in Environmental Law$",
+      "exclude_title=^Graduate Diploma in International Law$",
+      "exclude_title=^Graduate Diploma in Media Practice$",
+      "exclude_title=^Graduate Certificate in Media Practice$",
+      "exclude_title=^Master of Business Law$",
+      "exclude_title=^Master of Medicine \\(Clinical Epidemiology\\)$",
+      "exclude_title=^Graduate Diploma in Digital Communication and Culture$",
+      "exclude_title=^Graduate Certificate in Digital Communication and Culture$",
+      "exclude_title=^Graduate Diploma in Music \\(Performance\\)$",
+      "exclude_title=^Graduate Diploma in Sustainability$",
+      "exclude_title=^Graduate Certificate in Clinical Epidemiology$",
+      "exclude_title=^Graduate Diploma in Clinical Epidemiology$",
+      "exclude_title=^Master of Media Practice$",
+      "exclude_title=^Master of Digital Communication and Culture$",
+      "exclude_title=^Graduate Diploma in Business Law$",
+      "exclude_title=^Graduate Diploma in Law$",
+      "exclude_title=^Master of International Law$",
+      "exclude_title=^Master of Music Studies \\(Performance\\)$",
+      "exclude_title=^Master of Science in Medicine \\(Sexual and Reproductive Health\\)$",
+      "exclude_title=^Master of Science in Medicine$",
+      "exclude_title=^Graduate Certificate in Science in Medicine$",
+      "exclude_title=^Master of Science in Medicine \\(Clinical Epidemiology\\)$",
+      "exclude_title=^Master of Business Administration \\(Leadership and Enterprise\\)$"
+    ],
+    "preview_isolation_only": "exclude_title=^(?!Master of Urban Design$)",
+    "isolation_limits": "This extra negative lookahead is a local preview test only. Prefer filtering the preview by exact course and intake UUID. Confirm actual supported syntax, current canonical title and blast radius. Never deploy the temporary filter, never use a title for identity. Stop on any additional result.",
+    "intakes.course_section_layout": [
+      "open=International students, 2027 entry",
+      "close=What you’ll study",
+      "identity=CRICOS :",
+      "table=Intake/s",
+      "stop=Check semester start dates",
+      "row_order=term_date",
+      "separator= - ",
+      "term=Semester 1",
+      "term=Semester 2"
+    ],
+    "required": "Compare effective existing intakes.date_formats, period_aliases, deny rules and parent digest before review. Preserve effective rules. The input is month only. Require approved Engine-CentralTermMonthOnlyProof in production, exact signed term, a unique official full start date from the central source and matching active intake. Never borrow a calendar day from another course or invent a day. Do not submit any of these proposed rows as a full profile.",
+    "rendered_test": "97 of 97 reviewed general copies have one international opening and one What you’ll study heading, each enclosing one Intake/s marker and one CRICOS marker with the correct following code. Related courses fails for 106003E and 106004D. Pilot Text view can flatten these lines on 000681C and 006449G. Test signed reader input and actual proof before trusting rendered results.",
+    "section_scope": "On 97 of 97, the visa restriction next to available part-time precedes Intake/s. Do not treat it as the whole-course restriction. Read all later international availability, mode restrictions and closing clauses separately. A single section is insufficient."
+  },
+  "acceptance_review": {
+    "preconditions": "No exact approved intake, scope or expiry, unconfirmed build, unresolved identity, unresolved terms, unsupported rule, missing canonical or stored forms, conflicting dates, manual lock, pending duplicate, changed source, existing protected value or unqualified profile means no write. Do not use the CSV as an executable manifest.",
+    "scope": "Independent COORD check. Match exact provider, course, offering, intake UUID, student type, year, campus, stream and delivery. Require a blank unlocked field with no pending duplicate, current hashes, effective rules, intended build, active authority and review. No full-provider activation.",
+    "test_on_export": "With #3840 title and level filters, 322 of 649 remain. The 213 outside the 109 comprise 123 without a 2027 intake, 30 without a blank 2 August start and 60 with August records (51 identity checks, 2 render holds, 6 paired, 1 alias only). The MBA exclusion removes one from the 60. The optional isolation check leaves only 000681C. These are local JavaScript expression tests, not deployed qualification.",
+    "positive": "000681C / fa5529495b21 / Semester 2, August 2027, verify 2 August, 29 May close. 008405C keeps 29 May despite other law titles.",
+    "negative": [
+      "006449G 31 March, 045006M 15 May and 095861B 30 May each require their own international application clause. No July domestic row, opening date or interim round.",
+      "028448D international S1 only. 053865A S2 visa restriction. 057891M stale 2026. 068693D and 107853K domestic. 058359A audition. All stay out.",
+      "077470M linked to evidence displayed under 064107D. 097889G prints its own code but the accepted method is title. Check whether the 18 Dec absence decision used the same content and exact stream. No overwrite.",
+      "053965G and 095861B both show August and Semester 2 in live Admin. Prove exact active offering IDs before deciding on any one key. Preserve existing entries."
+    ]
+  },
+  "entry": {
+    "authorisation": "Three individual first reads accepted in Pilot at 13:47 AEDT. No further invocation. No review decision or publication. See Admin #3841 for the consumer trace.",
+    "first_reads": [
+      {
+        "code": "079224J",
+        "route": "Completed bachelor degree",
+        "score": "Minimum credit average 65",
+        "context": "One semester each of chemistry, biology and biochemistry at bachelor level. Preserve admission statement, relevant work and animal handling (30 days within five years), Kira Talent and Acuity Casper, and ranking.",
+        "decision": "Course only. No country score, substitute test date or inferred offer. Check the full criteria and separate prerequisites.",
+        "course_id": "7f1865ab-14b7-43af-b9be-865f4fb5cb2b",
+        "copy": "940d9a4d-cff4-41ee-be5b-66556ebe67a3",
+        "sha256": "c1c842d0de3c54da56d97ff8f7c37c55d081589cf0cecb442ba5980906257194"
+      },
+      {
+        "code": "121051E",
+        "route": "Bachelor degree or higher",
+        "score": "No numeric minimum printed in this clause",
+        "context": "Sydney degree or equivalent qualification. Suggested graduate diploma and certificate are other applications.",
+        "decision": "First simple positive control for course-specific entry. Exclude alternative degrees from the minimum.",
+        "course_id": "1cffbfd1-1b33-452c-8cf8-13456cc3664f",
+        "copy": "319e662b-1585-4553-b9d4-3462c5291df5",
+        "sha256": "ed7e2528ca78f6b3f96540631f06ea07a1b8ced46506378e751efcc20c2569d3"
+      },
+      {
+        "code": "120793H",
+        "route": "Bachelor degree or higher, or embedded graduate diploma",
+        "score": "Credit average for either route",
+        "context": "Equivalent undergraduate or higher qualification accepted. Embedded graduate diploma must be completed.",
+        "decision": "Keep the alternative and credit wording. Do not assign 65 from another course.",
+        "course_id": "6a7cb4ad-2af0-421b-b9d1-d709657ec684",
+        "copy": "52e3609c-2b8c-408c-bc14-753928658cbb",
+        "sha256": "162b7b28448511c3b50f4696e21a5288815cb1962d244344a340cbc6b533f0a0"
+      }
+    ],
+    "review": "No applicable India level and no Nepal country row on these three checks. Rule 5 fallback only. Do not map course requirements or percentages to a country minimum."
+  },
+  "delivery": {
+    "use_existing": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-Sydney-20261219.json / delivery",
+    "scope": [
+      "006430G",
+      "064059G"
+    ],
+    "evidence": "006430G and 064059G are blank in Admin. October diagnoses b956abf9 and a127869f do not prove absence on current a33e8280 and 65feb423, which show face to face. Keep render holds until current approved input proves the standalone label. 053868J and 053869G are negative controls for mixed modes.",
+    "review": "Independent review of both inherited rule sets and current fields_v1 proof required. No campus inference or unqualified push."
+  }
+}
