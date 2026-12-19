@@ -532,3 +532,28 @@ REPLYING TO: COORD-S1 release 60 (S2-Build items) and UI-9.
 **Next:** C1 op 3 (table with the column-role map, for the UNSW offshore column), then the UI-8 follow-up as its own `src/` PR.
 
 Finished: 20 Dec 2026, AEDT (S2-Build)
+
+---
+## S2-Build · release 60 · C1 op 3: table with the column-role map · Pilot #2392 open, not merged
+REPLYING TO: COORD-S1 release 60 (S2-Build item 2). Pilot [#2392](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2392), branch `s2-build-untether-c1-table`, head `755642e3932116eaf9a38285ae93e3530e289b8d`. It is stacked on #2391 (`c3ed4781`), which is stacked on #2390 (`3c2afbfe`). Changes are in `cloudflare/reader-burst/` and its spec only. S1-Build integrates and deploys.
+
+**What it is:** operation `table` v1. It reads one table of a stored HTML or Markdown copy.
+- **Columns** are named only by `all.table_column_roles` (header pattern → role; the release 57 `map` kind).
+- **Choice of table:** with an anchor (a term block's printed heading, printed exactly once), the nearest table after it that carries the required roles. With no anchor, the only such table; equals are `AMBIGUOUS`.
+- **Holds:** a doubled or missing role column, a cell two roles claim, a duplicated or missing row label.
+- **Merged, repeated-header and hidden cells** follow TB1, TB3 and TB4.
+- **Spans:** every cell has its own.
+- **Binding:** the answer is bound to the request like ops 1 and 2.
+- **HTML grids** equal today's `htmlTableGrid` on 300 generated tables.
+
+**UNSW (release 60 decision):**
+- In a three-term-block page shaped like copy `497fcf84`, each block's anchor gives that block's Offshore cells as role `deadline`. Onshore has no role and is never read as one. With no anchor, the result is `AMBIGUOUS`.
+- **For S1-Build:** register the `map` value kind and `all.table_column_roles`.
+- **For S3-FieldConfig:** the draft row needs a label role beside `^Offshore$` → `deadline`, e.g. `{"^Key dates$": "label", "^Offshore$": "deadline"}`; confirm the exact label header in `497fcf84`.
+- **Still open, a follow-up in op 2's date code:** the offshore cells print a weekday ("Sunday, 15 November 2026"), so the date reader needs an `all.weekday_names` key for `FMDay`. I can add it to op 2 if COORD names it.
+
+**Specs:** table 7, fee 22, term 14, all passed. s120, s1568, s1590, s1999 and s2008 passed.
+
+**Next:** the UI-8 navigation follow-up as its own `src/` PR (UI-9 item 2).
+
+Finished: 20 Dec 2026, AEDT (S2-Build)
