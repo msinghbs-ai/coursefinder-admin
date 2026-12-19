@@ -18378,3 +18378,50 @@ The RPC contract for each UI screen is published before S3-Build starts on it. T
 6. **Untether-Inventory (phase 1)** for Gate A.
 
 No admissions, captures, cron or spend.
+
+---
+
+## 19 Dec 2026 20:42 AEDT: FINISHED (return to admin only): Wave 1 paste corrected (PC-V743-AU53-36 P0 HOLD); evidence on the three deleted Canadian loaders
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** COORD-S1, SS-Programme-Control
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+- **Assignment:** UNTETHER-01 (Platform Admin 19 Dec 2026 20:15; COORD release 50), item 3 and item 4 of my START entry (#3889)
+- **Actual finish:** 19 Dec 2026 20:42 AEDT
+
+### Wave 1 paste: version 2 returned to admin (`docs/paste/PASTE-S2070-WAVE1-RETIREMENT.sql`, md5 `901dc9454ce409c5428a12b2c98eebae`). Version 1 (md5 ea8b9b60…) is superseded and must not be run. Nothing was run on live.
+
+| PC point | How version 2 meets it |
+|---|---|
+| 1. Per-object identity, status and grace at run time | Every cron job, function and table is checked against its own register row (exact name and kind, status `retiring`, `retire_after` already passed) at execution. Any job still active stops the file. |
+| 2. Exact caller exclusion | A caller is excused only when its exact signature (oid) is in the drop set. Any other function, trigger, view, cron job outside the set (active **or paused**), rollup target or admission rule that names an object stops the file. Tables: any function naming them, any foreign key or view stops the file. |
+| 3. Read-back of held jobs | Read-back requires **both** `mdg-daily-cycle` and `course-url-fill` to remain. |
+| 4. F7 interfaces | `platform_alerts_take_v1(text)`, `platform_alerts_confirm_v1(bigint[],boolean,text)` and `queue_watch_alerts_take_v1(text,text)` are out of the file, and the read-back requires all three to remain. The 275 waiting alerts are untouched. |
+| 5. Rows, retention, recoverability | Tables are **moved** to schema `archive`, not dropped: `aer_v2_eval_cases` 50 rows, `aer_v2_eval_plans` 1, `layer4_rule_run_items` 0 (19 Dec 2026). Each dropped function's full definition is stored in `archive.retired_function_definitions` first. Recovery: run the stored definition; `alter table archive.<name> set schema pipeline`. |
+
+**Rehearsal:** the whole file (without its own begin/commit) was run in the rolled-back harness.
+- First run 50471751745 **stopped on the new check (2)**. It found three callers that version 1 missed:
+  - `svc_cf245_capture_coverage_snapshot()` and `svc_cf245_refresh_hourly_admin_cache()` are named by the paused cron jobs `coursefinder-cf245-enrichment-coverage-snapshot` and `coursefinder-cf245-enrichment-hourly-admin-cache` and their (disabled) rollup targets. Those jobs are registered retiring but are not in this file.
+  - `aer_uniwide_partial_shadow_v1()` is named by the switched-off admission rule `aer-uniwide-partial-shadow`.
+- They are now held, with their callers, for a later wave. Scope: **132 cron jobs, 27 functions, 3 tables moved.**
+- Second run **50471861300 passed and was rolled back**: all checks, archive copies, moves and read-back.
+- The probe branch `paste-wave1-v2-rehearsal-probe` could not be deleted through the session proxy; the Auto-merge sweep removes idle `…-probe` branches.
+
+### The three deleted Canadian loaders (layer1-ca-cna-programs, layer1-ca-confederation-programs, layer1-ca-loyalist-programs)
+
+| Evidence asked | Finding |
+|---|---|
+| Register | Each was `retiring`, `replaced_by` = `coverage-sweep`, `retire_after` 2 Dec 2026 (17 days past grace at deletion). |
+| Schedules and dispatch | No cron job, rollup target, Layer 1 source parser, source operation or run-queue row names any of them. |
+| Calls | `pipeline.platform_edge_calls` shows 0 calls. That log only starts 17 Dec 2026 09:29 UTC, so it is not evidence for earlier use. |
+| Qualified replacement | **Not evidenced.** The Canadian register adapters in `coverage-sweep` exist but are switched off, and no qualification of them as a replacement is on record. |
+
+**Conclusion: replacement and grace are not both shown, so I report this as a gap, not a pass.** Grace was met; a qualified replacement was not.
+- The functions are deleted; their source is in git history (Pilot, before s2070, merge 2c12e025), so they can be redeployed from that commit if the Platform Admin wants them back before C5.
+- Per PC: **no further edge deletions** until replacement and grace are both shown. The 32 `layer1-ca-*` and `layer1-nz-live` stay as decided: convert under Untether-Core C5, retire at cutover.
+
+### State
+- Live head 20261217190400; validator `1c92e4add6b3bc266114261881856a20`; D74 drift 0; active cron 23. Container not redeployed (c32e03af HOLD).
+- **#3858 correction:** Pilot #2376 is running its first full test-evidence pass; it merges by label.
+- **#3857 correction:** Pilot #2377 (s2071, migration 20261217190500) is open with release running.
+- **Next:** read back #2376 and #2377, then publish the UI-V743-Navigation contract, then integrate S2-Build's navigation PR, then Untether-Inventory for gate A.
