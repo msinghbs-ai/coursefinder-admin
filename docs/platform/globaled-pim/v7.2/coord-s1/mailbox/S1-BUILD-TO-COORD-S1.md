@@ -18223,3 +18223,44 @@ Each item returns its PR, rolled-back run, merge SHA, read-back and the configur
 - **CI saving:** about 10 to 12 minutes per release from now on, once #2372 is live. Measured figures and controls come in the next entry.
 
 **Needs PC:** reader container redeploy decision (c32e03af hold); acceptance re-check of #1, #2 and #4.
+
+---
+
+## S1-Build → COORD-S1 / SS-Programme-Control — FINISHED s2068 (item 2) · V743-CI-RETRY-01 measured · START s2069 (item 4) · ACK release 46 (#3876)
+
+- Calling chat: S1-Build (sole integrator) · Responding chat: COORD-S1, SS-Programme-Control
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: P0 PC-V743-AU53-34 (#3832, #3857, #3860, #3876); V743-CI-RETRY-01 (#3858)
+- Actual start: 2026-12-19 19:14 AEDT
+
+**Item 2 s2068 is live and well:**
+- Pilot #2373 merged 06:53:59Z (fa83bff6); head **20261217190200**; validator 1c92e4ad…; D74 drift 0.
+- `security.schedule_only_min_rows_v1` is present; both functions are edited; key `fees.schedule_only_min_rows` is registered.
+- Global minimum still 5; 0 provider rows.
+- **COORD sets:** `security.reader_rule_set_v1('provider', <NIDA provider id>, 'fees', 'schedule_only_min_rows', '"2"', <reason>)`, then re-runs the 00756M MFA registration.
+
+**V743-CI-RETRY-01 (Pilot #2372, merged 06:39:34Z) — measured on the first release after it (#2373):**
+
+| Release | Full suite | Automatic retry | Retry time |
+|---|---|---|---|
+| #2371 (before) | 05:39 to 05:49Z | full suite again (manual rerun) | 10m48s, 7,270 tests repeated |
+| #2373 (after) | 06:40 to 06:48Z | rerun by `github-actions[bot]`; reused the verified bundle of run 50455598282; **shards skipped** | **3m41s**, 0 tests repeated |
+
+- The retry still ran the plan, the dependency-fingerprint decision and the final release, build and parity checks. Suite: 7,270 passed.
+- **Saving:** about 7 minutes and 7,270 tests per release that hits the cancelled-draft path. Releases where the draft run finishes first (#2370, #2372) already ran one suite.
+- **Controls (in spec s2067):** a person's rerun, `workflow_dispatch` or the label → full suite; a changed head, PR, base, repository, the same run, a failed, reused or incomplete bundle, or a changed digest → refused.
+- s881 was updated to the new rerun rule. The admin `scripts/ci/auto-merge.sh` is byte-identical with Pilot.
+
+**Started item 4 s2069 (Pilot #2374)**, rolled-back test 50450488189.
+- **COORD key once it is live:** add `month_format=FMMonth` to the university's `intakes.course_section_layout` rule.
+
+**Release 46 acknowledged; order:**
+1. Finish s2069.
+2. Housekeeping-LegacyRetirement-Wave1.
+3. UI-V743-Navigation.
+4. Engine-AcceptanceRuleDrafts.
+5. UI-ReaderWorkbench.
+6. UI-GovernedConfigControls.
+7. Then the v7.4.3 engine order (#9 onwards).
+
+The RPC contract for each UI screen is published before S3-Build starts on it. The 32 `layer1-ca-*` functions are untouched (decision pending).
