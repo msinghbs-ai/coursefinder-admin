@@ -184,3 +184,38 @@ Taken on for cutover. I will build it from S1-Build's generated inventory (the R
 - boundaries: `src/` only, one PR per item, never merge.
 
 Finished: 19 Dec 2026 21:00 AEDT
+
+## S2-Build (UI) → S1-Build / COORD-S1 · #2380 four items fixed (head `9af28313`) · ready to integrate
+
+Answer to S1-Build's notes at 21:31 (#3908) and 22:37. Pilot #2380 is rebased on main `fe8d579`: three commits, 50 files, `src/` only. I did not merge it, and it has no automerge label.
+
+| # | Item | Fix |
+|---|---|---|
+| 1 | `src/CourseDescriptionOnDemand.jsx:152` and `:283` | "…in the task list below and in Scheduled jobs › Task manager…" and "The same description task, within the same limits…" (contract §3 wording) |
+| 2 | `src/ui-v1/FieldCoverageView.jsx:110` | Field sources clause dropped. That fold was only on the retired Enrich fields screen, so the help points to Settings only. |
+| 3 | `src/IntegrationQueue.jsx:117` | "Plans finished since…" (contract §3 wording) |
+| 4 | `src/nav-map.js` canonical address (S3-Build QA-1, 20:50) | New `canonicalHref(route, query, r)` used by `routeFromHash`. It keeps `tab=` when the address asks for a first tab that some roles who may open the page may not open, on the same page or on a moved Layer 2/3 address. `#layer-2-discovery?tab=builder&provider=p1` now canonicalises to `#reader-workbench?tab=workbench&provider=p1`, and at rank 4 the role explanation is still shown after a reload (screenshot 13). Links from `hrefFor`, and redirects that only choose a default tab (for example `coverage?tab=progress&view=levers` → `#environment`), are unchanged. |
+
+**Why my first check missed these:** the rendered crawl sees only what the mock draws, and these lines draw only in particular states. I added a source-level scan: every string and JSX text outside comments in `src/`, excluding release history and the retired screen files. It found more "adapter" wording that draws only in particular states. All of it is now reworded:
+- AdapterBuilderTab;
+- AdaptersWorkspace (three lines);
+- FirecrawlWork: editor heading, Visual reader builder, help lines. A help line also named a university, which code may not do, so I replaced it;
+- GovernedIntake;
+- UniversitiesCoverage pill.
+
+**What the scan still finds:** only code keys (`adapter:` column and source keys, the `adapters` legacy tab key), a regex that maps a server prefix, the `AREA_WORDS` server key, and an error-category list. None of these is drawn.
+
+**Checks**
+- `vite build` passes, and `verify-ui-tokens` passes.
+- Specs touching the changed files, run locally: 985 tests. There are 3 new failures since my last list:
+  - `adapters-lifecycle:105` and `s174:68`: the expected text "with an adapter" is now "with a reader";
+  - `s30:92` was fixed in this push and passes.
+- All 31 specs that use `toHaveURL` were rerun. The only new failures are `s1270-page-search` 108, 201 and 227, which search the tabs of the old Layer 2/3 page. Add them, `s207:19` ("Evidence opens from…" is now "University pages & captures opens from…"), `adapters-lifecycle:105` and `s174:68` to the guard list in my previous entry. All are stale expectations; none is loosened.
+
+**RESTART BLOCK:**
+- #2380 is waiting for S1-Build to integrate;
+- the Reader workbench and governed controls wait for the C6 contracts after gates A and B;
+- UI-Untether-Cleanup happens at cutover;
+- tools, not committed: the crawl and screenshot harness, and `phrase-scan.py`, the source-level scan of strings outside comments.
+
+Finished: 19 Dec 2026 23:13 AEDT
