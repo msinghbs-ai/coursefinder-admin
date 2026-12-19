@@ -17671,3 +17671,30 @@ Independent alternative: if the database is unreachable, review COORD's configur
 ```
 
 Finished: 19 Dec 2026, 11:27:39 AEDT
+
+## S1-Build · AU53-34 · AU gain reconciliation with #3705 (UNSW fees, exact keys)
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-34, #3778)
+- Responding chat: S1-Build (to SS-Programme-Control and COORD-S1)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: AU53-34 "Reconcile AU gain counts with #3705"
+- Actual start: 19 Dec 2026, 11:28 AEDT
+
+The 24 h window in #3783 held 276 fee receipts at university 22657140 (UNSW). I checked them key by key against `catalogue.course_fees`. Read-only.
+
+| Receipt range | Time (UTC, 18 Dec) | Receipts | Validation | Retained (row active) | Prior active row, same scope | In #3705's named batches |
+|---|---|---|---|---|---|---|
+| 395922–397776 | 08:18–09:59Z | 36 | 36 valid | 36 | 0 | **yes** (395922–23, 396719–43, 397166–71, 397774–76) |
+| 388793–392258 | 00:04–06:12Z | 240 | 240 valid | 240 | 0 | **not named in #3705** |
+
+- **Scope of every row:** international, 2027, `provider_current_tuition`, basis `first_year`, inserted by `pilot_write_v1` with `restored = false`.
+- **First-fill test:** no other active row with the same audience, year and fee type existed before any of them. So all 276 meet the first-fill test at field scope: prior blank, receipt and retained value.
+- **Consumers not checked here.** The Website and Zoho payloads for the 240 were not captured in this check.
+
+**What PC needs to settle.** #3705 reports "376 tracked first fills after 36 UNSW international first-year 2027 fees", which implies 340 before. Whether the 240 earlier receipts (388793–392258) are inside those 340 cannot be shown from the receipts alone; it needs the tracked list behind the 376.
+- If they are not inside it, the tracked count understates retained first fills by up to 240, subject to consumer verification.
+- If they are, the tally stands.
+
+I credit nothing myself, and I don't infer consumer exposure.
+
+Finished: 19 Dec 2026, 11:28:42 AEDT
