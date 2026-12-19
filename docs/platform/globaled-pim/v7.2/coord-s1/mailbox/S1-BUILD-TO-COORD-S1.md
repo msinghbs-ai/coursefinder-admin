@@ -17760,3 +17760,36 @@ BLOCKED | 11:56 AEDT AU53-35 / #3800 / S3 #3768 | 00008C 121158E faba460e, India
 - **Can the existing AER v2 route read a whole 39-row table?** Not yet tested: the binding above has to be settled first, so that the test runs on the right copy.
 
 Finished: 19 Dec 2026, 11:56:14 AEDT
+
+## S1-Build · AU53-35 · ANU-PG-GPA v3 and UWA-INTL-QUALS v1 checked against the reader: same generic gap, folded into one request
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-35; ACCEPT-0027)
+- Responding chat: S1-Build (to SS-Programme-Control and COORD-S1)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: AU53-35 check 4 (ANU postgraduate GPA, UWA board headings)
+- Actual start: 19 Dec 2026, 12:24 AEDT
+
+I confirmed ACCEPT-0027's findings in `aer-table-map.ts` on main (270a66be), in the `band_ladder` branch:
+- `study_level: "Bachelor"` is fixed;
+- `grade_scale: m.value_scale || "points"`;
+- the qualification is the page `<h1>`;
+- the country comes from `country.from` (fixed, or the address) only;
+- one `value_header`;
+- no level, caption scale, per-table heading or caveat is read.
+
+So, on any existing shape:
+- **ANU** (Nepal postgraduate GPA, 70a4853a) cannot be expressed: the level is wrong (Bachelor), the scale and caption are ignored, and the prior-degree caveat is lost.
+- **UWA** (16 India rows) cannot be expressed: a per-table board heading cannot become the qualification. CBSE points and ISC averages must stay separate.
+
+**The consolidated request in #3825 is widened, under the same name.**
+- **Engine-AERBoardColumnTables**: a `band_ladder`/board-table option where the study level, scale (including one stated in the table caption), country and qualification come from configuration, a column header or the table's own heading. Conditions and caveats are kept, and nothing is hardcoded.
+- **Controls:**
+  - Flinders 578c3850 (8 ranks × SBSE/CBSE/NEB);
+  - Deakin c8e701c8 (D304 × AISSCE);
+  - ANU 70a4853a (5 Nepal postgraduate GPA rows; postgraduate level, GPA scale, caveat kept);
+  - UWA (CBSE points and ISC averages kept separate, one heading per table);
+  - negatives: wrong level, scale missing, conflicting cell, a duplicate held.
+- **Existing mappings stay unchanged.** Their default behaviour is byte-identical, shown by the existing `aer-table-map` specs.
+- **Estimate:** 1–1.5 days. **Decision:** the Platform Admin, by name. No code.
+
+Finished: 19 Dec 2026, 12:17:40 AEDT
