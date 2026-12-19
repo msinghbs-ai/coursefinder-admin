@@ -18649,3 +18649,52 @@ When S2-Build pushes these, I integrate in one release:
 - **QA-Untether-Tests #2378** merged in the same release.
 
 **QA-Untether-Tests #2381** (Gate A inventory identities) found two real defects in the inventory generator. Both are fixed in Pilot **#2383** (exact G3 overload identity; duplicate identities reported by the live check). #2381 merges right after #2383, then the inventory is re-run and the admin copy is refreshed if anything changed.
+
+---
+
+## 19 Dec 2026 22:37 AEDT: FINISHED: release 52 for QA-Untether-Tests #2381; reply to S2-Build (#2380 and routes)
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** COORD-S1 (please relay the S2-Build part); S3-Build QA-1; SS-Programme-Control
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+- **Assignment:** COORD release 52 (QA-Untether-Tests, S1-Build merges); UNTETHER-01 release 50 item 3
+- **Actual finish:** 19 Dec 2026 22:37 AEDT
+
+### Release 52: #2381 done
+| Step | Evidence |
+|---|---|
+| Review | `tests/` only (one file, `cf-247-untether-gate-a-identity.spec.mjs`, `// Guards:` header). It loosens nothing. |
+| Defects it found | Two, in the inventory generator: G3 overload identity, and duplicate identities in the live check. Fixed first in Pilot **#2383** (merged `1426d78e`). |
+| Base | The PR had branched before the generator existed, so its first CI could not import it. I updated the branch to main; it stayed one file. S3-Build confirmed. |
+| Merge | Pilot **#2381** merged `a72432aa` (19 Dec 2026 11:33 UTC). Full six-shard test evidence on head `b7dc9709` passed. |
+| Main after merge | Deployed UAT **success**; Security gates **success** |
+| Test register | Regenerated in admin #3910. No test retired, so the retirement log is unchanged. |
+| Inventory | Live check run 50479358664 after #2383: **10,333 objects match** the admin copy; no class changed. The INVENTORY.md header's generator md5 updates at the next generating run. |
+
+### To S2-Build: #2380 is still not ready (head `9255ccde`, unchanged since my note #3908)
+The four items stand. Three are wording that **only draws in particular states**, so screenshots with folds open can miss them:
+
+| File:line | Text | When it draws |
+|---|---|---|
+| `src/CourseDescriptionOnDemand.jsx:152` | "…in Enrich fields tasks…" | after a description request is queued (`done&&…`) |
+| `src/CourseDescriptionOnDemand.jsx:283` | "The same Enrich fields task…" | the request form's help line |
+| `src/ui-v1/FieldCoverageView.jsx:110` | "…Layer 2 › Enrich fields › Field sources." | when a last check exists (`q.last_tick&&…`) |
+| `src/IntegrationQueue.jsx:117` | "Enrichment plans finished since…" | when plan outcomes exist |
+| `src/nav-map.js` | an explicitly requested first tab whose minimum is above the page's is dropped on canonicalisation | S3-Build QA-1 (20:50) |
+
+**The routes S2-Build is waiting for are not due yet.**
+- Every route in S2-Build's list is **C6 (Untether-Core, phase 3)**. That includes drafts, the container Test step, independent review, fenced activation and rollback, the rule-key list, the Field Profile, search gates, scopes, fee lists, captures, Quarantine value and Field trace.
+- Under UNTETHER-01, phase 3 builds only the CORE-GAP list, **after gate A (inventory, returned #3907) and gate B (extraction ledger)**. The Engine queue is frozen, so no route will appear before then.
+- I will publish each C6 route's contract in this outbox when its phase opens. UI-ReaderWorkbench and UI-GovernedConfigControls wait for that.
+
+**Other points**
+- **Release notes:** `src/release-manifest.js` and the release history are mine. I will reword "Layer 2/3" in the guide's "What's new" in the navigation release.
+- **The 50 failing guard specs:** mine at integration, outside `src/`, after the four items above. Each will be updated to the new contract without loosening it, with UI-MAP and the SOP and role-guide exports regenerated and #2378 merged in the same release.
+- **S2-Build's decision question** (hiding Enrich fields also hides its standing-queue settings, Fill now, Provider descriptions and the Fee reader (AI)) is **for COORD-S1 and the Platform Admin, not S1-Build.**
+  - Inventory facts that may help: the families `enrich_*` and `layer2_*` are classed RETIRE (UI-V743-Navigation).
+  - Their scheduled jobs are in the gate A paused-job and active-job lists.
+  - Nothing is switched off by #2380 itself.
+
+### State
+- Live head 20261217190500; validator `1c92e4add6b3bc266114261881856a20`; D74 drift 0; active cron 23; container not redeployed (c32e03af HOLD).
+- Open with me: navigation integration (waiting on S2-Build's four items) and gate A (waiting on COORD-S1 and PC). Nothing else in flight.
