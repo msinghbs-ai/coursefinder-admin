@@ -1,0 +1,623 @@
+{
+  "title": "Charles Sturt University | Field configuration | review 2",
+  "as_at": "2026-12-19 AEDT",
+  "provider_code": "00005F",
+  "provider_id": "f34fae5e-b5b9-4c82-a6ca-44bf0803020e",
+  "owner": "S3-FieldEvidence",
+  "claim": "PC-S3-FE-05",
+  "reviewer": "COORD-S1",
+  "state": "DRAFT ONLY. Offline component tests. No signed preview, effective version change or import authority.",
+  "scope": {
+    "country": "AU",
+    "audience": "international",
+    "target_year": 2027,
+    "course_ids": "Join the 67-row course ledger by UUID and CRICOS. Course is not an offering. Resolve each campus, mode, stream and term separately.",
+    "release_keys": [],
+    "qualified_keys": [],
+    "receipt_ids": []
+  },
+  "parents": {
+    "observation": "Admin v2.17.0 Field configuration 16:34 AEDT. All identifiers here are display prefixes. Re-read full effective parent, signed input and per-offering overrides before any save. v15 and v7 active module pointers apply only to intakes and English respectively.",
+    "snapshot": "e034e8786667",
+    "reader_seen": "c769bd8e2940",
+    "default_display": {
+      "version": 15,
+      "content": "be56e2ecaa47",
+      "digest": "f812c23ca405",
+      "fields": [
+        "official_url",
+        "academic_entry",
+        "description",
+        "campus",
+        "delivery"
+      ]
+    },
+    "fields_in_order": [
+      "display version",
+      "content",
+      "rules fingerprint",
+      "digest"
+    ],
+    "intakes": [
+      15,
+      "be56e2ecaa47",
+      "dce38357af60",
+      "0177db88ecf0"
+    ],
+    "deadline": [
+      15,
+      "be56e2ecaa47",
+      "d26a2e8e1a22",
+      "bdf594bd3710"
+    ],
+    "duration": [
+      15,
+      "be56e2ecaa47",
+      "6024ee269960",
+      "1d38dc980349"
+    ],
+    "provider_tuition": [
+      15,
+      "be56e2ecaa47",
+      "b53deb8c76b1",
+      "70c5032dc08f"
+    ],
+    "english": [
+      7,
+      "09acc1ff457c",
+      "5e29cda967a2",
+      "420205951fb1"
+    ],
+    "exclude": "Stale English draft v14, parent not proved. No selectable draft. No independent active fee or entry module established."
+  },
+  "controls": [
+    "Recheck active course, exact effective module, current edition and copy ID plus full hash, variant, confirmed reader, profile and proof authority. No inferred applicability.",
+    "Preserve manual locks, corrections, held records, withdrawals, validator, evidence lineage and canonical writer. No unchanged retry.",
+    "A changed setting must be isolated. Requalify healthy siblings, negative controls and all affected offerings before COORD release. No self-approval. Use the previous qualified pointer only under existing authority on regression."
+  ],
+  "fields": {
+    "official_url": {
+      "target": "catalogue.courses.course_url • catalogue.course_links.url",
+      "route": "Existing discovery and D74 link page refusal before code or title matching",
+      "extraction": "Match the normalised final dedicated award URL on an approved host to the current award, code and selected international view. Exclude editorial, fee directory and subject roles. Keep fee and award source roles independent.",
+      "acceptance": "Require one active registration and offering. A title fallback needs uniqueness and no competing code. Reject incidental footnotes, ineligible exit awards, sibling codes, wrong editions and mixed variants. Verify both the primary URL and active link. No retroactive removal.",
+      "scope": {
+        "missing_or_held": [
+          "072440B",
+          "039048G",
+          "072439F",
+          "120704C",
+          "120703D",
+          "074734E",
+          "017017G",
+          "017016G",
+          "068869G",
+          "0101014",
+          "022895G",
+          "012005G",
+          "071461E",
+          "022016K",
+          "112937H",
+          "109134C",
+          "109136A",
+          "107933K",
+          "107934J",
+          "117253G",
+          "107952G",
+          "117250K"
+        ],
+        "in_use_articles": [
+          "103015C",
+          "117249C",
+          "0101020"
+        ],
+        "refusal_cases": [
+          "120704C",
+          "120703D",
+          "074734E",
+          "017017G",
+          "017016G",
+          "068869G",
+          "0101014",
+          "0101020",
+          "022895G",
+          "103015C",
+          "012005G",
+          "071461E",
+          "022016K",
+          "107934J",
+          "117253G",
+          "107952G",
+          "117250K",
+          "017965G",
+          "102486B",
+          "109133D",
+          "117249C"
+        ],
+        "remaining_urls_untested": [
+          "072440B",
+          "039048G",
+          "072439F",
+          "112937H",
+          "109134C",
+          "109136A",
+          "107933K",
+          "057781F",
+          "029254F",
+          "022012C",
+          "103016B",
+          "103018M",
+          "007607A",
+          "0101018",
+          "107738B",
+          "107739A",
+          "107740H",
+          "107953F",
+          "025512C"
+        ]
+      },
+      "diff": {
+        "setting": "all.link_refuse_url_patterns",
+        "observed": [],
+        "proposed_provider_only": [
+          "^https?://insight\\.study\\.csu\\.edu\\.au([/:?#]|$)",
+          "^https?://study\\.csu\\.edu\\.au/international/course-fees([/?#]|$)",
+          "^https?://www\\.csu\\.edu\\.au/current-students/financial-and-scholarship/fees/course-fees/international-students([/?#]|$)",
+          "^https?://handbook\\.csu\\.edu\\.au/subject/"
+        ],
+        "operation": "Review provider addition only, preserving inherited exclusions. SQL contract security.d74_link_page_refusal_v1. Regex tests only, no SQL run."
+      },
+      "retry": "COORD verify complete binding set, current safe link, affected fields and consumer trace. Reconcile outstanding Link repairs before any remedial action."
+    },
+    "academic_entry": {
+      "target": "catalogue.course_entry_requirements • course_id, country_id, audience, kind, grade_scale, min_value, min_grade, description",
+      "route": "Course AER v2 heading_section and separate qualification matrix. No D74 batch assumed.",
+      "extraction": "Within the bounded block classify specific notes first, then prerequisite, qualification and experience. Keep raw lines in order, conjunctions and alternative branches. Treat supporting notes as context only.",
+      "acceptance": "Exact course and selected audience, local edition and signed offering are mandatory. AER adjudication must preserve the complete AND/OR tree. No automatic promotion of isolated notes, fragments, incomplete groups or provider rows. Preserve F7, locks and explicit course overrides.",
+      "scope": {
+        "possible": [
+          "119188F",
+          "119187G"
+        ],
+        "empty": [
+          "119743F"
+        ],
+        "protect": [
+          "068972G",
+          "103012F",
+          "103019K",
+          "075523G"
+        ],
+        "unexamined_sections": 63
+      },
+      "diff": {
+        "setting": "heading_sections #173",
+        "prior_values": [
+          "start=Academic entry requirements",
+          "stop=Language requirements",
+          "stop=English language requirements",
+          "or=OR",
+          "kind:prior_qualification=bachelor degree",
+          "skip=No credit will be granted",
+          "audience=all"
+        ],
+        "proposed_values": [
+          "start=Academic entry requirements",
+          "stop=Language requirements",
+          "stop=English language requirements",
+          "or=OR",
+          "kind:general_note=please note: the graduate certificate",
+          "kind:general_note=where an applicant already holds",
+          "kind:general_note=single subject study",
+          "kind:general_note=the graduate certificate in human services (for",
+          "kind:general_note=as part of another qualification",
+          "kind:general_note=applicants for the graduate certificate in human services must",
+          "kind:subject_prerequisite=one year of study in the social and behavioural sciences",
+          "kind:prior_qualification=a certificate iv or diploma vet qualification in a related discipline plus",
+          "kind:prior_qualification=a completed bachelor (or aqf equivalent)",
+          "kind:prior_qualification=bachelor degree",
+          "kind:work_experience=three years' work experience in a relevant field",
+          "skip=No credit will be granted",
+          "boundaries=unique",
+          "audience=per_course",
+          "international_marker=I'm an international student",
+          "domestic_marker=I'm a domestic student",
+          "domestic_marker=I'm an Australian student",
+          "domestic_marker=Australian or New Zealand Student",
+          "edition=commencing in 2027",
+          "marker_lines=20"
+        ],
+        "mapped_shape": {
+          "shape": "heading_section",
+          "audience": "per_course",
+          "section": {
+            "start": [
+              "Academic entry requirements"
+            ],
+            "stop": [
+              "Language requirements",
+              "English language requirements"
+            ],
+            "connectors": {
+              "or": [
+                "OR"
+              ]
+            },
+            "kinds": [
+              {
+                "kind": "general_note",
+                "contains": [
+                  "please note: the graduate certificate",
+                  "where an applicant already holds",
+                  "single subject study",
+                  "the graduate certificate in human services (for",
+                  "as part of another qualification",
+                  "applicants for the graduate certificate in human services must"
+                ]
+              },
+              {
+                "kind": "subject_prerequisite",
+                "contains": [
+                  "one year of study in the social and behavioural sciences"
+                ]
+              },
+              {
+                "kind": "prior_qualification",
+                "contains": [
+                  "a certificate iv or diploma vet qualification in a related discipline plus",
+                  "a completed bachelor (or aqf equivalent)",
+                  "bachelor degree"
+                ]
+              },
+              {
+                "kind": "work_experience",
+                "contains": [
+                  "three years' work experience in a relevant field"
+                ]
+              }
+            ]
+          },
+          "skip_text_contains": [
+            "No credit will be granted"
+          ],
+          "boundaries": "unique",
+          "international_marker": [
+            "I'm an international student"
+          ],
+          "domestic_marker": [
+            "I'm a domestic student",
+            "I'm an Australian student",
+            "Australian or New Zealand Student"
+          ],
+          "edition": [
+            "commencing in 2027"
+          ],
+          "marker_lines": 20
+        },
+        "authority": "Provisional course-specific review only. No provider-wide replacement. The edition phrase is a synthetic guard control with no verified positive CSU block. Require a printed equivalent and exact scope before any live proposal."
+      },
+      "retry": "S3 find a unique local year and audience or an authorised binding supported by this reader. COORD validate grouping and resolver controls. Otherwise retain Layer 4."
+    },
+    "provider_tuition": {
+      "target": "catalogue.course_fees • fee_year, fee_type, amount, currency_code, basis, audience",
+      "route": "csu_intl_2027_oncampus schedule, separately gated course quote",
+      "extraction": "Read one exact schedule code and amount column under the approved 2027 international on-campus registration. For course quotes separate full fee, full-time, per-subject and part-time amounts by mode.",
+      "acceptance": "Prove the edition, AUD, tuition, amount, audience, exact basis and offering together. No range, index, CRICOS total, extrapolation, dollar-only currency, online substitution, year inference or annualisation.",
+      "scope": {
+        "blank": [
+          "072440B",
+          "039048G",
+          "072439F",
+          "0101020",
+          "112937H",
+          "109134C",
+          "109136A",
+          "107933K",
+          "017965G",
+          "102486B",
+          "112936J",
+          "107951H"
+        ],
+        "prior_year": [
+          "074734E",
+          "022895G",
+          "107934J",
+          "011994F",
+          "0101018",
+          "119187G",
+          "107738B",
+          "119743F",
+          "120702E"
+        ],
+        "control": [
+          "119187G",
+          "119188F"
+        ]
+      },
+      "diff": {
+        "keep": "schedule_amount_cell_patterns #260",
+        "active_value": [
+          "^(?:A|AU|AUD)?\\s?\\$\\s?(\\d{2,3},\\d{3})(?:\\.00)?$"
+        ],
+        "schedule_source_prefix": "562e80c1",
+        "candidate_only": [
+          "fee_role_patterns",
+          "currency_patterns",
+          "audience_patterns",
+          "note_patterns"
+        ],
+        "year_sources": [
+          "quote"
+        ]
+      },
+      "retry": "Current exact schedule row or eligible course quote and signed proof. Compare retained schedule receipts first."
+    },
+    "intakes": {
+      "target": "catalogue.course_intakes • course_id, intake_year, intake_label, start_date, campus_id",
+      "route": "Typed course reader and protected start proof",
+      "extraction": "Read Session 1, 2 or 3 printed with an actual month day and year in the Start dates section. Keep mode and campus with the row. Identify competing event roles.",
+      "acceptance": "Require an actual date in 2027, commencement, matching course and international offering, no conflicting availability. An approved calendar needs a printed applicable term, same month and unambiguous offering. Keep month precision otherwise. Exclude openings, deadlines, census, orientation, Jilin-only or withdrawn rows.",
+      "scope": {
+        "missing": [
+          "120704C",
+          "120703D",
+          "074734E",
+          "017017G",
+          "017016G",
+          "068869G",
+          "0101014",
+          "0101020",
+          "022895G",
+          "103015C",
+          "012005G",
+          "071461E",
+          "022016K",
+          "112937H",
+          "109134C",
+          "107933K",
+          "107934J",
+          "117253G",
+          "107952G",
+          "117250K",
+          "109133D"
+        ],
+        "month_only": [
+          "074611E",
+          "010599C",
+          "077426D",
+          "011994F",
+          "068968D",
+          "117252H",
+          "119743F",
+          "117249C"
+        ],
+        "pending": [
+          "072440B",
+          "039048G",
+          "072439F",
+          "109136A"
+        ],
+        "protected": [
+          "017965G",
+          "102486B",
+          "112936J",
+          "107951H"
+        ],
+        "older": [
+          "103019K",
+          "075523G"
+        ],
+        "conflict_controls": [
+          "119187G",
+          "119188F"
+        ],
+        "withdrawal_control": "029254F"
+      },
+      "diff": {
+        "proposed_components": [
+          "date_role_patterns",
+          "audience_patterns",
+          "note_patterns"
+        ],
+        "keep_calendar_and_date_formats": true
+      },
+      "retry": "Reconcile the two proof-held attempts by job and status. Require changed authorised binding or proof, and a resolved availability conflict. Never force an unchanged read."
+    },
+    "deadline": {
+      "target": "catalogue.course_intakes.application_deadline",
+      "route": "Existing scopedDeadlineRows and intake-specific validation",
+      "extraction": "Only read an explicit application close clause with the dates and printed term for a named international offering.",
+      "acceptance": "Match the precise active intake ID and start. Preserve time basis, round, onshore status and exceptions. Exclude generic February 12 text, openings, no year, domestic, scholarship and event dates. No invented term.",
+      "scope": {
+        "course_gaps": 67,
+        "intake_ids": "unresolved"
+      },
+      "diff": {
+        "setting": "deadline_due_phrases",
+        "observed": [],
+        "conditional_only": [
+          "applications[[:space:]]+close"
+        ],
+        "release": false
+      },
+      "retry": "Supply a real signed international closing clause and its active intake. No approved positive from the two course controls."
+    },
+    "english": {
+      "target": "catalogue.course_english_requirements • english_test_id, overall_score, component_scores",
+      "route": "Existing English v7 and component proof",
+      "extraction": "Test a single explicitly quantified Academic IELTS four-component clause under the correct English exception.",
+      "acceptance": "Require the exact exception and applicant group plus all four component names. Keep any overall independently proved. Never infer bands from overall or two components. Exclude shared exchange titles and subject pages.",
+      "scope": {
+        "absent": [
+          "120704C",
+          "120703D",
+          "074734E",
+          "017017G",
+          "017016G"
+        ],
+        "pending": [
+          "072440B",
+          "039048G",
+          "072439F"
+        ],
+        "protected": [
+          "017965G",
+          "102486B"
+        ],
+        "preserve_overall": "119188F"
+      },
+      "diff": {
+        "setting": "english.ielts_band_group_patterns",
+        "fragment_only": "{n}\\s+or\\s+higher\\s+in\\s+each\\s+component\\s*\\((?=listening,\\s*reading,\\s*writing\\s+and\\s+speaking\\)\\s+of\\s+the\\s+Academic\\s+IELTS\\s+test)",
+        "scope": "Only 119188F conditional 7.0 example. Verify provider-specific consumption in current proof first. Never apply a global edit."
+      },
+      "retry": "Confirm exact applicability, scoped consumer, full parent and unchanged overall with independent component proof."
+    },
+    "description": {
+      "target": "catalogue.courses.description",
+      "extraction": "Use a bound award overview and verified course facts in the existing grounded preview. Stop before marketing, navigation, video, related awards and articulation boilerplate.",
+      "acceptance": "Only approved factual text for this award, preserving the established length, provenance, review and protected content controls. No truncation, copying promotions, or writing directly from a selector.",
+      "scope": {
+        "held": 40,
+        "missing": 22,
+        "ready": [
+          "029254F"
+        ],
+        "nearest": [
+          "068972G",
+          "103012F"
+        ],
+        "preserve": [
+          "017965G",
+          "102486B",
+          "112936J",
+          "107951H"
+        ]
+      },
+      "diff": "Reuse existing controls only. No new selector or writer authorised.",
+      "retry": "Current overview and approved grounded facts with preview decision, canonical blank and same-revision publication evidence."
+    },
+    "duration": {
+      "target": "catalogue.courses.duration_value, duration_unit",
+      "extraction": "Read the explicitly printed duration number, unit and corresponding load for each offering.",
+      "acceptance": "Match award and full or part time, reject ranges without a qualified interpretation, credit assumptions or arithmetic. Preserve retained values.",
+      "scope": {
+        "present": 67
+      },
+      "diff": "Reuse existing controls only. No new selector or writer authorised.",
+      "retry": "Changed evidence or verified discrepancy only."
+    },
+    "study_load": {
+      "target": "catalogue.courses.study_load, study_load_source, study_load_evidence_id",
+      "extraction": "Read full-time or part-time explicitly with the same offering and source.",
+      "acceptance": "Keep both where offered. Reject inferred load from units, tuition, duration or location.",
+      "scope": {
+        "full_time": 49,
+        "part_time": [
+          "119187G",
+          "107738B"
+        ],
+        "either": [
+          "074611E",
+          "057781F",
+          "012006F",
+          "011994F",
+          "022012C",
+          "029248D",
+          "103016B",
+          "103019K",
+          "007607A",
+          "0101018",
+          "109132E",
+          "120702E",
+          "103017A",
+          "001257M",
+          "107953F",
+          "025512C"
+        ]
+      },
+      "diff": "Reuse existing controls only. No new selector or writer authorised.",
+      "retry": "Changed per-offering load with approved source only."
+    },
+    "campus": {
+      "target": "catalogue.course_campuses.course_id + campus_id → catalogue.campuses.id • delivery_mode",
+      "extraction": "Resolve printed location to the exact provider campus ID and course relationship using approved aliases.",
+      "acceptance": "Require a real offering and registry match. Reject postal contacts, a general campus list or unmatched alias. Do not create a relationship through this draft.",
+      "scope": {
+        "linked": 67
+      },
+      "diff": "Reuse existing controls only. No new selector or writer authorised.",
+      "retry": "Reconcile campus ID against existing membership before any disputed change."
+    },
+    "delivery": {
+      "target": "catalogue.courses.delivery_mode",
+      "extraction": "Match the explicit course mode to an approved delivery term for that variant. Keep campus mode separate.",
+      "acceptance": "Require consistent course-level evidence. No inference from online application, campus attendance, full-time load or a mixed offering.",
+      "scope": {
+        "prior_blanks": 18,
+        "confirmed_blank": [
+          "0101020"
+        ],
+        "examples": [
+          "029254F",
+          "057781F"
+        ],
+        "other_details": "see ledger"
+      },
+      "diff": "Reuse existing controls only. No new selector or writer authorised.",
+      "retry": "COORD supply exact current missing course modes, supported operation and source before review. No blanket mapping."
+    },
+    "scholarships": {
+      "target": "scholarship.scholarships + scholarship.course_mappings • scholarship_id, course_id, mapping_state, evidence_id",
+      "extraction": "Review existing award ID, award cycle, source and explicit coverage including exclusions under the scholarship service.",
+      "acceptance": "Prove benefit, eligibility, deadline or open status, year and actual course relationship. Retain provider-wide scope separately. Never infer eligibility from a mention in an article.",
+      "scope": {
+        "unlinked": [
+          "017017G",
+          "017016G",
+          "017965G",
+          "102486B"
+        ],
+        "linked_flags": 63
+      },
+      "diff": "Reuse existing controls only. No new selector or writer authorised.",
+      "retry": "Exact award eligibility and current approved relationship, then reconcile award log and both consumers."
+    }
+  },
+  "typed_review": {
+    "provider_scope": "00005F only. Offline components only. Resolve each active list and preserve all inherited safeguards before review. Never apply these five lists as one blanket replacement.",
+    "components": {
+      "audience_patterns": [
+        "international=I['’]m an international student\\y",
+        "international=International (on campus|online)(?=Fee paying overseas:)",
+        "domestic=I['’]m (a domestic|an Australian) student\\y",
+        "domestic=Australian or New Zealand Student"
+      ],
+      "date_role_patterns": [
+        "commencement=^Session[[:space:]]+[123][[:space:]]*:[[:space:]]*(?=(?:January|February|March|April|May|June|July|August|September|October|November|December)[[:space:]]+[0-9]{1,2},[[:space:]]+20[0-9]{2}([[:space:]]|$))",
+        "deadline=applications?[[:space:]]+(close|due)",
+        "opening=applications?[[:space:]]+open",
+        "orientation=orientation",
+        "census=census",
+        "event=(event|open day|scholarship)"
+      ],
+      "fee_role_patterns": [
+        "tuition=Fee paying overseas:[[:space:]]*(?:Full-time|Full fee)[[:space:]]*-",
+        "subject=Per 8pt subject",
+        "part_time=Part-time",
+        "deposit=deposit",
+        "non_tuition=(non-tuition|scholarship|student services|application fee)"
+      ],
+      "currency_patterns": [
+        "AUD=(?:AUD|A)\\$",
+        "AUD=\\mAUD\\M",
+        "USD=US\\$",
+        "NZD=NZ\\$"
+      ],
+      "note_patterns": [
+        "note=(no upcoming offerings|no international offering|no offerings for this student type|superseded|withdrawn|not available to international students|subject to change|correction|Jilin Uni)"
+      ]
+    },
+    "unresolved": "No passing signed preview, previous full lists, exact digest, operation scope or promotion authority. Bare date role and fee amount matches cannot qualify a value."
+  }
+}

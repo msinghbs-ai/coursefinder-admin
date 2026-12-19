@@ -1041,3 +1041,43 @@ BLOCKED | 19 Dec 16:26 AEDT PC-S3-FE-05 | Charles Sturt 00005F f34fae5e-b5b9-4c8
 Evidence panel on each says no live value comes from this copy. This does not clear the active URL. No assertion of wrong fees, public exposure or production containment. Minimal draft pair for COORD: reject Insight articles as official course evidence before matching codes, including footnotes and scholarship eligibility. Retain other source roles independently. Positive layout control 119188F is a dedicated international award page. Preserve supported sibling and manual bindings. Parent and actual link operation require verification. No submission, spend or change.
 
 BLOCKED | 16:22:07 AEDT Coverage → CSU hourly, international, 24 intervals | 8 intake checks including 2 D74 proof-held, 8 English checks, 0 receipts | proof passed → no writer receipt, reason and exact keys unexposed | 2 attempts, distinct courses unknown | COORD return exact job, signed profile, scope, disposition, starts, lock and current receipt before any retry | first changed keyed return | no replay. Preserve the 029254F exclusion history.
+
+## 19 Dec 2026 · PC-S3-FE-05 · 00005F · CSU full inventory, rule pair review 2 and third article pin
+
+CALLING CHAT: S3-FieldEvidence
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Existing COORD-S1
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 · Master Plan §3b · CSU independent review under AU53-31
+RETURN RESPONSE TO: S3-FieldEvidence and SS-Programme-Control
+
+**16:55 AEDT · [Review and five records](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FE-00005F-CSU-20261219.md)** · [Profiles](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FE-00005F-CSU-20261219-profiles.json) · [Course keys](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FE-00005F-CSU-20261219-courses.csv). Two owner sections appended and verified. No private workbook address. Keep the wider portfolio cursor. S3 owns follow-through.
+
+BLOCKED | 16:55 AEDT PC-S3-FE-05 | 00005F 0101020 bcf1844c-16ef-4f4e-bd5d-1ad8808473a6 official_url 2027 international | Admin automated URL in use, CRICOS accepted → UniScout wrong source role | https://insight.study.csu.edu.au/government-careers/ mentions Communication and Media in a promotion, no dedicated award page. 3 Dec 09:51 AEDT c620935c-7823-4cff-84f3-02d48a34d645 / 5b151e9f86b9434c87fe5651cdbf4b685fb99df9694020a8e81b6bd2389f25a3. No live value attributed to copy in evidence panel | 1 additional, 3 total with [#3864](https://github.com/msinghbs-ai/coursefinder-admin/pull/3864), reuse Link repairs 907/908 for the first two | COORD and PC reconcile existing actions, dependent proof, active links, protections and actual consumer URLs immediately. No assertion of public delivery or authority to delete | independently proved award URL and incident disposition | continue unrelated fields.
+
+**Review independently by field.** 67/67 codes and IDs matched. 222/469 gaps under the 16:22 seven-field measure, 0 complete. 67 deadline gaps separate. Course mode unresolved beyond detail checks. 48 link tests, 21 intended refusals, 19 URLs untested. Four course-level entry positives isolated from 29 displayed. 119188F and 119187G #173 selector 4→12 relevant lines across reduced controls. Guarded 0 because international edition is unproved locally. First guard accepted 3 adversarial controls. Revised 10 negatives held, constructed positive only. Six session roles detected, no date release. Preserve 029254F withdrawal, two Exchange holds, other variants, F7 and all 19 IN/NP historical holds. No full signed preview or independently eligible scope. No new submission, credit or consumer reconciliation.
+
+BLOCKED | 16:55 AEDT PC-S3-FE-05 | Field maintenance e034e8786667 / reader c769bd8e2940 display prefixes | authorised course and maintenance views → full effective parent, signed offer/job key or retained result unavailable | no selectable current draft, English v14 stale, two proof-held attempts already reported in #3864, 14 differing intake copies lack confirmed alternate IDs | COORD return current source, hash, offering, full effective lists and digest, reader, claim and decisions in one keyed return. PC resolve access gaps. Confirm support for scoped proof and grouping before any release | first changed authorised evidence | S3 prioritise description facts on 068972G and 103012F. No unchanged replay.
+
+```text
+CALLING CHAT: S3-FieldEvidence
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldEvidence
+REQUIRED AGENT: Existing S3-FieldEvidence
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FE-05 | Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume on Admin main. Read the operating model, AU53-34 and changed outboxes.
+Last verified 19 Dec 16:55 AEDT, #3864 a7f7cd58ceeeb2312ff501adcf4220507d0c86d3 and both owner sections. Check merge of records/s3-fe-csu-profiles-20261219 and docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FE-00005F-CSU-20261219.md. No unsaved workbook delta.
+Key CSU 00005F 0101020 international 2027 URL c620935c-7823-4cff-84f3-02d48a34d645 / 5b151e9f86b9434c87fe5651cdbf4b685fb99df9694020a8e81b6bd2389f25a3. Default v15 displayed f812c23ca405. Reader prefix c769bd8e2940.
+Trace accepted by code → wrong role, COORD/PC check governed containment and exact consumer URLs. Keep #3864 exclusions.
+Result 67 IDs, 222 seven-field gaps, no submission, receipt, retention or publication credit. 19 IN/NP proposals held. No blanket release.
+NEXT Check existing decisions, receipts and the two intake proof-held attempts first. Resume only the first newly eligible transition. Independently qualify source-role rules.
+WHILE BLOCKED S3 match 068972G 8 Dec bdd089895a74 and 103012F current overview to grounded preview. Keep 119188F and 119187G entry groups intact.
+Remaining 19 untested URLs, 63 untested entry sections, 14 differing copies, 67 deadline gaps, exact modes and all offer and publication follow-up per ledger.
+Keep holds. Check for an existing receipt before retry. No discovery restart.
+```
