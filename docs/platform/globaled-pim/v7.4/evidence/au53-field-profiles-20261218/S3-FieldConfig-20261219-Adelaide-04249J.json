@@ -1,0 +1,175 @@
+{
+  "provider": "04249J",
+  "provider_id": "de2201a1-69ee-40ff-b6aa-0e54e535e6c0",
+  "year": 2027,
+  "audience": "international",
+  "revision": "Adelaide R1 • PC-S3-FC-05 • 2026-12-19",
+  "status": "Independent review only. Never submit this document as a service request.",
+  "release_keys": [],
+  "reviewer": "COORD-S1",
+  "parent": {
+    "version": 19,
+    "content_prefix": "1db588e5b562",
+    "reader_prefix": "c769bd8e2940",
+    "group_review_prefix": "d75171398898",
+    "observed_drafts": 0,
+    "full_signed_profile": "unavailable in Pilot summary",
+    "digests_shown": {
+      "default": "adca111f1a0e",
+      "provider_tuition": "7dac83310b8f",
+      "intakes": "87562643bb10",
+      "deadline": "3919aab68ef3",
+      "english": "41ea051fce5d",
+      "duration": "c1f7ca99e2a9"
+    },
+    "d74_prefix": {
+      "provider_tuition": "2401d1024744",
+      "intakes": "57c657178642",
+      "deadline": "d26a2e8e1a22",
+      "english": "5e29cda967a2",
+      "duration": "6024ee269960"
+    }
+  },
+  "supported_draft_for_independent_preview": [
+    {
+      "field": "fees",
+      "rule_key": "year_disclaimer_patterns",
+      "scope": "provider",
+      "observed_inherited": [],
+      "proposed_value": [
+        "Published[[:space:]]+fees[[:space:]]+are[[:space:]]+for[[:space:]]+international[[:space:]]+students[[:space:]]+starting[[:space:]]+in[[:space:]]+2026([^0-9]|$)"
+      ],
+      "extraction": "Keep the printed fee period and the starter-year sentence on the same pinned input. Reuse fees.year_sources quote and url_path. No arithmetic.",
+      "acceptance": "Veto a 2027 claim where the explicit international fee notice specifies 2026 starters. This check cannot supply missing year, currency, audience or period proof.",
+      "controls": {
+        "observed_disclaimer": [
+          "115789B",
+          "115811J"
+        ],
+        "observed_no_trigger": [
+          "115798A",
+          "115844M",
+          "115903E",
+          "115940M"
+        ],
+        "excluded": [
+          "115810K",
+          "115820H"
+        ],
+        "preserve_existing_total": [
+          "115821G",
+          "115823E",
+          "115798A",
+          "115822F",
+          "115802K",
+          "115812H",
+          "115815E",
+          "115825C"
+        ]
+      },
+      "limits": "This predicate evaluates the entire printed text. Require 2027-only fencing, mixed-edition exclusions, inclusion of fee tooltips in the signed input, full descendant comparison and expiry at rollover. Hold if the provider override would also veto valid fees. Do not activate on the strength of this fixture.",
+      "rollback": "Retain the active pair. If later released, restore the prior inherited value via authorised rollback on the first divergence."
+    }
+  ],
+  "refused_previews": [
+    {
+      "field": "academic_entry",
+      "test_only": {
+        "shape": "pdf_rows",
+        "country": {
+          "from": "column",
+          "header": "Country"
+        },
+        "levels": [
+          {
+            "header_contains": "Minimum Entry Requirements",
+            "study_level": "undergraduate"
+          }
+        ],
+        "audience": "international",
+        "qualification_header": "Qualifications",
+        "minimum_header": "Minimum Entry Requirements"
+      },
+      "result": "No change. Without level_header the reader ignores qualification_header. The document has no level column. Two equal qualification labels collide. Six Note B rows have no numeric minimum.",
+      "required": "Read Qualifications and the minimum in the SAME proved row. Keep footnote references and alternatives. Do not map a board to a study level."
+    },
+    {
+      "field": "deadline",
+      "test_only": {
+        "intakes.deadline_due_phrases": [
+          "International applications close"
+        ]
+      },
+      "result": "Zero scoped results. Round headings name application rounds, not commencement months. A phrase alone is inadequate.",
+      "required": "Retain two separate application rounds within a single active intake. Require signed term binding and past-date presentation proof.",
+      "controls": [
+        "115798A",
+        "115844M",
+        "115903E"
+      ],
+      "isolated_proof_snapshot": {
+        "deadline": {
+          "due_phrases": [
+            "International applications close"
+          ]
+        },
+        "intakes": {
+          "date_formats": [
+            "DD Month YYYY"
+          ]
+        }
+      }
+    }
+  ],
+  "unchanged": [
+    {
+      "field": "official_url",
+      "rule": "all.course_page_preference",
+      "effective": [
+        "/study/degrees/[0-9]{4}/[a-z0-9-]+/int/?$"
+      ],
+      "acceptance": "Require the same course, variant, audience, edition and source role. Follow a newer copy only after checking identity again. Reject mismatched explicit codes, shared titles and unexplained URL changes."
+    },
+    {
+      "field": "intakes",
+      "rule": "intakes.year_sources",
+      "effective": [
+        "quote",
+        "url_path"
+      ],
+      "acceptance": "Prove teaching start, year, campus and offering together. No date inferred from month, offer, interview or orientation."
+    },
+    {
+      "field": "description",
+      "extraction": "Use the course Overview through the next peer heading. Keep factual learning content only and avoid navigation or claims.",
+      "acceptance": "Source-supported paraphrase, one or two sentences, 80–360 characters, no banned claim or copied sentence, current identity and Layer 4. No field-specific selector shown in this profile."
+    },
+    {
+      "field": "english",
+      "extraction": "Use IELTS Academic overall and the four labelled components from a single applicable block.",
+      "acceptance": "Require original target registration, exact scores and one requirement group. Never copy the same marks via a different registration."
+    },
+    {
+      "field": "duration",
+      "extraction": "Read length, unit and load from the same named offering.",
+      "acceptance": "Preserve all 499 populated flags and distinguish load from duration."
+    },
+    {
+      "field": "campus",
+      "extraction": "Use the named physical teaching site and Layer 1 offering.",
+      "acceptance": "No location inferred from a provider address or general list."
+    },
+    {
+      "field": "delivery",
+      "extraction": "Read explicit same-offering course mode, separate from full-time status.",
+      "acceptance": "No campus default propagation. Require actual course-level writer and verified consumer projection."
+    }
+  ],
+  "scholarships": "Separate award path only. Require award ID, cycle, amount, deadline, level, inclusions, exclusions and published relationship. No implied course eligibility.",
+  "qualification_required": [
+    "Reconcile current evidence, signed build and full dependency digests",
+    "Prove exact course and offering or intake key, blank, authority, expiry and absence of active claims, exclusions or locks",
+    "Verify positives, negatives, conflicts, unchanged siblings and rollback on identical pinned input",
+    "Obtain independent qualification before fenced activation, then receipt, canonical retention, validator and both consumer outcomes"
+  ]
+}
