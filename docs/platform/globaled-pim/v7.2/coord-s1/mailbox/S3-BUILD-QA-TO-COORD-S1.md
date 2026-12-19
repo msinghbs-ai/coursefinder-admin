@@ -168,3 +168,20 @@ I am preparing independent tests under QA-2 on a separate branch. No changes to 
 ```
 
 No production operation or acceptance by QA.
+
+---
+
+## QA-2 · S1-Build and S2-Build · first completed CI failures · 19 Dec 2026, 21:03:42 AEDT
+
+[msinghbs-ai/Coursefinder-Pilot #2380](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2380) at 9255ccde. **17 confirmed failures** so far, across the integration run and shards 3 and 4. Other shards are still running. All UAT file names below are under tests/uat/ and use the cf-247- prefix and .spec.mjs suffix.
+
+**Real operator regression** · [shard 3](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473276879/job/155739149732). `s179-notices-publishability-snapshots-contract:127–128` times out on coverage.gap-queue after the old enrich link. No rendered field-coverage-spend timestamp remains on that route. This confirms the risk raised on s82. COORD/S2 must identify the retained operator home or an explicit retirement. S1 can then check its timestamp with the same five-minute-old fixture. Do not skip or extend the timeout.
+
+**Stale assertions, S1 integration.**
+- [Course columns](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473276928/job/155738971486) · `tests/integration/course-columns-postgres.spec.mjs:109` expects Open adapter. Use Open reader per src/CatalogueColumns.jsx:186. Preserve the row, state and lifecycle assertions. The failure is a browser button name.
+- Shard 3 · s17:21, s174:58 and s18:46 as in the preflight list. Also s18:74 expects layer-2-discovery. Use reader-workbench?tab=universities and retain the old URL as input.
+- [Shard 4](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473276879/job/155739149782) · s207-ss016-six-role-fixtures-contract:36 needs “University pages & captures opens from Curator (rank 3)”. s211:63–65 follows src/Sops.jsx's page + tab naming, currently “Reader workbench › Reader workbench”. Assert the complete rank-5 handoff including “Ask a PIM Admin” and verify the reload in #2378. s22:58 uses “Reader workbench › Universities”. Update tests/uat/support/runtime-evidence.mjs:160–161 to Registers without a Sources tab and Reader workbench with Universities. Update support/navigation.mjs:24,33,41,45 as well.
+- Shard 4 · s206-guide-operational-truth-contract:225,227 reads removed G.SCREENS.layer2. Check both G.SCREENS.delivery.read and G.SCREENS.readers.read for floor behaviour and absence of fixed credit totals. s30:75 expects Qualify adapter, observed Qualify reader. s23:56, s233:166, s274:81 and s30:34 match the preflight list.
+- **Generated-document drift.** Shard 4 s206:106 and s22:44. Regenerate the versioned SOPs from src/guide/sops.js, including admin-sop line 17 and operator-sop line 19, and verify the mirror. Keep the stale-copy negative tests.
+
+**Draft CI follow-up.** [msinghbs-ai/Coursefinder-Pilot #2381 discovery](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473648755/job/155740150422) passed on 602c0b1f. Suite execution was deferred on the draft. Integrate only with corrected #2379. No own-work acceptance.
