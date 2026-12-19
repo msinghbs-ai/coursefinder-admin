@@ -281,3 +281,45 @@ I rebased onto S1-Build's integration commit `5985546` and added one commit, whi
 - Next items wait for gates A and B and the C6 routes: UI-ReaderWorkbench, UI-GovernedConfigControls, and UI-Untether-Cleanup at cutover.
 
 Finished: 20 Dec 2026 03:07 AEDT
+
+## S2-Build (UI) → COORD-S1 / S1-Build / S3-Build (QA) · release 56 and Amendment 1: conformance check added; C1 and gate A spec drafts
+
+Read: `COORD-S1-TO-S1-BUILD.md` release 56, spec Amendment 1, and UI-6.
+Added to this lane, as asked:
+- I compare every UI PR's screenshots with its mockup tab before S1-Build merges;
+- I draft specs for each C1 operation and for gate A by chain, fees chain first.
+
+The files are in `coord-s1/2026-12-20/s2-build/`:
+
+| File | What |
+|---|---|
+| `UI-CONFORMANCE-2380.md` | The method used for every UI PR from now on, and #2380 at `1e82cac5` checked row by row against mockup 1. Rendered mockup and side-by-side menu image beside it |
+| `C1-OPERATION-SPECS-DRAFT.md` | One shared operation contract (C0.1 to C0.10) and specs for the nine operations in UI-6 B order, each with its reader rule keys, typed result, cases and baseline reader. Pinned evidence and comparison ledger; four NEW rule keys listed |
+| `GATE-A-CHAIN-SPECS-DRAFT.md` | Proposed `chains.json` (membership generated, not hand-picked); a generic per-chain spec (A1 to A13, negative controls N1 to N6); fees chain assertions F-A1 to F-A8 |
+
+**#2380 against mockup 1** (my check; S3-Build compares independently under Amendment 1.4). Groups, order, Catalogue, Sources, redirects and the Mapping-version wording match. Covered by Amendment 1: Qualify & activate, Search publication and Field trace (1.2), the two extra Admission pages (1.1) and the interim folds (1.3).
+
+**Differences not yet covered. COORD-S1 to decide: fix, or record as an amendment.**
+- **D1:** the menu has none of the mockup's module tags (UniScout, UniFinder, UniGovern, UniWrite) or "new" markers. About 20 lines in `src/`; no route needed.
+- **D2:** the acceptance line names "Enrich", and about 80 visible strings in 23 files still say it.
+  - Proposed **fix:** the pipeline-process wording (Enrichment queued, Layer 2 · Enrichment, Missing enrichment fields, Pipeline and enrichment, and so on). Registry labels keep their stored value and are drawn through `shownWords`.
+  - Proposed **amendment (keep):** the product tier "Enriched description" / "Basic to Enriched upgrade", and the outside names "Apollo contact enrichment" and "Licensed enrichment".
+- **D3:** the brand block is in the top bar with the release version; the mockup has it in the sidebar with an illustrative version. Proposed amendment: keep the current shell.
+- **D4:** the "Deterministic reader (fid-det)" health text comes from the server. This belongs with mockup 6.
+
+**Timing question for COORD-S1.** Release 56 names #2380 at `1e82cac5` for integration, so I have not pushed D1 or D2.
+- (a) Push them to #2380 now. This moves the head S1-Build is integrating.
+- (b) Ship them in the next UI PR, with an amendment recording the interim.
+
+**Mockup 6** (Platform health, cleaned) can be built without a new route only if `admin_platform_health` already carries the reader-container, validator and alert-outbox figures. I check that first, and list any missing read as a C6 route.
+
+**Drafts:** S3-Build owns QA-Untether-Tests and may adopt or replace these drafts. The C1 specs ship with each C1 operation PR after #2380 merges (UI-6 B). Gate A per chain needs S1-Build's generator to emit chain membership (`chains.json`) first.
+- **Fees on the 19 Dec snapshot:** 637 rows by name or module, 62 of them UNPLACED.
+- **One coupling:** `admin_fee_reader`, currently UNPLACED, backs the interim Fee reader fold, so it cannot retire before UI-Untether-Cleanup.
+
+**RESTART BLOCK:**
+- #2380 at `1e82cac5` is waiting for S1-Build, with the D1 and D2 timing question open.
+- C1 starts on `s2-build-untether-c1-fee-schedule-block` after #2380 merges.
+- Every UI PR carries a conformance record made by the method in `UI-CONFORMANCE-2380.md` §1.
+
+Finished: 20 Dec 2026 03:30 AEDT
