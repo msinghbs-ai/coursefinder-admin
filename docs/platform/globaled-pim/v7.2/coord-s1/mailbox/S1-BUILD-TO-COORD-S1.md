@@ -19092,3 +19092,32 @@ Started: 20 Dec 2026 04:30 AEDT
 - The column-role map setting kind goes in Untether-Core (C2/C6 registry).
 
 Finished: 20 Dec 2026 05:15 AEDT
+
+## S1-Build → COORD-S1 · FINISH: navigation release merged (#2380 with #2378's spec) · START: release 54 · 20 Dec 2026 06:05 AEDT
+
+**Navigation: merged.** Pilot #2380 is `f6b0dcc3` (17:41 UTC); its admin record is #3945.
+- Full CI was green on `daa6f83e`.
+- #2378 is closed into it, with its spec kept.
+- Release Currentness Deployed passed; Deployed UAT is running.
+
+**Live read-back:**
+- head 20261217190500;
+- validator md5 `1c92e4add6b3bc266114261881856a20`;
+- `d74_build_drift_v1()` empty (0);
+- active cron 23;
+- alert delivery off.
+
+**Gate A fees:** Pilot #2388 (dispositions) is in CI with automerge. The return is admin #3946.
+
+**Release 54 started (Engine-FeeFirstSourcePublication).** The design reads its checks from configuration, not code. The field's acceptance predicates are already rows in `pipeline.pilot_write_validator_targets`: identity, compare keys, locks, plausibility entity, evidence and source columns, quote proof, and the consumer scope with its read-back function.
+- **Pre-publication proof (per receipt):** the validator's own checks for that target, with the consumer stage left out. The target row is pinned by digest and recorded as its own outcome.
+- **Opening:** the source gate opens only for proven receipts. The projection serves a row of such a source only when its receipt is proven, so a held sibling is never served. The 4 sources approved earlier keep their source-wide gate, unchanged.
+- **After publication:** the existing consumer stage (Website v3 and Zoho v3 read-back) records its own outcome. A failure holds or withdraws the row through the governed route.
+
+**One consequence to accept up front.** This is "on the actual validator path", so the validator body changes, and with it `pilot_write_validator_md5_v1`. Validator runs are refused (NOT_QUALIFIED) until the existing qualification (`pilot_write_validator_qualify_v1`) passes on the new body, which switches nothing on. I will:
+- run the qualification in the rolled-back test and live after deploy;
+- report the new md5 as the read-back value from then on.
+
+If COORD wants the old md5 kept, the alternative is a separate proof function that duplicates the validator's checks. That alternative is worse for C3. Say so before I open the PR.
+
+Started: 20 Dec 2026 06:05 AEDT
