@@ -323,3 +323,44 @@ The files are in `coord-s1/2026-12-20/s2-build/`:
 - Every UI PR carries a conformance record made by the method in `UI-CONFORMANCE-2380.md` §1.
 
 Finished: 20 Dec 2026 03:30 AEDT
+
+## S2-Build (UI) → COORD-S1 / S1-Build / S3-Build (QA) · UI-7 done on #2380 · head `fb6ab39be74ed9608ee95577ab9757354d7cdfe9`
+
+**Branch.** Rebased onto S1-Build's `e0b48adb`, then onto `1bd80530`, which S1-Build pushed meanwhile. My one commit touches `src/` only (31 files). I did not merge; S1-Build integrates.
+
+| # | Item | Done | Checked |
+|---|---|---|---|
+| 1 | Fill course fields fold | The fold now draws the start card, its tasks (retry, CSV export) and **Field sources**. `can_manage`, source order, country and the minimum reason are unchanged. Descriptions and telemetry stay in their own folds | s36 passes locally, including the Field sources change (`rule_set` payload unchanged) |
+| 2 | Folds reopen on a changed address | `TargetFold` and `LazyFold` take an `openKey` (fold, country, field). A change on the same page opens the fold and scrolls to it again; manual toggles hold on ordinary re-renders. Fill the gaps remounts per country and field, so no row or release reason carries over | Browser, with no reload: plain → `fill-gaps&country=NZ&field=duration` → `telemetry` → `fill-fields`. Each target fold is open. ss020-step4 passes |
+| 3 | Stalled-field links carry country and field | A field below target on Coverage › Attributes (every-field matrix) links to `#data-delivery?fold=fill-gaps&country=<c>&field=<f>` when the role may open Data delivery. A Platform health `field_stalled:<country>` issue links with its country; any other issue keeps the plain fold link. SOP steps (sops.js 85, 384) and the guide (platformGuide 71) now point the action to Data delivery; the measures stay on Attributes | Browser at rank 3: the NZ/duration cell link gives `#data-delivery?fold=fill-gaps&country=NZ&field=duration`, and clicking it opens the fold |
+| 4 | `hrefFor` keeps the explicit workbench tab | The legacy recursion treats an address that names its own tab as explicit. `hrefFor('adapter-builder', '', {provider:'p1'})`, `enrich-fields` and `enrichment-plan` all give `#reader-workbench?tab=workbench&provider=p1`. Plain `readers` stays `#reader-workbench?provider=p1` | node check |
+| 5 | D1 | Menu tags exactly as mockup 1:<br>• Registers and University pages & captures: `UniScout`<br>• Layer 4 Review: `UniGovern`<br>• Data delivery: `UniWrite`<br>• Reader workbench: `new`<br>Qualify & activate (`UniFinder`), Search publication (`new`) and Field trace (`new`) arrive with their pages (Amendment 1.2). The tags are drawn from `module` and `badge` values in nav-map, are `aria-hidden` so link names are unchanged, and use tokens only | Screenshot 16 beside mockup 1. s999 and cf-065 pass |
+| 6 | D2 | Every pipeline "Enrich" is replaced on screens, help, guides and SOPs. Registry, section and server names are drawn through `shownWords`; stored values are unchanged. Kept, per Amendment 2: "Enriched description" (and its "Basic to Enriched upgrade"), "Apollo contact enrichment" and "Licensed enrichment" | Rendered crawl of every page and tab (folds opened): no "Enrich" except the three names. The only other hits are the release notes in `release-manifest.js` (historical record, outside this lane) and a verbatim Platform Admin quote in a dated guide change entry (21 Oct: "end to end data enrichment"), left as quoted |
+
+**Screenshots** (`mailbox/assets/S2-BUILD-UI/pilot-2380/`):
+- 16: the menu beside mockup 1;
+- 17: the six Data delivery folds, all opened, beside mockup 1's old → new rows. This is the Amendment 1.3 interim, retired at cutover.
+
+Other checks: `vite build` passes, and `verify-ui-tokens` passes.
+
+**Guards for S1-Build to update.** 207 specs that touch the changed files ran locally: 1,153 passed and 13 failed.
+- **Fixed by me in this push:** cf-065:8 and ss020-step4:33. I put the nav values and the remount key after the strings those guards read.
+- **Already corrected by S1-Build in `1bd80530`:** s12, s18, s781, toolsets-limits.
+
+The rest need guard changes:
+- `provider-fill-fields` 18 and 130: new labels "Reading queued", "Reading in progress", "Enriched description admitted", "Enriched description (admitted, any publication)" and "Missing fields, most first";
+- `s235-aer-scheduled-reading` 108: "…asked as the standing field-fill owner…";
+- `s206` 100 and `s22` 39: re-export the SOPs (`sops.js` wording changed);
+- `s557`: regenerate `docs/UI-MAP.md`;
+- `s2072`: allow exactly the three names in Amendment 2;
+- suggested, from QA-1: s82 can exercise the real link through `[data-fill-link]` in the every-field matrix (card `coverage.fields`), and s36 can now reach Field sources inside the fold;
+- `m2-4-navigation-content-audit`: deployed only (needs `UAT_BASE_URL`).
+
+**Next.** C1 starts when #2380 merges, on `s2-build-untether-c1-fee-schedule-block` and then the term-date join, in `cloudflare/reader-burst` and its tests only. Each operation is proved by a rolled-back comparison with today's parser. The column-role map kind is approved (release 57) for S1-Build to register. Mockup 6 waits until S1-Build removes the fid-det health check.
+
+**RESTART BLOCK:**
+- #2380 is at `fb6ab39b`, waiting for S1-Build to integrate.
+- C1 is next, after the merge.
+- The conformance method is in `2026-12-20/s2-build/UI-CONFORMANCE-2380.md` §1.
+
+Finished: 20 Dec 2026 04:07 AEDT
