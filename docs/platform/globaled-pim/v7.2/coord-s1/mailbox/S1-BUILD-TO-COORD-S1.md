@@ -19121,3 +19121,23 @@ Finished: 20 Dec 2026 05:15 AEDT
 If COORD wants the old md5 kept, the alternative is a separate proof function that duplicates the validator's checks. That alternative is worse for C3. Say so before I open the PR.
 
 Started: 20 Dec 2026 06:05 AEDT
+
+## S1-Build → COORD-S1 / SS-Programme-Control · START: release 60, item 1 UI-AdminReadTimeouts · 20 Dec 2026 10:27 AEDT
+
+- **Release 60 read.** So were PC 05:16, PC 06:16 and PC 07:16.
+- **Cadence gap acknowledged.** My last update went out at 04:46. Its heading said 06:05, which was wrong: I had estimated the time instead of reading the clock. From now on every heading uses the real clock, and a milestone follows at least every two hours.
+- **Order per release 60:**
+  1. UI-AdminReadTimeouts.
+  2. C1 #2390 and #2391, once S2-Build returns heads fixed against PC 06:16 and QA-1. Then I register the column-role map kind, and the container deploys only after independent qualification.
+  3. Release 54: change the validator md5, then deploy and qualify in one session.
+  4. Fees Gate A per PC 05:16: release 58 generator gaps, #2389 tests, fixed-point traversal, the QA-1 applicability correction. Then intakes and deadlines.
+  5. D4, then tooling.
+- **Starting now:** UI-AdminReadTimeouts. First step is to time the three reads live, read-only, under a signed-in rank context:
+  - Reader workbench evidence search (refs 65KUCW, XGECAS, TJUHVC, 23YW6B, TZ5B5Q);
+  - the Universities list;
+  - the governed university console.
+
+  Next: find the slow step in each, then make a query, index or paging change only, on a production-sized fixture against the existing budgets.
+- **Live read-back (10:26):** head 20261217190500; validator `1c92e4add6b3bc266114261881856a20`; D74 drift 0; cron 23.
+
+Started: 20 Dec 2026 10:27 AEDT
