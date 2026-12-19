@@ -1,3 +1,5 @@
+s2065 Engine-OfficialLinkSupersession (#4 of 14, approved 19 Dec 12:34; design per PC AU53-36): official link signals, bounded dry-run-default drain through the course-scoped re-find, same-scope supersession
+
 s2064 corrections (under #1 and #2, approved 19 Dec 12:34): English selector fails closed on malformed keys (ACCEPT-0029); ambiguous picked board table is a held named drop (PC #3847)
 
 s2063 Engine-AERBoardColumnTables (#2 of 14, approved 19 Dec 12:34): band ladder board columns (value_columns, study_level) in the AER table reader and the mapping save
