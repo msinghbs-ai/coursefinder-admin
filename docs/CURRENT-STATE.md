@@ -1,3 +1,5 @@
+- **Untether-Inventory correction** (Pilot #2385): G3 signatures compare without schema qualifiers on argument types (baseline extensions.vector vs live vector), so all 75 baseline functions match.
+
 - **Untether-Inventory correction for the Gate A HOLD** (Pilot #2384; PC 21:16/22:16, S3-Build QA-1 22:08): all UI roots and unresolved RPC references; exact G3 identity with dependency closure; kept caller outranks retired families; ADMIN-READ needs read-only evidence; literal-bearing loaders are CONFIG-SOURCE; holds column and retire_eligible; deployment and caller fingerprint compared; fail-closed workflow; reviewed dispositions with evidence.
 
 - **QA-Untether-Tests: Gate A inventory identities** (Pilot #2381, S3-Build, tests only; Platform Admin approval 19 Dec 2026 20:44, COORD release 52): cf-247-untether-gate-a-identity.spec.mjs checks the input census (deployed-only edge, screens, settings, guides, specs exactly once), exact G3 overload identity, and duplicate identities on both sides of the live check. Merged after the generator correction #2383 it guards.
