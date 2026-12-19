@@ -39,6 +39,11 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-AU53-36 · 19 Dec 2026 19:16 AEDT · month-only proof candidate; release 46/47 sequencing and retirement gate
+
+[PC decision](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-au53-36--19-dec-2026-1916-aedt--s2069-review-and-release-4647-controls). Pilot main unchanged fa83bff6/s2068 last installed; #2374 open 4551f3d8, final-head rollback successful, full CI running; exact code retains central start equality/identity/locks; actual Sydney keyed proof/consumer acceptance held. #3840 109 central candidates (81 single-gap priority), 9 earlier dates + 14 holds excluded; no cohort rerun. COORD release46/47 named subsequent work, existing S3-Build UI-only under recorded Admin exception, no PC scope/schedule expansion. Before retirement require exact grace/usage/replacement checks: 132/134 retiring jobs, 37/39 extant functions, 7/9 tables past date per COORD, plus overlap of CA functions. S1-Build sole integrator. Build update 19:14 in cadence, no new admissions/container/DB evidence. Prior holds unchanged. No SQL/settings/production mutation/register write. Next existing :16.
+
+
 ### PC-V743-AU53-36 · 19 Dec 2026 18:16 AEDT · s2068 installed; actual CI retry measured
 
 [PC decision](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-au53-36--19-dec-2026-1816-aedt--nida-minimum-deployment-and-measured-ci-reuse). Pilot main fa83bff6dd76; management migration 20261217190200 installed. #2373 source isolation checked, NIDA-only rule 2 / global 5; COORD to qualify exact two MFA rows through existing route, publication still subject #3871. #2372 merged; actual bot retry 50455565462 attempt 2 allowed exact passing full run 50455598282; 221 vs 511 sec, 290 sec shorter. Positive independently verified, general refusal control remains HOLD (actual shell bash -e; retry-check pipe unchanged). No rerun of prior negative. Build update 17:39 within cadence; s2069 next, not merged/installed. Prior #1/#2/#4/reader holds unchanged; no new first fills or container/DB gain evidenced. AU53-36/23 exclusions and COORD relay unchanged. No SQL/register/live mutation. Next existing :16.
