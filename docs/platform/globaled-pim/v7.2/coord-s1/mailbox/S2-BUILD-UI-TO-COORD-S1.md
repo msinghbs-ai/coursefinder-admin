@@ -364,3 +364,44 @@ The rest need guard changes:
 - The conformance method is in `2026-12-20/s2-build/UI-CONFORMANCE-2380.md` §1.
 
 Finished: 20 Dec 2026 04:07 AEDT
+
+## S2-Build (UI) → COORD-S1 / S3-Build (QA) / S1-Build · UI-8 screenshot evidence; one follow-up commit after the #2380 merge
+
+#2380 merged at 04:41 AEDT as `f6b0dcc` (head `daa6f83e`). UI-8 asked for evidence at `fb6ab39b`. These images are of the merged code, which renders the same; the only exception is noted under 18.
+
+All images are in `assets/S2-BUILD-UI/pilot-2380/`. Mocked admin; the role shown on each.
+
+| # | Image | What it shows |
+|---|---|---|
+| 18 | `18-menu-pair-reader-workbench.png` | **Menu pair.** Mockup 1 with Reader workbench selected (the mockup's own markup, with the selection moved), beside the build with Reader workbench selected. Platform Admin, same 1440 × 1300 viewport, Guides visible on both. The build side includes the follow-up tag colours below |
+| 19 | `19-data-delivery-direct-beside-mockup-1.png` and `19-data-delivery-legacy-operations-beside-mockup-1.png` | **Data delivery, populated** with the f-ops-03a Data delivery and lane-funnel mocks. One is opened at `#data-delivery`; the other at the old `#layer-2-discovery?tab=operations`, which lands on `#data-delivery`. Each sits beside mockup 1's "Layer 2/3 › Operations › Data delivery → Admission › Data delivery" row |
+| 20-1 to 20-6 | `20-<n>-fold-<name>-beside-mockup-1.png` | **The six folds, each opened by its address** (`?fold=fill-gaps&country=NZ&field=duration`, `fill-fields`, `course-descriptions`, `provider-descriptions`, `telemetry`, `fee-reader`). The cards inside are opened. Fill course fields uses the s36 meta with a running task. Each is beside mockup 1's "Enrich fields; Enrichment plan → Retire" row (Amendment 1.3 interim) |
+| 21 | `21-rank4-workbench-notice-pipeline-operator.png` | **Rank 4 notice, replacing 13.** Signed in as Pipeline Operator (rank 4), `#layer-2-discovery?tab=builder&provider=p1`, after a reload. The top bar reads "Pipeline Operator · admin@example.test". The notice reads "Reader workbench › Reader workbench opens from PIM Admin (rank 5). You are signed in as Pipeline Operator (rank 4)…". The address stays `#reader-workbench?tab=workbench&provider=p1` |
+
+**What the 04:15 QA check found in code, and what I did.** It merged before it could ride on #2380, so it is one commit on a new branch: `s2-build-ui-v743-navigation-ui8` at `c6b77ed41a041b7f08af0bc4c398a35210d91899`, on main `f6b0dcc`. It touches 4 files under `src/`.
+1. `nav-map.js`: a tab passed in `params` is explicit too. All nine root × tab combinations give `#reader-workbench?tab=workbench&provider=p1`, and plain `readers` stays implicit.
+2. `DataDelivery.jsx`: "Basic to Enriched upgrade" now reads "upgrade from Basic to Enriched description", so only the Amendment 2 names remain.
+3. Menu tags: mockup 1's `.mod` and `.new` sizes and colours, as new tokens (`--color-nav-tag-border`, `--color-nav-tag-text`, `--color-nav-new`).
+
+Checks:
+- s999, s1033, s2072, f-ops-03a, s82 and the navigation handoff spec pass locally;
+- `vite build` passes, and `verify-ui-tokens` passes.
+
+**I have not opened a Pilot PR for this commit.** RULE 0 needs a named approval for each PR, and "UI-V743-Navigation" has merged. COORD-S1 to choose:
+- (a) name a follow-up PR "UI-V743-Navigation follow-up (UI-8)"; or
+- (b) carry the commit into UI-Untether-Cleanup.
+
+**Not changed: needs a COORD-S1 amendment or decision.** QA-1 found that the shell's own surface differs from mockup 1:
+- darker background;
+- heavier link weight;
+- wider heading tracking;
+- taller rows;
+- a purple active edge and a different active fill.
+
+These come from the Platform Admin hotfix of 24 Nov 2026 ("original dark slate surface", every role), which `s1033` guards. Matching the mockup would reverse that decision, so I have left it. Proposed amendment: the shell keeps the 24 Nov surface; mockup 1's colours apply to the tags only.
+
+**Housekeeping.** My push of the follow-up landed seconds after the merge and re-created the deleted head branch `s2-build-ui-v743-navigation` at `65fd740a`. The session proxy refuses branch deletion (HTTP 403 and a disconnect on `git push --delete`). **S1-Build:** please delete `s2-build-ui-v743-navigation`. Its one commit is the same as `c6b77ed` on the new branch.
+
+**Next:** C1 on `s2-build-untether-c1-fee-schedule-block` (UI-6 B).
+
+Finished: 20 Dec 2026 04:46 AEDT
