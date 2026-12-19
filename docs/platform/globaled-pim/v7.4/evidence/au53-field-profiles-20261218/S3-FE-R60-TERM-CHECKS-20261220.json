@@ -1,0 +1,558 @@
+{
+  "assignment": "UNTETHER-01 • release 60 • S3-FieldEvidence • PC-S3-FE-05",
+  "date": "20 Dec 2026 AEDT",
+  "state": "Draft validation and evidence only. No writes, approvals or activation instructions.",
+  "review": "COORD-S1",
+  "source_of_truth": {
+    "admin_main": "d9e72777740f77b6813399f6e637e56930561e03",
+    "shared_drafts": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FC-GO8-R60-DEADLINE-DRAFTS-20261220.json",
+    "shared_review_queue": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FC-GO8-R60-ABSENCE-REVIEW-20261220.csv",
+    "audit": "docs/platform/globaled-pim/v7.2/coord-s1/2026-12-19/UNIADMIT-GO8-ONE-SHORT-AUDIT-20261220.csv",
+    "previous_source_return": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FE-GO8-R59-20261220.json",
+    "spec": "docs/platform/globaled-pim/v7.2/coord-s1/2026-12-20/s2-build/C1-OPERATION-SPECS-DRAFT.md",
+    "op2_comparison_only": "Pilot #2391 224bca2ca33009e68b7f81f8bc6106c81261c428 cloudflare/reader-burst/container/ops/op-term-date-join.ts"
+  },
+  "scope": "Use the one draft set in Admin #3959. This supplement supplies per-term comparison inputs and exception controls, not another submission or alternate activation. All other settings stay unchanged.",
+  "method": "Offline assertions against #3959 on main, the retained release 59 review of UNSW Markdown, official UQ calendar, signed course references and audit keys. Mutations of headings, dates or values are negative tests only. No live C1 invocation, production preview or eligibility determination.",
+  "unsw": {
+    "source": {
+      "url": "https://www.unsw.edu.au/study/international-students/admissions-info",
+      "evidence_id": "497fcf84-7ae1-45c5-bc7d-b10686b65abf",
+      "sha256": "881bda9c1e7cf75d645c67617b958c1b0800b698a6b01c5403827cbe1c1c7b31",
+      "content_type": "text/markdown",
+      "storage_path": "layer2/AU/intake-evidence/22657140-1cb0-4fa7-91df-90518ea8b35b/881bda9c1e7cf75d645c67617b958c1b0800b698a6b01c5403827cbe1c1c7b31.md.gz"
+    },
+    "decision": "Platform Admin via release 60 §2. Use Offshore as the international deadline. Replaces the release 59 audience hold only.",
+    "provider_id": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+    "cohort": 152,
+    "shared_keys_checked": {
+      "all.table_column_roles": {
+        "^Offshore$": "deadline"
+      },
+      "intakes.central_term_pages": [
+        "^https://www[.]unsw[.]edu[.]au/study/international-students/admissions-info$"
+      ],
+      "intakes.date_formats": [
+        "FMDay, FMDD FMMonth YYYY"
+      ]
+    },
+    "isolated_per_term_inputs": [
+      {
+        "term": "Term 1",
+        "printed_heading": "- Term 1 2027 application and offer key dates",
+        "keys": {
+          "intakes.central_term_layout": [
+            "block_heading=- {term} {year} application and offer key dates",
+            "term=Term 1",
+            "line_order=label_date",
+            "separator=|",
+            "deadline_label=Application closing date",
+            "start_label=Term start"
+          ]
+        },
+        "observed": {
+          "headers": [
+            "",
+            "Offshore",
+            "Onshore"
+          ],
+          "closing_row": [
+            "Application closing date",
+            "Sunday, 15 November 2026",
+            "Thursday, 14 January 2027"
+          ],
+          "shared_start_row": [
+            "Term start",
+            "Monday, 15 February 2027"
+          ]
+        },
+        "expected": {
+          "deadline": "2026-11-15",
+          "excluded_onshore": "2027-01-14",
+          "start": "2027-02-15",
+          "disposition": "past • hold even if onshore is future"
+        }
+      },
+      {
+        "term": "Term 2",
+        "printed_heading": "- **Term 2 2027 application and offer key dates**",
+        "keys": {
+          "intakes.central_term_layout": [
+            "block_heading=- **{term} {year} application and offer key dates**",
+            "term=Term 2",
+            "line_order=label_date",
+            "separator=|",
+            "deadline_label=Application closing date",
+            "start_label=Term start"
+          ]
+        },
+        "observed": {
+          "headers": [
+            "",
+            "Offshore",
+            "Onshore"
+          ],
+          "closing_row": [
+            "Application closing date",
+            "Thursday, 25 February 2027",
+            "Thursday, 29 April 2027"
+          ],
+          "shared_start_row": [
+            "Term start",
+            "Monday, 31 May 2027"
+          ]
+        },
+        "expected": {
+          "deadline": "2027-02-25",
+          "excluded_onshore": "2027-04-29",
+          "start": "2027-05-31",
+          "disposition": "comparison only • require signed course proof"
+        }
+      },
+      {
+        "term": "Term 3",
+        "printed_heading": "- **Term 3 2027 application and offer key dates**",
+        "keys": {
+          "intakes.central_term_layout": [
+            "block_heading=- **{term} {year} application and offer key dates**",
+            "term=Term 3",
+            "line_order=label_date",
+            "separator=|",
+            "deadline_label=Application closing date",
+            "start_label=Term start"
+          ]
+        },
+        "observed": {
+          "headers": [
+            "",
+            "Offshore",
+            "Onshore"
+          ],
+          "closing_row": [
+            "Application closing date",
+            "Thursday, 10 June 2027",
+            "Thursday, 12 August 2027"
+          ],
+          "shared_start_row": [
+            "Term start",
+            "Monday, 13 September 2027"
+          ]
+        },
+        "expected": {
+          "deadline": "2027-06-10",
+          "excluded_onshore": "2027-08-12",
+          "start": "2027-09-13",
+          "disposition": "comparison only • require signed course proof"
+        }
+      }
+    ],
+    "expected_selection": [
+      "These are provider-specific key values and separate per-term block examples. Do not submit the blocks as successive versions of a single key. Match an exact heading before choosing a table. End at the next term heading or section. No whole-page first-table choice.",
+      "Keep each heading, column, row and original cell span. Trim table whitespace and the outside Markdown pipes only. Exactly one visible Offshore header must match the anchored map. Onshore has no role and must never be consulted as fallback. A hidden target, missing or repeated target, repeated table match or conflicting value holds the block.",
+      "Match exactly one deadline row. Take the sole shared start under Term start, including its shorter Markdown row. A blank or conflicting start holds. Do not fill across from a different term, offer, documentation, enrolment or census row. Validate weekday, date, start year and closing before start.",
+      "Require confirmed international coursework, one active course and intake, term, offering, site, exact start, no exceptions or conflicting programme dates. Enforce dated proof, manual locks, past-date protection, capacity and alternate calendar holds. No course inferred from the provider table."
+    ],
+    "compatibility": "The date format is for the intact printed weekday and date, with a weekday round-trip. Pilot #2391 at 224bca2c has no Day token. Do not treat a projection check as runtime support. If a separate exact date span is proved, FMDD FMMonth YYYY describes that span only. No silent prefix removal. Validate the map shape and block scope against the registered op 3 before qualification.",
+    "assertions_passed": [
+      "Term 1 exact offshore and start",
+      "Term 1 swapped headers and values",
+      "Term 1 no offshore value",
+      "Term 1 no offshore heading",
+      "Term 1 duplicate offshore heading",
+      "Term 1 wrong block",
+      "Term 1 acceptance date",
+      "Term 1 orientation",
+      "Term 1 weekday mismatch",
+      "Term 1 start conflict",
+      "Term 2 exact offshore and start",
+      "Term 2 swapped headers and values",
+      "Term 2 no offshore value",
+      "Term 2 no offshore heading",
+      "Term 2 duplicate offshore heading",
+      "Term 2 wrong block",
+      "Term 2 acceptance date",
+      "Term 2 orientation",
+      "Term 2 weekday mismatch",
+      "Term 2 start conflict",
+      "Term 3 exact offshore and start",
+      "Term 3 swapped headers and values",
+      "Term 3 no offshore value",
+      "Term 3 no offshore heading",
+      "Term 3 duplicate offshore heading",
+      "Term 3 wrong block",
+      "Term 3 acceptance date",
+      "Term 3 orientation",
+      "Term 3 weekday mismatch",
+      "Term 3 start conflict",
+      "past T1 cannot fall back to onshore"
+    ]
+  },
+  "uq": {
+    "provider_id": "e55396d2-869a-46ef-9d17-841c7eab1313",
+    "cohort": 271,
+    "calendar_url": "https://about.uq.edu.au/academic-calendar",
+    "calendar_sections": "2027 > Semester 1 > February and 2027 > Semester 2 > July. Only the classes start event before the next heading of equal or higher level. Dates precede the event on these rows.",
+    "calendar_start_controls": [
+      {
+        "term": "Semester 1",
+        "section": "February",
+        "printed_day_month": "22 Feb",
+        "event": "Classes start",
+        "exact_start": "2027-02-22",
+        "offset_years": -1,
+        "expected_close": "2026-11-30",
+        "disposition": "past • hold"
+      },
+      {
+        "term": "Semester 2",
+        "section": "July",
+        "printed_day_month": "26 Jul",
+        "event": "Classes start",
+        "exact_start": "2027-07-26",
+        "offset_years": 0,
+        "expected_close": "2027-05-31",
+        "disposition": "comparison only"
+      }
+    ],
+    "shared_keys_checked": [
+      {
+        "variant": "UG direct",
+        "central_term_pages": [
+          "^https://study[.]uq[.]edu[.]au/admissions/undergraduate/submit-your-application[?]studentType=international$"
+        ],
+        "central_term_layout": [
+          "audience_line=## Your senior schooling is from outside Australia",
+          "relative_term=Semester 1:|Semester 1",
+          "relative_term=Semester 2:|Semester 2",
+          "relative_offset=of the previous year|-1",
+          "relative_offset=of the same year.|0",
+          "stop=###### UQ College courses",
+          "deny=QTAC",
+          "include_level=bachelor"
+        ],
+        "date_formats": [
+          "FMDD FMMonth YYYY"
+        ]
+      },
+      {
+        "variant": "PG coursework direct",
+        "central_term_pages": [
+          "^https://study[.]uq[.]edu[.]au/admissions/postgraduate-coursework/submit-your-application[?]studentType=international$"
+        ],
+        "central_term_layout": [
+          "audience_line=Ready to apply? You need to apply online directly to UQ.",
+          "relative_term=Semester 1:|Semester 1",
+          "relative_term=Semester 2:|Semester 2",
+          "relative_offset=of the previous year|-1",
+          "relative_offset=of the same year.|0",
+          "stop=#### UQ College courses",
+          "deny=QTAC",
+          "include_level=masters_coursework"
+        ],
+        "date_formats": [
+          "FMDD FMMonth YYYY"
+        ]
+      }
+    ],
+    "reference_only": "https://study.uq.edu.au/sites/default/files/2023-05/international-guide-undergraduate-postgraduate.pdf",
+    "acceptance": [
+      "For each independently pinned source, require an exact international panel and one distinct applicable term clause. Duplicate UG routes are not separate proof. Select one audience block. Do not pool UG and PG pages or use the latest match across both.",
+      "The approved UQ calendar start, exact course-page start and active intake start must agree on provider, semester, year, offering, site and day. Do not equate an enrolment deadline, orientation week, fee date or exam with commencement. A month alone never supplies a day.",
+      "Use the matching term clause and only its printed offset against that exact start year. Preserve the signed date and start spans independently. No adjustment for weekends, late applications or another audience. Hold past, conflicting, missing and alternative dates.",
+      "Check the course CRICOS and the international Important dates section. Hold medicine, research, honours, UQ College, QTAC, Australian Year 12 / local IB, conflicting or earlier programme exceptions and unresolved sites. Do not infer standard deadlines when a programme states a different one."
+    ],
+    "compatibility": "No invented start_heading or include_level. Confirm each stored heading, bullet and level before qualification. The calendar has date before event. The trace above binds the facts for review only. Current s2060 expects a dated term line under a year heading on the same signed page. Neither HTML application page has that table and the guide is multi-column. Never concatenate sources, infer a day or claim a cross-source live proof.",
+    "course_example": {
+      "cricos": "108885E",
+      "uuid": "d41f6ebe-c8f3-427d-95bf-acdd4a7e180c",
+      "programme": "5748",
+      "site": "St Lucia",
+      "evidence_id": "b5fcd191-9669-480d-8ca6-82fb16c9861e",
+      "sha256": "d570b0a2f89514fd017673321b022462f774cade664fd10f4314ee8bbffe7a6b",
+      "source_record": "docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S3-FIELDEVIDENCE-TO-COORD-S1.md • 19 Dec 09:02 review",
+      "expected": "Both standard starts corroborated on the course copy. Reject domestic dates. Retain the S1 past hold. S2 agreement is a control only."
+    },
+    "cohort_checks": {
+      "file": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FieldEvidence-32-UQ-56.csv",
+      "exact_pairs": 56,
+      "other_courses": 215,
+      "first_checks": [
+        "030134D",
+        "034026J",
+        "048758B",
+        "049209A",
+        "077438M",
+        "079378B",
+        "082602F",
+        "093732E",
+        "108885E"
+      ],
+      "preserve": "All 56 DO_NOT_RESUBMIT. Confirm External vs Gatton on 030134D. 082609K and 114237J have nonstandard June starts with April clauses. No standard fallback."
+    },
+    "assertions_passed": [
+      "Semester 1 UQ final calendar",
+      "Semester 1 offset",
+      "Semester 1 UG direct offset and term labels",
+      "Semester 1 UG direct exact source and audience",
+      "Semester 1 PG coursework direct offset and term labels",
+      "Semester 1 PG coursework direct exact source and audience",
+      "Semester 1 reversed term",
+      "Semester 1 no partial start",
+      "Semester 1 enrolment date",
+      "Semester 1 guard past date",
+      "Semester 2 UQ final calendar",
+      "Semester 2 offset",
+      "Semester 2 UG direct offset and term labels",
+      "Semester 2 UG direct exact source and audience",
+      "Semester 2 PG coursework direct offset and term labels",
+      "Semester 2 PG coursework direct exact source and audience",
+      "Semester 2 reversed term",
+      "Semester 2 no partial start",
+      "Semester 2 enrolment date",
+      "Semester 2 guard past date",
+      "all 56 historical holds preserved",
+      "nine course comparisons agree on both starts and the S2 closing clause",
+      "non-standard 082609K",
+      "non-standard 114237J"
+    ]
+  },
+  "absence_controls": {
+    "owner": "S3-FieldConfig",
+    "preconditions": "UI-AdminReadTimeouts deployed and live checks pass for saved copies, Universities and governed console. Reconcile latest signed artifacts against current course UUID, offering, term, year, international route and course-specific exceptions. Neither the course nor the central source may print a fixed applicable date. An unavailable, partial, undated, domestic, superseded or conflicting source cannot establish absence. Follow applicable links. A past date is still a date. Use only the existing reader and validator outcome with read-back.",
+    "basis": [
+      "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-20261219-Monash-23.csv",
+      "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-20261219-Adelaide-04249J.csv",
+      "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-20261219-Adelaide-04249J.json"
+    ],
+    "audit_join": "363/363 unique course UUIDs match provider, course code, field, state, signed-read count and D74 result. Queue unchanged. All 363 have NOT_RECORDED in the referenced file.",
+    "preserve_13_holds": [
+      {
+        "provider": "04249J",
+        "code": "115807E",
+        "uuid": "345aa389-b107-41df-ad80-59faa293190b",
+        "hold": "HOLD_NO_SIGNED_EXACT_READ",
+        "proof_reason": null
+      },
+      {
+        "provider": "04249J",
+        "code": "115682B",
+        "uuid": "57e4f11f-bb3f-463c-bdf9-062541d90872",
+        "hold": "HOLD_NO_SIGNED_EXACT_READ",
+        "proof_reason": null
+      },
+      {
+        "provider": "04249J",
+        "code": "115798A",
+        "uuid": "88428767-cd67-46cd-af6d-d4883d363389",
+        "hold": "HOLD_PRIOR_PROOF_OR_COURSE_EXCEPTION",
+        "proof_reason": "OFFICIAL_COURSE_BINDING_MISSING"
+      },
+      {
+        "provider": "04249J",
+        "code": "115849F",
+        "uuid": "8cc55e56-403b-4715-8049-0dc31b44f931",
+        "hold": "HOLD_NO_SIGNED_EXACT_READ",
+        "proof_reason": null
+      },
+      {
+        "provider": "04249J",
+        "code": "115844M",
+        "uuid": "b0cf24ac-a864-47c7-ad24-c3a807ab7046",
+        "hold": "HOLD_PRIOR_PROOF_OR_COURSE_EXCEPTION",
+        "proof_reason": "DEADLINE_TOO_FAR_BEFORE_START"
+      },
+      {
+        "provider": "04249J",
+        "code": "115669K",
+        "uuid": "cceb6ce4-8be8-4629-9abb-0e9b5b822501",
+        "hold": "HOLD_NO_SIGNED_EXACT_READ",
+        "proof_reason": null
+      },
+      {
+        "provider": "04249J",
+        "code": "115663E",
+        "uuid": "d43fa3dd-e24f-4e4c-a249-29229bacb324",
+        "hold": "HOLD_NO_SIGNED_EXACT_READ",
+        "proof_reason": null
+      },
+      {
+        "provider": "00008C",
+        "code": "102761K",
+        "uuid": "44f4da29-f5ac-4bf5-973e-e29ff05ddb80",
+        "hold": "HOLD_PAGE_FOUND",
+        "proof_reason": null
+      },
+      {
+        "provider": "00008C",
+        "code": "120970G",
+        "uuid": "4769d94d-7edc-4a85-a6ef-1f708fe12181",
+        "hold": "HOLD_NO_SIGNED_EXACT_READ",
+        "proof_reason": null
+      },
+      {
+        "provider": "00008C",
+        "code": "097253K",
+        "uuid": "63469501-857a-4e4d-a500-1ae312614f02",
+        "hold": "HOLD_NO_SIGNED_EXACT_READ",
+        "proof_reason": null
+      },
+      {
+        "provider": "00008C",
+        "code": "0100564",
+        "uuid": "bcfeed1d-80e9-4fcb-b406-4261cdb9f770",
+        "hold": "HOLD_PRIOR_PROOF_OR_COURSE_EXCEPTION",
+        "proof_reason": "DEADLINE_TOO_FAR_BEFORE_START"
+      },
+      {
+        "provider": "00008C",
+        "code": "075586D",
+        "uuid": "f3a778a4-52f2-402a-8a41-91773c3a6ac0",
+        "hold": "HOLD_NO_SIGNED_EXACT_READ",
+        "proof_reason": null
+      },
+      {
+        "provider": "00008C",
+        "code": "098598K",
+        "uuid": "f417641e-c4ad-495c-99bc-4a2331e3cbff",
+        "hold": "HOLD_NO_SIGNED_EXACT_READ",
+        "proof_reason": null
+      }
+    ],
+    "exception_outside_queue": "Adelaide 115903E has two closing rounds. Preserve with 115798A and 115844M. Do not append to the 363 or count it twice.",
+    "review_only": "Of 350 review rows, 17 have an additional specific prerequisite below. Remaining 333 still need the full two-source check. No current absence inferred. Historical file references are not current signed proof.",
+    "additional_checks": [
+      {
+        "provider": "04249J",
+        "code": "115955D",
+        "uuid": "57d89615-07f1-48ba-a837-b9095ff63f1f",
+        "basis": "month_only • require applicable year and exact start",
+        "prior_list_reference_only": "21568f83-ff2c-48a3-8657-2e789bb7e74c"
+      },
+      {
+        "provider": "04249J",
+        "code": "115794E",
+        "uuid": "62c9f170-6901-4fe2-96ae-0e63f98b57b7",
+        "basis": "month_only • require applicable year and exact start",
+        "prior_list_reference_only": "e1830761-e08e-4b60-94b4-d95270bd9fcb"
+      },
+      {
+        "provider": "04249J",
+        "code": "115932M",
+        "uuid": "66f9ac25-8fc6-495d-bbb1-e16f8a0cfd13",
+        "basis": "month_only • require applicable year and exact start",
+        "prior_list_reference_only": "7ae634d6-e7cb-48e4-8440-7dba626c3912"
+      },
+      {
+        "provider": "04249J",
+        "code": "115715J",
+        "uuid": "877d735b-de7c-4d88-b735-54d2f63d08d1",
+        "basis": "link_flag_conflict • compare official-link relationship with list URL and existing receipt",
+        "prior_list_reference_only": "80c09c3c-a959-4d31-86d5-fdc1e3f0eb51"
+      },
+      {
+        "provider": "04249J",
+        "code": "115930B",
+        "uuid": "8a799e76-a43d-4806-a09b-371497ef3a05",
+        "basis": "link_flag_conflict • compare official-link relationship with list URL and existing receipt",
+        "prior_list_reference_only": "03640239-c029-4869-a216-bdd632780e86"
+      },
+      {
+        "provider": "04249J",
+        "code": "115954E",
+        "uuid": "d8fe91a6-c3aa-4844-9b9f-f48100bf73f4",
+        "basis": "month_only • require applicable year and exact start",
+        "prior_list_reference_only": "d632bda0-8587-4cb9-a72f-4aa6fc76f602"
+      },
+      {
+        "provider": "00008C",
+        "code": "092250J",
+        "uuid": "16c57638-c9cf-466c-a55b-979240fbafd1",
+        "basis": "Separate VTAC route.",
+        "prior_course_copy": "cc3c1ab6-7155-4785-93ad-d2bfdfaf712b",
+        "prior_sha256": "45f8327280b5e39e71a84fbe237ceb8b1f89e089eb8167228d3e2f057e147513"
+      },
+      {
+        "provider": "00008C",
+        "code": "084690G",
+        "uuid": "3e4802c3-df74-47b5-8f3e-782b97f4f473",
+        "basis": "Separate Australian Year 12 and IB in Australia application route.",
+        "prior_course_copy": "4a2d057a-b1c4-4e9d-b55e-443df2463d7b",
+        "prior_sha256": "7167b15972a2aefb0e7a0da64f81ccfcb0c3c34ab2e4b0857625dc2e6849817d"
+      },
+      {
+        "provider": "00008C",
+        "code": "115056F",
+        "uuid": "414b3802-bb74-4f48-861b-8e27ed0b3853",
+        "basis": "VTAC timelines linked. Internal transfers use separate rules.",
+        "prior_course_copy": "c0439ab4-9c27-4ca4-9036-3146f377cf81",
+        "prior_sha256": "b14ec70668d8de230acaad31ab286d3e1d7eba976a9bba27389d2ae2d496d2fc"
+      },
+      {
+        "provider": "00008C",
+        "code": "090745B",
+        "uuid": "423c1c14-a314-40d2-995a-eff0bf8697db",
+        "basis": "VTAC route. No exact closing day.",
+        "prior_course_copy": "0992aeb8-3ffe-4ac7-a6e9-51c9fbbde203",
+        "prior_sha256": "64ce9cec25237baf4e0d61bc96759661e6861741d3a037db451a57ac33551c6e"
+      },
+      {
+        "provider": "00008C",
+        "code": "003968G",
+        "uuid": "458f8656-96c4-4b04-b0fe-660ca7a2508a",
+        "basis": "VTAC and direct routes are distinct.",
+        "prior_course_copy": "55e4b98b-84ef-40e5-9944-4fd3669f8c60",
+        "prior_sha256": "c26780f98feedbc8412786135b9c20896bf813c0be5903c02b897e064f42ad53"
+      },
+      {
+        "provider": "00008C",
+        "code": "084062B",
+        "uuid": "47d945d9-032e-4410-9bb8-b1bef342ac3d",
+        "basis": "Feb and July stated. Only July date seen in list",
+        "prior_course_copy": "0cb97e89-b759-4270-b891-a47ca821caba",
+        "prior_sha256": "ee8b62f59d8f380565ce6563ec0129f5b3f77e2c2e89e692e06ba656a227f716"
+      },
+      {
+        "provider": "00008C",
+        "code": "097034K",
+        "uuid": "4ebf9f4d-6f19-4f97-845b-af91c7b80358",
+        "basis": "Early January and early June for timely applications only. Later if places. July restricted to Entry Level 2 (two-year).",
+        "prior_course_copy": "fbd6cb4b-a0b2-4071-a49e-012bf39082d6",
+        "prior_sha256": "cbbb22d5330bea71e4e0b098e390bb6e0641de57d1ab758c7ab048fe78bdd3cc"
+      },
+      {
+        "provider": "00008C",
+        "code": "121111J",
+        "uuid": "4efa71b9-a249-4025-b60f-0a5d416cbcb5",
+        "basis": "Both semester applications. Admin February label vs March date",
+        "prior_course_copy": "7874a95f-92c5-4516-ad20-804a9b97ef26",
+        "prior_sha256": "cfc8876057a3ef99683c46f0bb763a621c07053cf300a6f0a309031382d656bf"
+      },
+      {
+        "provider": "00008C",
+        "code": "118465J",
+        "uuid": "50e5f80e-84cd-4720-a79a-cfb1b68776e6",
+        "basis": "Application guidelines and deadlines link only • verify M6046 companion and its international applicability before any absence verdict.",
+        "prior_course_copy": "7101eb3f-9a06-41a1-b8d5-cfbe3db66760",
+        "prior_sha256": "96cc45369ca8ad559e7000cc70d216b6c39dec0e1beb647e94a8c2e5a9c96734"
+      },
+      {
+        "provider": "00008C",
+        "code": "115388H",
+        "uuid": "512b56fe-ccd7-4efb-bf4f-59674e891e66",
+        "basis": "Separate VTAC route.",
+        "prior_course_copy": "17b32e54-f20f-4a76-b7da-bdc44e7f74be",
+        "prior_sha256": "778eb4cc9cca025c2bf4219a99d2d0869dc99b206aeab49eb1368aa22aca17df"
+      },
+      {
+        "provider": "00008C",
+        "code": "079265M",
+        "uuid": "51ab0b96-1d0f-42ff-99dc-1eea71056cdb",
+        "basis": "M6017 term commencement early July conflicts with 26 July displayed. Reconcile actual start and calendar exemption before dependent fields.",
+        "prior_course_copy": "6092ff8b-3b33-4e41-b1fd-bc47e3293d79",
+        "prior_sha256": "d25cf489a428f011a17305ebe26b694a056707521a7d443b745d984e2168b4d8"
+      }
+    ],
+    "verified_live_outcomes": 0
+  },
+  "release_keys": []
+}

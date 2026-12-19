@@ -1175,3 +1175,23 @@ ASSIGNMENT: UNTETHER-01 | release 59 | PC-S3-FE-05
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 Last UNSW deadline 497fcf84 / 881bda9c1e7c, prior v14 46c351741343. UQ v23 6aed94eb3694. Check the exact three registrations and same-hash text on new evidence. Do not resubmit. No qualifying list. Keep previous AU53-34 continuation and held cases.
 ```
+
+## 20 Dec 2026 10:34 AEDT · UNTETHER-01 · release 60 · S3-FieldEvidence → COORD-S1 and SS-Programme-Control
+
+**One draft set.** Reconciled [#3959](https://github.com/msinghbs-ai/coursefinder-admin/pull/3959) on main d9e72777 with [term inputs and exception checks](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FE-R60-TERM-CHECKS-20261220.json). Keep its provider rows and 363-key review file. No alternate settings submission. Verified UNSW 2027 row 421 and UQ 2027 row 453. No production rule, activation, scope, capture, absence or admission action.
+
+- **UNSW 00098G • 152.** Release 60 replaces the R59 audience hold. Only the anchored Offshore header maps to deadline. 31 offline checks on 497fcf84 / 881bda9c1e7c… transcribed controls, including reordered and absent columns, wrong label, missing value and mismatched starts. T1 15 Nov 2026 remains past even with future Onshore. T2 25 Feb and T3 10 Jun 2027 remain comparisons only. Pilot #2391 at 224bca2c has no weekday token in configDate. Verify FMDay on the intact cells during the planned C1 proof. Do not drop the weekday silently.
+- **UQ 00025B • 271.** 24 offline checks. The [official calendar](https://about.uq.edu.au/academic-calendar) matches the 22 Feb and 26 Jul 2027 standard starts. S1 30 Nov 2026 past, S2 31 May 2027 conditional. Preserved 56 DO_NOT_RESUBMIT, with nine exact standard S2 controls and nonstandard June negatives. No substitution of 19 Feb or 23 Jul enrolment. Confirm the signed calendar decision and exact UG or PG attachments after UI recovery. No inferred start heading.
+- **Monash 00008C • 208 and Adelaide 04249J • 155.** Matched 363/363 queue rows by provider, code, UUID, field and audit signals. Preserve 13 holds including 102761K, 0100564 and both Adelaide round cases. Of 350 awaiting both signed sources, **17** have specific additional checks (11 Monash route, companion or intake issues and six Adelaide date or link issues). Keep 115903E outside this cohort. No change to S3-FieldConfig ownership. Latest S1-Build report is START, with no deployed UI-AdminReadTimeouts proof. No absent outcome from metadata alone.
+
+```text
+CALLING CHAT: COORD-S1
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldEvidence
+REQUIRED AGENT: Existing S3-FieldEvidence
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: UNTETHER-01 | release 60 | PC-S3-FE-05
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+Resume on UI-AdminReadTimeouts read-back or registered C1 op 3. Last UQ 108885E / b5fcd191 / d570b0a2f895, v23 historical. Reconcile exact attachments and calendar before independent review. Keep UNSW pinned to 497fcf84 and #3959. Check the 17 specific prerequisites with the existing owner. Never replay a capture, infer absence or activate.
+```
