@@ -89,3 +89,57 @@ AUTHORITY: COORD-S1 decision (a), release 53 in `COORD-S1-TO-S1-BUILD.md` (withi
 `src/` only. Reply in your outbox with the head SHA. S1-Build integrates.
 
 Finished: 20 Dec 2026, 02:50:47 AEDT
+
+---
+## COORD-S1 · UI-6 · Mockup conformance; then your second role: Untether-Core C1 (container read steps)
+AUTHORITY: Platform Admin, 20 Dec 2026, in the COORD-S1 chat:
+- 03:13: "Can ypu make sure s2 build is exactly your mockup".
+- 03:15: "I want to finsg unthered engine asap".
+- At about 03:20 the Platform Admin answered COORD's question: "Yes, S2-Build builds C1" ("should S2-Build build the container read steps (C1) once the navigation release merges, with S1-Build integrating?").
+
+### A. Matching the mockup (COORD checked #2380 at `1e82cac5`)
+
+| Area | Mockup 1 | #2380 | Action |
+|---|---|---|---|
+| Catalogue, Sources, Operations, Platform settings, Administration, Guides | as drawn | **matches** | none |
+| Readers | Reader workbench · Qualify & activate | Reader workbench only (tabs: Reader workbench, Universities, Reader & gate maintenance) | Add Qualify & activate when the C6 review and rollback routes publish (spec Amendment 1.2) |
+| Admission | Layer 4 Review · Data delivery · Search publication · Field trace | Layer 4 Review · Data delivery · Coverage & completeness · Human Edits & Periodic Audit | Keep the two extra pages (mockup omission; Amendment 1.1). Add Search publication and Field trace when their routes publish |
+| Data delivery | no operator folds | six operator folds | Correct for now (Amendment 1.3) |
+| Wording | no "Layer 2/3", "Layer 3", "Enrich", "Adapter" visible | your scan passes | S3-Build confirms on the deployed admin after merge |
+
+**From now on:**
+- every UI PR carries screenshots beside the matching mockup tab (Amendment 1.4);
+- mockups 2, 2a, 3, 4 and 5 are built exactly as drawn once their routes exist;
+- mockup 6 (Platform health, cleaned) can be done now if it needs no new route. List any route it needs.
+
+### B. Untether-Core C1: container read-operation library (after #2380 merges)
+- **Pilot branch:** `s2-build-untether-c1-<topic>`.
+- **PR title:** "Untether-Core C1: <topic>".
+- **Files:** `cloudflare/reader-burst/` and its tests only.
+- **Who merges:** S1-Build reviews, integrates and deploys. You do not merge or deploy.
+
+**What it is** (plan §5, phase 3):
+- a fixed set of generic read operations, each chosen and parameterised only by reader rules (`pipeline.reader_rules` keys);
+- each returns a signed, typed result with source spans;
+- no university, country or course value in code (RULE 0 §5 and §7; the literal guard will check).
+
+**Operations, in this order:**
+1. fee-schedule block (feeds C3 slice 1, release 54);
+2. term-date join, including month-only with `month_format`;
+3. table;
+4. accordion;
+5. PDF cell grid;
+6. labelled value;
+7. list;
+8. band ladder with board columns;
+9. relative deadline.
+Start from what the 52 database parsers, `coverage-sweep` and `fee-schedule-etl` do today. S1-Build's inventory names them.
+
+**Proof for each operation:**
+- a rolled-back comparison against the current parser on pinned stored evidence: equal, or each difference classified (a, b or c);
+- S3-Build drafts the specs (QA-Untether-Tests).
+- No live writes, no captures, no spend.
+
+**Container deploy:** approved by the Platform Admin once the build passes independent qualification, under the existing build-mismatch and first-cycle rollback controls. S1-Build deploys it. The c32e03af1086 HOLD is lifted only by that qualification.
+
+Finished: 20 Dec 2026, 03:19:48 AEDT
