@@ -1054,3 +1054,16 @@ human request that starts or directs implementation. Count each human
 engagement once. Exclude autonomous processing, CI and waiting time.
 This handover is ENG-S3FC-20261219-3797-3800-RM0. Do not count it again.
 ```
+
+## PC-S3-FC-05 · 19 Dec 2026 12:29:49 AEDT · Platform Admin directs one university at a time · Sydney 00026A
+
+Calling chat: Platform Admin  
+Responding chat: S3-FieldConfig  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Assignment: P0 · AU53-34 · Master Plan §3b · largest remaining university · RM0
+
+**Active owner for Sydney investigation and configuration preparation: S3-FieldConfig.** Platform Admin has redirected this chat to the largest gap across AU53, one provider at a time, and is working with Build directly. No new Build assignment. Keep COORD-S1's existing releases, authorisations, work in flight and independent role. This is a claim on the work, not on a live writer. Do not duplicate the configuration or the link re-judgement. No change to protected ownership, settings, holds, shared index or jobs.
+
+**Why Sydney.** [Latest comparable AU53 register](../2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v3.csv), 53 unique providers × ten positions, summed missing_now. 00026A = 2,562 across 649 courses, ahead of 00098G 2,419 and 04249J 2,126. Baseline only. 648 closing-date gaps, 177 one-field-short on that field. 234 earlier standard August intake candidates (222 Semester 2, 12 August), no inferred eligibility.
+
+**Working now.** Apply the already deployed s2060 configuration contract to evidence a7cbfec6-a017-4195-b2a3-f198c09de314 and compare actual course layout, identity, annual start and distinct scope. Preserve December 2026 past dates, MD, DMD, honours, research, exceptional courses and differing course dates. Check 040576F against 00e4193f on the existing route. Retain 093857C hold and 108334C stream ambiguity. No activation or admission without current exact authority and independent qualification. No personal instructions to Build.
