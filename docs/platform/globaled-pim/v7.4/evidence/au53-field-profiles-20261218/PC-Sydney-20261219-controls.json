@@ -169,7 +169,7 @@
         "no_2027_intake": 9,
         "no_blank_2_Aug": 39
       },
-      "next": "Of the 39, 38 have only February labels with an already past general closing date. Check actual individual exceptions. Check 086047G GAS5weeks May and December separately. Examine the 11 honours cases against their own dates first. No blanket 25 June."
+      "next": "The 68 formerly outstanding decisions are now recorded in PC-Sydney-20261219-one-gap-178.csv. Start with the 14 January cases on their own course route. Keep the general postgraduate preview separate. Check 116442K and 012825D first."
     }
   },
   "extraction_review": {
@@ -288,5 +288,74 @@
     ],
     "evidence": "006430G and 064059G are blank in Admin. October diagnoses b956abf9 and a127869f do not prove absence on current a33e8280 and 65feb423, which show face to face. Keep render holds until current approved input proves the standalone label. 053868J and 053869G are negative controls for mixed modes.",
     "review": "Independent review of both inherited rule sets and current fields_v1 proof required. No campus inference or unqualified push."
+  },
+  "course_close_review": {
+    "status": "Local clause tests only. This is not a supported profile key or a saved rule. Use only the established course proof if it can express the complete conditions. Require COORD independent qualification. No substitution into central_term_layout.",
+    "source_register": "PC-Sydney-20261219-one-gap-178.csv",
+    "priority": "14 distinct courses with an S1 close of 15 January, six with an additional S2 close of 25 June. Both are future dates on 19 December 2026. Resolve the year strictly from the bound international 2027 course edition and exact matching intake. Never use the system year.",
+    "cases": [
+      "036736G",
+      "036739D",
+      "082911D",
+      "116270C",
+      "116272A",
+      "116442K",
+      "116445G",
+      "117214C",
+      "012825D",
+      "028770E",
+      "059186J",
+      "063847J",
+      "077819J",
+      "079215K"
+    ],
+    "groups": {
+      "standard_closing_dates": "036736G 036739D 082911D 116270C 116272A 116442K 116445G 117214C 059186J 077819J",
+      "international_applications_only": "012825D 063847J 079215K",
+      "submit_application_single_term_only": "028770E"
+    },
+    "extraction_controls": {
+      "scope": "Scope to the exact course and applicant path. Match one complete closing line under Standard closing dates, Closing dates, International applications, or the verified single-term application block as applicable. Normalise spaces and dash glyphs only. Never infer a term solely from the closing month.",
+      "term_line_example": "^Semester ([12])\\s*[-–]\\s*(\\d{1,2}) (January|June) of the commencing year\\.?$",
+      "application_line_example": "^Applications close\\s*[-–]\\s*(\\d{1,2}) (January) of the commencing year\\.?$",
+      "local_examples": [
+        [
+          "Semester 1 - 15 January of the commencing year.",
+          true
+        ],
+        [
+          "Semester 2 – 25 June of the commencing year",
+          true
+        ],
+        [
+          "Applications close - 15 January of the commencing year",
+          true
+        ],
+        [
+          "Applications open - 15 March of the preceding year",
+          false
+        ],
+        [
+          "Fri 15 January 2027",
+          false
+        ],
+        [
+          "Offers - 31 January of the commencing year",
+          false
+        ],
+        [
+          "24 May 2027 25 June 2027 25 March 2027",
+          false
+        ]
+      ]
+    },
+    "acceptance_controls": [
+      "For 116442K require one matching course code, year and international course page. Two deadlines belong to different intakes. Check 22 February and 2 August 2027 against separate active intake IDs. Require both dates and no other row in the preview.",
+      "For 012825D restrict the closing clause to International applications and the only printed February intake. Exclude UAC, domestic, the opening date and any offer date. Keep 028770E separately scoped.",
+      "For 116270C and 116272A only the first term is in the intake block. Refuse the later August clause. On paired labels require explicit offering identity and no duplicate. Keep course and applicant restrictions. For 077819J reconcile repeated text and delivery mode.",
+      "079218G and 093751B show a domestic January RSVP. 086047G prints payment dates. Reject all as application closes.",
+      "Require the full current signed copy, effective profile and mapping, no lock or existing value, current qualifying build, matching term, explicit close before start and existing unexpired scope. Any stale input or conflicting clause stops the affected key."
+    ],
+    "proof_dependency": "The s2023 term-row reader calls config_date_v1 on the close token. A relative phrase needs a proved year. s2060 uses a dated central table. Do not mistake #3832 month-only start matching for approval to synthesise the course deadline year. Check an existing protected course-relative proof first. If unavailable, return the narrow generic gap without implementing an unapproved change."
   }
 }
