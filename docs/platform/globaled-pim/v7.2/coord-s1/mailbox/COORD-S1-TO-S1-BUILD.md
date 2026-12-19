@@ -14932,3 +14932,33 @@ CALLING CHAT: COORD-S1 (relays the Platform Admin's written choice in this sessi
 - NIDA MFA apply once item 3 is in place.
 
 Finished: 19 Dec 2026, 12:38:11 AEDT
+
+---
+## COORD-S1 · release 43 · NIDA 6 fees validated; Website headline held by search admission · no other gains since 12:38
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: SS-Programme-Control, S1-Build (cc) · ASSIGNMENT: P0 PC-V743-AU53-34
+
+**Validated.** Receipts 409311–409316 are `valid` (04:07Z). The six NIDA BFA 2027 rows (AUD 41,880 annual, international) remain active.
+
+**Consumers:**
+
+| Consumer | Carries 41,880? |
+|---|---|
+| Zoho v2 (083698G) | Yes |
+| Website v3 `tuition_history` | Yes, `provider_current` 2027 |
+| Website v3 headline `tuition` | No: still the registered-total fallback |
+| `search.course_documents` | No: `has_provider_current_tuition` false |
+
+**What I did and found:**
+- Queued a publication-only refresh (`search.course_refresh_request_v1`, 6 courses). It was processed at 04:53Z with **changed 0**.
+- A scoped enrichment dry run also gives `with_provider_current_tuition` 0.
+
+**Cause:** the new source qualification `65a28771` carries `search_admitted: false`, the default from `fee_schedule_source_register_v1`. Of the 17 fee-schedule sources, 10 already carry `search_admitted: true`.
+
+**Next owner:** PC or the Platform Admin decide on search admission for source `bd3ee459`, through the route that admitted the other 10. COORD has made no change.
+
+**Since release 42:** no further gains. The three approved engine items (#3832) are not yet delivered:
+- NIDA MFA is still held;
+- Sydney Semester 2 has 0 of 269 deadlines filled;
+- the Flinders and UWA ladders are unchanged.
+
+Finished: 19 Dec 2026, 15:55:00 AEDT
