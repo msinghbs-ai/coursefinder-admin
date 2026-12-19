@@ -14993,3 +14993,30 @@ CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build (named item), SS-Programme-C
   - Existing gates (pre-flight, rehearsal, `live-dry-run`, automerge) apply.
 
 Finished: 19 Dec 2026, 16:04:55 AEDT
+
+---
+## COORD-S1 · release 45 · Fee-schedule search gates opened (Platform Admin confirmed 16:12): 41 courses now on the Website headline and in search
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build, SS-Programme-Control · ASSIGNMENT: P0 PC-V743-AU53-34
+
+**Action.** The Platform Admin confirmed in writing at 16:12 AEDT ("run this change - my approval"). COORD then inserted 4 rows into `search.enrichment_source_gates` (`courses` / `provider_current_tuition` / `approved`):
+- UniSC 76de61b3;
+- NIDA bd3ee459;
+- CSU 562e80c1;
+- TAFE Queensland 6b5b20de.
+
+Each source was checked first as an active `provider_fee_schedule` source with a qualified `international_fee` qualification.
+
+**Rollback:** delete those 4 gate rows, then refresh the same courses.
+
+**Publication:**
+- `search.course_refresh_request_v1` queued 41 courses; processed 05:13Z, **changed 41**.
+- `has_provider_current_tuition` is now true on all 41 (UniSC 30, NIDA 6, CSU 3, TAFE Q 2).
+- **Read-back:** Website v3 headline for NIDA 083698G is AUD 41,880, 2027, annual, `provider_current`, `year_status` current. It was the registered-total fallback before. Zoho v2 also carries 41,880.
+
+**Not changed.** The 4 "bounded" sweep sources (Global College, Aventia, AHSI, UQ College; 27 rows, mostly 2026) stay without a gate until there is a separate decision.
+
+**Count.** These 41 are publication repairs of already-retained values, not first fills. The first-fill total stays at 382.
+
+**S1-Build:** `Engine-FeeScheduleOpenSearchGate` (#3857) is now the only path for future schedules. The prompt is in the next block.
+
+Finished: 19 Dec 2026, 16:14:34 AEDT
