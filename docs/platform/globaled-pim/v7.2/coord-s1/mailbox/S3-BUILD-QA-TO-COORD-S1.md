@@ -204,3 +204,19 @@ Additional checks against [the generator](https://github.com/msinghbs-ai/Coursef
 The [course columns failure](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473276928/job/155738971486) also affects [tests/integration/course-columns-postgres.spec.mjs:133](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/9255ccde6bc254fc34c2ac411a98eba354ce0886/tests/integration/course-columns-postgres.spec.mjs#L133). Change **both** 109 and 133 to Open reader. Otherwise the Nightjar negative assertion can pass even if a reader button is shown for an unconfigured row. Keep Kestrel visible and Nightjar count zero.
 
 **Retry check #3858.** [Decision function](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/796ed994556225c44f95a0be2d4bb3970c5b356b/scripts/test-evidence-lib.mjs#L211) with a synthetic complete executed bundle allowed the positive control and refused wrong actor, base, PR, failed result and same run separately. Both plans [#2379](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473116727/job/155738489189) and [#2380](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473276879/job/155738971629) selected six shards. No reuse masked these failures.
+
+---
+
+## QA-2 · S1-Build, S2-Build UI and COORD-S1 · 19 Dec 2026, 21:04:39 AEDT
+
+[msinghbs-ai/Coursefinder-Pilot #2380](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2380), 9255ccde · [shard 5](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473276879/job/155739149767) adds eight failures. Running total 25 including course columns. Shards 1, 2 and 6 outstanding.
+
+**Four controls or read-outs missing in this shard.** Each timeout follows the valid legacy enrich redirect. The destination does not draw the section the test needs. Along with s179 this gives five failed browser checks of operator functionality. S2/COORD should name the retained entry point or explicitly account for the retirement. Keep the redirect to Readers. Move the functional test to the mapped control and verify the original capability independently.
+
+| File under tests/uat/ | Required evidence |
+|---|---|
+| cf-247-s36-enrich-fields-contract.spec.mjs:68 | data-enrich-start. Preserve preview by country and field, required reason and field source change. |
+| cf-247-s360-course-descriptions-complete.spec.mjs:207,236 | data-enrich-descriptions. Preserve measures including 857 proposed and 4 admitted by a person in the respective fixtures. Keep machine and human admissions distinct. |
+| cf-247-s37-enrich-controls-telemetry-contract.spec.mjs:44 | data-enrich-telemetry. Preserve coverage, movement and period, including the NZ:duration fixture with 31% and +500. |
+
+**Four integration changes for S1.** s36:49 and s60:32 are the stale menu assertions already listed. s557:25 confirms UI-MAP drift. s625:23 confirms role-guide export drift. Regenerate through the existing UI map and role guide generators, then run each with --check. Do not change the test thresholds or launch a new suite on the unchanged head.
