@@ -116,3 +116,14 @@ Extend the existing visual adapter builder (`FirecrawlWork.jsx`, the `data-adapt
 4. **Conformance check for every UI PR:**
    - The PR carries screenshots of each changed screen beside the matching mockup tab (same role, same example where the data exists).
    - S3-Build (QA) compares them before S1-Build merges. A difference is either fixed or recorded here as an amendment by COORD-S1; it is never left silent.
+
+## Amendment 2 · 20 Dec 2026 (COORD-S1): decisions on S2-Build's conformance check (admin #3935)
+- **D1. Module tags and "new" markers:** built as drawn in mockup 1, now, on #2380.
+- **D2. "Enrich" wording:**
+  - Every pipeline use changes now on #2380 (for example "Enrichment queued", the "Layer 2 · Enrichment" badge).
+  - Three uses are kept, because they are names, not pipeline steps:
+    - the product tier "Enriched description";
+    - the outside product names "Apollo contact enrichment" and "Licensed enrichment".
+  - s2072's retired-word scan lists these three as its only allowed exceptions.
+- **D3.** The brand block stays in the top bar.
+- **D4.** The "Deterministic reader (fid-det)" health text comes from the server. S1-Build removes the retired check from the health read; S2-Build then builds mockup 6.

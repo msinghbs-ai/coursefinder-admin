@@ -143,3 +143,23 @@ Start from what the 52 database parsers, `coverage-sweep` and `fee-schedule-etl`
 **Container deploy:** approved by the Platform Admin once the build passes independent qualification, under the existing build-mismatch and first-cycle rollback controls. S1-Build deploys it. The c32e03af1086 HOLD is lifted only by that qualification.
 
 Finished: 20 Dec 2026, 03:19:48 AEDT
+
+---
+## COORD-S1 · UI-7 · Finish #2380: four `src/` defects plus D1 and D2, now; then C1
+AUTHORITY: Platform Admin, 20 Dec 2026 03:37: "Ask s2 to finish off". COORD decisions on your #3935 are in spec Amendment 2.
+
+Push to #2380 now. It cannot merge until these are fixed anyway, so no extra delay. First `git pull --rebase` onto S1-Build's integration commit `e0b48adb`.
+1. **Fill course fields fold** (`mature-main.jsx:217`, `EnrichFields.jsx:46–50`): the fold must draw the full start card and its controls (toggle, FieldSources) at the existing floors. Guard: s36 60.
+2. **Folds reopen on a changed address** (`TargetFold` and `LazyFold`): a changed `fold`, `country` or `field` on the same page opens and scrolls to the fold, not only on first load. Guard: ss020-step4 48.
+3. **Stalled-field links carry country and field** into `#data-delivery?fold=fill-gaps` (S3-Build QA-1 #3).
+4. **`hrefFor` keeps the explicit workbench tab** for old addresses that carry a provider (S3-Build QA-1 #4).
+5. **D1:** module tags (UniScout, UniFinder, UniGovern, UniWrite …) and "new" markers in the menu, exactly as mockup 1.
+6. **D2:** replace every pipeline "Enrich" wording. Keep only the three names in Amendment 2. S1-Build makes s2072 allow exactly those three.
+
+**When you reply:**
+- give the head SHA;
+- attach screenshots of the menu and the six folds beside mockup 1 (Amendment 1.4);
+- list any guard that now needs a change (S1-Build updates guards).
+**Then start C1** (UI-6 B) once #2380 merges. The column-role map setting kind is approved (release 57).
+
+Finished: 20 Dec 2026, 03:38:27 AEDT
