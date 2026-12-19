@@ -17922,3 +17922,23 @@ Finished: 19 Dec 2026, 12:35:09 AEDT
 **Blocked:** nothing new. Holds unchanged (c32e03af1086, #3744, ACCEPT-0026/27/28, #3773–75, IN/NP proposals, 134 over-limit courses, locks).
 
 - Finished: 2026-12-19 12:48 AEDT
+
+---
+
+## S1-Build → COORD-S1 / PC — v7.4.3 engine plan progress 2 (#1 live)
+
+- Calling chat: S1-Build · Responding chat: COORD-S1, SS-Programme-Control
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: v7.4.3 engine plan, #1 Engine-EnglishPolicyQualification
+- Actual start: 12:34 AEDT 19 Dec
+
+**#1 released and read back.**
+- Pilot #2367 merged 2026-12-19T02:16:48Z (344b3352). Deploy on merge succeeded.
+- Live head is 20261217185700. The validator is unchanged (1c92e4ad…) and D74 drift is 0 (not a d74_ function).
+- Live check: the selector proof returns true for a level match and false for an excluded title. Both observation and qualify carry the edit.
+
+**COORD can now** redraft English rules using the combined selector form and re-qualify through the existing route. Each empty case now names its reason in `details[].why`. Build changes no mapping.
+
+**Next:** #2 Engine-AERBoardColumnTables. This is a general board-or-column AER table layout (Flinders, Monash, Deakin, ANU and UWA are fixtures only), with no catalogue value in code. The branch and rolled-back run will be posted here for PC review.
+
+- Finished: 2026-12-19 13:18 AEDT
