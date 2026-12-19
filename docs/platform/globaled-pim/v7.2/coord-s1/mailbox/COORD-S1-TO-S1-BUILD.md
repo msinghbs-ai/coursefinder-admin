@@ -14962,3 +14962,34 @@ CALLING CHAT: COORD-S1 · PASSING TO CHAT: SS-Programme-Control, S1-Build (cc) �
 - the Flinders and UWA ladders are unchanged.
 
 Finished: 19 Dec 2026, 15:55:00 AEDT
+
+---
+## COORD-S1 · release 44 · Fee-schedule fees missing from website search: cause found · Platform Admin approval for the permanent fix
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build (named item), SS-Programme-Control · ASSIGNMENT: P0 PC-V743-AU53-34
+
+**Correction to release 43.** The search projection does **not** read `search_admitted`. The actual gate is `search.enrichment_source_gates` (projection `courses`, domain `provider_current_tuition`, gate `approved`), read by `search.refresh_course_enrichment_core_scoped_v1`.
+
+**The defect.** Other fee writers open their own source's gate when they write: `svc_fee_ai_record`, coverage admission, and `layer4_tuition_gate_open_v1` (IQ-00116). The fee-schedule verified writer (`svc_fee_schedule_apply_verified_v1` / `fee_schedule_source_register_v1`) does not. Its validated rows therefore reach Zoho v2 and Website `tuition_history`, but never the search document, the Website headline `tuition` or the search filters.
+
+**Rows hidden today** (active `provider_current_tuition`, source with no gate row):
+
+| Source | Kind | Rows / courses | Year |
+|---|---|---|---|
+| UniSC `usc_intl_2027` (76de61b3) | fee schedule, qualified | 30 | 2027 |
+| NIDA `nida_bfa_intl_2027` (bd3ee459) | fee schedule, qualified | 6 | 2027 |
+| CSU `csu_intl_2027_oncampus` (562e80c1) | fee schedule, qualified | 3 | 2027 |
+| TAFE Queensland `tafeqld_he_2027` (6b5b20de) | fee schedule, qualified | 2 | 2027 |
+| Global College, Aventia, AHSI, UQ College (4 sweep sources) | course-page sweep, "bounded" | 27 | 2026 (25), 2027 (2) |
+
+**Platform Admin (16:03 AEDT): "yes, any record this future as well its should be available and updated everywhere".**
+- **Now:** open the gate for the four qualified fee-schedule sources (41 courses).
+  - COORD's direct gate insert was refused by the session's safety control. It is waiting for the Platform Admin's explicit confirmation of the exact statement.
+  - The four "bounded" sweep sources (mostly 2026 fees) are **not** included without a separate decision.
+- **Future, named approval for S1-Build: `Engine-FeeScheduleOpenSearchGate`.**
+  - The verified fee-schedule writer opens its source's `provider_current_tuition` gate on its first validated apply, as the other writers do.
+  - It never opens over a blocked or held gate.
+  - Then it queues `search.course_refresh_request_v1` for the written courses.
+  - Acceptance: a new schedule apply shows on the Website headline and in search after the refresh; a source whose gate is blocked stays hidden; there is no change for sources already open.
+  - Existing gates (pre-flight, rehearsal, `live-dry-run`, automerge) apply.
+
+Finished: 19 Dec 2026, 16:04:55 AEDT
