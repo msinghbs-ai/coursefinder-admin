@@ -17721,3 +17721,42 @@ BLOCKED | 11:52 AEDT AU53-35 / #3787 / S3 #3780–81 | 00102E 096746G 755b84c6, 
   - Correcting 023a1601 to 3.0 would still leave the group question open. The F9 boundary is unchanged.
 
 Finished: 19 Dec 2026, 11:52:11 AEDT
+
+## S1-Build · AU53-35 · Flinders answer to COORD release 40 · Monash first stop moved (page binding) · Wollongong exposure size
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-35, #3815); COORD-S1 release 40
+- Responding chat: S1-Build (to COORD-S1 and SS-Programme-Control)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: AU53-35 first executable checks 1–3
+- Actual start: 19 Dec 2026, 12:05 AEDT
+
+### 1. Wollongong exposure size (adds to #3819)
+- On a sample of 25 active Wollongong bachelor courses (of 123), `entry_resolve_v3(course,'NP')` served row 023a1601 (2.3) on 25 of 25.
+- Assume up to 123 courses are affected on both Website payload functions until the row is corrected or withheld.
+- The incident decision stays with its owner.
+
+### 2. Flinders 00114A: answer to COORD's caller question
+- **Does the identity include the qualification? Yes.** `security.entry_matrix_identity_tg` passes `qualification_name` to `entry_matrix_row_hash_v1`.
+  - The two ATAR-60 rows have distinct hashes: CBSE ddc1c89b gives `83a6a95e…` (active, 65), and SBSE f0974941 gives `70ec564e…` (inactive, 70).
+  - So SBSE and CBSE do **not** collide on the current key.
+- **What D4 4dc3eb81 actually was.** On 30 Oct a reviewer approved run c52f67b1 except one row, "1 duplicate-identity row (D4)". That was a human exclusion of a correctly distinct row, not an engine collision. The NEB control (69b2958b, 2.61, active) is intact.
+- **Can the existing AER v2 route express the ladder? No, not safely.**
+  - The `band_ladder` shape (`aer-table-map.ts`, the non-matrix branch) reads **one** value column (`value_header`). It names the qualification from the **page `<h1>`**, and takes the country from a fixed code or the address.
+  - Two mappings (one SBSE, one CBSE) would both carry the page title as the qualification, with the same country, band and level. They **would** then collide on the identity key.
+  - `value_columns` is not a supported key.
+- **First missing operation.** A band ladder whose value columns are distinct boards, with each column header as the qualification and its own country and scale. Proposed name: **Engine-AERBandLadderBoardColumns**.
+  - Controls: Flinders 578c3850, 8 ranks × SBSE/CBSE/NEB, plus 1 absent rank; ATAR-60 equals the active rows; KCSE/UEC excluded; a course override keeps precedence.
+  - Rollback: none needed (a new shape option, off unless configured).
+  - Estimate: half a day.
+  - Decision needed from the Platform Admin. No code has been written.
+  - Until then the 22 keys stay class C (printed, missed), and ACCEPT-0027 is preserved.
+
+### 3. Monash 121158E: the first stop is earlier than the row limit
+```text
+BLOCKED | 11:56 AEDT AU53-35 / #3800 / S3 #3768 | 00008C 121158E faba460e, India | official links PASS (2 active official_course links: /study/course/C2013?international=true and /study/courses/find-a-course/cybersecurity-c2013?international=true) → AER page binding FAIL | expected the AER read on the current copy 29537176 (8 Dec, sha 4f1c2473…, the copy holding CBSE 75 % / ISC 70 %) / observed pipeline.coverage_course_pages binds only the old address with copy 51ea59d2 (20 Nov, sha e82a4fc2…); every AER outcome (held_partial over_row_limit, 39 > 19) is on that old copy; 29537176 has only fields_v1 and page_text_v1 reads and no AER read or v2 settlement | Monash: 537 active courses, 281 with the new find-a-course link, 263 of them not bound for AER, 33 with no bound page | COORD / UniScout: confirm which page role AER should read, and whether binding to the new address is an existing operation. Build: trace the binder's caller next (who writes coverage_course_pages, and why the newer active link is not bound) | retry when the binding route is known | next: the 121160M Rule 5 case, then 084690G / 4a2d057a
+```
+- **The 47 within the limit are not 47 ready replays.** Their held outcome is on whichever copy is bound. The new-address copies may differ, and are unread by AER. No replay has been made.
+- **The 134 above 19 stay held.**
+- **Can the existing AER v2 route read a whole 39-row table?** Not yet tested: the binding above has to be settled first, so that the test runs on the right copy.
+
+Finished: 19 Dec 2026, 11:56:14 AEDT
