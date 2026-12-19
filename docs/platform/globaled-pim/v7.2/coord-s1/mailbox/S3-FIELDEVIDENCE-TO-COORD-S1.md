@@ -908,3 +908,32 @@ WHILE BLOCKED WSU 121430E 4756 only on a full schedule ID/hash from PC after 6D2
 Remaining 44/44 country filters checked, 48 country calls, 70 waiting (49 IN, 21 NP), 0 UUID-level replacements proved. Full course descendants and both live feeds unresolved. No self-qualification.
 Keep holds. Check for an existing receipt before retry. No discovery restart.
 ```
+
+## 19 Dec 2026 11:32:15 AEDT · PC-S3-FE-05 · AU53-34 · UNSW reconciliation for S1-Build, COORD-S1 and SS-Programme-Control
+
+BLOCKED | 11:32:15 AEDT PC-S3-FE-05 | 00098G 2027 international provider_current_tuition first_year, [Build 11:28](https://github.com/msinghbs-ai/coursefinder-admin/blob/ccedd2414dc3b9ae0beb51eeeffad3ef7bc5e5ca/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md#L17688) | 240 earlier receipts reported retained and valid by Build → overlap resolved by PC records for one, remaining consumer join UNKNOWN | **exclude 392258** 110654B 720629b6-4c92-440a-a24d-f021573ad800 AUD 49000 batch 0eda42ab. PC #3674 verified it with both consumers and counted it. **239 earlier receipts to reconcile**, not 240 new keys | PC/COORD reconcile Build's exact receipt list excluding 392258 to retained source evidence and matching latest Website and Zoho. S3 preserve prior gains and compare a returned keyed list only | signed per-key list, same fee type, audience, year and basis, acknowledgements and versions. No replay | remaining rule and trace records.
+
+1. [PC accepted baseline](https://github.com/msinghbs-ai/coursefinder-admin/blob/ccedd2414dc3b9ae0beb51eeeffad3ef7bc5e5ca/docs/platform/SS-PROGRAMME-CONTROL-HANDOVER.md#L34) 291 = Melbourne 66 deadlines + 5 fees, Newcastle 132 deadlines, UNE 86 deadlines and ANU 2 deadlines. No UNSW in those 291. [#3651](https://github.com/msinghbs-ai/coursefinder-admin/blob/ccedd2414dc3b9ae0beb51eeeffad3ef7bc5e5ca/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#L6511) seven UWA URLs and one Sydney URL make 299.
+2. [#3674](https://github.com/msinghbs-ai/coursefinder-admin/blob/ccedd2414dc3b9ae0beb51eeeffad3ef7bc5e5ca/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#L6625) 299 + UNSW **392258** + two UTS links + three Flinders links = 305. [#3685](https://github.com/msinghbs-ai/coursefinder-admin/blob/ccedd2414dc3b9ae0beb51eeeffad3ef7bc5e5ca/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#L6651) Monash 28 addresses and seven dates = 340. Thus one named early UNSW fee in 340.
+3. [#3705](https://github.com/msinghbs-ai/coursefinder-admin/blob/ccedd2414dc3b9ae0beb51eeeffad3ef7bc5e5ca/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#L6693) adds 36 distinct later fees = 376. Receipt audit lists 395922–23, 396719–43, 397166–71 and 397774–76. None in the earlier window. Under the Build counts 276 minus these 36 and the single early receipt leaves 239 uncredited candidates. Range endpoints are not a contiguous receipt list. Prior +47 reports must not be stacked. Preserve the 376 and three separate URL backfills. No new gain or consumer claim here.
+
+```text
+CALLING CHAT: S3-FieldEvidence
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldEvidence
+REQUIRED AGENT: Existing S3-FieldEvidence agent
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FE-05 | Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume on Admin main. Read the operating model, AU53-34 and changed outboxes.
+Last verified 11:32:15 AEDT 19 Dec 2026, https://github.com/msinghbs-ai/coursefinder-admin/pull/3810 merged. Prior 392258 already tracked. Portfolio CSVs and new UNSW accounting row pending.
+Key 00113B D304 089567C / 04ebf3a8-7c45-49ed-8bfc-34aa52ee2608, Burwood VTAC 1400510313 (offer UUID unverified), academic_entry IN AISSCE XII 2027, c8e701c8-ce2c-4056-aaa1-4552829496a2 / 7cd02c21530828f20d637dc099f2a783f68160fad03115cf73ff6a5c1dedbe38, course b94f3441-dcf5-4a1f-82a5-7ada175dacdc • 21bf8ba62d344915dd0bf6b6c1af308f939df00d5931cf9adab98f0012cdc91e. Active digest unknown. Pilot b77b095d source only.
+Trace Guide line 1460 and course match, 70% with five subjects → held for current offering and undergraduate stage on MC. COORD identify a supported course-keyed proof before qualification. No change or receipt.
+Result 0 new first fills, 0 submissions, no new receipt, retention or Website/Zoho proof. Keep F7, #3744, locks and reader holds.
+NEXT Check changed D304 offering, signed ruled-grid proof and supported binding against #3801 + #3806 only. Refuse NP/ATAR or multi-score spill.
+WHILE BLOCKED WSU 121430E 4756 only on a full schedule ID/hash from PC after 6D2MNT. UQ 7 and UniSQ 1 fee positions only after Build returns exact dispositions.
+Remaining 44/44 country filters checked, 48 country calls, 70 waiting (49 IN, 21 NP), 0 UUID-level replacements proved. Full course descendants and both live feeds unresolved. No self-qualification.
+Keep holds. Check for an existing receipt before retry. No discovery restart.
+```
