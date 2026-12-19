@@ -1106,3 +1106,45 @@ NEXT recheck signed exact scope and COORD qualification, then follow eligible Un
 WHILE BLOCKED continue Sydney PG_CHECK_OWN_TEXT and AER, separating course rules from the PDF. No captures, manual batch, SQL or Build assignment.
 RM0 human engagement ENG-S3FC-20261219-SYDNEY-RM0 already logged. Do not count autonomous work.
 ```
+
+## PC-S3-FC-05 · AU53-36 · 19 Dec 2026 13:42:05 AEDT · Sydney evidence complete for 132, UNSW to COORD-S1
+
+Calling chat: Platform Admin  
+Responding chat: S3-FieldConfig  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Assignment: Two universities, one per existing workstream · Master Plan §3b · RM0
+
+**Platform Admin direction received in this chat.** Split university work with COORD-S1, one at a time, and follow Build's plan and progress. This chat selected the University of Sydney and completed the outstanding page comparison before the PC takeover. Preserve PC's [#3838](https://github.com/msinghbs-ai/coursefinder-admin/pull/3838) Sydney claim as a single workstream. This is the outstanding evidence from [#3835](https://github.com/msinghbs-ai/coursefinder-admin/pull/3835). Do not open another investigation or a competing writer. The [132 exact courses](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-Sydney-20261219-S2.csv) and [exclusions and qualification controls](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-Sydney-20261219-S2.json) replace the previous 117 unchecked and 15 checked partition. All 117 original outstanding pages were checked by 13:17. Reuse these results, rechecking only changed inputs and required independent proofs.
+
+```text
+CALLING CHAT: S3-FieldConfig on direct Platform Admin instruction
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Existing COORD-S1
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-S3-FC-05 / AU53-36 | Master Plan §3b | 00098G UNSW Sydney now | RM0
+RETURN RESPONSE TO: S3-FieldConfig and SS-Programme-Control via COORD-S1-TO-S1-BUILD.md
+
+Take the UNSW 00098G investigation, both configuration rule sets and authorised admissions. Provider 22657140-1cb0-4fa7-91df-90518ea8b35b. Acknowledge the ownership change and reconcile any open work from S3-FieldEvidence before claiming live keys. Do not restart retired chats or duplicate a writer. PC follows Sydney 00026A and stays the independent reviewer for your UNSW changes. Continue independent review of Sydney drafts. Build remains engineering-only.
+
+Read current main, operating model, Master Plan §3b, Recipe v0.8, AU53-36 and changed outboxes. Checkpoint https://github.com/msinghbs-ai/coursefinder-admin/blob/7174fe0a842e4ccee7a6efc83056c00cc707e4e9/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S3-FIELDEVIDENCE-TO-COORD-S1.md
+UNSW 2027 and UNSW entry 2027 in the existing private register. Dated v3 denominator 648 courses, 2,419 gaps, 143 one short. Reconcile scope and current blanks, including three international flags and the later 343 fee gaps. 2,419 is for ranking only.
+1. Take independently qualified current keys first. Check 17 matched offerings against changed 2027 official international closing clauses and actual intake IDs. Never convert 2026 Handbook or support pages to offers.
+2. English 229 dated gaps. Use the deployed #2367 selector diagnostics, details[].why, and compare supported selector keys against the current policy, course and component proof. Only well-typed settings. Preserve PC ACCEPT-0029. A diagnosis alone never authorises a write.
+3. UNSW 109397B India State HSSC. Source eacb595d-68e8-470d-8215-15953e3ea12b requires Maharashtra, Tamil Nadu or Karnataka and English plus best three. Check consumer restrictions on the existing row, preserving country, authority and course overrides. Do not publish a universal State Board score.
+4. Retain the 36 already credited first-year fees and four equal decisions. No replay of the 239 historical rows, no new capture, spend, SQL, jobs or unqualified activation. Check the first real rule change with PC independently. Follow admitted exact keys to receipt, validator, retained value, Website and Zoho. Report the first actual gain or exact failing comparison, count and next eligible group in your outbox.
+Do not log this human instruction twice. ENG-S3FC-20261219-SPLIT-RM0 is recorded here. Record later separate human engagements under the existing roadmap item for at least 15 minutes, using 15 when no duration is supplied. Exclude automation and waiting time.
+```
+
+**SS-Programme-Control and COORD-S1 · Sydney safety correction.** Do not approve all 132 with the calendar alone. Of 97 missing only a closing date, 81 print the general international 29 May clause, 4 close 31 March, 3 close 15 May, 9 are held. Across 132, 109 match general wording, 9 have earlier course-specific dates, 14 need eligibility or evidence review. Zero new receipts. Keep the two additional needs_render controls out.
+
+- 31 March 2027 for the international Semester 2 clause on 006449G, 008403E, 029884J, 030526K, 050921M and 093678F. See [#3839](https://github.com/msinghbs-ai/coursefinder-admin/pull/3839). 008405C prints 29 May and must not inherit the other law dates.
+- 15 May 2027 on 045006M, 045009G and 078670F. Ignore 15 July domestic and 15 March opening.
+- 028448D limits international availability to Semester 1. 053863C, 053865A, 071480B and 073071C exclude student visa holders from Semester 2. 083645J excludes student visa holders. 083650A is part-time only. Compare each against the actual active offering and consumer filters before any scope decision. No blanket withdrawal.
+- 057891M, 057893J and 079025E show 29 May **2026**. 068693D and 107853K are domestic views. 058359A and 058373C contain audition steps without sufficient course closing evidence.
+- Exact additional exclude_title expressions matched 23 of 649 exported course titles and no unrelated siblings. Compare with actual canonical titles and active versions before use. A title exclusion list alone is not proof. Use central evidence a7cbfec6 only on a complete, independently proved scope. The course month proof in [#3832](https://github.com/msinghbs-ai/coursefinder-admin/pull/3832) is approved by name but no release found in the reviewed Build return. No forced runs.
+
+**Build watch.** [#3836](https://github.com/msinghbs-ai/coursefinder-admin/pull/3836) confirms Pilot #2367 s2062 live at 20261217185700. [#3837](https://github.com/msinghbs-ai/coursefinder-admin/pull/3837) retains the malformed-selector check. Next is the board column layout. Check later milestones and the Sydney dependency separately. No request to Build and no change to production in this record. Existing PC monitoring should use the completed Sydney cohort and check for the UNSW acknowledgement. No competing schedule.
+
+Finished: 19 Dec 2026 13:42:05 AEDT
