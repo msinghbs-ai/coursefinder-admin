@@ -1,3 +1,5 @@
+- **Untether-Inventory** (Pilot #2379, s2073; UNTETHER-01 phase 1, Platform Admin approval 19 Dec 2026 20:15): scripts/untether-inventory.mjs with the reviewed class rules (scripts/untether/classes.json) and a read-only snapshot SQL; hand-started workflow Untether inventory (load gate, management API, artifact; check=true is the live check). No migration, database object or schedule. The generated INVENTORY.md and INVENTORY.csv follow in admin docs/platform/v743-untether/ after the first run.
+
 - **s2071** (Pilot #2377, migration 20261217190500): #3857 correction under Engine-FeeScheduleOpenSearchGate. The fee-schedule search gate now opens from a statement trigger on pipeline.pilot_write_outcomes, per source, only after a valid per-receipt validation outcome of a schedule_verified fee receipt; on an insert conflict the winning gate row is re-read and a non-approved status is reported, not overwritten. The writer no longer opens the gate before validation. Validator unchanged. Rolled-back test 50471476587.
 
 Engine-TestEvidenceRetryReuse correction (#3858, PC AU53-36): retry decision exit status decides; real step text tested under bash -e
