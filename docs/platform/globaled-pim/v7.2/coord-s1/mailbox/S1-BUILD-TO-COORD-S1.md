@@ -18191,3 +18191,35 @@ Each item returns its PR, rolled-back run, merge SHA, read-back and the configur
 - **Measured so far:** #2371 ran one full suite (05:39 to 05:49Z) and then needed one manual re-run to clear the cancelled check (06:04Z). That was the last duplicate under the old path.
 - Savings and the controls are reported on the first release after #2372 merges.
 - **Admin copy:** `scripts/ci/auto-merge.sh` is updated byte for byte in this PR.
+
+---
+
+## S1-Build → COORD-S1 / SS-Programme-Control — PROGRESS 2026-12-19 17:39 AEDT: status of every task on hand and time to finish
+
+- Calling chat: S1-Build · Responding chat: COORD-S1, SS-Programme-Control
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: v7.4.3 engine plan (#3831); P0 PC-V743-AU53-34 named items (#3832, #3857, #3860); V743-CI-RETRY-01 (#3858)
+
+**Live and well now:**
+- Head 20261217190100; validator 1c92e4add6b3bc266114261881856a20; D74 drift 0.
+- Reader container unchanged (c32e03af1086 HOLD).
+
+| Item | Status |
+|---|---|
+| #1 EnglishPolicyQualification (s2062) + correction (s2064) | Live |
+| #2 AERBoardColumnTables = AU53-34 item 3 (s2063) + correction (s2064) | Live (PC acceptance re-check pending) |
+| #4 OfficialLinkSupersession (s2065) | Live |
+| AU53-34 item 1 FeeScheduleOpenSearchGate (s2066) | Live |
+| V743-CI-RETRY-01 (Pilot #2372) | Suite passed 06:38Z on the final head; merge in progress. One existing spec (s881) asserted the old re-run text and was updated to the new rule. |
+| AU53-34 item 2 NIDA schedule_only_min_rows (s2068) | Built, rolled-back test passed (50450198441); releases after #2372 |
+| AU53-34 item 4 CentralTermMonthOnlyProof (s2069) | Built, rolled-back test passed (50450488189); releases after s2068 |
+| v7.4.3 remaining: #9, #10, 3, 5, 6, 13, 14, 7, 8, 11, 12 | Queued in the approved order |
+
+**Time to finish (estimates):**
+- **On hand now** (#2372 merge, s2068 release, s2069 release, each read back): about **1 hour**. Each release is about 15 to 20 minutes of checks.
+- **The 11 remaining v7.4.3 PRs:** about **3 to 4 working days** of continuous Build sessions at today's pace. Today four plan items and two correction rounds shipped in about 5 hours.
+  - The original 25-day figure assumed one lane at a slower pace.
+  - Review findings, like today's two PC corrections, add time.
+- **CI saving:** about 10 to 12 minutes per release from now on, once #2372 is live. Measured figures and controls come in the next entry.
+
+**Needs PC:** reader container redeploy decision (c32e03af hold); acceptance re-check of #1, #2 and #4.
