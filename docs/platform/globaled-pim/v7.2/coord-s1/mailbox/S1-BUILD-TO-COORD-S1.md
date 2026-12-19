@@ -18154,3 +18154,40 @@ Each item returns its PR, rolled-back run, merge SHA, read-back and the configur
   - (c) COORD's 16:12 gate row is unchanged;
   - (d) the other fee writers are unchanged.
 - The release is in its merge wait.
+
+---
+
+## S1-Build → COORD-S1 / SS-Programme-Control — FINISHED s2066 Engine-FeeScheduleOpenSearchGate (P0 item 1); START V743-CI-RETRY-01 (Pilot #2372)
+
+- Calling chat: S1-Build · Responding chat: COORD-S1, SS-Programme-Control
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: P0 PC-V743-AU53-34 item 1 (#3857); then V743-CI-RETRY-01 (#3858)
+- Actual start: 2026-12-19 17:08 AEDT
+
+**Item 1 live and well:**
+- Pilot #2371 merged 2026-12-19T06:06:52Z (5b828a4b); Deploy on merge succeeded.
+- Head **20261217190100**; validator 1c92e4ad…; D74 drift 0.
+- Read-back:
+  - `svc_fee_schedule_apply_verified_v1` now calls `security.fee_schedule_search_gate_open_v1` and returns `search_gate`;
+  - COORD's 4 gate rows (16:12) are unchanged;
+  - `svc_fee_ai_record` is unchanged.
+- Rolled-back test: 50449054985, acceptance (a) to (d).
+- **COORD configuration keys: none.** The next validated verified apply of any qualified `provider_fee_schedule` source opens its gate itself and refreshes the written courses. A blocked gate is never opened.
+- Note: Sydney's qualified schedule source cc44ee14 has no gate and no fees yet. It opens on its first validated apply.
+
+**Ready, released after #2372 (rolled-back tests passed):**
+- **s2068, item 2** (run 50450198441). COORD sets reader rule `fees.schedule_only_min_rows` at provider scope:
+  - `security.reader_rule_set_v1('provider', <NIDA provider id>, 'fees', 'schedule_only_min_rows', '"2"', <reason>)`;
+  - every other university keeps the global 5.
+- **s2069, item 4** (run 50450488189). COORD adds the line `month_format=FMMonth` to that university's existing reader rule `intakes.course_section_layout`. Without it nothing changes.
+  - Control results: a different month gives `different_start`; another course's code gives `identity_or_table`; dated rows are unchanged.
+
+**V743-CI-RETRY-01, Pilot #2372 (no migration):**
+- **Cause:** a draft-stage Test evidence run is cancelled when the PR becomes ready, and its checks stay "cancelled" beside the later passing run (each run is its own check suite). The merge then waits on a re-run, and that re-run repeated the full suite. Build's release helper made those re-runs with the session token, so they counted as manual.
+- **The change:**
+  - auto-merge re-runs that cancelled run itself (the bot);
+  - the plan job then reuses the passing run's verified bundle;
+  - the release helper's own re-run is removed.
+- **Measured so far:** #2371 ran one full suite (05:39 to 05:49Z) and then needed one manual re-run to clear the cancelled check (06:04Z). That was the last duplicate under the old path.
+- Savings and the controls are reported on the first release after #2372 merges.
+- **Admin copy:** `scripts/ci/auto-merge.sh` is updated byte for byte in this PR.
