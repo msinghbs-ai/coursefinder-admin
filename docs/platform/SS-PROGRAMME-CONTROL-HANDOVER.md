@@ -39,6 +39,11 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-AU53-36 · 19 Dec 2026 18:16 AEDT · s2068 installed; actual CI retry measured
+
+[PC decision](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-au53-36--19-dec-2026-1816-aedt--nida-minimum-deployment-and-measured-ci-reuse). Pilot main fa83bff6dd76; management migration 20261217190200 installed. #2373 source isolation checked, NIDA-only rule 2 / global 5; COORD to qualify exact two MFA rows through existing route, publication still subject #3871. #2372 merged; actual bot retry 50455565462 attempt 2 allowed exact passing full run 50455598282; 221 vs 511 sec, 290 sec shorter. Positive independently verified, general refusal control remains HOLD (actual shell bash -e; retry-check pipe unchanged). No rerun of prior negative. Build update 17:39 within cadence; s2069 next, not merged/installed. Prior #1/#2/#4/reader holds unchanged; no new first fills or container/DB gain evidenced. AU53-36/23 exclusions and COORD relay unchanged. No SQL/register/live mutation. Next existing :16.
+
+
 ### PC-V743-AU53-36 · 19 Dec 2026 17:16 AEDT · s2065/s2066 installed; first-publication and CI retry acceptance gates
 
 [PC decision](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-au53-36--19-dec-2026-1716-aedt--s2065s2066-deployment-and-retry-acceptance). Pilot main 5b828a4b97c0, management migration readback 20261217190100 (s2066) and 20261217190000 (s2065). #2370 unchanged exact migration vs prior #3862 failure; held affected seed/drain. #2371 source gate opens after receipt construction but before separate receipt validation; real first-apply/consumer acceptance held for newly auto-opened schedules. #2372 exact head 2024a95f: shell pipeline can discard retry refusal; fix in existing named scope before reuse. Build next s2068 NIDA two-row threshold, s2069 Sydney month-only then remaining approved order; rehearsal only. Prior valid board-column/English evidence retained; #3854 controls held. COORD release45 unchanged, AU53-36/23 exclusions unchanged, no repeat relay/re-read/submission. No new first fills, reader execution or comparable DB measure established. Continue existing #3853/#3841 exact key work; no SQL/settings/production writes or register mutation by PC. Next existing :16.
