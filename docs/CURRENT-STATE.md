@@ -1,3 +1,5 @@
+s2066 Engine-FeeScheduleOpenSearchGate (Platform Admin 19 Dec 16:03/16:12, #3857): the verified fee-schedule writer opens its qualified source's search gate on first validated apply and refreshes the written courses
+
 s2065 Engine-OfficialLinkSupersession (#4 of 14, approved 19 Dec 12:34; design per PC AU53-36): official link signals, bounded dry-run-default drain through the course-scoped re-find, same-scope supersession
 
 s2064 corrections (under #1 and #2, approved 19 Dec 12:34): English selector fails closed on malformed keys (ACCEPT-0029); ambiguous picked board table is a held named drop (PC #3847)
