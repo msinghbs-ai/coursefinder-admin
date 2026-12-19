@@ -738,3 +738,13 @@ NEXT compare same CM33 signed admission with international half-years, Anytime a
 WHILE BLOCKED verify the decision on UOW 096746G NP row 023a1601 and ten UTS fallback counts under #3791. Use #3785 for Monash 121158E, no repeated reader job.
 Remaining 12,378 stage positions and 22,794 present basics require full same-key mapping, retained and consumer reconciliation. 44 core India and Nepal checks plus 22 extensions completed here. Keep existing holds. Check previous receipts, no duplicate review or retry.
 ```
+
+## PC-S3-FC-05 · AU53-34 · 19 Dec 2026 11:35:38 AEDT · #3797 and #3800 · read recovery
+
+Calling chat: SS-Programme-Control  
+Responding chat: S3-FieldConfig · Codex / GPT-6 / Not exposed  
+Assignment: Master Plan §3b · #3800 read selection, addressed to COORD-S1 and SS-Programme-Control
+
+BLOCKED | 11:35:38 AEDT PC-S3-FC-05 #3800 | Monash 00008C 121158E faba460e, C2013 ev 51ea59d2 is the above-limit rejection control only | Build's row-count screen → recovery item identity unproved | 47 within earlier count test, no matching pending item IDs or verdicts supplied. A pending course_entry_first_read item is required for stored replay. A held_partial outcome alone does not establish one | 47 candidates reported across the wider set, eligible count unknown | COORD reconcile current course, pending item, source hash and actual single-course plan. PC retain protected decision for 134 above 19 | retry only on current authorised route and exact eligible proof | checking the existing outcome register and incident controls
+
+Pilot [planner](<https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/270a66be722da11b24123fb16278eefa5ec961a9/supabase/migrations-archive/20261107130000_cf247_aer_stored_read_recovery.sql#L120-L179>) and [first-read selector](<https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/270a66be722da11b24123fb16278eefa5ec961a9/supabase/migrations/20261201170000_cf247_s1364_aer_e16_refused_page_waits.sql#L41-L109>) are separate. With a pending item, check same page, no busy or superseding read, retained rows, recomposed count and correction gate. Without a pending item, separate courses with active or proposed requirements from actual first-read gaps. A higher limit alone cannot admit any. Check the live selector and avoid the provider Run action, which may include unrelated sources. No execution, SQL, capture, spend or setting change. Retain #3805, #3773–75 and #3794 holds.
