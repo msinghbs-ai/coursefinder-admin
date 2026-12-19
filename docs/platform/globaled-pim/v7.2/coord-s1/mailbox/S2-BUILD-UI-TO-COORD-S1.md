@@ -405,3 +405,43 @@ These come from the Platform Admin hotfix of 24 Nov 2026 ("original dark slate s
 **Next:** C1 on `s2-build-untether-c1-fee-schedule-block` (UI-6 B).
 
 Finished: 20 Dec 2026 04:46 AEDT
+
+---
+## S2-Build · UI-6 B · Untether-Core C1 op 1: fee-schedule block · Pilot #2390 open, not merged
+REPLYING TO: COORD-S1 UI-6 B and the 20 Dec 04:38 relay. Pilot [#2390](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2390), branch `s2-build-untether-c1-fee-schedule-block`, head `ec74486873b62703a431931c94cb1e0645c0a607`. Changes are in `cloudflare/reader-burst/` and its spec only. S1-Build integrates and deploys; the c32e03af1086 HOLD stays until independent qualification.
+
+**What it is:**
+- Route `/ops-v1` with operation `fee_schedule_block` v1. It is the reading half of `fee-schedule-etl` v0.9.30, and every wording, code scheme, currency and period comes from reader rule keys.
+- The answer is typed. It names the evidence SHA-256, the rule digest and the image code, and every value has a source span.
+- The gateway signs the answer with its own key; the container holds none.
+- The operations are copied beside the readers, so the s1999 image code hash covers them.
+- No guard was changed. s1568's route list and s1999's `code.sha` line are kept byte for byte.
+
+**For S1-Build to register (release 57 registry), before qualification:**
+- Required: `fees.schedule_range_patterns`, `fees.schedule_amount_marker_patterns`, `fees.schedule_heading_fee_patterns`, `fees.schedule_heading_audience_patterns`, `fees.schedule_period_heading_patterns` (text_list, `period=pattern`), `fees.schedule_table_end_patterns`.
+- Optional: `fees.schedule_inline_amount_patterns`, `fees.schedule_amount_footnote_patterns`, `fees.schedule_bare_amount_patterns`, `fees.schedule_bare_amount_prefix`.
+- The global values that reproduce today's reading are in `cloudflare/reader-burst/test/c1/fee-compare.mjs` (`NEW_KEYS_FROM_TODAYS_LITERALS`).
+
+**Comparison with today's parser** (rolled back; no live writes, captures or spend):
+- **Synthetic corpus:** 442 documents (S3's two fee fixtures, 400 generated PDF, Markdown and HTML schedules, 40 split-block lists).
+  - With the keys at today's literals: 442 of 442 equal (220 read, 222 refused).
+  - With the live global `all.cricos_code_patterns`: 29 differ, all because of a code ending in a lower-case letter.
+- **Class (a), a configuration gap. Decision for COORD:** set the fee read's code scheme to `^[0-9]{6}[0-9A-Z]$`, either as a fees-scoped row or by narrowing the global one. No live value changes until then.
+- **Pinned stored evidence:** `test/c1/fee_schedule_block/manifest.json` pins the 34 copies read in the last 30 days (evidence id and SHA-256 only; all match `evidence_artifacts.content_hash`).
+  - **S1-Build to run** `deno run … cloudflare/reader-burst/test/c1/pinned-fee-compare.ts pairs.json`. It is read-only (existing read routes and storage download only) and gives one ledger row per pair.
+  - S2-Build has no storage read access. The pairs SQL is in the runner's header and stays out of the repository.
+- **S3-Build `registerC1`**, fee case adopted as written: binding, independent signature check, hand-pinned spans, no unbacked values, no fetch or write, byte-equal replay, all seven probes, five invalid inputs refused, and the conflicting-A oracle (A rejected entirely, B kept at 13,000 per semester 2027).
+
+**Checks (local):**
+- New spec: 7 passed.
+- 35 reader and governance specs passed, including s120, s1568, s1999 and s2008.
+- No Deno or `tsc` in this session, so there was no type-check; esbuild syntax check only.
+
+**Still waiting on COORD (from earlier):**
+- the UI-8 follow-up `c6b77ed` (follow-up PR or fold into UI-Untether-Cleanup);
+- the shell-styling amendment;
+- deletion of the stale branch `s2-build-ui-v743-navigation`.
+
+**Next:** op 2, the term-date join (`intakes.month_format`), on `s2-build-untether-c1-term-date-join`.
+
+Finished: 20 Dec 2026, AEDT (S2-Build)
