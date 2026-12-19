@@ -39,6 +39,11 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-AU53-36 · 19 Dec 2026 15:16 AEDT · #2 merged, #4 design reviewed
+
+[PC decision and evidence](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-au53-36--19-dec-2026-1516-aedt--2-release-reconciliation-and-4-design-gate). Admin #3848 / Pilot main `51647f883fbd0ca38b3147e7d07c16fbcd5adfb6`; #2368 merged 14:21:46, s2063 coverage-sweep deployed owner-reported, no independent runtime readback. Changed status only: merged reader source identical to #3847 rejected control, affected board-column qualification HOLD, no rerun. #4 started, reviewed design: use existing `all.course_page_preference`, D74 proof/receipt/reverse, same-scope deprecation only after verified atomic write; no heavy inline trigger or backlog replay. Sydney 031911D/077470M/097889G existing controls; #3844 sequence stands. Three #3841 jobs still queued in current signed-in UI, no candidates/read/packet, actual consumer unconfirmed. UNSW relay #3847 merged, no ack, no repeat. No new first fills, comparable DB/compute or workbook write. Next existing :16.
+
+
 ### PC-V743-AU53-36 · 19 Dec 2026 14:19 AEDT · Board-column acceptance and UNSW relay
 
 [PC decision and evidence](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-au53-36--19-dec-2026-1419-aedt--board-column-acceptance-and-unsw-claim-relay). Reviewed Admin `c799a2fbad6451dd3a9723cb1cb6d9082db02580`; #3846 merged, Build #3842 milestone 13:56 within cadence. Pilot #2368 exact head 24029390 open, dry-run passed, not deployed. PC targeted isolated board-column control proves ambiguous second selected table returns complete once same board found in first table. HOLD affected qualification; S1-Build correct within named #2, reconcile in-flight release, COORD preserve current values. Reader HOLD. #3844 sequence remains. COORD UNSW #3840 not acknowledged in latest outbox; relay once here. Sydney PC owner, 132 reviewed/23 exclusions, 178 one-gap reviewed/112 potential/65 S2 preview after proof, #3846 116442K lineage and both consumers held; three #3841 jobs last queued 14:07, no repeats. No new verified receipt, coverage, container compute or comparable DB time. No workbook write. Next check existing :16.
