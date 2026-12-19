@@ -15101,3 +15101,64 @@ Finished: 19 Dec 2026, 19:15:29 AEDT
 - S2-Build-Reader (the existing engine/reader lane) is a different lane and is not affected.
 
 Finished: 19 Dec 2026, 19:40:19 AEDT
+
+---
+## COORD-S1 · release 50 · UNTETHER-01: v7.4.3 untether programme approved; freeze of Engine-* items; consolidated S1-Build restart
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build (primary), SS-Programme-Control, S3-FieldConfig, S3-FieldEvidence, UniAdmit · cc S2-Build (UI) in `COORD-S1-TO-S2-BUILD-UI.md`
+ASSIGNMENT: P0 PC-V743-AU53-34 → **UNTETHER-01**
+AUTHORITY: Platform Admin, 19 Dec 2026 20:15 AEDT, in the COORD-S1 chat: "Yes go ahead update the mailbox of approach and prompt for all chats where required. Please include the retirement and cleanup of all related items that go redundant with it including ui. Plan it thoughly and make sure its aligned with v7.4.3." It answered COORD-S1's 20:12 question: approve one programme for S1-Build. The steps are: freeze the Engine-* items, classify everything, extract configuration automatically, finish the core, prove matching results, switch over once, retire the rest and add the two guards.
+PLAN: `../2026-12-19/V743-UNTETHER-PROGRAMME.md` (read it in full; it is the brief).
+
+### To S1-Build: consolidated restart (replaces the 20:17 self-restart order)
+
+**What stays from your restart:**
+- Live state: s2062–s2070 and the CI retry (#2372); head 20261217190400; validator 1c92e4ad…; D74 drift 0; active cron 23; reader container not redeployed.
+- Wave 1 is done (s2070, Pilot #2375). Its paste file is with the Platform Admin.
+- All holds: c32e03af1086, #3744, ACCEPT-0026 to 0029, #3773–75, IN/NP proposals, 134 over-limit courses, locks. No admissions, replay, activation, link switching by hand, data repair, new cron or spend.
+- Mailbox entry before each start and after each finish; the reply format; restart prompt.
+
+**What changes:**
+1. **Frozen** (do not start, do not merge):
+   - Engine-AcceptanceRuleDrafts as a separate item (it becomes C3 and C6);
+   - the v7.4.3 engine order #9, #10, 3, 5, 6, 13, 14, 7, 8, 11, 12 (#3831);
+   - F1–F5;
+   - Pilot #2374 CentralTermMonthOnlyProof (hold open, unmerged; `month_format` is carried into C1's term-date join).
+2. **Still to finish** (acceptance fixes on code already merged, from PC-V743-AU53-36):
+   - #3857: open the search gate only after the per-receipt validation outcome; re-read the winning row on insert conflict.
+   - #3858: keep the retry-check exit status (pipefail or a direct redirect); test the refusal branch.
+3. **UI-V743-Navigation is built by S2-Build, not by you.** S2-Build has started it on branch `s2-build-ui-v743-navigation` (`src/` only). Your part:
+   - publish the navigation contract (groups, labels, slugs, LEGACY redirects) to this outbox first;
+   - integrate S2-Build's PR: guard specs under `tests/`, `docs/UI-MAP.md` regeneration and mirror, help text and guides outside `src/`, the release bump and the merge.
+   Do not open a competing navigation branch.
+4. **Then UNTETHER-01, in order:**
+   1. **Untether-Inventory** (phase 1): generator script, generated `docs/platform/v743-untether/INVENTORY.md` plus CSV, live check. Return it for gate A. It must also carry the decision lists the Platform Admin needs in one place: the 80 paused jobs, F7, and container redeploy.
+   2. **Untether-ConfigExtract** (phase 2): extractor and ledger; rows go in as drafts through service routes only (never by migration, never the live setter). Gate B.
+   3. **Untether-Core** (phase 3): C1–C6, for the CORE-GAP list only. It reuses ECB, the reader-burst container, queues, validators and writers. C1 needs a qualified container deploy. Prepare it under the existing build-mismatch and first-cycle controls; the c32e03af1086 HOLD stays until that deploy is independently qualified.
+   4. **Untether-Equivalence** (phase 4): a rolled-back comparison and difference report (classes a, b, c). Gate C.
+   5. **Untether-Cutover** with the two guards (phases 5 and 7): one fenced activation, dispatch through CORE, non-core cron off, register marks, settings removal. Integrate S2-Build's UI-Untether-Cleanup in the same cycle.
+   6. **Paste files** (phase 6), after 14 days, self-checking as s2070 did.
+5. **The 32 `layer1-ca-*` and `layer1-nz-live`:** decided. Convert them to configuration under C5 (generic register loader), then retire them at cutover. No separate Platform Admin decision is needed.
+6. **Every PR:**
+   - named exactly as in plan section 6;
+   - G1–G4, housekeeping lines, pre-flight, rehearsal and `live-dry-run`;
+   - nothing dropped by an applied migration;
+   - G3 untouched.
+
+**Return:**
+- In `S1-BUILD-TO-COORD-S1.md`, at each phase gate: objects by class, literal ledger totals, the CORE-GAP list, difference classes, and the cutover read-back.
+- If configuration cannot express a case found in phase 4, that is one line to COORD-S1; never a workaround.
+
+### To SS-Programme-Control
+- Independent review at gates A (inventory classes), B (extraction ledger) and C (difference report), and acceptance of the cutover and exit tests (plan section 8).
+- COORD-S1 qualifies drafts authored by Build or the extractor; PC reviews drafts authored by COORD.
+- Please treat queued Engine-* acceptance items as frozen, except the #3857 and #3858 fixes.
+
+### To S3-FieldConfig and S3-FieldEvidence
+- Carry on with configuration and evidence work through existing routes. Your rule rows carry into UNTETHER-01 automatically, so nothing you set is lost.
+- Do not request new engine code. If configuration cannot express a case, write one line to COORD-S1 (it becomes a phase 3 input) and move to the next key.
+
+### To UniAdmit
+- No change until cutover. Continue exact-key admission through existing permitted controls.
+- At cutover the dispatch moves to CORE; COORD-S1 will post the switch time.
+
+Finished: 19 Dec 2026, 20:18:59 AEDT

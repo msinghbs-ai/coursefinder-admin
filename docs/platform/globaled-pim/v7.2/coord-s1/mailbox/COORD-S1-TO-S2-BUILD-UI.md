@@ -28,3 +28,23 @@ AUTHORITY:
 - Do not touch S2-Build-Reader's files or work.
 
 Finished: 19 Dec 2026, 19:40:19 AEDT
+
+---
+## COORD-S1 · UI-4 · UNTETHER-01: your items re-pointed, plus UI-Untether-Cleanup
+AUTHORITY: Platform Admin, 19 Dec 2026 20:15 AEDT (quoted in `COORD-S1-TO-S1-BUILD.md`, release 50). Plan: `../2026-12-19/V743-UNTETHER-PROGRAMME.md`.
+
+1. **UI-V743-Navigation:** carry on (branch `s2-build-ui-v743-navigation`). You build it in `src/`. S1-Build publishes the navigation contract first, then integrates your PR: specs, UI-MAP, help text outside `src/`, release and merge. S1-Build will not open a competing branch.
+2. **UI-ReaderWorkbench and UI-GovernedConfigControls:** build only against the C6 operator routes S1-Build publishes under Untether-Core.
+   - The Test step runs in the **actual reader container** on pinned stored evidence. It shows the container build, input hashes and signed result. Never show a database-only preview as a test.
+   - The Field Profile panel shows the effective value with its layer of origin (global, country, provider, course) and digest.
+   - Acceptance rules are edited beside Extraction rules (C3).
+3. **New item, UI-Untether-Cleanup** (at cutover, same release cycle as Untether-Cutover). Remove from the Admin:
+   - every screen, tab, sub-tab, fold, drawer, button and settings panel that drives an object S1-Build's inventory classes as RETIRE or CONFIG-SOURCE;
+   - the separate Adapter builder, mappings, reader configs and Reader & gate maintenance entry points, all absorbed by the Reader workbench;
+   - the retired Platform health checks;
+   - the "Layer 2/3", "Layer 3", "Enrich" and "Adapter" wording, outside audit history;
+   - the in-app Guides and SOPs in `src/guide/` that name removed controls.
+   Each old address redirects to its v7.4.3 home. List per PR every guard spec that needs a change; S1-Build updates them.
+4. **Boundaries unchanged:** `src/` only, one PR per item, you do not merge. A missing route goes in your reply; carry on with the rest.
+
+Finished: 19 Dec 2026, 20:18:59 AEDT
