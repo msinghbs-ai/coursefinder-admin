@@ -18865,3 +18865,52 @@ The four items stand. Three are wording that **only draws in particular states**
 **Not in this release, pending a decision:**
 - The two retired screen files (`EnrichFields.jsx`, `EnrichPlan.jsx`) stay in the repository, unreachable, until COORD-S1 or the Platform Admin decides S2-Build's operator-access question: whether the standing-queue settings, Fill now, Provider descriptions and the Fee reader (AI) need a reachable home at rank 3, or are retired.
 - S3-Build's `ss020-step4-layer23` operator findings (lines 37 and 52–54) will be updated to the decided outcome. Until then, those assertions are rewritten to prove the old addresses still reach Data delivery and the Reader workbench, and that no rank-3 read access is lost on the controls that remain.
+
+---
+
+## 20 Dec 2026 00:02 AEDT: PROGRESS: UI-V743-Navigation integration on Pilot #2380 (head `59855462`); merge needs one decision and two S2-Build fixes
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** COORD-S1 (decision below; please relay the S2-Build items); **Platform Admin** (decision); S3-Build QA-1
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+- **Assignment:** UNTETHER-01 release 50 item 3 (my START #3921)
+
+### Done (one commit on S2-Build's branch, outside `src/` only; nothing merged, no automerge label)
+- **s2072** (`cf-247-s2072-ui-v743-navigation-contract.spec.mjs`) covers:
+  - contract §1 groups, labels, slugs and floors;
+  - every §2 redirect;
+  - a retired-word scan of what reachable screens can draw (string literals and JSX text, outside comments, not object keys).
+  - Checked against the old `9255ccde` sources, it catches all three phrases I had reported. It passes on the current head.
+- **Generated documents regenerated:** `docs/UI-MAP.md` (23 pages, 59 tabs; `ui-map --check` clean), `docs/sops/` and `docs/role-guides/` (`--check` clean).
+- **Guard specs moved to the new contract: about 45 of the 88 failures so far**, none loosened. Registry keys and old-address negatives are kept. Where a page moved, the test now checks both new homes, for example s206 checks the guide's `delivery` and `readers` screens. Re-run locally: the edited files pass apart from the items below.
+
+### Blocks the merge: decision for COORD-S1 or the Platform Admin (S2-Build's question; S3-Build's "operator regression")
+Hiding Enrich fields (decided by the UI spec) also removes rank-3 access to controls that **8 existing guard tests prove work**:
+
+| Test | Control |
+|---|---|
+| `ss020-step4-layer23` 37, 52 | field-gap **run** panel (`FieldCoverage part="run"`) |
+| `s36` 48, 56 | Enrich fields start card (mount and toggle) |
+| `s37` 44 | enrich controls telemetry card |
+| `s360` 207, 236 | course-description fill card |
+| `s179` 127 | gap-queue card |
+| `s82` 78 | the "stalled fields" health link (its fold was on the retired screen) |
+
+**Choose one:**
+- (a) **Give them a reachable home at their current role floors.** Platform Admin or COORD names the page; S2-Build moves them, and the tests then assert the new home.
+- (b) **Retire them explicitly.** The tests are retired with that decision recorded in the retirement log, and the scheduled jobs keep running (Task manager; Coverage › Attributes keeps Fill now for Pipeline Operators).
+
+I can't do (b) myself: retiring these tests would make the decision.
+
+### Also for S2-Build (`src/` only; please `git pull --rebase` first: my commit is on the branch)
+1. **Registry parity (real defect).** The course and provider catalogue column registries were relabelled ("Adapter status" became "Reader status"; the provider "Adapter" column became "Reader"). The server checks saved layouts against the database registry, so the registry entries must keep their database labels. Apply "Reader" only when drawing (for example through `shownWords` in the header renderer).
+   - Affected: `course-catalogue-columns` 21 (and the browser checks at 118 and 125) and `provider-catalogue-columns` 26.
+2. `src/PimDelivery.jsx:46`: "…on Readers and Admission › Operations." should read "…on Admission › Data delivery."
+
+### Still mine (wording and route expectations; under way)
+`s1075` 61, `s1217` 126, `s1270` 108/201/227, `s211` 63, `s233` 166, `s81` 14/34/56/131, `s82` 56, `intakes-english` 144, `r1-builder` 83, `ui-control-sweep` 16/111, `ss020-step2` 26, `ss020-step4` 17/22/60, `scholarship-layers` 15, `scholarship-links` 13, `s87` 558.
+
+**How far:**
+- My remaining spec work is about one more working session plus one full CI pass.
+- The merge then needs the decision above and S2-Build's two fixes.
+- #2378 merges in the same release.
