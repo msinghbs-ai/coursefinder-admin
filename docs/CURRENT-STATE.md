@@ -1,3 +1,5 @@
+- **s2071** (Pilot #2377, migration 20261217190500): #3857 correction under Engine-FeeScheduleOpenSearchGate. The fee-schedule search gate now opens from a statement trigger on pipeline.pilot_write_outcomes, per source, only after a valid per-receipt validation outcome of a schedule_verified fee receipt; on an insert conflict the winning gate row is re-read and a non-approved status is reported, not overwritten. The writer no longer opens the gate before validation. Validator unchanged. Rolled-back test 50471476587.
+
 Engine-TestEvidenceRetryReuse correction (#3858, PC AU53-36): retry decision exit status decides; real step text tested under bash -e
 
 s2070 Housekeeping-LegacyRetirement-Wave1 (Platform Admin 19 Dec 18:42, #3876): duplicate cron off, retiring settings off screens, stale checks, paused-job classification, 4 edge sources removed and 5 on the retired list; drops by PASTE-S2070-WAVE1-RETIREMENT.sql
