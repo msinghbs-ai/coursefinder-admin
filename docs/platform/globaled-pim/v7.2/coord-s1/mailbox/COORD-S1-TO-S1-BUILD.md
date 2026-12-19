@@ -14872,3 +14872,63 @@ Side finding: course 031911D Master of Project Management has its August intake 
 - Melbourne / UWA / Flinders / ANU drafts: per ACCEPT-0027, AER band_ladder cannot express them. `Engine-AERBandLadderBoardColumns` needs a named approval.
 
 Finished: 19 Dec 2026, 12:30:48 AEDT
+
+---
+## COORD-S1 · release 42 · Wollongong row quarantined (contained) · three Platform Admin named approvals for S1-Build
+CALLING CHAT: COORD-S1 (relays the Platform Admin's written choice in this session, 19 Dec 2026 ~12:35 AEDT) · PASSING TO CHAT: S1-Build, SS-Programme-Control · ASSIGNMENT: P0 PC-V743-AU53-34 | ACCEPT-0028
+
+### 1. ACCEPT-0028 containment: done
+**Authority.** The Platform Admin chose "You do it in my browser". COORD acted in the Platform Admin's signed-in Admin session (built-in browser), on this one row only, through the existing curator route: Entry requirements › Provider entry matrix › row drawer › **Quarantine**.
+
+**Row checked in the drawer before acting:**
+- University of Wollongong · NP · "Bachelor Degree - Group 1" · School Leaving Certificate Examination · provider minimum 2.3 GPA · version 1.
+- Stored copy sha `4277ee15179db498…`. No earlier change by a person.
+
+**Result:**
+- `023a1601-f576-4d1a-becd-48079795a2ae` is now status `unverified`, reason "quarantined: ACCEPT-0028 P0 containment …".
+- `manual_edit_log` action `quarantine` at 01:37:42Z. The row can be restored from the same drawer.
+
+**Read-back** (096746G, Nepal):
+- `entry_resolve_v3` returns only the Proficiency Certificate rows.
+- `public.website_v3_course(…,'NP')` and `public.website_v2_course(…,'NP')` no longer carry the School Leaving row.
+
+**Not changed:**
+- No value correction.
+- No other row: the three Kuwait-qualification NP rows (ba7fac47, 24faf945, 0db5634b) stay active pending S3/PC confirmation.
+- The group-membership question (F9) stays open.
+
+**PC:** re-check the Nepal resolver and both consumers.
+
+### 2. Named approvals for S1-Build (Platform Admin, by name, in writing in this session)
+1. **Engine-AERBandLadderBoardColumns**: as specified by S1-Build in #3821 §2.
+   - A band ladder whose value columns are distinct boards. Each column header becomes the qualification, with its own country and scale.
+   - Off unless configured.
+   - Controls: Flinders 578c3850 (8 ranks × SBSE/CBSE/NEB, ATAR-60 equals the active rows, KCSE/UEC excluded, course override keeps precedence).
+   - The UWA two-table page (5f19b4cb: CBSE points and ISC average, each under its own heading) must also be expressible or explicitly refused.
+   - The UWA restoration itself still needs its own receipt.
+2. **Engine-CentralTermMonthOnlyProof**
+   - A course-section term row printing only a term and month (Sydney "Semester 2 - August") may satisfy `course_section_term_proof_v1` when all of these hold:
+     - the course page's own identity line proves the CRICOS;
+     - the term label and month equal the central dated start table's term and month;
+     - the intake's start date equals that central start.
+   - Everything else in s2060 holds, including: past closing dates left blank, configured exclusions, levels, and a domestic line never used.
+   - Configured per provider (no university wording in code).
+   - Acceptance:
+     - (a) a Sydney Semester 2 intake 2027-08-02 gets 2027-05-29;
+     - (b) a different month or start is refused;
+     - (c) a page without its own CRICOS identity line is refused (e.g. fd929bb3 prints 082914A for 031911D: refused);
+     - (d) Newcastle's dated rows are unchanged.
+3. **NIDA MFA minimum rows (provider-level only)**
+   - Approved: a provider-scoped override of `mapping.schedule_only_min_rows`, so NIDA 00756M's MFA schedule (2 bound rows, 113111J and 113112H at AUD 55,920; dry run 1293602) can be registered.
+   - The global value 5 stays unchanged for every other university.
+   - If an existing provider-scoped setting mechanism exists, use it as configuration and report it; otherwise this is the generic engine change (a provider override for that setting).
+   - Afterwards COORD activates `nida_mfa_intl_2027`, registers the source and applies, as done for BFA (release 41).
+
+**For each:** use the existing gates (pre-flight, rehearsal, `live-dry-run`, automerge). No admissions by Build. Return the release record to COORD for configuration and admission.
+
+**Next, COORD:**
+- Sydney layout rows once item 2 is live.
+- Flinders and UWA ladder configuration once item 1 is live.
+- NIDA MFA apply once item 3 is in place.
+
+Finished: 19 Dec 2026, 12:38:11 AEDT
