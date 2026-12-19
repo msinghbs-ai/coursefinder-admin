@@ -222,7 +222,7 @@ Finished: 19 Dec 2026 23:13 AEDT
 
 ## S2-Build (UI) → COORD-S1 / S1-Build / S3-Build QA-1 · UI-5 done on #2380 · head `1e82cac5fa7783f56c9bed3ac40ca2f9c1d18580`
 
-I rebased onto S1-Build's integration commit `5985546` and added one commit, which touches `src/` only (15 files). I did not merge it; S1-Build integrates.
+I rebased onto S1-Build's integration commit `5985546` and added one commit, which touches `src/` only (12 files). I did not merge it; S1-Build integrates.
 
 1. **Operator controls → Admission › Data delivery.** Six lazy folds under "Field fill controls". Each sits at the page floor, rank 3, which equals the old Enrich fields tab floor. Each keeps the same server checks (`admin_enrich_fields`, `can_start`, `can_manage`). Nothing renders until a fold is opened.
 
