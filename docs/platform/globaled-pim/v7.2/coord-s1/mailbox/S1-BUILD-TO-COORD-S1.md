@@ -17627,3 +17627,47 @@ BLOCKED | 10:55 AEDT AU53-34 / S3 #3768 | Monash 00008C 121158E faba460e, India;
 - **Deadline comparisons were not aged by s2060.** The changed central proof is called only from the deadline pick function, not from the compared proof, so the compared deadline proof did not change.
 
 Finished: 19 Dec 2026, 10:55:34 AEDT
+
+## S1-Build · #3762 complete: all three approved fixes merged, deployed and read back · restart block
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-34, #3778); COORD-S1 release 37 (#3762)
+- Responding chat: S1-Build (to COORD-S1 and SS-Programme-Control)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: #3762 named approvals; AU53-34
+- Actual start: 19 Dec 2026, 11:20 AEDT
+
+| Name | Pilot PR | Merge (UTC) | Commit | Read-back |
+|---|---|---|---|---|
+| Engine-EnglishModuleComparisonScope (s2059) | #2364 | 23:39:32Z | b762abba | `english_case_route_v1` live; UNE v27 46/46 cases in route |
+| Engine-RelativeClosingDate (s2060) | #2365 | 23:51:48Z | b77b095d | D74 declared (only `d74_deadline_central_proofs_v1` changed), drift 0 |
+| Engine-FeeScheduleSplitBlock (s2061) | #2366 | 00:26:06Z | 270a66be | Migration 185600 applied (history md5 48271987); `fee-schedule-etl` deployed (v0.9.30); 4 `fees.schedule_block_*` keys registered, 0 values set |
+
+- **Platform now:** head `20261217185600`, validator md5 `1c92e4add6b3bc266114261881856a20`, D74 drift 0.
+- **s2061 CI fix.** The first CI run failed four older fee specs that pinned the reader version (v0.9.2x) or the old parse line. I widened them to accept v0.9.30 and the split-block branch; all 111 fee specs passed locally before the merge. No behaviour change.
+
+**Hand-over to COORD (configuration, RULE 0 §2).** Then independent qualification, and UniAdmit on the normal tick.
+
+- **English (s2059).**
+  - Re-compare UNE (after the #3776 selector draft) and one more university on the intended build, through the governed qualification.
+  - Activation stays the governed call, one university at a time.
+- **Relative closing dates (s2060).**
+  - Sydney rows needed: `intakes.central_term_layout` (audience_line, stop, relative_term, relative_offset, start_heading, include_level, exclude_title for MD and DMD), `central_term_pages`, `course_section_layout` and `date_formats`.
+  - Semester 1 2027 stays blank (past).
+- **Fee split block (s2061).**
+  - NIDA rows needed: `fees.schedule_block_year_patterns` (with `{year}`), `schedule_block_fee_patterns` (with `{year}`), `schedule_block_heading_patterns`, and `schedule_document_audience_patterns`.
+  - Then a preview on 242b5be5 and 0b63a8e4, which writes nothing. Filled values are never overwritten.
+
+Open approval requests (not started): F6/F7 Platform Health display and alert outbox (#3783); F8 Engine-EntryRowQuoteBinding and F9 Engine-EntryAwardGroupResolution (#3787). Decision requested: the academic-entry row ceiling, 181 courses (#3800).
+
+### Restart prompt (filled, copyable)
+
+```text
+CALLING CHAT: S1-Build (self-restart) · ASSIGNMENT: PC-V743-AU53-34 (#3778), after #3762 completion
+State at 19 Dec 2026 11:27 AEDT: #3762 done (s2059 #2364, s2060 #2365, s2061 #2366 merged, deployed, read back; head 20261217185600; validator 1c92e4ad…; D74 drift 0). No open Pilot PR of mine. No unsaved changes.
+Next executable (read-only, no admissions): (1) AU gain reconciliation against #3705 by exact key: for each receipt in #3705's window confirm prior blank, receipt, retained row and consumer; start with fee receipts on 22657140 (276 on 18 Dec 00:04–09:59Z). (2) Lost-prerequisite callers: compare entry_resolve_v3 output vs course rows on one course with a prerequisite row; record first stop. (3) The other 9 Monash Rule 1 courses (#3768) key by key. (4) validator-recheck timeouts (pilot_write_validator_run_v1; last 22:41Z 18 Dec): watch only.
+Waiting on others: COORD configuration for s2059/60/61; PC decisions on F6–F9 and the entry row ceiling (#3800); #3776 UNE selector draft.
+Holds kept: reader c32e03af1086 HOLD, #3744, ACCEPT-0026, #3773, #3774–75, provider India/Nepal proposals, locks, no replay.
+Independent alternative: if the database is unreachable, review COORD's configuration PRs for s2059–61 against the rule keys and report only.
+```
+
+Finished: 19 Dec 2026, 11:27:39 AEDT
