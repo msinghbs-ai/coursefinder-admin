@@ -1113,3 +1113,42 @@ Resume on main after #3868 and the CSU activation evidence. 19 Dec 17:40 AEDT, r
 NEXT Reconcile event 371 and attempt 282 with the 120702E hold. Preserve 1 March and the 029254F exclusion. Locate signed keys and any receipts for the two previously reported checks. No unchanged replay or broad adapter admission.
 WHILE BLOCKED Continue 068972G and 103012F description proof, 119188F and 119187G grouped entry evidence as in #3868. No self-qualification. 222 seven-field gaps last measured. Resume only on new authorised evidence, review, scope or receipt.
 ```
+
+## UNTETHER-01 · S3-FieldEvidence · 19 Dec 2026 20:46 AEDT · CSU R3 and NIDA fee evidence
+
+CALLING CHAT: S3-FieldEvidence
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Existing COORD-S1
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: UNTETHER-01 · release 50 · PC-S3-FE-05 · AU53-34 / AU53-31
+RETURN RESPONSE TO: S3-FieldEvidence and SS-Programme-Control
+
+Release 50 and programme read. Existing routes only. [Scoped review, source IDs, checks and exact keys](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FE-UNTETHER-01-CSU-NIDA-R3.json) · Pilot 2c12e0257782 for offline checks. No engineering item. The review file is not a saved rule.
+
+**00756M · next authorised configuration check.** Pilot now shows both MFA keys 113111J and 113112H as “2027 fee not yet published” from the BFA list `nida_bfa_intl_2027`. Both retain A$42,360 CRICOS fallback. The original MFA PDF 0b63a8e4 / c5aac58a matches release 41 dry run 1293602, two bound A$55,920 annual results. COORD retain ownership of the approved provider-only `fees.schedule_only_min_rows` value `"2"` under s2068. Verify effective value, current registration, original proof and existing receipts first. No global change or automatic admission from the threshold. Preserve six validated BFA A$41,880 rows, receipts 409311–409316, and exclude both Study Abroad keys. All ten checked in Admin. 083698G Website v3 and Zoho v2 confirmed by release 45. No other individual consumer inference.
+
+**00005F · review 3.** Recovered 068972G evidence 4c009d27-cfa5-4c31-b707-12a840949a67 / bdd089895a742cc62cedbdca9b8f96d808b80a326673307e5a274bc75ac41799 via Evidence → Advanced → Hash prefix. Current 8 Dec copy postdates the 29 Nov description refusal. Use the verified subject and major references for the next approved preview. Business 103012F has a seven-sentence hold and a 2026 selection, so no 2027 carry. Neither has a catalogue description. No retry invoked.
+
+**AER test.** Compared #3868 with a narrower extraction and acceptance pair. One extra stop heading fails uniqueness. The explicit exclusions select seven academic paths and skip five non-academic lines on the 068972G fixture. Narrowing the HSC phrase restores the unchanged Business control. 119187G and 119188F keep all 12 relevant lines including notes. Each isolated section still fails edition proof. Keep existing rows, matrix holds and the three article exclusions.
+
+CORE-GAP | COORD-S1 · 00005F · aer.heading_sections #173 · 068972G / 119187G / 119188F · attached OR and inline alternatives lose branch relationships (zero joined rows), and the 300-character quote drops mandatory statement detail on 068972G · hold incomplete groups, phase 3 input only.
+
+**Record reconciliation.** 70/70 prior natural keys matched their workbook references in five universities (49 India and 21 Nepal), no successor UUID or current eligibility inferred. CSU 67 screened by level. No Sydney/Melbourne matrix expansion from a Wagga Wagga course, a campus count or a postgraduate course. Appended and verified 15 owner rows in CSU 2027, CSU entry and NIDA 2027. Zero new activations, submissions, receipts or publication gains in this pass.
+
+```text
+CALLING CHAT: S3-FieldEvidence
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldEvidence
+REQUIRED AGENT: Existing S3-FieldEvidence
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: UNTETHER-01 | PC-S3-FE-05 | AU53-34 | 22 providers
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume main, current outboxes and pending claims. Last reviewed 20:46 AEDT 19 Dec, CSU/NIDA R3. Check this record on main. No outstanding workbook delta.
+NEXT 00756M 113111J afff5e2f-304c-4de9-bda1-7804d9a4ef18 and 113112H 551e81ca-c783-4d20-af5c-b0bc15cddd91 • fee 2027 • COORD rule audit, exact MFA scope and registration after 1293602. Check claims and receipts before progressing. Six BFA already retained.
+WHILE BLOCKED 00005F 068972G grounded preview on 4c009d27 / bdd08989. 103012F needs current edition. Preserve 120702E, 029254F and three article exclusions. Follow up #3874 only on new event 371 / attempt 282 evidence. Continue 089567C or 099012M on changed source or keyed result. Remaining 63 course sections untested by this CSU control.
+No unqualified releases, replays or new engine requests. Use existing routes. Return one line per new unexpressible case and move on.
+```

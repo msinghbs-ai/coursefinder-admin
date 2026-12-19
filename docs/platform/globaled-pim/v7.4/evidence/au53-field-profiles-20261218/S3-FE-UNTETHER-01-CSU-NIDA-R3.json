@@ -1,0 +1,1334 @@
+{
+  "title": "UNTETHER-01 • PC-S3-FE-05 • CSU course AER review 3, description findings and NIDA fee reconciliation",
+  "as_at": "19 Dec 2026 20:45 AEDT",
+  "type": "Independent review evidence only. No live setting, import, approval or admission.",
+  "author": "S3-FieldEvidence",
+  "reviewer": "COORD-S1",
+  "release": 50,
+  "authority": "PC-V743-AU53-34 • AU53-31 • UNTETHER-01",
+  "csu": {
+    "provider_id": "f34fae5e-b5b9-4c82-a6ca-44bf0803020e",
+    "provider_code": "00005F",
+    "scope": "2027 international. Four matched stored pages. Do not substitute this for an offering identifier or a confirmed 2027 course page.",
+    "pins": {
+      "068972G": {
+        "course": "8466767a-7ade-4508-bad8-85ca1c5af61e",
+        "registration": "068972G",
+        "evidence": "4c009d27-cfa5-4c31-b707-12a840949a67",
+        "sha256": "bdd089895a742cc62cedbdca9b8f96d808b80a326673307e5a274bc75ac41799",
+        "selected_year": 2027,
+        "url": "https://study.csu.edu.au/international/courses/bachelor-animal-science",
+        "read_as": "Pilot Evidence / Text, in-use HTML. Page selector and block-local evidence are different scopes.",
+        "sample_status": "No signed container result from this review."
+      },
+      "103012F": {
+        "course": "56bdf8e8-f1d8-47a6-ab68-20f31206af87",
+        "registration": "103012F",
+        "evidence": "26914bba-1fe9-41b9-b867-78e9076c1394",
+        "sha256": "7174f5c129c215bb5deb6228d2de1b04378c38a60ef67985f0254d668a1f45ac",
+        "selected_year": 2026,
+        "url": "https://study.csu.edu.au/international/courses/bachelor-business",
+        "read_as": "Pilot Evidence / Text, in-use HTML. Page selector and block-local evidence are different scopes.",
+        "sample_status": "No signed container result from this review."
+      },
+      "119187G": {
+        "course": "18117bef-21e9-4302-a081-b34dfe798fb1",
+        "registration": "119187G",
+        "evidence": "4dc8bb38-e5aa-45c9-ae48-61c0e80d5a79",
+        "sha256": "2d46dda467bdcc2bbdbd24f1e3f1094aea4728b7a02f083d95fa8e833f1ba4fd",
+        "selected_year": 2027,
+        "url": "https://study.csu.edu.au/international/courses/graduate-certificate-human-services",
+        "read_as": "Pilot Evidence / Text, in-use HTML. Page selector and block-local evidence are different scopes.",
+        "sample_status": "No signed container result from this review."
+      },
+      "119188F": {
+        "course": "01967dd0-e378-434a-9e92-381ef0b21988",
+        "registration": "119188F",
+        "evidence": "2f739861-d0ee-4332-a2d2-344f1545c55b",
+        "sha256": "a7ecf2833ea1c0ce33a7e348bb6b1693ce899b67e6d025d298f580737628f402",
+        "selected_year": 2027,
+        "url": "https://study.csu.edu.au/international/courses/master-social-work-professional-qualifying",
+        "read_as": "Pilot Evidence / Text, in-use HTML. Page selector and block-local evidence are different scopes.",
+        "sample_status": "No signed container result from this review."
+      }
+    },
+    "rule_reference": "aer.heading_sections #173 at previous inspection. Compare to #3868 profiles.json. Parent v15 display prefix f812c23ca405 is insufficient for a save. Re-read current field and offering-specific parent and rules digest on review.",
+    "draft": {
+      "scope": "Offline differential only. 068972G as a protected seven-path control. 103012F protected prior-year negative. 119187G and 119188F entry gaps. No provider-wide application. Hold all four.",
+      "extraction": {
+        "shape": "heading_section",
+        "audience": "per_course",
+        "section": {
+          "start": [
+            "Academic entry requirements"
+          ],
+          "stop": [
+            "Language requirements",
+            "English language requirements"
+          ],
+          "connectors": {
+            "or": [
+              "OR"
+            ]
+          },
+          "kinds": [
+            {
+              "kind": "general_note",
+              "contains": [
+                "please note: the graduate certificate",
+                "where an applicant already holds",
+                "single subject study",
+                "the graduate certificate in human services (for",
+                "as part of another qualification",
+                "applicants for the graduate certificate in human services must"
+              ]
+            },
+            {
+              "kind": "subject_prerequisite",
+              "contains": [
+                "one year of study in the social and behavioural sciences"
+              ]
+            },
+            {
+              "kind": "prior_qualification",
+              "contains": [
+                "a certificate iv or diploma vet qualification in a related discipline plus",
+                "a completed bachelor (or aqf equivalent)",
+                "bachelor degree",
+                "a completed high school certificate with a minimum atar required",
+                "a completed special tertiary admissions test",
+                "a completed aqf certificate iii",
+                "50% completion of an aqf diploma",
+                "a completed tertiary preparation course",
+                "successful completion of two university level subjects"
+              ]
+            },
+            {
+              "kind": "work_experience",
+              "contains": [
+                "three years' work experience in a relevant field",
+                "a minimum of three years relevant work experience and documentary evidence of motivation"
+              ]
+            }
+          ]
+        },
+        "skip_text_contains": [
+          "No credit will be granted",
+          "Vaccination Requirements required prior to study",
+          "Students commencing the Bachelor of Animal Science will be required to be vaccinated",
+          "The Q Fever vaccine",
+          "The Tetanus vaccine",
+          "More information regarding vaccination requirements"
+        ],
+        "boundaries": "unique",
+        "international_marker": [
+          "I'm an international student"
+        ],
+        "domestic_marker": [
+          "I'm a domestic student",
+          "I'm an Australian student",
+          "Australian or New Zealand Student"
+        ],
+        "edition": [
+          "looking to commence studying in 2027"
+        ],
+        "marker_lines": 20
+      },
+      "changes_from_review_2": [
+        "Use the actual selector wording for the selected year. Keep the local window of 20 lines and the unique-section test. A distant header is insufficient.",
+        "Recognise the seven Animal Science alternatives and skip five non-academic lines without losing the separate prior-to-study requirements. The additional stop alternative failed the unique boundary test.",
+        "Use the longer HSC phrase. The shorter version changed the Business negative control from one to two lexical matches."
+      ],
+      "acceptance": [
+        "Require registered identity and exact international offering, current edition in the entry context, unambiguous boundaries and independent review on the actual build. Preserve guards, F7 and all existing course rows.",
+        "Reject incomplete clauses, missing grouping or changed meaning. Preserve attached conditions, documentary requirements, the difference between mandatory and recommended and any separate non-academic conditions.",
+        "Do not use country matrix rows as a substitute for course requirements or as admissions. Preserve the other three article exclusions and the 029254F and 120702E decisions."
+      ],
+      "by_course": {
+        "068972G": "Seven alternatives. Work path includes three years AND documentary evidence via a statement with mandatory contents. Recommendation is desirable. Quoting just the first sentence loses mandatory details. Preserve existing course rows.",
+        "103012F": "Selected 2026. Reject for this 2027 target including when the year picker contains both years. Existing eight rows remain untouched.",
+        "119187G": "One of four branches. Recognised bachelor or higher, related Certificate IV or diploma plus at least one relevant year, three years of relevant work, or completed bachelor/equivalent with directed Social Work prerequisite study. No single work year on its own. English policy link alone is not a score.",
+        "119188F": "AQF 7 bachelor AND one year of social and behavioural science. Supplement only missing prerequisite content. Preserve assessment of prior study where applicable and the six months or four subjects condition for the certificate route. No alternative replaces the bachelor. Conditional IELTS four-band requirement is separate."
+      },
+      "result": "UNQUALIFIED. Local fixtures lack the selected-year proof. No joined_by links from attached or inline alternatives. The long 068972G condition is shortened. No submission."
+    },
+    "tests": {
+      "pilot": "2c12e0257782102a19d06a54527e2aa47388896a",
+      "source": "supabase/functions/coverage-sweep/aer-table-map.ts",
+      "functions": [
+        "aerTableMappingProblem",
+        "aerHeadingSectionRead"
+      ],
+      "method": "Node 26.15 TypeScript stripping, unchanged pure functions on short clause-preserving controls. Local blocks contain the heading, reduced fixture lines and Language requirements. Source text separately inspected in Pilot. Fixture matches include notes. They are not complete requirements, full page executions or signed proofs.",
+      "heading": "Academic entry requirements",
+      "end": "Language requirements",
+      "modes": {
+        "lexical": "Diagnostic only. Remove edition and use audience all. Never save.",
+        "block": "Apply the entire draft to the reduced section alone.",
+        "constructedNear": "Constructed control inserting the observed student selector immediately before the heading with the selected year. It is not located there on the page.",
+        "constructedFar": "Constructed selector followed by 20 filler lines before the heading.",
+        "conflict": "Constructed adjacent selector together with domestic marker."
+      },
+      "selector_template": "I'm an international student, commencingstudent, looking to commence studying in {selected_year}.",
+      "columns": [
+        "returned",
+        "dropped",
+        "refusal",
+        "explicit_skips",
+        "joined_rows",
+        "quotes_shorter_than_fixture_line"
+      ],
+      "fixtures": {
+        "068972G": [
+          "A completed High School Certificate with a minimum ATAR required (including adjustment factors) or equivalent.OR",
+          "A completed Special Tertiary Admissions Test",
+          "A completed AQF Certificate III",
+          "50% completion of an AQF Diploma",
+          "A completed Tertiary Preparation Course",
+          "Successful completion of two University level subjects",
+          "A minimum of three years relevant work experience AND documentary evidence of motivation to undertake university study in animal science. Such evidence must include a statement by the applicant addressing their work experience, the reason(s) for their interest in the course and what they have done (or will do) to prepare for the course. A statement of support (recommendation) from an employer or a professional person is highly desirable.",
+          "Vaccination Requirements required prior to study",
+          "Students commencing the Bachelor of Animal Science will be required to be vaccinated",
+          "The Q Fever vaccine",
+          "The Tetanus vaccine",
+          "More information regarding vaccination requirements"
+        ],
+        "103012F": [
+          "A completed High School Certificate (or equivalent) with minimum ATAR required (including adjustment factors)OR",
+          "Successful completion of at least two Bachelor degree level subjects (or Australian Qualifications Framework (AQF) equivalent) or higher in any disciplineOR",
+          "A completed Vocational Education and Training",
+          "A completed Tertiary Preparation Certificate",
+          "Partial completion of a Vocational Education and Training",
+          "Work experience of at least two years",
+          "Special Tertiary Admissions Test"
+        ],
+        "119187G": [
+          "Applicants for the Graduate Certificate in Human Services must meet one condition",
+          "a recognised bachelor degree",
+          "a Certificate IV or Diploma VET qualification in a related discipline plus at least one year of relevant work experience",
+          "three years' work experience in a relevant field",
+          "A completed Bachelor (or AQF equivalent) and direction"
+        ],
+        "119188F": [
+          "completed AQF Level 7 bachelor degree",
+          "one year of study in the social and behavioural sciences",
+          "Where an applicant already holds an AQF Level 7 bachelor degree",
+          "single subject study And/or",
+          "the Graduate Certificate in Human Services (for those who are assessed as having already completed six months/four subjects of relevant content;)And /or",
+          "as part of another qualification",
+          "Please note: The Graduate Certificate and single subjects can only be used to meet prerequisite content. They cannot replace the required AQF Level 7 bachelor degree."
+        ]
+      },
+      "comparison": {
+        "original": {
+          "shape": "heading_section",
+          "audience": "all",
+          "section": {
+            "start": [
+              "Academic entry requirements"
+            ],
+            "stop": [
+              "Language requirements",
+              "English language requirements"
+            ],
+            "connectors": {
+              "or": [
+                "OR"
+              ]
+            },
+            "kinds": [
+              {
+                "kind": "prior_qualification",
+                "contains": [
+                  "bachelor degree"
+                ]
+              }
+            ]
+          },
+          "skip_text_contains": [
+            "No credit will be granted"
+          ]
+        },
+        "r2": "See #3868 academic_entry.diff.mapped_shape",
+        "r3": "See draft.extraction",
+        "wide": "R3 with the HSC match shortened to a completed high school certificate",
+        "extraStop": "R3 with Vaccination Requirements required prior to study added to stop"
+      },
+      "results": {
+        "068972G": {
+          "original": {
+            "lexical": [
+              0,
+              12,
+              "no line under the mapped headings holds a kind phrase",
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              12,
+              "no line under the mapped headings holds a kind phrase",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              0,
+              12,
+              "no line under the mapped headings holds a kind phrase",
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              12,
+              "no line under the mapped headings holds a kind phrase",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              12,
+              "no line under the mapped headings holds a kind phrase",
+              0,
+              0,
+              0
+            ]
+          },
+          "r2": {
+            "lexical": [
+              0,
+              12,
+              "no line under the mapped headings holds a kind phrase",
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ]
+          },
+          "r3": {
+            "lexical": [
+              7,
+              5,
+              null,
+              5,
+              0,
+              1
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              7,
+              5,
+              null,
+              5,
+              0,
+              1
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "audience_ambiguous",
+              0,
+              0,
+              0
+            ]
+          },
+          "extraStop": {
+            "lexical": [
+              0,
+              0,
+              "section_boundaries_ambiguous",
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              0,
+              "section_boundaries_ambiguous",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              0,
+              0,
+              "section_boundaries_ambiguous",
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "section_boundaries_ambiguous",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "section_boundaries_ambiguous",
+              0,
+              0,
+              0
+            ]
+          },
+          "wide": {
+            "lexical": [
+              7,
+              5,
+              null,
+              5,
+              0,
+              1
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              7,
+              5,
+              null,
+              5,
+              0,
+              1
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "audience_ambiguous",
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "103012F": {
+          "original": {
+            "lexical": [
+              1,
+              6,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              1,
+              6,
+              null,
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              1,
+              6,
+              null,
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              1,
+              6,
+              null,
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              1,
+              6,
+              null,
+              0,
+              0,
+              0
+            ]
+          },
+          "r2": {
+            "lexical": [
+              1,
+              6,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ]
+          },
+          "r3": {
+            "lexical": [
+              1,
+              6,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ]
+          },
+          "extraStop": {
+            "lexical": [
+              1,
+              6,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ]
+          },
+          "wide": {
+            "lexical": [
+              2,
+              5,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "119187G": {
+          "original": {
+            "lexical": [
+              1,
+              4,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              1,
+              4,
+              null,
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              1,
+              4,
+              null,
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              1,
+              4,
+              null,
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              1,
+              4,
+              null,
+              0,
+              0,
+              0
+            ]
+          },
+          "r2": {
+            "lexical": [
+              5,
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ]
+          },
+          "r3": {
+            "lexical": [
+              5,
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              5,
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "audience_ambiguous",
+              0,
+              0,
+              0
+            ]
+          },
+          "extraStop": {
+            "lexical": [
+              5,
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              5,
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "audience_ambiguous",
+              0,
+              0,
+              0
+            ]
+          },
+          "wide": {
+            "lexical": [
+              5,
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              5,
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "audience_ambiguous",
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        "119188F": {
+          "original": {
+            "lexical": [
+              3,
+              4,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              3,
+              4,
+              null,
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              3,
+              4,
+              null,
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              3,
+              4,
+              null,
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              3,
+              4,
+              null,
+              0,
+              0,
+              0
+            ]
+          },
+          "r2": {
+            "lexical": [
+              7,
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ]
+          },
+          "r3": {
+            "lexical": [
+              7,
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              7,
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "audience_ambiguous",
+              0,
+              0,
+              0
+            ]
+          },
+          "extraStop": {
+            "lexical": [
+              7,
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              7,
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "audience_ambiguous",
+              0,
+              0,
+              0
+            ]
+          },
+          "wide": {
+            "lexical": [
+              7,
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "block": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "constructedNear": [
+              7,
+              0,
+              null,
+              0,
+              0,
+              0
+            ],
+            "constructedFar": [
+              0,
+              0,
+              "edition_unproved",
+              0,
+              0,
+              0
+            ],
+            "conflict": [
+              0,
+              0,
+              "audience_ambiguous",
+              0,
+              0,
+              0
+            ]
+          }
+        }
+      }
+    },
+    "descriptions": {
+      "run_prefix": "e77b4635",
+      "prompt": "cdesc-source-grounded-v4",
+      "shared": "Both catalogue descriptions blank. Check the feeds reported no applicable value. No HTTP verification. Neither failure supports a replay. Existing dates, tuition, course rows and locks preserved.",
+      "courses": {
+        "068972G": {
+          "held": "29 Nov 20:48 insufficient_verified_course_facts, earlier than the current 8 Dec 10:43 copy. Description history also references 3 Dec. No retry displayed.",
+          "source_blocks": [
+            "Own introductory paragraph after the offering notices",
+            "What you will study • ASC171, ASC212 and ASC221",
+            "Elective alternatives • WC0001 or LK0001 or electives"
+          ],
+          "facts": [
+            "Domestic and wildlife species, management and welfare",
+            "Anatomy, behaviour, welfare, genetics",
+            "Two optional major routes or electives"
+          ],
+          "exclude": "Do not promise placement, an honours project, confirmed availability or start dates. Resolve conflicting template notices using the signed offering. Current preview pending."
+        },
+        "103012F": {
+          "held": "29 Nov 20:47 seven sentences outside allowed range. Retry displayed 28 Jan 2027 20:47 AEDT. No override.",
+          "source_blocks": [
+            "Essential set • eight core subjects, 64 points",
+            "One of five majors, 64 points"
+          ],
+          "facts": [
+            "Accounting, economics, human resources, law and analytics are represented in the core.",
+            "Finance, Human Resource Management, Management and Leadership, Marketing, Strategic Planning are alternative majors."
+          ],
+          "exclude": "2026 selected. Do not use the course structure for 2027 without matching evidence. Exclude the introductory marketing, articulation paragraph, video and any guaranteed work placement."
+        }
+      }
+    },
+    "matrix_screen": {
+      "reference": "S3-FE-00005F-CSU-20261219-entry.csv",
+      "result": "Screened 67 earlier course keys by level. This does not assign a minimum to an offering. 19 historical alternatives remain unqualified. No new country admissions.",
+      "counts": {
+        "bachelor": 23,
+        "honours": 4,
+        "visiting_or_exchange": 5,
+        "postgraduate_or_research": 35
+      },
+      "groups": {
+        "bachelor_check_campus": [
+          "068869G",
+          "0101014",
+          "0101020",
+          "022895G",
+          "103015C",
+          "012005G",
+          "071461E",
+          "022016K",
+          "074611E",
+          "057781F",
+          "068972G",
+          "103012F",
+          "029254F",
+          "074610F",
+          "012006F",
+          "010599C",
+          "016828B",
+          "077426D",
+          "036176A",
+          "039053K",
+          "011994F",
+          "022012C",
+          "068968D"
+        ],
+        "honours_verify_entry_route": [
+          "112937H",
+          "117609F",
+          "112936J",
+          "029248D"
+        ],
+        "no_automatic_visiting_or_exchange": [
+          "074734E",
+          "017017G",
+          "017016G",
+          "017965G",
+          "102486B"
+        ],
+        "outside_UG_postgraduate_or_research": [
+          "072440B",
+          "039048G",
+          "072439F",
+          "120704C",
+          "120703D",
+          "109134C",
+          "109136A",
+          "107933K",
+          "107934J",
+          "117253G",
+          "107952G",
+          "117250K",
+          "109133D",
+          "103016B",
+          "103018M",
+          "103019K",
+          "007607A",
+          "0101018",
+          "119187G",
+          "107951H",
+          "107738B",
+          "107739A",
+          "109132E",
+          "107740H",
+          "117252H",
+          "119743F",
+          "120702E",
+          "103017A",
+          "001257M",
+          "075523G",
+          "107935H",
+          "107953F",
+          "117249C",
+          "119188F",
+          "025512C"
+        ]
+      },
+      "exclusions": "Wagga Wagga is outside the Sydney and Melbourne undergraduate table. Two campuses alone cannot establish applicability. The 19 matrix proposals remain held. No expansion to 119187G or 119188F."
+    }
+  },
+  "natural_key_check": {
+    "comparison": "S3-FieldEvidence-34-IN-NP-70.csv matched against existing owner L4 compare rows by provider, education system, level, qualification, observed minimum and evidence ID/hash field. This compares two records, not new live Layer 4 outcomes or successor UUIDs.",
+    "rows": [
+      {
+        "id": "00005F",
+        "IN": 16,
+        "NP": 3,
+        "unique": 19,
+        "mismatch": 0
+      },
+      {
+        "id": "00004G",
+        "IN": 14,
+        "NP": 3,
+        "unique": 17,
+        "mismatch": 0
+      },
+      {
+        "id": "00111D",
+        "IN": 7,
+        "NP": 0,
+        "unique": 7,
+        "mismatch": 0
+      },
+      {
+        "id": "00002J",
+        "IN": 6,
+        "NP": 3,
+        "unique": 9,
+        "mismatch": 0
+      },
+      {
+        "id": "00212K",
+        "IN": 6,
+        "NP": 12,
+        "unique": 18,
+        "mismatch": 0
+      }
+    ],
+    "admissions": 0
+  },
+  "nida": {
+    "provider": "00756M",
+    "provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+    "course_ids": {
+      "083696J": "6ea9142c-c208-437d-b34a-2627167d3dac",
+      "083697G": "84d6a09f-a0d1-417c-a4b5-6d59f3ece8a1",
+      "083698G": "03beb0bb-a44b-4e71-b9ed-8b814da5af61",
+      "083699F": "2babfc06-3e73-4262-81b0-6dbf364b987a",
+      "083700G": "da37e81a-1530-42ff-86a8-c141ec3612a0",
+      "083701F": "984379a4-aa9e-4131-966e-a6a5a3a08bfd",
+      "113111J": "afff5e2f-304c-4de9-bda1-7804d9a4ef18",
+      "113112H": "551e81ca-c783-4d20-af5c-b0bc15cddd91",
+      "078252B": "62618931-fb41-4907-bdb2-4090926148c7",
+      "078253A": "b6f68d30-92db-4aa9-9134-6517b3dfa551"
+    },
+    "current": "Pilot Courses, international, 19 December evening. All 10 checked. Six BFA rows display A$41,880 annually for 2027. Two MFA and two visiting programmes show no provider fee.",
+    "bfa": {
+      "basis": "COORD releases 41, 43 and 45. Original request 1293601, application 1293616, source bd3ee459, qualification 65a28771. Validated group 409311–409316, revision 1797643615655. No individual receipt order asserted.",
+      "consumer": "083698G Website v3 and Zoho v2 confirmed in release 45. Other individual consumer outcomes not inferred. No repeat submission."
+    },
+    "mfa": {
+      "keys": [
+        "113111J",
+        "113112H"
+      ],
+      "observed": "Both fee absence messages use nida_bfa_intl_2027. Both display CRICOS A$42,360 annual fallback. The absence message cannot establish non-publication by a different award schedule.",
+      "schedule": "nida_mfa_intl_2027",
+      "evidence_id": "0b63a8e4-c6e3-4fe5-acd9-084f3d9547e2",
+      "sha256": "c5aac58a2cc9612eac2df4a1805f77c94b48a017bfba0f422ede06201c57def9",
+      "source_check": "Pilot evidence identity and checksum confirmed for the 9 Dec retained PDF. No inline text. COORD release 41 reported two bound results on dry run 1293602. No new read requested.",
+      "proposal": {
+        "owner": "COORD-S1, existing authorised action only. Confirm actual current value and registration first.",
+        "scope": "provider 00756M only. Check all schedules impacted. Keep global threshold at 5.",
+        "field": "fees",
+        "key": "schedule_only_min_rows",
+        "candidate_string": "2",
+        "extraction": "Reuse rules 422–426. Match the 2027 postgraduate international MFA schedule, exact CRICOS and printed annual line in the same award block.",
+        "acceptance": "Two preview-bound rows at AUD 55920 each annual. Exclude total 83880, unit fees, BFA codes, Study Abroad and unbound rows. Neither the BFA omission nor a threshold change is proof. Recheck original hash, active scope, prior decision, current blank, lock, expiry, qualification, registration, claims and any existing receipts. Validate before publication."
+      },
+      "disposition": "Not applied by S3. Do not infer absence of the provider override from the catalogue. Confirm independently before exact release."
+    }
+  },
+  "workbook_read_back": [
+    {
+      "tab": "Charles Sturt 2027",
+      "first": 178,
+      "last": 179,
+      "verified": true
+    },
+    {
+      "tab": "Charles Sturt entry 2027",
+      "first": 53,
+      "last": 57,
+      "verified": true
+    },
+    {
+      "tab": "NIDA 2027",
+      "first": 74,
+      "last": 81,
+      "verified": true
+    }
+  ],
+  "outcome": "Zero new admissions attributed to this pass. No activation, captures, spend, direct SQL, code or schedule changes."
+}
