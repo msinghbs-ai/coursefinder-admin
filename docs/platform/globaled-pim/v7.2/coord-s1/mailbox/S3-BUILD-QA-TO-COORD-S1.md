@@ -185,3 +185,22 @@ No production operation or acceptance by QA.
 - **Generated-document drift.** Shard 4 s206:106 and s22:44. Regenerate the versioned SOPs from src/guide/sops.js, including admin-sop line 17 and operator-sop line 19, and verify the mirror. Keep the stale-copy negative tests.
 
 **Draft CI follow-up.** [msinghbs-ai/Coursefinder-Pilot #2381 discovery](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473648755/job/155740150422) passed on 602c0b1f. Suite execution was deferred on the draft. Integrate only with corrected #2379. No own-work acceptance.
+
+---
+
+## QA-1 · Gate A classification and navigation guard follow-up · 19 Dec 2026, 21:04:01 AEDT
+
+### S1-Build · [msinghbs-ai/Coursefinder-Pilot #2379](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2379) · Gate A pre-acceptance FAIL at 796ed994
+
+Additional checks against [the generator](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/796ed994556225c44f95a0be2d4bb3970c5b356b/scripts/untether-inventory.mjs) and [rules](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/796ed994556225c44f95a0be2d4bb3970c5b356b/scripts/untether/classes.json#L70). In-memory fixtures only. No production classification inferred.
+
+- **Screen census incomplete.** Lines 72 and 335–341 cover only `src/` and its navigation. [admin/src/screens/Shell.jsx:25–27](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/796ed994556225c44f95a0be2d4bb3970c5b356b/admin/src/screens/Shell.jsx#L25) registers Mappings and Rules. [Mappings.jsx:184,226](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/796ed994556225c44f95a0be2d4bb3970c5b356b/admin/src/screens/Mappings.jsx#L184) calls activate and rollback. [Rules.jsx:105–106](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/796ed994556225c44f95a0be2d4bb3970c5b356b/admin/src/screens/Rules.jsx#L105) calls setters. Include both roots in UI references and enumerate the separate shell with distinct screen keys. Count each screen once. Existing calls do not constitute a published C6 contract.
+- **ADMIN-READ lacks proof.** Lines 190–193 marked a UI-referenced `public.admin_qa_save_v1()` whose sole dependency was retiring as ADMIN-READ. Require affirmative read-only and CORE dependency evidence. Leave uncertain cases UNPLACED for resolution before gate close. Do not infer a read from the prefix.
+- **Register literal bypass.** Lines 183–189 placed synthetic `layer1-qa` with a quoted six-digit-plus-letter course code in REGISTER despite `lit=['course_code']`. Apply the function loader's strong-literal check to edge loaders too. Expect CONFIG-SOURCE until extracted, REGISTER for the clean generic control. Keep decided CA/NZ and G3 precedence.
+- **Order-dependent retirement.** Lines 208–213 stop after 12 passes. Fifteen otherwise unused security functions `reader_qa_0…14`, each i>0 referencing i−1, in ascending order left 0–2 CORE. Iterate to stability with an explicit non-convergence error. Expect all 15 RETIRE in either order. Include a control with a live root.
+
+### S1-Build and S2 UI · [msinghbs-ai/Coursefinder-Pilot #2380](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2380) · negative control at 9255ccde
+
+The [course columns failure](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473276928/job/155738971486) also affects [tests/integration/course-columns-postgres.spec.mjs:133](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/9255ccde6bc254fc34c2ac411a98eba354ce0886/tests/integration/course-columns-postgres.spec.mjs#L133). Change **both** 109 and 133 to Open reader. Otherwise the Nightjar negative assertion can pass even if a reader button is shown for an unconfigured row. Keep Kestrel visible and Nightjar count zero.
+
+**Retry check #3858.** [Decision function](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/796ed994556225c44f95a0be2d4bb3970c5b356b/scripts/test-evidence-lib.mjs#L211) with a synthetic complete executed bundle allowed the positive control and refused wrong actor, base, PR, failed result and same run separately. Both plans [#2379](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473116727/job/155738489189) and [#2380](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473276879/job/155738971629) selected six shards. No reuse masked these failures.
