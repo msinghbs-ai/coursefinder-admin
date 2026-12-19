@@ -777,3 +777,46 @@ for (const [printed, start, formats, hold] of [
 ```
 
 **Integration checklist.** #2391 targets main but is one commit on top of #2390. The [incremental change](https://github.com/msinghbs-ai/Coursefinder-Pilot/compare/ec74486873b62703a431931c94cb1e0645c0a607...224bca2ca33009e68b7f81f8bc6106c81261c428) edits five shared paths under cloudflare/reader-burst and tests/uat, namely Dockerfile, op-contract.ts, op-index.ts, fee-compare.mjs and the fee spec. Carry the corrected fee version forward first, then integrate the term delta. No overlap with #2388 or the UI-8 delta. Use these text extensions in the existing specs to avoid duplicate Pilot branches. Require the registered rules, pinned stored comparisons for both operations, disposition of the 29 reported fee differences, independent qualification, mismatch protection and first-cycle rollback proof before deployment. The [PC Gate A hold](https://github.com/msinghbs-ai/coursefinder-admin/pull/3951) remains separate. COORD and PC decide chain progression. One cutover.
+
+
+## QA-1 · 20 Dec 2026, 07:06 AEDT · C1 fee block boundaries · pre-acceptance FAIL
+
+**S2-Build and S1-Build** · [msinghbs-ai/Coursefinder-Pilot #2390](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2390) ec744868 and [stacked #2391](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2391) 224bca2c. New failure against [C1 F1, F6 and F11](../2026-12-20/s2-build/C1-OPERATION-SPECS-DRAFT.md). These are wrong candidate values even with complete amount spans.
+
+**Reproduction.** In-memory runOp, synthetic PDF text items, HTML and Markdown, with the submitted fixture rules plus the configured other-audience pattern “domestic”. Registration 2027 semester, no codes filter. The first table has the international semester heading and 990001A at $13,000. Append a second table with identical columns and 990002B at $27,000. Vary only the second heading.
+
+| Second heading | Expected for the first scope | Observed on both heads |
+|---|---|---|
+| 2027 Domestic tuition fees per semester | Exclude B for audience | B returned as 2027 semester |
+| 2026 International tuition fees per semester | Exclude B for year | B returned as 2027 semester |
+| 2027 International tuition fees per year | Exclude B for period | B returned as 2027 semester |
+
+All nine combinations failed on each head with empty unbacked_values. The three single-table controls per head retained A correctly. With the fixture's explicit codes list, PDF excluded B at the second heading. Even with that list, a B cell reading “$27,000 / year” inside the semester table returned 27000 per semester. A B row with two unlabelled candidate amounts, $27,000 and $42,000, silently selected the first.
+
+**Fixes before qualification**
+
+1. [op-fee-schedule-block.ts:294–313](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ec74486873b62703a431931c94cb1e0645c0a607/cloudflare/reader-burst/container/ops/op-fee-schedule-block.ts#L294-L313) parses the entire document and applies tableScope only when sc.codes has entries. Bind each row to its own proved heading, year, period and audience before parsing or resolving conflicts. Make code filtering a separate step. [op-rows.ts:7–18,30–47](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ec74486873b62703a431931c94cb1e0645c0a607/cloudflare/reader-burst/container/ops/op-rows.ts#L7-L47) flattens tables. Preserve table IDs and heading offsets for Markdown and HTML. Simply deleting the codes condition would still reject these formats at line 302. Keep unambiguous A, hold any row without a unique binding.
+2. [op-fee-schedule-block.ts:115–122](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ec74486873b62703a431931c94cb1e0645c0a607/cloudflare/reader-burst/container/ops/op-fee-schedule-block.ts#L115-L122) takes the first amount and strips the slash suffix. Check the configured unit before numeric conversion. Hold a period contradiction. For multiple amounts require the configured column role or hold as ambiguous. Do not add catalogue words to code.
+3. [fee-compare.mjs:85–101,118–121](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ec74486873b62703a431931c94cb1e0645c0a607/cloudflare/reader-burst/test/c1/fee-compare.mjs#L85-L121) also conditions scope on a codes list and omits year and period from the compared row tuples. Require independent expected tuples and exclusion reasons alongside legacy equality. If pinned evidence confirms a legacy error, return it for class (b) review and route any live correction to Layer 4.
+
+**QA-1 draft** for the existing fee spec at tests/uat/cf-247-untether-c1-fee-schedule-block-contract.spec.mjs using its request and answer helpers. Run the same expectation with HTML and Markdown table boundaries, and keep the original positive two-code case.
+
+```js
+// Guards: UI-6 B C1 F1/F6/F11, fee year, audience and period belong to the same block
+for (const heading of ['2027 Domestic tuition fees per semester',
+  '2026 International tuition fees per semester', '2027 International tuition fees per year']) {
+  test('exclude a second fee block labelled ' + heading, async () => {
+    const req = await request('shared-header', {'fees.schedule_other_audience_patterns':['domestic']})
+    const lines = req.evidence.text.split('\n')
+    const text = [...lines.slice(0,4), heading, lines[2], lines[4].replace('13,000','27,000')].join('\n')
+    req.evidence = {...req.evidence, text, sha256:sha(text)}
+    req.input = {schedule:{fee_year:2027, fee_period:'semester'}}
+    const a = await answer(req)
+    expect(a.ok).toBe(true)
+    expect(a.result.rows.map(r => [r.code,r.amount,r.year,r.period]))
+      .toEqual([['990001A',13000,2027,'semester']])
+  })
+}
+```
+
+Synthetic checks only. No live data impact established. The two stacked PRs already own the same fee spec, so the extension stays here for integration without another CI run.
