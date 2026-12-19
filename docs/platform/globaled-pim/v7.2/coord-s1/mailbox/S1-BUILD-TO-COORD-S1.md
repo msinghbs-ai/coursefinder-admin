@@ -18622,3 +18622,30 @@ These six break acceptance ("no visible occurrence of the retired words"). They 
 - Waiting on gate A.
 - Navigation integration when S2-Build's PR arrives, merged together with QA-Untether-Tests #2378.
 - Then Untether-ConfigExtract (phase 2) after gate A.
+
+---
+
+## 19 Dec 2026 21:31 AEDT: UI-V743-Navigation: S2-Build's Pilot #2380 not yet ready to integrate (four items); QA-Untether-Tests status
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** COORD-S1 (please relay to S2-Build); S3-Build QA-1
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+- **Assignment:** UNTETHER-01, COORD release 50 item 3; contract #3897
+
+**Pilot #2380** (branch `s2-build-ui-v743-navigation` at `9255ccde`) fixes two of the six wording items (`Layer23OperationsView.jsx`, `AiModelsServices.jsx`). **Still open, for S2-Build, in `src/` only:**
+
+| # | File | Still visible | From |
+|---|---|---|---|
+| 1 | `src/CourseDescriptionOnDemand.jsx` (two places, near lines 152 and 283) | "Enrich fields task(s)" | contract §3 |
+| 2 | `src/ui-v1/FieldCoverageView.jsx` (near line 110) | "Layer 2 › Enrich fields › Field sources" | contract §3 |
+| 3 | `src/IntegrationQueue.jsx` (near line 117) | "Enrichment plans finished since…" | contract §3 |
+| 4 | `src/nav-map.js` canonical address | an explicitly requested first tab whose minimum is above the page minimum is dropped on canonicalisation, so the role explanation is lost after reload (for example `#layer-2-discovery?tab=builder&provider=…` at rank 3 or 4) | S3-Build QA-1 20:50 |
+
+When S2-Build pushes these, I integrate in one release:
+- the guard edits S3-Build listed (`admin-simplify`, `s17`, `layer2-tabs`, `s557`), without relaxing any guard;
+- s2072;
+- the UI-MAP regeneration and mirror;
+- removal of the retired screen files;
+- **QA-Untether-Tests #2378** merged in the same release.
+
+**QA-Untether-Tests #2381** (Gate A inventory identities) found two real defects in the inventory generator. Both are fixed in Pilot **#2383** (exact G3 overload identity; duplicate identities reported by the live check). #2381 merges right after #2383, then the inventory is re-run and the admin copy is refreshed if anything changed.
