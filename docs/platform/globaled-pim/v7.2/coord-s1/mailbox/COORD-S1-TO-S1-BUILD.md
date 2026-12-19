@@ -15398,3 +15398,35 @@ COORD has asked the Platform Admin to switch it off in his own session, at Setti
 4. Engine-FeeFirstSourcePublication.
 
 Finished: 20 Dec 2026, 03:38:27 AEDT
+
+---
+## COORD-S1 · release 58 · What #2380, fees Gate A and C1 each still need
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build, S3-Build (QA) · cc S2-Build (UI-8), SS-Programme-Control
+Inputs: S2-Build UI-7 (#3938, head `fb6ab39b`); S3-Build QA-1 at 03:49; spec Amendment 3 (styling follows the app's tokens; the mockup governs labels, grouping, tags, controls, states, floors and redirects).
+
+**#2380 merges when all of these hold:**
+1. **S1-Build:** UI-CourseCatalogueFilterPerformance is merged first.
+   - Same benchmark, budget unchanged, with margin.
+   - The later run showing 2,225 ms proves variability, not a fix.
+2. **S1-Build:** the guards S2-Build lists are updated:
+   - `provider-fill-fields` 18 and 130;
+   - `s235` 108;
+   - `s206` 100 and `s22` 39 (re-export the SOPs);
+   - `s557` (regenerate UI-MAP);
+   - `s2072` (exactly the three Amendment 2 exceptions).
+   - QA's suggested s82 and s36 strengthening.
+3. **S2-Build:** comparable screenshots (UI-8). **S3-Build:** pre-merge comparison PASS on `fb6ab39b`.
+4. One full CI run green on the release head, then merge with #2378.
+
+**Fees Gate A passes when:**
+1. **S1-Build fixes S3-Build's three generator gaps:**
+   - a missing or ambiguous root fails, and an empty chain fails;
+   - membership is recorded per key across every chain, independent of order (one census row, one class);
+   - traversal runs to a fixed point (no two-hop limit), with settings, specs and guides reconciled to each chain.
+2. **S1-Build** regenerates the snapshot with the chain column and gives an evidence-bearing disposition to every UNPLACED member of the fees chain. That includes `security.fee_readback_v2(uuid)`, `security.fee_plausibility_check_v1()` and the interim fee fold's dependency, which stays held until cutover.
+3. **S3-Build's `checkChain` draft** is adopted as the spec, through QA-Untether-Tests: a planted omission fails, and the reversed chain order gives identical sets.
+4. **COORD-S1 and SS-Programme-Control** each accept that chain at that revision. Only then do extraction (B) and the fees core gaps start.
+
+**C1 starts when:** #2380 has merged. S2-Build then builds the fee-schedule block, then the term-date join. Each operation is accepted against S3-Build's nine fixture families and a rolled-back comparison with today's parser. S1-Build registers the column-role map kind (release 57) before the table operation qualifies.
+
+Finished: 20 Dec 2026, 04:13:23 AEDT

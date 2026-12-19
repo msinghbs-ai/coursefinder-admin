@@ -127,3 +127,11 @@ Extend the existing visual adapter builder (`FirecrawlWork.jsx`, the `data-adapt
   - s2072's retired-word scan lists these three as its only allowed exceptions.
 - **D3.** The brand block stays in the top bar.
 - **D4.** The "Deterministic reader (fid-det)" health text comes from the server. S1-Build removes the retired check from the health read; S2-Build then builds mockup 6.
+
+## Amendment 3 · 20 Dec 2026 (COORD-S1): what "exactly the mockup" covers
+- **The mockup governs:** labels, grouping, page order, module tags and badges, the controls on each screen, empty and error states, role floors and redirects. These must match exactly.
+- **The app's design tokens govern:** row height, weight, spacing, colour and active-item styling. The mockup is a static drawing, so residual styling differences are not defects and need no further amendment.
+- **Screenshot pairs must be comparable:**
+  - the same selected page and viewport, with the whole menu visible;
+  - a populated mock for data screens (not "no streams");
+  - the same role name and rank in the shell and in any notice.
