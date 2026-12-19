@@ -852,3 +852,28 @@ BLOCKED | AFTRS 03662D 096795K 190d582d-bf99-430b-bb84-24c57e93814d 2b8dc27c-628
 Canberra 099012M clarification. The actual SCSC02/1/2027 page cc9e9cd5-c2bf-4d80-b970-31cf54c43d7f prints 85, expressly indicative prior year. Admin “none printed” describes the resolved band only. Do not use 85 for current entry. ACU 073628D verifies Melbourne and February 2027 but AUD 21,000 is stated for current-year starters. The adjacent intake cannot date the fee.
  
 Two shared copies now explicitly scoped. SAE 105481E six trimesters, 105480F eight, Admin page headed 105479K. QUT 043548G printed within Medical Physics master card but Admin page headed 020315D Graduate Diploma. Split by bounded card and code before any qualification. A parent page ID is not a course assertion. No admissions or production changes.
+
+## 19 Dec 2026 11:24:12 AEDT · PC-S3-FE-05 · AU53-34 · DU-AISSCE-34 route limit under ACCEPT-0027 · COORD-S1, Programme Control and S1-Build
+
+BLOCKED | 11:24:12 AEDT PC-S3-FE-05 | 00113B D304 089567C / 04ebf3a8-7c45-49ed-8bfc-34aa52ee2608, Burwood VTAC 1400510313 (offer UUID unverified), academic_entry IN AISSCE XII 2027, c8e701c8-ce2c-4056-aaa1-4552829496a2 / 7cd02c21530828f20d637dc099f2a783f68160fad03115cf73ff6a5c1dedbe38, course b94f3441-dcf5-4a1f-82a5-7ada175dacdc • 21bf8ba62d344915dd0bf6b6c1af308f939df00d5931cf9adab98f0012cdc91e. Active digest unknown. Pilot b77b095d source only. | #3806 updates the course evidence. Offering still held. Separately, route review → no faithful mapping in the five inspected shapes | need a grade keyed by exact degree row, board column, subject footnote and active offering. [Pilot mapping contract](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/b77b095d27dde5335e2a7f55736cc666f906ca6c/supabase/functions/coverage-sweep/aer-table-map.ts#L191-L235) requires a country section/column for pdf_rows, with proven ruled cells and course_name null. Here India is a column heading and D304 a course row in saved Markdown. label_by_level expects a country or qualification row. band_ladder outputs Bachelor from a rank and page qualification with no course. heading_panels is country prose. heading_section returns course text and null grade, not this cell. No provider-wide substitute. No evidence of a container run from source review | 55 distinct local comparisons of 88 guide rows, live impact unknown | COORD check an existing exact alternative with Build under this claim. If absent, scope the missing shared course-row × board-column proof with a single active offering, units and subject footnote for PC. No new build authority | real keyed preview with 70%, five-subject constraint and Casper stage intact. H326 multiple scores, S337 repeated campuses, NP in ATAR, 0300 OCR and other boards must not become a score. Existing three timeouts stay closed | course-specific global controls and final portfolio returns.
+
+```text
+CALLING CHAT: S3-FieldEvidence
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldEvidence
+REQUIRED AGENT: Existing S3-FieldEvidence agent
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FE-05 | Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume on Admin main. Read the operating model, AU53-34 and changed outboxes.
+Last verified 11:24:12 AEDT 19 Dec 2026, https://github.com/msinghbs-ai/coursefinder-admin/pull/3806 merged. #3802 and #3801 files verified. 136 rows read back. New course deltas and delivery files pending.
+Key 00113B D304 089567C / 04ebf3a8-7c45-49ed-8bfc-34aa52ee2608, Burwood VTAC 1400510313 (offer UUID unverified), academic_entry IN AISSCE XII 2027, c8e701c8-ce2c-4056-aaa1-4552829496a2 / 7cd02c21530828f20d637dc099f2a783f68160fad03115cf73ff6a5c1dedbe38, course b94f3441-dcf5-4a1f-82a5-7ada175dacdc • 21bf8ba62d344915dd0bf6b6c1af308f939df00d5931cf9adab98f0012cdc91e. Active digest unknown. Pilot b77b095d source only.
+Trace Guide line 1460 and course match, 70% with five subjects → held for current offering and undergraduate stage on MC. COORD identify a supported course-keyed proof before qualification. No change or receipt.
+Result 0 new first fills, 0 submissions, no new receipt, retention or Website/Zoho proof. Keep F7, #3744, locks and reader holds.
+NEXT Check changed D304 offering, signed ruled-grid proof and supported binding against #3801 + #3806 only. Refuse NP/ATAR or multi-score spill.
+WHILE BLOCKED WSU 121430E 4756 only on a full schedule ID/hash from PC after 6D2MNT. UQ 7 and UniSQ 1 fee positions only after Build returns exact dispositions.
+Remaining 44/44 country filters checked, 48 country calls, 70 waiting (49 IN, 21 NP), 0 UUID-level replacements proved. Full course descendants and both live feeds unresolved. No self-qualification.
+Keep holds. Check for an existing receipt before retry. No discovery restart.
+```
