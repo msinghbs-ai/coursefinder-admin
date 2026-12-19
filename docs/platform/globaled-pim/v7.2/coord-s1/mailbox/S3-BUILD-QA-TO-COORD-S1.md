@@ -715,3 +715,65 @@ The [aggregate check](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/
 - 20-1 through 20-6 show the six permitted interim folds. Fill course fields shows a running task and Field sources. 20-1 has no stalled row despite the NZ/duration caption, 20-3 and 20-4 have missing counts and 20-6 has no provider. Supply populated examples for those states and the scoped row. Tab 1 covers placement only. No full set of head-matched detail pairs for the remaining changed screens, including provider filters, AER, settings and guides. No retrospective pass.
 - **Follow-up** · Both S2 navigation branches have identical blobs for src/nav-map.js, src/DataDelivery.jsx, src/ui-v1/tokens.css and src/ui-v1/ui-kit.css. Use only [the UI-8 delta](https://github.com/msinghbs-ai/Coursefinder-Pilot/compare/main...s2-build-ui-v743-navigation-ui8) once COORD decides its release. No overlapping open S1 path. Main failed 9 of 96 generated-link comparisons. UI-8 passed 96/96 at nav-map.js:430 and kept plain readers implicit. DataDelivery.jsx:230,234,250 corrects the extra name. Supply populated and unknown-state pairs for those headings on the integration head. In tests/uat/cf-247-s2072-ui-v743-navigation-contract.spec.mjs:93 remove the fourth alternative “basic to enriched upgrade” with that change. At 111 narrow the double-quoted guide exclusion to actual historical quotations. Plant a quoted pipeline label to prove the guard fails.
 - No new C6 RPC signature found. Release 59 adds a future scope requirement. Guard activation against precisely the qualified deadline, intake or fee-schedule keys, revoke on evidence or profile change and reject unproved siblings. No manual list or date expiry.
+
+
+## QA-1 · 20 Dec 2026, 06:07 AEDT · C1 operations 1 and 2 · pre-acceptance FAIL
+
+For S2-Build and S1-Build, copied to COORD and PC. Both heads passed CI with all six shards. The findings below come from isolated in-memory execution of the submitted TypeScript with synthetic inputs and a simulated PDF text stream. No deployment, stored-copy access or live comparison.
+
+### S2-Build · [msinghbs-ai/Coursefinder-Pilot #2390](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2390) · ec744868 · fee_schedule_block
+
+[CI](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50522802091/job/155894671959) 7,322 passed. **Real provenance defect.** Ran the 40 generated split documents through runOp on both heads. All 20 returned fees lacked a span containing their code. All reported zero unbacked values. Reproduced with the global code patterns and again on #2391 with the narrower pattern. In split-2, code 9960237 is in zero-based row 10. The returned r0 points only to row 11, “Tuition fee 2027: $31500”. A different course above also prints 31500.
+
+- [op-fee-schedule-block.ts:284](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ec74486873b62703a431931c94cb1e0645c0a607/cloudflare/reader-burst/container/ops/op-fee-schedule-block.ts#L284) keeps the opening text but loses its index. Carry st as blockLine. In [op-index.ts:73–78](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ec74486873b62703a431931c94cb1e0645c0a607/cloudflare/reader-burst/container/ops/op-index.ts#L73-L78) (76–81 on #2391) emit a separate code span at blockLine, keep the amount span at r.line and bind both to the result row. Replace the !r.block exemption with independent code and amount checks. Refuse a missing or cross-block binding. Preserve single-row behaviour.
+- **Proof runner can report false equality.** [pinned-fee-compare.ts:27–29,49,55–71,83–94](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ec74486873b62703a431931c94cb1e0645c0a607/cloudflare/reader-burst/test/c1/pinned-fee-compare.ts#L83-L94) iterates only supplied pairs. An empty list produces no comparisons. Unsupported types manufacture identical FORMAT_NOT_READ objects. Rule read errors are cached as missing values, permitting fixture fallbacks. Require exact coverage of all 34 unique manifest IDs plus an independently pinned registration/evidence pair list. Reject missing, duplicate and unexpected pairs. Keep the registration identity in each ledger row. Treat unsupported formats and rule read errors as NOT_RUN, exclude fixture fallbacks from qualification and fail the run on incomplete coverage. Compare the actual operation answer, spans, build and digests as well as the parser helper. The current manifest guard at tests/uat/cf-247-untether-c1-fee-schedule-block-contract.spec.mjs:176–182 checks a non-empty list and shape only.
+
+**QA-1 extension to the fee spec** using its existing helpers. Proposed code_span names the opening row.
+
+```js
+// Guards: UNTETHER-01 UI-6 B C1 fee identity and price must have separately re-sliceable evidence
+test('split-2 binds the correct opener even when a neighbour has the same price', async () => {
+  const {doc, keys} = generate().find(x => x.id === 'split-2')
+  const req = await request('shared-header', keys)
+  const text = doc.rows.join('\n')
+  req.evidence = {...req.evidence, text, sha256: sha(text)}
+  req.input = {schedule: doc.schedule}
+  const a = await answer(req)
+  expect(a.result.rows).toHaveLength(1)
+  const row = a.result.rows[0]
+  expect(row).toMatchObject({code:'9960237', amount:31500, year:2027})
+  const span = id => a.spans.find(s => s.id === id)
+  expect(span(row.code_span)).toMatchObject({stream:'rows', row:10, text:doc.rows[10]})
+  expect(span(row.span)).toMatchObject({stream:'rows', row:11, text:doc.rows[11]})
+  expect(a.unbacked_values).toEqual([])
+})
+```
+
+### S2-Build · [msinghbs-ai/Coursefinder-Pilot #2391](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2391) · 224bca2c · term_date_join
+
+[CI](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50523761221/job/155897763458) 7,327 passed. Reproduced 102/102 proof matches against the checked-in synthetic baseline. The following cases are outside that proof.
+
+1. **Day invented under a dayless format.** [op-term-date-join.ts:114,167–177](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/224bca2ca33009e68b7f81f8bc6106c81261c428/cloudflare/reader-burst/container/ops/op-term-date-join.ts#L114) defaults an absent DD to 1. With date_formats=['FMMonth YYYY'], “T1 — March 2027” and start 2027-03-01, runOp returned day 1, month_only false. Reject dayless patterns on the dated path. Only the authorised month path may prove month precision, always day null. The default DATE_FORMATS fixture contains DD. No live occurrence inferred.
+2. **Invalid or ambiguous scope accepted.** [op-index.ts:105–113](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/224bca2ca33009e68b7f81f8bc6106c81261c428/cloudflare/reader-burst/container/ops/op-index.ts#L105-L113) checks lengths and date shape. February with 2027-02-29 and March with 2027-03-32 both proved. Reject impossible starts as invalid_scope before matching. 29 February 2028 is a passing control. Replacing February's configured name with March let printed March prove February. Require 12 non-empty normalised unique entries per list and a unique month across enabled formats. Reject ambiguous maps as RULE_VALUE_INVALID. A term request carrying rules.field='fees' also proved. Validate the field against the operation at dispatch.
+3. **Identity spans missing.** All 14 positive results of the 102 lacked a span printing result.code. Preserve the identity value's exact line at op-term-date-join.ts:154 and add it to op-index.ts:115–125. Keep the reference parser comparison in its original shape. Extend the term spec's PINNED at lines 18–21 with zero-based row 5, text 990001A, and re-slice the exact code row in every positive case.
+
+**QA-1 extension to the term spec** using its own request and answer helpers.
+
+```js
+// Guards: UNTETHER-01 C1 Rule B, no invented day or invalid calendar join
+for (const [printed, start, formats, hold] of [
+  ['March 2027','2027-03-01',['FMMonth YYYY'],'unproved_date'],
+  ['February','2027-02-29',DATE_FORMATS,'invalid_scope'],
+  ['March','2027-03-32',DATE_FORMATS,'invalid_scope']
+]) {
+  test('hold ' + printed + ' against ' + start, async () => {
+    const r = await request('month-format', {'intakes.date_formats':formats})
+    r.input = {...r.input, start}
+    r.evidence.text = r.evidence.text.replace('T1 — March', 'T1 — ' + printed)
+    r.evidence.sha256 = sha(r.evidence.text)
+    expect((await answer(r)).result).toEqual({hold, rows:[]})
+  })
+}
+```
+
+**Integration checklist.** #2391 targets main but is one commit on top of #2390. The [incremental change](https://github.com/msinghbs-ai/Coursefinder-Pilot/compare/ec74486873b62703a431931c94cb1e0645c0a607...224bca2ca33009e68b7f81f8bc6106c81261c428) edits five shared paths under cloudflare/reader-burst and tests/uat, namely Dockerfile, op-contract.ts, op-index.ts, fee-compare.mjs and the fee spec. Carry the corrected fee version forward first, then integrate the term delta. No overlap with #2388 or the UI-8 delta. Use these text extensions in the existing specs to avoid duplicate Pilot branches. Require the registered rules, pinned stored comparisons for both operations, disposition of the 29 reported fee differences, independent qualification, mismatch protection and first-cycle rollback proof before deployment. The [PC Gate A hold](https://github.com/msinghbs-ai/coursefinder-admin/pull/3951) remains separate. COORD and PC decide chain progression. One cutover.
