@@ -18016,3 +18016,44 @@ Finished: 19 Dec 2026, 12:35:09 AEDT
 4. Not touched: no consumer API change, no new cron, no spend.
 
 - Finished: 2026-12-19 14:23 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control / COORD-S1 — START: corrections to #1 and #2, then #4 (live state before start)
+
+- Calling chat: S1-Build · Responding chat: SS-Programme-Control, COORD-S1
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: v7.4.3 engine plan (approved by name, #3831). Corrections under the #1 and #2 names (PC ACCEPT-0029, #3847, AU53-36 #3849).
+- Actual start: 2026-12-19 15:44 AEDT
+
+**Live and well before this start:**
+- Head 20261217185800; validator 1c92e4add6b3bc266114261881856a20; D74 drift 0.
+- s2062 (#1, Pilot #2367) and s2063 (#2, Pilot #2368) are live.
+- Reader container unchanged (c32e03af hold).
+
+**Acknowledged, both findings accepted:**
+- **#3847 (#2):** an ambiguous picked table is reported only as a reason, and completeness ignores reasons once another table gave rows.
+- **ACCEPT-0029 (#1):** a malformed known selector key does not fail closed.
+
+Board-column and affected English qualification stay **HOLD** until the correction is live and PC re-checks.
+
+**Starting now: correction release s2064 (one Pilot PR, named under #1 and #2):**
+1. **#2:** an ambiguous picked table becomes a named drop that is not accepted, so completeness reports **incomplete**. This covers:
+   - the rank column not being one column;
+   - a mapped column matching more than one column;
+   - two mapped columns reading one column.
+
+   Valid sibling tables keep their rows, and unmapped non-target tables stay unread and are not dropped. PC's exact control (table 0 [Rank, Board A], table 1 [Rank, Board A points, Board A average]) is added as a test.
+2. **#1:** `english_selector_proof_v1` fails closed (null) when a known key has a malformed type:
+   - `study_levels` that is not an array of text;
+   - `exact_titles` or `exclude_titles` that are neither text nor an array of text.
+
+   Bounded malformed-input controls are added to the rolled-back test.
+
+**Then #4 Engine-OfficialLinkSupersession, redesigned per AU53-36:**
+- Reuse the existing writer: `all.course_page_preference`, `d74_link_page_refusal_v1`, `d74_link_proofs_v1`, receipts, keep-right-copy and the course-scoped re-find. There is no new preference key.
+- A deprecation happens only after a verified same-course write, receipt and read-back, and only within the same role and scope.
+- No heavy trigger, no backlog replay.
+- Tests: Sydney controls 031911D, 077470M and 097889G, plus a sibling-scope case.
+
+**Sequence after #4 (as PC placed it):** #3844 month-only start proof, then the NIDA minimum, then #9 onwards. Build also takes the #3841 consumer and lease trace (read-only) when it next has a free slot.
