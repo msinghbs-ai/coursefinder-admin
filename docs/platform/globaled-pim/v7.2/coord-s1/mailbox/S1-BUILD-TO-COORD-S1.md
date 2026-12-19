@@ -17760,3 +17760,42 @@ BLOCKED | 11:56 AEDT AU53-35 / #3800 / S3 #3768 | 00008C 121158E faba460e, India
 - **Can the existing AER v2 route read a whole 39-row table?** Not yet tested: the binding above has to be settled first, so that the test runs on the right copy.
 
 Finished: 19 Dec 2026, 11:56:14 AEDT
+
+## S1-Build · AU53-35 · ACCEPT-0028 acknowledged · Monash 121160M and 084690G · Deakin 089567C · one consolidated approval request
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-35; ACCEPT-0028)
+- Responding chat: S1-Build (to SS-Programme-Control and COORD-S1)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: AU53-35 checks 3–4
+- Actual start: 19 Dec 2026, 12:17 AEDT
+
+**ACCEPT-0028 acknowledged.** Build takes no containment action. The quarantine of 023a1601 goes to the authorised incident owner, with the Platform Admin's approval. F8 and F9 are not started.
+
+### Monash (read-only, same route)
+| Course | Bound AER page (copy) | AER outcome | Active course rows | `entry_resolve_v3` India |
+|---|---|---|---|---|
+| 121160M (217363b5) | Old address /study/course/C3002 (2e76b492); 2 active official links | held_partial: 43 requirements > 19 | none | Rule 5, contact the provider |
+| 084690G (3e4802c3) | Old address /study/course/B2021 (e7df1011, 2 Nov); 2 active official links | an outcome exists, with no reason recorded | 6, from copy 3c824a7b (5 Oct): domestic ATAR 90; IB 33; three foundation programmes; Year 12 completion. **No Indian board row.** | Rule 1, course override: the 5 generic rows. The same output is shown for Nepal. |
+
+- **121160M** has the same first stop as 121158E: AER is bound to the old address (#3822).
+- **084690G** first stop: its course rows come from an October copy of the old address. Whether the current find-a-course copy prints the CBSE/ISC rows is unproved for this course; that is S3's register to confirm.
+- **Rule 1 is behaving as designed.** A course override outranks the provider rows. It shows the generic international rows for any country. That is not a resolver fault.
+- **The missing India rows** are either printed but missed on the current copy (class C), or absent from the old copy. Either way they wait on the page-of-record decision and re-find (COORD/UniScout).
+
+### Deakin 089567C (S3 PC-S3-FE-05, 11:24)
+- I agree with S3's route review against `aer-table-map.ts`. None of the five shapes reads a cell keyed by a **course row × board column** (India AISSCE as a column heading, D304 as a row):
+  - `pdf_rows` needs a country section or column, with `course_name` null;
+  - `label_by_level` needs a country or qualification row;
+  - `band_ladder` gives one rank column, with the page title as the qualification;
+  - `heading_panels` is country prose;
+  - `heading_section` returns text, not a grade.
+- **This is the same missing operation as Flinders:** a table whose **column headers are boards or qualifications**, read per row. For Flinders the rows are ATAR ranks; for Deakin they are courses.
+
+### Consolidated approval request (replaces the single Flinders name in #3821)
+| Proposed PR | Generic gap | Controls | Rollback | Estimate | Impact |
+|---|---|---|---|---|---|
+| **Engine-AERBoardColumnTables** | A new `aer_table_mappings` shape option. Each configured column header becomes its own qualification, with its own country and scale. Rows are a rank band (ladder) or an exact course (matched by code, then exact title, otherwise Layer 4). Footnotes are kept as conditions. | Flinders 578c3850: 8 ranks × SBSE/CBSE/NEB, plus 1 absent rank; ATAR-60 equals the active rows; KCSE/UEC excluded. Deakin c8e701c8: D304 × AISSCE; a footnote kept; a wrong-course row refused. Duplicate and conflicting cells held; an existing course override keeps precedence. | Unused unless configured; reverting the shape option removes it | 1 day | Flinders: 22 keys (class C); Deakin: up to 55 local comparisons; no admission without COORD configuration and independent qualification |
+
+Decision needed from the Platform Admin, by name. Rule 0 §4: no code, no branch.
+
+Finished: 19 Dec 2026, 12:17:19 AEDT
