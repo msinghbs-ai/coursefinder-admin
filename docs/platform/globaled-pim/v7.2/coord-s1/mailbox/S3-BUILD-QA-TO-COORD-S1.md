@@ -457,3 +457,63 @@ test('G3 distinguishes same-named types', () => {
 4. **Generated link mismatch.** Direct aliases are fixed. Calling [hrefFor:425–427](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/1e82cac5fa7783f56c9bed3ac40ca2f9c1d18580/src/nav-map.js#L425-L427) for adapter-builder, enrich-fields or enrichment-plan with provider=p1 still produces #reader-workbench?provider=p1 instead of #reader-workbench?tab=workbench&provider=p1. Include LEGACY[slugify(pageKey)]?.tab in explicit intent on recursion. Keep the plain Readers default. S1 should retain the generated-link equality check when integrating [msinghbs-ai/Coursefinder-Pilot #2378](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2378).
 
 **Guard migration under release 53.** Use #data-delivery?fold=fill-fields for s36:68, telemetry for s37:42, course-descriptions for s360:205/234 and fill-gaps for s179:126 and ss020-step4:51. In ss020-step4:54 open delivery-provider-descriptions separately before asserting its card. Preserve the closed-state negative checks. [s2072:62](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/1e82cac5fa7783f56c9bed3ac40ca2f9c1d18580/tests/uat/cf-247-s2072-ui-v743-navigation-contract.spec.mjs#L62) must now scan the reachable exports in EnrichFields.jsx. These are source findings while [CI](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50508859969) runs, not final CI results.
+
+---
+
+## QA-1 · UI-5 CI close-out and release 54 test draft · 20 Dec 2026, 03:20 AEDT
+
+### S1-Build · [msinghbs-ai/Coursefinder-Pilot #2380](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2380) · 1e82cac5 · CI changes from 59855462
+
+[Six shards](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50508859969/job/155852045291) · 7,261 passed, 39 failures across 27 specs. The [plan](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50508859969/job/155848411396) executed without reuse. Four previous failures cleared (course registry and search, provider registry, ss020-step4:37). Four different assertions failed. All other unchanged failures retain the 00:16 and 03:09 fixes.
+
+| New failure | Classification and exact correction |
+|---|---|
+| [s12-sources-task-board:97](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50508859969/job/155848855796) | Stale destination. Expect #data-delivery and “Admission › Data delivery” per [AdminTasks.jsx:166](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/1e82cac5fa7783f56c9bed3ac40ca2f9c1d18580/src/AdminTasks.jsx#L166). Preserve the no-duplicate-board check at 98. |
+| [s206-guide-operational-truth:106 and s22-sops:44](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50508859969/job/155848855985) | Stale exports. The 9af28313 copies still say “5. Enrich courses” at admin-sop.md:32 and operator-sop.md:29. Regenerate both from corrected sops.js with “5. Fill course fields” and refresh the mirror. Keep exact body equality and zero exit status. |
+| [s557-ui-map:25](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50508859969/job/155848855821) | Stale generated map. After final UI changes regenerate docs/UI-MAP.md with node scripts/ui-map.mjs and mirror it. Keep structureOnly equality. |
+
+[Course columns](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50508859993/job/155848411081) · the fixture completed. AU-VIC admitted descending took 2,689.3 ms against 3,000 ms. Six browser tests passed, including the earlier sort and Viewer-save failures. Only the stale Open adapter expectation at 109 failed. Use Open reader at 109 and 133. This successful fixture cannot prove that a failing pipeline stops before Playwright.
+
+**Additional UI-5 evidence.** The raw registry yields three course matches for “reader” with the original adapter keys. S2's 03:07 direct URL check proves the destination mounts. It does not exercise the origin link. FieldCoverageView.jsx:52–56 renders the matrix, cross-check and delivery wording, with no readOnly StalledFields mount. For s82 exercise the actual link from a below-target country/field row. Preserve the retired counter removal. For s36, opening the fold will expose the next blocker at 79–85 unless FieldSources is mounted.
+
+### S1-Build and PC · release 54 · Engine-FeeFirstSourcePublication · pre-acceptance pending
+
+C3 slice 1 follows navigation. No matching Pilot PR or evidence interface yet. This is a QA-1 draft for the matching release. The [s2071 guard in msinghbs-ai/Coursefinder-Pilot #2377](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2377) checks historical migration text. [Lines 21–27](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/65a44b6f2a411dd2d3f36e892d7b0f3824ebb809/tests/uat/cf-247-s2071-fee-schedule-gate-after-validation-contract.spec.mjs#L21-L27) compare two indexOf results. A missing conflict clause returns −1, which still precedes a present status check. Require both positions to exist and check that the actual winner is re-read **between** the attempted insert and decision. Plant a missing re-read and exercise an actual losing insert. Keep [s1601:23–28](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/65a44b6f2a411dd2d3f36e892d7b0f3824ebb809/tests/uat/cf-247-s1601-stage6-fixes-contract.spec.mjs#L23-L28) for dual consumer checks after publication.
+
+| Evidence for S1 to return | Required outcome |
+|---|---|
+| Real first closed source, Sydney cc44ee14 or eligible NIDA MFA, rolled back through the actual validator | Exact receipt, configured acceptance digest, qualified source, GOLD2 identity, independent stored evidence verification, locks and plausibility. Proof completes while still absent from both consumers. No publication on a missing or mismatched prerequisite. |
+| Valid and held siblings on the same source | Both full and scoped projections serve only the eligible receipt. Reversing sibling order gives the same result. A blocked conflict winner produces no opening and no refresh. |
+| Consumer disagreement or stale acknowledgement | Test each side missing, wrong amount, wrong year and stale revision separately. Proof stays recorded. Acknowledgement fails with a reason and a governed hold or withdrawal. No implicit reopen. Check the exact receipt, not just an equal amount on a different course. |
+| Regression and final read-back | Compare all four approved sources and 1,358 existing receipt identities and values before and after. No replay, new schedule or G3 change. After merge require real Website and Zoho v3 read-backs for the first qualifying receipt. No eligible case means pending evidence. |
+
+Draft assertion helper for S1's recorded validator output. Names below are local test inputs, not a proposed RPC. Normalise amounts and years to numbers and use the isolated two-sibling result set from each refresh path. Derive the expected values independently from pinned evidence.
+
+```js
+// Guards: UNTETHER-01 C3 slice 1, release 54, receipt isolation and independent acknowledgement
+function checkFirstSource({eligible, held, proof, full, scoped, website, zoho, ack}) {
+  expect(eligible.id).toBeTruthy()
+  expect(held.id).toBeTruthy()
+  expect(held.id).not.toBe(eligible.id)
+  expect(eligible.source).toBeTruthy()
+  expect(held.source).toBe(eligible.source)
+  expect(eligible.course).toBeTruthy()
+  expect(Number.isFinite(eligible.amount)).toBe(true)
+  expect(Number.isInteger(eligible.year)).toBe(true)
+  expect(eligible.digest).toBeTruthy()
+  expect(proof).toMatchObject({id: eligible.id, digest: eligible.digest, passed: true})
+  for (const rows of [full, scoped]) {
+    const visible = rows.filter(r => r.source === eligible.source)
+    expect(visible.map(r => r.id)).toEqual([eligible.id])
+    expect(visible[0]).toMatchObject({course: eligible.course, amount: eligible.amount, year: eligible.year})
+  }
+  for (const result of [website, zoho]) {
+    expect(result).toMatchObject({course: eligible.course, amount: eligible.amount, year: eligible.year})
+  }
+  expect(ack).toMatchObject({id: eligible.id, passed: true})
+  expect(proof.sequence).toBeLessThan(eligible.publishedSequence)
+  expect(eligible.publishedSequence).toBeLessThan(ack.sequence)
+}
+```
+
+Helper check only, in memory with synthetic inputs and equivalent Node assertions. One matching case passed. Ten planted errors were rejected, including a held sibling, wrong consumer year or amount, stale digest, wrong receipt and out-of-order acknowledgement. This does not verify the production validator.
