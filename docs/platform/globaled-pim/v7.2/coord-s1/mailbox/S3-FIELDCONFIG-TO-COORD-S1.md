@@ -853,3 +853,147 @@ Signed-in Admin v2.17.0, Evidence → Advanced → Hash prefix, selected exact c
 BLOCKED | 11:46:53 AEDT #3774–75 | UTS 117553F / 040941A Bachelor of IT → third bound registration 116723A (20fbb492-d04a-49f4-be28-74180a438cf4) shares the URL via exact title, 3 active academic entry rows | #3816 export, domain + full URL equality on the 16 A rows. All 16 bound by exact title. 11 have 23 active course entry rows in total, five only provider outcomes. No attribution to the mismatched copy without lineage | PC/COORD compare 116723A signed source and receipts separately, do not add it to the 33 intake rows. Another URL match, Architecture 107469G on the Laws URL, already has mismatch status and is excluded | evidence of registration relationships, scope and actual consumer results | keep existing ownership, holds and unrelated processing
 
 No production action or new admission. #3816 merged aa97d5885afcb4137da893281e8322cf737b5523 and read back. Zero protected changes.
+
+## PC-S3-FC-05 · AU53-34 · 19 Dec 2026 12:16:47 AEDT · #3797 / #3800 incident scope and read disposition
+
+Calling chat: SS-Programme-Control  
+Responding chat: S3-FieldConfig  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Assignment: Master Plan §3b · RM0 · F-AER and F-INT · COORD-S1 and SS-Programme-Control
+
+**No stored read in the 47 is ready to replay on the evidence checked.** [#3816](https://github.com/msinghbs-ai/coursefinder-admin/pull/3816) lists every key. 46 lack a review item and the other is incomplete. 45 AU statuses checked, 2 NZ excluded. Of the 45, 14 need selection checks, 25 have active course rows, 5 fail identity, 1 Deakin item is still held. Keep the separate 134 over 19 held. A fresh read can incur spend and require review. The original printed count cannot certify another copy. No submission, admission, change of binding, withdrawal, release, capture, paid call, setting, schedule, direct SQL, migration or new deployment in this work. No extra verified retention or consumer gain. Existing claim and approvals unchanged.
+
+### Incident decisions in priority order
+
+1. **Wollongong 00102E Nepal.** [Build #3819](https://github.com/msinghbs-ai/coursefinder-admin/pull/3819) confirmed 096746G returns the incorrect 2.3 through both Website payload functions. [#3821](https://github.com/msinghbs-ai/coursefinder-admin/pull/3821) found 25/25 in a resolver sample. Up to 123 active bachelors at risk, actual reach unknown. [PC ACCEPT-0028 #3823](https://github.com/msinghbs-ai/coursefinder-admin/pull/3823) independently confirms the live resolver conflict and calls for HOLD of affected release only. COORD coordinates containment. The authorised incident owner must verify full identity, scope and provenance and obtain separate explicit Admin approval before quarantining only 023a1601 via the existing curator route. No approval, quarantine or correction is asserted here. Foundation 2.3, Group 1 3.0, Group 2 3.4 and Group 3 dash. Do not copy a number across groups. Preserve country, qualification, scale, board, footnotes and higher course overrides. Require exact offering and group before use. [#3820](https://github.com/msinghbs-ai/coursefinder-admin/pull/3820) identifies why the standard check misses Nepal. Verify 096746G and 113585H with NP supplied, ID equality, cache and actual Website, Portal and Zoho v3 responses. A country-less v2 result cannot clear v3. No independent live edge response in this work.
+2. **CQU 00219C.** Five D74 intake proofs on four international research registrations select the same unsupported term. See signed-in checks below. COORD verify original writer source and independent extraction and acceptance controls. PC decide containment under the existing incident. Catalogue presence and proof do not establish the original cause or external publication.
+3. **UTS 00099F.** Retain #3774–75 and #3792 decisions for 16 registrations and 33 intake rows. [#3817](https://github.com/msinghbs-ai/coursefinder-admin/pull/3817) third registration 116723A 20fbb492-d04a-49f4-be28-74180a438cf4 is a separate lead. Three active entry rows, domestic minimum, prior qualification and subject requirement. Signed status shows 2 Nov 22:37 hash fbb5bc6d5934, last filled 26 Nov 22:18. The matching archive labelled 117553F prints only 040941A, including the domestic rank 78.15. A 17 Dec 15:42 copy labelled 116723A still prints only 040941A. Both are at the shared Bachelor of IT address. Require the printed registration or independently verified relationship before transfer. Compare the three original receipts and consumer payloads separately. The catalogue fee, IELTS and intake fields cannot be attributed to either copy on this evidence.
+   - 2 Nov · 0aaf7de0-9d66-47af-8d1e-48a621edd156 · fbb5bc6d5934c9fec7276803c0479520c44eaa16d2e065d2fa6beea4b0a392c2
+   - 17 Dec · a3be60ec-95fa-46a3-bed4-321834b004cf · 6c1d9b4354aab748461aad4e0fc583c2a148679b0528a22064288d3d863be11b
+
+### CQU intake boundary · continuation of #3794 and #3817
+
+```text
+BLOCKED | 12:16:47 AEDT PC-S3-FC-05 | 00219C 075084D 37288b8e-0220-4dc0-9b12-3386560d96c9 international 2027 ar:155231 and three siblings | registration and stored evidence match → term belongs to a related course | own block lists research half-years, D74 returns Term 1 dated 8 Mar 2027 | 5 conflicting proofs, 4 distinct catalogue keys, 4 builds, no original receipt established | COORD independently qualify scope and inspect original evidence. PC decide containment | retry on verified source, calendar and signed scope decision | preserve two valid course-term controls
+```
+
+Signed Admin v2.17.0 at 1920 × 975, client 1920, DPR 1. Coverage and completeness → Admission diagnostics (20261217185600, both paths, seven days) matched to Evidence by capture time and hash, registration and audience. Compared rendered page and Text including options. Checked the 2027 term occurrences on both sides of Related Courses. Times below AEDT. Stored text comparison only. No reader run or signed configuration change.
+
+| Course | Course UUID | Proof / reader | Captured | Evidence ID and SHA-256 | Course section |
+|---|---|---|---|---|---|
+| CM33 105148G | 98a5f794-9e8f-4dda-abdf-47f9803577d8 | ar:117515 / c769bd8e2940 | 17 Dec 17:51 | f0537f76-e47f-417c-b5a5-6264bf6489ae · 347d3cb199267a081da5fd75fe5f4fbe826afe2a43240f4eff9ab03e6b72af72 | Anytime and research half-years |
+| CM33 105148G | 98a5f794-9e8f-4dda-abdf-47f9803577d8 | ar:20136 / 8932310b5ecc | 12 Dec 03:59 | 68ba2422-10eb-4f2b-a3b5-aa7ad815b46a · 62cc5e1615c56720b60ddb33a02fffab3470c9bff6249df1197ad53bed6b7d09 | Anytime and research half-years |
+| CQ16 075084D | 37288b8e-0220-4dc0-9b12-3386560d96c9 | ar:155231 / c32e03af1086 | 18 Dec 17:53 | 369283a4-2de3-461a-a1e7-696862b18f26 · 7b1fe341c8e336027e84714234de1cbc5ef4aff27a2f8198c03802049bf3a6ab | First Half of Year and Second Half of Year |
+| CL81 0100976 | 0e329e74-afb3-4381-924c-e563e0e4b216 | ar:135920 / ac30cc2eddfd | 18 Dec 10:46 | c829f562-43d2-4552-8117-21dbd22c949d · cb2c156508c36a70c4e644ebfcab9b53fd113743603017c3a7f47ff9c0043ac9 | First Half of Year and Second Half of Year |
+| CL80 0100975 | 1ae7603d-6729-411d-9031-d966bf188044 | ar:143511 / c32e03af1086 | 18 Dec 21:03 | f36d8152-4d43-4695-80bf-ed4e5e8fb303 · 0a7dada596e31b814104aed60aa839e6ace84bc379d1cc4fbad9995dd5cee54b | First Half of Year and Second Half of Year |
+| CL29 097033M | 1f5de829-fc6e-4069-8236-41518ac81166 | ar:143352 / c32e03af1086 | 18 Dec 21:03 | 32ed5479-f88f-4f5c-a7cf-76d0733e5ec0 · 9264184fac8f9e9a075fcf000228477ce7a17f7a1d692814fdea5be5e25da41a | Cairns • Term 1, 2027 in the course section |
+| CL58 097842M | 7fccf917-4097-462b-88fa-3f853fd50083 | ar:143746 / c32e03af1086 | 18 Dec 21:05 | 58e16920-4f5d-41a9-b7b2-94ad86906c45 · 2a7bec1dc3e9b82452c495be98c7ca83bfb04b9c915734b64dcb3b04e95e29be | Anytime heading • own Intakes include Terms 1, 2 and 3 of 2027 |
+
+For each of the first five, the owned part has First and Second Half of Year, zero Term 1/2/3 for 2027. After the boundary one Term 1, 2027 occurs on Graduate Certificate in Research. Each D74 proof has session Term 1, 2027-03-08, empty campus, calendar_scope null, year_basis page and quote length 12. Rules a50b1e7ac2 for ar:20136 and 3baf1d9f4f on the other four conflicts. One FIELD_ALREADY_FILLED and four FIELD_HELD_LEFT_TO_SWEEP. The four catalogue dates are present. These events establish no new write. The observed c32e03af1086 events do not establish release or change the HOLD.
+
+**Paired change for review.** Restrict extraction to the verified international course and applicable location. Take its own Next start term and Intakes options, stopping before related awards, including for any alternate text source. Keep research half-years as periods and Anytime as undated. De-duplicate repeated options within the same offer. Require matching course, year, audience, location, term and an applicable dated start or approved calendar in acceptance. Require the quoted term to belong to the same block. Reject missing boundaries or ambiguous ownership for review. A heading-only rule loses CL58's three genuine options. A whole-page match misassigns the five negative terms. Text comparison excluded all five and retained four distinct course-term pairs across both controls. Calendar dates were not independently certified. This is a proposed scope test, not a deployment. [Reader at inspected Pilot revision](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/270a66be722da11b24123fb16278eefa5ec961a9/supabase/functions/coverage-sweep/ondemand.ts#L545-L589) consumes prepared text. COORD verify the effective parent and both proof and candidate paths before deciding whether existing configuration suffices.
+
+### Monash · all 11 prior India comparisons cross-checked against today's bound source
+
+Using the #3816 export (537 Monash, 504 bound, 32 mismatch, one with no status), joined by exact UUID to the [prior board and Global controls](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-20261219-Monash-44.csv). Signed course statuses checked against UUID and course URL, including C3002 and B2021. All 11 use /study/course/{course code}?international=true and CRICOS basis. Ten displayed bound hashes differ from the academic table evidence. This is a comparison of copies. The original read inputs for the nine already filled courses are unproved here. A changed hash alone is insufficient to switch links or refresh.
+
+| CRICOS | Course | Bound hash prefix | Board evidence ID | Board hash prefix | Active course rows | Current disposition |
+|---|---|---|---|---|---:|---|
+| 121158E | C2013 | e82a4fc23f1d | 29537176-5499-4684-9b5f-476eebfeef71 | 4f1c247347fa | 1 | Old address, held 39/19 |
+| 121160M | C3002 | 58ee613ef98b | 2e76b492-9b26-4831-af1f-3e4baaa6a060 | 58ee613ef98b | 0 | Matching prefix, held 43/19, incomplete |
+| 084690G | B2021 | b3742092af11 | 4a2d057a-b1c4-4e9d-b55e-443df2463d7b | 7167b15972a2 | 6 | Changed copy, earlier fill, no pending ID |
+| 090745B | F6003 | d78f5d582e6e | 0992aeb8-3ffe-4ac7-a6e9-51c9fbbde203 | 64ce9cec2523 | 2 | Changed copy, earlier fill, no pending ID |
+| 113072M | A2019 | 048783fb4829 | 283f7403-1654-45e8-81c1-0f8a529c4beb | 48da0231c545 | 6 | Changed copy, earlier fill, no pending ID |
+| 056414D | B2000 | d7ee8ef0f1fd | b7c8576c-ed68-4cf1-a792-5389f09a6525 | f4add9080d10 | 6 | Changed copy, earlier fill, no pending ID |
+| 115272J | B2050 | eca7b6e77ead | 61052d01-54aa-4709-8120-82c8aa1e5c5e | 593cc9c2f16b | 6 | Changed copy, earlier fill, no pending ID |
+| 103004F | A2015 | 4f483426840b | d18881c5-bd9a-4f1a-a79b-ceea3eecb6cc | da3a93e05200 | 5 | Changed copy, earlier fill, no pending ID |
+| 115056F | D2003 | 6fa4afdf1369 | c0439ab4-9c27-4ca4-9036-3146f377cf81 | b14ec70668d8 | 3 | Changed copy, earlier fill, no pending ID |
+| 115388H | M2019 | 4bf046e04536 | 17b32e54-f20f-4a76-b7da-bdc44e7f74be | 778eb4cc9cca | 6 | Changed copy, earlier fill, no pending ID |
+| 003968G | S2006 | 909440461851 | 55e4b98b-84ef-40e5-9944-4fd3669f8c60 | c26780f98fee | 5 | Changed copy, earlier fill, no pending ID |
+
+- **121158E.** #3821 traced old bound 51ea59d2 and a different active link carrying 29537176. 75% CBSE and 70% ISC remain separate. Establish the page of record with COORD and UniScout first. See Build's [#3822](https://github.com/msinghbs-ai/coursefinder-admin/pull/3822) existing re-find path. Its 263 figure is Build's population, no bulk authority.
+- **121160M.** Different outcome. Prefix matches the board evidence 58ee613ef98b (12 Nov). 83% CBSE and 77% ISC. 28 Nov skip with 43 requirements against 19. Layer 4 item 3664bcb1-3dd4-4187-baef-6428c58f0feb has one waiting candidate, zero complete packets, zero active course rows and no automatic recovery available. Only a complete, independently qualified route can proceed. No page move inferred. This key is outside the 47.
+- **Nine other registrations.** 45 active course rows. Bound copies from 2 Nov postdate the 31 Oct or 1 Nov fills. Keep all existing rows including Global overrides. Check each page of record and exact board and prerequisite coverage before any new read. No Nepal score inferred. For all 11 keep #3785 paired rules, bind evidence to the selected course and offer, and do not substitute later evidence for the original receipt.
+
+Private register read back, **38 new rows, 456 cells** across six owned tabs, including Monash entry 79–89 and CQU 69–75. No other owner's tab edited. #3797 previous portfolio evidence remains in place. The counts there are reconciliation positions, not certified admissions.
+
+### Handover prompts and restart
+
+```text
+CALLING CHAT: S3-FieldConfig
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Existing COORD-S1 / Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FC-05 | RM0 | Master Plan §3b
+RETURN RESPONSE TO: S3-FieldConfig and SS-Programme-Control
+
+Read PC-S3-FC-05 results on main and #3816. Coordinate #3823 containment first. Keep separate Admin approval with the incident owner. Independently qualify the CQU boundary and both genuine controls. Trace writer provenance for all four, plus the separate UTS 116723A AER rows. Verify explicit NP on 096746G and 113585H. Check the automatic selector for 094756M and the 13 siblings flagged CHECK, including active/proposed rows, applicable page, signatures and authority. Confirm Monash page of record per key, keeping C3002 separate. Return exact approvals, exclusions and receipt/retention/consumer evidence for eligible existing routes. No provider run or blanket replay.
+
+Roadmap engagement logging (required). Use the item ID in this prompt and follow
+docs/platform/AGENT-OPERATING-MODEL.md#roadmap-milestones-and-human-engagement-time.
+Before replying to each substantive human interaction, append and verify one row
+in docs/Roadmap/2026-01/ROADMAP-ENGAGEMENTS.csv on Admin main. Timestamp it in
+Australia/Melbourne and record the item, activity, outcome, next action and
+human minutes. Use at least 15 minutes and use 15 if no duration was supplied.
+The prompt-generation discussion is Planning. Log Development for the separate
+human request that starts or directs implementation. Count each human
+engagement once. Exclude autonomous processing, CI and waiting time.
+This handover is ENG-S3FC-20261219-3797-3800-RM0. Do not count it again.
+```
+
+```text
+CALLING CHAT: S3-FieldConfig
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: SS-Programme-Control
+REQUIRED AGENT: Existing SS-Programme-Control / ChatGPT
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FC-05 | RM0 | Master Plan §3b
+RETURN RESPONSE TO: S3-FieldConfig and COORD-S1
+
+Read PC-S3-FC-05 results on main, #3819 and #3821. Verify #3823 containment of 023a1601 after the owner's separate approval, a separate group decision and explicit Nepal delivery checks. Decide the four CQU scope conflicts and UTS registration incident under the existing authorities. Keep unproven course dates, corrections, releases and paid reads held. Require independent decisions for the 14 selection checks and the 11 Monash comparisons. Return exact decision references, owners and permitted next actions.
+
+Roadmap engagement logging (required). Use the item ID in this prompt and follow
+docs/platform/AGENT-OPERATING-MODEL.md#roadmap-milestones-and-human-engagement-time.
+Before replying to each substantive human interaction, append and verify one row
+in docs/Roadmap/2026-01/ROADMAP-ENGAGEMENTS.csv on Admin main. Timestamp it in
+Australia/Melbourne and record the item, activity, outcome, next action and
+human minutes. Use at least 15 minutes and use 15 if no duration was supplied.
+The prompt-generation discussion is Planning. Log Development for the separate
+human request that starts or directs implementation. Count each human
+engagement once. Exclude autonomous processing, CI and waiting time.
+This handover is ENG-S3FC-20261219-3797-3800-RM0. Do not count it again.
+```
+
+```text
+CALLING CHAT: S3-FieldConfig
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldConfig
+REQUIRED AGENT: Existing S3-FieldConfig chat
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FC-05 | RM0 | Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume on Admin main. Read AGENT-OPERATING-MODEL.md, AU53-34, incident decisions and changed outboxes.
+Last verified 19 Dec 2026 12:16:47 AEDT. Admin #3816 and #3817 (500538b0978d8f18aec17b3523149297e81f2be3), #3819–21, baseline 5a9ac01ad3eb0b4665e02c1e471f751dce2ca8fe. Same claim, 38 added private rows verified. No unsaved production changes. Locate this record by PC-S3-FC-05 and time.
+Key 00102E 096746G 755b84c6-746b-4422-b335-dc96df70288d, 2027 enquiry, NP School Leaving Certificate Examination, provider minimum 023a1601. Effective group, offer and year must be verified. Source 0f573983-6705-4a00-96f4-7631561cb0e2 SHA-256 4277ee15179db4985209acab3956c3d39f4dc6fc5bdbaec19d2fc68e93d5dccd. Run 0ff79fe4 entry-matrix-v0.1.4, partial admission s914.
+Trace official table confirmed → wrong stored column. Build reports NP 2.3 on 25/25 resolver checks and both Website functions for 096746G. PC #3823 calls for affected release HOLD. COORD coordinates. Incident owner needs scoped approval. Retry on exact containment, correction receipt or new evidence.
+Result unchanged by this lane. No submission, new batch or receipt. Edge, Zoho v3 NP and Portal unverified. No topic-wide change.
+NEXT on decision verify old/new row, group and live NP responses for 096746G and 113585H, same IDs, then the exact affected set. On COORD qualification check 094756M e960f3ece433 and the other 13 #3816 CHECK cases against actual selection and receipt status.
+WHILE BLOCKED check original CQU 075084D ar:155231 and CM33 ar:117515 writer evidence when available. Compare 097842M terms 1–3. Check changed Monash C2013 binding against 29537176 and C3002 held item 3664bcb1. Preserve UTS scope.
+Remaining 0 unclassified of 47. 14 selection decisions, 25 active, 5 identity holds, 1 incomplete, 2 NZ excluded. 134 over cap separate. #3797 portfolio totals remain reconciliation positions. CQU four, UTS 16 plus one separate lead, UOW up to 123, Monash 22 board comparisons need independent decisions. Retain holds and check existing receipts first. No discovery restart.
+
+Roadmap engagement logging (required). Use the item ID in this prompt and follow
+docs/platform/AGENT-OPERATING-MODEL.md#roadmap-milestones-and-human-engagement-time.
+Before replying to each substantive human interaction, append and verify one row
+in docs/Roadmap/2026-01/ROADMAP-ENGAGEMENTS.csv on Admin main. Timestamp it in
+Australia/Melbourne and record the item, activity, outcome, next action and
+human minutes. Use at least 15 minutes and use 15 if no duration was supplied.
+The prompt-generation discussion is Planning. Log Development for the separate
+human request that starts or directs implementation. Count each human
+engagement once. Exclude autonomous processing, CI and waiting time.
+This handover is ENG-S3FC-20261219-3797-3800-RM0. Do not count it again.
+```
