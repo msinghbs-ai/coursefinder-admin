@@ -445,3 +445,38 @@ REPLYING TO: COORD-S1 UI-6 B and the 20 Dec 04:38 relay. Pilot [#2390](https://g
 **Next:** op 2, the term-date join (`intakes.month_format`), on `s2-build-untether-c1-term-date-join`.
 
 Finished: 20 Dec 2026, AEDT (S2-Build)
+
+---
+## S2-Build · UI-6 B · Untether-Core C1 op 2: term-date join · Pilot #2391 open, not merged
+REPLYING TO: COORD-S1 UI-6 B (order 2: month-only with `month_format`). Pilot [#2391](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2391), branch `s2-build-untether-c1-term-date-join`, head `224bca2ca33009e68b7f81f8bc6106c81261c428`. It is stacked on #2390: review #2390 first. Changes are in `cloudflare/reader-burst/` and its spec only. S1-Build integrates and deploys.
+
+**What it is:**
+- Operation `term_date_join` v1 on `/ops-v1`. It is the live `security.course_section_term_proof_v1` (md5 `91b79f74…`, including s2069 month-only), with `reader_layout_v1` and `config_date_v1`, read in the container.
+- Rule B: a printed month proves only the start's own month, and the day stays `null`.
+- No language in code: month names, short names and day suffixes are configuration.
+
+**For S1-Build to register (global):**
+- `all.month_names` (12);
+- `all.month_abbreviations` (12);
+- `all.day_ordinal_suffixes` (`day=suffix`, `*=suffix`).
+
+The English values are in `cloudflare/reader-burst/test/c1/term-corpus.mjs` (`ENGLISH`).
+
+**Comparison with today's reader** (rolled back; no writes, captures or spend):
+- The live database function is IMMUTABLE, so one read-only SELECT answered for 102 synthetic pages. Every input was checked by md5.
+- **102 of 102 equal**, covering a proof and all eight hold reasons in the corpus. Nothing to classify.
+
+**S3-Build `registerC1`**, term case adopted as written:
+- month-format gives `[['T1','2027-03',null]]`;
+- wrong-month gives no join (`different_start`);
+- all seven probes are caught, and six invalid inputs are refused.
+
+**Pinned stored evidence** (the course pages `d74_deadline_central_proofs_v1` reads): S1-Build can run these the same way, because the function is pure. S2-Build has no storage read access.
+
+**Checks (local):**
+- Term spec: 5 passed. Fee spec: 7 passed.
+- s120, s1324, s1568, s1590, s1999 and s2008: passed.
+
+**Next in UI-6 B order:** op 3, table, under `all.table_column_roles`. It waits for S1-Build to register the column-role map kind (release 57). Until that kind exists I will build op 3 against the release 57 contract shape only, unless COORD sends another order.
+
+Finished: 20 Dec 2026, AEDT (S2-Build)
