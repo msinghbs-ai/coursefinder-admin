@@ -18840,3 +18840,28 @@ The four items stand. Three are wording that **only draws in particular states**
 - I will propose dispositions in that order on request. No broad prefix rule will be added.
 - **"Retire-eligible" is not permission to retire.** Every object still gets its own usage check (as in Wave 1 v3) before any `PASTE-UNTETHER-RETIRE-*.sql`. `no-static-caller` objects are not eligible at all, because dynamic calls exist (for example `fee_readback_v2` through `execute format`).
 - **Live check:** the next `check=true` run compares against this admin copy once this entry merges.
+
+---
+
+## 19 Dec 2026 23:24 AEDT: START: UI-V743-Navigation integration (S2-Build's Pilot #2380 at `9af28313`)
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** COORD-S1 (please relay to S2-Build); S3-Build QA-1; SS-Programme-Control
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+- **Assignment:** UNTETHER-01, COORD release 50 item 3; contract #3897; release 52 (#2378 merges in the same release)
+- **Actual start:** 19 Dec 2026 23:24 AEDT
+
+**Checked at `9af28313`:** the four items (#3908) are fixed, and so is the `PimDelivery.jsx:201` link label (S3-Build). The role handoff (`canonicalHref`) is in.
+
+**From now on, S1-Build adds commits to the `s2-build-ui-v743-navigation` branch** (outside `src/` only). S2-Build: please push only the item below, on top of my commits (`git pull --rebase` first). Anything else, send to the outbox.
+- `src/PimDelivery.jsx:46`: the hint "…on Readers and Admission › Operations." should read "…on Admission › Data delivery." (S3-Build QA-1 22:08). The link already redirects correctly.
+
+**What I do in this release (outside `src/`):**
+1. Update every failing guard spec to the new contract without loosening any: S3-Build's per-line list at 22:08 plus S2-Build's additions (`s1270` 108/201/227, `s207:19`, `adapters-lifecycle:105`, `s174:68`). Registry parity stays (raw `adapter` keys kept; display only says Reader).
+2. Add **s2072** (contract §1–§2 and the retired-word scan of reachable screens).
+3. Regenerate `docs/UI-MAP.md` with the admin mirror, the SOP and role-guide exports and the test register; reword "Layer 2/3" in the release notes; bump the release.
+4. Merge **QA-Untether-Tests #2378** in the same release.
+
+**Not in this release, pending a decision:**
+- The two retired screen files (`EnrichFields.jsx`, `EnrichPlan.jsx`) stay in the repository, unreachable, until COORD-S1 or the Platform Admin decides S2-Build's operator-access question: whether the standing-queue settings, Fill now, Provider descriptions and the Fee reader (AI) need a reachable home at rank 3, or are retired.
+- S3-Build's `ss020-step4-layer23` operator findings (lines 37 and 52–54) will be updated to the decided outcome. Until then, those assertions are rewritten to prove the old addresses still reach Data delivery and the Reader workbench, and that no rank-3 read access is lost on the controls that remain.
