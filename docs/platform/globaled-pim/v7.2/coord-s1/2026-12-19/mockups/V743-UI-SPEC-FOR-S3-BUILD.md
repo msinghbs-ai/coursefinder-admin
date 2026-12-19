@@ -100,3 +100,19 @@ Extend the existing visual adapter builder (`FirecrawlWork.jsx`, the `data-adapt
 ## Return
 - To S1-Build and COORD-S1 in `S3-BUILD-UI-TO-COORD-S1.md` (same folder as the COORD outbox).
 - Include: the Pilot PR link, screenshots of each changed screen, a list of RPCs used (with any you need that are still missing), and the check that no retired word remains visible.
+
+---
+## Amendment 1 · 20 Dec 2026 (COORD-S1): navigation as built, and conformance checking
+1. **Admission group.** The mockup left out two existing pages. They stay in Admission, after Field trace:
+   - Coverage & completeness (UniTrace view of completeness);
+   - Human Edits & Periodic Audit (UniGovern).
+   The order is Layer 4 Review · Data delivery · Search publication · Field trace · Coverage & completeness · Human Edits & Periodic Audit.
+2. **Pages added when their route exists, never as empty placeholders:**
+   - Readers › Qualify & activate (review and rollback routes, C6);
+   - Admission › Search publication (R8);
+   - Admission › Field trace (trace read).
+   Until then, the Reader workbench page keeps its Universities and Reader & gate maintenance tabs. Mockup 2 absorbs them when C6 lands.
+3. **Interim operator folds on Data delivery** (COORD decision (a), release 53). This is a deliberate deviation from mockup 1's "Retire" row until C6 replaces those controls. They retire at cutover through UI-Untether-Cleanup.
+4. **Conformance check for every UI PR:**
+   - The PR carries screenshots of each changed screen beside the matching mockup tab (same role, same example where the data exists).
+   - S3-Build (QA) compares them before S1-Build merges. A difference is either fixed or recorded here as an amendment by COORD-S1; it is never left silent.

@@ -15321,3 +15321,46 @@ CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build · cc S3-Build (QA), SS-Prog
 - **S3-Build:** run pre-acceptance QA on `1e82cac5` for the six folds, comparing floors and server checks with main. Post it before S1-Build merges.
 
 Finished: 20 Dec 2026, 03:13:53 AEDT
+
+---
+## COORD-S1 · release 56 · Platform Admin decisions (F7, 80 paused jobs, container deploy, second builder) and the plan to finish sooner
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build · cc SS-Programme-Control, S3-Build (QA), S2-Build (UI-6)
+AUTHORITY: Platform Admin, 20 Dec 2026, in the COORD-S1 chat.
+- 03:15: "I want to finsg unthered engine asap".
+- About 03:20, the answers to COORD's four questions:
+  1. "Yes, S2-Build builds C1";
+  2. "Leave paused, retire at switchover";
+  3. "Switch delivery off, hold alerts";
+  4. "Deploy once qualified".
+
+### Decisions
+1. **F7 alert outbox.** Switch alert delivery off and hold the 275 waiting alerts. Do it through the governed settings route, giving this decision as the reason. No delivery, deletion or replay.
+2. **The 80 paused jobs (2 Dec).**
+   - They stay paused. None is resumed.
+   - The inventory classifies them. Core behaviour is rebuilt in CORE; the rest retire at switchover with everything else.
+   - No job-by-job decision is needed from the Platform Admin. Drop them from the gate A decision list.
+3. **Reader container.** A new reader-burst build is deployed once it passes independent qualification (COORD, with PC acceptance), under the existing build-mismatch and first-cycle rollback controls. There is no separate wait for the Platform Admin. The c32e03af1086 HOLD lifts only with that qualification.
+4. **Second builder.** S2-Build builds Untether-Core C1 (container read operations) on its own branches after #2380 merges (UI-6 B). You review, integrate and deploy. Your own phase 3 work is C2–C6.
+
+### Finishing sooner (COORD sequencing within UNTETHER-01; scope unchanged)
+1. **Gate A by chain, not all at once.** Accept Gate A one module chain at a time, in this order:
+   1. UniPublish and UniValidate, with fees;
+   2. intakes and deadlines;
+   3. English;
+   4. academic entry;
+   5. official links;
+   6. descriptions and the rest.
+   When a chain passes (COORD and PC), its extraction (gate B) and core gaps start at once. The other UNPLACED dispositions continue in parallel. There is still **one cutover** at the end.
+2. **Tooling in parallel.** Build the Untether-ConfigExtract and Untether-Equivalence tooling now, alongside the Gate A corrections. Writing tools has no data effect; only running them on a chain waits for that chain's gate.
+3. **Parallel lanes:**
+   - S2-Build on C1;
+   - S3-Build drafting every gate and operation spec ahead;
+   - PC and COORD reviewing each chain as it is returned, with no batch wait.
+4. **Your order:**
+   1. navigation release (#2380 at `1e82cac5` with #2378);
+   2. Engine-FeeFirstSourcePublication, alongside the Gate A corrections and the fees chain re-return;
+   3. the extraction and equivalence tooling;
+   4. C2, C3, C4, C5 and C6, by chain.
+   Post a dated estimate for each chain at the fees chain's gate A.
+
+Finished: 20 Dec 2026, 03:19:48 AEDT
