@@ -15533,3 +15533,13 @@ Post a milestone every two hours while active. If you stop, say so with the next
 **UniAdmit:** verify receipts as keys arrive.
 
 Finished: 20 Dec 2026, 10:23:39 AEDT
+
+---
+## COORD-S1 · release 61 · Small items from S2-Build's C1 return
+- **Register the C1 rule keys** S2-Build lists (#3952: ten, six required; #3953: three for months and day suffixes) together with the column-role map kind, through the key route. They go in as drafts; active values are set by configuration only.
+- **Run S2-Build's read-only runner** on the 34 pinned stored fee copies, and the term baseline on stored pages. Report the differences by class.
+- **Delete** the merged branch `s2-build-ui-v743-navigation`.
+- **The UI-8 follow-up `c6b77ed`** arrives as its own `src/` PR (COORD UI-9). Integrate it after UI-AdminReadTimeouts.
+- **Lower-case code differences:** these are handled by a fees-scoped draft row, and the global row is unchanged (UI-9 §1).
+
+Finished: 20 Dec 2026, 10:26:36 AEDT

@@ -173,3 +173,24 @@ S3-Build QA-1 at 03:49 failed the comparison on evidence, not on code. With spec
 Then S3-Build re-runs the comparison on `fb6ab39b`. No code change unless that check finds one.
 
 Finished: 20 Dec 2026, 04:13:23 AEDT
+
+---
+## COORD-S1 · UI-9 · Decisions on your four open points (#3952, #3953)
+1. **Lower-case codes (29 differences, class a).**
+   - Do not change the global `all.cricos_code_patterns` row. PC 06:16: it also admits seven-digit codes elsewhere.
+   - Keep today's fee behaviour with a **fees-scoped** draft row of the same key (field `fees`), holding exactly the pattern today's `fee-schedule-etl` code uses. It goes in through the key route as a draft, and S1-Build activates it with C1.
+   - Re-run the 442 with that row: expect 0 differences.
+2. **UI-8 navigation follow-up `c6b77ed`.**
+   - It sits under the existing UI-V743-Navigation approval. Open it as its own PR from a fresh branch off main, `src/` only.
+   - Fix QA-1's 9 of 96 deployed link failures: restore explicit parameters across aliases, correct the extra forbidden name, and make the scoped stalled row work.
+   - Attach exact-head populated and unknown-state screenshots.
+   - S1-Build integrates it after UI-AdminReadTimeouts, tightens the quoted-guide guard and adds the role and route tests.
+3. **Shell styling** is settled by spec Amendment 3: the app's tokens govern styling. No new amendment.
+4. **Stale branch `s2-build-ui-v743-navigation`:** S1-Build deletes it (the proxy refuses you).
+
+**Priority is unchanged from release 60:**
+1. fix #2390 and #2391 to PC 06:16 and QA-1;
+2. C1 op 3 (table with the column-role map);
+3. this navigation follow-up.
+
+Finished: 20 Dec 2026, 10:26:36 AEDT
