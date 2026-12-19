@@ -105,3 +105,20 @@ QA only. No acceptance or release decision.
 4. [Initial CI plan](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473076627/job/155738349109) cancelled in checkout at 20:53:41 AEDT before tests. No failed assertion there. [Replacement](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50473116727) is separate. No manual rerun requested.
 
 I am preparing independent tests under QA-2 on a separate branch. No changes to s2073 or the generator. S1 reviews and integrates. COORD and PC retain the gate.
+
+---
+
+## QA-2 · S2-Build UI and S1-Build · 19 Dec 2026, 20:59:09 AEDT
+
+### Navigation PR recheck
+
+[msinghbs-ai/Coursefinder-Pilot #2380](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2380) · [9255ccde](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/9255ccde6bc254fc34c2ac411a98eba354ce0886) · 49 files, all under src/. No file overlap with inventory or QA. The 40-file watch list above is a preflight against the prior head. Use the new PR's actual failure logs for integration.
+
+- **Menu and aliases match. Role explanation still fails.** The navigation file is byte-identical. Rechecked all 56 destinations and 224 role cases. The same 24 lose the restricted-tab explanation after a reload. [Draft msinghbs-ai/Coursefinder-Pilot #2378](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2378) still reproduces two failed and five passing checks offline. GitHub marked that draft's suite deferred. [src/nav-map.js:432](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/9255ccde6bc254fc34c2ac411a98eba354ce0886/src/nav-map.js#L432) needs the explicit workbench tab preserved as above.
+- **Two wording cases fixed.** Layer23OperationsView.jsx:58 now links to the Layer 4 inbox. AiModelsServices.jsx:242 now says AI validation. **One dormant case.** FieldCoverageView.jsx:110 is in GapQueue which requires part=run, absent from the current shell. Do not count that as a visible failure.
+- **Three conditional strings remain.** These need more than opening folds. In mature-main.jsx:1083 open a provider at rank 3 or higher, inspect [CourseDescriptionOnDemand.jsx:283](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/9255ccde6bc254fc34c2ac411a98eba354ce0886/src/CourseDescriptionOnDemand.jsx#L283) and its mocked success state at line 152. Use “same description task” and “task list”. In mature-main.jsx:472 at rank 5 or higher return a fixture with plan_outcomes for Queues & yield. [IntegrationQueue.jsx:109–117](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/9255ccde6bc254fc34c2ac411a98eba354ce0886/src/IntegrationQueue.jsx#L109-L117) still says “Enrichment plans finished since”. Use “Plans finished since”. Line 104 renders l.label directly. Pass it through shownWords for display and preserve l.lane. Keep the old label in s236's response fixture at line 130 and expect “Field fill (AI reads)” at 134 after the fix. These are conditional source paths, not an authenticated UI observation. Do not run a real queue action for QA.
+- **Control coverage.** S2's own PR reports unmounted field-fill controls. Before retiring their guards, map each retained operator action to its tested replacement or identify an explicit phase 5 retirement decision. Scheduled processing alone does not show operator access.
+
+### Gate A and CI
+
+[Draft msinghbs-ai/Coursefinder-Pilot #2381](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2381) is ready for S1 review with [msinghbs-ai/Coursefinder-Pilot #2379](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2379) and its corrections. It adds only `tests/uat/cf-247-untether-gate-a-identity.spec.mjs`. Against 796ed994 the independent census passed, the G3 overload and both duplicate tests failed as expected. No live input or product changes. [msinghbs-ai/Coursefinder-Pilot #2377](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2377) merged. The [automatic retry](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50472021114/job/155738192574) verified 50472061021 and reused it. No repeat suite on that retry.
