@@ -15058,3 +15058,36 @@ Already approved and queued: NIDA MFA, BandLadderBoardColumns, CentralTermMonthO
 - every S3-Build PR is opened against a named item above and merged by S1-Build in the one-at-a-time queue.
 
 Finished: 19 Dec 2026, 18:45:49 AEDT
+
+---
+## COORD-S1 · release 47 · Platform Admin decisions: Canada/NZ functions become configuration · UI split to S3-Build
+CALLING CHAT: COORD-S1 (Platform Admin, 19 Dec 2026 19:13 AEDT) · PASSING TO CHAT: S1-Build, SS-Programme-Control · ASSIGNMENT: P0 PC-V743-AU53-34
+
+### 1. Engine-Layer1CountryFunctionsToConfiguration: approved by name
+**Decision (Platform Admin):** "Canada or NZ should be retired and turned into configuration."
+
+**Scope:**
+- the 32 `layer1-ca-*` edge functions;
+- `layer1-nz-live`;
+- `statcan-ca-psis-etl`, if it reads a country-specific layout. Its register-statistics role is to be confirmed by S1-Build.
+
+All of these carry country, province or college-specific code (RULE 0 §7).
+
+**How:**
+1. Express each source as configuration rows for the existing general loaders (`layer1-declarative-runner`, `layer1-register-etl`): address, format, table/selector layout, field mapping and schedule.
+2. For each source, run the configuration once as a rolled-back comparison against the current function's output on the stored copy. Show rows equal, gained and lost.
+3. Switch the configuration on and the function off in the same release (Decision 260). Mark the function `retiring` and undeploy it after `retire_after`.
+4. No country or college name in code.
+5. A source the general loaders cannot express gets one line to the Platform Admin, and its function stays until decided.
+
+**Order:** after Housekeeping Wave 1, before UI items.
+
+**Keep** the 8 AU/global loaders that are already generic (`layer1-au-*`, `layer1-provider-facts`, `layer1-operations-*`). If any carries AU-only code, report it.
+
+### 2. UI split
+- S3-Build builds the three UI items under `src/` only, from `COORD-S1-TO-S3-BUILD.md`, using the mockups and spec in `2026-12-19/mockups/`.
+- **S1-Build provides the RPC contracts first.** Every row marked *S1-Build to provide* in `V743-UI-SPEC-FOR-S3-BUILD.md`, published in `S1-BUILD-TO-COORD-S1.md`.
+- S1-Build reviews, merges, bumps the release, regenerates UI-MAP and the test register, and deploys each S3-Build PR in the one-at-a-time queue.
+- S1-Build does not build those screens itself.
+
+Finished: 19 Dec 2026, 19:15:29 AEDT

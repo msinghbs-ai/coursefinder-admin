@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StudySearch Admin · v7.4.3 UI mockups (COORD-S1, 19 Dec 2026)</title>
+<style>
+  :root{
+    --nav:#0f1b2d; --nav2:#16253c; --navtx:#c9d4e5; --navhd:#7f90ab; --act:#26385a;
+    --bg:#f5f7fb; --card:#fff; --line:#e3e8f0; --tx:#18233a; --mut:#5d6b82;
+    --blue:#2f6fed; --blue2:#e8efff; --green:#1a8a4a; --green2:#e3f5ea; --amber:#a86400; --amber2:#fff3dc;
+    --red:#b42318; --red2:#fde8e6; --grey2:#eef1f6; --violet:#6a3fd6; --violet2:#efe9ff;
+  }
+  *{box-sizing:border-box} body{margin:0;font:14px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--tx);background:var(--bg)}
+  .banner{background:#fff8e6;border-bottom:1px solid #f0d9a8;padding:8px 18px;font-size:13px;color:#6b4b00}
+  .banner b{color:#4a3300}
+  .tabs{display:flex;gap:6px;padding:10px 18px;background:#fff;border-bottom:1px solid var(--line);flex-wrap:wrap}
+  .tabs button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:7px 12px;font:inherit;cursor:pointer;color:var(--mut)}
+  .tabs button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+  .screen{display:none}.screen.on{display:block}
+  .app{display:grid;grid-template-columns:232px 1fr;min-height:calc(100vh - 92px)}
+  nav.side{background:var(--nav);color:var(--navtx);padding:14px 10px;font-size:13.5px}
+  .brand{font-weight:700;color:#fff;font-size:16px;padding:2px 8px 12px}
+  .brand small{display:block;font-weight:400;color:var(--navhd);font-size:11px}
+  .grp{color:var(--navhd);font-size:10.5px;letter-spacing:.08em;text-transform:uppercase;margin:14px 8px 4px}
+  .it{padding:6px 10px;border-radius:7px;display:flex;justify-content:space-between;align-items:center}
+  .it.on{background:var(--act);color:#fff}
+  .it .mod{font-size:10px;color:var(--navhd);border:1px solid #2f4466;border-radius:5px;padding:0 5px}
+  .it .new{font-size:10px;background:#2f6fed;color:#fff;border-radius:5px;padding:0 5px}
+  main{padding:18px 22px}
+  .crumb{font-size:12px;color:var(--mut)} h1{font-size:22px;margin:2px 0 2px} .sub{color:var(--mut);margin:0 0 14px}
+  .row{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:14px}
+  .card h3{margin:0 0 8px;font-size:15px}
+  .chip{display:inline-block;font-size:11.5px;border-radius:999px;padding:2px 9px;border:1px solid var(--line);background:var(--grey2);color:var(--mut);white-space:nowrap}
+  .chip.g{background:var(--green2);color:var(--green);border-color:#bfe6cd}.chip.a{background:var(--amber2);color:var(--amber);border-color:#f2d7a3}
+  .chip.r{background:var(--red2);color:var(--red);border-color:#f4c1bb}.chip.b{background:var(--blue2);color:var(--blue);border-color:#c9d8ff}
+  .chip.v{background:var(--violet2);color:var(--violet);border-color:#d9cdfb}
+  table{border-collapse:collapse;width:100%;font-size:13px} th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--mut);font-weight:600;background:#fafbfd}
+  .btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:6px 11px;font:inherit;font-size:13px;cursor:default}
+  .btn.p{background:var(--blue);border-color:var(--blue);color:#fff}.btn.d{color:var(--red);border-color:#f4c1bb}.btn.dis{opacity:.45}
+  .steps{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin:6px 0 16px}
+  .step{border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 9px;font-size:12px;min-height:66px}
+  .step b{display:block;font-size:12.5px} .step .s{font-size:11px;color:var(--mut)}
+  .step.done{border-color:#bfe6cd;background:#f4fbf6}.step.cur{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue2)}.step.block{border-color:#f2d7a3;background:#fffaf0}
+  .two{display:grid;grid-template-columns:1.15fr .85fr;gap:14px}
+  .three{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .stat{font-size:22px;font-weight:700} .mut{color:var(--mut)} .small{font-size:12px}
+  .page{background:#fbfcfe;border:1px dashed #c8d2e3;border-radius:10px;padding:10px 12px;font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,monospace;white-space:pre-wrap}
+  .hl{background:#fff1b8;border-radius:3px;padding:0 2px} .hl2{background:#d9f2e2;border-radius:3px;padding:0 2px}
+  code,.code{font:12.5px ui-monospace,SFMono-Regular,Menlo,monospace;background:#f2f4f8;border-radius:5px;padding:1px 5px}
+  .diff{font:12.5px/1.6 ui-monospace,SFMono-Regular,Menlo,monospace;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  .diff div{padding:1px 10px}.diff .add{background:#e9f7ee}.diff .del{background:#fdecea;text-decoration:line-through;color:#8a1c12}
+  .note{border-left:3px solid var(--blue);background:var(--blue2);padding:8px 12px;border-radius:6px;font-size:13px;margin:8px 0}
+  .warn{border-left:3px solid var(--amber);background:var(--amber2);padding:8px 12px;border-radius:6px;font-size:13px;margin:8px 0}
+  .ann{border:1px dashed #9aa9c3;color:#4a5874;background:#fff;border-radius:8px;padding:8px 10px;font-size:12px;margin-top:8px}
+  .ann b{color:#24324d}
+  .kv{display:grid;grid-template-columns:150px 1fr;gap:4px 10px;font-size:13px}.kv div:nth-child(odd){color:var(--mut)}
+  .subtabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:0 0 12px}
+  .subtabs span{padding:7px 12px;font-size:13px;color:var(--mut);border-bottom:2px solid transparent}
+  .subtabs span.on{color:var(--blue);border-color:var(--blue);font-weight:600}
+  .trace{display:grid;grid-template-columns:repeat(11,1fr);gap:4px}
+  .t{border-radius:8px;padding:6px 6px;font-size:11px;text-align:center;border:1px solid var(--line);background:#fff}
+  .t b{display:block;font-size:11.5px}.t.ok{background:var(--green2);border-color:#bfe6cd}.t.stop{background:var(--red2);border-color:#f4c1bb}.t.un{background:var(--grey2)}
+  .legend{font-size:12px;color:var(--mut)}
+  @media (max-width:1100px){.steps{grid-template-columns:repeat(4,1fr)}.two,.three{grid-template-columns:1fr}.trace{grid-template-columns:repeat(4,1fr)}}
+</style>
+</head>
+<body>
+<div class="banner"><b>Mockup only, for S3-Build (UI) and S1-Build (RPC contracts).</b> Named items: UI-V743-Navigation · UI-ReaderWorkbench · UI-GovernedConfigControls (admin #3876). Examples use real cases from 19 Dec 2026; numbers are illustrative of layout, not live. Spec: <code>V743-UI-SPEC-FOR-S3-BUILD.md</code>.</div>
+<div class="tabs" id="tabs">
+  <button data-s="nav" class="on">1 · Navigation (v7.4.3)</button>
+  <button data-s="wb">2 · Reader workbench</button>
+  <button data-s="qa">3 · Qualify &amp; activate</button>
+  <button data-s="gc">4 · Governed controls</button>
+  <button data-s="tr">5 · Field trace</button>
+  <button data-s="ph">6 · Platform health (cleaned)</button>
+</div>
+
+<!-- ============ 1 NAVIGATION ============ -->
+<section class="screen on" id="nav">
+<div class="app">
+  <nav class="side">
+    <div class="brand">StudySearch<small>Admin v2.18 · v7.4.3 layout</small></div>
+    <div class="it on">Dashboard</div>
+    <div class="grp">Catalogue</div>
+    <div class="it">Courses</div><div class="it">Providers</div><div class="it">Provider contacts</div><div class="it">Scholarships</div>
+    <div class="it">Entry requirements</div><div class="it">Rankings &amp; statistics</div><div class="it">Destination data</div><div class="it">Reference data</div>
+    <div class="grp">Sources</div>
+    <div class="it">Registers <span class="mod">UniScout</span></div>
+    <div class="it">University pages &amp; captures <span class="mod">UniScout</span></div>
+    <div class="grp">Readers</div>
+    <div class="it">Reader workbench <span class="new">new</span></div>
+    <div class="it">Qualify &amp; activate <span class="mod">UniFinder</span></div>
+    <div class="grp">Admission</div>
+    <div class="it">Layer 4 Review <span class="mod">UniGovern</span></div>
+    <div class="it">Data delivery <span class="mod">UniWrite</span></div>
+    <div class="it">Search publication <span class="new">new</span></div>
+    <div class="it">Field trace <span class="new">new</span></div>
+    <div class="grp">Operations</div>
+    <div class="it">Platform health</div><div class="it">Scheduled jobs</div>
+    <div class="grp">Platform settings</div>
+    <div class="it">Settings</div><div class="it">Models &amp; services</div><div class="it">Go-live checklist</div>
+    <div class="grp">Administration</div><div class="it">Users &amp; roles</div>
+    <div class="grp">Guides</div><div class="it">Guides</div>
+  </nav>
+  <main>
+    <div class="crumb">Mockup 1 of 6</div>
+    <h1>Navigation aligned to the v7.4.3 flow</h1>
+    <p class="sub">Same screens, regrouped and renamed. Every old address redirects. No screen is deleted in this item.</p>
+    <div class="card">
+      <h3>Old → new (labels and grouping only)</h3>
+      <table>
+        <tr><th>Today</th><th>v7.4.3</th><th>Module</th><th>Note</th></tr>
+        <tr><td>Layer 1 Register</td><td>Sources › Registers</td><td>UniScout</td><td>Same page</td></tr>
+        <tr><td>Layer 2/3 › Course sources; Evidence</td><td>Sources › University pages &amp; captures</td><td>UniScout</td><td>Merge into one page with a "Saved copies" tab</td></tr>
+        <tr><td>Layer 2/3 › Adapter builder; Universities › Open › Visual adapter builder; Reader &amp; gate maintenance; Mappings; Reader configs</td><td>Readers › Reader workbench</td><td>UniFinder</td><td>One screen (mockup 2)</td></tr>
+        <tr><td>(no screen)</td><td>Readers › Qualify &amp; activate</td><td>UniFinder</td><td>Mockup 3</td></tr>
+        <tr><td>Layer 2/3 › Operations › Data delivery</td><td>Admission › Data delivery</td><td>UniWrite / UniValidate</td><td>Moved out of "Build &amp; enrich"</td></tr>
+        <tr><td>(no screen)</td><td>Admission › Search publication</td><td>UniPublish</td><td>Mockup 4 (gates and refresh)</td></tr>
+        <tr><td>Course detail › field outcomes</td><td>Admission › Field trace</td><td>UniTrace</td><td>Mockup 5</td></tr>
+        <tr><td>Layer 2/3 › Enrich fields; Enrichment plan</td><td><span class="chip r">Retire</span></td><td>—</td><td>Layer 3 AI enrichment retired 12 Oct 2026; old addresses open Reader workbench</td></tr>
+        <tr><td>Layer 2/3 › Flags; Scholarships</td><td>Admission › Layer 4 Review (Flags kind) · Catalogue › Scholarships</td><td>—</td><td>Existing destinations</td></tr>
+        <tr><td>Layer 4 Review</td><td>Admission › Layer 4 Review</td><td>UniGovern</td><td>Name kept (operators know it)</td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h3>Wording to replace on screens, help text and guides</h3>
+      <table>
+        <tr><th>Remove</th><th>Use</th></tr>
+        <tr><td>Adapter, adapter builder, build adapter</td><td>Reader configuration · extraction rules · acceptance rules</td></tr>
+        <tr><td>Layer 2/3, Layer 3, Build &amp; enrich</td><td>Readers (UniFinder) · Admission</td></tr>
+        <tr><td>Enrich fields, enrichment plan</td><td>— (retired)</td></tr>
+        <tr><td>Deterministic reader (fid-det)</td><td>— (retired; remove from health)</td></tr>
+        <tr><td>Mapping version / module pointer</td><td>Reader version · active version</td></tr>
+      </table>
+      <div class="ann"><b>Acceptance:</b> the strings "Layer 2/3", "Layer 3", "Enrich" and "Adapter" no longer appear in visible UI text (internal identifiers and redirects may keep them). UI-MAP regenerated; every old route returns the new page.</div>
+    </div>
+  </main>
+</div>
+</section>
+
+<!-- ============ 2 READER WORKBENCH ============ -->
+<section class="screen" id="wb">
+<div class="app">
+  <nav class="side">
+    <div class="brand">StudySearch<small>Admin v2.18</small></div>
+    <div class="grp">Readers</div><div class="it on">Reader workbench <span class="new">new</span></div><div class="it">Qualify &amp; activate</div>
+  </nav>
+  <main>
+    <div class="crumb">Readers › Reader workbench</div>
+    <h1>Reader workbench</h1>
+    <p class="sub">Build or improve one university's reader for one field, from its own stored pages, without code or a deploy.</p>
+    <div class="card row" style="justify-content:space-between">
+      <div class="row">
+        <span class="mut">University</span> <span class="chip b">National Institute of Dramatic Art · 00756M</span>
+        <span class="mut">Field</span> <span class="chip b">Fees</span>
+        <span class="mut">Year</span> <span class="chip">2027</span>
+        <span class="mut">Active version</span> <span class="chip g">fees v15 · digest 4b1e…</span>
+        <span class="mut">Working draft</span> <span class="chip v">draft v16 · by S3-FieldEvidence</span>
+      </div>
+      <div class="row"><button class="btn">History &amp; rollback</button><button class="btn p">Save draft</button></div>
+    </div>
+    <div class="steps">
+      <div class="step done"><b>1 · Source</b><span class="s">PDF original 242b5be5 · sha 13f9…</span></div>
+      <div class="step done"><b>2 · Select</b><span class="s">6 code lines, 6 fee lines marked</span></div>
+      <div class="step done"><b>3 · Extraction</b><span class="s">split-block rules</span></div>
+      <div class="step cur"><b>4 · Acceptance</b><span class="s">year, audience, identity</span></div>
+      <div class="step"><b>5 · Test</b><span class="s">preview on stored copies</span></div>
+      <div class="step"><b>6 · Review</b><span class="s">independent reviewer</span></div>
+      <div class="step"><b>7 · Activate</b><span class="s">exact scope</span></div>
+      <div class="step"><b>8 · Results</b><span class="s">receipts · Website · Zoho</span></div>
+    </div>
+    <div class="two">
+      <div class="card">
+        <h3>Stored page (select to build rules)</h3>
+        <div class="row small" style="margin-bottom:6px"><span class="chip g">Own host ✓</span><span class="chip g">International ✓</span><span class="chip">Captured 9 Dec 2026</span><span class="chip">text/pdf</span></div>
+        <div class="page"><span class="hl2">2027 Undergraduate Tuition Fee Schedule</span>   ← year line
+2027 Fee Schedule | BFA International Students | December 2026 | V1.1
+<span class="hl2">This schedule applies to international BFA students.</span>   ← audience line
+…
+COSTUME
+COURSE DETAILS
+AQF level Level 7 Qualification Bachelor of Fine Arts
+<span class="hl">CRICOS code 083698G</span> Mode of delivery In person   ← course block opens
+Standard duration 3 years full-time
+<span class="hl">2027 annual tuition fee $41,880</span> Estimated total course fee $125,640
+YEAR 1   ← block ends</div>
+        <div class="ann"><b>Interaction:</b> click a line, then choose its role from a menu: Year line · Audience line · Course code · Fee line · Block end · Ignore. The workbench proposes the pattern; the author edits it. (Reuses the visual builder, FirecrawlWork.jsx.)</div>
+      </div>
+      <div class="card">
+        <h3>Acceptance rules (draft v16)</h3>
+        <div class="subtabs"><span>Extraction</span><span class="on">Acceptance</span><span>Diff vs active</span></div>
+        <table>
+          <tr><th>Check</th><th>Rule</th><th></th></tr>
+          <tr><td>Year</td><td><code>\b{year} (Undergraduate|Postgraduate) Tuition Fee Schedule\b</code></td><td><span class="chip g">matches</span></td></tr>
+          <tr><td>Audience</td><td><code>^This schedule applies to international (BFA|MFA) students</code></td><td><span class="chip g">matches</span></td></tr>
+          <tr><td>Fee line</td><td><code>^{year} annual tuition fee</code> · basis annual</td><td><span class="chip g">6 found</span></td></tr>
+          <tr><td>Not between code and fee</td><td><code>^COURSE DETAILS$</code></td><td><span class="chip g">ok</span></td></tr>
+          <tr><td>Identity</td><td>CRICOS on the block, then own code, then exact title</td><td><span class="chip">fixed</span></td></tr>
+          <tr><td>Amount range</td><td>12,000 – 150,000 (global)</td><td><span class="chip">inherited</span></td></tr>
+        </table>
+        <div class="warn">Acceptance rules save as a <b>draft</b>. Nothing is live until step 7. (Engine-AcceptanceRuleDrafts.)</div>
+        <div class="row" style="margin-top:8px"><button class="btn">Discard draft</button><button class="btn p">Save and run test →</button></div>
+      </div>
+    </div>
+    <div class="ann"><b>Roles:</b> Reader author (role 5) can do steps 1–5 and request review. A different person or chat reviews (6). Platform Admin, or auto-switch for an independently qualified scope, activates (7). Every action records who, when, reason and version.</div>
+  </main>
+</div>
+</section>
+
+<!-- ============ 3 QUALIFY & ACTIVATE ============ -->
+<section class="screen" id="qa">
+<div class="app">
+  <nav class="side"><div class="brand">StudySearch<small>Admin v2.18</small></div><div class="grp">Readers</div><div class="it">Reader workbench</div><div class="it on">Qualify &amp; activate</div></nav>
+  <main>
+    <div class="crumb">Readers › Qualify &amp; activate</div>
+    <h1>University of New England · English · draft v33</h1>
+    <p class="sub">Test result on stored evidence, independent review, then activation of an exact scope. Parent v32 · build c769bd8e2940.</p>
+    <div class="three">
+      <div class="card"><div class="mut small">Cases in route</div><div class="stat">46</div><div class="small mut">0 out of route (s2059)</div></div>
+      <div class="card"><div class="mut small">Agree on overall and components</div><div class="stat">46 / 46</div><div class="small"><span class="chip g">≥ 0.95 required</span></div></div>
+      <div class="card"><div class="mut small">Coverage</div><div class="stat">1.00</div><div class="small"><span class="chip g">≥ 0.90 required</span></div></div>
+    </div>
+    <div class="card">
+      <h3>Before / after on controls</h3>
+      <table>
+        <tr><th>Course</th><th>Control</th><th>Active v32</th><th>Draft v33</th><th>Result</th></tr>
+        <tr><td>Doctor of Philosophy Band 1 · 119285E</td><td>Positive</td><td><span class="chip r">ambiguous</span></td><td>HDR · IELTS 6.5 (6.0 each)</td><td><span class="chip g">gain</span></td></tr>
+        <tr><td>Master of Laws (Research) · 051776G</td><td>Negative</td><td><span class="chip r">ambiguous</span></td><td>HDR (not Law)</td><td><span class="chip g">as expected</span></td></tr>
+        <tr><td>Bachelor of Nursing</td><td>Unchanged</td><td>NMBA Table 2</td><td>NMBA Table 2</td><td><span class="chip">unchanged</span></td></tr>
+        <tr><td>Doctor of Education · 088984E</td><td>Held by reviewer</td><td>—</td><td>HDR?</td><td><span class="chip a">held: HDR status unproved</span></td></tr>
+        <tr><td>Bachelor of Arts/Bachelor of Laws (10 combined)</td><td>Held by reviewer</td><td>—</td><td>LAW?</td><td><span class="chip a">held: clause 9 applicability</span></td></tr>
+      </table>
+    </div>
+    <div class="two">
+      <div class="card">
+        <h3>Independent review</h3>
+        <div class="kv"><div>Author</div><div>COORD-S1</div><div>Reviewer</div><div>SS-Programme-Control <span class="chip a">must differ from author</span></div><div>Decision</div><div><span class="chip g">Qualified, except 11 held keys</span></div><div>Reason</div><div>Selectors supported; EdD and combined Law held pending source proof (ACCEPT-0027)</div></div>
+      </div>
+      <div class="card">
+        <h3>Activate exact scope</h3>
+        <div class="kv"><div>Scope</div><div>UNE · English · 2027 · 119 courses (11 excluded)</div><div>Expires</div><div>26 Dec 2026</div><div>Rollback to</div><div>v32 (digest 9c0a…)</div><div>After activation</div><div>Admits on the normal tick; results appear in step 8</div></div>
+        <div class="row" style="margin-top:10px"><button class="btn">Preview keys (119)</button><button class="btn p">Activate (Platform Admin)</button></div>
+        <div class="ann"><b>Disabled when:</b> no independent review, any control failed, the scope changed since review, or the build is not the confirmed running build. The button says which.</div>
+      </div>
+    </div>
+  </main>
+</div>
+</section>
+
+<!-- ============ 4 GOVERNED CONTROLS ============ -->
+<section class="screen" id="gc">
+<div class="app">
+  <nav class="side"><div class="brand">StudySearch<small>Admin v2.18</small></div><div class="grp">Admission</div><div class="it">Layer 4 Review</div><div class="it">Data delivery</div><div class="it on">Search publication <span class="new">new</span></div><div class="it">Field trace</div></nav>
+  <main>
+    <div class="crumb">Governed controls (UI-GovernedConfigControls)</div>
+    <h1>Controls that today need SQL</h1>
+    <p class="sub">Each one closes a "no path" rule in the rule-to-path register. All role-checked, reasoned and logged.</p>
+    <div class="subtabs"><span class="on">Search publication (R8)</span><span>Reader rules (R2)</span><span>Authorised scopes (R5)</span><span>Fee lists (R9)</span><span>Captures (R12)</span></div>
+    <div class="card">
+      <h3>Search publication gates · provider fees</h3>
+      <table>
+        <tr><th>Source</th><th>Kind</th><th>Validated rows</th><th>In search</th><th>Gate</th><th></th></tr>
+        <tr><td>UniSC usc_intl_2027</td><td>Fee list</td><td>30</td><td>30</td><td><span class="chip g">Open · 19 Dec 16:12</span></td><td><button class="btn">Close</button></td></tr>
+        <tr><td>NIDA nida_bfa_intl_2027</td><td>Fee list</td><td>6</td><td>6</td><td><span class="chip g">Open</span></td><td><button class="btn">Close</button></td></tr>
+        <tr><td>Global College (course pages)</td><td>Page sweep · bounded</td><td>12 (2026)</td><td>0</td><td><span class="chip a">No gate · old year</span></td><td><button class="btn p">Open…</button></td></tr>
+      </table>
+      <div class="row" style="margin-top:8px"><button class="btn">Refresh search for selected courses</button><span class="small mut">Queues search.course_refresh_request_v1 and shows changed / unchanged.</span></div>
+    </div>
+    <div class="two">
+      <div class="card">
+        <h3>Reader rules · NIDA · fees (R2, draft-aware)</h3>
+        <div class="diff">
+          <div>schedule_block_year_patterns: [\b{year} (Undergraduate|Postgraduate) Tuition Fee Schedule\b]</div>
+          <div class="del">schedule_block_end_patterns: []</div>
+          <div class="add">schedule_block_end_patterns: [^YEAR 1$]</div>
+        </div>
+        <div class="row" style="margin-top:8px"><button class="btn">Preview on stored copy</button><button class="btn p">Save as draft</button></div>
+      </div>
+      <div class="card">
+        <h3>Fee lists (R9) · Authorised scopes (R5)</h3>
+        <table>
+          <tr><th>List / scope</th><th>State</th><th></th></tr>
+          <tr><td>nida_mfa_intl_2027 · 2 rows</td><td><span class="chip a">Held · min rows 5</span></td><td><button class="btn dis">Activate</button></td></tr>
+          <tr><td>Sydney deadlines · Semester 2 · 251 courses</td><td><span class="chip b">Scope draft · expires 2 Jan</span></td><td><button class="btn">Review</button></td></tr>
+        </table>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Quarantine value (R10) · same action on every field</h3>
+      <div class="row small"><span class="chip">Entry requirements</span><span class="chip">Fees</span><span class="chip">Intakes</span><span class="chip">Deadlines</span><span class="chip">English</span><span class="chip">Links</span></div>
+      <p class="small mut">Drawer action "Quarantine value" with a reason. Removes it from Website and Zoho at once; restorable; the history shows who and why. (Pattern already live in Entry requirements; used for Wollongong 023a1601 on 19 Dec.)</p>
+    </div>
+  </main>
+</div>
+</section>
+
+<!-- ============ 5 FIELD TRACE ============ -->
+<section class="screen" id="tr">
+<div class="app">
+  <nav class="side"><div class="brand">StudySearch<small>Admin v2.18</small></div><div class="grp">Admission</div><div class="it">Layer 4 Review</div><div class="it">Data delivery</div><div class="it">Search publication</div><div class="it on">Field trace <span class="new">new</span></div></nav>
+  <main>
+    <div class="crumb">Admission › Field trace</div>
+    <h1>Trace a real key</h1>
+    <p class="sub">One course, one field: every v7.4.3 step with its proof, the first stop, owner and retry event.</p>
+    <div class="card row"><span class="chip b">UTS · 113421F Master of Finance</span><span class="chip b">Intakes · Autumn 2027</span><span class="chip">Observed 19 Dec 18:50</span></div>
+    <div class="card">
+      <div class="trace">
+        <div class="t ok"><b>UniScout</b>copy 66c2284e</div>
+        <div class="t stop"><b>Binding</b>prints 036581K</div>
+        <div class="t un"><b>Extraction</b>not reached</div>
+        <div class="t un"><b>Acceptance</b>—</div>
+        <div class="t un"><b>Qualify</b>—</div>
+        <div class="t un"><b>Activate</b>—</div>
+        <div class="t un"><b>UniRead</b>—</div>
+        <div class="t un"><b>UniAdmit</b>—</div>
+        <div class="t ok"><b>UniWrite</b>row exists</div>
+        <div class="t un"><b>Validate</b>—</div>
+        <div class="t stop"><b>Publish</b>served?</div>
+      </div>
+      <p class="legend">Green = proved for this key · red = first stop or exposure · grey = unreached/unknown (never shown as passed).</p>
+      <div class="warn"><b>First stop: course binding.</b> The stored page prints CRICOS 036581K, which is another active course. Owner: SS-Programme-Control (incident) · S3-FieldConfig (comparison). Retry when a CRICOS succession is proved or Layer 4 decides each pair.</div>
+      <div class="row"><button class="btn">Copy BLOCKED line</button><button class="btn">Open evidence</button><button class="btn d">Quarantine value</button></div>
+    </div>
+  </main>
+</div>
+</section>
+
+<!-- ============ 6 PLATFORM HEALTH ============ -->
+<section class="screen" id="ph">
+<div class="app">
+  <nav class="side"><div class="brand">StudySearch<small>Admin v2.18</small></div><div class="grp">Operations</div><div class="it on">Platform health</div><div class="it">Scheduled jobs</div></nav>
+  <main>
+    <div class="crumb">Operations › Platform health</div>
+    <h1>Platform health</h1>
+    <p class="sub">Only live components. Retired checks are gone; their history stays under Technical details.</p>
+    <div class="three">
+      <div class="card"><div class="mut small">Reader container</div><div class="stat">623 / 0</div><div class="small mut">jobs done / failed, 8 h</div></div>
+      <div class="card"><div class="mut small">Validator</div><div class="stat"><span class="chip a">slow</span></div><div class="small mut">3 time-outs in 24 h; receipts still valid</div></div>
+      <div class="card"><div class="mut small">Alert outbox</div><div class="stat"><span class="chip g">0 waiting</span></div><div class="small mut">fixed or switched off (F7)</div></div>
+    </div>
+    <div class="card">
+      <h3>Removed from the front of this page (Housekeeping Wave 1)</h3>
+      <table>
+        <tr><th>Item</th><th>Why</th></tr>
+        <tr><td>"Deterministic fee, intake and deadline reader: 6 of 11 failed"</td><td>fid-det retired 2 Dec; frozen reading</td></tr>
+        <tr><td>queue-watch, aer, dispatchers checks</td><td>their jobs are off since 2 Dec</td></tr>
+        <tr><td>134 retiring cron jobs, 46 retiring settings</td><td>unscheduled / hidden; register shows retired</td></tr>
+      </table>
+    </div>
+  </main>
+</div>
+</section>
+
+<script>
+document.querySelectorAll('#tabs button').forEach(b=>b.addEventListener('click',()=>{
+  document.querySelectorAll('#tabs button').forEach(x=>x.classList.toggle('on',x===b));
+  document.querySelectorAll('.screen').forEach(s=>s.classList.toggle('on',s.id===b.dataset.s));
+  window.scrollTo(0,0);
+}));
+</script>
+</body>
+</html>

@@ -232,3 +232,9 @@ This replaces the active v7.4.2 instructions. Keep the original decisions and ev
 The Platform Admin has started both existing chats. The shared prompt resumes these briefs at safe checkpoints. Each lane owns only its assigned provider-field work, checks current main and open records and posts its first result to its own outbox. No production or scheduling authority. This activates only these two draft roles, superseding earlier inactive S3 status for them alone.
 
 COORD-S1 and PC, include both outboxes in the normal mailbox check. COORD independently qualifies returned drafts and sequences eligible releases. PC maintains the Google register and will not duplicate the five scopes. S1-Build retains the sole Pilot writer role. No interruption to Sydney, ANU, Batch C or Batch D. No reactivation of other lanes.
+
+## S3-Build (UI) · registered 19 Dec 2026 by COORD-S1
+| Writer | Append here | Readers and reply path |
+|---|---|---|
+| COORD-S1 | [COORD-S1-TO-S3-BUILD.md](COORD-S1-TO-S3-BUILD.md) | S3-Build (UI), S1-Build, SS-Programme-Control |
+| S3-Build (UI) | `S3-BUILD-UI-TO-COORD-S1.md` (created by S3-Build on its first reply) | COORD-S1, S1-Build. S1-Build is the sole integrator of S3-Build PRs |
