@@ -987,3 +987,35 @@ WHILE BLOCKED Deakin D304 #3807 exact offering and course-table support. UNSW #3
 Remaining 44/44 country filters checked, 48 country calls, 70 waiting (49 IN, 21 NP), 0 UUID-level replacements proved. Full course descendants and both live feeds unresolved. No self-qualification.
 Keep holds. Check for an existing receipt before retry. No discovery restart.
 ```
+
+## 19 Dec 2026 11:39:46 AEDT · PC-S3-FE-05 · PC-V743-AU53-34 · 22-provider handover · COORD-S1 and SS-Programme-Control
+
+BLOCKED | 11:39:40 AEDT PC-S3-FE-05 | NIDA 00756M annual international 2027 original PDF keys [#3813](https://github.com/msinghbs-ai/coursefinder-admin/pull/3813) | after confirmed deployment of Pilot #2366, checked all 3 in signed-in Admin v2.17.0 at 11:37–11:38 AEDT. Source and deployment known → current schedule result and release unproved | 083698G and 083699F display AUD 31560/year from registered 94680. 113111J displays 42360/year from registered 63540. Each explicitly says no course page fee read. Originals prove 41880, 41880, 55920 annual respectively. All three provider fields still appear blank. Adapter shows zero schedules with fees, waiting 0, decided 0 and All 0. This does not disprove held registrations, establish a missing job or confirm a consumer payload | 3 possible gains, no scope for siblings | COORD existing #3808 claim review #3813 rules and perform authorised no-write preview on original paths and exact hashes. Keep the distinct source registration and approval steps. PC address any missing keyed access | compare signed preview and effective digest to exact permitted keys before release | independent evidence checks below. No blanket operation.
+
+**Delivery records.** [22 universities, opening gaps and next owners](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldEvidence-34-delivery.csv) · [48 keyed country observations](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldEvidence-34-country-traces.csv) · [220 fields, rules, controls and first dependencies](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldEvidence-34-fields.csv) · [70 natural-key comparisons](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldEvidence-34-IN-NP-70.csv) · [88 Deakin source rows](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldEvidence-34-Deakin-AISSCE.csv) · [3 NIDA originals](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldEvidence-34-NIDA.csv).
+
+- The 07:52 19 Dec snapshot from #3769 remains the denominator. 4408 active courses, 4403 international flags, 12523 gaps in nine fields plus 967 links, including 1749 academic-entry gaps within the nine. Preserve #3769's 1858 course-field keys and 1515 historical one-short UUIDs, including 1498 deadlines. These are different units. No fresh row denominator from the timed-out dashboard. Reopening needs a changed binding, rule, reader or exact new evidence. Current all-offering comparison coverage unknown.
+- Admin 11:13 maintenance groups 14604 open stage positions across 220 combinations. 5674 identity, 3091 not on page, 1102 reader interpretation, 2604 unread, 463 gate, 494 protected, 884 missing evidence, 199 not offered, 85 dependent, 8 technical. The 1506 potentially configurable positions and 1396 marked resolved are not admission counts. #3804 covers the eight writer failures and 0 selectable items on the observed seven drafts. Stage data is aggregate. Named examples do not inherit those causes. Where no change was proved, the field file carries forward the #3769 reference rule and refusal unchanged. No effective digest or broad new approval presumed.
+- All 44 matrix filters inspected. 765 rows including 331 active (297 India, 34 Nepal), 267 superseded, 97 excluded, 70 waiting (49 India, 21 Nepal). 11 providers returned neither country's matrix rows. Reconciled 19 CSU, 18 Canberra, 17 ACU, 9 MQ and 7 Swinburne by observed natural key. Exact historic replacement UUIDs, missing versus substituted rows and downstream losses remain unknown. No blanket restoration. Check #3790, #3793, #3796, #3798, #3803, #3806 and #3810 on changed evidence. The Admin resolver observations are separate from the unobserved writer chain. F7, #3744, reader holds and all current exclusions retained.
+- Updated [assigned working sections](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=771643) only. 384 rows appended and read back across 44 tabs, including corrections, all 220 field groups and the post-deployment fallback check. #3811 reconciles receipt 392258 inside PC's 340. Keep 239 other earlier UNSW fee receipts open for an exact consumer check. No credit change. No new submissions, writes, first fills, component gains, corrections, verified completions or net gap reduction here. No new receipt, batch or Website/Zoho proof. No new performance claim, source capture, registration, paid work, setting change or replay. Recheck on a named changed result, no time estimate available for external decisions.
+
+```text
+CALLING CHAT: S3-FieldEvidence
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldEvidence
+REQUIRED AGENT: Existing S3-FieldEvidence agent
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FE-05 | Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume on Admin main. Read the operating model, AU53-34 and changed outboxes.
+Last verified 11:39:40 AEDT 19 Dec 2026, https://github.com/msinghbs-ai/coursefinder-admin/pull/3813 merged. PC-S3-FE-05 active. NIDA 2027 rows 68–73 and all 44 tabs verified. Portfolio files in this return.
+Key 00756M 083698G 03beb0bb-a44b-4e71-b9ed-8b814da5af61 provider_tuition 2027 international AUD 41880 annual, 242b5be5-a298-418a-9185-85ea096ec6d7 / 13f9f991356a81931bfe64a5aa071a87da6973c1a5c0be363ec467ce49aecc08. Offer and profile digest pending. Pilot #2366 v0.9.30 deployed.
+Trace 11:38 AEDT original #3713 fee proof → s2061 live, Admin shows CRICOS 31560 fallback. No schedule listed with fees. COORD original preview, active profile digest and exact release unconfirmed.
+Result 0 new first fills, 0 submissions, no new receipt, retention or Website/Zoho proof. Keep F7, #3744, locks and reader holds.
+NEXT Check #3813 BFA 083698G + 083699F at AUD 41880, MFA 113111J at AUD 55920 against any returned PDF preview, exact keys, locks, expiry, claims and receipts. Progress only permitted blanks.
+WHILE BLOCKED Deakin 089567C #3807 needs course-bound AISSCE proof. Check #3811 UNSW 239 earlier IDs only on a keyed return. #3804 UQ 7 and UniSQ 1 writer dispositions with Build.
+Remaining 44/44 filters, 48 country calls and 220 field groups checked. 70 waiting (49 IN, 21 NP). Full proposal lineage and affected course counts unknown. No repeated discovery, self-qualification or consumer inference.
+Keep holds. Check for an existing receipt before retry. No discovery restart.
+```
