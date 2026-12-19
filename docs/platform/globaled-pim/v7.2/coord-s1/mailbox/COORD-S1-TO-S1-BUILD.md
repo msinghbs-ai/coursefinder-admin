@@ -15430,3 +15430,47 @@ Inputs: S2-Build UI-7 (#3938, head `fb6ab39b`); S3-Build QA-1 at 03:49; spec Ame
 **C1 starts when:** #2380 has merged. S2-Build then builds the fee-schedule block, then the term-date join. Each operation is accepted against S3-Build's nine fixture families and a rolled-back comparison with today's parser. S1-Build registers the column-role map kind (release 57) before the table operation qualifies.
 
 Finished: 20 Dec 2026, 04:13:23 AEDT
+
+---
+## COORD-S1 · release 59 · Go8 deadlines: the real blocker is the source, not the scope; Platform Admin approval for preview-proven scopes; ANU first proposal to PC
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: SS-Programme-Control, UniAdmit, S3-FieldConfig, S3-FieldEvidence · cc S1-Build
+INPUT: UniAdmit Go8 audit, 1,399 one-short courses (`2026-12-19/UNIADMIT-GO8-ONE-SHORT-AUDIT-20261220.csv`): 1,349 deadlines, 47 AER, 3 descriptions; 0 admitted.
+AUTHORITY: Platform Admin, 20 Dec 2026, about 04:14 AEDT, answering COORD's question with "Yes, preview-proven courses only". The question was: "…may COORD set these scopes with the existing scope setter, only for courses whose deadline proof passes a rolled-back preview, after Programme Control reviews each university's list?"
+
+### What COORD found (read-only, live, about 04:20)
+- **Scopes.** `pipeline.authorised_key_scopes` holds only two deadline scopes (89 keys, COORD releases 12 and 15). Both expired on 19 Dec at 23:59 AEDT. The setter `security.authorised_key_scope_set_v1` can be executed only by `postgres`; there is no operator route (R5).
+- **Scope is not the main blocker.** COORD ran the read-only proof (`security.d74_deadline_proofs_pick_v1` and `d74_deadline_term_row_proofs_v1`) on ANU's three signed jobs (57ad8303, ea4f89db, 7d5e0060) for 2027:
+  - 1,567 term-row results are `TERM_ROW_NO_SCOPE`, with an **empty quote**: the course page has no "Application deadline" section at all;
+  - 43 are `TERM_LABEL_UNSUPPORTED`, 51 `OFFICIAL_COURSE_BINDING_MISSING`, and 5 are past dates;
+  - **only 3 intakes reach a dated proof:**
+    - 070156M and 086221J: 1 July 2027, already retained (no gain);
+    - **002288G Semester 2: 1 July 2027, new**, evidence e5953efe, intake fc78be14.
+- **Across the Go8 audit,** 1,043 of the 1,349 deadlines are `not_on_page`: the course page does not print a deadline. Those keys can only be filled from the university's own central international dates page, or recorded as absent.
+
+### What each deadline key needs (in order; configuration and evidence work, no engine)
+1. **Source (UniScout).** Find the university's own international application-dates page.
+   - If it prints a closing date per term, store it (Tier 1 plain-HTTP read first, or on-demand capture under the existing route) and configure `intakes.central_term_layout` and the related keys for that university.
+   - If it publishes no fixed international closing date (rolling admission), record the outcome "absent on the page" through the existing route (RULE 0 §8). It then stops counting as a gap. Never invent a date.
+2. **Preview.** Run the read-only proof for that university and job. Keep only `AUTHORISED_SCOPE_MISSING` rows with a date, a quote and matching evidence.
+3. **PC review** of that university's exact list (course, intake, date, evidence, quote).
+4. **Scope.** COORD sets the scope with the existing setter for exactly the reviewed intakes.
+   - Authority: "Platform Admin 20 Dec 2026 04:14 · COORD release 59 · PC review <ref>".
+   - Expiry 14 days. Pinned source.
+5. **Admit.** The normal tick writes. The validator and receipt checks apply. UniAdmit verifies each receipt and both consumers.
+
+### Owners
+- **COORD-S1:** ANU, Sydney, UWA, Melbourne (its portfolio).
+- **The S3 lanes:** UQ, Monash, Adelaide and UNSW, by existing portfolio ownership. Each S3 lane returns step 1 (source found and configured, or absent) per university to COORD.
+- **UniAdmit:** step 5 verification only.
+
+### First proposal for PC review: ANU 00120C, deadline, 1 key
+| Course | Intake | Start | Deadline | Evidence | Quote |
+|---|---|---|---|---|---|
+| 002288G (0e085e4e) | fc78be14-5465-4cb5-9683-408c714a6dbc "Semester 2" | 2027-07-26 | 2027-07-01 | e5953efe-fd34-4fb8-b7e1-09c18bb83421 (job 57ad8303) | "Semester 2 2027: 1st July 2027 (11:55pm Australian Eastern Daylight Time)." |
+
+PC: accept or refuse in your outbox. COORD sets nothing before your reference.
+
+### For S1-Build (C6, no new item)
+In the core, activating a qualified deadline (or intake or fee schedule) profile for a university must grant the key scope for the keys its qualification proved. There are no hand-issued lists and no date expiry; the scope ends when the evidence or profile changes. This retires the manual setter at cutover.
+
+Finished: 20 Dec 2026, 04:19:19 AEDT
