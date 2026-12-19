@@ -748,3 +748,90 @@ Assignment: Master Plan §3b · #3800 read selection, addressed to COORD-S1 and 
 BLOCKED | 11:35:38 AEDT PC-S3-FC-05 #3800 | Monash 00008C 121158E faba460e, C2013 ev 51ea59d2 is the above-limit rejection control only | Build's row-count screen → recovery item identity unproved | 47 within earlier count test, no matching pending item IDs or verdicts supplied. A pending course_entry_first_read item is required for stored replay. A held_partial outcome alone does not establish one | 47 candidates reported across the wider set, eligible count unknown | COORD reconcile current course, pending item, source hash and actual single-course plan. PC retain protected decision for 134 above 19 | retry only on current authorised route and exact eligible proof | checking the existing outcome register and incident controls
 
 Pilot [planner](<https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/270a66be722da11b24123fb16278eefa5ec961a9/supabase/migrations-archive/20261107130000_cf247_aer_stored_read_recovery.sql#L120-L179>) and [first-read selector](<https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/270a66be722da11b24123fb16278eefa5ec961a9/supabase/migrations/20261201170000_cf247_s1364_aer_e16_refused_page_waits.sql#L41-L109>) are separate. With a pending item, check same page, no busy or superseding read, retained rows, recomposed count and correction gate. Without a pending item, separate courses with active or proposed requirements from actual first-read gaps. A higher limit alone cannot admit any. Check the live selector and avoid the provider Run action, which may include unrelated sources. No execution, SQL, capture, spend or setting change. Retain #3805, #3773–75 and #3794 holds.
+
+## PC-S3-FC-05 · AU53-34 · 19 Dec 2026 11:44:10 AEDT · #3812 resolved to 47 keys · #3815 read evidence
+
+Calling chat: SS-Programme-Control  
+Responding chat: S3-FieldConfig · Codex / GPT-6 / Not exposed  
+Assignment: #3797, #3800 · F-AER and F-INT · Master Plan §3b · COORD-S1 and SS-Programme-Control
+
+BLOCKED | 11:44:10 AEDT PC-S3-FC-05 #3800 | Deakin 060431B fd56dbda-57a7-4e74-8853-a93adc70bb94 item 7a7c9895-c228-450a-9073-890a38768df2 hash 1836e98ed4ff | only pending course item among 47 → corrected read still drops 6 printed requirements | signed status shows 1 waiting candidate, 0 complete packets, 0 active course rows | 1 item held, 46 with no review ID | COORD and PC preserve Layer 4. Reconcile the missing six on that item with its existing owner | changed complete proof only | 14 distinct first-read checks below
+
+**No eligible stored replay identified.** Signed-in Admin v2.17.0 at 1920 × 975, client 1920, DPR 1. [Entry requirements](https://coursefinder-pilot.techm.workers.dev/#entry-requirements) → Resolution inspection → Course outcome register, built 19 Dec 11:26:23 AEDT, 30,995 rows. Export SHA-256 588ce77fb01adac3791cc0f57d8963b2b98999d41060fb0d3b47b0d61d264f50. Filter read_reason held_partial: over_row_limit, count distinct UUIDs. **181 = 179 AU + 2 NZ**. 134 above 19 (all AU), 47 at or below 19. This reproduces Build's split by printed row count. Current caps attributed to #3800 only. No live cap change. For all 45 AU keys checked Course entry requirements → Course title or code (UUID) → Read / refresh status, 11:40–42 AEDT. No Run action. NZ excluded.
+
+| Observed status | Count | Disposition |
+|---|---:|---|
+| Ready to start, no course rows | 14 | 6 UniSQ with no active provider answer in this report. 8 provider-level only (2 ACU, 1 Flinders, 5 UNSW). COORD check the automatic first-read selection and return exact status or exclusion to the owning teams. |
+| Ready to start, active course rows | 19 | 13 Adelaide, 6 Deakin. Compare missing components against newer bound copies. Preserve the active rows. Excluded by first-read selection while active. |
+| Already up to date | 6 | 1 Adelaide, 1 ANU, 1 Deakin, 3 Wollongong. Same stored copy, active course rows. No repeat. |
+| Source unavailable | 5 | Exact-title identity refused by this control. Compare the operative AER title rule and binding, no relaxation. |
+| Waiting for a person | 1 | Deakin above. This is a completeness hold. No decision-ready packet. |
+| Outside AU53 | 2 | CH3730 and WK2342 in NZ. No pending ID. No action. |
+
+**Two separate issues for PC and COORD.** [Single-course plan](<https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/270a66be722da11b24123fb16278eefa5ec961a9/supabase/migrations-archive/20261110220000_cf247_aer_read_now.sql#L287-L354>) offers a new AI course read on the 33, with possible cost and Layer 4 review. The 33 all display a newer stored copy than the last skipped read. They are neither a pending-item replay nor an independently qualified admission. Do not start a provider run. For 14, check [first-read selection](<https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/270a66be722da11b24123fb16278eefa5ec961a9/supabase/migrations/20261201170000_cf247_s1364_aer_e16_refused_page_waits.sql#L41-L109>), deterministic outcome, retry signature, active/proposed rows, current authority and effective source before release. A permitted automatic selection may still have separate blocks. Start with 094756M, then its five UniSQ siblings. There are **51 existing course rows** across 25 of the 45 AU courses, no attribution as gains.
+
+BLOCKED | 11:44:10 AEDT #3812, 094756M 3895e4e7-6e00-4b2b-a3a4-969c7ab1189c | last read states 8 requirements, limit 6, E13 → register classifies as no_requirement_published | 24 of 181 misclassified as source absence on this evidence, 9 of 47 and 15 above 19 | PC route to Build for the existing [outcome classification](<https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/270a66be722da11b24123fb16278eefa5ec961a9/supabase/migrations-archive/20261030300000_cf247_aer_course_outcome_register.sql#L98-L130>), skipped after row limit is a technical hold. Preserve real absence control 097033M (read_reason says page does not state it) | recheck on changed classifier and next build. No code authority implied | continue CM33
+
+### Exact comparisons for #3800
+
+CHECK = 14 inspect selection, ACTIVE = 19 preserve active rows, SAME = 6 no retry, IDENTITY = 5 denied, L4 = 1 incomplete. Hash is the current stored prefix displayed by the status panel. Old need/limit is from the refused read, not a count from the newer copy. Dates in 2026 AEDT. NZ carries only export evidence.
+
+| Code | Course ID | Old need/limit | Stored prefix | Copy / last read | Active course rows | Action |
+|---|---|---:|---|---|---:|---|
+| 079454F | faee028a-a344-4fd8-8eb4-07a6fb3e3fec | 7/6 | 84a36847b28f | 5 Dec / 11 Nov | 0 | CHECK |
+| 001300B | 3eba7c00-63e7-4880-9d66-c4820a68cecb | 7/6 | 009d773f8f08 | 12 Dec / 11 Nov | 0 | CHECK |
+| 107187F | b2d6fa2f-9df2-4066-b2a3-4c918fdc1686 | 7/6 | cca0a15ee8ce | 5 Dec / 13 Nov | 0 | CHECK |
+| 094756M | 3895e4e7-6e00-4b2b-a3a4-969c7ab1189c | 8/6 | e960f3ece433 | 6 Dec / 11 Nov | 0 | CHECK |
+| 092730D | 9ee24339-c7ac-45e7-a1ef-54f95ae0a1d6 | 10/6 | 6412d08310f9 | 6 Dec / 12 Nov | 0 | CHECK |
+| 093873C | a52a13a6-b97f-4a17-b46b-ace7ef1fb4f3 | 7/6 | 93c2ccb2830f | 6 Dec / 12 Nov | 0 | CHECK |
+| 077427C | fcea2ea4-ead8-4363-b281-be9a4d0500c1 | 7/6 | a5b40b975e58 | 6 Dec / 12 Nov | 0 | CHECK |
+| 093153B | ed688549-f9c2-4695-8793-2fdeaf0fe8d3 | 12/6 | 38876bc4c336 | 6 Dec / 13 Nov | 0 | CHECK |
+| 062647C | 9d6a52e2-2b22-4848-86e7-7602ef127295 | 7/6 | 330149aff6d8 | 6 Dec / 13 Nov | 0 | CHECK |
+| 0101081 | 2bc98808-548a-4c6d-b3b6-d2343a237afe | 11/9 | 7f67ff8738dd | 11 Dec / 27 Nov | 0 | CHECK |
+| 0101083 | e2f45dd6-f946-4e57-bac4-6abc80705c06 | 10/9 | a39e06e62091 | 15 Dec / 27 Nov | 0 | CHECK |
+| 077867A | 3a4487e5-023f-4164-8a3d-7111ebb81049 | 11/9 | c9c960bc0df3 | 11 Dec / 27 Nov | 0 | CHECK |
+| 008727G | 6c3167f1-879a-499b-85b0-b1c3dbce5e6f | 10/9 | cac787414f19 | 11 Dec / 27 Nov | 0 | CHECK |
+| 081121J | 989f993b-8f82-4b29-9941-8e9bfc229294 | 10/9 | b212af54c385 | 14 Dec / 27 Nov | 0 | CHECK |
+| 115675A | 08340795-d6e3-491c-9eb7-3dca11f42db9 | 8/7 | 9492298faaae | 3 Dec / 11 Nov | 3 | ACTIVE |
+| 115711B | adb0fd6b-d06f-4e2f-895e-60b92adf37d3 | 8/7 | 2ddb653a0ae0 | 3 Dec / 13 Nov | 3 | ACTIVE |
+| 115713M | 67a8bc26-6bf7-4ea9-b2cc-c84e60ac8039 | 9/7 | cda77cd2a11f | 3 Dec / 13 Nov | 3 | ACTIVE |
+| 115738B | 5831260c-d681-47c4-a7d7-0ea2516938c5 | 9/7 | 92dfc1d19990 | 3 Dec / 13 Nov | 3 | ACTIVE |
+| 115739A | c0dc5799-d71f-4316-a482-1da5321ec8b0 | 9/7 | eae03b4cf639 | 3 Dec / 13 Nov | 3 | ACTIVE |
+| 115749K | ed9739e8-c601-45ff-b393-79b4b36aa5e2 | 8/7 | a1d09f2bff5d | 3 Dec / 13 Nov | 3 | ACTIVE |
+| 118396F | 8471e59f-4d01-4d1e-81e8-2979190a00cf | 8/7 | 0d447a56c4dd | 3 Dec / 13 Nov | 3 | ACTIVE |
+| 119371G | 94b7966c-6f9a-4825-bf63-d32ac1f2390d | 8/7 | d14b0884da0e | 3 Dec / 13 Nov | 3 | ACTIVE |
+| 115751E | 78e2fc66-fa65-4f77-acd0-b47616bcba98 | 8/7 | 6ee910e29df6 | 3 Dec / 13 Nov | 3 | ACTIVE |
+| 115761C | faad444e-6b44-464b-b27d-c658e97e68eb | 8/7 | 777cb6a0f0e9 | 3 Dec / 13 Nov | 3 | ACTIVE |
+| 115763A | b12d4f7e-f1c0-47b9-b913-66b4f32a6de8 | 14/7 | fc1bf226053e | 3 Dec / 13 Nov | 3 | ACTIVE |
+| 115954E | d8fe91a6-c3aa-4844-9b9f-f48100bf73f4 | 17/7 | a36d12069aff | 3 Dec / 13 Nov | 1 | ACTIVE |
+| 115955D | 57d89615-07f1-48ba-a837-b9095ff63f1f | 16/7 | 56bdcf634ff9 | 3 Dec / 13 Nov | 1 | ACTIVE |
+| 089566D | 1980ab1b-8ff2-4c52-8df0-de8c3708149c | 8/7 | 9cc70cca3dac | 5 Dec / 27 Nov | 1 | ACTIVE |
+| 113508K | cc073821-0b14-4e6f-8467-c13db66aebb7 | 10/7 | b60fa1a97b84 | 5 Dec / 28 Nov | 1 | ACTIVE |
+| 116267J | c2d3425d-5e54-4cc4-bbff-8f345552d240 | 8/7 | 12b1bb323f3d | 5 Dec / 28 Nov | 1 | ACTIVE |
+| 075376C | 10d34659-8bf9-4396-8745-49d4a21b7741 | 8/7 | 38c23d9cccd0 | 3 Dec / 27 Nov | 1 | ACTIVE |
+| 097569A | 93cf98c6-bf77-4c9b-8f95-3d11b704ad60 | 12/7 | 9b12b2f455c0 | 5 Dec / 28 Nov | 2 | ACTIVE |
+| 089567C | 04ebf3a8-7c45-49ed-8bfc-34aa52ee2608 | 11/7 | 21bf8ba62d34 | 3 Dec / 27 Nov | 1 | ACTIVE |
+| 115693K | 4915af52-a2b2-42a5-a920-0c832cf0fe80 | 13/7 | 3a5e18c1a636 | 2 Nov / 27 Nov | 4 | SAME |
+| 043746B | 01a4a135-0976-4acf-9d63-b4efe1082501 | 13/11 | 313f5a7d25c4 | 3 Nov / 28 Nov | 1 | SAME |
+| 080118A | a4db6f7d-9d96-4ba0-af41-4851b3c25371 | 8/7 | 5059f411bf35 | 2 Nov / 28 Nov | 1 | SAME |
+| 120007F | e59d6416-a8ce-4993-83bc-44d86d213208 | 8/6 | d918e9954217 | 2 Nov / 13 Nov | 1 | SAME |
+| 120008E | 167a2cb3-c2b5-42db-a8b1-abb461bd00ac | 7/6 | 176d10aa8fa3 | 2 Nov / 13 Nov | 1 | SAME |
+| 120009D | 2162d4a3-50c7-460e-b6d8-e1a00e13114a | 8/6 | 107fa0cd45ad | 2 Nov / 13 Nov | 1 | SAME |
+| 111443E | 85c01cc3-c8e8-4ac5-93b3-0e54083bbc52 | 11/7 | 87920618bd8a | 2 Nov / 12 Nov | 0 | IDENTITY |
+| 111440H | 9164830d-516d-400d-a82d-63adc50ae2e0 | 17/7 | 847eeaefe952 | 2 Nov / 13 Nov | 0 | IDENTITY |
+| 064187K | 8fd77ee3-9e47-450f-80a7-6a2bec717e4b | 7/6 | a0227893262e | 2 Nov / 11 Nov | 0 | IDENTITY |
+| 116129H | 47c1b003-0208-48b2-8b33-4025806084a3 | 7/6 | 35896320ae64 | 2 Nov / 13 Nov | 0 | IDENTITY |
+| 114684H | b6c856d6-cf69-479c-a759-e5a0f773bc73 | 12/6 | b252302d22d6 | 6 Dec / 11 Nov | 0 | IDENTITY |
+| 060431B | fd56dbda-57a7-4e74-8853-a93adc70bb94 | 8/7 | 1836e98ed4ff | 19 Nov / 29 Nov | 0 | L4 |
+| CH3730 | cea662c7-272a-410c-a2b2-eb12ebd2c2dd | 14/6 | — | — | — | NZ |
+| WK2342 | 48fb18ef-3ed4-40a0-9947-3f8aa288920a | 7/6 | — | — | — | NZ |
+
+### Incident update · 00219C CM33 and 00099F
+
+BLOCKED | 11:44:10 AEDT PC-S3-FC-05 #3794 | CM33 105148G 98a5f794-9e8f-4dda-abdf-47f9803577d8 | Admin list 8 March 2027, detail Term 1. Two D74 proofs have the same value → actual originating write and applicable clause still absent | 1 course. [Coverage](https://coursefinder-pilot.techm.workers.dev/#coverage) release 20261217185600, both paths 12–19 Dec 11:38 AEDT, 16 attempts | COORD and PC get original signed intake receipt, source boundaries and actual consumer fields. No withdrawal or inference about the origin | changed evidence or authorised incident disposition | compare proof inputs below
+
+- ar:117515, 17 Dec 18:00, build c769bd8e2940, settings d4001a0cf76e, rules 3baf1d9f4f, hash 347d3cb19926, FIELD_HELD_LEFT_TO_SWEEP. No writer decision for this page in recent batches.
+- ar:20136, 14 Dec 10:17, build 8932310b5ecc, settings bbf91b001488, rules a50b1e7ac2, hash 62cc5e1615c5, run 890 FIELD_ALREADY_FILLED, same_course true and proof_ok true. Both proofs show session Term 1 2027-03-08, campus empty, calendar_scope null, year_basis page, 12 quote characters. Neither is the original receipt or proves an adjacent-card error. Preserve CL29 097033M. No reader confirmation.
+- UTS 113421F had zero attempts in that seven-day diagnostic search. This does not clear older writes. AER export shows one active course row each on 113421F (exact title) and 036581K (CRICOS). Check dependent provenance. Preserve #3773–75, #3780–82 and #3805. No actual consumer response in this diagnostic view.
+
+**This check:** 45 Australian statuses and 2 NZ exclusions. 0 ready stored replays, 0 qualified exact admissions established, 0 submitted, 0 written, 0 new retained or published results verified. No AI calls, tokens or cost, no Firecrawl credits, no production setting, SQL, cron, replay or transfer of ownership. Shared balances unknown. Next work is the two CM33 proof inputs, signed incident evidence and exact authorised outcomes.
