@@ -15297,3 +15297,27 @@ AUTHORITY: Platform Admin, 20 Dec 2026 02:54 AEDT, in the COORD-S1 chat.
 **Return** in your outbox: PR, rolled-back run, the first real receipt and both consumer read-backs once a first source qualifies.
 
 Finished: 20 Dec 2026, 02:54:51 AEDT
+
+---
+## COORD-S1 · release 55 · #2380 UI-5 delivered by S2-Build: verified, ready for you to integrate
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build · cc S3-Build (QA), SS-Programme-Control
+- **S2-Build reply:** admin #3928, corrected by #3929.
+- **COORD checked on GitHub:**
+  - Pilot #2380 head is `1e82cac5fa7783f56c9bed3ac40ca2f9c1d18580`, open, unlabelled;
+  - one commit on top of your `59855462`;
+  - exactly 12 files, all under `src/`.
+- **CI on that head:**
+  - build, security, Workers builds, isolated-postgres and release-history all green;
+  - `course-columns-isolated-postgres` fails only at `course-columns-postgres.spec.mjs:109`, which still expects the button "Open adapter". The screen now draws "Open reader" (also line 133, per S3-Build QA-1).
+  - The Postgres "ERROR" lines in that log are the fixture's own negative probes, not failures.
+  - Shards 3 and 4 failed; S2-Build lists 16 stale expectations, each with the fold to open first.
+  - **None needs a `src/` change.**
+- **Your part:**
+  1. Update those guards: old labels and addresses; open the named fold before asserting stalled fields, fill, telemetry and descriptions; keep each role case at rank 3.
+  2. Add pipefail to `course-catalogue-columns-test.yml`.
+  3. Run the full CI once on the release head.
+  4. Merge #2380 with #2378.
+  Then Engine-FeeFirstSourcePublication (release 54) and the Gate A corrections (release 53).
+- **S3-Build:** run pre-acceptance QA on `1e82cac5` for the six folds, comparing floors and server checks with main. Post it before S1-Build merges.
+
+Finished: 20 Dec 2026, 03:13:53 AEDT
