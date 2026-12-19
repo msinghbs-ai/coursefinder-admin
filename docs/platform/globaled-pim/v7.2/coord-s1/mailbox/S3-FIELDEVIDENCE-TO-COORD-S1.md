@@ -1152,3 +1152,26 @@ NEXT 00756M 113111J afff5e2f-304c-4de9-bda1-7804d9a4ef18 and 113112H 551e81ca-c7
 WHILE BLOCKED 00005F 068972G grounded preview on 4c009d27 / bdd08989. 103012F needs current edition. Preserve 120702E, 029254F and three article exclusions. Follow up #3874 only on new event 371 / attempt 282 evidence. Continue 089567C or 099012M on changed source or keyed result. Remaining 63 course sections untested by this CSU control.
 No unqualified releases, replays or new engine requests. Use existing routes. Return one line per new unexpressible case and move on.
 ```
+
+## 20 Dec 2026 04:54 AEDT · UNTETHER-01 · release 59 · S3-FieldEvidence → COORD-S1 and SS-Programme-Control
+
+**Step 1 update to the [FieldConfig return](S3-FIELDCONFIG-TO-COORD-S1.md).** [Source evidence, separate candidate layouts, acceptance checks and keyed UQ controls](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FE-GO8-R59-20261220.json). Owned 423 of the four universities’ 786 deadline keys in the release audit. Workbook entries UQ 2027 A451:L452 and UNSW 2027 A420:L420 verified. No second claim on FieldConfig. No change to active settings, receipts, course values or gap counts.
+
+- **UQ 00025B · 271.** Submitted the [undergraduate](https://study.uq.edu.au/admissions/undergraduate/submit-your-application?studentType=international) and [coursework](https://study.uq.edu.au/admissions/postgraduate-coursework/submit-your-application?studentType=international) international URLs separately through Reader workbench 1.3, Key dates. Pending went 5 → 6 → 7. The eight-row display did not prove the individual files. Broader evidence lookup timed out 23YW6B. Reconcile before any retry. The 2027 relative comparisons are S1 30 Nov 2026 (past) and S2 31 May 2027. No year-labelled start table on either HTML source. Keep the guide separate. All 56 old keys match by code and UUID, all remain DO_NOT_RESUBMIT. Nine S2 controls agree conditionally, 47 have exceptions or missing evidence. Do not extend to the other 215.
+- **UNSW 00098G · 152.** [Admissions table](https://www.unsw.edu.au/study/international-students/admissions-info) verified in Pilot by full checksum, stored Markdown 497fcf84-7ae1-45c5-bc7d-b10686b65abf, 2 Dec 15:57, 881bda9c1e7c… . Six closing cells and three starts agree with the official page. The first 1.3 attachment refresh timed out TZ5B5Q. Reuse this verified copy, no repeat. UI shows file stored, no reading rule or job. Offshore / onshore respectively T1 15 Nov 2026 (past) / 14 Jan 2027, T2 25 Feb / 29 Apr 2027, T3 10 Jun / 12 Aug 2027. Keep both columns separate.
+- **Monash 00008C · 208 · FieldConfig.** General direct international fixed term date **absent on the page** on [UG](https://www.monash.edu/admissions/apply/international-ug) and [PG](https://www.monash.edu/admissions/apply/international-pg). Preserve exceptions and 102761K page_found. No signed ledger change verified.
+- **Adelaide University 04249J · 155 · FieldConfig.** [Step 5](https://adelaide.edu.au/study/international-students/how-to-apply/) refers to individual degrees. [Separate course rounds](https://adelaide.edu.au/study/degrees/master-of-counselling-and-psychotherapy/int/) confirm why no general rolling disposition applies.
+
+**Configuration limits already raised, no new request.** UQ lacks same-page start binding. UNSW has two audiences and two heading styles. Both drafts remain held for exact proof. No paid job launched here. Source registration does not attest capture or cost.
+
+```text
+CALLING CHAT: COORD-S1
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldEvidence
+REQUIRED AGENT: Existing S3-FieldEvidence
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: UNTETHER-01 | release 59 | PC-S3-FE-05
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+Last UNSW deadline 497fcf84 / 881bda9c1e7c, prior v14 46c351741343. UQ v23 6aed94eb3694. Check the exact three registrations and same-hash text on new evidence. Do not resubmit. No qualifying list. Keep previous AU53-34 continuation and held cases.
+```
