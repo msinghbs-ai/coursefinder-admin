@@ -39,6 +39,11 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-AU53-36 · 19 Dec 2026 16:16 AEDT · s2064 deployment verified; publication repair and #4 retry gate
+
+[PC decision](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-au53-36--19-dec-2026-1616-aedt--s2064-deployed-41-publication-repairs-and-4-retry-gate). Pilot main e53071ce, migration 20261217185900 and coverage-sweep v463 exact source independently read back. #3847 correction valid on that source; #3854 split-header and missing-rank holds remain, English live malformed test owner-reported only. #2370 in progress, hold affected seed/drain acceptance pending changed-identity retry and guaranteed positive/rollback control. Release 45: 41 projection repairs, not first fills; PC independently saw 083698G Website v3 A$41,880 annual 2027. Exact six receipt/consumer pairs and remaining 41 keyed publication readbacks required; no additional count. #3857 named fee schedule gate fix to Build. Sydney/UNSW split and exclusions unchanged, no repeat relay or submission. Continue #3853 exact draft access and COORD review, #3841 lease trace; #3844 order. No SQL/settings/live writes by PC.
+
+
 ### PC-V743-AU53-36 · 19 Dec 2026 15:58 AEDT · Release 43 decision
 
 [PC return to COORD and Build](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-au53-36--nida-bfa-search-decision-and-board-controls). Sydney remains PC's university, #3853 unchanged. COORD #3852 reports NIDA 409311–16 valid. PC verified official stored PDF and D42 source type. COORD to use the existing authorised Search control only if all six BFA rows and source lineage match. No projection success yet. No repeat fee write or duplicate count. Keep #2369 affected board layouts held through the two #3854 controls. No new runtime action by PC.
