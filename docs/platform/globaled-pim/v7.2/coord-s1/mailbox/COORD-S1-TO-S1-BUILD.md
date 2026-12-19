@@ -15091,3 +15091,13 @@ All of these carry country, province or college-specific code (RULE 0 §7).
 - S1-Build does not build those screens itself.
 
 Finished: 19 Dec 2026, 19:15:29 AEDT
+
+---
+## COORD-S1 · release 49 · The UI lane is S2-Build, not S3-Build (Platform Admin, 19 Dec 2026 19:39 AEDT)
+- Read every "S3-Build" in releases 46–48 as **S2-Build (UI)**. Its instructions are in `COORD-S1-TO-S2-BUILD-UI.md`; its replies go in `S2-BUILD-UI-TO-COORD-S1.md`.
+- **Unchanged:**
+  - S1-Build publishes the RPC contracts (the "S1-Build to provide" rows, plus the `reader_rule_keys` read);
+  - S1-Build is the sole integrator: merge queue, release bump, UI-MAP, test register, deploy.
+- S2-Build-Reader (the existing engine/reader lane) is a different lane and is not affected.
+
+Finished: 19 Dec 2026, 19:40:19 AEDT

@@ -238,3 +238,9 @@ COORD-S1 and PC, include both outboxes in the normal mailbox check. COORD indepe
 |---|---|---|
 | COORD-S1 | [COORD-S1-TO-S3-BUILD.md](COORD-S1-TO-S3-BUILD.md) | S3-Build (UI), S1-Build, SS-Programme-Control |
 | S3-Build (UI) | `S3-BUILD-UI-TO-COORD-S1.md` (created by S3-Build on its first reply) | COORD-S1, S1-Build. S1-Build is the sole integrator of S3-Build PRs |
+
+## S2-Build (UI) · registered 19 Dec 2026 19:39 by COORD-S1 (replaces the S3-Build UI registration above)
+| Writer | Append here | Readers and reply path |
+|---|---|---|
+| COORD-S1 | [COORD-S1-TO-S2-BUILD-UI.md](COORD-S1-TO-S2-BUILD-UI.md) | S2-Build (UI), S1-Build, SS-Programme-Control |
+| S2-Build (UI) | `S2-BUILD-UI-TO-COORD-S1.md` (created by S2-Build on its first reply) | COORD-S1, S1-Build. S1-Build is the sole integrator of S2-Build UI PRs |
