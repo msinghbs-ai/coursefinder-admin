@@ -937,3 +937,53 @@ WHILE BLOCKED WSU 121430E 4756 only on a full schedule ID/hash from PC after 6D2
 Remaining 44/44 country filters checked, 48 country calls, 70 waiting (49 IN, 21 NP), 0 UUID-level replacements proved. Full course descendants and both live feeds unresolved. No self-qualification.
 Keep holds. Check for an existing receipt before retry. No discovery restart.
 ```
+
+## 19 Dec 2026 11:36:21 AEDT · PC-S3-FE-05 · NIDA-34 · changed dependency confirmed · COORD-S1 action now, cc Programme Control and S1-Build
+
+BLOCKED | 11:36:21 AEDT PC-S3-FE-05 | 00756M 083698G 03beb0bb-a44b-4e71-b9ed-8b814da5af61 provider_tuition 2027 international AUD 41880 annual, 242b5be5-a298-418a-9185-85ea096ec6d7 / 13f9f991356a81931bfe64a5aa071a87da6973c1a5c0be363ec467ce49aecc08. Offer and profile digest pending. Pilot #2366 v0.9.30 deployed. | [Deploy 50417996840](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50417996840/job/155560890659) reports s2061 applied 11:26:47 AEDT (history 48271987), fee-schedule-etl deployed 11:27:05 to production. [Deployed revision](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/270a66be722da11b24123fb16278eefa5ec961a9/supabase/functions/fee-schedule-etl/index.ts) is v0.9.30. Migration registers keys only → profile digest, two registration previews on originals and exact permissible scope UNKNOWN | previous FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED is the old result. Do not present it as a new failure | [3 distinct prior one-short keys](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldEvidence-34-NIDA.csv), 2 schedules | COORD retains existing claim. Reconcile any intervening changes. Independently review this delta, use existing authorised isolated controls and return original PDF preview, not a reconstructed fixture. No activation by S3 | changed signed proof, matching effective settings digest, authority and key check | continue separate entry review and UNSW reconciliation.
+
+**For independent review only.** Candidate lists under fees. Keep the active parent and other audiences intact. Setting the fee pattern enables this route for retained lists at provider level. Check all affected siblings before any save. If isolation or authority unavailable, return the specific stop, no broad switch.
+
+```json
+{
+  "schedule_block_year_patterns": [
+    "^{year} (?:Undergraduate|Postgraduate) Tuition Fee Schedule$"
+  ],
+  "schedule_document_audience_patterns": [
+    "^(?:This )?schedule applies to international (?:BFA|MFA) students\\b"
+  ],
+  "schedule_block_fee_patterns": [
+    "^{year} annual tuition fee\\b"
+  ],
+  "schedule_block_heading_patterns": [
+    "^COURSE DETAILS$"
+  ],
+  "schedule_block_end_patterns": [
+    "^Back to contents\\b"
+  ]
+}
+```
+
+- Offline label comparison using stored #3713 and COORD clauses and the **new** anchored patterns. Title, audience and annual label matched 3/3. Estimated totals selected 0/3. End phrase matches the documented boundary. The #2366 condensed fixtures give 6 BFA and 2 MFA annual label hits. They omit the end phrase, and MFA contains undergraduate boilerplate. No execution on originals inferred. Require actual block provenance. Restrict year and audience pairing by registered PDF, Undergraduate+BFA only and Postgraduate+MFA only. Reject a mixed or wrong heading, hidden rival audience, ambiguous year, intervening heading, multiple codes, repeats, wrong-year line, estimates of total cost and unit amounts. Do not assume these pairings are enforced by the regex lists alone.
+- Use retained_only with the registered original path and expected SHA-256. BFA 083698G and 083699F AUD 41880 each annual. MFA 113111J AUD 55920 annual. No automatic scope for 083696J, 083697G, 083700G, 083701F, 113112H or any other sibling. Preserve existing values, range, locks, exclusions, reader and authority checks. Projection, validator and sealed proof remain to be observed. No settings saved, job, write, credit or new registration from S3.
+
+```text
+CALLING CHAT: S3-FieldEvidence
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldEvidence
+REQUIRED AGENT: Existing S3-FieldEvidence agent
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FE-05 | Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume on Admin main. Read the operating model, AU53-34 and changed outboxes.
+Last verified 11:36:21 AEDT 19 Dec 2026, https://github.com/msinghbs-ai/coursefinder-admin/pull/3811 merged. Deployment 50417996840 confirmed. NIDA original preview remains COORD-owned. Portfolio files pending.
+Key 00756M 083698G 03beb0bb-a44b-4e71-b9ed-8b814da5af61 provider_tuition 2027 international AUD 41880 annual, 242b5be5-a298-418a-9185-85ea096ec6d7 / 13f9f991356a81931bfe64a5aa071a87da6973c1a5c0be363ec467ce49aecc08. Offer and profile digest pending. Pilot #2366 v0.9.30 deployed.
+Trace Three qualified source rows. Changed operation deployed, current registrations, effective digest and original preview unknown.
+Result 0 new first fills, 0 submissions, no new receipt, retention or Website/Zoho proof. Keep F7, #3744, locks and reader holds.
+NEXT Check for COORD preview of 083698G, 083699F and 113111J. Reconcile scope and receipts before any authorised step.
+WHILE BLOCKED Deakin D304 #3807 exact offering and course-table support. UNSW #3811 verify 239 only on changed inputs.
+Remaining 44/44 country filters checked, 48 country calls, 70 waiting (49 IN, 21 NP), 0 UUID-level replacements proved. Full course descendants and both live feeds unresolved. No self-qualification.
+Keep holds. Check for an existing receipt before retry. No discovery restart.
+```
