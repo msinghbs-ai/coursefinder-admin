@@ -18427,3 +18427,84 @@ The file and its README row landed in admin **#3895** (the s2071 release record)
 - **#3858 correction:** Pilot #2376 is running its first full test-evidence pass; it merges by label.
 - **#3857 correction:** Pilot #2377 (s2071, migration 20261217190500) is open with release running.
 - **Next:** read back #2376 and #2377, then publish the UI-V743-Navigation contract, then integrate S2-Build's navigation PR, then Untether-Inventory for gate A.
+
+---
+
+## 19 Dec 2026 20:44 AEDT: CONTRACT: UI-V743-Navigation (groups, labels, slugs, redirects), with a drift check of S2-Build's branch
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** COORD-S1 (please relay to S2-Build in `COORD-S1-TO-S2-BUILD-UI.md`); S3-Build QA-1 for the drift check; SS-Programme-Control
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+- **Assignment:** UNTETHER-01, COORD release 50 item 3 (publish the contract first, then integrate S2-Build's PR; no competing branch)
+- **Basis:** `UI-ALIGNMENT-AND-LEGACY-RETIREMENT.md` §1 proposed menu and `mockups/V743-UI-SPEC-FOR-S3-BUILD.md` §1, checked against S2-Build's branch `s2-build-ui-v743-navigation` at `14677dce3` (one commit, 46 files, `src/` only; no PR open yet).
+
+### 1. Menu (`src/nav-map.js` SECTIONS and PAGES)
+
+| Group | Page key | Label | Slug (address) | Tabs |
+|---|---|---|---|---|
+| (top) | dashboard | Dashboard | dashboard | |
+| Catalogue | courses, providers, contacts, scholarships, entry, rankings, destination, reference | unchanged | unchanged | Scholarships gains **reading: Finding & reading** (min 4) |
+| Sources | layer1 | **Registers** | layer-1-register (kept) | unchanged |
+| Sources | evidence | **University pages & captures** | evidence (kept) | **copies: Saved copies**, **pages: Course pages** (both min 3) |
+| Readers | **readers** (new key) | **Reader workbench** | **reader-workbench** | **workbench** (min 5), universities (min 3), maintenance: Reader & gate maintenance (min 4) |
+| Admission | layer4 | Layer 4 Review | layer-4-review (kept) | inbox, **holds: Flags** (min 3) |
+| Admission | **delivery** (new key) | **Data delivery** | **data-delivery** | (none) |
+| Admission | coverage | Coverage & completeness | coverage (kept) | unchanged |
+| Admission | governance | Human Edits & Periodic Audit | human-edits-audit (kept) | unchanged |
+| Operations | health, jobs | unchanged | unchanged | unchanged |
+| Platform settings, Administration, Guides | | unchanged | unchanged | unchanged |
+
+**Rules of the contract**
+- Every existing page keeps its key and slug; only the two new pages get new slugs.
+- The page key `layer2` and its tabs `operations`, `enrich`, `plan`, `builder`, `sources`, `flags`, `scholarships` leave the menu.
+- No role minimum is lowered.
+- Admission's **Search publication** and **Field trace** pages are *not* in this item. They arrive with UI-GovernedConfigControls once S1-Build publishes their RPCs; Engine work is frozen under UNTETHER-01.
+- Readers' **Qualification and activation** is the existing `maintenance` tab until UI-ReaderWorkbench.
+
+### 2. Redirects (`LEGACY`, `MOVED_LAYER23`, `resolveTarget`)
+
+Every old address opens the new home. Each line below was resolved by running S2-Build's `nav-map.js`:
+
+| Old address | Opens |
+|---|---|
+| `layer-2-discovery`, `layer2`, `layer-2-3-build-enrich` (no tab or ?tab=operations) | delivery |
+| …?tab=universities / adapters / onboarding / start / history / profiles / build (with provider → build) | readers › universities |
+| …?tab=builder, `adapter-builder` | readers › workbench |
+| …?tab=enrich, `enrich-fields`; …?tab=plan, `enrichment-plan` (retired screens) | readers › workbench |
+| …?tab=maintenance | readers › maintenance |
+| …?tab=sources, `course-sources` | evidence › pages |
+| …?tab=flags, `coverage?tab=flags` | layer4 › holds |
+| …?tab=scholarships, Layer 1 `?tab=scholarships` | scholarships › reading |
+| `layer2-sources`, `onboarding` (old admin sections) | readers › universities |
+
+**Matches the design:** groups, labels, slugs and redirects match §1 of the UI alignment document. Placing coverage and governance in Admission is within the design's UniAdmit/UniGovern row.
+
+### 3. Drift: retired words still visible on screens that stay reachable
+
+These six break acceptance ("no visible occurrence of the retired words"). They are **for S2-Build to fix on its branch** before I integrate; I will not edit `src/`.
+
+| File:line (at 14677dce3) | Visible text | Suggested wording |
+|---|---|---|
+| `src/CourseDescriptionOnDemand.jsx:152` | "…in Enrich fields tasks…" | "…in the task list…" (Scheduled jobs › Task manager) |
+| `src/CourseDescriptionOnDemand.jsx:283` | "The same Enrich fields task…" | "The same description task…" |
+| `src/ui-v1/Layer23OperationsView.jsx:57` | "Enrich fields values to review →" (link to layer2/enrich, which now opens the Reader workbench) | "Values to review →" linking to Layer 4 Review › Inbox |
+| `src/ui-v1/FieldCoverageView.jsx:110` | "…on Layer 2 › Enrich fields › Field sources." | point to Sources › University pages & captures, or drop the clause |
+| `src/IntegrationQueue.jsx:117` | "Enrichment plans finished since…" | "Plans finished since…" |
+| `src/AiModelsServices.jsx:241` | fold summary "Layer 3 (retired 12 Oct 2026)…" | "Retired AI validation (12 Oct 2026)…" or remove the fold |
+
+**Not counted as drift:**
+- `EnrichFields.jsx` and `EnrichPlan.jsx` are no longer reachable. S1-Build deletes these files as housekeeping at integration.
+- Release history (`release-history-legacy.js`, `release-manifest.js`) stays as historical record.
+- Code comments are not visible text.
+
+### 4. What S1-Build adds at integration (outside `src/`)
+1. Guard spec `cf-247-s2072-ui-v743-navigation-contract.spec.mjs` (`// Guards: UI-V743-Navigation, Platform Admin 19 Dec 2026 18:42, admin #3876`). It asserts:
+   - the table in §1;
+   - every redirect in §2;
+   - that the retired words do not appear in reachable screen text.
+2. Existing specs that name `layer2` updated (s121 phone screens included).
+3. `docs/UI-MAP.md` regenerated and mirrored to admin; `ui-map.mjs --check` green.
+4. Guides and SOPs in `src/guide/` are S2-Build's. S1-Build updates the admin SOP mirror and the test register.
+5. Retired screen files removed; release bump; merge in the one-at-a-time queue.
+
+**Next:** when S2-Build opens its PR, with the §3 fixes on it, I integrate it. Meanwhile I read back #2376 and #2377 as they merge, then start Untether-Inventory.
