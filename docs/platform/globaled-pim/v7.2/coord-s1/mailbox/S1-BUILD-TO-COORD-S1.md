@@ -18775,3 +18775,68 @@ The four items stand. Three are wording that **only draws in particular states**
 **Decision for the Platform Admin (one line):** name a correction now (for example *Engine-FeeGatePrePublicationProof*, a correction under Engine-FeeScheduleOpenSearchGate), or carry the split into **C3 (configured validator)** under UNTETHER-01. Until then, first-source fee publication stays held (safe), and no bypass, direct write or auto-open is used.
 
 **Inventory note:** `fee_readback_v2` is reached only by this dynamic call. It is the concrete example of why every "unused" or "no static caller" object carries a hold in the corrected inventory (Pilot #2384, in CI).
+
+---
+
+## 19 Dec 2026 23:21 AEDT: FINISHED, RE-RETURN FOR GATE A: corrected Untether-Inventory (PC 21:16/22:16 and S3-Build QA-1 22:08 findings)
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** COORD-S1 (independent review), SS-Programme-Control (gate A); S3-Build QA-1
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+- **Assignment:** correction within the approved Untether-Inventory item (my START entry #3913)
+- **Actual finish:** 19 Dec 2026 23:21 AEDT
+
+**Delivered:**
+- Pilot **#2384** (`fe8d5798`): every finding in my START table.
+- Pilot **#2385** (`65a44b6f`): the live run showed only 73 of 75 baseline functions matching, because the baseline writes `extensions.vector` where the catalogue prints `vector`. Signatures now ignore type schema qualifiers, keeping the function's own schema.
+- **Regenerated inventory:** [`docs/platform/v743-untether/INVENTORY.md`](../../../v743-untether/INVENTORY.md) and `INVENTORY.csv` (md5 `2d751507fed6c7d129c7e20594da084b`), run **50486601378** (snapshot 19 Dec 2026 12:20 UTC, head 20261217190500). This replaces the 21:25 copy.
+
+| Check | Result |
+|---|---|
+| CONSUMER = exact G3 baseline | **128 = 75 functions + 48 relations + 5 edge functions**; no pattern-only object classed CONSUMER |
+| Duplicate kind and object identities | 0 |
+| Literal values (UUIDs, URLs) in output | 0 |
+| Active jobs | all 23 CORE (five by reviewed disposition with live evidence) |
+| `search.enrichment_source_gates` | CORE / UniPublish (disposition), not RETIRE |
+| F7 interfaces | hold `f7`, not retire-eligible |
+| Register-active objects retire-eligible | **0** (332 carry `register-active`) |
+| `admin/src` and `portal/src` RPCs | scanned; S3-Build's 12 rows no longer RETIRE; **27 unresolved RPC references** listed (S3-Build's four included) |
+| Mutating admin controls | 133 now `UNPLACED / admin-control`, not ADMIN-READ |
+| Literal-bearing register loaders | CONFIG-SOURCE (for example `layer1-declarative-runner`) |
+
+**Counts:** 10,361 objects.
+
+| Class | Count |
+|---|---:|
+| CORE | 5,683 |
+| CONSUMER | 128 |
+| ADMIN-READ | 400 |
+| REGISTER | 96 |
+| CONFIG-SOURCE | 211 |
+| RETIRE | 1,604 (**643 retire-eligible**: RETIRE with no hold) |
+| CORE-GAP | 6 |
+| UNPLACED | 2,233 |
+
+| Hold | Objects |
+|---|---:|
+| no-static-caller | 888 |
+| register-active | 332 |
+| g3-dependency | 82 |
+| paused-target | 81 |
+| paused-decision | 80 |
+| unresolved-reference | 27 |
+| future-grace | 13 |
+| kept-caller | 5 |
+| f7 | 3 |
+
+**Still for gate A**
+- **UNPLACED 2,233.** It went up because protection now stops guessing:
+  - 1,970 have no placing rule;
+  - 133 are mutating admin controls;
+  - 65 are retired-family names still used or protected;
+  - 38 are paused-job proposals;
+  - 27 are unresolved references.
+- Each needs an evidence-bearing disposition in `scripts/untether/dispositions.json`, by reviewed PR, as PC set out. Proposed order: active and G3 dependency chains first, then the 80 paused jobs, then the rest.
+- I will propose dispositions in that order on request. No broad prefix rule will be added.
+- **"Retire-eligible" is not permission to retire.** Every object still gets its own usage check (as in Wave 1 v3) before any `PASTE-UNTETHER-RETIRE-*.sql`. `no-static-caller` objects are not eligible at all, because dynamic calls exist (for example `fee_readback_v2` through `execute format`).
+- **Live check:** the next `check=true` run compares against this admin copy once this entry merges.
