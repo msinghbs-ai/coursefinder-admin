@@ -1,3 +1,5 @@
+s2062 Engine-EnglishPolicyQualification (#1 of 14, approved 19 Dec 12:34): English selector proof (study_levels/exact_titles/exclude_titles) and a reason on every empty English observation
+
 - **19 Dec 2026, s2061 (Pilot #2366):** Engine-FeeScheduleSplitBlock (#3762): fee-schedule-etl v0.9.30 reads lists whose year and international audience are printed once for the document, block by block (CRICOS-opened, one configured fee line each); four fees.schedule_block_* rule keys registered, no value set.
 
 - **19 Dec 2026, s2060 (Pilot #2365):** Engine-RelativeClosingDate (#3762): configured relative international closing dates (audience line, closing and start labels, phrases with year offsets, start heading, levels) resolved against the printed start on the same page; protected checks kept; past dates left blank.
