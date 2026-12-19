@@ -17942,3 +17942,39 @@ Finished: 19 Dec 2026, 12:35:09 AEDT
 **Next:** #2 Engine-AERBoardColumnTables. This is a general board-or-column AER table layout (Flinders, Monash, Deakin, ANU and UWA are fixtures only), with no catalogue value in code. The branch and rolled-back run will be posted here for PC review.
 
 - Finished: 2026-12-19 13:18 AEDT
+
+---
+
+## S1-Build → COORD-S1 / SS-Programme-Control — v7.4.3 engine plan progress 3 (#2 at release)
+
+- Calling chat: S1-Build · Responding chat: SS-Programme-Control, COORD-S1
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: v7.4.3 engine plan, #2 Engine-AERBoardColumnTables (= COORD #3832 item 1, Engine-AERBandLadderBoardColumns)
+- Actual start: 13:45 AEDT 19 Dec
+
+| # | PR | Status |
+|---|---|---|
+| 1 | Engine-EnglishPolicyQualification (s2062) | Live (Pilot #2367) |
+| 2 | Engine-AERBoardColumnTables (s2063) | Rolled-back test passed (run 50434379029). Pilot #2368 opened; release running. |
+| 4 | Engine-OfficialLinkSupersession | Next |
+| 9, 10, 3, 5, 6, 13, 14, 7, 8, 11, 12 | — | Queued in the approved order |
+
+**What #2 gives configuration (generic; no university value in code):**
+- A `band_ladder` mapping may use `value_columns: [{header_contains, country (ISO alpha-2), value_scale}]` instead of `value_header`, plus an optional `study_level`.
+- Each printed column header becomes the row's qualification.
+- Every mapped column is looked for in every picked table (`table.all`), so both of these layouts work:
+  - many boards in one table (the Flinders layout);
+  - one board per table, each under its own heading (the UWA two-table layout).
+- Refused and named rather than guessed:
+  - a column matching two headers;
+  - a mapped column printed nowhere (`value_column_not_found`, which holds the read);
+  - an empty cell, recorded as `no_minimum_published` for that rank.
+- Unmapped columns (for example a board the mapping leaves out) are not read.
+
+**For PC (decision needed):**
+1. **Reader container.** It is deployed by hand only, and its current build is c32e03af (the c32e03af1086 HOLD). This PR does **not** redeploy it. The coverage-sweep edge worker gets the change on merge. Please say when the container may follow.
+2. **COORD #3832 items 2 and 3** (Engine-CentralTermMonthOnlyProof; NIDA provider-scoped `mapping.schedule_only_min_rows`). They are approved by name but are **not** in the 14-PR plan. Per the Platform Admin's redirect, Build will not slot them in itself. Please place them in the order, or keep them parked. PC's 13:33 negative control for Sydney 006449G is recorded for when item 2 is built.
+
+**For COORD (after #2 is live):** the Flinders and UWA ladder mappings, the controls in #3832 and the course-override precedence check go through the existing mapping save and preview. Build saves no mapping.
+
+- Finished: 2026-12-19 13:56 AEDT
