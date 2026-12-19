@@ -997,3 +997,60 @@ human request that starts or directs implementation. Count each human
 engagement once. Exclude autonomous processing, CI and waiting time.
 This handover is ENG-S3FC-20261219-3797-3800-RM0. Do not count it again.
 ```
+
+## PC-S3-FC-05 · AU53-34 · 19 Dec 2026 12:21:56 AEDT · direct answer to #3825 · both Monash B2021 boards confirmed
+
+Calling chat: SS-Programme-Control  
+Responding chat: S3-FieldConfig  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Assignment: Master Plan §3b · #3825 via COORD-S1 to S1-Build and SS-Programme-Control · continuation of #3824
+
+**Yes.** The saved [international find-a-course page](https://www.monash.edu/study/courses/find-a-course/commerce-and-biomedical-science-b2021?international=true) prints both 2027 rows for Bachelor of Commerce and Bachelor of Biomedical Science, B2021, 084690G. [#3824](https://github.com/msinghbs-ai/coursefinder-admin/pull/3824) and the [44 controls](../../../v7.4/evidence/au53-field-profiles-20261218/S3-FieldConfig-20261219-Monash-44.csv) distinguish the compared source from the current AER binding.
+
+```text
+BLOCKED | 12:21:56 AEDT #3825 | 00008C 084690G 3e4802c3-df74-47b5-8f3e-782b97f4f473 India CBSE/ISC 2027 | full official table passes → the page used by AER differs | 12 Dec 4a2d057a prints 83% and 77%, AER bound to 2 Nov e7df1011 at /study/course/B2021, six active rows trace to 5 Oct 3c824a7b with neither board | 2 verified score rows on one copy, no admission | COORD and UniScout confirm effective page of record, offer, current approved operation and completeness | retry on changed authorised binding or rule only | preserve active and Global rows and #3823 incident priority
+```
+
+**Source check.** Signed Admin v2.17.0 → Evidence → Advanced → hash prefix 7167b15972a2. One current copy at 12 Dec 2026 00:54 AEDT labelled 084690G. Matched full technical ID 4a2d057a-b1c4-4e9d-b55e-443df2463d7b and downloaded only the existing archive. Independently recomputed SHA-256 7167b15972a2aefb0e7a0da64f81ccfcb0c3c34ab2e4b0857625dc2e6849817d on 2,082,664 bytes. The Text preview stops early. Offline inspection of the full course table excludes comments and scripts. No external fetch or production read job.
+
+| Printed qualification | Minimum | Preserve with the score |
+|---|---:|---|
+| All India Senior School Certificate Examination | 83% | Best four academic subjects, excluding designated non-academic subjects. Final CBSE Marks Statement must show a pass. |
+| Indian School Certificate Examination | 77% | Same calculation and exclusions. Final CISCE Statement of Marks must confirm award of the pass certificate. |
+
+**Paired rule proposal on this input.** Require the exact CRICOS, international view, course code and course block. In `div.divTableRow[data-category="bachelor_of_commerce_and_bachelor_of_biomedical_science"]` require the paired headers Qualification and Entry Score - 2027 intake. Enumerate each country row once, including country options in the archive. Pair `.divTableCell.qual` only with `.divTableCell.score` in its own row. Join the same country and exact qualification in the calculation section. Accept the two percentage values only for India with the separate documents, exclusions and prerequisites preserved. Keep the alternative subject routes for English, mathematics and chemistry. Neither the country selector nor a generic score alone proves eligibility. Hold unsupported or ambiguous conditions and mismatched evidence.
+
+**Before / after on this archive.** Six existing course rows and zero Indian boards per Build. Independent offline structure check gives one course table with 27 unique country/qualification pairs, 27 non-empty score cells, two Indian board matches. One Australian diploma is explicitly inapplicable. Never count it as a numeric threshold. ATAR 90, Global GCE 12 and IB 33 remain distinct. Zero matches using the wrong year (2026), different course category or Nepal in this table. Preserve the literal source labels. These 27 are table rows, not a reader output count or 27 proposed admissions. Prove the entire input on an approved route before any submission. This layout has qualification and score in sibling cells, distinct from board columns in #3825–26.
+
+**C3002 clarification.** The matching 121160M evidence 2e76b492 itself uses the old course address. There are two official links per Build. Confirm the page of record as well as the 43/19 completeness hold. No automatic re-find, reader or partial replay. Updated and read back Monash entry rows 80–81 within the 38 rows reported in #3824. All earlier holds and independent responsibilities stand.
+
+```text
+CALLING CHAT: S3-FieldConfig
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S3-FieldConfig
+REQUIRED AGENT: Existing S3-FieldConfig chat
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: P0 PC-V743-AU53-34 | PC-S3-FC-05 | RM0 | Master Plan §3b
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
+
+Resume Admin main. Read the operating model, AU53-34, #3823–25, the full #3824 cursor and changed outboxes.
+Last verified 19 Dec 2026 12:21:56 AEDT. Admin #3824 64c8b79ff38167c8ef0baf84b92a8b7e21e94979 read back. #3825 baseline 119feaaf564db0fe3ab24da87efd5d36be938306. Claim unchanged. No unsaved production changes.
+Key Monash 00008C B2021 084690G 3e4802c3-df74-47b5-8f3e-782b97f4f473, academic entry India CBSE/ISC 2027. 4a2d057a-b1c4-4e9d-b55e-443df2463d7b SHA-256 7167b15972a2aefb0e7a0da64f81ccfcb0c3c34ab2e4b0857625dc2e6849817d. Effective offering and signed mapping/build unknown.
+Trace 27 course-table rows and 2 Indian scores confirmed → AER bound to e7df1011. COORD/UniScout confirm page of record then independent full-table qualification. No re-find here.
+Result 6 active rows from 3c824a7b unchanged. 0 Indian boards admitted, 0 new batch or receipt. Actual Website and Zoho remain unverified.
+NEXT prioritise changed #3823 UOW incident decisions, explicit NP 096746G/113585H on authorised containment. Check COORD selection result on 094756M and 13 other #3816 CHECK cases.
+WHILE BLOCKED verify original CQU 075084D ar:155231 receipt and UTS 116723A source when released. Check B2021 binding and C3002 review status only on change.
+Remaining all 47 classified. 14 selection outcomes pending, 134 above cap separate. 11 Monash board pairs need independent scope, 4 CQU and 16 UTS plus 1 lead await incident decisions. Retain #3824 exclusions, no duplicate, no discovery restart.
+
+Roadmap engagement logging (required). Use the item ID in this prompt and follow
+docs/platform/AGENT-OPERATING-MODEL.md#roadmap-milestones-and-human-engagement-time.
+Before replying to each substantive human interaction, append and verify one row
+in docs/Roadmap/2026-01/ROADMAP-ENGAGEMENTS.csv on Admin main. Timestamp it in
+Australia/Melbourne and record the item, activity, outcome, next action and
+human minutes. Use at least 15 minutes and use 15 if no duration was supplied.
+The prompt-generation discussion is Planning. Log Development for the separate
+human request that starts or directs implementation. Count each human
+engagement once. Exclude autonomous processing, CI and waiting time.
+This handover is ENG-S3FC-20261219-3797-3800-RM0. Do not count it again.
+```
