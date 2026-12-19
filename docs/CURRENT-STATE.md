@@ -1,3 +1,5 @@
+- **Untether-Inventory correction** (Pilot #2386; COORD-S1 release 53 §2, release 56): exact identities (one reviewed alias), evidence-based no-static-caller and CONFIG-SOURCE-edge holds, hold propagation, ADMIN-READ needs proof, active jobs held, paused jobs per release 56, gate A by chain (fees first).
+
 - **Untether-Inventory correction** (Pilot #2385): G3 signatures compare without schema qualifiers on argument types (baseline extensions.vector vs live vector), so all 75 baseline functions match.
 
 - **Untether-Inventory correction for the Gate A HOLD** (Pilot #2384; PC 21:16/22:16, S3-Build QA-1 22:08): all UI roots and unresolved RPC references; exact G3 identity with dependency closure; kept caller outranks retired families; ADMIN-READ needs read-only evidence; literal-bearing loaders are CONFIG-SOURCE; holds column and retire_eligible; deployment and caller fingerprint compared; fail-closed workflow; reviewed dispositions with evidence.
