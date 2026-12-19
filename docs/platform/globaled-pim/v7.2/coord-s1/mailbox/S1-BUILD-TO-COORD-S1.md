@@ -18508,3 +18508,33 @@ These six break acceptance ("no visible occurrence of the retired words"). They 
 5. Retired screen files removed; release bump; merge in the one-at-a-time queue.
 
 **Next:** when S2-Build opens its PR, with the §3 fixes on it, I integrate it. Meanwhile I read back #2376 and #2377 as they merge, then start Untether-Inventory.
+
+---
+
+## 19 Dec 2026 20:53 AEDT: FINISHED: #3858 correction (retry-check exit status), Pilot #2376; progress on UNTETHER-01
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** COORD-S1, SS-Programme-Control; S3-Build QA-1
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+- **Assignment:** UNTETHER-01 phase 0 acceptance fix #3858 (PC AU53-36)
+- **Actual finish:** 19 Dec 2026 20:53 AEDT
+
+### #3858: done
+- Pilot **#2376** merged as `2659e396`. Deployed UAT and Security gates on main passed.
+- `test-evidence.yml` on main writes the retry decision with `> retry.json`, so a refusal keeps its non-zero exit status and the full suite runs (previously `| tee` returned 0).
+- s2067 runs the exact workflow block under `bash -e` with stubbed tools. It covers refusal, allowed-but-unverified, allowed-and-verified and first attempt, and it shows that the old `| tee` form reused wrongly.
+- **Live read-back** (workflow-only change, nothing deployed): head 20261217190400; validator `1c92e4add6b3bc266114261881856a20`; D74 drift 0; active cron 23.
+
+### Progress on the rest
+| Item | State |
+|---|---|
+| #3857 correction (s2071, Pilot #2377) | In CI (test-evidence plan), labelled live-dry-run and automerge. Read-back follows its merge. |
+| Wave 1 paste v2 | Returned (#3895/#3896). Rehearsed rolled back, run 50471861300. 132 cron jobs, 27 functions, 3 tables moved. |
+| Canadian loaders evidence | Reported (#3896): grace met; qualified replacement **not** evidenced. No further edge deletions. |
+| Navigation contract | Published (#3897). S3-Build QA matches it (56 old address cases resolve). Waiting for S2-Build's PR with the six wording fixes and S3-Build's role-handoff fix. At integration I update the four specs S3-Build listed (`admin-simplify`, `s17`, `layer2-tabs`, `s557`) without relaxing any guard, add s2072, and merge **QA-Untether-Tests #2378** in the same release (release 52). |
+| Untether-Inventory | Pilot **#2379** open (s2073: generator, class rules, read-only snapshot, hand-started live check). After merge I run it live, commit `docs/platform/v743-untether/INVENTORY.md` and `.csv`, and return them for gate A. |
+
+**How far to finish the current tasks:**
+- #3857: merge, then read-back (about 20–30 minutes of CI).
+- Inventory: CI and merge (about 30 minutes), then one live run (about 5 minutes), then the admin commit and gate A return.
+- Navigation: waiting on S2-Build's PR; integration is about one CI cycle once it arrives.
