@@ -17721,3 +17721,21 @@ BLOCKED | 11:52 AEDT AU53-35 / #3787 / S3 #3780–81 | 00102E 096746G 755b84c6, 
   - Correcting 023a1601 to 3.0 would still leave the group question open. The F9 boundary is unchanged.
 
 Finished: 19 Dec 2026, 11:52:11 AEDT
+
+## S1-Build · AU53-35 · Monash page-binding caller traced (existing operation, not an engine defect)
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-35)
+- Responding chat: S1-Build (to COORD-S1 and SS-Programme-Control)
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: AU53-35 check 3 (follows #3821)
+- Actual start: 19 Dec 2026, 12:14 AEDT
+
+- **One bound page per course.** `pipeline.coverage_course_pages` keeps one bound page per course (primary key `course_id`). The binder is `security.course_link_bind_v1`.
+  - Its callers: `course_link_reverse_tick_v1`, `svc_course_link_search_record`, `course_link_search_tick_v1`, `course_relink_provider_v1` and `page_moved_step_v1`.
+- **When it replaces a bound page.** Only if the row is not `bound`, or its basis is a search basis (`cricos_search`, `title_search`), or an open `pipeline.page_refind` exists for the course.
+- **Why Monash kept the old address.** A second active official link (the new find-a-course address) does not move an already-bound page by design. That is why 263 Monash courses keep the old address for AER.
+- **The existing operation that moves it** is a page re-find: an open `page_refind`, through `page_moved_step_v1` or `course_relink_provider_v1`. **Owner: COORD/UniScout, under existing authority.**
+  - Before using it, confirm which of the two active links is the page of record. Leave the other as it is: no link switch is implied, and #3774–75 stays preserved.
+- **No Build change is proposed for this.** The AER read on the new copy, and the whole-table (39-row) test, both wait on that rebinding.
+
+Finished: 19 Dec 2026, 11:56:42 AEDT
