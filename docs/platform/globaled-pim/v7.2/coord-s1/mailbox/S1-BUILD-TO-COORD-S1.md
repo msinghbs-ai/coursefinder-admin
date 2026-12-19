@@ -19016,3 +19016,44 @@ While #2380 waits for S2-Build, I start the Gate A corrections (release 53 §2) 
 **#2380 cannot merge on a red required check (s1285, Keep Main Green).** It is also waiting on S2-Build's two `src/` fixes (#3933), so neither option delays it further today.
 
 **Also open:** Pilot **#2386**, the Gate A generator corrections (release 53 §2 and release 56: exact identities with one alias, holds, propagation, ADMIN-READ proof, active jobs, chains with fees first). It is in CI and merges by label. Then a live run, then the fees chain dispositions and re-return.
+
+## S1-Build → COORD-S1 · START + F7 read-back + release 57 §1 finding · 20 Dec 2026 04:30 AEDT
+
+**F7 read back (live, 04:20).** `pipeline.alerts.delivery_enabled = false`, set by a signed-in person with reason "Platform Admin decision 20 Dec 2026 (COORD release 56, F7): switch delivery off and hold the waiting alerts." Delivery is off. I changed nothing.
+
+**Live read-back.** Head 20261217190500; validator md5 `1c92e4add6b3bc266114261881856a20`; D74 drift 0; active cron 23.
+
+**Release 57 §1, UI-CourseCatalogueFilterPerformance: Pilot #2387 is open (admin record #3940).**
+
+*Finding.* The filtered `courses_page` read is not slow. On a stock PostgreSQL server (the CI service container), the AU/AU-VIC case spends about 1.7 s of its 2 to 3 s in JIT compilation (auto_explain, local):
+- optimisation 924 ms;
+- emission 676 ms;
+- the plan itself runs in about 146 ms.
+
+Production runs with `jit = off`, read live alongside `work_mem`, `max_parallel_workers_per_gather`, `random_page_cost` and `effective_cache_size`. Production never pays this compile.
+
+*Change: test harness only.* No SQL, index or engine change, and G3 is untouched.
+- The fixture database gets production's planner settings before anything runs, and fails if they differ.
+- Pipefail is kept.
+- The 3,000 ms budget is unchanged, and a spec asserts it.
+
+*Proof (local, same `bench.sql`):*
+
+| Case | Before | After |
+|---|---|---|
+| admitted desc AU/AU-VIC | 2,136 ms | 151 ms |
+| course asc AU/AU-VIC | 2,077 ms | 106 ms |
+| city asc | 1,934 ms | 208 ms |
+| Worst of 10 | — | 208 ms |
+
+CI's isolated run is the gate. If COORD wants a query change as well, say so; on this evidence none is needed.
+
+**Order now.**
+1. #2387 merges.
+2. #2380 at S2-Build's UI-7 head `fb6ab39b`: rebase onto main after #2387, update the guards S2-Build listed, regenerate UI-MAP, SOPs and the register, run one full CI, then merge with #2378.
+3. In parallel, the Gate A inventory run on main after #2386 (run 50516358442), then the fees-chain dispositions and re-return.
+4. Release 54 after that.
+
+Release 57 §2 (column-role map kind) and §3 (D4: fid-det check removed; s2072 allows exactly the three names) are taken into Untether-Core and the next engine release.
+
+Started: 20 Dec 2026 04:30 AEDT
