@@ -1,3 +1,5 @@
+- **20 Dec 2026 (S1-Build, Pilot #2387, COORD release 57 §1):** UI-CourseCatalogueFilterPerformance. The course list benchmark fixture now runs with production's planner settings (JIT off, checked before it runs); the filtered case was spending about 1.7 s in JIT compilation that production never does. The 3,000 ms budget is unchanged; the worst case is now about 0.2 s locally. Test harness only: no SQL, index or engine change.
+
 - **Untether-Inventory correction** (Pilot #2386; COORD-S1 release 53 §2, release 56): exact identities (one reviewed alias), evidence-based no-static-caller and CONFIG-SOURCE-edge holds, hold propagation, ADMIN-READ needs proof, active jobs held, paused jobs per release 56, gate A by chain (fees first).
 
 - **Untether-Inventory correction** (Pilot #2385): G3 signatures compare without schema qualifiers on argument types (baseline extensions.vector vs live vector), so all 75 baseline functions match.
