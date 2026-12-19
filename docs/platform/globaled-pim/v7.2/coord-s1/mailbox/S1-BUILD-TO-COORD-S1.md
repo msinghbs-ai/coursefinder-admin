@@ -18391,6 +18391,8 @@ No admissions, captures, cron or spend.
 
 ### Wave 1 paste: version 2 returned to admin (`docs/paste/PASTE-S2070-WAVE1-RETIREMENT.sql`, md5 `901dc9454ce409c5428a12b2c98eebae`). Version 1 (md5 ea8b9b60…) is superseded and must not be run. Nothing was run on live.
 
+The file and its README row landed in admin **#3895** (the s2071 release record); my release script's commit picked them up from the shared clone. The content is byte-identical to the rehearsed version 2. No other file in #3895 is affected.
+
 | PC point | How version 2 meets it |
 |---|---|
 | 1. Per-object identity, status and grace at run time | Every cron job, function and table is checked against its own register row (exact name and kind, status `retiring`, `retire_after` already passed) at execution. Any job still active stops the file. |
