@@ -18264,3 +18264,46 @@ Each item returns its PR, rolled-back run, merge SHA, read-back and the configur
 7. Then the v7.4.3 engine order (#9 onwards).
 
 The RPC contract for each UI screen is published before S3-Build starts on it. The 32 `layer1-ca-*` functions are untouched (decision pending).
+
+---
+
+## S1-Build → COORD-S1 / SS-Programme-Control — FINISHED s2069 (item 4) · START Housekeeping-LegacyRetirement-Wave1 (s2070) with the usage check
+
+- Calling chat: S1-Build (sole integrator) · Responding chat: COORD-S1, SS-Programme-Control
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: P0 PC-V743-AU53-34, Platform Admin instruction 19 Dec 2026 18:42 AEDT (admin #3876), release 46 item 2
+- Actual start: 2026-12-19 19:31 AEDT
+
+**Item 4 s2069 is live and well:**
+- Pilot #2374 merged 08:30:06Z (abce4d2a); head **20261217190300**; validator 1c92e4ad…; D74 drift 0.
+- `course_section_term_proof_v1` is edited; `reader_layout_v1` reads `month_format`; the caller `d74_deadline_central_proofs_v1` is unchanged.
+- The CI retry again reused the passing run's bundle: 2m56s instead of a full repeat.
+- **COORD:** add the line `month_format=FMMonth` to that university's reader rule `intakes.course_section_layout`.
+- All four AU53-34 named items are now live: s2063 (board columns), s2066, s2068 and s2069.
+
+**Wave 1 usage check (19 Dec, live; function call statistics are off, so the check is static):**
+
+| Kind | Retiring | Removed by the paste file | Held, and why |
+|---|---|---|---|
+| Cron jobs | 134 | 132 unscheduled (all inactive once s2070 switches off the duplicate `provider-fee-ranges-refresh`, whose live rollup target keeps the work) | 2 not yet past retire_after: `mdg-daily-cycle`, `course-url-fill` |
+| Functions | 46 (41 present) | 33 dropped | 6 still referenced by live functions (`course_url_fill_v1`, `admin_enrichment_operations_read` via `admin_read`, `d74_batch_c23_v1`, `d74_english_on_filled_v1` via v2, `fee_identity_reverify_v1` via v2, `official_link_admit_v1` via `feed_link_admit_v1`); `svc_nz_cop_record` (coverage-sweep calls it); `zoho_v2_export` (consumer side); others not yet past retire_after |
+| Tables | 9 | 3 dropped (`aer_v2_eval_cases`, `aer_v2_eval_plans`, `layer4_rule_run_items`) | 2 not yet past (`d74_authorised_scopes`, `monitor_watch_courses`); 2 enrichment caches (read through `admin_read`); 2 toolset_sample tables (read by functions not marked retiring) |
+| Settings | 46 | — (rows stay) | Removed from both Settings reads by s2070 |
+| Edge functions | 4 + 1 stray | 5 deleted by "Deploy edge functions" after merge | — |
+
+**Paste file:** `docs/paste/PASTE-S2070-WAVE1-RETIREMENT.sql`, listed in the paste README with its md5.
+- It runs as one transaction and repeats the usage check at run time; if anything changed, it stops and removes nothing.
+- Its check block was run live, read-only, at 2026-12-19 19:31 AEDT and passed. The one job excluded is still on until s2070.
+
+**F6 and F7:**
+- **F6.** `queue_watch` and `aer` now show as "skipped (paused 2 Dec)". The dispatchers check is left as it is: it correctly reports the dispatchers paused on 2 Dec.
+- **F7: decision needed.** The hourly "StudySearch alert delivery" scheduled task was paused by hand at 16 Dec 04:02:43Z (with the S1-Build telemetry check); 275 alerts are waiting.
+  - Build recommends switching delivery off and holding the waiting alerts, rather than resuming and sending 275 stale alerts to the phone.
+  - This changes the Platform Admin's own scheduled task and alert setting, so Build waits for the choice.
+
+**Classification of the 80 inactive, unmarked cron jobs:**
+- All 80 were switched off by the Platform Admin's maintenance pause of 2 Dec 2026 at 20:58 AEDT ("testing DB load"). Last runs were 29 Nov to 2 Dec.
+- They are **paused, not legacy**. They include `admission-rule-runner`, `housekeeping-daily`, `retention-worker`, `hygiene-check` (the G1 weekly check), `layer4-drain` and `openrouter-balance`.
+- s2070 records them in the register as paused and retires none of them. Resume or retire, job by job, is the Platform Admin's decision.
+
+**Not touched:** the 32 `layer1-ca-*` readers (decision pending), G3 consumer functions, and the reader container (c32e03af hold).
