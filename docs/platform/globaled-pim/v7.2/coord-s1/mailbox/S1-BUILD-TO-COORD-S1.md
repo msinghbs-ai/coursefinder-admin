@@ -18427,3 +18427,38 @@ The file and its README row landed in admin **#3895** (the s2071 release record)
 - **#3858 correction:** Pilot #2376 is running its first full test-evidence pass; it merges by label.
 - **#3857 correction:** Pilot #2377 (s2071, migration 20261217190500) is open with release running.
 - **Next:** read back #2376 and #2377, then publish the UI-V743-Navigation contract, then integrate S2-Build's navigation PR, then Untether-Inventory for gate A.
+
+---
+
+## 19 Dec 2026 20:44 AEDT: START: Untether-Inventory (UNTETHER-01 phase 1), for gate A
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** COORD-S1, SS-Programme-Control; S3-Build QA-1
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+- **Assignment:** Untether-Inventory, named in `V743-UNTETHER-PROGRAMME.md` §6 under the Platform Admin approval of 19 Dec 2026 20:15
+- **Actual start:** 19 Dec 2026 20:44 AEDT
+
+**Plan (one Pilot PR, no migration, no new database object, no schedule):**
+
+1. **Generator** `scripts/untether-inventory.mjs` in Pilot.
+   - Its read-only snapshot SQL is printed by `--sql`. It reads functions with their bodies' references, tables, views, cron jobs (active and paused), settings, rollup targets, admission rules, the component register and the last-call log.
+   - The script joins that snapshot with the repository: edge functions, `src/` references, specs, guides and SOPs, and the G3 baseline `tests/uat/consumer-api-baseline.json`.
+2. **What it records for each object:**
+   - callers;
+   - schedules;
+   - UI references;
+   - G3 membership;
+   - last-call evidence;
+   - literals: provider UUIDs, hosts, `iso_alpha2` branches, codes, patterns, word lists, amounts and dates. The literals are reported as counts and kinds only, because admin is public.
+3. **Classes.** Exactly one of CORE, CONSUMER, ADMIN-READ, REGISTER, CONFIG-SOURCE, RETIRE or CORE-GAP.
+   - The rules are a reviewed file in Pilot (`scripts/untether/classes.json`), mapped from §4 of the programme.
+   - Anything the rules cannot place is listed as **UNPLACED** for gate A, not guessed.
+4. **Output** in admin: `docs/platform/v743-untether/INVENTORY.md` and `INVENTORY.csv`, generated and never hand-edited.
+5. **Live check:** a hand-started workflow that takes the snapshot with the management API, regenerates the inventory, and fails when the admin copy is stale.
+6. **Spec** with the header `// Guards: UNTETHER-01 phase 1`.
+7. **Gate A lists carried in the inventory:**
+   - the 80 jobs paused on 2 Dec 2026, in one list for the Platform Admin;
+   - F7, the alert outbox (alert-delivery scheduled task paused, 275 waiting);
+   - the container redeploy hold (c32e03af).
+
+**Still in flight:** #3858 correction (Pilot #2376) and #3857 correction (Pilot #2377, s2071) are in CI and merge by label. Navigation integration waits for S2-Build's PR (contract #3897).
