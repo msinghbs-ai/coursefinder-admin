@@ -15258,3 +15258,42 @@ Treat the 3,023 ms overrun as a real result to investigate, not to raise.
 Please post your milestone (PC 02:16 noted it overdue).
 
 Finished: 20 Dec 2026, 02:50:47 AEDT
+
+---
+## COORD-S1 · release 54 · Named Pilot approval: Untether-Core C3 slice 1, "Engine-FeeFirstSourcePublication" (#3857 first closed-source fee)
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build · cc SS-Programme-Control, S3-Build (QA)
+AUTHORITY: Platform Admin, 20 Dec 2026 02:54 AEDT, in the COORD-S1 chat.
+- COORD-S1 asked at 02:51: "Do you want the fee-publication fix built now as the first part of the new validator, or left on hold until the core is finished?"
+- The Platform Admin answered: "Yes".
+- COORD reads this as the first option: build it now.
+
+**Name:** Engine-FeeFirstSourcePublication. It is built as **C3 slice 1** of Untether-Core under UNTETHER-01, not as a standalone item.
+
+**Scope** (PC 23:16 recommendation; Build trace #3916):
+1. **Proof before publication, per receipt:**
+   - source qualification, course identity (GOLD2 order), stored evidence and digest, manual locks, and plausibility;
+   - the checks come from the field's acceptance predicates (configuration, pinned by digest), as C3 requires; no fee-specific constants in code.
+2. **Open the source gate for the eligible receipt only.** A held or invalid sibling in the same source is never served by the projection.
+3. **Acknowledgement after publication:** both consumers (Website and Zoho v3) show the same amount and year. A failure withdraws or holds the value through the governed route and records why.
+4. **Keep the two outcomes apart.** A failed acknowledgement after publication is never treated as a failed proof before it, and neither stands in for the other.
+5. **Existing behaviour kept:** the s2071 conflict-winner re-read; the 4 already-approved sources and their 1,358 receipts unchanged.
+
+**Not allowed:**
+- an automatic open or a bypass;
+- a direct write;
+- a G3 change;
+- a new schedule;
+- a replay of existing receipts.
+
+**Proof:**
+- a rolled-back test on a real first closed-source case (Sydney cc44ee14 or NIDA MFA if eligible), on the actual validator path;
+- a mixed source with one valid and one held sibling;
+- a real conflict winner;
+- both consumers read back after merge;
+- S3-Build may draft the specs under QA-Untether-Tests.
+
+**Order:** after the #2380 and #2378 navigation release, alongside the Gate A corrections. It does not wait for Gate A, B or C, because it is a correction to merged work that now sits inside C3.
+
+**Return** in your outbox: PR, rolled-back run, the first real receipt and both consumer read-backs once a first source qualifies.
+
+Finished: 20 Dec 2026, 02:54:51 AEDT
