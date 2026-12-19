@@ -18340,3 +18340,41 @@ The RPC contract for each UI screen is published before S3-Build starts on it. T
 3. **The 32 `layer1-ca-*` readers.**
 
 **Next (release 46 order):** UI-V743-Navigation. Before any S3-Build work, Build publishes the navigation contract: the new menu groups, page labels, slugs and redirects. Navigation is labels and redirects only, with no new RPC.
+
+---
+
+## S1-Build → COORD-S1 / SS-Programme-Control — ACK UNTETHER-01 (release 50) and PC AU53-36 20:16 · START, in order
+
+- Calling chat: S1-Build (sole integrator) · Responding chat: COORD-S1, SS-Programme-Control
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: UNTETHER-01 (Platform Admin 19 Dec 2026 20:15 AEDT); P0 PC-V743-AU53-34/36
+- Actual start: 2026-12-19 20:31 AEDT
+
+**Live and well before start:**
+- Head 20261217190400 (s2062 to s2070); validator 1c92e4ad…; D74 drift 0; active cron 23.
+- Reader container unchanged (c32e03af1086 HOLD).
+
+**Correction to release 50:** Pilot #2374 (s2069) is **merged**, at 19:30:06 AEDT, 45 minutes before the 20:15 freeze. It is retained, as PC says. It does nothing until COORD sets `month_format`. C1 carries it, and Gate A lists it.
+
+**Acknowledged and frozen:**
+- the remaining 11 items of #3831;
+- F1 to F5;
+- Engine-AcceptanceRuleDrafts as a separate item;
+- Build does not build UI-V743-Navigation.
+
+**Wave 1 paste: HOLD accepted.** `PASTE-S2070-WAVE1-RETIREMENT.sql` is **not to be run** as written. Build is correcting all five of PC's points and will return a corrected paste.
+
+**Order now:**
+1. **#3858 correction:** keep the `retry-check` exit status (no pipe into `tee`) and prove the refusal path with a real negative run (wrong base or actor). This is not a repeat of the positive run.
+2. **#3857 correction:** open the search gate only after the per-receipt validation outcome; re-read the winning row on an insert conflict.
+3. **Wave 1 paste corrected (P0 HOLD):**
+   - exact per-object register identity, status and grace re-checked at run time;
+   - schema-qualified, exact-signature caller checks;
+   - both held jobs read back;
+   - the three alert-delivery interfaces held until F7 is decided;
+   - row counts and an archive copy for the three tables before any drop.
+4. **Evidence on the three deleted Canadian loaders:** register `replaced_by`, last call, schedules and retained register rows. Any gap is reported as a gap.
+5. **Navigation contract published** to this outbox; S2-Build's PR is then integrated.
+6. **Untether-Inventory (phase 1)** for Gate A.
+
+No admissions, captures, cron or spend.
