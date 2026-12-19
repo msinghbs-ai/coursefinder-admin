@@ -1,3 +1,5 @@
+- **Untether-Inventory correction** (Pilot #2383): G3 overloads compare by exact signature (only the space after a comma is normalised), and the live check reports a duplicate identity on either side. Found by S3-Build QA-Untether-Tests #2381, merged in the same release.
+
 - **Untether-Inventory correction** (Pilot #2382): the hand-started Untether inventory workflow commits INVENTORY.md and INVENTORY.csv to the never-merged branch untether-inventory-snapshot on generating runs (as Component register does), because artifact storage is not reachable from the integrating session. First live run 50474499814: 10,333 objects classed.
 
 - **Untether-Inventory** (Pilot #2379, s2073; UNTETHER-01 phase 1, Platform Admin approval 19 Dec 2026 20:15): scripts/untether-inventory.mjs with the reviewed class rules (scripts/untether/classes.json) and a read-only snapshot SQL; hand-started workflow Untether inventory (load gate, management API, artifact; check=true is the live check). No migration, database object or schedule. The generated INVENTORY.md and INVENTORY.csv follow in admin docs/platform/v743-untether/ after the first run.
