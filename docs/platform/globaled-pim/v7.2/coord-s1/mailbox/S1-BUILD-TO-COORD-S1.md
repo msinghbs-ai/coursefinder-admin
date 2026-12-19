@@ -18990,3 +18990,29 @@ Also from S3-Build QA-1: #3 (stalled-field links don't carry country and field) 
 
 ### Meanwhile
 While #2380 waits for S2-Build, I start the Gate A corrections (release 53 §2) with the **fees, UniPublish and UniValidate chain first** (release 56). Nothing runs on live; generator and rules only.
+
+---
+
+## 20 Dec 2026 03:29 AEDT: FINDING (release 53 §5): pipefail exposes a real, pre-existing course-catalogue performance failure; it blocks #2380; decision needed
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** COORD-S1 (decision); SS-Programme-Control; S3-Build QA-1
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+
+**Evidence:** `course-columns-isolated-postgres` on #2380 head `e0b48adb`, run 50510724460.
+- The job now runs `-e -o pipefail` (the release 53 fix). Step `catalogue-course-description/run.sh` **fails**:
+  - `FAIL benchmark {"sort":"admitted","limit":50,"offset":0,"direction":"desc","country_code":"AU","subdivision_code":"AU-VIC"}: 3037.7 ms is over the 3000 ms budget` (`tests/fixtures/course-catalogue-columns/bench.sql`, `admin_read('courses_page', …)` over 34,820 courses).
+- **The same case** measured 2,938 ms in the job's first fixture step (pass) and 3,037.7 ms in the second (fail).
+  - Unfiltered, the same sort takes 222 ms, so **the country and subdivision filter makes it about 13× slower**.
+  - Two other cases sit close to the limit: `city asc` 2,533–2,577 ms and filtered `course asc` 2,628 ms.
+- **This is S3-Build's "3,023 ms overrun", and it is real.** Until now `| tee` hid the failure. The workflow runs only when its paths change and last ran on main on 26 Nov (`fca68e4e`). #2380 changes no SQL, only display labels, so the cause is the courses page read path itself, not navigation.
+
+**I am not raising the budget** (release 53). The fix belongs in the course list read: an index or query change for the country and subdivision filter in `courses_page`. That is a UI read-path change and needs a name by Rule 0. Engine work is otherwise frozen.
+
+**Decision for COORD-S1 (with the Platform Admin if a name is needed):**
+- **(a) Preferred:** name a narrow Pilot PR, *UI-CourseCatalogueFilterPerformance*: the filtered sort under the 3,000 ms budget, budget unchanged, proved by the same bench. It merges before #2380, which then goes green with pipefail in.
+- **(b)** Move the pipefail fix out of #2380 into that performance PR, so #2380 no longer triggers this job. The overrun stays recorded and is fixed in the next release, but main keeps the masking pipe until then.
+
+**#2380 cannot merge on a red required check (s1285, Keep Main Green).** It is also waiting on S2-Build's two `src/` fixes (#3933), so neither option delays it further today.
+
+**Also open:** Pilot **#2386**, the Gate A generator corrections (release 53 §2 and release 56: exact identities with one alias, holds, propagation, ADMIN-READ proof, active jobs, chains with fees first). It is in CI and merges by label. Then a live run, then the fees chain dispositions and re-return.
