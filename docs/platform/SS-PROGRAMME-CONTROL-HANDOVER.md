@@ -39,6 +39,10 @@ PC-V743-AU53-18 · 18 December 2026 · retain this section across checkpoint rot
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-AU53-36 · 19 Dec 2026 13:33 AEDT · Sydney law exception 006449G
+
+[PC decision and evidence](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-au53-36--sydney-law-exception-006449g). Do not apply general 29 May to Master of Laws. Own [international source](https://coursefinder-pilot.techm.workers.dev/#evidence?evidence_id=4e52de55-a6bb-45c7-9ad1-601bf034fe65) shows 31 March for Semester 2. 15 July is domestic. Keep #3832 scope, original claims, holds and baseline. Continue from the inspected copies without replay. No new receipt.
+
 ### PC-V743-AU53-36 · 19 Dec 2026 13:31 AEDT · Sydney 00026A
 
 [Current assignment and first blocker](globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v743-au53-36--pc-takes-sydney-00026a). PC owns Sydney evidence, draft and outcome follow-through from [the 13:04 S3 work](https://github.com/msinghbs-ai/coursefinder-admin/blob/faab0a7aba4499fc9ec5e21769fdc654f267a5fb/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md). The other chats and existing claims are preserved. Sydney ranks first with 2,562 open positions across 649 courses. 000681C verified on the stored international page, month-only proof remains blocked pending [COORD release 42](https://github.com/msinghbs-ai/coursefinder-admin/blob/faab0a7aba4499fc9ec5e21769fdc654f267a5fb/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md) and an installed Engine-CentralTermMonthOnlyProof. Next 000694J and the rest of the 117 prior unchecked PG copies, then exact entry and delivery controls. No self-qualification, capture or replay. Retain ACCEPT-0029, 376 accepted, six retained pending and three separate URL backfills. No new receipt.
