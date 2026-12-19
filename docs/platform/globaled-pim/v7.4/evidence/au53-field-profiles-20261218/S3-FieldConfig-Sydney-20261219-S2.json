@@ -1,0 +1,287 @@
+{
+  "provider": {
+    "name": "The University of Sydney",
+    "provider_code": "00026A",
+    "provider_id": "68022bdf-43e8-44b3-ac14-e9eed9f71e83"
+  },
+  "review_status": "Draft evidence only. No submission, no release or authority. Amends the deadline section of Admin #3835, PC-V743-AU53-36.",
+  "source": {
+    "id": "a7cbfec6-a017-4195-b2a3-f198c09de314",
+    "sha256": "21532922eb1d3abe82f156d65795218af664a1664cd342ff48cc1198b60d5915",
+    "url": "https://www.sydney.edu.au/study/applying/application-dates.html"
+  },
+  "catalogue": "5d285179970fdae9b7729149133394e73c61f357fb28123a3ae7f7ed00e7d916",
+  "selection": "132 active 00026A courses with a single Semester 2 label for 2 August 2027, blank close, postgraduate coursework level, own CRICOS tag and stored page read. Excludes the two needs_render cases. The signed catalogue contains no intake ID.",
+  "audit": {
+    "read_at": "19 Dec 2026 before 13:17 AEDT",
+    "reviewed": 132,
+    "only_deadline_missing": 97,
+    "central_wording": 109,
+    "own_earlier": 9,
+    "unresolved": 14,
+    "first_fill_receipts": 0
+  },
+  "extraction": {
+    "course": "Require printed course code, year, international audience and Semester 2 - August. Compare the full course Closing dates or International applications block before Scholarship applications. Hold inadequate, conflicting, domestic, historical and multiple dates. Separate the application closing role from opening, registration, audition, starts and scholarship dates.",
+    "central_reference_only": {
+      "intakes.central_term_pages": [
+        "^https://www[.]sydney[.]edu[.]au/study/applying/application-dates[.]html$"
+      ],
+      "intakes.central_term_layout": [
+        "audience_line=International students",
+        "stop=### Research",
+        "relative_term=Semester 1 (Feb)|Semester 1",
+        "relative_term=Semester 2 (Aug)|Semester 2",
+        "relative_offset=of the commencing year|0",
+        "relative_offset=of the year prior to commencement|-1",
+        "start_heading=### {year} start dates",
+        "include_level=masters_coursework",
+        "include_level=graduate_certificate",
+        "include_level=graduate_diploma",
+        "exclude_title=Doctor of (Dental Medicine|Medicine|Clinical Dentistry|Physiotherapy|Veterinary Medicine)",
+        "exclude_title=Clinical Dentistry|Graduate Certificate in Pharmacy Practice|Master of Speech Language Pathology|Master of Indigenous Languages Education",
+        "exclude_title=Honours|Research"
+      ]
+    },
+    "additional_intakes_central_term_layout_rows": [
+      "exclude_title=^Master of Laws$",
+      "exclude_title=^Graduate Diploma in Environmental Law$",
+      "exclude_title=^Graduate Diploma in International Law$",
+      "exclude_title=^Graduate Diploma in Media Practice$",
+      "exclude_title=^Graduate Certificate in Media Practice$",
+      "exclude_title=^Master of Business Law$",
+      "exclude_title=^Master of Medicine \\(Clinical Epidemiology\\)$",
+      "exclude_title=^Graduate Diploma in Digital Communication and Culture$",
+      "exclude_title=^Graduate Certificate in Digital Communication and Culture$",
+      "exclude_title=^Graduate Diploma in Music \\(Performance\\)$",
+      "exclude_title=^Graduate Diploma in Sustainability$",
+      "exclude_title=^Graduate Certificate in Clinical Epidemiology$",
+      "exclude_title=^Graduate Diploma in Clinical Epidemiology$",
+      "exclude_title=^Master of Media Practice$",
+      "exclude_title=^Master of Digital Communication and Culture$",
+      "exclude_title=^Graduate Diploma in Business Law$",
+      "exclude_title=^Graduate Diploma in Law$",
+      "exclude_title=^Master of International Law$",
+      "exclude_title=^Master of Music Studies \\(Performance\\)$",
+      "exclude_title=^Master of Science in Medicine \\(Sexual and Reproductive Health\\)$",
+      "exclude_title=^Master of Science in Medicine$",
+      "exclude_title=^Graduate Certificate in Science in Medicine$",
+      "exclude_title=^Master of Science in Medicine \\(Clinical Epidemiology\\)$"
+    ],
+    "mode": "Append exclusions to the complete reviewed layout, never replace it with these lines. No course-section configuration activated. First verify a live, independently tested month-only proof. A calendar start cannot by itself prove an intake.",
+    "test": "Case-insensitive anchored title comparison over the 649 catalogue course names catches all 23 exceptions and none outside them. The deployed proof uses canonical_title. Recheck canonical titles and provider-level impact in independent preview. Titles and hashes can change. These exclusions do not establish an allow list."
+  },
+  "acceptance": {
+    "decision_codes": {
+      "29_MAY_TEXT": [
+        "2027-05-29",
+        "Own international 2027 course clause agrees with the calendar. Match the exact offering and its restrictions first."
+      ],
+      "31_MARCH": [
+        "2027-03-31",
+        "Own International Applicants row. Do not transfer the domestic July date or the general May date."
+      ],
+      "15_MAY": [
+        "2027-05-15",
+        "International applications, Applications close. Preserve the course-specific date."
+      ],
+      "STALE_2026": [
+        "",
+        "The 2027 view prints 29 May 2026. No rollover."
+      ],
+      "AUDITIONS_ONLY": [
+        "",
+        "Audition or registration dates do not establish an international application deadline."
+      ],
+      "NO_VISA_S2": [
+        "",
+        "Semester 2 unavailable to student visa holders. Review the existing August offer, preserving other eligible groups."
+      ],
+      "S1_ONLY": [
+        "",
+        "International availability is Semester 1 only. Reconcile the recorded August offering before any use."
+      ],
+      "NO_VISA": [
+        "",
+        "Entry section excludes visa holders. Other international applicants may qualify. Hold the unrestricted date."
+      ],
+      "PART_TIME_ONLY": [
+        "",
+        "Part-time only. Check audience, enrolment and mode before use."
+      ],
+      "DOMESTIC": [
+        "",
+        "Domestic 2027 view. Do not use 15 July as an international close."
+      ]
+    },
+    "positive": "109 own clauses agree with the provider date. Prioritise 81 single-gap cases. Require matching unrestricted offering, no contrary clause or applicant limit, and 2 August 2027 on the exact active intake. Never use the domestic row or the past general Semester 1 deadline.",
+    "earlier": "Six 31 March and three 15 May closes use their own international clause. Keep all nine out of central fill. Validate a separate course-level closing proof for each. Refuse if the active rule cannot express that identity and date.",
+    "holds": "Four S2 student visa restrictions, one Semester 1 only, one no student visa eligibility and one part-time-only offering need separate scope checks. Three stale 2026 dates, two domestic copies and two music applications with audition evidence lack a safe international closing value. Do not remove any existing offer or fee on this evidence alone.",
+    "stop_conditions": "No exact approved intake, scope or expiry, unconfirmed build, unresolved identity, unresolved terms, unsupported rule, missing canonical or stored forms, conflicting dates, manual lock, pending duplicate, changed source, existing protected value or unqualified profile means no write. Do not use the CSV as an executable manifest.",
+    "validation": "Verify full source hash, canonical course, stream, campus and intake ID immediately before individual qualification. Verify authorised scope, job, signed proof, receipt, retained row, validator and both consumer responses separately. No blanket transfer of dates to other courses."
+  },
+  "evidence_integrity": "The CSV lists full evidence UUIDs and case-specific SHA-256 prefixes. Where only 12 characters were read back the full hash column stays blank. Obtain the entire signed hash and current source before any release.",
+  "controls": [
+    {
+      "cricos": "006449G",
+      "course_id": "79ba1335-07cb-4e0d-bb07-feb7cb881a80",
+      "evidence_id": "4e52de55-a6bb-45c7-9ad1-601bf034fe65",
+      "exclude_from_central": true,
+      "reason": "31_MARCH"
+    },
+    {
+      "cricos": "028448D",
+      "course_id": "fca529a0-71a1-4989-b278-2b50d33b6354",
+      "evidence_id": "0276eca0-0e48-4af6-968f-a29ac6a14ab7",
+      "exclude_from_central": true,
+      "reason": "S1_ONLY"
+    },
+    {
+      "cricos": "030526K",
+      "course_id": "0b0b0dbb-f347-4422-ace0-07bd2e4980f0",
+      "evidence_id": "db0ee7f6-74b9-4bee-bae6-e8f5866ed62a",
+      "exclude_from_central": true,
+      "reason": "31_MARCH"
+    },
+    {
+      "cricos": "045006M",
+      "course_id": "1b8c4d71-659d-4307-b48d-7529756f733f",
+      "evidence_id": "4162fe23-30e5-4f7b-b57b-d55a925ef8d4",
+      "exclude_from_central": true,
+      "reason": "15_MAY"
+    },
+    {
+      "cricos": "045009G",
+      "course_id": "9566f87c-19d8-45a2-8a0d-29cf6b1d5d4c",
+      "evidence_id": "6d5d0a24-7590-496f-84f7-6c5349956ef1",
+      "exclude_from_central": true,
+      "reason": "15_MAY"
+    },
+    {
+      "cricos": "050921M",
+      "course_id": "48e1af9e-9ed7-4a94-b1f7-a986d5275984",
+      "evidence_id": "dcb0fb26-174b-482f-8c0a-e3a7dd117547",
+      "exclude_from_central": true,
+      "reason": "31_MARCH"
+    },
+    {
+      "cricos": "053865A",
+      "course_id": "1efd999e-8195-410a-8522-1395e32bef92",
+      "evidence_id": "b8142655-9891-4855-ad2b-ce0ed3c1aba5",
+      "exclude_from_central": true,
+      "reason": "NO_VISA_S2"
+    },
+    {
+      "cricos": "057891M",
+      "course_id": "b1a5ba03-d32b-4adf-aee2-44bcbfafecdf",
+      "evidence_id": "4d98987e-3d5e-4370-a9fb-44446a6df6c2",
+      "exclude_from_central": true,
+      "reason": "STALE_2026"
+    },
+    {
+      "cricos": "057893J",
+      "course_id": "46e58e18-784f-4ce8-be07-d1a39855adb9",
+      "evidence_id": "218ad53f-ad00-4ca1-a447-bc94292f84ab",
+      "exclude_from_central": true,
+      "reason": "STALE_2026"
+    },
+    {
+      "cricos": "058359A",
+      "course_id": "d32902da-18cd-4e2f-8bc2-5dd1db603353",
+      "evidence_id": "e48afa9c-3d50-4699-a3a6-31512d0bd5b6",
+      "exclude_from_central": true,
+      "reason": "AUDITIONS_ONLY"
+    },
+    {
+      "cricos": "068693D",
+      "course_id": "5d23cd7c-4c39-49ea-924f-45d967567b84",
+      "evidence_id": "53e1dd1e-53cd-468e-8006-22ee2d2a7e5b",
+      "exclude_from_central": true,
+      "reason": "DOMESTIC"
+    },
+    {
+      "cricos": "071480B",
+      "course_id": "acb9a6b5-5f39-4b88-9253-2aafde1bc41d",
+      "evidence_id": "7779a7b3-607c-4d20-98d9-00aae6542089",
+      "exclude_from_central": true,
+      "reason": "NO_VISA_S2"
+    },
+    {
+      "cricos": "073071C",
+      "course_id": "53de3431-8dac-4f98-8e17-cbbe3380839c",
+      "evidence_id": "cb25a232-d399-4242-b00b-b4b998c02377",
+      "exclude_from_central": true,
+      "reason": "NO_VISA_S2"
+    },
+    {
+      "cricos": "078670F",
+      "course_id": "167cedf5-9794-41ef-835c-a3626a1646de",
+      "evidence_id": "0b574444-0284-48fd-be9b-79bd758719b8",
+      "exclude_from_central": true,
+      "reason": "15_MAY"
+    },
+    {
+      "cricos": "079025E",
+      "course_id": "aec40f5c-ed0c-4716-9db9-812e34375be5",
+      "evidence_id": "d36335bd-8930-4681-8418-a635d4b0ed45",
+      "exclude_from_central": true,
+      "reason": "STALE_2026"
+    },
+    {
+      "cricos": "093678F",
+      "course_id": "ab90ec4c-5065-47d2-8165-7d47a8cf28b0",
+      "evidence_id": "99b50d56-95fd-4467-9e7e-0b94eb605b2e",
+      "exclude_from_central": true,
+      "reason": "31_MARCH"
+    },
+    {
+      "cricos": "008403E",
+      "course_id": "d7fced08-240b-4248-a560-65eed4af4c25",
+      "evidence_id": "8c59aa30-4f11-40fe-9352-aae5d5b448f5",
+      "exclude_from_central": true,
+      "reason": "31_MARCH"
+    },
+    {
+      "cricos": "029884J",
+      "course_id": "51d352e5-5822-46fe-ad03-a8e0f9051fa8",
+      "evidence_id": "97fbdcef-3ee8-4708-b77f-be18e41aa10d",
+      "exclude_from_central": true,
+      "reason": "31_MARCH"
+    },
+    {
+      "cricos": "058373C",
+      "course_id": "19e630d0-c2ce-4bc8-8154-38e486913507",
+      "evidence_id": "e322a3eb-e673-4b86-bd82-8e1b2cffcbe3",
+      "exclude_from_central": true,
+      "reason": "AUDITIONS_ONLY"
+    },
+    {
+      "cricos": "107853K",
+      "course_id": "62225776-9239-40d6-b26e-339697082150",
+      "evidence_id": "a2156f6f-adf5-4e66-9227-36cd72fa0d29",
+      "exclude_from_central": true,
+      "reason": "DOMESTIC"
+    },
+    {
+      "cricos": "083645J",
+      "course_id": "77bc5bf5-3d52-4ea2-95c0-9792988b6261",
+      "evidence_id": "4a6c4855-b600-4c3a-8393-ed594c64d0da",
+      "exclude_from_central": true,
+      "reason": "NO_VISA"
+    },
+    {
+      "cricos": "083650A",
+      "course_id": "51d28ea8-d3de-4f9a-bb20-8a132712cc6f",
+      "evidence_id": "369d4b9a-68c9-4a63-bb53-f565033a357e",
+      "exclude_from_central": true,
+      "reason": "PART_TIME_ONLY"
+    },
+    {
+      "cricos": "053863C",
+      "course_id": "ec083471-dd0d-4bc1-a391-2a8f7b0a5730",
+      "evidence_id": "42e112fa-a111-4a48-bcef-ce1084f3ddde",
+      "exclude_from_central": true,
+      "reason": "NO_VISA_S2"
+    }
+  ]
+}
