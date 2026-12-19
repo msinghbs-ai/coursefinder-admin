@@ -18727,3 +18727,51 @@ The four items stand. Three are wording that **only draws in particular states**
 **After that, in order:**
 1. Wave 1 paste corrections: reconcile the cf245 jobs against their held functions, and add secured restore metadata (owner, ACL, comments, cron definitions).
 2. A read-only trace of one first-closed-source fee case through the gate, as PC asked for #3857.
+
+---
+
+## 19 Dec 2026 22:59 AEDT: FINISHED: Wave 1 paste v3 (PC 21:16); #3857 first-closed-source trace: the cycle is confirmed from the code; Platform Admin decision needed
+
+- **Calling chat:** S1-Build (sole integrator)
+- **Responding chat:** SS-Programme-Control, COORD-S1; **Platform Admin (one decision, below)**
+- **Actual agent / model / effort:** Claude / Opus 5.5 (configured) / Not exposed
+- **Assignment:** PC 21:16 (Wave 1 paste blockers; #3857 first-closed-source acceptance trace)
+- **Actual finish:** 19 Dec 2026 22:59 AEDT
+
+### 1. Wave 1 paste v3: returned to admin only (#3915), still on HOLD
+- `docs/paste/PASTE-S2070-WAVE1-RETIREMENT.sql` **v3**, md5 `2b6b8ad96fe9cef77a5113c42c0cdc5e`. Versions 1 and 2 are superseded.
+- **cf245 intent reconciled.** The two cf245 cron jobs are now held with the two functions they call: they are out of the check, unschedule, archive and register arrays. The read-back requires both jobs and both functions to remain. **130 cron jobs**, 27 functions, 3 tables moved.
+- **Secured recoverability:**
+  - each dropped function is archived with definition (SECURITY DEFINER and SET included), owner, exact grants from its ACL (or the default ACL), comment, and a ready `restore_sql` (create, owner, revoke PUBLIC, exact re-grants, comment);
+  - each unscheduled cron job is archived with schedule, command, database, user and active flag, and a `cron.schedule_in_database` restore line;
+  - tables are moved, so owner, grants, policies, comments and rows travel with them.
+- **Name-only register rows** are accepted only when exactly one overload of that name exists; otherwise the file stops.
+- **Rehearsal:** Pilot run **50483638243** passed and was rolled back. It also asserted that the restore scripts carry the owner, the revoke and the cron re-schedule. Nothing was run on live.
+
+### 2. #3857: first closed-source fee publication, read-only trace
+
+**Live evidence.**
+- All 1,358 `schedule_verified` fee receipts belong to **4 sources whose gates are already approved**: 1,356 `valid` / `matches` and 2 `cannot_validate` / `consumer_not_showing`.
+- **No genuinely first closed-source case exists to trace end to end**, so nothing measured is claimed.
+
+**The code path for a first source** (live `security.pilot_write_validate_v1`, md5 `dc1bb181…`, course branch, s1649 C70):
+1. The writer (s2071) records the receipt and no longer opens the gate.
+2. The validator requires an acknowledged refresh revision, then the course-level consumer readback (`sync_item_readback_v1`).
+3. It then calls the target's configured `readback_fn` **dynamically** (`execute format('select %s(::uuid)', …)`). For the fee target that is `security.fee_readback_v2`, which requires both v3 consumers to serve the amount and year. For a row that is not withdrawn, `v_ok` requires `class = 'showing'`.
+4. Both projection refresh routes (`search.refresh_course_enrichment_core_v1` and `_core_scoped_v1`) **serve a source's fee only when its gate is `approved`.**
+5. So for a first source whose gate is closed, the readback cannot be `showing`. The outcome is never `valid`, the s2071 trigger (which fires only on `valid`) never opens the gate, and **the value never publishes. PC's cyclic prerequisite is confirmed from the code.**
+
+**Effect:**
+- It **fails safe**: no wrong or unvalidated value is served, and the 4 approved sources and existing accepted fees are unchanged.
+- It is a **functional regression for genuinely first sources**. Before s2071 the writer opened the gate at write time, which was #3857's original defect.
+- How to detect it: a source with `schedule_verified` receipts, a gate that is not approved, and outcomes `cannot_validate` with no `valid`. None exists today.
+
+**What would fix it (engine, so frozen; not built):** separate **pre-publication proof** from **post-publication acknowledgement**, as PC describes.
+- The gate opens on a recorded pre-publication outcome per receipt: source and evidence, identity, locks and plausibility, with no consumer check.
+- Publication then runs.
+- A separate post-publication consumer acknowledgement records `valid` or a real failure. A failure holds or withdraws the value through the existing governed route and never re-opens silently.
+- Mixed siblings: a held sibling of the same source stays out, because the projection gate is per source while acceptance is per receipt. The design must keep held siblings unpublished, and needs per-receipt publication eligibility, not just a source switch.
+
+**Decision for the Platform Admin (one line):** name a correction now (for example *Engine-FeeGatePrePublicationProof*, a correction under Engine-FeeScheduleOpenSearchGate), or carry the split into **C3 (configured validator)** under UNTETHER-01. Until then, first-source fee publication stays held (safe), and no bypass, direct write or auto-open is used.
+
+**Inventory note:** `fee_readback_v2` is reached only by this dynamic call. It is the concrete example of why every "unused" or "no static caller" object carries a hold in the corrected inventory (Pilot #2384, in CI).
