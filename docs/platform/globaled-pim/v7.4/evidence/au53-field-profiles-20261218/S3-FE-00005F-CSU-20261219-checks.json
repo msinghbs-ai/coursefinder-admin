@@ -1,0 +1,811 @@
+{
+  "title": "Charles Sturt | Offline checks for review 2",
+  "pilot": "e53071ce6d88348eb1f8ec2d36cde29a6b10af89",
+  "path": "supabase/functions/coverage-sweep/",
+  "modules": [
+    "aer-table-map.ts",
+    "typed-candidates.ts",
+    "d74-proof.ts"
+  ],
+  "limits": "Direct TypeScript function calls on reduced phrase-preserving and constructed fixtures. URL tests use pgRegex, not the SQL function. No live reader, D74 qualification or admission. No signed input or approved scope implied.",
+  "url_columns": [
+    "course",
+    "test input URL",
+    "expected refusal",
+    "observed refusal"
+  ],
+  "url": [
+    [
+      "120704C",
+      "https://www.csu.edu.au/current-students/financial-and-scholarship/fees/course-fees/international-students",
+      true,
+      true
+    ],
+    [
+      "120703D",
+      "https://www.csu.edu.au/current-students/financial-and-scholarship/fees/course-fees/international-students",
+      true,
+      true
+    ],
+    [
+      "074734E",
+      "https://study.csu.edu.au/international/course-fees",
+      true,
+      true
+    ],
+    [
+      "017017G",
+      "https://study.csu.edu.au/international/course-fees",
+      true,
+      true
+    ],
+    [
+      "017016G",
+      "https://study.csu.edu.au/international/course-fees",
+      true,
+      true
+    ],
+    [
+      "068869G",
+      "https://study.csu.edu.au/international/course-fees",
+      true,
+      true
+    ],
+    [
+      "0101014",
+      "https://study.csu.edu.au/international/course-fees",
+      true,
+      true
+    ],
+    [
+      "0101020",
+      "https://insight.study.csu.edu.au/government-careers/",
+      true,
+      true
+    ],
+    [
+      "022895G",
+      "https://study.csu.edu.au/international/course-fees",
+      true,
+      true
+    ],
+    [
+      "103015C",
+      "https://insight.study.csu.edu.au/how-to-get-an-engineering-undergraduate-scholarship/",
+      true,
+      true
+    ],
+    [
+      "012005G",
+      "https://study.csu.edu.au/international/course-fees",
+      true,
+      true
+    ],
+    [
+      "071461E",
+      "https://study.csu.edu.au/international/course-fees",
+      true,
+      true
+    ],
+    [
+      "022016K",
+      "https://www.csu.edu.au/current-students/financial-and-scholarship/fees/course-fees/international-students",
+      true,
+      true
+    ],
+    [
+      "107934J",
+      "https://study.csu.edu.au/international/course-fees",
+      true,
+      true
+    ],
+    [
+      "117253G",
+      "https://study.csu.edu.au/international/course-fees",
+      true,
+      true
+    ],
+    [
+      "107952G",
+      "https://www.csu.edu.au/current-students/financial-and-scholarship/fees/course-fees/international-students",
+      true,
+      true
+    ],
+    [
+      "117250K",
+      "https://study.csu.edu.au/international/course-fees",
+      true,
+      true
+    ],
+    [
+      "017965G",
+      "https://handbook.csu.edu.au/subject/2026/hss305",
+      true,
+      true
+    ],
+    [
+      "102486B",
+      "https://handbook.csu.edu.au/subject/2026/hss305",
+      true,
+      true
+    ],
+    [
+      "109133D",
+      "https://www.csu.edu.au/current-students/financial-and-scholarship/fees/course-fees/international-students/previous",
+      true,
+      true
+    ],
+    [
+      "074611E",
+      "https://study.csu.edu.au/international/courses/bachelor-accounting",
+      false,
+      false
+    ],
+    [
+      "068972G",
+      "https://study.csu.edu.au/international/courses/bachelor-animal-science",
+      false,
+      false
+    ],
+    [
+      "103012F",
+      "https://study.csu.edu.au/international/courses/bachelor-business",
+      false,
+      false
+    ],
+    [
+      "074610F",
+      "https://study.csu.edu.au/international/courses/bachelor-dental-science",
+      false,
+      false
+    ],
+    [
+      "117609F",
+      "https://study.csu.edu.au/international/courses/bachelor-engineering-honours",
+      false,
+      false
+    ],
+    [
+      "012006F",
+      "https://study.csu.edu.au/international/courses/bachelor-information-technology",
+      false,
+      false
+    ],
+    [
+      "010599C",
+      "https://study.csu.edu.au/courses/bachelor-nursing",
+      false,
+      false
+    ],
+    [
+      "016828B",
+      "https://study.csu.edu.au/international/courses/bachelor-occupational-therapy",
+      false,
+      false
+    ],
+    [
+      "112936J",
+      "https://handbook.csu.edu.au/course/2024/4509ot01",
+      false,
+      false
+    ],
+    [
+      "077426D",
+      "https://study.csu.edu.au/international/courses/bachelor-oral-health-therapy-hygiene",
+      false,
+      false
+    ],
+    [
+      "036176A",
+      "https://study.csu.edu.au/international/courses/bachelor-paramedicine",
+      false,
+      false
+    ],
+    [
+      "039053K",
+      "https://study.csu.edu.au/international/courses/bachelor-physiotherapy",
+      false,
+      false
+    ],
+    [
+      "011994F",
+      "https://study.csu.edu.au/international/courses/bachelor-social-science-psychology",
+      false,
+      false
+    ],
+    [
+      "029248D",
+      "https://study.csu.edu.au/international/courses/bachelor-theology-honours",
+      false,
+      false
+    ],
+    [
+      "068968D",
+      "https://study.csu.edu.au/courses/bachelor-veterinary-biology-bachelor-veterinary-science",
+      false,
+      false
+    ],
+    [
+      "103019K",
+      "https://study.csu.edu.au/international/courses/doctor-philosophy-business-justice-behavioural-sciences",
+      false,
+      false
+    ],
+    [
+      "119187G",
+      "https://study.csu.edu.au/international/courses/graduate-certificate-human-services",
+      false,
+      false
+    ],
+    [
+      "107951H",
+      "https://handbook.csu.edu.au/course/2026/1322pi01",
+      false,
+      false
+    ],
+    [
+      "109132E",
+      "https://study.csu.edu.au/international/courses/master-agricultural-science",
+      false,
+      false
+    ],
+    [
+      "117252H",
+      "https://study.csu.edu.au/international/courses/master-of-business-data-analytics",
+      false,
+      false
+    ],
+    [
+      "119743F",
+      "https://study.csu.edu.au/international/courses/master-health-professional-practice-specialisations",
+      false,
+      false
+    ],
+    [
+      "120702E",
+      "https://study.csu.edu.au/international/courses/master-nursing-pre-registration",
+      false,
+      false
+    ],
+    [
+      "103017A",
+      "https://study.csu.edu.au/international/courses/master-philosophy-arts-education",
+      false,
+      false
+    ],
+    [
+      "001257M",
+      "https://study.csu.edu.au/international/courses/master-philosophy",
+      false,
+      false
+    ],
+    [
+      "075523G",
+      "https://study.csu.edu.au/international/courses/master-philosophy",
+      false,
+      false
+    ],
+    [
+      "107935H",
+      "https://study.csu.edu.au/international/courses/master-professional-accounting-professional-practice",
+      false,
+      false
+    ],
+    [
+      "117249C",
+      "https://insight.study.csu.edu.au/project-manager/",
+      true,
+      true
+    ],
+    [
+      "119188F",
+      "https://study.csu.edu.au/international/courses/master-social-work-professional-qualifying",
+      false,
+      false
+    ]
+  ],
+  "entry": {
+    "functions": [
+      "aerTableMappingProblem",
+      "aerHeadingSectionRead"
+    ],
+    "fixtures": {
+      "c1": [
+        "completed AQF Level 7 bachelor degree",
+        "one year of study in the social and behavioural sciences",
+        "Where an applicant already holds an AQF Level 7 bachelor degree",
+        "single subject study And/or",
+        "the Graduate Certificate in Human Services (for prior study)",
+        "as part of another qualification",
+        "Please note: the Graduate Certificate cannot replace a bachelor degree"
+      ],
+      "c2": [
+        "Applicants for the Graduate Certificate in Human Services must meet one condition",
+        "a recognised bachelor degree",
+        "a Certificate IV or Diploma VET qualification in a related discipline plus experience",
+        "three years' work experience in a relevant field",
+        "A completed Bachelor (or AQF equivalent) and direction"
+      ]
+    },
+    "structure": [
+      "Academic entry requirements",
+      "one fixture item per line",
+      "Language requirements",
+      "IELTS Academic"
+    ],
+    "fixtures_by_course": {
+      "119188F": "c1",
+      "119187G": "c2",
+      "119743F": [],
+      "103012F": [
+        "HSC",
+        "successful completion of part of a bachelor degree",
+        "VET",
+        "prep",
+        "diploma",
+        "work experience",
+        "STAT"
+      ]
+    },
+    "order": [
+      "#173",
+      "selector diagnostic with audience all - never activate",
+      "complete draft with unique boundaries, context and edition"
+    ],
+    "row": [
+      "returned",
+      "dropped",
+      "refusal",
+      "kinds"
+    ],
+    "results": {
+      "119188F": [
+        [
+          3,
+          4,
+          null,
+          [
+            "prior_qualification",
+            "prior_qualification",
+            "prior_qualification"
+          ]
+        ],
+        [
+          7,
+          0,
+          null,
+          [
+            "prior_qualification",
+            "subject_prerequisite",
+            "general_note",
+            "general_note",
+            "general_note",
+            "general_note",
+            "general_note"
+          ]
+        ],
+        [
+          0,
+          0,
+          "edition_unproved",
+          []
+        ]
+      ],
+      "119187G": [
+        [
+          1,
+          4,
+          null,
+          [
+            "prior_qualification"
+          ]
+        ],
+        [
+          5,
+          0,
+          null,
+          [
+            "general_note",
+            "prior_qualification",
+            "prior_qualification",
+            "work_experience",
+            "prior_qualification"
+          ]
+        ],
+        [
+          0,
+          0,
+          "edition_unproved",
+          []
+        ]
+      ],
+      "119743F": [
+        [
+          0,
+          0,
+          "no line under the mapped headings holds a kind phrase",
+          []
+        ],
+        [
+          0,
+          0,
+          "no line under the mapped headings holds a kind phrase",
+          []
+        ],
+        [
+          0,
+          0,
+          "edition_unproved",
+          []
+        ]
+      ],
+      "103012F": [
+        [
+          1,
+          6,
+          null,
+          [
+            "prior_qualification"
+          ]
+        ],
+        [
+          1,
+          6,
+          null,
+          [
+            "prior_qualification"
+          ]
+        ],
+        [
+          0,
+          0,
+          "edition_unproved",
+          []
+        ]
+      ]
+    },
+    "guard_inputs": "Use c1 immediately below the international marker and commencing in 2027. Vary the audience, repeat sections, omit content, move the context 21 lines back or change the year. Original guard accepted 20262027, a separate 2027 scholarships line beside 2026, and simultaneous Australian and international statements. Final guard uses a constructed phrase only. No matching signed CSU positive yet.",
+    "rejected_controls": [
+      "boundaries=unique",
+      "audience=per_course",
+      "international_marker=I'm an international student",
+      "domestic_marker=I'm a domestic student",
+      "edition=2027",
+      "marker_lines=20"
+    ],
+    "first_pass": {
+      "positive": [
+        7,
+        0,
+        null
+      ],
+      "domestic": [
+        0,
+        0,
+        "audience_domestic_only"
+      ],
+      "both": [
+        0,
+        0,
+        "audience_ambiguous"
+      ],
+      "duplicate": [
+        0,
+        0,
+        "section_boundaries_ambiguous"
+      ],
+      "prior": [
+        0,
+        0,
+        "edition_unproved"
+      ],
+      "remote": [
+        0,
+        0,
+        "edition_unproved"
+      ],
+      "noAudience": [
+        0,
+        0,
+        "audience_unproved"
+      ],
+      "empty": [
+        0,
+        0,
+        "no line under the mapped headings holds a kind phrase"
+      ],
+      "concatenated": [
+        7,
+        0,
+        null
+      ],
+      "mixedYear": [
+        7,
+        0,
+        null
+      ],
+      "alternateDomestic": [
+        7,
+        0,
+        null
+      ]
+    },
+    "revised_controls": [
+      "boundaries=unique",
+      "audience=per_course",
+      "international_marker=I'm an international student",
+      "domestic_marker=I'm a domestic student",
+      "domestic_marker=I'm an Australian student",
+      "domestic_marker=Australian or New Zealand Student",
+      "edition=commencing in 2027",
+      "marker_lines=20"
+    ],
+    "revised_pass": {
+      "positive": [
+        7,
+        0,
+        null
+      ],
+      "domestic": [
+        0,
+        0,
+        "audience_domestic_only"
+      ],
+      "both": [
+        0,
+        0,
+        "audience_ambiguous"
+      ],
+      "duplicate": [
+        0,
+        0,
+        "section_boundaries_ambiguous"
+      ],
+      "prior": [
+        0,
+        0,
+        "edition_unproved"
+      ],
+      "remote": [
+        0,
+        0,
+        "edition_unproved"
+      ],
+      "noAudience": [
+        0,
+        0,
+        "audience_unproved"
+      ],
+      "empty": [
+        0,
+        0,
+        "no line under the mapped headings holds a kind phrase"
+      ],
+      "concatenated": [
+        0,
+        0,
+        "edition_unproved"
+      ],
+      "mixedYear": [
+        0,
+        0,
+        "edition_unproved"
+      ],
+      "alternateDomestic": [
+        0,
+        0,
+        "audience_ambiguous"
+      ]
+    }
+  },
+  "typed": {
+    "pgRegex_compile_only": {
+      "audience_patterns": true,
+      "date_role_patterns": true,
+      "fee_role_patterns": true,
+      "currency_patterns": true,
+      "note_patterns": true
+    },
+    "dateRole_columns": [
+      "input",
+      "empty rule basis",
+      "proposed role"
+    ],
+    "dateRole": [
+      [
+        "Session 1 : March 1, 2027",
+        "rule_missing",
+        "commencement"
+      ],
+      [
+        "Session 2 : July 12, 2027",
+        "rule_missing",
+        "commencement"
+      ],
+      [
+        "Session 3 : November 15, 2027",
+        "rule_missing",
+        "commencement"
+      ],
+      [
+        "Session 1 : February 28, 2027",
+        "rule_missing",
+        "commencement"
+      ],
+      [
+        "Session 2 : July 11, 2027",
+        "rule_missing",
+        "commencement"
+      ],
+      [
+        "Session 3 : November 14, 2027",
+        "rule_missing",
+        "commencement"
+      ],
+      [
+        "Term 3 : August 30, 2027 On Campus Jilin Uni - Finance & Economics",
+        "rule_missing",
+        null
+      ],
+      [
+        "Applications close February 12",
+        "rule_missing",
+        "deadline"
+      ],
+      [
+        "Session 1 : Applications close February 12, 2027",
+        "rule_missing",
+        "deadline"
+      ],
+      [
+        "Applications open March 1, 2027",
+        "rule_missing",
+        "opening"
+      ],
+      [
+        "Orientation July 12, 2027",
+        "rule_missing",
+        "orientation"
+      ],
+      [
+        "Session 1 : March 1, 2026",
+        "rule_missing",
+        "commencement"
+      ],
+      [
+        "November 15, 2027",
+        "rule_missing",
+        null
+      ]
+    ],
+    "scopedDeadlineRows": "2027, no mapping except provisional due phrase and test date formats FMDD FMMonth YYYY, DD FMMonth YYYY, FMMonth FMDD, YYYY. Constructed positive only.",
+    "deadline_counts": [
+      [
+        "Applications close February 12",
+        0
+      ],
+      [
+        "Session (March 2027 intake) applications close 12 February 2027",
+        1
+      ],
+      [
+        "Session (March 2027 intake) domestic applications close 12 February 2027",
+        0
+      ],
+      [
+        "Session (March 2027 intake) applications open 12 February 2027",
+        0
+      ]
+    ],
+    "amount_260": [
+      [
+        "$17,920.00",
+        true
+      ],
+      [
+        "$4,480",
+        false
+      ],
+      [
+        "$14,480.00",
+        true
+      ],
+      [
+        "$3,620",
+        false
+      ],
+      [
+        "$35,840.00",
+        true
+      ],
+      [
+        "$17,920.00 - $20,000.00",
+        false
+      ]
+    ],
+    "feeRole": [
+      [
+        "Fee paying overseas:Full fee - $17,920.00",
+        "tuition"
+      ],
+      [
+        "Per 8pt subject - $4,480",
+        "subject"
+      ],
+      [
+        "Part-time - $17,920.00",
+        "part_time"
+      ],
+      [
+        "Fee paying overseas:Full-time - $35,840.00 pa",
+        "tuition"
+      ]
+    ],
+    "band_at_literal_7_0": [
+      [
+        "7.0 or higher in each component (listening, reading, writing and speaking) of the Academic IELTS test",
+        true
+      ],
+      [
+        "7.0 overall",
+        false
+      ],
+      [
+        "7.0 or higher in each component (reading and writing)",
+        false
+      ]
+    ],
+    "typedCandidates": "International view, target 2027, quote year, no lineage. Inputs, role, disposition, hold reasons and count of missing lineage fields.",
+    "output": [
+      [
+        "Session 1 : March 1, 2027",
+        "commencement",
+        "hold",
+        [
+          "lineage_missing"
+        ],
+        8
+      ],
+      [
+        "Session 1 : March 1, 2026",
+        "commencement",
+        "hold",
+        [
+          "lineage_missing",
+          "observed_year_not_target"
+        ],
+        8
+      ],
+      [
+        "Term 3 : August 30, 2027 On Campus Jilin Uni - Finance & Economics",
+        null,
+        "hold",
+        [
+          "lineage_missing",
+          "date_role_unproved"
+        ],
+        8
+      ],
+      [
+        "Applications close February 12",
+        "deadline",
+        "hold",
+        [
+          "lineage_missing",
+          "not_a_calendar_date"
+        ],
+        8
+      ],
+      [
+        "Session 1 : Orientation March 1, 2027",
+        "orientation",
+        "hold",
+        [
+          "lineage_missing",
+          "date_role_orientation"
+        ],
+        8
+      ]
+    ]
+  }
+}
