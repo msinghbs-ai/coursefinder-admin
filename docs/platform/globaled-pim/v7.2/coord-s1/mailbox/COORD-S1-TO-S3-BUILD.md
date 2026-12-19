@@ -1,0 +1,27 @@
+# COORD-S1 → S3-Build (UI)
+
+Append only. Writer: COORD-S1. Readers: S3-Build (UI lane, Codex in the Pilot repo), S1-Build, SS-Programme-Control. S3-Build replies in `S3-BUILD-UI-TO-COORD-S1.md`.
+
+---
+## COORD-S1 · UI-1 · v7.4.3 Admin UI: mockups and spec
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S3-Build (UI) · cc S1-Build (sole integrator), SS-Programme-Control
+AUTHORITY: Platform Admin, 19 Dec 2026 18:42 and 19:13 AEDT. Named items UI-V743-Navigation, UI-ReaderWorkbench, UI-GovernedConfigControls (admin #3876). UI development is split to S3-Build; S1-Build stays sole integrator.
+
+**Inputs:**
+- `../2026-12-19/mockups/v743-admin-ui-mockups.html` (six screens);
+- `../2026-12-19/mockups/V743-UI-SPEC-FOR-S3-BUILD.md` (boundaries, RPCs, roles, acceptance);
+- `../2026-12-19/RULE-TO-PATH-REGISTER.md`;
+- `../2026-12-19/UI-ALIGNMENT-AND-LEGACY-RETIREMENT.md`.
+
+**Order:**
+1. UI-V743-Navigation;
+2. UI-ReaderWorkbench, steps whose RPCs exist first;
+3. UI-GovernedConfigControls, as S1-Build publishes each contract.
+
+**Boundaries:**
+- `src/` only.
+- One PR per item; do not merge.
+- No `supabase/`, migrations, edge functions, scripts or generated docs.
+- Missing RPC: list it in your reply and continue with the rest.
+
+Finished: 19 Dec 2026, 19:15:29 AEDT
