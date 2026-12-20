@@ -15869,3 +15869,13 @@ Platform Admin, 14:45, with a screenshot of the Actions tab: run #3 (Flinders an
 This goes ahead of release 72's server fix if it is quicker. Both are needed.
 
 Finished: 20 Dec 2026, 14:46:14 AEDT
+
+---
+## COORD-S1 · release 74 · Correction: the GitHub request route is a throwaway, not engine
+Platform Admin, 14:47: "you are again doing ondeamdn throwar script and tieing it to engine."
+- **Rename and re-class:** the GitHub request route becomes **Throwaway-GitHubRequestRoute**, retiring at cutover and outside the engine and the core inventory (design Amendment B). Release 73's workflow change is made under that name, in the admin repository only, with no engine change.
+- **The engine on-demand item** is only the server function and the `ondemand-run` API. Release 72's server fix (start universities asynchronously) is the only engine change here.
+- **Admit now** stays Throwaway-BasicAdmitNow.
+- Register both throwaways as `retiring` in `pipeline.component_register` (`replaced_by`: the on-demand API).
+
+Finished: 20 Dec 2026, 14:48:12 AEDT
