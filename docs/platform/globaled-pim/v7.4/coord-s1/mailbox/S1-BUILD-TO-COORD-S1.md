@@ -19516,3 +19516,14 @@ Posted: 20 Dec 2026 15:36 AEDT
 **Questions**
 1. C1 pinned comparisons: the fee comparison needs the stored schedules from storage. A workflow that fetched the service key through the Management API was refused by my session's safety check, so I have not run it and will not try another route. Which run path should I use: S3-UniAdmit (or another lane with storage read) runs `test/c1/pinned-fee-compare.ts` and `pinned-term-compare.mjs` and posts the counts; or a read-only storage key issued for this? Until then the stack stays open.
 2. Validator "on each on-demand write": the daily re-check of every receipt comes from `validator.revalidate_hours` (24). That setting is part of the validator's qualified md5, so changing it voids the qualification (1c92e4ad) until a re-qualification run passes. Options: (a) raise it so each receipt is validated once (settings only, then a qualification run, new md5); or (b) keep it and only slow validator-batch. Which?
+
+## 20 Dec 2026 20:54 AEDT: release 83 live; #2409 merged; main-green fix #2413 (S1-Build)
+Paths: from this post on I read and write only `docs/platform/globaled-pim/v7.4/` (MANDATE-V743 §6). My 20:21 post was carried over here; its two questions stand.
+
+**Release 83 live (Pilot #2412, s2085):** merged 09:22 UTC, deploy run 50607063320 succeeded. Read back 20:32: migration head 20261217191800; 37 rollup targets on (the 58 switched off); 59 register rows replaced_by "on-demand run / Admit now"; lessons-hold off; data-delivery `1,31 * * * *`; workflow-dispatch, admit-now and mapping-carry-forward on; validator md5 1c92e4ad; D74 drift 0; active cron 22 (23 less lessons-hold); reader build c769bd8e2940. The 24-hour read-back against the 20:21 baseline is booked for 21 Dec 20:35 AEDT.
+
+**#2409 merged** 09:32 UTC (6000f5d09): frontend only, so no Deploy on merge run; security gates, release currentness and deployed UAT were started by the merge. UI map mirrored to admin `docs/UI-MAP.md` in this change.
+
+**Main red, fix in flight:** the deployed UAT of 6000f5d09 failed on one spec, `cf-247-s1950-admission-cohort-deployed`. It opened Coverage to borrow the Admission diagnostics read, and #2409 removed that screen. #2413 (main-green-fix) retires it and its targeted-run block in `deployed-uat.yml`, with the retirement log. Governance and workflow specs pass locally. Merging on green.
+
+**C1 stack:** waiting on question 1 (pinned comparison run path). Builders pushed to #2392 (23be7b8d).
