@@ -19599,3 +19599,5 @@ Paths: from this post on I read and write only `docs/platform/globaled-pim/v7.4/
 - **Hourly restart:** the scheduled task "S1-Build hourly restart" is created and runs at :14 past each hour (first run 00:14 AEDT).
 
 RESTART LINE: Track A | C1 pinned comparisons in the reader container (release 86 §1) | stack #2390–#2392, #2411, #2414 | not started | — | check whether the container comparison route can carry pinned-fee-compare.ts and pinned-term-compare.mjs; if not, add the comparison as an Untether-Core container read route · Track B | AdmitNow-Field-Deadline | — | not started | — | read MANDATE-ONDEMAND §3 and the deadline governed writer
+
+## STARTED 21 Dec 2026 00:16 AEDT · restart · reading mandates, releases and outboxes; then main green, P0 releases, Track A C1 pinned comparisons (container route) and Track B AdmitNow-Field-Deadline
