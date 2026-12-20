@@ -79,3 +79,38 @@ CSU blocked only because exact known wrong source would be eligible (previous en
 
 ### 19:04:40 AEDT · CSU safe links-only subset now accepted (no whole-provider replay)
 Read live security.admit_now_enqueue_v1, admit_now_phases_v1 and admit_now_chunk_v1 definitions: selected `courses` maps to stored unit.course_ids; direct links chunk uses that UUID set, links-only phase has no nested read/admit fee/intake step (the known read-scope widening defect is not invoked). 67 CSU active rows checked; select 30 missing/changed exact CRICOS/title bound, read, international course-role URLs ONLY; exclude all three disputed insight articles, 017965G/102486B HSS305 subject, 109133D prior fee index, old handbook, domestic-path, prior shared variant/conflict 103018M/103019K, 107739A. Existing 7 approved course releases included. Link-only scope respects existing gates, no configuration/lock/state mutation. Accepted request `486d5400-d244-42bd-a785-add66c3d6be9`, matched 30, scope courses, fields links, joined/refused empty. Exact selected CRICOS: 007607A, 0101014, 0101018, 011994F, 012005G, 012006F, 022012C, 025512C, 029248D, 029254F, 036176A, 039053K, 068869G, 068972G, 074610F, 103012F, 103016B, 103017A, 107738B, 107740H, 107935H, 107952G, 107953F, 109132E, 117250K, 117252H, 117253G, 117609F, 120702E, 120704C. Verify unit.course_ids count + no excluded receipts and both consumers at settlement. Fees/intakes CSU not started until protected link bindings/field safety reviewed; this is a deliberate narrower direct links-only operation supported by live writer and Platform Admin's request to include CSU (and course-link-first direction). Six full-provider requests remain distinct, not a multi-provider call. No capture/spend.
+
+### 19:08:32 AEDT · seven universities 699 retained exact link writes; UTS/CSU links settled
+7 exact unit ID receipt queries reconcile 434 fills + 265 replacements = 699 retained official link writes. No failed link chunks. Per-unit report (held reasons from API status, not simply missing coverage):
+| University | Unit | Filled | Replaced | Unchanged | Link holds | Failed | Retained |
+|---|---|---:|---:|---:|---|---:|---:|
+| Sydney | 3bf4cebd-4327-4f39-9379-0380ad0d44e1 | 27 | 42 | 263 | NO_BOUND_PAGE 207; LAYER4_PENDING 31; LINK_REPLACED_REJECTED_OR_HELD 2; IDENTITY_NOT_CRICOS_OR_EXACT_TITLE 77 | 0 | 69 |
+| Monash University | 9502baac-f614-42ad-b405-643998a757f8 | 47 | 174 | 154 | NO_BOUND_PAGE 33; LAYER4_PENDING 5; LINK_REPLACED_REJECTED_OR_HELD 5; IDENTITY_NOT_CRICOS_OR_EXACT_TITLE 119 | 0 | 221 |
+| UTS | 816784ab-636e-4594-9176-a9dfe8b48bf4 | 36 | 0 | 299 | NO_BOUND_PAGE 67; LINK_REPLACED_REJECTED_OR_HELD 1; IDENTITY_NOT_CRICOS_OR_EXACT_TITLE 1 | 0 | 36 |
+| RMIT | a4267fbd-4a9a-4083-abc7-6af64f4c843c | 279 | 0 | 97 | NO_BOUND_PAGE 95; LAYER4_PENDING 3; IDENTITY_NOT_CRICOS_OR_EXACT_TITLE 33 | 0 | 279 |
+| Adelaide University | 8f8b3f5f-a576-47b5-8ab2-c236b96d3ad4 | 3 | 44 | 50 | NO_BOUND_PAGE 212; LAYER4_PENDING 5; LINK_REPLACED_REJECTED_OR_HELD 143; IDENTITY_NOT_CRICOS_OR_EXACT_TITLE 42 | 0 | 47 |
+| CQUniversity | c3bf5516-4cfb-4d81-a4b3-c17041ee549a | 14 | 5 | 54 | NO_BOUND_PAGE 12; LAYER4_PENDING 1; LINK_REPLACED_REJECTED_OR_HELD 3; IDENTITY_NOT_CRICOS_OR_EXACT_TITLE 17 | 0 | 19 |
+| Charles Sturt | 13e6c2c0-487b-470b-8d58-2e492c746110 | 28 | 0 | 0 | LAYER4_PENDING 2 | 0 | 28 |
+Three sample receipts per university, old/new canonical and both Website/Zoho v3 lookups. For UTS the v3 views intentionally append `?student=international&type=international`; live security.course_link_international_view_v1 returned the exact served URL for each (s1486), 3/3 both. All others exact 18/18 each. External consumer HTTP/cache ingestion not checked.
+- 434537 117708C: blank -> https://www.monash.edu/study/course/u0401?international=true; both match.
+- 434521 117270F: https://www.monash.edu/study/courses/find-a-course/media-communication-and-music-a2021?international=true -> https://www.monash.edu/study/course/A2021?international=true; both match.
+- 434546 059818D: blank -> https://www.monash.edu/study/course/f6001?international=true; both match.
+- 434365 075521K: blank -> https://www.sydney.edu.au/courses/courses/uc/bachelor-of-international-studies-honours.html; both match.
+- 434355 000706K: https://www.sydney.edu.au/courses/courses/uc/bachelor-of-social-work.html -> https://www.sydney.edu.au/courses/courses/uc/bachelor-of-social-work0.html; both match.
+- 434366 068773D: blank -> https://www.sydney.edu.au/courses/courses/pc/master-of-nursing.html; both match.
+- 434782 108040F: blank -> https://www.rmit.edu.au/study-with-us/levels-of-study/vocational-study/diplomas/diploma-of-visual-arts-c5448; both match.
+- 434783 116911H: blank -> https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/honours-degrees/bachelor-of-engineering-chemical-engineeringhonoursbachelor-of-pharmaceutical-sciences-bh122; both match.
+- 434784 077509A: blank -> https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/masters-by-coursework/master-of-professional-accounting-mc194; both match.
+- 434744 058666A: blank -> https://www.uts.edu.au/courses/doctor-of-philosophy-phd-thesis-science; both match via configured international view.
+- 434745 008663G: blank -> https://www.uts.edu.au/courses/doctor-of-philosophy-phd-thesis-science; both match via configured international view.
+- 434746 110087F: blank -> https://www.uts.edu.au/courses/doctor-of-philosophy-phd-thesis-science; both match via configured international view.
+- 435090 115715J: blank -> https://adelaide.edu.au/study/degrees/2027/bachelor-of-human-movement-human-nutrition/int/; both match.
+- 435066 115862J: https://adelaide.edu.au/study/degrees/2027/graduate-diploma-in-international-business/int/ -> https://adelaide.edu.au/study/degrees/graduate-diploma-in-international-business/; both match.
+- 435092 115930B: blank -> https://adelaide.edu.au/study/degrees/2027/master-of-mathematical-sciences-artificial-intelligence/int/; both match.
+- 435116 091931C: blank -> https://www.cqu.edu.au/study/international/english-pathways/english-language-centres/english-courses; both match.
+- 435115 116376D: https://handbook.cqu.edu.au/he/courses/view/Cc59 -> https://www.cqu.edu.au/courses/cc59/bachelor-of-public-health-specialisation?audience=INTERNATIONAL; both match.
+- 435118 110159F: blank -> https://handbook.cqu.edu.au/vet/courses/view/HLT54121/3510; both match.
+- 435216 107952G: blank -> https://study.csu.edu.au/international/courses/graduate-diploma-professional-information-technology; both match.
+- 435217 0101014: blank -> https://study.csu.edu.au/international/courses/bachelor-agriculture; both match.
+- 435218 025512C: blank -> https://study.csu.edu.au/international/courses/master-theology; both match.
+UTS request settled 19:03:30, 36 retained fills, fees and intakes NOT_READ; nested request e0e3aa24-e605-4f28-894d-b349b27001b8 closed without run/cycle, query exact reason next; no fee/intake gains. CSU 19:04:24 settled links-only 30 selected, 28 fills/2 LAYER4_PENDING, no receipts for disputed 0101020/103015C/117249C; exact canonical values unchanged. This is safe direct link-only narrow scope, not proof of generic nested scope correction. Accepted next CSU whole-provider fees/intakes-only request `18274536-7d94-430c-9113-1eedc5d8a0f0`, no links field, matched 1 no refusal/join. Direct link phase excluded by actual admit_now_phases_v1 definition. Six requests still in progression/settled as above; monitor through settle. No all-provider selector, no captures, direct writes or locks.
