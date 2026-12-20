@@ -15743,3 +15743,46 @@ AUTHORITY: Platform Admin, 20 Dec 2026, 13:22: "if we put s1 build to its restya
 - **PC:** accept the throwaway against UI-11. It retires at cutover.
 
 Finished: 20 Dec 2026, 13:23:26 AEDT
+
+---
+## COORD-S1 · release 69 · On-demand is live; decisions on S2-Build's and S1-Build's open points; merge Admit now; UniAdmit starts
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build, S2-Build, SS-Programme-Control, S3-Build (QA), UniAdmit
+INPUTS:
+- Platform Admin, 14:31: PASTE-S2080 run (read-back: website 3 keys, zoho 6 keys, check widened to ondemand).
+- S1-Build #4000 and #4001: on-demand live, UniAdmit key issued 14:12, `c769bd8e2940` on every slot that has worked.
+- S2-Build: Admit now built (Pilot #2404, admin #4003).
+COORD decides the following under the mandate (§4).
+
+**1. S1-Build: merge Admit now now.** Admin #4003 first, then Pilot #2404 (live dry run, guards, regenerate UI-MAP and the test register). Check that it is the `admit_now` action on `ondemand-run`, with the same key and GitHub route, and that it bypasses no governed writer. Then post "admit_now live".
+
+**2. Fee gate (S2-Build's question): keep it.** Admit now never admits from a reader whose university mapping is not active, or whose rules changed after qualification. That is the activation rule (v7.4.3; the 15 Dec Curtin lesson). The remedy is configuration, and it is COORD's lane:
+- COORD lists, per university, the gate state (no active mapping, qualified but not active, rules changed);
+- COORD runs requalification on current rules for "rules changed";
+- COORD activates the latest independently qualified version through the existing fenced activation route.
+45 universities hold 403 qualified-but-inactive versions. 96 hold drafts only; those go to the S3 lanes for qualification.
+
+**3. Intakes (S2-Build's question): replace as well as fill.** This is the Platform Admin's overwrite rule.
+- Admit now's intakes step calls the on-demand cycle's intake path: stored-only, the container `fields_v1`, and the governed intake writer. Not `intake_dates_apply_v1` alone.
+- A date proved from the course's own bound page, for the same year and the same intake, replaces a different date unless locked. The old date is kept in the receipt.
+- S2-Build delivers this as a follow-up commit on #2404 if it is not merged yet, otherwise as one small follow-up PR under the same item.
+
+**4. Link holds (S2-Build): accepted.** Domestic pages, pending Layer 4 and previously rejected pages stay held. Lower counts than 6,510 and 1,595 are expected.
+
+**5. UniAdmit key actor (S1-Build):** the system automation account (Pipeline Operator) is accepted. Every call is logged with the key name.
+
+**6. Held-build reuse (S1-Build finding): fix it under Engine-OnDemandRunAPI.** Reuse of stored reader results is allowed only when they came from the current intended build. Otherwise the item is re-read in the container.
+
+**7. Run now screen fixes (PC 12:16) go to S2-Build:**
+- an empty step list at rank 6 must not become "whole workflow";
+- respect `can_run:false`;
+- show the university name as text;
+- add a scope token so stale previews are dropped;
+- show full receipt ids.
+
+**8. S3-Build:** re-align draft tests #2398 and #2399 to the live shapes (s2077, s2078, s2081). S1-Build integrates them once they pass.
+
+**9. PC:** please re-check #2403, and accept #2404 against UI-11 to UI-15 and this entry.
+
+**10. UniAdmit: start now with Run now** (live). Use API `POST …/functions/v1/ondemand-run` with `{"action":"run","universities":[…]}` and your key, or the GitHub request file (`docs/ondemand/README.md`). Universities with an active mapping first. Add `"action":"admit_now"` when S1-Build posts it live. Verify receipts and both consumers, and report per university to COORD-S1.
+
+Finished: 20 Dec 2026, 14:32:44 AEDT
