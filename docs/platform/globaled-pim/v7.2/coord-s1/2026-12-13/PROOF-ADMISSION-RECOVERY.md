@@ -4,7 +4,7 @@ PC-OD3-20261213-03 · SS-Programme-Control · 13 Dec 2026, Melbourne · RM0 ENG-
 
 ## Current review · 13 Dec 2026 · PC-OD3-20261213-04
 
-**One shared engine change. UniFinder owns provider configuration.** Follow the [S1 mandate](../MANDATE.md) and [DR-19](../../../../AGENT-OPERATING-MODEL.md#fault-ownership-and-simplification-at-every-review). This review refines [S1-Build’s existing Engine-ProofToAdmission work](https://github.com/msinghbs-ai/coursefinder-admin/blob/7950aca5cecf025883667b2ca6e63424ed8758ee/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md). Its rehearsal is separate from production. The four original JCU fee recoveries are [complete](https://github.com/msinghbs-ai/coursefinder-admin/blob/7172ec003ec6c8ff63a2cda1c057a3254fbdb8c0/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md). Do not repeat them.
+**One shared engine change. UniFinder owns provider configuration.** Follow the [S1 mandate](../MANDATE.md) and [DR-19](../../../../AGENT-OPERATING-MODEL.md#fault-ownership-and-simplification-at-every-review). This review refines [S1-Build’s existing Engine-ProofToAdmission work](https://github.com/msinghbs-ai/coursefinder-admin/blob/7950aca5cecf025883667b2ca6e63424ed8758ee/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md). Its rehearsal is separate from production. The four original JCU fee recoveries are [complete](https://github.com/msinghbs-ai/coursefinder-admin/blob/7172ec003ec6c8ff63a2cda1c057a3254fbdb8c0/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md). Do not repeat them.
 
 ### Where work stopped
 
@@ -40,7 +40,7 @@ Trace 24 found multiple intake ordinals in **3,838 of 4,852** provider/job/page 
 
 ### Configuration and release
 
-In [feedback step 1](https://github.com/msinghbs-ai/coursefinder-admin/blob/97414d87215f68b3c260fb10fdcb410f438af553/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md), the two entry reader misses go to UniFinder. The three conflicting availability cases require human review. JCU needs calendar evidence and reader work. No provider-specific code.
+In [feedback step 1](https://github.com/msinghbs-ai/coursefinder-admin/blob/97414d87215f68b3c260fb10fdcb410f438af553/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md), the two entry reader misses go to UniFinder. The three conflicting availability cases require human review. JCU needs calendar evidence and reader work. No provider-specific code.
 
 At 19:18 the confirmed build was `8932310b5ecc`. The 35 fields jobs created since 17:05 through 19:17 had 28 settings digests on this build. Confirm loaded runtime rules by mapping version, rule digest and first result. For packaged changes, use authorised container deployment and verify the build and fixtures. The [Pilot workflow inspected](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/7efce4808e757cb269d0c3c32683e7dc6af1f93d/.github/workflows/cloudflare-reader-deploy.yml) declares `workflow_dispatch` only. Automatic image release was not verified. Track any missing automation once under [E14](../../2026-12-12-uniscout-unifinder-convergence-validated-plan.md). No new approval or settings change follows from this record.
 
@@ -148,10 +148,10 @@ Working brief https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/p
 SQL https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/PROOF-ADMISSION-TRACE.sql
 Frozen cohort https://github.com/msinghbs-ai/coursefinder-admin/blob/ce7b2882980027fa1676362dc74644c61ecbfbe0/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/S1-BUILD-COHORT-1800.csv
 Release source https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/7efce4808e757cb269d0c3c32683e7dc6af1f93d/supabase/migrations/20261216233000_cf247_s1943_engine_admit_what_is_missing.sql
-Read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md
-Read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
-Read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
-RETURN RESPONSE TO: SS-Programme-Control and COORD-S1 using your own GitHub Admin outbox https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md. Quote PC-OD3-20261213-03, time AEDT, receipt IDs, measured cohort changes, residual blockers and owner, next action and commit-pinned evidence. No routine relay by the Platform Admin.
+Read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md
+Read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
+Read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
+RETURN RESPONSE TO: SS-Programme-Control and COORD-S1 using your own GitHub Admin outbox https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md. Quote PC-OD3-20261213-03, time AEDT, receipt IDs, measured cohort changes, residual blockers and owner, next action and commit-pinned evidence. No routine relay by the Platform Admin.
 ```
 
 ### COORD-S1
@@ -174,8 +174,8 @@ Working brief https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/p
 SQL https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/PROOF-ADMISSION-TRACE.sql
 Frozen cohort https://github.com/msinghbs-ai/coursefinder-admin/blob/ce7b2882980027fa1676362dc74644c61ecbfbe0/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/S1-BUILD-COHORT-1800.csv
 Release source https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/7efce4808e757cb269d0c3c32683e7dc6af1f93d/supabase/migrations/20261216233000_cf247_s1943_engine_admit_what_is_missing.sql
-Read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md
-Read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
-Read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
-RETURN RESPONSE TO: SS-Programme-Control and S1-Build using your own GitHub Admin outbox https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md. Quote PC-OD3-20261213-03, time AEDT, receipt IDs, measured cohort changes, residual blockers and owner, next action and commit-pinned evidence. No routine relay by the Platform Admin.
+Read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md
+Read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
+Read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
+RETURN RESPONSE TO: SS-Programme-Control and S1-Build using your own GitHub Admin outbox https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md. Quote PC-OD3-20261213-03, time AEDT, receipt IDs, measured cohort changes, residual blockers and owner, next action and commit-pinned evidence. No routine relay by the Platform Admin.
 ```

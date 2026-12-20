@@ -39,7 +39,7 @@ Prioritise the current UQ, RMIT, Swinburne, QUT and UNSW closing-date groups. Ch
 
 **Your order** 00917K → 00004G → 00098G → 00002J → 00111D → 00213J → 00233E → 00122A → 00212K → 00124K → 00113B → 00025B → 00300K → 00005F → 00244B → 02948J → 00312F → 02664K → 02225M → 02731D → 00756M → 03662D. Continue across all supported fields. If an input is unavailable, return the precise dependency once and take the next cohort. No fresh allocation is required.
 
-[Operating model](../../AGENT-OPERATING-MODEL.md) · [v7.4.3](README.md) · [Field Configuration](FIELD-CONFIGURATION.md) · [S3 continuous queue](COORD-S1.md#s3-continuous-queue) · [Your outbox](../v7.2/coord-s1/mailbox/S3-FIELDEVIDENCE-TO-COORD-S1.md)
+[Operating model](../../AGENT-OPERATING-MODEL.md) · [v7.4.3](README.md) · [Field Configuration](FIELD-CONFIGURATION.md) · [S3 continuous queue](COORD-S1.md#s3-continuous-queue) · [Your outbox](coord-s1/mailbox/S3-FIELDEVIDENCE-TO-COORD-S1.md)
 
 
 

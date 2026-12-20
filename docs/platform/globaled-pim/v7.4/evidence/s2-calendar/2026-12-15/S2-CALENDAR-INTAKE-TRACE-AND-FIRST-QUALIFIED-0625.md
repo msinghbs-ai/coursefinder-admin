@@ -10,7 +10,7 @@
 
 | Step | Value | Source (pinned) |
 |---|---|---|
-| Course | The University of Sydney, 077470M (Master of Professional Engineering, cited Mechanical Engineering page). The earlier second match, 064107D, is not served. | S1-Feedback-Closure 00:47 entry ([`b9cdfe1`](https://github.com/msinghbs-ai/coursefinder-admin/blob/b9cdfe1/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-FEEDBACK-CLOSURE-TO-COORD-S1.md)) |
+| Course | The University of Sydney, 077470M (Master of Professional Engineering, cited Mechanical Engineering page). The earlier second match, 064107D, is not served. | S1-Feedback-Closure 00:47 entry ([`b9cdfe1`](https://github.com/msinghbs-ai/coursefinder-admin/blob/b9cdfe1/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-FEEDBACK-CLOSURE-TO-COORD-S1.md)) |
 | Course-page evidence | `20db0a8e-74c2-4427-9762-aca78ef6cb92`. Use this, not `cadd7c25`. | the same file, the 19 MATCH list |
 | Calendar (Rule B) | Sydney teaching calendar (key-dates), approved, edition 2027: Semester 1 2027-02-22, Semester 2 2027-08-02. These are the values in active intakes v36 `periods` (S1-Build #2921). | S2-Calendar #2925; S1-Build #2921 |
 | Admitted value | 2027-02-22; 2027-08-02 | QA scoped PASS (#2781) |

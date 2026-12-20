@@ -6,7 +6,7 @@
 - Platform Admin via SS-Programme-Control, 12:21: P0 operational recovery, scheduler monitoring and OD3 delivery across all 53 providers.
 - Consolidated direction, 13:48: [handover](https://github.com/msinghbs-ai/coursefinder-admin/blob/e0181a9bac17fb0383ab5e1604e6b99b1f559313/docs/platform/nz-enrichment-brief/2026-12-13-au-od3-coordination-handover.md).
 - **PC-OD3-20261213-02** (Programme Control 16:24, corrects -01): [seven-field plan](2026-12-13/SEVEN-FIELD-ENGINE-PLAN.md) · [dashboard SQL](2026-12-13/SEVEN-FIELD-DASHBOARD.sql) · [snapshot](2026-12-13/SEVEN-FIELD-SNAPSHOT.csv).
-- **PC-OD3-20261213-01** (Platform Admin direction 16:07 through SS-Programme-Control): [brief](https://github.com/msinghbs-ai/coursefinder-admin/blob/456d732694335034bd5f89eab76348244e6c4f9f/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/OD3-DELIVERY-BRIEF.md) · [dispatch](mailbox/SS-PROGRAMME-CONTROL-TO-S1.md) · [queries](2026-12-13/OD3-CANDIDATES-AND-C23.sql).
+- **PC-OD3-20261213-01** (Platform Admin direction 16:07 through SS-Programme-Control): [brief](https://github.com/msinghbs-ai/coursefinder-admin/blob/456d732694335034bd5f89eab76348244e6c4f9f/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/OD3-DELIVERY-BRIEF.md) · [dispatch](../../v7.4/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md) · [queries](2026-12-13/OD3-CANDIDATES-AND-C23.sql).
 
 **Status: OPEN.** It does not close on green scheduler ticks alone (see Acceptance).
 
@@ -1062,7 +1062,7 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 
 ## Links
 
-- File index (GitHub is the primary record from 14:00): [`README.md`](README.md); standing rules: [`MANDATE.md`](MANDATE.md); mailboxes: [`mailbox/`](mailbox/)
+- File index (GitHub is the primary record from 14:00): [`README.md`](README.md); standing rules: [`MANDATE.md`](MANDATE.md); mailboxes: [`mailbox/`](../../v7.4/coord-s1/mailbox)
 - S1-Build's P0 design, COORD-S1 review: `2026-12-13/P0-DESIGN-REVIEW.md`
 - Firecrawl capture audit: `2026-12-13/FIRECRAWL-CAPTURE-AUDIT.md`
 - One-field cohort query: `2026-12-13/OD3-ONE-FIELD-COHORTS.sql`

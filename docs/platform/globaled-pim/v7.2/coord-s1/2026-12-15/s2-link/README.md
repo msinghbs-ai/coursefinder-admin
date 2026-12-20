@@ -1,6 +1,6 @@
 # S2-Link evidence · 15 Dec 2026 · PC-AU-S2-20261215-S2-LINK
 
-Writer: S2-Link only. Records only. Every value here comes from authorised exports already on GitHub. No SQL, no capture, no fetch, no writer call. **These are planning and diagnostic records, not current production state.** Outbox: [`../../mailbox/S2-LINK-TO-SS-PROGRAMME-CONTROL.md`](../../mailbox/S2-LINK-TO-SS-PROGRAMME-CONTROL.md).
+Writer: S2-Link only. Records only. Every value here comes from authorised exports already on GitHub. No SQL, no capture, no fetch, no writer call. **These are planning and diagnostic records, not current production state.** Outbox: [`../../mailbox/S2-LINK-TO-SS-PROGRAMME-CONTROL.md`](../../../../v7.4/coord-s1/mailbox/S2-LINK-TO-SS-PROGRAMME-CONTROL.md).
 
 | File | What it holds |
 |---|---|

@@ -39,7 +39,7 @@ Then extend the closing-date comparison across Monash and the applicable UTS, Ad
 
 **Your order** 00586B → 00103D → 04249J → 00008C → 00115M → 00017B → 03389E → 00099F → 01241G → 01595D → 00125J → 00102E → 00279B → 00219C → 00117J → 02650E → 00958A → 01328A → 02475D → 01037A → 00682B → 04039H. Continue across all supported fields. If an input is unavailable, return the precise dependency once and take the next cohort. No fresh allocation is required.
 
-[Operating model](../../AGENT-OPERATING-MODEL.md) · [v7.4.3](README.md) · [Field Configuration](FIELD-CONFIGURATION.md) · [S3 continuous queue](COORD-S1.md#s3-continuous-queue) · [Your outbox](../v7.2/coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md)
+[Operating model](../../AGENT-OPERATING-MODEL.md) · [v7.4.3](README.md) · [Field Configuration](FIELD-CONFIGURATION.md) · [S3 continuous queue](COORD-S1.md#s3-continuous-queue) · [Your outbox](coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md)
 
 
 

@@ -10,7 +10,7 @@ The immediate action is to prove the savings from release 83, then measure bille
 
 The Pilot project reports `ap-south-1` (Mumbai). A VPS in the same city is a reasonable latency test. It still uses a cross-provider network. Check actual Storage routing, TLS latency, throughput and chargeable bytes.
 
-[COORD's runtime inventory](https://github.com/msinghbs-ai/coursefinder-admin/blob/27a40a2ed4b8fd5216554b8806d0680a815e85eb/docs/platform/globaled-pim/v7.4/RUNTIME-INVENTORY-V743.md) and [release 83](https://github.com/msinghbs-ai/coursefinder-admin/blob/27a40a2ed4b8fd5216554b8806d0680a815e85eb/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md) give a provisional one-day baseline. The inventory carries a 20:10 AEDT report time later than the snapshot at which it was first seen. Reconcile the exact measurement window with the post-change sample. A direction in the mailbox does not establish a live change.
+[COORD's runtime inventory](https://github.com/msinghbs-ai/coursefinder-admin/blob/27a40a2ed4b8fd5216554b8806d0680a815e85eb/docs/platform/globaled-pim/v7.4/RUNTIME-INVENTORY-V743.md) and [release 83](https://github.com/msinghbs-ai/coursefinder-admin/blob/27a40a2ed4b8fd5216554b8806d0680a815e85eb/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md) give a provisional one-day baseline. The inventory carries a 20:10 AEDT report time later than the snapshot at which it was first seen. Reconcile the exact measurement window with the post-change sample. A direction in the mailbox does not establish a live change.
 
 | Database activity | Reported elapsed seconds/day | First response |
 |---|---:|---|
