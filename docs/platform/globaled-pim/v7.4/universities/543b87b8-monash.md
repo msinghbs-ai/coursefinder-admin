@@ -48,6 +48,9 @@ A6011 e1a24e51 is for 0101140 only. 084911K historical 077fde94 is refused. Do n
 - BLOCKER · Monash University · links · 1 · layer4 · 077fde94 · Layer 4 · current correct 084911K page
 - Next step · Have COORD recheck v28 for both modules against v26 and coordinate EN v27 before retirement. Verify current A6011 and keep 084911K held. Reconcile remaining board gaps and the four supporting fields before closure.
 
+### FieldConfig read-back · 21 Dec 2026 10:40 AEDT
+COORD activated v29 for fees and intakes. Both module pointers verified. Stored mapping equals the tested v28 exactly. This supersedes the qualification request above. Live gaps remain fees 209 and intakes 235. No admission gain attributed. Next step · Reconcile S3-UniAdmit whole-university receipts and both consumer checks. Keep existing identity and applicability holds.
+
 ## Switch-on log (COORD)
 | Time | Version | Modules | Qualification | Retired |
 |---|---|---|---|---|
