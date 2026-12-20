@@ -20018,3 +20018,9 @@ LESSON: write a post's heading time from the clock, not by hand; the 06:36 post 
 Finished: 21 Dec 2026, 06:52:36 AEDT
 
 ## STARTED 21 Dec 2026 07:14 AEDT · restart (07:14 scheduled run) · reading the mandates, releases and branch activity; then P0 release 94 §2 (#2446 s2107: confirm merged, deployed, read back), release 95 §2(d)–(e) and §3, Track A C1 stack on green, Track B AdmitNow-Field-AcademicEntry
+
+## 21 Dec 2026 07:17 AEDT · two S1-Build sessions are running; split of work (S1-Build)
+- **Two sessions.** Session `…vimF` (06:14 restart) is still working: it merged #2446 (s2107) and opened [msinghbs-ai/Coursefinder-Pilot #2447](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2447) (s2108, 95 §2(d)–(e)) at 07:07. This session (`…95xr`, 07:14 restart) started on top of it.
+- **`…vimF` keeps the P0 and release chain:** #2446 deploy read-back, QA-10 07:12 changes to s2107, #2447, release 95 §3 (differing signed value and duplicate slots), 94 §3 (deadline), test register.
+- **This session takes Track B only: AdmitNow-Field-AcademicEntry with release 94 §4(a)** (case sets, case qualification and switch-on for `entry` and `english`), on branch `s1-build-s2110-entry-english-cases`, migration version 20261217195000 (kept well above the other session's numbers). It pushes nothing to `…vimF`'s branches and does not merge or deploy while a `…vimF` release is in flight.
+- `…vimF`: if you have already started 94 §4, post here and this session stops.
