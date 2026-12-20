@@ -49,8 +49,8 @@ Admit now writes three basic fields straight away, through the existing writers 
 | Field | What it writes |
 |---|---|
 | `links` (always first) | The course's official link becomes the URL of its bound page, when the page was proved by CRICOS code or exact title, its stored copy is kept, and the link has no manual lock. An empty link is filled; a different link is replaced. A pending Layer 4 course-link review, or a page that was replaced, rejected or held, keeps the link as it is. |
-| `fees` | The latest container-proven international fee for the reporting year (bulk admission). A different live value is replaced when it is on the same fee basis and not locked. |
-| `intakes` | Empty intake dates, from the intake dates writer. |
+| `fees` | First a **fresh read**: the university's stored-only on-demand run (read, admit, validate, publish). The reader container reads the bound stored pages with the current active mapping and rules, and the governed writer admits the fees. A fee for the same year replaces the old one. A university without an active fees module is held (`NOT_ACTIVE`). |
+| `intakes` | The same fresh read. Each intake date it proves replaces a different date of the same intake (course, label, year and campus), or fills an empty one, unless locked. The old row is set inactive and kept in the receipt. The intake dates writer then fills remaining empty dates from the page and the calendar. |
 
 **Scope:** give exactly one of these in each call.
 - `"universities"`: provider ids or provider codes (for example CRICOS provider codes), or `"all"`. Every active course of each university is included.
@@ -66,7 +66,12 @@ Admit now writes three basic fields straight away, through the existing writers 
   | Admit now | `{"action":"admit_now","universities":["00003G"],"fields":["links","fees","intakes"]}` or `{"action":"admit_now","courses":["083698G","<course id>"],"fields":["fees"]}` |
   | Status | `{"action":"status","request":"<request id>"}` |
 
-  The Admit now call returns `request` (the request id) at once. The work is done on the server, in chunks of `admit_now.batch_courses` courses, one university at a time. A university that is already queued or running joins that work, so nothing is written twice.
+  The Admit now call returns `request` (the request id) at once. The work is done on the server:
+  - links in chunks of `admit_now.batch_courses` courses;
+  - then the fresh read, which Admit now waits for (looking again every `admit_now.read_check_seconds`);
+  - then the intake step.
+
+  A university that is already queued or running joins that work, so nothing is written twice. The fresh read covers the whole university, even when the request names only some of its courses.
 - **GitHub request file:** the same folder and workflow as section 2. The file holds `{"action":"admit_now", "universities" or "courses": [...], "fields":[...]}`. The result arrives on branch `ondemand-results`, as in section 2.
 - **Button:** **Admit now** on Admission › Data delivery (choose universities, All, or paste course codes) and on each row of Reader workbench › Universities. It needs Pipeline Operator or above.
 
@@ -75,13 +80,13 @@ Admit now writes three basic fields straight away, through the existing writers 
 ```json
 { "request": "...", "kind": "admit_now", "state": "running|done|failed", "settled": false,
   "universities": [ { "provider_id": "...", "name": "...", "courses": 0, "state": "queued|running|done|failed",
-      "links":   { "filled": 0, "replaced": 0, "held": {"<reason>": 0}, "unchanged": 0, "failed": 0 },
-      "fees":    { "filled": 0, "replaced": 0, "held": {"<reason>": 0}, "unchanged": 0, "failed": 0 },
-      "intakes": { "filled": 0, "replaced": 0, "held": {"<reason>": 0}, "unchanged": 0, "failed": 0 },
+      "links":   { "read": 0, "filled": 0, "replaced": 0, "held": {"<reason>": 0}, "unchanged": 0, "failed": 0 },
+      "fees":    { "read": 0, "filled": 0, "replaced": 0, "held": {"<reason>": 0}, "unchanged": 0, "failed": 0 },
+      "intakes": { "read": 0, "filled": 0, "replaced": 0, "held": {"<reason>": 0}, "unchanged": 0, "failed": 0 },
       "receipts": 0 } ] }
 ```
 
-A request whose writes all fail ends as `failed`, never `done`. Unmatched universities or courses are listed in `refused`, with the reason.
+`read` is the number of items the fresh read returned for that field (always 0 for links). A held reason whose count is not known is `null`. A request whose writes all fail ends as `failed`, never `done`. Unmatched universities or courses are listed in `refused`, with the reason.
 
 ## 3. Field coverage (today)
 
