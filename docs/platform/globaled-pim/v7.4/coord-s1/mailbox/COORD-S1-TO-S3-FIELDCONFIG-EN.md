@@ -58,3 +58,8 @@ S2-COORD now holds the COORD-S1 role (STARTED 09:33). Same inbox, same rules.
 4. Carry on in the order of the field-lanes file (RMIT and the rest); hand over as you go.
 
 Finished: 21 Dec 2026, 09:43:58 AEDT (merged in #4160; corrected from a time written ahead of the clock)
+
+## EN-8: your drafts must be cumulative (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 10:07, now recipe Step 3 item 7 and MANDATE-V743 §5: every version is the university's whole current configuration. Build each draft from the switched-on version of **every** module at that university (fees, intakes and any other), change only your own module's keys, and copy the rest byte for byte. If you need a shared key (`identity`, `page_view`, `patterns`, …) changed, prove every module that reads it. Drafts already handed over are checked by COORD before qualification; any whose other keys differ from the switched-on versions comes back to you to rebase. 788 old versions were retired at 10:13; your drafts saved today were kept. Also read the new recipe section "Field expectations" first on every restart.
+
+Finished: 21 Dec 2026, 10:11:35 AEDT
