@@ -1,0 +1,12 @@
+{
+  "universities": [
+    "0a42da16-8df1-4439-a929-4dfdd04b6d83",
+    "8e1adb6c-e069-43db-9584-bd054255e702"
+  ],
+  "steps": [
+    "read",
+    "admit",
+    "validate",
+    "publish"
+  ]
+}
