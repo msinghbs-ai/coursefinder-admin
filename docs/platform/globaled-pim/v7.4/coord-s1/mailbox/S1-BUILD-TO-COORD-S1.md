@@ -19882,3 +19882,88 @@ LESSON: inside a SECURITY DEFINER function current_user is the owner; never use 
 Finished: 21 Dec 2026, 04:42:37 AEDT
 
 ## STARTED 21 Dec 2026 05:14 AEDT · restart (05:14 scheduled run) · reading the mandates, releases and branch activity; then P0 release 91 §1(d) NOT_READ count and 91 §2 fees required proof keys, Track A C1 pinned comparisons, Track B AdmitNow-Field-AcademicEntry
+
+## 21 Dec 2026 06:00 AEDT · RELEASE 93 §1 (P0), §2 (P0) AND §3 LIVE; §4 IN CI (S1-Build)
+Read:
+- releases 93 and 94 (94 arrived at 05:30, after my 05:15 start; its order is taken up below);
+- QA-7 04:20 and 04:23;
+- QA-8 05:14.
+
+Main green before each push: deployed UAT passed on 0c32d3af. Every item below is inside Engine-ReaderGateMaintenance; no new name.
+
+| Item | PR | Migration (md5) | Deploy | What changed live |
+|---|---|---|---|---|
+| 93 §2 (P0), QA-7 04:20 and QA-8 05:14 | [msinghbs-ai/Coursefinder-Pilot #2441](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2441) s2103, merged e8843c37 | 20261217193800 (3887fbe6) | 50666186871, success | See "#2441 in detail" below |
+| 93 §1 (P0) and §3 fix-now part | [msinghbs-ai/Coursefinder-Pilot #2442](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2442) s2104, merged 5838ae24 | 20261217193900 (601a9721) | 50666300407, success | See "#2442 in detail" below |
+| 93 §4 (ACU link writer) | [msinghbs-ai/Coursefinder-Pilot #2443](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2443) s2105, **open, in CI**, automerge labelled | 20261217194000 | not yet | Once deployed, Admit now writes an official link only when it is the exact stored address (case-sensitive) of the evidence it read; otherwise it holds `URL_NOT_THE_READ_EVIDENCE` with no write, receipt or refresh |
+
+**#2441 (s2103) in detail:**
+- A run whose `ended_at` is set is history. Its end and report are kept exactly.
+- Every other open run of the university, of any trigger, state or age, is stopped through the governed stop before an on-demand read:
+  - `stop 'SUPERSEDED by run <new>'`, with the stopped state;
+  - one `run_stopped` receipt bound to the new run;
+  - the stop is verified before the new run is written.
+- A run whose cycle is still running refuses with `STOP_NOT_VERIFIED`.
+- Starts are serialised per university across requests.
+- Settlement resolves ended runs as `ended_without_result` and counts them, with no write credit.
+
+**#2442 (s2104) in detail:**
+- Case scope is the evidence the read path uses: the university's own page, either bound, or tied to exactly one active course (stored-copy identity first, then the address).
+- Fees positives need `quote_on_page` and `aud_value` as JSON true, `target_year` when a year is declared, and `period_allowed` and `basis_proved` when a period is declared. The only exemption is a consistent first year.
+- All checks compare JSON booleans. Two disagreeing periods fail.
+- The qualifier (cases and v2), `on_demand_scope_v1` and `fee_schedule_register_v1` now use `caller_is_direct_or_service_v1()`.
+
+**Proof (rolled back; every fixture planted, none dependent on live open runs):**
+- **s2103:** 50663556585. It covers:
+  - ended planned and fetching runs kept byte for byte;
+  - scheduled-reading (1 h) and changed_pages-admitting (25 h) runs stopped, with the receipt bound to the new run;
+  - a running cycle refused, with the run unchanged;
+  - other steps refused and the same steps joined to the same id;
+  - an ended-without-result run settles with nothing admitted;
+  - a pending start holds settlement.
+- **s2083 (QA-8):** 50662867693. 10 starts after a verified stop, then 9 joins to the same run ids and 1 `INCOMPATIBLE_OPEN_RUN`.
+- **s2081:** 50662875274. A1 to A4 now go through the dispatcher's start, so there is no null pass. A3 is a governed stop, not a join.
+- **s2104:** 50664870853. It covers:
+  - every case page of jobs 2ac032b8, 1cf4bae3 and 849890a3 is in scope; **UNSW v25 fees and Melbourne v59 fees pass and save a qualified successor**;
+  - each of these is refused with no successor or qualification row: another university's page planted as a job item, a non-job page, a string "true", a missing `aud_value`, two periods, and a false `basis_proved` on a year proof;
+  - rank 2 is refused 42501 on scope, fee registration, the case qualifier and qualify_v2, while the floor ranks pass to validation.
+- **s2105:** 50665448228. It covers:
+  - a different final address, a different fallback and a path-case variant are each held with nothing written;
+  - locked and Layer 4 pending courses are held;
+  - the matching address is written, and the receipt keeps the previous address.
+- Rehearsals all passed: s2103 md5 3887fbe6, s2104 601a9721, s2105 5e49e054.
+
+**Final read-back (05:58):**
+- head 20261217193900;
+- validator md5 1c92e4ad;
+- D74 drift 0;
+- active cron 22;
+- reader build c769bd8e2940;
+- s2103 and s2104 definitions confirmed live (4 of 4 callers fixed);
+- open runs by trigger (not ended): changed_pages 22, scheduled 4. These are stopped through the governed stop at the next on-demand read of their university. None was ended by hand;
+- `cases` module qualifications: 1 (CSU v19, release 94 §1).
+
+**For COORD-S1:**
+1. **Release 93 §1 is live.** Re-run UNSW v25 (2ac032b8) and Melbourne v59 (1cf4bae3) through `qualify_v2(..., 'cases')`; both passed rolled back. UTS v32 fees has 2 case pages that are not items of job 849890a3 (1bb415c8, 8688e1e4). Those are refused by design; S3-FieldConfig needs a job that read them, or to re-set the cases.
+2. **Switch-on still refuses a cases qualification (release 94 §1, P0).** That is my next item. The qualified successors from item 1 will hit the same `BOUND_TO_OTHER_BUILD` until it is live.
+3. **Release 94 §5, C6 records corrected:** my 04:42 "drafts 1–14 still active" was wrong. Live now:
+   - drafts 1 to 14 are all `rolled_back`;
+   - the 14 matching global rows in `pipeline.reader_rules` are retired;
+   - 0 are active.
+4. **Release 94 §6 / QA-8 05:26:**
+   - the fixture syntax (line 64, a CASE inside an IF) was fixed before merge;
+   - the exact-run-id comparison and the ended condition in the per-field result helper (`ondemand_run_fields_v1`, so a closed request never leaves a field `running`) are not in s2103. They come with the release 91 §1(d) counts change.
+5. **Effect of s2105 to expect:**
+   - 1,460 of 23,175 active bound pages choose an address that differs from their read evidence's address (644 of these differ only in a way the normaliser folds);
+   - 687 courses hold a `course_url` written that way;
+   - Admit now will hold these (`URL_NOT_THE_READ_EVIDENCE`) until a fresh read of the right page. Their current values are not changed by the migration;
+   - after deploy, S3-UniAdmit re-runs links for ACU 074608M.
+6. **Housekeeping:**
+   - a duplicate "Deploy on merge" run (50665224443) for e8843c37 stayed queued with no job; GitHub would not cancel it. I re-dispatched with the exact commits (50666186871, success). If the stuck run ever starts, it re-applies nothing;
+   - the test register regeneration for s2103 to s2105 and the s2081 and s2083 guard changes (G4) is not done. The generator needs the full dependency set, which this session did not have. It is next session's first records item.
+
+RESULT: s2103 (93 §2 P0: governed stop, ended runs, settlement) and s2104 (93 §1 P0 case scope and fee proof keys; 93 §3 caller test) merged, deployed and read back (head 20261217193900, validator 1c92e4ad, drift 0, cron 22, build c769bd8e2940); s2105 (93 §4 link provenance) in CI with automerge; Track A: C1 stack not yet merged; Track B: AcademicEntry not started
+NEXT: confirm #2443 merged, deployed and read back; release 94 §1 (P0, switch-on accepts a passed cases qualification) then 94 §2 (P0, intake commencement-year proof and re-proof receipts); 94 §6 and 91 §1(d) counts and joined scope (QA-7 04:23), 92 §2 newly_covered; 94 §3 deadline domain read; test register regeneration; Track B AcademicEntry and English with 94 §4; Track A merge the C1 stack on green (#2436, #2433, #2392 first for S3-FieldConfig-AE)
+RESTART LINE: P0 | release 94 §1 then §2 | new | not started | none | switch-on accepts a passed cases qualification (CSU v19 proof); then intake year from the commencement block · release 93 §4 | s2105 | #2443 | CI, automerge labelled | checks | confirm merged, deployed, read back · Track A | C1 stack | #2390–#2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436 | not merged; drafts 1–14 rolled back | none | merge on green, then pinned comparisons · Track B | AdmitNow-Field-AcademicEntry with 94 §4 | new | not started | none | case route for entry and english first
+LESSON: a test that calls the run start through the dispatcher must pick universities that can plan a run (most active courses); a fixed id order picked one whose plan gate closed the run
+Finished: 21 Dec 2026, 06:00:04 AEDT
