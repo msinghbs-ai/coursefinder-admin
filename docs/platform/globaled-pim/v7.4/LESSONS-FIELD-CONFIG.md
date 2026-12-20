@@ -143,3 +143,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 06:54:39 AEDT · EN-16 La Trobe: Exact diploma handbook registration can establish identity, not IELTS where no numeric group is printed; graduate research minimum is not diploma policy.
 
 - 21 Dec 2026, 06:54:56 AEDT · Sydney · intakes · FC-9 listed 28 calendar holds, but persistence contains 75 day-level rows across 53 courses with approved evidence `34a59e96-daa3-4945-840e-882ab56e3ba8` and proposal `94eaa952-c8fb-4f22-b00e-12e01f024c80`; every row is actually held for `missing_application_deadline_evidence` · inspect persistence, not the run-subset label, and never redraft a proven calendar to clear a companion deadline hold.
+
+- 21 Dec 2026, 06:55:40 AEDT · EN-17 Bond: A professional doctorate (AQF 10) is not automatically the central policy's Doctor of Physiotherapy (extended masters) nor its HDR class; retain JD exact master's candidate independently.
