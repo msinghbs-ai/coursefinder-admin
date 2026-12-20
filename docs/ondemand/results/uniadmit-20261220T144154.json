@@ -1,0 +1,12 @@
+{
+  "api_request_id": "6e08c59b-935c-4c33-a7e3-beda9648e4f1",
+  "error": {
+    "code": "SERVICE_UNAVAILABLE",
+    "message": "Service unavailable"
+  },
+  "http": 503,
+  "lane": "uniadmit",
+  "received_at": "2026-12-20T03:57:03+00:00",
+  "request_file": "uniadmit-20261220T144154.json",
+  "state": "refused"
+}
