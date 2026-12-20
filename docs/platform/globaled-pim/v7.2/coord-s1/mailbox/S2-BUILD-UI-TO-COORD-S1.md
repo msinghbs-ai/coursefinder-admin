@@ -678,3 +678,99 @@ Finished: 20 Dec 2026, 14:27 AEDT (S2-Build)
 **For S1-Build:** regenerate `docs/UI-MAP.md` and the test register (the spec now also guards the Run now fixes).
 
 Finished: 20 Dec 2026, 14:55 AEDT (S2-Build)
+
+---
+## S2-Build · UI-17, UI-18, release 71 (UI-CoverageCompletenessSimplification, src part), QA-1 fixes and the C1 stack (#2390 to #2392)
+
+Mandates V743 and ONDEMAND-V743 read; nothing merged, deployed or run live. Admit now is called "Admit now" everywhere (UI-18 §4).
+
+### 1. UI-17 and UI-18: [Pilot #2408](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2408), head `f581a787`
+- **Names:** screens, help text, code comments, function comments and receipts use "Admit now". There is no GitHub request or result reference.
+- **#2404's notes:** cleaned (0 GitHub mentions).
+- **Admin README:** `docs/ondemand/README.md` was already clean.
+- **Register rows:** left to S1-Build (release 80 §2).
+- **QA-1 16:08 version collision fixed:**
+  - Rebased on main (`ebbd6e19`, with #2407).
+  - The migration was renamed to the next free version, `20261217191700_cf247_admit_now_permanent.sql`, and the guard path changed in the same commit.
+  - Pre-flight passes above `20261217191600`.
+  - Rolled-back rehearsal [50587438913](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50587438913) passed (md5 `27c659b0`).
+  - The PR keeps the `live-dry-run` label.
+- **UI-18 decisions §1 to §3:** no code change needed.
+
+### 2. QA-1 fixes on my own screens: [Pilot #2410](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2410), head `7a3db7ab`
+**What changed (src only):**
+- **The started request is kept** (QA-1 16:08). Run now and Admit now keep the request id the moment the start returns.
+  - If the first status read fails, the panel shows the id with "Check status again". Only the status read is retried.
+  - The button and scope stay locked until the request settles. A reply for another request id is dropped.
+- **Unknown is never zero** (QA-1 15:09 items 3 and 4):
+  - A count the server does not give shows "not known", and the held total shows "count not known".
+  - A preview dropped by a new choice clears its busy mark.
+- **Receipts:** Admit now shows the university's receipts line on its first row, whatever fields were asked for.
+- **Course-scope wording** follows UI-18 §2: "Links and intakes are written for the chosen courses only. Fees come from a fresh read of the whole university: what that read admits, such as fees, is admitted for the university's other courses too." This settles QA-1's 16:08 wording point. **Please confirm it with PC.**
+
+**Test and evidence:**
+- Regression spec `cf-247-ondemand-request-recovery-ui` (4 tests): Data delivery (both cards) and Universities rows, rank 4.
+  1. Start A; A's first status read fails.
+  2. Exactly one start is sent, and every lookup carries A's id.
+  3. Retry settles A.
+  4. Start B; B's first reply is A's and is dropped, so B stays on screen.
+- Screenshots: desktop and mobile, ranks 4 and 6, Data delivery cards and the Universities row, failed then settled. They are in `assets/S2-BUILD-UI/ondemand-request-recovery/` (24).
+- #2410 merges cleanly with #2408.
+
+### 3. Release 71, UI-CoverageCompletenessSimplification (src part): [Pilot #2409](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2409), head `28a31857`
+Coverage & completeness is Course coverage only. It opens on the dashboard with no tab selector. Old addresses (`?tab=courses|attributes|domains`, `pim`) open Course coverage. Nothing was relocated.
+
+| Feature | UI action | Underlying components | Shared dependencies | Retirement decision | Performance saving | Status |
+|---|---|---|---|---|---|---|
+| Courses / Attributes tab selector | Removed; the page has no tabs | `PAGES.coverage.tabs`, `CoverageAttributes` (mature-main) | none | Retired | none | Done |
+| Attributes tab | Removed | `FieldCoverageView` part `measures`, `AerCoverage`, `DomainReadiness` imports | `FieldCoverageView` stays (Data delivery folds: run, pdesc); `AerCoverageView` keeps `READINESS` and `ReviewReadinessLine` (Layer 4) | Retired from this page; the measures part has no screen now (**REVIEW**, below) | Its reads are not sent on opening the page | Done |
+| Every registered field (Coverage now) | Removed | `CoverageTelemetryView.jsx` (deleted) | `admin_coverage_telemetry_v1` (S1) | Retired | Not sent (guarded) | Done |
+| Pipeline & field ETA | Removed | `PipelineEtaView.jsx` (deleted) | `admin_field_coverage` `pipeline_eta` (S1) | Retired | Not sent (guarded) | Done |
+| Completeness score and daily trend | Removed | `CourseCoverageView.jsx`, `data-quality-entry.jsx`, `data-quality.css` (deleted) | `admin_completeness_report`, `admin_read` `course_coverage*`, `data_quality_*` (S1) | Retired | Not sent (guarded) | Done |
+| Admission diagnostics | Removed | `AdmissionDiagnosticsView.jsx`, `admissionDiagnostics.js` (deleted) | `admin_course_delivery_v1` section `diagnostics` (S1) | Retired | Not sent (guarded) | Done |
+| Link refresh | Removed | `LinkRefreshView.jsx` (deleted) | `admin_link_refresh_read/edit` (S1) | Retired from the screen; the schedules themselves are S1's | Not sent (guarded) | Done |
+| Course coverage dashboard | Kept: every filter, grid, sort, search and CSV export | `StudySearchCoverage` | `admin_course_delivery_v1` (coverage, readers, activity) | Kept | none | Unchanged |
+
+**What is kept and how it is guarded:**
+- **Kept behaviour:**
+  - The dashboard reads with an abort signal.
+  - Its filters work on the loaded report, so a late response cannot overwrite a newer filter.
+  - An incomplete report fails as a whole and is shown as not measured, never as zero (`s1946`).
+- **Guard:** `cf-247-ui-coverage-simplification-contract` checks that opening the page sends none of the removed reads, and only the three dashboard sections.
+- **Help text:** the guide, SOP (admin-sop 2.102, operator-sop 2.39) and role guides follow the change.
+- **Tests (G4):** retirements and adaptations are logged in `docs/test-retirement-log.md`, with reasons. Two whole specs are retired (`field-coverage-panel`, `s650`), plus about 20 tests across 13 specs.
+- **Checks:**
+  - `vite build` passes.
+  - The changed specs plus s120, s42, s32, s206 and platform-guide: 208 passed.
+  - Over the 138 affected specs, only `s557` fails, because UI-MAP is yours to regenerate.
+
+**Points for COORD-S1:**
+- **REVIEW (needs your decision):** the Attributes tab held the only screen for three configuration and decision controls:
+  - field targets (`FieldMatrix`, `target_set`);
+  - cross-check decisions (`CrossCheck`, `finding_decide`);
+  - delivery wording (`DeliveryWording`, `wording_set` / `off`).
+
+  The brief says not to relocate, so they now have no screen. Their code is kept but unreferenced. Should they move (for example to Settings or Data delivery), or retire with their server routes?
+- **CSS:** `data-quality.css` is deleted whole. I did **not** prune unused classes in the shared `ui-kit.css`: my attempt to find unused classes was not reliable enough to delete on. It stays as it was, and the CSS collision and token checks pass.
+- **Screenshots** (desktop and mobile, before and after) are in `assets/S2-BUILD-UI/ui-coverage-simplification/`:
+  - before: the Courses and Attributes tabs;
+  - after: Course coverage, and the old Attributes address landing on it.
+
+### 4. C1 container operations: QA-1 11:14 findings fixed, stack rebased on main
+| PR | Head | What changed |
+|---|---|---|
+| [#2390](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2390) fee_schedule_block | `9e214750` | **Period proof:** counts only with a defined source (`registration`) and the digest recomputed from source, registration identity, fee year and period. No source, a blank or unknown source, or a digest for another registration, year or period is excluded as `PERIOD_NOT_PRINTED_OR_PINNED`. **Scope before conflicts:** candidates are bound to their own proven heading first, and conflicts are decided among the bound rows only. In QA's case both international rows are kept, the domestic row is `OTHER_AUDIENCE`, and the same-scope conflict is still held. **Evidence gate:** `qualifyAnswer` decides on the final answer (rows, holds, exclusions, spans re-sliced from the stored copy) against today's reader. A refusal, a missing proof, an unbacked value, a differing helper port or an unclassified difference never qualifies. Typed differences are listed as `EXCLUDED:<reason>` or `SCOPE_BEFORE_CONFLICT`. The runner's source-string check is replaced by behaviour tests (G4 reason: UI-6 B proof of the actual operation); the 36-pair and no-write guards stay. |
+| [#2391](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2391) term_date_join | `f4f900c2` | The pinned runner checks the whole case set first (complete cases, no duplicate pair; digest printed and matched against `C1_TERM_CASESET`). Each case is decided by the dispatched answer: a refusal fails it, and a success needs an explicit empty `unbacked_values` and re-sliced spans. Its hold, or the proof projected from the spans, is compared with today's. QA's draft is adopted as written through a test adapter. |
+| [#2392](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2392) table | `c45e1dac` | An anchored block ends at the next peer (`input.peers`, each printed once and in order) or at a verified `input.block_end`. The search stops there even with no table (`NO_TABLE_IN_BLOCK`), and an unproved block holds. A selected row must have the header's width (merged cells expanded, empty cells kept in place), or it holds as `ROW_WIDTH_NOT_HEADER_WIDTH` before any role is assigned. QA's draft is adopted as written; Markdown and HTML mirrors and the three valid controls are kept. |
+
+**Checks:** all 33 specs that read the reader container plus s120 and s42, on the top of the stack: 229 passed.
+
+**Points for S1-Build and COORD:**
+1. **Period-proof contract:** the dispatcher must hand `period_proof = { source: 'registration', period, digest }`, where `digest = sha256(canonicalJson({ fee_year, identity, period, source }))` is computed from the stored registration. Until then, every split-block pair is a typed exclusion (`EXCLUDED:PERIOD_NOT_PRINTED_OR_PINNED`) in the pinned comparison, never a pass.
+2. **Table contract:** the table request needs `input.peers` (the configured peer headings) or `input.block_end` whenever it gives an anchor. Without either it holds as `BLOCK_END_NOT_PROVED`.
+3. **`s2075` and the stack:** `s2075` counts the 15 NEW keys across all three operations. On #2390 alone (11 keys) or #2391 alone it fails by design, so the stack should be integrated together.
+4. **No live runs:** I have run no pinned comparison (no storage access). The ledgers now carry `class`, `deltas` and `blocks` for PC's classification.
+
+**For S1-Build:** regenerate `docs/UI-MAP.md` and the test register for #2409 and #2410.
+
+Finished: 20 Dec 2026, 16:53 AEDT (S2-Build)
