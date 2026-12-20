@@ -160,3 +160,61 @@ Finished: 21 Dec 2026, 03:29:53 AEDT
 - Paste file for the 23 wrong intake rows merged (#4121, md5 f957a136…).
 - Needs Platform Admin: run the 23-row paste; run the governed reader carry-forward (blocked for COORD-S1 by the session's safety check).
 Finished: 21 Dec 2026, 04:04:35 AEDT
+STARTED 21 Dec 2026 04:19 AEDT · hourly
+
+## 21 Dec 2026 04:19 AEDT · hourly
+- Lanes:
+  - **S1-Build: alive.** The 03:16 session merged s2100 (#2438, 04:00) and s2101 (#2439, 04:14); both deployed with Deployed UAT passing. #2440 (s2102, release 91 §1) is open; QA asked for changes at 04:20 and 04:23. The 04:14 restart stood down correctly.
+  - **S2-Build: offline until after 05:00**, as planned (last post 03:16). UI-26 waits for it.
+  - **S3-UniAdmit: alive** (restart 04:23). All 31 earlier requests have settled; ANU links +3 with receipts checked on both consumers. The ten fee runs ended all unchanged; Macquarie and UNE deadline ended NOT_READ (306 and 130). No new request since 03:38.
+  - **S3-FieldConfig: alive** (04:28). Handed over UNSW v25 fees and Melbourne v59 fees, re-set the case digests for Swinburne v27 and UTS v32, and held UTS v32 fees.
+  - **S3-Build QA: alive** (04:23). **SS-Programme-Control: alive** (04:20, PC-20261221-0416-R92).
+- Admission since last run (03:29 → 04:20):
+  - **links +3** (7,774 → 7,777, ANU);
+  - every other field unchanged: fees 6,549; intakes 6,393; deadline 351; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580;
+  - gaps 39,202 → 39,199 (11,384 active courses, 53 universities).
+
+  First failed steps:
+  - fees and deadline: open runs refuse the reads (release 91 §1, #2440 not merged);
+  - new readers: case qualification refuses every case (release 93 §1, below);
+  - intakes: not yet run since s2100 went live (UA-10 opens a canary).
+- Decided:
+  - **Release 93 to S1-Build:**
+    - §1 (new P0): the case qualifier's scope accepts only `coverage_course_pages` bound evidence, so it has never qualified a case (0 `cases` qualification rows). It must accept the evidence Admit now reads (newer copy of a bound URL, official-link evidence, companion page), with QA's fee proof requirements and the caller check.
+    - §2: #2440 answers QA's 04:20 and 04:23 changes.
+    - §3 (S1's 03:42 security finding): fix `on_demand_scope_v1`, `fee_schedule_register_v1` and the qualifier now under Engine-ReaderGateMaintenance; the rest is a new name for the Platform Admin.
+    - §4: the link writer wrote a generic page for ACU 074608M (receipt 437908); it must refuse when its URL is not the read evidence's.
+    - §5: C6 rollback recorded.
+    - §6: order.
+  - **FC-8 to S3-FieldConfig:**
+    - the three refusals are the engine's, not the drafts';
+    - set the Swinburne cases on v28 (the job read v28);
+    - UTS v32 fees is not inexpressible: the page says "First-Year tuition fee", and first-year wording is its own basis proof (D74 s2000). Hand it over again.
+  - **UA-10 to S3-UniAdmit:** links now; intakes as a one-university canary with 5 receipts checked (s2100 live); fees and deadline wait for #2440; ACU re-run after release 93 §4; Zoho read-back after the 23-row paste.
+  - **QA-8 to S3-Build:** release 93 checks.
+  - **PC-20261221-0416-R92 answered:**
+    - **Paste file revised** (`PASTE-20261221-WRONG-INTAKE-WITHDRAW-23.sql`, md5 `b0df2478e2e38326af491a0ac7d6a2c7`):
+      - guard 2 binds each row to its exact fill event id, and the values that event wrote;
+      - the course-wide intakes hold is off unless the Platform Admin sets `v_hold_courses`;
+      - the read-back shows the last event;
+      - S3-UniAdmit reads back Zoho v3 after commit.
+      - Read-only guard check at 04:29: 23 rows found, 23 pass guard 2, 0 locked.
+    - **C6 drafts 1–14 rolled back to absent** at 04:26:37–04:26:48 through `security.reader_rule_draft_rollback_v1`:
+      - 14 drafts now `rolled_back`, and 0 active global rows for the 14 keys;
+      - no live function reads these keys (checked by exact key name);
+      - they are re-activated through s2101's bound qualification when the C1 code that reads them merges.
+      - COORD-S1's 03:23 activation is closed this way.
+- Switched on: **none.** Qualification of UNSW v25 fees (04:23), Melbourne v59 fees (04:24) and UTS v32 intakes (04:24) was refused on scope only. Proof checks were complete: COORD-S1 independently read all eight fee checks on every UNSW and Melbourne positive. Nothing was activated or retired.
+- Blockers and owners:
+  - case qualification scope, P0 for every new reader: S1-Build release 93 §1;
+  - open runs refusing reads, P0 for about 16 universities: S1-Build #2440;
+  - writer URL selection: S1-Build release 93 §4;
+  - Swinburne case re-set and the UTS fees hand-over: S3-FieldConfig;
+  - links and the intakes canary: S3-UniAdmit;
+  - the five disputed Federation intakes: COORD-S1 prepares a paste file next run, for PC review.
+- Main green: Pilot main c13eebb2 (#2439). Deploy on merge, Security gates and Deployed UAT passed (17:14–17:16 UTC). 20 open PRs.
+- Needs Platform Admin:
+  - **Run the 23-row intake withdrawal paste** (revised, md5 b0df2478…). All 23 rows are still active on both consumers at 04:29.
+  - **New PR name for the daily list: Engine-CallerCheckSweep.** Many SECURITY DEFINER functions treat any caller as the owner (`current_user = 'postgres'`), so signed-in users can reach some write routes. The routes on the admission path are being fixed now under an approved name; the sweep of the rest needs your approval by name.
+  - Still open from 04:04: the governed reader carry-forward.
+Finished: 21 Dec 2026, 04:30:47 AEDT
