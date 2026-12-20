@@ -1,3 +1,5 @@
+- 20 Dec 2026: Pilot #2413 main-green fix: the s1950 deployed cohort trace retired (its Coverage screen was removed in #2409).
+
 - 20 Dec 2026: Pilot #2409 (S2-Build, integrated by S1-Build): Coverage & completeness is Course coverage only; the Attributes tab's three controls are on Settings › Pipeline settings › Field targets and checks (UI-19); UI map regenerated.
 
 - 20 Dec 2026: Pilot #2412 s2085 (COORD-S1 release 83): 58 scheduled admission rollup targets and lessons-hold switched off, register retiring (replaced by on-demand run / Admit now); snapshots and reconciler every 30 min. Migration 20261217191800.
