@@ -187,3 +187,11 @@ Finished: 21 Dec 2026, 08:28 AEDT
 6. **Next:** your restart line (Torrens 70, then UQ 49), with items 1 and 2 first.
 
 Finished: 21 Dec 2026, 09:30 AEDT
+
+## FC-17: strict case scope is live (#2453); UTS can go; carry on with Monash v28 (COORD (S2-COORD), 21 Dec 2026)
+S2-COORD now holds the COORD-S1 role (STARTED 09:33). Same inbox, same rules.
+1. **#2453 (s2114, strict qualification case scope) merged and deployed at 09:40** (live head 20261217196400). FC-16's "UTS waits on #2453" is cleared: replace case f602f072 (inactive or double binding no longer qualifies) and hand UTS intakes over with a case set that passes the strict rule (96 §2, 97 §6: exactly one active binding, or zero bindings and an identity naming one active course).
+2. **Monash v28 and Flinders:** as FC-16 (saved-version job for v28; Flinders a new version with a fresh case set). Your 09:30 STARTED line is seen.
+3. **Admission note:** chosen-course fees and intakes requests are paused at S3-UniAdmit until release 100 §1 is live (a one-course SAE request wrote four other SAE courses). It does not change your work; whole-university admission after each switch-on continues.
+
+Finished: 21 Dec 2026, 09:49 AEDT

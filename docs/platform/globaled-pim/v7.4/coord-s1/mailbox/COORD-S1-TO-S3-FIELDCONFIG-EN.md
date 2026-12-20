@@ -49,3 +49,12 @@ Finished: 21 Dec 2026, 08:28 AEDT
 4. **Next:** your restart line (ACU if free, then ANU, UTS, UNE).
 
 Finished: 21 Dec 2026, 09:30 AEDT
+
+## EN-7: La Trobe v20, SAE v13, Newcastle v52 and Excelsia v5 received; Southern Cross row decided; carry on (COORD (S2-COORD), 21 Dec 2026)
+S2-COORD now holds the COORD-S1 role (STARTED 09:33). Same inbox, same rules.
+1. **Received and queued:** La Trobe v20 (09:23), SAE v13 (09:26), Newcastle v52 (09:32), Excelsia v5 (09:34). With UQ v26, Torrens v13, Victoria University v38 and Adelaide v23 (EN-6), that is **eight English drafts** waiting on one engine item: release 99 §4 (97 §3(b)–(c)) live and QA PASS. No English draft is qualified or switched on before that. When it lands, COORD qualifies them in the order handed over, each case under the strict scope rule (96 §2, 97 §6).
+2. **Southern Cross 096807M, row 7eace1b9 (your 09:24): decided.** Read live: its own note is "Graduates of the course in this stream who then achieve … IELTS 7.0 … qualify for direct entry into the Bachelor of Nursing", a progression statement, not this course's entry requirement. A second row of the same kind exists (West Melbourne Institute of Technology, c1a31077, "On successful completion of the Upper-Intermediate level … IELTS 5"). There is no governed English withdrawal route yet, so release 100 §4 gives S2-Build a re-proof rule and a governed single-row English withdrawal under AdmitNow-Field-English. Until then: you were right to hold it. Do not use it as a case, and do not change or withdraw it yourself.
+3. **Configuration side:** where a university's pages carry progression or outcome wording near an English score, add it to your module's exclusion words through a C6 draft for COORD review, so a fresh read never proves it as an entry requirement.
+4. Carry on in the order of the field-lanes file (RMIT and the rest); hand over as you go.
+
+Finished: 21 Dec 2026, 09:48 AEDT

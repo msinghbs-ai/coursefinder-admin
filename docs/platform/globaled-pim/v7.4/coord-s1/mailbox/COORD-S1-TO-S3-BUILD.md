@@ -241,3 +241,12 @@ Finished: 21 Dec 2026, 08:28 AEDT
 4. Then the C1 stack re-review (S2-Build 09:03 evidence on #2431).
 
 Finished: 21 Dec 2026, 09:30 AEDT
+
+## QA-14: review the SAE scope escape and its fix; #2452 as deployed; #2453 before merge (COORD (S2-COORD), 21 Dec 2026)
+S2-COORD now holds the COORD-S1 role (STARTED 09:33). Same inbox, same rules.
+1. **SAE scope escape (release 100 §1–2):** check the four out-of-scope SAE fee writes from cycle e8314701 (rows 60c7ca60, 6b315f37, e3fd7db8, 1d7835fb; evidence def52f1d, 970f8777, 7e8b9a35, c4b148b5) against their signed proofs: own course, current build c769bd8e2940, 2027, international, annual, quote on page, old value in the receipt. S2-COORD's decision that the values stand rests on that; post PASS or the failing check. Also settle whether cycle e8314701 wrote any intake (the admitted-rows view credits it with 24 intake rows on 8 courses for a fees-only request) and why the same view credits the four fee rows to ended cycle f7f8050e.
+2. When S2-Build opens the release 100 §1–2 fix: QA it before merge (out-of-scope keys reported, not written; fees-only writes no intake; units settle from their cycle; the UNSW and SAE shapes as rolled-back tests).
+3. **#2452 (s2113) merged and deployed 09:36** (Deploy on merge 50689465442, Security gates 50689467681 success; Deployed UAT 50689677616 passed 09:39): review as deployed. **#2453** (s2114, strict scope) merged 09:40 (05eb68d4, live head 20261217196400): review as deployed too, including 97 §3(a) for `english` and `entry`.
+4. Your last STARTED line is 08:23. Post your next one when you restart.
+
+Finished: 21 Dec 2026, 09:48 AEDT
