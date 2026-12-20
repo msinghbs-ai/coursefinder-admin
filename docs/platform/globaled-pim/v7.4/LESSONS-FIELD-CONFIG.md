@@ -169,3 +169,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:03:40 AEDT · EN-24 UQ: Research study abroad/exchange registrations spanning clinical and nonclinical fields cannot inherit the general 6.5/all6 without exact applicability. Exit-award page is not a direct-entry IELTS requirement.
 
 - 21 Dec 2026, 07:04:26 AEDT · EN-25 Western Sydney: Named Clinical Science/Doctor Medicine exception is 7 in each band; bachelor pathways to teaching are not the named Master of Teaching and must not inherit the latter's scores.
+
+- 21 Dec 2026 · AE UTS · current e25e5fe8 and historical f2195a3a: central 2027 UG/PG PDF links identify exact separate editions; UG parser is unparsed because Course Code crosses a column boundary. Preserve distinct AISSC grade points, ISC %, actual/predicted IB, GCE, and missing Nepal column. Repeated CRICOS across majors needs exact row scope; domestic 2026 selection and UG scores cannot supply PG or international course requirements. Require current signed grid and reviewed case proof, never hand-observed positional scores as admissions.
