@@ -19674,3 +19674,5 @@ NEXT: release 87 items 1–3 (fee slot supersede, intake fill gates, hedged comp
 RESTART LINE: P0 | release 87 items 1–3 | — | not started (item 4 done s2091) | — | read admit_now fee replacement (the read path's fee writer, reader_job_admit_fees_v1) and admit_now_intakes_v1 fill pass, then fix · then release 88 · Track A | Untether-Core C6 draft route for global and country reader rules | — | not started | COORD question 1 | design the route · Track B | AdmitNow-Field-Deadline | #2424 | live | release 87 item 3, then S3-UniAdmit's first run | then AdmitNow-Field-AcademicEntry
 LESSON: read the newest COORD releases again just before opening a Track B PR; a release can arrive mid-session and change the order
 Finished: 21 Dec 2026, 00:52:55 AEDT
+
+## STARTED 21 Dec 2026 01:15 AEDT · restart · reading mandates, releases and outboxes; then main green, P0 release 87 items 1–3 (fee slot supersede, intake fill gates, hedged companion deadlines), release 88, Track A Untether-Core C6 draft route, Track B deadline follow-through
