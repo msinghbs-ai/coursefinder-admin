@@ -1910,3 +1910,5 @@ No configuration version, activation, admission, capture or consumer write. This
 - Sheet updated and read back: Field Configuration AU53 row 15 and Melbourne 2027 row 1073.
 
 RESTART LINE: Melbourne 00116K | fees | v59 | 7f0a0d63-36ea-41b2-ad7d-f4f5745e452d + production state check | release 85 draft-aware proof; no replay until deployed | Swinburne intakes v27
+
+STARTED 21 Dec 2026, 01:20:57 AEDT · restart · Swinburne intakes v27 from the Melbourne v59 restart line
