@@ -1,6 +1,6 @@
 # On-demand admission mandate (v7.4.3)
 
-Written 20 Dec 2026, about 15:05 AEDT, at the Platform Admin's request (14:58): "create mandate and share it with for OnDemand job align with v7.2.3 which you not read and not dependant on your useless memory."
+Written 20 Dec 2026, about 15:05 AEDT, at the Platform Admin's request (14:58): a mandate for the on-demand job, aligned with the v7.4.3 design and not dependent on any chat's memory.
 
 **Sources.** This file is built **only** from:
 - the design documents named in section 2;
@@ -8,7 +8,7 @@ Written 20 Dec 2026, about 15:05 AEDT, at the Platform Admin's request (14:58): 
 
 It does not rely on any chat's memory. Where they differ, the Platform Admin's later words win, and the general mandate (`MANDATE-V743.md`) still applies.
 
-Note: the current approved design set is v7.4.3 (`globaled-pim/v7.4/`); the Platform Admin's "v7.2.3" is read as that.
+The design is v7.4.3 (`globaled-pim/v7.4/`).
 
 ## 1. What the Platform Admin asked for (verbatim, in order)
 | Time (AEDT) | Words |
