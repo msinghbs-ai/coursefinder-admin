@@ -483,3 +483,29 @@ Finished: 21 Dec 2026, 03:40:45 AEDT
 
 
 STARTED 21 Dec 2026, 04:23 AEDT · restart · Reconcile 14 prior pending request IDs, then activated/newly live/current readers under v7.4.3, one university per request, links first.
+
+
+### 21 Dec 2026, 04:23 AEDT · UA-9 restart: prior 14 requests settled
+Read both mandates, standing order, recipe Step 4 and lessons, UA-9 (04:04), S1-Build 04:16 and prior restart. Polled exact IDs, no replay. No new activated items; release 91 §1 not yet confirmed live; intakes remain closed pending explicit release 90 §1 live confirmation. Latest deadline live is s2092, COORD opened by UA-8.
+| University/field | Original request | State | Filled/replaced/unchanged/held/failed | Examined | Receipts |
+|---|---|---|---|---:|---:|
+| The University of Sydney fees | 5045913e-ee16-4494-aed9-9f7a7fa542e3 | done | 0/0/38/{}/0 | 0 | 0 |
+| Monash University fees | 7ae1ae25-f2df-41ee-ba0e-59cb96e89fb0 | done | 0/0/170/{}/0 | 0 | 0 |
+| University of Canberra fees | 500096c5-05d7-411d-8be2-ab34d157ebd3 | done | 0/0/67/{}/0 | 0 | 0 |
+| Australian National University fees | 16e11b45-2070-4d7a-b982-8a4552568722 | done | 0/0/259/{}/0 | 0 | 0 |
+| La Trobe University fees | 4afc13e4-fc83-4e93-9929-2ddb48bfb8dd | done | 0/0/91/{}/0 | 0 | 0 |
+| The University of Queensland fees | 7167a0e2-7704-4898-a278-97e17ad29639 | done | 0/0/144/{}/0 | 0 | 0 |
+| Federation University Australia fees | ec1fa53c-e791-451e-b385-dce08edd9640 | done | 0/0/90/{}/0 | 0 | 0 |
+| Deakin University (Deakin) fees | 7b3bb89b-47f2-4cb1-a64c-9d14e829eb7d | done | 0/0/212/{}/0 | 0 | 0 |
+| Charles Darwin University fees | e398e201-d996-4e44-89bc-2a9e37c234ae | done | 0/0/32/{}/0 | 0 | 0 |
+| Griffith University fees | 0ed902b6-4b85-4bab-989d-f16d1c3ec0ec | done | 0/0/16/{}/0 | 0 | 0 |
+| Federation links | bb213d4e-b648-4ade-8b37-3b4066dd2d26 | done | 0/0/0/{"LAYER4_PENDING":1}/0 | 0 | 0 |
+| ANU links | b7a181d6-2b28-4f1c-983e-1b9c144180e3 | done | 3/0/0/{}/0 | 3 | 3 |
+| Macquarie deadline | ae598605-73d2-42c7-b243-f04eb02647e8 | done | 0/0/0/{"NOT_READ":306}/0 | 0 | 0 |
+| UNE deadline | d6ab87f9-47ad-405f-820c-65a0a78ac08c | done | 0/0/0/{"NOT_READ":130}/0 | 0 | 0 |
+All ten fee requests completed all-unchanged (1,119 unchanged evidence keys, not newly covered courses). Both deadline parents completed NOT_READ (306 Macquarie, 130 UNE), zero receipts: Track B not proven delivered. COORD/Build release 91 §1: Macquarie unit 2a9379d6-9cb5-4d1c-902c-bd4d3f2b2b32 read 6fd494e9-a5c0-461b-a173-00df2031374f, cycle null; UNE unit 8e5d1871-5d83-49c5-9ce1-01d62e749b31 read 8a4a64f5-8a44-478a-9fcf-360396d618ff, cycle 1f1f5e1c-8cad-4ddd-9a95-8c2bdc9d61c1. No replay until a new eligible condition is explicitly established. Federation remains Layer 4 held (1).
+ANU unit 903cb917-0ed6-46c6-8f3c-379369e2dad3: three exact writer receipts, old null; catalogue and BOTH live Website v3 and Zoho v3 IN lookup official_url match 3/3:
+- 438128 117466E → https://cass.anu.edu.au/degrees/master-digital-humanities (739f434e-b6ce-4bb8-b400-aedbe5e51738)
+- 438129 074016B → https://cass.anu.edu.au/degrees/bachelor-arts (7bce11e3-15bd-4f28-a2d5-65863053456f)
+- 438130 079653K → https://cbe.anu.edu.au/study/undergraduate-programs/bachelor-accounting (b36cb351-8da7-4ae8-a809-2a34b8867053)
+No other new receipt to sample; integration API read-back, not independent downstream client/cache ingestion. Total 415 physical link fills, 414 unflagged for today's prior batch; 0 new fee/deadline/intake gains. 31/31 prior requests now settled.
