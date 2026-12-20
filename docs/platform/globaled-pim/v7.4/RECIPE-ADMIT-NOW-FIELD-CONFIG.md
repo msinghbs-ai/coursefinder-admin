@@ -15,6 +15,61 @@ The Platform Admin identifies the on-demand admission mechanism for the three ba
 - Make configuration changes as drafts separately from active rules. COORD-S1 independently qualifies and activates through the existing route; an author never approves their own draft. If the configuration cannot express a case or the scoped existing route is unavailable, record exactly one blocker with evidence to COORD-S1 and continue other eligible work.
 - No reliance on GitHub for production operations: existing Admin/API/container calls execute the work. GitHub retains the method, evidence and outcomes. Questions and results go to the existing COORD-S1 mailbox/outbox, not the Platform Admin.
 
+## Field expectations: mandate for every chat that configures, tests or admits (Platform Admin, 21 Dec 2026 10:04)
+
+Platform Admin, 21 Dec 2026 09:54–10:04: "why we gave so little gain with ondemand uniadmit, where are we stuck? configuration first in extraction and validation … the chats are doing processing but not yielding anything … you need to update recipe with Fields expectation and mandate for field value and format expectation, so any chat won't digress."
+
+**This section is binding.** Every S3-FieldConfig lane (main, -EN, -AE), S3-UniAdmit, S3-Build QA and COORD read it **first, on every start and restart**, before their own file. It wins over chat memory, older briefs and earlier mailbox entries. A draft whose output does not match its field's row in section B is not handed over; a write that does not match it is reported as a wrong write.
+
+Why it exists (live read 21 Dec 2026 09:58, 53 AU universities, 11,384 active courses): of 4,833 courses without a 2027 fee, only **53** had an extracted value waiting to be admitted. **2,790** had a bound stored page on which the reader found nothing; **1,990** had stored evidence not bound to the course. 2,778 of the 4,833 sit at 36 universities whose fees reader is not on the current build. 552 pages print the fee **and** 2027 on the international page and the rule still misses them. 1,012 courses had a proved official link ready, 338 of them at 11 universities where Admit now links had never been run. Lanes spent the night on single-case repairs and on fields that cannot be admitted yet. The order in section A stops that.
+
+### A. Order of work: yield first
+
+Choose the next item by **how many courses it will admit soonest**, measured live with `FIELD-PICTURE.sql`, never by an interesting case or by gap size alone. Take them in this order, largest course count first within each step:
+
+| Step | What | Who | Done when |
+|---|---|---|---|
+| 1 | **Already proved, not admitted** (field-picture class 2), above all official links | S3-UniAdmit (whole-university Admit now) | the run settles with receipts |
+| 2 | **Reader not on the current build** (`READER-STATUS.sql`: "not switched on" or "older build") | S3-FieldConfig lane for that field: **one** draft reading current pages | COORD switches it on; S3-UniAdmit admits the university |
+| 3 | **Printed but missed**: the value and the target year are printed on the course's international page, the current-build read found nothing (`output->>'fee_status'` or `intake_status` is `no_match` / `no_fee_pattern`) | S3-FieldConfig: **one** draft per university covering every page of that layout | as step 2 |
+| 4 | **Wrong page bound**: domestic view, older edition, archive or generic page, while the right copy is stored | S3-FieldConfig through the binding route (Step 2 below) | rebound and re-read on the current build |
+| 5 | **Not on the course page**: the value lives in a central document (fee list, calendar, English policy, entry table) | S3-FieldConfig through the registration routes | registered, read in the container, admitted |
+| 6 | Single-course exceptions, conflicts, Layer 4 | the owning lane | never ahead of steps 1–5 |
+
+Rules for every step:
+1. **One draft per university and field covers the whole cohort** of the same layout. Repairing one course's test case is not a work item unless it is the last thing stopping that draft.
+2. **Measure before and after** with `FIELD-PICTURE.sql` for the same university and field. Report gain in **courses admitted**, not cases, jobs or posts. A draft that moves no course is reported as "no gain" with the reason.
+3. A field with **no Admit now route yet** (today: English, academic entry, deadline, description, delivery mode, campus) is prepared and handed over, but never ahead of a fees, intakes or links item the same lane can do. Check `S1-BUILD-TO-COORD-S1.md` for "AdmitNow field live".
+4. A blocker is **one line** to COORD with the evidence id, then the next item in this order, in the same hour.
+
+### B. Value and format per field
+
+Target year = next calendar year in Melbourne. Audience = international unless a field row says otherwise. "Printed" means printed on the university's own stored page or registered document, and signed by the container (`fields_v1` `d74_proof`), never read by a chat or a database search.
+
+| Field | Stored as | The value must be | It may come only from | The reader must sign | Never |
+|---|---|---|---|---|---|
+| **Official link** | `catalogue.courses.course_url` | The exact full address of the course's own page on the university's own host; its international view where the university has one; a query string kept when it selects that view | A bound stored page whose identity is the course's CRICOS code, then its own course code, then its exact unique title (GOLD2) | identity basis; page role = course page; written address equals the read evidence's address in full (s2105, s2108) | a search or listing page, subject page, article, archive, other edition, generic faculty or "find a course" page, a page printing another course's code, a routed fragment (`#/course/…`) unless a rule names it |
+| **Fees** | `catalogue.course_fees`: `fee_type = provider_current_tuition`, `audience = international`, `fee_year` = target year, `currency_code` as printed (AUD), `amount` as printed, `basis` = the printed period | One tuition amount for this course and target year, in its printed currency and its printed period: `annual` (reader period `year`), `first_year`, `total`, `semester` or `session` | The course's own international page, or a registered fee list joined by exact identity | `quote_on_page`, `aud_value`, `target_year`, `international_view` true; `domestic_view`, `year_disclaimer` false; `period_allowed`, `basis_proved` true when declared | converting a period (semester × 2, credit × points, total ÷ years); a range, "from" price, indicative minimum, domestic or Commonwealth-supported amount, last year's fee, a scholarship-discounted amount, an estimated total cost of study used as tuition, a per-credit price used as a programme fee |
+| **Intakes** | `catalogue.course_intakes`: `intake_year` = target year, `intake_label` = the printed term ("Semester 1", "February", "Term 3"), `start_date` | One row per printed commencement term of the target year. `start_date` is a full date only when the day is printed, or when the approved calendar row for that term joins (Rule B: stated month equals the calendar start month); otherwise no date | The course's own page commencement block, plus the university's approved (international) academic calendar | year only from the signed container match of **this course's** commencement block (release 97 §1); `international_view` true | a deadline, orientation, census, enrolment, fee or navigation year used as the start; a day inferred from a month; an arbitrary general calendar; another edition's year |
+| **Application deadline** | `course_intakes.application_deadline` on the **same** intake row | The printed closing date for that intake | The course page next to that intake, or a central deadline table joined by term and year | quote on page (container-signed, release 94 §3(b)); the date's role is "closing" | an opening date, "apply early" advice, a scholarship or accommodation deadline, a date for another intake or pathway, a date reused as a start |
+| **English** | `catalogue.course_english_requirements`: `english_test_id` (IELTS Academic, PTE Academic, TOEFL iBT, Cambridge C1 Advanced, Duolingo, OET, CELPIP), `overall_score`, `component_scores` {`listening`,`reading`,`writing`,`speaking`} | The overall score and each band **as printed**, for one test, in one requirement group, applying to this course. "No band less than X" fills every component with X only because it is printed | The course's own page, or the university's English policy with a band chosen by a **printed** selector (study level, exact title, faculty or school printed on the course's own page) | overall and minimum proved, `quote_on_page`, `international_view`, block complete | a band inferred from the overall; two tests merged; another level's band; a progression, graduate-outcome or "on completion" statement (Southern Cross 096807M, 21 Dec); overwriting a conflicting retained value |
+| **Academic entry** | `catalogue.course_entry_requirements`: `kind`, `audience`, `country_id`, qualification, `min_value` with `min_entry_score_basis` / `grade_scale` as printed, `quote` | Course-level prerequisites and alternatives first, then the applicable minimum. India, Nepal and global qualifications are separate rows, each with its own printed scale | The course's own page; the university's entry tables by country (registered, read in the container) | signed `entry_tables_v1` rows (country, qualification, scale, minimum each signed) | a country given to a country-free qualification; a converted scale; a general minimum applied over a course override; an AER53 override dropped |
+| **Description** | `catalogue.courses.description` | The course's own overview text, plain text, within the configured section boundaries | The course's own page | quote on page; bound course | navigation, banners, another course's text, text written by a model |
+| **Duration** | `courses.duration_value` + `duration_unit` (`years`, `months`, `weeks`, `semesters`) | The printed full-time duration in its printed unit | The course's own page | quote on page | part-time duration as full-time; a converted unit; a range collapsed to one value |
+| **Delivery mode** | `courses.delivery_mode`: `on_campus`, `online`, `blended`, `on_campus_and_online` | The mode printed for this offering for international students | The course's own page | quote on page; international view | "apply online" read as online delivery; a campus default copied to the course |
+| **Campus** | `catalogue.course_campuses` (approved campus ids) | Each campus printed for this offering | The course's own page | quote on page; approved campus alias | the provider's postal address or a provider-wide campus list |
+
+### C. What "done" means
+
+A university's field is done only when all four hold: its reader is switched on and current; the latest Admit now run for it has settled with receipts; sampled values show the same on Website v3 and Zoho v3; and every remaining gap has a reason (not published, held in Layer 4, manually locked, or needs a source). A draft, a test job, a screenshot, a qualification or a mailbox post is **not** done.
+
+### D. No digression
+
+- Start from this section and `FIELD-PICTURE.sql`, not from memory or the last chat.
+- Do not add rules, layers, approvals, names or questions for anything this section answers.
+- Hand over a draft only with, for every positive, the expected value **in exactly the section B format**, and for every negative, "no candidate".
+- One university and field at a time, whole cohort, then the next in section A's order.
+
 ## Step 1. Establish the university baseline and source inventory
 
 Run `FIELD-PICTURE.sql` through the Supabase connector for the named provider(s). It is read-only; target year is next calendar year in Melbourne time and reader build is the intended reader. Reconcile active courses and exact IDs/offerings. Retain source counts, not only admission counts.
@@ -166,4 +221,4 @@ From S3-UniAdmit (UNSW, Sydney, Monash, UTS, RMIT, Adelaide, CQU, CSU), S3-Field
 8. **One pattern fix can unlock a group.** Removing one trailing condition from UNSW fees v23 read 63,500 and 62,500 correctly (test job 53113284-5179-4e30-b920-66025c86b980). Keep the printed first-year basis; never annualise.
 9. **Central fee pages can be per credit or a programme total.** UNSW prints per unit of credit; AGSM prints programme totals. Never multiply, and match a programme total only by exact unique title and audience.
 10. **`NOT_READ` or no run** means the university already had an open run. UTS had joined a stale scheduled run from 6 Dec; CQU showed `HELD:NO_READ_RESULT`. Report the request id to COORD-S1 and do not replay it.
-11. **A request for chosen courses** writes links and intakes for those courses only. The fresh read still covers the whole university (UI-18).
+11. **A request for chosen courses** writes links for those courses only. The fresh read still covers the whole university (UI-18). **Corrected 21 Dec 2026:** for fees (and therefore intakes, the same cycle) a chosen-course request wrote four other SAE courses (request 43204661, cycle e8314701). Until release 100 §1 is live, use whole-university requests for fees and intakes (UA-16).
