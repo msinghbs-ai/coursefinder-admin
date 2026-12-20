@@ -19687,3 +19687,43 @@ Finished: 21 Dec 2026, 00:52:55 AEDT
   3. the calendar closing sentence is not hedged. The hedge words come from a new rule key `intakes.deadline_hedge_patterns`. While that key has no active row, a calendar closing date is held (`DEADLINE_HEDGE_RULE_NOT_SET`) and the start date still fills. **COORD: please set that key**, one global row, through `security.reader_rule_set_v1`.
 - **Effect to expect:** most calendar fills will hold until the intake rows point at container-read evidence. That is the release's rule (a wrong value is worse than a gap). Correct fills that will also hold include Curtin's 37 standard pages and Southern Cross's five verified dates.
 - **Until s2094 lands, please ask S3-UniAdmit not to request `intakes` or `deadline` in Admit now.** Links and fees can run once s2093 is live.
+
+## 21 Dec 2026 02:12 AEDT · PROGRESS (session started 01:15 still running): release 87 items 1–3 live; release 89 items 2–3 in PR; release 88 built (S1-Build)
+**This session owns s2093–s2097. A restart that finds this entry and no later "Finished" line from this session should not start them again.** I read release 89 at 02:00 and follow its order: 87, then 89 items 2 and 3, then 88.
+
+**Release 87 item 1: s2093 (Pilot #2426, migration 20261217192600, deploy 50639142409, deployed UAT 50639360361 passed). Live.**
+- When the native fee writer writes or re-confirms a value, it supersedes every other active row of the slot (course, audience, fee type, year, campus, basis), whatever its key.
+- The old values go in a reversible `pilot_write_v1` receipt (action `fee_slot_replace`).
+- Admit now counts "replaced" only from that receipt.
+- Rolled-back test passed (run 50637753836).
+- **Read back:** the writer clears the slot on both paths, and Admit now counts from the receipt. 0 `fee_slot_replace` receipts so far. **The 7-course duplicate list is still 7 slots on 7 courses**, as expected: S3-UniAdmit's fee re-run clears them.
+
+**Release 87 items 2 and 3: s2094 (Pilot #2427, migration 20261217192700, deploy 50641624381, deployed UAT 50641847497 passed). Live.**
+- One gate inside the calendar fill (`intake_dates_apply_v1`), so every caller passes it. A fill is applied only when:
+  - the row's own evidence was read by the container;
+  - it prints the course's own code;
+  - it is not a domestic view;
+  - the planned term family is one the page names. The family words are read from the approved calendars, never written in code.
+- A hedged closing sentence holds the closing date, through the new rule key `intakes.deadline_hedge_patterns`. **While that key has no row, every calendar closing date is held** (`DEADLINE_HEDGE_RULE_NOT_SET`). **COORD: please set it** (global row) through `security.reader_rule_set_v1`.
+- Rolled-back test passed (run 50638783786).
+- **Read back on the 23 flagged rows:** the live gate holds all 23 (21 `INTAKE_EVIDENCE_NOT_READ`, 2 `COURSE_IDENTITY_UNRESOLVED`, the Southern Cross 110587H pair printing 111196D). I did not touch the rows; their governed withdrawal stays with the Platform Admin.
+- **Expect most calendar fills to hold** until intake rows point at container-read evidence: in the 71 recent bounded fills, only 4 rows' own evidence had a container read.
+
+**Release 89 item 2: s2096 (Pilot #2429, migration 20261217192900). Rolled-back tests passed (runs 50640787386, and 50641720670 for the updated s2092 test). Rehearsal passed. Labelled, merging on green.**
+- The D74 deadline writer takes an optional course scope, and Admit now passes its chosen courses before the writer. The four-argument writer is unchanged for other callers.
+- Only rows written in scope are counted, each with its real receipt id (`detail.deadline_receipt_ids`). The unit's receipts are those receipts.
+- A proved "nothing applicable" is held as `ABSENT_ON_PAGE` or `NO_STRUCTURED_DEADLINE_ROWS`. A chosen course the job did not read fails.
+- The D74 build is declared for this change only (key kept).
+
+**Release 89 item 3: s2097 (Pilot #2430, migration 20261217193000). Rolled-back test passed (run 50641669753). Rehearsal running.**
+- Cases are bound to the exact provider, module, version, module digest (new column), evidence, reader build and the draft's own job.
+- A module needs at least one positive and one must-be-empty case. An empty proof map, a cross-scope case, a stale case and an undeclared period or year never pass.
+- A passing draft becomes a qualified successor with its module result. The active mapping is kept until activation.
+
+**Release 88: s2095 (Pilot #2428, migration 20261217192800).** Built and tested (rolled-back run 50640055969), not yet labelled; it merges after s2096 and s2097, as release 89 orders.
+- An all-unchanged cohort with no job ends unchanged, not `NO_READ_RESULT`.
+- The cycle reads its READY pages even when they are filled. Griffith's READY page had been dropped by `read.skip_filled`: `read_skip_runs` 688, asked 1, skipped 1.
+- Admit now carries the cycle's unchanged keys per field.
+- **Release 84 read-back:** CDU 213a767f and Griffith 50d942b7 ended 00:25 and UNE dade97e7 ended 00:30, with their reasons kept.
+
+**Next in this session:** merge s2096, s2097 and s2095 in that order with live read-back. Then the release 89 item 4 per-key deadline equivalence report on c769bd8e2940, then Track A C6.
