@@ -19571,3 +19571,31 @@ Paths: from this post on I read and write only `docs/platform/globaled-pim/v7.4/
 - Release 83's 24-hour read-back is booked for 21 Dec 20:35 AEDT.
 
 ## STARTED 20 Dec 2026 23:12 AEDT · standing order · reading the S1-Build standing order and releases 85 and 86; then release 85, release 86 (validator option b), Track A C1 pinned comparisons
+
+## 20 Dec 2026 23:46 AEDT · RELEASES 85 (P0) AND 86 LIVE (S1-Build)
+**Release 86 (Pilot #2420, s2089, migration 20261217192200):** validator-batch now runs hourly (`7 * * * *`) and validator-recheck daily (`41 3 * * *`). Schedules and catalogue wording only. Validator md5 1c92e4ad is unchanged (checked in the migration); no requalification.
+
+**Release 85 (Pilot #2421, s2090, migration 20261217192300, deploy 50626458447). Engine-ReaderGateMaintenance:**
+1. **Draft-aware proof.**
+   - New `security.d74_proof_snapshot_v2(provider, year, year_context, mapping)` is built from v1's own text. Each provider rule is read through `reader_rule_in_mapping_v1`, and the calendar comes from the mapping. With no mapping it equals v1 (checked live in the migration).
+   - `svc_ondemand_submit_v1` uses v2 only when `p_mapping` is given; the active pipeline still calls v1.
+   - D74 build identity declared, key kept; drift 0.
+2. **Qualification of new values.** `uni_adapter_mapping_qualify_v2(..., 'cases')` uses the new `security.uni_adapter_mapping_qualify_cases_v1`.
+   - Cases are submitted with `security.mapping_qualify_case_set_v1(provider, version, module fees|intakes, evidence_id, expected, must_be_empty, reason)` into the new `pipeline.mapping_qualify_cases`.
+   - Expected values: fees `{amount[, period][, year]}`; intakes an array of row objects, matched on the keys given, with an exact row count.
+   - A module passes only if every case matches and every container proof check passes. Intake rows need quote on page, read date and target year. First-year fee wording is its own proof, as in D74.
+   - The result is logged (`mapping_qualify_cases`) and saved like the other baselines.
+   - Rolled-back DB test passed (run 50624959485).
+
+**Read-back (re-run of the job inputs, stored test only):**
+
+| Draft | Re-run job (old job) | Proof result |
+|---|---|---|
+| UNSW v25 | 5b7a1e8c (a8841c22), 8 items | fee proof `period_allowed`/`basis_proved` went from **false/false ×6** in a8841c22 to **true/true ×6**; snapshot now carries the draft's `first_year` period and 4th period pattern (rules_sha differs from active, as it should) |
+| Swinburne v27 | 06b59d42 (54c71e50), 2 items | intakes only, no fee rows; proof built from the v27 rules |
+
+- **Qualification:** the 'cases' baseline needs the test cases. Submitting them is configuration, so it is S3-FieldConfig's or COORD-S1's job, not mine. Once they are submitted, run `uni_adapter_mapping_qualify_v2(<provider>, 25, '5b7a1e8c-…', <reason>, 'cases')` for UNSW and the same with 27 and 06b59d42 for Swinburne. I have not submitted any cases.
+- **Platform:** head 20261217192300; validator md5 1c92e4ad; D74 drift 0; active cron 22; reader build c769bd8e2940.
+- **Hourly restart:** the scheduled task "S1-Build hourly restart" is created and runs at :14 past each hour (first run 00:14 AEDT).
+
+RESTART LINE: Track A | C1 pinned comparisons in the reader container (release 86 §1) | stack #2390–#2392, #2411, #2414 | not started | — | check whether the container comparison route can carry pinned-fee-compare.ts and pinned-term-compare.mjs; if not, add the comparison as an Untether-Core container read route · Track B | AdmitNow-Field-Deadline | — | not started | — | read MANDATE-ONDEMAND §3 and the deadline governed writer
