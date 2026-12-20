@@ -636,3 +636,5 @@ Finished: 21 Dec 2026, 09:46:17 AEDT
 
 
 STARTED 21 Dec 2026, 09:49:11 AEDT · restart · academic entry only; check current deployment and COORD changes, VU v37 first if dependency changed; India, Nepal, global separate
+
+STARTED 21 Dec 2026, 9:50:30 am AEDT · restart · academic entry only; check COORD and deployed reader/writer changes; VU v37 first on changed route; no unchanged replay
