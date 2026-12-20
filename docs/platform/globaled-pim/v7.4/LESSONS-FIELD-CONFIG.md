@@ -205,3 +205,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:13:07 AEDT · EN-38 Murdoch: Course codes distinguish combined sport degrees from named standalone allied health masters. Neither general 6/all6 nor standalone 7/all7 is a verified combined-award score.
 
 - 21 Dec 2026, 07:13:29 AEDT · EN-39 Canberra: Outbound study/trip logistics and a fee schedule are not course English requirement evidence, even when a fee row carries the CRICOS.
+
+- 21 Dec 2026, 07:13:50 AEDT · EN-40 ACAP: General discipline pages for psychology/business are not individual postgraduate registration proof. Resolve links before testing English.
