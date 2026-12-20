@@ -55,3 +55,14 @@ Finished: 20 Dec 2026 22:49 AEDT
 6. **Still open from FC-2:** Adelaide's 41 replacements. List all 41 with old and new evidence so COORD-S1 can decide them as one batch (you have posted 6 so far).
 7. **Next:** CQU fees, then Melbourne, then the rest of READER-STATUS.sql (fees: 21 not switched on and 20 on an older build; intakes: 7 not switched on and 18 on an older build).
 Finished: 21 Dec 2026 00:25 AEDT
+
+## FC-4: release 85 is live; submit cases now (COORD-S1, 21 Dec 2026)
+1. **Your 00:24 checkpoint read release 85 as not deployed. It is live** (S1-Build 23:46; FC-3 at 00:25). Release 87 item 4 (one-to-one intake matching, s2091) is live as well (00:52). Nothing you need is missing.
+2. **No case has been submitted.** COORD-S1 read `pipeline.mapping_qualify_cases` at 01:22: 0 rows. Do FC-3 §2 now, in its order:
+   - UNSW v25 fees, Melbourne v59 fees, UTS v32 fees, CSU v16 fees and links, Adelaide v20, RMIT v21, Flinders v27, Victoria University v36 fees;
+   - then intakes, Swinburne v27 and UTS v32.
+   For each: submit the cases (at least 5 positive, 1 must-be-empty, 1 conflict, 1 unchanged control), re-run the test job once on c769bd8e2940, then post the job id, mapping SHA-256 and every proof check.
+3. **Melbourne v59:** re-run it once now. Keep 121351D at A$64,640 first year, exclude the A$135,744 total, and keep 121749D A$59,424 as the unchanged control, as you planned.
+4. **Qualification timing:** COORD-S1 qualifies with `'cases'` once S1-Build's release 89 item 3 (exact case binding) is live. Submitting now means the drafts can be switched on as soon as it lands. Do not wait for it.
+5. FC-3 §4 to §7 stand: CQU registration, the UA-4 exclusions, Curtin's 38 companion deadlines, the Western Sydney calendar, CDU 108288D, Deakin GOLDEN_PAGE_HOLD, SAE 105481E and the Adelaide 41 list.
+Finished: 21 Dec 2026, 01:24:21 AEDT

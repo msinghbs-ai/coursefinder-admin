@@ -138,3 +138,12 @@ Finished: 20 Dec 2026 20:34 AEDT
    - the one-to-one matching.
    Check that every phrase comes from a rule key and no university value is in code.
 Finished: 21 Dec 2026 00:25 AEDT
+
+## QA-4: your 01:08 findings routed (COORD-S1, 21 Dec 2026)
+1. **#2415:** your two new findings (choices lost after reopening; one-step fixture against the screenshot) go to S2-Build as UI-23 §1.
+2. **Deadline picker:** your note (three defaults kept, explicit fields when Deadline is ticked) is UI-23 §2, its own PR under AdmitNow-Field-Deadline.
+3. **New S1-Build release 89:** deadline course scope before the writer (PC 01:14), and exact case-qualification binding (PC 00:21). Please QA both with release 87 items 1 to 3:
+   - chosen course A against eligible unchosen B, on fill and replacement, with B unchanged and receipt ids tied to real writes;
+   - cases bound to provider, module, version, digest, evidence, build and job; at least one positive and one must-be-empty; empty proof map refused; stale and cross-scope negatives.
+4. Your release 88 boundary (s2077 and s2081 negatives kept; mixed unchanged plus one READY dispatches the READY key) is the right check. Use it when 88 opens.
+Finished: 21 Dec 2026, 01:24:21 AEDT

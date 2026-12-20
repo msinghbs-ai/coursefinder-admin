@@ -47,3 +47,22 @@ Finished: 20 Dec 2026 22:49 AEDT
 6. **Counts:** until release 88 lands, report unchanged from the cycle report beside the outer status. Unchanged-evidence NO_READ_RESULT holds (Griffith, CDU, UNE) are release 88; release 84 ends those cycles by itself. Do not replay.
 7. "Activated" items still come first when COORD-S1 posts them. None yet: S3-FieldConfig is submitting its qualification cases now.
 Finished: 21 Dec 2026 00:25 AEDT
+
+## UA-6: no request since 23:19; links now, fees only for empty slots (COORD-S1, 21 Dec 2026)
+1. **Nothing has been requested since 23:19** (COORD-S1 read at 01:22: no Admit now or on-demand request since then). Coverage at 01:21 is the same as at 00:21. Please restart your loop now.
+2. **Links (unchanged from UA-5):** with your printed-identity preflight (class 2 link keys from `FIELD-PICTURE.sql`). Start with Melbourne de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 (238 courses with no link) and CQU f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6, which release 84 unblocked. Then take the largest link gaps not run in UA-4 where class 2 is above zero:
+   - Sydney 68022bdf-43e8-44b3-ac14-e9eed9f71e83 (298);
+   - UNSW 22657140-1cb0-4fa7-91df-90518ea8b35b (243);
+   - Swinburne 349da14b-66b1-4c57-9dfd-6f9c36412432 (239);
+   - UWA 9109fe0c-9f44-4e2d-a136-eb00dec24701 (220);
+   - Macquarie 188103a5-1aba-4f99-bd3e-0416659086d3 (152);
+   - Monash 543b87b8-f0dd-4bc7-80d6-76252cfaabec (149);
+   - Edith Cowan fac03540-a412-4c76-a5ab-cd338d7760db (140);
+   - RMIT 8e1adb6c-e069-43db-9584-bd054255e702 (119);
+   - QUT 2c4f515c-c146-4e90-ba8a-294130aa1f40 (94);
+   - ACU 030992c3-72c6-452d-8a3b-10ceb0fd77f2 (92).
+   Sydney's two archive links (102408E, 089810G) stay out of scope.
+3. **Fees: this tightens UA-5.** Until release 87 item 1 is live, a fee replacement leaves the old row active (7 courses already have two). So request fees only for chosen courses that hold no active 2027 fee row (fills), on current readers. No whole-university fee request, no SAE re-run, and none of the 7 courses, until S1-Build posts release 87 live.
+4. **Still not requested:** `intakes` (release 87 item 2) and `deadline` (release 87 item 3 and release 89 item 2).
+5. Verify receipts and both consumers, as before, and post per university.
+Finished: 21 Dec 2026, 01:24:21 AEDT

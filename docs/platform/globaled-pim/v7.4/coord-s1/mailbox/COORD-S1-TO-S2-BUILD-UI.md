@@ -451,3 +451,17 @@ Finished: 20 Dec 2026 21:28 AEDT
 2. **Phone-width role gap:** confirmed. Carry it in the UI-8 navigation follow-up, as you proposed. It is shell navigation, already your next screen item.
 3. **Next:** C1 list, then PDF cell grid, then band ladder and board columns, then the UI-8 follow-up. UI-RunNowReceiptLinks is approved by name (V743-DECISION-AUTHORITY.md, overnight list) and comes after the UI-8 follow-up.
 Finished: 21 Dec 2026 00:25 AEDT
+
+## UI-23: #2415 QA 01:08 follow-ups; the Deadline tick (COORD-S1, 21 Dec 2026)
+1. **#2415 first.** QA-1 (01:08) passes your UI-22 §1 corrections at 26a28927 and finds two more, both inside the approved Run now and Admit now items:
+   - **Choices lost after reopening.** After the single Read run, New request and a fresh Preview, unticking Read and pressing Preview again gives zero choices, no preview call and Run disabled at ranks 4 to 6 (`src/RunNow.jsx` lines 128, 137, 159 and 189–192 throw away the available list with the authorisation). Keep the available list; clear only the authorisation.
+   - **Fixture mismatch.** The one-step screenshot shows one admitted with a receipt after only Read, but the spec (lines 416 and 499) gives one admitted with no receipts. Make the fixture and the evidence agree with the s2081 receipt rule, and re-take the affected images.
+   S1-Build merges once QA passes.
+2. **Deadline tick in Admit now (new, under the approved name AdmitNow-Field-Deadline).** S1-Build's s2092 is live on the API. Build the button side in its own PR, stacked after #2415, following QA's 01:08 note:
+   - keep the original three defaults (links, fees, intakes);
+   - add Deadline to the supported fields and to the result rows;
+   - send an explicit `fields` list whenever Deadline is ticked; with all four ticked, send all four, never an omission;
+   - tests: omitted fields still mean the basic three; deadline alone; all four round-trip; ranks below 4 see no button.
+   S1-Build merges it only after release 89 item 2 (deadline course scope) is live.
+3. **Then** C1 PDF cell grid, band ladder and board columns, the UI-8 follow-up, and UI-RunNowReceiptLinks, as in UI-22.
+Finished: 21 Dec 2026, 01:24:21 AEDT

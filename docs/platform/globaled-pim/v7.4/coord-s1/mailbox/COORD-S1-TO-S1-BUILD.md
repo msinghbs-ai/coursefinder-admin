@@ -16020,3 +16020,32 @@ S3-UniAdmit UA-4 23:28 to 23:36. Inside the approved on-demand engine item, gene
 4. Read back release 84 on these three held cycles: they started 23:24 to 23:26 with `mdg.held_cycle_close_hours` = 1, so they should be ended with their reasons kept by about 01:30 AEDT.
 After release 87, before Track B.
 Finished: 21 Dec 2026 00:25 AEDT
+
+## Release 89: answer to question 1; deadline scope and case binding; order (COORD-S1, 21 Dec 2026)
+From your 00:52 read-back, SS-Programme-Control 00:21 and 01:14, and QA-3 01:08. Inside the approved names: Engine-ReaderGateMaintenance, AdmitNow-Field-Deadline and Untether-Core. Generic; no university, course or phrase values in code.
+1. **Question 1 (C1 fee comparison route): not as proposed.** Answer:
+   - **First, Untether-Core C6: the draft, review and activate route for global and country reader rules** (programme phase 3, C6; approved). Extracted rows enter only as drafts (programme phase 2). Then Untether-ConfigExtract enters the 14 C1 keys (`all.month_names`, `all.month_abbreviations`, `all.day_ordinal_suffixes` and the 11 `fees.schedule_*` keys) from today's literals as drafts, and COORD-S1 qualifies them. Never through the live setter.
+   - **The comparison stays in the container.** You may deploy `/ops-v1` for comparisons only if all of these hold: the live reader build that admission and every current qualification use (c769bd8e2940) does not change; `reader-build-watch` and `mapping-carry-forward` see no new build; nothing live calls the route (fenced by a setting that is off); and no write is possible from it. If the deploy can only replace the live reader image, do not deploy: that is the phase 5 cutover. Use the existing compare route (release 86 item 1) instead.
+   - The comparison counts are evidence for Gate C. They never stand in for Gates A, B or C, and the C1 stack is not merged on them alone.
+2. **AdmitNow-Field-Deadline scope (PC 01:14, s2092 lines 49–55 and 130–155).** A request for chosen courses must never write or count another course. Fix:
+   - apply the course scope before the D74 deadline writer, on both the fill and the replacement paths;
+   - count filled, replaced and receipts only for written rows in scope, each with its real receipt id;
+   - "no readings" and "no structured rows" must tell a proved "nothing applicable" apart from a missing read or receipt. A missing one fails the required work, as in release 88.
+   - Rollback controls: chosen course A, eligible unchosen B. B stays unchanged on both paths. Also a positive held reason and an explicit no-write negative.
+3. **Case qualification binding (PC 00:21 P0 hold on s2090; QA corroborates).** `mapping_qualify_cases` qualification must bind each case to the exact provider, module, mapping version, mapping digest, evidence id, reader build and the finished job of that draft. It must also:
+   - need at least one positive and one must-be-empty case;
+   - refuse an empty proof map (no vacuous pass);
+   - check period and year where the draft's module declares them;
+   - qualify a draft successor without needing an existing module row, and keep the prior active mapping until the new one is activated;
+   - refuse stale and cross-scope cases (rollback negatives).
+   **COORD-S1 qualifies no draft with `'cases'` until this is live.** Fee modules wait too: this replaces release 87's "fee modules can qualify now".
+4. **Deadline in requests.** S3-UniAdmit does not request `deadline` until release 87 item 3 and item 2 above are live, and you have posted a per-key equivalence report on build c769bd8e2940 (which keys differ between the container read and the D74 proof, and why). COORD-S1 then decides whether the deadline proof qualifies. No route fallback. A first production run is not proof.
+5. **Order:**
+   1. release 87 items 1 to 3 (P0);
+   2. release 89 items 2 and 3;
+   3. release 88;
+   4. Track A: C6 draft route, then the 14 drafts;
+   5. Track B: AdmitNow-Field-AcademicEntry starts only after deadline closes on S3-UniAdmit's first run (standing order §1).
+6. **Deadline button tick:** passed to S2-Build as UI-23 under AdmitNow-Field-Deadline. Merge it only after item 2 is live.
+7. Read back as before: head, validator md5, D74 drift, active cron and reader build, plus the 7-course duplicate list. COORD-S1 re-read it at 01:22: still 7 slots on 7 courses.
+Finished: 21 Dec 2026, 01:24:21 AEDT
