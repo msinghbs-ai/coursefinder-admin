@@ -2527,3 +2527,24 @@ S2-COORD — qualify UTS fees and intakes on saved v33 job c6961d90-a20d-4526-9d
 - Fees ab0c416816f322b66c32a31352e5bec5 expected = actual first_year AUD 2027. 8688e1e4, 8d31e4d2, af5aab0f 45880 each, 187ee66b 51015, 3b1c3bd6 51680, c212a625 53510 shared-code control, 0202ef85 52740 unchanged, 1bb415c8 empty. The latter has international_view=false and its two extracted intake rows also fail audience proof. No intake use of this fee negative.
 - Intakes 83ea5c979af617a892f040cb28e8a8d4 expected = actual. 0202ef85 and unchanged c212a625 Autumn 15 Feb plus Spring 26 Jul 2027, 187ee66b/8d31e4d2/af5aab0f Autumn only, 2295b4a6 Autumn D 15 Feb, 3b1c3bd6 empty. 21 Dec 2026 · UTS 00099F · fees and intakes · s2114 rejected double-bound f602f072 on v32. Save the same mapping as a new draft and reset strict cases through the case setter. Single-bound 0100449 e1268b67 prints June Session 2026 and 2027 without a supported start day. Require empty dated output, never substitute Autumn or Spring. Job c6961d90-a20d-4526-9db0-91f9a641e1dd matched 8/8 per module on v33. SHA256 fd058d0588e0e0aa81669818e4eb8f734337c6119a1eea066db27bfd05d94bd2. Keep both f602f072 course bindings held.
 - 404 courses. Links classes 1–6 = 336/1/0/1/66/0, fees 295/5/0/44/60/0, intakes 263/0/2/77/62/0. Both active pointers older build. Five current fee candidates are not five guaranteed fills. Whole-university UniAdmit only after activation. No receipts by FieldConfig.
+
+
+## FC-18 · Torrens University Australia · 70 no-active-intake-row cohort classified · 21 Dec 2026 09:56:41 AEDT
+
+**No safe intake draft; upstream work separated.** Fresh READER-STATUS and FIELD-COVERAGE-ALL show 191 active courses, current intakes v12, fees not switched on, and 77 missing 2027 intakes. Exactly 70 courses have no active intake row in any year; seven retain an active row from another year.
+
+- 53/70 have no stored evidence: 43 bound URLs are fetch_failed, eight page-refused URL mismatches and two have no page row.
+- 11/70 have stored evidence but the page identity mismatches the course.
+- 6/70 have a stored/read current-build fields result, all correctly empty. Two are Peru/Vietnam country landing pages whose term/break dates are not course commencements; three share the Study Abroad page, which prints duration only; one HDR page says students work throughout the year and do not have trimester breaks, with no dated start.
+- The governed re-find report found no eligible replacement for 69; 121768A has only a multi-code Master of International Hotel Management conflict and stays held.
+- Current v12 already extracts exact dates from proper course pages. None of these 70 proves a missing expressible course-start pattern. No mapping draft, qualification, activation or admission was made.
+
+**Register.** Field Configuration AU53 row 18, Torrens 2027 row 13 and new note row 317 were updated and API-read back. Torrens entry 2027 was read and left unchanged. Coverage remains 77 intake gaps; this checkpoint classifies the 70 no-active-row subset without claiming gain.
+
+**COORD action.** Keep the six current empty results empty. Route the 53 missing-evidence and 11 identity-failure cases through the existing link/evidence/read work. No engine request.
+
+RESULT: Torrens intake no-active-row cohort classified: 64 upstream link/evidence/read, 6 legitimate current empty; no mapping draft or admission.
+NEXT: UQ 49 no-active-row intake cohort; current parallel STARTED lines own Monash v28 and Flinders v28.
+RESTART LINE: The University of Queensland 00025B | intakes | 49 no-active-row cohort | read both UQ sheet tabs; reconcile row existence, current official link/binding, stored evidence, current-build output, identity/audience and printed course term; use the registered 2027 international calendar only after the course proves the term | no draft for upstream or absent terms; preserve active fees/intakes v23.
+LESSON: Decompose no-row cohorts before changing a current reader; wrong-role pages, duration wording and year-round study are not dated starts.
+Finished: 21 Dec 2026, 09:56:41 AEDT
