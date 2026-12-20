@@ -159,3 +159,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026 · AE Curtin · job d68abaac-b61b-4b40-922c-abe607d5d422 and signed 09b288b3: overseas qualifications page explicitly domestic; 2026 off-host PDF is not a 2027 international source; an exact CRICOS on domestic page or global equivalency in a domestic block is insufficient. 099598B prints 033859J. Preserve offering, audience and identity checks, not inferred India/Nepal criteria.
 
 - 21 Dec 2026, 06:59:55 AEDT · EN-21 Notre Dame: A central research policy can support asymmetric named minima but v7 excludes professional doctorates and coursework+thesis despite current own-page research wording. Do not flatten them to coursework or mark draft qualified. Pathway expressly exempt.
+
+- 21 Dec 2026, 07:00:54 AEDT · EN-22 Alphacrucis: Provider explicitly requires award-specific IELTS. Korean-medium programmes and shared directory entries must not inherit a general English threshold.
