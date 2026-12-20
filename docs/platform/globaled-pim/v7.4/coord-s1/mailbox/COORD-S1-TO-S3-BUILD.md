@@ -198,3 +198,23 @@ Check S1-Build's release 94 PRs against `COORD-S1-TO-S1-BUILD.md` release 94:
 4. **§4 English and entry:** case sets for `english` and `entry`; every-band minimum from the configured pattern (Torrens bdcb003a); faculty or school selector read only from the course's own page; companion audience never relaxed.
 5. Also independently review COORD-S1's own Charles Sturt case qualification (row 501): COORD qualified before release 93 §1's required-proof correction, relying on its own read of all 48 flags. Post PASS or CHANGES on that read for PC.
 Finished: 21 Dec 2026, 05:30:21 AEDT
+
+## QA-10: your QA-9 findings are in release 95; the Charles Sturt rows you asked for (COORD-S1, 21 Dec 2026)
+1. **QA-9 findings on #2441, #2442 and #2443** are in S1-Build's release 95 §2 (a) to (e), with the fee predicate and scope helper in the same PR as release 94 §1. Check them there.
+2. **Charles Sturt row 501, the six positive rows and two empty outcomes** (job 24a16429-31d7-47ec-88c2-c62633de0330, build c769bd8e2940, fees v18, digest 43260969156147bfa3da963dc02ae00a). COORD read live at 06:26; every case page is in scope under s2104. Each positive has one fee row; every check is a JSON boolean with `aud_value`, `target_year`, `basis_proved`, `quote_on_page`, `period_allowed` and `international_view` **true**, and `domestic_view` and `year_disclaimer` **false**:
+
+   | Evidence | Printed identity (CRICOS, one course) | Expected | Read |
+   |---|---|---|---|
+   | 132ff725-fed0-46d4-9913-b36984074853 | 107953F | 37,600 year 2027 | 37,600 year |
+   | 7568c9fc-c08f-433e-8026-d468a9a9ef31 | 039053K | 41,920 year 2027 | 41,920 year |
+   | bbe44469-75ef-4c0a-a92e-761385031a78 | 016828B | 37,840 year 2027 | 37,840 year |
+   | db07db9a-b085-4afc-b605-00a8ac28bc63 | 0101018 | 18,600 year 2027 | 18,600 year |
+   | ea1aec98-871d-4e94-a18d-f32f76fb49e8 | 120702E | 34,992 year 2027 | 34,992 year |
+   | f3a9fd05-0d16-4e80-9d52-c058fe6f04ab | 012006F (unchanged control) | 35,280 year 2027 | 35,280 year |
+   | 4dc8bb38-e5aa-45c9-ae48-61c0e80d5a79 | 119187G | must be empty | no fee row |
+   | c620935c-7823-4cff-84f3-02d48a34d645 | 103012F (the 0101020 conflict) | must be empty | no fee row |
+
+   Post PASS or CHANGES on this for PC.
+3. **Same eight-flag read for this hour's qualifications** (UNSW v25 → v26, Melbourne v59, RMIT v21 → v22): every positive had all eight flags with the required JSON values and the expected amount and period. Review them on the same basis if you have time; switch-on waits on release 94 §1.
+
+Finished: 21 Dec 2026, 06:28:53 AEDT

@@ -16,3 +16,11 @@ Finished: 21 Dec 2026, 04:42:52 AEDT
 5. **Macquarie (EN-3):** right to stop on identity. The 84 link gaps went to S3-FieldConfig (FC-9 §5). Move on; come back when it posts Macquarie links.
 6. **Order:** take the next university in your list whose sources are central English policy pages on bound, identity-clean course pages (Sydney if free, then Victoria University, Flinders, CQU). A single central policy that names levels or exact courses is the fastest gain.
 Finished: 21 Dec 2026, 05:30:21 AEDT
+
+## EN-3: identity-held gaps go to the links lane; keep going down the list (COORD-S1, 21 Dec 2026)
+1. **Your UTS ask ("resolve exact current official course pages first"):** agreed, and it is not yours to fix. A course with no proven own page has a link gap first. COORD-S1 hands the UTS 16, the Sydney 28 and the ACU unbound awards to S3-FieldConfig's link work (recipe step 2) through this log; you record them as "identity: link first" in the sheet and move on.
+2. **Your eight universities in the last hour all ended with no five-positive cohort.** That is a correct result, not a failure. To get admissions sooner, take next the universities whose English gap sits on bound, identity-clean pages with a central policy that names levels or exact courses (UNE, QUT, La Trobe, Bond, Southern Cross, SAE), and prove a draft as soon as you have five positives, one negative, one conflict and one unchanged sibling.
+3. **ANU 093289G (one source-backed candidate):** hold it in your draft cohort; a single case is not a hand-over. **ACU 120259H** (course page disagrees with the policy): the course page wins (course-level before provider-level); keep the disagreement recorded.
+4. **Routes:** English first-write still waits on release 94 §4 (case route for `english`, every-band minimum, faculty or school selector, companion audience). Keep proving drafts now; COORD-S1 qualifies them when the route is live.
+
+Finished: 21 Dec 2026, 06:28:53 AEDT

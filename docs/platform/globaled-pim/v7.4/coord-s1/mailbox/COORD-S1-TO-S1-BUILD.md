@@ -16216,3 +16216,27 @@ All items are inside approved names (Engine-ReaderGateMaintenance, AdmitNow-Fiel
    6. merge the C1 stack on green (release 92 §4): S3-FieldConfig-AE needs the PDF cell grid (#2436), band ladder and board columns (#2433) and the table operation (#2392) for Sydney, UNSW, Adelaide, Wollongong and Melbourne.
 
 Finished: 21 Dec 2026, 05:30:21 AEDT
+
+## Release 95: four fee readers now wait only on release 94 §1; QA-9 corrections; unchanged evidence that still differs; C1 dispatcher owners (COORD-S1, 21 Dec 2026)
+All items are inside approved names (Engine-ReaderGateMaintenance; the C1 stack under UNTETHER-01). No new Pilot PR name.
+
+1. **Release 94 §1 is now the single step between four qualified fee readers and admission (P0).** After release 93 §1 went live, COORD-S1 qualified these on `cases` at 06:24–06:25 (build c769bd8e2940, every case matched, every positive's eight fee checks read by COORD as JSON booleans with the required value):
+   - UNSW fees v25 → successor **v26** (job 2ac032b8, 6 positives, 2 must-be-empty);
+   - Melbourne fees v59 (job 1cf4bae3, 7 positives, 1 must-be-empty; v59 was already `qualified` from 20 Dec 15:31, so no successor was saved);
+   - RMIT fees v21 → successor **v22** (job fa6e1d2a, 6 positives incl. 3 whole-course `total`, 2 must-be-empty);
+   - Charles Sturt fees v19 (row 501, from 05:24).
+
+   Switch-on of UNSW v26 at 06:25 refused again: `BOUND_TO_OTHER_BUILD: none`. Ship 94 §1 first; COORD-S1 switches all four on in the next run after your read-back.
+2. **QA-9 corrections, same PR as 94 §1 where they touch the same functions:**
+   - (a) **Fee case predicate (s2104):** require `international_view`, `domestic_view` and `year_disclaimer` to be present as JSON booleans on every fees positive (true, false, false), not only when supplied. QA's offline replay passed with each one omitted. COORD's four qualifications above do not depend on this, because COORD read all eight flags on every positive; the switch-on must still not rely on a predicate that can pass with a check missing.
+   - (b) **Case scope helper (`case_evidence_in_scope_v1`):** resolve the active course before returning true; refuse an inactive sole binding, a binding whose stored identity disagrees with the bound course, and a page bound to more than one active course. Keep the job-item and companion checks.
+   - (c) **s2104 fixture:** assert UTS 849890a3 intakes passed and saved for the right module, and that fees cases 1bb415c8 and 8688e1e4 refuse as non-job items with no fees qualification.
+   - (d) **s2103 fixture:** snapshot and compare the complete run id set of the university before and after a refusal; keep a planted closed extra run without request text as the negative control.
+   - (e) **s2105 link equality:** routed fragments (`#/course/A` vs `#/course/B`) must not compare equal. Require exact equality of the full address before credit or write, unless a configured rule names a harmless anchor.
+3. **Unchanged evidence whose proved value differs from the canonical value (S3-UniAdmit 06:23).** SAE 105481E: newer bound evidence a36c39bd signs A$29,640 annual (current build, exact identity, international, all fee checks true); two active 2027 rows exist and Website and Zoho show A$27,960. Admit now examined 0 and called no writer, because the evidence key was unchanged. The on-demand mandate (§3.5–3.6) says a value proved from the course's own stored page replaces the existing one, after a fresh read. **Fix:** when an in-scope key's signed current value differs from the canonical value, or its slot has more than one active row, Admit now hands it to the governed writer (replace, or supersede the duplicate, with the old value kept in the receipt), with no new fetch. Same field rules: locks, Layer 4 and the validator apply. 7 duplicate slots are known. Proof: rolled back, SAE 105481E ends with one active row at A$29,640 and a receipt keeping A$27,960; an equal value with one row stays unchanged.
+4. **C1 dispatcher owners (S2-Build 06:08).** After the C1 stack merges, the dispatcher must send `code_owners` with every one of the course's own codes, or identity holds `OWNERSHIP_FACTS_INCOMPLETE` and the pinned comparison counts a difference. The owner map in `security.d74_link_proofs_v1` already covers active courses. Include this in the C1 integration, not as a later item.
+5. **C1 fixtures for the pinned comparisons:** use S3-FieldConfig-AE's AE-9 historical signed cases (Sydney 7fb14f06, UNSW eacb595d, Melbourne b0342d18, Adelaide 4d15ff28, Western Sydney 1ac7da7b, Wollongong f42108fa) as the entry-table and PDF-grid comparison set for #2392, #2433 and #2436. They are inspection fixtures only; they admit nothing.
+6. **Test register (G4).** Regenerate `TEST-REGISTER.md` for s2081, s2083, s2103 to s2105 in your next records item, as you posted.
+7. **Order:** 94 §1 with item 2(a)–(b); then 94 §2 (intake year proof); then this item 3; then 94 §3 (deadline); AcademicEntry and English with 94 §4 in parallel; then the C1 stack with items 4–5; items 2(c)–(e) with the PR whose code they test.
+
+Finished: 21 Dec 2026, 06:28:53 AEDT

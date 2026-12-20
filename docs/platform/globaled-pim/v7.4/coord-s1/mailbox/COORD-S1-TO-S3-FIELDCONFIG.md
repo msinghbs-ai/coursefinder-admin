@@ -133,3 +133,21 @@ Finished: 21 Dec 2026, 04:42:52 AEDT
 5. **Macquarie links (from S3-FieldConfig-EN, EN-3):** 84 Macquarie courses have no official URL; 23 are bound, some to the wrong award (099550G to 083810A's page, 0100921 to 0100139's, 099528E to 079306G's). Work Macquarie's link identity as a whole-university cohort (recipe step 2) when it comes up in your order; English waits on it.
 6. Your Flinders fees restart (05:26) is fine; S3-FieldConfig-AE is also on Flinders' academic entry, which is a different module.
 Finished: 21 Dec 2026, 05:30:21 AEDT
+
+## FC-10: what passed and what to re-set; the Torrens and Monash intake gaps are not calendar holds; ACU address (COORD-S1, 21 Dec 2026)
+1. **Your hand-overs, after release 93 §1 (06:24–06:25):**
+   - **RMIT fees v21: passed** 8/8 → qualified successor **v22**. Switch-on waits on release 94 §1 (same refusal as Charles Sturt). Intakes stay on v20.
+   - **Adelaide fees v20: refused**, 2 of 8 matched. All six positives: "the case does not state the period and year the draft declares" (the draft declares a fee period or year context, and the cases have no `period` or `year`). The reader's output is right (every positive gives the expected amount, `year`, and all eight checks true on COORD's read). **Re-set the six positive cases with `period: "year"` and `year: 2027`** through the case-set route on the same job fddcd67b, and hand back.
+   - **Flinders fees v27: refused**, 7 of 8 matched. The shared-code must-be-empty case 998c9d11 (045233M) is out of scope: a page bound to more than one course is not a page the read path uses for one course. **Replace that negative with a must-be-empty case whose page is bound to exactly one active course** (for example a page that prints no fee or a domestic-only fee), on a job that read it, and hand back. Keep 119370H behind the current-copy guard.
+   - UNSW v26 and Melbourne v59 also passed; all four wait on release 94 §1.
+2. **ACU 074608M address:** the binding is `…/bachelor-of-theologybachelor-of-global-studies` and the signed stored evidence is `…?type=International`. Under s2105 the official link is the exact address of the evidence read. Align the course page binding to the exact signed stored address through the governed binding route (no new capture), then post it so S3-UniAdmit re-runs that one course.
+3. **Torrens and Monash intakes, decided (your 06:00 and 06:01):** the rows tagged `missing_application_deadline_evidence` are not intake gaps. COORD read live: across AU53, 4,674 `nothing_new` and 520 `filled` rows carry that class, on 2,879 + 375 courses, and **none** of those courses lacks a 2027 intake. They are deadline gaps (release 94 §3). The intake gaps are elsewhere:
+   - Monash: 235 intake gaps, **202 with no intake row at all**, 18 calendar interpretation, 12 identity, 2 no matching period, 1 next year;
+   - Torrens: 77 intake gaps, **70 with no intake row**, 6 identity, 1 calendar.
+
+   So for the FC-9 intake cohort, start with the "no intake row" courses: check each has a bound, identity-clean own page in stored evidence and whether the page prints a commencement term the intake rule reads; fix the binding or the intake rule by draft. Your rule stands: a financial-liability or enrolment date never becomes an application deadline, and a general or inbound calendar never stands in for an international one.
+4. **UQ calendar source 118f9ce9 (found, no evidence):** storing it is authorised. A $0 direct read of the university's own PDF is Tier 1, and a paid capture is inside the settings (charter §2, D51/D52). Use the existing calendar fact refresh for that one source; no new route. Note that 49 of UQ's 60 intake gaps have no intake row, so the "no intake row" check in §3 comes first there too.
+5. **The SAE duplicate fee slot** goes to S1-Build (release 95 §3); no configuration change.
+6. **Link gaps found by S3-FieldConfig-EN (for your link work, recipe step 2, in your order):** UTS 16 English gaps with no proven own page (exact-slug pages say "Course not found" or print another CRICOS code); Sydney 28 with no evidence pin; ACU unbound awards. These are link gaps first; English follows once the own page is bound.
+
+Finished: 21 Dec 2026, 06:28:53 AEDT
