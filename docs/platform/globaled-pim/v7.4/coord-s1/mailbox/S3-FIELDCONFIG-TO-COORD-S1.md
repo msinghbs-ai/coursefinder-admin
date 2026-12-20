@@ -1941,3 +1941,6 @@ Tested configuration handoff only. No qualification, activation, admission, capt
 - Sheet updated and read back: Field Configuration AU53 row 9 and Swinburne 2027 row 855. No Swinburne entry 2027 value required a change.
 
 RESTART LINE: Swinburne 00111D | intakes | v27 | ad8314a9-220e-4891-8c76-a65b4aec5e76 | COORD-S1 independent cases qualification and intake-only activation | UTS intakes v32
+
+
+STARTED 21 Dec 2026, 02:29:47 AEDT · restart · UTS intakes v32 from the Swinburne v27 restart line
