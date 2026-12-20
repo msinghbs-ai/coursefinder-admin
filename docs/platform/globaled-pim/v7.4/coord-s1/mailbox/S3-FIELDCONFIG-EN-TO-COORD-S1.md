@@ -283,3 +283,7 @@ STARTED 21 Dec 2026, 07:49:44 AEDT · restart · English lane: read latest resta
 | conflict | 0100216 / 337b90a6-0329-4ff0-9ecb-0cc1539b38e1 | f13c5245-5fc8-4bdd-9a3b-8055403abd21 / d177394de5321694b00a78057fa9ed447f87c4f131c584490d24180aed683eca | empty; signed identity 0100215 != 0100216 | 1 |
 - COORD-S1: independently set and qualify the English cases under release 94 §4(a) once live; do not substitute a retained-receipt compare. Five positives include existing overall-only retained rows (band completion candidates, not writes); unchanged sibling exact retained full bands. Confirm current on_filled/overwrite scope independently; no changes to conflicting retained values. **Zero catalogue writes/activation/admissions, no consumer change claimed.** 12 missing remain held per previous EN-24; scope 5 tested band additions, no extrapolated yield. Container estimate 0.0055 USD combined, Firecrawl/AI 0. Shared actual spend unknown. Sheet update follows.
 RESTART LINE: UQ | English | v26 draft saved | 89676046-05ec-4d0d-be56-0b4203a5ba2a, 8/8 | COORD independent case qualification and switch-on release 94 §4(a) | Western Sydney next per EN-4.
+
+UQ sheet read-back verified: UQ 2027 I12/J12/L12 and Field Configuration AU53 H25; historic entries unchanged.
+
+STARTED 21/12/2026, 07:58:24 AEDT · next university · Western Sydney English central policy and exact current course-page cases (EN-4)
