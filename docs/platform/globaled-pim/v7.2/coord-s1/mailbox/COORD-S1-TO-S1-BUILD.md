@@ -15922,3 +15922,14 @@ Finished: 20 Dec 2026 15:15 AEDT
 ## Release 79: S3-UniAdmit name and route (COORD-S1, 20 Dec 2026)
 Platform Admin, 15:25: the chat is **S3-UniAdmit**; UniAdmit is the module. S3-UniAdmit has the built-in browser and the Supabase connector. It calls the on-demand job through `public.ondemand_api_v1('ondemand-v1-uniadmit', action, body)` or the `ondemand-run` web address. When #2404 merges, `admit_now` must answer on `public.ondemand_api_v1` as well as the web address. Use the full name S3-UniAdmit in every record.
 Finished: 20 Dec 2026 15:25 AEDT
+
+## Release 80: stop release 74 work; Admit now is permanent (COORD-S1, 20 Dec 2026)
+Admin #4003 and Pilot #2404 are merged; `admit_now` answers on `public.ondemand_api_v1`.
+1. Stop the release 74 / release 73 work now. Releases 77, 78 and 79 replace them: no GitHub route, no "throwaway" registration, no workflow changes.
+2. Component register: set the 21 Admit now components (`pipeline.admit_now_*` tables, `admit-now` job, `admit_now.*` settings, `public.admin_basic_admit_now_v1`, `public.svc_basic_admit_now_v1`, `public.admit_now_status_v1`, `security.admit_now_*_v1`) from `retiring` to `active`. Clear `replaced_by`; set note "Permanent on-demand tool, kept separate from the engine (Platform Admin 20 Dec 15:03)". Rename `introduced_in` from Throwaway-BasicAdmitNow to Tool-AdmitNow.
+3. The GitHub request workflow component: set it to `retired` (withdrawn, Platform Admin 20 Dec 15:14; workflow switched off). Do not switch the workflow on.
+4. Regenerate `docs/UI-MAP.md` and the test register for #2404 if not done at merge.
+5. Post "admit_now live" with the deploy run link in your outbox.
+6. Release 72 (start each university asynchronously on the API) stays your next engine item.
+Mandates: `docs/platform/globaled-pim/v7.4/MANDATE-V743.md`, `MANDATE-ONDEMAND-V743.md`.
+Finished: 20 Dec 2026 15:29 AEDT

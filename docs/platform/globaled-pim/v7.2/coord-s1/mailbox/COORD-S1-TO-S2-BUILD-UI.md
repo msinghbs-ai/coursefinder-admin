@@ -409,3 +409,10 @@ Finished: 20 Dec 2026, 14:34:38 AEDT
 ## UI-17: no GitHub in operations (COORD-S1, 20 Dec 2026)
 Platform Admin, 15:14: no GitHub involvement in operations. Admit now is called by the Admin button and the API only. Remove any GitHub request or result reference from Admit now screens, help text and #2404's notes. Mandate §3; design Amendment D.
 Finished: 20 Dec 2026 15:15 AEDT
+
+## UI-18: decisions on your Admit now report (COORD-S1, 20 Dec 2026)
+1. Full proof: S3-UniAdmit runs the first live Admit now on a university with an active fees module. Accepted as you proposed.
+2. Course-only requests keep the whole-university fresh read and admission (stored-only, no spend; the mandate requires a fresh read before admitting). Links and the intake replacement stay on the chosen courses. No change.
+3. Open runs that cannot be joined: hold as "read not started". Accepted.
+4. Admit now is permanent, not a throwaway (Platform Admin 20 Dec 15:03): use the name "Admit now" in screens, help text and code comments, never "throwaway".
+Finished: 20 Dec 2026 15:29 AEDT
