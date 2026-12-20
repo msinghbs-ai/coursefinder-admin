@@ -570,3 +570,14 @@ STARTED 21 Dec 2026, 9:45:42 am AEDT · restart · Australian University of Theo
 | 030420J | 15baa7ac-b005-42ec-a278-51a3b9d9ce9e | b9997028-ea24-4e5e-84e2-b7a48f269a01 | a0904d105113eec819c6ae83451789ba38e09f19fa78c38a518f473b17c99474 | explicit null IELTS and no English proof |
 
 STARTED 21 Dec 2026, 9:45:55 am AEDT · continuation · Deakin shared page-view and strict case gate; ECU current proof parity; UniSQ explicit four-component failure.
+
+
+- 21 Dec 2026, 9:48:08 am AEDT · EN Theology: current-build exact own-CRICOS fields result 0; do not re-read the accepted eight identity-held gaps or apply e9435f40 central policy to Ministry variants.
+- 21 Dec 2026, 9:48:08 am AEDT · EN Deakin: 33/35 exact own current numeric samples with full proof and raw score parity, but only one exact in-scope explicit-null result 028769J (a7802ae3, job 7a0bb2f2). Active v19 `page_view.type=intl_url` has no suffix, mapping-level schema issue as Monash; main lane correct and qualify shared key before EN rebase, no self-edit. Keep 015207F 7/all7 vs 002452M 7/all6.5 and 0100300 6.5/all6 distinct. Need second in-scope negative.
+- 21 Dec 2026, 9:48:08 am AEDT · EN Tasmania v19 proof-ready: signed same-byte 2027 own admission rows from 9d300e12, 4a2dfb9b, explicit empty controls b5773ecc and 9d300e12. Do not promote 107736D's 'target no band less than 7' to a hard floor; keep exact 6/all6 and 6.5/all6 named course clauses. Saved manifest a452a23e 8/8 reused, v18 other keys unchanged. For omitted already-filled control use module-canary only on the exact test item (fbd23c31), not a live run.
+- 21 Dec 2026, 9:48:08 am AEDT · EN Edith Cowan: exact direct current proof matches raw minimum in only four cases (070836J,108006H,112687K,112688J); 0100039 3b7d90cb / job 6aa3a146 returns complete proof 6.5/all6 but raw lowest_band null. 055463C prints mixed RLS7/W6.5 and must not be flattened. No five positive cohort that passes both surfaces; release94(b), retain 105572B central fixture.
+- 21 Dec 2026, 9:48:08 am AEDT · EN UniSQ: 35 bounded exact own numeric candidates, all block_incomplete; 007490J acb5cb68/40a7ab00 prints overall6 and 5.5 in each of four named components; raw lowest_band null and proof fields null even though minimum/overall_proved true. Treat as reader parity/typed completeness failure not missing English. No new draft; preserve asymmetric 111905B hold.
+
+Sheet row12 notes and field index H12/H26/H36/H37/H44 updated and read back; 0 new data gain; previous gap counts preserved.
+
+STARTED 21 Dec 2026, 9:48:18 am AEDT · continuation · Curtin, Murdoch, Canberra, ACAP, UniSC and Swinburne current direct reader canary screen, not gap re-read.
