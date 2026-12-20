@@ -175,3 +175,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:05:32 AEDT · EN-26 Newcastle: Mobility eligibility distinguishes undergraduate and postgraduate scores; shared URLs and summer program codes without level-specific binding do not select those minima. Bridging completion equivalence is not a minimum to enter the bridging course.
 
 - 21 Dec 2026, 07:05:13 AEDT · CQU · intakes · all ten FC-9 `AWAITING_OFFICIAL_CALENDAR` rows already have exact starts from approved proposal `f140ce8c-abbf-46bd-a964-2dea37232990`, and all eight affected courses already retain active 2027 intake rows; every candidate is held for a null application deadline · do not draft a successor calendar for a deadline-only gap or count duplicate candidate rows as intake coverage loss.
+
+- 21 Dec 2026, 07:06:44 AEDT · EN-27 Charles Darwin: A 2027 course page can still expose a domestic view; mobility explicitly depends on courses undertaken, so fixed undergraduate/postgraduate policy cannot be assigned to all exchange registrations.
