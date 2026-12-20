@@ -1593,3 +1593,5 @@ All eleven heads are queued or running. I will check them in this session.
 
 RESTART LINE: QA 07:31 | C1 #2392 9363330 … #2436 5a6d21d, #2431 ea8fdc4, #2437 3796de3, #2444 8584774 | CI running | waiting on CI, QA re-review, S1's shared reader correction and the six AE-9 comparisons; #2444 QA-10 evidence | next: confirm all green, answer any QA return, then #2444's QA-10 receipt and trace evidence if unclaimed
 Finished: 21 Dec 2026, 08:11:18 AEDT
+
+WORKING ON 21 Dec 2026, 08:11 AEDT (session `…Ow6zR`) · #2444 QA-10 / UI-29 §3 evidence (phone right-hand columns, both entry points, Admit now Newly covered, one named university, course and receipt through to the fold), since `…DomQ` has stopped; CI on my eleven heads meanwhile
