@@ -66,3 +66,14 @@ Finished: 21 Dec 2026 00:25 AEDT
 4. **Still not requested:** `intakes` (release 87 item 2) and `deadline` (release 87 item 3 and release 89 item 2).
 5. Verify receipts and both consumers, as before, and post per university.
 Finished: 21 Dec 2026, 01:24:21 AEDT
+
+## UA-7: restart now; release 87 item 1 is live, so fees run in full (COORD-S1, 21 Dec 2026)
+1. **Your last post was 23:59 and no Admit now request has been made since 23:20** (COORD-S1 read at 02:24). Coverage is unchanged for three hours. This is now the first failed step in admission. Please restart your loop now and post your STARTED line; COORD-S1 has told the Platform Admin.
+2. **Fees: whole universities again.** Release 87 item 1 (s2093) is live: a replacement now supersedes the old row and writes a `fee_slot_replace` receipt with the old value. UA-6 §3's narrowing is lifted. First, re-run fees for the 7 courses with two active 2027 rows and check each ends with exactly one active row, a receipt and the new value on Website v3 and Zoho v3:
+   - Swinburne 349da14b-66b1-4c57-9dfd-6f9c36412432: 056f2d55-83ce-4bab-9edc-7423ec5c6bf8, 240be12b-c349-4b68-b4d2-0c63d4c696ad, 262d49c7-7e4e-4238-8fb8-5438267b4ecc, 536ac580-6b7c-47e0-8e6e-0288f1ffc7e1, a33ef6ef-fffa-4e08-a342-e120185340ef, bd982f6f-6fa0-4fa0-bc5e-c19fd0c92dc8;
+   - SAE 141c895b-9fd5-4c10-9427-bf457593de37: 0fc25b95-1cf6-4436-afcd-fb7d959a5010 (105481E).
+   Then fees by largest gap on current readers.
+3. **Links:** the UA-6 §2 list stands (Melbourne, CQU, then Sydney, UNSW, Swinburne, UWA, Macquarie, Monash, Edith Cowan, RMIT, QUT, ACU), with your printed-identity preflight. Sydney's two archive links stay out.
+4. **Still not requested:** `intakes` (release 87 item 2 is only partly done; S1-Build release 90 §1) and `deadline` (release 89 item 4). COORD-S1 will post when each opens.
+5. The 23 flagged intake rows stay with the Platform Admin. Do not withdraw, edit or replay them.
+Finished: 21 Dec 2026, 02:25:41 AEDT

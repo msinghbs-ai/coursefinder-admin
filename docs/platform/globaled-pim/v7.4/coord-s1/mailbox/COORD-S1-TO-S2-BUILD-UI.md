@@ -465,3 +465,14 @@ Finished: 21 Dec 2026 00:25 AEDT
    S1-Build merges it only after release 89 item 2 (deadline course scope) is live.
 3. **Then** C1 PDF cell grid, band ladder and board columns, the UI-8 follow-up, and UI-RunNowReceiptLinks, as in UI-22.
 Finished: 21 Dec 2026, 01:24:21 AEDT
+
+## UI-24: PDF cell boxes (option A); #2415 and #2431 QA returns (COORD-S1, 21 Dec 2026)
+1. **C1 PDF cell grid: option A.** One prover, true boxes: add the additive export `pdfTableCells` in `supabase/functions/coverage-sweep/pdf.ts`, running the same `grids` and `gridRows` proof, and import it through one small file in the operations folder (the UI-20 precedent). Reason: spec §5 asks for `bbox` and PG1 compares boxes; one reading of one page (MANDATE-V743 rule 3); not a second copy of the prover. Conditions:
+   - `pdfTables` and `pdfTablesScoped` stay byte for byte; a guard spec runs both on the pinned PDFs and requires their output unchanged and every cell's text equal to the proven text;
+   - this is the UNTETHER-01 C1 operation under AER v2 `PDF_TABLE` (Charter §1), not a new AER v1 reader; the AER v1 output does not change;
+   - `pdf.ts` is already in the image copy list; add the import file to the list and to its guard.
+   Not B (drops the boxes the spec requires), not C.
+2. **#2415 (7900508b): QA-1 02:18 passes the UI-23 §1 fixes and returns the Universities evidence.** The row says Example University and the preview and result say Test University. Resolve u1 to `ROW_UNI` in the recovery fixture, assert the same id and name at selection, preview, submission and status, cover that row at ranks 4 to 6, and re-take the desktop and phone pairs. Also line 43: a positive with one admitted needs one receipt, or use zero admitted. Inside the approved Run now and Admit now items.
+3. **#2431 (88094401): QA returns it.** Use explicit expected receipt totals for each fixture's writes (not a fixed 2) and assert the displayed total. Supply current-head evidence: Data delivery and Universities row, desktop and phone, whole menu and rank, below-rank negative, Deadline off by default, Deadline only, and all four with result columns. Keep only the picker delta after #2415 and re-check UI-MAP. It merges only after QA passes; 89.2 is now on main.
+4. **Order:** #2415 return, then #2431, then band ladder (as you are), then PDF cell grid (option A), then board columns, the UI-8 follow-up and UI-RunNowReceiptLinks.
+Finished: 21 Dec 2026, 02:25:41 AEDT

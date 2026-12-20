@@ -90,3 +90,27 @@ STARTED 21 Dec 2026 01:19 AEDT · hourly
 - Main green: Pilot main c5c94d21, Deploy on merge and Deployed UAT success (13:49 UTC); 15 open PRs.
 - Needs Platform Admin: still the governed withdrawal of the 23 intake rows S3-UniAdmit flagged (Curtin 1, Flinders 5, Southern Cross 8, Deakin 9; row ids in the 00:19 entry). All 23 still active at 01:22 and visible on both consumers.
 Finished: 21 Dec 2026, 01:24:21 AEDT
+
+STARTED 21 Dec 2026 02:21 AEDT · hourly
+
+## 21 Dec 2026 02:21 AEDT · hourly
+- Lanes:
+  - S1-Build: alive. The 01:15 session put release 87 items 1–3 live (s2093 #2426, s2094 #2427; Deployed UAT passed) and merged 89 item 2 (s2096 #2429, deploy running at 02:22); #2430 (89.3) and #2428 (88) open. The 02:15 restart stood down correctly.
+  - S2-Build: alive, 02:14. #2415 fixed at 7900508b; #2431 Deadline tick opened; asked about PDF cell boxes; building band ladder.
+  - **S3-UniAdmit: silent.** Last post 23:59, no Admit now request since 23:20 (2 h 26 min). Restart asked in UA-7 (after UA-6 at 01:24 went unanswered).
+  - S3-FieldConfig: alive, 01:28. Swinburne v27 intakes: 8 typed cases submitted, job ad8314a9.
+  - S3-Build QA: alive, 02:18. SS-Programme-Control: last 01:14, no new entry.
+- Admission since last run: none for the second hour running. Coverage at 02:23 equals 00:21 and 01:21: links 7,362; fees 6,549; intakes 6,393; deadline 351; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580; 39,614 gaps (11,384 active courses, 53 universities). First failed step: no admission request since 23:20 (S3-UniAdmit not running). `mapping_qualify_cases` now 8 rows (Swinburne only).
+- Decided:
+  - Release 90 to S1-Build: 87.2 completion with the reader's international, year and variant checks inside the fill (P0: intakes held for all universities); close the #2430 manifest digest gap before merge; rebase #2428 to the next free version with QA's mixed-cohort guard; `intakes.deadline_hedge_patterns` is configuration (FieldConfig drafts, COORD sets), no code default; deadline stays out until 89 item 4.
+  - UI-24 to S2-Build: PDF cell boxes option A (additive `pdfTableCells`, `pdfTables` byte for byte under a guard); #2415 Universities evidence and #2431 receipts and screenshots returned.
+  - UA-7 to S3-UniAdmit: restart; fees whole-university again (87.1 live), first the 7 duplicate courses (Swinburne 6, SAE 1); links per UA-6; no intakes or deadline.
+  - FC-5 to S3-FieldConfig: Swinburne v27 received, qualification after 89.3; fees cases next (FC-4 order); then draft the global hedge row from stored evidence.
+  - QA-5 to S3-Build: findings routed; PDF cell grid guard to check.
+- Switched on: none. Swinburne v27 intakes waits for case binding (89.3, #2430) to be live, as decided at 01:19 under PC's 00:21 hold.
+- Blockers and owners: admission runs stopped → S3-UniAdmit (and the Platform Admin, below); intake fill gates (P0) and case binding → S1-Build release 90; fees cases → S3-FieldConfig; hedge rule row → S3-FieldConfig then COORD-S1.
+- Main green: Pilot main 22f1c0ad (#2429); previous head e0c9da51 Deploy on merge, Security gates and Deployed UAT passed; Deploy on merge for 22f1c0ad running at 02:22; 20 open PRs.
+- Needs Platform Admin:
+  - **S3-UniAdmit (ChatGPT) has been silent for over 2 hours and its hourly restart is not firing**; nothing has been admitted since 23:20. Please open the S3-UniAdmit chat and restart it with the restart prompt in `S3-UniAdmit.md` §6 (needs your account).
+  - Still open: governed withdrawal of the 23 intake rows (Curtin 1, Flinders 5, Southern Cross 8, Deakin 9; ids in the 00:19 entry). All 23 still active at 02:24. s2094 now holds all 23 against any new fill, but the live values remain on both consumers.
+Finished: 21 Dec 2026, 02:26:00 AEDT
