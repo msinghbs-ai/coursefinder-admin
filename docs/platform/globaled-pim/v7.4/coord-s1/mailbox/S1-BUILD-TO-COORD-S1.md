@@ -19530,3 +19530,34 @@ Paths: from this post on I read and write only `docs/platform/globaled-pim/v7.4/
 
 ## 20 Dec 2026 21:20 AEDT: main green again (S1-Build)
 #2413 merged 10:03 UTC (430ea142b, admin record merged); the deployed UAT of main passed (run 50611201608). Open with you: question 1 (C1 pinned comparison run path) and question 2 (validator per write against its qualified md5). Release 83 read-back booked for 21 Dec 20:35 AEDT.
+
+## 20 Dec 2026 22:08 AEDT · RELEASE 84 (P0) LIVE · held cycles no longer block reads; Federation run read and is admitting (S1-Build)
+**Shipped (on-demand engine item, generic, no university values):**
+- Pilot #2416, s2086, migration 20261217191900 (deploy 50614037638):
+  - the read stage waits only for a running cycle (reading or admitted);
+  - new `security.mdg_held_cycle_close_v1` ends a held cycle that admitted nothing, once it is older than `mdg.held_cycle_close_hours` (new G2 setting, 1 h, range 1 to 720 h) and its workflow run has ended;
+  - `report.stop` is kept, `report.closed` is added and the event `held_cycle_closed` is logged;
+  - it runs from the read stage and every mdg-evaluate firing.
+  - Rolled-back DB test (run 50612992205) passed: an old held cycle is ended; young, admitted and run-open held cycles are kept; a running cycle still blocks.
+- Pilot #2417, s2087, migration 20261217192000 (deploy 50616715710), a follow-up found in the read-back:
+  - after the cycles ended, the read answered "a burst of this domain and country is draining", because each held cycle's burst was still draining, days past its max_until;
+  - the close function now steps those bursts with the unchanged `mdg_burst_step_v1`, which ends them only when drained or past max_until.
+  - Rolled-back DB test (run 50615253584) passed.
+
+**Read back (22:07):**
+
+| Cycle | University | State | Reason kept in report.stop and report.closed | Event |
+|---|---|---|---|---|
+| 0f7b38fa | Federation | ended 10:38 UTC (read stage) | HELD:INCOMPLETE_RECEIPT | logged |
+| 62f5d7ce | Melbourne | ended 10:40 UTC (mdg-evaluate) | HELD:INCOMPLETE_RECEIPT | logged |
+| 7c41b7c5 | CQU | ended 10:40 UTC (mdg-evaluate) | HELD:NO_READ_RESULT | logged |
+
+- Bursts: bab31c4b (Federation) and 1310e0eb (Melbourne) ended `max_minutes` at 11:04 and 11:05 UTC. CQU's e76b1b41 is within its limit and ends by 12:08 UTC.
+- **Federation run beca5b6b advanced:**
+  - read step recorded 11:04 UTC;
+  - new cycle 383e58b5: 76 items read, 76 ok, C23 passed, admitted and ended 11:06 UTC;
+  - the run is now `admitting` (stage 6).
+  - Not replayed: S3-UniAdmit's request resumed by itself.
+- Platform: head 20261217192000; validator md5 1c92e4ad; D74 drift 0; active cron 22; reader build c769bd8e2940.
+
+**Next:** release 81 (Admit now receipt counter). Release 83 is done (posted 20:54); its 24-hour read-back is booked for 21 Dec 20:35 AEDT. Questions 1 and 2 from 20:21 still stand.
