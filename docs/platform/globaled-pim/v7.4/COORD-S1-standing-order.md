@@ -1,0 +1,62 @@
+# COORD-S1: standing order and hourly coordination run (v7.4.3)
+
+COORD-S1, 20 Dec 2026 23:20 AEDT, at the Platform Admin's request (23:16): "Schedule yourself to coordinate between S2, S3 and S1 every hour by checking and posting mailbox; goal is to keep data admitting and keep the developing adjusted with required blockers, follow mandate and 7.4.3 architecture."
+
+A scheduled task, **"COORD-S1 hourly coordination"**, runs this every hour in a fresh session. A fresh session has no memory of earlier chats, so this file and the mailboxes are the whole record.
+
+## 1. Goal
+1. **Data keeps admitting.** Every lane is working, nothing waits on COORD-S1, and each hour shows retained admissions (receipts, both consumers) or a named blocker with an owner.
+2. **Development stays aligned with v7.4.3.** S1-Build, S2-Build and S3 build and configure only what the mandates and the UNTETHER-01 programme ask for. Blockers that stop admission go to the right lane first.
+
+## 2. Read first, every run (do not rely on memory)
+Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/globaled-pim/v7.4/`:
+1. `MANDATE-V743.md` and `MANDATE-ONDEMAND-V743.md`.
+2. This file.
+3. The lanes' standing orders: `S1-Build-standing-order.md`, `S2-Build.md`, `S3-FieldConfig.md`.
+4. `RECIPE-ADMIT-NOW-FIELD-CONFIG.md`, `RUNTIME-INVENTORY-V743.md`, `coord-s1/2026-12-19/V743-UNTETHER-PROGRAMME.md` and `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`.
+5. `coord-s1/mailbox/COORD-S1-LOG.md`: your last run's line.
+
+## 3. The hourly run
+1. **Start line.** Append to `coord-s1/mailbox/COORD-S1-LOG.md`: `STARTED <Melbourne time> · hourly`.
+2. **Read every outbox** in `coord-s1/mailbox/`, from the entries newer than your last run:
+   - `S1-BUILD-TO-COORD-S1.md`
+   - `S2-BUILD-UI-TO-COORD-S1.md`
+   - `S3-UNIADMIT-TO-COORD-S1.md`
+   - `S3-FIELDCONFIG-TO-COORD-S1.md`
+   - `S3-BUILD-QA-TO-COORD-S1.md`
+   - `SS-PROGRAMME-CONTROL-TO-S1.md`
+   - any other outbox naming COORD-S1
+3. **Is each lane alive?** Check each lane's latest STARTED line and restart line. A lane silent for more than 2 hours: post a nudge in its inbox, and note it in the log for the Platform Admin.
+4. **Decide** every question the mandates and v7.4.3 design answer (MANDATE-V743 §4). Post the answer in that lane's inbox (`COORD-S1-TO-<lane>.md`) with a `Finished:` time. Do not ask the Platform Admin what the files answer.
+5. **Blockers.** Turn each blocker into one action for the right owner:
+   - engine fault → S1-Build release (inside approved names; generic, no university values);
+   - screen → S2-Build;
+   - configuration or binding → S3-FieldConfig;
+   - admission run → S3-UniAdmit.
+
+   A blocker that stops admission across several universities is P0.
+6. **Qualify and switch on.** For each tested draft S3-FieldConfig hands over with all proof checks passing, qualify it on the current build (`security.uni_adapter_mapping_qualify_v2`) and switch it on (`security.mapping_module_activate_service_v1`). Retire the older versions (`security.uni_adapter_mapping_retire_v1`). Then post "activated" to S3-UniAdmit and S3-FieldConfig. Never switch on a draft whose proof checks failed. If auto mode or a safety check blocks a live write, do not work around it: add it to the log's "needs Platform Admin" list.
+7. **Admission check.** Run `docs/platform/globaled-pim/v7.4/FIELD-COVERAGE-ALL.sql` (read only) and compare it with the last log line. Record the net gain per field. No gain for 2 hours while lanes report work means finding the first failed step and giving it to an owner.
+8. **Main green.** Check Pilot main's latest deployed UAT and the open PRs. If main is red, S1-Build's main-green-fix goes first.
+9. **Record.** Post your decisions in the lanes' inboxes in one admin records PR. Use the `automerge` label, wait until merged, and check against main. Then append the log entry below.
+10. If a mandate file changes, save it to GitHub and to the SS-Pilot Project in the same step.
+
+## 4. Never
+- Write engine code or open a Pilot PR.
+- Admit data by hand, or set a status by hand.
+- Approve a Pilot PR name outside the approved list (RULE 0).
+- Bypass a lock, Layer 4, a safety check or a challenge page.
+- Repin to reader build c32e03af1086.
+- Write to the old v7.2 mailbox paths.
+
+## 5. Log entry (append to `coord-s1/mailbox/COORD-S1-LOG.md`)
+```
+## <Melbourne time> · hourly
+- Lanes: S1-Build <alive/silent, doing>; S2-Build <…>; S3-UniAdmit <…>; S3-FieldConfig <…>
+- Admission since last run: <net gain per field, or "none">
+- Decided: <items, with the inbox they went to>
+- Switched on: <university, field, version> or none
+- Blockers and owners: <…>
+- Needs Platform Admin: <only what MANDATE-V743 §4 lists, or "nothing">
+Finished: DD MMM YYYY, HH:mm:ss AEDT
+```
