@@ -2671,3 +2671,22 @@ HANDED-ON 21 Dec 2026, 10:33:30 AEDT · The University of Queensland · next: Ge
 Register update verified on Field Configuration AU53 and Monash, UTS, UQ, Torrens, Bond, CQU, UNSW, Curtin, Federation, Adelaide, ACAP and Flinders 2027. Curtin rows 606–608 and ten course actions retain the 19 Dec international evidence. UNSW row 1087 records dual proof. Links to private registers omitted.
 
 BLOCKER · Torrens University Australia · links · 7 class 2 · layer4 · 2d5d0f31, 05f65e0a, 8bcc9ec4, e3d09a31, 2235c988, bfcb4e66 · Layer 4 · verify course-specific roles, edition and identity before release. Diploma, country, shared and wrong-code pages must not be written on the strength of the class flag.
+
+
+### P0 · 21 Dec 2026, 10:36:53 AEDT · Torrens 03389E · nine active starts lack international course proof
+
+BLOCKER · Torrens University Australia · intakes · 3 courses / 9 active rows · engine · 53665177-8d96-4134-9cef-abaa645db42c · COORD → S2-Build · verify audience and CRICOS guard, review existing rows through governed incident route before any replay
+
+Read the actual retained source bytes. Counselling 102917F and 102918E print Student Domestic only beside the start block. Herbal medicine 121236G prints 099641D instead, with no 121236G. The dates themselves occur on those pages. Applicability fails. Do not treat as proven international starts. Check Website/Zoho exposure independently. No withdrawal, replacement, activation or replay by this lane.
+
+| CRICOS | 2027 start | Active intake id | Retained source |
+|---|---|---|---|
+|102917F|2027-02-15|87c99317-c865-49b3-9a11-a67710e022c4|5ad9c3be-4638-45f1-a439-76b2d2bc8106|
+|102917F|2027-05-31|6bede3cc-58d9-4df3-84dc-be24f14b572d|5ad9c3be-4638-45f1-a439-76b2d2bc8106|
+|102917F|2027-09-13|180b2027-5463-483b-b6d2-4f22abea2724|5ad9c3be-4638-45f1-a439-76b2d2bc8106|
+|102918E|2027-02-15|3594a637-276b-491d-b037-1533336ea750|b1bb68df-c7b4-4b71-bd9e-2ab66854f31f|
+|102918E|2027-05-31|f87e91ef-eb1b-4e32-9738-d2f647640efd|b1bb68df-c7b4-4b71-bd9e-2ab66854f31f|
+|102918E|2027-09-13|8e76ab10-6eca-454e-9adb-2d88aba484ba|b1bb68df-c7b4-4b71-bd9e-2ab66854f31f|
+|121236G|2027-02-15|9f62762f-1d89-4341-a18d-0b99d8a9acfd|8b21166b-9273-44ed-827d-22c21049f8e7|
+|121236G|2027-05-31|5a92052e-2cc9-46f9-8d4f-a8cbfa154634|8b21166b-9273-44ed-827d-22c21049f8e7|
+|121236G|2027-09-13|2d21b68c-8c5e-4449-b963-408f9739db06|8b21166b-9273-44ed-827d-22c21049f8e7|
