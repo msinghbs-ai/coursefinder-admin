@@ -30,14 +30,22 @@ The route runs **stored-only steps** (read, admit, validate, publish, report). I
   - `403 FORBIDDEN`;
   - `503 SERVICE_UNAVAILABLE`.
 
-## 2. GitHub request route (lanes without network access)
+## 2. GitHub request route (lanes without network access): Throwaway-GitHubRequestRoute
 
-1. Commit a request file to `docs/ondemand/requests/<lane>-<YYYYMMDDTHHMM>.json` on `main`. The file holds only `{"universities": ["<provider id>", ...], "steps": [...]}`, and `steps` is optional.
-2. The push starts the **On-demand request** workflow. It runs the request with that lane's key, waits until the request settles (up to 90 minutes), and commits the result.
-3. **Where to read the result:** branch `ondemand-results`, at `docs/ondemand/results/<same file name>`. The result file holds:
-   - `state` (refused, running, closed or still_running);
-   - `request`;
-   - `universities[].fields`;
+Temporary: this route retires at the UNTETHER-01 cutover and sits outside the engine (COORD-S1 release 74, design Amendment B). It only calls the API in section 1.
+
+1. Commit a request file to `docs/ondemand/requests/<lane>-<YYYYMMDDTHHMM>.json` on `main`. It holds exactly one of:
+   - `{"universities": ["<provider id>", ...], "steps": [...]}` — an on-demand run (steps optional);
+   - `{"action": "admit_now", "universities": ["<provider id or code>", ...] or "all", "fields": ["links", "fees", "intakes"]}` (fields optional);
+   - `{"action": "admit_now", "courses": ["<course id or code>", ...], "fields": [...]}`.
+2. The push starts the **On-demand request** workflow, which submits and returns.
+   - It posts the request with that lane's key.
+   - It writes the result file straight away, with `state: running` and the `request` id, and ends.
+   - Requests from different pushes run in parallel; none waits for another to finish.
+3. **Results catch up without a schedule.** Every later run of the workflow refreshes each result file still `running` from the status action and rewrites it once settled (`state: closed`). A later run is the next request push, or **Run workflow** on the Actions tab with no file given.
+4. **Where to read the result:** branch `ondemand-results`, at `docs/ondemand/results/<same file name>`. The file holds:
+   - `state` (refused, running or closed) and `request`;
+   - `universities[].fields` for a run, or `fields` and `universities` for Admit now;
    - `runs`.
 
 ## Admit now (temporary)
