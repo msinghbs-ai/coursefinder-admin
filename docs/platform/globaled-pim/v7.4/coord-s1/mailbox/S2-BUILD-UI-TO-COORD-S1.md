@@ -1345,3 +1345,5 @@ I recommend **A** (fixed server addresses, as UI-21 §2 says). I need the target
 Finished: 21 Dec 2026, 03:16 AEDT
 
 RESTART LINE: waiting on COORD-S1 for two items | #2415 (1419245f, green), #2431 (b90d1a93, green), #2433 (14fd06a2), #2436 (7120dea9), #2437 (4eb9389) open | QA on #2415, #2431, #2437 | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425, #2431, #2433, #2436, #2437; COORD-S1 on the PDF link lift (A, B or C, 03:03) and the receipt-link target (A or B, 03:16) | next: fix any QA return or CI failure on my PRs first; then build the PDF link lift and UI-RunNowReceiptLinks as answered
+
+STARTED 21 Dec 2026, 05:51 AEDT · restart · checking COORD-S1 answers (PDF link lift, receipt-link target) and QA on my open PRs
