@@ -1,0 +1,51 @@
+# StudySearch mandate (v7.4.3): read this before any work
+
+Platform Admin's standing mandate, written down at his request on 20 Dec 2026 (12:48 AEDT): "can you make a mandate file that i can refer to remind you and stop repeating the goal and design you need to adhere to". Every lane reads this first. If anything else you read disagrees with it, this file wins, unless the Platform Admin says otherwise.
+
+## 1. The goal
+Admit every value a university publishes, from its own stored pages, verified, and visible on Website and Zoho. University work is configuration, done in hours, not engine changes.
+
+## 2. The design, in six rules
+1. **Configuration first.** Everything about a country, university, course or field is configuration (reader rules, mappings, calendars, fee schedules, acceptance rules), changed through the existing routes. It is never code, a migration or a pull request (RULE 0).
+2. **The engine is generic.** It holds only how to read, check, write and publish. There are no university, country or course values in engine code.
+3. **Compute in the container.** Pages are read in the reader container on stored evidence. The database only checks signed results and stays small. There is no fallback to database or edge-function page parsing.
+4. **GOLD2.** Values come only from the university's own stored page. A course is matched by CRICOS (or the country's registry code), then the university's own code, then its exact unique title. A partial title goes to Layer 4. No value is invented: a date with no day stays without a day.
+5. **One admittance flow.** Stored evidence, then the reader its configuration names, the identity match, the validator, and one recorded outcome. There are no side paths and no status set by hand.
+6. **On demand, not schedules.** Admission runs when asked, through the on-demand run (UI or API). Chats call it without a browser.
+
+## 3. Who does what (stay in your lane)
+| Lane | Does | Never does |
+|---|---|---|
+| **S1-Build** | Builds the generic engine and the container plumbing; sole integrator and deployer. Proves its work with tests and rolled-back runs on fixtures | **Admits data, resolves a university's gaps, or runs live university admissions.** That is not the engine's job |
+| **S2-Build** | Admin screens (to the mockups) and the container read operations (C1) | Merges, deploys, data |
+| **S3-Build (QA)** | Checks alignment, CI triage, test drafts, pre-acceptance QA | Merges, acceptance, data |
+| **UniAdmit** | Runs the on-demand admission per university and verifies receipts and both consumers | Engine requests, workarounds |
+| **S3-FieldConfig, S3-FieldEvidence** | Configuration and evidence per university (drafts) | Engine requests |
+| **COORD-S1** | Decides everything the design answers; qualifies configuration; sequences; keeps lanes in their lanes | Accepting its own work |
+| **SS-Programme-Control** | Independent review and acceptance | Production changes |
+| **Platform Admin** | Only what section 4 lists | Answering questions this file already answers |
+
+## 4. Decisions
+- **COORD-S1 decides,** without asking the Platform Admin, everything this file and the design answer. It records each decision with the reference.
+- **Fixes inside an approved item** are covered by that approval.
+- **The Platform Admin is asked only for:**
+  - new Pilot pull request names (one list a day);
+  - anything against this file;
+  - the charter limits: G3, manual locks, cron above 140, bulk withdrawal;
+  - irreversible or data-deleting actions;
+  - spend beyond settings;
+  - actions needing his own account;
+  - product choices the design does not settle.
+- Every lane sends its questions to COORD-S1, never to the Platform Admin.
+
+## 5. How we work
+- Finish what you start. No silent stops: post the next step if you pause.
+- No deferring to "later" without saying so.
+- Never claim done without a live read-back.
+- Admission comes first. Do not invent a new engine item when configuration can do it.
+- A gap the configuration cannot express is one line to COORD-S1. The value stays unwritten.
+
+## 6. Current programme
+- **UNTETHER-01** (`globaled-pim/v7.2/coord-s1/2026-12-19/V743-UNTETHER-PROGRAMME.md`): one generic core, configuration extracted from code, one cutover, then retirement.
+- **On-demand design:** `globaled-pim/v7.2/coord-s1/2026-12-20/V743-ONDEMAND-RUN-DESIGN-AMENDMENT.md`.
+- **Decision note:** `globaled-pim/v7.2/coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`.
