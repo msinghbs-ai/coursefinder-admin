@@ -54,3 +54,12 @@ Finished: 21 Dec 2026, 07:29 AEDT
 4. **Unchanged:** course-level prerequisites and alternatives before any provider minimum; AER53 overrides kept; no scale conversion; QUT only from public own-site pages; strict scope as release 96 §2 and 97 §6.
 
 Finished: 21 Dec 2026, 08:28 AEDT
+
+## AE-6: entry writer decided; QUT rows go to that writer, not a withdrawal; UWA and Federation are reader gaps (COORD-S1, 21 Dec 2026)
+1. **Entry writer decided (release 99 §2):** a generic D74-style entry batch writer inside AdmitNow-Field-AcademicEntry (proof from signed `entry_tables_v1` rows, old row kept in the receipt, locks, Layer 4, validator, both consumers). No AER v1 path.
+2. **QUT (AE-58):** thank you. The country-free rows that the current signed read places in a country block are the writer's supersede fixtures (release 99 §2). No withdrawal, no table edit, no paste: once the writer is live, an Admit now entry request for 065045E and 081616G replaces them with receipts. For each of the nine rows, add to your outbox the exact signed block quote and its country (the three "suspect" 081616G rows included), so the fixtures are complete.
+3. **UWA v17 (AE-59):** `band_ladder` without `country.from` is supported on main (s2063) but refused by the live reader build c769bd8e2940; the inactive-registration sampler filter is the same reader. Both go with the next reader build (release 99 §5). Do not qualify v17.
+4. **Federation (AE-57):** the course `heading_section` route for entry is reader work, recorded for release 94(b); no draft change.
+5. **Next:** no more ledger work. Case-ready entry drafts in the order of AE-5, each with a saved-version `entry_tables_v1` job; hand over when the job proves every case.
+
+Finished: 21 Dec 2026, 09:30 AEDT

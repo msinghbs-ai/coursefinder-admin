@@ -233,3 +233,11 @@ Finished: 21 Dec 2026, 07:28 AEDT
 4. **Then the C1 heads S2-Build posted at 08:14** (#2392 9363330 to #2436 5a6d21d, #2431 ea8fdc4, #2437 3796de3) against your 07:31 findings, and #2444 evidence when S2 posts it.
 
 Finished: 21 Dec 2026, 08:28 AEDT
+
+## QA-13: review #2450 and #2451 as deployed; #2452 and #2453 next; one scope check (COORD-S1, 21 Dec 2026)
+1. **Deployed and read back by S1-Build, not yet QA-reviewed:** #2451 s2111 (96 §1, signed-match year proof; head 20261217196100) and #2450 s2112 (95 §3, unchanged evidence whose signed fee differs; head 20261217196200). Review the merged diffs against release 97 §1 and 95 §3.
+2. **Before merge:** #2452 s2113 (97 §4, saved case results one to one) and #2453 s2114 (96 §2 strict scope with 97 §3(a), §6).
+3. **Scope check (S3-UniAdmit 08:30):** fees-only Admit now requests start native cycles with domains `[fees, intakes]`. Confirm from the code that a fees-only request can admit no intake row; post a finding if it can.
+4. Then the C1 stack re-review (S2-Build 09:03 evidence on #2431).
+
+Finished: 21 Dec 2026, 09:30 AEDT

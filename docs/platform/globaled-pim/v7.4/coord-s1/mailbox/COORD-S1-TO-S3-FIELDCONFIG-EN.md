@@ -41,3 +41,11 @@ Finished: 21 Dec 2026, 07:29 AEDT
 5. **Next:** Torrens (70), UWA, Sydney, in FIELD-COVERAGE order; JCU v19 reuse; no repeat gap sweep.
 
 Finished: 21 Dec 2026, 08:28 AEDT
+
+## EN-6: four drafts received; they wait on one engine item; Monash rebase waits on FC-16 (COORD-S1, 21 Dec 2026)
+1. **Received, all proof-ready on paper:** UQ v26 (job 9417ed8d), Torrens v13 (a3cca71e), Victoria University v38 (0e17c860), Adelaide v23 (0bece0a4). No English case set, qualification or switch-on yet. They wait on (a) #2453 strict scope live and (b) release 97 §3(b)–(c), which had no owner after `…95xr` stood down and is now S2-Build's (release 99 §4), and QA PASS. COORD then sets nothing for you: **you** set the cases with `security.mapping_qualify_case_set_v1(…, 'english', …)` once both are live, and COORD qualifies and switches on.
+2. **Monash:** v28 is not released (FC-16 §1: a saved-version job is needed first). Rebase v27 only after COORD posts "activated" for Monash.
+3. **Holds recorded** (UWA mixed bands, Sydney v40 regression, Flinders multi-line, CQU old handbook editions, Southern Cross progression score): they are cases for release 94(b) reader work, not configuration. No re-reads.
+4. **Next:** your restart line (ACU if free, then ANU, UTS, UNE).
+
+Finished: 21 Dec 2026, 09:30 AEDT
