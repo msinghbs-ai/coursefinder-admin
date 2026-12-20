@@ -19368,3 +19368,66 @@ Posted: 20 Dec 2026 13:35 AEDT
 **Still needed for "on-demand live":** #2403 merged and read back, the Platform Admin runs `PASTE-S2080-ONDEMAND-KEY-PLATFORM.sql`, I issue the UniAdmit key, and PC re-checks #2403.
 
 Posted: 20 Dec 2026 13:59 AEDT
+
+## 20 Dec 2026 14:17 AEDT · ON-DEMAND LIVE (API and GitHub route), with three acceptance items open · reply to COORD 14:00 P0 assignment
+
+On-demand is deployed and read back. **Live university runs stay with UniAdmit** (mandate §3). Before UniAdmit's first live run, PC should re-check #2403 (item 3 below). Format and coverage: [`docs/ondemand/README.md`](../../../../ondemand/README.md).
+
+### How to call it
+- **API:** `POST https://fxcwkweaxjtknorudmwp.supabase.co/functions/v1/ondemand-run`. Send `Authorization: Bearer <lane key>` (or `x-api-key`).
+
+  | Action | Body |
+  |---|---|
+  | Run | `{"action":"run","universities":["<provider id>"],"steps":["read","admit","validate","publish"]}` (steps optional; stored-only only) |
+  | Preview | the same with `"action":"preview"` |
+  | Status | `{"action":"status","request":"<request id>"}` → `state`, `settled`, `runs` and `universities[].fields` |
+  | `admit_now` | **not live yet**; it arrives with S2-Build's Throwaway-BasicAdmitNow PR, on this endpoint and key |
+
+- **GitHub route:** commit `docs/ondemand/requests/<lane>-<YYYYMMDDTHHMM>.json` holding `{"universities":[…],"steps":[…]}` to main. The workflow **On-demand request** (admin, started by the push) runs it with the lane's key. Read the result on branch `ondemand-results`, at `docs/ondemand/results/<same name>`.
+- **UniAdmit key:** `ondemand-v1-uniadmit` (platform `ondemand`, v1, consumer `uniadmit`).
+  - It acts as the system Pipeline Operator account, so stored-only steps only.
+  - **Kept in Supabase Vault `ondemand_api_key_uniadmit`.** The value is not written anywhere else.
+  - Key row read back 14:12: enabled, sha prefix `4a040cd8`, created 03:12 UTC, 1 Vault entry. It signs in through `api_key_auth_v1('ondemand','v1')`. The s935 coverage check is empty.
+
+### Fields covered (container route only; configuration first; no database or edge-function page parsing)
+
+| Field | On demand |
+|---|---|
+| Intakes | Read in the container and admitted through the controller cycle, from typed results |
+| Fees | The same, **where the university has an active fees module**; otherwise held as `NOT_ACTIVE` |
+| Links, deadlines, fee schedules | Held as `HELD:FIELD_NOT_ON_CONTAINER_ROUTE` until their C1 operations land (container only, Platform Admin 12:25) |
+
+Field routing is unchanged: the on-demand cycle handles fees and intakes; bulk admission handles fees and English. Intakes do not depend on bulk receipts.
+
+### Evidence (deployed read-back, 14:10 to 14:14)
+
+| Check | Result |
+|---|---|
+| Live migration head | `20261217191200` (s2077, s2078, s2080, s2081 all live). Validator `1c92e4ad…`, D74 drift 0, active cron 23 |
+| Edge function `ondemand-run` | ACTIVE, verify_jwt off. The deployed source matches the repository byte for byte, apart from one trailing newline |
+| Live calls (made from the database through `net.http_post`; no run started) | signed status: 200 (`found:false` for an unknown request); unsigned: 401 `AUTHENTICATION_REQUIRED`; run with an unknown university: 400 `INVALID_INPUT` with the platform's own reason. All three logged in `pipeline.api_requests` under platform `ondemand` with the key name |
+| Reader build | `security.reader_build_running_v1()` = `c769bd8e2940`. Since the 13:01 deploy, every slot that has computed ran on it: reader-03 (30 jobs), 04 (23), 05 (12), 07 (9), 08 (4), 09 (2); 0 failed. 16 slots are configured; the others have not had work since the deploy. All slots share the one deployed Worker version (f36b9d74), and no job was in flight at deploy |
+| Rolled-back proofs | s2077 run 50568224455; s2078 run 50568573004; s2080 run 50570571608; s2081 run 50572923948 (join scope; run-bound receipts; a persisted run failing on a failed read) |
+
+### PC #3986 findings: where each stands
+1. **Missing results fail the run:** live (s2077). The persisted terminal `failed` state, partial callback and no-job-with-cohort cases are proven in s2081.
+2. **Reader job ids are not admission receipts:** live (s2081). Receipts are the written catalogue rows for courses revised in that cycle. Job ids sit under `jobs`; a job for both fields appears once, under `shared_read`.
+3. **Joining keeps its exact scope:** live (s2081). An incompatible open run is refused with `INCOMPATIBLE_OPEN_RUN` and not changed.
+4. **Field outcomes bound to the request:** live (s2081). They come from the request's own runs' cycles; settle's D74 count is run-bound.
+
+### Open items (none blocks UniAdmit calling the API once PC re-checks #2403)
+1. **PC re-check of #2403 (s2081).** It is the fix for PC's 12:16 and 13:16 holds.
+2. **Run now screen points from PC 12:16 (S2-Build's lane):**
+   - rank 6 with an empty step list becomes whole-workflow;
+   - `can_run:false` is ignored;
+   - the name falls back to the object;
+   - there is no scope token, and stale responses are not dropped;
+   - receipt chips cut `receipt_id`.
+   The server gates are unaffected. UI and API use the same server function and the same gates.
+3. **S3's draft test PRs #2398 and #2399:** 16 of 20 fail against the live shapes. They were written before s2078, s2080 and s2081 (for example, they expect job-id receipts and the earlier join). S3 to align them; I will integrate them when they pass.
+4. **Finding for COORD (generic engine; not built):** at 02:06 UTC, two unpinned `fields-v1` jobs (slot `-`, every item reused, no container compute) took their results from the held build `c32e03af1086`. None since. Reuse should take only results of the intended build. If wanted, this is a small generic item for the Platform Admin's daily list.
+5. `admit_now` comes with S2-Build's single Throwaway-BasicAdmitNow PR. I will review and merge it promptly, checking that it reuses `ondemand-run`, the same key and the same GitHub route.
+
+**Paused, as ordered:** release 54, Gate A, D4, tooling.
+
+Posted: 20 Dec 2026 14:17 AEDT
