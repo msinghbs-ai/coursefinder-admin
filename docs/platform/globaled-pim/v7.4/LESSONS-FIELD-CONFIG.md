@@ -199,3 +199,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026 · AE UWA · e74898fc and historical d053d130: v16 band-ladder correctly extracted eight CBSE points but misnamed every qualification 'Study'. Exact international 2027 handbook confirms different course ranks and prerequisites; link only applicable named CBSE, ISC and global GCE bands and preserve alternative pathways. Nepal not named and IB separate source not stored. No undergraduate ladder for graduate diploma/JD or a combined award's own component rules; current entry_tables_v1 submit refuses unknown route, so require governed first-write case route rather than bypassing it.
 
 - 21 Dec 2026, 07:11:46 AEDT · EN-36 UniSQ: The Allied Health exception requires the exact course's asymmetric 8.0/7.5 group, not general 6.5/all6; never infer test identity from numeric scale alone.
+
+- 21 Dec 2026, 07:12:24 AEDT · EN-37 Curtin: The named MBA admission route expressly assesses English via documentation/personal statement; generic accepted test-equivalence minima are not the course's fixed score.
