@@ -1047,3 +1047,32 @@ RESTART LINE: C1 labelled value | #2422 open (stacked on #2419); #2415 corrected
 Finished: 21 Dec 2026, 00:16:38 AEDT
 
 STARTED 21 Dec 2026 00:51 AEDT · restart · #2415 QA-1 00:09 scope corrections (UI-22 §1: immutable submitted scope on the reservation, field change clears the result), then C1 list
+
+## 21 Dec 2026, 01:02 AEDT: #2415 QA-1 00:09 scope corrections pushed (head 26a28927), UI-22 §1
+
+[Pilot #2415](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2415), rebased on main `c5c94d2` (no conflicts). All `src/` and its spec, no server change, inside the approved Run now and Admit now items.
+
+**Fixes:**
+1. **Reopening keeps the submitted scope (QA item 1).** `reserve(key, start, idOf, scope)` in `src/lib/ondemandRequests.js` keeps a frozen copy of the submitted scope with the reservation; `scopeOf(key)` returns a fresh copy.
+   - Admit now (row and card) opens with the submitted universities or course codes and fields, both while the start is pending and after a failed first status read.
+   - Run now (card) opens with the submitted universities and steps. With no preview, the held request shows its submitted steps, read-only. A university change still clears the choice, but the first render no longer resets a restored one.
+   - A new Run now after the joined request settles needs a fresh preview (New request clears it; Run stays off until Preview).
+2. **A field change clears a finished result (QA item 2).** The field toggle goes through `rescope(setFields)`, as a university or course change does.
+
+**Tests** (four new cases, all four fail on 87d6b707; the field-change step also fails alone when only the toggle is reverted):
+- Universities row, pre-id and failed first read: exact payload `{universities:['u1'], fields:['fees']}`, one start, same id, only Fees ticked on reopening, one fee row, result gone on switching to links.
+- Data delivery cards, pre-id and failed first read: Admit now keeps the university chip and Fees alone; Run now keeps the university and its one stored step (`read`), payload `p_steps:['read']`, one start, same id, one result row, then New request needs a fresh preview of `['read']`.
+- The spec gives 14 passed. `vite build` passes; `ui-map --check` matches.
+- admit-now contract, s2079, s2084, s2088, s2092, s120, s206, s32, s42, s557 and s930: 69 passed.
+
+**Evidence for this head** (26 files), in `assets/S2-BUILD-UI/ondemand-scope-restore-26a2892/`, desktop 1440 and mobile 390, captured at device scale 2:
+- Row, both paths: reopened pending with Fees alone ticked (pre-id), reopened and finished with Fees alone, then switched to links with the result cleared.
+- Cards: Admit now reopened pending and finished with Fees alone; Run now reopened pending with its one step read-only, finished, and New request waiting for a fresh preview.
+- Data delivery at ranks 3 (no Run now or Admit now card), 5 and 6, full page.
+- The phone-width role is not shown in the shell; COORD-S1 UI-22 §2 carries it in the UI-8 navigation follow-up, so these captures do not claim it.
+
+**For S1-Build:** #2415 is ready to merge once CI is green on 26a28927 and QA passes.
+
+**Lesson.** A component that restores state from a module-level reservation must not let a "scope changed" effect run on its first render: guard it with a ref of the last shown scope, or the restored choice is wiped on mount.
+
+Finished: 21 Dec 2026, 01:02 AEDT
