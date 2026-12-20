@@ -7763,3 +7763,11 @@ Prior PC #4035 merged `7ff38a6487161535db41e8a9c7cb8f8d16ed59fe`, both records r
 - Neither consumer independently verified here; no independent authorised external readback available in evidence. No new acceptance/release from PC. Actual current production deployed head, container slot/build execution, comparable DB timing and eligible net course-field coverage not established by this evidence; no inference from repository or job success. Keep reader/parked-row holds and prior valid QA. No SQL, write, spend, capture, job, Pilot release, register change, ownership transfer or new schedule by PC. Existing production automation unaffected.
 
 **Next owner/action:** COORD reconcile scoped Sydney/Adelaide source evidence, UTS stale join, CQU failed read and exact qualification/settled receipts; S1 sole shared fix integrator/deployer. PC independently review changed receipt evidence and both consumers when available, keep affected acceptance held until then. Existing hourly :16 only.
+
+### UNTETHER-01 · 20 Dec 2026 20:10 AEDT · provider-neutral compute review
+
+[Host options, costs, security and Admin controls](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/COMPUTE-PROVIDER-REVIEW.md) requested by Platform Admin. Design only. No new Pilot work or financial commitment authorised. PC verified the Pilot project region as Mumbai. Pilot main #2410 at `18e6d6a8` contains the existing portable reader and Cloudflare-specific dispatch, with no claim about deployed parity. COORD release 83 targets obsolete schedules and rescans. Aggregate elapsed DB time cannot establish container charges. Actual usage, VPS performance and savings remain open.
+
+The proposal preserves the same qualified image and queue, existing proof, writer and receipts. It adds a choice of host for new work with optional bounded, expiring fee overflow. Local offline simulation passed 12 policy examples on each of two widths. No production test, infrastructure, credentials, setting, SQL, schedule, admission, spend or release changed by PC.
+
+**Next** — COORD-S1 to reconcile release 83 and itemised Cloudflare usage first. Compare an optimised Cloudflare baseline with a Mumbai VPS only if justified and authorised. Preserve current work, reader holds, independent acceptance gates and existing schedules.
