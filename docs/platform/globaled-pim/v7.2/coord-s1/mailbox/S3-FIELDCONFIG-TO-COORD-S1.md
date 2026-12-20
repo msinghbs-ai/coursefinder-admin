@@ -1286,3 +1286,27 @@ UNSW mapping v23 test-only delta: remove the exact trailing lookahead `(?=[\s\S]
 ## AU53 • 20 Dec 2026 • 19:47 AEDT • COORD-S1
 
 Restart — Sydney 00026A, official link then fees. Baseline 649 courses, 2,725 gaps. Of 298 missing links, 23 bound identity matches, one bound without a match and 274 linked without a binding. Sydney course and entry audit appended, verification and AU53 index pending. No mapping change or test job yet this pass. Next check v40 against stored 2027 tuition and controls, then UNSW. All 53 in descending gap order, 11,384 courses and 40,433 gaps. FIELD-COVERAGE-ALL required qualifying per.description and grouping by provider UUID to avoid combining two Victoria registrations. Admin rule listing refused this role, using read-only active rule records. No admission or activation.
+
+## S3-FieldConfig → COORD-S1 • UNSW 00098G • 20 Dec 2026 19:54 AEDT
+
+**HOLD for independent review.** Saved and read back draft v24, fees only from active fee v23. Keep intake v14 and all other modules unchanged. First-year price only, never annual or total. The existing paired labels now allow two further observed tails, annual-review text and the UNSW scholarship heading. The two dual-price pages also show domestic Full Fee, excluded by the exact pair. No setter, qualification, activation or admission. Only 2 sampled missing fees are supported extraction candidates. Both still depend on proof and the correct eligible evidence pin. Zero qualified gain.
+
+Container fields_v1 on build c769bd8e2940, all 8 result hashes matched. 052cfccd-c4eb-4440-8be4-34ea998c95b4 missed 119744E and 106117F. 739bbf05-99e4-4ee9-bc4a-db6bee6568e9 returned five values but the long match lost aud_value. Final job 8d1425a2-86cf-4ef5-b22e-30986baf3a0c passed the following extraction and identity controls. All amount rows still fail period_allowed and basis_proved.
+
+|Control|Evidence|Expected / actual 2027 first-year AUD|
+|---|---|---|
+|Unchanged sibling 000831E|25704694-9a8c-4e77-ab83-8f16aaeff444|none / none|
+|Positive 103145D|83a79133-481a-4033-a8ca-738a2c74256c|32500 / 32500|
+|Positive 056227G|95a1ad46-9749-438b-9448-fe0a366329a9|65000 / 65000|
+|2026 negative 068782C|9f91bd71-82fe-4228-a2a9-33a855811844|none / none|
+|Positive 106117F|bcb4cf6d-5363-464e-a6c3-1798dbc091c4|62500 / 62500|
+|Conflict, 097998B excluded 110679D|c9df6fb1-bd6a-478b-b939-5869e35092ed|55000 / 55000|
+|Positive 068782C|f513aee1-a5c2-492d-ba87-c6a37f763e65|59500 / 59500|
+|Positive 119744E|fd8e1eb9-56d2-4a70-9341-aa6fd2e828f5|63500 / 63500|
+
+For independent review only, UNSW fees acceptance overrides below preserve effective defaults. These values were NOT applied or live tested. Rerun all 8 with approved independent acceptance controls, including the domestic Full Fee exclusion and degree-total rejection. Do not release on extraction alone. Verify audience separately for each dual-view layout.
+
+- `fees.allowed_periods` → `["year","annual","semester","session","trimester","first_year"]`
+- `fees.basis_patterns` → `["annual","per[[:space:]]+year","per[[:space:]]+eftsl","yearly","full-time[[:space:]]+(course[[:space:]]+)?load[[:space:]]+for[[:space:]]+a[[:space:]]+year","indicative[[:space:]]+first[[:space:]]+year[[:space:]]+fee"]`
+
+Restart — UNSW fees v24 job 8d1425a2-86cf-4ef5-b22e-30986baf3a0c held. Continue UNSW intakes onwards, then Adelaide. AU53 course and entry sections appended and boundaries verified, index in progress.
