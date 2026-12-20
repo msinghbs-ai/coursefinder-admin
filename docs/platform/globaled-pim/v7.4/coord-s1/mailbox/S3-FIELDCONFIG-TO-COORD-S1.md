@@ -2506,3 +2506,6 @@ STARTED 21 Dec 2026, 09:30:02 AEDT · restart · Monash v28 saved-version job an
 
 
 STARTED 21 Dec 2026, 09:50:56 AEDT · restart · FC-17 check live Monash and Flinders jobs for overlap, then UTS strict intake cases and Torrens/UQ intake gaps
+
+
+STARTED 21 Dec 2026, 09:52:38 AEDT · restart · Torrens University Australia 03389E intake 70 no-active-row cohort
