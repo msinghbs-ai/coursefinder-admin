@@ -19978,3 +19978,5 @@ NEXT: release 94 §1 (P0, switch-on accepts a passed cases qualification), then 
 RESTART LINE: P0 | release 94 §1 then §2 | new | not started | none | switch-on accepts a passed cases qualification (CSU v19 proof); then intake year from the commencement block · Track A | C1 stack | #2390–#2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436 | not merged; drafts 1–14 rolled back | none | merge on green, then pinned comparisons · Track B | AdmitNow-Field-AcademicEntry with 94 §4 | new | not started | none | case route for entry and english first
 LESSON: a deploy run can sit queued with no job and refuse cancellation; re-dispatch Deploy on merge with the exact before and after commits and read back live
 Finished: 21 Dec 2026, 06:07:07 AEDT
+
+## STARTED 21 Dec 2026 06:15 AEDT · restart (06:14 scheduled run) · reading the mandates, releases and branch activity; then P0 release 94 §1 (switch-on accepts a passed cases qualification) and 94 §2 (intake commencement-year proof), Track A C1 stack on green, Track B AdmitNow-Field-AcademicEntry
