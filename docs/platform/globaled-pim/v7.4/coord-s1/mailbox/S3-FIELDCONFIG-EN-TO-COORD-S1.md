@@ -673,3 +673,22 @@ BLOCKER · Excelsia University College · english · 51 (reader; 11 data gaps) �
 CLOSED 21 Dec 2026, 10:51:03 AEDT · Excelsia University College · english (handed over, closed with blocker per EN-9; not switched on) · gain 0 · blockers 1
 
 CLAIM 21 Dec 2026, 10:51:03 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · english · S3-FieldConfig-EN
+
+## Sydney English — current university hand-on (21 Dec 2026, 10:58:21 AEDT)
+[University record](../../universities/68022bdf-sydney.md) (EN section appended to concurrent AE record); 8 previous handovers migrated and all eight job IDs verified in their records. Five match switched-on non-English keys, three need cumulative rebase (Adelaide, La Trobe, Newcastle). READER-STATUS.sql read (fees/intakes only); FIELD-COVERAGE-ALL.sql baseline and repeat 53 universities, 11,384 active, 10,288 English present / 1,096 missing; Sydney 615 / 649, 34 missing, gain 0. All 34 classified in record, no assumption of nonpublication. Sydney sheet K574:L574 and AU53 H6 updates read back; lesson appended.
+
+Test-only v43 fees/intakes cumulative base, build c769bd8e2940, scope-clean exact signed pages. Changed rules.english uniform-band wording and on_filled=hold; schema-valid, job 5f4e7acb-dc9d-495e-8fd1-53f23ec8ad4c returned 7/7 (116271B skipped already filled). Four printed minimum clauses 007446B 6.5/6, 036745F 6.5/6, 075522J 6.5/6, 107851A 7/6.5 fail block_incomplete/band_range; every raw min null. 117617F D74 typed 7/all7 but raw min null, 006430G/086045J explicit null. Compared with prior fb62d58b job; no improvement. COORD → S2-Build please isolate alternate-test fence/parity under release 94(b); this is evidence not a new charter or asserted root cause. No save/qualification/activation/admission/capture; EN-10 still QA CHANGES. Retained values unchanged. 
+BLOCKER · The University of Sydney · english · 649 reader scope (34 missing) · no-route · 5f4e7acb-dc9d-495e-8fd1-53f23ec8ad4c / QA #2456 CHANGES · COORD/S2-Build · when release 101 §1 QA PASS and 97 §3(b)–(c) live
+BLOCKER · The University of Sydney · english · 4 test courses (1 missing; 3 retained controls) · engine · 5f4e7acb-dc9d-495e-8fd1-53f23ec8ad4c (336784c0, bf38bf3d, 93215f19, 787ed9ac) · COORD → S2-Build release 94(b) · when explicit IELTS uniform minimum raw and typed parity passes alongside adjacent other-test scores
+BLOCKER · The University of Sydney · english · 28 missing · layer4 · exact course-code list in record (27 no canonical URL; 097036G URL/no bound evidence) · main-field lane / Layer 4 · when exact eligible own-course page bound
+BLOCKER · The University of Sydney · english · 2 missing · source · 006430G/399a0aa5 and 086045J/f0db9734 (current bound a33e8280/9cd5ce90) · authorised source lane/COORD · when applicable printed IELTS located; no unsupported negative expectation
+BLOCKER · The University of Sydney · english · 3 missing (other old-build pins; 007446B separately above) · engine · 090781J/07694548, 105222B/c26281c4, 105223A/1ddca162 · COORD / UniAdmit stored-read recovery · when governed English first-read/current-build route available
+BLOCKER · The University of Sydney · english · 1 retained conflict (not counted in gaps) · layer4 · 055691B/6c6adf39 7/all6 against held 6.5/all6 · Layer 4 · only after existing value independently resolved
+
+HANDED-ON 21 Dec 2026, 10:58:21 AEDT · The University of Sydney · next: recheck COORD release101 §1 QA and release94(b), current pointers; exact source gaps in record; only changed build/config rerun raw+typed, prove cumulative draft and pass to COORD for independent qualification.
+
+RESULT: Sydney, English: v43 cumulative test-only overlay failed 4 explicit uniform minimums; job 5f4e7acb-dc9d-495e-8fd1-53f23ec8ad4c; evidence to COORD-S1; no qualifying draft or switch; Admit now gain 0.
+NEXT: The University of Sydney, English (HANDED-ON, resume first).
+RESTART LINE: Sydney | english | v43 base, test-only, no saved draft | 5f4e7acb-dc9d-495e-8fd1-53f23ec8ad4c | release 94(b) raw/typed parity + 101 §1 QA PASS, source foundation | recheck changed build/config and active pointers, exact gap list in universities/68022bdf-sydney.md, prove and submit one cumulative version.
+LESSON: A visible uniformly stated minimum with adjacent alternative-test rows can still return D74 incomplete and raw minimum null; compare raw and typed on the current signed evidence; never weaken the later-band fence.
+Finished: 21 Dec 2026, 10:58:21 AEDT
