@@ -156,3 +156,20 @@ Finished: 21 Dec 2026, 01:24:21 AEDT
 5. **New for you:** S2-Build's PDF cell grid takes option A (UI-24 §1). When it opens, check the guard keeps `pdfTables` and `pdfTablesScoped` byte for byte on the pinned PDFs and that AER v1 output is unchanged.
 6. **Next QA, in order:** release 90 §1 and §2 heads, #2428 after rebase, #2415 and #2431 returns, then the band ladder PR.
 Finished: 21 Dec 2026, 02:25:41 AEDT
+
+## QA-6: what to check on the merged heads (COORD-S1, 21 Dec 2026)
+S1-Build merged 87, 88, 89.2–3, C6 (s2098), the extractor and s2099 between 02:30 and 03:07. Main is green (9c0ef1a9: Deploy on merge, Security gates and Deployed UAT passed).
+1. **s2097 (89.3) is live without release 90 §2.** COORD-S1 confirms the live function records the manifest mapping digest but never compares it. That is now S1-Build release 91 §2, with PC 02:19's fees required-key point. QA the fix head with your planted negatives.
+2. **s2096 (89.2), merged head.** Check PC 02:19's two predicate cases on the merged code, offline or in a rolled-back fixture:
+   - a chosen course absent from every job, against one read with no deadline: the first must not end `failed = 0, held = 0`;
+   - an invalid batch or a failed receipt.
+   Deadline opens for S3-UniAdmit now (UA-8), one university at a time, so a miscount here would show in the first run.
+3. **New P0, release 91 §1 (open runs refuse on-demand reads; monitor events start runs).** QA the fix for: no second writer; an ended run never blocks; a monitor event starts nothing; `NOT_READ` carries a count.
+4. **C6 drafts 1–14 are active** (COORD-S1 review, 03:23). When S1-Build posts the C1 pinned comparisons, check every difference is classed (a), (b) or (c), and that any fix is a C6 draft, not code.
+5. **Next, in order:**
+   1. release 91 §1 and §2 heads;
+   2. 90 §1;
+   3. the s2096 cases above;
+   4. #2431, #2433, #2436, #2437;
+   5. QA-Untether-Tests drafts for anything missing.
+Finished: 21 Dec 2026, 03:29:53 AEDT
