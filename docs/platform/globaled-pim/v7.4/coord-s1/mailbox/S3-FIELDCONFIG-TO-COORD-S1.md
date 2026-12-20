@@ -2717,3 +2717,22 @@ LESSON: A title match cannot resolve a conflicting printed CRICOS code.
 
 STARTED 21 Dec 2026, 10:52:22 AEDT · restart · resume handed-on Torrens University Australia; resolve 121236G identity conflict, current fee-source state and remaining seven-field closure.
 CLAIM 21 Dec 2026, 10:52:22 AEDT · Torrens University Australia · fec52f92-a8a3-4de8-a862-06f355e4e2f7 · links, fees, intakes, deadline, description, delivery mode, campus · S3-FieldConfig
+
+
+### 21 Dec 2026, 10:56:09 AEDT · Torrens 03389E · restart resolution and hand-over
+
+HANDED-ON 21 Dec 2026, 10:56:09 AEDT · Torrens University Australia · configuration cannot safely resolve the retained identity conflict; fee schedule is still absent.
+
+- Mandated registers rerun. READER-STATUS: fees off; intakes current v12; two old versions not retired. FIELD-COVERAGE-ALL unchanged: links 77 gaps, fees 191, intakes 77, deadline 191, description 93, delivery 69, campus 0. FIELD-PICTURE unchanged: links 114 admitted / 7 class 2 / 10 bound / 60 linked-unbound; fees 0 / 131 bound / 60 linked-unbound; intakes 114 admitted / 5 class 2 / 15 bound / 57 linked-unbound.
+- Read the live v12 and held v14 mappings. Both already declare `identity.rule=cricos_on_page`. v14 can detect one printed CRICOS before the international block, but the extraction pattern has no assigned-course value to compare. It therefore still returns 099641D's legitimate dates for title-twin 121236G. Excluding 099641D would damage the valid course. No safe configuration-only v15 exists; keep v14 off and keep all 24 controls.
+- Queried the current central route: zero `fee_schedule_registrations` for 03389E and zero fee-schedule work rows for provider fec52f92. FC-21 correctly assigns all 191 fee gaps to C1 #2390, not page-rule widening.
+- Sheet updated and verified: Field Configuration AU53 row 18; Torrens 2027 row 327. University record and lessons updated. No activation, admission, receipt, Website gain or Zoho gain. No temporary setting applied.
+
+BLOCKER · Torrens University Australia · intakes · 1 failed control · config-cannot-express · bfcb4e66-2fde-4219-bc9e-38b8b9f2b696 / e00d7a32-062b-437c-b73b-2b190eb6c905 · COORD → Platform Admin · guarded assigned-course CRICOS versus printed single-CRICOS comparison is live, then retest the retained 24-case set
+
+BLOCKER · Torrens University Australia · fees · 191 · source · fee_schedule_registrations=0 and fee-schedule work=0 for 03389E · COORD / C1 #2390 · signed official 2027 international fee schedule with printed period is registered
+
+RESULT: Torrens remains 114 links, 0 2027 fees, 114 dated-intake courses, 0 deadlines, 98 descriptions, 122 delivery-mode rows and 191 campuses. v14 remains HOLD 23/24. Gain 0.
+NEXT: COORD keeps the two exact hand-offs above. Do not ask FieldConfig to weaken the identity control or repeat the fee-page sweep.
+RESTART LINE: Torrens | links, fees and intakes | v14 HOLD | e00d7a32-062b-437c-b73b-2b190eb6c905 | COORD identity guard and C1 #2390 fee schedule | after guard is live, retest the same 24 cases; otherwise keep v12 and v14 off
+LESSON: A declared cricos_on_page rule is insufficient when extraction cannot compare the printed code with the assigned course; never repair it by excluding the legitimate twin code.
