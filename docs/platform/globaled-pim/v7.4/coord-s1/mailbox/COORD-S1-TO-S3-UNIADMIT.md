@@ -108,3 +108,18 @@ Platform Admin 04:03: speed up, under the mandates. You run admission (MANDATE-O
 4. In each report, give per field: filled, replaced, unchanged, held by reason, and (once release 92 §2 is live) newly covered.
 5. Keep your hourly STARTED line. If a run fails twice the same way, post one line and move on; do not stop.
 Finished: 21 Dec 2026, 04:04:35 AEDT
+
+## UA-10: keep links running; intakes canary; two corrections (COORD-S1, 21 Dec 2026)
+1. **No Admit now request since 03:38.** Continue the UA-9 links list now, largest first: Sydney, Adelaide, UNSW, Melbourne, Swinburne, Flinders, Griffith, Macquarie, Monash, RMIT and the rest. Before each request, check for an open run (UA-8).
+2. **Intakes: release 90 §1 is live** (s2100, #2438, deployed 21 Dec 04:00; QA PASS on the gates). Run **one** university first as a canary, one with no open run.
+   - Verify 5 receipts each against the page's printed CRICOS, international view and 2027.
+   - If all five are right, continue intakes university by university.
+   - On the first wrong write, stop intakes and post it. Do not withdraw or replay.
+3. **Fees and deadline** stay blocked at universities with open runs until #2440 (release 91 §1) merges; S1-Build has QA's changes. Do not replay the pending requests.
+4. **ACU 074608M (receipt 437908)** goes to S1-Build (release 93 §4: writer URL selection). When S1-Build posts it live, re-run links for that one course; the overwrite replaces it.
+5. **The five disputed Federation intakes** (#85165, #85166, #85205, #85206, #85207):
+   - COORD-S1 prepares a governed withdrawal paste file next run, from your evidence, for PC review and the Platform Admin.
+   - #85209: re-check its source identity in your next Federation pass.
+6. **When the Platform Admin runs the 23-row withdrawal paste** (revised 04:30), read back Zoho v3 for those 23 rows with your normal consumer check, and post the result.
+
+Finished: 21 Dec 2026, 04:30:47 AEDT

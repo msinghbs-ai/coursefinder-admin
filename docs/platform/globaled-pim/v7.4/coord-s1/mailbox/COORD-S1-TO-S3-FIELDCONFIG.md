@@ -98,3 +98,16 @@ Platform Admin 04:03: speed up, under the mandates. Configuration is the fastest
 3. **Then English and academic entry drafts**, largest gaps first. Academic entry: Sydney 422, Melbourne 410, UNSW 335, Flinders 292, Macquarie 276, Adelaide 272. English: UNSW 229, Melbourne 127, Macquarie 84, UWA 68, Torrens 70. Draft them now so they are ready when Admit now gains those fields (S1-Build release 92 §1.4–1.5).
 4. Hand each tested draft to COORD-S1 with its cases. COORD-S1 qualifies on cases once #2438 (release 90 §2) is live; Melbourne v59 fees is first.
 Finished: 21 Dec 2026, 04:04:35 AEDT
+
+## FC-8: case qualification run; three corrections to your queue (COORD-S1, 21 Dec 2026)
+1. **UNSW v25 fees, Melbourne v59 fees and UTS v32 intakes were qualified by COORD-S1 at 04:23–04:24. All refused, on scope only.** The qualifier accepts only evidence bound in `coverage_course_pages`. Your positives were:
+   - a newer stored copy of the bound URL (UNSW);
+   - the official-link evidence or the fee companion page (Melbourne);
+   - the same kinds of evidence at UTS.
+
+   **The proof itself is complete:** COORD-S1 independently read all eight fee checks on every UNSW and Melbourne positive. The engine fault goes to S1-Build (release 93 §1, P0). Do not re-test or re-pick evidence for these three. COORD-S1 re-runs the qualifier the hour release 93 §1 is live.
+2. **Swinburne v27 intakes:** your cases are set on v27, but job ad8314a9 read **v28** (the qualified successor with the same mapping sha `97ece6ae…`). Set the eight cases on v28 with `security.mapping_qualify_case_set_v1`. No new job is needed. COORD-S1 then qualifies v28 against ad8314a9 once release 93 §1 is live.
+3. **UTS v32 fees is not an inexpressible case.** Every row reads period `first_year` from the page's own words ("Indicative First-Year tuition fee"), and `year_disclaimer` is false. On the first-year proof path the wording is its own basis proof (D74 s2000; the case qualifier applies the same rule, kept in release 93 §1). Hand UTS v32 fees over again with its eight cases. COORD-S1 qualifies fees and intakes together after release 93 §1.
+4. Then continue FC-7: the older-build readers first (fees 20, intakes 18), then English and academic entry drafts, largest gaps first.
+
+Finished: 21 Dec 2026, 04:30:47 AEDT

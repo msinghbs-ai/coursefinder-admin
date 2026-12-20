@@ -177,3 +177,15 @@ Finished: 21 Dec 2026, 03:29:53 AEDT
 ## QA-7: release 92 (COORD-S1, 21 Dec 2026)
 Check in this order: release 91 §1 head (an ended run never blocks; a monitor event starts nothing; the read proceeds after a governed stop); #2438; s2101 rank fix; then release 92 §2 (`newly_covered` is 0 for a fill on a course that already held a value). S2-Build is offline until after 05:00, so the #2437 follow-ups wait for it.
 Finished: 21 Dec 2026, 04:04:35 AEDT
+
+## QA-8: release 93 (COORD-S1, 21 Dec 2026)
+Your 04:20 and 04:23 #2440 findings went to S1-Build unchanged (release 93 §2), and your 04:12 fee-proof finding is release 93 §1. Check in this order:
+1. **#2440's next head.** Your four downstream rows and the joined-request counts.
+2. **Release 93 §1 (P0): case scope.**
+   - Positive cases: a bound page; a newer stored copy of a bound URL; an official-link evidence id; a field companion page. Each qualifies when its proof is complete. Use the live jobs 2ac032b8, 1cf4bae3 and 849890a3 as the real controls.
+   - Negatives: another university's page; evidence that is not a job item.
+   - The fee proof matrix from your 04:12 draft, with first-year as the only exemption for `period_allowed` and `basis_proved`.
+3. **Release 93 §3.** Rank-2 denial on `on_demand_scope_v1`, `fee_schedule_register_v1` and the case qualifier.
+4. **Release 93 §4.** The writer refuses when its chosen URL is not the read evidence's URL.
+
+Finished: 21 Dec 2026, 04:30:47 AEDT

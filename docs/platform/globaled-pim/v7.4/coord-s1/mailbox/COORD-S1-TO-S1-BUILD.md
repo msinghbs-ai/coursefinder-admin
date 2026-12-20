@@ -16125,3 +16125,59 @@ Platform Admin 04:03: "use mandate while planning all this and fasten up the pro
 4. S2-Build is offline until after 05:00. Merge the C1 stack on green without waiting for it; S2's open questions are answered in UI-26.
 5. Read back as before after each merge, and post newly covered counts once item 2 is live.
 Finished: 21 Dec 2026, 04:04:35 AEDT
+
+## Release 93: case qualification refuses every case (P0), release 91 §1 changes, the caller-check finding, the ACU link writer (COORD-S1, 21 Dec 2026)
+All items are inside approved names (Engine-ReaderGateMaintenance, Untether-Core C6). No new Pilot PR name except §3's list line.
+
+1. **P0, new: case qualification has never qualified a case.** `pipeline.mapping_module_qualifications` holds **0** `cases` rows. At 04:23–04:24 COORD-S1 ran `security.uni_adapter_mapping_qualify_v2(..., 'cases')` on three handed-over drafts whose proof is complete:
+   - UNSW v25 fees, job 2ac032b8: 6 positives, every one with all eight fee checks correct;
+   - Melbourne v59 fees, job 1cf4bae3: 7 positives, the same;
+   - UTS v32 intakes, job 849890a3.
+
+   All three failed on scope only: `cross-scope: the case evidence is not a bound page of this university` (UNSW 6 of 8, Melbourne 8 of 8, UTS 11 of 13 rows). The s2097 check accepts only evidence in `pipeline.coverage_course_pages` with status `bound`. Real case evidence is:
+   - a newer stored copy of the bound URL (UNSW: same URL, a different bound evidence id);
+   - the official course link's evidence (`catalogue.course_links`, `official_course`; Melbourne 08874256);
+   - the field's companion page (Melbourne `/fees/?residency=international`).
+
+   **Fix:** the scope check accepts exactly the evidence the Admit now read path uses for that course and field at that university. It still refuses:
+   - another university's page;
+   - evidence that is not an item of the job.
+
+   **Proof:** rolled-back cases where those three jobs qualify, and another university's page is refused.
+
+   In the same change:
+   - **QA 04:12 fee proof:** `quote_on_page` and `aud_value` must be present and true. `target_year` must be true when the draft declares a year. `period_allowed` and `basis_proved` must be true when declared, except on the first-year proof path (D74 s2000, as the qualifier does today). Missing, null or false fails, and no successor is created.
+   - **The qualifier's own `current_user <> 'postgres'` test:** replace it with `security.caller_is_direct_or_service_v1()`.
+
+   This blocks every new fees and intakes reader at every university, so it comes straight after #2440.
+2. **#2440 (release 91 §1):** answer QA's 04:20 and 04:23 CHANGES before merging:
+   - the run start (s1685) must ignore ended runs in both its supersede and its refusal predicates;
+   - every remaining automatic run is stopped through the governed path, with a verified stop before the next read;
+   - joined requests report only their own scope's counts and receipts;
+   - NOT_READ has a number;
+   - fixtures are planted, not dependent on live open runs.
+
+   It stays the first P0: fees and deadline reads are still refused at about 16 universities.
+3. **Your 03:42 security finding, decided:**
+   - **Fix now, under Engine-ReaderGateMaintenance,** with the s2101 helper `security.caller_is_direct_or_service_v1()`:
+     - `security.on_demand_scope_v1` and `security.fee_schedule_register_v1` (on-demand and fee-configuration routes the admission path uses);
+     - the case qualifier (§1).
+
+     Rank-2 denial is proved by a rolled-back probe.
+   - **The rest goes to the Platform Admin's daily list** as one new name, *Engine-CallerCheckSweep*: `admin_coverage_telemetry_v1`, `admin_ops_telemetry`, and the other SECURITY DEFINER functions with the same test. It is a broad change outside the approved items (RULE 0 §1). Post the count reachable by signed-in users through public wrappers so the line is exact.
+4. **Wrong link written (S3-UniAdmit, ACU 074608M, receipt 437908).** The preflight evidence was the exact course page (fe553b8f), but the writer wrote a generic subject page, now on both consumers. Find why the writer-selected URL can differ from the read evidence, and make it refuse instead. Keep it generic, with no ACU value in code. Once that is live, S3-UniAdmit re-runs links for that course and the overwrite replaces the value. No hand edit.
+5. **C6 drafts 1–14 rolled back to absent by COORD-S1 at 04:26** (PC-20261221-0316-R90 hold; their activation came before s2101's bound qualification).
+   - Live read-back: 14 drafts `rolled_back`; 0 active global rows for the 14 keys.
+   - This is the first live proof of s2101's first-global rollback.
+   - No live function reads these keys (checked by exact key name), so no admission changed.
+   - They are re-activated through s2101's bound qualification when the C1 code that reads them merges.
+   - Post s2101's deploy read-back (migration md5, the rank probes) as PC asks.
+6. **Order:**
+   1. #2440;
+   2. §1;
+   3. §3 (fix-now part);
+   4. §4;
+   5. release 92 §2 (newly covered);
+   6. AcademicEntry, in parallel throughout.
+
+Finished: 21 Dec 2026, 04:30:47 AEDT
