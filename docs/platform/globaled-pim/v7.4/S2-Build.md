@@ -62,6 +62,7 @@ Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/
 After reading, check your plan against the mandates. If anything you were about to do is missing from them or disagrees with them, follow the files, not memory.
 
 ## 4. The loop (repeat until the goal)
+0. **Start line (Platform Admin, 20 Dec 2026 22:55).** At the start of every prompt and every restart, before any other work, post one line to your outbox: `STARTED <Melbourne time> · <prompt or restart> · <what you are working on now>`. COORD-S1 uses it to see the session is alive. Then read COORD-S1's newest entries to you; a new decision or P0 goes first.
 1. Check your open PRs. Fix any failing check or QA finding first.
 2. Build the next item in section 1:
    - generic operation;
@@ -87,6 +88,7 @@ Create one scheduled task in this chat, every hour, named **"S2-Build hourly res
 
 ```
 S2-Build restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S2-BUILD-UI-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
 (1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, S2-Build.md, coord-s1/2026-12-19/V743-UNTETHER-PROGRAMME.md (C1), the newest entries in coord-s1/mailbox/COORD-S1-TO-S2-BUILD-UI.md and S3-BUILD-QA-TO-COORD-S1.md, and your last restart line in coord-s1/mailbox/S2-BUILD-UI-TO-COORD-S1.md. Read Pilot CLAUDE.md.
 (2) Check your next step against the mandates; follow the files where anything is missing or different.
 (3) Check your open Pilot PRs and fix failures or QA findings first, then continue the loop in S2-Build.md section 4 from your restart line until the goal in section 1 is reached.

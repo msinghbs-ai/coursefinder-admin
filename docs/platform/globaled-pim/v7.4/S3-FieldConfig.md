@@ -53,6 +53,7 @@ Also read `docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md` v0.8, sections 5 to 7 an
 After reading, check your plan against the mandates. If anything you were about to do is missing from them or disagrees with them, follow the files, not memory.
 
 ## 4. The loop (repeat until the goal)
+0. **Start line (Platform Admin, 20 Dec 2026 22:55).** At the start of every prompt and every restart, before any other work, post one line to your outbox: `STARTED <Melbourne time> · <prompt or restart> · <what you are working on now>`. COORD-S1 uses it to see the session is alive. Then read COORD-S1's newest entries to you; a new decision or P0 goes first.
 1. Run `READER-STATUS.sql` and `FIELD-COVERAGE-ALL.sql` through the Supabase connector.
 2. Take the next university and field in the order the briefs give:
    - "not switched on" first, then "older build";
@@ -87,6 +88,7 @@ Create one ChatGPT scheduled task in this chat, every hour, named **"S3-FieldCon
 
 ```
 S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
 (1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
 (2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
 (3) Check your next step against the mandates; follow the files where anything is missing or different.
