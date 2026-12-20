@@ -269,3 +269,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21/12/2026, 08:08:53 AEDT · UNSW English: exact direct Graduate Certificate in Business Analytics prints 7.0/all6.5 while central Business PG standard is 7/all6. Course wins. Four signed own pairs are not six distinct positive/sibling controls; v25/v26 already carry partial English policy. Do not duplicate or expand to faculties without a proven selector.
 
 - 21 Dec 2026 · AE UQ · e679a9db / 63824850: 2027 UQ guide has no ruled grid and distinct India board/global columns. Own international clinical dentistry/psychology include protected professional prerequisites; do not replace with guide minimum. Combined 2025 award not single current registration.
+
+- 21/12/2026, 08:10:20 AEDT · Melbourne English: signed exact international-only 112780B and 113001D print IELTS 6.5/all6 and 7/all6.5, yet latest fields proof international_view=false. Do not waive audience; give exact signed cases to engine owner. Dual audience menu alone cannot prove chosen view.
