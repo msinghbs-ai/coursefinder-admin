@@ -480,3 +480,6 @@ NEXT: Macquarie and UNE deadline, ten fee reads plus Federation and ANU links; w
 RESTART LINE: Macquarie deadline ae598605-73d2-42c7-b243-f04eb02647e8 and UNE deadline d6ab87f9-47ad-405f-820c-65a0a78ac08c | running; 14 original requests pending in table | existing read/admit/validate/publish/report or provider queue; release 91 for incompatible reads, release 90 §1 for intakes | poll these exact IDs first, verify receipts and both consumers, then COORD activated items and newly live fields; no replay
 LESSON: Preflight open mapping/planned/fetching runs immediately before each fee/deadline request; an unchanged source key is not a new admission; compare writer-selected link and exact course evidence.
 Finished: 21 Dec 2026, 03:40:45 AEDT
+
+
+STARTED 21 Dec 2026, 04:23 AEDT · restart · Reconcile 14 prior pending request IDs, then activated/newly live/current readers under v7.4.3, one university per request, links first.
