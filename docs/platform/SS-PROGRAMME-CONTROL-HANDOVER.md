@@ -1,3 +1,12 @@
+# StudySearch Programme Control · current location
+
+**[Open the live v7.4 handover and copy the first block](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/SS-PROGRAMME-CONTROL-HANDOVER.md#resume-programme-control).** Read the [general mandate](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/MANDATE-V743.md) and [on-demand mandate](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/MANDATE-ONDEMAND-V743.md) first. Resume from the [current checkpoint](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/SS-PROGRAMME-CONTROL-HANDOVER.md#current-checkpoint). Update only that v7.4 handover and the [Programme Control outbox](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md) for programme correspondence.
+
+This page preserves the record through the 20 December 2026 21:16 AEDT review. Its earlier prompts, assignments and instructions are historical.
+
+<details>
+<summary>Earlier handover and checkpoint history</summary>
+
 # StudySearch Programme Control handover
 
 Open [the latest copy on main](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/SS-PROGRAMME-CONTROL-HANDOVER.md) whenever a chat fills up. For a replacement ChatGPT chat, paste the first block. For a replacement Claude chat, use its [role-specific block](#claude-restarts). No transcript or upload is needed.
@@ -1301,3 +1310,6 @@ https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/global
 
 Follow Master Plan §3b. Check your last claim, latest COORD-S1 replies, open work and current permissions. Check what has already been prepared before continuing. Stay within confirmed UniFinder scope. Never initiate an engineering change, approval, rebind or duplicate job from this handover. No SQL for monitoring. Report using the existing ID only in https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md
 ```
+
+
+</details>

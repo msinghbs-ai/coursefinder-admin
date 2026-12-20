@@ -6,7 +6,7 @@ PC-V743-AU53-01 · Platform Admin approval · 17 Dec 2026 AEDT · globalED PIM
 
 **Mandates (read first, every chat):** [General mandate](MANDATE-V743.md) · [On-demand job mandate](MANDATE-ONDEMAND-V743.md) · [Admit now configuration recipe](RECIPE-ADMIT-NOW-FIELD-CONFIG.md) · [AU readers for every field](AU-READERS-ALL-FIELDS-BRIEF.md) · [Runtime inventory](RUNTIME-INVENTORY-V743.md) · [Readers not switched on](READERS-NOT-SWITCHED-ON-BRIEF.md) · [S2-Build standing order](S2-Build.md) · [S3-FieldConfig standing order](S3-FieldConfig.md) · [Field configuration lessons](LESSONS-FIELD-CONFIG.md)
 
-[COORD-S1](COORD-S1.md) · [S1-Build](S1-Build.md) · [Delivery and tests](evidence/au-dispatch/2026-12-15/V74-DELIVERY.md) · [AU53 scope](evidence/au-dispatch/2026-12-15/Provider-board.csv) · [Programme Control mailbox](coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md)
+[COORD-S1](COORD-S1.md) · [S1-Build](S1-Build.md) · [Delivery and tests](evidence/au-dispatch/2026-12-15/V74-DELIVERY.md) · [AU53 scope](evidence/au-dispatch/2026-12-15/Provider-board.csv) · [Programme Control handover and restart](SS-PROGRAMME-CONTROL-HANDOVER.md) · [Programme Control mailbox](coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md)
 
 ## Authority and ownership
 
