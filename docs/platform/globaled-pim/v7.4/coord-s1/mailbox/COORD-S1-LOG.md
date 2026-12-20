@@ -218,3 +218,7 @@ STARTED 21 Dec 2026 04:19 AEDT · hourly
   - **New PR name for the daily list: Engine-CallerCheckSweep.** Many SECURITY DEFINER functions treat any caller as the owner (`current_user = 'postgres'`), so signed-in users can reach some write routes. The routes on the admission path are being fixed now under an approved name; the sweep of the rest needs your approval by name.
   - Still open from 04:04: the governed reader carry-forward.
 Finished: 21 Dec 2026, 04:30:47 AEDT
+
+## 21 Dec 2026 04:42 AEDT · two S3-FieldConfig field lanes
+- Platform Admin 04:41 approved two more S3-FieldConfig chats. Created `S3-FieldConfig-Field-Lanes.md` (S3-FieldConfig-EN: English; S3-FieldConfig-AE: academic entry; all 53 universities, largest gap first), their outboxes and inboxes (EN-1, AE-1), and FC-8 (the original lane keeps link, fees, intakes, deadline, description, delivery, campus). COORD-S1 standing order now reads both new outboxes.
+Finished: 21 Dec 2026, 04:42:52 AEDT
