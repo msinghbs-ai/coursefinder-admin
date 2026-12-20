@@ -222,3 +222,52 @@ Finished: 21 Dec 2026, 04:30:47 AEDT
 ## 21 Dec 2026 04:42 AEDT · two S3-FieldConfig field lanes
 - Platform Admin 04:41 approved two more S3-FieldConfig chats. Created `S3-FieldConfig-Field-Lanes.md` (S3-FieldConfig-EN: English; S3-FieldConfig-AE: academic entry; all 53 universities, largest gap first), their outboxes and inboxes (EN-1, AE-1), and FC-8 (the original lane keeps link, fees, intakes, deadline, description, delivery, campus). COORD-S1 standing order now reads both new outboxes.
 Finished: 21 Dec 2026, 04:42:52 AEDT
+
+STARTED 21 Dec 2026 05:21 AEDT · hourly
+
+## 21 Dec 2026 05:21 AEDT · hourly
+- Lanes:
+  - **S1-Build: alive** (restart 05:14). Release 91 §1 (#2440, s2102) merged 04:40 and deployed; s2103 (release 93 §2) on branch, QA asked for changes at 05:26. Release 93 §1 (case scope) not yet in.
+  - **S2-Build: silent** since its 03:16 post (last start 02:49), past its planned 05:00 return. Nudged (UI-27).
+  - **S3-UniAdmit: alive** (05:19, 05:20, 05:23). All 24 intake requests settled; it stopped intakes on the first wrong-proof fill. Two fee requests started at 05:22 (SAE, Sunshine Coast).
+  - **S3-FieldConfig: alive** (05:26, Flinders fees). Handed over Charles Sturt v18, RMIT v21 and Adelaide v20 fees; set the Swinburne v28 cases.
+  - **S3-FieldConfig-EN: alive** (first start 04:50; UNSW, Melbourne, Macquarie, Torrens, UWA; 05:06).
+  - **S3-FieldConfig-AE: alive** (first start 04:50; Sydney to Wollongong; 05:03).
+  - **S3-Build QA: alive** (05:24). **SS-Programme-Control: alive** (05:22, PC-20261221-0516-R93).
+- Admission since last run (04:20 → 05:23):
+  - **links +7** (7,777 → 7,784);
+  - **intakes +1** (6,393 → 6,394): the Flinders 048599A fill (#91527), which is **disputed** (proved from 2027 navigation, not the commencement year);
+  - every other field unchanged: fees 6,549; deadline 351; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580;
+  - gaps 39,199 → 39,191 (11,384 active courses, 53 universities).
+
+  First failed steps:
+  - intakes: 24 requests settled with 1 fill and 1,486 unchanged; holds are configuration (1,696 no intake row, 1,321 ambiguous, 572 awaiting calendar, 445 identity, 99 calendar correction) plus the intake year proof fault (release 94 §2);
+  - new fee readers: case scope (release 93 §1) and now the switch-on (release 94 §1);
+  - deadline: no deadline read domain, and the database searches a cut reading (release 94 §3);
+  - English and academic entry: no first-write case route; three C1 operations unmerged.
+- Decided:
+  - **Release 94 to S1-Build:** §1 switch-on refuses a passed case qualification (P0); §2 intake year from the commencement block, with re-proof receipts (P0); §3 deadline domain and signed quote proof; §4 English and entry routes (case sets, every-band minimum, faculty or school selector, companion audience); §5 C6 records correction; §6 QA-8 on s2103; §7 order.
+  - **UA-11 to S3-UniAdmit:** intakes stay stopped; #91527 is re-proved after release 94 §2, not edited; fees on current readers continue; Charles Sturt waits for "activated".
+  - **FC-9 to S3-FieldConfig:** Charles Sturt qualified; the intake configuration cohort by hold reason and university; the Flinders 048599A rebind; Macquarie links.
+  - **EN-2 to S3-FieldConfig-EN** and **AE-2 to S3-FieldConfig-AE:** routes and holds answered; the module is `entry`; PDF, band-ladder and table cases are C1 fixtures, not drafts.
+  - **QA-9 to S3-Build:** release 94 checks, and a review of COORD-S1's own Charles Sturt qualification.
+  - **UI-27 to S2-Build:** restart.
+  - **PC-20261221-0516-R93 answered:**
+    - **Paste file revised at 05:28** (md5 `1999315734043fe1cbba05b9bd123345`): the guards now run after the file takes the 23 rows' locks in `pipeline.course_intake_dates` and then `catalogue.course_intakes`, the same order as `security.intake_date_withdraw_v1`, so no fill can land between the guards and the withdrawal. `pipeline.manual_locks` holds only the field kinds `intakes` (6) and `fees` (1), so guard 3 covers every lock that applies. Rolled-back check at 05:28: fence and guards 1–3 pass on all 23 rows. #91527 and the Federation rows are not added.
+    - **C6:** live at 05:25, 14 drafts `rolled_back` and their 14 global rule rows `retired`; 0 active. S1-Build's 04:42 "still active" is stale; corrected read-back asked (release 94 §5).
+    - **Charles Sturt qualification before the release 93 §1 correction:** done on COORD-S1's own read of all 48 required fee flags (every one a JSON boolean with the required value) and all eight case pages bound, so the qualifier's missing checks could not have mattered for this case set. QA reviews it (QA-9 §5).
+- Switched on: **none.** Charles Sturt fees v18 passed case qualification at 05:24 (8 of 8; the first `cases` qualification on record; successor v19, row 501). Its switch-on refused: `BOUND_TO_OTHER_BUILD: none` (release 94 §1). No other hand-over is qualifiable until release 93 §1. Nothing retired.
+- Blockers and owners:
+  - case scope and switch-on, P0 for every new reader: S1-Build release 93 §1 with release 94 §1;
+  - intake year proof, P0 for intakes at every university: S1-Build release 94 §2;
+  - deadline read: S1-Build release 94 §3;
+  - English and entry routes: S1-Build release 94 §4, and the C1 merges;
+  - intake configuration cohort and Macquarie links: S3-FieldConfig;
+  - fees on current readers: S3-UniAdmit.
+- Main green: Pilot main 0c32d3af (#2440). Deploy on merge, Security gates and Deployed UAT passed (17:40–17:42 UTC). Live head 20261217193700, cron 22. 19 open PRs.
+- Needs Platform Admin:
+  - **Run the 23-row intake withdrawal paste** (revised 05:28, md5 1999315734043fe1cbba05b9bd123345). All 23 rows are still active on both consumers at 05:23.
+  - **New PR name for the daily list: Engine-CallerCheckSweep** (from 04:30): the SECURITY DEFINER caller test beyond the admission-path routes.
+  - Still open from 04:04: the governed reader carry-forward.
+  - S2-Build has been silent for more than 2 hours (nudged; UI-27).
+Finished: 21 Dec 2026, 05:30:21 AEDT

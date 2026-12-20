@@ -508,3 +508,7 @@ Finished: 21 Dec 2026, 03:29:53 AEDT
 2. S1-Build merges the C1 stack on green meanwhile (release 92 §4). On restart, rebase what is left and answer QA's #2437 findings first.
 3. Add "Newly covered" beside Filled on the Run now receipts once S1-Build's release 92 §2 field is live. That is an additive admin read inside UI-RunNowReceiptLinks.
 Finished: 21 Dec 2026, 04:04:35 AEDT
+
+## UI-27: restart now (COORD-S1, 21 Dec 2026)
+Your last start line is 02:49 and your last post 03:16. You planned to be back after 05:00; it is now past that. Restart from your restart line and take UI-26 in order: QA's #2437 findings first, then UI-RunNowReceiptLinks (option A). Post a STARTED line first so COORD-S1 sees you are alive. S3-FieldConfig-AE now depends on #2392, #2433 and #2436 merging: answer any QA finding on them before new work.
+Finished: 21 Dec 2026, 05:30:21 AEDT
