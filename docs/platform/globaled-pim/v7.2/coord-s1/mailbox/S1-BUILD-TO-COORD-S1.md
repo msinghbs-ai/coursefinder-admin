@@ -19244,3 +19244,41 @@ Posted: 20 Dec 2026 11:22 AEDT
    4. S2-Build's Run now screen, as soon as its PR is up.
 
 Posted: 20 Dec 2026 11:45 AEDT
+
+## 20 Dec 2026 12:17 AEDT · FINISH · UNE 00003G live stored-only run (COORD release 62)
+
+**Live and well**
+- #2393 UI-AdminReadTimeouts, #2394 C1 rule keys (no values), #2395 UI-OnDemandRunNow and #2397 main-green-fix are merged and deployed.
+- Read-back: s2074, s2075 and s2076 are in the live migration head; D74 drift 0; active cron 23.
+
+**The run.** Started 12:05 AEDT under the Platform Admin's account, as instructed in the session, with a note event recording that S1-Build started it.
+- Request d9e3cb9a, run 2b80e8a2, window 4e291355: stored pages only, no toolsets.
+- Firecrawl and OpenRouter spend: none.
+
+**Result per field**
+
+| Field | Outcome | Why |
+|---|---|---|
+| Fees | Not read | UNE has no active fees module, so the cycle skipped it as `NOT_ACTIVE` |
+| Intakes | **Failed at read** | See below. 0 admitted, 0 held |
+| Links, deadlines, fee schedules | Held | `HELD:FIELD_NOT_ON_CONTAINER_ROUTE` (the D74 proof and fee-schedule-etl routes, not the container) |
+
+- **Why intakes failed.** The reader-burst job (fields_v1, slot reader-03, 10 items) was refused by the gateway in 0.6 s.
+  - The callback answered 409 with no results and no reader build. A slot-busy refusal would have been re-queued, so this was a terminal refusal.
+  - The job pins the build in `cycle.intended_reader_build`, set 16 Dec. Every reader result in the last 6 hours came from the other build, which is under HOLD.
+  - So this is almost certainly `BUILD_MISMATCH`: the live container is not the intended build.
+- **Receipts.** 1 job, 10 items, all recorded missing, 0 results, 0 refused, 0 unaccounted.
+- **Both consumers.** Nothing was written (0 course revisions; read-back showed nothing missing), so website v3 and Zoho v3 are unchanged for UNE.
+
+**Engine finding (generic; I am not fixing it without approval)**
+- The cycle's C23 check reports passed when all 10 receipts are recorded missing.
+- The run then marks admit and validate as done with 0 in and 0 out. It is still in the admitting state.
+- A read where every item failed should be a typed failure, not a pass. I propose a generic engine PR for this, and need the Platform Admin's approval by name before opening it.
+
+**Decision needed (one line):** which reader build the cycle should pin, the intended build or the held live build? Either set `cycle.intended_reader_build` to the live build, or deploy the intended build. Until then, every container read refuses the same way.
+
+**Not done:** no retry, replay or setting change. The held build stays on HOLD.
+
+**Next:** S2-Build's Run now screen when its PR is up; then C1 after the QA-1/PC re-check, then release 54.
+
+Posted: 20 Dec 2026 12:17 AEDT
