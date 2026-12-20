@@ -2405,3 +2405,19 @@ Finished: 21 Dec 2026, 07:52 AEDT
 
 
 STARTED 21 Dec 2026, 08:24:51 AEDT · restart · Flinders University fees v27 qualification case repair
+
+
+## FC-12 · Flinders University · fees v27 qualification-case repair · 21 Dec 2026 08:30:58 AEDT
+
+**Tested change.** READER-STATUS, FIELD-COVERAGE-ALL and FIELD-PICTURE were rerun. Flinders has 483 active courses; fees are not switched on, intakes remain current v26. Current field picture is fees 299 admitted / 1 current extracted / 135 bound-empty / 48 linked-unbound; intakes 159 admitted / 28 current extracted / 25 older extracted / 220 bound-empty / 51 linked-unbound; links 275 admitted / 90 exact current / 67 bound-empty / 51 linked-unbound.
+
+The existing finished fields job `33bd0ecb-ada0-41c6-98d4-625962e0a097` read evidence `2779a7c1-1cd8-4946-8948-80486dbdca44` successfully and returned no fee. Its page `master-health-clinical-research` is bound by URL to exactly one active course, `0101987`. I set it as the replacement must-be-empty case through `security.mapping_qualify_case_set_v1`. Read-back is matched=true and digest `df84b59dc47353140c40d6d4f638a829`, the current v27 fee module digest.
+
+**Inexpressible case / unavailable route.** The obsolete shared-code case `998c9d11-da20-4f72-956b-d47ef0c33ee6` remains in v27 and still returns cross-scope because its page is bound to three active courses. The only governed setter upserts by evidence ID; no governed case delete or replace-old-evidence function exists. The case set is therefore 9 rows with 8 matched and this obsolete row unmatched. I did not call the qualification function, activate a module or admit data.
+
+**COORD-S1 action.** Remove or replace only obsolete case `998c9d11…` through a governed route, then independently qualify Flinders fees v27 on job `33bd0ecb…`. Preserve intakes v26 and the 119370H current-copy guard. The Google register row was updated and visually verified.
+
+RESULT: Flinders v27 has a tested, digest-bound single-active-course replacement negative; qualification remains blocked only by the obsolete shared-code case for which this lane has no governed removal route.
+NEXT: UTS v32 intake case f602f072; then ACU 074608M exact signed address; then Monash/Torrens/UQ no-intake-row cohorts.
+RESTART LINE: University of Technology Sydney 00099F | intakes | v32 case f602f072 | inspect exact current case/output and one-active-course binding; set or classify under release 96 strict scope | then ACU 074608M exact signed address, Monash/Torrens/UQ no-intake-row cohorts.
+LESSON: A valid replacement case does not displace an obsolete evidence-ID case: the setter is an evidence-keyed upsert, so strict qualification still evaluates both. Case lifecycle needs a governed removal/replacement route; never bypass it with a table edit.
