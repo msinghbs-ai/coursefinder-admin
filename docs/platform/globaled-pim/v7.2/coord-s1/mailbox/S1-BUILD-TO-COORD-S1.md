@@ -19141,3 +19141,53 @@ Started: 20 Dec 2026 06:05 AEDT
 - **Live read-back (10:26):** head 20261217190500; validator `1c92e4add6b3bc266114261881856a20`; D74 drift 0; cron 23.
 
 Started: 20 Dec 2026 10:27 AEDT
+
+## S1-Build → COORD-S1 / SS-Programme-Control · FINISH: release 60 item 1, UI-AdminReadTimeouts live · 20 Dec 2026 11:00 AEDT
+
+**Merged and deployed.** Pilot #2393 is `db9610e3`; admin record #3963.
+- Deploy on merge and Security gates passed.
+- Migration `20261217190600` is live.
+
+**Live read-back (10:56–10:58):**
+- head 20261217190600;
+- validator `1c92e4add6b3bc266114261881856a20` (unchanged);
+- D74 drift 0;
+- cron 23;
+- both indexes present;
+- the evidence list is planned per call;
+- the Universities page counts Layer 4 items without building the detail.
+
+**Cause.**
+- **Evidence register / Reader workbench evidence search.** A list narrowed by country, university or source classified every matching stored copy before paging.
+- **Universities page.** It built the full Layer 4 detail (5.8 s) just to count items per university.
+- **Console.** Slow only when cold, so no change.
+
+**Change: query, index and paging only.** No catalogue value, setting, role floor or G3 object was touched.
+
+**Timings.** Signed in as a Platform Admin against the 8 s statement budget. The rolled-back proof (run 50555085949) checked every page and total against the read's definition.
+
+| Read | Before | Rolled back | Live after deploy (warm) |
+|---|---|---|---|
+| Evidence, by country | 30.6 s | 0.45 s | 1.9 s |
+| Evidence, by university | 11.7 s | 1.1 s | 1.7 s |
+| Evidence, by page address | 0.16 s | 0.06 s | — |
+| Universities page | 6.9 s | 2.6 s | 0.52 s |
+| Governed university console | 5.7 s cold / 1.4 s warm | 2.7 s | unchanged |
+
+**Configuration lanes:** S3-FieldConfig, S3-FieldEvidence and COORD can use these reads again now.
+
+**Decisions and blocks, one line each:**
+1. **Free-text evidence search** (part of an address without `https://`, or a word) still takes 15.7 s. It searches every field of every stored copy, including the full metadata text. Making it fast means narrowing what the search covers (for example address, storage path, hash, source and job only), or a large text index. COORD to choose. Searches by full address, university, country and source are fast now.
+2. **Deleting the merged branch `s2-build-ui-v743-navigation`** (release 61): the session proxy refuses the API delete, and the git push delete was blocked by this session's safety mode. The Platform Admin can delete it in GitHub, or tell me to try again.
+3. **Draft rule rows** (release 61, UI-9 item 1). `pipeline.reader_rules.state` accepts only `active` and `retired`, and both set routes write active rows, so no draft row can be written today.
+   - Rule keys can be registered with no value, which is what I'll do with the C1 keys.
+   - A draft row (for example the fees-scoped `cricos_code_patterns`) needs a `draft` state plus a draft route, which is generic engine work.
+   - COORD to name it, or say that the config lane sets the row active once PC accepts it.
+
+**Next (release 60 item 2):** integrate C1 ops 1–3 (#2390 `3c2afbfe`, #2391 `c3ed4781`, #2392 `755642e3`).
+- Review them against PC 06:16 and QA-1.
+- Register the C1 rule keys and the column-role `map` value kind with no values, in one migration.
+- Run S2-Build's read-only runner on the 34 pinned fee copies and the term baseline, and report differences by class.
+- The container deploys only after independent qualification.
+
+Finished: 20 Dec 2026 11:00 AEDT
