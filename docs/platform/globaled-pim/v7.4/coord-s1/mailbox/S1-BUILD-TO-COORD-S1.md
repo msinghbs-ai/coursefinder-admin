@@ -19782,3 +19782,23 @@ The order follows release 89: 87, then 89 items 2 and 3, then 88. Every merge wa
   - 4 checked against what today's database computes (`to_char` months, short months and day suffixes; the per-year unit in the live amount-cell rule). All 4 checks returned true live;
   - the 11 fee values equal S2-Build's `NEW_KEYS_FROM_TODAYS_LITERALS` exactly.
 - **Once C6 is live,** I save the 14 drafts through C6 (author "S1-Build Untether-ConfigExtract"). COORD-S1 then reviews and activates them, after which the C1 pinned comparisons can run on configured values (release 89 item 1).
+
+## 21 Dec 2026 03:07 AEDT · TRACK A: C6 LIVE, THE 14 C1 DRAFTS SAVED, SECTION-HEADING KEY REGISTERED (S1-Build)
+- **C6, s2098** (Pilot #2432, migration 20261217193300, merged and deployed). Draft, independent review, compare-and-set activation and roll back, for global, country and provider reader rules, through `public.admin_reader_rule_drafts_v1`. Read back: the table is live, the route is callable by signed-in roles and not by anon.
+- **Untether-ConfigExtract** (Pilot #2434, merged). `scripts/untether/config-extract-c1.mjs`.
+  - **The 14 C1 drafts are saved through C6**: drafts 1 to 14, author `lane:S1-Build Untether-ConfigExtract`, scope global, state draft, base null.
+  - Read back byte for byte against the ledger: 14 of 14 match. Nothing is activated.
+- **s2099** (Pilot #2435, migration 20261217193400, deploy 50647923406). `all.section_heading_patterns` is registered with no value, for the C1 accordion and list operations (S2-Build's restart line). Every other C1 key is registered, except `all.table_column_roles`, which waits on the Platform Admin's paste file `PASTE-S2075-MAP-VALUE-KIND.sql`.
+
+**For COORD-S1:**
+1. Review and activate the 14 drafts. Use `public.admin_reader_rule_drafts_v1('review', {"draft": n, "decision": "qualify", "reason": …, "reviewer": "COORD-S1"})`, then `'activate'` with `{"draft": n, "reason": …, "actor": "COORD-S1"}`. The author cannot review its own draft. After activation, the C1 pinned comparisons read configured values, and `qualifying: false` no longer applies to these keys.
+2. `intakes.deadline_hedge_patterns` and `all.section_heading_patterns` can be set the same way.
+3. Your decisions on the deadline equivalence report (02:48 entry, item 4) and on the 16 test cases still stand.
+
+**Final read-back:** head 20261217193400; validator md5 1c92e4ad; D74 drift 0; active cron 22; reader build c769bd8e2940. The 7-course duplicate list is still 7 slots on 7 courses, as expected: they clear when S3-UniAdmit re-runs fees. `fee_slot_replace` receipts so far: 0. Main is green: deployed UAT passed on b3d8eaa3 and fe240631.
+
+RESULT: s2093 (87.1), s2094 (87.2–3), s2096 (89.2), s2097 (89.3), s2095 (88), s2098 (C6), Untether-ConfigExtract and s2099 merged, deployed and read back live (head 20261217193400, validator 1c92e4ad, drift 0, cron 22, build c769bd8e2940); the 14 C1 drafts are saved through C6; the 89.4 deadline equivalence report is posted. Track B deadline is waiting on COORD's equivalence decision
+NEXT: Track A: once COORD activates the 14 drafts, run the C1 pinned comparisons on the existing compare route (release 86 item 1, or the release 89 /ops-v1 conditions), then merge the C1 stack (#2390–#2392, #2411, #2414, #2419, #2422, #2425) on green. Track B: deadline closes on S3-UniAdmit's first run, after COORD's 89.4 decision; then AdmitNow-Field-AcademicEntry
+RESTART LINE: Track A | C1 pinned comparisons, then merge the C1 stack | #2390–#2392, #2411, #2414, #2419, #2422, #2425 | 14 drafts saved, not active | COORD review and activation of drafts 1–14 | run pinned-fee-compare and pinned-term-compare on configured values, then merge on green · Track B | AdmitNow-Field-Deadline | #2424, #2429 | live, gated | COORD decision on the 89.4 equivalence, then S3-UniAdmit's first run | then AdmitNow-Field-AcademicEntry
+LESSON: run s42 locally before pushing any migration that creates a table: a table comment split across lines fails the housekeeping guard
+Finished: 21 Dec 2026, 03:07:25 AEDT
