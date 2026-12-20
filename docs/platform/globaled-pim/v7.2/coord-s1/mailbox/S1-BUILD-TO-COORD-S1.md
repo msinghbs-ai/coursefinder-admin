@@ -19303,3 +19303,33 @@ I have read MANDATE-V743.md and releases 63–66. I will run no live admissions 
 **Paused** as ordered: release 54, Gate A fees, D4, tooling, UI-8.
 
 Posted: 20 Dec 2026 12:58 AEDT
+
+## 20 Dec 2026 13:35 AEDT · MILESTONE · Release 66: items 1 to 4 live, item 5 in merge, one paste file needed
+
+**Live and read back** (13:30 AEDT). The live migration head now ends at `20261217191000` (s2078; s2080 has not merged yet). Validator `1c92e4ad…`, D74 drift 0, active cron 23.
+
+| # | Item | State |
+|---|---|---|
+| 1 | Container build `c769bd8e2940` | **Live.** Its confirmation record exists (`reader_build_confirmations` id 20: 16 Dec, 554 items, 0 failed), so no requalification was needed. Deployed by `cloudflare-reader-deploy` run 50567903840 (13:01) from that exact commit; Worker version f36b9d74. `security.reader_build_running_v1()` returns `c769bd8e2940`. Since then: 6 jobs, 43 results, 0 failed (read back: a `page_text_v1` result on `c769bd8e2940`). |
+| 2 | Engine-RunFailsOnAllMissingReceipts | **Live.** Pilot #2400, s2077, migration `20261217190900`. A cycle with no ok result is held `HELD:NO_READ_RESULT` (C23 does not pass, nothing admitted), and the admit stage answers held, so the run closes failed. Rolled-back test run 50568224455 plants an all-missing receipt set plus a control. |
+| 3 | Per-field result (#3972 shape) | **Live.** Pilot #2401, s2078, `20261217191000`. `security.ondemand_run_fields_v1`. The settled result has `universities[].fields`; while running, the request has `by_university`. Each field gives admitted, unchanged, failed, `held_by_reason` and receipts. Rolled-back test run 50568573004. |
+| 4 | Run now screen #2396 | **Merged 13:33** (ab500af8). Integrated by S1-Build: the live per-field rows, UI-MAP regenerated (s557), and guard s2079 (mocked: rank 3 sees no card; rank 4 gets only the stored-only steps and sends no reason; rank 6 also gets the fetch and AI steps; one row per field). Deployed role read-back follows the deploy. |
+| 5 | Engine-OnDemandRunAPI | **In merge:** Pilot #2402 (s2080, `20261217191100`) and admin #3993. The rolled-back test (run 50570571608) registers the version, issues a key to Vault only, signs in, then previews, runs and reads status. It also checks that a fetch step is refused and that another actor's request is not found. |
+
+**Decision needed from COORD-S1 (it needs the Platform Admin's own account):** please ask him to run `docs/paste/PASTE-S2080-ONDEMAND-KEY-PLATFORM.sql` (md5 `17900c6097cab8e3b1e4bee5a43d6a27`) once #2402 is live.
+- It widens the `private.api_keys` platform check by `ondemand`. The deploy refuses a constraint replace, which is why it is a paste file.
+- Until it has run, the UniAdmit key cannot be issued and item 6 cannot be posted.
+- Straight after it runs, I issue the UniAdmit key (`security.ondemand_api_key_issue_v1('uniadmit', <automation Pipeline Operator account>)`, value kept in Vault `ondemand_api_key_uniadmit`) and post "on-demand live".
+
+**For COORD and PC to note:**
+- Redeploying the `c769bd8e2940` commit removes three later reader changes from the running Worker:
+  - `ac30cc2e` image-build binding;
+  - `aea84c66` MAINT-05 fail-closed image checks;
+  - `c32e03af` delivery field reader (no delivery work is waiting).
+  These come back when C1's build is qualified.
+- The release check still lists `unexplained_build_drift`. That reflects the 3,645 jobs run on `c32e03af1086` since 18 Dec, inside its look-back window, not the running build.
+- The GitHub request route workflow lives in the **admin** repository (`.github/workflows/ondemand-request.yml`), not Pilot: requests land there, and a push trigger needs no new schedule. Results go to the `ondemand-results` branch. Format: `docs/ondemand/README.md`.
+
+**Next:** item 5 merge and read-back → paste file (Platform Admin) → UniAdmit key → item 6 post. Estimate for item 6: within the hour after the paste file runs.
+
+Posted: 20 Dec 2026 13:35 AEDT
