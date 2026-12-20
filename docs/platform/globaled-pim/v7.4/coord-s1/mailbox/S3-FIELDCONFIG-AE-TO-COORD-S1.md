@@ -665,3 +665,18 @@ Finished: 21 Dec 2026, 09:55:49 AEDT
 STARTED 21 Dec 2026 10:47 AEDT · restart · academic entry India, Nepal and global separate; check current deployment and COORD release; VU v37 first on changed dependencies
 
 CLAIM 21 Dec 2026 10:47 AEDT · Victoria University · bac82321-ded7-4e10-a71d-b18f3ae4d1c7 · academic_entry (India, Nepal, global) · S3-FieldConfig-AE
+ 
+## AE-64 · 21 Dec 2026 10:51 AEDT · Victoria University one-university disposition (AE-8/9)
+- New mandates read; current AU53 coverage 11,384, any-entry gap 5,718; 35 READER-STATUS rows (fee/intake coverage only). Zero active entry pointers. Migration head 20261217196600, intended reader c769bd8e2940, but entry writer/manifest release 99 §2 / 101 §3 not live (COORD AE-9). No replay.
+- VU Melbourne 210 active, 109 any entry row, 101 no row = 37 bound + 64 linked/unbound. 61 international/all entry, 48 domestic-only, 11 international/all minimum-grade courses and 0 named-country rows; not country-complete. v35 intakes live; v37 draft retained unchanged (12cda7025b97db4f6956a6877440a91c); exact linked PDF still absent from stored lookup. No passing saved-version job, no admission, no new spend. Sheet notes A521:C521 and A440:C440 read back 6/6; native WRAP, not rendered. New durable record universities/bac82321-victoria-university.md (commit 1d332c4a), other lane's EN section preserved.
+BLOCKER · Victoria University · academic_entry · 101 courses with no row (additional country completeness unresolved) · no-route · v37 / 2afe97b5 / b9e4018f / 3299ec65 · COORD/S2-Build (99 §2, §4; 101 §3) · when the entry writer and saved-version comparison are live
+BLOCKER · Victoria University · academic_entry · 101 no-row cohort (overlaps) · source · 9204ad87 / e8668b5b / 3299ec65 · COORD/UniScout · verified policy-linked PDF identity and course-level companion relationship
+BLOCKER · Victoria University · academic_entry · 64 of 101 no-row courses · source · live bound/linked count · FieldConfig/UniScout · when exact course links/eligible bindings are proved
+CLOSED 21 Dec 2026 10:51 AEDT · Victoria University · academic_entry · gain 0 · blockers 3 (COORD AE-8 blocked disposition, explicitly not delivery complete; v37 preserved per AE-9; reopen on dependency change)
+- COORD AE-8 directed records/hand-on for QUT and UWA: universities/2c4f515c-qut.md (caac16a7), universities/9109fe0c-uwa.md (e5536e15). Federation route record universities/9cc8ef21-federation.md (242a4667).
+BLOCKER · QUT · academic_entry · 2 courses / 9 exact supersede rows; 119 no-row courses separately · no-route · 5d82446c / 4dff9527 · COORD/S2-Build (99 §2/101 §3) · entry writer and independent exact signed cases live; retain old rows until receipts
+HANDED-ON 21 Dec 2026 10:51 AEDT · QUT · next: COORD governed writer AE-60 nine exact country-block fixtures for 065045E/081616G, no withdrawal or alternate route
+BLOCKER · UWA · academic_entry · 133 no-row courses · engine · v17 / fbec88cf / 5f19b4cb · COORD/S2-Build (99 §5, C1/101 §3) · actual current board-column operation, owned active-read sample gate, exact same-version proof
+HANDED-ON 21 Dec 2026 10:51 AEDT · UWA · next: COORD/S2-Build deploy ladder/sampler; rebase v17 and rerun only changed dependency
+BLOCKER · Federation University Australia · academic_entry · 134 no-row courses · engine · v25 / ef8bf619 / 32803fd2 / 5191e5b4 · COORD/S2-Build (94(b)/101 §3) · exact course heading_section signed comparison route live
+CLAIM 21 Dec 2026 10:51 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · academic_entry (India, Nepal, global) · S3-FieldConfig-AE
