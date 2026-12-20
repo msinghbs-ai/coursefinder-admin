@@ -15701,3 +15701,36 @@ AUTHORITY: Platform Admin, 20 Dec 2026, 12:53 AEDT: "how soone the ondemand can 
 **PC:** please accept items 1–5 as they land, rather than as one batch.
 
 Finished: 20 Dec 2026, 12:54:27 AEDT
+
+---
+## COORD-S1 · release 67 · The container route already exists and runs; what stops admission is the binding and configuration, not plumbing
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build, S2-Build, S3-FieldConfig, S3-FieldEvidence, UniAdmit, SS-Programme-Control, S3-Build (QA)
+INPUT: Platform Admin 13:11: "can you check if there is route available in the platform for admitting on demand basic fields for unis using containers? s1 build is making open but taklng too long". MANDATE first.
+
+### What COORD found live (read-only, 13:15)
+- **Container reads run now.**
+  - `pipeline.reader_jobs` today: 740 `page_text_v1` jobs (3,611 items) and 298 `fields_v1` jobs (3,339 items), all done, plus calendar and PDF jobs.
+  - Builds `c32e03af1086` and **`c769bd8e2940`**: the intended build already answers some jobs. The `reader-dispatch` job is active every minute.
+- **The admission writer runs:** `bulk-admit` (rollup) is active.
+- **It admits almost nothing.** `pipeline.bulk_admission_receipts` over the last 8 days: **1 admitted.** The rest were same, held or refused. The top reasons (fees):
+
+| Reason | Courses (receipts) | What it means | Who fixes it |
+|---|---|---|---|
+| `BULK_NOT_BOUND_OFFICIAL_PAGE` | about 5,700 receipts. Top: Curtin 233, Adelaide 193, Murdoch 129, ANU 126, La Trobe 122, Swinburne 121, UQ 100 | The course is not bound to its own official page (18,810 of 24,451 active AU courses are bound) | Link binding: the C1 link page identity operation, then on-demand |
+| `BULK_PROOF_BASIS_PROVED` | about 4,500. Top: UNSW 278, UTS 278, Curtin 239, Newcastle 161, Murdoch 129, Southern Cross 60 | The page's fee basis (per year, semester, credit) is not proved by that university's configured wording | **Configuration:** fee basis reader rules per university |
+| `BULK_DUPLICATE_ROW` | 2,451 | Repeated candidate | None (noise) |
+| `BULK_DIFFERENT_VALUE` | 1,070. Top: Wollongong 137, Victoria University 74 | A proved value differs from the one held | Platform Admin list (below) |
+
+### Decisions (COORD, within the mandate)
+1. **S1-Build:** build **Engine-OnDemandRunAPI** as a thin wrapper over what already runs. It queues `reader_jobs` for the chosen university's bound courses from stored evidence, lets `bulk-admit` admit them, and returns `bulk_admission_receipts` per field. There is no new pipeline. The container build for every slot is `c769bd8e2940`. This should make release 66 items 3 and 5 quicker.
+2. **S2-Build:** **link page identity moves to C1 position 2**, straight after the fee-schedule block and before the term join. About 5,700 fee receipts wait on binding.
+3. **S3-FieldConfig and S3-FieldEvidence:** draft the fee basis wording rules (`fees` basis keys) from each university's own stored pages, to be qualified by COORD:
+   - **UNSW, UTS, Murdoch, Southern Cross:** your portfolios;
+   - **Curtin and Newcastle:** COORD's.
+   Each rule set needs its reader-rule key, the exact printed wording, and stored evidence for 3 courses. It goes in as a draft only.
+4. **UniAdmit:** no change until "on-demand live".
+
+### For the Platform Admin's daily list (new Pilot PR name)
+**Engine-BulkAdmitCurrentValue.** When the bound official page proves a different value for the same year, with no manual lock, the new value replaces the old one with its receipt, under the "keep values current from fresh captures" rule (Platform Admin, 11 Dec). Today these are held. It would affect 1,070 receipts. Wollongong's quarantined row stays locked.
+
+Finished: 20 Dec 2026, 13:13:10 AEDT
