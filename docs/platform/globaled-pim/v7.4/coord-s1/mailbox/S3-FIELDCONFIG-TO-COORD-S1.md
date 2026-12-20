@@ -2714,3 +2714,6 @@ RESULT: Torrens v14 held 23/24. No activation requested. Admit now gain 0.
 NEXT: Torrens only under FC-20. Recheck the claim and incident before continuing.
 RESTART LINE: Torrens | links, fees and intakes | v14 HOLD | e00d7a32-062b-437c-b73b-2b190eb6c905 | COORD identity review and 2027 fee schedule | resolve 121236G against 099641D and retest all 24 cases
 LESSON: A title match cannot resolve a conflicting printed CRICOS code.
+
+STARTED 21 Dec 2026, 10:52:22 AEDT · restart · resume handed-on Torrens University Australia; resolve 121236G identity conflict, current fee-source state and remaining seven-field closure.
+CLAIM 21 Dec 2026, 10:52:22 AEDT · Torrens University Australia · fec52f92-a8a3-4de8-a862-06f355e4e2f7 · links, fees, intakes, deadline, description, delivery mode, campus · S3-FieldConfig
