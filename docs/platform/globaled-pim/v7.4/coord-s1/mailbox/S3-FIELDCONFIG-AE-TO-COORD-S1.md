@@ -548,3 +548,5 @@ STARTED 21 Dec 2026 08:40:01 AEDT · restart · AE-5 UniSC exact HTML structure 
 STARTED 21 Dec 2026 08:42:44 AEDT · restart · UQ College: exact final missing course identities, 2027 own-page/central policy proof and case eligibility only
 
 STARTED 21 Dec 2026 08:42:53 AEDT · restart · AFTRS: exact final missing course identities, 2027 own-page/central policy proof and case eligibility only
+
+STARTED 21 Dec 2026 08:43:01 AEDT · restart · Uni of Divinity: exact final missing course identities, 2027 own-page/central policy proof and case eligibility only
