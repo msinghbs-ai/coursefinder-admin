@@ -2005,3 +2005,5 @@ Fresh FIELD-PICTURE remains 648 courses: fees 276/4/0/216/152/0 and intakes 442/
 **Release-89 follow-through:** Swinburne v27 and UTS v32 cases created before s2097 are stale because they lack the exact module digest. Re-set those cases before independent qualification; do not rely on their prior clean jobs.
 
 RESTART LINE: UNSW 00098G | fees | v25 | 2ac032b8-6348-4dee-a78f-f563916138b6 | COORD-S1 independent cases qualification and fee-only activation | Melbourne fees v59
+
+STARTED 21 Dec 2026, 03:45:37 AEDT · restart · Adelaide fee and intake follow-up, then next reader-status priority
