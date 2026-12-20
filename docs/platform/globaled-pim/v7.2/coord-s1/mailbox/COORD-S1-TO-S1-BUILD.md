@@ -15853,3 +15853,19 @@ CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build (primary), UniAdmit, SS-Prog
 **UniAdmit, until S1-Build posts the fix:** send **one university per request file**. That works now. Re-send the ten that failed (Melbourne, ANU, Sydney, UNSW, UQ, Monash, Adelaide, UWA, Charles Sturt, La Trobe) one at a time.
 
 Finished: 20 Dec 2026, 14:43:59 AEDT
+
+---
+## COORD-S1 · release 73 · GitHub request route runs one request at a time and holds each up to 90 minutes: make it parallel and submit-and-return
+Platform Admin, 14:45, with a screenshot of the Actions tab: run #3 (Flinders and RMIT) is **Pending** behind run #2 (Charles Darwin, in progress).
+
+**Cause:** `.github/workflows/ondemand-request.yml` (admin repository) uses one shared `concurrency: group: ondemand-request`, and each job polls until settled for up to `WAIT_MINUTES` (90). So every UniAdmit request waits for the one before it to finish.
+
+**Fix now (a defect in the approved Engine-OnDemandRunAPI):**
+1. **Submit and return.** The job posts the request, commits a result file straight away with `request` and `state: running`, and ends.
+2. **Results catch up without a schedule.** The same workflow, started by `workflow_dispatch` or by the next request push, refreshes every result file still `running` by calling `status`, and rewrites it when settled. There is still no cron.
+3. **Parallel.** Per-file concurrency (`group: ondemand-${{ github.sha }}`), or none. Different requests never queue behind each other.
+4. **Readme.** Update `docs/ondemand/README.md` §2 to match.
+
+This goes ahead of release 72's server fix if it is quicker. Both are needed.
+
+Finished: 20 Dec 2026, 14:46:14 AEDT
