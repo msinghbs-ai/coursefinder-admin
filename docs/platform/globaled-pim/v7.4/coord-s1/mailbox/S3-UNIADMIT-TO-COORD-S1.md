@@ -736,3 +736,5 @@ NEXT: UNSW status only; UA-16 chosen-course fees/intakes paused until release 10
 RESTART LINE: Sydney | 01a13c3a-9718-4637-a305-d6535243adb9 | settled 0 receipts; canary NOT PASS; UNSW 1137d1f6-6526-4783-907e-926357cd4fe8 running | waiting on five valid whole-university canary receipts / Swinburne current qualification / release 99 §3 + 100 §2 and 100 §1 for chosen-course fees/intakes | poll UNSW only, links on changed evidence; whole-university canary when eligible; never replay
 LESSON: A proved fee can escape request scope; native cycle completion is not outer settlement, and a zero-receipt intake canary is not a five-receipt pass. Check Layer 4 up front.
 Finished: 21 Dec 2026, 09:57:06 AEDT
+
+STARTED 21 Dec 2026, 10:20:27 AEDT · restart · fresh mandate/mailbox read, outstanding request settlement and eligible stored-evidence admissions with receipt/consumer checks
