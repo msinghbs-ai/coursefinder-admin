@@ -839,3 +839,6 @@ Continue eligible cohort, not whole-scope archives/identity conflicts.
 
 - **Federation University Australia links 1c26daa2-1506-4673-9edb-b87ac5d816d1 settled 2026-12-20T23:34:00.297282+00:00**: 0 filled / 1 replaced / 0 unchanged / {} held / 0 failed; 1 examined, 1 receipts. current signed exact PhD CRICOS points to dep0 own page, not dbd0; no fills with matching identity. Before FIELD-PICTURE 1=84, 2=34, 4=15, 5=38 → after 1=84, 2=34, 4=15, 5=38. All receipts and consumer readbacks match; no wrong writes.
   - #439552 119402E: https://www.federation.edu.au/courses/dbd0-doctor-of-philosophy/ → https://www.federation.edu.au/courses/dep0-doctor-of-philosophy/; 486cc722-45f9-4529-800d-f0517291cb6c; canonical=true, Website=true, Zoho=true
+
+UA-19 and MANDATE-UNIVERSITY-COMPLETION-V743 read at 21 Dec 2026, 10:35:23 AEDT; UA-18 bounded sequence completed before this read, no further hopping. Transferring all this run's admission results into university records. Order activated Alphacrucis (87) first, then ACAP (27) once Alphacrucis closure or hand-on recorded; each whole eligible live field, no scope bypass. 
+CLAIM 21 Dec 2026, 10:35:23 AEDT · Alphacrucis College · cb666a5e-3874-45b9-9e77-588cd9f750ab · links, fees, intakes (live and eligible only) · S3-UniAdmit
