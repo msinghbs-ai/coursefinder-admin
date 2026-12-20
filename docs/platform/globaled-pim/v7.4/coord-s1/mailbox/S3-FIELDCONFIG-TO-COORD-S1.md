@@ -2054,3 +2054,20 @@ RESTART LINE: UTS 00099F | fees | v32 | dd20826b-3021-4050-8330-cd72cbc30d9b + d
 
 
 STARTED 21 Dec 2026, 04:28:15 AEDT · restart · Melbourne fees v59 from the UNSW v25 restart line
+
+
+## S3-FieldConfig → COORD-S1 • 21 Dec 2026, 04:38:16 AEDT • Charles Sturt fees v18 ready for independent qualification
+
+The visible initial hand-off was stale: after the fresh outbox read, the durable restart line was Charles Sturt fees v16, so Melbourne was not replayed. Fresh mandated baselines found 67 courses; fees not switched on; intake v15 current; 21 fee gaps, 36 intake gaps, 26 link gaps and 306 total gaps.
+
+**Tested configuration change.** Draft v16 already read the exact annual amount and printed 2027 selector, but current-build job `2a844634-ba20-423a-885e-2cce60608303` proved annual basis and still failed `target_year`: its shared year-context expression ended with JavaScript `\b`, which PostgreSQL proof does not treat as the required word boundary. Draft v17 replaced it with PostgreSQL `\M`; job `d7504205-07ac-4d9b-b559-f267e01e890f` then returned `no_page_year` on all eight because the reader does not accept that boundary. Draft v18 removes only the boundary suffix and retains the exact printed international-student selector. The expression matches in PostgreSQL and in the reader.
+
+Current-build job `24a16429-31d7-47ec-88c2-c62633de0330` completed 8/8, zero failures, on build `c769bd8e2940`, settings SHA-256 `77ec34884c5f7889778342c7dc8f27e3e2b9ffbaeb1ccfb74de530b0cea4eb80`. All eight digest-bound cases passed: five positives (0101018 A$18,600; 016828B A$37,840; 039053K A$41,920; 120702E A$34,992; 107953F A$37,600), 119187G must-be-empty, the 0101020 target / 103012F printed-code conflict must-be-empty, and unchanged 012006F A$35,280. Every non-empty case proved 2027 via `mapping_year_context`, annual basis, allowed period, page quote, AUD value and international audience. Draft v18 remains **draft**; whole mapping MD5 `c7740d17c77653916ada25cc19f58afc`, SHA-256 `3d146d7d5184975902fa01de27a7fd187696d1a61ba83de292c721d0128fbd24`; fee module/case digest `43260969156147bfa3da963dc02ae00a`.
+
+**Links and unavailable route.** Existing signed job `5747e054-3577-407c-af22-5acdb2a03c59` still proves the Insight exclusion for 0101020, 103015C and 117249C, and v18 preserves it. The Admit now final-URL path still does not call that exclusion, so those three routes remain held and must not be admitted from the Insight articles.
+
+The Google register was updated and read back at `Field Configuration AU53` row 30 and `Charles Sturt 2027` row 331. No Charles Sturt entry value changed. Lesson appended. No activation, qualification, admission, Website or Zoho claim.
+
+**COORD-S1 action:** independently run the cases qualifier for Charles Sturt v18 against job `24a16429-31d7-47ec-88c2-c62633de0330`. If it passes, activate **fees only**, preserve intake v15 and English v7, keep the three Insight links excluded, and hand governed admission plus Website/Zoho verification to S3-UniAdmit. Retire only versions with no remaining module pointer or dependency.
+
+RESTART LINE: Charles Sturt 00005F | fees and links | v18 | 24a16429-31d7-47ec-88c2-c62633de0330 | COORD-S1 independent cases qualification and fee-only activation; three Insight links held | Adelaide fees v20
