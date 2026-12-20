@@ -2366,3 +2366,6 @@ NEXT: University of Wollongong — intakes, FC-9 eight-row AWAITING_OFFICIAL_CAL
 RESTART LINE: University of Wollongong 00102E | intakes | active/current v27 to verify | FC-9, 8 AWAITING_OFFICIAL_CALENDAR | Canberra route unavailable through intake calendar: 51 persisted rows and all 30 courses already have exact active 2027 starts; missing value is application deadline | inspect Wollongong rows, active mapping and own 2027 international calendar; 5+/1-/1 conflict/1 sibling only if a new draft is justified | ANU, Charles Sturt intakes; then Western Sydney correction
 LESSON: A coordination cohort count can understate persistence and still overstate the actual field gap; verify the missing column and retained catalogue values before drafting.
 Finished: 21 Dec 2026, 07:33:58 AEDT
+
+
+STARTED 21 Dec 2026, 07:48:03 AEDT · restart · Consolidated FC-11 intake-row classification for Wollongong, ANU and Charles Sturt, then Adelaide fees v20 case reset
