@@ -171,3 +171,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:04:26 AEDT · EN-25 Western Sydney: Named Clinical Science/Doctor Medicine exception is 7 in each band; bachelor pathways to teaching are not the named Master of Teaching and must not inherit the latter's scores.
 
 - 21 Dec 2026 · AE UTS · current e25e5fe8 and historical f2195a3a: central 2027 UG/PG PDF links identify exact separate editions; UG parser is unparsed because Course Code crosses a column boundary. Preserve distinct AISSC grade points, ISC %, actual/predicted IB, GCE, and missing Nepal column. Repeated CRICOS across majors needs exact row scope; domestic 2026 selection and UG scores cannot supply PG or international course requirements. Require current signed grid and reviewed case proof, never hand-observed positional scores as admissions.
+
+- 21 Dec 2026, 07:05:32 AEDT · EN-26 Newcastle: Mobility eligibility distinguishes undergraduate and postgraduate scores; shared URLs and summer program codes without level-specific binding do not select those minima. Bridging completion equivalence is not a minimum to enter the bridging course.
