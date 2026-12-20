@@ -281,3 +281,23 @@ Platform Admin, 13:28: "your one and only job is to make it happen."
 Fees and intakes stay as in UI-11. Run the links step first, because fees read from the linked page.
 
 Finished: 20 Dec 2026, 13:29:30 AEDT
+
+---
+## COORD-S1 · UI-13 · Throwaway-BasicAdmitNow: callable by chats as well as the button, and no reason anywhere
+Platform Admin, 13:31: "it can be called by chat, button in ui with no reason requirement."
+
+There are three ways to call it. All run the same function, with the same result, and **none takes a reason**:
+1. **Button:** "Admit now" on the Data delivery card and on each Universities row (rank 4+).
+2. **Chats without a browser:** an endpoint `POST /admit-now` with `{ "universities": [...], "fields": ["links","fees","intakes"] }`.
+   - It signs in with a lane key (the same key store as Engine-OnDemandRunAPI, one key per lane).
+   - It returns the same per-field result.
+   - Add it to the `ondemand-run` edge function if S1-Build has that ready; otherwise use a thin edge function `admit-now`.
+3. **Chats with GitHub only:** a request file `docs/ondemand/requests/<lane>-<time>.json` with `"action": "admit_now"`. The same workflow calls the endpoint and writes the result file.
+
+**The function:**
+- `public.admin_basic_admit_now_v1` for signed users;
+- `public.svc_basic_admit_now_v1(p_lane, …)` for the key route, recording the lane as the actor.
+
+**Issue the UniAdmit key** with the PR, and record where it is stored, never its value.
+
+Finished: 20 Dec 2026, 13:31:52 AEDT
