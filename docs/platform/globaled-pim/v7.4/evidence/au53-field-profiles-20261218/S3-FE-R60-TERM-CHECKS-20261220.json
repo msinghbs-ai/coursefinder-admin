@@ -7,9 +7,9 @@
     "admin_main": "d9e72777740f77b6813399f6e637e56930561e03",
     "shared_drafts": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FC-GO8-R60-DEADLINE-DRAFTS-20261220.json",
     "shared_review_queue": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FC-GO8-R60-ABSENCE-REVIEW-20261220.csv",
-    "audit": "docs/platform/globaled-pim/v7.2/coord-s1/2026-12-19/UNIADMIT-GO8-ONE-SHORT-AUDIT-20261220.csv",
+    "audit": "docs/platform/globaled-pim/v7.4/coord-s1/2026-12-19/UNIADMIT-GO8-ONE-SHORT-AUDIT-20261220.csv",
     "previous_source_return": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FE-GO8-R59-20261220.json",
-    "spec": "docs/platform/globaled-pim/v7.2/coord-s1/2026-12-20/s2-build/C1-OPERATION-SPECS-DRAFT.md",
+    "spec": "docs/platform/globaled-pim/v7.4/coord-s1/2026-12-20/s2-build/C1-OPERATION-SPECS-DRAFT.md",
     "op2_comparison_only": "Pilot #2391 224bca2ca33009e68b7f81f8bc6106c81261c428 cloudflare/reader-burst/container/ops/op-term-date-join.ts"
   },
   "scope": "Use the one draft set in Admin #3959. This supplement supplies per-term comparison inputs and exception controls, not another submission or alternate activation. All other settings stay unchanged.",
@@ -269,7 +269,7 @@
       "site": "St Lucia",
       "evidence_id": "b5fcd191-9669-480d-8ca6-82fb16c9861e",
       "sha256": "d570b0a2f89514fd017673321b022462f774cade664fd10f4314ee8bbffe7a6b",
-      "source_record": "docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S3-FIELDEVIDENCE-TO-COORD-S1.md • 19 Dec 09:02 review",
+      "source_record": "docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S3-FIELDEVIDENCE-TO-COORD-S1.md • 19 Dec 09:02 review",
       "expected": "Both standard starts corroborated on the course copy. Reject domestic dates. Retain the S1 past hold. S2 agreement is a control only."
     },
     "cohort_checks": {

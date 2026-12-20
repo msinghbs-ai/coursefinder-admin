@@ -12,8 +12,8 @@
     "liveWrites": 0,
     "scope": "2027 international semester fee, AU Bond University. No annual conversion. No use of the total program cost as tuition. Separate 2026 evidence needs its own year and test.",
     "basis": {
-      "uniFinder": "https://github.com/msinghbs-ai/coursefinder-admin/blob/564277dabfabc36f1ab38710fc3536e4e96a9a5a/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md",
-      "controlOrder": "https://github.com/msinghbs-ai/coursefinder-admin/blob/e85415c10c440a326f716f74090ac6d807c456ca/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md",
+      "uniFinder": "https://github.com/msinghbs-ai/coursefinder-admin/blob/564277dabfabc36f1ab38710fc3536e4e96a9a5a/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md",
+      "controlOrder": "https://github.com/msinghbs-ai/coursefinder-admin/blob/e85415c10c440a326f716f74090ac6d807c456ca/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md",
       "reader": "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c07b5b6d51dc0d3121a266543d77ee0a5b443c7a/supabase/functions/coverage-sweep/ondemand.ts",
       "pageActions": "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c07b5b6d51dc0d3121a266543d77ee0a5b443c7a/supabase/functions/ondemand-crawl/page.ts",
       "caution": "S1-Build reports drift on page.ts. Recheck the active action validator. The test uses local ECMAScript matching, not the live reader."
@@ -317,7 +317,7 @@
   },
   "UWA": {
     "owner": "S1-UniFinder-Recovery via COORD-S1",
-    "source": "https://github.com/msinghbs-ai/coursefinder-admin/blob/5472b5c5630929b1c4e05b681543a36a1def2898/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md",
+    "source": "https://github.com/msinghbs-ai/coursefinder-admin/blob/5472b5c5630929b1c4e05b681543a36a1def2898/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md",
     "status": "HELD. As a control for the next suitable qualification only. No v17 or broad change to UWA course page matching.",
     "firstFailure": "The live rule is handbook only. A separate study-page example exists for Doctor of Optometry 0101919. Six of the seven pages with this wording already have a start date according to UniFinder.",
     "evidenceRefPrefix": "22a31c57",

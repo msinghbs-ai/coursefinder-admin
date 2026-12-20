@@ -7,9 +7,9 @@
   "checked": "20 Dec 2026 AEDT",
   "baseline": {
     "admin": "1d1a44382702b771fc3cc5ce227907441ecf6ff8",
-    "audit": "docs/platform/globaled-pim/v7.2/coord-s1/2026-12-19/UNIADMIT-GO8-ONE-SHORT-AUDIT-20261220.csv",
+    "audit": "docs/platform/globaled-pim/v7.4/coord-s1/2026-12-19/UNIADMIT-GO8-ONE-SHORT-AUDIT-20261220.csv",
     "register": "docs/platform/globaled-pim/v7.2/coord-s1/2026-12-18/coord-exports/AU53-PROVIDER-FIELD-REGISTER-v3.csv",
-    "related": "docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md at b44831d70a2c8b26a0b58dd800fe19236e86dec4 • release 59",
+    "related": "docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md at b44831d70a2c8b26a0b58dd800fe19236e86dec4 • release 59",
     "pilot_ref": "e48778443ec40067afe5eddf548bc93d525d9ea9",
     "inspected": [
       "supabase/migrations/20261217185500_cf247_s2060_relative_closing_date.sql",

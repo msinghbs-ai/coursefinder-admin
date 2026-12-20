@@ -5,8 +5,8 @@
   "authority": "COORD-S1-TO-S1-BUILD.md release 60; Platform Admin offshore decision and conditional absence instruction. Release 57 column-role map.",
   "basis": {
     "prior": "docs/platform/globaled-pim/v7.4/evidence/au53-field-profiles-20261218/S3-FE-GO8-R59-20261220.json",
-    "audit": "docs/platform/globaled-pim/v7.2/coord-s1/2026-12-19/UNIADMIT-GO8-ONE-SHORT-AUDIT-20261220.csv",
-    "spec": "docs/platform/globaled-pim/v7.2/coord-s1/2026-12-20/s2-build/C1-OPERATION-SPECS-DRAFT.md",
+    "audit": "docs/platform/globaled-pim/v7.4/coord-s1/2026-12-19/UNIADMIT-GO8-ONE-SHORT-AUDIT-20261220.csv",
+    "spec": "docs/platform/globaled-pim/v7.4/coord-s1/2026-12-20/s2-build/C1-OPERATION-SPECS-DRAFT.md",
     "prior_outbox_commit": "b44831d70a2c8b26a0b58dd800fe19236e86dec4"
   },
   "controls": [

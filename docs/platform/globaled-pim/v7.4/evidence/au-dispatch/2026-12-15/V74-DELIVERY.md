@@ -1,7 +1,7 @@
 # StudySearch v7.4.3 — Simplified Architecture and delivery plan
 
 PC-V74-PARALLEL-01 • Programme Control • 15–20 December 2026 • Australia/Melbourne  
-[Copy a role brief](./V74-ROLE-BRIEFS.md) · [Live mailbox](../../../../v7.2/coord-s1/mailbox/README.md) · [Provider board](./Provider-board.csv)
+[Copy a role brief](./V74-ROLE-BRIEFS.md) · [Live mailbox](../../../coord-s1/mailbox/README.md) · [Provider board](./Provider-board.csv)
 
 **Outcome.** A valid first-party value goes from an active registration to the correct course, survives the next validation and appears correctly to students. One bad record cannot stall the batch. Use the existing implementation and established PostgreSQL fields. This plan assigns outcomes and review work. Existing authorisations govern every edit and release.
 

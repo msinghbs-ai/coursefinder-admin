@@ -1,6 +1,6 @@
 # Sydney 00026A, PC-V73-30 step 4: offline preparation (S2-Calendar)
 
-**Authority.** [PC-V73-20261214-30](https://github.com/msinghbs-ai/coursefinder-admin/blob/9e8e45972787a9c3af5388fe7f9e5200a4d330a3/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-30) approves the decision: seven HDR courses, option (a). Programme Control 20:25, 15 Dec (Admin #2650, item 4), sets the roles:
+**Authority.** [PC-V73-20261214-30](https://github.com/msinghbs-ai/coursefinder-admin/blob/9e8e45972787a9c3af5388fe7f9e5200a4d330a3/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-30) approves the decision: seven HDR courses, option (a). Programme Control 20:25, 15 Dec (Admin #2650, item 4), sets the roles:
 - **S2-Calendar** owns the offline preparation. This file is that preparation.
 - **S1-UniFinder-Recovery** keeps step 4, but runs it only **after Engine-V74 A1 is deployed and inactive-version isolation has been demonstrated**, and within its original authority.
 - **No live save or qualification now.**

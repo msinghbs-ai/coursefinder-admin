@@ -45,7 +45,7 @@ Required reference · [University gap-fill recipe v0.8](../../UNIVERSITY-GAP-FIL
 
 PC-V743-AU53-18 · Platform Admin direction, 18 Dec 2026 · existing authority only
 
-One pickup covers the available AU53 queue. A release, a blocked dependency, a mailbox reply or a single university review is a checkpoint. Continue with the next executable item in the same session. Apply this process to newly arrived results at safe boundaries. The queue persists in [your existing outbox](../v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md). This does not create a background worker, booking or schedule.
+One pickup covers the available AU53 queue. A release, a blocked dependency, a mailbox reply or a single university review is a checkpoint. Continue with the next executable item in the same session. Apply this process to newly arrived results at safe boundaries. The queue persists in [your existing outbox](coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md). This does not create a background worker, booking or schedule.
 
 ### Work order
 
@@ -92,7 +92,7 @@ PC-V743-AU53-22 · 18 Dec 2026 · Platform Admin direction. This replaces the pa
 
 PC-V743-AU53-19 · 18 Dec 2026 · standing draft assignments PC-S3-FC-04 and PC-S3-FE-04 for the two existing chats. This extends PC-V743-AU53-18. COORD retains qualification and release. No new access, schedules, captures, spending or write authority.
 
-**One pickup covers the available queue.** Use the five [outboxes](../v7.2/coord-s1/mailbox/) on Admin main and pending records for claims. COORD maintains the release order and confirms current blanks. S3 can take a documented ready item or do the bounded reference check below without asking for another task. Avoid duplicating COORD's live checks. Use the same IDs and evidence references across all lanes.
+**One pickup covers the available queue.** Use the five [outboxes](coord-s1/mailbox) on Admin main and pending records for claims. COORD maintains the release order and confirms current blanks. S3 can take a documented ready item or do the bounded reference check below without asking for another task. Avoid duplicating COORD's live checks. Use the same IDs and evidence references across all lanes.
 
 ### Work order after #3635–#3637
 

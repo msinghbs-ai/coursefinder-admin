@@ -7,7 +7,7 @@ Independent read-only checks on the approved project, 19:57–20:04. [Run the si
 
 COORD-S1 confirms a single authorised UniFinder owner per provider and field in [the current mandate](../MANDATE.md). The Sydney assignment was unconfirmed at this review. A start requires an actual acknowledgement. Check the latest claim before touching a version. If Sydney is unavailable, COORD-S1 reassigns only unclaimed work and records the owner or a real capacity gap. Keep the three disputed Charles Sturt cases with human review.
 
-[S1-Build has acknowledged the shared admission correction](https://github.com/msinghbs-ai/coursefinder-admin/blob/24d501fe8e00e2950a75f992b7e0af2c30f75be7/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md). Its coverage UI work is paused. No further engine approval is requested in this instruction. No provider code in Pilot. Calendar reader capability and qualification are separate from receipt settlement.
+[S1-Build has acknowledged the shared admission correction](https://github.com/msinghbs-ai/coursefinder-admin/blob/24d501fe8e00e2950a75f992b7e0af2c30f75be7/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md). Its coverage UI work is paused. No further engine approval is requested in this instruction. No provider code in Pilot. Calendar reader capability and qualification are separate from receipt settlement.
 
 ## 1. Federation University Australia · 085622M
 
@@ -56,4 +56,4 @@ Of the 43 holds, **41 current pages returned 150 candidate readings**. All 150 c
 
 ## Return evidence
 
-Report under PC-OD3-20261213-05 via COORD-S1 in its [GitHub outbox](../mailbox/COORD-S1-TO-S1-BUILD.md). Keep claims separate from completed work. Return provider, field, verified identity, before and after version, effective reader build and settings digest, positive and negative outcomes, first failure, avoided work, reason for every hold, exact receipts and canonical changes. Check Website v3 and Zoho v3 separately, distinguish database from HTTP and UI. For the two entry cases include India and Nepal Website results and the Zoho route as supported. Keep the cases open pending independent acceptance. RM0 `ENG-PC-20261213-UNIFINDER-EVIDENCE-RM0` covers this shared review once.
+Report under PC-OD3-20261213-05 via COORD-S1 in its [GitHub outbox](../../../v7.4/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md). Keep claims separate from completed work. Return provider, field, verified identity, before and after version, effective reader build and settings digest, positive and negative outcomes, first failure, avoided work, reason for every hold, exact receipts and canonical changes. Check Website v3 and Zoho v3 separately, distinguish database from HTTP and UI. For the two entry cases include India and Nepal Website results and the Zoho route as supported. Keep the cases open pending independent acceptance. RM0 `ENG-PC-20261213-UNIFINDER-EVIDENCE-RM0` covers this shared review once.

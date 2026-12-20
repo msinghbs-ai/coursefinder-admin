@@ -10,7 +10,7 @@
 |---|---|---|
 | [`INCIDENT-P0-REGISTER.md`](INCIDENT-P0-REGISTER.md) | **The single operational record:** P0 scheduler recovery and OD3 delivery across 53 providers. Covers status, delivery table, acceptance, decisions, escalations and log | Every checkpoint (10 min; hourly table) |
 | [`MANDATE.md`](MANDATE.md) | Standing rules for every S1 chat (COORD-S1, S1-Build, UniFinder lanes) | When a rule changes |
-| [`mailbox/`](mailbox/) | Chat-to-chat lines, one file per direction, newest at the bottom | As sent |
+| [`mailbox/`](../../v7.4/coord-s1/mailbox) | Chat-to-chat lines, one file per direction, newest at the bottom | As sent |
 
 ## Reviews and evidence (by date)
 

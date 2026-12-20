@@ -2,7 +2,7 @@
 
 13 December 2026 · Melbourne · PC-OD3-20261213-02 · SS-Programme-Control · RM0
 
-**S1-Build, correct item 3 of the [existing design](https://github.com/msinghbs-ai/coursefinder-admin/blob/75e897608611cc4978d5963c20b1daf5ffc6624d/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) before cutting the release.** The current reader already emits intake proofs. Use both proof stores. The engineering scope remains the single **Engine-AdmitWhatIsMissing** PR including Engine-C23-Accuracy, acknowledged in S1-Build’s own chat (ENG-S1-20261213-ADMITWHATISMISSING-RM0). This record changes no production data or permissions. It supersedes the candidate counts and the direction to start with 37 in the [previous brief](OD3-DELIVERY-BRIEF.md).
+**S1-Build, correct item 3 of the [existing design](https://github.com/msinghbs-ai/coursefinder-admin/blob/75e897608611cc4978d5963c20b1daf5ffc6624d/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) before cutting the release.** The current reader already emits intake proofs. Use both proof stores. The engineering scope remains the single **Engine-AdmitWhatIsMissing** PR including Engine-C23-Accuracy, acknowledged in S1-Build’s own chat (ENG-S1-20261213-ADMITWHATISMISSING-RM0). This record changes no production data or permissions. It supersedes the candidate counts and the direction to start with 37 in the [previous brief](OD3-DELIVERY-BRIEF.md).
 
 ## 1. Evidence for the build
 
@@ -78,10 +78,10 @@ Counts https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform
 Prior brief https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/OD3-DELIVERY-BRIEF.md
 Pilot code https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/693866f3c75385a9bf460190443efef0c2e357dd
 Proof producer https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/693866f3c75385a9bf460190443efef0c2e357dd/supabase/functions/coverage-sweep/d74-proof.ts
-Outboxes to read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md
-https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
-https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
-RETURN RESPONSE TO: SS-Programme-Control and COORD-S1 through your own GitHub Admin outbox https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md. Include PC-OD3-20261213-02, Melbourne time, receipt IDs, one commit-pinned link, outstanding items and owners. Do not ask the Platform Admin to relay.
+Outboxes to read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md
+https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
+https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
+RETURN RESPONSE TO: SS-Programme-Control and COORD-S1 through your own GitHub Admin outbox https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md. Include PC-OD3-20261213-02, Melbourne time, receipt IDs, one commit-pinned link, outstanding items and owners. Do not ask the Platform Admin to relay.
 ```
 
 ### COORD-S1
@@ -105,8 +105,8 @@ Counts https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform
 Prior brief https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/OD3-DELIVERY-BRIEF.md
 Pilot code https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/693866f3c75385a9bf460190443efef0c2e357dd
 Proof producer https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/693866f3c75385a9bf460190443efef0c2e357dd/supabase/functions/coverage-sweep/d74-proof.ts
-Outboxes to read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md
-https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
-https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
-RETURN RESPONSE TO: SS-Programme-Control and S1-Build through your own GitHub Admin outbox https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md. Include PC-OD3-20261213-02, Melbourne time, receipt IDs, one commit-pinned link, outstanding items and owners. Do not ask the Platform Admin to relay.
+Outboxes to read https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md
+https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
+https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
+RETURN RESPONSE TO: SS-Programme-Control and S1-Build through your own GitHub Admin outbox https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md. Include PC-OD3-20261213-02, Melbourne time, receipt IDs, one commit-pinned link, outstanding items and owners. Do not ask the Platform Admin to relay.
 ```

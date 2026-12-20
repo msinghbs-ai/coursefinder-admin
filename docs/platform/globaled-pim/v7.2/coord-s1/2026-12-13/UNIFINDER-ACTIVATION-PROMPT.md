@@ -15,7 +15,7 @@ READ FIRST (GitHub admin repo msinghbs-ai/coursefinder-admin, main):
 - docs/platform/globaled-pim/v7.2/coord-s1/MANDATE.md (section 1 "Current UniFinder assignments", section 2 rules)
 - docs/platform/AGENT-OPERATING-MODEL.md, section "Fault ownership and simplification at every review"
 - docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/UNIFINDER-DELIVERY.md and UNIFINDER-STORED-EVIDENCE.sql (run each SELECT separately)
-- docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md, entry "PC-OD3-20261213-05"
+- docs/platform/globaled-pim/v7.4/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md, entry "PC-OD3-20261213-05"
 
 AUTHORITY: configuration only, through existing service routes: mapping versions (security.uni_adapter_mapping_save_v1), provider reader rules (security.reader_rule_set_v1), calendar route, link and binding routes. No branch, pull request, migration or engine code (RULE 0). No paid capture: all evidence below is already stored. Qualify on stored positive AND negative examples; post QUALIFIED with provider, module and version; COORD-S1 switches it on. Never infer a year, month or date from unrelated text, never splice quotes, never combine campuses. Where configuration cannot express a case, hold it and write one line CAPABILITY GAP with a minimal example to COORD-S1; continue the others.
 

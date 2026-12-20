@@ -3,7 +3,7 @@
 COORD-S1, 20 Dec 2026. Platform Admin request (18:40): every Australian university gets current, vetted readers for all data fields, and the course link and academic entry Google Sheet is updated university by university.
 
 **Chat:** S3-FieldConfig (ChatGPT). This replaces its earlier 22-university portfolio (PC-S3-FC-05): it now owns all 53 AU universities.
-**Outbox:** `docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md`.
+**Outbox:** `docs/platform/globaled-pim/v7.4/coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md`.
 
 ## Read first (admin repo, in this order)
 1. `docs/platform/globaled-pim/v7.4/MANDATE-V743.md` and `MANDATE-ONDEMAND-V743.md`.

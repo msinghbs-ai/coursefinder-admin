@@ -6,7 +6,7 @@ PC-V743-AU53-01 · Platform Admin approval · 17 Dec 2026 AEDT · globalED PIM
 
 **Mandates (read first, every chat):** [General mandate](MANDATE-V743.md) · [On-demand job mandate](MANDATE-ONDEMAND-V743.md) · [Admit now configuration recipe](RECIPE-ADMIT-NOW-FIELD-CONFIG.md) · [AU readers for every field](AU-READERS-ALL-FIELDS-BRIEF.md) · [Runtime inventory](RUNTIME-INVENTORY-V743.md) · [Readers not switched on](READERS-NOT-SWITCHED-ON-BRIEF.md)
 
-[COORD-S1](COORD-S1.md) · [S1-Build](S1-Build.md) · [Delivery and tests](evidence/au-dispatch/2026-12-15/V74-DELIVERY.md) · [AU53 scope](evidence/au-dispatch/2026-12-15/Provider-board.csv) · [Programme Control mailbox](../v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md)
+[COORD-S1](COORD-S1.md) · [S1-Build](S1-Build.md) · [Delivery and tests](evidence/au-dispatch/2026-12-15/V74-DELIVERY.md) · [AU53 scope](evidence/au-dispatch/2026-12-15/Provider-board.csv) · [Programme Control mailbox](coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md)
 
 ## Authority and ownership
 
@@ -114,4 +114,4 @@ Start with Melbourne stored evidence. Inventory each existing comparison and its
 
 ## S3 draft support · PC-S3-AU53-01
 
-[FieldConfig](S3-FieldConfig.md) prepares assigned Extraction Rules. [FieldEvidence](S3-FieldEvidence.md) prepares Acceptance Rules on separate scopes. Both report through the [mailbox index](../v7.2/coord-s1/mailbox/README.md). Existing qualification, activation, engineering and admission authorities are unchanged.
+[FieldConfig](S3-FieldConfig.md) prepares assigned Extraction Rules. [FieldEvidence](S3-FieldEvidence.md) prepares Acceptance Rules on separate scopes. Both report through the [mailbox index](coord-s1/mailbox/README.md). Existing qualification, activation, engineering and admission authorities are unchanged.

@@ -47,10 +47,13 @@ Admit every value a university publishes, from its own stored pages, verified, a
 - **One reader version per university and field (Platform Admin, 20 Dec 2026 20:27):** keep only the latest proven version. When a new version is proven and switched on, every older version for that university is retired in the same step (`security.uni_adapter_mapping_retire_v1`). Never retire the current version before the new one is proven.
 - A gap the configuration cannot express is one line to COORD-S1. The value stays unwritten.
 
-## 6. Current programme
-- **UNTETHER-01** (`globaled-pim/v7.2/coord-s1/2026-12-19/V743-UNTETHER-PROGRAMME.md`): one generic core, configuration extracted from code, one cutover, then retirement.
-- **On-demand design:** `globaled-pim/v7.2/coord-s1/2026-12-20/V743-ONDEMAND-RUN-DESIGN-AMENDMENT.md`.
-- **Decision note:** `globaled-pim/v7.2/coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`.
+## 6. Where things live (Platform Admin, 20 Dec 2026 20:31)
+- **Everything for v7.4.3 is under `docs/platform/globaled-pim/v7.4/`**: mandates, recipes, briefs, design, evidence, and the chat mailboxes in `v7.4/coord-s1/mailbox/`. Older version folders (v7.2, v7.3) are history only; never write there.
 
-## 7. On-demand admission
+## 7. Current programme
+- **UNTETHER-01** (`globaled-pim/v7.4/coord-s1/2026-12-19/V743-UNTETHER-PROGRAMME.md`): one generic core, configuration extracted from code, one cutover, then retirement.
+- **On-demand design:** `globaled-pim/v7.4/coord-s1/2026-12-20/V743-ONDEMAND-RUN-DESIGN-AMENDMENT.md`.
+- **Decision note:** `globaled-pim/v7.4/coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`.
+
+## 8. On-demand admission
 Read `MANDATE-ONDEMAND-V743.md` for the on-demand job: how it is called, overwriting, the container route, and how the engine and the on-demand tools are kept apart.

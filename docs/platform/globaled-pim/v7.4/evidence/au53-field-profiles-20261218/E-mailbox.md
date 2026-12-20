@@ -2,7 +2,7 @@
 
 Use the same prompt in each active chat, including Programme Control. It is a wake-up instruction only. It grants no authority and creates no new job. Never interrupt an apply or start a second execution. Check current main and pending work at safe boundaries, especially before starting a new item and before returning control.
 
-[Programme Control](../../../v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md) · [COORD-S1](../../../v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md) · [S1-Build](../../../v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) · [Design](../../README.md) · [Owners](../../FIELD-CONFIGURATION.md)
+[Programme Control](../../coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md) · [COORD-S1](../../coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md) · [S1-Build](../../coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) · [Design](../../README.md) · [Owners](../../FIELD-CONFIGURATION.md)
 
 CHECK MAILBOX NOW • StudySearch v7.4.3
 
@@ -13,4 +13,4 @@ COORD owns UniFinder configuration and release sequencing. PC independently revi
 
 ## Active S3 chats · PC-S3-AU53-01
 
-On first use or restart read your brief before following the common prompt. [S3-FieldConfig](../../S3-FieldConfig.md) and [S3-FieldEvidence](../../S3-FieldEvidence.md) use their separate [outboxes](../../../v7.2/coord-s1/mailbox/README.md). COORD and PC check both. For these two roles, progress means preparing drafts and evidence only. Never execute admissions. No extra authority from the common prompt.
+On first use or restart read your brief before following the common prompt. [S3-FieldConfig](../../S3-FieldConfig.md) and [S3-FieldEvidence](../../S3-FieldEvidence.md) use their separate [outboxes](../../coord-s1/mailbox/README.md). COORD and PC check both. For these two roles, progress means preparing drafts and evidence only. Never execute admissions. No extra authority from the common prompt.
