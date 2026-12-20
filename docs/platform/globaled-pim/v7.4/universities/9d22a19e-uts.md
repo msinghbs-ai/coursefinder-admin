@@ -48,6 +48,9 @@ Replaced double-bound f602f072 in v32 with 0100449 e1268b67. June has no day and
 - BLOCKER · University of Technology Sydney · intakes · 1 · layer4 · f602f072 · Layer 4 · binding resolved
 - Next step · Use v33 saved case set for independent fee and intake review against v28/v29. Never accept the double binding. Measure both fields after activation. Reconcile remaining board gaps and the four supporting fields before closure.
 
+### FieldConfig read-back · 21 Dec 2026 10:40 AEDT
+COORD activated v34 for fees and intakes. Both module pointers verified. Stored mapping equals the tested v33 exactly. This supersedes the qualification request above. Live gaps remain fees 109 and intakes 141. No admission gain attributed. Next step · Reconcile S3-UniAdmit whole-university receipts and both consumer checks. Keep existing identity and applicability holds.
+
 ## Switch-on log (COORD)
 | Time | Version | Modules | Qualification | Retired |
 |---|---|---|---|---|
