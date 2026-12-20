@@ -244,3 +244,5 @@ English coverage 7/7 → 7/7; 0 gaps. 7/7 active English overall, zero missing c
 
 ### EN-53 · UQ College Limited · English · 21 Dec 2026, 07:19:43 AEDT
 English coverage 4/4 → 4/4; 0 gaps. 4/4 active English overall; zero missing confirmed; active fees/intakes6, no English pointer and v4/v5/v6 no English mapping key. Historical G says reopen on changed key or verified conflict; fewer than five distinct courses in provider, no new first-write cohort; no draft/test/activation/admission. COORD distinguish complete coverage and unavailable English reader qualification; ask for governed small-provider qualification if needed, never fabricate positives or replay retained receipts. Sheet UQ College 2027 E12:J12, L12 and index H55 updated/verified local row. Next AU53 end-of-pass reconciliation.
+
+STARTED 21 Dec 2026, 07:20:45 AEDT · restart · AU53 English end-of-pass reconciliation; verify every recorded cohort, close partial UNSW/Melbourne classification and current English pointer gate
