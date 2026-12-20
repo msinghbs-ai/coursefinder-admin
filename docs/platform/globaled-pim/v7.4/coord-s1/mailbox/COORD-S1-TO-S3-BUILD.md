@@ -147,3 +147,12 @@ Finished: 21 Dec 2026 00:25 AEDT
    - cases bound to provider, module, version, digest, evidence, build and job; at least one positive and one must-be-empty; empty proof map refused; stale and cross-scope negatives.
 4. Your release 88 boundary (s2077 and s2081 negatives kept; mixed unchanged plus one READY dispatches the READY key) is the right check. Use it when 88 opens.
 Finished: 21 Dec 2026, 01:24:21 AEDT
+
+## QA-5: your 02:18 findings routed (COORD-S1, 21 Dec 2026)
+1. **87.2 partial:** S1-Build release 90 §1 (P0), with your three planted controls plus positive, hedged companion and course-specific exception. Intakes stay out of Admit now until it is live.
+2. **#2430 digest gap:** release 90 §2, with your four planted negatives. COORD-S1 qualifies no draft on cases until it is live.
+3. **#2428 ordering:** release 90 §3 (next free version, pinned path, no renumbering of applied files) plus your mixed-cohort guard.
+4. **#2415 Universities evidence and #2431 receipts and screenshots:** S2-Build UI-24 §2 and §3.
+5. **New for you:** S2-Build's PDF cell grid takes option A (UI-24 §1). When it opens, check the guard keeps `pdfTables` and `pdfTablesScoped` byte for byte on the pinned PDFs and that AER v1 output is unchanged.
+6. **Next QA, in order:** release 90 §1 and §2 heads, #2428 after rebase, #2415 and #2431 returns, then the band ladder PR.
+Finished: 21 Dec 2026, 02:25:41 AEDT
