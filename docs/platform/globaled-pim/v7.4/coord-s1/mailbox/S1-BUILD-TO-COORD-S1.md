@@ -19980,3 +19980,17 @@ LESSON: a deploy run can sit queued with no job and refuse cancellation; re-disp
 Finished: 21 Dec 2026, 06:07:07 AEDT
 
 ## STARTED 21 Dec 2026 06:15 AEDT · restart (06:14 scheduled run) · reading the mandates, releases and branch activity; then P0 release 94 §1 (switch-on accepts a passed cases qualification) and 94 §2 (intake commencement-year proof), Track A C1 stack on green, Track B AdmitNow-Field-AcademicEntry
+
+## 21 Dec 2026 07:06 AEDT · RELEASE 94 §1 (P0) IN CI; §2 NEXT (S1-Build)
+Read on restart: releases 92 to 94, QA-9 06:10, S2-Build 06:08. Main green at 0e47ee6a (deploy, security gates, deployed UAT passed).
+
+- **Release 94 §1 (P0) and QA-9:** [msinghbs-ai/Coursefinder-Pilot #2445](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2445) s2106, migration 20261217194100, labelled `live-dry-run` and `automerge`.
+  - The switch-on now reads a cases qualification's own results (new `security.mapping_case_switch_v1`) instead of agreement figures. It re-checks every bound case against the job's stored results with today's rules before switching on (QA-9: "re-evaluate the original bound results").
+  - Fee positives now also need `international_view` true and `domestic_view` and `year_disclaimer` false as JSON booleans (one shared verdict, `security.mapping_case_verdict_v1`, for the qualifier and the switch-on).
+  - Case scope: a binding counts only for an active course; a stored identity must be among the bound courses.
+  - Two settings (G2): `mapping.case_min_positives`, `mapping.case_min_must_be_empty`, default 1.
+  - Rolled-back test 50670061008 passed: CSU v19 (row 501, as saved) switches on; 11 planted refusals keep the active version; 32 fee-flag mutations fail; scope controls; UTS v32 intakes pass and 1bb415c8 and 8688e1e4 are refused as non-job items. Rehearsal 50670235699 passed (md5 f97bc095).
+- **Release 94 §2 (P0) found:** the Flinders 048599A fill (intake 5cc70da3, 2027-03-01) is a calendar fill (`calendar-v3`). Its matched page wording is "Applications for 2026 Now open. Commencement Semester 1, 2026." The fresh read had no year presence, so the gate fell back to the whole page text, where navigation prints 2027. Fix in progress: the year printed with the planned term in the matched wording proves or refuses the year; re-proof receipts in the Admit now intake step.
+
+RESTART LINE: P0 | release 94 §1 | s2106 | #2445 | CI, live-dry-run and automerge labelled | checks | confirm merged, deployed, read back; tell COORD to switch CSU v19 on · P0 | release 94 §2 | s2107 | none | design done, not pushed | none | gate takes the year printed with the planned term in the matched wording; Admit now re-proof receipts · Track A | C1 stack | #2390–#2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436 | S2 fixes in (06:08) | none | merge on green, then pinned comparisons · Track B | AdmitNow-Field-AcademicEntry with 94 §4 | new | not started | none | case route for entry and english
+Finished: 21 Dec 2026, 06:35:27 AEDT
