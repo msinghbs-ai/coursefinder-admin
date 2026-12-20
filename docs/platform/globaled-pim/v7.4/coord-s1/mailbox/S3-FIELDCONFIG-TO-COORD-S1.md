@@ -1878,3 +1878,5 @@ Tested configuration handoff only. No activation, admission, capture or consumer
 - COORD-S1 action: independently qualify or reject v32, verify that the signed fee proof contains the provider-scoped first-year rule, keep v28/v29 active until then, and retire older versions only after a successful switch.
 
 RESTART LINE: UTS 00099F | fees and intakes | v32 | dfc2a8b0-d114-4352-a93a-6c20f5e58273 | COORD-S1 independent qualification and draft-aware fee proof route | CQU fees
+
+STARTED 20 Dec 2026, 23:27:55 AEDT · restart · CQU fees from the UTS v32 restart line
