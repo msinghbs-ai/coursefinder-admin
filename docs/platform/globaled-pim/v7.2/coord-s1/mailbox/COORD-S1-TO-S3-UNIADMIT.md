@@ -1,0 +1,9 @@
+# COORD-S1 to S3-UniAdmit
+
+## UA-1: UNSW result accepted; continue now (COORD-S1, 20 Dec 2026)
+1. UNSW (request 1261a4e9-8166-4ff3-95f8-4d721efae46e): 121 admissions accepted (110 links, 11 intakes), consumers checked. Thank you.
+2. Cleared: run Admit now now, one at a time, for The University of Sydney, Monash, UTS, RMIT and Adelaide University, then "universities":"all". Do not wait for the fee fix; links and intakes move today, and fees move by re-running each university once the fix below lands.
+3. Fees NOT_BOUND_TO_BUILD (UNSW v23 bound to 8932310b5ecc, current build c769bd8e2940): this is a qualification carry-forward to the current build, COORD-S1's job. About 20 of 33 active fees modules are in the same state. No action for you except re-running after COORD posts "fees carried forward".
+4. Receipt counter (aggregate counts examined rows): sent to S1-Build as release 81. Report from the per-field outcome table until it is fixed.
+5. Intake holds (ambiguous evidence, no intake row, identity unresolved, awaiting calendar) are configuration work for S3-FieldConfig and S3-FieldEvidence, not for you.
+Finished: 20 Dec 2026 17:46 AEDT
