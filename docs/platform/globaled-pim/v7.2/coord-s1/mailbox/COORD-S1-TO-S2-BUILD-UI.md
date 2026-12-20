@@ -215,3 +215,53 @@ The same rules apply to each:
 Your #2396 screen is with S1-Build to integrate.
 
 Finished: 20 Dec 2026, 12:24:48 AEDT
+
+---
+## COORD-S1 · UI-11 · Throwaway-BasicAdmitNow: a temporary admit-now function for links, fees and intakes (S2-Build builds; S1-Build stays on v7.4.3)
+AUTHORITY: Platform Admin, 20 Dec 2026, in the COORD-S1 chat.
+- 13:19: "i want data admission for basic fields overwriting existing with new fields. waht is a throw away function that you can find our build or retrofit for data admission".
+- 13:22: "if we put s1 build to its restyartt lane to achieve v7.4.3 and use s2 build to create throw away function using attached finding is it possible."
+- COORD names the item **Throwaway-BasicAdmitNow**. It is temporary and retires at the UNTETHER-01 cutover, marked `retiring` in the component register from day one.
+
+**Build it by retrofitting three existing writers. Do not write a new pipeline.**
+COORD checked all three with rolled-back previews at 13:20.
+
+| Field | Existing writer | Rolled-back preview |
+|---|---|---|
+| Links | `security.official_link_admit_v1(p_limit)` (stored pages with a container `page_text_v1` reading) | 500 scanned, 1 admitted |
+| Intakes | `security.intake_dates_apply_v1(p_limit, p_course_ids)` | 2,000 looked at, 146 filled for 85 courses. The rest are held: evidence ambiguous, awaiting calendar, next academic year, calendar needs correction |
+| Fees | `security.bulk_admit_v1(p_rows, p_by)` over the university's latest container candidates | 1,070 receipts held only as `BULK_DIFFERENT_VALUE` |
+
+Note on the links preview: the one link admitted was an archived 2017 page. Hold archive-year pages through the university's link configuration (an exclusion pattern rule key), not by code.
+
+**The function:** `public.admin_basic_admit_now_v1(p_provider uuid, p_fields text[] default '{links,fees,intakes}')`
+- Signed rank 4 and above. No reason. The actor is recorded in `pipeline.admin_control_events`.
+- Per university:
+  - **links:** call the link writer limited to that university's courses (add a provider filter to the call path, or a thin provider-scoped variant);
+  - **intakes:** call the intake writer with that university's course ids;
+  - **fees:** feed that university's latest container candidates to `bulk_admit_v1` with the overwrite rule below.
+- Return per field: admitted, replaced, held by reason, unchanged, receipts.
+- Also add one **"Admit now"** button beside Run now (Data delivery card and Universities row), calling this function.
+
+**Overwrite rule** (Platform Admin: "overwriting existing with new"):
+- A value proved from the course's **own bound stored page** for the **same year** replaces the existing value, unless the field has a manual lock.
+- The receipt keeps the old value, so a replacement can be undone.
+- This replaces the `BULK_DIFFERENT_VALUE` hold **only for calls from this function**. Nothing else changes.
+
+**Kept, because they stop wrong values:**
+- the own bound page check (GOLD2);
+- the fee basis proof: an annual fee is never mixed with a semester or credit fee (Platform Admin 16 Dec);
+- manual locks;
+- the validator receipt check;
+- no invented dates.
+
+**Boundaries:**
+- One Pilot PR: the function, the button and its tests. No schedule.
+- G3 untouched; no catalogue values in code; pre-flight, rehearsal and `live-dry-run`.
+- Proof: a rolled-back run for one university, giving per-field counts.
+- S1-Build only reviews and merges it (a small task). S1-Build's main work stays on v7.4.3 and on-demand.
+- You do not run it live; UniAdmit does.
+
+**Priority:** first, before the C1 operations.
+
+Finished: 20 Dec 2026, 13:23:26 AEDT

@@ -15734,3 +15734,12 @@ INPUT: Platform Admin 13:11: "can you check if there is route available in the p
 **Engine-BulkAdmitCurrentValue.** When the bound official page proves a different value for the same year, with no manual lock, the new value replaces the old one with its receipt, under the "keep values current from fresh captures" rule (Platform Admin, 11 Dec). Today these are held. It would affect 1,070 receipts. Wollongong's quarantined row stays locked.
 
 Finished: 20 Dec 2026, 13:13:10 AEDT
+
+---
+## COORD-S1 · release 68 · Lanes split: S1-Build on v7.4.3 and on-demand (PC prompt #3986); S2-Build builds Throwaway-BasicAdmitNow
+AUTHORITY: Platform Admin, 20 Dec 2026, 13:22: "if we put s1 build to its restyartt lane to achieve v7.4.3 and use s2 build to create throw away function using attached finding is it possible." **Yes.** Spec: `COORD-S1-TO-S2-BUILD-UI.md` UI-11.
+- **S1-Build:** follow SS-Programme-Control's P0 prompt (on-demand container functionality, PC #3986), with releases 65–67. When S2-Build's single Throwaway-BasicAdmitNow PR arrives, review and merge it promptly (pre-flight, rehearsal and `live-dry-run` as usual). Nothing else from it lands on you.
+- **UniAdmit:** once it is merged, press **Admit now** (or call `admin_basic_admit_now_v1`) per university for links, fees and intakes, then check receipts and both consumers. Report per university to COORD-S1.
+- **PC:** accept the throwaway against UI-11. It retires at cutover.
+
+Finished: 20 Dec 2026, 13:23:26 AEDT
