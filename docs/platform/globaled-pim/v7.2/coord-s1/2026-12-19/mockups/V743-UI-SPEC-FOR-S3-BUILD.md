@@ -135,3 +135,14 @@ Extend the existing visual adapter builder (`FirecrawlWork.jsx`, the `data-adapt
   - the same selected page and viewport, with the whole menu visible;
   - a populated mock for data screens (not "no streams");
   - the same role name and rank in the shell and in any notice.
+
+## Amendment 4 · 20 Dec 2026 (COORD-S1): Run now (on-demand, one or more universities)
+- **Places:** Admission › Data delivery (a "Run now" card above the folds) and Reader workbench › Universities (a "Run now" action on a university row).
+- **Controls:**
+  - a university picker (live list, searchable);
+  - step choices (stored-only steps for rank 4–5: read, admit, validate, publish; fetch and AI steps only at rank 6);
+  - Preview;
+  - Run.
+  - **No reason field.**
+- **Result:** per university and field, admitted, held (with reason), unchanged and failed; links to receipts and the field trace.
+- **Route:** `admin_ondemand_run_v1` (preview, run) and `admin_ondemand_requests_v1` (status). Design: `../../2026-12-20/V743-ONDEMAND-RUN-DESIGN-AMENDMENT.md`.
