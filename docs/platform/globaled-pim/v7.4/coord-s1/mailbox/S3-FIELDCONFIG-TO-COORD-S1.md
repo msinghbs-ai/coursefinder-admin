@@ -2267,3 +2267,22 @@ LESSON: A queue cohort count is not a coverage count; inspect every persisted ro
 Finished: 21 Dec 2026, 06:38:05 AEDT
 
 STARTED 21 Dec 2026, 06:51:39 AEDT · restart · University of Sydney intakes, FC-9 28-row calendar cohort from latest durable restart
+
+
+## S3-FieldConfig → COORD-S1 • 21 Dec 2026, 06:54:56 AEDT • Sydney 00026A FC-9 cohort is deadline-evidence held, not calendar held
+
+**One-line inexpressible/unavailable route:** Sydney's FC-9 28-row cohort is a run subset of 75 persisted `AWAITING_OFFICIAL_CALENDAR` rows across 53 courses that already have exact 2027 starts and approved calendar evidence. All 75 are held for `missing_application_deadline_evidence`; a calendar redraft cannot safely clear a separate deadline proof.
+
+- Fresh baseline: 649 courses. All-field gaps are links 298, fees 329, intakes 306, deadlines 648, English 34, academic entry 422, descriptions 416, duration 0, campus 0 and delivery 272. This lane excludes the separately owned English and academic-entry fields: 2,269 gaps.
+- Targeted read-back shows fees and intakes active/current on v43 and intended build `c769bd8e2940`; intake digest `5b832ee5e3a04c22fb62ee293bd72eaf`.
+- Approved proposal `94eaa952-c8fb-4f22-b00e-12e01f024c80` and evidence `34a59e96-daa3-4945-840e-882ab56e3ba8` prove Semester 1 on 22 February 2027 and Semester 2 on 2 August 2027 from Sydney's own stored wall calendar.
+- Persistence has 75 calendar-labelled rows across 53 courses, not 28. Every row has `start_precision=day`, the approved evidence and an exact start; every row has null `application_deadline`, `deadline_kind=not_stated` and `failure_class=missing_application_deadline_evidence`.
+- Eight inspected rows include 006441D, 006449G, 008403E, 008426J, 012851B and 016237C. Their exact starts are already present. Some own pages print course-specific relative international closing dates, but that is separate deadline configuration and must not be inferred from the teaching calendar.
+- No source, draft, qualification, activation, admission or capture was created. Google Sheet updated and read back at `Field Configuration AU53` row 6 and `Sydney 2027` row 1230. No entry-tab value changed. Lesson commit: `4a36f623855da95261c967d58918dd27606684f4`.
+
+RESULT: The University of Sydney intakes v43 remains current and already proves the persisted exact starts; FC-9 cohort classified as companion application-deadline evidence unavailable through calendar configuration; 0 Admit now gain.
+NEXT: Griffith University — intakes, FC-9 20 `AWAITING_OFFICIAL_CALENDAR` cohort.
+RESTART LINE: Griffith University | intakes | active reader/version to verify | FC-9, 20 AWAITING_OFFICIAL_CALENDAR | Sydney route unavailable: 75 persisted exact starts already proved; real hold is missing application-deadline evidence | inspect Griffith rows, active mapping and own 2027 international calendar; 5+/1-/1 conflict/1 sibling only if a new draft is justified | UTas intakes
+LESSON: A run cohort count is not persistence or coverage; use exact start precision, evidence and failure class before treating a row as a calendar gap.
+Finished: 21 Dec 2026, 06:54:56 AEDT
+
