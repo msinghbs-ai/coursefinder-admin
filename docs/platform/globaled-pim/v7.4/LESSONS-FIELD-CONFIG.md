@@ -62,3 +62,10 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 01:28:31 AEDT · Swinburne · intakes · Intake case qualification must assert the exact array row count and one-to-one matching for every expected date. Job `ad8314a9-220e-4891-8c76-a65b4aec5e76` retained the v27 draft settings while reusing stored reads: all seven non-empty cases had two separately proved rows, and the negative stayed empty. A conflict control should assert what the page actually prints, while keeping the course binding held for independent review.
 
 - 21 Dec 2026, 02:37:06 AEDT · UTS · intakes · Two stored copies can return the same intake rows while only one proves the international audience. Job `849890a3-42a6-4256-874b-7f5e1e7e519b` matched all eight typed v32 cases on build `c769bd8e2940`; every selected positive had `international_view=true`, while the negative remained empty. Use only audience-proved pages as positive qualification cases, assert exact row count and values, and keep shared-code/title bindings as explicit conflict controls.
+
+
+## 21 Dec 2026 — exact case binding must be created after the binding release
+
+- `mapping_qualify_case_set_v1` now pins each case to the draft module digest in `mapping_module_sha256`; cases submitted before s2097 do not carry that binding and must be re-set.
+- For UNSW v25 fees, the eight cases were created after s2097 and all share module digest `7b806b38d347409467620e5ee6e11e0b`. The one authorised rerun, `2ac032b8-6348-4dee-a78f-f563916138b6`, matched five new positives, one must-be-empty page, one old-year conflict that stayed empty and one unchanged admitted control.
+- A clean historical job is useful evidence but is not a substitute for a current digest-bound case cohort. Always check the case row's module digest before handing a draft to COORD-S1 for independent qualification.
