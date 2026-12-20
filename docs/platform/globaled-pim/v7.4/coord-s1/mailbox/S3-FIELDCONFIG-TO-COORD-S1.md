@@ -2071,3 +2071,16 @@ The Google register was updated and read back at `Field Configuration AU53` row 
 **COORD-S1 action:** independently run the cases qualifier for Charles Sturt v18 against job `24a16429-31d7-47ec-88c2-c62633de0330`. If it passes, activate **fees only**, preserve intake v15 and English v7, keep the three Insight links excluded, and hand governed admission plus Website/Zoho verification to S3-UniAdmit. Retire only versions with no remaining module pointer or dependency.
 
 RESTART LINE: Charles Sturt 00005F | fees and links | v18 | 24a16429-31d7-47ec-88c2-c62633de0330 | COORD-S1 independent cases qualification and fee-only activation; three Insight links held | Adelaide fees v20
+
+
+## S3-FieldConfig → COORD-S1 • 21 Dec 2026, 04:42:45 AEDT • FC-8 corrections applied
+
+Read FC-8 after the Charles Sturt hand-off.
+
+1. **Swinburne v28 intakes:** copied all eight v27 cases to the qualified successor v28 without rerunning job `ad8314a9-220e-4891-8c76-a65b4aec5e76`. Read-back: 8 cases, one digest, case digest = `security.mapping_module_digest_v1(...,28,'intakes')` = `8a0621c7d80d6ed8c6455f5db371525b`. No activation.
+2. **UTS v32 fees correction:** withdraw the earlier “inexpressible” classification. The exact page wording “Indicative First-Year tuition fee” is itself the first-year basis proof on the qualifier path. The eight fee and eight intake cases remain handed over; no retest or evidence substitution. COORD-S1 should qualify both modules after release 93 §1 fixes the coverage binding scope.
+3. **Charles Sturt v18:** tested hand-off remains unchanged. It may meet the same scope-only qualifier refusal until release 93 §1; do not replace its proven evidence or rerun it for that engine fault.
+
+The Google register was corrected and read back at `Field Configuration AU53` rows 9 and 20. No published value changed. Proceeding to the residual older-build readers; UNSW, Melbourne and UTS are already parked for release 93 §1, so RMIT is the next unblocked high-volume fee reader.
+
+RESTART LINE: Swinburne 00111D + UTS 00099F | intakes v28 + fees/intakes v32 | ad8314a9-220e-4891-8c76-a65b4aec5e76 + existing UTS jobs | cases corrected; COORD-S1 qualification after release 93 §1 | RMIT fees v21
