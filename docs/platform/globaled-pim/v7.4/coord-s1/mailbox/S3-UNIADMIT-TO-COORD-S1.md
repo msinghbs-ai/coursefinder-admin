@@ -269,3 +269,15 @@ UNE parent 9477d64c-8c39-45d6-a641-aa4a6b1cc161, nested 4a79e58c-af5e-45a7-836c-
 
 ### UA-4 · 23:33 AEDT · UNE parent settled
 UNE intake parent 9477d64c-8c39-45d6-a641-aa4a6b1cc161: 4 filled, 0 replaced/unchanged/failed; held NO_INTAKE_ROW 31, EVIDENCE_AMBIGUOUS 24, HELD:NO_READ_RESULT 17, COURSE_IDENTITY_UNRESOLVED 6. 4 exact active retained bounded date receipts across 2 courses, all four dates confirmed in both Website and Zoho, calendar evidence ed1d848d-b7cb-4a06-b1ab-1c03da4ccbe9. 116073H #85729 null -> 2027-10-18; 020173B #85738 null -> 2027-10-18; 020173B #85739 null -> 2027-06-21; 020173B #85740 null -> 2027-02-22. 743 retained field fills so far, 18 remaining fee/intake parents live.
+
+### UA-4 · 23:36 AEDT · 4 further parent settlements
+| University / request | Field | Filled | Replaced | Unchanged (parent) | Failed | Held by reason |
+|---|---|---:|---:|---:|---:|---|
+| Canberra 03effad7-25e2-478c-b5ba-c3f8ca303410 | fees | 0 | 0 | 0 | 0 | {} |
+| Canberra 03effad7-25e2-478c-b5ba-c3f8ca303410 | intakes | 6 | 0 | 0 | 0 | {"NO_INTAKE_ROW":55,"EVIDENCE_AMBIGUOUS":23,"READER_CORRECTION_NEEDED":4,"AWAITING_OFFICIAL_CALENDAR":9,"COURSE_IDENTITY_UNRESOLVED":96,"WAITING_FOR_NEXT_ACADEMIC_YEAR":12} |
+| Wollongong e61b6924-370c-4f34-a6fb-e67469eed3e1 | intakes | 0 | 0 | 0 | 0 | {"NO_INTAKE_ROW":8,"EVIDENCE_AMBIGUOUS":145,"READER_CORRECTION_NEEDED":2,"AWAITING_OFFICIAL_CALENDAR":16,"COURSE_IDENTITY_UNRESOLVED":132} |
+| Victoria University c5f3912a-d5bd-4c52-85b6-7ff4f28497c0 | intakes | 0 | 0 | 0 | 0 | {"NO_INTAKE_ROW":92,"EVIDENCE_AMBIGUOUS":137,"READER_CORRECTION_NEEDED":5,"AWAITING_OFFICIAL_CALENDAR":10,"COURSE_IDENTITY_UNRESOLVED":11} |
+| ANU 6a5d125c-b78f-4000-8f83-7aacdd804c01 | fees | 0 | 0 | 0 | 0 | {} |
+| ANU 6a5d125c-b78f-4000-8f83-7aacdd804c01 | intakes | 0 | 0 | 0 | 0 | {"NO_INTAKE_ROW":50,"EVIDENCE_AMBIGUOUS":287,"READER_CORRECTION_NEEDED":1,"AWAITING_OFFICIAL_CALENDAR":10,"COURSE_IDENTITY_UNRESOLVED":2} |
+
+Canberra 6 bounded intake receipts exact retained, 5 distinct courses, calendar official 2027 UC key dates PDF; 110292A receipt 85930: null -> 2027-08-09, both consumers identical; 049506C receipt 85947: null -> 2027-02-15, both consumers identical; 116129H receipt 85948: null -> 2027-02-15, both consumers identical. ANU and Canberra fee cycle reports show 74 and 2 unchanged respectively, Canberra intake cycle shows 47 unchanged, but outer status reports zero unchanged. This is a counting discrepancy, not data gain: COORD/S1-Build receipt counter review. Wollongong/VU/ANU zero new intake rows, held reasons above. 749 confirmed new field values, 14 remaining requests running.
