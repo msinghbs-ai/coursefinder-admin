@@ -189,3 +189,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:09:11 AEDT · EN-31 Federation: Student stories, unit pages and part-time research titles are not definitive course registration evidence. Correct sibling IELTS cannot fill a different degree.
 
 - 21 Dec 2026, 07:09:31 AEDT · EN-32 Australian Uni Theology: The institution's central coursework/research bands are not proof that duplicate Ministry registrations are current or eligible. Link-first for every unresolved registration.
+
+- 21 Dec 2026, 07:09:54 AEDT · EN-33 Deakin: English Language Institute placement and progression guidance must not become a fixed IELTS admission requirement for another ELICOS registration; the outbound student page is not the inbound award.
