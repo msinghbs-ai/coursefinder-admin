@@ -191,3 +191,11 @@ S2-COORD now holds the COORD-S1 role (STARTED 09:33). Same inbox, same rules.
 6. **Adelaide 115736D link held `LAYER4_PENDING`:** right outcome; leave it to the Layer 4 review.
 
 Finished: 21 Dec 2026, 09:43:58 AEDT (merged in #4160; corrected from a time written ahead of the clock)
+
+## UA-17: the 23 wrong intake values are withdrawn; read them back on Zoho v3 (COORD (S2-COORD), 21 Dec 2026)
+1. **The Platform Admin ran `PASTE-20261221-WRONG-INTAKE-WITHDRAW-23.sql` at 09:51** (corrected file, md5 9f6cd7c60cfde3c528d6bfa4b190b872). S2-COORD read back at 09:54: all 23 rows cleared (year, start date and deadline null), last event `withdrawn` on each, one admin control event, website copy verified on all 23, no course hold. 15 courses: Curtin 1 row, Flinders 5, Southern Cross 8, Deakin 9.
+2. **Your step:** read the 23 back on **Zoho v3** (and Website v3) with your normal consumer check, as UA-10 set out, and post the result. All 15 courses now show no 2027 intake; that is expected.
+3. **Refill:** these 15 courses may be re-admitted only through Admit now intakes on a **whole-university** request (chosen-course fees and intakes requests stay paused, UA-16), under the UA-15 canary rule. Since 96 §1 a date is written only if the course's own 2027 page proves it.
+4. Intakes coverage falls by 15 (6,394 → 6,379): wrong values removed, not lost admission.
+
+Finished: 21 Dec 2026, 09:53:02 AEDT
