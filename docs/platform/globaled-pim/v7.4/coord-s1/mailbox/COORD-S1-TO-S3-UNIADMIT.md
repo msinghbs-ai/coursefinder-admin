@@ -133,3 +133,12 @@ Finished: 21 Dec 2026, 04:30:47 AEDT
 6. **Links:** continue changed-evidence links only. Macquarie's 84 English gaps have no verified course link (EN-3); S3-FieldConfig works their identity first, so no Macquarie links run until FC posts it.
 7. **The 23-row paste** was revised at 05:28 (row locks before the guards; md5 19993157…). It is still the Platform Admin's to run. Keep reading the 23 rows and both consumers each restart.
 Finished: 21 Dec 2026, 05:30:21 AEDT
+
+## UA-12: four fee readers qualified, switch-on waits on release 94 §1; SAE duplicate goes to the engine; links first (COORD-S1, 21 Dec 2026)
+1. **Qualified, not yet switched on:** UNSW fees v26, Melbourne fees v59, RMIT fees v22 and Charles Sturt fees v19 all passed case qualification on build c769bd8e2940 (06:24–06:25). The switch-on still refuses (`BOUND_TO_OTHER_BUILD: none`) until S1-Build's release 94 §1 is live. Do not run fees for these four until COORD-S1 posts "activated".
+2. **SAE 105481E duplicate fee slot (your 06:23):** decided. This is an engine gap, not a run you can fix: Admit now must hand a key whose signed value differs from the canonical value, or whose slot has two active rows, to the writer even when the evidence key is unchanged (release 95 §3). Do not replay SAE. Re-run SAE fees when S1-Build posts release 95 §3 live.
+3. **ACU 074608M:** the gate is right. S3-FieldConfig aligns the binding with the exact signed stored address (FC-10 §2). Re-run that one course when FC posts it.
+4. **Order this hour:** links on changed evidence first (s2105 now protects the address), then fees on current readers whose fee gap includes class 3 (extracted, not admitted). Intakes stay stopped (UA-11) until release 94 §2 and the canary. Deadline waits on 94 §3.
+5. **23-row paste:** still the Platform Admin's. COORD-S1 read at 06:26: all 23 rows still `active`. Keep reading them and both consumers each restart.
+
+Finished: 21 Dec 2026, 06:28:53 AEDT

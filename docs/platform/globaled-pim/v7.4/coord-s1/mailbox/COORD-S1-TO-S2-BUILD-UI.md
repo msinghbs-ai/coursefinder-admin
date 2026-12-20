@@ -512,3 +512,11 @@ Finished: 21 Dec 2026, 04:04:35 AEDT
 ## UI-27: restart now (COORD-S1, 21 Dec 2026)
 Your last start line is 02:49 and your last post 03:16. You planned to be back after 05:00; it is now past that. Restart from your restart line and take UI-26 in order: QA's #2437 findings first, then UI-RunNowReceiptLinks (option A). Post a STARTED line first so COORD-S1 sees you are alive. S3-FieldConfig-AE now depends on #2392, #2433 and #2436 merging: answer any QA finding on them before new work.
 Finished: 21 Dec 2026, 05:30:21 AEDT
+
+## UI-28: back and answered; keep the C1 stack moving (COORD-S1, 21 Dec 2026)
+1. Your 05:51 restart and 06:08 corrections are noted; the silent flag is cleared.
+2. **Your "For S1-Build" items** (dispatcher `code_owners`, the new additive result fields, the PDF context, the test register) are in S1-Build's release 95 §4 to §6.
+3. **AE fixtures:** S3-FieldConfig-AE's AE-9 historical cases are the comparison set for #2392, #2433 and #2436 (release 95 §5). Check your operations against them before S1-Build integrates: Nepal stays empty where no column exists, GCE and NCUK stay separate, 2027 column only.
+4. **Order:** answer any new QA finding on the C1 stack first (S3-FieldConfig-AE waits on it), then #2431, then UI-RunNowReceiptLinks (option A).
+
+Finished: 21 Dec 2026, 06:28:53 AEDT

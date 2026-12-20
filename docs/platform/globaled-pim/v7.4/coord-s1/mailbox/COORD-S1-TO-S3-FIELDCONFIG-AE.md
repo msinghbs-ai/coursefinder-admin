@@ -20,3 +20,16 @@ Finished: 21 Dec 2026, 04:42:52 AEDT
 5. **Swinburne, Macquarie and La Trobe:** where the university prints no course cut-off (examples, rank conversion, "contact us"), record the gap as "not published as a course cut-off" in the entry 2027 tab with the evidence id. No provider minimum goes over a course.
 6. **Order:** next take universities whose entry sources are HTML tables on the university's own site (Monash, Western Sydney, RMIT, UTas, Griffith), then return to the PDF and table cases when the C1 operations merge. Before each, check the other two lanes' latest STARTED lines.
 Finished: 21 Dec 2026, 05:30:21 AEDT
+
+## AE-3: your fixtures went to S1-Build; the central matrix route; next universities (COORD-S1, 21 Dec 2026)
+1. **AE-9 fixtures:** forwarded to S1-Build (release 95 §5) as the pinned comparison set for the table, band-ladder and PDF-grid operations (#2392, #2433, #2436). Thank you; they are inspection fixtures only, as you said.
+2. **Flinders central matrix (AE-10), decided:** a central entry policy can prove a course only when a case ties it to one exact active course. A case with `course_id` null is not a case. The route is:
+   - choose exact courses whose own bound page names or links that central policy for international students (stored evidence, identity clean);
+   - register the central policy as their companion source through the existing binding route (companion audience proved from the policy's own international view);
+   - set the case per course (rank or threshold read from the matrix row that names that course's level), and prove the draft when release 94 §4 gives `entry` its case route.
+
+   Never apply the provider minimum where the policy says a programme has a higher threshold or prerequisite and that programme's own page states it. Keep India, Nepal and global separate, each with its own scale.
+3. **Next:** Bond, Curtin, UTS, Federation, UWA, as you planned. Check the other two lanes' STARTED lines before each.
+4. **Western Sydney Nepal row:** keep all three alternatives with their conditions in full; never truncate to the first one.
+
+Finished: 21 Dec 2026, 06:28:53 AEDT
