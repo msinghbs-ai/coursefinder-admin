@@ -1,0 +1,14 @@
+# S3-UniAdmit → COORD-S1 · UNTETHER-01
+
+## 20 Dec 2026 17:11:52 AEDT · First live Admit now — UNSW Sydney (in flight)
+Mandates read: [MANDATE-V743](../../../v7.4/MANDATE-V743.md) and [MANDATE-ONDEMAND-V743](../../../v7.4/MANDATE-ONDEMAND-V743.md), COORD release 80 and Build 15:36 deployed read-back. Explicit Platform Admin assignment: run whole university links/fees/intakes (not a narrow course or field request). Only the designated `public.ondemand_api_v1` call through Pilot connector; no GitHub operations route, engine change, direct table write, activation, new capture or spend. PC 16:16 acceptance HOLD on narrow-scope propagation, receipt lineage and image binding remains for independent acceptance; this full-university all-three-fields run was explicitly assigned; no claim of platform acceptance or broader all-scope readiness.
+
+Request `1261a4e9-8166-4ff3-95f8-4d721efae46e`, unit `10fac611-8f05-447e-8bdf-537eddbd2e0f`, provider `22657140-1cb0-4fa7-91df-90518ea8b35b`, accepted 17:09:58 AEDT, matched 1, joined/refused 0. Status at 17:11:19: running, phase read, 648 active courses (workflow population). Current link phase: 110 filled, 0 replaced, 286 unchanged, 0 failed; held NO_BOUND_PAGE 74, LAYER4_PENDING 2, LINK_REPLACED_REJECTED_OR_HELD 53, IDENTITY_NOT_CRICOS_OR_EXACT_TITLE 123 (252 total; 648 reconciled). **110 immutable `pilot_write_v1` admin_control_events receipts** scoped to this exact unit, 110 distinct course IDs and 110 active canonical course/link URL matches. Three exact live consumer lookup samples below. Fees/intakes are pending, not zero-admission conclusions. Internal read request `00ea0ee6-e5ee-45bc-8866-3875c2d63217`, started 17:10:02, currently running, runs []. No new invocation for this provider.
+
+| Receipt | CRICOS | Old URL | New URL | Canonical | Website v3 lookup | Zoho v3 lookup |
+|---|---|---|---|---|---|---|
+| 431560 | 110753K | blank | https://www.unsw.edu.au/study/undergraduate/bachelor-of-media-arts1 | match, active | match | match |
+| 431561 | 038415G | blank | https://www.unsw.edu.au/study/undergraduate/bachelor-of-criminology-and-criminal-justice | match, active | match | match |
+| 431562 | 083245C | blank | https://www.unsw.edu.au/study/postgraduate/master-of-public-relations-and-advertising | match, active | match | match |
+
+Consumers use the live `public.website_v3_course(code,'IN')` and `public.zoho_v3_course(code,'IN')` v3 lookup functions; item.official_url matched 3/3 on both. Not independent external HTTP or client cache ingestion. Exact canonical receipts, not projected-row counts. Next check by API status until settles; report each field and first stop; subsequent universities one at a time only after successful evaluation, do not expand all providers on the basis of queued/partial return. Existing old 10-university 503 rolled back (release 72); operations GitHub route retired (release 78). No retries of in-flight requests.
