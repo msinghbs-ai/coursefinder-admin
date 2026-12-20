@@ -2503,3 +2503,6 @@ Finished: 21 Dec 2026, 09:09:24 AEDT
 
 
 STARTED 21 Dec 2026, 09:30:02 AEDT · restart · Monash v28 saved-version job and A6011 shared-address binding check; then Flinders v28
+
+
+STARTED 21 Dec 2026, 09:50:56 AEDT · restart · FC-17 check live Monash and Flinders jobs for overlap, then UTS strict intake cases and Torrens/UQ intake gaps
