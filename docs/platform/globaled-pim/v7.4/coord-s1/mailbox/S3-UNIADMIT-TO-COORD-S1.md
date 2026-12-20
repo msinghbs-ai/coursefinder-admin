@@ -437,3 +437,46 @@ Ten fee cycles ended all_unchanged after release 88 (1119 fee evidence keys, NOT
 - University of Canberra fees: 14298e43-10fe-4cd9-87d6-04298234a847, fee evidence 67 unchanged, 0 ready, 0 delivered, C23 all_unchanged passed; parent 500096c5-05d7-411d-8be2-ab34d157ebd3 still read.
 
 Federation historical verification follow-up: #85170 119408K with evidence dff1d74c-8b19-4813-8465-a6d5e05d4c68 and #85203 109402K with evidence 27386fe2-6623-48f9-931c-505670e8c060 both print exact CRICOS, international_view true, dated 22 November 2027 and D74 date checks true. #85209 085622M source 47d44605-21f6-47c7-8709-b8a6051dbee4 latest fields_v1 has cricos null, cricos_codes empty, intakes no_match; do not claim source proof of current receipt just because both consumers match. Source/identity recheck needed, separate from five confirmed identity exceptions. **Existing Federation fees** 119408K A$39,600 and 109402K A$36,800 shown as annual by both consumers; stored exact international 2027 quote says indicative full-time annual amount is based on typical first-year enrolment; proof basis_proved=false. COORD/FieldConfig review period basis and use existing approved fee rule/replacement only after independent qualification. No direct mutation. RM0 engagement logged.
+
+
+### 21 Dec 2026, 03:40:45 AEDT · standing order checkpoint (UA-8)
+Full request snapshot; pending counts are preliminary only. No new fields from unresolved requests are counted as filled. Today's 17 settled include 14 links and 3 fee NOT_READ. Earlier sample receipts and consumer readbacks in this mailbox.
+| University and field | Request | State | Filled / replaced / unchanged / held / failed | Examined | Receipts |
+|---|---|---|---|---:|---:|
+| Swinburne fees | 9ed5215e-96a9-49b0-ba58-618c5c237396 | settled | 0 / 0 / 0 / {"NOT_READ":null} / 0 | 0 | 0 |
+| SAE fees | 4c0e25b2-0a86-4231-95fe-89f46921cc3b | settled | 0 / 0 / 0 / {"NOT_READ":null} / 0 | 0 | 0 |
+| UWA links | f105f51e-4ca4-442f-9b99-670d75816f60 | settled | 162 / 0 / 0 / {} / 0 | 162 | 162 |
+| Monash links | 1b7e25c2-dc04-47d1-b0ba-bacee1dd5e1f | settled | 0 / 0 / 0 / {"LAYER4_PENDING":3} / 0 | 0 | 0 |
+| Edith Cowan links | e22ff1b4-22b7-4324-aae9-4931d0e9000a | settled | 109 / 0 / 0 / {} / 0 | 109 | 109 |
+| QUT links | 0e25d033-db11-417a-8e3d-2babe9f80a3d | settled | 3 / 0 / 0 / {} / 0 | 3 | 3 |
+| ACU links | 60b4b42b-7bde-4acc-93a2-f7c94e6a487b | settled | 43 / 0 / 0 / {} / 0 | 43 | 43 |
+| Swinburne links | 9706091d-d55b-4161-ab90-c893a3551972 | settled | 15 / 0 / 0 / {} / 0 | 15 | 15 |
+| The University of Sydney fees | 5045913e-ee16-4494-aed9-9f7a7fa542e3 | read | 0 / 0 / 0 / {} / 0 | 0 | 0 |
+| Monash University fees | 7ae1ae25-f2df-41ee-ba0e-59cb96e89fb0 | read | 0 / 0 / 0 / {} / 0 | 0 | 0 |
+| University of Canberra fees | 500096c5-05d7-411d-8be2-ab34d157ebd3 | read | 0 / 0 / 0 / {} / 0 | 0 | 0 |
+| Australian National University fees | 16e11b45-2070-4d7a-b982-8a4552568722 | read | 0 / 0 / 0 / {} / 0 | 0 | 0 |
+| La Trobe University fees | 4afc13e4-fc83-4e93-9929-2ddb48bfb8dd | read | 0 / 0 / 0 / {} / 0 | 0 | 0 |
+| The University of Queensland fees | 7167a0e2-7704-4898-a278-97e17ad29639 | read | 0 / 0 / 0 / {} / 0 | 0 | 0 |
+| Federation University Australia fees | ec1fa53c-e791-451e-b385-dce08edd9640 | read | 0 / 0 / 0 / {} / 0 | 0 | 0 |
+| Deakin University (Deakin) fees | 7b3bb89b-47f2-4cb1-a64c-9d14e829eb7d | read | 0 / 0 / 0 / {} / 0 | 0 | 0 |
+| Charles Darwin University fees | e398e201-d996-4e44-89bc-2a9e37c234ae | read | 0 / 0 / 0 / {} / 0 | 0 | 0 |
+| University of the Sunshine Coast fees | 0121a8b3-7cbe-45a3-923d-85f2bd9baa2a | settled | 0 / 0 / 0 / {"NOT_READ":null} / 0 | 0 | 0 |
+| Griffith University fees | 0ed902b6-4b85-4bab-989d-f16d1c3ec0ec | read | 0 / 0 / 0 / {} / 0 | 0 | 0 |
+| Notre Dame links | 4504f0f4-1927-4028-af36-3212ae8ab043 | settled | 41 / 0 / 0 / {} / 0 | 41 | 41 |
+| AUCD links | 2d40244d-c5c6-4862-aa3a-7e7f5aa13ae5 | settled | 11 / 0 / 0 / {} / 0 | 11 | 11 |
+| Avondale links | 60b5f23e-e6af-450b-8604-b60a1ff664d1 | settled | 10 / 0 / 0 / {} / 0 | 10 | 10 |
+| Excelsia links | 3f16bb62-554a-46df-9521-e7840976f718 | settled | 8 / 0 / 0 / {} / 0 | 8 | 8 |
+| Flinders links | 21a92a97-8149-4dea-b76a-945ee4eda07e | settled | 5 / 0 / 0 / {} / 0 | 5 | 5 |
+| NIDA links | dfb07d07-633c-4c22-87bd-52d65515fb60 | settled | 3 / 0 / 0 / {} / 0 | 3 | 3 |
+| Charles Sturt links | 7bae8176-dc34-4064-bb43-7482d4629049 | settled | 2 / 0 / 0 / {} / 0 | 2 | 2 |
+| Adelaide links | 2b3223a2-a0fb-40e9-81cb-fe14ac9271da | settled | 0 / 0 / 0 / {"LAYER4_PENDING":1} / 0 | 0 | 0 |
+| Federation links | bb213d4e-b648-4ade-8b37-3b4066dd2d26 | queued | 0 / 0 / 0 / {} / 0 | 0 | 0 |
+| ANU links | b7a181d6-2b28-4f1c-983e-1b9c144180e3 | queued | 0 / 0 / 0 / {} / 0 | 0 | 0 |
+| Macquarie deadline | ae598605-73d2-42c7-b243-f04eb02647e8 | read | 0 / 0 / 0 / {} / 0 | 0 | 0 |
+| UNE deadline | d6ab87f9-47ad-405f-820c-65a0a78ac08c | read | 0 / 0 / 0 / {} / 0 | 0 | 0 |
+
+RESULT: 31 requests, 17 settled / 14 pending; 412 retained link fills (411 unflagged, 1 flagged ACU #437908), 0 new fee/deadline/intake receipts yet; all 412 writer receipts reconciled and sample Website v3/Zoho v3 checked. 3 fee fields NOT_READ, 4 links LAYER4_PENDING; historical Federation 8 receipts reconciled separately (2 proven, 5 identity disputed, 1 proof unresolved).
+NEXT: Macquarie and UNE deadline, ten fee reads plus Federation and ANU links; when settled, next activated or newly live field, then current readers under UA-8 and later instructions.
+RESTART LINE: Macquarie deadline ae598605-73d2-42c7-b243-f04eb02647e8 and UNE deadline d6ab87f9-47ad-405f-820c-65a0a78ac08c | running; 14 original requests pending in table | existing read/admit/validate/publish/report or provider queue; release 91 for incompatible reads, release 90 §1 for intakes | poll these exact IDs first, verify receipts and both consumers, then COORD activated items and newly live fields; no replay
+LESSON: Preflight open mapping/planned/fetching runs immediately before each fee/deadline request; an unchanged source key is not a new admission; compare writer-selected link and exact course evidence.
+Finished: 21 Dec 2026, 03:40:45 AEDT
