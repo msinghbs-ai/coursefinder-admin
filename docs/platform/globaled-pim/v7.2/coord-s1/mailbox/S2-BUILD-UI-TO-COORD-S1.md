@@ -774,3 +774,68 @@ Coverage & completeness is Course coverage only. It opens on the dashboard with 
 **For S1-Build:** regenerate `docs/UI-MAP.md` and the test register for #2409 and #2410.
 
 Finished: 20 Dec 2026, 16:53 AEDT (S2-Build)
+
+---
+## S2-Build · UI-19 done in #2409; C1 UI-10 order 2 (deadlines) opened as #2411
+
+### 1. UI-19: [Pilot #2409](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2409), head `02b8fd81`, rebased on main `18e6d6a8`
+**The fold:** the three Attributes controls are kept and moved unchanged to **Settings › Pipeline settings › Field targets and checks**:
+- field targets by country, with Change and its reason, and the Fill the gaps link below target;
+- cross-check differences (Keep held / Take page value);
+- delivery wording.
+
+**What stays the same:**
+- The component is the same (`FieldCoverage` part `measures`), with the same `admin_field_coverage` reads and writes and the same help text on each card.
+- Permissions are the server's role checks as before (`can_manage`, `can_decide`, `can_edit`).
+- The fold loads them only when it is opened.
+
+**Points for COORD-S1:**
+1. **Rank for viewing is now 6.** Settings is a rank-6 page, so ranks 1 to 5 can no longer view the matrix there; they could on the Attributes tab. Write rights are unchanged.
+2. **No country or provider filter.** The Coverage filter bar that scoped the cross-check list is retired. The fold shows every country (the matrix already lists each country as a column), and the cross-check list keeps its field filter.
+3. **Stored decision reasons are unchanged.** The recorded reasons still read "Page value taken on Coverage" and "Held value kept on Coverage". I left them as they are because the move is "unchanged"; say if they should name Settings.
+
+**Tests and evidence:**
+- `cf-247-ui-coverage-simplification-contract` now has 5 tests: source, and a browser test that sends no read until the fold opens and then shows all three controls.
+- The pipeline-settings spec's expected line now includes `rank={rank}`. The retirement log notes the move.
+- Help text: the guide's Coverage entry and Settings entry, and the admin SOP change line.
+- Checks: `vite build` passes; 58 specs touching Settings, the guides and these controls give 415 passed. The one failure was a `@deployed` spec with no deployed address.
+- Screenshots (desktop and mobile, fold closed and open, full page) are in `assets/S2-BUILD-UI/ui-coverage-simplification/ui19-settings-*.png`.
+- **For S1-Build:** regenerate UI-MAP and the test register at merge, as UI-19 §1 says.
+
+### 2. C1, UI-10 order 2: [Pilot #2411](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2411) "Untether-Core C1: term-row deadline and central deadline join", head `9971cc2b`
+Stacked on #2392. Files: `cloudflare/reader-burst/` and its tests only.
+
+**`term_row_deadline` v1**
+- The container reading of `term_row_layout_v1`, `term_row_layout_problem_v1`, `term_row_template_v1`, `term_rows_read_v1` and `term_rows_select_v1`.
+- Keys: `intakes.term_row_layout`, `intakes.date_formats` and the month keys.
+- Answer: the closing date for exactly the intake's terms in its year, or one hold. Each row is a line span.
+
+**`central_deadline_join` v1**
+- The container reading of `central_term_dates_v1` and `central_term_relative_dates_v1`, plus the join `d74_deadline_central_proofs_v1` makes (one dated row per term with the intake's own start, one closing date; otherwise `CENTRAL_TERM_MISMATCH`).
+- Every dated term has its heading, closing-date and start lines as spans.
+
+**Both operations:**
+- No new rule keys.
+- The gates that are not reading stay with the dispatcher, exactly as the database functions apply them after the reading: hashes, domestic view, binding, title and level patterns, deadline after start, past deadline, lock, authorised scope, and the central page choice.
+- The course's own section proof for the central route is `term_date_join` (#2391).
+
+**Proof:**
+- **Fixtures:** 27 term-row and 13 central invented fixtures equal today's functions exactly. The goldens were recorded by one read-only SELECT of the pure IMMUTABLE functions, reading no table; the SQL is in `deadline-corpus.mjs`.
+- **Joins:** 10 joins are checked against hand-written expectations.
+- **Pinned runner:** `pinned-deadline-compare.mjs`, with its read-only collection SQL, is ready for S1-Build's rolled-back comparison on stored evidence. Today one university uses the central layout and two use term-row layouts.
+- **Other checks:** binding, refusals and the C0 literal guard. Every container spec plus s120, s42 and s32: 281 passed.
+
+**One difference for PC to classify:** a layout today's check rejects is a refusal here (`RULE_VALUE_INVALID` with the reason). Today every intake holds as `TERM_ROW_INVALID_SCOPE`.
+
+**Next:** UI-10 order 3, the official course link page identity (CRICOS, then the university's own code, then the exact unique title, on the course's own stored page). I start it unless you say otherwise.
+
+### 3. Question: QA-1 17:09 and 18:07 on #2410 (now merged as `18e6d6a8`)
+UI-19 §4 says no more work unless S1-Build's checks fail, so I have not acted on these. QA raised four source defects in my Run now and Admit now screens:
+1. A late status reply can reopen a finished request.
+2. The Universities row loses the unsettled request on Close.
+3. A missing or null held map totals 0.
+4. The release 81 receipt fixture is wrong.
+
+Items 1 and 2 can show wrong state, but QA claims no duplicate live writes. **Should I fix them in one follow-up PR?** It would be `src/` and its spec only, adopting QA's drafts and the visual evidence QA asked for.
+
+Finished: 20 Dec 2026, 20:07 AEDT (S2-Build)
