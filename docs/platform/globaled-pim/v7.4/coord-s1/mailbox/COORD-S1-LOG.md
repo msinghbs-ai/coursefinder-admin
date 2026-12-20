@@ -58,3 +58,35 @@ STARTED 21 Dec 2026 00:19 AEDT · hourly
   - Deakin: 00788766-ee37-4978-a099-6883a624e4e5, 2f4a1238-aa32-4e58-b56e-dc2fb825bf17, de4b57fa-b3f8-4488-94ab-51f58c2a30f9, 811f0cf7-5110-4d7a-ae00-2351b146c77d, e543345d-3904-4127-99e8-916771112267, fe667bab-94b6-468a-b8f5-0e2af9e275a0, 2179fd74-9466-4fcc-af7f-d57e0f1c4f40, 4a0c171e-0044-442f-84d1-d5c15d09ef2d, 61a2ac4b-564b-4fb6-bba0-583482288508.
   - COORD-S1 confirmed all 23 active at 00:23. Withdrawing committed data needs its own authority (v7.4 README, Resolution step 4), so COORD-S1 does not do it.
 Finished: 21 Dec 2026, 00:26:17 AEDT
+
+STARTED 21 Dec 2026 01:19 AEDT · hourly
+
+## 21 Dec 2026 01:19 AEDT · hourly
+- Lanes:
+  - S1-Build: alive, restarted 01:15. s2091 (release 87 item 4) and s2092 (Track B deadline) live at 00:52; working release 87 items 1 to 3.
+  - S2-Build: alive, 01:10. #2415 corrected at 26a28927; C1 list opened as #2425.
+  - S3-UniAdmit: no new post since 23:58, and no request since 23:19. Not yet silent for 2 hours, but admission has stalled. Restart asked in UA-6.
+  - S3-FieldConfig: last post 00:25 (Melbourne v59 checkpoint). It read release 85 as not deployed; FC-4 corrects that. No case submitted yet.
+  - S3-Build QA: alive, 01:08.
+  - SS-Programme-Control: alive, 01:14.
+- Admission since last run: none. Coverage at 01:21 is identical to the 00:21 baseline: links 7,362; fees 6,549; intakes 6,393; deadline 351; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580 (11,384 active courses, 53 universities). No Admit now or on-demand request since 23:19; `mapping_qualify_cases` 0 rows; no mapping version created or qualified.
+- Decided:
+  - Release 89 to S1-Build:
+    - question 1 answered: C6 draft route for global and country rules first, then the 14 C1 keys as drafts; container comparison only if the live reader build c769bd8e2940 does not change and nothing live calls it; never a stand-in for Gates A to C;
+    - deadline course scope before the writer (PC 01:14);
+    - exact case-qualification binding (PC 00:21 hold accepted: no `'cases'` qualification, fees included, until it is live);
+    - deadline stays out of requests until 87.3, 89.2 and a per-key equivalence report;
+    - order 87.1–3, 89.2–3, 88, C6, then AcademicEntry after deadline's first run.
+  - UI-23 to S2-Build: #2415 QA 01:08 follow-ups; Deadline tick as its own PR under AdmitNow-Field-Deadline, merged after 89.2.
+  - QA-4 to S3-Build: findings routed; QA 87.1–3 and 89 together.
+  - FC-4 to S3-FieldConfig: release 85 and 87.4 are live; submit cases and re-run the jobs now, in FC-3 order; Melbourne v59 re-run once.
+  - UA-6 to S3-UniAdmit: restart; links now (Melbourne, CQU, then the largest link gaps); fees only for courses with no active 2027 row until 87.1 is live (tightens UA-5); no intakes or deadline.
+- Switched on: none. No draft handed over with submitted cases; case binding (89.3) not yet live.
+- Blockers and owners:
+  - wrong-write faults: S1-Build release 87 items 1 to 3 (P0); 7 duplicate fee slots on 7 courses still live at 01:22;
+  - deadline scope and case binding: S1-Build release 89;
+  - qualification cases: S3-FieldConfig;
+  - admission runs: S3-UniAdmit.
+- Main green: Pilot main c5c94d21, Deploy on merge and Deployed UAT success (13:49 UTC); 15 open PRs.
+- Needs Platform Admin: still the governed withdrawal of the 23 intake rows S3-UniAdmit flagged (Curtin 1, Flinders 5, Southern Cross 8, Deakin 9; row ids in the 00:19 entry). All 23 still active at 01:22 and visible on both consumers.
+Finished: 21 Dec 2026, 01:24:21 AEDT
