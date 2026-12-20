@@ -738,3 +738,44 @@ LESSON: A proved fee can escape request scope; native cycle completion is not ou
 Finished: 21 Dec 2026, 09:57:06 AEDT
 
 STARTED 21 Dec 2026, 10:20:27 AEDT · restart · fresh mandate/mailbox read, outstanding request settlement and eligible stored-evidence admissions with receipt/consumer checks
+
+### 21 Dec 2026 10:25:28 AEDT · UA-18 links first; UNSW settled; class 2 distinction
+Read fresh mandates incl new Field expectations A–D and UA-18. Build #2454 (99 §3) live; no new "AdmitNow field live"; UA-16 chosen fees/intakes still paused. **UNSW 1137d1f6-6526-4783-907e-926357cd4fe8 settled 10:17:00** after native C23 recheck, 222/222, cycle ended: fees 0 filled / 0 replaced / 0 unchanged / {} held / 0 failed; read 222; receipts 0/examined 0; intake_rows=[]; no new consumer writes to sample. FIELD-PICTURE fees 276 admitted, class2 4, class4 216, class5 152. Native report fee claim/count null despite C23 pass. COORD inspect why no outcomes counted at outer record; never replay the old request. 
+**UA-18 class 2 is not all admissible.** Before each links run I used FIELD-PICTURE class2 and latest current signed fields_v1 output from the bound evidence, hash, exact signed course identity, exact evidence/selected address, lock/Layer4 and actual URL role/edition. Live link writer gate checks address, lock, domestic and hold, not the full page-role and printed-identity checks, so whole university scope would expose old handbook pages and other-course identities. Chosen links allowed UA-16/18. All 338 keys reviewed, non-exclusive counts (archive includes dated ranges and trailing year):
+| University | Class2 | old edition | no current hash | missing/conflicting signed identity | address mismatch | no exact signed link | pending L4 | lock |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Melbourne | 158 | 129 | 2 | 29 | 9 | 131 | 23 | 0 |
+| La Trobe | 81 | 26 | 38 | 47 | 7 | 67 | 42 | 0 |
+| Macquarie | 24 | 19 | 8 | 14 | 0 | 23 | 1 | 0 |
+| Canberra | 22 | 12 | 0 | 9 | 1 | 10 | 8 | 0 |
+| Western Sydney | 20 | 14 | 11 | 16 | 0 | 18 | 6 | 0 |
+| Newcastle | 20 | 0 | 16 | 20 | 0 | 18 | 11 | 0 |
+| SAE | 5 | 0 | 0 | 5 | 0 | 0 | 0 | 0 |
+| Australian University of Theology | 3 | 0 | 3 | 3 | 3 | 3 | 0 | 0 |
+| USQ Sydney | 2 | 0 | 1 | 2 | 0 | 1 | 0 | 0 |
+| Alphacrucis | 2 | 0 | 0 | 2 | 0 | 2 | 0 | 0 |
+| Victoria University | 1 | 0 | 1 | 1 | 0 | 1 | 1 | 0 |
+Samples of blockers (S3-FC cohort, not single-case repair):
+- Melbourne: 002127B (05a0c93a-fc43-4cbe-99db-1f5cfa1f0dc2) https://handbook.unimelb.edu.au/2026/courses/960ba signed 002127B
+- La Trobe: 002915G (ab98ad74-20f6-4d24-8d40-e973d93fd5e0) https://www.latrobe.edu.au/courses/bachelor-of-psychological-science signed none
+- Macquarie: 008653J (139766a1-cb8b-4ffe-abab-7496057cae93) https://www.mq.edu.au/study/information-for/international/study-abroad-exchange-and-study-tours/abroad signed none
+- Canberra: 019936G (0a63eb71-d53a-4a43-b8e5-43df6a09b069) https://www.canberra.edu.au/future-students/study-at-uc/about-our-courses/bachelor-of-information-technology signed none
+- Western Sydney: 0100190 (5e54e1e1-1c39-4b4a-80b4-d310c78fb1f5) https://handbook.westernsydney.edu.au/2022-2023/programs/bachelor-speech-pathology-honours/index.html signed 0100190
+- Newcastle: 003693G (55d35b83-d49c-400e-802f-d3293f0926e7) https://www.newcastle.edu.au/degrees/bachelor-of-construction-management-building-honours signed none
+- SAE: 080174D (b94eb7d4-3baf-4850-947a-82aa683dd3e6) https://sae.edu.au/courses/games/bachelor-of-games-development-programming/ signed 102299E
+- Australian University of Theology: 054688E (4cfe607e-adc8-4a04-a7f6-f28859c66658) https://www.actheology.edu.au/course/MDIV20/ signed none
+- USQ Sydney: 089181K (d9c24d2e-4668-4cf9-8b02-8f45c3d9b962) https://www.unisq.edu.au/study/degrees-and-courses/graduate-diploma-of-business signed none
+- Alphacrucis: 108338K (89b5e08d-ad1a-4478-973e-acb17f05ca16) https://study.ac.edu.au/koreanstudies signed 112109M
+- Victoria University: 0101340 (ed8de0c1-2c61-456e-a6c3-bad010e015f9) https://www.vu.edu.au/vu-sydney/courses-at-vu-sydney/postgraduate-courses-vu-sydney/graduate-diploma-in-early-childhood-education signed none
+**Melbourne** 388c9b5d-98a5-448d-aac0-f6030c76e126 settled 10:23:00, 0 filled / 8 replaced / 0 unchanged / {} held / 0 failed; 8/8 examined and receipts; selected 8 old handbook → exact signed course-specific international query addresses, excludes 158 class2 (129 older editions, etc.), retains official link coverage 202/440. **La Trobe** fd613e1b-a916-47d2-b400-64e0e4f744e2 settled 10:24:00; 1 filled / 1 replaced / 0 unchanged / {} held / 0 failed; 2/2 examined and receipts, official link coverage 162→163/249, class2 81→80. All exact receipts and consumers checked:
+- #439408 093411M: https://handbook.unimelb.edu.au/2026/courses/mc-teachpr → https://study.unimelb.edu.au/find/courses/graduate/master-of-teaching-primary?residency=international; evidence d01233fa-87e4-4d34-94a2-96d9e288b2ed; canonical + Website v3 + Zoho v3 exact match
+- #439409 058718E: https://handbook.unimelb.edu.au/2026/courses/d01lf → https://study.unimelb.edu.au/find/courses/graduate/master-of-creative-writing-publishing-and-editing?residency=international; evidence e3ed0bc3-fc7e-4b45-8ec2-e4956f811802; canonical + Website v3 + Zoho v3 exact match
+- #439410 088072A: https://handbook.unimelb.edu.au/2026/courses/mc-humrlaw → https://study.unimelb.edu.au/find/courses/graduate/master-of-human-rights-law?residency=international; evidence 57c46069-d11c-4881-b69f-447c0b52b4bc; canonical + Website v3 + Zoho v3 exact match
+- #439411 080604J: https://handbook.unimelb.edu.au/2026/courses/mr-artsths → https://study.unimelb.edu.au/find/courses/graduate/master-of-arts-thesis-only/?residency=international; evidence 83e26954-8f4c-4382-bc86-e9243a2fa4c8; canonical + Website v3 + Zoho v3 exact match
+- #439412 068096C: https://handbook.unimelb.edu.au/2026/courses/mc-ir → https://study.unimelb.edu.au/find/courses/graduate/master-of-international-relations?residency=international; evidence 34f9149f-b640-4604-9382-1ec1c4813eaf; canonical + Website v3 + Zoho v3 exact match
+- #439413 061970M: https://handbook.unimelb.edu.au/2026/courses/439fs → https://study.unimelb.edu.au/find/courses/graduate/master-of-food-science?residency=international; evidence ce3e0201-8200-4cf7-90a6-9e6531315146; canonical + Website v3 + Zoho v3 exact match
+- #439414 090744C: https://handbook.unimelb.edu.au/2026/courses/b-des → https://study.unimelb.edu.au/find/courses/undergraduate/bachelor-of-design/?residency=international; evidence 651c1477-ec8b-40cc-9609-2a71c4eb682c; canonical + Website v3 + Zoho v3 exact match
+- #439415 071302J: https://handbook.unimelb.edu.au/2026/courses/mc-dphysio → https://study.unimelb.edu.au/find/courses/graduate/doctor-of-physiotherapy?residency=international; evidence 74fd543c-0c99-4166-b045-8f67d5ff86e8; canonical + Website v3 + Zoho v3 exact match
+- #439417 062549E: https://www.latrobe.edu.au/courses/bachelor-of-biomedical-science → https://www.latrobe.edu.au/courses/bachelor-of-biomedical-science?studentType=int; evidence feed8270-6737-4907-96f9-5c0609efc038; canonical + Website v3 + Zoho v3 exact match
+- #439418 110457G: NULL → https://www.latrobe.edu.au/courses/bachelor-of-visual-arts?studentType=int; evidence 8ccb9ee7-84c4-42f0-af88-6d54a9ac1e9f; canonical + Website v3 + Zoho v3 exact match
+No archive, generic pages, wrong identity or unproved URL admitted. COORD/FC please promote actual proof-ready keys and bulk rebind/current-year source fixes; a bound identity_basis alone is not a proven official link. Continuing the rest of UA-18 now.
