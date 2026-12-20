@@ -273,3 +273,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21/12/2026, 08:10:20 AEDT · Melbourne English: signed exact international-only 112780B and 113001D print IELTS 6.5/all6 and 7/all6.5, yet latest fields proof international_view=false. Do not waive audience; give exact signed cases to engine owner. Dual audience menu alone cannot prove chosen view.
 
 - 21 Dec 2026 · AE Murdoch · fab5d152: country selectors are not credential thresholds; research degree alternatives differ by discipline and professional psychology requires APAC/APS. Food Security exit-only course cannot inherit central minima, inactive source copies stay controls.
+
+- 21 Dec 2026 · AE Charles Sturt · 87eb50ab/5747e054: Sydney/Melbourne central guide is not regional or campus-independent authority; Nepal HSEC plus year of tertiary or HSEC65 and IB24 remain independent alternatives. Own global Theology excludes Theology Bachelor's degree; no generic bachelor minimum. Exact gap rows record binding/read diagnostics rather than pretending every blank is a reader defect.
