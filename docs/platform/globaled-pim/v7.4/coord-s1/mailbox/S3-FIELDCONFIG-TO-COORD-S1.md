@@ -2325,3 +2325,5 @@ RESTART LINE: Central Queensland University 00219C | intakes | active reader/ver
 LESSON: Calendar-labelled persistence must be split by actual start precision and evidence verdict; an exact start with a null deadline is a deadline gap, while a held contradictory block calendar is not a safe term binding.
 Finished: 21 Dec 2026, 07:02:52 AEDT
 
+STARTED 21 Dec 2026, 07:03:00 AEDT · restart · Central Queensland University intakes, FC-9 ten-row calendar cohort
+
