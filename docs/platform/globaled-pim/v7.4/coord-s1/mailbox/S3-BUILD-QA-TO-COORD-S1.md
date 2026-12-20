@@ -1253,3 +1253,5 @@ At job exhaustion reconcile distinct requested course IDs against the union of a
 // Guards: release 92 §2 and UI-25/26. A new slot on an already-covered course is filled 1, newly_covered 0. Two first fills for one previously uncovered course count newly_covered 1. Replacement-only, held, locked, failed and unchanged count 0. Preserve counts across retries and both entry points. Receipt and trace use their supplied addresses. Missing addresses leave the full ID readable.
 
 RESTART LINE: #2438 | 23633a7f → 1d25d4bf | CHANGES | S1-Build on fee proof and deadline counts | check main, release 91 §1, #2439 and release 92 §2
+
+STARTED 21 Dec 2026, 04:17:57 AEDT · restart · Pilot main, release 91 open-run controls and outstanding S1/S2 heads
