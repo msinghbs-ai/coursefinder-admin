@@ -2305,3 +2305,23 @@ RESTART LINE: University of Tasmania 00586B | intakes | active reader/version to
 LESSON: A current qualification can make an older saved mapping current; inspect the qualification row and persisted hold cause before drafting a successor.
 Finished: 21 Dec 2026, 06:57:37 AEDT
 
+
+## 21 Dec 2026, 07:02:52 AEDT — UTas intakes — FC-9 calendar cohort classified; four genuine block-calendar gaps
+
+**One-line inexpressible/unavailable route:** UTas intakes v18 and the approved 2027 main calendar cannot express AMC MT Main Block 1/3 dates for 077530D, 077531C, 093278M and 093282D: their only stored block-calendar evidence belongs to held proposal `3933bea4-a59f-4664-986d-6202386e39a9` (`contradicts_approved_calendar`), while approved proposal `654bf4bd-c68f-4be9-87b6-8b98b8697610` prints no AMC Main Block dates. Current own-page block dates and a qualified binding are required; no engine request.
+
+- Fresh baseline: 221 courses. All-field gaps are links 102, fees 121, intakes 114, deadlines 218, English 7, academic entry 154, descriptions 143, campus 0 and delivery 121. This lane excludes separately owned English and academic-entry fields: 819 gaps.
+- Fees and intakes are active on v18. `READER-STATUS.sql` reports fees on an older build and intakes current. Intake digest is `4635123b6e441157f29419a8b6b1801f`.
+- Approved proposal `654bf4bd-c68f-4be9-87b6-8b98b8697610`, fact source `e71d6173-c695-437b-9012-ac22504a1c24` and evidence `0233119c-bfa8-42bf-a3cd-364dacfafe30` prove Summer 4 January, Semester 1 22 February, Winter 14 June, Semester 2 5 July, and Spring/Trimester 1 November 2027.
+- Persistence has 162 rows labelled `awaiting_official_calendar` for `missing_application_deadline_evidence`. Of these, 158 already contain exact day-level 2027 starts and therefore belong to deadline evidence, not the intake-calendar cohort.
+- Eight day-level controls inspected include 000443F, 001694A, 002059J, 002342F, 002346B, 093278M and 093282D; every sampled row already carries an exact start. The two AMC diploma rows with no calendar ID still carry 14 June 2027.
+- Four year-precision rows have no start: 077530D, 077531C, 093278M and 093282D. They reference evidence `472396b2-5d09-465e-b331-bb798417bc22` and held proposal `3933bea4-a59f-4664-986d-6202386e39a9`; the approved current calendar has no AMC Main Block labels. They remain held.
+- No new draft was justified, so the 5 positive / 1 negative / 1 conflict / 1 unchanged-sibling qualification pack was not manufactured. No source, qualification, activation, admission or capture was created.
+- Google Sheet updated and API-read back at `Field Configuration AU53` row 12 and `Tasmania 2027` row 193. No entry-tab value changed. Lesson commit: `438a79580c11a761d4dfa0712990aff154cf537e`.
+
+RESULT: UTas intakes v18 remains current for the approved main periods; 158 false calendar holds reclassified to missing deadline evidence and four genuine AMC block-calendar gaps preserved; 0 Admit now gain.
+NEXT: Central Queensland University — intakes, FC-9 ten-row `AWAITING_OFFICIAL_CALENDAR` cohort.
+RESTART LINE: Central Queensland University 00219C | intakes | active reader/version to verify | FC-9, 10 AWAITING_OFFICIAL_CALENDAR | UTas route unavailable for four AMC Main Block rows; 158 other rows already have exact starts and need deadline evidence | inspect CQU rows, active mapping and own 2027 calendar; 5+/1-/1 conflict/1 sibling only if a new draft is justified | continue FC-9 cohort, then COORD FC-10 corrections
+LESSON: Calendar-labelled persistence must be split by actual start precision and evidence verdict; an exact start with a null deadline is a deadline gap, while a held contradictory block calendar is not a safe term binding.
+Finished: 21 Dec 2026, 07:02:52 AEDT
+
