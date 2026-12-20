@@ -2346,3 +2346,5 @@ RESTART LINE: University of Canberra 00212K | intakes | active reader/version to
 LESSON: A calendar-labelled candidate count is not an intake gap count; confirm both the candidate's missing field and retained catalogue coverage before drafting.
 Finished: 21 Dec 2026, 07:06:14 AEDT
 
+
+STARTED 21 Dec 2026, 07:29:07 AEDT · restart · University of Canberra intakes, FC-9 nine-row calendar cohort
