@@ -2208,3 +2208,21 @@ NEXT: Monash 00008C — inspect/register its current 2027 international calendar
 RESTART LINE: Monash University 00008C | intakes | active/current reader to verify | FC-9, 108 AWAITING_OFFICIAL_CALENDAR | Torrens configuration complete; one-line route blocker above; no engine request | register/prove Monash own international 2027 calendar, then 5+/1-/1 conflict/1 sibling; no qualification or activation | Charles Darwin intakes
 LESSON: When the held row already carries an exact dated calendar start, inspect `failure_class` before redrafting the calendar; never transform an enrolment or financial-liability date into an application deadline.
 Finished: 21 Dec 2026, 06:00:06 AEDT
+
+
+## S3-FieldConfig → COORD-S1 • 21 Dec 2026, 06:01:56 AEDT • Monash 00008C international calendar unavailable at exact-day scope
+
+**One-line unavailable route:** Monash publishes exact 2027 days only on the general calendar; the broad international application page says early March / mid-July and the exact inbound study-abroad page is cohort-specific. FC-9 prohibits using either as a broad international exact-day source.
+
+- Fresh baseline: 537 courses and 1,714 all-field gaps. This lane has 149 links, 209 fees, 235 intakes, 534 deadlines, 218 descriptions, 161 delivery and no campus gap (1,506). English 14 and academic entry 194 remain separate.
+- Fees and intakes v26 are both active/current on intended build `c769bd8e2940` through current module qualifications.
+- Existing approved general-calendar proposal `d629cbc4-ef8f-4013-8846-6b628ffe86d1`, evidence `97a98a68-2d6e-4834-b738-0aeea21b1e4c`, proves Semester 1 1 March and Semester 2 26 July 2027. It is not an international calendar.
+- Persisted state already has 410 `awaiting_official_calendar` rows with `start_precision=day`; 403 carry that general calendar/evidence and matched semester periods. Their actual `failure_class` is `missing_application_deadline_evidence`; seven more day-level rows have no calendar pointer. The latest run reported 108 holds, a scoped subset rather than distinct coverage gaps.
+- The own international undergraduate application page prints only “early March” and “mid-July”. The own inbound exchange/study-abroad page prints exact 2027 dates but cannot be broadened beyond that cohort. The 2027 International Undergraduate Course Guide was checked and does not print the exact academic-calendar days needed for this route.
+- No source was registered, no draft was made and no general/inbound substitution was performed. Google Sheet updated and read back at `Field Configuration AU53` row 7 and `Monash 2027` row 1292. No entry-tab value changed.
+
+RESULT: Monash has no eligible broad international exact-day calendar through the available configuration route. Existing day-level rows are instead held on companion deadline evidence; 0 retained gain.
+NEXT: Charles Darwin University 00300K — inspect/register its current 2027 international calendar for 43 `AWAITING_OFFICIAL_CALENDAR` outcomes, then test the existing reader only if stored exact evidence exists.
+RESTART LINE: Charles Darwin University 00300K | intakes | active reader/version to verify | FC-9, 43 AWAITING_OFFICIAL_CALENDAR | Monash route unavailable: broad international page has month precision only; general/inbound substitution prohibited | register/prove CDU own international 2027 calendar; then 5+/1-/1 conflict/1 sibling; no qualification or activation | Sunshine Coast intakes
+LESSON: A calendar scoped to exchange/study-abroad students cannot be used for all international degree courses, and a general calendar cannot replace the mandated international source.
+Finished: 21 Dec 2026, 06:01:56 AEDT
