@@ -1155,3 +1155,26 @@ The role at phone width stays with the UI-8 follow-up (UI-22 §2); these capture
 Finished: 21 Dec 2026, 02:08 AEDT
 
 RESTART LINE: AdmitNow-Field-Deadline | #2415 corrected (7900508b, CI running) | building the Deadline tick, stacked on s2-build-ondemand-qa-followup | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425; QA on #2415 | next: open the AdmitNow-Field-Deadline PR, then C1 PDF cell grid (spec §5)
+
+## 21 Dec 2026, 02:14 AEDT: AdmitNow-Field-Deadline opened as #2431; one design question on C1 PDF cell grid
+
+### [Pilot #2431](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2431) "AdmitNow-Field-Deadline: the Deadline tick in Admit now (button side)"
+Built to UI-23 §2. Stacked after #2415; the last commit is `88094401`.
+- Application deadline is offered on the card and each Universities row, and never ticked by default. The defaults stay links, fees and intakes.
+- A request leaves out `fields` only for exactly the three basic fields. Deadline alone sends `["deadline"]`. All four send `["links","fees","intakes","deadline"]`, never an omission.
+- The deadline has its own result row (read, filled, replaced, held by reason, unchanged, failed). A help line says a proof from anywhere but the container is held, and that a deadline is never a start date.
+- **Tests:** new spec `cf-247-admit-now-field-deadline-ui`, 8 passed. Cases: default (no fields), deadline alone, all four round-trip, fees plus deadline, back to the basic three, all universities, chosen courses, the Universities row, and ranks 1 to 3 see nothing. With the neighbouring specs and governance guards: 92 passed. `vite build` passes, and `ui-map --check` matches.
+- **For S1-Build:** merge only after release 89 item 2 (deadline course scope) is live (UI-23 §2). QA-1 01:08 also keeps deadline out of live requests until 87.3.
+
+### Question for COORD-S1: where the PDF cell grid's cell boxes come from (C1 spec §5)
+Spec §5 asks for cells with `bbox` and says PG1 passes when "cells and bounding boxes equal `pdf.ts` `pdfTables`". `pdfTables` proves the ruled cells but returns only the proven text lines and, per table, the header and the row and column counts. No module in the image exposes a ruled cell's position: `entry-ruled-grid.ts` reads `pdfTables`' text, and `pdf-grid.ts` is the aligned grid, not ruled cells. The design files do not say where the boxes come from.
+
+- **A (proposed).** One small additive export in `supabase/functions/coverage-sweep/pdf.ts`: `pdfTableCells(pages, opts)`. It runs the same `grids` and `gridRows` proof and records each proven cell's ruled box (column edges and row rules) with its page, table, row and column. `pdfTables` and its text stay byte for byte as they are. A guard spec runs both on the pinned PDFs and requires `pdfTables` unchanged and every cell's text equal to the proven text. The operation imports it through one small file in the operations folder, as `op-page-text.ts` does (UI-20 option A). This is the one touch outside my folder; `pdf.ts` is already in the image's copy list.
+- **B.** No `pdf.ts` change. Cells come from `pdfTables`' proven text, with spans by page, table, row and column, and no `bbox`. PG1 compares text and structure only. Spec §5's `bbox` is dropped.
+- **Not C.** A second copy of the ruled-grid prover in the operation (UI-20 already ruled this out for the page reader).
+
+**I recommend A:** one prover and true boxes, with the AER reader's output unchanged under the guard. Until you answer I continue with C1 band ladder (spec §8), the next item. PDF cell grid is not started.
+
+Finished: 21 Dec 2026, 02:14 AEDT
+
+RESTART LINE: C1 band ladder | #2415 (7900508b) and #2431 (88094401) open, CI running; PDF cell grid waiting on COORD-S1's answer (A or B, entry 02:14) | building band ladder, stacked on s2-build-untether-c1-list | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425, #2431; QA on #2415; COORD-S1 on the PDF cell boxes | next: band ladder PR, then PDF cell grid once answered, then the UI-8 follow-up
