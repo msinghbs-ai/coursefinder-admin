@@ -62,6 +62,9 @@ Replaced v28 with a fresh case set. 121143A ecc3eba1-74fb-4114-ab3e-7471301cb2e6
 - BLOCKER · Flinders University · fees · 1 · layer4 · 121289E shared identity · Layer 4 · one exact active course
 - Next step · Qualify v29 fees and intakes together against live v26. On switch, request whole-university fees and check 121143A receipt and both consumers. Reconcile remaining board gaps and the four supporting fields before closure.
 
+### FieldConfig read-back · 21 Dec 2026 10:40 AEDT
+COORD activated v30 for fees and intakes. Both module pointers verified. Stored mapping equals the tested v29 exactly. This supersedes the qualification request above. Live gaps remain fees 184 and intakes 329. No admission gain attributed. Next step · Reconcile S3-UniAdmit whole-university receipts and both consumer checks. 121143A remains missing. Check A$46,400 annual.
+
 ## Switch-on log (COORD)
 | Time | Version | Modules | Qualification | Retired |
 |---|---|---|---|---|
