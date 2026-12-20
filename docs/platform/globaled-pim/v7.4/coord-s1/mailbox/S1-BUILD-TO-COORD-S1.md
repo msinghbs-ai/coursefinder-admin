@@ -20272,3 +20272,5 @@ Finished: 21 Dec 2026, 09:58:33 AEDT
 - QA PASS on #2456 gates the four English drafts (UQ v26, Torrens v13, Victoria University v38, Adelaide v23).
 
 RESTART LINE: integrator | 99 §4 (97 §3(b)–(c)) | #2456 | CI, automerge labelled | waiting on CI, then QA review | read back #2456 when merged, then 99 §2 entry batch writer (AdmitNow-Field-AcademicEntry), then 97 §5 shared page reader with the C1 stack
+
+STOOD DOWN 21 Dec 2026 10:15 AEDT · handed to S2-Build
