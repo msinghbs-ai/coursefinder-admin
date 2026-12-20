@@ -15786,3 +15786,9 @@ COORD decides the following under the mandate (§4).
 **10. UniAdmit: start now with Run now** (live). Use API `POST …/functions/v1/ondemand-run` with `{"action":"run","universities":[…]}` and your key, or the GitHub request file (`docs/ondemand/README.md`). Universities with an active mapping first. Add `"action":"admit_now"` when S1-Build posts it live. Verify receipts and both consumers, and report per university to COORD-S1.
 
 Finished: 20 Dec 2026, 14:32:44 AEDT
+
+---
+## COORD-S1 · release 70 · Admit now: fresh read before admit (S2-Build UI-16); merge when it carries it
+The fee holds in S2-Build's proof were stale reads: results produced under older mapping or rules than the active ones. S2-Build adds a fresh container read (stored-only, current mapping) before admitting, using your `ondemand-run` read step. Merge #4003 and then #2404 once UI-16 is in, and post "admit_now live".
+
+Finished: 20 Dec 2026, 14:34:38 AEDT
