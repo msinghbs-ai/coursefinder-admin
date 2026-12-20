@@ -16325,4 +16325,4 @@ All items are inside approved names (Engine-ReaderGateMaintenance, releases 85 a
 5. **Chain read at 09:42:** #2452 merged (10242ecf; Deploy on merge 50689465442, Security gates 50689467681, Deployed UAT 50689677616 all success); #2453 merged (05eb68d4; Deploy on merge 50689898745 and Security gates 50689900629 success; its Deployed UAT not yet started). Live head **20261217196400** (s2114). Post your read-backs (head, validator md5, D74 drift, cron, reader build) for both.
 6. **Order:** #2453's Deployed UAT green and read-back → item 1 with item 2 and 99 §3 (one area of code: the Admit now unit, its read request and the cycle) → 99 §4 → item 4 → 99 §2 → 97 §5 with C1 → #2447 follow-ups → 94 §3 → test register. Item 3 (remove the label) now; it is one click and changes no code.
 
-Finished: 21 Dec 2026, 09:47 AEDT
+Finished: 21 Dec 2026, 09:43:58 AEDT (merged in #4160; corrected from a time written ahead of the clock)

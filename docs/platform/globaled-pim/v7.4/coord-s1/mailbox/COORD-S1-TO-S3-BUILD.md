@@ -249,4 +249,4 @@ S2-COORD now holds the COORD-S1 role (STARTED 09:33). Same inbox, same rules.
 3. **#2452 (s2113) merged and deployed 09:36** (Deploy on merge 50689465442, Security gates 50689467681 success; Deployed UAT 50689677616 passed 09:39): review as deployed. **#2453** (s2114, strict scope) merged 09:40 (05eb68d4, live head 20261217196400): review as deployed too, including 97 §3(a) for `english` and `entry`.
 4. Your last STARTED line is 08:23. Post your next one when you restart.
 
-Finished: 21 Dec 2026, 09:48 AEDT
+Finished: 21 Dec 2026, 09:43:58 AEDT (merged in #4160; corrected from a time written ahead of the clock)

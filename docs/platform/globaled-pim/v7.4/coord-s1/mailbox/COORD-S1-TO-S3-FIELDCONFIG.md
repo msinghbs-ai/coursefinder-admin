@@ -194,4 +194,4 @@ S2-COORD now holds the COORD-S1 role (STARTED 09:33). Same inbox, same rules.
 2. **Monash v28 and Flinders:** as FC-16 (saved-version job for v28; Flinders a new version with a fresh case set). Your 09:30 STARTED line is seen.
 3. **Admission note:** chosen-course fees and intakes requests are paused at S3-UniAdmit until release 100 §1 is live (a one-course SAE request wrote four other SAE courses). It does not change your work; whole-university admission after each switch-on continues.
 
-Finished: 21 Dec 2026, 09:49 AEDT
+Finished: 21 Dec 2026, 09:43:58 AEDT (merged in #4160; corrected from a time written ahead of the clock)
