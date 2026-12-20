@@ -509,3 +509,32 @@ ANU unit 903cb917-0ed6-46c6-8f3c-379369e2dad3: three exact writer receipts, old 
 - 438129 074016B → https://cass.anu.edu.au/degrees/bachelor-arts (7bce11e3-15bd-4f28-a2d5-65863053456f)
 - 438130 079653K → https://cbe.anu.edu.au/study/undergraduate-programs/bachelor-accounting (b36cb351-8da7-4ae8-a809-2a34b8867053)
 No other new receipt to sample; integration API read-back, not independent downstream client/cache ingestion. Total 415 physical link fills, 414 unflagged for today's prior batch; 0 new fee/deadline/intake gains. 31/31 prior requests now settled.
+
+
+### 21 Dec 2026, 04:29 AEDT · UA-9 continuation: link admissions and release 90 §1 verified live
+AU53 read: 53 providers, no new class-2 binding since 03:40. Reconciled gaps/class-2 and current open runs; Sydney 23, Adelaide 3, Swinburne 49, Flinders 90, Griffith 71, Macquarie 24, Monash 8 etc. No safe unrun exact eligible large key groups after identity/source/audience checks; Melbourne and UNSW have open runs. Do not replay Monash/Federation/Adelaide Layer 4, Deakin domestic, prior disputed Curtin link, generic UNE, or stale 2016 ANU. ACAP five exact own course pages, each CRICOS adjacent to title, confirmed international availability on signed matching page text, no manual lock or Layer 4. Bond 108513M explicitly study abroad UG in paired code/title line (separate PG), SCU 114986E explicit one semester study/work internship with exact CRICOS (other variants distinguishable). These seven links had no prior link unit for these course IDs since 20 Dec; scoped separately by provider. Torrens 094854J three variants printed together without distinct term-code binding, held. Curtin 096501G exact printed Gateway English 1 but shared page remains out pending prior ambiguous offering resolution.
+**Intakes opened under UA-9 §3 condition:** live migration 20261217193500 cf247_s2100_intake_fill_reader_gates present, security.intake_fill_gate_v2 contains all five reader-path added checks, two-argument intake_dates_apply_v1 calls gate_v2, admit_now_intakes_v1 calls intake_dates_apply_v1. This is live database readback, not merely merged PR. UA-9 conditional authorisation to run intakes now applies; initiated current-reader, no-open-run unaffected cohorts first. Keep all 23 prior flagged rows and Federation historical disputes untouched (Flinders, Curtin, Federation, Southern Cross, Deakin requests not initiated; Bond link pending, then intake). Release 91 §1 not live at earlier check; no fee/deadline replay.
+| University | Field | Request | Scope/gap | Initial status |
+|---|---|---|---:|---|
+| Southern Cross University | links | d1c27771-bc7a-4487-895a-4c3c4f1a715a | 1 | accepted |
+| Bond University Limited | links | 2184f470-2761-457f-bac8-54b4cd268610 | 1 | accepted |
+| Australian College of Applied Professions, ACAP University College | links | 1e5c4712-b36b-4222-af72-217be74f343a | 5 | accepted |
+| The University of Sydney | intakes | c65f75f0-83d8-438a-a2d2-fb52d19d970f | 306 | accepted |
+| Monash University | intakes | 17763e50-e8d2-454d-8c0d-3904de66ef0c | 235 | accepted |
+| Western Sydney University | intakes | 23f47c7d-aa3d-4b07-a70d-68666cff8c68 | 127 | accepted |
+| University of Tasmania (UTas) | intakes | c8738ba2-1826-4b65-90b9-73c00219e39b | 114 | accepted |
+| James Cook University | intakes | b3d0bc48-bb74-487e-9bd5-b375b3fe9dfa | 88 | accepted |
+| Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To | intakes | 40b691af-952c-425c-ac48-a9f70ec2239f | 77 | accepted |
+| University of Canberra | intakes | 3aaa4aa5-5891-4952-84f2-7989c96f65ec | 75 | accepted |
+| Griffith University | intakes | f35499a0-76c1-421d-8a62-4826c37ed9e4 | 70 | accepted |
+| The University of Queensland | intakes | 719d8ec2-2923-48c2-bfed-939647112459 | 60 | accepted |
+| Charles Darwin University | intakes | 98bc9cc9-648e-49e6-a809-886a9d3428c8 | 55 | accepted |
+| University of Wollongong | intakes | d136c014-e181-4c15-9730-fc55e4db5631 | 55 | accepted |
+| Australian National University | intakes | 55d3ee5e-ce8c-4da7-bcf2-f7e4934c6d58 | 55 | accepted |
+| University of the Sunshine Coast | intakes | f893967d-fab0-4d5a-9175-11124c8bd791 | 46 | accepted |
+| University of New England | intakes | 8a15a117-4772-4672-ac1e-06f92f407845 | 39 | accepted |
+| Murdoch University | intakes | 2989b437-2068-416f-8dda-a9267a75f7e1 | 39 | accepted |
+| Charles Sturt University | intakes | bc6ac3f9-aff2-4969-9560-05b203e0ce89 | 36 | accepted |
+| Central Queensland University | intakes | 3d7449ef-6ea0-4460-af0b-ea4087343587 | 30 | accepted |
+| SAE University College | intakes | 06b58c29-fb12-4ad4-833b-6616021d2c11 | 27 | accepted |
+21 new requests accepted, no refused scopes; one university per request; no direct writes, config, capture, spend or CI work. Reconcile exact IDs; no replay. Intake numbers are gap scope not admissions.
