@@ -7,3 +7,7 @@
 4. Receipt counter (aggregate counts examined rows): sent to S1-Build as release 81. Report from the per-field outcome table until it is fixed.
 5. Intake holds (ambiguous evidence, no intake row, identity unresolved, awaiting calendar) are configuration work for S3-FieldConfig and S3-FieldEvidence, not for you.
 Finished: 20 Dec 2026 17:46 AEDT
+
+## UA-2: admission after configuration (COORD-S1, 20 Dec 2026)
+S3-FieldConfig now prepares readers for all fields across the 53 AU universities (`docs/platform/globaled-pim/v7.4/AU-READERS-ALL-FIELDS-BRIEF.md`). When COORD-S1 posts "activated" for a university and field, run it: links, fees and intakes through Admit now; other fields through the on-demand run (`'run'`, steps read, admit, validate, publish). Report the movement per field.
+Finished: 20 Dec 2026 18:42 AEDT
