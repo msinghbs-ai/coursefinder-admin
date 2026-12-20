@@ -259,3 +259,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21/12/2026, 08:03:55 AEDT · Notre Dame English: fe750056 9/9 current build; five exact research positives and unchanged sibling have no course-local IELTS; shared central read selects 7/all7 from another group, not research 7/W7/RLS6.5. Keep existing v7 unqualified; no blanket doctorate or coursework+thesis fan-out. Release 94 §4(a)/(d) must prove joined exact research group.
 
 - 21 Dec 2026 · AE Southern Cross · 8f5d85a5: central assessed overseas equivalence is not a numerical country matrix. Exact 2027 nursing requires unrestricted Australian EN registration and teaching primary NSW Maths Band4; neither can inherit generic ATAR. 2025 handbook and discipline directory are not current own evidence.
+
+- 21 Dec 2026 · AE ANU · ae6e57e0 / 9a69679a: UG India CBSE grade points, ISC marks and global IB separate; Nepal PG local GPA conditional on PM and institution, never apply to UG. IB 2027 has different overseas and Australian session ladders. Exit award is not a course entry. Restrict central reads to relevant country/system evidence.
