@@ -647,3 +647,5 @@ NEXT: First newly activated readers (CSU fees on release 94 §1 and explicit act
 RESTART LINE: ACU 074608M | 50260ac8-3760-4233-a65c-ab6b8f9a7684 | done/URL_NOT_THE_READ_EVIDENCE | FieldConfig align selected address with signed exact source incl. ?type=International | repeat only on changed evidence/eligibility. SAE 1e6ddf00-19bc-4673-8090-4d559b92f7b6 and USC 9857c40b-f2e9-4a9d-afae-ae6328a48a71 done/all_unchanged; never replay. No pending requests. Wait for explicit activated/new field and continue links first.
 LESSON: A provenance gate can prevent a new wrong URL without correcting an old one; and all-unchanged evidence can leave a duplicate canonical fee unrepaired even when fresh run start succeeds.
 Finished: 21 Dec 2026, 06:23:12 AEDT
+
+STARTED 21 Dec 2026, 07:17:05 AEDT · restart · Verify live mandates, exact request status, activated and newly live fields, changed-evidence links and consumer read-back.
