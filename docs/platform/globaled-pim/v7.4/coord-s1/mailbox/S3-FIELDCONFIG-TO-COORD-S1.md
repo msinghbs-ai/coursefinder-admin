@@ -2440,3 +2440,21 @@ LESSON: A correct typed output is not sufficient when the evidence is bound to t
 
 
 STARTED 21 Dec 2026, 08:52:13 AEDT · restart · Australian Catholic University 074608M exact signed address and governed binding route
+
+
+## FC-13 · Australian Catholic University · 074608M exact signed address bound · 21 Dec 2026 08:56 AEDT
+
+**Eligible configuration correction completed.** Fresh READER-STATUS.sql and FIELD-COVERAGE-ALL.sql show ACU has 149 active courses; both fees and intakes remain not switched on. Current gaps are official link 49, fees 37, intakes 67, deadline 145, description 59, delivery 23, English 23 and academic entry 57. This checkpoint changed only the course-page binding for 074608M.
+
+- Course c52f2c94-7c81-4ba5-b4c9-8801dabd4959 was bound to the no-query address while stored evidence fe553b8f-a9a4-45e9-9120-10289eafcfb1 was signed at the exact international address with ?type=International.
+- Re-find preview returned already_proven for the old no-query address. Under COORD FC-10/FC-11, I used the existing guarded security.course_page_rebind_v2 route for this one course.
+- Result: relinked: identity cricos_code from the university's stored copy.
+- Read-back: exact signed address, bound/read/cricos_code, evidence fe553b8f…, hash a04c5ab79d2327ef5ce51fe031e3562ad169cc1416ba9a0991ddc44246243a71, zero link locks and zero page blocks. The signed result prints only CRICOS 074608M, has international_view=true and returns no fee, no intake and no deadline.
+- No reader draft, capture, qualification, activation or admission was created. S3-UniAdmit owns the link-only rerun and receipt/consumer verification. Fee and intake readers stay off until independently proven.
+- Google Sheet read, updated, API-read back and visually verified: Field Configuration AU53 row 42; ACU 2027 rows 111 and 184. ACU entry 2027 rows 155–156 were read and left unchanged. Lesson commit: 73365eefe8c3850c03a2c89645b9f5a5426c8464.
+
+RESULT: ACU 074608M exact signed international course address is now the guarded bound/read page; handed to S3-UniAdmit for link-only rerun; 0 admission gain by this lane.
+NEXT: Monash University — mapping-level page_view suffix correction from COORD FC-12.
+RESTART LINE: Monash University 00008C | shared page_view | active v26 has intl_url note "?international=true" but no suffix; inherited drafts fail current validation | confirm stored fee/intake case addresses carry the suffix, save one mapping draft with suffix, prove existing fee and intake outputs unchanged | then no-intake-row cohorts Monash 202, Torrens 70, UQ 49.
+LESSON: Re-find can keep a no-query canonical address even when the exact signed international variant is known. Use the guarded rebind only on explicit authority, verify exact signed identity, and hand the course to UniAdmit rather than claiming the link was admitted.
+Finished: 21 Dec 2026, 08:56:08 AEDT
