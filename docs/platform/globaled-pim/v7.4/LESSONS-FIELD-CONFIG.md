@@ -227,3 +227,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:17:36 AEDT · EN-48 Griffith: A course covering beginner through advanced English placement levels must not acquire an invented single academic IELTS threshold.
 
 - 21 Dec 2026, 07:18:05 AEDT · EN-49 Wollongong: A specific Honours progression criterion is academic, not an IELTS requirement; absent English score stays absent.
+
+- 21 Dec 2026, 07:18:34 AEDT · EN-50 NIDA: A named Acting requirement is higher than all other courses; overall 8.0 is not evidence of component minima, so do not copy the non-Acting bands.
