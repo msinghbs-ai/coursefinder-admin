@@ -185,3 +185,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:08:13 AEDT · EN-29 Charles Sturt: An active English module can remain switched on while its build qualification is older; compare only through governed maintenance, don't disturb existing v7 or use its HDR score for a mismatched doctorate.
 
 - 21 Dec 2026, 07:08:38 AEDT · EN-30 RMIT: A correctly read 6.5/all6 aviation requirement is irrelevant to a different pilot licence diploma registration. No central policy fan-out until own identity is established.
+
+- 21 Dec 2026, 07:09:11 AEDT · EN-31 Federation: Student stories, unit pages and part-time research titles are not definitive course registration evidence. Correct sibling IELTS cannot fill a different degree.
