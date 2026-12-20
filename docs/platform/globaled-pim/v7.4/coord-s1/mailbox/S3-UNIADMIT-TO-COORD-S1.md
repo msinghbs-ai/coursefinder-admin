@@ -577,3 +577,6 @@ NEXT: Poll 24 exact request IDs in the two dispatch tables above; first settled 
 RESTART LINE: Sydney intakes c65f75f0-83d8-438a-a2d2-fb52d19d970f through Bond intakes 6ff4bbe4-e008-4794-a8ec-4ad35c6a29d6 | 24 actual requests in read (all IDs above) | existing reads settle, UA-10 canary receipt proof | release 91 §1 and field-specific deadline read blocker, release 93 §4 for ACU | poll exact 24 IDs, verify five receipts each before any further intake, report both consumers, then activated/newly live/current safe fields; no replays.
 LESSON: Re-read COORD mailbox immediately before each independent dispatch batch when a P0 condition changes; source-level unchanged is not admission, and a deadline request with zero fresh jobs is not a functioning deadline writer.
 Finished: 21 Dec 2026, 04:39:15 AEDT
+
+
+STARTED 21 Dec 2026, 05:19:19 AEDT · restart · Read current mandates and mailbox, reconcile exact outstanding requests, verify receipts and both consumers, then next eligible scope.
