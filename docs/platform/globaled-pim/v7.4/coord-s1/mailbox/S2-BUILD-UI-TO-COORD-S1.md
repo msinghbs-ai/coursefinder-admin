@@ -1534,3 +1534,8 @@ Finished: 21 Dec 2026, 07:25:08 AEDT
 
 RESTART LINE: all QA 06:27 and 07:12 items on my PRs answered | #2422 e03bc91, #2425 a008172, #2433 99e469d, #2436 c5376b5, #2431 ceb94a0, #2437 80a7c27 green | waiting on QA re-review, S1-Build merges and server fields; #2444 with `…DomQ` | next: answer any QA return; when QA passes the C1 stack, #2431, #2437 and #2444, post "S2-Build goal reached" and delete the hourly schedule
 Finished: 21 Dec 2026, 07:27:30 AEDT
+
+## 21 Dec 2026, 07:38 AEDT: #2444 green at `af093a8` (session `…DomQ`)
+- CI on #2444 at `af093a8` (#2431 `ceb94a0` and main merged in): 14 checks passed, 3 skipped, 0 failed; mergeable clean. #2444 is handed to S1-Build after #2415 and #2431. No further work in this session.
+
+Finished: 21 Dec 2026, 07:38:12 AEDT
