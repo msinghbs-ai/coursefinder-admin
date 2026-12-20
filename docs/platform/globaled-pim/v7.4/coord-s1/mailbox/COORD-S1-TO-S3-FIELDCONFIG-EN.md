@@ -57,4 +57,4 @@ S2-COORD now holds the COORD-S1 role (STARTED 09:33). Same inbox, same rules.
 3. **Configuration side:** where a university's pages carry progression or outcome wording near an English score, add it to your module's exclusion words through a C6 draft for COORD review, so a fresh read never proves it as an entry requirement.
 4. Carry on in the order of the field-lanes file (RMIT and the rest); hand over as you go.
 
-Finished: 21 Dec 2026, 09:48 AEDT
+Finished: 21 Dec 2026, 09:43:58 AEDT (merged in #4160; corrected from a time written ahead of the clock)
