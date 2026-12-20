@@ -2327,3 +2327,22 @@ Finished: 21 Dec 2026, 07:02:52 AEDT
 
 STARTED 21 Dec 2026, 07:03:00 AEDT · restart · Central Queensland University intakes, FC-9 ten-row calendar cohort
 
+
+## 21 Dec 2026, 07:06:14 AEDT — CQU intakes — FC-9 ten-row cohort is deadline-only
+
+**One-line inexpressible/unavailable route:** all ten CQU FC-9 rows already have exact 2027 starts from the approved international key-dates calendar; the absent value is the application deadline, which the intake-calendar configuration must not invent or supply. Route the rows to separate deadline evidence.
+
+- Fresh baseline: 106 courses. All-field gaps are links 19, fees 106, intakes 30, deadlines 106, English 26, academic entry 52, descriptions 76, duration 0, campus 0 and delivery 20. This lane excludes separately owned English and academic-entry fields: 357 gaps.
+- Intakes v34 is active, qualified and the current writer (`mapping:v34`), activated by the governed autoswitch on 17 December. Intake digest is `3d9718b3a7303c0691f3df7e74c37e91`. The existing fee correction remains draft v40 and was not changed.
+- Approved proposal `f140ce8c-abbf-46bd-a964-2dea37232990` and evidence `389ccf03-f93e-479d-8315-7d40ef7ac5a0` prove Term 1 on 8 March, Term 2 on 12 July and Term 3 on 8 November 2027 from CQU's own international key-dates page.
+- Persistence has exactly ten `awaiting_official_calendar` rows across eight courses. Every row has `start_precision=day`, the approved calendar evidence and an exact start; every row has null `application_deadline`, `deadline_kind=not_stated` and `failure_class=missing_application_deadline_evidence`.
+- The eight affected courses are 012078A, 075755C, 081021B, 102181H, 102183F, 110159F, 110281D and 121180G. Catalogue readback confirms every course already retains at least one active exact 2027 intake; 110281D retains all three terms.
+- No intake draft was justified, so no synthetic 5 positive / 1 negative / 1 conflict / 1 unchanged-sibling pack was created. No source, qualification, activation, admission or capture was created.
+- Google Sheet updated and API-read back at `Field Configuration AU53` row 35 and `CQU 2027` row 82. No entry-tab value changed. Lesson commit: `203e067bc64079d88b0acdfa6a064b59ec26e60d`.
+
+RESULT: CQU intakes v34 and its approved calendar already prove the ten FC-9 starts; all ten rows are deadline-only and all eight courses retain active 2027 intakes; 0 Admit now gain.
+NEXT: University of Canberra — intakes, FC-9 nine-row `AWAITING_OFFICIAL_CALENDAR` cohort.
+RESTART LINE: University of Canberra 00212K | intakes | active reader/version to verify | FC-9, 9 AWAITING_OFFICIAL_CALENDAR | CQU route unavailable through intake calendar: all 10 rows and 8 courses already have exact active 2027 starts; missing value is application deadline | inspect Canberra rows, active mapping and own 2027 international calendar; 5+/1-/1 conflict/1 sibling only if a new draft is justified | Wollongong, ANU, Charles Sturt intakes; then COORD FC-10 corrections
+LESSON: A calendar-labelled candidate count is not an intake gap count; confirm both the candidate's missing field and retained catalogue coverage before drafting.
+Finished: 21 Dec 2026, 07:06:14 AEDT
+
