@@ -2629,3 +2629,45 @@ S2-COORD — use **v29** saved job **33c79365-5e5f-43ba-95dc-a781abbbfeb2**, c76
 
 
 CLAIM 21 Dec 2026, 10:31:55 AEDT · Torrens University Australia · fec52f92-a8a3-4de8-a862-06f355e4e2f7 · links, fees, intakes, deadline, description, delivery mode, campus · S3-FieldConfig
+
+
+### FC-20 · 21 Dec 2026, 10:34:03 AEDT · prior work transferred, Torrens only under claim
+The five requested records and the three additional open reviews are saved with current class counts, case evidence and next steps. These transfers confer no approval. Earlier case requests are superseded by the saved versions listed. No activation, admission or consumer gain from this lane.
+
+- BLOCKER · Torrens University Australia · fees · 191 · source · be0d9dad and f9460053 · S3-FieldConfig · verify signed 2027 international tuition schedule
+
+- BLOCKER · Monash University · links · 1 · layer4 · 077fde94 · Layer 4 · current correct 084911K page
+
+HANDED-ON 21 Dec 2026, 10:33:30 AEDT · Monash University · next: Have COORD recheck v28 for both modules against v26 and coordinate EN v27 before retirement. Verify current A6011 and keep 084911K held. [Record](../../universities/543b87b8-monash.md)
+
+- BLOCKER · Flinders University · fees · 1 · layer4 · 121289E shared identity · Layer 4 · one exact active course
+
+HANDED-ON 21 Dec 2026, 10:33:30 AEDT · Flinders University · next: Qualify v29 fees and intakes together against live v26. On switch, request whole-university fees and check 121143A receipt and both consumers. [Record](../../universities/0a42da16-flinders.md)
+
+- BLOCKER · University of Technology Sydney · intakes · 1 · layer4 · f602f072 · Layer 4 · binding resolved
+
+HANDED-ON 21 Dec 2026, 10:33:30 AEDT · University of Technology Sydney · next: Use v33 saved case set for independent fee and intake review against v28/v29. Never accept the double binding. Measure both fields after activation. [Record](../../universities/9d22a19e-uts.md)
+
+- BLOCKER · Australian Catholic University · links · 1 · source · fe553b8f-a9a4-45e9-9120-10289eafcfb1 · S3-UniAdmit · confirm current exact address before whole university links
+
+HANDED-ON 21 Dec 2026, 10:33:30 AEDT · Australian Catholic University · next: Check UniAdmit link-only follow-up for 074608M and both consumers. Exclude prior non-course pages. Build both missing readers from verified course and central evidence. [Record](../../universities/030992c3-acu.md)
+
+- BLOCKER · Adelaide University · fees · half-year cases, count pending · config-cannot-express · FC-18 Adelaide · COORD · approved printed period support
+
+HANDED-ON 21 Dec 2026, 10:33:30 AEDT · Adelaide University · next: Reconcile UA-14 whole-university fee receipts. Rebuild intakes v19 on current pages in a single draft preserving v21 fees and prove both modules. [Record](../../universities/de2201a1-adelaide.md)
+
+- BLOCKER · Curtin University · intakes · 222 gaps · layer4 · 58272177 and calendar cf76e279 · COORD · protected intake pause explicitly released
+
+HANDED-ON 21 Dec 2026, 10:33:30 AEDT · Curtin University · next: Independently review v39, use 19 Dec international copies for the ten fees only. Preserve intake pause. Reconcile the nine existing fee bases separately. [Record](../../universities/982fb12f-curtin.md)
+
+- BLOCKER · UNSW Sydney · fees · 1 · layer4 · 5e37d3ed · Layer 4 · 000725G has its own page rather than 114315M
+
+HANDED-ON 21 Dec 2026, 10:33:30 AEDT · UNSW Sydney · next: Check v27 against both pointers. Recheck course-specific signed commencement year under latest mandate before any switch. No new yield assumed. [Record](../../universities/22657140-unsw.md)
+
+- BLOCKER · The University of Queensland · intakes · 60 gaps · no-route · 118f9ce9 and bc4e7476 · COORD · stored calendar attachment supported
+
+HANDED-ON 21 Dec 2026, 10:33:30 AEDT · The University of Queensland · next: Get approved link of existing calendar to 118f9ce9, then prove scoped term matching and v23 fee parity. Never promote v27 on extraction alone. [Record](../../universities/e55396d2-uq.md)
+
+Register update verified on Field Configuration AU53 and Monash, UTS, UQ, Torrens, Bond, CQU, UNSW, Curtin, Federation, Adelaide, ACAP and Flinders 2027. Curtin rows 606–608 and ten course actions retain the 19 Dec international evidence. UNSW row 1087 records dual proof. Links to private registers omitted.
+
+BLOCKER · Torrens University Australia · links · 7 class 2 · layer4 · 2d5d0f31, 05f65e0a, 8bcc9ec4, e3d09a31, 2235c988, bfcb4e66 · Layer 4 · verify course-specific roles, edition and identity before release. Diploma, country, shared and wrong-code pages must not be written on the strength of the class flag.
