@@ -87,6 +87,8 @@ select public.svc_ondemand_submit_v1('<provider id>', 'fields_v1', array[<eviden
 Check the results for that actual job in `pipeline.reader_job_results`. A done job, correct extracted amount or screenshot is not a qualified rule. If a required proof check fails, correct the configuration or hold case; no activation or admission of the affected candidate. Record the exact expected/actual output and failed check.
 5. Hand each test-supported draft to COORD-S1 promptly for independent qualification on the current build (`security.uni_adapter_mapping_qualify_v2`) and activation (`security.mapping_module_activate_service_v1`) through existing authorised controls. Include provider, field, active and proposed versions/rule key, evidence IDs/hashes, test job ID, controls, expected/actual values and the eligible and blocked cohort counts. Do not wait for the entire portfolio. Continue unaffected work.
 
+6. **Keep only the latest proven version (Platform Admin, 20 Dec 2026 20:27).** List the older versions the new one replaces. When COORD-S1 switches the new version on, it retires every older version for that university in the same step (`security.uni_adapter_mapping_retire_v1`). An older version stays until the new one is proven and on.
+
 ## Step 4. Admit now — existing three-field route only
 
 S3-UniAdmit normally runs the on-demand job. A configuration chat may run its own scoped test as allowed by the mandate. First admit eligible links when the source foundation changes, then fees and intakes on validated evidence; independent proved keys may be delivered immediately. The admission request itself is stored-only, uses the current active configuration and existing container reader, and must not trigger source capture, AI, engine changes or GitHub.

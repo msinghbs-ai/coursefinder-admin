@@ -44,6 +44,7 @@ Admit every value a university publishes, from its own stored pages, verified, a
 - Never claim done without a live read-back.
 - Admission comes first. Do not invent a new engine item when configuration can do it.
 - **Course-link and evidence foundation (Platform Admin, 20 Dec 2026):** for the three basic fields, the existing Admit now mechanism is the delivery route. Establish correct official course links, the current applicable stored course/companion evidence and central-source readiness across the university first; then fix field extraction and acceptance through UniScout/UniFinder configuration and the container. Follow [the revised Admit now field configuration recipe](RECIPE-ADMIT-NOW-FIELD-CONFIG.md), not chat memory. Deliver already-qualified independent keys immediately; do not hold them for unrelated links, profiles or fields. A non-null URL or zero missing-evidence count is not proof of current valid evidence.
+- **One reader version per university and field (Platform Admin, 20 Dec 2026 20:27):** keep only the latest proven version. When a new version is proven and switched on, every older version for that university is retired in the same step (`security.uni_adapter_mapping_retire_v1`). Never retire the current version before the new one is proven.
 - A gap the configuration cannot express is one line to COORD-S1. The value stays unwritten.
 
 ## 6. Current programme
