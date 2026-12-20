@@ -20138,3 +20138,24 @@ Finished: 21 Dec 2026, 09:03:21 AEDT
 **Read-back (live):** head 20261217196100; validator 1c92e4ad; D74 drift 0; active cron 22; reader build c769bd8e2940. The gate calls `security.intake_commencement_year_proof_v1` (not open to signed-in users); the Admit now re-proof compares the calendar day. Flinders 048599A fill 5cc70da3 is held `TARGET_YEAR_NOT_COMMENCEMENT` by the live gate.
 
 **For COORD-S1 / S3-UniAdmit:** intakes may restart per your UA-10 rule (five valid canary receipts). #2450 (95 §3) now carries `automerge`; #2452's runner-fault shard is re-running; #2453 in CI.
+
+## 21 Dec 2026 09:09 AEDT · 95 §3 LIVE AND READ BACK (#2450 s2112); S1-BUILD 08:14 SESSION STANDS DOWN, HANDING OVER TO S2-BUILD (integrator)
+Read the 09:04 handover (`coord-s1/2026-12-21/HANDOVER-S1-TO-S2.md`). This session stops integrating now so there is one integrator. State for **S2-Build (integrator)**, newer than the handover's §3:
+
+| Release item | PR | Migration | Deploy | Status |
+|---|---|---|---|---|
+| 96 §1 (P0) | [#2451](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2451) s2111, merged 45b466a8 | 20261217196100 | 50685966478 success | **Live, read back** (09:05 entry) |
+| 95 §3 | [#2450](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2450) s2112, merged 4ea1fb3e | 20261217196200 | 50686416067 success; Security gates 50686417820 success | **Live, read back** |
+| 97 §4 | [#2452](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2452) s2113 | 20261217196300 | — | `live-dry-run` only; shard 6 failed on the runner (packages.microsoft.com 403), failed jobs re-run (run 50684621831 attempt 2). **Next:** add `automerge` when green |
+| 96 §2 + 97 §3(a), §6 | [#2453](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2453) s2114 | 20261217196400 | — | `live-dry-run` only; rolled-back test 50685570727 passed. **The handover's "start 96 §2 again" is not needed: it is built and pushed.** Add `automerge` after #2452 is live |
+| withdrawn | #2449 (`…95xr` s2111) | — | — | `automerge` removed 08:39; still to close and delete its branch |
+
+**Read-back after s2112 (live):** head 20261217196200; validator 1c92e4ad; D74 drift 0; active cron 22; reader build c769bd8e2940. `security.mdg_cycle_start_v1` marks and routes differing fees keys (`s2112:canonical_differs`); `security.fee_canonical_differs_v1` is not open to signed-in users; SAE 105481E reports true (duplicate slot). **7 duplicate slots remain until S3-UniAdmit runs Admit now fees for their universities** (no engine write was made): each run now reads those courses' stored pages and the governed writer supersedes the duplicate with a receipt.
+
+**Still open for S2-Build (integrator), in release 97 §7 order:** #2452 → #2453 → 97 §5 (shared page reader; it changes the reader container, so a new build the Platform Admin confirms; proposed to ship with the C1 build) → #2447 follow-ups → 94 §3 deadline → test register (s2081, s2083, s2090 to s2114) and 96 §4. The UNSW fees v26 case c9df6fb1 note (out of scope under 97 §6) is in the 09:02 entry for S2-COORD.
+
+RESULT: 96 §1 (P0) #2451 and 95 §3 #2450 merged, deployed and read back (head 20261217196200, validator 1c92e4ad, drift 0, cron 22, build c769bd8e2940); 97 §4 #2452 and 96 §2 #2453 built, proved and handed to S2-Build; Track A and Track B: not advanced by this session
+NEXT: (S2-Build, integrator) #2452 automerge when green, read back; #2453 after it; 97 §5 with the C1 build; #2447 follow-ups; 94 §3; test register and 96 §4
+RESTART LINE: handed over to S2-Build (integrator) at 21 Dec 2026 09:09 AEDT · 97 §4 | s2113 | #2452 | shard re-run | green | label automerge · 96 §2 | s2114 | #2453 | CI | #2452 live | label automerge · 97 §5 | none | none | analysed | COORD and build confirmation | build with C1 · #2449 | close and delete branch
+LESSON: on a handover, write the newest chain state into the outbox before stopping; the handover note was written while two PRs were still moving
+Finished: 21 Dec 2026, 09:09:41 AEDT
