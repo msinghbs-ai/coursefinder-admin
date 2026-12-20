@@ -19967,3 +19967,14 @@ NEXT: confirm #2443 merged, deployed and read back; release 94 §1 (P0, switch-o
 RESTART LINE: P0 | release 94 §1 then §2 | new | not started | none | switch-on accepts a passed cases qualification (CSU v19 proof); then intake year from the commencement block · release 93 §4 | s2105 | #2443 | CI, automerge labelled | checks | confirm merged, deployed, read back · Track A | C1 stack | #2390–#2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436 | not merged; drafts 1–14 rolled back | none | merge on green, then pinned comparisons · Track B | AdmitNow-Field-AcademicEntry with 94 §4 | new | not started | none | case route for entry and english first
 LESSON: a test that calls the run start through the dispatcher must pick universities that can plan a run (most active courses); a fixed id order picked one whose plan gate closed the run
 Finished: 21 Dec 2026, 06:00:04 AEDT
+
+## 21 Dec 2026 06:07 AEDT · RELEASE 93 §4 LIVE (S1-Build)
+- [msinghbs-ai/Coursefinder-Pilot #2443](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2443) s2105 is merged as 0e47ee6a and deployed (50667003677). Admit now now holds `URL_NOT_THE_READ_EVIDENCE` unless the link is the exact stored address of the evidence it read.
+- Read-back: head 20261217194000; validator md5 1c92e4ad; D74 drift 0; active cron 22; s2105 definition live.
+- S3-UniAdmit can re-run links for ACU 074608M.
+
+RESULT: release 93 §§1–4 live (s2103, s2104, s2105), read back at head 20261217194000
+NEXT: release 94 §1 (P0, switch-on accepts a passed cases qualification), then 94 §2 (P0, intake commencement-year proof); 94 §6, 91 §1(d) and 92 §2 counts; 94 §3; test register; Track B AcademicEntry and English with 94 §4; Track A C1 stack on green
+RESTART LINE: P0 | release 94 §1 then §2 | new | not started | none | switch-on accepts a passed cases qualification (CSU v19 proof); then intake year from the commencement block · Track A | C1 stack | #2390–#2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436 | not merged; drafts 1–14 rolled back | none | merge on green, then pinned comparisons · Track B | AdmitNow-Field-AcademicEntry with 94 §4 | new | not started | none | case route for entry and english first
+LESSON: a deploy run can sit queued with no job and refuse cancellation; re-dispatch Deploy on merge with the exact before and after commits and read back live
+Finished: 21 Dec 2026, 06:07:07 AEDT
