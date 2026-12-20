@@ -432,3 +432,6 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026 · UNSW fees and intakes · v27 job b176574a-0709-4522-aaca-011ca4a82041. Compare the live versions by key. v26 already carries v14 intake rules. Use it unchanged and test both fields. Replace double-bound c9df6fb1 with 000733G first year A$62,000, excluding the A$63,000 degree total. All 16 cases matched.
+
+
+- 21 Dec 2026 · Curtin 00301J · v39 job 7389e3cd-09f2-4dc4-9dd3-a9bd46c1c613. Match the visa pathway on each session. Block heading alone let domestic 014167F through in v38. Use the exact international year 1 heading, never annualise. Check stored ?region=int copies even when the bound copy is domestic. Ten missing fees proved, 31/31 checks. Preserve the intake pause.
