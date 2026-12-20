@@ -779,3 +779,24 @@ Samples of blockers (S3-FC cohort, not single-case repair):
 - #439417 062549E: https://www.latrobe.edu.au/courses/bachelor-of-biomedical-science → https://www.latrobe.edu.au/courses/bachelor-of-biomedical-science?studentType=int; evidence feed8270-6737-4907-96f9-5c0609efc038; canonical + Website v3 + Zoho v3 exact match
 - #439418 110457G: NULL → https://www.latrobe.edu.au/courses/bachelor-of-visual-arts?studentType=int; evidence 8ccb9ee7-84c4-42f0-af88-6d54a9ac1e9f; canonical + Website v3 + Zoho v3 exact match
 No archive, generic pages, wrong identity or unproved URL admitted. COORD/FC please promote actual proof-ready keys and bulk rebind/current-year source fixes; a bound identity_basis alone is not a proven official link. Continuing the rest of UA-18 now.
+
+### UA-18 continued · 21 Dec 2026
+- **Macquarie 7ca78733-1f07-4124-9500-bacdf73c418a** settled 10:26, 0 filled/1 replaced/0 unchanged/{} held/0 failed, 1 examined/receipt #439420, 037303B: https://coursehandbook.mq.edu.au/2026/courses/c000026 → https://www.mq.edu.au/study/find-a-course/courses/master-of-speech-and-language-pathology, evidence 8a72a12d-d0d4-442d-847e-3f7fa2721ed6, canonical/Website v3/Zoho v3 identical. Coverage 154/306 unchanged, class2 24: 19 older editions, 23 without exact signed link. UA-18 explicitly permits changed-evidence link, selected this exact old-archive correction only, no unproved 24.
+- **Canberra 9a114ddc-d234-4c66-9a90-d80c37505e0b** settled 10:27:18; 0 filled / 65 replaced / 0 unchanged / {} held / 0 failed, 65 examined/receipts #439422–439486. All 65 align old/new evidence exact, same course path plus /2027, signed current identity and international flag true; canonical 65/65 match. Other 28 same-path candidates had no international view signed, left alone; 12/22 missing are 2024–26 explicitly signed older editions; remaining missing class2 not exact or Layer4. Coverage 117/182 unchanged. Consumer samples all exact:
+  - #439422 113224M: https://www.canberra.edu.au/course/347JA/2 → https://www.canberra.edu.au/course/347JA/2/2027; 468fe957-404d-41e3-b1a4-b0e54ebf49e3; Website v3 and Zoho v3 match
+  - #439423 102455J: https://www.canberra.edu.au/course/ARB401/1 → https://www.canberra.edu.au/course/ARB401/1/2027; 8fedd507-1886-4a01-9d50-d7a20441d37b; Website v3 and Zoho v3 match
+  - #439486 116877E: https://www.canberra.edu.au/course/ABAB01/1 → https://www.canberra.edu.au/course/ABAB01/1/2027; 7d148a5b-b2e2-4a77-9b9c-bafac18b3382; Website v3 and Zoho v3 match
+- **Other first-time seven UA-18 universities** not submitted: all class2 are excluded by current signed proof/identity/address/Layer4/edition as table above reports (WSU 20, Newcastle 20, SAE 5, AUT 3, USQ Sydney 2, Alphacrucis 2, VU 1). No fabricated whole-university "held" counts, no signed positive cohorts; FC fix at source. Chosen link runs only.
+- **UA-18 rerun cohort preflight** now completed; counts non-exclusive, exact binding alone not enough:
+| University | Class2 | old edition | no current hash | missing/conflicting signed identity | address mismatch | no exact signed link | pending L4 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Flinders University | 90 | 30 | 44 | 73 | 0 | 63 | 4 |
+| Griffith University | 71 | 0 | 41 | 61 | 13 | 46 | 42 |
+| UNSW Sydney | 53 | 53 | 0 | 0 | 0 | 53 | 2 |
+| Swinburne University of Technology | 49 | 0 | 4 | 35 | 0 | 18 | 0 |
+| James Cook University | 45 | 28 | 0 | 13 | 3 | 30 | 3 |
+| Australian National University | 38 | 32 | 12 | 15 | 0 | 38 | 1 |
+| Australian Catholic University | 36 | 0 | 9 | 36 | 6 | 25 | 4 |
+| Federation University Australia | 34 | 0 | 8 | 33 | 0 | 8 | 4 |
+| The University of Western Australia | 33 | 0 | 5 | 33 | 0 | 33 | 0 |
+Continue eligible cohort, not whole-scope archives/identity conflicts.
