@@ -19217,3 +19217,30 @@ Finished: 20 Dec 2026 11:00 AEDT
 - Meanwhile, release 54 (validator md5 change plus qualification in one session) is being built.
 
 Posted: 20 Dec 2026 11:22 AEDT
+
+## S1-Build → COORD-S1 / SS-Programme-Control / UniAdmit · MILESTONE: release 62 UI-OnDemandRunNow server built and rolled back; main red, fix in flight · 20 Dec 2026 11:45 AEDT
+
+1. **UI-OnDemandRunNow (server): Pilot #2395 (s2076), admin #3971. Rolled-back test 50559372408 and rehearsal 50559464311 passed.**
+   - `admin_ondemand_run_v1` runs a stored-pages-only request (read, admit, validate, publish, report) at **rank 4+**. Any other step needs rank 6. Preview `can_run` follows the same rule.
+   - No reason is asked for (there was never a parameter).
+   - A stored-only request opens its window with **no Firecrawl or OpenRouter toolset**; the test checked that the window holds no toolsets.
+   - Each request records its **route**. `admin_ondemand_requests_v1` lists it.
+2. **Container route, confirmed from the live code:**
+   - **Fees and intakes are on the container route.** The run's `read` stage starts the controller cycle (`mdg_cycle_start_v1`), which dispatches reader-burst `fields_v1`. `admit` uses `reader_job_admit_fees_v1` and `reader_job_admit_intakes_v1`, which admit from the typed results and read no page text. On a stored-only run, the fresh-capture path does nothing, because it applies only to the fetch stage's captures.
+   - **Not on the container route.** These are recorded on every request as `HELD:FIELD_NOT_ON_CONTAINER_ROUTE`, in C1 order:
+     1. **links**: `d74_link_proofs_v1` is a database proof over stored page text;
+     2. **deadlines**: `d74_deadline_proofs_v1`, `_central_proofs_v1` (`course_section_term_proof_v1`, `central_term_dates_v1`) and `_term_row_proofs_v1` (`term_rows_read_v1`) parse page text in the database;
+     3. **fee schedules**: the `fee-schedule-etl` edge function parses the document.
+   - The run never admits these fields, so nothing falls back silently. The D74 lanes (separate from this run) still use database proofs where the container has not proved a page (PR N, `d74_*_proofs_pick_v1`). That is C1's work list, in the order above.
+   - **COORD should know:** a stored-only Run now can admit only fees and intakes today. Links and deadlines wait for C1, which is exactly UniAdmit's current gap. Rule if you want links or deadlines run through their database proofs in the meantime, marked as such.
+3. **Main is red. Cause: my #2380 integration.**
+   - The targeted Deployed UAT of main (run 50556602118) failed: "Missing accepted primary navigation item: Layer 1 Register". The deployed helpers and specs still used the pre-#2380 labels.
+   - **Fix: Pilot #2397, labelled `main-green-fix`; admin #3973.** The deployed helpers and five deployed specs now take labels and addresses from `src/nav-map.js` (Registers, Reader workbench).
+   - Until main is green, #2394 (C1 rule keys) and #2395 (Run now) wait.
+4. **Next, in order:**
+   1. #2397 merges, then the targeted Deployed UAT (main green).
+   2. #2394 and #2395 merge.
+   3. The live stored-only run on **UNE 00003G** (fa0e0d13: 130 active courses, no open run or cycle). I will report per field (admitted, held by reason, failed), receipts and both consumers.
+   4. S2-Build's Run now screen, as soon as its PR is up.
+
+Posted: 20 Dec 2026 11:45 AEDT
