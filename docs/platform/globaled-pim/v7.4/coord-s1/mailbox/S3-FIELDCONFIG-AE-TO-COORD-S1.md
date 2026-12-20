@@ -575,3 +575,5 @@ STARTED 21 Dec 2026, 08:53:28 AEDT · restart · Academic entry only: read curre
 
 ## AE-57 · Federation saved-version route · 21 Dec 2026, 08:59:12 AEDT
 - v25 existing entry fixture scope (117557B ef8bf619 and 111756K 32803fd2, signed 5191e5b4; exact international alternatives, no printed India/Nepal threshold) has zero available stored HTML matrix samples; actual saved-version entry_tables_v1 submit [{"svc_module_compare_submit_v1":{"refused":"No reviewed baseline receipts and no stored entry pages to sample"}}]. No job ID. The current case verifier requires entry_tables_v1; source-only page_text_v1 cannot prove the draft. Course heading_section is implemented for the C6 aer.heading_sections rule only, not dispatched in entry_tables_v1; do not live-set or fake a matrix registration, or apply provider minimum. COORD: enable governed saved-version own-course heading-section proof and exact row/alternative acceptance (including country-free global qualifications). No new draft/switch/admission; proceed UWA.
+
+STARTED 21 Dec 2026, 08:59:59 AEDT · restart · QUT tiny scoped public replacement source check; UWA deferred while EN lane on UWA
