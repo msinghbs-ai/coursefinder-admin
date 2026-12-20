@@ -1,7 +1,9 @@
-# On-demand GitHub request route (CF-247 s2080 Engine-OnDemandRunAPI; COORD-S1 releases 65 and 66; design 2026-12-20/V743-ONDEMAND-RUN-DESIGN-AMENDMENT.md
-# Amendment A). A lane without network access commits a request file to docs/ondemand/requests/ on main. This workflow runs it through the ondemand-run
-# API with that lane's own key (read from Supabase Vault, masked, never written) and commits the result file to the ondemand-results branch, under
-# docs/ondemand/results/ with the same file name. Started by the push only; no schedule. Stored-only steps; nothing spends.
+# Throwaway-GitHubRequestRoute (temporary; retires at the UNTETHER-01 cutover; outside the engine: COORD-S1 release 74, design Amendment B).
+# A lane without network access commits a request file to docs/ondemand/requests/ on main. This workflow posts it to the ondemand-run API with that
+# lane's own key (read from Supabase Vault, masked, never written), commits the result file at once (state running) to the ondemand-results branch
+# under docs/ondemand/results/ with the same file name, and ends: submit and return (COORD-S1 release 73). Every run, whether started by the next
+# request push or by hand (workflow_dispatch), also refreshes each result file still running from the status action. No schedule. Runs of different
+# pushes go in parallel; result commits retry on a moved branch. Stored-only steps; nothing spends.
 name: On-demand request
 on:
   push:
@@ -10,50 +12,65 @@ on:
   workflow_dispatch:
     inputs:
       file:
-        description: "Request file to run again, for example docs/ondemand/requests/uniadmit-20261221T0900.json"
-        required: true
+        description: "Optional: a request file to submit again, for example docs/ondemand/requests/uniadmit-20261221T0900.json (empty: refresh only)"
+        required: false
 concurrency:
-  group: ondemand-request
+  group: ondemand-${{ github.sha }}-${{ github.run_id }}
   cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 110
+    timeout-minutes: 15
     permissions:
       contents: write
     env:
       SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
       PROJECT_REF: fxcwkweaxjtknorudmwp
-      POLL_SECONDS: ${{ vars.ONDEMAND_POLL_SECONDS || '30' }}
-      WAIT_MINUTES: ${{ vars.ONDEMAND_WAIT_MINUTES || '90' }}
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 2
       - name: Request files in this push
-        id: files
         env:
           BEFORE: ${{ github.event.before }}
           ONE: ${{ inputs.file }}
         run: |
           set -euo pipefail
-          if [ -n "${ONE:-}" ]; then printf '%s\n' "$ONE" > /tmp/files
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then printf '%s\n' "${ONE:-}" | sed '/^$/d' > /tmp/files
           else git diff --name-only --diff-filter=A "${BEFORE:-HEAD~1}" HEAD -- 'docs/ondemand/requests/*.json' > /tmp/files || true; fi
           grep -E '^docs/ondemand/requests/[a-z][a-z0-9_]{1,40}-[0-9]{8}T[0-9]{4,6}\.json$' /tmp/files > /tmp/ok || true
-          echo "- Request files: $(wc -l < /tmp/ok)" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "- Request files to submit: $(wc -l < /tmp/ok)" | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Results branch
         run: |
           set -euo pipefail
-          git config user.name "ondemand-request"; git config user.email "ondemand-request@users.noreply.github.com"
+          git config --global user.name "ondemand-request"; git config --global user.email "ondemand-request@users.noreply.github.com"
           if git ls-remote --exit-code --heads origin ondemand-results >/dev/null; then git fetch -q origin ondemand-results && git worktree add -q /tmp/res origin/ondemand-results && git -C /tmp/res switch -q -c ondemand-results
           else git worktree add -q --detach /tmp/res && git -C /tmp/res switch -q --orphan ondemand-results; fi
-      - name: Run each request and commit its result
+      - name: Submit each request (returns at once)
         run: |
           set -euo pipefail
           while read -r f; do
             [ -f "$f" ] || continue
-            out="/tmp/res/docs/ondemand/results/$(basename "$f")"
-            python3 scripts/ondemand-request.py "$f" "$out"
-            echo "- $(basename "$f"): $(python3 -c "import json,sys; d=json.load(open(sys.argv[1])); print(d.get('state'), d.get('request') or d.get('reason') or '')" "$out")" | tee -a "$GITHUB_STEP_SUMMARY"
-            git -C /tmp/res add docs/ondemand/results && git -C /tmp/res commit -q -m "On-demand result: $(basename "$f")" && git -C /tmp/res push -q origin ondemand-results
+            python3 scripts/ondemand-request.py submit "$f" "/tmp/res/docs/ondemand/results/$(basename "$f")"
+            echo "- $(basename "$f"): $(python3 -c "import json,sys; d=json.load(open(sys.argv[1])); print(d.get('state'), d.get('request') or d.get('reason') or '')" "/tmp/res/docs/ondemand/results/$(basename "$f")")" | tee -a "$GITHUB_STEP_SUMMARY"
           done < /tmp/ok
+      - name: Refresh results still running
+        run: |
+          set -euo pipefail
+          mkdir -p /tmp/res/docs/ondemand/results
+          python3 scripts/ondemand-request.py refresh /tmp/res/docs/ondemand/results
+          echo "- Still running after refresh: $(grep -l '"state": "running"' /tmp/res/docs/ondemand/results/*.json 2>/dev/null | wc -l)" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Commit results (retries when another run moved the branch)
+        run: |
+          set -euo pipefail
+          cd /tmp/res
+          git add docs/ondemand/results 2>/dev/null || true
+          git diff --cached --quiet && { echo "- No result changed" | tee -a "$GITHUB_STEP_SUMMARY"; exit 0; }
+          git commit -q -m "On-demand results (${{ github.event_name }} ${{ github.sha }})"
+          for i in 1 2 3 4 5; do
+            git push -q origin ondemand-results && exit 0
+            # this run's files win where both runs rewrote the same result file; the other run's files are kept
+            git fetch -q origin ondemand-results && { git rebase -q -X theirs origin/ondemand-results || git rebase --abort || true; }
+            sleep $((i * 3))
+          done
+          echo "::error::the results branch could not be updated"; exit 1
