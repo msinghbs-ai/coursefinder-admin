@@ -304,3 +304,7 @@ STARTED 21/12/2026, 07:58:24 AEDT · next university · Western Sydney English c
 - New material discrepancy: retained 086123M Podiatric Medicine, 013975D Social Work, 088186B Criminal and Community Justice/Social Work, 042101C Clinical Psychology and 088715D Professional Psychology each hold 6.5/all6 from older policy de9c9270-8790-4a90-b9fe-aa46fcba5512, while current explicit central named exceptions say 7/all7. Retained 088712G already 7/all7; 097592B lacks overall. **No overwrite or withdrawal**; exact owner review when companion case route works. Not a claim of five corrections admitted.
 - BLOCKED | 94 §4(a)/(d) one exact named policy row + own signed course binding is not represented by current fields_v1 even with policy overlay; test job above reads central general overall alone and no per-course typed result. Confirm companion-case binding in release 94 before retry, not unchanged replay. 11 gaps remain as EN-25 recorded. No new admissions, 0 paid capture/AI, estimated container USD 0.0045.
 RESTART LINE: Western Sydney | English | v31 overlay only, not saved | b00c52d4-60d5-468f-8c8d-9fe62bc624a8 | central policy exact companion case proof; five retained discrepancies held | Notre Dame next per EN-4.
+
+Western Sydney 2027 I12/J12/L12 and AU53 H27 updated/read back, historical text preserved.
+
+STARTED 21/12/2026, 08:02:09 AEDT · next university · Notre Dame English research policy and exact current course-page switch-on cases (EN-4)
