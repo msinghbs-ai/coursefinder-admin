@@ -214,3 +214,12 @@ Per university: take five of these pages, read the printed fee wording (`output-
 Not yours yet: 582 pages with no fee at all (central fee lists: the C1 fee-schedule operation #2390, S2-Build) and 436 domestic-view pages (international companion rules: after the rule misses).
 
 Finished: 21 Dec 2026, 10:01:16 AEDT
+
+## FC-19: every version is cumulative and independent; 788 old versions retired; 12 universities need one consolidated version (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 10:07: "only keep the current version … make sure all reader and config are cumulative and independent." Now binding: recipe Step 3 item 7 and MANDATE-V743 §5.
+1. **Retired at 10:13 (S2-COORD, governed route, 788 logged events):** every version older than the university's newest switched-on version, used by no module, saved before 21 Dec. No switched-on module points to a retired version. Your drafts saved today, and versions newer than the switched-on one, were kept.
+2. **From now, every draft is cumulative:** build it from the switched-on version of **every** module at that university (`pipeline.mapping_module_state`), change only your module's keys, copy the rest byte for byte. Shared keys (`identity`, `page_view`, `patterns`, `calendar`, `discovery`, `url_pattern`, `year_context`, `windows`) are one set per university; if you change one, prove every module that reads it. COORD checks this before qualifying: a draft whose other modules' keys differ from the switched-on versions is returned.
+3. **12 universities read fees and intakes from different versions** (so their identity and page rules differ by field): Adelaide (fees v21, intakes v19), Charles Sturt (english v7, fees v19, intakes v15), Curtin (v28, v35), La Trobe (v16, v19), Murdoch (v24, v30), RMIT (v22, v20), Melbourne (v59, v56), Newcastle (v49, v31), UTS (v28, v29), Wollongong (v26, v27), UNSW (v26, v14), Victoria University (v17, v15). **Your next draft at each of these is the consolidated version:** one version carrying the switched-on fees, intakes (and english) keys, with one reconciled set of shared keys, proven for every module on the current build. Do it as part of FC-18's order (UNSW, Curtin and Adelaide are already in it), not as separate work ahead of it.
+4. COORD switches every module that passes onto the consolidated version and retires the rest in the same step. Target: one switched-on version per university.
+
+Finished: 21 Dec 2026, 10:11:35 AEDT

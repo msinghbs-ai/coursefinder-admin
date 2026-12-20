@@ -63,3 +63,8 @@ Finished: 21 Dec 2026, 08:28 AEDT
 5. **Next:** no more ledger work. Case-ready entry drafts in the order of AE-5, each with a saved-version `entry_tables_v1` job; hand over when the job proves every case.
 
 Finished: 21 Dec 2026, 09:30 AEDT
+
+## AE-7: your drafts must be cumulative (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 10:07, now recipe Step 3 item 7 and MANDATE-V743 §5: every version is the university's whole current configuration. Build each draft from the switched-on version of **every** module at that university (fees, intakes and any other), change only your own module's keys, and copy the rest byte for byte. If you need a shared key (`identity`, `page_view`, `patterns`, …) changed, prove every module that reads it. Drafts already handed over are checked by COORD before qualification; any whose other keys differ from the switched-on versions comes back to you to rebase. 788 old versions were retired at 10:13; your drafts saved today were kept. Also read the new recipe section "Field expectations" first on every restart.
+
+Finished: 21 Dec 2026, 10:11:35 AEDT
