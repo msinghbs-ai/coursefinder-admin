@@ -2690,3 +2690,27 @@ Read the actual retained source bytes. Counselling 102917F and 102918E print Stu
 |121236G|2027-02-15|9f62762f-1d89-4341-a18d-0b99d8a9acfd|8b21166b-9273-44ed-827d-22c21049f8e7|
 |121236G|2027-05-31|5a92052e-2cc9-46f9-8d4f-a8cbfa154634|8b21166b-9273-44ed-827d-22c21049f8e7|
 |121236G|2027-09-13|2d21b68c-8c5e-4449-b963-408f9739db06|8b21166b-9273-44ed-827d-22c21049f8e7|
+
+
+### 21 Dec 2026, 10:41:29 AEDT · FC-20 Torrens · operational hold and restart
+
+- BLOCKER · Torrens University Australia · links · 7 class 2 · layer4 · 2d5d0f31, 05f65e0a, 8bcc9ec4, e3d09a31, 2235c988, bfcb4e66 · Layer 4 · require a course-specific role and correct identity
+- BLOCKER · Torrens University Australia · links · 10 other bound and 60 without bound evidence · source · refind 69 no_proven_page and 4 conflicts across its own scope including 991cea98 and ba7a9439 · S3-FieldConfig · verified own-site course pages available
+- BLOCKER · Torrens University Australia · links · 2 retained links to audit · layer4 · 090247J 246fc069 Peru and 094855G 8bcc9ec4 shared study abroad · COORD · establish course-specific links before replacement
+- BLOCKER · Torrens University Australia · fees · 191 · source · caa4d0b6, 805008cc, 95d2505e · COORD / C1 · signed official 2027 international fee schedule and printed period available
+- BLOCKER · Torrens University Australia · intakes · 5 class 2 · layer4 · 66e501d3-9f30-48d4-8c6a-197c869b35a2 · Layer 4 · clear wrong diploma and multi-registration scope
+- BLOCKER · Torrens University Australia · intakes · 15 other bound and 57 unbound · source · 869e1758, e45f919b, 8bcc9ec4, refind report · S3-FieldConfig · course-specific international 2027 start proof available
+- BLOCKER · Torrens University Australia · intakes · 1 failed control · config-cannot-express · bfcb4e66-2fde-4219-bc9e-38b8b9f2b696 · COORD → Platform Admin · guarded binding refusal for 121236G where heading prints 099641D, retain wrong-code regression
+- BLOCKER · Torrens University Australia · deadline · 191 · no-route · 82543196-b0c7-4393-97b1-64a4f260ced6 · COORD · international course closing source and live route
+- BLOCKER · Torrens University Australia · description · 93 · no-route · 972307f8 and 583b0738 · COORD · signed course overview route enabled
+- BLOCKER · Torrens University Australia · delivery mode · 69 · no-route · 435822f8 and 38515a4f · COORD · signed international mode route enabled with mixed-mode support
+
+- The retained three-course issue is recorded above with the nine active intake IDs. No withdrawal or replay. Verified the register in Field Configuration AU53 row 18, Torrens 2027 rows 319–326 and nine course rows. Lesson in LESSONS-FIELD-CONFIG.md. Seven fields reviewed. Campus 191/191. Live links 114, fees 0, dated intakes 114, deadlines 0, descriptions 98, delivery 122. Same live picture before and after. No closure. v14 fails 121236G even though the domestic and diploma controls are empty. Do not qualify or remove the failing case.
+- Post-transfer read-back, superseding pending qualification requests. COORD activated Monash v29, Flinders v30, UTS v34, Curtin v40 and UNSW v28 for both fees and intakes. The five saved mappings equal the tested drafts, verified against active module pointers. Updated each university record and read back AU53 rows 7, 17, 20, 16 and 8. All ten Curtin fee gaps and Flinders 121143A remain open. Preserve the Curtin pause. Verify fee-only admission receipts and both consumers. Reader exceptions 35, down from 38. No admissions attributed to this run.
+
+HANDED-ON 21 Dec 2026, 10:41:29 AEDT · Torrens University Australia · next: Resolve 121236G versus 099641D through governed identity review, retain the failed control, retest v14 and obtain the 2027 fee schedule. [Record](../../universities/fec52f92-torrens.md)
+
+RESULT: Torrens v14 held 23/24. No activation requested. Admit now gain 0.
+NEXT: Torrens only under FC-20. Recheck the claim and incident before continuing.
+RESTART LINE: Torrens | links, fees and intakes | v14 HOLD | e00d7a32-062b-437c-b73b-2b190eb6c905 | COORD identity review and 2027 fee schedule | resolve 121236G against 099641D and retest all 24 cases
+LESSON: A title match cannot resolve a conflicting printed CRICOS code.
