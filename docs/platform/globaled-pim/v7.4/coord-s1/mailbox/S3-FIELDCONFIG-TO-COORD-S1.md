@@ -2051,3 +2051,6 @@ RESTART LINE: Melbourne 00116K | fees | v59 | 1cf4bae3-c4c3-4c45-b130-6747440e4c
 UTS v32 fee extraction matched all eight digest-bound cases in jobs `dd20826b-3021-4050-8330-cd72cbc30d9b` and `d910e81b-e5fe-4411-acaf-040339d06a9f` on build `c769bd8e2940`; module digest `ab0c416816f322b66c32a31352e5bec5` and settings SHA-256 `a015c601593c4b001016c29a88bf2bc233d212451f92c0b8ee64bed2cf4b8337`. Five positives, one domestic empty, one shared-code/title conflict and one unchanged control all returned the expected values. **Inexpressible configuration case:** every non-empty fee proof still has `basis_proved=false`, including freshly read evidence `8688e1e4-17e4-4151-8323-403b0fb402ba`; do not qualify or activate UTS fees. Intakes remain separately ready for COORD-S1 independent qualification. Register updated and read back at `Field Configuration AU53` row 20 and `UTS 2027` row 785. Coverage remains 404 courses and 1,098 gaps. No activation or admission.
 
 RESTART LINE: UTS 00099F | fees | v32 | dd20826b-3021-4050-8330-cd72cbc30d9b + d910e81b-e5fe-4411-acaf-040339d06a9f | basis_proved=false on all seven non-empty exact cases; fee module held | Charles Sturt fees v16
+
+
+STARTED 21 Dec 2026, 04:28:15 AEDT · restart · Melbourne fees v59 from the UNSW v25 restart line
