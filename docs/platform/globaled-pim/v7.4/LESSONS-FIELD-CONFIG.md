@@ -76,3 +76,6 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026, 04:38:16 AEDT · Charles Sturt · fees · A year-context expression shared by the reader and SQL proof must use syntax accepted by both engines. Draft v16 `\b` let the reader extract fees but left `target_year=false`; v17 `\M` matched PostgreSQL but made the reader return `no_page_year`; v18 kept the exact selector and removed the boundary suffix, and job `24a16429-31d7-47ec-88c2-c62633de0330` passed 8/8 cases with year and annual basis proved. Test the configured expression directly in PostgreSQL and then in one current-build reader job before hand-off; never assume regex boundary syntax is portable.
+
+
+- 21 Dec 2026, 04:42:45 AEDT · UTS and Swinburne · qualification hand-off · A reader job can be valid while its case set points at the wrong successor version, and an output proof flag can differ from the qualifier's field-specific acceptance path. Rebind identical Swinburne intake cases to v28 when the job manifest used v28; for UTS first-year fees, treat the page's explicit “Indicative First-Year tuition fee” wording as basis proof and leave release 93 §1 to repair coverage-scope qualification. Do not rerun or re-pick evidence to work around an engine scope fault.
