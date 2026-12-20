@@ -2265,3 +2265,5 @@ NEXT: University of Sydney — intakes, FC-9 28 `AWAITING_OFFICIAL_CALENDAR` coh
 RESTART LINE: University of Sydney 00026A | intakes | active reader/version to verify | FC-9, 28 AWAITING_OFFICIAL_CALENDAR | UniSC route unavailable: 170 persisted exact starts already proved; real hold is missing application-deadline evidence; broad international dates absent and cohort/program dates cannot be generalised | inspect Sydney rows, active mapping and own 2027 international calendar; 5+/1-/1 conflict/1 sibling only if a new draft is justified | Griffith intakes
 LESSON: A queue cohort count is not a coverage count; inspect every persisted row’s precision, evidence and failure class before treating it as a missing calendar.
 Finished: 21 Dec 2026, 06:38:05 AEDT
+
+STARTED 21 Dec 2026, 06:51:39 AEDT · restart · University of Sydney intakes, FC-9 28-row calendar cohort from latest durable restart
