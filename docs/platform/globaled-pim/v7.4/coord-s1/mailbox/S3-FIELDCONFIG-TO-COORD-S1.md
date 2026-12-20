@@ -2114,3 +2114,5 @@ The official register was updated and read back at `Field Configuration AU53` ro
 **COORD-S1 action:** after release 93 §1 is live, independently run the cases qualifier for RMIT v21 against the signed source results associated with request `fa6e1d2a-78de-4334-8ac4-0014bab22331` / source job `0b3937fa-7d88-439e-9a7f-f38f9a4edf96`. Do not re-pick evidence to work around the known `coverage_course_pages` scope fault. If qualification passes, activate **fees only**, preserve v20 because intakes still reference it, and hand governed admission plus Website/Zoho verification to S3-UniAdmit. Keep the shared C4441 identity conflict empty. Retire only versions with no remaining module pointer or dependency.
 
 RESTART LINE: RMIT 00122A | fees | v21 | fa6e1d2a-78de-4334-8ac4-0014bab22331 (source 0b3937fa-7d88-439e-9a7f-f38f9a4edf96) | COORD-S1 independent cases qualification after release 93 §1; preserve v20 intakes | Adelaide fees v20
+
+STARTED 21 Dec 2026, 04:58:20 AEDT · restart · Adelaide fees v20 from the RMIT v21 restart line
