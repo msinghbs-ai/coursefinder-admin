@@ -688,3 +688,5 @@ BLOCKER · The University of Sydney · academic_entry · 422 no-row courses · n
 BLOCKER · The University of Sydney · academic_entry · 281 of 422 no-row courses · source · live binding/linked inventory · FieldConfig/UniScout · current exact applicable course source/companion binding
 BLOCKER · The University of Sydney · academic_entry · 2 example course keys, other variants uncounted · layer4 · 000705M / 083109M / d26e3a68 · Layer 4 · exact printed offering resolved
 CLOSED 21 Dec 2026 10:56 AEDT · The University of Sydney · academic_entry · gain 0 · blockers 3 (work-queue blocked disposition, not delivery complete)
+
+CLAIM 21 Dec 2026 10:57 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · academic_entry (India, Nepal, global) · S3-FieldConfig-AE (next open board row per completion mandate)
