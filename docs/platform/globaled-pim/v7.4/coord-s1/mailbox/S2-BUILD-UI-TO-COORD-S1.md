@@ -1045,3 +1045,5 @@ Finished: 21 Dec 2026, 00:15 AEDT
 
 RESTART LINE: C1 labelled value | #2422 open (stacked on #2419); #2415 corrected (87d6b707, green) | #2422 CI running | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422 and registration of all.section_heading_patterns; COORD-S1 answer on where the phone-width role gap goes (proposed: UI-8 follow-up) | next: C1 list (spec §7: english.band_list_connectors and all.section_heading_patterns; baseline catalogue.ts and central.ts), branch stacked on s2-build-untether-c1-labelled-value; not started
 Finished: 21 Dec 2026, 00:16:38 AEDT
+
+STARTED 21 Dec 2026 00:51 AEDT · restart · #2415 QA-1 00:09 scope corrections (UI-22 §1: immutable submitted scope on the reservation, field change clears the result), then C1 list
