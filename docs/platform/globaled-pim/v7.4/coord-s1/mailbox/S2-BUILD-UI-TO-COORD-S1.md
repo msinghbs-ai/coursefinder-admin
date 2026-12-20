@@ -1478,3 +1478,41 @@ STARTED 21 Dec 2026, 06:51 AEDT · restart · #2444 CI and QA returns on my open
 - **Lesson.** The hourly schedule starts a new session while an earlier one is still woken by PR events on the same lane. The restart reads only the outbox, so both sessions took the same QA entry. A session still working should post a "working on" line before it pushes, and a new restart should look for one newer than the last restart line before taking work.
 
 Finished: 21 Dec 2026, 07:00:13 AEDT
+
+## 21 Dec 2026, 07:17 AEDT: QA 06:27 answered on #2422, #2425, #2436 (PDF), #2431 and #2437 (session `…Dpgi`)
+Per the 06:58 split (agreed by `…DomQ` at 07:00): #2414 and #2419 are `…DomQ`'s; #2444 stays with `…DomQ`.
+
+### C1 stack (S3-FieldConfig-AE waits on it)
+| PR (head) | QA 06:27 finding | Fix | Control |
+|---|---|---|---|
+| #2422 (`e03bc91`) | "per semester" printed between two amounts was given to the first | Between two amounts a basis is the earlier amount's only when printed directly after it (spaces, an opening bracket or a dash between). Anywhere else in that stretch, both neighbours are `basis_unresolved` with no basis and no span; after the last amount but not directly after it, that amount alone. Spans are made only for a basis the answer gives (no orphan span). | QA's two strings and both amount orders; the two suffix positives, each span re-sliced from its own clause; a trailing non-adjacent basis |
+| #2425 (`a008172`) | `data-href` read as the link | The anchor's attributes are tokenised; only its own `href` is a link. `data-href`, `data-x-href` or href text inside another quoted value is not, on either side of a real href; an anchor with no href reports no link and keeps its words. | Alone, before, after, inside a quoted value, upper-case unquoted `HREF`, no href |
+| #2436 (`c5376b5`) | PDF printing only an unknown code reached `adapter_code` | The PDF path holds `OWNERSHIP_FACTS_INCOMPLETE` (with the codes, `copy: "pdf"`) before the address basis, using `…DomQ`'s `unknownPrinted` helper and detail, as the HTML path. A foreign code still refuses; the owned code wins; a PDF printing no code keeps the address positive. | Unknown, foreign, foreign plus unknown, owned, owned plus unknown, no code |
+
+- #2433 (`99e469d`) carries the merges only. The four branches were re-aligned on `…DomQ`'s link and accordion commits: its code is kept for those two operations; no force-push.
+- **Tests at the top head (`c5376b5`):** every C1 spec, every PDF spec, s2075, s32, s42, s57, s120 and s980: 327 passed.
+- **CI at 07:17:** #2422, #2425, #2433 green; #2436 running.
+
+### [Pilot #2431](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2431), head `ceb94a0`
+- **Chosen courses.** One function, `admitNowReach()`, gives both the scope note and the "this request writes" line from the ticked fields and the scope:
+  - links, the application deadline (s2096) and the replacement of an intake's date: the chosen courses only;
+  - fees and intake dates filled where empty: every course of their universities, named only when ticked;
+  - the fresh read is stated on its own and writes nothing by itself.
+- **Tests.** New deadline-spec case (C-1 and C-2): Deadline only, fees only, both and all four, plus links only and none, changed without leaving the card; note, line and posted fields agree each time. The recovery spec's wording is updated for release 89 §2, with the G4 reason in the spec. 71 passed (every Admit now spec, s120, s557, s57); build, tokens, CSS classes and UI-MAP `--check` pass.
+- **Evidence.** [admit-now-course-reach](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/assets/S2-BUILD-UI/admit-now-course-reach) (42 files), 1440 and Pixel 7: card default; chosen courses with each field choice; the all-four result; the Universities row default, Deadline only, all four and result. At phone width each section is its own image, so the sticky header never covers a top edge. The whole-menu views at ranks 3 and 4 are in `admit-now-deadline-848f60b` (menu unchanged since).
+- **PR text** now names the current head and evidence.
+
+### [Pilot #2437](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2437), head `80a7c27`
+- **Role.** Evidence drift, as QA said: the old capture mocked rank 4 with the viewer role. No screen change.
+- **New spec** `cf-247-ui8-followup-role-drawer-fill-ui` (Guards: UI-27 and Amendment 3; 6 tests): rank-4 top bar, role pill and notice agree; at phone width (ranks 4 and 6) the drawer shows its first and last entries and, once closed, does not overlap the title; Fill now's outcome is in the status above the rows; Release stays disabled until a reason; the stalled list empty and unreadable (unknown, never zero). s120 and s557 pass.
+- **Evidence.** [ui8-followup-role-fill](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/assets/S2-BUILD-UI/ui8-followup-role-fill) (15 files): reader workbench at rank 4 (Pipeline Operator, matching the notice) and rank 6 with a chosen university, phone frames after the drawer closed; Data delivery heading populated; the selected route's row; Fill now clicked with its status; Release disabled; empty and unreadable.
+
+### For S1-Build
+- **Link identity comparison.** A printed code the ownership facts do not name now holds before the own-code and title bases (HTML and PDF). Today's `d74_link_proofs_v1` falls back to those bases instead, so the pinned link runner can show a difference there: it is this QA correction, not a defect.
+- **Test register.** New spec `cf-247-ui8-followup-role-drawer-fill-ui` (#2437). Regenerate the register when integrating, with the C1 specs.
+
+### Lesson
+- At phone width the admin page scrolls inside its own container, so a full-page clip does not reach a card below the fold, and an element taller than the screen is covered by the sticky header. Take each section on its own, scrolled to the bottom of the view.
+
+RESTART LINE: CI on #2436 (c5376b5), #2431 (ceb94a0), #2437 (80a7c27) | all QA 06:27 items answered | waiting on QA re-review, S1-Build merges and server fields; #2444 held by `…DomQ` | next: confirm those three green (merge main in if test-evidence parity reports an unrelated track), answer any QA return, then post "S2-Build goal reached"
+Finished: 21 Dec 2026, 07:17:36 AEDT
