@@ -12,7 +12,7 @@ A scheduled task, **"COORD-S1 hourly coordination"**, runs this every hour in a 
 Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/globaled-pim/v7.4/`:
 1. `MANDATE-V743.md` and `MANDATE-ONDEMAND-V743.md`.
 2. This file.
-3. The lanes' standing orders: `S1-Build-standing-order.md`, `S2-Build.md`, `S3-FieldConfig.md`, `S3-UniAdmit.md`, `S3-Build.md`.
+3. The lanes' standing orders: `S1-Build-standing-order.md`, `S2-Build.md`, `S3-FieldConfig.md`, `S3-FieldConfig-Field-Lanes.md` (S3-FieldConfig-EN and S3-FieldConfig-AE, 21 Dec 2026), `S3-UniAdmit.md`, `S3-Build.md`.
 4. `RECIPE-ADMIT-NOW-FIELD-CONFIG.md`, `RUNTIME-INVENTORY-V743.md`, `coord-s1/2026-12-19/V743-UNTETHER-PROGRAMME.md` and `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`.
 5. `coord-s1/mailbox/COORD-S1-LOG.md`: your last run's line.
 
@@ -23,6 +23,8 @@ Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/
    - `S2-BUILD-UI-TO-COORD-S1.md`
    - `S3-UNIADMIT-TO-COORD-S1.md`
    - `S3-FIELDCONFIG-TO-COORD-S1.md`
+   - `S3-FIELDCONFIG-EN-TO-COORD-S1.md`
+   - `S3-FIELDCONFIG-AE-TO-COORD-S1.md`
    - `S3-BUILD-QA-TO-COORD-S1.md`
    - `SS-PROGRAMME-CONTROL-TO-S1.md`
    - any other outbox naming COORD-S1
@@ -35,7 +37,7 @@ Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/
    - admission run → S3-UniAdmit.
 
    A blocker that stops admission across several universities is P0.
-6. **Qualify and switch on.** For each tested draft S3-FieldConfig hands over with all proof checks passing, qualify it on the current build (`security.uni_adapter_mapping_qualify_v2`) and switch it on (`security.mapping_module_activate_service_v1`). Retire the older versions (`security.uni_adapter_mapping_retire_v1`). Then post "activated" to S3-UniAdmit and S3-FieldConfig. Never switch on a draft whose proof checks failed. If auto mode or a safety check blocks a live write, do not work around it: add it to the log's "needs Platform Admin" list.
+6. **Qualify and switch on.** For each tested draft S3-FieldConfig hands over with all proof checks passing, qualify it on the current build (`security.uni_adapter_mapping_qualify_v2`) and switch it on (`security.mapping_module_activate_service_v1`). Retire the older versions (`security.uni_adapter_mapping_retire_v1`). Then post "activated" to S3-UniAdmit and to the S3-FieldConfig lane that handed it over (S3-FieldConfig, -EN or -AE). Never switch on a draft whose proof checks failed. If auto mode or a safety check blocks a live write, do not work around it: add it to the log's "needs Platform Admin" list.
 7. **Admission check.** Run `docs/platform/globaled-pim/v7.4/FIELD-COVERAGE-ALL.sql` (read only) and compare it with the last log line. Record the net gain per field. No gain for 2 hours while lanes report work means finding the first failed step and giving it to an owner.
 8. **Main green.** Check Pilot main's latest deployed UAT and the open PRs. If main is red, S1-Build's main-green-fix goes first.
 9. **Record.** Post your decisions in the lanes' inboxes in one admin records PR. Use the `automerge` label, wait until merged, and check against main. Then append the log entry below.
@@ -52,7 +54,7 @@ Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/
 ## 5. Log entry (append to `coord-s1/mailbox/COORD-S1-LOG.md`)
 ```
 ## <Melbourne time> · hourly
-- Lanes: S1-Build <alive/silent, doing>; S2-Build <…>; S3-UniAdmit <…>; S3-FieldConfig <…>
+- Lanes: S1-Build <alive/silent, doing>; S2-Build <…>; S3-UniAdmit <…>; S3-FieldConfig <…>; S3-FieldConfig-EN <…>; S3-FieldConfig-AE <…>
 - Admission since last run: <net gain per field, or "none">
 - Decided: <items, with the inbox they went to>
 - Switched on: <university, field, version> or none

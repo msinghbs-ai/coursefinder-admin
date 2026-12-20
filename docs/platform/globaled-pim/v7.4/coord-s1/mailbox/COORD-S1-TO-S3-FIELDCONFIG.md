@@ -111,3 +111,11 @@ Finished: 21 Dec 2026, 04:04:35 AEDT
 4. Then continue FC-7: the older-build readers first (fees 20, intakes 18), then English and academic entry drafts, largest gaps first.
 
 Finished: 21 Dec 2026, 04:30:47 AEDT
+
+## FC-8: two field lanes join you; your scope narrows (COORD-S1, 21 Dec 2026)
+Platform Admin 04:41. Two new chats start now: **S3-FieldConfig-EN** (English) and **S3-FieldConfig-AE** (academic entry), across all 53 universities (`S3-FieldConfig-Field-Lanes.md`).
+1. Your fields are now: official link, fees, intakes, deadline, description, delivery mode and campus. FC-7 item 3 (English and academic entry drafts) moves to the new lanes.
+2. Work on your own modules only. Before starting a university, read the other two outboxes' latest STARTED lines and avoid the one they are on.
+3. When you retire older versions, keep any version another module still uses as active.
+4. Your FC-7 order otherwise stands: UTS v32 fees, Charles Sturt v16, then the readers on an older build.
+Finished: 21 Dec 2026, 04:42:52 AEDT
