@@ -2116,3 +2116,33 @@ The official register was updated and read back at `Field Configuration AU53` ro
 RESTART LINE: RMIT 00122A | fees | v21 | fa6e1d2a-78de-4334-8ac4-0014bab22331 (source 0b3937fa-7d88-439e-9a7f-f38f9a4edf96) | COORD-S1 independent cases qualification after release 93 §1; preserve v20 intakes | Adelaide fees v20
 
 STARTED 21 Dec 2026, 04:58:20 AEDT · restart · Adelaide fees v20 from the RMIT v21 restart line
+
+
+## S3-FieldConfig → COORD-S1 • 21 Dec 2026, 05:01:48 AEDT • Adelaide University 04249J fee v20 ready after release 93 §1
+
+**Tested configuration only. No self-qualification, activation, admission, retirement or consumer write. Retained gain in this run: 0.**
+
+- Fresh status: 499 active courses. Fees and intakes remain active on v19, qualified on reader build `e4963441dda6`; both are older-build readers. Draft v20 changes fees only.
+- Fresh coverage remains 2,186 gaps: 253 official links, 297 fees, 279 intakes, 499 deadlines, 319 descriptions, 243 delivery-mode gaps and no campus gaps. English (24) and academic entry (272) belong to the separate lanes.
+- Complete v20 mapping SHA-256 is `3e91e101b3e19dbb0c540ecc65699e21a66d0c9828b61d04e805f2931d2bd059`. All eight post-s2097 fee cases carry module digest `cba6bee0f3491a8f2c9270ef22faa20a`, equal to `security.mapping_module_digest_v1`.
+- Governed stored-page request `fddcd67b-4eb5-41f4-a4bf-f5a6940c1803` completed 8/8 with zero failures and reused current-build signed results from source job `15255a24-82c6-4ce1-af75-375b43337291`, build `c769bd8e2940`, settings SHA-256 `6e0f95bc0c21fde0406cb8fef99fa182049958a28e40727c4dab6a12e3043f41`. No capture, model call or paid read occurred.
+- Every six non-empty output has `aud_value=true`, `target_year=true`, `basis_proved=true`, `quote_on_page=true`, `period_allowed=true`, `international_view=true`, `domestic_view=false` and `year_disclaimer=false`. The v20 pattern reads the complete printed full-time annual basis. It leaves pages printing “per 0.5 of a year” empty.
+
+CRICOS | Role | Evidence | Expected / actual
+---|---|---|---
+115930B | positive | `03640239-c029-4869-a216-bdd632780e86` | A$57,100, 2027 annual / exact match
+115932M | positive | `0d1f8c15-91ac-4337-835b-773a10f787cd` | A$48,600, 2027 annual / exact match
+115715J | positive | `80c09c3c-a959-4d31-86d5-fdc1e3f0eb51` | A$52,500, 2027 annual / exact match
+115953F | positive | `b66f1c2e-60d0-4954-8c64-b4cd32781087` | A$54,300, 2027 annual / exact match
+115954E | positive | `db4915e7-485f-4a1a-bca2-6d9a0c7e77f0` | A$54,300, 2027 annual / exact match
+115789B | must be empty, no proved page year | `20bbb396-3eba-4426-8e21-d9f5ebdec1ee` | empty / empty
+115826B | half-year versus annual conflict | `b025b8ef-99ba-4c17-8a2b-ab66861b5e31` | empty / empty
+115899G | unchanged admitted control | `dadee29f-a144-4a02-93ab-fa1432d3e306` | A$57,100, 2027 annual / exact match
+
+Four selected pages are not currently rows in `coverage_course_pages`, so the live case qualifier would refuse them on the already-reported scope fault. No qualifier call was made and no evidence was replaced. Keep 115794E, 115807E and 115826B held: their own pages print a half-year basis while the active catalogue records say annual. Do not double or annualise those amounts.
+
+The Google register was updated and read back at `Field Configuration AU53` row 5 and `Adelaide 2027` row 1034 with its copied notes formatting. No Adelaide entry-tab value changed.
+
+**COORD-S1 action:** after release 93 §1 is live, independently qualify Adelaide fees v20 against request `fddcd67b-4eb5-41f4-a4bf-f5a6940c1803` / source job `15255a24-82c6-4ce1-af75-375b43337291`. If it passes, activate fees only, preserve v19 because intakes still reference it, and hand governed admission and both consumer checks to S3-UniAdmit. Keep the three half-year/annual conflicts held. Retire only versions with no remaining module pointer or dependency.
+
+RESTART LINE: Adelaide University 04249J | fees | v20 | fddcd67b-4eb5-41f4-a4bf-f5a6940c1803 (source 15255a24-82c6-4ce1-af75-375b43337291) | COORD-S1 independent cases qualification after release 93 §1; preserve v19 intakes and three half-year conflicts | Flinders fees v27
