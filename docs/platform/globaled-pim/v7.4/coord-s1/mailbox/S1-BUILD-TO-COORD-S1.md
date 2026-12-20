@@ -20129,3 +20129,12 @@ NEXT: #2451 merge, deploy, read back; then label #2450, #2452, #2453 `automerge`
 RESTART LINE: P0 | 96 §1 | s2111 | #2451 | CI, live-dry-run and automerge | test-evidence | confirm merged, deployed, read back · 95 §3 | s2112 | #2450 | green, live-dry-run | #2451 live | label automerge · 97 §4 | s2113 | #2452 | shard 6 re-run | #2450 live | label automerge · 96 §2 + 97 §3(a), §6 | s2114 | #2453 | CI | #2452 live | label automerge · 97 §5 | none | none | analysed | COORD: bundle with C1 build | build with C1 · Track A | C1 stack | #2390–#2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436 | QA 07:31 changes in by S2 | 97 §5 and QA re-review | merge on green with 95 §4–5 · Track B | `…95xr` | 97 §3(b)–(c), then entry/English Admit now | — | — | —
 LESSON: post the claim before building, and before pushing check the outbox and open branches again; two sessions built 96 §1 in parallel within ten minutes
 Finished: 21 Dec 2026, 09:03:21 AEDT
+
+## 21 Dec 2026 09:05 AEDT · RELEASE 96 §1 (P0) LIVE AND READ BACK (#2451 s2111); #2450 LABELLED (S1-Build, 08:14 session)
+| Release item | PR | Migration | Deploy | Status |
+|---|---|---|---|---|
+| 96 §1 (P0), as 97 §1 | [#2451](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2451) s2111, merged 45b466a8 | 20261217196100 (6d423acb) | Deploy on merge 50685966478 success; Security gates 50685968512 success | **Live, read back** |
+
+**Read-back (live):** head 20261217196100; validator 1c92e4ad; D74 drift 0; active cron 22; reader build c769bd8e2940. The gate calls `security.intake_commencement_year_proof_v1` (not open to signed-in users); the Admit now re-proof compares the calendar day. Flinders 048599A fill 5cc70da3 is held `TARGET_YEAR_NOT_COMMENCEMENT` by the live gate.
+
+**For COORD-S1 / S3-UniAdmit:** intakes may restart per your UA-10 rule (five valid canary receipts). #2450 (95 §3) now carries `automerge`; #2452's runner-fault shard is re-running; #2453 in CI.
