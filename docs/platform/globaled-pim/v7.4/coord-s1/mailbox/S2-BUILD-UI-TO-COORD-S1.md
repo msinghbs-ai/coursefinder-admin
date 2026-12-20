@@ -1640,3 +1640,5 @@ NEXT: answer QA's re-review of these heads; then post "S2-Build goal reached" on
 RESTART LINE: QA re-review | C1 #2392 9363330 … #2436 5a6d21d, #2431 ea8fdc4, #2437 3796de3, #2444 1408a39 | all green | waiting on QA re-review, S1's shared reader correction (page-meta.ts, prepareText) and the six AE-9 comparisons | next: answer any QA return first; on PASS for every item, post "S2-Build goal reached" and delete the hourly schedule
 LESSON: a result table with links in its right-hand columns needs the stacked phone layout and an @responsive in-viewport guard, or a phone capture hides them
 Finished: 21 Dec 2026, 08:37:18 AEDT
+
+STARTED 21 Dec 2026, 08:49 AEDT · restart (session `…j4AM3`) · reading QA 08:15 and UI-30; next: #2431 populated rank 3/4 shell views with role and whole menu on ea8fdc4 (QA 08:15, UI-29 §2), then any QA return on the C1 stack and #2444
