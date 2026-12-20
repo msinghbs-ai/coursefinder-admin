@@ -283,3 +283,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21/12/2026, 08:15:39 AEDT · Macquarie English: actual signed `IELTS band Minimum score required\nOverall n\nReading n\nWriting n\nListening n\nSpeaking n` is not the current ieltsNamedBlock first-line shape. The next lines cannot become a full proof via a minimum pattern. Doctor of Physiotherapy prints 7/RLS7,W6.5 against retained 6.5/all6, preserve until independently qualified.
 
 - 21 Dec 2026 · AE ACU · 7020c506 / 0b6e636e: 2026 ACU matrix with unruled columns needs 2027 applicability and exact row/level proof. Honours progression GPA cannot replace direct admission; own state-specific prerequisites and international applicability are distinct.
+
+- 21 Dec 2026 · AE Notre Dame · e656df96: Notre Dame Tier2/3 Nepal explicitly no direct entry; do not transform it into a numerical threshold by applying India's tiers. Global IB/GCE separate, exact course tier and prerequisites before central source; thesis repository never admissions evidence.
