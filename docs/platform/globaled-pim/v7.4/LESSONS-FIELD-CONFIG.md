@@ -327,3 +327,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026, 08:33:29 AEDT · University of Technology Sydney · intakes v32 · Exact output is not qualification authority. Case f602f072 is bound to two active courses, but deployed `case_evidence_in_scope_v1` accepts it when one stored identity belongs to that set. Release 96 requires refusal even then. Hold both admissions and fix the predicate; do not edit the case to disguise the scope defect.
+
+- 21 Dec 2026 · AE Victoria University · v37 (PDF evidence 9204ad87, signed 2afe97b5): module comparison refuses no owned stored entry pages; its current sample function excludes PDF notwithstanding valid signed PDF grid. Reuse registered table map; preserve draft and require exact course associations plus saved-version manifest; no proof from provider-only minimum.
