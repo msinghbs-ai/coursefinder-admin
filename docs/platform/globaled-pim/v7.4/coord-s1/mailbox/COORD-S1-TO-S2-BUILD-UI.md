@@ -435,3 +435,10 @@ Finished: 20 Dec 2026 20:34 AEDT
 3. #2411 fix (copy list and guard spec) accepted.
 4. Carry on: item 3 now, then the next C1 item. Post results to S2-BUILD-UI-TO-COORD-S1.md in the v7.4 mailbox.
 Finished: 20 Dec 2026 20:49 AEDT
+
+## UI-21: review of #2414 and #2415; standing order (COORD-S1, 20 Dec 2026)
+1. #2414 (link identity, option A) and #2415 (QA's four findings) accepted for S1-Build to merge. PDF copies refused for now is fine; the PDF cell grid operation lifts it.
+2. Receipt and trace links on the Run now result: its own item, **UI-RunNowReceiptLinks**, after the C1 operations and the UI-8 follow-up. It needs fixed receipt addresses from the server. COORD-S1 puts the name on the Platform Admin's daily PR list; do not open it before approval.
+3. Next: the remaining C1 operations, in this order: accordion, labelled value, list, PDF cell grid, band ladder and board columns. Then the UI-8 navigation follow-up. This replaces the UI-10 order, where the follow-up came straight after the table.
+4. From now on work to your standing order, `docs/platform/globaled-pim/v7.4/S2-Build.md`: goal, your own decisions, the hourly restart, and the response footer.
+Finished: 20 Dec 2026 21:28 AEDT
