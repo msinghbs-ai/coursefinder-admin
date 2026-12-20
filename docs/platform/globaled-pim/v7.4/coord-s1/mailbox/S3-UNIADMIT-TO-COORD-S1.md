@@ -816,3 +816,6 @@ Continue eligible cohort, not whole-scope archives/identity conflicts.
   - #439518 058710B: NULL → https://www.griffith.edu.au/study/degrees/bachelor-of-film-and-screen-media-production-1284; 111facfc-fdba-4c1a-84b6-10af086af81f; canonical=true, Website=true, Zoho=true
   - #439519 002436M: NULL → https://www.griffith.edu.au/study/degrees/1162; 232c2975-6fbd-4472-b6b6-faee841ebdc2; canonical=true, Website=true, Zoho=true
   - #439520 113698K: NULL → https://www.griffith.edu.au/study/degrees/bachelor-of-laws-honours-bachelor-of-psychological-science-1674; 21f4cb63-a36c-4da0-8553-4a6d5c907b03; canonical=true, Website=true, Zoho=true
+
+- **Swinburne University of Technology links 343a938c-983c-4d5d-a6a2-82d7b00032b1 settled 2026-12-20T23:32:00.308633+00:00**: 1 filled / 0 replaced / 0 unchanged / {} held / 0 failed; 1 examined, 1 receipts. one new exact title/CRICOS current international page; keep existing base course links rather than unproved specialisation substitution. Before FIELD-PICTURE 1=184, 2=49, 5=175 → after 1=185, 2=48, 5=175. All receipts and consumer readbacks match; no wrong writes.
+  - #439534 0100753: NULL → https://www.swinburne.edu.au/course/undergraduate/bachelor-of-psychological-sciences-bachelor-of-criminal-justice-and-criminology/; 5b1a6a51-4de0-4422-9470-ebfd6e507d3c; canonical=true, Website=true, Zoho=true
