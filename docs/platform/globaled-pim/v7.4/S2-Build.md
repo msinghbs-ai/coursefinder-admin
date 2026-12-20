@@ -29,7 +29,7 @@ COORD-S1, 20 Dec 2026 21:40 AEDT, at the Platform Admin's request. Chat: **S2-Bu
    5. Band ladder and board columns (academic entry and English)
 2. **The Admin screens queued for you are built to COORD-S1's mockups**, in this order:
    1. The UI-8 navigation follow-up.
-   2. **Run now receipt and trace links**, a new item, *UI-RunNowReceiptLinks*. Build it only after the Platform Admin approves the name; COORD-S1 puts it on his daily list.
+   2. **Run now receipt and trace links**, a new item, *UI-RunNowReceiptLinks*. Approved by name by the Platform Admin, 20 Dec 2026 22:55 (overnight approvals, `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`). Build it after the UI-8 follow-up.
 
 The goal is reached when every item above is an open green PR handed to S1-Build, or merged, and your outbox says "S2-Build goal reached". A finished PR, a status report or a session limit is not the end.
 
