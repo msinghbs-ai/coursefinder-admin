@@ -609,3 +609,5 @@ NEXT: Victoria University Sydney/Brisbane | English, then USQ Sydney and Avondal
 RESTART LINE: Swinburne | English | v29 schema HOLD, raw proof-ready; Tasmania v19 saved proof-ready | 5cb8d038-15e3-492a-86cd-ad9dd5731bec raw 8/8; a452a23e-1bdb-4971-bebb-0430a901e076 saved 8/8 | EN-7 release99 §4 (97 §3(b)–(c)) live + QA PASS; Swinburne v28 shared activation then rebase; Monash v28 activation; COORD independent qualification | Victoria University Sydney/Brisbane English (4 gaps), then USQ Sydney (3), Avondale (2), remaining small/zero-gap providers in live order; no unchanged gap rereads
 LESSON: Check active shared page-view schema before saving; raw score parity alone does not prove release readiness, and an extraction null is not an evidence-backed negative.
 Finished: 21 Dec 2026, 09:55:18 AEDT
+
+STARTED 21 Dec 2026, 09:56 AEDT · continuation · USQ Sydney then Avondale and remaining small cohort; VU deferred while AE lane owns VU; supplementary EN-7 C6 SCU draft saved.
