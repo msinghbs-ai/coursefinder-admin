@@ -438,3 +438,6 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026 · Torrens 03389E · v14 job e00d7a32-062b-437c-b73b-2b190eb6c905 matched 23/24. The international start block excludes both domestic pages. Exact title still links 121236G to a page printing 099641D. Keep the failed control. Verify identity before accepting dates. Nine retained starts referred to COORD under 53665177.
+
+
+- 21 Dec 2026, 10:56 AEDT · Torrens 03389E identity · A mapping can declare `identity.rule=cricos_on_page` yet still lack the assigned course in the extraction context. v14's regex proved that any printed CRICOS before the international start block is insufficient: 121236G received dates from the legitimate 099641D page. Do not repair this with a code-specific negative because that would damage 099641D. Preserve the failed control and hand over a guarded assigned-course/printed-code comparison. Also verify `fee_schedule_registrations` and fee-schedule work directly before repeating a source wait; both remained empty for 03389E.
