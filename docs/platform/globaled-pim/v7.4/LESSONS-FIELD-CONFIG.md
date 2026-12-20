@@ -209,3 +209,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:13:50 AEDT · EN-40 ACAP: General discipline pages for psychology/business are not individual postgraduate registration proof. Resolve links before testing English.
 
 - 21 Dec 2026, 07:14:28 AEDT · EN-41 UniSC: The shared study-abroad program can host distinct undergraduate and postgraduate levels with different printed minima; program page identity alone does not select one.
+
+- 21 Dec 2026, 07:14:47 AEDT · EN-42 Swinburne: Sarawak intercampus and English pathway registrations need their own scope, not a generic Swinburne minimum.
