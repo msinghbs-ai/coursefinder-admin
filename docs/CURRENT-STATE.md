@@ -1,3 +1,5 @@
+- 20 Dec 2026 AEDT · Pilot #2404 Throwaway-BasicAdmitNow (temporary; retiring, replaced_by ondemand-run API): admit_now action on ondemand-run (same lane key and GitHub route), Admit now button; links from bound pages; fees and intakes through a fresh stored-only on-demand read and the governed writers (overwrite rule, gate kept); Run now screen fixes (release 69 §7). Migration head 20261217191500.
+
 - 20 Dec 2026 AEDT · Pilot #2406 s2083 (COORD-S1 releases 72, 74): an on-demand request is recorded and answered at once; the workflow dispatcher starts or joins each university in its own subtransaction (pipeline.ondemand_request_starts, security.ondemand_start_one_v1); settle waits for pending starts; Throwaway-GitHubRequestRoute registered retiring. Migration head 20261217191400.
 
 - 20 Dec 2026 AEDT · Pilot #2405 s2082 (COORD-S1 release 69 §6): svc_ondemand_submit_v1 reuses stored reader results only from the confirmed intended build; with none confirmed every item is re-read in the container. Migration head 20261217191300.
