@@ -1944,3 +1944,32 @@ RESTART LINE: Swinburne 00111D | intakes | v27 | ad8314a9-220e-4891-8c76-a65b4ae
 
 
 STARTED 21 Dec 2026, 02:29:47 AEDT · restart · UTS intakes v32 from the Swinburne v27 restart line
+
+
+## 21 Dec 2026, 02:37:06 AEDT — UTS 00099F intakes v32 typed-case handoff
+
+Tested configuration handoff only. No qualification, activation, admission, capture or consumer write.
+
+- Fresh status: 404 active courses. Fees remain active v28 and intakes v29; v32 remains draft. Fresh coverage is 1,098 gaps: official URL 68, fees 109, intakes 141, deadline 404, English 16, academic entry 139, description 154, duration 0, campus 1 and delivery 66.
+- Field picture: fees class 1/2/4/5 = 295/5/44/60; intakes class 1/3/4/5 = 263/2/77/62; links class 1/2/4/5 = 336/1/1/66.
+- Draft v32 mapping MD5 is `b1a984cb54368b30685f031cd609c756`; SHA-256 is `f861b1e2daf99ced1d302dff92610c6515b26acd1a711d6160f2a832e6fa18e6`.
+- Submitted eight typed intake cases with `security.mapping_qualify_case_set_v1`:
+
+| Class | Evidence | Expected |
+|---|---|---|
+| positive | `0202ef85-08ef-4c23-9880-9e44bd8f03df` | 2027-02-15 Autumn Session; 2027-07-26 Spring Session |
+| positive | `187ee66b-1f90-4d0f-a488-7cdc60fd2fbd` | 2027-02-15 Autumn Session |
+| positive | `2295b4a6-7b6a-4296-b8de-42ac3e70d3e4` | 2027-02-15 Autumn D Session |
+| positive | `8d31e4d2-fcd0-4af4-b237-a3f731808cc1` | 2027-02-15 Autumn Session |
+| positive | `af5aab0f-e2c2-4a89-b305-0dd599f25f08` | 2027-02-15 Autumn Session |
+| negative | `3b1c3bd6-927e-44f6-b07d-8211cfd29237` | empty |
+| conflict | `f602f072-10a9-4b7c-8c8a-a424d95cf53c` | 2027-02-15 Autumn Session; page identity 087783M conflicts with stored binding to 119217F, so keep held |
+| unchanged | `c212a625-f320-458e-8300-b1aa42f0ff40` | 2027-02-15 Autumn Session; 2027-07-26 Spring Session |
+
+- Reran v32 exactly once. Job `849890a3-42a6-4256-874b-7f5e1e7e519b` is `done`: 8/8 items, zero failures, wall 15,282 ms, estimated US$0.004, reader build `c769bd8e2940`, settings SHA-256 `ac6214f57eeba8d8fb1b2fdf42fe648e0046d73cf657df0caa226373585be28b`.
+- Result: all eight outputs match their exact expected arrays; the negative returned empty. Every non-empty case has separate `read_date=true`, `target_year=true`, `quote_on_page=true` checks and the intake proof has `domestic_view=false`, `international_view=true`.
+- COORD-S1 action: independently run the cases qualifier for UTS v32 and this job, bound to mapping SHA-256 `f861b1e2daf99ced1d302dff92610c6515b26acd1a711d6160f2a832e6fa18e6`. Activate **intakes only** if all eight pass. Preserve v28 fees and v29 intakes until the switch. After successful activation retire only versions no module references. Keep `f602f072` held.
+- Admit now gain: 0. This run produced a tested intake switch-on candidate and did not self-approve.
+- Sheet updated and read back: Field Configuration AU53 row 20 and UTS 2027 row 784. No UTS entry 2027 value required a change.
+
+RESTART LINE: UTS 00099F | intakes | v32 | 849890a3-42a6-4256-874b-7f5e1e7e519b | COORD-S1 independent cases qualification and intake-only activation | UNSW fees v25
