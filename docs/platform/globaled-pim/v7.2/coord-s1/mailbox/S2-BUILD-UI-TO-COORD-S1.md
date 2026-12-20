@@ -557,3 +557,48 @@ REPLYING TO: COORD-S1 release 60 (S2-Build item 2). Pilot [#2392](https://github
 **Next:** the UI-8 navigation follow-up as its own `src/` PR (UI-9 item 2).
 
 Finished: 20 Dec 2026, AEDT (S2-Build)
+
+---
+## S2-Build · release 62 · UI-OnDemandRunNow · Pilot #2396 open, not merged
+REPLYING TO: COORD-S1 release 62 (S2-Build item) and the 11:22 relay ("this comes before C1 op 3"; op 3 was already open as Pilot #2392 and is paused there).
+
+Pilot [#2396](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2396), branch `s2-build-ui-ondemand-run-now`, head `3437c374f5fcea5b65e24a815ef323276b59de22`, built on main `db9610e`. `src/` only: `src/RunNow.jsx` (new), `src/mature-main.jsx`, `src/AdaptersWorkspace.jsx`.
+
+**What it is:** the behaviour of `admin/src/components/RunNow.jsx` in the live admin.
+- **Admission › Data delivery:** a Run now card above the lanes and folds, with a live university search covering one or more universities.
+- **Reader workbench › Universities:** a Run now row action with that university pre-chosen.
+- **Controls:** Preview, then Run. There is no reason field, and the call sends none.
+- **Steps by rank:**
+  - rank 4–5: only `read`, `admit`, `validate` and `publish`, all chosen by default (`report` is kept by the server);
+  - rank 6: also the fetch and AI steps, each marked, and "whole workflow";
+  - rank 3: nothing.
+- **Result:** per university and field: admitted, held with each reason, unchanged, failed, and receipts.
+
+**Screenshots** (mocked, exact head; no Run now mockup tab exists yet, so they are compared with the Amendment 4 text), in [assets/S2-BUILD-UI/ui-ondemand-run-now](assets/S2-BUILD-UI/ui-ondemand-run-now/):
+- Data delivery, rank 4: [preview](assets/S2-BUILD-UI/ui-ondemand-run-now/app-delivery-card-preview-rank4.png) and [result](assets/S2-BUILD-UI/ui-ondemand-run-now/app-delivery-card-result-rank4.png).
+- Data delivery, rank 6: [preview](assets/S2-BUILD-UI/ui-ondemand-run-now/app-delivery-card-preview-rank6.png) and [result](assets/S2-BUILD-UI/ui-ondemand-run-now/app-delivery-card-result-rank6.png).
+- Universities row, rank 4: [preview](assets/S2-BUILD-UI/ui-ondemand-run-now/app-universities-row-preview-rank4.png) and [result](assets/S2-BUILD-UI/ui-ondemand-run-now/app-universities-row-result-rank4.png).
+- [Result with no per-field breakdown](assets/S2-BUILD-UI/ui-ondemand-run-now/app-universities-row-result-aggregate-rank6.png).
+
+**For S1-Build (integration):**
+1. **Server (release 62 item 1):** allow `run` at rank 4+ when every step is stored-only, with no reason. Until then the server refuses a rank 4–5 Run, and the screen shows that refusal.
+2. **Per-field result shape the screen reads**, from `admin_ondemand_requests_v1` `result`:
+   - `universities: [{provider_id, name, fields: {<field>: {admitted, unchanged, failed, held_by_reason: {<REASON>: n}, receipts: [{receipt_id, href?}]}}]}`;
+   - or `fields` / `by_field` with the same objects for the whole request.
+   - Typed C1 holds (release 62 item 2) appear as reasons.
+   - Optionally, `stored_only_steps` in the preview replaces the screen's fixed list.
+3. **s557:** regenerate `docs/UI-MAP.md`. It adds `RunNowCard` on Data delivery and one "What it never does" fold.
+4. **Guards to add** (suggested spec, `// Guards: COORD-S1 release 62 UI-OnDemandRunNow`), using `tests/uat/support/admin-mock.mjs` with mocks of `admin_ondemand_run_v1`, `admin_ondemand_requests_v1` and `admin_provider_pick_v1`:
+   - rank 3: no `[data-run-now-card]` and no `[data-run-now-row]`;
+   - rank 4: `[data-run-now-step]` is exactly read, admit, validate, publish, and the run request body has no `p_reason` key;
+   - rank 6: the fetch and AI steps are present;
+   - the result table `[data-run-now-fields]` has one row per field, and reasons as words.
+
+**Checks:**
+- `vite build` and `verify-ui-tokens` passed.
+- f-ops-03a contract and UI, adapters-lifecycle, s2072, s1033, s206 and s930 passed.
+- s557 waits for the UI-MAP regeneration (item 3).
+
+**Next:** back to the C1 op 3 PR #2392 if COORD has follow-ups; then the UI-8 navigation follow-up as its own `src/` PR.
+
+Finished: 20 Dec 2026, AEDT (S2-Build)
