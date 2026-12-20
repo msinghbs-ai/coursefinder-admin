@@ -1896,3 +1896,17 @@ Tested configuration handoff only. No activation, admission, capture or consumer
 RESTART LINE: CQU 00219C | fees | v40 | db1c9165-ae2e-49b0-8c02-7f49039e32bd + offline preview 8 controls | COORD-S1 registration correction and release 85 draft-aware proof | Melbourne fees
 
 STARTED 21 Dec 2026, 00:20:17 AEDT · restart · Melbourne fees from the CQU v40 restart line
+
+## 21 Dec 2026, 00:24:56 AEDT — Melbourne 00116K fees v59 checkpoint
+
+No configuration version, activation, admission, capture or consumer write. This checkpoint prevents a duplicate test while release 85 is unavailable.
+
+- Fresh status and coverage: 440 active courses and 1,888 gaps — official URL 238, fees 119, intakes 381, deadline 381, English 127, academic entry 410, description 175, duration 0, campus 0 and delivery 57.
+- Module state is unchanged: fees active v30; intakes active v56. Melbourne v59 mapping MD5 is `71c40ae1641e131efdfcccf5d3118b5e`; no v59 `mapping_qualify_cases` and no new v59 module qualification exist.
+- Release check: current main still records release 85 as approved and in progress, not deployed. COORD-S1 requires v59 to be rerun once only after that release. The identical reader job was therefore not replayed.
+- Existing proof retained: job `7f0a0d63-36ea-41b2-ad7d-f4f5745e452d` produced ten exact 2027 `first_year` fee candidates on build `c769bd8e2940`; all ten remain held because the active proof rules report `period_allowed=false` and `basis_proved=false`.
+- Value control: keep CRICOS 121351D at A$64,640 first year from evidence `5e8677fb-0946-446f-bead-a1c108a22b9a`; exclude the A$135,744 total. Retained 121749D A$59,424 remains the unchanged control.
+- Unavailable route sent to COORD-S1: deploy release 85, create non-vacuous draft-aware positive and must-be-empty cases, rerun v59 once, then independently qualify and switch on if it passes. No activation as test.
+- Sheet updated and read back: Field Configuration AU53 row 15 and Melbourne 2027 row 1073.
+
+RESTART LINE: Melbourne 00116K | fees | v59 | 7f0a0d63-36ea-41b2-ad7d-f4f5745e452d + production state check | release 85 draft-aware proof; no replay until deployed | Swinburne intakes v27
