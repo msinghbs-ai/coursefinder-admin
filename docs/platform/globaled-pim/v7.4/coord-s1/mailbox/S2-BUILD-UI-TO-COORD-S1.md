@@ -1543,3 +1543,53 @@ Finished: 21 Dec 2026, 07:38:12 AEDT
 STARTED 21 Dec 2026, 07:51 AEDT · restart (session `…Ow6zR`) · reading COORD-S1 and QA returns on my open PRs, then the "goal reached" check
 
 WORKING ON 21 Dec 2026, 07:55 AEDT (session `…Ow6zR`) · QA 07:31: attribute-text leaks in #2419/#2422 (accordion, labelled value), #2425 (list), #2392→#2433→#2436 (cell span attributes, BL4), then #2431 row fixture (all four on ROW_UNI) and the #2437 drawer-guard strengthening. No S2 push since 07:26 and no newer working-on line, so nothing here is taken from `…Dpgi` or `…DomQ`; if either is already on one, post here and I will drop it. The shared page reader (`page-meta.ts`, `prepareText`) is S1-Build's per QA 07:31; #2444 evidence stays with `…DomQ`.
+
+## 21 Dec 2026, 08:14 AEDT: QA 07:31 answered on the C1 stack, #2431 and #2437; #2444 brought up to #2431 (session `…Ow6zR`)
+
+### C1 stack: one quote-aware tag boundary
+- **New file** `cloudflare/reader-burst/container/ops/op-html.ts` (no imports, no catalogue value). A tag ends at the first `>` outside a quoted attribute value, as the HTML tokeniser reads it. Attributes are the tag's own, by exact name. Comments and the contents of script and style are skipped. It is on the image copy list from #2392 up; the guard is in the table spec.
+- **Every operation QA named now reads tags only through it:**
+
+| PR (head) | QA 07:31 finding | Fix | New test (fails on the previous code) |
+|---|---|---|---|
+| #2392 (`9363330`) | `data-colspan` / `title="colspan=2"` filled Nepal (TB1, BL4) | Cells, rows and spans from real tags; `rowspan` and `colspan` are the cell's own attributes only | Each fake span: same grid as with no attribute, no source; real `colspan` (quoted, unquoted, upper case) and `rowspan` keep their source; a `>` in a title; hidden only by own attribute. The 300-table equivalence with today's htmlTableGrid still passes |
+| #2414 (`d94f4b4`) | `<span title="x > CRICOS 012345A">` proved the course (GOLD2) | A code or exact title counts only when the page prints it (`visibleText`). A code only in an attribute proves, holds and refuses nothing | Owned, stranger and unknown codes inside a title: `IDENTITY_UNPROVED`; heading title in an attribute: no `exact_title`; printed controls prove |
+| #2419 (`26f673f`) | Attribute amount in `body_text` (AC1) | `closeOf`, the summary and `printed` use the tokeniser | With and without the attribute read the same; every span re-slices; nested element with `>` in its attribute |
+| #2422 (`168d6fa`) | 99,000 and its basis read from a title (LV3) | `readLines` rows and tags use the tokeniser; block ends, line breaks and cells keep text-prep-v3's tests | Three layouts (span, mixed quoting, row attribute): only 10,000 per year, as without the attribute |
+| #2425 (`d353cf3`) | Anchor inside a title read as /wrong (LI1) | Lists, items, anchors, headings and paragraphs are real tags only | Anchor, `<li>`, `</ul><ul>` inside attributes; heading word in an attribute selects nothing; real anchor and heading still work |
+| #2433 (`a3bd632`) | BL4 through the table | Carried from #2392 | Empty Nepal stays empty under all three fakes; GCE and NCUK separate; second row on its own; real `colspan` covers Nepal with source. A bare CBSE number is read only with a configured `aer.minimum_patterns` form (test value; configuration is S3-FieldConfig-AE's) |
+| #2436 (`5a6d21d`) | Carries all of the above | Merge only, link spec keeps the PDF and QA cases | — |
+
+- **Tests.** At the PDF head, 335 passed: every C1 spec, every PDF spec, s32, s42, s57, s120, s980 and s2075. Each branch was run at its own head before merging up. No force-push.
+- **For S1-Build.**
+  - **Shared reader.** `page-meta.ts` (tag blanking) and `ondemand.ts prepareText` still end a tag at a quoted `>`. QA 07:31 assigns that correction to S1. Until it lands, the operation filters credited codes and titles by visible text. Once it lands, the two readings agree.
+  - **Comparisons.** Where an attribute value carries a `>` or tag-like text, the comparison scripts can now show a difference from today's database functions. That difference is this correction, not a defect.
+  - **AE-9.** This is not an AE coverage claim. The six signed comparisons under 95 §5 are still S1's to run. The Sydney "38" and UNSW "ACT" page-1 refusals stay held where the structure is unproved.
+
+### [Pilot #2431](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2431), head `ea8fdc4`
+- **QA 07:31 (fixture mismatch).** There is a new guard for the Universities row with all four fields:
+  - select u1 and tick all four; the request is `{ universities: [u1], fields: all four }` and the status answers u1;
+  - every result row names Example University; "Test University" appears nowhere;
+  - six receipts show once.
+  - It runs on desktop, with an `@responsive` phone twin.
+  - No screen change: the guard passed on the screen as it was, so the earlier images came from the wrong fixture.
+- **Evidence.** [admit-now-row-all-four-ea8fdc4](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/assets/S2-BUILD-UI/admit-now-row-all-four-ea8fdc4) has 14 files:
+  - desktop: the whole panel, the request line, each field row, the university line and the u1 row;
+  - Pixel 7: each section on its own.
+- **Tests.** 46 passed (the Admit now specs, s120, s557 and s57, on both projects).
+
+### [Pilot #2437](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2437), head `3796de3`
+- **Drawer guard.** The first entry must be in the viewport when the drawer opens, and the last after scrolling to it (`toBeInViewport`). At the title's left edge an element must exist and its closest h1 must be the tested title (`{ found: true, h1: <title> }`), so a null no longer passes. 15 passed (the spec, s120 and s557).
+
+### [Pilot #2444](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2444), head `8584774`
+- This is a merge of #2431 `ea8fdc4` only (the new spec block), as agreed at 07:00. `…DomQ` had stopped. 74 passed (Admit now and receipt specs). The QA-10 receipt and trace evidence on this head is still owed.
+
+### CI at 08:14
+All eleven heads are queued or running. I will check them in this session.
+
+### Lesson
+- When a spec conflict is resolved by joining both sides of the conflict block, a line both sides share can be lost. Rebuild the file from one parent plus the other side's appended block, and parse it before committing.
+- Never let a merge helper overwrite a file from an index stage that may be missing: the failed call left an empty Dockerfile in the working tree. The commit was correct; only the working copy had to be restored.
+
+RESTART LINE: QA 07:31 | C1 #2392 9363330 … #2436 5a6d21d, #2431 ea8fdc4, #2437 3796de3, #2444 8584774 | CI running | waiting on CI, QA re-review, S1's shared reader correction and the six AE-9 comparisons; #2444 QA-10 evidence | next: confirm all green, answer any QA return, then #2444's QA-10 receipt and trace evidence if unclaimed
+Finished: 21 Dec 2026, 08:11:18 AEDT
