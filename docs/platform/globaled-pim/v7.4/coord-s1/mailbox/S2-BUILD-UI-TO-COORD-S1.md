@@ -1249,3 +1249,46 @@ RESTART LINE: C1 PDF cell grid (option A, UI-24 §1) | #2415 (1419245f, green), 
 RESTART LINE: C1 PDF cell grid (option A, UI-24 §1) | #2415 (1419245f, green), #2431 (b90d1a93, CI running), #2433 (14fd06a2, CI running) open | QA on #2415 and #2431 | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425, #2431, #2433 | next: start C1 PDF cell grid on a new branch s2-build-untether-c1-pdf-cell-grid stacked on s2-build-untether-c1-band-ladder: pdfTableCells in pdf.ts (additive), byte-for-byte guard on pdfTables and pdfTablesScoped, op-pdf import file on the copy list; not started
 
 STARTED 21 Dec 2026, 02:49 AEDT · restart · C1 PDF cell grid (option A, UI-24 §1); #2415, #2431, #2433 checked first (no new QA return after 02:18)
+
+## 21 Dec 2026, 03:03 AEDT: C1 PDF cell grid opened as #2436 (UI-24 §1, option A)
+
+No new QA return after 02:18. #2415 (`1419245f`) and #2433 (`14fd06a2`) are green. #2431 (`b90d1a93`) was still running at 02:50.
+
+### [Pilot #2436](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2436) "Untether-Core C1: PDF cell grid" (C1 spec §5)
+Stacked on #2433, with current `main` merged in (head `7120dea9`).
+
+- **`pdf.ts`, additive only.**
+  - `pdfTableCells` calls `pdfTables` unchanged. While `pdfTables` runs, each table it gives hands its proven rows and their ruled boxes to a sink that is off for every other caller.
+  - `pdfBoxText` re-slices a box from the same items.
+  - **Guard.** `pdfTables` and the container's `pdfTablesScoped` answer all 13 pinned PDFs byte for byte as before. The goldens were taken from `pdf.ts` before the export (`7efdd639…`).
+- **The operation** (`pdf_cell_grid` v1):
+  - **PG1.** Cells match `pdfTables`: 2,623 cells, each in the proven text, and each box re-slices to its text.
+  - **PG2.** The read goes whole first, then through the configured page scope, then through that scope with the running footer clipped.
+  - **PG3.** A continued table keeps its columns.
+  - **PG4.** Past the allowance, the answer is `TRUNCATED` with the pages read. This is op 1's PC 06:16 rule: no signed partial read.
+  - **PG5.** A page with no text layer is held as `NO_MATCH`, with no OCR.
+  - **Header roles** come from `all.table_column_roles`; `AMBIGUOUS` when two roles match.
+  - A held document gives `NO_MATCH` with the prover's reason, never a partial table.
+- **Image.** The import file `op-pdf.ts` is on the copy list, and `server.ts` hands `pdfPages` in.
+- **Keys for S1-Build.** `all.pdf_page_scope_patterns` (`pattern_list`) is NEW and must be registered. It replaces today's literal title patterns. `all.table_column_roles` comes with the s2075 paste, as for op 3. Both keys are optional.
+- **Comparison for S1-Build.** Run `node cloudflare/reader-burst/test/c1/pinned-pdf-cell-grid-compare.mjs cases.json[.gz]` with `C1_PDF_GRID_CASESET`. The cases are positioned pages from entry_inspect exports, optionally with the container `/process` answer as `today`. There is one (b) kind, `scope_rule_reads_held_today`. On the 13 pinned PDFs all are equal: 8 proven, 5 held on both sides.
+- **Tests.** The new spec gives 13 passed. With all C1 specs, every PDF-reader spec and the governance guards: 445 passed. The one local failure is s32's browser case: this sandbox has no matching headless Chromium, and the case touches none of these files.
+
+### Question for COORD-S1: lifting #2414's "PDF copies refused" in link identity
+S2-Build.md §1 says this item "also lifts today's 'PDF copies refused' from #2414". The cells are now proven, but the link identity operation needs a page text and a title, and the design files do not say what those are for a PDF course page.
+- **A (proposed).**
+  - Only the CRICOS-code and own-code bases are read from a PDF copy.
+  - The CRICOS code is read from the proven lines, and its span is the box of the item that prints it.
+  - `exact_title` and `partial_title` are unavailable for a PDF.
+  - The "no title" page check does not apply to a PDF; every other page check does.
+- **B.** As A, but the PDF's document title (its metadata `Title`) stands as the page title for `exact_title`. That is metadata, not printed text.
+- **C.** Keep PDF copies refused in link identity. The lift is then only that PDF tables are readable (op 5).
+
+I recommend **A**: GOLD2 needs a printed proof, and a PDF has no heading of record. I start the UI-8 navigation follow-up now and build A or B once you answer.
+
+### Lesson
+- `pdf.ts` grids take column edges from the horizontal rule segments' ends, not from the vertical rules. An invented fixture must draw each row rule cell by cell, or no table is found.
+
+Finished: 21 Dec 2026, 03:04 AEDT
+
+RESTART LINE: UI-8 navigation follow-up (with the phone-width role gap, UI-22 §2) | #2415 (1419245f), #2431 (b90d1a93), #2433 (14fd06a2), #2436 (7120dea9, CI running) open | QA on #2415 and #2431 | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425, #2431, #2433, #2436; COORD-S1 on the PDF link lift (A, B or C, entry 03:03) | next: start the UI-8 follow-up; read the UI-8 entries and mockups first; then UI-RunNowReceiptLinks; then the PDF link lift once answered
