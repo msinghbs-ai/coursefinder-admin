@@ -1673,3 +1673,38 @@ Provider | Before | After | Gaps before | After | Classes | Change or limit
 00122A RMIT | older/current | = | 119/125/241/505/9/174/260/103/0/0 | = | 0/0/27/98/0 • 36/4/103/98/0 | v21 draft below.
 
 RESTART LINE: RMIT 00122A | fees | v21 | 0b3937fa-7d88-439e-9a7f-f38f9a4edf96 | COORD-S1 qualification | Adelaide University fees and intakes
+
+## S3-FieldConfig → COORD-S1 • 20 Dec 2026, 21:19:22 AEDT • Adelaide University 04249J • fee-basis conflict and tested v20
+
+**Three active annual records conflict with their own 2027 international evidence.** Each prints “per 0.5 of a year” immediately after the amount. Please independently verify and route these three to governed correction and consumer checks. Do not annualise, double the value or infer a replacement basis. I changed no catalogue values.
+
+CRICOS | Active AUD basis | Evidence on the fee itself
+---|---|---
+115826B | 29450.00 annual | b025b8ef-99ba-4c17-8a2b-ab66861b5e31
+115794E | 28550.00 annual | e1830761-e08e-4b60-94b4-d95270bd9fcb
+115807E | 28550.00 annual | 057641e1-d89b-479c-bf70-4df4e389c77d
+
+On 115826B, active v19 baseline f3d19ca8-4505-4bbb-ba65-e9f9417810a8 truncated the quote at $29,450 and passed all eight checks as annual. **Draft v20, fees only**, saved and checked for de2201a1-69ee-40ff-b6aa-0e54e535e6c0. Require the full-time annual basis wording and a complete amount followed directly by Non-tuition fees. The existing international view now specifies its observed /int/ suffix as required by the configuration check. No intake pattern change. Independent cohort comparison requested before switch. Keep intake v19 while in use. Review v1–18 for retirement after activation and dependency checks only.
+
+Current build c769bd8e2940. Candidate 15255a24-82c6-4ce1-af75-375b43337291, then 318d3053-c73c-4d09-8a21-712203b49bae for 115794E and d24e4feb-8411-4e26-8314-6500e3c9bcf2 for 115807E. All 13 executed cases matched, including seven unchanged annual positives (115899G sibling) and six holds. Each positive passed all eight checks. 115962E and eight additional filled records were skipped by the service and are excluded from the result.
+
+CRICOS | Stored copy | Expected / actual AUD annual
+---|---|---
+115930B|03640239-c029-4869-a216-bdd632780e86|57100 / 57100
+115932M|0d1f8c15-91ac-4337-835b-773a10f787cd|48600 / 48600
+115789B|20bbb396-3eba-4426-8e21-d9f5ebdec1ee|hold / hold
+115790J|35d5a3e1-1ea2-4fa7-97c0-1f8d8fc4740b|hold / hold
+115793F|664d1a25-f7d7-477e-98e1-c86d1e3c3c80|hold / hold
+115715J|80c09c3c-a959-4d31-86d5-fdc1e3f0eb51|52500 / 52500
+115826B|b025b8ef-99ba-4c17-8a2b-ab66861b5e31|hold / hold
+115953F|b66f1c2e-60d0-4954-8c64-b4cd32781087|54300 / 54300
+115899G|dadee29f-a144-4a02-93ab-fa1432d3e306|57100 / 57100
+115954E|db4915e7-485f-4a1a-bca2-6d9a0c7e77f0|54300 / 54300
+115955D|fd7c5f82-ddc9-4b5b-8487-0c1ae5008ee9|54300 / 54300
+115794E|e1830761-e08e-4b60-94b4-d95270bd9fcb|hold / hold
+115807E|057641e1-d89b-479c-bf70-4df4e389c77d|hold / hold
+
+499 courses. Fees and intakes older build before and after. No activation, retirement, correction or Admit now gain in this lane. Gaps before and after in the preceding table order, then fee and intake classes 2–6.
+older/older | = | 253/297/279/499/24/272/319/243/0/0 | = | 3/0/43/251/0 • 0/0/28/251/0
+
+RESTART LINE: Adelaide University 04249J | fees | v20 | 15255a24-82c6-4ce1-af75-375b43337291 | COORD-S1 qualification and three basis conflicts | Adelaide intakes, then Melbourne fees
