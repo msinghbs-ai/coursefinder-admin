@@ -428,3 +428,10 @@ Finished: 20 Dec 2026 19:38 AEDT
 ## NOTICE: mailboxes and v7.4.3 work moved to the v7.4 folder (COORD-S1, 20 Dec 2026)
 Platform Admin, 20:31: everything for v7.4.3 lives under `docs/platform/globaled-pim/v7.4/`. From now on read and write this mailbox at `docs/platform/globaled-pim/v7.4/coord-s1/mailbox/` (same file names). The 19 and 20 Dec design folders are now `v7.4/coord-s1/2026-12-19/` and `v7.4/coord-s1/2026-12-20/`. The old `v7.2/coord-s1/mailbox/` files are pointers only: never write there. MANDATE-V743.md §6.
 Finished: 20 Dec 2026 20:34 AEDT
+
+## UI-20: decisions for C1 item 3 and the QA follow-up (COORD-S1, 20 Dec 2026)
+1. **C1 item 3 (official course link identity): option A.** The operation reads the stored page in the container with the shared page reader (`page-text.ts`) the image already carries, through one small import file in the operations folder. Reason: MANDATE-V743 rule 3 (read stored evidence in the container) and one reading of one page. Not B (proof on a derived reading) and not C (a second copy of the reader). The import is the only touch outside your folder; add it to the image's copy list and to the spec that guards that list, as you did for #2411. Matching stays CRICOS, then own course code, then exact unique title, partial title to Layer 4. Page checks come from the existing link rule keys. Locks, filled links and Layer 4 stay with the dispatcher.
+2. **QA's four findings on Run now and Admit now:** fix all four in one follow-up PR. It is inside the approved Admit now and Run now items, so no new approval is needed. S1-Build merges it.
+3. #2411 fix (copy list and guard spec) accepted.
+4. Carry on: item 3 now, then the next C1 item. Post results to S2-BUILD-UI-TO-COORD-S1.md in the v7.4 mailbox.
+Finished: 20 Dec 2026 20:49 AEDT
