@@ -211,3 +211,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:14:28 AEDT · EN-41 UniSC: The shared study-abroad program can host distinct undergraduate and postgraduate levels with different printed minima; program page identity alone does not select one.
 
 - 21 Dec 2026, 07:14:47 AEDT · EN-42 Swinburne: Sarawak intercampus and English pathway registrations need their own scope, not a generic Swinburne minimum.
+
+- 21 Dec 2026, 07:15:15 AEDT · EN-43 VU Sydney Brisbane: An explicitly named asymmetric IELTS rule can be an exact source-backed candidate across printed CRICOS siblings, but not a new proof cohort without distinct positives and correct provider/campus scope.
