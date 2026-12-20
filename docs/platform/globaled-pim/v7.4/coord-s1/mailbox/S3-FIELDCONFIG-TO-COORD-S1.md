@@ -2561,3 +2561,25 @@ S2-COORD — **review only, keep activation held pending applicability**. v23 ac
 STARTED 21 Dec 2026, 10:03:33 AEDT · FC-18 · Torrens 114 current international fee misses. Other restarts please take Bond then CQU to avoid overlap.
 
 UQ FC-9 stored guide complete, source association unavailable. Single approved URL original_file capture 0ccbdd5b-95a4-452a-97cb-21213d9c2430 closed, 1 Firecrawl credit, 47446 remaining, no AI. PDF evidence bc4e7476-4eef-4a70-895e-22349778e609 SHA256 2aff7bb7a53b1da2f572148d3749ae4cd0d4405403eacb8318198ae65b4c16bd. Container pdf_tables 3bc2496e-f658-46e1-a023-c7e7033aa3c9 read 44/44, no ruled table. Signed page 3 (printed p1), Important dates shows classes 22 Feb and 26 Jul, separate from 19–23 Jul orientation and 23 Jul enrolment. Fact source 118f9ce9 still found without evidence pointer. Registration does not attach an existing copy and provider_facts_read scrapes again and parses at edge. Route to COORD for governed association of this stored copy. No recapture or inferred offers.
+
+## FC-19 · The University of Queensland 00025B · 49 no-active-intake-row cohort classified and reconciled · 21 Dec 2026 10:04 AEDT
+
+**Classification complete; no false intake offer created.** Fresh READER-STATUS and FIELD-COVERAGE-ALL show 386 active courses, current fees/intakes v23 and 60 missing 2027 intakes. Exactly 49 courses have no active intake row; the other 11 missing courses have an active year-null row.
+
+- 28/49 are upstream: 20 page/identity refused or missing, two fetch/render failures and six identity mismatches.
+- 21/49 have a current stored/read page but no applicable 2027 international course offer: 14 requirement/catalogue history pages, two archives, two research-mobility pages, two student-advice pages and one faculty study-abroad page. Historical semester structures, a recommended research-quarter window and duration/advice text do not prove a dated course start.
+- The re-find report places all 49 outside its eligible replacement population. No guarded apply was attempted.
+- Four dated results across the wider 60-gap cohort fail strict course identity and stay held: 002057M→111199A, 102796K→039545A, 082614B→081748G and 082618J→103508D.
+- Active v23 already reads exact current phrases from proper course pages. This checkpoint made no mapping draft, qualification, activation or admission.
+
+**Concurrent FC-17 reconciled, not self-approved.** FC-17's independently produced v27 research-quarter draft reports the same 49-course split (28 upstream, 21 no applicable match). This report neither qualifies nor rejects v27. Its conditional research-program applicability remains a separate COORD review; the calendar cannot create an offer where an exact course page has not proved the applicable term.
+
+**Register.** Field Configuration AU53 row 25, UQ 2027 row 13 and new note row 854 were updated and API-read back. UQ entry 2027 was read and left unchanged. Coverage remains 60 intake gaps; this checkpoint classifies the 49 no-active-row subset without claiming gain.
+
+**COORD action.** Keep the four wrong-identity dated results held. Route the 28 upstream cases through link/evidence/edition correction. Review FC-17 v27 applicability independently before any switch-on.
+
+RESULT: UQ no-active-row intake cohort classified: 28 upstream and 21 current stored pages with no applicable offer; no mapping change or admission by this checkpoint.
+NEXT: FC-18 priority: Bond fees — 93 current-build international pages print a fee and 2027 while the active rule returns no_match/no_fee_pattern; Torrens 114 was claimed by another restart at 10:03:33.
+RESTART LINE: Bond University 00017B | fees | 93 current-build international pages print fee + 2027 but the active fee rule misses them | inspect five printed fee wordings, then prepare one mapping draft for the expressible pattern, period or table rule; prove 5 positive, 1 negative, 1 conflict, 1 unchanged sibling on stored pages | do not annualise, do not use domestic pages, do not activate or admit; hand tested draft to COORD-S1.
+LESSON: A current calendar or historical semester structure cannot create an intake offer; split no-row cohorts into upstream failures and applicable own-page evidence before changing a reader, and keep concurrent draft qualification separate.
+Finished: 21 Dec 2026, 10:04:00 AEDT
