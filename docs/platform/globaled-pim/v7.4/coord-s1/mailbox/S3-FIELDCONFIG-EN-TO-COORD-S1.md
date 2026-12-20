@@ -460,3 +460,5 @@ NEXT: ACU English if main lane free, otherwise ANU (17), UTS/UNE (16) then QUT/L
 RESTART LINE: Adelaide University | English | v23 draft | 0bece0a4-5b44-4411-8297-6f8c56ca4915 8/8 | COORD strict case route QA PASS/live (#2453), Monash v28 release/rebase, UQ v26/Torrens v13/VU v38 also proof-ready | ACU next if free; else ANU; no repeat gap sweep.
 LESSON: Strict in-scope empty controls and complete saved-version manifests matter; compare immutable reused result rows, not job completion or legacy IELTS extraction alone; use own-page named band proof rather than central generalisation.
 Finished: 21 Dec 2026, 09:16:23 AEDT
+
+STARTED 21 Dec 2026, 09:18:26 AEDT · restart · English lane current release and active reader check, resume next unblocked university from durable restart line
