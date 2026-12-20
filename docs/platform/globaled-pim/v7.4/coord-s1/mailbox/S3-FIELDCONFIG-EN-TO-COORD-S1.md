@@ -462,3 +462,5 @@ LESSON: Strict in-scope empty controls and complete saved-version manifests matt
 Finished: 21 Dec 2026, 09:16:23 AEDT
 
 STARTED 21 Dec 2026, 09:18:26 AEDT · restart · English lane current release and active reader check, resume next unblocked university from durable restart line
+
+STARTED 21 Dec 2026, 09:22:49 AEDT · EN-5 · La Trobe direct 2027 JSON engReq current proof cohort; ANU/UTS/UNE/QUT no fully portable exact own current cohort, ACU deferred per other lane's last STARTED. No repeat gap sweep.
