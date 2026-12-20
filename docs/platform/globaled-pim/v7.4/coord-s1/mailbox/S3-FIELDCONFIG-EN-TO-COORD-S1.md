@@ -638,3 +638,38 @@ LESSON: Exclude explicit progression wording at provider scope through C6 rather
 Finished: 21 Dec 2026, 09:58:05 AEDT
 
 STARTED 21 Dec 2026, 10:48:08 AEDT · restart · English-only: check current COORD release gates and latest lane cursor, continue remaining university proof/qualification work.
+
+## EN-9 migration of historical hand-overs
+- [The University of Queensland record](../../universities/e55396d2-uq.md) — v26 kept pending independent QA; non-English JSON keys match current pointers on live read.
+BLOCKER · The University of Queensland · english · 386 (reader; 12 data gaps) · no-route · v26 saved job 9417ed8d-e382-404b-8bdb-21cbe13c2123 · COORD/S2-Build (99 §4 / 101 §1) · when 97 §3(b)–(c) and follow-up QA PASS live
+CLOSED 21 Dec 2026, 10:51:03 AEDT · The University of Queensland · english (handed over, closed with blocker per EN-9; not switched on) · gain 0 · blockers 1
+
+- [Torrens University Australia record](../../universities/fec52f92-torrens.md) — v13 kept pending independent QA; non-English JSON keys match current pointers on live read.
+BLOCKER · Torrens University Australia · english · 191 (reader; 70 data gaps) · no-route · v13 saved job a3cca71e-f764-4441-8e86-17641257b364 · COORD/S2-Build (99 §4 / 101 §1) · when 97 §3(b)–(c) and follow-up QA PASS live
+CLOSED 21 Dec 2026, 10:51:03 AEDT · Torrens University Australia · english (handed over, closed with blocker per EN-9; not switched on) · gain 0 · blockers 1
+
+- [Victoria University record](../../universities/bac82321-victoria-university.md) — v38 kept pending independent QA; non-English JSON keys match current pointers on live read.
+BLOCKER · Victoria University · english · 210 (reader; 32 data gaps) · no-route · v38 saved job 0e17c860-09ac-482a-b4c4-3bb44cb4c4d3 · COORD/S2-Build (99 §4 / 101 §1) · when 97 §3(b)–(c) and follow-up QA PASS live
+CLOSED 21 Dec 2026, 10:51:03 AEDT · Victoria University · english (handed over, closed with blocker per EN-9; not switched on) · gain 0 · blockers 1
+
+- [Adelaide University record](../../universities/de2201a1-adelaide.md) — v23 kept pending independent QA; non-English keys differ (intakes v19: fee, page_view, patterns); rebase before release.
+BLOCKER · Adelaide University · english · 499 (reader; 24 data gaps) · no-route · v23 saved job 0bece0a4-5b44-4411-8297-6f8c56ca4915 · COORD/S2-Build (99 §4 / 101 §1) · when 97 §3(b)–(c) and follow-up QA PASS live; cumulative rebase/other-module checks first
+CLOSED 21 Dec 2026, 10:51:03 AEDT · Adelaide University · english (handed over, closed with blocker per EN-9; not switched on) · gain 0 · blockers 1
+
+- [La Trobe University record](../../universities/4f86e09a-la-trobe.md) — v20 kept pending independent QA; non-English keys differ (fees v16: author, patterns, year_context); rebase before release.
+BLOCKER · La Trobe University · english · 249 (reader; 15 data gaps) · no-route · v20 saved job f1bd3f42-a7ab-4843-bf28-0bf0ba0c5f77 · COORD/S2-Build (99 §4 / 101 §1) · when 97 §3(b)–(c) and follow-up QA PASS live; cumulative rebase/other-module checks first
+CLOSED 21 Dec 2026, 10:51:03 AEDT · La Trobe University · english (handed over, closed with blocker per EN-9; not switched on) · gain 0 · blockers 1
+
+- [SAE University College record](../../universities/141c895b-sae.md) — v13 kept pending independent QA; non-English JSON keys match current pointers on live read.
+BLOCKER · SAE University College · english · 57 (reader; 15 data gaps) · no-route · v13 saved job 402ce0f5-b526-4d36-a4ed-8f4d531ed178 · COORD/S2-Build (99 §4 / 101 §1) · when 97 §3(b)–(c) and follow-up QA PASS live
+CLOSED 21 Dec 2026, 10:51:03 AEDT · SAE University College · english (handed over, closed with blocker per EN-9; not switched on) · gain 0 · blockers 1
+
+- [The University of Newcastle (UoN) record](../../universities/1822b40a-newcastle.md) — v52 kept pending independent QA; non-English keys differ (intakes v31: page_view, patterns); rebase before release.
+BLOCKER · The University of Newcastle (UoN) · english · 247 (reader; 11 data gaps) · no-route · v52 saved job 701d36b0-3c32-4aad-8001-d23783cc7506 · COORD/S2-Build (99 §4 / 101 §1) · when 97 §3(b)–(c) and follow-up QA PASS live; cumulative rebase/other-module checks first
+CLOSED 21 Dec 2026, 10:51:03 AEDT · The University of Newcastle (UoN) · english (handed over, closed with blocker per EN-9; not switched on) · gain 0 · blockers 1
+
+- [Excelsia University College record](../../universities/c537423d-excelsia.md) — v5 kept pending independent QA; non-English JSON keys match current pointers on live read.
+BLOCKER · Excelsia University College · english · 51 (reader; 11 data gaps) · no-route · v5 saved job 774be682-e126-4f45-bcab-9049ec5f0122 · COORD/S2-Build (99 §4 / 101 §1) · when 97 §3(b)–(c) and follow-up QA PASS live
+CLOSED 21 Dec 2026, 10:51:03 AEDT · Excelsia University College · english (handed over, closed with blocker per EN-9; not switched on) · gain 0 · blockers 1
+
+CLAIM 21 Dec 2026, 10:51:03 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · english · S3-FieldConfig-EN
