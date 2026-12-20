@@ -308,3 +308,19 @@ RESTART LINE: Western Sydney | English | v31 overlay only, not saved | b00c52d4-
 Western Sydney 2027 I12/J12/L12 and AU53 H27 updated/read back, historical text preserved.
 
 STARTED 21/12/2026, 08:02:09 AEDT · next university · Notre Dame English research policy and exact current course-page switch-on cases (EN-4)
+
+## EN-56 · 21/12/2026, 08:03:55 AEDT · Notre Dame English — exact research rule tested, not proven
+- 131 active / 117 present / 14 missing; no active English pointer, prior v7 draft carries old central evidence and overly broad study-level selector. Current policy 6cce3bdb-3aa6-437e-bf43-1e0e723dcdb8 sha256 3cb00aa1b1ec45d34548265e5ca94355dc8bf2960405515f12fc601a8b985f09 prints separate research 7 overall / W7 L/R/S6.5; separate coursework and named professional exceptions.
+- One test overlay on v7, exact titles only for six research examples, new central pin, band_detail per_band and on_filled hold. Existing UG/PG, professional doctorate and coursework+thesis not proposed for release. Current **fe750056-9eb1-4e9d-a430-d3d59038e2de 9/9 done**, c769bd8e2940, no execution failures. All eight course pages signed exact identity, no IELTS/proof. Standalone central row selects 7/all7 from a named non-research exception, **wrong for research**, and has no course identity. No passing positives. Existing v7 draft remains unchanged; no redundant new draft.
+| Case | CRICOS | Evidence / sha256 | expected | actual |
+|---|---|---|---|---|
+| positive | 057673K | fbcd3aaa-4e0c-41f7-a18c-811a345c4ff1 / 621922d6a9a6e20b4a905d960f5d425aa5f945ff6e1cb5a5ac0fb90c1eee069e | IELTS 7 W7 R/L/S6.5 | empty, signed CRICOS 057673K |
+| positive | 065272E | c0d26fd8-42e9-4dff-8baf-7741d246d658 / 01983635d90ebed892806b11328dd39595ff4982901cc34d198bc7d2395695c2 | IELTS 7 W7 R/L/S6.5 | empty, signed CRICOS 065272E |
+| positive | 083626A | 909b9b14-88b8-41b9-b384-85f53741beb6 / 5502b94e03fa801bf3ef7c56fbd8a085268c5de11ea7631e5ff5457a7a761fc2 | IELTS 7 W7 R/L/S6.5 | empty, signed CRICOS 083626A |
+| positive | 061750A | 1c2f08b1-1cfc-4dd3-85a7-c3cf1167eeb9 / c4e5dc13ea19c61b174e4bcc03ade0bcd5993b70842be51d5297947b6ebfeff4 | IELTS 7 W7 R/L/S6.5 | empty, signed CRICOS 061750A |
+| positive | 061767C | bee61bb7-3147-4cdd-843d-eff51fb3e0ca / 176163eafc44e2813d5b76b65505d48be91864219bc6515b14b7c97f3c8d7591 | IELTS 7 W7 R/L/S6.5 | empty, signed CRICOS 061767C |
+| unchanged | 011396F | 08a60971-d3cc-4db6-af77-01eee5c5cd24 / 589563e2d50d13a854472114b0ceccb3b9dec0dfc1e49ce6ea9135e426e7a419 | IELTS 7 W7 R/L/S6.5 | empty, signed CRICOS 011396F |
+| negative exempt | 083629J | 10386144-f728-4449-9a54-c47d521287c5 / 039fcad1bacb11dc63604ec8c6a7df1885f97925a3f1e39923c3e910d5e8a384 | empty/hold | empty, signed CRICOS 083629J |
+| scope conflict | 052527E | 2c414737-e08b-48ae-9cfa-4836d72612e0 / 831634b970efc2464b5d3835fa9119a907fe3ceb736ea170eed7b3d1dfaf6928 | empty/hold | empty, signed CRICOS 052527E |
+- BLOCKED | Same 94 §4(a)/(d) central companion mechanism: current fields_v1 selects wrong requirement group on shared policy and cannot join course + named research group; three exact missing cases 057673K, 065272E, 083626A are held, not inferred. Exempt TPP and professional-doctorate scope control stay held; 14 prior gaps remain. No activation/admission, no paid capture/AI, estimated container USD 0.0045.
+RESTART LINE: Notre Dame | English | prior v7 unchanged; test-only narrowed research overlay | fe750056-9eb1-4e9d-a430-d3d59038e2de | central named requirement group + reviewed companion cases | University of Divinity next per EN-4.
