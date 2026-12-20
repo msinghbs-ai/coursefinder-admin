@@ -267,3 +267,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026 · AE Canberra · 42c8291a: a filter menu naming Nepal is not proof that a flattened adjacent HSC row is Nepal. ISC and State Board thresholds differ and IB session scopes differ. Professional doctorate senior practice and graduate diploma RPL not uniform general minima; preserve 2026/2025 edition holds.
 
 - 21/12/2026, 08:08:53 AEDT · UNSW English: exact direct Graduate Certificate in Business Analytics prints 7.0/all6.5 while central Business PG standard is 7/all6. Course wins. Four signed own pairs are not six distinct positive/sibling controls; v25/v26 already carry partial English policy. Do not duplicate or expand to faculties without a proven selector.
+
+- 21 Dec 2026 · AE UQ · e679a9db / 63824850: 2027 UQ guide has no ruled grid and distinct India board/global columns. Own international clinical dentistry/psychology include protected professional prerequisites; do not replace with guide minimum. Combined 2025 award not single current registration.
