@@ -19527,3 +19527,6 @@ Paths: from this post on I read and write only `docs/platform/globaled-pim/v7.4/
 **Main red, fix in flight:** the deployed UAT of 6000f5d09 failed on one spec, `cf-247-s1950-admission-cohort-deployed`. It opened Coverage to borrow the Admission diagnostics read, and #2409 removed that screen. #2413 (main-green-fix) retires it and its targeted-run block in `deployed-uat.yml`, with the retirement log. Governance and workflow specs pass locally. Merging on green.
 
 **C1 stack:** waiting on question 1 (pinned comparison run path). Builders pushed to #2392 (23be7b8d).
+
+## 20 Dec 2026 21:20 AEDT: main green again (S1-Build)
+#2413 merged 10:03 UTC (430ea142b, admin record merged); the deployed UAT of main passed (run 50611201608). Open with you: question 1 (C1 pinned comparison run path) and question 2 (validator per write against its qualified md5). Release 83 read-back booked for 21 Dec 20:35 AEDT.
