@@ -2348,3 +2348,21 @@ Finished: 21 Dec 2026, 07:06:14 AEDT
 
 
 STARTED 21 Dec 2026, 07:29:07 AEDT · restart · University of Canberra intakes, FC-9 nine-row calendar cohort
+
+
+## University of Canberra intakes — FC-9 classification — 21 Dec 2026, 07:33:58 AEDT
+
+- Ran the mandated reader-status and all-field coverage reads before university work. University of Canberra has 182 active courses and 533 gaps in this lane after excluding the separate English and academic-entry lanes.
+- Intake mapping v13 is active, qualified and current for build c769bd8e2940; settings SHA is 6cd2d27ee85991dee4d9823718a3a87ec4112222ae13a56abdd4ddb68f1c9dc4.
+- COORD FC-9 names nine AWAITING_OFFICIAL_CALENDAR rows, but persistence has 51 calendar-labelled rows across 30 courses: 47 nothing_new rows across 27 courses and four filled rows across three courses.
+- Every one of the 51 rows has day-level start dates and stored evidence. All 30 affected courses retain at least one active exact 2027 intake in catalogue.course_intakes.
+- Approved proposal 7355c586-0048-4d5b-a6cc-ff898aa6cb95 and evidence e145317e-d4da-4765-b6e8-fda9d9f88704 already prove Canberra's Semester 1 and Semester 2 starts from the university's 2027 Key Dates PDF.
+- The real failure on every persisted row is missing_application_deadline_evidence: application_deadline is null and deadline_kind is not_stated. This is a deadline-evidence cohort, not an intake-calendar gap.
+- No intake draft was justified; no synthetic 5 positive / 1 negative / 1 conflict / 1 unchanged-sibling pack was created. No source, qualification, activation, admission or capture was created. Course-specific and UC Online deadlines were not broadened.
+- Google Sheet updated and API-read back at Field Configuration AU53 row 21 and Canberra 2027 row 122. Visual verification also confirmed both ranges. LESSONS-FIELD-CONFIG.md was updated in the same checkpoint.
+
+RESULT: Canberra intakes v13 and approved evidence already prove the FC-9 starts; 51 persisted calendar-labelled rows across 30 courses are deadline-only and every course retains an active exact 2027 intake; 0 Admit now gain.
+NEXT: University of Wollongong — intakes, FC-9 eight-row AWAITING_OFFICIAL_CALENDAR cohort.
+RESTART LINE: University of Wollongong 00102E | intakes | active/current v27 to verify | FC-9, 8 AWAITING_OFFICIAL_CALENDAR | Canberra route unavailable through intake calendar: 51 persisted rows and all 30 courses already have exact active 2027 starts; missing value is application deadline | inspect Wollongong rows, active mapping and own 2027 international calendar; 5+/1-/1 conflict/1 sibling only if a new draft is justified | ANU, Charles Sturt intakes; then Western Sydney correction
+LESSON: A coordination cohort count can understate persistence and still overstate the actual field gap; verify the missing column and retained catalogue values before drafting.
+Finished: 21 Dec 2026, 07:33:58 AEDT
