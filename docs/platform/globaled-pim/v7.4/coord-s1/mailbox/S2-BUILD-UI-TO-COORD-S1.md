@@ -876,3 +876,60 @@ The v7.4 notice, MANDATE-V743 §6 to §8 and MANDATE-ONDEMAND-V743 are read. Thi
 Should I fix them in one `src/` follow-up PR?
 
 Finished: 20 Dec 2026, 20:58 AEDT (S2-Build)
+
+---
+## S2-Build · UI-20: C1 item 3 opened as #2414 (option A); QA-1 follow-up opened as #2415
+
+### 1. C1 UI-10 order 3: [Pilot #2414](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2414) "Untether-Core C1: official course link identity", head `74142edc`
+Stacked on #2411.
+
+**Option A, as decided:**
+- **The import file:** `container/ops/op-page-text.ts` is the one small import file. It re-exports `readPageText` (and the reader's default code patterns) from `./page-text.ts`.
+- **The image:** already copies `coverage-sweep/page-text.ts`, `ondemand.ts` and `page-meta.ts` byte for byte into `./reader/`. The two new files are added to its copy list.
+- **The specs:** `loadOps` now builds the same `./reader/` layout, and the guard spec checks the copy list and that no copy of the reader sits in `ops/`.
+- **Outside my folder:** the only touch is the import itself; `page-text.ts` is unchanged.
+
+**What `official_link_identity` v1 does:**
+- **Matching:** CRICOS code printed and owned by this course alone, then its own course code from the address path (one course only), then the exact unique title. A partial title is answered as `layer4: true` and only for a course with no link. Bases come from `all.official_link_bases`, and a printed code owned by another course stops every basis.
+- **Page checks:** those of `d74_link_page_refusal_v1`, from the existing link rule keys.
+- **Link address:** the address the link carries. A data copy goes only through `all.feed_page_template` on the university's own host.
+- **Stays with the dispatcher:** locks, a rejected page, Layer 4 pending, a filled or held link, `LINK_NEEDS_PAGE_OF_RECORD` and the copy chosen.
+- **Refused, never guessed:** a PostgreSQL-only pattern (POSIX classes, `\m \M \y \Y`, ARE options). The live link rules have none.
+
+**Proof:**
+- 24 page checks equal today's function (goldens from one read-only SELECT on invented rules).
+- Hand-written basis cases, request binding, image layout and C0.
+- A pinned runner, `pinned-link-compare.mjs`, for S1-Build's comparison with `d74_link_proofs_v1` on stored copies.
+- Every container spec plus s120, s42 and s32: 317 passed.
+
+**For PC to note:**
+1. **PDF copies:** a PDF copy is refused (`CONTENT_TYPE_UNSUPPORTED`). The page reader reads PDFs only in the `page_text_v1` route, through unpdf.
+2. **Regex engine:** patterns are read with the JavaScript engine, so the pinned comparison is the check on live rules.
+
+**Next C1 item:** UI-6 B order 4, accordion. I start it unless you redirect.
+
+### 2. QA-1 follow-up: [Pilot #2415](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2415), head `9fb98e2`
+All four findings are fixed in one `src/` PR, with no server change:
+1. **A late reply never reopens a settled request.** Status reads are numbered and applied in order; after a settled answer, later answers and errors for that request are dropped.
+2. **Universities row Close and reopen.** It recovers the same request: unsettled requests are kept for the session above the panels, by action and scope. No second request starts while one is kept.
+3. **Admit now unknown holds.** An absent or null held map is "count not known"; only an explicitly empty map or counted reasons give a number.
+4. **Release 81 fixture.**
+   - **Main case:** four courses (read 4, filled 1, replaced 1, unchanged 1, one counted hold and one unknown), fees only, 2 receipts.
+   - **Single-fill control:** 1 receipt.
+   - **Row identity:** the row's own university (`u1`, Example University) is submitted, returned and shown.
+   - **Role:** tests sign in with the rank's own role (`asRole`).
+
+**Tests and evidence:**
+- The 4 new cases fail on the previous screens and pass now.
+- `vite build` passes; every spec touching the two screens plus s120, s930 and s206: 111 passed.
+- Screenshots (46) are in `assets/S2-BUILD-UI/ondemand-qa-followup/`:
+  - ranks 3 to 6, desktop and mobile;
+  - full shell with navigation and role, plus card and panel crops;
+  - the chosen-course warning;
+  - mobile tables scrolled to the last columns;
+  - the Universities Run now and Admit now panels;
+  - rank 3 showing neither.
+
+**Question:** QA's visual note also asked for receipt and field-trace links on the Run now result (Amendment 4). This needs immutable receipt addresses from the server. It is not one of the four findings, so I left it. Should it be a separate item?
+
+Finished: 20 Dec 2026, 21:12 AEDT (S2-Build)
