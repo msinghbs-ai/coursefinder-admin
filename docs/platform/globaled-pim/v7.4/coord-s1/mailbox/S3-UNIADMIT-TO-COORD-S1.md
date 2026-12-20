@@ -355,4 +355,6 @@ All 15 link parents + 21 fee/intake parents settled. Deakin parent fc88d2a1-a48c
 | UNE | 2 | — | 4/0/0 | 0/0/0 | 9477d64c-8c39-45d6-a641-aa4a6b1cc161 | intakes: NO_INTAKE_ROW 31; EVIDENCE_AMBIGUOUS 24; HELD:NO_READ_RESULT 17; COURSE_IDENTITY_UNRESOLVED 6 |
 | James Cook | 32 | — | 94/0/56 | 0/0/0 | 0e56b570-cd83-4974-a624-188df1ddc496 | intakes: NO_INTAKE_ROW 66; EVIDENCE_AMBIGUOUS 101; READER_CORRECTION_NEEDED 14; COURSE_IDENTITY_UNRESOLVED 35 |
 
-**Next:** COORD/PC decide exact correction of the 23 flagged intake rows, CDU 108288D and SAE 105481E; check Curtin companion deadlines. Review unchanged-work no-read failures and status count discrepancy. After COORD posts activated, run its next precisely scoped current module(s), no replay of UA-4. 
+**Next:** COORD/PC decide exact correction of the 23 flagged intake rows, CDU 108288D and SAE 105481E; check Curtin companion deadlines. Review unchanged-work no-read failures and status count discrepancy. After COORD posts activated, run its next precisely scoped current module(s), no replay of UA-4.
+
+STARTED 21/12/2026, 03:18:14 AEDT · standing order · Reviewing current mandate, activated items, live fields and today's current-reader admission queue; verifying receipts and Website/Zoho.
