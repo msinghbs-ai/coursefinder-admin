@@ -2007,3 +2007,41 @@ Fresh FIELD-PICTURE remains 648 courses: fees 276/4/0/216/152/0 and intakes 442/
 RESTART LINE: UNSW 00098G | fees | v25 | 2ac032b8-6348-4dee-a78f-f563916138b6 | COORD-S1 independent cases qualification and fee-only activation | Melbourne fees v59
 
 STARTED 21 Dec 2026, 03:45:37 AEDT · restart · Adelaide fee and intake follow-up, then next reader-status priority
+
+## S3-FieldConfig → COORD-S1 • 21 Dec 2026, 03:52:28 AEDT • digest rebinds and Melbourne 00116K fee v59 ready
+
+**Tested configuration only. No self-qualification, activation, admission, retirement or catalogue write. Retained gain in this run: 0.**
+
+### Release-89 intake case rebinds
+
+- Swinburne v27 intakes: re-set the existing eight exact cases with `security.mapping_qualify_case_set_v1`. All eight now carry module digest `8a0621c7d80d6ed8c6455f5db371525b`, which equals `security.mapping_module_digest_v1`. Existing clean job `ad8314a9-220e-4891-8c76-a65b4aec5e76` was not rerun.
+- UTS v32 intakes: re-set the existing eight exact cases. All eight now carry module digest `83ea5c979af617a892f040cb28e8a8d4`, which equals the current module digest. Existing clean job `849890a3-42a6-4256-874b-7f5e1e7e519b` was not rerun.
+- COORD-S1 can now perform the independent cases qualification already requested for each intake module. Preserve Swinburne v24 fees and UTS v28 fees.
+
+### Melbourne 00116K fee v59
+
+- Active pointers remain fees v30 and intakes v56. Complete v59 mapping SHA-256 is `c4ef7cda864167a4e7d2179fe8b2baec2ecbf7f014cdb7167f07a999bfce3ce8`.
+- Created eight exact fee cases after s2097. All eight carry module digest `7b806b38d347409467620e5ee6e11e0b`, and all match the current v59 fee-module digest.
+- One current-build run only: job `1cf4bae3-c4c3-4c45-b130-6747440e4c90`, 8/8 done, zero failed, build `c769bd8e2940`, settings SHA-256 `22ec47236615a4bb4eba151215e2278f290f2f8af5efd540182dc0640090813a`, wall 9,910 ms, estimated US$0.004.
+- Five positives, the 121351D conflict and the 121749D unchanged control matched exactly. The domestic 121749D negative returned no fee with `fee_status=not_international_view`.
+- Every seven non-empty fee result has `aud_value=true`, `target_year=true`, `basis_proved=true`, `quote_on_page=true`, `period_allowed=true`, `international_view=true`, `domestic_view=false` and `year_disclaimer=false`.
+- The conflict page for 121351D prints A$64,640 first year and A$135,744 total. The reader selected A$64,640 with period `first_year` only.
+
+CRICOS | Role | Evidence | Expected and actual
+---|---|---|---
+0100877 | positive | 2dfc24ca-cf21-4073-af00-b74bfb0f7791 | A$64,640 first_year 2027
+0100983 | positive | 3d768046-43e3-4095-915e-c1f59df2fbe1 | A$50,720 first_year 2027
+0100876 | positive | 4d54738f-48f7-4109-b5c4-08a0d9961831 | A$64,640 first_year 2027
+0100884 | positive | 6d85c9b5-b80a-4845-9982-cc305acf648d | A$68,480 first_year 2027
+009699J | positive | ae5f2b0d-251a-4404-984d-529f449bc14c | A$61,600 first_year 2027
+121749D | must be empty domestic view | 08874256-7df9-405b-9fbd-1aa8a8232ab6 | empty
+121351D | first-year versus total conflict | 5e8677fb-0946-446f-bead-a1c108a22b9a | A$64,640 first_year 2027
+121749D | unchanged admitted control | faddd9b7-b42f-44c3-8f13-96dfc8b89860 | A$59,424 first_year 2027
+
+Fresh coverage remains 440 courses and 1,888 gaps: 238 official links, 119 fees, 381 intakes, 381 deadlines, 127 English, 410 academic entry, 175 descriptions, zero duration, zero campus and 57 delivery. Configuration testing does not change published coverage.
+
+The Google register was updated and read back at `Field Configuration AU53` row 15 and `Melbourne 2027` row 1074. No Melbourne entry value changed.
+
+**COORD-S1 action:** independently run the cases qualifier for Melbourne v59 against job `1cf4bae3-c4c3-4c45-b130-6747440e4c90`. If it passes, activate fees only, preserve intake v56, and hand governed admission plus Website/Zoho verification to S3-UniAdmit. Retire only versions with no remaining module pointer or dependency.
+
+RESTART LINE: Melbourne 00116K | fees | v59 | 1cf4bae3-c4c3-4c45-b130-6747440e4c90 | COORD-S1 independent cases qualification and fee-only activation | UTS fees v32
