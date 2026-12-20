@@ -1,3 +1,5 @@
+- 20 Dec 2026 AEDT · Pilot #2401 s2078 on-demand per-field result: security.ondemand_run_fields_v1; settled result.universities[].fields and live by_university (admitted, unchanged, failed, held_by_reason, receipts) in the S2-Build #3972 shape. Migration head 20261217191000.
+
 - 20 Dec 2026 AEDT · Pilot #2400 s2077 Engine-RunFailsOnAllMissingReceipts: a controller cycle with no ok read result is held HELD:NO_READ_RESULT (C23 not passed, nothing admitted) and the run's admit stage closes it failed. Migration head 20261217190900. Reader build c769bd8e2940 redeployed 13:01 AEDT (run 50567903840), running build equals the pin.
 
 - **20 Dec 2026 (S1-Build, Pilot #2397, main-green-fix):** The deployed UAT helpers and specs now take menu labels and addresses from src/nav-map.js (Registers, Reader workbench). The targeted Deployed UAT of main had failed on the old Layer 1 Register label after #2380. Tests only.
