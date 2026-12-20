@@ -520,3 +520,5 @@ STARTED 21 Dec 2026 08:31:05 AEDT · restart · AE-46 NIDA academic entry: own c
 - 0 activated, 0 receipts, 0 gain. Sheet NIDA entry 2027: 3/3 exact gap courses present, 6 missing country row action cells plus source 63, readback true; 0 existing non-missing/guarded cells preserved. Unmatched sheet keys need reconciliation. No independent entry qualification; live case setter still fees/intakes only. Next UQ College.
 
 STARTED 21 Dec 2026 08:31:33 AEDT · restart · AE-47 UQ College academic entry: own course scope, stored central source, current signed controls and gap ledger
+
+STARTED 21 Dec 2026 08:32:03 AEDT · restart · AE-47 UQ College academic entry: own course scope, stored central source, current signed controls and gap ledger
