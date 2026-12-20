@@ -36,3 +36,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 - 20 Dec 2026, 21:15:11 AEDT · UNSW · fees · The existing v24 draft still awaits independent review. Fees v23 remains on the older build. Evidence 8d1425a2-86cf-4ef5-b22e-30986baf3a0c. Recheck the qualification result before duplicating a draft. Leave current intake v14 in place.
 - 20 Dec 2026, 21:15:11 AEDT · RMIT · fees · Job 0b3937fa-7d88-439e-9a7f-f38f9a4edf96 preserved eight annual and five total prices and held four controls. C4441 prints 119035A, not 112049G. Evidence d2799b3b-02a9-420c-a0be-771fbf0b86a6. Check the printed code on shared URLs and preserve the international fee card basis. COORD-S1 to qualify v21 before switch.
+
+- 20 Dec 2026, 21:20:20 AEDT · Adelaide University · fees and intakes · v19 stopped at the amount. v20 held three active annual prices printed per 0.5 of a year. Seven annual values and six holds passed across three jobs. The 2027 calendar starts Semester 2 on 2 August, not in July. Evidence 15255a24-82c6-4ce1-af75-375b43337291. COORD-S1 to check 115794E, 115807E and 115826B. Require exact term evidence before mapping July to August.
