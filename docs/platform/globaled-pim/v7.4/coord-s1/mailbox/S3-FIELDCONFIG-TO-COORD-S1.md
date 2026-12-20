@@ -2500,3 +2500,6 @@ NEXT: Torrens University Australia — 70 no-intake-row cohort, then UQ 49.
 RESTART LINE: Torrens University Australia 03389E | intakes | 70 no-intake-row cohort | read both Torrens sheet tabs; reconcile row existence, bound identity-clean own pages, stored reads and current-build outputs; draft only when the own page prints an expressible commencement term | then UQ 49; keep Monash v28 pending COORD qualification.
 LESSON: Count an intake-rule gap only after row, binding, read, current-build output, identity and audience checks; most of Monash's no-row cohort is upstream, not a missed term pattern.
 Finished: 21 Dec 2026, 09:09:24 AEDT
+
+
+STARTED 21 Dec 2026, 09:30:02 AEDT · restart · Monash v28 saved-version job and A6011 shared-address binding check; then Flinders v28
