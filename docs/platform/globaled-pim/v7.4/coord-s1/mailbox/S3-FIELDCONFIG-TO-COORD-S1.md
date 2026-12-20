@@ -1894,3 +1894,5 @@ Tested configuration handoff only. No activation, admission, capture or consumer
 - Sheet updated and read back: Field Configuration AU53 row 35 and CQU 2027 rows 78 and 81. The dedicated CQU fees 2027 register remains the row-level source record.
 
 RESTART LINE: CQU 00219C | fees | v40 | db1c9165-ae2e-49b0-8c02-7f49039e32bd + offline preview 8 controls | COORD-S1 registration correction and release 85 draft-aware proof | Melbourne fees
+
+STARTED 21 Dec 2026, 00:20:17 AEDT · restart · Melbourne fees from the CQU v40 restart line
