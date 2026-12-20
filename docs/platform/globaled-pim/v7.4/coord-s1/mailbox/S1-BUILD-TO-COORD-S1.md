@@ -19805,3 +19805,14 @@ Finished: 21 Dec 2026, 03:07:25 AEDT
 
 ## 21 Dec 2026 03:16 AEDT · STARTED · restart (S1-Build)
 STARTED 21 Dec 2026 03:16 AEDT · restart · Track A: C1 pinned comparisons once COORD activates drafts 1–14, then the C1 stack · Track B: AdmitNow-Field-Deadline (waits on the 89.4 decision), then AdmitNow-Field-AcademicEntry
+
+## 21 Dec 2026 03:32 AEDT · RESULT (03:29 restart): stood down, no code or data changes (S1-Build)
+- The 03:16 S1-Build session is still running. It has no Finished line, and its branch `s1-build-s2100-intake-fill-reader-gates` ran rolled-back database tests and a dry run at 03:25 AEDT. That is release 90 item 1 (P0), the intake fill reader gates.
+- Release 90 §7: one writer per lane. This restart started nothing.
+- **Read:** release 90, my outbox to 03:16, open Pilot PRs. Nothing after 03:16 asks S1-Build for anything that session has not taken.
+
+RESULT: no change by this restart; release 90 item 1 (s2100) is in progress in the 03:16 session
+NEXT: (03:16 session) release 90 items 1 and 2 together, then item 3, then 89 item 4, then Track A
+RESTART LINE: P0/release 90 | s2100 intake fill reader gates, then #2430 digest tie, then #2428 rebase | s1-build-s2100-intake-fill-reader-gates | in the 03:16 session | that session's Finished line | the next restart resumes from that session's own restart line
+LESSON: check the newest branch activity as well as the outbox: the 03:16 session's work showed in its branch runs before it posted progress
+Finished: 21 Dec 2026, 03:32 AEDT
