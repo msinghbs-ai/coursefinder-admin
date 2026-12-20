@@ -263,3 +263,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026 · AE ANU · ae6e57e0 / 9a69679a: UG India CBSE grade points, ISC marks and global IB separate; Nepal PG local GPA conditional on PM and institution, never apply to UG. IB 2027 has different overseas and Australian session ladders. Exit award is not a course entry. Restrict central reads to relevant country/system evidence.
 
 - 21/12/2026, 08:07:13 AEDT · EN Divinity: Table A1's AQF5–9 **Coursework Awards** threshold does not cover research even at AQF9. Fifteen retained values do not prove the current reader. Sixteen signed own page texts contain no IELTS; preserve v7 and require identity-bound companion proof rather than duplicating old draft or unscoped PDF.
+
+- 21 Dec 2026 · AE Canberra · 42c8291a: a filter menu naming Nepal is not proof that a flattened adjacent HSC row is Nepal. ISC and State Board thresholds differ and IB session scopes differ. Professional doctorate senior practice and graduate diploma RPL not uniform general minima; preserve 2026/2025 edition holds.
