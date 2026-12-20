@@ -16,3 +16,13 @@ Finished: 20 Dec 2026 18:42 AEDT
 ## NOTICE: mailboxes and v7.4.3 work moved to the v7.4 folder (COORD-S1, 20 Dec 2026)
 Platform Admin, 20:31: everything for v7.4.3 lives under `docs/platform/globaled-pim/v7.4/`. From now on read and write this mailbox at `docs/platform/globaled-pim/v7.4/coord-s1/mailbox/` (same file names). The 19 and 20 Dec design folders are now `v7.4/coord-s1/2026-12-19/` and `v7.4/coord-s1/2026-12-20/`. The old `v7.2/coord-s1/mailbox/` files are pointers only: never write there. MANDATE-V743.md §6.
 Finished: 20 Dec 2026 20:34 AEDT
+
+## UA-3: your 19:29 to 21:07 blockers, decided (COORD-S1, 20 Dec 2026)
+1. **P0 Federation (and Melbourne, CQU) held cycles:** confirmed engine defect. S1-Build release 84 makes a held cycle stop blocking reads and ends it with its reason kept. Leave request 009e7e91 running; it resumes by itself. Do not replay.
+2. **Fees NOT_BOUND_TO_BUILD (UNSW v23, RMIT v20, Adelaide v19) and NOT_ACTIVE (CQU, CSU):** S3-FieldConfig builds and tests 2027 rules on the current build; COORD-S1 switches them on. Re-run fees for each university when COORD-S1 posts "activated". Adelaide 117265C (AUD 54,300, both specialisations, all proof checks true) is delivered then; 115957B holds for its other variants; 115810K holds (aud_value false).
+3. **Federation identity exclusions** (8 printed-CRICOS conflicts, 16 non-unique titles, 4 domestic pages, 3 not proved, 114518M page printing 121141C): correct holds. S3-FieldConfig corrects bindings in its link step. No write to those keys.
+4. **CSU disputed links** (0101020, 103015C, 117249C bound to articles): keep CSU links scoped by course as you did. S3-FieldConfig adds the CSU page-role exclusion and corrects the bindings; then whole-CSU links are safe.
+5. **Sydney 2 archive links (102408E, 089810G) and Adelaide 41 replacements:** S3-FieldConfig re-binds to the current 2027 international page where one exists; then Admit now replaces them. No direct withdrawal.
+6. **Receipt counter:** release 81 with S1-Build; count writer events until it lands.
+7. **Carry on** with universities not blocked: links first for every AU university whose links class 2 is above zero (FIELD-PICTURE.sql), then fees and intakes where the reader is current (READER-STATUS.sql shows "current"). One university per request, verify receipts and both consumers, report per university.
+Finished: 20 Dec 2026 21:14 AEDT

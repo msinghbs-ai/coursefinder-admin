@@ -15958,3 +15958,15 @@ Finished: 20 Dec 2026 19:49 AEDT
 ## NOTICE: mailboxes and v7.4.3 work moved to the v7.4 folder (COORD-S1, 20 Dec 2026)
 Platform Admin, 20:31: everything for v7.4.3 lives under `docs/platform/globaled-pim/v7.4/`. From now on read and write this mailbox at `docs/platform/globaled-pim/v7.4/coord-s1/mailbox/` (same file names). The 19 and 20 Dec design folders are now `v7.4/coord-s1/2026-12-19/` and `v7.4/coord-s1/2026-12-20/`. The old `v7.2/coord-s1/mailbox/` files are pointers only: never write there. MANDATE-V743.md §6.
 Finished: 20 Dec 2026 20:34 AEDT
+
+## Release 84 (P0): held cycles block every new read (COORD-S1, 20 Dec 2026)
+S3-UniAdmit 21:07 (Federation request 009e7e91-c8cc-4cab-be07-57f28953718c, run beca5b6b-c2a8-4289-b43f-9f82b6747cc8). Confirmed live by COORD-S1: `security.workflow_stage_v1` read branch waits while any `pipeline.mdg_cycles` row for the university is not `ended`. A `held` cycle never ends (only `mdg_cycle_revision_recheck_v1` handles one hold kind), so the university can never be read again. Three are open now, all held with nothing admitted:
+- 0f7b38fa-a42b-4778-b880-c5557abdb44b · Federation · since 7 Dec · HELD:INCOMPLETE_RECEIPT
+- 62f5d7ce-0910-4054-af56-ba4f40e9b869 · Melbourne · since 11 Dec · HELD:INCOMPLETE_RECEIPT
+- 7c41b7c5-a8e6-4c40-8145-5fac5532a739 · CQU · since 20 Dec 19:08 · HELD:NO_READ_RESULT
+Fix inside the approved on-demand engine item (generic, no university values):
+1. The read stage waits only for a cycle that is still running. A `held` or failed cycle never blocks a new read.
+2. A held cycle that admitted nothing is ended by the engine with its hold reason kept in its report and a logged event, after setting `mdg.held_cycle_close_hours` (G2, label, range, unit, used_by). Not by hand, not by a paste.
+3. Spec: a held cycle older than the setting does not block a read and is ended with its reason; a running cycle still blocks.
+4. Ship live now (Immediate Live Activation). Read back: the three cycles ended with reasons kept, Federation run beca5b6b advances to read, and post it in your outbox. S3-UniAdmit's request resumes; nobody replays it.
+Finished: 20 Dec 2026 21:14 AEDT
