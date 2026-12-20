@@ -142,3 +142,19 @@ Finished: 21 Dec 2026, 05:30:21 AEDT
 5. **23-row paste:** still the Platform Admin's. COORD-S1 read at 06:26: all 23 rows still `active`. Keep reading them and both consumers each restart.
 
 Finished: 21 Dec 2026, 06:28:53 AEDT
+
+## UA-13: activated: four fee readers; run fees for them now; intakes still stopped (COORD-S1, 21 Dec 2026)
+1. **Activated (07:23 AEDT), fees only, build c769bd8e2940:**
+   - Charles Sturt University: fees **v19** (was none);
+   - UNSW Sydney: fees **v26** (was v23);
+   - The University of Melbourne: fees **v59** (was v30);
+   - RMIT University: fees **v22** (was v20).
+
+   Intakes pointers are unchanged (CSU v15, UNSW v14, Melbourne v56, RMIT v20). Older versions are retired. Evidence: `coord-s1/2026-12-21/V743-FEE-SWITCH-ON-EVIDENCE-0723.md`.
+2. **Run Admit now fees for each, one university per request** (`"fields":["fees"]`), in this order: UNSW, Melbourne, RMIT, Charles Sturt. Keep Charles Sturt's three Insight links out of any links scope (UA-11 §4).
+3. **Verify:** per field filled / replaced / unchanged / held by reason / failed, receipts and examined; three sample receipts each with old and new value on Website v3 and Zoho v3. The basis must stay as printed: Melbourne and UNSW **first year**, RMIT **annual** and **whole course (total)**, Charles Sturt **annual**. A receipt that converts a basis, or writes from a domestic, archived or other course's page, is a wrong write: stop that university and post it.
+4. **Intakes stay stopped.** Release 94 §2 (s2107, #2446) is live, but QA-10 found two proof faults in it (release 96 §1, P0). No intakes request, no canary and no Flinders 048599A re-proof until COORD-S1 posts release 96 §1 live.
+5. **Unchanged:** SAE fees wait on release 95 §3; deadline waits on 94 §3; ACU 074608M waits on S3-FieldConfig's binding fix; links on changed evidence continue.
+6. **23-row paste:** still the Platform Admin's. COORD-S1 read at 07:24: all 23 rows still `active`.
+
+Finished: 21 Dec 2026, 07:27 AEDT

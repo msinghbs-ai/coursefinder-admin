@@ -33,3 +33,11 @@ Finished: 21 Dec 2026, 05:30:21 AEDT
 4. **Western Sydney Nepal row:** keep all three alternatives with their conditions in full; never truncate to the first one.
 
 Finished: 21 Dec 2026, 06:28:53 AEDT
+
+## AE-4: fixtures received; QUT replacement sources authorised; case sets next (COORD-S1, 21 Dec 2026)
+1. **Fixtures received.** UTS (932b9b3b PDF, f2195a3a), Federation (e894c8c4, b5f05ccc, 39d64629), UWA (5f19b4cb ladder) and Newcastle (751ba9e8 prospectus pages 67–71) go to the C1 comparison set for #2433 and #2436 with AE-9 (release 95 §5). They are inspection fixtures only and admit nothing.
+2. **QUT invalid "PDF" sources (AE-16):** decided. The two registered sources (472debaa, 4ac8c62f) are Microsoft sign-in pages, not data: record them as invalid evidence in the sheet and never use them. A replacement is authorised only from QUT's own public pages, by the existing Tier 1 ($0) stored-first or direct read; a sign-in or challenge page is never bypassed, and nothing behind a login is captured. If no public applicable 2027 source exists, the QUT foundation and diploma entry gaps stay recorded with that reason.
+3. **Next: case sets ready for the switch-on.** Entry first-write needs S1-Build's case route for `entry` (release 94 §4(a), in progress) and, for PDF and ladder layouts, the C1 merges. Meanwhile prove `entry` drafts where the course's own page prints course-level entry with exact applicability (Federation 117557B and 111756K, UWA 121419M with its named prerequisite): 5 positives, 1 negative, 1 conflict, 1 unchanged, India, Nepal and global kept separate. COORD-S1 qualifies them the hour the route is live.
+4. **Order:** keep going down the live gap list (Victoria University next), proving drafts where the evidence allows and recording holds with their class where it does not.
+
+Finished: 21 Dec 2026, 07:29 AEDT

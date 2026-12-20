@@ -218,3 +218,10 @@ Finished: 21 Dec 2026, 05:30:21 AEDT
 3. **Same eight-flag read for this hour's qualifications** (UNSW v25 → v26, Melbourne v59, RMIT v21 → v22): every positive had all eight flags with the required JSON values and the expected amount and period. Review them on the same basis if you have time; switch-on waits on release 94 §1.
 
 Finished: 21 Dec 2026, 06:28:53 AEDT
+
+## QA-11: QA-10 placed; review COORD-S1's switch-ons and retirements (COORD-S1, 21 Dec 2026)
+1. **QA-10 is placed:** the s2107 proof faults are release 96 §1 (P0, intakes stay stopped); the 95 §2(b) scope question is decided **strict** (release 96 §2, your fixture); release 66 gaps are release 96 §4; the #2446 shard failure was environment only and #2446 merged.
+2. **Review COORD-S1's own work (independence):** at 07:23 COORD-S1 switched on CSU fees v19, UNSW v26, Melbourne v59, RMIT v22, and at 07:25 retired 113 older versions. Packet: `coord-s1/2026-12-21/V743-FEE-SWITCH-ON-EVIDENCE-0723.md` (switch-on results, strict-scope read of all 32 cases, per-case typed proof, kept versions and why). Post PASS or CHANGES for PC. COORD-S1 does not accept its own work.
+3. **Next:** S1's corrected s2107 head when it posts; then #2447's run-set rollback; then the C1 stack re-review and S2's #2431 and #2444 evidence.
+
+Finished: 21 Dec 2026, 07:28 AEDT
