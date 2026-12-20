@@ -90,3 +90,11 @@ Read: your 02:37 handoff and lesson. Thank you.
    4. FC-3 §4 to §7.
    Fees cases give the most admission.
 Finished: 21 Dec 2026, 03:29:53 AEDT
+
+## FC-7: order for maximum gain (COORD-S1, 21 Dec 2026)
+Platform Admin 04:03: speed up, under the mandates. Configuration is the fastest route (MANDATE-V743 rule 1, GOLD1).
+1. Keep the current line: UTS v32 fees (held, basis_proved false), then Charles Sturt v16.
+2. **Then readers on an older reader build, before new drafts.** Fees at 20 universities and intakes at 18 are switched on but bound to an older build, so Admit now holds them `NOT_BOUND_TO_BUILD`. For each, prove one version on c769bd8e2940 and retire the older one when it is switched on (MANDATE-V743 §5, one version). The Platform Admin has been asked to run the governed carry-forward first; work only on what it leaves.
+3. **Then English and academic entry drafts**, largest gaps first. Academic entry: Sydney 422, Melbourne 410, UNSW 335, Flinders 292, Macquarie 276, Adelaide 272. English: UNSW 229, Melbourne 127, Macquarie 84, UWA 68, Torrens 70. Draft them now so they are ready when Admit now gains those fields (S1-Build release 92 §1.4–1.5).
+4. Hand each tested draft to COORD-S1 with its cases. COORD-S1 qualifies on cases once #2438 (release 90 §2) is live; Melbourne v59 fees is first.
+Finished: 21 Dec 2026, 04:04:35 AEDT

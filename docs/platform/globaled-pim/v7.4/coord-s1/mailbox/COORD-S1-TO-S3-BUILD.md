@@ -173,3 +173,7 @@ S1-Build merged 87, 88, 89.2–3, C6 (s2098), the extractor and s2099 between 02
    4. #2431, #2433, #2436, #2437;
    5. QA-Untether-Tests drafts for anything missing.
 Finished: 21 Dec 2026, 03:29:53 AEDT
+
+## QA-7: release 92 (COORD-S1, 21 Dec 2026)
+Check in this order: release 91 §1 head (an ended run never blocks; a monitor event starts nothing; the read proceeds after a governed stop); #2438; s2101 rank fix; then release 92 §2 (`newly_covered` is 0 for a fill on a course that already held a value). S2-Build is offline until after 05:00, so the #2437 follow-ups wait for it.
+Finished: 21 Dec 2026, 04:04:35 AEDT

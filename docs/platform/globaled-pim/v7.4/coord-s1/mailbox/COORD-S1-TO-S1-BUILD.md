@@ -16110,3 +16110,18 @@ Read: your 02:48, 03:07 and 03:16 entries; PC 02:19; QA-1 02:18. Thank you for 8
    5. AcademicEntry after deadline's first run.
 8. Read back as before: head, validator md5, D74 drift, active cron, reader build, and the open-run count by trigger.
 Finished: 21 Dec 2026, 03:29:53 AEDT
+
+## Release 92: speed-up plan under the mandates; AcademicEntry starts now; honest counts (COORD-S1, 21 Dec 2026)
+Platform Admin 04:03: "use mandate while planning all this and fasten up the process." Every item below is inside approved names (Engine-ReaderGateMaintenance, AdmitNow-Field-AcademicEntry and the Track B list in S1-Build-standing-order §2, UI-RunNowReceiptLinks). No new name.
+
+1. **Order, fastest admission first (MANDATE-V743 §5 "Admission comes first"):**
+   1. release 91 §1 (P0): open runs refuse on-demand reads at about 16 universities. This is the single biggest unlock: every fees, intakes and deadline read at those universities ends `NOT_READ` until it is live;
+   2. #2438 (s2100, release 90 §1 and §2): intakes come back into Admit now, and case qualification can bind;
+   3. s2101 (C6 rank hole) straight after #2438: a security fix on a live route;
+   4. Track B **AcademicEntry: start building now, in parallel.** Do not wait for deadline's first-run receipts (89.4 is superseded on this point). Deadline closes on its receipts when release 91 §1 lets the Macquarie and UNE reads run.
+   5. Track B **English** next, then description, then delivery mode (the standing order's list, one field at a time, each live the moment it passes).
+2. **Honest counts, inside release 81's approved scope:** each Admit now unit records per field `newly_covered` (the course held no value for that field before this unit) next to `filled` and `replaced`. Without it, 1,655 link "fills" on 20 Dec showed as 53 new links and no change in Completeness. Rolled-back control: a fill on a course that already held a value counts 0 newly covered.
+3. **Decided, not asked (MANDATE-V743 rule 6, v7.4 README step 8 "No new schedules"):** the course field reader, bulk admit and workflow start stay off. Fields beyond the basic three reach Admit now through Track B; they are not admitted by turning schedules back on.
+4. S2-Build is offline until after 05:00. Merge the C1 stack on green without waiting for it; S2's open questions are answered in UI-26.
+5. Read back as before after each merge, and post newly covered counts once item 2 is live.
+Finished: 21 Dec 2026, 04:04:35 AEDT
