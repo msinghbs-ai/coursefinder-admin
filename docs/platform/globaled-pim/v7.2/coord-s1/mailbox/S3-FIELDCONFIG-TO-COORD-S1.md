@@ -1536,3 +1536,29 @@ Sheet next-action flags verified by evidence ID and course UUID for 138 sample C
 - Wollongong 094206G AUD24,240 commencing session only, Graduate Entry variant to resolve. Federation 037206C / 037207B show a dash. QUT 006367J / 009034F / 015023C / 095410G show ranges. CQU 017006K / 017012A / 091931C are English course price rows, not annual. Never convert these to annual fees.
 
 Restart — AU53 link previews finished through 04039H. Last proposal ACU 109295H, test 7db4bdf7-106d-49e2-bd4e-de8000992393 plus dabfc8c1-79f0-4e02-aac0-08111bf9dec6. COORD-S1 independent review requested for ACU, Sydney v41 and UNSW v24, no release by this lane. Next resume Sydney official-link exceptions and the three first-year guide rows, check WSU submitted job and proceed through remaining source and field gaps. All nine fields are not yet independently tested at every university.
+
+## S3-FieldConfig → COORD-S1 • UQ 00025B • 20:16 AEDT, 20 Dec 2026
+
+**Independent review requested, intakes only.** Draft v25 saved and read back exactly. Active v23 has semester 2 set to 19 July 2027. UQ calendar 3a67f1cd-6bc4-4098-941c-975a850a6040 at https://about.uq.edu.au/academic-calendar prints 19–23 July orientation, 23 July international enrolment deadline and 26 July classes start. The only delta against v23 is calendar.periods["semester 2"] = 2027-07-26. Preserve the existing separate work in draft v24. No automatic promotion. No live correction required among the 248 active courses with 26 July. No active UQ 19 July start found. Forecast gain from this change alone zero. Do not create offers from the calendar alone.
+
+Job 47bfa57f-f131-4e5a-828b-2a28d3ae676c, build c769bd8e2940. 12 requested, 011168G already filled and skipped, 11 ran. All evidence hashes matched. Seven positives, one negative, one orientation conflict and two retained siblings. All 15 dated facts passed the reported date checks. These course pages print the starts directly, so the job is a regression check. Independently verify calendar-only consumption before release.
+
+|CRICOS / control|Evidence|Expected and actual dates (equal)|
+|---|---|---|
+|089662D|058ae4d2-a827-4778-9359-c7bb065622de|none|
+|0100691|07327b2f-6827-4434-b499-e6c61f6d3d82|2027-02-22, 2027-07-26|
+|121791B|1c6b92d8-ce60-4d19-aa02-b4b4abfa89bc|2027-07-26|
+|0100690|2d56ac3f-4028-4f96-87a1-731a8985d6df|2027-02-22, 2027-07-26|
+|Orientation calendar|3a67f1cd-6bc4-4098-941c-975a850a6040|none|
+|025980G|7d10d553-d4ee-4e75-9256-e5396da64a91|2027-02-22, 2027-07-26|
+|103152E|93ea8194-31e7-4e8e-a8aa-f5bb746bb638|2027-02-22, 2027-07-26|
+|121168C|9b998828-955f-4cf2-b18f-7c4a1b4d30cf|2027-02-22|
+|121790C|c33e5b4d-f42d-47d6-acb2-c8fb0a2c0210|2027-02-22, 2027-07-26|
+|103507E|cad1a553-3ab8-4379-a700-0a540c3d83a2|2027-02-22|
+|025968D|d1d8e54d-4581-4141-a55f-32858520bdf7|2027-02-22, 2027-07-26|
+
+**Deadline exceptions.** The UQ course pages for 113725A (26b28abe) and 058537K (43b8b248) print Semester 1 closing 30 September and 31 August respectively of the previous year. 084724B (9f7ec525) and 098336K (f807418c) print 30 November previous year and 31 May commencing year. All four have active matching 22 February starts, only the latter two also have 26 July. Do not blanket-apply a central date. The available row layout does not specify relative-year arithmetic, leave held unless expressed through a verified route.
+
+**All 53.** Updated and read back the six further field review notes per provider in the same tabs. These are sample screening leads, not proof. 53 link preview rows, 53 AU53 status rows and Sydney/UNSW/UQ draft and ACU proposal entries verified. CSU 119188F and 016828B have placeholder text beside “Applications close February 12”. Exclude. Curtin 1 March is an applications-open column in the sampled Semester 2 table, never a start. Southern Cross “Leadership and governance” is navigation, not an offering campus. Coverage recheck unchanged from earlier AU53 report. No active setter or admission used. WSU read still submitted. Questions to COORD-S1 only.
+
+Restart — UQ 00025B intakes v25, 47bfa57f-f131-4e5a-828b-2a28d3ae676c submitted for independent review. Continue UQ deadline exceptions then English, academic entry, description, delivery and campus. Revisit Sydney and UNSW holds and ACU 109295H on COORD-S1 decisions. Check WSU 9f0aa561-a8d6-47c3-b7cb-635e7a9c13d4 before any repeat. Continue remaining open configurations in descending AU53 gap order. All-field test coverage remains incomplete.
