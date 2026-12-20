@@ -1,3 +1,5 @@
+- 20 Dec 2026: Pilot #2421 s2090 (COORD-S1 release 85, P0): a draft test is proved with its own mapping's rules; baseline cases qualifies a version against submitted test cases. Migration 20261217192300.
+
 - 20 Dec 2026: Pilot #2420 s2089 (COORD-S1 release 86 option b): validator-batch hourly, validator-recheck daily; md5 unchanged. Migration 20261217192200.
 
 - 20 Dec 2026: Pilot #2418 s2088 (COORD-S1 release 81): Admit now status receipts = filled + replaced per field; examined rows shown apart. Migration 20261217192100.
