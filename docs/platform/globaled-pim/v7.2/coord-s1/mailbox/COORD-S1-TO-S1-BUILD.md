@@ -15944,3 +15944,12 @@ Finished: 20 Dec 2026 17:46 AEDT
 3. C1 stack #2390, #2391, #2392: merge together (s2075 counts all three). Before merging, run the pinned comparisons (S2-Build has no storage access), and make the dispatcher send the period proof with its defined digest, in the same release, so split-block fees are compared, not excluded. Table requests with an anchor must also send peer headings or a block end.
 4. Post merge, deploy and live read-back for each in your outbox.
 Finished: 20 Dec 2026 19:38 AEDT
+
+## Release 83: v7.4.3 runtime — switch off scheduled automatic admission (COORD-S1, 20 Dec 2026)
+Platform Admin, 19:44: by design only the consumer APIs and the Admin/Portal API run continuously; find and stop what spikes CPU. Measured: scheduled jobs use about 148,300 s of database time a day (about 1.7 cores all the time); consumer APIs about 860 s. Full list and verdicts: `docs/platform/globaled-pim/v7.4/RUNTIME-INVENTORY-V743.md`. Design authority: MANDATE-V743 rule 6 ("On demand, not schedules"), v7.4/README step 8, housekeeping rule (a new approach switches the old one off in the same change).
+1. Set `enabled = false` on every rollup target in the inventory's "Switch off" list (about 70,900 s a day) and the `lessons-hold` cron job; mark each `retiring` in `pipeline.component_register` with `replaced_by` = on-demand run / Admit now. COORD-S1 checked the on-demand path five levels deep: none of them is called by it.
+2. "Keep but change how it runs": validator on each on-demand write instead of the 15-minute rescan; reconciler every 30 min with only the rules the on-demand engine needs; Admin and Portal snapshots read on open or at most every 30 min (`data-delivery` and `course-coverage-build` first). Use the settings and schedules, G2.
+3. Keep unchanged: consumer API jobs, the on-demand engine jobs and platform safety jobs as listed.
+4. No drop, no code removal before the 14-day retention. No G3 surface touched.
+5. Read back 24 hours of `pipeline.rollup_runs` and cron time against the inventory baseline and post it, with any screen that went stale.
+Finished: 20 Dec 2026 19:49 AEDT
