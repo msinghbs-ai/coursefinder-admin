@@ -1,3 +1,5 @@
+- 20 Dec 2026 AEDT · Pilot #2402 s2080 Engine-OnDemandRunAPI: ondemand-run edge function (key per lane, ondemand v1), security.ondemand_api_v1 run/preview/status through the Run now server functions, lane keys to Supabase Vault (security.ondemand_api_key_issue_v1), GitHub request route (admin #3993). Pending: PASTE-S2080-ONDEMAND-KEY-PLATFORM.sql, then the UniAdmit key. Migration head 20261217191100.
+
 - 20 Dec 2026 AEDT · Pilot #2396 UI-OnDemandRunNow screen: Run now card on Admission › Data delivery and the Universities row action; rank 4 stored-only steps, no reason; per-field result live (by_university) and settled (result.universities); UI-MAP regenerated; guard s2079.
 
 - 20 Dec 2026 AEDT · Pilot #2401 s2078 on-demand per-field result: security.ondemand_run_fields_v1; settled result.universities[].fields and live by_university (admitted, unchanged, failed, held_by_reason, receipts) in the S2-Build #3972 shape. Migration head 20261217191000.
