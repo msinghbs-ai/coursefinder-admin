@@ -581,3 +581,17 @@ STARTED 21 Dec 2026, 9:45:55 am AEDT · continuation · Deakin shared page-view 
 Sheet row12 notes and field index H12/H26/H36/H37/H44 updated and read back; 0 new data gain; previous gap counts preserved.
 
 STARTED 21 Dec 2026, 9:48:18 am AEDT · continuation · Curtin, Murdoch, Canberra, ACAP, UniSC and Swinburne current direct reader canary screen, not gap re-read.
+
+## 21 Dec 2026, 9:51:15 am AEDT · Swinburne English — 8/8 current raw proof, v29 saved but schema HOLD (not qualification-ready)
+- Initial test 9d3c55eb-7655-4fc2-a0c6-7400a0ed8300: 0100754 7/all7 correct extracted but overall/minimum proof flags false. Preserved default proof patterns and appended exact named IELTS overall-band-of and no-individual-band-below forms (including explicit trailing .0). Revised raw job 5cb8d038-15e3-492a-86cd-ad9dd5731bec current c769bd8e2940 returned all six positives portable with all required checks and two explicit empty. Raw test has no canonical effect. Signed same-byte source text confirms all six exact own course IELTS clauses; 112487G and 118260M no numeric IELTS (assessment/policy), not a general default. Existing retained values unchanged.
+- Save v29 returned check.ok=false: `page_view cannot be built: ... click needs actions`. Active v24 fees/intakes still has selector-only legacy click. Qualified v28 already carries the correction (actions click #student-toggle--international), but no pointer active. Same dependency as Monash: COORD/main lane activate independently reviewed v28 or other current shared correction first, then EN rebase and run saved-version 8-case manifest. Do not qualify v29 or self-edit shared page_view. 4 old gaps unchanged. Actual 16 container reads estimated US$0.008, zero Firecrawl/AI. No case setter, no admission.
+| CRICOS | Course UUID | Evidence UUID | Signed SHA256 | Expected / revised actual |
+|---|---|---|---|---|
+| 001742J | 2f74966b-0680-4990-88fd-b77200417ede | e1d595ef-4bb5-49de-ae6b-25b490dc92d0 | 190cb303ece8626a646a4c0145c3572b24fb02cfeb57d7f8001ad9910d0c0993 | 6.5 / all 6 |
+| 0100245 | 60d5922e-c4a1-4b8b-bd3a-ab09c1db7342 | e112f1b3-3224-45c9-a134-9f22a6585ce8 | 30785da69e9f60ba1f12ce26757efef8837dc8d8d6d724f2dc584c6eb1ad8a2a | 6.5 / all 6 |
+| 0100752 | cf0fceec-dd04-48b7-b18e-7e7246dd1244 | ff708314-0236-441f-a096-5ad979ce2fb2 | fb21de63313414567844df287689483e7ff0807f12538f506a9a186146222079 | 6 / all 6 |
+| 0100753 | fcdc3598-32db-4d51-9e10-88fc4f454271 | 5b1a6a51-4de0-4422-9470-ebfd6e507d3c | d354b46f41fd637843001189ef3f122f5eb7f54051fd636a02ec9d306326dff5 | 6.5 / all 6 |
+| 0100754 | c06401a7-f0cc-4b52-8e0d-f7ecfc1f69c6 | 4739859b-6f0b-4479-8103-9c41fbcbd189 | 3340c820eb65e23419a4641c81a2422f0bfbedf91c62b493a46ab2125a3a6f57 | 7 / all 7 |
+| 055215G | 6e324836-1abd-46d5-be9b-8997068c57d2 | 536a7cae-1c10-4839-b52e-c70645565968 | 6251a77028b64419a84b61725aa20ab74161456bb271e87e3ba7e1831d683d90 | 6.5 / all 6 |
+| 112487G | 6531c892-50be-4f3f-8dab-db4edbe5272c | 08a39631-a84d-4620-86b0-a22ae9e92053 | 2cc494ba9923f0f8308b13b358f52b98d5697183786fd440da5b96fb7a750490 | explicit null |
+| 118260M | b262e5d3-d719-47fb-82f1-c7c56379156d | 580d3a72-f339-43d0-a765-738d39ce866a | 686a94a6ebc94e33e28693485a45c0f71d71516a9629616ce25452fbef3a8d6e | explicit null |
