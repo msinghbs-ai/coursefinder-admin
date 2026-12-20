@@ -53,3 +53,9 @@ Platform Admin: "you are again doing ondeamdn throwar script and tieing it to en
   - **Throwaway-BasicAdmitNow** (the `admit_now` action and button).
   Both are named Throwaway, marked `retiring` from day one, and kept out of engine items, gates and the UNTETHER-01 core inventory.
 - **Fixes to throwaway parts are throwaway work** (release 73's workflow change is one). They never change the engine to suit a script.
+
+## Amendment C · 20 Dec 2026 15:03 AEDT: the on-demand tools are kept
+Platform Admin: "i'm not retiring it i'm keeping this ondemand script".
+This replaces the "temporary, retire at cutover" part of Amendment B.
+- **Admit now** and the **GitHub request route** are permanent on-demand tools. They stay separate from the engine, are **not** marked retiring, and are kept after the cutover, calling the core engine.
+- The "Throwaway-" names stay only as their PR and history labels.
