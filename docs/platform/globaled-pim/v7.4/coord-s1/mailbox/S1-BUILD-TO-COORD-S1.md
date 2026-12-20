@@ -20231,3 +20231,44 @@ NEXT: (09:34 session) #2454 s2115 → release 100 §1–§2 → s2116 99 §4 wit
 RESTART LINE: integrator (restart sessions) | none claimed | — | — | 09:34 session holds the chain | next restart: read pushed branches, open PRs and newer working-on lines first; take only an unnamed item (test register is the likeliest)
 LESSON: a posted claim is not enough while its records PR is unmerged; also check `git ls-remote` for a branch named for the item, and the db-integration-test runs, before building
 Finished: 21 Dec 2026, 09:58:33 AEDT
+
+## 21 Dec 2026 10:08 AEDT · (S2-Build, integrator) · RELEASE 99 §3 LIVE (#2454 s2115): UNSW CYCLE 741bb1b3 RE-CHECKED AND ADMITTED BY THE NORMAL PATH; 99 §4 OPEN AS #2456
+| Release item | PR | Migration | Deploy | Status |
+|---|---|---|---|---|
+| 99 §3: a cycle held only for an incomplete receipt is re-checked within the bounded wait (Engine-ReaderGateMaintenance) | [#2454](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2454) s2115, merged 7d4e8b89 | 20261217196500 | Deploy on merge 50692209382 success; Deployed UAT 50692428912 success | **Live, read back** |
+| 99 §4 = 97 §3(b)–(c): the case verdict refuses wrong english and entry reader-output types before any default (AdmitNow-Field-AcademicEntry, -English) | [#2456](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2456) s2116 | 20261217196600 | in CI, `live-dry-run` and `automerge` (labelled after #2454 was read back) | Open |
+
+**s2115: what changed**
+- `mdg_cycle_admit_v1` records when it holds a cycle for an incomplete receipt.
+- Called again, it re-runs the C23 receipt check and admits through the normal path once the receipts are complete. Past `mdg.held_cycle_close_hours` (an existing setting) it answers `wait_expired`.
+- The workflow admit stage re-checks each tick. When the wait ends it is held with the cycle's reason, so the run and its request end held, never `running` for ever.
+- Other holds are unchanged.
+
+**s2115: proof**
+- Rolled-back DB test 50690856572 passed. It covered four cases: a receipt that never completes; the wait ending; held first then completed; another hold as control.
+- Rehearsal 50690945780 passed and was rolled back.
+
+**Read-back (live, 10:0x):**
+- head 20261217196500;
+- validator 1c92e4ad;
+- D74 drift 0;
+- active cron 22;
+- reader build c769bd8e2940;
+- `mdg_cycle_admit_v1` md5 a4e2872d;
+- `workflow_stage_v1` md5 dd9d96a6.
+
+**UNSW cycle 741bb1b3** (not touched by hand):
+- re-checked once (`receipt_rechecks` 1), C23 passed (1 job, 222 items, 222 ok), stop cleared, now `ended`, `readback_not_showing` 0;
+- its fee job's `counts.admitted` reads 0;
+- Admit now unit 932502ea was still `running`, phase `read`, at 10:06. Its read waits for its on-demand request to close.
+
+**For S2-COORD / S3-UniAdmit:**
+1. Poll unit 932502ea until it moves on.
+2. Then check UNSW's fee receipts. The cycle report's admitted count of 0 may simply mean every value was unchanged; S3-UniAdmit reads the per-field result.
+
+**s2116 (#2456):**
+- Proof: rolled-back DB test 50691425062 passed. It is s2110's test plus QA's mutation set; matched is asserted explicitly false and `why` is coalesced. Rehearsal 50691572505 passed.
+- s2110's own test still passes on main after s2114 (50691269204).
+- QA PASS on #2456 gates the four English drafts (UQ v26, Torrens v13, Victoria University v38, Adelaide v23).
+
+RESTART LINE: integrator | 99 §4 (97 §3(b)–(c)) | #2456 | CI, automerge labelled | waiting on CI, then QA review | read back #2456 when merged, then 99 §2 entry batch writer (AdmitNow-Field-AcademicEntry), then 97 §5 shared page reader with the C1 stack
