@@ -68,7 +68,7 @@ A university's field is done only when all four hold: its reader is switched on 
 - Start from this section and `FIELD-PICTURE.sql`, not from memory or the last chat.
 - Do not add rules, layers, approvals, names or questions for anything this section answers.
 - Hand over a draft only with, for every positive, the expected value **in exactly the section B format**, and for every negative, "no candidate".
-- One university and field at a time, whole cohort, then the next in section A's order.
+- **One university until it is closed** ([`MANDATE-UNIVERSITY-COMPLETION-V743.md`](MANDATE-UNIVERSITY-COMPLETION-V743.md), Platform Admin 21 Dec 2026 10:24). Section A orders the work **inside** the claimed university; the board orders the universities. Claim, finish every field of your lane, hand over one cumulative version, write the record, post CLOSED, then claim the next.
 
 ## Step 1. Establish the university baseline and source inventory
 

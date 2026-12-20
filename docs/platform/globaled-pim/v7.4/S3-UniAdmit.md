@@ -38,9 +38,10 @@ Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/
 1. `MANDATE-V743.md`, then `MANDATE-ONDEMAND-V743.md`.
 2. This file.
 3. `RECIPE-ADMIT-NOW-FIELD-CONFIG.md`: the "Field expectations" section (first; it is what a correct write looks like), Step 4 and the Lessons section.
-4. `coord-s1/mailbox/COORD-S1-TO-S3-UNIADMIT.md`: the newest entries ("activated" lists, decisions).
-5. `coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md`: newest "AdmitNow field live" and engine fixes.
-6. Your outbox `coord-s1/mailbox/S3-UNIADMIT-TO-COORD-S1.md`: your last restart line.
+4. `MANDATE-UNIVERSITY-COMPLETION-V743.md` §7 and `coord-s1/AU53-UNIVERSITY-BOARD.md` (whole universities, activated first; append results to the university record).
+5. `coord-s1/mailbox/COORD-S1-TO-S3-UNIADMIT.md`: the newest entries ("activated" lists, decisions).
+6. `coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md`: newest "AdmitNow field live" and engine fixes.
+7. Your outbox `coord-s1/mailbox/S3-UNIADMIT-TO-COORD-S1.md`: your last restart line.
 
 After reading, check your plan against the mandates. If anything you were about to do is missing from them or disagrees with them, follow the files, not memory.
 

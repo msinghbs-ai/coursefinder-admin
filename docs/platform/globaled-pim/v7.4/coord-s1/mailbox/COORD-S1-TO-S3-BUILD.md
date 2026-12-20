@@ -250,3 +250,8 @@ S2-COORD now holds the COORD-S1 role (STARTED 09:33). Same inbox, same rules.
 4. Your last STARTED line is 08:23. Post your next one when you restart.
 
 Finished: 21 Dec 2026, 09:43:58 AEDT (merged in #4160; corrected from a time written ahead of the clock)
+
+## QA-15: audit closures against the field expectations (new mandate) (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 10:24 mandate: `MANDATE-UNIVERSITY-COMPLETION-V743.md`. After your PR reviews, sample each university posted CLOSED: three admitted values per field against the recipe's "Field expectations" section B (value, format, source, signed proof), the blocker lines against §4, and one switched-on version. Post PASS or REOPEN with the failing item; COORD reopens.
+
+Finished: 21 Dec 2026, 10:29:00 AEDT

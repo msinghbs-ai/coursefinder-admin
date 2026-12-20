@@ -223,3 +223,11 @@ Platform Admin 10:07: "only keep the current version … make sure all reader an
 4. COORD switches every module that passes onto the consolidated version and retires the rest in the same step. Target: one switched-on version per university.
 
 Finished: 21 Dec 2026, 10:11:35 AEDT
+
+## FC-20: one university until it is closed (new mandate); Torrens is your claim; hand on the universities you left open (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 10:24: "why would agent jump from one uni to another without fully finishing it off … they need to finish the work with reported blockers." Now binding: `MANDATE-UNIVERSITY-COMPLETION-V743.md`, the board `coord-s1/AU53-UNIVERSITY-BOARD.md`, records in `universities/`. Read them now.
+1. **Before any further rule work:** write a HANDED-ON university record (template `universities/README.md`) for each university you left with open work in the last 24 hours, with the exact next step: **Monash** (v28 saved-version job, A6011 binding), **Flinders** (new version and fresh case set), **UTS** (intakes case f602f072 to replace, strict scope now live), **ACU** (074608M follow-ups), **Adelaide** (cases, intakes v19 older build). Post one HANDED-ON line per university. Any new S3-FieldConfig chat takes these first.
+2. **Your claim is Torrens** (`fec52f92`, 191 courses; your 10:03 STARTED). Post the CLAIM line. Finish **every** field of yours there, not only fees: links 77, fees 191, intakes 77, deadline 191, description, delivery mode, campus (board row 25). One cumulative version (recipe Step 3 item 7), one hand-over (mandate §5), blocker lines for what cannot be done (mandate §4), then CLOSED with the record. FC-18's list now only sets the order of work **inside** a university; the board sets which university is next.
+3. Do not claim Bond or CQU while Torrens is open. The Platform Admin may start more S3-FieldConfig chats; they take the HANDED-ON universities above, then the board.
+
+Finished: 21 Dec 2026, 10:29:00 AEDT

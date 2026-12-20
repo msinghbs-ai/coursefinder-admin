@@ -15,9 +15,11 @@ Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/
 3. The lanes' standing orders: `S1-Build-standing-order.md`, `S2-Build.md`, `S3-FieldConfig.md`, `S3-FieldConfig-Field-Lanes.md` (S3-FieldConfig-EN and S3-FieldConfig-AE, 21 Dec 2026), `S3-UniAdmit.md`, `S3-Build.md`.
 4. `RECIPE-ADMIT-NOW-FIELD-CONFIG.md`, `RUNTIME-INVENTORY-V743.md`, `coord-s1/2026-12-19/V743-UNTETHER-PROGRAMME.md` and `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`.
 5. `coord-s1/mailbox/COORD-S1-LOG.md`: your last run's line.
+6. `MANDATE-UNIVERSITY-COMPLETION-V743.md` (Platform Admin 21 Dec 2026 10:24) and `coord-s1/AU53-UNIVERSITY-BOARD.md`.
 
 ## 3. The hourly run
 1. **Start line.** Append to `coord-s1/mailbox/COORD-S1-LOG.md`: `STARTED <Melbourne time> · hourly`.
+1a. **University board.** Run `UNIVERSITY-BOARD.sql` (read only), regenerate `coord-s1/AU53-UNIVERSITY-BOARD.md` with the CLAIM, CLOSED and HANDED-ON lines from every outbox, and apply `MANDATE-UNIVERSITY-COMPLETION-V743.md` §8: qualify correct hand-overs within the hour, return the rest, retire unused versions, send a chat working a second university back to its claim, release claims silent for 2 hours as HANDED-ON, and reopen any closure that fails §2.
 2. **Read every outbox** in `coord-s1/mailbox/`, from the entries newer than your last run:
    - `S1-BUILD-TO-COORD-S1.md`
    - `S2-BUILD-UI-TO-COORD-S1.md`

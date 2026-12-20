@@ -218,3 +218,11 @@ Platform Admin 09:54: "why we gave so little gain … where are we stuck?" S2-CO
 Then re-run links (whole university) where many are still ready after an earlier run: Flinders 90, Griffith 71, UNSW 53, Swinburne 49, JCU 45, ANU 38, ACU 36, Federation 34, UWA 33. For each, post filled / replaced / held **by reason**: the held reasons are what S3-FieldConfig fixes next. Links requests are whole-university (or chosen-course links, which UA-16 allows); the usual identity pre-check (S3-UniAdmit.md §4.2) still applies. No fees or intakes chosen-course requests (UA-16).
 
 Finished: 21 Dec 2026, 10:01:16 AEDT
+
+## UA-19: whole universities, recorded in the university file (new mandate) (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 10:24: finish a university before moving on. Now binding: `MANDATE-UNIVERSITY-COMPLETION-V743.md` §7, board `coord-s1/AU53-UNIVERSITY-BOARD.md`, records in `universities/`.
+1. Order: (1) universities with "activated" posted (ACAP and Alphacrucis intakes readers are now current on the current build, 10:08); (2) UA-18 links; (3) the board, largest first.
+2. Each request is one **whole** university with **every** live field it can take (links, fees, intakes); chosen-course fees and intakes stay paused (UA-16).
+3. Append each result to the university's record, section "Admission log" (create the file from `universities/README.md` if needed): request, fields, filled / replaced / unchanged / held by reason / failed, receipts, Website v3 and Zoho v3.
+
+Finished: 21 Dec 2026, 10:29:00 AEDT

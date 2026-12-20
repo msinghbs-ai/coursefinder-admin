@@ -30,7 +30,7 @@ Today only one university has a switched-on English reader and none has an acade
 ## 4. Working beside the other lanes
 1. **Your module only.** Base each draft on the active version of your own module (`english` or `academic_entry`). Change only your module's keys. Never activate, qualify, retire or edit another module's version.
 2. **Retiring.** When your new version is switched on, list for retirement only older versions that no module still uses as active. A version another module still points to stays.
-3. **Same university, same hour.** Before starting a university, read the latest `STARTED` lines of the other two S3-FieldConfig outboxes. If another lane is on that university, take your next one and come back.
+3. **One university until it is closed (replaces "same university, same hour", Platform Admin 21 Dec 2026 10:24).** Claim a university from `coord-s1/AU53-UNIVERSITY-BOARD.md`, work every field of your lane there, hand over one cumulative version and close it with its record, under [`MANDATE-UNIVERSITY-COMPLETION-V743.md`](MANDATE-UNIVERSITY-COMPLETION-V743.md). Another lane on the same university is not a reason to leave: change only your own modules and rebase on the switched-on versions before hand-over.
 4. **Reader rule keys** (`pipeline.reader_rules`) are changed only through a C6 draft that COORD-S1 reviews. A case no key can express is one line to COORD-S1 (RULE 0 §4); the value stays unwritten.
 5. **Admission.** Admit now does not carry your field yet. S1-Build is adding academic entry now and English next (release 92). Prove and hand over your drafts now; COORD-S1 qualifies them on their cases, and S3-UniAdmit admits as soon as the field is in Admit now. Do not wait for it.
 6. **Field rules** (`FIELD-CONFIGURATION.md`):
