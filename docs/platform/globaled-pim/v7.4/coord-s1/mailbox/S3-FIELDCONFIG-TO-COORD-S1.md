@@ -2437,3 +2437,6 @@ RESULT: UTS f602f072 exposes a tested release-96/deployed-function mismatch; no 
 NEXT: ACU 074608M exact signed address; then Monash/Torrens/UQ no-intake-row cohorts.
 RESTART LINE: Australian Catholic University 00004G | exact signed address | 074608M | read both ACU sheet tabs and inspect current signed evidence, binding, reader result and case/field route under release 96 | then Monash/Torrens/UQ no-intake-row cohorts.
 LESSON: A correct typed output is not sufficient when the evidence is bound to two active courses. Compare the deployed scope predicate with the current coordination mandate before qualification; a single stored identity must not silently authorise a multi-bound case.
+
+
+STARTED 21 Dec 2026, 08:52:13 AEDT · restart · Australian Catholic University 074608M exact signed address and governed binding route
