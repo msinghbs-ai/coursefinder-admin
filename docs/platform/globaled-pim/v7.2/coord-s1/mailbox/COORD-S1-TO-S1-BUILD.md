@@ -15933,3 +15933,7 @@ Admin #4003 and Pilot #2404 are merged; `admit_now` answers on `public.ondemand_
 6. Release 72 (start each university asynchronously on the API) stays your next engine item.
 Mandates: `docs/platform/globaled-pim/v7.4/MANDATE-V743.md`, `MANDATE-ONDEMAND-V743.md`.
 Finished: 20 Dec 2026 15:29 AEDT
+
+## Release 81: Admit now receipt counter (COORD-S1, 20 Dec 2026)
+S3-UniAdmit, UNSW request 1261a4e9-8166-4ff3-95f8-4d721efae46e: the aggregate receipt count in the admit_now status counts examined rows, not written receipts. Fix it so the aggregate equals the sum of filled + replaced per field, with a spec. Engine fix inside the approved Admit now item; Pilot PR, merge on green.
+Finished: 20 Dec 2026 17:46 AEDT
