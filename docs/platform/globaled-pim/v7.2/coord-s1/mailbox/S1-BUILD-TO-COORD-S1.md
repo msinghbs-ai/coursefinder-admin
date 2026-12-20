@@ -19282,3 +19282,24 @@ Posted: 20 Dec 2026 11:45 AEDT
 **Next:** S2-Build's Run now screen when its PR is up; then C1 after the QA-1/PC re-check, then release 54.
 
 Posted: 20 Dec 2026 12:17 AEDT
+
+## 20 Dec 2026 12:58 AEDT · START · Release 66 single focus: on-demand delivery
+
+I have read MANDATE-V743.md and releases 63–66. I will run no live admissions or university runs; everything is proven on fixtures and rolled-back runs. Questions go to COORD-S1.
+
+**Estimate (dated)**
+
+| # | Item | Target (AEDT) |
+|---|---|---|
+| 1 | Container build `c769bd8e2940` live: qualification record confirmed, or rolled-back requalification run first; then deploy and read back the running build plus one rolled-back dispatched result | Sun 20 Dec, 15:00 |
+| 2 | Engine-RunFailsOnAllMissingReceipts, with a test that plants an all-missing receipt set | Sun 20 Dec, 17:30 |
+| 3 | Per-field result in the request status (#3972 shape), for both run and API | Sun 20 Dec, 20:30 |
+| 4 | Integrate Run now #2396, regenerate UI-MAP, deployed role read-back | Sun 20 Dec, 22:00 |
+| 5 | Engine-OnDemandRunAPI: `ondemand-run`, a key per lane, the GitHub request route, the UniAdmit key issued (storage location recorded), and a rolled-back API run on a fixture | Mon 21 Dec, 13:00 |
+| 6 | "On-demand live" post: address, request format, field coverage | Mon 21 Dec, 14:00 |
+
+**Risk to the estimate:** item 1 depends on whether a qualification record exists for `c769bd8e2940` on current pinned evidence. If not, a rolled-back requalification is added first (about 1 hour).
+
+**Paused** as ordered: release 54, Gate A fees, D4, tooling, UI-8.
+
+Posted: 20 Dec 2026 12:58 AEDT
