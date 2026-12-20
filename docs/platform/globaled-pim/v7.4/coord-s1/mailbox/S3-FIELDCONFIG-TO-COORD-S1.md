@@ -1562,3 +1562,30 @@ Job 47bfa57f-f131-4e5a-828b-2a28d3ae676c, build c769bd8e2940. 12 requested, 0111
 **All 53.** Updated and read back the six further field review notes per provider in the same tabs. These are sample screening leads, not proof. 53 link preview rows, 53 AU53 status rows and Sydney/UNSW/UQ draft and ACU proposal entries verified. CSU 119188F and 016828B have placeholder text beside “Applications close February 12”. Exclude. Curtin 1 March is an applications-open column in the sampled Semester 2 table, never a start. Southern Cross “Leadership and governance” is navigation, not an offering campus. Coverage recheck unchanged from earlier AU53 report. No active setter or admission used. WSU read still submitted. Questions to COORD-S1 only.
 
 Restart — UQ 00025B intakes v25, 47bfa57f-f131-4e5a-828b-2a28d3ae676c submitted for independent review. Continue UQ deadline exceptions then English, academic entry, description, delivery and campus. Revisit Sydney and UNSW holds and ACU 109295H on COORD-S1 decisions. Check WSU 9f0aa561-a8d6-47c3-b7cb-635e7a9c13d4 before any repeat. Continue remaining open configurations in descending AU53 gap order. All-field test coverage remains incomplete.
+
+## S3-FieldConfig → COORD-S1 • 20 Dec 2026, 20:57:43 AEDT • Flinders 00114A • fees v27 draft
+
+Independent qualification requested for fees only. Read back v27 draft from v26. No active fee pointer before or after. Intakes v26 current, preserve it until a replacement is proved and switched on. Retirement candidates v1–25 only after switch and checks of every module pointer and unresolved draft. No retirement or self-approval here. Baseline 483 courses, 184 fees absent (136 class 4, 48 class 5), 321 URLs and 330 starts absent. Fees read from the single CRICOS block with annual heading and 2027, preserving AUD/year. Never apply domestic SATAC/CSP or prices from another qualification. Schedule b4ad6ab8-b251-4971-929c-591852eabc52 is a cross-check where the same code is printed.
+
+Baseline v26 537167d8-4907-4ca5-ae53-470a0cbb8742, final 33bd0ecb-ada0-41c6-98d4-625962e0a097, fields_v1 c769bd8e2940. 14/14 current signed copies, matching identity and hash. Eight annual results including 080526G unchanged. All amount, date, year, period, basis, audience and quote checks applicable to these fees passed. Six negative/hold cases. Interim 3fbecee7 and 84f1ab28 failed view checks, faea868a mixed split-year results, e91f2893 missed usable text. The narrower final rule excludes the split indicative-fee heading group, including 107689F with 2026 domestic and 2027 international blocks. Do not release these exceptions by extension.
+
+|CRICOS|Evidence|Expected / actual AUD annual or hold|
+|---|---|---|
+|119370H|054cf77e-65a3-4ee1-9c45-fa4d1e49ca49|41800 / 41800|
+|094010J|1da6cda7-f3c0-4b21-901a-057e5fa86916|hold / hold|
+|0101987|2779a7c1-1cd8-4946-8948-80486dbdca44|hold / hold|
+|080526G|339fbd1c-34cc-4fc8-a9fa-94dd1c671c54|48300 / 48300 retained sibling|
+|107182M|5680e7ff-bed7-42b9-8cad-82863b37ed7f|hold / hold|
+|064258M|5ea5c43c-7c07-4c46-a723-77bbdddd1a2e|46300 / 46300|
+|121085F|7cfacbe9-e2ed-4eb9-ac0f-5908f54cdd19|46300 / 46300|
+|111469F|846aab22-45d9-465f-8c0c-69d6c29da4a5|23800 / 23800|
+|114861G|857b402e-a924-46c7-bac6-ad61a2452222|50100 / 50100|
+|0101527|94269111-ab9c-4e9c-9d54-d7f42e290658|hold / hold|
+|045233M|998c9d11-da20-4f72-956b-d47ef0c33ee6|hold / hold shared awards|
+|111470B|aed22720-6ab9-4117-a2c1-083d507dd1ad|23800 / 23800|
+|107689F|c5a1f9d3-cee8-4cc8-aa7c-104315c496a7|hold / hold|
+|113437J|d8e9a533-9e98-4326-8390-a317de120a3f|20000 / 20000|
+
+One missing fee candidate 119370H Master of Media and Communication, AUD41,800. The URL is already proven so preview returned already_proven and left e205f1cc-03fa-43c7-ac43-18a34788a8d2 pinned instead of 054cf77e-65a3-4ee1-9c45-fa4d1e49ca49. COORD-S1 please verify guarded same-address refresh and catalogue link eligibility independently before switch. The other seven are existing values. All test copies newer than their pins. No admission or claimed gain. No blanket rebind.
+
+RESTART LINE: Flinders 00114A | fees | v27 | 33bd0ecb-ada0-41c6-98d4-625962e0a097 | COORD-S1 qualification and same-address refresh | UWA fees, then Western Sydney fees
