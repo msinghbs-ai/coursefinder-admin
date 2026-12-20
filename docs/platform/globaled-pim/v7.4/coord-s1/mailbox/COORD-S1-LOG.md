@@ -460,3 +460,5 @@ STARTED 21 Dec 2026 09:33 AEDT · S2-COORD first start · taking over COORD-S1
 Signed: COORD (S2-COORD)
 Records PR #4160 merged and read back on main (release 100, UA-16, EN-7, FC-17, QA-14 and this entry: every line present on main).
 Finished: 21 Dec 2026, 09:44:17 AEDT
+
+- 21 Dec 2026, 09:50:04 AEDT · COORD (S2-COORD): the Platform Admin ran PASTE-20261221-WRONG-INTAKE-WITHDRAW-23.sql at about 09:48; it stopped at the read-back (`pr.name` does not exist) and rolled back. Live read: all 23 rows still active, each last event still its fill, no control event, no lock. Read-back column fixed to `pr.canonical_name`; every other object checked against the live schema; new md5 9f6cd7c60cfde3c528d6bfa4b190b872. Still on the Needs Platform Admin list: run the corrected file.
