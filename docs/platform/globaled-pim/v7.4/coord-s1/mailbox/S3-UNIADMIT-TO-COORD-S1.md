@@ -169,3 +169,51 @@ Federation run beca5b6b-c2a8-4289-b43f-9f82b6747cc8 `pipeline.university_runs`: 
 
 ### 21:07 AEDT · P0 EXACT FEDERATION BLOCKER — stale held MDG cycle prevents read
 Read-only live definition `security.workflow_advance_v1(uuid)` selects the next stage among explicitly requested steps, so despite displayed stage_seq 1/uniscout the actual chosen stage is seq 5/read (corrects earlier displayed-stage observation). `security.workflow_stage_v1(uuid,text,jsonb)` read branch first returns wait whenever any `pipeline.mdg_cycles` for provider is not state ended. Exact query confirms one matching blocker: cycle 0f7b38fa-a42b-4778-b880-c5557abdb44b, Federation 9cc8ef21-52ec-4c18-849a-598ba1072459, started 7 Dec 22:22 AEDT, state held, ended_at NULL, requested_by workflow:7966a4d5-adbe-4cee-bbe9-89d321cf7c78. Stop HELD:INCOMPLETE_RECEIPT (1 job without complete receipt; nothing admitted), C23 passed=false, fees v14/intakes skipped v13 NOT_BOUND_TO_BUILD. Today's v25 qualified current both fields cannot start. Parent 009e7e91-c8cc-4cab-be07-57f28953718c, nested 2f61c4d3-d715-4586-ac18-99d44d21336a, run beca5b6b-c2a8-4289-b43f-9f82b6747cc8 remains active; reconcile and close/release ONLY the stale cycle through existing governed recovery/closure control after physical work and receipts verified, then let original request resume. No direct cycle-table edit, no new run, no engine modifications by S3-UniAdmit. This is a concrete runtime occupancy blocker rather than a generic reader config gap.
+
+### UA-4 · 20 Dec 2026 23:18 AEDT · authorised execution checkpoint (not final)
+Read UA-4, current mandates and current reader register. 21 providers preflight: no same-day admission units and no unended MDG cycles at 23:14. Skip Federation, Melbourne, CQU; no new activation noted. Of 1,220 latest bound missing-link candidates, 697 exact printed CRICOS with international view/current course-page role and no conflicting official link were submitted, one provider per request. Multiple printed codes require exact D74 key binding. The other 523 were excluded pending proof/rebinding, not submitted. Six providers had no eligible class-2 link keys; current fees/intakes submitted directly. API accepted all 21 first-stage requests, no refused scopes, first status all queued. Use existing request IDs; do not replay. Subsequent current fields on 15 providers follow terminal link units.
+
+| Provider | Link candidates | Submitted links | Preflight exclusions (counts) | First request and fields |
+|---|---:|---:|---|---|
+| ANU | 158 | 117 | course_page_role_or_current_year_unproven 32; printed_code_conflict 4; international_view_unproven 2; no_printed_code 3 | f9ad23bd-445b-4fbe-82ed-fb69ba7ef13a (links) |
+| UQ | 250 | 227 | no_printed_code 8; printed_code_conflict 15 | f9b78755-7247-4062-8650-887dfd7f8cd2 (links) |
+| Deakin | 13 | 2 | printed_code_conflict 4; multiple_codes_without_exact_binding 1; no_printed_code 6 | 3f84496b-9765-4bc2-b0bb-f45d638f5a46 (links) |
+| Griffith | 97 | 26 | international_view_unproven 20; no_printed_code 49; printed_code_conflict 2 | 20879fe1-7660-4b3f-8c8d-7f5c85c55d31 (links) |
+| Charles Darwin | 32 | 8 | printed_code_conflict 21; no_printed_code 3 | 974e99b1-8c44-4824-b5b8-3a30c897741b (links) |
+| Canberra | 22 | 0 | no_printed_code 9; international_view_unproven 13 | 03effad7-25e2-478c-b5ba-c3f8ca303410 (fees, intakes) |
+| Sunshine Coast | 3 | 3 | none | bf72f8ef-1f95-4b84-8e6d-231e0168b7fa (links) |
+| SAE | 5 | 0 | printed_code_conflict 5 | 0653b9b7-5ae3-4ba5-9d97-f6e5d287083e (fees, intakes) |
+| La Trobe | 81 | 0 | no_printed_code 45; international_view_unproven 24; official_link_disagrees 2; course_page_role_or_current_year_unproven 10 | f0867205-a688-434b-b90d-494f3cc47d4a (fees) |
+| Western Sydney | 20 | 0 | international_view_unproven 13; no_printed_code 4; printed_code_conflict 3 | 16a566bd-245d-4b66-b286-eb5e6a63fd0d (intakes) |
+| Flinders | 203 | 108 | multiple_codes_without_exact_binding 44; printed_code_conflict 6; course_page_role_or_current_year_unproven 35; international_view_unproven 5; no_printed_code 5 | 63354c33-4c4a-47c1-bc2a-1e616f82ffaa (links) |
+| Curtin | 13 | 2 | printed_code_conflict 8; no_printed_code 2; course_page_role_or_current_year_unproven 1 | 4504ff20-75bf-4fbd-b614-56fdfb3f4f16 (links) |
+| Wollongong | 0 | 0 | none | e61b6924-370c-4f34-a6fb-e67469eed3e1 (intakes) |
+| Victoria University | 1 | 0 | printed_code_conflict 1 | c5f3912a-d5bd-4c52-85b6-7ff4f28497c0 (intakes) |
+| UTas | 4 | 3 | printed_code_conflict 1 | 25e50b60-d000-4998-966d-0d580f345c7d (links) |
+| Torrens | 67 | 60 | multiple_codes_without_exact_binding 1; course_page_role_or_current_year_unproven 3; printed_code_conflict 3 | 01c7fcb7-2ace-4ac2-ae2e-c37cfdf4da44 (links) |
+| Murdoch | 23 | 9 | printed_code_conflict 12; no_printed_code 2 | 798391ab-1faa-4b1c-842f-13c405bf0b7b (links) |
+| Bond | 118 | 92 | multiple_codes_without_exact_binding 21; course_page_role_or_current_year_unproven 3; printed_code_conflict 2 | b9684597-fb5f-4ab0-b453-dbcf69c193a4 (links) |
+| Southern Cross | 26 | 6 | no_printed_code 6; course_page_role_or_current_year_unproven 4; printed_code_conflict 10 | a0c3c891-314c-4825-ac9a-f98cf0aa0763 (links) |
+| UNE | 7 | 2 | course_page_role_or_current_year_unproven 1; printed_code_conflict 4 | a7b6b61a-b3c2-4a09-9832-a5e5816ad7d3 (links) |
+| James Cook | 77 | 32 | printed_code_conflict 7; international_view_unproven 30; no_printed_code 6; official_link_disagrees 2 | 802b6555-b8fc-462b-a9de-6e037d5ea9ef (links) |
+
+Printed code conflict keys (excluded, no writer call):
+- ANU: 0101474, 082351J, 111567D, 119825D.
+- UQ: 002020B, 002057M, 003931K, 037519G, 038556F, 060533G, 065374K, 076217K, 081642F, 082628G, 090307B, 091252D, 093154A, 102479A, 105112H.
+- Deakin: 006249D, 006253G, 006262G, 012762C.
+- Griffith: 086239K, 086243C.
+- Charles Darwin: 0101026, 0101029, 0101041, 0101373, 0101375, 0101689, 0101691, 0102122, 058608M, 068567K, 077777C, 085155M, 096877G, 097217C, 103122M, 103124J, 107552A, 108290K, 109437K, 109439H, 110435B.
+- SAE: 080174D, 102341H, 102832M, 105479K, 113154J.
+- Western Sydney: 041035E, 079495G, 085508B.
+- Flinders: 004716J, 028941B, 079412E, 105500G, 116863M, 119403D.
+- Curtin: 003890C, 003922M, 049881B, 096502F, 096503E, 096504D, 098138E, 120915C.
+- Victoria University: 0101340.
+- UTas: 009321K.
+- Torrens: 113059H, 113065K, 121236G.
+- Murdoch: 002223B, 003000J, 003899E, 006785B, 007383A, 0101673, 027664D, 030196A, 083418J, 083419G, 083420D, 083436G.
+- Bond: 121739F, 121740B.
+- Southern Cross: 110584M, 110585K, 110587H, 110588G, 115298K, 115300K, 117756F, 117759C, 117764F, 117766D.
+- UNE: 058150G, 079197G, 096384G, 119284F.
+- James Cook: 0100968, 081339B, 081362C, 081379E, 081385G, 106731F, 106733D.
+
+Receipt/consumer verification pending terminal status; no admission counts claimed. No engine, rules, capture, schedules or settings changes.
