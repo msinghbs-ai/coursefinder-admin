@@ -153,3 +153,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 06:57:00 AEDT · EN-19 SAE: Test conversion tables are not program admission thresholds. SAE's new Bachelor of Music CRICOS may not supply old Songwriting and Music Production scores.
 
 - 21 Dec 2026, 06:57:37 AEDT · Griffith · intakes · FC-9 listed 20 calendar holds, but persistence contains 185 day-level rows with approved evidence `c1e60715-d785-471a-9a48-3f3112ff7695` and proposal `5f1388b6-17c8-4675-ae83-f953e18f6e14`; every row is actually held for `missing_application_deadline_evidence` · treat the run count as a subset and keep application-deadline sources separate from the teaching calendar.
+
+- 21 Dec 2026, 06:58:21 AEDT · EN-20 Monash: College diplomas under other CRICOS and Malaysia medicine are not Australian registered course evidence. Psychology registration text cannot be replaced with general faculty research IELTS without exact combined-award applicability.
