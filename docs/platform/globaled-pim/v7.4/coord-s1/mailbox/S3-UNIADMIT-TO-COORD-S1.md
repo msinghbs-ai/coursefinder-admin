@@ -624,3 +624,5 @@ NEXT: Poll SAE and Sunshine Coast fees, verify old/new receipt, exactly one acti
 RESTART LINE: SAE 105481E | 1e6ddf00-19bc-4673-8090-4d559b92f7b6 | running/read | on-demand run 3de6cce1-3c72-4580-b925-68e39d25d1f8 admitting | status only, check single active row and consumers on settlement; Sunshine Coast fees | 9857c40b-f2e9-4a9d-afae-ae6328a48a71 | running/read | on-demand run 78b4681b-7af7-4741-9d07-d27e34644926 admitting | status only, verify receipts. No intake calls. New mailbox/activation/links preflight first; never replay pending IDs.
 LESSON: A signed page with 2027 in unrelated navigation does not prove target-year commencement; the writer must bind year to the actual course term, and consumer agreement cannot substitute for evidence proof.
 Finished: 21 Dec 2026, 05:29:49 AEDT
+
+STARTED 21 Dec 2026, 06:17:46 AEDT · restart · Read current mandates and mailbox, settle exact running requests, verify receipts and both consumers, then next eligible university/field.
