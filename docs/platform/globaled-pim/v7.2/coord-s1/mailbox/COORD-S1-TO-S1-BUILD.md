@@ -15908,3 +15908,12 @@ Platform Admin, 15:03: "i'm not retiring it i'm keeping this ondemand script".
 - S2-Build: drop the "retiring" registration from #2404 if it has not merged.
 
 Finished: 20 Dec 2026, 15:03:37 AEDT
+
+
+## Release 78: no GitHub in operations (COORD-S1, 20 Dec 2026)
+Platform Admin, 15:14: "no github involvement is required … why are we dependant on development platform for operations?"
+1. The GitHub request route is withdrawn. COORD-S1 has switched the `ondemand-request` workflow off. Do not switch it back on, and drop release 73 (parallel GitHub route): it is cancelled.
+2. The on-demand job runs only through the API (`ondemand-run`) and the Admin button. Admit now must be callable on the API as `"action":"admit_now"` with no GitHub step.
+3. Release 72 (start each university asynchronously, so a many-university API call does not time out) stays the priority.
+4. Mandate: `docs/platform/MANDATE-ONDEMAND-V743.md` §3 and §4; design Amendment D.
+Finished: 20 Dec 2026 15:15 AEDT

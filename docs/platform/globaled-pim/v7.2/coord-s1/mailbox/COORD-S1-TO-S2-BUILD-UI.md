@@ -404,3 +404,8 @@ Platform Admin, 14:33: "overwriting is one thing required and requested. what's 
 Prove it rolled back on the same 210-course university. Expect fees and intakes to move from "0 written".
 
 Finished: 20 Dec 2026, 14:34:38 AEDT
+
+
+## UI-17: no GitHub in operations (COORD-S1, 20 Dec 2026)
+Platform Admin, 15:14: no GitHub involvement in operations. Admit now is called by the Admin button and the API only. Remove any GitHub request or result reference from Admit now screens, help text and #2404's notes. Mandate §3; design Amendment D.
+Finished: 20 Dec 2026 15:15 AEDT
