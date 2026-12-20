@@ -191,3 +191,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:09:31 AEDT · EN-32 Australian Uni Theology: The institution's central coursework/research bands are not proof that duplicate Ministry registrations are current or eligible. Link-first for every unresolved registration.
 
 - 21 Dec 2026, 07:09:54 AEDT · EN-33 Deakin: English Language Institute placement and progression guidance must not become a fixed IELTS admission requirement for another ELICOS registration; the outbound student page is not the inbound award.
+
+- 21 Dec 2026, 07:10:16 AEDT · EN-34 Tasmania: A title-based page shared by two CRICOS registrations is a conflict control, not two positive cases. Never bypass a 403.
