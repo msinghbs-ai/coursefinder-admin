@@ -1,0 +1,20 @@
+{
+  "universities": [
+    "de6d32b0-f91b-4dd0-a3da-a542f1aba5f2",
+    "e47a940d-186f-4a17-bb22-2b794b73248c",
+    "68022bdf-43e8-44b3-ac14-e9eed9f71e83",
+    "22657140-1cb0-4fa7-91df-90518ea8b35b",
+    "e55396d2-869a-46ef-9d17-841c7eab1313",
+    "543b87b8-f0dd-4bc7-80d6-76252cfaabec",
+    "de2201a1-69ee-40ff-b6aa-0e54e535e6c0",
+    "9109fe0c-9f44-4e2d-a136-eb00dec24701",
+    "f34fae5e-b5b9-4c82-a6ca-44bf0803020e",
+    "4f86e09a-557c-4544-a0a3-3eb5dc8468a9"
+  ],
+  "steps": [
+    "read",
+    "admit",
+    "validate",
+    "publish"
+  ]
+}
