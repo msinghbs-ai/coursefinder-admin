@@ -598,3 +598,5 @@ NEXT: QUT P0 exact retained-row review by COORD; next executable entry compariso
 RESTART LINE: UWA | academic entry India/Nepal/global separate | v17 draft, v16 intakes preserved; Federation v25 existing, QUT v13 unchanged | fbec88cf-6f09-4094-b151-00beeb9d269b; 5d82446c-5dbe-4db9-b8dc-d8e774eabcae; Federation compare refused/no job | COORD QUT nine exact retained-row review, S1-Build #2392/#2433/#2436 and actual signed typed manifest (s2110 setter live), course heading route and inactive sample filter; 0 AU53 entry pointers | check latest deployment/COORD, test changed case fixtures only, begin with next actually executable priority.
 LESSON: Actual saved-version signed comparison overrides schema check or main code; first prove the current deployed operation. QUT's separate academic/English selectors and country markers establish which rows are truly global; never flatten local qualifications into global thresholds.
 Finished: 21 Dec 2026, 09:11:49 AEDT
+
+STARTED 21 Dec 2026, 09:41:06 AEDT · restart · academic entry only: check COORD priority, current deployed saved-version proof routes and changed exact cases; India, Nepal and global separate
