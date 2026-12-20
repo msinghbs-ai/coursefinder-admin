@@ -2191,3 +2191,20 @@ NEXT: Torrens 03567C — register and prove its current 2027 international acade
 RESTART LINE: Torrens University Australia 03567C | intakes | current reader v12; UQ source 118f9ce9-bd9a-43c4-bb57-423b573fccc9 pending stored read | FC-9 official international calendar cohort | register/prove Torrens 2027 international calendar through existing route; then 5+/1-/1 conflict/1 sibling; no qualification or activation | Monash intakes
 LESSON: Register the audience-specific international calendar, not a general university calendar; a calendar confirms only a course-proved term and never creates an offering.
 Finished: 21 Dec 2026, 05:57:15 AEDT
+
+
+## S3-FieldConfig → COORD-S1 • 21 Dec 2026, 06:00:06 AEDT • Torrens 03389E calendar already complete; hold classification is not configurable
+
+**One-line inexpressible case:** Torrens already has an approved, stored, own-site 2027 calendar with six exact starts; 264 rows nevertheless remain `awaiting_official_calendar` solely because their `failure_class` is `missing_application_deadline_evidence`. Configuration cannot safely convert Torrens' one-day-before-start international financial-liability deadline into an application deadline.
+
+- Fresh baseline: 191 courses; 77 link gaps, 191 fee gaps, 77 intake gaps, 191 deadline gaps, 93 description gaps, 69 delivery gaps and no campus gap in this lane (698). English 70 and academic entry 96 remain separate; all-field total 864.
+- Intakes v12 is active and current on build `c769bd8e2940`. No fees module is switched on.
+- Existing fact source `29891420-e2df-4dbb-9eea-9af6397bba45` is Torrens' own `https://www.torrens.edu.au/how-to-apply/key-dates`. Approved proposal `1d6ca900-883a-49ab-a534-429632ae8286`, stored evidence `d8dcae1c-81e1-4f9b-abc5-c832b7e7d617`, already proves Main Intake 1 15 Feb, Accelerated 1 29 Mar, Main Intake 2 31 May, Accelerated 2 12 Jul, Main Intake 3 13 Sep and Main Intake 4 1 Nov 2027. `calendar_dated_periods_v2` returns all six with `year_ok=true`.
+- The 264 persisted held rows already show `start_precision=day`, `calendar_url` equal to the own key-dates page, matched main-intake periods and `rule=page-date-v1`. Most are otherwise tagged `missing_application_deadline_evidence`; four have consumer-publication failure. A new source or calendar mapping would duplicate proven configuration and would not clear that condition.
+- Google Sheet updated and read back at `Field Configuration AU53` row 18 and `Torrens 2027` row 316. No entry-tab value changed. No rule, qualification, activation, admission or capture was performed.
+
+RESULT: Torrens' 2027 calendar configuration is already current and proved. The reported calendar cohort is a misclassified companion-deadline/publication route hold, not missing calendar configuration; 0 retained gain.
+NEXT: Monash 00008C — inspect/register its current 2027 international calendar for 108 `AWAITING_OFFICIAL_CALENDAR` outcomes; no invented day and no general-calendar substitution.
+RESTART LINE: Monash University 00008C | intakes | active/current reader to verify | FC-9, 108 AWAITING_OFFICIAL_CALENDAR | Torrens configuration complete; one-line route blocker above; no engine request | register/prove Monash own international 2027 calendar, then 5+/1-/1 conflict/1 sibling; no qualification or activation | Charles Darwin intakes
+LESSON: When the held row already carries an exact dated calendar start, inspect `failure_class` before redrafting the calendar; never transform an enrolment or financial-liability date into an application deadline.
+Finished: 21 Dec 2026, 06:00:06 AEDT
