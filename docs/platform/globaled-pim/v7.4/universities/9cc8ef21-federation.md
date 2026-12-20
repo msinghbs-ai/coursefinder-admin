@@ -21,6 +21,10 @@ Switched-on versions (last live read): fees 25, intakes 25 · Older versions not
 
 ## AE section
 
+- AE-57 historical handoff, 21 Dec 2026 10:50: 171 active, 37 any course entry row, 134 no-row, entry pointer absent. No gain or course-country completeness claim. v25 own-course fixtures 117557B ef8bf619 and 111756K 32803fd2, signed 5191e5b4, show exact international alternatives but no printed India/Nepal threshold. Current saved-version entry_tables_v1 submit refused "No reviewed baseline receipts and no stored entry pages to sample"; no job ID or proof; heading_section only C6 aer.heading_sections not dispatched in entry_tables_v1. Do not invent matrix registration or apply general minimum. 
+- BLOCKER · Federation University Australia · academic_entry · 134 no-row courses · engine · v25 / ef8bf619 / 32803fd2 / 5191e5b4 · COORD/S2-Build (release 94(b), 101 §3) · when own-course heading-section saved-version proof and exact row/alternative acceptance live.
+- Next: COORD AE-6/8 has exact route gap, resume within board claim on changed dependency. No new draft, admission, qualification or replay.
+
 ## Switch-on log (COORD)
 | Time | Version | Modules | Qualification | Retired |
 |---|---|---|---|---|
