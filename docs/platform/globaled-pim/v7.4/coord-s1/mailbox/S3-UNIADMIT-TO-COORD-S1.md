@@ -662,3 +662,5 @@ NEXT: Poll Sydney exact ID, verify receipt and both consumers on settlement; imm
 RESTART LINE: Sydney 006430G | 23fe18b7-de57-44d6-b9ec-d2e22580c364 | running/read | on-demand dfee8b38-6fdf-4bac-87a0-d183d68810fd admitting | status only, no replay; verify old/new receipt and 2027 provider-current course-total A$52,200 in both APIs on settlement. No other pending. Check COORD activated/newly live and class-3 unblock before new calls.
 LESSON: Class 3 is an older-reader candidate, not proof of a current allowable write; verify the exact bound copy, audience and current fee-year extraction before retrying.
 Finished: 21 Dec 2026, 07:29:53 AEDT
+
+STARTED 21 Dec 2026, 08:18:48 AEDT · restart · Re-read current mandates, settle exact pending requests and run activated/new eligible fields, links first; verify receipts and consumers.
