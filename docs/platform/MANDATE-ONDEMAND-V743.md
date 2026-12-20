@@ -72,6 +72,6 @@ The design is v7.4.3 (`globaled-pim/v7.4/`).
 ## 5. Rules for every chat working on this job
 - **Read this file and `MANDATE-V743.md` before acting.** Do not rely on memory or earlier chat.
 - **Do not add** new items, names, layers, approvals or questions for anything this file already answers.
-- **S1-Build** builds and fixes the mechanism only. **S2-Build** builds the throwaways and screens it is asked for. **UniAdmit** runs the job. **COORD-S1** checks results and fixes the one thing that breaks.
+- **S1-Build** builds and fixes the mechanism only. **S2-Build** builds the on-demand tools and screens it is asked for. **UniAdmit** runs the job. **COORD-S1** checks results and fixes the one thing that breaks.
 - **Before saying something works, check it live.** Before saying something is missing, look for what already exists.
 EOF
