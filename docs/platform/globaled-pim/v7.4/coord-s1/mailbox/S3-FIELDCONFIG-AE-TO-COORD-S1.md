@@ -661,3 +661,5 @@ NEXT: On actual changed reader/manifest and case QA, VU v37 first, then Sydney, 
 RESTART LINE: Victoria University | academic entry IN/NP/global | v37 unchanged | 3299ec65-9b7f-43bb-a90a-9d7beab510c3 source policy only | exact linked PDF URL/redirect equivalence; C1 #2392/#2433/#2436 and signed saved-version case route, release 99 §4/§2 | after changed dependency, VU v37 course-bound proof, COORD independent qualify + switch, UniAdmit request and consumers
 LESSON: Verified current own-site policy links do not prove the identity of a different registered PDF; confirm the actual redirect or signed bytes before companion binding, and maintain course-level alternatives.
 Finished: 21 Dec 2026, 09:55:49 AEDT
+
+STARTED 21 Dec 2026 10:47 AEDT · restart · academic entry India, Nepal and global separate; check current deployment and COORD release; VU v37 first on changed dependencies
