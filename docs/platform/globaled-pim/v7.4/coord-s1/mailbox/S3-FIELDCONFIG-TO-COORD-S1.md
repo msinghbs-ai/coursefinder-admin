@@ -1880,3 +1880,17 @@ Tested configuration handoff only. No activation, admission, capture or consumer
 RESTART LINE: UTS 00099F | fees and intakes | v32 | dfc2a8b0-d114-4352-a93a-6c20f5e58273 | COORD-S1 independent qualification and draft-aware fee proof route | CQU fees
 
 STARTED 20 Dec 2026, 23:27:55 AEDT · restart · CQU fees from the UTS v32 restart line
+
+## 20 Dec 2026, 23:37:38 AEDT — CQU 00219C fees v40
+
+Tested configuration handoff only. No activation, admission, capture or consumer write.
+
+- Fresh status: 106 active courses. Fees are not switched on; intakes remain active v34. Fresh coverage is 435 gaps: official URL 19, fees 106, intakes 30, deadline 106, English 26, academic entry 52, description 76, delivery 20, campus 0 and duration 0.
+- Stored official evidence `bc6e887b-c2ef-434d-a16a-5765b0bb9356` / SHA-256 `69b10f5462ff9ab4fa2a2eab3f4c7110aca2b14c47860087afa921583b1a4ad7` prints separate `1st term fee (A$)` and `1st year fee (A$)` columns. Stored reader output `3a812b78-08b6-41d8-bf1f-bf29ab4db863` confirms Bachelor of Nursing CL91 as 15,000 first term and 31,000 first year.
+- Draft v40 saved with mapping SHA-256 `ecfda06508f94be5c2715add8a99beefe4e225aa79cbb1c223af53baf6123129`; the mapping check passed. It changes fee period and schedule basis to `first_year`, binds only the printed first-year column, removes the stale annual formula and holds rows marked `~` or `#`.
+- Offline governed preview controls passed: five CRICOS-bound rows returned `replace_older_year`; the fake-code negative returned `unbound`; CL91 returned `identity_conflict / code_on_several_course_pages`; and the 2026 retained control returned `same`. CC42 remains held.
+- Unavailable route: the active `cqu_intl_2027_guide` registration is still `basis=annual`, `fee_period=year`, `printed_period=null`, `amount_header_quote=null`. Current-build job `db1c9165-ae2e-49b0-8c02-7f49039e32bd` failed the fee module with `no qualified fee schedule source`. Release 85 is required to prove the draft rather than the active mapping.
+- COORD-S1 action: independently set the registration to `first_year` with printed period `first_year`, set amount header `1st year fee (A$)`, then rerun draft v40 once on release 85. Do not switch on or admit before both checks pass.
+- Sheet updated and read back: Field Configuration AU53 row 35 and CQU 2027 rows 78 and 81. The dedicated CQU fees 2027 register remains the row-level source record.
+
+RESTART LINE: CQU 00219C | fees | v40 | db1c9165-ae2e-49b0-8c02-7f49039e32bd + offline preview 8 controls | COORD-S1 registration correction and release 85 draft-aware proof | Melbourne fees
