@@ -4,7 +4,7 @@ CF-247 s2080 Engine-OnDemandRunAPI. Design: `docs/platform/globaled-pim/v7.2/coo
 
 The route runs **stored-only steps** (read, admit, validate, publish, report). It reads only in the reader container, using configuration. It never fetches pages or calls AI, and nothing spends. It uses the same server functions and gates as the Run now screen.
 
-## 1. API (lanes with network access)
+## 1. API
 
 - **Address:** `POST https://fxcwkweaxjtknorudmwp.supabase.co/functions/v1/ondemand-run`
 - **Signing in:** send the lane's own key as `Authorization: Bearer <key>` or `x-api-key: <key>`.
@@ -29,6 +29,18 @@ The route runs **stored-only steps** (read, admit, validate, publish, report). I
   - `400 INVALID_JSON`, `INVALID_ACTION` or `INVALID_INPUT` (with the platform's own reason);
   - `403 FORBIDDEN`;
   - `503 SERVICE_UNAVAILABLE`.
+
+### Through the Supabase connector (S3-UniAdmit and other chats with it)
+
+The same calls, with no web request and no key value in the chat:
+
+```sql
+select public.ondemand_api_v1('ondemand-v1-uniadmit', 'run',     '{"universities":["<provider id>"]}'::jsonb);
+select public.ondemand_api_v1('ondemand-v1-uniadmit', 'preview', '{"universities":["<provider id>"]}'::jsonb);
+select public.ondemand_api_v1('ondemand-v1-uniadmit', 'status',  '{"request":"<request id>"}'::jsonb);
+```
+
+Admit now uses action `admit_now` with the body in the Admit now section, once Pilot #2404 is live.
 
 ## 2. No GitHub route
 
@@ -55,7 +67,7 @@ Admit now writes three basic fields straight away, through the existing writers 
 **Fields:** `"fields"` is optional. Without it, all three fields are written.
 
 **Calling it:**
-- **API:** `POST https://fxcwkweaxjtknorudmwp.supabase.co/functions/v1/ondemand-run` with the lane's key (`Authorization: Bearer <key>`, for UniAdmit `ondemand-v1-uniadmit`).
+- **API:** `POST https://fxcwkweaxjtknorudmwp.supabase.co/functions/v1/ondemand-run` with the lane's key (`Authorization: Bearer <key>`, for S3-UniAdmit `ondemand-v1-uniadmit`).
 
   | Action | Body |
   |---|---|
@@ -95,6 +107,6 @@ Admit now writes three basic fields straight away, through the existing writers 
 
 | Lane | Key name | Where it is kept |
 |---|---|---|
-| UniAdmit | `ondemand-v1-uniadmit` | Supabase Vault secret `ondemand_api_key_uniadmit` (never written anywhere else). Issued 20 Dec 2026 14:12 AEDT after `PASTE-S2080-ONDEMAND-KEY-PLATFORM.sql` ran; acts as the system Pipeline Operator account |
+| S3-UniAdmit (UniAdmit module) | `ondemand-v1-uniadmit` | Supabase Vault secret `ondemand_api_key_uniadmit` (never written anywhere else). Issued 20 Dec 2026 14:12 AEDT after `PASTE-S2080-ONDEMAND-KEY-PLATFORM.sql` ran; acts as the system Pipeline Operator account |
 
 A key is issued with `security.ondemand_api_key_issue_v1(lane, actor)`. Its sha-256 goes in `private.api_keys`; its value goes in Supabase Vault only.

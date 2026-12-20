@@ -15917,3 +15917,8 @@ Platform Admin, 15:14: "no github involvement is required … why are we dependa
 3. Release 72 (start each university asynchronously, so a many-university API call does not time out) stays the priority.
 4. Mandate: `docs/platform/globaled-pim/v7.4/MANDATE-ONDEMAND-V743.md` §3 and §4; design Amendment D.
 Finished: 20 Dec 2026 15:15 AEDT
+
+
+## Release 79: S3-UniAdmit name and route (COORD-S1, 20 Dec 2026)
+Platform Admin, 15:25: the chat is **S3-UniAdmit**; UniAdmit is the module. S3-UniAdmit has the built-in browser and the Supabase connector. It calls the on-demand job through `public.ondemand_api_v1('ondemand-v1-uniadmit', action, body)` or the `ondemand-run` web address. When #2404 merges, `admit_now` must answer on `public.ondemand_api_v1` as well as the web address. Use the full name S3-UniAdmit in every record.
+Finished: 20 Dec 2026 15:25 AEDT
