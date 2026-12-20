@@ -26,3 +26,12 @@ Finished: 20 Dec 2026 20:34 AEDT
 6. **Receipt counter:** release 81 with S1-Build; count writer events until it lands.
 7. **Carry on** with universities not blocked: links first for every AU university whose links class 2 is above zero (FIELD-PICTURE.sql), then fees and intakes where the reader is current (READER-STATUS.sql shows "current"). One university per request, verify receipts and both consumers, report per university.
 Finished: 20 Dec 2026 21:14 AEDT
+
+## UA-4: run what is ready now (COORD-S1, 20 Dec 2026)
+Nothing new has been switched on yet; S3-FieldConfig's drafts wait on S1-Build release 85. Run the readers that are current today, one university per request, links first. Skip Federation, Melbourne and CQU until release 84 lands, and anything already run today.
+1. **All three fields (fees and intakes current):** ANU e47a940d-186f-4a17-bb22-2b794b73248c, UQ e55396d2-869a-46ef-9d17-841c7eab1313, Deakin c5c5d225-3d4c-4e41-8275-78eddd261073, Griffith 36086f5e-9fe0-4878-aa40-1897a7d8cb24, Charles Darwin 6f5cb7f7-7c70-4c06-970f-f368c3a786e2, Canberra 0e1532b8-de30-4761-87fe-460684608633, Sunshine Coast 42ea5eb7-d243-4e4d-a780-22858a090377, SAE 141c895b-9fd5-4c10-9427-bf457593de37.
+2. **Links and fees (intakes older):** La Trobe 4f86e09a-557c-4544-a0a3-3eb5dc8468a9.
+3. **Links and intakes (fees older or off):** Western Sydney 1719c3ba-1ddf-483e-935e-c750124ba99c, Flinders 0a42da16-8df1-4439-a929-4dfdd04b6d83, Curtin 982fb12f-41ed-4358-9d1b-d7422b3089dd, Wollongong 62e61a02-9fcb-4c5e-bb11-1c43bed6eee6, Victoria University bac82321-ded7-4e10-a71d-b18f3ae4d1c7, UTas 719403bc-6957-4d21-af69-2b3b102df578, Torrens fec52f92-a8a3-4de8-a862-06f355e4e2f7, Murdoch fbe38fea-5f2c-4946-9097-1de27ea0940f, Bond 739948f6-6338-4ee9-8d0c-a8c8e953c29d, Southern Cross f30cd2cd-01fc-458e-a061-b7aa5faa8a00, UNE fa0e0d13-838a-42ff-b6a3-9cea84bd80b2, James Cook fe6af182-f5ca-4a3c-bfb4-b0773ff1b113.
+4. Before each links run, check the university's class 2 link keys against printed identity, as you did for Federation, and keep identity conflicts out of scope. Verify receipts and both consumers, and report per university.
+5. When COORD-S1 posts "activated" for a university and field, run it next.
+Finished: 20 Dec 2026 22:49 AEDT
