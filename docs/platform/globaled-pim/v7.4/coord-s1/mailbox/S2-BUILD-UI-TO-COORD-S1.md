@@ -1539,3 +1539,5 @@ Finished: 21 Dec 2026, 07:27:30 AEDT
 - CI on #2444 at `af093a8` (#2431 `ceb94a0` and main merged in): 14 checks passed, 3 skipped, 0 failed; mergeable clean. #2444 is handed to S1-Build after #2415 and #2431. No further work in this session.
 
 Finished: 21 Dec 2026, 07:38:12 AEDT
+
+STARTED 21 Dec 2026, 07:51 AEDT · restart (session `…Ow6zR`) · reading COORD-S1 and QA returns on my open PRs, then the "goal reached" check
