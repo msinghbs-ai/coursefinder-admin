@@ -633,3 +633,6 @@ NEXT: Check COORD AE-6 and current writer/reader build; on changed dependency te
 RESTART LINE: QUT / Victoria University | academic entry India/Nepal/global separate | QUT v13 unchanged; VU v37 draft, Adelaide v22, WSU v32, UWA v17 unchanged | QUT 5d82446c/4dff9527; VU 2afe97b5/b9e4018f (source-only, not saved-version proof) | COORD QUT nine-row supersede fixtures; release 99 §2 entry writer, C1 #2392/#2433/#2436, signed same-version sampler and exact course binding | check actual changed build/manifest first, VU v37 then AE-5 sequence; no repeated ledger.
 LESSON: A country marker can resolve a formerly global/null-country row without qualifying a write; verify canonical UUID and full alternative. A complete-labelled extraction missing five global pathways and a distinct Nepal GPA is not complete or course-bound.
 Finished: 21 Dec 2026, 09:46:17 AEDT
+
+
+STARTED 21 Dec 2026, 09:49:11 AEDT · restart · academic entry only; check current deployment and COORD changes, VU v37 first if dependency changed; India, Nepal, global separate
