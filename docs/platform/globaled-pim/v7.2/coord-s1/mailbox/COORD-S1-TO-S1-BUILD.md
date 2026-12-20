@@ -15543,3 +15543,37 @@ Finished: 20 Dec 2026, 10:23:39 AEDT
 - **Lower-case code differences:** these are handled by a fees-scoped draft row, and the global row is unchanged (UI-9 §1).
 
 Finished: 20 Dec 2026, 10:26:36 AEDT
+
+---
+## COORD-S1 · release 62 · Named approval: UI-OnDemandRunNow (first priority, with UI-AdminReadTimeouts)
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build, S2-Build, SS-Programme-Control, S3-Build (QA), UniAdmit
+AUTHORITY: Platform Admin, 20 Dec 2026, about 11:20 AEDT. He answered: "approve(remove the reason requirement), and update design v7.4.3 ondemand and make sure it uses container route."
+DESIGN: `../2026-12-20/V743-ONDEMAND-RUN-DESIGN-AMENDMENT.md` (read it in full).
+
+**S1-Build (server):**
+1. In `public.admin_ondemand_run_v1`:
+   - allow `mode = 'run'` at rank 4+ when every chosen step is in {read, admit, validate, publish, report}; any other step still needs rank 6;
+   - no reason parameter or requirement;
+   - stored-only runs open no Firecrawl or OpenRouter toolset.
+2. **Container route.** Confirm, and fix where needed, that the university run's `read` step dispatches stored evidence to reader-burst through D82 and admits from signed results. For each of links, fees, intakes and deadlines, list which proof still parses page text in the database or an edge function. Show those as typed holds in the run result, and put them first in C1's order.
+3. **Proof:**
+   - a rolled-back run, then one live stored-only run for one university picked by COORD (UNE 00003G, a known-good configuration);
+   - per field: admitted, held by reason and failed;
+   - receipts, and both consumers read back.
+4. **Order:**
+   1. this and UI-AdminReadTimeouts;
+   2. C1 #2390 and #2391 integration;
+   3. release 54;
+   4. Gate A.
+
+**S2-Build (UI):**
+- Mount the existing `admin/src/components/RunNow.jsx` behaviour in the live admin (`src/`): Admission › Data delivery, and Reader workbench › Universities (one university pre-selected).
+- The step picker shows the stored-only steps for rank 4–5. Fetch and AI steps are shown only at rank 6. No reason field.
+- The result panel shows per field: admitted, held by reason, failed and receipts.
+- Screenshots beside a new mockup tab (spec Amendment 4). S1-Build integrates.
+
+**UniAdmit:** once it is live, use Run now per university (stored-only) for links, fees and intakes, and verify receipts and both consumers. This replaces the key-by-key path.
+
+**PC:** fold the design amendment into the v7.4 set, and accept against it.
+
+Finished: 20 Dec 2026, 11:20:40 AEDT
