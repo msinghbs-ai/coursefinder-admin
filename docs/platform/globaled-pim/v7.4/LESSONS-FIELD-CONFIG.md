@@ -285,3 +285,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026 · AE ACU · 7020c506 / 0b6e636e: 2026 ACU matrix with unruled columns needs 2027 applicability and exact row/level proof. Honours progression GPA cannot replace direct admission; own state-specific prerequisites and international applicability are distinct.
 
 - 21 Dec 2026 · AE Notre Dame · e656df96: Notre Dame Tier2/3 Nepal explicitly no direct entry; do not transform it into a numerical threshold by applying India's tiers. Global IB/GCE separate, exact course tier and prerequisites before central source; thesis repository never admissions evidence.
+
+- 21 Dec 2026 · AE UniSC · 29779b74-5fb8-4bf8-bc0b-b2301c73aa12 (done, c769bd8e2940): distinguish signed source reading from a typed case, check printed qualification and country/scale/level and own course prerequisites, preserve retained control and mismatched/old source. Current first-entry case setter is not available; exact gap diagnostic route recorded, not a claim of unpublished values.
