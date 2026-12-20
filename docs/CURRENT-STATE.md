@@ -1,3 +1,5 @@
+- 20 Dec 2026 AEDT · Pilot #2406 s2083 (COORD-S1 releases 72, 74): an on-demand request is recorded and answered at once; the workflow dispatcher starts or joins each university in its own subtransaction (pipeline.ondemand_request_starts, security.ondemand_start_one_v1); settle waits for pending starts; Throwaway-GitHubRequestRoute registered retiring. Migration head 20261217191400.
+
 - 20 Dec 2026 AEDT · Pilot #2405 s2082 (COORD-S1 release 69 §6): svc_ondemand_submit_v1 reuses stored reader results only from the confirmed intended build; with none confirmed every item is re-read in the container. Migration head 20261217191300.
 
 - 20 Dec 2026 AEDT · Pilot #2403 s2081 (SS-Programme-Control 12:16 P0 and 13:16 #3986): on-demand join keeps exact steps or refuses INCOMPATIBLE_OPEN_RUN unchanged; per-field receipts are cycle-written rows for revised courses (first fill and refreshed), jobs apart, shared_read once, null unknown holds; settle D74 rows run-bound. Migration head 20261217191200.
