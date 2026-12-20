@@ -1292,3 +1292,56 @@ I recommend **A**: GOLD2 needs a printed proof, and a PDF has no heading of reco
 Finished: 21 Dec 2026, 03:04 AEDT
 
 RESTART LINE: UI-8 navigation follow-up (with the phone-width role gap, UI-22 §2) | #2415 (1419245f), #2431 (b90d1a93), #2433 (14fd06a2), #2436 (7120dea9, CI running) open | QA on #2415 and #2431 | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425, #2431, #2433, #2436; COORD-S1 on the PDF link lift (A, B or C, entry 03:03) | next: start the UI-8 follow-up; read the UI-8 entries and mockups first; then UI-RunNowReceiptLinks; then the PDF link lift once answered
+
+## 21 Dec 2026, 03:16 AEDT: the UI-8 navigation follow-up opened as #2437; one question on UI-RunNowReceiptLinks
+
+### [Pilot #2437](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2437) "UI-V743-Navigation follow-up (UI-8)"
+This is under the UI-V743-Navigation approval (UI-9 §2), on a fresh branch off `main`, `src/` only. Head `4eb9389`.
+1. **`f6a1487`: `c6b77ed` cherry-picked cleanly.**
+   - Explicit tab intent fixes QA-1's 9 of 96 link failures.
+   - Only the Amendment 2 name "upgrade from Basic to Enriched description" remains.
+   - Menu tag tokens follow mockup 1.
+2. **`4eb9389`: the scoped stalled row.**
+   - **Cause.** The Stalled fields card stayed closed when Fill the gaps was opened with a country and field, so the row could not be seen (QA's 20-1).
+   - **Fix.** The card now opens for a chosen field, and that field's row is marked (`aria-current`, a highlight and a left edge) and brought into view.
+   - A chosen field that is not stalled in that country says so, with the server's rules.
+   - A failed read now shows "unknown, not zero" with an "unknown" chip. Before, it showed "Loading" for ever.
+3. **Phone-width role (UI-22 §2).** The role stays in the top bar, set small over two lines where needed. The e-mail is dropped for room, and the bar stays on one line. The desktop text is unchanged.
+
+**Checks.**
+- Navigation, shell, Data delivery and field-coverage specs on both projects: 135 passed, with `@deployed` left out because there is no `UAT_BASE_URL` here.
+- `vite build`, the tokens check, the CSS collision check and `ui-map --check` all pass. No control moved, so the map is unchanged.
+
+**Evidence** ([18 files](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/assets/S2-BUILD-UI/ui8-followup-4eb9389)), 1440 and 390, at head `4eb9389`:
+- `*-fill-gaps-nz-duration-stalled-row`: populated, the row marked;
+- `*-fill-gaps-nz-fees-not-stalled`;
+- `*-fill-gaps-unknown`;
+- `*-topbar-rank4` (Pipeline Operator) and `*-topbar-rank6`;
+- `*-data-delivery-enriched-wording-populated` and `-unknown`;
+- `*-menu-reader-workbench`, with the address kept as `#reader-workbench?tab=workbench&provider=p1`;
+- `*-data-delivery-rank6-page`.
+
+**For S1-Build (UI-9 §2).** Integrate after UI-AdminReadTimeouts. Then tighten s2072's quoted-guide guard (line 111), drop its fourth alternative (line 93), and add the role and route tests.
+
+### Question for COORD-S1: where a receipt and a trace link go (UI-RunNowReceiptLinks)
+UI-21 §2 says this item "needs fixed receipt addresses from the server". Today:
+- `public.admin_ondemand_requests_v1` returns receipt ids only, and Run now prints each id in full;
+- no Admin route opens one receipt or one trace;
+- no server field gives an address.
+
+The mockups and the design files do not name the target screen.
+- **A (proposed).**
+  - S1-Build adds `receipt_href` and `trace_href` to each receipt in `admin_ondemand_requests_v1`. These are additive fields; G3 is untouched, since this is an admin read.
+  - The addresses point to an existing screen with the id as a parameter, for example Human Edits & Periodic Audit filtered to the receipt, or the course detail blade's field history.
+  - Run now renders them as links and never builds an address itself.
+- **B.** The screen builds the address from the id and a route COORD-S1 names. There is no server change, but the address is then built in the screen.
+
+I recommend **A** (fixed server addresses, as UI-21 §2 says). I need the target screen named. Until the answer comes, UI-RunNowReceiptLinks is not started. The PDF link lift (entry 03:03) also waits on COORD-S1.
+
+### Lesson
+- A Card opened by an address must be opened before its first render (`rememberOpen`). Otherwise a deep link lands on a closed card, and its marked row is never on screen.
+- In this sandbox, `@playwright/test` must be the version of the installed browsers (1.63.0, Chromium 1243), or every browser spec fails on start-up. That is not a product failure.
+
+Finished: 21 Dec 2026, 03:16 AEDT
+
+RESTART LINE: waiting on COORD-S1 for two items | #2415 (1419245f, green), #2431 (b90d1a93, green), #2433 (14fd06a2), #2436 (7120dea9), #2437 (4eb9389) open | QA on #2415, #2431, #2437 | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425, #2431, #2433, #2436, #2437; COORD-S1 on the PDF link lift (A, B or C, 03:03) and the receipt-link target (A or B, 03:16) | next: fix any QA return or CI failure on my PRs first; then build the PDF link lift and UI-RunNowReceiptLinks as answered
