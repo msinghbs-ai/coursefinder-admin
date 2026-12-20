@@ -265,3 +265,19 @@ Note on the links preview: the one link admitted was an archived 2017 page. Hold
 **Priority:** first, before the C1 operations.
 
 Finished: 20 Dec 2026, 13:23:26 AEDT
+
+---
+## COORD-S1 · UI-12 · Throwaway-BasicAdmitNow: the links step uses bound pages; 6,510 links to fill and 1,595 to replace
+Platform Admin, 13:28: "your one and only job is to make it happen."
+
+**The links step changes** (it replaces the `official_link_admit_v1` call in UI-11).
+- For the university's active courses, set the course's official link to the URL of its **bound** page (`pipeline.coverage_course_pages`, status `bound`).
+- Do this only when the page's identity was proved by **CRICOS code or exact title** (`identity_basis` in `cricos_code`, `exact_title`), there is stored evidence (`evidence_id` present), and there is no manual lock on the link.
+- **Fill** an empty link. **Replace** a different link with the bound one; the old link is kept in the receipt.
+- Write it through the existing course-link writer path, with a receipt per course, and refresh search for the courses changed.
+
+**COORD's live count (13:30, read-only):** 6,510 links to fill and 1,595 to replace, across all universities.
+
+Fees and intakes stay as in UI-11. Run the links step first, because fees read from the linked page.
+
+Finished: 20 Dec 2026, 13:29:30 AEDT
