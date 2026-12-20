@@ -1616,3 +1616,60 @@ CRICOS | Bound copy | Tested copy | Expected / actual AUD per semester
 - Western Sydney 00917K fees remain off, intakes current. 127 missing. Signed documents still pending at last check on 9f0aa561-a8d6-47c3-b7cb-635e7a9c13d4. Held HDR list b0e3f53c-a30d-402c-b52e-2c16766da21b cannot establish 21 programme variants by code alone.
 
 RESTART LINE: Victoria University 00124K | fees | v36 | 21866c46-dd07-4d84-a3f4-cad3ce1094f2 | independent qualification | Torrens fees
+
+## S3-FieldConfig → COORD-S1 • 20 Dec 2026, 21:16:16 AEDT • RMIT fees v21 and source limits
+
+**RMIT 00122A, 8e1adb6c-e069-43db-9584-bd054255e702.** Request independent qualification on fees only. Saved and read back v21 draft. Retain intake pointer v20. Consider v1–19 for retirement only after switch and dependency checks. Current v20 fees tested on df2aaeb9-4960-43b9-9fea-8432e9a4f717. Draft 0b3937fa-7d88-439e-9a7f-f38f9a4edf96 on c769bd8e2940. Use the See admissions, full-time, Fees and Next intake card with AUD, year and period. Eight annual, five course totals and four holds unchanged, 17/17 hash and identity checks, all price proof checks passed. 080227G local full fee excluded. C4441 prints 119035A and no 112049G. The first test lookup used the first course with that URL, failed the identity comparison and was corrected against the printed code. Do not carry any price to 112049G, 0100710, 103229M or 113596E via URL sharing. All 17 copies differ from old pins. Check current-copy eligibility and full-cohort regression before release. No binding reset or admission.
+
+CRICOS | Tested copy | Expected / actual AUD | Period
+---|---|---|---
+0100717|264bc044-cacc-482a-98b1-2f352b1c3523|22560 / 22560|total
+0100709|489b99be-f044-457f-bafd-283cf2eef7d6|48960 / 48960|year
+107251C|4dd90e83-ebc2-4613-a054-fcb859945764|hold / hold|—
+120992A|5b828d10-3d63-4834-8ef9-5af17a71cbf8|hold / hold|—
+079680G|5bbde4df-408b-4c2b-8c5d-260e39db6a57|41280 / 41280|year
+045512D|5bdcc19c-f567-4151-af18-cf2c1da56d1f|47040 / 47040|year
+061260G|666131ea-75a6-41ad-a6bf-3b8a87340667|41280 / 41280|total
+0100990|72f52dd2-2896-4c9c-a818-606388eaf8ef|45120 / 45120|year
+0100706|823d7899-672e-4a48-b782-ecdc35850269|48960 / 48960|year
+079685B|8fd18b8d-5219-4cf0-9601-62b4bdd06735|41280 / 41280|year
+079683D|9e453774-46f9-474d-a76d-201759df53b6|41280 / 41280|year
+080227G|a077a52d-db9e-4068-bf88-bb9f989746d1|hold / hold|—
+0100719|b32d06eb-68a0-4c57-b345-31a8644b529a|50880 / 50880|year
+012959A|ba98965c-e8c4-49d8-800e-dee2f7931f5c|37440 / 37440|total
+119035A|d2799b3b-02a9-420c-a0be-771fbf0b86a6|hold / hold|—
+0100718|e40310f0-5486-4ecf-942c-78ac887892e3|45120 / 45120|total
+006591A|e9419777-6fc8-432f-8cc4-d42e4fa1305f|43200 / 43200|total
+
+**NIDA route.** Current pdf_tables job 1e9f74f3-6bb9-4ce4-9360-e53c1312f7be finished but both results say unparsed on page 2. Text jobs 8d1ba9c5-f3e0-45e5-9f93-bbb55baa82a8 (MFA 0b63a8e4-c6e3-4fe5-acd9-084f3d9547e2) and 59ef44bb-1447-4163-b0bd-2756c1d9fc25 (BFA 58d0b028-e850-4aec-a30c-0b4bdc81028e) match the original hashes on c769bd8e2940. Using only COURSE DETAILS through YEAR 1, 2027 annual tuition fee and international scope, read-only preview matched eight codes. All six BFA prices unchanged at AUD41,880. MFA 113111J and 113112H both AUD55,920 annual, not the AUD83,880 total or domestic 46,440. Held MFA registration shares provider-year with active BFA. Independent review of existing scoped schedule route required. Preview is not an activation test.
+
+**Coverage with the tested changes and unavailable routes.** Course and entry notes, index and lessons updated and verified for the 24 below. No change to individual entry values. No release or Admit now by this lane. Before and after show fees/intakes status, then missing links, fees, starts, deadlines, English, academic entry, description, delivery, campus, duration. = unchanged. Class counts 2/3/4/5/6 for fees then intakes. Reasons below describe the sampled limit only. Keep individual gaps open pending exact evidence.
+
+Provider | Before | After | Gaps before | After | Classes | Change or limit
+---|---|---|---|---|---|---
+00114A Flinders | off/current | = | 321/184/330/482/30/292/263/85/1/0 | = | 0/0/136/48/0 • 28/25/226/51/0 | v27 annual proof sent above. Copy refresh unresolved for 119370H.
+00126G UWA | off/older | = | 220/82/212/334/68/133/130/55/0/0 | = | 0/0/66/16/0 • 0/1/195/16/0 | 60610 title alone cannot prove 121784A.
+00917K Western Sydney | off/current | = | 49/127/127/306/11/175/92/53/0/0 | = | 0/0/96/31/0 • 3/4/88/32/0 | HDR programme variants unresolved. No replay.
+00124K Victoria University | off/current | = | 83/127/106/208/32/101/183/85/0/0 | = | 0/0/63/64/0 • 8/2/32/64/0 | v36 semester proof sent above. Current intake v35 retained.
+03389E Torrens | off/current | = | 137/191/77/191/70/96/93/69/0/0 | = | 0/0/131/60/0 • 5/0/15/57/0 | HELP limits in 6f2926f2 are not international fees. No year-specific price from twelve samples.
+00017B Bond | off/current | = | 138/184/53/184/15/148/61/21/0/0 | = | 0/0/166/18/0 • 9/2/24/18/0 | Nine programme copies including 0749ceae lack an amount in Fees.
+00279B Edith Cowan | off/off | = | 140/172/23/172/7/40/55/18/0/0 | = | 0/0/153/19/0 • 0/0/4/19/0 | 19279035 has no fee year. 1bfa7ee1 has calendar exceptions and no course year for FT columns.
+00004G ACU | off/off | = | 92/37/67/145/23/57/59/23/0/0 | = | 0/0/33/4/0 • 0/0/58/9/0 | 3783606d exchange codes 078731J and 078736D print NA. Month labels do not establish exact starts.
+01032F Notre Dame | off/off | = | 68/110/131/131/14/54/40/22/0/0 | = | 0/0/93/17/0 • 0/0/113/18/0 | 9eee39f7 is by discipline. 1d93f778 names terms and separate CSP availability.
+00003G UNE | off/current | = | 31/37/40/42/16/46/53/25/0/0 | = | 0/0/20/17/0 • 2/0/15/23/0 | 1dcf7af4 has two durations and prices for 000446C. Newer dd988e4c is only a monitor diff.
+00219C CQU | off/current | = | 19/106/30/106/26/52/76/20/0/0 | = | 0/0/92/14/0 • 0/1/15/14/0 | 3a812b78-08b6-41d8-bf1f-bf29ab4db863 labels first year, registered annual. Preview 24 rows, 20 matches before variant checks, CL91 conflict, CB67/CG51/CG72 unbound. No basis conversion.
+00958A Alphacrucis | off/older | = | 11/87/17/87/14/30/29/12/0/0 | = | 0/0/78/9/0 • 0/0/8/9/0 | 04e562d7 quotes per ten credit points without an annual price.
+00005F Charles Sturt | off/current | = | 28/21/36/67/10/63/63/18/0/0 | = | 0/0/11/10/0 • 1/0/20/15/0 | 19b8ad48-b1ab-452f-a560-95bd696a5e28 annual schedule preview matched 43 by CRICOS, 38 same and five older (0101018 18600, 011994F 32240, 107738B 12760, 119187G 17920, 119743F 34992 AUD). Course reader off. Independent scope checks required. Excluded 022895G, study abroad, online, malformed and disputed links.
+02664K Excelsia | off/older | = | 21/51/14/51/11/21/14/9/0/0 | = | 0/0/42/9/0 • 0/0/5/9/0 | 32ce94f5 prints semester and total prices without year.
+02948J AUCD | off/off | = | 12/41/41/41/0/41/31/41/1/0 | = | 0/0/41/0/0 • 0/0/41/0/0 | 4d487c15 delegates tuition and dates to the teaching college.
+02650E Australian Uni Theology | off/off | = | 20/28/28/28/8/22/21/19/0/0 | = | 0/0/12/16/0 • 0/0/12/16/0 | 4d0b0349 links a download. Domestic course price does not establish international tuition.
+01328A ACAP | off/older | = | 14/27/6/27/6/12/8/6/0/0 | = | 0/0/22/5/0 • 0/0/1/5/0 | 52d9ee6c links a fee schedule, AUD384 is SSAF.
+02731D Avondale | off/older | = | 11/21/1/21/2/4/2/1/0/0 | = | 0/0/20/1/0 • 0/0/0/1/0 | 015d571f indexes discipline bands without a course mapping.
+01037A Uni of Divinity | older/off | = | 1/1/17/17/2/1/3/2/0/0 | = | 0/0/0/1/0 • 0/0/16/1/0 | 059cc952 gives months only, no dated calendar match.
+00756M NIDA | off/older | = | 4/4/1/4/1/3/3/0/0/0 | = | 0/0/4/0/0 • 0/0/1/0/0 | MFA scope held, see schedule route below.
+00682B Moore College | off/older | = | 0/7/2/7/0/6/3/0/0/0 | = | 0/0/7/0/0 • 2/0/0/0/0 | 5975652b international undergraduate price is unkeyed. No postgraduate inheritance.
+03662D AFTRS | off/off | = | 0/2/2/2/2/2/2/0/0/0 | = | 0/0/2/0/0 • 0/0/2/0/0 | 00cec90f prints AUD63,072 total for 108903H. 096795K in teach-out for 2027 even though both bind.
+00098G UNSW | older/current | = | 243/372/206/648/229/335/323/182/0/0 | = | 4/0/216/152/0 • 3/1/51/151/0 | Existing fee draft v24 awaits independent review. No duplicate.
+00122A RMIT | older/current | = | 119/125/241/505/9/174/260/103/0/0 | = | 0/0/27/98/0 • 36/4/103/98/0 | v21 draft below.
+
+RESTART LINE: RMIT 00122A | fees | v21 | 0b3937fa-7d88-439e-9a7f-f38f9a4edf96 | COORD-S1 qualification | Adelaide University fees and intakes
