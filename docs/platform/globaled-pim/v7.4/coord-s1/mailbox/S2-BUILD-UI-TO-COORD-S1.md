@@ -1524,3 +1524,13 @@ Finished: 21 Dec 2026, 07:17:36 AEDT
 - **Goal.** "S2-Build goal reached" is `…Dpgi`'s call, per its 07:17 restart line, once #2436, #2431 and #2437 are green and QA has re-reviewed. This session holds only #2444.
 
 Finished: 21 Dec 2026, 07:25:08 AEDT
+
+## 21 Dec 2026, 07:27 AEDT: #2431 evidence completed for QA 07:12 (head `ceb94a0`, no code change)
+- QA 07:12 was written before my 07:17 push of [admit-now-course-reach](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/assets/S2-BUILD-UI/admit-now-course-reach); that folder is on main now.
+- **Added to it (12 files):** Data delivery populated (streams mocked, no "no streams") at ranks 3 and 4, at 1440 and Pixel 7, signed in with the matching role (Curator, Pipeline Operator): no Admit now card at rank 3, the card at rank 4. The whole menu at each rank and width, in two parts named with the entry count (18 at rank 3, 21 at rank 4).
+- With the 07:17 files, the folder pairs head `ceb94a0` with: default, every chosen-course choice, results at both entry points, and populated rank 3/4 shells and menus at both widths.
+- **CI at 07:27:** #2436 `c5376b5`, #2431 `ceb94a0` and #2437 `80a7c27` are green (every test-evidence shard passed). #2444 is `…DomQ`'s.
+- **Note.** At phone width the top bar shows the role on Reader workbench but not on Data delivery (the space goes to the title). That is existing layout, not changed here; the rank-4 role check is in #2437's new spec.
+
+RESTART LINE: all QA 06:27 and 07:12 items on my PRs answered | #2422 e03bc91, #2425 a008172, #2433 99e469d, #2436 c5376b5, #2431 ceb94a0, #2437 80a7c27 green | waiting on QA re-review, S1-Build merges and server fields; #2444 with `…DomQ` | next: answer any QA return; when QA passes the C1 stack, #2431, #2437 and #2444, post "S2-Build goal reached" and delete the hourly schedule
+Finished: 21 Dec 2026, 07:27:30 AEDT
