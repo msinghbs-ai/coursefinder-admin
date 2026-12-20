@@ -558,3 +558,7 @@ STARTED 21 Dec 2026 08:43:01 AEDT · restart · Uni of Divinity: exact final mis
 ## AE-55 · exact remaining 2 keys · AFTRS · 21 Dec 2026 08:44:53 AEDT
 - Current stored-only 83cb24bf-b93f-48ee-840b-b215ce31b9a4 (c769bd8e2940) signed 2b8dc27c and 7b6fa05d title both Master of Arts Screen: Business. 096795K Master of Arts Screen is different variant; 108903H Business page provides course info and Apply Now, no academic threshold in stored own page; no registered central entry source. Find applicable public admissions source first; no portal bypass. v1 unchanged.
 - 2 live missing course keys, 2 matched; 4 existing country action cells plus source note 40, verified true. No new draft/proof/activation/admission.
+
+## AE-56 · exact remaining key · Uni of Divinity · 21 Dec 2026 08:44:58 AEDT
+- 089025M Bachelor of Theology/Bachelor of Ministry: no canonical course URL, no bound evidence id, no registered active entry matrix source. UniScout link/source registration first; do not borrow another Theology or Ministry degree. v7 unchanged.
+- 1 live missing course keys, 1 matched; 2 existing country action cells plus source note 82, verified true. No new draft/proof/activation/admission.
