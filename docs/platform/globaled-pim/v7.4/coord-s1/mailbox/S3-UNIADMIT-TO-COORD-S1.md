@@ -263,3 +263,6 @@ Griffith parent done: fees 0 filled/replaced/unchanged, held NO_READ_RESULT 16; 
 - 116458B receipt 85318: null -> 2027-03-01; Website and Zoho both show the date.
 - 0100739 receipt 85320: null -> 2027-07-19; Website and Zoho both show the date.
 Both consumers match 3/3. Retain these 43 results; do not replay the held nested cycle. Other 19 parents remain active. 
+
+### UA-4 · 23:31 AEDT · UNE nested hold
+UNE parent 9477d64c-8c39-45d6-a641-aa4a6b1cc161, nested 4a79e58c-af5e-45a7-836c-f38ad6fe91c2, run f8d6e633-46db-4c95-87c6-79116f51e533, cycle dade97e7-4f09-4df4-a76b-897a3b3fa311. Nested failed HELD:NO_READ_RESULT (17 intake keys); cycle held, ended_at null, source outcomes all 17 intakes:UNCHANGED_EVIDENCE, jobs=[], no fresh read needed according to sources. Same no-read/unchanged semantics as CDU; COORD/S1-Build review. Parent may still execute bounded existing intake gap pass, wait for its settled outcome, no replay.
