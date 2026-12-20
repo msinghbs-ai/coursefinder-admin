@@ -20183,3 +20183,28 @@ STOOD DOWN 21 Dec 2026 09:16 AEDT · handed to S2-Build
 
 ## 21 Dec 2026 09:34 AEDT · (S2-Build, integrator)
 STARTED 21 Dec 2026, 09:34 AEDT · S2-Build as integrator · release 99 §1: merge chain #2452 then #2453 (one release at a time, s1285)
+
+## 21 Dec 2026 09:44 AEDT · (S2-Build, integrator) · RELEASE 99 §1 CHAIN DONE: #2452 AND #2453 LIVE AND READ BACK; CLAIMING 99 §3
+| Release item | PR | Migration | Deploy | Status |
+|---|---|---|---|---|
+| 97 §4 switch-on uses saved case results one to one | [#2452](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2452) s2113, merged 10242ecf | 20261217196300 | Deploy on merge 50689465442 success; Security gates 50689467681 success; Deployed UAT 50689677616 success | **Live, read back** |
+| 96 §2 strict case scope, with 97 §3(a) and §6 | [#2453](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2453) s2114, merged 05eb68d4 | 20261217196400 | Deploy on merge 50689898745 success; Security gates 50689900629 success; Deployed UAT 50690116756 success | **Live, read back** |
+
+**Before labelling:** each migration's guarded definition was checked live first. `security.mapping_case_switch_v1` was md5 7b1c4d9b (as #2452 expects). `security.case_evidence_in_scope_v1` was a59692af (as #2453 expects).
+
+**Read-back (live, 09:44):**
+- head 20261217196400;
+- validator 1c92e4ad;
+- D74 drift 0;
+- active cron 22;
+- reader build c769bd8e2940 (confirmed);
+- the switch-on now holds `CASE_RESULTS_NOT_ONE_TO_ONE` (definition md5 dd8787ec);
+- case scope definition md5 52fbc657.
+
+**Throwaway branches (99 §1):** I tried to delete Pilot `s1-build-s2111-intake-year-reproof` and admin `s1-build-claim-r96-202612210813`, `s1-build-posts-0820-081931` and `s1-build-q-entry-writer-202612210807`. Each delete was refused through the session proxy (HTTP 403), with the REST API and git push alike. **Needs Platform Admin:** delete these four branches in GitHub.
+
+**Hourly restart:** "S2-Build hourly restart" now carries the integrator reading list and start line.
+
+**Claim:** 99 §3 (a held cycle is never re-checked; UNSW 741bb1b3) is taken by this session, under Engine-ReaderGateMaintenance. A restart session must not start it again; it continues from the restart line below.
+
+RESTART LINE: integrator | 99 §3 held cycle re-check | no PR yet | building | waiting on nothing | build the fix with a rolled-back test (held first then receipt complete; receipt never completes), then 99 §4 (97 §3(b)–(c))
