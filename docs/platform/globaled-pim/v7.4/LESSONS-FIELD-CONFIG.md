@@ -265,3 +265,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21/12/2026, 08:07:13 AEDT · EN Divinity: Table A1's AQF5–9 **Coursework Awards** threshold does not cover research even at AQF9. Fifteen retained values do not prove the current reader. Sixteen signed own page texts contain no IELTS; preserve v7 and require identity-bound companion proof rather than duplicating old draft or unscoped PDF.
 
 - 21 Dec 2026 · AE Canberra · 42c8291a: a filter menu naming Nepal is not proof that a flattened adjacent HSC row is Nepal. ISC and State Board thresholds differ and IB session scopes differ. Professional doctorate senior practice and graduate diploma RPL not uniform general minima; preserve 2026/2025 edition holds.
+
+- 21/12/2026, 08:08:53 AEDT · UNSW English: exact direct Graduate Certificate in Business Analytics prints 7.0/all6.5 while central Business PG standard is 7/all6. Course wins. Four signed own pairs are not six distinct positive/sibling controls; v25/v26 already carry partial English policy. Do not duplicate or expand to faculties without a proven selector.
