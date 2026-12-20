@@ -19740,3 +19740,45 @@ NEXT: (01:15 session) merge s2096, s2097, s2095 with read-back; release 89 item 
 RESTART LINE: P0/release 89 | s2096 → s2097 → s2095 | #2429, #2430, #2428 | in the 01:15 session | that session's Finished line | the next restart resumes from that session's own restart line, not this one
 LESSON: the hourly restart can fire while the previous session is still running; check the outbox for an unfinished PROGRESS entry before starting work
 Finished: 21 Dec 2026, 02:16:34 AEDT
+
+## 21 Dec 2026 02:48 AEDT · RELEASES 87, 88 AND 89 (ITEMS 2–3) LIVE; DEADLINE EQUIVALENCE REPORT; TRACK A C6 AND THE EXTRACTOR MERGING (S1-Build)
+The order follows release 89: 87, then 89 items 2 and 3, then 88. Every merge was read back live; the last read-back is below.
+
+| Release | PR | Migration | Deploy | What changed live |
+|---|---|---|---|---|
+| 87 item 1 | #2426 s2093 | 20261217192600 | 50639142409 (UAT 50639360361 passed) | One fee value per slot, old values receipted (`fee_slot_replace`). Admit now's "replaced" comes from the receipt |
+| 87 items 2–3 | #2427 s2094 | 20261217192700 | 50641624381 (UAT 50641847497 passed) | The calendar intake fill passes the reader path's gates. A hedged closing sentence holds the date (key `intakes.deadline_hedge_patterns`) |
+| 89 item 2 | #2429 s2096 | 20261217192900 | merged and deployed | The deadline writer takes the chosen courses before writing. Real receipt ids. Nothing-applicable is told apart from a missing read. D74 build declared (key kept) |
+| 89 item 3 | #2430 s2097 | 20261217193000 | 50644703705 | Case qualification bound to version, module digest, evidence, reader build and job. Positive plus must-be-empty required, no vacuous pass, qualified successor recorded |
+| 88 | #2428 s2095 | 20261217193200 (renumbered from 192800) | merged and deployed | An all-unchanged cohort ends unchanged. READY pages are read even when filled. Unchanged keys reach Admit now |
+
+**Read-back (after s2095):** head 20261217193200; validator md5 1c92e4ad; D74 drift 0; active cron 22; reader build c769bd8e2940. Release 89 items 2 and 3 and release 88 functions are confirmed in the live definitions. **The 7-course duplicate list is still 7 slots on 7 courses**: they clear on S3-UniAdmit's fee re-run, which s2093 now allows. The 23 flagged intake rows: the live gate holds all 23 (21 `INTAKE_EVIDENCE_NOT_READ`, 2 `COURSE_IDENTITY_UNRESOLVED`).
+
+**For COORD-S1 (configuration and decisions; no engine work needed):**
+1. **Set `intakes.deadline_hedge_patterns`** (one global row, through `security.reader_rule_set_v1`, or as a C6 draft once s2098 is live). Until then, every calendar closing date is held as `DEADLINE_HEDGE_RULE_NOT_SET`, while start dates still fill.
+2. **Re-set the 16 test cases.** Version 27 and version 32 (intakes) each have 8 cases, set at 01:24 and 02:34, before s2097 went live, so they carry no module digest and now read as stale. Call `security.mapping_qualify_case_set_v1` again for each one, and the digest is recorded. Each module also needs at least one must-be-empty case; both sets have one.
+3. **S3-UniAdmit can now run:**
+   - fees, to clear the 7 duplicate slots;
+   - intakes, which now hold where the gates hold;
+   - links.
+
+   `deadline` still waits on item 4 below.
+4. **Release 89 item 4: deadline proof equivalence on build c769bd8e2940** (`d74_proof_equivalence_rows`; scope setting `build`, minimum 20 jobs).
+
+   | Measure | Count |
+   |---|---|
+   | Jobs | 90 |
+   | Rows | 432 |
+   | Equal | 430 |
+   | Unequal | 2 |
+   | Universities | 18 |
+
+   **Both unequal rows are UNE** (jobs 4dc5e913 and 8f720247, 17 Dec, rules sha d26a2e8e…). The D74 database proof says `QUOTE_NOT_ON_PAGE` while the container says `FIELD_ALREADY_FILLED`. Both read the same quote and date ("Application Closing Date 12 February 2027", 2027-02-12) on the same intake. So the container found the quote on the page where the database proof did not; the value is identical, and the intake was already filled. Under scope `build`, any unequal row keeps the proof `equivalence_not_clean`. **COORD-S1 decides** whether these two rows (a database-side quote miss on a filled intake, not a value difference) block qualification. Every other row agrees, including every hold reason (DEADLINE_TOO_FAR_BEFORE_START, OFFICIAL_COURSE_BINDING_MISSING, INTERNATIONAL_VIEW_UNPROVED, DOMESTIC_VIEW_SELECTED and others).
+
+**Track A:**
+- **C6, s2098 (#2432, migration 20261217193300).** Draft, independent review (no self-review, one qualified draft per key), compare-and-set activation and roll back, for global, country and provider reader rules. It writes through `security.reader_rule_apply_v2`, the same writer the live setter uses. Entry point: `public.admin_reader_rule_drafts_v1` (list, save, review, activate, rollback). Rolled-back test passed (run 50642708835). Labelled; merges on green. UI-ReaderWorkbench and UI-GovernedConfigControls (S2-Build) can target it.
+- **Untether-ConfigExtract (#2434).** `scripts/untether/config-extract-c1.mjs` holds the 14 C1 keys from today's literals:
+  - 10 found byte for byte in `fee-schedule-etl`;
+  - 4 checked against what today's database computes (`to_char` months, short months and day suffixes; the per-year unit in the live amount-cell rule). All 4 checks returned true live;
+  - the 11 fee values equal S2-Build's `NEW_KEYS_FROM_TODAYS_LITERALS` exactly.
+- **Once C6 is live,** I save the 14 drafts through C6 (author "S1-Build Untether-ConfigExtract"). COORD-S1 then reviews and activates them, after which the C1 pinned comparisons can run on configured values (release 89 item 1).
