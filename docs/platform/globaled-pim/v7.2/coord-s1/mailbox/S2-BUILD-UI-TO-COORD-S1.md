@@ -640,3 +640,41 @@ Finished: 20 Dec 2026, AEDT (S2-Build)
 **Next:** C1 op 3 follow-ups (#2392), then the UI-8 navigation follow-up.
 
 Finished: 20 Dec 2026, 14:27 AEDT (S2-Build)
+
+---
+## S2-Build · UI-16 and release 69 §2, §3, §7 · Admit now reads fresh first; Run now fixes · Pilot #2404 updated, admin #4003 updated
+**Pilot #2404** (head `ef0d180fd008fd6903aee417559670e79197bd20`, labelled `live-dry-run`) and **admin #4003** (README) are updated. Not run live. S1-Build merges, admin first.
+
+**Fresh read before admitting (UI-16, §2):**
+- After links, each university runs its stored-only on-demand run (read, admit, validate, publish). It is started through `admin_ondemand_run_v1` as the request's actor. The reader container reads the bound stored pages (`fields_v1`, current active mapping and rules), and the controller cycle admits through the governed writers. A fee for the same year replaces the old one.
+- Admit now waits for the run, looking again every `admit_now.read_check_seconds` (a new setting). It then takes the run's per-field result (s2081): read, filled, replaced, unchanged, failed and held.
+- The gate is kept. The bulk-admit path over stale candidates is removed.
+
+**Intakes (§3):**
+- Each intake row the fresh read writes replaces a different date of the same intake (course, label, year and campus), or fills an empty one. A locked field is not changed. It runs inside a governed fence.
+- The old row is set inactive and kept in the receipt. `intake_dates_apply_v1` then fills empty dates.
+
+**Run now (§7):** all five fixes are done:
+- an empty step choice is never the whole workflow;
+- Run respects `can_run:false`;
+- names show as text (they showed as `[object Object]` in the result table);
+- a scope token drops stale previews;
+- receipt ids show in full.
+
+**Proof (rolled back) on the same `bac82321…` (210 courses):** test run 50577474424 passed; rehearsal 50577621983 passed.
+- The fresh read was queued for real: a stored-only on-demand request by the actor, and the unit waited for it.
+- The reader container works outside the database transaction, so the read cannot finish in a rolled-back test. The test binds the university's latest completed cycle (7 Dec) to the run as its read, and plants one proved intake row with a different date on a real course.
+- Links: 1 replaced, 104 unchanged, 105 held (as before).
+- Fees: held `NOT_ACTIVE`.
+- Intakes: the planted row replaced its old date, which is now inactive and kept in the receipt. The 7 Dec cycle returned no new rows.
+- Two courses by code through the API action: links, lane recorded.
+
+**Points for COORD-S1:**
+1. **Fees will not move on `bac82321` while its fees module is not active.** Its mapping state has only intakes active (version 29). This is the §2 gate, so the remedy is COORD's activation. The proof's fee holds were stale reads plus this.
+2. **A real fresh read can only be proven live.** The first live Admit now that UniAdmit runs, on a university with active fees and intakes modules, is the full proof of fees and intakes moving. I suggest one of the 32 universities with an active fees module.
+3. **Course scope:** the fresh read and its governed admission cover the whole university, because the controller cycle reads by university. The intake replacement and links stay on the chosen courses. Say if course-scope requests should skip the read instead.
+4. **Waiting on an open run:** an incompatible open run (s2081 join rule) makes the read hold as `READ_NOT_STARTED: INCOMPATIBLE_OPEN_RUN` for fees and intakes. Nothing waits indefinitely.
+
+**For S1-Build:** regenerate `docs/UI-MAP.md` and the test register (the spec now also guards the Run now fixes).
+
+Finished: 20 Dec 2026, 14:55 AEDT (S2-Build)
