@@ -56,3 +56,23 @@ Verified storage.objects: 358/358 distinct official-host linked artifacts exist 
 Platform Admin explicitly directed continuation of remaining named universities plus Charles Sturt and CQUniversity. Current 7 active provider scopes total 2,769 courses: Sydney 649 (68022bdf-43e8-44b3-ac14-e9eed9f71e83), Monash 537, UTS 404, RMIT 507, Adelaide 499, CSU 67 (f34fae5e-b5b9-4c82-a6ca-44bf0803020e), CQU 106 (f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6). Each university submitted independently via authorised full-scope links/fees/intakes API, no GitHub operation and no retries. Sydney request `eaed6f31-5011-4f9a-aa89-fe5f17de3678` accepted 18:57:31 AEDT, matched 1, refused/joined none. Release 81 aggregate receipt bug remains; validate exact durable writer events and canonical consumer samples, not examined count.
 
 **CSU protected link blocker (not a platform pause):** S3-FE-00005F-CSU-20261219.md source-role negatives 103015C (scholarship article), 117249C (careers article) and 0101020 (government careers article) remain bound with CRICOS identity. Current live three-row read: 103015C and 117249C canonical URL equals incorrect bound article, 0101020 canonical URL null, bound/final URL https://insight.study.csu.edu.au/government-careers/, evidence c620935c-7823-4cff-84f3-02d48a34d645, identity allowed=true, domestic=false, no manual lock, pending Layer4, or hold-basis. Live security.admit_now_links_v1 would reach fill for 0101020; no role screen in that route. Do not submit whole-CSU links while disputed records remain unprotected; narrow course/field scope contract remains unresolved in PC #4033 context. COORD/FieldConfig use existing permitted binding/hold controls, preserving disputed link exclusion; return exact readback for CSU scope. No direct change or override by S3-UniAdmit. Proceed unaffected universities and CQU under Platform Admin authority, no all-provider selector expansion until verified scope.
+
+### 19:02:13 AEDT · 6 independent single-provider requests accepted
+Sydney link phase complete, request eaed6f31-5011-4f9a-aa89-fe5f17de3678 unit 3bf4cebd-4327-4f39-9379-0380ad0d44e1. 27 fills + 42 replaces, 263 unchanged, held 317 (207 NO_BOUND_PAGE,31 LAYER4_PENDING,2 LINK_REPLACED_REJECTED_OR_HELD,77 IDENTITY_NOT_CRICOS_OR_EXACT_TITLE); 0 failed and 69 exact unit immutable events, 69 retained active canonical official links. Three exact samples both v3 lookup match: 434365 075521K blank -> https://www.sydney.edu.au/courses/courses/uc/bachelor-of-international-studies-honours.html; 434355 000706K https://www.sydney.edu.au/courses/courses/uc/bachelor-of-social-work.html -> https://www.sydney.edu.au/courses/courses/uc/bachelor-of-social-work0.html; 434356 103484G https://www.sydney.edu.au/courses/courses/uc/bachelor-of-education-primary.html -> https://www.sydney.edu.au/courses/courses/uc/bachelor-of-education-primary0.html. External HTTP/client caches not checked. Nested read request 6e08f6e7-9c43-4c76-bbe4-44c66c264f6d in progress. Using separate one-university API invocations, awaited each acceptance before next; existing dispatcher controls execution. No multi-provider request, no GitHub operation, no new schedule, no new spend. Additional accepted IDs:
+- Monash University 543b87b8-f0dd-4bc7-80d6-76252cfaabec request `87257212-4df1-46b9-a927-7304b5538241` running, matched 1, refused 0, joined 0
+- UTS 9d22a19e-c3f7-4012-b738-17bc0b481e7f request `50637447-ed51-450b-a5e1-209d5c6f4242` running, matched 1, refused 0, joined 0
+- RMIT 8e1adb6c-e069-43db-9584-bd054255e702 request `96333b21-0e40-4e21-9c06-46fb336a4099` running, matched 1, refused 0, joined 0
+- Adelaide University de2201a1-69ee-40ff-b6aa-0e54e535e6c0 request `a354b157-4e31-44c3-be71-5ded9cab9c3f` running, matched 1, refused 0, joined 0
+- CQUniversity f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6 request `1d78b1ac-f29a-4775-95e8-c009ac435473` running, matched 1, refused 0, joined 0
+
+Baseline before inspected writes (active course, course_url not blank, positive international tuition 2027, any dated 2027 intake):
+| Provider | Active | URL | Fee | Intake |
+|---|---:|---:|---:|---:|
+| Adelaide University | 499 | 243 | 202 | 220 |
+| Central Queensland University | 106 | 73 | 0 | 71 |
+| Charles Sturt University | 67 | 11 | 46 | 28 |
+| Monash University | 537 | 341 | 328 | 302 |
+| RMIT University (RMIT) | 507 | 109 | 382 | 266 |
+| The University of Sydney | 649 | 351 | 320 | 343 |
+| University of Technology Sydney (UTS) | 404 | 300 | 295 | 263 |
+CSU blocked only because exact known wrong source would be eligible (previous entry); continue unaffected six; report each settled result with verified receipts, holds and both v3 consumers. Do not invoke all-provider selector; existing named scope only.
