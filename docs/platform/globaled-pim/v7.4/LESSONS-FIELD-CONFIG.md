@@ -409,3 +409,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026 · UTS 00099F · fees and intakes · s2114 rejected double-bound f602f072 on v32. Save the same mapping as a new draft and reset strict cases through the case setter. Single-bound 0100449 e1268b67 prints June Session 2026 and 2027 without a supported start day. Require empty dated output, never substitute Autumn or Spring. Job c6961d90-a20d-4526-9db0-91f9a641e1dd matched 8/8 per module on v33.
+
+- 21 Dec 2026, 09:56:41 AEDT · Torrens · intakes · A no-active-row cohort can be almost entirely link/evidence work: 53 of 70 had no stored evidence, 11 had identity mismatch and only six had current stored results; those six were wrong-role country pages, undated Study Abroad pages or year-round HDR wording, so remained empty. Evidence jobs 27e7361f, 9f085080 and 66e501d3; refind report one conflict (121768A), 69 outside eligible re-find population. Decompose row existence, evidence, identity, current read and printed commencement before drafting; never map academic-term breaks, duration or year-round wording to a dated intake.
