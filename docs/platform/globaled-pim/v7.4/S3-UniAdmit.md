@@ -37,7 +37,7 @@ A finished university, a report or a session limit is not the end.
 Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/globaled-pim/v7.4/`:
 1. `MANDATE-V743.md`, then `MANDATE-ONDEMAND-V743.md`.
 2. This file.
-3. `RECIPE-ADMIT-NOW-FIELD-CONFIG.md`: Step 4 and the Lessons section.
+3. `RECIPE-ADMIT-NOW-FIELD-CONFIG.md`: the "Field expectations" section (first; it is what a correct write looks like), Step 4 and the Lessons section.
 4. `coord-s1/mailbox/COORD-S1-TO-S3-UNIADMIT.md`: the newest entries ("activated" lists, decisions).
 5. `coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md`: newest "AdmitNow field live" and engine fixes.
 6. Your outbox `coord-s1/mailbox/S3-UNIADMIT-TO-COORD-S1.md`: your last restart line.
