@@ -1,3 +1,5 @@
+- 20 Dec 2026 AEDT · Pilot #2403 s2081 (SS-Programme-Control 12:16 P0 and 13:16 #3986): on-demand join keeps exact steps or refuses INCOMPATIBLE_OPEN_RUN unchanged; per-field receipts are cycle-written rows for revised courses (first fill and refreshed), jobs apart, shared_read once, null unknown holds; settle D74 rows run-bound. Migration head 20261217191200.
+
 - 20 Dec 2026 AEDT · Pilot #2402 s2080 Engine-OnDemandRunAPI: ondemand-run edge function (key per lane, ondemand v1), security.ondemand_api_v1 run/preview/status through the Run now server functions, lane keys to Supabase Vault (security.ondemand_api_key_issue_v1), GitHub request route (admin #3993). Pending: PASTE-S2080-ONDEMAND-KEY-PLATFORM.sql, then the UniAdmit key. Migration head 20261217191100.
 
 - 20 Dec 2026 AEDT · Pilot #2396 UI-OnDemandRunNow screen: Run now card on Admission › Data delivery and the Universities row action; rank 4 stored-only steps, no reason; per-field result live (by_university) and settled (result.universities); UI-MAP regenerated; guard s2079.
