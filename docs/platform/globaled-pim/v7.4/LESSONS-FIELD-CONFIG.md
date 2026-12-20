@@ -213,3 +213,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:14:47 AEDT · EN-42 Swinburne: Sarawak intercampus and English pathway registrations need their own scope, not a generic Swinburne minimum.
 
 - 21 Dec 2026, 07:15:15 AEDT · EN-43 VU Sydney Brisbane: An explicitly named asymmetric IELTS rule can be an exact source-backed candidate across printed CRICOS siblings, but not a new proof cohort without distinct positives and correct provider/campus scope.
+
+- 21 Dec 2026 · AE QUT · signed bd533cdf and 9d9692b2: two registered .pdf addresses actually hold text/markdown Microsoft sign-in pages, matching historical NOT_PDF and no-table; URL suffix or read status is not usable evidence. Never bypass access; replace through governed source discovery. Exact 2027 PG/Honours criteria are distinct, non-award transfer relies on partner requirements, and flattened country flags in Diploma International Qualifications cannot bind academic thresholds without structure and audience proof. Keep held Global, separate India/Nepal, and preserve #3669/s1490 controls.
