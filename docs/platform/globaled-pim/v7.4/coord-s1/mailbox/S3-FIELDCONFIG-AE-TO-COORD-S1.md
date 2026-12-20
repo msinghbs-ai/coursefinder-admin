@@ -71,3 +71,5 @@ NEXT: Bond academic entry (148 gaps); then Curtin, UTS, Federation, UWA; revisit
 RESTART LINE: Flinders 00114A | academic entry | v27 unchanged | 8385cbd9-4202-484d-8380-b6bb3a68967a | reviewed central matrix case evidence refresh, exact course rank and C1/first-write route | Bond academic entry; continue gap order
 LESSON: Central matrix evidence and course-page identity are distinct; a course re-find cannot rebind a provider matrix case with no course_id.
 Finished: 21 Dec 2026, 06:10:46 AEDT
+
+STARTED 21 Dec 2026, 06:52:44 AEDT · restart · academic entry from recorded continuation; next highest-priority eligible university and outstanding COORD cases
