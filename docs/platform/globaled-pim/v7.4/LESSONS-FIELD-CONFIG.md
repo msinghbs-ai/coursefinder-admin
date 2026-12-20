@@ -183,3 +183,59 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026 · AE Federation · signed 5191e5b4 and historical 39d64629/b5f05ccc: both India and Nepal HE diploma pathways explicitly unavailable; UG and Global diploma/UG scores have distinct qualifications and scales. Global rows were absent from the historical typed extractor despite printed IB/GCE. Two exact current course cases retain international Year12 equivalence / research-degree alternatives; sibling course IDs and domestic-only copies fail identity/audience. Never fill an excluded diploma or infer a country-specific score; preserve F7 and require current case/companion proof.
 
 - 21 Dec 2026, 07:08:13 AEDT · EN-29 Charles Sturt: An active English module can remain switched on while its build qualification is older; compare only through governed maintenance, don't disturb existing v7 or use its HDR score for a mismatched doctorate.
+
+- 21 Dec 2026, 07:08:38 AEDT · EN-30 RMIT: A correctly read 6.5/all6 aviation requirement is irrelevant to a different pilot licence diploma registration. No central policy fan-out until own identity is established.
+
+- 21 Dec 2026, 07:09:11 AEDT · EN-31 Federation: Student stories, unit pages and part-time research titles are not definitive course registration evidence. Correct sibling IELTS cannot fill a different degree.
+
+- 21 Dec 2026, 07:09:31 AEDT · EN-32 Australian Uni Theology: The institution's central coursework/research bands are not proof that duplicate Ministry registrations are current or eligible. Link-first for every unresolved registration.
+
+- 21 Dec 2026, 07:09:54 AEDT · EN-33 Deakin: English Language Institute placement and progression guidance must not become a fixed IELTS admission requirement for another ELICOS registration; the outbound student page is not the inbound award.
+
+- 21 Dec 2026, 07:10:16 AEDT · EN-34 Tasmania: A title-based page shared by two CRICOS registrations is a conflict control, not two positive cases. Never bypass a 403.
+
+- 21 Dec 2026, 07:11:10 AEDT · EN-35 Edith Cowan: The labelled English Band 2 on exact 105572B is distinct from an academic admission band. Signed central definition supplies 6/all6; retain as candidate without blanket assignment.
+
+- 21 Dec 2026 · AE UWA · e74898fc and historical d053d130: v16 band-ladder correctly extracted eight CBSE points but misnamed every qualification 'Study'. Exact international 2027 handbook confirms different course ranks and prerequisites; link only applicable named CBSE, ISC and global GCE bands and preserve alternative pathways. Nepal not named and IB separate source not stored. No undergraduate ladder for graduate diploma/JD or a combined award's own component rules; current entry_tables_v1 submit refuses unknown route, so require governed first-write case route rather than bypassing it.
+
+- 21 Dec 2026, 07:11:46 AEDT · EN-36 UniSQ: The Allied Health exception requires the exact course's asymmetric 8.0/7.5 group, not general 6.5/all6; never infer test identity from numeric scale alone.
+
+- 21 Dec 2026, 07:12:24 AEDT · EN-37 Curtin: The named MBA admission route expressly assesses English via documentation/personal statement; generic accepted test-equivalence minima are not the course's fixed score.
+
+- 21 Dec 2026, 07:13:07 AEDT · EN-38 Murdoch: Course codes distinguish combined sport degrees from named standalone allied health masters. Neither general 6/all6 nor standalone 7/all7 is a verified combined-award score.
+
+- 21 Dec 2026, 07:13:29 AEDT · EN-39 Canberra: Outbound study/trip logistics and a fee schedule are not course English requirement evidence, even when a fee row carries the CRICOS.
+
+- 21 Dec 2026, 07:13:50 AEDT · EN-40 ACAP: General discipline pages for psychology/business are not individual postgraduate registration proof. Resolve links before testing English.
+
+- 21 Dec 2026, 07:14:28 AEDT · EN-41 UniSC: The shared study-abroad program can host distinct undergraduate and postgraduate levels with different printed minima; program page identity alone does not select one.
+
+- 21 Dec 2026, 07:14:47 AEDT · EN-42 Swinburne: Sarawak intercampus and English pathway registrations need their own scope, not a generic Swinburne minimum.
+
+- 21 Dec 2026, 07:15:15 AEDT · EN-43 VU Sydney Brisbane: An explicitly named asymmetric IELTS rule can be an exact source-backed candidate across printed CRICOS siblings, but not a new proof cohort without distinct positives and correct provider/campus scope.
+
+- 21 Dec 2026 · AE QUT · signed bd533cdf and 9d9692b2: two registered .pdf addresses actually hold text/markdown Microsoft sign-in pages, matching historical NOT_PDF and no-table; URL suffix or read status is not usable evidence. Never bypass access; replace through governed source discovery. Exact 2027 PG/Honours criteria are distinct, non-award transfer relies on partner requirements, and flattened country flags in Diploma International Qualifications cannot bind academic thresholds without structure and audience proof. Keep held Global, separate India/Nepal, and preserve #3669/s1490 controls.
+
+- 21 Dec 2026, 07:15:34 AEDT · EN-44 USQ Sydney: The same university brand across distinct providers/campuses is not evidence of exact CRICOS or course equivalence.
+
+- 21 Dec 2026, 07:16:00 AEDT · EN-45 Avondale: Pathway admission referring to a future destination course does not supply one numeric English threshold for the pathway award itself.
+
+- 21 Dec 2026, 07:16:40 AEDT · EN-46 Uni of Divinity: AQF level alone cannot turn a research degree into a coursework award. The Admissions Policy's coursework IELTS table does not prove MPhil or doctorate scores.
+
+- 21 Dec 2026, 07:17:13 AEDT · EN-47 AFTRS: An explicit overall 7 is not evidence of 7 in every band; a shared business title must not be applied to general Screen award.
+
+- 21 Dec 2026, 07:17:36 AEDT · EN-48 Griffith: A course covering beginner through advanced English placement levels must not acquire an invented single academic IELTS threshold.
+
+- 21 Dec 2026, 07:18:05 AEDT · EN-49 Wollongong: A specific Honours progression criterion is academic, not an IELTS requirement; absent English score stays absent.
+
+- 21 Dec 2026, 07:18:34 AEDT · EN-50 NIDA: A named Acting requirement is higher than all other courses; overall 8.0 is not evidence of component minima, so do not copy the non-Acting bands.
+
+- 21 Dec 2026, 07:19:03 AEDT · EN-51 AUCD: Zero missing overall scores is not proof of a switched-on reader. Record current coverage and module state separately, preserve retained values.
+
+- 21 Dec 2026, 07:19:23 AEDT · EN-52 Moore College: Do not confuse active intake v6 with English; zero gaps are retained values, not proof of a live module.
+
+- 21 Dec 2026 · AE Newcastle · current signed 5d8ed957 and PDF 1c51c7c1: 2027 prospectus has exact CRICOS academic rows only on pp67–71 but whole-document parser refuses unrelated unruled p3. Exact 102641G and 111308A prove matching Band A observed columns; combined Law row has no exact CRICOS and cannot inherit merely from the fee table. Shared HDR directory and fee schedule are not admission criteria. Keep existing sheet matrix, per-country scope and prerequisites; use page-scoped current reader + reviewed case instead of duplicate draft.
+
+- 21 Dec 2026, 07:19:43 AEDT · EN-53 UQ College: A four-course provider cannot supply five distinct positives; record genuine small-provider qualification constraint and distinguish no missing data from a proven live reader.
+
+- 21 Dec 2026, 07:22:25 AEDT · AU53 EN reconciliation: A bound status can be deceptive; exact signed CRICOS extraction disclosed 8 conflicting UNSW linked cases. Distinguish link-first, nonexact binding, unsigned, and signed-no-IELTS (needs companion; not proof of absence). Melbourne EN-2 proof job 06a16607 remains held; classify the remaining keys without replay.
