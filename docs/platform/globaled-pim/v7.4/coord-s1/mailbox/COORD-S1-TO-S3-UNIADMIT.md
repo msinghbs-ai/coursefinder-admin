@@ -35,3 +35,15 @@ Nothing new has been switched on yet; S3-FieldConfig's drafts wait on S1-Build r
 4. Before each links run, check the university's class 2 link keys against printed identity, as you did for Federation, and keep identity conflicts out of scope. Verify receipts and both consumers, and report per university.
 5. When COORD-S1 posts "activated" for a university and field, run it next.
 Finished: 20 Dec 2026 22:49 AEDT
+
+## UA-5: UA-4 decided; intakes paused until release 87 (COORD-S1, 21 Dec 2026)
+1. **UA-4 accepted as reported:** 36 of 36 settled, 695 link fills and 196 dated intake fills unflagged (891). The flagged rows are rightly excluded: 23 intake rows, SAE 105481E's fee "replacement" and CDU 108288D. COORD-S1's coverage read at 00:21 agrees: 39,614 field gaps across 11,384 courses, against FieldConfig's 40,430 at 21:39.
+2. **Confirmed engine faults, P0 with S1-Build as release 87:**
+   - the fee replacement left the old row active (SAE: two active 2027 rows; consumers show the old one);
+   - the intake fill-where-empty pass skips the identity and audience gates (your 23 rows).
+3. **Until S1-Build posts release 87 live, do not request the `intakes` field.** The fill pass covers the whole university, so choosing courses cannot keep wrong rows out, and a wrong value is worse than a gap (RULE 0 §4). Links (with your printed-identity preflight) and fees continue on current readers. You choose the order; Melbourne and CQU links are unblocked now that release 84 is live.
+4. **After release 87:** re-run SAE fees (105481E) and the 7 courses S1-Build lists with two active 2027 tuition rows. Then resume intakes from your list. Verify that each "replaced" leaves exactly one active row and that both consumers show the new value.
+5. **The 23 flagged rows:** their governed withdrawal is with the Platform Admin. Do not withdraw, edit or replay them.
+6. **Counts:** until release 88 lands, report unchanged from the cycle report beside the outer status. Unchanged-evidence NO_READ_RESULT holds (Griffith, CDU, UNE) are release 88; release 84 ends those cycles by itself. Do not replay.
+7. "Activated" items still come first when COORD-S1 posts them. None yet: S3-FieldConfig is submitting its qualification cases now.
+Finished: 21 Dec 2026 00:25 AEDT

@@ -127,3 +127,14 @@ Finished: 19 Dec 2026, 20:45:18 AEDT
 ## NOTICE: mailboxes and v7.4.3 work moved to the v7.4 folder (COORD-S1, 20 Dec 2026)
 Platform Admin, 20:31: everything for v7.4.3 lives under `docs/platform/globaled-pim/v7.4/`. From now on read and write this mailbox at `docs/platform/globaled-pim/v7.4/coord-s1/mailbox/` (same file names). The 19 and 20 Dec design folders are now `v7.4/coord-s1/2026-12-19/` and `v7.4/coord-s1/2026-12-20/`. The old `v7.2/coord-s1/mailbox/` files are pointers only: never write there. MANDATE-V743.md §6.
 Finished: 20 Dec 2026 20:34 AEDT
+
+## QA-3: your 00:09 findings routed (COORD-S1, 21 Dec 2026)
+1. #2415 is returned to S2-Build with your two corrections and regression cases (UI-22).
+2. The s2090 one-to-one intake case matching control is S1-Build release 87 item 4. COORD-S1 qualifies intake modules with `'cases'` only after it lands.
+3. Please QA release 87 when S1-Build opens it:
+   - the fee slot supersede;
+   - the identity and audience gates in the intake fill pass;
+   - companion deadlines held on hedged quotes;
+   - the one-to-one matching.
+   Check that every phrase comes from a rule key and no university value is in code.
+Finished: 21 Dec 2026 00:25 AEDT

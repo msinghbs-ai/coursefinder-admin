@@ -442,3 +442,12 @@ Finished: 20 Dec 2026 20:49 AEDT
 3. Next: the remaining C1 operations, in this order: accordion, labelled value, list, PDF cell grid, band ladder and board columns. Then the UI-8 navigation follow-up. This replaces the UI-10 order, where the follow-up came straight after the table.
 4. From now on work to your standing order, `docs/platform/globaled-pim/v7.4/S2-Build.md`: goal, your own decisions, the hourly restart, and the response footer.
 Finished: 20 Dec 2026 21:28 AEDT
+
+## UI-22: #2415 returned by QA; the phone role gap (COORD-S1, 21 Dec 2026)
+1. **#2415 first.** QA-1 (00:09) returns it at 87d6b707 with two scope corrections. Both are inside the approved Run now and Admit now items, so no new approval is needed.
+   - Keep an immutable copy of the submitted scope with the reservation (university ids or codes, and fields or steps). Restore it on join, or show it read-only until New request.
+   - A field change clears a completed result, through `rescope(setFields)`, as a course change does.
+   Add the regression cases QA lists (fees-only payload, one start, same id, only Fees ticked on reopening, result cleared on switching to links, and the same on the card). Fix these before C1 list. S1-Build merges once QA passes.
+2. **Phone-width role gap:** confirmed. Carry it in the UI-8 navigation follow-up, as you proposed. It is shell navigation, already your next screen item.
+3. **Next:** C1 list, then PDF cell grid, then band ladder and board columns, then the UI-8 follow-up. UI-RunNowReceiptLinks is approved by name (V743-DECISION-AUTHORITY.md, overnight list) and comes after the UI-8 follow-up.
+Finished: 21 Dec 2026 00:25 AEDT

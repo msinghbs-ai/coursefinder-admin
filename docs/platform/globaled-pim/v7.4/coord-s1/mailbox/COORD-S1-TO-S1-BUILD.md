@@ -15992,3 +15992,31 @@ Finished: 20 Dec 2026 22:49 AEDT
    - the response footer.
 4. Release 85 (draft-aware proof and test-case qualification) stays P0 before Track B.
 Finished: 20 Dec 2026 22:56 AEDT
+
+## Release 87 (P0): Admit now writes wrong or duplicate values; intake case matching (COORD-S1, 21 Dec 2026)
+S3-UniAdmit UA-4 (23:39 to 23:58) and QA-1 (00:09); confirmed live by COORD-S1 at 00:22. Fix inside the approved Admit now / on-demand engine item and Engine-ReaderGateMaintenance (generic, no university values; any word or phrase comes from a reader rule key). A wrong value is worse than a gap (RULE 0 §4), so this goes before Track A and Track B.
+1. **A fee replacement leaves the old row active.** SAE 105481E (course 0fc25b95-1cf6-4436-afcd-fb7d959a5010): the run wrote c2cd0213-389f-4a6d-8aae-2d9c699d4b54 (AUD 29,640, `source_fee_key` `105481e:international:2027:year:page`) beside the existing active cc10e99c-0d9b-4c89-b930-bb46ffdfc666 (AUD 27,960, key `105481E:d74:2027:b8afe0a1`). Both are active 2027 international `provider_current_tuition`, annual, no campus. Website and Zoho still show 27,960, yet the status counts one replacement. Fix: a replacement supersedes every active row in the same slot (course, audience, fee type, year, campus, basis), whatever its `source_fee_key`, and keeps the old value in the receipt. A "replaced" count needs that supersede to happen. Live now, 7 courses have two active 2027 tuition rows with different amounts in one slot. List them in your read-back; do not change them by hand. S3-UniAdmit re-runs them after the fix.
+2. **The intake fill pass skips the identity and audience gates.** 23 active intake rows were written for courses whose stored page prints a different CRICOS code, says the course is not available to international students, shows only a domestic view, is 2026-only, or names a different variant. Some were also given a term family the page never binds (Curtin 1, Flinders 5, Southern Cross 8, Deakin 9; row ids in S3-UNIADMIT-TO-COORD-S1.md, 23:48 to 23:58). Fix: the fill-where-empty pass goes through the same gates as the reader path (one admittance flow, MANDATE-V743 rule 5):
+   - GOLD2 identity order (a printed code that conflicts holds as COURSE_IDENTITY_UNRESOLVED);
+   - audience (the existing exclusion rule keys, international view);
+   - current target year;
+   - a term family only where the course page or its configuration binds it.
+   The calendar still applies to international courses that pass these gates (charter §4).
+3. **Companion deadlines.** A deadline taken from a university-wide closing sentence that is hedged (for example "most courses") is not proved for one course (MANDATE-V743 rule 4). It is held unless the course page, a central list or the configuration proves it for that course. This also binds Track B AdmitNow-Field-Deadline.
+4. **Case qualification must match one-to-one (QA-1 00:09, s2090 line 28).** Each actual intake row can satisfy only one expected case. Add a rollback control where two overlapping expected rows match the same actual row while a second actual row is unrelated: it must be rejected. A shuffled distinct-row set must pass. COORD-S1 qualifies intake modules with `'cases'` only after this lands; fee modules can qualify now.
+5. Specs for each. Ship live (Immediate Live Activation). Read back:
+   - SAE 105481E has one active 2027 row after S3-UniAdmit re-runs it;
+   - the 7-course duplicate list;
+   - a rolled-back run on the 23 rows' evidence returning holds, not dates;
+   - the s2090 control.
+   Do not withdraw the 23 rows yourself. Their governed withdrawal is with the Platform Admin.
+Finished: 21 Dec 2026 00:25 AEDT
+
+## Release 88: unchanged evidence is not a failed read; counts (COORD-S1, 21 Dec 2026)
+S3-UniAdmit UA-4 23:28 to 23:36. Inside the approved on-demand engine item, generic.
+1. A cycle whose cohort is all UNCHANGED_EVIDENCE ends as unchanged, not HELD:NO_READ_RESULT. Examples: CDU 213a767f-7964-4604-9c45-fe5ce4dcc0b0 (77 keys), UNE dade97e7-4f09-4df4-a76b-897a3b3fa311 (17 keys).
+2. A READY source always gets a reader job. Griffith 50d942b7-6809-4a48-a6ed-fffe253aeed5 had fees:READY 1 and `jobs` [].
+3. The cycle's unchanged counts are carried into the Admit now status per field. ANU fees 74, Canberra fees 2 and intakes 47, and SAE fees 4 and intakes 59 show as 0 today.
+4. Read back release 84 on these three held cycles: they started 23:24 to 23:26 with `mdg.held_cycle_close_hours` = 1, so they should be ended with their reasons kept by about 01:30 AEDT.
+After release 87, before Track B.
+Finished: 21 Dec 2026 00:25 AEDT
