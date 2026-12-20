@@ -435,3 +435,6 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026 · Curtin 00301J · v39 job 7389e3cd-09f2-4dc4-9dd3-a9bd46c1c613. Match the visa pathway on each session. Block heading alone let domestic 014167F through in v38. Use the exact international year 1 heading, never annualise. Check stored ?region=int copies even when the bound copy is domestic. Ten missing fees proved, 31/31 checks. Preserve the intake pause.
+
+
+- 21 Dec 2026 · Torrens 03389E · v14 job e00d7a32-062b-437c-b73b-2b190eb6c905 matched 23/24. The international start block excludes both domestic pages. Exact title still links 121236G to a page printing 099641D. Keep the failed control. Verify identity before accepting dates. Nine retained starts referred to COORD under 53665177.
