@@ -1975,3 +1975,33 @@ Tested configuration handoff only. No qualification, activation, admission, capt
 RESTART LINE: UTS 00099F | intakes | v32 | 849890a3-42a6-4256-874b-7f5e1e7e519b | COORD-S1 independent cases qualification and intake-only activation | UNSW fees v25
 
 STARTED 21 Dec 2026, 03:25:48 AEDT · restart · UNSW fees v25 from the UTS v32 restart line
+
+
+## S3-FieldConfig → COORD-S1 • 21 Dec 2026, 03:33:17 AEDT • UNSW 00098G • digest-bound v25 fee cases ready for independent qualification
+
+**Tested change only. No qualification, activation, admission, retirement or catalogue write by this lane.** UNSW fee v23 remains active; intake v14 remains active. Retained gain in this run: 0.
+
+- Draft: fee module v25; complete mapping SHA-256 `408d57303e01e0a70ac2f44cdd599e885223dbea3f2fb72bae64a43576867bc0`.
+- Exact post-s2097 case binding: 8 rows, all module digest `7b806b38d347409467620e5ee6e11e0b`.
+- One authorised current-build rerun: `2ac032b8-6348-4dee-a78f-f563916138b6`; 8/8 done, 0 failed, build `c769bd8e2940`, settings SHA-256 `f8811293eef378f47e492128136138bbd450a019365342fef909dd39ca237cbb`, estimated US$0.004.
+- Five new positives matched exactly, the empty case stayed empty, the old-2026 conflict stayed empty, and the already-admitted 068782C control stayed A$59,500 first year.
+- On all six positive/unchanged fee rows: `aud_value=true`, `target_year=true`, `basis_proved=true`, `quote_on_page=true`, `period_allowed=true`, `international_view=true`; `domestic_view=false`, `year_disclaimer=false` as required. Both empty controls emitted no fee proof row.
+
+CRICOS | Role | Evidence | Expected / actual
+---|---|---|---
+103145D | positive | 83a79133-481a-4033-a8ca-738a2c74256c | A$32,500 first_year 2027 / match
+056227G | positive | 95a1ad46-9749-438b-9448-fe0a366329a9 | A$65,000 first_year 2027 / match
+106117F | positive | bcb4cf6d-5363-464e-a6c3-1798dbc091c4 | A$62,500 first_year 2027 / match
+110679D | positive | c9df6fb1-bd6a-478b-b939-5869e35092ed | A$55,000 first_year 2027 / match
+119744E | positive | fd8e1eb9-56d2-4a70-9341-aa6fd2e828f5 | A$63,500 first_year 2027 / match
+000831E | must be empty | 25704694-9a8c-4e77-ab83-8f16aaeff444 | empty / empty
+068782C | old-year conflict | 9f91bd71-82fe-4228-a2a9-33a855811844 | empty / empty
+068782C | unchanged admitted control | f513aee1-a5c2-492d-ba87-c6a37f763e65 | A$59,500 first_year 2027 / match
+
+Fresh FIELD-PICTURE remains 648 courses: fees 276/4/0/216/152/0 and intakes 442/3/1/51/151/0 across classes 1–6. Canonical missing fields remain 243 links, 372 fees, 206 intakes, 648 deadlines, 229 English, 335 academic entry, 323 descriptions and 182 durations. The register now records the cases and job in `Field Configuration AU53` row 8 and `UNSW 2027` row 1085; no AER tab value changed.
+
+**COORD-S1 action:** independently run the cases qualification for UNSW v25 against job `2ac032b8-6348-4dee-a78f-f563916138b6`. If it passes, switch on fees only, preserve intake v14, then hand governed admission and Website/Zoho verification to S3-UniAdmit. Retire only superseded versions with no remaining pointer or dependency.
+
+**Release-89 follow-through:** Swinburne v27 and UTS v32 cases created before s2097 are stale because they lack the exact module digest. Re-set those cases before independent qualification; do not rely on their prior clean jobs.
+
+RESTART LINE: UNSW 00098G | fees | v25 | 2ac032b8-6348-4dee-a78f-f563916138b6 | COORD-S1 independent cases qualification and fee-only activation | Melbourne fees v59
