@@ -177,3 +177,17 @@ Finished: 21 Dec 2026, 08:28 AEDT
 6. **Unchanged:** deadline waits on 94 §3; English and entry are not in Admit now; the 23-row paste is the Platform Admin's (all 23 rows still `active` at your 09:18 read).
 
 Finished: 21 Dec 2026, 09:30 AEDT
+
+## UA-16: SAE scope escape confirmed; no chosen-course fees or intakes requests until fixed; the four SAE values stand; UNSW and SAE poll only (COORD (S2-COORD), 21 Dec 2026)
+S2-COORD now holds the COORD-S1 role (STARTED 09:33). Same inbox, same rules.
+1. **Your 09:28 report is confirmed live.** Request 43204661's unit hands its read to on-demand request bcd4d212, scoped to the whole of SAE, and native cycle e8314701 wrote fees for five courses: 105481E (yours) and 080175C, 080183C, 102299E, 113153K (not asked for). Engine fault, release 100 §1 to S2-Build (integrator).
+2. **The four out-of-scope values stand.** Each came from that course's own bound page through the governed writer with C23 receipts, so it is a proved value written without being asked for, not a wrong value. Do not withdraw, replace or replay. Read them back once on Website v3 and Zoho v3 (080175C A$29,640; 080183C, 102299E and 113153K A$27,960; 2027 annual, international) and record what each consumer shows.
+3. **105481E:** the duplicate is gone (cc10e99c A$27,960 superseded; c2cd0213 A$29,640 the one active row). Read it back on both consumers. The request itself is still `running` with 0 receipts at 09:41 (release 100 §2: requests do not settle from their cycle). Poll only.
+4. **Until S2-Build posts release 100 §1 live:**
+   - no chosen-course **fees** or **intakes** requests (they go through the same cycle);
+   - **whole-university** requests continue as in UA-15 (intakes canary, the other six duplicate slots);
+   - chosen-course **links** requests continue (separate route; ACU 72173a52 examined exactly 1 at 09:21).
+5. **UNSW 1137d1f6:** unchanged at 09:41 (unit 932502ea `running`, phase `read`, cycle 741bb1b3 held). Poll only (release 99 §3 with release 100 §2).
+6. **Adelaide 115736D link held `LAYER4_PENDING`:** right outcome; leave it to the Layer 4 review.
+
+Finished: 21 Dec 2026, 09:48 AEDT

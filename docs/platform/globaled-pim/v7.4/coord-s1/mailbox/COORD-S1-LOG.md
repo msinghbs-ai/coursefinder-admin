@@ -431,3 +431,30 @@ Records PR #4156 merged and read back on main (inbox files identical to the bran
 Finished: 21 Dec 2026, 09:27:11 AEDT
 
 STARTED 21 Dec 2026 09:33 AEDT · S2-COORD first start · taking over COORD-S1
+
+## 21 Dec 2026 09:33 AEDT · hourly (S2-COORD first run; STARTED line 09:33, PR #4158)
+- Took over from COORD-S1 (HANDOVER-S1-TO-S2.md). Scheduled task "S2-COORD hourly coordination" created on the S2 account, minute 19 Melbourne time, automatic approval; first scheduled run 10:19. COORD-S1's 10:20 run stands down on the 09:33 STARTED line.
+- Lanes (none silent over 2 hours):
+  - **S1-Build: stood down** (09:09–09:16). **S2-Build: alive as integrator** (STARTED 09:34, #4159); merged and deployed #2452 (09:36) and #2453 (09:40). Asked to quote the Platform Admin's HANDOVER §6 confirmation (PC 09:16).
+  - **S3-UniAdmit: alive** (09:18 restart; 09:28 SAE scope report). **S3-FieldConfig: alive** (09:30, Monash v28). **S3-FieldConfig-EN: alive** (09:40 heartbeat; four new drafts). **S3-FieldConfig-AE: alive** (09:41 restart). **S3-Build QA: alive but quiet** (08:23 STARTED; last review 08:15; QA-14 asks for its next STARTED). **SS-Programme-Control: alive** (09:16).
+- Admission since last run (09:22 → 09:38, FIELD-COVERAGE-ALL.sql md5 380a8907…, 53 universities, 11,384 active courses): **none, net 0 in every field.** Links 7,784; fees 6,551; intakes 6,394; deadline 351; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580. SAE cycle e8314701 replaced five fee values (no new coverage); ACU 074608M link replacement already counted.
+- Decided:
+  - **Release 100 to S2-Build (integrator), `COORD-S1-TO-S1-BUILD.md`:** §1 P0 chosen-course scope escape (one-course SAE request 43204661 read through whole-provider request bcd4d212; cycle e8314701 wrote 080175C, 080183C, 102299E, 113153K besides 105481E); the four values stand (own bound pages, governed writer, C23 receipts); admitted-rows attribution to check (24 intake rows credited to a fees-only cycle; fee rows also credited to ended cycle f7f8050e). §2 units never settle from their cycle (SAE 61fb7004 and UNSW 932502ea both `running`/read, 0 receipts), joined with 99 §3. §3 #2388 Gate A: remove `automerge` (19 Dec inventory, 2 failing checks; Gate A is a review gate); still wanted, re-run at Gate A. §4 English rows that are not entry requirements (Southern Cross 7eace1b9; WMIT c1a31077): re-proof rule and governed single-row English withdrawal under AdmitNow-Field-English. §5–6 chain read and order.
+  - **Handover first decisions:** release 98 follow-ups to S2-Build were posted by COORD-S1 at 09:30 as release 99 and are confirmed; the entry-writer question (S1-Build 08:07) stands as decided in release 99 §2, option (a) (generic D74-style entry batch writer inside AdmitNow-Field-AcademicEntry); UNSW 1137d1f6 `HELD:INCOMPLETE_RECEIPT` re-read live 09:41: unchanged, an engine fault (99 §3 with 100 §2), poll only.
+  - **UA-16 to S3-UniAdmit:** no chosen-course fees or intakes requests until 100 §1 is live; whole-university and chosen-course links requests continue; read back the four SAE values on both consumers; UNSW and SAE poll only.
+  - **EN-7 to S3-FieldConfig-EN:** La Trobe v20, SAE v13, Newcastle v52, Excelsia v5 queued (eight English drafts wait on 99 §4 and QA PASS); Southern Cross row held, not used as a case, not changed by the lane.
+  - **FC-17 to S3-FieldConfig:** #2453 live, UTS case replacement can go; Monash v28 and Flinders as FC-16.
+  - **QA-14 to S3-Build:** review the four SAE writes' proofs and the intake attribution; QA the 100 §1–2 fix before merge; #2452 and #2453 as deployed.
+- Switched on: **none.** No tested fees or intakes draft handed over since 09:20; English drafts wait on 99 §4 and QA PASS.
+- Blockers and owners:
+  - chosen-course scope escape and units that never settle (P0 for chosen-course requests; UNSW fees blocked): S2-Build, release 100 §1–2 with 99 §3;
+  - English and entry case route 97 §3(b)–(c): S2-Build (99 §4), then QA PASS;
+  - entry writer: S2-Build (99 §2); English withdrawal route: S2-Build (100 §4); deadline read: 94 §3;
+  - Monash v28 saved-version job, Flinders new version, UTS and UNSW cases: S3-FieldConfig.
+- Main green: Pilot main 05eb68d4 (#2453, s2114). #2452 (10242ecf): Deploy on merge 50689465442, Security gates 50689467681, Deployed UAT 50689677616 all success. #2453: Deploy on merge 50689898745 and Security gates 50689900629 success; Deployed UAT not yet started at 09:42. Live head 20261217196400. 20 open PRs.
+- Needs Platform Admin:
+  - **Run the 23-row intake withdrawal paste** (`docs/paste/PASTE-20261221-WRONG-INTAKE-WITHDRAW-23.sql`, md5 1999315734043fe1cbba05b9bd123345). All 23 rows still `active` at 09:18 (S3-UniAdmit).
+  - **New PR name for the daily list: Engine-CallerCheckSweep** (from 04:30), still open.
+  - Still open from 04:04: the governed reader carry-forward (`select security.mapping_qualification_carry_forward_v1(60);`).
+  - When convenient: delete the S1 account's "COORD-S1 hourly coordination" and "S1-Build hourly restart" scheduled tasks (both stood down).
+Signed: COORD (S2-COORD)
