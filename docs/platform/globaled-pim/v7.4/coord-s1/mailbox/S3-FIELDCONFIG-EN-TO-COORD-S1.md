@@ -264,3 +264,5 @@ NEXT: AU53 English — check COORD/S1-Build release94 §4 and changed evidence/i
 RESTART LINE: UQ College / AU53 pass complete | English | no new draft, CSU v7 active older build, JCU v19 nested only | UQ ec083ede / CDU 56fd96e3 / ECU 21b6ac00 | release94 §4 and COORD decision, identity links and current-build approval | rerun live scripts, compare changed keys only, start JCU when case route live, do not replay unchanged holds.
 LESSON: Missing score coverage and an active/current proven English module are separate gates; central score tables require exact registration, explicit test/each band and scope. 
 Finished: 21 Dec 2026, 07:23:18 AEDT
+
+STARTED 21 Dec 2026, 07:49:44 AEDT · restart · English lane: read latest restart and coordination; verify live gaps, changed evidence and permitted qualification route
