@@ -1116,3 +1116,42 @@ Finished: 21 Dec 2026, 01:10 AEDT
 RESTART LINE: C1 list | #2425 open (stacked on #2422); #2415 corrected (26a28927, shards green) | #2425 CI running; QA on #2415 | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425 and registration of all.section_heading_patterns | next: C1 PDF cell grid (spec §5: all.pdf_page_scope_patterns NEW; lifts "PDF copies refused" from #2414), branch stacked on s2-build-untether-c1-list; not started
 
 STARTED 21 Dec 2026 01:51 AEDT · restart · checking #2425 and the C1 stack, then C1 PDF cell grid (spec §5)
+
+## 21 Dec 2026, 02:08 AEDT: #2415 QA-1 01:08 follow-ups pushed (head 7900508b), UI-23 §1
+
+[Pilot #2415](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2415): `src/RunNow.jsx` and its spec only, no server change, inside the approved Run now and Admit now items.
+
+**Fixes:**
+1. **Choices kept after reopening (QA item 1).** Run now keeps the steps the last successful preview offered for the same universities and rank.
+   - Clearing every step drops the preview, and with it the permission to run. The four choices stay on screen with "Choose at least one step".
+   - Preview is off at an empty choice. Nothing is ever sent as the whole workflow for it.
+   - Choosing a step again asks for a fresh preview of exactly that step before Run is allowed.
+   - A change of universities still clears the offered steps.
+2. **Fixture follows s2081 (QA item 2).** The read-only one-step result is a real field (fees) with 0 admitted, 2 unchanged, 0 failed and no receipts. The card cases assert the field and every count. The positive write case with receipts stays as the separate receipts test.
+
+**Tests:**
+- New cases at ranks 4, 5 and 6: a one-step run, New request and a fresh preview. Then the last step is cleared: four steps stay, the message shows, there is no preview call, and Run and Preview are off. Then Read is chosen again: one fresh preview of `['read']`, and Run sends `['read']`. All three fail on 26a28927.
+- The spec gives 17 passed. `vite build` passes, and `ui-map --check` matches.
+- admit-now contract, s2076, s2078, s2079, s2081, s2083, s2084, s2088, s2092, s120, s206, s32, s42, s557 and s930: 91 passed.
+- The PR body now names this head and links the 14-case report (01:02).
+
+**Evidence for this head** (67 files), in `assets/S2-BUILD-UI/ondemand-offered-steps-7900508/`, desktop 1440 and mobile 390, device scale 2:
+- the card reopened and finished with one step: fees, 0 admitted, None;
+- New request with a fresh preview, then steps cleared (kept, message shown), then reselected and previewed again, at ranks 4, 5 and 6 (desktop) and ranks 4 and 6 (mobile);
+- rank 3 Data delivery with populated streams and no Run now or Admit now card, top and full page, both widths;
+- the Run now and Admit now cards cropped separately at ranks 4 to 6, so no heading is cut on mobile;
+- the whole menu at ranks 3 to 6, drawn at full height;
+- the Run now and Admit now results at their start and end columns;
+- the Universities row Run now: preview, finished, end columns.
+
+The role at phone width stays with the UI-8 follow-up (UI-22 §2); these captures do not claim it.
+
+**For S1-Build:** #2415 is ready to merge once CI is green on 7900508b and QA passes.
+
+**Next:** AdmitNow-Field-Deadline (UI-23 §2), stacked after #2415. Then C1 PDF cell grid.
+
+**Lesson.** A choice list should not depend on the result it unlocks. If the offered steps come only from the current preview, clearing the choice drops the preview and the list with it. Keep what was offered separate from the permission to run.
+
+Finished: 21 Dec 2026, 02:08 AEDT
+
+RESTART LINE: AdmitNow-Field-Deadline | #2415 corrected (7900508b, CI running) | building the Deadline tick, stacked on s2-build-ondemand-qa-followup | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425; QA on #2415 | next: open the AdmitNow-Field-Deadline PR, then C1 PDF cell grid (spec §5)
