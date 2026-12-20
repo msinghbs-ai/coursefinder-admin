@@ -551,3 +551,5 @@ LESSON: Portable-labelled is not accepted proof: check flags, score parity, exac
 Finished: 21 Dec 2026, 09:37:21 AEDT
 
 STARTED 21 Dec 2026, 9:40:39 am AEDT · restart · Australian University of Theology Limited English, then remaining live-order cohorts
+
+STARTED 21 Dec 2026, 9:45:42 am AEDT · restart · Australian University of Theology Limited English; continue remaining English-only cohorts from latest restart line and current COORD direction.
