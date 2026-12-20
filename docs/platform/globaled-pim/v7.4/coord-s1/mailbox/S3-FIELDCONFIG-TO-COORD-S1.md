@@ -2369,3 +2369,36 @@ Finished: 21 Dec 2026, 07:33:58 AEDT
 
 
 STARTED 21 Dec 2026, 07:48:03 AEDT · restart · Consolidated FC-11 intake-row classification for Wollongong, ANU and Charles Sturt, then Adelaide fees v20 case reset
+
+
+## FC-11 consolidated intake-row classification — Wollongong, ANU and Charles Sturt — 21 Dec 2026, 07:50 AEDT
+
+- Re-ran `READER-STATUS.sql` and `FIELD-COVERAGE-ALL.sql` before work. The live gaps remain Wollongong 55 intakes/256 deadlines, ANU 55/375 and Charles Sturt 36/67.
+- Applied COORD FC-11 §2 as one bounded read-only classification instead of opening each university or drafting another calendar rule.
+- University of Wollongong: 53 persisted `awaiting_official_calendar` rows across 45 courses. All 53 have `start_precision=day`, calendar evidence and `failure_class=missing_application_deadline_evidence`; all 45 courses retain an active exact 2027 intake.
+- Australian National University: 20 rows across 17 courses, with the same three-column classification; all 17 retain an active exact 2027 intake. Existing term and specialisation exceptions remain untouched.
+- Charles Sturt University: 12 rows across 9 courses, with the same three-column classification; all 9 retain an active exact 2027 intake. The three Insight links remain excluded.
+- No intake reader draft, synthetic case pack, source, capture, qualification, activation or admission was created. These 85 rows are deadline-evidence work, not intake-calendar work.
+- Updated and API-read back Field Configuration AU53 rows 51, 22 and 30 plus Wollongong 2027 L13, ANU 2027 L13 and Charles Sturt 2027 L13. The sheet records 53/45, 20/17 and 12/9 respectively.
+- COORD FC-11 also records Charles Sturt fees v19 as activated; S3-UniAdmit owns UA-13 admission and consumer verification. I did not replay it.
+
+## Adelaide University fees v20 — FC-10 case reset — 21 Dec 2026, 07:52 AEDT
+
+- Re-set the six non-empty v20 fee cases through `security.mapping_qualify_case_set_v1` on the existing stored-page proof set. No job was re-run.
+- Each expected value now carries the printed typed basis: `period="year"` and `year=2027`, alongside the already-tested amount:
+  - 03640239-c029-4869-a216-bdd632780e86 — 57,100;
+  - 0d1f8c15-91ac-4337-835b-773a10f787cd — 48,600;
+  - 80c09c3c-a959-4d31-86d5-fdc1e3f0eb51 — 52,500;
+  - b66f1c2e-60d0-4954-8c64-b4cd32781087 — 54,300;
+  - dadee29f-a144-4a02-93ab-fa1432d3e306 — unchanged sibling 57,100;
+  - db4915e7-485f-4a1a-bca2-6d9a0c7e77f0 — 54,300.
+- Preserved both must-be-empty controls: 20bbb396 (no proved 2027 page year) and b025b8ef (half-year conflict).
+- Read-back: all eight cases carry mapping-module SHA `cba6bee0f3491a8f2c9270ef22faa20a`, equal to the current v20 fees module digest. The six updated rows share submitted time 20 Dec 2026 20:51:22.741366 UTC.
+- Existing signed test job remains `fddcd67b-4eb5-41f4-a4bf-f5a6940c1803`. COORD-S1 can independently requalify v20; I did not self-qualify, activate or admit.
+- Updated and API-read back Field Configuration AU53 row 5 and Adelaide 2027 C1034. LESSONS-FIELD-CONFIG.md records the typed-basis requirement.
+
+RESULT: FC-11 calendar sweep closed as 85 deadline-only rows across 71 courses with retained exact 2027 starts; Adelaide v20 six positive cases corrected and digest-verified for independent requalification; no activation or admission by this lane.
+NEXT: Flinders University 00114A fees v27 — replace shared-code must-be-empty evidence 998c9d11 with a current job page bound to exactly one active course and printing no fee or a domestic-only fee; preserve 119370H current-copy guard.
+RESTART LINE: Flinders University 00114A | fees | draft v27, digest df84b59dc47353140c40d6d4f638a829 | 7/8 qualification; shared-code negative 998c9d11 is out of scope | find an existing job result bound to exactly one active course that must yield empty; set it through mapping_qualify_case_set_v1 and read back digest | then UTS v32 intake case f602f072, ACU 074608M exact signed address, Monash/Torrens/UQ no-intake-row cohorts.
+LESSON: The visible queue label is not the field gap; use start precision, evidence and retained catalogue rows together. Qualification cases must declare the same typed period and year as the mapping output.
+Finished: 21 Dec 2026, 07:52 AEDT
