@@ -2084,3 +2084,5 @@ Read FC-8 after the Charles Sturt hand-off.
 The Google register was corrected and read back at `Field Configuration AU53` rows 9 and 20. No published value changed. Proceeding to the residual older-build readers; UNSW, Melbourne and UTS are already parked for release 93 §1, so RMIT is the next unblocked high-volume fee reader.
 
 RESTART LINE: Swinburne 00111D + UTS 00099F | intakes v28 + fees/intakes v32 | ad8314a9-220e-4891-8c76-a65b4aec5e76 + existing UTS jobs | cases corrected; COORD-S1 qualification after release 93 §1 | RMIT fees v21
+
+STARTED 21 Dec 2026, 04:50 AEDT · restart · RMIT fees v21 from the latest durable restart line
