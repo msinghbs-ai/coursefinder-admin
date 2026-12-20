@@ -72,3 +72,10 @@ STARTED 21/12/2026, 05:54:09 AEDT · next university · Victoria University Engl
 RESTART LINE: Victoria University 00124K | English | existing v35/v36 partial unchanged | stored 91c3b053-e2b6-427a-8034-9d5cae4d934b | exact link/audience and release 94 first-write/bands | Flinders English next if free.
 
 STARTED 21/12/2026, 05:56:20 AEDT · next university · Flinders English
+
+### EN-9 · 21/12/2026, 05:59:56 AEDT · Flinders · HOLD / evidence gap recorded
+* Live coverage 483/453 English populated/30 missing; 25 missing course URLs, 5 no evidence pin, 13 no identity basis. Existing mapping v26 active, v27 draft; no active English module pointer per register. Retain integrity hold.
+* Central international policy evidence 531b5002-901c-4bf3-acf0-3ff3a82955b2 (hash 6f04c9fb26110ccd11d81fbd7f0e95d806a5be8a22f1f41b6a40676a5cb74426; prior signed job 66649a89-3efe-4545-8214-29f7f365d757): standard IELTS 6 overall, S/W 6 only; do not invent L/R. Named Psychology/education/social-work/speech/nursing/HDR exceptions require exact applicable award binding, not a discipline-title guess for combined awards.
+* 13 changed 2027 stored copies checked: exact 119716J CPSSAR proof-source 388ea733-4d8f-4b92-a254-2886aa3057ad (hash e6c253f7cbe3ffff3d82558b84cf96b9d160b3dc40daf55de24922e15026f1ff, signed current build job 4f625da2-1753-4800-87c8-3eeee7d53239) confirms CRICOS and title but only policy link, no numeric bands. Remaining 12 copies signed job 45601f64-deeb-4bd5-9879-7bdde7da6c9f lack own course CRICOS/IELTS; 119309B exit only. Pinned 121083H physiotherapy marketing page prints 121087D; 121094E occupational therapy prints 121093F; do not substitute. 109283A online audience not open for international applications until later 2027; EAP 109330K placement dependent. 25 existing pins reviewed, no evidence-backed five-case cohort.
+* English row Flinders 2027 E12:J12/L12 updated and read back; K untouched. No draft saved, no new paid capture, no new reader job, no switch/admission; COORD-EN-2 release 94(a)/(b) and exact links/exception binding remain dependency. Reopen only after changed exact evidence/route, not unchanged reruns.
+
