@@ -146,3 +146,8 @@ Extend the existing visual adapter builder (`FirecrawlWork.jsx`, the `data-adapt
   - **No reason field.**
 - **Result:** per university and field, admitted, held (with reason), unchanged and failed; links to receipts and the field trace.
 - **Route:** `admin_ondemand_run_v1` (preview, run) and `admin_ondemand_requests_v1` (status). Design: `../../2026-12-20/V743-ONDEMAND-RUN-DESIGN-AMENDMENT.md`.
+
+## Amendment 5 · 20 Dec 2026 (Platform Admin direction, UI-CoverageCompletenessSimplification)
+- Admission › Coverage & completeness becomes **Course coverage only**.
+- **Removed:** Attributes, Coverage now, Every field / Every registered field, Pipeline & field ETA, Completeness score and daily trend, Admission diagnostics, Link refresh, and the Courses tab selector. They are not moved anywhere else. The `#coverage` route and the menu entry stay.
+- This replaces the parts of mockup 1 and of the earlier UI-CoverageCompleteness approval that kept those sections. Brief: `../../2026-12-20/UI-COVERAGE-COMPLETENESS-SIMPLIFICATION-BRIEF.md`.

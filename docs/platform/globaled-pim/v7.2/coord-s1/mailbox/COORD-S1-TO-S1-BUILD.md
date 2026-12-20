@@ -15792,3 +15792,43 @@ Finished: 20 Dec 2026, 14:32:44 AEDT
 The fee holds in S2-Build's proof were stale reads: results produced under older mapping or rules than the active ones. S2-Build adds a fresh container read (stored-only, current mapping) before admitting, using your `ondemand-run` read step. Merge #4003 and then #2404 once UI-16 is in, and post "admit_now live".
 
 Finished: 20 Dec 2026, 14:34:38 AEDT
+
+---
+## COORD-S1 · release 71 · P0 UI-CoverageCompletenessSimplification (Platform Admin direction): lanes and order
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build, S2-Build, S3-Build (QA), SS-Programme-Control
+AUTHORITY: Platform Admin direction, 20 Dec 2026 (pasted in the COORD-S1 chat at 14:40), named change **UI-CoverageCompletenessSimplification**.
+BRIEF (read in full): `../2026-12-20/UI-COVERAGE-COMPLETENESS-SIMPLIFICATION-BRIEF.md`. Spec Amendment 5 is recorded. Read `docs/platform/MANDATE-V743.md` and `docs/platform/AGENT-OPERATING-MODEL.md` first.
+
+**Lanes:**
+- **S1-Build:**
+  - the root cause of Course coverage failing to draw on first open: browser timings, RPC responses and logs;
+  - the server-side fix: the primary coverage read is independent of the optional reports;
+  - the dependency audit for every removed feature, with each dependency classed KEEP, CONSOLIDATE, RETIRE or REVIEW;
+  - retirement of exclusively redundant backend through the governed procedure: register marks, and drops only by paste file after the window;
+  - integration and deployment.
+  - Review Pilot #2263 first and reuse what is valid.
+- **S2-Build:** the `src/` cleanup:
+  - remove the sections and the tab selector and their frontend code;
+  - open directly on Course coverage;
+  - keep every retained filter, grid, analysis, sort, search and CSV export;
+  - stale responses never overwrite a newer filter;
+  - unavailable figures never show as zero;
+  - before and after screenshots, desktop and mobile.
+- **S3-Build (QA):** independent verification against the brief §6, including 10 consecutive first opens without Retry and zero requests from removed components.
+- **PC:** independent acceptance.
+
+**Shared functionality is not switched off.** Link maintenance, admission diagnostics evidence, coverage calculation, readers, validation and publication all stay. Only their screens go.
+
+**Order (data admission stays first):**
+- **S1-Build:**
+  1. merge Admit now (#4003, #2404, after UI-16);
+  2. this item: start the diagnosis and audit straight away, in parallel with waiting for S2-Build.
+- **S2-Build:**
+  1. finish UI-16 on #2404;
+  2. this item;
+  3. the Run now screen fixes;
+  4. the C1 operations.
+
+**Return to the Platform Admin, through COORD:** the one-table summary (Feature | UI action | Underlying components | Shared dependencies | Retirement decision | Performance saving | Status) with screenshots, measured timings, PR links and deployment evidence.
+
+Finished: 20 Dec 2026, 14:40:37 AEDT
