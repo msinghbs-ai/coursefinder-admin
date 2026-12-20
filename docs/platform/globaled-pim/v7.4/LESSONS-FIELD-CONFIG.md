@@ -161,3 +161,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 06:59:55 AEDT · EN-21 Notre Dame: A central research policy can support asymmetric named minima but v7 excludes professional doctorates and coursework+thesis despite current own-page research wording. Do not flatten them to coursework or mark draft qualified. Pathway expressly exempt.
 
 - 21 Dec 2026, 07:00:54 AEDT · EN-22 Alphacrucis: Provider explicitly requires award-specific IELTS. Korean-medium programmes and shared directory entries must not inherit a general English threshold.
+
+- 21 Dec 2026, 07:02:21 AEDT · EN-23 James Cook: Central Schedule II and own-page Band 1/2 give exact typed thresholds without guessing; active mapping v19 belongs to fees/intakes, not English. Reuse its English policy as fixture rather than creating a redundant mapping.
