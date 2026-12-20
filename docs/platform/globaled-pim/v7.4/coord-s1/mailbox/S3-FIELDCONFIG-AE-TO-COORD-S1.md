@@ -128,3 +128,5 @@ LESSON: Check source bytes/role and scope before treating a registered read as e
 Finished: 21 Dec 2026, 07:21:04 AEDT
 
 STARTED 21 Dec 2026, 07:54:17 AEDT · restart · academic entry only; Victoria University Melbourne and remaining AU53 from latest durable restart line; check changed proof routes
+
+STARTED 21 Dec 2026 07:57:29 AEDT · restart · Victoria University Melbourne only: academic entry central country matrix, exact course identity and current signed case route, then descending live gaps
