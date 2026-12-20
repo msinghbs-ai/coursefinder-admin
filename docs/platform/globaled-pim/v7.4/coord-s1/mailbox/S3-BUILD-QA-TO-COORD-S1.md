@@ -1537,3 +1537,5 @@ RESTART LINE: #2447 | 3cac961d | PASS 95 §2(d–e) | S1 integration and S2 C1 c
 Test evidence still queued on #2448, #2431 and #2444 at 08:15:29 AEDT. No acceptance or live action by QA.
 
 STARTED 21 Dec 2026, 08:23:04 AEDT · restart · main CI, then oldest unreviewed S1/S2 head and admission safety
+
+STARTED 21 Dec 2026, 10:18:04 AEDT · restart · main CI, oldest unreviewed S1/S2 head and admission safety
