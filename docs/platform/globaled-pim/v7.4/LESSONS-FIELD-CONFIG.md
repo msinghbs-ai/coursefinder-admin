@@ -193,3 +193,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:09:54 AEDT · EN-33 Deakin: English Language Institute placement and progression guidance must not become a fixed IELTS admission requirement for another ELICOS registration; the outbound student page is not the inbound award.
 
 - 21 Dec 2026, 07:10:16 AEDT · EN-34 Tasmania: A title-based page shared by two CRICOS registrations is a conflict control, not two positive cases. Never bypass a 403.
+
+- 21 Dec 2026, 07:11:10 AEDT · EN-35 Edith Cowan: The labelled English Band 2 on exact 105572B is distinct from an academic admission band. Signed central definition supplies 6/all6; retain as candidate without blanket assignment.
