@@ -144,3 +144,24 @@ Live class 4 freshness review found 213 courses with a newer stored HTML copy at
 - The largest gaps are class 4 (stored, reader finds nothing) and class 5 (stored, not bound). Most of them need configuration, not new captures.
 - Class 6 is zero in this snapshot; this alone does not prove all current 2027 source editions, course links or required central documents exist. Verify the source inventory first.
 
+
+## Lessons from the first live Admit now runs (20 Dec 2026)
+
+From S3-UniAdmit (UNSW, Sydney, Monash, UTS, RMIT, Adelaide, CQU, CSU), S3-FieldConfig and S3-Build QA.
+
+1. **Links move first and fast. Fees and intakes do not.** Across 8 universities there were 718 retained writes: 434 links filled, 265 replaced and 19 intake dates. No fees were written. The fee and intake gaps are evidence and configuration gaps, not engine faults.
+2. **A whole field is held by `NOT_BOUND_TO_BUILD`** after a reader build change: UNSW fees v23 and RMIT fees v20. A carry-forward does not fix it when the rules were last checked on the previous year's pages. The rules need checking against current-year pages on the current build.
+3. **`NOT_ACTIVE` fees** (CQU, CSU) mean the university has no fee rules switched on yet. Build them first (step 3).
+4. **Don't trust the status total.** It counted rows examined, not writes (658 against 121 real writes). Release 81 fixes it. Until then, count the writer receipts.
+5. **Check link replacements by kind of page:**
+   - Sydney had 2 links filled with a 2025 archived handbook page.
+   - Adelaide had 41 explicit 2027 `/int/` links replaced with generic degree addresses.
+   - CSU had scholarship and careers articles bound to courses by CRICOS code.
+
+   The link writer has no page-role check. Add a provider rule or binding hold so that articles, archives and other editions never bind, before running links for that university.
+6. **A stored page is often an older edition.** For 213 UNSW class 4 courses a newer copy of the same address is stored. Re-bind to the newest copy of the same address before changing reader rules. Never reset a healthy or locked binding.
+7. **Pages printing another course's CRICOS code** (UNSW 061293K, 097998B, 000949B) stay held. Never repair identity with a pattern.
+8. **One pattern fix can unlock a group.** Removing one trailing condition from UNSW fees v23 read 63,500 and 62,500 correctly (test job 53113284-5179-4e30-b920-66025c86b980). Keep the printed first-year basis; never annualise.
+9. **Central fee pages can be per credit or a programme total.** UNSW prints per unit of credit; AGSM prints programme totals. Never multiply, and match a programme total only by exact unique title and audience.
+10. **`NOT_READ` or no run** means the university already had an open run. UTS had joined a stale scheduled run from 6 Dec; CQU showed `HELD:NO_READ_RESULT`. Report the request id to COORD-S1 and do not replay it.
+11. **A request for chosen courses** writes links and intakes for those courses only. The fresh read still covers the whole university (UI-18).
