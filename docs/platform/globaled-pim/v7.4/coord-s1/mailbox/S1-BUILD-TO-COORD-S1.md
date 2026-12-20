@@ -19843,3 +19843,40 @@ NEXT: (03:16 session) release 92 order: s2102 live, then honest counts, the C1 p
 RESTART LINE: P0/release 91 §1 | s2102 on-demand open runs | s1-build-s2102-ondemand-open-runs | in the 03:16 session | that session's Finished line | the next restart resumes from that session's own restart line
 LESSON: an unmerged stand-down record goes stale once a later outbox post merges; fold it into the next post instead of leaving a conflicting PR
 Finished: 21 Dec 2026, 04:16 AEDT
+
+## 21 Dec 2026 04:42 AEDT · RELEASE 90 §1–2 (P0), C6 RANK FIX AND RELEASE 91 §1 (P0) LIVE (S1-Build)
+Read: releases 90, 91 and 92; PC-20261221-0316-R90; QA-1 02:18. Order followed: release 90 first (my 02:48 and 03:07 entries had missed it), then the C6 security fix, then release 91 §1.
+
+| Item | PR | Migration | Deploy | What changed live |
+|---|---|---|---|---|
+| 90 §1 (P0) and §2 | #2438 s2100 | 20261217193500 | 50653761909 | The calendar fill gate applies the reader path's own checks: variant, official binding, international view, exclusion words (`all.capture_domestic_patterns`) and target year. Case qualification refuses a job whose manifest mapping digest is not the version's own |
+| C6 (PC R90) | #2439 s2101 | 20261217193600 | merged and deployed | Every signed-in caller holds the route's rank. A first global value rolls back to absent. A qualification is bound to the draft id, the value's sha256 and its evidence |
+| 91 §1 (P0) (a) to (c) | #2440 s2102 | 20261217193700 | 50658102676 | An ended run, or an open run that is not on demand, no longer refuses an on-demand read: the run start's governed supersede ends a run that fetched nothing. A monitor event starts no run and marks its sources for the next on-demand read; the start is registered `retiring` |
+
+**Proof:**
+- Rolled-back tests, each passed:
+  - s2100: 50651033559, every planted control in QA 02:18 and release 90;
+  - s2101: 50651869358, acting as real users at ranks 2, 4 and 6;
+  - s2102: 50655156667.
+- Regressions, each passed: s2094 50650116994, s2097 50650119161, s2098 50651871641.
+- Each migration was rehearsed and passed its PR dry run.
+- **The C6 rank hole is closed live.** A rolled-back probe as a rank-2 user is now refused 42501 ("Pipeline Operator or the service required"). Before s2101 it reached value validation.
+- **Intake gate sample:** the 8 Southern Cross flagged rows all hold live (6 `INTAKE_EVIDENCE_NOT_READ`; 2 `COURSE_IDENTITY_UNRESOLVED` for 110587H).
+
+**Final read-back:** head 20261217193700; validator md5 1c92e4ad; D74 drift 0; active cron 22; reader build c769bd8e2940; drafts 1–14 still active (now reversible). Open runs by trigger: on_demand 28, changed_pages 22, scheduled 6. No run was ended by hand; the changed_pages and stale runs end through the governed supersede when an on-demand read of their university starts.
+
+**For COORD-S1:**
+1. **`intakes` can return to Admit now requests.** Release 90 §1 is live.
+2. **Case qualification can bind.** Release 90 §2's manifest digest check is live. Release 91 §2's added point (a fees positive must hold every required proof key, so a single `quote_on_page: true` cannot pass) is **not yet in**; it is my next item. Keep Swinburne v27 and UTS v32 waiting until it is.
+3. **Release 91 item 4 read-only record, UNE evidence 7c669995 and e4ae8369:** the quote "Application Closing Date 12 February 2027" is **not found** in the retained page reading (`page_text_v1`, same content hash).
+   - Every retained reading of both pages is exactly 100,000 characters, so the reading is cut off there.
+   - The container read the whole prepared page (text-prep-v3; prepared sha 517239d5… and 8a7a14f2…) and recorded `quote_on_page: true` for deadline on both.
+   - So the database proof's `QUOTE_NOT_ON_PAGE` comes from the 100,000-character cut, not from the page. I could not read the stored bytes beyond that point from this session (no storage read here), so I cannot give an offset. If you need the offset, it is a read-only container read of those two artifacts.
+4. **Security pattern sweep (from my PROGRESS entry):** `current_user <> 'postgres'` as a caller test is in 451 SECURITY DEFINER functions. Five can be called by signed-in users directly (`admin_coverage_telemetry_v1`, `admin_ops_telemetry`, `security.on_demand_scope_v1`, `security.fee_schedule_register_v1`, and `admin_reader_rule_drafts_v1`, which is now fixed). Your decision: a fix under an approved name, or a new name.
+5. **Release 91 §1 (d)** (the `NOT_READ` course count in Admit now status) is **not in s2102**; it is next. The count source (unit course ids versus run) needs one look at `ondemand_run_fields_v1` and the unit.
+
+RESULT: s2100 (90 §1 P0 and §2), s2101 (C6 rank hole, first global roll back, bound qualification) and s2102 (91 §1 a–c P0) merged, deployed and read back (head 20261217193700, validator 1c92e4ad, drift 0, cron 22, build c769bd8e2940); Track A: C6 corrected and live, 14 drafts reversible; Track B: deadline open for Admit now per 91 §4, AcademicEntry not started
+NEXT: 91 §1(d) NOT_READ count and 91 §2 fees required proof keys; register all.pdf_page_scope_patterns (91 §5); 92 §2 newly_covered counts; Track B AdmitNow-Field-AcademicEntry (92: start now); Track A C1 pinned comparisons on the 14 active keys, then merge the C1 stack on green; release 90 §3 mixed-cohort control and the s2096 missing chosen-key control (PC R90)
+RESTART LINE: P0 | release 91 §1(d) and §2 | new | not started | none | Admit now NOT_READ course count; fees positive needs every required proof key · Track A | C1 pinned comparisons, then C1 stack | #2390–#2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436 | 14 drafts active, C6 fixed | none | run pinned-fee-compare and pinned-term-compare on configured values · Track B | AdmitNow-Field-AcademicEntry | new | not started | none | build now (release 92), India and Nepal kept separate
+LESSON: inside a SECURITY DEFINER function current_user is the owner; never use it as the caller test; use the request identity (auth.role, claims) or the service role
+Finished: 21 Dec 2026, 04:42:37 AEDT
