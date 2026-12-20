@@ -87,3 +87,4 @@ STARTED 21/12/2026, 06:00:23 AEDT · next university · Adelaide University Engl
 * 115769F recent same-URL copy 1eafe17f-5ec8-481a-9e06-63befab28721 domestic; 117889D copy 2dbcbac6-2a2d-418f-a9a1-018d136813fb domestic and concurrent award requiring current Adelaide award enrolment; both print only provider CRICOS, no valid course code/IELTS. Earlier pinned copies 6b47b3bd/90cc5eb2 job 047fe790-22f5-4b5e-92d1-b9a091307c95 likewise no course CRICOS/IELTS. No exact international cohort.
 * Adelaide 2027 F17 (Why and cell note) updated/read back; existing 24/23/0/1 scope counts preserved. Zero proof-passing missing cohort; no saved draft, qualification, switch, capture, or admission. COORD: exact 2027 links and programme-specific audience/level applicability first, release 94(a)/(b) for subsequently proven cases.
 
+STARTED 21/12/2026, 06:04:03 AEDT · next university · Australian Catholic University English central policy and 23 missing courses
