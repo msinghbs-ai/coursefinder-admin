@@ -4,7 +4,7 @@ PC-V743-AU53-01 · Platform Admin approval · 17 Dec 2026 AEDT · globalED PIM
 
 **Approved design and implementation mandate.** Production acceptance remains open. This supersedes the v7.4.2 maintenance procedure and retains its proof requirements below. Keep the v7.4 paths, existing baseline, T01–T20, GATE-01–06 and release controls. Prior design decisions, snapshots and receipts retain their original dates and versions.
 
-**Mandates (read first, every chat):** [General mandate](MANDATE-V743.md) · [On-demand job mandate](MANDATE-ONDEMAND-V743.md) · [Admit now configuration recipe](RECIPE-ADMIT-NOW-FIELD-CONFIG.md) · [AU readers for every field](AU-READERS-ALL-FIELDS-BRIEF.md) · [Runtime inventory](RUNTIME-INVENTORY-V743.md)
+**Mandates (read first, every chat):** [General mandate](MANDATE-V743.md) · [On-demand job mandate](MANDATE-ONDEMAND-V743.md) · [Admit now configuration recipe](RECIPE-ADMIT-NOW-FIELD-CONFIG.md) · [AU readers for every field](AU-READERS-ALL-FIELDS-BRIEF.md) · [Runtime inventory](RUNTIME-INVENTORY-V743.md) · [Readers not switched on](READERS-NOT-SWITCHED-ON-BRIEF.md)
 
 [COORD-S1](COORD-S1.md) · [S1-Build](S1-Build.md) · [Delivery and tests](evidence/au-dispatch/2026-12-15/V74-DELIVERY.md) · [AU53 scope](evidence/au-dispatch/2026-12-15/Provider-board.csv) · [Programme Control mailbox](../v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md)
 
