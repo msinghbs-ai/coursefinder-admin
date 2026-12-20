@@ -19880,3 +19880,5 @@ NEXT: 91 §1(d) NOT_READ count and 91 §2 fees required proof keys; register all
 RESTART LINE: P0 | release 91 §1(d) and §2 | new | not started | none | Admit now NOT_READ course count; fees positive needs every required proof key · Track A | C1 pinned comparisons, then C1 stack | #2390–#2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436 | 14 drafts active, C6 fixed | none | run pinned-fee-compare and pinned-term-compare on configured values · Track B | AdmitNow-Field-AcademicEntry | new | not started | none | build now (release 92), India and Nepal kept separate
 LESSON: inside a SECURITY DEFINER function current_user is the owner; never use it as the caller test; use the request identity (auth.role, claims) or the service role
 Finished: 21 Dec 2026, 04:42:37 AEDT
+
+## STARTED 21 Dec 2026 05:14 AEDT · restart (05:14 scheduled run) · reading the mandates, releases and branch activity; then P0 release 91 §1(d) NOT_READ count and 91 §2 fees required proof keys, Track A C1 pinned comparisons, Track B AdmitNow-Field-AcademicEntry
