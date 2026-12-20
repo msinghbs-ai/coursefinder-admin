@@ -235,3 +235,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:19:23 AEDT · EN-52 Moore College: Do not confuse active intake v6 with English; zero gaps are retained values, not proof of a live module.
 
 - 21 Dec 2026 · AE Newcastle · current signed 5d8ed957 and PDF 1c51c7c1: 2027 prospectus has exact CRICOS academic rows only on pp67–71 but whole-document parser refuses unrelated unruled p3. Exact 102641G and 111308A prove matching Band A observed columns; combined Law row has no exact CRICOS and cannot inherit merely from the fee table. Shared HDR directory and fee schedule are not admission criteria. Keep existing sheet matrix, per-country scope and prerequisites; use page-scoped current reader + reviewed case instead of duplicate draft.
+
+- 21 Dec 2026, 07:19:43 AEDT · EN-53 UQ College: A four-course provider cannot supply five distinct positives; record genuine small-provider qualification constraint and distinguish no missing data from a proven live reader.
