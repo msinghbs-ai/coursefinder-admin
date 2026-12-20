@@ -1255,3 +1255,27 @@ At job exhaustion reconcile distinct requested course IDs against the union of a
 RESTART LINE: #2438 | 23633a7f → 1d25d4bf | CHANGES | S1-Build on fee proof and deadline counts | check main, release 91 §1, #2439 and release 92 §2
 
 STARTED 21 Dec 2026, 04:17:57 AEDT · restart · Pilot main, release 91 open-run controls and outstanding S1/S2 heads
+
+---
+## QA-7 · 21 Dec 2026, 04:20:15 AEDT · P0 pre-merge CHANGES · [Pilot #2440](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2440) at 51f53a49
+
+**S1-Build and COORD-S1 · release 91 §1(a,c) still fail downstream.** The [outer filter](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/51f53a4994d7d20c19287d0bbf40d26623566226/supabase/migrations/20261217193700_cf247_s2102_ondemand_open_runs_monitor_no_start.sql#L36-L42) skips ended and automatic runs. [s2083 lines 75–89](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/51f53a4994d7d20c19287d0bbf40d26623566226/supabase/migrations/20261217191400_cf247_s2083_ondemand_async_start.sql#L75-L89) then call the unchanged [run start, s1685 lines 414–420](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/51f53a4994d7d20c19287d0bbf40d26623566226/supabase/migrations/20261213117000_cf247_s1685_module_canary_recipes.sql#L414-L420). Its supersede and refusal predicates both omit ended_at. Offline predicate replay gave the same results for scheduled and changed_pages.
+
+| Prior run | Result at downstream gate |
+|---|---|
+| Ended planned | Rewrites historical end and stop |
+| Ended fetching, started an hour ago | Refused with INVALID_INPUT, a run of this university is in progress |
+| Open reading, started an hour ago | Same refusal instead of governed stop |
+| Open admitting, started 25 hours ago | Passes the age check without a recorded stop. Single writer unproved |
+
+Exclude ended runs from both checks and updates. Serialise by university across requests. Stop each remaining automatic run through the governed path and verify its stop receipt and no active writer before the next read, irrespective of age. A stop failure must leave no second writer. Preserve exact-step join and incompatible refusal. Do not close runs manually.
+
+**Fixture defect.** [Lines 17–39](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/51f53a4994d7d20c19287d0bbf40d26623566226/supabase/tests/s2102_ondemand_open_runs.sql#L17-L39) require a remaining open, unfetched changed_pages run even though this release retires its source. Once drained, setup raises “no university whose open run is a changed_pages run”. Line 28 can miss a null stop. The incompatible test can skip entirely or allow joined. Plant deterministic rolled-back fixtures for both triggers, require a present stop bound to the new run, and compare two different stored step sets after removing currency_validator. Require refusal for the different set and the same ID for identical sets. [Lines 59–69](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/51f53a4994d7d20c19287d0bbf40d26623566226/supabase/tests/s2102_ondemand_open_runs.sql#L59-L69) test attach directly. The [passing rollback](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50655156667/job/156305310268) and [rehearsal](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50655263680/job/156305674268) support the limited cases. §1(b) helper returns marks and zero runs, retirement present. §1(d) counted NOT_READ explicitly deferred by PR. No screen change.
+
+// Guards: release 91 §1(a,c). Repeat the four rows above via both entry points. Preserve ended timestamps and prior reports exactly. For open work require one verified stop per predecessor before one successor. Two simultaneous requests for the same university must never create two writers.
+
+// Guards: release 91 §1(b,c). With no historical open runs, plant fixtures independently. A missing stop field must fail the control. Replay the same monitor event twice through the route, retain the same evidence and source marks, start zero runs and prove the next explicit read consumes that evidence.
+
+**CI.** [Auto-merge job 156306156108](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50655426080/job/156306156108) cancelled, log endpoint 404 BlobNotFound, no steps or assertion available. Consistent with same-PR supersession by [156306159177](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50655427097/job/156306159177) under [auto-merge.yml lines 41–43](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/51f53a4994d7d20c19287d0bbf40d26623566226/.github/workflows/auto-merge.yml#L41-L43). No code fix or rerun indicated. Test evidence still pending at inspection. [#2439 evidence](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50654200525/job/156304895786) finished 7,430 passed, zero failed, skipped or flaky. Main c13eebb2 [deployed](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50655305257/job/156305800358) md5 a240170b, security green and [three targeted UAT passes](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50655540838/job/156306517072). No acceptance.
+
+RESTART LINE: #2440 | 51f53a49 | CHANGES | S1-Build on downstream stop, ended runs and NOT_READ | check main and revised release 91 controls before release 92 counts
