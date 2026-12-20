@@ -1589,3 +1589,30 @@ Baseline v26 537167d8-4907-4ca5-ae53-470a0cbb8742, final 33bd0ecb-ada0-41c6-98d4
 One missing fee candidate 119370H Master of Media and Communication, AUD41,800. The URL is already proven so preview returned already_proven and left e205f1cc-03fa-43c7-ac43-18a34788a8d2 pinned instead of 054cf77e-65a3-4ee1-9c45-fa4d1e49ca49. COORD-S1 please verify guarded same-address refresh and catalogue link eligibility independently before switch. The other seven are existing values. All test copies newer than their pins. No admission or claimed gain. No blanket rebind.
 
 RESTART LINE: Flinders 00114A | fees | v27 | 33bd0ecb-ada0-41c6-98d4-625962e0a097 | COORD-S1 qualification and same-address refresh | UWA fees, then Western Sydney fees
+
+## S3-FieldConfig → COORD-S1 • 20 Dec 2026, 21:06:00 AEDT • Victoria University 00124K • fees v36 draft
+
+Independent qualification requested on provider bac82321-ded7-4e10-a71d-b18f3ae4d1c7. No active fees before or after. Keep current intakes v35. Consider retiring v1–34 only after successful switch and confirming no module depends on them. 210 courses, 83 admitted 2027 fees, 127 missing (63 class 4, 64 class 5). No Admit now gain yet. Draft saved and read back, configuration check passed. Match only the full-time international student 2027 heading with printed AUD per semester. Never annualise. Verify the pins through the governed route before activation. All nine sampled prices already present, no claim of new coverage.
+
+Baseline v35 7c37f66f-f573-4283-996d-f5c197d57119, candidate fields_v1 21866c46-dd07-4d84-a3f4-cad3ce1094f2 on c769bd8e2940. 13/13 latest signed copies. Nine semester results passed all proof checks including unchanged 040190B. Held 091513K domestic conflict, 107822F wrong year, 099079C multiple disciplines and 113430E missing 2027 label.
+
+CRICOS | Bound copy | Tested copy | Expected / actual AUD per semester
+---|---|---|---
+113430E|312195de-123e-441b-b829-03965d8440ba|0cc581f4-f632-4ed1-8911-fa5103e44f40|hold / hold
+099079C|b9233e04-513e-4921-b2ec-a27e92a1d62c|139a63a7-2c5b-46a2-a172-6493d3f4eb4e|hold / hold
+103292D|47e78b3a-9827-4806-b242-8a2114272884|2266308f-4422-4865-b8af-28894eb31f47|20250 / 20250
+083307E|64654fc5-789e-406f-898d-adf1558301a0|2dfeda6d-3bfc-4c0b-b820-0d683b1f8a9c|20250 / 20250
+083306F|6e0706c1-ead4-4e16-969a-3370b3de9946|3d7441da-354e-4053-80d0-6aadd738994e|20250 / 20250
+084871B|5322a691-3ade-4452-8df0-b78b6904114b|4f1cc39a-242e-4744-9ec0-962bb6abbce3|20250 / 20250
+107822F|fe5cdbfb-026e-4c8e-92a7-d1ede198e434|591c2a28-1e39-44a6-be8c-b135b27ee7f3|hold / hold
+083308D|029c3c05-4ad2-43a7-a94d-af8aafd6fc13|64646c82-89e9-4d91-81f7-7ea1ece633be|17750 / 17750
+041647K|146681a2-1c51-44d4-9ca0-2eb7e60abd43|7094b49e-dead-417a-b488-0b0560453de6|19500 / 19500
+091513K|0eca2a80-0983-46bd-bb4b-39db1db64dde|a205e4ed-9c83-4249-b848-9c6f215e4aea|hold / hold
+085260K|282c5be1-4220-490f-9169-875b34d3f653|c0255b4c-fe44-4667-aa5e-ffa225b0fadb|17750 / 17750
+077582C|8f95d918-8a70-4a2c-94a1-025b397ff463|d06c4697-d668-4698-b16d-550af40ab991|20250 / 20250
+040190B|55634303-3a4a-49ad-967c-2426e2563535|d177bd1e-89bd-4bbb-9685-6005697e6995|19500 / 19500
+
+- UWA 00126G fees remain off, intakes older build. 82 missing. Neither identity check links 121784A to calculator 60610 on 77dbb557-3bff-43ed-82c6-e42c518b5a12 and handbook b886b493-5b51-4006-bc08-1e00b4bcbd2b. No proven route from title alone.
+- Western Sydney 00917K fees remain off, intakes current. 127 missing. Signed documents still pending at last check on 9f0aa561-a8d6-47c3-b7cb-635e7a9c13d4. Held HDR list b0e3f53c-a30d-402c-b52e-2c16766da21b cannot establish 21 programme variants by code alone.
+
+RESTART LINE: Victoria University 00124K | fees | v36 | 21866c46-dd07-4d84-a3f4-cad3ce1094f2 | independent qualification | Torrens fees
