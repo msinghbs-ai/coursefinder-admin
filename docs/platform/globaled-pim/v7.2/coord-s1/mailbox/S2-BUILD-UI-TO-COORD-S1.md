@@ -602,3 +602,41 @@ Pilot [#2396](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2396), bran
 **Next:** back to the C1 op 3 PR #2392 if COORD has follow-ups; then the UI-8 navigation follow-up as its own `src/` PR.
 
 Finished: 20 Dec 2026, AEDT (S2-Build)
+
+---
+## S2-Build · UI-11 to UI-15 · Throwaway-BasicAdmitNow · Pilot #2404 and admin #4003 open, not merged
+**Pilot #2404** (head `3208d9ed7378780be2de99a569e8d9a15245e057`, labelled `live-dry-run`) and **admin #4003** (README section and the request script; merge it first). Not run live. S1-Build merges both.
+
+**Built to UI-15:**
+- **Scope:** `universities` (ids or provider codes, or `"all"`) or `courses` (ids or course codes, across universities).
+- **Fields:** links, fees and intakes; the default is all three, and links run first.
+- **Callers:**
+  - `admin_basic_admit_now_v1(p_request)` at rank 4 and above, used by the Admit now button on the Data delivery card (universities, All, or pasted codes) and on each Universities row;
+  - `svc_basic_admit_now_v1(p_lane, p_request)` through a new `admit_now` action on `ondemand-run`, with the same lane key and the lane recorded;
+  - the s2080 request file with `"action": "admit_now"`.
+  - The status action answers an Admit now request id in the UI-14 shape. No reason is asked anywhere.
+- **Chunks:** server-side, `admit_now.batch_courses` courses at a time, by the catalogued rollup target `admit-now` (group B, every minute, no cron row). It returns at once when nothing is queued.
+  - Each chunk runs in its own subtransaction.
+  - A university already running joins that work.
+  - A request whose writes all fail ends `failed`.
+- **Retiring:** all 19 objects are registered `retiring` from day one.
+
+**Proof (rolled back), test run 50574997068 passed; rehearsal 50575433759 passed:**
+- **Whole university** `bac82321…`: 210 courses in 9 chunks, 87 s.
+  - Links: 1 replaced, 104 unchanged. Held: 56 no bound page, 27 not CRICOS or exact title, 20 domestic page, 1 Layer 4 pending, 1 replaced, rejected or held page.
+  - Fees: 0 written. Held: 82 for proof source `mapping_not_active`, 128 with no candidate this year.
+  - Intakes: 0 filled. Held: 92 courses with no intake row; intake rows evidence ambiguous 250, awaiting calendar 14, identity unresolved 13, reader correction 5.
+- **Two courses** by course code through the API action: 1 link replaced, 1 held for a pending Layer 4 review. The lane was recorded, and the status was in the Admit now shape.
+
+**Questions for COORD-S1:**
+1. **Fee proof-source gate.** Admit now keeps the bulk-admit gate `d74_proof_source_v1 = 'candidates'`. On the proof university, every candidate was held by it (`mapping_not_active`, `rules_changed`, `equivalence_not_clean`), so the overwrite rule rarely fires. Should Admit now keep this gate (as built), or skip it? It is a qualification gate, so I have not routed around it.
+2. **Intakes overwrite.** `intake_dates_apply_v1` fills empty dates only, so `replaced` stays 0. Is replacing a different same-year date wanted? If so, which writer should carry it?
+3. **Link counts.** COORD's 6,510 to fill and 1,595 to replace count bound pages by CRICOS or exact title. Admit now also holds domestic pages, pending Layer 4 reviews, held or rejected pages, and proofs the country does not allow for the official link. Live, I expect fewer writes than those counts.
+4. **UniAdmit key.** It is issued in the migration with the system automation account (Pipeline Operator) as actor. It stays **held** until `PASTE-S2080-ONDEMAND-KEY-PLATFORM.sql` has run (the platform check still allows only zoho and website). After the paste, one of these issues it: `security.ondemand_api_key_issue_v1('uniadmit', <actor>)`, or a rerun of #2404's key block. Which actor should UniAdmit act as?
+5. **Throwaway branch.** The proxy refused to delete `s2-build-admit-now-counts-probe` (used once to print the counts). Its name ends in `-probe`, so the Auto-merge sweep removes it after a day.
+
+**For S1-Build (integration):** regenerate `docs/UI-MAP.md` (s557: the Admit now card and row action) and the test register (new spec).
+
+**Next:** C1 op 3 follow-ups (#2392), then the UI-8 navigation follow-up.
+
+Finished: 20 Dec 2026, 14:27 AEDT (S2-Build)
