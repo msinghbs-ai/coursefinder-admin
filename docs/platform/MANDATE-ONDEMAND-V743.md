@@ -40,10 +40,9 @@ The design is v7.4.3 (`globaled-pim/v7.4/`).
 ## 3. The on-demand job: what it must do
 1. **Purpose.** Admit a university's or a course's basic fields (official link, fees, intakes) **when asked**, without starting the whole system, without a schedule and without anyone resolving data by hand.
 2. **Who runs it.** UniAdmit (and any authorised operator). **Never S1-Build.** S1-Build only builds and fixes the mechanism.
-3. **How it is called** (all three give the same result; **no reason field anywhere**):
+3. **How it is called** (both give the same result; **no reason field anywhere**; **no GitHub**, Platform Admin 20 Dec 15:14: "no github involvement is required … why are we dependant on development platform for operations?"):
    - the **button** in the admin (rank 4+);
    - the **API**, from chats with internet access, using their own lane key;
-   - a **request file** in GitHub, from chats with only GitHub access.
 4. **Scope per call:** one course, several chosen courses, one university, several universities, or all.
 5. **Overwrite.** A new value proved from the course's **own stored page** replaces the existing value, unless the field is manually locked. This is the Platform Admin's authority for the correction, given on 20 Dec at 13:19 and 14:56. Each replacement writes a receipt that keeps the old value, as the design requires ("its own governed receipt").
 6. **Compute.** Reading happens in the **reader container**, on stored pages, with the university's **current configuration** (re-read fresh before admitting). No page fetch, no AI and no spend in this job. No database or edge-function page parsing.
@@ -63,11 +62,11 @@ The design is v7.4.3 (`globaled-pim/v7.4/`).
 |---|---|---|---|
 | On-demand server function and API (`ondemand-run`), lane keys, container read | **Engine (v7.4.3 core)** | Pilot | Kept |
 | Admit now (overwrite action and button) | **On-demand tool**, permanent, not engine | Pilot | **Kept, not retired** |
-| GitHub request route (workflow, request and result files) | **On-demand tool**, permanent, not engine | Admin repository | **Kept, not retired** |
 
 - The on-demand tools are kept separate from the engine: no engine change is made to suit a tool.
 - They are **not** marked `retiring`, and they are not in the UNTETHER-01 retirement list.
 - They are kept working after the cutover, calling the core engine.
+- **Operations never depend on GitHub** (Platform Admin, 20 Dec 15:14). The GitHub request workflow is switched off and is not an operations route.
 
 ## 5. Rules for every chat working on this job
 - **Read this file and `MANDATE-V743.md` before acting.** Do not rely on memory or earlier chat.

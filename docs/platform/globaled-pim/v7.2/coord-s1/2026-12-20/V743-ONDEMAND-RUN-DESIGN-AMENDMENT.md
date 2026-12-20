@@ -59,3 +59,10 @@ Platform Admin: "i'm not retiring it i'm keeping this ondemand script".
 This replaces the "temporary, retire at cutover" part of Amendment B.
 - **Admit now** and the **GitHub request route** are permanent on-demand tools. They stay separate from the engine, are **not** marked retiring, and are kept after the cutover, calling the core engine.
 - The "Throwaway-" names stay only as their PR and history labels.
+
+
+## Amendment D: no GitHub in operations (Platform Admin, 20 Dec 2026 15:14)
+"no github involvement is required … why are we dependant on development platform for operations?"
+- The on-demand job is called only through the API (`ondemand-run`, lane key) or the Admin button.
+- The GitHub request route (Amendment A, part 2) is withdrawn: the workflow is switched off; request files and the `ondemand-results` branch are not used.
+- Amendment C now covers Admit now only.

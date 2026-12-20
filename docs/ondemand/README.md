@@ -30,27 +30,15 @@ The route runs **stored-only steps** (read, admit, validate, publish, report). I
   - `403 FORBIDDEN`;
   - `503 SERVICE_UNAVAILABLE`.
 
-## 2. GitHub request route (lanes without network access): Throwaway-GitHubRequestRoute
+## 2. No GitHub route
 
-Temporary: this route retires at the UNTETHER-01 cutover and sits outside the engine (COORD-S1 release 74, design Amendment B). It only calls the API in section 1.
+**Platform Admin, 20 Dec 2026 15:14:** "no github involvement is required … why are we dependant on development platform for operations?"
 
-1. Commit a request file to `docs/ondemand/requests/<lane>-<YYYYMMDDTHHMM>.json` on `main`. It holds exactly one of:
-   - `{"universities": ["<provider id>", ...], "steps": [...]}` — an on-demand run (steps optional);
-   - `{"action": "admit_now", "universities": ["<provider id or code>", ...] or "all", "fields": ["links", "fees", "intakes"]}` (fields optional);
-   - `{"action": "admit_now", "courses": ["<course id or code>", ...], "fields": [...]}`.
-2. The push starts the **On-demand request** workflow, which submits and returns.
-   - It posts the request with that lane's key.
-   - It writes the result file straight away, with `state: running` and the `request` id, and ends.
-   - Requests from different pushes run in parallel; none waits for another to finish.
-3. **Results catch up without a schedule.** Every later run of the workflow refreshes each result file still `running` from the status action and rewrites it once settled (`state: closed`). A later run is the next request push, or **Run workflow** on the Actions tab with no file given.
-4. **Where to read the result:** branch `ondemand-results`, at `docs/ondemand/results/<same file name>`. The file holds:
-   - `state` (refused, running or closed) and `request`;
-   - `universities[].fields` for a run, or `fields` and `universities` for Admit now;
-   - `runs`.
+Operations never go through GitHub. The GitHub request workflow is switched off. Request files and the `ondemand-results` branch are not used. A chat runs the job with the API above, or a person with the Admin button.
 
-## Admit now (temporary)
+## Admit now
 
-CF-247 Throwaway-BasicAdmitNow (COORD-S1 UI-11 to UI-15). It retires at the UNTETHER-01 cutover.
+CF-247 Admit now (COORD-S1 UI-11 to UI-16). A permanent on-demand tool, kept separate from the engine (Platform Admin, 20 Dec 15:03). Called by the API (`"action":"admit_now"`) or the Admin button.
 
 Admit now writes three basic fields straight away, through the existing writers and receipts. It needs no reason. Each write keeps the old value in its receipt.
 
@@ -80,7 +68,6 @@ Admit now writes three basic fields straight away, through the existing writers 
   - then the intake step.
 
   A university that is already queued or running joins that work, so nothing is written twice. The fresh read covers the whole university, even when the request names only some of its courses.
-- **GitHub request file:** the same folder and workflow as section 2. The file holds `{"action":"admit_now", "universities" or "courses": [...], "fields":[...]}`. The result arrives on branch `ondemand-results`, as in section 2.
 - **Button:** **Admit now** on Admission › Data delivery (choose universities, All, or paste course codes) and on each row of Reader workbench › Universities. It needs Pipeline Operator or above.
 
 **Status answer** (the same for the API, the result file and the button):
