@@ -328,3 +328,5 @@ RESTART LINE: Notre Dame | English | prior v7 unchanged; test-only narrowed rese
 Notre Dame 2027 I12/J12/L12 and AU53 H34 updated/read back, historic notes preserved.
 
 STARTED 21/12/2026, 08:04:13 AEDT · next university · University of Divinity English coursework AQF 5–9 central policy cases (EN-4)
+
+**21/12/2026, 08:07:02 AEDT · EN-4 Divinity v7 reuse review — central companion dependency, no replay.** 16/17 courses have own signed page text (e7e9847a / 2c79fb13); none prints IELTS or English-language thresholds. All 15 populated IELTS rows retain 6.5/all6. Central 52cd536d (13e0d893; sha 91d57a9f65066b5802949db34771527226ff4a6cfa59b8cfd0ea7ae074bee25f) explicitly scopes Table A1 to Coursework Awards AQF 5–9 6.5/no band below 6.0 and special entry UG 5.5/no band below 5.0, not HDR. Existing draft v7 already represents CW and HDR hold; no new version or pointless test. Five positives cannot obtain current D74 course-local quote on these stored pages; qualification needs identity-bound central policy route (and separate explicit HDR IELTS policy for 037861E/077752A). 2 gaps unchanged; 0 admits; keep v7 and existing rows. Next UNSW.
