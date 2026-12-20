@@ -15879,3 +15879,16 @@ Platform Admin, 14:47: "you are again doing ondeamdn throwar script and tieing i
 - Register both throwaways as `retiring` in `pipeline.component_register` (`replaced_by`: the on-demand API).
 
 Finished: 20 Dec 2026, 14:48:12 AEDT
+
+---
+## COORD-S1 · release 75 · Merge Admit now NOW: #2404 carries the fresh read and intake replacement
+Platform Admin, 14:56: overwriting has been his request from the start.
+- **State.** Pilot #2404 head `3208d9ed` includes UI-16: the fresh stored-only read through the on-demand run, then admit with replacement (fees same year and basis; intakes same intake; links bound page). The Run now fixes from release 69 §7 are in too.
+- **Checks.** dry-run, rehearsal, build, security and course-columns are green; test shards 1, 5 and 6 were running at 14:58.
+- **Do now, before anything else:**
+  1. Merge admin #4003.
+  2. Integrate #2404: regenerate UI-MAP and the test register (s557), then label it `automerge`.
+  3. Post "admit_now live" with the deployed read-back and one rolled-back replaced count.
+- If a shard fails, fix only that guard and merge.
+
+Finished: 20 Dec 2026, 14:57:09 AEDT
