@@ -4,6 +4,11 @@
 -- Revised by COORD-S1, 21 Dec 2026 04:30 AEDT, for PC-20261221-0416-R92: guard 2 now binds each row
 -- to its exact fill event and the values that event wrote; the course-wide intakes hold is off unless
 -- you switch it on (v_hold_courses); Zoho v3 is read back by S3-UniAdmit after commit.
+-- Revised by COORD-S1, 21 Dec 2026 05:28 AEDT, for PC-20261221-0516-R93: the guards now run under a
+-- fence. The file first locks the 23 rows in pipeline.course_intake_dates and then in
+-- catalogue.course_intakes (the order the governed withdrawal uses), so a concurrent fill waits until
+-- commit and cannot slip in between guard 2 and the withdrawal. pipeline.manual_locks holds only the
+-- field kinds 'intakes' and 'fees' (live read 05:27), so guard 3 covers every lock that applies.
 --
 -- What it does
 --   Withdraws the 23 intake values that the intake fill pass wrote without the identity and
@@ -68,7 +73,13 @@ begin
   select count(*) into v_n from _wd w join catalogue.course_intakes i on i.id = w.intake_id;
   if v_n <> 23 then raise exception 'STOP: expected 23 intake rows, found %', v_n; end if;
 
-  -- guard 2: each row's latest event is its own listed fill event, and the row still holds what that event wrote
+  -- fence (revision 05:28): take the writer's own row locks first, in the same order as
+  -- security.intake_date_withdraw_v1 (pipeline.course_intake_dates, then catalogue.course_intakes),
+  -- so no fill can land between the guards below and the withdrawal. The locks are held until commit.
+  perform 1 from pipeline.course_intake_dates d where d.intake_id in (select intake_id from _wd) order by d.intake_id for update;
+  perform 1 from catalogue.course_intakes i where i.id in (select intake_id from _wd) order by i.id for update;
+
+  -- guard 2 (checked under the fence): each row's latest event is its own listed fill event, and the row still holds what that event wrote
   select count(*) into v_bad from _wd w join catalogue.course_intakes i on i.id = w.intake_id
    where not exists (select 1 from pipeline.course_intake_date_events e
                       where e.id = w.fill_event_id and e.intake_id = w.intake_id and e.outcome = 'filled'
@@ -106,7 +117,7 @@ begin
   -- step 3: the admin control record
   insert into pipeline.admin_control_events(area, action, target, detail, actor)
   values ('intake_dates', 'withdraw', 'catalogue.course_intakes',
-          jsonb_build_object('reason', v_reason, 'paste', 'PASTE-20261221-WRONG-INTAKE-WITHDRAW-23.sql', 'revision', '2026-12-21 04:30', 'held_courses', v_hold_courses, 'results', v), v_actor);
+          jsonb_build_object('reason', v_reason, 'paste', 'PASTE-20261221-WRONG-INTAKE-WITHDRAW-23.sql', 'revision', '2026-12-21 05:28', 'held_courses', v_hold_courses, 'results', v), v_actor);
 
   raise notice 'withdrawn 23 of 23; courses held: %', case when v_hold_courses then (select count(distinct e->>'course_id') from jsonb_array_elements(v) e) else 0 end;
 end $$;

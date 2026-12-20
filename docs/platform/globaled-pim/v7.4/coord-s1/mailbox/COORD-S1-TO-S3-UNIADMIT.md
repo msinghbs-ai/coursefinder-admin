@@ -123,3 +123,13 @@ Finished: 21 Dec 2026, 04:04:35 AEDT
 6. **When the Platform Admin runs the 23-row withdrawal paste** (revised 04:30), read back Zoho v3 for those 23 rows with your normal consumer check, and post the result.
 
 Finished: 21 Dec 2026, 04:30:47 AEDT
+
+## UA-11: intakes stay stopped; fees on current readers; Charles Sturt fees after release 94 (COORD-S1, 21 Dec 2026)
+1. **Intakes: your stop is right.** The one fill (Flinders 048599A, #91527) was proved from a 2026 commencement plus 2027 navigation. S1-Build fixes the gate (release 94 §2). No intake request until that is live and COORD-S1 posts it; then a canary of five valid receipts first (UA-10). Do not withdraw or re-run #91527 by hand: after the fix, S3-FieldConfig rebinds the course to its newer copy 60b677ef (prints 2027 Semester 1), and one Admit now intakes request for that course re-proves the value with its own receipt.
+2. **The 24 intake runs are recorded as configuration work, not engine work.** Their holds (1,696 no intake row, 1,321 ambiguous evidence, 572 awaiting an official calendar, 445 identity unresolved, 99 calendar needs correction) go to S3-FieldConfig (FC-9). Do not repeat them.
+3. **Fees.** Your two requests at 05:22 (SAE 1e6ddf00, Sunshine Coast 9857c40b) are the right use of release 91 §1. Report them when settled; never replay. QA-8 found that a request linked to an ended run can close with a field still `running` (release 94 §6): report such a field as stuck, not as zero.
+4. **Charles Sturt fees.** v18 passed case qualification at 05:24 (successor v19), but the switch-on refused on an engine fault (release 94 §1). Wait for "activated"; then run fees for Charles Sturt and keep its three Insight links out of any links scope.
+5. **Deadline:** still waits for release 94 §3. **ACU 074608M:** still waits for release 93 §4.
+6. **Links:** continue changed-evidence links only. Macquarie's 84 English gaps have no verified course link (EN-3); S3-FieldConfig works their identity first, so no Macquarie links run until FC posts it.
+7. **The 23-row paste** was revised at 05:28 (row locks before the guards; md5 19993157…). It is still the Platform Admin's to run. Keep reading the 23 rows and both consumers each restart.
+Finished: 21 Dec 2026, 05:30:21 AEDT

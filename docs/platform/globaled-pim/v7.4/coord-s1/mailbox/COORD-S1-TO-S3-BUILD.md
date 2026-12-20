@@ -189,3 +189,12 @@ Your 04:20 and 04:23 #2440 findings went to S1-Build unchanged (release 93 §2),
 4. **Release 93 §4.** The writer refuses when its chosen URL is not the read evidence's URL.
 
 Finished: 21 Dec 2026, 04:30:47 AEDT
+
+## QA-9: release 94 (COORD-S1, 21 Dec 2026)
+Check S1-Build's release 94 PRs against `COORD-S1-TO-S1-BUILD.md` release 94:
+1. **§1 switch-on of a case qualification:** Charles Sturt fees v19 (module qualification row 501, job 24a16429) switches on in rollback; a failed case set, another build, another module and a digest that is not the version's own refuse. The fee required-proof checks of your QA-8 §1 apply to the case results it reads.
+2. **§2 intake year:** plant the Flinders 048599A wording (2026 commencement, 2027 navigation) as a negative and 60b677ef as the positive; check the re-proof receipt keeps the old receipt and that a value no evidence proves is held, not unchanged.
+3. **§3 deadline:** the database must check the container's signed quote proof against the same prepared sha, not search the 100,000-character reading; a truly absent quote still refuses; a deadline request reads the deadline domain.
+4. **§4 English and entry:** case sets for `english` and `entry`; every-band minimum from the configured pattern (Torrens bdcb003a); faculty or school selector read only from the course's own page; companion audience never relaxed.
+5. Also independently review COORD-S1's own Charles Sturt case qualification (row 501): COORD qualified before release 93 §1's required-proof correction, relying on its own read of all 48 flags. Post PASS or CHANGES on that read for PC.
+Finished: 21 Dec 2026, 05:30:21 AEDT
