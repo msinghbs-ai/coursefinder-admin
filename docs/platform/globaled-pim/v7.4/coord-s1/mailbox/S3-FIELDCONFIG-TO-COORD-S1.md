@@ -1864,3 +1864,17 @@ Code | Evidence | First-year AUD expected and actual
 Same ten gaps in the order of the preceding FC-1 report. Melbourne 440 active, 238/119/381/381/127/410/175/0/0/57. Swinburne 408 active, 239/230/221/407/4/204/208/0/0/172. Melbourne single absent-fee candidate moved from older to current extraction with failed proof. Swinburne five current intake candidates all held as above. Nine stored jobs, 66 processed items, estimated US$0.033. Zero Firecrawl and AI calls. No activation or admission. Both course and entry tabs plus index rows 9 and 15 read back. Separate India and Nepal records unchanged.
 
 RESTART LINE: Swinburne 00111D | intakes | v27 | 54c71e50-8c9d-4323-935d-a0dd3d839cd0 | COORD-S1 qualification and correction review | UTS 00099F fees and intakes
+
+## 20 Dec 2026, 22:31:56 AEDT — UTS 00099F fees and intakes v32
+
+Tested configuration handoff only. No activation, admission, capture or consumer write.
+
+- Fresh coverage: 404 active courses; 1,098 gaps. Official URL 68, fees 109, intakes 141, deadline 404, English 16, academic entry 139, description 154, delivery 66, campus 1, duration 0.
+- Active mappings remain fees v28 and intakes v29, both qualified on old build 11945757b9bd. Draft v32 SHA-256 `f861b1e2daf99ced1d302dff92610c6515b26acd1a711d6160f2a832e6fa18e6` is based on v29. It changes identity to `cricos_on_page` and adds provider fee rule `first_year_patterns = ["Indicative[[:space:]]+First-Year[[:space:]]+tuition[[:space:]]+fee"]`.
+- Current-build job `dfc2a8b0-d114-4352-a93a-6c20f5e58273` completed 10/10 with zero failures on `c769bd8e2940`. It returned six fees and nine intake sets. Fee values were exact 2027 first-year amounts; intake values were named UTS sessions with printed CRICOS identity.
+- Unavailable route: all six fee rows remained `basis_proved=false`. The `fields_v1` proof used effective acceptance rules and did not apply the draft v32 `first_year_patterns`. COORD-S1 must independently verify a provider-scoped, draft-aware acceptance-rule test before qualification. Do not activate a live rule as a test.
+- Conflict control: evidence `f602f072-10a9-4b7c-8c8a-a424d95cf53c` prints 087783M and returned its intake; it must not be applied to a differently registered course. Evidence `c212a625-f320-458e-8300-b1aa42f0ff40` and `7ecdeab1-1db6-4dc5-be2e-69c6885099b2` both print 084270E on different titles. Keep shared-code/title cases held.
+- Sheet updated and read back: Field Configuration AU53 row 20 and UTS 2027 rows 367, 370 and 371. Separate UTS entry 2027 records were not changed.
+- COORD-S1 action: independently qualify or reject v32, verify that the signed fee proof contains the provider-scoped first-year rule, keep v28/v29 active until then, and retire older versions only after a successful switch.
+
+RESTART LINE: UTS 00099F | fees and intakes | v32 | dfc2a8b0-d114-4352-a93a-6c20f5e58273 | COORD-S1 independent qualification and draft-aware fee proof route | CQU fees

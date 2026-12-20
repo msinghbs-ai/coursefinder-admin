@@ -12,7 +12,7 @@ per as (
     exists (select 1 from catalogue.course_intakes x, prm where x.course_id = c.id and x.status = 'active' and x.intake_year = prm.y and x.application_deadline is not null) deadline,
     exists (select 1 from catalogue.course_english_requirements x where x.course_id = c.id and coalesce(x.status, 'active') = 'active' and x.overall_score is not null) english,
     exists (select 1 from catalogue.course_entry_requirements x where x.course_id = c.id and coalesce(x.status, 'active') not in ('inactive', 'superseded', 'withdrawn', 'rejected')) academic_entry,
-    (nullif(btrim(c.description), '') is not null) description,
+    (nullif(btrim(c.description), '') is not null) has_description,
     (c.duration_value is not null) duration,
     exists (select 1 from catalogue.course_campuses x where x.course_id = c.id) campus,
     (c.delivery_mode is not null) delivery
@@ -24,9 +24,9 @@ select p.canonical_name university, count(*) courses,
   count(*) filter (where not deadline) gap_deadline,
   count(*) filter (where not english) gap_english,
   count(*) filter (where not academic_entry) gap_academic_entry,
-  count(*) filter (where not description) gap_description,
+  count(*) filter (where not has_description) gap_description,
   count(*) filter (where not duration) gap_duration,
   count(*) filter (where not campus) gap_campus,
   count(*) filter (where not delivery) gap_delivery
 from per join catalogue.providers p on p.id = per.provider_id
-group by 1 order by 2 desc;
+group by p.id, p.canonical_name order by 2 desc;

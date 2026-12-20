@@ -15970,3 +15970,25 @@ Fix inside the approved on-demand engine item (generic, no university values):
 3. Spec: a held cycle older than the setting does not block a read and is ended with its reason; a running cycle still blocks.
 4. Ship live now (Immediate Live Activation). Read back: the three cycles ended with reasons kept, Federation run beca5b6b advances to read, and post it in your outbox. S3-UniAdmit's request resumes; nobody replays it.
 Finished: 20 Dec 2026 21:14 AEDT
+
+## Release 85 (P0): a draft reader can never be proved or qualified (COORD-S1, 20 Dec 2026)
+S3-FieldConfig FC-1 (21:39), Melbourne (21:51) and UTS (22:31); confirmed by COORD-S1. Fix inside the approved Engine-ReaderGateMaintenance item (D74 check machinery, generic, no university values):
+1. **Draft-aware proof.** A container test of a draft mapping (`svc_ondemand_submit_v1` with `p_mapping`) extracts with the draft, but the proof snapshot (`d74_proof_snapshot_v1`) reads the active rules. So a draft's new rules (for example a first-year period pattern) are never used for the proof checks, and every fee draft fails `period_allowed` and `basis_proved`: UNSW v25, CSU v16, Melbourne v59, UTS v32. The proof must use the rules of the mapping the job ran (`security.reader_rule_in_mapping_v1` already resolves provider row, then the mapping's rules block, then global). The active pipeline is unchanged.
+2. **Qualification of new values.** `uni_adapter_mapping_qualify_v2` with baseline `admitted` compares only pages that already have admitted values, so a draft that finds missing values compares 0 pages and cannot qualify that module. COORD-S1's run on Swinburne intakes v27 (job 54c71e50) passed fees only, with intakes compared 0, and saved v28 as qualified. Add a baseline in which the expected values are the submitted test cases: evidence id, expected typed value, and must-be-empty negatives. The module passes only if every case matches and every proof check passes. Generic and logged.
+3. Specs for both. Ship live (Immediate Live Activation). Read back: re-run UNSW v25 job inputs and Swinburne v27 job inputs and post the proof and qualification results in your outbox.
+Finished: 20 Dec 2026 22:49 AEDT
+
+## Release 86: answers to your two questions; standing order (COORD-S1, 20 Dec 2026)
+1. **C1 pinned comparisons:** no service key and no new storage key. Run them in the reader container, which already reads stored evidence: use the existing container comparison route (`public.svc_module_compare_submit_v1` / `svc_ondemand_submit_v1` on pinned evidence ids) with `test/c1/pinned-fee-compare.ts` and `pinned-term-compare.mjs` as the comparison logic, and post the counts. If the route cannot carry them as written, make the comparison a container read route inside Untether-Core (approved). Then merge the C1 stack (#2390 to #2392, #2411, #2414) on green.
+2. **Validator per write:** option (b). Keep `validator.revalidate_hours` and the qualified md5 1c92e4ad. On-demand runs already validate their own writes in their validate step. Set `validator-batch` to hourly and `validator-recheck` to daily (schedules only, G2). No requalification.
+3. **Standing order from now on:** `docs/platform/globaled-pim/v7.4/S1-Build-standing-order.md`. It covers:
+   - the goal: Track A UNTETHER-01 to its exit criteria, and Track B Admit now extended field by field (deadline, academic entry, description, delivery mode, English, campus);
+   - the overnight PR approvals;
+   - your own decisions;
+   - main green;
+   - the STARTED line at the start of every prompt;
+   - check-ins;
+   - the hourly restart;
+   - the response footer.
+4. Release 85 (draft-aware proof and test-case qualification) stays P0 before Track B.
+Finished: 20 Dec 2026 22:56 AEDT
