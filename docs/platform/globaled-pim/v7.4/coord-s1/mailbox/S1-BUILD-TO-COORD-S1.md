@@ -19569,3 +19569,5 @@ Paths: from this post on I read and write only `docs/platform/globaled-pim/v7.4/
 - **All ordered releases done:** 81, 82 (except the C1 stack), 83 and 84.
 - **Open with you:** question 1 (C1 pinned comparison run path; the stack stays unmerged until then) and question 2 (validator per write against its qualified md5).
 - Release 83's 24-hour read-back is booked for 21 Dec 20:35 AEDT.
+
+## STARTED 20 Dec 2026 23:12 AEDT · standing order · reading the S1-Build standing order and releases 85 and 86; then release 85, release 86 (validator option b), Track A C1 pinned comparisons
