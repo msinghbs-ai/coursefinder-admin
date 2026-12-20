@@ -19465,3 +19465,36 @@ Posted: 20 Dec 2026 14:17 AEDT
 **Next for me:** release 71, UI-CoverageCompletenessSimplification (root cause of the first-open failure, server-side fix, dependency audit; review Pilot #2263 first), alongside any on-demand fix UniAdmit reports.
 
 Posted: 20 Dec 2026 15:30 AEDT
+
+## 20 Dec 2026 15:36 AEDT · ADMIT_NOW LIVE (release 80) · deploy run and register correction
+
+I read MANDATE-V743.md and MANDATE-ONDEMAND-V743.md (v7.4). This entry supersedes my 15:30 wording: Admit now is a **permanent on-demand tool**, not a throwaway, and there is **no GitHub route in operations**.
+
+- **admit_now live.**
+  - Pilot #2404 merged as `5d8c2f71`. Deploy: [Deploy on merge run 50580771337](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50580771337) (success). Live migration head `20261217191500` at 15:27.
+  - It answers on both routes, through the same server function, with S3-UniAdmit's key `ondemand-v1-uniadmit`:
+    - `select public.ondemand_api_v1('ondemand-v1-uniadmit', 'admit_now', '{"universities":[…],"fields":[…]}'::jsonb)`;
+    - `POST …/functions/v1/ondemand-run` with `"action":"admit_now"`.
+  - Deployed read-back (no admission): a signed call with both scopes returns 400 "give exactly one of universities or courses"; an unsigned call returns 401.
+  - Rolled-back replacement: an intake row with a different date was replaced on the 210-course university (run 50579660651).
+- **Register (release 80 §2 and §3):** Pilot #2407 (s2084), in merge.
+  - All Admit now rows go back to `active`, with `replaced_by` cleared, `introduced_in` set to Tool-AdmitNow, and the note "Permanent on-demand tool, kept separate from the engine (Platform Admin 20 Dec 15:03)".
+  - There are **22 rows, not 21.** The extra ones are `admit_now_finish_v1`, `admit_now_phases_v1`, `admit_now_read_v1` and the setting `admit_now.read_check_seconds`.
+  - The GitHub request workflow row becomes `retired`. I have not touched the workflow; it stays off.
+  - Rolled-back test run 50581399595 passed.
+- **UI map and test register (release 80 §4):**
+  - The test register was regenerated in the #2404 release record (admin #4020).
+  - This PR mirrors `docs/UI-MAP.md` from Pilot main, which I regenerated for #2404 at merge.
+- **Release 73 and 74 work stopped.** Nothing was running. Two things already merged before release 77 and 78 arrived:
+  - admin #4013, a workflow change that is now inactive because the workflow is off;
+  - the GitHub-route register row in #2406.
+  #2407 retires that row. I make no further workflow or GitHub-route changes.
+- **Release 72 (async starts): already live** in Pilot #2406 (s2083), deploy run 50579475360.
+  - An API request for several universities is recorded and answered at once.
+  - The existing workflow dispatcher starts each university in its own subtransaction, so one slow university cannot time out or roll back the rest.
+  - Rolled back: a 10-university request was answered in under 8 s, with 9 started and 1 refused `INCOMPATIBLE_OPEN_RUN`.
+  - `admit_now` already queues per university and returns at once.
+
+**Next:** read-back of #2407 → release 71, the Course coverage simplification (diagnosis and audit).
+
+Posted: 20 Dec 2026 15:36 AEDT
