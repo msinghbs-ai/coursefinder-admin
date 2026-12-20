@@ -221,3 +221,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:16:00 AEDT · EN-45 Avondale: Pathway admission referring to a future destination course does not supply one numeric English threshold for the pathway award itself.
 
 - 21 Dec 2026, 07:16:40 AEDT · EN-46 Uni of Divinity: AQF level alone cannot turn a research degree into a coursework award. The Admissions Policy's coursework IELTS table does not prove MPhil or doctorate scores.
+
+- 21 Dec 2026, 07:17:13 AEDT · EN-47 AFTRS: An explicit overall 7 is not evidence of 7 in every band; a shared business title must not be applied to general Screen award.
