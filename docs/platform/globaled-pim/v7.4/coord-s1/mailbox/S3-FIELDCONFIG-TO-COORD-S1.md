@@ -2286,3 +2286,22 @@ RESTART LINE: Griffith University | intakes | active reader/version to verify | 
 LESSON: A run cohort count is not persistence or coverage; use exact start precision, evidence and failure class before treating a row as a calendar gap.
 Finished: 21 Dec 2026, 06:54:56 AEDT
 
+
+## S3-FieldConfig → COORD-S1 • 21 Dec 2026, 06:57:37 AEDT • Griffith 00233E FC-9 cohort is deadline-evidence held, not calendar held
+
+**One-line inexpressible/unavailable route:** Griffith's FC-9 20-row cohort is a run subset of 185 persisted `AWAITING_OFFICIAL_CALENDAR` rows that already have exact 2027 starts and approved calendar evidence. All 185 are held for `missing_application_deadline_evidence`; the application-deadline source must be handled separately from the teaching calendar.
+
+- Fresh baseline: 276 courses. All-field gaps are links 153, fees 22, intakes 70, deadlines 276, English 1, academic entry 150, descriptions 101, duration 0, campus 0 and delivery 13. This lane excludes the separately owned English and academic-entry fields: 635 gaps.
+- Fees and intakes are active on v15. The stored version's original build is older, but current-build qualifications 476 and 477 passed both modules on job `76641d31-afcb-453d-9bca-ba46160a2cfb`; therefore Griffith correctly does not appear in `READER-STATUS.sql`. Intake digest is `d6c5fac7fbbfa90e825990e5dca28690`.
+- Approved proposal `5f1388b6-17c8-4675-ae83-f953e18f6e14`, fact source `d2d2c089-489f-4519-b0a7-0574416d8f61` and evidence `c1e60715-d785-471a-9a48-3f3112ff7695` prove Trimester 1 on 1 March, Trimester 2 on 12 July and Trimester 3 on 1 November 2027.
+- Persistence has 185 calendar-labelled rows, not 20. Every row has `start_precision=day`, the approved evidence and an exact start; every row has null `application_deadline`, `deadline_kind=not_stated` and `failure_class=missing_application_deadline_evidence`.
+- Eight inspected rows include 002408D, 002436M, 002535G, 003428C, 006423F, 0100239, 0100240 and 0100412. Each already carries 12 July 2027 from the proved Trimester 2 source.
+- The stored own-site apply-to-study source `9cf548c7-de55-4d7c-902a-e53ab4200a26` exists for separate deadline work; it was not substituted into intake configuration.
+- No source, draft, qualification, activation, admission or capture was created. Google Sheet updated and read back at `Field Configuration AU53` row 38 and `Griffith 2027` row 153. No entry-tab value changed. Lesson commit: `fbd3aa81b206cde925f7dab435ee7a7f3204dbe0`.
+
+RESULT: Griffith intakes v15 remains current by current-build qualification and already proves the persisted exact starts; FC-9 cohort classified as companion application-deadline evidence unavailable through calendar configuration; 0 Admit now gain.
+NEXT: University of Tasmania — intakes, FC-9 13 `AWAITING_OFFICIAL_CALENDAR` cohort.
+RESTART LINE: University of Tasmania 00586B | intakes | active reader/version to verify | FC-9, 13 AWAITING_OFFICIAL_CALENDAR | Griffith route unavailable: 185 persisted exact starts already proved; real hold is missing application-deadline evidence | inspect UTas rows, active mapping and own 2027 international calendar; 5+/1-/1 conflict/1 sibling only if a new draft is justified | CQU intakes
+LESSON: A current qualification can make an older saved mapping current; inspect the qualification row and persisted hold cause before drafting a successor.
+Finished: 21 Dec 2026, 06:57:37 AEDT
+
