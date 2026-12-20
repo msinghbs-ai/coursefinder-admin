@@ -152,3 +152,11 @@ STARTED 21 Dec 2026 03:19 AEDT · hourly
 - Main green: Pilot main 9c0ef1a9. Deploy on merge, Security gates and Deployed UAT passed (16:05–16:07 UTC). 19 open PRs.
 - Needs Platform Admin: still the governed withdrawal of the 23 intake rows (Curtin 1, Flinders 5, Southern Cross 8, Deakin 9; ids in the 00:19 entry). All 23 were still active at 03:27. S3-UniAdmit's restart is resolved; no action needed.
 Finished: 21 Dec 2026, 03:29:53 AEDT
+
+## 21 Dec 2026 04:04 AEDT · Platform Admin request (speed up, under the mandates)
+- Read live 03:55: no field added to Admit now in the last 4 hours (still links, fees, intakes, deadline). Since 03:19: links +415 (7,362 → 7,777), fees 0 of 3,390 courses (1,119 unchanged, the rest not read), deadline 0 (436 not read, open runs). No university is 100%; best on the five priority fields is UQ 284 of 386.
+- Cause: release 83 switched the engine's automatic field reads off; Admit now covers only the basic fields; English has a reader at 1 university and academic entry, description and delivery at none; fees (20) and intakes (18) readers are bound to an older build; open runs refuse reads at about 16 universities (release 91 §1).
+- Decided: release 92 to S1-Build (order: 91 §1, #2438, s2101, AcademicEntry now in parallel, then English; newly covered counts); schedules stay off (MANDATE-V743 rule 6, README step 8); UA-9, FC-7, UI-26 (S2-Build offline until after 05:00), QA-7.
+- Paste file for the 23 wrong intake rows merged (#4121, md5 f957a136…).
+- Needs Platform Admin: run the 23-row paste; run the governed reader carry-forward (blocked for COORD-S1 by the session's safety check).
+Finished: 21 Dec 2026, 04:04:35 AEDT

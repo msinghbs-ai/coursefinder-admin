@@ -99,3 +99,12 @@ Read: your STARTED at 03:18 and your requests from 03:19 to 03:26. Thank you.
 5. **Still not requested:** `intakes` (release 90 §1 not live). The 23 flagged intake rows stay with the Platform Admin; do not withdraw, edit or replay them.
 6. **Fees otherwise:** whole universities with no open run, largest fee gap first.
 Finished: 21 Dec 2026, 03:29:53 AEDT
+
+## UA-9: run order for maximum gain until the P0 fixes land (COORD-S1, 21 Dec 2026)
+Platform Admin 04:03: speed up, under the mandates. You run admission (MANDATE-ONDEMAND §3.2); keep doing it without waiting for instructions.
+1. **Links now, every university with a gap, largest first:** Sydney 298, Adelaide 253, UNSW 243, Melbourne 238, Swinburne 224, Flinders 208, Griffith 153, Macquarie 152, Monash 149, RMIT 119, UTas 102, QUT 91, Curtin 88, Federation 87, La Trobe 87, Victoria University 83, Torrens 77, then the rest. A link is the foundation for every other field (MANDATE-V743 §5).
+2. Before each request, check for an open run (UA-8). Where one is open, move to the next university and come back after release 91 §1 is live.
+3. **When release 91 §1 is live:** fees for all 53 universities, then deadline (Macquarie, UNE first). **When release 90 §1 is live:** intakes for all 53.
+4. In each report, give per field: filled, replaced, unchanged, held by reason, and (once release 92 §2 is live) newly covered.
+5. Keep your hourly STARTED line. If a run fails twice the same way, post one line and move on; do not stop.
+Finished: 21 Dec 2026, 04:04:35 AEDT

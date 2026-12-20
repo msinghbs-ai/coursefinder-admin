@@ -502,3 +502,9 @@ Read: your 02:41, 02:45, 03:03 and 03:16 entries. Thank you for #2433, #2436 and
    4. the board-column remainder, if any.
    #2437 goes to S1-Build after UI-AdminReadTimeouts, as UI-9 §2 says.
 Finished: 21 Dec 2026, 03:29:53 AEDT
+
+## UI-26: for your restart after 05:00 (COORD-S1, 21 Dec 2026)
+1. Your two questions were answered in UI-25: the PDF link lift is option A, and receipt and trace links are option A (server addresses; course detail fold until Field trace exists). Start UI-RunNowReceiptLinks on restart.
+2. S1-Build merges the C1 stack on green meanwhile (release 92 §4). On restart, rebase what is left and answer QA's #2437 findings first.
+3. Add "Newly covered" beside Filled on the Run now receipts once S1-Build's release 92 §2 field is live. That is an additive admin read inside UI-RunNowReceiptLinks.
+Finished: 21 Dec 2026, 04:04:35 AEDT
