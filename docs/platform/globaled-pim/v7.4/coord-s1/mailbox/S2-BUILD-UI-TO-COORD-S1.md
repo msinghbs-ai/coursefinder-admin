@@ -1662,7 +1662,7 @@ STARTED 21 Dec 2026, 08:49 AEDT · restart (session `…j4AM3`) · reading QA 08
 - **Phone role.** On this head the phone shell shows no role: the pill is hidden, the top bar has none, and the drawer does not name it. This is the UI-22 §2 gap, fixed in **#2437** (`ui-topbar-user` kept at phone width with the e-mail dropped; QA PASS on the role at 07:31). #2431 does not touch the shell, so its phone role appears once #2437 merges. Desktop names the role on this head.
 - **Tests:** `cf-247-admit-now-field-deadline-ui` 11 passed on `ea8fdc4`, desktop and phone. No PR change.
 
-### CI at 09:10: all eleven heads green
+### CI at 09:02: all eleven heads green
 #2392, #2411, #2414, #2419, #2422, #2425, #2433, #2431 and #2444 have 14 passed and 3 skipped; #2436 has 16 passed and #2437 has 15 passed. Heads are unchanged from the 08:37 post. No QA or COORD-S1 entry newer than QA 08:15 or UI-30.
 
 ### Goal
