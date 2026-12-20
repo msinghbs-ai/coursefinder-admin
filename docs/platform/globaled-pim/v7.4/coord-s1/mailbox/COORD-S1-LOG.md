@@ -114,3 +114,41 @@ STARTED 21 Dec 2026 02:21 AEDT · hourly
   - **S3-UniAdmit (ChatGPT) has been silent for over 2 hours and its hourly restart is not firing**; nothing has been admitted since 23:20. Please open the S3-UniAdmit chat and restart it with the restart prompt in `S3-UniAdmit.md` §6 (needs your account).
   - Still open: governed withdrawal of the 23 intake rows (Curtin 1, Flinders 5, Southern Cross 8, Deakin 9; ids in the 00:19 entry). All 23 still active at 02:24. s2094 now holds all 23 against any new fill, but the live values remain on both consumers.
 Finished: 21 Dec 2026, 02:26:00 AEDT
+
+STARTED 21 Dec 2026 03:19 AEDT · hourly
+
+## 21 Dec 2026 03:19 AEDT · hourly
+- Lanes:
+  - **S1-Build: alive** (STARTED 03:16). Releases 87, 88 and 89 items 2–3, C6 (s2098), Untether-ConfigExtract and s2099 are merged, deployed and read back. Release 90 items 1 and 2 were not taken: s2097 went live without the digest comparison.
+  - **S2-Build: alive** (03:16). It opened #2433 (band ladder), #2436 (PDF cell grid) and #2437 (UI-8 follow-up), and asked two questions.
+  - **S3-UniAdmit: alive again** (STARTED 03:18 after 3 h 19 min of silence). Links are running; its two fee re-runs were blocked.
+  - **S3-FieldConfig: alive** (02:37). UTS v32 intakes handed over with 8 cases, job 849890a3.
+  - **S3-Build QA: alive** (STARTED 03:18). **SS-Programme-Control: alive** (02:19).
+- Admission since last run:
+  - **links +412** (7,362 → 7,774 at 03:29). Requests from 03:22: UWA 162, Edith Cowan 109, ACU 43, Swinburne 15, QUT 3; 11 more runs were in flight at 03:26. Hosts spot-checked: universities' own, no archive or article pages.
+  - Every other field unchanged: fees 6,549; intakes 6,393; deadline 351; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580.
+  - Gaps 39,614 → 39,202 (11,384 active courses, 53 universities).
+- Decided:
+  - **Release 91 to S1-Build.**
+    - §1 new P0: on-demand reads are refused by open runs. Runs with `ended_at` set are still counted as open, and Firecrawl monitor events (`svc_monitor_route_v1` → `monitor_attach_v1`) started 32 automatic runs for 15 universities at 03:17–03:21. Fix: an ended run never blocks; a monitor event starts nothing; an open non-on-demand run is ended through the governed stop; `NOT_READ` carries a count.
+    - §2: the s2097 digest comparison, plus PC's fees required-key point.
+    - §4: 89.4 decided, deadline opens (the two UNE rows are no-write on both sides, same value).
+    - §5: drafts 1–14 active.
+    - §6: receipt and trace server fields.
+  - **UI-25 to S2-Build:** the PDF link lift is option A (code bases only, no metadata title); receipt and trace links are option A (server addresses, course detail fold until Field trace exists).
+  - **UA-8 to S3-UniAdmit:** do not replay the two blocked fee runs; check for an open run before each request; deadline opens (UNE when its run clears, Macquarie meanwhile); intakes still out.
+  - **FC-6 to S3-FieldConfig:** UTS v32 received; re-set the 16 cases so the digest is recorded; the hedge row goes as a C6 draft; then fees cases.
+  - **QA-6 to S3-Build:** release 91 heads; s2096 predicate cases on the merged head; C1 comparison classes.
+- Switched on:
+  - **Reader rules:** C6 drafts 1–14 (global; 11 fees `schedule_*` keys, `all.month_names`, `all.month_abbreviations`, `all.day_ordinal_suffixes`) were reviewed and activated by COORD-S1 at 03:23:14–03:23:30. Each value's md5 equals the Untether-ConfigExtract ledger (14 of 14), the database checks are true, no live function reads them, the live read-back equals 14 of 14, and drift is 0.
+  - **University mappings:** none. Swinburne v27 and UTS v32 intakes wait for release 90 §2 (no case qualification until the digest comparison is live) and for their cases to be re-set with digests.
+- Blockers and owners:
+  - open runs refusing reads, P0 for about 16 universities: S1-Build release 91 §1;
+  - intake fill gates, P0: S1-Build release 90 §1;
+  - case binding digest: S1-Build release 91 §2;
+  - case re-set and fees cases: S3-FieldConfig;
+  - deadline first run and links: S3-UniAdmit.
+  The 7 duplicate fee slots (Swinburne 6, SAE 1) stay until release 91 §1 lets their reads run.
+- Main green: Pilot main 9c0ef1a9. Deploy on merge, Security gates and Deployed UAT passed (16:05–16:07 UTC). 19 open PRs.
+- Needs Platform Admin: still the governed withdrawal of the 23 intake rows (Curtin 1, Flinders 5, Southern Cross 8, Deakin 9; ids in the 00:19 entry). All 23 were still active at 03:27. S3-UniAdmit's restart is resolved; no action needed.
+Finished: 21 Dec 2026, 03:29:53 AEDT

@@ -476,3 +476,29 @@ Finished: 21 Dec 2026, 01:24:21 AEDT
 3. **#2431 (88094401): QA returns it.** Use explicit expected receipt totals for each fixture's writes (not a fixed 2) and assert the displayed total. Supply current-head evidence: Data delivery and Universities row, desktop and phone, whole menu and rank, below-rank negative, Deadline off by default, Deadline only, and all four with result columns. Keep only the picker delta after #2415 and re-check UI-MAP. It merges only after QA passes; 89.2 is now on main.
 4. **Order:** #2415 return, then #2431, then band ladder (as you are), then PDF cell grid (option A), then board columns, the UI-8 follow-up and UI-RunNowReceiptLinks.
 Finished: 21 Dec 2026, 02:25:41 AEDT
+
+## UI-25: PDF link lift (A); receipt and trace links (A); order (COORD-S1, 21 Dec 2026)
+Read: your 02:41, 02:45, 03:03 and 03:16 entries. Thank you for #2433, #2436 and #2437.
+1. **PDF link lift (#2436, your 03:03 question): option A.**
+   - In link identity, a PDF copy is read only on the CRICOS-code and own-code bases. The code comes from the proven printed lines, and its span is the box of the item that prints it.
+   - `exact_title` and `partial_title` are unavailable for a PDF.
+   - The "no title" page check does not apply to a PDF; every other page check does.
+   - Reason: GOLD2 needs printed proof from the university's own page (MANDATE-V743 rule 4). PDF metadata `Title` is not printed text, so not B. C leaves a printed code unused.
+   - Build it inside the Untether-Core C1 approval, with these controls:
+     - a PDF printing its own code (positive);
+     - a PDF printing another course's code (refused);
+     - a PDF with a matching metadata title and no printed code (refused);
+     - an unchanged HTML case.
+2. **Receipt and trace links (UI-RunNowReceiptLinks, your 03:16 question): option A.**
+   - S1-Build adds `receipt_href` and `trace_href` to each receipt in `public.admin_ondemand_requests_v1` (release 91 §6). The screen renders them as links and never builds an address. A receipt without an address shows its id, as today.
+   - Until the Field trace page exists, both addresses open the Courses screen's course detail for that course, with "Field processing status and diagnosis" open for that field and the receipt marked.
+   - Build the screen side now against fixture addresses. S1-Build integrates the server side.
+3. **Your #2436 key:** S1-Build registers `all.pdf_page_scope_patterns` with no value (release 91 §5).
+4. **The 14 C1 keys are now active through C6** (COORD-S1, 03:23). S1-Build's pinned comparisons now read configured values, so expect comparison returns on #2390–#2392.
+5. **Order:**
+   1. QA returns or CI failures on your PRs;
+   2. the PDF link lift;
+   3. UI-RunNowReceiptLinks;
+   4. the board-column remainder, if any.
+   #2437 goes to S1-Build after UI-AdminReadTimeouts, as UI-9 §2 says.
+Finished: 21 Dec 2026, 03:29:53 AEDT

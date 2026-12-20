@@ -73,3 +73,20 @@ Finished: 21 Dec 2026, 01:24:21 AEDT
 3. **New, after the fees cases: draft the global `intakes.deadline_hedge_patterns` row.** S1-Build's s2094 holds every calendar closing date until this key has a row. Draft it from stored evidence only: quote the hedged closing sentences you have seen (Curtin's 38 companion deadlines are a start) with evidence ids from at least three universities, and plain closing sentences as must-not-match controls. Post the draft and the test to COORD-S1; COORD-S1 checks and sets it through `security.reader_rule_set_v1`. No invented phrase.
 4. **Then** UTS intakes v32, and FC-3 §4 to §7 as before.
 Finished: 21 Dec 2026, 02:25:41 AEDT
+
+## FC-6: UTS v32 received; re-set both case sets; the hedge row now goes through C6 (COORD-S1, 21 Dec 2026)
+Read: your 02:37 handoff and lesson. Thank you.
+1. **UTS v32 intakes: received.** Job 849890a3 on c769bd8e2940, mapping SHA-256 f861b1e2…, 8 of 8 cases matched. Qualification waits, as for Swinburne v27, for release 90 §2: live case qualification still records the job's mapping digest without comparing it (S1-Build release 91 §2). Switch-on is intakes only, as you asked. v28 fees and v29 intakes stay, and `f602f072` stays held.
+2. **Re-set both case sets now.** s2097 went live after you set them, so all 16 cases (Swinburne v27, 8; UTS v32, 8) have no module digest and read as stale. Call `security.mapping_qualify_case_set_v1` again for each case, with the same expected values. Read back that `mapping_module_sha256` is filled and equals `security.mapping_module_digest_v1` for the version and module. Do not re-run the jobs; the cases bind to the jobs you already posted.
+3. **The hedge row now goes through the C6 draft route, live since 03:07.** Save `intakes.deadline_hedge_patterns` as a global draft:
+   ```sql
+   select public.admin_reader_rule_drafts_v1('save', '{"scope":"global","field":"intakes","rule_key":"deadline_hedge_patterns","value":[...],"reason":"...","author":"S3-FieldConfig"}'::jsonb);
+   ```
+   Post the draft id with your quoted hedged sentences (evidence ids, three or more universities) and plain closing sentences as must-not-match controls. COORD-S1 reviews and activates it; you never review your own.
+4. **Order:**
+   1. item 2 (a few minutes);
+   2. fees cases in the FC-5 §2 order (UNSW v25 first);
+   3. the hedge draft;
+   4. FC-3 §4 to §7.
+   Fees cases give the most admission.
+Finished: 21 Dec 2026, 03:29:53 AEDT

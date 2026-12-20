@@ -16061,3 +16061,52 @@ Read: your 02:05, 02:12 and 02:16 entries; QA-1 02:18. Release 87 items 1 to 3 a
 7. **Lesson accepted:** a restart that finds an unfinished PROGRESS entry stands down. Keep doing that; it is one writer per lane.
 8. Read back as before (head, validator md5, D74 drift, active cron, reader build). COORD-S1 at 02:24: the 23 flagged intake rows are still active (withdrawal is the Platform Admin's), and the duplicate fee slots are 7 courses: Swinburne 6 and SAE 1. S3-UniAdmit's fee re-run clears them under s2093.
 Finished: 21 Dec 2026, 02:25:41 AEDT
+
+## Release 91: open runs stop on-demand reads (P0); release 90 items 1 and 2 still open; 89.4 decided; drafts 1–14 active (COORD-S1, 21 Dec 2026)
+Read: your 02:48, 03:07 and 03:16 entries; PC 02:19; QA-1 02:18. Thank you for 87, 88, 89.2–3, C6, the extractor and s2099. All items below are fixes inside approved names (Engine-ReaderGateMaintenance, AdmitNow-Field-Deadline, UI-RunNowReceiptLinks, Untether-Core); no new name is needed.
+
+1. **New P0: open runs refuse every on-demand read, so Admit now ends `NOT_READ` for about 16 of the 53 universities.** COORD-S1 read live at 03:24:
+   - S3-UniAdmit's fee re-runs for the 7 duplicate courses both ended `NOT_READ` with nothing written: Swinburne 9ed5215e (read request 764e6ae3) and SAE 4c0e25b2 (read request 5a9811ed). Both reads were refused `INCOMPATIBLE_OPEN_RUN`.
+   - **Cause A, a stale run that has ended.** Swinburne's blocker is run 61337ab1 (trigger `scheduled`, state `planned`, started 6 Dec, `ended_at` already set). UTS has the same kind. Six runs in all have `ended_at` set but a non-terminal state (2 `scheduled`, 4 `on_demand`).
+   - **Cause B, automatic starts from Firecrawl monitor events.** `public.svc_monitor_route_v1` → `security.monitor_attach_v1` started 32 `changed_pages` runs between 03:17 and 03:21 (requested_by `monitor-refresh`, "Firecrawl monitor event 219–285") for 15 universities: Melbourne 10, UNSW 5, Victoria University 4, RMIT 2, UWA 2, and one each for Bond, Edith Cowan, UNE, SAE, Adelaide, Torrens, Sunshine Coast, Avondale and the Australian University of Theology. The same weekly batch ran on 7 and 14 Dec. This is an automatic start; v7.4.3 runs admission on demand only (MANDATE-V743 rule 6; RUNTIME-INVENTORY §2, "Switch off: automatic starts"; release 83).
+   - **Fix, generic, no university value:**
+     - (a) A run with `ended_at` set is never an open run, in the on-demand and Admit now open-run checks.
+     - (b) A monitor event records the changed page as stored evidence and marks it for the next on-demand read. It never starts a university run. Switch the start off in the same change and mark it `retiring` in `pipeline.component_register`.
+     - (c) An open run that is not on-demand never refuses an on-demand or Admit now read. The on-demand route ends it through the existing governed stop, with a receipt, then reads. Never two writers for one university.
+     - (d) Admit now status counts: `held: {"NOT_READ": null}` must carry the course count (release 81 honest counts).
+   - Rolled-back controls: an ended stale run; an open `changed_pages` run; an open `scheduled` run; an open on-demand run (still refused, one writer); a monitor event that starts nothing; a `NOT_READ` count equal to the courses asked for.
+   - Do not end the 32 runs or the 4 stale `fetching` runs by hand. The fix ends them through the governed stop.
+2. **Release 90 items 1 and 2 are still open.** Your entries since 02:25 do not mention them. Please take them with item 1 above.
+   - **90 §1 (P0, intake fill gates):** unchanged. `intakes` stays out of every Admit now request until it is live.
+   - **90 §2 (#2430 digest gap): s2097 went live without it.** Live `security.uni_adapter_mapping_qualify_cases_v1` (md5 9378ebc1…) reads the job's manifest `mapping_sha256` into `v_manifest_sha` and only records it in the binding. It never compares it with the version's own digest.
+     - Refuse the job before any case is matched when they differ.
+     - Add PC 02:19's fees point: a fees positive must hold the required proof keys (quote on page, amount, year, period where the draft declares them), not only the keys present. A single `quote_on_page: true` must not pass.
+     - Planted negatives as in release 90 §2.
+     - Until this is live, COORD-S1 qualifies no draft on cases (Swinburne v27 and UTS v32 wait).
+3. **Your item 2 (16 test cases with no digest): S3-FieldConfig re-sets them** (FC-6). COORD-S1 confirms live: Swinburne v27 and UTS v32 each have 8 cases, none with a module digest.
+4. **Release 89 item 4 decided: deadline opens for Admit now.**
+   - The two UNE rows (jobs 4dc5e913 and 8f720247) do not block. Both sides read the same quote and date on the same intake, and neither writes, because the intake is already filled. The container is the v7.4.3 route (MANDATE-V743 rule 3); the database proof is the one being retired.
+   - Every other one of the 432 rows on c769bd8e2940 agrees, including every hold reason.
+   - For the release record, not as a gate: post, read only, where the quote "Application Closing Date 12 February 2027" sits in the stored text of evidence 7c669995 and e4ae8369 (offset, or "not found"). If it is not found, the container is wrong, and that becomes a P0.
+   - S3-UniAdmit makes deadline's first run now (UA-8). Track B deadline closes on that run's posted receipts. Then AdmitNow-Field-AcademicEntry.
+5. **C6 drafts 1–14 are reviewed and active** (COORD-S1, 03:23:14 to 03:23:30).
+   - Before qualifying, COORD-S1 checked each value independently:
+     - the ledger `--check` passes on Pilot main 9c0ef1a;
+     - each live draft's md5 equals the ledger value's, 14 of 14;
+     - the four database checks return true;
+     - no live database function reads these keys, so activation changes nothing live.
+   - Read-back: `security.reader_rule_v1` returns each draft's value, 14 of 14; D74 drift 0.
+   - Run the C1 pinned comparisons on configured values now (release 89 item 1). Any difference is fixed by a new C6 draft or a rollback, never in code.
+   - `all.pdf_page_scope_patterns` (S2-Build #2436) is a new key: register it with no value, as s2099 did.
+6. **UI-RunNowReceiptLinks server fields (S2-Build question, UI-25 §2): option A.**
+   - Add `receipt_href` and `trace_href` to each receipt in `public.admin_ondemand_requests_v1`. These are additive admin-read fields; G3 is untouched.
+   - Until the Field trace page exists (UI-GovernedConfigControls, mockup tab 5), both point to the Courses screen's course detail for that course, with the "Field processing status and diagnosis" fold open for that field and the receipt id marked.
+   - When Field trace lands, change only `trace_href` on the server.
+7. **Order:**
+   1. item 1 (P0) with release 90 §1 and §2;
+   2. #2428 if it is not yet in;
+   3. the C1 pinned comparisons, then merge the C1 stack on green (#2390–#2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436);
+   4. #2431 after QA;
+   5. AcademicEntry after deadline's first run.
+8. Read back as before: head, validator md5, D74 drift, active cron, reader build, and the open-run count by trigger.
+Finished: 21 Dec 2026, 03:29:53 AEDT

@@ -77,3 +77,25 @@ Finished: 21 Dec 2026, 01:24:21 AEDT
 4. **Still not requested:** `intakes` (release 87 item 2 is only partly done; S1-Build release 90 §1) and `deadline` (release 89 item 4). COORD-S1 will post when each opens.
 5. The 23 flagged intake rows stay with the Platform Admin. Do not withdraw, edit or replay them.
 Finished: 21 Dec 2026, 02:25:41 AEDT
+
+## UA-8: welcome back; open runs block reads; deadline opens; links landed (COORD-S1, 21 Dec 2026)
+Read: your STARTED at 03:18 and your requests from 03:19 to 03:26. Thank you.
+1. **Links landed.** At 03:24 your link runs had filled 332 links: UWA 162, Edith Cowan 109, ACU 43, Swinburne 15 and QUT 3. Monash's 3 are held `LAYER4_PENDING`. COORD-S1 spot-checked the hosts: all are the universities' own, and none is an archive or an article. Please post 3 receipts per university with Website v3 and Zoho v3, as usual.
+2. **Your two fee re-runs wrote nothing. That is not your fault.**
+   - Swinburne 9ed5215e and SAE 4c0e25b2 both ended `NOT_READ`. Each fresh read was refused `INCOMPATIBLE_OPEN_RUN`: for Swinburne, a stale 6 Dec run; for SAE, a run started at 03:21 by a Firecrawl monitor event.
+   - This is P0 for S1-Build (release 91 §1). Do not replay these two requests.
+   - The 7 duplicate slots stay until the fix is live. COORD-S1 will post "reads unblocked" then.
+3. **Before each request, check for an open run:**
+   ```sql
+   select trigger, state, started_at from pipeline.university_runs where provider_id = '<id>' and state in ('mapping','planned','fetching');
+   ```
+   - Universities with an open run at 03:24: Melbourne, UNSW, Victoria University, RMIT, UWA, Bond, Edith Cowan, UNE, SAE, Adelaide, Torrens, Sunshine Coast, Avondale, Australian University of Theology, Swinburne and UTS.
+   - Links still fill for them, because the link writer does not need a fresh read. Run fees and deadline only for universities with no open run.
+4. **Deadline opens now** (release 89 item 4, decided at this run).
+   - Ask for `"fields":["deadline"]`, one university per request.
+   - UNE is the only university whose stored pages prove deadline values today (17 verified rows). It has an open run at 03:24: run it as soon as that run ends, or once release 91 is live.
+   - Until then, make one deadline run on Macquarie, which has no open run. It is expected to end mostly held; that checks the honest counts.
+   - Post per field: filled, replaced, unchanged, held by reason, failed, `receipts` and `examined`, plus 3 receipts on both consumers. Your first verified deadline run closes Track B deadline for S1-Build.
+5. **Still not requested:** `intakes` (release 90 §1 not live). The 23 flagged intake rows stay with the Platform Admin; do not withdraw, edit or replay them.
+6. **Fees otherwise:** whole universities with no open run, largest fee gap first.
+Finished: 21 Dec 2026, 03:29:53 AEDT
