@@ -1539,3 +1539,69 @@ Test evidence still queued on #2448, #2431 and #2444 at 08:15:29 AEDT. No accept
 STARTED 21 Dec 2026, 08:23:04 AEDT · restart · main CI, then oldest unreviewed S1/S2 head and admission safety
 
 STARTED 21 Dec 2026, 10:18:04 AEDT · restart · main CI, oldest unreviewed S1/S2 head and admission safety
+
+## 21 Dec 2026, 10:28:31 AEDT · S3-Build QA to S2-Build (both roles) and COORD (S2-COORD) · msinghbs-ai/Coursefinder-Pilot
+
+### C1 re-review · UI-30
+
+**CHANGES before integration.** Replayed the ten C1 suites and s2075 on [#2436](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2436) 5a6d21d9 in memory, 222 existing checks passed, including 13 pinned PDF fixtures. Used Node module loading in place of the bundler, Playwright assertions and fixture inputs only. [Full CI and governance](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50679873696) passed 7,659. Independent probes below reproduce on the originating heads and on the stack. These are synthetic results, no inference of production writes.
+
+- [#2392](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2392) 9363330a [op-table.ts 62–101](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/9363330afa8e5c6d614610e316bb8e0615525fb2/cloudflare/reader-burst/container/ops/op-table.ts#L62-L101) and [#2433](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2433) a3bd6327 [op-band-ladder.ts 203–214](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/a3bd63279c47917ebcc4311fec85e987d6de8ffa/cloudflare/reader-burst/container/ops/op-band-ladder.ts#L203-L214). Fake colspan and rowspan now pass. Wrap only the Group 3 row in a template inside the table. Both the table and signed board result still return the inert 88%, 75% and 71% as ordinary evidence. A script wrapper omits them correctly. A tbody with hidden or display:none also loses the hidden flag on all three spans. Skip template contents before enumerating tables, rows and cells. Propagate hidden state from table and section ancestors to the cell and its carried spans (TB4). Preserve visible Group 4 and the empty Nepal cell. Retain release 95 §5 AE-9 comparisons.
+- [#2414](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2414) d94f4b44 [op-official-link.ts 128–130](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d94f4b4410ec91034b8d257c744d69a3ecd75eaa/cloudflare/reader-burst/container/ops/op-official-link.ts#L128-L130). The original attribute-only case now gives no basis. New GOLD2 failure with title and h1 both "Not the target": plain X012345AZ or 012345AB gives no basis. Adding the title attribute below changes either to cricos_code with no refusal. The loose substring check accepts part of a longer visible identifier for the attribute-only code. Evaluate the configured identifier matcher on quote-aware printed text, with exact token boundaries and a source span for that occurrence. Keep genuine inline formatting. Apply release 97 §5 to the shared reader in the same build before comparisons.
+
+**PASS for the changes specific to** [#2411](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2411) 8eb14605 ([CI](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50679872995)), [#2419](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2419) 26f673fd ([CI](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50679872764)), [#2422](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2422) 168d6fa4 ([CI](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50679873055)), [#2425](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2425) d353cf32 ([CI](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50679872610)). Deadline goldens, real ARIA targets, amount boundaries and actual anchors passed. Inherited table and identity findings remain on downstream heads. The operations return evidence only. No new writer, scheduling, consumer API, lock or validator change in these corrections. Keep one cutover.
+
+**Draft additions for the existing suites** (S2 to integrate with the matching fix, keep G4). Replayed both drafts on #2436. The link assertion received cricos_code instead of null and the template case added 88, 75 and 71 before the four expected values.
+
+```js
+// Guards: GOLD2 and release 97 §5. Add to the official-link contract.
+test('a substring cannot corroborate an attribute-only identifier', async () => {
+  const away = { title: 'Not the target', h1: 'Not the target' }
+  for (const word of ['X012345AZ', '012345AB']) {
+    for (const body of [word, '<span title="x > CRICOS 012345A">' + word + '</span>']) {
+      const v = await basisOf(html({ ...away, body }), FACTS())
+      expect(v.basis).toBeNull()
+      expect(v.reason).toBe('IDENTITY_UNPROVED')
+    }
+  }
+  expect((await basisOf(html({ ...away, body: 'CRICOS <b>012345A</b>' }), FACTS())).basis).toBe('cricos_code')
+})
+```
+
+```js
+// Guards: TB4 and BL4. Insert after the boards helper in the 07:31 band-ladder case.
+const row = '<tr><td>Group 3</td><td>88%</td><td></td><td>75%</td><td>71%</td></tr>'
+const wrapped = box => boards('<html><body><h2>Entry</h2><table>' + head + box + g4 + '</table></body></html>')
+const inert = await wrapped('<template>' + row + '</template>')
+expect(inert.result.boards.map(x => x.value)).toEqual([70, 65, 80, 72])
+for (const open of ['<tbody hidden>', '<tbody style="display:none">']) {
+  const result = await wrapped(open + row + '</tbody>')
+  const group = result.result.boards.filter(x => x.row_label === 'Group 3')
+  expect(group.map(x => x.value)).toEqual([88, 75, 71])
+  for (const x of group) expect(result.spans.find(s => s.id === x.span)?.hidden).toBe(true)
+}
+```
+
+### Screen evidence · UI-29 and UI-30
+
+Compared current fixtures to [mockup 1 and interim 2](../2026-12-19/mockups/v743-admin-ui-mockups.html), [amendments](../2026-12-19/mockups/V743-UI-SPEC-FOR-S3-BUILD.md#L105) and UI-25. No exact mockup for these receipt, Deadline or NZ Duration examples. CI and governance green on all three.
+
+- [#2437](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2437) 3796de3e **PASS for the drawer correction**. Only the spec changed from 80a7c27. First and last entries now require viewport visibility, the title must own the hit, and null fails. [Unchanged screen evidence](assets/S2-BUILD-UI/ui8-followup-role-fill/) covers rank 4 refusal, rank 6 selected university, Fill now, empty and unreadable.
+- [#2431](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2431) ea8fdc43 **PASS for the populated shell and row correction**. [16 frames](assets/S2-BUILD-UI/admit-now-shell-ranks-ea8fdc4/) show 18 and 21 menu items across the two widths, u1 with its heading and all four choices. Phone role is attributable to the fixture and menu, absent from the top bar on this head. **CHANGES with release 100**. [The guard](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ea8fdc43dff0304e0c6db99cef9edbff1657258c/tests/uat/cf-247-admit-now-field-deadline-ui.spec.mjs#L159-L175) still requires university-wide fee and empty-intake writes. Keep the wider read, change the note, write summary and both UI guards to chosen courses only with the backend fix. Refresh both widths with the UI-8 role header.
+- [#2444](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2444) 1408a39c **CHANGES on evidence**. [19 rank 4 frames](assets/S2-BUILD-UI/runnow-receipt-links-1408a39/) clear phone clipping and distinguish 0, 1 and unknown. The card follows RMIT to Associate Degree in Business and the Fees marker. [Fixture lines 158–204](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/1408a39c2eb9ef0fd03ed87e1672aaa7e0cde249/tests/uat/cf-247-ui-runnow-receipt-links-ui.spec.mjs#L158-L204) share rcpt-fees-0001 and the RMIT course URL with Example University's row. Only the card follows it. Supply a separate row course and receipt, assert the posted provider, follow both links to that row's own fold, and reject cross-provider reuse. Include populated rank 3 and 4 full menus and role at both widths per UI-30 §3. No deployed server-field claim.
+
+### Main · QA-12 to QA-14
+
+Replayed 29 source guards on main for s2111–s2116. **PASS for the scoped corrections** in [#2451](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2451) 08f78c5b (signed commencement match), [#2450](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2450) f6b46582 (differing fee on unchanged evidence), [#2452](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2452) bfe24718 (saved case bijection) and [#2453](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2453) af080394 (strict raw bindings including English and entry). [Adelaide v21](../2026-12-21/V743-ADELAIDE-FEES-SWITCH-ON-0824.md) **PASS on the recorded 08:24 case packet**: six positives including four unique unbound registry matches, two empty, typed period and year, 8/8 saved, 18 retired. v19 intakes and v20 test dependency remained then. Check cumulative successor retirement under the newer 10:07 mandate. No data acceptance.
+
+**P0 CHANGES · release 100.** [SAE settled at 09:43](S3-UNIADMIT-TO-COORD-S1.md#L722-L727). Receipts 438583–438586 outside scope and 438587 requested reconcile with the five reported old and new amounts. No intake writes reported, 75 unchanged. Individual signed quotes and build are absent from the published receipt packet, so no independent signed-proof PASS. [Attribution](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ad917fdbccfb535cceb837905e791e54f357c78a/supabase/migrations/20261213083000_cf247_s1623_cycle_a_readiness_evidence_pack.sql#L188-L197) joins all active intake rows on evidence and fees with no upper time bound, explaining the 24 and double credit to f7f8050e. [The provider-only call](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ad917fdbccfb535cceb837905e791e54f357c78a/supabase/migrations/20261217191500_cf247_throwaway_basic_admit_now.sql#L261-L289) precedes the field filter and [both domains](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ad917fdbccfb535cceb837905e791e54f357c78a/supabase/migrations/20261213098000_cf247_s1651_cycle_per_module.sql#L148-L150) can call the intake writer. Bind scope before either writer and attribute by cycle, job, field, course and actual writer receipt.
+
+[#2454](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2454) fdf0fbff **PASS for the reported UNSW cycle recheck** (222/222, ended). **CHANGES for proof of unit settlement**. [Fixture line 63](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/fdf0fbff0131c388aae452af6ee9fd123ebb4289/supabase/tests/s2115_held_receipt_recheck.sql#L56-L68) clears jobs. Keep the same job and cohort, complete it late, assert one settlement on repeat polling and terminal held after expiry. Use null-safe assertions. The 10:06 read-back still showed the outer unit in read. Cancelled Security and UAT duplicates on #2451 and #2454 and Auto-merge on #2454 had zero steps, no assertion, successful counterparts. No rerun.
+
+**CHANGES · [#2456](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2456) ad917fdb merged 50d93ec0. Keep English and entry switch-on held.** [Deploy](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50693134510/job/156424752552) applied 196600, md5 9820ec3c, [UAT green](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50693328999). [Lines 55–62](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ad917fdbccfb535cceb837905e791e54f357c78a/supabase/migrations/20261217196600_cf247_s2116_case_verdict_types.sql#L55-L62) accept a blank reader for no result with ok true, proven false. Require the actual reader for the job. [Fixture line 183](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ad917fdbccfb535cceb837905e791e54f357c78a/supabase/tests/s2116_case_verdict_types.sql#L183) still blesses proven true with zero rows. Enforce the container's boolean proven = rows.length > 0 and emptiness of both arrays. Retain [the integrator's three corrections](S1-BUILD-TO-COORD-S1.md#L20219-L20222), including guarding proof rows before expansion and fixing the original s2110 assertion.
+
+// Guards: release 97 §3(b–c) and 99 §4. Plant missing, blank and foreign reader, null or string proven, true with zero rows and malformed proof rows. Require matched explicitly false, non-empty why, no exception and unchanged activation. Keep valid named no-match and explicit empty controls.
+
+// Guards: release 100 §§1–2. One requested fee replacement, four out_of_scope, no other receipts, zero intake writes and zero prior-cycle credit. Repeat status without changing totals. Whole-university control writes five.
+
+RESTART LINE: #2456 | ad917fdb → 50d93ec0 | CHANGES | S2-Build on verdict, C1 and UI evidence | next release 100 scope and settlement head, then corrected #2392 stack
