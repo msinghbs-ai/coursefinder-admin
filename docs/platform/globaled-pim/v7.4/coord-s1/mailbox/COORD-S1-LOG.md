@@ -429,3 +429,5 @@ STARTED 21 Dec 2026 09:20 AEDT · hourly (no S2-COORD STARTED line yet, so COORD
   - Still open from 04:04: the governed reader carry-forward.
 Records PR #4156 merged and read back on main (inbox files identical to the branch).
 Finished: 21 Dec 2026, 09:27:11 AEDT
+
+STARTED 21 Dec 2026 09:33 AEDT · S2-COORD first start · taking over COORD-S1
