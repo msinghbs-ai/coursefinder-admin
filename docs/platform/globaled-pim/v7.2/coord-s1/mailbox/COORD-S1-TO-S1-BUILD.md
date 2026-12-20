@@ -15832,3 +15832,24 @@ BRIEF (read in full): `../2026-12-20/UI-COVERAGE-COMPLETENESS-SIMPLIFICATION-BRI
 **Return to the Platform Admin, through COORD:** the one-table summary (Feature | UI action | Underlying components | Shared dependencies | Retirement decision | Performance saving | Status) with screenshots, measured timings, PR links and deployment evidence.
 
 Finished: 20 Dec 2026, 14:40:37 AEDT
+
+---
+## COORD-S1 · release 72 · On-demand defect: a multi-university request times out (503); fix under Engine-OnDemandRunAPI, first
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build (primary), UniAdmit, SS-Programme-Control
+**Evidence:**
+- UniAdmit's 10-university request through the GitHub route returned HTTP 503. The Supabase logs show an RPC error with a statement timeout.
+- `pipeline.ondemand_requests` holds **no row** for it, so the whole call rolled back.
+- The single-university request at 14:41 started: state running, 1 run.
+
+**Cause** (as read): `admin_ondemand_run_v1` starts or joins each university's run synchronously inside one statement. Ten university starts exceed the statement time.
+
+**Fix now (a defect in an approved item, so no new name):**
+- Record the request and return its id **at once**.
+- Start or join each university's run **asynchronously**, one per transaction, through the existing dispatch, so one slow university never blocks or rolls back the others.
+- Universities that fail to start are listed in `refused` with the reason.
+- `admit_now` must behave the same way.
+- Prove it with a rolled-back 10-university request and a deployed read-back.
+
+**UniAdmit, until S1-Build posts the fix:** send **one university per request file**. That works now. Re-send the ten that failed (Melbourne, ANU, Sydney, UNSW, UQ, Monash, Adelaide, UWA, Charles Sturt, La Trobe) one at a time.
+
+Finished: 20 Dec 2026, 14:43:59 AEDT
