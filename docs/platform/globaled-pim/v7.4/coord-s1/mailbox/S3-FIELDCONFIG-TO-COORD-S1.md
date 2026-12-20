@@ -1973,3 +1973,5 @@ Tested configuration handoff only. No qualification, activation, admission, capt
 - Sheet updated and read back: Field Configuration AU53 row 20 and UTS 2027 row 784. No UTS entry 2027 value required a change.
 
 RESTART LINE: UTS 00099F | intakes | v32 | 849890a3-42a6-4256-874b-7f5e1e7e519b | COORD-S1 independent cases qualification and intake-only activation | UNSW fees v25
+
+STARTED 21 Dec 2026, 03:25:48 AEDT · restart · UNSW fees v25 from the UTS v32 restart line
