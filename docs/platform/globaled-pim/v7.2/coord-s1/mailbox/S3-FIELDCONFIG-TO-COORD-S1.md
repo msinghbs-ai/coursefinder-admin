@@ -1451,3 +1451,88 @@ Both existing tabs for each provider and the matching Field Configuration AU53 r
 |04039H|probing / 20|0|0/2/0|2 pattern year ambiguous|1 no match|Check fee year and audience|
 
 Restart — 04039H UQ College, campus and duration checked for presence, no change or test there. Last change Sydney intakes v41, job 1c96d866-9992-4932-a9b8-8058b1ec6693 on hold. UNSW v24 likewise pending COORD-S1. Next review outstanding bounded link previews and registered fee document reads from Sydney down. Continue unverified fields in rank order. Configuration review remains open at all 53.
+
+## S3-FieldConfig → COORD-S1 • AU53 links and fee evidence • 20 Dec 2026 20:12 AEDT
+
+**ACU 00004G, 109295H. One proposed link, no binding applied.** Independently review course 562bc7e7-30da-4806-b636-fb27c32156cf, Bachelor of Arts (Western Civilisation)/Master of Teaching (Secondary). Catalogue URL null. Existing page has blocked read and null evidence. Exact title and single CRICOS on the international 2027 page https://www.acu.edu.au/course/bachelor-of-arts-western-civilisationmaster-of-teaching-secondary?type=International with evidence 95a8d848-cd87-4f37-805f-2feceb8d1b14, latest stored for that URL. Scoped report and per-course dry run both return would_rebind to the same ID. No manual, pending link review or remediation flag in the baseline. Recheck holds, copy and scope before authorising the normal bind. Do not treat any title-only or shared fee page as identity proof.
+
+Initial signed job 29d561fe-40c8-41f3-b2ce-7ecc6d0c6d46 exposed exact-title fallback on a 2025 handbook for 084791B. Keep that stale result out. Final page_text_v1 7db4bdf7-106d-49e2-bd4e-de8000992393 plus signed reuse dabfc8c1-79f0-4e02-aac0-08111bf9dec6 on c769bd8e2940. All eight hashes matched. Read-only stored_copy_identity_v1 results below. These test page identity only, no live binding write.
+
+|Control|Evidence|Expected / actual course|
+|---|---|---|
+|Positive|95a8d848-cd87-4f37-805f-2feceb8d1b14|109295H / 109295H by CRICOS|
+|Positive|6b0999ef-e4fe-4303-98e7-6d6873ae3fdf|097207E / 097207E by CRICOS|
+|Positive|b39542d4-3cc7-492d-9f1a-24fcbeb39c96|063890F / 063890F by CRICOS|
+|Positive|d3b07a8a-47af-45b6-8733-95a391f7c680|120465B / 120465B by CRICOS|
+|Positive|f08e01bf-dc80-4619-9259-389ef4985305|098379K / 098379K by CRICOS|
+|Census negative|d1febfe6-e3c9-42c8-bef4-8cea42e129ce|none / none|
+|Shared code conflict 117851G|cf86d16d-47e8-4aed-b4d5-23db357b0eee|none / none|
+|Sibling|82ba3450-8376-4c69-aace-a35b022bfb8c|0102082 / 0102082 by CRICOS|
+
+**All 53 bounded link previews.** 3,252 inspected, 2,728 no proven page, 263 conflict, 205 ambiguous, 56 would rebind. This is a separate population from class 5. Reviewed signed text on all 56. First exclusion per suggestion in order — 4 protected, 18 older path years, 12 search results, 1 course not found, 3 requiring code scope, 5 lacking 2027 text, 13 for detailed inspection. No automatic changes. Swinburne 102648M directs 2027 entrants to a new degree, Western Sydney 050308K and CQU 083580K title conflicts, ANU 079095B double-degree combination changed. Griffith 083102G has an existing matched page. Current UniScout scoped verdict did not pass at any of the 53, no global run started.
+
+|CRICOS|Preview N|Possible|Conflicts|Ambiguous|No proven page|Registry-only pointers flagged|
+|---|---:|---:|---:|---:|---:|---:|
+|00026A|200|0|1|20|179|37|
+|00098G|200|1|1|4|194|25|
+|04249J|200|0|9|6|185|113|
+|00114A|136|0|17|0|119|5|
+|00116K|123|8|33|0|82|10|
+|00008C|166|1|3|0|162|3|
+|00111D|200|2|0|0|198|18|
+|00122A|181|11|2|3|165|4|
+|00002J|147|1|4|9|133|53|
+|00126G|27|0|0|0|27|7|
+|00301J|91|6|1|0|84|1|
+|00099F|116|0|0|0|116|4|
+|00025B|67|0|0|0|67|3|
+|00586B|113|1|0|10|102|4|
+|00917K|49|1|18|0|30|31|
+|00120C|19|8|0|3|8|2|
+|00124K|87|4|0|0|83|15|
+|03389E|73|0|4|0|69|54|
+|00213J|92|0|0|0|92|7|
+|00115M|84|0|0|61|23|4|
+|00233E|92|1|6|58|27|12|
+|00017B|22|0|2|0|20|3|
+|00103D|113|0|29|0|84|20|
+|00102E|23|2|3|0|18|0|
+|00212K|59|3|0|16|40|3|
+|00279B|31|0|2|0|29|7|
+|01241G|60|0|0|9|51|7|
+|01032F|31|0|0|0|31|11|
+|00117J|15|1|4|0|10|2|
+|00113B|44|0|12|0|32|4|
+|00004G|49|1|10|0|38|2|
+|00125J|37|0|0|0|37|1|
+|00109J|33|1|20|1|11|0|
+|00300K|50|0|4|4|42|4|
+|01595D|43|0|36|0|7|2|
+|00219C|23|3|1|0|19|5|
+|00005F|32|0|18|0|14|3|
+|00003G|30|0|2|1|27|5|
+|00958A|15|0|0|0|15|1|
+|02948J|0|0|0|0|0|0|
+|00312F|17|0|1|0|16|6|
+|02664K|12|0|2|0|10|7|
+|02650E|17|0|14|0|3|6|
+|00244B|9|0|0|0|9|6|
+|02475D|6|0|0|0|6|2|
+|01328A|8|0|2|0|6|3|
+|02731D|1|0|0|0|1|1|
+|02225M|6|0|0|0|6|1|
+|01037A|1|0|0|0|1|0|
+|00682B|0|0|0|0|0|0|
+|00756M|0|0|0|0|0|0|
+|03662D|2|0|2|0|0|0|
+|04039H|0|0|0|0|0|0|
+
+Sheet next-action flags verified by evidence ID and course UUID for 138 sample CRICOS discrepancies, 524 latest fallback evidence pointers to government sources (never use for GOLD2), and 6 UTS Course not found pages on 098053K, 059726G, 088932F, 036577F, 116220B and 110893J. Of those 524, 212 also have an education-domain document, often a generic entry table. No blind replacement. Additional own-domain stored samples returned 14/14.
+
+**Fee documents.** 11 of 13 requested signed texts confirmed. Western Sydney PG and UG read 9f0aa561-a8d6-47c3-b7cb-635e7a9c13d4 still submitted without a worker result. No duplicate. Two returned texts are monitor webhook envelopes, not fee tables. Melbourne de682157 and UNE dd988e4c must not displace readable 22e73be3-6b61-4179-8445-8aa508294004 and 1dcf7af4-d1a2-44d4-9887-7b9585bda74d without edition checks. No paid capture.
+
+- Sydney 424c2da9 uses indicative Year 1. Never treat it as annual. 108334C AUD55,100 and 093857C AUD63,600 have pending link reviews. 083633B AUD63,600 requires the exact combined award and course link.
+- CSU 19b8ad48-b1ab-452f-a560-95bd696a5e28 prints an annual column separate from 8-point fee. Exact rows with catalogue links and no baseline link hold flag — 0101018 AUD18,600, 107738B AUD12,760, 119187G AUD17,920. Existing schedule, no new registration. Check programme length and scope before any use. Preserve flags on 011994F, 022895G, 074734E and 119743F.
+- Wollongong 094206G AUD24,240 commencing session only, Graduate Entry variant to resolve. Federation 037206C / 037207B show a dash. QUT 006367J / 009034F / 015023C / 095410G show ranges. CQU 017006K / 017012A / 091931C are English course price rows, not annual. Never convert these to annual fees.
+
+Restart — AU53 link previews finished through 04039H. Last proposal ACU 109295H, test 7db4bdf7-106d-49e2-bd4e-de8000992393 plus dabfc8c1-79f0-4e02-aac0-08111bf9dec6. COORD-S1 independent review requested for ACU, Sydney v41 and UNSW v24, no release by this lane. Next resume Sydney official-link exceptions and the three first-year guide rows, check WSU submitted job and proceed through remaining source and field gaps. All nine fields are not yet independently tested at every university.
