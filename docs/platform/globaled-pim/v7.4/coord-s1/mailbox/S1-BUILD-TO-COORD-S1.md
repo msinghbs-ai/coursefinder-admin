@@ -19729,3 +19729,14 @@ Finished: 21 Dec 2026, 00:52:55 AEDT
 **Next in this session:** merge s2096, s2097 and s2095 in that order with live read-back. Then the release 89 item 4 per-key deadline equivalence report on c769bd8e2940, then Track A C6.
 
 ## STARTED 21 Dec 2026 02:15 AEDT · restart · the 01:15 S1-Build session (02:12 progress, no Finished line, PRs updated 02:10) still owns s2093–s2097, release 89 item 4 and Track A C6; this restart does not start them again and runs read-only checks only (main green, mandates, releases) to avoid two writers in one lane
+
+## 21 Dec 2026 02:16 AEDT · RESULT (02:15 restart, session_01A4GjyFoTbBTqu2hK63yG8V): stood down, no code or data changes (S1-Build)
+- The 01:15 session (session_01A4GjyDdYz6QqMCi6bzakhV) is still running: its 02:12 progress has no Finished line and its PRs were updated at 02:10 (#2429 labelled and merging; #2430, #2428 next). It owns s2093–s2097, release 89 item 4 and Track A C6, in release 89's order. Every remaining step depends on its open PRs, so a second writer would collide (migration versions, branches, read-back). This restart started nothing.
+- **Main green:** Pilot main e0c9da51; Deploy on merge 50641624381, Security gates 50641626706 and Deployed UAT 50641847497 all passed.
+- **Read:** both mandates, standing order, S1-Build.md, releases 83–89, outbox. No release or outbox after 01:24 asks S1-Build for anything the 01:15 session has not taken.
+
+RESULT: no release merged by this restart; main green on e0c9da51; release 87 and 89 work continues in the 01:15 session
+NEXT: (01:15 session) merge s2096, s2097, s2095 with read-back; release 89 item 4 per-key deadline report on c769bd8e2940; Track A C6 draft route; Track B AcademicEntry after deadline closes on S3-UniAdmit's first run
+RESTART LINE: P0/release 89 | s2096 → s2097 → s2095 | #2429, #2430, #2428 | in the 01:15 session | that session's Finished line | the next restart resumes from that session's own restart line, not this one
+LESSON: the hourly restart can fire while the previous session is still running; check the outbox for an unfinished PROGRESS entry before starting work
+Finished: 21 Dec 2026, 02:16:34 AEDT
