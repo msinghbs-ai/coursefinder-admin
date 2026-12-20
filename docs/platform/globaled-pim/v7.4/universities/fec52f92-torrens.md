@@ -7,6 +7,7 @@ Active fees off · intakes cur·v12 · 1 draft or qualified versions outside cur
 | Lane | Chat | Claimed | State | Closed |
 |---|---|---|---|---|
 | FieldConfig | S3-FieldConfig | 21 Dec 2026 10:31:55 AEDT | handed-on | — |
+| FieldConfig | S3-FieldConfig | 21 Dec 2026 10:52:22 AEDT | handed-on | — |
 
 ## Picture at claim and at close
 FIELD-PICTURE.sql · 21 Dec 2026, 10:33:30 AEDT · Claim. Class 2 requires identity and role checks.
@@ -131,3 +132,17 @@ Read the actual retained source bytes. Counselling 102917F and 102918E print Stu
 | 102914J | 485210fe-d10c-4a2c-b861-deded7eb153a | 82d4600b-7a46-422c-a404-85ef9b7961ba | e9bcfa1628f133a358575b8929474bd5a779fa41c49945f55ca870dd340f5ac2 | {"overall":7,"minimum_band":7,"components":{"reading":7,"writing":7,"speaking":7,"listening":7}} | portable, every required check pass |
 | 090282F | d9ee9281-2a5a-42ff-a188-7881b2030a03 | f3ee398e-fc3b-4947-96d1-0a3a584fcc64 | 878dd8d309dd356ef7c646c0758bd8cfda93457263c9c116c7bea7a64fb215d9 | {"overall":6,"minimum_band":5,"components":{"reading":5,"writing":5,"speaking":5,"listening":5}} | portable, every required check pass |
 - **Do not set cases/qualify/switch until release97 §3 scope + malformed-output fixes live and QA PASS.** Ready for independent qualification; 6 already-populated exact retained course scores, zero net admission. 70 previously recorded missing remain; 121805A/121806M remain held for release94(b), no replay. No source capture or AI.
+
+
+## FieldConfig restart · 21 Dec 2026, 10:56:09 AEDT · HANDED-ON · not closed
+
+- Re-ran the mandated live registers. READER-STATUS: fees not switched on; intakes current v12; two older versions not retired. FIELD-COVERAGE-ALL: links 77 gaps, fees 191, intakes 77, deadline 191, description 93, delivery 69, campus 0. FIELD-PICTURE: links 114 admitted / 7 class 2 / 10 bound / 60 linked-unbound; fees 0 / 131 bound / 60 linked-unbound; intakes 114 admitted / 5 class 2 / 15 bound / 57 linked-unbound. No change from transfer and no admission or consumer gain.
+- Read v12 and v14 from `pipeline.uni_adapter_mapping_versions`. Both declare `identity.rule=cricos_on_page`. v14 removes broad and null-date fallbacks and requires a single printed CRICOS before the international start block, but its extractor has no assigned-course value to compare with that code. The failed 121236G control therefore still returns the valid 099641D page's dates. A code-specific negative would also suppress 099641D and is not a safe configuration.
+- Checked `pipeline.fee_schedule_registrations` for 03389E and `pipeline.brain_fee_schedule_work` for the provider: both empty. No 2027 schedule has landed. FC-21 confirms Torrens course pages are central fee-list work, not page-rule work.
+- Private register updated and read back: Field Configuration AU53 row 18 and Torrens 2027 row 327. v14 remains off. Campus remains complete. No temporary setting was applied.
+
+BLOCKER · Torrens University Australia · intakes · 1 failed control · config-cannot-express · bfcb4e66-2fde-4219-bc9e-38b8b9f2b696 / e00d7a32-062b-437c-b73b-2b190eb6c905 · COORD → Platform Admin · guarded comparison of assigned course CRICOS to the printed single CRICOS is live, then retest the retained 24-case set
+
+BLOCKER · Torrens University Australia · fees · 191 · source · fee_schedule_registrations=0 and fee-schedule work=0 for 03389E · COORD / C1 #2390 · signed official 2027 international schedule with printed period is registered
+
+**Next step** · Keep active intakes v12 and v14 HOLD. COORD owns the identity guard decision and C1 fee-schedule route. Retest the same 24 cases only after the guarded assigned-course comparison is live; do not remove the negative or exclude 099641D.
