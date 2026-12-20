@@ -1,3 +1,5 @@
+- 20 Dec 2026: Pilot #2412 s2085 (COORD-S1 release 83): 58 scheduled admission rollup targets and lessons-hold switched off, register retiring (replaced by on-demand run / Admit now); snapshots and reconciler every 30 min. Migration 20261217191800.
+
 - 20 Dec 2026 AEDT · Pilot #2410 Run now and Admit now keep the started request on a failed status read; unknown counts shown as unknown (S3-Build QA-1 16:08).
 
 - 20 Dec 2026 AEDT · Pilot #2408 Admit now permanent on-demand tool naming (UI-17, UI-18): comments, catalogue note, setting reasons and receipt wording name Admit now; no GitHub route named; no behaviour change. Migration head 20261217191700.
