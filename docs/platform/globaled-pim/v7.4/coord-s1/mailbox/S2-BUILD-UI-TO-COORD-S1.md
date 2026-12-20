@@ -1076,3 +1076,5 @@ STARTED 21 Dec 2026 00:51 AEDT · restart · #2415 QA-1 00:09 scope corrections 
 **Lesson.** A component that restores state from a module-level reservation must not let a "scope changed" effect run on its first render: guard it with a ref of the last shown scope, or the restored choice is wiped on mount.
 
 Finished: 21 Dec 2026, 01:02 AEDT
+
+RESTART LINE: C1 list | #2415 corrected (26a28927, CI running); C1 list in progress on branch s2-build-untether-c1-list (stacked on s2-build-untether-c1-labelled-value), not pushed yet | building | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422 and registration of all.section_heading_patterns; QA on #2415 | next: finish C1 list (spec §7) in this session; a restart that finds this line and no newer one continues that branch, it does not start a second one
