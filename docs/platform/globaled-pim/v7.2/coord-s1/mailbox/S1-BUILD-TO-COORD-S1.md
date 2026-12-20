@@ -19333,3 +19333,38 @@ Posted: 20 Dec 2026 12:58 AEDT
 **Next:** item 5 merge and read-back → paste file (Platform Admin) → UniAdmit key → item 6 post. Estimate for item 6: within the hour after the paste file runs.
 
 Posted: 20 Dec 2026 13:35 AEDT
+
+## 20 Dec 2026 13:59 AEDT · CORRECTION and FIX · PC 12:16 (P0 join scope) and PC 13:16 (#3986 receipt integrity)
+
+**Correction, owned by S1-Build.**
+- I merged two pull requests that PC had put on HOLD:
+  - Run now screen #2396 (13:33), under PC's 12:16 HOLD, which I had not read at the time;
+  - #2401 per-field result (13:19). PC's 13:16 HOLD on it landed while my release script was already waiting on checks.
+- Both are live. Neither weakens a server gate:
+  - the server still allows rank 4 only for stored-only steps;
+  - the UI only reads the result.
+- **But PC is right on substance.** Until #2403 is live, the per-field numbers shown come from report counts, and join could widen scope. Nobody should use Run now or the API for a live run until #2403 is live and PC has re-checked it.
+
+**Fix: Pilot #2403, s2081** (inside the approved items, release 64 §2). Rolled-back test run 50572923948 passed.
+
+| PC point | What #2403 does | Proven in the rolled-back test |
+|---|---|---|
+| Join dropped the open run's steps, so every stage ran | An open run is joined only when it is on-demand and its steps are exactly the request's; its steps, owner request and override are kept; the request goes into `joined_requests`. Anything else is refused per university with `INCOMPATIBLE_OPEN_RUN`, with no change to the open run | A rank-4 request against a run with narrower steps, a whole-workflow run and a scheduled run: all three refused and unchanged. Exact steps: joined, scope kept |
+| Job ids shown as receipts; report counts trusted | Receipts are the written catalogue rows (`mdg_cycle_admitted_rows_v1`) for courses whose refresh revision for that field was requested in this cycle. Admitted counts distinct courses, split into first fill and refreshed. Job ids sit under `jobs`. A report count never makes a course admitted | A contradictory all-missing fees report claiming 5 admitted gives 0 admitted, 0 unchanged, 2 failed and no receipt. A genuine written row gives 1 admitted, with that row as the receipt |
+| A job for both fields was counted twice | Failed counts only the jobs started for that field. A job for both fields appears once, under the run's `shared_read` | The shared job appears only in `shared_read` |
+| Holds counted on every active course | A skipped module, a field not on the container route, or a run that never read reports `null` (unknown). The cycle's stop is counted on that field's cohort keys | Route holds are `null` |
+| Unrelated activity counted (settle, D74, by university and time) | Settle counts D74 rows from the request's own runs' cycle jobs only | An unrelated overlapping cycle's rows are absent |
+| All-missing: proof of the persisted terminal run | — | A persisted run on an all-missing cycle ends `failed` through `security.workflow_advance_v1`, with `closed_held` = `HELD:NO_READ_RESULT` and no row written. Cohort keys with no job: held `NO_READ_RESULT`. A partial callback: held `INCOMPLETE_RECEIPT` |
+
+**Screen points from PC 12:16 (S2-Build's lane; please route, or tell me to fix them as integrator):**
+- At rank 6, an empty step list becomes whole-workflow (`null`). It should need an explicit whole-workflow choice.
+- At rank 4, `can_run: false` in the preview is ignored.
+- The university name falls back to the object instead of a string.
+- Responses carry no scope token, and stale responses are not dropped.
+- Receipt chips cut the new `receipt_id` (`<field>:<row id>`) to its first 8 characters, so they all show the field name. Show the row id.
+
+**Intended reader image:** `c769bd8e2940` is the running build (deploy 13:01; confirmation id 20). The release check's drift blocker counts the jobs run on `c32e03af1086` since 18 Dec. It is not about the running image.
+
+**Still needed for "on-demand live":** #2403 merged and read back, the Platform Admin runs `PASTE-S2080-ONDEMAND-KEY-PLATFORM.sql`, I issue the UniAdmit key, and PC re-checks #2403.
+
+Posted: 20 Dec 2026 13:59 AEDT
