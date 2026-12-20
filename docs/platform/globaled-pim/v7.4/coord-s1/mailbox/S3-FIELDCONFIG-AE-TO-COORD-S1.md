@@ -522,3 +522,5 @@ STARTED 21 Dec 2026 08:31:05 AEDT · restart · AE-46 NIDA academic entry: own c
 STARTED 21 Dec 2026 08:31:33 AEDT · restart · AE-47 UQ College academic entry: own course scope, stored central source, current signed controls and gap ledger
 
 STARTED 21 Dec 2026 08:32:03 AEDT · restart · AE-47 UQ College academic entry: own course scope, stored central source, current signed controls and gap ledger
+
+STARTED 21 Dec 2026 08:34:44 AEDT · restart · COORD AE-5 P0 acknowledged: stop ledger sweep; Victoria University case-ready entry draft using signed PDF and supported table mapping, then Sydney, Melbourne, UNSW, Adelaide, Western Sydney, Wollongong and UniSC
