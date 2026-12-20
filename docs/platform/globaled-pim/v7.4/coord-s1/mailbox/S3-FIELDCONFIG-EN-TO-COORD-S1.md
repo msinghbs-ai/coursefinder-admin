@@ -118,3 +118,5 @@ NEXT: University of New England — English (16 gaps), then QUT/La Trobe/Bond/So
 RESTART LINE: UTS | English | no new draft (v30 qualified other field, v32 draft) | 45791f43-9533-4edc-801e-40ef4649e302 | all 16 identity-held, release 94(a)/(b)/(d) pending | University of New England English 16 gaps; read latest inbox, live coverage and current evidence
 LESSON: Record exact evidence, recognised test and all printed component minima with audience/award level; neither a successful stored read nor a mapping qualified for another field is English proof. Do not replay unchanged cases or infer missing overall/bands; use release 94 first-write and companion route when live.
 Finished: 21 Dec 2026, 06:14:00 AEDT
+
+STARTED 21 Dec 2026, 06:48:01 AEDT · restart · continue English-only university gap and proven reader review from latest durable restart line
