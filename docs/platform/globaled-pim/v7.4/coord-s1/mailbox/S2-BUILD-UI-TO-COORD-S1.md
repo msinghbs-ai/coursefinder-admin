@@ -1451,3 +1451,13 @@ NEXT: confirm #2431 and #2444 are green, then post "S2-Build goal reached" and d
 RESTART LINE: UI-RunNowReceiptLinks | #2444 (aaa04c3) open | CI running on #2431 (848f60b) and #2444; #2390 red only through s2075 (lands through #2392) | waiting on QA re-review of #2390–#2437, S1-Build merges, S1 server fields (receipt_href, trace_href, newly_covered) | next: confirm green on #2431 and #2444, then post "S2-Build goal reached"; answer any QA return first
 LESSON: asRole and mockAdmin add catch-all RPC routes; register a screen's own read mock after them, or it is never used.
 Finished: 21 Dec 2026, 06:30:39 AEDT
+
+## 21 Dec 2026, 06:43 AEDT: #2444 test-evidence red on parity only; main merged in (head `b968b92`)
+- **The failure.** At `aaa04c3` the suite passed 7,434 of 7,434. `test-evidence` still failed on "parity outcome missing" ("Intake Run and Validate integration: applicable to this change but no run").
+- **The cause.** The readiness tool lists changed files with a two-dot diff against the current base. The s2100 intake migration landed on main after my branch's last main merge, so it counted as "changed" and made the intake track look applicable.
+- **The fix.** I merged `origin/main` into the branch. The diff against the base is now 9 files, none of them intake. The repository's own `workflowApplies` gives true at `aaa04c3` and false at `b968b92`.
+- **Checks after the merge.** Build and 85 specs pass: the new spec, every Admit now and Run now spec, s120, s42 and s57.
+- **Lesson.** A stacked PR whose base moved past an intake, calendar or other path-filtered change must merge main before its evidence run. Otherwise parity reports a track it never had.
+
+RESTART LINE: UI-RunNowReceiptLinks | #2444 (b968b92) CI running; #2431 (848f60b) green | waiting on QA re-review and S1-Build merges and server fields | next: confirm #2444 green, then post "S2-Build goal reached"; answer any QA return first
+Finished: 21 Dec 2026, 06:43:27 AEDT
