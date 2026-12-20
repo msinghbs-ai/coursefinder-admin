@@ -52,6 +52,6 @@ The route runs **stored-only steps** (read, admit, validate, publish, report). I
 
 | Lane | Key name | Where it is kept |
 |---|---|---|
-| UniAdmit | `ondemand-v1-uniadmit` | Supabase Vault secret `ondemand_api_key_uniadmit` (never written anywhere else). Issued once `PASTE-S2080-ONDEMAND-KEY-PLATFORM.sql` has run |
+| UniAdmit | `ondemand-v1-uniadmit` | Supabase Vault secret `ondemand_api_key_uniadmit` (never written anywhere else). Issued 20 Dec 2026 14:12 AEDT after `PASTE-S2080-ONDEMAND-KEY-PLATFORM.sql` ran; acts as the system Pipeline Operator account |
 
 A key is issued with `security.ondemand_api_key_issue_v1(lane, actor)`. Its sha-256 goes in `private.api_keys`; its value goes in Supabase Vault only.
