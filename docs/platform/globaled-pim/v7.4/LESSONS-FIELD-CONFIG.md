@@ -225,3 +225,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:17:13 AEDT · EN-47 AFTRS: An explicit overall 7 is not evidence of 7 in every band; a shared business title must not be applied to general Screen award.
 
 - 21 Dec 2026, 07:17:36 AEDT · EN-48 Griffith: A course covering beginner through advanced English placement levels must not acquire an invented single academic IELTS threshold.
+
+- 21 Dec 2026, 07:18:05 AEDT · EN-49 Wollongong: A specific Honours progression criterion is academic, not an IELTS requirement; absent English score stays absent.
