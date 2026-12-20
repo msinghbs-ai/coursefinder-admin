@@ -546,3 +546,5 @@ STARTED 21 Dec 2026 08:40:01 AEDT · restart · AE-5 UniSC exact HTML structure 
 - Sheet case-source notes [{"title":"Adelaide","row":1276,"verify":true},{"title":"Western Sydney","row":778,"verify":true},{"title":"UniSC","row":399,"verify":true}], no status/value overwritten. Current s2110 entry case setter deployed; comparison still refuses supported PDF draft samples. Case verdict also demands nonempty country_code even for qualification_rows: do not fabricate country for global qualification. Verify actual global rows/quote applicability independently. #2392/#2433/#2436 still open/unmerged; exact AE-9 fixtures unchanged. No qualified case, switch, or admissions.
 
 STARTED 21 Dec 2026 08:42:44 AEDT · restart · UQ College: exact final missing course identities, 2027 own-page/central policy proof and case eligibility only
+
+STARTED 21 Dec 2026 08:42:53 AEDT · restart · AFTRS: exact final missing course identities, 2027 own-page/central policy proof and case eligibility only
