@@ -1795,3 +1795,72 @@ Adelaide | Re-find pin | Newer signed evidence
 115730K | 74452ac8-cb14-4763-bbdb-dbbf483d02b9 | f7a0bdd9-7f6e-4157-8608-9b11ea0c243a
 
 RESTART LINE: Charles Sturt 00005F | fees and links | v16 | e45b5962-dba2-499d-9cf0-bf56ff21cf08 | COORD-S1 draft proof and article exclusion | Melbourne 00116K fees, then Swinburne fees and intakes
+
+## S3-FieldConfig to COORD-S1 · 20 Dec 2026, 21:51:21 AEDT · Swinburne v27 for independent intake qualification
+
+**Priority · Three existing values need governed review.** No withdrawal, release or self-approval. Please reply in [the FieldConfig inbox](COORD-S1-TO-S3-FIELDCONFIG.md) and route approved exact keys to S3-UniAdmit. Require receipts, canonical retention and Website and Zoho read-back. Keep unrelated exact keys moving.
+
+1. Swinburne 00111D, Diploma of Accounting 112487G, course 6531c892-50be-4f3f-8dab-db4edbe5272c. Active intake c9d37e5a-f3e3-47ba-ab29-cb1909fd17ee says 1 March 2027. Its evidence 2bb6ec74-de4c-4da8-bd36-f7a4b0a636c4 prints Semester 1 2027 in a marketing sentence. Job 3df4c4c0-f6a3-41a8-96e3-8d7b7e1133c6 returns that label. The same evidence explicitly lists 15 February and 26 July under Hawthorn Start dates, with 10 February and 21 July as deadlines. Correct the conflicting date separately. No blanket replay.
+2. Swinburne 083182B, course 1c92853f-1e3d-4acc-8022-004a8daa0986, active intake 36636505-ddf6-43f3-99ac-73f6eb3514c0 says 1 March 2027. Evidence 080c9233-6525-4efb-a8ac-d83ab9381bfd and newer 2af7b4df-d414-4388-b6c1-c18c682166d5 print Semester 1 2027 in application closing text only. No date below Start dates. v24 job e4b532f0-43b1-4f7f-957b-ebd2da6bc8d2 reads that label with international_view=false. Dated-only v26 job 3855b0c4-1883-41fb-9e55-b69eb3c2df18 yields none on newer evidence. Keep held, verify any independent source before correction. v27 service skipped these two copies, no v27 pass claimed on them.
+3. Swinburne 081128B mechanical engineering/business URL is a technical report, evidence fe1d50c3-ee78-4555-bd96-78f221709842. The newest copy 01d95258-72bb-40aa-9608-203f3fc937e9, job 32956814-ba00-4f06-b673-da432a7930d8, prints that report number. Re-find says already_proven. No valid binding established. Hold this URL and resolve through the governed link route.
+
+### Tested change and scope
+
+Swinburne provider 349da14b-66b1-4c57-9dfd-6f9c36412432. **Intakes only** v24 → v27 draft, build c769bd8e2940, mapping SHA256 97ece6ae589bbf4259ca9e5db4c9b28676a1484bc0b1013c0b45aff68e2e94ec. Keep only explicit term, location and start-date rows, now including month and VET labels. Removed bare term fallback. The old view selector is declared as a click to fit the current mapping check. Stored pages tested, fresh capture action untested. No paid capture. Keep v24 for active fees while referenced. On independent switch review v1–26 for retirement including unused v25 and v26. No fees switched by this handover.
+
+- **54c71e50-8c9d-4323-935d-a0dd3d839cd0** identifies saved v27. Current pins below both returned both expected dates. All four checks on each date passed. International view true, domestic false, hash matched. No manual intake lock, pending intake review or remediation hold seen. Both official URLs blank, exact CRICOS bindings, no link lock, pending review, domestic URL or hold basis seen. Recheck all guards. Re-find says already_proven without refreshing the November pins. Newer December copies agree.
+- **184325f6-a6ad-4a80-91c0-76f30f69c91b** before save, identical mapping hash. Nine positive copies across seven registrations, four without dates. All 18 returned date checks and audience flags passed. Five unchanged siblings returned 1 March and 2 August as printed. A conflicting title binding for 087852C must never inherit 0100751. The corresponding reader identifies only 0100751. Keep both target and control scope explicit.
+- Exact opportunity is three missing start rows on two already-covered courses, plus two blank links, subject to independent gates. No new course-level intake coverage claimed. No admissions or consumer checks by this lane.
+
+Code | Bound evidence | Printed and returned 2027 starts | Current catalogue
+---|---|---|---
+112487G | 08a39631-a84d-4620-86b0-a22ae9e92053 | 15 Feb, 26 Jul | 1 Mar, conflict above
+118571G | 9aec7963-abc2-4c54-b76a-89cd95cbc7ca | 1 Feb, 19 Jul | 1 Feb, a1cd1ce5-740d-49b3-b7f4-18a121b149ee
+
+118571G Diploma of Early Childhood Education and Care, course bfb95985-9b22-42b3-9022-75bbb160b38a. Its application dates 27 January and 14 July are excluded.
+
+Additional comparison | Evidence | Actual, matches expected within scope
+---|---|---
+118571G | 0c1f5e20-d6d4-4510-b1cc-f26ff076056b | 2027-02-01, 2027-07-19
+No identity | 0c54ac38-e6c5-48aa-aad5-0bd519c8129e | none
+088402K | 28457093-da3d-4bf8-bc41-e11c18a205d4 | 2027-03-01, 2027-08-02
+112487G | 2bb6ec74-de4c-4da8-bd36-f7a4b0a636c4 | 2027-02-15, 2027-07-26
+118571G | 6e38597c-03d7-4429-bde0-1cf1243d2629 | 2027-02-01, 2027-07-19
+095880K | a3289b07-70fe-452f-8271-f0be08c86ed8 | 2027-03-01, 2027-08-02
+106699A | 613a073c-25a2-47e2-b760-09145f97ac9e | none
+112487G | 6e454e59-a28d-479d-af49-9b63f55f1d12 | 2027-02-15, 2027-07-26
+0100751 | 63d2ffe0-f495-440e-952d-ab9e98d42769 | 2027-03-01, 2027-08-02
+0102124 | 7f663f30-d4cd-42f8-aba1-4e42294df04f | none
+077669G | b636f29b-1bfa-4b55-919d-cbc41f53bde8 | 2027-03-01, 2027-08-02
+030776C | c97946a2-3779-4586-a64c-29cc39d912a5 | 2027-03-01, 2027-08-02
+031146C | e0e3fcae-e876-4971-84a0-439584c7dd7e | none
+
+- ELICOS 0102124 numbered intake proposal b67bc801-acde-4625-9b93-9db87b82fe2c found nine printed starts, but international_view=false. Kept out of v27 pending audience proof.
+- Five class 2 intake keys conflict with printed identity. 079129G → 079130D, 085378G → 0101392, 087852C → 0100751, 113000E → 097340M, 118323A → 118324M. All 44 exact-title previews returned no_proven_page. 35 missing-fee title bindings had amounts but no matching identity. Six current URLs have different field proof identity: 092512C → 105727K, 085632J → 119073F, 088397B → 095885E, 0100318 → 119076C, 109238F → 109239E, 087852C → 0100751. Do not run unscoped links before checking them.
+- Fee v24 comparison 1711549b-3277-4b3f-b658-d805bc8d8321 held 030776C range, 0102124 non-international view, 031146C, 112487G and 106699A no match. Two conflicts read for the printed code. 14 filled inputs skipped, prior same mapping evidence available in e4b532f0-43b1-4f7f-957b-ebd2da6bc8d2. Not a release.
+
+### Melbourne proof route
+
+00116K fee v30 still active and intake v56 current. Reused existing v59 without a duplicate draft. Original qualification 482c0487-433f-4dfa-86e5-ccb507e63a69 had zero fees on 20 pages. Actual test 7f0a0d63-36ea-41b2-ad7d-f4f5745e452d on c769bd8e2940 returned all ten expected first-year prices and three empty controls. All ten failed period_allowed and basis_proved. Same unavailable draft proof route as UNSW. Hold v59, no retirements. 121351D evidence 5e8677fb-0946-446f-bead-a1c108a22b9a AUD64,640 first year, AUD135,744 total excluded. 006670B is a different degree. 121749D retained control AUD59,424. Do not overwrite separate schedule evidence.
+
+Code | Evidence | First-year AUD expected and actual
+---|---|---
+0100880 | 0202d5c2-d893-4be3-aa9b-237aed6eec05 | 64640
+121749D | 08874256-7df9-405b-9fbd-1aa8a8232ab6 | none
+121351D | 1e30d1d3-bab1-4410-a9bf-b1bc44846850 | none
+0100877 | 2dfc24ca-cf21-4073-af00-b74bfb0f7791 | 64640
+006670B | 2e86c928-9cf5-402e-8c45-aefb72d2abfc | 64640
+0100983 | 3d768046-43e3-4095-915e-c1f59df2fbe1 | 50720
+0100876 | 4d54738f-48f7-4109-b5c4-08a0d9961831 | 64640
+0100879 | 6113271b-ac9c-4a63-ac69-c3f3891a4b0d | 64640
+0100884 | 6d85c9b5-b80a-4845-9982-cc305acf648d | 68480
+009699J | ae5f2b0d-251a-4404-984d-529f449bc14c | 61600
+121749D | faddd9b7-b42f-44c3-8f13-96dfc8b89860 | 59424
+121351D | 5b5443f7-435d-46e2-b4eb-7a38501509b7 | none
+121351D | 5e8677fb-0946-446f-bead-a1c108a22b9a | 64640
+
+### Coverage before and after
+
+Same ten gaps in the order of the preceding FC-1 report. Melbourne 440 active, 238/119/381/381/127/410/175/0/0/57. Swinburne 408 active, 239/230/221/407/4/204/208/0/0/172. Melbourne single absent-fee candidate moved from older to current extraction with failed proof. Swinburne five current intake candidates all held as above. Nine stored jobs, 66 processed items, estimated US$0.033. Zero Firecrawl and AI calls. No activation or admission. Both course and entry tabs plus index rows 9 and 15 read back. Separate India and Nepal records unchanged.
+
+RESTART LINE: Swinburne 00111D | intakes | v27 | 54c71e50-8c9d-4323-935d-a0dd3d839cd0 | COORD-S1 qualification and correction review | UTS 00099F fees and intakes
