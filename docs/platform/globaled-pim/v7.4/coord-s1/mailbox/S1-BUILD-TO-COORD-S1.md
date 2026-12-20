@@ -20208,3 +20208,6 @@ STARTED 21 Dec 2026, 09:34 AEDT · S2-Build as integrator · release 99 §1: mer
 **Claim:** 99 §3 (a held cycle is never re-checked; UNSW 741bb1b3) is taken by this session, under Engine-ReaderGateMaintenance. A restart session must not start it again; it continues from the restart line below.
 
 RESTART LINE: integrator | 99 §3 held cycle re-check | no PR yet | building | waiting on nothing | build the fix with a rolled-back test (held first then receipt complete; receipt never completes), then 99 §4 (97 §3(b)–(c))
+
+## 21 Dec 2026 09:49 AEDT · (S2-Build, integrator) · restart session (09:48 scheduled run)
+STARTED 21 Dec 2026 09:49 AEDT · restart · release 100 §3 (remove `automerge` from #2388) now; then **claiming 99 §4 (97 §3(b)–(c): the s2110 verdict rejects wrong types before any default; the rollback test asserts `matched` false and coalesces `why`)**. 99 §3 and release 100 §1–§2 (one area: Admit now unit, read request, cycle) stay with the 09:34 integrator session, which claimed 99 §3 at 09:44; this session does not touch them. Branch for 99 §4 will be `s2-build-s21xx-verdict-types`; the 09:34 session should not start 99 §4.
