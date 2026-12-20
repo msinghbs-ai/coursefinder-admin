@@ -703,3 +703,5 @@ NEXT: Poll UNSW and Adelaide exact IDs, never replay; COORD investigate UNSW sta
 RESTART LINE: UNSW fees | 1137d1f6-6526-4783-907e-926357cd4fe8 | running/read, native cycle 741bb1b3-c1a7-4626-99a4-eb4fd6551d81 HELD:INCOMPLETE_RECEIPT despite job 11dcd481-8eec-43f5-b0d9-4fad99bf4f72 complete 222/222 | status only, no replay; COORD investigate. Adelaide fees v21 | 9ac902d2-d7bb-476e-9e4b-e7dd5a1610a5 | queued/running | status only then verify actual receipts, annual basis and both APIs. CSU/RMIT/Melbourne/Sydney done, never replay; CSU 2 verified fills. All other restrictions remain.
 LESSON: A native cycle can retain a held verdict even after its job receipt becomes complete; distinguish that from a settled request, and count only real retained writes corroborated by both consumers.
 Finished: 21 Dec 2026, 08:46:33 AEDT
+
+STARTED 21 Dec 2026, 09:18:45 AEDT · restart · Re-read mandates, settle exact pending requests, process activated/newly live fields and changed eligible links, verify receipts and both consumers.
