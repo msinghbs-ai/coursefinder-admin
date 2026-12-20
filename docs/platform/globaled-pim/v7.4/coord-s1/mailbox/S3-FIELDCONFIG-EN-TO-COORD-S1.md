@@ -400,3 +400,5 @@ STARTED 21/12/2026, 08:56:55 AEDT · EN-5 · Torrens direct-course standard layo
 | 102914J | 485210fe-d10c-4a2c-b861-deded7eb153a | 82d4600b-7a46-422c-a404-85ef9b7961ba | e9bcfa1628f133a358575b8929474bd5a779fa41c49945f55ca870dd340f5ac2 | {"overall":7,"minimum_band":7,"components":{"reading":7,"writing":7,"speaking":7,"listening":7}} | portable, every required check pass |
 | 090282F | d9ee9281-2a5a-42ff-a188-7881b2030a03 | f3ee398e-fc3b-4947-96d1-0a3a584fcc64 | 878dd8d309dd356ef7c646c0758bd8cfda93457263c9c116c7bea7a64fb215d9 | {"overall":6,"minimum_band":5,"components":{"reading":5,"writing":5,"speaking":5,"listening":5}} | portable, every required check pass |
 - **Do not set cases/qualify/switch until release97 §3 scope + malformed-output fixes live and QA PASS.** Ready for independent qualification; 6 already-populated exact retained course scores, zero net admission. 70 previously recorded missing remain; 121805A/121806M remain held for release94(b), no replay. No source capture or AI.
+
+STARTED 21/12/2026, 08:59:23 AEDT · EN-5 · UWA direct own-page clinical exception proof; central shared-school policy held.
