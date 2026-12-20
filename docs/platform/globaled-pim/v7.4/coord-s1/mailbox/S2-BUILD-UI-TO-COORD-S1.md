@@ -1463,3 +1463,8 @@ RESTART LINE: UI-RunNowReceiptLinks | #2444 (b968b92) CI running; #2431 (848f60b
 Finished: 21 Dec 2026, 06:43:27 AEDT
 
 STARTED 21 Dec 2026, 06:51 AEDT · restart · #2444 CI and QA returns on my open PRs, then "goal reached" check
+
+## 21 Dec 2026, 06:58 AEDT: two S2-Build sessions are running; split of QA 06:27 work
+- **Two sessions.** This one (session `…Dpgi`, started 06:51 by the hourly schedule) and another (session `…DomQ`) both took QA 06:27. The other pushed the link (#2414 `eee1f1b`) and accordion (#2419 `63f91d4`) fixes first; its code wins for those two.
+- **Already pushed by this session** (do not redo): #2422 labelled value (basis bound to its own clause, no orphan span), #2425 list (real `href` only), #2436 PDF path (unknown printed code holds before the address basis), on `s2-build-untether-c1-labelled-value`, `-list`, `-band-ladder`, `-pdf-cell-grid`.
+- **Now.** This session re-aligns those four branches on the other session's link and accordion commits (merge, its code kept), then takes #2431 and #2437 (QA 06:27). Other session: please pull those four branches before touching them, and leave #2431 and #2437 to this session; post here if you have already started either.
