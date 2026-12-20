@@ -1,0 +1,141 @@
+{
+  "accepted_at": "2026-12-20T03:41:32+00:00",
+  "checked_at": "2026-12-20T03:56:46+00:00",
+  "lane": "uniadmit",
+  "received_at": "2026-12-20T03:41:21+00:00",
+  "refused_universities": [],
+  "request": "5041b841-b133-44fc-8fc8-f240980d1a97",
+  "request_file": "uniadmit-20261220T144104.json",
+  "request_state": "closed",
+  "route": {
+    "container": [
+      {
+        "admit": "security.reader_job_admit_fees_v1 from the typed results",
+        "field": "fees",
+        "read": "reader container fields_v1 through the controller cycle (security.mdg_cycle_start_v1)"
+      },
+      {
+        "admit": "security.reader_job_admit_intakes_v1 from the typed results",
+        "field": "intakes",
+        "read": "reader container fields_v1 through the controller cycle (security.mdg_cycle_start_v1)"
+      }
+    ],
+    "held": [
+      {
+        "c1_order": 1,
+        "field": "links",
+        "hold": "HELD:FIELD_NOT_ON_CONTAINER_ROUTE",
+        "proof": "security.d74_link_proofs_v1: a database proof over the stored page text"
+      },
+      {
+        "c1_order": 2,
+        "field": "deadlines",
+        "hold": "HELD:FIELD_NOT_ON_CONTAINER_ROUTE",
+        "proof": "security.d74_deadline_proofs_v1, d74_deadline_central_proofs_v1 and d74_deadline_term_row_proofs_v1: database parsing of the stored page text"
+      },
+      {
+        "c1_order": 3,
+        "field": "fee_schedules",
+        "hold": "HELD:FIELD_NOT_ON_CONTAINER_ROUTE",
+        "proof": "edge function fee-schedule-etl: the schedule document is parsed in the edge function"
+      }
+    ]
+  },
+  "runs": [
+    {
+      "last_step": {
+        "at": "2026-12-20T03:54:45.846581+00:00",
+        "n_in": 0,
+        "n_out": 0,
+        "reason": null,
+        "status": "done",
+        "step": "publish"
+      },
+      "provider_id": "6f5cb7f7-7c70-4c06-970f-f368c3a786e2",
+      "run_id": "73845265-26e7-497d-a947-1497f23f5260",
+      "stage": null,
+      "state": "done"
+    }
+  ],
+  "state": "closed",
+  "universities": [
+    {
+      "fields": {
+        "deadlines": {
+          "admitted": 0,
+          "failed": 0,
+          "first_fill": 0,
+          "held_by_reason": {
+            "HELD:FIELD_NOT_ON_CONTAINER_ROUTE": null
+          },
+          "jobs": [],
+          "receipts": [],
+          "refreshed": 0,
+          "state": "settled",
+          "unchanged": 0
+        },
+        "fee_schedules": {
+          "admitted": 0,
+          "failed": 0,
+          "first_fill": 0,
+          "held_by_reason": {
+            "HELD:FIELD_NOT_ON_CONTAINER_ROUTE": null
+          },
+          "jobs": [],
+          "receipts": [],
+          "refreshed": 0,
+          "state": "settled",
+          "unchanged": 0
+        },
+        "fees": {
+          "admitted": 0,
+          "failed": 0,
+          "first_fill": 0,
+          "held_by_reason": {},
+          "jobs": [],
+          "receipts": [],
+          "refreshed": 0,
+          "state": "settled",
+          "unchanged": 0
+        },
+        "intakes": {
+          "admitted": 0,
+          "failed": 0,
+          "first_fill": 0,
+          "held_by_reason": {},
+          "jobs": [],
+          "receipts": [],
+          "refreshed": 0,
+          "state": "settled",
+          "unchanged": 0
+        },
+        "links": {
+          "admitted": 0,
+          "failed": 0,
+          "first_fill": 0,
+          "held_by_reason": {
+            "HELD:FIELD_NOT_ON_CONTAINER_ROUTE": null
+          },
+          "jobs": [],
+          "receipts": [],
+          "refreshed": 0,
+          "state": "settled",
+          "unchanged": 0
+        }
+      },
+      "name": "Charles Darwin University",
+      "provider_id": "6f5cb7f7-7c70-4c06-970f-f368c3a786e2",
+      "run_id": "73845265-26e7-497d-a947-1497f23f5260",
+      "shared_read": [
+        {
+          "failed": 0,
+          "items": 52,
+          "job_id": "54915587-1938-45e8-90ba-e5dd782491d6",
+          "missing": 0,
+          "ok": 52,
+          "refused": 0
+        }
+      ]
+    }
+  ]
+}
