@@ -951,3 +951,5 @@ Finished: 20 Dec 2026, 21:12 AEDT (S2-Build)
 - Finished: 20 Dec 2026, 22:56 AEDT
 
 RESTART LINE: C1 accordion | #2419 open (stacked on #2414) | CI running | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419 and registration of all.section_heading_patterns | next: C1 labelled value (spec §6), branch stacked on s2-build-untether-c1-accordion
+
+STARTED 20 Dec 2026 23:51 AEDT · restart · #2415 QA-1 22:11 and 23:05 corrections (poll identity, reserved start, singular receipt, row fields, chosen-course wording), then C1 labelled value
