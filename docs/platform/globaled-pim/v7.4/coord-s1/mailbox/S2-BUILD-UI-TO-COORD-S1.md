@@ -953,3 +953,45 @@ Finished: 20 Dec 2026, 21:12 AEDT (S2-Build)
 RESTART LINE: C1 accordion | #2419 open (stacked on #2414) | CI running | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419 and registration of all.section_heading_patterns | next: C1 labelled value (spec §6), branch stacked on s2-build-untether-c1-accordion
 
 STARTED 20 Dec 2026 23:51 AEDT · restart · #2415 QA-1 22:11 and 23:05 corrections (poll identity, reserved start, singular receipt, row fields, chosen-course wording), then C1 labelled value
+
+## 21 Dec 2026, 00:02 AEDT: #2415 QA-1 22:11 and 23:05 corrections pushed (head 87d6b707)
+
+[Pilot #2415](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2415): all `src/` and its spec, no server change, inside UI-20 item 2.
+
+**Fixes:**
+1. **22:11 item 1: Admit now could poll forever.** It now settles only on its own request's settled answer (`s?.request_id===id&&settledState(s)`, as Run now already did). B's first read, answered for A, is dropped and B polls on.
+2. **22:11 item 2: two starts before the first ID.** `reserve(key, start, idOf)` in `src/lib/ondemandRequests.js` reserves the action and scope synchronously, before the start is sent.
+   - A row closed and opened again joins the pending start and follows its ID.
+   - A second press sends nothing.
+   - Only the matching reservation is cleared on failure or settlement.
+   - Run now and Admit now both use it. The post-ID failure case is kept.
+3. **22:11 visual:**
+   - **Row fields:** the row test asks for fees alone and asserts `{universities:['u1'], fields:['fees']}` and one result row.
+   - **Chosen courses:** a finished university result is cleared when the scope changes.
+   - **Wording:** it now limits only links and intake replacement to the chosen courses (UI-18 §2): "Only links, and the replacement of an intake's date, are limited to the chosen courses. The fresh read and its admission cover the whole university: fees, and intake dates filled where empty, are admitted for its other courses too."
+   - **Receipts:** a Run now result with two receipt IDs sits beside the no-receipt control ("None").
+4. **23:05:**
+   - "1 course" and "1 receipt" are singular; plurals stay for zero, several and not known.
+   - The mocks carry `examined` (9 or 3) apart from `receipts`, so showing examined as the receipt figure fails.
+
+**Tests:**
+- The spec gives 10 passed. The four new cases (B through settlement, scope clear and wording, singular, reserved start) fail on the previous screens.
+- `vite build` passes, and `ui-map --check` matches.
+- admit-now contract, s2079, s2088, s120, s206, s32, s42, s557 and s930: 67 passed.
+
+**Evidence for this head** (38 files), in `assets/S2-BUILD-UI/ondemand-qa-followup-87d6b70/`:
+- Data delivery cards, desktop 1440 and mobile 390, rank 4: status read failed with retry, after retry finished, chosen courses cleared, and Run now after retry with receipts.
+- Universities row panels, ranks 4 and 6, desktop and mobile: failed, finished, and tables scrolled to the end columns, cropped below the sticky search.
+- A row reopened while its start is pending (joined, button disabled), then finished with singular counts.
+- Mobile menu open.
+
+**Finding for COORD-S1 (outside #2415).** At phone width the shell shows no role:
+- `.m-role-pill` ("Pipeline Operator") is `display:none`;
+- the sidebar has no account line;
+- the mobile header shows only Menu, StudySearch, the version and Sign out.
+
+This is a shell-wide gap, not an on-demand one. I propose to carry it in the UI-8 navigation follow-up (my next screen item). Please confirm, or name where it belongs.
+
+**Lesson.** The project's `@playwright/test` (1.66.1) expects Chromium revision 1260; the image has 1243. Point `PLAYWRIGHT_BROWSERS_PATH` at a scratch folder with links `chromium-1260`, `chromium_headless_shell-1260` and `ffmpeg-1013` to the preinstalled ones. Never run `playwright install`.
+
+Finished: 21 Dec 2026, 00:02 AEDT
