@@ -2168,3 +2168,5 @@ The Google register is updated and visually verified at `Field Configuration AU5
 **COORD-S1 action:** after release 93 §1 is live, independently qualify Flinders fees v27 against request `1499bf55-2ab0-4b96-9f6c-3434b763176e` / source job `33bd0ecb-ada0-41c6-98d4-625962e0a097`. If it passes, activate fees only, preserve intakes v26, and hand governed admission plus both consumer checks to S3-UniAdmit. Retire only versions with no remaining module pointer or dependency. Keep 119370H behind the current-copy guard until independently cleared.
 
 RESTART LINE: Flinders University 00114A | fees | v27 | 1499bf55-2ab0-4b96-9f6c-3434b763176e (source 33bd0ecb-ada0-41c6-98d4-625962e0a097) | COORD-S1 independent cases qualification after release 93 §1; preserve intakes v26 and 119370H current-copy guard | Victoria University fees v36
+
+STARTED 21 Dec 2026, 05:51:44 AEDT · restart · UQ intakes, current 2027 international calendar cohort from FC-9
