@@ -664,3 +664,16 @@ LESSON: Class 3 is an older-reader candidate, not proof of a current allowable w
 Finished: 21 Dec 2026, 07:29:53 AEDT
 
 STARTED 21 Dec 2026, 08:18:48 AEDT · restart · Re-read current mandates, settle exact pending requests and run activated/new eligible fields, links first; verify receipts and consumers.
+
+### 21 Dec 2026 · UA-13 four activated fee readers dispatched
+Re-read standing mandates, recipe Step 4/Lessons, UA-13 07:27 and S1-Build through 08:20. Four fee pointers live/current on c769bd8e2940 (UNSW v26, Melbourne v59, RMIT v22, CSU v19). No intakes (UA-13 §4; release 96 §1 pending), deadlines wait 94 §3, SAE waits 95 §3. No new field live.
+Prior Sydney 006430G request 23fe18b7-de57-44d6-b9ec-d2e22580c364 settled 07:39: fees 0 filled/0 replaced/38 unchanged evidence keys/{} held/0 failed, examined 0, receipts 0. Actual cycle e043a056-197e-42c8-9952-afffcb12281b C23 all_unchanged, no read/admit/publish, no fresh job. Current canonical 2027 active fee count 0, both consumer APIs still A$52,200 regulatory_registered course_total, year=null. Newly signed candidate did not reach writer. This is the same unchanged-evidence gap as UA-12 SAE, not a delivered value; COORD track with 95 §3 (empty slot with proved signed value as well as duplicates/differing amount). Do not replay.
+Four separate whole-university **fees-only** calls in UA-13 order, after confirming current active readers, before-picture and open runs. Old changed_pages run(s) at UNSW/Melbourne/RMIT may be stopped by existing governed start 93 §2; no manual change. All accepted, zero refused; no previous request ID replay. No link or intake field requested.
+| University | Active | Before fees covered / active courses | Class2/3/4/5 gaps | New request |
+|---|---:|---:|---:|---|
+| UNSW | 26 | 276/648 | 4/0/216/152 | 1137d1f6-6526-4783-907e-926357cd4fe8 |
+| Melbourne | 59 | 321/440 | 1/0/68/50 | 4950e953-a3c3-4c4d-bfb8-344770790adf |
+| RMIT | 22 | 382/507 | 0/0/27/98 | 2b092364-af56-415d-85ae-be9582c8d9c7 |
+| Charles Sturt | 19 | 46/67 | 2/0/9/10 | e06881c5-9c50-4dfc-9b05-3d8d4c620d55 |
+
+On settlement check exact receipts and 3 samples each incl old/new, retained coverage and Website v3 + Zoho v3. Preserve UNSW/Melbourne first_year, RMIT annual/total, CSU annual; stop university on wrong write. No CSU Insight links in scope. No gain claimed while running.
