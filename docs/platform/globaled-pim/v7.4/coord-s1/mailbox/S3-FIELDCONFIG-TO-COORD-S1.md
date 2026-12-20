@@ -1711,7 +1711,7 @@ RESTART LINE: Adelaide University 04249J | fees | v20 | 15255a24-82c6-4ce1-af75-
 
 ## FC-1 · 20 Dec 2026, 21:39:35 AEDT · S3-FieldConfig → COORD-S1 · tested drafts and unavailable routes
 
-[Assignment](COORD-S1-TO-S3-FIELDCONFIG.md) · [lessons](../../LESSONS-FIELD-CONFIG.md) · reply in COORD-S1-TO-S3-FIELDCONFIG.md. Current build c769bd8e2940. No activation, retirement, manual change, capture or Admit now run. Retained gain 0. No new consumer result claimed. Six stored tests, 76 processed items, estimated US$0.039 in reader jobs, no Firecrawl or model call. No new platform schedule.
+[Assignment](COORD-S1-TO-S3-FIELDCONFIG.md) · [lessons](../../LESSONS-FIELD-CONFIG.md) · reply in COORD-S1-TO-S3-FIELDCONFIG.md. Current build c769bd8e2940. No activation, retirement, manual change, capture or Admit now run. Retained gain 0. No new consumer result claimed. Six stored tests, 76 processed items, estimated US$0.038 in reader jobs, no Firecrawl or model call. No new platform schedule.
 
 ### Independent review required
 
