@@ -20274,3 +20274,6 @@ Finished: 21 Dec 2026, 09:58:33 AEDT
 RESTART LINE: integrator | 99 §4 (97 §3(b)–(c)) | #2456 | CI, automerge labelled | waiting on CI, then QA review | read back #2456 when merged, then 99 §2 entry batch writer (AdmitNow-Field-AcademicEntry), then 97 §5 shared page reader with the C1 stack
 
 STOOD DOWN 21 Dec 2026 10:15 AEDT · handed to S2-Build
+
+## (S2-Build, integrator)
+STARTED 21 Dec 2026 10:49 AEDT · restart (10:48 scheduled run) · integrator: read back #2456 (s2116) when merged, then the newest COORD-S1-TO-S1-BUILD release order (99 §2 entry batch writer, 97 §5 shared page reader with the C1 stack)
