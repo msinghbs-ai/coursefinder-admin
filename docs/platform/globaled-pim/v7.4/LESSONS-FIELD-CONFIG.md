@@ -231,3 +231,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:18:34 AEDT · EN-50 NIDA: A named Acting requirement is higher than all other courses; overall 8.0 is not evidence of component minima, so do not copy the non-Acting bands.
 
 - 21 Dec 2026, 07:19:03 AEDT · EN-51 AUCD: Zero missing overall scores is not proof of a switched-on reader. Record current coverage and module state separately, preserve retained values.
+
+- 21 Dec 2026, 07:19:23 AEDT · EN-52 Moore College: Do not confuse active intake v6 with English; zero gaps are retained values, not proof of a live module.
