@@ -1114,3 +1114,5 @@ Stacked on #2422. Head `5baaf90d`.
 Finished: 21 Dec 2026, 01:10 AEDT
 
 RESTART LINE: C1 list | #2425 open (stacked on #2422); #2415 corrected (26a28927, shards green) | #2425 CI running; QA on #2415 | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425 and registration of all.section_heading_patterns | next: C1 PDF cell grid (spec §5: all.pdf_page_scope_patterns NEW; lifts "PDF copies refused" from #2414), branch stacked on s2-build-untether-c1-list; not started
+
+STARTED 21 Dec 2026 01:51 AEDT · restart · checking #2425 and the C1 stack, then C1 PDF cell grid (spec §5)
