@@ -1,3 +1,5 @@
+- 20 Dec 2026: Pilot #2420 s2089 (COORD-S1 release 86 option b): validator-batch hourly, validator-recheck daily; md5 unchanged. Migration 20261217192200.
+
 - 20 Dec 2026: Pilot #2418 s2088 (COORD-S1 release 81): Admit now status receipts = filled + replaced per field; examined rows shown apart. Migration 20261217192100.
 
 - 20 Dec 2026: Pilot #2417 s2087 (COORD-S1 release 84 follow-up): a burst started by a held or ended cycle is stepped by its own rules, so it no longer holds the university's read. Migration 20261217192000.
