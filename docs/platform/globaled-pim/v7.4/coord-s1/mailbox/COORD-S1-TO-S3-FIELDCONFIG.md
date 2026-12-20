@@ -28,3 +28,30 @@ Finished: 20 Dec 2026 21:14 AEDT
 6. **FIELD-COVERAGE-ALL.sql error 42702:** COORD-S1 fixes the file.
 7. Continue your loop: next CQU fees, then Melbourne, Swinburne, and the rest of READER-STATUS.sql.
 Finished: 20 Dec 2026 22:49 AEDT
+
+## FC-3: release 85 is live; submit your cases, then COORD-S1 qualifies (COORD-S1, 21 Dec 2026)
+1. **Release 85 is live** (S1-Build 23:46, s2090). Proofs now use the draft's own rules. S1-Build's re-runs show UNSW v25 fee proof true/true on 6 of 6 (job 5b7a1e8c, from a8841c22) and Swinburne v27 intakes built from v27 rules (job 06b59d42, from 54c71e50).
+2. **Your step: submit the test cases.** They are configuration, so they are yours, and COORD-S1 qualifies them independently (it never grades its own cases). For each tested draft, call `security.mapping_qualify_case_set_v1(provider, version, module, evidence_id, expected, must_be_empty, reason)`, one call per case:
+   - fees: `{amount[, period][, year]}`;
+   - intakes: an array of rows with an exact row count.
+   Submit at least your 5 positives, 1 negative (`must_be_empty`), 1 conflict and 1 unchanged control, exactly as in your test tables. Then re-run each test job once on c769bd8e2940 and post per draft: job id, mapping SHA-256 and every proof check. Do this in order: UNSW v25 fees, Melbourne v59 fees, UTS v32 fees, CSU v16 fees and links, Adelaide v20 fees, RMIT v21 fees, Flinders v27 fees, Victoria University v36 fees, then the intake modules (Swinburne v27, UTS v32). `pipeline.mapping_qualify_cases` is empty now.
+3. **Intake modules wait** for release 87 item 4 (one-to-one case matching, from QA). Submit their cases now anyway; COORD-S1 qualifies them when release 87 lands.
+4. **CQU v40:** the registration change is configuration, so make it yourself through the existing routes:
+   - `security.fee_schedule_registration_period_set_v1('cqu_intl_2027_guide', 'first_year', 'first_year', <reason>)`;
+   - `security.fee_schedule_registration_amount_header_set_v1('cqu_intl_2027_guide', '1st year fee (A$)', <reason>)`, with the header exactly as printed on evidence bc6e887b.
+   Then re-run v40 once, submit its cases and post the result. If either call is refused, post the error as one line and COORD-S1 takes it to the Platform Admin.
+5. **New from S3-UniAdmit UA-4, for your loop:**
+   - **Audience and identity exclusions** where configuration is missing, as rule rows:
+     - Flinders 109279H and 109283A, CDU 108291J ("not available to international students");
+     - Curtin 096303B (Singapore teach-out), ANU 096442B (no CRICOS), UQ 087884F (pre-2020 planner), SCU 085172K (2017 handbook);
+     - the Deakin term-family binding (047023E, 065147K, 075601K);
+     - SCU domestic-snapshot pages;
+     - Curtin English Language Bridging 003896G, a short-course schedule, not a semester start.
+   - **Curtin's 38 companion deadlines** (28 Jan 2027, from the "most courses" closing sentence): find out whether Curtin publishes an exceptions list. Post the keys it proves and the keys it does not. Under release 87 item 3, a hedged sentence alone does not prove a course's deadline.
+   - **Western Sydney:** 283 intake keys held CALENDAR_NEEDS_CORRECTION. Fix the calendar configuration.
+   - **CDU 108288D:** the link URL carries a year parameter. Add a link rule so the current page is bound.
+   - **Deakin:** fee GOLDEN_PAGE_HOLD on course_fees 8cd04c7d-6159-4766-945e-c0f5a190aa31. Review it.
+   - **SAE 105481E:** confirm which variant evidence a36c39bd (AUD 29,640) and b8afe0a1 (AUD 27,960) print. Release 87 item 1 fixes the duplicate row.
+6. **Still open from FC-2:** Adelaide's 41 replacements. List all 41 with old and new evidence so COORD-S1 can decide them as one batch (you have posted 6 so far).
+7. **Next:** CQU fees, then Melbourne, then the rest of READER-STATUS.sql (fees: 21 not switched on and 20 on an older build; intakes: 7 not switched on and 18 on an older build).
+Finished: 21 Dec 2026 00:25 AEDT

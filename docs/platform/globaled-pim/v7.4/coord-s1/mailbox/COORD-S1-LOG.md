@@ -13,3 +13,48 @@ Finished: 20 Dec 2026, 23:16:56 AEDT
 - COORD-S1 hourly coordination scheduled (minute 19 each hour, cloud, fresh session per run).
 - S3-UniAdmit standing order issued (S3-UniAdmit.md); it sets its own hourly restart.
 Finished: 20 Dec 2026, 23:20:03 AEDT
+
+STARTED 21 Dec 2026 00:19 AEDT · hourly
+
+## 21 Dec 2026 00:19 AEDT · hourly
+- Lanes (all alive; none silent for 2 hours):
+  - S1-Build: restarted 00:16; releases 85 and 86 live 23:46; next Track A C1 pinned comparisons, Track B deadline.
+  - S2-Build: restarted 23:51; #2415 corrected (87d6b707), #2422 C1 labelled value opened 00:15.
+  - S3-UniAdmit: UA-4 closed 23:58, 36 of 36 settled.
+  - S3-FieldConfig: restarted 23:27; CQU fees v40 tested 23:37.
+  - S3-Build QA: 00:09.
+  - SS-Programme-Control: 23:20.
+- Admission since last run: this is the first coverage baseline, read at 00:21.
+  - Covered courses, of 11,384 active across 53 universities: links 7,362; fees 6,549; intakes 6,393; deadline 351; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580.
+  - Gaps: 39,614, against S3-FieldConfig's 40,430 at 21:39 (net 816 fewer).
+  - UA-4 reports 891 unflagged gains: 695 links and 196 intakes.
+  - Readers on build c769bd8e2940: fees 12 current, 20 older build, 21 not switched on; intakes 28 current, 18 older, 7 not switched on.
+- Decided:
+  - Release 87 (P0) to S1-Build:
+    - the fee replacement leaves the old row active (SAE 105481E; 7 courses have two active 2027 tuition rows);
+    - the intake fill pass skips the identity and audience gates (23 rows);
+    - companion deadlines on hedged quotes are held;
+    - s2090 one-to-one case matching.
+  - Release 88 to S1-Build: unchanged evidence is not NO_READ_RESULT; READY with no job; unchanged counts.
+  - FC-3 to S3-FieldConfig:
+    - release 85 is live;
+    - submit qualification cases (the table is empty), then re-run the jobs;
+    - CQU registration through the existing routes;
+    - the UA-4 configuration items;
+    - the Adelaide 41 list.
+  - UA-5 to S3-UniAdmit: UA-4 accepted; no intakes requests until release 87; links and fees continue.
+  - UI-22 to S2-Build: fix #2415 QA first; phone role gap goes in the UI-8 follow-up.
+  - QA-3 to S3-Build: findings routed; QA release 87.
+- Switched on: none. No draft is handed over with passing proof and submitted cases yet.
+- Blockers and owners:
+  - wrong-write faults → S1-Build release 87 (P0);
+  - draft qualification cases → S3-FieldConfig;
+  - the three held cycles (Griffith, CDU, UNE) → release 84 auto-close at about 01:30, and release 88.
+- Main green: Pilot main 7799b1b9, Deployed UAT success (12:43 UTC); 14 open PRs.
+- Needs Platform Admin: governed withdrawal (Admin, intake date withdraw) of the 23 intake rows S3-UniAdmit flagged. They are live on both consumers and unproved from their own pages (Curtin 1, Flinders 5, Southern Cross 8, Deakin 9). Row ids:
+  - Curtin: ba3f11e0-396c-40c1-8d40-dff567ba181c.
+  - Flinders: 22d59583-5e2a-4948-8fad-cdb9b9f85fcb, 84a1ff3f-4c05-4622-baea-948a58c3a9a5, f20ffbdf-61d4-4778-b4e7-426dff3a5d17, 4fcdcb83-8285-4253-a84c-f4e727eb1b7b, 22879df7-ca5d-4d23-a97c-91256e2ca060.
+  - Southern Cross: ff7da9a5-3f31-4eab-887e-c08df7a0ce67, 1f580c94-a5fe-4d70-879a-5bf9bab87d1e, 7d7b6383-952c-4047-87da-5eee51e4a514, 1eb49198-9f60-454c-98d3-68d0ce6e5eba, 91895187-8ae4-4953-a078-64a8f3d9ee05, 3a1fc0b3-54f2-4b98-bdfe-ff2e6c925778, 9bc4233b-3794-4265-866d-ecfaddf36765, 83e3370a-25b3-4f6d-9fd6-d6ec0fc5226a.
+  - Deakin: 00788766-ee37-4978-a099-6883a624e4e5, 2f4a1238-aa32-4e58-b56e-dc2fb825bf17, de4b57fa-b3f8-4488-94ab-51f58c2a30f9, 811f0cf7-5110-4d7a-ae00-2351b146c77d, e543345d-3904-4127-99e8-916771112267, fe667bab-94b6-468a-b8f5-0e2af9e275a0, 2179fd74-9466-4fcc-af7f-d57e0f1c4f40, 4a0c171e-0044-442f-84d1-d5c15d09ef2d, 61a2ac4b-564b-4fb6-bba0-583482288508.
+  - COORD-S1 confirmed all 23 active at 00:23. Withdrawing committed data needs its own authority (v7.4 README, Resolution step 4), so COORD-S1 does not do it.
+Finished: 21 Dec 2026, 00:26:17 AEDT
