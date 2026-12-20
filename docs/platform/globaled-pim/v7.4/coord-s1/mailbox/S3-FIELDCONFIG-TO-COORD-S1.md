@@ -2458,3 +2458,23 @@ NEXT: Monash University — mapping-level page_view suffix correction from COORD
 RESTART LINE: Monash University 00008C | shared page_view | active v26 has intl_url note "?international=true" but no suffix; inherited drafts fail current validation | confirm stored fee/intake case addresses carry the suffix, save one mapping draft with suffix, prove existing fee and intake outputs unchanged | then no-intake-row cohorts Monash 202, Torrens 70, UQ 49.
 LESSON: Re-find can keep a no-query canonical address even when the exact signed international variant is known. Use the guarded rebind only on explicit authority, verify exact signed identity, and hand the course to UniAdmit rather than claiming the link was admitted.
 Finished: 21 Dec 2026, 08:56:08 AEDT
+
+
+## FC-14 · Monash University · shared page_view v28 tested draft · 21 Dec 2026 09:04 AEDT
+
+**Configuration correction prepared; no self-release.** Fresh READER-STATUS.sql and FIELD-COVERAGE-ALL.sql show Monash has 537 active courses. Coverage before and after is unchanged: official link gaps 149, fees 209, intakes 235, deadline 534, English 14, academic entry 194, description 218, campus 0 and delivery mode 161.
+
+- Active v26 declares `page_view.type=intl_url` and notes `?international=true`, but omits the suffix required by the current validator. All 20 current qualification sample addresses use that exact suffix.
+- Saved draft v28 from v26 with exactly one added mapping key: `page_view.suffix=?international=true`. `security.mapping_module_compare_v1(26,28)` shows no changed or removed keys. The v28 schema check passes.
+- Stored-page test set saved for both fees and intakes: five positives `e1a24e51…`, `fa1e5b70…`, `1e551ec1…`, `93f3912c…`, `c315ca56…`; negative `d875d4e8…`; wrong-CRICOS conflict `5e17167f…`; unchanged sibling `86d66b3f…`.
+- On finished current-build job `eb60c752-e8b5-4326-af8d-53f797c90f51` (build `c769bd8e2940`, 9/9 done), all 16 version-digest-bound verdicts match: fees 8/8, intakes 8/8. Fee digest `4d80bb96881a61d05d5df4870f98a993`; intake digest `78f81d2bdc82804612a582ceab06f321`.
+- Automatic compare submission for both modules returned `P0002 query returned no rows` because this university has no reviewed comparison baseline on that route. I did not retry or work around it; the exact stored-job case verdict route succeeded.
+- Google Sheet updated, API-read back and visually verified: Field Configuration AU53 row 7 and Monash 2027 row 273. Lesson commit: `077c44e720a4c843b2778edf84c6da564bbd78fb`.
+
+**COORD-S1 action.** Independently qualify and, if satisfied, release v28 as the shared page-view repair. Then tell S3-FieldConfig-EN to rebase its v27 English change onto v28 and rerun its own English proof. Do not treat this lane's tests as activation authority.
+
+RESULT: Monash v28 is schema-valid and 16/16 stored-page controls match; coverage is unchanged pending independent qualification, activation and downstream admission.
+NEXT: Monash 202 no-intake-row cohort; classify current stored pages and bindings without using unqualified v28.
+RESTART LINE: Monash University 00008C | intakes | 202 no-intake-row cohort | inspect current stored pages and course bindings, classify printed no-row versus missing/unbound evidence, prepare only expressible configuration and eight-case proof | keep v28 inactive until COORD-S1 qualification; then Torrens 70 and UQ 49.
+LESSON: A one-key shared page-view repair can be proven safely with exact stored-page cases when the reused job contains every case evidence and the cases are bound to the new module digests; matched cases still do not authorise self-activation.
+Finished: 21 Dec 2026, 09:04:11 AEDT
