@@ -120,3 +120,6 @@ LESSON: Record exact evidence, recognised test and all printed component minima 
 Finished: 21 Dec 2026, 06:14:00 AEDT
 
 STARTED 21 Dec 2026, 06:48:01 AEDT · restart · continue English-only university gap and proven reader review from latest durable restart line
+
+### EN-14 · UNE · English · 21 Dec 2026, 06:52:13 AEDT
+English coverage 114/130 → 114/130; 16 gaps; no active English pointer. 16 gaps: 12 no exact course URL (006330M,012927J,049930J,058150G,058962D,058963C,065291B,066961E,069343G,076006K,083280M,088984E); 051776G not offered/pending review; 058149M non-award shared registration; 099083G standard label vs Law annex (applicability held); 116073H standard label + central 6/5.5 all bands candidate. Central fe149fae/94ac7908 job bfc22740; own pages job 6d1663fc. Fewer than five proven positives; no draft, no admission; no English pointer (v36 qualified is not active English). Identity-held 12 to COORD/main lane, no re-capture. No live change or draft test; signed evidence reads above. Google Sheet UNE 2027 E12:J12, L12 and index H29 updated; next QUT English.
