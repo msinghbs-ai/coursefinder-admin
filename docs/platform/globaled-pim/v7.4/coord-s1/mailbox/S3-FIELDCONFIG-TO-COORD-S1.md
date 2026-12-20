@@ -2226,3 +2226,6 @@ NEXT: Charles Darwin University 00300K — inspect/register its current 2027 int
 RESTART LINE: Charles Darwin University 00300K | intakes | active reader/version to verify | FC-9, 43 AWAITING_OFFICIAL_CALENDAR | Monash route unavailable: broad international page has month precision only; general/inbound substitution prohibited | register/prove CDU own international 2027 calendar; then 5+/1-/1 conflict/1 sibling; no qualification or activation | Sunshine Coast intakes
 LESSON: A calendar scoped to exchange/study-abroad students cannot be used for all international degree courses, and a general calendar cannot replace the mandated international source.
 Finished: 21 Dec 2026, 06:01:56 AEDT
+
+
+STARTED 21 Dec 2026, 06:29:35 AEDT · restart · Charles Darwin University intakes, current 2027 international calendar cohort from FC-9
