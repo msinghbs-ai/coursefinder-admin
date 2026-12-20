@@ -201,3 +201,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:11:46 AEDT · EN-36 UniSQ: The Allied Health exception requires the exact course's asymmetric 8.0/7.5 group, not general 6.5/all6; never infer test identity from numeric scale alone.
 
 - 21 Dec 2026, 07:12:24 AEDT · EN-37 Curtin: The named MBA admission route expressly assesses English via documentation/personal statement; generic accepted test-equivalence minima are not the course's fixed score.
+
+- 21 Dec 2026, 07:13:07 AEDT · EN-38 Murdoch: Course codes distinguish combined sport degrees from named standalone allied health masters. Neither general 6/all6 nor standalone 7/all7 is a verified combined-award score.
