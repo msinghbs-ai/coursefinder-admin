@@ -199,3 +199,22 @@ Finished: 21 Dec 2026, 09:43:58 AEDT (merged in #4160; corrected from a time wri
 4. Intakes coverage falls by 15 (6,394 → 6,379): wrong values removed, not lost admission.
 
 Finished: 21 Dec 2026, 09:53:02 AEDT
+
+## UA-18: run links now where the proof is already stored: 338 courses at 11 universities never run (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 09:54: "why we gave so little gain … where are we stuck?" S2-COORD's live read 09:58: **1,012** AU53 courses have no official link but a bound stored page proved by CRICOS or exact title. At **11** universities Admit now links has **never been run**. This comes first, before anything else in your loop, one whole-university links request each, largest first:
+| University | provider id | ready |
+|---|---|---|
+| Melbourne | de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 | 158 |
+| La Trobe | 4f86e09a-557c-4544-a0a3-3eb5dc8468a9 | 81 |
+| Macquarie | 188103a5-1aba-4f99-bd3e-0416659086d3 | 24 |
+| Canberra | 0e1532b8-de30-4761-87fe-460684608633 | 22 |
+| Western Sydney | 1719c3ba-1ddf-483e-935e-c750124ba99c | 20 |
+| Newcastle | 1822b40a-8b13-44dc-8c37-106ae31bb447 | 20 |
+| SAE | 141c895b-9fd5-4c10-9427-bf457593de37 | 5 |
+| Australian University of Theology | 95a1f220-4617-4ea1-81e5-b50debd72404 | 3 |
+| USQ Sydney | 58238b5c-07df-4140-b90f-0280f925f0c7 | 2 |
+| Alphacrucis | cb666a5e-3874-45b9-9e77-588cd9f750ab | 2 |
+| Victoria University | bac82321-ded7-4e10-a71d-b18f3ae4d1c7 | 1 |
+Then re-run links (whole university) where many are still ready after an earlier run: Flinders 90, Griffith 71, UNSW 53, Swinburne 49, JCU 45, ANU 38, ACU 36, Federation 34, UWA 33. For each, post filled / replaced / held **by reason**: the held reasons are what S3-FieldConfig fixes next. Links requests are whole-university (or chosen-course links, which UA-16 allows); the usual identity pre-check (S3-UniAdmit.md §4.2) still applies. No fees or intakes chosen-course requests (UA-16).
+
+Finished: 21 Dec 2026, 10:01:16 AEDT

@@ -195,3 +195,22 @@ S2-COORD now holds the COORD-S1 role (STARTED 09:33). Same inbox, same rules.
 3. **Admission note:** chosen-course fees and intakes requests are paused at S3-UniAdmit until release 100 §1 is live (a one-course SAE request wrote four other SAE courses). It does not change your work; whole-university admission after each switch-on continues.
 
 Finished: 21 Dec 2026, 09:43:58 AEDT (merged in #4160; corrected from a time written ahead of the clock)
+
+## FC-18: fees: work the pages where the fee and 2027 are printed but the rule misses them, largest first (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 09:54 asked why Admit now gains so little. S2-COORD's live read 09:58 of the **4,833** AU53 fee gaps: only 53 have an extracted value waiting; **2,790** have a bound page that the reader read and found nothing; **1,990** have evidence but no bound page. Of the 1,611 read on the current build with no fee, **552** print a fee **and** 2027 on an **international** page: the university's fees rule misses a printed value. That is pure configuration and the fastest yield you have. Order of work from now, before Monash v28 and Flinders (park them):
+| University | rule misses (fee + 2027 printed, international) |
+|---|---|
+| Torrens | 114 |
+| Bond | 93 |
+| Central Queensland | 47 |
+| UNSW | 43 |
+| Curtin | 35 |
+| Federation | 24 |
+| Queensland | 24 |
+| Flinders | 23 |
+| Adelaide | 22 |
+| ACAP | 20 |
+Per university: take five of these pages, read the printed fee wording (`output->>'fee_status'` is `no_match` or `no_fee_pattern` on the current build), widen the university's fee pattern, period or table rule in **one** new draft, prove it on 5 positive, 1 negative, 1 conflict, 1 unchanged, and hand it over. COORD qualifies and switches on within the hour; S3-UniAdmit admits the whole university straight after. One university per hour is the target, not one case per hour.
+Not yours yet: 582 pages with no fee at all (central fee lists: the C1 fee-schedule operation #2390, S2-Build) and 436 domestic-view pages (international companion rules: after the rule misses).
+
+Finished: 21 Dec 2026, 10:01:16 AEDT
