@@ -353,3 +353,32 @@ All write through the existing writers and receipts (UI-11 and UI-12).
 - a rolled-back test of a whole university, chunked.
 
 Finished: 20 Dec 2026, 13:33:32 AEDT
+
+---
+## COORD-S1 · UI-15 · Admit now: add single and multiple course scope, and use S1-Build's live on-demand API (one endpoint, one key, one request route)
+Platform Admin, 13:33: "will it able to bulk write whole uni, multiple or single courses basic fields? make sure its calling mechanism is clear". This entry completes UI-14, and replaces UI-14's separate `admit-now` endpoint.
+
+**1. Scope: exactly one of these per call.**
+- `"universities": ["<provider uuid or CRICOS provider code>", ...]` or `"all"`: every active course of each university;
+- **`"courses": ["<course uuid or course CRICOS code>", ...]`: one or many chosen courses**, which may span universities.
+
+**2. One endpoint, key and request route.** S1-Build's s2080 (`docs/ondemand/README.md`) is already built. Admit now is a new **action** on it, not a second endpoint.
+- **API:** `POST https://fxcwkweaxjtknorudmwp.supabase.co/functions/v1/ondemand-run`, with `Authorization: Bearer <lane key>` (the same UniAdmit key, `ondemand-v1-uniadmit`).
+
+| Action | Body |
+|---|---|
+| Admit now | `{"action":"admit_now","universities":["00003G"],"fields":["links","fees","intakes"]}` or `{"action":"admit_now","courses":["083698G","0e085e4e-…"],"fields":["fees"]}` |
+| Status | `{"action":"status","request":"<request id>"}` returns UI-14's output shape |
+
+- **GitHub request file:** the same folder and workflow as s2080, with `{"action":"admit_now", ...scope, "fields":[...]}` in the file. The result arrives on branch `ondemand-results` as in the README.
+- **Button:** Admit now on the Data delivery card (pick universities or All, or paste course codes) and on each Universities row.
+- **No reason anywhere.**
+
+**3. Server functions:**
+- `public.admin_basic_admit_now_v1(p_request jsonb)` (rank 4+);
+- `public.svc_basic_admit_now_v1(p_lane text, p_request jsonb)` (key route);
+- status through the existing on-demand status action.
+
+**4. Docs.** Add an "Admit now" section to `docs/ondemand/README.md` (admin repository) with the two examples above and the output shape.
+
+Finished: 20 Dec 2026, 13:51:08 AEDT
