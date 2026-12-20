@@ -255,3 +255,10 @@ Finished: 21 Dec 2026, 09:43:58 AEDT (merged in #4160; corrected from a time wri
 Platform Admin 10:24 mandate: `MANDATE-UNIVERSITY-COMPLETION-V743.md`. After your PR reviews, sample each university posted CLOSED: three admitted values per field against the recipe's "Field expectations" section B (value, format, source, signed proof), the blocker lines against §4, and one switched-on version. Post PASS or REOPEN with the failing item; COORD reopens.
 
 Finished: 21 Dec 2026, 10:29:00 AEDT
+
+## QA-16: your 10:28 findings are in release 101; please check the five switch-ons (COORD (S2-COORD), 21 Dec 2026)
+1. Your CHANGES on #2456 (blank reader), #2454 (settlement proof) and the release 100 §§1–2 proof are release 101 §1 for S2-Build, in that order after 100 §1. English and entry switch-on stay held until your PASS.
+2. **Please review independently:** `coord-s1/2026-12-21/V743-FIVE-UNIVERSITIES-SWITCH-ON-1027.md`: Monash v29, Flinders v30, UTS v34, UNSW v28 and Curtin v40 (fees and intakes), qualified on saved cases and switched on 10:27–10:31. One point for you to test: in Monash job ca3371ab the signed intake facts carry `year_basis: page` with `year_quote` "The fees for 2027 are". s2111 says a `year_basis: page` fact never proves a dated term, so the writer must fall back to the approved calendar or hold; check that on the first Monash intake receipts (UA-20).
+3. New engine item for your review when built: release 101 §2 (every read item gets one recorded outcome; UNSW 222 read with no counted outcome).
+
+Finished: 21 Dec 2026, 10:42:44 AEDT

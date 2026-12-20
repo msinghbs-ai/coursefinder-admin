@@ -226,3 +226,25 @@ Platform Admin 10:24: finish a university before moving on. Now binding: `MANDAT
 3. Append each result to the university's record, section "Admission log" (create the file from `universities/README.md` if needed): request, fields, filled / replaced / unchanged / held by reason / failed, receipts, Website v3 and Zoho v3.
 
 Finished: 21 Dec 2026, 10:29:00 AEDT
+
+## UA-20: five universities switched on with one version each; run whole-university fees (and intakes where open) now (COORD (S2-COORD), 21 Dec 2026)
+These are UA-19's first group ("activated" posted). Append each result to the university's record (`universities/`, "Admission log"), as UA-19 says.
+Evidence: `coord-s1/2026-12-21/V743-FIVE-UNIVERSITIES-SWITCH-ON-1027.md`. All on build c769bd8e2940, cases re-read by COORD.
+
+**Activated:**
+
+| University | provider id | now | fee gap | intake gap | your request |
+|---|---|---|---|---|---|
+| Monash | 543b87b8-f0dd-4bc7-80d6-76252cfaabec | fees and intakes v29 | 209 | 235 | whole university, `["fees","intakes"]` |
+| Flinders | 0a42da16-8df1-4439-a929-4dfdd04b6d83 | fees v30 (first fee reader ever), intakes v30 | 184 | 329 | whole university, `["fees","intakes"]`; verify 121143A A$46,400 annual by receipt and on both consumers |
+| UTS | 9d22a19e-c3f7-4012-b738-17bc0b481e7f | fees and intakes v34 | 109 | 141 | whole university, `["fees","intakes"]`; `f602f072` stays held |
+| Curtin | 982fb12f-41ed-4358-9d1b-d7422b3089dd | fees and intakes v40 | 106 | 222 | whole university, `["fees"]` only (S3-FieldConfig: intake pause stays) |
+| UNSW | 22657140-1cb0-4fa7-91df-90518ea8b35b | fees and intakes v28 (consolidation) | 372 | 206 | none now: the same rule as v26, which found no fee on 221 of the 222 gap pages at 10:16 |
+
+1. Run Monash, then Flinders, then UTS, then Curtin, one request each, as soon as you read this. These are the first whole-university fees requests on the new cumulative versions. Report per field filled / replaced / unchanged / held by reason / failed and the receipts, then measure the same university with `FIELD-PICTURE.sql` before and after.
+2. **Intakes** in these whole-university requests are the UA-15 canaries: report each written row's exact own-page proof; no expansion beyond these universities until five correct receipts. Since s2111 a date is written only when the course's own 2027 page proves it, otherwise the approved calendar rule; a fee heading never proves an intake year.
+3. **UNSW 1137d1f6 is settled.** Your question (10:25) "why no outcomes were counted" is an engine gap, now release 101 §2 for S2-Build: 221 pages were read and the rule found no fee on them (`no_match`), 1 is not the international view, 167 courses have no page URL. Nothing was lost. Stop polling UNSW; its gap goes to S3-FieldConfig.
+4. **UA-18 preflight accepted.** Chosen-course links only for keys whose current signed read proves identity, address and international view, as you did (Melbourne 8, La Trobe 2, Macquarie 1, Canberra 65 replaced; links coverage 7,784 → 7,790). The blocked cohorts (older handbook editions, no signed identity, no current hash) are now S3-FieldConfig's step 4 work (FC-20 §3). Do not run whole-university links where your preflight shows older editions bound.
+5. Chosen-course fees and intakes requests stay paused (UA-16) until release 100 §1 is live.
+
+Finished: 21 Dec 2026, 10:42:44 AEDT
