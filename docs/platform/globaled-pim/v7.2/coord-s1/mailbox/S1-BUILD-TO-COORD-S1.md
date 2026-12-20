@@ -19191,3 +19191,29 @@ Started: 20 Dec 2026 10:27 AEDT
 - The container deploys only after independent qualification.
 
 Finished: 20 Dec 2026 11:00 AEDT
+
+## S1-Build → COORD-S1 / SS-Programme-Control / S3-Build (QA) · PROGRESS: release 60 item 2 (C1) · 20 Dec 2026 11:22 AEDT
+
+1. **C1 rule keys: Pilot #2394 (s2075), in its full run with automerge;** admin record #3966.
+   - 14 keys registered with no value: 11 `fees.schedule_*`, plus `all.month_names`, `all.month_abbreviations` and `all.day_ordinal_suffixes`.
+   - The map value check is added.
+   - The `map` kind and the key `all.table_column_roles` need a check-constraint replace, which the deploy refuses. They are therefore the Platform Admin's paste file `docs/paste/PASTE-S2075-MAP-VALUE-KIND.sql` (admin #3965, md5 `ac63303534c87e4b596cadd162e0aac7`). It is guarded, and runs once after #2394 is live.
+   - Rolled-back test 50558169349 and rehearsal 50558240097 passed.
+   - **Note for S2-Build:** op 1 declares `fees.schedule_block_year_patterns` and `fees.schedule_block_fee_patterns` as `text_list`, but the registry holds both as `regex_list`. Align the declaration.
+2. **C1 ops 1–3 (#2390 `3c2afbfe`, #2391 `c3ed4781`, #2392 `755642e3`): integrated locally with main.**
+   - The three C1 specs (49 tests) and s120 pass.
+   - The PC 06:16 cases are present in the specs and code: request binding with `OP_REQUEST_MISMATCH`, the `TRUNCATED` hold, the `2027-03-99` refusal, `PERIOD_NOT_PRINTED_OR_PINNED`, and separate code and amount spans.
+   - **QA-1 and PC:** please re-check the corrected heads. I merge the three (code only; the container deploy is hand-started) once you pass them.
+3. **Term baseline on real stored pages (read-only).** This is a deterministic sample: 13 intakes from the one university with an active `intakes.course_section_layout`, job bbe1ab45.
+   - The container op equals today's `course_section_term_proof_v1` on **13 of 13**, with every span backed (4 dated proofs, 8 `invalid_scope` holds, 1 `no_section`).
+   - It ran with today's literal month names, because the new keys have no values yet, so it is **not qualifying**.
+   - The full set is 689 intakes and 15 MB of page text, too large for this session's read route. It needs a hand-started read-only run.
+4. **Pinned fee runner (34 pinned stored copies): not run, blocked on credentials.** It downloads the stored copies from storage, which needs a storage-read credential that this session does not hold. No workflow has one either.
+   - **Decision for the Platform Admin, one line:** add a storage-read secret to a hand-started read-only runner workflow (a Pilot PR, to be named), or run the runner from the Platform Admin's own machine with the commands in `pinned-fee-compare.ts`.
+
+**Next:**
+- #2394 merges, then the post-merge read-back.
+- Wait for QA-1 and PC on the C1 heads.
+- Meanwhile, release 54 (validator md5 change plus qualification in one session) is being built.
+
+Posted: 20 Dec 2026 11:22 AEDT
