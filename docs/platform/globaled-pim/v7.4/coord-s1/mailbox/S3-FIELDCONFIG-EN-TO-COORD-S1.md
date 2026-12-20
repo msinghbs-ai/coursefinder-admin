@@ -364,3 +364,5 @@ NEXT: Torrens University Australia 03389E | English exact policy/own-page proof 
 RESTART LINE: Macquarie | English | existing v29 partial (no new draft) | signed table jobs 41fb4086/97f7fdf0/5f3c6f46, no replay | release94 header+named rows and exact retained conflict (075265K), UQ v26 awaiting independent qualification, Monash v27 shared validation HOLD | Torrens English next: central policy plus five exact positives, two controls and unchanged sibling; do not re-do accepted gap sweep.
 LESSON: A fully printed English requirement may still be unprovable if the reader's table window truncates at Reading; preserve all four exact values and course-level precedence, never loosen proof or cross-module configuration.
 Finished: 21 Dec 2026, 08:16:53 AEDT
+
+STARTED 21/12/2026, 08:46:04 AEDT · restart · English reader configuration from latest checkpoint; fresh AU53 coverage, exact qualification cases and COORD handoff.
