@@ -2606,3 +2606,23 @@ S2-COORD — use **v29** saved job **33c79365-5e5f-43ba-95dc-a781abbbfeb2**, c76
 - Fees 8/8. 2027 first-year AUD expected = actual 103145D 32500, 056227G 65000, 106117F 62500, 119744E 63500, 000733G 62000 (whole degree 63000 excluded), retained 068782C 59500. All eight proof booleans correct on all six. 000831E old copy and 068782C prior year empty.
 - Intakes 8/8. 2027 commencement 15 Feb only for 001934A, 028068E, 059028A. 0100680 and 038415G also 31 May and 13 Sep. 075263A Terms 1 and 3 only. Exact matches to retained dates. 000734F and 000964C research copies empty. Do not infer new starts.
 - 648 active courses, 372 fee and 206 intake gaps. Independently qualify both fields against this job before switching, retire superseded versions when unreferenced. No admission or expected new yield from consolidation.
+
+
+### 21 Dec 2026, 10:29:47 AEDT · FC-19 Curtin 00301J · ten missing fees · v39 for independent review, intake pause stays
+- Provider 982fb12f-41ed-4358-9d1b-d7422b3089dd. Active fees v28 and intakes v35 differ only by intake patterns. Draft v39 from both. Build c769bd8e2940, SHA256 dbf41b7cc07672a13e130fad70a4633b9b6b9e3b53c605e98d5840f80ec0afc0, job 7389e3cd-09f2-4dc4-9dd3-a9bd46c1c613, 21 signed pages reused from a689f58c and 5537d4a4. Strict verdicts 31/31. Fees 21/21, intakes 10/10. 
+- 373 courses, 106 missing fees. 78 lack official links. Of 28 linked, 23 have a stored exact international variant. 10 match the CRICOS and printed first-year fee. Reject 099598B → 033859J and 103853J → 095948F. All ten candidates still point to older non-region copies. Independently qualify both modules. Check current binding, locks and existing records. Use the governed international copy selection for fee-only processing and send to UniAdmit when cleared. No override, no annualisation, no change to protected intakes or retained fees. Verify receipts and Website/Zoho. No admissions claimed.
+- All 19 fee positives returned the exact first_year 2027 amount and eight correct proof flags. Nine retained amounts unchanged (050336F 47652, 073667G 47116, 093502G 45822, 114592A 46882, 003868A 42664, 007289K 49654, 0100583 47028, 066674A 41870, 094933K 48012). Existing annual/indicative_annual basis requires separate review. Domestic 014167F and older 043957B returned no fee.
+- Do not promote v37/v38. 014167F domestic 58272177 falsely passed the audience flags on both. v39 removes the application-row matcher and requires the student visas pathway in the session patterns themselves. 014167F domestic, 066674A and 094933K empty. 050336F, 073667G, 093502G, 114592A 15 Feb only. 003868A, 007289K, 0100583 also 19 Jul. These dates are from approved calendar cf76e279, not quoted days. Application dates excluded. 014167F live starts use separate international evidence 41205603. No intake release requested.
+
+|CRICOS|2027 international first-year AUD expected = returned|Course|Current binding|19 Dec signed international evidence|
+|---|---:|---|---|---|
+|014167F|24828|bc1af5c7-d36f-4be2-abfe-d1b0fff673aa|58272177-4b4b-4ee8-ae0c-8612e9ab25ea|0d31cf59-d545-4a9c-b6d4-311d867d9be7|
+|018030B|19641|afae30f5-b9fd-4c3b-9975-dd365bd55869|f800c1ab-bf8c-4e44-9797-d0e5161f53e6|94871d87-03f6-49ac-82b3-30a9cf977b15|
+|043957B|41895|27f4b69f-e9db-4250-838d-1ad6d4fc6441|cec9da15-c985-4285-ab9c-563c3ec3d9ff|13621a2e-02ab-4725-ad7e-4e8454a5aa0e|
+|043971D|44982|f9972da2-2c60-4638-aa11-e518f7307ce0|de40df78-8674-497a-9248-7b6e892c8bcc|50455c86-a891-4fac-9085-472d57318cf4|
+|043998D|44982|c1c025c1-ad77-45ac-9627-df4d3dee9d8a|9864de17-d40c-4f1c-b5dd-5faf3e004692|49612b15-78d7-42f4-93e2-5c12d326f729|
+|051616A|25027|3ebe6d50-a582-4fc7-ab4d-b4b7ab910a8e|95306892-32a0-463d-b0af-708c9941a064|c6d8d81a-21c5-4c35-9dc2-3d90c0f53910|
+|074652G|22284|af9facef-3680-4983-9dd5-54a4255ed41a|110dbcc4-fa0f-4ebb-84e3-23df55f9c9d4|74960053-14e1-4829-be7b-3d06af38e33d|
+|107665C|21490|988ef65c-8bbd-483e-ba0e-201fe17540f5|fb56eb24-adb8-4a73-a1ce-37f487f0119e|75031a5e-2600-42ee-99ac-a7b78b686539|
+|114119D|20092|5fb6ae83-bb2f-4ec6-bbf8-1381ae9f18ad|702a5cf2-4b48-4f97-99b7-396253ca0bb0|81d182b4-d7ed-4e98-94a6-b64f713e0194|
+|121216M|21154|440df9fc-3a0e-4602-b7a9-d51a11c99905|311d82fa-4cb1-43c3-8b4b-ccd56250d83d|7ff6124f-2f92-4e8b-9873-3b4a4cd461e3|
