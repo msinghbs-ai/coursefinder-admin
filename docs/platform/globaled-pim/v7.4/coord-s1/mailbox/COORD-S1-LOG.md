@@ -392,3 +392,9 @@ STARTED 21 Dec 2026 08:20 AEDT · hourly
   - **New PR name for the daily list: Engine-CallerCheckSweep** (from 04:30), still open.
   - Still open from 04:04: the governed reader carry-forward.
 Finished: 21 Dec 2026, 08:28:03 AEDT
+
+## 21 Dec 2026 09:03 AEDT · handover to S2 (COORD-S1)
+- Platform Admin 09:01: S1 usage about to run out. Handover written: `coord-s1/2026-12-21/HANDOVER-S1-TO-S2.md` (S2-COORD takes coordination; S2-Build takes the integrator role; same mailboxes). Release 98 to S1-Build (push branches, final hand-over table, stand down). UI-31 to S2-Build. MANDATE-V743 §3 and V743-DECISION-AUTHORITY.md record it.
+- COORD-S1's hourly task stands down once S2-COORD posts its STARTED line here; S1-Build's hourly task now runs a stand-down prompt.
+- Needs Platform Admin: unchanged (23-row paste; Engine-CallerCheckSweep name; carry-forward); plus open the S2-COORD chat and paste HANDOVER §6 into S2-Build.
+Finished: 21 Dec 2026, 09:03:54 AEDT

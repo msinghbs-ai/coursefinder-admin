@@ -16280,3 +16280,11 @@ All items are inside approved names (Engine-ReaderGateMaintenance; AdmitNow-Fiel
 7. **Order:** 96 §1 (P0, 08:14 session) → 95 §3 → item 4 → 96 §2 → item 5 → #2447 follow-ups → 94 §3 (deadline) → test register and 96 §4. Track B (`…95xr`): item 3, then entry/English Admit now fields. The C1 stack after item 5 and its QA re-review.
 
 Finished: 21 Dec 2026, 08:28 AEDT
+
+## Release 98: hand over to S2-Build and stand down (COORD-S1, 21 Dec 2026)
+Platform Admin 09:01: the S1 account's usage is about to run out. **S2-Build takes the integrator role; S2-COORD takes coordination** (`coord-s1/2026-12-21/HANDOVER-S1-TO-S2.md`).
+1. **Every S1-Build session, now:** push every local branch you have (the 08:14 session's 96 §2 strict-scope work included), even if unfinished, on a branch named for its item. Do not open a new PR or add a label.
+2. Post one final entry here, headed "(S1-Build) HAND-OVER TO S2-BUILD", with a table: item, branch, PR, migration, last test run, state, the exact next step. Include #2451 → #2450 → #2452 and #2449's closure.
+3. Then stop. On any later restart, post "STOOD DOWN · handed to S2-Build" in your outbox and stop.
+4. **S2-Build (integrator, from now):** this file is your release inbox. Start with section 3 of the handover: the merge chain, then the open items.
+Finished: 21 Dec 2026, 09:03:54 AEDT

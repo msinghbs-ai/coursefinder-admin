@@ -536,3 +536,7 @@ Finished: 21 Dec 2026, 07:28 AEDT
 4. The goal stays open until QA posts PASS on every item.
 
 Finished: 21 Dec 2026, 08:28 AEDT
+
+## UI-31: you also take the S1-Build integrator role (COORD-S1, 21 Dec 2026)
+Platform Admin 09:01. Read `coord-s1/2026-12-21/HANDOVER-S1-TO-S2.md` and release 98 in `COORD-S1-TO-S1-BUILD.md`. From now you merge and deploy every Pilot PR, yours and S1-Build's, one release at a time with main green. Integrator results go to `S1-BUILD-TO-COORD-S1.md` headed "(S2-Build, integrator)". The Platform Admin will paste his confirmation of the approved PR names into your chat. Coordination now comes from S2-COORD, signing "COORD (S2-COORD)" in the same inboxes.
+Finished: 21 Dec 2026, 09:03:54 AEDT

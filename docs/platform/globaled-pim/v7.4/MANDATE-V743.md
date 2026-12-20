@@ -25,6 +25,8 @@ Admit every value a university publishes, from its own stored pages, verified, a
 | **SS-Programme-Control** | Independent review and acceptance | Production changes |
 | **Platform Admin** | Only what section 4 lists | Answering questions this file already answers |
 
+**Handover (Platform Admin, 21 Dec 2026 09:01):** the S1 account's usage is exhausted. **S2-COORD** (new chat) holds the COORD-S1 role and **S2-Build** holds the S1-Build role (sole integrator and deployer) alongside its own. Same standing orders and mailboxes: `coord-s1/2026-12-21/HANDOVER-S1-TO-S2.md`.
+
 ## 4. Decisions
 - **COORD-S1 decides,** without asking the Platform Admin, everything this file and the design answer. It records each decision with the reference.
 - **Fixes inside an approved item** are covered by that approval.

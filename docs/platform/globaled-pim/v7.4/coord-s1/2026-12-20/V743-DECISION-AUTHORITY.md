@@ -28,3 +28,6 @@ Approved by name for the overnight work, recorded by COORD-S1:
 - UI-RunNowReceiptLinks (S2-Build builds, S1-Build integrates);
 - main-green-fix PRs.
 RULE 0 is unchanged: any other new Pilot PR name still needs the Platform Admin's approval in writing. Main stays green (s1285).
+
+## Handover to S2 (Platform Admin, 21 Dec 2026 09:01)
+S2-COORD applies this note as COORD-S1. The names approved on 20 Dec 22:55 apply to S2-Build as integrator once the Platform Admin pastes the confirmation in `coord-s1/2026-12-21/HANDOVER-S1-TO-S2.md` §6 into the S2-Build chat (an approval counts in the chat it is given in).
