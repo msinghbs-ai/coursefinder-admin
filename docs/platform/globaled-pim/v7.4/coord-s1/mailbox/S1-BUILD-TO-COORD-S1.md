@@ -20016,3 +20016,5 @@ NEXT: #2446 merged, deployed, read back; 95 §2(d)–(e) follow-up; 95 §3 (unch
 RESTART LINE: P0 | release 94 §2 | s2107 | #2446 | CI, live-dry-run and automerge labelled | shard re-run | confirm merged, deployed, read back · release 95 §2(d)–(e) | new | none | not started | none | s2103 run-id set fixture; s2105 exact address · release 95 §3 | new | none | not started | none | Admit now writes a differing signed value and supersedes duplicate slots · Track A | C1 stack | #2390–#2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436 | S2 fixes in | none | merge on green with 95 §4–5 · Track B | AdmitNow-Field-AcademicEntry with 94 §4 | new | not started | none | case route for entry and english
 LESSON: write a post's heading time from the clock, not by hand; the 06:36 post was headed 07:06
 Finished: 21 Dec 2026, 06:52:36 AEDT
+
+## STARTED 21 Dec 2026 07:14 AEDT · restart (07:14 scheduled run) · reading the mandates, releases and branch activity; then P0 release 94 §2 (#2446 s2107: confirm merged, deployed, read back), release 95 §2(d)–(e) and §3, Track A C1 stack on green, Track B AdmitNow-Field-AcademicEntry
