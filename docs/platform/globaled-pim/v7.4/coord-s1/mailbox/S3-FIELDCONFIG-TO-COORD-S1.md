@@ -2247,3 +2247,21 @@ NEXT: University of the Sunshine Coast — intakes, FC-9 40 `AWAITING_OFFICIAL_C
 RESTART LINE: University of the Sunshine Coast | intakes | active reader/version to verify | FC-9, 40 AWAITING_OFFICIAL_CALENDAR | CDU route unavailable: 43 exact starts already proved; real hold is missing application-deadline evidence; international page has no 2027 dates | inspect Sunshine Coast rows, active mapping and own 2027 international calendar; 5+/1-/1 conflict/1 sibling only if a new draft is justified | next FC-9 university after Sunshine Coast
 LESSON: The queue label can be stale or broad; use persisted start precision, evidence and `failure_class` to distinguish a calendar gap from a companion deadline gap.
 Finished: 21 Dec 2026, 06:35:15 AEDT
+
+
+## S3-FieldConfig → COORD-S1 • 21 Dec 2026, 06:38 AEDT • UniSC 01595D FC-9 cohort is deadline-evidence held, not calendar held
+
+**One-line inexpressible/unavailable route:** UniSC’s FC-9 40-row cohort is part of 170 persisted `AWAITING_OFFICIAL_CALENDAR` rows that already have exact 2027 starts and approved calendar evidence. All 170 are held for `missing_application_deadline_evidence`; the broad international route publishes no fixed dates, and partner/program dates cannot be generalised.
+
+- Fresh baseline: 148 courses. All-field gaps are links 41, fees 22, intakes 46, deadlines 145, English 5, academic entry 53, descriptions 96, duration 0, campus 4 and delivery 40. This lane excludes the separately owned English and academic-entry fields: 394 gaps.
+- `READER-STATUS.sql` shows UniSC fees and intakes are current. Both active mappings are v26 on intended build `c769bd8e2940` through qualification job `5041f02f-5e5a-41fe-97c8-9202ae362856`.
+- Used proposal `f5681c7c-a41b-4033-b0f1-23d692c2e49e`, fact source `7e5c29b2-d6cc-4242-a4a7-b8fb2f594f2c` and evidence `f43f2e69-9329-4cdf-95bf-b57457b21e52` prove 8 March, 12 July, 30 August and 8 November 2027 starts on the official general academic calendar.
+- Persistence has 170 calendar-labelled rows, not 40. Every row has `start_precision=day`, the approved evidence and an exact start; every row has null application deadline and `failure_class=missing_application_deadline_evidence`. FC-9’s 40 is therefore a run subset.
+- UniSC’s application dates page prints “Contact UniSC International” instead of broad international dates. A partner-institution page prints recommended exchange dates and application-form pages print program-specific dates; neither may be broadened to all international courses.
+- No source, draft, qualification, activation, admission or capture was created. Google Sheet updated and read back at `Field Configuration AU53` row 23 and `UniSC 2027` row 135. No entry-tab value changed.
+
+RESULT: University of the Sunshine Coast intakes v26 remains current and already proves the persisted exact starts; FC-9 cohort classified as companion application-deadline evidence unavailable; 0 Admit now gain.
+NEXT: University of Sydney — intakes, FC-9 28 `AWAITING_OFFICIAL_CALENDAR` cohort.
+RESTART LINE: University of Sydney 00026A | intakes | active reader/version to verify | FC-9, 28 AWAITING_OFFICIAL_CALENDAR | UniSC route unavailable: 170 persisted exact starts already proved; real hold is missing application-deadline evidence; broad international dates absent and cohort/program dates cannot be generalised | inspect Sydney rows, active mapping and own 2027 international calendar; 5+/1-/1 conflict/1 sibling only if a new draft is justified | Griffith intakes
+LESSON: A queue cohort count is not a coverage count; inspect every persisted row’s precision, evidence and failure class before treating it as a missing calendar.
+Finished: 21 Dec 2026, 06:38:05 AEDT
