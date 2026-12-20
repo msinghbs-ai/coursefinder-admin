@@ -71,3 +71,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - A clean historical job is useful evidence but is not a substitute for a current digest-bound case cohort. Always check the case row's module digest before handing a draft to COORD-S1 for independent qualification.
 
 - 21 Dec 2026, 03:52:28 AEDT · Melbourne · fees · A draft-aware D74 proof must be checked on a conflict page that prints both first-year and total course fees. Job `1cf4bae3-c4c3-4c45-b130-6747440e4c90` selected A$64,640 first year for 121351D and did not select A$135,744 total; all eight exact cases matched. Bind cases to the module digest after the binding release, assert every proof flag, and keep qualification independent.
+
+- 21 Dec 2026, 03:56:57 AEDT · UTS · fees · Exact extraction is not a qualifying fee proof when `basis_proved=false`. Jobs `dd20826b-3021-4050-8330-cd72cbc30d9b` and `d910e81b-e5fe-4411-acaf-040339d06a9f` matched all eight v32 cases, but the provider-scoped draft first-year rule did not prove basis on either fresh or reused pages. Keep the fee module off and report the unavailable configuration route.
