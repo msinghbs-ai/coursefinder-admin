@@ -836,3 +836,6 @@ Continue eligible cohort, not whole-scope archives/identity conflicts.
   - #439548 120792J: https://handbook.jcu.edu.au/course/2027/113510 → https://www.jcu.edu.au/courses/bachelor-of-human-services?international; aae4574d-de6d-4a4c-bee6-eb251d1362d2; canonical=true, Website=true, Zoho=true
   - #439549 118036H: NULL → https://www.jcu.edu.au/courses/graduate-certificate-of-business-administration?international; f56fd5a3-b109-4bb5-9e37-ddc2fe3c0ea2; canonical=true, Website=true, Zoho=true
   - #439550 121157F: NULL → https://www.jcu.edu.au/courses/master-of-business-administration?international; 6213a1aa-3edc-4113-a100-1aae72072b48; canonical=true, Website=true, Zoho=true
+
+- **Federation University Australia links 1c26daa2-1506-4673-9edb-b87ac5d816d1 settled 2026-12-20T23:34:00.297282+00:00**: 0 filled / 1 replaced / 0 unchanged / {} held / 0 failed; 1 examined, 1 receipts. current signed exact PhD CRICOS points to dep0 own page, not dbd0; no fills with matching identity. Before FIELD-PICTURE 1=84, 2=34, 4=15, 5=38 → after 1=84, 2=34, 4=15, 5=38. All receipts and consumer readbacks match; no wrong writes.
+  - #439552 119402E: https://www.federation.edu.au/courses/dbd0-doctor-of-philosophy/ → https://www.federation.edu.au/courses/dep0-doctor-of-philosophy/; 486cc722-45f9-4529-800d-f0517291cb6c; canonical=true, Website=true, Zoho=true
