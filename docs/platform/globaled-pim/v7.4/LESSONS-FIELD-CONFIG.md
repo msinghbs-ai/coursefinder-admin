@@ -139,3 +139,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 06:52:13 AEDT · EN-14 UNE: A course's “Standard English Language Requirements” heading alone supplies neither scores nor exact annex eligibility. For paralegal Law ambiguity and shared non-award pages, bind exact registration and central exception before testing; do not promote a qualified mapping as an active English pointer.
 
 - 21 Dec 2026, 06:53:36 AEDT · EN-15 QUT: A replacement award's full IELTS table (6.5/6 each) is not evidence for a retired Data Analytics CRICOS; General English marketing ('below 5.0') also is not a minimum.
+
+- 21 Dec 2026, 06:54:39 AEDT · EN-16 La Trobe: Exact diploma handbook registration can establish identity, not IELTS where no numeric group is printed; graduate research minimum is not diploma policy.
