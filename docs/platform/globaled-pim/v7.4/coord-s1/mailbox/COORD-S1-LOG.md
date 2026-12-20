@@ -458,3 +458,5 @@ STARTED 21 Dec 2026 09:33 AEDT · S2-COORD first start · taking over COORD-S1
   - Still open from 04:04: the governed reader carry-forward (`select security.mapping_qualification_carry_forward_v1(60);`).
   - When convenient: delete the S1 account's "COORD-S1 hourly coordination" and "S1-Build hourly restart" scheduled tasks (both stood down).
 Signed: COORD (S2-COORD)
+Records PR #4160 merged and read back on main (release 100, UA-16, EN-7, FC-17, QA-14 and this entry: every line present on main).
+Finished: 21 Dec 2026, 09:44:17 AEDT
