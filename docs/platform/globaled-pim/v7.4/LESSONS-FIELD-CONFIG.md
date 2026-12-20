@@ -60,3 +60,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026, 01:28:31 AEDT · Swinburne · intakes · Intake case qualification must assert the exact array row count and one-to-one matching for every expected date. Job `ad8314a9-220e-4891-8c76-a65b4aec5e76` retained the v27 draft settings while reusing stored reads: all seven non-empty cases had two separately proved rows, and the negative stayed empty. A conflict control should assert what the page actually prints, while keeping the course binding held for independent review.
+
+- 21 Dec 2026, 02:37:06 AEDT · UTS · intakes · Two stored copies can return the same intake rows while only one proves the international audience. Job `849890a3-42a6-4256-874b-7f5e1e7e519b` matched all eight typed v32 cases on build `c769bd8e2940`; every selected positive had `international_view=true`, while the negative remained empty. Use only audience-proved pages as positive qualification cases, assert exact row count and values, and keep shared-code/title bindings as explicit conflict controls.
