@@ -995,3 +995,50 @@ This is a shell-wide gap, not an on-demand one. I propose to carry it in the UI-
 **Lesson.** The project's `@playwright/test` (1.66.1) expects Chromium revision 1260; the image has 1243. Point `PLAYWRIGHT_BROWSERS_PATH` at a scratch folder with links `chromium-1260`, `chromium_headless_shell-1260` and `ffmpeg-1013` to the preinstalled ones. Never run `playwright install`.
 
 Finished: 21 Dec 2026, 00:02 AEDT
+
+## 21 Dec 2026, 00:15 AEDT: C1 labelled value opened as #2422; #2415 green on 87d6b707
+
+### [Pilot #2422](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2422) "Untether-Core C1: labelled value" (C1 item 2 of 5 still to build)
+Stacked on #2419. Head `eb275aaf`.
+
+**The page:**
+- `labelled_value` v1 (fields fees, intakes, all) reads one stored HTML or markdown page as **text-prep-v3** reads it.
+- The text is identical to `prepareText` (asserted on every corpus page), with each character's stored offsets and a row's cell boundaries kept.
+
+**LV1 to LV4:**
+- **LV1:** "label: value", a label cell and its value cell, a label line and its value line, and a definition list give the same typed value. A value line with its own label is never taken.
+- **LV2:** every matching label gives its own value.
+- **LV3:**
+  - amounts are read only through `fees.amount_forms` and checked back with today's `amountFormsRx`;
+  - currency comes only from `fees.currency_patterns`, else null; two names give null with a conflict flag;
+  - basis wording is returned as printed.
+- **LV4:** durations keep the printed number and unit (unit named only by `all.duration_unit_words`). Delivery modes come only through `all.delivery_mode_words`, with exclusions applied.
+
+**Patterns.** The live label, basis and currency rows are PostgreSQL patterns (`\m`, `[[:space:]]`). The operation reads them with `d74-proof.ts` `pgRegex` through one import file, `op-pg-regex.ts`, as UI-20 option A did for `page-text.ts`. The image already copies `d74-proof.ts`. An untranslatable pattern is refused.
+
+**Keys.** All ten keys are live registered keys (read-only check, 21 Dec). **No key for S1-Build to register.**
+
+**Baseline:**
+- The pinned runner compares, on the same bytes, `prepareText`, `durationChecks`, `deliveryChecks` and `feeAmount`. On the corpus, 18 of 18 cases are equal.
+- The label keys have no value reader today: `mapping_autobuild_mine_v1` mines patterns from them. Their values are checked by spans and amounts and counted in the ledger row.
+
+**Tests:**
+- The spec has 14 tests.
+- All C1 specs plus s120, s42, s32, s2075, s2073, s1593, s810 and s553: 209 passed.
+- The Dockerfile-reading specs: 73 passed.
+
+**For S1-Build.** Run `node cloudflare/reader-burst/test/c1/pinned-labelled-compare.mjs cases.json` with `C1_LABELLED_CASESET`:
+- each case is `{evidence_id, text, content_type, keys, field?}`;
+- exit 1 means a failed row; exit 2 means NOT_RUN.
+
+**Design note for C3, no action needed.** A printed number that fits an amount form (a year, for example) is returned as a candidate with no currency. LV2 leaves the choice to the validator.
+
+### #2415
+- Head `87d6b707`: 14 checks green (3 skipped).
+- Ready for S1-Build with the QA-1 22:11 and 23:05 corrections.
+
+### Lesson
+- Today's text preparation keeps a line break printed in an HTML page's source as a line break, outside table rows.
+- An offset-keeping reading has to copy that rule, and the other rules of `prepareText`, exactly. The parity assertion against `prepareText` on every corpus page is what keeps the two from drifting.
+
+Finished: 21 Dec 2026, 00:15 AEDT
