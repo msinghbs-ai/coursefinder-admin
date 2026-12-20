@@ -63,6 +63,9 @@ Reject v37 and v38. Domestic 58272177 falsely passed intake audience. Calendar c
 - BLOCKER · Curtin University · intakes · 222 gaps · layer4 · 58272177 and calendar cf76e279 · COORD · protected intake pause explicitly released
 - Next step · Independently review v39, use 19 Dec international copies for the ten fees only. Preserve intake pause. Reconcile the nine existing fee bases separately. Reconcile remaining board gaps and the four supporting fields before closure.
 
+### FieldConfig read-back · 21 Dec 2026 10:40 AEDT
+COORD activated v40 for fees and intakes. Both module pointers verified. Stored mapping equals the tested v39 exactly. This supersedes the qualification request above. Live gaps remain fees 106 and intakes 222. No admission gain attributed. Next step · Reconcile S3-UniAdmit whole-university receipts and both consumer checks. The ten first-year fees remain missing. Preserve the intake pause.
+
 ## Switch-on log (COORD)
 | Time | Version | Modules | Qualification | Retired |
 |---|---|---|---|---|
