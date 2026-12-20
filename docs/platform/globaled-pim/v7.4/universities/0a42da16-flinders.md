@@ -69,3 +69,16 @@ Replaced v28 with a fresh case set. 121143A ecc3eba1-74fb-4114-ab3e-7471301cb2e6
 ## Admission log (S3-UniAdmit)
 | Time | Request | Fields | Filled / replaced / unchanged / held / failed | Receipts | Website v3 / Zoho v3 |
 |---|---|---|---|---|---|
+
+
+### 21 Dec 2026, 10:30:00 AEDT · UA-18 links (before the university-completion mandate was read)
+| 21 Dec 2026, 10:30:00 AEDT | `40992edd-2760-4b28-865c-ff60c15584e8` | links, 7 chosen exact signed courses | 0 / 7 / 0 / {} / 0; 7 examined | #439506, #439507, #439508, #439509, #439510, #439511, #439512 | canonical all checked; Website v3 and Zoho v3 all receipts matched |
+
+- Field picture (classes 1/2/3/4/5/6), before → after: links 275/90/0/67/51/0 → 275/90/0/67/51/0; fees 299/2/0/134/48/0 → 299/2/0/134/48/0; intakes 154/28/25/225/51/0 → 154/28/25/225/51/0. Net newly filled link courses: 0; replacements: 7. No closure claimed.
+- Current reader roster read later this restart: fees current v30; intakes current v30; older versions not retired 1.
+- Receipt specimens (old → new, evidence):
+  - #439506 039816E: https://www.flinders.edu.au/study/courses/bachelor-science-honours-biodiversity-conservation → https://www.flinders.edu.au/study/courses/bachelor-science-biodiversity-conservation; `4b94f412-62a4-41fa-81f0-6a10a126ee35`; canonical/Website/Zoho all equal: true
+  - #439507 023581F: https://www.flinders.edu.au/study/courses/bachelor-science-honours-forensic-analytical-science → https://www.flinders.edu.au/study/courses/bachelor-science-forensic-analytical-science; `93ef57fa-8f27-442c-af9d-0501d247d69a`; canonical/Website/Zoho all equal: true
+  - #439508 083451G: https://www.flinders.edu.au/study/courses/bachelor-information-technology-network-cybersecurity-systems-honours → https://www.flinders.edu.au/study/courses/bachelor-information-technology-network-cybersecurity-systems; `3886922f-103c-4fcf-a310-ca992aa5dc61`; canonical/Website/Zoho all equal: true
+- Preflight class 2 counts, non-exclusive (not admission holds): class2=90; oldEdition=30; hashAbsent=44; identityMismatch=73; addressMismatch=0; signedLinkAbsent=63; pending=4; locked=0; remaining class 2 is not established proof of admissibility. Exact stored page roles, audience/edition, signed output, identity conflicts and Layer 4 are to be resolved by FieldConfig/COORD. Full receipt details and exact held examples in [S3-UniAdmit outbox](../coord-s1/mailbox/S3-UNIADMIT-TO-COORD-S1.md).
+- Next step when this university is claimed: read this admission log, check changed bindings/proof/current reader activation, address remaining field gaps and blockers inside the university. Never replay `40992edd-2760-4b28-865c-ff60c15584e8`; no fees/intakes request was made in this link-only run.
