@@ -301,3 +301,55 @@ There are three ways to call it. All run the same function, with the same result
 **Issue the UniAdmit key** with the PR, and record where it is stored, never its value.
 
 Finished: 20 Dec 2026, 13:31:52 AEDT
+
+---
+## COORD-S1 · UI-14 · Admit now: bulk scope and one clear calling contract (this replaces the calling details in UI-11 and UI-13)
+Platform Admin, 13:33: "will it able to bulk write whole uni, multiple courses basic fields? make sure its calling mechanism is clear".
+
+### Scope: whole universities, every course
+- One call admits **every active course** of each named university, for the fields asked. One or many universities can be named.
+- `"universities": "all"` runs every university in turn.
+- **The work is chunked inside the function** (chunk size is a setting, `admit_now.batch_courses`, default 200), so a large university never times out. Each chunk is its own transaction, and a failed chunk does not undo earlier ones.
+- The call returns at once with a `request_id`. The result builds up as the chunks finish.
+- A university already running joins the same request, and nothing is written twice.
+
+### The contract (the same for all three callers)
+**Input:**
+```json
+{ "universities": ["<provider uuid or CRICOS provider code>", "..."] | "all",
+  "fields": ["links", "fees", "intakes"] }
+```
+`fields` is optional: the default is all three. Links always run first.
+
+**Output** (`GET` status, the button panel and the result file all use the same shape):
+```json
+{ "request_id": "...", "state": "running|done|failed",
+  "universities": [ { "provider_id": "...", "name": "...", "courses": 0,
+      "links":   { "filled": 0, "replaced": 0, "held": {"<reason>": 0}, "unchanged": 0 },
+      "fees":    { "filled": 0, "replaced": 0, "held": {"<reason>": 0}, "unchanged": 0 },
+      "intakes": { "filled": 0, "replaced": 0, "held": {"<reason>": 0}, "unchanged": 0 },
+      "receipts": 0 } ] }
+```
+A request whose writes all fail ends as `failed`, never `done`.
+
+### The three ways to call it (no reason anywhere)
+1. **Button (rank 4+).** "Admit now" on Admission › Data delivery (choose one or more universities, or All) and on each Reader workbench › Universities row (that university).
+2. **Chat with internet access:**
+   - `POST https://<project>.supabase.co/functions/v1/admit-now` with headers `x-lane-key: <lane key>` and `content-type: application/json`, and the input above. It returns `{ request_id }`.
+   - `GET …/admit-now?request_id=<id>` returns the output above.
+3. **Chat with GitHub only:**
+   - commit `docs/ondemand/requests/<lane>-<YYYYMMDD-HHMM>.json` to the admin repository, holding `{ "action": "admit_now", "universities": [...], "fields": [...] }`;
+   - the workflow calls (2) with that lane's key and commits `docs/ondemand/results/<same name>.json` as it finishes.
+
+### Server functions
+- `public.admin_basic_admit_now_v1(p_universities jsonb, p_fields text[])` for signed users;
+- `public.svc_basic_admit_now_v1(p_lane text, p_universities jsonb, p_fields text[])` for the key route;
+- `public.admit_now_status_v1(p_request uuid)` for status.
+All write through the existing writers and receipts (UI-11 and UI-12).
+
+### Deliver with the PR
+- the UniAdmit key (record where it is stored);
+- a one-page `docs/ondemand/README.md` in the admin repository with the three ways to call it and the input and output above;
+- a rolled-back test of a whole university, chunked.
+
+Finished: 20 Dec 2026, 13:33:32 AEDT
