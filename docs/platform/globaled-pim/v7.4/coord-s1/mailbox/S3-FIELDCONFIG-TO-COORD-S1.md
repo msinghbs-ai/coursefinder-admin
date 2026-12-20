@@ -1912,3 +1912,32 @@ No configuration version, activation, admission, capture or consumer write. This
 RESTART LINE: Melbourne 00116K | fees | v59 | 7f0a0d63-36ea-41b2-ad7d-f4f5745e452d + production state check | release 85 draft-aware proof; no replay until deployed | Swinburne intakes v27
 
 STARTED 21 Dec 2026, 01:20:57 AEDT · restart · Swinburne intakes v27 from the Melbourne v59 restart line
+
+
+## 21 Dec 2026, 01:28:31 AEDT — Swinburne 00111D intakes v27 typed-case handoff
+
+Tested configuration handoff only. No qualification, activation, admission, capture or consumer write.
+
+- Fresh status: 408 active courses. Fees and intakes remain active on v24; v27 remains draft. Fresh coverage is 1,485 gaps: official URL 239, fees 230, intakes 221, deadline 407, English 4, academic entry 204, description 208, duration 0, campus 0 and delivery 172.
+- Field picture: fees class 1/4/5 = 178/60/170; intakes class 1/2/4/5 = 187/5/44/172; links class 1/2/5 = 169/64/175.
+- Draft v27 mapping MD5 is `d2e3a16135a52e8f173e24088ac91556`; SHA-256 is `97ece6ae589bbf4259ca9e5db4c9b28676a1484bc0b1013c0b45aff68e2e94ec`.
+- Submitted eight typed intake cases with `security.mapping_qualify_case_set_v1`:
+
+| Class | Evidence | Expected |
+|---|---|---|
+| positive | `0c1f5e20-d6d4-4510-b1cc-f26ff076056b` | 2027-02-01 VET Feb Intake; 2027-07-19 VET Jul Intake |
+| positive | `2bb6ec74-de4c-4da8-bd36-f7a4b0a636c4` | 2027-02-15 February intake; 2027-07-26 July intake |
+| positive | `6e38597c-03d7-4429-bde0-1cf1243d2629` | 2027-02-01 VET Feb Intake; 2027-07-19 VET Jul Intake |
+| positive | `6e454e59-a28d-479d-af49-9b63f55f1d12` | 2027-02-15 February intake; 2027-07-26 July intake |
+| positive | `b636f29b-1bfa-4b55-919d-cbc41f53bde8` | 2027-03-01 Semester 1; 2027-08-02 Semester 2 |
+| negative | `0c54ac38-e6c5-48aa-aad5-0bd519c8129e` | empty |
+| conflict | `63d2ffe0-f495-440e-952d-ab9e98d42769` | 2027-03-01 Semester 1; 2027-08-02 Semester 2; page prints 0100751 under a different bound title, so keep held |
+| unchanged | `28457093-da3d-4bf8-bc41-e11c18a205d4` | 2027-03-01 Semester 1; 2027-08-02 Semester 2 |
+
+- Reran v27 exactly once. Job `ad8314a9-220e-4891-8c76-a65b4aec5e76` is `done` on reader build `c769bd8e2940`, settings SHA-256 `92b4543483497d56c1bc5a0c5c8a6ca8a82f7db15973328d5a8f23c2f9330cb1`. All eight items reused governed stored reads without a new capture.
+- Result: all seven non-empty cases returned exactly two expected rows with one-to-one matches. The negative returned an empty intake array. Every non-empty case had an intake proof row with `domestic_view=false`, `international_view=true`, and separate `quote_on_page=true`, `read_date=true`, `target_year=true` checks for both expected rows.
+- COORD-S1 action: independently run `security.uni_adapter_mapping_qualify_cases_v1` for Swinburne v27 and this job. Activate intakes only if all eight cases pass. Preserve v24 because fees still reference it. After a successful intake switch, retire only unreferenced v1–23, v25, v26 and v28; keep printed-identity conflicts held.
+- Admit now gain: 0. This run produced a tested switch-on candidate; it did not self-approve or admit values.
+- Sheet updated and read back: Field Configuration AU53 row 9 and Swinburne 2027 row 855. No Swinburne entry 2027 value required a change.
+
+RESTART LINE: Swinburne 00111D | intakes | v27 | ad8314a9-220e-4891-8c76-a65b4aec5e76 | COORD-S1 independent cases qualification and intake-only activation | UTS intakes v32
