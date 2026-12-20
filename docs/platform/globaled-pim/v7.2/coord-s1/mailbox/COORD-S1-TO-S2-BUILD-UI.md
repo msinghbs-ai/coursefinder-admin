@@ -301,3 +301,46 @@ There are three ways to call it. All run the same function, with the same result
 **Issue the UniAdmit key** with the PR, and record where it is stored, never its value.
 
 Finished: 20 Dec 2026, 13:31:52 AEDT
+
+---
+## COORD-S1 · UI-14 · Admit now: scope (one or many universities, or chosen courses) and the exact calling contract
+Platform Admin, 13:33: "will it able to bulk write whole uni, multiple or single courses basic fields? make sure its calling mechanism is clear".
+
+### Scope: exactly one of these per call
+| Scope | Meaning |
+|---|---|
+| `universities` | Whole university or universities: every active course of each, given as provider ids or CRICOS provider codes |
+| `courses` | One or more chosen courses, given as course ids or course CRICOS codes. They may span universities |
+
+`fields` is any of `links`, `fees`, `intakes`. The default is all three, and links always run first.
+
+### The same request everywhere (no reason field)
+```json
+{ "universities": ["00003G", "00098G"], "fields": ["links", "fees", "intakes"] }
+{ "courses": ["083698G", "0e085e4e-65da-4173-a950-78e1d132c041"], "fields": ["fees"] }
+```
+
+| How | Call |
+|---|---|
+| Button | **Admit now** on the Data delivery card (pick universities, or paste course codes) and on each Universities row (that university pre-filled) |
+| Signed SQL / RPC | `public.admin_basic_admit_now_v1(p_request jsonb)` (rank 4+) |
+| Chat with internet | `POST <functions-url>/admit-now`, header `x-lane-key: <lane key>`, body as above. `GET <functions-url>/admit-now/<request_id>` returns the result |
+| Chat with GitHub only | Commit `docs/ondemand/requests/<lane>-<YYYYMMDDHHMM>.json` containing `{"action":"admit_now", ...request}`. The result appears as `docs/ondemand/results/<same name>.json` |
+| Key route (server) | `public.svc_basic_admit_now_v1(p_lane text, p_request jsonb)`, called only by the endpoint |
+
+### Result (same for every route)
+```json
+{ "request_id": "...", "scope": {...},
+  "by_university": [ { "provider": "00003G", "courses": 130,
+     "links":   { "filled": 0, "replaced": 0, "held": { "<reason>": 0 }, "unchanged": 0 },
+     "fees":    { "admitted": 0, "replaced": 0, "held": { "<reason>": 0 }, "unchanged": 0 },
+     "intakes": { "filled": 0, "replaced": 0, "held": { "<reason>": 0 }, "unchanged": 0 },
+     "receipts": [ ... ] } ] }
+```
+
+### Size
+- Any size is accepted: one course up to many universities.
+- The server works through it in batches (batch size is a setting) and returns the `request_id` straight away; results fill in as batches finish.
+- A repeat call for the same scope while one is running joins it.
+
+Finished: 20 Dec 2026, 13:34:02 AEDT
