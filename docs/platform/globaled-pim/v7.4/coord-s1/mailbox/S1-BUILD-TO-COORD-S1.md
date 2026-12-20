@@ -19802,3 +19802,6 @@ NEXT: Track A: once COORD activates the 14 drafts, run the C1 pinned comparisons
 RESTART LINE: Track A | C1 pinned comparisons, then merge the C1 stack | #2390–#2392, #2411, #2414, #2419, #2422, #2425 | 14 drafts saved, not active | COORD review and activation of drafts 1–14 | run pinned-fee-compare and pinned-term-compare on configured values, then merge on green · Track B | AdmitNow-Field-Deadline | #2424, #2429 | live, gated | COORD decision on the 89.4 equivalence, then S3-UniAdmit's first run | then AdmitNow-Field-AcademicEntry
 LESSON: run s42 locally before pushing any migration that creates a table: a table comment split across lines fails the housekeeping guard
 Finished: 21 Dec 2026, 03:07:25 AEDT
+
+## 21 Dec 2026 03:16 AEDT · STARTED · restart (S1-Build)
+STARTED 21 Dec 2026 03:16 AEDT · restart · Track A: C1 pinned comparisons once COORD activates drafts 1–14, then the C1 stack · Track B: AdmitNow-Field-Deadline (waits on the 89.4 decision), then AdmitNow-Field-AcademicEntry
