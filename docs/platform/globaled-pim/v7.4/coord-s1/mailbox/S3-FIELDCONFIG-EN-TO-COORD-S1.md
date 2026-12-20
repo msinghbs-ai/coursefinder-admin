@@ -636,3 +636,5 @@ NEXT: VU Sydney/Brisbane | English when AE lane free, then COORD EN-7 release99 
 RESTART LINE: UQ College | English | no new mapping version; SCU C6 draft 21 pending review; Tasmania v19 saved proof-ready and Swinburne v29 schema hold per preceding concurrent run | SCU source job 58485add-35da-47d9-89ff-2acc3325c7e4; UQ College 56ae3d1b-e420-44c8-8acd-a0a0d2a5d23d proof flags false | COORD C6 review + release100 §4; EN-7 release99 §4 live + QA PASS; Deakin/Monash/Swinburne shared page_view rebase | VU Sydney/Brisbane (4 gaps) only when other lane free, then changed-evidence/reader fixes and ordered case sets; no repeat gap sweep.
 LESSON: Exclude explicit progression wording at provider scope through C6 rather than treating a future degree's IELTS as own admission; require raw/proof parity and all evidence flags and do not duplicate parallel lane jobs.
 Finished: 21 Dec 2026, 09:58:05 AEDT
+
+STARTED 21 Dec 2026, 10:48:08 AEDT · restart · English-only: check current COORD release gates and latest lane cursor, continue remaining university proof/qualification work.
