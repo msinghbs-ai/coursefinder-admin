@@ -2402,3 +2402,6 @@ NEXT: Flinders University 00114A fees v27 — replace shared-code must-be-empty 
 RESTART LINE: Flinders University 00114A | fees | draft v27, digest df84b59dc47353140c40d6d4f638a829 | 7/8 qualification; shared-code negative 998c9d11 is out of scope | find an existing job result bound to exactly one active course that must yield empty; set it through mapping_qualify_case_set_v1 and read back digest | then UTS v32 intake case f602f072, ACU 074608M exact signed address, Monash/Torrens/UQ no-intake-row cohorts.
 LESSON: The visible queue label is not the field gap; use start precision, evidence and retained catalogue rows together. Qualification cases must declare the same typed period and year as the mapping output.
 Finished: 21 Dec 2026, 07:52 AEDT
+
+
+STARTED 21 Dec 2026, 08:24:51 AEDT · restart · Flinders University fees v27 qualification case repair
