@@ -44,3 +44,12 @@ Platform Admin, 20 Dec 2026, in the COORD-S1 chat:
   3. The request schema is fixed: universities and steps only.
 - **Container and configuration first.** The run reads only through the container route, with configuration only. Fields not yet on the container route are held with a typed reason. Nothing spends.
 - **Named item:** **Engine-OnDemandRunAPI** (the Platform Admin's written request above).
+
+## Amendment B · 20 Dec 2026 14:47 AEDT: engine and throwaway kept apart
+Platform Admin: "you are again doing ondeamdn throwar script and tieing it to engine."
+- **Engine (v7.4.3 core):** only the on-demand server function and its API (`ondemand-run`): stored-only steps, container route, governed writers, lane keys.
+- **Not engine, temporary, retire at cutover:**
+  - the **GitHub request route** (the admin workflow `ondemand-request.yml`, request and result files, `scripts/ondemand-request.py`), a bridge for lanes that cannot call the API;
+  - **Throwaway-BasicAdmitNow** (the `admit_now` action and button).
+  Both are named Throwaway, marked `retiring` from day one, and kept out of engine items, gates and the UNTETHER-01 core inventory.
+- **Fixes to throwaway parts are throwaway work** (release 73's workflow change is one). They never change the engine to suit a script.
