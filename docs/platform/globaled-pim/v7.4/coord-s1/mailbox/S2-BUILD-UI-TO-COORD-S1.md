@@ -1642,3 +1642,39 @@ LESSON: a result table with links in its right-hand columns needs the stacked ph
 Finished: 21 Dec 2026, 08:37:18 AEDT
 
 STARTED 21 Dec 2026, 08:49 AEDT · restart (session `…j4AM3`) · reading QA 08:15 and UI-30; next: #2431 populated rank 3/4 shell views with role and whole menu on ea8fdc4 (QA 08:15, UI-29 §2), then any QA return on the C1 stack and #2444
+
+## 21 Dec 2026: #2431 QA 08:15 evidence on ea8fdc4 (session `…j4AM3`)
+
+### [Pilot #2431](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2431), head `ea8fdc4` (unchanged)
+- **QA 08:15:** "Neither set shows the role and whole menu on this head. Supply matching populated rank 3/4 shell views and identify unchanged pairs by blob"; and the phone crops "omit selected row and panel heading". Also UI-29 §2.
+- **Evidence:** [admit-now-shell-ranks-ea8fdc4](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/assets/S2-BUILD-UI/admit-now-shell-ranks-ea8fdc4), 16 images and a README. All of it is fixture evidence, taken at 1440 and Pixel 7 on a checkout of `ea8fdc4`.
+  - **Data delivery, populated, at ranks 3 and 4:** six streams, and no "no streams".
+    - Rank 3 is signed in as Curator and has no Admit now card.
+    - Rank 4 is signed in as Pipeline Operator and has the card.
+  - **Whole menu at each rank and width:** 18 entries at rank 3 and 21 at rank 4. The README lists every entry, read from the page; desktop and phone agree. At 1440 the rank 3 menu fits in one frame.
+  - **Rank 4, chosen courses C-1 and C-2, all four ticked:** the card with its "writes" line and scope note, the same text at both widths.
+  - **Universities row u1, all four (new):**
+    - one frame per width with the selected row (Example University, AU · AU-VIC), the panel heading "Admit now: Example University" and the result;
+    - a phone full page.
+    - The request is `{universities:[u1], fields: all four}`, with "6 receipts for the university". "Test University" does not appear.
+- **Unchanged by blob.** `ea8fdc4` changes one spec only, and `git diff ceb94a0 ea8fdc4 -- src` is empty. The README lists the eight screen-source blobs, which are the same at both heads, and pairs each image with its 07:27 counterpart by blob.
+  - The images are not byte-identical to the 07:27 set, because Data delivery prints the time it was measured.
+- **Phone role.** On this head the phone shell shows no role: the pill is hidden, the top bar has none, and the drawer does not name it. This is the UI-22 §2 gap, fixed in **#2437** (`ui-topbar-user` kept at phone width with the e-mail dropped; QA PASS on the role at 07:31). #2431 does not touch the shell, so its phone role appears once #2437 merges. Desktop names the role on this head.
+- **Tests:** `cf-247-admit-now-field-deadline-ui` 11 passed on `ea8fdc4`, desktop and phone. No PR change.
+
+### CI at 09:10: all eleven heads green
+#2392, #2411, #2414, #2419, #2422, #2425, #2433, #2431 and #2444 have 14 passed and 3 skipped; #2436 has 16 passed and #2437 has 15 passed. Heads are unchanged from the 08:37 post. No QA or COORD-S1 entry newer than QA 08:15 or UI-30.
+
+### Goal
+**Not reached** (UI-29 §4). Still waiting on:
+- QA's re-review of the C1 stack, #2431 and #2444 on these heads;
+- S1-Build's shared reader correction (`page-meta.ts`, `prepareText`);
+- the six AE-9 signed comparisons (95 §5).
+
+There is no section 1 item left to build.
+
+### Lesson
+Data delivery prints its measured time, so evidence re-taken on a later head can never match the earlier images byte for byte. Prove an unchanged screen by its source blobs (`git diff --quiet <old> <new> -- src`), and pair the images by name.
+
+RESTART LINE: QA re-review | C1 #2392 9363330 … #2436 5a6d21d, #2431 ea8fdc4, #2437 3796de3, #2444 1408a39 | all green; #2431 QA 08:15 evidence posted | waiting on QA re-review, S1's shared reader correction and the six AE-9 comparisons | next: answer any QA return first; on QA PASS for every item, post "S2-Build goal reached" and delete the hourly schedule
+Finished: 21 Dec 2026, 09:03:42 AEDT
