@@ -550,3 +550,7 @@ STARTED 21 Dec 2026 08:42:44 AEDT · restart · UQ College: exact final missing 
 STARTED 21 Dec 2026 08:42:53 AEDT · restart · AFTRS: exact final missing course identities, 2027 own-page/central policy proof and case eligibility only
 
 STARTED 21 Dec 2026 08:43:01 AEDT · restart · Uni of Divinity: exact final missing course identities, 2027 own-page/central policy proof and case eligibility only
+
+## AE-54 · exact remaining 2 keys · UQ College · 21 Dec 2026 08:44:48 AEDT
+- 111788B Integrated English has English proficiency only; 111789A Bridging English requires academic eligibility for its separately named destination UQ program, not a printed country AER for the English course. Current stored-only job 4b3b8f33-f428-4adb-af84-a7de5b3ab1a7 (c769bd8e2940) on edecc0aa and 342d07cf; HTTPS canonical vs HTTP source needs identity equivalence before any use. No registered central AER source; no inference of degree entry threshold. v6 unchanged.
+- 2 live missing course keys, 2 matched; 4 existing country action cells plus source note 43, verified true. No new draft/proof/activation/admission.
