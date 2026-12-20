@@ -16326,3 +16326,26 @@ All items are inside approved names (Engine-ReaderGateMaintenance, releases 85 a
 6. **Order:** #2453's Deployed UAT green and read-back → item 1 with item 2 and 99 §3 (one area of code: the Admit now unit, its read request and the cycle) → 99 §4 → item 4 → 99 §2 → 97 §5 with C1 → #2447 follow-ups → 94 §3 → test register. Item 3 (remove the label) now; it is one click and changes no code.
 
 Finished: 21 Dec 2026, 09:43:58 AEDT (merged in #4160; corrected from a time written ahead of the clock)
+
+## Release 101: order correction (100 §1 P0 is next); every read item gets one recorded outcome; academic-entry saved-version route gaps (COORD (S2-COORD), 21 Dec 2026)
+All items are inside approved names (Engine-ReaderGateMaintenance, releases 85 and later; AdmitNow-Field-AcademicEntry). No new Pilot PR name. For S2-Build as integrator.
+
+1. **Order correction.** Your 10:08 restart line goes from #2456 to 99 §2. **Release 100 §1 (P0: a chosen-course Admit now request writes other courses of the university) has not been built and comes next**, ahead of 99 §2. S3-Build QA 10:28 also returned three CHANGES you take in the same chain:
+   - **#2456 (s2116), merged:** a blank reader with `ok` true and `proven` false is still accepted as "no result"; require the job's actual reader. English and entry switch-on stay held until QA PASS (QA's guard line in its 10:28 entry).
+   - **#2454 (s2115), merged:** the rolled-back test clears jobs instead of completing the same job late; prove one settlement on repeat polling and terminal `held` after expiry, null-safe.
+   - **Release 100 §§1–2 proof** as QA wrote it: one requested fee replacement, four `out_of_scope`, no other receipts, zero intake writes, zero credit to an earlier cycle; repeat status without changing totals; a whole-university control writes five.
+
+   Order: 100 §1 (with that proof and the attribution check) → #2456 follow-up → #2454 follow-up → item 2 below → 100 §4 → 99 §2 with item 3 below → 97 §5 with the C1 stack (QA 10:28 CHANGES on #2392, #2433, #2414) → #2447 follow-ups → 94 §3 → test register.
+2. **Every read item gets one recorded outcome (RULE 0 §8: admitted, held, absent on the page, …).** Live read 10:25:
+   - UNSW request 1137d1f6, unit 932502ea (done 10:16), read request a7183956, cycle 741bb1b3 (ended). Job 11dcd481: 222 items, all `ok`; `fields_v1` `fee_status` = `no_match` 221 and `not_international_view` 1 (rule v26 matched none of the gap pages). Cycle `sources`: `fees:READY` 224, `fees:NO_URL_CRAWL_REQ` 167.
+   - The unit reports `read: 222` and filled, replaced, unchanged and failed all 0, `held {}`; the request's per-field `held_by_reason {}` and `d74_by_reason {}`. So 222 read pages and 167 held courses have **no recorded outcome**. S3-UniAdmit cannot tell "nothing printed" from "lost".
+   - **Fix (generic):** for every field, `read = filled + replaced + unchanged + absent_on_page + held (by reason) + failed`. A signed read with no value (`no_match`, `no_fee_pattern`, the intake equivalents) counts `absent_on_page`; an audience refusal counts held `NOT_INTERNATIONAL_VIEW`; cycle holds such as `NO_URL_CRAWL_REQ` appear in the request's `held_by_reason`. No write changes. Rolled-back proof on the UNSW shape (222 read, 221 absent, 1 held, 167 held without URL), plus a control where values are written.
+3. **Academic entry saved-version route (S3-FieldConfig-AE, AE-62 09:54): fold into 99 §2.** Read the live definitions; the lane reports:
+   - `public.svc_ondemand_submit_v1` does not list `entry_tables_v1`, so no saved-version entry job can be submitted;
+   - `public.svc_module_compare_submit_v1` requires registered stored HTML for every item, even when reviewed baselines are given, so a stored PDF entry table cannot be compared;
+   - `security.entry_sample_pages_v1` filters `mime_type = 'text/html'` and does not filter registration status.
+   Generic fix: a saved-version `entry_tables_v1` job on stored HTML or PDF evidence the university's configuration names, sampled only from registered evidence. Rolled-back proof. No university values.
+4. **Seen settled (100 §2):** SAE unit 61fb7004 `done` 09:43 (5 receipts); UNSW unit 932502ea `done` 10:16. Keep QA's #2454 proof request above. The HANDOVER §6 confirmation question is closed: SS-Programme-Control (10:16) reads the Platform Admin's 09:33 confirmation in the #2454 and #2456 PR bodies.
+5. **Read at 10:32:** Pilot main 50d93ec0 (#2456): Deploy on merge 50693134510, Security gates 50693137233, Deployed UAT 50693328999 all success. Live head 20261217196600, cron 22, reader build c769bd8e2940, `mapping_case_verdict_v1` md5 8f871098. 20 open PRs. Main is green.
+
+Finished: 21 Dec 2026, 10:42:44 AEDT

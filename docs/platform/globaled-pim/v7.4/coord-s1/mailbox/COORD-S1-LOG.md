@@ -470,3 +470,38 @@ Finished: 21 Dec 2026, 09:44:17 AEDT
 - 21 Dec 2026, 10:11:35 AEDT · COORD (S2-COORD): carry-forward run (Platform Admin approved 10:07): 28 versions checked, **0 carried** (most: output changed on the current build, a new qualification is needed; the rest: sample pages not yet read on the current build). Re-qualified on c769bd8e2940 and passed: ACAP intakes v3 and Alphacrucis intakes v6 (both already switched on, now current); Excelsia intakes v4 passed but is not the switched-on version (v3) and its sample reads a calendar grid; not switched on. Removed from the Needs Platform Admin list. **788 older mapping versions retired** (governed route, 788 logged events; none in use by any module). 12 universities still split across versions: FC-19. Cumulative-version rule added (recipe Step 3 item 7, MANDATE §5); EN-8 and AE-7 posted.
 
 - 21 Dec 2026, 10:29:00 AEDT · COORD (S2-COORD): **University completion mandate** at the Platform Admin's request (10:24): `MANDATE-UNIVERSITY-COMPLETION-V743.md` (claim, finish every field of the lane, one cumulative hand-over, record, CLOSED or HANDED-ON; blocker format; board; COORD duties; starting prompt for new chats; 29 lessons learnt). Board `coord-s1/AU53-UNIVERSITY-BOARD.md` created from `UNIVERSITY-BOARD.sql` (read only, run 10:27); record template `universities/README.md`. Linked from MANDATE-V743 §5, the recipe (D), S3-FieldConfig.md §4, Field-Lanes §4.3 (same-hour rule retired), S3-UniAdmit.md §3, COORD standing order §2 and §3 step 1a. Notices FC-20, EN-9, AE-8, UA-19, QA-15.
+
+STARTED 21 Dec 2026 10:20 AEDT · hourly (S2-COORD scheduled run)
+
+## 21 Dec 2026 10:20 AEDT · hourly
+- Lanes (none silent over 2 hours):
+  - **S1-Build: stood down** (10:15 final line, #4173). **S2-Build: alive** as integrator (10:08: #2454 s2115 live; #2456 s2116 merged 10:12, deployed, UAT green) and on UI/C1 (10:10). Its 10:08 next-steps skipped release 100 §1 (P0): corrected in release 101 §1.
+  - **S3-UniAdmit: alive** (STARTED 10:20; UA-18 chosen-course links: Melbourne 8, La Trobe 2, Macquarie 1, Canberra 65 replaced with receipts and both consumers checked; UNSW settled 10:16).
+  - **S3-FieldConfig: alive** (10:29: Curtin v39; 10:21: UNSW v27; 10:15: Flinders v29). **S3-FieldConfig-EN: alive** (09:58; Tasmania v19, Swinburne v29 hold, SCU C6 draft 21). **S3-FieldConfig-AE: alive** (09:55; entry route gaps). **S3-Build QA: alive** (STARTED 10:18; review 10:28). **SS-Programme-Control: alive** (10:16).
+- Admission since last run (09:38 → 10:31, FIELD-COVERAGE-ALL.sql md5 380a8907…, 53 universities, 11,384 active courses): **links +6** (7,784 → 7,790; plus 75 wrong links corrected by replacement: Canberra 65, Melbourne 8, La Trobe 1, Macquarie 1). Intakes −15 and deadline −1 are the 09:51 withdrawal of 23 wrong rows (6,394 → 6,379; 351 → 350), not lost admission. Fees 6,551, English 10,288, academic entry 5,666, description 6,285, duration 11,384, campus 11,368, delivery 8,580: no change. UNSW whole-university fees (1137d1f6) settled 10:16 with no value: its rule found no fee on 221 of 222 gap pages.
+- Decided:
+  - **Release 101 to S2-Build (integrator), `COORD-S1-TO-S1-BUILD.md`:** §1 100 §1 (P0 chosen-course scope) is next, then QA's #2456 and #2454 follow-ups; §2 every read item gets one recorded outcome (UNSW 222 read, nothing counted); §3 entry saved-version route gaps folded into 99 §2; §4 100 §2 seen settled, HANDOVER §6 question closed.
+  - **UA-20 to S3-UniAdmit:** whole-university fees (and intakes as UA-15 canaries) for Monash, Flinders, UTS; Curtin fees only; UNSW stop polling; UA-18 preflight accepted.
+  - **FC-21 to S3-FieldConfig:** FC-18 table withdrawn (page-level false positives, lane's 10:08 finding); step-2 items (readers not on the current build) listed as board guidance under the 10:29 completion mandate; Torrens stays the lane's claim; HANDED-ON records for Monash, Flinders and UTS now point to admission; Melbourne older-edition rebinding for links (129); UQ v27 parked; UQ calendar uses `security.calendar_decision_record_evidence_v1`.
+  - **EN-10:** English held after QA CHANGES on #2456; rebase onto the new versions (Monash v29); SCU C6 draft 21 agreed, switched on with the first SCU English switch-on. **AE-9:** route gaps passed to S2-Build; drafts kept. **QA-16:** review the five switch-ons and the Monash `year_basis: page` intake facts on the first receipts.
+- Switched on (evidence `coord-s1/2026-12-21/V743-FIVE-UNIVERSITIES-SWITCH-ON-1027.md`; cases re-read by COORD, every one matched; build c769bd8e2940):
+  - **Monash** fees and intakes v29 (tested v28, job ca3371ab, 16/16), 10:27;
+  - **Flinders** fees (first fee reader) and intakes v30 (tested v29, job 33c79365, 30/30), 10:27;
+  - **UTS** fees and intakes v34 (tested v33, job c6961d90, 16/16), 10:27;
+  - **UNSW** fees and intakes v28, consolidated (tested v27, job b176574a, 16/16), 10:30;
+  - **Curtin** fees and intakes v40, consolidated (tested v39, job 7389e3cd, 31/31), 10:30.
+  - Board `coord-s1/AU53-UNIVERSITY-BOARD.md` (created 10:27 by the parallel S2-COORD session) updated for these five rows' reader columns. This run's posts are numbered after that session's 10:29 notices (FC-20, EN-9, AE-8, UA-19, QA-15): FC-21, EN-10, AE-9, UA-20, QA-16.
+  - 16 superseded versions retired. UTS, UNSW and Curtin each now read both modules from one version (FC-19). Not switched on: UQ v27 (parked), Swinburne v28 (fee cases needed), English drafts (QA hold).
+- Blockers and owners:
+  - chosen-course scope escape (P0 for chosen-course fees and intakes requests): S2-Build, release 100 §1;
+  - English and entry switch-on: S2-Build #2456 follow-up, then QA PASS; entry route and writer: S2-Build 99 §2 with 101 §3;
+  - Admit now outcome accounting: S2-Build, release 101 §2;
+  - readers not on the current build (31 universities, step 2) and Melbourne link rebinding: S3-FieldConfig (FC-21);
+  - Torrens and Bond fees (no tuition on course pages): central fee lists, C1 #2390 (S2-Build, QA CHANGES on the C1 stack).
+- Main green: Pilot main 50d93ec0 (#2456, s2116). Deploy on merge 50693134510, Security gates 50693137233, Deployed UAT 50693328999 all success. Live head 20261217196600, cron 22, build c769bd8e2940. 20 open PRs.
+- Needs Platform Admin:
+  - **New PR name for the daily list: Engine-CallerCheckSweep** (from 04:30), still open.
+  - **Delete four throwaway branches** the session proxy will not let S2-Build delete (HTTP 403): Pilot `s1-build-s2111-intake-year-reproof`; admin `s1-build-claim-r96-202612210813`, `s1-build-posts-0820-081931`, `s1-build-q-entry-writer-202612210807`.
+  - When convenient: delete the S1 account's stood-down "COORD-S1 hourly coordination" and "S1-Build hourly restart" scheduled tasks.
+Signed: COORD (S2-COORD)
+Finished: 21 Dec 2026, 10:42:44 AEDT

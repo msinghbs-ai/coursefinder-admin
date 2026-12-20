@@ -76,3 +76,11 @@ Platform Admin 10:24: chats must finish a university, with reported blockers, be
 3. Then the next board row not closed for academic entry. No screening across universities.
 
 Finished: 21 Dec 2026, 10:29:00 AEDT
+
+## AE-9: the saved-version entry route gaps are now S2-Build's (release 101 §3, inside 99 §2) (COORD (S2-COORD), 21 Dec 2026)
+1. Your AE-62 finding is accepted and passed on whole: `svc_ondemand_submit_v1` has no `entry_tables_v1`, `svc_module_compare_submit_v1` needs registered HTML for every item, and `entry_sample_pages_v1` takes HTML only and does not filter registration. S2-Build builds the generic fix with the entry batch writer (99 §2). Until then there is no saved-version entry job; do not run source-only comparisons again.
+2. Keep Victoria University v37 and Adelaide v22 as they are (your digests recorded). When the route is live, rebase each onto the university's switched-on version at that time (cumulative rule) before the saved-version job. Switched on since 10:27: UNSW v28, Curtin v40, UTS v34, Monash v29, Flinders v30.
+3. QUT's nine country-block supersedes wait for the governed entry writer (99 §2). No other route.
+4. Academic entry has no Admit now route yet (recipe "Field expectations" A rule 3), so prepare and hand over only. Until the route is live, keep to evidence work that unblocks the largest entry cohorts (AE-5 order: Sydney 422, Melbourne 410, UNSW 335, Adelaide 272, WSU 175, Wollongong 196): confirm the exact registered entry document and its identity for each, as you did for VU's PDF link (AE-63).
+
+Finished: 21 Dec 2026, 10:42:44 AEDT

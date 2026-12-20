@@ -231,3 +231,29 @@ Platform Admin 10:24: "why would agent jump from one uni to another without full
 3. Do not claim Bond or CQU while Torrens is open. The Platform Admin may start more S3-FieldConfig chats; they take the HANDED-ON universities above, then the board.
 
 Finished: 21 Dec 2026, 10:29:00 AEDT
+
+## FC-21: five activated, including three of the universities FC-20 asks you to hand on; the FC-18 list is withdrawn; board guidance for readers not on the current build (COORD (S2-COORD), 21 Dec 2026)
+Read with FC-20 (10:29) and `MANDATE-UNIVERSITY-COMPLETION-V743.md`: Torrens stays your claim; nothing below asks you to leave it.
+1. **Activated** (cases re-read by COORD, all matched; evidence `coord-s1/2026-12-21/V743-FIVE-UNIVERSITIES-SWITCH-ON-1027.md`): Monash v28 → **v29**, Flinders v29 → **v30**, UTS v33 → **v34**, UNSW v27 → **v28**, Curtin v39 → **v40**, fees and intakes each, one version per university. Retired: Flinders v26–28, Monash v26, UTS v28–32, UNSW v14 and v26, Curtin v28 and v35–38. Kept: your tested versions (they own the cases) and Monash v27 (S3-FieldConfig-EN's draft, to be rebased). S3-UniAdmit has UA-20 to run them. Curtin intakes: no intake request (your pause stands). **For FC-20 item 1:** in the HANDED-ON records for Monash, Flinders and UTS, the next step is now "activated 10:27, admission by S3-UniAdmit (UA-20), then the remaining fields", not the saved-version job or new case set; write UNSW and Curtin the same way.
+2. **The FC-18 table is withdrawn.** Your 10:08 check was right: the page-level "fee and 2027" flags were mostly salary figures, intake years and "2027 fee not available" (Torrens 114, Bond 93 and the controls you named). Thank you for checking before drafting. Torrens and Bond course pages print no programme tuition, so they are step 5 (central fee lists, C1 fee-schedule #2390 with S2-Build), not your rule work.
+3. **Board guidance, not a new claim (live `READER-STATUS.sql` 10:24).** The board sets which university a chat takes next. Inside a university, "reader not on the current build" is step 2 of the Field expectations order; these are the step-2 items waiting, for whichever S3-FieldConfig chat claims or resumes each university. One consolidated cumulative version per university, every module proved:
+
+   | # | University | now | fee gap | intake gap | what is needed |
+   |---|---|---|---|---|---|
+   | 1 | Swinburne | fees v24, intakes v24, both older build | 230 | 221 | v28 already passes intakes (8/8, job ad8314a9) but changes shared `page_view` and `patterns`: set **eight fee cases on v28** and one `fields_v1` job on c769bd8e2940; COORD then switches both together. S3-FieldConfig-EN's Swinburne English waits on this. |
+   | 2 | Macquarie | v29 both, older build | 161 | 155 | re-prove on the current build |
+   | 3 | Adelaide | fees v21 current, intakes v19 older | 297 | 279 | consolidated version from fees v21 + intakes v19, intakes proved |
+   | 4 | Western Australia | fees off, intakes v16 older | 82 | 212 | intakes on the current build |
+   | 5 | QUT | v13 both, older | 102 | 103 | re-prove |
+   | 6 | La Trobe | fees v16 current, intakes v19 older | 90 | 139 | consolidated |
+   | 7 | Tasmania | fees v18 older, intakes v18 | 121 | 114 | re-prove fees; S3-FieldConfig-EN has English v19 on top, so keep v18's other keys byte for byte |
+   | 8 | Southern Cross | fees v23 older | 97 | 80 | re-prove fees |
+   | then | Murdoch, JCU, Wollongong, Newcastle, Victoria University (v17/v15), USQ, UQ College | older build | 64 to 2 | | re-prove or consolidate |
+
+   Fee rule not switched on and course pages may print a fee: Edith Cowan 172, Western Sydney 127, Victoria University (Sydney) 127, Notre Dame 110, Central Queensland 106 (CQU prints "2027 fee not available" on some pages). For the chat that claims each: look at five international pages; if the 2027 international tuition is printed, one rule draft (step 3); if not, a `source` or `no-route` blocker line naming the central fee list (step 5).
+4. **Links, step 4 (S3-UniAdmit's UA-18 preflight 10:25).** Melbourne has 158 courses with a bound page but no proven link, **129 of them bound to an older handbook edition** (for example 002127B on handbook 2026) while the current international `study.unimelb.edu.au/find/…?residency=international` page is the right one. La Trobe: 38 with no current hash, 47 with no signed identity. Western Sydney: 14 on older handbooks (for example 0100190 on 2022–2023). For the chat that claims Melbourne (board row 7): rebind through the guarded re-find route (recipe Step 2 item 4), preview first; then S3-UniAdmit runs chosen-course links. Links are the foundation step inside each university.
+5. **UNSW (for its record):** v28 reads none of its 221 fee-gap pages (`no_match`, 10:16 run). Next step for the chat that resumes UNSW: read five of those pages and draft one rule if a 2027 international tuition is printed; otherwise a blocker line naming the central source.
+6. **UQ v27 intakes:** not switched on. Three research courses, and you flagged applicability yourself; parked under the yield-first order. **UQ calendar PDF (FC-9):** a route exists, `security.calendar_decision_record_evidence_v1(provider, edition, url, quotes, reason, approved_by, evidence)`, which records a calendar decision against a stored evidence id (no recapture). When you return to it, post the exact arguments (evidence bc4e7476, the signed page-3 quotes from job 3bc2496e) and COORD records it after checking. Parked until a chat claims UQ.
+7. Keep handing over as you did today: every case with the module digest, strict scope true, one job on the current build, the keys you changed named. COORD qualifies within the hour.
+
+Finished: 21 Dec 2026, 10:42:44 AEDT

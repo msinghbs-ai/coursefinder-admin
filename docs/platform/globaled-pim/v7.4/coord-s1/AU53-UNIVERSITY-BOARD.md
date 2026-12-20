@@ -2,22 +2,22 @@
 
 Maintained by COORD every hour from the live database (`UNIVERSITY-BOARD.sql`, read only) and the CLAIM, CLOSED and HANDED-ON lines in the lane outboxes. Rules: [`MANDATE-UNIVERSITY-COMPLETION-V743.md`](../MANDATE-UNIVERSITY-COMPLETION-V743.md). **Take the first row that is not closed for your fields and not claimed by another chat of your lane; a HANDED-ON row for your lane comes first.** Never claim a second university before CLOSED or HANDED-ON.
 
-**Live read: 21 Dec 2026 10:27 AEDT.** Target year 2027. Gaps are courses without a value. Readers: `cur` current build, `old` older build, `off` not switched on, then the switched-on version. "Versions" = switched-on versions in use (target 1). "Drafts" = draft or qualified versions not in use.
+**Live read: 21 Dec 2026 10:27 AEDT.** **Updated 10:31 by the hourly run (reader columns only):** Monash v29, Flinders v30, UTS v34, UNSW v28 and Curtin v40 switched on for fees and intakes, one version each; superseded versions retired (`2026-12-21/V743-FIVE-UNIVERSITIES-SWITCH-ON-1027.md`). Gap columns are from 10:27. Target year 2027. Gaps are courses without a value. Readers: `cur` current build, `old` older build, `off` not switched on, then the switched-on version. "Versions" = switched-on versions in use (target 1). "Drafts" = draft or qualified versions not in use.
 
 | # | University | Provider | Courses | Link | Fees | Intakes | Deadline | English | Entry | Descr. | Delivery | Campus | Fees rdr | Intakes rdr | English rdr | Entry rdr | Versions | Drafts | FieldConfig | EN | AE | State | Record |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | The University of Sydney | `68022bdf` | 649 | 298 | 329 | 306 | 648 | 34 | 422 | 416 | 272 | 0 | cur·v43 | cur·v43 | off | off | 1 | 0 |  |  |  | open | |
-| 2 | UNSW Sydney | `22657140` | 648 | 243 | 372 | 206 | 648 | 229 | 335 | 323 | 182 | 0 | cur·v26 | cur·v14 | off | off | 2 | 1 |  |  |  | open | |
-| 3 | Monash University | `543b87b8` | 537 | 149 | 209 | 235 | 534 | 14 | 194 | 218 | 161 | 0 | cur·v26 | cur·v26 | off | off | 1 | 3 |  |  |  | open | |
+| 2 | UNSW Sydney | `22657140` | 648 | 243 | 372 | 206 | 648 | 229 | 335 | 323 | 182 | 0 | cur·v28 | cur·v28 | off | off | 1 | 1 |  |  |  | open | |
+| 3 | Monash University | `543b87b8` | 537 | 149 | 209 | 235 | 534 | 14 | 194 | 218 | 161 | 0 | cur·v29 | cur·v29 | off | off | 1 | 2 |  |  |  | open | |
 | 4 | RMIT University | `8e1adb6c` | 507 | 119 | 125 | 241 | 505 | 9 | 174 | 260 | 103 | 0 | cur·v22 | cur·v20 | off | off | 2 | 0 |  |  |  | open | |
 | 5 | Adelaide University | `de2201a1` | 499 | 253 | 297 | 279 | 499 | 24 | 272 | 319 | 243 | 0 | cur·v21 | old·v19 | off | off | 2 | 2 |  |  |  | open | |
-| 6 | Flinders University | `0a42da16` | 483 | 208 | 184 | 329 | 482 | 30 | 292 | 263 | 85 | 1 | off | cur·v26 | off | off | 1 | 3 |  |  |  | open | |
+| 6 | Flinders University | `0a42da16` | 483 | 208 | 184 | 329 | 482 | 30 | 292 | 263 | 85 | 1 | cur·v30 | cur·v30 | off | off | 1 | 1 |  |  |  | open | |
 | 7 | The University of Melbourne | `de6d32b0` | 440 | 238 | 119 | 381 | 381 | 127 | 410 | 175 | 57 | 0 | cur·v59 | cur·v56 | off | off | 2 | 0 |  |  |  | open | |
 | 8 | Swinburne University of Technology | `349da14b` | 408 | 224 | 230 | 221 | 407 | 4 | 204 | 208 | 172 | 0 | old·v24 | old·v24 | off | off | 1 | 5 |  |  |  | open | |
-| 9 | University of Technology Sydney | `9d22a19e` | 404 | 68 | 109 | 141 | 404 | 16 | 139 | 154 | 66 | 1 | old·v28 | old·v29 | off | off | 2 | 4 |  |  |  | open | |
+| 9 | University of Technology Sydney | `9d22a19e` | 404 | 68 | 109 | 141 | 404 | 16 | 139 | 154 | 66 | 1 | cur·v34 | cur·v34 | off | off | 1 | 1 |  |  |  | open | |
 | 10 | The University of Queensland | `e55396d2` | 386 | 51 | 76 | 60 | 386 | 12 | 79 | 80 | 54 | 0 | cur·v23 | cur·v23 | off | off | 1 | 4 |  |  |  | open | |
 | 11 | Australian National University | `e47a940d` | 377 | 44 | 98 | 55 | 375 | 17 | 87 | 105 | 24 | 0 | cur·v14 | cur·v14 | off | off | 1 | 3 |  |  |  | open | |
-| 12 | Curtin University | `982fb12f` | 373 | 88 | 106 | 222 | 336 | 6 | 143 | 172 | 71 | 0 | old·v28 | cur·v35 | off | off | 2 | 4 |  |  |  | open | |
+| 12 | Curtin University | `982fb12f` | 373 | 88 | 106 | 222 | 336 | 6 | 143 | 172 | 71 | 0 | cur·v40 | cur·v40 | off | off | 1 | 1 |  |  |  | open | |
 | 13 | The University of Western Australia | `9109fe0c` | 334 | 58 | 82 | 212 | 334 | 68 | 133 | 130 | 55 | 0 | off | old·v16 | off | off | 1 | 1 |  |  |  | open | |
 | 14 | Western Sydney University | `1719c3ba` | 306 | 49 | 127 | 127 | 306 | 11 | 175 | 92 | 53 | 0 | off | cur·v31 | off | off | 1 | 1 |  |  |  | open | |
 | 15 | Macquarie University | `188103a5` | 306 | 152 | 161 | 155 | 270 | 84 | 276 | 160 | 179 | 0 | old·v29 | old·v29 | off | off | 1 | 0 |  |  |  | open | |

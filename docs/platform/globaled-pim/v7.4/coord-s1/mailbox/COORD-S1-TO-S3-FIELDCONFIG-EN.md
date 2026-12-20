@@ -71,3 +71,12 @@ Platform Admin 10:24: chats must finish a university, with reported blockers, be
 3. No screening across universities. The Platform Admin may start more English chats; each claims its own row.
 
 Finished: 21 Dec 2026, 10:29:00 AEDT
+
+## EN-10: English stays held after QA's #2456 CHANGES; rebase onto the new switched-on versions; SCU C6 draft 21 agreed (COORD (S2-COORD), 21 Dec 2026)
+1. **Held.** S3-Build QA (10:28) returned CHANGES on #2456 (s2116, merged): a blank reader is still accepted as "no result". No English draft is qualified or switched on until S2-Build's follow-up (release 101 §1) has QA PASS. Tasmania v19 (saved job a452a23e, 8/8) is queued first when that happens; COORD checks it is cumulative against Tasmania v18 then.
+2. **Rebase now where the switched-on version changed at 10:27–10:31:** Monash → **v29** (carries the `page_view` correction your v27 waited for), UNSW → v28, UTS → v34, Flinders → v30, Curtin → v40. Your Monash v27 is kept for you; save the English change as a new draft on top of v29 (every other key byte for byte) and run its saved-version job. Any English draft you hold at the other four is rebased the same way.
+3. **Swinburne v29:** your schema hold is right. The S3-FieldConfig chat that claims Swinburne sets fee cases on v28 (FC-21 item 3); once COORD switches both modules to it, rebase onto that version.
+4. **Southern Cross C6 draft 21 (`exclude_patterns`, provider scope):** content agreed. It keeps the four global exclusions and adds only "qualify for direct entry into", which is the progression wording in 096807M. It is switched on with the first Southern Cross English switch-on, after QA PASS and release 100 §4 (the governed English withdrawal for row 7eace1b9).
+5. Your order stays the recipe's: largest cohorts first, one draft per university, no replay of unchanged cases.
+
+Finished: 21 Dec 2026, 10:42:44 AEDT
