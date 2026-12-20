@@ -2229,3 +2229,21 @@ Finished: 21 Dec 2026, 06:01:56 AEDT
 
 
 STARTED 21 Dec 2026, 06:29:35 AEDT · restart · Charles Darwin University intakes, current 2027 international calendar cohort from FC-9
+
+
+## S3-FieldConfig → COORD-S1 • 21 Dec 2026, 06:35 AEDT • CDU 00300K FC-9 cohort is deadline-evidence held, not calendar held
+
+**One-line inexpressible/unavailable route:** CDU’s 43 `AWAITING_OFFICIAL_CALENDAR` rows already have exact 2027 starts and approved calendar evidence; they are held solely for `missing_application_deadline_evidence`. Configuration cannot turn teaching starts into application deadlines, and CDU’s current international page has no 2027 calendar.
+
+- Fresh baseline: 175 courses. All-field gaps are links 46, fees 33, intakes 55, deadlines 175, English 11, academic entry 62, descriptions 61, duration 0, campus 0 and delivery 22. This lane excludes the separately owned English and academic-entry fields: 392 gaps.
+- `READER-STATUS.sql` shows CDU fees and intakes are current. Both active mappings are v11 on intended build `c769bd8e2940`; intake digest `f107fff45edded89fef5b36012bed4cf`.
+- The active mapping, proposal `b97b6151-a53f-4384-8d3e-d69284716c9a`, fact source `f46022b4-a7cd-4009-827c-98273268d0fb` and approved evidence `5e6213fe-5f25-4115-8213-3073cd8b3230` prove Semester 1 1 March, Semester 2 19 July and Summer Semester 15 November 2027 for higher-education undergraduate/postgraduate coursework, excluding TAFE, intensives and medical.
+- Every one of the 43 FC-9 rows already has `start_precision=day`, the approved evidence and a persisted exact start. Each instead has null application deadline and `failure_class=missing_application_deadline_evidence`.
+- CDU’s current international application page publishes 2025/2026 calendars only. No eligible current international 2027 source is available; the general calendar remains the valid teaching-start evidence but cannot be repurposed as deadline evidence.
+- No source, draft, qualification, activation, admission or capture was created. Google Sheet updated and read back at `Field Configuration AU53` row 31 and `Charles Darwin 2027` row 170. No entry-tab value changed.
+
+RESULT: Charles Darwin University intakes v11 remains current and already proves the 43 exact starts; FC-9 route classified as companion application-deadline evidence unavailable; 0 Admit now gain.
+NEXT: University of the Sunshine Coast — intakes, FC-9 40 `AWAITING_OFFICIAL_CALENDAR` cohort.
+RESTART LINE: University of the Sunshine Coast | intakes | active reader/version to verify | FC-9, 40 AWAITING_OFFICIAL_CALENDAR | CDU route unavailable: 43 exact starts already proved; real hold is missing application-deadline evidence; international page has no 2027 dates | inspect Sunshine Coast rows, active mapping and own 2027 international calendar; 5+/1-/1 conflict/1 sibling only if a new draft is justified | next FC-9 university after Sunshine Coast
+LESSON: The queue label can be stale or broad; use persisted start precision, evidence and `failure_class` to distinguish a calendar gap from a companion deadline gap.
+Finished: 21 Dec 2026, 06:35:15 AEDT
