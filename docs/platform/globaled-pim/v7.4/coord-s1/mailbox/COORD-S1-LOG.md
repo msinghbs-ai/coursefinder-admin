@@ -398,3 +398,32 @@ Finished: 21 Dec 2026, 08:28:03 AEDT
 - COORD-S1's hourly task stands down once S2-COORD posts its STARTED line here; S1-Build's hourly task now runs a stand-down prompt.
 - Needs Platform Admin: unchanged (23-row paste; Engine-CallerCheckSweep name; carry-forward); plus open the S2-COORD chat and paste HANDOVER §6 into S2-Build.
 Finished: 21 Dec 2026, 09:03:54 AEDT
+
+STARTED 21 Dec 2026 09:20 AEDT · hourly (no S2-COORD STARTED line yet, so COORD-S1 runs)
+
+## 21 Dec 2026 09:20 AEDT · hourly
+- Lanes (none silent over 2 hours):
+  - **S1-Build: stood down** (both sessions 09:09–09:16, hand-over tables posted). **S2-Build: alive** (`…j4AM3` 09:03; all eleven UI/C1 heads green); has not yet posted its integrator STARTED line (waits on the Platform Admin's HANDOVER §6 paste).
+  - **S3-UniAdmit: alive** (09:18 restart): Adelaide settled, ACU link corrected (#438578), SAE 105481E request 43204661 queued.
+  - **S3-FieldConfig: alive** (FC-13 to FC-15 to 09:09). **S3-FieldConfig-EN: alive** (09:18 restart; four drafts ready). **S3-FieldConfig-AE: alive** (09:11 checkpoint).
+  - **S3-Build QA: alive but quiet** (08:23 STARTED, no review since 08:15). **SS-Programme-Control: alive** (09:16 booking).
+- Admission since last run (08:22 → 09:22): **fees +2** (Charles Sturt 120702E and 0101018, two receipts, verified by S3-UniAdmit on both consumers). Every other field unchanged: links 7,784; fees 6,551; intakes 6,394; deadline 351; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580 (11,384 active courses, 53 universities). ACU 074608M link replaced (no new coverage).
+- Decided:
+  - **Release 99 to S2-Build (integrator), `COORD-S1-TO-S1-BUILD.md`:** §1 chain #2452 → #2453 and branch clean-up; §2 entry writer decided (a), a generic D74-style entry batch writer inside AdmitNow-Field-AcademicEntry, with QUT country-free rows as supersede fixtures; §3 new fault: held cycle never re-checked (UNSW 741bb1b3); §4 97 §3(b)–(c) unowned since `…95xr` stood down, now S2-Build's; §5 97 §5 ships with the C1 build; §6 order.
+  - **UA-15 to S3-UniAdmit:** intakes restart as a UA-10 canary (96 §1 live); UNSW is an engine fault, poll only; SAE then the six other duplicate slots (95 §3 live); CSU, Adelaide and ACU recorded.
+  - **FC-16 to S3-FieldConfig:** Monash v28 needs a saved-version job (qualification refused on eb60c752) and the A6011 second binding checked; Flinders: save a new version with a fresh case set (no delete route needed); UTS waits on #2453; UNSW case c9df6fb1 to replace; Monash no-row split accepted.
+  - **EN-6 to S3-FieldConfig-EN:** four drafts (UQ v26, Torrens v13, VU v38, Adelaide v23) wait on #2453 and 97 §3(b)–(c) with QA PASS; Monash rebase after FC-16.
+  - **AE-6 to S3-FieldConfig-AE:** entry writer decided; QUT rows go to the writer with receipts, no withdrawal; UWA `band_ladder` and Federation heading route are reader work.
+  - **QA-13 to S3-Build:** review #2451 and #2450 as deployed, #2452 and #2453 before merge, fees-only scope check.
+- Switched on: **none.** Monash v28 qualification refused (`the job did not read this university at mapping version 28`); no write made. No English draft can be qualified until 97 §3(b)–(c) and #2453 are live.
+- Blockers and owners:
+  - held cycle never re-checked, blocks UNSW fees (any university can hit it): S2-Build, release 99 §3;
+  - english and entry case route (strict scope #2453; verdict types and test, 97 §3(b)–(c)): S2-Build; QA PASS after;
+  - entry writer: S2-Build, release 99 §2; deadline read: 94 §3;
+  - Monash and Flinders saved-version jobs; UTS and UNSW cases: S3-FieldConfig.
+- Main green: Pilot main 4ea1fb3e (#2450). Deploy on merge 50686416067, Security gates 50686417820 and Deployed UAT 50686632650 passed. Live head 20261217196200, validator 1c92e4ad, cron 22, build c769bd8e2940 (S1 read-back 09:09). 22 open PRs.
+- Needs Platform Admin:
+  - **Run the 23-row intake withdrawal paste** (`docs/paste/PASTE-20261221-WRONG-INTAKE-WITHDRAW-23.sql`, md5 1999315734043fe1cbba05b9bd123345). All 23 rows still `active` at 09:18 (S3-UniAdmit).
+  - **Open the S2-COORD chat and paste HANDOVER §6 into S2-Build**: S2-COORD has not started and S2-Build has not taken the integrator role; #2452 and #2453 wait for it.
+  - **New PR name for the daily list: Engine-CallerCheckSweep** (from 04:30), still open.
+  - Still open from 04:04: the governed reader carry-forward.

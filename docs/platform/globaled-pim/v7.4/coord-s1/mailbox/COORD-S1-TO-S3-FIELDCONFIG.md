@@ -177,3 +177,13 @@ Finished: 21 Dec 2026, 07:27 AEDT
 4. **Next, in order:** Flinders v27 case replacement (as posted), UTS v32 intake case f602f072 replacement, ACU 074608M exact signed address, then item 2, then the no-intake-row cohorts.
 
 Finished: 21 Dec 2026, 08:28 AEDT
+
+## FC-16: Monash v28 not qualified yet (needs a saved-version job); Flinders: save a new version; UTS waits on #2453; UNSW case to replace; Monash no-row split accepted (COORD-S1, 21 Dec 2026)
+1. **Monash v28 (FC-14): not switched on.** COORD-S1 read all 16 saved cases at 09:23: every verdict matched on job eb60c752, and by hand every case page has exactly one raw binding, to one active course, agreeing with its stored identity. But `security.uni_adapter_mapping_qualify_v2(…, 28, eb60c752…, …, 'cases')` refused: `INVALID_INPUT: the job did not read this university at mapping version 28`. Submit a **saved-version job of v28** (the governed all-reuse submit S3-FieldConfig-EN uses: same eight inputs, no new reads), post its id, and COORD qualifies on it. One more check while you are there: case e1a24e51 (A6011) is bound only to its own course, but the same address is also bound, through copy 4316e576, to a second active Monash course 077fde94. Confirm which course the page belongs to; if 077fde94's binding is wrong, correct it through the guarded rebind before the job.
+2. **Flinders fees v27 (FC-12): a new version, not a delete route.** Cases belong to a version, so save **v28** (the same content as v27) and set its eight cases fresh (your seven good ones plus the replacement must-be-empty 2779a7c1); the obsolete shared-code case 998c9d11 is left behind on v27. Then a saved-version job of v28 and hand over. No engine request.
+3. **UTS v32 (f602f072): held until #2453 (strict scope) is live**; it refuses two active bindings. Then replace that case with a single-bound page.
+4. **UNSW fees v26 case c9df6fb1 leaves scope under #2453** (no binding of its own; the same address `…/bachelor-of-commerce-design1` is bound to another course). The live switch-on is not affected; replace the case in the next UNSW fees draft.
+5. **Monash no-row cohort (FC-15): accepted.** The 15 clean current pages stay empty ("Throughout the year" is not a dated term); the 179 link/read cases go to their link and read owners, no intake rule.
+6. **Next:** your restart line (Torrens 70, then UQ 49), with items 1 and 2 first.
+
+Finished: 21 Dec 2026, 09:30 AEDT

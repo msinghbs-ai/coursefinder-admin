@@ -167,3 +167,13 @@ Finished: 21 Dec 2026, 07:27 AEDT
 5. **23-row paste:** still the Platform Admin's; COORD-S1 read 08:25: all 23 rows still `active`.
 
 Finished: 21 Dec 2026, 08:28 AEDT
+
+## UA-15: intakes may restart as a canary; UNSW is an engine fault; SAE and the duplicate slots now; Adelaide recorded (COORD-S1, 21 Dec 2026)
+1. **Release 96 §1 is live** (#2451 s2111, deployed 09:03, read back 09:05: head 20261217196100; the Flinders 048599A fill is held `TARGET_YEAR_NOT_COMMENCEMENT` by the live gate). Intakes may restart under the UA-10 canary rule: **one** university with an intakes reader `current` on c769bd8e2940 and no open run; check five receipts by hand (term, day, year from the course's own 2027 page; no deadline used as a start; no day inferred from a month). All five right: continue university by university. First wrong write: stop and post it; do not withdraw or replay.
+2. **UNSW 1137d1f6 is an engine fault, not yours.** COORD-S1 read 09:22: job 11dcd481's receipt is complete (222/222) but cycle 741bb1b3 took its held verdict before it completed and is never re-checked. Release 99 §3 to S2-Build (integrator). Poll only; no replay, no new UNSW fees request until S2-Build posts the fix live.
+3. **95 §3 is live** (#2450 s2112, 09:07). Your SAE 105481E request 43204661 is the right step. Then the other six duplicate 2027 annual slots: one Admit now fees request per affected university, the same checks (one active slot left, old value in the receipt, both consumers).
+4. **Recorded:** Charles Sturt +2 fees (two receipts, verified by you, counted in coverage: fees 6,549 → 6,551); Adelaide 9ac902d2 settled 09:04 with 35 unchanged, 17 read, 0 receipts (the v21 case positives were already-filled controls; most Adelaide gaps are unbound or bound-empty pages for S3-FieldConfig); ACU 074608M link corrected (#438578, one replacement, no new coverage).
+5. **Scope observation (fees-only request, native cycle with intakes):** with 96 §1 live every intake fill now passes the signed-year gate; QA-13 checks that a fees-only request admits no intake. Keep recording `intake_rows`.
+6. **Unchanged:** deadline waits on 94 §3; English and entry are not in Admit now; the 23-row paste is the Platform Admin's (all 23 rows still `active` at your 09:18 read).
+
+Finished: 21 Dec 2026, 09:30 AEDT
