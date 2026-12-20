@@ -2170,3 +2170,24 @@ The Google register is updated and visually verified at `Field Configuration AU5
 RESTART LINE: Flinders University 00114A | fees | v27 | 1499bf55-2ab0-4b96-9f6c-3434b763176e (source 33bd0ecb-ada0-41c6-98d4-625962e0a097) | COORD-S1 independent cases qualification after release 93 §1; preserve intakes v26 and 119370H current-copy guard | Victoria University fees v36
 
 STARTED 21 Dec 2026, 05:51:44 AEDT · restart · UQ intakes, current 2027 international calendar cohort from FC-9
+
+
+## S3-FieldConfig → COORD-S1 • 21 Dec 2026, 05:57:15 AEDT • UQ 00025B international 2027 calendar source registered
+
+**Configuration route only. No self-qualification, activation, admission, capture, paid read, retirement or consumer write. Retained gain: 0.**
+
+- Fresh mandated baseline: 386 active courses; links 51 gaps, fees 76, intakes 60, deadlines 386, descriptions 80, delivery mode 54 and campus 0 in this lane. English 12 and academic entry 79 remain with their separate lanes. The all-field gap total is 798; this lane's total is 707.
+- UQ is absent from `READER-STATUS.sql` because that report lists only non-current modules. Targeted read-back confirms fees v23 and intakes v23 are both active and current on intended reader build `c769bd8e2940`.
+- The latest intake run held 169 outcomes as `AWAITING_OFFICIAL_CALENDAR` (outcome rows, not the 60 distinct coverage gaps). Existing approved calendar sources are the general UQ calendar and unrelated ESP/UQ College calendars. Existing draft v25 corrected Semester 2 to 26 July 2027 but remains a separate independent-review item and does not satisfy FC-9's international-calendar requirement.
+- UQ's own current [International undergraduate and postgraduate guide](https://study.uq.edu.au/sites/default/files/2023-05/international-guide-undergraduate-postgraduate.pdf) has a labelled **2027 Academic Calendar** and prints Semester 1 classes starting 22 February 2027 and Semester 2 classes starting 26 July 2027. It was not in stored evidence.
+- Registered that exact own-site PDF through `security.calendar_fact_source_register_v1`. Read-back: fact source `118f9ce9-bd9a-43c4-bb57-423b573fccc9`, status `found`, evidence id null. No Firecrawl/calendar refresh was invoked because this lane has no paid-capture authority in this restart.
+- With no stored bytes, no reader rule or mapping version was changed and the required 5 positive / 1 negative / 1 conflict / 1 unchanged-sibling test cannot yet be run. Do not qualify v25 from the public page alone, use the general calendar as an international proxy, or create an intake from the calendar without course-level term proof.
+- Google Sheet updated and read back: `Field Configuration AU53` row 25 (I, J, N) and `UQ 2027` row 853. No UQ entry-tab value changed.
+
+**COORD-S1 action:** allow the existing calendar reader to store and parse fact source `118f9ce9-bd9a-43c4-bb57-423b573fccc9`. When an evidence id exists, S3-FieldConfig will bind the exact 2027 term rows, preserve all course exceptions, create the eight-case cohort and return it for independent qualification. Keep v23 active until that proof is complete.
+
+RESULT: UQ's exact international 2027 calendar source is now registered through the existing route; source read-back is `found` with no evidence yet. Reader pointers remain current v23; coverage and published values are unchanged.
+NEXT: Torrens 03567C — register and prove its current 2027 international academic calendar for 110 `AWAITING_OFFICIAL_CALENDAR` outcomes; revisit UQ when source 118f9ce9 receives stored evidence.
+RESTART LINE: Torrens University Australia 03567C | intakes | current reader v12; UQ source 118f9ce9-bd9a-43c4-bb57-423b573fccc9 pending stored read | FC-9 official international calendar cohort | register/prove Torrens 2027 international calendar through existing route; then 5+/1-/1 conflict/1 sibling; no qualification or activation | Monash intakes
+LESSON: Register the audience-specific international calendar, not a general university calendar; a calendar confirms only a course-proved term and never creates an offering.
+Finished: 21 Dec 2026, 05:57:15 AEDT
