@@ -19805,3 +19805,5 @@ Finished: 21 Dec 2026, 03:07:25 AEDT
 
 ## 21 Dec 2026 03:16 AEDT · STARTED · restart (S1-Build)
 STARTED 21 Dec 2026 03:16 AEDT · restart · Track A: C1 pinned comparisons once COORD activates drafts 1–14, then the C1 stack · Track B: AdmitNow-Field-Deadline (waits on the 89.4 decision), then AdmitNow-Field-AcademicEntry
+
+## STARTED 21 Dec 2026 03:29 AEDT · restart · reading the standing order, the newest releases and outboxes; then Track A C1 pinned comparisons in the reader container
