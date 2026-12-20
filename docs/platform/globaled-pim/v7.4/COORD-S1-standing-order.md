@@ -12,7 +12,7 @@ A scheduled task, **"COORD-S1 hourly coordination"**, runs this every hour in a 
 Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/globaled-pim/v7.4/`:
 1. `MANDATE-V743.md` and `MANDATE-ONDEMAND-V743.md`.
 2. This file.
-3. The lanes' standing orders: `S1-Build-standing-order.md`, `S2-Build.md`, `S3-FieldConfig.md`.
+3. The lanes' standing orders: `S1-Build-standing-order.md`, `S2-Build.md`, `S3-FieldConfig.md`, `S3-UniAdmit.md`.
 4. `RECIPE-ADMIT-NOW-FIELD-CONFIG.md`, `RUNTIME-INVENTORY-V743.md`, `coord-s1/2026-12-19/V743-UNTETHER-PROGRAMME.md` and `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`.
 5. `coord-s1/mailbox/COORD-S1-LOG.md`: your last run's line.
 
