@@ -49,3 +49,6 @@ Admit every value a university publishes, from its own stored pages, verified, a
 - **UNTETHER-01** (`globaled-pim/v7.2/coord-s1/2026-12-19/V743-UNTETHER-PROGRAMME.md`): one generic core, configuration extracted from code, one cutover, then retirement.
 - **On-demand design:** `globaled-pim/v7.2/coord-s1/2026-12-20/V743-ONDEMAND-RUN-DESIGN-AMENDMENT.md`.
 - **Decision note:** `globaled-pim/v7.2/coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`.
+
+## 7. On-demand admission
+Read `MANDATE-ONDEMAND-V743.md` for the on-demand job: how it is called, overwriting, the container route, and how the engine and the throwaways are kept apart.

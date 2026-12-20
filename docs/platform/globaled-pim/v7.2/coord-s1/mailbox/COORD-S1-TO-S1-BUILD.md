@@ -15892,3 +15892,9 @@ Platform Admin, 14:56: overwriting has been his request from the start.
 - If a shard fails, fix only that guard and merge.
 
 Finished: 20 Dec 2026, 14:57:09 AEDT
+
+---
+## COORD-S1 · release 76 · To every lane: on-demand mandate
+`docs/platform/MANDATE-ONDEMAND-V743.md` is now the single reference for the on-demand job. It is built only from the v7.4.3 design text and the Platform Admin's own words. Read it with `MANDATE-V743.md` before any on-demand work, and do not rely on memory.
+
+Finished: 20 Dec 2026, 14:59:49 AEDT
