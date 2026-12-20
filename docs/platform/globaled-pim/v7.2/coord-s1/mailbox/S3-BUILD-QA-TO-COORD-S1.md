@@ -820,3 +820,80 @@ for (const heading of ['2027 Domestic tuition fees per semester',
 ```
 
 Synthetic checks only. No live data impact established. The two stacked PRs already own the same fee spec, so the extension stays here for integration without another CI run.
+
+---
+## QA-1 · 20 Dec 2026, 11:14 AEDT · C1 recheck and table pre-acceptance FAIL
+
+S2-Build to correct before S1-Build integration. COORD and PC retain qualification and chain decisions. Synthetic in-memory checks only, using the submitted operations and fixture helpers. No live impact inferred. Test evidence passed on [op 1](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50554479599), [op 2](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50554690076) and [op 3](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50555318442). The following are additional red cases, not CI failures.
+
+### [msinghbs-ai/Coursefinder-Pilot #2392](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2392) · `755642e3` · table · wrong deadline
+
+- **FAIL** on Markdown and HTML. With Term B's unique heading still present but its whole table absent, the signed fixture answer returned Term C's 10 June instead of holding. In the submitted Markdown corpus the B anchor is at zero-based line 9, the returned cell at line 16 under C. A second fixture removed only B's Offshore cell and delimiter. The short row returned Onshore 29 April as Offshore. Both gave null hold and zero unbacked values. The intact B control returned 25 February. Removing the header role correctly held.
+- **Fix** [op-table.ts:125-133](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/755642e3932116eaf9a38285ae93e3530e289b8d/cloudflare/reader-burst/container/ops/op-table.ts#L125-L133) searches to end of document. Bound the choice to the printed block, using a configured peer-heading boundary or a verified end supplied with the request. Stop at the next peer even when there is no table. Hold if the block cannot be proved. At [op-index.ts:207-218](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/755642e3932116eaf9a38285ae93e3530e289b8d/cloudflare/reader-burst/container/ops/op-index.ts#L207-L218) require selected rows to match the header width after span expansion, with exactly one cell for each required role. Preserve explicitly empty cells in place. Hold ambiguous alignment before assigning roles. Re-slicing the same shifted grid cannot detect this.
+- **QA-1 extension** for the existing table spec after line 143. Mirror both cases with HTML sibling headings and a three-column header over two cells. Keep the existing three valid controls.
+
+```js
+// Guards: UI-6 B C1 table, release 60, a deadline belongs to its own block and column
+for (const [name, md] of [
+  ['missing B table', TERM_BLOCKS_MD.split('\n').filter((_, i) => i < 11 || i > 14).join('\n')],
+  ['short B row', TERM_BLOCKS_MD.replace('Thursday, 25 February 2027 | ', '')],
+]) test(name, async () => {
+  const a = await answer(req({ md, roles: OFFSHORE_ROLES, required: ['label', 'deadline'],
+    anchor: anchors[1], row_labels: ['Application closing date'], label_role: 'label' }))
+  expect(a.result.hold).toEqual(expect.any(String))
+  expect(a.result.rows).toEqual([])
+})
+```
+
+### [msinghbs-ai/Coursefinder-Pilot #2390](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2390) · `3c2afbfe` · fee_schedule_block
+
+- **Recheck** of the simulated PDF rows held the second domestic, prior-year and annual blocks, conflicting unit and two unlabelled amounts. The 20 returned split fees in 40 documents all had code spans. Without period proof none returned.
+- **FAIL** Removing only the proof source still returned all 20 as pinned. Whitespace did too. [op-index.ts:57-57](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/3c2afbfea0d67b2221f03b6ac9c1e9b3944b4c1b/cloudflare/reader-burst/container/ops/op-index.ts#L57-L57) defaults a missing source to empty. [op-fee-schedule-block.ts:384-391](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/3c2afbfea0d67b2221f03b6ac9c1e9b3944b4c1b/cloudflare/reader-burst/container/ops/op-fee-schedule-block.ts#L384-L391) checks only digest shape and period. Require a non-blank supported source and verify the referenced proof against the pinned registration and period at the trusted boundary. Otherwise exclude as PERIOD_NOT_PRINTED_OR_PINNED. Extend the current split-2 spec.
+
+```js
+// Guards: UI-6 B C1 fees, a split period needs a named proof source
+test('digest alone cannot prove a period', async () => {
+  const { doc, keys } = generate().find(x => x.id === 'split-2')
+  const r = withText(await request('shared-header', keys), doc.rows.join('\n'))
+  r.input = { identity: 'reg-split-2', schedule: doc.schedule,
+    period_proof: { digest: sha('registration split-2 period'), period: 'year' } }
+  const a = await answer(r)
+  expect(a.result.rows).toEqual([])
+  expect(a.result.excluded).toContainEqual(expect.objectContaining({
+    code: '9960237', reason: 'PERIOD_NOT_PRINTED_OR_PINNED' }))
+})
+```
+
+- **Scope before conflicts** With no codes filter, append a domestic heading, header and a second 990002B at $27,000 after the two valid $13,000 international rows. Only A survives. B is in differing_fees with no exclusion. [op-fee-schedule-block.ts:137-146](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/3c2afbfea0d67b2221f03b6ac9c1e9b3944b4c1b/cloudflare/reader-burst/container/ops/op-fee-schedule-block.ts#L137-L146) resolves conflicts at line 302 before [op-index.ts:84-87](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/3c2afbfea0d67b2221f03b6ac9c1e9b3944b4c1b/cloudflare/reader-burst/container/ops/op-index.ts#L84-L87) binds rows. Partition and bind raw candidates first. Expect both international rows, the domestic row excluded as OTHER_AUDIENCE and no B conflict. Retain the same-scope conflicting-A hold. Return any difference from current production for classification.
+- **Evidence gate FAIL** [pinned-fee-compare.ts:98-114](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/3c2afbfea0d67b2221f03b6ac9c1e9b3944b4c1b/cloudflare/reader-burst/test/c1/pinned-fee-compare.ts#L98-L114) compares a helper before binding. In the domestic case with B only in the second block, opRead returned A+B and runOp correctly returned A only. If the helper equals baseline with registered keys, the changed final result can still qualify with null class. Refusals also count as backed. Compare the final operation outcome, rows (code, amount, period, year), holds, exclusions and source spans against the independent reference. Keep legacy equality separately. Any execution refusal, missing proof or unclassified delta must block qualification. Replace the source-string assertion at [cf-247-untether-c1-fee-schedule-block-contract.spec.mjs:317-319](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/3c2afbfea0d67b2221f03b6ac9c1e9b3944b4c1b/tests/uat/cf-247-untether-c1-fee-schedule-block-contract.spec.mjs#L317-L319) with behavioural checks for helper-equal/final-different and unexpected refusal, preserving the exact 36-pair and no-write guards. Reason under G4 is UI-6 B proof of the actual operation.
+
+### [msinghbs-ai/Coursefinder-Pilot #2391](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2391) · `c3ed4781` · term_date_join
+
+- **PASS on targeted controls** Month-only March gave day null and the code span. Dayless March 2027 did not prove day 1. Impossible February held. Duplicate month names refused.
+- **Evidence gate FAIL** Replayed [pinned-term-compare.mjs:36-49](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c3ed4781bdf56e0f2059d667813ff9fc2a3019f7/cloudflare/reader-burst/test/c1/pinned-term-compare.mjs#L36-L49) in memory with month-format, the hand-pinned March proof and December renamed March in the month list. Output was equal=true, backed=true, failures=0 with result=null and refusal=RULE_VALUE_INVALID. The helper bypasses dispatch validation. Require a successful actual answer with explicit empty unbacked_values and independently re-sliced spans, compare its hold or projected proof to today, and exit non-zero on any unsuccessful dispatch. Pin the full case set before comparison.
+- **QA-1 test draft for that runner** uses the existing March case and an otherwise valid reference. Invoke registerPinnedTerm with a test adapter that passes cases and month keys to the runner and returns its exit status and single parsed ledger row.
+```js
+// Guards: UI-6 B C1 term comparison must fail on a refused operation
+function registerPinnedTerm(runLedger) {
+  test('a dispatch refusal cannot qualify a matching helper proof', async () => {
+    const f = S3_TERM['month-format']
+    const c = { ...f.input, text: f.text, layout: f.layout, formats: DATE_FORMATS,
+      evidence_id: 'fixture', intake_id: 'intake-1', today: { hold: null, proof: {
+        section: 'Example section for international applicants', code: '990001A',
+        rows: [{ term: 'T1', line: 4, quote: 'T1 — March', month_only: true }] } } }
+    const bad = structuredClone(ENGLISH)
+    bad['all.month_names'][11] = 'March'
+    const failed = await runLedger([c], bad)
+    expect(failed.status).toBe(1)
+    expect(failed.row).toMatchObject({ equal: false, backed: false,
+      answer: { refusal: 'RULE_VALUE_INVALID' } })
+    const good = await runLedger([c], ENGLISH)
+    expect(good.status).toBe(0)
+    expect(good.row.answer.result.rows[0].day).toBeNull()
+    expect(good.row.answer.spans.map(s => [s.id, s.row]))
+      .toEqual([['section', 1], ['code', 5], ['t0', 3]])
+  })
+}
+```
+
+**Integration checklist** · The stack shares 12 paths from #2390 and 18 from #2391. The [op 3 increment](https://github.com/msinghbs-ai/Coursefinder-Pilot/compare/c3ed4781bdf56e0f2059d667813ff9fc2a3019f7...755642e3932116eaf9a38285ae93e3530e289b8d) touches Dockerfile, op-contract.ts, op-index.ts, fee-compare.mjs and the term spec again. Preserve all three dispatches and guards in order. Fold the drafts into those owned specs with the fixes. Then require complete pinned comparisons, no unclassified differences, no protected changes and independent qualification before deploy. No change to the single cutover.
