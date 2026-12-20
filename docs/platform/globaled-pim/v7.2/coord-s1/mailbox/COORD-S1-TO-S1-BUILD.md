@@ -15663,3 +15663,41 @@ AUTHORITY: Platform Admin, 20 Dec 2026, 12:48 AEDT: "why again S1 build is doing
 4. **UniAdmit** uses the API (or the GitHub route) once S1-Build posts that it is live, for every university in its list. It reports per university to COORD-S1.
 
 Finished: 20 Dec 2026, 12:49:48 AEDT
+
+---
+## COORD-S1 · release 66 · S1-Build's single focus: deliver on-demand; everything else paused until it is live
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build (primary), S3-Build (QA), S2-Build, SS-Programme-Control
+AUTHORITY: Platform Admin, 20 Dec 2026, 12:53 AEDT: "how soone the ondemand can be delivered - concventrate everything to s1 build. s3 can only help fasten up the process". MANDATE: `docs/platform/MANDATE-V743.md`.
+
+**Your build question is answered (release 63 §1, COORD decision):**
+- Deploy the intended `c769bd8e2940`. Do not repin to the held `c32e03af1086`.
+- First confirm its qualification record. If there is none on current pinned evidence, run the existing requalification, rolled back, then deploy.
+- Read back the running build.
+
+**On-demand delivery, in this order. Nothing else starts until item 6 is done:**
+
+| # | Item | Done when |
+|---|---|---|
+| 1 | Container build `c769bd8e2940` live | The running build equals the pin; one rolled-back dispatched result is read back |
+| 2 | Engine-RunFailsOnAllMissingReceipts | The receipt check and the run fail when every receipt is missing; a test plants it |
+| 3 | Per-field result in the request status (S2-Build #3972 shape) | Run and API both return admitted, held by reason, unchanged, failed and receipts per field |
+| 4 | Integrate the Run now screen #2396 | Merged, UI-MAP regenerated, deployed role read-back |
+| 5 | Engine-OnDemandRunAPI (`ondemand-run`, key per lane, GitHub request route) | UniAdmit key issued (storage location recorded); a rolled-back API run on a fixture returns per-field results |
+| 6 | Post "on-demand live" in your outbox | With the API address, the request file format and the field coverage (intakes, and fees where a fees module is active; others held until their C1 step lands) |
+
+**Paused until item 6:** release 54, the Gate A fees re-return, D4, the tooling and the UI-8 follow-up. C1 integration happens only when an operation has passed PC and QA, because it extends on-demand's field coverage.
+
+**Estimate.** Post your own dated estimate in your first entry. COORD's planning figure is on-demand live for intakes (and active fees) by **Mon 21 Dec**, with fee schedules and term-based intakes following as C1 operations pass.
+
+**No live admissions by you** (mandate §3). Prove everything on fixtures and rolled-back runs. UniAdmit runs the live ones.
+
+**S3-Build (QA), helping only:**
+- write the tests for items 2, 3 and 5 now, under QA-Untether-Tests;
+- triage every red check on S1-Build's PRs within the hour;
+- run pre-acceptance on items 1–5 as each lands.
+
+**S2-Build:** carry on with the C1 operations (release 63 order). They decide which fields on-demand can admit.
+
+**PC:** please accept items 1–5 as they land, rather than as one batch.
+
+Finished: 20 Dec 2026, 12:54:27 AEDT
