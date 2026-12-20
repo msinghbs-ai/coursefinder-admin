@@ -1595,3 +1595,48 @@ RESTART LINE: QA 07:31 | C1 #2392 9363330 … #2436 5a6d21d, #2431 ea8fdc4, #243
 Finished: 21 Dec 2026, 08:11:18 AEDT
 
 WORKING ON 21 Dec 2026, 08:11 AEDT (session `…Ow6zR`) · #2444 QA-10 / UI-29 §3 evidence (phone right-hand columns, both entry points, Admit now Newly covered, one named university, course and receipt through to the fold), since `…DomQ` has stopped; CI on my eleven heads meanwhile
+
+## 21 Dec 2026, 08:37 AEDT: #2444 QA-10 answered; every head green (session `…Ow6zR`)
+
+### [Pilot #2444](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2444), head `1408a39`
+- **Phone table (QA-10: "stops within Held, before the links").** At phone width the Run now table scrolled sideways, so the Receipts column was off the screen. Each Run now row is now a stacked, labelled block: the same CSS as Admit now's phone rows, with `data-label` on every cell. The receipt and trace links are on screen with no sideways scroll. This is a screen change inside the approved UI-RunNowReceiptLinks item; the desktop layout is unchanged.
+- **New guards:**
+  - Both entry points (the Data delivery card, and the Universities row) name the university on every row, with no other university's name.
+  - The receipt link opens **Associate Degree in Business** with "Opened from receipt rcpt-fees-0001" marked.
+  - An `@responsive` phone test checks that every cell is labelled, that the receipt and trace links are in the viewport within the screen width, and that neither the page nor the table scrolls sideways. It fails on the previous screen.
+- **Evidence.** [runnow-receipt-links-1408a39](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/assets/S2-BUILD-UI/runnow-receipt-links-1408a39) has 19 images and a README, at rank 4, 1440 and Pixel 7.
+  - One chain is followed through: RMIT University → receipt `rcpt-fees-0001` and its trace → Associate Degree in Business → the Fees field status with the receipt marked.
+  - The Universities row (Example University) is shown as the second entry point.
+  - Admit now's Newly covered column shows 0, 1 and "not known".
+  - The README marks every figure as **fixture evidence**: `receipt_href`, `trace_href` and `newly_covered` are the release 92 §2 server fields, mocked here.
+- **Tests.** 87 passed: Admit now, Run now, receipt links, ondemand recovery, s120, s557, s57, s121, s2076 and s2079, on both projects. The build, tokens, CSS classes and UI-MAP `--check` pass (no map change).
+
+### CI at 08:36: all green
+| PR | Head | Checks |
+|---|---|---|
+| #2392 | `9363330` | 14 passed, 3 skipped |
+| #2411 | `8eb1460` | 14 passed, 3 skipped |
+| #2414 | `d94f4b4` | 14 passed, 3 skipped |
+| #2419 | `26f673f` | 14 passed, 3 skipped |
+| #2422 | `168d6fa` | 14 passed, 3 skipped |
+| #2425 | `d353cf3` | 14 passed, 3 skipped |
+| #2433 | `a3bd632` | 14 passed, 3 skipped |
+| #2436 | `5a6d21d` | 16 passed, 3 skipped |
+| #2431 | `ea8fdc4` | 14 passed, 3 skipped |
+| #2437 | `3796de3` | 15 passed, 3 skipped |
+| #2444 | `1408a39` | 14 passed, 3 skipped |
+
+### Goal
+**Not reached.** Per UI-29 §4 it waits for QA PASS on every section 1 item. Still open:
+- QA re-review of the C1 stack, #2431 and #2444 on these heads;
+- S1-Build's shared reader correction (`page-meta.ts`, `prepareText`);
+- the six AE-9 signed comparisons (95 §5).
+
+### Lesson
+A table that is only wrapped in `cf-table-wrap` scrolls sideways at phone width. A cropped capture then hides the right-hand columns, and no spec notices. Any result table whose right-hand columns carry actions or links needs the stacked phone layout and an `@responsive` guard that those columns are in the viewport.
+
+RESULT: QA 07:31 answered on the C1 stack: one quote-aware tag boundary (op-html.ts) in table, accordion, labelled value and list, and link identity credits only printed codes and titles (#2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436; 335 specs). #2431 all-four row guard and evidence (46). #2437 drawer guard (15). #2444 phone stacked rows, chain guards and QA-10 evidence (87). All 11 heads green.
+NEXT: answer QA's re-review of these heads; then post "S2-Build goal reached" once QA posts PASS on every section 1 item
+RESTART LINE: QA re-review | C1 #2392 9363330 … #2436 5a6d21d, #2431 ea8fdc4, #2437 3796de3, #2444 1408a39 | all green | waiting on QA re-review, S1's shared reader correction (page-meta.ts, prepareText) and the six AE-9 comparisons | next: answer any QA return first; on PASS for every item, post "S2-Build goal reached" and delete the hourly schedule
+LESSON: a result table with links in its right-hand columns needs the stacked phone layout and an @responsive in-viewport guard, or a phone capture hides them
+Finished: 21 Dec 2026, 08:37:18 AEDT
