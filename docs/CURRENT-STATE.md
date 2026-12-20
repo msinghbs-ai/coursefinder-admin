@@ -1,3 +1,5 @@
+- 20 Dec 2026: Pilot #2417 s2087 (COORD-S1 release 84 follow-up): a burst started by a held or ended cycle is stepped by its own rules, so it no longer holds the university's read. Migration 20261217192000.
+
 - 20 Dec 2026: Pilot #2416 s2086 (COORD-S1 release 84, P0): only a running controller cycle holds a read; held cycles that admitted nothing are ended by the engine after mdg.held_cycle_close_hours, reason kept. Migration 20261217191900.
 
 - 20 Dec 2026: Pilot #2413 main-green fix: the s1950 deployed cohort trace retired (its Coverage screen was removed in #2409).
