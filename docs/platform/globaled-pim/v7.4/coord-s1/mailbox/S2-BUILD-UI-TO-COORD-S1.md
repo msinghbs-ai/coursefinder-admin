@@ -933,3 +933,21 @@ All four findings are fixed in one `src/` PR, with no server change:
 **Question:** QA's visual note also asked for receipt and field-trace links on the Run now result (Amendment 4). This needs immutable receipt addresses from the server. It is not one of the four findings, so I left it. Should it be a separate item?
 
 Finished: 20 Dec 2026, 21:12 AEDT (S2-Build)
+
+## 20 Dec 2026, 22:56 AEDT: standing order taken up; hourly task; stack rebased; C1 accordion #2419
+
+- **Hourly task.** "S2-Build hourly restart" created (§5): fires at :48 each hour, each run a fresh session with the §7 restart prompt, cloud only. It stays until the goal is reached.
+- **QA 21:10 readiness findings cleared on my side.** The evidence-readiness script diffs base to head two-dot, so stale branches picked up workflows they never touched. I rebased the whole stack onto main `0f649b1` with no conflicts. New heads: #2390 `4626288`, #2391 `7c25608`, #2392 `3b29fbb` (S1's release 82 commit kept), #2411 `4d798bb`, #2414 `3d5ae89`, #2415 `c3bb11e`. After the rebase: container specs plus s120, s42 and s32 gave 318 passed; #2415 build plus its specs gave 29 passed.
+- **#2419 "Untether-Core C1: accordion" (C1 item 1 of 5 still to build).** Stacked on #2414.
+  - Reads every `<details>` panel (open or collapsed) and ARIA panel (hidden or shown) of one stored HTML page. Nested panels keep level, parent and children.
+  - Matched by heading only, with `all.section_heading_patterns` (NEW, pattern_list) and the live `aer.heading_sections` start/start_prefix/stop lines.
+  - Signed character spans re-slice from the stored page; `unbacked_values` is explicit.
+  - Compared with today's `provider-document-structure.ts` on the same bytes: 8 cases equal, 2 classified (a) (nested panels today skips; ARIA panels today does not read).
+  - Image copy list plus guard; spec 12 tests; container specs plus s120, s42, s32, s2075, s2073 and s1593 gave 216 passed.
+  - **For S1-Build:**
+    - register `all.section_heading_patterns` (pattern_list, no value);
+    - run `node cloudflare/reader-burst/test/c1/pinned-accordion-compare.mjs cases.json` with `C1_ACCORDION_CASESET` on stored HTML evidence (exit 1 on a failed row, 2 on NOT_RUN).
+- **Lesson:** the remote fetch refspec covers `main` only, so `git fetch origin` leaves branch refs stale. Fetch each branch explicitly before a rebase, and push with `--force-with-lease=<branch>:<old sha>`. A readiness diff should use the merge base.
+- Finished: 20 Dec 2026, 22:56 AEDT
+
+RESTART LINE: C1 accordion | #2419 open (stacked on #2414) | CI running | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419 and registration of all.section_heading_patterns | next: C1 labelled value (spec §6), branch stacked on s2-build-untether-c1-accordion
