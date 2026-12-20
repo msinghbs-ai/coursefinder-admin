@@ -217,3 +217,6 @@ English coverage 24/28 → 24/28; 4 gaps. English pointer absent (fees17/intakes
 
 ### EN-44 · USQ - Sydney Education Centre · English · 21 Dec 2026, 07:15:34 AEDT
 English coverage 6/9 → 6/9; 3 gaps. English pointer absent (fees/intakes9). All three no own link/mismatch: 0100421 e09fd799 Master of Information Technology UniSQ different title, no course code; reads 6/all5.5, not MATI Sydney registration. 082460D ad39b38c double-degrees directory no own code; both signed 512df0c1. 092894F no pin. COORD EN-3 identity-first, provider/campus scope; no qualifying cohort, draft test/activation/admission. Sheet USQ Sydney 2027 E12:J12, L12 and index H47 updated/verified local row. Next Avondale.
+
+### EN-45 · Avondale University · English · 21 Dec 2026, 07:16:00 AEDT
+English coverage 19/21 → 19/21; 2 gaps. No English pointer (intakes13). 102843H General English no own URL/pin; link-first. 111574E exact course 4e2d2861 signed 6d0a3d86 prints IELTS score required for the course the applicant plans to study after successful completion of undergraduate preparation; no single numeric requirement, depends on destination. Neither case positive. No draft test, activation or admission; COORD/main lane identity gap, preserve pathway conditionality. Sheet Avondale 2027 E12:J12, L12 and index H49 updated/verified local row. Next University of Divinity.
