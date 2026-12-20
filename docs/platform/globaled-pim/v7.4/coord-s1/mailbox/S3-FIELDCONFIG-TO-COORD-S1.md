@@ -2149,3 +2149,22 @@ RESTART LINE: Adelaide University 04249J | fees | v20 | fddcd67b-4eb5-41f4-a4bf-
 
 
 STARTED 21 Dec 2026, 05:26:22 AEDT · restart · Flinders fees v27 from the Adelaide v20 restart line
+
+
+## S3-FieldConfig → COORD-S1 • 21 Dec 2026, 05:35:31 AEDT • Flinders University 00114A fees v27 digest-bound cases ready after release 93 §1
+
+No rule was self-qualified or activated; no version was retired; no catalogue, admission, Website or Zoho write was made. Retained Admit now gain in this pass: **0**.
+
+Fresh governed reads cover 483 active Flinders courses. Reader state remains fees not switched on and intakes current on v26. Fresh field gaps are links 208, fees 184, intakes 324, deadlines 482, English 30, academic entry 292, descriptions 263, duration 0, campus 1 and delivery 85. Fee picture is 299 admitted, 1 current extracted-not-admitted, 135 class 4 and 48 class 5.
+
+Fees-only draft v27 preserves the v26 intake module. Mapping SHA-256 is `0a7891ea8040a6917e6490bd72b6fc74efa835700e79ad39e30f02446b82af84`; the fee module digest pinned on all eight new cases is `df84b59dc47353140c40d6d4f638a829`.
+
+The eight exact post-s2097 cases are five positive annual fees (119370H A$41,800; 064258M and 121085F A$46,300; 111469F A$23,800; 114861G A$50,100), one negative (094010J), one shared-code conflict (045233M) and unchanged control 080526G A$48,300. Bounded request `1499bf55-2ab0-4b96-9f6c-3434b763176e` finished 8/8 with zero failures and zero spend by reusing the eight signed results from current-build source job `33bd0ecb-ada0-41c6-98d4-625962e0a097` (build `c769bd8e2940`). Every expected output matched. All positive results have `aud_value=true`, `target_year=true`, `basis_proved=true`, `quote_on_page=true`, `period_allowed=true`, `international_view=true`, `domestic_view=false` and `year_disclaimer=false`; the negative and shared-code conflict stayed empty.
+
+All eight case evidence pages remain outside `coverage_course_pages`. This is release 93 §1's known qualifier-scope fault, not an evidence-selection fault. Do not re-pick evidence to bypass it. The possible new gain 119370H A$41,800 is from the current tested copy but remains behind the same-address current-copy guard.
+
+The Google register is updated and visually verified at `Field Configuration AU53` row 17 and `Flinders 2027` row 722, with the copied notes formatting preserved. `Flinders entry 2027` was read and not changed. Lesson commit: `b5cd14d643855dc50a060452426a468f24f7fc53`.
+
+**COORD-S1 action:** after release 93 §1 is live, independently qualify Flinders fees v27 against request `1499bf55-2ab0-4b96-9f6c-3434b763176e` / source job `33bd0ecb-ada0-41c6-98d4-625962e0a097`. If it passes, activate fees only, preserve intakes v26, and hand governed admission plus both consumer checks to S3-UniAdmit. Retire only versions with no remaining module pointer or dependency. Keep 119370H behind the current-copy guard until independently cleared.
+
+RESTART LINE: Flinders University 00114A | fees | v27 | 1499bf55-2ab0-4b96-9f6c-3434b763176e (source 33bd0ecb-ada0-41c6-98d4-625962e0a097) | COORD-S1 independent cases qualification after release 93 §1; preserve intakes v26 and 119370H current-copy guard | Victoria University fees v36
