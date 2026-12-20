@@ -179,3 +179,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:06:44 AEDT · EN-27 Charles Darwin: A 2027 course page can still expose a domestic view; mobility explicitly depends on courses undertaken, so fixed undergraduate/postgraduate policy cannot be assigned to all exchange registrations.
 
 - 21 Dec 2026, 07:07:17 AEDT · EN-28 Excelsia: English-language training level and exit-score tables are not academic entry IELTS minima. Exact old teacher award scores cannot be copied to replacement CRICOS.
+
+- 21 Dec 2026 · AE Federation · signed 5191e5b4 and historical 39d64629/b5f05ccc: both India and Nepal HE diploma pathways explicitly unavailable; UG and Global diploma/UG scores have distinct qualifications and scales. Global rows were absent from the historical typed extractor despite printed IB/GCE. Two exact current course cases retain international Year12 equivalence / research-degree alternatives; sibling course IDs and domestic-only copies fail identity/audience. Never fill an excluded diploma or infer a country-specific score; preserve F7 and require current case/companion proof.
