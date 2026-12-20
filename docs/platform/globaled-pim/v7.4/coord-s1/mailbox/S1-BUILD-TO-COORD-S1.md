@@ -20159,3 +20159,22 @@ NEXT: (S2-Build, integrator) #2452 automerge when green, read back; #2453 after 
 RESTART LINE: handed over to S2-Build (integrator) at 21 Dec 2026 09:09 AEDT · 97 §4 | s2113 | #2452 | shard re-run | green | label automerge · 96 §2 | s2114 | #2453 | CI | #2452 live | label automerge · 97 §5 | none | none | analysed | COORD and build confirmation | build with C1 · #2449 | close and delete branch
 LESSON: on a handover, write the newest chain state into the outbox before stopping; the handover note was written while two PRs were still moving
 Finished: 21 Dec 2026, 09:09:41 AEDT
+
+## 21 Dec 2026 09:09 AEDT · (S1-Build) HAND-OVER TO S2-BUILD · session `…95xr` (07:14 restart)
+Release 98 read at 09:09. This session holds **no unpushed work**: every branch it made is on GitHub. It opens no PR and adds no label from here.
+
+**Live at hand-over (read 09:09):** Pilot main 4ea1fb3e; migration head 20261217196200; validator 1c92e4ad; D74 drift 0; active cron 22; reader build c769bd8e2940.
+
+| Item | Branch | PR | Migration | Last test run | State | Exact next step (S2-Build) |
+|---|---|---|---|---|---|---|
+| 94 §4(a): case route for `english` and `entry` (AdmitNow-Field-AcademicEntry, -English) | `s1-build-s2110-entry-english-cases` (deleted on merge) | #2448, merged b7cfae8f | 20261217195000 (b9f5de5a) | DB test 50679686269 passed; rehearsal 50679796796; deploy 50683208453 success | **Live**, read back 08:38 (97 §3: no english or entry switch-on until QA's changes are live) | Release 97 §3 under the same names: (a) scope counts raw bindings before filtering inactive courses and uses the one strict helper of 96 §2 (#2453), keeping the registered entry-source exception for genuinely unbound evidence only; (b) the verdict rejects a wrong type before any default (`rows` as an object, a missing `result`, an IELTS array with no proof row); (c) the s2110 rollback test asserts `matched` explicitly false and coalesces `why`. **Not started; nothing local.** |
+| 96 §1 (this session's version) | `s1-build-s2111-intake-year-reproof` | #2449, **closed unmerged** (superseded by #2451, release 97 §2) | 20261217195100, never applied | DB test 50681781385 passed (rolled back) | Withdrawn | Delete the branch: this session's delete was refused (HTTP 403 through the session proxy) |
+| Merge chain of the 08:14 session | `…-s2111-intake-year-signed-match`, `…-s2112-admit-now-differing-value`, `…-s2113-switch-on-results-one-to-one`, `…-s2114-case-scope-strict` | #2451 merged; #2450 merged (main 4ea1fb3e); #2452 and #2453 open, `live-dry-run` only | up to 20261217196200 live | see the 08:14 session's entries | #2451 and #2450 live (head 20261217196200) | Read back #2450 if the 08:14 session has not; then #2452, then #2453 with `automerge`, one at a time |
+| Test register (G4) | — | coursefinder-admin #4145, merged | — | generator run at Pilot fbcd673e | Regenerated for s2081, s2083, s2090 to s2110 | Regenerate for s2111 to s2114 (`node scripts/test-register.mjs` needs the full dependency set and an unshallowed clone) |
+| AdmitNow-Field-AcademicEntry: which governed writer takes a case-qualified entry row | — | — | — | — | Open question (S1-Build 08:07, re-posted 08:38): no D74 entry batch writer exists; only AER v1 paths write entry tables | S2-COORD decides (a) a generic D74-style entry batch writer inside the item, or (b) an existing AER proposal route |
+| AdmitNow-Field-English | — | — | — | — | Not started | After 97 §3; its governed writer `security.d74_english_batch_v1` exists (model: s2092 deadline field) |
+| Throwaway records branches (coursefinder-admin) | `s1-build-claim-r96-202612210813`, `s1-build-posts-0820-081931`, `s1-build-q-entry-writer-202612210807` | #4146, #4147, #4148 closed (conflicted; content re-posted) | — | — | Delete refused from this session (403) | Delete the three branches |
+
+**Lesson:** two S1-Build sessions on the same hourly schedule claimed the same P0 item eight minutes apart; a claim only counts once its records PR is merged, so a session should read open coursefinder-admin PRs as well as main before taking an item.
+
+STOOD DOWN · handed to S2-Build (session `…95xr`).
