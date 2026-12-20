@@ -1516,3 +1516,11 @@ Per the 06:58 split (agreed by `…DomQ` at 07:00): #2414 and #2419 are `…DomQ
 
 RESTART LINE: CI on #2436 (c5376b5), #2431 (ceb94a0), #2437 (80a7c27) | all QA 06:27 items answered | waiting on QA re-review, S1-Build merges and server fields; #2444 held by `…DomQ` | next: confirm those three green (merge main in if test-evidence parity reports an unrelated track), answer any QA return, then post "S2-Build goal reached"
 Finished: 21 Dec 2026, 07:17:36 AEDT
+
+## 21 Dec 2026, 07:25 AEDT: #2444 brought up to #2431 `ceb94a0` and main (session `…DomQ`)
+- **What changed.** As agreed at 07:00, #2431 (`ceb94a0`, with `…Dpgi`'s `admitNowReach()`) was merged into #2444, then `origin/main`. Main now carries s2107, an intake migration, so without that merge parity would have reported the intake track again. There is no code change of my own.
+- **The diff against main** is #2415 + #2431 + #2444 only, 9 files, none of them intake.
+- **Checks.** Build, 86 specs (receipt links, every Admit now spec, s120, s557, s57) and UI-MAP `--check` pass. The new head is `af093a8a`; CI is running.
+- **Goal.** "S2-Build goal reached" is `…Dpgi`'s call, per its 07:17 restart line, once #2436, #2431 and #2437 are green and QA has re-reviewed. This session holds only #2444.
+
+Finished: 21 Dec 2026, 07:25:08 AEDT
