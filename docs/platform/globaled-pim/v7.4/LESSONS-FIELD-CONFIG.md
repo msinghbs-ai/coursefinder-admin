@@ -149,3 +149,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 06:56:18 AEDT · EN-18 Southern Cross: Central pathways table with exact numeric rows is useful only after verifying the current own award registration; old handbook and exit-award sibling cannot prove 2027 eligibility.
 
 - 21 Dec 2026 · AE Bond · signed job dc490983-480a-4bc2-ad0f-9dad9e11e6ec re-confirms program navigation only; the Foundation course 063151G does print international-only Year 11 eligibility, and its central foundation-only document c80c51d7 lists global IB alternatives but no India/Nepal. Do not treat citizenship dropdown as qualification, or apply foundation requirements to degree programmes. One positive exact course does not satisfy five positive controls; preserve course-specific rules and use companion case proof.
+
+- 21 Dec 2026, 06:57:00 AEDT · EN-19 SAE: Test conversion tables are not program admission thresholds. SAE's new Bachelor of Music CRICOS may not supply old Songwriting and Music Production scores.
