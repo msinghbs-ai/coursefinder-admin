@@ -1247,3 +1247,5 @@ RESTART LINE: C1 PDF cell grid (option A, UI-24 §1) | #2415 (1419245f, green), 
 - **#2433** was fixed the same way at `14fd06a2`. **#2415** is green at `1419245f`.
 
 RESTART LINE: C1 PDF cell grid (option A, UI-24 §1) | #2415 (1419245f, green), #2431 (b90d1a93, CI running), #2433 (14fd06a2, CI running) open | QA on #2415 and #2431 | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425, #2431, #2433 | next: start C1 PDF cell grid on a new branch s2-build-untether-c1-pdf-cell-grid stacked on s2-build-untether-c1-band-ladder: pdfTableCells in pdf.ts (additive), byte-for-byte guard on pdfTables and pdfTablesScoped, op-pdf import file on the copy list; not started
+
+STARTED 21 Dec 2026, 02:49 AEDT · restart · C1 PDF cell grid (option A, UI-24 §1); #2415, #2431, #2433 checked first (no new QA return after 02:18)
