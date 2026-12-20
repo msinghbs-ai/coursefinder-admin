@@ -1435,3 +1435,14 @@ RESTART LINE: #2437 | 0eee1c00 | CHANGES | S2 on role evidence, course scope and
 // Guards: release 94 §1 and QA-9. Hold aggregates and job results fixed. Remove all result rows, duplicate one while dropping another, and swap one positive/empty designation pair. Each must refuse without changing the active mapping. Reordering the same exact rows remains valid.
 
 RESTART LINE: s2106 | f28aac49 | CHANGES | S1 on the rollback fixture and saved cases | recheck the corrected switch-on head and CI
+
+
+## 21 Dec 2026, 06:29:56 AEDT · QA-9 · s2106 a669059b · CHANGES
+
+**New [rollback failure, job 156350871676](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50669743756/job/156350871676) at 06:29:23 AEDT.** The positive-to-empty correction cleared 23514. Now HTTP 400, SQLSTATE 55000, cannot update view reader_job_item_results, before CASE_RECHECK_FAILED is asserted. Fixture defect at [s2106_case_switch_on.sql:74](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/a669059bebcbf4ff819e67b924ae9252e4325dd8/supabase/tests/s2106_case_switch_on.sql#L74-L80), repeated in [the 32 mutations at line 104](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/a669059bebcbf4ff819e67b924ae9252e4325dd8/supabase/tests/s2106_case_switch_on.sql#L98-L114). All seven static contract cases passed in offline replay, which does not exercise this write.
+
+**S1 fix both sites.** [s1586 lines 190–195](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/0e47ee6a48ab43ddfec26870b644035b7f0f0248/supabase/migrations/20261213049000_cf247_s1586_reader_p0.sql#L190-L195) join job items to stored results. Within the rollback fixture, resolve the selected job item and successful result by evidence ID, route and result_reader_version = reader_version. Mutate an isolated fixture copy in reader_job_results and point only the test item at it, leaving the shared original intact. Check one target, verify the changed flag through the view and restore the positive after each sub-block. Do not assume stored_by_job equals the requesting job on reuse. No view trigger or permission change. Require the full matrix and downstream scope controls before a pass.
+
+**C1 update.** [#2436 238e8deb](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/50667500147/job/156349349842) finished green, 7,646 passed with zero failed, skipped or flaky. This clears CI only. The additional GOLD2 counterexample remains.
+
+RESTART LINE: s2106 | a669059b | CHANGES | S1 on job-result fixture | verify release 94 §1 rollback and the complete 32-mutation matrix
