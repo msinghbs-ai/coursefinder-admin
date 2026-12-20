@@ -239,3 +239,6 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:19:43 AEDT · EN-53 UQ College: A four-course provider cannot supply five distinct positives; record genuine small-provider qualification constraint and distinguish no missing data from a proven live reader.
 
 - 21 Dec 2026, 07:22:25 AEDT · AU53 EN reconciliation: A bound status can be deceptive; exact signed CRICOS extraction disclosed 8 conflicting UNSW linked cases. Distinguish link-first, nonexact binding, unsigned, and signed-no-IELTS (needs companion; not proof of absence). Melbourne EN-2 proof job 06a16607 remains held; classify the remaining keys without replay.
+
+
+- 21 Dec 2026, 07:33:58 AEDT · University of Canberra · intakes · FC-9 listed nine rows, but persistence held 51 day-level rows across 30 courses and all 30 already retain active exact 2027 intakes. Active/current v13 and approved evidence e145317e already prove starts; the missing field is application deadline. Treat a coordination cohort count separately from persistence and catalogue coverage, and keep course-specific or online deadlines scoped to their printed courses.
