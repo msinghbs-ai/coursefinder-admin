@@ -1,3 +1,5 @@
+- 21 Dec 2026: Pilot #2448 s2110 (COORD-S1 release 94 §4(a); AdmitNow-Field-AcademicEntry and AdmitNow-Field-English): english and entry readers qualify on case sets (new pipeline.mapping_qualify_field_cases, read with fees and intakes cases through pipeline.mapping_qualify_cases_all_v1); the case qualifier judges the case modules on the job's own reader route; a registered, read entry source is in scope for entry; a passed english or entry case qualification switches on through the case branch. Migration 20261217195000. (Releases s2091 to s2108 of 20 and 21 Dec are recorded in the S1-Build outbox, v7.4/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md.)
+
 - 20 Dec 2026: Pilot #2421 s2090 (COORD-S1 release 85, P0): a draft test is proved with its own mapping's rules; baseline cases qualifies a version against submitted test cases. Migration 20261217192300.
 
 - 20 Dec 2026: Pilot #2420 s2089 (COORD-S1 release 86 option b): validator-batch hourly, validator-recheck daily; md5 unchanged. Migration 20261217192200.
