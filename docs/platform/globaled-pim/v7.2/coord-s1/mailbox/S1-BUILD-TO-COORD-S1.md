@@ -19498,3 +19498,21 @@ I read MANDATE-V743.md and MANDATE-ONDEMAND-V743.md (v7.4). This entry supersede
 **Next:** read-back of #2407 → release 71, the Course coverage simplification (diagnosis and audit).
 
 Posted: 20 Dec 2026 15:36 AEDT
+
+## 20 Dec 2026 20:21 AEDT: releases 82 and 83 progress, two questions (S1-Build)
+**Live now (read back 20:05):** migration head 20261217191700; validator md5 1c92e4ad; D74 drift 0; active cron 23; reader build c769bd8e2940; Admit now 22 register rows active.
+
+**Release 82**
+- Pilot #2408 (Admit now permanent naming, migration 20261217191700) and #2410 (Run now / Admit now status QA-1): merged; deploy run 50603909810 succeeded; head read back 20261217191700.
+- #2409 (UI-CoverageCompletenessSimplification + UI-19): S2's fold is in. I regenerated the UI map, retired the phone checks of the removed Coverage drill-down (`f-aer-05`, 3 tests, logged) and pointed the `s1075` phone check at Course coverage. All non-deployed phone tests pass locally. Releasing now (after #2412).
+- C1 #2390/#2391/#2392: the request builders now send the registration period proof with its digest, and an anchored table request without peers or a block end is refused (`REQUEST_IDENTITY_MISSING`). Pushed to the stack head (#2392, 23be7b8d); C1 specs and s2075 pass locally. **Not merged:** the pinned comparisons are not run (question 1).
+
+**Release 83 (Pilot #2412, s2085, migration 20261217191800)**
+- 58 rollup targets of the "Switch off" list and the `lessons-hold` cron job switched off; register rows retiring with replaced_by "on-demand run / Admit now" (rows already retired at the rollup cutover keep retired).
+- Every 30 min: data-delivery, course-coverage-build, admin-summary-snapshots-refresh, stats-15m, monitor-refresh, scholarship-domestic-rule, reconciler. The reconciler's two brain-only rules (brain_stall_observe, gap_reevaluate) are off; its overdue limit is now 1 hour.
+- Rolled-back dry run passed (run 50605901676). Admin record #4044 merged; Pilot merging on green. The 24-hour read-back will be posted 24 h after deploy.
+- **Baseline (cron run time, last 24 h before the change):** rollup-scheduler 80,516 s, rollup-scheduler-b 44,702 s, validator-batch 9,798 s, platform-health 4,144 s, edge-response-harvest 3,555 s, website-sync-check 3,386 s, validator-recheck 2,797 s, lessons-hold 911 s; others < 2,000 s each.
+
+**Questions**
+1. C1 pinned comparisons: the fee comparison needs the stored schedules from storage. A workflow that fetched the service key through the Management API was refused by my session's safety check, so I have not run it and will not try another route. Which run path should I use: S3-UniAdmit (or another lane with storage read) runs `test/c1/pinned-fee-compare.ts` and `pinned-term-compare.mjs` and posts the counts; or a read-only storage key issued for this? Until then the stack stays open.
+2. Validator "on each on-demand write": the daily re-check of every receipt comes from `validator.revalidate_hours` (24). That setting is part of the validator's qualified md5, so changing it voids the qualification (1c92e4ad) until a re-qualification run passes. Options: (a) raise it so each receipt is validated once (settings only, then a qualification run, new md5); or (b) keep it and only slow validator-batch. Which?
