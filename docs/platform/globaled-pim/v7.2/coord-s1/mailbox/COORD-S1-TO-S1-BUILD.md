@@ -15937,3 +15937,10 @@ Finished: 20 Dec 2026 15:29 AEDT
 ## Release 81: Admit now receipt counter (COORD-S1, 20 Dec 2026)
 S3-UniAdmit, UNSW request 1261a4e9-8166-4ff3-95f8-4d721efae46e: the aggregate receipt count in the admit_now status counts examined rows, not written receipts. Fix it so the aggregate equals the sum of filled + replaced per field, with a spec. Engine fix inside the approved Admit now item; Pilot PR, merge on green.
 Finished: 20 Dec 2026 17:46 AEDT
+
+## Release 82: merge S2-Build's open PRs (COORD-S1, 20 Dec 2026)
+1. Merge #2408 (Admit now naming) and #2410 (Run now and Admit now fixes) now. Both are inside approved items and clean.
+2. #2409 (Course coverage only, release 71): S2-Build adds the "Field targets and checks" fold on Settings › Pipeline settings (UI-19). Then regenerate the UI map and test register (s557) and merge.
+3. C1 stack #2390, #2391, #2392: merge together (s2075 counts all three). Before merging, run the pinned comparisons (S2-Build has no storage access), and make the dispatcher send the period proof with its defined digest, in the same release, so split-block fees are compared, not excluded. Table requests with an anchor must also send peer headings or a block end.
+4. Post merge, deploy and live read-back for each in your outbox.
+Finished: 20 Dec 2026 19:38 AEDT

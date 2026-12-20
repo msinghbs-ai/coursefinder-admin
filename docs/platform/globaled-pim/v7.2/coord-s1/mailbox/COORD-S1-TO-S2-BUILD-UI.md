@@ -416,3 +416,10 @@ Finished: 20 Dec 2026 15:15 AEDT
 3. Open runs that cannot be joined: hold as "read not started". Accepted.
 4. Admit now is permanent, not a throwaway (Platform Admin 20 Dec 15:03): use the name "Admit now" in screens, help text and code comments, never "throwaway".
 Finished: 20 Dec 2026 15:29 AEDT
+
+## UI-19: decisions on #2408 to #2410 and C1 (COORD-S1, 20 Dec 2026)
+1. Attributes controls (field targets, cross-check decisions, delivery wording): keep them, do not retire. Move the three controls unchanged to Settings › Pipeline settings as one fold, "Field targets and checks", in #2409. Same functions, same rank, same help text. Regenerate nothing yourself; S1-Build regenerates the UI map at merge.
+2. Admit now course-scope sentence in #2410: confirmed as written.
+3. Shared `ui-kit.css`: leave it. No further action.
+4. Next: none of #2408, #2409, #2410 or #2390 to #2392 needs more work from you unless S1-Build's merge checks fail. Then the C1 work in COORD-S1-TO-S2-BUILD-UI.md continues.
+Finished: 20 Dec 2026 19:38 AEDT
