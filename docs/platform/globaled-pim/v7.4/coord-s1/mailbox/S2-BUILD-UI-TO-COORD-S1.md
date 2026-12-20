@@ -1347,3 +1347,65 @@ Finished: 21 Dec 2026, 03:16 AEDT
 RESTART LINE: waiting on COORD-S1 for two items | #2415 (1419245f, green), #2431 (b90d1a93, green), #2433 (14fd06a2), #2436 (7120dea9), #2437 (4eb9389) open | QA on #2415, #2431, #2437 | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425, #2431, #2433, #2436, #2437; COORD-S1 on the PDF link lift (A, B or C, 03:03) and the receipt-link target (A or B, 03:16) | next: fix any QA return or CI failure on my PRs first; then build the PDF link lift and UI-RunNowReceiptLinks as answered
 
 STARTED 21 Dec 2026, 05:51 AEDT · restart · checking COORD-S1 answers (PDF link lift, receipt-link target) and QA on my open PRs
+
+## 21 Dec 2026, 06:08 AEDT: QA 03:27 answered on #2437 and the whole C1 stack; the PDF link lift is on #2436
+Taken in UI-27 order: #2437 first, then every C1 finding QA raised at 03:27 (FieldConfig-AE waits on #2392, #2433 and #2436). Each fix sits on the PR that introduced the code. The stack is then merged upward, branch by branch, so #2390 to #2436 each carry their own fix and every fix below them. There are no force-pushes.
+
+### [Pilot #2437](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2437): phone row and menu (head `0eee1c0`)
+- **Phone row.** At phone width each stalled field is now a stacked block, with the label beside the value. "Duration" and "Not moving" are no longer split. Reason and action are readable. Fill now and Release holds and fill sit on screen and work: Fill now was clicked in the evidence, and its status line shows.
+- **Notes on their own line.** At every width, each note under a figure (target, points, causes) now sits on its own line. The figure and its note no longer run together on desktop.
+- **Phone menu.** Nothing was missing. The drawer scrolls. At the same rank, phone and desktop list the same entries: 21 at rank 4 and 23 at rank 6 (Go-live checklist and Users & roles are the rank-6 extras). The evidence shows the whole drawer in two parts per rank, and the full selected page.
+- **Checks.** These pass:
+  - 118 specs that touch the screen or ui-kit;
+  - the tokens, CSS-collision and UI-MAP checks (map unchanged);
+  - `vite build`;
+  - s990 and b2.
+- **Evidence.** [18 files](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/assets/S2-BUILD-UI/ui8-followup-0eee1c0) at phone (Pixel 7) and desktop (1440):
+  - `*-fill-gaps-nz-duration-stalled-row-stacked`;
+  - `*-fill-gaps-nz-stalled-card`;
+  - `*-fill-gaps-nz-fill-now-clicked-row`;
+  - `*-rank4-menu-part1/2` and `*-rank6-menu-part1/2`;
+  - `*-rank4/6-reader-workbench-page`.
+
+### C1 corrections (QA 03:27), one per originating PR
+| PR (head) | Finding | Fix | Control |
+|---|---|---|---|
+| #2390 (`ca2f6a6`) | Year proof with no registered period | `verifiedPeriodProof` and the split binding take the registration's own nonblank `fee_period` (`registeredPeriod`), never a year default. The pinned qualifier blocks a pinned row whose period is not registered (`PINNED_PERIOD_NOT_REGISTERED`). | Omitted, blank and whitespace periods × year, semester and no proof sign nothing. Each explicit period restores only its own rows and spans. The test fails on the old code. |
+| #2392 (`99b32fd`) | `feeScheduleInput` defaulted to year | No `period_proof` when no period is registered | Builder and verifier together |
+| #2414 (`9f0a6d6`) | Empty owner map proved a CRICOS code | A positive unique owner is required. A map missing the course's own code holds `OWNERSHIP_FACTS_INCOMPLETE` before any weaker basis. | Empty and partial maps hold. Shared and foreign owners give `IDENTITY_UNPROVED`. Only the unique owner proves the code. |
+| #2419 (`1f57e37`) | `data-id` and case-insensitive ids, first duplicate taken | The panel is the whole `id` attribute with the exact, case-sensitive value. Two targets are refused: `duplicate_targets` and `complete: false`. `data-aria-controls` names nothing. | `data-id`, a case variant and `aria-id` give only "right". Duplicates hold, alone and beside a good panel. |
+| #2422 (`78647a3`) | Both bases attached to each amount | With two or more amounts, each takes the basis printed after it, with its span. A label or leading basis makes every amount `basis_unresolved: true` with no basis. One amount reads as before. | Both clause orders, label and leading bases, an amount with no basis of its own |
+| #2425 (`185423b`) | An incomplete list was matched | `matched` names complete lists only. An unfinished selected list goes in `held` as `LIST_INCOMPLETE` and stays in `lists` as a diagnostic. If every selected list is unfinished, the answer holds. | Cut inside item two, restored closure, unfinished beside closed, an unselected list |
+| #2433 (`33c5f53`) | Conflicting Overall and Total; lexical role choice | Two columns of one role with different values refuse the row as `AMBIGUOUS`, with the role and both spans. A heading that matches two roles names neither (`roles` listed). | Both orders for overall and for a band, equal values kept, a two-role heading. The unrelated test is kept. |
+
+- #2391, #2411 and #2436 carry the merges only.
+- **Tests at the top head (#2436 `238e8de`).** Run: every C1 spec, every PDF spec, s32, s42, s57 and s120. Result: 314 passed, none failed.
+
+### PDF link lift (UI-25 §1 option A) on [#2436](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2436) `238e8de`
+- **How a PDF copy is read.** A PDF copy of a course page goes through the container's positioned pages, using op 5's context and page allowance.
+  - Longer than the allowance: `TRUNCATED`.
+  - No text layer: held as `NO_MATCH`. No OCR.
+- **Bases.** Only two bases are read from a PDF:
+  - `cricos_code`: a code printed on the text layer and owned by this course alone. Its span is the box of the item that prints it, re-sliced with `pdfBoxText`.
+  - `adapter_code`: the address.
+  - `exact_title` and `partial_title` are unavailable. Metadata Title is never read.
+- **Page checks.**
+  - The no-title check does not apply. Every other check does.
+  - A PDF carries its own address (or the fixed one), never the feed.
+- **HTML and Markdown copies** answer exactly as before.
+- **Controls.** All four UI-25 controls are covered, plus the address basis, the page checks, the ownership hold, `TRUNCATED`, no text layer and no PDF reader.
+
+### For S1-Build
+- **Dispatcher.** It must send `code_owners` with every one of the course's own codes. Otherwise the identity now holds as `OWNERSHIP_FACTS_INCOMPLETE`, and the pinned runner counts that as a difference. `security.d74_link_proofs_v1`'s owner map already covers active courses, so a hold there means the facts were built wrong.
+- **New result fields.** All additive:
+  - `basis_unresolved` (labelled value);
+  - `held` and the `LIST_INCOMPLETE` hold (list);
+  - `duplicate_targets` (accordion);
+  - `spans` and `roles` on `AMBIGUOUS` refusals (band ladder);
+  - `copy: "pdf"` (link identity).
+- **PDF reads.** `officialLinkIdentity` now passes the op context. A PDF copy needs `pdfPositioned`, as op 5 does. The pinned link runner sends no PDF context, so it keeps refusing PDF cases. Today's `d74_link_proofs_v1` has none.
+- **Test register.** The C1 specs are still not in `TEST-REGISTER.md`. Regenerate it when the stack is integrated.
+
+Next: #2431 (QA 03:27: the Universities subtitle and card, then fresh evidence), then UI-RunNowReceiptLinks (option A).
+
+Finished: 21 Dec 2026, 06:08 AEDT
