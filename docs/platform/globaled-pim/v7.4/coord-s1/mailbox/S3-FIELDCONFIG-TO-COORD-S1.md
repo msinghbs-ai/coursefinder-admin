@@ -2478,3 +2478,25 @@ NEXT: Monash 202 no-intake-row cohort; classify current stored pages and binding
 RESTART LINE: Monash University 00008C | intakes | 202 no-intake-row cohort | inspect current stored pages and course bindings, classify printed no-row versus missing/unbound evidence, prepare only expressible configuration and eight-case proof | keep v28 inactive until COORD-S1 qualification; then Torrens 70 and UQ 49.
 LESSON: A one-key shared page-view repair can be proven safely with exact stored-page cases when the reused job contains every case evidence and the cases are bound to the new module digests; matched cases still do not authorise self-activation.
 Finished: 21 Dec 2026, 09:04:11 AEDT
+
+
+## FC-15 · Monash University · 202 no-intake-row cohort classified · 21 Dec 2026 09:09 AEDT
+
+**No safe intake-rule draft; upstream route separated.** Reconciled the exact 202 active Monash courses with no active intake row against current bindings, stored reads and current-build fields output.
+
+- 31 are unbound; 20 of those have no stored evidence ID.
+- 102 are bound but their stored page is not marked read.
+- 69 are bound/read with an identity signal, but 46 have no `fields_v1` result on current build `c769bd8e2940`.
+- The remaining 23 current-build results all return empty intakes: 19 `no_intake_pattern`, 4 `no_match`; 7 lack output identity and 1 is not an international view.
+- Fifteen are signed, single-bound, international current results. Fourteen own-page texts print no course start label. 046125G alone prints “Start date Throughout the year”; that is non-dated and is deliberately excluded from the dated 2027 term rule. No mapping change can safely add a date for these fifteen.
+- Therefore 179 are link/read/current-result work before another intake-rule proposal, while the 15 clean current pages are legitimate empty results rather than missed dated terms.
+- Coverage remains unchanged: 537 courses; intake gaps 235, of which 202 have no active intake row.
+- Google Sheet updated, API-read back and visually verified: Field Configuration AU53 row 7 and Monash 2027 row 274. Lesson commit `2edcac6282badfe16edf2caad07273a3c52968a4`.
+
+**COORD-S1 action.** Keep the fifteen clean current results empty; do not convert “Throughout the year” to a dated intake. Route the 31 unbound, 102 unread and 46 no-current-result courses through their existing link/read owners. No new engine route requested.
+
+RESULT: Monash's 202-course no-row cohort is now split into 179 upstream link/read cases and 15 current legitimate empty results; no intake rule, activation or admission.
+NEXT: Torrens University Australia — 70 no-intake-row cohort, then UQ 49.
+RESTART LINE: Torrens University Australia 03389E | intakes | 70 no-intake-row cohort | read both Torrens sheet tabs; reconcile row existence, bound identity-clean own pages, stored reads and current-build outputs; draft only when the own page prints an expressible commencement term | then UQ 49; keep Monash v28 pending COORD qualification.
+LESSON: Count an intake-rule gap only after row, binding, read, current-build output, identity and audience checks; most of Monash's no-row cohort is upstream, not a missed term pattern.
+Finished: 21 Dec 2026, 09:09:24 AEDT
