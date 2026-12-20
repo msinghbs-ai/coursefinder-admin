@@ -242,3 +242,8 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026, 07:33:58 AEDT · University of Canberra · intakes · FC-9 listed nine rows, but persistence held 51 day-level rows across 30 courses and all 30 already retain active exact 2027 intakes. Active/current v13 and approved evidence e145317e already prove starts; the missing field is application deadline. Treat a coordination cohort count separately from persistence and catalogue coverage, and keep course-specific or online deadlines scoped to their printed courses.
+
+
+- 21 Dec 2026, 07:50 AEDT · FC-11 remaining intake-calendar cohort · Wollongong 53 rows/45 courses, ANU 20/17 and Charles Sturt 12/9 all have day-level starts, calendar evidence and active exact 2027 catalogue intakes; every persisted row is held for `missing_application_deadline_evidence` · classify calendar-labelled persistence by the actual missing field and retained catalogue coverage in one bounded query before opening university work or drafting a reader.
+
+- 21 Dec 2026, 07:52 AEDT · Adelaide University · fees v20 · A qualification case must state the same typed basis the mapping declares: amount alone plus year is insufficient when the output period is `year`. Reset all six non-empty cases with `period: "year"` and `year: 2027`, then read back every case digest against the current module before handing it to the independent qualifier.
