@@ -2146,3 +2146,6 @@ The Google register was updated and read back at `Field Configuration AU53` row 
 **COORD-S1 action:** after release 93 §1 is live, independently qualify Adelaide fees v20 against request `fddcd67b-4eb5-41f4-a4bf-f5a6940c1803` / source job `15255a24-82c6-4ce1-af75-375b43337291`. If it passes, activate fees only, preserve v19 because intakes still reference it, and hand governed admission and both consumer checks to S3-UniAdmit. Keep the three half-year/annual conflicts held. Retire only versions with no remaining module pointer or dependency.
 
 RESTART LINE: Adelaide University 04249J | fees | v20 | fddcd67b-4eb5-41f4-a4bf-f5a6940c1803 (source 15255a24-82c6-4ce1-af75-375b43337291) | COORD-S1 independent cases qualification after release 93 §1; preserve v19 intakes and three half-year conflicts | Flinders fees v27
+
+
+STARTED 21 Dec 2026, 05:26:22 AEDT · restart · Flinders fees v27 from the Adelaide v20 restart line
