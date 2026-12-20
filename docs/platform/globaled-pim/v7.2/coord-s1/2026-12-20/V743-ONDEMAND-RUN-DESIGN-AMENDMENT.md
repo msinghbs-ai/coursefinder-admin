@@ -30,3 +30,17 @@ Platform Admin, 20 Dec 2026, in the COORD-S1 chat:
 - The on-demand run is the operator entry point to the core chain (UniRead → UniAdmit → UniWrite → UniValidate → UniPublish).
 - It is CORE in the inventory.
 - At cutover its steps run on CORE automatically. No screen change is needed.
+
+## Amendment A · 20 Dec 2026 12:48 AEDT: a route chats call without a browser
+**Platform Admin:** "there should be route in calling the OnDemand, it can be used by chats without opening the browser. make sure configuration and container first is used."
+
+- **API route.** An authenticated endpoint `ondemand-run` (edge function, thin) starts and reads on-demand runs.
+  - **Signing in:** one key per consumer and version (the s935 key governance; consumer = the chat lane, for example UniAdmit). The key is scoped to the stored-only steps (read, admit, validate, publish, report) and to the actor the key names.
+  - **Calls:** `POST /run` with `{ universities, steps }` returns the request id. `GET /run/<id>` returns the per-field result (admitted, held by reason, unchanged, failed, receipts).
+  - It calls the same server function as the screen, so there is one route and the gates are the same. No reason is needed. Every call is logged with the key's consumer.
+- **GitHub route for lanes without network access** (for example ChatGPT lanes):
+  1. A lane commits a request file to `docs/ondemand/requests/<lane>-<time>.json` in the admin repository.
+  2. A Pilot workflow picks it up, calls the API with that lane's key, and commits the result to `docs/ondemand/results/`.
+  3. The request schema is fixed: universities and steps only.
+- **Container and configuration first.** The run reads only through the container route, with configuration only. Fields not yet on the container route are held with a typed reason. Nothing spends.
+- **Named item:** **Engine-OnDemandRunAPI** (the Platform Admin's written request above).
