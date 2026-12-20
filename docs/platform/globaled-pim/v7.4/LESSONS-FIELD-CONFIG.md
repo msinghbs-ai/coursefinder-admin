@@ -183,3 +183,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026 · AE Federation · signed 5191e5b4 and historical 39d64629/b5f05ccc: both India and Nepal HE diploma pathways explicitly unavailable; UG and Global diploma/UG scores have distinct qualifications and scales. Global rows were absent from the historical typed extractor despite printed IB/GCE. Two exact current course cases retain international Year12 equivalence / research-degree alternatives; sibling course IDs and domestic-only copies fail identity/audience. Never fill an excluded diploma or infer a country-specific score; preserve F7 and require current case/companion proof.
 
 - 21 Dec 2026, 07:08:13 AEDT · EN-29 Charles Sturt: An active English module can remain switched on while its build qualification is older; compare only through governed maintenance, don't disturb existing v7 or use its HDR score for a mismatched doctorate.
+
+- 21 Dec 2026, 07:08:38 AEDT · EN-30 RMIT: A correctly read 6.5/all6 aviation requirement is irrelevant to a different pilot licence diploma registration. No central policy fan-out until own identity is established.
