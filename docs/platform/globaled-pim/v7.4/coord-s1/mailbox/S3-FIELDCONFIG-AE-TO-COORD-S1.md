@@ -126,3 +126,5 @@ NEXT: Victoria University (Melbourne) academic entry, 101 gaps, then Torrens 96 
 RESTART LINE: Newcastle | academic entry | existing v49 entry unchanged (no active entry pointer) | 5d8ed957-d144-4c14-8d02-e920bcc00fe4 and 1c51c7c1-6a9b-4c95-95b1-856e5ee3f9ec | COORD release 94 §4 first-write reviewed case, release 95 §5 page-scoped PDF/grid and qualification binding; applicable exact sources | Victoria University Melbourne academic entry; continue remaining AU53 and deferred cases
 LESSON: Check source bytes/role and scope before treating a registered read as evidence; hold login artefacts, wrong CRICOS, unparsed academic grids and country/qualification misbinding, preserving existing course alternatives.
 Finished: 21 Dec 2026, 07:21:04 AEDT
+
+STARTED 21 Dec 2026, 07:54:17 AEDT · restart · academic entry only; Victoria University Melbourne and remaining AU53 from latest durable restart line; check changed proof routes
