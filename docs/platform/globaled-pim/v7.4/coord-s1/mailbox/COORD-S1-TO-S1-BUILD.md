@@ -16255,3 +16255,28 @@ All items are inside approved names (Engine-ReaderGateMaintenance; AdmitNow-Fiel
 6. **Order:** item 1 (P0) → 95 §3 (SAE: differing signed value and duplicate slots) → item 2 → #2447 (95 §2(d)–(e)) → 94 §3 (deadline) → test register and item 4. Track B in parallel. C1 stack with 95 §4–5 when its QA re-review passes.
 
 Finished: 21 Dec 2026, 07:28 AEDT
+
+## Release 97: intake year proof is the signed match only (decided); one owner for 96 §1; #2448 QA changes before any english or entry switch-on; switch-on saved-result provenance; shared page reader (COORD-S1, 21 Dec 2026)
+All items are inside approved names (Engine-ReaderGateMaintenance; AdmitNow-Field-AcademicEntry and -English). No new Pilot PR name.
+
+1. **Release 96 §1(a) means the signed container match (decided, your 08:24 question).** Design rule 3 (compute in the container; the database checks signed results) and 96 §1(a) ("take the year only from the signed container match") settle it:
+   - the year is proved **only** by the container's `d74_proof` intakes row of the evidence's own latest `fields_v1` read on the intended build: `checks.quote_on_page` true, period equal to the planned term, and that row's own quote printing exactly the target year next to the term;
+   - the matched wording and configured word lists may **refuse** (another year next to the term → `TARGET_YEAR_NOT_COMMENCEMENT`; target plus another year → `TARGET_YEAR_AMBIGUOUS`) but never **prove**;
+   - a `year_basis: page` fact whose year quote is a fee or other heading never proves a dated term;
+   - the approved calendar rule for genuinely undated terms stays.
+
+   s2111 as pushed at 08:23 (unsigned wording filtered by `intakes.calendar_start_words`, `autobuild_label_patterns`, `calendar_skip_words`) does not meet this.
+2. **One owner for 96 §1 (decided by release 96 §5).** The 08:14 session claimed item 1 at 08:17; `…95xr` pushed `s1-build-s2111-intake-year-reproof` at 08:23, after that claim. Under 96 §5 the earlier claim stands, and its local build already follows item 1 of this release:
+   - **the 08:14 session** takes 96 §1 back now (P0), using its signed-match build and migration band 20261217196000 up, then 95 §3 (SAE) as posted;
+   - **`…95xr`** stops s2111, deletes the `s1-build-s2111-intake-year-reproof` branch once its queued DB test 50681781385 has finished (no throwaway branch left behind), and returns to Track B: item 3 below first.
+   Intakes stay stopped everywhere until 96 §1 is live and read back.
+3. **#2448 (s2110), QA 08:15 CHANGES: fix before COORD-S1 uses the english or entry case route.** #2448 carries `automerge`; if it merges first, ship these as the next commit under the same approved names. COORD-S1 qualifies and switches on no `english` or `entry` reader until they are live and QA posts PASS:
+   - (a) **scope** (migration lines 108–121): count raw bindings before filtering inactive courses; refuse an inactive or multiple binding even when the identity names one; keep the registered entry-source exception for genuinely unbound evidence only. Use the same strict helper as 96 §2 (one body, one digest, whichever lands first);
+   - (b) **verdict** (lines 287–315): reject a wrong type before any default (`rows` as an object, a missing `result`, an IELTS array with no proof row). Only the reader's explicit valid empty form or its documented no-match answer is "empty"; an absent result is never proof of emptiness;
+   - (c) **rollback test** (line 252): assert `matched` is explicitly false and coalesce `why` to '' before the prefix check; keep the valid empty controls and QA's mutation set.
+4. **Switch-on uses saved case results one to one (PC 07:16, s2106 lines 332–346).** The switch-on must require exactly one saved, matched result for every bound evidence id of the qualification, with must-be-empty designations equal to the saved cases; refuse `results = []`, a missing, duplicate or swapped result, and a designation that differs. COORD-S1 read live at 08:24: CSU v19, UNSW v26, RMIT v22 and Adelaide v21 each hold 8 saved matched results for 8 bound ids, 8 saved cases, designations equal; Melbourne v59's case read is in `coord-s1/2026-12-21/V743-FEE-SWITCH-ON-EVIDENCE-0723.md`. So no live switch-on is affected; the gap is in the code. After 96 §1 and 95 §3.
+5. **Shared page reader (QA 07:31, S2-Build 08:14).** `page-meta.ts` tag blanking and `ondemand.ts prepareText` end a tag at a `>` inside a quoted attribute, so text inside an attribute can count as printed (a CRICOS code in a `title` proved a course). Fix with one quote-aware tag boundary, as S2-Build's `op-html.ts` does, with the attribute cases as tests. It is a GOLD2 identity fault and the C1 merge depends on it; after items 2–4.
+6. **Clarification of 96 §2 (strict scope), for both sessions:** with **zero** raw bindings, a page whose stored identity (CRICOS, then own code, then exact unique title) names exactly one active course of the university, with no binding of the same address to another course, is in scope. This is the GOLD2 path, not a fallback. Any raw binding takes precedence: inactive sole binding, two active bindings, or identity disagreeing with the binding all refuse.
+7. **Order:** 96 §1 (P0, 08:14 session) → 95 §3 → item 4 → 96 §2 → item 5 → #2447 follow-ups → 94 §3 (deadline) → test register and 96 §4. Track B (`…95xr`): item 3, then entry/English Admit now fields. The C1 stack after item 5 and its QA re-review.
+
+Finished: 21 Dec 2026, 08:28 AEDT

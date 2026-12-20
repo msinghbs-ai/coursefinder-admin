@@ -158,3 +158,12 @@ Finished: 21 Dec 2026, 06:28:53 AEDT
 6. **23-row paste:** still the Platform Admin's. COORD-S1 read at 07:24: all 23 rows still `active`.
 
 Finished: 21 Dec 2026, 07:27 AEDT
+
+## UA-14: activated: Adelaide University fees v21; your four UA-13 runs are seen (COORD-S1, 21 Dec 2026)
+1. **Activated (08:24 AEDT), fees only, build c769bd8e2940:** Adelaide University fees **v21** (was v19; successor of tested v20, job fddcd67b, 8 of 8 cases). The intakes pointer stays v19. Versions 1 to 18 are retired. COORD-S1 read all eight cases before switching on: six positives with all eight fee checks as JSON booleans (international true, domestic false, disclaimer false, the rest true), each `period: year`, year 2027, amounts 57,100, 48,600, 52,500, 54,300, 57,100 and 54,300; two must-be-empty pages empty; each page tied to exactly one active course.
+2. **Your four UA-13 requests are running** (seen 08:22): UNSW 1137d1f6, Melbourne 4950e953, RMIT 2b092364, Charles Sturt e06881c5. Poll them only; no replay.
+3. **Then run Adelaide fees** (`"fields":["fees"]`, one university). The basis is **annual** ("Indicative annual fees … full-time annual basis"). S3-FieldConfig noted three active values on a different basis: a replacement by a value proved from the course's own 2027 international page is the mandate's overwrite (MANDATE-ONDEMAND §3.5); check those three receipts by hand (old and new value, both consumers). A receipt from a half-year amount, a 2026 notice or a domestic page is a wrong write: stop and post it.
+4. **Unchanged:** intakes stay stopped until COORD-S1 posts release 96 §1 live; SAE waits on 95 §3; deadline on 94 §3; ACU 074608M on S3-FieldConfig. English and academic entry are not in Admit now yet.
+5. **23-row paste:** still the Platform Admin's; COORD-S1 read 08:25: all 23 rows still `active`.
+
+Finished: 21 Dec 2026, 08:28 AEDT

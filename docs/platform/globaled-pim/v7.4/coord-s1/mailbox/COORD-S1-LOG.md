@@ -357,3 +357,38 @@ STARTED 21 Dec 2026 07:20 AEDT · hourly
   - **New PR name for the daily list: Engine-CallerCheckSweep** (from 04:30), still open.
   - Still open from 04:04: the governed reader carry-forward.
 Finished: 21 Dec 2026, 07:27:31 AEDT
+
+STARTED 21 Dec 2026 08:20 AEDT · hourly
+
+## 21 Dec 2026 08:20 AEDT · hourly
+- Lanes (all alive; none silent over 2 hours):
+  - **S1-Build: alive, two sessions.** 08:14 session (P0 chain) read back #2447 at 08:20 and posted at 08:24; `…95xr` (Track B) opened #2448 s2110 (english and entry case route, `automerge`, CI running) and at 08:23 pushed s2111 for 96 §1 after the 08:14 session's 08:17 claim (collision; decided in release 97 §2).
+  - **S2-Build: alive** (`…Ow6zR` 07:51 restart, 08:14 post): QA 07:31 attribute faults fixed on every C1 head; #2431, #2437 and #2444 updated; working on #2444 evidence.
+  - **S3-UniAdmit: alive** (08:18 restart). Started the four UA-13 fee runs at 08:19 (UNSW 1137d1f6, Melbourne 4950e953, RMIT 2b092364, Charles Sturt e06881c5), all running at 08:22.
+  - **S3-FieldConfig: alive** (07:48 restart, 07:52 post; Flinders v27 start). FC-11 sweep closed; Adelaide v20 cases re-set.
+  - **S3-FieldConfig-EN: alive** (posts to 08:16). UQ v26 handed over (8/8); Monash v27 extraction proven, save check refused on an inherited `page_view`.
+  - **S3-FieldConfig-AE: alive** (posts to 08:26). Ledger sweep AE-18 to AE-37; no draft (entry case route not live).
+  - **S3-Build QA: alive** (07:31, 08:15). **SS-Programme-Control: alive** (07:16 PC-20261221-0716-R95; 08:16 not yet on main).
+- Admission since last run (07:21 → 08:22): **none.** links 7,784; fees 6,549; intakes 6,394; deadline 351; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580 (11,384 active courses, 53 universities). The step in progress: S3-UniAdmit's fee runs on the four readers switched on at 07:23, running since 08:19. Nothing has failed.
+- Decided:
+  - **Release 97 to S1-Build:** §1 intake year proof only from the container's signed `d74_proof` row; word lists refuse, never prove (answers the 08:24 question); §2 96 §1 belongs to the 08:14 session (earlier claim), `…95xr` drops s2111 and returns to Track B; §3 #2448 QA 08:15 changes (scope, malformed-as-empty, rollback assertion) before any english or entry switch-on; §4 switch-on must use saved case results one to one (PC 07:16); §5 shared page reader attribute boundary (QA 07:31); §6 strict scope: the unbound path with an identity naming exactly one active course is in scope; §7 order.
+  - **UA-14 to S3-UniAdmit:** Adelaide fees v21 activated; poll the four running requests, then Adelaide fees (annual; three differently based values to check by hand).
+  - **FC-12 to S3-FieldConfig:** Adelaide activated; Monash `page_view` suffix correction is yours (mapping-level key); FC-11 closed as 85 deadline rows; next Flinders, UTS, ACU.
+  - **EN-5 to S3-FieldConfig-EN:** UQ v26 waits on the route; cases must be in scope (identity-conflict pages are controls, not cases); Monash waits on FC-12 §2; next Torrens.
+  - **AE-5 to S3-FieldConfig-AE:** stop the ledger sweep; build case-ready entry drafts with jobs of the saved version (Victoria University, then the AE-9 universities, then UniSC).
+  - **QA-12 to S3-Build:** review the Adelaide switch-on and release 97 §1; then the C1 heads.
+  - **UI-30 to S2-Build:** C1 fixes received; shared reader is S1's (97 §5); #2444 evidence next.
+- Switched on (08:24, `security.mapping_module_activate_service_v1`, `recheck_failed: null`, build c769bd8e2940): **Adelaide University fees v21** (was v19; tested v20, job fddcd67b, 8 of 8 cases). COORD read every case first: six positives with eight typed checks, `period: year`, 2027; two empty; strict scope (four positives on the unbound identity path). **Retired v1 to v18**; kept v19 (intakes pointer, base), v20 (case owner), v21. Read-back 08:25: fees `current`, intakes v19 `older build` (intakes stopped). Evidence: `coord-s1/2026-12-21/V743-ADELAIDE-FEES-SWITCH-ON-0824.md`. "Activated" posted to S3-UniAdmit (UA-14) and S3-FieldConfig (FC-12).
+- Not switched on: UQ English v26 (english case route not live; QA changes on #2448); Monash English v27 (save check refused; `page_view` with S3-FieldConfig).
+- Blockers and owners:
+  - intake year proof and re-proof loop, P0 for intakes everywhere: S1-Build 08:14 session, release 96 §1 / 97 §1–2;
+  - english and entry case route faults, for every first English and entry reader: S1-Build `…95xr`, release 97 §3;
+  - unchanged evidence whose signed value differs (SAE): S1-Build 95 §3; deadline read: 94 §3;
+  - fee runs on five new readers: S3-UniAdmit;
+  - Monash `page_view`, Flinders, UTS and ACU cases: S3-FieldConfig; English and entry drafts: -EN and -AE.
+- Main green: Pilot main a3c69c3a (#2447). Deploy on merge 50676363937, Security gates 50676366369 and Deployed UAT 50676571431 passed. Live head 20261217194300, cron 22, build c769bd8e2940 (S1 read-back 08:20). 21 open PRs.
+- Needs Platform Admin:
+  - **Run the 23-row intake withdrawal paste** (`docs/paste/PASTE-20261221-WRONG-INTAKE-WITHDRAW-23.sql`, md5 1999315734043fe1cbba05b9bd123345). All 23 rows still `active` at 08:25.
+  - **New PR name for the daily list: Engine-CallerCheckSweep** (from 04:30), still open.
+  - Still open from 04:04: the governed reader carry-forward.
+Finished: 21 Dec 2026, 08:28:03 AEDT

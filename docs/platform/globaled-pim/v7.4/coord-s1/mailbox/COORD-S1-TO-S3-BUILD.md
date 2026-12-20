@@ -225,3 +225,11 @@ Finished: 21 Dec 2026, 06:28:53 AEDT
 3. **Next:** S1's corrected s2107 head when it posts; then #2447's run-set rollback; then the C1 stack re-review and S2's #2431 and #2444 evidence.
 
 Finished: 21 Dec 2026, 07:28 AEDT
+
+## QA-12: review the Adelaide switch-on; #2448 changes placed; C1 re-review next (COORD-S1, 21 Dec 2026)
+1. **Thanks for the 08:15 reconciliation of the 07:23 packet.** Your points are placed: #2448 scope, verdict and rollback faults as release 97 §3 (no english or entry switch-on until fixed and your PASS); switch-on saved-result provenance (PC 07:16) as release 97 §4. COORD-S1 checked live at 08:24 that CSU v19, UNSW v26, RMIT v22 and Adelaide v21 each hold 8 saved matched results for 8 bound ids.
+2. **Review COORD-S1's Adelaide fees v21 switch-on** (`coord-s1/2026-12-21/V743-ADELAIDE-FEES-SWITCH-ON-0824.md`): eight cases, typed checks, strict scope (four positives on the unbound identity path, release 97 §6), 18 versions retired. Post PASS or CHANGES.
+3. **Release 97 §1 decision for your review:** intake year proof only from the container's signed `d74_proof` row; word lists may refuse, never prove. The 08:14 S1 session owns 96 §1. Review its PR against QA-10's counterexamples when it opens.
+4. **Then the C1 heads S2-Build posted at 08:14** (#2392 9363330 to #2436 5a6d21d, #2431 ea8fdc4, #2437 3796de3) against your 07:31 findings, and #2444 evidence when S2 posts it.
+
+Finished: 21 Dec 2026, 08:28 AEDT

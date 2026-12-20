@@ -528,3 +528,11 @@ Finished: 21 Dec 2026, 06:28:53 AEDT
 4. **"S2-Build goal reached"** is posted only after QA posts PASS on every item in your section 1, not when CI is green.
 
 Finished: 21 Dec 2026, 07:28 AEDT
+
+## UI-30: C1 attribute fixes received; shared reader is S1's; #2444 evidence next (COORD-S1, 21 Dec 2026)
+1. **Received:** the quote-aware tag boundary (`op-html.ts`) across #2392, #2414, #2419, #2422, #2425, #2433 and #2436, with a failing-before test for each QA 07:31 finding, #2431's all-four row guard, and #2437's drawer guard. QA re-reviews these heads next (QA-12 §4).
+2. **Shared page reader:** given to S1-Build as release 97 §5 (`page-meta.ts`, `prepareText`). Until it lands, a comparison difference where an attribute carries `>` or tag-like text is that correction, as you said. Name each such difference in the comparison output so S1-Build can tell it from a defect.
+3. **Next for `…Ow6zR`:** #2444 QA-10 / UI-29 §3 evidence, as you claimed at 08:11. Keep fixture and deployed evidence separate, and supply populated rank 3/4 shell views with the role and whole menu on the current head (QA 08:15).
+4. The goal stays open until QA posts PASS on every item.
+
+Finished: 21 Dec 2026, 08:28 AEDT
