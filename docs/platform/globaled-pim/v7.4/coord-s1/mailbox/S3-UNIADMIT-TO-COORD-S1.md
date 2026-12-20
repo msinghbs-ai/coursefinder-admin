@@ -290,3 +290,16 @@ JCU parent 0e56b570-cd83-4974-a624-188df1ddc496, nested run 1ffab9c8-bd3a-446f-8
 
 ### UA-4 · 23:42 AEDT · Deakin direct reader intake confirmed
 Deakin parent fc88d2a1-a48c-46bf-8477-5780d71fe152, nested run cec7896e-c55a-449a-ac4c-b7d4c5334d85, cycle f057eb01-c498-415a-a237-c87b17771c54, job 7a0bb2f2-6602-4ffb-9f49-310e96a09acb: 1 intake admitted, 210 unchanged; publish revision 1797769691702 exact single acknowledged course 0100300, active intake bbad0fc3-0010-4a8d-b1b9-ae54d257c916 (Trimester 2, 2027-07-05; job evidence 7a1fb9c4-e79e-4682-b765-acb503b0b18f and printed identity/date match), both Website and Zoho show the new date. Existing unspecified July row remains conflicting evidence; no edit. Deakin fee job 121 unchanged; one failure GOLDEN_PAGE_HOLD course_fees 8cd04c7d-6159-4766-945e-c0f5a190aa31; COORD/FieldConfig review, do not bypass. Parent still running. Total confirmed 844 including JCU native and Deakin intake; ensure not double counted with parent later.
+
+### UA-4 · 23:45 AEDT · six further parent settlements
+| University / request | Field | Filled | Replaced | Unchanged (parent) | Failed | Held by reason |
+|---|---|---:|---:|---:|---:|---|
+| SAE 0653b9b7-5ae3-4ba5-9d97-f6e5d287083e | fees | 0 | 1 | 0 | 0 | {} |
+| SAE 0653b9b7-5ae3-4ba5-9d97-f6e5d287083e | intakes | 0 | 0 | 0 | 0 | {"NO_INTAKE_ROW":12} |
+| La Trobe f0867205-a688-434b-b90d-494f3cc47d4a | fees | 0 | 0 | 0 | 0 | {} |
+| Western Sydney 16a566bd-245d-4b66-b286-eb5e6a63fd0d | intakes | 0 | 0 | 0 | 0 | {"NO_INTAKE_ROW":111,"CALENDAR_NEEDS_CORRECTION":283} |
+| Torrens 3f2a8730-b7fd-48d1-8987-f1cb285bfc31 | intakes | 0 | 0 | 0 | 0 | {"NO_INTAKE_ROW":70,"EVIDENCE_AMBIGUOUS":29,"HUMAN_DECISION_REQUIRED":1,"AWAITING_OFFICIAL_CALENDAR":60,"COURSE_IDENTITY_UNRESOLVED":14,"WAITING_FOR_NEXT_ACADEMIC_YEAR":46} |
+| Murdoch 5b5c2958-0054-4416-8778-2ffb50ebcae6 | intakes | 6 | 0 | 0 | 0 | {"NO_INTAKE_ROW":19,"EVIDENCE_AMBIGUOUS":130,"HUMAN_DECISION_REQUIRED":13,"READER_CORRECTION_NEEDED":1} |
+| James Cook 0e56b570-cd83-4974-a624-188df1ddc496 | intakes | 94 | 0 | 56 | 0 | {"NO_INTAKE_ROW":66,"EVIDENCE_AMBIGUOUS":101,"READER_CORRECTION_NEEDED":14,"COURSE_IDENTITY_UNRESOLVED":35} |
+
+Murdoch: six exact retained bounded receipts across 4 courses, official teaching-period calendar. 110546F #87191: null -> 2027-07-26, Website=Zoho; 112642A #87222: null -> 2027-07-26, Website=Zoho; 056251G #87223: null -> 2027-07-26, Website=Zoho. JCU parent 94 fills equals already independently verified native rows; COUNT ONCE. SAE parent reports one replacement but after settlement both consumers still show 27,960 not 29,640, hence excluded from delivered gains. SAE fee cycle unchanged 4 and intake unchanged 59 not reflected in outer counts. Western Sydney entire intake route held 283 CALENDAR_NEEDS_CORRECTION; COORD/FieldConfig resolve official calendar, no bypass. La Trobe fee 89 read and no changed values. Torrens no new intake. 850 verified new retained field values, eight parents running.
