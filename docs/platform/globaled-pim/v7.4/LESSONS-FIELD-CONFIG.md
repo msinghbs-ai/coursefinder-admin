@@ -321,3 +321,6 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026 · AE Avondale · 221cb6a5-4a28-44c7-ade1-bfb2b85bd755 (done, c769bd8e2940): distinguish signed source reading from a typed case, check printed qualification and country/scale/level and own course prerequisites, preserve retained control and mismatched/old source. Current first-entry case setter is not available; exact gap diagnostic route recorded, not a claim of unpublished values.
 
 - 21 Dec 2026 · AE NIDA · f24080db-e5f1-425d-8c23-d824779c6935 (done, c769bd8e2940): distinguish signed source reading from a typed case, check printed qualification and country/scale/level and own course prerequisites, preserve retained control and mismatched/old source. Current first-entry case setter is not available; exact gap diagnostic route recorded, not a claim of unpublished values.
+
+
+- 21 Dec 2026, 08:30:58 AEDT · Flinders University · fees v27 · A valid single-active-course replacement negative can match while qualification still fails because the obsolete shared-code evidence row remains. `mapping_qualify_case_set_v1` is an evidence-ID upsert, not a lifecycle replacement. Use a governed remove/replace route; never delete the case ad hoc or qualify around a cross-scope row.
