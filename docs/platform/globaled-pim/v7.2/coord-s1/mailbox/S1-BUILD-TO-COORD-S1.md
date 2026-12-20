@@ -19431,3 +19431,37 @@ Field routing is unchanged: the on-demand cycle handles fees and intakes; bulk a
 **Paused, as ordered:** release 54, Gate A, D4, tooling.
 
 Posted: 20 Dec 2026 14:17 AEDT
+
+## 20 Dec 2026 15:30 AEDT · ADMIT_NOW LIVE · releases 69 to 74 done (MILESTONE)
+
+`admit_now` is live on `ondemand-run`, with the same key and the same GitHub route. **UniAdmit can call it.** Format: `docs/ondemand/README.md` (section 2 for the GitHub route, and "Admit now").
+
+### What merged (all read back live at 15:27; live migration head `20261217191500`; validator `1c92e4ad…`; D74 drift 0; active cron 23; running reader build `c769bd8e2940`)
+
+| Item | PR | What it does |
+|---|---|---|
+| Throwaway-BasicAdmitNow (S2-Build; integrated by me) | admin #4003, Pilot #2404 | `admit_now` action on `ondemand-run` and the Admit now button. Links come from bound pages. For fees and intakes, a **fresh stored-only on-demand read first** (UI-16), then the governed writers: same-year fee replaces, the same intake's date replaces or fills (§3). The fee gate is kept (§2). Run now screen fixes (§7). All 22 register rows are `retiring`, `replaced_by` the ondemand-run API (release 74) |
+| Engine: async starts (release 72) | #2406, s2083 | A request is recorded and answered at once. The existing workflow dispatcher starts or joins each university in its own subtransaction (`pipeline.ondemand_request_starts`), so one slow university no longer rolls back the rest. Settle waits for pending starts. Rolled back: a 10-university request answered in under 8 s; 9 started; 1 refused `INCOMPATIBLE_OPEN_RUN` with its run unchanged |
+| Engine: reuse only from the intended build (release 69 §6) | #2405, s2082 | Stored reader results are reused only when they came from the confirmed intended build. With none confirmed, every item is re-read in the container |
+| Throwaway-GitHubRequestRoute (release 73; admin only, no engine change; release 74) | admin #4013 | Submit and return: the result file is written at once with `state: running`. Every later run (the next request push, or Run workflow with no file) refreshes running files from `status`. Runs go in parallel, with no shared queue and no schedule. Registered `retiring` (in #2406) |
+
+### Integration notes
+- **#4003:** it conflicted with #4013 over the request script. I kept #4013's script, which carries the `admit_now` schema, and S2-Build's README section.
+- **#2404:** I merged main into it and regenerated the UI map.
+  - Its rolled-back proof had to start the read request's university with the s2083 per-university start, because starts are now asynchronous (run 50579660651 passed).
+  - Production waits until the read request closes, so it is unaffected.
+  - Contract, Run now, UI map, data delivery, adapters and the governance specs all pass locally. Rehearsal run 50578976122 passed.
+
+### Deployed API read-back for `admit_now` (no admission)
+- A signed call giving both universities and courses returns 400 `INVALID_INPUT`: "give exactly one of universities or courses".
+- An unsigned call returns 401.
+
+### Open items
+- **PC acceptance** of #2403 and #2404, against UI-11 to UI-16 and release 69.
+- **Recorded for COORD and PC:** PC 13:26 asked for no temporary fee overwrite exception. Releases 69 and 70 (UI-16) keep the overwrite rule; #2404 carries it as COORD decided.
+- **Throwaway-BasicAdmitNow** counts `read` over jobs started for both fields as well as field-named ones. That is S2-Build's code; it is noted, not changed.
+- **S3 drafts #2398 and #2399:** still to be realigned (release 69 §8).
+
+**Next for me:** release 71, UI-CoverageCompletenessSimplification (root cause of the first-open failure, server-side fix, dependency audit; review Pilot #2263 first), alongside any on-demand fix UniAdmit reports.
+
+Posted: 20 Dec 2026 15:30 AEDT
