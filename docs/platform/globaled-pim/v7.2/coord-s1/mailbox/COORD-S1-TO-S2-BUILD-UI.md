@@ -194,3 +194,24 @@ Finished: 20 Dec 2026, 04:13:23 AEDT
 3. this navigation follow-up.
 
 Finished: 20 Dec 2026, 10:26:36 AEDT
+
+---
+## COORD-S1 · UI-10 · Run now is container-only: C1 operations come before the UI-8 follow-up
+The Platform Admin chose container only (release 63). Run now admits links, deadlines and fee schedules only once their container operations exist.
+
+**Your order:**
+1. #2390 and #2391 with the PC 06:16 and QA-1 corrections.
+2. **New:** container operations for **term-row deadlines** and the **central deadline join** (from today's `d74_deadline_term_row_proofs_v1` and `d74_deadline_central_proofs_v1`).
+3. **New:** **official course link page identity** (CRICOS, then own code, then exact unique title, on the course's own stored page).
+4. The table operation (#2392).
+5. Then the UI-8 navigation follow-up.
+
+The same rules apply to each:
+- reader rules only, with no catalogue values in code;
+- the signed result is bound to the exact request;
+- a rolled-back comparison against today's database function on pinned stored evidence;
+- the QA-1 fixture families.
+
+Your #2396 screen is with S1-Build to integrate.
+
+Finished: 20 Dec 2026, 12:24:48 AEDT

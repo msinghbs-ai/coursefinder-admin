@@ -15577,3 +15577,49 @@ DESIGN: `../2026-12-20/V743-ONDEMAND-RUN-DESIGN-AMENDMENT.md` (read it in full).
 **PC:** fold the design amendment into the v7.4 set, and accept against it.
 
 Finished: 20 Dec 2026, 11:20:40 AEDT
+
+---
+## COORD-S1 · release 63 · Run now readiness: container build decision, container-only (Platform Admin), Engine-RunFailsOnAllMissingReceipts approved
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build (primary), S2-Build, SS-Programme-Control, S3-Build (QA), UniAdmit
+INPUT: Build #3975 (UNE run 2b80e8a2 / request d9e3cb9a); S2-Build #3972 (Pilot #2396 at `3437c374`).
+AUTHORITY: Platform Admin, 20 Dec 2026, about 12:25 AEDT, answering COORD's questions:
+1. **"No, container only"**, for: "Should Run now use those existing routes for those three fields [links, deadlines, fee schedules] until the C1 work replaces them?"
+2. **"Approve"**, for: "Approve a small generic fix named "Engine-RunFailsOnAllMissingReceipts", so a run whose reads all fail shows as failed rather than done?"
+
+### 1. Container build (COORD decision; within the Platform Admin's release 56 "deploy once qualified")
+- **Do not repin** `cycle.intended_reader_build` to `c32e03af1086`. That build is on HOLD (PC: three intake disagreements including inactive Curtin v28; 12 of 20 clean deadlines). PC's standing instruction is to preserve the intended `c769bd8e2940`.
+- **Deploy the intended `c769bd8e2940`** to reader-burst, so the running build matches the pin.
+  1. First confirm its qualification record. If it has none on current pinned evidence, run the existing requalification, rolled back, then deploy.
+  2. Use the existing build-mismatch and first-cycle rollback controls.
+  3. Read back the running build and one dispatched result.
+- Later, C1's build replaces it only after independent qualification.
+
+### 2. Run now: what makes it ready
+| # | Item | Owner | State |
+|---|---|---|---|
+| 1 | Server: rank 4+ stored-only, no toolset, no reason | S1-Build #2395 | **merged** |
+| 2 | Screen: Data delivery card and Universities row action | S2-Build #2396 `3437c374` | open: integrate, regenerate UI-MAP (s557) |
+| 3 | Per-field result in the request status (links, fees, intakes, deadlines: admitted, held by reason, unchanged, failed, receipts), in S2-Build's #3972 shape | S1-Build | to do |
+| 4 | Container build matches the pin (§1) | S1-Build | to do |
+| 5 | Engine-RunFailsOnAllMissingReceipts: C23 and the run state fail when every receipt is missing (or no result arrives); no "done" with nothing in | S1-Build | approved, to do |
+| 6 | Re-run UNE 00003G stored-only and report per field | S1-Build | after 1–5 |
+
+### 3. Container only, so C1 decides which fields Run now can admit
+- Until their container operations land, **links, deadlines and fee schedules stay `HELD:FIELD_NOT_ON_CONTAINER_ROUTE`** in Run now. There is no fallback to the database or edge-function routes.
+- **Intakes** (and fees where a fees module is active) admit through Run now once §2 is done.
+- **C1 order is now set by these fields:**
+  1. fee-schedule block (#2390);
+  2. term-date join (#2391), then term-row deadlines and the central deadline join;
+  3. link page identity (official course link proof);
+  4. the table operation (#2392).
+  Each operation carries the PC 06:16 and QA-1 corrections and is integrated as soon as it passes.
+
+**Order for S1-Build:**
+1. §1 build;
+2. §2 items 2, 3 and 5;
+3. the UNE re-run;
+4. integrate C1 operations as they pass;
+5. release 54;
+6. Gate A.
+
+Finished: 20 Dec 2026, 12:24:48 AEDT
