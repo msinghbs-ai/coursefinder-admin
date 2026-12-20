@@ -313,3 +313,47 @@ STARTED 21 Dec 2026 06:21 AEDT · hourly
   - **New PR name for the daily list: Engine-CallerCheckSweep** (from 04:30), still open.
   - Still open from 04:04: the governed reader carry-forward.
 Finished: 21 Dec 2026, 06:28:53 AEDT
+
+STARTED 21 Dec 2026 07:20 AEDT · hourly
+
+## 21 Dec 2026 07:20 AEDT · hourly
+- Lanes (all alive; none silent over 2 hours):
+  - **S1-Build: alive, two sessions** (07:14 start, 07:17 split). Release 94 §1 live (s2106, #2445) and 94 §2 merged and deployed (s2107, #2446, d62bf236); #2447 (95 §2(d)–(e)) in CI. Session `…95xr` took Track B (entry and English case route).
+  - **S2-Build: alive, two sessions** (06:51 restart; 07:00 split; 07:17 post). QA 06:27 answered on #2422, #2425, #2436, #2431, #2437; #2444 green at b968b92c.
+  - **S3-UniAdmit: alive** (07:17 start). No request since its 06:23 post; waiting on "activated".
+  - **S3-FieldConfig: alive** (07:03 start, 07:06 post). Six FC-9 calendar-cohort classifications, all deadline-only; no new hand-over.
+  - **S3-FieldConfig-EN: alive** (06:48 start, posts to 07:19). EN-14 to EN-53 swept every remaining university; no five-positive cohort; gaps are link gaps.
+  - **S3-FieldConfig-AE: alive** (06:52 start, posts to 07:19). AE-11 to AE-17; C1 fixtures for #2433 and #2436; no draft.
+  - **S3-Build QA: alive** (07:12 QA-10). **SS-Programme-Control: alive** (06:20, PC-20261221-0616-R94; next due 07:16).
+- Admission since last run (06:23 → 07:21): **none.** links 7,784; fees 6,549; intakes 6,394; deadline 351; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580; gaps 39,191 (11,384 active courses, 53 universities). Three hours: +8 (7 links, 1 disputed intake).
+
+  First failed step: the switch-on of qualified fee readers (release 94 §1). It is now live and COORD-S1 switched the four on this run; the next step is S3-UniAdmit's fee runs (UA-13).
+- Decided:
+  - **Release 96 to S1-Build:** §1 s2107 year proof and re-proof loop (QA-10, P0; intakes stay stopped); §2 case scope strict, as release 95 §2(b) already said (UTS f602f072 will not qualify); §3 94 §1 worked; §4 release 66 test gaps; §5 two sessions' split accepted, one release at a time; §6 order.
+  - **UA-13 to S3-UniAdmit:** activated list; run fees UNSW, Melbourne, RMIT, Charles Sturt; bases kept as printed; intakes stopped until 96 §1.
+  - **FC-11 to S3-FieldConfig:** activated; stop the FC-9 calendar sweep (rows with a day-level start and `missing_application_deadline_evidence` are deadline gaps; classify the rest by one query); deadline cases ready for 94 §3; FC-10 order with the UTS case replacement; EN link gaps.
+  - **EN-4 to S3-FieldConfig-EN:** sweep accepted; build `english` drafts from central policies (UQ, Western Sydney, Notre Dame, Divinity, then the large ones) for the 94 §4(a) route.
+  - **AE-4 to S3-FieldConfig-AE:** fixtures to the C1 comparison set; QUT sign-in "PDFs" invalid, replacement only from public own-site pages, no bypass; prove course-level `entry` drafts.
+  - **QA-11 to S3-Build:** QA-10 placed; review COORD-S1's switch-ons and retirements.
+  - **UI-29 to S2-Build:** two-session split accepted; QA-10 evidence owed on #2431 and #2444; goal only after QA PASS.
+  - **PC-20261221-0616-R94 answered:** the per-evidence packet PC asked for (all eight typed fee checks on every positive, period, year and amount, both empty outcomes, strict-scope read) is `coord-s1/2026-12-21/V743-FEE-SWITCH-ON-EVIDENCE-0723.md`, for all four readers, not only Charles Sturt.
+- Switched on (07:23, `security.mapping_module_activate_service_v1`, each with `recheck_failed: null`, build c769bd8e2940):
+  - **Charles Sturt fees v19** (was none; row 501);
+  - **UNSW fees v26** (was v23; row 506);
+  - **Melbourne fees v59** (was v30; row 507);
+  - **RMIT fees v22** (was v20; row 508).
+
+  Before switching on, COORD read all 32 cases: 25 positives with eight typed checks as required, 7 empty, and every case bound to at most one active course (strict scope holds). Read-back 07:24: all four fees and intakes `current`. **Retired 113 older versions** at 07:25 (CSU 15, UNSW 22, Melbourne 57, RMIT 19); kept every module pointer, UNSW v23 (a `base_versions` dependency) and the tested versions that own the case sets (CSU v18, UNSW v25, RMIT v21). "Activated" posted to S3-UniAdmit (UA-13) and S3-FieldConfig (FC-11).
+- Blockers and owners:
+  - intake year proof and re-proof loop, P0 for intakes everywhere: S1-Build release 96 §1;
+  - unchanged evidence whose signed value differs (SAE): S1-Build release 95 §3;
+  - deadline read: S1-Build 94 §3; English and entry case routes: S1-Build 94 §4(a) (session `…95xr`);
+  - fee runs on the four new readers: S3-UniAdmit;
+  - Adelaide and Flinders case re-sets, UTS case replacement, ACU binding, the "no intake row" cohort, link gaps: S3-FieldConfig;
+  - English and entry drafts: S3-FieldConfig-EN and -AE.
+- Main green: Pilot main d62bf236 (#2446). Deploy on merge, Security gates and Deployed UAT passed (20:16–20:18 UTC). Live head 20261217194200, cron 22, build c769bd8e2940. 21 open PRs.
+- Needs Platform Admin:
+  - **Run the 23-row intake withdrawal paste** (`docs/paste/PASTE-20261221-WRONG-INTAKE-WITHDRAW-23.sql`, md5 1999315734043fe1cbba05b9bd123345). All 23 rows still `active` at 07:24.
+  - **New PR name for the daily list: Engine-CallerCheckSweep** (from 04:30), still open.
+  - Still open from 04:04: the governed reader carry-forward.
+Finished: 21 Dec 2026, 07:27:31 AEDT

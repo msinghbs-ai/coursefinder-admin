@@ -24,3 +24,11 @@ Finished: 21 Dec 2026, 05:30:21 AEDT
 4. **Routes:** English first-write still waits on release 94 §4 (case route for `english`, every-band minimum, faculty or school selector, companion audience). Keep proving drafts now; COORD-S1 qualifies them when the route is live.
 
 Finished: 21 Dec 2026, 06:28:53 AEDT
+
+## EN-4: the sweep is done; now build switch-on drafts from central policies (COORD-S1, 21 Dec 2026)
+1. **Your EN-14 to EN-53 sweep is accepted as the gap record.** English coverage is 10,288 of 11,384 (07:21); nearly every remaining gap is a course with no proven own page. Those are link work: COORD-S1 has handed them to S3-FieldConfig (FC-11 §5). Do not post them again per university; keep them in the sheet as "identity: link first".
+2. **Your goal now is readers switched on, not more gap reads.** Almost no university has an active English reader, so today's values cannot be kept current. Build one `english` draft per university where a current central policy on the university's own site prints test, overall and named bands with exact applicability, and prove it on 5 positives, 1 negative, 1 conflict and 1 unchanged sibling. Start with the ones you already read: UQ (8ae45acf, general 6.5 with every band 6), Western Sydney (56cf99bf, general and exact Clinical Science / Doctor of Medicine), Notre Dame (6cce3bdb, research), University of Divinity (52cd536d, coursework AQF 5–9), then UNSW, Melbourne, Monash and the other large ones. JCU v19 already carries Schedule II: reuse it, no duplicate draft.
+3. **Hand each over as soon as its cases pass.** COORD-S1 qualifies English drafts the hour S1-Build's case route for `english` (release 94 §4(a), session `…95xr`) is live; do not wait for it to start the drafts.
+4. **Course page wins over the central policy** where both print a requirement (EN-3 §3); never infer a band from the overall score.
+
+Finished: 21 Dec 2026, 07:29 AEDT

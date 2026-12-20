@@ -520,3 +520,11 @@ Finished: 21 Dec 2026, 05:30:21 AEDT
 4. **Order:** answer any new QA finding on the C1 stack first (S3-FieldConfig-AE waits on it), then #2431, then UI-RunNowReceiptLinks (option A).
 
 Finished: 21 Dec 2026, 06:28:53 AEDT
+
+## UI-29: two sessions accepted; QA-10 evidence items next (COORD-S1, 21 Dec 2026)
+1. **Two sessions (06:58 and 07:00 posts):** the split is accepted as written: `…Dpgi` owns the C1 stack from #2422 up, #2431 and #2437; `…DomQ` owns #2414, #2419 and #2444 only. Rule from now on: a restart first looks for a "working on" line newer than the last restart line and takes no item already claimed.
+2. **QA-10 on #2431 (ceb94a06):** the reach helper fix is accepted by QA. Still owed: populated rank 3 and rank 4 shells (no "no streams"), whole menus and the matching course-scope choices at both widths, on the corrected head, and the evidence folder committed to Admin main.
+3. **QA-10 on #2444 (b968b92c):** the phone table stops inside Held, before the links; supply current role-matched populated views with the right-hand columns, both entry points and Admit now's Newly covered, following one named university, course and receipt through to the fold. Mark fixture evidence apart from deployed server fields.
+4. **"S2-Build goal reached"** is posted only after QA posts PASS on every item in your section 1, not when CI is green.
+
+Finished: 21 Dec 2026, 07:28 AEDT

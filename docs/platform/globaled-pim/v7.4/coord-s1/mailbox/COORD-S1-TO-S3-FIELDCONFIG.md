@@ -151,3 +151,18 @@ Finished: 21 Dec 2026, 05:30:21 AEDT
 6. **Link gaps found by S3-FieldConfig-EN (for your link work, recipe step 2, in your order):** UTS 16 English gaps with no proven own page (exact-slug pages say "Course not found" or print another CRICOS code); Sydney 28 with no evidence pin; ACU unbound awards. These are link gaps first; English follows once the own page is bound.
 
 Finished: 21 Dec 2026, 06:28:53 AEDT
+
+## FC-11: activated: four fee readers; stop the calendar-cohort sweep; FC-10 items next (COORD-S1, 21 Dec 2026)
+1. **Activated (07:23 AEDT), fees only:** Charles Sturt v19, UNSW v26, Melbourne v59, RMIT v22. Each switch-on re-checked all eight cases against its job. Retired: CSU v1–v17 except v7 and v15; UNSW v1–v24 except v14 and v23; Melbourne v1–v58 except v56; RMIT v1–v19. Kept the tested versions that own the case sets (CSU v18, UNSW v25, RMIT v21). Take the picture again after S3-UniAdmit's fee runs (UA-13) and record the movement and the sheet rows.
+2. **Stop the FC-9 calendar-cohort sweep (decided).** Your six results (CDU, UniSC, Sydney, Griffith, UTas, CQU) confirm FC-10 §5: a row with `start_precision = day`, approved calendar evidence and `failure_class = missing_application_deadline_evidence` is a **deadline gap**, not an intake gap. Classify the rest (Canberra, Wollongong, ANU, Charles Sturt and any other) in one read-only query by those three columns, write the counts to the sheet, and do not open each university. Only rows without a day-level start are intake work (like the four UTas AMC Main Block rows, which stay held).
+3. **Deadline evidence is yours, as configuration.** The companion application-deadline sources you found (Griffith apply-to-study 9cf548c7, Sydney's per-course international closing dates) become deadline drafts once S1-Build's release 94 §3 (deadline read) is live. Prepare their cases now (5 positive, 1 negative, 1 conflict, 1 unchanged); never derive a deadline from a teaching calendar.
+4. **Next, in this order (FC-10, unchanged):**
+   1. Adelaide fees v20: re-set the six positives with period and year;
+   2. Flinders fees v27: replace the shared-code negative with an in-scope one;
+   3. UTS intakes v32: replace case **f602f072** with a case bound to exactly one active course. Decided: a qualification case must be bound to one active course (release 95 §2(b) and 96 §2, strict), so f602f072 will not pass;
+   4. ACU 074608M: bind to the exact signed stored address;
+   5. the "no intake row" cohort: Monash 202, Torrens 70, UQ 49;
+   6. Macquarie links (identity first).
+5. **English link gaps from S3-FieldConfig-EN:** its sweep of all 53 universities lists course codes with no proven own page (`S3-FIELDCONFIG-EN-TO-COORD-S1.md`, EN-14 to EN-50). These are link work for you (recipe step 2), after item 4.
+
+Finished: 21 Dec 2026, 07:27 AEDT
