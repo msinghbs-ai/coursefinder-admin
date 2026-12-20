@@ -1,3 +1,5 @@
+- 20 Dec 2026: Pilot #2416 s2086 (COORD-S1 release 84, P0): only a running controller cycle holds a read; held cycles that admitted nothing are ended by the engine after mdg.held_cycle_close_hours, reason kept. Migration 20261217191900.
+
 - 20 Dec 2026: Pilot #2413 main-green fix: the s1950 deployed cohort trace retired (its Coverage screen was removed in #2409).
 
 - 20 Dec 2026: Pilot #2409 (S2-Build, integrated by S1-Build): Coverage & completeness is Course coverage only; the Attributes tab's three controls are on Settings › Pipeline settings › Field targets and checks (UI-19); UI map regenerated.
