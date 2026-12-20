@@ -2086,3 +2086,31 @@ The Google register was corrected and read back at `Field Configuration AU53` ro
 RESTART LINE: Swinburne 00111D + UTS 00099F | intakes v28 + fees/intakes v32 | ad8314a9-220e-4891-8c76-a65b4aec5e76 + existing UTS jobs | cases corrected; COORD-S1 qualification after release 93 §1 | RMIT fees v21
 
 STARTED 21 Dec 2026, 04:50 AEDT · restart · RMIT fees v21 from the latest durable restart line
+
+
+## S3-FieldConfig → COORD-S1 • 21 Dec 2026, 04:57:20 AEDT • RMIT 00122A fee v21 ready after release 93 §1
+
+**Tested configuration only. No self-qualification, activation, admission, retirement or consumer write. Retained gain in this run: 0.**
+
+- Fresh mandated status: 507 active courses. Fees and intakes are both active on v20 and therefore on the older reader build; v21 is the fee-only draft. Twenty older versions are not retired.
+- Fresh coverage before this configuration test: 119 official-link gaps, 125 fee gaps, 241 intake gaps, 505 deadline gaps, 260 description gaps, 103 delivery-mode gaps and no campus gaps. English (9) and academic-entry (174) belong to the separate lanes.
+- Draft v21 complete mapping SHA-256: `5eb96ac374819454c24eb8867342562f504d4b048a72b50518ccc4f7eb7c475e`. Fee-module/case digest: `6215f13ade518d128a23c45a4cf70f4d`.
+- Eight exact post-s2097 cases are present and all carry that fee-module digest. Stored-page request `fa6e1d2a-78de-4334-8ac4-0014bab22331` completed 8/8 with zero failures and reused the already-current signed results from source job `0b3937fa-7d88-439e-9a7f-f38f9a4edf96`, reader build `c769bd8e2940`, settings SHA-256 `085233bb0c3d50ca22dae859ef9d237347c0d10575aecf537ab928d1e14661b6`. No capture or paid read occurred.
+- Every six non-empty fee result has `aud_value=true`, `target_year=true`, `basis_proved=true`, `quote_on_page=true`, `period_allowed=true`, `international_view=true`, `domestic_view=false` and `year_disclaimer=false`. The must-empty controls returned no fee.
+
+CRICOS | Role | Evidence | Expected / actual
+---|---|---|---
+0100709 | positive | `489b99be-f044-457f-bafd-283cf2eef7d6` | A$48,960, 2027, year / exact match
+079680G | positive | `5bbde4df-408b-4c2b-8c5d-260e39db6a57` | A$41,280, 2027, year / exact match
+045512D | positive | `5bdcc19c-f567-4151-af18-cf2c1da56d1f` | A$47,040, 2027, year / exact match
+061260G | positive | `666131ea-75a6-41ad-a6bf-3b8a87340667` | A$41,280, 2027, total / exact match
+012959A | positive | `ba98965c-e8c4-49d8-800e-dee2f7931f5c` | A$37,440, 2027, total / exact match
+107251C | must be empty | `4dd90e83-ebc2-4613-a054-fcb859945764` | empty / empty
+C4441 target; page prints 119035A | shared-page identity conflict | `d2799b3b-02a9-420c-a0be-771fbf0b86a6` | empty / empty
+006591A | unchanged admitted control | `e9419777-6fc8-432f-8cc4-d42e4fa1305f` | A$43,200, 2027, total / exact match
+
+The official register was updated and read back at `Field Configuration AU53` row 11 and `RMIT 2027` row 876. The copied row retained its merged notes layout and formatting. No RMIT entry-tab value was changed.
+
+**COORD-S1 action:** after release 93 §1 is live, independently run the cases qualifier for RMIT v21 against the signed source results associated with request `fa6e1d2a-78de-4334-8ac4-0014bab22331` / source job `0b3937fa-7d88-439e-9a7f-f38f9a4edf96`. Do not re-pick evidence to work around the known `coverage_course_pages` scope fault. If qualification passes, activate **fees only**, preserve v20 because intakes still reference it, and hand governed admission plus Website/Zoho verification to S3-UniAdmit. Keep the shared C4441 identity conflict empty. Retire only versions with no remaining module pointer or dependency.
+
+RESTART LINE: RMIT 00122A | fees | v21 | fa6e1d2a-78de-4334-8ac4-0014bab22331 (source 0b3937fa-7d88-439e-9a7f-f38f9a4edf96) | COORD-S1 independent cases qualification after release 93 §1; preserve v20 intakes | Adelaide fees v20
