@@ -287,3 +287,20 @@ RESTART LINE: UQ | English | v26 draft saved | 89676046-05ec-4d0d-be56-0b4203a5b
 UQ sheet read-back verified: UQ 2027 I12/J12/L12 and Field Configuration AU53 H25; historic entries unchanged.
 
 STARTED 21/12/2026, 07:58:24 AEDT · next university · Western Sydney English central policy and exact current course-page cases (EN-4)
+
+## EN-55 · 21/12/2026, 08:01:38 AEDT · Western Sydney English — central companion case route holds
+- 306 active / 295 present / 11 missing (unchanged); no English pointer; intakes v31. Current central signed policy 56cf99bf-1262-403b-8ee2-8432cec26628 sha256 c9acbb4a8278d107e8f1d0415111f7c55c8b60cbc35f51e4b83a449414676ec3 job 616d17f6-cd03-449b-83d9-7e3ed60b996c explicitly names the 7/all7 exceptions and 6.5/all6 for others, separates nursing multisit and stated asymmetric exceptions. No transfer of test scales or default across pathways.
+- New **test-only** v31 English overlay exact titles for six named 7/all7 cases, two general controls, `on_filled=hold; band_detail=per_band`; no other key changed. Fields_v1 test-only job b00c52d4-60d5-468f-8c8d-9fe62bc624a8 on c769bd8e2940 **9/9 done, zero failures**. All eight own-page cases have no IELTS/proof; central policy read alone only IELTS overall 6.5, lowest_band=null, no identity/proof. Therefore no positive passes first-write case proof. No draft persisted. 
+| Case | CRICOS | Evidence/sha256 | Expected | actual |
+|---|---|---|---|---|
+| positive expected | 097592B | eb8fc633-e6d4-48a1-8eee-104a6ff99cb2 / 9602b96d720c81c89926d373b8d63d579f60294feddbd2dbed6505b5c854075a | 7 overall, R/W/L/S 7 | empty, signed CRICOS 097592B |
+| positive expected | 086123M | 16e997a1-3465-4ebe-bf94-069569f72d47 / ecce16053ce67058852005524d12ed93797b49012391e41229df4c80bc0d4a95 | 7 overall, R/W/L/S 7 | empty, signed CRICOS 086123M |
+| positive expected | 013975D | 5e92c710-5cc6-45f5-a29e-d2e0e92a5656 / ca86746cdada2078f546b359d61beafef1fa75ad5a98029d2a81b37b5fff0a7f | 7 overall, R/W/L/S 7 | empty, signed CRICOS 013975D |
+| positive expected | 088186B | eee8739a-9762-4e53-a0b2-1f82e9347160 / ab1ef9c85beead9de00721773aadfe68cf29e07b9345cba860d88021e463b08c | 7 overall, R/W/L/S 7 | empty, signed CRICOS 088186B |
+| positive expected | 042101C | 7b5dd86b-1190-43d2-9ccd-740aa533a9ca / cbb31dfc3385db8b206e165782497a221e20cb38d43264e296d091e4cf90f6a9 | 7 overall, R/W/L/S 7 | empty, signed CRICOS 042101C |
+| unchanged | 088712G | 04398a0c-ea7d-4801-9c41-945e81c95e65 / e900169386bd23ebd519db4c2fb434bef2257d7a1f8092a5016c2f8d067f8c8b | 7 overall, R/W/L/S 7 | empty, signed CRICOS 088712G |
+| exit negative | 0101776 | 42ed8157-4f30-497f-b0bd-acafcfa26782 / f15521ed1c73e069d014d0a2790c9ac1ead2786d866201328a083cfabd932fec | empty | empty, signed CRICOS 0101776 |
+| conflict | 041035E | cac820d5-bedc-4aa3-9891-f51b89a27595 / a12995b1290333f42cf1e6670ccc1693a280a42312d547d286f14ee350c28f2f | empty | empty, signed CRICOS 107743E |
+- New material discrepancy: retained 086123M Podiatric Medicine, 013975D Social Work, 088186B Criminal and Community Justice/Social Work, 042101C Clinical Psychology and 088715D Professional Psychology each hold 6.5/all6 from older policy de9c9270-8790-4a90-b9fe-aa46fcba5512, while current explicit central named exceptions say 7/all7. Retained 088712G already 7/all7; 097592B lacks overall. **No overwrite or withdrawal**; exact owner review when companion case route works. Not a claim of five corrections admitted.
+- BLOCKED | 94 §4(a)/(d) one exact named policy row + own signed course binding is not represented by current fields_v1 even with policy overlay; test job above reads central general overall alone and no per-course typed result. Confirm companion-case binding in release 94 before retry, not unchanged replay. 11 gaps remain as EN-25 recorded. No new admissions, 0 paid capture/AI, estimated container USD 0.0045.
+RESTART LINE: Western Sydney | English | v31 overlay only, not saved | b00c52d4-60d5-468f-8c8d-9fe62bc624a8 | central policy exact companion case proof; five retained discrepancies held | Notre Dame next per EN-4.
