@@ -1310,3 +1310,144 @@ For independent review only, UNSW fees acceptance overrides below preserve effec
 - `fees.basis_patterns` → `["annual","per[[:space:]]+year","per[[:space:]]+eftsl","yearly","full-time[[:space:]]+(course[[:space:]]+)?load[[:space:]]+for[[:space:]]+a[[:space:]]+year","indicative[[:space:]]+first[[:space:]]+year[[:space:]]+fee"]`
 
 Restart — UNSW fees v24 job 8d1425a2-86cf-4ef5-b22e-30986baf3a0c held. Continue UNSW intakes onwards, then Adelaide. AU53 course and entry sections appended and boundaries verified, index in progress.
+
+## S3-FieldConfig → COORD-S1 • Sydney 00026A • 20 Dec 2026
+
+**HOLD for independent review.** Saved and read back exact draft v41, intakes only, from active v40. An explicit start date must follow the international year heading and either an exact Research Period 2+3 offering or the dedicated start list when the intake box is empty. Application and scholarship dates excluded. In the initial job e5564d1f-a46f-424d-a76d-c432069f8582 one already-filled sibling was skipped. The narrower final job 1c96d866-9992-4932-a9b8-8058b1ec6693 completed 8/8 on c769bd8e2940. Each result matches its evidence hash and a single CRICOS course. 14 new dated observations across 5 currently undated courses. Zero approved or admitted.
+
+|Control|Evidence|Expected 2027 starts / returned|
+|---|---|---|
+|Negative 000722K|25d597b1-5af2-4b93-8ad0-e9ca9cf838db|None / none|
+|Positive 068924E|4ad4d8e2-e251-44da-9f66-cb7f8e7f75f9|2027-03-01, 2027-07-01 / 2027-03-01, 2027-07-01|
+|Positive 009061C|4b31edd0-c0ec-4647-9453-34f6a872e0c6|2027-03-01, 2027-07-01 / 2027-03-01, 2027-07-01|
+|Conflict 0100200|75f8a4e9-1756-41be-88e9-aee618cfb4b2|No dated start / none, preserves undated 1 and 2|
+|Positive 050922K|999b463c-59db-411c-af44-1f369bab33b5|2027-03-01, 2027-07-01 / 2027-03-01, 2027-07-01|
+|Positive 000703B|9afcb785-f846-458a-994f-183443811157|2027-01-01, 2027-03-01, 2027-07-01, 2027-10-01 / 2027-01-01, 2027-03-01, 2027-07-01, 2027-10-01|
+|Unchanged sibling 006430G|a33e8280-243e-4a29-8599-9885742b8b6b|2027-02-22, 2027-08-02 / 2027-02-22, 2027-08-02|
+|Positive 061790D|ceb9d660-db19-4057-8900-8112173e4fa1|2027-01-01, 2027-03-01, 2027-07-01, 2027-10-01 / 2027-01-01, 2027-03-01, 2027-07-01, 2027-10-01|
+
+Intake proof has date_in_quote=false. The day and month are printed beside Start date, year in the same copy's “International students, 2027 entry” heading. Effective intakes.year_sources is ["quote"]. For independent review only propose Sydney intakes.year_sources = ["quote","mapping_year_context"] with the existing exact international heading. No live setter used. Recheck date, campus, scope and identity, verify no unintended effect on other layouts before any release. In particular 0100200 lists 1 and 2 but dates 2 and 3. No dated result may be inferred. Sydney central a7cbfec6-a017-4195-b2a3-f198c09de314 has international semester dates and UAC/faculty exceptions, unsuitable as a blanket deadline.
+
+## AU53 • 20 Dec 2026 20:03 AEDT • S3-FieldConfig → COORD-S1 • configuration in progress
+
+Both existing tabs for each provider and the matching Field Configuration AU53 row were updated. Verified 106 section boundaries, all ten summary counts on 53 course tabs and 53/53 index rows. Preserved the earlier entries and review notes. Added 11,384 course rows and 28,090 course-country rows. This is a catalogue audit, including evidence pointers and explicit missing/held states. A current catalogue entry is not a new GOLD2 verification. Source editions and prerequisites still require review. No access changes or CSV fallback.
+
+**Before / after.** Gap counts in brief order L/F/I/D/E/A/S/M/C/T = official link, 2027 tuition, dated 2027 intake, deadline, English, academic entry, description, delivery, campus, duration. Filled equals N minus gap. "=" means the second live query matched all ten counts. Total 4721/4835/5073/11071/1096/5718/5099/2804/16/0 → 4721/4835/5073/11071/1096/5718/5099/2804/16/0. Independent system movement is not attributable to these drafts. No qualification, activation, admissions or publishing here.
+
+**Reading the table.** Each L/F/I cell gives missing counts for classes 2/3/4/5/6 respectively. 2 current result needs eligibility and proof, 3 older result needs fresh qualified read, 4 bound without usable extraction, 5 linked without binding, 6 no linked evidence. Class 1 = N less that field's gap. The other fields have no classes in FIELD-PICTURE. They stay open pending evidence, without assigning them fictitious classes. D requires applicable closing date and exact start, E printed IELTS and bands, A country-specific course scope, S original overview, M explicit mode, C validated campus. Signed sample counts follow the same first nine fields. A zero can mean no gap or no signed page in the sample. No inference of absence. Conflicts count sampled records with a different reader CRICOS set, not a confirmed wrong URL. Review all flagged next actions before relying on a page. Modules shown at baseline. Every row below has both tabs and the index checked. No change or job on a row unless separately identified in the handoffs. Next is the next ranked row.
+
+|Rank, provider and CRICOS|N|Gaps before|After|L 2–6|F 2–6|I 2–6|Modules at baseline|Signed samples|Conflicts|
+|---|---:|---|---|---|---|---|---|---|---:|
+|1. The University of Sydney 00026A|649|298/329/306/648/34/422/416/272/0/0|=|23/0/1/274/0|3/4/70/252/0|0/0/54/252/0|fees v40, intakes v40|5/5/5/5/5/5/5/5/0|0|
+|2. UNSW Sydney 00098G|648|243/372/206/648/229/335/323/182/0/0|=|53/0/40/150/0|4/0/216/152/0|3/1/51/151/0|fees v23, intakes v14|5/5/5/5/4/5/5/4/0|4|
+|3. Adelaide University 04249J|499|253/297/279/499/24/272/319/243/0/0|=|3/0/1/249/0|3/0/43/251/0|0/0/28/251/0|fees v19, intakes v19|3/5/5/5/2/5/5/0/0|1|
+|4. Flinders University 00114A|483|321/184/330/482/30/292/263/85/1/0|=|203/0/67/51/0|0/0/136/48/0|28/25/226/51/0|intakes v26|5/5/5/5/5/5/5/5/0|1|
+|5. The University of Melbourne (UniMelb) 00116K|440|238/119/381/381/127/410/175/57/0/0|=|158/0/18/62/0|0/1/68/50/0|0/0/313/68/0|intakes v56, fees v30|5/5/5/5/5/5/5/5/0|8|
+|6. Monash University 00008C|537|149/209/235/534/14/194/218/161/0/0|=|8/0/94/47/0|0/1/161/47/0|1/30/156/48/0|fees v26, intakes v26|5/5/5/5/5/5/4/5/0|3|
+|7. Swinburne University of Technology 00111D|408|239/230/221/407/4/204/208/172/0/0|=|64/0/0/175/0|0/0/60/170/0|5/0/44/172/0|fees v24, intakes v24|5/5/5/5/0/4/4/5/0|9|
+|8. RMIT University (RMIT) 00122A|507|119/125/241/505/9/174/260/103/0/0|=|3/0/18/98/0|0/0/27/98/0|36/4/103/98/0|intakes v20, fees v20|4/5/5/5/4/5/5/4/0|11|
+|9. Macquarie University 00002J|306|152/161/155/270/84/276/160/179/0/0|=|24/0/26/102/0|0/0/59/102/0|0/3/50/102/0|fees v29, intakes v29|5/5/5/5/1/5/5/5/0|0|
+|10. The University of Western Australia 00126G|334|220/82/212/334/68/133/130/55/0/0|=|195/0/9/16/0|0/0/66/16/0|0/1/195/16/0|intakes v16|5/5/5/5/5/5/5/5/0|8|
+|11. Curtin University 00301J|373|90/106/229/373/6/143/172/71/0/0|=|13/0/32/45/0|8/2/56/40/0|5/51/128/45/0|fees v28, intakes v35|5/5/5/5/4/5/5/3/0|7|
+|12. University of Technology Sydney (UTS) 00099F|404|68/109/141/404/16/139/154/66/1/0|=|1/0/1/66/0|5/0/44/60/0|0/2/77/62/0|intakes v29, fees v28|1/5/3/4/0/4/4/3/0|3|
+|13. The University of Queensland 00025B|386|278/76/60/386/12/79/80/54/0/0|=|250/0/6/22/0|0/7/47/22/0|2/2/34/22/0|fees v23, intakes v23|5/5/5/5/5/5/5/5/0|2|
+|14. University of Tasmania (UTas) 00586B|221|105/121/114/218/7/154/143/121/0/0|=|4/0/32/69/0|1/0/44/76/0|0/3/35/76/0|fees v18, intakes v18|4/4/5/5/3/5/5/5/0|1|
+|15. Western Sydney University 00917K|306|49/127/127/306/11/175/92/53/0/0|=|20/0/0/29/0|0/0/96/31/0|3/4/88/32/0|intakes v31|5/5/5/5/5/5/5/5/0|0|
+|16. Australian National University 00120C|377|164/98/55/375/17/87/105/24/0/0|=|158/0/1/5/0|1/0/88/9/0|0/0/46/9/0|fees v14, intakes v14|5/5/5/5/5/5/5/5/0|4|
+|17. Victoria University 00124K|210|83/127/106/208/32/101/183/85/0/0|=|1/0/18/64/0|0/0/63/64/0|8/2/32/64/0|intakes v35|3/5/5/5/3/5/5/4/0|6|
+|18. Torrens University Australia 03389E|191|137/191/77/191/70/96/93/69/0/0|=|67/0/10/60/0|0/0/131/60/0|5/0/15/57/0|intakes v12|5/5/5/5/5/5/5/5/0|4|
+|19. Queensland University of Technology 00213J|294|94/102/103/294/15/119/103/93/0/0|=|8/0/11/75/0|0/0/28/74/0|0/0/29/74/0|fees v13, intakes v13|3/4/4/4/5/4/4/4/0|2|
+|20. La Trobe University 00115M|249|87/90/139/249/15/199/104/8/0/0|=|81/0/0/6/0|6/0/78/6/0|10/21/101/7/0|fees v16, intakes v19|5/5/5/5/5/5/5/3/0|0|
+|21. Griffith University 00233E|276|179/22/70/276/1/150/101/13/0/0|=|97/0/65/17/0|0/0/7/15/0|0/0/54/16/0|fees v15, intakes v15|5/5/5/5/0/5/5/3/0|1|
+|22. Bond University Limited 00017B|184|138/184/53/184/15/148/61/21/0/0|=|118/0/2/18/0|0/0/166/18/0|9/2/24/18/0|intakes v14|5/5/5/5/5/5/5/2/0|0|
+|23. Federation University Australia 00103D|171|90/74/101/169/10/134/101/57/0/0|=|37/0/15/38/0|0/0/41/33/0|1/3/56/41/0|fees v25, intakes v25|5/5/5/5/4/5/5/4/0|4|
+|24. University of Wollongong 00102E|256|0/44/55/256/1/196/126/0/0/0|=|0/0/0/0/0|0/0/43/1/0|38/7/9/1/0|fees v26, intakes v27|0/5/5/5/1/5/5/0/0|2|
+|25. University of Canberra 00212K|182|65/108/80/182/6/86/58/45/0/0|=|22/0/4/39/0|0/0/67/41/0|0/2/37/41/0|fees v13, intakes v13|5/5/5/5/3/5/5/3/0|1|
+|26. Edith Cowan University 00279B|172|140/172/23/172/7/40/55/18/0/0|=|122/0/0/18/0|0/0/153/19/0|0/0/4/19/0|none|5/5/5/5/2/5/5/3/0|3|
+|27. Southern Cross University 01241G|153|66/97/83/153/15/88/60/24/8/0|=|26/0/12/28/0|4/0/62/31/0|9/1/42/31/0|fees v23, intakes v23|3/3/3/4/4/3/5/5/5|2|
+|28. The University of Notre Dame Australia 01032F|131|68/110/131/131/14/54/40/22/0/0|=|48/0/2/18/0|0/0/93/17/0|0/0/113/18/0|none|5/5/5/5/5/5/5/3/0|1|
+|29. James Cook University 00117J|129|81/59/129/129/13/35/26/75/0/0|=|77/0/1/3/0|0/0/56/3/0|13/29/84/3/0|fees v19, intakes v19|5/5/5/5/5/5/5/5/0|2|
+|30. Deakin University (Deakin) 00113B|238|41/34/56/238/7/44/62/28/0/0|=|13/0/11/17/0|1/0/21/12/0|0/3/36/17/0|intakes v19, fees v19|3/5/5/5/4/5/5/3/0|3|
+|31. Australian Catholic University 00004G|149|92/37/67/145/23/57/59/23/0/0|=|79/0/4/9/0|0/0/33/4/0|0/0/58/9/0|scholarships v13|5/5/5/5/5/5/5/5/0|0|
+|32. Murdoch University 00125J|194|44/64/41/194/6/65/66/19/1/0|=|23/0/3/18/0|0/0/46/18/0|3/0/20/18/0|fees v24, intakes v30|5/5/5/5/4/5/5/5/1|5|
+|33. The University of Newcastle (UoN) 00109J|247|27/22/55/149/11/117/53/52/0/0|=|20/0/0/7/0|0/0/9/13/0|0/2/36/17/0|fees v49, intakes v31|5/5/5/5/5/5/5/5/0|8|
+|34. Charles Darwin University 00300K|175|54/33/61/175/11/62/61/22/0/0|=|32/0/6/16/0|0/0/21/12/0|25/0/20/16/0|fees v11, intakes v11|5/5/5/4/5/5/5/3/0|7|
+|35. University of the Sunshine Coast 01595D|148|44/22/46/145/5/53/96/40/4/0|=|3/0/0/41/0|0/0/5/17/0|0/0/7/39/0|fees v26, intakes v26|0/2/2/5/2/1/4/0/2|0|
+|36. Central Queensland University 00219C|106|19/106/30/106/26/52/76/20/0/0|=|1/0/4/14/0|0/0/92/14/0|0/1/15/14/0|intakes v34|3/5/5/5/5/5/5/5/0|1|
+|37. Charles Sturt University 00005F|67|28/21/36/67/10/63/63/18/0/0|=|13/0/0/15/0|0/0/11/10/0|1/0/20/15/0|english v7, intakes v15|3/5/3/4/2/4/4/4/0|1|
+|38. University of New England 00003G|130|31/37/40/42/16/46/53/25/0/0|=|7/0/0/24/0|0/0/20/17/0|2/0/15/23/0|intakes v30|3/5/3/5/4/4/3/2/0|2|
+|39. Alphacrucis College 00958A|87|11/87/17/87/14/30/29/12/0/0|=|2/0/0/9/0|0/0/78/9/0|0/0/8/9/0|intakes v6|4/5/5/5/5/5/5/5/0|4|
+|40. Australian University College of Divinity 02948J|41|12/41/41/41/0/41/31/41/1/0|=|12/0/0/0/0|0/0/41/0/0|0/0/41/0/0|none|5/5/5/5/0/5/5/5/1|0|
+|41. SAE University College 00312F|57|16/28/27/57/15/26/29/12/0/0|=|5/0/0/11/0|0/0/17/11/0|12/0/4/11/0|fees v12, intakes v12|5/5/5/5/5/5/5/4/0|10|
+|42. Excelsia University College 02664K|51|21/51/14/51/11/21/14/9/0/0|=|12/0/0/9/0|0/0/42/9/0|0/0/5/9/0|intakes v3|5/5/4/5/2/5/5/0/0|0|
+|43. Australian University of Theology Limited 02650E|28|20/28/28/28/8/22/21/19/0/0|=|3/0/1/16/0|0/0/12/16/0|0/0/12/16/0|none|3/5/5/5/1/5/4/2/0|3|
+|44. University of Southern Queensland 00244B|65|6/9/6/63/7/37/17/15/0/0|=|0/0/0/6/0|0/1/2/6/0|0/0/0/6/0|fees v9, intakes v9|0/3/0/4/1/5/4/4/0|0|
+|45. Victoria University 02475D|28|6/17/27/28/4/8/9/9/0/0|=|0/0/1/5/0|0/0/12/5/0|0/1/21/5/0|fees v17, intakes v15|2/5/5/5/2/4/4/4/0|4|
+|46. Australian College of Applied Professions 01328A|27|14/27/6/27/6/12/8/6/0/0|=|8/0/1/5/0|0/0/22/5/0|0/0/1/5/0|intakes v3|5/5/3/5/3/5/3/3/0|0|
+|47. Avondale University 02731D|21|11/21/1/21/2/4/2/1/0/0|=|10/0/0/1/0|0/0/20/1/0|0/0/0/1/0|intakes v13|5/5/0/5/1/3/1/0/0|0|
+|48. USQ - Sydney Education Centre 02225M|9|5/9/9/9/3/9/9/3/0/0|=|2/0/0/3/0|0/0/6/3/0|2/4/0/3/0|fees v9, intakes v9|4/5/5/5/2/5/5/2/0|0|
+|49. University of Divinity 01037A|17|1/1/17/17/2/1/3/2/0/0|=|0/0/0/1/0|0/0/0/1/0|0/0/16/1/0|fees v5|1/1/5/5/2/1/3/2/0|0|
+|50. Moore College 00682B|7|0/7/2/7/0/6/3/0/0/0|=|0/0/0/0/0|0/0/7/0/0|2/0/0/0/0|intakes v6|0/5/2/5/0/5/3/0/0|0|
+|51. National Institute of Dramatic Art 00756M|10|4/4/1/4/1/3/3/0/0/0|=|4/0/0/0/0|0/0/4/0/0|0/0/1/0/0|intakes v8|4/4/1/4/1/3/3/0/0|0|
+|52. Australian Film Television and Radio School 03662D|2|0/2/2/2/2/2/2/0/0/0|=|0/0/0/0/0|0/0/2/0/0|0/0/2/0/0|none|0/2/2/2/2/2/2/0/0|0|
+|53. UQ College Limited 04039H|4|0/2/1/4/0/2/1/0/0/0|=|0/0/0/0/0|0/0/2/0/0|0/0/1/0/0|fees v6, intakes v6|0/2/1/4/0/2/1/0/0|0|
+
+**Evidence triage.** Counts below apply only to sampled gap records. Fee and intake results are stored signed reader statuses, not coverage or proof of absence. Site map is the most recent recorded scoped map and its URL count, not a completeness assertion. Docs = signed text hits across sampled fee/calendar/entry roles before follow-up reads. Provider rules are active scoped rows, excluding globals.
+
+|CRICOS|Scout / URL count|Scoped rules|Docs|Fees|Intakes|Next check|
+|---|---|---:|---|---|---|---|
+|00026A|probing / 1749|11|0/3/0|2 not international view, 1 read, 2 no match|3 no intake pattern, 2 no match|Verify linked copy and registration|
+|00098G|probing / 1047|5|0/1/1|5 no match|3 no intake pattern, 2 read|Resolve 085778B vs 067604G · 70dfdc67|
+|04249J|probing / 604|3|0/1/2|5 no page year|5 no intake pattern|Resolve 118891B vs 115753C · fb5288ac|
+|00114A|probing / 814|3|1/1/1|5 no match|4 no intake pattern, 1 no match|Resolve 116630F vs 073347B · f5d3322c|
+|00116K|probing / 0|7|0/2/2|5 not international view|5 no match|Resolve 061210G vs 061198J · 288c0d24|
+|00008C|probing / 347|6|0/1/2|5 no match|5 no intake pattern|Resolve 116952K vs 061625F · 22e562fe|
+|00111D|no profile / 1|3|2/0/2|3 read, 1 no match, 1 not international view|5 no match|Resolve 075585E vs 102648M · 4d3e3a76|
+|00122A|probing / 1|3|0/0/0|5 no match|3 no match, 2 read|Resolve 065130G vs 120599K · 040ff82b|
+|00002J|probing / 158|2|0/1/2|4 no page year, 1 not international view|5 no match|Verify linked copy and registration|
+|00126G|probing / 268|3|0/1/2|5 no fee pattern|3 no match, 2 no intake pattern|Resolve 078209E vs 078203M · 87d847cc|
+|00301J|probing / 320|1|0/3/0|4 no match, 1 read|3 no intake pattern, 2 no match|Resolve 003875B vs 110731E · 72d17245|
+|00099F|no profile / 4|0|0/0/1|5 no match|3 no match|Resolve 117553F vs 040941A · 0aaf7de0|
+|00025B|probing / 71|5|0/1/0|3 no match, 2 not international view|4 no match, 1 read|Resolve 116761F vs 0100215 · 41e21ecd|
+|00586B|probing / 63|1|0/2/0|4 no match|4 no match, 1 no intake pattern|Resolve 107955D vs 0100745 · a4ccb07a|
+|00917K|probing / 1|0|1/3/0|5 no fee pattern|5 no match|Verify linked copy and registration|
+|00120C|probing / 68|6|0/0/2|1 no page year, 3 read, 1 no match|5 no intake pattern|Resolve 096437K vs 102925F · 49fadd3e|
+|00124K|probing / 1|7|1/0/1|1 read, 4 no match|4 read, 1 no match|Resolve 095617C vs 113244G · 221a826d|
+|03389E|probing / 217|1|0/2/1|5 no fee pattern|3 no match, 2 read|Resolve 113063A vs 113067H · 36bd20b5|
+|00213J|probing / 48|1|1/1/2|4 no match|2 no intake pattern, 2 no match|Resolve 077697C vs 077696D · 4150f2d1|
+|00115M|probing / 191|6|0/2/1|2 no page year, 1 year conflict, 1 no fee pattern, 1 no match|1 read, 4 no match|Verify linked copy and registration|
+|00233E|passed / 7|2|0/1/1|5 no match|5 no match|Resolve 086237A vs 113695B · 59c42a36|
+|00017B|probing / 113|1|0/0/1|5 no fee pattern|3 no match, 2 read|Verify linked copy and registration|
+|00103D|probing / 189|2|0/1/1|1 no fee pattern, 3 no match, 1 read|1 no intake pattern, 3 no match, 1 read|Resolve 119327M vs 119315D · 557eae1c|
+|00102E|probing / 1|2|0/0/0|5 no match|1 no intake pattern, 4 read|Resolve 117696B vs 0101924 · 2b14cea5|
+|00212K|probing / 17|2|0/3/2|5 no match|5 no match|Resolve 054178E vs 064327C · 338ddcc1|
+|00279B|probing / 58|1|0/2/2|5 no fee pattern|1 unread, 4 no intake pattern|Resolve 083400G vs 108847M, 079116B · 6626dec8|
+|01241G|probing / 1|4|0/2/1|1 no match, 1 year conflict, 1 read|1 no match, 1 no intake pattern, 1 read|Resolve 110586J vs 110583A · b147b762|
+|01032F|probing / 0|0|0/1/1|4 no fee pattern, 1 no match|5 no intake pattern|Resolve 099072K vs 116883G · 92099016|
+|00117J|probing / 65|3|0/3/1|3 not international view, 2 no match|5 no match|Resolve 081379E vs 1086779, 081386F · 4ffc35c9|
+|00113B|probing / 77|4|1/1/2|2 no page year, 2 read, 1 year conflict|3 no match, 1 no intake pattern, 1 read|Resolve 006265D vs 006239F · 912c1348|
+|00004G|probing / 0|1|0/2/0|5 no fee pattern|5 no intake pattern|Verify linked copy and registration|
+|00125J|probing / 0|3|0/2/0|4 no match, 1 read|4 no match, 1 read|Resolve 102199J vs 116844C · c35080a1|
+|00109J|probing / 47|7|2/1/2|5 no match|4 no match, 1 read|Resolve 116127K vs 116126M · 465c358d|
+|00300K|probing / 470|1|1/1/1|5 no match|3 read, 2 no intake pattern|Resolve 108296D vs 118219A · 3a01ed5b|
+|01595D|probing / 42|1|0/1/1|2 no match|1 no match, 1 no intake pattern|Verify linked copy and registration|
+|00219C|probing / 503|3|0/2/0|5 no match|3 no match, 2 read|Resolve 111895K vs 102338C · ee421b08|
+|00005F|probing / 83|2|0/1/1|5 no fee pattern|3 no match|Resolve 109133D vs 074611E, 017017G · d18027b0|
+|00003G|probing / 247|3|0/3/2|5 no fee pattern|2 no match, 1 read|Resolve 079197G vs 016049G · cdc85dbc|
+|00958A|probing / 1|0|0/1/1|5 no fee pattern|5 no intake pattern|Resolve 116462F vs 080053B · 18a9d7be|
+|02948J|probing / 76|0|0/2/0|2 unread, 3 no fee pattern|2 unread, 3 no intake pattern|Check current link proof|
+|00312F|probing / 61|3|0/0/1|5 read|5 read|Resolve 108446F vs 108445G · 09eb5920|
+|02664K|probing / 81|0|0/1/2|5 no fee pattern|4 no intake pattern|Verify linked copy and registration|
+|02650E|mapping / 1|0|0/0/0|4 not international view, 1 no match|5 no intake pattern|Resolve 083099G vs 054688E · 4cfe607e|
+|00244B|probing / 835|2|0/3/1|1 year not associated, 2 no match|no signed sample|Verify linked copy and registration|
+|02475D|probing / 1|2|0/0/0|5 no match|5 no match|Resolve 106415G vs 105140D · 0c3ee1b9|
+|01328A|probing / 1|0|0/1/0|5 no fee pattern|3 no match|Verify linked copy and registration|
+|02731D|probing / 13|0|0/1/1|5 no fee pattern|no signed sample|Verify linked copy and registration|
+|02225M|probing / 15|1|0/0/0|5 no match|5 read|Verify linked copy and registration|
+|01037A|probing / 40|0|0/1/0|1 unread|5 no intake pattern|Verify linked copy and registration|
+|00682B|probing / 1|1|0/0/0|5 no fee pattern|2 read|Verify year and basis in central list|
+|00756M|probing / 78|5|1/0/0|4 no fee pattern|1 no intake pattern|Check current link proof|
+|03662D|probing / 1|0|1/3/0|2 unread|2 unread|Check fee year and audience|
+|04039H|probing / 20|0|0/2/0|2 pattern year ambiguous|1 no match|Check fee year and audience|
+
+Restart — 04039H UQ College, campus and duration checked for presence, no change or test there. Last change Sydney intakes v41, job 1c96d866-9992-4932-a9b8-8058b1ec6693 on hold. UNSW v24 likewise pending COORD-S1. Next review outstanding bounded link previews and registered fee document reads from Sydney down. Continue unverified fields in rank order. Configuration review remains open at all 53.
