@@ -9,6 +9,12 @@
 -- catalogue.course_intakes (the order the governed withdrawal uses), so a concurrent fill waits until
 -- commit and cannot slip in between guard 2 and the withdrawal. pipeline.manual_locks holds only the
 -- field kinds 'intakes' and 'fees' (live read 05:27), so guard 3 covers every lock that applies.
+-- Revised by S2-COORD, 21 Dec 2026 09:55 AEDT: the Platform Admin's 09:48 run stopped at the read-back
+-- (column pr.name does not exist; catalogue.providers has canonical_name). The transaction rolled back:
+-- live read 09:50 shows all 23 rows active, each row's last event still its listed fill, no control event,
+-- no lock. Only the read-back column changed. Every other table, column, the withdraw function
+-- (definition md5 ab124ac766f291520b12155ff0b0df55) and the ON CONFLICT key were checked against the live
+-- schema at 09:52, and the corrected read-back ran read-only at 09:53.
 --
 -- What it does
 --   Withdraws the 23 intake values that the intake fill pass wrote without the identity and
@@ -124,7 +130,7 @@ end $$;
 
 -- read-back (inside the transaction): every row cleared, the event recorded, and the website copy matches.
 -- Zoho v3 is read back after commit by S3-UniAdmit with its normal consumer check (COORD-S1 UA-10).
-select pr.name as university, w.intake_id, i.intake_year, i.start_date, i.application_deadline,
+select pr.canonical_name as university, w.intake_id, i.intake_year, i.start_date, i.application_deadline,
        (r.r->>'website_verified')::boolean as website_verified,
        (select e.outcome from pipeline.course_intake_date_events e where e.intake_id = w.intake_id order by e.id desc limit 1) as last_event,
        exists (select 1 from pipeline.manual_locks k where k.entity = 'course' and k.entity_id = i.course_id and k.field = 'intakes') as held
