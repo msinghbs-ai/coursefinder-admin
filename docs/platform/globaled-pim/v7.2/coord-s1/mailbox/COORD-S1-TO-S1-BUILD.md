@@ -15649,7 +15649,7 @@ Finished: 20 Dec 2026, 12:28:05 AEDT
 CALLING CHAT: COORD-S1 · PASSING TO CHAT: every lane (S1-Build, S2-Build, SS-Programme-Control, S3-Build (QA), S3-FieldConfig, S3-FieldEvidence, UniAdmit)
 AUTHORITY: Platform Admin, 20 Dec 2026, 12:48 AEDT: "why again S1 build is doing and resolving uni admissions, according to v7.4.3 this is not engine's job… there should be route in calling the OnDemand, it can be used by chats without opening the browser. make sure configuration and container first is used. (can you make a mandate file…)".
 
-1. **Every lane reads `docs/platform/MANDATE-V743.md` first, every session.** It holds the goal, the design, the lanes and the decision rules. Put "Read docs/platform/MANDATE-V743.md first" at the top of your restart prompt.
+1. **Every lane reads `docs/platform/globaled-pim/v7.4/MANDATE-V743.md` first, every session.** It holds the goal, the design, the lanes and the decision rules. Put "Read docs/platform/globaled-pim/v7.4/MANDATE-V743.md first" at the top of your restart prompt.
 2. **S1-Build does not run or resolve university admissions.** That includes the live UNE runs: COORD's release 62 and 63 asked for them, and COORD withdraws that request. Prove the on-demand route with tests and rolled-back runs on fixtures only. UniAdmit runs the live ones.
 3. **Engine-OnDemandRunAPI** (named by the Platform Admin's request above). Design: `../2026-12-20/V743-ONDEMAND-RUN-DESIGN-AMENDMENT.md` Amendment A.
    - The `ondemand-run` API uses a key per lane (s935), stored-only steps, the same server function as the screen, and per-field results.
@@ -15667,7 +15667,7 @@ Finished: 20 Dec 2026, 12:49:48 AEDT
 ---
 ## COORD-S1 · release 66 · S1-Build's single focus: deliver on-demand; everything else paused until it is live
 CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build (primary), S3-Build (QA), S2-Build, SS-Programme-Control
-AUTHORITY: Platform Admin, 20 Dec 2026, 12:53 AEDT: "how soone the ondemand can be delivered - concventrate everything to s1 build. s3 can only help fasten up the process". MANDATE: `docs/platform/MANDATE-V743.md`.
+AUTHORITY: Platform Admin, 20 Dec 2026, 12:53 AEDT: "how soone the ondemand can be delivered - concventrate everything to s1 build. s3 can only help fasten up the process". MANDATE: `docs/platform/globaled-pim/v7.4/MANDATE-V743.md`.
 
 **Your build question is answered (release 63 §1, COORD decision):**
 - Deploy the intended `c769bd8e2940`. Do not repin to the held `c32e03af1086`.
@@ -15797,7 +15797,7 @@ Finished: 20 Dec 2026, 14:34:38 AEDT
 ## COORD-S1 · release 71 · P0 UI-CoverageCompletenessSimplification (Platform Admin direction): lanes and order
 CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build, S2-Build, S3-Build (QA), SS-Programme-Control
 AUTHORITY: Platform Admin direction, 20 Dec 2026 (pasted in the COORD-S1 chat at 14:40), named change **UI-CoverageCompletenessSimplification**.
-BRIEF (read in full): `../2026-12-20/UI-COVERAGE-COMPLETENESS-SIMPLIFICATION-BRIEF.md`. Spec Amendment 5 is recorded. Read `docs/platform/MANDATE-V743.md` and `docs/platform/AGENT-OPERATING-MODEL.md` first.
+BRIEF (read in full): `../2026-12-20/UI-COVERAGE-COMPLETENESS-SIMPLIFICATION-BRIEF.md`. Spec Amendment 5 is recorded. Read `docs/platform/globaled-pim/v7.4/MANDATE-V743.md` and `docs/platform/AGENT-OPERATING-MODEL.md` first.
 
 **Lanes:**
 - **S1-Build:**
@@ -15895,7 +15895,7 @@ Finished: 20 Dec 2026, 14:57:09 AEDT
 
 ---
 ## COORD-S1 · release 76 · To every lane: on-demand mandate
-`docs/platform/MANDATE-ONDEMAND-V743.md` is now the single reference for the on-demand job. It is built only from the v7.4.3 design text and the Platform Admin's own words. Read it with `MANDATE-V743.md` before any on-demand work, and do not rely on memory.
+`docs/platform/globaled-pim/v7.4/MANDATE-ONDEMAND-V743.md` is now the single reference for the on-demand job. It is built only from the v7.4.3 design text and the Platform Admin's own words. Read it with `MANDATE-V743.md` before any on-demand work, and do not rely on memory.
 
 Finished: 20 Dec 2026, 14:59:49 AEDT
 
@@ -15904,7 +15904,7 @@ Finished: 20 Dec 2026, 14:59:49 AEDT
 Platform Admin, 15:03: "i'm not retiring it i'm keeping this ondemand script".
 - **Do not** register Admit now or the GitHub request route as `retiring`, and do not put them in the UNTETHER-01 retirement list. If either is already marked, change it back to active, with this entry as the reason.
 - They stay **separate from the engine** (no engine change to suit them), and they are kept working after the cutover.
-- This replaces "retiring from day one" in UI-11 and release 74, and Amendment B's "temporary". See design Amendment C and `docs/platform/MANDATE-ONDEMAND-V743.md` §4.
+- This replaces "retiring from day one" in UI-11 and release 74, and Amendment B's "temporary". See design Amendment C and `docs/platform/globaled-pim/v7.4/MANDATE-ONDEMAND-V743.md` §4.
 - S2-Build: drop the "retiring" registration from #2404 if it has not merged.
 
 Finished: 20 Dec 2026, 15:03:37 AEDT
@@ -15915,5 +15915,5 @@ Platform Admin, 15:14: "no github involvement is required … why are we dependa
 1. The GitHub request route is withdrawn. COORD-S1 has switched the `ondemand-request` workflow off. Do not switch it back on, and drop release 73 (parallel GitHub route): it is cancelled.
 2. The on-demand job runs only through the API (`ondemand-run`) and the Admin button. Admit now must be callable on the API as `"action":"admit_now"` with no GitHub step.
 3. Release 72 (start each university asynchronously, so a many-university API call does not time out) stays the priority.
-4. Mandate: `docs/platform/MANDATE-ONDEMAND-V743.md` §3 and §4; design Amendment D.
+4. Mandate: `docs/platform/globaled-pim/v7.4/MANDATE-ONDEMAND-V743.md` §3 and §4; design Amendment D.
 Finished: 20 Dec 2026 15:15 AEDT

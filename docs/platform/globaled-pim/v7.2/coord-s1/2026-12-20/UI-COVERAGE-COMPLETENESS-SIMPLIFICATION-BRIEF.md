@@ -1,6 +1,6 @@
 # P0 — Pilot Admin UI cleanup: Coverage & completeness
 
-Read docs/platform/MANDATE-V743.md and AGENT-OPERATING-MODEL.md first.
+Read docs/platform/globaled-pim/v7.4/MANDATE-V743.md and AGENT-OPERATING-MODEL.md first.
 
 Platform Admin direction, 20 December 2026.
 

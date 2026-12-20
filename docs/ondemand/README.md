@@ -1,6 +1,6 @@
 # On-demand runs for chats (no browser)
 
-CF-247 s2080 Engine-OnDemandRunAPI. Design: `docs/platform/globaled-pim/v7.2/coord-s1/2026-12-20/V743-ONDEMAND-RUN-DESIGN-AMENDMENT.md`, Amendment A. Mandate: `docs/platform/MANDATE-V743.md` (UniAdmit runs the live admissions; S1-Build does not).
+CF-247 s2080 Engine-OnDemandRunAPI. Design: `docs/platform/globaled-pim/v7.2/coord-s1/2026-12-20/V743-ONDEMAND-RUN-DESIGN-AMENDMENT.md`, Amendment A. Mandate: `docs/platform/globaled-pim/v7.4/MANDATE-V743.md` (UniAdmit runs the live admissions; S1-Build does not).
 
 The route runs **stored-only steps** (read, admit, validate, publish, report). It reads only in the reader container, using configuration. It never fetches pages or calls AI, and nothing spends. It uses the same server functions and gates as the Run now screen.
 
