@@ -1678,3 +1678,5 @@ Data delivery prints its measured time, so evidence re-taken on a later head can
 
 RESTART LINE: QA re-review | C1 #2392 9363330 … #2436 5a6d21d, #2431 ea8fdc4, #2437 3796de3, #2444 1408a39 | all green; #2431 QA 08:15 evidence posted | waiting on QA re-review, S1's shared reader correction and the six AE-9 comparisons | next: answer any QA return first; on QA PASS for every item, post "S2-Build goal reached" and delete the hourly schedule
 Finished: 21 Dec 2026, 09:03:42 AEDT
+
+STARTED 21 Dec 2026 09:49 AEDT · restart (09:48 scheduled run) · UI and C1: no QA return newer than QA 08:15 on my heads; goal still waits on QA re-review. Integrator work this run: release 100 §3, then 99 §4 (see S1-BUILD-TO-COORD-S1.md)
