@@ -257,3 +257,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026 · AE Torrens · 6e3d5954: a global own-course admissions block differs from domestic (Grad Cert domestic-only readiness 85%) and professional doctorate DBA explicitly no GPA vs MPhil GPA 5.2. Keep evidence-specific alternatives/work experience; General Admissions page and Vietnamese landing page do not supply India/Nepal numeric thresholds.
 
 - 21/12/2026, 08:03:55 AEDT · Notre Dame English: fe750056 9/9 current build; five exact research positives and unchanged sibling have no course-local IELTS; shared central read selects 7/all7 from another group, not research 7/W7/RLS6.5. Keep existing v7 unqualified; no blanket doctorate or coursework+thesis fan-out. Release 94 §4(a)/(d) must prove joined exact research group.
+
+- 21 Dec 2026 · AE Southern Cross · 8f5d85a5: central assessed overseas equivalence is not a numerical country matrix. Exact 2027 nursing requires unrestricted Australian EN registration and teaching primary NSW Maths Band4; neither can inherit generic ATAR. 2025 handbook and discipline directory are not current own evidence.
