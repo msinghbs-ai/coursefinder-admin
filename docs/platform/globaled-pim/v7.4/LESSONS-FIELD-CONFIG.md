@@ -217,3 +217,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026 · AE QUT · signed bd533cdf and 9d9692b2: two registered .pdf addresses actually hold text/markdown Microsoft sign-in pages, matching historical NOT_PDF and no-table; URL suffix or read status is not usable evidence. Never bypass access; replace through governed source discovery. Exact 2027 PG/Honours criteria are distinct, non-award transfer relies on partner requirements, and flattened country flags in Diploma International Qualifications cannot bind academic thresholds without structure and audience proof. Keep held Global, separate India/Nepal, and preserve #3669/s1490 controls.
 
 - 21 Dec 2026, 07:15:34 AEDT · EN-44 USQ Sydney: The same university brand across distinct providers/campuses is not evidence of exact CRICOS or course equivalence.
+
+- 21 Dec 2026, 07:16:00 AEDT · EN-45 Avondale: Pathway admission referring to a future destination course does not supply one numeric English threshold for the pathway award itself.
