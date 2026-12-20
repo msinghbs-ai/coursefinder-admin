@@ -1195,3 +1195,27 @@ ASSIGNMENT: UNTETHER-01 | release 60 | PC-S3-FE-05
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 Resume on UI-AdminReadTimeouts read-back or registered C1 op 3. Last UQ 108885E / b5fcd191 / d570b0a2f895, v23 historical. Reconcile exact attachments and calendar before independent review. Keep UNSW pinned to 497fcf84 and #3959. Check the 17 specific prerequisites with the existing owner. Never replay a capture, infer absence or activate.
 ```
+
+## PC-S3-FE-05 • CSU 00005F • 2027 international links • 20 Dec 2026 11:23 AEDT
+
+Platform Admin requested a CSU URL refresh first and authorised the CSU-only capture and evidence route up to 12 credits, then the seven named SS-007 releases and guarded rebinds only. No direct table edits or changes to settings, profiles, schedules, manual locks or other holds.
+
+The 67-course comparison is in Charles Sturt 2027 rows 180–248. The first-party handbook map ef17bd36 returned 383 course URLs for 2027. Maps 18fdce3f and 12bffa29 returned 82 distinct international course URLs. Compared with 194 prior discovery URLs and the [2027 international fee table](https://www.csu.edu.au/current-students/financial-and-scholarship/fees/course-fees/international-students) ca93e18a-4e6f-4674-8fa7-3e1e94eea6ab / 98523dc3279c781fc02799a7be77734d72d16df06876c59fbf8b8627f4d35a4d. 50 exact CRICOS matches with URLs, 34 already active at those URLs. Five successful page captures plus one 404 and two paid maps used 8 credits. Do not repeat captures.
+
+**Before and after.** All seven changed from mismatched shared fee tables to bound, read and proven international course pages. Exact unique title from signed stored bytes and URL from CSU's 2027 row. These are link proofs only. The course page text alone did not prove fee or intake year. Old pages remain rejected. SS-007 open holds 15 → 8. Active official links 45/67 → 45/67 at readback. Seven new-link proofs now ROW_VERIFIED, zero official-link receipts. Events below record only rebinds.
+
+| Course | Course UUID | Target URL | Evidence | SHA256 | Released hold | Rebind event |
+|---|---|---|---|---|---:|---:|
+| 0101014 | 3a92d4e9-c3b6-4fcd-8a9a-05df1a789456 | https://study.csu.edu.au/international/courses/bachelor-agriculture | c50da9b9-fff6-47c0-bcf2-1fca32f3e0e6 | 19eb926611cc90a24d3eea1c937828a079d5b0c0414783c890079de075c73ed8 | 22 | 427658 |
+| 012005G | 562291b7-a86d-4093-83b3-5e35c7faa93d | https://study.csu.edu.au/international/courses/bachelor-equine-science | 5d0b0d53-c847-440c-86dc-df0d833fa97d | a8465daf1d05d8ca38206b36a799534fff05d13b1d08362291294f2fc4f78ebd | 25 | 427667 |
+| 068869G | 5eec1ae5-eb3b-472b-b44e-47e1536a4bbd | https://study.csu.edu.au/international/courses/bachelor-agricultural-science | 0069bc4c-e456-4972-93f5-c0f02e79ab1c | eb2332366a9d1b32e9f4fb509c495db088e0111e2997a3c408b8084fc5f67c24 | 21 | 427673 |
+| 107952G | 2a91e068-cc3d-493b-80b3-7a760fb72389 | https://study.csu.edu.au/international/courses/graduate-diploma-professional-information-technology | 3de9a010-b048-4d16-a956-34ff8fbeac86 | e59243d7e21cc6340a82132585a419850e8a9bb445cf1e4c43e79713d16e7540 | 31 | 427684 |
+| 117250K | a770ccd5-65db-4dae-b80f-f597954d4cca | https://study.csu.edu.au/international/courses/graduate-diploma-of-project-management-and-leadership | 82454e31-2862-40c6-8a6f-7d393bf267e8 | 2f74c182c31235a07db0d8305377f4102393c9216cfd839f057ccb253f57ba93 | 32 | 427691 |
+| 117253G | fdbf0557-6069-41c3-a56c-a04991d0a388 | https://study.csu.edu.au/international/courses/graduate-diploma-of-business-data-analytics | d5c13af9-b38f-4ee9-b6ac-95d5fbe492de | b01ac43537e98a6bda1a22eba93bfb90568db101d6ffdfc130fd6355775b7770 | 30 | 427692 |
+| 120704C | 936817c9-2867-4ca3-928a-d7084141dfcd | https://study.csu.edu.au/international/courses/doctor-veterinary-studies | f40ec5d3-37a2-4486-99f7-41f8f88a05db | 97d95badd95820efdcfb32d8846de333adee3d3c2f31482c44c2a4feb0f13f22 | 28 | 427693 |
+
+**COORD-S1 / UniAdmit / PC.** The normal D74 automatic writer is enabled with a current validator. Its 11:21 AEDT run produced no CSU batch. The exact course re-find preview gave five conflicts and two without proof. The provider batch includes out-of-scope keys and was not invoked. Keep the seven on the existing automatic path. Verify receipts, active links, course_url, Website and Zoho before counting any admissions. No new engine request.
+
+Preserve disputed 0101020, 103015C and 117249C, plus 029254F and 120702E exceptions. 071461E returned 404. The 2027 handbook for 112937H names an associate degree. 112936J matches a pending review and 107951H is exit only. No replacements outside the seven.
+
+Continuation • PC-S3-FE-05 / UNTETHER-01 • last CSU 120704C, f40ec5d3 / 97d95bad, official_link exact_title under unchanged rules. Next check on a new official-link receipt or a changed approved run route with exclusions preserved. Re-evaluate only dependent fields on retained copies. Keep Go8 work draft-only.
