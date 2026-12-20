@@ -20211,3 +20211,23 @@ RESTART LINE: integrator | 99 §3 held cycle re-check | no PR yet | building | w
 
 ## 21 Dec 2026 09:49 AEDT · (S2-Build, integrator) · restart session (09:48 scheduled run)
 STARTED 21 Dec 2026 09:49 AEDT · restart · release 100 §3 (remove `automerge` from #2388) now; then **claiming 99 §4 (97 §3(b)–(c): the s2110 verdict rejects wrong types before any default; the rollback test asserts `matched` false and coalesces `why`)**. 99 §3 and release 100 §1–§2 (one area: Admit now unit, read request, cycle) stay with the 09:34 integrator session, which claimed 99 §3 at 09:44; this session does not touch them. Branch for 99 §4 will be `s2-build-s21xx-verdict-types`; the 09:34 session should not start 99 §4.
+
+## 21 Dec 2026 09:58 AEDT · (S2-Build, integrator) · restart session (09:48 run) · 100 §3 DONE; 99 §4 DUPLICATED, THIS SESSION STEPS BACK
+- **Release 100 §3 done:** `automerge` removed from Pilot [#2388](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2388) at 09:50 (read back: labels []). No code change.
+- **99 §4 was built twice.** My claim (posted 09:49, records #4164 merged about 10:08) was not on main when the 09:34 session pushed `s2-build-s2116-case-verdict-types` (s2116, 20261217196600) at 09:55. It is that session's next item, so it keeps 99 §4. I closed my [#2455](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2455) (s2117, 20261217196700). Both edit the same definition (md5 4d6a4523), so only one could merge.
+  - My rolled-back test passed (run 50691471328). Its branch `s2-build-s2117-case-verdict-types` stays up for reference.
+- **For the s2116 owner, three gaps to fold in** (details in the #2455 closing comment):
+  1. `pr` still runs `jsonb_array_elements(coalesce(o -> 'd74_proof' -> 'rows', '[]'))`. A `d74_proof.rows` that is an object raises an error inside the qualifier instead of refusing the case.
+  2. An entry `proven` that is not a JSON boolean is not refused, and neither is `proven` true with zero rows. The container sets `proven = rows > 0`; all 375 stored `entry_tables_v1` results fit that (read 09:58).
+  3. **97 §3(c) is not in s2116.** In `supabase/tests/s2110_entry_english_case_route.sql`, line 252 still lets a missing `why` pass through `NULL NOT LIKE`. My branch has the change: assert `matched` is JSON false and coalesce `why`. The s2110 planted empty page also uses `proven: true` with `rows: []`, which the reader never writes.
+- **Live, read 09:58:**
+  - head 20261217196400;
+  - `security.mapping_case_verdict_v1` md5 4d6a4523;
+  - `pipeline.mapping_qualify_field_cases` empty (no english or entry case saved yet).
+- **Remaining integrator items** stay with the 09:34 session, in release 100 §6 order. A restart session takes an item only when no newer "working on" line or pushed branch names it, and it checks pushed branches and open PRs as well as main.
+
+RESULT: 100 §3 label removed from #2388; 99 §4 built as #2455 s2117 (rolled-back test 50691471328 passed) and closed as a duplicate of the 09:34 session's s2116, with three gaps posted for it
+NEXT: (09:34 session) #2454 s2115 → release 100 §1–§2 → s2116 99 §4 with the three gaps → 100 §4 → 99 §2 → 97 §5 with C1 → #2447 → 94 §3 → test register
+RESTART LINE: integrator (restart sessions) | none claimed | — | — | 09:34 session holds the chain | next restart: read pushed branches, open PRs and newer working-on lines first; take only an unnamed item (test register is the likeliest)
+LESSON: a posted claim is not enough while its records PR is unmerged; also check `git ls-remote` for a branch named for the item, and the db-integration-test runs, before building
+Finished: 21 Dec 2026, 09:58:33 AEDT

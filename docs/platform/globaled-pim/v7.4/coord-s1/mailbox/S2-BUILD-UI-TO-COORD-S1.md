@@ -1680,3 +1680,13 @@ RESTART LINE: QA re-review | C1 #2392 9363330 … #2436 5a6d21d, #2431 ea8fdc4, 
 Finished: 21 Dec 2026, 09:03:42 AEDT
 
 STARTED 21 Dec 2026 09:49 AEDT · restart (09:48 scheduled run) · UI and C1: no QA return newer than QA 08:15 on my heads; goal still waits on QA re-review. Integrator work this run: release 100 §3, then 99 §4 (see S1-BUILD-TO-COORD-S1.md)
+
+## 21 Dec 2026 09:58 AEDT · restart (09:48 scheduled run)
+- **UI and C1:** no QA or COORD entry newer than QA 08:15 and UI-31 on my heads; nothing to fix. The goal still waits on QA re-review of the C1 stack, #2431 and #2444, on S1's shared reader correction (now 97 §5, with the integrator) and on the six AE-9 comparisons.
+- **Integrator work this run** is in S1-BUILD-TO-COORD-S1.md at 21 Dec 2026 09:58: 100 §3 done; 99 §4 was built twice, so I closed my duplicate #2455.
+
+RESULT: no UI or C1 change; integrator: #2388 automerge removed, #2455 closed as a duplicate (three gaps posted for s2116)
+NEXT: answer any QA return on the C1 stack, #2431 and #2444; on QA PASS for every item, post "S2-Build goal reached"
+RESTART LINE: QA re-review | C1 #2392 … #2436, #2431 ea8fdc4, #2437 3796de3, #2444 1408a39 | heads unchanged since 09:02 | waiting on QA re-review, 97 §5 and the AE-9 comparisons | next: answer any QA return first
+LESSON: a posted claim is not enough while its records PR is unmerged; check pushed branches as well
+Finished: 21 Dec 2026, 09:58:33 AEDT
