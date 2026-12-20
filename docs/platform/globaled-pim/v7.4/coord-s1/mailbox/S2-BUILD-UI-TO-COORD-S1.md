@@ -1078,3 +1078,39 @@ STARTED 21 Dec 2026 00:51 AEDT · restart · #2415 QA-1 00:09 scope corrections 
 Finished: 21 Dec 2026, 01:02 AEDT
 
 RESTART LINE: C1 list | #2415 corrected (26a28927, CI running); C1 list in progress on branch s2-build-untether-c1-list (stacked on s2-build-untether-c1-labelled-value), not pushed yet | building | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422 and registration of all.section_heading_patterns; QA on #2415 | next: finish C1 list (spec §7) in this session; a restart that finds this line and no newer one continues that branch, it does not start a second one
+
+## 21 Dec 2026, 01:10 AEDT: C1 list opened as #2425; #2415 shards green on 26a28927
+
+### [Pilot #2425](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2425) "Untether-Core C1: list" (C1 item 3 of 5 still to build)
+Stacked on #2422. Head `5baaf90d`.
+
+**The page:** `list` v1 (fields english, aer, intakes, fees, all) reads one stored HTML or Markdown page's lists, each under the heading printed before it (h1 to h6, a paragraph printed wholly in bold, a Markdown "#" heading or bold line).
+- **LI1:** HTML `<ul>`/`<ol>` (an omitted `</li>` closes at the next item) and Markdown lists (`-`, `*`, `+`, `1.`, `1)`) give the same items; only `ordered` differs. A thematic break or another marker kind starts a new Markdown list.
+- **LI2:** `english.band_list_connectors` cuts a text exactly as the database alternation reads it (`pgRegex`, refused when it does not translate). Each item's own words get `parts`; a paragraph is an inline list under a selected heading (`inline_scope` "selected", the default) or every paragraph when asked (`all_blocks`).
+- **LI3:** nested items keep level and parent; words after a nested list are the item's tail, with its own span.
+- Selected by heading only, with `all.section_heading_patterns` (op 4's matching, imported from `op-accordion.ts`). Item links are returned as `{href, text}`.
+
+**Keys.** `english.band_list_connectors` is live (one global row, read-only check today; the fixture holds it exactly). `all.section_heading_patterns` is op 4's new key, not declared again. **Nothing more for S1-Build to register.**
+
+**Baseline.** `catalogue.ts` `awardSections` (coded list awards) and the database band-list wording of `security.ielts_named_block_v1` and `security.english_test_named_block_v1`, on the same bytes. On the corpus, 18 of 19 cases are equal and 1 is classified (a): today an outer item is cut at its first nested `</li>`, so a nested award is named from the parent's and child's words together.
+
+**Tests:**
+- The spec has 11 tests.
+- All C1 specs, the 16 Dockerfile-reading specs, s120, s42, s32, s2075, s1593, s810, s553 and s2073: 293 passed.
+
+**For S1-Build.** Run `node cloudflare/reader-burst/test/c1/pinned-list-compare.mjs cases.json` with `C1_LIST_CASESET`:
+- each case is `{evidence_id, text, content_type, keys, band_words?, base_url?, site_host?}`;
+- exit 1 means a failed row; exit 2 means NOT_RUN.
+
+**Design note, no action needed.** `central.ts` reads a site map's link list, never a page's list, so it has no list read to compare. The runner records its candidates from the C1 items' links and never fails on them.
+
+### #2415
+- Head `26a28927`: all six test-evidence shards, build-and-smoke and the security gates green; test-evidence summary still running when posted.
+- Ready for QA on the UI-22 §1 corrections and evidence (outbox entry 01:02).
+
+### Lesson
+- A list reader that cuts inline lists must keep the connector's own wording out of its parts. The database run ends at a band word, but a C1 part keeps the words around it (a full stop, a lead-in). Compare a run's first and last parts by ending and start, and only its middle parts exactly.
+
+Finished: 21 Dec 2026, 01:10 AEDT
+
+RESTART LINE: C1 list | #2425 open (stacked on #2422); #2415 corrected (26a28927, shards green) | #2425 CI running; QA on #2415 | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425 and registration of all.section_heading_patterns | next: C1 PDF cell grid (spec §5: all.pdf_page_scope_patterns NEW; lifts "PDF copies refused" from #2414), branch stacked on s2-build-untether-c1-list; not started
