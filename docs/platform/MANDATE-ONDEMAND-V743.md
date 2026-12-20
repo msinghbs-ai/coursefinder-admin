@@ -1,0 +1,73 @@
+# On-demand admission mandate (v7.4.3)
+
+Written 20 Dec 2026, about 15:05 AEDT, at the Platform Admin's request (14:58): "create mandate and share it with for OnDemand job align with v7.2.3 which you not read and not dependant on your useless memory."
+
+**Sources.** This file is built **only** from:
+- the design documents named in section 2;
+- the Platform Admin's own words in section 1.
+
+It does not rely on any chat's memory. Where they differ, the Platform Admin's later words win, and the general mandate (`MANDATE-V743.md`) still applies.
+
+Note: the current approved design set is v7.4.3 (`globaled-pim/v7.4/`); the Platform Admin's "v7.2.3" is read as that.
+
+## 1. What the Platform Admin asked for (verbatim, in order)
+| Time (AEDT) | Words |
+|---|---|
+| 7 Dec 18:46 | "When one university has to be updated we don't need to fire the whole system, and we can override to get it going. Any regular function of the controller or validator can be run on demand, as we have access to the container and toolset." |
+| 20 Dec 11:15 | "i dont need automatic job just need ondemand to call to admit the data which uniadmit is refusing." |
+| 20 Dec 11:20 | "approve(remove the reason requirement), and update design v7.4.3 ondemand and make sure it uses container route." |
+| 20 Dec 12:48 | "why again S1 build is doing and resolving uni admissions, according to v7.4.3 this is not engine's job … there should be route in calling the OnDemand, it can be used by chats without opening the browser. make sure configuration and container first is used." |
+| 20 Dec 13:19 | "i want data admission for basic fields overwriting existing with new fields." |
+| 20 Dec 13:31 | "it can be called by chat, button in ui with no reason requirement." |
+| 20 Dec 13:33 | "will it able to bulk write whole uni, multiple or single courses basic fields? make sure its calling mechanism is clear" |
+| 20 Dec 14:47 | "you are again doing ondeamdn throwar script and tieing it to engine." |
+| 20 Dec 14:56 | Overwriting is the one thing requested from the start. |
+
+## 2. What the v7.4.3 design says (quoted, with location)
+| Design text | Where |
+|---|---|
+| "Admit separately. Hand only changed eligible keys to the established signed reader, field-specific proof and canonical writer. Do not launch discovery, capture or a university planning run for a qualified stored key." | `v7.4/README.md`, One maintenance cycle, step 6 |
+| "UniRead performs extraction, source joins and rule evaluation in the existing D82 container." | `v7.4/README.md`, Missing map and execution |
+| "Bound work in D82 containers and keep database checks small." | `v7.4/S1-Build.md`, Configuration-first delivery cycle, stage 5 |
+| "Demonstrate the automatic and authorised exact-key paths reaching the same field proof, UniAdmit, UniGovern, UniWrite, UniValidate and UniPublish." | `v7.4/S1-Build.md`, stage 6 |
+| "The assigned owner may submit through an existing permitted UniAdmit control for one exact row or an exact field manifest … Use the same signed proof, validator and writer for both paths." | `v7.4/FIELD-CONFIGURATION.md`, Workbook and scoped submission |
+| "UniAdmit owns execution." "UniAdmit executes. Build handles shared engineering only." | `v7.4/COORD-S1.md` |
+| "Any correction to committed data requires its own governed receipt and authority." | `v7.4/README.md`, Resolution and lifecycle, step 4 |
+| "Fees … Preserve first-year, annual, semester, whole-course and range semantics. No inferred conversion." | `v7.4/README.md`, Retained gate contract |
+| "Intakes and deadlines … Deadlines, orientation, rankings and fee years never establish commencement." | `v7.4/README.md`, Retained gate contract |
+| "No new schedules, competing queue, shadow writer or full rescan on each tick." | `v7.4/README.md`, step 8 |
+
+## 3. The on-demand job: what it must do
+1. **Purpose.** Admit a university's or a course's basic fields (official link, fees, intakes) **when asked**, without starting the whole system, without a schedule and without anyone resolving data by hand.
+2. **Who runs it.** UniAdmit (and any authorised operator). **Never S1-Build.** S1-Build only builds and fixes the mechanism.
+3. **How it is called** (all three give the same result; **no reason field anywhere**):
+   - the **button** in the admin (rank 4+);
+   - the **API**, from chats with internet access, using their own lane key;
+   - a **request file** in GitHub, from chats with only GitHub access.
+4. **Scope per call:** one course, several chosen courses, one university, several universities, or all.
+5. **Overwrite.** A new value proved from the course's **own stored page** replaces the existing value, unless the field is manually locked. This is the Platform Admin's authority for the correction, given on 20 Dec at 13:19 and 14:56. Each replacement writes a receipt that keeps the old value, as the design requires ("its own governed receipt").
+6. **Compute.** Reading happens in the **reader container**, on stored pages, with the university's **current configuration** (re-read fresh before admitting). No page fetch, no AI and no spend in this job. No database or edge-function page parsing.
+7. **What it keeps** (from the design):
+   - the course identity order;
+   - fee basis (annual, semester or credit) never converted;
+   - deadlines never used as start dates;
+   - manual locks;
+   - the validator;
+   - Website and Zoho checked after writing.
+8. **Result per call:** per university and field, the counts filled, replaced, held (with reason) and unchanged, plus the receipts. A call whose writes all fail ends as **failed**.
+
+## 4. Engine and throwaway are kept apart
+| Part | Class | Lives in |
+|---|---|---|
+| On-demand server function and API (`ondemand-run`), lane keys, container read | **Engine (v7.4.3 core)** | Pilot |
+| Admit now (overwrite action and button) | **Throwaway**, removed at cutover | Pilot, marked retiring |
+| GitHub request route (workflow, request and result files) | **Throwaway**, removed at cutover | Admin repository only |
+
+No engine change is ever made to suit a throwaway. Fixes to a throwaway stay inside that throwaway.
+
+## 5. Rules for every chat working on this job
+- **Read this file and `MANDATE-V743.md` before acting.** Do not rely on memory or earlier chat.
+- **Do not add** new items, names, layers, approvals or questions for anything this file already answers.
+- **S1-Build** builds and fixes the mechanism only. **S2-Build** builds the throwaways and screens it is asked for. **UniAdmit** runs the job. **COORD-S1** checks results and fixes the one thing that breaks.
+- **Before saying something works, check it live.** Before saying something is missing, look for what already exists.
+EOF
