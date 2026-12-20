@@ -1219,3 +1219,38 @@ The 67-course comparison is in Charles Sturt 2027 rows 180–248. The first-part
 Preserve disputed 0101020, 103015C and 117249C, plus 029254F and 120702E exceptions. 071461E returned 404. The 2027 handbook for 112937H names an associate degree. 112936J matches a pending review and 107951H is exit only. No replacements outside the seven.
 
 Continuation • PC-S3-FE-05 / UNTETHER-01 • last CSU 120704C, f40ec5d3 / 97d95bad, official_link exact_title under unchanged rules. Next check on a new official-link receipt or a changed approved run route with exclusions preserved. Re-evaluate only dependent fields on retained copies. Keep Go8 work draft-only.
+
+## 20 Dec 2026 12:48 AEDT · S3-FieldEvidence → COORD-S1 only · PC-S3-FE-05 / UNTETHER-01 · Run now
+
+**22 universities checked, 0 requests submitted.** The signed-in live Pilot Admin v2.17.0 did not expose the university Run now control at either requested entry point. A fresh load of Admission › Data delivery showed three destination import buttons and a disabled Course intake Run & Validate action. Reader workbench › Universities showed no Run now on any of these rows. The CSU expanded and selected views offered separate reader actions only. No separate action, role change, fetch, AI, SQL, fallback or spend.
+
+Server [#2395](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2395) merged. At Pilot main 4eba1ade, UI [#2396](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2396) was still open at 3437c374. See releases 63–64 and [PC #3976](https://github.com/msinghbs-ai/coursefinder-admin/pull/3976) for the existing join-scope issue.
+
+Pages read are **pre-existing** row counters observed 12:44–12:48 AEDT. Provider IDs are shown as prefixes. “No control” means no read, admit, validate or publish request was created for that provider. A dash means no run-specific receipt or published revision to check. No field-level result or consumer match is inferred from aggregate dashboard counts.
+
+| CRICOS | University | Provider | Pages read | Run now | Receipts | Website v3 | Zoho v3 |
+|---|---|---|---:|---|---|---|---|
+| 00917K | Western Sydney University | 1719c3ba | 296/331 | No control | — | — | — |
+| 00004G | Australian Catholic University | 030992c3 | 136/149 | No control | — | — | — |
+| 00098G | UNSW Sydney | 22657140 | 458/665 | No control | — | — | — |
+| 00002J | Macquarie University | 188103a5 | 263/461 | No control | — | — | — |
+| 00111D | Swinburne University of Technology | 349da14b | 239/411 | No control | — | — | — |
+| 00213J | Queensland University of Technology | 2c4f515c | 208/294 | No control | — | — | — |
+| 00233E | Griffith University | 36086f5e | 261/298 | No control | — | — | — |
+| 00122A | RMIT University (RMIT) | 8e1adb6c | 380/497 | No control | — | — | — |
+| 00212K | University of Canberra | 0e1532b8 | 139/208 | No control | — | — | — |
+| 00124K | Victoria University | bac82321 | 134/280 | No control | — | — | — |
+| 00113B | Deakin University (Deakin) | c5c5d225 | 210/252 | No control | — | — | — |
+| 00025B | The University of Queensland | e55396d2 | 358/387 | No control | — | — | — |
+| 00300K | Charles Darwin University | 6f5cb7f7 | 153/175 | No control | — | — | — |
+| 00005F | Charles Sturt University | f34fae5e | 60/67 | No control | — | — | — |
+| 00244B | University of Southern Queensland | 551383f9 | 59/65 | No control | — | — | — |
+| 02948J | Australian University College of Divinity | 11e427cd | 41/41 | No control | — | — | — |
+| 00312F | SAE University College | 141c895b | 44/57 | No control | — | — | — |
+| 02664K | Excelsia University College | c537423d | 38/49 | No control | — | — | — |
+| 02225M | USQ - Sydney Education Centre | 58238b5c | 6/9 | No control | — | — | — |
+| 02731D | Avondale University | fd815678 | 20/20 | No control | — | — | — |
+| 00756M | National Institute of Dramatic Art | ec5e44d4 | 10/10 | No control | — | — | — |
+| 03662D | Australian Film Television and Radio School | ba4385a8 | 2/2 | No control | — | — | — |
+
+**Continuation for COORD-S1** · Please flag the live deployment of the scoped university action in the existing release record. S3-FieldEvidence retains all 22 and will start with Western Sydney 00917K on availability. Use only read → admit → validate → publish per provider, with no reason or fetch. Preserve existing scope when joining. Leave FIELD_NOT_ON_CONTAINER_ROUTE held and reconcile only receipts from each run to Website v3 and Zoho v3. CSU seven signed link proofs remain separate from this assignment. No engine request or Platform Admin decision.
