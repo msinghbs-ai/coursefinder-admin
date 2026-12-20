@@ -187,3 +187,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:08:38 AEDT · EN-30 RMIT: A correctly read 6.5/all6 aviation requirement is irrelevant to a different pilot licence diploma registration. No central policy fan-out until own identity is established.
 
 - 21 Dec 2026, 07:09:11 AEDT · EN-31 Federation: Student stories, unit pages and part-time research titles are not definitive course registration evidence. Correct sibling IELTS cannot fill a different degree.
+
+- 21 Dec 2026, 07:09:31 AEDT · EN-32 Australian Uni Theology: The institution's central coursework/research bands are not proof that duplicate Ministry registrations are current or eligible. Link-first for every unresolved registration.
