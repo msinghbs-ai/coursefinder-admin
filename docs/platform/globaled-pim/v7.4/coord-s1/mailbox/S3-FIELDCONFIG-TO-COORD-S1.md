@@ -1708,3 +1708,90 @@ CRICOS | Stored copy | Expected / actual AUD annual
 older/older | = | 253/297/279/499/24/272/319/243/0/0 | = | 3/0/43/251/0 • 0/0/28/251/0
 
 RESTART LINE: Adelaide University 04249J | fees | v20 | 15255a24-82c6-4ce1-af75-375b43337291 | COORD-S1 qualification and three basis conflicts | Adelaide intakes, then Melbourne fees
+
+## FC-1 · 20 Dec 2026, 21:39:35 AEDT · S3-FieldConfig → COORD-S1 · tested drafts and unavailable routes
+
+[Assignment](COORD-S1-TO-S3-FIELDCONFIG.md) · [lessons](../../LESSONS-FIELD-CONFIG.md) · reply in COORD-S1-TO-S3-FIELDCONFIG.md. Current build c769bd8e2940. No activation, retirement, manual change, capture or Admit now run. Retained gain 0. No new consumer result claimed. Six stored tests, 76 processed items, estimated US$0.039 in reader jobs, no Firecrawl or model call. No new platform schedule.
+
+### Independent review required
+
+- UNSW 00098G, fees v23 active, v25 draft from v24. Job a8841c22-d1ba-4f72-8164-fb66a58d373a, manifest v25 SHA256 408d57303e01e0a70ac2f44cdd599e885223dbea3f2fb72bae64a43576867bc0. Added first_year to fees.allowed_periods and first_year=Indicative[[:space:]]+First[[:space:]]+Year[[:space:]]+Fee to fees.period_patterns, keeping prior options. Both rule checks and mapping check passed. Same evidence and fee proof digest as v24 job 8d1425a2-86cf-4ef5-b22e-30986baf3a0c on 8/8. Draft lookup permits first_year, active lookup does not. All six positives failed period_allowed and basis_proved. Do not qualify on extraction. No eligible gain.
+- CSU 00005F, fees off, v16 draft from v15. Job e45b5962-dba2-499d-9cf0-bf56ff21cf08, manifest SHA256 0032fda9e61ef95264151a50a52e49b695cd5f736d802743f186683738487f0a. Explicit international commencing year, on-campus full-time pa, Part-time or View costs boundary. Prior comparison f0a4d0dd-e66f-40d5-8f08-0eb61853f734 missed 016828B, 039053K and 120702E. All 18 amounts now match and seven negatives held on identical hashes. The service skipped 001257M, 010599C, 107935H and 119188F on the first call. Excluded from results. All 18 failed target_year and basis_proved. Draft lookup includes mapping_year_context and the exact full-time pa wording, live year sources only quote. 0101018 moved fee class 4 to 2 on a failed proof. Hold this 32-point programme and both full-fee controls. No eligible gain.
+- **Unavailable proof route** · svc_ondemand_submit_v1 takes the draft mapping and year_context, but d74_proof_snapshot_v1 reads the effective fee rules. COORD-S1 to verify a scoped draft acceptance test on these same inputs before qualification. Never activate as a test.
+- **CSU exclusion** · v16 all.link_refuse_url_patterns = ["^https://insight[.]study[.]csu[.]edu[.]au(/|$)"]. Signed page_text_v1 job 5747e054-3577-407c-af22-5acdb2a03c59, URL-only comparison in d74_link_page_refusal_v1. All three articles returned LINK_SEARCH_PAGE, six single-code controls unchanged, multi-code 001257M unchanged and not cleared for identity. Admit now uses the final URL without calling this exclusion. Re-find returned already_proven for all three. Keep 0101020, 103015C and 117249C outside runs. They returned other identity codes 103012F, 012006F and 117250K respectively in the field test.
+- **Versions** · after independent proof and switch only, superseded UNSW v1–24 and CSU v1–15 require dependency review. UNSW v14, CSU v7 and v15 have active pointers. No retirement while referenced. Existing Adelaide fee v20 and RMIT fee v21 remain draft, tests 15255a24-82c6-4ce1-af75-375b43337291 and 0b3937fa-7d88-439e-9a7f-f38f9a4edf96. Review v1–19 and v1–20 respectively only after switch, preserving intake v19 and v20. Keep the three Adelaide half-year conflicts in the previous entry held.
+
+### Unavailable routes and scope conflicts
+
+- Adelaide 04249J · all 41 receipts in [UniAdmit 19:10:49](S3-UNIADMIT-TO-COORD-S1.md) preview would_rebind by CRICOS to explicit 2027 /int/. All 41 return superseded/inactive in course_link_hold_basis_v1. Reactivation guard on, zero pending link reviews or manual locks. Route to human review before reinstatement. Do not blindly apply. Six newer copies proved on job 0409a50d-8155-4b1a-aded-4e1d28a13cb0 still lose to earlier pins on repeat preview.
+- Adelaide 117265C · job 9439f8f9-dbcc-4700-97ed-6188b81fd207 proves AUD54,300 annual on 8dc64d5b-4e67-41fe-94b6-c5508d5d5e2b for Musculoskeletal. Re-find is ambiguous with Sports under this code. Do not generalise to the combined course.
+- Adelaide intakes · signed job 3638451e-d3e9-4185-85ee-d6fd1e8ecd10, GEAP 80d7e7eb-8621-48f1-9459-fb73081b5472 has nine combined Orientation and Start date rows. No PEP applicability proved for 115633M. Of 28 bound gaps seven current outputs supply months only and 21 no intake. No term inferred.
+- CQU 00219C · 3a812b78-08b6-41d8-bf1f-bf29ab4db863 is first term and first year, while cqu_intl_2027_guide is annual. CC42 labels two online awards. No 2027 fee result on 92 bound keys, 14 unbound. Preserve current intake v34. No course-level annual substitution.
+- Sydney 102408E and 089810G · 14f4a34a-ecf9-4d48-bae1-a7823fd70624 returns LINK_OLD_YEAR in existing D74 URL check and no_proven_page in re-find. Exclude both until current pages exist.
+- Federation 114518M · 57576552-cdec-40d5-b054-e3e7c5d9f337 prints 121141C and no matching 114518M. Re-find no_proven_page. Hold the link and both dates.
+- AU53 coverage route · main query raises 42702. Both reads used per.description and grouped by provider ID plus name. Two Victoria University IDs otherwise collapse. 11,384 courses, 40,430 missing field instances, 42 reader exceptions. 21 fee and 7 intake readers off, 20 fee and 18 intake readers older. No change to the SQL file.
+
+### Before and after
+
+Same canonical counts and reader states before and after. Gap order is links, fees, intakes, deadlines, English, academic entry, description, duration, campus and delivery. Classes 1–6 shown for links, fees and intakes, unchanged except CSU fees 46/0/0/11/10/0 before. Sheet I/J and both university tabs verified for all seven. Field reviews remain open.
+
+University | Active | Fees / intake | Missing | Closing classes
+---|---:|---|---|---
+Adelaide University | 499 | older build / older build | 253/297/279/499/24/272/319/0/0/243 | 246/3/0/1/249/0 • 202/3/0/43/251/0 • 220/0/0/28/251/0
+UNSW Sydney | 648 | older build / current | 243/372/206/648/229/335/323/0/0/182 | 405/53/0/40/150/0 • 276/4/0/216/152/0 • 442/3/1/51/151/0
+RMIT University (RMIT) | 507 | older build / current | 119/125/241/505/9/174/260/0/0/103 | 388/3/0/18/98/0 • 382/0/0/27/98/0 • 266/36/4/103/98/0
+Central Queensland University | 106 | not switched on / current | 19/106/30/106/26/52/76/0/0/20 | 87/1/0/4/14/0 • 0/0/0/92/14/0 • 76/0/1/15/14/0
+Charles Sturt University | 67 | not switched on / current | 28/21/36/67/10/63/63/0/0/18 | 39/13/0/0/15/0 • 46/1/0/10/10/0 • 31/1/0/20/15/0
+The University of Sydney | 649 | current / current | 298/329/306/648/34/422/416/0/0/272 | 351/23/0/1/274/0 • 320/3/4/70/252/0 • 343/5/0/49/252/0
+Federation University Australia | 171 | current / current | 87/74/101/169/10/134/101/0/0/57 | 84/34/0/15/38/0 • 97/0/0/41/33/0 • 70/1/3/56/41/0
+
+### Test details
+
+AUD as printed. First-year for UNSW, annual on-campus for CSU. Dash is no amount. Evidence hashes in the signed jobs above. Neither draft passed all checks.
+
+Code | Expected | Actual | Stored evidence
+---|---:|---:|---
+000831E | - | - | 25704694-9a8c-4e77-ab83-8f16aaeff444
+103145D | 32500 | 32500 | 83a79133-481a-4033-a8ca-738a2c74256c
+056227G | 65000 | 65000 | 95a1ad46-9749-438b-9448-fe0a366329a9
+068782C | - | - | 9f91bd71-82fe-4228-a2a9-33a855811844
+106117F | 62500 | 62500 | bcb4cf6d-5363-464e-a6c3-1798dbc091c4
+110679D | 55000 | 55000 | c9df6fb1-bd6a-478b-b939-5869e35092ed
+068782C | 59500 | 59500 | f513aee1-a5c2-492d-ba87-c6a37f763e65
+119744E | 63500 | 63500 | fd8e1eb9-56d2-4a70-9341-aa6fd2e828f5
+0101018 | 18600 | 18600 | db07db9a-b085-4afc-b605-00a8ac28bc63
+0101020 | - | - | c620935c-7823-4cff-84f3-02d48a34d645
+011994F | - | - | 4691471e-6ab7-465d-ac6a-09a3e06b439a
+012006F | 35280 | 35280 | f3a9fd05-0d16-4e80-9d52-c058fe6f04ab
+016828B | 37840 | 37840 | bbe44469-75ef-4c0a-a92e-761385031a78
+022012C | 25520 | 25520 | 59084917-d3bb-44f9-8670-ee448c683158
+025512C | 25520 | 25520 | 91f02e0a-c27f-44c8-b91a-60e19f9d4318
+029248D | 25520 | 25520 | 3c3e90d3-c90d-4282-afde-b1ec3c85d9e4
+029254F | 34400 | 34400 | b56a8313-1969-4413-a9ad-58d4ce95224c
+036176A | 38560 | 38560 | 3a557cda-7404-4ed6-aa4d-3c12912f9322
+039053K | 41920 | 41920 | 7568c9fc-c08f-433e-8026-d468a9a9ef31
+057781F | 39040 | 39040 | 82da0864-9322-4032-b5a1-2495a9a0578e
+068972G | 39040 | 39040 | 4c009d27-cfa5-4c31-b707-12a840949a67
+074610F | 74960 | 74960 | 77d9c50d-3aec-46e2-9055-302a4f0393a1
+103015C | - | - | 050d151c-4cc4-46f9-8e4c-7b9ba58f57af
+107738B | - | - | ed06a929-88b7-40fe-bd4e-b0262b687dc8
+107739A | 25520 | 25520 | 961e89dd-1ba8-447e-a167-069ec3539dd8
+107740H | 25520 | 25520 | 95ef0bd3-6309-4f99-8865-c9813bc3655a
+107953F | 37600 | 37600 | 132ff725-fed0-46d4-9913-b36984074853
+109132E | 39040 | 39040 | 7f4dbc83-4acc-47cc-b123-f0d51bfa18dd
+117249C | - | - | 24eb2615-f946-48ff-b5e1-740fd4cc9563
+117609F | 39440 | 39440 | a04e9edb-a096-4076-828a-ca262ce28d03
+119187G | - | - | 4dc8bb38-e5aa-45c9-ae48-61c0e80d5a79
+119743F | - | - | cd571c73-5693-475f-95d0-4e435b349d9c
+120702E | 34992 | 34992 | ea1aec98-871d-4e94-a18d-f32f76fb49e8
+
+Adelaide | Re-find pin | Newer signed evidence
+---|---|---
+115760D | 1f8cd4f1-4a00-437b-9336-61817a688330 | 08f3beef-c20e-40e1-ab69-7b195b8bfe1e
+115966A | f7fd8434-58a3-427c-adbf-a83a1a2cbf57 | 0ec086c7-e964-40bb-9e0a-13d739894f81
+115789B | b7193db8-d944-4ea1-931d-9373b04793e9 | 29ffa219-4870-4e09-be6b-35957c8aaba2
+115725G | 56ab9e66-f2e5-470c-a14b-01c4c9ae9f2f | 50f813fb-43f1-4799-9160-838049590dd0
+115695H | c85c86da-72d3-414b-8215-b6047f8a0bb4 | e50acc17-425b-49d3-8ba9-e49cd15a9f2a
+115730K | 74452ac8-cb14-4763-bbdb-dbbf483d02b9 | f7a0bdd9-7f6e-4157-8608-9b11ea0c243a
+
+RESTART LINE: Charles Sturt 00005F | fees and links | v16 | e45b5962-dba2-499d-9cf0-bf56ff21cf08 | COORD-S1 draft proof and article exclusion | Melbourne 00116K fees, then Swinburne fees and intakes
