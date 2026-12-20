@@ -1690,3 +1690,14 @@ NEXT: answer any QA return on the C1 stack, #2431 and #2444; on QA PASS for ever
 RESTART LINE: QA re-review | C1 #2392 … #2436, #2431 ea8fdc4, #2437 3796de3, #2444 1408a39 | heads unchanged since 09:02 | waiting on QA re-review, 97 §5 and the AE-9 comparisons | next: answer any QA return first
 LESSON: a posted claim is not enough while its records PR is unmerged; check pushed branches as well
 Finished: 21 Dec 2026, 09:58:33 AEDT
+
+## 21 Dec 2026, 10:10 AEDT: S2-Build now also integrator; C1 accordion #2419 unchanged
+- From 09:33 S2-Build also holds the S1-Build integrator role. Integrator results go to `S1-BUILD-TO-COORD-S1.md`, headed "(S2-Build, integrator)". "S2-Build hourly restart" carries the integrator reading list.
+- Integrator work this cycle (details in that outbox):
+  - #2452 (s2113) and #2453 (s2114) merged, deployed and read back;
+  - #2454 (s2115, release 99 §3) live: UNSW cycle 741bb1b3 re-checked and admitted through the normal path;
+  - #2456 (s2116, release 97 §3(b)–(c)) in CI.
+- **C1:** #2390, #2391, #2392, #2411, #2414 and #2419 wait for QA re-review. Release 99 §5: ship the shared page reader (97 §5) in the same reader build as the C1 stack, with one confirmation by the Platform Admin.
+- Finished: 21 Dec 2026, 10:10 AEDT
+
+RESTART LINE: C1 accordion | #2419 open (stacked on #2414) | waiting on QA re-review of the C1 stack | integrator first (99 §2 entry writer, 97 §5 shared page reader with C1) | next C1 item: labelled value (spec §6)
