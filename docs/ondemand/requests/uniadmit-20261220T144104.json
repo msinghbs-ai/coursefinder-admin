@@ -1,0 +1,11 @@
+{
+  "universities": [
+    "6f5cb7f7-7c70-4c06-970f-f368c3a786e2"
+  ],
+  "steps": [
+    "read",
+    "admit",
+    "validate",
+    "publish"
+  ]
+}
