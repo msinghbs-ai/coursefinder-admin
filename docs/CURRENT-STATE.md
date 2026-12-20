@@ -1,3 +1,5 @@
+- 20 Dec 2026 AEDT · Pilot #2407 s2084 (COORD-S1 releases 77, 78, 80): Admit now register rows active (Tool-AdmitNow, permanent on-demand tool, separate from the engine); GitHub request workflow row retired (workflow off). Migration head 20261217191600.
+
 - 20 Dec 2026 AEDT · Pilot #2404 Throwaway-BasicAdmitNow (temporary; retiring, replaced_by ondemand-run API): admit_now action on ondemand-run (same lane key and GitHub route), Admit now button; links from bound pages; fees and intakes through a fresh stored-only on-demand read and the governed writers (overwrite rule, gate kept); Run now screen fixes (release 69 §7). Migration head 20261217191500.
 
 - 20 Dec 2026 AEDT · Pilot #2406 s2083 (COORD-S1 releases 72, 74): an on-demand request is recorded and answered at once; the workflow dispatcher starts or joins each university in its own subtransaction (pipeline.ondemand_request_starts, security.ondemand_start_one_v1); settle waits for pending starts; Throwaway-GitHubRequestRoute registered retiring. Migration head 20261217191400.
