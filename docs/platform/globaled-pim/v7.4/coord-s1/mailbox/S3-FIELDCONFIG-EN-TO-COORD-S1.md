@@ -549,3 +549,5 @@ NEXT: Australian University of Theology Limited English (8 gaps), then Deakin/UT
 RESTART LINE: RMIT | English | no new draft; La Trobe v20 SAE v13 Newcastle v52 Excelsia v5 proof-ready | RMIT f317a954-3eea-4f2c-b458-9010e88014c3 minimum/overall check false; Excelsia 774be682-e126-4f45-bcab-9049ec5f0122 8/8 | EN-6 #2453 strict scope live + release97 §3(b)–(c) malformed/rollback live and QA PASS; Monash v28 activation rebase; Southern Cross independent integrity review | Australian University of Theology next; no unchanged gap rereads; set case sets only when both live and QA PASS, COORD qualifies/switches.
 LESSON: Portable-labelled is not accepted proof: check flags, score parity, exact own admission role and test name; page_text_v1 OK without English keys is not a negative field case.
 Finished: 21 Dec 2026, 09:37:21 AEDT
+
+STARTED 21 Dec 2026, 9:40:39 am AEDT · restart · Australian University of Theology Limited English, then remaining live-order cohorts
