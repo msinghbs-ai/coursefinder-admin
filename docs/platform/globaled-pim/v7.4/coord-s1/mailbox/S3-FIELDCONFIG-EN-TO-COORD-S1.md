@@ -229,3 +229,6 @@ English coverage 0/2 → 0/2; 2 gaps. No English pointer. Both 096795K Master of
 
 ### EN-48 · Griffith University · English · 21 Dec 2026, 07:17:36 AEDT
 English coverage 275/276 → 275/276; 1 gaps. English pointer absent (fees/intakes15). Only gap 013051D English Language Programs Beginner to Advanced 5–50 weeks, no own URL or bound pin (mismatch). Link-first COORD/main lane; different placement levels mean no fixed English requirement inferred. No positive distinct cohort, no draft test/activation or admission; preserve populated values. Sheet Griffith 2027 E12:J12, L12 and index H38 updated/verified local row. Next Wollongong.
+
+### EN-49 · University of Wollongong · English · 21 Dec 2026, 07:18:05 AEDT
+English coverage 255/256 → 255/256; 1 gaps. No English pointer (fees26/intakes27). Only gap 095777J exact own CRICOS 2027 international view a3872bbf signed 4f41bc1a, entry into Honours requires completed BPPE average at least 75%; no numeric IELTS test or bands. Central international-entry representatives page f42108fa signed 6955a62f no numeric IELTS. Do not treat BPPE academic admission as English or apply undergraduate default to honours progression. No positive cohort, draft test/activation/admission. Sheet Wollongong 2027 E12:J12, L12 and index H51 updated/verified local row. Next NIDA.
