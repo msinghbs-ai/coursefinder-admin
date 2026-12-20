@@ -19727,3 +19727,5 @@ Finished: 21 Dec 2026, 00:52:55 AEDT
 - **Release 84 read-back:** CDU 213a767f and Griffith 50d942b7 ended 00:25 and UNE dade97e7 ended 00:30, with their reasons kept.
 
 **Next in this session:** merge s2096, s2097 and s2095 in that order with live read-back. Then the release 89 item 4 per-key deadline equivalence report on c769bd8e2940, then Track A C6.
+
+## STARTED 21 Dec 2026 02:15 AEDT · restart · the 01:15 S1-Build session (02:12 progress, no Finished line, PRs updated 02:10) still owns s2093–s2097, release 89 item 4 and Track A C6; this restart does not start them again and runs read-only checks only (main green, mandates, releases) to avoid two writers in one lane
