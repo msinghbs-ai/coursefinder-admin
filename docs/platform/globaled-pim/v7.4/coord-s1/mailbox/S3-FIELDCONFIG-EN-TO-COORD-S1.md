@@ -553,3 +553,20 @@ Finished: 21 Dec 2026, 09:37:21 AEDT
 STARTED 21 Dec 2026, 9:40:39 am AEDT · restart · Australian University of Theology Limited English, then remaining live-order cohorts
 
 STARTED 21 Dec 2026, 9:45:42 am AEDT · restart · Australian University of Theology Limited English; continue remaining English-only cohorts from latest restart line and current COORD direction.
+
+## 21 Dec 2026, 9:45:55 am AEDT · Tasmania English v19 — proof-ready, not qualified
+- 214/221 present; 7 pre-recorded gaps unchanged. Exact 2027 international own course admission text, signed stored bytes checked: 6 or 6.5 overall and all 6, no general default. Two eligible in-scope honours pages (017285J, 030420J) contain no numeric IELTS, just policy referral. 107736D prints target no band less than 7, not unambiguous hard minimum; excluded from this draft. All six positive and two negative current result identities resolve exactly one active own CRICOS; one active binding each. Preserve alternate test routes, current values and v18 fee/intake pointers.
+- Actual f3f2ea87-1322-44fd-bcfc-7994499dfa1a 7/7 (one already-filled skipped); module-canary fbd23c31-7102-437d-ab78-d971b87cb2f6 1/1. Saved v19 schema PASS, a452a23e-1bdb-4971-bebb-0430a901e076 current c769bd8e2940 done 8/8 reused, immutable reused 8/8. Mapping SHA 633fbcf4b99d5363bdcc9ba0d827f1a8141e4662576df190be0fbd4996400492; English md5 83dac393586a91fe52af72d051e1494d, v18/v19 patterns c5248b3869db4aea6f070208b4100f62/calendar 49dfe9978a998ba420b27565f5edb498 unchanged. COORD independent qualification after both EN-6 fixes live and QA PASS. No case setter/activation/admission. No retirement until switch; v18 still points for other fields. USD0.004 estimated, 0 capture/AI.
+
+| CRICOS | Course UUID | Evidence UUID | SHA256 | Expected/actual |
+|---|---|---|---|---|
+| 044257M | f1258c8f-0e06-438f-87fd-1d5671f793d3 | 80d4599b-7cf1-4684-9645-ad519caff2cb | f1de4c10e040f6da9dbd33e45534fbb685879160a925d936167abf9e7223489e | 6.5 / all 6; portable, all checks pass |
+| 059006G | a30c1d8e-8734-446b-9703-fbcf6dc89597 | 18811cc3-6af0-41aa-a0d3-40e3c390a036 | c88bda2332bc4c063a5273e240f5ca63b493eee2e6266dc3054cc857cdd1d6f8 | 6 / all 6; portable, all checks pass |
+| 064285G | e690f13b-b9a1-4b37-87ab-15351151334a | 5f113f9b-d26e-4f42-8a3d-209ab0c197ce | c7df6d032a9725da358aded4093c86be18b9b3934dfd7893b9aca43d56009ae4 | 6.5 / all 6; portable, all checks pass |
+| 080696M | b39a29e1-ebcd-4c8a-a29a-6cdd741d36f2 | 5b72e326-dbff-4002-9870-7b443c9f4208 | bfb4b334c5bd4036868d782af705cd5ad21107a3cbedf701075927da01fb2e0f | 6.5 / all 6; portable, all checks pass |
+| 089608K | 5aa951af-66bf-430e-aad9-143f5650c7c8 | 9a60a71a-7c54-4247-8155-f52814829417 | a770acb97afcf49a5a0615e4cb330a63578ce59dfd255547cdd26dbe300730d6 | 6.5 / all 6; portable, all checks pass |
+| 096367G | b06b63b6-661f-4113-93af-371883b4c5ef | 8c223416-e17f-4e03-b671-b451733dfb90 | 45945c5eb36a4d73fba936d718601f551aad0dfc05c1b15405f3664e14b029f6 | 6 / all 6; portable, all checks pass |
+| 017285J | 76404d8f-62c0-422b-afbc-c3de2d6edb53 | 2c314498-0625-4535-a324-47427d75b828 | 6e1e8673f121508008e645d96cf656144741d81f2250f3b2e318643e57b1f91d | explicit null IELTS and no English proof |
+| 030420J | 15baa7ac-b005-42ec-a278-51a3b9d9ce9e | b9997028-ea24-4e5e-84e2-b7a48f269a01 | a0904d105113eec819c6ae83451789ba38e09f19fa78c38a518f473b17c99474 | explicit null IELTS and no English proof |
+
+STARTED 21 Dec 2026, 9:45:55 am AEDT · continuation · Deakin shared page-view and strict case gate; ECU current proof parity; UniSQ explicit four-component failure.
