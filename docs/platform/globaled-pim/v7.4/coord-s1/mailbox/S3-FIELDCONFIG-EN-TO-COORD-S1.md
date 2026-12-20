@@ -324,3 +324,7 @@ STARTED 21/12/2026, 08:02:09 AEDT · next university · Notre Dame English resea
 | scope conflict | 052527E | 2c414737-e08b-48ae-9cfa-4836d72612e0 / 831634b970efc2464b5d3835fa9119a907fe3ceb736ea170eed7b3d1dfaf6928 | empty/hold | empty, signed CRICOS 052527E |
 - BLOCKED | Same 94 §4(a)/(d) central companion mechanism: current fields_v1 selects wrong requirement group on shared policy and cannot join course + named research group; three exact missing cases 057673K, 065272E, 083626A are held, not inferred. Exempt TPP and professional-doctorate scope control stay held; 14 prior gaps remain. No activation/admission, no paid capture/AI, estimated container USD 0.0045.
 RESTART LINE: Notre Dame | English | prior v7 unchanged; test-only narrowed research overlay | fe750056-9eb1-4e9d-a430-d3d59038e2de | central named requirement group + reviewed companion cases | University of Divinity next per EN-4.
+
+Notre Dame 2027 I12/J12/L12 and AU53 H34 updated/read back, historic notes preserved.
+
+STARTED 21/12/2026, 08:04:13 AEDT · next university · University of Divinity English coursework AQF 5–9 central policy cases (EN-4)
