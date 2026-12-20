@@ -15898,3 +15898,13 @@ Finished: 20 Dec 2026, 14:57:09 AEDT
 `docs/platform/MANDATE-ONDEMAND-V743.md` is now the single reference for the on-demand job. It is built only from the v7.4.3 design text and the Platform Admin's own words. Read it with `MANDATE-V743.md` before any on-demand work, and do not rely on memory.
 
 Finished: 20 Dec 2026, 14:59:49 AEDT
+
+---
+## COORD-S1 · release 77 · Correction: Admit now and the GitHub request route are KEPT, not retired
+Platform Admin, 15:03: "i'm not retiring it i'm keeping this ondemand script".
+- **Do not** register Admit now or the GitHub request route as `retiring`, and do not put them in the UNTETHER-01 retirement list. If either is already marked, change it back to active, with this entry as the reason.
+- They stay **separate from the engine** (no engine change to suit them), and they are kept working after the cutover.
+- This replaces "retiring from day one" in UI-11 and release 74, and Amendment B's "temporary". See design Amendment C and `docs/platform/MANDATE-ONDEMAND-V743.md` §4.
+- S2-Build: drop the "retiring" registration from #2404 if it has not merged.
+
+Finished: 20 Dec 2026, 15:03:37 AEDT

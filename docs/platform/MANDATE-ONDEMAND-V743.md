@@ -56,14 +56,18 @@ The design is v7.4.3 (`globaled-pim/v7.4/`).
    - Website and Zoho checked after writing.
 8. **Result per call:** per university and field, the counts filled, replaced, held (with reason) and unchanged, plus the receipts. A call whose writes all fail ends as **failed**.
 
-## 4. Engine and throwaway are kept apart
-| Part | Class | Lives in |
-|---|---|---|
-| On-demand server function and API (`ondemand-run`), lane keys, container read | **Engine (v7.4.3 core)** | Pilot |
-| Admit now (overwrite action and button) | **Throwaway**, removed at cutover | Pilot, marked retiring |
-| GitHub request route (workflow, request and result files) | **Throwaway**, removed at cutover | Admin repository only |
+## 4. Engine and the on-demand tools are kept apart, and both stay
+**Platform Admin, 20 Dec 2026 15:03:** "i'm not retiring it i'm keeping this ondemand script".
 
-No engine change is ever made to suit a throwaway. Fixes to a throwaway stay inside that throwaway.
+| Part | Class | Lives in | At the UNTETHER-01 cutover |
+|---|---|---|---|
+| On-demand server function and API (`ondemand-run`), lane keys, container read | **Engine (v7.4.3 core)** | Pilot | Kept |
+| Admit now (overwrite action and button) | **On-demand tool**, permanent, not engine | Pilot | **Kept, not retired** |
+| GitHub request route (workflow, request and result files) | **On-demand tool**, permanent, not engine | Admin repository | **Kept, not retired** |
+
+- The on-demand tools are kept separate from the engine: no engine change is made to suit a tool.
+- They are **not** marked `retiring`, and they are not in the UNTETHER-01 retirement list.
+- They are kept working after the cutover, calling the core engine.
 
 ## 5. Rules for every chat working on this job
 - **Read this file and `MANDATE-V743.md` before acting.** Do not rely on memory or earlier chat.
