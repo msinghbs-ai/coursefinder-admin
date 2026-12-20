@@ -63,3 +63,11 @@ Finished: 21 Dec 2026, 09:43:58 AEDT (merged in #4160; corrected from a time wri
 Platform Admin 10:07, now recipe Step 3 item 7 and MANDATE-V743 §5: every version is the university's whole current configuration. Build each draft from the switched-on version of **every** module at that university (fees, intakes and any other), change only your own module's keys, and copy the rest byte for byte. If you need a shared key (`identity`, `page_view`, `patterns`, …) changed, prove every module that reads it. Drafts already handed over are checked by COORD before qualification; any whose other keys differ from the switched-on versions comes back to you to rebase. 788 old versions were retired at 10:13; your drafts saved today were kept. Also read the new recipe section "Field expectations" first on every restart.
 
 Finished: 21 Dec 2026, 10:11:35 AEDT
+
+## EN-9: one university until it is closed (new mandate); stop screening several at once; claim one now (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 10:24: chats must finish a university, with reported blockers, before moving. Now binding: `MANDATE-UNIVERSITY-COMPLETION-V743.md`, board `coord-s1/AU53-UNIVERSITY-BOARD.md`, records in `universities/`. Your 09:48 line screened six universities in one pass; that is the pattern this stops.
+1. **Record what you already handed over** (template `universities/README.md`, English section only) for UQ v26, Torrens v13, Victoria University v38, Adelaide v23, La Trobe v20, SAE v13, Newcastle v52 and Excelsia v5: state "handed over", blocker `BLOCKER · <university> · english · <courses> · no-route · <draft and test job> · COORD/S2-Build (99 §4) · when 97 §3(b)–(c) is live with QA PASS`. Each is then closed for English with that blocker. Note EN-8: each must be cumulative; rebase any that is not before COORD qualifies it.
+2. **Claim one university** from the board: the first row not closed for English and not claimed by another English chat (today that is The University of Sydney, 34 gaps). Post the CLAIM line. Finish English there (draft, proof, hand-over, record, CLOSED), then the next row.
+3. No screening across universities. The Platform Admin may start more English chats; each claims its own row.
+
+Finished: 21 Dec 2026, 10:29:00 AEDT

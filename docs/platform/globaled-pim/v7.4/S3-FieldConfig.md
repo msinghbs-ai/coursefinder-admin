@@ -55,7 +55,7 @@ After reading, check your plan against the mandates. If anything you were about 
 ## 4. The loop (repeat until the goal)
 0. **Start line (Platform Admin, 20 Dec 2026 22:55).** At the start of every prompt and every restart, before any other work, post one line to your outbox: `STARTED <Melbourne time> · <prompt or restart> · <what you are working on now>`. COORD-S1 uses it to see the session is alive. Then read COORD-S1's newest entries to you; a new decision or P0 goes first.
 1. Run `READER-STATUS.sql` and `FIELD-COVERAGE-ALL.sql` through the Supabase connector.
-2. Take the next university and field in the order the briefs give:
+2. **Claim one university and finish it** ([`MANDATE-UNIVERSITY-COMPLETION-V743.md`](MANDATE-UNIVERSITY-COMPLETION-V743.md), Platform Admin 21 Dec 2026 10:24): take a HANDED-ON university of your lane first, else the first row of `coord-s1/AU53-UNIVERSITY-BOARD.md` not closed for your fields and not claimed; post the CLAIM line; work every field of your lane there in the recipe's "Field expectations" order; one cumulative hand-over; CLOSED with the university record before the next claim. The order below is how the board is ranked:
    - "not switched on" first, then "older build";
    - then the remaining field gaps;
    - largest course count first.

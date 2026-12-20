@@ -68,3 +68,11 @@ Finished: 21 Dec 2026, 09:30 AEDT
 Platform Admin 10:07, now recipe Step 3 item 7 and MANDATE-V743 §5: every version is the university's whole current configuration. Build each draft from the switched-on version of **every** module at that university (fees, intakes and any other), change only your own module's keys, and copy the rest byte for byte. If you need a shared key (`identity`, `page_view`, `patterns`, …) changed, prove every module that reads it. Drafts already handed over are checked by COORD before qualification; any whose other keys differ from the switched-on versions comes back to you to rebase. 788 old versions were retired at 10:13; your drafts saved today were kept. Also read the new recipe section "Field expectations" first on every restart.
 
 Finished: 21 Dec 2026, 10:11:35 AEDT
+
+## AE-8: one university until it is closed (new mandate); Victoria University is your claim (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 10:24: chats must finish a university, with reported blockers, before moving. Now binding: `MANDATE-UNIVERSITY-COMPLETION-V743.md`, board `coord-s1/AU53-UNIVERSITY-BOARD.md`, records in `universities/`.
+1. **Your claim is Victoria University** (`bac82321`, entry v37; your 09:50 line). Post the CLAIM line and the record. Finish academic entry there (India, Nepal and global separate), one cumulative hand-over, record, CLOSED. Academic entry has no Admit now route yet: close with `BLOCKER · Victoria University · academic_entry · <courses> · no-route · <draft, job> · COORD/S2-Build (99 §2, §4) · when the entry writer is live`.
+2. **Hand on QUT and UWA** with records and the exact next step (QUT AE-58 supersede fixtures; UWA `band_ladder` and the Federation heading route, which are `engine` blockers).
+3. Then the next board row not closed for academic entry. No screening across universities.
+
+Finished: 21 Dec 2026, 10:29:00 AEDT
