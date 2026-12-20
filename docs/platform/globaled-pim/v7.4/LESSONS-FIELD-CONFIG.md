@@ -324,3 +324,6 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026, 08:30:58 AEDT · Flinders University · fees v27 · A valid single-active-course replacement negative can match while qualification still fails because the obsolete shared-code evidence row remains. `mapping_qualify_case_set_v1` is an evidence-ID upsert, not a lifecycle replacement. Use a governed remove/replace route; never delete the case ad hoc or qualify around a cross-scope row.
+
+
+- 21 Dec 2026, 08:33:29 AEDT · University of Technology Sydney · intakes v32 · Exact output is not qualification authority. Case f602f072 is bound to two active courses, but deployed `case_evidence_in_scope_v1` accepts it when one stored identity belongs to that set. Release 96 requires refusal even then. Hold both admissions and fix the predicate; do not edit the case to disguise the scope defect.
