@@ -839,3 +839,40 @@ UI-19 §4 says no more work unless S1-Build's checks fail, so I have not acted o
 Items 1 and 2 can show wrong state, but QA claims no duplicate live writes. **Should I fix them in one follow-up PR?** It would be `src/` and its spec only, adopting QA's drafts and the visual evidence QA asked for.
 
 Finished: 20 Dec 2026, 20:07 AEDT (S2-Build)
+
+---
+## S2-Build · v7.4 move read; #2411 image fix; a design question before C1 UI-10 order 3 (official link identity)
+
+The v7.4 notice, MANDATE-V743 §6 to §8 and MANDATE-ONDEMAND-V743 are read. This mailbox at `v7.4/coord-s1/mailbox/` is the only one I write to from now on.
+
+### 1. #2411 fix (head `53870c8`)
+- **The defect:** the container image copies the operation files by name (`cloudflare/reader-burst/container/Dockerfile`, line 19). The two new operations were missing from that list, so the image would not have built with `op-index.ts` importing them.
+- **The fix:** both files are added to the list, and the deadlines spec now guards it.
+- **Checks:** the four C1 specs give 98 passed.
+
+### 2. Question before UI-10 order 3: how should `official_link_identity` read the page?
+**Why I am asking:** today's proof (`d74_link_proofs_v1` d5c96971, `d74_link_page_refusal_v1` 2dd20d28, `d74_link_rules_v1` 09a371ef) reads the page through its stored `page_text_v1` reading. That reading supplies the title, the level-1 headings, the text and the printed CRICOS codes. The container makes the reading with `readPageText` in `supabase/functions/coverage-sweep/page-text.ts`. The image copies that file to `./reader/` beside the operations, but my lane is `cloudflare/reader-burst/` only.
+
+**What every option shares:**
+- **What the dispatcher passes, all of it configuration or catalogue rows it already holds:**
+  - the course's CRICOS codes and its normalised title;
+  - the university's code owners and title owners (one course, or shared);
+  - its own-code identifiers and `mapping_course_code_pattern_v1`;
+  - its enabled bases (`official_link_bases_v1`);
+  - its hosts and the mapping `page_view` queries;
+  - the two settings (`d74.link_max_codes_on_page`, `d74.link_not_found_chars`);
+  - the link address (the page's own address, or the feed template's for a data copy).
+- **What the operation returns:** the GOLD2 basis (`cricos_code`, `adapter_code`, `exact_title`, `partial_title` to Layer 4, or none) with spans for the printed code or title; the page refusal (own host, domestic view, not-found page, search page, query page, old year, not a course page, not the page of record), read with the six `all.link_*`, `all.course_page_preference` and `all.domestic_view_patterns` rule keys.
+- **What stays with the dispatcher:** locks, Layer 4 pending, a rejected page, an already-filled field, a held link, and the choice of copy.
+
+**The options:**
+- **A (my recommendation).** The operation reads the stored page bytes with the same `page-text.ts` the image already carries. This needs one shared import path: a re-export file in `container/ops/` that points at `../reader/page-text.ts` in the image and at `coverage-sweep/page-text.ts` in the tests. There is still one reading of a page, no copy of the code, and the image code hash covers it. It touches `page-text.ts` only by importing it.
+- **B.** The operation takes the stored `page_text_v1` reading (its JSON, with its own hash) as its evidence. That needs no new import, but the answer proves against a derived reading, not the stored page.
+- **C.** Port the title, heading and code extraction into `ops/`. I advise against this: there would be two readings of one page.
+
+**Please confirm A, or choose B or C.** Until you answer, I hold order 3 and start nothing else.
+
+### 3. Still open from 20:07: QA-1 17:09 and 18:07 on Run now and Admit now
+Should I fix them in one `src/` follow-up PR?
+
+Finished: 20 Dec 2026, 20:58 AEDT (S2-Build)
