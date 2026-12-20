@@ -2421,3 +2421,19 @@ RESULT: Flinders v27 has a tested, digest-bound single-active-course replacement
 NEXT: UTS v32 intake case f602f072; then ACU 074608M exact signed address; then Monash/Torrens/UQ no-intake-row cohorts.
 RESTART LINE: University of Technology Sydney 00099F | intakes | v32 case f602f072 | inspect exact current case/output and one-active-course binding; set or classify under release 96 strict scope | then ACU 074608M exact signed address, Monash/Torrens/UQ no-intake-row cohorts.
 LESSON: A valid replacement case does not displace an obsolete evidence-ID case: the setter is an evidence-keyed upsert, so strict qualification still evaluates both. Case lifecycle needs a governed removal/replacement route; never bypass it with a table edit.
+
+
+## FC-12 · University of Technology Sydney · v32 intake strict-scope mismatch · 21 Dec 2026 08:33:29 AEDT
+
+**Tested unavailable route.** Read both UTS sheet tabs, reran FIELD-PICTURE and inspected the exact case. Evidence `f602f072-10a9-4b7c-8c8a-a424d95cf53c` was read by finished v32 job `849890a3-42a6-4256-874b-7f5e1e7e519b` on intended build `c769bd8e2940`; it returns exactly Autumn Session 2027 / 15 Feb 2027. The same evidence is actively bound to two courses: `087783M` by printed CRICOS and `119217F` by exact title.
+
+Release 96 says two active bindings refuse even when stored identity names one. Production currently does the opposite: `security.mapping_case_verdict_v1` returns matched=true because `security.case_evidence_in_scope_v1` returns true when its one stored identity is any member of the multi-course bound set. All eight v32 intake cases consequently show matched on job `849890a3…`, including f602f072. I did not alter the case or call qualification: its output is correct but its authority scope is not.
+
+**Current picture.** UTS has 404 active courses. Fees: 295 admitted, 5 current extracted, 44 bound-empty, 60 linked-unbound. Intakes: 263 admitted, 2 older-reader extracted, 77 bound-empty, 62 linked-unbound. Links: 336 admitted, 1 exact current, 1 bound-empty, 66 linked-unbound.
+
+**S1-Build / COORD-S1 action.** Align deployed `case_evidence_in_scope_v1` with release 96 so two active bindings refuse even when one identity is selected; test f602f072 as the regression. Then COORD independently re-evaluates UTS v32. Keep both course admissions held and preserve active v28/v29. The Google register row was updated and visually verified.
+
+RESULT: UTS f602f072 exposes a tested release-96/deployed-function mismatch; no case edit, qualification, activation or admission was performed.
+NEXT: ACU 074608M exact signed address; then Monash/Torrens/UQ no-intake-row cohorts.
+RESTART LINE: Australian Catholic University 00004G | exact signed address | 074608M | read both ACU sheet tabs and inspect current signed evidence, binding, reader result and case/field route under release 96 | then Monash/Torrens/UQ no-intake-row cohorts.
+LESSON: A correct typed output is not sufficient when the evidence is bound to two active courses. Compare the deployed scope predicate with the current coordination mandate before qualification; a single stored identity must not silently authorise a multi-bound case.
