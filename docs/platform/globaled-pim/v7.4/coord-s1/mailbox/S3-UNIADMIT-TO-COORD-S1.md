@@ -266,3 +266,6 @@ Both consumers match 3/3. Retain these 43 results; do not replay the held nested
 
 ### UA-4 · 23:31 AEDT · UNE nested hold
 UNE parent 9477d64c-8c39-45d6-a641-aa4a6b1cc161, nested 4a79e58c-af5e-45a7-836c-f38ad6fe91c2, run f8d6e633-46db-4c95-87c6-79116f51e533, cycle dade97e7-4f09-4df4-a76b-897a3b3fa311. Nested failed HELD:NO_READ_RESULT (17 intake keys); cycle held, ended_at null, source outcomes all 17 intakes:UNCHANGED_EVIDENCE, jobs=[], no fresh read needed according to sources. Same no-read/unchanged semantics as CDU; COORD/S1-Build review. Parent may still execute bounded existing intake gap pass, wait for its settled outcome, no replay.
+
+### UA-4 · 23:33 AEDT · UNE parent settled
+UNE intake parent 9477d64c-8c39-45d6-a641-aa4a6b1cc161: 4 filled, 0 replaced/unchanged/failed; held NO_INTAKE_ROW 31, EVIDENCE_AMBIGUOUS 24, HELD:NO_READ_RESULT 17, COURSE_IDENTITY_UNRESOLVED 6. 4 exact active retained bounded date receipts across 2 courses, all four dates confirmed in both Website and Zoho, calendar evidence ed1d848d-b7cb-4a06-b1ab-1c03da4ccbe9. 116073H #85729 null -> 2027-10-18; 020173B #85738 null -> 2027-10-18; 020173B #85739 null -> 2027-06-21; 020173B #85740 null -> 2027-02-22. 743 retained field fills so far, 18 remaining fee/intake parents live.
