@@ -379,3 +379,37 @@ Hourly task "S3-UniAdmit hourly restart" created in existing chat, enabled, next
 **Fee repair blocked:** Swinburne and SAE exact re-runs both settled NOT_READ; zero receipts. Six Swinburne and one SAE duplicate slots remain two active each. SAE Website + Zoho still 27,960 (29,640 also active). Both consumer tuition checks for all seven: 088392G active 43100/46300, Website/Zoho 43100; 105481E active 27960/29640, Website/Zoho 27960; 108351B active 36940/38430, Website/Zoho 36940; 108352A active 42600/44300, Website/Zoho 42600; 108360A active 44510/46300, Website/Zoho 44510; 111769E active 44510/46300, Website/Zoho 44510; 113014K active 38050/38960, Website/Zoho 38050. COORD investigate first failed read transition; no replay without changed read eligibility. Swinburne fee reader older build, SAE current.
 
 UA-6 links preflight (class2 -> exact eligible): Melbourne 158 → 0, CQU 1 → 0, Sydney 23 → 0, UNSW 53 → 0, Swinburne 64 → 15, UWA 195 → 162, Macquarie 24 → 0, Monash 8 → 3, Edith Cowan 122 → 109, RMIT 3 → 0, QUT 8 → 3, ACU 79 → 43. Melbourne 129 historical 2026 Handbook plus 29 study/generic unproved international or conflicts; CQU 020827B Bachelor of Nursing title count 2 no printed CRICOS, hold. Sydney 23 unproved/conflicting or archive; UNSW 53 2026 handbook; Macquarie 24 old/generic/unproved; RMIT 3 unproved intl/identity. Monash 3 LAYER4_PENDING kept. No capture, direct write, configuration changes, or protected withdrawals. Next current fee readers in descending gap; no replay of duplicate correction.
+
+
+### 21/12/2026, 03:29:59 AEDT · standing-order continuation
+**Duplicate correction root cause (not fee writer):** Swinburne internal read request 764e6ae3-5ff2-4f32-9bf9-bf545d591fe9 refused INCOMPATIBLE_OPEN_RUN 61337ab1-c150-4c29-9920-98893d931a8f; SAE 5a9811ed-048b-4b46-8fc2-115c70228190 refused INCOMPATIBLE_OPEN_RUN faaf1e39-3fa7-4dfd-9780-ee4e2a80555d. Both outer requests done NOT_READ; no read run, zero fee_slot_replace receipt. COORD resolve incompatible existing runs via governed controls; not replayed. Sunshine Coast new read 5a26dd80-333f-4c8d-aff6-97c5545fedcb similarly refused existing bf2a6cce-582d-4311-9c2a-8c9b90c8dd83 (outer 0121a8b3-7cbe-45a3-923d-85f2bd9baa2a running at check).
+
+All remaining class2 providers on the 53 roster reviewed. Additional link results (all old course_url null, exact retained new; sample Website and Zoho URLs match):
+| Provider | Request | Filled / replaced / unchanged / held / failed | receipts | Sample new URL and receipt |
+|---|---|---|---:|---|
+| Notre Dame | 4504f0f4-1927-4028-af36-3212ae8ab043 | 0/0/0/{}/0 | 41 | 438008 099073J: https://www.notredame.edu.au/programs/arts-and-sciences/postgraduate/master-of-architecture; 438009 074299G: https://www.notredame.edu.au/programs/arts-and-sciences/postgraduate/doctor-of-counselling; 438010 116883G: https://www.notredame.edu.au/programs/school-of-education/postgraduate/master-of-secondary-teaching |
+| AUCD | 2d40244d-c5c6-4862-aa3a-7e7f5aa13ae5 | 0/0/0/{}/0 | 11 | 438049 114821D: https://aucd.edu.au/courses/master-of-counselling/; 438050 082728C: https://aucd.edu.au/courses/master-of-theology-korean/; 438051 063703C: https://aucd.edu.au/courses/bachelor-of-theology/ |
+| Avondale | 60b5f23e-e6af-450b-8604-b60a1ff664d1 | 0/0/0/{}/0 | 10 | 438060 090542B: https://www.avondale.edu.au/course/bachelor-of-arts-bachelor-of-teaching-secondary/; 438061 057311C: https://www.avondale.edu.au/course/bachelor-of-nursing/; 438062 108945J: https://www.avondale.edu.au/courses/vet/sis50421-diploma-of-outdoor-leadership/ |
+| Excelsia | 3f16bb62-554a-46df-9521-e7840976f718 | 8/0/0/{}/0 | 8 | 438070 106163M: https://excelsia.edu.au/study/business/master-of-professional-accounting/; 438071 116239B: https://excelsia.edu.au/study/education/graduate-certificate-in-classroom-and-curriculum-innovation/; 438072 107125J: https://excelsia.edu.au/study/education/master-of-education-research-stem/ |
+| Flinders | 21a92a97-8149-4dea-b76a-945ee4eda07e | 5/0/0/{}/0 | 5 | 438078 107695H: https://www.flinders.edu.au/international/academy/courses/pre-masters-business-program; 438079 109281C: https://www.flinders.edu.au/international/academy/courses/diploma-courses/diploma-engineering; 438080 114104M: https://www.flinders.edu.au/international/academy/courses/pre-masters-health-program |
+| NIDA | dfb07d07-633c-4c22-87bd-52d65515fb60 | 3/0/0/{}/0 | 3 | 438083 113112H: https://www.nida.edu.au/study/postgraduate/mfa-directing/; 438084 083697G: https://www.nida.edu.au/study/undergraduate/props-and-effects/; 438085 083701F: https://www.nida.edu.au/study/undergraduate/technical-production/ |
+| Charles Sturt | 7bae8176-dc34-4064-bb43-7482d4629049 | 2/0/0/{}/0 | 2 | 438086 103019K: https://study.csu.edu.au/international/courses/doctor-philosophy-business-justice-behavioural-sciences; 438087 107739A: https://study.csu.edu.au/international/courses/graduate-diploma-theological-studies |
+| Adelaide | 2b3223a2-a0fb-40e9-81cb-fe14ac9271da | 0/0/0/{"LAYER4_PENDING":1}/0 | 0 | No delivered write / pending |
+| Federation | bb213d4e-b648-4ade-8b37-3b4066dd2d26 | 0/0/0/{}/0 | 0 | No delivered write / pending |
+| ANU | b7a181d6-2b28-4f1c-983e-1b9c144180e3 | 0/0/0/{}/0 | 0 | No delivered write / pending |
+
+Additional verified physical 80, total 412 physical, 411 unflagged. Federation and ANU link requests still pending. Previously checked Deakin 088320A DOMESTIC_PAGE remains out; CSU 3 disputed article links out; UNE generic page, Curtin ambiguous English offering, Adelaide mixed ELICOS variant and Notre Dame PDF remain held preflight. Adelaide 115736D LAYER4_PENDING; no bypass.
+
+11 additional fee requests through current readers in descending actual 2027 fee gap, all reading (no receipts yet):
+- The University of Sydney: 5045913e-ee16-4494-aed9-9f7a7fa542e3; 329 course gaps
+- Monash University: 7ae1ae25-f2df-41ee-ba0e-59cb96e89fb0; 209 course gaps
+- University of Canberra: 500096c5-05d7-411d-8be2-ab34d157ebd3; 108 course gaps
+- Australian National University: 16e11b45-2070-4d7a-b982-8a4552568722; 98 course gaps
+- La Trobe University: 4afc13e4-fc83-4e93-9929-2ddb48bfb8dd; 90 course gaps
+- The University of Queensland: 7167a0e2-7704-4898-a278-97e17ad29639; 76 course gaps
+- Federation University Australia: ec1fa53c-e791-451e-b385-dce08edd9640; 74 course gaps
+- Deakin University (Deakin): 7b3bb89b-47f2-4cb1-a64c-9d14e829eb7d; 34 course gaps
+- Charles Darwin University: e398e201-d996-4e44-89bc-2a9e37c234ae; 33 course gaps
+- University of the Sunshine Coast: 0121a8b3-7cbe-45a3-923d-85f2bd9baa2a; 22 course gaps
+- Griffith University: 0ed902b6-4b85-4bab-989d-f16d1c3ec0ec; 22 course gaps
+No intake/deadline calls until COORD posts open; all 23 flagged prior intake rows left alone. Continue poll, retain receipts; no repeat. 
