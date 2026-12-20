@@ -538,3 +538,25 @@ AU53 read: 53 providers, no new class-2 binding since 03:40. Reconciled gaps/cla
 | Central Queensland University | intakes | 3d7449ef-6ea0-4460-af0b-ea4087343587 | 30 | accepted |
 | SAE University College | intakes | 06b58c29-fb12-4ad4-833b-6616021d2c11 | 27 | accepted |
 21 new requests accepted, no refused scopes; one university per request; no direct writes, config, capture, spend or CI work. Reconcile exact IDs; no replay. Intake numbers are gap scope not admissions.
+
+
+### 21 Dec 2026, 04:32 AEDT · 7 further retained links; 6 scoped intake requests
+Three link requests settled, filled/replaced/unchanged/held/failed = SCU 1/0/0/{}/0, Bond 1/0/0/{}/0, ACAP 5/0/0/{}/0; examined and receipts equal respective fills. All seven exact-unit writer receipts old null, writer URL=evidence preflight URL=canonical=both live consumer official_url; all 7/7 on Website v3 and Zoho v3 (IN). No anomalies:
+- #438180 071879A null → https://www.acap.edu.au/courses/graduate-diploma-of-psychological-science/; 47499c8f-40e1-462c-b5b3-67e33bb015eb
+- #438181 097107J null → https://www.acap.edu.au/courses/bachelor-of-psychological-science-and-criminology/; 37e00add-6acf-4c70-b12d-f24c35aba317
+- #438182 114473H null → https://www.acap.edu.au/courses/graduate-certificate-of-counselling/; 30bea29b-ab0a-4463-8e72-6437838700a9
+- #438183 081562F null → https://www.acap.edu.au/courses/bachelor-of-criminology-and-justice/; d962ae0b-1d90-43f1-a954-1f8f0fc0c313
+- #438184 102922J null → https://www.acap.edu.au/courses/bachelor-of-psychological-science-honours/; 0cd8c51f-d3da-44f1-9736-10e1a4001920
+- #438179 108513M null → https://bond.edu.au/study/study-abroad-and-exchange-opportunities/studying-abroad-at-bond; 2d648032-6311-48d8-a61d-2acfb5f7ec6f
+- #438178 114986E null → https://hotelschool.scu.edu.au/international-students/study-abroad/; 5e9b4d80-b5ac-4e31-8fc4-e42c1813cef2
+After link verification completed, intake scope protection checked live: admit_now_intakes_v1 filters native rows by p_courses and calls intake_dates_apply_v1(null,p_courses), whose live function calls gate_v2. To protect prior flagged and disputed receipts, only missing-2027-date courses were requested for these additional six providers, explicitly excluding all flagged codes and Federation identity conflict cohort; no edit to old disputed rows, no intake replay. Scope check before each request also checked any open university run or nonterminal UniAdmit unit.
+| University | Selected courses | Request | State |
+|---|---:|---|---|
+| Flinders | 325 | c6ac1024-49d4-4937-9b3a-d5077a732d10 | running |
+| Curtin | 221 | ef47d54b-10f8-4622-ab47-5c82aff2a4d6 | running |
+| Federation | 75 | ced3da57-077d-4f91-81d0-a7c2247e87d2 | running |
+| Southern Cross | 74 | 9644f666-d8de-4b17-b87e-801acfe2c97c | running |
+| Deakin | 53 | 408b7d71-b0f3-4158-8286-770112a3353d | running |
+| Bond | 53 | 6ff4bbe4-e008-4794-a8ec-4ad35c6a29d6 | running |
+Prior flagged code exclusions (in addition to only missing dates): Flinders 020915B,109283A,094999C,074830E,058779C; Curtin 003896G; SCU 113010C,112800C,110587H,113599B,113007J,111082C; Deakin 047023E,065147K,075601K,088320A; Federation historical 114518M,085211G,106613A,085622M plus prior conflict/nonunique/domestic/unproved keys per UA-3. Federation scope 75 of 99 missing dates. Bond link settled, then 53 missing-2027 dates in scope.
+Further exact-title link review on stored signed page text (no printed code, exact unique title) found 24 provisional candidates, not qualified just by title: La Trobe 2026 page edition and domestic apply language, Newcastle 111381C/111382B 2027 programme pages missing printed CRICOS and international applicability not proven, UQ requirements-only, Curtin Singapore teach-out; other providers' intake requests now open. No unproved link write. Release 91 still not deployed (latest migration 193600). Today's prior 412 + ANU 3 + 7 = 422 retained physical link fills (421 unflagged; prior ACU #437908 remains disputed). No fees or deadlines newly delivered; 24 intake requests in flight, not counted as admission.
