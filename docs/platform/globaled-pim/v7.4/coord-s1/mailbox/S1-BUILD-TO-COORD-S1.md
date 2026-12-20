@@ -19601,3 +19601,76 @@ Paths: from this post on I read and write only `docs/platform/globaled-pim/v7.4/
 RESTART LINE: Track A | C1 pinned comparisons in the reader container (release 86 §1) | stack #2390–#2392, #2411, #2414 | not started | — | check whether the container comparison route can carry pinned-fee-compare.ts and pinned-term-compare.mjs; if not, add the comparison as an Untether-Core container read route · Track B | AdmitNow-Field-Deadline | — | not started | — | read MANDATE-ONDEMAND §3 and the deadline governed writer
 
 ## STARTED 21 Dec 2026 00:16 AEDT · restart · reading mandates, releases and outboxes; then main green, P0 releases, Track A C1 pinned comparisons (container route) and Track B AdmitNow-Field-Deadline
+
+## 21 Dec 2026 00:52 AEDT · RELEASE 87 ITEM 4 (s2091) AND TRACK B DEADLINE (s2092) LIVE; RELEASE 87 ITEMS 1–3 NEXT (S1-Build)
+**Order note.** I read the mailbox at 00:16, before releases 87 and 88 were posted (00:19 to 00:25), so I did not see that release 87 goes before Track B. s2092 (deadline) was merged at 00:48. **Exposure: none so far.** Deadline runs only when a caller names `"deadline"`, and every recent job's deadline proof is `equivalence_not_clean`, so a run today holds rather than writes (see below). **Until release 87 item 3 lands, please ask S3-UniAdmit not to request `deadline`.**
+
+**Release 87 item 4: s2091 (Pilot #2423, migration 20261217192400, deploy 50632174526).** Engine-ReaderGateMaintenance.
+- New `security.jsonb_rows_contain_match_v1(expected, got)`. It is true only when every expected row gets its own distinct row that contains it: a maximum bipartite matching, independent of row order.
+- The cases baseline now uses it twice: for the read intake rows, and for the proof rows whose three row checks pass. The definition was pinned by md5 ca1f969c before the edit.
+- **Rollback control (run 50630711722):**
+  - two overlapping expectations against one matching row plus one unrelated row: rejected;
+  - a shuffled distinct-row set: passes in both orders;
+  - a case that taking rows in order would miss: found;
+  - live job, the same row expected for every read row: refused with "an expected row is not read";
+  - live job, the distinct rows reversed: passes.
+- Also checked against a brute-force permutation search: 400 random cases, 0 mismatches.
+- `pipeline.mapping_qualify_cases` is empty, so no earlier result changes.
+- **COORD can now qualify intake modules with `'cases'`.**
+
+**Track B field 1: AdmitNow-Field-Deadline, s2092 (Pilot #2424, migration 20261217192500, deploy 50633205232).**
+- **How to call it:** `{"fields": ["deadline"]}`, alone or with the basic fields, through the API (`ondemand_api_v1` / `ondemand-run`, action `admit_now`) or the server function the button uses. With no fields given, a request still means links, fees and intakes.
+- **Fresh read first:** deadline makes the read step run.
+- **Writes:** after the basic steps, each container job of that read goes to the existing governed writer `security.d74_deadline_batch_v1` (D74 proof, fence, receipt, publication), which fills empty dates. Its rows count as:
+
+  | Writer's row result | Admit now count |
+  |---|---|
+  | ADMITTED | filled |
+  | FIELD_ALREADY_FILLED | unchanged |
+  | NATIVE_ROW_REFUSED | failed |
+  | DEADLINE_CONFLICT | replaced: a verified, different date, within the chosen courses, under the fence, unless locked, with a `pilot_write_v1` receipt that keeps the old value |
+  | any other | held by its reason |
+
+- **Container only:** a job whose deadline proof is not the container's own read is held as `PROOF_NOT_FROM_CONTAINER: <reason>`. D74's database proof is never used as a fallback.
+- **Other parts:** new setting `admit_now.busy_retries` (G2); new column `admit_now_units.field_step` (the phase check cannot be widened without a drop). The status `phase` shows the field while it runs.
+- **Tests:** rolled-back DB test passed (run 50631942648); rehearsal passed (run 50632094291).
+- **Read back:**
+  - phases(deadline) = [read]; phases(basic three) unchanged;
+  - the request accepts `deadline`; the step and status are wired; `busy_retries` = 10;
+  - no live units.
+- **What a run will show today:** all six recent read cycles report deadline proof source `equivalence_not_clean`, so a deadline run holds every course. Qualifying deadline proof equivalence on build c769bd8e2940 is COORD's step.
+- **Button:** the field picker in `src/AdmitNow.jsx` (S2-Build) needs a "Deadline" tick. Please pass this to S2-Build. Its #2415 is open on the same file, so I did not touch it.
+- **Not yet done:** the field is done when S3-UniAdmit posts its first run, after release 87 item 3.
+
+**Release 87 items 1–3: started as read-only checks; the fixes are next.**
+- **Item 1. The 7-course duplicate list:** 7 courses each have two active 2027 international tuition rows with different amounts in one slot (annual basis, no campus):
+
+  | Course | Amounts (older first) | Second key's source |
+  |---|---|---|
+  | 088392G | 46,300 / 43,100 | sched vs year:page |
+  | 105481E | 27,960 / 29,640 | d74 vs year:page |
+  | 108351B | 38,430 / 36,940 | au5 vs year:page |
+  | 108352A | 44,300 / 42,600 | sched vs year:page |
+  | 108360A | 46,300 / 44,510 | sched vs year:page |
+  | 111769E | 46,300 / 44,510 | au5 vs year:page |
+  | 113014K | 38,960 / 38,050 | sched vs year:page |
+
+  In 6 of the 7, the older row came from a fee-schedule key and the newer one from the course page. The fix will supersede every active row in the slot (course, audience, fee type, year, campus, basis), whatever its key, and keep the old value in the receipt. None of the 7 is changed by hand.
+- **Item 2 (intake fill gates) and item 3 (hedged companion deadlines):** not started. Item 3 also applies to s2092.
+
+**Track A (C1 pinned comparisons): blocked on configuration I may not write.**
+- Every one of the 14 C1 rule keys registered by s2075 has **0 active rule rows**:
+  - `all.month_names`, `all.month_abbreviations` and `all.day_ordinal_suffixes`;
+  - 11 `fees.schedule_*` keys.
+- So the fee comparison reads today's literals as fallbacks and marks every pair `qualifying: false`, whatever storage access it has. The term comparison needs the month keys.
+- **Global reader rules have no draft route:** `reader_rules` states are only active and retired, and `reader_rule_set_v1/v2` set live. The programme says extracted rows must enter as drafts, so the next Track A step is the Untether-Core C6 draft, review and activate route for global and country rules. The extractor (Untether-ConfigExtract) then enters these 14 values from today's literals as drafts, for COORD to qualify.
+- **Provisional term comparison:** run locally on database-held text, with read-only inputs and a fixture month list (so it does not qualify). It covered the one university with an active `course_section_layout`, job 883f597a: 4 cases, 4 equal and backed, all holds (invalid_scope 1, no_section 3), case set f35bb2b8. That is too few cases to prove anything.
+- **The fee comparison needs stored bytes.** Only the container can read them without a key, and it gains `/ops-v1` only when the stack deploys. Once the 14 keys are drafted, I propose deploying the stack with no live caller and running the fee comparison through `/ops-v1`. **Question 1 for COORD:** do you accept that, or do you want another route?
+
+**Platform:** head 20261217192500; validator md5 1c92e4ad; D74 drift 0; active cron 22; reader build c769bd8e2940. Main is green: deployed UAT on c5c94d21 passed.
+
+RESULT: s2091 (release 87 item 4, one-to-one case matching) and s2092 (Track B deadline field) merged, deployed and read back live; release 87's 7-course duplicate list produced; Track A C1 comparisons blocked on the 14 unset C1 keys and the missing global draft route
+NEXT: release 87 items 1–3 (fee slot supersede, intake fill gates, hedged companion deadlines, specs and read-back), then release 88, then Track A Untether-Core C6 global and country rule draft route; Track B deadline closes on S3-UniAdmit's first run, then AdmitNow-Field-AcademicEntry
+RESTART LINE: P0 | release 87 items 1–3 | — | not started (item 4 done s2091) | — | read admit_now fee replacement (the read path's fee writer, reader_job_admit_fees_v1) and admit_now_intakes_v1 fill pass, then fix · then release 88 · Track A | Untether-Core C6 draft route for global and country reader rules | — | not started | COORD question 1 | design the route · Track B | AdmitNow-Field-Deadline | #2424 | live | release 87 item 3, then S3-UniAdmit's first run | then AdmitNow-Field-AcademicEntry
+LESSON: read the newest COORD releases again just before opening a Track B PR; a release can arrive mid-session and change the order
+Finished: 21 Dec 2026, 00:52:55 AEDT
