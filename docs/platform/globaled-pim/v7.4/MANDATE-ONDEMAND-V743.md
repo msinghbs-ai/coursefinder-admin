@@ -39,10 +39,10 @@ The design is v7.4.3 (`globaled-pim/v7.4/`).
 
 ## 3. The on-demand job: what it must do
 1. **Purpose.** Admit a university's or a course's basic fields (official link, fees, intakes) **when asked**, without starting the whole system, without a schedule and without anyone resolving data by hand.
-2. **Who runs it.** UniAdmit (and any authorised operator). **Never S1-Build.** S1-Build only builds and fixes the mechanism.
+2. **Who runs it.** The **S3-UniAdmit** chat, which runs the UniAdmit module (and any authorised operator). S3-UniAdmit has the built-in browser and the Supabase connector. **Never S1-Build.** S1-Build only builds and fixes the mechanism.
 3. **How it is called** (both give the same result; **no reason field anywhere**; **no GitHub**, Platform Admin 20 Dec 15:14: "no github involvement is required … why are we dependant on development platform for operations?"):
    - the **button** in the admin (rank 4+);
-   - the **API**, from chats with internet access, using their own lane key;
+   - the **API**, from chats, using their own lane key: either the `ondemand-run` web address, or through the Supabase connector with `select public.ondemand_api_v1('<lane key name>', '<action>', '<body>'::jsonb)` (the same server function the web address uses);
 4. **Scope per call:** one course, several chosen courses, one university, several universities, or all.
 5. **Overwrite.** A new value proved from the course's **own stored page** replaces the existing value, unless the field is manually locked. This is the Platform Admin's authority for the correction, given on 20 Dec at 13:19 and 14:56. Each replacement writes a receipt that keeps the old value, as the design requires ("its own governed receipt").
 6. **Compute.** Reading happens in the **reader container**, on stored pages, with the university's **current configuration** (re-read fresh before admitting). No page fetch, no AI and no spend in this job. No database or edge-function page parsing.
@@ -71,6 +71,6 @@ The design is v7.4.3 (`globaled-pim/v7.4/`).
 ## 5. Rules for every chat working on this job
 - **Read this file and `MANDATE-V743.md` before acting.** Do not rely on memory or earlier chat.
 - **Do not add** new items, names, layers, approvals or questions for anything this file already answers.
-- **S1-Build** builds and fixes the mechanism only. **S2-Build** builds the on-demand tools and screens it is asked for. **UniAdmit** runs the job. **COORD-S1** checks results and fixes the one thing that breaks.
+- **S1-Build** builds and fixes the mechanism only. **S2-Build** builds the on-demand tools and screens it is asked for. **S3-UniAdmit** runs the job. **COORD-S1** checks results and fixes the one thing that breaks.
 - **Before saying something works, check it live.** Before saying something is missing, look for what already exists.
 EOF
