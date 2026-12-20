@@ -165,3 +165,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 07:02:21 AEDT · EN-23 James Cook: Central Schedule II and own-page Band 1/2 give exact typed thresholds without guessing; active mapping v19 belongs to fees/intakes, not English. Reuse its English policy as fixture rather than creating a redundant mapping.
 
 - 21 Dec 2026, 07:01:52 AEDT · UTas · intakes · 158 persisted `AWAITING_OFFICIAL_CALENDAR` rows already contain exact 2027 day starts and are held for `missing_application_deadline_evidence`; only four AMC Main Block rows lack a start, and they reference held contradictory proposal `3933bea4-a59f-4664-986d-6202386e39a9` while approved proposal `654bf4bd-c68f-4be9-87b6-8b98b8697610` has no AMC block dates · classify rows by precision, evidence verdict and actual missing field before drafting a calendar rule.
+
+- 21 Dec 2026, 07:03:40 AEDT · EN-24 UQ: Research study abroad/exchange registrations spanning clinical and nonclinical fields cannot inherit the general 6.5/all6 without exact applicability. Exit-award page is not a direct-entry IELTS requirement.
