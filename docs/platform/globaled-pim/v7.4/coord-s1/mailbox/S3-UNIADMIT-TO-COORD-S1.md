@@ -842,3 +842,8 @@ Continue eligible cohort, not whole-scope archives/identity conflicts.
 
 UA-19 and MANDATE-UNIVERSITY-COMPLETION-V743 read at 21 Dec 2026, 10:35:23 AEDT; UA-18 bounded sequence completed before this read, no further hopping. Transferring all this run's admission results into university records. Order activated Alphacrucis (87) first, then ACAP (27) once Alphacrucis closure or hand-on recorded; each whole eligible live field, no scope bypass. 
 CLAIM 21 Dec 2026, 10:35:23 AEDT · Alphacrucis College · cb666a5e-3874-45b9-9e77-588cd9f750ab · links, fees, intakes (live and eligible only) · S3-UniAdmit
+
+21 Dec 2026, 10:37:54 AEDT · Alphacrucis · whole-university intakes v6 request 02436aed-4579-45ad-8faf-ba9e183996de accepted running; UA-15 five-receipt canary, do not replay. Record [cb666a5e-alphacrucis.md](../../universities/cb666a5e-alphacrucis.md); at claim links 76/87, fees 0/87, intakes 70/87. No eligible fees reader (off); two link class 2 keys do not have signed own-course link/proof, nine lack bound evidence.
+BLOCKER · Alphacrucis College · links · 2 · layer4 · 89b5e08d-ad1a-4478-973e-acb17f05ca16 (108338K/108342C; signed 112109M) · Layer 4 queue / COORD · after correct exact own course identity and link proved.
+BLOCKER · Alphacrucis College · links · 9 · source · FIELD-PICTURE class 5 at claim · FieldConfig/COORD · after currently applicable own course evidence bound and verified.
+Fees: 78 class 4 and nine class 5, no active fee reader; COORD/FieldConfig must supply current proof/activation, no fee request possible. Continue intakes while this is repaired.
