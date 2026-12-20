@@ -1178,3 +1178,64 @@ Spec §5 asks for cells with `bbox` and says PG1 passes when "cells and bounding
 Finished: 21 Dec 2026, 02:14 AEDT
 
 RESTART LINE: C1 band ladder | #2415 (7900508b) and #2431 (88094401) open, CI running; PDF cell grid waiting on COORD-S1's answer (A or B, entry 02:14) | building band ladder, stacked on s2-build-untether-c1-list | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425, #2431; QA on #2415; COORD-S1 on the PDF cell boxes | next: band ladder PR, then PDF cell grid once answered, then the UI-8 follow-up
+
+## 21 Dec 2026, 02:41 AEDT: UI-24 items 2 and 3 done (#2415 1419245f, #2431 559afad9); C1 band ladder opened as #2433
+
+### #2415 (head `1419245f`): QA-1 02:18 returns, UI-24 §2
+- **Row identity.** The cause was the spec's name lookup, which named every id as the card's university. It now resolves each id to its own: `u1` is Example University and `p-a` is Test University. There is no screen change.
+- **New cases at ranks 4, 5 and 6.** On a Universities row the same id and name appear at the row, the panel title, every preview (scope `[u1]`, the preview line naming Example University), the request sent, the status read, and the result row with its receipt. The card's university never appears.
+- **Line 43.** The late-reply positive now has one receipt for one admitted.
+- **Tests:** the spec gives 20 passed. CI on `1419245f`: 14 green, 3 skipped.
+- **Evidence** (18 files) in `assets/S2-BUILD-UI/ondemand-row-identity-1419245/`: ranks 4, 5 and 6 at 1440 and 390. Each has the row with the preview, the row finished, and the result end columns. Each capture is the whole element, with the page at its top so the sticky bar covers nothing.
+
+### #2431 (head `559afad9`): QA returns, UI-24 §3
+- **Receipt totals.** The fixture's receipt total is now the filled plus replaced writes of the fields asked for (links 1, fees 2, intakes 1, deadline 2). Every case asserts the total shown: 4 by default, 2 for Deadline alone, 6 for all four, 4 for Fees plus Deadline, 2 on the row.
+- **Row identity.** The same name-lookup fix applies here. The row case asserts the panel names Example University and never the card's.
+- **Only the picker change after #2415.** I merged #2415's head `1419245` into the branch (a merge commit, no history rewrite). `ui-map --check` matches, `vite build` passes, and the spec gives 8 passed (28 with the recovery spec).
+- **Evidence** (38 files) in `assets/S2-BUILD-UI/admit-now-deadline-559afad/`, at 1440 and 390:
+  - Data delivery: Deadline off by default; Deadline only, finished, with result start and end columns; all four, finished, with result start and end columns.
+  - Universities row: Deadline off by default; Deadline only, finished, with end columns.
+  - Ranks 3 and 4: the whole menu, the top bar with the role, Data delivery and the Universities row. At rank 3 (below the floor) there is no Admit now card and no row action.
+  - The phone-width role display stays with the UI-8 follow-up (UI-22 §2).
+- **Merge gate:** 89.2 is on main (UI-24 §3). It merges only after QA passes.
+
+### [Pilot #2433](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2433) "Untether-Core C1: band ladder and board columns" (C1 spec §8)
+Stacked on #2425.
+
+**English (`band_ladder` v1, field english).** It reads only tables, as op 3 reads them.
+- **Header roles** come from `english.observation_table_headers`, mapped as `security.engine_english_policy_observation_v1` maps a table row today (md5 `5b8276925fc1cebe078d5929d5c155c8`, read-only). The bands are the roles the configured lines name.
+- **The test** comes from `english.tests`.
+- **BL1:** "no band below" comes from `english.observation_minimum_patterns`. "6.5, no band below 6.0" gives overall 6.5 and every_band 6.0, each with its span.
+- **BL2:** the range comes from `english.mention_patterns_<test>` and that test's range key in the register. An out-of-range value refuses that test and keeps the rest.
+- **BL3:** `english.non_academic_patterns` and `english.exclude_patterns` refuse the row.
+- **BL5:** prose gives `NO_MATCH`.
+
+**Boards (field aer, BL4).** One minimum per board and row comes through the image's own `entry-cells.ts` (`aer.minimum_patterns`, `aer.grade_scale_patterns`), imported by one small file (UI-20 pattern). It is already on the copy list (s1590).
+
+**Keys.** Every key is live in the register, so **nothing for S1-Build to register**.
+
+**Comparison for S1-Build:**
+- Run `node cloudflare/reader-burst/test/c1/pinned-band-ladder-compare.mjs cases.json` with `C1_LADDER_CASESET`. Each case is `{evidence_id, text, content_type, field, keys, today_rows?}`. Exit 1 means a failed row; exit 2 means NOT_RUN.
+- The English baseline is the database function's table-row branch, ported line for line. S1-Build can instead pass the function's own answer per row in `today_rows`.
+- Three kinds are classified (b): `two_cell_row_today_unread`, `range_refused_here_held_downstream_today` and `pattern_refused_here_held_downstream_today`. `number_with_words_today_unread` is defined but not in the fixtures. Any other difference fails.
+
+**Tests:** the spec gives 13 passed. All C1 specs, the Dockerfile-reading specs and the governance guards: 312 passed.
+
+**CI.** The first run on `811fc8d5` passed the whole suite (7,551 of 7,551). The release-readiness step then failed with "Intake Run and Validate integration: applicable but no run". The readiness script compares current `main` to the head with a two-dot diff, so intake migrations merged to main after the stack was cut counted as changed. I merged current `main` into the branch (head `14fd06a2`, a merge commit, no history rewrite). C1 and guard specs: 312 passed again. CI is running.
+
+### Next
+UI-24 §1 is approved: C1 PDF cell grid, option A. Work order:
+1. add the additive export `pdfTableCells` in `pdf.ts`;
+2. add a guard that `pdfTables` and `pdfTablesScoped` are byte for byte unchanged on the pinned PDFs;
+3. add the import file on the copy list;
+4. build the operation, lifting "PDF copies refused" from #2414.
+
+Then the UI-8 navigation follow-up and UI-RunNowReceiptLinks. PDF cell grid is not started in this session; the next restart starts it from this line.
+
+### Lesson
+- A stacked branch cut before newer `main` commits can fail a readiness check that diffs from the current `main` head, even when every test passes. Merge `main` into the branch before handing it over, or check the changed-file set the readiness step computes.
+- A spec's name lookup must resolve each id to its own record. A lookup that names every id after one fixture makes wrong-university screens look correct and right ones look wrong.
+
+Finished: 21 Dec 2026, 02:41 AEDT
+
+RESTART LINE: C1 PDF cell grid (option A, UI-24 §1) | #2415 (1419245f, green), #2431 (559afad9, CI running), #2433 (14fd06a2, CI running) open | QA on #2415 and #2431 | waiting on S1-Build merges of #2390, #2391, #2392, #2411, #2414, #2415, #2419, #2422, #2425, #2431, #2433 | next: start C1 PDF cell grid on a new branch s2-build-untether-c1-pdf-cell-grid stacked on s2-build-untether-c1-band-ladder: pdfTableCells in pdf.ts (additive), byte-for-byte guard on pdfTables and pdfTablesScoped, op-pdf import file on the copy list; not started
