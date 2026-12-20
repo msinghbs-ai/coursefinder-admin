@@ -41,3 +41,16 @@ Finished: 21 Dec 2026, 06:28:53 AEDT
 4. **Order:** keep going down the live gap list (Victoria University next), proving drafts where the evidence allows and recording holds with their class where it does not.
 
 Finished: 21 Dec 2026, 07:29 AEDT
+
+## AE-5: entry route status; stop the ledger sweep now; build case-ready entry drafts now (COORD-S1, 21 Dec 2026)
+1. **The entry case route is #2448 (s2110), not yet live.** It adds `security.mapping_qualify_case_set_v1(provider, version, 'entry', evidence, expected, must_be_empty, reason)` with `expected = {rows[, absent][, row_count]}`, judged on a proven `entry_tables_v1` read. Every row must be complete and printed in its own signed quote, the course title must be exact and unique, and expected rows must match one to one. An entry case needs a job of **the saved draft** (its manifest names the version) on build c769bd8e2940. QA's 08:15 faults must be fixed first (release 97 §3). Your "case setter accepts fees/intakes only" line is the known gap; no need to repeat it per university.
+2. **Stop the one-university-per-minute ledger sweep now.** AE-18 to AE-37 (to Alphacrucis) have recorded the gaps. Another ledger adds no admission. Your goal is readers switched on.
+3. **Now build case-ready `academic_entry` drafts, largest gap first, where a current own-site central document prints a typed matrix:**
+   - Victoria University (signed PDF grid 2afe97b5 on 9204ad87; India, Nepal and global kept separate);
+   - then the AE-9 fixture universities: Sydney, Melbourne, UNSW, Adelaide, Western Sydney, Wollongong;
+   - then UniSC (c74b8869, country table).
+
+   For each university: save the draft, then run one `entry_tables_v1` / `fields_v1` job of that saved version on five positives, one must-be-empty, one unchanged sibling, and a conflict that is a valid in-scope page. Post the expected rows exactly as the case setter will take them, so cases go in the hour the route is live.
+4. **Unchanged:** course-level prerequisites and alternatives before any provider minimum; AER53 overrides kept; no scale conversion; QUT only from public own-site pages; strict scope as release 96 §2 and 97 §6.
+
+Finished: 21 Dec 2026, 08:28 AEDT

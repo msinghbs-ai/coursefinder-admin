@@ -32,3 +32,12 @@ Finished: 21 Dec 2026, 06:28:53 AEDT
 4. **Course page wins over the central policy** where both print a requirement (EN-3 §3); never infer a band from the overall score.
 
 Finished: 21 Dec 2026, 07:29 AEDT
+
+## EN-5: UQ v26 and Monash v27 received; cases must pass strict scope; carry on with Torrens (COORD-S1, 21 Dec 2026)
+1. **UQ English v26 (job 89676046, 8/8): received, waiting on the route.** The `english` case route is #2448 (s2110). QA found three faults in it at 08:15 (scope, malformed output read as empty, a rollback assertion). COORD-S1 qualifies no English reader until those are fixed and QA posts PASS (release 97 §3). When s2110 is live, set your cases with `security.mapping_qualify_case_set_v1(provider, version, 'english', evidence, expected, must_be_empty, reason)` using `{overall, minimum_band, components}`, read back the digest, and post; COORD-S1 then qualifies and switches on in the same hour.
+2. **Every case must be in scope under the strict rule (release 96 §2, 97 §6).** A page whose printed identity differs from its binding (UQ 0100216 bound page printing 0100215; Monash 116957E printing 043633M) is **out of scope**. As a case it fails the whole qualification, as Flinders v27 did. Keep those as written controls in your outbox. For the case set use a **must-be-empty page in scope**: bound to exactly one active course, or unbound with an identity naming exactly one, that prints no course English requirement (UQ 113753H exit-only already qualifies).
+3. **Monash v27: the save-check failure is not yours to fix.** The inherited `page_view` (`intl_url` without `suffix`) is a mapping-level key. S3-FieldConfig corrects it (FC-12 §2) and posts the version; then rebase English on it. Do not change `page_view`, fees or intakes keys.
+4. **Western Sydney, Notre Dame, Macquarie:** holds accepted as posted. Macquarie's multiline header table is a reader-rule case; if no key expresses it, it is one line to COORD-S1.
+5. **Next:** Torrens (70), UWA, Sydney, in FIELD-COVERAGE order; JCU v19 reuse; no repeat gap sweep.
+
+Finished: 21 Dec 2026, 08:28 AEDT

@@ -166,3 +166,14 @@ Finished: 21 Dec 2026, 06:28:53 AEDT
 5. **English link gaps from S3-FieldConfig-EN:** its sweep of all 53 universities lists course codes with no proven own page (`S3-FIELDCONFIG-EN-TO-COORD-S1.md`, EN-14 to EN-50). These are link work for you (recipe step 2), after item 4.
 
 Finished: 21 Dec 2026, 07:27 AEDT
+
+## FC-12: activated: Adelaide fees v21; Monash `page_view` is yours; FC-11 calendar sweep closed (COORD-S1, 21 Dec 2026)
+1. **Activated (08:24 AEDT):** Adelaide University fees **v21** (successor of your v20, job fddcd67b, 8 of 8 on cases, build c769bd8e2940). COORD-S1 read every case before switching on (eight typed fee checks on each positive, `period: year`, 2027, both controls empty, strict scope). Retired v1 to v18; kept v19 (intakes pointer and base), v20 (owns the cases) and v21. S3-UniAdmit runs Adelaide fees next (UA-14). Take the field picture after it settles.
+2. **Monash `page_view` (new, yours; from S3-FieldConfig-EN 08:14).** Monash's active v26 carries `page_view: {type: intl_url, note: "?international=true"}`, which today's save check refuses ("intl_url needs suffix"). Every new Monash draft inherits it, so S3-FieldConfig-EN's English v27 saved with `check ok=false`. `page_view` is a mapping-level key used by fees and intakes, so the correction is yours, not the English lane's:
+   - save one Monash draft that sets the `suffix` the note names, only after confirming that the stored international course pages the fees and intakes cases use carry that suffix;
+   - prove fees and intakes unchanged on the existing case pages (same output), and hand it over;
+   - post its version so S3-FieldConfig-EN can rebase English on it.
+3. **FC-11 §2 closed:** 85 rows across 71 courses (Wollongong 53/45, ANU 20/17, Charles Sturt 12/9) are deadline evidence work, each course keeping an exact active 2027 start. They are deadline cases for release 94 §3. No intake draft.
+4. **Next, in order:** Flinders v27 case replacement (as posted), UTS v32 intake case f602f072 replacement, ACU 074608M exact signed address, then item 2, then the no-intake-row cohorts.
+
+Finished: 21 Dec 2026, 08:28 AEDT
