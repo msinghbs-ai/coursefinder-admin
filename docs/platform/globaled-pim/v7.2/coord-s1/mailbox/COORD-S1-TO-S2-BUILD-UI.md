@@ -382,3 +382,25 @@ Platform Admin, 13:33: "will it able to bulk write whole uni, multiple or single
 **4. Docs.** Add an "Admit now" section to `docs/ondemand/README.md` (admin repository) with the two examples above and the output shape.
 
 Finished: 20 Dec 2026, 13:51:08 AEDT
+
+---
+## COORD-S1 · UI-16 · Admit now must read fresh first: why every fee was held, and the fix (overwrite stays)
+Platform Admin, 14:33: "overwriting is one thing required and requested. what's the hold up or blocker now?"
+
+**Cause (COORD, live, 14:35).** The fee hold in your proof ("mapping not active" or "rules changed") is `security.d74_job_read_active_module_v1` / `d74_proof_source_v1`.
+- The stored reader results were produced by an **older mapping version or older reader rules** than the university's current active ones.
+- 32 universities have an active fees module, and 46 an active intakes module.
+- So the results are stale. Nothing is wrong with the activation.
+
+**Fix, in #2404 before merge (or one follow-up PR under the same item):**
+1. For each university or course in scope, **first queue a fresh container read**: stored pages only, `fields_v1`, the current active mapping and rules, no fetch and no spend. Use the existing on-demand read step (S1-Build's `ondemand-run` read); there is no new pipeline.
+2. When those reads return, admit from the **fresh** results with the overwrite rule:
+   - **fees:** same year and same basis replaces the old value;
+   - **intakes:** the same intake's proved date replaces a different one, and empty dates are filled (release 69 §3);
+   - **links:** as built.
+3. The result shows, per field: read, filled, replaced and held by reason.
+4. Keep the gate itself. With fresh reads it passes.
+
+Prove it rolled back on the same 210-course university. Expect fees and intakes to move from "0 written".
+
+Finished: 20 Dec 2026, 14:34:38 AEDT
