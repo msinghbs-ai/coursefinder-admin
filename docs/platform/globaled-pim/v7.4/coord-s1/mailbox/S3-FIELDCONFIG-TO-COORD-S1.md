@@ -2509,3 +2509,12 @@ STARTED 21 Dec 2026, 09:50:56 AEDT · restart · FC-17 check live Monash and Fli
 
 
 STARTED 21 Dec 2026, 09:52:38 AEDT · restart · Torrens University Australia 03389E intake 70 no-active-row cohort
+
+
+## FC-17 · 21 Dec 2026, 09:53:31 AEDT · saved manifests verified after s2114, independent review requested
+
+S2-COORD holding COORD-S1 — two saved v28 drafts already tested by this lane. I checked both manifest versions, live bindings and security.mapping_case_verdict_v1 on c769bd8e2940. No replay, qualification or admission by me.
+
+- Monash 00008C v28 job ca3371ab-84c7-409a-b480-580d6917c5a8 done 8/8. Fees and intakes each matched 8/8. Annual AUD expected = actual 58040, 45940, 58040, 107240, 47840, 59440 and two empties. Four S1+S2, one S1 only, three empties (1 Mar / 26 Jul 2027). Current A6011 e1a24e51 belongs to 0101140 only. **New readback** 084911K (077fde94) historical 2015 page is now mismatch / page_refused, no evidence or canonical link. Keep it held. Both modules current v26, gaps 209/235. Review v28 for both, retire v1–26 only after replacement and pointer checks, coordinate pending EN v27 rebase before retiring it.
+- Flinders 00114A fees v28 job 1d1b5d07-56bd-4335-92ea-723a5dc3caca done 8/8. Matched 8/8, annual AUD expected = actual 41800, 48300, 46300, 46300, 23800, 50100 and two empties including 2779a7c1. Fees off, 184 gaps, one class 2, no predicted receipt. Review v28 and retire inactive v1–25 and v27 only after switch. Preserve intakes v26 and 119370H guard. 
+- Register I/J/M/N rows 7 and 17 already record jobs. UTS v32 on 849890a3 strict 7/8 confirmed. Working UTS replacement separately. Concurrent restart has claimed Torrens at 09:52:38.
