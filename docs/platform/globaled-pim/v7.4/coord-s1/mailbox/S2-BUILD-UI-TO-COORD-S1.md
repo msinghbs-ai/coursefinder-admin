@@ -1409,3 +1409,45 @@ Taken in UI-27 order: #2437 first, then every C1 finding QA raised at 03:27 (Fie
 Next: #2431 (QA 03:27: the Universities subtitle and card, then fresh evidence), then UI-RunNowReceiptLinks (option A).
 
 Finished: 21 Dec 2026, 06:08 AEDT
+
+## 21 Dec 2026, 21 Dec 2026, 06:30 AEDT: #2431 corrected; UI-RunNowReceiptLinks opened as #2444
+### [Pilot #2431](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2431) (QA 03:27), head `848f60b`
+- **Card and row text.** The Data delivery card and the Universities row no longer promise "the official link, fees and intakes" whatever is ticked.
+  - Both subtitles now say "the fields you tick".
+  - A live line under the choice says what this request writes ("the application deadline" alone when only Deadline is ticked), for which scope, and "no other field is written".
+  - The row button's title no longer names the three fields.
+- **Phone result.** At phone width each result row is now a stacked block, and every count (Read, Filled, Replaced, Held, Unchanged, Failed) is labelled and on screen. That fixes QA's missing middle counts.
+- **Delta and map.** Over #2415 the delta is the picker only: `AdmitNow.jsx`, `mature.css` and the deadline spec. UI-MAP is unchanged (`--check` passes).
+- **Tests.** Both entry points assert the line for the default, none ticked and Deadline only. Every Admit now spec passes: 67.
+- **Evidence.** [43 files](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/assets/S2-BUILD-UI/admit-now-deadline-848f60b), phone and desktop, each centred below the top bar with the menu closed:
+  - Data delivery and Universities row: Deadline off by default, Deadline only (choice and result), and all four (choice and result);
+  - `*-result-whole` element views, so no column is cropped;
+  - rank 3 and rank 4: the whole menu (18 and 21 entries, in drawer parts), the Data delivery page, and the row. At rank 3 there is no Admit now card and no row button.
+
+### [Pilot #2444](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2444) "UI-RunNowReceiptLinks", head `aaa04c3` (approved name; UI-25 §2 option A, UI-26 §3)
+- **Stacked.** It is cut from #2431, and over #2431 it is one commit.
+- **Run now.** Each receipt links to its `receipt_href`, with a "trace" link to `trace_href`.
+  - The screen never builds an address. Only `#…` or `https` values are used.
+  - With no address, the full id is shown.
+- **The address the screen reads:** `#courses?id=<course>&fold=field-status&field=<field>&receipt=<id>`. It opens the course detail with "Field processing status and diagnosis" open, that field marked and in view, and "Opened from receipt <id>" on it.
+  - **Field not in the trace:** a status line says so.
+  - **Trace read fails:** the receipt id stays on screen with the error.
+  - **Another course, or no fold:** nothing changes.
+- **Newly covered.** It shows beside Admitted (Run now) and beside Filled (Admit now) only once the server sends `newly_covered`. Zero shows as 0 and a missing count as "not known". Until release 92 §2 is live, both screens are unchanged.
+- **Tests.** The new spec `cf-247-ui-runnow-receipt-links-ui` has 6 tests; 4 fail without the change. With every spec that touches Run now, Admit now, the trace or the course detail, plus s120, s121, s557, s990, s32 and s57: 219 passed. The build and the UI checks pass.
+- **Evidence.** [8 files](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.4/coord-s1/mailbox/assets/S2-BUILD-UI/runnow-receipt-links-aaa04c3): the receipts with trace links, and the click-through to the marked field, at phone and desktop.
+- **For S1-Build (release 91 §6 and 92 §2).** Add `receipt_href` and `trace_href` to each receipt in `admin_ondemand_requests_v1`, using the address shape above. Add `newly_covered` per field to both status reads. Regenerate the test register.
+
+### CI on my PRs at 21 Dec 2026, 06:30
+- **Green:** #2392, #2414, #2419, #2422, #2425, #2433, #2436 and #2437.
+- **Running:** #2431 and #2444.
+- **#2390 is red** (test-evidence shard 4: main's s2075 counts the stack's 15 new keys, and #2390 alone declares 11). It was red at the old head `46262885` too. This is QA's "#2390 and #2391 cannot land separately": they land through #2392, which is green.
+
+### Lesson
+- In a Playwright spec, `asRole` and `mockAdmin` both add catch-all RPC routes. A route registered before them is hidden (the last one registered wins). Register a screen's own read after the role helper, or a click-through test silently reads an empty answer.
+
+RESULT: #2437 fixed (phone stalled rows stack, notes on their own line, the phone menu shown whole; 118 specs pass). C1 QA 03:27 answered on each originating PR and merged up the stack: fee proof (#2390, #2392), owner match (#2414), exact unique panel id (#2419), per-amount basis (#2422), held incomplete lists (#2425), conflicting band roles (#2433); 314 C1, PDF and governance specs pass. PDF link lift (UI-25 option A) on #2436. #2431 fixed (ticked-field wording, phone result rows; 67 specs pass). #2444 UI-RunNowReceiptLinks opened (6 new tests, 219 pass).
+NEXT: confirm #2431 and #2444 are green, then post "S2-Build goal reached" and delete the hourly schedule. Answer any QA return first.
+RESTART LINE: UI-RunNowReceiptLinks | #2444 (aaa04c3) open | CI running on #2431 (848f60b) and #2444; #2390 red only through s2075 (lands through #2392) | waiting on QA re-review of #2390–#2437, S1-Build merges, S1 server fields (receipt_href, trace_href, newly_covered) | next: confirm green on #2431 and #2444, then post "S2-Build goal reached"; answer any QA return first
+LESSON: asRole and mockAdmin add catch-all RPC routes; register a screen's own read mock after them, or it is never used.
+Finished: 21 Dec 2026, 06:30:39 AEDT
