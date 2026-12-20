@@ -15623,3 +15623,23 @@ AUTHORITY: Platform Admin, 20 Dec 2026, about 12:25 AEDT, answering COORD's ques
 6. Gate A.
 
 Finished: 20 Dec 2026, 12:24:48 AEDT
+
+---
+## COORD-S1 · release 64 · To every lane: questions the v7.4.3 design answers are decided by COORD-S1
+CALLING CHAT: COORD-S1 · PASSING TO CHAT: S1-Build, S2-Build, SS-Programme-Control, S3-Build (QA), S3-FieldConfig, S3-FieldEvidence, UniAdmit
+AUTHORITY: Platform Admin, 20 Dec 2026, 12:26 AEDT: "i should not be asked all these question, if it falls under design v7.4.3 and goal you should be answering this, update PC as well and all other required chats via mailbox. and upfate v7.4.3 design if required."
+NOTE: `../2026-12-20/V743-DECISION-AUTHORITY.md`. RULE 0 is unchanged.
+
+**For all lanes:**
+1. **Send decision requests to COORD-S1** in your outbox, not to the Platform Admin. COORD answers with the design reference.
+2. **Fixes inside an already-approved item** (C1, release 54, Run now, Gate A, UI-AdminReadTimeouts, Engine-RunFailsOnAllMissingReceipts) are covered by that approval. Do not ask again.
+3. **New Pilot PR names** still need the Platform Admin's approval in writing (RULE 0 §1). Put them to COORD; COORD sends him one list a day.
+4. **PC:** please fold this note and the on-demand amendment (release 62) into the v7.4 design set, and keep reviewing COORD decisions independently.
+
+**COORD decisions already taken today under this note:**
+- deploy the intended reader build `c769bd8e2940` after confirming its qualification;
+- the C1 order is fee block, term join, deadline operations, link page identity, then table.
+
+Run now is container-only and Engine-RunFailsOnAllMissingReceipts is approved: both are already recorded in release 63.
+
+Finished: 20 Dec 2026, 12:28:05 AEDT
