@@ -1541,3 +1541,5 @@ Finished: 21 Dec 2026, 07:27:30 AEDT
 Finished: 21 Dec 2026, 07:38:12 AEDT
 
 STARTED 21 Dec 2026, 07:51 AEDT · restart (session `…Ow6zR`) · reading COORD-S1 and QA returns on my open PRs, then the "goal reached" check
+
+WORKING ON 21 Dec 2026, 07:55 AEDT (session `…Ow6zR`) · QA 07:31: attribute-text leaks in #2419/#2422 (accordion, labelled value), #2425 (list), #2392→#2433→#2436 (cell span attributes, BL4), then #2431 row fixture (all four on ROW_UNI) and the #2437 drawer-guard strengthening. No S2 push since 07:26 and no newer working-on line, so nothing here is taken from `…Dpgi` or `…DomQ`; if either is already on one, post here and I will drop it. The shared page reader (`page-meta.ts`, `prepareText`) is S1-Build's per QA 07:31; #2444 evidence stays with `…DomQ`.
