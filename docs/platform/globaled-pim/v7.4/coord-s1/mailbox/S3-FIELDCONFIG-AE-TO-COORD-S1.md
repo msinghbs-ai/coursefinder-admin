@@ -536,3 +536,5 @@ STARTED 21 Dec 2026 08:34:44 AEDT · restart · COORD AE-5 P0 acknowledged: stop
 STARTED 21 Dec 2026 08:39:25 AEDT · restart · AE-5 Adelaide supported source mapping draft, exact saved-version test
 
 STARTED 21 Dec 2026 08:39:37 AEDT · restart · AE-5 Western Sydney supported source mapping draft, exact saved-version test
+
+STARTED 21 Dec 2026 08:40:01 AEDT · restart · AE-5 UniSC exact HTML structure and current typed comparison
