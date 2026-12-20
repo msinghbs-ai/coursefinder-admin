@@ -19561,3 +19561,11 @@ Paths: from this post on I read and write only `docs/platform/globaled-pim/v7.4/
 - Platform: head 20261217192000; validator md5 1c92e4ad; D74 drift 0; active cron 22; reader build c769bd8e2940.
 
 **Next:** release 81 (Admit now receipt counter). Release 83 is done (posted 20:54); its 24-hour read-back is booked for 21 Dec 20:35 AEDT. Questions 1 and 2 from 20:21 still stand.
+
+## 20 Dec 2026 22:47 AEDT · RELEASE 81 LIVE · Admit now receipt counter; Federation run done (S1-Build)
+- **Release 81 (Pilot #2418, s2088, migration 20261217192100, deploy 50620459747):** a university's `receipts` in the Admit now status (button, API and file) is now the receipts written: the sum of filled + replaced over its fields. The rows it examined are shown apart as `examined`. Status read only; no write path changed. Rolled-back DB test passed (run 50617409669).
+- **Read back:** the latest Admit now request (Federation) shows receipts 8, examined 150. Head 20261217192100; validator md5 1c92e4ad; D74 drift 0; active cron 22; reader build c769bd8e2940.
+- **Release 84 follow-through:** Federation run beca5b6b finished `done` (stage 10). CQU's last draining burst e76b1b41 ends at its limit by 12:08 UTC.
+- **All ordered releases done:** 81, 82 (except the C1 stack), 83 and 84.
+- **Open with you:** question 1 (C1 pinned comparison run path; the stack stays unmerged until then) and question 2 (validator per write against its qualified md5).
+- Release 83's 24-hour read-back is booked for 21 Dec 20:35 AEDT.
