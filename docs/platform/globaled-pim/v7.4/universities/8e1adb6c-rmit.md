@@ -287,3 +287,30 @@ Twelve TARGET_YEAR_UNPROVED checks on ten courses. The 2027 fee year alone canno
 | 104848J | 1 | none | d4ef1ed6 |
 
 The other four checks were already filled. Verified 19 July on 077514D, 110987C and 110797J, and 18 September 2026 deadline for 093570G.
+
+## Hourly restart checkpoint · 21 Dec 2026, 15:55 AEDT
+
+STARTED 21 Dec 2026, 15:55 AEDT · hourly restart · RMIT University (RMIT)
+
+HANDED-ON · S3-FIELDCONFIG-2 · RMIT University (RMIT) · 21 Dec 2026, 15:55 AEDT · claim remains open. Latest direct § Live has no course_page_bind_copy_v1 entry and the function is absent in production. #2460 remains under QA and S1-Build claimed the corrected head at 15:51. Western Sydney's 52 proved evidence pairs remain untouched and were not replayed. RMIT exact name resolves to 8e1adb6c-e069-43db-9584-bd054255e702, read.skip_filled is off. §4 held checks 31 → 31 and §4c is unchanged. No new receipt, first fill, partial improvement or consumer change. Last stage-8 read remains 5 stored pages. Credits this restart 0, claim total 2.
+
+BP366 progressed to an exact signed row proof. Original PDF aa83815e, page_text/pdf job 60b4a0b2. PDF page 4 at x=251.7 carries BP366, Bachelor of Digital Design, 288, 3.00, 96, AUD 48,000 annual and AUD 500 per credit. svc_fee_schedule_preview binds 120992A by CRICOS with action insert, 1/1 bound, zero conflicts. The scoped registration stays held and security.fee_schedule_source_register_v1 would reject held state, so there was no activation or admission. The direct ENGINE line now carries the complete proof for #2390.
+
+Next: check § Live first. If #2460 is LIVE, execute the preserved Western Sydney 52-copy bind/read/governed-admit route once and verify §4b, quotes and both consumers. Otherwise continue RMIT without replay, with #2390 BP366 extraction and release 108 B6 vocational calendar scope as the first two executable dependencies.
+
+### BP366 signed PDF row
+
+| Check | Result |
+|---|---|
+| Exact provider | RMIT University (RMIT), 8e1adb6c-e069-43db-9584-bd054255e702 |
+| Registration | 00122a_2027_2b4879626b35, held |
+| Evidence | aa83815e-3ce5-4a18-916f-bc417d9e2d7b |
+| Signed job | 60b4a0b2-2ead-4eb6-acc5-cb3941d46044 |
+| PDF row | page 4, x=251.7 |
+| Identity | BP366, Bachelor of Digital Design, CRICOS 120992A via fee_schedule_bind_v1 |
+| Printed fee | 2027 international onshore indicative annual tuition AUD 48,000 |
+| Separate column | AUD 500.00 per credit point |
+| Preview | insert, 1 row, 1 bound, CRICOS binding, zero identity conflicts |
+| Admission | none, registration and parser route remain held |
+
+No value or outcome was set by hand. The existing PDF parser refusal is retained.
