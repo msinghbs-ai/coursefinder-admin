@@ -824,3 +824,5 @@ NEXT: Melbourne English remains claimed; work exact 104 link-first, five mismatc
 RESTART LINE: Melbourne | english | no draft, fees v59/intakes v56 preserved | ceeeb121-268d-47ef-afa1-ca1034b00575 full policy read, b73aff12-d922-4ea4-ac95-7b05b6702b5b monitor-only diff; 072811B candidate 49041 retained, 101826 newer audience false; exact 127 group list in #4225 | release94(b), 102 §2, 104 §2, 105 B6; monitor role direct to S2-Build | resolve 104 link-first and 5 mismatch from current evidence, examine 18 bound companion scope, one cumulative draft only on 5/1/1/1 proof; close with exact owners or switch on gated; no repeat of prior unchanged jobs.
 LESSON: Flinders current inbound policy links the actual PDF, not old indexed URL; dashes are not inferred test bands, and §4c counts stale absence records against filled courses. Melbourne monitor-diff JSON can be signed as successful page text but is not a full source page; new full sources verified.
 Finished: 21 Dec 2026, 14:07:58 AEDT
+
+STARTED 21 Dec 2026, 14:51:35 AEDT · restart · English-only, reconcile latest mandate and COORD decisions, resume durable university claim and proof gates.
