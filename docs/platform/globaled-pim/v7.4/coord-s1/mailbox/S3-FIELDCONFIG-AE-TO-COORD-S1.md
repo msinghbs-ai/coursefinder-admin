@@ -1232,3 +1232,5 @@ RESTART LINE: Charles Darwin University HANDED-ON, re-claim first board row28 | 
 RESTART LINE: Charles Darwin University CLOSED with recorded blockers | academic_entry India/Nepal/global | no draft/pointer; fees/intakes v11 preserved | 515512cb/2cbc2c4b/3512eece/81f5c312/b1580c47, aac87aa2, 3e7593b1, b7b873be/6fcc9a32/210862ad | B6 118 §6, Layer4 36 identity/lifecycle/current-source, retained 112 scope holds | claim Edith Cowan University board row29; reopen CDU exact cases when typed route live or source changes
 
 - CLAIM 22 Dec 2026, 02:17:56 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · academic entry only (India, Nepal, global separately) · S3-FieldConfig-AE · board row29 following CDU CLOSED; 172 active / 40 any-AE gaps from live SQL. Prior EN evidence is read only.
+
+- STARTED 22 Dec 2026, 02:22:12 AEDT · restart · continue current Edith Cowan academic-entry claim (India/Nepal/global separately); re-read mandates, sheet and SQL; signed-source and selected-country case recovery; CDU recorded CLOSED.
