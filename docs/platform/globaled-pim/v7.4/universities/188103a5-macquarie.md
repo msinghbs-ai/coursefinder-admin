@@ -149,4 +149,81 @@ Macquarie provider **188103a5-1aba-4f99-bd3e-0416659086d3**, request **7ca78733-
 | 099616E | 169dc3c0-781e-4ac4-ae90-cb6e523db45c | none | 2026 handbook candidate, no current signed same-address copy. Current 2027 guide 1eedb952 has no exact code; current double-degree page eb3d3cb0 requires combination-specific criteria, builder 43d7a75c domestic listing only; refind no_proven_page. | Link owner/Layer 4 exact current international registration; then B6 |
 | 099617D | 477aaa05-92c9-44a7-89ca-ad6507eeeb47 | none | 2026 handbook candidate, no current signed same-address copy. Current 2027 guide 1eedb952 has no exact code; current double-degree page eb3d3cb0 requires combination-specific criteria, builder 43d7a75c domestic listing only; refind no_proven_page. | Link owner/Layer 4 exact current international registration; then B6 |
 
-Google sheet readback verified 84 appended rows per university tab (Macquarie 2027 A520:L603 and entry 2027 A708:L791) plus English summary E12:L12 and AU53 H10; existing rows/owner columns kept. No visual QA claim. Reopen changed identity/proof or B6 LIVE. 
+Google sheet readback verified 84 appended rows per university tab (Macquarie 2027 A520:L603 and entry 2027 A708:L791) plus English summary E12:L12 and AU53 H10; existing rows/owner columns kept. No visual QA claim. Reopen changed identity/proof or B6 LIVE.
+
+
+
+## 21 Dec 2026, 19:38:54 AEDT · S3-FieldConfig-AE · PROGRESS (claim retained; not CLOSED)
+
+**Live picture:** 306 active, 30 hold any AE (per FIELD-COVERAGE-ALL definition, not country-specific completeness), 276 missing, of which 127 have a course URL and 149 null. Current actual active AE rows 86 (country_id null: all 67/29 courses, domestic 4/4, international 15/4; overlapping courses), inactive 36. India and Nepal course-country-specific active count 0/0 in this query; the earlier historical sheet numbers are not live country course rows. No entry module active; fee/intake v29 untouched. No candidate writer/consumer receipt, activation or gap gain. CLAIM c14afa127; keep Macquarie claim.
+
+### Current source and counterexample
+
+Browser inspected own Bachelor of Arts 2027 International view: CRICOS 001357G, rank 70 versus default domestic 75. Entry tab has interactive country/qualification converter, India AISSC/HSSC/ISC and Nepalese HSEC (from 2018); selecting AISSC and Nepal HSEC did not surface a numeric result. These browser observations are diagnostic only, not signed production evidence. Fresh exact registered own course captures below all returned default **domestic** view, with no printed CRICOS in signed result; signed page_text job 2b7e70c2-beb0-4599-84d0-ec3e2701c3bc 8/8, fields_v1 18a88d5c-70d4-4aae-a053-572b01bbbc4a 8/8, reader build c769bd8e2940, no typed AE proof in D74. Never select domestic rank or transplant constituent single-degree requirements.
+
+| CRICOS / role | exact address | evidence | SHA-256 |
+|---|---|---|---|
+| 0100918 | https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-science-and-bachelor-of-engineering-honours/ | 9b649923-06a8-46e0-b073-614e789a8c17 | f2cf75c0aaa37d2bbee3a7e189a76705b0fb848761a7e7b00864b0de41bd4f3d |
+| Central policy | https://www.mq.edu.au/study/admissions-and-entry/apply/international/international-academic-requirements | b7b61730-b8cb-4a50-8014-517a9fe02b2b | 972759fa6d25f317161cfb5f6ce50e9e224b2754153bfe4928202949a8b1ba3d |
+| 027373D | https://www.mq.edu.au/study/find-a-course/courses/master-of-clinical-audiology | 94e2592a-dbf9-46d9-a79c-7f9f28d984f0 | 742ba6700e9d394b7225b4a7ecda33267ad39d710f9fdd430299c5d7444f3057 |
+| 0100919 | https://www.mq.edu.au/study/find-a-course/courses/master-of-applied-economics-and-master-of-management/ | d27c3c0e-df7a-40f8-8ed6-4bcb7b3a6c69 | dd8d66b67087b98a16f023904b928ce3422037b1f567714af7da0521b696ebd3 |
+| 0100922 | https://www.mq.edu.au/study/find-a-course/courses/master-of-commerce-and-master-of-management/ | d754747c-f6ea-4580-866a-988ff02b97d2 | 8f18ad5ca002d157ef8f692cd82d813da7bde9926ba698c17540692dbb186b7f |
+| 001357G | https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-arts | 49d2d519-cce7-485b-9108-5d6ff890bb94 | d63ca636f40020e780008f818559725c1865f3a045ce95a95838c47759d9c16f |
+| 001365G | https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-science | 42bc1756-8d60-41a8-8e95-f02a25c00b6b | 463b8681d193084c7e5350c13f16d8462849f0708af508de3f283997dbd1ba2c |
+| 001362K | https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-economics | d0834385-4920-471e-a04d-d1ec8f7579c8 | 5d658ae3c3b6b901edc8857ac87951085d7cb61ebf16f9ef11c70789085efb5c |
+
+The central policy b7b61730 links three original PDF files current on 21 Dec, last updated 15 July 2026, distinguishes UG selection-rank conversion, PG indicative WAM and pathways. The exact linked PDFs original_file captured and re-used current signed matching hashes under pdf_tables (submit 998aa015-0d5b-48df-b2f4-5e1d01c178fc, 3 reused, no new read). The actual PDF bytes and coordinates, not the browser converter or HTML rendering, are evidence:
+
+| PDF evidence | SHA-256 | signed job | read pages |
+|---|---|---|---|
+| e3b4912f-1735-4b06-a7df-ec38418405b1 | 76cec4a8663a4f89e842fb1ad6f6f69a945732840a416c24b4754de0a0d09f42 | b42ac9ba-007b-45a7-9450-6863b191a40f | 4/4 |
+| 2e6e64b4-123c-4e4b-8127-32dd5a8e0f8e | 9282c8abca9b539eb2e7fb63b80e36d0fd0afc67e87efc807cef86518e94a731 | 9847cb0c-76f4-463c-9df0-41c2b595fedf | 2/2 |
+| 3aa54094-9b2e-4005-860a-b98dae591652 | 97b0743db5487f5d8112c8bedfc6ee18aa93b1109ea0c1e260e1cc4c90398c3c | dadc5e17-2e70-42c8-aea0-d75508eea458 | 1/1 |
+
+UG p1 is a **34 named course-row** table (not a generic provider minimum); India column x≈1001, Nepal x≈1268, global GCE x≈483, IB x≈504, Australian HSC/equiv x≈526, each aligned with same printed title row y; 30 unique gap-title diagnostic leads, 2 duplicate-title registrations conflict (054336G,118457J), 3 existing AE courses are unchanged. Here are literal row diagnostics, not admitted values (range notation and dash preserved; no scalar inferred, no unchecked course join). July 2026 document is today linked, but does not print target 2027, and must be checked against the exact international own registration before acceptance. All 306 titles checked, expanded 'B' to 'Bachelor of' for diagnostic uniqueness only.
+
+| printed UG row | active course codes (diagnostic) | India range | Nepal HSEC CGPA | GCE / IB separate global systems | HSC/equiv | row y | outcome |
+|---|---|---|---|---|---|---|---|
+| B Arts | 001357G | 65–69 | 3.0 | 7 / 24 | 70 | 645.7 | held title lead |
+| B History | 118456K | 65–69 | 3.2 | 8 / 25 | 75 | 632.9 | held title lead |
+| B International Studies | 054336G, 118457J | 65–69 | 3.2 | 8 / 25 | 75 | 620.1 | duplicate identity; unassigned |
+| B Social Sciences | 115580H | 65–69 | 3.2 | 8 / 25 | 75 | 607.4 | held title lead |
+| B Urban and Regional Planning | 120529B | 65–69 | 3.2 | 8 / 25 | 75 | 594.6 | already any AE; preserve |
+| B Actuarial Studies | 067838M | 90–100 | – | 14 / 36 | 95 | 569.1 | held title lead |
+| B Applied Finance | 027342M | 75–79 | 4.0 | 10 / 30 | 85 | 556.4 | held title lead |
+| B Business | 111851M | 65–69 | 3.2 | 8 / 25 | 75 | 543.6 | held title lead |
+| B Business Analytics | 079306G | 70–74 | 3.6 | 9 / 28 | 80 | 530.9 | held title lead |
+| B Commerce | 048246D | 70–74 | 3.6 | 9 / 28 | 80 | 518.1 | held title lead |
+| B Economics | 001362K | 70–74 | 3.6 | 9 / 28 | 80 | 505.3 | held title lead |
+| B Marketing and Media | 074754A | 75–79 | 4.0 | 10 / 30 | 85 | 492.6 | held title lead |
+| B Professional Accounting | 099149E | 70–74 | 3.6 | 9 / 28 | 80 | 479.8 | held title lead |
+| B Education (Early Childhood) | 116113E | 65–69 | 3.0 | 7 / 24 | 70 | 454.3 | held title lead |
+| B Education (Early Childhood and Primary) | 116114D | 65–69 | 3.0 | 7 / 24 | 70 | 441.6 | already any AE; preserve |
+| B Education (Primary) | 116111G | 65–69 | 3.0 | 7 / 24 | 70 | 428.8 | held title lead |
+| B Education (Secondary) | 116112F | 65–69 | 3.0 | 7 / 24 | 70 | 416 | held title lead |
+| B Engineering (Honours) | 087876F | 70–74 | 3.6 | 9 / 28 | 80 | 390.5 | held title lead |
+| B Cyber Security | 099143M | 65–69 | 3.2 | 8 / 25 | 75 | 365 | held title lead |
+| B Game Design and Development | 099144K | 65–69 | 3.2 | 8 / 25 | 75 | 352.3 | held title lead |
+| B Information Technology | 047327M | 65–69 | 3.2 | 8 / 25 | 75 | 339.5 | held title lead |
+| B Speech and Hearing Sciences | 099151M | 70–74 | 3.6 | 9 / 28 | 80 | 314 | held title lead |
+| B Laws | 080288E | 80–89 | – | 13 / 32 | 90 | 288.5 | held title lead |
+| B Media and Communications | 099147G | 65–69 | 3.2 | 8 / 25 | 75 | 263 | held title lead |
+| B Chiropractic Science | 028866G | 70–74 | 3.6 | 9 / 28 | 80 | 237.5 | held title lead |
+| B Clinical Science | 087679M | 80–89 | – | 13 / 32 | 90 | 224.7 | held title lead |
+| B Exercise and Sports Science | 108721C | 70–74 | 3.6 | 9 / 28 | 80 | 212 | held title lead |
+| B Health Sciences | 117556C | 70–74 | 3.6 | 9 / 28 | 80 | 199.2 | held title lead |
+| B Medical Sciences | 020161F | 75–79 | 4.0 | 10 / 30 | 85 | 186.4 | held title lead |
+| B Psychology | 099150A | 70–74 | 3.6 | 9 / 28 | 80 | 160.9 | held title lead |
+| B Environment and Conservation | 120161G | 65–69 | 3.2 | 8 / 25 | 75 | 135.4 | already any AE; preserve |
+| B Science | 001365G | 65–69 | 3.2 | 8 / 25 | 75 | 122.7 | held title lead |
+| B Criminology | 115579A | 65–69 | 3.2 | 8 / 25 | 75 | 97.1 | held title lead |
+| B Security Studies | 083744F | 65–69 | 3.2 | 8 / 25 | 75 | 84.4 | held title lead |
+
+India p2: AISSC CBSE best four externally examined academic subjects; state HSSC average all subjects; ISC English plus best three academic electives. Nepal p2: HSEC from 2018 CGPA all Grade 12 subjects; '-' no score, never zero. PG p1 indicative WAM 50/55/60/65: India Group A percentage 50/53/57/60; Group B 10-point 5.0/5.3/5.7/6.0; Nepal Group A GPA 2.5/2.7/2.8/3.0, Group B 2.0/2.2/2.5/2.7. These require exact printed course WAM and institution/scale, not provider-minimum propagation. PG 027373D default domestic WAM65/related field; 0100919 and 0100922 default domestic two-component AQF7 requirements with alternatives; 0100918 is a double degree and no single-degree row can establish it. Pathways PDF distinct from bachelor/PG (foundation, diploma, intensive; exact programme and level selectors only). No inference from these documents to unproved double degree, HDR, exchange, pathway, or title collision.
+
+**Proposed extraction and acceptance design (not a saved mapping):** native route must sign international view, exact source id/hash and current own CRICOS or permitted unique title plus 2027 current applicability; parse PDF header x-interval and row y by printed title; preserve range text/basis and score scale per qualification, distinguish India AISSC/HSSC/ISC alternatives, Nepal HSEC 2018+, GCE/IB country-free. Require course-specific mandatory prerequisites, qualification group, exact selected audience, no cross-row/cross-column title collisions, dash=no candidate, no default domestic or old handbook. PG join signed explicit course WAM plus grading group; combined degree requires both constituent course-specific conditions, no extrapolation; separately scoped pathway. Current B6 entry_tables_v1 / typed output qualification writer not LIVE (S1-Build 19:17 still release 111 §4 /112), so no runnable AE mapping or qualified 5+/negative/conflict/unchanged test claimed. Use current PDF and exact international identity for 5 positive, 1 negative (dash, e.g. Actuarial Nepal), 1 conflict (054336G/118457J), 1 unchanged retained course after B6; not a test pass today.
+
+**Stage §4f:** UniScout gate null/type none, AE probe false; eight direct_first and three original_file captures 11/11 stored, 11 paid child credits, two parents closed f6a5457a and 8b235638 (parent aggregate 0, plan balance down 8 then 3), no AI. Native diagnostic reads 16/16 + 3 signed hash-matched PDF results; no safe activation. Google sheet Macquarie entry 2027 A792:L899: 108 separate India/Nepal/Global rows (36 exact keys: 32 UG title leads, 4 sampled combined/PG), 1296/1296 cells readback and three summary cells J6/G6/G10 verified; value/status fields left unchanged, diagnostics only. This is progress, not coverage closure. Remaining 240 gaps beyond these 36 exact diagnostic keys still need case-level source/identity/refind checks, plus all held cases need B6 and current proof.
+
+**Next:** same claim; prioritise 149 missing URL exact identity/refind preview, 127 URL stored evidence by layout and current 2027 international capture; validate uniqueness/current title cohort, classify combined award and pathway/PG country grouping, then close all 276 with qualified reader or exact recorded gap. Continue via declared-view capture route when LIVE; don't change shared module.
+
