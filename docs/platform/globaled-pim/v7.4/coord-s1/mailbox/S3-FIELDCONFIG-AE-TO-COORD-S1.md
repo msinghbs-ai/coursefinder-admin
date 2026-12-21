@@ -818,3 +818,5 @@ BLOCKER · Swinburne University of Technology · academic_entry · 16 of 204 · 
 BLOCKER · Swinburne University of Technology · academic_entry · 1 of 204 · source · 081128B/fe1d50c3 (technical report) · UniScout/COORD · exact own course page, not research artifact
 BLOCKER · Swinburne University of Technology · academic_entry · 11 remaining CRICOS-bound no-row (6 first current signed samples; 5 other) · source · 990d3ef7/e372fa3f/11dd70e9 · FieldConfig/COORD · own international year/qualification and companion scope; IN examples not course cutoffs, NP absent on reviewed central, global exact alternatives must be typed; never merge scales
 CLOSED 21 Dec 2026, 12:13:02 AEDT · Swinburne University of Technology · academic_entry IN/NP/global · gain 0 · blockers 5 (AE-10 blocked disposition; not delivery complete)
+
+CLAIM 21 Dec 2026, 12:13:46 AEDT · University of Technology Sydney (UTS) · 9d22a19e-c3f7-4012-b738-17bc0b481e7f · academic_entry IN/NP/global · S3-FieldConfig-AE
