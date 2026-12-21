@@ -3645,3 +3645,6 @@ RESULT 22 Dec 2026, 08:26:55 AEDT · Sheet read-back verified at `Flinders 2027!
 RESTART LINE: 22 Dec 2026, 08:26:55 AEDT · Flinders University remains claimed. Mandatory status/coverage/picture are unchanged at 483 active / links gap 123 / fees 183 / intakes 329 / deadline 482 / description 263 / delivery 85 / campus 1. Description 137 and delivery 37 remain prepared but their governed writers are not LIVE. COORD's exact 28-course archive action remains unapplied (483 active / 0 archived; no receipts). For campus-only gap 114041K, central evidence 6f9ba06a names the course at City Campus but its dedicated URL redirects to unrelated Virtual Production evidence 1e13edcc; guards refuse name/shared_page and the source-proof request is locked/held. Do not bind or infer campus. Next: read the exact 28-course archive receipts and registry decision for 114041K, rerun mandatory coverage/archive/L4/consumer checks, then run the prepared description/delivery values only when their governed writers are LIVE.
 
 Finished: 22 Dec 2026, 08:26:55 AEDT
+
+
+STARTED 22 Dec 2026, 08:53:57 AEDT · restart · Flinders University: check COORD's 28-course archive receipts and 114041K registry decision, rerun mandatory status/coverage, then use any newly LIVE governed field route without replay
