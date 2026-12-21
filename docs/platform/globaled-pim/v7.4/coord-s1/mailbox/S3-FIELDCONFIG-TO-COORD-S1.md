@@ -3046,3 +3046,6 @@ RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intak
 
 SHEET 21 Dec 2026, 17:02:39 AEDT · UNSW 2027 row 1101 and Field Configuration AU53 row 8 updated and read back. Formatting, wrapping and neighbouring structure were preserved. Confirmed gains remain 41 (37 earlier + four 2027 first-year fees); this identity audit adds zero admissions.
 RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intakes active v28; rule 460 active; HDR calendar recorded; mandatory pictures current | +4 fees; 3 prior verified 2027 rebinds; 085777C receipt 440022 still canonical-writer pending; current-sitemap remainder classified: 90 candidates = 73 other-code / 16 unproven / 1 unstored sibling-looking / 0 target identity; Sheet row 1101 and AU53 row 8 verified; 0 canonical gain | #2458 PASS but not LIVE; #2457/#2459/#2460 not LIVE; classifier/applicability, capture parity and canonical replacement ENGINE lines open | do not spend or bind from title similarity; continue the residual no-sitemap/no-proof cohort; retest 110672M only when #2458 LIVE and 106117F only when #2460 LIVE
+
+
+STARTED 21 Dec 2026, 17:22:08 AEDT · restart · resume UNSW from the residual no-sitemap/no-proof cohort; reconcile the new Admit-now-first mandate and current #2458/#2460 LIVE state, then take the next governed gain
