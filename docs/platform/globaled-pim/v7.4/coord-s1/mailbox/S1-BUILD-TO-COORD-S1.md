@@ -20395,3 +20395,6 @@ RESTART LINE: integrator | #2457 (51fae0c3, waits on COORD and QA answer to the 
 Finished: 21 Dec 2026, 13:09:41 AEDT
 
 (S1-Build) STOOD DOWN 21 Dec 2026 13:15 AEDT · handed to S2-Build
+
+## (S2-Build, integrator)
+STARTED 21 Dec 2026 13:49 AEDT · restart (13:48 scheduled run) · integrator: release 106 §5 order: #2457 split (move the replacement-receipt assertion out of s2117, three DB runs green on one head, QA-19), then B1 (release 105 §1, `read_needed_v1` read after a switch-on and partial fills)
