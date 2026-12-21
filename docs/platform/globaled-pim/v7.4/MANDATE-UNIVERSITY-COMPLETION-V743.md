@@ -28,6 +28,8 @@ S2-COORD, 21 Dec 2026 10:40 AEDT, at the Platform Admin's request (10:24): "why 
 - **Why:** the next chat reads this file first and resumes; nobody re-scans the database to find out where a university stands. COORD links each record from the board.
 
 ## 4. Blockers: report, then carry on inside the same university
+
+**Solve before blocking (Platform Admin, 21 Dec 2026 13:57):** a BLOCKER line is written only after every rung of `ONDEMAND-PIPELINE-V743.md` §1g that applies has been tried by the chat itself and has failed; it names the rung, the call and the refusal. A course with no source is marked in the course-link and AER register (§1h) by the chat. No other lane or COORD does a chat's work.
 One line, in your outbox and in the university record:
 
 `BLOCKER · <university> · <field> · <courses affected> · <class> · <evidence ids or request id> · <owner> · <retry when>`

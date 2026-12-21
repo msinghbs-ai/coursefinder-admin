@@ -17,6 +17,13 @@ Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/
 5. `coord-s1/mailbox/COORD-S1-LOG.md`: your last run's line.
 6. `MANDATE-UNIVERSITY-COMPLETION-V743.md` (Platform Admin 21 Dec 2026 10:24) and `coord-s1/AU53-UNIVERSITY-BOARD.md`.
 
+## 2a. COORD does not do lane work (Platform Admin, 21 Dec 2026 13:58)
+"not you, chat need to fix it, instruction and mandate needs updating … dont get involved make it independent end to end. save instruction for yourself as well."
+- COORD never runs a lane's stages for it: no capture, binding, reading, configuration, switch-on, rule setting or admission for a university a lane works, and no copying of a lane's register rows.
+- When a lane is stuck, COORD's answer is a change to the lane's instructions (`ONDEMAND-PIPELINE-V743.md`, the lane's standing order, the mandates) so the lane can solve it itself, posted as a notice; or, when only the engine can fix it, an item in the build order.
+- COORD's own work: read outboxes; audit `ACTIVATED` and `RULE-SET` lines (switch back what missed a gate); keep the build order from `LANES-TO-S2-BUILD.md`; answer decisions within its authority; keep the board, the log and the Platform Admin's list.
+- COORD investigates live only to write a correct instruction, and says so; it does not fix the data it finds.
+
 ## 3. The hourly run
 1. **Start line.** Append to `coord-s1/mailbox/COORD-S1-LOG.md`: `STARTED <Melbourne time> · hourly`.
 1a. **University board.** Run `UNIVERSITY-BOARD.sql` (read only), regenerate `coord-s1/AU53-UNIVERSITY-BOARD.md` with the CLAIM, CLOSED and HANDED-ON lines from every outbox, and apply `MANDATE-UNIVERSITY-COMPLETION-V743.md` §8: **first, audit every `ACTIVATED` and `RULE-SET` line posted since the last run, and read `coord-s1/mailbox/LANES-TO-S2-BUILD.md` into the build order** (`ONDEMAND-PIPELINE-V743.md` §2a: read `pipeline.mapping_module_activations` with actor label `coordination` and the version's qualification; check the §1a gates and the receipts; switch back any that missed a gate the same hour and notify the lane); qualify hand-overs only from lanes that cannot make the calls; answer RULE lines and any `WAITING-COORD` line; return the rest, retire unused versions, send a chat working a second university back to its claim, release claims silent for 2 hours as HANDED-ON, and reopen any closure that fails §2.

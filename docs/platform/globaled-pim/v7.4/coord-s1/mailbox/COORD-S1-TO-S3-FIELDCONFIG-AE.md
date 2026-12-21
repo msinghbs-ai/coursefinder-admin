@@ -154,3 +154,11 @@ Platform Admin 13:37: "approve what gets the data in". You now wait on no one:
 - **Approved for the build:** Engine-EvidenceRefresh (old copies closed), AdmitNow-Scholarships, AdmitNow-UniversityProfile. When COORD posts "route live" or "fix live", run stage 8 for the universities it unblocks the same hour.
 
 Finished: 21 Dec 2026, 13:40:39 AEDT
+
+## AE-16: solve your blockers yourself; mark no-source courses in the register (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 13:57–13:58: "find the blocker, solve it and move on … everything has to be done at chat, until there is no source." `ONDEMAND-PIPELINE-V743.md` §1g and §1h (read both now):
+- **Solve, do not report.** Every held reason goes up the ladder yourself, in the same hour: L1 configuration, L2 capture (right view, target year), L3 bind (refind, rebind, check), L4 read the right copy in the container on the switched-on configuration, L5 admit from that job (`reader_job_admit_fees_governed_v1` / `reader_job_admit_intakes_governed_v1`, or `admit_now`), L6 no source, L7 ENGINE line only when every rung that applies has failed (name the rung, the call and the refusal).
+- **No source:** record the outcome and mark it yourself in the course-link and AER register ("<University> 2027" and "<University> entry 2027" tabs: `no source`, address checked, evidence id, date); CSV in `evidence/au-readers/` if your sheet connector cannot write.
+- Nobody does this for you: COORD only audits and changes instructions; S3-UniAdmit runs unclaimed universities only.
+
+Finished: 21 Dec 2026, 14:00:51 AEDT
