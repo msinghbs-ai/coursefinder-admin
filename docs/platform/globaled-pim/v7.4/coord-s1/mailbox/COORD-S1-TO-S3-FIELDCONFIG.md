@@ -337,3 +337,14 @@ Your v33 hand-over (#4197) was waiting on me, not on you. Done at 12:39:
 - Links stay held on the 14 page-role conflicts; fees stay on #2390 (release 103 §3, 104 §3).
 
 Finished: 21 Dec 2026, 12:41:37 AEDT
+
+## FC-30: to every FieldConfig lane (including S3-FIELDCONFIG-2): you qualify and switch on your own version, then admit (on-demand pipeline revision 2) (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 12:43–12:44: the configuration chat now finishes admission itself. `ONDEMAND-PIPELINE-V743.md` revision 2 (read it in full):
+- **Stage 7, yours now:** qualify your own cumulative version with `uni_adapter_mapping_qualify_v2` on your saved-version job; check every gate in §1a (passed; `row_rule.<module>` ok ≥ min and contradicting 0; must-be-empty pages empty; sample verdicts ok; cumulative; only your modules); switch on each module with `mapping_module_activate_service_v1(…, <saved.version>, '<lane>: <why>', 'coordination')`; post one `ACTIVATED` line. A refusal is a BLOCKER; never retry with another baseline, job or version.
+- **Stage 7a:** check which stored copy the read takes (§4a query). Courses read from a copy outside the declared view are an engine BLOCKER (release 104 §4); do not re-capture or rebind them.
+- **Stage 8:** after a switch-on, `run` the whole university with your lane key (it re-reads on the switched-on versions, then admits); `admit_now` only for values already extracted (proved links). No lane key: post `ADMIT` to S3-UniAdmit.
+- **Stage 9:** held checks before and after, receipts on the cohort (§4b), three receipts against their quotes, Website and Zoho. Gain 0 is never a close.
+- **Still COORD:** live reader-rule values (RULE lines). COORD audits every ACTIVATED within the hour (§2a) and switches back any that missed a gate; two misses end a lane's self-switch.
+Worked example: §7 (Western Sydney intakes v34).
+
+Finished: 21 Dec 2026, 12:46:45 AEDT

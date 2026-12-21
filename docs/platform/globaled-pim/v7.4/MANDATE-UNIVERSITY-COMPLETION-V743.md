@@ -15,8 +15,8 @@ S2-COORD, 21 Dec 2026 10:40 AEDT, at the Platform Admin's request (10:24): "why 
 1. **Claim.** Before any work, post in your outbox: `CLAIM <Melbourne time> · <university> · <provider id> · <fields of your lane> · <chat name>`. Take the first row on the board (§6) that is unclaimed for your lane and not closed. One university per chat at a time.
 2. **Work every field of your lane at that university** through the on-demand pipeline ([`ONDEMAND-PIPELINE-V743.md`](ONDEMAND-PIPELINE-V743.md): measure, discover, capture, bind, read, configure, submit, Admit now, verify), in the recipe's "Field expectations" section A order *inside the university*: foundation (official links and page bindings) → readers current on the current build → printed but missed → wrong page bound → central documents → single-course exceptions. Never leave a field "for later" without a blocker line (§4).
 3. **Solidify.** Build **one cumulative version** for the university (recipe Step 3 item 7): every switched-on module copied byte for byte, your lane's modules changed, one set of shared keys. Prove every module you changed on the current build: 5 positive, 1 must-be-empty, 1 conflict, 1 unchanged control, each with the expected value in exactly the section B format.
-4. **Submit.** One hand-over for the university (§5 format) with all modules you changed. Then keep working the university's remaining fields while COORD qualifies; do not claim another.
-5. **Admit and measure.** When COORD posts "activated", S3-UniAdmit runs the whole university for every live field. Re-run `FIELD-PICTURE.sql` for the university and record the movement.
+4. **Qualify and switch on.** One cumulative version for the university (§5 format records it). Qualify it and switch on each module whose gates hold, yourself, then check which stored copy the read takes (Platform Admin, 21 Dec 2026 12:44; [`ONDEMAND-PIPELINE-V743.md`](ONDEMAND-PIPELINE-V743.md) stage 7, gates §1a, audit §2a); post `ACTIVATED`. Do not claim another university.
+5. **Admit and measure.** Straight after the switch-on, run the whole university yourself with your lane key (`run`, pipeline stage 8), or ask S3-UniAdmit with an `ADMIT` line if you have no key. Re-run `FIELD-PICTURE.sql` for the university and record the movement.
 6. **Close.** Write the university record (§3), post `CLOSED <Melbourne time> · <university> · <fields> · gain <courses> · blockers <n>` in your outbox. Only then claim the next university.
 7. **The only other exit is HANDED-ON.** If your session is about to end, update the university record with the exact next step (draft version, test job, case ids, what is left), post `HANDED-ON <time> · <university> · next: <one line>`, and release the claim. The next chat of the same lane takes that university first. Never leave a university without one of CLOSED or HANDED-ON.
 
@@ -75,7 +75,7 @@ Posted in your outbox, headed `HAND-OVER · <university> · v<version>`:
 - the cohort it should admit (courses) and the cohort it leaves (with blocker lines);
 - the older versions to retire.
 
-COORD returns a hand-over that is not cumulative, not in this format, or has a failed proof check. COORD qualifies and switches on a correct one **within the hour** and posts "activated" to the lane and to S3-UniAdmit.
+The hand-over is the lane's own record of what it switched on. COORD audits every `ACTIVATED` line **within the hour** (pipeline §2a) and switches back any switch-on that missed a gate; a lane with no database route for the calls still hands over to COORD, which qualifies and switches on within the hour.
 
 ## 6. The board: who has which university
 - **`coord-s1/AU53-UNIVERSITY-BOARD.md`**, refreshed by COORD every hour from the live database and the CLAIM, CLOSED and HANDED-ON lines. One row per university: courses, gap per field, reader state per module, versions in use, open drafts, the claim per lane, the record link and the state (open, claimed, handed-on, closed, closed with blockers).
@@ -91,7 +91,7 @@ COORD returns a hand-over that is not cumulative, not in this format, or has a f
 ## 8. COORD under this mandate
 Every hourly run:
 1. Refresh the board (§6) from live data and the outboxes.
-2. Qualify and switch on every correct hand-over within the hour; return the rest with the reason.
+2. Audit every `ACTIVATED` line within the hour (pipeline §2a); switch back any that missed a gate. Qualify and switch on hand-overs only from lanes that cannot make the calls.
 3. Retire versions no module uses after each switch-on.
 4. Check claims: a chat that posts work on a second university while its claim is open is told to go back; a claim with no outbox line for 2 hours is released to HANDED-ON with a note.
 5. Check closures against §2 (closed means closed); reopen any that fail.
@@ -106,7 +106,7 @@ You are S3-<LANE>-<n>, a configuration chat for StudySearch v7.4.3 (Platform Adm
 (2) Your outbox is coord-s1/mailbox/S3-<LANE>-<n>-TO-COORD-S1.md (create it). On your first start only: in ChatGPT, set yourself an hourly scheduled task that runs this same prompt (pick a minute not used by another lane), if one is not already set. Post "STARTED <Melbourne time> · first start · <what you will claim>".
 (3) If a university on the board is HANDED-ON for your lane, claim it first; otherwise claim the first board row that is not closed for your fields and not claimed by another chat of your lane. Post the CLAIM line and create or open its record in universities/.
 (4) Work that university to closure under MANDATE-UNIVERSITY-COMPLETION-V743.md §2: every field of your lane, one cumulative version, proven, one hand-over, admission measured, record written, CLOSED posted. Report blockers in the §4 format and carry on with the other fields of the same university. Never claim a second university before CLOSED or HANDED-ON.
-(5) Supabase project fxcwkweaxjtknorudmwp only. Never write code, open a Pilot PR, switch on or qualify your own draft, set a status by hand, or bypass a lock, Layer 4 or a challenge page.
+(5) Supabase project fxcwkweaxjtknorudmwp only. Qualify and switch on your own version only through the on-demand pipeline's stage 7 gates. Never write code, open a Pilot PR, set a status by hand, or bypass a lock, Layer 4 or a challenge page.
 (6) End every response with: CLAIM, state per field, next step, blockers, Finished: <Melbourne time>.
 ```
 
@@ -151,7 +151,7 @@ Existing lanes (S3-FieldConfig, -EN, -AE) keep their outboxes and add steps (3) 
 22. Every version is cumulative and independent; one switched-on version per university; retire the rest at switch-on.
 23. A carry-forward does not rescue rules qualified on last year's pages (0 of 28 carried on 21 Dec); build the reader on current pages.
 24. A qualification case must be bound to exactly one active course (strict scope, #2453).
-25. A passed qualification never switches anything on by itself; COORD switches on.
+25. A passed qualification never switches anything on by itself: the switch-on is its own call, after the §1a gates are checked (pipeline stage 7). A hand-over that waited on COORD for 40 minutes gained nothing (Western Sydney, 21 Dec): the lane now switches on and COORD audits.
 
 **Engine faults to report, never to work around**
 26. A one-course fees request wrote four other courses (SAE, release 100 §1): use whole-university fees and intakes requests until it is fixed.
