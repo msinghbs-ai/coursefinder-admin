@@ -3648,3 +3648,13 @@ Finished: 22 Dec 2026, 08:26:55 AEDT
 
 
 STARTED 22 Dec 2026, 08:53:57 AEDT · restart · Flinders University: check COORD's 28-course archive receipts and 114041K registry decision, rerun mandatory status/coverage, then use any newly LIVE governed field route without replay
+
+PROGRESS 22 Dec 2026, 09:04:07 AEDT · Flinders University · Mandatory READER-STATUS still omits Flinders. Before action coverage was 483 active / links 123 / fees 183 / intakes 329 / deadline 482 / description 263 / delivery 85 / campus 1. All 28 lifecycle candidates remain active with no archive receipt. No description, delivery or campus writer is LIVE.
+
+RESULT 22 Dec 2026, 09:04:07 AEDT · Fees +1. Current class-2 candidate 119370H (Master of Media and Communication) carried exact signed 2027 international annual fee evidence: CRICOS 119370H / AUD 41,800. The official-page identity guard passed printed_own_code. Guarded copy bind event 446082 moved the course to current evidence 054cf77e and current reader job 691700b1 on build c769bd8e2940. The scoped governed fee writer returned claimed 1 / admitted 1 / held 0; canonical fee id 004abb1e-d3a3-4bf7-b392-12fec1832967. Fee gap 183→182, admitted fees 300→301 and fee class 2 count 1→0. Website v3 and Zoho v3 both publish AUD 41,800 annual for 2027. No capture, AI or credits.
+
+RESULT 22 Dec 2026, 09:04:07 AEDT · Sheet read-back verified at Flinders 2027!A747:L747 and Field Configuration AU53!I17:J17; entry tab unchanged. Lesson recorded.
+
+RESTART LINE: 22 Dec 2026, 09:04:07 AEDT · Flinders University remains claimed. Mandatory coverage is now 483 active / links gap 123 / fees 182 / intakes 329 / deadline 482 / description 263 / delivery 85 / campus 1. Fee 119370H admitted from current evidence 054cf77e via guarded bind event 446082 and governed job 691700b1; fee id 004abb1e, both consumers showing. COORD's exact 28-course archive action remains unapplied and 114041K remains locked/held; description 137 and delivery 37 remain prepared but their governed writers are not LIVE. Next: read archive receipts and 114041K registry decision, rerun mandatory coverage/archive/L4/consumer checks, then use prepared writers only when LIVE.
+
+Finished: 22 Dec 2026, 09:04:07 AEDT
