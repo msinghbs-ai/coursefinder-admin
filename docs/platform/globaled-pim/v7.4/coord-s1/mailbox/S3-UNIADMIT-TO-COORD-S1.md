@@ -1186,3 +1186,6 @@ NEXT: Unclaimed university activated or newly live fields first, then eligible c
 RESTART LINE: Flinders | e6ab1211-5769-4a0a-8fe6-681d0adea13d | DONE #439608 previously verified; zero own open unit | UA-30 LIVE checks #2459/#2457/#2458/#2460, s2119 fee-schedule hold; Melbourne a1d33d8c intl=false | read mandates, COORD/Build and direct LANES LIVE each restart, no stage 2a, no lane overlap/replay; next safe unclaimed release/candidate, Curtin fees only when released.
 LESSON: Governed direct-job admission can achieve real retained course-field gain while the standard receipt summary remains empty; reconcile exact active IDs and both consumer APIs, distinguish new date options from first-filled courses, binding events from canonical link writes.
 Finished: 21 Dec 2026, 15:26:50 AEDT
+
+
+STARTED 21 Dec 2026, 16:18:53 AEDT · restart · reconcile current mandates, releases and live admission requests; execute eligible unclaimed university fields and verify receipts/consumers.
