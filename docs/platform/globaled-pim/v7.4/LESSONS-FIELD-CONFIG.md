@@ -549,3 +549,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - A provider refind report can label an older handbook page `would_rebind`; run the protected course-page guard on each candidate before applying it. UNSW 028054M was correctly refused because the proposed page was 2020 while a 2026 page already existed.
 - Apply only reporting-year candidates with a passing identity guard. The three safe UNSW rebinds superseded their old same-scope links and became immediately visible in Website and Zoho, while the canonical official-url gap stayed unchanged because stage-8 link admission is a separate module.
 - Track the transition honestly: link class 2 rose by three; it was not an official-url admission gain.
+
+- 21 Dec 2026, 14:45:48 AEDT · Western Sydney · Check the whole dated cohort, including courses outside the 24-hour holds. The second pass gained 13 dates on 12 more courses. Check stale capture leases before spending, check the signed audience after each click sequence, and exclude conflicting CRICOS from no-source reporting.
