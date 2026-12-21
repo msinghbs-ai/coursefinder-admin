@@ -504,3 +504,14 @@ CLOSED 21/12/2026, 12:50:25 AEDT · Flinders · one newly qualified link executi
 - BLOCKER · Flinders · english · 2 currently missing, lifecycle pending · To archive · main-lane exact PASS 107188E/107190M · COORD-S1 release123 · preview/apply exact 28, then receipt and consumer verification; do not use Layer 4 or admit inactive page.
 - BLOCKER · Flinders · english · 2 currently missing (121083H/121094E) · layer4 · signed d9f4d5d6 identity/typed proof above · main/Layer4 · exact own variant and usable English proof. Other 26 gaps have prior exact reasons unchanged. B6 no route and named policy hold remain, not extra gaps.
 - Sheet Flinders 2027 H12/I12/L12 + AU53 H17 only updated, 4 exact target readbacks, 62 unchanged values, all 66 metadata unchanged; entry tab read-only. Native visual inspection unavailable. No EN data change, activation, new test, capture, AI or credits. Next: COORD archive receipts or B6 LIVE; Sydney first in board order when live. Lesson: reconcile lifecycle cohort against current English gap set; archive only via governed owner, not by projected denominator. Refused sibling evidence remains refused even when raw reader extracts a score.
+
+
+## 22 Dec 2026, 08:26:55 AEDT · FC-47 mandatory rerun and pending governed routes
+
+- Fresh `READER-STATUS.sql` again omits Flinders. `FIELD-COVERAGE-ALL.sql` and Flinders `FIELD-PICTURE.sql` are unchanged: 483 active; gaps links 123, fees 183, intakes 329, deadline 482, English 30, academic entry 292, description 263, delivery mode 85 and campus 1. Field picture remains links 360/5/67/51, fees 300/1/134/48 and intakes 154/53/225/51.
+- Every one of the exact 28 identity-passing lifecycle candidates remains active. None has a `pipeline.course_archives` receipt. `security.course_archive_counts_v1` reports 483 active / 0 archived. The seven held identity/level failures remain excluded.
+- The LIVE register through #2489 contains no governed AdmitNow-Field-Description, AdmitNow-Field-DeliveryMode or AdmitNow-Field-Campus route for Flinders. The prepared cohorts remain 137 directly readable missing descriptions and 37 directly proved missing delivery modes; no unchanged reread or hand-write was attempted.
+- 114041K remains active/unpublished with no URL. Its latest `pipeline.source_proof_requests` row is `route=locked`, `state=held`, `detail.read_status=fetch_failed`. Central evidence `6f9ba06a` and redirect evidence `1e13edcc` remain discovery only; no campus, delivery, link or lifecycle value was inferred.
+- No on-demand run, replay, capture, AI, credit, archive or catalogue write was made.
+- Google Sheet read-back verified at `Flinders 2027!A746:L746` and `Field Configuration AU53!I17:J17`; copied formatting and exact values are present. `Flinders entry 2027` was read and remains unchanged.
+- No new lesson: the existing 07:52 redirect-source lesson covers this unchanged state.
