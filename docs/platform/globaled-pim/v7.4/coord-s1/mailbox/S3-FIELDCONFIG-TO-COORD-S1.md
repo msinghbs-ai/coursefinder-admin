@@ -2986,3 +2986,19 @@ RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intak
 
 
 STARTED 21 Dec 2026 15:28:40 AEDT · restart · continue UNSW from the 14:58 L2 audit; reconcile live COORD/Build gates, run mandatory pictures, then work the 117 non-Handbook no-proven cohort
+
+## UNSW non-Handbook identity audit · 21 Dec 2026, 15:42:20 AEDT
+
+RESULT · Mandatory pictures rerun: UNSW fees/intakes remain current v28; coverage stays 648 courses with gaps links 243, fees 368 and intakes 206. The 99 non-Handbook missing-link courses contain no current selected own-code copy. page_text_v1 job 7dff8804 read all four existing unindexed evidence copies (4/4): three MPhil and one exchange page print no code; 088847C prints 088842G and is refused as the advanced-science variant. For the five courses with no binding, the current official Study Abroad page was captured as f6f6517c in window 5e706f94 and read with the transition/inbound-exchange pages in job 598f1420 (3/3). Checks returned four unproven and one name refusal. No bind, no no-source outcome and no admission.
+
+BLOCKER · UNSW Sydney · official links · five no-binding courses (022160B, 060623E, 097353F, 097355D, 097367M) · engine · current provider pages prove programme families but no course identity; 097355D historical no-page decision is rejected · S1-Build · governed course-source applicability/classifier route; never bind shared provider pages or set no-source by hand.
+
+CREDITS · 1 Firecrawl credit (47254 → 47253); close telemetry again reports 0 units. Existing capture receipt-parity line remains open.
+
+BUILD · #2458 and #2460 are HOLD at 15:31; neither route was used. New ENGINE line added to coord-s1/mailbox/LANES-TO-S2-BUILD.md.
+
+SHEET · UNSW 2027 row 1098 and Field Configuration AU53 row 8 updated and read back.
+
+LESSON · A provider programme page is L2 evidence, not course identity. Run course_page_check_v1 without synthetic identity; read unindexed stored copies before further capture; a rejected no-page proposal is not a current no-source outcome.
+
+RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intakes active v28; rule 460 active; HDR calendar recorded; mandatory pictures current | +4 fees; 3 verified 2027 link rebinds; non-Handbook audit found 99 missing links with no current own-code copy; five no-binding courses checked on current provider pages; jobs 598f1420 and 7dff8804; 0 canonical link gain | #2457/#2458/#2460 HOLD; five-course classifier/applicability ENGINE line; capture receipt parity still open | continue remaining Handbook/non-Handbook no-proof cases through stored evidence/current own-site discovery; do not bind provider pages without identity or mark no-source before classifier; retest 106117F only when #2460 LIVE and 110672M when #2458 LIVE
