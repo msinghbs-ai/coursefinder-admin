@@ -625,3 +625,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - The binding also read back status=mismatch despite identity_basis=cricos_code. Stop before L4/L5 whenever selected evidence, status or current typed value differs from the qualified proof. The safe continuation is the guarded exact-copy route (#2460), not a manual binding or a writer call.
 
 - 21 Dec 2026 · ANU academic entry · 121736J vs 121738G (c7e2c38e / 6dbae3e4) 2027 own CRICOS, 5.5/7 vs 5.0/7 overall AND eight cognate courses; never merge award variants or use provider minimum. GCE 58bdf7a2/b6097870 best 3 and 4 separate. Native URL rebind selected 4 older copies; signed exact actual copies before read; never assume newest.
+
+- 21 Dec 2026 · UQ academic entry · #2460 LIVE did not unblock 11 exact selected-copy pairs: native events 440231–440241 all no_declared_view; v23 page_view type none because both domestic and international panels are printed. Do not change another lane's mapping or bypass copy gate; reviewed dual-panel/explicit URL audience contract needed. 11 original bindings retained, zero entry admission.
