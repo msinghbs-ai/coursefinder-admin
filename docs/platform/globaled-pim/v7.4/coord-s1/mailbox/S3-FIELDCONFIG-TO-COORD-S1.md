@@ -2969,3 +2969,17 @@ RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intak
 
 
 STARTED 21 Dec 2026 14:49:15 AEDT · restart · continue UNSW from the 14:40 link checkpoint; re-run mandatory status/coverage, check #2459/#2457/#2458, then work the no-proven-page cohort through the solve ladder
+
+
+## UNSW L2 2027 Handbook source audit — 21 Dec 2026 14:58:56 AEDT
+
+- Mandatory status and coverage were rerun. UNSW remains current on fees/intakes v28; 648 active courses; gaps links 243, fees 368, intakes 206, deadline 648, English 229, academic entry 335, description 323, delivery 182, duration/campus 0.
+- The refind report's first 200 unproved courses returned 197 no_proven_page, one conflict, one obsolete 2020 candidate and one already-current control. Eighty of the 197 courses mapped from their stored 2026 Handbook address to 67 expected 2027 Handbook URLs.
+- Exact inventory found five current URLs already stored and 62 missing. Window 5e11c21c opened for those 62 only. The live capture rejected the recipe's p_read='page_text'; direct_first was used, preserving all guards.
+- Capture result: 57 URLs covering 70 courses returned DIRECT_HTTP_404 and FIRECRAWL_NOT_ACCEPTED_404. Five URLs stored current copies. Signed page_text job a68e3738 completed 5/5, but each copy printed another CRICOS: 113184C→085777C, 098050B→110676G, 103146C→008727G, 107252B→077423G, 117801F→093085J. L3 preview therefore correctly remained no_proven_page for all five; no apply, rebind or link write.
+- Window closed. Crawl rows total credits_used 62 and plan credit fell 47,364→47,302, while close telemetry reports firecrawl_units 0; direct ENGINE line posted for capture contract/receipt parity. No replay.
+- #2459, #2457 and #2458 are still open and unmerged. No stage-8 run was submitted. Coverage and canonical link count did not move.
+- Sheet readback verified at UNSW 2027 row 1097 and Field Configuration AU53 row 8. The sheet marks source/identity holds, not no-source: §1c/B3 has not recorded settled outcomes, so hand-writing no-source would violate RULE 0.
+
+RESULT · UNSW Sydney · 62 current own-site URLs checked; 57 dual 404 and five wrong-code current pages; 0 rebinds, 0 canonical admissions, 0 receipts.
+RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intakes active v28; rule 460 active; HDR calendar recorded; own key live | +4 fees; 3 verified 2027 link rebinds; L2 audit window 5e11c21c checked 62 missing current URLs: 57 dual 404 / five wrong-code copies, job a68e3738; no canonical link gain | #2457/#2458 open; capture call and receipt parity ENGINE line; 117 first-batch non-Handbook no_proven courses remain | continue the 117 non-Handbook cohort through own-site discovery/capture; do not mark no-source until classifier outcome exists; retest fee/HDR cohorts when #2458 is LIVE
