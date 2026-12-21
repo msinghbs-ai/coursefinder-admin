@@ -378,3 +378,6 @@ STARTED 21 Dec 2026, 22:42:07 AEDT · hourly restart · RMIT University (RMIT)
 - Gain 0 courses; read pages 0; Firecrawl credits 0. FC-47 accepts the zero-gain RMIT checkpoint while #2464 waits on QA and the Platform Admin's word. Adelaide remains queued after RMIT and is not claimed early.
 
 NEXT · Keep RMIT. Re-read § Live first. The hour #2464 is explicitly LIVE, correct only `ea89484b-6508-4cad-a226-506ec8835468` through `security.intake_row_correct_v1`, verify the held re-admit outcome, receipt, quote and both consumers, then resolve 119035A only through a governed correction or independent exact commencement-year proof. Continue links → fees → intakes without replaying protected jobs.
+
+
+STARTED 21 Dec 2026, 23:43:00 AEDT · hourly restart · RMIT University (RMIT)
