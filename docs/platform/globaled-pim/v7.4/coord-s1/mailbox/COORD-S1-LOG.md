@@ -977,3 +977,4 @@ STARTED 21 Dec 2026 21:22 AEDT · hourly (COORD-S1 scheduled run fired 21:19)
   7. When convenient: delete the S2 account's switched-off "S2-COORD hourly coordination" and "S2-Build hourly restart" tasks, and the throwaway branch `s1-build-s2127-calendar-level-scope` (Pilot; the proxy refused S1-Build's delete).
 Signed: COORD-S1
 Finished: 21 Dec 2026, 21:28:24 AEDT
+- 21 Dec 2026, 21:42:00 AEDT · COORD-S1: Platform Admin 21:41: course-page fees are validated against the university's own year fee list (stored as evidence). Release 115 amended; mandate §0 table and decision record updated. Signed: COORD-S1

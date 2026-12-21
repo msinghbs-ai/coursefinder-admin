@@ -50,3 +50,8 @@ The names approved on 20 Dec 22:55 and 21 Dec 13:37 apply to S1-Build as integra
 ## Retired courses are archived, not held in Layer 4 (Platform Admin, 21 Dec 2026 20:32)
 Verbatim: "If courses are removed from cricos and uni, it should be archived not parked under layer 4. Like provider are archived, make sure courses are achived in same manner. When cricos is sync or uni courses are sync, retired courses should be archived and all telemetry should be adjusted to only available courses. Send to build for develop and ui"
 Recorded by COORD-S1 at 21 Dec 2026, 20:33:13 AEDT. Release 114 (S1-Build, Pilot PR **Engine-CourseArchive** approved by this message) and UI-32 (S2-Build-UI, **UI-CourseArchive**). Telemetry counts only courses that are not archived.
+
+
+## Course-page fees are validated against the university's own year fee list (Platform Admin, 21 Dec 2026 20:26 and 21:41)
+20:26: "Yes, write indicative with year mentioned." 21:41, verbatim: "No reader needs to record pdf as evidence for current year, this is exactly what unis does tomscatter the information across multiple places or we can read it and store it as evidence for binging this fees with year marker. Reader for this uni should know fees in course page needs to be validated woth pdf"
+Recorded by COORD-S1 at 21 Dec 2026, 21:42:00 AEDT. Release 115 (amended): the year fee list (a stored PDF) is the evidence for the year; the page amount must appear in it.

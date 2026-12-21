@@ -16658,3 +16658,12 @@ Finished: 21 Dec 2026, 20:38:53 AEDT
 9. Then release 116 item 4 (AdmitNow-Field-Description, 130 UNSW) and B6 (English: Notre Dame, UNE, JCU and CQU lines 20:38–21:15 join the earlier ones; academic entry: Griffith selected-country path, AE 20:55–21:09).
 No new PR names this hour.
 Finished: 21 Dec 2026, 21:26:48 AEDT
+
+### Release 115 amended (Platform Admin, 21 Dec 2026 21:41): the year comes from the university's own fee list, stored as evidence
+Platform Admin, verbatim: "No reader needs to record pdf as evidence for current year, this is exactly what unis does tomscatter the information across multiple places or we can read it and store it as evidence for binging this fees with year marker. Reader for this uni should know fees in course page needs to be validated woth pdf"
+This replaces the start-date route in release 115 (the "Next Start Date" year is no longer the proof).
+1. **New year source for fees: the registered fee list.** A course-page fee with no printed year is bound to the year of a registered fee schedule of the same university (Western Sydney: `wsu_ug_2027`, `wsu_pg_2027`, title "FEES 2027 $AUD"), when the page amount appears as an amount in that schedule's stored copy. The fee row keeps both evidence ids (course page and schedule) and records the year source as the schedule, with the fee marked indicative.
+2. **Configuration, per university:** a new reader rule key (for example `fees.page_fee_validated_by_schedule` = list of schedule keys), set with `security.reader_rule_set_v1`. No university, amount or year in code (RULE 0 §5).
+3. **Checks:** the amount equals a schedule amount exactly; the schedule's own year is the target year; the schedule is the international list; the course is not in the schedule (a course with its own row keeps the list value, `fees.on_filled` hold); a page amount that equals no schedule amount is held `PAGE_FEE_NOT_IN_YEAR_LIST`.
+4. **Proof (rolled back) on Western Sydney:** Bachelor of Laws 121423D and Laws (Honours) 121424C $40,061 (the 2027 list prints $40,061 for every Laws double degree); Physiotherapy (Honours) 0101791 $39,646 (the list prints $39,646 for Bachelor of Physiotherapy 101790); Exercise Science 121468B $36,515; Aged Care Management 121430E $19,559; Accounting 121442A $41,304. Each one is written only if its amount is in the 2027 list. COORD-S1 switches on and runs Admit now the same hour it is LIVE.
+Finished: 21 Dec 2026, 21:42:00 AEDT
