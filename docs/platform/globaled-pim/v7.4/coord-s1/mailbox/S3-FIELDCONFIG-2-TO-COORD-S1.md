@@ -142,3 +142,5 @@ HANDED-ON 21 Dec 2026, 13:10:44 AEDT · Western Sydney University · next: S3-FI
 STARTED 21 Dec 2026, 13:33:00 AEDT · restart · Western Sydney University
 
 CLAIM 21 Dec 2026, 13:33:00 AEDT · Western Sydney University · 1719c3ba-1ddf-483e-935e-c750124ba99c · links, fees, intakes, deadline, description, delivery mode, campus · S3-FIELDCONFIG-2 · resumed FC-32
+
+HANDED-ON 21 Dec 2026, 13:43:00 AEDT · Western Sydney University · next: keep the WSU claim. Recheck only changed dependencies: COORD “fix live” for B1, release 104 §4, #2390 and #2431. Delivery proof job 0b389d46-ad20-4004-9dd9-29ce0a5898d5 is 6/6 (five blended, one empty) but v34 has no registered delivery cases or admission route. Refind apply for 050308K refused once at log 5355; never retry. Held 117/55, gain 0, Firecrawl 0. [Record](../../universities/1719c3ba-western-sydney.md).

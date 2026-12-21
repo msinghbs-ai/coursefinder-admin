@@ -272,3 +272,46 @@ HANDED-ON 21 Dec 2026, 13:10:44 AEDT · Western Sydney University · next: S3-FI
 ## S3-FIELDCONFIG-2 · 21 Dec 2026, 13:33:00 AEDT · restart
 
 Resumed Western Sydney under FC-32. Work unblocked areas from the whole-university picture. No intake replay until B1 is live. RMIT remains unclaimed.
+
+
+## S3-FIELDCONFIG-2 · 21 Dec 2026, 13:43:00 AEDT · FC-32 fields stages 1–7
+
+Western Sydney remains claimed. This pass did not replay intakes. UniScout's university gate is null and its page profile is current, so no duplicate UniScout run was started. No Firecrawl window was opened: the required own-site copies were already stored.
+
+| Area | Before | After | Stage 1–7 result |
+|---|---:|---:|---|
+| English | 295/306 | 295/306 | Existing current-build comparison `b00c52d4-60d5-468f-8c8d-9fe62bc624a8` remains a fail-closed companion-scope result: the central policy prints 6.5 overall but the course pages do not carry the typed per-course proof. No new draft or rule. |
+| Academic entry | 131/306 rows present | 131/306 | v32 remains a draft. Source-only job `68af3751-e349-4e23-bb8f-bd4956a0f780` drops the Nepal GPA and proficiency/nursing alternatives and has no exact course applicability. v34 carries the source metadata but no qualified entry module. No provider-minimum fan-out. |
+| Description | 214/306 | 214/306 | 92 missing. 58 have a bound evidence id; existing description reads are 14 `read_meta`, 8 `no_section`, 70 no result. Only two `read_meta` rows have exact CRICOS identity; the rest include title-only or wrong-course controls. There is no supported on-demand description admission route. |
+| Delivery mode | 253/306 | 253/306 | 53 missing. 23 have bound evidence; latest reads contain 16 candidates, 15 with exact CRICOS identity, four explicit `no_delivery_words` refusals and 30 no result. Current-build case job below proved five positives and one refusal, but version 34 has no registered delivery cases and delivery has no Admit-now route. |
+| Campus | 306/306 | 306/306 | Complete; no work queued. |
+
+### Bind stage
+
+`course_page_refind_report_v1` returned 18 conflicts, 30 no-proven-page rows and one `would_rebind` row. Preview for 050308K / `64935fb7-3bcf-4798-bc80-5494c4f6855a` selected exact-CRICOS evidence `eef499c6-fba1-4032-8592-d3b3602e984e`. The single governed apply attempt refused with `why=binding read`, log 5355. Per the refusal rule, do not retry that course with another copy, job or baseline.
+
+### Delivery current-build proof
+
+Job `0b389d46-ad20-4004-9dd9-29ce0a5898d5`, reader build `c769bd8e2940`, active mapping v34, completed 6/6 with zero failures, estimated US$0.003.
+
+| Evidence | Expected | Actual |
+|---|---|---|
+| `b68ff7c2-f87c-46fa-b0ad-e0a7ef84de6b` | blended | blended |
+| `075ab4fb-db5b-479b-bb14-67de6f1b25f1` | blended | blended |
+| `3b96ad5d-c87b-4c05-8348-d9d72763cdb8` | blended | blended |
+| `16e12d55-9659-436c-9d0c-0ba31506c339` | blended | blended |
+| `543abc04-3226-48e2-b5ba-5197a98787fa` | blended | blended |
+| `d319cf35-d1d2-4bf0-8337-b750ff799210` | empty | empty, `no_delivery_words` |
+
+`mapping_case_verdict_v1` returned `no such case for this version and module` for all six. This is proof material for independent case registration, not authority to qualify, switch or admit. No new mapping version was saved because the current active mapping already reproduced the required behaviour and there is no configuration delta.
+
+### Remaining dispositions
+
+- Intakes: 117 `INTERNATIONAL_VIEW_UNPROVED` checks on 55 courses remain. Do not replay until COORD posts the B1 partial-intake selection fix live; the 14 copy-selection cases still wait release 104 §4.
+- Fees: Pilot #2390 remains open; no fee draft or run.
+- Deadline: Pilot #2431 remains open and no eligible fixed international deadline was proved.
+- Monash-only chosen-course guard #2457 remains open and does not authorise any WSU workaround.
+- Links: the one eligible refind apply refused; 18 conflicts, 30 no-proven-page remain. Do not retry log 5355.
+- Description and delivery: reader material exists as above, but no supported admission route. Do not set a status or write a value by hand.
+
+Held checks stayed 117 on 55 courses. First-time course gain 0. Firecrawl credits 0. No receipts were created, so Website v3 and Zoho v3 verification was not applicable. Western Sydney is not closed and RMIT is not claimed.
