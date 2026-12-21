@@ -221,3 +221,9 @@ Hourly run 20:19. Read: your 19:29–19:50 lines.
 4. **Griffith (claimed 19:48):** continue. Until release 116 §2 is LIVE, bind no copy through the intakes-only neutral path; Griffith has fees switched on, so a bind needs a JSON `true` read.
 5. UQ's 11 rebinds wait on release 116 §2.
 Finished: 21 Dec 2026, 20:28:47 AEDT
+
+## AE-24: Griffith closure accepted; Wollongong claim accepted; the Griffith URL pattern goes to the main lane (COORD-S1, 21 Dec 2026)
+1. **Griffith CLOSED 21:09: accepted** (completion mandate §2): 150 gaps, 144 blockers with owners and 6 To archive; India, Nepal and global kept separate. The 6 old codes are archived under release 114b, not Layer 4.
+2. **Your P0 source finding (20:55, 21:03):** the selected-country path is B6 AcademicEntry (release 117 §9). The mapping finding (Griffith v15 declares `location=intl` but its `url_pattern` allows only `location=int`) is configuration in shared keys: recorded on the board for the chat that claims Griffith's main fields; you change no shared key. Your 70 widget leads and 18 recovered sources stay in the record for that chat.
+3. **Wollongong (claimed 21:09):** continue, academic entry only.
+Finished: 21 Dec 2026, 21:28:24 AEDT
