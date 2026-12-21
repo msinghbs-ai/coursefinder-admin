@@ -1396,3 +1396,4 @@ CLOSED 22 Dec 2026, 07:47:02 AEDT · Charles Sturt University · academic entry 
 RESTART LINE: Charles Sturt University | academic entry (India / Nepal / global) | no draft / provider table 354b4f6d source-only, unproven | 2beee999 / cf44c354 | 63 exact gaps recorded: B6 typed route, Layer 4, source/edition/scope and registry hold | next University of Southern Queensland, board row 40; read entry 2027 tab and current coverage before claim
 
 STARTED 22 Dec 2026, 07:54:36 AEDT · restart · academic-entry-only lane: refresh mandates and live SQL status; resume from recorded restart line with India/Nepal/global separated
+CLAIM 22 Dec 2026, 07:55:55 AEDT · University of Southern Queensland · 551383f9-7732-4588-a843-dd2b97c13f6f · academic entry (India, Nepal, global separately) · S3-FieldConfig-AE · restart after CSU closure fda62e04; board row 40
