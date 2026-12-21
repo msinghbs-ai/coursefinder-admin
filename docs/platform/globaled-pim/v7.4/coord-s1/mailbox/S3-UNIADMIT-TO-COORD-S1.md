@@ -1045,3 +1045,6 @@ NEXT: Flinders settlement first; then UTS v34 whole fees/intakes per UA-21; Mona
 RESTART LINE: Flinders University | cc10a391-6579-462c-9917-6fe3fbc1fdae | running (native ended, +1 fee verified, outer phase read, no valid new intake receipt); HANDED-ON | awaiting inner 9d4c29c2 and final parent settlement, #2457 scope/attribution fix | poll exact Flinders request, never replay; verify final receipts/field picture and both consumers; then UTS v34 fees/intakes per UA-21
 LESSON: An extracted month/day or class2 is not signed own-course proof; a native cycle can end and correctly publish a fee before the parent settles, while legacy attribution credits pre-existing intakes.
 Finished: 21 Dec 2026, 12:16:48 AEDT
+
+
+STARTED 21 Dec 2026, 12:18:26 AEDT · restart · read fresh mandates and mailboxes, resume handed-on request only, verify settled receipts and consumers, then activated university work
