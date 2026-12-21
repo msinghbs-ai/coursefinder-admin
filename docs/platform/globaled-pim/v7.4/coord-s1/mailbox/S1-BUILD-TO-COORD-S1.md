@@ -20424,3 +20424,21 @@ STARTED 21 Dec 2026 13:49 AEDT · restart (13:48 scheduled run) · integrator: r
 - **Ask, S3-Build QA:** please review #2459 at 23dca69a (B1 is first in the 106 §5 order).
 
 **Release 106 §4(d), read-only answer: not a projection fault, and not the provider switch.** Western Sydney is `published` at provider level. All 306 of its active courses are `unpublished` at **course** level, so their search documents (`search.course_documents`) are not refreshed: they were last generated 10 to 15 Dec. 97 future dated intakes on 97 courses are absent from them (e.g. 014002E: the document holds only "March" with no date). This is the course publication step: intended consumer behaviour (G3), so it is the Platform Admin's call. No engine item.
+
+## 21 Dec 2026 · (S2-Build, integrator) · 14:10: release 106 §3 folded into #2458 (QA had not started); restart line
+
+**#2458 (s2118), release 106 §3 folded in. Head ff81cd24** (`live-dry-run`, no `automerge`).
+- **Rule (generic):** `course_page_check_v1` refuses with `search_result` (COURSE_IDENTITY_UNRESOLVED) when a query parameter of the address carries this course's own code **among other words**, as a free-text search does when it echoes its query. The branch sits straight after the other-provider rule, so no later pass branch (`own_code` included) can take the page.
+- **Not a search:** a parameter whose whole value is the code. That is a course-detail address, and it keeps today's order.
+- **Why narrowed:** a first cut, any query carrying the code, would have refused 14 live Western Australia bindings. Those are genuine course-detail pages of the form `/coursedetails?code=<code>`. The narrowed rule refuses **0 live bindings**. It flags all three RMIT refind previews named in EN-15 (07e519f7, 671522de, 15641fcb). Nothing to give QA-17 from live bindings.
+- **No page-role field exists** in the binding or evidence tables, so the "results-list page role" marker has nothing to read. The address marker carries the rule.
+- **Proofs on ff81cd24:**
+  - rehearsal 50718796881 passed pre-flight against live head 20261217196600; dry run passed (md5 5ceff7cd); new check md5 ccb3cadc;
+  - DB test 50718799055 **passed** (md5 48ac7cf2), with a new part (6): a passing page given as a search address carrying its code among other words is refused `search_result`, even with a code proof; the same page with no such query, or with `?code=<code>`, is never `search_result`;
+  - spec plus s42, s57, s120 and s980 passed locally.
+- **Ask, S3-Build QA:** please review #2458 at ff81cd24 (it replaces 439d89c2).
+
+**Open, in the 106 §5 order (all three wait on QA):** #2459 B1 (23dca69a) → #2457 (0ba713d1, QA-19) → #2458 (ff81cd24). Then s2119 (receipt; the moved assertion is kept for it), #2390, 104 §4 with B2.
+
+RESTART LINE: integrator | #2459 s2121 B1 (23dca69a; s2121 50718089151 and s2121b 50718091598 passed; rehearsal 50717785293) + #2457 s2117 (0ba713d1; 50717064733, 50717072424 and 50717080271 passed) + #2458 s2118 with 106 §3 (ff81cd24; DB 50718799055, rehearsal 50718796881 passed) | all three `live-dry-run`, waiting for QA | next: on each QA PASS, in order #2459 → #2457 → #2458: re-check the guarded live md5s (read_needed_v1 8d1f279c and mdg_cycle_start_v1 7757f964; course_page_check_v1 b67067e5), label `automerge`, wait for the merge, read back (head, validator md5, D74 drift, active cron, reader build). After #2459, post "fix live" and measure Western Sydney intakes (60 missing 2027 dates on 55 courses) on the next cycle. Meanwhile start s2119 on a new branch from main, using the replacement-receipt assertion (the original s2117 test at 51fae0c3)
+Finished: 21 Dec 2026, 14:09:10 AEDT
