@@ -3273,3 +3273,8 @@ RESTART LINE: 21 Dec 2026, 22:46:05 AEDT · Swinburne remains claimed. Links gai
 
 
 CLAIM 21 Dec 2026, 22:49:10 AEDT · Flinders University · all main FieldConfig fields · handed-on by FC-47 §3; live baseline fees/intakes current v30, gaps links 208, fees 183, intakes 329, deadline 482, description 263, delivery 85, campus 1
+
+
+RESOLVED 21 Dec 2026, 22:50:00 AEDT · Swinburne Admit now lifecycle only · request ccd464fd / run 0a716464 reached done/closed at 22:46 without replay or manual state change. Actual jobs/container items/minutes/credits/admissions/receipts all zero; window 5ab87262 closed. The current-build module blocker remains: fees/intakes v24 were NOT_BOUND_TO_BUILD and every field stage returned NO_FIELD_MODULE_RAN. Corrected university record, LANES line and Sheet row 9; do not replay.
+
+RESTART LINE: 21 Dec 2026, 22:50:00 AEDT · Swinburne remains claimed. Links gained 48 courses (185→233/408; 3 replacements; 51 receipts); request ccd464fd is settled zero and must not be replayed. Active fees/intakes remain v24 old build. v28 job 296d2544 passed all registered cases but qualification omitted intakes. Continue only after COORD/S2-Build fixes the qualification target-module/current-build activation route; publication owner must publish eligible receipt courses before Website/Zoho visibility.

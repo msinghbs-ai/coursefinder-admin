@@ -172,3 +172,7 @@ Prior EN-20 blockers remain unchanged and assigned; none removed. Closed with bl
 - 21 Dec 2026, 15:51:02 AEDT · Swinburne English EN-21: when COORD explicitly accepts a blocked closure, preserve the schema-held draft and existing active different-module versions; do not rebase against an inactive qualified version, replay unchanged 404s or turn wrong-code/partner sources into no-source outcomes. §4f full per-course live before/after compare: 476 active rows on 404/408, no changed value keys; 0 new captures/reads/credits/writes. Register closure only, not activation.
 
 Next UTS English, board row 9, per EN-21.
+
+
+### Main FieldConfig lifecycle correction · 21 Dec 2026, 22:50:00 AEDT
+- Request `ccd464fd-6693-4378-9f35-1ced5e1d8b49` and run `0a716464-9356-4a8c-a458-c0574b0b68ee` reached done/closed at 22:46 AEDT without replay or manual state change. Actuals: jobs 0, container items 0, container minutes 0, Firecrawl 0, OpenRouter 0, admitted 0, receipts 0; window `5ab87262-6146-4be1-9d49-1258fb2f0f02` closed. The four stages remained `NO_FIELD_MODULE_RAN` because both active v24 modules were `NOT_BOUND_TO_BUILD: ac3969b4bb6c`. The lifecycle-stuck observation is resolved; the current-build activation/qualification blocker remains. Do not replay.
