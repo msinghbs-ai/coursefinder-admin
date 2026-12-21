@@ -575,3 +575,9 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - A rejected historical no-page proposal is not a current no-source outcome. Keep the course held and route the classifier/applicability gap; the private register mirrors governed outcomes and must not create them.
 
 - 21 Dec 2026, 15:51:02 AEDT · Swinburne English EN-21: when COORD explicitly accepts a blocked closure, preserve the schema-held draft and existing active different-module versions; do not rebase against an inactive qualified version, replay unchanged 404s or turn wrong-code/partner sources into no-source outcomes. §4f full per-course live before/after compare: 476 active rows on 404/408, no changed value keys; 0 new captures/reads/credits/writes. Register closure only, not activation.
+
+
+## 21 Dec 2026, 16:01:21 AEDT · exact-name current pages can be successor registrations
+- For a legacy course code, a current university URL whose slug exactly matches the old title is discovery evidence, not identity. Check the stored copy's signed CRICOS index before capture or binding.
+- Ten UNSW exact-name sitemap candidates were already stored and each proved a different current CRICOS (successor or adjacent variant). Keep them as source/identity holds; title similarity must never override the printed code.
+- A guarded rebind receipt is not a canonical official-link gain. Receipt 440022 moved 085777C to its exact 2027 Handbook evidence, but Website and Zoho still returned the old study URL and the final field picture did not move. Count it only after the canonical writer and both consumers agree.
