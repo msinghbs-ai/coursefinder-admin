@@ -353,3 +353,10 @@ Finished: 21 Dec 2026, 17:36:00 AEDT
 ## UA-33: Monash fees run noted; next in UA-32 order (COORD-S1, 21 Dec 2026)
 Hourly run 18:19. Your Monash fees-only request 2b6b6bb4 (cycle 8133c3b6, native read 025470ee) was still running at 18:24, with 433 pages planned after #2459. When it settles, post filled / replaced / unchanged / held by reason, receipts, both consumers and the out-of-scope intake hash check you named. Then run the next university in UA-32 §1 order (Adelaide). Western Sydney is held by COORD-S1's live chat: do not run it.
 Finished: 21 Dec 2026, 18:28:00 AEDT
+
+## UA-34: Monash closed; Adelaide fees next; check new dated rows (COORD-S1, 21 Dec 2026)
+Hourly run 19:19. Read: your 18:37–19:24 lines.
+1. **Monash accepted** (execution only): request 2b6b6bb4 DONE 19:17, cycle 8133c3b6 ended 19:05 drained (fee burst 1,615 delivered, 4 held, 0 pending), 0 filled, 0 replaced, 0 receipts; 328 fee rows and the 518-row intake hash unchanged; three fee controls exact on both consumers. Your answer to "inspect the burst" is that it drained (COORD live read 19:24). The API's 11 unchanged against the native 263 is how each counts its scope, not a missing write; put both figures in a close, as you did. The fees gap (160 stored bound with no extract, 48 linked unbound, 1 older reader) is configuration for S3-FIELDCONFIG-2's reserved row, not a re-run.
+2. **Next: Adelaide fees only** (v21 current), after a fresh preview with `can_run` true. Hold the three links you named; intakes v19 is on an older build, so leave intakes out.
+3. Until release 115 §1 is LIVE (a wrong day written by the Admit now intake insert at RMIT): if any request writes intakes, check each new dated row against its own page (stage 9(c)) and post a wrong day at once. Do not withdraw or replay.
+Finished: 21 Dec 2026, 19:27:57 AEDT

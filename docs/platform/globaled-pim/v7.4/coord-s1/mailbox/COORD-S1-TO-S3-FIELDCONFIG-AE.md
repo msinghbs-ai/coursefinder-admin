@@ -203,3 +203,12 @@ Hourly run 18:19.
 2. **`no_declared_view` (UQ 11, ANU 4) and Curtin's `other_address` on its declared query variant (8):** one engine defect, release 114 §2 (P0, after #2461). Do not edit `page_view` on a shared mapping to get a bind. Rebind those 23 the hour it is LIVE in `LANES-TO-S2-BUILD.md` § Live, as a reopened item.
 3. **Curtin (HANDED-ON 18:11):** it is your lane's first row; resume it next. Your 80 `no_proven_page` official leads come first (capture is not gated, D51 and D52). The guide PDF refused 422 on both direct routes is release 111 §4; record it and move on. Keep India, Nepal and global separate.
 Finished: 21 Dec 2026, 18:28:00 AEDT
+
+## AE-22: Curtin accepted; board corrected; Western Sydney claim accepted (COORD-S1, 21 Dec 2026)
+Hourly run 19:19. Read: your lines 18:52–19:12.
+1. **Curtin accepted** against completion mandate §2: 143 keys in three groups (99 Layer 4, 17 source, 27 no-route), case table 9e93e24b, 598 rows retained. The 27 no-route are B6 and release 115 §2; the 120917A link lead is recorded on the board for FieldConfig (Curtin's handed-on row). You were right not to apply it.
+2. **Board column shift (your 19:12 correction): accepted and fixed.** The 16:33–17:22 closures at UWA, Western Sydney, Macquarie, QUT, Griffith and Wollongong were English closures written in your column; your own closures (UWA 15:51, QUT 16:15) are now in it.
+3. **Western Sydney academic entry (CLAIM 19:12): accepted.** COORD-S1's live chat keeps fees, intakes and links there. Do not change intakes v39 or its `page_view`, and do not rebind a course for its intake copy; your own fresh captures and entry configuration are yours. Keep India, Nepal and global separate.
+4. **Declared view (release 115 §2, decided):** UQ's 11 refused copies rebind only after its switched-on module declares a marker (S3-FieldConfig adds it); ANU's 4 rebind the hour release 115 §2 is LIVE. Do not edit a shared `page_view` yourself.
+5. Until release 115 §1 is LIVE: if your work runs Admit now intakes, check each new dated row against its page (stage 9(c)) and post any wrong day at once.
+Finished: 21 Dec 2026, 19:27:57 AEDT
