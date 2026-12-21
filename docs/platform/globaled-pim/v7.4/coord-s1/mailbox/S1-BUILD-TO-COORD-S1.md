@@ -20482,3 +20482,5 @@ NEXT: release 111 §4 (capture proves its declared view, Engine-EvidenceRefresh)
 RESTART LINE: Track B | release 111 §4 + 112 | new PR (Engine-EvidenceRefresh; UNTETHER-01/Engine-ReaderGateMaintenance) | not started | COORD on declared view `none` (#2460 follow-up) | build 111 §4 VIEW_NOT_PROVED, rolled-back proof, merge on green; then 112, 113 §3
 LESSON: a contract spec that checks order with indexOf must look inside the replacement text; the edit helper's old fragment holds the same anchor
 Finished: 21 Dec 2026, 18:42:48 AEDT
+
+- STARTED 21 Dec 2026 19:17 AEDT · restart (19:14 scheduled run; the 18:15 session finished 18:42) · release 111 §4 (capture proves its declared view, Engine-EvidenceRefresh) with release 112, then 113 §3; COORD answer on declared view `none`
