@@ -192,3 +192,54 @@ Unsaved scoped trial 68864402-1294-4659-8ea8-682bebeb0d57 read 21/21. 058615A no
 ```
 
 Register readback verified 11 review notes, six university codes (GD074, MC111, AD007, GD168, MC213, BP366), and the two status cells. No change to published values.
+
+## RMIT University (RMIT) · §0 and §4f checkpoint · 21 Dec 2026, 15:35 AEDT
+
+HANDED-ON · S3-FIELDCONFIG-2 · RMIT University (RMIT) · 8e1adb6c-e069-43db-9584-bd054255e702 · 21 Dec 2026, 15:35 AEDT · claim remains open. §4 31 → 31, zero course or value additions so far. §4e 5 pages, §4b 0. Two new captures, zero unchanged recaptures, two credits including children. Rules 461 and 462 kept per FC-36. No activation. UniAdmit posted 15:26 AEDT.
+
+Continue status only on 0a05c4fd-4503-4e1a-b598-542cbdd55f83 (child 16041c32-aed2-4c79-8fb7-4900169f4c34, admit step 0 published). Do not replay. Verify §4b, §4e, §4f on settlement. Then resolve the six unbound addresses against distinct own-code pages and keep the P0 checks from #4254. Provider intake keys control words in calendar decisions but cannot scope another teaching calendar. B6 remains open for seven VET cards. No calendar change. If release 107 P0-b (#2460) is LIVE in the direct mailbox, take the existing 52 Western Sydney pairs through bind, signed active read, governed intake admission, §4b and §4f immediately without capture. Then resume RMIT.
+
+### 507 active courses
+
+| Field | Filled before | Filled now | Settled | Open | No outcome |
+|---|---:|---:|---:|---:|---:|
+| academic entry | 326 | 326 | 4 | 170 | 7 |
+| campus | 507 | 507 | 0 | 0 | 0 |
+| deadline | 2 | 2 | 303 | 202 | 0 |
+| delivery mode | 404 | 404 | 0 | 0 | 103 |
+| description | 247 | 247 | 0 | 260 | 0 |
+| duration | 507 | 507 | 0 | 0 | 0 |
+| english | 498 | 498 | 0 | 9 | 0 |
+| fees | 382 | 382 | 9 | 117 | 0 |
+| intakes (dated) | 266 | 266 | 73 | 186 | 0 |
+| official link | 388 | 388 | 0 | 44 | 75 |
+
+Counts are the §4c query as returned. Settled, open and filled can overlap. AE counts only active rows here, while broader coverage is 333. Profile unchanged, 97 active scholarships of which 43 published, 1 open Layer 4. UniScout mapped, probe 8f1fbb57, no approved run gate or view change. No start.
+
+| Field | Class 1 / 2 / 3 / 4 / 5 / 6 at claim and checkpoint |
+|---|---|
+| Fees | 382 / 0 / 0 / 27 / 98 / 0 |
+| Intakes | 266 / 36 / 4 / 103 / 98 / 0 |
+| Links | 388 / 3 / 0 / 18 / 98 / 0 |
+
+§4 checks before → now. Earlier board rows outside the rolling window do not count as gain.
+
+- intakes OFFICIAL_COURSE_BINDING_MISSING 13 → 13
+- intakes TARGET_YEAR_UNPROVED 12 → 12
+- intakes FIELD_ALREADY_FILLED 3 → 3
+- fees OFFICIAL_COURSE_BINDING_MISSING 2 → 2
+- deadline FIELD_ALREADY_FILLED 1 → 1
+
+### Ladder and differences
+
+- Nine title matches among 409 pages, seven conflicting CRICOS and two protected. Of 36 class 2 intake matches, 23 print another code, eight have multiple codes and five lack an individual printed code. The 15 missing binding checks trace to six addresses, four majors plus GC180 and GD158. Do not bind another registration or infer an absence.
+- Active reads 0f8e9298-a31c-49e4-9ee4-a658d5584238 (24) and 73c055b5-b812-42a8-bdc7-485c0e02de4f (77) completed 101/101. No additional eligible date. 62 exact-code continuous intake pages already classified not_on_this_page now mirrored with addresses, dates and evidence in RMIT 2027. Description read ec57ce2b-c447-4a2b-a747-40fc5e3779ed, 52/52 sections traceable to stored text after whitespace normalisation.
+- Two new captures, both closed. Vocational calendar 9441d445-6cfb-4fe3-8bd0-a276a7fcc1b6 (47,317 → 47,316), original schedule aa83815e-3ce5-4a18-916f-bc417d9e2d7b (47,274 → 47,273). No reuse within those two captures. Separate stored-copy reads consume no capture credits. Stage 8 used five stored pages. No AI spend.
+- FC-36 configuration check. No provider intake keys set. calendar_start_words and calendar_skip_words affect calendar_decision_record_v1, date follows the start label. Here the day precedes “classes begin”. Neither sets a teaching scope or changes calendar_v1. period_aliases and calendar_sources operate on Rule B, central_term_layout and term_row_layout on deadlines. None isolates VET from HE. Existing ENGINE line stands. VET controls 120663G, 119064G, 103390B, 104848J, 094157A, 110048B, 107883D.
+- Stage 8 started 15:23:21 AEDT. Link pass 376 unchanged, 95 unbound, 33 identity, three Layer 4. Child cycle fd725019-ae9e-43d5-a903-ac2d631b10ac, fees job 0006ea3e-1a1c-4756-9cc2-ca4cfc52bf74 5/5. Four print different codes, one prints none. C23 passed, published 0. No use of fee reads to prove deadlines. No new §4b receipts or direct job IDs to verify.
+- First fills 0, partial improvements 0. Added and removed course/value keys empty at checkpoint. 507 catalogue URLs agree with the register, no new fee writes, two 2027 deadline courses unchanged on both consumers (093570G 2026-09-18 and 116393C 2026-10-23). Two full snapshots of link, fee, intake and deadline keys after the child admit step agree. Request still open at this checkpoint.
+
+### P0 historical row provenance
+
+- 058615A July row 99795e3c-86a7-4b5a-8daa-b938e7aa0d38 uses e64db1f7-a525-49d3-8a6f-30081637128c. Signed 0f6776a1 prints 058615A. Domestic February and July, international February only. March row b631c3c7-6219-4310-8cb3-afeaba4b7770 uses a different copy 69924b5a-95df-4286-868c-dd31ad5a43c3 with February and July in both cards. Keep those sources separate.
+- 107036K July row ddb5faef-a38d-4b85-b765-57b70e2fb9f7 and March row dbac15e7-aaf3-4c8d-be36-dc752b3bca10 use 81871914-33f1-4010-bd74-43aa3e30a281. Own code present, domestic February and July, international Not applicable. Historical sources 69924b5a and 81871914 verified with page_text_v1 847fb8d3-295c-4370-8d01-1de51d6824db (2/2). No consumer edits.
