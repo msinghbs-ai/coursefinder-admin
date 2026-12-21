@@ -314,3 +314,64 @@ Next: check § Live first. If #2460 is LIVE, execute the preserved Western Sydne
 | Admission | none, registration and parser route remain held |
 
 No value or outcome was set by hand. The existing PDF parser refusal is retained.
+
+## 21 Dec 2026, 16:42:52 AEDT · P0 RMIT fee source identity · S3-FIELDCONFIG-2
+
+These 52 RMIT cases are separate from both FC-37 and the Western Sydney copies. Each current 2027 fee points to a hash-matched, untruncated stored read returning only the quoted other CRICOS. Website and Zoho course lookups agree on every amount, year and basis below (total is returned as course_total). This flags attribution risk. It does not prove every amount wrong or imply search visibility. Keep the original sources and reconcile through the governed correction process. Do not republish from these copies. No manual remediation, no withdrawal by this lane.
+
+Targeted page_text_v1 job c3470d25-fab8-4b26-a107-88b14fec566f on 48 existing fee copies gave 45 conflicts. Excluded from this finding were 093313B (multiple codes), 103229M (no code) and 103234C (own code). Seven additional cases had existing corroborating text and fields reads. No capture. The screen is targeted, not a clean bill for other rows.
+
+| Course | AUD 2027 on both | Sole source CRICOS | Fee row | Evidence | Text job | Fields job if checked |
+|---|---|---|---|---|---|---|
+| 006593K | 43200 annual | 096092G | 13c274ae-5a1a-49a4-a995-6949f779928f | fd3c53b7-d0b1-4f7f-b36b-2f4662f3e436 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 0100708 | 48960 annual | 120689H | 12ada16f-6269-456e-bf3b-70d9b806de21 | faf4278b-74de-4d45-b133-bc81a370b953 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 0100991 | 40320 annual | 116297C | 22d52e5e-dd8f-472d-85c4-1b6a1e008c07 | 1be96a7b-2ccf-4830-ae30-bd3d0870a415 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 022041J | 48960 annual | 111188D | 7f628913-9bb6-46f3-9c59-0a5b0a7d0c70 | fbc88950-2fca-425b-bf21-57666d9813c1 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 023212J | 45120 annual | 114027H | 11035937-bd59-4b8c-baa5-de87f2c366f7 | 8f8c8e56-31b7-4678-8ce5-0f77a059eaaf | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 055526D | 47040 annual | 116688K | e8d460f2-0b7c-49be-976c-b8adf5ddbaa5 | 4165deaf-547c-4a15-b667-50d8a49ce332 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 056416B | 45120 annual | 116912G | 005a6a7e-adf9-4677-8a83-0c04d7a7f583 | bd5139bd-14fb-4df7-83f9-a203286668ba | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 061076G | 45120 annual | 110797J | e02ecdac-514b-44c5-8483-12ffe52c5236 | 63e24cb0-d4b4-4ab8-90fa-0eedcae9d6fe | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 068159D | 47040 annual | 110985E | 2036aad8-deca-4ca3-9ad3-13c085e9a004 | b94e4a86-d663-4ebd-b804-e999152a5763 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 068389A | 45120 annual | 110803E | 88b25f73-82d6-4102-9e7f-3b8f89b3d9a3 | 5787eec8-72b3-4de6-b215-7ae8c31300e6 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 071307D | 41280 annual | 113595F | b8477174-778f-4a8c-a0e2-9016abeeac5f | 5a7de96c-feb9-47ff-81ba-1a8f80fef49b | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 071869C | 38400 annual | 113597D | c1ae8233-193f-4d5d-804f-0f8d0967d284 | b9b432e4-27dd-414f-ac05-c5dac9000eda | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 072752G | 49920 annual | 116507J | 88d78f3d-8661-4f60-8369-d909ee508b31 | 883a7167-e7b7-42b6-a6b1-c2dae7a0f046 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 076962K | 45120 annual | 116912G | 2388d1ba-6037-4eed-8e6c-2c7ddd31bb29 | fdcdaa12-df1c-447f-9acc-6cc07d470f05 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 077047D | 55080 annual | 111189C | 71d756cb-2908-43be-87d8-71225915d4cd | faf63dc4-db64-4f72-bc2c-2b5422d7bc92 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 077517A | 50880 annual | 113702H | a1bedc8c-c347-4f5f-98f9-ddd09fb85202 | 0e162083-eb68-42e9-a265-1a879bbfc6f8 | e2633eb5-1b40-457a-b1ec-e808f98ac1d6 | d735e355-30a1-49db-8d90-5ae416d3a05f |
+| 079593F | 41280 annual | 121286H | 9f4a0b1e-2381-40e7-9774-7d62c1db8fc4 | d9dfc7a5-de68-486a-91ce-64f524b6b775 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 079597B | 48960 annual | 110990H | f5657bcd-ae6d-4db5-aa57-858f5ca6344c | 108c283b-fd76-4f32-8a90-2145bb0ddeba | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 079598A | 48960 annual | 110993E | 76d8a7ae-05bd-4d2f-9d43-d34d762ab9a9 | 5bd2b88f-3583-4d1a-beb2-64299d60e276 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 079625C | 48960 annual | 110995C | b9cd6da6-fd9d-4bbf-8cce-2d3310a1b396 | bf084bde-2cd9-44fa-a6e5-880aced86c6a | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 079626B | 48960 annual | 110997A | f1101e82-28d7-4e9c-a712-a5d481a8cb8f | 0d756aa8-d8d5-490a-873a-5682b3cd599c | e2633eb5-1b40-457a-b1ec-e808f98ac1d6 | d735e355-30a1-49db-8d90-5ae416d3a05f |
+| 079627A | 48960 annual | 110998M | 8202225c-e6f6-48c8-8a14-6d5f35ef4cf4 | 225bc314-0a73-4748-b567-5a18565055c6 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 079629K | 52632 annual | 111186F | a771a5a6-fd2d-4e53-b46d-f4862a933925 | 093e76f2-7be1-4ab7-a028-5a268773aa70 | e2633eb5-1b40-457a-b1ec-e808f98ac1d6 | d735e355-30a1-49db-8d90-5ae416d3a05f |
+| 079772C | 48960 annual | 110989A | 27bfb571-7818-4ee5-b6fc-20c74e41f1d8 | 8937f88b-a7bc-4365-a699-f6f04f51013e | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 079773B | 48960 annual | 110991G | d33d5d4d-e99b-42a1-8c27-9b1fabf3c1de | 1f037caa-daea-41d7-bbeb-43c77a1ea26b | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 079776K | 48960 annual | 110996B | 40131e76-ca1b-45aa-bc73-5d56f70305f0 | 1e29ef98-89e9-4aae-be00-01667737eaf1 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 079778G | 53856 annual | 111187E | 7fe45500-d1b3-4bd6-88ad-25ce37d45dee | aaef3e4e-6ebe-415d-a158-629b55527c86 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 079786G | 45120 annual | 117799F | 7c321753-11dd-459d-863a-165d5f53748d | 96fd8d2b-7aa8-49ec-afb9-bd7f00685d8b | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 079791M | 49920 annual | 114028G | d622ba9f-bafe-4aa6-b2f7-b04765421070 | 74e0b44f-6752-4a0f-8572-78faaf159bdf | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 079936K | 49920 annual | 116508H | 8e82c967-98a0-48ba-b1ff-6ce6d688613c | 22113af6-6241-4078-b3e4-69808a994b97 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 079937J | 49920 annual | 116510C | d8d8571c-6678-470a-a1a8-ec6d6f624168 | 573eb9c3-9050-490f-8958-5454239545d9 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 085025K | 25440 total | 113704F | fe250f83-d3a8-4f81-832c-5b65c49c50ac | 809d81c9-af85-46ee-88b7-35f92f4bdbbf | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 098561A | 24500 annual | 114569M | ebc7c8d6-646a-421e-be7d-0034eba6b68d | 12ec78fd-07f6-43a8-a45a-6b0564d5e946 | 0f6776a1-f48d-4118-b4c9-9b2fb5938972 | cc1e7248-91a2-49e5-8537-6a62fcb6db74 |
+| 103214G | 45120 annual | 110801G | 78b87c19-23f2-4b87-a548-976c61fb858f | 134af9eb-a682-4a6b-9cb9-8873bacdbc98 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 103217D | 45120 annual | 079084E | faceaf44-c841-4109-8511-8271e84fe61b | 035830d0-fa1b-45a1-b54e-8b635abae494 | e2633eb5-1b40-457a-b1ec-e808f98ac1d6 | d735e355-30a1-49db-8d90-5ae416d3a05f |
+| 103218C | 54060 annual | 078873F | 191d4b0e-bbba-4c36-bc18-102fc00c5906 | 5ab4c7b5-aa3e-4fca-b966-a3b28a97fc1e | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 103220J | 45120 annual | 084348K | e630b018-ec0f-4b8a-ad9d-f95aadb1f662 | 0f1a4927-22f0-4b83-bfcd-9a8b5583da1b | e2633eb5-1b40-457a-b1ec-e808f98ac1d6 | d735e355-30a1-49db-8d90-5ae416d3a05f |
+| 103221H | 45120 annual | 083948E | 548b8ad7-3110-4490-97ad-ffd0344dea76 | 84146b56-6739-493d-a8bc-8e94de4b31d8 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 103222G | 45120 annual | 083949D | 5fb48e19-49c2-4adf-9649-a33125cafe4f | e98b5b80-9571-4bf2-a240-1b91859bbeda | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 103223F | 45120 annual | 084351D | 4942e2ea-c735-427a-b4c9-0f29a58a9866 | d5d6c905-9f3b-4326-b157-18392fa5816d | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 103224E | 45120 annual | 088089C | e79c15a7-7a67-4181-b317-9a9c9598e409 | 9323583a-0a5e-4ce2-8ec5-27daba912a92 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 103226C | 24000 total | 084668E | 68c9a341-b444-4201-b3e2-5d7ed715a530 | 4d600602-6ad4-484b-9333-8345c0fece6a | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 103227B | 41280 annual | 079932C | f14eb0b2-9d1c-4cc8-8e81-efc6358f0e6a | f07f31b5-6923-47b7-a480-4a389c485c8c | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 103228A | 41280 annual | 079595D | 34b2de4c-7f3b-4016-8850-e6c19c60f680 | 755bcbef-97fd-4b53-bbfd-cc0fab8f9445 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 103230G | 45120 annual | 110797J | f7af96ad-75e9-4a52-bb1c-d40f329c0396 | adb4cee5-b12c-4171-a423-59f34785ec2d | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 104982C | 48960 annual | 080000D | fd5c87a9-11ec-47f2-a0e6-e09e3b9a2a95 | ca52d51e-d9d1-42e6-8a59-187f97e5ee38 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 105817H | 26750 annual | 120664F | fcb761d0-e5de-4e5c-a20d-a34eae613fdc | 3d53a85b-1493-4fec-b803-277368167613 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 108040F | 26000 annual | 120663G | dc593930-f3f3-4fd9-ad4b-fa6a0731a73e | 488eabfb-c2e1-441b-9cff-f9f0fef4434f | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 108624D | 48960 annual | 110992F | ce250f8a-a528-496a-b475-8a76e054adab | f8ce6632-65c7-4a75-80f9-3f85db088319 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 108797E | 72767 annual | 111190K | 0a26be71-8ebc-418f-9b87-ee82b2b00a4c | 8f58c922-cfb4-42e3-9106-777c923fb834 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 110047C | 25500 annual | 120662H | adf713cb-1909-483b-821d-84affbeb3d9b | 88edd748-50e4-44e1-b2ed-9a70ae66c31f | c3470d25-fab8-4b26-a107-88b14fec566f | — |
+| 119171D | 24500 annual | 114569M | d6019022-40b0-4019-bd07-196f0580d2b1 | c565dc51-0f3d-4d7c-9e42-f69f78c76f42 | 01217128-f3ec-4701-8754-e2a2fd64e191 | 4cb6eff9-2014-4149-8db0-8b96477eb738 |
