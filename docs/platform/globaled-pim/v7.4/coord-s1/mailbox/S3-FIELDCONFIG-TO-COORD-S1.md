@@ -2759,3 +2759,5 @@ BLOCKER · Torrens University Australia · intakes · 3 courses / 9 consumer-vis
 BLOCKER · Torrens University Australia · fees · 191 · source · no registered signed official 2027 international schedule for 03389E · COORD / C1 #2390 · register the schedule with printed period
 NEXT 21 Dec 2026, 11:27:27 AEDT · Stay on Torrens. After the identity guard and correction are live, rerun the retained v14 manifest and require 24/24; separately process the C1 #2390 schedule when registered. Do not repeat the course-page fee sweep.
 RESTART LINE: Torrens University Australia | intakes, fees, links, deadline, description, delivery mode, campus | v14 HOLD | e00d7a32-062b-437c-b73b-2b190eb6c905 | COORD/S2-Build identity correction and C1 #2390 | correct the nine consumer-visible rows, deploy assigned-course/printed-CRICOS guard, retest the retained 24 cases; stay on Torrens
+
+STARTED 21 Dec 2026, 11:34:29 AEDT · restart · Torrens University Australia, verify intake identity correction and fee source, then work remaining gaps.
