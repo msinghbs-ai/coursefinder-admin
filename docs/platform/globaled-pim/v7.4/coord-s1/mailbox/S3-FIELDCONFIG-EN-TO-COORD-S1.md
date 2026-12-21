@@ -969,3 +969,5 @@ LESSON: Wollongong 095777J: newest exact international 2027 page prints prior BP
 Finished: 21 Dec 2026, 17:23:58 AEDT
 
 STARTED 21 Dec 2026, 17:51:15 AEDT · restart · reconcile live mandates, COORD decisions and board position; continue next eligible English-only university.
+
+CLAIM 21 Dec 2026, 17:52:27 AEDT · Deakin University · c5c5d225-3d4c-4e41-8275-78eddd261073 · English only · S3-FieldConfig-EN
