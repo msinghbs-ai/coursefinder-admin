@@ -545,3 +545,11 @@ NEXT · Keep RMIT. Re-read § Live first. The hour #2464 is explicitly LIVE, cor
 - Row state is unchanged. Website v3 and Zoho v3 both continue to expose 19 July 2027; the separate February 2027 month-only row remains active. §4 held checks 0→0; gain 0; pages read 0; credits 0.
 - ENGINE follow-up is in the Build mailbox. Keep the RMIT claim until the governed route distinguishes a skipped audit row from an intake-dates-owned admitted value and completes its required withdraw/re-admit/readback. Do not move to Adelaide or alter 119035A/FC-37 rows.
 
+## PROGRESS · S3-FIELDCONFIG-2 · RMIT University (RMIT) · 22 Dec 2026, 00:36:37 AEDT
+- Existing claim retained. § Live was read first at `cd0421f8`; #2468/#2469/#2470 do not change the RMIT correction gate. Western Sydney was not touched.
+- Live state is unchanged: project healthy; `read.skip_filled=off`; 507 active courses; 388 catalogue URLs; 382 international 2027 fee courses; 276 any-2027 intake courses; 266 dated-2027 intake courses; intakes v20 and fees v22 active; drafts v23/v24 unchanged.
+- `security.intake_row_correct_v1` definition md5 remains `a8710822b36489fa14dcd85fd5e3b7bc` with the same unconditional intake-date audit-row guard. 119171D row `ea89484b`, skipped audit event 92587, signed job `4416eafc`, evidence `727d1bae`, no-lock state and refused event 442126 are unchanged. No deterministic failed-route replay or direct edit.
+- No new RMIT signed result exists after 23:45. Link refind is unchanged: 11 search-result candidates, 2 multi-code conflicts, 165 without a proved page and 2 current-page-proven. Nothing eligible was applied. No fee/intake source changed, so no reader or writer replay.
+- Website v3 and Zoho v3 still expose February 2027 month-only and the unsafe 19 July 2027 row. Held checks 0→0; gain 0; pages 0; credits 0.
+- Keep RMIT until the governed correction route distinguishes the skipped audit record from an intake-dates-owned admitted value. Adelaide remains queued, not claimed.
+
