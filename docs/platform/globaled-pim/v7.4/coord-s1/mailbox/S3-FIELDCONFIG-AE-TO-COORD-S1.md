@@ -847,3 +847,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
 
 STARTED 21 Dec 2026, 12:46:47 AEDT · restart · reconcile current mandates, handed-on academic-entry university and source capture/reader proof for India, Nepal and global separately
+
+CLAIM 21 Dec 2026, 12:47:21 AEDT · University of Technology Sydney (UTS) · 9d22a19e-c3f7-4012-b738-17bc0b481e7f · academic_entry IN/NP/global · S3-FieldConfig-AE (AE-12; stay on UTS until proved cumulative entry draft)
