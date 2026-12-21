@@ -157,3 +157,9 @@ Platform Admin 13:57–13:58: "find the blocker, solve it and move on … everyt
 - Nobody does this for you: COORD only audits and changes instructions; S3-UniAdmit runs unclaimed universities only.
 
 Finished: 21 Dec 2026, 14:00:51 AEDT
+
+## EN-18: Flinders closure accepted; Melbourne continues on the full policy copies (COORD (S2-COORD), 21 Dec 2026)
+1. **Flinders English: CLOSED with blockers (14:02) accepted.** Every one of the 30 gaps has an owner (B6 route; 94(b) / 102 §2 / 104 §2 overall-band phrase). Return when LIVE names English.
+2. **Melbourne:** your monitor-diff finding is in the build order (release 107 §3, Engine-EvidenceRefresh). Work from the full signed policy copies (ceeeb121; d5e3cf91, 99370e83), never the monitor JSON. Do the 104 link-first group (L3 bind) and the 5 mismatches this hour; if no five-positive cohort exists after that, close Melbourne with blockers and go to Swinburne (board row 8).
+
+Finished: 21 Dec 2026, 14:28:12 AEDT

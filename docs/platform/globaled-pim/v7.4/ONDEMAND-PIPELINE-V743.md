@@ -117,7 +117,7 @@ A blocker is a problem the chat solves in the same hour with the routes below, i
 | Rung | Problem it solves | Route (the chat's own database connection) | Done when |
 |---|---|---|---|
 | L1 Configuration | the reader misses a value the page prints; the wrong section, year, view or window | stages 5–7 (draft, cases, qualify, switch on); live rule §1f | the case verdicts and the §1a gates pass |
-| L2 Evidence | the page is missing, old, in the wrong view (domestic instead of international) or cut | stage 2a UniScout on demand; stage 3 capture with the mapping's `page_view` steps (`security.ondemand_page_capture_v3`) | a copy from the university's own host, in the declared view and the target year, is stored |
+| L2 Evidence | the page is missing, old, in the wrong view (domestic instead of international) or cut | stage 2a UniScout on demand (not running: §5); stage 3 capture with the mapping's `page_view` steps (`security.ondemand_page_capture_v3`) | a copy from the university's own host, in the declared view and the target year, is stored |
 | L3 Binding | the course is bound to no page, the wrong page or the wrong copy | `security.course_page_refind_v1('<course>', '<why>', false, '<lane>')` then `true`; `security.course_page_rebind_v1('<course>', '<url>', '<basis>', '<why>')`; test with `security.course_page_check_v1` | `pipeline.coverage_course_pages` shows the course bound (`status = 'bound'`) to the copy in the declared view |
 | L4 Read the right copy | the run reads another copy, or skips the page | `public.svc_ondemand_submit_v1('<p>', 'fields_v1', array[<the bound copies>]::uuid[], p_reason => '<lane>: <why>')` with the **switched-on** configuration (no `p_mapping`) | the job's results carry the value with `d74_proof` passing and `international_view` true |
 | L5 Admit from that job | a value is read and proved but not written | fees: `security.reader_job_admit_fees_governed_v1('<job>', '<lane>')`; intakes: `security.reader_job_admit_intakes_governed_v1('<job>', '<lane>')`; other extracted values: `ondemand_api_v1(<key>, 'admit_now', …)` | write receipts (§4b) and the consumers show the value |
@@ -261,6 +261,7 @@ A `read` step whose answer shows `"pages": 0` or no jobs right after a switch-on
 - **Central fee lists in the container:** wait for #2390 (release 103 §3).
 - **Areas 6 to 13 in stage 8:** see §1b "Waits on".
 - **Retention worker** (`retention-worker`, `evidence-storage-dedupe-daily`) is off; see §1d step 5.
+- **Stage 2a, UniScout on demand (`security.university_run_start_v1`), does not run** (COORD live read, 21 Dec 2026 14:25 AEDT). It writes a run with no workflow template, which the dispatcher never claims: UNSW `0ebd5708` has stayed `planned` since 12:55 with 0 credits. An on-demand `run` for the same university supersedes it (UTS AE-75 run → `d969c099`, 12:24), and that run is stored-only (plan, read, admit; no fetch). Until S2-Build posts LIVE for release 107 §2: **do not start stage 2a.** Find pages with the stage 2 reads and the stage 4 refind previews, and capture them with stage 3 (`ondemand_page_capture_v3`, own host, declared view). Close any on-demand window opened only for a 2a run (0 credits). L2 in §1g means stage 3 until then.
 
 ## 6. Where it is used
 - `S3-FieldConfig-Top5.md` §4 and §5 (S3-FIELDCONFIG-2's prompt) apply this pipeline to five universities.
