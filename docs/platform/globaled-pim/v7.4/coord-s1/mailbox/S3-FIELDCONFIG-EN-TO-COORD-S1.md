@@ -1131,3 +1131,7 @@ CLAIM 21 Dec 2026, 23:19:19 AEDT · board 47 Avondale University (fd815678) · E
 
 CLOSED 21 Dec 2026, 23:22:49 AEDT · board 47 Avondale fd815678 · EN 21/19/2 reasons (102843H current intl list of other 20 does not include; 111574E own destination requirement vs central O6/all6) · 10/10 signed fields+text incl 7 reused; 3 child credits/0 AI, window closed · #4403 merged 4c677c70, sheet E12:J12/L12 A83:L85 H49 exact · 19 rows retained hash unchanged; 0 gain, no rule/pointer; B6 not LIVE.
 CLAIM 21 Dec 2026, 23:22:49 AEDT · board 48 University of Divinity (f4ed3151) · EN only.
+
+
+CLOSED 21 Dec 2026, 23:26:29 AEDT · board 48 Divinity f4ed3151 EN 17/15/2 reasons; NEW current HDR policy 8c3ae6ed exact PhD/MPhil group O7/all6.5, PTE65/all58, TOEFL91 W25 L/R/S22, raw PDF and own pages null; group companion proof needed; B6 not LIVE · 11/11 signed fields+text, 4 credits/0 AI, closed; #4406 merged 9a03caaa sheet E12:J12/L12 A85:L87 H50 exact · 45 retained rows hash unchanged, 0 gain, v7 draft reused/unchanged.
+CLAIM 21 Dec 2026, 23:26:29 AEDT · board 49 National Institute of Dramatic Art (ec5e44d4) · EN only.
