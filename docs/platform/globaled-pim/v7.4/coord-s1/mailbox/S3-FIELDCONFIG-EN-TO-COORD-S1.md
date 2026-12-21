@@ -749,3 +749,5 @@ NEXT: Monash English handed on; COORD please confirm blocked closure of v30 unde
 RESTART LINE: Monash | english | v30 saved cumulative proof-ready, v29 active fees/intakes | 6043b983-1ca2-4ed3-a376-3f0ab4929316 | release 101 §1 QA PASS or COORD blocked closure; all 14 reasons in university record | no replay; if gate live set eight exact cases and hand to COORD, else COORD closes with blockers and RMIT next.
 LESSON: Overlapping restarts must reconcile the immutable saved-version job, source identity and active pointers before any save or test; use the earlier hand-over instead of duplicating work.
 Finished: 21 Dec 2026, 11:51:07 AEDT
+
+STARTED 21/12/2026, 11:53:56 AEDT · restart · English-only; reconcile Monash v30 handover and COORD decision; verify reader coverage and continue ordered university loop.
