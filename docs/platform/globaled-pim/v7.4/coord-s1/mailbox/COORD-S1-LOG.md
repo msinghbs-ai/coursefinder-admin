@@ -715,3 +715,4 @@ Finished: 21 Dec 2026, 15:25:12 AEDT
   - Removed: GitHub run 50704266391 (completed, nothing to cancel).
 Signed: COORD-S1
 Finished: 21 Dec 2026, 15:28:06 AEDT
+- 21 Dec 2026, 16:16:20 AEDT · COORD-S1: Platform Admin 16:15 (S3-FIELDCONFIG-2 gave no restart prompt and looked unresponsive). Checked: the chat is alive (STARTED 15:03, 15:55; RMIT claim; outbox to 15:55). Its footer had no restart line because `S3-FieldConfig-Top5.md` §5 (8) said "footer only" (14:58). Lane instruction changed (standing order §2a): footer ends with the restart line; a progress line every 20 minutes in a long turn; the stale Western Sydney step replaced by "bind the 52 the hour #2460 is LIVE". RMIT 15:31 P0 lines (2 courses showing 19 July 2027 on both consumers though international cards say February only; 9 courses whose annual fee is half the printed total with annual_is_derived false) are not yet in the build order: the 16:19 hourly run folds them. Signed: COORD-S1
