@@ -804,3 +804,5 @@ A current `description_v1` read can return plausible course text even when the b
 - Never pass a NULL address to a rebind: it binds a NULL page (release 120 §2). Build the address list first and check it is complete.
 - A plain direct read of a Sydney course page stores the domestic view; the international values need the v43 click steps (`ondemand_page_capture_v3` with the mapping's `page_view.actions`).
 Signed: COORD-S1
+
+- 21 Dec 2026 • Murdoch academic entry: international audience query alone leaves country Australia. Sequential selector clicks produced distinct same-URL evidence, India 49281939 / Nepal 971dbe89; signed e3784f0e, fields 90f5ad9e no typed entry. Explicit 0102135 visible but codes[] empty in text reader. Country rows and global alternatives separate; GAC 2.6 sits in English column. Retain all nonterminal rows; distinguish proposed from active. Source hash separation confirmed, current fields 32 reads/17 reuse; B6 118 §6. Mandated coverage includes proposed so report strict active separately. Parent window alias failure: 1 research child auto-closed, no leak; verify parent success before capture.
