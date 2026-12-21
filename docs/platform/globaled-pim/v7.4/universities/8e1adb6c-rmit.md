@@ -608,4 +608,4 @@ STARTED 22 Dec 2026, 05:39:22 AEDT · hourly restart · RMIT University (RMIT) �
 - Signed exact controls retained: 079595D and 079932C A$41,280 annual; 092331G and 115036K A$47,040 annual. Each quote is stored with its evidence; Website v3 and Zoho v3 both read the same 2027 amount and annual basis for all four controls.
 - No Firecrawl window or source capture was opened: 0 capture credits. Stored-page reader estimate for this restart is US$0.397.
 - Keep RMIT and continue the §0/§1g ladder for remaining links → fees → intakes. Intake configuration remains held by three comparison pages without page text and one unmatched admitted intake date. Adelaide remains next only after RMIT closes.
-
+STARTED 22 Dec 2026, 06:33:26 AEDT · hourly restart · RMIT University (RMIT) · existing claim retained; no duplicate; Western Sydney not replayed.
