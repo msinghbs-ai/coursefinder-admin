@@ -1288,3 +1288,6 @@ NEXT: Adelaide only. Poll existing request every five minutes until terminal; ve
 RESTART LINE: Adelaide | 2d832940-9521-4aa3-a5eb-0132d34fb1bc | running/read; native 6b7f1081-1266-40dc-a89a-265f89dc6a94 cycle 1494e634-ac2c-470b-9fe6-3efa92f9acdf admitted, not ended | fee burst 4e86874b-d0fd-4683-a362-858ac21b84a3 117 pending | status ONLY never replay; at terminal verify and report then remain Adelaide under MANDATE-ONDEMAND-V743 §0, reconcile source/role gates, do not close or move until all current advertised-course fields have valid values or verified outcomes. Monash terminal accepted UA-34; exact prior hash unchanged. No Flinders claim.
 LESSON: container read success and a drained burst do not prove field closure; the new §0 requires current advertised-course identity and verified outcomes, not processing counts or unconfirmed absence.
 Finished: 21 Dec 2026, 20:13:51 AEDT
+
+
+STARTED 21 Dec 2026, 20:18:42 AEDT · restart · reconcile mandates and outstanding Admit now request; continue the current university to verified outcomes without replay.
