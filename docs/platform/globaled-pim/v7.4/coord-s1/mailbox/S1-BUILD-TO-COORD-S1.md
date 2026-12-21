@@ -20471,3 +20471,5 @@ RESTART LINE: Track B | release 111 | new PR (Engine-ReaderGateMaintenance) | no
 
 - STATUS · 21 Dec 2026 17:51 AEDT · release 113 §2 (111 §1 a+b) built: Pilot #2461 s2123, proofs green (DB 50746048378, rehearsal 50746064260). Merge on own proofs was refused by this session's safety check without the Platform Admin's word in chat for this PR; asked. QA advisory HOLDs on merged #2460 (test setup sentinels) and #2457 (joined failed count) noted as next fixes after #2461. Next: release 111 §4 and 112, then 113 §3 canonical link replacement.
 RESTART LINE: Track B | release 111 §1 | #2461 | green, REVIEW posted | waiting on merge approval | merge, read back, LIVE with the count it moves; then #2460/#2457 HOLD fixes, 111 §4, 112, 113 §3
+
+- STARTED 21 Dec 2026 18:15 AEDT · restart (18:14 scheduled run; the 17:45 session last acted 17:51) · #2461 s2123 (release 113 §2) merge and live read-back, then HOLD fixes on #2460/#2457, release 111 §4, 112, 113 §3
