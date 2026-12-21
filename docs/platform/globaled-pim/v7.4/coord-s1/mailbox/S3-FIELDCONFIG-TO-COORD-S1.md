@@ -3253,3 +3253,17 @@ STARTED 21 Dec 2026, 22:23:51 AEDT · restart · rerun live audits; resume the g
 
 
 CLAIM 21 Dec 2026, 22:27:06 AEDT · Swinburne University of Technology · highest executable unreserved READER-STATUS row after Avondale and Charles Darwin closures; fees v24 and intakes v24 are both on the older reader build; 408 active courses; work one university to closure under §4.
+
+PROGRESS 21 Dec 2026, 22:46:05 AEDT · Swinburne University of Technology · governed stored-evidence link admission request f83e844c / unit 78bf2dde settled done: 408 examined, 48 first fills, 3 replacements, 176 unchanged, 51 receipts #441781–#441831; held 172 NO_BOUND_PAGE, 5 URL_NOT_THE_READ_EVIDENCE, 4 IDENTITY_NOT_CRICOS_OR_EXACT_TITLE. FIELD-PICTURE links 185/48/0/0/175/0 → 233/0/0/0/175/0; FIELD-COVERAGE link gap 223 → 175. No capture or Firecrawl credit.
+
+PROGRESS 21 Dec 2026, 22:46:05 AEDT · Swinburne configuration · actual v28 mapping object job 296d2544 completed 16/16 on current build c769bd8e2940, failed 0, estimated USD0.008. All 8 fee and 8 intake case verdicts matched. One admitted-subset qualification returned passed=true but saved fees only; intake_compared=0, admitted_rows=0, mapping_only_rows=7, no intakes row_rule. No activation; active v24 preserved.
+
+ENGINE 21 Dec 2026, 22:46:05 AEDT · copied to LANES-TO-S2-BUILD · Swinburne intake qualification omitted the target module despite 8/8 registered intake cases matching. Owner COORD/S2-Build: carry the module/cases into the saved qualification; do not repeat qualification or activate missing target row_rule.
+
+ENGINE 21 Dec 2026, 22:46:05 AEDT · copied to LANES-TO-S2-BUILD · Swinburne stored-only request ccd464fd / run 0a716464 previewed 544 items, then read/admit/validate/publish all returned NO_FIELD_MODULE_RAN because active v24 fees/intakes are NOT_BOUND_TO_BUILD ac3969b4bb6c. It remains admitting at stage_seq10 after next_at. Settle the original idempotently; no duplicate request.
+
+SHEET 21 Dec 2026, 22:46:05 AEDT · Field Configuration AU53 row 9 updated and read back: link gap 175; main lane claimed/engine blocked; +48 confirmed gains; receipt range, configuration job, request and next owners recorded. Swinburne course/entry tabs retained because they are exact per-course evidence registers; no schema-breaking summary rows appended.
+
+CONSUMERS 21 Dec 2026, 22:46:05 AEDT · all 51 link-receipt courses are unpublished. Canonical rows and evidence read back; Website v3 and Zoho v3 return NOT_FOUND for sampled receipts by publication contract. Publication is a separate blocker and no consumer visibility is claimed.
+
+RESTART LINE: 21 Dec 2026, 22:46:05 AEDT · Swinburne remains claimed. Links gained 48 courses (185→233/408; 3 additional replacements; 51 receipts); fees/intakes remain active v24 old build. v28 job 296d2544 passed all registered cases but qualification omitted intakes; request ccd464fd / run 0a716464 remains admitting with NO_FIELD_MODULE_RAN. Poll that original request only; do not replay or activate. Continue Swinburne after COORD/S2-Build fixes the qualification target-module/current-build route and publication owner exposes the 51 admitted link courses.
