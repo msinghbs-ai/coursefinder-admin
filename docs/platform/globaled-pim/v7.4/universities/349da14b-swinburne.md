@@ -6,16 +6,92 @@ Switched-on versions (last live read): fees 24, intakes 24 · Older versions not
 ## Claims
 | Lane | Chat | Claimed | State (claimed / handed-on / closed / closed with blockers) | Closed |
 |---|---|---|---|---|
+| Main FieldConfig | S3-FieldConfig | 21 Dec 2026, 22:27:06 AEDT | claimed (engine blocked after real link gain) |  |
 
 ## Picture at claim and at close (FIELD-PICTURE.sql; gaps from UNIVERSITY-BOARD.sql)
 | Field | At claim: admitted / 2 / 3 / 4 / 5 / 6 | At close: admitted / 2 / 3 / 4 / 5 / 6 | Gain (courses) |
 |---|---|---|---|---|
+| links | 185 / 48 / 0 / 0 / 175 / 0 | 233 / 0 / 0 / 0 / 175 / 0 | 48 first fills; 3 replacements |
+| fees | 178 / 0 / 0 / 60 / 170 / 0 | 178 / 0 / 0 / 60 / 170 / 0 | 0 |
+| intakes | 187 / 5 / 0 / 44 / 172 / 0 | 187 / 5 / 0 / 44 / 172 / 0 | 0 |
 
 ## Sources (stored evidence by role)
 | Role | Address | Evidence id | Edition / year | Used for |
 |---|---|---|---|---|
 
 ## FieldConfig section
+
+### Main FieldConfig · 21 Dec 2026, 22:46:05 AEDT · progress with engine blockers
+
+- Claim baseline: 408 active. FIELD-COVERAGE-ALL gaps links 223, fees 230, intakes 221, deadline 407, English 4, academic entry 204, description 208, delivery 172. FIELD-PICTURE links 185/48/0/0/175/0; fees 178/0/0/60/170/0; intakes 187/5/0/44/172/0. Active fees/intakes v24 are bound to old reader build `ac3969b4bb6c`; current intended build is `c769bd8e2940`.
+- v28 was tested using the actual saved mapping object, not the numeric version token. Current-build job `296d2544-cf33-45cb-b354-73bd405a48bc` completed 16/16, failed 0, reused 0, wall 12.029 s, estimated USD0.008, no Firecrawl capture/credits. All eight fee and all eight intake registered case verdicts matched, including negative and conflict controls. One qualification call using `admitted_subset` returned passed=true but saved only the fees module: `modules_passed=[fees]`, fee agree 6/disagree 0/mapping read 8; intakes `intake_compared=0`, admitted rows 0, mapping-only rows 7 and no intake row_rule. Under §1a the target intake module is missing, so no intake activation was legal. Active v24 remains unchanged; no duplicate qualification or replay.
+- Whole-university stored-only Admit now request `ccd464fd-6693-4378-9f35-1ced5e1d8b49`, window `5ab87262-6146-4be1-9d49-1258fb2f0f02`, run `0a716464-9356-4a8c-a458-c0574b0b68ee`: preview 407 courses / 544 container items / 0 Firecrawl / 0 AI. Plan passed 231/232 linked courses, but read/admit/validate/publish each produced n_in=0, n_out=0, `NO_FIELD_MODULE_RAN`; both fees and intakes were skipped `NOT_BOUND_TO_BUILD: v24 ac3969b4bb6c`. At this checkpoint the run remains `admitting`, stage_seq 10, attempts 5, next_at already due. Do not replay; settle this exact request after the current-build binding/lifecycle correction.
+- Governed stored-evidence link admission request `f83e844c-34f8-4cb5-9dcc-dc29532ace27`, unit `78bf2dde-d296-43d6-ac23-ed27efd1ad22`, settled done: 408 examined, 48 filled, 3 replaced, 176 unchanged, 51 receipts; holds 172 NO_BOUND_PAGE, 5 URL_NOT_THE_READ_EVIDENCE, 4 IDENTITY_NOT_CRICOS_OR_EXACT_TITLE. FIELD-PICTURE now links 233/0/0/0/175/0 and FIELD-COVERAGE-ALL link gap 175. No capture and no Firecrawl credit.
+- Consumer proof: all 51 changed courses are `publication_status=unpublished`. Canonical row/evidence/identity basis read back for every receipt; three sampled course identifiers in Website v3 and Zoho v3 return NOT_FOUND, and the aggregate status check shows 51/51 unpublished. Publication is therefore a separate owner/blocker, not an admission failure.
+
+ENGINE · S3-FieldConfig · Swinburne · intakes qualification · v28 job 296d2544 is current-build 16/16 and all eight registered intake cases match, but `uni_adapter_mapping_qualify_v2(...,'admitted_subset')` saved fees only, `intake_compared=0`, admitted_rows=0, mapping_only_rows=7 and emitted no intake row_rule. Preserve active v24; no activation or duplicate qualification. Owner COORD/S2-Build: carry the target module and registered intake cases into the saved qualification.
+
+ENGINE · S3-FieldConfig · Swinburne · on-demand lifecycle/current-build binding · request ccd464fd / run 0a716464 previewed 544 items but all four executed stages returned `NO_FIELD_MODULE_RAN`; active v24 fees/intakes were skipped `NOT_BOUND_TO_BUILD: v24 ac3969b4bb6c`. Run remains admitting after due next_at. Owner COORD/S2-Build: settle the original idempotently and require a current-build active module before admitting; no duplicate request.
+
+BLOCKER · S3-FieldConfig · Swinburne · consumer visibility · all 51 link receipts affect unpublished courses, so Website v3 and Zoho v3 correctly return NOT_FOUND. Owner publication lane/COORD: publish eligible courses through the governed route, then recheck the same receipts; do not mutate publication status here.
+
+#### Exact governed link differences
+
+| Receipt | CRICOS | Change | Before URL | After URL | Identity | Evidence | Consumer |
+|---|---|---|---|---|---|---|---|
+| #441781 | 079129G | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-design-communication-design-honours/ | exact_title | `a51e99b6-391c-4d73-9f5b-270223b71d28` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441782 | 063370G | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-aviation-management/ | exact_title | `a03dcfd0-a25c-48f2-95c4-0804f6be6502` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441783 | 075585E | first fill | NULL | https://www.swinburne.edu.au/course/postgraduate/master-of-business-administration/ | exact_title | `4d3e3a76-efb8-4028-b523-71c75194b7a4` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441784 | 095879C | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-professional/ | exact_title | `efd18aff-2a1b-47d1-bda4-b2d230067b98` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441785 | 088406F | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-professional/ | exact_title | `efd18aff-2a1b-47d1-bda4-b2d230067b98` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441786 | 095827D | first fill | NULL | https://www.swinburne.edu.au/course/postgraduate/master-of-supply-chain-innovation/ | exact_title | `a8722c9b-2c00-4832-904e-54a193ea4e9c` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441787 | 074406K | first fill | NULL | https://www.swinburne.edu.au/course/postgraduate/master-of-construction-management-practice/ | exact_title | `340925d0-b6bf-4959-850d-78f36239c4a0` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441788 | 113264C | first fill | NULL | https://www.swinburne.edu.au/course/degree-pathway/swinburne-foundation-program/ | cricos_code | `460057d8-5452-4b78-8120-7f3c2fff060e` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441789 | 088404G | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science-professional/ | exact_title | `a57fef88-2643-4063-abcb-020c73997c7b` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441790 | 067096M | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology/ | exact_title | `77d149f1-e80d-4244-bee4-a16d987c0adf` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441791 | 0101744 | first fill | NULL | https://www.swinburne.edu.au/course/degree-pathway/postgraduate-qualifying-program | cricos_code | `35044e07-7860-4a7a-902f-c5f0da2a87c5` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441792 | 096282B | replacement | https://www.swinburne.edu.au/course/research/doctor-of-philosophy-and-graduate-certificate-of-research-and-innovation-management-business | https://www.swinburne.edu.au/course/research/doctor-of-philosophy-and-graduate-certificate-of-research-and-innovation-management-science/ | cricos_code | `5d5cece4-6f16-42ff-b40d-092f6abef962` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441793 | 092704F | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-engineering-honours/ | exact_title | `78235249-9281-42ed-8e1e-2194d306c978` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441794 | 085471K | first fill | NULL | https://www.swinburne.edu.au/course/degree-pathway/diploma-of-design-unilink-dp-des1 | cricos_code | `ebef35cf-781f-4f89-9eac-56d2b6bf5178` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441795 | 097341K | first fill | NULL | https://www.swinburne.edu.au/course/postgraduate/master-of-business-administration/ | exact_title | `4d3e3a76-efb8-4028-b523-71c75194b7a4` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441796 | 108344A | first fill | NULL | https://www.swinburne.edu.au/courses/find-a-course/applied-innovation/ | exact_title | `3016b775-9fa4-445e-9a71-aa6db52f9076` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441797 | 082696F | first fill | NULL | https://www.swinburne.edu.au/course/research/master-of-information-and-communication-technologies-research/ | cricos_code | `fbb65538-2d5f-4964-b9cc-ec10dfdc1da6` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441798 | 088383G | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-professional/ | exact_title | `0a1e23f2-8cf5-420c-9c50-d8ca3e0e25dc` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441799 | 0101392 | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-education-early-childhood-teaching | cricos_code | `192246a6-7ea1-492a-a42f-431ad0c73dab` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441800 | 064191C | first fill | NULL | https://www.swinburne.edu.au/course/research/doctor-of-philosophy-information-and-communication-technology-integrated | cricos_code | `4ffe490e-745a-433a-8b62-bccaa0b44fa6` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441801 | 064187K | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/associate-degree-of-aviation/ | exact_title | `8e7aeb69-ce03-4836-ac46-9ad54449d7d6` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441802 | 082697E | first fill | NULL | https://www.swinburne.edu.au/course/research/master-of-health-sciences-research/ | cricos_code | `0ab096d8-2f21-4a05-b86d-68bcaef02ecf` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441803 | 092705E | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-media-and-communication/ | exact_title | `be260a94-a230-4077-91f2-7cc96ad3639b` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441804 | 085475F | first fill | NULL | https://www.swinburne.edu.au/course/degree-pathway/diploma-of-information-technology-unilink-dp-ict1/ | cricos_code | `9956de7b-3b5b-4490-831d-bd80964c9588` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441805 | 085378G | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-education-early-childhood-teaching/ | exact_title | `2813c7e0-3668-4750-81a8-070640f57477` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441806 | 092168C | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-bachelor-of-computer-science/ | exact_title | `7fe7ba1f-c13f-4a6e-8dac-ad1293b94a82` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441807 | 096402K | first fill | NULL | https://www.swinburne.edu.au/course/research/master-of-law-research/ | cricos_code | `60138199-39c7-4fa0-9e77-10b8920bc105` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441808 | 092708B | first fill | NULL | https://www.swinburne.edu.au/course/postgraduate/master-of-human-resource-management/ | exact_title | `ba003130-5816-4c8e-aa67-f35887f61c6b` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441809 | 092508K | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-bachelor-of-science/ | exact_title | `258f84d2-5bf6-4aee-93c4-9466011029f6` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441810 | 092696A | first fill | NULL | https://www.swinburne.edu.au/course/postgraduate/graduate-diploma-of-project-management-swinburne-online/ | exact_title | `6beb1562-d7cc-4c68-8ed9-ed8cb20dbdd8` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441811 | 088398A | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-media-and-communication-professional/ | exact_title | `e35b3036-aa54-4c3f-b307-09d8daf3b7e6` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441812 | 092167D | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-engineering-honours-bachelor-of-business/ | exact_title | `ce11cd9c-b6ca-4df2-8103-b8878d28f7ba` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441813 | 108357G | replacement | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology-bachelor-of-applied-innovation | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology-bachelor-of-applied-innovation/information-technology/ | cricos_code | `cc2da36b-0b24-4e1a-99be-a78a9ebda80f` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441814 | 078917K | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-computer-science/ | exact_title | `f9f9cc6a-1901-4aab-be67-d3126fda4c99` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441815 | 088408D | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science-professional/ | exact_title | `44ce5ef7-c256-48ad-9904-f942e29745ec` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441816 | 113000E | first fill | NULL | https://www.swinburne.edu.au/course/postgraduate/graduate-certificate-of-business-administration/ | exact_title | `d2bc1294-38ef-46b8-b2fc-68434c28c224` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441817 | 088407E | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-information-and-communication-technology-professional/ | exact_title | `b2335a91-4b03-4524-ae94-0c5fc23ebdb1` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441818 | 105816J | first fill | NULL | https://www.swinburne.edu.au/course/tafe/diploma-of-graphic-design | exact_title | `6e9f0789-2aaf-404c-804a-acbddfa485af` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441819 | 085477D | first fill | NULL | https://www.swinburne.edu.au/course/degree-pathway/diploma-of-engineering-unilink-dp-eng1 | cricos_code | `9a6e41bf-add2-461d-ba7f-df3af7ef1f1c` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441820 | 111771M | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-psychological-sciences/ | exact_title | `c94ca658-01f5-45ea-a01e-cf2f4f3e1197` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441821 | 060728G | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-science/ | exact_title | `b5ac8bc8-3550-45b0-b142-6e56d76b7f51` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441822 | 118323A | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-construction-management-honours/ | exact_title | `123abc8b-4e19-45ce-ad87-439e3d5d01ef` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441823 | 089744B | first fill | NULL | https://www.swinburne.edu.au/course/degree-pathway/diploma-of-arts-and-communication-unilink-dp-artcom | cricos_code | `3d020e83-5606-4b82-927d-2a478b0e8882` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441824 | 089746M | first fill | NULL | https://www.swinburne.edu.au/course/degree-pathway/diploma-of-science-unilink-dp-sci | cricos_code | `982abeb5-0d0b-4fb9-912a-c6c78b077e16` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441825 | 063366D | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business/ | exact_title | `e65252b3-ac5e-4053-b9fe-d0f3425d05f4` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441826 | 088387D | first fill | NULL | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-psychology-honours/ | exact_title | `c1682dbf-ae06-4d82-987d-bf124f55fffc` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441827 | 0102124 | first fill | NULL | https://www.swinburne.edu.au/course/degree-pathway/elicos-english-language-intensive-course | cricos_code | `0fe11957-bef7-4028-8411-13c51dd78963` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441828 | 075583G | first fill | NULL | https://www.swinburne.edu.au/course/postgraduate/graduate-certificate-of-business-administration/ | exact_title | `f34bc384-01de-40b7-96d7-f532124c0d13` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441829 | 088689A | first fill | NULL | https://www.swinburne.edu.au/course/degree-pathway/diploma-of-health-science-unilink-dp-hsc1 | cricos_code | `25d8d489-d873-44d3-ad2d-23a05a47ecbf` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441830 | 118262J | replacement | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-analytics-bachelor-of-business | https://www.swinburne.edu.au/course/undergraduate/bachelor-of-business-analytics-bachelor-of-business/cyber-security-management---finance/ | cricos_code | `92a1d34e-1381-40bb-8a91-d01d92c95dd9` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+| #441831 | 092697M | first fill | NULL | https://www.swinburne.edu.au/course/postgraduate/master-of-project-management/ | exact_title | `9606bfb7-6b7c-46e9-bf2f-a20782f01160` | unpublished; Website v3/Zoho v3 NOT_FOUND |
+
+Next: keep Swinburne claimed. Poll only request `ccd464fd-6693-4378-9f35-1ced5e1d8b49`; do not replay. When the qualification target-module omission and current-build binding are fixed, independently activate the proved module, admit fees/intakes, verify receipts and publication visibility, then classify the remaining 175 link source rows and other-field groups already enumerated by `gap_closure_summary_v1`.
 
 ## EN section
 
