@@ -3492,3 +3492,6 @@ NEXT: Poll request f0ca9fc2-06f8-4171-bede-aafafd51bd85 only; after settlement r
 RESTART LINE: 22 Dec 2026, 05:35:00 AEDT · Flinders University remains the S3-FieldConfig claim. Existing Admit now request f0ca9fc2-06f8-4171-bede-aafafd51bd85 / unit ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9 is still RUNNING/read with no error; next_check_at advanced from 05:06 to 05:33; fee burst 027aa57c-6e25-4610-9336-525fa9ed4fa1 remains draining with 363 handed over, 144 pending, 6 held and 0 delivered; FIELD-COVERAGE and FIELD-PICTURE are unchanged (links 360 admitted, fees 300 admitted, intakes 154 admitted); poll the same request only, no replay.
 LESSON: none — existing 04:58 lesson applies.
 Finished: 22 Dec 2026, 05:35:00 AEDT
+
+
+STARTED 22 Dec 2026, 05:46:43 AEDT · restart · Flinders University: poll the active Admit now fee burst to settlement and reconcile any fee/intake movement; no replay
