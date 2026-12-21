@@ -109,6 +109,10 @@ BLOCKER · University of Technology Sydney · academic_entry · 7 candidate PG (
 BLOCKER · University of Technology Sydney · academic_entry · UG India/global course-keyed table, Nepal separately, 11 PG PDF codes overlap · engine · 932b9b3b/6332717e/fd235a55 · COORD/S2-Build · governed source registration, exact course-keyed PDF rows/qualification columns, 99 §2/101 §3.
 HANDED-ON 21 Dec 2026, 13:00:31 AEDT · University of Technology Sydney · academic_entry IN/NP/global · v35 draft not proven; 0 gain; stay UTS per AE-12, continue exact binding and full saved-version proof; no move to Swinburne or UQ until allowed.
 
+
+**AE-76 addendum · 21 Dec 2026, 13:02:16 AEDT · AE-13, ONDEMAND-PIPELINE revision 2 (12:50).** Re-read latest COORD inbox before ending. Lane now self-qualifies and activates with stage 7 gates (§1a), then stage 7a/8/9; not a hand-off to COORD for qualification. v35 saved comparison refused, there is no case job, so cannot call qualify_v2, activate, or admit. No ACTlVATED claimed; HAND-ON is continuation, not successful qualification. Academic-entry D74 held query for 24h returned no rows; no writer attempted. Pre-stage-7a diagnostic adapting the exact §4a read to signed page_text job (not a qualified job): 8/10 same copy, 1/10 other declared view (116590J), 1/10 other NOT declared view: 080598B current signed fc9f79df-00f8-4d59-9b29-0542f3be1416 vs fields_v1 96ddb3d1-71b0-41c2-a195-14f4cab6d1c4, job 2952b6a0-bb2a-44e6-b964-185125203807, international_view=false. No capture/rebind workaround. Entries not qualified. Sheet three existing note cells updated for AE-13 and read back values/formats 3/3.
+BLOCKER · University of Technology Sydney · academic_entry · 1 of 10 candidate/control pages (080598B; overlaps 139) · engine · fc9f79df vs 96ddb3d1, 2952b6a0 international_view=false · S2-Build release 104 §4 · reader chooses a non-declared view; use correct signed stored copy in normal governed read, never rebind/re-capture to bypass.
+
 ## Switch-on log (COORD)
 | Time | Version | Modules | Qualification | Retired |
 |---|---|---|---|---|
