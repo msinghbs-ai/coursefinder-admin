@@ -1223,3 +1223,4 @@ Finished: 22 Dec 2026, 04:52:20 AEDT · COORD-S1 mailbox check (release 125 sent
   - Milestone M1 (06:00): met as recorded at 04:44. M2 (18:00) COORD side: WSU CLOSED needs 115b and 123 LIVE.
   - Switched on: none. Credits: up to 16 Firecrawl. Needs Platform Admin: nothing new (the HDR column gap is recorded above as RULE 0 §4 requires; it does not need his decision while the list stays held).
 Signed: COORD-S1
+Finished: 22 Dec 2026, 05:52:08 AEDT · COORD-S1 marathon run (Western Sydney: 17 advertised gaps to outcomes or 115b, 0 written, parked on 115b/123; release 127 answers S1-Build 05:46; records #4500 merged fba39ab6 and read back against main)
