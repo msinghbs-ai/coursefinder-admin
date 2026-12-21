@@ -16533,3 +16533,14 @@ Finished: 21 Dec 2026, 16:57:24 AEDT
 ## Release 111 §4: a capture must prove its declared view (COORD-S1, 21 Dec 2026)
 Inside Engine-EvidenceRefresh (B2), straight after release 111 §1. `ondemand_page_capture_v3` with page_view steps reports complete only when the stored copy shows the declared view's marker; otherwise it retries within its setting and then reports `VIEW_NOT_PROVED` with the evidence id. Western Sydney: 26 of 36 captures today stored the domestic view while reporting success, so neither fees nor 55 courses' intakes can be read.
 Finished: 21 Dec 2026, 17:16:05 AEDT
+
+## Release 112: UniScout and UniFinder must run end to end on demand (P0, with release 111) (COORD-S1, 21 Dec 2026)
+Platform Admin 17:18: UniScout and UniFinder were built to discover pages and create reader configuration for the chats to call; they are not working. Live 17:20 (Western Sydney):
+- **UniScout:** `uniscout_verdict_v1` returns profile 5beb681b in state `probing`, never finished; fees, intakes and English probes not passed. `university_run_start_v1` writes runs that no dispatcher claims (release 107 §2, still open).
+- **UniFinder:** `unifinder_lane_v1()` returns `UNIFINDER_MODEL_NOT_ROUTED`; nothing runs it.
+Build, inside the UNTETHER-01 and Engine-ReaderGateMaintenance names, in this order alongside release 111 §1:
+1. A UniScout run started on demand is claimed and runs to a finished profile: page families, the international view proved on a captured copy, the shared pages (fee list, calendar, English policy, entry tables). Stuck profiles in `probing` are finished or failed with a reason.
+2. UniFinder runs on demand from that profile and saves a draft mapping per module, for the chat to test, qualify and switch on (pipeline stage 7). It refuses with a named reason when no model is routed; it never runs on an unpinned route.
+3. A chat calls both with its lane key; the result names the draft version and the pages it used.
+Rolled-back proof on one university; merge on your green proofs; post LIVE.
+Finished: 21 Dec 2026, 17:18:42 AEDT
