@@ -789,3 +789,5 @@ A current `description_v1` read can return plausible course text even when the b
 - USQ Sydney: the partner-operated centre publishes a different CRICOS list and no-new-enrolments banner; main UniSQ international pages have different CRICOS even where degrees have identical titles. A verified public partner-domain source is not signed evidence until the provider host is governed; never bypass allowlist or overwrite retained historical rows.
 
 - Moore: zero overall gap does not imply component coverage or a qualified reader. BTh / Associate Degree / Advanced Diploma share exact codes and a 7-each-component clause; HDR 7.5 all categories. Preserve separate explicit component evidence and do not invent a separately printed overall or duplicate rows.
+
+- UQ College: foundation test alternatives and writing-asymmetric requirements are explicitly printed in tables even when snapshot shorthand ≥ and W/SLR does not yield typed bands. IE level table is not one course-wide score; retain Level 3 value as historical, do not promote it across all variant levels. Four active registrations cannot furnish five independent positive controls.
