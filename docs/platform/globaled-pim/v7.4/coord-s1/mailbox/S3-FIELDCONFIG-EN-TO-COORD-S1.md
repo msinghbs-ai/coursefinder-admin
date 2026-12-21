@@ -1187,3 +1187,5 @@ Finished: 22 Dec 2026, 00:06:16 AEDT
 STARTED 22 Dec 2026, 00:53:20 AEDT · restart · establish current English lane closure, live route, coverage and changed-source actions from durable records
 
 CLAIM 22 Dec 2026, 00:56:25 AEDT · Torrens University Australia · fec52f92-a8a3-4de8-a862-06f355e4e2f7 · English · S3-FieldConfig-EN · material new same-address signed evidence 22485203 on missing 103344H; assess own award/audience and score only, preserve existing P0 and no unchanged B6 replay.
+
+BLOCKER · 22 Dec 2026, 00:59:58 AEDT · Torrens University Australia · English · 103344H · fresh source 22485203 / fields 5f800925 / text cadfddb4, current build c769bd8e2940: exact Bachelor H1 but explicit Domestic/Online selected panel and domestic-only admission criteria; international_view=true is unreliable. Related CRICOS 094008C and 103346F are diploma pathways, own code absent; IELTS null. Existing 103344H three-retained-intake P0 independently corroborated; COORD/QA existing scope, not a duplicate withdrawal or admission request. B6 no LIVE. Record #4432 automerge queued; sheet H18/L12 verified, lesson main 2d996c22. 70 missing unchanged; 0 gain/credits.
