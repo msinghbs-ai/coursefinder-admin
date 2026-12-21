@@ -1053,3 +1053,13 @@ Signed: COORD-S1
 Finished: 21 Dec 2026, 22:25:32 AEDT
 - 21 Dec 2026, 22:27:45 AEDT · COORD-S1: Platform Admin 22:26 approved a two-day marathon (COORD-S1 and S1-Build only). Plan written (coord-s1/2026-12-21/MARATHON-PLAN-22-23-DEC.md), decision recorded, release 119 to S1-Build (merge on green without asking; #2464 after release 118 item 1; plan §4 order). Scheduled tasks: COORD-S1 hourly work run (minute 19) and mailbox check (minute 49). Signed: COORD-S1
 - STARTED 21 Dec 2026 23:20 AEDT · COORD-S1 marathon run · Sydney (scheduled run fired 23:19; WSU parked on 115b/114b per plan §8, so next in §3)
+- 21 Dec 2026, 23:47 AEDT · COORD-S1 marathon run · **The University of Sydney (`68022bdf`): looped, PARKED.**
+  - Before (23:24): 649 active; link 351, 2027 fee 320, 2027 dated intake 343, deadline 1. After (23:43): link 351, fee 322 (+2), intake 350 (+7 first fills). Advertised by own printed CRICOS: 297 courses; link 279, fee 286, intake 276.
+  - Admit now `38291116` (23:28): cycle `e0c0920f` admitted 23:38 (356 pages; intakes 21 rows, fees 2, 9 fees `GOLDEN_PAGE_HOLD`). `golden_recheck` (the #2467 lane call) released all 4 Sydney fee specimens by 23:44; links and fees asked again (`c52796be`, joined unit `841fc14a`). The first request still shows phase `read` after its cycle admitted (release 120 §4).
+  - Rebinds: 4 by own CRICOS; 49 by exact title bound **without identity** (release 120 §1, P0). Two fresh Sydney captures (default view and v43 click view): plan credits 46503 → 46497 while the window reported 0 units (the known window under-count).
+  - Not advertised: 39 old registrations whose title page now prints a newer code (to archive, 114b); 185 found on no stored current page (left for the 114b sync; one, 064298C, is advertised under a misspelt register title).
+  - **Release 120 to S1-Build:** §1 P0 exact-title identity in `course_page_rebind_v2`; §2 NULL address accepted (I caused one NULL bind on 085860G at 23:37 and repaired it at once); §3 sibling rule outranks a printed own CRICOS (3 courses); §4 Admit now lifecycle evidence; §5 no build for one-code-many-pages.
+  - S1-Build LIVE since 22:27: #2467 (golden holds, 23:01), #2464 (23:08). No open S1-Build QUESTION.
+  - Milestone M1 (22 Dec 06:00): COORD side on track (WSU parked; Sydney looped and parked; UNSW next). S1-Build side: #2464 and the golden-page fix LIVE; Admit now lifecycle fix still open.
+  - Switched on: none. Retired: none. Needs Platform Admin: nothing new.
+Signed: COORD-S1

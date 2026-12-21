@@ -67,3 +67,4 @@ Each hourly COORD-S1 run updates the status table in §8 with the real numbers (
 | Time | University now | Closed / parked | Priority fields (advertised) | S1-Build LIVE since last | Next |
 |---|---|---|---|---|---|
 | 21 Dec 22:40 | Western Sydney | WSU parked on 115b/114b (link 180/180, date 178/180, fee 166/180) | — | #2466 | M1 |
+| 21 Dec 23:47 | Sydney (`68022bdf`) | Sydney **parked** on release 120 §1 (P0, 49 exact-title binds without identity) and §4, and 114b (39 to archive; 185 for the sync to decide). WSU still parked on 115b/114b | Sydney all 649: link 351→351, fee 320→322, dated intake 343→350. Advertised by own printed CRICOS (297): link 279, fee 286, intake 276 | #2467 (golden holds, 23:01), #2464 (23:08) | UNSW; Sydney again when 120 §1 is LIVE |
