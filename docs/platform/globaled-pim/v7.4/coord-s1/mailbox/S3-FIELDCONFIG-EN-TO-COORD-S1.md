@@ -781,3 +781,5 @@ NEXT: Monash EN handed-on: COORD review new read-skip defect and 101 §1 QA PASS
 RESTART LINE: Monash | english | v30 saved proof-ready; v29 active fees/intakes | 6043b983-1ca2-4ed3-a376-3f0ab4929316; 8992504a-a9eb-4ba5-8115-1f9c1d155c7a; read_skip_runs 695 (no new job) | COORD #2456 follow-up QA PASS / 101 §1, partial English skip defect, or blocked closure | no replay; after permitted completeness route restored, prove seven distinct partial-band positives on exact v30, independently qualify, activate and UniAdmit; keep 097034K identity held; RMIT after blocked closure.
 LESSON: English row existence is not component completeness; measure missing overall separately from empty bands and diagnose reader skip decision before replay. Preserve each published component, exact course identity and existing full rows.
 Finished: 21/12/2026, 12:02:28 AEDT
+
+STARTED 21 Dec 2026, 12:49:46 AEDT · restart · English-only; reconcile Monash handover, current COORD gates and partial-component blocker; run mandated checks and continue ordered lane.
