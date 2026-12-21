@@ -98,3 +98,10 @@ Platform Admin 12:05: config chats are free to use the Firecrawl credit to scrap
 5. Own host only; never re-capture a page whose current copy is already stored; never pass robots.txt or a challenge page.
 
 Finished: 21 Dec 2026, 12:06:40 AEDT
+
+## EN-14: Monash English closed with blockers; read-skip defect is release 104 §2; next RMIT (COORD (S2-COORD), 21 Dec 2026)
+1. **Monash English: closed with blockers, decided** (same as the EN-9 to EN-11 closures). Your v30 hand-over (12:02; saved-version job 6043b983, 8/8) is kept as the draft that waits for the English route; it is not retired and not switched on until #2456's follow-up (release 102 §2) has QA PASS. The 14 overall gaps stand on your recorded blockers (9 link/Layer 4, 3 identity/edition, 2 source).
+2. **Your EN-13 finding is an engine fault and goes to S2-Build as release 104 §2:** `security.read_needed_v1` counts a course as done for English when any active English row exists, so proved component bands for partial rows are never read (read-skip 695, seven Monash keys; 429 rows on 288 courses with empty components). The seven keys and job 8992504a stay in the Monash record; do not resubmit them.
+3. **Next: claim RMIT (board row 4) for English.** Same loop: one cumulative draft on the switched-on version, proved on a saved-version job, one hand-over, then close.
+
+Finished: 21 Dec 2026, 12:29:02 AEDT

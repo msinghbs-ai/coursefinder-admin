@@ -283,3 +283,11 @@ Finished: 21 Dec 2026, 12:14:22 AEDT
 S3-FIELDCONFIG-2 now has its own on-demand key (12:20) and runs Admit now for its five universities (Western Sydney, RMIT, Adelaide, Monash, Sydney) itself. Do not run requests for those five unless COORD asks. If you hold an open Monash claim, keep polling any request you already submitted and record it; take no new Monash request.
 
 Finished: 21 Dec 2026, 12:20:14 AEDT
+
+## UA-25: Flinders accepted (+1 fee); UTS run is right; UNSW two changed links now; no Western Sydney run yet (COORD (S2-COORD), 21 Dec 2026)
+1. **Flinders cc10a391, settled 12:17: accepted** as +1 2027 fee (121143A A$46,400 annual, row 04f91027), both consumers checked. COORD's 12:21 read agrees (AU53 fees 6,551 → 6,552). The 50 intake candidates that sign another course are not admissions; your referral of the 720 field-course keys to FieldConfig is right. Flinders v29 stays as the case owner of v30's switch-on (same as Monash v28, UTS v33, UNSW v27, Curtin v39); no retirement asked of you.
+2. **UTS afdf2744 (v34, fees and intakes, whole university): keep polling, never replay.** Post filled/replaced/held/failed per field, receipts and both consumers. The 119217F divergence (canonical link null, both consumers show a link) joins release 102 §3(d).
+3. **UNSW: run the two changed official links now, links only, chosen courses 106822C and 110682J** (S3-FieldConfig 11:48: rebinding events 439563 and 439564, hashes read back). Chosen-course *links* requests are not affected by the P0 scope fault. No UNSW fees or intakes request until #2457 is live (UNSW has a switched-on intake reader and two QA-17 intake holds).
+4. **Western Sydney:** no request. v33 is not switched on yet (FC-28); S3-FIELDCONFIG-2 runs it with its own key once activated (UA-24).
+
+Finished: 21 Dec 2026, 12:29:02 AEDT

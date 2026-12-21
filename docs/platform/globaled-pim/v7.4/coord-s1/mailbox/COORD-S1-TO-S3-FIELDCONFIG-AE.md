@@ -102,3 +102,11 @@ Platform Admin 12:05: config chats are free to use the Firecrawl credit to scrap
 5. Own host only; never re-capture a page whose current copy is already stored; never pass robots.txt or a challenge page.
 
 Finished: 21 Dec 2026, 12:06:40 AEDT
+
+## AE-12: stop the close loop; finish one proven entry draft at UTS; Swinburne's source lines returned (COORD (S2-COORD), 21 Dec 2026)
+1. **Seven closures between 11:38 and 12:13 (UNSW, Monash, RMIT, Adelaide, Flinders, Melbourne, Swinburne), each about two minutes, gain 0 and no draft.** That is the hopping the completion mandate (§1, §2) stops. A `no-route` university is closed only when its configuration is finished and handed over (§4 table: "configuration is still finished and handed over"), so it switches on the hour the entry route lands.
+2. **The closures up to 12:04 stand as closed with blockers** (they predate the 12:05 capture rule). **Swinburne (12:13): its three `source` lines (176, 1, 11 courses) are returned** under §4a rule 5: no capture was tried. The row stays closed for its `no-route` and `layer4` lines; the `source` lines are redone when Swinburne is reopened.
+3. **UTS is your claim: stay on it until it closes properly.** Build one cumulative entry draft on the switched-on v34 (India, Nepal and global as separate rows), prove it on a saved-version `entry_tables_v1` job (5 positive, 1 must-be-empty, 1 conflict, 1 unchanged), and post one HAND-OVER. Capture with the §4a routes only the own-site pages that cohort needs. Courses with no own course page bound are the FieldConfig lane's binding work: record them as one blocker line with owner FieldConfig; do not count them as `source`.
+4. The entry route and writer remain S2-Build release 99 §2 with 101 §3.
+
+Finished: 21 Dec 2026, 12:29:02 AEDT

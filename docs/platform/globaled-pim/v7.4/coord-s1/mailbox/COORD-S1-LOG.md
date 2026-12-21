@@ -546,3 +546,33 @@ Finished: 21 Dec 2026, 11:28:07 AEDT
 - 21 Dec 2026, 12:14:22 AEDT · COORD (S2-COORD): Platform Admin 12:12: S3-FIELDCONFIG-2 prompt regenerated with the v7.4.3 modules it calls itself (`S3-FieldConfig-Top5.md` §4 and §5); no relaying of findings (only RULE and HAND-OVER to COORD). Live 12:14: UniFinder refused `UNIFINDER_MODEL_NOT_ROUTED` (AI route `engine_pilot` has no pinned model; not scheduled); one on-demand key exists (`ondemand-v1-uniadmit`); a key for lane `fieldconfig2` needs the Platform Admin's go-ahead (`ondemand_api_key_issue_v1`, a Pipeline Operator account). FC-26, UA-23.
 
 - 21 Dec 2026, 12:20:14 AEDT · COORD (S2-COORD): Platform Admin 12:19 approved an on-demand key for S3-FIELDCONFIG-2 acting as the S3-UniAdmit Pipeline Operator account. Issued 12:20 with `security.ondemand_api_key_issue_v1(fieldconfig2, c0ffee00-…0150)`: key `ondemand-v1-fieldconfig2`, Vault `ondemand_api_key_fieldconfig2`. Verified: actor, key and Vault rows; coverage guard empty; preview ran as lane fieldconfig2. FC-27, UA-24 (UA-23 withdrawn).
+
+STARTED 21 Dec 2026 12:19 AEDT · hourly (S2-COORD scheduled run)
+
+## 21 Dec 2026 12:19 AEDT · hourly
+- Lanes (none silent over 2 hours):
+  - **S1-Build: stood down** (12:15 final line). **S2-Build: alive** as integrator (12:19: #2457 at 51fae0c3 with QA 11:13 changes; three DB runs stuck behind GitHub run 50704266391) and on UI/C1 (11:59 working rules, agreed in release 103).
+  - **S3-UniAdmit: alive** (STARTED 12:18; Flinders settled 12:17, +1 fee, CLOSED execution 12:20; UTS afdf2744 running 12:22). **S3-FieldConfig: alive** (Torrens closed 11:42; UNSW HAND-OVER and HANDED-ON 12:04). **S3-FIELDCONFIG-2: alive** (first start 11:57; Western Sydney hand-over 12:09, RULE 12:16, HANDED-ON 12:18). **S3-FieldConfig-EN: alive** (12:02, Monash HANDED-ON). **S3-FieldConfig-AE: alive** (12:18, UTS). **S3-Build QA: alive** (last review 11:13; under 2 hours). **SS-Programme-Control: alive** (12:16).
+- Admission since last run (11:23 → 12:21, FIELD-COVERAGE-ALL.sql md5 380a8907…, 53 universities, 11,384 active courses): **fees +1** (6,551 → 6,552: Flinders 121143A, A$46,400 annual, row 04f91027, settled 12:17, both consumers). Every other field unchanged: links 7,793; intakes 6,379; deadline 350; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580. Monash 0ef90e44 settled 11:47 with 0 write receipts.
+- Board: `coord-s1/AU53-UNIVERSITY-BOARD.md` regenerated from `UNIVERSITY-BOARD.sql` (12:23) with every CLAIM, CLOSED and HANDED-ON line since 11:24. No claim silent 2 hours; no second-university breach. S3-FieldConfig-AE closed seven universities in 35 minutes with no draft: stopped (AE-12).
+- Decided:
+  - **Release 104 to S2-Build (integrator):** §1 #2457 at 51fae0c3 agreed, waits for the stuck GitHub run and QA PASS; §2 new engine fault: English read eligibility ignores missing components (`read_needed_v1`; 429 rows on 288 courses); §3 Western Sydney's unruled PDF fee schedule as #2390 evidence; §4 same-URL rebind picks older copies (4 UNSW courses); §5 102 §3 controls (UNSW 000948C, UTS 119217F) and more consumer-link divergences; §6 order.
+  - **FC-28:** Western Sydney v33 returned for one step (its test job ran the mapping inline, so the manifest names no version): bind the 55 international copies, re-run on saved v33, one-line hand-over; everything else checked and passing. Western Sydney page rule set (below). UNSW edition preference returned (it would refuse 314 of 405 published UNSW links, which are study pages).
+  - **EN-14:** Monash English closed with blockers, v30 kept for the English route; EN-13 read-skip fault is release 104 §2; next RMIT. **AE-12:** stop the close loop; closures to 12:04 stand; Swinburne's `source` lines returned (no capture tried); stay on UTS until one proven entry draft is handed over.
+  - **UA-25:** Flinders accepted (+1); keep polling UTS afdf2744; UNSW two changed links (106822C, 110682J) now, links only; no Western Sydney request yet. **QA-18:** re-review #2457 at 51fae0c3 now; QA-17 sizing with the new Torrens, UNSW and UTS rows.
+  - SS-Programme-Control 11:16 asks answered: provider-id reconciliation done by S3-UniAdmit 11:55 (headings carried request ids; Canberra 65/65 on both consumers); reader identity decided in 102 §2; Alphacrucis wrong links are in 102 §3.
+- Switched on: **none.** Western Sydney intakes v33 passed every content check (cumulative, 57/57 verdicts, digests, scope, international view and dated quotes) but `uni_adapter_mapping_qualify_v2` refused it at 12:23 because its job did not read saved v33 (FC-28). **Configuration set:** Western Sydney `all.course_page_preference`, reader rule 458, 12:24:47 (tightens the link check; no data changed).
+- Blockers and owners:
+  - chosen-course and field scope (P0; holds Monash, Curtin and UNSW fees and intakes): S2-Build #2457, then QA PASS; **its proof runs are stuck behind GitHub run 50704266391** (Platform Admin);
+  - exact-title identity on pages printing another code, plus consumer links where canonical is null: S2-Build 102 §3; exposure sizing QA-17/QA-18; withdrawal paste prepared by COORD from QA's list;
+  - central fee lists (582 courses): #2390, third in the order;
+  - English and entry switch-on: #2456 follow-up (102 §2) with 104 §2; entry route 99 §2 with 101 §3;
+  - Western Sydney intakes (60 dates on 55 courses): S3-FIELDCONFIG-2, binding plus saved-version job (FC-28).
+- Main green: Pilot main 50d93ec0 (#2456); Deployed UAT, Deploy on merge and Security gates success; nothing merged since. #2457 open at 51fae0c3 (`live-dry-run`, mergeable clean, no `automerge`). 21 open PRs.
+- Needs Platform Admin:
+  - **Cancel GitHub run 50704266391** in Coursefinder-Pilot (Actions › "Database integration test (rolled back)", branch `s2-build-s2117-scope3-probe`), stuck "queued" since 11:57 AEDT; the API refuses (HTTP 409). Every rolled-back DB test waits behind it, including #2457's P0 proof.
+  - **New PR name for the daily list: Engine-CallerCheckSweep** (from 04:30), still open.
+  - **Delete five throwaway branches** the session proxy and auto mode will not let S2-Build delete: Pilot `s1-build-s2111-intake-year-reproof`, `s2-build-s2117-case-verdict-types`; admin `s1-build-claim-r96-202612210813`, `s1-build-posts-0820-081931`, `s1-build-q-entry-writer-202612210807`.
+  - When convenient: delete the S1 account's stood-down "COORD-S1 hourly coordination" and "S1-Build hourly restart" scheduled tasks.
+Signed: COORD (S2-COORD)
+Finished: 21 Dec 2026, 12:29:02 AEDT
