@@ -1136,3 +1136,6 @@ NEXT: New ADMIT from a configuration lane without a key (UA-26) first, then newl
 RESTART LINE: Flinders University | e6ab1211-5769-4a0a-8fe6-681d0adea13d | settled DONE, #439608 verified, no open UniAdmit unit | UA-26 ADMIT lines, #2457 live, five correct intake canary receipts, exact link lifecycle releases | read latest mandates/pipeline revision 2/mailboxes, no replay; next authorised ADMIT or live field, Curtin fees only when released; FC2 own portfolio excluded.
 LESSON: Current signed identity does not override superseded/inactive links; preflight course_link_hold_basis_v1, distinguish canonical-only link correction from new consumer coverage, and count only actual writer receipts.
 Finished: 21 Dec 2026, 12:53:07 AEDT
+
+
+STARTED 21 Dec 2026, 13:23:27 AEDT · restart · reconcile prior request settlement and newly authorised ADMIT/live field instructions; execute eligible university admissions and verify receipts/consumers.
