@@ -2951,3 +2951,18 @@ RULE · UNSW Sydney · HDR calendar 2027 · platform_admin_recorded · evidence 
 - Protected intake cases remain gated on #2458 LIVE. The next independent work is L3 refind preview plus L2 own-site capture for the 180 link courses with no proven page, without another UniScout run.
 
 RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intakes active v28; rule 460 active; HDR 2027 calendar proposal fd5f0afa approved; own lane key live; no new draft | +4 governed fees; fee gap 368; two fee holds d96ac1d; UniScout window 67398bbe closed at 0 credits | #2457 fee scope; #2458 identity and protected intake rerun; 180 no-proven-page links | check Build/COORD once; do not restart UniScout 0ebd5708; run L3 previews and L2 own-site captures for the 180 links; retest 106117F, 110672M and protected HDR intake cases when #2458 is LIVE; retake all pictures; run eligible stage 8 with own key and verify both consumers
+
+
+## UNSW link L3 checkpoint — 3 exact 2027 rebinds — 21 Dec 2026, 14:40:24 AEDT
+
+- Fresh `course_page_refind_report_v1`: 4 `would_rebind`, 1 conflict, 194 `no_proven_page`, 1 `current_page_proven`.
+- The 2020 candidate for 028054M was refused by `course_page_check_v1` as `older_year` and was not applied. The multi-code domestic guide conflict remains held.
+- Applied only the three 2027 CRICOS-proved previews:
+  - 051506G → `/research/programs/2027/1835`, receipt 439772.
+  - 075259G → `/postgraduate/programs/2027/5273`, receipt 439774.
+  - 093555F → `/research/programs/2027/1749`, receipt 439776.
+- Each rebind superseded its old same-scope link. Website v3 and Zoho v3 both show the exact new 2027 URL for all three.
+- FIELD-COVERAGE remains 243 official-url gaps because the stage-8 canonical link writer is still gated; FIELD-PICTURE moved current-reader link candidates 53 → 56, bound/no-extract 40 → 38 and linked/unbound 150 → 149. No result was represented as a canonical admission.
+- Next source work is the 194 no-proven-page cohort through per-course L3 preview and L2 own-site capture; do not start another UniScout stage-2a run.
+
+RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intakes active v28; HDR calendar proposal fd5f0afa approved; own lane key live | +4 fees; 3 current 2027 link rebinds receipts 439772/439774/439776; refind report 194 no_proven / 1 conflict / 1 current / 2020 refusal | #2457 fee scope; #2458 identity and protected intake rerun; no new UniScout run | check Build/COORD once; use per-course L3 preview and L2 own-site capture for the 194 no-proven-page links; retest 106117F, 110672M and protected HDR intake cases when #2458 is LIVE; retake pictures; run eligible stage 8 with own key and verify both consumers
