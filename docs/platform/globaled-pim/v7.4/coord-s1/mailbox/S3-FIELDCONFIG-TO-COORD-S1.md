@@ -3454,3 +3454,12 @@ Finished: 22 Dec 2026, 04:43:46 AEDT
 
 
 STARTED 22 Dec 2026, 04:51:53 AEDT · restart · Flinders University: recheck fee-schedule persistence and retained-work retryability after the 03:56 restart line
+
+
+PROGRESS 22 Dec 2026, 04:58:16 AEDT · Flinders request f0ca9fc2 / unit ec2bd1e2 is active, not abandoned. Workflow 52f27472 is admitting at stage 6; attempts advanced 8→9 and next checks advanced through 04:59. Reader jobs d9f4d5d6/a5a1230e completed 56/56 with zero failures; MDG cycle 79814c71 passed C23 and is admitted.
+
+RESULT 22 Dec 2026, 04:58:16 AEDT · No new coverage gain this cycle. Intakes settled 10 unchanged rows and no fills/replacements. Fee burst 027aa57c remains draining: 513 cohort = 363 handed over, 144 pending, 6 held, 0 delivered. Existing link gain remains +85 courses with 92 governed receipts and both consumers verified. Central provider_fee_rows remains 0 and requests 1277218/1277591 remain terminal. No duplicate run, replay, capture, AI or credits. Sheet Field Configuration AU53 I17 and Flinders 2027 A738:L738 updated and read back.
+
+RESTART LINE: 22 Dec 2026, 04:58:16 AEDT · Flinders University remains the S3-FieldConfig claim. Existing Admit now request f0ca9fc2-06f8-4171-bede-aafafd51bd85 / unit ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9 is still RUNNING/read; workflow 52f27472-468b-47e0-818c-faa71ba08875 is admitting at stage 6 and its attempts/next checks are advancing, so poll status only and do not replay. Reader jobs completed 56/56 with zero failures; MDG cycle 79814c71 is admitted. Intakes produced 10 unchanged rows and no gap movement. Fee burst 027aa57c is draining with 363 handed over, 144 pending, 6 held and 0 delivered; wait for settlement, then rerun FIELD-COVERAGE/FIELD-PICTURE and record fee/intake movement. Verified link result stays +85 courses, 92 receipts and both consumers. Central fee schedule remains separate: provider_fee_rows=0 and retained requests 1277218/1277591 are terminal; do not replay either lineage.
+
+Finished: 22 Dec 2026, 04:58:16 AEDT
