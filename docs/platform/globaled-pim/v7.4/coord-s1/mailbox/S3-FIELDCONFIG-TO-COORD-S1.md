@@ -3203,3 +3203,17 @@ LESSON: Coverage and closure summaries must use the same accepted delivery sourc
 Finished: 21 Dec 2026, 21:09:38 AEDT
 
 STARTED 21 Dec 2026, 21:23:54 AEDT · restart · poll existing ANU fee and intake requests; re-read current mandates and COORD direction; continue ANU description without replaying closed delivery
+
+PROGRESS 21 Dec 2026, 21:32:09 AEDT · Australian National University · mandatory audits rerun: READER-STATUS 35 exceptions, ANU absent/current; FIELD-COVERAGE-ALL 377 courses with links 14, fees 98, intakes 55, deadline 375, English 17, academic entry 87, description 105, duration 0, campus 0, delivery 24 false-reporting gaps. Fee request ac8e09fd is now done/settled with read 279, filled 0, receipts 0, unchanged 81; canonical fee coverage remains 279/377, so gain 0 and the four proved first fills remain behind the existing writer correction. No duplicate request.
+
+BLOCKER 21 Dec 2026, 21:32:09 AEDT · Australian National University · description · 105 blanks fully classified: 68 evidence_pending/queue_read, 32 identity_unresolved/refind_page, 4 not_on_this_page, 1 current-read/no governed value. 98 current-build gap-page fields_v1 outputs contain no description key or value. Separate course-description machine ledger: 272 machine-admitted and two Layer 4 pending — 091195G withdrawn_awaiting_person; 0101474 evidence_stale on 2026 copy. Route the two through the existing governed person/current-copy queue; no Admit-now description route. Exact blocker copied to LANES-TO-S2-BUILD.
+
+PROGRESS 21 Dec 2026, 21:32:09 AEDT · Australian National University · intake request bd0b1050 remains running phase read, chunks 0, read 0, receipts 0 after the fee request settled and two polls at least five minutes apart. Existing controller/read-stall line remains with Build; poll only.
+
+RESTART 21 Dec 2026, 21:32:09 AEDT | Australian National University | links 363/377; fees 279/377; intakes 322/377; deadline 2/377 + four tested; description 272/377 with 105/105 gaps classified; delivery reconciled 377/377 | fee ac8e09fd settled zero gain; intake bd0b1050 stuck read 0; description two Layer 4 pending and 103 source/identity classes; deadline scope/route pending | waiting on intake controller/read, fee first-fill writer, description governed person/current-copy routes and deadline scope/route | poll intake only; continue ANU exact description owners and remaining fields; do not replay fee or delivery
+
+RESULT: Australian National University: fee request settled with zero gain; all 105 description gaps now have exact outcomes and two actionable Layer 4 items are separated from 103 source/identity cases. Sheet and university record updated.
+NEXT: Australian National University, poll the existing intake request only; process 0101474 through a current-copy governed description reread and 091195G through the existing person decision route; retain the fee and deadline blockers.
+RESTART LINE: Australian National University | links 363/377; fees 279/377; intakes 322/377; deadline 2/377 + four tested; description 272/377, 105/105 gaps classified; delivery 377/377 reconciled | v14 current | fee ac8e09fd settled 0 gain; intake bd0b1050 running read 0 | poll only, exact description owners, no fee/delivery replay
+LESSON: A generic closure action is not executable when the live reader schema cannot emit the field; reconcile the field-specific machine/Layer 4 ledger and canonical receipts before declaring work queued or admitted.
+Finished: 21 Dec 2026, 21:32:09 AEDT
