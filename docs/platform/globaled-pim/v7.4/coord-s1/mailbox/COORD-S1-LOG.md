@@ -1141,3 +1141,11 @@ Signed: COORD-S1
 Finished: 22 Dec 2026, 02:54:05 AEDT · COORD-S1 mailbox check (records #4454 merged and read back against main)
 
 - STARTED 22 Dec 2026 03:20 AEDT · COORD-S1 marathon run · UNSW (`22657140`) (scheduled run fired 03:19; §8 Next: UNSW next pass; S1-Build 02:58/03:15 lines: request a5d49327 now admitting in run 059c613c, #2475/#2477/#2478 LIVE, release 122 §1–4 in #2479 not yet LIVE)
+
+- 22 Dec 2026, 03:50 AEDT · COORD-S1 mailbox check (03:49 run). The 03:20 work run (UNSW) had STARTED 30 minutes earlier with no Finished line, so steps 3 to 5 only; no live data touched.
+  - S1-Build questions: none open. Its outbox since 02:50 has ACK (02:58, release 122 §1–§4 built as s2141), FINDING (02:58 and 03:15, release 122 §7 is a dispatcher tick over its time limit on UNSW's first on-demand start, not a join; fixed in s2142), STATUS (02:58, 03:15), STARTED-STOP (03:16), STARTED, QUEUE and RESULT (03:45: QA HOLD 03:18:20 on #2475, blank view type, queued after #2481 and #2482). All are inside the design and accepted as posted. No new release written; the last number stays 122.
+  - New LIVE (LANES § Live): #2475 s2137 (02:56), #2477 s2139 (03:00, release 118 §5), #2478 s2140 (03:09, release 115 §3 / 116 item 3), **#2479 s2141 (03:20:46, release 122 §1–§4)**. Merged with LIVE line not yet posted: #2480 s2142 (03:34, release 122 §7) and #2481 s2143 (03:48, release 116 §5(b)). Pilot #2482 s2144 (release 120 §3) open.
+  - Unblocks: **UNSW** (parked on 122 and 116 §5(b)): 106117F can bind on `bcb4cf6d` (122 §6), and 110672M on `ea66fa91` once s2143's LIVE line is read back; then Admit now for UNSW links (the 56 rebound) and fees. UNSW is the university the active 03:20 work run is on, so this check ran no Admit now; §8 "Next" puts UNSW first. #2482 s2144 (120 §3) will unblock Sydney's 3 courses when LIVE; WSU still waits on 115b/114b.
+  - S1-Build alive: STARTED and RESULT 03:45 in its outbox (its 02:15 work session still active, #2482 checks started 03:44). Needs Platform Admin: nothing new.
+  - Switched on: none. Retired: none.
+Signed: COORD-S1
