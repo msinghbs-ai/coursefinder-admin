@@ -1559,3 +1559,4 @@ RESTART LINE: Sydney (AU53 all 53 reasoned) | academic entry India/Nepal/global 
 LESSON: A new binding status is not current scope proof; validate retained scale and edition separately from first fill, keep archive candidates active until registry sync.
 Finished: 22 Dec 2026, 09:59:13 AEDT
 STARTED 22 Dec 2026, 10:50:39 AEDT · restart · refresh mandates, AU53 academic entry coverage and changed dependencies; reconcile Melbourne next in live gap order, India/Nepal/global separately.
+CLAIM 22 Dec 2026, 10:53:33 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · academic_entry India/Nepal/global · S3-FieldConfig-AE · reopen on changed signed 2027 own/companion evidence and registry census, not unchanged replay.
