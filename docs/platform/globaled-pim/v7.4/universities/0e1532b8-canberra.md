@@ -35,6 +35,11 @@ Switched-on versions (last live read): fees 13, intakes 13 · Older versions not
 
 Sheet native read-back: Canberra course and entry tabs appended 6 each, all 144 cell values/formats matched; English row E:J/L, index H verified; K and other lanes preserved. Canberra: a live CRICOS-to-local-code crosswalk on a fee schedule can guide a stored course-page search (358JA), but failed 2027 pages and a separate tier table cannot prove a course's IELTS; inbound mobility's duration-specific local codes require exact registration association. Reject outbound partner pages; no blanket scores.
 
+
+### 21 Dec 2026, 18:34:52 AEDT · EN-24 supplement (supersedes earlier capture hold)
+
+COORD's EN-24 18:28 arrived during the stored-only pass and was read after #4326; reopened Canberra before row28. EN-24 spend decision applied: 2 new captures / 2 actual Firecrawl credits, failed 358JA 2027 clicked read 500 / 0 credits. UC College 86bda327 generic courses, 476c3acf entry requirements expressly differ by course and no numeric clause. Research 86fdfc50 generic PhD; mobility 00f83611 inbound no score/CRICOS; 2026 guide not current. No own numeric clause; 6 gaps, 480 rows unchanged; B6 off. Windows closed, plan 47155→47153. Stored pages 9 total unchanged (8 new readings incl job 91470e1f-344a-4699-b905-6b4a4337627b, 1 signed result reused); 2 fresh pages (jobs 95a80939-12fe-43c4-9033-13fee6b4f672 / 872e2597-50b2-44c4-9ff1-2b6502d6479d). Child 762fae33-0b5a-472f-bf95-5656f1706ef7 1 credit, ff60a87b-55a0-4fa8-93e9-b17cfa757413 failed 500 / zero, 447f0508-ed3e-469a-a9a1-6f9f5f6c199b 1 credit. Child windows closed; parent e91c990e closed actual parent 0 but plan balance 47155→47153 confirms child sum 2. Fresh UC College source 86bda327-49ff-45c0-84ad-2f94a4083807 showed 2026 course guide, not 2027; linked 476c3acf-7b26-476f-adfd-c7b03bf165e8 says entry differs by course. No exact linked numeric clause; do not generalise central IELTS tier. 182 active course keys / 480 active English rows compared again exactly unchanged. 0 first/partial, 0 receipts, identity/audience consumer write checks N/A. No draft/switch/absence. Supplemental rows appended each sheet plus English row and index; read-back 24/24 values/formats and summary match. All six held reasons remain, but credit pause no longer applies. Next CDU row28.
+
 ## AE section
 
 ## Switch-on log (COORD)
