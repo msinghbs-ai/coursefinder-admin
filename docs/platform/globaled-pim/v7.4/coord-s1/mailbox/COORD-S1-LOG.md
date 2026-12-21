@@ -1204,3 +1204,4 @@ Signed: COORD-S1
 Finished: 22 Dec 2026, 04:52:20 AEDT · COORD-S1 mailbox check (release 125 sent; records #4490 merged 93b09318 and read back against main)
 
 - STARTED 22 Dec 2026 05:20 AEDT · COORD-S1 marathon run · Western Sydney (plan §8 Next and §3a.5; scheduled run fired 05:19; the 04:22 run Finished 04:45:10, the 04:49 mailbox check Finished 04:52:20, no COORD-S1 run active)
+- 22 Dec 2026, 05:32:27 AEDT · COORD-S1: plan §3a.5 added: no temporary tables or multi-statement write scripts in scheduled runs (two runs stopped on the connector's confirmation). Signed: COORD-S1
