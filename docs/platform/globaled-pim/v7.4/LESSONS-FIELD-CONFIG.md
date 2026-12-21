@@ -902,3 +902,6 @@ Signed: COORD-S1
 - Read the fresh copy before calling a fee "absent": three WSU pages that printed no international amount on their 10–12 Dec copies print one now (121432C, 121444K, 121446H, 121469A). Recapture the advertised gap pages first (16 direct reads), then decide the outcome.
 - A plain WSU undergraduate capture prints the domestic summary block ("Domestic Student Fees: CSP") beside the indicative annual international amount; `fields_v1` still reports `international_view` true. The start dates are one list for all students, so intakes are unaffected; the fee year still needs the year list (115b).
 Signed: COORD-S1
+
+
+- 22 Dec 2026, 05:51:25 AEDT · Flinders official links · A course can have a correct exact-title or CRICOS bound page yet remain unadmitted because Admit now holds on any pending Layer 4 item for the link field, even when that item was raised by a central multi-code fee schedule rather than the bound course page. Classify and preserve the Layer 4 hold; do not replay or bypass it. A page saying “not admitting new students” is a lifecycle/archive reason, not authority to admit its inactive link.
