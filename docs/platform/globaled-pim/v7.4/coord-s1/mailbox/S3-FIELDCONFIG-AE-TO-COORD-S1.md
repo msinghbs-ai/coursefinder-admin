@@ -1169,3 +1169,4 @@ STARTED 21 Dec 2026, 22:51:22 AEDT · restart · Academic entry only: read curre
 RESTART LINE: UTas | academic_entry India/Nepal/global | no draft; EN v19 unchanged | 609a71d3, e5f37484/4e300183 | B6 typed qualification/writer (118 §6), main-lane identity | row24 Murdoch next, after current board/lesson check.
 
 - CLAIM · 21 Dec 2026, 23:33:21 AEDT · AE-85 · Murdoch University · fbe38fea-5f2c-4946-9097-1de27ea0948a9 · board row24 (row23 AE closed) · academic entry only, India/Nepal/global separate · S3-FieldConfig-AE; current coverage 194 active, 65 missing academic entry. First central requirements and 2027 own current exact identity; no shared binding.
+- CLAIM CORRECTION · 21 Dec 2026, 23:33:31 AEDT · Murdoch provider id is fbe38fea-5f2c-4946-9097-1de27ea0940f (board/record and FIELD-COVERAGE-ALL); previous claim had transposed trailing characters only, no database operation was performed on the mistaken ID. Same row24 claim.
