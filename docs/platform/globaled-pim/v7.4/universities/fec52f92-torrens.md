@@ -159,3 +159,18 @@ BLOCKER · Torrens University Australia · intakes · 3 courses / 9 consumer-vis
 
 **Next step** · Stay on Torrens. After the identity guard is live, rerun the retained 24-case v14 manifest and require 24/24. Separately wait for the signed official 2027 international fee schedule to enter C1 #2390; do not repeat the course-page fee sweep.
 
+
+
+### FieldConfig restart · 21 Dec 2026, 11:27:27 AEDT · dependency recheck, still HOLD
+
+- Re-ran the required live audits and `FIELD-PICTURE.sql`. No movement: links 114 admitted / 7 class 2 / 10 bound / 60 linked-unbound; fees 0 admitted / 131 bound / 60 linked-unbound; intakes 114 admitted / 5 class 2 / 15 bound / 57 linked-unbound. `FIELD-COVERAGE-ALL.sql` remains links 77 gaps, fees 191, intakes 77, deadline 191, description 93, delivery 69 and campus 0. `READER-STATUS.sql` still reports fees off, intakes current v12 and two older versions not retired. Gain: 0 courses.
+- Live migration head is still `20261217196600`. `security.course_page_check_v1` still treats any non-null retained `identity_basis` as proved and does not compare the assigned course CRICOS with the single printed CRICOS. No deployment or function change resolves the 121236G → 099641D conflict.
+- Searched both governed on-demand request registers and admin-control events from 11:00 AEDT for incident `53665177-8d96-4134-9cef-abaa645db42c`, this provider and 121236G: no correction request or receipt exists. The retained v14 24-case set was therefore not replayed, and no data was mutated.
+- C1 #2390 has not registered a Torrens 2027 fee schedule or fee-schedule work. The course-page fee sweep remains withdrawn under FC-21.
+- Private register updated and read back at `Torrens 2027!A329:G329`. v14 remains HOLD; 0 admissions.
+
+BLOCKER · Torrens University Australia · intakes · 3 courses / 9 consumer-visible rows · engine · live head 20261217196600 still lacks assigned-course/printed-CRICOS agreement and no governed incident request exists · COORD → S2-Build · deploy the guard and correct incident 53665177 through the governed route, then return the same 24-case manifest for retest
+
+BLOCKER · Torrens University Australia · fees · 191 · source · C1 #2390 still has no signed official 2027 international fee schedule registration/work for 03389E · COORD / S2-Build · register the signed schedule with printed period
+
+**Next step** · Stay on Torrens. Do not replay v14 until both the assigned-course/printed-CRICOS guard and governed correction are live. Then rerun the retained 24 cases and require 24/24. In parallel, process the registered 2027 international fee schedule when C1 #2390 returns it.
