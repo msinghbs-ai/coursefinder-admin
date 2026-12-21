@@ -92,3 +92,17 @@ RULE · Western Sydney University · all.course_page_preference · `["^https://w
 328 distinct stored evidence IDs tested. 240 remained accepted by this page-role check alone. 3 stayed refused. 85 newly refused (77 handbook copies dated 2021–2025, 5 pathway pages, 3 general application copies). No rejected page became accepted. Address match alone cannot prove identity or audience. Restrict to the two tested patterns together to preserve City Campus. Never treat a rule change as proof to replace data.
 
 0101783 is the first re-find comparison after independent review. Existing 2024–25 handbook 68917798-cd36-41cb-8dca-f47eba5c5b86 returned already_proven. Mapped course URL https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-artificial-intelligence served domestic fees despite the eight active actions (57460039-34bc-4cf1-be38-3201f795d5f0). 59c7b006-d145-4aba-9b9d-949234ab2219 page role passes, identity 0101783, v33 test 993a7dfe-aea3-478b-b98b-bd4e95b26c78 international=false. Hold the two dates, no live rebind. This is separate from the 55 v33 international positives.
+
+## FieldConfig restart checkpoint · 21 Dec 2026, 12:18:34 AEDT
+
+[Western Sydney record](../../universities/1719c3ba-western-sydney.md) · 57/57 draft self-checks matched, 55 international positives and two empty cases. Held intake checks 117/55 courses → 117/55 before activation. No new admissions. Classes unchanged, links 257/20/0/0/29/0, fees 179/0/0/96/31/0, intakes 179/4/3/88/32/0. Active v31, v33 draft. 2 credits on two own-site captures, both closed, 47,444 left. No current proved link among the 20 diagnostic class 2 records. No open admission request from this lane.
+
+BLOCKER · Western Sydney University · intakes · 1 (0101783) · source · https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-artificial-intelligence capture 57460039-34bc-4cf1-be38-3201f795d5f0 stored Domestic Student Fees on 59c7b006-d145-4aba-9b9d-949234ab2219 despite all eight steps · S3-FIELDCONFIG-2 · retry only with changed view or new proof.
+
+BLOCKER · Western Sydney University · handbook links · 3 tested URLs · source · https://studenthandbook.westernsydney.edu.au/course/2027/3765 (9f86f7c2-cd96-4c92-9ba2-105261acd8d5), /1778 (f1bd79dc-eed6-47e5-8bf3-b7a204650fc6), /2828 (5682004f-eead-468a-b473-f83f777b36d9) · S3-FIELDCONFIG-2 · ROBOTS_DISALLOWED on prior captures. Respect refusal and use only an eligible alternative own source.
+
+BLOCKER · Western Sydney University · description (92), delivery (53) · no-route · intake batch d5ee66fa-05f2-40ae-9003-f83b473ec2c8, live admit_now_enqueue_v1 accepts only links, fees, intakes and deadline · COORD · recheck when field support is live.
+
+RESTART LINE · Western Sydney · intakes v33 · f4206858-bb7f-4d41-b0f3-4226622257ea · 55 signed copies · verify independent activation and exact copy selection. No duplicate test, capture or hand-over.
+
+HANDED-ON 21 Dec 2026, 12:18:34 AEDT · Western Sydney University · next: S3-FIELDCONFIG-2 reclaims first, check COORD activation and actor. On activation run whole-university intakes or post ADMIT to S3-UniAdmit if key absent. Check 60 dates, receipts, both consumers, then preferred-page previews and central deadline reference. No second university claimed.
