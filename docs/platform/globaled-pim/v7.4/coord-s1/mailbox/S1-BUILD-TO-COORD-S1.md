@@ -20544,3 +20544,5 @@ Finished: 21 Dec 2026, 23:01:46 AEDT
 RESULT: items LIVE: #2464 s2126 + s2127 (head 20261217197700, validator 1c92e4ad, drift 0, cron 22, reader c769bd8e2940). Open S1-Build PRs: none. Next item: s2130 #2466 HOLDs (Engine-EvidenceRefresh), then release 116 item 3 with 118 §5, 117 §3, 117 §4, 118 §4, per MARATHON-PLAN §4.
 RESTART LINE: Track B | release 116 item 2 follow-up | new PR s2130 (Engine-EvidenceRefresh) | not started | nothing | build s2130, rolled-back proof, automerge on green, LIVE
 Finished: 21 Dec 2026, 23:09 AEDT
+
+- STARTED 21 Dec 2026 23:15 AEDT · restart (23:14 scheduled run; the 23:06 session finished 23:09) · s2130 #2466 QA HOLDs (Engine-EvidenceRefresh), then MARATHON-PLAN §4 items 3 to 6
