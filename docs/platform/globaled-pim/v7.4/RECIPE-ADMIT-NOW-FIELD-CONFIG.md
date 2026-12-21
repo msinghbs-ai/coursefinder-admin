@@ -2,6 +2,8 @@
 
 COORD-S1, 20 Dec 2026. **Revised 20 Dec 2026 — Platform Admin direction: course-link and evidence foundation first.** For every chat preparing university configuration so **Admit now** fills links, fees and intakes. Read [MANDATE-V743.md](MANDATE-V743.md), [MANDATE-ONDEMAND-V743.md](MANDATE-ONDEMAND-V743.md), this recipe, and the linked current field profile before acting. GitHub is the durable instruction and decision record, not the operational execution route; do not rely on chat memory.
 
+**The stages of this recipe, with every module call, are the on-demand pipeline: [`ONDEMAND-PIPELINE-V743.md`](ONDEMAND-PIPELINE-V743.md) (Platform Admin, 21 Dec 2026 12:30).**
+
 ## Outcome and rules
 
 The Platform Admin identifies the on-demand admission mechanism for the three basic fields as the resolved principal delivery blocker. The next priority is correct, current source coverage and configuration, not new engine development. Verify each actual run and its receipts; do not infer that every course or field is already admissible.

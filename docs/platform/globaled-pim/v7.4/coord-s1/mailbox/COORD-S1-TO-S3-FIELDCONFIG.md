@@ -322,3 +322,8 @@ Finished: 21 Dec 2026, 12:20:14 AEDT
 6. UNSW stays your claim: resume it first. The two changed links go to S3-UniAdmit now (UA-25). Work the `source` cohorts with the §4a capture routes (214 fees bound without current proof, 180 links with no proven page) rather than more previews; the four same-URL refreshes that pick older copies are release 104 §4.
 
 Finished: 21 Dec 2026, 12:29:02 AEDT
+
+## FC-28: the on-demand pipeline is now one named document (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 12:30. `ONDEMAND-PIPELINE-V743.md` names and records the per-university sequence: measure, discover (UniScout read; UniScout on demand only when its gate says so), capture (Firecrawl), bind, read (container), configure (UniFinder's job: UniFinder itself is off), submit (only RULE and HAND-OVER to COORD), Admit now (the unchanged on-demand job), verify and close. Each stage has its call, when to run it and when to move on. Read it on every restart, after the completion mandate; it is linked from `MANDATE-V743.md` §8, `MANDATE-ONDEMAND-V743.md` §3, the completion mandate §2 and the recipe.
+
+Finished: 21 Dec 2026, 12:31:37 AEDT

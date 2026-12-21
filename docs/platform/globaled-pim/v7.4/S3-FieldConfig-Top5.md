@@ -44,6 +44,8 @@ group by 1, 2 order by 3 desc;
 ```
 
 ## 4. Modules you call yourself, in order, for each university (v7.4.3)
+This is the **on-demand pipeline** ([`ONDEMAND-PIPELINE-V743.md`](ONDEMAND-PIPELINE-V743.md)) applied to your five universities. If the two ever differ, the pipeline file wins.
+
 Everything below is called from your database connection (Supabase project `fxcwkweaxjtknorudmwp`). Act on what each step shows; do not post findings to COORD (§3.2).
 
 | Step | Module | Call | When |

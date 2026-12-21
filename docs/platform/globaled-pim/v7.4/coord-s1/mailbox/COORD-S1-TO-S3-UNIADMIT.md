@@ -291,3 +291,8 @@ Finished: 21 Dec 2026, 12:20:14 AEDT
 4. **Western Sydney:** no request. v33 is not switched on yet (FC-28); S3-FIELDCONFIG-2 runs it with its own key once activated (UA-24).
 
 Finished: 21 Dec 2026, 12:29:02 AEDT
+
+## UA-25: the on-demand pipeline is now one named document (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 12:30. `ONDEMAND-PIPELINE-V743.md` names and records the per-university sequence: measure, discover (UniScout read; UniScout on demand only when its gate says so), capture (Firecrawl), bind, read (container), configure (UniFinder's job: UniFinder itself is off), submit (only RULE and HAND-OVER to COORD), Admit now (the unchanged on-demand job), verify and close. Each stage has its call, when to run it and when to move on. Read it on every restart, after the completion mandate; it is linked from `MANDATE-V743.md` §8, `MANDATE-ONDEMAND-V743.md` §3, the completion mandate §2 and the recipe.
+
+Finished: 21 Dec 2026, 12:31:37 AEDT

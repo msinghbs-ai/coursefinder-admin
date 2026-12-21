@@ -61,3 +61,5 @@ Admit every value a university publishes, from its own stored pages, verified, a
 
 ## 8. On-demand admission
 Read `MANDATE-ONDEMAND-V743.md` for the on-demand job: how it is called, overwriting, the container route, and how the engine and the on-demand tools are kept apart.
+
+**On-demand pipeline (Platform Admin, 21 Dec 2026 12:30):** the per-university sequence a configuration chat runs to get a university ready for that job and admit it: measure, discover (UniScout), capture (Firecrawl), bind, read (container), configure, submit (RULE and HAND-OVER to COORD), Admit now, verify and close. Every stage, its call, when to run it and when to move on: [`ONDEMAND-PIPELINE-V743.md`](ONDEMAND-PIPELINE-V743.md).
