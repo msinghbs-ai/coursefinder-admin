@@ -2907,3 +2907,18 @@ RESTART LINE: UNSW Sydney | links + research intakes + fees | active v28 unchang
 
 
 STARTED 21/12/2026 13:54:12 AEDT · restart · resume UNSW; reconcile UniScout run/window and six-fee ADMIT handoff before any new configuration or capture
+
+
+## 21 Dec 2026 13:59:22 AEDT · UNSW Sydney · revision 3 direct Build escalation and live whole-university picture
+- Mandatory READER-STATUS and FIELD-COVERAGE rerun. UNSW fees/intakes remain current v28; 648 active courses and gaps unchanged: links 243, fees 372, intakes 206, deadline 648, English 229, academic entry 335, description 323, delivery 182, campus 0.
+- Revision 3 whole-university outcomes: official link 405 filled / 0 settled / 134 open / 109 no outcome; fees 276 / 53 / 592 / 0; dated intakes 442 / 0 / 203 / 3; deadline 0 / 408 / 237 / 3; English 419 / 165 / 225 / 0; academic entry 307 / 18 / 378 / 0; description 325 / 0 / 320 / 3; delivery 466 / 0 / 0 / 182; campus and duration 648/648.
+- Rule 460 remains active and the provider-scoped lane key `ondemand-v1-fieldconfig` is enabled. #2457 and #2458 are not live, so no stage-8 fee, link or intake request was submitted.
+- Exact UniScout readback: run `0ebd5708-8f48-4384-8a03-8db3d7fedcbc` is still `planned` with null template/version/stage/next/lease, attempts 0, only plan steps 87311–87312, 0 Firecrawl calls and 0 credits. Window `67398bbe-8681-466e-9480-e76633f442d1` stays preserved and open; no duplicate run or capture.
+- ENGINE line posted directly to S2-Build as revision 3 requires (LANES commit `e12383a`); university record commit `6bc8c2e`. Sheet readback verified at UNSW 2027 row 1094 and Field Configuration AU53 row 8.
+- Corrected HDR calendar RULE remains pending its decision record. Existing approved 2027 general term calendar already proves the same T1/T2/T3 dates but not the separate HDR source/applicability.
+
+ENGINE-COPY · S3-FieldConfig · UNSW Sydney · UniScout source readiness · provider-wide · university_run_start_v1 left the only run unclaimable with no current workflow template or due transition · 0ebd5708 / 67398bbe / steps 87311–87312 · direct Build line e12383a · 21 Dec 2026 13:59:22 AEDT
+
+RESULT · UNSW Sydney · no configuration change or stage-8 request; 0 admissions and 0 receipts. One previously lane-local engine blocker is now on the required direct Build route.
+HANDED-ON 21 Dec 2026 13:59:22 AEDT · UNSW Sydney · preserve active v28 and rule 460; same run/window awaits governed repair/resume; #2457 and #2458 remain release gates; corrected HDR calendar decision pending.
+RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | active v28; rule 460 active; own lane key live; no new draft | UniScout 0ebd5708 / window 67398bbe / direct Build e12383a | governed resume of exact UniScout run; #2457 fee scope; #2458 identity; corrected HDR calendar decision | check Build/COORD once, resume same run only if repaired, close window after terminal settlement, retake all pictures, then use own key for eligible stage 8 and verify receipts plus both consumers
