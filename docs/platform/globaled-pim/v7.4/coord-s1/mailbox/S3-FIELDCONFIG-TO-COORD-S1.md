@@ -3475,3 +3475,6 @@ RESULT 22 Dec 2026, 05:05:07 AEDT · No new coverage gain. Fresh audits remain l
 RESTART LINE: 22 Dec 2026, 05:05:07 AEDT · Flinders University remains the S3-FieldConfig claim. Existing Admit now request f0ca9fc2-06f8-4171-bede-aafafd51bd85 / unit ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9 is still RUNNING/read with no error; workflow 52f27472-468b-47e0-818c-faa71ba08875 remains admitting at stage 6, attempts advanced 9→12 and next_at advanced to 05:06, so poll status only and do not replay. Fee burst 027aa57c remains draining with 363 handed over, 144 pending, 6 held and 0 delivered. Intakes remain 10 unchanged rows with no gap movement. Fresh READER-STATUS/FIELD-COVERAGE/FIELD-PICTURE are unchanged: v30 current; 483 active; links gap 123, fees gap 183, intakes gap 329. Verified link result stays +85 courses, 92 receipts and both consumers. Central fee schedule remains separate: provider_fee_rows=0 and retained requests 1277218/1277591 are terminal. Next: poll the same request to settlement, rerun coverage/picture, and record fee/intake movement; never replay either terminal schedule lineage.
 
 Finished: 22 Dec 2026, 05:05:07 AEDT
+
+
+STARTED 22 Dec 2026, 05:28:10 AEDT · restart · Flinders University: poll the existing Admit now unit and fee burst to settlement; rerun reader and coverage checks; no replay
