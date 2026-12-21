@@ -63,3 +63,17 @@ Native sheet read-back: Charles Darwin 2027 A358:L368 exact 132/132 values and f
 ## Admission log (S3-UniAdmit)
 | Time | Request | Fields | Filled / replaced / unchanged / held (reason) / failed | Receipts | Website v3 / Zoho v3 |
 |---|---|---|---|---|---|
+
+
+## FieldConfig section · FC-CDU-1 · 21 Dec 2026, 22:06:33 AEDT · intakes level codes — closed with blockers
+- Claimed after Avondale under FC-46 §6. Scope was intakes calendar level codes only. Active v11 remains unchanged; no draft, qualification, activation, read or replay.
+- Current calendar source is CDU Important Dates, evidence `ce4998fc-9655-43dc-ae4b-749ed2c2ed23`, with Semester 1 1 March 2027, Semester 2 19 July 2027 and Summer Semester 15 November 2027. The configuration explicitly limits this to “undergraduate / postgraduate coursework”, “higher education semesters” and excludes TAFE, intensives and the CMMP medical calendar.
+- Active course census is 175. Current v11 has 2027 rows across exact codes including `advanced_diploma`, `associate_degree`, `bachelor`, `bachelor_honours`, `diploma`, `doctorate`, `graduate_certificate`, `graduate_diploma`, `masters_coursework`, `masters_research` and `non_aqf_award`; this historic output is wider than the written HE coursework scope.
+- Exact-code replacement is not expressible with level codes alone:
+  - `diploma` contains HE diploma registrations and TAFE 112161G Diploma of Hospitality Management (SIT50422), which already has 1 March/19 July rows despite the explicit TAFE exclusion.
+  - two actual Associate Degrees, 089400D and 089401C, are catalogued as `advanced_diploma`; omitting that code excludes valid HE, while treating the code semantically is wrong.
+  - `non_aqf_award` joins international qualifying, exchange/study-abroad and EAP registrations with different teaching periods; `doctorate` and `masters_research` are outside the declared coursework wording.
+- Stored-data test set prepared: positives 046424G (associate_degree), 003847F (bachelor), 0101045 (bachelor_honours), 0101048 (graduate_certificate), 0101050 (graduate_diploma); negative 107364E (certificate_iii, no HE-semester row); conflict 112161G (TAFE Diploma carrying HE-semester rows); unchanged siblings 116879C doctorate and 116880K masters_research.
+- BLOCKER · Charles Darwin University · intakes · 175 · no-route · Pilot #2464 is not merged/LIVE, so exact-code enforcement and governed correction are unavailable · S1-Build / independent QA · retry after #2464 LIVE.
+- BLOCKER · Charles Darwin University · intakes · level-code collision · inexpressible · `diploma` mixes HE and TAFE; actual Associate Degrees use `advanced_diploma`; non-AQF joins dissimilar calendars · COORD-S1 · name the existing registration/course exception key or retain held outcomes; do not activate a broad code list.
+- Gain 0. Existing v11 rows and both consumer projections were not changed or reasserted. Next: COORD-S1 owns the expressibility decision after #2464 LIVE; main lane resumes the general board from its next restart line.
