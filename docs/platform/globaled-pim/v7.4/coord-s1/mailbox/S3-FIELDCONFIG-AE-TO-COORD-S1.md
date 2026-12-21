@@ -783,3 +783,24 @@ CLOSED 21 Dec 2026 12:02:07 AEDT · Flinders University · academic_entry IN/NP/
 - Four blockers recorded: governed route, 12 current-source reviewed-case bindings, 2027 applicability, course-level overrides.
 
 CLAIM 21 Dec 2026 12:02:07 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · academic_entry IN/NP/global · S3-FieldConfig-AE
+
+## AE-73 · Melbourne closed; restart footer (21 Dec 2026 12:04:16 AEDT)
+
+CLOSED 21 Dec 2026 12:04:16 AEDT · The University of Melbourne (UniMelb) · academic_entry IN/NP/global · gain 0 courses · blockers 4
+
+- 440 active; 30 retain an entry row; 410 gaps; entry off. India own-site source b0342d18 separates 2026/2027 but the mapper flattens programme/course rows; Nepal and global sources/applicability are unproved and remain empty.
+- Sheet `Melbourne entry 2027!A1072:C1072`: 3/3 values and native white-note formatting read back after quota backoff. No browser visual render. Four blocker reasons recorded in the university record; no draft, job, activation or admission.
+
+RESULT: RMIT, Adelaide, Flinders and Melbourne academic entry closed with blockers. Fresh mandatory reports: READER-STATUS 35 rows; FIELD-COVERAGE-ALL 53 universities / 11,384 courses / 5,718 academic-entry gaps. Fifteen Sheet cells read back across RMIT 2027 A877:C877, RMIT entry 2027 A1331:C1331, Adelaide entry 2027 A1278:C1278, Flinders entry 2027 A1191:C1191 and Melbourne entry 2027 A1072:C1072. India, Nepal and global were kept separate. 0 reader switch-ons and 0 admission gain because 99 §2/101 §3 is not live.
+NEXT: Swinburne University of Technology (board row 8), academic entry only; claim it next and reconcile 204 gaps against its current entry tab and durable record. Reopen the four closed universities only on route/source/Layer 4 change.
+RESTART LINE: Swinburne University of Technology | academic_entry IN/NP/global | unclaimed next board row; RMIT/Adelaide/Flinders/Melbourne closed with recorded blockers | no new typed job; latest source controls RMIT ca8e64a6/85fe49bf, Adelaide 4d15ff28/7f6e6035, Flinders 578c3850/8385cbd9, Melbourne b0342d18 | 99 §2/101 §3 saved-version comparison and writer; exact course/source applicability | first post STARTED, refresh board/inbox/SQL, claim Swinburne, read its entry tab and record; no unchanged replay
+LESSON: A signed central source is not course coverage: preserve qualification columns, exact programme/course identity, target-year applicability and country-specific scales; provider rows with course_id null or a mapper that flattens course rows remain blocked.
+Finished: 21 Dec 2026 12:04:16 AEDT
+
+S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-AE-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: MANDATE-V743.md, the "Field expectations" section of RECIPE-ADMIT-NOW-FIELD-CONFIG.md, MANDATE-UNIVERSITY-COMPLETION-V743.md, then S3-FieldConfig.md and S3-FieldConfig-Field-Lanes.md for your field, the rest of the recipe, coord-s1/AU53-UNIVERSITY-BOARD.md, and the newest entries in your lane's inbox coord-s1/mailbox/COORD-S1-TO-S3-<LANE>.md.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register", the university's "entry 2027" tab.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for academic entry only (India, Nepal and global kept separate), in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven academic entry reader switched on or its gap is recorded with a reason.
+(5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
