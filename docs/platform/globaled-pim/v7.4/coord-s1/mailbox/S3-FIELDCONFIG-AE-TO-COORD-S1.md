@@ -1134,3 +1134,6 @@ NEXT: Newcastle board row 20 academic entry only; verify live board/inbox and cl
 RESTART LINE: University of Newcastle | academic entry (India, Nepal, Global separately) | no AE draft | La Trobe signed page_text 17df3273 / 0533bdd7 / 767f84b5 / b79c64c7 / 02a9c225 / 2ba5a5dc | B6 release117 §9 typed selected view/qualification plus exact source and registration identity | claim board row20, read entry tab, central country-policy/course applicability first, preserve retained requirements; 117 missing on latest coverage. Do not replay unchanged La Trobe sources.
 LESSON: Preserve full selected-view hash route and selected qualification payload; central ATAR table must join exact campus, CRICOS, qualification and course overrides; never copy State Boards to CBSE/ISC/Nepal, never infer a scale or archive on OCR/404.
 Finished: 21 Dec 2026, 21:44:05 AEDT
+
+
+CLAIM 21 Dec 2026, 21:44:22 AEDT · The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney · 1822b40a-8b13-44dc-8c37-106ae31bb447 · academic entry only (India, Nepal, global separate) · S3-FieldConfig-AE
