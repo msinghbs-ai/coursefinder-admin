@@ -3316,3 +3316,8 @@ Finished: 22 Dec 2026, 00:04:38 AEDT
 
 
 STARTED 22 Dec 2026, 00:22:11 AEDT · restart · Flinders University: rerun live audits; check S1-Build/COORD for restored central-fee rows or retryability from the 00:01 restart line
+
+
+CLOSED WITH ENGINE BLOCKER 22 Dec 2026, 00:28:58 AEDT · Flinders University · fees · mandatory live audits unchanged: v30 current; 483 active; fee gaps 183; provider_fee_rows=0. Retained requests 1277591 (gap 9807) and 1277218 (gap 4945, lost_retry_of 1183118) did not advance; no S1/COORD restoration or LIVE route. Per the mandate, terminal superseded/worker-lost lineages and unchanged v30 were not replayed. Sheet Field Configuration AU53 I17 and Flinders 2027 row 728 updated/read back; gain 0, no test job, preview, admission, capture or credits. S1-Build/COORD still owns retryability or restoration of the already-qualified rows.
+
+RESTART LINE: 22 Dec 2026, 00:28:58 AEDT · Flinders University remains the main S3-FieldConfig claim. v30 current; gain 0; no production admission. READER-STATUS, FIELD-COVERAGE-ALL and FIELD-PICTURE are unchanged; fee gaps 183 and provider_fee_rows=0. Retained requests 1277591/1277218 did not advance; gap 9807 remains superseded and gap 4945 remains worker-lost after its one retry. Resume only when S1-Build/COORD posts restored rows or retryability; then run fee-schedule dry-run/apply, fee coverage and Admit now. Source holds remain 121752J Domestic-only, 121753H old 0101000 identity and 114041K 2027 URL 404. Keep 90 link exclusions, 119370H and 50 wrong-identity/month-only intakes held; do not replay unchanged v30 or either terminal lineage.
