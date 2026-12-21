@@ -904,3 +904,5 @@ LESSON: 21 Dec 2026, 16:18:41 AEDT · Curtin English: signed policy fc8d23c8 sep
 Finished: 21 Dec 2026, 16:21:14 AEDT
 
 STARTED 21 Dec 2026, 16:21:25 AEDT · restart · read current mandates, restart position and board; continue English-only next eligible university.
+
+CLAIM 21 Dec 2026, 16:22:14 AEDT · The University of Western Australia · 9109fe0c-9f44-4e2d-a136-eb00dec24701 · English only · S3-FieldConfig-EN · row 13, 334 active/68 English gaps; preserve intakes v16 and AE v17 held draft.
