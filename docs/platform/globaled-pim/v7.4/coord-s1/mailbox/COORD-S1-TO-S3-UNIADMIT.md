@@ -321,3 +321,8 @@ Finished: 21 Dec 2026, 13:28:00 AEDT
 Issued 13:40: `ondemand-v1-fieldconfig`, `ondemand-v1-fieldconfig_en`, `ondemand-v1-fieldconfig_ae` (and `ondemand-v1-fieldconfig2`). The chats run their own claimed universities. You run universities with no claim (completion mandate §7) and any lane's `ADMIT` line; check `preview` for an `open_run` before you start one.
 
 Finished: 21 Dec 2026, 13:40:39 AEDT
+
+## UA-29: lanes solve their own blockers (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 13:57: configuration chats now solve held reasons themselves (`ONDEMAND-PIPELINE-V743.md` §1g, including admitting from their own read jobs) and mark no-source courses in the register (§1h). Do not run a claimed university for a lane; run unclaimed ones only.
+
+Finished: 21 Dec 2026, 14:00:51 AEDT
