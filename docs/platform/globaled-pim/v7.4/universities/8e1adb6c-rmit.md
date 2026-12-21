@@ -512,3 +512,15 @@ Next: retain RMIT. Check release 115 §1 first and correct/read back 119171D the
 
 ### Exact next step
 Retain the RMIT claim and continue links → fees → intakes. Work the next target-year-safe course group without inferring July. When release 116 §1 is posted LIVE, correct only `ea89484b` through the governed correction route and read back catalogue, Website v3 and Zoho v3. Keep v24 draft and do not activate it while its month-only qualification gate refuses.
+
+
+## PROGRESS · RMIT University (RMIT) · 21 Dec 2026, 21:48:29 AEDT
+- Restarted the existing hourly claim only. Read `LANES-TO-S2-BUILD.md` § Live first at main `f40535b2`: LIVE still ends at #2463; Pilot #2464 is open, not merged/LIVE, and `security.intake_row_correct_v1(uuid,text,text)` is absent in production. Western Sydney remains COORD-S1-owned under FC-40 and was not replayed.
+- Live before/after is unchanged: 507 active courses; official/link coverage 403; 2027 fee coverage 382; any-2027 intake coverage 276; dated-2027 intake coverage 266; held checks 0→0. No catalogue or configuration write was made.
+- Links: guarded refind reports 11 `would_rebind` candidates, all RMIT search-result addresses, plus two multi-CRICOS conflicts; none is an eligible official-course-page binding. Gain 0.
+- Fees: missing-fee diagnostics leave 98 with no current read and 15 no-match/no identity. The only two missing-fee rows with a current own-CRICOS read are not their target pages (093315M reads printed 116911H; 110994D reads printed 110996B). No safe fee admission. Gain 0.
+- Intakes: exact current binding + own printed CRICOS + own course-id proof over courses with no active 2027 row found one result carrying intake facts: 107036K (February plus 19 July). FC-37 forbids its replay until release 109; every other exact-identity result carries zero intake facts. No `svc_ondemand_submit_v1` replay and no governed writer call were made. Gain 0; read pages 0; credits 0.
+- Stage 9 audit: 119171D row `ea89484b-6508-4cad-a226-506ec8835468` remains active at 19 July 2027 with reversible receipt 440902; after #2464 LIVE it must be corrected through the new governed route and both consumers read back. 119035A row `44b5c477-db17-4fad-806d-ad5f6912b0d3` remains active as February 2027/month-only, but no `month_only_insert` receipt exists and Programme Control holds its target year because the signed quote obtains 2027 from the fee heading. Do not count it as an accepted gain or replay it; preserve it for governed correction/independent exact commencement-year proof after #2464.
+- Draft v24 remains refused and unactivated as directed by FC-46. Claim remains RMIT; Adelaide stays next only after RMIT closes.
+
+NEXT · Keep RMIT. On the first restart where #2464 is explicitly posted LIVE, correct `ea89484b-6508-4cad-a226-506ec8835468` through `security.intake_row_correct_v1`, verify the resulting hold/row, quotes, receipts and both consumers; then resolve 119035A by the governed route without using the fee-heading year. Continue links → fees → intakes and do not touch Western Sydney.
