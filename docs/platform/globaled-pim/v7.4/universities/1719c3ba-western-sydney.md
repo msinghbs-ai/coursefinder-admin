@@ -209,3 +209,62 @@ RULE · Western Sydney University · all.link_year_url_patterns · `["^https://h
 The earlier intake-only request cec2830c-fa00-4982-b902-0f7f2720d48b settled, 3 chunks, 95 unchanged, 111 NO_INTAKE_ROW, no reads, writes, replacements or failures. Its child 0e488d38-d101-4563-ae54-7e4589e3160a selected v34, 95 unchanged keys and none of the 55. After the child closed, the required whole-university preview showed can_run true, open_run null, 306 courses, 316 items, no spend or capture. The direct run at 12:57:11 AEDT is b2d3323c-a008-45b5-a4e9-bac897a9944e, university run 6034785e-3181-4248-8578-9a3c49385d81. Follow status to settlement. Do not replay. Confirmed v33 byte-identical to v34 with no module pointer and retired this lane's v33 through the governed route. v34 active for intakes, v31 COORD and v32 AE left to their owners.
 
 Read-only link writer preconditions reproduced against the active courses. Correction to the earlier 14 cases. Ten archive changes and two generic Study Abroad changes fail the page role. The other two are potential replacements 064013K and 111250C on course URLs that pass the address check but show domestic fees. No write. Rule 458 already refuses the 12. The proposed year check identifies old editions explicitly. The writer currently omits the page-role call, so the rule alone cannot authorise a links run.
+
+## S3-FIELDCONFIG-2 · 21 Dec 2026, 13:10:44 AEDT · stage 9 · open
+
+**No gain.** Request b2d3323c-a008-45b5-a4e9-bac897a9944e ran 12:57:11–13:10:01 AEDT, settled, run 6034785e-3181-4248-8578-9a3c49385d81, v34, cycle b41cc999-3d02-48f1-bd92-116a9dd71d43. Stored-only window 3b1ab42c-62dd-468f-8f99-88298c72216f closed with zero credits. 95 unchanged inputs, 0 reader jobs, 0 new §4b receipts across all fields, 0 fills, replacements or failures. §4 stayed 117 INTERNATIONAL_VIEW_UNPROVED checks on 55 courses. §4a stayed 40 other international, 14 outside the declared view and 2 identical. 0/60 missing dates retained, 0/55 courses improved, 0 first-time course gains. No new receipts existed for a three-receipt audit. The historical controls below are separate.
+
+| Field | Before and after, classes 1–6 | Gain | Outcome |
+|---|---|---|---|
+| Intakes | 179 / 4 / 3 / 88 / 32 / 0 | 0 | Current v34, no target selected |
+| Fees | 179 / 0 / 0 / 96 / 31 / 0 | 0 | NOT_ACTIVE, Pilot #2390 open, fee schedules off the container route |
+| Links | 257 / 20 / 0 / 0 / 29 / 0 | 0 | Off the container route, no separate write while 14 unresolved |
+| Deadlines | 0 of 306 | 0 | Off the container route |
+
+Description 214/306, delivery 253/306 and campus 306/306 unchanged. v34 sole switched-on version. No new activation. The two other unretired records are COORD v31 and AE v32. The two v3 course calls for IN agreed for five codes. All 55 target search documents carry publication_status unpublished with update time 10 Dec 2026 UTC. 49 omit a retained calendar date. No public visibility assumed.
+
+### Intake selection and retained values
+
+The 60 missing dates map to all 55 historical refusals across four batches. Signed job ee8a7394-f7de-4804-ad19-ca4f45c5751f on the same mapping as v34 still proves 44 of those dates on 40 current bindings. Verified course id, CRICOS, declared international view, non-domestic, printed quote, target year and date. No intake lock or pending intake review on the 55. The 14 wrong-view copies under §4a were 041034F, 044792K, 064020M, 074199A, 084734M, 089201M, 089429B, 089438A, 097540C, 097591C, 107229A, 109090K, 120236D, 121178A. None recaptured or rebound. This grouping uses the most recent read of the address, which can differ from the bound copy.
+
+The live burst selector requires a nonzero ready or dirty mask. Of 306 courses, 211 have both zero, including all 179 with dated 2027 coverage. All 55 targets fall there. Only the other 95 entered the cycle. The current canonical-difference check on unchanged evidence covers fees only. No forced queue activity, direct writer call or alternative baseline.
+
+| Course | International evidence | Missing 2027 date(s) in signed Next Start Date quote | Website v3 and Zoho v3, IN |
+|---|---|---|---|
+| 014002E | 32432393-6e1d-405d-b088-3a3a53cf9905 | 1 March | March only, no day or year |
+| 021362M | 33a27f1a-5d56-4df7-b430-8f07092a4f5e | 21 June and 13 September | June and September only, no day or year |
+| 040992A | cb51ee3d-1e27-453b-9b14-bd58063011b9 | 1 March | March only, no day or year |
+
+Historical controls only, excluded from gain. On three distinct courses the stored quote covers 4 January and 29 March 2027. The 29 March receipt, evidence, signed reader date and quote, active catalogue row and both v3 responses agree.
+
+| CRICOS | Historical receipt | Stored evidence |
+|---|---|---|
+| 021362M | 119545 | ddc1b894-89a0-4a69-8216-463ebadeedf6 |
+| 044818E | 114258 | 20d161d4-f754-4349-afd0-d0830c79e648 |
+| 079261D | 114034 | 05fb8aef-5442-4e33-a067-f63b847df7b6 |
+
+### Links, identity and deadlines
+
+Re-find report 18 conflict, 30 no proven page, one proposed title mismatch 050308K excluded. No applied binding. On job 82268299-28cb-449f-81c5-320c6032b2c9, manifest v34, build c769bd8e2940, 4/4 alternate international copies read. 064013K dc0f913c-e4dd-4365-b0cf-1fd11e37fc04 and 111250C 5227be69-e3e7-4e17-914e-7e566494ddd1 returned exact CRICOS. Both refind previews returned already_proven at the same URL. The current bound text still shows domestic fees and the links run remains held on the 14 cases in #4210. The other two cases passed the title check but returned no signed identity. Do not pad printed codes. Of the 7 intake cases in classes 2 and 3, five have different printed codes (including earlier 041035E and 079495G) and two lack signed identity.
+
+271 bound course copies with fields results, zero closing dates. On 177 the closing heading leads directly into campuses. Two Study Abroad pages give day and month without a deadline year. No inference from start dates. Central page job ccc507af-8098-44ab-beb4-792f02b03760 explicitly limits closing dates to domestic applicants. Job baa404a6-e9dc-44a8-889d-ebafdae4364e returned 5/5 including the outstanding MARCS page 5d6a40ef-55c6-4fe2-b2bd-7dcd46ed3cf4. MARCS and HDR accept applications year-round. The FAQ concerns offer acceptance. No international closing term proved, no qualifying case set, no draft or switch.
+
+| Source | Evidence | Capture |
+|---|---|---|
+| Domestic closing dates | 4b80d8e1-8bfd-49b6-ac99-86606e855104 | f732b8b7-74e1-4360-8859-ec46ec380ed5 |
+| International applications | 0f9a1ec5-3436-4b36-a7b2-e59ca61fe806 | 58116ad8-e902-4953-a487-43d9427beeb6 |
+| HDR | 4939c74a-e53a-446e-a532-d5a0e6fab117 | 6f3d99cd-462b-48c0-9b77-7bab736f5ec5 |
+| Admission procedures | f7be5e2b-1fb0-4840-8ba9-13772eb77e04 | 2e950477-0c9c-4ca6-acd2-130ac3ed011f |
+| Offers FAQ | 4eed94df-a2ad-4db3-8277-e60405ad8682 | 4816007f-58fc-407e-bc53-60de3fdc3189 |
+
+Windows d45423d1-f414-4369-9965-8e70773f218b and db251523-be08-4954-a8bb-d7613dc4e08d closed. Five child requests closed at one credit each. Shared balance at the last capture close 47,436. No AI. Three diagnostic jobs estimated US$0.005 combined. Admission itself stored-only, zero capture or AI spend.
+
+### Additional blockers and restart
+
+BLOCKER · Western Sydney University · intake visibility · 49 courses · engine · b2d3323c-a008-45b5-a4e9-bac897a9944e, 014002E 107ba64b-bc7f-42b7-8d63-7b061e859c6e and 040992A 090a2cf8-fcf0-413b-b908-31f9e9227f2a · S2-Build · verify intended publication scope and projection before retry. 49 active au10cal dates absent from unpublished search records, 19 July 2027 absent from both v3 samples. No publication override.
+
+BLOCKER · Western Sydney University · intakes · 3 additional identity conflicts · layer4 · 082919G 01b4784a-e5b8-4598-aad1-92f6fda931e0 signed 018941G, 096605K 5afcdcf8-d7d5-4edc-bfa7-4a8dd9641c37 signed 111857E, 111859C 68801840-1527-48b9-8180-f9f047925a5e signed 121432C · Layer 4 · verify correct registration and official page before binding.
+
+BLOCKER · Western Sydney University · intakes · 2 · engine · 82268299-28cb-449f-81c5-320c6032b2c9, 0100189 9e4aa6bf-a39c-4895-b64f-bc81f6f44211 and 0101798 f8177bce-05b4-44fd-bb43-bc24f2b76578 · S2-Build · recheck signed identity after exact-title support is verified. Page checks pass but v34 reports no signed identity for printed 100189 and 101798. Do not infer leading zeros.
+
+HANDED-ON 21 Dec 2026, 13:10:44 AEDT · Western Sydney University · next: S3-FIELDCONFIG-2 resume Western Sydney first. Check selection of 55 partial intakes and release 104 §4 before any new run. Check #2390, container deadline route and 13:02 archive RULE. If unanswered after 14:02 AEDT post WAITING-COORD once. No unchanged replay. No RMIT claim.
