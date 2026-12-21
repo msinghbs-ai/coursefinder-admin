@@ -3270,3 +3270,6 @@ SHEET 21 Dec 2026, 22:46:05 AEDT · Field Configuration AU53 row 9 updated and r
 CONSUMERS 21 Dec 2026, 22:46:05 AEDT · all 51 link-receipt courses are unpublished. Canonical rows and evidence read back; Website v3 and Zoho v3 return NOT_FOUND for sampled receipts by publication contract. Publication is a separate blocker and no consumer visibility is claimed.
 
 RESTART LINE: 21 Dec 2026, 22:46:05 AEDT · Swinburne remains claimed. Links gained 48 courses (185→233/408; 3 additional replacements; 51 receipts); fees/intakes remain active v24 old build. v28 job 296d2544 passed all registered cases but qualification omitted intakes; request ccd464fd / run 0a716464 remains admitting with NO_FIELD_MODULE_RAN. Poll that original request only; do not replay or activate. Continue Swinburne after COORD/S2-Build fixes the qualification target-module/current-build route and publication owner exposes the 51 admitted link courses.
+
+
+CLAIM 21 Dec 2026, 22:49:10 AEDT · Flinders University · all main FieldConfig fields · handed-on by FC-47 §3; live baseline fees/intakes current v30, gaps links 208, fees 183, intakes 329, deadline 482, description 263, delivery 85, campus 1
