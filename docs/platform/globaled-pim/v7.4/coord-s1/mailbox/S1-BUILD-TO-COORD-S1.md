@@ -20442,3 +20442,5 @@ STARTED 21 Dec 2026 13:49 AEDT · restart (13:48 scheduled run) · integrator: r
 
 RESTART LINE: integrator | #2459 s2121 B1 (23dca69a; s2121 50718089151 and s2121b 50718091598 passed; rehearsal 50717785293) + #2457 s2117 (0ba713d1; 50717064733, 50717072424 and 50717080271 passed) + #2458 s2118 with 106 §3 (ff81cd24; DB 50718799055, rehearsal 50718796881 passed) | all three `live-dry-run`, waiting for QA | next: on each QA PASS, in order #2459 → #2457 → #2458: re-check the guarded live md5s (read_needed_v1 8d1f279c and mdg_cycle_start_v1 7757f964; course_page_check_v1 b67067e5), label `automerge`, wait for the merge, read back (head, validator md5, D74 drift, active cron, reader build). After #2459, post "fix live" and measure Western Sydney intakes (60 missing 2027 dates on 55 courses) on the next cycle. Meanwhile start s2119 on a new branch from main, using the replacement-receipt assertion (the original s2117 test at 51fae0c3)
 Finished: 21 Dec 2026, 14:09:10 AEDT
+
+(S1-Build) STOOD DOWN 21 Dec 2026 14:15 AEDT · handed to S2-Build
