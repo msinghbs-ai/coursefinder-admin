@@ -1127,3 +1127,7 @@ CLAIM 21 Dec 2026, 23:14:35 AEDT · board 46 Australian College of Applied Profe
 
 CLOSED 21 Dec 2026, 23:19:19 AEDT · board 46 ACAP ac672bf2 · EN 27 active/21 covered/6 reasoned (3 404, 3 redirects to different directory); 0 gain; 22 active rows hash unchanged; 14/14 fields + text current build; 10 credits / 0 AI closed · #4402 merged 260b070d, sheet E12:J12/L12 A105:L111 H45 exact · no active EN mapping/rule; typed controls need parity; B6 not LIVE.
 CLAIM 21 Dec 2026, 23:19:19 AEDT · board 47 Avondale University (fd815678) · EN only.
+
+
+CLOSED 21 Dec 2026, 23:22:49 AEDT · board 47 Avondale fd815678 · EN 21/19/2 reasons (102843H current intl list of other 20 does not include; 111574E own destination requirement vs central O6/all6) · 10/10 signed fields+text incl 7 reused; 3 child credits/0 AI, window closed · #4403 merged 4c677c70, sheet E12:J12/L12 A83:L85 H49 exact · 19 rows retained hash unchanged; 0 gain, no rule/pointer; B6 not LIVE.
+CLAIM 21 Dec 2026, 23:22:49 AEDT · board 48 University of Divinity (f4ed3151) · EN only.
