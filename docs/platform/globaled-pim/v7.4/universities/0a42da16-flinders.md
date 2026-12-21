@@ -413,3 +413,15 @@ CLOSED 21/12/2026, 12:50:25 AEDT · Flinders · one newly qualified link executi
 - The separate central schedule blocker remains unchanged: `pipeline.provider_fee_rows` has zero current Flinders 2027 rows; retained requests 1277218 and 1277591 remain terminal at their 17 Dec timestamps with null year context, preview, registration and admission.
 - Sheet read-back verified: `Field Configuration AU53!I17:J17` and `Flinders 2027!A738:L738`; exact values and copied formatting are present.
 - No duplicate run, terminal-lineage replay, capture, AI or credits.
+
+
+### 22 Dec 2026, 05:05:07 AEDT · FC-47 five-minute in-flight poll
+
+- Fresh mandatory audits are unchanged. `READER-STATUS.sql` still omits Flinders; v30 is current. `FIELD-COVERAGE-ALL.sql`: 483 active; links gap 123, fees gap 183, intakes gap 329, deadline 482, English 30, academic entry 292, description 263, delivery 85 and campus 1.
+- `FIELD-PICTURE.sql` remains links 360 admitted / 5 current extracted / 67 bound-empty / 51 linked-unbound; fees 300 admitted / 1 current extracted / 134 bound-empty / 48 linked-unbound; intakes 154 admitted / 53 current extracted / 225 bound-empty / 51 linked-unbound.
+- Existing request `f0ca9fc2` / unit `ec2bd1e2` remains RUNNING/read with no error. Workflow `52f27472` remains admitting at stage 6; attempts advanced 9→12 and `next_at` advanced to 05:06 AEDT. This is active in-flight work, not an abandoned request.
+- Fee burst `027aa57c` is unchanged and draining: 363 handed over, 144 pending, 6 held and 0 delivered. Intakes remain ten unchanged rows with no fills, replacements or coverage movement.
+- Verified link result remains 85 fills, 7 replacements, 224 unchanged and 92 governed receipts, net +85 courses; no new link gain.
+- The separate central schedule blocker remains `provider_fee_rows=0`; retained requests 1277218 and 1277591 remain terminal. No duplicate run, terminal-lineage replay, capture, AI or credits.
+- Sheet read-back verified at `Field Configuration AU53!I17:J17` and `Flinders 2027!A739:L739`; formatting and values are present.
+- No new lesson; the 04:58 active-draining-cycle lesson applies.
