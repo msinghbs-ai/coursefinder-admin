@@ -30,6 +30,8 @@ A university is **CLOSED** when every course it advertises today has link, 2027 
 
 ## 4. S1-Build queue (in this order; P0 items from COORD-S1 releases jump in at the top)
 
+**22 Dec 04:14 (Platform Admin): release 123 puts 114b + UI-32 (course archive and its screens) first, ahead of items 2 to 6 below.**
+
 1. **#2464**: answer release 118 item 1 (QA HOLDs on the correction route), then merge (approved 22:26), read back, LIVE.
 2. P0: golden-page holds (54 specimens, 19 universities block every fee write).
 3. P0: Admit now lifecycle stuck after an admitted cycle (ANU `ac8e09fd`; Western Sydney `59852608` read-back taken before the publisher acknowledged).

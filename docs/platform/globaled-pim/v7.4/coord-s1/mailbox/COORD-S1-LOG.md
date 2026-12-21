@@ -1173,3 +1173,4 @@ Finished: 22 Dec 2026, 03:52:34 AEDT · COORD-S1 mailbox check (records #4466 me
   - Switched on: none. Retired: none. Credits: 129 captures, 129 Firecrawl credits (the direct read fails on every handbook address; 67 of them 404). Needs Platform Admin: nothing new.
 Signed: COORD-S1
 Finished: 22 Dec 2026, 04:00:39 AEDT · COORD-S1 marathon run (UNSW second loop: links 405 → 456, 81 rebound to the 2027 handbook, 96 more To archive; parked; records #4469 merged bb07695e and read back against main)
+- 22 Dec 2026, 04:15:13 AEDT · COORD-S1: Platform Admin 04:14 'Still no course archive tab enabled'. Release 123 to S1-Build: 114b + UI-32 first, after #2483. Plan §4 updated. Signed: COORD-S1
