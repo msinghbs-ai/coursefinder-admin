@@ -393,3 +393,14 @@ NEXT · Keep RMIT. S1-Build must make #2464 ignore a skipped/non-owning intake-d
 
 
 STARTED 22 Dec 2026, 00:33:51 AEDT · hourly restart · RMIT University (RMIT)
+
+## PROGRESS · RMIT University (RMIT) · 22 Dec 2026, 00:36:37 AEDT
+- Existing claim `8e1adb6c-e069-43db-9584-bd054255e702` retained; no duplicate. `LANES-TO-S2-BUILD.md` § Live was read first at main `cd0421f8`. New LIVE #2468, #2469 and #2470 do not unblock this RMIT lane. FC-40/FC-47 still keep Western Sydney outside this lane, so no Western Sydney copy, job or old run was touched.
+- Production project `fxcwkweaxjtknorudmwp` is ACTIVE_HEALTHY and `read.skip_filled=off`. RMIT remains 507 active courses, 388 catalogue course URLs, 382 courses with an active international 2027 fee, 276 with any active 2027 intake and 266 with a dated 2027 intake. Active mapping versions remain intakes v20 and fees v22; lane drafts v23/v24 remain unchanged and unactivated.
+- The #2464 correction function is unchanged (definition md5 `a8710822b36489fa14dcd85fd5e3b7bc`) and still has the unconditional `course_intake_dates` existence guard. Row `ea89484b`, skipped audit event 92587, signed job `4416eafc`, no-lock state and refusal receipt 442126 are unchanged. Repeating the already-proved deterministic refusal would create only another refused audit event, so no correction or fallback replay was made.
+- No new RMIT signed reader result exists after the 23:45 checkpoint. Current refind remains 11 `would_rebind` search-result URLs, 2 multi-code conflicts, 165 no-proven-page and 2 current-page-proven; none is eligible for apply. With no new evidence, the prior fee and intake exact-identity classifications remain current and no reader/admission replay was run.
+- Website v3 and Zoho v3 still agree: 119171D has February 2027 month-only plus the unsafe semester 2 start date 19 July 2027. §4 held checks 0→0; gain 0 courses; read pages 0; credits 0.
+- Existing ENGINE line remains the exact open blocker; it was not duplicated. RMIT stays open and Adelaide is not claimed early.
+
+NEXT · Keep RMIT. Re-read § Live first. When S1-Build posts the governed correction ownership fix LIVE, run only `security.intake_row_correct_v1` for `ea89484b`, verify the held re-admit outcome, receipt, signed quote and both consumers, then continue links → fees → intakes. Preserve 119035A and all FC-37 rows.
+
