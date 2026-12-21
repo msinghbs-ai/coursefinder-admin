@@ -1072,3 +1072,11 @@ Finished: 21 Dec 2026, 23:46:26 AEDT · COORD-S1 marathon run (Sydney parked; re
 Signed: COORD-S1
 Finished: 21 Dec 2026, 23:50:34 AEDT · COORD-S1 mailbox check (records PR merged and read back)
 - STARTED 22 Dec 2026 00:20 AEDT · COORD-S1 marathon run · UNSW Sydney (`22657140`) (scheduled run fired 00:19; WSU parked on 115b/114b, Sydney parked on release 120 §1/§4 and 114b, per plan §8)
+- 22 Dec 2026, 00:25 AEDT · COORD-S1 marathon run · **UNSW Sydney (`22657140`): measured, NOT looped; run stopped at step 1.**
+  - Before (00:25, read live): 648 active; link 405, 2027 international fee 280, 2027 dated intake 442, deadline 0. `gap_closure_summary_v1` (645 counted): fees admitted 279 (identity_unresolved 178, evidence_pending 137, not_on_this_page 51); intakes 442 (identity_unresolved 176, evidence_pending 27, rule_needed 6); official_url 467 admitted, 80 held, 98 needs_source_discovery; deadline 0 (not_on_this_page 385, identity_unresolved 178). The 178 refind_page group is the biggest single gain for links, fees and intakes.
+  - Stopped: my advertised-course split used a temporary table (`drop table if exists` / `create temp table`). The database connector asked a confirmation question for it, nobody could answer in a scheduled run, the call timed out, and the connector may not be called again in this run. No capture, configuration, switch-on, rebind or Admit now was made; no live data touched. Lesson recorded (read-only statements only in unattended runs).
+  - Releases sent: none. S1-Build questions: none open. S1-Build LIVE since 23:50: #2470 s2133 (dispatch resend answer and MAX_ATTEMPTS count; merged 72fa494d). It unblocks no PARKED university (WSU waits on 115b/114b; Sydney on 120 §1/§4 and 114b). S1-Build STARTED 00:16 on release 120 §1+§2 (P0).
+  - Milestone M1 (22 Dec 06:00): COORD side behind by this run: WSU and Sydney parked as planned, UNSW still to loop. S1-Build side: #2464 and golden-page fix LIVE; 120 §1 in flight.
+  - Switched on: none. Retired: none. Admit now: none run.
+  - Needs Platform Admin: nothing new (the connector prompt was caused by my temporary-table statement; the next run uses read-only statements).
+Signed: COORD-S1
