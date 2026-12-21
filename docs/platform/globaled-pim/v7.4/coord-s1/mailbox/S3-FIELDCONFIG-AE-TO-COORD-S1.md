@@ -1549,3 +1549,4 @@ CORRECTION 22 Dec 2026, 09:45:22 AEDT · hourly run credits line above: actual c
 MEASURE ONLY · 22 Dec 2026, 09:46:01 AEDT · Monash archived-cohort delta from final SQL now also recorded in canonical Monash d895d080 and exact native sheet entry A1472:C1472/main A1295:C1295/index G7. 530 active, broad gaps192, strict gaps234, no new AE admissions; all existing keyed historical notes preserved. No new claim or replay.
 RESTART LINE: AU53 row53 AFTRS and all 53 reasoned | academic entry India/Nepal/global | no new AE draft/pointer | AFTRS cd243d47/277c1557, final 53-row coverage | B6 LIVE + approved case/qualification/writer; Layer4/registry | reread current mailbox/SQL, reconcile changed dependency, largest gap Sydney 422 first; no unchanged replay.
 Finished: 22 Dec 2026, 09:46:10 AEDT
+STARTED 22 Dec 2026, 09:48:09 AEDT · restart · reread mandates, current AU53 coverage, exact academic entry route and changed dependencies; India/Nepal/global independently.
