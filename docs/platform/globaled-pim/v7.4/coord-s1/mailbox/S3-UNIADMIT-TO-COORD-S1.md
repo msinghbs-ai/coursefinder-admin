@@ -911,3 +911,7 @@ Website v3 + Zoho v3: 9 exact course pairs; fees/intakes match canonical 9/9 (fi
 BLOCKER · Monash · intake/fees · entire run (235 intake gaps/209 fee gaps) · engine/source/config · #2457 + 32d668f0 · S2-Build/COORD and FieldConfig · live scope fix then fees only; intakes wait QA page-basis control as UA-21. Fee gaps 1 older read, 160 bound-empty, 48 unbound; intake 5 invalid current, 26 older, 155 bound-empty, 49 unbound. 
 BLOCKER · Monash · links · 149 · Layer4/source/binding · 8 current class2 (2 held, 4 wrong identity, 2 unproved), 93 bound-empty, 48 no binding; plus 3 canonical/consumer discrepant sample codes above · FieldConfig/Layer4/S2-Build (projection, analogous 102 §3(d)) · exact current own identity/role, correct gate before exposure.
 UA-21 explicitly directs transfer of claim to Flinders; Monash execution pass handed off with blockers, not full university closure. v29 alone active; v27/v28 retained and v30 EN draft belongs to EN. Historical receipts across existing cohorts not individually re-certified. No Monash request until #2457 live; then fees only, intakes after QA page-basis PASS. Next Flinders v30 combined whole-university (UA-21).
+
+
+HANDED-ON 21 Dec 2026, 11:52:24 AEDT · Monash University · UA-21 explicit claim transfer: request 0ef90e44 settled no receipts, wait #2457 live (fees only) and QA page-basis control PASS before intakes.
+CLAIM 21 Dec 2026, 11:52:24 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · links, fees, intakes (UA-21) · S3-UniAdmit
