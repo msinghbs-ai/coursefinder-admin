@@ -1139,3 +1139,5 @@ Finished: 22 Dec 2026, 02:42:58 AEDT · COORD-S1 marathon run (UNSW first loop, 
   - Switched on: none. Retired: none.
 Signed: COORD-S1
 Finished: 22 Dec 2026, 02:54:05 AEDT · COORD-S1 mailbox check (records #4454 merged and read back against main)
+
+- STARTED 22 Dec 2026 03:20 AEDT · COORD-S1 marathon run · UNSW (`22657140`) (scheduled run fired 03:19; §8 Next: UNSW next pass; S1-Build 02:58/03:15 lines: request a5d49327 now admitting in run 059c613c, #2475/#2477/#2478 LIVE, release 122 §1–4 in #2479 not yet LIVE)
