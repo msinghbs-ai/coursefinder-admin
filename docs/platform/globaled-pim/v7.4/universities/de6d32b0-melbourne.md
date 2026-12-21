@@ -6,6 +6,7 @@ Switched-on versions (last live read): fees 59, intakes 56 · Older versions not
 ## Claims
 | Lane | Chat | Claimed | State (claimed / handed-on / closed / closed with blockers) | Closed |
 |---|---|---|---|---|
+| AE | S3-FieldConfig-AE | 21 Dec 2026 12:02:07 AEDT | closed with blockers (course-as-row scope/route blocked) | 21 Dec 2026 12:03:22 AEDT |
 
 ## Picture at claim and at close (FIELD-PICTURE.sql; gaps from UNIVERSITY-BOARD.sql)
 | Field | At claim: admitted / 2 / 3 / 4 / 5 / 6 | At close: admitted / 2 / 3 / 4 / 5 / 6 | Gain (courses) |
@@ -19,7 +20,20 @@ Switched-on versions (last live read): fees 59, intakes 56 · Older versions not
 
 ## EN section
 
-## AE section
+## AE section — AE-73 (21 Dec 2026 12:03:22 AEDT)
+
+- Live picture: 440 active courses; 30 retain at least one academic-entry row; 410 have none. Academic entry remains off. Gain 0.
+- Current source: own-site CBSE/ISC table `b0342d18-77a6-471b-966b-af167b92daaa` explicitly separates 2026 and 2027 programme thresholds. The existing mapper incorrectly yields provider-level rows from course-as-row tables, losing programme/course scope. No mapping change or source-only replay was made.
+- India: CBSE/ISC 2027 rows must retain exact programme/course title, threshold, qualification and prerequisites. Do not flatten to a provider minimum or mix the 2026 column.
+- Nepal: no current registered source/applicability is proved in this cohort; keep empty. Never infer a Nepal scale from India.
+- Global: no current registered source/applicability is proved in this cohort; keep empty. Course prerequisites and alternatives precede any provider minimum.
+- Sheet: `Melbourne entry 2027!A1072:C1072` appended; all three values and the tab's native white-note WRAP/MIDDLE formatting read back after quota backoff. No browser visual render.
+- Blockers:
+  - BLOCKER · The University of Melbourne · academic_entry · 440 reader / 410 data gaps · no-route · b0342d18 / entry off · COORD/S2-Build (99 §2/101 §3) · governed saved-version course-bound comparison and entry writer live
+  - BLOCKER · The University of Melbourne · academic_entry India · 410 potential gap cohort · config-cannot-express · b0342d18 course-as-row table · COORD/S2-Build · typed mapping preserves programme/course identity, prerequisite and 2027 column
+  - BLOCKER · The University of Melbourne · academic_entry Nepal · 410 potential gap cohort · source · no proved registered Nepal matrix in current cohort · S3-FieldConfig-AE/UniScout · current own-site Nepal qualification table registered and signed
+  - BLOCKER · The University of Melbourne · academic_entry global · 410 potential gap cohort · source · no proved registered global matrix in current cohort · S3-FieldConfig-AE/UniScout · current own-site global qualification table registered, signed and course-scoped
+- Closure: closed with four blocker reasons and zero admission gain. Reopen when the route or separate country/global sources and course-scoped mapping change; never infer Nepal/global from CBSE/ISC.
 
 ## Switch-on log (COORD)
 | Time | Version | Modules | Qualification | Retired |
