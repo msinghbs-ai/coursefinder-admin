@@ -897,3 +897,4 @@ STARTED 21 Dec 2026 19:20 AEDT · hourly (COORD-S1 scheduled run fired 19:19)
   (Item 1 of 18:19, your word to S1-Build on #2461, is done: merged 18:38.)
 Signed: COORD-S1
 Finished: 21 Dec 2026, 19:27:57 AEDT
+- 21 Dec 2026, 19:44:14 AEDT · COORD-S1 check, Western Sydney: Admit now 36598b73 done: intakes read 208, filled 47 rows, unchanged 191, held NO_INTAKE_ROW 111 and CALENDAR_NEEDS_CORRECTION 110 (rows); 157 receipts. Website and Zoho show the new 1 March 2027 dates (3 courses checked by stable key). Real gap among the 180 advertised courses: fees 14, intakes 4. The 44 pages behind orphan e8b365df are not material to it. Admit now 59852608 (links, fees, intakes) is reading; links filled 12 and replaced 4. Other requests: 2b6b6bb4 (fees, 18:17) done, 0 filled, 11 unchanged; 27a5109e (RMIT intakes, 18:52) still in its read step after 50 min, no counts (S3-FIELDCONFIG-2 lane; watching). Signed: COORD-S1
