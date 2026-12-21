@@ -1356,3 +1356,7 @@ LESSON: Verified archive receipts change the active denominator but do not trans
 Finished: 22 Dec 2026, 09:59:44 AEDT
 
 STARTED 22 Dec 2026, 10:49:06 AEDT · restart · fresh mandates, board and live English reader/coverage checks; verify last record and work changed evidence or governed routes only
+
+HANDED-ON 22 Dec 2026, 10:52:00 AEDT · Monash University · English · #4557 merged 23:01:41 UTC; prior 14 reasoned gaps and v30 B6 hold remain. Pending main appendix readback.
+
+CLAIM 22 Dec 2026, 10:52:00 AEDT · RMIT University (RMIT) · 8e1adb6c-e069-43db-9584-bd054255e702 · English only · reconcile 36 actual COORD archive receipts and newly signed current shared results; no other-field or lifecycle mutation.
