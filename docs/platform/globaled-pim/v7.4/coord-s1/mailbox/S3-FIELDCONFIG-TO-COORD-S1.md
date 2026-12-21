@@ -3420,3 +3420,14 @@ Finished: 22 Dec 2026, 03:56:58 AEDT
 
 
 STARTED 22 Dec 2026, 04:25:07 AEDT · restart · Flinders University: recheck fee-schedule persistence and retained-work retryability after the 03:56 restart line
+
+
+PROGRESS 22 Dec 2026, 04:32:06 AEDT · Flinders University · fresh baseline found material official-link movement after the 03:56 checkpoint: coverage gap 208→123 and class-1 presence 275→360 (+85 courses). The durable course_url_fills ledger has 92 writes at 04:19–04:20 AEDT (88 CRICOS-code, 4 exact-title). Safety reconciliation passed for all 92: latest bound evidence parity 92/92, bound URL parity 92/92, Flinders official host 92/92, page-rejection overlap 0, explicitly not-international 0.
+
+ENGINE · Flinders University · official links · 85 net course gain / 92 ledger writes · receipt and consumer traceability · no matching rows in pipeline.bulk_admission_receipts, so the movement is not yet §C closed despite catalogue presence and safety parity · COORD-S1 · identify the writer batch, attach/verify governed receipts and sample Website v3 plus Zoho v3; do not rerun or overwrite the 92 links.
+
+RESULT 22 Dec 2026, 04:32:06 AEDT · Flinders links gained 85 courses: official-link gap 208→123, 360/483 now populated and only 5 remain current-extracted/unadmitted; 67 remain bound-empty and 51 linked-unbound. Intakes reclassified from 50 current + 3 older to 53 current, with no admission/coverage gain. Fee blocker is unchanged: gap 183, provider_fee_rows=0, requests 1277218/1277591 unchanged and terminal. Sheet row Flinders 2027!A736:L736 and Field Configuration AU53!I17 updated and verified. No link replay, fee replay, capture or credits.
+
+RESTART LINE: 22 Dec 2026, 04:32:06 AEDT · Flinders University remains the S3-FieldConfig claim. Fresh READER-STATUS still omits Flinders (fees/intakes v30 current). FIELD-COVERAGE moved official links from gap 208 to 123 and FIELD-PICTURE from 275 admitted/90 class-2 to 360 admitted/5 class-2: +85 courses. pipeline.course_url_fills recorded 92 rows at 04:19–04:20 AEDT (88 CRICOS, 4 exact-title); all 92 equal the latest bound evidence and URL, use a Flinders official host, overlap no page rejection and no explicitly non-international course, but pipeline.bulk_admission_receipts has no receipt for the movement. Fees remain unchanged at gap 183, provider_fee_rows=0; retained requests 1277218/1277591 remain terminal at 17 Dec timestamps. Next: COORD audits the link writer batch, receipts and both consumers; do not replay links or either terminal fee lineage. When fee rows/retryability is restored, run fee-schedule dry-run/apply, coverage and Admit now.
+LESSON: Flinders links — reconcile a between-audit bulk movement against course_url_fills and latest-bound parity, but do not call it closed without governed receipts and both-consumer proof; 92 ledger writes yielded 85 net gap closures.
+Finished: 22 Dec 2026, 04:32:06 AEDT
