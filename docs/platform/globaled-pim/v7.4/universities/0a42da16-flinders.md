@@ -454,3 +454,14 @@ CLOSED 21/12/2026, 12:50:25 AEDT · Flinders · one newly qualified link executi
 - Release 123 is now LIVE, but its LIVE entry assigns archive calls to COORD-S1. Exact hand-off posted for course `cccd96d3-3494-4a12-8cb0-a704a86f4de0` / CRICOS 107190M. Evidence `d369be56-80ab-4984-81bc-133313d4163e` is a current exact-CRICOS page read and states “Not admitting new students from 2025”, refers prospects to BEDIE and marks the course teach-out from 2025.
 - Current archive count before action: 483 active / 0 archived. Flinders remains claimed until COORD previews/applies the one-course archive and returns its receipt; then rerun coverage, field picture, archive counts, Layer 4 closure and consumer verification.
 - Google Sheet read-back verified at `Field Configuration AU53!I17` and appended cycle row `Flinders 2027!A742:L742`; row formatting matches row 741.
+
+
+## FC-47 — deadline route classification and archive poll — 22 Dec 2026, 06:52:26 AEDT
+
+- This restart confirmed the preceding cycle's settlement was already recorded; no second Admit now request or duplicate Sheet settlement row was created.
+- Mandatory audits remain unchanged. Flinders is absent from the READER-STATUS exception output. FIELD-COVERAGE is 483 active with gaps: official URL 123, fees 183, intakes 329, deadline 482, English 30, academic entry 292, description 263, delivery 85 and campus 1. FIELD-PICTURE remains links 360/5/67/51, fees 300/1/134/48 and intakes 154/53/225/51.
+- The settled unit's deadline result is exact: 57 held under `PROOF_NOT_FROM_CONTAINER: EQUIVALENCE_NOT_CLEAN`; read 0, filled 0, replaced 0, unchanged 0 and receipts 0.
+- `security.d74_deadline_proofs_pick_v1` on jobs `d9f4d5d6` and `a5a1230e` returns only two non-eligible 2026 rows: one `FIELD_ALREADY_FILLED` deadline 28 Sep 2026 and one 27 Feb 2026 row with `OFFICIAL_COURSE_BINDING_MISSING`. Neither establishes a target-year deadline. No date was inferred, admitted or retried.
+- The Flinders result has been added to the existing AdmitNow-Field-Deadline ENGINE route in the LIVE/ENGINE register; this is an unavailable-route record, not a new engine design request.
+- Release 123 archive has not yet been applied to 107190M: the course is still lifecycle `active`, open to international students and has no course URL; archive counts remain 483 active / 0 archived. Keep the COORD hand-off and do not admit the inactive link.
+- Sheet read-back verified at `Field Configuration AU53!I17` and `Flinders 2027!A743:L743`; row 743 copied the established row format. No new lesson was added because the existing container-equivalence/no-date-reuse rule already covers this outcome.
