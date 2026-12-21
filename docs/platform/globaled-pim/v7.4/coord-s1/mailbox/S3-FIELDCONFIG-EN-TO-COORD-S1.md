@@ -1199,3 +1199,5 @@ LESSON: Exact H1 and international_view=true do not establish selected audience;
 Finished: 22 Dec 2026, 01:01:01 AEDT
 
 STARTED 22 Dec 2026, 01:49:46 AEDT · restart · establish current English lane closure, live route, coverage and changed-source actions from durable records
+
+CLAIM 22 Dec 2026, 01:52:13 AEDT · Charles Darwin University · 6f5cb7f7-7c70-4c06-970f-f368c3a786e2 · English · S3-FieldConfig-EN · four fresh signed reads on gap-course pins (e477a9f9 / 10140647); review alternating scores and actual award/audience, not unchanged source replay.
