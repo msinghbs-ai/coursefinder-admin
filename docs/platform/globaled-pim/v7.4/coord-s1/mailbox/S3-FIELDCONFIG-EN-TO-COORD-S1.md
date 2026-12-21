@@ -855,3 +855,6 @@ NEXT: Swinburne English (HANDED-ON university first; active v28/QA/English route
 RESTART LINE: Swinburne | English | v29 schema HOLD, fees/intakes v24 active; v28 qualified not active; do not alter shared modules | raw 5cb8d038-15e3-492a-86cd-ad9dd5731bec 8/8; signed dd25b5bf-c01f-43c0-8378-62de1ab9966c, 683e8c59-a499-4ce9-b00e-af837056d581; 3 exact capture refusals | EN-10 active shared v28 then cumulative rebase; 101 §1/102 §2 QA and B6 English route LIVE; 4 own identities held | take HANDED-ON Swinburne first; recheck pointers/gates, only rebase onto actual active version and saved current comparator; strict 5+1+1+1 cases, qualify / switch / English only admit if all gates hold; no identical raw proof or 404 replay; next board row only after close
 LESSON: Current own-source proof requires real signed exact course identity, applicable applicant scope and named components; asserted guard basis, binding receipt, historical absence, or extracted IELTS are not admission proof.
 Finished: 21 Dec 2026, 15:16:18 AEDT
+
+
+STARTED 21 Dec 2026, 15:49:18 AEDT · restart · English-only; claim the handed-on university from the durable restart line, verify current shared pointer, qualification/route gates and exact course source changes.
