@@ -1296,3 +1296,5 @@ HANDED-ON 22 Dec 2026, 06:53:20 AEDT · UNSW Sydney · English only · all 126 a
 RESTART LINE: UNSW Sydney | English | HANDED-ON / no saved EN draft; fees v32/intakes v28 preserved | 1cee296e / 4d88ebd2 (existing), 0 new | #4521 record merge/COORD blocked closure, B6 and 94 §4(c) exact central group route, 126 active reasons; 0 admission; 0 credits | next confirm record and then Sydney in board order on B6 LIVE; if not live, changed sources/lifecycle/route only; no replay. AU53 53/53 English sheet reasons; 11,254 active/10,261 overall/993 missing; 52 off, 1 old, 0 current, keep schedule.
 
 STARTED 22 Dec 2026, 07:52:47 AEDT · restart · read mandates, reconcile hand-on and live English coverage, work changed evidence or newly available governed routes.
+
+HANDED-ON · 22 Dec 2026, 07:55:30 AEDT · UNSW Sydney · English · #4521 merged 1cf81502ed92bc21b9046cde6c5c1c2c619a4f63; main exact 126-key ledger and previous Sheet readback verified; live 518/392/126 unchanged. No new archive or route, COORD blocked closure pending; release work claim for material delta only. No replay or activation.
