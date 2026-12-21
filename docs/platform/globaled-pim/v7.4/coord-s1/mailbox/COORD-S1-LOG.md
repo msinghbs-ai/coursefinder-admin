@@ -1301,3 +1301,12 @@ Finished: 22 Dec 2026, 06:52:12 AEDT · COORD-S1 mailbox check (release 129 answ
   - **Next run:** Monash: record `6e32ea6b` intakes and deadline; then the B7001/B4001 "First Semester (February)" intake layout (configuration, gated qualify); 0100729 when release 130 is LIVE. Western Sydney the hour 115b is LIVE.
 Signed: COORD-S1
 Finished: 22 Dec 2026, 07:37:10 AEDT · COORD-S1 marathon run (UNSW 29 checked, no value left; Monash 22 rebound by own CRICOS, Admit now 6e32ea6b links +20/1 replaced and fees +20, intakes reading; release 130 P0; records #4525 merged 3024b7db and read back against main)
+- 22 Dec 2026, 07:58 AEDT · COORD-S1 mailbox check (07:49 run). No COORD-S1 work run active (the 07:22 run Finished 07:37:10).
+  - S1-Build lines since 07:37: STATUS 07:48 (#2488 s2150 opened: `openrouter-balance` reads `/api/v1/key` first; its 06:59 NEEDS-PA withdrawn), STATUS 07:48 and 07:52 (release 115b: #2489 s2151 opened, DB test 50893339447 and rehearsal passed; configuration COORD-S1 sets after LIVE), STATUS 07:52 (s2152 built, PR after #2489), PROMPT 07:52 (UniFinder prompt v1). No QUESTION or NEEDS line open. BUILD-QA-DIRECT: no new line since 06:35.
+  - Answered as **release 131** (07:58): prompt v1 accepted and **set** (`security.unifinder_prompt_set_v1`, version 1, active, set 07:51 AEDT; stored text SHA-256 `f2b01875…c3b6` equals the posted hash); NEEDS-PA withdrawal accepted; 115b configuration plan accepted for the hour #2489 is LIVE. Last number now 131.
+  - New LIVE: none since #2486 s2148 (06:55). No parked university unblocked; no Admit now. §8 Next: Monash, and Western Sydney first the hour #2489 s2151 is LIVE.
+  - Lane outboxes (LANES-TO-S2-BUILD § Live, 06:18 to 07:43): ENGINE lines only (JCU, CQU, Alphacrucis and CSU academic entry B6; RMIT 093570G intake parity; Flinders deadline, description, delivery mode, campus). None is a LIVE line; they wait in S1-Build's existing items (B6, AdmitNow-Field-*) and the universities' §3 turns.
+  - S1-Build alive: STARTED 07:15 work run, STATUS 07:52.
+  - Switched on: none. Configuration set: UniFinder prompt v1. Retired: none. Credits: none.
+  - **Needs Platform Admin:** item (6) (OpenRouter key) **withdrawn**: S1-Build 07:48 found the key fine; #2488 s2150 is the fix. Still open: (1) the 58 UNSW non-award archives, (2) UNSW HDR fee rule key (RULE 0 §4), (4) the UniFinder route paste file, (5) close the 13,700 ended-run UniScout profiles.
+Signed: COORD-S1
