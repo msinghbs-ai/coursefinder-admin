@@ -3701,3 +3701,5 @@ NEXT: Flinders University fees class 4: separate 105 current-copy no_match from 
 RESTART LINE: Flinders University | fees class 4 | active link rule 476; fees v30 current | link Admit now 4592b799 settled 0 receipts | link adapter-code parity, intake parity, exact 28 archives and no description/delivery writer | work the 29 fee not-international-view copies first, then 105 no_match/source outcomes
 LESSON: A page-of-record rule ranks proved pages but does not change the link writer's allowed identity bases; recheck the writer hold immediately after activation.
 Finished: 22 Dec 2026, 10:36:26 AEDT
+
+STARTED 22 Dec 2026, 10:46:16 AEDT · restart · Flinders University: rerun mandatory status/coverage after active link rule 476, then work fee class 4 stored copies starting with the 29 not-international-view cases; no terminal replay
