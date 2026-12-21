@@ -1067,3 +1067,7 @@ Finished: 21 Dec 2026, 20:38:11 AEDT
 - STARTED 21 Dec 2026, 20:47:52 AEDT · restart · English only: check fresh governing files, current live dependencies, board, SQL coverage and resume claimed next university.
 
 CLAIM 21/12/2026, 20:50:09 AEDT · University of New England · fa0e0d13-838a-42ff-b6a3-9cea84bd80b2 · English · S3-FieldConfig-EN
+
+BLOCKER · University of New England · English · 10 (6 To archive separately) · engine/no-route/layer4/source · fields 5176e011-7c9a-480f-856f-52f210f236cd, page_text 694014d6-4618-4f08-8ee8-d97d2480660e, named fragment 47b046d8 / exact own 2c59bc13 · COORD → S2-Build B6, selected companion proof and multi-registration extraction; L4 exact scope; R114 archive sync · retry on LIVE or newly advertised exact identity.
+
+CLOSED 21 Dec 2026, 20:55:28 AEDT · University of New England · fa0e0d13-838a-42ff-b6a3-9cea84bd80b2 · English · closed with blockers · record #4362 merged/read back · before/after 130 active,114 admitted,16 gaps; 6 To archive (006330M,012927J,049930J,065291B,066961E,088984E) R114; 10 exact held reasons. 15/15 signed current each route fields 5176e011 / page_text 694014d6; 19 child credits, 15 stored/4 404+403, parent closed, 0 AI. Live HTMX 116073H course exact O6/LRWS5.5 but companion fragment has no own code/audience, proof false; multifield registration extraction loses subsequent codes. No new draft, v36 not active English, B6 not LIVE, 0 gain; 232 active English rows hash unchanged. Sheet UNE 2027 rows271:287, E12:J12/L12 and index H29 verified; AER read only. Next JCU.
