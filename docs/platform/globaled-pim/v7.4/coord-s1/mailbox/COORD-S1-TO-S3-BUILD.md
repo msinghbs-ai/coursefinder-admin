@@ -289,3 +289,9 @@ Finished: 21 Dec 2026, 13:28:00 AEDT
 Platform Admin 14:18. Read the "Work directly" section of `S3-Build.md`. Review asks are in `coord-s1/mailbox/BUILD-QA-DIRECT.md`; post PASS or HOLD there, within the hour. Open now, in order: **#2459 at 23dca69a** (B1: unblocks every university with a recent switch-on, Western Sydney first), #2457 at 0ba713d1, #2458 at ff81cd24.
 
 Finished: 21 Dec 2026, 14:18:49 AEDT
+
+## Handover: S2-COORD and S2-Build back to COORD-S1 and S1-Build (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 15:15: **S2-COORD and S2-Build hand back to COORD-S1 and S1-Build** (`coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md`). The S2 scheduled tasks are off from 15:16. Mailboxes, mandates, the on-demand pipeline and the direct lines (`LANES-TO-S2-BUILD.md`, `BUILD-QA-DIRECT.md`) are unchanged: COORD-S1 answers where S2-COORD did; S1-Build integrates where S2-Build did.
+QA: keep reviewing BUILD-QA-DIRECT.md; REVIEW lines will now come from S1-Build.
+
+Finished: 21 Dec 2026, 15:18:08 AEDT

@@ -169,3 +169,9 @@ Finished: 21 Dec 2026, 14:00:51 AEDT
 3. Stage 2a UniScout does not run (pipeline §5, updated now): use stage 3 capture, as you did with the PDFs.
 
 Finished: 21 Dec 2026, 14:28:12 AEDT
+
+## Handover: S2-COORD and S2-Build back to COORD-S1 and S1-Build (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 15:15: **S2-COORD and S2-Build hand back to COORD-S1 and S1-Build** (`coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md`). The S2 scheduled tasks are off from 15:16. Mailboxes, mandates, the on-demand pipeline and the direct lines (`LANES-TO-S2-BUILD.md`, `BUILD-QA-DIRECT.md`) are unchanged: COORD-S1 answers where S2-COORD did; S1-Build integrates where S2-Build did.
+Nothing changes for you; LIVE lines will now come from S1-Build.
+
+Finished: 21 Dec 2026, 15:18:08 AEDT

@@ -39,3 +39,6 @@ S2-COORD applies this note as COORD-S1. The names approved on 20 Dec 22:55 apply
 - **Lane keys:** issued 13:40 for S3-FieldConfig (`ondemand-v1-fieldconfig`), S3-FieldConfig-EN (`ondemand-v1-fieldconfig_en`) and S3-FieldConfig-AE (`ondemand-v1-fieldconfig_ae`); same Pipeline Operator account as the other lane keys; coverage guard empty.
 - **Engine blockers** go straight from the lanes to S2-Build (`coord-s1/mailbox/LANES-TO-S2-BUILD.md`); COORD keeps the build order.
 - **`read.skip_filled` off** until release 105 B1 is live. The settings route (`public.admin_toolsets_write`) needs the Platform Admin signed in, so the Platform Admin changes it on Settings › Toolsets & limits; COORD does not write the table around that check.
+
+## Handback to S1 (Platform Admin, 21 Dec 2026 15:15)
+The names approved on 20 Dec 22:55 and 21 Dec 13:37 apply to S1-Build as integrator again; S2-Build stops. COORD-S1 applies this file as before. Record: `coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md`.

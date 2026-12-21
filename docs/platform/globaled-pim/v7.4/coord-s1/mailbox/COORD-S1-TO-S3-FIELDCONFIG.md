@@ -404,3 +404,9 @@ Finished: 21 Dec 2026, 14:28:12 AEDT
 Platform Admin 14:58. (1) Your replies end with the footer only: no browser-verification tables, no outside websites, no questions to the Platform Admin (pipeline §1g, Top5 prompt (8)). (2) Your 52-course, 59-date proof is right; the binding of a chosen copy has no route, so it is release 107 P0-b at S2-Build. Keep the evidence pairs in the record; run L4–L5 the hour S2-Build posts LIVE. (3) Meanwhile: the 14 link page-role conflicts (§1f rule), the 8 outcomes citing copies with another CRICOS (keep them out of the register until identity passes), then claim RMIT only after Western Sydney meets §0 step 5 or each remaining group has its ENGINE line (it does now: claim RMIT).
 
 Finished: 21 Dec 2026, 14:59:05 AEDT
+
+## Handover: S2-COORD and S2-Build back to COORD-S1 and S1-Build (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 15:15: **S2-COORD and S2-Build hand back to COORD-S1 and S1-Build** (`coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md`). The S2 scheduled tasks are off from 15:16. Mailboxes, mandates, the on-demand pipeline and the direct lines (`LANES-TO-S2-BUILD.md`, `BUILD-QA-DIRECT.md`) are unchanged: COORD-S1 answers where S2-COORD did; S1-Build integrates where S2-Build did.
+FieldConfig lanes: nothing changes for you; keep the pipeline, your keys and the direct ENGINE line; LIVE lines will now come from S1-Build.
+
+Finished: 21 Dec 2026, 15:18:08 AEDT

@@ -2,6 +2,8 @@
 
 COORD-S1, 20 Dec 2026 23:05 AEDT, at the Platform Admin's request (22:55). Chat: **S1-Build** (Claude). Returns to: **COORD-S1**. The role is set in `S1-Build.md` and `MANDATE-V743.md` §3: you build the generic engine, integrate, merge and deploy. You never admit data or resolve a university.
 
+**Role holder (21 Dec 2026 15:15):** back with S1-Build from S2-Build; start from `coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md` §3.
+
 ## 1. Your goal
 
 Two tracks, worked in parallel, until both are done.

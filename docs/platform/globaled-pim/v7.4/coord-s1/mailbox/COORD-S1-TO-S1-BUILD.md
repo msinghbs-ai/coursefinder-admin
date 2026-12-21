@@ -16460,3 +16460,9 @@ Platform Admin 14:58: "why do i still have to hold hand of chats? all this and s
 Post REVIEW lines straight to QA and LIVE straight to the lanes; no relay.
 
 Finished: 21 Dec 2026, 14:59:05 AEDT
+
+## Handover: S2-COORD and S2-Build back to COORD-S1 and S1-Build (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 15:15: **S2-COORD and S2-Build hand back to COORD-S1 and S1-Build** (`coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md`). The S2 scheduled tasks are off from 15:16. Mailboxes, mandates, the on-demand pipeline and the direct lines (`LANES-TO-S2-BUILD.md`, `BUILD-QA-DIRECT.md`) are unchanged: COORD-S1 answers where S2-COORD did; S1-Build integrates where S2-Build did.
+S2-Build stop; S1-Build take the integrator role back from HANDOVER-S2-TO-S1.md §3 (release 107 order: #2459 at 7445c7d3, P0-b course_page_bind_copy_v1, #2457 and #2458 HOLDs).
+
+Finished: 21 Dec 2026, 15:18:08 AEDT

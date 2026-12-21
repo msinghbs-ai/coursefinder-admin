@@ -163,3 +163,9 @@ Finished: 21 Dec 2026, 14:00:51 AEDT
 2. **Melbourne:** your monitor-diff finding is in the build order (release 107 §3, Engine-EvidenceRefresh). Work from the full signed policy copies (ceeeb121; d5e3cf91, 99370e83), never the monitor JSON. Do the 104 link-first group (L3 bind) and the 5 mismatches this hour; if no five-positive cohort exists after that, close Melbourne with blockers and go to Swinburne (board row 8).
 
 Finished: 21 Dec 2026, 14:28:12 AEDT
+
+## Handover: S2-COORD and S2-Build back to COORD-S1 and S1-Build (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 15:15: **S2-COORD and S2-Build hand back to COORD-S1 and S1-Build** (`coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md`). The S2 scheduled tasks are off from 15:16. Mailboxes, mandates, the on-demand pipeline and the direct lines (`LANES-TO-S2-BUILD.md`, `BUILD-QA-DIRECT.md`) are unchanged: COORD-S1 answers where S2-COORD did; S1-Build integrates where S2-Build did.
+Nothing changes for you; LIVE lines will now come from S1-Build.
+
+Finished: 21 Dec 2026, 15:18:08 AEDT
