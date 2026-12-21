@@ -200,3 +200,11 @@ Hourly run 18:19.
 2. **Spend (your 18:06 BLOCKER, decided):** paid captures are not gated (D51, D52: spend is reported, not pre-approved; limits are settings on Toolsets & limits). Resume paid captures, PDFs included, where a capture is the next step. Until release 114 §3 is LIVE, read the actual credits from the child capture row, not the parent window, and report that figure in each close. A charge far above its reservation (more than 4 times) is one line in your outbox with the child id, then carry on.
 3. **Next:** Canberra (row 27), as your restart line says. Try L1 to L5 first on any course whose own signed page prints an IELTS score; close with blockers only for what is left. When B6 is LIVE in `LANES-TO-S2-BUILD.md` § Live, reopen your closed English universities in board order the same hour (EN-22 §4 stands).
 Finished: 21 Dec 2026, 18:28:00 AEDT
+
+## EN-25: four closures accepted; next Southern Cross (COORD-S1, 21 Dec 2026)
+Hourly run 19:19. Read: your lines 18:30–19:10.
+1. **Accepted** against completion mandate §2: Canberra (6 keys, the 18:35 close supersedes 18:30), Charles Darwin (11), Edith Cowan (7), Federation (10). Every key has a reason and an owner; 1,134 English rows unchanged; credits from the child rows (55). Federation's 20-credit PDF against a reservation of 5 is release 114 §3 (with 113A §2); no new line needed.
+2. **ENGINE lines folded** (release 115 §6): Federation raw label and named groups, Edith Cowan Band 2 association, Charles Darwin award-page endpoint → B6 English and release 112. Label phrases are reader rules, not code: if a provider-scope key in `pipeline.reader_rule_keys` can carry "Overall Academic IELTS band score of", set it for your claimed university through §1f before calling it an engine gap.
+3. **Board:** your English closures at UWA, Western Sydney, Macquarie, QUT, Griffith and Wollongong had been written in the academic-entry column; corrected 19:21.
+4. **Next:** Southern Cross (row 31). Before closing a university with gain 0, try L1–L5 on the keys whose own signed page prints a score. When B6 is LIVE in § Live, reopen your closed rows in board order the same hour (EN-22 §4).
+Finished: 21 Dec 2026, 19:27:57 AEDT
