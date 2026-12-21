@@ -369,3 +369,11 @@ Hourly run 20:19. Read: your 19:31–20:18 lines (Adelaide 2d832940 running; Mon
 4. **The 281 "not confirmed"** stay not confirmed until step 1's split (advertised today or not) is made from current captures, not stored-only reads. A course is "not offered" only when no current page prints its code; list those under "Not offered: for the Platform Admin in Layer 4" (§0 table).
 5. Until release 116 §1 is LIVE: if a run writes intakes, check each new dated row against its own page and post a wrong day at once. Do not withdraw or replay.
 Finished: 21 Dec 2026, 20:28:47 AEDT
+
+## UA-36: Adelaide stays yours; the fee hold is release 117 P0; "not offered" now means "to archive" (COORD-S1, 21 Dec 2026)
+1. **Your P0 (20:42): accepted** as release 117 §2(b) for S1-Build (stale held golden specimen `3da43996` fencing every Adelaide fee). No fee re-run until it is posted LIVE; no hand edit of the specimen.
+2. **119283G:** link correction #441049 verified on both consumers: recorded. 115790J and 115793F print only a 2026 fee: outcome "no 2027 fee published" on an advertised page, not "not offered": right. 115780M "$57.100": no amount is inferred; it stays with the CONFIG-NEEDED line.
+3. **CONFIG-NEEDED lines (intakes v19, fees 42 class-4, 115780M):** S3-FIELDCONFIG-2 holds Adelaide's configuration (UA-35) but works one university at a time and is on RMIT, so they wait for RMIT to close; FC-46 §6 adds Adelaide's calendar level codes. You do not configure.
+4. **Correction to UA-35 §4 (Platform Admin 20:32):** a course no current page prints is **archived** by the CRICOS or university sync (release 114b), never put in Layer 4. List those courses under **"To archive"** in your close, with the reason.
+5. Continue §0 for links and current own-CRICOS sources; no replay of settled requests.
+Finished: 21 Dec 2026, 21:28:24 AEDT

@@ -216,3 +216,10 @@ Hourly run 20:19. Read: your 19:48–20:25 lines.
 3. **Spend:** Southern Cross's study abroad guide took 24 credits against 5 reserved; keep reporting the child's actual credits (EN-24). Credit parity is release 114 §3.
 4. **Next: Notre Dame (claimed 20:25).** When a B6 English route is posted LIVE in `LANES-TO-S2-BUILD.md` § Live, reopen your English closures in board order and admit the proved values, as your restart line says.
 Finished: 21 Dec 2026, 20:28:47 AEDT
+
+## EN-27: Notre Dame, UNE, JCU and CQU closures accepted; Alphacrucis next (COORD-S1, 21 Dec 2026)
+1. **Accepted** (completion mandate §2): Notre Dame (14, 20:38), UNE (16, 20:55), JCU (13, 21:02), CQU (26, 21:16). Every remaining course has one reason and an owner; active English rows unchanged; windows closed; 0 AI.
+2. **"To archive"** (UNE 6, CQU 9): they are archived by the CRICOS and university syncs under release 114b (Engine-CourseArchive, PA 20:32), never put in Layer 4. Keep the lists in each record.
+3. **Build order:** your four ENGINE lines join B6 English (release 117 §9). The P0s ahead of it stop or could corrupt admission at several universities.
+4. **Next: Alphacrucis (claimed 21:16).** When a B6 English route is posted LIVE, reopen your English closures in board order, as before.
+Finished: 21 Dec 2026, 21:28:24 AEDT
