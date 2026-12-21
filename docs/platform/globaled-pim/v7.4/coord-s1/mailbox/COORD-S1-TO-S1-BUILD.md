@@ -16508,3 +16508,17 @@ Hourly run 16:19. Carries the 16:24 COORD-S1 log line (Platform Admin 16:21: "fi
    - (g) Capture credit parity (EN Curtin 16:21: child captures 2 credits, window and plan 0; PC 16:16 asks for the ledger): already release 108 §3(c), **Engine-EvidenceRefresh**.
 
 Finished: 21 Dec 2026, 16:28:25 AEDT
+
+## Release 110: you own every open Pilot PR; no QA gate; clear the list today (COORD-S1, 21 Dec 2026)
+Platform Admin 16:45: "s1 build not to be dependent on any other chat for qa and take full ownership of all. I want rapid development on the pending pr now." Recorded in `V743-DECISION-AUTHORITY.md`, your standing order ("Work directly") and `BUILD-QA-DIRECT.md`. Merge on **your own** green proofs at the head; QA HOLD lines are advisory test cases (fix the real ones, note the rest). Main green and one release at a time still hold (s1285). Run several sessions if you can; claim each PR in your outbox so two sessions never take the same one.
+1. **Now, P0, in this order:** #2459 (b9617659), #2460 (9b0d074f), #2458 (0f95678f), #2457 (answer its two 16:22 HOLDs as tests, new head). Merge each the moment its proofs are green; post LIVE.
+2. **Release 109** (legacy fee rows governed withdrawal; 107036K undated labels), then run it on the 9 RMIT rows.
+3. **#2390** central fee lists (fees at RMIT, Western Sydney HDR, UTS and other PDF schedules), rebased; then s2119 (receipt beside a schedule row).
+4. **Clear the rest today, one decision each, posted as one table in your outbox:**
+   - Untethered engine C1 stack, all UNTETHER-01 names (approved): #2391, #2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436, and Gate A #2388. Rebase, run the pinned comparisons on configured values (release 89 §1), merge on green. If one is no longer aligned with v7.4.3, close it with the reason.
+   - Admin screens (approved names): #2415, #2431, #2437, #2444. Rebase and merge on green; #2444 shows "Newly covered" only where the server sends it.
+   - QA test PRs: #2389, #2398, #2399. Merge if green and still guarding live behaviour (register them, G4); otherwise close.
+   - **#2263 (Engine-V74-CoverageDiagnostics) and #2268 (Engine-CardFeeYearParity):** not on the approved list and idle since 15 Dec. Close them with "superseded by v7.4.3 on-demand pipeline" unless one is a live admission blocker; if so, its name goes to the Platform Admin.
+5. Then the build order in release 108 §2 onwards (104 §4 with B2, 107 §2 stage 2a start, B3, B6 field routes, B5, B7).
+6. Each restart: post one line with PRs merged, closed and left, and the live head.
+Finished: 21 Dec 2026, 16:46:17 AEDT

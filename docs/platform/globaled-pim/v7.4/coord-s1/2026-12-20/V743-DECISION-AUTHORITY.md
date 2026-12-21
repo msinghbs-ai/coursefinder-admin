@@ -42,3 +42,6 @@ S2-COORD applies this note as COORD-S1. The names approved on 20 Dec 22:55 apply
 
 ## Handback to S1 (Platform Admin, 21 Dec 2026 15:15)
 The names approved on 20 Dec 22:55 and 21 Dec 13:37 apply to S1-Build as integrator again; S2-Build stops. COORD-S1 applies this file as before. Record: `coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md`.
+
+## S1-Build owns review and merge (Platform Admin, 21 Dec 2026 16:45)
+"I would suggest s1 build not to be dependent on any other chat for qa and take full ownership of all. I want rapid development on the pending pr now." S1-Build reviews and merges every open Pilot PR on its own green proofs (required checks, rolled-back DB test, rehearsal and dry run, governance guards), one release at a time with main green (s1285). S3-Build QA is advisory. RULE 0 is unchanged: only approved names; a new name still goes to the Platform Admin. Recorded by COORD-S1, 21 Dec 2026, 16:46:17 AEDT.

@@ -18,7 +18,7 @@ Admit every value a university publishes, from its own stored pages, verified, a
 |---|---|---|
 | **S1-Build** | Builds the generic engine and the container plumbing; sole integrator and deployer. Proves its work with tests and rolled-back runs on fixtures | **Admits data, resolves a university's gaps, or runs live university admissions.** That is not the engine's job |
 | **S2-Build** | Admin screens (to the mockups) and the container read operations (C1) | Merges, deploys, data |
-| **S3-Build (QA)** | Checks alignment, CI triage, test drafts, pre-acceptance QA | Merges, acceptance, data |
+| **S3-Build (QA)** | Checks alignment, CI triage, test drafts, pre-acceptance QA. **Advisory, not a merge gate** (Platform Admin, 21 Dec 2026 16:45): S1-Build owns review and merge of every Pilot PR | Merges, acceptance, data |
 | **S3-UniAdmit** (chat; runs the UniAdmit module) | Runs the on-demand admission per university and verifies receipts and both consumers | Engine requests, workarounds |
 | **S3-FieldConfig, S3-FieldEvidence** | Configuration and evidence per university (drafts) | Engine requests |
 | **COORD-S1** | Decides everything the design answers; qualifies configuration; sequences; keeps lanes in their lanes | Accepting its own work |
