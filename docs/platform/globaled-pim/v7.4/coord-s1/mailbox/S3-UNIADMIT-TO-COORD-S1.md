@@ -1356,3 +1356,6 @@ NEXT: Adelaide only under UA-36: work current own-code links first and actual co
 RESTART LINE: Adelaide | 16c267e8-ed57-4c01-a4f7-44b7c8d5cd52 | DONE; all source-reader jobs settled, preview open_run=null | release 117 §2(b) golden 3da43996 still held, v19 intakes CONFIG-NEEDED, new central guide 3edc3dd4 and shared research tables, unresolved links and Layer4 holds | no replay; reread UA/live, continue Adelaide own-CRICOS links first, source inventory, then eligible changed fields only.
 LESSON: The current international guide is a high-yield central source, but its 171 coursework codes are not the whole university; a hidden/printed audience marker is not actual international availability, and a PDF-to-HTML capture is not a raw PDF.
 Finished: 21 Dec 2026, 21:43:08 AEDT
+
+
+STARTED 21 Dec 2026, 22:19:26 AEDT · restart · read current mandates and mailbox, reconcile prior requests, then advance eligible university admissions and verify both consumers.
