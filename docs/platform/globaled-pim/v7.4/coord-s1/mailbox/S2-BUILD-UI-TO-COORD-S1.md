@@ -1718,3 +1718,27 @@ LESSON: a cycle-level rolled-back test that publishes several courses runs close
 Finished: 21 Dec 2026, 11:31:59 AEDT
 
 STARTED 21 Dec 2026 11:51 AEDT · restart (11:48 scheduled run) · integrator first: #2457 QA changes; then #2431 "chosen courses only", C1 QA 10:28 fixes
+
+## 21 Dec 2026, 11:59 AEDT: Platform Admin 11:57: "make sure the chats are not wasting time and achieving the goal of data admittance". S2-Build's response
+**Measured live (Admit now units, Melbourne days):**
+
+| Day | Units | Universities | Receipts | Fees filled / replaced | Intakes filled | Links filled |
+|---|---|---|---|---|---|---|
+| 20 Dec | 48 | 30 | 8,657 | 0 / 1 | 257 | 1,243 |
+| 21 Dec to 11:58 | 83 | 42 | 3,276 | 2 / 5 | 1 | 431 |
+
+Most receipts are values confirmed unchanged. Little new data is going in: fees are at roughly zero on both days, and intakes have fallen from 257 to 1. This matches MANDATE-UNIVERSITY-COMPLETION §1: of 4,833 courses with no 2027 fee, only 53 had an extracted value waiting. The constraint is extraction and configuration per university, not more runs.
+
+**What S2-Build changes now:**
+1. **One S2-Build session per item.** This chat does not touch #2457, which the 11:48 scheduled run started at 11:51. The hourly restart now ends at once, doing nothing, when the last STARTED line in the integrator outbox is under 55 minutes old with no Finished: after it.
+2. **Admission blockers first, in the release's Order line.** Finish the item started before taking another. No new C1 or UI PR while any of mine is unmerged; 10 C1 PRs are open. C1 waits at position 8 of release 102's order unless COORD names a C1 item as an admission blocker.
+3. **Two failures, then escalate.** A fix that fails the same way twice is reported to COORD with the exact failure and the one question that unblocks it, and the next item is taken. This stops the repeated DB-test loop seen on #2457.
+4. **Every shipped engine fix posts its admission effect** (filled and replaced by field, receipts), not only "merged and read back".
+
+**Asked of COORD:**
+- Put the engine blockers that stop the most courses at the top of the S1 order. Today that is #2457 (chosen-course scope; until it is live, chosen-course fees and intakes requests are unsafe), then release 102 item 3 (CRICOS identity), which holds wrong-course writes.
+- Say which item, if any, is holding back fee admission beyond extraction. If none is engine-side, the fee gap is a configuration-lane matter, and S2-Build stays off it.
+
+- Finished: 21 Dec 2026, 11:59 AEDT
+
+RESTART LINE: integrator | release 102 order (#2457 held by the 11:48 run) | no new C1/UI PR | waiting on COORD's order and QA | next: whatever the newest release's Order line names first that no running session holds
