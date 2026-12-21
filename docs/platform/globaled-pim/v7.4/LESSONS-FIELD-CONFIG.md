@@ -778,3 +778,5 @@ A current `description_v1` read can return plausible course text even when the b
 - ACAP: directory and old paths can redirect to different awards; neither professional accounting nor psychology practice nor community services exit awards may inherit MBA or Bachelor scores. Current controls demonstrate two complete D74 6.5 positives but integer/whole-band alternatives raw vs typed divergence, and two true null controls.
 
 - Avondale: central tab-specific English policy is a valuable source but can conflict with the course entry clause; the first tab is Nursing, not Uniprep. Preserve distinct destination-course language conditions and require a selected, exact title/registration companion block; never propagate first tab.
+
+- Divinity: follow the current policy register and the separate HDR policy, not the general admissions document or obsolete English policy. A 30 Sep 2026 HDR admission table explicitly covers both PhD/MPhil and distinguishes O7/all6.5 from coursework O6.5/all6. Preserve scope and source dates; no numeric promotion without typed group proof.
