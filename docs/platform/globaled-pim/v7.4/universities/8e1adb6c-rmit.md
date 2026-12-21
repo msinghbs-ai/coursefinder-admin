@@ -584,3 +584,13 @@ NEXT · Keep RMIT. Re-read § Live first. The hour #2464 is explicitly LIVE, cor
 
 
 STARTED 22 Dec 2026, 04:40:42 AEDT · hourly restart · RMIT University (RMIT) · existing request 3e8e9d58-2ce3-4aa3-b491-c399a6c21c3e resumed; no duplicate; Western Sydney not replayed.
+
+
+## PROGRESS · S3-FIELDCONFIG-2 · RMIT University (RMIT) · 22 Dec 2026, 04:44:25 AEDT
+- Existing RMIT claim retained. `LANES-TO-S2-BUILD.md` § Live was read first; no RMIT or Western Sydney instruction superseded FC-35/FC-47, and Western Sydney was not replayed.
+- Existing request `3e8e9d58-2ce3-4aa3-b491-c399a6c21c3e` was resumed without duplication. Its fees burst `1971fb1f-3753-4cc9-88bd-4588590e8f23` drained normally to steady: 1,597 delivered, 9 held, 26 handed over and 0 pending. The same run `3771b817-f66e-4e8e-9e05-75da045ffc28` advanced through governed admit, validate, publish and report, reached stage 10/done, and the request closed settled at 04:44:02 AEDT.
+- §4b/C23 remains passed: 364 items accounted (363 OK, one recorded `SOURCE_HTTP_502` on evidence `6ad0e9d2-9161-4e5c-8e31-7421527b2229`), 11/11 revisions acknowledged, 11/11 admitted rows showing, no refused keys, no readback pending and no wrong write. Job `e3f6c587-583f-4ef8-ae6f-538f34887702` remains 11 admitted, 274 unchanged and 0 held.
+- Signed quotes and receipts retained from the admitted job. Both consumers were read again on exact controls: 0100718 A$45,120 course total, 061260G A$41,280 course total, and 119171D A$24,500 annual (consumer projection of the signed A$49,000 two-year total) match on Website v3 and Zoho v3.
+- Active RMIT fee golden holds stayed 0→0. Current measured field picture remains 507 active international courses, 388 catalogue URLs, 382 courses with an active international 2027 fee, 276 with any 2027 intake and 265 with a dated 2027 intake. The eleven governed fee writes replaced/refined existing active 2027 course coverage, so this hourly settlement adds 0 newly covered courses and does not double-count the prior restart's 11 write receipts.
+- No page was re-read and no capture was requested in this hourly settlement; read pages 0, Firecrawl credits 0, reader credits 0.
+- Keep the RMIT claim. Continue the §0/§1g ladder for remaining links → fees → intakes. Links, deadlines and fee schedules remain outside the container route and require their governed database/ETL proof routes; the single 502 evidence remains a source retry only when eligible. Preserve protected 119035A and FC-37 cases. Adelaide remains next only after RMIT is closed.
