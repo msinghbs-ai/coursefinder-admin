@@ -1229,3 +1229,5 @@ LESSON: Exact code and a new Handbook binding establish identity, not a numerica
 Finished: 22 Dec 2026, 02:54:20 AEDT
 
 STARTED 22 Dec 2026, 03:52:41 AEDT · restart · re-read mandates and English coverage; reconcile current LIVE route, source and eligibility deltas since prior closure
+
+CLAIM 22 Dec 2026, 03:54:07 AEDT · University of Southern Queensland · 551383f9-7732-4588-a843-dd2b97c13f6f · English · S3-FieldConfig-EN · release 118 §5 #2477 LIVE: exact provider rule465 retest under §1f, previous scope only, rollback on any failed control
