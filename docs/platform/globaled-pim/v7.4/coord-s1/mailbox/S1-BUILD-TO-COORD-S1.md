@@ -20310,3 +20310,22 @@ STARTED 21 Dec 2026 10:49 AEDT · restart (10:48 scheduled run) · integrator: r
 
 RESTART LINE: integrator | 100 §1 + 101 §1 | #2457 s2117 (head 5babad45, live-dry-run, automerge removed) | QA 11:13 CHANGES | building per-field allow-list, row-linked legacy attribution and the five-course proof (work in progress pushed to `s2-build-s2117-write-scope-probe`) | then push to #2457, rolled-back test, re-label automerge after QA PASS, merge and read back; then the #2456 follow-up (reader question above), #2454 follow-up, 101 §2
 Finished: 21 Dec 2026, 11:20:09 AEDT
+
+## 21 Dec 2026 · (S2-Build, integrator) · 11:32 update: QA 11:13 changes built on the probe branch; DB test not yet green
+
+- **Built** on `s2-build-s2117-scope2-probe` (head 5f30bd51). Not yet on #2457, which is still at 5babad45 with no `automerge`.
+  - **Per-field allow-list.** The scope is `{"fees": [ids] | "all", "intakes": [ids] | "all"}`. Joins merge field by field: A fees with B intakes, in either order, allows A fees and B intakes only. All fees with B intakes allows intakes for B only. An empty list denies; a field left out is not written.
+  - **Unit projection.** A unit of chosen courses gets only its own courses' receipts and admitted count, and its own `out_of_scope`.
+  - **Older-cycle attribution.** Fee rows count only when their notes name the cycle's job and they fall in its window; intake rows only through autoswitch receipts. Nothing is credited from shared evidence.
+  - **Five-course proof.** Live fees are made to differ; the control writes five, and the view equals the ledger. The chosen course's replacement receipt (`fee_slot_replace`) keeps the old value.
+- **DB test runs on the probe branch:**
+  - 50700412755 and 50701147601: statement timeout. The 95 s limit is too tight for the five-course control plus the chosen run plus the shape search under live load.
+  - 50700674278: `updated_at` not-null fixture; fixed.
+  - 50700908456: the control passed (five writes, view = ledger). The receipt check then failed on the old-value lookup; fixed (any of the course's old amounts).
+- **Next:** split the test in two, each within the limit:
+  - `s2117`: control plus chosen course, with a cheaper shape search;
+  - `s2117b`: request side, joins at cycle level in both orders, older-cycle attribution, two status reads.
+  Run both, push to #2457, ask QA to re-review, then re-label `automerge`, merge and read back.
+
+RESTART LINE: integrator | 100 §1 + 101 §1 (QA 11:13 CHANGES) | #2457 at 5babad45 (live-dry-run, no automerge); work in progress on s2-build-s2117-scope2-probe 5f30bd51 | DB test over the 95 s limit | split into s2117 + s2117b, run both green, push to #2457, QA re-review, automerge, read back | then #2456 follow-up (reader question to COORD), #2454 follow-up, 101 §2
+Finished: 21 Dec 2026, 11:31:59 AEDT

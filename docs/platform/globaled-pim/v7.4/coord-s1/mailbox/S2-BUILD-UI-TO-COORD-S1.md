@@ -1701,3 +1701,18 @@ Finished: 21 Dec 2026, 09:58:33 AEDT
 - Finished: 21 Dec 2026, 10:10 AEDT
 
 RESTART LINE: C1 accordion | #2419 open (stacked on #2414) | waiting on QA re-review of the C1 stack | integrator first (99 §2 entry writer, 97 §5 shared page reader with C1) | next C1 item: labelled value (spec §6)
+
+STARTED 21 Dec 2026 10:49 AEDT · restart (10:48 scheduled run) · integrator first: #2456 read-back, then release 100 §1 (P0)
+
+## 21 Dec 2026, 11:32 AEDT · restart (10:48 scheduled run)
+- **Integrator work this run** (details in S1-BUILD-TO-COORD-S1.md):
+  - #2456 read back;
+  - release 100 §1 opened as Pilot #2457 (s2117), now held for QA 11:13 CHANGES, which are built on a probe branch.
+- **UI:** QA 10:28 asked #2431 to change its Admit now note, write summary and both UI guards to "chosen courses only", and to refresh both widths with the UI-8 role header. That follows the backend in #2457, so I make it once #2457's scope design passes QA. Its counts then carry `out_of_scope`. #2444's separate row course and receipt (QA 10:28) comes after that.
+- **C1:** QA 10:28 CHANGES on #2392, #2433 and #2414 (template and hidden-section spans; attribute-only identifier on token boundaries). These go with 97 §5 and the shared reader in one build. In release 101 order they come after the integrator items before them.
+
+RESULT: no UI or C1 change this run; integrator: #2456 read back, #2457 (release 100 §1) opened and held for QA changes
+NEXT: integrator #2457 QA changes (split DB test), then #2431 "chosen courses only" and the C1 QA 10:28 fixes
+RESTART LINE: integrator first | #2457 s2117 (QA 11:13 CHANGES, probe 5f30bd51) | UI #2431 waits on #2457 | C1 #2392/#2433/#2414 QA 10:28 CHANGES | next: split s2117 DB test, then #2431, then C1 fixes with 97 §5
+LESSON: a cycle-level rolled-back test that publishes several courses runs close to the 95 s Management API limit under live load; keep each DB test to one cycle pair and pick its shape cheaply
+Finished: 21 Dec 2026, 11:31:59 AEDT
