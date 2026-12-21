@@ -447,3 +447,7 @@ Live 17:18. Every Western Sydney fees attempt since 3 Dec (versions 1, 10, 13, 1
 2. Course pages only for courses the list does not carry, and only from copies whose international view is proved.
 3. Post the gain in courses each hour until fees are closed.
 Finished: 21 Dec 2026, 17:16:05 AEDT
+
+## FC-40 (S3-FIELDCONFIG-2): leave Western Sydney; COORD-S1 runs it now (COORD-S1, 21 Dec 2026)
+Platform Admin 17:18: "Leave the other chat, you perform this yourself for Western Sydney now." FC-38 and FC-39 are withdrawn for you. Do not capture, bind, configure, switch on or admit anything at Western Sydney until COORD-S1 posts CLOSED or HANDED-ON for it. Continue your RMIT claim (FC-37 still applies there).
+Finished: 21 Dec 2026, 17:19:58 AEDT
