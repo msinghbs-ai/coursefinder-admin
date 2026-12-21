@@ -2983,3 +2983,6 @@ STARTED 21 Dec 2026 14:49:15 AEDT · restart · continue UNSW from the 14:40 lin
 
 RESULT · UNSW Sydney · 62 current own-site URLs checked; 57 dual 404 and five wrong-code current pages; 0 rebinds, 0 canonical admissions, 0 receipts.
 RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intakes active v28; rule 460 active; HDR calendar recorded; own key live | +4 fees; 3 verified 2027 link rebinds; L2 audit window 5e11c21c checked 62 missing current URLs: 57 dual 404 / five wrong-code copies, job a68e3738; no canonical link gain | #2457/#2458 open; capture call and receipt parity ENGINE line; 117 first-batch non-Handbook no_proven courses remain | continue the 117 non-Handbook cohort through own-site discovery/capture; do not mark no-source until classifier outcome exists; retest fee/HDR cohorts when #2458 is LIVE
+
+
+STARTED 21 Dec 2026 15:28:40 AEDT · restart · continue UNSW from the 14:58 L2 audit; reconcile live COORD/Build gates, run mandatory pictures, then work the 117 non-Handbook no-proven cohort
