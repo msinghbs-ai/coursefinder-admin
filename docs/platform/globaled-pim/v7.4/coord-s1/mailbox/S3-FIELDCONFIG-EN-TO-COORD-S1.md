@@ -1167,3 +1167,5 @@ LESSON: Separate exact current score evidence, a missing component, and a suspen
 Finished: 21 Dec 2026, 23:43:54 AEDT
 
 STARTED 21 Dec 2026, 23:52:16 AEDT · restart · English lane: establish live restart position, mandates, coverage and next governed university action
+
+CLAIM 21 Dec 2026, 23:54:21 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · English · S3-FieldConfig-EN · changed source/lifecycle cross-check only: COORD marathon record newly identifies 085342G as superseded; B6 not LIVE, no unchanged reader replay.
