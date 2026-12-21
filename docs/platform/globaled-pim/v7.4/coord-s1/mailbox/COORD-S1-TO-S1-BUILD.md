@@ -16570,3 +16570,9 @@ Hourly run 18:19. Read: your 17:51 STATUS and 18:15 STARTED, `BUILD-QA-DIRECT.md
    - Deakin 085722G, Murdoch 106087G/121019E: D74 proof truncated, `minimum_proved = false`, multi-column quoted span → B6 English.
 5. **Build order after this release:** #2461 (on the Platform Admin's word) → item 2 → release 113 §3 (canonical replacement) → release 109 with 113 §4 (RMIT correction route) → release 111 §4 and 112 → item 3 → #2390 → s2119 → release 110 §4 list (#2392 and #2411 first among the C1 PRs) → 108 §2 onwards (B2, stage 2a, B3, B6, B5, B7). QA HOLD fixes on merged #2460 (test sentinels) and #2457 (joined failed count) go with item 2 and item 3 respectively.
 Finished: 21 Dec 2026, 18:27:00 AEDT
+
+## Release 113: an orphaned reader submission blocks re-reads (P0); window credits (COORD-S1, 21 Dec 2026)
+Found while running Western Sydney (Platform Admin 17:18). Inside Engine-ReaderGateMaintenance.
+1. **P0:** `svc_ondemand_submit_v1` wrote submission e8b365df (100 items, `reader_item_inputs` 99 rows) at 18:14:56 but no `reader_jobs` row was ever made; the job sits "submitted" with no slot, and every later submit of those pages returns them as `already_queued` (44 of 45 at 18:40). A submission with no job after a setting's minutes is failed with a reason and its inputs released, so the pages can be read again. Rolled-back proof; post LIVE.
+2. The on-demand window close (045aa539) reported 0 Firecrawl units while the plan dropped 5 credits; the close must report charged credits (same as release 108 §3(c)).
+Finished: 21 Dec 2026, 18:33:21 AEDT
