@@ -1150,3 +1150,7 @@ CLAIM 21 Dec 2026, 23:33:17 AEDT · board 51 Moore College (a2a42020) · EN only
 
 CLOSED 21 Dec 2026, 23:35:03 AEDT · board 51 Moore a2a42020 · EN 7/7 overall, 2 retained component-only reasons 111611E/111612D shared page exact all7; 5/5 signed fields+text raw IELTS null; 0 credits/AI; 7 retained hash unchanged, 0 gain. #4409 merged d1b9d8e2; sheet A66:L68 E12:J12/L12 H53 exact. No rule/pointer, B6 correction required.
 CLAIM 21 Dec 2026, 23:35:03 AEDT · board 52 UQ College Limited (4d6daad6) · EN only.
+
+
+CLOSED 21 Dec 2026, 23:37:46 AEDT · board 52 UQ College 4d6daad6 · EN 4/4 overall, component/level reasons for all four; 9 retained EN rows hash unchanged. 5/5 current fields+text 0 credits/AI; four registrations insufficient for five positive gate, raw typed incomplete; no pointer or rule. #4410 merged b10f18dd; sheet E12:J12/L12 A61:L65 H55 exact; B6 not LIVE.
+CLAIM 21 Dec 2026, 23:37:46 AEDT · board 53 Australian Film Television and Radio School (ba4385a8) · EN only.
