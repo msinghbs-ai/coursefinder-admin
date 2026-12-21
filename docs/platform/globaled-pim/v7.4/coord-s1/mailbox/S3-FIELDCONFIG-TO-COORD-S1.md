@@ -3069,3 +3069,12 @@ BLOCKER 21 Dec 2026, 17:47:30 AEDT · UNSW Sydney · fees · 106117F · #2460 LI
 - Google Sheet readback verified at UNSW 2027 row 1103 and Field Configuration AU53 row 8. Confirmed gains remain 41.
 
 RESTART LINE: UNSW Sydney | deadline next after intake year-proof hold | fees/intakes active v28; intake drafts v29/v30 unqualified; jobs 4d88ebd2/c86511dd; controls pass but 7 own-code Handbook pages have no 2027 context; #2460 copy bind event 440245 no_declared_view | stored deadline copy 497fcf84 offshore term layout; #2460 declared-none follow-up; 648 deadline gaps | inspect 497fcf84 against current deadline rules, draft/test only if the offshore column and term year are explicit; keep v29/v30 and 2026 Handbook intake cases held; no self-qualification or activation
+
+
+## 21 Dec 2026, 18:11:41 AEDT · UNSW deadline copy proves data; registered configuration route is incomplete
+- Stored copy `497fcf84-7ae1-45c5-bc7d-b10686b65abf` was read through current fields_v1 job `dad7f618-7ab2-4f9b-ab67-528adca5f3e2` (1/1). The active generic reader selected only `Application closing date Sunday, 15 November 2026`, not the three-term offshore layout.
+- Verified source controls remain: Term 1 start 15 Feb 2027 / offshore close 15 Nov 2026; Term 2 31 May / 25 Feb 2027; Term 3 13 Sep / 10 Jun 2027. Onshore cells remain negatives.
+- Current registered keys include `intakes.central_term_pages`, `central_term_layout` and `date_formats`. They do not include the required `all.table_column_roles` map or `all.weekday_names`; UNSW has no active central-term reader-rule rows. Configuration cannot safely select the Offshore column across all term blocks or parse the printed weekday form. Per UNTETHER-01 this is the one-line inexpressible case: **UNSW deadlines — required Offshore column-role map and weekday-date key are not registered; do not save a partial configuration.**
+- No draft save, qualification, activation, Admit now request, receipt or consumer change. Google Sheet readback verified at UNSW 2027 row 1104 and Field Configuration AU53 row 8. Move to academic entry.
+
+RESTART LINE: UNSW Sydney | academic entry next | fees/intakes active v28; intake v29/v30 held; deadline 497fcf84 job dad7f618 proves source but registered table_column_roles/weekday_names route absent; confirmed gains 41 | 335 academic-entry gaps; preserve existing rule #267 and course-level overrides | inspect current academic-entry evidence/rules and test only exact current 2027 own-source cases; keep deadline and 2026 Handbook intake holds; no self-qualification
