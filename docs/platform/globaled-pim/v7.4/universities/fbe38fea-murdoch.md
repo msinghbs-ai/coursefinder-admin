@@ -43,7 +43,7 @@ Current module pointers: fees v24 / intakes v30 / English off; not yet cumulativ
 
 ## AE section — AE-85, 21 Dec 2026, 23:47:41 AEDT — HANDED-ON (not closed)
 
-CLAIM board row 24 at 23:32; correct provider fbe38fea-5f2c-4946-9097-1de27ea0940f (claim typo corrected before any provider call). Fee v24/intake v30 and unrelated v31 draft unchanged; no AE pointer. COORD AE-25 and B6 release 118 §6 not LIVE. Current build c769bd8e2940. READER-STATUS only reports fee/intake modules; do not mistake it for AE activation.
+CLAIM board row 24 at 23:33:21 AEDT; correct provider fbe38fea-5f2c-4946-9097-1de27ea0940f (claim typo corrected before any provider call). Fee v24/intake v30 and unrelated v31 draft unchanged; no AE pointer. COORD AE-25 and B6 release 118 §6 not LIVE. Current build c769bd8e2940. READER-STATUS only reports fee/intake modules; do not mistake it for AE activation.
 
 ### Picture and retention
 | Metric | Before | After |
@@ -176,7 +176,7 @@ All 455 nonterminal rows read-back digest **33807548ca24083c779f0816f3c215e0**, 
 New captured pages 4 (India 4fa9b544, Nepal 17ab030f, inbound 9a992556, research 0938b284), each terminal done, credits_used 1, 4 actual child credits, 0 AI. Parent ac0f359c closed, plan 46505 → 46498 (shared-lane delta, child credits 3 attributable); research child e4bd216c automatically closed and plan 46497; parent research window call failed SQL reserved alias `window`, capture nevertheless started under its own auto-closed child request. No open request or repeat spend. Next time verify parent open before capture call. 
 - Private sheet verified exact 8131 cells, zero mismatches: Murdoch entry 2027 A536:L1211 (676 rows: 582 separate country actions, 92 gap actions, summary and lesson), Murdoch 2027 E6:J6+A355:L355; Field Configuration AU53 G32. PASTE_FORMAT copied existing style; no visual rendering check. 
 - 21 Dec 2026 • Murdoch academic entry: international audience query alone leaves country Australia. Sequential selector clicks produced distinct same-URL evidence, India 49281939 / Nepal 971dbe89; signed e3784f0e, fields 90f5ad9e no typed entry. Explicit 0102135 visible but codes[] empty in text reader. Country rows and global alternatives separate; GAC 2.6 sits in English column. Retain all nonterminal rows; distinguish proposed from active.
-- **HANDED-ON:** resume board row 24. Capture remaining selected-country copies sequentially from exact own URLs, starting 006942E (B1370/own law; verify page URL from table) and 095505M law/criminology contrast; verify signed row columns. 096885G domestic copy requires query view. Further 37 identity cases belong main lane; review old-bound current official source; no rebind in AE. Reopen typed admission when COORD confirms B6 release 118 §6 LIVE; preserve current unrelated module pointers. Do not claim Torrens row25 until Murdoch closure.
+- **HANDED-ON:** resume board row 24. Capture remaining selected-country copies sequentially from exact own URLs, starting 006942E (B1395/own law; exact URL from table) and 095505M law/criminology contrast; verify signed row columns. 096885G domestic copy requires query view. Further 37 identity cases belong main lane; review old-bound current official source; no rebind in AE. Reopen typed admission when COORD confirms B6 release 118 §6 LIVE; preserve current unrelated module pointers. Do not claim Torrens row25 until Murdoch closure.
 
 ## Switch-on log (COORD)
 | Time | Version | Modules | Qualification | Retired |
