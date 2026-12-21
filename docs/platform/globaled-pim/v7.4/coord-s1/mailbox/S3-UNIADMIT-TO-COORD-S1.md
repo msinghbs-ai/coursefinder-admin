@@ -870,3 +870,5 @@ NEXT: Alphacrucis record first: verify COORD/FieldConfig corrected own-course li
 RESTART LINE: Alphacrucis College | 02436aed-4579-45ad-8faf-ba9e183996de | settled, 0 write receipts; canary NOT PASS; HANDED-ON | waiting on correction of 3 conflicting published links, 2 missing conflicting link keys, 9 unbound courses, current fee reader/proof, and 8 bound intake gaps | read university record first; only changed eligible proof or activation warrants new request; never replay; ACAP after closure
 LESSON: Class 2 is not signed admissibility; existing non-null links can have a different printed identity, and held outcome counts are not distinct courses or write receipts.
 Finished: 21 Dec 2026, 11:00:12 AEDT
+
+STARTED 21 Dec 2026, 11:21:22 AEDT · restart · fresh mandates, mailbox and handed-on university record; check outstanding requests and run eligible whole-university admissions, verify receipts and both consumers
