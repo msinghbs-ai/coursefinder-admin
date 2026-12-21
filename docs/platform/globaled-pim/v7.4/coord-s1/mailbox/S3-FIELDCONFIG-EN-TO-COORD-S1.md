@@ -1138,3 +1138,7 @@ CLAIM 21 Dec 2026, 23:26:29 AEDT · board 49 National Institute of Dramatic Art 
 
 
 STARTED 21 Dec 2026, 23:27:23 AEDT · restart · continuing claimed board 49 NIDA English only; current 2027 Acting regulations versus central English threshold, then board 50–53.
+
+
+CLOSED 21 Dec 2026, 23:29:52 AEDT · board 49 NIDA ec5e44d4 EN 10/9/1 reason; NEW 2027 exact Acting regulation b1f4e73a O7/all6 (NOT 2026 O8-only); central confirms but fields PDF/own null & central overall_proved false. B6 companion required. 11/11 fields+text 4 credits/0 AI, closed; #4407 merged 6c80d375; sheet E12:J12/L12 A106:L107 H54 exact · 9 retained rows unchanged, 0 gain no pointer.
+CLAIM 21 Dec 2026, 23:29:52 AEDT · board 50 USQ - Sydney Education Centre (58238b5c) · EN only.
