@@ -101,3 +101,31 @@ FC-35 · Reconciled all 82 historical LINK_NEEDS_PAGE_OF_RECORD courses (outside
 - 012a7cb7-5e96-4217-bbd4-1a586299de2d · 104848J · pass → pass · course parent
 - 7834d1a6-ce92-4950-bb49-2041ee11f10e · 107251C · pass → pass · course parent
 - c565dc51-0f3d-4d7c-9e42-f69f78c76f42 · 119171D · refuse → refuse · shared page, different printed identity kept out
+
+## FC-35 · Course codes and admission routes · 21 Dec 2026, 15:24 AEDT
+
+RULE-SET · RMIT University (RMIT) · all.course_code_patterns · `^https://www[.]rmit[.]edu[.]au/study-with-us/levels-of-study/[a-z0-9-]+/[a-z0-9-]+/[a-z0-9-]+-([a-z]{2}[0-9]{3})/?$` · previous none (effective []) · rule 462, 7 pass / 1 refused before and after · 21 Dec 2026, 15:22 AEDT
+
+§1f controls, own-site parent code in authenticated page text and in the address. Before, no provider pattern. After, the binder resolves six single-owner codes. MC223 remains refused for multiple owners. The apply subpage remains refused.
+
+- 012959A · ceb537da-7868-4e60-b0b1-ddadc4c8699e · pass → pass · GD074
+- 045512D · 5535bff7-6750-4804-ad42-996425cbf41e · pass → pass · MC111
+- 061154K · 340b30ba-ca5f-43eb-b408-b702ad892449 · pass → pass · AD007
+- 061260G · 148df642-d613-40db-a752-a6d105299e74 · pass → pass · GD168
+- 079302M · 18d313f7-9615-422b-8024-be80843f4eff · pass → pass · MC213
+- 079595D · 5c12b99f-feba-468f-8993-c44937646410 · pass → pass · MC223
+- 103225D · 6d927be2-cd40-4a59-81b7-ae7143141ebf · refuse → refuse · no URL match
+- 120992A · e9c4450a-bf71-4e6b-8939-078313e69ce7 · pass → pass · BP366
+
+BP366 now resolves to 120992A, no conflict. Source schedule `00122a_2027_2b4879626b35` is registered **held** for that single code. Original PDF aa83815e-3ce5-4a18-916f-bc417d9e2d7b. Signed PDF job 60b4a0b2 returns unparsed, so no fee is admitted. Programme and plan BP366, annual AUD 48,000, per-credit AUD 500 excluded. Two captures, 2 credits, 47,273 remaining at the close of the second window.
+
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · intakes · 7 · L4 calendar_v1 selects two 30 June census/end fragments, misses “8 February Semester 1 classes begin” and “12 July Semester 2 classes begin”. A February-only course read returns no date and target_year false. Need independently qualified vocational scope alongside the existing HE scope. Keep the HE calendar unchanged and reject census dates · 9441d445, d0a249d7, 7841f7c7, 73c055b5 · calendar extraction and separate teaching scopes · 21 Dec 2026, 15:24 AEDT
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · fees · 1 · L4 pdf_tables unparsed, page 2 total credit crosses column edge. Original annual column BP366 AUD 48000 vs per-credit 500. Exact course and plan, fee_schedule_bind_v1 resolves 120992A, registration held pending signed extraction · aa83815e, 60b4a0b2, 00122a_2027_2b4879626b35 · #2390 · 21 Dec 2026, 15:24 AEDT
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · deadline · 505 gaps · L5 no container route in preview. Keep 303 settled outcomes distinct from 202 open. Check existing Admit now independently · 0a05c4fd · AdmitNow-Field-Deadline · 21 Dec 2026, 15:24 AEDT
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · description · 260 gaps, 52 read · L5 no-route. description_v1 returned 52/52 sections. All sentences found in corresponding stored text after whitespace normalisation. No new consumer result · ec57ce2b · AdmitNow-Field-Description · 21 Dec 2026, 15:24 AEDT
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · delivery mode · 103 · L5 no-route. No missing row with a bound singleton CRICOS matching its own official URL. The whole-page reader reports mixed delivery on six controls whose card says On campus. Require course-card scope before release · ceb537da, 5535bff7, f7b553a5, 3bfe20dc controls · AdmitNow-Field-DeliveryMode · 21 Dec 2026, 15:24 AEDT
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · English · 9 · L5 no-route. Retain EN closure and identity holds, component proof required · bb81a364, f317a954 · AdmitNow-Field-English · 21 Dec 2026, 15:24 AEDT
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · academic entry · 174 coverage gaps, 181 without active row · L5 no-route. Keep AE-69 evidence and exact course/plan and country scope, 567 matrix rows are not course writes · AE-69, 6f86e202 · AdmitNow-Field-AcademicEntry · 21 Dec 2026, 15:24 AEDT
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · campus · 0 gaps · L5 no-route for coverage only. 507/507 populated, no replay · 8e1adb6c §4c · AdmitNow-Field-Campus · 21 Dec 2026, 15:24 AEDT
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · scholarships · provider · L5 no-route. 97 active, 43 published, one open Layer 4. Preserve award scope · 8e1adb6c §4c · AdmitNow-Scholarships · 21 Dec 2026, 15:24 AEDT
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · university profile · provider · L5 no lane-key route. Description present, logo absent, enrols international. No overwrite of existing values · 8e1adb6c §4c · AdmitNow-UniversityProfile · 21 Dec 2026, 15:24 AEDT
