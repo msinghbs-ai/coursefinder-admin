@@ -1211,3 +1211,6 @@ NEXT: Unclaimed activated/newly LIVE university fields first; Curtin fees only a
 RESTART LINE: ANU | dcb18bc9-5708-4b84-99e6-e7984254c10c | DONE, #440040 verified, no open own unit | 16:22 QA HOLD #2459, #2460, #2457, #2458; s2119 fee schedules; QUT new bound copy no current signed fields proof; VU/USQ prior identity/audience holds | read mandates, COORD and Build/direct LIVE mailboxes; check ownership and open run; no stage 2a or replay, proceed immediately with next safe unclaimed release/key.
 LESSON: A newly bound stored copy can make a previously held canonical link eligible using a matching existing current signed proof; distinguish that genuine canonical first fill from consumer coverage already present.
 Finished: 21 Dec 2026, 16:27:02 AEDT
+
+
+STARTED 21 Dec 2026, 17:22:59 AEDT · restart · reconcile mandates, live releases and outstanding requests; admit eligible unclaimed university keys, verify receipts and both consumers.
