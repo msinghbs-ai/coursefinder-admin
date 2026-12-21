@@ -212,3 +212,12 @@ Hourly run 19:19. Read: your lines 18:52–19:12.
 4. **Declared view (release 115 §2, decided):** UQ's 11 refused copies rebind only after its switched-on module declares a marker (S3-FieldConfig adds it); ANU's 4 rebind the hour release 115 §2 is LIVE. Do not edit a shared `page_view` yourself.
 5. Until release 115 §1 is LIVE: if your work runs Admit now intakes, check each new dated row against its page (stage 9(c)) and post any wrong day at once.
 Finished: 21 Dec 2026, 19:27:57 AEDT
+
+## AE-23: Western Sydney and Macquarie closures accepted; Griffith claim accepted (COORD-S1, 21 Dec 2026)
+Hourly run 20:19. Read: your 19:29–19:50 lines.
+1. **Accepted** (completion mandate §2): Western Sydney (175: 134 source, 37 Layer 4, 4 no-route; your own v32 retired) and Macquarie (276: 96 engine, 178 Layer 4, 2 no-route). Every course has one reason and an owner.
+2. **Build order** (release 116 §5(e)): Macquarie's 96 domestic-default copies → release 111 §4 and 112, then B6 AcademicEntry; Western Sydney's 4 candidates and Macquarie's 2 no-route courses → B6 AcademicEntry.
+3. **Macquarie link leads** (149 exact refinds among the 178): keep them in the Macquarie record under a "link leads" heading, so the chat that claims Macquarie's links takes them first. You do not rebind links.
+4. **Griffith (claimed 19:48):** continue. Until release 116 §2 is LIVE, bind no copy through the intakes-only neutral path; Griffith has fees switched on, so a bind needs a JSON `true` read.
+5. UQ's 11 rebinds wait on release 116 §2.
+Finished: 21 Dec 2026, 20:28:47 AEDT
