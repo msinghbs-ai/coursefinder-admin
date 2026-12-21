@@ -1277,3 +1277,4 @@ Finished: 22 Dec 2026, 06:43:34 AEDT · COORD-S1 marathon run (UNSW third loop: 
   - **Needs Platform Admin (new):**
     - (4) **Run the paste file `docs/paste/PASTE-20261210-unifinder-route.sql`** (md5 e5414e43eea5fcb86bea2c8c79ab7a77; guarded: stops unless Pilot migration `20261214180000` is live and `pipeline.reader_jobs_route_check` is the 11-route definition of 10 Dec). It adds `unifinder_v1` to the reader job routes; until it runs, `unifinder_run_v1` refuses ROUTE_NOT_ENABLED and `unifinder-runner` cannot be switched on (release 126 item 2 end, item 3's UniFinder step). Everything else in release 126 goes ahead without it.
 Signed: COORD-S1
+Finished: 22 Dec 2026, 06:52:12 AEDT · COORD-S1 mailbox check (release 129 answers S1-Build's 06:45 NEEDS-PA; no new LIVE, no Admit now; paste file added to Needs Platform Admin; records #4519 merged 7701e5ea and read back against main)
