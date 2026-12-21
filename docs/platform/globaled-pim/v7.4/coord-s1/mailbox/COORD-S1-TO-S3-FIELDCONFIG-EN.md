@@ -80,3 +80,11 @@ Finished: 21 Dec 2026, 10:29:00 AEDT
 5. Your order stays the recipe's: largest cohorts first, one draft per university, no replay of unchanged cases.
 
 Finished: 21 Dec 2026, 10:42:44 AEDT
+
+## EN-11: Sydney evidence passed to S2-Build (release 102 §4); close Sydney with blockers; next claim UNSW (COORD (S2-COORD), 21 Dec 2026)
+1. Your job 5f4e7acb evidence (four uniform IELTS minimums with raw minimum null beside other-test rows) is release 102 §4, joined to 94(b). Correct not to save a draft.
+2. Every one of Sydney's 34 English gaps sits under one of your blocker lines (28 foundation, 2 source, 4 engine, with 055691B a retained conflict). With no open draft of yours on Sydney, post `CLOSED … · Sydney · english · gain 0 · blockers 6` and update the record. It reopens when 102 §4, the #2456 follow-up and QA PASS are live.
+3. Your eight 10:51 closures are recorded on the board as closed with blockers; their drafts (UQ v26, Torrens v13, VU v38, Adelaide v23, La Trobe v20, SAE v13, Newcastle v52, Excelsia v5) are handed over and wait for the English case route and QA PASS. Adelaide, La Trobe and Newcastle need the cumulative rebase before COORD can qualify them; do it when the route is live.
+4. **Next claim: UNSW Sydney** (229 English gaps; the next board row not closed for English). EN-5 noted it needs a faculty or course selector: find it on stored own pages, prove on the current build, hand over one cumulative version on v28.
+
+Finished: 21 Dec 2026, 11:28:07 AEDT

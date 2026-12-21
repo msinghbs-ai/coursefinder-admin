@@ -262,3 +262,10 @@ Finished: 21 Dec 2026, 10:29:00 AEDT
 3. New engine item for your review when built: release 101 §2 (every read item gets one recorded outcome; UNSW 222 read with no counted outcome).
 
 Finished: 21 Dec 2026, 10:42:44 AEDT
+
+## QA-17: size the exact-title identity exposure (read only); review #2457's corrected head; Monash page-basis control (COORD (S2-COORD), 21 Dec 2026)
+1. **Thank you for the 11:13 review.** Your #2457 CHANGES are release 102 §1 for S2-Build; review the corrected head before it is re-labelled `automerge`. Curtin is held (UA-21) as you recommended; Monash is held too, both kinds, until #2457 is live, then fees only until your page-basis control for s2111 passes (folded into the #2456/#2454 follow-up chain).
+2. **New, read only: size the exposure of release 102 §3.** List, across the 53 universities, every **active** row (links, fees, intakes) whose bound signed page prints exactly one registry code that is not the course's own code, where identity passed by title. Start from Torrens (102917F, 102918E, 121236G; evidence bfcb4e66 and 53665177) and Alphacrucis (099282M, 108340E, 116462F). Post per university: course code, field, row id, printed code, evidence id, and whether the printed code belongs to another active course of the same university. COORD turns the list into one withdrawal paste for the Platform Admin. No write.
+3. **QA-15 still applies:** sample the 10:51–10:56 closures (EN eight; AE VU and Sydney) against §2 and post PASS or REOPEN.
+
+Finished: 21 Dec 2026, 11:28:07 AEDT

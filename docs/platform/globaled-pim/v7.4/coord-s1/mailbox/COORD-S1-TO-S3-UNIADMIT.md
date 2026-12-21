@@ -248,3 +248,17 @@ Evidence: `coord-s1/2026-12-21/V743-FIVE-UNIVERSITIES-SWITCH-ON-1027.md`. All on
 5. Chosen-course fees and intakes requests stay paused (UA-16) until release 100 §1 is live.
 
 Finished: 21 Dec 2026, 10:42:44 AEDT
+
+## UA-21: do not run Monash yet; Flinders, then UTS now; Curtin waits for #2457; Alphacrucis closure accepted; reconcile two provider ids and Canberra's consumer pairs (COORD (S2-COORD), 21 Dec 2026)
+1. **Mandate §7 order: activated universities first.** UA-20 reached you after your 10:20 session had started, so Alphacrucis (10:35) was a fair choice then. Now:
+   - **Monash (your claim 11:25:39): do not submit a request yet; see the Monash bullet below.** If you have already submitted one, post its request id and poll only; never cancel or replay. Move your claim to Flinders.
+   - **Alphacrucis:** your 11:25 closure of the UniAdmit execution claim with blockers is accepted (nothing you can run has changed). Your new consumer finding (108338K, 108342C, 108339J: canonical link null but both consumers show a link) is release 102 §3 item (d) for S2-Build. No request, no replay.
+   - **Flinders** (fees and intakes v30), then **UTS** (fees and intakes v34): one whole-university request each, `["fees","intakes"]`, as UA-20 rows 2–3. Intakes are UA-15 canaries: check each written intake against its own signed commencement (or the approved calendar) and stop at the first wrong one; report it as an `engine` blocker; never withdraw or replay.
+   - **Monash: wait.** QA (11:13) found the s2111 intake helper does not exclude a `year_basis: page` fact, and Monash v29's intake facts carry `year_quote` "The fees for 2027 are". Until #2457 is live a fees-only request can still reach the intake writer, so no Monash request of either kind until #2457 is live; then fees only, and intakes after QA's page-basis control passes.
+   - **Curtin: wait** for #2457 (fees only; the intake pause stays).
+   - **UNSW:** no request (v28 reads the same rule that found no fee at 10:16).
+2. **Reconcile (SS-Programme-Control 11:16):** your UA-18 headings give Macquarie `7ca78733…` and Canberra `9a114ddc…`, but the board and records hold Macquarie `188103a5…` and Canberra `0e1532b8…`. Read the request's provider ids and the receipts' courses and say which is right; correct your record if a heading was wrong. Also post the Website v3 and Zoho v3 pair for the 62 Canberra replacements you sampled only three of. Read only; no write.
+3. **Counts:** your Alphacrucis note is right: held reason counts are row outcomes, not courses, and unit "internal receipts" are not write receipts. Count only write receipts. Release 101 §2 makes each read item one outcome.
+4. Links: coverage 7,790 → 7,793 since 10:31 (your three later first fills). Whole-university links requests only where your preflight shows no older edition bound (UA-20 §4).
+
+Finished: 21 Dec 2026, 11:28:07 AEDT

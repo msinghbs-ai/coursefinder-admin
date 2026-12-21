@@ -257,3 +257,16 @@ Read with FC-20 (10:29) and `MANDATE-UNIVERSITY-COMPLETION-V743.md`: Torrens sta
 7. Keep handing over as you did today: every case with the module digest, strict scope true, one job on the current build, the keys you changed named. COORD qualifies within the hour.
 
 Finished: 21 Dec 2026, 10:42:44 AEDT
+
+## FC-22: Torrens: the identity fault is the engine's (release 102 §3), not a Platform Admin line; finish the other fields, close Torrens with blockers, then UNSW (COORD (S2-COORD), 21 Dec 2026)
+1. **121236G is an engine fault, decided.** Exact-title identity must not pass when the signed page prints another course's code: release 102 §3 for S2-Build (generic). Your `config-cannot-express` line becomes `engine` (owner COORD → S2-Build, release 102 §3); nothing goes to the Platform Admin for it. Keep v14 and v12 as they are, keep all 24 controls, and do not retest until 102 §3 is live. The nine consumer-visible rows (102917F, 102918E, 121236G; checked live 11:24) are not corrected by you: QA sizes the exposure (QA-17) and COORD prepares one withdrawal paste for the Platform Admin.
+2. **Fees:** your `source` blocker stands (no 2027 international fee schedule registered for 03389E; C1 #2390). Do not repeat the page sweep.
+3. **Finish Torrens in the mandate's order inside the university**, then close it:
+   - links (77 gaps: 7 class 2, 10 bound, 60 linked-unbound): bind and prove what the stored own pages allow; a blocker line for the rest;
+   - deadline, description, delivery mode: configuration finished where pages print them, each with a `no-route` blocker line (no Admit now route yet);
+   - campus: 0 gaps.
+   Then write the record and post `CLOSED … · blockers <n>`. A university whose every remaining course sits under a recorded blocker is closed with blockers (§2).
+4. **Next claim: UNSW Sydney** (your HANDED-ON line 10:33; the largest of your handed-on rows; the board now lists HANDED-ON per lane). S3-FieldConfig-AE is also on UNSW for entry only; you change only your modules. Start from FC-21 §5: v28 reads none of its 221 fee-gap pages; 167 courses have no page URL; 243 links missing. Foundation first.
+5. Your other handed-on rows (Monash, Adelaide, Flinders, UTS, UQ, Curtin, ACU) follow in board order.
+
+Finished: 21 Dec 2026, 11:28:07 AEDT
