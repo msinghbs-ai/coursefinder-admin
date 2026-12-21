@@ -3113,3 +3113,5 @@ RESTART LINE: UNSW Sydney | scholarships and university profile next while acade
 - No capture, draft, self-qualification, activation, admission, receipt or consumer change. Confirmed gains remain 41. Google register readback verified at `UNSW 2027` rows 1108–1109 and `Field Configuration AU53` row 8.
 
 RESTART LINE: UNSW Sydney | refresh whole-university blocker ledger and prepare cumulative close/handoff | scholarships 42 active / 15 published; 20 pages await AI read, 10 listing traversals incomplete, 4 Layer 4; profile description verified, logo absent, profile unfinished | no LIVE scholarship or university-profile lane-key route; course-field blockers remain recorded; confirmed gains 41 | reconcile every UNSW field outcome against current LIVE route lines, send only unresolved route/configuration blockers to COORD-S1, and retain all evidence/identity holds
+
+STARTED 21 Dec 2026, 19:23:28 AEDT · restart · resume UNSW from the scholarship/profile route close; rerun mandatory live pictures, reconcile all field outcomes and LIVE routes, then prepare the cumulative close or exact remaining handoff
