@@ -2772,3 +2772,7 @@ Both exact source snapshots match their page_text_v1 hash. Each start block says
 - 103344H · 2027-05-31 · intake 24de5287-142d-475a-b6a3-204c58ed7d50 · source bb6fd762-81dc-483b-8955-3365c5864097
 - 103344H · 2027-09-13 · intake cb38c612-0c25-4e4e-909c-6c2ddb5001a0 · source bb6fd762-81dc-483b-8955-3365c5864097
 BLOCKER · Torrens University Australia · official links · 2 retained wrong roles · engine · 090247J 246fc069 Peru and 095357G 9da599f2 Argentina, job 819f6b4c · COORD / QA-17 · both consumers return the country landing URL as official_url, review separately and require own course role before replacement
+
+## 21 Dec 2026, 11:41:17 AEDT · P0 FC-22 · two confirmed non-starts
+BLOCKER · Torrens University Australia · intakes · 095357G / 2 confirmed non-starts in both consumers · engine · ca451cfa-eaae-49f3-bc22-4f084bc2af59 signed job 5903245b-6463-4006-890e-9655985184ec · COORD / QA-17 · add to governed correction review now, reject country pages and end or vacation columns
+- The stored Argentina page's table reads Inicio / Termino / Vacaciones. Trimestre 4 starts 02 Nov. 07 Feb 2027 is the term end (intake fdfa0292-84cb-4e0c-b874-92c4f0dff981). 14 Feb 2027 ends the holiday period (intake 5ee8502d-3c75-42de-98a3-37e9c6647c3e). Website and Zoho v3 IN both return these as start_date. No replacement start inferred. Total review now 17 rows across 6 courses, including the original nine, six further domestic-only and these two wrong roles.
