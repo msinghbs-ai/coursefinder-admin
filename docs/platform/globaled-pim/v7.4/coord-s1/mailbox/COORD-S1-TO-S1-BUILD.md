@@ -16522,3 +16522,10 @@ Platform Admin 16:45: "s1 build not to be dependent on any other chat for qa and
 5. Then the build order in release 108 §2 onwards (104 §4 with B2, 107 §2 stage 2a start, B3, B6 field routes, B5, B7).
 6. Each restart: post one line with PRs merged, closed and left, and the live head.
 Finished: 21 Dec 2026, 16:46:17 AEDT
+
+## Release 111: Admit now cannot create an intake row (P0, first); Admit now before engine work (COORD-S1, 21 Dec 2026)
+Platform Admin 16:56: Admit now was built to admit the basic fields independently of engine development. Live read 16:58: `security.admit_now_intakes_v1` only dates intake rows that already exist; a course with no active intake row is held `NO_INTAKE_ROW`. **3,437 of 11,010 active courses at universities with readers have no intake row**, so Admit now can never give them a 2027 intake (Western Sydney 111 of 306, held at 12:40 and 04:30).
+1. **First, before release 110 items, P0 (inside the on-demand tool, MANDATE-ONDEMAND §3; Engine-ReaderGateMaintenance):** Admit now intakes inserts the intake rows the container's signed read proves for the course (term, year, start date or month, audience international) through the existing governed intake writer, with a receipt, when the course has no active intake row. Same GOLD2 identity, validator, locks and Layer 4 as a fill. No university value in code. Rolled-back proof on a course with no row; merge on your green proofs; post LIVE with the count it unblocks.
+2. Then release 110 in its order. Every item there that Admit now does not need for links, fees or intakes comes after the Admit now items.
+3. New rule (MANDATE-ONDEMAND §5, "Admit now first"): an item reaches you only when Admit now itself cannot write a value it has read.
+Finished: 21 Dec 2026, 16:57:24 AEDT

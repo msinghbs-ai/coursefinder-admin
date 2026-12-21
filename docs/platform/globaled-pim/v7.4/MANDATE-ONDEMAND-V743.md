@@ -74,4 +74,9 @@ The design is v7.4.3 (`globaled-pim/v7.4/`).
 - **Do not add** new items, names, layers, approvals or questions for anything this file already answers.
 - **S1-Build** builds and fixes the mechanism only. **S2-Build** builds the on-demand tools and screens it is asked for. **S3-UniAdmit** runs the job. **COORD-S1** checks results and fixes the one thing that breaks.
 - **Before saying something works, check it live.** Before saying something is missing, look for what already exists.
+- **Admit now first (Platform Admin, 21 Dec 2026 16:56: "Ondemand uniadmit was built for this purpose only … acting like admitting data through normal route which requires engine development").** For the basic fields (official link, fees, intakes), a gap is closed by **configuration, then Admit now**, never by waiting for engine work:
+  1. no reader for the field at that university → build and switch on its configuration (the chat's own work, gated), then run Admit now for the whole university the same hour;
+  2. the stored page is the wrong copy or view → capture or bind the right copy, then Admit now;
+  3. only when **Admit now itself** cannot write a value it has read (a missing Admit now capability) is it a P0 item for S1-Build, ahead of all other build work.
+  A university is not handed on while configuration or Admit now can still gain for its basic fields.
 EOF
