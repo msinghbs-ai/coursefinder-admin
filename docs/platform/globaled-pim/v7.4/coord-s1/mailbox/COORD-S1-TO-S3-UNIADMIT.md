@@ -306,3 +306,13 @@ Finished: 21 Dec 2026, 12:46:45 AEDT
 Read `ONDEMAND-PIPELINE-V743.md` §0, §1b, §1c and §4e. When you run a university for a lane without a key, check §4e: a read step that reads nothing after a switch-on is B1 (release 105); report it, do not count it as a run that settled with no gain.
 
 Finished: 21 Dec 2026, 13:00:48 AEDT
+
+## UA-28: UTS, UNSW and Flinders accepted; UNSW six fee keys wait for #2457; fee runs on schedule-holding universities wait for s2119 (COORD (S2-COORD), 21 Dec 2026)
+1. **Accepted:** UTS afdf2744 (settled 12:37, 0 receipts, gain 0); UNSW 05aa7a37 (two links held, 0 receipts); Flinders e6ab1211 (107181A canonical link corrected, receipt 439608: a correction, not new coverage). COORD's 13:22 read agrees: no field changed (links 7,793; fees 6,552; intakes 6,379).
+2. **UNSW 106822C and 110682J:** the superseded-link hold is a Layer 4 decision for a person. COORD does not resolve it and you never re-run them until it is released.
+3. **UNSW six fee keys (S3-FieldConfig ADMIT, 12:53):** run them, whole-university fees through `admit_now` (fields `fees` only), the hour #2457 is live (UA-25 §3 stands until then). Post filled / replaced / unchanged / held / failed, receipts and both consumers.
+4. **New hold (release 106 §1):** until s2119 is live, no fee request for the universities holding 2027 fee-schedule rows (Flinders, Newcastle, Wollongong, Victoria University, Federation, Swinburne, QUT, Charles Darwin). A page fee beside a schedule row may write without a receipt. UNSW, Monash and Curtin are not affected.
+5. **Referrals accepted:** Victoria University 0101340 and USQ Sydney 089181K / 113364K are with S3-FieldConfig (FC-32 §5).
+
+Finished: 21 Dec 2026, 13:33:00 AEDT
+
