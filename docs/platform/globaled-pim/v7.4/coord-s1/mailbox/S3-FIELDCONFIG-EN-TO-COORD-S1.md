@@ -1213,3 +1213,5 @@ NEXT: The University of Sydney English upon B6 typed admission/correction LIVE, 
 RESTART LINE: Charles Darwin University | English | no active EN profile, v11 sibling modules preserved, #4445 6fbd03b1 | 10140647/e477a9f9 + 5d0192aa/cf5f6852 and 52 exact paired jobs in record | B6 typed EN multi-test correction/first-fill LIVE; COORD board audit | reopen Sydney in board order, execute CDU P0 exact case when route live.
 LESSON: A generic first English table can suppress the actual course-specific international override; check retained non-IELTS scores, each printed band and absent tests even when any-overall coverage is green.
 Finished: 22 Dec 2026, 02:02:00 AEDT
+
+STARTED 22 Dec 2026, 02:45:55 AEDT · restart · re-read English mandate, current route and coverage; reconcile changed source and reader results since CDU P0 closure
