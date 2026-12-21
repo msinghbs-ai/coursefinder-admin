@@ -1064,3 +1064,8 @@ CLOSED 21 Dec 2026, 12:20:44 AEDT · Flinders University · links/fees/intakes e
 
 
 CLAIM 21 Dec 2026, 12:21:05 AEDT · University of Technology Sydney · 9d22a19e-c3f7-4012-b738-17bc0b481e7f · links, fees, intakes · S3-UniAdmit (UA-21, after settled Flinders; UA-23 checked no ADMIT line)
+
+
+### 21 Dec 2026, 12:22:02 AEDT · UTS activated v34 whole-university fees+intakes submitted · afdf2744-4ecd-45f7-86d0-82241078e0d5
+UA-21 order after Flinders final. Current fees and intakes v34 on intended build, one older draft retained; 404 courses. Preflight no open unit, inner request or cycle; matched one university no join/refusal. Before FIELD-PICTURE classes 1/2/3/4/5/6: links 336/1/0/1/66/0, fees 295/5/0/44/60/0, intakes 263/0/2/77/62/0. Links first preflight sole class2 119217F 8683dd0e-8ab0-4dd4-8754-060bb2d3cde6 bound f602f072-10a9-4b7c-8c8a-a424d95cf53c, exact title binding but signed own id 087783M 68785a94-40fc-45c8-9351-529eba6d94b8: a combined law degree page, not this bachelor. Known UA-21 protected double-bound hold stays; no link request, no scope workaround. Whole-university fees/intakes only, independent signed keys; verify every actual new intake exact own signed commencement or approved calendar, stop at first wrong. No replay. 
+BLOCKER · UTS · links/intakes · 1 conflicting key · layer4 · f602f072 / 119217F vs signed 087783M · Layer4/FieldConfig · confirmed exact own offering and current proof, never release combined degree identity.
