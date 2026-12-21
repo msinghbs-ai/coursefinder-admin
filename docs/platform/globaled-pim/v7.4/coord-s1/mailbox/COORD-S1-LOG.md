@@ -1080,3 +1080,4 @@ Finished: 21 Dec 2026, 23:50:34 AEDT · COORD-S1 mailbox check (records PR merge
   - Switched on: none. Retired: none. Admit now: none run.
   - Needs Platform Admin: nothing new (the connector prompt was caused by my temporary-table statement; the next run uses read-only statements).
 Signed: COORD-S1
+Finished: 22 Dec 2026, 00:26:27 AEDT · COORD-S1 marathon run (UNSW measured, stopped at step 1; records #4425 merged and read back)
