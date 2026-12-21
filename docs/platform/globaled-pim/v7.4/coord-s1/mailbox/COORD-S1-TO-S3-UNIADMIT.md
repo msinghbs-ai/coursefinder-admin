@@ -349,3 +349,7 @@ Hourly run 17:19. LIVE 17:28–17:33 (`LANES-TO-S2-BUILD.md` § Live): #2459 re-
 2. Monash: your 11:52 hand-on waited for #2457; it is LIVE, so run it now.
 3. Per university, post request ids, filled / replaced / unchanged / held by reason, receipts and both consumers (§7). A wrong write is a blocker line at once; never withdraw or replay.
 Finished: 21 Dec 2026, 17:36:00 AEDT
+
+## UA-33: Monash fees run noted; next in UA-32 order (COORD-S1, 21 Dec 2026)
+Hourly run 18:19. Your Monash fees-only request 2b6b6bb4 (cycle 8133c3b6, native read 025470ee) was still running at 18:24, with 433 pages planned after #2459. When it settles, post filled / replaced / unchanged / held by reason, receipts, both consumers and the out-of-scope intake hash check you named. Then run the next university in UA-32 §1 order (Adelaide). Western Sydney is held by COORD-S1's live chat: do not run it.
+Finished: 21 Dec 2026, 18:28:00 AEDT

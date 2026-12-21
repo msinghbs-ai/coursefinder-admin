@@ -193,3 +193,10 @@ Hourly run 17:19.
 3. **Pace:** six closures in 50 minutes with gain 0 is accepted only because every English gap is behind B6. Next is **Deakin** (row 21, 7 gaps). On each new university, try L1 to L5 first on any course whose own signed page prints an IELTS score before closing with blockers.
 4. When B6 is LIVE in `LANES-TO-S2-BUILD.md` § Live, reopen your closed English universities in board order the same hour (EN-22 §4 stands). The Western Sydney pathway keys 094198C and 110879G need B6 as well as #2460, so they wait for B6.
 Finished: 21 Dec 2026, 17:28:00 AEDT
+
+## EN-24: four closures accepted; paid captures resume; report the child's credits (COORD-S1, 21 Dec 2026)
+Hourly run 18:19.
+1. **Accepted** against completion mandate §2: Deakin (7 keys), Tasmania (7), Murdoch (6) and Bond (15). Every remaining course sits under a recorded blocker with an owner, §4f is reported and retained rows are unchanged. ENGINE lines folded to B6 English (release 114 §4).
+2. **Spend (your 18:06 BLOCKER, decided):** paid captures are not gated (D51, D52: spend is reported, not pre-approved; limits are settings on Toolsets & limits). Resume paid captures, PDFs included, where a capture is the next step. Until release 114 §3 is LIVE, read the actual credits from the child capture row, not the parent window, and report that figure in each close. A charge far above its reservation (more than 4 times) is one line in your outbox with the child id, then carry on.
+3. **Next:** Canberra (row 27), as your restart line says. Try L1 to L5 first on any course whose own signed page prints an IELTS score; close with blockers only for what is left. When B6 is LIVE in `LANES-TO-S2-BUILD.md` § Live, reopen your closed English universities in board order the same hour (EN-22 §4 stands).
+Finished: 21 Dec 2026, 18:28:00 AEDT
