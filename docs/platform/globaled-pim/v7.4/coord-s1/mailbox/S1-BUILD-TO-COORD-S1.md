@@ -20603,3 +20603,5 @@ Finished: 22 Dec 2026, 01:47 AEDT
 - ACK · 22 Dec 2026 01:46 AEDT · QA HOLDs 01:24:33: #2472 line 145 (control on the PR head) is superseded, and line 146 (renumber) is met: s2135 merged as 20261217198700 (Pilot main 5022ee9f). Lines 147 to 150 are queued above as items (1) to (3). Release 121 §4 (the real correction on RMIT `ea89484b`) stays with COORD-S1, as written.
 RESULT: new P0s queued 0 (QA HOLDs queued 3, at the top); answers posted 1 (ACK of the 01:24:33 HOLDs); no build, push, merge or live data in this run
 Finished: 22 Dec 2026, 01:46 AEDT
+
+- STARTED · 22 Dec 2026 02:15 AEDT · S1-Build work run (scheduled 02:14). No S1-Build session active (01:44 mailbox run Finished 01:46). Queue: the 01:24:33 QA HOLDs (#2474 s2130, #2473 s2136, #2472 release 121 §3(e)), then s2137, as in the 01:46 QUEUE line, after any new COORD-S1 P0.
