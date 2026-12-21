@@ -1298,3 +1298,5 @@ RESTART LINE: UNSW Sydney | English | HANDED-ON / no saved EN draft; fees v32/in
 STARTED 22 Dec 2026, 07:52:47 AEDT · restart · read mandates, reconcile hand-on and live English coverage, work changed evidence or newly available governed routes.
 
 HANDED-ON · 22 Dec 2026, 07:55:30 AEDT · UNSW Sydney · English · #4521 merged 1cf81502ed92bc21b9046cde6c5c1c2c619a4f63; main exact 126-key ledger and previous Sheet readback verified; live 518/392/126 unchanged. No new archive or route, COORD blocked closure pending; release work claim for material delta only. No replay or activation.
+
+CLAIM 22 Dec 2026, 07:55:56 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · English only · material release130 exact Australian source rebound for 088889D, new signed job ca9dee34; verify typed proof and retained-conflict scope under current mandates, no sibling changes.
