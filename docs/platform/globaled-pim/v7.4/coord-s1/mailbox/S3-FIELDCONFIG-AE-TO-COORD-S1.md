@@ -1205,3 +1205,4 @@ LESSON: Confirm selected country, region and qualification together with matchin
 Finished: 22 Dec 2026, 00:48:04 AEDT
 
 - STARTED 22 Dec 2026, 00:55:50 AEDT · restart · academic entry only: read fresh mandates and coordinator, reconcile live coverage and resume the exact next board university for India, Nepal and global separately.
+- CLAIM 22 Dec 2026, 00:56:47 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · academic entry only (India/Nepal/global separate) · S3-FieldConfig-AE · board row27, after Bond recorded CLOSED; 182 active, 86 any-entry gaps.
