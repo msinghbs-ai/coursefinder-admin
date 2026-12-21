@@ -204,3 +204,9 @@ BLOCKER · Western Sydney University · intakes · 52 courses / 61 candidate dat
 Credits used this restart: 0. Claim total remains 44 Firecrawl credits; the fresh capture cohort already returned domestic/unproved copies and all windows are closed. No lock, Layer 4, identity conflict, status or setting was bypassed.
 
 HANDED-ON 21 Dec 2026, 14:57:12 AEDT · Western Sydney University · next: resume the 52-course exact-copy selection cohort after the governed evidence-id-aware binding route is live; re-read with v34, run whole-university intakes Admit now, verify receipts plus Website v3/Zoho v3, then continue links and fees. Do not claim RMIT.
+
+STARTED 21 Dec 2026, 15:03 AEDT · restart · RMIT University (RMIT)
+
+CLAIM 21 Dec 2026, 15:03 AEDT · RMIT University (RMIT) · 8e1adb6c-e069-43db-9584-bd054255e702 · links, fees, intakes, deadline, description, delivery mode, campus and whole-university outcomes · S3-FIELDCONFIG-2
+
+FC-35 supersedes the earlier Western Sydney hold on claiming RMIT. §4d exact match, 507 active. read.skip_filled off. Western Sydney's 52 evidence pairs remain in its record. No LIVE for course_page_bind_copy_v1 in the direct mailbox at first check. Resume the 52 with §1g L3–L5 and §4b in the release hour.
