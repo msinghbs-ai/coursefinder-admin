@@ -375,3 +375,14 @@ Targeted page_text_v1 job c3470d25-fab8-4b26-a107-88b14fec566f on 48 existing fe
 | 108797E | 72767 annual | 111190K | 0a26be71-8ebc-418f-9b87-ee82b2b00a4c | 8f58c922-cfb4-42e3-9106-777c923fb834 | c3470d25-fab8-4b26-a107-88b14fec566f | — |
 | 110047C | 25500 annual | 120662H | adf713cb-1909-483b-821d-84affbeb3d9b | 88edd748-50e4-44e1-b2ed-9a70ae66c31f | c3470d25-fab8-4b26-a107-88b14fec566f | — |
 | 119171D | 24500 annual | 114569M | d6019022-40b0-4019-bd07-196f0580d2b1 | c565dc51-0f3d-4d7c-9e42-f69f78c76f42 | 01217128-f3ec-4701-8754-e2a2fd64e191 | 4cb6eff9-2014-4149-8db0-8b96477eb738 |
+
+
+## PROGRESS · S3-FIELDCONFIG-2 · RMIT University (RMIT) · 21 Dec 2026, 16:46:16 AEDT
+
+- Restart gate unchanged: no #2460 LIVE line and `security.course_page_bind_copy_v1` is absent. Western Sydney's 52 pairs were not replayed. FC-37/FC-38 exclusions remain in force.
+- Applied the one safe non-listing result from `course_page_refind_report_v1`: 119171D rebound from the wrong electrical page to its exact civil-engineering-design C6190 page. Governed receipt **440101**, log **5365**, binding `0e926838-2478-42ff-80f2-baedb2983442`, evidence `727d1bae-8e05-4f3f-b1c6-7482e55530c8`. `course_page_check_v1` passed and coverage readback is bound with CRICOS identity. Eleven search-result candidates remain refused; two multi-code conflicts remain held.
+- `svc_ondemand_submit_v1` job `873fec5f-e908-4014-810a-9c5643162416` read that exact copy 1/1 on build `c769bd8e2940`. It proves international view and 119171D, but prints A$49,000 **total** and a July date sourced from the HE calendar scope, which excludes advanced diploma/vocational study. No fee or intake was admitted.
+- 119171D is already one row in the 52-course source-identity conflict cohort recorded at 16:42: its active A$24,500 annual row cites evidence `c565dc51-0f3d-4d7c-9e42-f69f78c76f42`, whose signed identity is 114569M. Website v3 and Zoho v1 expose A$24,500 annual and the stale electrical URL. Preserve the release 109 identity review; never annualise the correct page's total.
+- Live §4 held checks **31 → 31**. 507 active courses, 388 filled canonical links, 265 courses with a dated 2027 intake. Gain: one corrected binding; zero first fills, zero partial value gains, zero canonical admissions. One stored page read; zero Firecrawl credits.
+
+ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · official link · 1 (119171D) · L3 guarded refind bound exact own-CRICOS civil page (receipt 440101), but catalogue course_url and Website/Zoho still show the stale electrical page. Provide governed canonical replacement from the verified binding, preserving locks, previous value, receipt and consumer readback · 727d1bae, 0e926838, 440101 · S1-Build official-link canonical writer · 21 Dec 2026, 16:46:16 AEDT
