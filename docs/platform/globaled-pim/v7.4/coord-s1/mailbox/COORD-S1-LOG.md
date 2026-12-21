@@ -847,3 +847,4 @@ STARTED 21 Dec 2026 18:21 AEDT · hourly (COORD-S1 scheduled run fired 18:19)
   7. When convenient: delete the S2 account's switched-off "S2-COORD hourly coordination" and "S2-Build hourly restart" tasks.
 Signed: COORD-S1
 Finished: 21 Dec 2026, 18:27:01 AEDT
+- 21 Dec 2026, 18:33:21 AEDT · COORD-S1, Western Sydney: intakes v37 switched on (start dates audience-neutral, found by looking at one live page); 4 dates admitted, 92 unchanged; release 113 (orphaned submission blocks 44 re-reads); pipeline §0 step 0 "start fresh, look at one page first" and §7 second pass recorded (Platform Admin 18:32). Signed: COORD-S1
