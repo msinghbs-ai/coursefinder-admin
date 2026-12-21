@@ -3674,3 +3674,17 @@ Finished: 22 Dec 2026, 09:38:47 AEDT
 
 
 STARTED 22 Dec 2026, 09:48:22 AEDT · restart · Flinders University: check the nine-course intake identity-parity hand-off and exact 28-course archive receipts, rerun mandatory status/coverage, then use any newly LIVE governed route without replay
+
+PROGRESS 22 Dec 2026, 09:58:48 AEDT · Flinders University · Mandatory READER-STATUS still omits Flinders. FIELD-COVERAGE-ALL and FIELD-PICTURE remained at 483 active / links 123 / fees 182 / intakes 329 / deadline 482 / description 263 / delivery 85 / campus 1. Archive counts remain 483 active / 0 archived. The nine-course intake parity hand-off has no receipt and no description/delivery/campus writer is LIVE.
+
+RESULT 22 Dec 2026, 09:58:48 AEDT · Link-only Admit now request `df8664fb-6008-4508-81aa-5bc53d0374bd` settled DONE: 483 courses, 3 chunks, 0 failed chunks, 0 filled, 0 replaced, 316 unchanged, 0 receipts. Exact holds: IDENTITY_NOT_CRICOS_OR_EXACT_TITLE 107; NO_BOUND_PAGE 49; LAYER4_PENDING 5; URL_NOT_THE_READ_EVIDENCE 3; LINK_REPLACED_REJECTED_OR_HELD 2; NO_STORED_EVIDENCE 1. Coverage and consumers did not move.
+
+DRAFT 22 Dec 2026, 09:58:48 AEDT · Flinders `all.course_page_preference` · keep existing first pattern `^https://www\\.flinders\\.edu\\.au/study/courses/[a-z0-9-]+/?$`; append second pattern `^https://handbook\.flinders\.edu\.au/courses/{year}/[A-Za-z0-9]+/?$`. This is configuration, not engine work. It makes the exact current handbook page selectable only for the reporting year and only after no unique main-study page wins.
+
+TEST 22 Dec 2026, 09:58:48 AEDT · Stored-page preview matrix through `course_page_refind_v1`: positives 121179M, 121227H and 121359G each have one exact 2027 handbook page and are the three URL/read-evidence holds; positive 119716J keeps its proved 2027 handbook page; positive 121290A keeps the higher-priority main-study page. Negative 119718G remains old-year because 2026 cannot match `{year}`. Conflict 121753H remains no_proven_page/printed-other. Unchanged sibling 119370H keeps its main-study page. Five positive / one negative / one conflict / one unchanged passed. Draft only; S3 did not set or approve the rule. COORD-S1 to qualify and activate independently, then rerun links and verify Website v3 plus Zoho v3.
+
+RESULT 22 Dec 2026, 09:58:48 AEDT · Sheet read-back verified at Flinders 2027!A749:L749 and Field Configuration AU53!I17:J17; all row formats retained. Flinders entry 2027 remains unchanged. Lesson recorded.
+
+RESTART LINE: 22 Dec 2026, 09:58:48 AEDT · Flinders University remains claimed. Mandatory coverage remains 483 active / links gap 123 / fees 182 / intakes 329 / deadline 482 / description 263 / delivery 85 / campus 1. Link-only Admit now request df8664fb settled with 0 filled, 316 unchanged and 167 held. A tested draft adds the current-year handbook pattern ^https://handbook\.flinders\.edu\.au/courses/{year}/[A-Za-z0-9]+/?$ after the existing study-course preference; five positives, one old-year negative, one printed-other conflict and one unchanged sibling passed the stored-page matrix. No rule was activated. Intake parity for nine courses, COORD's exact 28-course archive action and 114041K remain open; description 137 and delivery 37 remain prepared without LIVE writers. Next: read COORD qualification/activation and archive receipts, rerun links and both consumers if activated, otherwise continue the next unaffected Flinders field.
+
+Finished: 22 Dec 2026, 09:58:48 AEDT
