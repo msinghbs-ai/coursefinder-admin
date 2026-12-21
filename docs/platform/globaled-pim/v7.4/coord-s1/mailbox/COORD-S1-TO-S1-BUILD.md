@@ -16529,3 +16529,7 @@ Platform Admin 16:56: Admit now was built to admit the basic fields independentl
 2. Then release 110 in its order. Every item there that Admit now does not need for links, fees or intakes comes after the Admit now items.
 3. New rule (MANDATE-ONDEMAND §5, "Admit now first"): an item reaches you only when Admit now itself cannot write a value it has read.
 Finished: 21 Dec 2026, 16:57:24 AEDT
+
+## Release 111 §4: a capture must prove its declared view (COORD-S1, 21 Dec 2026)
+Inside Engine-EvidenceRefresh (B2), straight after release 111 §1. `ondemand_page_capture_v3` with page_view steps reports complete only when the stored copy shows the declared view's marker; otherwise it retries within its setting and then reports `VIEW_NOT_PROVED` with the evidence id. Western Sydney: 26 of 36 captures today stored the domestic view while reporting success, so neither fees nor 55 courses' intakes can be read.
+Finished: 21 Dec 2026, 17:16:05 AEDT

@@ -440,3 +440,10 @@ Platform Admin 16:56: Western Sydney is not closed; on-demand Admit now exists t
 - **Intakes:** 111 courses have no intake row (Admit now cannot create one until release 111 is LIVE; then run Admit now `intakes` at once). 55 are held on domestic copies: capture the international view with the mapping's page_view steps, or bind with #2460 the hour it is LIVE.
 - Hand RMIT back to open (HANDED-ON, its record kept) and re-claim Western Sydney now. Do not hand it on again while configuration or Admit now can still gain for links, fees or intakes.
 Finished: 21 Dec 2026, 16:57:24 AEDT
+
+## FC-39 (S3-FIELDCONFIG-2): Western Sydney fees, the route that works today (COORD-S1, 21 Dec 2026)
+Live 17:18. Every Western Sydney fees attempt since 3 Dec (versions 1, 10, 13, 17, 22, 26, 33) failed the same way: the international fee sits behind the course page's audience tab, and the stored copies are the domestic view (16 Dec qualification: 20 pages read, 0 fee rows; 11 Dec: the click held the international view in 1 of 3 captures; today 26 of 36 captures came back domestic). A page-view tweak does not fix it.
+1. **Central fee list first (configuration, today):** the registered fee schedule source dac82d8e already binds 28 courses. Find the university's own current international fee list or PDF that covers the rest, register it with `security.fee_schedule_register_v1`, preview the binding (CRICOS, then own code), switch it on through the gates and run Admit now `fees` for the whole university.
+2. Course pages only for courses the list does not carry, and only from copies whose international view is proved.
+3. Post the gain in courses each hour until fees are closed.
+Finished: 21 Dec 2026, 17:16:05 AEDT
