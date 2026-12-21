@@ -783,3 +783,6 @@ LESSON: English row existence is not component completeness; measure missing ove
 Finished: 21/12/2026, 12:02:28 AEDT
 
 STARTED 21 Dec 2026, 12:49:46 AEDT · restart · English-only; reconcile Monash handover, current COORD gates and partial-component blocker; run mandated checks and continue ordered lane.
+
+CLOSED 21 Dec 2026, 12:52 AEDT · Monash University · english · gain 0 · blockers as EN-14 (14 overall gaps; release 104 §2 partial components; v30 retained pending English QA gate). COORD decision 12:29:02 recorded, no replay.
+CLAIM 21 Dec 2026, 12:52 AEDT · RMIT University (RMIT) · 8e1adb6c-e069-43db-9584-bd054255e702 · english · S3-FieldConfig-EN
