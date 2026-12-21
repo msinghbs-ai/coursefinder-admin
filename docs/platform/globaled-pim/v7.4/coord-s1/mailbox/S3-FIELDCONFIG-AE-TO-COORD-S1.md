@@ -761,3 +761,14 @@ CLOSED 21 Dec 2026 11:58:07 AEDT · RMIT University · academic_entry IN/NP/glob
 - Reopen RMIT only when 99 §2/101 §3 or a listed source/Layer 4 dependency changes. Do not replay ca8e64a6 or 85fe49bf unchanged.
 
 CLAIM 21 Dec 2026 11:58:07 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · academic_entry IN/NP/global · S3-FieldConfig-AE
+
+## AE-71 · Adelaide closed; Flinders claimed (21 Dec 2026 12:00:08 AEDT)
+
+CLOSED 21 Dec 2026 12:00:08 AEDT · Adelaide University · academic_entry IN/NP/global · gain 0 courses · blockers 4
+
+- Fresh coverage: 499 active; 227 retain an entry row; 272 gaps. Entry reader off. Preserve held AE v22 digest 25c0b826 under AE-9.
+- Existing registered PDF 4d15ff28 and source-only job 7f6e6035 remain incomplete: India 70/80 qualification labels collapsed; Nepal absent; two global rows lack exact course applicability. No replay, qualification, switch-on or admission until 99 §2/101 §3.
+- Sheet `Adelaide entry 2027!A1278:C1278` appended and 3/3 values plus native wrap/alignment/style read back. No browser visual render.
+- Four durable blocker lines are in `universities/de2201a1-adelaide.md`: governed route, India typed qualification, Nepal source row, global applicability. Gain 0.
+
+CLAIM 21 Dec 2026 12:00:08 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic_entry IN/NP/global · S3-FieldConfig-AE
