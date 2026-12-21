@@ -490,3 +490,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026, 12:02:04 AEDT · UNSW official links · A 2027 edition preference can narrow duplicate stored handbook copies, but it cannot replace the identity gate. Across 243 missing links the preview returned 4 already-proven, 57 ambiguous, 1 conflict, 180 no-proven-page and 1 obsolete-2020 rebind. The wrong 000948C → 2027/2920 negative still passed with `own_code=false`; keep the 11:59 preference as an independently reviewed proposal and require release 102 §3 plus the same 5/1/1/1 rerun before applying any of the 53 class-2 refreshes. No binding or admission.
+
+- 21 Dec 2026, 12:03:22 AEDT · Melbourne academic entry · A central table that explicitly distinguishes 2026 and 2027 can still be unsafe when the mapper flattens course-as-row thresholds into provider rows. Preserve exact programme/course identity, prerequisite and target-year column; treat CBSE/ISC as India-only and leave Nepal/global empty until their own registered sources are proved. Evidence b0342d18; no source-only replay or provider fallback.
