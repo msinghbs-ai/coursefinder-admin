@@ -435,3 +435,15 @@ Next: poll unit `ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9` to settlement, rerun `REA
 - COORD/registry-lifecycle action: decide replacement/archive applicability for 114041K or supply an exact current own course page. Keep campus empty, preserve the locked source hold and do not bind the central listing.
 - The separate exact 28-course release 123 archive cohort remains active and unapplied: 483 active / 0 archived.
 - Sheet read-back verified at `Flinders 2027!A745:L745` and `Field Configuration AU53!I17:J17`; entry tab unchanged.
+
+### 22 Dec 2026, 09:01 AEDT · FC-47 — 119370H current-copy fee admission
+
+- Coverage before: 483 active; links gap 123; fees 183; intakes 329; deadline 482; description 263; delivery 85; campus 1.
+- `119370H` (Master of Media and Communication) had a current D74 fee candidate on signed evidence `054cf77e-65a3-4ee1-9c45-fa4d1e49ca49`: 2027 international annual fee AUD 41,800, with exact CRICOS identity and all D74 checks true.
+- `security.course_page_check_v1` passed `printed_own_code`; the guarded copy bind selected the current same-address evidence and recorded event `446082`. Reader job `691700b1-5297-456a-8302-f2daa259c32e` is on current build `c769bd8e2940`.
+- `security.reader_job_admit_fees_governed_v2` was scoped to the one course and returned claimed 1 / admitted 1 / held 0. Canonical fee id: `004abb1e-d3a3-4bf7-b392-12fec1832967`.
+- Coverage after: fee gap 182; admitted fees 301; fee class 2 count 0. All other field gaps are unchanged.
+- Website v3 and Zoho v3 both show 2027 AUD 41,800, annual, `provider_current`, published.
+- No capture, AI or credits.
+- Remaining: COORD's exact 28-course archive action is still unapplied; `114041K` remains locked/held; the 137 description and 37 delivery proofs remain prepared but their governed writers are not LIVE.
+- Sheet read-back verified at `Flinders 2027!A747:L747` and `Field Configuration AU53!I17:J17`; entry tab unchanged.
