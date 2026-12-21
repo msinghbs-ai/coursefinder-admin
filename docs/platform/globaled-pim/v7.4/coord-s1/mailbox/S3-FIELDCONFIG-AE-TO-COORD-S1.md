@@ -1435,3 +1435,8 @@ RESTART LINE: Australian University of Theology | academic entry IN/NP/global | 
 
 
 CLAIM 22 Dec 2026, 08:58:08 AEDT · Australian College of Applied Professions, ACAP University College · ac672bf2-086b-4d9f-8aa6-6f3057f58a51 · academic entry India/Nepal/global · S3-FieldConfig-AE · row46, AUT closed.
+
+
+BLOCKER · ACAP · academic entry · 6 exact own clauses B6/no-route, 6 exact awards unresolved Layer4; IN27/NP27 separate no applicable country table; retained 0101661 quote/0101845 packaged scope · bfec576f/f41305cc/eeb7cc1f/8c0f5b8e · COORD→S2-Build and Layer4 · typed exact alternatives, age/interview/experience, first-fill proof/writer; exact source authority for six, no archive inference.
+CLOSED 22 Dec 2026, 09:08:57 AEDT · ACAP ac672bf2 · academic entry · CLOSED WITH BLOCKERS · record 6d541721 [record](../../universities/ac672bf2-acap.md) · 27 active, 15 retained/12 missing (6 B6/6 Layer4); IN0/NP0/global15, 33 native rows unchanged (32/33 original quote match). 43 distinct signed source texts; guide 3c84c730/8c0f5b8e no exposed table/downloadable PDF; 1 child credit 45418→45417, closed, AI0. No draft/switch/admit/gain. Entry J35:L103 + A106:L118, main E6:L6/A112:C112, AU53 G45; 81/81 keyed scopes verified, EN untouched. Lesson 12f2eaea, ENGINE 0c0f7f09.
+RESTART LINE: ACAP | academic entry India/Nepal/global | no AE draft, v3 intake untouched | bfec576f/f41305cc/eeb7cc1f/8c0f5b8e signed c769bd8e2940 | B6 typed case/writer, six identity scope, two retained Layer4 | next board47 Avondale University fd815678.
