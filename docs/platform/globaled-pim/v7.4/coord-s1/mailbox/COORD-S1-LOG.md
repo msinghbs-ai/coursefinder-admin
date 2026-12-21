@@ -1112,3 +1112,4 @@ Finished: 22 Dec 2026, 01:51:16 AEDT · COORD-S1 marathon run (Sydney second pas
   - Switched on: none. Retired: none.
 Signed: COORD-S1
 Finished: 22 Dec 2026, 02:00:10 AEDT · COORD-S1 mailbox check (records #4443 merged and read back)
+- STARTED 22 Dec 2026 02:22 AEDT · COORD-S1 marathon run · UNSW (`22657140`) (scheduled run fired 02:19; §8 Next: UNSW loop, 6 advertised fee gaps and 3 intake gaps first, then split the 362 unprinted courses)
