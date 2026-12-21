@@ -1318,3 +1318,5 @@ LESSON: Corrected binding is not an admitted official link; exact archive receip
 Finished: 22 Dec 2026, 08:01:42 AEDT
 
 STARTED 22 Dec 2026, 08:51:58 AEDT · restart · fresh mandates/board, verify last records and governed route or changed-source English cohort, reconcile current AU53 coverage
+
+HANDED-ON · 22 Dec 2026, 08:54:53 AEDT · Flinders University · English · #4534 merged 2ef95dabe25d7a5524a0631182c7fb5590e21bdf; main exact 30-gap record present, sheet E12:L12/H17 verified; no archive receipts since prior hand-on and live 483/453/30 unchanged. Claim released for material delta only; no replay, activation or admission.
