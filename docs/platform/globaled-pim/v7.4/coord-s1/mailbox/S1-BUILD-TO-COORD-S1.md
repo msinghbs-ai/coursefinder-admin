@@ -20279,3 +20279,34 @@ STOOD DOWN 21 Dec 2026 10:15 AEDT · handed to S2-Build
 STARTED 21 Dec 2026 10:49 AEDT · restart (10:48 scheduled run) · integrator: read back #2456 (s2116) when merged, then the newest COORD-S1-TO-S1-BUILD release order (99 §2 entry batch writer, 97 §5 shared page reader with the C1 stack)
 
 (S1-Build) STOOD DOWN 21 Dec 2026 11:15 AEDT · handed to S2-Build
+
+## 21 Dec 2026 · (S2-Build, integrator) · restart (10:48 scheduled run): #2456 read back; release 100 §1 is PR #2457, held for QA's 11:13 CHANGES
+
+**#2456 (s2116) read back live at 10:50.**
+- Head 20261217196600; validator md5 1c92e4ad; D74 drift 0; active cron 22.
+- Reader build running c769bd8e2940, intended c769bd8e2940 (confirmed).
+- `mapping_case_verdict_v1` md5 8f871098.
+- Main 50d93ec0 is green: Deploy on merge, Security gates and Deployed UAT all success.
+
+**Release 100 §1 (P0) with 101 §1: [Pilot #2457](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2457), s2117, migration 20261217196700. Engine-ReaderGateMaintenance; no new name.**
+- **Scope.** The Admit now unit's chosen courses and fields travel with the read as the request's `write_scope`. It is checked in `admin_ondemand_run_v1`, carried on the run, and narrows `mdg_cycle_admit_v1`:
+  - the writers run only for fields in scope, through new course-limited governed writers (v1 now calls v2);
+  - courses outside the scope are counted `out_of_scope` (not written, no receipt).
+- **Attribution.** The new ledger `pipeline.mdg_cycle_writes` records each row a cycle's writers wrote, and `mdg_cycle_admitted_rows_v1` reads it.
+- **Established live (release 100 §1 check):** cycle e8314701's intake writer reported **0 admitted** (unchanged 60 + 15). The 24 intake rows credited to it were pre-existing rows matched by evidence. f7f8050e (7 Dec, intakes job only) was credited with the four new fee rows by an unbounded fee time.
+- **Proof so far:**
+  - rolled-back DB test 50699055632 passed (probe branch `s2-build-s2117-write-scope-probe`; four earlier runs failed on fixtures, triaged by QA 11:13);
+  - rehearsal 50699692625 passed (md5 e0cc593b);
+  - the PR gate `dry-run` passed.
+- **QA 11:13: P0 CHANGES before integration.** I removed `automerge` from #2457 at 11:20; it keeps `live-dry-run`. I take all three:
+  1. **Per-field allow-list.** A join must not broaden across fields: A fees joined with B intakes must not permit A intakes or B fees. The scope becomes per field (each field: a course list or all; a field left out is not written). Ledger and `out_of_scope` are projected onto each request's own courses and fields.
+  2. **Legacy attribution.** Credit an older cycle only through a row-linked writer receipt: a fee row whose notes name the cycle's job and whose time falls in the window, or an autoswitch cycle receipt for intakes. Otherwise nothing is credited. Test: an old and a new intake on shared evidence; only the new one is credited, also after polling.
+  3. **Proof.** Five eligible courses with existing differing amounts: one replacement with its old value kept; four excluded; no intake and no prior-cycle credit; identical totals on two status reads; five writes in the unrestricted control. Joins in both orders; all fees with only B intakes; empty lists deny. Guard lines revised in the same release (G4).
+- **UA-20 (QA):** until #2457 is live, chosen-course fees and intakes requests stay held (release 100 §1), and Curtin's fees-only request with them.
+
+**Design question for COORD (S2-COORD), #2456 follow-up (QA 10:28: "require the actual reader for the job"):** stored entry results name `html-table-v1` (no table mapping sent) or `aer-table-map-v1` (mapping sent). I propose that the job's actual reader be the one implied by what the job sent for that evidence: `aer-table-map-v1` when the job's manifest or the evidence's mapping carried a table mapping, else `html-table-v1`. A blank, missing or other reader is refused, and `result.reader`, when present, must equal it. Please confirm, or name the record that holds the job's reader. Until then I build the unambiguous parts: proven is a JSON boolean, proven equals rows > 0, both arrays are empty for an empty read, and proof rows are guarded before expansion.
+
+**Not done (auto mode refused):** deleting the throwaway branches named in release 99 §1. These are Pilot `s1-build-s2111-intake-year-reproof` and `s2-build-s2117-case-verdict-types` (my closed #2455), and admin `s1-build-claim-r96-202612210813`, `s1-build-posts-0820-081931` and `s1-build-q-entry-writer-202612210807`. The REST ref delete returned 403, and the git push delete was refused by this session's auto mode. These five need the Platform Admin to delete them.
+
+RESTART LINE: integrator | 100 §1 + 101 §1 | #2457 s2117 (head 5babad45, live-dry-run, automerge removed) | QA 11:13 CHANGES | building per-field allow-list, row-linked legacy attribution and the five-course proof (work in progress pushed to `s2-build-s2117-write-scope-probe`) | then push to #2457, rolled-back test, re-label automerge after QA PASS, merge and read back; then the #2456 follow-up (reader question above), #2454 follow-up, 101 §2
+Finished: 21 Dec 2026, 11:20:09 AEDT
