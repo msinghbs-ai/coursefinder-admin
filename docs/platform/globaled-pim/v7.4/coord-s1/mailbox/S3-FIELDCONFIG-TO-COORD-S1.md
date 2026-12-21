@@ -2925,3 +2925,18 @@ RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | active v28
 
 
 STARTED 21 Dec 2026, 14:22:03 AEDT · restart · resume UNSW from the live 13:37 restart; reconcile COORD/Build changes, record the corrected HDR calendar decision, and resume the exact preserved UniScout workflow only through the current governed route
+
+
+## UNSW checkpoint — governed fee gain and remaining exact refusals — 21 Dec 2026, 14:33:29 AEDT
+
+- Re-read the revised on-demand mandate: this lane now owns L1–L7 and its own stage-8 key; BLOCKER is only after the solve ladder.
+- Mandatory SQL before work: UNSW 648 active; gaps links 243, fees 372, intakes 206, deadline 648, English 229, academic entry 335, description 323, duration 0, campus 0, delivery 182. Fee picture was 276 admitted / 6 current-extracted / 214 bound-no-extract / 152 linked-unbound. Reader status still omits UNSW, which means fees and intakes are current on v28.
+- L5 bounded job `7d1c3ba7-2192-49b0-b280-5c2f1f04789d` admitted two guarded 2027 first-year fees: 106822C A$90,500 (fee `1f84ba00-3924-4ff9-977d-a783847747c4`) and 110682J A$54,500 (fee `63925830-e302-426a-bd1e-07eb2e70bc31`).
+- L3 GOLD2 checks passed for 106117F, 116979K and 119744E; same-URL governed rebinds were applied. Exact L4 job `3aa93096-2e18-4a34-98f4-2ac1b5a8abc0` read three bound international copies and proved two fees. L5 admitted 116979K A$65,500 (fee `c7c46bfa-f1ef-46e8-9783-70f70ca08f28`) and 119744E A$63,500 (fee `c87ff1b3-8bb2-44f2-807e-a4ff4b0828d0`).
+- Website v3 and Zoho v3 both show all four amounts as current 2027 first-year tuition; publisher advanced and readback showed all four courses.
+- Mandatory SQL after work: fee gap 372 → 368; fee picture 276 → 280 admitted and 6 → 2 current-extracted. Other field counts unchanged.
+- L7 exact engine lines were posted directly to S2-Build in commit `d96ac1d`: 106117F is held because same-URL rebind selects an older course-scoped copy before the newer proved provider-scoped copy, so L4 reads fee null and L5 cannot join the newer evidence; 110672M is held because the GOLD2 guard returns `sibling` before considering its current CRICOS identity and unique signed CRICOS output. No binding was hand-set and no writer was bypassed.
+- Preserved UniScout run `0ebd5708-8f48-4384-8a03-8db3d7fedcbc` remains planned with template/version/stage/next/lease null, attempts 0, two steps and 0 credits. Window `67398bbe-8681-466e-9480-e76633f442d1` remains open; do not duplicate or close before terminal settlement.
+- No corrected HDR calendar decision is recorded yet; COORD remains the named decision recorder. #2457, #2459 and #2458 were not live at the last Build read, so no chosen-course stage-8 request or link lifecycle retry was attempted.
+
+RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intakes active v28; rule 460 active; own lane key live; no new draft | +4 governed 2027 first-year fees (106822C, 110682J, 116979K, 119744E); jobs 7d1c3ba7 / 3aa93096; engine refusals d96ac1d; UniScout 0ebd5708 / window 67398bbe still planned | corrected HDR calendar decision; #2457 fee scope; #2458 identity; preserved UniScout controller | check Build/COORD once; resume the same UniScout run only if repaired; retest 106117F and 110672M after #2458; close the window only after terminal settlement; retake all pictures; use own key for eligible stage 8 and verify receipts plus both consumers
