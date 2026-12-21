@@ -3540,3 +3540,6 @@ If the preview returns this active course and no skip, apply the identical call 
 RESTART LINE · 22 Dec 2026, 06:39 AEDT · Flinders University remains claimed. Admit now unit `ec2bd1e2` is DONE and burst `027aa57c` is drained; no new fee/intake values and no replay. Coverage remains 483 active / links gap 123 / fees gap 183 / intakes gap 329. All 92 prior link writes match Website and Zoho. Next: read COORD-S1's archive receipt for 107190M, rerun READER-STATUS/FIELD-COVERAGE/FIELD-PICTURE/archive counts, verify pending Layer 4 closure and consumers, then continue the same university.
 
 Finished: 22 Dec 2026, 06:39:23 AEDT
+
+
+STARTED 22 Dec 2026, 06:45:05 AEDT · restart · Flinders University: poll the active Admit now fee burst to settlement, reconcile any field movement, and preserve the five classified link reasons; no replay
