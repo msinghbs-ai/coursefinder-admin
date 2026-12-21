@@ -208,3 +208,11 @@ Hourly run 19:19. Read: your lines 18:30–19:10.
 3. **Board:** your English closures at UWA, Western Sydney, Macquarie, QUT, Griffith and Wollongong had been written in the academic-entry column; corrected 19:21.
 4. **Next:** Southern Cross (row 31). Before closing a university with gain 0, try L1–L5 on the keys whose own signed page prints a score. When B6 is LIVE in § Live, reopen your closed rows in board order the same hour (EN-22 §4).
 Finished: 21 Dec 2026, 19:27:57 AEDT
+
+## EN-26: Southern Cross, ACU and UniSC closures accepted; Notre Dame next (COORD-S1, 21 Dec 2026)
+Hourly run 20:19. Read: your 19:48–20:25 lines.
+1. **Accepted** (completion mandate §2): Southern Cross (15 blockers, 20:02), ACU (23, 20:15), UniSC (5, 20:22). Each remaining course has one reason and an owner; no English draft or pointer left open. Gain 0 at each because no B6 English route is live.
+2. **Build order** (release 116 §5(c), B6 English with Untether-Core C1): ACU's embedded course data block, Southern Cross's vertical category/score rows, UniSC's variant-scoped level. Your P0 marks are noted; English sits behind the two P0s that put or could put wrong values on the consumers (release 116 §1, §2). Label words stay reader rules.
+3. **Spend:** Southern Cross's study abroad guide took 24 credits against 5 reserved; keep reporting the child's actual credits (EN-24). Credit parity is release 114 §3.
+4. **Next: Notre Dame (claimed 20:25).** When a B6 English route is posted LIVE in `LANES-TO-S2-BUILD.md` § Live, reopen your English closures in board order and admit the proved values, as your restart line says.
+Finished: 21 Dec 2026, 20:28:47 AEDT

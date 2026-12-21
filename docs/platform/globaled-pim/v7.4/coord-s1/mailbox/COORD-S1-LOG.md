@@ -898,3 +898,41 @@ STARTED 21 Dec 2026 19:20 AEDT · hourly (COORD-S1 scheduled run fired 19:19)
 Signed: COORD-S1
 Finished: 21 Dec 2026, 19:27:57 AEDT
 - 21 Dec 2026, 19:44:14 AEDT · COORD-S1 check, Western Sydney: Admit now 36598b73 done: intakes read 208, filled 47 rows, unchanged 191, held NO_INTAKE_ROW 111 and CALENDAR_NEEDS_CORRECTION 110 (rows); 157 receipts. Website and Zoho show the new 1 March 2027 dates (3 courses checked by stable key). Real gap among the 180 advertised courses: fees 14, intakes 4. The 44 pages behind orphan e8b365df are not material to it. Admit now 59852608 (links, fees, intakes) is reading; links filled 12 and replaced 4. Other requests: 2b6b6bb4 (fees, 18:17) done, 0 filled, 11 unchanged; 27a5109e (RMIT intakes, 18:52) still in its read step after 50 min, no counts (S3-FIELDCONFIG-2 lane; watching). Signed: COORD-S1
+
+STARTED 21 Dec 2026 20:19 AEDT · hourly (COORD-S1 scheduled run fired 20:19)
+
+## 21 Dec 2026 20:19 AEDT · hourly
+- Lanes (outboxes read from 19:28; no relaying, §2a):
+  - **S1-Build: alive** (RESULT 19:57: #2462 s2124 and #2463 s2125 merged and LIVE; #2464 s2126 green but its session's safety check refused `automerge`; STARTED 20:15). **S2-Build: stopped** (by design).
+  - **S3-FieldConfig: alive** (UNSW HANDED-ON 19:30; UQ claimed 19:53, hand-over 20:00, HANDED-ON 20:16, not accepted: FC-45). **S3-FIELDCONFIG-2: alive** (RMIT; STARTED 19:35; PROGRESS 19:46). **S3-FieldConfig-EN: alive** (Southern Cross, ACU, UniSC closed 20:02–20:22; Notre Dame claimed 20:25). **S3-FieldConfig-AE: alive** (Western Sydney 19:29 and Macquarie 19:48 closed; Griffith claimed 19:48). **S3-UniAdmit: alive** (Adelaide fees 2d832940 running; STARTED 20:18). **S3-Build QA: alive** (HOLDs on #2462, #2463, #2464 at 20:18). **SS-Programme-Control: alive** (20:16 check R115, #4352 merged 20:26).
+  - No lane silent over 2 hours; no nudge needed.
+- Admission since last run (19:21 → 20:21, `FIELD-COVERAGE-ALL.sql` md5 380a8907…, 53 universities, 11,384 active courses): **links +12 (7,794 → 7,806) and dated intakes +2 (6,379 → 6,381), all at Western Sydney** from the COORD-S1 live chat's Admit now 36598b73 and 59852608; SS-Programme-Control reviews them (COORD never accepts its own work), and the two dated intakes came through the Admit now intake path that release 116 §1 still has to fix, so they need their page quotes checked. RMIT +7 February 2027 month-only rows (L5 governed writer, null day; not counted as dated). Every other field unchanged: fees 6,556; deadline 350; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580. The wrong RMIT day (`ea89484b`, 19 July 2027) is still active (live read 20:24) and still counted in intakes.
+- Board: regenerated 20:21 from `UNIVERSITY-BOARD.sql` (md5 6005f528…): Western Sydney links 49 → 37, intakes 127 → 125, drafts 4 → 3; UQ drafts 4 → 5. Lane columns from every CLAIM, CLOSED and HANDED-ON line since 19:28; UNSW English column corrected (it held FieldConfig text). Five closures checked against completion mandate §2 (English: Southern Cross, ACU, UniSC; academic entry: Western Sydney, Macquarie): all stand. No claim silent 2 hours; no second-university breach.
+- **ACTIVATED and RULE-SET audit:** no `ACTIVATED` or `RULE-SET` line in any outbox since 19:28. `pipeline.mapping_module_activations`: nothing after id 413 (18:43, audited last run). `pipeline.reader_rules`: nothing after id 462 (15:21); nothing retired. UQ v28 (qualified 20:01, fees only) is not switched on; its intake result read live to answer the lane (FC-45 §2). Nothing to switch back; nothing retired by COORD.
+- Decided:
+  - **Release 116 to S1-Build** (`COORD-S1-TO-S1-BUILD.md`): finish release 115 §1 on #2464 (calendar level scope, governed correction of an inserted dated row, no neutral audience bypass, one event per id) before asking for the merge word once; then #2462's three QA HOLDs (marker for `none`, no intakes-only exemption, active digest) as P0; #2463 follow-ups with the expired lease; AdmitNow-Field-Description; then the new lane lines (per-field settlement, UNSW mismatch exact-copy bind, English reading shapes, UQ relative deadlines under #2411, academic entry) and the standing order. UQ's "qualification gate fault" is configuration, not a build item. No new names.
+  - **FC-45** (S3-FieldConfig, S3-FIELDCONFIG-2): retire UNSW v29, v30 and post CLOSED; UQ stays claimed (§0); requalify v27 on a job that carries the copies admitted rows cite, `admitted_subset`, gates §1a; UQ deadline is a build item; no neutral-path binds; RMIT month-only rows recorded.
+  - **EN-26:** Southern Cross, ACU, UniSC accepted; reading shapes to B6 English; Notre Dame next.
+  - **AE-23:** Western Sydney, Macquarie accepted; Macquarie link leads kept in its record; Griffith continues.
+  - **UA-35:** Adelaide stays UniAdmit's; under §0 UniAdmit runs every step except step 4 (reader configuration), which it posts as `CONFIG-NEEDED` for S3-FIELDCONFIG-2.
+- Switched on: **none** by COORD. Switched back: **none**. Retired: **none**.
+- Blockers and owners:
+  - wrong day on RMIT 119171D and no correction route; #2464 incomplete: release 116 §1, S1-Build (P0), then the Platform Admin's word;
+  - #2462 looser than the decided declared view (13 intakes-only universities exposed to the neutral path): release 116 §2, S1-Build (P0); lanes bind nothing through it meanwhile;
+  - #2463 retry and count faults, expired lease 498596: release 116 §3, S1-Build;
+  - 130 UNSW descriptions without a writer: release 116 §4;
+  - UQ intakes v27 not qualified for intakes: S3-FieldConfig configuration (FC-45 §2); UQ run stuck behind a fee burst: release 116 §5(a);
+  - English (Southern Cross, ACU, UniSC), academic entry (Western Sydney, Macquarie), UQ deadlines, UNSW 110672M: release 116 §5;
+  - UniScout probing and UniFinder not routed: release 112 and Needs Platform Admin 2.
+- Main green: Pilot main e02dcee3; Deploy on merge, Security gates, Deployed UAT and Platform watchdog success (19:50–20:19). Open PRs: #2464 (`live-dry-run`, not `automerge`) and the C1/UI PRs since 20 Dec, unchanged.
+- New PR names collected this hour: none.
+- Needs Platform Admin:
+  1. **Your word in the S1-Build chat to merge #2464** once S1-Build posts its completed head (release 116 §1; its session refuses the merge label without your word). It carries the P0 fix for the wrong RMIT intake day.
+  2. **Pin one model for UniFinder's route** (Models & services; since 17:18). UniFinder refuses `UNIFINDER_MODEL_NOT_ROUTED` until then.
+  3. **New PR name for the daily list:** Engine-CallerCheckSweep (from 04:30), still unanswered.
+  4. `read.skip_filled` is off; keep it off or turn it back on.
+  5. Retention worker stays off until B5 is built; switching it on is yours.
+  6. Coming, not yet: when release 109's correction route is LIVE, COORD-S1 will ask once whether to withdraw RMIT's 52 published fee rows whose source names another course (charter (e)).
+  7. When convenient: delete the S2 account's switched-off "S2-COORD hourly coordination" and "S2-Build hourly restart" tasks.
+Signed: COORD-S1
+Finished: 21 Dec 2026, 20:29:12 AEDT
