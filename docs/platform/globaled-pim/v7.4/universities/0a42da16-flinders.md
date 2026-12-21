@@ -515,3 +515,25 @@ CLOSED 21/12/2026, 12:50:25 AEDT · Flinders · one newly qualified link executi
 - No on-demand run, replay, capture, AI, credit, archive or catalogue write was made.
 - Google Sheet read-back verified at `Flinders 2027!A746:L746` and `Field Configuration AU53!I17:J17`; copied formatting and exact values are present. `Flinders entry 2027` was read and remains unchanged.
 - No new lesson: the existing 07:52 redirect-source lesson covers this unchanged state.
+## FC-47 — intake class-2 identity split — 22 Dec 2026, 09:38:47 AEDT
+
+- Fresh mandatory execution: READER-STATUS.sql omits Flinders. FIELD-COVERAGE-ALL.sql reports 483 active; gaps official links 123, fees 182, intakes 329, deadline 482, English 30, academic entry 292, description 263, delivery mode 85 and campus 1. FIELD-PICTURE.sql reports links 360 admitted / 5 class 2 / 67 class 4 / 51 class 5; fees 301 / 0 / 134 / 48; intakes 154 / 53 / 225 / 51.
+- Fee 119370H remains verified at AUD 41,800 annual for 2027 from current signed evidence 054cf77e via governed job 691700b1; both Website v3 and Zoho v3 are published. No fee write was made in this cycle.
+- Every one of the 53 intake class-2 courses has a current extracted dated 2027 candidate and no active dated 2027 intake row. Both security.admit_now_intakes_v1 and security.reader_job_admit_intakes_v1 require upper(output.cricos) = upper(course_code), so all 53 are currently inexpressible by configuration when the reader chooses a sibling/variant as primary.
+- Nine are otherwise clean exact multi-code cases on current signed job 75bf2560-1b39-422a-bea8-a26320af4e02: target code is in signed cricos_codes, security.course_page_check_v1 returns PASS identity_proof, and there is no closure hold, manual lock or reread due:
+  - 020926K — evidence 66318e70; primary 094009B; codes 094009B, 073816M, 020926K, 0100951.
+  - 038636F — evidence e6bbb071; primary 038638D; codes 038638D, 038636F.
+  - 051989E — evidence 65bfb9fc; primary 107771A; codes 107771A, 107770B, 051989E.
+  - 060015G — evidence cc94bdc8; primary 053051F; codes 053051F, 060015G.
+  - 103246K — evidence 9b84dc51; primary 103247J; codes 103247J, 103246K.
+  - 105119A — evidence ad69d423; primary 105120H; codes 105120H, 105119A.
+  - 105121G — evidence 95435d0d; primary 105122F; codes 105122F, 105121G.
+  - 106256F — evidence 3cb0f509; primary 039996G; codes 039996G, 106256F.
+  - 111472M — evidence 26199bc0; primary 111468G; codes 111468G, 111472M.
+- The other 44 remain correctly refused and were not weakened: 20 target-present shared_page, 16 target-absent unproven, 7 target-absent historical identity passes and 1 target-absent shared_page.
+- Posted one precise ENGINE line for the existing AdmitNow-Field-Intakes route: permit target identity only when the current signed code array contains it and the current page guard passes; preserve all shared/unproven refusals. No writer call, replay or intake write was made. Intake gain is 0 pending that governed parity.
+- The exact 28 lifecycle candidates remain active with 0 pipeline.course_archives receipts; security.course_archive_counts_v1 remains 483 active / 0 archived. 114041K remains active/unpublished with source-proof route=locked, state=held.
+- LIVE register through #2490 contains no governed Flinders description, delivery-mode or campus writer. Prepared cohorts remain 137 directly readable missing descriptions and 37 directly proved missing delivery modes.
+- Google Sheet readback verified at Flinders 2027!A748:L748 and Field Configuration AU53!I17:J17; all 12 cell formats match row 747. Flinders entry 2027 remains unchanged.
+
+
