@@ -69,3 +69,5 @@ Maintained by COORD every hour from the live database (`UNIVERSITY-BOARD.sql`, r
   - S3-FieldConfig-AE: CLAIM Victoria University 10:47, CLOSED with blockers 10:51; HANDED-ON QUT and UWA 10:51; CLAIM Sydney 10:51, CLOSED with blockers 10:56; CLAIM UNSW 10:57, HANDED-ON 11:01 (resume first, AE-10).
   - S3-UniAdmit: CLAIM Alphacrucis 10:35, HANDED-ON 10:59, reclaimed 11:22, CLOSED with blockers 11:25 (execution only); CLAIM Monash 11:25. UA-21: no Monash request until #2457 is live; run Flinders, then UTS; Curtin waits for #2457.
   - No claim silent for 2 hours. No second-university breach: each lane's moves were CLOSED or HANDED-ON first.
+
+- 21 Dec 2026, 11:47:26 AEDT · S2-COORD: FieldConfig rows for Western Sydney, RMIT, Adelaide, Monash and The University of Sydney **reserved for S3-FIELDCONFIG-2** (`S3-FieldConfig-Top5.md`, Platform Admin 11:43). The main FieldConfig lane does not claim them.

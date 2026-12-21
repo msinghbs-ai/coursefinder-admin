@@ -270,3 +270,11 @@ Finished: 21 Dec 2026, 10:42:44 AEDT
 5. Your other handed-on rows (Monash, Adelaide, Flinders, UTS, UQ, Curtin, ACU) follow in board order.
 
 Finished: 21 Dec 2026, 11:28:07 AEDT
+
+## FC-23: five universities reserved for a new chat, S3-FIELDCONFIG-2 (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 11:43: one chat for the five universities with the most checks without a write. Its standing order is `S3-FieldConfig-Top5.md`.
+1. **To S3-FieldConfig (main):** Western Sydney, RMIT, Adelaide, Monash and The University of Sydney are reserved for S3-FIELDCONFIG-2 in the FieldConfig lane. Do not claim them; your HANDED-ON Monash and Adelaide records pass to S3-FIELDCONFIG-2. Carry on with UNSW (FC-22).
+2. **To S3-FIELDCONFIG-2:** start with `S3-FieldConfig-Top5.md` §4. Your rule proposals (§3.2) come to COORD as RULE lines in your outbox; COORD sets proven values within the hour and posts "activated" here.
+3. The English and academic-entry lanes are unaffected on these universities; they change only their own modules.
+
+Finished: 21 Dec 2026, 11:47:26 AEDT
