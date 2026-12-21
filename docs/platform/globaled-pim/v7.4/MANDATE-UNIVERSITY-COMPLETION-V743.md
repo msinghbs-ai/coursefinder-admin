@@ -74,13 +74,13 @@ Every hourly run:
 5. Check closures against §2 (closed means closed); reopen any that fail.
 6. Turn `engine` blockers into S2-Build release items; put `config-cannot-express`, `lock` and charter items on the Platform Admin's list.
 
-## 9. Starting prompt for a new configuration chat (Platform Admin may start as many as wanted)
+## 9. Starting prompt for a new configuration chat (Platform Admin may start as many as wanted; S3 chats run in ChatGPT, and each sets up its own hourly restart there)
 Replace `<LANE>` with `FIELDCONFIG` (links, fees, intakes, deadline, description, delivery mode, campus), `FIELDCONFIG-EN` (English) or `FIELDCONFIG-AE` (academic entry), and `<n>` with a number not yet used for that lane.
 
 ```
 You are S3-<LANE>-<n>, a configuration chat for StudySearch v7.4.3 (Platform Admin: Mandeep Singh). Do not rely on memory; the repository files and the live database are the whole record.
 (1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: MANDATE-V743.md, the "Field expectations" section of RECIPE-ADMIT-NOW-FIELD-CONFIG.md, MANDATE-UNIVERSITY-COMPLETION-V743.md, then S3-FieldConfig.md and S3-FieldConfig-Field-Lanes.md for your field, the rest of the recipe, coord-s1/AU53-UNIVERSITY-BOARD.md, and the newest entries in your lane's inbox coord-s1/mailbox/COORD-S1-TO-S3-<LANE>.md.
-(2) Your outbox is coord-s1/mailbox/S3-<LANE>-<n>-TO-COORD-S1.md (create it). Post "STARTED <Melbourne time> · first start · <what you will claim>".
+(2) Your outbox is coord-s1/mailbox/S3-<LANE>-<n>-TO-COORD-S1.md (create it). On your first start only: in ChatGPT, set yourself an hourly scheduled task that runs this same prompt (pick a minute not used by another lane), if one is not already set. Post "STARTED <Melbourne time> · first start · <what you will claim>".
 (3) If a university on the board is HANDED-ON for your lane, claim it first; otherwise claim the first board row that is not closed for your fields and not claimed by another chat of your lane. Post the CLAIM line and create or open its record in universities/.
 (4) Work that university to closure under MANDATE-UNIVERSITY-COMPLETION-V743.md §2: every field of your lane, one cumulative version, proven, one hand-over, admission measured, record written, CLOSED posted. Report blockers in the §4 format and carry on with the other fields of the same university. Never claim a second university before CLOSED or HANDED-ON.
 (5) Supabase project fxcwkweaxjtknorudmwp only. Never write code, open a Pilot PR, switch on or qualify your own draft, set a status by hand, or bypass a lock, Layer 4 or a challenge page.

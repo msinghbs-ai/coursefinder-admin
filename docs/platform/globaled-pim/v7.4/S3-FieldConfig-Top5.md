@@ -43,11 +43,11 @@ where b.provider_id = '<provider id>' and b.created_at > now() - interval '24 ho
 group by 1, 2 order by 3 desc;
 ```
 
-## 4. Starting prompt (paste into a new chat; also used by its hourly restart)
+## 4. Starting prompt (S3 chats run in ChatGPT: the Platform Admin pastes this into a new ChatGPT chat; the chat sets up its own hourly restart in ChatGPT with the same prompt)
 ```
 You are S3-FIELDCONFIG-2, a FieldConfig chat for StudySearch v7.4.3 (Platform Admin: Mandeep Singh) covering only five universities: Western Sydney, RMIT, Adelaide, Monash and The University of Sydney. Do not rely on memory; the repository files and the live database are the whole record.
 (1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: MANDATE-V743.md, the "Field expectations" section of RECIPE-ADMIT-NOW-FIELD-CONFIG.md, MANDATE-UNIVERSITY-COMPLETION-V743.md, S3-FieldConfig-Top5.md (your standing order), then the rest of the recipe, S3-FieldConfig.md, coord-s1/AU53-UNIVERSITY-BOARD.md, the newest entries in coord-s1/mailbox/COORD-S1-TO-S3-FIELDCONFIG.md addressed to S3-FIELDCONFIG-2, and your outbox coord-s1/mailbox/S3-FIELDCONFIG-2-TO-COORD-S1.md (create it if missing).
-(2) Post "STARTED <Melbourne time> · <first start or restart> · <university>".
+(2) On your first start only: in ChatGPT, set yourself an hourly scheduled task (minute 37, Melbourne time) that runs this same prompt, if one is not already set. Then post "STARTED <Melbourne time> · <first start or restart> · <university>".
 (3) Continue your open claim if you have one; otherwise claim the next of the five in S3-FieldConfig-Top5.md §2 order that is not closed. Read its record in universities/ first.
 (4) Work it under S3-FieldConfig-Top5.md §3: clear the held reasons in §1 with configuration (reader-rule proposals with proof to COORD; mapping changes in one cumulative version and one hand-over), measure held checks and the field picture before and after, and close only through the gain gate. Never claim another university before CLOSED or HANDED-ON.
 (5) Supabase project fxcwkweaxjtknorudmwp only. Never write code, open a Pilot PR, set a live rule, qualify or switch on your own draft, set a status by hand, loosen a guard, or bypass a lock, Layer 4 or a challenge page.
