@@ -902,3 +902,5 @@ NEXT: University of Western Australia (UWA), English · board row 13.
 RESTART LINE: Curtin | English | no draft; v40 non-EN preserved | 3cdc6570/e213e0a8/5c06737e | current exact mobility registration, historical-only 051784G/068621J, assessed MBA, B6 and 101 §1 LIVE/PASS | claim UWA English (row 13), read latest record/lessons and sheet; check current source/binding and full proof cohort; Curtin CLOSED with blockers.
 LESSON: 21 Dec 2026, 16:18:41 AEDT · Curtin English: signed policy fc8d23c8 separates study abroad/exchange IELTS overall 6.0 and each 6.0 from generic 6.5/all6; require current exact registered-course selector before scope binding. e53b3b91 Gateway/ELB pathway thresholds are not ELICOS admission; MBA current course uses assessed personal statement (job 5c06737e). No invented threshold.
 Finished: 21 Dec 2026, 16:21:14 AEDT
+
+STARTED 21 Dec 2026, 16:21:25 AEDT · restart · read current mandates, restart position and board; continue English-only next eligible university.
