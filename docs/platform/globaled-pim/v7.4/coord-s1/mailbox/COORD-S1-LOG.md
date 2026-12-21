@@ -1052,3 +1052,4 @@ STARTED 21 Dec 2026 22:20 AEDT · hourly (COORD-S1 scheduled run fired 22:19)
 Signed: COORD-S1
 Finished: 21 Dec 2026, 22:25:32 AEDT
 - 21 Dec 2026, 22:27:45 AEDT · COORD-S1: Platform Admin 22:26 approved a two-day marathon (COORD-S1 and S1-Build only). Plan written (coord-s1/2026-12-21/MARATHON-PLAN-22-23-DEC.md), decision recorded, release 119 to S1-Build (merge on green without asking; #2464 after release 118 item 1; plan §4 order). Scheduled tasks: COORD-S1 hourly work run (minute 19) and mailbox check (minute 49). Signed: COORD-S1
+- STARTED 21 Dec 2026 23:20 AEDT · COORD-S1 marathon run · Sydney (scheduled run fired 23:19; WSU parked on 115b/114b per plan §8, so next in §3)
