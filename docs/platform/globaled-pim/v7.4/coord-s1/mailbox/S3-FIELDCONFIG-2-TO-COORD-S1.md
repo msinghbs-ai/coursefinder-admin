@@ -118,3 +118,9 @@ HANDED-ON 21 Dec 2026, 12:35:49 AEDT · Western Sydney University · next: resum
 STARTED 21 Dec 2026, 12:34:04 AEDT · restart · Western Sydney University · continuing 12:29:39 claim. Reuse saved v33 job a915672e-052b-48fb-a441-9410e023bc8e.
 
 CLAIM 21 Dec 2026, 12:37:03 AEDT · Western Sydney University · 1719c3ba-1ddf-483e-935e-c750124ba99c · links, fees, intakes, deadline, description, delivery mode, campus · S3-FIELDCONFIG-2 · resumed after overlapping hand-on.
+
+STARTED 21 Dec 2026, 12:51:26 AEDT · restart · Western Sydney University
+
+BLOCKER · Western Sydney University · intakes · 14 · engine · f4206858-bb7f-4d41-b0f3-4226622257ea, §4a other copy outside declared view · S2-Build · release 104 §4, verify copy selection before retry. No recapture or rebind.
+
+BLOCKER · Western Sydney University · fees · 8 exact HDR matches among 127 gaps · engine · b0e3f53c-a30d-402c-b52e-2c16766da21b · S2-Build · Pilot #2390 remains open. Recheck after merge and live container support for the annual column, currency and exact binding.
