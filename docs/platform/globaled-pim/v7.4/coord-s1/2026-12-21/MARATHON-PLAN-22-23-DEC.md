@@ -28,11 +28,13 @@ No other chat takes work in these two days (Platform Admin 22:26: "overnight wor
 
 A university is **CLOSED** when every course it advertises today has link, 2027 fee and 2027 start date, or a recorded outcome, and the not-advertised courses are listed to archive (MANDATE-ONDEMAND §0). A university blocked only by an S1-Build release is **PARKED** with the release number; COORD-S1 moves to the next one and comes back the hour the release is LIVE.
 
-## 3a. Data first (Platform Admin 22 Dec 04:15: "No data gains")
-Overnight 21 Dec 22:30 to 22 Dec 04:15 wrote only 14 fees and 26 intake rows (9 courses) and 180 links: the runs went into relinking and gate fixes. From 22 Dec 2026, 04:17:51 AEDT:
-1. **Every work run starts with Admit now, not a deep dive.** First read the breadth request `f0ca9fc2` (Admit now for links, fees, intakes and deadline at all 46 universities with a switched-on fees or intakes reader, started 04:20) and record the filled counts per university in §8. When it settles, start the next breadth pass at once with the same call (`ondemand_api_v1('ondemand-v1-uniadmit','admit_now', universities = every university with a switched-on fees or intakes module and no running unit)`).
-2. **Then the work run fixes the biggest held reason across all universities** (the run's held counts), by configuration, and runs Admit now again for those universities. A university is not worked for more than one run in a row unless the last run gained values.
-3. **Every run reports values written** (fees, intake rows, links, deadlines) since the last run, from `pipeline.admit_now_units` counts and `pipeline.mdg_cycle_writes`. A run that writes nothing says why in one line and changes approach in the next run.
+## 3a. One university at a time, finished, then the next (Platform Admin 22 Dec 04:15 and 04:34)
+Overnight 21 Dec 22:30 to 22 Dec 04:15 wrote only 14 fees, 26 intake rows (9 courses) and 180 links: runs went into relinking and parking, not values. The Platform Admin, 04:34: "finish a uni then move on. Starting multi uni is where you get lost and achieve nothing." From 22 Dec 2026, 04:34:45 AEDT:
+1. **One university at a time, to finished.** No multi-university passes. (The one breadth Admit now started at 04:20, `f0ca9fc2`, is left to finish; its counts are recorded once; no further breadth passes are started.)
+2. **Inside the university, values first:** Admit now straight away on what the switched-on readers can already prove; then fix the held reason that blocks the most courses by configuration (reader rule, pattern, relink to the current page), then Admit now again. Relinking or archive lists are done only when they lead to values in the same run.
+3. **Finished** = every advertised course has link, 2027 fee and 2027 start date, or a recorded outcome; not-advertised courses are on the to-archive list (archived the hour release 123 is LIVE). A gap that only S1-Build can close is sent as a release and the university stays claimed: the run keeps working its other held reasons, and returns to the same university next run. Move on only when finished.
+4. **Every run reports values written** since the last run (fees, intake rows, links, deadlines, from `pipeline.admit_now_units` and `pipeline.mdg_cycle_writes`). A run that writes nothing says why and changes approach next run.
+5. **Order:** Western Sydney (finish on releases 115b and 123), then UNSW (claimed overnight), then the §3 order.
 
 ## 4. S1-Build queue (in this order; P0 items from COORD-S1 releases jump in at the top)
 
