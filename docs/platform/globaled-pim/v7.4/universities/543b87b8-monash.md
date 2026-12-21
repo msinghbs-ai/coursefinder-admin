@@ -113,3 +113,6 @@ BLOCKER · Monash University · english · 3 gaps · layer4 · 116957E/5e17167f�
 BLOCKER · Monash University · english · 2 gaps · source · 083826D/86d66b3f combined psychology research professional scope; 084708B/9ca57a34 no numeric or own CRICOS · COORD/source lane · exact course admission requirement, no professional registration/central blanket score
 
 Next: COORD QA PASS then set eight digest-bound cases; independently qualify and switch on; verify admission with UniAdmit. Handed-on pending gate, not delivery complete.
+
+### EN restart reconciliation
+21 Dec 2026, 11:50:09 AEDT · EN restart reconciliation: live v30 shared + non-English rules equal v29; 6043b983 six raw/typed pairs and two explicit-null negatives independently read back. All 14 current missing codes match the recorded 9 no URL + 3 identity/edition + 2 source dispositions. Overlapping completed run reused; no replay, no second draft. Still held on 101 §1 QA PASS. Request COORD blocked closure before RMIT. Sheet Monash 2027 J16 and Field Configuration AU53 H7 read back, both native WRAP; no visual renderer check. No production mutation, 523/537 English present, all 14 missing accounted for. EN-12 handed-on remains pending COORD blocked closure or gate release.
