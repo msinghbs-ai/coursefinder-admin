@@ -1203,3 +1203,5 @@ NEXT: University of Canberra, academic entry only (India, Nepal and global separ
 RESTART LINE: Bond University Limited (board row 26) CLOSED with blockers | academic_entry India/Nepal/global | no draft, intakes v14 preserved | 6bef80ca/1f471f57/bf14150d, d31a3c20/ba485250/aa5db875, 6aa1a10f/c2a3c779, a1a8e7d0/b7ad3c08 | B6 118 §6, lifecycle/offering review 19+2, exact source identity/companion | claim University of Canberra (board row 27) next; 182 active, 86 any-entry gaps; no unchanged Bond replay.
 LESSON: Confirm selected country, region and qualification together with matching result; country alone can retain a stale score, N/A is not zero, ranges and historical scores cannot be flattened; own code and module-specific admission proof required.
 Finished: 22 Dec 2026, 00:48:04 AEDT
+
+- STARTED 22 Dec 2026, 00:55:50 AEDT · restart · academic entry only: read fresh mandates and coordinator, reconcile live coverage and resume the exact next board university for India, Nepal and global separately.
