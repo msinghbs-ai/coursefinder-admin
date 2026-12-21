@@ -7,6 +7,7 @@ Active fees off · intakes cur·v26 · 3 draft or qualified versions outside cur
 | Lane | Chat | Claimed | State | Closed |
 |---|---|---|---|---|
 | FieldConfig | S3-FieldConfig | Before FC-20 | handed-on | — |
+| AE | S3-FieldConfig-AE | 21 Dec 2026 12:00:08 AEDT | closed with blockers (current policy signed; applicability/route blocked) | 21 Dec 2026 12:01:28 AEDT |
 
 ## Picture at claim and at close
 FIELD-PICTURE.sql · 21 Dec 2026, 10:33:30 AEDT · Transfer snapshot, original claim predates the board. Class 2 requires identity and role checks.
@@ -64,6 +65,21 @@ Replaced v28 with a fresh case set. 121143A ecc3eba1-74fb-4114-ab3e-7471301cb2e6
 
 ### FieldConfig read-back · 21 Dec 2026 10:40 AEDT
 COORD activated v30 for fees and intakes. Both module pointers verified. Stored mapping equals the tested v29 exactly. This supersedes the qualification request above. Live gaps remain fees 184 and intakes 329. No admission gain attributed. Next step · Reconcile S3-UniAdmit whole-university receipts and both consumer checks. 121143A remains missing. Check A$46,400 annual.
+
+## AE section — AE-72 (21 Dec 2026 12:01:28 AEDT)
+
+- Live picture: 483 active courses; 191 retain at least one academic-entry row; 292 have none. Academic entry remains off. Gain 0.
+- Current central source: registered same-URL policy copy `578c3850-f475-4987-909e-73e2a9ec347b`, signed on current build c769bd8e2940 by page_text job `8385cbd9-4202-484d-8380-b6bb3a68967a`, hash `203c47bbc95d0a1e02509ac566ae6c8f93b4da996f14dea44df885cb99c58734`. Do not reuse historical source `6185368d-70c4-4640-8f4e-5b9ad95c833d`.
+- India, Nepal and global remain separate at rank 60: India SBSE 70% / CBSE 65%; Nepal NEB GPA 2.61; global GCE 6 / IB 24. These are provider matrix examples, not course-level candidates. Higher course scores, prerequisites and alternatives override the provider rank.
+- All 12 historical reviewed rows have `course_id = null`; neither evidence copy is bound to an active course. The central policy was updated 25 May 2026 but is not labelled 2027. A 2027 navigation context does not prove the policy edition or course applicability.
+- No new draft or job. Existing entry v27 comparison remains rejected because its reviewed sample no longer owns stored HTML. No source-only replay, qualification, activation or admission before 99 §2/101 §3 and a reviewed current central source/case refresh.
+- Sheet: `Flinders entry 2027!A1191:C1191` appended; all three cells and WRAP/MIDDLE/native note formatting read back after quota backoff. No browser visual render.
+- Blockers:
+  - BLOCKER · Flinders University · academic_entry · 483 reader / 292 data gaps · no-route · v27 / 8385cbd9 / entry off · COORD/S2-Build (99 §2/101 §3) · governed saved-version typed comparison and entry writer live
+  - BLOCKER · Flinders University · academic_entry · 12 historical matrix rows / course count unresolved · source · 6185368d → 578c3850 / 8385cbd9 · COORD/S3-FieldConfig-AE · reviewed cases rebound to the current central source with exact applicability
+  - BLOCKER · Flinders University · academic_entry · 292 gap cohort · source · 578c3850 policy dated 25 May 2026, no 2027 label · UniScout/COORD · current applicable edition or explicit continuing-policy proof
+  - BLOCKER · Flinders University · academic_entry · 292 potential course overrides · source · provider rows course_id null · S3-FieldConfig-AE/UniScout · exact course pages prove higher scores/prerequisites/alternatives
+- Closure: closed with four blocker reasons and zero admission gain. Reopen only when the route, central applicability or course-level source set changes; do not replay unchanged signed text.
 
 ## Switch-on log (COORD)
 | Time | Version | Modules | Qualification | Retired |
