@@ -692,3 +692,5 @@ NEXT: The University of Sydney, English (HANDED-ON, resume first).
 RESTART LINE: Sydney | english | v43 base, test-only, no saved draft | 5f4e7acb-dc9d-495e-8fd1-53f23ec8ad4c | release 94(b) raw/typed parity + 101 §1 QA PASS, source foundation | recheck changed build/config and active pointers, exact gap list in universities/68022bdf-sydney.md, prove and submit one cumulative version.
 LESSON: A visible uniformly stated minimum with adjacent alternative-test rows can still return D74 incomplete and raw minimum null; compare raw and typed on the current signed evidence; never weaken the later-band fence.
 Finished: 21 Dec 2026, 10:58:21 AEDT
+
+STARTED 21 Dec 2026, 11:36:27 AEDT · restart · English-only; resume Sydney handover, check changed release gates and live coverage before continuing ordered university loop.
