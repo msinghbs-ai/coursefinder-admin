@@ -536,3 +536,9 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - A same-URL rebind can therefore make the binding newer in intent but older in evidence. Always read back `coverage_course_pages.evidence_id`, view and extracted value before L4/L5; never assume the input page was selected.
 - The GOLD2 guard currently tests the sibling-address rule before an already-established CRICOS identity. For a genuine double degree such as 110672M, `bachelor-of-media-law` was refused as the sibling Bachelor of Media even though the signed page output carries unique CRICOS 110672M. Preserve the refusal and escalate identity-order parity; do not loosen the sibling rule or bypass it.
 - Consumer verification can be immediate and exact through Website v3 and Zoho v3 payloads. For these four gains, both consumers matched canonical year, amount and first-year basis and reported no derived annual amount.
+
+
+## 21 Dec 2026 — calendar column identity and abandoned controller runs
+
+- A week-grid calendar quote must prove the intended column, not merely contain the right date. Put the term in the printed `period_quote` and begin the evidence `quote` with the intended Term Start Date. This lets the protected recorder accept 15 February, 31 May and 13 September without mistaking earlier New Enrolments Commence dates for starts.
+- A stage-2a row with null template, stage, next-at and lease, zero attempts and no dispatcher claim is not resumable work. When the controller owner confirms that an on-demand run will supersede it, close the associated spend window at its actual zero use and continue the per-course L2/L3 ladder. Do not create another stage-2a run.
