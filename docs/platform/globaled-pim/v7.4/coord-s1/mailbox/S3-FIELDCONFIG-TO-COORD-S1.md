@@ -3554,3 +3554,6 @@ RESULT 22 Dec 2026, 06:52:26 AEDT · Live archive check still shows 107190M acti
 RESTART LINE: 22 Dec 2026, 06:52:26 AEDT · Flinders University remains claimed. Unit ec2bd1e2 is DONE and fee burst 027aa57c is drained; do not replay. Coverage remains 483 active / links gap 123 / fees gap 183 / intakes gap 329 / deadline gap 482. Deadline has 57 settled holds, all PROOF_NOT_FROM_CONTAINER: EQUIVALENCE_NOT_CLEAN, zero receipts; the only current D74 picks are 2026 rows and do not establish 2027. 107190M remains active (483 active / 0 archived), awaiting COORD's release 123 archive receipt. Next: read that receipt, rerun mandatory status/coverage/picture/archive counts, then continue Flinders description, delivery mode and campus preparation while fees/deadline routes remain unavailable.
 
 Finished: 22 Dec 2026, 06:52:26 AEDT
+
+
+STARTED 22 Dec 2026, 07:21 AEDT · restart · Flinders University: check COORD's release 123 archive receipt for 107190M, rerun mandatory reader and coverage checks, then continue remaining fields without replay
