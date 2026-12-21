@@ -3634,3 +3634,14 @@ Finished: 22 Dec 2026, 07:52:41 AEDT
 
 
 STARTED 22 Dec 2026, 08:22:10 AEDT · restart · Flinders University: check COORD's 28-course archive and 114041K registry decisions, rerun mandatory status and coverage, then continue prepared description/delivery admission without replay
+
+
+PROGRESS 22 Dec 2026, 08:26:55 AEDT · Flinders University · Fresh mandatory `READER-STATUS.sql` still omits Flinders; `FIELD-COVERAGE-ALL.sql` and Flinders `FIELD-PICTURE.sql` are unchanged at 483 active / links gap 123 / fees 183 / intakes 329 / deadline 482 / English 30 / academic entry 292 / description 263 / delivery 85 / campus 1. All 28 identity-passing lifecycle candidates remain active; `security.course_archive_counts_v1` reports 483 active / 0 archived and no candidate has an archive receipt.
+
+RESULT 22 Dec 2026, 08:26:55 AEDT · The LIVE register through #2489 contains no governed Flinders description, delivery-mode or campus writer and no release-123 archive receipt. The prepared cohorts remain 137 directly readable descriptions and 37 directly proved delivery modes. Course 114041K remains active/unpublished with no URL; its latest source-proof request is `locked/held` with `fetch_failed`, so central discovery evidence `6f9ba06a` and unrelated redirect evidence `1e13edcc` remain discovery-only. No run, replay, capture, AI, credit, archive or catalogue write was made.
+
+RESULT 22 Dec 2026, 08:26:55 AEDT · Sheet read-back verified at `Flinders 2027!A746:L746` and `Field Configuration AU53!I17:J17`; row values and copied formatting are present. `Flinders entry 2027` was read and remains unchanged. No new lesson was added; the 07:52 redirect-source lesson already covers this unchanged condition.
+
+RESTART LINE: 22 Dec 2026, 08:26:55 AEDT · Flinders University remains claimed. Mandatory status/coverage/picture are unchanged at 483 active / links gap 123 / fees 183 / intakes 329 / deadline 482 / description 263 / delivery 85 / campus 1. Description 137 and delivery 37 remain prepared but their governed writers are not LIVE. COORD's exact 28-course archive action remains unapplied (483 active / 0 archived; no receipts). For campus-only gap 114041K, central evidence 6f9ba06a names the course at City Campus but its dedicated URL redirects to unrelated Virtual Production evidence 1e13edcc; guards refuse name/shared_page and the source-proof request is locked/held. Do not bind or infer campus. Next: read the exact 28-course archive receipts and registry decision for 114041K, rerun mandatory coverage/archive/L4/consumer checks, then run the prepared description/delivery values only when their governed writers are LIVE.
+
+Finished: 22 Dec 2026, 08:26:55 AEDT
