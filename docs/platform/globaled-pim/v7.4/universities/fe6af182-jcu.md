@@ -95,3 +95,46 @@ Claim 21 Dec 2026, 20:57:26 AEDT; 129 active, 116 with overall English, 13 gaps 
 BLOCKER · James Cook University · English · 13 (11 exact marker, 2 wrong pins/no exact source) · engine/no-route/layer4/source · fields 18e0718f-757b-4acb-930c-1fce746ee651, page_text 4407a371-4eea-498c-a921-9d011d96e68f / e1bcc75d-53a4-46d0-b5b3-bdc0faa66410, Schedule II 961d8709, Vet 0684d353 + PDF 64fc640f · COORD → S2-Build B6 selected band column, exact link and audience; source recheck for 2 · retry when LIVE/current source.
 
 Next: B6 selected-group course-to-Schedule II column, same signed identity/audience and named four-band proof; retry 5 positive / negative / conflict / unchanged before activation of English only; 2 unmapped sources recheck on change. Next board row 37 Central Queensland University.
+
+
+## AE-95 · academic entry claim and calculator source breakthrough · 22 Dec 2026, 06:18:58 AEDT
+Claim board 36, outbox commit 6dce92bba4da8a3fea36cefb7d68890e0ef229c2. 129 active; 94 broad/35 gap, strict all/international 90/39; 187 active native rows (182 strict / 5 domestic); no explicit country, 1 active AU provider minimum (not IN, NP or Global), 2 inactive AU, no provider statements. Fees/intakes v19 only (fees old, intakes current); no academic entry pointer, v19 has no AE mapping, no AER table mappings. No writes or activations. Fresh JCU entry 2027 tab A1:L383 and main A1:L205 and index row48 read. 3 charged child credits (captures d11c7a17,5b0c120d,2278be44 all done,1 each), 0 AI, closed 70bedbc7-4d8b-4546-9904-67909465d24b; plan 45537→45534, close summary incorrectly 0 units; child records authoritative. Current signed 3/3 6930ad4e-39ed-4e46-8df4-ca9050728547 (c769bd8e2940):
+- https://www.jcu.edu.au/graduate-research-school/alternative-pathways/pathways-to-higher-degree-by-research · e607ff24-afac-4404-9956-4db277559dcf · a512e9006b186d34c56646d5e09af116a9d2a31b97aeefa6a0b4476003358446
+- https://www.jcu.edu.au/applying-to-jcu/international/coursework/academic-and-english-language-entry-requirements/country-specific-academic-levels · 1f95c281-99f7-42d1-971a-328f603de13c · de2c7906f320a6418251814495e7de958b4d381b19530e89120e30ea668f6c21
+- https://www.jcu.edu.au/applying-to-jcu/international/coursework/capped-courses · d2281502-a00f-4109-9de2-5f4fbd33830b · ad79e82bc0689c680578d5de4207143615a9023013af0b874428b74e08e47921
+ENGINE · S3-FieldConfig-AE · James Cook University · academic_entry · 129 (39 strict missing native all/international, 129 with IN/NP/Global absent) · current two-native-select own-host calculator #qual-type + #course-chosen displays exact named qualification × course title mark and footnote, 28×7=196 live visible combinations (including categorical NA, multiple country-specific A-level scales, joint degree higher mark; no edition/CRICOS in calculator). New separately signed default source 1f95c281-99f7-42d1-971a-328f603de13c SHA de2c7906f320a6418251814495e7de958b4d381b19530e89120e30ea668f6c21 / job 6930ad4e-39ed-4e46-8df4-ca9050728547 displays labels, not selected marks. security.page_view_actions_check_v1 two select steps verdict only click/wait/scroll. Need approved selected qualification/course signed result, scale and categorical not eligible (not 0), own exact 2027 CRICOS identity & capped course override, joint degree scope; B6. No dummy mapping or manual admission. Registered source-only a2bee268-cf27-419e-ac33-de514a8d2a76 mapped0, pending outcome. · 22 Dec 2026, 06:18:58 AEDT
+
+### Current first-party live calculator lead (not signed selected result; not admission)
+Independently selected actual native controls for each advertised title and each named qualification; verified selected labels after each; 196 visible results. Current default signed source prompts selection and own course requirements; no exact CRICOS or 2027 edition/selected values in calculator signed default, so none of these results may be populated as a typed value. IN: best four academic Year XII subject percentage, excludes non-academic subjects. Nepal: final-year grade average; keep proficiency certificate separate from higher secondary, no invented scale/ratio. Global: IB diploma total, GCE aggregate maximum three A-level or A/AS combo (A*=6,A=5,B=4,C=3,D=2,E=1; AS a=2.5,b=2,c=1.5,d=1,e=0.5); separate Singapore H2/H1 scheme, Botswana exceptions as printed; do not convert. NA explicitly not available for that qualification. Capped courses have extra selection conditions, verify specific 2027 source and cohort. Joint degrees highest entry score per calculator but apply only with exact component identities, not guessed joins.
+| Calculator named programme | India CISCE | India CBSE | India State/NIOS | Nepal Proficiency | Nepal Higher Secondary | Global IB | Global GCE A Level |
+|---|---:|---:|---:|---:|---:|---:|---|
+| Bachelor of Advanced Science | 85 | 80 | 90 | NA | NA | 34 | 12 |
+| Bachelor of Arts | 60 | 60 | 65 | 65 | 2.58 | 24 | 4 |
+| Bachelor of Biomedical Sciences - Bachelor Laboratory Medicine | 72 | 71 | 77 | NA | NA | 25.25 | 5.9 |
+| Bachelor of Business | 60 | 60 | 65 | 65 | 2.58 | 24 | 4 |
+| Bachelor of Business and Environmental Science | 63 | 63 | 68 | 71 | 2.84 | 24 | 4.5 |
+| Bachelor of Commerce | 60 | 60 | 65 | 65 | 2.58 | 24 | 4 |
+| Bachelor of Dental Surgery* | 85 | 82.5 | NA | NA | NA | 38 | 15 (16 Botswana) |
+| Bachelor of Education | 65 | 65 | 70 | NA | NA | 26 | 4.8 |
+| Bachelor of Engineering (Honours) | 70 | 69 | 75 | 82 | 3.29 | 25 | 5.7 |
+| Bachelor of Environmental Science and Management | 63 | 63 | 68 | 71 | 2.84 | 24 | 4.5 |
+| Bachelor of Human Services | 60 | 60 | 65 | 66 | 2.65 | 24 | 4 |
+| Bachelor of Information Technology | 63 | 63 | 68 | 71 | 2.84 | 24 | 4.5 |
+| Bachelor of Laws | 75 | 73 | 80 | 90 | 3.61 | 27 | 6 |
+| Bachelor of Marine Science | 75 | 73 | 80 | 90 | 3.61 | 27 | 6 |
+| Bachelor of Medicine, Bachelor of Surgery* | 85 | 82.5 | NA | NA | NA | 38 | 15 (16 Botswana) |
+| Bachelor of Midwifery | 80 | 78 | 85 | NA | NA | 30 | 9 |
+| Bachelor of Nursing Science | 65 | 65 | 70 | 76 | 3.03 | 24 | 5 |
+| Bachelor of Occupational Therapy (Honours) | 70 | 69 | 75 | NA | NA | 25 | 5.7 |
+| Bachelor of Pharmacy (Honours) | 76 | 74 | 81 | NA | NA | 27 | 6.5 |
+| Bachelor of Physiotherapy | 84 | 80 | 89 | NA | NA | 34 | 12 |
+| Bachelor of Psychological Science | 64 | 64 | 69 | 73 | 2.9 | 24 | 4.6 |
+| Bachelor of Science | 65 | 65 | 70 | 77 | 3.1 | 24 | 5 |
+| Bachelor of Social Work | 62 | 62 | 67 | 69 | 2.77 | 24 | 4.4 |
+| Bachelor of Speech Pathology (Honours) | 70 | 69 | 75 | NA | NA | 25 | 5.7 |
+| Bachelor of Exercise Science-Bachelor of Exercise Physiology | 65 | 65 | 70 | NA | NA | 24 | 4.8 |
+| Bachelor of Veterinary Science (Honours) | 85 | 82.5 | NA | NA | NA | 38 | 15 (16 Botswana) |
+| Diploma of Engineering [Pathway] | 50 | 50 | 55 | 50 | 2 | 24 | 3 |
+| Diploma of Higher Education (except Business major) | 50 | 50 | 55 | 50 | 2 | 24 | 3 |
+
+Next: audit 187 retained native rows and 39 strict gaps against exact registered 2027 own international course pages; match only exact programme selector and own prerequisites. Do not rebind (other lane), do not apply UG to HDR, PG or mobility. No qualified reader; continue within JCU.
