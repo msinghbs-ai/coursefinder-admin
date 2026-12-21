@@ -1269,3 +1269,5 @@ LESSON: Select current course-specific level and exact named-test group before c
 Finished: 22 Dec 2026, 05:08:54 AEDT · 53 universities, 11,384 active, 10,288 covered, 1,096 missing overalls; current EN pointers 0, CSU older v7, 52 off; all 53 H reasons present. New reads/captures/credits/AI 0; gain 0. 95 exact retained rows read back unchanged across 60 reviewed courses.
 
 STARTED 22 Dec 2026, 05:52:45 AEDT · restart · English-only AU53: reconcile latest coordinator decision, current coverage and changed-source/governed-route evidence; continue board order from restart line
+
+HANDED-ON · 22 Dec 2026, 05:56:41 AEDT · Monash University · English · no new source or route since #4491 merged, 088889D still Malaysia pin c47663e1 and canonical URL null, v29 fees/intakes same, v30 held; COORD blocked closure and B6 pending. No replay. 14 reasons stand. Releasing claim for material new 2027 Notre Dame guide signed by AE-93.
