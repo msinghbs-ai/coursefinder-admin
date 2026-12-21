@@ -423,3 +423,15 @@ The central fee schedule is independent and still blocked: 2027 `provider_fee_ro
 Sheet: appended `Flinders 2027!A737:L737` and corrected `Field Configuration AU53!I17`; API read-back matched the written values and existing format.
 
 Next: poll unit `ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9` to settlement, rerun `READER-STATUS.sql`, `FIELD-COVERAGE-ALL.sql` and `FIELD-PICTURE.sql`, record any fee/intake movement, then continue the separate fee-schedule persistence/retryability path.
+
+
+### 22 Dec 2026, 07:52:41 AEDT · FC-47 — 114041K governed source recovery
+
+- Mandatory status, coverage and field picture are unchanged: 483 active; official links gap 123, fees 183, intakes 329, deadline 482, description 263, delivery mode 85 and campus 1. Flinders remains absent from READER-STATUS exceptions.
+- Current official international City Campus page captured as evidence `6f9ba06a-d88d-4311-b910-b0d2af7fb03c`, SHA `65e8c08d…`; page-text job `208ea8ff-f869-4d50-bf88-30152ecfc2fa` finished 1/1. It lists “Graduate Certificate in Visual Effects (Lighting & Environments)” under City Campus and links `/study/courses/postgraduate-visual-effects-lighting-environments`.
+- The dedicated URL redirects to `/study/courses/postgraduate-virtual-production`, captured as evidence `1e13edcc-9ba2-4b00-9f10-4ca0be253b9c`, SHA `ce20a5d4…`. That final page prints different CRICOS codes 109406F, 109405G, 109404H and 109403J.
+- `security.course_page_check_v1` refused the discovery page by `name` and the final target by `shared_page`. The existing source-proof request remains `locked/held`. No page was bound and no campus, link or lifecycle value was inferred.
+- Two Firecrawl credits were used; both capture windows closed, plan balance 45,446→45,444; no AI.
+- COORD/registry-lifecycle action: decide replacement/archive applicability for 114041K or supply an exact current own course page. Keep campus empty, preserve the locked source hold and do not bind the central listing.
+- The separate exact 28-course release 123 archive cohort remains active and unapplied: 483 active / 0 archived.
+- Sheet read-back verified at `Flinders 2027!A745:L745` and `Field Configuration AU53!I17:J17`; entry tab unchanged.
