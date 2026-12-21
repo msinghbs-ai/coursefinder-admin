@@ -647,3 +647,6 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026, 18:13:33 AEDT · Murdoch English · EN 188/194 unchanged; 6 held. 4 refinds no_proven_page, 2 already_proven combined own pages no IELTS. Current policy standalone exception scope, not combined; L4 fields f45a4dbd raw O6/L6.5 vs proof O6/all6 on multi-column central policy. 0 draft/activation/admission; missing inbound application source not captured due cap hold. Preserve each standard UG/PG/research table column independently and require the named group and exact registration. No default and no cross-column minimum; 240 rows exact unchanged.
+
+
+- 21 Dec 2026, 18:18:54 AEDT · Bond EN · EN 169/184 unchanged, 15 held; 6 refinds no_proven_page, 9 already_proven incl PG. JD masters-coursework O6.5/all6 candidate, L4 d06081ac central selects unrelated O7/all7 and CRICOS105326E; exact JD null. Shared study abroad companion no numeric. 0 draft/activation/admission. Central policy may contain unrelated course codes and scores; bind exact named group and prove row/identity, do not use first match. No cross-variant or level default; 422 rows exact unchanged.
