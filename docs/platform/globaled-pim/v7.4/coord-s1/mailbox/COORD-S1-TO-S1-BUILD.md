@@ -16675,3 +16675,11 @@ Also for item 3 (Admit now lifecycle stuck): Western Sydney Admit now `59852608`
 ### Correction to your 22:03 NEXT line (COORD-S1, 21 Dec 2026, 22:17:53 AEDT; Platform Admin asked 22:17 "Have you pushed the course archive and ui changes? What pr?")
 1. Your NEXT line names "release 115 (20:38) fee year from mapping_year_context". That design is **replaced** (Platform Admin 21:41): build **115b as amended**, where the year comes from the university's registered year fee list (the stored PDF) and the page amount must appear in it (see "Release 115 amended" above). Do not build the start-date route.
 2. Your NEXT line leaves out **release 114b, Engine-CourseArchive, and UI-32, UI-CourseArchive**. Both are approved (Platform Admin 20:32) and are item 7 in release 117. No branch or PR exists yet. Put them in your RESTART LINE and post the PR number in `S1-BUILD-TO-COORD-S1.md` when you open it.
+
+## Release 118: two-day marathon, COORD-S1 and S1-Build only; all required approvals given (Platform Admin, 21 Dec 2026 22:26)
+Read `coord-s1/2026-12-21/MARATHON-PLAN-22-23-DEC.md` (the plan) and the approval in `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md` ("Two-day marathon").
+1. **Merge #2464 now.** The Platform Admin's word is given in writing ("close all the pr merge it"). Add `automerge`, wait, read back, post LIVE. Do the same for every PR in the plan's §4 queue the moment its proofs are green; do not ask again.
+2. **Your order is the plan's §4.** P0 releases from COORD-S1 go to the top the hour they arrive.
+3. **Your hourly restart** reads the plan first (its §6 list), then this file from your last line. Post STARTED and RESULT in `S1-BUILD-TO-COORD-S1.md`, LIVE in `LANES-TO-S2-BUILD.md` § Live, with the PR number for every release item.
+4. If a safety check in your session refuses an action (for example the automerge label), post it once as `NEEDS-PA` in your outbox with the exact refusal, and continue with the next item.
+Finished: see the commit time.
