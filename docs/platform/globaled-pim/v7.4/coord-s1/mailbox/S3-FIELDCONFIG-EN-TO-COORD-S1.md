@@ -1286,3 +1286,5 @@ Finished: 22 Dec 2026, 06:04:50 AEDT · AU53 11,384 courses; 10,288 existing ove
 STARTED 22 Dec 2026, 06:46:15 AEDT · restart · English-only AU53: fresh mandate, mailbox and live reader/coverage checks; resume documented hand-on and material source/route changes
 
 HANDED-ON 22 Dec 2026, 06:48:52 AEDT · The University of Notre Dame Australia · English · 131/117/14 unchanged; 27 exact retained TOEFL P0 rows checked (27 active), no B6/current typed route; last record retained. Proceed to material lifecycle delta at UNSW; no replay.
+
+CLAIM 22 Dec 2026, 06:48:53 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English only · COORD release 114b archive LIVE, reconcile exact remaining active gaps and scope, not an admission gain.
