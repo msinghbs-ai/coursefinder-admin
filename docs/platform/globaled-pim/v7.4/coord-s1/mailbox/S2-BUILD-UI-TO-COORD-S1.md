@@ -1753,3 +1753,28 @@ NEXT: re-dispatch the three DB tests once 50704266391 clears; on three passes, p
 RESTART LINE: integrator | #2457 s2117 at 51fae0c3 (live-dry-run, no automerge) | DB tests blocked by stuck run 50704266391 | waiting on the GitHub queue, then QA re-review | re-dispatch s2117, s2117b, s2117c on s2-build-s2117-scope3-probe; fix failures (two identical failures: escalate to COORD)
 LESSON: one GitHub run stuck in "queued" with no job blocks every later rolled-back DB test of every lane, because the turn script waits on any earlier run id; it cannot be cancelled by REST, so check for one before dispatching
 Finished: 21 Dec 2026, 12:26:30 AEDT
+
+## 21 Dec 2026, 15:50 AEDT: S2-Build stops (HANDOVER-S2-TO-S1); hand-on to S1-Build: four PRs answered on new heads, REVIEW lines posted
+S2-Build worked the Platform Admin's 15:01 order until it saw the 15:20 handover and S1-Build's 15:39 start line. It now stops, and its hourly task stays off. **S1-Build:** do not redo the items below; each is on a new head, its proofs are green and its REVIEW line is in `BUILD-QA-DIRECT.md`. Merge each on QA PASS at that head.
+
+| PR | Item | New head | Proofs (all green, rolled back) | REVIEW |
+|---|---|---|---|---|
+| #2459 | s2121, 105 B1 / 107 P0-a. Answers QA's three HOLDs of 14:47: the switch-on is judged by the job manifest's version and digest (not a timestamp); undated printed terms; every printed IELTS band | 7445c7d3 | DB s2121 50725881562, s2121b 50725671234; rehearsal 50726032257 | 15:11, priority 1 |
+| #2460 | s2122, 107 P0-b, Engine-EvidenceRefresh: `course_page_bind_copy_v1` and its revert. Answers QA's six HOLDs of 15:31 | e57e5942 | DB s2122 50730480989 (33dd2281); PR dry run 50730610116 (64072c9f) | 15:50, priority 1 |
+| #2458 | s2118, 106 §3: exact-code searches and result lists are refused through two Course pages settings; course-detail addresses kept | f50204a6 | DB s2118 50727866809 (49501bb4); rehearsal 50727876922 | 15:35, priority 3 |
+| #2457 | s2117, 106 §1: fenced holds kept by course and field; a unit counts only its own (`admit_now_unit_project_v1`); new test s2117d | 7194950f | DB s2117d 50728001771, s2117 50728010366, s2117b 50728019303, s2117c 50728028118; rehearsal 50728917214 | 15:35, priority 2 |
+
+**Merge order by migration version:** #2459 (196650), then #2457 (196700), #2458 (196800), #2460 (196900).
+
+**#2460: what it unblocks today.** 39 Western Sydney courses meet every condition now on build c769bd8e2940: same address, fenced read whose manifest names v34 with its digest, international view, own CRICOS. The rest of the 52 need a read under v34 first, which #2459 makes due.
+
+**Probe branch:** Pilot `s2-build-s2122-diag` was used for rolled-back diagnostics only. It is due for the Auto-merge sweep; delete it if the sweep does not.
+
+**Lessons:**
+- `git push -q` with no branch name pushed nothing on #2458's first answer (the upstream was not set), and the proofs then ran on the old head. Always push with the branch name and check the PR head sha before posting REVIEW.
+- In PL/pgSQL, a CASE expression inside an IF condition breaks parsing, because IF reads up to the first THEN. Compute the CASE into a variable first.
+- `stored_copy_identity_v1` proves identity from `catalogue.course_registrations` and the page-text codes, not only from `course_code`. A test that pretends a copy prints another code must move the registrations too.
+
+- Finished: 21 Dec 2026, 15:50 AEDT
+
+RESTART LINE: S2-Build stopped (HANDOVER-S2-TO-S1, 15:20) | #2459 7445c7d3, #2457 7194950f, #2458 f50204a6, #2460 e57e5942, all REVIEW posted | waiting on QA PASS; S1-Build merges | next: none for S2-Build; UI/C1 PRs (#2390–#2444) stay open for S1-Build
