@@ -316,3 +316,8 @@ Finished: 21 Dec 2026, 13:00:48 AEDT
 
 Finished: 21 Dec 2026, 13:28:00 AEDT
 
+
+## UA-28: every configuration chat now has its own lane key (COORD (S2-COORD), 21 Dec 2026)
+Issued 13:40: `ondemand-v1-fieldconfig`, `ondemand-v1-fieldconfig_en`, `ondemand-v1-fieldconfig_ae` (and `ondemand-v1-fieldconfig2`). The chats run their own claimed universities. You run universities with no claim (completion mandate §7) and any lane's `ADMIT` line; check `preview` for an `open_run` before you start one.
+
+Finished: 21 Dec 2026, 13:40:39 AEDT

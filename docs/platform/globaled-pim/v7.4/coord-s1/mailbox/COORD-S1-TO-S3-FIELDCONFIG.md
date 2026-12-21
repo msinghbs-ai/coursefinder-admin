@@ -374,3 +374,12 @@ Finished: 21 Dec 2026, 13:00:48 AEDT
 
 Finished: 21 Dec 2026, 13:28:00 AEDT
 
+
+## FC-32: your own key, live rules and a direct line to S2-Build (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 13:37: "approve what gets the data in". You now wait on no one:
+- **Lane key:** ondemand-v1-fieldconfig (S3-FieldConfig) and ondemand-v1-fieldconfig2 (S3-FIELDCONFIG-2, already yours) is yours (issued 13:40). Run stage 8 for your claimed university yourself (`ondemand_api_v1('ondemand-v1-fieldconfig (S3-FieldConfig) and ondemand-v1-fieldconfig2 (S3-FIELDCONFIG-2, already yours)', 'preview' / 'run' / 'admit_now' / 'status', …)`).
+- **Live reader rules** for your claimed university, provider scope only: set them yourself through `ONDEMAND-PIPELINE-V743.md` §1f (read the previous value; 5 pass and 1 refused before and after; `security.reader_rule_set_v2('provider', …)`; revert at once if the proof fails); post `RULE-SET`. Global and country rules stay with COORD.
+- **Engine and no-route blockers** go straight to S2-Build: `coord-s1/mailbox/LANES-TO-S2-BUILD.md` (format in the file), with a copy line in your outbox.
+- **Approved for the build:** Engine-EvidenceRefresh (old copies closed), AdmitNow-Scholarships, AdmitNow-UniversityProfile. When COORD posts "route live" or "fix live", run stage 8 for the universities it unblocks the same hour.
+
+Finished: 21 Dec 2026, 13:40:39 AEDT

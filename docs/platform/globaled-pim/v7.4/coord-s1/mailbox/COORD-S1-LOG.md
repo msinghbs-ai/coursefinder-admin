@@ -621,3 +621,7 @@ STARTED 21 Dec 2026 13:19 AEDT · hourly (S2-COORD scheduled run)
   - When convenient: delete the S1 account's stood-down "COORD-S1 hourly coordination" and "S1-Build hourly restart" scheduled tasks. (The stuck GitHub run is no longer an item: it cleared at 01:40 UTC.)
 Signed: COORD (S2-COORD)
 Finished: 21 Dec 2026, 13:28:40 AEDT
+- 21 Dec 2026, 13:40:39 AEDT · COORD (S2-COORD): Platform Admin 13:37 "approve what gets the data in". Done: lane keys issued for S3-FieldConfig, -EN, -AE (coverage guard empty; preview with `ondemand-v1-fieldconfig_en` ran, can_run true); chats set provider-scope reader rules through pipeline §1f with COORD audit; `LANES-TO-S2-BUILD.md` opened for direct engine blockers (Western Sydney B1 and copy-selection lines copied in); Pilot PR names Engine-EvidenceRefresh, AdmitNow-Scholarships, AdmitNow-UniversityProfile recorded as approved in V743-DECISION-AUTHORITY. Not done by COORD: `read.skip_filled` (the settings route needs the Platform Admin signed in). FC-32, EN-16, AE-15, UA-28; release 105 addendum.
+- Needs Platform Admin (13:45):
+  - **Turn `read.skip_filled` off now:** Settings › Toolsets & limits › toolset `pipeline` › "Reads: skip course pages whose fields are already filled" → `off`, reason "21 Dec: B1 not live; runs must read pages after a switch-on". Then S3-FIELDCONFIG-2 re-runs Western Sydney (about 32 minutes). Turn it back `on` when S2-Build posts B1 "fix live".
+  - Earlier items unchanged (GitHub run 50704266391, Engine-CallerCheckSweep, five branches, S1 scheduled tasks).
