@@ -20648,3 +20648,5 @@ Finished: 22 Dec 2026, 04:18 AEDT
 RESULT: new P0s queued 2 (release 123 + addendum first; the three wrong-value QA HOLDs on #2482 and #2481 second), then the untether stack from #2388 per release 124; 8 other QA HOLDs listed for after the stack; answers posted 3 (ACK release 123 + addendum, ACK release 124, QUESTION on release 115b's place); no build, push of Pilot code, merge or live data in this run
 Finished: 22 Dec 2026, 04:46 AEDT
 - STARTED · 22 Dec 2026 05:15 AEDT · S1-Build work run (scheduled 05:14). No other S1-Build session active (04:45 mailbox run finished 04:46). Queue per releases 123–125: (1) release 123 + addendum PR (Engine-CourseArchive + UI-CourseArchive), (2) wrong-value QA HOLDs #2482 ×2 and #2481 revert, (3) release 115b, (4) untether stack from #2388.
+
+- STARTED-STOP · 22 Dec 2026 05:37 AEDT · Platform Admin direct restart stopped: the 05:15 S1-Build work run is still working (STARTED 05:15, no Finished; Pilot s2146 course-archive DB tests 05:27-05:28). Hourly work task (minute 14) given the Platform Admin's 05:35 prompt; mailbox task (minute 44) unchanged. Finished: 22 Dec 2026, 05:37 AEDT
