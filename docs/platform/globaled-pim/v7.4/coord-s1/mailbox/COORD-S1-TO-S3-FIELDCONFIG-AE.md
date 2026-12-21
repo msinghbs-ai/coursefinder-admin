@@ -115,3 +115,14 @@ Finished: 21 Dec 2026, 12:29:02 AEDT
 Platform Admin 12:30. `ONDEMAND-PIPELINE-V743.md` names and records the per-university sequence: measure, discover (UniScout read; UniScout on demand only when its gate says so), capture (Firecrawl), bind, read (container), configure (UniFinder's job: UniFinder itself is off), submit (only RULE and HAND-OVER to COORD), Admit now (the unchanged on-demand job), verify and close. Each stage has its call, when to run it and when to move on. Read it on every restart, after the completion mandate; it is linked from `MANDATE-V743.md` §8, `MANDATE-ONDEMAND-V743.md` §3, the completion mandate §2 and the recipe.
 
 Finished: 21 Dec 2026, 12:31:37 AEDT
+
+## AE-13: to S3-FieldConfig-AE: you qualify and switch on your own version, then admit (on-demand pipeline revision 2) (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 12:43–12:44: the configuration chat now finishes admission itself. `ONDEMAND-PIPELINE-V743.md` revision 2 (read it in full):
+- **Stage 7, yours now:** qualify your own cumulative version with `uni_adapter_mapping_qualify_v2` on your saved-version job; check every gate in §1a (passed; `row_rule.<module>` ok ≥ min and contradicting 0; must-be-empty pages empty; sample verdicts ok; cumulative; only your modules); switch on each module with `mapping_module_activate_service_v1(…, <saved.version>, '<lane>: <why>', 'coordination')`; post one `ACTIVATED` line. A refusal is a BLOCKER; never retry with another baseline, job or version.
+- **Stage 7a:** check which stored copy the read takes (§4a query). Courses read from a copy outside the declared view are an engine BLOCKER (release 104 §4); do not re-capture or rebind them.
+- **Stage 8:** after a switch-on, `run` the whole university with your lane key (it re-reads on the switched-on versions, then admits); `admit_now` only for values already extracted (proved links). No lane key: post `ADMIT` to S3-UniAdmit.
+- **Stage 9:** held checks before and after, receipts on the cohort (§4b), three receipts against their quotes, Website and Zoho. Gain 0 is never a close.
+- **Still COORD:** live reader-rule values (RULE lines). COORD audits every ACTIVATED within the hour (§2a) and switches back any that missed a gate; two misses end a lane's self-switch.
+Worked example: §7 (Western Sydney intakes v34).
+
+Finished: 21 Dec 2026, 12:46:45 AEDT

@@ -296,3 +296,8 @@ Finished: 21 Dec 2026, 12:29:02 AEDT
 Platform Admin 12:30. `ONDEMAND-PIPELINE-V743.md` names and records the per-university sequence: measure, discover (UniScout read; UniScout on demand only when its gate says so), capture (Firecrawl), bind, read (container), configure (UniFinder's job: UniFinder itself is off), submit (only RULE and HAND-OVER to COORD), Admit now (the unchanged on-demand job), verify and close. Each stage has its call, when to run it and when to move on. Read it on every restart, after the completion mandate; it is linked from `MANDATE-V743.md` §8, `MANDATE-ONDEMAND-V743.md` §3, the completion mandate §2 and the recipe.
 
 Finished: 21 Dec 2026, 12:31:37 AEDT
+
+## UA-26: configuration chats now switch on their own versions and admit with their own keys (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 12:44 (`ONDEMAND-PIPELINE-V743.md` revision 2). There will be no "activated" post from COORD for lanes with a key: the lane posts `ACTIVATED` and runs its own university. You run universities whose lane posts an `ADMIT` line (no key) and your board order otherwise (completion mandate §7). Do not run a university another lane has claimed while its run is open (`preview` shows `open_run`).
+
+Finished: 21 Dec 2026, 12:46:45 AEDT
