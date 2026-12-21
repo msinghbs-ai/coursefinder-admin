@@ -551,3 +551,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - Track the transition honestly: link class 2 rose by three; it was not an official-url admission gain.
 
 - 21 Dec 2026, 14:45:48 AEDT · Western Sydney · Check the whole dated cohort, including courses outside the 24-hour holds. The second pass gained 13 dates on 12 more courses. Check stale capture leases before spending, check the signed audience after each click sequence, and exclude conflicting CRICOS from no-source reporting.
+
+- 21 Dec 2026, 14:54:06 AEDT · Western Sydney · Search historical signed text by exact URL and unique course code before another capture. Of 52 selected international copies, all proved the missing dates under v34 even though the binding preview said already_proven on domestic copies. Require evidence-ID parity before admission.
