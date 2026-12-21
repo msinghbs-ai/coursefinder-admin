@@ -636,3 +636,6 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026, 18:04 AEDT — UNSW intake lists: exact course identity plus a printed `Intake Period` is insufficient when the stored page's year context stops at 2026. Broad and literal patterns both correctly yielded no 2027 rows once tested; retain a current positive sibling, negative and conflict control, but never bind a later calendar year to an older Handbook edition.
+
+
+- 21 Dec 2026, 18:07:21 AEDT • EN: 214/221 unchanged, 7 blocked (7 native refinds no proven page); existing v19 8/8 held release 101 §1/B6. New guide signed current download prints 2025 fees; no numeric entry or exact CRICOS; 40 PDF credits vs reserved 5; captures paused pending COORD. 0 activated/admitted. Do not treat 2027 landing page's linked PDF as 2027 edition; check per-page PDF cost/reservation before capture; distinguish undergraduate and postgraduate policy and prove exact course applicability. Job 3d29d669, evidence 6bcdf1b1, child c0313586; cap accounting blocker escalated. 253 active rows exact unchanged.
