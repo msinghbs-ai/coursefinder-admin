@@ -1067,5 +1067,8 @@ HANDOVER · Main lane/COORD · Curtin 120917A, newly proved exact current signed
 NEXT: Griffith University · AE first open board row 17 after Curtin closure; current new-university fresh direct capture and built-in browser page check required (§0).
 
 
-21 Dec 2026, 19:12:03 AEDT · AE-83 correction to NEXT only: AU53 board row 14 Western Sydney's apparent AE “closed·blockers 16:44 (11 keys; #4282)” is the EN count/closure, as are later Macquarie 84 and Griffith 1. AE outbox contains earlier WSU v32 source-only work but no AE CLOSED line for its 175 missing keys; record has no AE close. Completion mandate §2 and actual lane outbox override shifted board cell. Correct next is **Western Sydney University** (row 14, 175 academic-entry gaps), then Macquarie (row 15), not Griffith. COORD please reconcile lane column placement; no status or other-lane change by AE. 
+21 Dec 2026, 19:12:03 AEDT · AE-83 correction to NEXT only: AU53 board row 14 Western Sydney's apparent AE “closed·blockers 16:44 (11 keys; #4282)” is the EN count/closure, as are later Macquarie 84 and Griffith 1. AE outbox contains earlier WSU v32 source-only work but no AE CLOSED line for its 175 missing keys; record has no AE close. Completion mandate §2 and actual lane outbox override shifted board cell. Correct next is **Western Sydney University** (row 14, 175 academic-entry gaps), then Macquarie (row 15), not Griffith. COORD please reconcile lane column placement; no status or other-lane change by AE.
+
+
+CLAIM 21 Dec 2026, 19:12:16 AEDT · Western Sydney University · 1719c3ba-1ddf-483e-935e-c750124ba99c · academic entry India/Nepal/global separate · S3-FieldConfig-AE · board row 14 after verified Curtin closure; previous WSU v32 retained draft not closed; §0 fresh international direct capture and one live browser page check first. 
 
