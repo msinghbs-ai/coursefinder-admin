@@ -34,7 +34,8 @@ Overnight 21 Dec 22:30 to 22 Dec 04:15 wrote only 14 fees, 26 intake rows (9 cou
 2. **Inside the university, values first:** Admit now straight away on what the switched-on readers can already prove; then fix the held reason that blocks the most courses by configuration (reader rule, pattern, relink to the current page), then Admit now again. Relinking or archive lists are done only when they lead to values in the same run.
 3. **Finished** = every advertised course has link, 2027 fee and 2027 start date, or a recorded outcome; not-advertised courses are on the to-archive list (archived the hour release 123 is LIVE). A gap that only S1-Build can close is sent as a release and the university stays claimed: the run keeps working its other held reasons, and returns to the same university next run. Move on only when finished.
 4. **Every run reports values written** since the last run (fees, intake rows, links, deadlines, from `pipeline.admit_now_units` and `pipeline.mdg_cycle_writes`). A run that writes nothing says why and changes approach next run.
-5. **Order:** Western Sydney (finish on releases 115b and 123), then UNSW (claimed overnight), then the §3 order.
+5. **Scheduled runs never use temporary tables or multi-statement write scripts in one database call.** Twice (22 Dec 00:24 and 04:44) a `create temp table` step made the database connector ask a confirmation that no one could answer, and the run stopped with nothing written. Use one statement per call with `with … select` (CTEs) and the on-demand functions.
+6. **Order:** Western Sydney (finish on releases 115b and 123), then UNSW (claimed overnight), then the §3 order.
 
 ## 4. S1-Build queue (in this order; P0 items from COORD-S1 releases jump in at the top)
 
