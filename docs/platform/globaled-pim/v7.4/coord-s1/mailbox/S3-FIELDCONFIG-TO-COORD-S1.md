@@ -3253,3 +3253,5 @@ STARTED 21 Dec 2026, 22:23:51 AEDT · restart · rerun live audits; resume the g
 
 
 CLAIM 21 Dec 2026, 22:27:06 AEDT · Swinburne University of Technology · highest executable unreserved READER-STATUS row after Avondale and Charles Darwin closures; fees v24 and intakes v24 are both on the older reader build; 408 active courses; work one university to closure under §4.
+
+STARTED 21 Dec 2026, 22:46:34 AEDT · restart · fresh READER-STATUS/FIELD-COVERAGE; resume general AU53 board after Avondale and Charles Darwin level-code closures
