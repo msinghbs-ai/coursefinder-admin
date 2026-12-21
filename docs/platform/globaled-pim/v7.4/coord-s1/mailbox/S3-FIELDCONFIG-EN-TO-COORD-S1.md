@@ -1227,3 +1227,5 @@ NEXT: The University of Sydney English on B6 typed first-fill/correction LIVE, t
 RESTART LINE: UNSW Sydney | English | no EN pointer; fees32/intakes28 preserved; #4453 f335910e | e3b63d26 / 0d2d1a63; Handbook 36cd1396 / 661a5d1b | B6 typed first-fill/correction LIVE, 94 §4(c), 114b lifecycle and COORD board audit | reopen Sydney in board order on LIVE; preserve and execute retained-row P0s when governed route live.
 LESSON: Exact code and a new Handbook binding establish identity, not a numerical English requirement; never copy a successor score or infer a central default.
 Finished: 22 Dec 2026, 02:54:20 AEDT
+
+STARTED 22 Dec 2026, 03:52:41 AEDT · restart · re-read mandates and English coverage; reconcile current LIVE route, source and eligibility deltas since prior closure
