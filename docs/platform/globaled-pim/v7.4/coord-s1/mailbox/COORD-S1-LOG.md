@@ -1300,3 +1300,4 @@ Finished: 22 Dec 2026, 06:52:12 AEDT · COORD-S1 mailbox check (release 129 answ
     - Still open: (1) the 58 UNSW non-award archives, (2) UNSW HDR fee rule key (RULE 0 §4), (4) the UniFinder route paste file.
   - **Next run:** Monash: record `6e32ea6b` intakes and deadline; then the B7001/B4001 "First Semester (February)" intake layout (configuration, gated qualify); 0100729 when release 130 is LIVE. Western Sydney the hour 115b is LIVE.
 Signed: COORD-S1
+Finished: 22 Dec 2026, 07:37:10 AEDT · COORD-S1 marathon run (UNSW 29 checked, no value left; Monash 22 rebound by own CRICOS, Admit now 6e32ea6b links +20/1 replaced and fees +20, intakes reading; release 130 P0; records #4525 merged 3024b7db and read back against main)
