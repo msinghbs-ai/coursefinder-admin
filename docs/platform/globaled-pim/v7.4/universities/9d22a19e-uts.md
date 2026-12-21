@@ -108,3 +108,352 @@ Cycle 913b99c8-2f66-453b-9db7-bf1cc6fc25fa ended 12:26; current job aa44c3f8-b38
 - Five missing-fee PhD keys 110080B/110081A/110082M/110083K/110095F now exact current bound reader results no_match, no signed fee or intake. Older stored candidate false basis and different evidence not releasable. FieldConfig inspect eligible international source, layout and printed first-year basis; capture only if missing (UA-22).
 - 084099M exact current bound 9ec46024-b343-45cc-a967-cf344e0f940d signed Autumn/Spring 2027 candidates but international_view=false, date_in_quote=false (not qualified date alone), canonical intake already present; missing fee not_international_view. 001121E (de270d8f), 032335A (f2751ce9), 102187B (3e128987) existing fee controls no internationally qualified new extraction and no 2027 intake. 084260G evidence 89841077-5792-4c03-a820-849e2d8993fa signed course_ids=[] and unbound to active course; no eligible write.
 - Outer afdf2744 still to settle; poll only. No valid new intake receipts. 
+
+
+### 21/12/2026, 12:30:41 AEDT · UTS UA-22 owning FieldConfig exact remaining-key referral (interim, outer request running)
+After native cycle, bounded field picture still has 318 non-class-1 field/course keys (links 68, fee 109, intake 141). This is a referral for source/binding/config investigation, not a declaration of source absence, not approval to capture by UniAdmit. Class 2/3 signed/proof corrections; class 4 bound pages inspect reader layouts, identity and international/year/basis/calendar; class 5 evidence-linked without bound page inspect official exact source and use owning lane governed capture if missing. Current signed existing candidate controls must not be replayed. Held 119217F as above. All 15 sampled controls: Website and Zoho match identity, fee presentation, link and dated-intake sets; all 15 canonical intake sets agree with both, historical exceptions as above; five PhD fees remain regulatory fallback, 084099M and 119217F also fallback. Three fresh existing first-year fee controls and 087783M retain basis_label first_year with consumer basis unspecified rather than annualised. No fresh write to sample yet. Exact keys below (course code: course UUID @ current linked evidence UUID, dash if none).
+
+**fees · 2 extracted on current reader, not admitted (5)**
+
+- 110080B: `58d57bb3-c971-475a-939f-57b04a7f14e3` @ `745ea0d3-4fe0-4488-98c8-27b189553d6f`
+- 110081A: `ba5f747e-ffef-4492-a05b-8715c7acf1db` @ `2411109c-f00b-4de7-9c1f-e0cf90c98516`
+- 110082M: `399b014f-ae2d-472c-883b-2562b346c5b0` @ `4eeb4555-6116-4243-8a50-8f1d6a49d5b0`
+- 110083K: `cd6e7226-009c-4f63-9a56-337b0ccf4622` @ `4e5a4c38-119e-4973-8602-2067743e137d`
+- 110095F: `c086d00a-43a2-4630-97bb-1bc274893257` @ `0337e77b-0039-4118-81e3-91e0cc395bfd`
+
+**fees · 4 stored page bound, nothing extracted (44)**
+
+- 008663G: `42c9ca15-0812-4f6f-8a13-932d12a78429` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 008681E: `c3af2353-d670-4c68-974b-36d138fd8294` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 009469A: `4bd9b23a-4165-4045-b345-30d16bfd55f9` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 032320G: `fa7f39d3-8a9a-47ba-bc5e-4e6944e052de` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 036570B: `c712a729-9d5e-4e93-b19e-d437b040403c` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 058666A: `3ddc3cd0-d54b-402c-b967-f06a82619e24` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 077342G: `a4a01b86-510f-4261-ac20-a0b805196f0a` @ `02fa5856-eb43-40ec-b15a-868bcee1809b`
+- 082432G: `7684407b-b4bc-4911-9dd3-5989854e1aef` @ `6d0f06ba-7bec-43ea-806c-48a4bb03097b`
+- 084099M: `24ddd014-2b2e-4fb7-bdc1-df2e43d70ef8` @ `9ec46024-b343-45cc-a967-cf344e0f940d`
+- 084259M: `8e92e3fa-c846-476a-b652-38ba527e5177` @ `c2bded19-4979-4435-85c3-0188cc921538`
+- 085255G: `5c55db72-bc22-401d-a7e8-2118986724dd` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 092521B: `5a93f58e-eafe-4aee-b684-259820bb7454` @ `a905a1ac-9e33-447e-bf10-1c7b282dcddf`
+- 098058E: `8a09323b-b411-44a2-968d-892d615589b7` @ `b8e87f6b-cacd-4422-9f61-bece6235c3d6`
+- 098063G: `ea77b867-65a1-4dbc-898a-0a389a4c5220` @ `db5e87db-396b-4ecc-8702-f3dcb7b2e331`
+- 102188A: `368d0c03-3bc4-4141-825d-84e66c418e12` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110084J: `122fe471-ef3c-4c85-a9c4-614d3ab3e20d` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110085H: `d327f2ad-233b-48ba-b560-38fa79eb7ab2` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110086G: `1de045ff-6c98-4edd-84aa-e6c709fea5e8` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110087F: `490ab98a-26df-40ba-b1ba-aff14dacc321` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110089D: `1df15296-fa2e-49f2-8e09-aef7ec6479f8` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110090M: `920d0ba1-898b-46ad-b39c-93d9beb67855` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110091K: `04bbb739-c172-43e1-a40e-d15c48967aa5` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110092J: `55fe1695-e92a-485f-a4cc-0841367ead93` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110093H: `a559fc29-f42f-4e73-b141-7ed9ef1c7db2` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110094G: `5709e285-8006-468d-af9b-db2a4d12c90b` @ `e5f54d0e-963c-49ff-9906-41c819629f32`
+- 110096E: `8badf5d0-5f6d-41b1-90a2-762ae98b4d52` @ `e5f54d0e-963c-49ff-9906-41c819629f32`
+- 110461M: `d3f5b297-1808-4e7a-92f4-8bff976c25f8` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 112843C: `7e1fdb31-28b6-450e-a99c-0c99763639d5` @ `70babec5-fa77-414c-af89-3957c042d022`
+- 113415D: `93e2a59d-1b24-453a-a6d8-f2980d3d770d` @ `618f9fdf-c018-4fd8-8f34-c8db967bf7c8`
+- 113416C: `9a652ea8-19fc-4d5c-aa31-1353eb4206d1` @ `62a05d62-3de2-4567-8f10-c7a8c192d166`
+- 113417B: `c867ecba-bdd3-4576-b65e-d9255892f403` @ `df9ba425-ed83-4a9c-a270-49b3107a68bd`
+- 113418A: `f8ad1ecc-19f4-41de-9e6e-942bdfa1ce08` @ `514c03c1-4a43-496c-8df5-ef7bd0cf1015`
+- 113420G: `55ac0407-2d1f-454e-99b0-87ab112700cc` @ `13444a83-54e6-49b0-be58-5f137008088d`
+- 113421F: `5542fe5a-a9f0-4a4e-a212-2fad7b001803` @ `0bdd1982-0674-4a48-a194-4fa4e725d4e1`
+- 113423D: `8b48ae92-8476-41e4-963a-169a728870d2` @ `ff5938d2-e61f-48fd-abfe-c9d82f0e2572`
+- 113535G: `b68e4c6b-284c-4e6b-830e-f98c9479a8a8` @ `8fa38d4a-ca1e-436f-9f60-6f640599cea4`
+- 116223K: `9c2b1393-3bc3-4f30-b615-6857ed0ebe02` @ `bb131610-4670-42f0-bada-b70b4b2839cb`
+- 116837B: `c5bdf67d-6631-4204-9628-3e6abeceb3e4` @ `7d5d3bf6-0a95-49cc-9552-062480f12f5a`
+- 116839M: `91636e84-e6cf-4f3a-ad2f-315138b4cb72` @ `e0d656b6-3303-4522-8542-4cf655a2eae7`
+- 116840G: `2f651e10-72e0-423b-8ed0-0815e220d4b3` @ `68f7db65-f562-4473-88dc-1807a3e46028`
+- 116841F: `af656aeb-1ab4-4ff6-a631-d4721b5b046b` @ `9a0b938c-981f-4bdf-940e-52fe6818dca2`
+- 117553F: `1e7c9730-8583-438a-b513-b2443857d6c0` @ `0aaf7de0-9d66-47af-8d1e-48a621edd156`
+- 119205K: `f4511000-b258-4a03-92fb-bda5c0401bf7` @ `35fb4140-66df-4c82-a024-364bdf16d785`
+- 119217F: `8683dd0e-8ab0-4dd4-8754-060bb2d3cde6` @ `f602f072-10a9-4b7c-8c8a-a424d95cf53c`
+
+**fees · 5 evidence linked, no bound page (60)**
+
+- 0100399: `bd153697-0612-45d1-8796-f876cd632ded` @ `-`
+- 012083D: `ddd4eebe-deb0-4484-9945-8747550ebbb3` @ `-`
+- 018126E: `c1075f01-184b-447a-af76-0fa4a4733e99` @ `-`
+- 025688A: `763484dc-3050-4c71-88c0-76a1eb38c10e` @ `-`
+- 032316D: `fa994bb5-fe26-4c42-a24a-bc0ebd4c1115` @ `-`
+- 032334B: `496c06ab-46ce-4a2a-9399-901794caaa96` @ `-`
+- 036577F: `0c374026-6f28-45c7-a5cd-2c987451d169` @ `-`
+- 058221G: `ab37b074-6040-4b22-9ad5-7cc058c23d9a` @ `-`
+- 059726G: `2028691a-4dd1-4fb9-b415-2a9d8054d57d` @ `-`
+- 063721A: `b644109c-6fb8-43bc-b12e-130331c9df45` @ `-`
+- 071646G: `82207ec0-0431-4735-9515-e65f598b38d0` @ `-`
+- 071750G: `863b9677-bb84-4450-8387-3165f9b08fde` @ `-`
+- 075569E: `27d3b550-f321-4191-bc77-0b04b2284354` @ `-`
+- 075570A: `94656386-c6ec-4569-9fc6-89b28499f126` @ `-`
+- 077341J: `74e9a679-1bfd-4d7c-8c59-f8051448c8a6` @ `-`
+- 080271C: `8fbb64f0-5b13-44f0-b9c0-2682ec46b441` @ `-`
+- 081089D: `9d1fd904-052a-4861-a26a-63f4d2b2dd98` @ `-`
+- 082433G: `6c60ad74-cba8-4b8f-a79c-2d7e156bdd54` @ `-`
+- 084253F: `36988455-40ba-403c-8077-a5e8a4c558bc` @ `-`
+- 086291F: `233ede76-9e22-49ff-b914-c89f9aade3a6` @ `-`
+- 088013A: `2f04ccc1-7b15-49fd-a0ae-fc03a2802a50` @ `-`
+- 088876J: `e2366a93-b292-4abe-91bf-f32db4f0d74c` @ `-`
+- 088932F: `049032b5-a93f-448e-b0c9-9e7620ba4e69` @ `-`
+- 096326F: `a5705d57-aeb1-4bb2-8fd2-0f03176546da` @ `-`
+- 098053K: `07cdbb8b-d064-4d24-825c-3ad62814f982` @ `-`
+- 098054J: `bbc1da05-c119-46f5-a437-646eca41ef08` @ `-`
+- 098055G: `0e340da8-4a38-4ab5-bb4b-d96fbef1d408` @ `-`
+- 098165B: `3b03868b-693c-4bc6-ad04-36985647c9c4` @ `-`
+- 098166A: `1564cd8b-e6b0-4f9b-94e4-0be7b5dfde8c` @ `-`
+- 098503M: `3deedbea-65ec-45eb-9c79-1fdeb7b7c9fa` @ `-`
+- 098504K: `7934b424-b1ee-4f61-8b06-7c622664c09f` @ `-`
+- 102951D: `a6272a13-c0a1-4438-9458-4661b2c04e68` @ `-`
+- 107468H: `cf27e0a6-c105-4f43-bfbc-a7498b844f20` @ `-`
+- 107469G: `c3a5f458-b598-4500-a6ce-719731134bd4` @ `-`
+- 109000F: `a9f94341-7152-4a92-98a9-fda3357f257e` @ `-`
+- 109001E: `e3286cc6-1cce-4af1-aca0-96d7a6ee67d9` @ `-`
+- 109002D: `79d17be4-ea5b-46e9-9294-9354056bc157` @ `-`
+- 109003C: `f95872ad-97d1-48de-addb-eb5d7359dffd` @ `-`
+- 110088E: `335a8904-6cca-4d03-8b08-4ddbac404f0b` @ `-`
+- 110893J: `4e279809-32b3-44d3-8a72-76a2d000c3ff` @ `-`
+- 110894H: `4ba7e546-af48-41af-8601-dc62ee809e1b` @ `-`
+- 111249G: `38a9e097-827b-4a99-b76d-738895fb4022` @ `-`
+- 113422E: `ac79029e-e66f-4326-bbdf-f04b67e4c56a` @ `-`
+- 114585M: `dd5f7176-0ca9-462c-b399-4f05d06c5e67` @ `-`
+- 116219F: `ca35b14e-7edb-4a1b-a170-d2ad77ffb2eb` @ `-`
+- 116220B: `040cc16a-a73e-4ee6-beeb-6f6542766163` @ `-`
+- 116226G: `c5f8e2f6-2ed7-4881-ba91-3b0935e1a2bf` @ `-`
+- 116587D: `5fb2c175-b8f1-4781-88f1-4840648e443c` @ `-`
+- 116589B: `e07434de-81d6-4c74-b77d-7ff7516e8b1a` @ `-`
+- 116597B: `e5737249-e17f-4931-b358-cc8791eba9f0` @ `-`
+- 118275D: `3c145a72-c9f3-4585-a56d-9f84d3bc3563` @ `-`
+- 118288K: `7aa547ec-187a-436e-8cbd-00f9302c38e8` @ `-`
+- 118356C: `77b90e9c-c8b1-4d57-ad4a-40749b12d38f` @ `-`
+- 118358A: `9d09f1b1-10a6-477a-8281-9f050a08add4` @ `-`
+- 119210B: `96d81829-fee7-4ed8-8966-5fa87d9f8cc6` @ `-`
+- 119212M: `6693d1e3-a2a6-4c42-a8dc-892c99d11193` @ `-`
+- 119213K: `1c98fca7-095b-4966-a9c2-12172c70aaee` @ `-`
+- 119215H: `891e026e-638c-4eb9-a299-aed7d19b83ee` @ `-`
+- 119216G: `d35b3bb6-d3f3-4c06-a5a8-d7e51d335f37` @ `-`
+- 121205C: `4e29f6ae-1307-4913-a409-18354c311ff4` @ `-`
+
+**intakes · 3 extracted on an older reader only (2)**
+
+- 116838A: `ce22913e-d4c5-4de0-93ae-57067c5b55b5` @ `0653f8eb-0c3d-40b2-af16-c2d1a49ac3ba`
+- 117554E: `fc5f657d-f0ae-4253-a06a-a3a8b668a01f` @ `0653f8eb-0c3d-40b2-af16-c2d1a49ac3ba`
+
+**intakes · 4 stored page bound, nothing extracted (77)**
+
+- 001121E: `ce05727c-318f-42d9-94c5-0bd699fd8623` @ `de270d8f-2d4a-40db-80ac-66972a62e8bd`
+- 006407F: `d918a4b8-34d7-4170-98ad-15b0cdc895a5` @ `b0d5c31b-c4c2-4a1a-8263-f3645b58485b`
+- 008663G: `42c9ca15-0812-4f6f-8a13-932d12a78429` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 008672F: `68ac2049-7c2a-4485-8b54-4fcaf3834347` @ `de04b75b-72e0-4b43-9365-5e931b2e6649`
+- 008674D: `a08ce813-41ad-48bc-b03e-e6fbb40e1cd1` @ `2d34d405-26dd-4185-8b4e-eb33c50b5f24`
+- 008681E: `c3af2353-d670-4c68-974b-36d138fd8294` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 009468B: `f62a73f2-9784-4cb0-9a0a-9b01c5f1daab` @ `45478733-e664-4819-ac1e-ae3edec85ef8`
+- 009469A: `4bd9b23a-4165-4045-b345-30d16bfd55f9` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 0100293: `70c1a18b-a924-486a-b1af-c7c490f9e793` @ `6d20cdb8-146e-445a-8b48-8e4ecfb9b20a`
+- 0100449: `b2c65d53-1810-41ce-b0f6-10dcea95e1ed` @ `e1268b67-6a3e-49b4-a79d-564dd98f99d0`
+- 028886D: `d099558b-48cf-4cfc-8eab-d61c099ff70a` @ `923fb6d1-f099-49f4-be4d-99eddb8c1f9d`
+- 030867M: `621cf651-93bb-4bd6-a657-34886c588943` @ `df689b10-6d8e-430f-8697-a85c71e5846c`
+- 030869J: `66a12351-be3c-47fb-9a9b-6105b5d8b0df` @ `82e69619-fae8-49da-94ae-9cdc4171008a`
+- 032320G: `fa7f39d3-8a9a-47ba-bc5e-4e6944e052de` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 032335A: `940d8551-61c5-4eba-8728-12b2dc9bf9a8` @ `f2751ce9-aa9c-40c4-84f1-ce97aa35c9c4`
+- 032336M: `d33f4447-9ac7-4ba5-a62c-ee1efc235880` @ `c38ad77d-a719-4a29-b89f-c42f28d615ae`
+- 036570B: `c712a729-9d5e-4e93-b19e-d437b040403c` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 052679M: `11fbe701-f714-40c1-ab7a-3a6a9a7023e0` @ `1e5fe5b1-6d02-4bd4-8ab7-20c2e13da86d`
+- 052680G: `57edb744-1010-4ecb-b41b-5e9798fb0e8e` @ `0e9e2c97-9211-4011-8004-65831c25af26`
+- 055629G: `4fc3f178-0c97-4b31-9124-f069ecf5213c` @ `ef21cd35-1543-4cdd-aa69-09b20ffa837c`
+- 058666A: `3ddc3cd0-d54b-402c-b967-f06a82619e24` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 075277F: `8209d195-ee0b-4809-8860-7ce8fadd6713` @ `9a0e30e3-383d-4610-940a-1b97a5bb4c1b`
+- 076138J: `b56ebea4-7d1d-43f4-9cb6-fb308f488a1d` @ `f7f28255-efda-41c8-8811-79b0258a4abf`
+- 076139G: `7969cb47-7b22-4986-88e5-15d8f1eb140a` @ `efbd5259-f806-4bec-b09b-0710f4887f3e`
+- 080272B: `db9bcdd7-d3b1-40a2-af4e-172c9f4aaf1e` @ `d8cc5335-e50d-4ffd-bf22-db00e48688cb`
+- 082432G: `7684407b-b4bc-4911-9dd3-5989854e1aef` @ `6d0f06ba-7bec-43ea-806c-48a4bb03097b`
+- 085255G: `5c55db72-bc22-401d-a7e8-2118986724dd` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 086292E: `6aa41d57-6b7b-456a-989c-e43c7e20e204` @ `c62baed9-d0a8-4a6c-83a5-1b26405060f4`
+- 091974C: `4ec284e1-c156-4695-9b9a-d4ad3de3ad06` @ `82784fc6-4786-464a-9bcc-7f0e56a7d8c8`
+- 092411G: `6f4ed07d-bd58-45e0-8d3e-efc5bd2a3d6c` @ `f74945df-1ccb-416c-ab9a-81954f1f6605`
+- 092412G: `7045de90-d58c-43bb-8a76-c44b8bf30144` @ `c251f6b8-9705-4d54-babc-7e0da3df7752`
+- 092521B: `5a93f58e-eafe-4aee-b684-259820bb7454` @ `a905a1ac-9e33-447e-bf10-1c7b282dcddf`
+- 098058E: `8a09323b-b411-44a2-968d-892d615589b7` @ `b8e87f6b-cacd-4422-9f61-bece6235c3d6`
+- 098063G: `ea77b867-65a1-4dbc-898a-0a389a4c5220` @ `db5e87db-396b-4ecc-8702-f3dcb7b2e331`
+- 098375C: `dbba4d75-8b01-47ad-a39d-a09cbce767ca` @ `d43ccd3f-76c2-417d-ac49-f51fc72036a2`
+- 098382D: `a4e89c49-6a38-4d96-baa4-3a11b3c6c150` @ `37fc7cab-72db-461c-be4f-72d52a96d473`
+- 098418G: `d2c52cb1-9e45-47e3-ab15-a0593aaaddfa` @ `1dc281aa-1d9f-4b04-ab32-e3e500159f1c`
+- 099357G: `41eab9af-b099-4cda-96bc-87392f6755f3` @ `69f61761-73b4-4f2a-b893-5ba70ce6cb9d`
+- 102187B: `b7368f9e-9d50-4880-917f-0bb7cef68848` @ `3e128987-bd74-4e18-98b4-3e09dfa549cc`
+- 102188A: `368d0c03-3bc4-4141-825d-84e66c418e12` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 106874B: `50d74a3e-d787-4fca-af4a-78e78b3aea90` @ `9dc0ae17-d1f4-478e-b581-4683d1debc41`
+- 109388C: `6e9bd06c-b79f-4bf0-89ef-39d6c149f22c` @ `77cb7596-b47e-4706-b4b3-fdd677bbe6d1`
+- 110080B: `58d57bb3-c971-475a-939f-57b04a7f14e3` @ `745ea0d3-4fe0-4488-98c8-27b189553d6f`
+- 110081A: `ba5f747e-ffef-4492-a05b-8715c7acf1db` @ `2411109c-f00b-4de7-9c1f-e0cf90c98516`
+- 110082M: `399b014f-ae2d-472c-883b-2562b346c5b0` @ `4eeb4555-6116-4243-8a50-8f1d6a49d5b0`
+- 110083K: `cd6e7226-009c-4f63-9a56-337b0ccf4622` @ `4e5a4c38-119e-4973-8602-2067743e137d`
+- 110084J: `122fe471-ef3c-4c85-a9c4-614d3ab3e20d` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110085H: `d327f2ad-233b-48ba-b560-38fa79eb7ab2` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110086G: `1de045ff-6c98-4edd-84aa-e6c709fea5e8` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110087F: `490ab98a-26df-40ba-b1ba-aff14dacc321` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110089D: `1df15296-fa2e-49f2-8e09-aef7ec6479f8` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110090M: `920d0ba1-898b-46ad-b39c-93d9beb67855` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110091K: `04bbb739-c172-43e1-a40e-d15c48967aa5` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110092J: `55fe1695-e92a-485f-a4cc-0841367ead93` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110093H: `a559fc29-f42f-4e73-b141-7ed9ef1c7db2` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 110094G: `5709e285-8006-468d-af9b-db2a4d12c90b` @ `e5f54d0e-963c-49ff-9906-41c819629f32`
+- 110095F: `c086d00a-43a2-4630-97bb-1bc274893257` @ `0337e77b-0039-4118-81e3-91e0cc395bfd`
+- 110096E: `8badf5d0-5f6d-41b1-90a2-762ae98b4d52` @ `e5f54d0e-963c-49ff-9906-41c819629f32`
+- 110461M: `d3f5b297-1808-4e7a-92f4-8bff976c25f8` @ `47886186-a97b-4e51-8c8e-69a0ffc9f62e`
+- 112843C: `7e1fdb31-28b6-450e-a99c-0c99763639d5` @ `70babec5-fa77-414c-af89-3957c042d022`
+- 113305K: `2aeb3ab9-2035-420d-b5ac-0beddf6632ee` @ `5a7ffbba-5e57-483f-88be-ad58c4c74a9a`
+- 115508E: `232a5b5c-3793-4028-9a68-d021d122d6ed` @ `baea1f88-17b9-4d49-8536-13efc31c9f90`
+- 116223K: `9c2b1393-3bc3-4f30-b615-6857ed0ebe02` @ `bb131610-4670-42f0-bada-b70b4b2839cb`
+- 116583H: `1c9d9376-8039-43d1-a408-b3a4f1233957` @ `d819815e-1faf-4fcc-a386-d8b674eed51e`
+- 116585F: `b0284184-a665-4a98-9289-479f3716111c` @ `35fb4140-66df-4c82-a024-364bdf16d785`
+- 116586E: `38ad8fac-f633-486b-b811-e66fd86436a1` @ `44214535-3ccb-4107-a6d7-41c738bad421`
+- 116588C: `aef67adc-37ea-4e4b-8d5c-30b1b70369ba` @ `c006a38d-d981-4a65-acec-30b038ba1eff`
+- 116590J: `f1ae5c67-3737-4686-b6ca-bd981b3c607f` @ `ab51c868-81f7-4c01-86d5-162d7387e9eb`
+- 116591H: `a47f9f8b-eb28-43a3-97db-693de4e3538d` @ `386de6ab-8da1-4d27-8c5e-a21f8466de01`
+- 116592G: `3f16e646-cf2d-4555-a255-d24a6a2078a4` @ `8e3091d3-b84a-45d5-bdd8-9acd4f5b4a2d`
+- 116593F: `bb31df99-cfc5-40e5-9eda-86ebd180486d` @ `2ed73920-60ee-4aa3-9b01-e04485a92c2f`
+- 116594E: `39db13a6-619c-460e-b1c3-76820260bed9` @ `c953e28a-faf3-4843-8f41-39a370eda43d`
+- 116595D: `ed6a4b70-675a-4614-8103-d51b6c6542ba` @ `0b28ddf2-9926-4b35-b516-428771eaabf6`
+- 116596C: `1364c346-f49b-4750-a468-e7bf4c07b10b` @ `464e95fc-4182-45ec-8096-526dd37c54f5`
+- 116598A: `0061b324-01cc-49f8-ad55-1944fb3aa77e` @ `15d148a0-27a9-4097-864d-015fcc82cfd4`
+- 118354E: `40fbcb18-6692-4302-b881-9b51ac1691c0` @ `534d28f6-c459-457f-a59c-5bc44afd0370`
+- 118357B: `8d5a551b-03be-4183-b87a-3e4c9c99a58f` @ `9acdc230-2bb2-4607-9c16-45b97e922420`
+
+**intakes · 5 evidence linked, no bound page (62)**
+
+- 0100399: `bd153697-0612-45d1-8796-f876cd632ded` @ `-`
+- 012083D: `ddd4eebe-deb0-4484-9945-8747550ebbb3` @ `-`
+- 018126E: `c1075f01-184b-447a-af76-0fa4a4733e99` @ `-`
+- 025688A: `763484dc-3050-4c71-88c0-76a1eb38c10e` @ `-`
+- 032316D: `fa994bb5-fe26-4c42-a24a-bc0ebd4c1115` @ `-`
+- 032334B: `496c06ab-46ce-4a2a-9399-901794caaa96` @ `-`
+- 036577F: `0c374026-6f28-45c7-a5cd-2c987451d169` @ `-`
+- 058221G: `ab37b074-6040-4b22-9ad5-7cc058c23d9a` @ `-`
+- 059726G: `2028691a-4dd1-4fb9-b415-2a9d8054d57d` @ `-`
+- 063721A: `b644109c-6fb8-43bc-b12e-130331c9df45` @ `-`
+- 071646G: `82207ec0-0431-4735-9515-e65f598b38d0` @ `-`
+- 071750G: `863b9677-bb84-4450-8387-3165f9b08fde` @ `-`
+- 075569E: `27d3b550-f321-4191-bc77-0b04b2284354` @ `-`
+- 075570A: `94656386-c6ec-4569-9fc6-89b28499f126` @ `-`
+- 077341J: `74e9a679-1bfd-4d7c-8c59-f8051448c8a6` @ `-`
+- 080271C: `8fbb64f0-5b13-44f0-b9c0-2682ec46b441` @ `-`
+- 081089D: `9d1fd904-052a-4861-a26a-63f4d2b2dd98` @ `-`
+- 082433G: `6c60ad74-cba8-4b8f-a79c-2d7e156bdd54` @ `-`
+- 084253F: `36988455-40ba-403c-8077-a5e8a4c558bc` @ `-`
+- 086291F: `233ede76-9e22-49ff-b914-c89f9aade3a6` @ `-`
+- 088013A: `2f04ccc1-7b15-49fd-a0ae-fc03a2802a50` @ `-`
+- 088876J: `e2366a93-b292-4abe-91bf-f32db4f0d74c` @ `-`
+- 088932F: `049032b5-a93f-448e-b0c9-9e7620ba4e69` @ `-`
+- 096326F: `a5705d57-aeb1-4bb2-8fd2-0f03176546da` @ `-`
+- 098053K: `07cdbb8b-d064-4d24-825c-3ad62814f982` @ `-`
+- 098054J: `bbc1da05-c119-46f5-a437-646eca41ef08` @ `-`
+- 098055G: `0e340da8-4a38-4ab5-bb4b-d96fbef1d408` @ `-`
+- 098165B: `3b03868b-693c-4bc6-ad04-36985647c9c4` @ `-`
+- 098166A: `1564cd8b-e6b0-4f9b-94e4-0be7b5dfde8c` @ `-`
+- 098503M: `3deedbea-65ec-45eb-9c79-1fdeb7b7c9fa` @ `-`
+- 098504K: `7934b424-b1ee-4f61-8b06-7c622664c09f` @ `-`
+- 102566B: `3d4b7854-42b8-4e94-8dbb-095685c52782` @ `-`
+- 102951D: `a6272a13-c0a1-4438-9458-4661b2c04e68` @ `-`
+- 107468H: `cf27e0a6-c105-4f43-bfbc-a7498b844f20` @ `-`
+- 107469G: `c3a5f458-b598-4500-a6ce-719731134bd4` @ `-`
+- 109000F: `a9f94341-7152-4a92-98a9-fda3357f257e` @ `-`
+- 109001E: `e3286cc6-1cce-4af1-aca0-96d7a6ee67d9` @ `-`
+- 109002D: `79d17be4-ea5b-46e9-9294-9354056bc157` @ `-`
+- 109003C: `f95872ad-97d1-48de-addb-eb5d7359dffd` @ `-`
+- 110088E: `335a8904-6cca-4d03-8b08-4ddbac404f0b` @ `-`
+- 110893J: `4e279809-32b3-44d3-8a72-76a2d000c3ff` @ `-`
+- 110894H: `4ba7e546-af48-41af-8601-dc62ee809e1b` @ `-`
+- 111249G: `38a9e097-827b-4a99-b76d-738895fb4022` @ `-`
+- 113422E: `ac79029e-e66f-4326-bbdf-f04b67e4c56a` @ `-`
+- 114585M: `dd5f7176-0ca9-462c-b399-4f05d06c5e67` @ `-`
+- 116219F: `ca35b14e-7edb-4a1b-a170-d2ad77ffb2eb` @ `-`
+- 116220B: `040cc16a-a73e-4ee6-beeb-6f6542766163` @ `-`
+- 116226G: `c5f8e2f6-2ed7-4881-ba91-3b0935e1a2bf` @ `-`
+- 116582J: `25344215-432f-476b-8e78-729445fb7676` @ `-`
+- 116587D: `5fb2c175-b8f1-4781-88f1-4840648e443c` @ `-`
+- 116589B: `e07434de-81d6-4c74-b77d-7ff7516e8b1a` @ `-`
+- 116597B: `e5737249-e17f-4931-b358-cc8791eba9f0` @ `-`
+- 118275D: `3c145a72-c9f3-4585-a56d-9f84d3bc3563` @ `-`
+- 118288K: `7aa547ec-187a-436e-8cbd-00f9302c38e8` @ `-`
+- 118356C: `77b90e9c-c8b1-4d57-ad4a-40749b12d38f` @ `-`
+- 118358A: `9d09f1b1-10a6-477a-8281-9f050a08add4` @ `-`
+- 119210B: `96d81829-fee7-4ed8-8966-5fa87d9f8cc6` @ `-`
+- 119212M: `6693d1e3-a2a6-4c42-a8dc-892c99d11193` @ `-`
+- 119213K: `1c98fca7-095b-4966-a9c2-12172c70aaee` @ `-`
+- 119215H: `891e026e-638c-4eb9-a299-aed7d19b83ee` @ `-`
+- 119216G: `d35b3bb6-d3f3-4c06-a5a8-d7e51d335f37` @ `-`
+- 121205C: `4e29f6ae-1307-4913-a409-18354c311ff4` @ `-`
+
+**links · 2 extracted on current reader, not admitted (1)**
+
+- 119217F: `8683dd0e-8ab0-4dd4-8754-060bb2d3cde6` @ `f602f072-10a9-4b7c-8c8a-a424d95cf53c`
+
+**links · 4 stored page bound, nothing extracted (1)**
+
+- 082432G: `7684407b-b4bc-4911-9dd3-5989854e1aef` @ `6d0f06ba-7bec-43ea-806c-48a4bb03097b`
+
+**links · 5 evidence linked, no bound page (66)**
+
+- 0100399: `bd153697-0612-45d1-8796-f876cd632ded` @ `-`
+- 012083D: `ddd4eebe-deb0-4484-9945-8747550ebbb3` @ `-`
+- 018126E: `c1075f01-184b-447a-af76-0fa4a4733e99` @ `-`
+- 025688A: `763484dc-3050-4c71-88c0-76a1eb38c10e` @ `-`
+- 032316D: `fa994bb5-fe26-4c42-a24a-bc0ebd4c1115` @ `-`
+- 032334B: `496c06ab-46ce-4a2a-9399-901794caaa96` @ `-`
+- 036577F: `0c374026-6f28-45c7-a5cd-2c987451d169` @ `-`
+- 058221G: `ab37b074-6040-4b22-9ad5-7cc058c23d9a` @ `-`
+- 059726G: `2028691a-4dd1-4fb9-b415-2a9d8054d57d` @ `-`
+- 063721A: `b644109c-6fb8-43bc-b12e-130331c9df45` @ `-`
+- 071646G: `82207ec0-0431-4735-9515-e65f598b38d0` @ `-`
+- 071750G: `863b9677-bb84-4450-8387-3165f9b08fde` @ `-`
+- 075569E: `27d3b550-f321-4191-bc77-0b04b2284354` @ `-`
+- 075570A: `94656386-c6ec-4569-9fc6-89b28499f126` @ `-`
+- 077341J: `74e9a679-1bfd-4d7c-8c59-f8051448c8a6` @ `-`
+- 080271C: `8fbb64f0-5b13-44f0-b9c0-2682ec46b441` @ `-`
+- 081089D: `9d1fd904-052a-4861-a26a-63f4d2b2dd98` @ `-`
+- 082433G: `6c60ad74-cba8-4b8f-a79c-2d7e156bdd54` @ `-`
+- 084253F: `36988455-40ba-403c-8077-a5e8a4c558bc` @ `-`
+- 086291F: `233ede76-9e22-49ff-b914-c89f9aade3a6` @ `-`
+- 088013A: `2f04ccc1-7b15-49fd-a0ae-fc03a2802a50` @ `-`
+- 088876J: `e2366a93-b292-4abe-91bf-f32db4f0d74c` @ `-`
+- 088932F: `049032b5-a93f-448e-b0c9-9e7620ba4e69` @ `-`
+- 096326F: `a5705d57-aeb1-4bb2-8fd2-0f03176546da` @ `-`
+- 098053K: `07cdbb8b-d064-4d24-825c-3ad62814f982` @ `-`
+- 098054J: `bbc1da05-c119-46f5-a437-646eca41ef08` @ `-`
+- 098165B: `3b03868b-693c-4bc6-ad04-36985647c9c4` @ `-`
+- 098166A: `1564cd8b-e6b0-4f9b-94e4-0be7b5dfde8c` @ `-`
+- 098503M: `3deedbea-65ec-45eb-9c79-1fdeb7b7c9fa` @ `-`
+- 098504K: `7934b424-b1ee-4f61-8b06-7c622664c09f` @ `-`
+- 102566B: `3d4b7854-42b8-4e94-8dbb-095685c52782` @ `-`
+- 102951D: `a6272a13-c0a1-4438-9458-4661b2c04e68` @ `-`
+- 107468H: `cf27e0a6-c105-4f43-bfbc-a7498b844f20` @ `-`
+- 107469G: `c3a5f458-b598-4500-a6ce-719731134bd4` @ `-`
+- 109000F: `a9f94341-7152-4a92-98a9-fda3357f257e` @ `-`
+- 109001E: `e3286cc6-1cce-4af1-aca0-96d7a6ee67d9` @ `-`
+- 109002D: `79d17be4-ea5b-46e9-9294-9354056bc157` @ `-`
+- 109003C: `f95872ad-97d1-48de-addb-eb5d7359dffd` @ `-`
+- 110088E: `335a8904-6cca-4d03-8b08-4ddbac404f0b` @ `-`
+- 110893J: `4e279809-32b3-44d3-8a72-76a2d000c3ff` @ `-`
+- 110894H: `4ba7e546-af48-41af-8601-dc62ee809e1b` @ `-`
+- 111249G: `38a9e097-827b-4a99-b76d-738895fb4022` @ `-`
+- 113422E: `ac79029e-e66f-4326-bbdf-f04b67e4c56a` @ `-`
+- 114585M: `dd5f7176-0ca9-462c-b399-4f05d06c5e67` @ `-`
+- 116219F: `ca35b14e-7edb-4a1b-a170-d2ad77ffb2eb` @ `-`
+- 116220B: `040cc16a-a73e-4ee6-beeb-6f6542766163` @ `-`
+- 116226G: `c5f8e2f6-2ed7-4881-ba91-3b0935e1a2bf` @ `-`
+- 116582J: `25344215-432f-476b-8e78-729445fb7676` @ `-`
+- 116587D: `5fb2c175-b8f1-4781-88f1-4840648e443c` @ `-`
+- 116589B: `e07434de-81d6-4c74-b77d-7ff7516e8b1a` @ `-`
+- 116597B: `e5737249-e17f-4931-b358-cc8791eba9f0` @ `-`
+- 118275D: `3c145a72-c9f3-4585-a56d-9f84d3bc3563` @ `-`
+- 118288K: `7aa547ec-187a-436e-8cbd-00f9302c38e8` @ `-`
+- 118356C: `77b90e9c-c8b1-4d57-ad4a-40749b12d38f` @ `-`
+- 118358A: `9d09f1b1-10a6-477a-8281-9f050a08add4` @ `-`
+- 119206J: `b89a7b4a-0bec-4bc2-a553-7c5f352cd2d0` @ `-`
+- 119207H: `6e0cc57b-f952-4db8-9ce9-39393058e70d` @ `-`
+- 119208G: `e4cd084c-2703-4260-99b3-d08a75af7c6c` @ `-`
+- 119209F: `9cf0c755-c8f5-4d0b-8d77-bcf590d16486` @ `-`
+- 119210B: `96d81829-fee7-4ed8-8966-5fa87d9f8cc6` @ `-`
+- 119212M: `6693d1e3-a2a6-4c42-a8dc-892c99d11193` @ `-`
+- 119213K: `1c98fca7-095b-4966-a9c2-12172c70aaee` @ `-`
+- 119215H: `891e026e-638c-4eb9-a299-aed7d19b83ee` @ `-`
+- 119216G: `d35b3bb6-d3f3-4c06-a5a8-d7e51d335f37` @ `-`
+- 121204D: `44539388-bb61-4afb-874b-d30323bbd4d9` @ `-`
+- 121205C: `4e29f6ae-1307-4913-a409-18354c311ff4` @ `-`
