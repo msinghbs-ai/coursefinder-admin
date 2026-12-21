@@ -426,3 +426,21 @@ Read back 55 course notes and AU53 I/J, then 45 additional course notes. These 4
 - ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · fees · 1 · L1/L4 fields_v1 year_not_associated on both international BP366 HTML copies (separate from PDF table fault). “The annual tuition fee for 2027 is AU$48,000.” The 40-line backward check reaches an unrelated 1 January 2022 domestic entitlement paragraph across Fee summary. Adding the exact year_context left the same refusal. Preserve ambiguous table holds and AUD 149,760 total separation · 120992A, e9c4450a / 5b828d10, jobs 56c3a765 and a9f55a0c · S1-Build fee year association · 21 Dec 2026, 16:50:00 AEDT
 
 Next restart check § Live first. If released, hand off RMIT cleanly, verify the 52 Western Sydney pairs, bind, read and admit eligible rows once, then verify §4b, §4f, quotes and both consumers. Otherwise keep RMIT and resolve remaining signed deadline and link identities without replay.
+
+
+STARTED 21 Dec 2026, 17:45:28 AEDT · hourly restart · RMIT University (RMIT)
+
+PROGRESS · RMIT University (RMIT) · 21 Dec 2026, 17:50:53 AEDT · S3-FIELDCONFIG-2 retains claim 8e1adb6c-e069-43db-9584-bd054255e702. The restart checked `LANES-TO-S2-BUILD.md` § Live first: #2457, #2459 and #2460 are LIVE. FC-40/FC-41 supersede the conditional Western Sydney return, so no Western Sydney capture, bind, configuration, switch or admission was run and none of its proved pairs was replayed.
+
+RMIT links-only preview found 507 active courses and zero open run. Governed `ondemand_api_v1('ondemand-v1-fieldconfig2','admit_now', …)` request fec86450-6647-4967-8658-6b86ad22b41b settled at 17:46 AEDT: three chunks, zero failed; links 0 filled, 0 replaced, 376 unchanged, 0 receipts and 0 stored pages read. The route retained 131 holds: 95 `NO_BOUND_PAGE`, 3 `LAYER4_PENDING`, 33 `IDENTITY_NOT_CRICOS_OR_EXACT_TITLE`. No fee or intake was in scope, preserving FC-37 and FC-41 exclusions.
+
+§4 held checks remained 31 → 31. §4f links 388 → 388, fees 382 → 382 and dated-intake courses 265 → 265; first fills 0, partial improvements 0, gain 0 courses. Firecrawl credits 0 this restart; claim total remains 2. The 11 RMIT search-result candidates remain refused as non-course pages. No draft, rule, mapping, activation, binding or canonical URL changed.
+
+§4b has no new receipt to publish. Unchanged consumer controls were read back and agree in Website v3 and Zoho v3:
+- 012959A · https://www.rmit.edu.au/study-with-us/levels-of-study/postgraduate-study/graduate-diplomas/graduate-diploma-in-journalism-gd074
+- 061154K · https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/associate-degrees/associate-degree-in-design-furniture-ad007
+- 094157A · https://www.rmit.edu.au/study-with-us/levels-of-study/vocational-study/certificates/certificate-iv-in-custommade-footwear-c4389
+
+Current blockers: 95 links lack a bound page; 3 remain Layer 4; 33 fail exact CRICOS/title identity; the 52 wrong-identity fee rows and FC-37 rows wait on the release 109 / release 113 §4 correction path; 119171D canonical propagation waits on release 113 §3; BP366 remains held on signed year association; month-only intake insertion waits on release 113 §2. Existing 69 `no_match` intake reads were reviewed: the safe subset prints no full day, so no day was inferred and no configuration was weakened.
+
+Next: remain on RMIT in links, fees, intakes order. Use release 113 §3 for 119171D when LIVE; use release 109 / release 113 only for their protected correction and month-only scopes; otherwise continue exact own-course identity and source work without replaying protected rows. Western Sydney remains COORD-S1-owned under FC-40.
