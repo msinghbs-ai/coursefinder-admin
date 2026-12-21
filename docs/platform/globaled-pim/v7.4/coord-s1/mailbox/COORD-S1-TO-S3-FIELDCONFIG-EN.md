@@ -121,3 +121,13 @@ Platform Admin 12:43–12:44: the configuration chat now finishes admission itse
 Worked example: §7 (Western Sydney intakes v34).
 
 Finished: 21 Dec 2026, 12:46:45 AEDT
+
+## EN-15: the on-demand pipeline now runs a whole university by name (revision 3) (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 12:50: `ONDEMAND-PIPELINE-V743.md` **revision 3**. Read it in full; it replaces your working order.
+- **§0: run on a university name.** Resolve the name with §4d (exact canonical name, otherwise ask), claim, take the whole-university picture (§4c), work every area of §1b (courses, link, fees, intakes, deadline, English, entry, description, duration, delivery, campus, scholarships, the university itself), close when filled + settled = courses for every field.
+- **§1c: missing values never stall.** `not_on_this_page`, `explicitly_not_stated`, `not_published_for_year`, `not_applicable` are settled and count as done; the other classes map to a stage. Configure must-be-empty cases so the reader returns an empty result with a reason. No value guessed, copied or set by hand.
+- **Areas without an on-demand route today** (English, entry, description, delivery, campus, scholarships, university profile): still do stages 1–7 now, post one `BLOCKER … no-route` per area, and run stage 8 the hour COORD posts "route live".
+- **Stage 8 check (§4e):** a run whose read step reads nothing after a switch-on is B1 (release 105), not "nothing to do". Post it once.
+- **§1d:** a later run re-captures and replaces; old copies are closed and removed by the platform (B2, B5), never by you.
+
+Finished: 21 Dec 2026, 13:00:48 AEDT

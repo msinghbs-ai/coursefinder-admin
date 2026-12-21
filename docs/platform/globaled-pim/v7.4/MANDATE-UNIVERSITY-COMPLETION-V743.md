@@ -151,6 +151,7 @@ Existing lanes (S3-FieldConfig, -EN, -AE) keep their outboxes and add steps (3) 
 22. Every version is cumulative and independent; one switched-on version per university; retire the rest at switch-on.
 23. A carry-forward does not rescue rules qualified on last year's pages (0 of 28 carried on 21 Dec); build the reader on current pages.
 24. A qualification case must be bound to exactly one active course (strict scope, #2453).
+26. A university is closed when every field of every area holds a value or a settled outcome (`ONDEMAND-PIPELINE-V743.md` §0 step 5, §4c); outcomes are recorded by the platform, never by hand.
 25. A passed qualification never switches anything on by itself: the switch-on is its own call, after the §1a gates are checked (pipeline stage 7). A hand-over that waited on COORD for 40 minutes gained nothing (Western Sydney, 21 Dec): the lane now switches on and COORD audits.
 
 **Engine faults to report, never to work around**

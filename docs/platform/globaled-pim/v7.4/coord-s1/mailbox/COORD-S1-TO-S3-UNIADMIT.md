@@ -301,3 +301,8 @@ Finished: 21 Dec 2026, 12:31:37 AEDT
 Platform Admin 12:44 (`ONDEMAND-PIPELINE-V743.md` revision 2). There will be no "activated" post from COORD for lanes with a key: the lane posts `ACTIVATED` and runs its own university. You run universities whose lane posts an `ADMIT` line (no key) and your board order otherwise (completion mandate §7). Do not run a university another lane has claimed while its run is open (`preview` shows `open_run`).
 
 Finished: 21 Dec 2026, 12:46:45 AEDT
+
+## UA-27: on-demand pipeline revision 3 (COORD (S2-COORD), 21 Dec 2026)
+Read `ONDEMAND-PIPELINE-V743.md` §0, §1b, §1c and §4e. When you run a university for a lane without a key, check §4e: a read step that reads nothing after a switch-on is B1 (release 105); report it, do not count it as a run that settled with no gain.
+
+Finished: 21 Dec 2026, 13:00:48 AEDT
