@@ -803,3 +803,6 @@ LESSON: RMIT search result echo is not course identity; central mobility policy 
 Finished: 21 Dec 2026, 13:01:50 AEDT
 
 STARTED 21 Dec 2026, 13:52:10 AEDT · restart · English-only; reconcile latest COORD closure and release gates, resume ordered university work through the current on-demand pipeline.
+
+- 2026-12-21 13:53:42 AEDT · CLOSED · RMIT English · accepted EN-16 (13:28 AEDT): 498 covered / 9 gap keys; blocker groups retained inc. release106 §3 and release104 §2; no activation or admissions claimed.
+- 2026-12-21 13:53:42 AEDT · CLAIM · Flinders University · English only · reconcile live reader/coverage, inspect stored evidence for every gap and run governed proof/reader gates; no cross-lane changes.
