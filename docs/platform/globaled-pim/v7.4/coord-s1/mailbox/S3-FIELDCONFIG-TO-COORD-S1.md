@@ -3020,3 +3020,6 @@ SHEET · UNSW 2027 row 1099 and Field Configuration AU53 row 8 updated. Confirme
 LESSON · An exact-name current URL can be a successor registration. The signed printed CRICOS decides; a guarded rebind counts only after canonical and both consumers agree.
 
 RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intakes active v28; rule 460 active; HDR calendar recorded; mandatory close pictures current | +4 fees; 3 prior verified 2027 rebinds; fresh refind applied 085777C→2027/2651 receipt 440022 but consumers still old; 10 exact-name current study pages proved successor/different CRICOS and stayed held; 0 canonical gain | #2457/#2458 under review; #2460 new head e57e5942 under review, none LIVE; classifier/applicability and capture-parity lines open | continue remaining no-proof stored-sitemap candidates; do not bind successor codes, use REVIEW heads or count receipt 440022 as admission; retest 110672M only when #2458 LIVE and 106117F only when #2460 LIVE
+
+
+STARTED 21 Dec 2026, 16:23:27 AEDT · restart · resume UNSW from receipt 440022 consumer verification; reconcile only LIVE reader gates, rerun mandatory pictures, then continue the remaining stored-evidence link cohort
