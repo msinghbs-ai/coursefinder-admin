@@ -1249,3 +1249,5 @@ CLOSED 22 Dec 2026, 04:06:51 AEDT · UNSW Sydney · English · changed-source re
 
 RESTART LINE: UNSW Sydney | English | no EN pointer; fees32/intakes28 preserved; UniSQ provider rule470 retired; #4468 db1a7454 and #4470 919c3c0d | UniSQ a7a51ff5 (5 typed, raw minimum/control held); UNSW dab81835/6ee3ff5f/c1c7a9d2/1cee296e (75 associations, zero typed) | B6 typed first-fill/correction LIVE, UniSQ raw/typed parity, UNSW 94 §4(c) and 114b lifecycle sync, COORD board 43–53 audit | reopen Sydney in board order at B6 LIVE; exact retained-row P0s on governed route; otherwise only changed-source/route deltas.
 Finished: 22 Dec 2026, 04:06:54 AEDT · 53 universities 11,384 active, 10,288 existing overall covered, 1,096 gaps unchanged; 0 current EN pointers, CSU older v7, 52 off; all 53 H reasons present. 8 fresh stored reads at UniSQ, 0 new captures/credits/AI, 0 gains; no EN activation; records and lessons verified.
+
+STARTED 22 Dec 2026, 04:54:15 AEDT · restart · English-only AU53: read mandates and current coverage, check B6/governed-route changes and changed-source evidence; resume in signed board order
