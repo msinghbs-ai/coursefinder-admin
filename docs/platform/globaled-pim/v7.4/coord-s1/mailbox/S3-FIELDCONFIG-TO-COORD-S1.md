@@ -3233,3 +3233,8 @@ LESSON: Academic Year 2027 in a page selector is not an intake date, and an old 
 Finished: 21 Dec 2026, 21:39:00 AEDT
 
 STARTED 21 Dec 2026, 21:48:35 AEDT · restart · ANU: poll existing fee request ac8e09fd only, reconcile receipts/consumers and delivery closure counts, then continue the same university without replaying links
+
+
+CLOSED 21 Dec 2026, 21:54:55 AEDT · Australian National University · main FieldConfig lane · v14 current, no new draft; links 363/377 (+29 first fills, +5 replacements), fees 279/377 with four exact first-fill writer blockers, intakes 322/377 closed with 55 exact outcomes, deadline four exact qualified rows awaiting route, description 105/105 blanks classified, delivery/campus 377/377. FC-ANU-9 proved 0101474's current 2027 page prints successor CRICOS 111566E, so no current-copy rebind or description write; 091195G remains withdrawn_awaiting_person. Sheet and university record read back. Gain this checkpoint 0.
+
+CLAIM 21 Dec 2026, 21:54:55 AEDT · Avondale University · links, fees, intakes, deadline, description, delivery, campus · S3-FieldConfig · FC-46 §6 first: inspect active v13 calendar scope and replace word labels with exact ref.study_levels codes only after #2464 is LIVE; do not run a calendar-derived write before the engine gate.
