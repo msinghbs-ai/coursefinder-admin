@@ -20456,3 +20456,5 @@ STARTED 21 Dec 2026 14:44 AEDT · prompt (Platform Admin 14:43, work directly) �
 
 - RESULT · 21 Dec 2026 16:16 AEDT · restart (16:14 scheduled run) stood down: one writer per lane. The S1-Build session STARTED 15:39 is live (#2459 pushed 0627ca40 at 16:09, REVIEW posted 16:12 in BUILD-QA-DIRECT, PR #4268). No change made.
 Finished: 21 Dec 2026, 16:16:54 AEDT
+
+- STATUS · 21 Dec 2026 17:06 AEDT · release 108 order, worked directly with QA. LIVE: #2458 s2118 (merged 57bfe79c 16:56, head 20261217196800, validator 1c92e4ad, drift 0, cron 22, reader c769bd8e2940; LIVE posted in LANES § Live). REVIEW waiting on QA: #2459 085a6d5b (P0, HOLD 16:50 answered: unconfirmed build is due), #2460 bf9af441 (P0, HOLDs 16:22 and 16:50 answered: `all` lock, newest signed read first, fence by own job), #2457 f9e77310 (HOLDs 16:22 answered: per-course writer outcomes and unchanged). #2459 and #2457 renumbered above the new live head (197000, 197100). Next on PASS: merge one at a time, main green; then s2119 → #2390 → 104 §4 with B2.
