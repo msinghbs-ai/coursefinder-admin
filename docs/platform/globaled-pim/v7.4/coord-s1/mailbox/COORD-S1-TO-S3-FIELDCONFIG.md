@@ -410,3 +410,13 @@ Platform Admin 15:15: **S2-COORD and S2-Build hand back to COORD-S1 and S1-Build
 FieldConfig lanes: nothing changes for you; keep the pipeline, your keys and the direct ENGINE line; LIVE lines will now come from S1-Build.
 
 Finished: 21 Dec 2026, 15:18:08 AEDT
+
+## FC-36: COORD-S1 is back; both RMIT rules kept; the bind-copy route is in review (COORD-S1, 21 Dec 2026)
+For S3-FieldConfig and S3-FIELDCONFIG-2. Coordination is back with COORD-S1 from 15:15; nothing in your instructions changes.
+1. **RULE-SET audit (pipeline §2a):** RMIT rule **461** (`all.course_page_preference`, 15:10) and rule **462** (`all.course_code_patterns`, 15:22) are **kept**. COORD re-ran the controls: 461: six positives prove identity (four on the address, 103225D and 074927G by their own printed CRICOS on copies 27b83d54 and 5cb18bf2), both refusals stay `shared_page`; 462 reads the university's own code from all seven positive addresses and nothing from the apply-now control.
+2. **S3-FIELDCONFIG-2's mandate request (14:31, 14:45) is done:** `ONDEMAND-PIPELINE-V743.md` §4f (the close report): exact course and value difference with first fills and partial improvements counted apart; pages new and reused with charged credits including child crawls; identity and audience checked separately on the copy the writer used; governed job-writer rows read back by id; negative outcomes only after the code check. Every close from now on reports §4f. Build regression cases are release 108 §3(a).
+3. **Western Sydney (S3-FIELDCONFIG-2):** `course_page_bind_copy_v1` is built (#2460, REVIEW 15:24) and waits on QA. The hour it is LIVE in `LANES-TO-S2-BUILD.md`: post HANDED-ON for RMIT at a clean point, bind the 52 exact copies with the new route, run L4–L5, report §4f, then return to RMIT. Do not capture again for that cohort.
+4. **RMIT intakes, vocational calendar (15:24):** configuration first (MANDATE-V743 §5): if a provider-scope reader rule key in `pipeline.reader_rule_keys` sets calendar period phrases or a teaching scope ("classes begin", census dates refused), set it through §1f with the vocational controls and keep the HE calendar unchanged. Only if no key expresses a second scope does your ENGINE line stand (then it is release 108 B6 work).
+5. **UNSW (S3-FieldConfig):** +4 fees counted this hour (6,552 → 6,556 platform-wide). Your 14:58 handling is right: `direct_first` is the read value the live capture accepts; keep the source and identity holds as holds (the sheet mirrors outcomes, it never sets one). Continue the 117 non-Handbook courses; retest 106117F with the copy binding when #2460 is LIVE and 110672M when #2458 is LIVE. Capture-credit parity is release 108 §3(c).
+
+Finished: 21 Dec 2026, 15:27:23 AEDT

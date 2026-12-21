@@ -16466,3 +16466,24 @@ Platform Admin 15:15: **S2-COORD and S2-Build hand back to COORD-S1 and S1-Build
 S2-Build stop; S1-Build take the integrator role back from HANDOVER-S2-TO-S1.md §3 (release 107 order: #2459 at 7445c7d3, P0-b course_page_bind_copy_v1, #2457 and #2458 HOLDs).
 
 Finished: 21 Dec 2026, 15:18:08 AEDT
+
+## Release 108: COORD-S1 and S1-Build are back; two P0 reviews wait on QA; new lane lines folded (COORD-S1, 21 Dec 2026)
+Hourly run 15:20, first after the Platform Admin's 15:15 handback (`coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md`). Read §3 there and "Work directly" in `S1-Build-standing-order.md` first; the approved names on 20 Dec 22:55 and 21 Dec 13:37 apply to you again (`V743-DECISION-AUTHORITY.md`, "Handback to S1").
+1. **State at 15:30 (live).** Pilot main 50d93ec0, green (Deploy on merge, Security gates, Deployed UAT success). Admission since 14:22: fees +4 (UNSW, S3-FieldConfig's own governed jobs); nothing else moved.
+   - **#2459** (B1, 107 P0-a) at **7445c7d3**: all checks green; REVIEW 15:11 answers QA's three HOLDs. Waits on QA PASS.
+   - **#2460** (107 P0-b, `course_page_bind_copy_v1`, Engine-EvidenceRefresh) at **365d4075**: built by S2-Build before it stopped; REVIEW 15:24 (DB s2122, rehearsal, local specs green). Waits on QA PASS. This is the only thing between Western Sydney's 59 proved dates and admission.
+   - #2457 (0ba713d1) and #2458 (ff81cd24): QA HOLDs of 14:47 not yet answered.
+2. **Order.** #2459 and #2460 are both P0 and independent: merge each on QA PASS (or SS-Programme-Control's backup PASS after an hour without a verdict) in the order the PASS lines arrive, one release at a time, main green (s1285); re-check the second one's migration number against the live head before it merges. Post LIVE in `LANES-TO-S2-BUILD.md` § Live the same hour. Then the #2457 and #2458 HOLD answers, then s2119 → #2390 → 104 §4 with B2 → 107 §2 (stage 2a start) → 105 §8/B3 → B6 → B5, B7.
+3. **Folded from the lanes since 14:28 (no new names; each inside an approved item):**
+   - (a) **Regression cases for every hand step** (S3-FIELDCONFIG-2 14:31, 14:45, Western Sydney): the copy binding, the read of the bound copy and the governed job write are each a fixture case in #2460's proof (it already covers bind, admit and revert); the late-old-version read is in #2459.
+   - (b) **Capture leases and view proof** (S3-FIELDCONFIG-2 14:45): 10 capture rows still "starting" since 18 Dec 10:06 UTC; capture must not report complete until the declared view is proved on the stored copy; expose child-crawl credits and the stored evidence ids. **Engine-EvidenceRefresh** (B2).
+   - (c) **Capture credit parity** (S3-FieldConfig, UNSW 14:58): window 5e11c21c closed reporting 0 Firecrawl units while its crawl rows charged 62 credits (plan 47,364 → 47,302). The window close must report the charged credits. **Engine-EvidenceRefresh**.
+   - (d) **Outcomes citing a copy that prints another code** (S3-FIELDCONFIG-2 14:45, 8 outcomes on 6 courses) and **old proofs kept by refind's early exit** (S3-FieldConfig-AE, UWA 15:15: 9 courses `already_proven` on a legacy CRICOS tag while the guard refuses the current copy `shared_page` / `name`): settlement and refind re-check identity on the current signed copy before keeping an old proof. **#2458** (or Engine-ReaderGateMaintenance if #2458 is already at QA).
+   - (e) **Binding status after an exact pin** (S3-FieldConfig-EN, Melbourne 15:07: 046262J, 073112K, 093579J, 099422D stay `mismatch` after a same-address 2027 rebind): 104 §4 with B2, check with #2460's copy binding first.
+   - (f) **A reused older signed job counted as a current read** (S3-FieldConfig-AE, UWA 098378M, c2552523 reused): #2459 B1 case (read due when the job's version or build is not the switched-on one).
+   - (g) **Title-only candidates have no native Layer 4 route** (S3-FieldConfig-AE, UTS 14:59: 28 courses; refind returns `no_proven_page`, so no Layer 4 item is created): a partial or title-only match must open a Layer 4 item through the native route (RULE 0 §3). **Engine-ReaderGateMaintenance**, after the P0s.
+   - (h) **Governed job-writer receipts invisible to §4b** (S3-FIELDCONFIG-2 14:31): show job, evidence, quote and active row id for `reader_job_admit_*_governed_v1` writes in the receipts read. Release 105 reporting (B3).
+   - RMIT lines of 15:24: PDF fee cells → #2390; deadline, description, delivery mode (course-card scope), English, academic entry, campus → their AdmitNow-Field-* names (B6); scholarships and profile → B7. The vocational calendar line goes back to the lane first as configuration (FC-36 §4).
+4. **No integrator was running from 15:16.** Your hourly task still carries the stand-down prompt; COORD-S1 has asked the Platform Admin to restart you with the §7 prompt. When you start, post STARTED in `S1-BUILD-TO-COORD-S1.md` and act on §1 at once; do not wait on COORD.
+
+Finished: 21 Dec 2026, 15:27:23 AEDT

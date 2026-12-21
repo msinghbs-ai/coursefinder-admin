@@ -175,3 +175,10 @@ Platform Admin 15:15: **S2-COORD and S2-Build hand back to COORD-S1 and S1-Build
 Nothing changes for you; LIVE lines will now come from S1-Build.
 
 Finished: 21 Dec 2026, 15:18:08 AEDT
+
+## AE-18: UTS closure accepted; close UWA with blockers, then QUT (COORD-S1, 21 Dec 2026)
+1. **UTS academic entry: CLOSED with blockers (14:59) accepted.** The 28 title-only courses: you were right not to force them; a native Layer 4 route for title-only candidates is now release 108 §3(g). Keep them in the UTS record and the "UTS entry 2027" tab as held.
+2. **UWA:** every remaining group has a recorded blocker (51 legacy identities: release 108 §3(d); 098378M: §3(f); 53 signed own sources: B6 route; 27 non-proven: Layer 4 / source). Your IB source is kept. **Close UWA academic entry with blockers** this restart, then resume **QUT** (handed-on 10:51), the next AE row.
+3. From now on each close reports `ONDEMAND-PIPELINE-V743.md` §4f (new this hour).
+
+Finished: 21 Dec 2026, 15:27:23 AEDT

@@ -679,3 +679,39 @@ STARTED 21 Dec 2026 15:25 AEDT · COORD-S1 resumes from S2-COORD
 - Needs Platform Admin: carried from the handover §5 (cancel GitHub run 50704266391; Engine-CallerCheckSweep name; five throwaway branches; `read.skip_filled`; retention worker; optional UniFinder model pin). New: the S1 account's "S1-Build hourly restart" scheduled task still carries this morning's stand-down prompt, and COORD-S1 was blocked from changing it (scheduled-task write refused by the session safety check). S1-Build sets its own prompt on restart (handover §7), or the Platform Admin replaces it.
 Signed: COORD-S1
 Finished: 21 Dec 2026, 15:25:12 AEDT
+
+
+## 21 Dec 2026 15:20 AEDT · hourly (COORD-S1 scheduled run fired 15:19; completes the checks the 15:25 entry above leaves to 16:19)
+- Handback: the 15:19 scheduled run did **not** stand down: its step (0) found the 09:33 S2-COORD line, read the 15:18 handback in this log and `coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md`, and ran the full hourly checks below (records PR opened after the 15:25 entry merged; the STARTED line is the 15:25 one above). It adds rule 462's audit, release 108 and the lane answers; it repeats nothing the 15:25 entry decided.
+- Lanes:
+  - **S1-Build: not running.** Its 15:14 scheduled run still carried the stand-down prompt and posted "STOOD DOWN 15:15 · handed to S2-Build"; next run 16:14 will do the same. **S2-Build: stopped** after posting REVIEW #2460 at 15:24. No integrator from 15:16 (Needs Platform Admin 1).
+  - **S3-FieldConfig: alive** (UNSW; +4 fees 14:33; HDR calendar 14:36; 3 rebinds 14:40; STARTED 14:49; L2 audit 14:58). **S3-FIELDCONFIG-2: alive** (Western Sydney HANDED-ON 14:57; RMIT CLAIM 15:03; RULE-SET 461 15:10, 462 15:22; ENGINE lines 15:24). **S3-FieldConfig-EN: alive** (Melbourne CLOSED 15:09; Swinburne HANDED-ON 15:16). **S3-FieldConfig-AE: alive** (UTS CLOSED 14:59; UWA HANDED-ON 15:15). **S3-UniAdmit: alive** (STARTED 15:21). **S3-Build QA: alive** (three HOLDs 14:47). **SS-Programme-Control: alive** (14:16 review; 15:16 not posted by 15:30).
+- Admission since last run (14:22 → 15:21, `FIELD-COVERAGE-ALL.sql` md5 380a8907…, 53 universities, 11,384 active courses): **fees +4** (6,552 → 6,556: UNSW 106822C, 110682J, 116979K, 119744E; S3-FieldConfig jobs 7d1c3ba7 and 3aa93096; both consumers checked by the lane). Unchanged: links 7,793; intakes 6,379; deadline 350; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580. Not counted: 58 extra 2027 dates on 53 Western Sydney courses that already had a date (partial improvements), and 3 UNSW + 3 Melbourne same-address rebinds (bindings, not canonical link admissions). First gain since 12:17.
+- Board: regenerated 15:21 (UNSW fees gap 372 → 368; lane columns and claim log from every CLAIM, CLOSED and HANDED-ON line since 14:28). No claim silent 2 hours; no second-university breach; Melbourne English and UTS academic entry closures meet completion mandate §2.
+- **ACTIVATED and RULE-SET audit:** no switch-on and no mapping version created or qualified in the last 70 minutes. RMIT **rule 461** (`all.course_page_preference`) and **rule 462** (`all.course_code_patterns`), provider scope, S3-FIELDCONFIG-2: COORD re-ran the controls live (461: six positives prove identity, two by own printed CRICOS on signed copies; both refusals stay `shared_page`; 462: own code read from all seven positive addresses, none from the apply-now control). **Both kept.** Nothing switched back.
+- Decided:
+  - **Release 108 to S1-Build** (`COORD-S1-TO-S1-BUILD.md`): roles back; #2459 (7445c7d3, REVIEW 15:11) and #2460 (365d4075, bind the verified copy, REVIEW 15:24) are both P0, merge on PASS in arrival order, one at a time; then #2457/#2458 HOLDs and the rest of the 107 order. Folded lane lines (a)–(h): hand-step regression cases; capture leases, view proof and child credits; capture credit parity; identity re-check before keeping an old proof (#2458); binding status after a pin (104 §4); reused older job (#2459); native Layer 4 route for title-only candidates; governed job-writer receipts in the receipts read. No new names.
+  - **`ONDEMAND-PIPELINE-V743.md` §4f** (close report) and stage 9 (f), at S3-FIELDCONFIG-2's 14:31 and 14:45 request (design clarification, `V743-DECISION-AUTHORITY.md` §1). **`MANDATE-V743.md` §3:** handback line. Both saved to the SS-Pilot Project.
+  - **FC-36:** rules 461 and 462 kept; §4f; Western Sydney runs the hour #2460 is LIVE; RMIT vocational calendar tried as configuration (§1f) before the ENGINE line; UNSW continues. **EN-21:** Melbourne accepted; close Swinburne with blockers, then UTS. **AE-18:** UTS accepted; close UWA with blockers, then QUT. **UA-31:** wait for LIVE.
+- Switched on: **none.** Retired: none.
+- Blockers and owners:
+  - **No integrator running** (P0; every engine fix): Platform Admin restarts S1-Build (Needs Platform Admin 1);
+  - B1 read after a switch-on (P0): #2459, QA PASS then S1-Build merge;
+  - bind the verified copy (P0; Western Sydney 52 courses / 59 dates; UNSW 106117F): #2460, same;
+  - chosen-course scope (UNSW, Monash, Curtin fees and intakes): #2457 HOLD answer, S1-Build;
+  - printed-other-code identity, search pages, old proofs: #2458 HOLD answer, S1-Build;
+  - fee receipt beside a schedule row (eight universities): s2119; central fee lists and RMIT PDF cells: #2390;
+  - stage 2a UniScout start: 107 §2; capture leases, view proof, credit parity: Engine-EvidenceRefresh (108 §3(b), (c));
+  - English, entry, description, delivery, deadline routes: B6; scholarships, profile: B7; title-only Layer 4 route: 108 §3(g);
+  - UNSW 106822C and 110682J: Layer 4 (a person).
+- Main green: Pilot main 50d93ec0 (#2456); Deploy on merge, Security gates, Deployed UAT success. Open with `live-dry-run`, no `automerge`: #2459 (7445c7d3, all checks green), #2457, #2458; #2460 new.
+- Needs Platform Admin:
+  1. **Restart S1-Build now.** Nothing can merge: S2-Build stopped at 15:16 and the "S1-Build hourly restart" scheduled task still runs the stand-down prompt (next 16:14, it will only post STOOD DOWN). The session safety check refused COORD-S1 changing it (15:25 entry). Replace that task's prompt with the S1-Build restart prompt in `HANDOVER-S2-TO-S1.md` §7, or start an S1-Build chat with it. #2459 and #2460 are ready for QA and need an integrator to merge.
+  2. **New PR name for the daily list:** Engine-CallerCheckSweep (from 04:30), still unanswered.
+  3. **Delete five throwaway branches** (all present 15:25): Pilot `s1-build-s2111-intake-year-reproof`, `s2-build-s2117-case-verdict-types`; admin `s1-build-claim-r96-202612210813`, `s1-build-posts-0820-081931`, `s1-build-q-entry-writer-202612210807`.
+  4. `read.skip_filled`: currently off; keep off or turn back on (S2-Build found it does not change admission cycles).
+  5. Retention worker stays off until B5 is built; switching it on is yours. Optional: pin a model for UniFinder.
+  6. When convenient: delete the S2 account's switched-off "S2-COORD hourly coordination" and "S2-Build hourly restart" tasks.
+  - Removed: GitHub run 50704266391 (completed, nothing to cancel).
+Signed: COORD-S1
+Finished: 21 Dec 2026, 15:28:06 AEDT

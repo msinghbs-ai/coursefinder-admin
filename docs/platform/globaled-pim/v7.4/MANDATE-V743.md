@@ -27,6 +27,8 @@ Admit every value a university publishes, from its own stored pages, verified, a
 
 **Handover (Platform Admin, 21 Dec 2026 09:01):** the S1 account's usage is exhausted. **S2-COORD** (new chat) holds the COORD-S1 role and **S2-Build** holds the S1-Build role (sole integrator and deployer) alongside its own. Same standing orders and mailboxes: `coord-s1/2026-12-21/HANDOVER-S1-TO-S2.md`.
 
+**Handback (Platform Admin, 21 Dec 2026 15:15):** both roles return to the S1 account: **COORD-S1** coordinates again and **S1-Build** is again the sole integrator and deployer; S2-COORD and S2-Build stop (their scheduled tasks are off from 15:16). Same standing orders and mailboxes: `coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md`.
+
 ## 4. Decisions
 - **COORD-S1 decides,** without asking the Platform Admin, everything this file and the design answer. It records each decision with the reference.
 - **Fixes inside an approved item** are covered by that approval.
