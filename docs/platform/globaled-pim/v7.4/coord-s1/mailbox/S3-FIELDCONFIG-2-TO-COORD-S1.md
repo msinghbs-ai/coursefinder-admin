@@ -277,3 +277,5 @@ HANDED-ON · S3-FIELDCONFIG-2 · RMIT University (RMIT) · 21 Dec 2026, 15:55 AE
 BP366 progressed to an exact signed row proof. Original PDF aa83815e, page_text/pdf job 60b4a0b2. PDF page 4 at x=251.7 carries BP366, Bachelor of Digital Design, 288, 3.00, 96, AUD 48,000 annual and AUD 500 per credit. svc_fee_schedule_preview binds 120992A by CRICOS with action insert, 1/1 bound, zero conflicts. The scoped registration stays held and security.fee_schedule_source_register_v1 would reject held state, so there was no activation or admission. The direct ENGINE line now carries the complete proof for #2390.
 
 Next: check § Live first. If #2460 is LIVE, execute the preserved Western Sydney 52-copy bind/read/governed-admit route once and verify §4b, quotes and both consumers. Otherwise continue RMIT without replay, with #2390 BP366 extraction and release 108 B6 vocational calendar scope as the first two executable dependencies.
+
+STARTED 21 Dec 2026, 16:33:38 AEDT · restart · S3-FIELDCONFIG-2 · RMIT University (RMIT) · Check #2460 LIVE first, preserve 52 Western Sydney pairs, enforce release 109 exclusions and work remaining RMIT gaps.
