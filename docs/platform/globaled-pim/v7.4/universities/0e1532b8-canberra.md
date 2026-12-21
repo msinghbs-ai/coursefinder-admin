@@ -19,6 +19,22 @@ Switched-on versions (last live read): fees 13, intakes 13 · Older versions not
 
 ## EN section
 
+### 21 Dec 2026, 18:29:35 AEDT · EN row 27 · closed with blockers (reopen on B6 LIVE or new exact evidence)
+
+- Claimed 21 Dec 2026, 18:26:24 AEDT. Live 182 active courses; 176 covered by numeric English, 6 absent, 480 active English rows. Before→after full active-row comparison: all 182 keys and all 480 rows exactly unchanged. First fills 0, partial improvements 0; no receipts, consumer write/identity/audience checks N/A. Existing fees/intakes v13 untouched, English off, no English draft. Prior 35 exact direct numeric clauses, 33 score-parity; all-audience and valid negative cohort unproved; do not pretend numeric null candidates are negatives.
+- Current identity preview: 5 no_proven_page, 090071F already_proven on fee schedule only; no mutations. 7 stored page reads: job a6e67eb6-b31b-4b10-8e19-aaa2e4cebc06 (four new signed page reads), 7631e4fe-e9b8-48d2-88eb-7328188268b3 (one reuse; existing reader result a3603f8f-0330-496d-8152-a8147995a594); ecc13872-74dc-4c93-8d10-ec3a9d48d5a9 (two reads, 2027 v4 error/v5 502). New captured pages 0, stored pages reused unchanged 7 incl 1 signed-result reuse; Firecrawl actual 0, no window opened because previous cap reconciliation remains pending. No own positive numeric clause, so L4/L5 no new draft test; no new absence write (scope cannot be established). B6 not LIVE; COORD EN-23 and release101 §1 gate remain.
+
+| CRICOS | Exact source(s), stored | Reason for gap | Next evidence |
+|---|---|---|---|
+| 019948C | 104421b2-1149-483a-b5f9-69dbf5739ca6; 5bd76fe2-2598-4087-80e0-47f74ab464e7; a38e817c-20b4-4452-bc2d-49aabf2b9efb | no_proven_page; funding/outbound partner pages, no own code or inbound score | Find inbound non-fee exchange programme exact code and own international numeric clause |
+| 035435F | 0a4d9e52-085d-41b6-a8ca-954d46ab5f09; 006fc118-5b45-4aa7-aec2-e25c64ea20e9 | no_proven_page; inbound mobility 315AG one semester; code association unproved; meet UC requirements only, no number | Find explicit 035435F↔315AG mapping + own score or explicit central applicability |
+| 065103M | 006fc118-5b45-4aa7-aec2-e25c64ea20e9 | no_proven_page; general HDR 6.5/6.0 is not Clinical Psychology PhD-specific; exception unproved | Find current Clinical Psychology PhD registration and exact international requirement |
+| 090071F | c1f0e437-4ae0-4d49-8dad-ddb028f6ce02; b24c886c-de55-4985-a41c-d53e012df81a; bdaee6fc-404d-464f-a215-a95ff40ce8da; 006fc118-5b45-4aa7-aec2-e25c64ea20e9 | already_proven fee schedule own CRICOS and 358JA; no numeric English there; 2027 v5 502/v4 error; UCC Standard 5.5/5.5 not tied explicitly to 090071F | Find functional course-specific Diploma of Health award page or explicit policy row association; no default |
+| 114867A | e3b110ed-a8ae-456b-98a7-a017d5841481; 5bd76fe2-2598-4087-80e0-47f74ab464e7; a38e817c-20b4-4452-bc2d-49aabf2b9efb | no_proven_page; partner directory/outbound UC exchange; no own course numeric score | Find correct CRICOS programme and check audience/own numeric clause |
+| 114868M | 0a4d9e52-085d-41b6-a8ca-954d46ab5f09; 006fc118-5b45-4aa7-aec2-e25c64ea20e9 | no_proven_page; inbound full year code NAU003 not associated to 114868M; meet UC requirements only; old fee PDF unpinned | Find explicit 114868M↔NAU003 mapping and score or explicit central applicability |
+
+Sheet native read-back: Canberra course and entry tabs appended 6 each, all 144 cell values/formats matched; English row E:J/L, index H verified; K and other lanes preserved. Canberra: a live CRICOS-to-local-code crosswalk on a fee schedule can guide a stored course-page search (358JA), but failed 2027 pages and a separate tier table cannot prove a course's IELTS; inbound mobility's duration-specific local codes require exact registration association. Reject outbound partner pages; no blanket scores.
+
 ## AE section
 
 ## Switch-on log (COORD)
