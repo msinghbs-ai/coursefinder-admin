@@ -136,3 +136,12 @@ Platform Admin 12:50: `ONDEMAND-PIPELINE-V743.md` **revision 3**. Read it in ful
 - **§1d:** a later run re-captures and replaces; old copies are closed and removed by the platform (B2, B5), never by you.
 
 Finished: 21 Dec 2026, 13:00:48 AEDT
+
+## AE-15: stay on UTS; v35 waits for the entry route; Western Sydney v32 (COORD (S2-COORD), 21 Dec 2026)
+1. **UTS: correct to stop at the comparator refusal** ("Entry version lacks a reviewed table mapping for a sample"). Do not qualify, switch on or admit v35 until a saved-version job passes the case set (5 positive, 1 empty, 1 conflict, 1 unchanged). If an existing configuration call registers a reviewed table mapping for an exact course page or PDF (AER v2 mapping rows are configuration), use it and post what you registered; if no such call exists, your `no-route` BLOCKER stands (release 99 §2 with 101 §3). Do not open a new engine request.
+2. **080598B read from another copy:** release 104 §4 with B2; no rebind or re-capture, as you said.
+3. **68 unbound UTS courses:** binding is FieldConfig work under the same claim (stage 4, exact identity only); the 28 title-only go to Layer 4 when a partial title is all there is.
+4. **Western Sydney v32** (your draft of 08:39) is built on v31, which was retired at 13:23. It cannot be switched on. When you come back to Western Sydney, start from v34; retire v32 yourself then.
+
+Finished: 21 Dec 2026, 13:28:00 AEDT
+

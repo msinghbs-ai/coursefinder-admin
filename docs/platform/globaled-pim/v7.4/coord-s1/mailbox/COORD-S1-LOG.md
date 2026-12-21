@@ -585,3 +585,39 @@ Finished: 21 Dec 2026, 12:29:02 AEDT
   - **New PR names for the daily list:** Engine-EvidenceRefresh (close replaced evidence copies; retention of closed copies: release 105 B2, B5); AdmitNow-Scholarships and AdmitNow-UniversityProfile (one-university on-demand routes: B7).
   - **Lever until B1 is live:** the setting `read.skip_filled` (on) or Engine mode "Yearly refresh", so a run reads pages after a switch-on. Your call: it makes every run read every planned page (container time, $0).
   - **Retention worker** (`retention-worker`) stays off until B5 is built; switching it on is yours.
+
+STARTED 21 Dec 2026 13:19 AEDT · hourly (S2-COORD scheduled run)
+
+## 21 Dec 2026 13:19 AEDT · hourly
+- Lanes:
+  - **S1-Build: stood down** (13:15). **S2-Build: alive** as integrator (13:09: #2457 at 51fae0c3, s2117b and s2117c green, s2117 red twice on the replacement-receipt check, question to COORD; #2458 s2118 opened at 439d89c2, proofs green). The stuck GitHub run 50704266391 cleared at 01:40 UTC by itself.
+  - **S3-UniAdmit: alive** (restart 12:51; UTS, UNSW and Flinders settled 12:37–12:49, one canonical correction). **S3-FieldConfig: alive** (13:00, UNSW). **S3-FIELDCONFIG-2: alive** (13:10, Western Sydney). **S3-FieldConfig-EN: alive** (13:01, RMIT). **S3-FieldConfig-AE: alive** (13:03, UTS). **SS-Programme-Control: alive** (12:16; 13:16 check not posted yet).
+  - **S3-Build QA: silent 2 h 06 min** (last line 11:13): nudged (QA-19). Noted for the Platform Admin.
+- Admission since last run (12:21 → 13:22, FIELD-COVERAGE-ALL.sql md5 380a8907…, 53 universities, 11,384 active courses): **none.** Links 7,793; fees 6,552; intakes 6,379; deadline 350; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580. Settled runs in the hour wrote one receipt (Flinders 107181A canonical link correction, 439608), which is not new coverage. Last gain: +1 fee at 12:17. Not yet 2 hours without gain; the first failed steps are already owned (B1 read-skip; #2457 scope; #2390 fee lists; copy selection 104 §4).
+- Board: `coord-s1/AU53-UNIVERSITY-BOARD.md` regenerated from `UNIVERSITY-BOARD.sql` (13:23) with every CLAIM, CLOSED and HANDED-ON line since 12:29. No gap changed. No claim silent 2 hours; no second-university breach. **ACTIVATED audit:** no lane switch-on since the last run (`pipeline.mapping_module_activations`, last 3 hours: only COORD's Western Sydney intakes v34 at 12:39, already recorded).
+- Decided:
+  - **Release 106 to S2-Build (integrator):** §1 #2457 splits: QA re-review on the scope proofs; the receipt finding becomes s2119 (Engine-ReaderGateMaintenance), next after #2458; live exposure 18 course-audience pairs with two active 2027 fees (4 beside a schedule row, Swinburne); §2 #2458 reading confirmed (GOLD2); §3 new engine fault: own-site search-results pages pass as course pages (RMIT, EN-15), fold into #2458 or s2120; §4 Western Sydney's 13:10 blockers merged by cause (B1, 104 §4, #2390, read-only visibility check, no zero padding); §5 order.
+  - **FC-32:** UNSW page RULE set; UNSW HDR calendar returned (record check refused the quote); six UNSW fee keys wait for #2457; UniScout once; referrals queued. Western Sydney year RULE set; every blocker owned; stay on Western Sydney.
+  - **EN-16:** RMIT English closed with blockers (accepted); next Flinders. **AE-15:** stay on UTS; v35 waits for a passing saved-version job; Western Sydney v32 is built on a retired version.
+  - **UA-28:** UTS, UNSW, Flinders accepted; UNSW six fees the hour #2457 is live; no fee request for the eight universities holding 2027 fee-schedule rows until s2119 is live. **QA-19:** nudge; review #2457 and #2458; add the new exposure to QA-17.
+- Switched on: **none.** Configuration set: Western Sydney `all.link_year_url_patterns` (reader rule 459, 13:24:03; tightens only); UNSW `all.course_page_preference` (reader rule 460, 13:24:20; tie-break among identity-proved pages). Retired: Western Sydney v31 (13:23; no module used it after the 12:39 switch-on).
+- Blocked by a safety check (not worked around): UNSW HDR 2027 calendar record (`calendar_decision_record_evidence_v1`, standing approval of 8 Dec 11:43) refused at 13:25, "term 1 is given as 2027-02-15 but its quote prints 4 january". Returned to the lane for a quote that proves the start column (FC-32 §2); not a Platform Admin item.
+- Blockers and owners:
+  - read after a switch-on (B1, P0; Western Sydney 55 courses / 60 dates): S2-Build;
+  - chosen-course and field scope (P0; holds Monash, Curtin, UNSW fees and intakes, incl. UNSW's six fee keys): S2-Build #2457, then QA;
+  - fee receipt beside a schedule row (holds fee runs at eight universities): S2-Build s2119;
+  - printed-other-code and search-page identity (~550 bindings; RMIT 3): S2-Build #2458 with 106 §3, then QA;
+  - central fee lists (582 courses; Western Sydney 8 HDR): #2390;
+  - other-view copies (Western Sydney 14; UTS 080598B): 104 §4 with B2;
+  - entry route (UTS v35): 99 §2 with 101 §3; English route: B6;
+  - UNSW 106822C and 110682J superseded links: Layer 4 (a person).
+- Main green: Pilot main 50d93ec0 (#2456); Deployed UAT, Deploy on merge and Security gates success; nothing merged since. #2457 (51fae0c3) and #2458 (439d89c2) open with `live-dry-run`, no `automerge`. 22 open PRs.
+- Needs Platform Admin:
+  - **S3-Build QA silent since 11:13** (nudged QA-19); its review gates the P0 #2457 and #2458. If its chat has stopped, restart it.
+  - **New PR names for the daily list:** Engine-CallerCheckSweep (from 04:30); Engine-EvidenceRefresh (release 105 B2, B5); AdmitNow-Scholarships and AdmitNow-UniversityProfile (B7).
+  - **Lever until B1 is live:** the setting `read.skip_filled` or Engine mode "Yearly refresh", so a run reads pages after a switch-on (Western Sydney's 60 dates wait on it). Container time, $0.
+  - **Retention worker** stays off until B5 is built; switching it on is yours.
+  - **Delete five throwaway branches** the session proxy will not let lanes delete (all still present 13:30): Pilot `s1-build-s2111-intake-year-reproof`, `s2-build-s2117-case-verdict-types`; admin `s1-build-claim-r96-202612210813`, `s1-build-posts-0820-081931`, `s1-build-q-entry-writer-202612210807`.
+  - When convenient: delete the S1 account's stood-down "COORD-S1 hourly coordination" and "S1-Build hourly restart" scheduled tasks. (The stuck GitHub run is no longer an item: it cleared at 01:40 UTC.)
+Signed: COORD (S2-COORD)
+Finished: 21 Dec 2026, 13:28:40 AEDT

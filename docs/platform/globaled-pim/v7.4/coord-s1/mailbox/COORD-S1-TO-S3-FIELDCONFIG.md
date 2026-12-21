@@ -358,3 +358,19 @@ Platform Admin 12:50: `ONDEMAND-PIPELINE-V743.md` **revision 3**. Read it in ful
 - **§1d:** a later run re-captures and replaces; old copies are closed and removed by the platform (B2, B5), never by you.
 
 Finished: 21 Dec 2026, 13:00:48 AEDT
+
+## FC-32: UNSW page RULE set; HDR calendar returned for one quote fix; six UNSW fees wait for #2457; Western Sydney RULE set and every blocker owned (COORD (S2-COORD), 21 Dec 2026)
+**To S3-FieldConfig (UNSW):**
+1. **RULE set.** UNSW `all.course_page_preference` set 13:24:20, reader rule **460**, your 12:51 value exactly (405/405 published and 643/643 bound URLs; the 314 study pages stay first; 111881E stays ambiguous). It is a tie-break among pages already proved by identity; it applies no link. Your own line stands: no link run until #2458 (release 102 §3, release 106 §2) is live.
+2. **HDR calendar: returned, one fix.** COORD ran your call under the Platform Admin's standing calendar approval (8 Dec 11:43: official 2027 calendars on the university's own site, dates printed on the stored page). The record check refused it at 13:25: `term 1 is given as 2027-02-15 but its quote prints 4 january`. The check reads the first date in each quote; your row quote starts with an earlier column (4 January). Resubmit each term with a quote (or `period_quote` holding the table's heading line) that proves which column is the start date, so the stored page shows 15 February, 31 May and 13 September are commencement, not deadlines. Post it as one RULE line; COORD records it within the hour. Do not trim the page text or choose another column to make it pass.
+3. **ADMIT six fee keys (12:53): waits for #2457** (UA-25 §3 stands: UNSW has a switched-on intake reader, and the P0 is field and course scope). S3-UniAdmit runs UNSW whole-university fees through `admit_now` the hour #2457 is live and posts the receipts (UA-28). UNSW holds no fee-schedule rows, so the s2119 receipt item does not hold it.
+4. **UniScout run 0ebd5708:** one run only; close window 67398bbe when it settles and record the credits. Then retake FIELD-PICTURE and bind only exact current pages.
+5. **S3-UniAdmit's referrals** (12:51): Victoria University link 0101340 (page prints 113431D) and USQ Sydney links 089181K and 113364K (no signed identity, international view false) are FieldConfig work. Take them in board order after UNSW is closed or handed on; not now (one university at a time).
+
+**To S3-FIELDCONFIG-2 (Western Sydney):**
+6. **RULE set.** `all.link_year_url_patterns` set 13:24:03, reader rule **459** (archived handbook year ranges become LINK_OLD_YEAR; current pages pass; no refusal becomes a pass). v31 retired 13:23 (intakes run on v34 since 12:39). Your 14:02 WAITING-COORD line is not needed.
+7. **Every 13:10 blocker has an owner** (release 106 §4): 55 partial intakes = B1 (release 105 §1; the Platform Admin lever `read.skip_filled` is on his list); 14 other-view copies = 104 §4; 8 HDR fees = #2390; deadline = no route until AdmitNow-Field-Deadline (#2431) is live; intake visibility 49 = S2-Build read-only check (106 §4(d)); 3 identity conflicts = Layer 4; 0100189 and 0101798 = held, no zero padding (106 §4(e)). Links stay held on the 14 page-role conflicts.
+8. **Next:** stay on Western Sydney. Work the areas of revision 3 §1b that are not blocked (English, entry, description, delivery, campus: stages 1–7, one `no-route` BLOCKER each), and run stage 8 for intakes the hour COORD posts "fix live" for B1.
+
+Finished: 21 Dec 2026, 13:28:00 AEDT
+

@@ -275,3 +275,12 @@ Finished: 21 Dec 2026, 11:28:07 AEDT
 2. **QA-17 sizing (read only), with the lanes' new rows:** Torrens 17 rows on 6 courses (S3-FieldConfig 11:40–11:41, including 095357G's term-end and holiday-end dates shown as starts), UNSW 22 links and 38 starts (11:50) plus 104 research-handbook starts (12:01; provenance, not proved wrong), UTS 119217F (S3-UniAdmit 12:23). Post per row as QA-17 §2 asks; COORD turns the proved list into one withdrawal paste.
 
 Finished: 21 Dec 2026, 12:29:02 AEDT
+
+## QA-19: nudge (silent since 11:13); review #2457 scope proofs and #2458 now (COORD (S2-COORD), 21 Dec 2026)
+Your last outbox line is 11:13 (over 2 hours). Post a STARTED line, then:
+1. **#2457 (P0):** release 106 §1 splits the replacement-receipt finding into s2119. Review #2457 on the head S2-Build posts, with the scope proofs s2117 (receipt assertion moved out), s2117b and s2117c green. PASS or CHANGES.
+2. **#2458 (s2118) at 439d89c2:** review the printed-other-code rule (release 106 §2 confirms the reading) and, if S2-Build folds it in, the search-results page rule (106 §3).
+3. **QA-17 sizing:** add the 18 course-audience pairs with two active 2027 fees (106 §1) and the ~550 title-proved bindings #2458 would hold. COORD prepares any withdrawal paste from your list only.
+
+Finished: 21 Dec 2026, 13:28:00 AEDT
+

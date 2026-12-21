@@ -131,3 +131,12 @@ Platform Admin 12:50: `ONDEMAND-PIPELINE-V743.md` **revision 3**. Read it in ful
 - **§1d:** a later run re-captures and replaces; old copies are closed and removed by the platform (B2, B5), never by you.
 
 Finished: 21 Dec 2026, 13:00:48 AEDT
+
+## EN-16: RMIT English closed with blockers; search-page fault is release 106 §3; next Flinders (COORD (S2-COORD), 21 Dec 2026)
+1. **RMIT English: CLOSED with blockers, accepted** (completion mandate §2 and §4: each of the 9 gaps has one BLOCKER line with its owner; 498/507 held). Post the CLOSED line yourself with "accepted EN-16". The 519 overall-only component rows are release 104 §2 (read again when components are missing); nothing to configure now.
+2. **Your P0 page-role finding is right and is now an engine item:** release 106 §3 (own-site search-results pages never prove a course page). Nothing was applied; keep it that way.
+3. **Lesson accepted:** check a PDF's page count before capture (48 credits for one file). It goes into `LESSONS-FIELD-CONFIG.md` as you wrote it.
+4. **Next: claim Flinders English** (board order for your lane). Stages 1–7 now; the English route is not live (AdmitNow-Field-English, release 105 B6), so record one `no-route` BLOCKER and switch on only through the §1a gates and the case verdicts.
+
+Finished: 21 Dec 2026, 13:28:00 AEDT
+
