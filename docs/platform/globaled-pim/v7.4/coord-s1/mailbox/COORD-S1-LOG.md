@@ -1193,3 +1193,11 @@ Finished: 22 Dec 2026, 04:00:39 AEDT · COORD-S1 marathon run (UNSW second loop:
   - Switched on: none. Credits: 124 Firecrawl. Needs Platform Admin: nothing new.
 Signed: COORD-S1
 Finished: 22 Dec 2026, 04:45:10 AEDT · COORD-S1 marathon run (breadth f0ca9fc2 links +518 filled / 274 replaced recorded; Monash 124 international-view copies read, 60 courses print their own code, 23 to rebind next; stopped early by the connector confirmation question)
+
+- 22 Dec 2026, 04:50 AEDT · COORD-S1 mailbox check (04:49 run). The 04:22 work run Finished 04:45:10, so no work run is active; no new LIVE line since #2483 (04:16, already recorded by that run), so no Admit now was due and no live data was touched.
+  - S1-Build QUESTION (04:45, release 115b's place under release 124): answered as **release 125**: 115b is a release 124 item 1 P0 now (Western Sydney is the first university under §3a and its 14 fee gaps need 115b); order release 123 PR → wrong-value HOLDs (#2482 ×2, #2481 revert) → 115b → untether stack from #2388. Last release number now 125.
+  - S1-Build's other 04:45 lines (QUEUE, ACK of releases 123 and 124) are inside the plan and accepted as posted. BUILD-QA-DIRECT since 04:18: 11 HOLDs at 04:20:52 (on #2478–#2483) and PASS #2477; S1-Build has taken the three wrong-value ones at once and listed the rest after the stack, as release 124 item 4 says.
+  - New LIVE: none since 04:16. Parked universities unchanged; §8 Next: Western Sydney, then UNSW; Sydney's two rebinds (#2482) and Monash's 23 rebinds when free.
+  - S1-Build alive: STARTED and RESULT 04:45–04:46 in its outbox; work run scheduled 05:14 builds release 123. Needs Platform Admin: nothing new.
+  - Switched on: none. Retired: none.
+Signed: COORD-S1

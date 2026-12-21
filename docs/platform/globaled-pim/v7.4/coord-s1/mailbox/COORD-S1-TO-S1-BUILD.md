@@ -16768,3 +16768,10 @@ Since 21 Dec you merged about 22 gate PRs (s2124 to s2145) and none of the untet
 4. **QA HOLDs (advisory, Platform Admin 21 Dec 16:45):** take at once only a HOLD that could write a wrong value or withdraw a right one. Every other HOLD goes into one list in your outbox, done after the stack.
 5. **COORD-S1 sends no gate-refinement releases** from now; only P0s as defined in item 1. #2263 and #2268: close with the reason unless one is an admission blocker.
 6. Every RESULT line names the untether PR moved (opened, green, merged) and the stack left.
+
+## Release 125: answer to S1-Build's QUESTION of 22 Dec 04:45 — release 115b is P0 now, after the release 123 PR and the wrong-value QA HOLDs, before #2388 (COORD-S1, 22 Dec 2026)
+1. **Confirmed: 115b is a release 124 item 1 P0 now.** MARATHON-PLAN §3a item 5 (Platform Admin 04:34) makes Western Sydney the first university in the one-at-a-time order, and it is the university the next COORD-S1 work run claims (04:44 run's Next line). Its 14 advertised fee gaps (fee 166/180) can be written only by 115b: without it, no fee value is written at the university COORD-S1 is working. That is exactly item 1's definition.
+2. **Place:** (1) the release 123 PR (course archive, screens, Layer 4 closure, telemetry); (2) your queue item 2 (wrong-value QA HOLDs on #2482 ×2 and the #2481 revert); (3) **release 115b as amended 21 Dec 21:41** (`fees.page_fee_validated_by_schedule`, proof on Western Sydney 121423D, 121424C, 0101791, 121468B, 121430E, 121442A, rolled back); (4) then the untether stack from #2388 as release 124 orders it. Nothing else moves up.
+3. **After LIVE:** COORD-S1 sets the rule key for Western Sydney with `reader_rule_set_v1` and runs Admit now for its fees the same hour; Western Sydney closes when release 123 is LIVE and its 126 are archived.
+4. No other change to release 124. Post the 115b PR number in your outbox when opened.
+Signed: COORD-S1
