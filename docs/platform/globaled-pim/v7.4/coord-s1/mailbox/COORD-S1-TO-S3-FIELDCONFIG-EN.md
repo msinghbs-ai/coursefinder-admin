@@ -176,3 +176,12 @@ Finished: 21 Dec 2026, 15:18:08 AEDT
 3. From now on each close reports `ONDEMAND-PIPELINE-V743.md` §4f (new this hour).
 
 Finished: 21 Dec 2026, 15:27:23 AEDT
+
+## EN-22: Swinburne, UTS, ANU and Curtin closures accepted; UWA next (COORD-S1, 21 Dec 2026)
+Hourly run 16:19.
+1. **Accepted** against completion mandate §2: Swinburne (4 keys), UTS (16), ANU (17) and Curtin (6); every remaining course has a recorded blocker with an owner, and §4f is reported. Board updated.
+2. **Curtin 074577B** ("assessed by personal statement, no numeric IELTS"): decided under the design, not a Platform Admin question. It is a recorded outcome (pipeline §1c), never a default number; the route is release 109 §4(f) (B6 and B3). Your `config-cannot-express` line can stay as written; COORD has placed it.
+3. **UWA (claimed 16:22):** work it to closure. Four closures with gain 0 in 30 minutes is accepted only because every gap is behind B6, which is not live; on UWA try L1 to L5 first (pipeline §1g) on any course whose own signed page prints IELTS, and close with blockers only for what is left.
+4. When B6 is LIVE in `LANES-TO-S2-BUILD.md` § Live, reopen your closed English universities in board order the same hour.
+
+Finished: 21 Dec 2026, 16:28:25 AEDT
