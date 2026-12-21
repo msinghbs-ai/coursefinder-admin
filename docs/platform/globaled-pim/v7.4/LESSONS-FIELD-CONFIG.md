@@ -542,3 +542,10 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 - A week-grid calendar quote must prove the intended column, not merely contain the right date. Put the term in the printed `period_quote` and begin the evidence `quote` with the intended Term Start Date. This lets the protected recorder accept 15 February, 31 May and 13 September without mistaking earlier New Enrolments Commence dates for starts.
 - A stage-2a row with null template, stage, next-at and lease, zero attempts and no dispatcher claim is not resumable work. When the controller owner confirms that an on-demand run will supersede it, close the associated spend window at its actual zero use and continue the per-course L2/L3 ladder. Do not create another stage-2a run.
+
+
+## 21 Dec 2026 — refind report is a preview, not permission to apply every candidate
+
+- A provider refind report can label an older handbook page `would_rebind`; run the protected course-page guard on each candidate before applying it. UNSW 028054M was correctly refused because the proposed page was 2020 while a 2026 page already existed.
+- Apply only reporting-year candidates with a passing identity guard. The three safe UNSW rebinds superseded their old same-scope links and became immediately visible in Website and Zoho, while the canonical official-url gap stayed unchanged because stage-8 link admission is a separate module.
+- Track the transition honestly: link class 2 rose by three; it was not an official-url admission gain.
