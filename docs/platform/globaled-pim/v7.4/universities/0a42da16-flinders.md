@@ -89,3 +89,8 @@ COORD activated v30 for fees and intakes. Both module pointers verified. Stored 
 
 HANDED-ON 21 Dec 2026, 11:52:24 AEDT · Monash University · UA-21 explicit claim transfer: request 0ef90e44 settled no receipts, wait #2457 live (fees only) and QA page-basis control PASS before intakes.
 CLAIM 21 Dec 2026, 11:52:24 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · links, fees, intakes (UA-21) · S3-UniAdmit
+
+
+### 21 Dec 2026, 11:53:19 AEDT · Flinders v30 · UA-21 whole-university fees+intakes submitted · cc10a391-6579-462c-9917-6fe3fbc1fdae
+Claim 21 Dec 2026, 11:52:24 AEDT. Both module pointers current v30, sole active; v29 draft retained tested origin. No open admit unit, ondemand request or native cycle. 483 courses before classes 1/2/3/4/5/6: links 275/90/0/67/51/0, fees 299/2/0/134/48/0, intakes 154/28/25/225/51/0. Prior chosen link result settled 7 replacements all verified (10:30); no binding changed since that preflight and all 90 class2 not established admissible (30 old editions, 44 missing hash, 73 wrong identity, 63 missing signed link, 4 pending; overlapping) therefore no whole links run (UA-20/21). 121143A exact course 465bbbee-dc0a-468f-8797-44289ef5038f has no active 2027 fee before; v30 positive ecc3eba1 should be AUD 46,400 annual; read receipt and Website/Zoho. Request matched 1, refused 0, joined none. Poll only; no replay. Intakes exact own signed commencement/approved calendar check each new row; stop on first wrong. 
+BLOCKER · Flinders · links · 208 gaps (90 class2, 67 bound-empty, 51 unbound) · source/layer4 · prior 40992edd and unaltered class2 preflight · FieldConfig/COORD/Layer4 · newer eligible bindings and exact international signed identity. 
