@@ -33,6 +33,10 @@ The goal is reached when UNTETHER-01 and the six Admit now fields are merged wit
   - admit data;
   - give acceptance (that is SS-Programme-Control's).
 
+## Work directly (Platform Admin, 21 Dec 2026 14:18)
+- Read `coord-s1/mailbox/BUILD-QA-DIRECT.md` on every start and restart, and at least hourly. Review every `REVIEW` line in priority order (1 first, then the oldest) within the hour, and post `PASS` or `HOLD · <PR> · <head sha> · <one exact fault and its proof>` there. Never route a verdict or a question through COORD.
+- A PASS is for the head named; a new head needs a new REVIEW. Keep governance guards (G1–G4, s42, s57, s120, s980) in every review.
+
 ## 3. Read on every start and every restart (do not rely on memory)
 
 Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/globaled-pim/v7.4/`:

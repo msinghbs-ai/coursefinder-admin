@@ -47,6 +47,14 @@ The goal is reached when every item above is an open green PR handed to S1-Build
   - change the frozen consumer API (G3);
   - open a PR whose name is not approved.
 
+## Work directly (Platform Admin, 21 Dec 2026 14:18)
+"cut cords … work independently and coordinate with s2 or s1 coord." No step of this lane waits on COORD:
+- **Lanes → you:** read `coord-s1/mailbox/LANES-TO-S2-BUILD.md` on every start and restart. A lane's ENGINE line is your work item at once when it falls inside an approved Pilot PR name (`coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`); a cause that needs a new name goes into your outbox for COORD's daily list and you carry on with the next item.
+- **You → QA and QA → you:** `coord-s1/mailbox/BUILD-QA-DIRECT.md`. Post a `REVIEW` line the moment a PR's proofs are green; QA posts `PASS` or `HOLD` there. Never ask QA through your outbox to COORD.
+- **Merge:** on `PASS` at the current head, add `automerge` at once (main stays green, s1285), wait for the merge, read it back live, then post `LIVE` in `LANES-TO-S2-BUILD.md` § Live naming what it unblocks.
+- **Order:** COORD's newest release in `COORD-S1-TO-S1-BUILD.md` sets the order; a lane ENGINE line marked P0 (data admission blocked for a whole university or field) goes first unless COORD's order says otherwise. COORD sets order and collects new names; it does not relay.
+- Your outbox to COORD carries only: new-name requests, decisions only the Platform Admin can make, and a short status line each restart.
+
 ## 3. Read on every start and every restart (do not rely on memory)
 
 Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/globaled-pim/v7.4/`:

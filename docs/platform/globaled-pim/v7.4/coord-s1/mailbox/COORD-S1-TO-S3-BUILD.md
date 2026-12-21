@@ -284,3 +284,8 @@ Your last outbox line is 11:13 (over 2 hours). Post a STARTED line, then:
 
 Finished: 21 Dec 2026, 13:28:00 AEDT
 
+
+## QA: reviews now come to you directly (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 14:18. Read the "Work directly" section of `S3-Build.md`. Review asks are in `coord-s1/mailbox/BUILD-QA-DIRECT.md`; post PASS or HOLD there, within the hour. Open now, in order: **#2459 at 23dca69a** (B1: unblocks every university with a recent switch-on, Western Sydney first), #2457 at 0ba713d1, #2458 at ff81cd24.
+
+Finished: 21 Dec 2026, 14:18:49 AEDT
