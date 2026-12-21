@@ -1282,3 +1282,5 @@ HANDED-ON 22 Dec 2026, 06:04:50 AEDT · The University of Notre Dame Australia �
 
 RESTART LINE: Notre Dame Australia dce54a01-39c1-4bdf-877d-b67da3afc81e | English | v1–7 held; no EN pointer | reused signed 8321c659 / db992d52 / e00fe4d4, 27 TOEFL conflicts; record 3b6cffbe, PR #4504 open | COORD blocked closure / B6 first-fill and governed correction LIVE, named programme and date-scale selectors, records PR auto-merge | reopen Sydney in board order at B6 LIVE; otherwise material changed-source/route only; exact Monash/Notre Dame retained P0s preserved.
 Finished: 22 Dec 2026, 06:04:50 AEDT · AU53 11,384 courses; 10,288 existing overall covered, 1,096 gaps unchanged; 0 current EN; CSU older v7, 52 off; all 53 H reasons recorded; no gain, 0 new EN credits, reads, captures, AI or receipts.
+
+STARTED 22 Dec 2026, 06:46:15 AEDT · restart · English-only AU53: fresh mandate, mailbox and live reader/coverage checks; resume documented hand-on and material source/route changes
