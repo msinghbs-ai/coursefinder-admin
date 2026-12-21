@@ -1316,3 +1316,5 @@ NEXT: Flinders English — #4534 main verification, COORD archive and B6 route; 
 RESTART LINE: Flinders University 0a42da16-8df1-4439-a929-4dfdd04b6d83 | English | no EN pointer or new draft; sibling versions untouched | existing d9f4d5d6, 30 gaps recorded; #4534 open, automerge labelled, not yet confirmed merged; Monash #4533 merged 09654352d0faff2d412fb341dfa2a04bea58aa84 | COORD archive receipts 28 exact (2 English missing/26 covered), B6 typed first-fill/correction LIVE, COORD blocked closure; confirm #4534/main if pending | reopen Sydney first in board order when B6 LIVE; otherwise changed-source/lifecycle/route only, no replay; AU53 11,254 active/10,261 overall/993 gaps, 52 off/1 older/0 current; 53/53 reasons.
 LESSON: Corrected binding is not an admitted official link; exact archive receipts, not a projected denominator, determine coverage. Raw IELTS without exact own-course typed proof is not admissible.
 Finished: 22 Dec 2026, 08:01:42 AEDT
+
+STARTED 22 Dec 2026, 08:51:58 AEDT · restart · fresh mandates/board, verify last records and governed route or changed-source English cohort, reconcile current AU53 coverage
