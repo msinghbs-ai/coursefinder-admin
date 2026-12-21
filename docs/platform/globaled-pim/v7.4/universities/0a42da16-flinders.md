@@ -443,3 +443,14 @@ CLOSED 21/12/2026, 12:50:25 AEDT · Flinders · one newly qualified link executi
   - 107190M is bound to the 2026 BISES handbook. That page explicitly says “Not admitting new students from 2025” and refers prospective students to BEDIE. Its only official link is inactive and `course_link_hold_basis_v1` reports the same page as superseded. This is release 123 course-archive/lifecycle work, not a link to admit.
 - No link, fee, intake, capture, AI or credit write was made. The previously verified +85 link gain remains unchanged.
 - Sheet read-back verified at `Field Configuration AU53!I17:J17` and `Flinders 2027!A741:L741`.
+
+
+## FC-47 — Admit now settlement and live archive hand-off — 22 Dec 2026, 06:39 AEDT
+
+- Existing request `f0ca9fc2-06f8-4171-bede-aafafd51bd85`, unit `ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9`, workflow `52f27472-468b-47e0-818c-faa71ba08875` settled `done` at 06:22 AEDT: 10/10 chunks, zero failed chunks and 195 unit receipts. The parent request spans 46 universities and remains running for other provider units; Flinders itself is settled.
+- Fee burst `027aa57c-6e25-4610-9336-525fa9ed4fa1` reached `steady` / `drained` at 06:25: 144 delivered, 363 handed over and 6 held. Flinders still has zero `pipeline.provider_fee_rows`. The unit wrote no new fee or intake value.
+- Mandatory checks are unchanged: Flinders is absent from the 35-row `READER-STATUS.sql` exception result; `FIELD-COVERAGE-ALL.sql` shows 483 active, links gap 123, fees gap 183 and intakes gap 329. `FIELD-PICTURE.sql` remains links 360 admitted / 5 current-extracted, fees 300 / 1 and intakes 154 / 53.
+- Existing official-link receipts are confirmed at `pipeline.admin_control_events` 444811–444902: 85 fills and 7 replacements across 92 courses. Current projections match canonical `catalogue.courses.course_url` for all 92 courses in both `pipeline.website_sync_items` and `pipeline.zoho_sync_items`.
+- Release 123 is now LIVE, but its LIVE entry assigns archive calls to COORD-S1. Exact hand-off posted for course `cccd96d3-3494-4a12-8cb0-a704a86f4de0` / CRICOS 107190M. Evidence `d369be56-80ab-4984-81bc-133313d4163e` is a current exact-CRICOS page read and states “Not admitting new students from 2025”, refers prospects to BEDIE and marks the course teach-out from 2025.
+- Current archive count before action: 483 active / 0 archived. Flinders remains claimed until COORD previews/applies the one-course archive and returns its receipt; then rerun coverage, field picture, archive counts, Layer 4 closure and consumer verification.
+- Google Sheet read-back verified at `Field Configuration AU53!I17` and appended cycle row `Flinders 2027!A742:L742`; row formatting matches row 741.
