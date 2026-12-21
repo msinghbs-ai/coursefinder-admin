@@ -794,3 +794,5 @@ A current `description_v1` read can return plausible course text even when the b
 
 
 - Flinders source/fee reconciliation: an active CRICOS registration does not prove that the university currently offers the course to international students. An exact current 2027 course page may print Domestic-only; preserve the null/held audience state for the registry owner instead of forcing it into on-demand scope. A renamed course page must not be bound to a new CRICOS record while its title/code still identifies the old course. Separately, an active and previously qualified central fee schedule can still yield zero admissions when its rows never persist: confirm `provider_fee_rows` and the schedule work state before changing page regexes or replaying an unchanged mapping.
+
+- AFTRS: similar MAS and MAS: Business awards are not interchangeable. Current signed MAS suspension is eligibility evidence, not authority to archive by hand; Business has exact 2027 CRICOS enrolment with O7 only. A reader may preserve a printed overall without inventing a band once a governed partial route is live; do not populate using a generic rule.
