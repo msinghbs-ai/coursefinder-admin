@@ -1299,3 +1299,6 @@ RESTART LINE: University of the Sunshine Coast HANDED-ON, board row33 | academic
 STARTED 22 Dec 2026, 04:50:20 AEDT · restart · AE academic entry India/Nepal/global; read fresh mandates and last hand-on, resume exact university gap/reader scope and prove or record blockers.
 
 CLAIM 22 Dec 2026, 04:52:57 AEDT · University of the Sunshine Coast · 42ea5eb7-d243-4e4d-a780-22858a090377 · academic entry only (India, Nepal, global separately) · S3-FieldConfig-AE · reclaim row33 HANDED-ON; finish exact 84-key strict and retained proof ledger; other modules untouched.
+
+
+PROGRESS 22 Dec 2026, 05:00:53 AEDT · UniSC AE-92 · live 148, strict 64/84, 0 country-specific/AE pointer; 96/96 new page_text settled current build (7 signed jobs). 2027 list 07ca9f21 signed 44de1a83 prints five exact strict-gap codes as teach out: 063008D, 074096G, 079913F, 080426M, 080427K, plus 088621K (six total); do not admit new entrants or archive by hand; lifecycle owner review. 16 refind captures settled 10 stored/6 404, 16 child credits, 0 AI, window ab724976 closed. Current engineering unified programme/multiple majors, old list retains separate registration codes; distinguish source identity, not generic fallback. Continuing exact cases within same claim.
