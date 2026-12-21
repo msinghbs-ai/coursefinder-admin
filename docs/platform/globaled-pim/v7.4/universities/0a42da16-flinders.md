@@ -287,3 +287,15 @@ CLOSED 21/12/2026, 12:50:25 AEDT · Flinders · one newly qualified link executi
 - Existing source holds remain unchanged: 121752J current page is Domestic-only; 121753H candidate retains old CRICOS 0101000 identity; 114041K expected 2027 URL is 404. Keep 90 link exclusions, protected 119370H and 50 wrong-identity/month-only intake candidates held.
 - Sheet read back: `Field Configuration AU53!I17:J17` and `Flinders 2027!A727:L727`; values and copied wrap/background formatting verified.
 - Next step: act only after the central schedule lineage becomes retryable or rows persist; then rerun fee coverage and the governed fee route. Do not repeat either terminal work item or replay unchanged v30.
+
+
+### 22 Dec 2026, 00:28:58 AEDT · FC-47 live blocker recheck
+
+- Mandatory live audits: `READER-STATUS.sql` still does not list Flinders, so fees and intakes remain current on v30. `FIELD-COVERAGE-ALL.sql` remains 483 active with gaps links 208, fees 183, intakes 329, deadline 482, English 30, academic entry 292, description 263, delivery 85 and campus 1.
+- `FIELD-PICTURE.sql` is unchanged: links 275 admitted / 90 current extracted / 67 bound-empty / 51 linked-unbound; fees 300 admitted / 1 current extracted / 134 bound-empty / 48 linked-unbound; intakes 154 admitted / 50 current extracted / 3 older-only / 225 bound-empty / 51 linked-unbound.
+- Central-schedule persistence remains absent: `pipeline.provider_fee_rows` has zero Flinders 2027 rows. `brain_fee_schedule_work` still contains only gap 9807 / request 1277591 and gap 4945 / request 1277218; request ids, stages and timestamps did not advance. The newer row still records `lost_retry_of=1183118`.
+- No S1-Build/COORD LIVE line or persisted row restored the route. Per the mandate and the 00:01 restart line, neither terminal lineage was replayed: gap 9807 is already superseded and gap 4945 has already spent its worker-lost retry. No unchanged v30 run, capture, preview, admission, publication or credit use.
+- Existing source holds remain: 121752J Domestic-only; 121753H old 0101000 identity; 114041K 2027 URL 404. Keep the 90 link exclusions, 119370H and 50 wrong-identity/month-only intake candidates held.
+- Sheet read back: `Field Configuration AU53!I17:J17` and `Flinders 2027!A728:L728`; copied formatting and exact values verified.
+- ENGINE · Flinders University · fees · up to 274 qualified schedule rows / 183 live fee gaps · retryability/persistence · zero provider fee rows and both retained work lineages terminal · S1-Build via COORD-S1 · make the latest retained work retryable or restore the qualified rows; S3-FieldConfig then runs dry-run/apply, fee coverage and Admit now.
+- Gain 0; no test job and no production write.
