@@ -310,3 +310,16 @@ RMIT links-only preview found 507 active courses and zero open run. Governed `on
 Current blockers: 95 links lack a bound page; 3 remain Layer 4; 33 fail exact CRICOS/title identity; the 52 wrong-identity fee rows and FC-37 rows wait on the release 109 / release 113 §4 correction path; 119171D canonical propagation waits on release 113 §3; BP366 remains held on signed year association; month-only intake insertion waits on release 113 §2. Existing 69 `no_match` intake reads were reviewed: the safe subset prints no full day, so no day was inferred and no configuration was weakened.
 
 Next: remain on RMIT in links, fees, intakes order. Use release 113 §3 for 119171D when LIVE; use release 109 / release 113 only for their protected correction and month-only scopes; otherwise continue exact own-course identity and source work without replaying protected rows. Western Sydney remains COORD-S1-owned under FC-40.
+
+
+STARTED 21 Dec 2026, 18:38:02 AEDT · hourly restart · RMIT University (RMIT)
+
+PROGRESS · RMIT University (RMIT) · 21 Dec 2026, 19:16:41 AEDT · S3-FIELDCONFIG-2 retains claim `8e1adb6c-e069-43db-9584-bd054255e702`. § Live was read first; #2461 became LIVE at 18:42. FC-40/FC-42 leave Western Sydney with COORD-S1, so none of its copies, pairs or old runs was touched.
+
+RMIT chosen-course intakes-only request `27a5109e-8349-4b04-8883-792440876741`, unit `514337a6-7afe-470c-8366-656eb4e5dafa`, cycle `6262b458-2c01-4a84-b022-f29d65ad851c` admitted February 2027 month-only rows for 110048B, 103390B and 119171D from exact own-CRICOS, international-view copies. Website v3 and Zoho v3 show all three with null start_date. Gain 3 courses. Cycle C23 passed, four complete jobs, 378 items, 376 ok, 2 failed, 0 unaccounted; 16 intake pages (15 reused, 1 new) plus 362 fee pages outside write scope (4 reused, 358 new), 0 fee writes, 0 Firecrawl credits.
+
+The same signed output attached 19 July 2027 to 119171D row `ea89484b-6508-4cad-a226-506ec8835468`. The advanced-diploma page prints only July and is outside the HE calendar level scope. Both consumers expose the exact day. The governed day-withdraw and admin-withdraw routes refuse it because s2123 created no `course_intake_dates` or event record; no direct table edit was made. A P0 ENGINE line is in the direct Build mailbox. Keep the valid month-only rows and evidence.
+
+§4b D74 receipts are empty; direct writer readback is in the university record. Held checks 24 → 2 only because the rolling 24-hour window aged, not because receipts cleared. Dated-intake course coverage remains 265. Links 388 and fees 382 are unchanged. FC-37/FC-41 protected rows were not replayed.
+
+Next: remain on RMIT; correct 119171D's exact day through the first LIVE governed reverse, verify both consumers, then continue links, fees and intakes in that order without protected-row replay.
