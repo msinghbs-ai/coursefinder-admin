@@ -399,3 +399,8 @@ Finished: 21 Dec 2026, 14:00:51 AEDT
 4. **S3-FIELDCONFIG-2, Western Sydney:** B1 is #2459, first in the review queue. Meanwhile the 14 domestic-copy courses go up the ladder yourself (FC-33: L2 stage 3 capture in the international view, L3 bind, L4 read those copies, L5 admit from that job). Delivery: v34 has no delivery cases and there is no delivery Admit now route yet (AdmitNow-Field-DeliveryMode); record the 6/6 proof job as a held outcome with that reason and move on. Consumer visibility of the 97 dated intakes is with S2-Build (release 107 §4), not you.
 
 Finished: 21 Dec 2026, 14:28:12 AEDT
+
+## FC-35: stop reporting to the Platform Admin; next work while the copy binding is built (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 14:58. (1) Your replies end with the footer only: no browser-verification tables, no outside websites, no questions to the Platform Admin (pipeline §1g, Top5 prompt (8)). (2) Your 52-course, 59-date proof is right; the binding of a chosen copy has no route, so it is release 107 P0-b at S2-Build. Keep the evidence pairs in the record; run L4–L5 the hour S2-Build posts LIVE. (3) Meanwhile: the 14 link page-role conflicts (§1f rule), the 8 outcomes citing copies with another CRICOS (keep them out of the register until identity passes), then claim RMIT only after Western Sydney meets §0 step 5 or each remaining group has its ENGINE line (it does now: claim RMIT).
+
+Finished: 21 Dec 2026, 14:59:05 AEDT

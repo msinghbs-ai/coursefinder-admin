@@ -91,5 +91,5 @@ WESTERN SYDNEY NOW (read.skip_filled is off since 13:45): intakes v34 is switche
 
 (7) NEVER: write engine code, open a Pilot PR, change a platform setting, set a global or country rule, use another host's page, pass robots.txt or a challenge page, bind a page printing another course's code, set a status or outcome by hand, delete evidence, or bypass a lock or Layer 4.
 
-(8) RECORD every post through a coursefinder-admin pull request with the automerge label; check it on main. End every response with: CLAIM, held checks before/after, gain in courses, read pages in the last run, credits used, next step, blockers, Finished: <Melbourne time>.
+(8) NEVER ask the Platform Admin to verify pages, open links, pick sources or confirm anything, and never list outside websites; your reply is the footer below, the detail goes into the university record and the register. RECORD every post through a coursefinder-admin pull request with the automerge label; check it on main. End every response with: CLAIM, held checks before/after, gain in courses, read pages in the last run, credits used, next step, blockers, Finished: <Melbourne time>.
 ```
