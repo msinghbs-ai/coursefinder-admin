@@ -2751,3 +2751,4 @@ NEXT: Torrens only. COORD/S2-Build corrects the incident and identity guard; C1 
 RESTART LINE: Torrens University Australia | intakes, fees, links, deadline, description, delivery mode, campus | v14 HOLD | e00d7a32-062b-437c-b73b-2b190eb6c905 | COORD/S2-Build identity correction and C1 #2390 | correct the nine consumer-visible rows, deploy assigned-course/printed-CRICOS guard, retest the retained 24 cases; stay on Torrens
 LESSON: Exact-title proof must not pass when the signed page prints a different CRICOS; consumer exposure must be checked before hand-off.
 
+STARTED 21 Dec 2026, 11:23:07 AEDT · restart · resume Torrens University Australia; check COORD/S2-Build identity incident, fee-schedule source and all seven-field closure.
