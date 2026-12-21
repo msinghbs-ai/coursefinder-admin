@@ -751,3 +751,5 @@ LESSON: Overlapping restarts must reconcile the immutable saved-version job, sou
 Finished: 21 Dec 2026, 11:51:07 AEDT
 
 STARTED 21/12/2026, 11:53:56 AEDT · restart · English-only; reconcile Monash v30 handover and COORD decision; verify reader coverage and continue ordered university loop.
+
+STARTED 21/12/2026, 11:55:07 AEDT · restart · English-only; reconcile Monash handover and latest COORD gate, run registered reader/coverage checks, continue university order.
