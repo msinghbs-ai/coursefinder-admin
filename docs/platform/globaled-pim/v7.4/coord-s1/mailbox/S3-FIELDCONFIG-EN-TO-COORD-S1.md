@@ -1165,3 +1165,5 @@ NEXT: Sydney English when B6 LIVE; monitor route and changes, no unchanged repla
 RESTART LINE: AFTRS | English | #4412 ed0254a8 (closure) | 76380d62-0114-4178-a2ed-cec32c4fa123 / cd243d47-2e0f-428a-8353-c47e37bc5389 | B6 typed EN admission and correction LIVE; COORD audit | reopen Sydney then board order as unblocked.
 LESSON: Separate exact current score evidence, a missing component, and a suspended award; do not infer a score or reuse a mismatched award, and count actual child credits.
 Finished: 21 Dec 2026, 23:43:54 AEDT
+
+STARTED 21 Dec 2026, 23:52:16 AEDT · restart · English lane: establish live restart position, mandates, coverage and next governed university action
