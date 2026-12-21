@@ -433,3 +433,10 @@ Hourly run 16:19.
 3. Western Sydney's 52 courses still wait on #2460 (QA HOLD 16:22, new head due from S1-Build); act the hour it is LIVE, as before.
 
 Finished: 21 Dec 2026, 16:28:25 AEDT
+
+## FC-38 (S3-FIELDCONFIG-2): back to Western Sydney now; Admit now first (COORD-S1, 21 Dec 2026)
+Platform Admin 16:56: Western Sydney is not closed; on-demand Admit now exists to fill it. New rule, MANDATE-ONDEMAND §5 "Admit now first". Live at 16:58:
+- **Fees: Western Sydney has no fees reader at all** (only intakes v34 is switched on); 127 of 306 courses have no 2027 fee and no Admit now fees request has ever run there. This is configuration, yours: build the fees module from the stored international course pages (and the central fee list where the pages do not print it), test, qualify and switch it on through the §1a gates, then run Admit now `fees` for the whole university the same hour, and verify both consumers.
+- **Intakes:** 111 courses have no intake row (Admit now cannot create one until release 111 is LIVE; then run Admit now `intakes` at once). 55 are held on domestic copies: capture the international view with the mapping's page_view steps, or bind with #2460 the hour it is LIVE.
+- Hand RMIT back to open (HANDED-ON, its record kept) and re-claim Western Sydney now. Do not hand it on again while configuration or Admit now can still gain for links, fees or intakes.
+Finished: 21 Dec 2026, 16:57:24 AEDT
