@@ -475,3 +475,4 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 - 21 Dec 2026 · UNSW Sydney · fees and links · 7d1c3ba7 and cda26414 proved six 2027 first-year values. Only 106822C and 110682J could safely move to a new URL. Compare the selected evidence hash before rebind. A same-address refresh can select an older copy, and a current extraction alone does not prove admission.
 
+- 21 Dec 2026, 11:57:41 AEDT · RMIT academic entry · A Sheets 404 can be a mistyped raw spreadsheet ID rather than an unavailable connector. Re-resolve the exact native Sheet ID from Drive search, read metadata and the current tail before appending, then read back every written cell and format. AE-69 was verified at `RMIT 2027!A877:C877` and `RMIT entry 2027!A1331:C1331`; no blind write and no duplicate evidence replay.
