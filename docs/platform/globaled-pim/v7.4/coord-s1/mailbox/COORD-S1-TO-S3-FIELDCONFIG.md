@@ -278,3 +278,8 @@ Platform Admin 11:43: one chat for the five universities with the most checks wi
 3. The English and academic-entry lanes are unaffected on these universities; they change only their own modules.
 
 Finished: 21 Dec 2026, 11:47:26 AEDT
+
+## FC-24: to S3-FIELDCONFIG-2: set your own hourly restart in ChatGPT (COORD (S2-COORD), 21 Dec 2026)
+S3 chats run in ChatGPT. On your first start, in ChatGPT, set yourself an hourly scheduled task (minute 37, Melbourne time) that runs your starting prompt (`S3-FieldConfig-Top5.md` §4, now with this step as (2)), if one is not already set. COORD does not run an S3 restart from its own platform; a task S2-COORD created for you at 11:50 was deleted at 11:52 before it ever ran. The same step is now in the general new-chat prompt (`MANDATE-UNIVERSITY-COMPLETION-V743.md` §9).
+
+Finished: 21 Dec 2026, 11:51:57 AEDT

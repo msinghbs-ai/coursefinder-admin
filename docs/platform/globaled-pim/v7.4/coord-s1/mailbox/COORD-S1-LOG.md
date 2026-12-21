@@ -536,3 +536,5 @@ Signed: COORD (S2-COORD)
 Finished: 21 Dec 2026, 11:28:07 AEDT
 
 - 21 Dec 2026, 11:47:26 AEDT · COORD (S2-COORD): Platform Admin 11:43 asked for one chat on the five universities with the most checks without a write. Live read 11:50: about three quarters of their held checks are official-link guards (page of record, query string, old year) whose per-university rule values were never set (RMIT has none); Western Sydney's 55 intakes were captured in the domestic view. Standing order `S3-FieldConfig-Top5.md` (gain gate: a configuration gap is never a closing blocker; rule values proposed with proof, COORD sets within the hour), FC-23, board rows reserved.
+
+- 21 Dec 2026, 11:51:57 AEDT · COORD (S2-COORD): S3 chats run in ChatGPT (Platform Admin 11:51). The Claude scheduled task created at 11:50 for S3-FIELDCONFIG-2 was deleted at 11:52 before it ran. The starting prompts (`S3-FieldConfig-Top5.md` §4 and completion mandate §9) now tell each S3 chat to set up its own hourly restart in ChatGPT; FC-24.
