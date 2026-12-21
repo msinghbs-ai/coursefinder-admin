@@ -888,3 +888,5 @@ BLOCKER · Alphacrucis College · intakes · 5 · layer4 · evidence ids for sam
 BLOCKER · Alphacrucis College · intakes · 3 · source/config · evidence ids for 0102071/0102072/0102074 above · FieldConfig/COORD · signed 2027 commencement proof and applicable rule.
 BLOCKER · Alphacrucis College · links 70 and intakes 70 existing course cohorts · engine/lineage verification (not proven engine fault) · settled 02436aed, no matching bulk_admission_receipts, layer2_field_admissions, small_provider_write_receipts or mapping_autoswitch_cycle_receipts located for the historical values; 63 skipped/calendar-v3 date events, not new writes · COORD · trace historical governed receipts and confirm existing values; preserve, never replay simply to create a receipt.
 CLOSED 21 Dec 2026, 11:25:26 AEDT · Alphacrucis College · links, fees, intakes (UniAdmit execution closed with blockers; remaining data not closed) · gain 0 · blockers 8 grouped lines
+
+CLAIM 21 Dec 2026, 11:25:39 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · links, fees, intakes · S3-UniAdmit (UA-20 activated v29; first whole-university fees/intakes canary)
