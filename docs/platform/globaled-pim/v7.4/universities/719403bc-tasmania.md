@@ -46,7 +46,7 @@ Switched-on: fees v18, intakes v18; English off; older versions not retired. EN-
 
 ## AE section — S3-FieldConfig-AE AE-85, 21 Dec 2026, 23:32:00 AEDT
 
-Claim posted at 23:11 AEDT (outbox commit 2981123f); academic entry only. COORD AE-25 directs shared identity leads to main FieldConfig; no rebind or shared mutation. Board row 22; provider CRICOS 00586B.
+Claim posted at 23:10:31 AEDT (outbox commit 2981123f); academic entry only. COORD AE-25 directs shared identity leads to main FieldConfig; no rebind or shared mutation. Board row 22; provider CRICOS 00586B.
 
 ### Live picture at claim and close
 
@@ -286,7 +286,7 @@ Three windows closed: 8508853c (7 HTML children, 7 credits); 236728e9 (new two-p
 - BLOCKER · Tasmania · academic_entry · 46 (group keys above) · layer4 · 2027 exact redirect or other-code evidence, refind report, 05096ba0 mobility selected eligibility not signed, prior 403 IAP · Layer4/main FieldConfig (identity) and S2-Build (selected tab) · retry exact current registration with identity and applicability; avoid archive or source-absence inference.
 - §4f exact difference 0; no first-fill or partial improvement. No direct governed writes, no native new negatives, no receipts, Website/Zoho v3 not rechecked because no write. No cross-lane binding changes. Sheet values verified (all cells, 0 mismatches): Tasmania entry 2027 A543:L1206 (663 distinct course/country review rows + heading); Tasmania 2027 A430:L597 (166 course actions + heading + lesson), E6:J6; Field Configuration AU53 G12; preserve prior rows and EN v19. Visual QA not performed. Native statuses untouched.
 - 21 Dec 2026, 23:28:53 AEDT · UTas academic entry: 2027 HDR fee schedule da416479 + 44db72c6 rule proves 73 distinct research registrations (38 PhD,35 research Masters); course names/broken links alone are insufficient. 2027 course pages explicitly direct to ATAR equivalents: preserve guaranteed vs minimum, 2026 historical low offers, three India board rows, Nepal PDF %/Grade XI–XII versus HTML GPA/year12, IB/GCE independent. 47 current fields read intl=true, zero typed AER; do not assign eligibility tabs or progression as entry. No shared rebind, 0 gain.
-- Next: in board order claim next open AE university, Victoria University if not already closed; board row23 and precise fresh claim priority wins; re-open this work when B6 LIVE. Do not retry rejected route unchanged.
+- Next: board row23 Victoria University already AE closed; claim row24 Murdoch University, subject to fresh board/handed-on priority; re-open this work when B6 LIVE. Do not retry rejected route unchanged.
 
 
 ## Switch-on log (COORD)
