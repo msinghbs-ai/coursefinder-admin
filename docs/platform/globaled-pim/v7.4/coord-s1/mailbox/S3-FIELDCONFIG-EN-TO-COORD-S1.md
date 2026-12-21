@@ -1271,3 +1271,5 @@ Finished: 22 Dec 2026, 05:08:54 AEDT · 53 universities, 11,384 active, 10,288 c
 STARTED 22 Dec 2026, 05:52:45 AEDT · restart · English-only AU53: reconcile latest coordinator decision, current coverage and changed-source/governed-route evidence; continue board order from restart line
 
 HANDED-ON · 22 Dec 2026, 05:56:41 AEDT · Monash University · English · no new source or route since #4491 merged, 088889D still Malaysia pin c47663e1 and canonical URL null, v29 fees/intakes same, v30 held; COORD blocked closure and B6 pending. No replay. 14 reasons stand. Releasing claim for material new 2027 Notre Dame guide signed by AE-93.
+
+CLAIM 22 Dec 2026, 05:56:43 AEDT · The University of Notre Dame Australia · dce54a01-39c1-4bdf-877d-b67da3afc81e · English · S3-FieldConfig-EN · changed-source only: exact 2027 international programme guide 9b25c6a0 includes named IELTS/PTE/CAE/TOEFL January-2026 scale groups and explicit discipline exceptions; reconcile 14 gap and retained scopes without changing academic-entry lane or shared links.
