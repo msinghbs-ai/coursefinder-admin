@@ -1197,3 +1197,5 @@ NEXT: The University of Sydney English upon B6 typed admission/correction LIVE; 
 RESTART LINE: Torrens University Australia | English | v13 test only, #4432 8cbffbd1 changed-source record | 5f800925 / cadfddb4 reused | B6 typed EN admission/correction LIVE; COORD board audit | reopen Sydney then board order; changed-source delta only before LIVE.
 LESSON: Exact H1 and international_view=true do not establish selected audience; related diploma CRICOS are not the Bachelor code; require the actual international offering panel and typed proof.
 Finished: 22 Dec 2026, 01:01:01 AEDT
+
+STARTED 22 Dec 2026, 01:49:46 AEDT · restart · establish current English lane closure, live route, coverage and changed-source actions from durable records
