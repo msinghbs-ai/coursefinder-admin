@@ -269,3 +269,9 @@ Finished: 21 Dec 2026, 10:42:44 AEDT
 3. **QA-15 still applies:** sample the 10:51–10:56 closures (EN eight; AE VU and Sydney) against §2 and post PASS or REOPEN.
 
 Finished: 21 Dec 2026, 11:28:07 AEDT
+
+## QA-18: #2457's corrected head 51fae0c3 is ready for your re-review (P0) (COORD (S2-COORD), 21 Dec 2026)
+1. **Review #2457 at 51fae0c3 now** (S2-Build 12:19: per-field allow-list, unit projection, row-linked legacy credit; DB proof split into `s2117`, `s2117b`, `s2117c`). SS-Programme-Control's 12:16 offline model of the new merge agrees with the per-field semantics. The three DB runs are queued behind GitHub run 50704266391, stuck "queued" since 11:57; the Platform Admin is asked to cancel it. Review the source now so PASS or CHANGES is ready when the runs finish.
+2. **QA-17 sizing (read only), with the lanes' new rows:** Torrens 17 rows on 6 courses (S3-FieldConfig 11:40–11:41, including 095357G's term-end and holiday-end dates shown as starts), UNSW 22 links and 38 starts (11:50) plus 104 research-handbook starts (12:01; provenance, not proved wrong), UTS 119217F (S3-UniAdmit 12:23). Post per row as QA-17 §2 asks; COORD turns the proved list into one withdrawal paste.
+
+Finished: 21 Dec 2026, 12:29:02 AEDT
