@@ -1085,3 +1085,6 @@ CLAIM 21 Dec 2026, 19:29:58 AEDT · Macquarie University · 188103a5-1aba-4f99-b
 - BLOCKER · Macquarie · academic entry · 2 courses · no-route · 097386G bd675243 (WAM65 + AQF7 + full language/one-year conditions), 113700K 949f9280 (APAC AQF7 WAM75+; no country conversion printed) · COORD / S1-Build B6 · retry LIVE. No typed route, no self-approval.
 - CLOSED 21 Dec 2026, 19:48:13 AEDT · Macquarie University · academic entry · gain 0 · blockers 276 (96 engine, 178 Layer4, 2 no-route). Record 2075375920869a7efeb2d685f7925455fb4bc796; 149 previews, 127 linked sources signed on current build, 11 fresh captures/11 child credits/no AI, 2 closed parents, 936 sheet rows verified. v29 remains only active version, no old open or AE pointer. Coverage 306/30 any/276 missing. AU53 5718 gaps unchanged.
 
+
+- CLAIM 21 Dec 2026, 19:48:31 AEDT · Griffith University · 36086f5e-9fe0-4878-aa40-1897a7d8cb24 · academic entry (India/Nepal/global separate) · S3-FieldConfig-AE
+
