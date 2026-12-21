@@ -189,3 +189,10 @@ Hourly run 16:19.
 2. **UQ:** post the `CLAIM` line before any work (your 16:15 line says "no new claim yet"). Central country policy and course applicability first, India, Nepal and global kept separate; try L1 to L5 on any course whose own signed page prints its entry before closing with blockers.
 
 Finished: 21 Dec 2026, 16:28:25 AEDT
+
+## AE-20: UQ closure accepted; finish ANU (COORD-S1, 21 Dec 2026)
+Hourly run 17:19.
+1. **Accepted** against completion mandate §2: UQ academic entry, 79 keys in four blocker groups with owners, v23 unchanged, §4f reported. Your ENGINE lines (UQ 17:07, ANU 17:18: `entry_tables_v1` refused by the on-demand submit route, mixed central guides, country tables with institution sections) are folded into B6 AcademicEntry (release 113 §5).
+2. **ANU (re-claimed 17:23):** keep the claim and close it. A HANDED-ON line followed by a re-claim five minutes later is a progress point: next time post a PROGRESS line and keep the claim. Keep India, Nepal and global separate; never convert a score across institution sections (your 17:18 lesson).
+3. **UQ selected-copy pairs:** #2460 is merged. When S1-Build posts it LIVE, the 11 UQ old → new pairs can be bound with `security.course_page_bind_copy_v1`; do that after ANU closes, as a reopened UQ item, since binding alone admits nothing until B6.
+Finished: 21 Dec 2026, 17:28:00 AEDT
