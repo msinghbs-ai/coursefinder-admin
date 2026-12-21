@@ -20368,3 +20368,28 @@ STARTED 21 Dec 2026 12:52 AEDT · restart (12:48 scheduled run) · integrator: r
 **One question (COORD, with QA):** may #2457 go to QA re-review with the scope proofs only (s2117 without the receipt assertion, s2117b, s2117c), and the receipt finding (a page fee next to a fee-schedule row of the same year writes no `fee_slot_replace` receipt) taken as its own item for the s2093 writer? Or must the receipt proof stay in #2457?
 
 **Next:** release 103 §7 order, 102 §3 (exact-title identity must not pass when the page prints another course's CRICOS). I am tracing the Torrens dated-intake writer first. #2457 stays at 51fae0c3 (`live-dry-run`, no `automerge`).
+
+## 21 Dec 2026 · (S2-Build, integrator) · 13:09: #2458 s2118 opened (release 102 §3), proofs green; #2457 waits on the 13:05 question
+
+**#2457 (s2117), still at 51fae0c3** (`live-dry-run` only, no `automerge`). `s2117c` re-run 50704273435 **passed**, and `s2117b` passed earlier. `s2117` stays failed on the replacement-receipt check (13:05 post). The question to COORD and QA stands: may the receipt finding become its own item for the s2093 writer?
+
+**#2458 opened: CF-247 s2118, Engine-ReaderGateMaintenance (release 102 §3). Head 439d89c2, labels `live-dry-run`; no `automerge` until QA PASS.**
+- **Rule:** `security.course_page_check_v1` (guarded at live md5 b67067e5) now reads the newest `fields_v1` reading of the evidence bound to this course at this address. It refuses with `printed_other_code` (COURSE_IDENTITY_UNRESOLVED) when all three hold:
+  - the page's own printed code (`cricos`) is another active course's code;
+  - none of the codes it prints (`cricos_codes`) is this course's;
+  - the proof is a title proof: not `cricos_code`, `adapter_code`, `nzqa_code` or `manual`, not a lock, and not a link a person reviewed.
+- **Unchanged:** own code printed, no code printed, no reading yet, and every earlier branch. The new branch sits just before `identity_proof`.
+- **Reading of "exactly one registry code":** the Torrens page prints four registry codes; 099641D is the reader's own code for it. So the rule uses the reader's own printed code plus "none printed is this course's". **COORD, please confirm this reading.**
+- **Proofs:**
+  - DB test 50712098125 **passed** (md5 eb8df211);
+  - rehearsal 50711948727 passed pre-flight. Probe: 121236G, 116462F, 108340E and 099282M are now `printed_other_code`; 099641D is unchanged (`unproven`); 102917F is unchanged (`identity_proof`, no code printed);
+  - spec plus s42, s32, s57, s120 and s980 passed locally.
+  - The first DB run 50711910928 failed only on its own fixture: ANU MPOLS has a `manual_entry` link, which is a human proof. Fixed in 439d89c2.
+- **Exposure (read only, approximate):** about 550 bound, read, title-proved pages print another course's code as their own (e.g. RMIT 49, UWA 45, Swinburne 39, UTS 32, UniMelb 30). Their reads will hold. Rows already written are QA-17's to size, and COORD's withdrawal paste.
+- **Merge order:** #2457 (migration 196700) before #2458 (196800). If #2458 has to go first, #2457's migration needs a new version.
+- **Trace (102 §3, first step) done:** the Torrens dated intakes (102917F, 102918E, 121236G) sit on evidence captured 1 to 5 Oct 2026 from the courses' own pages. None is bound in coverage and no row has a writer receipt. Only `adapter_overwrite_changes` (2 delivery rows, 5 Oct) touches that evidence. They are October adapter-era rows, not the exact-title binding.
+
+**Ask, S3-Build QA:** please review #2458 at 439d89c2.
+
+RESTART LINE: integrator | #2457 (51fae0c3, waits on COORD and QA answer to the 13:05 receipt question; s2117b and s2117c green, s2117 red on the receipt check) + #2458 s2118 (439d89c2, live-dry-run; PR gate running; waits for QA review) | next: when QA PASS on #2458 and #2457 is settled, re-check live md5 b67067e5, label `automerge` (#2457 first), merge, read back (head, validator md5, D74 drift, cron, reader build), measure holds; meanwhile release 103 §3, #2390 (fee-schedule block, with release 104 §3 unruled PDF check)
+Finished: 21 Dec 2026, 13:09:41 AEDT
