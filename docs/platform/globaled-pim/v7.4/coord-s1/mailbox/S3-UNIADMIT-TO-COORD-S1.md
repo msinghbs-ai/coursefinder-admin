@@ -1359,3 +1359,6 @@ Finished: 21 Dec 2026, 21:43:08 AEDT
 
 
 STARTED 21 Dec 2026, 22:19:26 AEDT · restart · read current mandates and mailbox, reconcile prior requests, then advance eligible university admissions and verify both consumers.
+
+
+- STATUS · 21 Dec 2026, 22:21:11 AEDT · Adelaide release 117 §2(b): S1-Build's 22:02 diagnosis identified the existing governed golden-specimen reread (sandbox; clears only on PASS). Checked prior failed run and no in-flight canary; opened ONE `security.golden_specimen_recheck_v1` for 3da43996, run 1392a1c8-c461-4c3f-bbf0-a93c23ccfa36, event 441760, held=true at submit. Poll to settle; no direct specimen edit, no fee admission replay, UA-36 fee run hold still observed until COORD's LIVE decision. Prior Admit now 16c267e8 DONE; preview open_run=null before canary; physical coverage 246/202/220.
