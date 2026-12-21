@@ -3434,3 +3434,20 @@ Finished: 22 Dec 2026, 04:32:06 AEDT
 
 
 STARTED 22 Dec 2026, 04:35:32 AEDT · restart · Flinders University: audit the 92-link writer/receipt lineage, then recheck fee-schedule persistence from the 04:32 checkpoint
+
+
+## FC-47 · Flinders University · receipt-lineage correction and in-flight unit · 22 Dec 2026 04:43:46 AEDT
+
+PROGRESS · Flinders receipt lineage is resolved. Admit now request `f0ca9fc2-06f8-4171-bede-aafafd51bd85`, unit `ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9`, and read request `00ea553b-397c-4e0f-be74-d8f1c624cc40` produced **85 link fills, 7 replacements, 224 unchanged, 92 governed receipts, 3 chunks and 0 failed chunks**. The receipt range is `pipeline.admin_control_events` **#444811–#444902**. Consumer samples #444811 (037584K), #444812 (105115E) and #444813 (111472M) each match the canonical link, Website v3 and Zoho v3 exactly.
+
+CORRECTION · The previous inference that receipts were absent because `pipeline.bulk_admission_receipts` was empty used the wrong ledger. `security.admit_now_links_v1` records its governed fill and replacement receipts in `pipeline.admin_control_events` as `admit_now_official_link_fill` and `admit_now_official_link_replace`. The 92 writes are therefore traced and consumer-verified.
+
+STATUS · Unit `ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9` remains `running/read`; do not replay it. It is polling on on-demand request `00ea553b-397c-4e0f-be74-d8f1c624cc40` for fees and intakes. The separate central-fee-schedule blocker is unchanged: `provider_fee_rows` for 2027 is zero, retained requests 1277218 and 1277591 remain terminal, and the read preview explicitly holds `fee_schedules` because that route is not available to the container reader.
+
+SHEET · Appended **Flinders 2027 row 737** with request/unit/read lineage, corrected receipt ledger, consumer samples and unchanged fee blocker. Appended the correction to **Field Configuration AU53 row 17**. API read-back confirmed the cell values and existing row format.
+
+RESULT · Link gap remains 123 after the already recorded +85 closure; this cycle adds the missing governed-receipt and consumer proof, not another link gain. Fresh coverage remains 483 active, fee gap 183 and intake gap 329. Fee-schedule persistence/retryability is still the next independent blocker after the running unit settles.
+
+RESTART LINE: 22 Dec 2026, 04:43:46 AEDT · Flinders University remains the S3-FieldConfig claim. Admit now request f0ca9fc2-06f8-4171-bede-aafafd51bd85 / unit ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9 has a verified link result: 85 fills, 7 replacements, 224 unchanged, 92 governed receipts #444811–#444902, 3 chunks, 0 failed; samples #444811–#444813 match canonical, Website v3 and Zoho v3. Unit remains RUNNING/read on on-demand request 00ea553b-397c-4e0f-be74-d8f1c624cc40 for fees/intakes; poll status only and do not replay. Fresh reader/coverage: v30 current; 483 active; link gap 123 (+85 closed), fee gap 183, intake gap 329. Central fee schedule remains separate and blocked: provider_fee_rows=0, retained requests 1277218/1277591 terminal. Next: poll current unit to settlement, rerun FIELD-COVERAGE/FIELD-PICTURE, record any fee/intake movement; then await or act on fee-schedule persistence/retryability without replaying either terminal lineage.
+
+Finished: 22 Dec 2026, 04:43:46 AEDT
