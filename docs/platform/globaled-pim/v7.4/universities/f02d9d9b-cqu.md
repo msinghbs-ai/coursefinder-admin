@@ -291,3 +291,39 @@ Private Sheet CQU entry A293:L629 337/337 exact: 318 unique separate course-coun
 | 117526J | c579cf54-708f-42a5-853f-6084bba3bd71 | all | deaffb57-6b6b-4179-a85e-3c5a6d9e74e8/9dbf2e401bddcdac42905dc9949f1bfb49f10a0234824c62fccb40c1a935b132 | 798287dc-d023-4e17-8155-e07e4a175f2e/9399c52ed204 | YES |
  
 **Exact next:** take CQU HANDED-ON first. For 21 gap keys with no raw exact/guide/recent source (`0100859, 020827B, 021422D, 058808C, 073808M, 075042C, 075465B, 081021B, 097843K, 102184E, 103523E, 105922G, 105923F, 111891C, 111892B, 111893A, 111894M, 111895K, 111896J, 114964M, 121180G`), check existing EN recorded To archive recommendations, live source refind and exact 2027 international page/handbook; capture within bounded window before final source or Layer4 blocker. For 102183F/105924E inspect signed 24f5185c/ed42b142. For 36 exact raw + 32 guide evidence (overlap) refine 2027 international edition, award-specific prerequisites and alternatives. CQU registered country-PDF current source-only route is incomplete and malformed; do not replay/admit current receipt, await corrected B6 proof 5/1/1/1. Finalize exact reason and owner per each of 63 strict gaps, sheet and record; no duplicate work or new claim until CLOSED. 
+
+
+### AE-96 final handover addendum · 22 Dec 2026 06:48 AEDT
+AE-96 addendum: all 21 unresolved refind previews returned 18 no_proven_page, 2 would_rebind and 1 already_proven title-only; no binding applied. Four extra captures stored and signed 53d1e220: 105922G 57051161 and 105923F 0a6377df exact codes, AQF-equivalent bachelor/higher but handbook displays 2022 HE Term1; 121180G df6d0c81 exact 2027 new Data Analytics intake, entry slide-pane not selected; 114964M b2831c1d redirected to search index, no own code. 6 total actual child credits, 2 windows closed, 0 AI; no draft/admission. Next exact 2027 edition selectors for CM36/CM34, own academic slide-pane 121180G, targeted discovery for remaining 18 no-proven & 114964M, verify EN historic/exit referrals and all 63 strict course scopes.
+
+| CRICOS | Read-only refind preview | Candidate / URL |
+|---|---|---|
+| 0100859 | no_proven_page | https://www.cqu.edu.au/courses/co57/study-abroad-cquglobal-inbound-program  |
+| 020827B | no_proven_page | https://www.cqu.edu.au/courses/cl91/bachelor-of-nursing  |
+| 021422D | no_proven_page | https://learnabroad.cqu.edu.au/_portal/tds-program-brochure?programid=10264  |
+| 058808C | no_proven_page | https://www.cqu.edu.au/courses/cd84/doctor-of-philosophy-by-portfolio  |
+| 073808M | no_proven_page | https://www.cqu.edu.au/study/international/english-pathways/academic-preparation  |
+| 075042C | no_proven_page | https://handbookarchive.cqu.edu.au/2008%20edition1/content.cqu.edu.au/Handbook/Bachelor%20of%20Hospitality%20Management%20-%20CU07%20-%20CQU%20Program%20Information77f0.pdf_%3B  |
+| 075465B | no_proven_page | https://www.cqu.edu.au/courses/cc02/associate-degree-of-engineering  |
+| 081021B | no_proven_page | https://www.cqu.edu.au/courses/co57/study-abroad-cquglobal-inbound-program  |
+| 097843K | no_proven_page | https://www.cqu.edu.au/study/english-study-pathways  |
+| 102184E | no_proven_page | https://handbook.cqu.edu.au/he/courses/view/CL88//  |
+| 103523E | no_proven_page | https://handbook.cqu.edu.au/he/units/view/MEDS20009  |
+| 105922G | would_rebind | https://handbook.cqu.edu.au/he/courses/view/CM36 b83c571e-cc9b-4efe-a7b2-abb29923a9af |
+| 105923F | would_rebind | https://handbook.cqu.edu.au/he/courses/view/CM34 dfad4b2d-9357-4e11-b976-bfb96108e114 |
+| 111891C | no_proven_page | https://handbook.cqu.edu.au/he/courses/view/CV85/HT1/2027  |
+| 111892B | no_proven_page | https://www.cqu.edu.au/courses/cl09/bachelor-of-aviation  |
+| 111893A | no_proven_page | https://handbook.cqu.edu.au/he/courses/view/CC31  |
+| 111894M | no_proven_page | https://cqu.edu.au/courses/associate-degree-of-health-care  |
+| 111895K | no_proven_page | https://www.cqu.edu.au/courses/hlt51020/diploma-of-emergency-health-care  |
+| 111896J | no_proven_page | https://www.cqu.edu.au/courses/cc12/bachelor-of-education-primary  |
+| 114964M | already_proven | https://www.cqu.edu.au/courses/cc27/graduate-certificate-in-emergency-and-disaster-management  |
+| 121180G | no_proven_page | https://www.cqu.edu.au/courses/cc53/master-of-data-analytics  |
+- Second window 768e62c6-8799-484b-ab4a-618776f044f6 CLOSED; four terminal children c040fbdd, 43daf40d, 8eda4b7b, 9b0d1af0 four stored/4 child credits, 45501→45497; 6 cumulative CQU child credits, 6 stored/0 failed, two windows closed; 0 AI. Four signed current page_text job 53d1e220-1556-4ca1-b47e-99ad8e7db412 done 4/4. No replay. 
+| Code | Evidence | SHA256 | Finding |
+|---|---|---|---|
+| 105923F | 0a6377df-dabc-4873-a16b-9e76995a7e5e | a6273ea359a33d56552834f302f25ce0a0313d2c84dfba48cb0ff51b2989bb6f | exact raw code / AQF bachelor or higher equivalent; displayed 2022 HE Term1 despite future fee/term cues; select explicit 2027 current handbook edition |
+| 105922G | 57051161-d54d-40ce-a795-2aeee1003a30 | f4aecd385a351ff116fe3451063b3d7769a4ce03c8f1d74dae7dab95c5e44001 | exact raw code / AQF bachelor or higher equivalent; displayed 2022 HE Term1 despite future fee/term cues; select explicit 2027 current handbook edition |
+| 114964M | b2831c1d-e110-4533-87fd-973cd33cbc46 | a7bc24741da17474beaca7d0ad9b73b05847ffb7af0a8929e2b87900e71036c4 | redirected international search index; no own code |
+| 121180G | df6d0c81-519d-4432-ae42-f7877097a563 | 9b32f787c3f2794217bed89620a2d4610027af989540c19a46024bfdd22b520d | 2027 new offering, exact code; academic selection pane absent from default signed text |
+**HANDED-ON, not CLOSED.** Next restart CQU first, confirm owner and run source/edition selectors using mandated routes; 63 strict reasons not final, source-only engine blocker direct, no new data written. 
