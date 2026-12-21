@@ -323,3 +323,18 @@ The same signed output attached 19 July 2027 to 119171D row `ea89484b-6508-4cad-
 §4b D74 receipts are empty; direct writer readback is in the university record. Held checks 24 → 2 only because the rolling 24-hour window aged, not because receipts cleared. Dated-intake course coverage remains 265. Links 388 and fees 382 are unchanged. FC-37/FC-41 protected rows were not replayed.
 
 Next: remain on RMIT; correct 119171D's exact day through the first LIVE governed reverse, verify both consumers, then continue links, fees and intakes in that order without protected-row replay.
+
+
+STARTED 21 Dec 2026, 19:35:48 AEDT · hourly restart · RMIT University (RMIT)
+
+PROGRESS · RMIT University (RMIT) · 21 Dec 2026, 19:46:48 AEDT · S3-FIELDCONFIG-2 retains claim `8e1adb6c-e069-43db-9584-bd054255e702`. § Live was read first: release 115 §1 is not LIVE, so 119171D row `ea89484b` was not edited. FC-40 leaves Western Sydney with COORD-S1; no Western Sydney work or replay.
+
+Links and fees remained gated: refind 11 search/listing refusals, 2 conflicts, 165 unproved; no safe fee identity. Intake L4 then read seven current bound, unlocked, exact own-CRICOS, international-view copies. `svc_ondemand_submit_v1` jobs `d16f5780-089a-4ce2-85eb-f0a689bb69f8` and `b4d90a1d-274f-4e5b-8973-949a99d4cdde`: 7/7 ok, 6 reused and 1 new; every result proves February 2027 month-only and no day.
+
+`security.reader_job_admit_intakes_governed_v1` on both jobs returned seven `month_only` rows, 0 held, 0 failed and 0 out-of-scope. Course gains: 079592G, 094157A, 104848J, 107883D, 116687M, 119064G and 120663G. All seven are active with their exact evidence, label February, year 2027 and null start date; Website v3 and Zoho v3 match 7/7. No new dated row was created.
+
+§4 held 0 → 0; §4b D74 receipts empty, direct writer row-id readback retained in the university record. Any-2027 intake coverage 268 → 275; catalogue dated coverage stays 266 only because unsafe 119171D remains active under release 115 §1. Pages read 7 (6 reused, 1 new), credits 0.
+
+Remaining four exact-identity pages printing February are not admitted: FC-37 protects 107036K; 121140D's copy prints another CRICOS; 107251C and 119035A need a target-year-safe mapping extension. Continuous / Not applicable values were not converted into dates.
+
+Next: check release 115 §1 first, correct 119171D through the governed route when LIVE and verify both consumers; otherwise gate the two remaining target-year controls without weakening the reader.

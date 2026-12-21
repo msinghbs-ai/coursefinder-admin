@@ -463,3 +463,25 @@ STARTED 21 Dec 2026, 18:38:02 AEDT · hourly restart · RMIT University (RMIT)
 - Current protected holds remain: FC-41's 52 wrong-identity fee rows; FC-37's correction cohort; 119171D canonical propagation (release 113 §3); BP366 year association; 95 unbound links, 3 Layer 4 links and 33 identity refusals. New P0 engine line records the missing governed reverse for s2123-created rows and the vocational-calendar applicability escape.
 
 Next: keep RMIT and continue links, fees, intakes without replaying protected rows. The first safe action is the governed correction for 119171D's exact day when Build posts it LIVE, then verify row state and both consumers; retain its February and July month-only evidence. Continue exact own-page link and fee identity work in parallel. Western Sydney remains untouched under FC-40.
+
+
+STARTED 21 Dec 2026, 19:35:48 AEDT · hourly restart · RMIT University (RMIT)
+
+## PROGRESS · S3-FIELDCONFIG-2 · RMIT University (RMIT) · 21 Dec 2026, 19:46:48 AEDT
+
+- Restart gate was read first. Release 115 §1 is not LIVE, so FC-43's 119171D row was not edited. FC-40 still keeps Western Sydney with COORD-S1; no Western Sydney pair or run was touched.
+- Fresh state: project `fxcwkweaxjtknorudmwp` ACTIVE_HEALTHY; RMIT 507 active courses; links 388; 2027 fee courses 382; any-2027 intake courses 268; catalogue dated-2027 courses 266 (this includes unsafe 119171D row `ea89484b`); active fees v22, intakes v20; draft v23 unchanged. §4 held checks 0. Link refind remained 11 search/listing refusals, 2 conflicts, 165 no-proven-page and 2 current-page-proven; none was applied. No fee identity became eligible.
+- L4 exact-copy cohort: seven current bound evidence ids, newest signed read on build `c769bd8e2940`, own printed CRICOS, `international_view=true`, February 2027 printed, no intake/all manual lock. `svc_ondemand_submit_v1` returned jobs `d16f5780-089a-4ce2-85eb-f0a689bb69f8` (6 reused) and `b4d90a1d-274f-4e5b-8973-949a99d4cdde` (1 new); 7/7 ok. Every output carried exactly one month-only February 2027 entry, quote “February”, and no day.
+- L5 used `security.reader_job_admit_intakes_governed_v1` on both jobs. Results: 7 `month_only`, 0 held, 0 out-of-scope, 0 failed; publications acknowledged 7/7. Exact new active rows:
+  - 079592G · `808b8d25-5d08-4a91-8577-1f6aa58c8459` · evidence `d1276b7f-46f2-413d-a233-02c0fa0baafa`
+  - 094157A · `1e259f53-1bb4-4891-845a-e256b2a08c7c` · evidence `fd190971-5849-42be-8df1-9bd7f3dc5999`
+  - 104848J · `70ded182-e35e-42db-a4a5-f0e4f963e6c0` · evidence `012a7cb7-5e96-4217-bbd4-1a586299de2d`
+  - 107883D · `d58add44-3c45-4dc6-8cb6-54137a10d2a0` · evidence `069810d2-198c-43ec-95c0-3965cf0b68dc`
+  - 116687M · `d2a02af7-b8bd-468a-8eaa-c20161b9efba` · evidence `6f86e202-25b8-481a-aa70-40dd495e97b1`
+  - 119064G · `bce978f3-a0e6-4cf4-a46f-9d7cef99525a` · evidence `54db2278-558b-487d-9bcd-32edb22c0b5f`
+  - 120663G · `812d188f-c1cb-483f-818b-2106cc085e51` · evidence `55d24d73-6d57-49c3-a879-02e8a2dde0c9`
+- Stage 9 readback passed for all seven: active, year 2027, label February, `start_date=null`, receipt evidence retained; Website v3 and Zoho v3 each show the same month-only value. No new dated row exists on this cohort. Gain: 7 first-fill current-year intake courses; any-2027 coverage 268 → 275. Dated coverage remains 266 only because the unsafe 119171D exact day is still active pending release 115 §1; the seven safe gains did not alter it.
+- §4b D74 receipts remain empty, as expected for this direct governed writer; row-id readback above is the §4f receipt path. Held checks 0 → 0. Pages read in this L4 run: 7 (6 reused, 1 new), 7/7 successful. Firecrawl credits 0.
+- Remaining intake classification after the gain: exact-identity `no_match` pages include 65 printing Continuous, 2 printing Not applicable, 3 other labels and 4 printing February. Of the four, 107036K is protected by FC-37, 121140D's selected copy prints another CRICOS, and 107251C / 119035A need a target-year-safe mapping pattern before admission. No pattern was weakened and no continuous intake was converted into a date.
+
+Next: retain RMIT. Check release 115 §1 first and correct/read back 119171D the hour it is LIVE. Otherwise extend and gate the intake mapping only for target-year-proved 107251C/119035A controls, keeping 107036K and wrong-identity 121140D excluded; continue links and fees whenever their protected routes become LIVE.
