@@ -2787,3 +2787,5 @@ BLOCKER · Torrens University Australia · deadline · 191 · no-route · 825431
 BLOCKER · Torrens University Australia · description · 93 (35 bound, 58 unbound) · no-route · 972307f8, 583b0738, 4f76af1b, a49fbbe7, a3ee38f7 · COORD · signed course overview route live
 BLOCKER · Torrens University Australia · delivery mode · 69 (13 bound, 56 unbound) · no-route · 435822f8, 38515a4f, 43c60cc9 · COORD · international offering and mixed mode proof supported
 CLOSED 21 Dec 2026, 11:42:51 AEDT · Torrens University Australia · links, fees, intakes, deadline, description, delivery mode, campus · gain 0 · blockers 12 (9 above + 3 P0 lines, FC-22 lane closure only). 77 exact previews, 0 would_rebind. v14 remains held. Register verified 230 cells. Torrens 095357G • ca451cfa / 5903245b • Reject country pages and check the table column. 7 Feb 2027 is a term end and 14 Feb a holiday end. Both appeared as starts on Website and Zoho.
+
+CLAIM 21 Dec 2026, 11:43:03 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · links, fees, intakes, deadline, description, delivery mode, campus · S3-FieldConfig
