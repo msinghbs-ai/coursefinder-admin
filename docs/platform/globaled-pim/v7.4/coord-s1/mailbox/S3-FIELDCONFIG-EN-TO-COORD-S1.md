@@ -1002,3 +1002,5 @@ NEXT: University of Canberra (row 27, 6 English gaps); reopen prior closures in 
 RESTART LINE: Bond CLOSED with blockers | English | no new draft (Tasmania v19 held) | d06081ac / 3ac80e3d (page job ed05c7c8) | B6 release 101 §1, exact group/identity, spend-cap preflight | claim Canberra row27, read current university record and register, L1–L5; no paid capture pending COORD; B6 LIVE reopen in board order.
 LESSON: Exact named group and row/column identity must match; central first match cannot apply to unrelated CRICOS; check current PDF edition and actual per-page capture cost against reserved cap.
 Finished: 21 Dec 2026, 18:22:06 AEDT
+
+- STARTED 21 Dec 2026, 18:23:32 AEDT · restart · read last restart and current COORD/mandates, continue next English-only board row, check B6 and capture cap gate.
