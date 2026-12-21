@@ -1119,3 +1119,7 @@ BLOCKER · VU Sydney Brisbane 02475D · English · 4 keys: 3 registry archive re
 CLOSED 21 Dec 2026, 23:08:46 AEDT · Victoria University (Sydney and Brisbane) · 0f5373c8-d724-4303-9267-739530a5ce53 · English · closed with blockers · #4397 merged c6a2922e0899dde23248f382ec574d475ed81cea and read back · 28 active,24 covered→same,4 keyed reasons (3 archive referrals current own identity not found; EMEC 121416C shared with 121414E, intl view City Campus only; native chooses 121414E). 11/11 current fields 6c11bd03 and text 1755aeda/ae90ea69, 11 child credits 46547→46536, closed, 0 AI. 3 exact own typed controls not 5; no draft, no pointer or rule; B6 not LIVE and preview fee/intake only. 0 gain, 73 active English rows hash unchanged. VU Sydney Brisbane 2027 E12:J12/L12 A104:L108 & index H46 exact verified, AER read-only. Next board45.
 
 CLAIM 21 Dec 2026, 23:08:48 AEDT · Australian University of Theology Limited · 95a1f220-4617-4ea1-81e5-b50debd72404 · English · S3-FieldConfig-EN
+
+
+CLOSED 21 Dec 2026, 23:14:35 AEDT · board 45 Australian University of Theology Limited (95a1f220) · EN disposition 28 active / 20 covered / 8 reasons (six exact source typed audience and raw min held; two Chinese-stream language clauses) · 0 gain, 21 active rows hash unchanged · 11/11 fields + text; 12 credits / 0 AI, window closed · #4399 merged 90117b42, sheet E12:J12/L12 A103:L111 H37 exact · no mapping/rule changed; B6 not LIVE · next board 46 ACAP.
+CLAIM 21 Dec 2026, 23:14:35 AEDT · board 46 Australian College of Applied Professions (ac672bf2) · EN only.
