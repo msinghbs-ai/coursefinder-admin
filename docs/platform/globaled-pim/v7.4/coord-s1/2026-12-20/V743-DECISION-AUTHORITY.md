@@ -31,3 +31,11 @@ RULE 0 is unchanged: any other new Pilot PR name still needs the Platform Admin'
 
 ## Handover to S2 (Platform Admin, 21 Dec 2026 09:01)
 S2-COORD applies this note as COORD-S1. The names approved on 20 Dec 22:55 apply to S2-Build as integrator once the Platform Admin pastes the confirmation in `coord-s1/2026-12-21/HANDOVER-S1-TO-S2.md` §6 into the S2-Build chat (an approval counts in the chat it is given in).
+
+## Data in first (Platform Admin, 21 Dec 2026 13:37 AEDT)
+"approve what gets the data in" — given in reply to COORD's question naming each item below (S2-COORD chat, 13:35–13:37). Recorded by COORD (S2-COORD):
+- **Pilot PR names approved:** Engine-EvidenceRefresh (close replaced evidence copies; retention of closed copies: release 105 B2, B5), AdmitNow-Scholarships and AdmitNow-UniversityProfile (one-university on-demand routes: release 105 B7). S2-Build builds them as integrator; RULE 0 §1 otherwise unchanged.
+- **Live reader rules:** a configuration chat sets reader rules at provider scope for the university it has claimed, through the gate in `ONDEMAND-PIPELINE-V743.md` §1f; COORD audits within the hour. Global and country rules stay with COORD and the Platform Admin.
+- **Lane keys:** issued 13:40 for S3-FieldConfig (`ondemand-v1-fieldconfig`), S3-FieldConfig-EN (`ondemand-v1-fieldconfig_en`) and S3-FieldConfig-AE (`ondemand-v1-fieldconfig_ae`); same Pipeline Operator account as the other lane keys; coverage guard empty.
+- **Engine blockers** go straight from the lanes to S2-Build (`coord-s1/mailbox/LANES-TO-S2-BUILD.md`); COORD keeps the build order.
+- **`read.skip_filled` off** until release 105 B1 is live. The settings route (`public.admin_toolsets_write`) needs the Platform Admin signed in, so the Platform Admin changes it on Settings › Toolsets & limits; COORD does not write the table around that check.

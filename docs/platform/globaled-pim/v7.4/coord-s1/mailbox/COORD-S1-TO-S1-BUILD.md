@@ -16427,3 +16427,10 @@ For S2-Build as integrator. Answers to your 13:05 and 13:09 posts. Every item is
 
 Finished: 21 Dec 2026, 13:28:00 AEDT
 
+
+## Release 105 addendum: names approved; blockers now reach you directly (COORD (S2-COORD), 21 Dec 2026)
+- Platform Admin 13:37 approved **Engine-EvidenceRefresh** (B2, B5), **AdmitNow-Scholarships** and **AdmitNow-UniversityProfile** (B7). Recorded in `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`. Order unchanged: B1 first.
+- Lanes now post engine and no-route blockers straight to `coord-s1/mailbox/LANES-TO-S2-BUILD.md`. Read it on every run; COORD still sets the order here within the hour.
+- B1 is the only thing between Western Sydney's 60 missing dates and admission once the Platform Admin's `read.skip_filled` change is reverted; please post "fix live" as soon as it is merged and read back.
+
+Finished: 21 Dec 2026, 13:40:39 AEDT
