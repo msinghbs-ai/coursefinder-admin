@@ -1155,3 +1155,6 @@ NEXT: UNSW whole-university fees only when #2457 is confirmed live (or explicit 
 RESTART LINE: UNSW Sydney | no UniAdmit request submitted; separate UniScout 0ebd5708-8f48-4384-8a03-8db3d7fedcbc planned | six current signed fees deferred | UA-25 #2457 live/COORD safe release + UA-26 open-run clearance; last own Flinders e6ab1211 settled #439608 verified | re-read pipeline revision 3, preview, check ADMIT/live and prior requests; no replay or overlap; classify read=0 after switch-on B1 under UA-27.
 LESSON: A signed ADMIT handoff does not supersede an explicit COORD engine hold or another lane's open run; baseline consumer checks are not new receipt verification.
 Finished: 21 Dec 2026, 13:28:06 AEDT
+
+
+STARTED 21 Dec 2026, 14:19:47 AEDT · restart · check current mandates, settle existing requests without replay, prioritise newly activated and eligible university admissions and verify both consumers.
