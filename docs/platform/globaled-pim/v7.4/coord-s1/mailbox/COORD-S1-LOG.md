@@ -1103,3 +1103,4 @@ Finished: 22 Dec 2026, 00:51:51 AEDT · COORD-S1 mailbox check (records PR merge
   - Milestone M1 (22 Dec 06:00): COORD side: WSU parked on 115b/114b, Sydney looped twice and parked on 114b, UNSW measured with the advertised split; UNSW loop next. S1-Build side: #2464, golden-page fix and the Admit now read-back fix (#2468) LIVE; request-status lag still seen (120 §4).
   - Switched on: none. Retired: none. Needs Platform Admin: nothing new.
 Signed: COORD-S1
+Finished: 22 Dec 2026, 01:51:16 AEDT · COORD-S1 marathon run (Sydney second pass, parked on 114b; RMIT release 121 §4 corrected; records #4442 merged and read back)
