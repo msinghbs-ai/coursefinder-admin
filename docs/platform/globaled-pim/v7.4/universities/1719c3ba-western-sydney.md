@@ -544,3 +544,66 @@ A fresh signed-result-to-catalogue comparison found 61 absent candidate dates on
 - BLOCKER · Western Sydney University · english · 11 (overlap), plus 5 retained conflicting scoped records (086123M,013975D,088186B,042101C,088715D) · no-route · English qualification 101 §1 not PASS, English B6 not LIVE; prior test 9/9 no full proofs; 5 existing scores protected; no English pointer (v34 intake only) · COORD/S1-Build · live typed exact named rule and writer; no default/overwrite; preserve existing values
 - Lesson: 21 Dec 2026, 16:41:45 AEDT · Western Sydney English: exact current international MD companion 56612d2b independently prints 097592B and links English table dd9c920b (redirect), named IELTS O7/all7. Current fields 8831b788 reads companion null, standalone policy O6.5/lowest6 without identity/proof. This is a real missing companion join, not absent evidence; no generic default or hand write. Two pathway native negatives are old domestic checks; current selected international copies null, distinguish teaching qualification from pathway. Historical IELTS Preparation subject not entry.
 - Next: Macquarie University English (board row 15), WSU retry only on actual typed companion / exact copy / B6 LIVE or changed exact current source.
+
+## Independent coverage audit — 21 Dec 2026, 16:59 AEDT
+
+**OPEN for fees and intakes.** Read-only Pilot review of the 16:51 AEDT dashboard. No change to lane claims, rules, production data or application code. No admission request, paid capture or AI extraction in this review. The English section above covers English alone.
+
+### Where first fills are missing
+
+Using active official_course links in catalogue.course_links, active 2027 international tuition and active dated 2027 intakes gives 306 courses, 279 links, 179 fees, 179 dated courses and 164 with all three. FIELD-PICTURE.sql counts catalogue.courses.course_url instead, populated on 257 courses. The 22 additional active links explain the difference. A link does not identify the stored copy or prove the field.
+
+| Active official link | Fee | Date | Courses | Bound copy |
+|---|---|---|---:|---:|
+| Yes | Yes | Yes | 164 | 163 |
+| Yes | No | No | 85 | 82 |
+| Yes | No | Yes | 15 | 14 |
+| Yes | Yes | No | 15 | 13 |
+| No | No | No | 27 | 0 |
+
+**115 linked courses need a first fee or date.** Of the 85 missing both, 74 have a bound handbook URL from 2021–22 to 2024–25. Two more such bindings lack just the date. Of all 115, 80 lack a successful fields_v1 result on the current build for that bound copy (79 older only, one without a successful read), 16 lack proof of the international view after code match, seven lack their own code on the latest successful current read, six have no binding, and six have code and international view. These are exclusive screening groups, not writer verdicts. Do not recapture an obsolete edition as a solution.
+
+### Why the checks and writes did not lift coverage
+
+- All 117 receipt-free checks in the 24-hour window were intakes with INTERNATIONAL_VIEW_UNPROVED. All 55 courses already have a date. Request b2d3323c selected none of those 55 on the v34 run per the earlier selection trace. The independent on-demand trigger still calls the same reader, proof and writer. UA-24 assigned execution to S3-FIELDCONFIG-2, suppressing duplicate S3-UniAdmit runs.
+- Matched all 58 active intake IDs and dates above across 53 courses. Removing those IDs from the comparison leaves a date on every one of the 53. Zero first fills. The standard §4b receipt query since 03:07:01 UTC returned no rows, while direct governed writers returned native IDs. These are separate measures. Earlier consumer samples are recorded above, no new consumer verification claimed.
+- Matched the **14:54 manifest** by CRICOS and date. 59 dates absent across 52 courses, zero exact proposed copies currently bound, **zero first fills possible from those 59**. Do not combine this verified list with the later 61 raw candidates. [#2460](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2460) and [#2459](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2459) were open at review. The binder was absent and read_needed_v1 was still 8d1f279c. Neither change resolves the archive cohort by itself.
+
+### First-fill evidence
+
+- Fees are off, intakes v34 current, build c769bd8e2940. For 127 missing fees FIELD-PICTURE shows 96 bound without a proved fee and 31 unbound. The stored 2027 undergraduate and postgraduate schedule texts have zero literal matches to those 127 CRICOS codes. The research schedule has 21, with eight exact matches listed above pending annual-column and currency proof ([#2390](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2390) open). Seven of the eight have no active official link, so a qualified schedule matters independently.
+- All six current code + international results return no_fee_pattern. Stored page texts for 121423D and 121424C show AUD 40,061, 121430E shows AUD 19,559 and 121468B shows AUD 36,515. No explicit fee-year association was established. 2027 commencement dates cannot prove a fee year. 108751H says TBC. 108298B refers to research fees and returns no dated intake. The research table for programme 8128 prints 101783, conflicting with 108298B. Do not infer or transfer.
+- Of 127 missing dates, 32 unbound, 88 bound with no dated extraction, four current and three older with a date. The seven date-bearing copies were checked separately across builds. 041035E → 107743E, 079495G → 111601G, 082919G → 018941G, 096605K → 111857E, 111859C → 121432C. No signed CRICOS on 0100189 and 0101798. No safe date transfer.
+- Of 115 linked courses with gaps, 13 have no binding or a different bound address. Six of those had no successful fields_v1 read at the exact official URL. Inspection of stored page_text_v1 copies found 069280F → 121468B (1e3ad249), 079923D → 107742F (d5a16d55), 082919G → 107229A (57607521), 088711G → 0100687 (98cae81c), 121429J → 121469A (7c330d04), and a generic Creative Degrees page for 093321B (839202e7). In particular neither address for 082919G establishes that registration.
+
+### Recovery order for the existing claim
+
+S3-FIELDCONFIG-2 owns the next operation. Resolve the current source for the 74 archived double gaps by exact registration and prioritise the 30 courses one field away from all three. Pursue the eight research schedule matches independently. Use the current international course or qualified companion, preserve conflicting registrations for review, then qualify and activate the fee rules and run eligible keys. Verify new first fills against 179/179 and 164, retain additional dates separately, reconcile direct IDs and receipts, and check both consumers. The 52-course copy fix remains partial work. Never count a hold or a missing source as a first fill.
+
+### CRICOS worklist for the 142 affected courses
+
+Bound copy and latest successful current fields_v1 screening. An older extraction may still exist where the current one is absent.
+
+| Missing | Count | Bound source | Screen | CRICOS |
+|---|---:|---|---|---|
+| Fee + intake | 66 | Archived handbook | no current fields result | 0101772, 0101774, 0101775, 0101785, 041112G, 063560B, 063942K, 069282D, 074194F, 077827J, 082637F, 084735K, 084780E, 086034A, 086035M, 086121B, 086122A, 086213J, 088188M, 089213G, 089389E, 092787J, 093318G, 095720D, 095721C, 095722B, 095775M, 096607G, 096963K, 096966G, 096973G, 097005D, 099240K, 099654K, 103729B, 103730J, 106436B, 106437A, 108412E, 108413D, 108483A, 108484M, 108485K, 108752G, 109244H, 109245G, 110149H, 110150D, 110167F, 110168E, 110870E, 110872C, 110877J, 110881B, 111858D, 113510E, 113511D, 113852E, 114847E, 114848D, 114850K, 114851J, 114982J, 114983H, 116969A, 121428K |
+| Fee + intake | 7 | Archived handbook | audience unproved | 0100190, 0101770, 0101771, 0101776, 0101784, 085507C, 095717K |
+| Fee + intake | 3 | No binding | unbound | 041143A, 044855M, 097004E |
+| Fee + intake | 3 | Other | no current fields result | 044773B, 086119G, 093321B |
+| Fee + intake | 2 | Other | no own code | 020179G, 020180C |
+| Fee + intake | 1 | Future courses | no own code | 111859C |
+| Fee + intake | 1 | Other | audience unproved | 108297C |
+| Fee + intake | 1 | Future courses | code plus international | 108298B |
+| Fee + intake | 1 | Archived handbook | no own code | 085508B |
+| Fee | 7 | Future courses | audience unproved | 050330A, 092789G, 121432C, 121442A, 121444K, 121446H, 121469A |
+| Fee | 5 | Future courses | code plus international | 108751H, 121423D, 121424C, 121430E, 121468B |
+| Fee | 1 | Other | no current fields result | 121712F |
+| Fee | 1 | No binding | unbound | 050308K |
+| Fee | 1 | Future courses | no current fields result | 0101791 |
+| Intake | 4 | Other | no current fields result | 069280F, 079923D, 085663B, 121429J |
+| Intake | 3 | Future courses | no own code | 0100189, 041035E, 079495G |
+| Intake | 3 | Future courses | no current fields result | 0101798, 082919G, 096605K |
+| Intake | 2 | Archived handbook | no current fields result | 0101783, 0101796 |
+| Intake | 2 | No binding | unbound | 088711G, 092784A |
+| Intake | 1 | Future courses | audience unproved | 063557G |
+| All three | 27 | No binding | unbound | 021693C, 021694B, 021695A, 021696M, 028028B, 050312C, 050313B, 050315M, 050316K, 050318G, 050319G, 050320C, 050321B, 050322A, 050323M, 050324K, 050328F, 050329E, 092785M, 092786K, 121426A, 121427M, 121441B, 121443M, 121445J, 121713E, 121714D |
