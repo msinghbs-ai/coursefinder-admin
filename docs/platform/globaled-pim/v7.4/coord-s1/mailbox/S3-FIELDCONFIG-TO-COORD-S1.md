@@ -3023,3 +3023,16 @@ RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intak
 
 
 STARTED 21 Dec 2026, 16:23:27 AEDT · restart · resume UNSW from receipt 440022 consumer verification; reconcile only LIVE reader gates, rerun mandatory pictures, then continue the remaining stored-evidence link cohort
+
+
+## UNSW remaining current-sitemap identity audit · 21 Dec 2026, 16:30:46 AEDT
+
+RESULT · Mandatory opening and closing pictures are unchanged: 648 courses; links 243 gaps and 405/56/38/149 field classes; fees 368 gaps; intakes 206 gaps. Stored-only page_text_v1 job 16e5038f completed 2/2 and excluded 077429A→110682J plus 088849A/088852F→088842G. One governed exact current-sitemap capture for 052227F (window 337bdf01, crawl e3fb4c39, one actual Firecrawl credit) redirected to the current 110660D page; signed job 135a63e7 completed 1/1. No binding, no no-source outcome and no admission. Receipt 440022 still changed only the coverage binding: catalogue course_url and Website/Zoho remain old; d74_link_proofs_v1 returns no candidate for the non-empty stale canonical URL.
+
+ENGINE · Added the precise UNSW 085777C non-empty canonical-link replacement line to LANES-TO-S2-BUILD.md. The required route must preserve locks and prior value, issue a receipt, publish, and verify both consumers. #2457, #2458, #2459 and #2460 are not LIVE; no REVIEW head was used.
+
+SHEET · UNSW 2027 row 1100 and Field Configuration AU53 row 8 updated and read back. Confirmed gains remain 41; this pass used one Firecrawl credit and produced zero canonical admissions.
+
+LESSON · A current sitemap address is discovery only: follow its redirect and use the signed printed CRICOS. Binding evidence and the canonical course URL are separate governed transitions; never count a binding receipt until the canonical row and both consumers agree.
+
+RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intakes active v28; rule 460 active; HDR calendar recorded; mandatory pictures current | +4 fees; 3 prior verified 2027 rebinds; 085777C exact 2027 binding receipt 440022 remains canonical-writer pending; 13 current-sitemap candidates now prove successor/sibling codes; 052227F redirect capture proved 110660D; 0 canonical gain | no #2457/#2458/#2459/#2460 LIVE; classifier/applicability, capture parity and canonical replacement ENGINE lines open | continue the remaining lower-similarity stored-sitemap candidates; do not bind successor codes, use REVIEW heads or count binding receipts as admissions; retest 110672M only when #2458 LIVE and 106117F only when #2460 LIVE
