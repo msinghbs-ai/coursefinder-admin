@@ -1053,3 +1053,5 @@ HANDED-ON 21 Dec 2026, 18:11:33 AEDT · Curtin University · next: resume 143 ex
 RESTART LINE: Curtin University | academic entry (India/Nepal/global separate) | no AE draft; v40 fees/intakes unchanged | page_text jobs 49e76680-5883-4107-9abf-a6628cab9cbf, 5fd20512-d238-444c-aee4-48c16b8aea5e; actual PDF attempts 6637be13 / 26d9cc26; selected-copy 440269–440276 | B6 typed entry route; query-view selected-copy refusal; actual accessible PDF capture 422 | resume Curtin 80 no_proven_page with actual official source discovery/capture, 11 already/current proven with renewed own international scope, 2 conflict Layer 4, six stale/other-registration holds; 27 own sources handbook/HDR applicability; 17 apparent course requirements pending typed proof and HSC conflict. Read exact 143 and 99 course-key tables; do not repeat completed reads/previews or PDF retries; then close before next board row.
 
 Finished: 21 Dec 2026, 18:11:33 AEDT
+
+STARTED 21 Dec 2026, 18:52:47 AEDT · restart · resume handed-on academic-entry university and check latest live B6/identity directions before ongoing source coverage work.
