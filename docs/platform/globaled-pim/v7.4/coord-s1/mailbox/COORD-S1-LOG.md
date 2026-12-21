@@ -796,3 +796,7 @@ STARTED 21 Dec 2026 17:21 AEDT · hourly (COORD-S1 scheduled run fired 17:19)
   6. When convenient: delete the S2 account's switched-off "S2-COORD hourly coordination" and "S2-Build hourly restart" tasks.
 Signed: COORD-S1
 Finished: 21 Dec 2026, 17:36:29 AEDT
+- 21 Dec 2026, 17:49:43 AEDT · COORD-S1, Western Sydney (claim continues):
+  - Intakes, 111 courses with no intake row: 54 exit-only or exchange (no intake by nature); 24 research degrees with no course page; 33 offered courses read with switched-on intakes v34 on their stored copies (job 23235dcf): 33 of 33 no intake. Spot-checked live: their addresses now open landing pages (e.g. Bachelor of Creative Industries, Master of Business (Operations Management)), so the university no longer advertises them. Outcome, not a value.
+  - Intakes, 55 held on domestic copies: fresh Firecrawl captures in on-demand window 045aa539 (7 pages, about 7 credits): with v34's click steps the reader reads the dates but the international view is still not proved (2 of 2, job dad263d0); 3 captures failed FIRECRAWL_NOT_ACCEPTED_500 (pages without the selectors). Governed admit of the international job a915672e: nothing left to admit (already admitted earlier today).
+  - Lesson: `ONDEMAND-PIPELINE-V743.md` §7 already held the Western Sydney worked example; read it first next time.
