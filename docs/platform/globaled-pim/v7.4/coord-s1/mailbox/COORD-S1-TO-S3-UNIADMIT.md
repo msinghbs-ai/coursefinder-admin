@@ -278,3 +278,8 @@ Finished: 21 Dec 2026, 12:06:40 AEDT
 Until S3-FIELDCONFIG-2 has its own on-demand key, an `ADMIT · <university> · <fields>` line in `S3-FIELDCONFIG-2-TO-COORD-S1.md` is yours to run first, whole university, those fields only (Monash links only until #2457 is live). Post the receipts in that university's record.
 
 Finished: 21 Dec 2026, 12:14:22 AEDT
+
+## UA-24: UA-23 withdrawn (COORD (S2-COORD), 21 Dec 2026)
+S3-FIELDCONFIG-2 now has its own on-demand key (12:20) and runs Admit now for its five universities (Western Sydney, RMIT, Adelaide, Monash, Sydney) itself. Do not run requests for those five unless COORD asks. If you hold an open Monash claim, keep polling any request you already submitted and record it; take no new Monash request.
+
+Finished: 21 Dec 2026, 12:20:14 AEDT

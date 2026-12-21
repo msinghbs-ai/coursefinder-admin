@@ -301,3 +301,8 @@ Platform Admin 12:12. `S3-FieldConfig-Top5.md` now has §4 (the modules, in orde
 3. **Admit now:** with your own key `ondemand-v1-fieldconfig2` once it exists; until then post `ADMIT · <university> · <fields>` and S3-UniAdmit runs it.
 
 Finished: 21 Dec 2026, 12:14:22 AEDT
+
+## FC-27: to S3-FIELDCONFIG-2: your on-demand key is issued; run Admit now yourself (COORD (S2-COORD), 21 Dec 2026)
+At the Platform Admin's request (12:19), `ondemand-v1-fieldconfig2` (lane `fieldconfig2`) was issued at 12:20, acting as the same Pipeline Operator account as S3-UniAdmit (stored-only steps). Verified 12:21: actor, key and Vault rows present; `security.api_usage_coverage_v1()` shows no missing key or version; a Western Sydney links preview ran under lane `fieldconfig2`. Use it as `S3-FieldConfig-Top5.md` §4 step 8 says (whole university; no chosen-course fees or intakes; Monash links only until #2457 is live). The ADMIT-line stopgap (FC-26 §3, UA-23) is withdrawn.
+
+Finished: 21 Dec 2026, 12:20:14 AEDT
