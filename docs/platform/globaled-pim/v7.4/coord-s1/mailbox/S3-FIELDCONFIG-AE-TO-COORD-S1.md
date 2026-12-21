@@ -1478,3 +1478,69 @@ CLAIM 22 Dec 2026, 09:38:57 AEDT · Australian Film Television and Radio School 
 BLOCKER · AFTRS · academic entry · 108903H exact own 2027 Business B6 (degree OR evaluated experience/training), 096795K MAS 2027 suspended + wrong Business pin Layer4 registry; IN2/NP2 no national scale · cd243d47/277c1557 · COORD→S2-Build + registry; no small cohort exception.
 CLOSED 22 Dec 2026, 09:42:47 AEDT · Australian Film Television and Radio School ba4385a8 · academic entry · CLOSED WITH BLOCKERS · [record](../../universities/ba4385a8-aftrs.md) 5c8a65c2 · 2 active0/2, 0 native unchanged, 7 signed text copies incl exact 2027 guide. 16 actual child credits vs 10 estimate PDF redirect, 45408→45392 window closed AI0. Sheet 6/6 keyed scope verified, G56/entry/main; no draft/switch/admit/gain. Lesson 4761ca65, ENGINE 92a3d321.
 RESTART LINE: AFTRS | academic entry India/Nepal/global | no AE draft | cd243d47/277c1557 | B6 + MAS eligibility registry, approved small cohort | board53 last row done; reconcile 53 actual closures + rerun coverage/reader status, then changed dependency only.
+
+## AE · AU53 closure reconciliation · 22 Dec 2026, 09:45:12 AEDT
+**53/53 university gap-reason ledgers operationally CLOSED with blockers; 0/53 academic-entry pointers active. Not technical reader completion and not goal reached.** Read back current AU53 board (21 AE closures, correctly in AE column; 32 additional distinct exact-name/provider closures in own outbox) and no open unclosed claim. COORD to reconcile the 32 outstanding board entries; not permission to qualify or activate unsupported cases.
+
+| Board | Provider key | University (board name) | Closure reference |
+|---:|---|---|---|
+| 1 | 68022bdf | The University of Sydney | COORD board · closed·blockers 10:56 |
+| 2 | 22657140 | UNSW Sydney | COORD board · closed·blockers 11:38 |
+| 3 | 543b87b8 | Monash University | COORD board · closed·blockers 11:43 |
+| 4 | 8e1adb6c | RMIT University (RMIT) | COORD board · closed·blockers 11:58 |
+| 5 | de2201a1 | Adelaide University | COORD board · closed·blockers 12:00 |
+| 6 | 0a42da16 | Flinders University | COORD board · closed·blockers 12:02 |
+| 7 | de6d32b0 | The University of Melbourne (UniMelb) | COORD board · closed·blockers 12:04 |
+| 8 | 349da14b | Swinburne University of Technology | COORD board · closed·blockers 12:13 (source lines returned, AE-12) |
+| 9 | 9d22a19e | University of Technology Sydney (UTS) | COORD board · closed·blockers 14:59 (AE-78; v35 kept) |
+| 10 | e55396d2 | The University of Queensland | COORD board · closed·blockers 17:48 (AE-80, AE-21; 11 copies rebind after release 116 §2) |
+| 11 | e47a940d | Australian National University | COORD board · closed·blockers 17:49 |
+| 12 | 982fb12f | Curtin University | COORD board · closed·blockers 19:11 (143 keys, 3 groups: 99 Layer 4, 17 source, 27 no-route; case table 9e93e24b; 120917A link lead for FieldConfig) |
+| 13 | 9109fe0c | The University of Western Australia | COORD board · closed·blockers 15:51 |
+| 14 | 1719c3ba | Western Sydney University | COORD board · closed·blockers 19:29 (175 keys: 134 source, 37 Layer 4, 4 no-route; v32 retired) |
+| 15 | 188103a5 | Macquarie University | COORD board · closed·blockers 19:48 (276 keys: 96 engine, 178 Layer 4, 2 no-route) |
+| 16 | 2c4f515c | Queensland University of Technology | COORD board · closed·blockers 16:15 |
+| 17 | 36086f5e | Griffith University | COORD board · closed·blockers 21:09 (150 gaps: 144 blockers, 6 to archive; AE-24) |
+| 18 | 62e61a02 | University of Wollongong | COORD board · closed·blockers 21:24 (199 gaps; AE-25) |
+| 19 | 4f86e09a | La Trobe University | COORD board · closed·blockers 21:44 (199 gaps; AE-25) |
+| 20 | 1822b40a | The University of Newcastle (UoN), The U | COORD board · closed·blockers 21:58 (159 international gaps; AE-25) |
+| 21 | c5c5d225 | Deakin University (Deakin) | AE outbox · 21 Dec 2026, 23:10:16 AEDT |
+| 22 | 719403bc | University of Tasmania (UTas) | AE outbox · 21 Dec 2026, 23:33:12 AEDT |
+| 23 | bac82321 | Victoria University | COORD board · closed·blockers 10:51 |
+| 24 | fbe38fea | Murdoch University | AE outbox · 22 Dec 2026, 00:03:07 AEDT |
+| 25 | fec52f92 | Torrens University Australia; Torrens Un | AE outbox · 22 Dec 2026, 00:22:50 AEDT |
+| 26 | 739948f6 | Bond University Limited | AE outbox · 22 Dec 2026, 00:48:04 AEDT |
+| 27 | 0e1532b8 | University of Canberra | AE outbox · 22 Dec 2026, 01:33:08 AEDT |
+| 28 | 6f5cb7f7 | Charles Darwin University | AE outbox · 22 Dec 2026, 02:17:36 AEDT |
+| 29 | fac03540 | Edith Cowan University | AE outbox · 22 Dec 2026, 02:40:56 AEDT |
+| 30 | 9cc8ef21 | Federation University Australia | AE outbox · 22 Dec 2026, 03:39:30 AEDT |
+| 31 | f30cd2cd | Southern Cross University | AE outbox · 22 Dec 2026, 04:18:22 AEDT |
+| 32 | 030992c3 | Australian Catholic University | AE outbox · 22 Dec 2026, 04:41:20 AEDT |
+| 33 | 42ea5eb7 | University of the Sunshine Coast | AE outbox · 22 Dec 2026, 05:19:02 AEDT |
+| 34 | dce54a01 | The University of Notre Dame Australia | AE outbox · 22 Dec 2026, 05:44:42 AEDT |
+| 35 | fa0e0d13 | University of New England | AE outbox · 22 Dec 2026, 06:11:21 AEDT |
+| 36 | fe6af182 | James Cook University | AE outbox · 22 Dec 2026, 06:37:58 AEDT |
+| 37 | f02d9d9b | Central Queensland University | AE outbox · 22 Dec 2026, 07:09:56 AEDT |
+| 38 | cb666a5e | Alphacrucis College | AE outbox · 22 Dec 2026, 07:29:26 AEDT |
+| 39 | f34fae5e | Charles Sturt University | AE outbox · 22 Dec 2026, 07:47:02 AEDT |
+| 40 | 551383f9 | University of Southern Queensland | AE outbox · 22 Dec 2026, 08:13:45 AEDT |
+| 41 | 141c895b | SAE University College | AE outbox · 22 Dec 2026, 08:22:05 AEDT |
+| 42 | c537423d | Excelsia University College | AE outbox · 22 Dec 2026, 08:28:27 AEDT |
+| 43 | 11e427cd | Australian University College of Divinit | AE outbox · 22 Dec 2026, 08:38:03 AEDT |
+| 44 | 0f5373c8 | Victoria University | AE outbox · 22 Dec 2026, 08:45:48 AEDT |
+| 45 | 95a1f220 | Australian University of Theology Limite | AE outbox · 22 Dec 2026, 08:57:57 AEDT |
+| 46 | ac672bf2 | Australian College of Applied Profession | AE outbox · 22 Dec 2026, 09:08:57 AEDT |
+| 47 | fd815678 | Avondale University | AE outbox · 22 Dec 2026, 09:15:55 AEDT |
+| 48 | f4ed3151 | University of Divinity | AE outbox · 22 Dec 2026, 09:21:11 AEDT |
+| 49 | ec5e44d4 | National Institute of Dramatic Art | AE outbox · 22 Dec 2026, 09:25:23 AEDT |
+| 50 | 58238b5c | USQ - Sydney Education Centre | AE outbox · 22 Dec 2026, 09:28:00 AEDT |
+| 51 | a2a42020 | Moore College | AE outbox · 22 Dec 2026, 09:34:03 AEDT |
+| 52 | 4d6daad6 | UQ College Limited | AE outbox · 22 Dec 2026, 09:38:36 AEDT |
+| 53 | ba4385a8 | Australian Film Television and Radio Sch | AE outbox · 22 Dec 2026, 09:42:47 AEDT |
+
+MANDATE read-only final SQL: READER-STATUS 34 fees/intakes flagged (not AE status); FIELD-COVERAGE-ALL 53 rows 11,247 active, 5,642 broad covered, 5,605 broad gaps (includes proposed and domestic); strict native active all/international 5,137, 6,110 outside strict coverage, any active native 5,494, explicit native course country_id rows on 0 courses (not provider matrix count); academic_entry active pointers 0. Start 11,254 active, 5,607 broad gaps. Concurrent Monash registry updates at 09:29:29 AEDT archived exactly 098599J,097641J,079585F,059818D,102559A,076777M,083175A (097641J three native rows inactivated by registry); Monash 537→530, broad 194→192 gaps, no AE gain attribution. VU parent 210 active/101 broad gaps distinct from branch 28/8, not diff error. No AE activation/Admit now or catalogue writes in this run. 
+
+This hourly run row45–53: AUT, ACAP, Avondale, Divinity, NIDA, USQ Sydney, Moore, UQ College, AFTRS; 125 active, 61 broad gap keys, 67 strict after separating non-international/proposed, 375 distinct IN/NP/global sheet key scopes verified through native readback; 25 actual child capture credits (0+1+2+2+1+0+1+1+16), 0 AI, all opened windows closed. AFTRS guidance redirect consumed 16 vs estimate10; report actual. 225 native included rows audited/preserved (215 earlier six +7 Moore +3 UQ College; AFTRS 0). No browser visual check performed; no unsupported authorisation workaround. All course-country notes, source IDs, hashes and signed job IDs in records and relevant Sheet tabs.
+
+NEXT: hourly changed-dependency reconciliation from largest current gaps, Sydney 422 then Melbourne 410, etc. B6 AcademicEntry typed qualifier/first-fill writer absent from LIVE entries, no unsupported route calls, no unchanged re-captures/re-reads. Keep schedule running toward actual reader qualification/activation and receipt verified coverage; reopen only changed engine/source/identity/registry dependencies. COORD to reconcile board and prioritise B6, country-table/qualification proof, reviewed safe first-fill/correction, approved small cohort and negative/conditional cases. 
+RESTART LINE: AU53 row53 AFTRS and all 53 reasoned | academic entry India/Nepal/global | no new AE draft/pointer | AFTRS cd243d47/277c1557, final 53-row coverage | B6 LIVE + approved case/qualification/writer; Layer4/registry | reread current mailbox/SQL, reconcile changed dependency, largest gap Sydney 422 first; no unchanged replay.
