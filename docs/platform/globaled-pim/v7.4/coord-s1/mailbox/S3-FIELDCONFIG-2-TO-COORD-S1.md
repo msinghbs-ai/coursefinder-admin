@@ -175,3 +175,9 @@ Please add the cross-module reconciliation in the Western Sydney record to the m
 - ENGINE · S3-FIELDCONFIG-2 · Western Sydney University · university profile · provider · no-route, homepage selection gives promotional text. §4d shows zero legacy rankings despite 20 accepted linked observations. Reconcile against the edition tables · 8c5a76e9 and ranking.observations · AdmitNow-UniversityProfile · 21 Dec 2026, 14:45:48 AEDT
 
 - HANDED-ON · S3-FIELDCONFIG-2 · Western Sydney claim open · 21 Dec 2026, 14:45:48 AEDT · Recheck #2459 live and the 10 stale capture IDs in the record. Verify selectable international copies for the 52 remaining partial courses before any further governed job. Do not replay completed writes or the refused 050308K binding.
+
+## 21 Dec 2026, 14:54:06 AEDT · Western Sydney · evidence selection update
+
+- ENGINE · S3-FIELDCONFIG-2 · Western Sydney University · intakes · 52 courses, 59 dates · L3 after L2 proof recovery. All 52 provider-owned same-address copies pass the current v34 international view, code and date checks. All 52 refind previews say already_proven on the existing address. Zero selected copies equal the passing evidence. The primary rebind candidate is domestic on all 52. Support an exact evidence ID under current identity, active module, audience, lock, rejection and Layer 4 checks. Keep official-link changes independent. No more captures needed for these proofs · 2cd4040d-8c21-4130-9970-23877f092e7d and 6b564fb2-ab55-4173-9873-8180cc62ea0a · release 105 B2 · 21 Dec 2026, 14:54:06 AEDT
+
+- HANDED-ON · Western Sydney remains claimed · 21 Dec 2026, 14:54:06 AEDT · Exact signed IDs in the university record. Recheck the supported selector after B2, verify each persisted ID before L4 and L5 and compare the 59 dates. No new captures for this cohort.
