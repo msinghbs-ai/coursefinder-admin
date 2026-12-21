@@ -1048,3 +1048,7 @@ Finished: 21 Dec 2026, 12:16:48 AEDT
 
 
 STARTED 21 Dec 2026, 12:18:26 AEDT · restart · read fresh mandates and mailboxes, resume handed-on request only, verify settled receipts and consumers, then activated university work
+
+
+CLAIM 21 Dec 2026, 12:19:11 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · links, fees, intakes (resume handed-on exact request) · S3-UniAdmit
+UA-22 observed: page-needing held cases go to FieldConfig with course ids; no capture by this lane. UA-23: read FieldConfig-2 mailbox, no executable ADMIT line yet; will check again before next claim.
