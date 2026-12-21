@@ -780,3 +780,5 @@ A current `description_v1` read can return plausible course text even when the b
 - Avondale: central tab-specific English policy is a valuable source but can conflict with the course entry clause; the first tab is Nursing, not Uniprep. Preserve distinct destination-course language conditions and require a selected, exact title/registration companion block; never propagate first tab.
 
 - Divinity: follow the current policy register and the separate HDR policy, not the general admissions document or obsolete English policy. A 30 Sep 2026 HDR admission table explicitly covers both PhD/MPhil and distinguishes O7/all6.5 from coursework O6.5/all6. Preserve scope and source dates; no numeric promotion without typed group proof.
+
+- NIDA: 2027 Acting regulations are a material edition change, from 2026 overall 8.0 to 2027 overall 7.0 with each band ≥6.0; the study abroad page still has separate Acting 8 text. Use own award-specific 2027 regulation, not study abroad or old application copy. PDF/central companion must be bound and typed.
