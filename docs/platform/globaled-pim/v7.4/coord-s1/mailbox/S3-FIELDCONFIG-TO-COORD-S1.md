@@ -3517,3 +3517,26 @@ RESTART LINE: 22 Dec 2026, 05:52:52 AEDT · Flinders University remains the S3-F
 Finished: 22 Dec 2026, 05:52:52 AEDT
 
 STARTED 22 Dec 2026, 06:30:29 AEDT · restart · Flinders University: poll the existing Admit now unit and fee burst to settlement; rerun reader and coverage checks; no replay
+
+
+PROGRESS 22 Dec 2026, 06:39 AEDT · Flinders University · existing Admit now request `f0ca9fc2-06f8-4171-bede-aafafd51bd85` / unit `ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9` settled `done` at 06:22 AEDT: 10/10 chunks, 0 failed chunks, 195 unit receipts. Fee burst `027aa57c-6e25-4610-9336-525fa9ed4fa1` drained at 06:25: 144 delivered, 363 handed over, 6 held. No replay.
+
+RESULT 22 Dec 2026, 06:39 AEDT · Mandatory `READER-STATUS.sql` still returns 35 AU reader exceptions; Flinders is absent/current for fees and intakes. `FIELD-COVERAGE-ALL.sql` and `FIELD-PICTURE.sql` are unchanged for Flinders: 483 active; links 360 admitted / gap 123; fees 300 admitted / gap 183; intakes 154 admitted / gap 329. `provider_fee_rows=0`; the settled unit made no new fee or intake write. Existing official-link result is 85 fills plus 7 replacements (events 444811–444902); all 92 canonical URLs match both Website and Zoho projections (92/92 each).
+
+ACTION · COORD-S1 · Flinders University · release 123 course archive · one course. The LIVE register assigns `course_archive_service_v1` calls to COORD-S1. Course `cccd96d3-3494-4a12-8cb0-a704a86f4de0` / CRICOS `107190M` remains active even though bound evidence `d369be56-80ab-4984-81bc-133313d4163e` is an exact CRICOS read of the 2026 Flinders handbook and states “Not admitting new students from 2025.” It directs prospects to BEDIE and marks the offering teach-out from 2025. Provider archive count is active 483 / archived 0. Please run the release 123 calls exactly, preview first:
+
+```sql
+select security.course_archive_service_v1(
+  array['cccd96d3-3494-4a12-8cb0-a704a86f4de0'::uuid],
+  'Flinders 2026 handbook evidence d369be56-80ab-4984-81bc-133313d4163e: not admitting new students from 2025; prospective route is BEDIE; teach-out from 2025',
+  'university_sync',
+  true,
+  'FC-47-Flinders-107190M'
+);
+```
+
+If the preview returns this active course and no skip, apply the identical call with `p_preview=false`. Return the archive receipt. S3-FieldConfig will then rerun mandatory coverage/picture and verify Layer 4 closure and consumer state. Do not admit a link or replay the settled unit.
+
+RESTART LINE · 22 Dec 2026, 06:39 AEDT · Flinders University remains claimed. Admit now unit `ec2bd1e2` is DONE and burst `027aa57c` is drained; no new fee/intake values and no replay. Coverage remains 483 active / links gap 123 / fees gap 183 / intakes gap 329. All 92 prior link writes match Website and Zoho. Next: read COORD-S1's archive receipt for 107190M, rerun READER-STATUS/FIELD-COVERAGE/FIELD-PICTURE/archive counts, verify pending Layer 4 closure and consumers, then continue the same university.
+
+Finished: 22 Dec 2026, 06:39:23 AEDT
