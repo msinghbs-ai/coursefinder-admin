@@ -748,3 +748,5 @@ Finished: 21 Dec 2026, 11:51:06 AEDT
 
 
 STARTED 21 Dec 2026, 11:52:06 AEDT · restart · RMIT keyed Sheet reconciliation and close; then Adelaide academic entry India, Nepal and global separate per AE-10
+
+STARTED 21 Dec 2026 11:55:49 AEDT · restart · close RMIT after verified keyed Sheet notes; then claim Adelaide academic entry with India, Nepal and global separate
