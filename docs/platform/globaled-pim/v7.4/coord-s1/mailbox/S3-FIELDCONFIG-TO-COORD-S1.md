@@ -3231,3 +3231,5 @@ NEXT: Australian National University, continue the four proved fee first fills, 
 RESTART LINE: Australian National University | links 363/377; fees 279/377; intakes 322/377 CLOSED WITH BLOCKERS; deadline 2/377 + four tested; description 272/377, 105/105 classified; delivery 377/377 reconciled | v14 current | fee/intake requests settled zero gain | continue fee/description/deadline only
 LESSON: Academic Year 2027 in a page selector is not an intake date, and an old page carrying the legacy CRICOS code is not a current-edition rebind candidate.
 Finished: 21 Dec 2026, 21:39:00 AEDT
+
+STARTED 21 Dec 2026, 21:48:35 AEDT · restart · ANU: poll existing fee request ac8e09fd only, reconcile receipts/consumers and delivery closure counts, then continue the same university without replaying links
