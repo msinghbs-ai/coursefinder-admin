@@ -485,3 +485,30 @@ STARTED 21 Dec 2026, 19:35:48 AEDT · hourly restart · RMIT University (RMIT)
 - Remaining intake classification after the gain: exact-identity `no_match` pages include 65 printing Continuous, 2 printing Not applicable, 3 other labels and 4 printing February. Of the four, 107036K is protected by FC-37, 121140D's selected copy prints another CRICOS, and 107251C / 119035A need a target-year-safe mapping pattern before admission. No pattern was weakened and no continuous intake was converted into a date.
 
 Next: retain RMIT. Check release 115 §1 first and correct/read back 119171D the hour it is LIVE. Otherwise extend and gate the intake mapping only for target-year-proved 107251C/119035A controls, keeping 107036K and wrong-identity 121140D excluded; continue links and fees whenever their protected routes become LIVE.
+
+
+## PROGRESS · S3-FIELDCONFIG-2 · RMIT University (RMIT) · 21 Dec 2026, 20:52:11 AEDT
+
+### Restart controls
+- Existing claim retained: `8e1adb6c-e069-43db-9584-bd054255e702`; no duplicate claim.
+- `LANES-TO-S2-BUILD.md` § Live read first. #2462/#2463 are Western Sydney-only; FC-40 leaves Western Sydney with COORD-S1, so no bind/read/admit replay occurred there.
+- Release 116 §1 is not LIVE. Unsafe 119171D exact-day row `ea89484b-6508-4cad-a226-506ec8835468` remains active and was not edited.
+
+### Target-year total block: one safe RMIT intake first fill
+- Current exact pages: 119035A evidence `b68cb583-e698-4fd0-a439-924f7fae205f`; must-empty 107251C evidence `7834d1a6-ce92-4950-bb49-2041ee11f10e`.
+- Draft v24 is cumulative from v23. Its only intake addition matches a target-year `(2027 total)` fee block followed by `Next intake: February`. It excludes July deliberately: the page is VET and the existing shared calendar can otherwise turn July into an unsupported 19 July HE date.
+- Exact proof cohort `0fbcccb6-327e-43e9-8ea6-1bfa8592bcce`: 9/9 done, 0 failed; eight February 2027 positives (seven unchanged controls plus 119035A) and 107251C empty with `intakes=no_match`. All output copies are international view and carry own CRICOS identity.
+- Page-text cohort `d9f036f0-17a9-44fa-874f-844e5e6dc853`: 8 fresh route items plus one governed reuse; all nine evidence pages had page text available.
+- Qualification `uni_adapter_mapping_qualify_v2(v24, 0fbcccb6, sample_only)` returned `passed=false`, `saved=null`, intake row rule 0/5. The month-only candidates do not satisfy the dated-row proof check. No mapping activation, retry with another baseline, threshold change or reader-rule change occurred. Active intakes remains v20; v24 remains draft.
+
+### Governed write and direct readback
+- `security.reader_job_admit_intakes_governed_v1('0fbcccb6-327e-43e9-8ea6-1bfa8592bcce','S3-FIELDCONFIG-2')`: claimed 10, held 0, out of scope 0; seven unchanged and one new month-only row.
+- New row: 119035A · Certificate IV in Design · intake `44b5c477-db17-4fad-806d-ad5f6912b0d3` · February 2027 · `start_date=null` · source key `119035a:page:month:2027-02:all` · evidence `b68cb583-e698-4fd0-a439-924f7fae205f`.
+- Identity: D74 own code `119035A`, basis CRICOS, one course id. Audience: `international_view=true`.
+- Quote: “Fees: AU$20,750$20,750 (Plan C44412D); AU$21,379 (Plan C44413D) (2027 total) Next intake: February”. Year quote: “(2027 total)”.
+- Website v3 and Zoho v3 both identify 119035A and expose `year=2027, label=February, month=2, start_date=null`. Both also retain their pre-existing undated February/July catalogue labels; the new row adds no July date.
+- Live movement: any 2027 intake course 275→276; dated 2027 intake course stays 266. Held checks 0→0.
+- Run accounting: 9 distinct pages, 39 governed reader-route item results including page-text and controlled tests; 0 new capture and 0 Firecrawl credits.
+
+### Exact next step
+Retain the RMIT claim and continue links → fees → intakes. Work the next target-year-safe course group without inferring July. When release 116 §1 is posted LIVE, correct only `ea89484b` through the governed correction route and read back catalogue, Website v3 and Zoho v3. Keep v24 draft and do not activate it while its month-only qualification gate refuses.
