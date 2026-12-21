@@ -2966,3 +2966,6 @@ RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intak
 - Next source work is the 194 no-proven-page cohort through per-course L3 preview and L2 own-site capture; do not start another UniScout stage-2a run.
 
 RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intakes active v28; HDR calendar proposal fd5f0afa approved; own lane key live | +4 fees; 3 current 2027 link rebinds receipts 439772/439774/439776; refind report 194 no_proven / 1 conflict / 1 current / 2020 refusal | #2457 fee scope; #2458 identity and protected intake rerun; no new UniScout run | check Build/COORD once; use per-course L3 preview and L2 own-site capture for the 194 no-proven-page links; retest 106117F, 110672M and protected HDR intake cases when #2458 is LIVE; retake pictures; run eligible stage 8 with own key and verify both consumers
+
+
+STARTED 21 Dec 2026 14:49:15 AEDT · restart · continue UNSW from the 14:40 link checkpoint; re-run mandatory status/coverage, check #2459/#2457/#2458, then work the no-proven-page cohort through the solve ladder
