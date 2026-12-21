@@ -534,3 +534,5 @@ STARTED 21 Dec 2026 11:20 AEDT · hourly (S2-COORD scheduled run)
   - Coming next run, not yet: one withdrawal paste for the rows release 102 §3 shows were written on another course's page (nine Torrens intake rows at least), once QA-17 sizes it.
 Signed: COORD (S2-COORD)
 Finished: 21 Dec 2026, 11:28:07 AEDT
+
+- 21 Dec 2026, 11:47:26 AEDT · COORD (S2-COORD): Platform Admin 11:43 asked for one chat on the five universities with the most checks without a write. Live read 11:50: about three quarters of their held checks are official-link guards (page of record, query string, old year) whose per-university rule values were never set (RMIT has none); Western Sydney's 55 intakes were captured in the domestic view. Standing order `S3-FieldConfig-Top5.md` (gain gate: a configuration gap is never a closing blocker; rule values proposed with proof, COORD sets within the hour), FC-23, board rows reserved.
