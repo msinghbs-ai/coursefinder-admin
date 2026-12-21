@@ -243,3 +243,47 @@ Counts are the §4c query as returned. Settled, open and filled can overlap. AE 
 
 - 058615A July row 99795e3c-86a7-4b5a-8daa-b938e7aa0d38 uses e64db1f7-a525-49d3-8a6f-30081637128c. Signed 0f6776a1 prints 058615A. Domestic February and July, international February only. March row b631c3c7-6219-4310-8cb3-afeaba4b7770 uses a different copy 69924b5a-95df-4286-868c-dd31ad5a43c3 with February and July in both cards. Keep those sources separate.
 - 107036K July row ddb5faef-a38d-4b85-b765-57b70e2fb9f7 and March row dbac15e7-aaf3-4c8d-be36-dc752b3bca10 use 81871914-33f1-4010-bd74-43aa3e30a281. Own code present, domestic February and July, international Not applicable. Historical sources 69924b5a and 81871914 verified with page_text_v1 847fb8d3-295c-4370-8d01-1de51d6824db (2/2). No consumer edits.
+
+## Stage 9 · Settled result · 21 Dec 2026, 15:42 AEDT
+
+HANDED-ON · S3-FIELDCONFIG-2 · RMIT University (RMIT) · 21 Dec 2026, 15:42 AEDT · FC-36. Request 0a05c4fd-4503-4e1a-b598-542cbdd55f83 settled, six chunks, zero failures. Do not replay. 507 active. §4 held 31 → 31. §4b receipts 0. §4e read 5 stored pages. §4f first fills 0, partial gains 0, added and removed keys empty, no direct writer rows. Two new captures, zero unchanged recaptures, two charged credits including child work. No activation or closure.
+
+Next: check § Live for #2460 (QA HOLD at last check) and use only the 52 preserved Western Sydney pairs when LIVE. Otherwise stay on RMIT. The six address checks are reconciled. Prioritise signed PDF extraction for BP366, then separate VET calendar proof on release 108 B6. Keep the international-card trial in #4254 off until all cases pass. No recapture or rebind of older GD158 to clear its online plan hold.
+
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · deadline · 5 checks · L5 admit_now returned PROOF_NOT_FROM_CONTAINER: EQUIVALENCE_NOT_CLEAN in a settled request. Zero deadline receipts. Specific follow-up to the 15:24 route line. Resolve proof parity before retry · 0a05c4fd-4503-4e1a-b598-542cbdd55f83, a610e93a-e2f8-4341-a517-5980c97761c8 · S1-Build AdmitNow-Field-Deadline · 21 Dec 2026, 15:42 AEDT
+
+Link pass: 376 unchanged, 95 no bound page, 33 insufficient identity and three pending Layer 4. The five deadline checks are request-level holds, separate from the rolling §4 writer total. Signed read 0006ea3e-1a1c-4756-9cc2-ca4cfc52bf74 completed 5/5, C23 passed, zero new values. All 507 active course keys for URL, international tuition, intakes and deadlines agreed between the post-admission and settled snapshots. §4c and field classes unchanged from claim. There are no new values for receipt-level consumer verification.
+
+### §1g checks on the six addresses and ten February courses
+
+The 15 OFFICIAL_COURSE_BINDING_MISSING checks are writer refusals. The six coverage records have exact-title bindings. This distinction matters when diagnosing a missing official registration.
+
+| Registration | Checks | Evidence | Resolution |
+|---|---:|---|---|
+| 037963K | 3 | eb082391 | Entrepreneurship major |
+| 076961M | 3 | 9be78423 | Human Resource Management major |
+| 092360C | 3 | 7350b5cc | Financial Planning major |
+| 074351J | 2 | ecf20941 | Physics major |
+| 103208E | 3 | 1bb03e29 | GC180P25. Identity passes by title, refind preview no_proven_page. International card February only. Keep domestic July out. |
+| 073315K | 1 | 4f988daf | GD158O online. Title passes. International intake Not applicable and explicit student visa exclusion in the course description. |
+
+Each major lacks its own printed CRICOS. BP343 parent cbde0cbf prints 106623K. BP350 parent 7a6c27a3 prints 110982H. Neither can replace the four major pages. All six register notes verified by readback. No negative outcome inferred.
+
+The latest copies (8 Dec, job 82f2310f) d6acfe68-80e3-4817-8363-5bb4d5e321d8 and ce15b088-8b67-46d9-899a-bc6ac9e673eb omit CRICOS. GC180 has a visa warning in page text, so retain the audience check. Source job cbc89890-bc30-456c-b336-756698bea264 read 2/2 original copies. Historical 1c79b982 prints GD158 Bundoora 073315K and international February and July, distinct from the online GD158O plan. Do not bind the old page to clear today's fee check. Website and Zoho both return March and July for 073315K and March for 103208E. No manual changes.
+
+Twelve TARGET_YEAR_UNPROVED checks on ten courses. The 2027 fee year alone cannot prove a day for February. Six vocational courses account for eight checks. 116687M also prints 110799G and 103231F. Six plus 094157A make up the seven vocational controls.
+
+| CRICOS | February checks | Current dated starts | Evidence |
+|---|---:|---|---|
+| 110797J | 1 | 2027-07-19 | e2a7ab3b |
+| 110048B | 2 | none | 4d2d3a95, dd7f8007 |
+| 006591A | 1 | 2027-03-01 | 5eb65247 |
+| 103390B | 2 | none | adffdd64, b1f8da2e |
+| 116687M | 1 | none | dec2e8ff |
+| 079592G | 1 | none | ffdf73fe |
+| 120663G | 1 | none | f1b5273d |
+| 119064G | 1 | none | fd2d21ee |
+| 107883D | 1 | none | 79722537 |
+| 104848J | 1 | none | d4ef1ed6 |
+
+The other four checks were already filled. Verified 19 July on 077514D, 110987C and 110797J, and 18 September 2026 deadline for 093570G.
