@@ -433,3 +433,13 @@ CLOSED 21/12/2026, 12:50:25 AEDT · Flinders · one newly qualified link executi
 - Fee burst `027aa57c-6e25-4610-9336-525fa9ed4fa1` remains draining: 363 handed over, 144 pending, 6 held, 0 delivered. `provider_fee_rows` remains 0.
 - `FIELD-PICTURE.sql` remains links 360 admitted / 5 current / 67 bound-empty / 51 linked-unbound; fees 300 admitted / 1 current / 134 bound-empty / 48 linked-unbound; intakes 154 admitted / 53 current / 225 bound-empty / 51 linked-unbound.
 - Sheet update verified at `Field Configuration AU53!I17` and `Flinders 2027!A740:L740`. No new lesson; continue the same request until it settles.
+
+
+### 22 Dec 2026, 05:51:25 AEDT · FC-47 class-2 official-link closure reasons
+
+- The existing Admit now request remains RUNNING/read with no error. Controller attempts reached 26 and next checks continued advancing; fee burst `027aa57c` remains draining with 363 handed over, 144 pending, 6 held and 0 delivered. Mandatory coverage and field picture remain unchanged.
+- All five `FIELD-PICTURE.sql` current-extracted/unadmitted links now have exact governed reasons:
+  - 004716J, 028941B, 048576G and 106667J each have a correct bound Flinders course page whose bound/final URL equals the stored evidence URL. Admit now correctly holds each because a pending `official_course_link` Layer 4 item exists: `ce5ef040`, `aec974b4`, `1c8644b4`, `c796e141`. Those items were raised from the central 2027 fee schedule's multi-code conflict. Do not bypass or replay; normal Layer 4 review owns them.
+  - 107190M is bound to the 2026 BISES handbook. That page explicitly says “Not admitting new students from 2025” and refers prospective students to BEDIE. Its only official link is inactive and `course_link_hold_basis_v1` reports the same page as superseded. This is release 123 course-archive/lifecycle work, not a link to admit.
+- No link, fee, intake, capture, AI or credit write was made. The previously verified +85 link gain remains unchanged.
+- Sheet read-back verified at `Field Configuration AU53!I17:J17` and `Flinders 2027!A741:L741`.
