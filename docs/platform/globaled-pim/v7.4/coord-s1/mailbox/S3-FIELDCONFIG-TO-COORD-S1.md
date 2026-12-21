@@ -2874,3 +2874,5 @@ Capture window used two exact own-site pages, one Firecrawl credit each. Page-te
 
 HANDED-ON 21 Dec 2026, 12:51:10 AEDT · UNSW Sydney · exact HDR calendar captured; provider-wide link RULE resubmitted; cumulative intake candidate proven on positives but not saved because release 102 §3 conflict control still fails. Sheet and university record updated. No activation, admission or receipt.
 RESTART LINE: UNSW Sydney | links + research intakes | active v28 unchanged; no draft saved | c0ab5861 candidate / 0de2e4f7 calendar / provider-wide RULE | release 102 §3 and COORD calendar decision | after the guard, rerun the same eight cases, save/qualify/switch the cumulative version, run whole university, verify receipts and both consumers
+
+STARTED 21/12/2026, 12:50:03 AEDT · restart · resume current UNSW claim; apply FC-28/FC-30, inspect UniScout gate and capture the largest current source cohort before any new draft
