@@ -1088,3 +1088,4 @@ Finished: 22 Dec 2026, 00:26:27 AEDT · COORD-S1 marathon run (UNSW measured, st
   - Switched on: none. Retired: none. Admit now: none run. Needs Platform Admin: nothing new.
 Signed: COORD-S1
 Finished: 22 Dec 2026, 00:51:51 AEDT · COORD-S1 mailbox check (records PR merged and read back)
+- STARTED 22 Dec 2026 01:20 AEDT · COORD-S1 marathon run · The University of Sydney (`68022bdf`) (scheduled run fired 01:19; §8 Next: Sydney first after #2471 s2134 LIVE, then UNSW)
