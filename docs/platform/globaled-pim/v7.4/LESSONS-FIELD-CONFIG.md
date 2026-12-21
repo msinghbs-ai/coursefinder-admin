@@ -845,3 +845,6 @@ Signed: COORD-S1
 - For a `page_view` of type `none` the reader ignores the marker (`internationalView` tests only the word "international"), so adding one changes no read; it only declares the view for `course_page_bind_copy_v1`. A qualify saves the tested draft under a new number, and the bind gate then wants a read under that number, which the reuse hash never makes (release 122 §1).
 - Before waiting on an Admit now, read its read request's preview: `"action": "joins the open run"` with an `open_run` in `planned` from hours ago means nothing will happen (release 122 §7).
 Signed: COORD-S1
+
+
+- 22 Dec 2026, 02:47:04 AEDT · AE-89 Federation academic entry: search-index stale 3-column Foundation/Diploma/UG copy contradicts current signed same-address 8bfc030d / f40f1ff9 two-column HE Diploma/UG copy, confirms India/Nepal HE diploma explicitly unavailable. Global IB20/GCE4 diploma vs IB24/GCE7 UG; own prerequisite C for UG GCE, separate onshore ATAR and English inside misleading academic heading (097978F). No inference from stale search text, site toggle or fee marker; prove own 2027 applicability, B6 explicit unavailability and table role first. Spreadsheet: copy format from ordinary course row, not merged note; corrected appended range only, exact values read back.
