@@ -1443,3 +1443,7 @@ RESTART LINE: ACAP | academic entry India/Nepal/global | no AE draft, v3 intake 
 
 
 CLAIM 22 Dec 2026, 09:09:09 AEDT · Avondale University · fd815678-46ec-49f1-bcc4-ac9b5880d76c · academic entry India/Nepal/global · S3-FieldConfig-AE · board47 ACAP closed; separate HE and VET eligibility, not intake level codes.
+
+BLOCKER · Avondale · academic entry · 3 exact teaching own clauses B6 plus unavailable current HE Appendix 1; 1 exact current identity Layer4 102843H, IN21/NP21 separately no national entry table · b62553d2/c2e52919/5acd308e/98df41c8 · COORD→S2-Build+source/Layer4 · typed course/country prerequisites; 10 retained AU/NZ IB24 scope reviewed, no overwrite.
+CLOSED 22 Dec 2026, 09:15:55 AEDT · Avondale fd815678 · academic entry · CLOSED WITH BLOCKERS · [record](../../universities/fd815678-avondale.md) 04f3324ad10dc97e89b551da76286e559ac814f8 · 21 active 17 broad retained/4 missing; 110 native rows unchanged, 107 matches/3 discrepancies, 10 AU/NZ IB24 scope and one truncated PhD. 39 signed HTML + 1 guide PDF (2025 no country table), own exact 20 codes, 3 B6 + HE Appendix redirect refusal 309712fa, 102843H Layer4. 2 actual child credits 45417→45415, closed, 0 AI. Sheet 63/63 scopes, G49/main row6/86, no EN write, no draft/switch/admit/gain, v13 intake unchanged. Lesson 4ab2d2fd, ENGINE 65c6eb02.
+RESTART LINE: Avondale | academic entry IN/NP/global | no AE draft, v13 intake untouched | b62553d2/c2e52919/5acd308e/98df41c8 | B6 + exact HE Appendix/current General English source + retained scope | University of Divinity board48 f4ed3151 next.
