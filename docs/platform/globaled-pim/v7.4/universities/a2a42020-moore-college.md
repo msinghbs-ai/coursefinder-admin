@@ -1,0 +1,7 @@
+
+## S3-FieldConfig-EN · 21 Dec 2026, 23:34:37 AEDT
+EN · 21 Dec 2026, 23:34:37 AEDT · Moore 7/7 overall (0 missing), 2 component-only gaps 111611E/111612D. Five current exact own evidence pages (three multicode BTh/Articulation) print each component ≥7 or HDR ≥7.5, no separate overall; all 5 fields raw IELTS null. 5/5 current signed fields/text incl 4 reused, 0 credits/AI. 7 retained rows unchanged; no 5 positive gate, no EN pointer/rule, B6 not LIVE.
+- 111611E · 086e790d-df46-4666-ba70-eca97c9df9d3 · Retained overall 7; no component scores currently. Source shared BTh page names 3 exact codes and states IELTS Academic 7 each component; no independent overall printed; fields raw null. Require group typed proof and governed component-only correction.
+- 111612D · 086e790d-df46-4666-ba70-eca97c9df9d3 · Retained overall 7; no component scores currently. Source shared BTh page names 3 exact codes and states IELTS Academic 7 each component; no independent overall printed; fields raw null. Require group typed proof and governed component-only correction.
+
+Current exact pages: 7a84e4de ADVDBMM, 240b7a32 BTh/ThM shared, 086e790d BTh shared 041656J/111611E/111612D, bef7591f MTh, 63a748f2 PhD. Signed current fields e96844c0/57eda958; text b5826995/470a25e5. Five raw null despite visibly printed component requirements; no safe overall inference, 0 qualified positives. No new captures (current copy exists). Intakes v6 untouched, hash 415eb7dd3f244d40d677c6349e3ee4c8. Reopen upon B6 route and component parity.
