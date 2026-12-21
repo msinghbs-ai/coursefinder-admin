@@ -704,3 +704,5 @@ NEXT: UNSW remains first handed-on: read UNSW entry 2027 and append keyed note a
 RESTART LINE: UNSW Sydney | academic entry IN/NP/global separate | v28 live fees/intakes, entry off; no AE draft | historical 1a4b9fda / 564251b8, f492c285 unsigned monitor event 252 | sheet quota; current signed applicable policy after change; C1 #2436, 99 §2/101 §3 saved-version route/writer | take UNSW handed-on first; append keyed note and verify current policy; no unchanged replay
 LESSON: Same-byte PDF and current signed edition solve document identity, not course scope. Separate any-entry presence from international and country-complete coverage; changed JSON monitor is not a signed current policy.
 Finished: 21 Dec 2026, 11:01:03 AEDT
+
+STARTED 21 Dec 2026 11:36 AEDT · restart · academic entry India, Nepal and global separate; UNSW handed-on current policy and sheet reconciliation; check changed reader/writer dependencies
