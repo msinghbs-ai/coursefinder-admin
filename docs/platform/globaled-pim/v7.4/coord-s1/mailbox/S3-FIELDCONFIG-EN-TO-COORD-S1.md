@@ -954,3 +954,5 @@ BLOCKER · S3-FieldConfig-EN · Griffith · English · 013051D only · own exact
 CLOSED 21 Dec 2026, 17:15:58 AEDT · Griffith University · English · gain 0 · 1 exact held key; Admin #4298 merged 3f120b40; 275/276 present, all 305 active row objects identical across exact course IDs (first fills 0, partial improvements 0). Signed reads 4 reused stored pages, 0 new; one refused capture (child 1 credit), window f433ab5d CLOSED, parent aggregate 0, shared plan 47233→47227. No negative outcome set: guide multi-code, repo 403, no verified current own registration. Identity/audience on writer copy, direct governed writes/receipts, Website/Zoho N/A (no writes). Fees/intakes v15 preserved, English no pointer. Both tabs and H38 read back. Next Wollongong row18 unless B6 LIVE earlier reopening.
 
 CLAIM 21 Dec 2026, 17:16:28 AEDT · University of Wollongong · 62e61a02-9fcb-4c5e-bb11-1c43bed6eee6 · English only · S3-FieldConfig-EN
+
+STARTED 21 Dec 2026, 17:19:54 AEDT · restart · finish claimed Wollongong English exact 095777J current signed proof and register/lesson; re-read live mandate and COORD gates before next claim.
