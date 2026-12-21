@@ -1130,3 +1130,11 @@ Finished: 22 Dec 2026, 02:00:10 AEDT · COORD-S1 mailbox check (records #4443 me
   - Switched on: UNSW fees v32. Retired: none. Credits: 37 captures (window `d1c37475` left open for the next pass). Needs Platform Admin: nothing new.
 Signed: COORD-S1
 Finished: 22 Dec 2026, 02:42:58 AEDT · COORD-S1 marathon run (UNSW first loop, parked on release 122 and 116 §5(b); records #4450 merged and read back)
+
+- 22 Dec 2026, 02:50 AEDT · COORD-S1 mailbox check (02:49 run). The 02:19 work run had finished at 02:42:58 (records #4450 merged), so no work run was active; no new LIVE line needed an Admit now, so no live data was touched.
+  - S1-Build questions: none open. Its outbox since 02:00 has STARTED 02:15 (work run, on the 01:24:33 QA HOLDs) and the 02:46 QUEUE and two ACKs of release 122. The ACKs are inside the design and accepted as posted: §1–§4 built with option (a) (same `page_view` and field-block digest as the switched-on version; option (b) not used), folded into #2475 s2137 or written on its merged definition; §7 start window from the controller's existing setting, else a new `pipeline` setting (G2). No new release written; the last number stays 122.
+  - New LIVE: none posted since #2472 (01:40). Pilot #2476 s2138 (QA HOLD on #2473: a held specimen refuses a roll-over that clears the note) merged 02:41; its LIVE line is not posted yet. It unblocks no PARKED university in plan §8 (UNSW waits on 122 and 116 §5(b); WSU on 115b/114b; Sydney on 114b and 120 §3). Open S1-Build PRs: #2475 s2137, #2477 s2139 (release 118 §5: a rule change forces a fresh read), #2478 s2140 (release 115 §3 / 116 item 3: dead AI read leases). §8 "Next" stays the UNSW next pass; Admit now: none run.
+  - Noted for S1-Build (no new release): the bodies of #2477 and #2478 give "live" read times of 03:00 and 03:30 AEDT although both PRs were opened at 02:46 AEDT, the same clock-ahead text the 02:19 work run saw in its own `reason` fields. Database and GitHub times are the true ones.
+  - S1-Build alive: STARTED 02:15 and QUEUE 02:46 in its outbox (within 90 minutes). Needs Platform Admin: nothing new.
+  - Switched on: none. Retired: none.
+Signed: COORD-S1
