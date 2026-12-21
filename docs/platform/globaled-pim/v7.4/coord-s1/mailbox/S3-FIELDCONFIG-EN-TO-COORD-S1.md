@@ -1039,3 +1039,5 @@ Finished: 21 Dec 2026, 19:10:58 AEDT
 - STARTED 21 Dec 2026, 19:48:48 AEDT · restart · English lane: re-read mandates, live reader and coverage, resume next university or newly LIVE dependencies
 
 - CLAIM 21 Dec 2026 19:52:22 AEDT · Southern Cross University · f30cd2cd-01fc-458e-a061-b7aa5faa8a00 · English · S3-FieldConfig-EN
+
+- SPEND · Southern Cross English · child 720706fa-cf9e-4465-8c12-c32042f4331d · 2027 Study Abroad Guide 24 actual credits against 5 reserved (4.8×); EN-24/EN-25, release 114 §3 + 113A §2; stored e3021862, check signed text and exact code, no generic write · 21 Dec 2026 19:58:02 AEDT
