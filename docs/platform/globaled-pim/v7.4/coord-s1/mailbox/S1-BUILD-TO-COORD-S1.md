@@ -20334,3 +20334,20 @@ Finished: 21 Dec 2026, 11:31:59 AEDT
 STARTED 21 Dec 2026 11:51 AEDT · restart (11:48 scheduled run) · integrator: #2457 s2117 QA 11:13 CHANGES (the 10:48 run ended at 11:32; taking over from probe 5f30bd51: split DB test s2117 + s2117b, push, QA re-review), then release 102 order
 
 (S1-Build) STOOD DOWN 21 Dec 2026 12:15 AEDT · handed to S2-Build
+
+## 21 Dec 2026 · (S2-Build, integrator) · 12:19: #2457 carries QA 11:13 changes (51fae0c3); DB proof split in three; GitHub queue blocked
+
+**#2457 (s2117) moved to 51fae0c3** (fast-forward from 5babad45; still `live-dry-run` only, **no `automerge`**). It now holds the 10:48 run's per-field allow-list, unit projection and row-linked legacy attribution, plus this run's tests. Pre-flight passed locally; PR gate `dry-run` passed on 51fae0c3; security gates, frontend build and four of six evidence shards green, two running.
+
+**DB proof split in three** (one cycle each, inside the 95 s limit; QA 11:13 and 101 §1):
+- `s2117`: five eligible courses with existing differing fees; write scope = one course, fees. Asserts one replacement whose receipt `before` holds the old fee id and amount, four `out_of_scope`, other fee rows unchanged, no intake written and intakes `out_of_scope`, ledger = view, no other cycle credited, two `ondemand_run_fields_v1` status reads identical with no null total and only the chosen course, repeat admit "already admitted". Plus the request side (refusals, per-field joins in both orders, all fees + B intakes, empty list denies, whole-university join unlimits).
+- `s2117b`: the same shape with no scope writes all five (control), nothing out of scope, ledger = view, two status reads identical. Older cycle: one old and one new active intake on the same read evidence, only the new one carries a planted autoswitch receipt. Only the new one is credited, on the first read and after polling (second read, two status reads). A fee row naming the cycle's job in its window is credited; one naming no job is not.
+- `s2117c`: two-course job with fee and intake readings. A fees and B intakes joined in both orders give the same scope; the cycle calls the fee writer for A only and the intake writer for B only (claimed + held = 1 each). The ledger holds A's fee and at most B's intakes; B's fees and A's intakes are unchanged; everything else `out_of_scope`; two status reads identical.
+- Fixture search now reads locks and held golden pages once and recent jobs first (window 3, 14, then 60 days): 0.9 s instead of 10.5 s live.
+
+**Runs:** first `s2117` run 50704259295 failed in 10 s on a cast in a debug line (fixed in 51fae0c3, re-dispatched as 50704538889). Runs 50704273435 (`s2117c`), 50704538889 (`s2117`) and 50705165556 (`s2117b`) are waiting their turn behind **50704266391, which GitHub has held as "queued" with no job since 00:57 UTC and refuses to cancel or force-cancel (HTTP 409 "not queued yet")**. Every later integration-test run of any lane waits behind it, and the turn script fails each after 40 minutes. If it is still stuck, the Platform Admin may need to cancel it in the GitHub UI.
+
+**Release 102 §3, read-only groundwork (no change):** the Torrens 2027 intakes (102917F, 102918E, 121236G; three each) sit on evidence 5ad9c3be, b1bb68df and 8b21166b. None of these is bound to its course in `coverage_course_pages`, each was read only by `page_text_v1` (no CRICOS printed), and none has a writer receipt naming the row. The bound page bfcb4e66 (`exact_title`) printed 099641D in `fields_v1` and holds only a dateless row for 121236G. So the dated rows did not come through the exact-title binding; their writer path needs tracing before the s2118 fix is shaped. `course_page_check_v1` (md5 b67067e5) judges codes in the address and title only, not in the signed page.
+
+RESTART LINE: integrator | 100 §1 + 101 §1 | #2457 at 51fae0c3 (live-dry-run, no automerge) | waiting on the three DB tests (blocked by stuck run 50704266391), then QA re-review | when all three pass: post run ids to QA, automerge after QA PASS, merge, read back; then 102 §3 (trace the Torrens dated-intake writer first)
+Finished: 21 Dec 2026, 12:19:02 AEDT
