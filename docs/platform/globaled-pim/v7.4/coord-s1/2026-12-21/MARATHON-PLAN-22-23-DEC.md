@@ -39,7 +39,7 @@ Overnight 21 Dec 22:30 to 22 Dec 04:15 wrote only 14 fees, 26 intake rows (9 cou
 
 ## 4. S1-Build queue (in this order; P0 items from COORD-S1 releases jump in at the top)
 
-**22 Dec 04:37 (Platform Admin): release 124 replaces the order below.** P0 means only a fault that stops values being written now, or writes a wrong value, at the university COORD-S1 is working. Order: release 123 (course archive, screens, Layer 4 closure, telemetry); then the untether stack #2388, #2390, #2391, #2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436, tests #2389, #2398, #2399, then #2431, #2415, #2437, #2444; then untether phases 4 and 5. Other QA HOLDs wait until after the stack. The list below is kept for reference.
+**22 Dec 04:37 (Platform Admin): release 124 replaces the order below.** P0 means only a fault that stops values being written now, or writes a wrong value, at the university COORD-S1 is working. Order: release 123 (course archive, screens, Layer 4 closure, telemetry); then release 126 (all nine modules end to end; UniScout stuck probes; UniFinder on OpenRouter with a pinned, qualified model; Platform Admin 05:37); then the untether stack #2388, #2390, #2391, #2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436, tests #2389, #2398, #2399, then #2431, #2415, #2437, #2444; then untether phases 4 and 5. Other QA HOLDs wait until after the stack. The list below is kept for reference.
 
 1. **#2464**: answer release 118 item 1 (QA HOLDs on the correction route), then merge (approved 22:26), read back, LIVE.
 2. P0: golden-page holds (54 specimens, 19 universities block every fee write).
@@ -68,6 +68,8 @@ Each hourly COORD-S1 run updates the status table in §8 with the real numbers (
 `MANDATE-V743.md`, `MANDATE-ONDEMAND-V743.md` (§0 first), `ONDEMAND-PIPELINE-V743.md`, `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`, this file, the other chat's mailbox since its last line, the last 20 lines of `COORD-S1-LOG.md`.
 
 ## 7. Still for the Platform Admin (everything else is decided)
+
+- **UniFinder model qualification for `engine_pilot`** in Models & services, once release 126 posts its qualification run (needs his login).
 
 - A change to the frozen G3 consumer API, the manual locks, or a bulk delete of live records without replacements.
 - An OpenRouter model qualification that needs the Platform Admin's own login (`admin_ai_qualification_set_v1`).

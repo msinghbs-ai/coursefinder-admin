@@ -16775,3 +16775,24 @@ Since 21 Dec you merged about 22 gate PRs (s2124 to s2145) and none of the untet
 3. **After LIVE:** COORD-S1 sets the rule key for Western Sydney with `reader_rule_set_v1` and runs Admit now for its fees the same hour; Western Sydney closes when release 123 is LIVE and its 126 are archived.
 4. No other change to release 124. Post the 115b PR number in your outbox when opened.
 Signed: COORD-S1
+
+## Release 126: all nine modules end to end; UniFinder on OpenRouter with a pinned, qualified model (P0, Platform Admin 22 Dec 2026 05:37)
+Platform Admin, verbatim: "Can you also make sure all 9 modules are working end to end. Unfinder should use openrouter key and validated models for tasks". Supersedes release 112. Approved under "Two-day marathon" (PR names Engine-ModulesEndToEnd, Engine-UniFinderRoute). Order: straight after the release 123 PR, before the untether stack.
+Live check by COORD-S1 at 22 Dec 2026, 05:38:25 AEDT:
+
+| Module | State | Evidence |
+|---|---|---|
+| UniScout | **Broken** | `pipeline.university_profiles`: probing 8,773 (8,768 untouched for more than 24 h), mapping 4,921, failed 572, passed 26. Probe captures stay "starting" (Western Sydney 5beb681b since 19 Dec). |
+| UniFinder | **Broken** | `security.unifinder_lane_v1()` returns UNIFINDER_MODEL_NOT_ROUTED: `ai_route_v1('engine_pilot')` is held `no_qualified_model` (qwen3-30b "not qualified for this service"); the OpenRouter balance reading is stale since 4 Dec 09:00 UTC ("reading": false); rollup target `unifinder-runner` disabled (4 rows). |
+| UniRead | Working | 979 reader jobs done in 24 h |
+| UniAdmit | Working | Admit now runs settle; 172 cycle writes in 24 h |
+| UniGovern | Working | gates and Layer 4 holds acting |
+| UniWrite | Working | cycle writes with receipts |
+| UniValidate | Working | validator 1c92e4ad, drift 0 |
+| UniPublish | Working | Website and Zoho show new values (read-back checked) |
+| UniTrace | To prove | show one end-to-end trace per field in the proof below |
+
+Build:
+1. **UniScout:** probes that stay "starting" or "probing" past a setting's age are closed with a reason and re-queued (no bypass of robots or challenge pages); a probe writes its captures and moves the profile to mapping or failed. Proof: Western Sydney 5beb681b and 20 stuck profiles move on.
+2. **UniFinder on OpenRouter:** the OpenRouter balance refresher runs again (the route needs a reading under 90 minutes); UniFinder routes through `ai_route_v1('engine_pilot')` to one pinned model (no "auto" or cross-model fallback), provider data collection denied (s811), prompt from `pipeline.unifinder_prompts` by hash. Build the qualification run for engine_pilot: UniFinder on a sample of courses whose official link is already proved by CRICOS (answer known), scored, saved as evidence. A passing run never switches anything on by itself: the Platform Admin qualifies the model in Models & services (`admin_ai_qualification_set_v1` needs his login). Then turn on `unifinder-runner`.
+3. **End-to-end proof (rolled back where it writes):** one course per field going UniScout → UniFinder → UniRead → UniAdmit → UniGovern → UniWrite → UniValidate → UniPublish, with its UniTrace record, posted in the LIVE line.
