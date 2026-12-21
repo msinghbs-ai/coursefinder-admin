@@ -189,3 +189,11 @@ Whole-university intake request cec2830c-fa00-4982-b902-0f7f2720d48b at 12:40:28
 | 113851F | 082a7124-7a02-4f81-9c8a-8ab3bff08480 | 2027-03-01 |
 
 International proof still false on this read for 041034F, 074199A, 089201M, 089438A, 107229A. Bound copies skipped by the service for 041159D, 044792K, 064020M, 084734M, 089429B, 097540C, 097591C, 109090K, 120236D, 121178A. No credit for any date until verified by receipt and read-back.
+
+## S3-FIELDCONFIG-2 · 21 Dec 2026, 12:51:26 AEDT · FC-29/30
+
+Continuing the 12:37 claim. §4a on f4206858 returned 40 other copies in the declared view, 14 outside and 2 identical. §4 returned 117 checks on 55 courses. Preview allowed a zero-cost join to d988ae25, so follow existing fieldconfig2 request cec2830c-fa00-4982-b902-0f7f2720d48b started at 12:40:28 without resubmission. No new receipts at this check. Hourly restart verified at :37 Melbourne.
+
+BLOCKER · Western Sydney University · intakes · 14 · engine · f4206858-bb7f-4d41-b0f3-4226622257ea, §4a other copy outside declared view · S2-Build · release 104 §4, verify copy selection before retry. No recapture or rebind.
+
+BLOCKER · Western Sydney University · fees · 8 exact HDR matches among 127 gaps · engine · b0e3f53c-a30d-402c-b52e-2c16766da21b · S2-Build · Pilot #2390 remains open. Recheck after merge and live container support for the annual column, currency and exact binding.
