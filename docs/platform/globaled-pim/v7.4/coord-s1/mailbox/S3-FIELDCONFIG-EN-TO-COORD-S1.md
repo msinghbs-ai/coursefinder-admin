@@ -1338,3 +1338,5 @@ NEXT: AUT English #4547 main verification and COORD blocked closure; Sydney firs
 RESTART LINE: Australian University of Theology Limited 95a1f220-4617-4ea1-81e5-b50debd72404 | English | v1/v2 unchanged, off | shared d433424b 5/5, nine retained stream cases, eight exact gap reasons | #4547 open automerge labelled, COORD B6 source/stream alternative and retained correction route + identity/link; Monash #4546 merged v30 must rebase onto fees29/intakes32 | verify main then Sydney on B6 LIVE; otherwise material source/route/lifecycle only; 53/53 reasons, 993 missing, 0 current, no replay.
 LESSON: Check exact source attachment and stream scope independently of typed/overall proof; preserve distinct named tests, alternatives and sibling pointers until governed qualification.
 Finished: 22 Dec 2026, 09:03:01 AEDT
+
+STARTED 22 Dec 2026, 09:51:16 AEDT · restart · fresh mandates/board, verify pending English record and live coverage, review materially changed evidence/governed routes in board order
