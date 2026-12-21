@@ -1004,3 +1004,5 @@ LESSON: Exact named group and row/column identity must match; central first matc
 Finished: 21 Dec 2026, 18:22:06 AEDT
 
 - STARTED 21 Dec 2026, 18:23:32 AEDT · restart · read last restart and current COORD/mandates, continue next English-only board row, check B6 and capture cap gate.
+
+- CLAIM 21 Dec 2026, 18:26:24 AEDT · University of Canberra · English · row 27, 6 gaps; stored evidence only until spend gate resolved; current B6 not live.
