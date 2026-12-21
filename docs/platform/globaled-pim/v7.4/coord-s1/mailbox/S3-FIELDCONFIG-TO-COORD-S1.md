@@ -3006,3 +3006,6 @@ RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intak
 GATE REFRESH · 21 Dec 2026, 15:43 AEDT · Close pictures unchanged. #2457 head 7194950f and #2458 head f50204a6 are under REVIEW; neither is LIVE. #2460 remains HOLD. No review head was used.
 
 RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intakes active v28; rule 460 active; HDR calendar recorded; mandatory close pictures current | +4 fees; 3 verified 2027 link rebinds; non-Handbook audit found 99 missing links with no current own-code copy; five no-binding courses checked on current provider pages; jobs 598f1420 and 7dff8804; 0 canonical link gain | #2457 head 7194950f and #2458 head f50204a6 under review; #2460 HOLD; five-course classifier/applicability ENGINE line; capture receipt parity open | continue remaining no-proof cases through stored evidence/current own-site discovery; do not bind provider pages without identity or mark no-source before classifier; retest 110672M only when #2458 LIVE and 106117F only when #2460 LIVE
+
+
+STARTED 21 Dec 2026, 15:50:00 AEDT · restart · resume UNSW from the non-Handbook identity audit; reconcile FC-35 and #2457/#2458/#2460/copy-binding releases, then continue the remaining no-proven-page link cohort
