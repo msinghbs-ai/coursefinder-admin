@@ -1108,3 +1108,13 @@ RESTART LINE: Griffith University | academic entry (India/Nepal/global separatel
 
 
 CLAIM 21 Dec 2026, 21:09:42 AEDT · University of Wollongong · 62e61a02-9fcb-4c5e-bb11-1c43bed6eee6 · academic entry only (India, Nepal, global separate) · S3-FieldConfig-AE
+
+
+### AE-84 · 21 Dec 2026, 21:24:47 AEDT · University of Wollongong AE close
+CLOSED 21 Dec 2026, 21:24:47 AEDT · University of Wollongong · academic entry only · gain 0 courses · blockers 199 international course gaps (151 B6 own-code signed; 7 current multi-code handbook; 17 no own identity; 16 code conflict; 7 404; 1 audience); 57 retained country-null international/all courses need separately proved country scope.
+- University record 372cb35fe7b6d4b851225d6732e7fc199b9d6c17; lesson 28ad872be329f930ecccfb220ef3019d1a618a4c. 256 active / 60 any native AER / 196 no rows, exact unchanged; 116 active country-null rows, explicit IN/NP 0; 3 domestic-only of 60, hence 199 international gap. Native summary 178/78 not interchangeable with direct rows. Fee v26/intake v27 kept, AE off; no draft/activation/receipt/outcome write. No consumer claim.
+- BLOCKER · Wollongong · academic entry · 151 current signed own intl source leads (134 direct, 14 variants, 3 domestic-only) · no-route/config-cannot-express · 63280894 8/8; 06a82b48 3/3; aa7e8e79 2/2; f07ebe6b 3/3; 2fb74c50 2/2; 8a733a26 1/1 · COORD → S1-Build B6 · when typed proof route LIVE. Central ba769c65/e40bf531 retains India HSC/CBSE/CISCE and Nepal GPA/proficiency, global groups/scales, prerequisite/override. MD 5fb70eab separate pathway. No repeated refused global route.
+- BLOCKER · Wollongong · academic entry · 7 handbook multi-code + 17 identity + 16 other code + 1 audience · source/identity + exact major mapping · record per-key proof IDs; 0e2e8b41 current handbook; ebc82469 domestic no-code · FieldConfig exact source refind / COORD B6 · current own code and selected view, registry sync only on confirmed nonadvertised. No To archive certified.
+- BLOCKER · Wollongong · academic entry · 7 addresses · source · 28364618 / 3c5e3641 / 411ec46b / 649bf077 / 6d4bd4be / c122b68b / 0e783ca3 (DIRECT_HTTP_404 + FIRECRAWL_NOT_ACCEPTED_404) · FieldConfig · exact current refind. Page gone is not proof of course gone.
+- 14 child captures, 7 stored/7 failures, 14 actual child credits/0 AI, 4 windows closed (856139a1, c6c5f659, fab5bbb4, 1a40fb8e). Sheets 9,216/9,216 exact cells A621:L1388; summaries J6,G6,G51 and lesson verified. All 256 course keys × India/Nepal/Global in register. §4f no direct writer/consumer check because no writes. 14 recovered exact PhD link leads in university record, no rebind.
+NEXT: La Trobe, board row 19 (verify board/inbox and claim first); do not replay unchanged UOW reads.
