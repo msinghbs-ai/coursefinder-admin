@@ -1169,3 +1169,5 @@ Finished: 21 Dec 2026, 23:43:54 AEDT
 STARTED 21 Dec 2026, 23:52:16 AEDT · restart · English lane: establish live restart position, mandates, coverage and next governed university action
 
 CLAIM 21 Dec 2026, 23:54:21 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · English · S3-FieldConfig-EN · changed source/lifecycle cross-check only: COORD marathon record newly identifies 085342G as superseded; B6 not LIVE, no unchanged reader replay.
+
+CLOSED 21 Dec 2026, 23:59:09 AEDT · The University of Sydney · English · changed-source disposition only: 34/649 unchanged, 085342G To archive via 114b sync (other-code copy 520b3a6b), 097036G other-code dc831cc6; three unchanged newer-read/audience/min holds 55e8d591. #4419 merged 4b1999e0 verified record+lesson; sheet Sydney 2027 L574 / AU53 H6 exact. Gain 0, no capture/AI, B6 not LIVE. Next: repair verified blank Charles Darwin English register cell H31 from its accepted record; no rule/admission replay.
