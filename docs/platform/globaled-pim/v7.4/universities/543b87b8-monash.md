@@ -91,3 +91,25 @@ BLOCKER · Monash University · fees · 3 missing bound keys, 1 mismatch page ·
 - BLOCKER · Monash University · academic_entry · 1 course variant · layer4 · ef4964ff · Layer 4 · F2025 exact printed named suboffering and prerequisites resolved.
 - BLOCKER · Monash University · academic_entry · 20 courses with existing entry (country completeness, not 194 no-row) · source · 19 inactive s1490 registrations; AE-4 dc0ca3e3 · COORD · actual authorised source registration/eligibility decision, exact offering and preservation of existing rows, after route live.
 - Register notes appended/read back 6/6 with native WRAP: Monash entry 2027 A1471:C1471 and Monash 2027 A1294:C1294. No older rows changed; native visual renderer not checked. No canonical change, no Website/Zoho gain to verify. Closed with blockers only; reopen when 99 §2/101 §3 live and source/identity changes. Next RMIT per AE-10.
+
+## EN section · 21 Dec 2026, 11:47:08 AEDT · proof-ready, held on route
+
+## EN-12 · 21 Dec 2026, 11:47:08 AEDT · HAND-OVER · Monash University · v30
+Provider 543b87b8-f0dd-4bc7-80d6-76252cfaabec (full ID for preceding claim). Current pointers fees/intakes both v29; English off. **v30 saved draft, schema PASS**, copied v29 non-English keys byte-identically (verified by removing English keys and equality), including page_view suffix ?international=true; only top-level english and rules.english from v27 added. Base versions both v29 digest ccf39297f881ae57958db23882583272. Saved mapping SHA256 8748d6c2988aa6bf5a2d99258e19f50fc04d2267ddfaf12e33312ed8de5c963a. Current saved-version manifest job 6043b983-1ca2-4ed3-a376-3f0ab4929316 build c769bd8e2940, 8/8 done, no failed; manifest version 30 and identical hash, settings SHA ebd73e5c81df588e473cfd22420e0ddc07148b3a5847907a2d8f50495dffc96d. Eight distinct exact current active single-course evidence bindings confirmed. All six positives raw overall/lowest_band/bands = typed portable D74 overall/minimum/components, every required Boolean true and prohibited flags false. Two strict negative controls raw IELTS explicit null, zero typed English rows. Wrong-CRICOS 116957E / 5e17167f prints 043633M and remains excluded written conflict, never case setter.
+| Course | Evidence | Expected = actual IELTS overall / all components | Designation |
+|---|---|---|---|
+| 0100207 | d875d4e8-312b-4fb1-a8b1-835d476f4c08 | 6.5 /6 | positive |
+| 0100563 | fa1e5b70-f55e-43c0-9f7a-07d0c1e4b65a | 6.5 /6 | positive |
+| 0101140 | e1a24e51-b53f-4805-8702-44c35153c906 | 7 /6.5 | positive |
+| 0101541 | c315ca56-4acc-4cca-bea1-6854ad682ffe | 7 /6.5 | positive |
+| 041538D | 93f3912c-4e0f-4adb-9d30-ad823f7181ba | 7 /6.5 | positive |
+| 0100208 | 71303511-a86c-418b-9096-1e43901b58c6 | 6.5 /6 | unchanged sibling |
+| 083826D | 86d66b3f-bd9d-4160-8b2d-583e532be74e | explicit null | in-scope must-be-empty (own course text lacks applicable numeric IELTS) |
+| 041043E | 1df60043-5acb-4d01-8513-44c11ab193fe | explicit null | strict replacement must-be-empty (research-policy link only) |
+**COORD next:** after 101 §1 QA PASS / live strict setter, EN sets exact cases, COORD independently qualifies and switches on; only then retire v27 and other unused older versions, keep v29 active until cumulative v30 qualified for relevant switched-on modules. Reader scope 537, six retained direct score controls no new admissions; 14 exact missing gap reasons remain, not a promise of fill. No generic provider default. 8 current stored reads USD0.004 estimated, 0 capture/AI. Monash G16:J16 and AU53 H7 API values read back; native visual check not performed.
+BLOCKER · Monash University · english · 537 reader scope (14 gaps overlap) · no-route · v30 / 6043b983-1ca2-4ed3-a376-3f0ab4929316 · COORD/S2-Build 101 §1 · #2456 follow-up QA PASS and live strict case route, then independent qualification/activation
+BLOCKER · Monash University · english · 9 gaps · layer4 · 088889D,116952K,116953J,116958D,116962H,117657J,120132A,120133M,120134K · main-field lane/Layer 4 · exact current course URL & eligible source, not wrong campus/award
+BLOCKER · Monash University · english · 3 gaps · layer4 · 116957E/5e17167f→043633M,116961J no own registration,089709E 2020 handbook · main-field lane/Layer4 · current exact own registration/edition
+BLOCKER · Monash University · english · 2 gaps · source · 083826D/86d66b3f combined psychology research professional scope; 084708B/9ca57a34 no numeric or own CRICOS · COORD/source lane · exact course admission requirement, no professional registration/central blanket score
+
+Next: COORD QA PASS then set eight digest-bound cases; independently qualify and switch on; verify admission with UniAdmit. Handed-on pending gate, not delivery complete.
