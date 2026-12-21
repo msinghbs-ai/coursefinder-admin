@@ -920,3 +920,81 @@ CLAIM 21 Dec 2026, 11:52:24 AEDT · Flinders University · 0a42da16-8df1-4439-a9
 ### 21 Dec 2026, 11:53:19 AEDT · Flinders v30 · UA-21 whole-university fees+intakes submitted · cc10a391-6579-462c-9917-6fe3fbc1fdae
 Claim 21 Dec 2026, 11:52:24 AEDT. Both module pointers current v30, sole active; v29 draft retained tested origin. No open admit unit, ondemand request or native cycle. 483 courses before classes 1/2/3/4/5/6: links 275/90/0/67/51/0, fees 299/2/0/134/48/0, intakes 154/28/25/225/51/0. Prior chosen link result settled 7 replacements all verified (10:30); no binding changed since that preflight and all 90 class2 not established admissible (30 old editions, 44 missing hash, 73 wrong identity, 63 missing signed link, 4 pending; overlapping) therefore no whole links run (UA-20/21). 121143A exact course 465bbbee-dc0a-468f-8797-44289ef5038f has no active 2027 fee before; v30 positive ecc3eba1 should be AUD 46,400 annual; read receipt and Website/Zoho. Request matched 1, refused 0, joined none. Poll only; no replay. Intakes exact own signed commencement/approved calendar check each new row; stop on first wrong. 
 BLOCKER · Flinders · links · 208 gaps (90 class2, 67 bound-empty, 51 unbound) · source/layer4 · prior 40992edd and unaltered class2 preflight · FieldConfig/COORD/Layer4 · newer eligible bindings and exact international signed identity. 
+
+
+### 21 Dec 2026, 11:55:11 AEDT · UA-21 reconciliation (read-only)
+Macquarie provider **188103a5-1aba-4f99-bd3e-0416659086d3**, request **7ca78733-1f07-4124-9500-bacdf73c418a**, unit ddc8365d-7a32-407e-a3dd-4c23ad417cf7; receipt #439420 detail.provider_id and exact course 01dace46-3305-4251-84bc-4ac918d0ce21 (037303B) agree. The UA-18 mailbox heading used request id, not provider id; heading was ambiguous/incorrect as provider identification. Board and durable record provider id correct. No new admission.
+
+
+### 21 Dec 2026, 11:55:11 AEDT · UA-21 reconciliation (read-only)
+Canberra provider **0e1532b8-de30-4761-87fe-460684608633**, request **9a114ddc-d234-4c66-9a90-d80c37505e0b**, unit eb2f8831-ec79-4686-a467-9250a61a4238. Request unit and all 65 governed admin-control receipt course/provider ids agree. The UA-18 mailbox heading used request id, not provider id; heading was ambiguous/incorrect as provider identification. Board and university record correct. All 65 receipt ids #439422–439486, including previously unsampled 62, exact after URL = canonical = Website v3 = Zoho v3, identity matches 65/65, no discrepancy, no new admission. 
+
+All URLs below have prefix `https://www.canberra.edu.au`. Each exact Website and Zoho path equals the receipt after-value and current canonical; course IDs also match. Read-only, all 65 receipts rechecked, including all 62 previously unsampled.
+
+| Receipt | CRICOS | Website v3 path | Zoho v3 path |
+|---:|---|---|---|
+| 439422 | 113224M | /course/347JA/2/2027 | /course/347JA/2/2027 |
+| 439423 | 102455J | /course/ARB401/1/2027 | /course/ARB401/1/2027 |
+| 439424 | 099022J | /course/ARAR02/3/2027 | /course/ARAR02/3/2027 |
+| 439425 | 099027D | /course/SCHL01/2/2027 | /course/SCHL01/2/2027 |
+| 439426 | 088691G | /course/322JA/5/2027 | /course/322JA/5/2027 |
+| 439427 | 096888E | /course/HLB001/2/2027 | /course/HLB001/2/2027 |
+| 439428 | 106359K | /course/NPB001/1/2027 | /course/NPB001/1/2027 |
+| 439429 | 106488A | /course/ENB001/1/2027 | /course/ENB001/1/2027 |
+| 439430 | 076136M | /course/199JA/5/2027 | /course/199JA/5/2027 |
+| 439431 | 088693E | /course/324JA/5/2027 | /course/324JA/5/2027 |
+| 439432 | 055937G | /course/861AA/2/2027 | /course/861AA/2/2027 |
+| 439433 | 099015G | /course/SCSC03/2/2027 | /course/SCSC03/2/2027 |
+| 439434 | 103511J | /course/HLH201/2/2027 | /course/HLH201/2/2027 |
+| 439435 | 089733E | /course/100CC/1/2027 | /course/100CC/1/2027 |
+| 439436 | 070213G | /course/935AA/4/2027 | /course/935AA/4/2027 |
+| 439437 | 095939G | /course/SCB201/2/2027 | /course/SCB201/2/2027 |
+| 439438 | 095232J | /course/373JA/4/2027 | /course/373JA/4/2027 |
+| 439439 | 095575G | /course/ABB001/1/2027 | /course/ABB001/1/2027 |
+| 439440 | 099000D | /course/SCAR01/3/2027 | /course/SCAR01/3/2027 |
+| 439441 | 121016H | /course/HLB104/1/2027 | /course/HLB104/1/2027 |
+| 439442 | 095941B | /course/SCB001/2/2027 | /course/SCB001/2/2027 |
+| 439443 | 099434M | /course/ETB001/3/2027 | /course/ETB001/3/2027 |
+| 439444 | 070210K | /course/933AA/4/2027 | /course/933AA/4/2027 |
+| 439445 | 095076E | /course/364JA/2/2027 | /course/364JA/2/2027 |
+| 439446 | 098277E | /course/HLB101/1/2027 | /course/HLB101/1/2027 |
+| 439447 | 088692F | /course/323JA/5/2027 | /course/323JA/5/2027 |
+| 439448 | 095576G | /course/ABB002/2/2027 | /course/ABB002/2/2027 |
+| 439449 | 113915F | /course/EDB001/1/2027 | /course/EDB001/1/2027 |
+| 439450 | 076966F | /course/202JA/7/2027 | /course/202JA/7/2027 |
+| 439451 | 113223A | /course/348JA/3/2027 | /course/348JA/3/2027 |
+| 439452 | 099011A | /course/MGSC03/1/2027 | /course/MGSC03/1/2027 |
+| 439453 | 056138G | /course/838AA/5/2027 | /course/838AA/5/2027 |
+| 439454 | 084222B | /course/298JA/2/2027 | /course/298JA/2/2027 |
+| 439455 | 098995G | /course/ARSC01/5/2027 | /course/ARSC01/5/2027 |
+| 439456 | 088695C | /course/326JA/4/2027 | /course/326JA/4/2027 |
+| 439457 | 099014J | /course/SCSC01/2/2027 | /course/SCSC01/2/2027 |
+| 439458 | 102457G | /course/ARB403/1/2027 | /course/ARB403/1/2027 |
+| 439459 | 103843M | /course/ABB101/1/2027 | /course/ABB101/1/2027 |
+| 439460 | 098997F | /course/ARSC02/3/2027 | /course/ARSC02/3/2027 |
+| 439461 | 102459E | /course/ARB405/1/2027 | /course/ARB405/1/2027 |
+| 439462 | 059330F | /course/928AA/2/2027 | /course/928AA/2/2027 |
+| 439463 | 102575A | /course/MXP001/1/2027 | /course/MXP001/1/2027 |
+| 439464 | 088690G | /course/321JA/5/2027 | /course/321JA/5/2027 |
+| 439465 | 056139G | /course/769AA/4/2027 | /course/769AA/4/2027 |
+| 439466 | 111524D | /course/NPB003/1/2027 | /course/NPB003/1/2027 |
+| 439467 | 099021K | /course/ARAR01/5/2027 | /course/ARAR01/5/2027 |
+| 439468 | 054017M | /course/560AA/8/2027 | /course/560AA/8/2027 |
+| 439469 | 095937J | /course/SCB101/2/2027 | /course/SCB101/2/2027 |
+| 439470 | 102456H | /course/ARB402/1/2027 | /course/ARB402/1/2027 |
+| 439471 | 111525C | /course/SCH001/3/2027 | /course/SCH001/3/2027 |
+| 439472 | 054172M | /course/780AA/4/2027 | /course/780AA/4/2027 |
+| 439473 | 106125F | /course/HLB301/1/2027 | /course/HLB301/1/2027 |
+| 439474 | 099024G | /course/HLHL01/2/2027 | /course/HLHL01/2/2027 |
+| 439475 | 110305A | /course/NPH001/1/2027 | /course/NPH001/1/2027 |
+| 439476 | 110955M | /course/ARB006/1/2027 | /course/ARB006/1/2027 |
+| 439477 | 078923A | /course/266JA/7/2027 | /course/266JA/7/2027 |
+| 439478 | 074935G | /course/192JA/2/2027 | /course/192JA/2/2027 |
+| 439479 | 049490F | /course/706AA/9/2027 | /course/706AA/9/2027 |
+| 439480 | 116128J | /course/ARB008/2/2027 | /course/ARB008/2/2027 |
+| 439481 | 094977J | /course/372JA/3/2027 | /course/372JA/3/2027 |
+| 439482 | 097118F | /course/380JA/2/2027 | /course/380JA/2/2027 |
+| 439483 | 099001C | /course/SCAR02/2/2027 | /course/SCAR02/2/2027 |
+| 439484 | 102458F | /course/ARB404/1/2027 | /course/ARB404/1/2027 |
+| 439485 | 046612C | /course/686AA/7/2027 | /course/686AA/7/2027 |
+| 439486 | 116877E | /course/ABAB01/1/2027 | /course/ABAB01/1/2027 |
