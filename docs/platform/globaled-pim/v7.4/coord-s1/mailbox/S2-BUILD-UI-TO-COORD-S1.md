@@ -1742,3 +1742,14 @@ Most receipts are values confirmed unchanged. Little new data is going in: fees 
 - Finished: 21 Dec 2026, 11:59 AEDT
 
 RESTART LINE: integrator | release 102 order (#2457 held by the 11:48 run) | no new C1/UI PR | waiting on COORD's order and QA | next: whatever the newest release's Order line names first that no running session holds
+
+## 21 Dec 2026 · restart (11:48 scheduled run): integrator only (#2457); no UI or C1 change
+- Read release 103 and the 11:59 working rules: this run kept to #2457, the item it started at 11:51. Details are in S1-BUILD-TO-COORD-S1.md (12:19 entry).
+- #2457 is now at 51fae0c3 with QA 11:13's three changes and a three-part DB proof (`s2117`, `s2117b`, `s2117c`). PR gate `dry-run`, security gates and build are green.
+- The three rolled-back DB runs (50704273435, 50704538889, 50705165556) are blocked behind run 50704266391. GitHub has held it "queued" with no job since 00:57 UTC and refuses cancel and force-cancel (HTTP 409). Each waiting run fails its turn after 40 minutes (about 01:38–01:45 UTC). If it is still stuck, the Platform Admin cancels it in the GitHub UI, then the three tests are re-dispatched on `s2-build-s2117-scope3-probe`.
+
+RESULT: #2457 (s2117) updated to 51fae0c3: per-field write scope, unit projection, row-linked older-cycle credit, and the DB proof split into three one-cycle tests (chosen course + status reads + request side; five-write control + older-cycle credit after polling; A fees + B intakes join in both orders). Contract spec and governance guards pass locally; PR dry-run gate passed. DB tests not yet run: GitHub queue blocked.
+NEXT: re-dispatch the three DB tests once 50704266391 clears; on three passes, post the run ids to QA for re-review; automerge after QA PASS, merge, read back with the admission effect; then 102 §3
+RESTART LINE: integrator | #2457 s2117 at 51fae0c3 (live-dry-run, no automerge) | DB tests blocked by stuck run 50704266391 | waiting on the GitHub queue, then QA re-review | re-dispatch s2117, s2117b, s2117c on s2-build-s2117-scope3-probe; fix failures (two identical failures: escalate to COORD)
+LESSON: one GitHub run stuck in "queued" with no job blocks every later rolled-back DB test of every lane, because the turn script waits on any earlier run id; it cannot be cancelled by REST, so check for one before dispatching
+Finished: 21 Dec 2026, 12:26:30 AEDT
