@@ -2859,3 +2859,6 @@ BLOCKER · UNSW Sydney · source readiness · provider-wide · engine · UniScou
 
 HANDED-ON 21 Dec 2026, 12:04:37 AEDT · UNSW Sydney · next: check the COORD decision on 35b25d80 before previewing the 51 non-held pages in the signed manifest. Confirm UniAdmit receipts and Website/Zoho for 106822C and 110682J. Four same-URL refreshes and QA-17 remain open. Release main-lane claim for same-university resumption.
 RESTART LINE: UNSW Sydney | links + fees | active v28 unchanged | 7d1c3ba7 / cda26414 | COORD edition rule, UniAdmit 439563/439564, QA-17 | preview 51 after activation, verify both links and fees on both feeds
+
+
+STARTED 21 Dec 2026, 12:29:04 AEDT · restart · resume UNSW from 12:04 HANDED-ON; check COORD edition rule and UniAdmit receipts, then use the permitted capture route for missing current own-site evidence
