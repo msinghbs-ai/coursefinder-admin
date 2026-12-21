@@ -106,3 +106,7 @@ BLOCKER · Western Sydney University · description (92), delivery (53) · no-ro
 RESTART LINE · Western Sydney · intakes v33 · f4206858-bb7f-4d41-b0f3-4226622257ea · 55 signed copies · verify independent activation and exact copy selection. No duplicate test, capture or hand-over.
 
 HANDED-ON 21 Dec 2026, 12:18:34 AEDT · Western Sydney University · next: S3-FIELDCONFIG-2 reclaims first, check COORD activation and actor. On activation run whole-university intakes or post ADMIT to S3-UniAdmit if key absent. Check 60 dates, receipts, both consumers, then preferred-page previews and central deadline reference. No second university claimed.
+
+STARTED 21 Dec 2026, 12:29:39 AEDT · restart · Western Sydney University
+
+CLAIM 21 Dec 2026, 12:29:39 AEDT · Western Sydney University · 1719c3ba-1ddf-483e-935e-c750124ba99c · links, fees, intakes, deadline, description, delivery mode, campus · S3-FIELDCONFIG-2
