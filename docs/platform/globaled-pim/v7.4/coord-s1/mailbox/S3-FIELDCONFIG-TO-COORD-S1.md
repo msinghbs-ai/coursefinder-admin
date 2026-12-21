@@ -3615,3 +3615,6 @@ RESULT 22 Dec 2026, 07:38 AEDT · Google Sheet updated and read back at `Flinder
 RESTART LINE: 22 Dec 2026, 07:38 AEDT · Flinders University remains claimed. Mandatory status/coverage/picture are unchanged at 483 active / links gap 123 / fees gap 183 / intakes gap 329 / deadline gap 482 / description gap 263 / delivery gap 85 / campus gap 1. Description job 79487a46 is DONE: 14 usable and 1 too_short; 137 missing descriptions are directly readable but the description writer is not LIVE. Delivery reader proves 37 values but its writer is not LIVE. Lifecycle scan found 35 active “not admitting” courses: exact COORD release 123 preview/apply posted for the 28 that pass identity; hold 7 identity failures. Campus gap 114041K remains no_proven_page. Next: read COORD's 28-course archive receipt, rerun mandatory checks and consumer/L4 closure, then admit prepared description/delivery values when their governed writers are LIVE; continue source resolution for 114041K.
 
 Finished: 22 Dec 2026, 07:38:00 AEDT
+
+
+STARTED 22 Dec 2026, 07:45:18 AEDT · restart · Flinders University: verify COORD's 28-course archive receipt and lifecycle/consumer closure; then continue the next executable Flinders field without replay
