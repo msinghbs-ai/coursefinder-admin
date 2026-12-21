@@ -417,3 +417,5 @@ STARTED 22 Dec 2026, 01:36:05 AEDT · hourly restart · RMIT University (RMIT)
 
 NEXT · Keep RMIT. Re-read § Live first. When the governed correction ownership fix is posted LIVE, run only `security.intake_row_correct_v1` for `ea89484b`, verify held re-admit, receipt, quote and both consumers, then continue links → fees → intakes. Preserve 119035A and all FC-37 rows.
 
+
+STARTED 22 Dec 2026, 02:38:46 AEDT · hourly restart · RMIT University (RMIT)
