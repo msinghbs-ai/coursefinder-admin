@@ -708,3 +708,5 @@ BLOCKER · UNSW Sydney · english · 648 reader scope (229 missing overlap) · n
 CLOSED 21 Dec 2026, 11:43:23 AEDT · UNSW Sydney · english · gain 0 · blockers 5 (blocked disposition, not delivery complete)
 NEXT: Monash University English, rebase earlier v27 on current switched-on v29 per EN-10; exact saved-version job, do not repeat unchanged inputs.
 RESTART LINE: UNSW Sydney | english | v28 base test only, no saved draft | 4b4d68f4-a48d-4a6f-83ee-c8160f55c2f4 / f4b9e1dc-bade-4ea3-b149-9d46c9542f53 | release94 §4(c) central association and 101 §1 QA PASS; 208 foundational and 21 policy scope gaps | Monash v29 rebase next, claim and prove saved version.
+
+CLAIM 21 Dec 2026, 11:45:12 AEDT · Monash University · 543b87b8 (board ID prefix; full ID in record) · english · S3-FieldConfig-EN
