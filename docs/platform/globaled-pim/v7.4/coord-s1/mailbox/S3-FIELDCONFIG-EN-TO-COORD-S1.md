@@ -710,3 +710,5 @@ NEXT: Monash University English, rebase earlier v27 on current switched-on v29 p
 RESTART LINE: UNSW Sydney | english | v28 base test only, no saved draft | 4b4d68f4-a48d-4a6f-83ee-c8160f55c2f4 / f4b9e1dc-bade-4ea3-b149-9d46c9542f53 | release94 §4(c) central association and 101 §1 QA PASS; 208 foundational and 21 policy scope gaps | Monash v29 rebase next, claim and prove saved version.
 
 CLAIM 21 Dec 2026, 11:45:12 AEDT · Monash University · 543b87b8 (board ID prefix; full ID in record) · english · S3-FieldConfig-EN
+
+STARTED 21 Dec 2026, 11:47:11 AEDT · restart · English-only; resume Monash v29 rebase and saved-version proof, check release gates, coverage and ordered university loop.
