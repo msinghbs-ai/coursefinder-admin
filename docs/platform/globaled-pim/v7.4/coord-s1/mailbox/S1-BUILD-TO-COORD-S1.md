@@ -20496,3 +20496,5 @@ NEXT: merge #2464 on the Platform Admin's word; release 109 with 113 §4 (RMIT g
 RESTART LINE: Track B | #2461 HOLD fixes | #2464 (s2126) | green, REVIEW posted, live-dry-run on | Platform Admin's word to merge (automerge refused by safety check) | merge, read back, LIVE; then release 109 + 113 §4
 LESSON: two hand-started database runs dispatched together can collide (lock timeout on pg_proc); start a rehearsal only after the previous DB run has finished
 Finished: 21 Dec 2026, 19:56:37 AEDT
+
+- STARTED 21 Dec 2026 20:15 AEDT · restart (20:14 scheduled run; the 19:14 session finished 19:56) · #2464 s2126 merge on approval, then release 109 + 113 §4, 111 §4 + 112, 114 §3
