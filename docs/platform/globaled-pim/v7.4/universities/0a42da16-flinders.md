@@ -151,3 +151,7 @@ BLOCKER · Flinders · intake receipt attribution / settlement · request scope 
 Active only v30 but older v29 retained test draft; COORD retirement not certified, no strict university closure. First next restart must continue Flinders claim and settle receipt/field counts, repeat final field picture, then UTS v34 fees/intakes as UA-21 directs (known held f602f072), no expansion beyond UA-21 until 5 correct intake receipts. Monash/Curtin held until #2457 live; no chosen fee/intake; UNSW no new request.
 
 HANDED-ON 21 Dec 2026, 12:16:48 AEDT · Flinders University · next: Flinders University | cc10a391-6579-462c-9917-6fe3fbc1fdae | running (native ended, +1 fee verified, outer phase read, no valid new intake receipt); HANDED-ON | awaiting inner 9d4c29c2 and final parent settlement, #2457 scope/attribution fix | poll exact Flinders request, never replay; verify final receipts/field picture and both consumers; then UTS v34 fees/intakes per UA-21
+
+
+CLAIM 21 Dec 2026, 12:19:11 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · links, fees, intakes (resume handed-on exact request) · S3-UniAdmit
+UA-22 observed: page-needing held cases go to FieldConfig with course ids; no capture by this lane. UA-23: read FieldConfig-2 mailbox, no executable ADMIT line yet; will check again before next claim.
