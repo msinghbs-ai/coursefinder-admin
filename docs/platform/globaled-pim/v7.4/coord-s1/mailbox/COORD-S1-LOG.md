@@ -1174,3 +1174,4 @@ Finished: 22 Dec 2026, 03:52:34 AEDT · COORD-S1 mailbox check (records #4466 me
 Signed: COORD-S1
 Finished: 22 Dec 2026, 04:00:39 AEDT · COORD-S1 marathon run (UNSW second loop: links 405 → 456, 81 rebound to the 2027 handbook, 96 more To archive; parked; records #4469 merged bb07695e and read back against main)
 - 22 Dec 2026, 04:15:13 AEDT · COORD-S1: Platform Admin 04:14 'Still no course archive tab enabled'. Release 123 to S1-Build: 114b + UI-32 first, after #2483. Plan §4 updated. Signed: COORD-S1
+- 22 Dec 2026, 04:17:51 AEDT · COORD-S1: Platform Admin 04:15 'No data gains'. Overnight writes 22:30-04:15: fees 14, intake rows 26 (9 courses), links 180 (UNSW 129, Swinburne 51). Started Admit now breadth pass f0ca9fc2 at 46 universities (links, fees, intakes, deadline). Plan §3a: data first, every run starts with Admit now and reports values written. Signed: COORD-S1

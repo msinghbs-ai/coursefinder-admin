@@ -28,6 +28,12 @@ No other chat takes work in these two days (Platform Admin 22:26: "overnight wor
 
 A university is **CLOSED** when every course it advertises today has link, 2027 fee and 2027 start date, or a recorded outcome, and the not-advertised courses are listed to archive (MANDATE-ONDEMAND §0). A university blocked only by an S1-Build release is **PARKED** with the release number; COORD-S1 moves to the next one and comes back the hour the release is LIVE.
 
+## 3a. Data first (Platform Admin 22 Dec 04:15: "No data gains")
+Overnight 21 Dec 22:30 to 22 Dec 04:15 wrote only 14 fees and 26 intake rows (9 courses) and 180 links: the runs went into relinking and gate fixes. From 22 Dec 2026, 04:17:51 AEDT:
+1. **Every work run starts with Admit now, not a deep dive.** First read the breadth request `f0ca9fc2` (Admit now for links, fees, intakes and deadline at all 46 universities with a switched-on fees or intakes reader, started 04:20) and record the filled counts per university in §8. When it settles, start the next breadth pass at once with the same call (`ondemand_api_v1('ondemand-v1-uniadmit','admit_now', universities = every university with a switched-on fees or intakes module and no running unit)`).
+2. **Then the work run fixes the biggest held reason across all universities** (the run's held counts), by configuration, and runs Admit now again for those universities. A university is not worked for more than one run in a row unless the last run gained values.
+3. **Every run reports values written** (fees, intake rows, links, deadlines) since the last run, from `pipeline.admit_now_units` counts and `pipeline.mdg_cycle_writes`. A run that writes nothing says why in one line and changes approach in the next run.
+
 ## 4. S1-Build queue (in this order; P0 items from COORD-S1 releases jump in at the top)
 
 **22 Dec 04:14 (Platform Admin): release 123 puts 114b + UI-32 (course archive and its screens) first, ahead of items 2 to 6 below.**
