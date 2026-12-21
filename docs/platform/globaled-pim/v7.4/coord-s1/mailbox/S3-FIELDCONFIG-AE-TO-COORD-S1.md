@@ -745,3 +745,6 @@ NEXT: Resume RMIT: read and append exact keyed sheet note and verify; close with
 RESTART LINE: RMIT University | academic_entry IN/NP/global | v22 fees/v20 intakes live, v21 retired, entry off; no AE draft | signed stored page_text ca8e64a6-06c5-497a-9901-6f079791720d (4/4, 17 missing course keys); central 85fe49bf | Sheets HTTP 404; 99 §2/101 §3; exact companion/plan/qualification scope | first recover sheet read and append keyed note, close with blockers, next board row Adelaide; no unchanged replay
 LESSON: Match latest bound evidence per missing course and exact any-row predicate, not page counts. Use international VCE-equivalent bands (65/70/80) rather than domestic ATAR; distinct India boards, conditional Nepal tertiary, global IB; honours needs prior-degree GPA + plan scope. Signed source text is not typed proof or an admission.
 Finished: 21 Dec 2026, 11:51:06 AEDT
+
+
+STARTED 21 Dec 2026, 11:52:06 AEDT · restart · RMIT keyed Sheet reconciliation and close; then Adelaide academic entry India, Nepal and global separate per AE-10
