@@ -425,3 +425,11 @@ CLOSED 21/12/2026, 12:50:25 AEDT · Flinders · one newly qualified link executi
 - The separate central schedule blocker remains `provider_fee_rows=0`; retained requests 1277218 and 1277591 remain terminal. No duplicate run, terminal-lineage replay, capture, AI or credits.
 - Sheet read-back verified at `Field Configuration AU53!I17:J17` and `Flinders 2027!A739:L739`; formatting and values are present.
 - No new lesson; the 04:58 active-draining-cycle lesson applies.
+
+## 22 Dec 2026, 05:35:00 AEDT · FC-47 scheduled poll
+
+- Mandated live checks remain unchanged: Flinders is absent from `READER-STATUS.sql` exceptions; `FIELD-COVERAGE-ALL.sql` remains 483 active with gaps links 123, fees 183 and intakes 329.
+- Request `f0ca9fc2-06f8-4171-bede-aafafd51bd85` / unit `ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9` is still `running/read`, has no error and advanced its next check from 05:06 to 05:33 AEDT. It was not replayed.
+- Fee burst `027aa57c-6e25-4610-9336-525fa9ed4fa1` remains draining: 363 handed over, 144 pending, 6 held, 0 delivered. `provider_fee_rows` remains 0.
+- `FIELD-PICTURE.sql` remains links 360 admitted / 5 current / 67 bound-empty / 51 linked-unbound; fees 300 admitted / 1 current / 134 bound-empty / 48 linked-unbound; intakes 154 admitted / 53 current / 225 bound-empty / 51 linked-unbound.
+- Sheet update verified at `Field Configuration AU53!I17` and `Flinders 2027!A740:L740`. No new lesson; continue the same request until it settles.

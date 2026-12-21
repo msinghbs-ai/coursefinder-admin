@@ -3478,3 +3478,17 @@ Finished: 22 Dec 2026, 05:05:07 AEDT
 
 
 STARTED 22 Dec 2026, 05:28:10 AEDT · restart · Flinders University: poll the existing Admit now unit and fee burst to settlement; rerun reader and coverage checks; no replay
+
+## FC-47 · Flinders University · governed Admit now poll · 22 Dec 2026, 05:35:00 AEDT
+
+- Fresh mandated checks: Flinders remains absent from `READER-STATUS.sql` exceptions, so fee and intake pointers remain current on v30. `FIELD-COVERAGE-ALL.sql` is unchanged at 483 active courses; gaps links 123, fees 183, intakes 329, deadlines 482, English 30, academic entry 292, descriptions 263, delivery 85 and campus 1.
+- Existing request `f0ca9fc2-06f8-4171-bede-aafafd51bd85` / unit `ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9` remains `running/read`, no error, and its controller continues advancing `next_check_at` from 05:06 to 05:33 AEDT. No new request or replay.
+- Fee burst `027aa57c-6e25-4610-9336-525fa9ed4fa1` remains `draining`: cohort 513 = 363 handed over, 144 pending, 6 held, 0 delivered. Central `provider_fee_rows` remains 0.
+- Fresh `FIELD-PICTURE.sql` is unchanged: links 360 admitted / 5 current extracted / 67 bound-empty / 51 linked-unbound; fees 300 admitted / 1 current extracted / 134 bound-empty / 48 linked-unbound; intakes 154 admitted / 53 current extracted / 225 bound-empty / 51 linked-unbound.
+- Google Sheet updated and read back: `Field Configuration AU53!I17` plus `Flinders 2027!A740:L740`. No new lesson; the 04:58 lesson already covers this advancing-controller/draining-burst condition. Zero captures or credits.
+
+RESULT: Active governed request remains healthy but unsettled; no new canonical admission or gap movement in this poll.
+NEXT: Poll request f0ca9fc2-06f8-4171-bede-aafafd51bd85 only; after settlement rerun mandatory coverage and field picture, then verify any receipts and consumer rows.
+RESTART LINE: 22 Dec 2026, 05:35:00 AEDT · Flinders University remains the S3-FieldConfig claim. Existing Admit now request f0ca9fc2-06f8-4171-bede-aafafd51bd85 / unit ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9 is still RUNNING/read with no error; next_check_at advanced from 05:06 to 05:33; fee burst 027aa57c-6e25-4610-9336-525fa9ed4fa1 remains draining with 363 handed over, 144 pending, 6 held and 0 delivered; FIELD-COVERAGE and FIELD-PICTURE are unchanged (links 360 admitted, fees 300 admitted, intakes 154 admitted); poll the same request only, no replay.
+LESSON: none — existing 04:58 lesson applies.
+Finished: 22 Dec 2026, 05:35:00 AEDT
