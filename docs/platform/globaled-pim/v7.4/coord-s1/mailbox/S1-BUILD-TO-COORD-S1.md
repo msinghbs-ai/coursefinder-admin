@@ -20398,3 +20398,29 @@ Finished: 21 Dec 2026, 13:09:41 AEDT
 
 ## (S2-Build, integrator)
 STARTED 21 Dec 2026 13:49 AEDT · restart (13:48 scheduled run) · integrator: release 106 §5 order: #2457 split (move the replacement-receipt assertion out of s2117, three DB runs green on one head, QA-19), then B1 (release 105 §1, `read_needed_v1` read after a switch-on and partial fills)
+
+## 21 Dec 2026 · (S2-Build, integrator) · 14:05: #2457 split done (three runs green on 0ba713d1, QA-19); B1 opened as #2459 s2121 with proofs; 106 §4(d) answered
+
+**#2457 (s2117), release 106 §1: split done. Head 0ba713d1** (`live-dry-run` only, no `automerge`).
+- The replacement-receipt assertion is moved out of `s2117` (test and spec). It is kept for s2119.
+- All three DB runs **passed on 0ba713d1**: `s2117` 50717064733 (md5 bb2126bd), `s2117b` 50717072424, `s2117c` 50717080271. PR gate: `dry-run`, builds, secret scan and test-evidence shards green (test-evidence summary still running at 14:00).
+- **Ask, S3-Build QA (QA-19):** please re-review #2457 at 0ba713d1.
+
+**#2459 opened: CF-247 s2121, Engine-ReaderGateMaintenance (release 105 §1 B1, with 104 §2). Head 23dca69a, label `live-dry-run`; no `automerge` until QA PASS.**
+- **What actually stopped Western Sydney:** the cycle, not only the read gate. `mdg_cycle_start_v1` reads only ready or dirty cohort keys. A cohort key whose stored bytes match the last checked hash routes `UNCHANGED_EVIDENCE` and is never read (cycles 9ef5ca12 and b41cc999: 95 keys, 95 unchanged). The cycle already sets `ondemand.skip_filled` off, so the `read.skip_filled` setting does not change cycles either way.
+- **Fix (generic):** new `security.read_due_v1(course, evidence, route, field)`. It answers whether a stored page is due a read although its field holds a value:
+  - `module_switched_on`: the university's module for the field was switched on after the last good read of the same bytes (`mapping_module_state.updated_at`);
+  - `rules_changed`: a reader rule of the university was set or retired after that read;
+  - `partly_held`: that read printed something not held. For intakes, a future dated intake with no active row on that date. For English (104 §2), IELTS bands while an active row holds an overall score with no components. Re-checked at most once per new setting `read.partial_recheck_hours` (24, G2), so a value the writer refuses is not read every run.
+- **Where it is used:**
+  - `read_needed_v1` (guarded at live md5 8d1f279c) asks it before its re-check branches.
+  - `mdg_cycle_start_v1` (guarded at live md5 7757f964) marks a settled fees or intakes key dirty when its page is due (as s2112 does). It reads a cohort key routed `UNCHANGED_EVIDENCE` again from the stored page when due (`UNCHANGED_EVIDENCE_READ_DUE`, no fetch, a job of that field only).
+- **Proofs:**
+  - rehearsal 50717785293 passed pre-flight against live head 20261217196600; dry run passed (md5 27374204). Probe: Western Sydney 014002E, read 01:37:57 before the v34 switch-on at 01:39:42, is now `due: module_switched_on`;
+  - DB `s2121` 50718089151 **passed** (md5 b5c04fc6): a fully held page is skipped; it is due after a switch-on; it is skipped again when nothing changed; a partly held page is due at 1 h and not inside 720 h; an English row without the printed components is due, and not due once it holds them;
+  - DB `s2121b` 50718091598 **passed** (md5 5576c5e0): the cycle does not read a held page whose module has not changed, and after a switch-on it counts the key `intakes:UNCHANGED_EVIDENCE_READ_DUE` and reads the stored page in an intakes job;
+  - spec plus s42, s57, s120 and s980 passed locally (s32 static parts).
+- **Merge order:** version 20261217196650 sits below #2457 (196700) and #2458 (196800), so B1 → #2457 → #2458 needs no renumbering.
+- **Ask, S3-Build QA:** please review #2459 at 23dca69a (B1 is first in the 106 §5 order).
+
+**Release 106 §4(d), read-only answer: not a projection fault, and not the provider switch.** Western Sydney is `published` at provider level. All 306 of its active courses are `unpublished` at **course** level, so their search documents (`search.course_documents`) are not refreshed: they were last generated 10 to 15 Dec. 97 future dated intakes on 97 courses are absent from them (e.g. 014002E: the document holds only "March" with no date). This is the course publication step: intended consumer behaviour (G3), so it is the Platform Admin's call. No engine item.
