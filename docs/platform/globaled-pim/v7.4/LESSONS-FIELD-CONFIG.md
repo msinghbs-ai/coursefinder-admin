@@ -553,3 +553,6 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - 21 Dec 2026, 14:45:48 AEDT · Western Sydney · Check the whole dated cohort, including courses outside the 24-hour holds. The second pass gained 13 dates on 12 more courses. Check stale capture leases before spending, check the signed audience after each click sequence, and exclude conflicting CRICOS from no-source reporting.
 
 - 21 Dec 2026, 14:54:06 AEDT · Western Sydney · Search historical signed text by exact URL and unique course code before another capture. Of 52 selected international copies, all proved the missing dates under v34 even though the binding preview said already_proven on domestic copies. Require evidence-ID parity before admission.
+
+
+- 21 Dec 2026 · UTS academic entry AE-78: signed page_text job 67939024-0993-448a-b766-10e6f67313d1 read 22 prior unread own-address copies, all Course not found/no CRICOS. A generic title is not identity: 20 PhD, 3 info-pack forms, 5 wrong-registration title matches. Native refind previews 114 no_proven_page / 2 conflict; only guarded conflict calls queued 012083D/018126E, never bound central multi-course PDFs. Preserve Indian, Nepalese and global scope and never turn missing own-page evidence into university-wide no source.
