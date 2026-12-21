@@ -1180,3 +1180,4 @@ RESTART LINE: Murdoch University (board row 24) | academic_entry India/Nepal/glo
 LESSON: Country dropdown can select distinct India/Nepal tables without URL changing; prove each hash, academic versus English column and exact course scope, and keep proposed separate from active.
 Finished: 21 Dec 2026, 23:48:46 AEDT
 - STARTED 21 Dec 2026, 23:50:32 AEDT · restart · academic entry: read fresh mandates, board, last hand-over and coordinator; resume Murdoch selected-country proof, India/Nepal/global separately.
+CLAIM 21 Dec 2026, 23:53:56 AEDT · Murdoch University · fbe38fea-5f2c-4946-9097-1de27ea0940f · academic entry only · S3-FieldConfig-AE · reclaims AE-85 HANDED-ON row 24; continue exact selected India/Nepal copies and separate global evidence; no B6 replay or non-AE write.
