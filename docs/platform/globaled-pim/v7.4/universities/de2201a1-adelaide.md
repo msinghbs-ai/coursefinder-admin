@@ -7,6 +7,7 @@ Active fees cur·v21 · intakes old·v19 · 2 draft or qualified versions outsid
 | Lane | Chat | Claimed | State | Closed |
 |---|---|---|---|---|
 | FieldConfig | S3-FieldConfig | Before FC-20 | handed-on | — |
+| AE | S3-FieldConfig-AE | 21 Dec 2026 11:58:07 AEDT | closed with blockers (AE-9 preserved v22; route unavailable) | 21 Dec 2026 11:59:24 AEDT |
 
 ## Picture at claim and at close
 FIELD-PICTURE.sql · 21 Dec 2026, 10:33:30 AEDT · Transfer snapshot, original claim predates the board. Class 2 requires identity and role checks.
@@ -39,6 +40,22 @@ Keep v20 as case owner until COORD confirms replacement. Never annualise half-ye
 - Transferred under FC-20 21 Dec 2026, 10:33:30 AEDT. [Evidence and earlier hand-over log](../coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md). No new activation by this lane.
 - BLOCKER · Adelaide University · fees · half-year cases, count pending · config-cannot-express · FC-18 Adelaide · COORD · approved printed period support
 - Next step · Reconcile UA-14 whole-university fee receipts. Rebuild intakes v19 on current pages in a single draft preserving v21 fees and prove both modules. Reconcile remaining board gaps and the four supporting fields before closure.
+
+## AE section — AE-71 (21 Dec 2026 11:59:24 AEDT)
+
+- Live picture: 499 active courses; 227 retain at least one academic-entry row; 272 have none. FIELD-COVERAGE-ALL total remains 53 universities / 11,384 courses / 5,718 academic-entry gaps. Gain 0.
+- Reader state: academic entry is off. Preserve AE draft v22 and digest 25c0b826 under COORD AE-9; it is not qualified, switched on or admissible. Fees v21 and intakes v19 are untouched. Do not rebase or replay until 99 §2/101 §3 is live; then rebase v22 intent on the university's switched-on cumulative version.
+- Registered central source: country PDF `4d15ff28-5bb9-4205-a6b7-60239ac7f91f`. Existing current-build source-only typed job `7f6e6035-fb00-4acc-b8e6-22405aaef51f` returned 15 country + 2 global rows from 41 expected. That job is source evidence only, not a saved-version comparison or signed `entry_tables_v1` proof.
+- India: Class 12 70% and 80% were emitted under the same qualification label because the PDF Qualifications column was lost. Hold both; never merge or infer their scales.
+- Nepal: absent from the typed result. Keep Nepal empty; do not copy an India or global minimum. Recheck the registered PDF row and exact qualification only through the governed saved-version route.
+- Global: two rows were emitted without exact course title/applicability. Hold them until course prerequisites and overrides are bound; provider minima never override course-level requirements.
+- Sheet: `Adelaide entry 2027!A1278:C1278` appended and all three values plus WRAP/MIDDLE/native note format read back. No browser visual render was performed.
+- Blockers:
+  - BLOCKER · Adelaide University · academic_entry · 499 reader / 272 data gaps · no-route · v22 / 4d15ff28 / 7f6e6035 · COORD/S2-Build (99 §2/101 §3) · governed saved-version typed comparison and entry writer live
+  - BLOCKER · Adelaide University · academic_entry India · 272 potential gap cohort (exact applicability unresolved) · config-cannot-express · 7f6e6035 rows 70/80 · COORD/S2-Build · qualification-column-preserving typed mapping proved in saved-version job
+  - BLOCKER · Adelaide University · academic_entry Nepal · 272 potential gap cohort (no typed Nepal row) · source · 4d15ff28 / 7f6e6035 · S3-FieldConfig-AE/UniScout · current registered Nepal qualification row signed and exactly scoped
+  - BLOCKER · Adelaide University · academic_entry global · 2 typed rows, course count unresolved · source · 7f6e6035 · S3-FieldConfig-AE/UniScout · exact course/applicability and prerequisites bound
+- Closure: zero admission gain and no switch-on. Closed with the four blocker reasons above under AE-9/AE-10; reopen when the route or exact source/applicability changes. Do not rerun the source-only comparison unchanged.
 
 ## Switch-on log (COORD)
 | Time | Version | Modules | Qualification | Retired |
