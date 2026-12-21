@@ -124,3 +124,126 @@ Website v3 + Zoho v3: 9 exact course pairs; fees/intakes match canonical 9/9 (fi
 BLOCKER · Monash · intake/fees · entire run (235 intake gaps/209 fee gaps) · engine/source/config · #2457 + 32d668f0 · S2-Build/COORD and FieldConfig · live scope fix then fees only; intakes wait QA page-basis control as UA-21. Fee gaps 1 older read, 160 bound-empty, 48 unbound; intake 5 invalid current, 26 older, 155 bound-empty, 49 unbound. 
 BLOCKER · Monash · links · 149 · Layer4/source/binding · 8 current class2 (2 held, 4 wrong identity, 2 unproved), 93 bound-empty, 48 no binding; plus 3 canonical/consumer discrepant sample codes above · FieldConfig/Layer4/S2-Build (projection, analogous 102 §3(d)) · exact current own identity/role, correct gate before exposure.
 UA-21 explicitly directs transfer of claim to Flinders; Monash execution pass handed off with blockers, not full university closure. v29 alone active; v27/v28 retained and v30 EN draft belongs to EN. Historical receipts across existing cohorts not individually re-certified. No Monash request until #2457 live; then fees only, intakes after QA page-basis PASS. Next Flinders v30 combined whole-university (UA-21).
+
+
+### EN restart · 21/12/2026, 11:59:07 AEDT · strict scope precheck
+21/12/2026, 11:58:26 AEDT · EN: live strict scope 8/8; v30 draft digest = saved-job manifest 6043b983; 0 case rows; v29 current fees/intakes, English off. 523/537 present, 14 gaps; awaiting 101 §1 QA PASS or COORD blocked closure (RMIT next). No replay/admission.
+Read-only check: the live stable helper `security.case_evidence_in_scope_v1(provider,'english',evidence)` returned TRUE for all eight exact case IDs below. v30 non-English keys still equal v29; v27 and v28 remain drafts; v29 active fees/intakes; v30 draft, SHA256 8748d6c2988aa6bf5a2d99258e19f50fc04d2267ddfaf12e33312ed8de5c963a equals saved job manifest, job done on c769bd8e2940. Case count 0. Board live: 52 English off, one older (CSU v7), none current. READER-STATUS and FIELD-COVERAGE-ALL completed; AU53 10,288/11,384 (1,096 missing), Monash 523/537 (14 reasons already recorded). No new reader job, capture, AI, canonical write, or consumer gain. Sheet Monash 2027 J16 / AU53 H7 appended and verified by API with WRAP; native screen not visually checked.
+
+**Ready case-set payload — NOT submitted.** On COORD confirmation of release 101 §1 QA PASS, recheck scope/hash and apply the established `security.mapping_qualify_case_set_v1` for each row (provider 543b87b8-f0dd-4bc7-80d6-76252cfaabec, version 30, module english; negatives use SQL NULL for expected), read back digest; COORD qualifies independently against job 6043b983-1ca2-4ed3-a376-3f0ab4929316. No new read. Wrong-code 116957E stays excluded.
+```json
+[
+  {
+    "code": "0100207",
+    "evidence": "d875d4e8-312b-4fb1-a8b1-835d476f4c08",
+    "expected": {
+      "overall": 6.5,
+      "minimum_band": 6,
+      "components": {
+        "listening": 6,
+        "reading": 6,
+        "writing": 6,
+        "speaking": 6
+      }
+    },
+    "must_be_empty": false,
+    "reason": "Exact signed Monash course IELTS group matches v30 manifest"
+  },
+  {
+    "code": "0100563",
+    "evidence": "fa1e5b70-f55e-43c0-9f7a-07d0c1e4b65a",
+    "expected": {
+      "overall": 6.5,
+      "minimum_band": 6,
+      "components": {
+        "listening": 6,
+        "reading": 6,
+        "writing": 6,
+        "speaking": 6
+      }
+    },
+    "must_be_empty": false,
+    "reason": "Exact signed Monash course IELTS group matches v30 manifest"
+  },
+  {
+    "code": "0101140",
+    "evidence": "e1a24e51-b53f-4805-8702-44c35153c906",
+    "expected": {
+      "overall": 7,
+      "minimum_band": 6.5,
+      "components": {
+        "listening": 6.5,
+        "reading": 6.5,
+        "writing": 6.5,
+        "speaking": 6.5
+      }
+    },
+    "must_be_empty": false,
+    "reason": "Exact signed Monash course IELTS group matches v30 manifest"
+  },
+  {
+    "code": "0101541",
+    "evidence": "c315ca56-4acc-4cca-bea1-6854ad682ffe",
+    "expected": {
+      "overall": 7,
+      "minimum_band": 6.5,
+      "components": {
+        "listening": 6.5,
+        "reading": 6.5,
+        "writing": 6.5,
+        "speaking": 6.5
+      }
+    },
+    "must_be_empty": false,
+    "reason": "Exact signed Monash course IELTS group matches v30 manifest"
+  },
+  {
+    "code": "041538D",
+    "evidence": "93f3912c-4e0f-4adb-9d30-ad823f7181ba",
+    "expected": {
+      "overall": 7,
+      "minimum_band": 6.5,
+      "components": {
+        "listening": 6.5,
+        "reading": 6.5,
+        "writing": 6.5,
+        "speaking": 6.5
+      }
+    },
+    "must_be_empty": false,
+    "reason": "Exact signed Monash course IELTS group matches v30 manifest"
+  },
+  {
+    "code": "0100208",
+    "evidence": "71303511-a86c-418b-9096-1e43901b58c6",
+    "expected": {
+      "overall": 6.5,
+      "minimum_band": 6,
+      "components": {
+        "listening": 6,
+        "reading": 6,
+        "writing": 6,
+        "speaking": 6
+      }
+    },
+    "must_be_empty": false,
+    "reason": "Exact signed Monash course IELTS group matches v30 manifest"
+  },
+  {
+    "code": "083826D",
+    "evidence": "86d66b3f-bd9d-4160-8b2d-583e532be74e",
+    "expected": null,
+    "must_be_empty": true,
+    "reason": "In-scope own course evidence prints no applicable IELTS requirement"
+  },
+  {
+    "code": "041043E",
+    "evidence": "1df60043-5acb-4d01-8513-44c11ab193fe",
+    "expected": null,
+    "must_be_empty": true,
+    "reason": "In-scope own course evidence prints no applicable IELTS requirement"
+  }
+]
+```
+
+COORD decision required: release QA gate or explicitly close Monash with blockers under EN-9 precedent so EN can take RMIT without breaching the one-university mandate. No qualification or open draft status altered.
