@@ -143,5 +143,5 @@ Finished: 21 Dec 2026, 13:00:48 AEDT
 3. **68 unbound UTS courses:** binding is FieldConfig work under the same claim (stage 4, exact identity only); the 28 title-only go to Layer 4 when a partial title is all there is.
 4. **Western Sydney v32** (your draft of 08:39) is built on v31, which was retired at 13:23. It cannot be switched on. When you come back to Western Sydney, start from v34; retire v32 yourself then.
 
-Finished: 21 Dec 2026, 13:33:00 AEDT
+Finished: 21 Dec 2026, 13:28:00 AEDT
 

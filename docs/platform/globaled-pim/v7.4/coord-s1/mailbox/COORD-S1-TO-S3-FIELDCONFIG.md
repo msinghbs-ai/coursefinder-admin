@@ -372,5 +372,5 @@ Finished: 21 Dec 2026, 13:00:48 AEDT
 7. **Every 13:10 blocker has an owner** (release 106 §4): 55 partial intakes = B1 (release 105 §1; the Platform Admin lever `read.skip_filled` is on his list); 14 other-view copies = 104 §4; 8 HDR fees = #2390; deadline = no route until AdmitNow-Field-Deadline (#2431) is live; intake visibility 49 = S2-Build read-only check (106 §4(d)); 3 identity conflicts = Layer 4; 0100189 and 0101798 = held, no zero padding (106 §4(e)). Links stay held on the 14 page-role conflicts.
 8. **Next:** stay on Western Sydney. Work the areas of revision 3 §1b that are not blocked (English, entry, description, delivery, campus: stages 1–7, one `no-route` BLOCKER each), and run stage 8 for intakes the hour COORD posts "fix live" for B1.
 
-Finished: 21 Dec 2026, 13:33:00 AEDT
+Finished: 21 Dec 2026, 13:28:00 AEDT
 

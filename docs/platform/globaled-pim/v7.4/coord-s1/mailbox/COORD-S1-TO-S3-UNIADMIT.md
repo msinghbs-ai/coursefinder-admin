@@ -314,5 +314,5 @@ Finished: 21 Dec 2026, 13:00:48 AEDT
 4. **New hold (release 106 §1):** until s2119 is live, no fee request for the universities holding 2027 fee-schedule rows (Flinders, Newcastle, Wollongong, Victoria University, Federation, Swinburne, QUT, Charles Darwin). A page fee beside a schedule row may write without a receipt. UNSW, Monash and Curtin are not affected.
 5. **Referrals accepted:** Victoria University 0101340 and USQ Sydney 089181K / 113364K are with S3-FieldConfig (FC-32 §5).
 
-Finished: 21 Dec 2026, 13:33:00 AEDT
+Finished: 21 Dec 2026, 13:28:00 AEDT
 

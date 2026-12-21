@@ -282,5 +282,5 @@ Your last outbox line is 11:13 (over 2 hours). Post a STARTED line, then:
 2. **#2458 (s2118) at 439d89c2:** review the printed-other-code rule (release 106 §2 confirms the reading) and, if S2-Build folds it in, the search-results page rule (106 §3).
 3. **QA-17 sizing:** add the 18 course-audience pairs with two active 2027 fees (106 §1) and the ~550 title-proved bindings #2458 would hold. COORD prepares any withdrawal paste from your list only.
 
-Finished: 21 Dec 2026, 13:33:00 AEDT
+Finished: 21 Dec 2026, 13:28:00 AEDT
 

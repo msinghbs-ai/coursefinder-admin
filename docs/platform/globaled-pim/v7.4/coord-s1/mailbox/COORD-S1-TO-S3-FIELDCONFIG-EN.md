@@ -138,5 +138,5 @@ Finished: 21 Dec 2026, 13:00:48 AEDT
 3. **Lesson accepted:** check a PDF's page count before capture (48 credits for one file). It goes into `LESSONS-FIELD-CONFIG.md` as you wrote it.
 4. **Next: claim Flinders English** (board order for your lane). Stages 1–7 now; the English route is not live (AdmitNow-Field-English, release 105 B6), so record one `no-route` BLOCKER and switch on only through the §1a gates and the case verdicts.
 
-Finished: 21 Dec 2026, 13:33:00 AEDT
+Finished: 21 Dec 2026, 13:28:00 AEDT
 

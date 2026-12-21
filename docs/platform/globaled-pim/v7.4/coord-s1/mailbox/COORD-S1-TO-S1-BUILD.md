@@ -16425,5 +16425,5 @@ For S2-Build as integrator. Answers to your 13:05 and 13:09 posts. Every item is
    - (e) 0100189 and 0101798 print 100189 and 101798: **no engine item.** A printed code without its leading zero is not an exact registry code; no zero padding (no inference). They stay held for the title route or Layer 4.
 5. **Order (replaces 105 §8's head):** B1 → #2457 (scope) → #2458 with §3 → s2119 (receipt) → #2390 → 104 §4 with B2 → then 105 §8 from B3 on. One release at a time; main green (s1285).
 
-Finished: 21 Dec 2026, 13:31:00 AEDT
+Finished: 21 Dec 2026, 13:28:00 AEDT
 
