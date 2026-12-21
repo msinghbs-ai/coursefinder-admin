@@ -447,3 +447,14 @@ Next: poll unit `ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9` to settlement, rerun `REA
 - No capture, AI or credits.
 - Remaining: COORD's exact 28-course archive action is still unapplied; `114041K` remains locked/held; the 137 description and 37 delivery proofs remain prepared but their governed writers are not LIVE.
 - Sheet read-back verified at `Flinders 2027!A747:L747` and `Field Configuration AU53!I17:J17`; entry tab unchanged.
+
+### 22 Dec 2026, 09:57 AEDT · FC-47 — current-year handbook link preference draft
+
+- Mandatory coverage before and after: 483 active; links gap 123; fees 182; intakes 329; deadline 482; description 263; delivery 85; campus 1. Archive counts remain 483 active / 0 archived.
+- Link-only Admit now request `df8664fb-6008-4508-81aa-5bc53d0374bd` settled DONE with 3 chunks and no failed chunks: filled 0, replaced 0, unchanged 316, receipts 0.
+- Exact holds: `IDENTITY_NOT_CRICOS_OR_EXACT_TITLE` 107; `NO_BOUND_PAGE` 49; `LAYER4_PENDING` 5; `URL_NOT_THE_READ_EVIDENCE` 3; `LINK_REPLACED_REJECTED_OR_HELD` 2; `NO_STORED_EVIDENCE` 1.
+- The three URL/read-evidence holds are 121179M, 121227H and 121359G. Each is bound to a current 2027 Flinders Handbook page, passes `course_page_check_v1` and is not selected because the effective `course_page_preference` contains only the main study-site pattern.
+- Tested draft for `all.course_page_preference`: preserve the existing first pattern `^https://www\\.flinders\\.edu\\.au/study/courses/[a-z0-9-]+/?$`; append `^https://handbook\.flinders\.edu\.au/courses/{year}/[A-Za-z0-9]+/?$`.
+- Stored-page test matrix: positives 121179M, 121227H, 121359G, 119716J and 121290A; old-year negative 119718G; printed-other conflict 121753H; unchanged sibling 119370H. The ordered rule preserves main-study priority, selects exactly one current-year handbook page where needed, and cannot select 2026.
+- Draft only. S3 did not set or approve the rule. COORD-S1 independently qualifies/activates it, then reruns links and verifies Website v3 and Zoho v3.
+- Sheet read-back verified at `Flinders 2027!A749:L749` and `Field Configuration AU53!I17:J17`; entry tab unchanged.
