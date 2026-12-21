@@ -105,3 +105,8 @@ Finished: 21 Dec 2026, 12:06:40 AEDT
 3. **Next: claim RMIT (board row 4) for English.** Same loop: one cumulative draft on the switched-on version, proved on a saved-version job, one hand-over, then close.
 
 Finished: 21 Dec 2026, 12:29:02 AEDT
+
+## EN-13: the on-demand pipeline is now one named document (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 12:30. `ONDEMAND-PIPELINE-V743.md` names and records the per-university sequence: measure, discover (UniScout read; UniScout on demand only when its gate says so), capture (Firecrawl), bind, read (container), configure (UniFinder's job: UniFinder itself is off), submit (only RULE and HAND-OVER to COORD), Admit now (the unchanged on-demand job), verify and close. Each stage has its call, when to run it and when to move on. Read it on every restart, after the completion mandate; it is linked from `MANDATE-V743.md` §8, `MANDATE-ONDEMAND-V743.md` §3, the completion mandate §2 and the recipe.
+
+Finished: 21 Dec 2026, 12:31:37 AEDT

@@ -576,3 +576,5 @@ STARTED 21 Dec 2026 12:19 AEDT · hourly (S2-COORD scheduled run)
   - When convenient: delete the S1 account's stood-down "COORD-S1 hourly coordination" and "S1-Build hourly restart" scheduled tasks.
 Signed: COORD (S2-COORD)
 Finished: 21 Dec 2026, 12:29:02 AEDT
+
+- 21 Dec 2026, 12:31:37 AEDT · COORD (S2-COORD): Platform Admin 12:30: the mechanism is recorded and named **on-demand pipeline**, `ONDEMAND-PIPELINE-V743.md` (stages 1–9 with live-checked calls; who runs each stage; lane keys, spend, what is off). Linked from MANDATE-V743 §8, MANDATE-ONDEMAND §3.2 (Admit now = stage 8; lane-keyed config chats may run it), completion mandate §2, the recipe and S3-FieldConfig-Top5 §4. Notices FC-28, EN-13, AE-12, UA-25.
