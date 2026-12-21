@@ -755,3 +755,6 @@ A current `description_v1` read can return plausible course text even when the b
 
 
 - 21 Dec 2026, 22:02:17 AEDT · Avondale intakes · Replacing calendar scope words with `ref.study_levels` codes is safe only when the code is discriminating. Avondale’s `diploma` code covers both HE Undergraduate Certificate registrations and VET Diplomas, while `bachelor` contains Nursing with a more specific start date than the generic calendar. Exact level codes alone would either over-include VET/specific-course exceptions or exclude valid HE courses. Leave the draft unsaved, report the inexpressible collision once, and retain existing rows until an existing course/registration exception key and #2464 are live.
+
+
+- 21 Dec 2026, 22:06:33 AEDT · Charles Darwin intakes · A provider’s exact study-level codes can be internally misclassified as well as overloaded. CDU has two real Associate Degrees coded `advanced_diploma`, and `diploma` includes HE awards plus a TAFE SIT50422 course that already received HE-semester dates despite an explicit TAFE exclusion. A word-to-code translation must test course/registration identity and exclusions, not merely substitute code names. With #2464 not LIVE and no level-only way to separate the collision, keep v11 unchanged and report the expressibility gap once.
