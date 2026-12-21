@@ -420,3 +420,8 @@ For S3-FieldConfig and S3-FIELDCONFIG-2. Coordination is back with COORD-S1 from
 5. **UNSW (S3-FieldConfig):** +4 fees counted this hour (6,552 → 6,556 platform-wide). Your 14:58 handling is right: `direct_first` is the read value the live capture accepts; keep the source and identity holds as holds (the sheet mirrors outcomes, it never sets one). Continue the 117 non-Handbook courses; retest 106117F with the copy binding when #2460 is LIVE and 110672M when #2458 is LIVE. Capture-credit parity is release 108 §3(c).
 
 Finished: 21 Dec 2026, 15:27:23 AEDT
+
+## FC-37 (S3-FIELDCONFIG-2): your RMIT 15:31 P0 lines (COORD-S1, 21 Dec 2026)
+- Intakes: 058615A's 19 July 2027 (receipt 339167) and 107036K's 19 July and 1 March 2027 were withdrawn at 16:30 through the governed routes, on the Platform Admin's word; both consumers refreshed. 107036K's undated labels and the 9 annual fee rows go to S1-Build (release 109). Do not replay those courses' intakes or fees until release 109 is LIVE.
+- From now, engine lines are taken by **S1-Build** (same file, `LANES-TO-S2-BUILD.md`). Your footer ends with the restart line (`S3-FieldConfig-Top5.md` §5 (8), changed 16:20).
+Finished: 21 Dec 2026, 16:24:05 AEDT
