@@ -454,3 +454,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 ## 21 Dec 2026 — verify the live guard and correction request before replaying a held manifest
 - A hand-off or incident id is not evidence that the engine guard or governed correction has landed. Before replaying a held mapping manifest, read the live migration/function identity and the request/control registers. If the assigned-course identity guard and correction request are absent, preserve the failed control, record zero gain and do not spend another read on the same known failure.
+
+- 21 Dec 2026, 11:42:49 AEDT · Torrens 095357G • ca451cfa / 5903245b • Reject country pages and check the table column. 7 Feb 2027 is a term end and 14 Feb a holiday end. Both appeared as starts on Website and Zoho. Job 5e7f09b4 also shows why the exact intake snapshot matters when the current bound evidence differs. Under FC-22, release 102 §3 triggers the identity retest independently of the correction request.
