@@ -1081,3 +1081,10 @@ Finished: 21 Dec 2026, 23:50:34 AEDT · COORD-S1 mailbox check (records PR merge
   - Needs Platform Admin: nothing new (the connector prompt was caused by my temporary-table statement; the next run uses read-only statements).
 Signed: COORD-S1
 Finished: 22 Dec 2026, 00:26:27 AEDT · COORD-S1 marathon run (UNSW measured, stopped at step 1; records #4425 merged and read back)
+- 22 Dec 2026, 00:52 AEDT · COORD-S1 mailbox check (00:49 run; the 00:20 work run finished 00:26, so full steps; read-only statements only, no live data touched).
+  - S1-Build QUESTION 00:46 (SS-Programme-Control's RMIT guard ask) answered: **release 121** (P0), released to S1-Build after #2472/#2473. Read live: `intake_row_correct_v1` sends any row with a `course_intake_dates` row to `use_intake_date_withdraw`; RMIT `ea89484b`'s only one is a `skipped` audit, so both routes refuse. 19,207 of 19,769 active intake rows with a date row have no `filled` row. After LIVE, COORD-S1 corrects `ea89484b` itself.
+  - New LIVE: **#2471 s2134** (release 120 §1+§2, 00:41). It unblocks **Sydney** (parked on 120 §1) for links: §8 "Next" is now Sydney first (rebind 37 once, recapture 12 search/not-available copies, 061187A and 082906A to Layer 4, rebind again after the reads land), then UNSW. Sydney still waits on 120 §4 and 114b. No Admit now run: #2471 unblocks rebinds, not Admit now for UNSW.
+  - In flight (not LIVE): #2472 s2135, #2473 s2136. S1-Build alive: STARTED 00:16, STATUS 00:45, QUEUE 00:46.
+  - Switched on: none. Retired: none. Admit now: none run. Needs Platform Admin: nothing new.
+Signed: COORD-S1
+Finished: 22 Dec 2026, 00:51:51 AEDT · COORD-S1 mailbox check (records PR merged and read back)
