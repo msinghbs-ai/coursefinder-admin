@@ -37,13 +37,36 @@ Classes and owners:
 |---|---|---|
 | `engine` | the route refuses or mis-writes something configuration can't fix (for example a chosen-course scope escape, a request that never settles) | COORD → S2-Build release |
 | `no-route` | the field has no Admit now route yet (today: English, academic entry, deadline, description, delivery mode, campus) | COORD; configuration is still finished and handed over |
-| `source` | the value is not on any stored own-site page; a capture is needed | the lane, through the permitted capture route; COORD if blocked |
+| `source` | the value is not on any stored own-site page **and the capture in §4a was tried and failed** (robots, a challenge page, not published on the university's own site) | the lane captures first (§4a); COORD only if the capture route itself fails |
 | `config-cannot-express` | no rule key can express the case (RULE 0 §4) | COORD → Platform Admin as one line |
 | `layer4` | identity or applicability needs a person | Layer 4 queue |
 | `lock` | a manual lock holds the value | Platform Admin |
 | `not-published` | the university does not publish it | closed, recorded |
 
 A blocker on one field never stops the other fields of the same university. Never work around a blocker (no hand edit, no replay, no bypass).
+
+## 4a. Missing or wrong evidence: capture it, then block only if the capture fails (Platform Admin, 21 Dec 2026 12:05)
+Platform Admin: "when config chats are reporting blockers especially with crawl and not enough evidence or extracted data they are free to use the firecrawl credit to scrape the required data. can they call or use uniscout or unifinder for this?"
+
+**Firecrawl credit is yours to use, without asking** (D51, D52: spend on pilot and on-demand work is reported, not pre-approved). "Not enough evidence", "page not stored", "wrong view stored" or "older edition only" is **not** a blocker until you have tried to capture it. What and how to capture is already configured for each university; you do not invent it:
+- **the university's mapping** (switched-on version): `discovery` and `url_pattern` (where course pages live), `page_view` (the click, wait and scroll steps and the marker that select the international view);
+- **its UniScout profile and verdict** (`security.uniscout_verdict_v1(provider)`, `security.uniscout_field_verdict_v1(provider, field)`): the probed view, expected sections, shared pages (fees, calendar, English, entry);
+- **the global UniScout settings** (`uniscout.map_paths`, `uniscout.expected_sections`, `uniscout.shared_page_patterns`).
+
+**The three routes, smallest first** (all are callable from your database connection; robots.txt is read first and a challenge page is never passed):
+
+| Need | Route | Notes |
+|---|---|---|
+| A known list of pages (a cohort's own course pages, a central fee list, a calendar, the 2027 edition of a course page) | `security.ondemand_page_capture_v3('<provider id>', '<own-site url>', '<chat, date, why>', '<chat name>', 'page_text', null, '<the mapping''s page_view steps as jsonb, or null>')` | One page per call: direct read first, then one Firecrawl scrape. Pass the mapping's `page_view` steps when the page needs the international view (Western Sydney: "International Student Fees"). Then bind the page through the binding route (recipe Step 2) and read it on the current build (`svc_ondemand_submit_v1`, route `fields_v1`). |
+| The university's course pages are not known, the site changed, or the profile is older than `uniscout.profile_max_age_days` | `security.university_run_start_v1('<provider id>', '<chat, date, why>')` | **This is UniScout on demand:** it opens the university's standard run, whose first stage is UniScout (site maps, a sample across study levels, a fresh probe through the declared view, the University Profile, a drafted mapping; no AI), then fetches the planned pages. Use it once per university, not per course. |
+| UniScout's site map cannot find the page family at all | `security.ondemand_crawl_start_v1('<provider id>', '<chat, date, why>', '<chat name>')` | Whole-site discovery crawl (`ondemand.crawl_first_pages`, capped by `ondemand.crawl_page_limit_max`). Last resort; it reserves its whole page limit first. |
+
+Rules:
+1. **Open and close the on-demand window** for Firecrawl work: `security.on_demand_open_v1('<chat name>', '<why>', array['<provider id>']::uuid[], '<estimate jsonb>', null, null)` before, `security.on_demand_close_v1(<id>)` after. Report the credits used and the credit left in your outbox and the university record.
+2. **Only the university's own host.** Never a directory, aggregator or another university's site. A page on another host is not evidence (GOLD2).
+3. **Capture what the cohort needs, once.** Do not re-capture a page whose current copy is already stored (recipe Step 2.3: rebind to the newest stored copy first). Do not recrawl a whole site to fix ten pages.
+4. **UniFinder is not a capture route.** It is the governed AI that proposes reader rules from pages already stored, run by its own scheduler across universities (`security.unifinder_run_v1` is not per university). A chat does not start it. You may read its saved drafts for your university and use them as a starting point for your own proven draft.
+5. **A `source` blocker** names the capture you tried, its result (robots refusal, challenge page, page not published, 404) and the address; without that it is returned.
 
 ## 5. The hand-over (one per university)
 Posted in your outbox, headed `HAND-OVER · <university> · v<version>`:
