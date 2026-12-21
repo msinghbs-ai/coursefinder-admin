@@ -120,3 +120,19 @@ Reclaim Western Sydney first. Recheck COORD activation and lane actor. After v33
 
 | Time | Request | Fields | Filled / replaced / unchanged / held / failed | Receipts | Website v3 / Zoho v3 |
 |---|---|---|---|---|---|
+
+## FieldConfig · FC-28 · 21 Dec 2026, 12:29:39 AEDT
+
+Reclaimed Western Sydney only. Link preference id 458 active at 12:24:47. Lane fieldconfig2 verified by whole-university links preview. UniScout verdict probing, links/fees/intakes false, view none, gate null. No new scout. Active pointer v31, v32 AE untouched, v33 draft. Board 306 active. After rule 458 and at restart the same classes 1–6 as the opening table. Held 117 checks on 55 courses, 0 course gain. No new writer receipts or consumer gain verified.
+
+- Saved-version job a915672e-052b-48fb-a441-9410e023bc8e now has mapping_version 33, draft, SHA256 5554ffcc17310513a7b2448933c8395e30254220f6e59946eff5f03b6aa55d75, c769bd8e2940. Same 63 evidence IDs and byte hashes, 63 reused, 0 failed, 63 identical outputs. Read-only case verdicts 57/57 matched. FC-28 job correction to the single hand-over in #4197. Do not submit another version.
+- BLOCKER · Western Sydney University · intakes · 55 · engine · a915672e-052b-48fb-a441-9410e023bc8e · COORD / binding route · all 55 re-find previews already_proven, none identifies the tested copy. The rebind_v2 first selection is a different course-owned copy on all 55 (41 latest readings international=false, 14 true). None of the 55 signed positive copies is bound. No rebind to different IDs. Example 054066B tested 0319d9d2-40b6-468d-937e-5c985572a6bc, bound 9e592d98-c7fb-4367-8202-e1edaa479426, route selects f187d54e-0ed9-493a-8507-44a74350bae0. Recheck copy selection after binding change or release 104 §4.
+- Class 2 links 20 previews: 12 already_proven (archive), 5 no_proven_page, 1 conflict, 2 would_rebind (088189K, 088191E both 2024–25 and rejected). No eligible binding. Overall report 18 conflicts, 30 unproved and 050308K still unsafe.
+- BLOCKER · Western Sydney University · links · 14 · engine · live rule 458, preview fieldconfig2 · COORD / link admission · read-only comparison of admit_now_links_v1 checks with d74_link_page_refusal_v1 found 12 archives and 2 general application copies that pass the former preconditions but fail LINK_NOT_PAGE_OF_RECORD. No whole-university write while these can reach the writer. Recheck before allowing replacements 064013K and 111250C. Affected codes 0100190, 0101770, 0101771, 0101772, 0101774, 0101775, 0101784, 0101785, 020179G, 020180C, 085507C, 085508B.
+- Important dates linked by 8a77b304 captured once (67e0e0cb-98a5-4ce2-98e0-ca601bb25025), redirected to https://www.westernsydney.edu.au/students/academic-calendar. Evidence d15a427d-5807-4bb3-8a36-37292d123484, job 9fdefb6a-af44-41de-8df2-1a89bb8275aa. Academic calendar shell, no printed international closing dates. Both windows closed, child 17bddd7c-c708-4d56-a9fa-fa4d0798ca57 charged 1 Firecrawl credit. Shared balance 47,442 at close. No AI. Prior HDR and Layer 4 holds preserved.
+
+### Current next step
+
+Reclaim Western Sydney first. Check v33 independent activation. On activation preview and admit whole-university intakes using fieldconfig2, verify actual copy selection, receipts on the 60 missing dates and Website plus Zoho for three matched courses. Keep links separate until archive and generic cases are excluded at write time. No move to RMIT.
+
+HANDED-ON 21 Dec 2026, 12:35:49 AEDT · Western Sydney University · S3-FIELDCONFIG-2 · open, resume here.
