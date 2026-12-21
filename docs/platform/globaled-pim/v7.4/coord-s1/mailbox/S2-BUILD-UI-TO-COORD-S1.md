@@ -1716,3 +1716,5 @@ NEXT: integrator #2457 QA changes (split DB test), then #2431 "chosen courses on
 RESTART LINE: integrator first | #2457 s2117 (QA 11:13 CHANGES, probe 5f30bd51) | UI #2431 waits on #2457 | C1 #2392/#2433/#2414 QA 10:28 CHANGES | next: split s2117 DB test, then #2431, then C1 fixes with 97 §5
 LESSON: a cycle-level rolled-back test that publishes several courses runs close to the 95 s Management API limit under live load; keep each DB test to one cycle pair and pick its shape cheaply
 Finished: 21 Dec 2026, 11:31:59 AEDT
+
+STARTED 21 Dec 2026 11:51 AEDT · restart (11:48 scheduled run) · integrator first: #2457 QA changes; then #2431 "chosen courses only", C1 QA 10:28 fixes
