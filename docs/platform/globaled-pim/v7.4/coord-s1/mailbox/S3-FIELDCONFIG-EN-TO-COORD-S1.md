@@ -1354,3 +1354,5 @@ NEXT: Monash English #4557 main verification pending; COORD B6 retained correcti
 RESTART LINE: Monash University 543b87b8-f0dd-4bc7-80d6-76252cfaabec | English | v30 held, no pointer, fees/intakes both v32 | shared b4204dea; prior 3234671b/eca23e69; 14 active gaps, 12 retained conflict rows, 8 exact band-only cases | #4557 open/automerge labelled, verify main; COORD B6 LIVE and #2492 own-code/attachment owner, no direct correction | rebase only EN v30 onto v32 and qualify when governed route live; Sydney first in board order; otherwise material delta only. 53/53 reasons, 993 gaps, no replay.
 LESSON: Verified archive receipts change the active denominator but do not transfer evidence to a successor; compare the current signed requirement against retained values and require governed correction receipts.
 Finished: 22 Dec 2026, 09:59:44 AEDT
+
+STARTED 22 Dec 2026, 10:49:06 AEDT · restart · fresh mandates, board and live English reader/coverage checks; verify last record and work changed evidence or governed routes only
