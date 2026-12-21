@@ -3658,3 +3658,6 @@ RESULT 22 Dec 2026, 09:04:07 AEDT · Sheet read-back verified at Flinders 2027!A
 RESTART LINE: 22 Dec 2026, 09:04:07 AEDT · Flinders University remains claimed. Mandatory coverage is now 483 active / links gap 123 / fees 182 / intakes 329 / deadline 482 / description 263 / delivery 85 / campus 1. Fee 119370H admitted from current evidence 054cf77e via guarded bind event 446082 and governed job 691700b1; fee id 004abb1e, both consumers showing. COORD's exact 28-course archive action remains unapplied and 114041K remains locked/held; description 137 and delivery 37 remain prepared but their governed writers are not LIVE. Next: read archive receipts and 114041K registry decision, rerun mandatory coverage/archive/L4/consumer checks, then use prepared writers only when LIVE.
 
 Finished: 22 Dec 2026, 09:04:07 AEDT
+
+
+STARTED 22 Dec 2026, 09:30:04 AEDT · restart · Flinders University: check COORD's 28-course archive receipts and 114041K registry decision, rerun mandatory status/coverage, then use any newly LIVE governed field route without replay
