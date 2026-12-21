@@ -480,4 +480,4 @@ STARTED 22 Dec 2026, 06:33:26 AEDT · hourly restart · RMIT University (RMIT) �
 - The full current result set was checked for courses without any active 2027 intake. After excluding FC-37/protected courses, zero candidates had matching course identity plus an admissible intake; all apparent candidates were another registration's copy or lacked portable D74 identity/audience proof. No binding, activation or writer call was made.
 - Intake engine parity line was posted once to the Build mailbox. Fee golden checks stayed 0 held / 5 clear. Gain 0; pages read 3; capture credits 0; reader estimate US$0.0015.
 - Keep RMIT. Continue remaining link and fee identity groups while the intake admitted-date parity route is built; Adelaide remains next only after RMIT closes.
-
+STARTED 22 Dec 2026, 07:39:06 AEDT · hourly restart · RMIT University (RMIT) · existing claim retained; no duplicate; Western Sydney remains FC-40-owned and was not replayed.
