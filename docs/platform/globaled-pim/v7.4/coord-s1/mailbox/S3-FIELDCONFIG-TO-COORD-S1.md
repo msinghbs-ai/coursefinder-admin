@@ -2826,3 +2826,36 @@ RESULT: UNSW remains 405/648 official links, 276/648 2027 fees and 442/648 dated
 NEXT: COORD independently reviews the 11:59 edition preference. After release 102 §3, rerun the same 5/1/1/1 identity set and then preview/apply only exact eligible 2027 targets. Continue UNSW fees, intakes, deadline, description and delivery without waiting on that review.
 RESTART LINE: UNSW Sydney | official links, fees, intakes, deadline, description, delivery mode, campus | v28 active; 243 missing-link preview complete, no new mapping | 11:59 edition-preference RULE + release 102 §3 + QA-17 research/calendar review | independently qualify the preference, rerun the 5/1/1/1 identity set after the guard, apply only exact 2027 bindings; meanwhile continue the largest current stored-page cohort and preserve all QA-17 holds
 LESSON: A target-year URL preference narrows duplicate editions but does not substitute for assigned-course/printed-code agreement; a wrong 2027 programme URL can still pass with own_code=false.
+
+
+## HAND-OVER · UNSW Sydney · v28
+21 Dec 2026, 12:04:05 AEDT · S3-FieldConfig · 22657140-1cb0-4fa7-91df-90518ea8b35b · FC-22 / FC-23. The 11:52 overlapping STARTED line refers to an older Torrens checkpoint. Its lane closure at 11:42 and UNSW claim at 11:43 precede this hand-over.
+- Active fees and intakes both v28, build c769bd8e2940. No mapping edits, replacements or older versions to retire. All module keys unchanged. Separate provider rule proposal in 35b25d80 requires independent review. Only apply after COORD and fresh per-course previews. Do not run whole-university links or intakes.
+- Link gaps 243 = 51 rule candidates + 181 source + 11 identity holds. All 53 class 2 links point to 2026. Five of the 56 paired editions have protected reviews. No link writes claimed. Re-find decisions and exact signed winners in universities/22657140-unsw.md.
+- Fee test only, six positives plus five controls. 7d1c3ba7-2192-49b0-b280-5c2f1f04789d (six reads), cda26414-626a-4088-a6c8-a2727fcad801 (five reused from 2ac032b8), 11/11 agreed. For every positive aud_value, target_year, basis_proved, quote_on_page, period_allowed and international_view true. domestic_view and year_disclaimer false. Expected = actual below.
+  - 106822C · 3d486073-c68b-449e-83ca-4037d5cd8bf9 · 2027 AUD 90500 first_year
+  - 116103G · 579ad45b-ceec-4318-8d6e-452477e9dcd7 · empty (conflicting years and amounts)
+  - 116979K · 603495ec-e9f1-47cb-b91c-cf1f8b382649 · 2027 AUD 65500 first_year
+  - 110682J · 8535df4a-175c-45d4-ac61-988dd3d38d4c · 2027 AUD 54500 first_year
+  - 085136C · e39fa6ab-c26d-4659-848d-7adccc6c5286 · empty (two unlabelled amounts)
+  - 110672M · ea66fa91-f79f-4468-af13-c1f290a57a87 · 2027 AUD 55500 first_year
+  - 000831E · 25704694-9a8c-4e77-ab83-8f16aaeff444 · empty (negative)
+  - 068782C · 9f91bd71-82fe-4228-a2a9-33a855811844 · empty (older year)
+  - 106117F · bcb4cf6d-5363-464e-a6c3-1798dbc091c4 · 2027 AUD 62500 first_year
+  - 068782C · f513aee1-a5c2-492d-ba87-c6a37f763e65 · 2027 AUD 59500 first_year (unchanged)
+  - 119744E · fd8e1eb9-56d2-4a70-9341-aa6fd2e828f5 · 2027 AUD 63500 first_year
+- Only two page changes ready for link-first UniAdmit verification (90b5adb3), then authorised university fee path. Four same-URL refreshes held under the existing engine blocker. No admission for any of the six on readback. No new receipts. Two separate QA-17 checks (d2b69907 and 065b0228) cover 22 URLs, 38 starts and a separate 104 research starts. No withdrawals. No approval by this lane.
+- Active courses 648. Class counts in order 1–6 at claim → refresh 12:03 AEDT. Links 405/53/0/40/150/0 unchanged. Fees 276/4/0/216/152/0 → 276/6/0/214/152/0. Intakes 442/4/0/51/151/0 unchanged. Campus 648/648, retain. Separate lanes own English 229 gaps and academic entry 335 gaps. AU status 35 exceptions, 53 coverage rows.
+- Sheet updated and read back, Field Configuration AU53 row 8 and UNSW 2027 field counts, 648 actions, two reader bindings and notes 1089–1091. First batch 686/686 and follow-up 64/64. Course URL column untouched, entry lane undisturbed.
+BLOCKER · UNSW Sydney · links · 180 no proven page + 1 obsolete 028054M · source · 243 re-find previews, 2020/8132 c004ccef · UniScout / COORD · current own-page proof, no automatic capture
+BLOCKER · UNSW Sydney · links · 1 conflict 080475B + 1 unresolved pair 111881E + 5 protected edition pairs + 4 prior flags · layer4 · UNSW 2027 G435:G1082, 111881E a6ac2e02 / 20fc886e · Layer 4 · resolve identities and preserve manual or old-edition holds, no forced move
+BLOCKER · UNSW Sydney · fees · 214 bound without current proof + 152 without binding · source · de8ced0e, e39fa6ab, 579ad45b, UniScout 59587bb7 · FieldConfig / COORD · changed 2027 international original-period evidence and eligible identity
+BLOCKER · UNSW Sydney · intakes · 4 extracted wrong-code candidates · engine · eb910375, 95f57477, fd441200, 4ceee017 · COORD / release 102 §3 · recheck signed identity before any replay
+BLOCKER · UNSW Sydney · intakes · 51 bound without proved starts + 151 without binding · source · 3e2509a3, 60c0d62d · FieldConfig / COORD · scoped course term with current year and eligible approved calendar, separate HDR required
+BLOCKER · UNSW Sydney · deadlines · 648 · no-route · 497fcf84 job 13d44592-41d7-497a-91f2-4108f0b9ac3d · COORD · deadline route live and exact eligible coursework intake, exclude both QA cohorts
+BLOCKER · UNSW Sydney · description · 323 (172 bound, 151 without binding) · no-route · 42b3812d, 5507574d, 2fbfee3c, cb3fc8be · COORD · signed overview and description route live
+BLOCKER · UNSW Sydney · delivery mode · 182 (36 bound, 146 without binding) · no-route · d481e9de, 63d9badc, c1e26e50 · COORD · explicit international mode with delivery route live
+BLOCKER · UNSW Sydney · source readiness · provider-wide · engine · UniScout 59587bb7-67a7-48b6-a82a-878f9df26e30 in mapping, no UniFinder run for provider · COORD · reconcile pending profile with live v28, no global run or replay
+
+HANDED-ON 21 Dec 2026, 12:04:37 AEDT · UNSW Sydney · next: check the COORD decision on 35b25d80 before previewing the 51 non-held pages in the signed manifest. Confirm UniAdmit receipts and Website/Zoho for 106822C and 110682J. Four same-URL refreshes and QA-17 remain open. Release main-lane claim for same-university resumption.
+RESTART LINE: UNSW Sydney | links + fees | active v28 unchanged | 7d1c3ba7 / cda26414 | COORD edition rule, UniAdmit 439563/439564, QA-17 | preview 51 after activation, verify both links and fees on both feeds
