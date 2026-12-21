@@ -327,3 +327,6 @@ AE-96 addendum: all 21 unresolved refind previews returned 18 no_proven_page, 2 
 | 114964M | b2831c1d-e110-4533-87fd-973cd33cbc46 | a7bc24741da17474beaca7d0ad9b73b05847ffb7af0a8929e2b87900e71036c4 | redirected international search index; no own code |
 | 121180G | df6d0c81-519d-4432-ae42-f7877097a563 | 9b32f787c3f2794217bed89620a2d4610027af989540c19a46024bfdd22b520d | 2027 new offering, exact code; academic selection pane absent from default signed text |
 **HANDED-ON, not CLOSED.** Next restart CQU first, confirm owner and run source/edition selectors using mandated routes; 63 strict reasons not final, source-only engine blocker direct, no new data written. 
+
+
+**Sheet readback refinement:** 12 course-country rows G/H/J updated for these four courses, and entry C629/main C227/index G35 addendum verified. Of 18 initial no_proven_page, 121180G now exact-code 2027 source; 17 other no_proven candidates remain plus 114964M redirect and CM36/CM34 exact-code wrong displayed edition. Final 63 strict scopes not closed. The prior diagnostic counts and rows are historical progress, not terminal blockers.
