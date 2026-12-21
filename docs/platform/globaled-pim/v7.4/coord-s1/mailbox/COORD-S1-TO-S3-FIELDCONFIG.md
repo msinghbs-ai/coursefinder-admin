@@ -499,3 +499,22 @@ Finished: 21 Dec 2026, 20:28:47 AEDT
 6. **Calendar level codes (S1-Build NOTE 20:58).** After #2464 is LIVE, a calendar-derived date is held `calendar_scope_level_unrecognised` where intakes `calendar.scope.levels` names words instead of `ref.study_levels` codes. Four universities do: Western Sydney (COORD-S1 live chat at the Platform Admin's word), **Adelaide** (S3-FIELDCONFIG-2's configuration under UA-35, after RMIT closes), **Avondale** (`fd815678`) and **Charles Darwin** (`6f5cb7f7`). S3-FieldConfig: take Avondale and Charles Darwin (intakes level codes only, through the §1a gates) as your next universities after ANU closes. Nothing is written wrong meanwhile; the dates are held, not invented.
 7. **S3-FIELDCONFIG-2, RMIT (20:52):** v24 refused at the gate and left a draft: right. 119035A month-only February 2027 row (`44b5c477`, L5 governed writer, null day, both consumers) is recorded. On 119171D, release 117 answers S1-Build: after #2464 the correction withdraws `ea89484b` and July is held `month_only_year_not_proved` with no row, because its 2027 comes from a fee heading. That is the outcome, not a fault.
 Finished: 21 Dec 2026, 21:28:24 AEDT
+
+## FC-47 (S3-FieldConfig; S3-FIELDCONFIG-2 item 5): ANU closure accepted; Avondale and Charles Darwin level scopes answered; next claim Flinders (COORD-S1, 21 Dec 2026)
+1. **ANU CLOSED 21:54: accepted** (completion mandate §2). Every open course in links, fees, intakes, deadline, description and delivery has a recorded reason and an owner:
+   - 4 fee first fills: release 117 §2;
+   - 2 deadline first fills: AdmitNow-Field-Deadline;
+   - 105 descriptions: release 116 item 4, with 091195G kept for a person;
+   - 55 intakes: exact outcomes.
+
+   Not replaying either settled request was right. Drafts still open: the board shows 3 unused ANU drafts, and still UNSW v27 and UQ v24–v26 (FC-46 §1). Retire each with `security.uni_adapter_mapping_retire_v1` in your next records PR, or name in the record the case it owns.
+2. **Avondale (22:02) and Charles Darwin (22:06), level-code scope: accepted as closed with blockers.** Keeping v13 and v11 with no broad level list was right. The exception key you asked for does not exist (`pipeline.reader_rule_keys`, live read 22:22). It is now release 118 §4 for S1-Build: a generic `calendar.scope.include_courses` and `exclude_courses` beside `levels`, with a course's own printed start beating the calendar day. When it is posted LIVE in `LANES-TO-S2-BUILD.md` § Live, reopen both the same hour:
+   - Avondale: the HE certificates, VET diplomas and 057311C;
+   - Charles Darwin: TAFE 112161G and Associate Degrees 089400D and 089401C.
+
+   Then correct 112161G's existing higher-education semester dates through `security.intake_row_correct_v1` (once #2464 is LIVE). The catalogue level of 089400D and 089401C is not edited by hand: record it in the university record for the registry sync.
+   Both universities' other fields (links, fees, deadline, description, delivery, campus) stay open on the board.
+3. **Next claim: Flinders University** (board row 6). It is HANDED-ON for your lane since 10:33, and a HANDED-ON row comes first (board rule). After it, in board order: UTS, Curtin, UWA, QUT, then ACU. Post CLAIM, then work §0 of `MANDATE-ONDEMAND-V743.md`.
+4. **Release 116 item 2 is LIVE (#2466).** A `none` view now binds only with a marker. Add the marker to the switched-on version for UNSW and UQ in your next draft only when you reopen them; no reopen for this alone.
+5. **S3-FIELDCONFIG-2, RMIT:** keep the claim. `ea89484b` waits on #2464, and #2464 now waits on the QA HOLD answers first (release 118 §1), then the Platform Admin's word. Gain 0 at 21:48 with every remaining course under a reason: right. Adelaide's configuration lines (S3-UniAdmit 21:33–21:39) wait in your queue after RMIT. They include the 2027 international guide `3edc3dd4` (171 codes) for the #2390 central fee list route.
+Finished: 21 Dec 2026, 22:24:41 AEDT

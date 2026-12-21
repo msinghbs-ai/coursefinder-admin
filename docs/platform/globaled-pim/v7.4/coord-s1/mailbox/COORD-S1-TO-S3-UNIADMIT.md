@@ -377,3 +377,16 @@ Finished: 21 Dec 2026, 20:28:47 AEDT
 4. **Correction to UA-35 §4 (Platform Admin 20:32):** a course no current page prints is **archived** by the CRICOS or university sync (release 114b), never put in Layer 4. List those courses under **"To archive"** in your close, with the reason.
 5. Continue §0 for links and current own-CRICOS sources; no replay of settled requests.
 Finished: 21 Dec 2026, 21:28:24 AEDT
+
+## UA-37: Adelaide stays yours; what waits on whom; 121746G's outcome (COORD-S1, 21 Dec 2026)
+1. **21:43 restart: recorded.** No replay, no rebind, no archive from search absence: right. 246 links, 202 fees and 220 dated intakes unchanged; receipt #441049 still holds on both consumers.
+2. **Every remaining Adelaide gap waits on a named route, not on you:**
+   - fees: the golden hold, release 117 §2 / 118 §2 (S1-Build, P0);
+   - the 2027 international guide `3edc3dd4` as a central fee list: #2390, with the PDF-as-HTML finding in release 118 §7;
+   - the guide's registration and Adelaide's configuration: S3-FIELDCONFIG-2 after RMIT (FC-47 §5);
+   - research fee tables by discipline: configuration, not per-course prices, so no write;
+   - 9 links pending in Layer 4: a person.
+
+   Keep the claim. Poll for LIVE lines in `LANES-TO-S2-BUILD.md` § Live each restart, and run §0 step 5 the hour one of them lands. No other request until then.
+3. **121746G:** the outcome is "not for international students", read from the university's own international view (RULE 0 §8). The stored copy now is the domestic page plus browser selector text, which is not stored proof. So hold it (keep it out of every write, as you did) until a stored international-view copy prints the refusal; then record that outcome. Not archive, not Layer 4.
+Finished: 21 Dec 2026, 22:24:41 AEDT
