@@ -419,3 +419,13 @@ NEXT · Keep RMIT. Re-read § Live first. When the governed correction ownership
 
 
 STARTED 22 Dec 2026, 02:38:46 AEDT · hourly restart · RMIT University (RMIT)
+
+
+## PROGRESS · S3-FIELDCONFIG-2 · RMIT University (RMIT) · 22 Dec 2026, 02:45:46 AEDT
+- Existing claim retained. § Live was read first at `ec0c40d`. Western Sydney remains COORD-owned under FC-40/FC-47 and no Western Sydney request, binding, read or admission was replayed.
+- #2472 was already executed for real by COORD-S1 at 01:45:37, before this restart. The governed correction receipt is admin event `442662` on job `4416eafc-c5c4-4550-9d3b-63255a4ebd79`: 119171D row `ea89484b-6508-4cad-a226-506ec8835468` is withdrawn for `calendar_out_of_level_scope`. No duplicate correction call was made. The signed evidence keeps quote “July” and year quote “(2027 total indicative)”; re-admit remains held `month_only_year_not_proved`.
+- The eligible February 2027 month-only row `b3fa74ca-4afc-4ef4-b481-190ba46e511f` remains active, and 119035A row `44b5c477-db17-4fad-806d-ad5f6912b0d3` is untouched. Website v3 and Zoho v3 both omit 19 July 2027 and retain only the eligible month-only/historic labels. Intake D74 held checks remain 0→0. Dated-2027 coverage is 265 after removal of the unsafe row; any-2027 remains 276. This is a correction, not a course gain.
+- #2473 also applies to RMIT. After verifying provider `8e1adb6c-e069-43db-9584-bd054255e702`, active fees module v22 and the four active held specimens (expected A$45,120, A$46,080, A$41,280 and A$39,360), the lane called `ondemand_api_v1('ondemand-v1-fieldconfig2','golden_recheck',…)` once. It opened four distinct sandbox checks: `f2261373-cea0-4614-a75f-857301347380`, `4a5306cb-71c6-4a28-9fdf-366e74f93e36`, `37599d56-bda4-43c4-84f7-1225e24c8cbf`, `e28ceed3-dabc-4130-abd6-2cba6fdb20a7`. At 02:45:46 all four remain pending with no job/result yet; golden holds therefore remain 4→4. Do not reopen them.
+- Live totals now: 507 active courses, 382 active international 2027 fee courses, 276 any-2027 intake courses and 265 dated-2027 intake courses. Gain 0 courses; reader pages completed in this restart 0; charged credits 0.
+
+NEXT · Keep RMIT. Poll only the four existing golden checks. On PASS, verify each hold cleared, then use the governed RMIT fees Admit now route and verify receipts, quotes and both consumers before returning to links → fees → intakes. Preserve 119035A and every FC-37 row.
