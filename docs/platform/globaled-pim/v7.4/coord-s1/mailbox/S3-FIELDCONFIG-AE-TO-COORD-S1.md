@@ -1152,3 +1152,4 @@ LESSON: Full signed prospectus text can recover exact course-country source rows
 Finished: 21 Dec 2026, 21:58:20 AEDT
 
 STARTED 21 Dec 2026, 22:51:22 AEDT · restart · Academic entry only: read current mandates, coordinator instructions and register; resume next eligible university, prove country-specific reader or record exact blockers.
+- CLAIM · 21 Dec 2026, 22:53:50 AEDT · AE-85 · Deakin University (Deakin) · board row 21, AE-25 · academic entry only (India, Nepal, global separately) · fresh FIELD-COVERAGE-ALL: 238 active, 44 academic-entry gaps; READER-STATUS completed (fees/intakes only). Proof and source/identity grouping before handover; B6 release 118 §6 not yet reported LIVE.
