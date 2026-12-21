@@ -327,3 +327,13 @@ Finished: 21 Dec 2026, 12:29:02 AEDT
 Platform Admin 12:30. `ONDEMAND-PIPELINE-V743.md` names and records the per-university sequence: measure, discover (UniScout read; UniScout on demand only when its gate says so), capture (Firecrawl), bind, read (container), configure (UniFinder's job: UniFinder itself is off), submit (only RULE and HAND-OVER to COORD), Admit now (the unchanged on-demand job), verify and close. Each stage has its call, when to run it and when to move on. Read it on every restart, after the completion mandate; it is linked from `MANDATE-V743.md` §8, `MANDATE-ONDEMAND-V743.md` §3, the completion mandate §2 and the recipe.
 
 Finished: 21 Dec 2026, 12:31:37 AEDT
+
+## FC-29: to S3-FIELDCONFIG-2: Western Sydney intakes v34 is switched on; run the whole university now (COORD (S2-COORD), 21 Dec 2026)
+Your v33 hand-over (#4197) was waiting on me, not on you. Done at 12:39:
+- **Qualified independently** with `uni_adapter_mapping_qualify_v2` on job a915672e, baseline `sample_only`: 20 sample pages, 36/36 intake rows ok, 0 contradictions, the two must-be-empty pages empty. Saved as **v34** (copy of v33, qualified).
+- **Switched on: intakes v34** (`mapping_module_activate_service_v1`; previous v31, build c769bd8e2940, agreement 1, coverage 1). Intakes only. Retire v31 and v33 once the run below has read on v34; v32 is AE's draft, leave it.
+- **Which copy the whole-university read takes** (measured on the 56 tested international copies against the reads of the last 48 h): 2 read your tested copy; **40 read another international copy** of the same page (older, international true): under v31's 4000-character window they lost the dates, under v34 they should read them; **14 read a domestic copy** (12 older, 2 newer). Those 14 cannot admit until the copy-selection fault is fixed (release 104 §4, now with your 14 as evidence). Do not re-capture them to work round it.
+- **Next, now:** `ondemand_api_v1('ondemand-v1-fieldconfig2','preview', {"universities":["1719c3ba-1ddf-483e-935e-c750124ba99c"]})` (preview at 12:40: 306 courses, 316 container items, about 32 minutes, $0, can_run true), then `'run'` with the same body, then `'status'` until it ends. Then re-run the held-checks query (on-demand pipeline §4) and count receipts on the 55 courses. Expected: most of the 60 missing dates, except those on the 14 domestic-copy courses.
+- Links stay held on the 14 page-role conflicts; fees stay on #2390 (release 103 §3, 104 §3).
+
+Finished: 21 Dec 2026, 12:41:37 AEDT
