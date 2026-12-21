@@ -400,3 +400,16 @@ CLOSED 21/12/2026, 12:50:25 AEDT · Flinders · one newly qualified link executi
 - Sheet read-back verified: `Field Configuration AU53!I17` and `Flinders 2027!A736:L736`. The academic-entry tab is unchanged. No capture, AI or credits.
 - ENGINE · Flinders University · official links · 85 net gain / 92 ledger writes · receipt and consumer traceability · no matching bulk-admission receipt · COORD-S1 · audit the writer batch and both consumers; do not replay links.
 - ENGINE · Flinders University · fees · up to 274 qualified schedule rows / 183 live fee gaps · retryability/persistence · zero provider fee rows and both retained work lineages terminal · S1-Build via COORD-S1 · make the latest retained work retryable or restore the qualified rows; S3-FieldConfig then runs dry-run/apply, fee coverage and Admit now.
+
+
+### 22 Dec 2026, 04:58:16 AEDT · FC-47 in-flight Admit now reconciliation
+
+- Mandatory audits: `READER-STATUS.sql` still omits Flinders, so v30 is current. `FIELD-COVERAGE-ALL.sql`: 483 active; links gap 123, fees gap 183, intakes gap 329, deadline 482, English 30, academic entry 292, description 263, delivery 85 and campus 1.
+- `FIELD-PICTURE.sql`: links 360 admitted / 5 current extracted / 67 bound-empty / 51 linked-unbound; fees 300 admitted / 1 current extracted / 134 bound-empty / 48 linked-unbound; intakes 154 admitted / 53 current extracted / 225 bound-empty / 51 linked-unbound.
+- Existing Admit now request `f0ca9fc2-06f8-4171-bede-aafafd51bd85`, unit `ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9`, read request `00ea553b-397c-4e0f-be74-d8f1c624cc40` and workflow `52f27472-468b-47e0-818c-faa71ba08875` remain active. The workflow is `admitting` at stage 6; attempts advanced 8→9 and unit `next_check_at` advanced through 04:59 AEDT, so this is not an abandoned request.
+- Reader jobs `d9f4d5d6` and `a5a1230e` completed 56/56 items on build c769bd8e2940 with zero failures. MDG cycle `79814c71-4d6b-4521-9b26-59a5db3609bc` passed C23 and is admitted.
+- Intakes produced ten unchanged rows and no fills, replacements or coverage movement. Fee burst `027aa57c-6e25-4610-9336-525fa9ed4fa1` remains draining: cohort 513 = 363 handed over, 144 pending, 6 held and 0 delivered. Do not replay while the burst is active.
+- Link result remains the previously verified 85 fills / 7 replacements / 224 unchanged / 92 governed receipts, net +85 course closures. No additional link gain this cycle.
+- The separate central schedule blocker remains unchanged: `pipeline.provider_fee_rows` has zero current Flinders 2027 rows; retained requests 1277218 and 1277591 remain terminal at their 17 Dec timestamps with null year context, preview, registration and admission.
+- Sheet read-back verified: `Field Configuration AU53!I17:J17` and `Flinders 2027!A738:L738`; exact values and copied formatting are present.
+- No duplicate run, terminal-lineage replay, capture, AI or credits.
