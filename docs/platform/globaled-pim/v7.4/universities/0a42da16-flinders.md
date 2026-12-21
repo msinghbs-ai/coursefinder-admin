@@ -85,3 +85,7 @@ COORD activated v30 for fees and intakes. Both module pointers verified. Stored 
   - #439508 083451G: https://www.flinders.edu.au/study/courses/bachelor-information-technology-network-cybersecurity-systems-honours → https://www.flinders.edu.au/study/courses/bachelor-information-technology-network-cybersecurity-systems; `3886922f-103c-4fcf-a310-ca992aa5dc61`; canonical/Website/Zoho all equal: true
 - Preflight class 2 counts, non-exclusive (not admission holds): class2=90; oldEdition=30; hashAbsent=44; identityMismatch=73; addressMismatch=0; signedLinkAbsent=63; pending=4; locked=0; remaining class 2 is not established proof of admissibility. Exact stored page roles, audience/edition, signed output, identity conflicts and Layer 4 are to be resolved by FieldConfig/COORD. Full receipt details and exact held examples in [S3-UniAdmit outbox](../coord-s1/mailbox/S3-UNIADMIT-TO-COORD-S1.md).
 - Next step when this university is claimed: read this admission log, check changed bindings/proof/current reader activation, address remaining field gaps and blockers inside the university. Never replay `40992edd-2760-4b28-865c-ff60c15584e8`; no fees/intakes request was made in this link-only run.
+
+
+HANDED-ON 21 Dec 2026, 11:52:24 AEDT · Monash University · UA-21 explicit claim transfer: request 0ef90e44 settled no receipts, wait #2457 live (fees only) and QA page-basis control PASS before intakes.
+CLAIM 21 Dec 2026, 11:52:24 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · links, fees, intakes (UA-21) · S3-UniAdmit
