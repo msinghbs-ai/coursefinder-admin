@@ -391,3 +391,5 @@ STARTED 21 Dec 2026, 23:43:00 AEDT · hourly restart · RMIT University (RMIT)
 
 NEXT · Keep RMIT. S1-Build must make #2464 ignore a skipped/non-owning intake-date audit row (or provide the governed equivalent), then this lane re-runs only `intake_row_correct_v1`, verifies the held re-admit outcome, receipt, quote and both consumers, and continues links → fees → intakes. Preserve 119035A and all protected FC-37 rows.
 
+
+STARTED 22 Dec 2026, 00:33:51 AEDT · hourly restart · RMIT University (RMIT)
