@@ -2761,3 +2761,14 @@ NEXT 21 Dec 2026, 11:27:27 AEDT · Stay on Torrens. After the identity guard and
 RESTART LINE: Torrens University Australia | intakes, fees, links, deadline, description, delivery mode, campus | v14 HOLD | e00d7a32-062b-437c-b73b-2b190eb6c905 | COORD/S2-Build identity correction and C1 #2390 | correct the nine consumer-visible rows, deploy assigned-course/printed-CRICOS guard, retest the retained 24 cases; stay on Torrens
 
 STARTED 21 Dec 2026, 11:34:29 AEDT · restart · Torrens University Australia, verify intake identity correction and fee source, then work remaining gaps.
+
+## 21 Dec 2026, 11:40:32 AEDT · P0 · FC-22 / QA-17 · Torrens additional exposure
+BLOCKER · Torrens University Australia · intakes · 2 additional courses / 6 active 2027 rows · engine · 102916G c9f14a93 job 3591dc07 and 103344H bb6fd762 job 5e7f09b4-e485-4ea9-987f-9db0b4a3d5d3 · COORD / QA-17 · reconcile these six with the nine before submitting the withdrawal scope, and test domestic-only pages separately from release 102 §3
+Both exact source snapshots match their page_text_v1 hash. Each start block says Student Domestic, with no assigned CRICOS in the signed text. Website v3 and Zoho v3 return all three dates for each via CRICOS (IN), also all nine for 102917F, 102918E and 121236G. Total under review 15, no withdrawal or replay. 53665177 is a page-text job reference. The single-code check alone cannot resolve the domestic-only controls.
+- 102916G · 2027-02-15 · intake 41fd8a9b-c3e5-402e-98d0-4f08251785a5 · source c9f14a93-7a47-4edb-ba3e-e81382b15ebd
+- 102916G · 2027-05-31 · intake 44452e7e-c6a3-4749-b58f-820880ec281b · source c9f14a93-7a47-4edb-ba3e-e81382b15ebd
+- 102916G · 2027-09-13 · intake 9086b849-97df-41f1-9caa-3b14590e2d0f · source c9f14a93-7a47-4edb-ba3e-e81382b15ebd
+- 103344H · 2027-02-15 · intake 8e005604-625f-4558-b6b4-e1afbe3eea00 · source bb6fd762-81dc-483b-8955-3365c5864097
+- 103344H · 2027-05-31 · intake 24de5287-142d-475a-b6a3-204c58ed7d50 · source bb6fd762-81dc-483b-8955-3365c5864097
+- 103344H · 2027-09-13 · intake cb38c612-0c25-4e4e-909c-6c2ddb5001a0 · source bb6fd762-81dc-483b-8955-3365c5864097
+BLOCKER · Torrens University Australia · official links · 2 retained wrong roles · engine · 090247J 246fc069 Peru and 095357G 9da599f2 Argentina, job 819f6b4c · COORD / QA-17 · both consumers return the country landing URL as official_url, review separately and require own course role before replacement
