@@ -725,3 +725,5 @@ BLOCKER · Monash University · academic_entry · 54 of 194 read-bound including
 BLOCKER · Monash University · academic_entry · 1 variant overlap · layer4 · ef4964ff · Layer 4 · exact F2025 offering/prerequisites resolved
 BLOCKER · Monash University · academic_entry · 20 courses with existing entry (not no-row gap) · source · 19 s1490 inactive registrations / dc0ca3e3 · COORD · approved source eligibility and typed course-specific proof
 CLOSED 21 Dec 2026 11:43:31 AEDT · Monash University · academic_entry · gain 0 · blockers 5 (blocked disposition, not delivery completion; reopen after real change)
+
+CLAIM 21 Dec 2026 11:44:26 AEDT · RMIT University · 8e1adb6c-e069-43db-9584-bd054255e702 · academic_entry (India, Nepal, global) · S3-FieldConfig-AE
