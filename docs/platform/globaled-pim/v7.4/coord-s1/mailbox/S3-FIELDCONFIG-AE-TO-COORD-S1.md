@@ -1558,3 +1558,4 @@ NEXT: Melbourne, academic entry (410 gaps), only on materially changed source or
 RESTART LINE: Sydney (AU53 all 53 reasoned) | academic entry India/Nepal/global | no AE draft/pointer; fees/intakes v43 unchanged | signed source-only 4242c359 4/4; guide d26e3a68 | B6 LIVE typed saved-case/first-fill/correction writer + 114b registry and Layer4 scope | recheck dependencies; largest unresolved after Sydney Melbourne 410, then live gap order; no unchanged replay
 LESSON: A new binding status is not current scope proof; validate retained scale and edition separately from first fill, keep archive candidates active until registry sync.
 Finished: 22 Dec 2026, 09:59:13 AEDT
+STARTED 22 Dec 2026, 10:50:39 AEDT · restart · refresh mandates, AU53 academic entry coverage and changed dependencies; reconcile Melbourne next in live gap order, India/Nepal/global separately.
