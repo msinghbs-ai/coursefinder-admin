@@ -13,3 +13,74 @@ FC-23 and FC-24 acknowledged. Hourly restart set for :37 Melbourne. Next check s
 306 active. Classes 1–6 links 257/20/0/0/29/0, fees 179/0/0/96/31/0, intakes 179/4/3/88/32/0. Of the 20 link candidates, 14 are old handbooks. Preview 49 = 30 no proven page, 18 conflict, 1 would rebind. Hold the latter for the title mismatch below. Please route to Layer 4. No live change.
 
 BLOCKER · Western Sydney University · links · 3 · layer4 · 050308K eef499c6-fba1-4032-8592-d3b3602e984e (catalogue Doctor of Philosophy [AE&SS], current URL and refind point to Doctor of Creative Arts), 041035E cac820d5-bedc-4aa3-9891-f51b89a27595 (107743E), 079495G a44cc3f2-fc70-4c3d-acf7-2e0635d8df33 (111601G) · Layer 4 via COORD · verify exact registrations and current official pages before any binding or replacement. No refind applied.
+
+## HAND-OVER · Western Sydney University · v33
+
+21 Dec 2026, 12:09:24 AEDT · S3-FIELDCONFIG-2 → COORD-S1 (S2-COORD) · provider 1719c3ba-1ddf-483e-935e-c750124ba99c
+
+Please independently qualify the **intakes** cases on job f4206858-bb7f-4d41-b0f3-4226622257ea and switch on only on pass. One cumulative draft v33 from sole active v31. Only page_view.window_chars changed from implicit 4000 to 13000. Marker, actions, identity, calendars, other modules and all other keys unchanged. Removing this key reproduces v31 exactly. Saved SHA256 5554ffcc17310513a7b2448933c8395e30254220f6e59946eff5f03b6aa55d75 equals the job manifest. Retire v31 only after successful switch and no other pointer. v32 is AE's separate draft, do not overwrite.
+
+- Current build c769bd8e2940. Matched stored international copies for **55/55** by same bound URL, one printed registration and active course identity. Active baseline on these same bytes had no international proof (50 existing plus 5 in 3d998cc1-7134-4b05-b45b-2d6ed8026476). Literal International Student Fees occurs at offsets 6413–12236. 53/55 *refused* copies show Domestic Student Fees instead. Never use them in place of the tested copies.
+- Test job finished 63/63 without errors. **55/55 positives, 117/117 dates**. Each matches hash, single CRICOS identity, international true, domestic false, date read, target year, date in quote and quote on page. All 55 positive and two empty fixtures are in scope and saved against v33 with matching module digest. Cases only, no self-qualification. The columns below list expected = actual printed intake labels with year. Each corresponds to that exact ISO date in 2027. The 57 already present dates are retained controls, including 097540C's retained date. The final column lists absent dates only.
+- Must be empty 063557G f56a7a68-d180-4665-9a87-275e8be3c1ff and 108298B f5d23246-47f0-4110-b026-86fb2d0da008 both expected and returned no candidate. Domestic controls ee119241-d94f-4214-8f29-b8f2d92c1dfe, 2909eb06-61ea-496d-8f02-473062336fd0, dd88dc84-a698-4019-b665-bb9d14b84938, 13619c2f-4e3e-4a34-a87a-f872d81924a1 retained international=false even with extracted dates, no admissible candidate. Conflict controls 041035E and 079495G below expected no candidate for those registrations, both refused by case scope and signed against other codes. No conflict is a positive or a fabricated empty extraction.
+- **Use the evidence IDs below.** All 55 are provider-owned copies at the official bound address, distinct from the earlier course binding IDs. Re-find already returns already_proven for 097540C. Check the whole-university read actually selects these international copies. No clearing healthy bindings. After activation, notify S3-UniAdmit to run Western Sydney intakes and verify exact receipt IDs, Website and Zoho. **60 missing dates on 55 already partially covered courses**, zero projected first-time course coverage from those dates. Baseline 117 checks, 55 courses, 0 new receipts so far. Current open fields remain with this lane.
+
+BLOCKER · Western Sydney University · fees · 8 exact matches of 127 gaps · engine · HDR b0e3f53c-a30d-402c-b52e-2c16766da21b, current pdf_tables c4c6b16a-8653-41ef-a2b6-12930b13ce78 unparsed, no ruled columns · COORD · check the supported annual-column route with currency proof and exact scope before release. Preserve held schedule 00917k_2027_89f6691d9577 and exclude repeated codes and uncertain titles.
+
+| CRICOS | Tested international evidence | Expected and actual labels, year and day | Absent at claim |
+|---|---|---|---|
+| 097540C | a8991d64-3c63-49dd-99e0-d52df1062550 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 109090K | 2dce56c1-6bd6-4b45-b73c-9437ed9977d8 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 084734M | 23e44f87-52d1-4192-9346-32091a97f090 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 110873B | 8fd86a66-f2c6-4060-aa7f-9f489c8faa07 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 097591C | 7ec49433-a6e2-4545-9fa3-d4a7a7abc7c4 | 04 January 2027, 29 March 2027, 21 June 2027, 13 September 2027 | 2027-09-13, 2027-06-21 |
+| 061591M | b03b2e54-2a55-40cf-a479-b45fb9ddd1df | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 120236D | 5f7b5f0d-af38-448b-bc36-f9f93d577fe7 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 041159D | ae82aad4-6f77-4ec7-92d4-ed909aca6e1c | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 089205G | 3b1b69b5-a14c-4370-9167-022434eaf9ff | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 089201M | 67663b2b-cad3-40bd-b480-bc64d176f41b | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 121178A | ef534059-d971-460d-86cd-b07f66767c83 | 01 March 2027 | 2027-03-01 |
+| 089203J | f5a4f4ec-c3b6-4a89-9e28-2032068881a0 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 098472B | fdd3754d-15c9-44fe-86a4-c5e97e5e5668 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 105744J | 66c4a0b5-49d5-4da7-9c5d-cf27af3fe3cb | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 041113G | f5f7fe17-2857-4112-9c95-5c6316c7f582 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 099363K | 60440020-e0bf-4ed2-89dc-63bb714e5932 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 064020M | 4a985da8-a399-48b6-83d9-a3e91d7f4492 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 106080C | e95e98a8-ea66-43e8-936e-4b21be17c88f | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 089215E | bfc6ffef-cc53-4dd5-924e-378341810430 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 089442E | 1f2a08d1-6358-4469-9792-6c0e3224a241 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 084736J | eac5a4cc-4984-4a2f-947b-75bca6a8ba1f | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 105990F | 4882dc9c-8158-4900-b9d3-32772027f6ec | 01 March 2027 | 2027-03-01 |
+| 075674D | 6b82ea80-3d25-4855-8bb4-64f23c1324ef | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 098262A | 0cda51df-49af-4ff3-88ab-842905f65dc5 | 04 January 2027, 29 March 2027, 21 June 2027, 13 September 2027 | 2027-09-13, 2027-06-21 |
+| 096602B | 6f0cf089-d7db-4631-ab38-7fce2ac0e1e7 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 074195E | 9ac1c522-f288-48ed-8e52-e2bcf41f1a71 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 041109C | 95e9ac43-16de-4552-bed3-f3fc85432f00 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 014002E | 8e8caf07-18e4-4d56-a46b-8a34ae783d5c | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 087773B | 79a40123-2c10-45f9-bb88-0f158dcda9a9 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 067904F | e48b0291-0436-404d-84d3-91f4a84d7b67 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 089438A | 62e524ad-805e-496f-b32c-79145c2e3179 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 107229A | 76ddb5d7-2fd0-4245-8e22-c83fc76e2e65 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 054066B | 0319d9d2-40b6-468d-937e-5c985572a6bc | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 021362M | 709146a5-da39-4dcd-99dc-508f092143ed | 04 January 2027, 29 March 2027, 21 June 2027, 13 September 2027 | 2027-06-21, 2027-09-13 |
+| 067913E | 4ebe4313-e48a-44f8-bbad-a180b3c54aed | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 113137K | 7703f53a-5fe5-4ea4-97c8-a6c108360b99 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 094541D | 3ba26b06-c017-4858-be5c-2041b4617a02 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 089212G | 70dbdb99-f31a-499e-b3af-1ccadeac4fe0 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 074199A | 6f161b3e-a917-4378-b79e-1cab612bb040 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 044792K | cdd452c7-5e9a-42b2-a5ee-874ef5061c16 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 041034F | acb4e7b9-4311-4fe7-afa9-d8799cf9847c | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 095799C | 91b9782e-4516-42e3-9e68-abfc17cef186 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 089429B | 079981e6-2986-4d67-bb6e-c09639b91ebe | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 040992A | 379b3c1c-f1d8-4d86-a9bd-456e2b103004 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 084080M | b29df58f-735d-4916-9e12-b90a957cd102 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 088716C | 58bf24b2-fcfb-47a5-b92e-3797f652d60a | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 044779G | 5e185cc3-152e-46e2-8f20-10fb8e9b6a86 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 088712G | 0a636340-15e3-429c-9556-3968df76d71e | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 079492M | 41f5fff4-3681-4d24-9a11-2276452d55a7 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 044818E | a9d95be9-204b-4556-a000-9479e665d889 | 04 January 2027, 29 March 2027, 21 June 2027, 13 September 2027 | 2027-06-21, 2027-09-13 |
+| 095774A | 2b36b37d-68af-4367-ab7b-76c2f7135a0a | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 079261D | 8a5b4694-0743-456d-b787-577315b99a4f | 04 January 2027, 29 March 2027, 21 June 2027, 13 September 2027 | 2027-09-13, 2027-06-21 |
+| 089386G | 23929795-10a9-4d36-9451-3aed54ef419d | 01 March 2027 | 2027-03-01 |
+| 064562C | b477a587-c891-438c-9620-283c2aabcaf3 | 01 March 2027, 19 July 2027 | 2027-03-01 |
+| 113851F | 6bd36710-6eb3-4ab8-a39a-6c39fd48c159 | 01 March 2027, 19 July 2027 | 2027-03-01 |
