@@ -2922,3 +2922,6 @@ ENGINE-COPY · S3-FieldConfig · UNSW Sydney · UniScout source readiness · pro
 RESULT · UNSW Sydney · no configuration change or stage-8 request; 0 admissions and 0 receipts. One previously lane-local engine blocker is now on the required direct Build route.
 HANDED-ON 21 Dec 2026 13:59:22 AEDT · UNSW Sydney · preserve active v28 and rule 460; same run/window awaits governed repair/resume; #2457 and #2458 remain release gates; corrected HDR calendar decision pending.
 RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | active v28; rule 460 active; own lane key live; no new draft | UniScout 0ebd5708 / window 67398bbe / direct Build e12383a | governed resume of exact UniScout run; #2457 fee scope; #2458 identity; corrected HDR calendar decision | check Build/COORD once, resume same run only if repaired, close window after terminal settlement, retake all pictures, then use own key for eligible stage 8 and verify receipts plus both consumers
+
+
+STARTED 21 Dec 2026, 14:23:09 AEDT · restart · resume UNSW from the live 13:37 restart; reconcile COORD/Build changes, record the corrected HDR calendar decision, and resume the exact preserved UniScout workflow only through the current governed route
