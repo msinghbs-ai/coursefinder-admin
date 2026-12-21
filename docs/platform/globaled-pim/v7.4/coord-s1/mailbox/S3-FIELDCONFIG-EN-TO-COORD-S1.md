@@ -858,3 +858,9 @@ Finished: 21 Dec 2026, 15:16:18 AEDT
 
 
 STARTED 21 Dec 2026, 15:49:18 AEDT · restart · English-only; claim the handed-on university from the durable restart line, verify current shared pointer, qualification/route gates and exact course source changes.
+
+
+21 Dec 2026, 15:51:02 AEDT · EN-21 CLOSED with blockers accepted by COORD, v29 preserved schema HOLD; v24 fees/intakes unchanged, v28 qualified not active; English off. 408 active, 404 with 476 active English values, 4 exact held keys (073081A,092169B,094913C,094914B). Compared full before/after row objects by course, no changed keys, 0 first fills, 0 partial additions, 0 replacements. 0 new/reused container pages this restart (prior 4 signed source checks retained, 3 failed capture credits already recorded); no window or new credit charge, no writes, writer evidence/audience and consumer checks N/A. No new negative outcomes. Prior exact held rows in both tabs confirmed. Next UTS per EN-21.
+Admin #4263 merged d76d0adec; live register and both sets of existing held course rows verified. Prior three blocker lines remain (Layer 4 identity, v29 schema, B6 no route), accepted EN-21; no additional source assertion, no replay.
+CLOSED 21 Dec 2026, 15:51:56 AEDT · Swinburne University of Technology · English · gain 0 · blockers 3 · accepted EN-21; v29 retained schema HOLD, current English pointer off, no value change (§4f).
+CLAIM 21 Dec 2026, 15:51:56 AEDT · University of Technology Sydney (UTS) · 9d22a19e-c3f7-4012-b738-17bc0b481e7f · English only · S3-FieldConfig-EN · EN-21 board row 9; reconcile exact 16 gaps, check current scope, source and cumulative proof; preserve v34 fees/intakes and AE v35.
