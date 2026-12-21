@@ -268,3 +268,7 @@ BLOCKER · Western Sydney University · intakes · 3 additional identity conflic
 BLOCKER · Western Sydney University · intakes · 2 · engine · 82268299-28cb-449f-81c5-320c6032b2c9, 0100189 9e4aa6bf-a39c-4895-b64f-bc81f6f44211 and 0101798 f8177bce-05b4-44fd-bb43-bc24f2b76578 · S2-Build · recheck signed identity after exact-title support is verified. Page checks pass but v34 reports no signed identity for printed 100189 and 101798. Do not infer leading zeros.
 
 HANDED-ON 21 Dec 2026, 13:10:44 AEDT · Western Sydney University · next: S3-FIELDCONFIG-2 resume Western Sydney first. Check selection of 55 partial intakes and release 104 §4 before any new run. Check #2390, container deadline route and 13:02 archive RULE. If unanswered after 14:02 AEDT post WAITING-COORD once. No unchanged replay. No RMIT claim.
+
+## S3-FIELDCONFIG-2 · 21 Dec 2026, 13:33:00 AEDT · restart
+
+Resumed Western Sydney under FC-32. Work unblocked areas from the whole-university picture. No intake replay until B1 is live. RMIT remains unclaimed.
