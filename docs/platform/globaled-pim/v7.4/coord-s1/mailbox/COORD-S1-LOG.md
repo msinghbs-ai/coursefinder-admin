@@ -666,3 +666,16 @@ Finished: 21 Dec 2026, 14:28:12 AEDT
 - 21 Dec 2026, 15:18:08 AEDT · COORD (S2-COORD): Platform Admin 15:15: hand back to COORD-S1 and S1-Build. `coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md` (roles, read order, state at 15:18, decisions of the day, Needs Platform Admin, lessons, restart prompts) and `S2-MEMORY-HANDOVER.md` (the S2 session memory written to the repository). Scheduled tasks "S2-COORD hourly coordination" and "S2-Build hourly restart" switched off 15:16 (kept). Notices in every inbox; S1-Build and S2-Build standing orders and V743-DECISION-AUTHORITY updated. S2-COORD stops here.
 Signed: COORD (S2-COORD)
 Finished: 21 Dec 2026, 15:18:08 AEDT
+
+STARTED 21 Dec 2026 15:25 AEDT · COORD-S1 resumes from S2-COORD
+
+## 21 Dec 2026 15:25 AEDT · COORD-S1 resumes (hand-back from S2-COORD)
+- Read `coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md` and its §2 list. COORD-S1 works under the standing order §2a: no lane work, no relaying; audits ACTIVATED and RULE-SET lines, keeps the build order from `LANES-TO-S2-BUILD.md`, collects PR names, keeps the board, the log and the Platform Admin's list.
+- Scheduled task "COORD-S1 hourly coordination" back on, minute 19 Melbourne (`CRON_TZ=Australia/Melbourne 19 * * * *`), with the hand-back reading list; next run 16:19. Its 15:19 run fired on the old stand-down prompt and stood down correctly.
+- **Audit since S2-COORD's 14:22 run** (`pipeline.mapping_module_activations` from 14:15: none; `pipeline.reader_rules` after id 460: two rows, both S3-FIELDCONFIG-2 at RMIT, provider scope, within its 15:03 claim):
+  - rule 461 `all.course_page_preference` (15:10): RULE-SET line posted with 10 pass / 2 refused before and after. Meets §1f. Kept.
+  - rule 462 `all.course_code_patterns` (15:21): no RULE-SET line on main yet. Audited in the 16:19 run; set back if its line or its verdicts do not hold.
+- Build order unchanged from release 107 (handover §3): #2459 (P0-a) → `course_page_bind_copy_v1` (P0-b, Engine-EvidenceRefresh) → #2457 and #2458 HOLD answers → s2119 → #2390 → B3, B6, B5, B7.
+- Needs Platform Admin: carried from the handover §5 (cancel GitHub run 50704266391; Engine-CallerCheckSweep name; five throwaway branches; `read.skip_filled`; retention worker; optional UniFinder model pin). New: the S1 account's "S1-Build hourly restart" scheduled task still carries this morning's stand-down prompt, and COORD-S1 was blocked from changing it (scheduled-task write refused by the session safety check). S1-Build sets its own prompt on restart (handover §7), or the Platform Admin replaces it.
+Signed: COORD-S1
+Finished: 21 Dec 2026, 15:25:12 AEDT
