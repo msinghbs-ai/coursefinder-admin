@@ -1055,3 +1055,5 @@ RESTART LINE: Curtin University | academic entry (India/Nepal/global separate) |
 Finished: 21 Dec 2026, 18:11:33 AEDT
 
 STARTED 21 Dec 2026, 18:52:47 AEDT · restart · resume handed-on academic-entry university and check latest live B6/identity directions before ongoing source coverage work.
+
+CLAIM 21 Dec 2026, 18:53:57 AEDT · Curtin University · 982fb12f-41ed-4358-9d1b-d7422b3089dd · academic entry only · resume HANDED-ON 18:11 pursuant AE-21; official leads for 80 no_proven_page first, then 11 current, 27 applicability, 17 typed cohorts; release 114 §2 and B6 not live.
