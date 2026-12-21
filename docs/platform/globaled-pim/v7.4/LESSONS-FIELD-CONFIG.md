@@ -981,4 +981,4 @@ Signed: COORD-S1
 - Nine courses (020926K, 038636F, 051989E, 060015G, 103246K, 105119A, 105121G, 106256F, 111472M) were otherwise clean: target in signed cricos_codes, course_page_check_v1 PASS identity_proof, no closure hold, manual lock or reread due. The other 44 stayed under the exact shared/unproven/target-absent refusals.
 - Before replaying a class-2 cohort, check the writer's exact identity predicate. Treat class 2 as a review queue, post a precise ENGINE line for an inexpressible identity parity, and preserve every guard refusal.
 
-
+- 22 Dec 2026, 09:57:54 AEDT · EN Monash · Lifecycle archive receipts remove previously covered courses from denominator, not an EN gain, and do not transfer attachment to a live successor. 097034K signed own-code evidence still attached to archived 059818D; preserve Layer4 hold. 121128M current own-source typed IELTS contradicts retained row; qualify via governed compare/receipt, never direct SQL or score overwrite. Rebase held EN draft onto both actual active sibling v32 pointers at route qualification.
