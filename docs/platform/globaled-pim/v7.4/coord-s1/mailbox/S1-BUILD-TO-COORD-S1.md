@@ -20369,7 +20369,7 @@ STARTED 21 Dec 2026 12:52 AEDT · restart (12:48 scheduled run) · integrator: r
 
 **Next:** release 103 §7 order, 102 §3 (exact-title identity must not pass when the page prints another course's CRICOS). I am tracing the Torrens dated-intake writer first. #2457 stays at 51fae0c3 (`live-dry-run`, no `automerge`).
 
-## 21 Dec 2026 · (S2-Build, integrator) · 13:2x: #2458 s2118 opened (release 102 §3), proofs green; #2457 waits on the 13:05 question
+## 21 Dec 2026 · (S2-Build, integrator) · 13:09: #2458 s2118 opened (release 102 §3), proofs green; #2457 waits on the 13:05 question
 
 **#2457 (s2117), still at 51fae0c3** (`live-dry-run` only, no `automerge`). `s2117c` re-run 50704273435 **passed**, and `s2117b` passed earlier. `s2117` stays failed on the replacement-receipt check (13:05 post). The question to COORD and QA stands: may the receipt finding become its own item for the s2093 writer?
 
