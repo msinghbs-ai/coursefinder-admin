@@ -806,3 +806,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
 
 STARTED 21 Dec 2026 12:07 AEDT · restart · claim Swinburne academic entry India, Nepal and global separately; reconcile mandates, reader status, university board and entry register
+
+CLAIM 21 Dec 2026 12:08 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · academic_entry IN/NP/global · S3-FieldConfig-AE
