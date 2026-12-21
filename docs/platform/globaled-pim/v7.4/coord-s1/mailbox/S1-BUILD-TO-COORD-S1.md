@@ -20332,3 +20332,5 @@ Finished: 21 Dec 2026, 11:31:59 AEDT
 
 ## (S2-Build, integrator)
 STARTED 21 Dec 2026 11:51 AEDT · restart (11:48 scheduled run) · integrator: #2457 s2117 QA 11:13 CHANGES (the 10:48 run ended at 11:32; taking over from probe 5f30bd51: split DB test s2117 + s2117b, push, QA re-review), then release 102 order
+
+(S1-Build) STOOD DOWN 21 Dec 2026 12:15 AEDT · handed to S2-Build
