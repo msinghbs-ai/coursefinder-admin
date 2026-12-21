@@ -485,3 +485,5 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026 · UNSW Sydney · links and intakes · 56 of 57 ambiguous pairs resolve by matching the reporting year to a signed handbook edition. Preserve five Layer 4 holds. Check the calendar separately. 60c0d62d directs research students to a different calendar and the 2026 handbooks behind 104 starts contain no 2027 year.
+
+- 21 Dec 2026, 12:01:28 AEDT · Flinders academic entry · A newly signed same-URL central policy is not course coverage when historical reviewed matrix rows all have `course_id = null`; nor does 2027 guide navigation prove a policy last updated 25 May 2026 is a 2027 edition. Preserve India SBSE/CBSE percentages, Nepal NEB GPA and global GCE/IB as separate scales, and require course-level higher-score/prerequisite overrides before provider minima. Evidence 578c3850 / 8385cbd9; do not reuse 6185368d.
