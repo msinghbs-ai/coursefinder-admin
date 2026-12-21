@@ -1284,3 +1284,5 @@ RESTART LINE: Notre Dame Australia dce54a01-39c1-4bdf-877d-b67da3afc81e | Englis
 Finished: 22 Dec 2026, 06:04:50 AEDT · AU53 11,384 courses; 10,288 existing overall covered, 1,096 gaps unchanged; 0 current EN; CSU older v7, 52 off; all 53 H reasons recorded; no gain, 0 new EN credits, reads, captures, AI or receipts.
 
 STARTED 22 Dec 2026, 06:46:15 AEDT · restart · English-only AU53: fresh mandate, mailbox and live reader/coverage checks; resume documented hand-on and material source/route changes
+
+HANDED-ON 22 Dec 2026, 06:48:52 AEDT · The University of Notre Dame Australia · English · 131/117/14 unchanged; 27 exact retained TOEFL P0 rows checked (27 active), no B6/current typed route; last record retained. Proceed to material lifecycle delta at UNSW; no replay.
