@@ -1233,3 +1233,5 @@ Finished: 21 Dec 2026, 17:31:57 AEDT
 
 
 STARTED 21 Dec 2026, 18:14:45 AEDT · restart · reconcile mandates, current releases and outstanding requests; execute eligible unclaimed university fields and verify receipts and consumers.
+
+CLAIM 21 Dec 2026, 18:16:55 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · fees only first, UA-32 explicit re-run after #2457/#2459 LIVE · S3-UniAdmit. No basic-field owner claim; preview can_run=true/open_run=null/zero capture and AI. v29 active/current. Links preflight 8 class2: 4 wrong CRICOS/superseded, one older build, one no printed code, two exact 121144M/121159D remain PENDING official_course_link Layer4 (7c0ca18a/dcaa2df2), not run. UA-21 specific Monash intake page-basis hold stays until QA proof; no intakes request. All fields before picture links 388/8/0/93/48/0; fees 328/0/1/160/48/0; intakes 302/5/26/155/49/0. 328 active 2027 international fee rows exact snapshot retained; 518 active 2027 intake rows hash 08804826ca2ae1cc6b186c870d288ff1 as out-of-scope control.
