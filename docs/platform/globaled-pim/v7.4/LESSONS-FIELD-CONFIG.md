@@ -450,3 +450,7 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 - 21 Dec 2026, 11:00 AEDT · Torrens identity and consumer check: `course_page_check_v1` can return `identity_proof/pass` for an exact-title binding while `own_code=false`, the stored identity lookup is empty and the signed page prints another CRICOS. Treat that as an engine identity defect, retain the wrong-code negative, and verify Website/Zoho exposure before hand-off. A title match must never override a printed-code disagreement.
 
+
+
+## 21 Dec 2026 — verify the live guard and correction request before replaying a held manifest
+- A hand-off or incident id is not evidence that the engine guard or governed correction has landed. Before replaying a held mapping manifest, read the live migration/function identity and the request/control registers. If the assigned-course identity guard and correction request are absent, preserve the failed control, record zero gain and do not spend another read on the same known failure.
