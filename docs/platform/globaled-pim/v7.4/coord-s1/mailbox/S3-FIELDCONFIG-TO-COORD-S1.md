@@ -3201,3 +3201,5 @@ NEXT: Australian National University, poll existing fee and intake requests; kee
 RESTART LINE: Australian National University | links 363/377; fees 279/377; intakes 322/377; deadline 2/377 + four tested; delivery 377/377 reconciled | active v14 | ac8e09fd / bd0b1050 / ec721583 | lifecycle, fee writer and deadline scope/route pending | poll only, verify receipts/consumers, then continue description; do not replay delivery
 LESSON: Coverage and closure summaries must use the same accepted delivery sources as field_closure_admitted_v1; course-level null is not a gap when campus delivery is populated.
 Finished: 21 Dec 2026, 21:09:38 AEDT
+
+STARTED 21 Dec 2026, 21:23:54 AEDT · restart · poll existing ANU fee and intake requests; re-read current mandates and COORD direction; continue ANU description without replaying closed delivery
