@@ -136,3 +136,56 @@ Reclaimed Western Sydney only. Link preference id 458 active at 12:24:47. Lane f
 Reclaim Western Sydney first. Check v33 independent activation. On activation preview and admit whole-university intakes using fieldconfig2, verify actual copy selection, receipts on the 60 missing dates and Website plus Zoho for three matched courses. Keep links separate until archive and generic cases are excluded at write time. No move to RMIT.
 
 HANDED-ON 21 Dec 2026, 12:35:49 AEDT · Western Sydney University · S3-FIELDCONFIG-2 · open, resume here.
+
+## S3-FIELDCONFIG-2 · 21 Dec 2026, 12:42 AEDT · active intake request
+
+COORD qualified and activated v34, verified byte-equivalent mapping to v33. Intake module active_version = 34. AE v32 untouched. Saved-version job a915672e-052b-48fb-a441-9410e023bc8e shows v33, 63 reused, 55 positive and two empty cases matched. No new hand-over.
+
+All 55 previews returned already_proven on the same URL. The guarded first choice differs from the tested ID for all 55 and is older in 45 cases. No rebind. The current **bound** evidence is usable for part of the cohort. Job ee8a7394-f7de-4804-ad19-ca4f45c5751f with saved v33 compared 102 distinct bound and rebind-choice IDs. The service skipped 57 filled items. 45 reads completed, all bound with matching hash. 40 courses have signed international proof with sole matching code, printed 2027 commencement and 44 dates missing before the write. Five still lack international proof. Ten bound copies were skipped. Preserve all 55 original controls above.
+
+Whole-university intake request cec2830c-fa00-4982-b902-0f7f2720d48b at 12:40:28 AEDT, unit 62512df8-ffc3-42ac-b66b-4c955ffef5f5, run d988ae25-2488-41bf-a21a-884cb5b72f90. Do not resubmit. Baseline 0/60 target dates retained and 117 historical checks. Website v3 and Zoho v3 (IN) matched before admission on 014002E, 021362M and 040992A. No Firecrawl use in this restart. No links submitted. Preview lists links, deadlines and fee schedules outside the container route.
+
+| Code | Bound evidence | Missing 2027 dates, signed before admission |
+|---|---|---|
+| 014002E | 32432393-6e1d-405d-b088-3a3a53cf9905 | 2027-03-01 |
+| 021362M | 33a27f1a-5d56-4df7-b430-8f07092a4f5e | 2027-06-21, 2027-09-13 |
+| 040992A | cb51ee3d-1e27-453b-9b14-bd58063011b9 | 2027-03-01 |
+| 041109C | 3166a22a-5e62-4faf-ad72-95ff63d42cc7 | 2027-03-01 |
+| 041113G | 6fde383b-7538-4ec5-8431-2794c6cecbfb | 2027-03-01 |
+| 044779G | 6ed910d1-0c18-44c1-88e3-59d8c9e7dd9d | 2027-03-01 |
+| 044818E | 0b2e2ebf-37cc-44df-848a-e9d27929f1c4 | 2027-06-21, 2027-09-13 |
+| 054066B | 9e592d98-c7fb-4367-8202-e1edaa479426 | 2027-03-01 |
+| 061591M | 3d157bc3-9b65-4386-8426-e607af24f8ee | 2027-03-01 |
+| 064562C | 5b823b40-0559-495f-a212-7425496496f2 | 2027-03-01 |
+| 067904F | e6296c56-0b54-4ced-8014-8843af4bdd38 | 2027-03-01 |
+| 067913E | 9075ad14-137d-4f4e-8463-da9c3f25bdcf | 2027-03-01 |
+| 074195E | 47b80f07-3537-4dde-ae11-ef29db52b094 | 2027-03-01 |
+| 075674D | 6265260b-8f26-4732-8328-8a4a11789616 | 2027-03-01 |
+| 079261D | f0168c45-7c35-4f75-8bce-8c3921afb2c8 | 2027-06-21, 2027-09-13 |
+| 079492M | e6ec3e04-3685-463a-9482-b67cea62f061 | 2027-03-01 |
+| 084080M | 0534791d-42e6-4b04-9c98-68e8ee1437cf | 2027-03-01 |
+| 084736J | 6152e057-f563-4c2f-8e5b-c678a028a05b | 2027-03-01 |
+| 087773B | 0f6433c0-8552-4fce-92f8-8cb47f0e3206 | 2027-03-01 |
+| 088712G | 04398a0c-ea7d-4801-9c41-945e81c95e65 | 2027-03-01 |
+| 088716C | 17dc3292-359f-4ac7-b8fb-da30384c662b | 2027-03-01 |
+| 089203J | 3930d47a-ba26-4d61-a91e-11cf1ee66220 | 2027-03-01 |
+| 089205G | 14517ac8-dc30-4afd-b443-ceb81238bedd | 2027-03-01 |
+| 089212G | 44ef81f5-26e9-48be-b26b-205e73f42bb4 | 2027-03-01 |
+| 089215E | cbf50f8c-56e6-4a9c-8ba6-c64802c3a9d6 | 2027-03-01 |
+| 089386G | 9bf887e6-050e-4198-a42d-902f80a43d50 | 2027-03-01 |
+| 089442E | 097b2b04-860d-4ed0-80cc-7d69bad9806f | 2027-03-01 |
+| 094541D | d4169f7b-37b4-4dbe-8a44-165f72aab069 | 2027-03-01 |
+| 095774A | 5afab970-0e07-437b-936a-a481b16f6cbd | 2027-03-01 |
+| 095799C | c733403c-5abc-428d-8fb7-2314bc56af0e | 2027-03-01 |
+| 096602B | 37eebac2-8cb8-488e-b35a-96eff27f7096 | 2027-03-01 |
+| 098262A | d0589dd1-6721-451a-9c7e-390ef907507d | 2027-06-21, 2027-09-13 |
+| 098472B | 55f15f4b-8824-40cd-9653-f7a61694e061 | 2027-03-01 |
+| 099363K | 38167a1c-b35e-4086-acb7-6b16927036f4 | 2027-03-01 |
+| 105744J | 3515de6d-7e03-447d-bae8-888617e6e626 | 2027-03-01 |
+| 105990F | 479d33bc-3e30-4952-ae14-20da2c1f1ec7 | 2027-03-01 |
+| 106080C | 3d785f7f-9546-4fa7-95f8-80e3f94cb1ef | 2027-03-01 |
+| 110873B | b95ae128-c4c0-447e-b301-95cbb7f54a2a | 2027-03-01 |
+| 113137K | a93a65e3-d117-4d07-9326-c9328f8b11fe | 2027-03-01 |
+| 113851F | 082a7124-7a02-4f81-9c8a-8ab3bff08480 | 2027-03-01 |
+
+International proof still false on this read for 041034F, 074199A, 089201M, 089438A, 107229A. Bound copies skipped by the service for 041159D, 044792K, 064020M, 084734M, 089429B, 097540C, 097591C, 109090K, 120236D, 121178A. No credit for any date until verified by receipt and read-back.
