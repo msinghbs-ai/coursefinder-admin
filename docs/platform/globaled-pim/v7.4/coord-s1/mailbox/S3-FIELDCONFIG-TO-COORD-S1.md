@@ -3451,3 +3451,6 @@ RESULT · Link gap remains 123 after the already recorded +85 closure; this cycl
 RESTART LINE: 22 Dec 2026, 04:43:46 AEDT · Flinders University remains the S3-FieldConfig claim. Admit now request f0ca9fc2-06f8-4171-bede-aafafd51bd85 / unit ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9 has a verified link result: 85 fills, 7 replacements, 224 unchanged, 92 governed receipts #444811–#444902, 3 chunks, 0 failed; samples #444811–#444813 match canonical, Website v3 and Zoho v3. Unit remains RUNNING/read on on-demand request 00ea553b-397c-4e0f-be74-d8f1c624cc40 for fees/intakes; poll status only and do not replay. Fresh reader/coverage: v30 current; 483 active; link gap 123 (+85 closed), fee gap 183, intake gap 329. Central fee schedule remains separate and blocked: provider_fee_rows=0, retained requests 1277218/1277591 terminal. Next: poll current unit to settlement, rerun FIELD-COVERAGE/FIELD-PICTURE, record any fee/intake movement; then await or act on fee-schedule persistence/retryability without replaying either terminal lineage.
 
 Finished: 22 Dec 2026, 04:43:46 AEDT
+
+
+STARTED 22 Dec 2026, 04:51:53 AEDT · restart · Flinders University: recheck fee-schedule persistence and retained-work retryability after the 03:56 restart line
