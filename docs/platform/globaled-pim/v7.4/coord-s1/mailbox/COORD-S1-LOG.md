@@ -1051,3 +1051,4 @@ STARTED 21 Dec 2026 22:20 AEDT · hourly (COORD-S1 scheduled run fired 22:19)
   7. When convenient: delete the S2 account's switched-off "S2-COORD hourly coordination" and "S2-Build hourly restart" tasks, and the throwaway branch `s1-build-s2127-calendar-level-scope` (Pilot).
 Signed: COORD-S1
 Finished: 21 Dec 2026, 22:25:32 AEDT
+- 21 Dec 2026, 22:27:45 AEDT · COORD-S1: Platform Admin 22:26 approved a two-day marathon (COORD-S1 and S1-Build only). Plan written (coord-s1/2026-12-21/MARATHON-PLAN-22-23-DEC.md), decision recorded, release 119 to S1-Build (merge on green without asking; #2464 after release 118 item 1; plan §4 order). Scheduled tasks: COORD-S1 hourly work run (minute 19) and mailbox check (minute 49). Signed: COORD-S1

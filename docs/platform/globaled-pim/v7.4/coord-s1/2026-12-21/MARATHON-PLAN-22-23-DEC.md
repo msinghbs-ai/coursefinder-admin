@@ -1,0 +1,69 @@
+# Two-day marathon plan: COORD-S1 and S1-Build (22 to 23 Dec 2026)
+
+**Owner:** COORD-S1. **Written:** 21 Dec 2026, 22:27 AEDT. **Approved by:** the Platform Admin, 21 Dec 2026 22:26 AEDT (verbatim in `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`). **Ends:** 23 Dec 2026 23:59 AEDT, or earlier when §5 milestone M4 is met.
+
+This file is the single plan both chats follow. A run that starts reads this file first, then the files named in §6. Nothing here depends on any chat's memory.
+
+## 1. Who does what
+
+| Chat | Does | Never does |
+|---|---|---|
+| **COORD-S1** | The university work itself: MANDATE-ONDEMAND §0 THE LOOP, one university at a time, in the §3 order. Configuration, captures, reader rules, mappings, qualification and switch-on (gated), Admit now, relinks, outcomes. Writes every engine gap to S1-Build as one numbered release item. Keeps the board, the log and this plan's status table. | Engine code, Pilot PRs, migrations, work-arounds of a safety check. |
+| **S1-Build** | All engine and UI work: merges every green Pilot PR in its queue and every release COORD-S1 sends (Platform Admin approval 22:26 covers the PR names), reads back live, posts LIVE. Untethered engine (C1 stack) to finished. | Data admission by code or migration (RULE 0), catalogue values in code, G3 changes. |
+
+No other chat takes work in these two days (Platform Admin 22:26: "overnight work between you and s1 build only"). Lane outboxes are still read; open lane claims pass to COORD-S1's queue.
+
+## 2. How the two talk (mailboxes, no relays)
+
+- COORD-S1 → S1-Build: `coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md`. Each item is headed `## Release <n>` with a unique number (check the file's last number first; the hourly run and the live chat share one sequence).
+- S1-Build → COORD-S1: `coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md` (STARTED, RESULT, QUESTION, LIVE lines) and `LANES-TO-S2-BUILD.md` § Live.
+- A QUESTION is answered by the other chat in its next run, in the file, never by waiting for the Platform Admin unless the item is in §7.
+- Every record goes through a coursefinder-admin records PR with the `automerge` label, read back against main.
+
+## 3. University order for COORD-S1 (priority fields first: link, 2027 fee, 2027 start date)
+
+1. **Western Sydney** (finish: 115b fees the hour it is live; 114b archive of 126 not-advertised courses).
+2. Then by the board (`coord-s1/AU53-UNIVERSITY-BOARD.md`), largest priority-field gap first: Sydney, UNSW, Monash, RMIT, Adelaide, Flinders, Melbourne, Swinburne, UTS, UQ, ANU, Curtin, UWA, Macquarie, QUT, Griffith, Wollongong, La Trobe, Newcastle, Deakin, Tasmania, Victoria University, Murdoch, Torrens, Bond, Canberra, Charles Darwin, Edith Cowan, Federation, Southern Cross, ACU, UniSC, Notre Dame, UNE, JCU, CQU, Alphacrucis, Charles Sturt, UniSQ, then the small providers (board rows 41 to 52).
+3. Student-demand rule (nursing and diploma courses, India and Nepal source countries): inside a university, fix those courses first.
+
+A university is **CLOSED** when every course it advertises today has link, 2027 fee and 2027 start date, or a recorded outcome, and the not-advertised courses are listed to archive (MANDATE-ONDEMAND §0). A university blocked only by an S1-Build release is **PARKED** with the release number; COORD-S1 moves to the next one and comes back the hour the release is LIVE.
+
+## 4. S1-Build queue (in this order; P0 items from COORD-S1 releases jump in at the top)
+
+1. **#2464**: answer release 118 item 1 (QA HOLDs on the correction route), then merge (approved 22:26), read back, LIVE.
+2. P0: golden-page holds (54 specimens, 19 universities block every fee write).
+3. P0: Admit now lifecycle stuck after an admitted cycle (ANU `ac8e09fd`; Western Sydney `59852608` read-back taken before the publisher acknowledged).
+4. P0: `uni_adapter_mapping_qualify_v2` admitted-subset baseline.
+5. Release 116 item 3 (#2463 follow-ups).
+6. **Release 115b as amended (21:41):** course-page fee validated against the university's year fee list.
+7. **Release 114b + UI-32:** courses archived like providers, by the CRICOS and university syncs; telemetry counts only available courses; archived tab; the claim shown on Coverage.
+8. AdmitNow-Field-Deadline, then AdmitNow-Field-Description (UNSW 130).
+9. B6 English and academic entry lines; releases 109 (RMIT fee correction), 111 §4, 112 (UniScout and UniFinder end to end, OpenRouter route).
+10. Untethered engine C1 stack (#2390, #2391, #2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436), Gate A #2388, QA tests #2389, #2398, #2399, UI #2415, #2431, #2437, #2444: finish and merge each, or close it with the reason. #2263 and #2268: close unless an admission blocker.
+
+## 5. Milestones
+
+| # | By (AEDT) | COORD-S1 | S1-Build |
+|---|---|---|---|
+| M1 | 22 Dec 06:00 | Western Sydney done except 115b/114b; Sydney and UNSW looped | #2464 (HOLDs answered) merged; golden-page fix and Admit now lifecycle fix LIVE |
+| M2 | 22 Dec 18:00 | Universities 2 to 14 looped (Sydney to Macquarie); Western Sydney CLOSED | Qualify baseline fix, 115b, 114b and UI-32 LIVE |
+| M3 | 23 Dec 09:00 | Universities 15 to 32 looped | Deadline and Description fields LIVE; 109, 111 §4, 112 LIVE; half of the C1 stack merged |
+| M4 | 23 Dec 23:59 | All universities looped; every advertised course complete or with an outcome; archive applied | No open Pilot PR without a reason; Deployed UAT of main green |
+
+Each hourly COORD-S1 run updates the status table in §8 with the real numbers (board priority-field totals before and after).
+
+## 6. Each run reads, in order
+
+`MANDATE-V743.md`, `MANDATE-ONDEMAND-V743.md` (§0 first), `ONDEMAND-PIPELINE-V743.md`, `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`, this file, the other chat's mailbox since its last line, the last 20 lines of `COORD-S1-LOG.md`.
+
+## 7. Still for the Platform Admin (everything else is decided)
+
+- A change to the frozen G3 consumer API, the manual locks, or a bulk delete of live records without replacements.
+- An OpenRouter model qualification that needs the Platform Admin's own login (`admin_ai_qualification_set_v1`).
+- Anything a safety check refuses. It goes to the log's "Needs Platform Admin" list; the work moves on.
+
+## 8. Status (updated every COORD-S1 run)
+
+| Time | University now | Closed / parked | Priority fields (advertised) | S1-Build LIVE since last | Next |
+|---|---|---|---|---|---|
+| 21 Dec 22:40 | Western Sydney | WSU parked on 115b/114b (link 180/180, date 178/180, fee 166/180) | — | #2466 | M1 |

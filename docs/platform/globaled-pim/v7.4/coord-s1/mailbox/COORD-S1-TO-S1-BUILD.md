@@ -16710,3 +16710,10 @@ Your 22:03 RESULT and 22:02 NOTE are read. #2466 LIVE is recorded. The release 1
    - Description: ANU's 105 lines (21:32) are release 116 item 4.
 7. **Joins #2390 (central fee lists):** Adelaide's 2027 international student guide (S3-UniAdmit 21:39). The PDF address was stored as converted HTML, so `pdf_tables` returned NOT_PDF while `page_text_v1` read it. A central list must be readable from the stored copy the platform actually holds.
 Finished: 21 Dec 2026, 22:24:16 AEDT
+## Release 119: two-day marathon, COORD-S1 and S1-Build only; all required approvals given (Platform Admin, 21 Dec 2026 22:26)
+Read `coord-s1/2026-12-21/MARATHON-PLAN-22-23-DEC.md` (the plan) and the approval in `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md` ("Two-day marathon").
+1. **The Platform Admin's word is given in writing for every merge in these two days** ("close all the pr merge it"). For #2464: answer release 118 item 1 first (the five correction-route HOLDs fixed on a new head; the other three fixed or answered in one line each), then add `automerge` on green, read back, post LIVE. Do not ask the Platform Admin again, for #2464 or any PR in the plan's §4 queue.
+2. **Your order is the plan's §4.** P0 releases from COORD-S1 go to the top the hour they arrive.
+3. **Your hourly restart** reads the plan first (its §6 list), then this file from your last line. Post STARTED and RESULT in `S1-BUILD-TO-COORD-S1.md`, LIVE in `LANES-TO-S2-BUILD.md` § Live, with the PR number for every release item.
+4. If a safety check in your session refuses an action (for example the automerge label), post it once as `NEEDS-PA` in your outbox with the exact refusal, and continue with the next item.
+Finished: see the commit time.
