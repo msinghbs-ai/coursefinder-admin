@@ -459,3 +459,15 @@ STARTED 22 Dec 2026, 04:40:42 AEDT · hourly restart · RMIT University (RMIT) �
 
 
 STARTED 22 Dec 2026, 05:39:22 AEDT · hourly restart · RMIT University (RMIT) · existing claim retained; prior request is settled; no duplicate; Western Sydney not replayed.
+
+## PROGRESS · S3-FIELDCONFIG-2 · RMIT University (RMIT) · 22 Dec 2026, 06:13:22 AEDT
+- Existing RMIT claim retained. `LANES-TO-S2-BUILD.md` § Live was read first; no new RMIT or Western Sydney route was posted, so Western Sydney and its 52 proved pairs were not replayed.
+- Live before/after: 507 active international courses; 388 catalogue URLs; 382 courses with active international 2027 fees; 276 with any 2027 intake; 265 with a dated 2027 intake. Fee golden checks stayed 0 held / 5 clear before and after.
+- Links remain unchanged: guarded refind found 11 ineligible RMIT search-result addresses, two multi-CRICOS conflicts, 165 without a proved page and two current-page-proven. No binding was applied.
+- Stored-page fee solve completed without capture. Draft v28 was correctly refused by the qualification gate on two admitted amount conflicts and two total-versus-annual basis conflicts. Narrowed cumulative v29 preserved the existing page-year mechanism, added only the two proved RMIT annual-card structures, kept 088786M/111188D amount conflicts and 103219B/118028H basis conflicts empty, and preserved negative controls 080227G/119035A.
+- Full version-bound read accounted for 364 logical pages: job `59496e90-9f7d-4c5f-973a-6fcba6fe6559` read 356 fresh and job `1d1fc10e-281c-4f27-9266-ab131fcb0fc0` reused eight exact signed results; zero failures. Qualification compared 276 pages and passed fees with 164 agreements, zero amount disagreements and zero period disagreements, producing v30. Fees v30 was activated from v27 on build `c769bd8e2940`; intakes remained v20 because the unrelated intake module did not pass.
+- Governed fee admission returned 250 unchanged rows on the fresh job and four unchanged rows on the reuse job, with zero new, held or out-of-scope writes. Coverage therefore stayed 382; gain 0 courses.
+- Signed exact controls retained: 079595D and 079932C A$41,280 annual; 092331G and 115036K A$47,040 annual. Each quote is stored with its evidence; Website v3 and Zoho v3 both read the same 2027 amount and annual basis for all four controls.
+- No Firecrawl window or source capture was opened: 0 capture credits. Stored-page reader estimate for this restart is US$0.397.
+- Keep RMIT and continue the §0/§1g ladder for remaining links → fees → intakes. Intake configuration remains held by three comparison pages without page text and one unmatched admitted intake date. Adelaide remains next only after RMIT closes.
+
