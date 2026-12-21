@@ -3078,3 +3078,5 @@ RESTART LINE: UNSW Sydney | deadline next after intake year-proof hold | fees/in
 - No draft save, qualification, activation, Admit now request, receipt or consumer change. Google Sheet readback verified at UNSW 2027 row 1104 and Field Configuration AU53 row 8. Move to academic entry.
 
 RESTART LINE: UNSW Sydney | academic entry next | fees/intakes active v28; intake v29/v30 held; deadline 497fcf84 job dad7f618 proves source but registered table_column_roles/weekday_names route absent; confirmed gains 41 | 335 academic-entry gaps; preserve existing rule #267 and course-level overrides | inspect current academic-entry evidence/rules and test only exact current 2027 own-source cases; keep deadline and 2026 Handbook intake holds; no self-qualification
+
+STARTED 21 Dec 2026, 18:19:40 AEDT · restart · resume UNSW academic entry from the deadline route hold; inspect the current AER configuration, exact 2027 entry evidence and the largest recoverable cohort
