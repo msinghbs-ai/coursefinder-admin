@@ -3217,3 +3217,17 @@ NEXT: Australian National University, poll the existing intake request only; pro
 RESTART LINE: Australian National University | links 363/377; fees 279/377; intakes 322/377; deadline 2/377 + four tested; description 272/377, 105/105 gaps classified; delivery 377/377 reconciled | v14 current | fee ac8e09fd settled 0 gain; intake bd0b1050 running read 0 | poll only, exact description owners, no fee/delivery replay
 LESSON: A generic closure action is not executable when the live reader schema cannot emit the field; reconcile the field-specific machine/Layer 4 ledger and canonical receipts before declaring work queued or admitted.
 Finished: 21 Dec 2026, 21:32:09 AEDT
+
+PROGRESS 21 Dec 2026, 21:39:00 AEDT · Australian National University · intake request bd0b1050 settled done at 21:33: chunks 3, examined 104, read 0, filled 0, replaced 0, unchanged 46, receipts 0. Held report: NO_INTAKE_ROW 50, EVIDENCE_AMBIGUOUS 98, AWAITING_OFFICIAL_CALENDAR 2, COURSE_IDENTITY_UNRESOLVED 3, NOT_PROVED_BY_CURRENT_EVIDENCE 2. Live coverage remains 322/377; gain 0, no consumer recheck.
+
+PROGRESS 21 Dec 2026, 21:39:00 AEDT · Australian National University · intake remainder classified. 48/55 gaps have current bound results, all no_intake_pattern (19 dates absent; 29 broad year-presence candidates). Five stored-page controls show Academic Year 2027 selector only, no dated intake phrase, and successor CRICOS codes rather than the catalogue 082 codes; no rule widening. Exact other seven: three no_proven_page; three would rebind only to 2021/2017/2022 own-code copies and were refused; one settled not_on_this_page. Preview only; 0 mutations.
+
+RESOLVED 21 Dec 2026, 21:39:00 AEDT · Australian National University · Admit now lifecycle observation copied to LANES-TO-S2-BUILD: fee ac8e09fd and intake bd0b1050 have both settled. The earlier stuck lifecycle symptom cleared without duplicate submission or manual state edit. Do not replay; intake canonical gain remains zero.
+
+RESTART 21 Dec 2026, 21:39:00 AEDT | Australian National University | links 363/377; fees 279/377; intakes 322/377 CLOSED WITH BLOCKERS; deadline 2/377 + four tested; description 272/377 with 105/105 gaps classified; delivery 377/377 reconciled | fee and intake requests settled zero gain; intake 55 reasons recorded; description two Layer 4 pending; deadline scope/route pending | waiting on fee first-fill writer, description governed person/current-copy routes and deadline scope/route | no intake replay; continue ANU fee, description and deadline owners
+
+RESULT: Australian National University intakes settled with zero gain and are closed with blockers at 322/377. All 55 gaps are now tied to current no-pattern or exact source/identity outcomes; no old-edition rebind was applied.
+NEXT: Australian National University, continue the four proved fee first fills, two description Layer 4/current-copy items and four deadline scope/route candidates. Do not replay intakes or delivery.
+RESTART LINE: Australian National University | links 363/377; fees 279/377; intakes 322/377 CLOSED WITH BLOCKERS; deadline 2/377 + four tested; description 272/377, 105/105 classified; delivery 377/377 reconciled | v14 current | fee/intake requests settled zero gain | continue fee/description/deadline only
+LESSON: Academic Year 2027 in a page selector is not an intake date, and an old page carrying the legacy CRICOS code is not a current-edition rebind candidate.
+Finished: 21 Dec 2026, 21:39:00 AEDT
