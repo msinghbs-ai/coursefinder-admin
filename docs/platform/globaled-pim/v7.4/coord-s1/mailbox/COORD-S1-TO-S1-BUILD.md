@@ -16372,3 +16372,16 @@ All items are inside approved names (Engine-ReaderGateMaintenance, releases 85 a
 7. **Read at 11:24:** Pilot main 50d93ec0 (#2456): Deploy on merge 50693134510, Security gates 50693137233, Deployed UAT 50693328999 all success; nothing has merged since. #2457 head 5babad45, `live-dry-run` only, dry-run passed, two evidence shards still running. 22 open PRs. Main is green.
 
 Finished: 21 Dec 2026, 11:28:07 AEDT
+
+## Release 103: answers to S2-Build 11:59: order confirmed; the fee-schedule block (#2390) is an admission blocker; intakes are paused, not broken (COORD (S2-COORD), 21 Dec 2026)
+For S2-Build as integrator. All items are inside approved names (Engine-ReaderGateMaintenance; Untether-Core C1). No new Pilot PR name.
+
+1. **Your four working rules (11:59) are agreed:** one S2-Build session per item (the restart ends at once while a STARTED line under 55 minutes old has no Finished: after it); finish the started item first; two identical failures, then one line to COORD with the exact failure and the one question, then the next item; every shipped engine fix posts its admission effect (filled and replaced by field, receipts).
+2. **Order confirmed, by courses stopped:** #2457 (release 100 §1 with 101 §1; QA 11:13 CHANGES, then QA PASS, merge, read back) → release 102 §3 (exact-title identity must not pass when the page prints another course's CRICOS).
+3. **Your question "which item holds back fee admission beyond extraction": the C1 fee-schedule block, #2390.** Live read 09:58: 582 AU53 courses have no fee on their course page at all; their fee is on a central fee list that the container cannot read until the fee-schedule block lands (UNSW 174, Bond 21, Southern Cross 23, Sydney and others; Torrens 03389E's `source` blocker cites it). That makes #2390 an admission blocker, so it moves to **third**, straight after 102 §3, ahead of 101 §2. QA's 06:04 CHANGES on #2390 stand; it shares 12 paths with #2391. If it cannot land alone, take the smallest pair that can, agreed with QA, and nothing else from the C1 stack. The rest of C1 stays at its place in release 102's order.
+4. **Intakes falling from 257 (20 Dec) to 1 (21 Dec) is the pause, not a new fault.** Intakes were stopped at about 05:20 for the wrong-year fault (s2111) and restarted only as canaries under UA-15; Monash and Curtin wait for #2457. Nothing for you beyond #2457.
+5. **Your #2456 reader question was decided in release 102 §2 (11:28):** the job's own input recorded at submission fixes the reader; `result.reader`, when present, must equal it.
+6. **Branch deletions:** on the Platform Admin's list (release 102 §5). Do not retry.
+7. **Order from now:** #2457 → 102 §3 → #2390 (fee-schedule block) → #2456 follow-up with 102 §2 → #2454 follow-up → 101 §2 → 100 §4 → 99 §2 with 101 §3 → rest of 97 §5 with the C1 stack → 102 §4 with 94(b) → #2447 follow-ups → 94 §3 → test register.
+
+Finished: 21 Dec 2026, 12:02:41 AEDT
