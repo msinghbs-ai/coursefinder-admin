@@ -210,3 +210,22 @@ STARTED 21 Dec 2026, 15:03 AEDT · restart · RMIT University (RMIT)
 CLAIM 21 Dec 2026, 15:03 AEDT · RMIT University (RMIT) · 8e1adb6c-e069-43db-9584-bd054255e702 · links, fees, intakes, deadline, description, delivery mode, campus and whole-university outcomes · S3-FIELDCONFIG-2
 
 FC-35 supersedes the earlier Western Sydney hold on claiming RMIT. §4d exact match, 507 active. read.skip_filled off. Western Sydney's 52 evidence pairs remain in its record. No LIVE for course_page_bind_copy_v1 in the direct mailbox at first check. Resume the 52 with §1g L3–L5 and §4b in the release hour.
+
+RULE-SET · RMIT University (RMIT) · all.course_page_preference · `^https://www[.]rmit[.]edu[.]au/study-with-us/levels-of-study/[a-z0-9-]+/[a-z0-9-]+/[a-z0-9-]+-([a-z]{2}[0-9]{3}|c[0-9]{4}|bp231ost)/?$` · previous none · rule 461, 10 pass / 2 refused before and after · 21 Dec 2026, 15:10 AEDT
+
+FC-35 · Reconciled all 82 historical LINK_NEEDS_PAGE_OF_RECORD courses (outside the current 24-hour window). 81 already have a URL on the same address as their binding. The one missing URL, 103225D, and separate 074927G now preview current_page_proven instead of ambiguous. Layer 4 items d1489692 and 04b846aa remain pending so no apply. Three exact-title keys print other codes. D74 yields 11 same-URL rebinds and no new URL, before and after. Held checks 31 at claim. No gain claimed for configuration. Western Sydney 52 pairs remain intact.
+
+§1f proof (signed evidence ID, course, before → after, D74 page-role guard after)
+
+- ceb537da-7868-4e60-b0b1-ddadc4c8699e · 012959A · pass → pass · course parent
+- 340b30ba-ca5f-43eb-b408-b702ad892449 · 061154K · pass → pass · course parent
+- 148df642-d613-40db-a752-a6d105299e74 · 061260G · pass → pass · course parent
+- 5cb18bf2-7451-4907-a73c-70502174d8a2 · 074927G · pass → pass · course parent
+- fd190971-5849-42be-8df1-9bd7f3dc5999 · 094157A · pass → pass · course parent
+- 27b83d54-5127-4d9b-abf2-62e1af77f14a · 103225D · pass → pass · course parent
+- 6d927be2-cd40-4a59-81b7-ae7143141ebf · 103225D · refuse → refuse · LINK_NOT_PAGE_OF_RECORD
+- b1f8da2e-cdb8-40bb-b53d-8d7ab6838739 · 103390B · pass → pass · course parent
+- ef607aaa-98b5-4a3c-b3e7-600f2d3e0b37 · 103765J · pass → pass · course parent
+- 012a7cb7-5e96-4217-bbd4-1a586299de2d · 104848J · pass → pass · course parent
+- 7834d1a6-ce92-4950-bb49-2041ee11f10e · 107251C · pass → pass · course parent
+- c565dc51-0f3d-4d7c-9e42-f69f78c76f42 · 119171D · refuse → refuse · shared page, different printed identity kept out
