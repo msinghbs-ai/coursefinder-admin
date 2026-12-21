@@ -749,3 +749,4 @@ STARTED 21 Dec 2026 16:21 AEDT · hourly (COORD-S1 scheduled run fired 16:19)
   - Removed: "restart S1-Build" (alive since 15:39); throwaway-branch deletions and GitHub run 50704266391 (COORD-S1 16:24: not his to do; branches stay, Build handles them).
 Signed: COORD-S1
 Finished: 21 Dec 2026, 16:28:25 AEDT
+- 21 Dec 2026, 16:46:17 AEDT · COORD-S1: Platform Admin 16:45: S1-Build owns every open Pilot PR and merges on its own green proofs; S3-Build QA is advisory. Recorded in MANDATE-V743 §3, V743-DECISION-AUTHORITY, S1-Build standing order, S3-Build, BUILD-QA-DIRECT. Release 110 to S1-Build: the four P0s, release 109, #2390, then one decision on each of the other 19 open PRs today (close #2263 and #2268 unless an admission blocker). Signed: COORD-S1

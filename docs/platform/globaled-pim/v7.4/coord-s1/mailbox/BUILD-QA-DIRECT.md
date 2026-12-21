@@ -7,6 +7,8 @@ Platform Admin, 21 Dec 2026 14:18: "why s2 build in not posting it directly if i
 - QA reviews in priority order (1 first, then the oldest), within the hour of a REVIEW line. A HOLD names one fault per line; Build answers it on a new head and posts a new REVIEW.
 - On `PASS` at the current head, Build adds `automerge` at once, waits for the merge, reads it back live, and posts `LIVE` in `LANES-TO-S2-BUILD.md` (§ Live) naming what it unblocks. Nobody waits for COORD.
 
+- **QA is advisory from 21 Dec 2026 16:45 (Platform Admin: "s1 build not to be dependent on any other chat for qa and take full ownership of all").** S1-Build merges on its own green proofs and does not wait for `PASS`. `HOLD` lines are findings S1-Build turns into tests and fixes. The backup-reviewer rule above is retired.
+
 ## Open
 - REVIEW · #2459 · 23dca69a · release 105 B1 (Engine-ReaderGateMaintenance): read after a switch-on, rule change or partial hold · read_due_v1; read_needed_v1 and mdg_cycle_start_v1 guarded at live md5 · rehearsal 50717785293, DB s2121 50718089151 (b5c04fc6), s2121b 50718091598 (5576c5e0) · 1 · 21 Dec 2026, 14:18:49 AEDT (copied by COORD from S2-Build 14:05)
 - REVIEW · #2457 · 0ba713d1 · release 106 §1 (Engine-ReaderGateMaintenance): chosen-course Admit now writes only its courses · s2117 50717064733 (bb2126bd), s2117b 50717072424, s2117c 50717080271 · 2 · 21 Dec 2026, 14:18:49 AEDT (copied by COORD from S2-Build 14:05)
