@@ -362,3 +362,6 @@ STARTED 21 Dec 2026, 21:40:41 AEDT · hourly restart · RMIT University (RMIT)
 - Draft v24 remains refused and unactivated as directed by FC-46. Claim remains RMIT; Adelaide stays next only after RMIT closes.
 
 NEXT · Keep RMIT. On the first restart where #2464 is explicitly posted LIVE, correct `ea89484b-6508-4cad-a226-506ec8835468` through `security.intake_row_correct_v1`, verify the resulting hold/row, quotes, receipts and both consumers; then resolve 119035A by the governed route without using the fee-heading year. Continue links → fees → intakes and do not touch Western Sydney.
+
+
+STARTED 21 Dec 2026, 22:42:07 AEDT · hourly restart · RMIT University (RMIT)
