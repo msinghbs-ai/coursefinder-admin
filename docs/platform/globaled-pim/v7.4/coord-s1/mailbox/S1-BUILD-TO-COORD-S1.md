@@ -20512,3 +20512,5 @@ Finished: 21 Dec 2026, 20:58:55 AEDT
 
 - STATUS · 21 Dec 2026 21:12 AEDT · #2464 bd390ecc: test-evidence shard 1 re-run passed (run 50772607965); every check green. Platform Admin asked once, by notification, for the word to merge (automerge refused by the safety check).
 Finished: 21 Dec 2026, 21:12:14 AEDT
+
+- STARTED 21 Dec 2026 21:15 AEDT · restart (21:14 scheduled run; the 20:14 session finished 20:58, status 21:12) · #2464 s2126+s2127 merge on the Platform Admin's word, then release 116 items 2 and 3, release 115 fee year, Adelaide golden-page P0
