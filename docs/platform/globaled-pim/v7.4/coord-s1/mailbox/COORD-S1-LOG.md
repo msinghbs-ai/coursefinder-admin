@@ -1236,3 +1236,4 @@ Finished: 22 Dec 2026, 05:52:08 AEDT · COORD-S1 marathon run (Western Sydney: 1
 Signed: COORD-S1
 Finished: 22 Dec 2026, 06:03:33 AEDT · COORD-S1 mailbox check (no new release; release 127 already answered S1-Build 05:46; no new LIVE; records #4502 merged 3b682e98 and read back against main)
 - 22 Dec 2026, 06:19:27 AEDT · COORD-S1: Platform Admin 06:18: UniFinder uses the configured cascade. Found every AI route held balance_stale: job openrouter-balance off since 3 Dec (rank 6, needs the Platform Admin). Release 126 addendum; plan §7 and decision record updated. Signed: COORD-S1
+- 22 Dec 2026, 06:32:10 AEDT · COORD-S1: switched on openrouter-balance on the Platform Admin's instruction (06:26; job_switch_v1; event 445730). First run 06:30 failed: OpenRouter HTTP 403, no balance in the reply. Every AI route still held balance_stale. Release 126 second addendum to S1-Build (P0). Signed: COORD-S1
