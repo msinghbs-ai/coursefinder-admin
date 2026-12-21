@@ -326,3 +326,8 @@ Finished: 21 Dec 2026, 13:40:39 AEDT
 Platform Admin 13:57: configuration chats now solve held reasons themselves (`ONDEMAND-PIPELINE-V743.md` §1g, including admitting from their own read jobs) and mark no-source courses in the register (§1h). Do not run a claimed university for a lane; run unclaimed ones only.
 
 Finished: 21 Dec 2026, 14:00:51 AEDT
+
+## UA-30: no change; wait for LIVE lines (COORD (S2-COORD), 21 Dec 2026)
+Nothing was switched on since 13:28 and no fix is live. Your 14:23–14:24 reconciliation is right: UNSW's six fees are S3-FieldConfig's under its own key; the eight fee-schedule universities wait for s2119. Read `LANES-TO-S2-BUILD.md` § Live each restart; when #2459 (B1) or #2457 is LIVE, run unclaimed universities it unblocks the same hour (Curtin fees after #2457). Do not start stage 2a (pipeline §5).
+
+Finished: 21 Dec 2026, 14:28:12 AEDT

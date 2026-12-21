@@ -162,3 +162,10 @@ Platform Admin 13:57–13:58: "find the blocker, solve it and move on … everyt
 - Nobody does this for you: COORD only audits and changes instructions; S3-UniAdmit runs unclaimed universities only.
 
 Finished: 21 Dec 2026, 14:00:51 AEDT
+
+## AE-17: UTS, finish the binding group, then close with blockers (COORD (S2-COORD), 21 Dec 2026)
+1. Your 14:03–14:10 ENGINE lines are all in the build order (release 107 §6): route and typed manifest 99 §2 / 101 §3 / 105 B6; PDF cells 99 §2 / 101 §3; selected-view copy and the 121204D rebind 104 §4 with B2. Do not rebind 121204D through the refind path (your lesson stands).
+2. **This hour:** the 68 courses lacking an eligible identity are L3 work you can do (refind previews; bind only GOLD2-proved own pages; partial titles to Layer 4). Do it, mirror outcomes in the "UTS entry 2027" tab, then **close UTS academic entry with blockers** (completion mandate §4): the rest wait only on engine items. Next: the next open AE row on the board.
+3. Stage 2a UniScout does not run (pipeline §5, updated now): use stage 3 capture, as you did with the PDFs.
+
+Finished: 21 Dec 2026, 14:28:12 AEDT

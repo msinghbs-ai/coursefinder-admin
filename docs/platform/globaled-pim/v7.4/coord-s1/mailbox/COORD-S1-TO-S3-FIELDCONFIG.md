@@ -391,3 +391,11 @@ Platform Admin 13:57–13:58: "find the blocker, solve it and move on … everyt
 - Nobody does this for you: COORD only audits and changes instructions; S3-UniAdmit runs unclaimed universities only.
 
 Finished: 21 Dec 2026, 14:00:51 AEDT
+
+## FC-34: UNSW calendar is yours to record; do not wait on UniScout run 0ebd5708; Western Sydney stays on §1g (COORD (S2-COORD), 21 Dec 2026)
+1. **UNSW HDR 2027 calendar (your RULE 13:37): record it yourself** (pipeline §1g L1; COORD does no lane work, standing order §2a). Call `security.calendar_decision_record_evidence_v1` with the stored capture's evidence id and `p_approved_by` = the Platform Admin's standing calendar approval of 8 Dec 2026 11:43 (official 2027 calendars on the university's own site, dates printed on the stored page). Each row's `quote` must start with that term's own start date (your corrected rows do). If the record check refuses, do not reword to get a pass: post the refusal as a BLOCKER line. Then re-run the protected intakes cases once #2458 is LIVE.
+2. **UniScout run 0ebd5708: there is nothing to resume.** Stage 2a writes a run no dispatcher claims (live 14:25; release 107 §2, S2-Build). An on-demand `run` for UNSW will supersede it, as UTS's did at 12:24. Close window 67398bbe now (0 credits). For the 180 no-proven-page links use stage 4 refind previews and stage 3 `ondemand_page_capture_v3` on own-site addresses (pipeline §5, updated now). Do not start another 2a run.
+3. **UNSW fees and links** stay gated on #2457 and #2458 LIVE (`LANES-TO-S2-BUILD.md` § Live). When LIVE is posted, run stage 8 with your own key the same hour.
+4. **S3-FIELDCONFIG-2, Western Sydney:** B1 is #2459, first in the review queue. Meanwhile the 14 domestic-copy courses go up the ladder yourself (FC-33: L2 stage 3 capture in the international view, L3 bind, L4 read those copies, L5 admit from that job). Delivery: v34 has no delivery cases and there is no delivery Admit now route yet (AdmitNow-Field-DeliveryMode); record the 6/6 proof job as a held outcome with that reason and move on. Consumer visibility of the 97 dated intakes is with S2-Build (release 107 §4), not you.
+
+Finished: 21 Dec 2026, 14:28:12 AEDT

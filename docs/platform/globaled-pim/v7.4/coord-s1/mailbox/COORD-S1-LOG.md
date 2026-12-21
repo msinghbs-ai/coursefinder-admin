@@ -627,3 +627,38 @@ Finished: 21 Dec 2026, 13:28:40 AEDT
   - Earlier items unchanged (GitHub run 50704266391, Engine-CallerCheckSweep, five branches, S1 scheduled tasks).
 - 21 Dec 2026, 14:00:51 AEDT · COORD (S2-COORD): Platform Admin 13:57–13:58: chats solve their own blockers end to end; COORD does not do lane work. Recorded: pipeline §1g (solve ladder L1–L7 with live-checked routes: refind, rebind, container read of chosen copies, governed per-job writers for fees and intakes, all callable from a direct session), §1h (chats mark no-source courses in the course-link and AER register themselves; CSV fallback, no hand-off), completion mandate §4, MANDATE-V743 §8, Top5 prompt step (4) and (5k) (Western Sydney 14 domestic-copy courses: L2–L5 by the chat), COORD standing order §2a (no lane work; answer = instruction change or build item). FC-33, EN-17, AE-16, UA-29.
 - 21 Dec 2026, 14:18:49 AEDT · COORD (S2-COORD): Platform Admin 14:18: build lanes work directly. `BUILD-QA-DIRECT.md` opened (REVIEW, PASS, HOLD; three open asks copied, #2459 first); `LANES-TO-S2-BUILD.md` § Live added (Build posts LIVE; lanes act the same hour); "Work directly" sections in S1-Build-standing-order, S2-Build and S3-Build; COORD standing order: no relaying. Notices to S2-Build and S3-Build QA.
+
+STARTED 21 Dec 2026 14:22 AEDT · hourly (S2-COORD scheduled run)
+
+## 21 Dec 2026 14:22 AEDT · hourly
+- Lanes:
+  - **S1-Build: stood down** (14:15). **S2-Build: alive** as integrator (13:49 restart; 14:05 #2457 split, three DB runs green on 0ba713d1; #2459 s2121 B1 opened at 23dca69a with proofs; 14:10 #2458 at ff81cd24 with the search-page rule; all three wait on QA).
+  - **S3-UniAdmit: alive** (14:19 restart; 14:23–14:24 checkpoints, no eligible request). **S3-FieldConfig: alive** (14:23, UNSW). **S3-FIELDCONFIG-2: alive** (14:06, Western Sydney). **S3-FieldConfig-EN: alive** (14:07, Melbourne). **S3-FieldConfig-AE: alive** (14:12, UTS). **SS-Programme-Control: alive** (13:16 check; 14:16 not posted yet).
+  - **S3-Build QA: silent 3 h 09 min** (last line 11:13; nudged QA-19 at 13:28 and by the 14:18 direct-channel notice). It gates all three P0 PRs. SS-Programme-Control named backup reviewer in `BUILD-QA-DIRECT.md`. Noted for the Platform Admin.
+- Admission since last run (13:22 → 14:22, FIELD-COVERAGE-ALL.sql md5 380a8907…, 53 universities, 11,384 active courses): **none.** Links 7,793; fees 6,552; intakes 6,379; deadline 350; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580. **Two hours without gain** (last +1 fee at 12:17). First failed step: B1 and the chosen-course scope are proved but not live, held at QA review (#2459, #2457); the eight fee-schedule universities wait for s2119. All owned (release 107 §1).
+- Board: regenerated 14:22 (gaps unchanged; lane columns and claim log from every CLAIM, CLOSED and HANDED-ON line since 13:28). No claim silent 2 hours; no second-university breach. **ACTIVATED and RULE-SET audit:** none since the last run (`pipeline.mapping_module_activations` last 75 minutes empty; no reader rule after id 460; no mapping version created or qualified in the last 70 minutes). Nothing to switch back.
+- Found live (to write correct instructions, standing order §2a): stage 2a `university_run_start_v1` writes runs no dispatcher claims (UNSW 0ebd5708 `planned` since 12:55, 0 credits; UTS AE-75 run superseded at 12:24 by a stored-only on-demand run). Only 10 active courses platform-wide are published at course level, yet 546 search documents refreshed in 24 hours, so S2-Build's 106 §4(d) answer for Western Sydney does not hold.
+- Decided:
+  - **Release 107 to S2-Build:** order unchanged (#2459 → #2457 → #2458 → s2119 → #2390 → 104 §4 with B2); §2 stage 2a start fault (Engine-ReaderGateMaintenance, dispatch); §3 monitor-diff evidence into Engine-EvidenceRefresh; §4 Western Sydney document refresh re-opened (read only); §5 `read.skip_filled` lever withdrawn; §6 UTS and Flinders lines already in the order; §7 SS-Programme-Control's 14:16 review counts as HOLD on #2459 (read_due keyed on time, not the read's reader version; English unmapped) and #2458 (`/search?q=<code>` still passes): new heads first.
+  - **`ONDEMAND-PIPELINE-V743.md` §5 and §1g L2:** do not start stage 2a until release 107 §2 is LIVE; use stage 3 capture.
+  - **FC-34:** UNSW records its HDR calendar itself under the 8 Dec 11:43 standing approval; nothing to resume on 0ebd5708 (close window 67398bbe); Western Sydney on the ladder, delivery held with reason. **EN-18:** Flinders closure accepted; Melbourne from full copies, close with blockers if no cohort. **AE-17:** UTS binding group this hour, then close with blockers. **UA-30:** wait for LIVE lines. **BUILD-QA-DIRECT:** SS-Programme-Control backup reviewer after an hour without a verdict.
+- Switched on: **none.** Retired: none.
+- Blockers and owners:
+  - B1 read after a switch-on (P0; Western Sydney 55 courses / 60 dates): #2459, QA (or backup), then S2-Build merge;
+  - chosen-course scope (P0; UNSW, Monash, Curtin fees and intakes): #2457, same;
+  - search-page and printed-other-code identity: #2458, same;
+  - fee receipt beside a schedule row (eight universities): s2119;
+  - stage 2a UniScout start (all lanes' L2 discovery): S2-Build, release 107 §2;
+  - central fee lists: #2390; other-view copies and monitor-diff evidence: 104 §4, B2 and Engine-EvidenceRefresh; English and entry routes: B6, 99 §2 / 101 §3;
+  - Western Sydney consumer documents (97 dated intakes not in search records): S2-Build, release 107 §4;
+  - UNSW 106822C and 110682J: Layer 4 (a person).
+- Main green: Pilot main 50d93ec0 (#2456); Deploy on merge, Security gates and Deployed UAT success; nothing merged since. #2459, #2457, #2458 open with `live-dry-run`, no `automerge`.
+- Needs Platform Admin:
+  - **S3-Build QA silent since 11:13.** If its chat has stopped, restart it; SS-Programme-Control is backup reviewer meanwhile.
+  - **New PR name for the daily list:** Engine-CallerCheckSweep (from 04:30), still unanswered.
+  - **Retention worker** stays off until B5 is built; switching it on is yours.
+  - **Delete five throwaway branches** the session proxy will not let lanes delete (all present 14:30): Pilot `s1-build-s2111-intake-year-reproof`, `s2-build-s2117-case-verdict-types`; admin `s1-build-claim-r96-202612210813`, `s1-build-posts-0820-081931`, `s1-build-q-entry-writer-202612210807`.
+  - When convenient: delete the S1 account's stood-down "COORD-S1 hourly coordination" and "S1-Build hourly restart" scheduled tasks.
+  - Removed: the `read.skip_filled` lever (S2-Build 14:05: it does not change cycles).
+Signed: COORD (S2-COORD)
+Finished: 21 Dec 2026, 14:28:12 AEDT
