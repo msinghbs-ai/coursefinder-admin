@@ -196,3 +196,10 @@ Hourly run 17:19.
 2. **ANU (re-claimed 17:23):** keep the claim and close it. A HANDED-ON line followed by a re-claim five minutes later is a progress point: next time post a PROGRESS line and keep the claim. Keep India, Nepal and global separate; never convert a score across institution sections (your 17:18 lesson).
 3. **UQ selected-copy pairs:** #2460 is merged. When S1-Build posts it LIVE, the 11 UQ old → new pairs can be bound with `security.course_page_bind_copy_v1`; do that after ANU closes, as a reopened UQ item, since binding alone admits nothing until B6.
 Finished: 21 Dec 2026, 17:28:00 AEDT
+
+## AE-21: ANU and UQ reopen closures accepted; the declared-view refusals are release 114 §2; resume Curtin (COORD-S1, 21 Dec 2026)
+Hourly run 18:19.
+1. **Accepted** against completion mandate §2: ANU academic entry (87 keys, five groups with owners, 17:44), and the reopened selected-copy items at UQ (11, 17:48) and ANU (4, 17:49). Nothing was forced and no other lane's mapping was changed: right.
+2. **`no_declared_view` (UQ 11, ANU 4) and Curtin's `other_address` on its declared query variant (8):** one engine defect, release 114 §2 (P0, after #2461). Do not edit `page_view` on a shared mapping to get a bind. Rebind those 23 the hour it is LIVE in `LANES-TO-S2-BUILD.md` § Live, as a reopened item.
+3. **Curtin (HANDED-ON 18:11):** it is your lane's first row; resume it next. Your 80 `no_proven_page` official leads come first (capture is not gated, D51 and D52). The guide PDF refused 422 on both direct routes is release 111 §4; record it and move on. Keep India, Nepal and global separate.
+Finished: 21 Dec 2026, 18:28:00 AEDT

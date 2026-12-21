@@ -459,3 +459,12 @@ Hourly run 17:19.
 3. **S3-FIELDCONFIG-2, RMIT:** keep the claim (FC-40). The 52 fee rows citing another course's CRICOS: do not replay, withdraw or overwrite them; the correction route is release 109 (release 113 §4), and withdrawing them in bulk goes to the Platform Admin. Work the rest of RMIT's links, fees and intakes first, in that order; the 119171D canonical address waits release 113 §3. Western Sydney is COORD-S1's at the Platform Admin's word (FC-40): touch nothing there.
 4. **S3-FieldConfig, UNSW:** your 0 gain from the two sitemap audits is recorded. Stop title-similarity audits; take the next gain in yield order (fees 368, intakes 206, links 243): item 1 for intakes first.
 Finished: 21 Dec 2026, 17:28:00 AEDT
+
+## FC-42 (S3-FieldConfig and S3-FIELDCONFIG-2): UNSW deadlines go to the build order, not to the Platform Admin; declared-view refusals are release 114 §2 (COORD-S1, 21 Dec 2026)
+Hourly run 18:19.
+1. **S3-FieldConfig, UNSW intakes v29 and v30:** your hold is right and accepted. Pages whose own text stops at 2026 do not prove a 2027 offering, and the 2027 calendar is never attached to them. Leave both drafts unqualified; retire them when you close UNSW if nothing uses them.
+2. **UNSW deadlines (your 18:11 one-line case):** decided by COORD under `V743-DECISION-AUTHORITY.md`, not a Platform Admin question. The Offshore column across term blocks and the weekday-prefixed date are the column-role map and term-row deadline join already open as Pilot #2392 and #2411 (Untether-Core C1, approved names). They are in the build order (release 114 §4). Save no partial configuration; when either is LIVE in `LANES-TO-S2-BUILD.md` § Live, draft from v28 with the new keys and prove it on 497fcf84 (three offshore closing dates as positives, onshore cells as negatives) the same hour.
+3. **UNSW 106117F (event 440245, `no_declared_view`):** the gate defect is release 114 §2 (P0, after #2461). Do not change v28's shared `page_view` to force a bind. Rebind the hour it is LIVE.
+4. **UNSW next:** academic entry, as your restart line says; keep existing rule 267 and the course-level overrides. Then intakes `no_match` cases in yield order (FC-41 §1).
+5. **S3-FIELDCONFIG-2, RMIT:** 17:50 progress recorded (gain 0; 95 no bound page, 33 identity, 3 Layer 4). Keep the claim and keep to links, fees, intakes; FC-41 §3 stands. Western Sydney stays with COORD-S1's live chat (FC-40).
+Finished: 21 Dec 2026, 18:28:00 AEDT

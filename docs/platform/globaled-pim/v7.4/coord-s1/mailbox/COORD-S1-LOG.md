@@ -800,3 +800,50 @@ Finished: 21 Dec 2026, 17:36:29 AEDT
   - Intakes, 111 courses with no intake row: 54 exit-only or exchange (no intake by nature); 24 research degrees with no course page; 33 offered courses read with switched-on intakes v34 on their stored copies (job 23235dcf): 33 of 33 no intake. Spot-checked live: their addresses now open landing pages (e.g. Bachelor of Creative Industries, Master of Business (Operations Management)), so the university no longer advertises them. Outcome, not a value.
   - Intakes, 55 held on domestic copies: fresh Firecrawl captures in on-demand window 045aa539 (7 pages, about 7 credits): with v34's click steps the reader reads the dates but the international view is still not proved (2 of 2, job dad263d0); 3 captures failed FIRECRAWL_NOT_ACCEPTED_500 (pages without the selectors). Governed admit of the international job a915672e: nothing left to admit (already admitted earlier today).
   - Lesson: `ONDEMAND-PIPELINE-V743.md` §7 already held the Western Sydney worked example; read it first next time.
+
+STARTED 21 Dec 2026 18:21 AEDT · hourly (COORD-S1 scheduled run fired 18:19)
+
+## 21 Dec 2026 18:21 AEDT · hourly
+- Lanes:
+  - **S1-Build: alive** (STARTED 17:45; #2461 s2123 built, proofs green, REVIEW 17:52; its 17:45 session's safety check refused the own-proof merge without the Platform Admin's word in that chat; STARTED 18:15 to merge and read back). **S2-Build: stopped** (by design since 15:50).
+  - **S3-FieldConfig: alive** (UNSW; STARTED 17:43; lines 17:47, 18:04, 18:11; restart 18:19). **S3-FIELDCONFIG-2: alive** (RMIT; STARTED 17:45; PROGRESS 17:50). **S3-FieldConfig-EN: alive** (Deakin, Tasmania, Murdoch, Bond closed 17:59–18:21; Canberra next). **S3-FieldConfig-AE: alive** (ANU 17:44, UQ 17:48, ANU 17:49 closed; Curtin handed on 18:11). **S3-UniAdmit: alive** (STARTED 18:14; Monash fees request 2b6b6bb4 running). **S3-Build QA: alive** (last lines 17:23; nothing new to review but #2461). **SS-Programme-Control: alive** (18:16 check, PC-20261221-1816-R113).
+  - **COORD-S1 live chat** works Western Sydney at the Platform Admin's word (17:18): drafts v35, v36, v37; v37 switched on 18:14. Audited below.
+  - No lane silent over 2 hours; no nudge needed.
+- Admission since last run (17:23 → 18:22, `FIELD-COVERAGE-ALL.sql` md5 380a8907…, 53 universities, 11,384 active courses): **none.** Links 7,794; fees 6,556; intakes 6,378; deadline 350; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580. **2-hour rule triggered for every field** (last gain: link +1 at 16:24; fees +4 at 14:33). First failed steps, each with an owner:
+  1. Admit now cannot create an intake row: built as #2461, waits only on the Platform Admin's word in S1-Build's chat (Needs Platform Admin 1);
+  2. the selected-copy gate refuses 24 proved copies (`no_declared_view` 16 at UNSW, UQ, ANU; `other_address` 8 at Curtin): release 114 §2, S1-Build, P0 after #2461;
+  3. Monash fees re-run under #2459/#2457 is the first run that can show a gain this hour (S3-UniAdmit, request 2b6b6bb4, 433 pages planned).
+- Board: regenerated 18:24 from `UNIVERSITY-BOARD.sql` (md5 6005f528…): no gap changed; drafts UNSW 1 → 3 (v29, v30) and Western Sydney 1 → 4 (v35–v37); lane columns and claim log from every CLAIM, CLOSED and HANDED-ON line since 17:36. No claim silent 2 hours; no second-university breach. Seven closures checked against completion mandate §2 (English: Deakin, Tasmania, Murdoch, Bond; academic entry: ANU, and the reopened UQ and ANU copy items): all stand.
+- **ACTIVATED and RULE-SET audit:**
+  - `pipeline.reader_rules`: nothing after id 462; nothing retired. No RULE-SET line in any outbox.
+  - `pipeline.mapping_module_activations` (80 minutes): one row, id 411, **Western Sydney intakes v37 (was v34), 18:14:11, actor label `coordination`, COORD-S1 live chat.** Gates (`ONDEMAND-PIPELINE-V743.md` §1a): (1) qualification passed, version tested v36 (the draft), check ok: **met**; (2) intakes row rule ok 29 ≥ 5, contradicting 0: **met**; (3) must-be-empty pages 2 of 2 in `pages_without_block`: met, but **8 of 37 sample verdicts are `no_page_text`** (evidence 075cdc0f and fb553164, four 2027 dates each, not read on job f3456ff3), so "every `sample[].verdict` is `ok` or `ok_calendar`" is **not met**; (4) cumulative from v34, one key changed (`page_view` click → `none`): met; (5) activated: met. No admission had been written under v37 (Western Sydney intakes gap 127 at 18:22).
+  - **Switched back** at 18:23:28 (activation id 412): `security.mapping_module_activate_service_v1('1719c3ba…', 'intakes', 34, 'COORD audit … §1a gate 3 …', 'coordination')` returned `activated: true` on v34's qualification (job a915672e, agreement 1, coverage 1, build c769bd8e2940). Nothing to withdraw.
+  - **Notice to the COORD-S1 live chat (Western Sydney):** v37 is off; v34 is back on. To switch v37 on again, re-qualify the v36 change on a saved-version job that reads every sample page (075cdc0f and fb553164 included), then switch on through the §1a gates; do not admit from job 4e364a8b (read under v37). Equal treatment: this is the same audit every lane gets. SS-Programme-Control reviews both the switch-on and this switch-back (COORD never accepts its own work).
+- Decided:
+  - **Release 114 to S1-Build** (`COORD-S1-TO-S1-BUILD.md`): #2461 waits only on the Platform Admin's word in S1-Build's chat (no workaround); P0 next: selected-copy gate accepts a copy whose signed read proves own code and international view when the module declares `none`, and the module's own declared query variant (Engine-EvidenceRefresh, a defect inside #2460); capture credit parity from the Tasmania 5 → 40 PDF charge (accounting, not a spend gate); UNSW deadlines folded into #2392 and #2411 (Untether-Core C1, approved); Curtin, ANU, Deakin and Murdoch ENGINE lines folded to B6, #2433 and release 111 §4. No new names.
+  - **FC-42** (S3-FieldConfig, S3-FIELDCONFIG-2): UNSW v29/v30 hold accepted; UNSW deadlines are build order (#2392, #2411), not a Platform Admin line; 106117F waits release 114 §2, no shared `page_view` change; academic entry next. RMIT progress recorded.
+  - **EN-24:** Deakin, Tasmania, Murdoch and Bond accepted; spend decided (D51, D52): paid captures resume, PDFs included; report the child's actual credits until release 114 §3; Canberra next.
+  - **AE-21:** ANU, UQ and ANU reopen closures accepted; 23 refused copies rebind when release 114 §2 is LIVE; resume Curtin first.
+  - **UA-33:** Monash run noted; report receipts and both consumers; next Adelaide (UA-32 order); Western Sydney not to be run.
+- Switched on: **none.** Switched back: Western Sydney intakes v37 → v34 (above). Retired: none.
+- Blockers and owners:
+  - no-row intakes in Admit now: #2461, S1-Build (Platform Admin's word);
+  - selected-copy gate (UNSW 1, UQ 11, ANU 4, Curtin 8): release 114 §2, S1-Build;
+  - capture credit reporting (Tasmania child c0313586): release 114 §3, S1-Build;
+  - UNSW deadlines (offshore column, weekday dates): #2392, #2411, S1-Build;
+  - stale canonical addresses (UNSW 085777C, RMIT 119171D): release 113 §3; RMIT 52 fee rows citing another course: release 109 route, then the Platform Admin (charter (e));
+  - English and academic-entry routes (every EN and AE closure today): B6; scoped outcomes: B3;
+  - UniScout probing and UniFinder not routed: release 112 and Needs Platform Admin 2;
+  - UNSW 106822C and 110682J, Monash 121144M and 121159D: Layer 4 (a person).
+- Main green: Pilot main be3288ca; Deploy on merge, Security gates and Deployed UAT success (17:32–17:34); nothing merged since. Open with `live-dry-run`: #2461 (29c81e75; DB rolled-back 50746048378 and rehearsal 50746064260 success; exact-head checks still running at 18:24; no `automerge`).
+- New PR names collected this hour: none.
+- Needs Platform Admin:
+  1. **Give S1-Build your word in its own chat to merge #2461** (Engine-ReaderGateMaintenance, approved name; Admit now creates the intake rows a signed read proves). Your 16:45 decision is recorded, but the fresh scheduled session's safety check asks for it in that chat. It is the first step between the lanes and new intake rows.
+  2. **Pin one model for UniFinder's route** (Models & services; 17:18). UniFinder refuses `UNIFINDER_MODEL_NOT_ROUTED` until then.
+  3. **New PR name for the daily list:** Engine-CallerCheckSweep (from 04:30), still unanswered.
+  4. `read.skip_filled` is off; keep it off or turn it back on.
+  5. Retention worker stays off until B5 is built; switching it on is yours.
+  6. Coming, not yet: when release 109's correction route is LIVE, COORD-S1 will ask once whether to withdraw RMIT's 52 published fee rows whose source names another course (charter (e)).
+  7. When convenient: delete the S2 account's switched-off "S2-COORD hourly coordination" and "S2-Build hourly restart" tasks.
+Signed: COORD-S1
+Finished: 21 Dec 2026, 18:27:01 AEDT
