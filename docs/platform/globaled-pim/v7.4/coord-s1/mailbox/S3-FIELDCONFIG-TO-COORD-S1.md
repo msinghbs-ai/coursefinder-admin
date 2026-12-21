@@ -2890,3 +2890,6 @@ BLOCKER · UNSW Sydney · fee admission handoff · six signed candidates · unav
 
 HANDED-ON 21 Dec 2026 13:00:53 AEDT · UNSW Sydney · six fee candidates handed to UniAdmit; UniScout run 0ebd5708 remains planned under open window 67398bbe with 0/3 credits used. No activation or admission in this restart.
 RESTART LINE: UNSW Sydney | fees + links | active v28 unchanged; no draft | 0ebd5708 UniScout / 67398bbe window / six fee candidates | S3-UniAdmit fee receipts and UniScout settlement; release 102 §3 + COORD calendar/rule | check run once, close window after settlement, retake FIELD-PICTURE, bind only exact current pages, verify six fee receipts and both consumers
+
+
+STARTED 21 Dec 2026, 13:31:13 AEDT · restart · resume UNSW from latest durable restart; reconcile FC-31/FC-32, correct the HDR calendar quote, inspect the one existing UniScout run without duplication, and continue unaffected source/configuration work
