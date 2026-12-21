@@ -753,3 +753,15 @@ Finished: 21 Dec 2026, 11:51:07 AEDT
 STARTED 21/12/2026, 11:53:56 AEDT · restart · English-only; reconcile Monash v30 handover and COORD decision; verify reader coverage and continue ordered university loop.
 
 STARTED 21/12/2026, 11:55:07 AEDT · restart · English-only; reconcile Monash handover and latest COORD gate, run registered reader/coverage checks, continue university order.
+
+
+## EN restart · 21/12/2026, 11:59:41 AEDT · scope-ready; gate still held
+READER-STATUS.sql returns 35 rows (fees/intakes only), FIELD-COVERAGE-ALL.sql 53 providers/11,384 active/1,096 English gaps; UNIVERSITY-BOARD.sql confirms 52 English off, one older CSU v7. The live exact 8-case scope checker is TRUE 8/8. v30 SHA256 and signed manifest match, non-English cumulative parity remains true; 0 English case rows saved. [Monash record](../../universities/543b87b8-monash.md) contains the eight explicit expected JSON values, including SQL NULL negatives ready for the case setter after the independent QA gate. Latest EN-11 remains the inbox head; #2456 merged but not a QA PASS, no follow-up verified. No new container job, capture, AI, qualification, activation, admission, consumer changes or spend. Data notes read back in Monash J16 and AU53 H7, WRAP preserved.
+BLOCKER · Monash University · english · 537 reader scope (14 gaps overlap) · no-route · v30 / 6043b983-1ca2-4ed3-a376-3f0ab4929316 · COORD/S2-Build 101 §1 · QA PASS on follow-up (then EN sets cases, COORD qualifies) or explicit blocked closure under EN-9 precedent to release EN lane to RMIT.
+HANDED-ON 21/12/2026, 11:59:41 AEDT · Monash University · next: confirm 101 §1 QA PASS or COORD blocked closure; exact payload ready, do not replay.
+
+RESULT: Monash English — live strict-scope precheck 8/8 TRUE; v30 draft digest equals completed saved manifest 6043b983-1ca2-4ed3-a376-3f0ab4929316, v29 still current for fees/intakes, zero saved case rows. Exact typed case-set payload prepared in university record (not submitted). 523/537 present, 14 gap reasons unchanged; AU53 10,288/11,384; 52 readers off, CSU v7 older, 0 current. Admit now gain 0. Sheet J16/H7 verified; no native visual check.
+NEXT: Monash English handed on; release 101 §1 QA PASS enables case set, or COORD closes with blockers and RMIT (507 courses, 9 gaps) next.
+RESTART LINE: Monash | english | v30 draft cumulative proof-ready | 6043b983-1ca2-4ed3-a376-3f0ab4929316 | 101 §1 QA PASS or explicit COORD blocked closure | eight exact cases live scope TRUE, payload in university record; do not replay; then RMIT only once closed.
+LESSON: Monash English · live scope 8/8 and exact mapping/manifest hash match 6043b983 establish readiness only; zero saved cases, no replay, no qualification until independent QA PASS.
+Finished: 21/12/2026, 11:59:41 AEDT
