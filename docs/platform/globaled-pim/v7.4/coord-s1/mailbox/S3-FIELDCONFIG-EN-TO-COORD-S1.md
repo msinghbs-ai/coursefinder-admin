@@ -1185,3 +1185,5 @@ LESSON: Use exact field-only cell masks on the shared register and read back nei
 Finished: 22 Dec 2026, 00:06:16 AEDT
 
 STARTED 22 Dec 2026, 00:53:20 AEDT · restart · establish current English lane closure, live route, coverage and changed-source actions from durable records
+
+CLAIM 22 Dec 2026, 00:56:25 AEDT · Torrens University Australia · fec52f92-a8a3-4de8-a862-06f355e4e2f7 · English · S3-FieldConfig-EN · material new same-address signed evidence 22485203 on missing 103344H; assess own award/audience and score only, preserve existing P0 and no unchanged B6 replay.
