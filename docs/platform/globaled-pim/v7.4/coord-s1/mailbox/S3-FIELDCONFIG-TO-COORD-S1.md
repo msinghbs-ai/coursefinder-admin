@@ -3093,3 +3093,6 @@ STARTED 21 Dec 2026, 18:28:24 AEDT · restart · resume UNSW from the exact-copy
 - No draft, qualification, activation or admission was attempted. Confirmed gains remain 41. Google Sheet readback verified at `UNSW 2027` rows 1105–1106 and `Field Configuration AU53` row 8.
 
 RESTART LINE: UNSW Sydney | scholarships and university profile next | description no-module/no-route; delivery 0 eligible/no-route | jobs e103f54f, 8e23637d, 32cbd01b, a275be07 | 130 identity-proven description extracts held for writer; delivery source/identity holds | inspect current stored scholarship/profile evidence, then refresh the whole-university blocker ledger
+
+
+STARTED 21 Dec 2026, 18:52:42 AEDT · restart · resume UNSW scholarships and university profile from the description/delivery stored-page close; reconcile current configuration, own-site evidence and registered admission routes
