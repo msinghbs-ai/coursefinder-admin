@@ -456,3 +456,6 @@ STARTED 22 Dec 2026, 04:40:42 AEDT · hourly restart · RMIT University (RMIT) �
 - Active RMIT fee golden holds stayed 0→0. Current measured field picture remains 507 active international courses, 388 catalogue URLs, 382 courses with an active international 2027 fee, 276 with any 2027 intake and 265 with a dated 2027 intake. The eleven governed fee writes replaced/refined existing active 2027 course coverage, so this hourly settlement adds 0 newly covered courses and does not double-count the prior restart's 11 write receipts.
 - No page was re-read and no capture was requested in this hourly settlement; read pages 0, Firecrawl credits 0, reader credits 0.
 - Keep the RMIT claim. Continue the §0/§1g ladder for remaining links → fees → intakes. Links, deadlines and fee schedules remain outside the container route and require their governed database/ETL proof routes; the single 502 evidence remains a source retry only when eligible. Preserve protected 119035A and FC-37 cases. Adelaide remains next only after RMIT is closed.
+
+
+STARTED 22 Dec 2026, 05:39:22 AEDT · hourly restart · RMIT University (RMIT) · existing claim retained; prior request is settled; no duplicate; Western Sydney not replayed.
