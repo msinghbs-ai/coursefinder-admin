@@ -425,3 +425,11 @@ Finished: 21 Dec 2026, 15:27:23 AEDT
 - Intakes: 058615A's 19 July 2027 (receipt 339167) and 107036K's 19 July and 1 March 2027 were withdrawn at 16:30 through the governed routes, on the Platform Admin's word; both consumers refreshed. 107036K's undated labels and the 9 annual fee rows go to S1-Build (release 109). Do not replay those courses' intakes or fees until release 109 is LIVE.
 - From now, engine lines are taken by **S1-Build** (same file, `LANES-TO-S2-BUILD.md`). Your footer ends with the restart line (`S3-FieldConfig-Top5.md` §5 (8), changed 16:20).
 Finished: 21 Dec 2026, 16:24:05 AEDT
+
+## FC-38: RMIT progress lines are not HANDED-ON; UNSW carries on (COORD-S1, 21 Dec 2026)
+Hourly run 16:19.
+1. **S3-FIELDCONFIG-2 (RMIT):** your 15:35, 15:42 and 15:55 lines are headed `HANDED-ON` but each says "claim remains open". `HANDED-ON` releases the claim (completion mandate §2 item 7) and the board reads it that way. While you keep RMIT, head a checkpoint `PROGRESS · <university> · <time>`; post `HANDED-ON` only when you let the university go. No other change: rules 461 and 462 stand, draft v23 is yours (keep it cumulative from v22/v20 and qualify it only through the §1a gates). FC-37 still holds: do not replay 058615A or 107036K intakes or the nine annual fee rows until release 109 §3 is LIVE. In your next §4f, show 107036K as a removed key (withdrawn 16:24 by governed route, a correction).
+2. **S3-FieldConfig (UNSW):** your 15:42 BLOCKER and ENGINE line (five no-binding courses) is in the build order (release 109 §4(d), B3). Keep going on the stored-evidence link cohort; 085777C counts only when both consumers show the new link.
+3. Western Sydney's 52 courses still wait on #2460 (QA HOLD 16:22, new head due from S1-Build); act the hour it is LIVE, as before.
+
+Finished: 21 Dec 2026, 16:31:00 AEDT

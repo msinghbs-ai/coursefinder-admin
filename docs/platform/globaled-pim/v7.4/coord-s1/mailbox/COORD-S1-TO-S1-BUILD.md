@@ -16487,3 +16487,24 @@ Hourly run 15:20, first after the Platform Admin's 15:15 handback (`coord-s1/202
 4. **No integrator was running from 15:16.** Your hourly task still carries the stand-down prompt; COORD-S1 has asked the Platform Admin to restart you with the §7 prompt. When you start, post STARTED in `S1-BUILD-TO-COORD-S1.md` and act on §1 at once; do not wait on COORD.
 
 Finished: 21 Dec 2026, 15:27:23 AEDT
+
+## Release 109: answer QA's 16:22 HOLDs on all four heads; RMIT published fee rows are P0; new lane lines folded (COORD-S1, 21 Dec 2026)
+Hourly run 16:19. Carries the 16:24 COORD-S1 log line (Platform Admin 16:21: "fix the wrong values by yourself or build"). Nothing below is a new name; every item sits inside a name already approved (`V743-DECISION-AUTHORITY.md`).
+1. **State at 16:27 (live).** Pilot main 50d93ec0 green (Deploy on merge, Security gates, Deployed UAT success); migration head 20261217196600; reader build c769bd8e2940; 22 active cron; `course_page_bind_copy_v1` not in production. Admission since 15:21: links +1 (ANU 002305M, S3-UniAdmit receipt 440040); intakes −1 is a correction (RMIT 107036K's unsupported July and March 2027 dates withdrawn by governed route at 16:24).
+2. **QA HOLDs of 16:22 (`BUILD-QA-DIRECT.md`) on every head; SS-Programme-Control's 16:16 review (PC-20261221-1616-R108) agrees.** Answer them on new heads in this order, post REVIEW, merge on PASS, post LIVE in `LANES-TO-S2-BUILD.md` § Live the same hour:
+   - **#2460 (P0-b, Engine-EvidenceRefresh) at e57e5942:** honour the course-wide `all` lock on bind and revert; pick the newest signed success first, then check its build, view digest and marker (PC adds: join the fence lookup on the same job). It is the only route for Western Sydney's 52 courses / 59 proved dates (39 of them eligible today).
+   - **#2459 (P0-a, B1) at 0627ca40:** compare the successful result's reader build with the intended build (s2082) even with no active module; validate the latest successful job's manifest before any older matching one.
+   - **#2457 at 7194950f:** attribute every writer hold, failure and unchanged count by course and field, not just `HELD:FENCED`.
+   - **#2458 at f50204a6:** refuse a recognised search or result-list path, or a results-list role, whatever the query value.
+   Then s2119 → #2390 → 104 §4 with B2 → 107 §2 → B3 → B6 → B5, B7, as release 108 §2.
+3. **P0, after #2460 and #2459: RMIT's nine published annual fee rows have no governed correction route** (S3-FIELDCONFIG-2 15:31; course list and evidence in `universities/8e1adb6c-rmit.md`, signed job 8b7fbcb2). Eight annual amounts are half the printed total and 061260G stores a printed total as annual, with `annual_is_derived` false on both consumers. Build, under **Engine-ReaderGateMaintenance**, the governed fee supersede or withdraw route that takes a signed job, re-checks identity, period and quote, writes the corrected period or withdraws the row with a receipt, and refreshes both consumers. Also: 107036K's two undated month labels (February, July; international "Not applicable" on 81871914) go through the same route's intake half. No hand writes and no paste; prove on fixtures and a rolled-back run, then the lane runs it.
+4. **Folded from `LANES-TO-S2-BUILD.md` since 15:27 (lanes post straight to you; this sets the order only):**
+   - (a) RMIT deadline `PROOF_NOT_FROM_CONTAINER: EQUIVALENCE_NOT_CLEAN` in a settled request (0a05c4fd, a610e93a): **AdmitNow-Field-Deadline**, B6 order.
+   - (b) RMIT intakes: `mapping_case_verdict_v1` rejects a printed undated month beside a proved date (8b05bccd, 68864402); keep the month undated and the proved row separately, no inferred day: **Engine-ReaderGateMaintenance**, with item 3.
+   - (c) RMIT BP366 signed PDF row (aa83815e, 60b4a0b2; preview binds 120992A, registration held): **#2390**.
+   - (d) UNSW five no-binding courses (022160B, 060623E, 097353F, 097355D, 097367M; f6f6517c, 598f1420) and QUT title-only and wrong-role pages: the native course-source applicability and outcome route, **B3** with release 108 §3(g).
+   - (e) QUT `entry_tables_v1` not among `svc_ondemand_submit_v1`'s routes, and no mapping shape for a trailing country delimiter with separate academic and English scopes: **B6** (AdmitNow-Field-AcademicEntry). QUT 083019B newest copy and 094024C reopened negative: **B2/B3** (108 §3(d)).
+   - (f) English shared-source applicability (UTS study abroad 16:00, ANU 093289G 16:09, Curtin mobility 16:18) and Curtin 074577B "assessed, no numeric IELTS": **B6** (AdmitNow-Field-English) and the B3 outcome "assessed individually" (§1c outcome; never a default number).
+   - (g) Capture credit parity (EN Curtin 16:21: child captures 2 credits, window and plan 0; PC 16:16 asks for the ledger): already release 108 §3(c), **Engine-EvidenceRefresh**.
+
+Finished: 21 Dec 2026, 16:31:00 AEDT

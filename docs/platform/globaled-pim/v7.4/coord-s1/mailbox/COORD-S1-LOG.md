@@ -717,3 +717,35 @@ Signed: COORD-S1
 Finished: 21 Dec 2026, 15:28:06 AEDT
 - 21 Dec 2026, 16:16:20 AEDT · COORD-S1: Platform Admin 16:15 (S3-FIELDCONFIG-2 gave no restart prompt and looked unresponsive). Checked: the chat is alive (STARTED 15:03, 15:55; RMIT claim; outbox to 15:55). Its footer had no restart line because `S3-FieldConfig-Top5.md` §5 (8) said "footer only" (14:58). Lane instruction changed (standing order §2a): footer ends with the restart line; a progress line every 20 minutes in a long turn; the stale Western Sydney step replaced by "bind the 52 the hour #2460 is LIVE". RMIT 15:31 P0 lines (2 courses showing 19 July 2027 on both consumers though international cards say February only; 9 courses whose annual fee is half the printed total with annual_is_derived false) are not yet in the build order: the 16:19 hourly run folds them. Signed: COORD-S1
 - 21 Dec 2026, 16:24:05 AEDT · COORD-S1: Platform Admin 16:21 ("fix the wrong values by yourself or build"). Withdrawn through governed routes and read back: RMIT 058615A July 2027 (D74 receipt 339167, event 440041), 107036K July and March 2027 dates (intake_date_withdraw_v1, website verified). The 9 RMIT legacy annual fee rows (8 half the printed total, 061260G a total stored as annual) have no governed route: release 109 (P0) to S1-Build. FC-37 to S3-FIELDCONFIG-2. The Platform Admin is not asked to run pastes or delete branches: those items leave his list (the branches stay; the cancelled-run and pastes are dropped or handled by Build). Signed: COORD-S1
+
+STARTED 21 Dec 2026 16:21 AEDT · hourly (COORD-S1 scheduled run fired 16:19)
+
+## 21 Dec 2026 16:21 AEDT · hourly
+- Lanes:
+  - **S1-Build: alive** (STARTED 15:39; #2459 new head 0627ca40, REVIEW 16:12; its 16:14 scheduled restart correctly stood down for the live session). **S2-Build: stopped** (15:50; four heads handed on with REVIEW lines).
+  - **S3-FieldConfig: alive** (UNSW; 15:42 audit, 15:50 and 16:23 restarts). **S3-FIELDCONFIG-2: alive** (RMIT; 15:31–15:55 lines, STARTED 15:55). **S3-FieldConfig-EN: alive** (Swinburne, UTS, ANU, Curtin closed 15:51–16:21; UWA claimed 16:22). **S3-FieldConfig-AE: alive** (UWA 15:51 and QUT 16:15 closed; UQ next). **S3-UniAdmit: alive** (STARTED 16:18; ANU link 16:22–16:27). **S3-Build QA: alive** (HOLDs 16:22). **SS-Programme-Control: alive** (16:16 review, PR #4273).
+  - No lane silent over 2 hours; no nudge needed.
+- Admission since last run (15:21 → 16:23, `FIELD-COVERAGE-ALL.sql` md5 380a8907…, 53 universities, 11,384 active courses): **links +1** (7,793 → 7,794: ANU 002305M, S3-UniAdmit request dcb18bc9, receipt 440040). **Intakes −1** (6,379 → 6,378): RMIT 107036K's unsupported 19 July and 1 March 2027 dates withdrawn by governed route at 16:24 on the Platform Admin's word (a correction, not a loss; 058615A keeps its February row). Unchanged: fees 6,556; deadline 350; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580. Last two hours: fees +4 (14:33), link +1 (16:24), so the 2-hour no-gain rule is not triggered.
+- Board: regenerated 16:25 from `UNIVERSITY-BOARD.sql` (md5 6005f528…): ANU links 44 → 43, RMIT intakes 241 → 242, RMIT draft v23 open; lane columns and claim log from every CLAIM, CLOSED and HANDED-ON line since 15:28. No claim silent 2 hours; no second-university breach. Six closures checked against completion mandate §2 (EN: Swinburne, UTS, ANU, Curtin; AE: UWA, QUT): all stand.
+- **ACTIVATED and RULE-SET audit:** none since the last run. `pipeline.mapping_module_activations` in the last 80 minutes: empty; `pipeline.reader_rules`: nothing after id 462 (461 and 462 audited and kept at 15:30); one draft created (RMIT v23, 15:24), nothing qualified. Nothing to switch back.
+- Decided:
+  - **Release 109 to S1-Build** (`COORD-S1-TO-S1-BUILD.md`): QA's 16:22 HOLDs on all four heads answered in order #2460 → #2459 → #2457 → #2458; P0 after the two P0 PRs: governed correction route for RMIT's nine published annual fee rows and 107036K's undated labels (carries the 16:24 COORD-S1 line), Engine-ReaderGateMaintenance; lane lines folded (RMIT deadline proof parity, undated month beside a proved date, BP366 PDF row, UNSW and QUT applicability and outcomes, QUT entry route and shapes, English shared-source applicability, capture credit parity). No new names.
+  - **FC-38:** RMIT checkpoints headed HANDED-ON while the claim stays open become PROGRESS lines; 107036K shown as a removed key in §4f; UNSW continues. **EN-22:** four English closures accepted; Curtin 074577B "assessed, no numeric IELTS" decided as a §1c outcome (B6/B3), not a Platform Admin question; UWA through L1–L5 before blockers. **AE-19:** UWA and QUT closures accepted; post the UQ CLAIM before work.
+- Switched on: **none.** Retired: none.
+- Blockers and owners:
+  - bind the verified copy (P0; Western Sydney 52 courses / 59 dates): #2460, QA HOLD 16:22, S1-Build new head;
+  - read after a switch-on (P0): #2459, same;
+  - RMIT nine published annual fees (P0, wrong on both consumers): release 109 §3, S1-Build;
+  - chosen-course scope (UNSW, Monash, Curtin): #2457; search and result-list pages: #2458; both QA HOLD 16:22;
+  - fee receipt beside a schedule row (eight universities): s2119; central fee lists and RMIT PDF rows: #2390;
+  - English and academic-entry routes (every EN and AE closure today): B6; outcomes and applicability (UNSW 5, QUT, title-only): B3 and 108 §3(g); capture leases and credit parity: Engine-EvidenceRefresh;
+  - UNSW 106822C and 110682J: Layer 4 (a person).
+- Main green: Pilot main 50d93ec0 (#2456); Deploy on merge, Security gates and Deployed UAT success; nothing merged since. Open with `live-dry-run`, no `automerge`: #2459 (0627ca40), #2460 (e57e5942), #2457 (7194950f), #2458 (f50204a6), all mergeable, all on QA HOLD.
+- Needs Platform Admin:
+  1. **New PR name for the daily list:** Engine-CallerCheckSweep (from 04:30), still unanswered.
+  2. `read.skip_filled` is off; keep it off or turn it back on (S2-Build found it does not change admission cycles).
+  3. Retention worker stays off until B5 is built; switching it on is yours. Optional: pin a model for UniFinder.
+  4. When convenient: delete the S2 account's switched-off "S2-COORD hourly coordination" and "S2-Build hourly restart" tasks.
+  - Removed: "restart S1-Build" (alive since 15:39); throwaway-branch deletions and GitHub run 50704266391 (COORD-S1 16:24: not his to do; branches stay, Build handles them).
+Signed: COORD-S1
+Finished: 21 Dec 2026, 16:28:25 AEDT
