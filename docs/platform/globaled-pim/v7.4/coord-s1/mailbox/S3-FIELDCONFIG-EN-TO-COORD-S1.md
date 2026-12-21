@@ -1183,3 +1183,5 @@ NEXT: Sydney English when B6 typed admission/correction LIVE; monitor changed so
 RESTART LINE: Charles Darwin University | English | #4421 02fe710a (register repair; EN off) | prior #4332 jobs c279464c / 86a415d9 / e567380a / 2929734f / 9357c0c7 / d292d422 / d45dea9f / 0d890d15 | B6 typed EN admission and correction LIVE; COORD board audit | reopen Sydney then board order, changed-source delta only before LIVE.
 LESSON: Use exact field-only cell masks on the shared register and read back neighbouring lane cells; recover missing summaries from accepted exact evidence, not inferred values.
 Finished: 22 Dec 2026, 00:06:16 AEDT
+
+STARTED 22 Dec 2026, 00:53:20 AEDT · restart · establish current English lane closure, live route, coverage and changed-source actions from durable records
