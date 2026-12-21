@@ -386,3 +386,43 @@ Targeted page_text_v1 job c3470d25-fab8-4b26-a107-88b14fec566f on 48 existing fe
 - Live §4 held checks **31 → 31**. 507 active courses, 388 filled canonical links, 265 courses with a dated 2027 intake. Gain: one corrected binding; zero first fills, zero partial value gains, zero canonical admissions. One stored page read; zero Firecrawl credits.
 
 ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · official link · 1 (119171D) · L3 guarded refind bound exact own-CRICOS civil page (receipt 440101), but catalogue course_url and Website/Zoho still show the stale electrical page. Provide governed canonical replacement from the verified binding, preserving locks, previous value, receipt and consumer readback · 727d1bae, 0e926838, 440101 · S1-Build official-link canonical writer · 21 Dec 2026, 16:46:16 AEDT
+
+## 21 Dec 2026, 16:50:00 AEDT · PROGRESS · RMIT University (RMIT) · S3-FIELDCONFIG-2
+
+Claim retained under FC-38. No replay of the 11 protected keys. At 16:48:55 read.skip_filled was off, no copy binder in production. No #2460 or release 109 LIVE in the direct mailbox. #2460 corrected review head 9b0d074f posted 16:32, not a LIVE line. Western Sydney's 52 pairs remain in its record.
+
+### §4f and corrections
+
+§4 checks 31 → 31 (15 missing bindings, 12 year unproved, 4 already filled). Exact active link, 2027 fee row/amount/basis, intake row/date/label and deadline keys compared across 507 active courses from 16:34 to 16:49. Added, removed and changed sets all empty during this window. §4b since 16:33:38 empty, no direct writes, zero first fills and zero partial improvements. §4c unchanged at academic entry 326, campus 507, deadline 2, delivery mode 404, description 247, duration 507, english 498, fees 382, intakes (dated) 265, official link 388. Last stage 8 read remains five pages on fd725019, no rerun. No capture window, new pages 0, stored copies 70 distinct, 92 item reads across three jobs, credits 0 (2 earlier this claim).
+
+Separate prior FC-37 correction, checked in the catalogue and both consumer responses. 058615A removed 19 July 2027 (99795e3c withdrawn), kept 1 March 2027 only. **Removed dated course key 107036K** (266 → 265) lost both 1 March and 19 July 2027. Rows dbac15e7 and ddb5faef have null year and date. Both lookups show the undated February and July labels held_for_review. No gain claimed.
+
+### L1 to L5
+
+- 48/48 stored fee sources read on c3470d25. Admin #4283 verified on main. Do not infer wrong amounts solely from wrong identity.
+- L3 official addresses. 119171D refind preview would replace blocked C6182 with C6190 (727d1bae), but Layer 4 item 34f09d6b pending. Keep 103225D (d1489692) and 074927G (04b846aa) pending too. No forced rebind.
+- L1 independent course-page route for 120992A. Bound e9c4450a-bf71-4e6b-8939-078313e69ce7 and newest 5b828d10-3d63-4834-8ef9-5af17a71cbf8 both match CRICOS and international view. “The annual tuition fee for 2027 is AU$48,000.” followed by “The total indicative tuition fee for 2027 commencement is AU$149,760.” The latter is not annual. A domestic Student Learning Entitlement sentence dated 1 January 2022 is 21/20 lines above the annual figure, within amountYear's 40-line lookback. Provider year_sources checks D74 downstream of the reader refusal.
+- Two unsaved tests extending the cumulative v23 candidate on the same 22 copies, jobs 56c3a765-b8a7-4025-b1fd-a5715423467f and a9f55a0c-7807-4650-9771-7d8ac3416f07. Each read 22/22 with identical fee outcomes. Portable controls on both copies for 045512D, 061154K, 115014E, 094157A, 113749D, 079679M and 060829B. Six no_match with null reasons on 080227G, 107251C and 119035A. Both BP366 results year_not_associated, no D74 candidate. No save, qualification, switch or writer. No regression in the active versions (fees 22, intakes 20). No intake rule exposes a second calendar scope. Keep existing B6 line.
+- Trial delta for reproduction only, first without the extra year_context then with it. No intake changes.
+
+```json
+{
+  "patterns.fee": "(?:Entry score:\\s*See admissions\\s*Duration:\\s*Full-time[^\\n]{1,90}\\s*Fees:\\s*AU\\$(?=[0-9,]+\\s*\\({year} (?:annual|total(?: indicative)?)\\)(?=\\s*Next intake:))|The annual tuition fee for {year} is AU\\$(?=[0-9,]+\\.\\s+The total indicative tuition fee for {year} commencement is AU\\$[0-9,]+\\.\\s+(?:Records 1-1 of 1\\s+)?View tuition fees for future years\\s+Other costs))([0-9,]+)(?:\\s*\\({year} (?:annual|total(?: indicative)?)\\)(?=\\s*Next intake:)|(?=\\.\\s+The total indicative tuition fee))",
+  "fee.period_by_label (prepend)": {
+    "re": "The annual tuition fee for 20[0-9]{2} is AU\\$",
+    "period": "year"
+  },
+  "year_context (append)": {
+    "re": "The annual tuition fee for {year} is AU\\$[0-9,]+\\.(?=\\s+The total indicative tuition fee for {year} commencement is AU\\$[0-9,]+\\.)",
+    "source": "text"
+  }
+}
+```
+
+### §1h
+
+Read back 55 course notes and AU53 I/J, then 45 additional course notes. These 44 deadline copies and 079935M intake have native not_on_this_page, matching hash, international reading, own URL, singleton identity and uncut text. Notes refer only to the cited copies. No inferred university-wide absence. Do not mirror BP366's old negative as a missing source. 68 otherwise matching deadline copies classed explicitly_not_stated need a distinction between not_stated and rolling. Example 077509A copy 37323744 lacks the rolling statement. enrich_course_text_record_v1 groups both under the same reason text. Do not assume rolling applications. MC284 116509G directs applicants to Apply, where 7eeab684-e31f-4b6e-b915-0df0ceda819b says package only with Biomedical Science (Osteopathy). No transfer of the other degree's dates or the enquiry form's semesters.
+
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · fees · 1 · L1/L4 fields_v1 year_not_associated on both international BP366 HTML copies (separate from PDF table fault). “The annual tuition fee for 2027 is AU$48,000.” The 40-line backward check reaches an unrelated 1 January 2022 domestic entitlement paragraph across Fee summary. Adding the exact year_context left the same refusal. Preserve ambiguous table holds and AUD 149,760 total separation · 120992A, e9c4450a / 5b828d10, jobs 56c3a765 and a9f55a0c · S1-Build fee year association · 21 Dec 2026, 16:50:00 AEDT
+
+Next restart check § Live first. If released, hand off RMIT cleanly, verify the 52 Western Sydney pairs, bind, read and admit eligible rows once, then verify §4b, §4f, quotes and both consumers. Otherwise keep RMIT and resolve remaining signed deadline and link identities without replay.
