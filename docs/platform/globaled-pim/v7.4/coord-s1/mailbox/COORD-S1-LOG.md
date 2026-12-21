@@ -1201,3 +1201,4 @@ Finished: 22 Dec 2026, 04:45:10 AEDT · COORD-S1 marathon run (breadth f0ca9fc2 
   - S1-Build alive: STARTED and RESULT 04:45–04:46 in its outbox; work run scheduled 05:14 builds release 123. Needs Platform Admin: nothing new.
   - Switched on: none. Retired: none.
 Signed: COORD-S1
+Finished: 22 Dec 2026, 04:52:20 AEDT · COORD-S1 mailbox check (release 125 sent; records #4490 merged 93b09318 and read back against main)
