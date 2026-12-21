@@ -1105,3 +1105,5 @@ CLOSED 21 Dec 2026, 21:49:41 AEDT · University of Southern Queensland · 551383
 RESTART LINE: University of Southern Queensland | English | no draft; temporary rule465 retired, no active pointer | fields 48449564-97aa-4b79-97bf-f9ad0d268ec7; rule test cd3874e9-647a-4a33-8f02-3cdcaeb92459 (8 reused, read0) | B6 English not LIVE; S2 fresh rule-specific signing + named four-band/test proof, CSU 42-row P0 audit and registry referrals | claim Australian University College of Divinity (board row43; SAE/Excelsia already closed), read mandates/lesson/inbox/sheet and continue; when B6 LIVE reopen closed EN rows same hour in board order.
 
 STARTED 21 Dec 2026, 22:54:45 AEDT · restart · refresh mandates, live English statuses, COORD directions and resume next claimed/board university; check B6 LIVE before replay.
+
+CLAIM 21 Dec 2026, 22:57:16 AEDT · Australian University College of Divinity · 11e427cd-da7a-4f6f-b18a-99426b4d3b25 · English · S3-FieldConfig-EN
