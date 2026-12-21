@@ -1376,3 +1376,6 @@ NEXT: Adelaide only: wait for LIVE named by UA-37 or explicit COORD release afte
 RESTART LINE: Adelaide | 1392a1c8-c461-4c3f-bbf0-a93c23ccfa36 | canary DONE/PASS; specimen held=false; no new Admit now | UA-37 LIVE release 117 §2/118 §2, #2390, configuration and Layer4 | read latest UA/LIVE; run one chosen-course 119283G fees only if expressly released, otherwise no new request; continue Adelaide
 LESSON: a stale specimen's governed sandbox PASS clears its own hold, not the general release gate; a printed prior-year half-year fee cannot be relabelled from a different-period annual guide row.
 Finished: 21 Dec 2026, 22:29:09 AEDT
+
+
+- STARTED 21 Dec 2026, 23:17:55 AEDT · restart · read current mandates and mailboxes, reconcile the last request and run the next eligible university/field.
