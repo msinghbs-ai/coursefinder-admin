@@ -1170,3 +1170,6 @@ NEXT: Activated or newly live fields on unclaimed universities, then eligible ch
 RESTART LINE: last own Flinders | e6ab1211-5769-4a0a-8fe6-681d0adea13d | DONE #439608 verified earlier, no open UniAdmit request | #2459→#2457→#2458 QA/live; s2119 fee-schedule hold; current eligible unclaimed key/release | read all mandates and UA-28/29; do not run lane claims, no replay; check live fields and changed signed evidence then Curtin fees only when released/eligible.
 LESSON: Lane-key availability changes execution ownership, not the writer's safety gates; class 2 is a screening count rather than permission to write, and green dry-run tests are not live release.
 Finished: 21 Dec 2026, 14:24:08 AEDT
+
+
+STARTED 21 Dec 2026, 15:21:48 AEDT · restart · re-read mandates and ownership, settle existing requests, run eligible activated or newly live university fields, verify receipts and both consumers.
