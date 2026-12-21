@@ -644,3 +644,6 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026, 18:11 AEDT — UNSW central deadlines: a correct stored table is not runnable configuration when the registry lacks the column-role map and weekday parser required to distinguish Offshore from Onshore across multiple term blocks. A generic first-match date is a negative control, not a partial success; record the inexpressible case and move on.
+
+
+- 21 Dec 2026, 18:13:33 AEDT · Murdoch English · EN 188/194 unchanged; 6 held. 4 refinds no_proven_page, 2 already_proven combined own pages no IELTS. Current policy standalone exception scope, not combined; L4 fields f45a4dbd raw O6/L6.5 vs proof O6/all6 on multi-column central policy. 0 draft/activation/admission; missing inbound application source not captured due cap hold. Preserve each standard UG/PG/research table column independently and require the named group and exact registration. No default and no cross-column minimum; 240 rows exact unchanged.
