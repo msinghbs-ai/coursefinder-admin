@@ -315,3 +315,73 @@ Job `0b389d46-ad20-4004-9dd9-29ce0a5898d5`, reader build `c769bd8e2940`, active 
 - Description and delivery: reader material exists as above, but no supported admission route. Do not set a status or write a value by hand.
 
 Held checks stayed 117 on 55 courses. First-time course gain 0. Firecrawl credits 0. No receipts were created, so Website v3 and Zoho v3 verification was not applicable. Western Sydney is not closed and RMIT is not claimed.
+
+## 21 Dec 2026, 14:31:26 AEDT · S3-FIELDCONFIG-2 · 45 additional 2027 dates on 41 courses
+
+Claim open. The pre-run difference was 60 missing dates on 55 courses, each already with a date. After admission, 15 dates on 14 courses remain. First-date coverage stays 179/306. §4 is a historical 24-hour measure, 117 → 117 on 55. §4b since 03:07:01.449401 UTC returned zero. The rows below are from the governed writer's own return and the active catalogue. They have no §4b receipt numbers.
+
+### Manual steps between modules and reproducible gaps
+
+1. Joined the saved test output to active dates by course and exact start date. Compared the 117 historical checks with the 57 dates already active. Preview allowed one university at zero spend, no open run. With read.skip_filled off, request 5ce59a04-2d3d-4329-8eb7-1daeb0f3b43c ran 14:07–14:22 AEDT. §4e run bf372081-12cd-42b9-bbde-57082113531f read 0 pages. Burst 1026d3c3-49bf-42aa-bcf4-2ef5ae8949bd classified all 95 inputs unchanged. A successful run did not test the 60 missing dates.
+2. Compared bound evidence, tested evidence and newest selectable evidence by exact URL and code. The §4a split was 40 other declared, 14 other domestic, 2 same. The actual bindings exposed an additional domestic 041159D. Used the v34 page_view actions on all 14 original own URLs. Joined each child crawl ID to its stored artefact. The parent window counted zero while the child ledgers show 14 + 1 render-wait test on 041034F + 1 on 041159D = 16 credits. No AI. Only 107229A passed international_view on the new original set. The additional wait and 041159D remained domestic.
+3. Ran page_text_v1 before binding for titles, exact code, truncation and course_page_check_v1. Jobs df33b34a and d2629eca passed identity on 14/14. A fields_v1 read was required to check audience separately. Refind preview and apply returned already_proven for all 14, without changing evidence. Read seven newer selectable copies (acb6fb0a) plus 041159D (cdbd9c10), all domestic. Did not rebind to known domestic copies. The 13 plus 041159D still lack a selectable international copy on the current route.
+4. On 107229A, v34 job c0b68d29 proved the same two dates and code on selectable course evidence 31376be6-3558-42bf-b3e2-0a781645dd65 as fresh provider evidence 92c1117d-2296-487c-8599-f930b6a66d96. Checked locks, Layer 4, URL, title and signed code, called course_page_rebind_v1 on the unchanged official address with the original basis, then rechecked the actual bound ID and identity. Submitted that bound copy without mapping override. L5 job c617d360 wrote one and kept one. The remaining 40 declared bindings went to job 1eaad49f, which wrote 44 and kept 42. Both used existing verified container results. No manual data edits, alternate writer retries, settings changes or gate exceptions.
+5. Checked the job item results including reuse, proof rows, audience, identity, date in quote, target year and quote on page. Matched all 45 returned IDs to active rows. Both publisher acknowledgements covered all 41 courses and the governed readback returned showing on all 45. Independently read the signed stored text, Website v3 and Zoho v3 on three examples.
+
+| CRICOS | Date | Active intake ID | Stored evidence | Stored quote | Website / Zoho |
+|---|---|---|---|---|---|
+| 107229A | 2027-03-01 | 9a9c49cf-3945-4b36-ab6a-0158df9c7751 | 31376be6-3558-42bf-b3e2-0a781645dd65 | Next Start Date 01 March 2027 | yes / yes |
+| 044818E | 2027-06-21 | a455c4e2-90bb-44c1-b72b-d1332eca74cc | 0b2e2ebf-37cc-44df-848a-e9d27929f1c4 | Next Start Date 04 January 2027 29 March 2027 21 June 2027 | yes / yes |
+| 021362M | 2027-09-13 | e42d54de-99c5-47c5-b955-04a64d474aa6 | 33a27f1a-5d56-4df7-b430-8f07092a4f5e | Next Start Date 04 January 2027 29 March 2027 21 June 2027 13 September 2027 | yes / yes |
+
+Remaining course codes are 041034F, 041159D, 044792K, 064020M, 074199A, 084734M, 089201M, 089429B, 089438A, 097540C, 097591C, 109090K, 120236D, 121178A. These are audience and binding issues, never no-source marks.
+
+### Governed write reconciliation
+
+| CRICOS | Date | Active intake ID | Evidence ID |
+|---|---|---|---|
+| 107229A | 2027-03-01 | 9a9c49cf-3945-4b36-ab6a-0158df9c7751 | 31376be6-3558-42bf-b3e2-0a781645dd65 |
+| 088712G | 2027-03-01 | 2ec71144-e74d-489c-82f2-bf42fcbf1876 | 04398a0c-ea7d-4801-9c41-945e81c95e65 |
+| 084080M | 2027-03-01 | 0c18ab35-c893-4d93-b7be-675624d6f6a0 | 0534791d-42e6-4b04-9c98-68e8ee1437cf |
+| 113851F | 2027-03-01 | ced05fa0-1da4-4600-be10-665227550f07 | 082a7124-7a02-4f81-9c8a-8ab3bff08480 |
+| 089442E | 2027-03-01 | 2ca40a30-53f9-444c-9bdf-2e24a8a570d0 | 097b2b04-860d-4ed0-80cc-7d69bad9806f |
+| 044818E | 2027-06-21 | a455c4e2-90bb-44c1-b72b-d1332eca74cc | 0b2e2ebf-37cc-44df-848a-e9d27929f1c4 |
+| 044818E | 2027-09-13 | c970658a-4c09-4427-b59b-416d2b048c9c | 0b2e2ebf-37cc-44df-848a-e9d27929f1c4 |
+| 087773B | 2027-03-01 | d3afc997-acad-4631-ad31-8e563f837267 | 0f6433c0-8552-4fce-92f8-8cb47f0e3206 |
+| 089205G | 2027-03-01 | 9b793ab8-31b9-425c-9662-38a6f3db3bd4 | 14517ac8-dc30-4afd-b443-ceb81238bedd |
+| 088716C | 2027-03-01 | 7b4a4390-10b4-436a-8149-1fa234f3e1d2 | 17dc3292-359f-4ac7-b8fb-da30384c662b |
+| 041109C | 2027-03-01 | 724b7c5f-db07-4917-812d-face41c0bc64 | 3166a22a-5e62-4faf-ad72-95ff63d42cc7 |
+| 014002E | 2027-03-01 | b9bf490f-91d2-4ad2-8515-0682cbc1317c | 32432393-6e1d-405d-b088-3a3a53cf9905 |
+| 021362M | 2027-06-21 | 4fc20077-1f8b-4d95-8789-385d34440cc0 | 33a27f1a-5d56-4df7-b430-8f07092a4f5e |
+| 021362M | 2027-09-13 | e42d54de-99c5-47c5-b955-04a64d474aa6 | 33a27f1a-5d56-4df7-b430-8f07092a4f5e |
+| 105744J | 2027-03-01 | db5ebeb7-f798-4e7e-9d3a-17e039bdbd25 | 3515de6d-7e03-447d-bae8-888617e6e626 |
+| 096602B | 2027-03-01 | ed039b0d-0273-4bdb-aea0-b35b16ef6366 | 37eebac2-8cb8-488e-b35a-96eff27f7096 |
+| 099363K | 2027-03-01 | 5ffe4414-22f8-4d03-8631-06f557c8f959 | 38167a1c-b35e-4086-acb7-6b16927036f4 |
+| 089203J | 2027-03-01 | 0434b2d7-eba5-4ec0-888e-f4210d01bf04 | 3930d47a-ba26-4d61-a91e-11cf1ee66220 |
+| 061591M | 2027-03-01 | db226e2c-0c0d-456c-b474-62d65a827894 | 3d157bc3-9b65-4386-8426-e607af24f8ee |
+| 106080C | 2027-03-01 | cc8d582e-19aa-4751-a9a1-c4a0c56cec18 | 3d785f7f-9546-4fa7-95f8-80e3f94cb1ef |
+| 089212G | 2027-03-01 | 8ad159b6-946d-4921-9512-79d69135c5c1 | 44ef81f5-26e9-48be-b26b-205e73f42bb4 |
+| 105990F | 2027-03-01 | 01b4119b-de2c-4fb3-9f32-d88a5855c83d | 479d33bc-3e30-4952-ae14-20da2c1f1ec7 |
+| 074195E | 2027-03-01 | 03cdce06-5518-407f-b203-71a0ae6d4abb | 47b80f07-3537-4dde-ae11-ef29db52b094 |
+| 098472B | 2027-03-01 | f45a0369-002a-4830-a6e0-b98598dc7543 | 55f15f4b-8824-40cd-9653-f7a61694e061 |
+| 095774A | 2027-03-01 | 15f9c3d3-f674-47a3-844b-490f1767f48f | 5afab970-0e07-437b-936a-a481b16f6cbd |
+| 064562C | 2027-03-01 | be9fb3fb-8899-445f-827f-c33732fd94ee | 5b823b40-0559-495f-a212-7425496496f2 |
+| 084736J | 2027-03-01 | d4967a6e-f771-4dd4-8567-7d14bf41e100 | 6152e057-f563-4c2f-8e5b-c678a028a05b |
+| 075674D | 2027-03-01 | 036bba3d-e710-4dab-894f-fd2bc941b20a | 6265260b-8f26-4732-8328-8a4a11789616 |
+| 044779G | 2027-03-01 | 7cb35c92-afad-4649-9960-ca91dffe5113 | 6ed910d1-0c18-44c1-88e3-59d8c9e7dd9d |
+| 041113G | 2027-03-01 | bc1d6ab5-7484-4b4d-b597-5e2ff9a688d6 | 6fde383b-7538-4ec5-8431-2794c6cecbfb |
+| 067913E | 2027-03-01 | b214d35b-7943-4f9d-bccb-031495613332 | 9075ad14-137d-4f4e-8463-da9c3f25bdcf |
+| 089386G | 2027-03-01 | f8d0ceef-f128-498f-ae2f-76867b490cac | 9bf887e6-050e-4198-a42d-902f80a43d50 |
+| 054066B | 2027-03-01 | d9466e41-964a-4196-a634-0f110fe24ff1 | 9e592d98-c7fb-4367-8202-e1edaa479426 |
+| 113137K | 2027-03-01 | fd3a2b33-955d-4156-9ea1-0d896f0ff691 | a93a65e3-d117-4d07-9326-c9328f8b11fe |
+| 110873B | 2027-03-01 | c160aa19-6f75-4a0b-a6f7-8840243ca5ae | b95ae128-c4c0-447e-b301-95cbb7f54a2a |
+| 095799C | 2027-03-01 | 29662382-0e9f-4b1a-a58a-cc8ca48f28cc | c733403c-5abc-428d-8fb7-2314bc56af0e |
+| 040992A | 2027-03-01 | 7c03260d-dbf5-40aa-8d4d-2ad5bc9a3283 | cb51ee3d-1e27-453b-9b14-bd58063011b9 |
+| 089215E | 2027-03-01 | 3110bc34-0c05-4a7c-b518-fceb873f27d3 | cbf50f8c-56e6-4a9c-8ba6-c64802c3a9d6 |
+| 098262A | 2027-06-21 | 01c523cc-6110-439e-a6bb-2f3004fc564f | d0589dd1-6721-451a-9c7e-390ef907507d |
+| 098262A | 2027-09-13 | a887aacc-7810-4d87-8b83-fef8281cf62c | d0589dd1-6721-451a-9c7e-390ef907507d |
+| 094541D | 2027-03-01 | a4d7154c-c59f-4162-af04-1e47298466ad | d4169f7b-37b4-4dbe-8a44-165f72aab069 |
+| 067904F | 2027-03-01 | 2362d726-ba3e-43ba-83a7-72ea7bbc3d04 | e6296c56-0b54-4ced-8014-8843af4bdd38 |
+| 079492M | 2027-03-01 | ebfa0b3e-1a50-40da-858b-126902f3f129 | e6ec3e04-3685-463a-9482-b67cea62f061 |
+| 079261D | 2027-06-21 | 9f1c0b2e-5690-4ca6-949d-51514b454f6c | f0168c45-7c35-4f75-8bce-8c3921afb2c8 |
+| 079261D | 2027-09-13 | f44c0f3a-48fd-40da-93e5-57f78b949ed4 | f0168c45-7c35-4f75-8bce-8c3921afb2c8 |
