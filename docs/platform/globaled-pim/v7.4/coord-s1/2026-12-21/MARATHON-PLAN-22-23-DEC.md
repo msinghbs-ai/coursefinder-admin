@@ -38,7 +38,7 @@ Overnight 21 Dec 22:30 to 22 Dec 04:15 wrote only 14 fees, 26 intake rows (9 cou
 
 ## 4. S1-Build queue (in this order; P0 items from COORD-S1 releases jump in at the top)
 
-**22 Dec 04:14 (Platform Admin): release 123 puts 114b + UI-32 (course archive and its screens) first, ahead of items 2 to 6 below.**
+**22 Dec 04:37 (Platform Admin): release 124 replaces the order below.** P0 means only a fault that stops values being written now, or writes a wrong value, at the university COORD-S1 is working. Order: release 123 (course archive, screens, Layer 4 closure, telemetry); then the untether stack #2388, #2390, #2391, #2392, #2411, #2414, #2419, #2422, #2425, #2433, #2436, tests #2389, #2398, #2399, then #2431, #2415, #2437, #2444; then untether phases 4 and 5. Other QA HOLDs wait until after the stack. The list below is kept for reference.
 
 1. **#2464**: answer release 118 item 1 (QA HOLDs on the correction route), then merge (approved 22:26), read back, LIVE.
 2. P0: golden-page holds (54 specimens, 19 universities block every fee write).
