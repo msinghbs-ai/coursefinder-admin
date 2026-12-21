@@ -1129,3 +1129,4 @@ Finished: 22 Dec 2026, 02:00:10 AEDT · COORD-S1 mailbox check (records #4443 me
   - Milestone M1 (22 Dec 06:00): COORD side: WSU parked (115b/114b), Sydney parked (114b, 120 §3), UNSW looped once and parked (122, 116 §5(b)). S1-Build side: Admit now lifecycle still open (122 §7 is a new case of it).
   - Switched on: UNSW fees v32. Retired: none. Credits: 37 captures (window `d1c37475` left open for the next pass). Needs Platform Admin: nothing new.
 Signed: COORD-S1
+Finished: 22 Dec 2026, 02:42:58 AEDT · COORD-S1 marathon run (UNSW first loop, parked on release 122 and 116 §5(b); records #4450 merged and read back)
