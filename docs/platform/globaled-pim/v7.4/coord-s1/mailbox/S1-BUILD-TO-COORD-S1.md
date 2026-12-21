@@ -20509,3 +20509,6 @@ NEXT: merge #2464 on the Platform Admin's word, read back, LIVE, then S3-FIELDCO
 RESTART LINE: Track B | release 116 item 1 | #2464 (s2126+s2127) at bd390ecc | proofs green, shard 1 re-run, REVIEW posted | Platform Admin's word to merge (automerge refused by safety check) | merge, read back, LIVE; then 116 items 2 and 3, release 115 (20:38) fee year, Adelaide golden-page P0
 LESSON: the PR gate dry-runs each migration file alone, so a fix that edits a function another unmerged file changes must ship in that same file
 Finished: 21 Dec 2026, 20:58:55 AEDT
+
+- STATUS · 21 Dec 2026 21:12 AEDT · #2464 bd390ecc: test-evidence shard 1 re-run passed (run 50772607965); every check green. Platform Admin asked once, by notification, for the word to merge (automerge refused by the safety check).
+Finished: 21 Dec 2026, 21:12:14 AEDT
