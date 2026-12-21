@@ -470,3 +470,8 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 - Drive file search succeeded but Sheets metadata/cell/range 404; preserve exact keyed note in university record and mailbox pending recovered connector, no blind write.
 
 - 21 Dec 2026, 11:50:09 AEDT · EN restart reconciliation: live v30 shared + non-English rules equal v29; 6043b983 six raw/typed pairs and two explicit-null negatives independently read back. All 14 current missing codes match the recorded 9 no URL + 3 identity/edition + 2 source dispositions. Overlapping completed run reused; no replay, no second draft. Still held on 101 §1 QA PASS. Request COORD blocked closure before RMIT. A concurrent restart must inspect the latest saved-version job and current outbox before saving; reuse immutable signed evidence, verify exact gap identities without re-running container work, and keep the current pointers untouched.
+
+
+
+- 21 Dec 2026 · UNSW Sydney · fees and links · 7d1c3ba7 and cda26414 proved six 2027 first-year values. Only 106822C and 110682J could safely move to a new URL. Compare the selected evidence hash before rebind. A same-address refresh can select an older copy, and a current extraction alone does not prove admission.
+
