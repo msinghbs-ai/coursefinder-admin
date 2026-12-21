@@ -406,3 +406,14 @@ NEXT · Keep RMIT. Re-read § Live first. When S1-Build posts the governed corre
 
 
 STARTED 22 Dec 2026, 01:36:05 AEDT · hourly restart · RMIT University (RMIT)
+
+## PROGRESS · RMIT University (RMIT) · 22 Dec 2026, 01:37:45 AEDT
+- Existing claim `8e1adb6c-e069-43db-9584-bd054255e702` retained; no duplicate. `LANES-TO-S2-BUILD.md` § Live was read first at main `b84be20a`. New LIVE #2471 is Sydney-specific. #2474 changes declared-query and `none` copy binding, but RMIT's active intakes v20 and fees v22 both declare `page_view={"type":"none","marker":"International"}`, not a query view. FC-40/FC-47 still keep Western Sydney outside this lane; no Western Sydney run was replayed.
+- Project `fxcwkweaxjtknorudmwp` is healthy and `read.skip_filled=off`. Coverage is unchanged: 507 active courses; 388 catalogue course URLs; 382 active international 2027 fee courses; 276 any-2027 intake courses; 266 dated-2027 intake courses. Drafts v23/v24 remain unchanged.
+- Current refind after #2474 remains 11 `would_rebind`, 2 conflicts, 165 no-proven-page and 2 current-page-proven. The 11 are search-result pages already refused by the identity guard; #2474's `none` own-code rule does not turn them into eligible course pages. No binding was applied.
+- The RMIT correction function is still definition md5 `a8710822b36489fa14dcd85fd5e3b7bc` with its unconditional intake-date audit-row guard. 119171D row `ea89484b` remains active at 19 July 2027; skipped audit event 92587, no-lock state and refused event 442126 are unchanged. No deterministic failed-route replay or direct edit.
+- No new RMIT signed result exists after the 00:36 checkpoint. Website v3 and Zoho v3 still agree on February 2027 month-only plus unsafe 19 July 2027. Held checks 0→0; gain 0 courses; read pages 0; credits 0.
+- Existing ENGINE line remains the exact open blocker and was not duplicated. RMIT stays open; Adelaide is not claimed early.
+
+NEXT · Keep RMIT. Re-read § Live first. When the governed correction ownership fix is posted LIVE, run only `security.intake_row_correct_v1` for `ea89484b`, verify held re-admit, receipt, quote and both consumers, then continue links → fees → intakes. Preserve 119035A and all FC-37 rows.
+
