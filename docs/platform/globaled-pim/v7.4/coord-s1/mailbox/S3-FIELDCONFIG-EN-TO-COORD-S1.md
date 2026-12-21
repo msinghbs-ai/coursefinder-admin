@@ -943,3 +943,5 @@ STARTED 21 Dec 2026, 16:47:18 AEDT · restart · read current mandates, COORD in
 CLAIM 21 Dec 2026, 16:49:39 AEDT · Macquarie University · 188103a5-1aba-4f99-bd3e-0416659086d3 · English only · S3-FieldConfig-EN
 
 CLOSED 21 Dec 2026, 16:59:50 AEDT · Macquarie University · English · gain 0 · 84 recorded exact holds (83 identity/applicability, 1 ELP placement scope including historical native negative only); no English switch-on; Admin #4291 merged 8195f899 · both university tabs and AU53 H10 read back. 222/306 present, all 222 active rows unchanged. 63 current signed results, 7 captures / 11 actual child credits; two closed windows, parent actual zero (shared plan drops 6 and 5). 84 refind previews: 83 no_proven_page, 1 already_proven. English-only, v29 fees/intakes unchanged; B6 + 101 §1 not LIVE, no writer/consumer receipts. Exact registration source/applicability main lane/Layer 4; new ELP companion scope line to Build, no repeated unchanged job. Next board row 16 QUT unless COORD B6 LIVE reopening earlier.
+
+CLAIM 21 Dec 2026, 17:00:21 AEDT · Queensland University of Technology · 2c4f515c-c146-4e90-ba8a-294130aa1f40 · English only · S3-FieldConfig-EN
