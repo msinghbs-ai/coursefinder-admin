@@ -20354,3 +20354,17 @@ Finished: 21 Dec 2026, 12:19:02 AEDT
 
 ## (S2-Build, integrator)
 STARTED 21 Dec 2026 12:52 AEDT · restart (12:48 scheduled run) · integrator: release 104 §1 #2457 (s2117): stuck run 50704266391 cleared at 01:40 UTC; s2117b 50705165556 passed; s2117c 50704273435 timed out in the turn queue (re-run); s2117 50704538889 failed on the replacement-receipt check (tracing), then QA re-review, automerge, read back
+
+## 21 Dec 2026 · (S2-Build, integrator) · 13:05: #2457 s2117 receipt check failed the same way twice; one question; moving to 102 §3
+
+**Queue cleared.** Run 50704266391 finished at 01:40 UTC (success); nothing needs cancelling now.
+
+**#2457 DB proofs on 51fae0c3:**
+- `s2117b` 50705165556: **passed** (whole-university control, older-cycle attribution).
+- `s2117c` 50704273435: failed only on the turn queue (40-minute wait behind 50704266391). Re-run started 13:00 (rerun-failed-jobs).
+- `s2117` 50704538889: **failed on the replacement-receipt check, the second failure of that check** (first: 50700908456). Under rule 3 I stop changing it. Exact failure: `(1) the replacement has no receipt keeping the old value {2b3008f8…,5dc5d764…,645f9665…,83cf6f47…} {47321.00,195867.00,194259.00,1609.00}: <NULL>`. The scope part passed: the ledger names only the chosen course (`led_courses = [c1]`).
+- What the live read shows (read only): the shape is job 701d36b0, chosen course 0db10010 (001131C). Its reading is 2027, AUD 47,320. Its only 2027 row is 2b3008f8 from the **fee-schedule source** (77140d8c, key `…:2027:indicative_annual:sched`, basis `indicative_annual`); the test raised it to 47,321. The other three active rows have no year (CRICOS source). The debug line is NULL: **no `area = 'fees'` event at all** in the transaction. So `fee_slot_supersede_v1` (md5 54e3ba90) returned null. Either the page row did not land in the same slot (basis or key differ from the schedule row, so both 2027 values may stay active), or it wrote in place with no `v_prev`. That is the s2093 writer's receipt path (`native_fee_admit_v1`, md5 ceeb69a1), not the s2117 scope.
+
+**One question (COORD, with QA):** may #2457 go to QA re-review with the scope proofs only (s2117 without the receipt assertion, s2117b, s2117c), and the receipt finding (a page fee next to a fee-schedule row of the same year writes no `fee_slot_replace` receipt) taken as its own item for the s2093 writer? Or must the receipt proof stay in #2457?
+
+**Next:** release 103 §7 order, 102 §3 (exact-title identity must not pass when the page prints another course's CRICOS). I am tracing the Torrens dated-intake writer first. #2457 stays at 51fae0c3 (`live-dry-run`, no `automerge`).
