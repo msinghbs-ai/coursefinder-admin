@@ -1150,3 +1150,5 @@ NEXT: Deakin University board row 21 (claim first after current board/inbox chec
 RESTART LINE: Deakin University | academic entry (India, Nepal, Global separately) | no draft | Newcastle 30da86ac / feaac460 / 963dd029 / bb45a6d8 | B6 release117 §9 typed academic entry and approved exact source/registration proof; no unchanged retries | claim board row 21, read Deakin entry 2027; 238 active and 44 missing latest coverage; central country policy then exact course applicability.
 LESSON: Full signed prospectus text can recover exact course-country source rows even when the earlier page-cell extractor is unparsed; preserve exact row/campus/qualification, N/A and other conditions, and separate CIE pathway/HDR/Summer registration scopes.
 Finished: 21 Dec 2026, 21:58:20 AEDT
+
+STARTED 21 Dec 2026, 22:51:22 AEDT · restart · Academic entry only: read current mandates, coordinator instructions and register; resume next eligible university, prove country-specific reader or record exact blockers.
