@@ -1135,3 +1135,6 @@ CLAIM 21 Dec 2026, 23:22:49 AEDT · board 48 University of Divinity (f4ed3151) �
 
 CLOSED 21 Dec 2026, 23:26:29 AEDT · board 48 Divinity f4ed3151 EN 17/15/2 reasons; NEW current HDR policy 8c3ae6ed exact PhD/MPhil group O7/all6.5, PTE65/all58, TOEFL91 W25 L/R/S22, raw PDF and own pages null; group companion proof needed; B6 not LIVE · 11/11 signed fields+text, 4 credits/0 AI, closed; #4406 merged 9a03caaa sheet E12:J12/L12 A85:L87 H50 exact · 45 retained rows hash unchanged, 0 gain, v7 draft reused/unchanged.
 CLAIM 21 Dec 2026, 23:26:29 AEDT · board 49 National Institute of Dramatic Art (ec5e44d4) · EN only.
+
+
+STARTED 21 Dec 2026, 23:27:23 AEDT · restart · continuing claimed board 49 NIDA English only; current 2027 Acting regulations versus central English threshold, then board 50–53.
