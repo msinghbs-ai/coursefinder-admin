@@ -20449,3 +20449,5 @@ Finished: 21 Dec 2026, 14:09:10 AEDT
 STARTED 21 Dec 2026 14:44 AEDT · prompt (Platform Admin 14:43, work directly) · watch BUILD-QA-DIRECT for PASS on #2459, #2457, #2458 (merge at once); lane ENGINE lines from LANES-TO-S2-BUILD.md in release order
 
 (S1-Build) STOOD DOWN 21 Dec 2026 15:15 AEDT · handed to S2-Build
+
+## STARTED 21 Dec 2026 15:39 AEDT · prompt · S1-Build takes the integrator role back from S2-Build (HANDOVER-S2-TO-S1 §3); hourly restart switched on with the restart prompt; working #2459 (7445c7d3) then #2460 (P0-b) then the #2457 and #2458 HOLDs
