@@ -561,3 +561,12 @@ NEXT · Keep RMIT. Re-read § Live first. The hour #2464 is explicitly LIVE, cor
 - No new RMIT signed result since 00:36. Both consumers still expose February 2027 month-only and 19 July 2027. Held checks 0→0; gain 0; pages 0; credits 0.
 - Keep RMIT until the governed correction route distinguishes the skipped audit record from an intake-dates-owned admitted value. Adelaide remains queued.
 
+
+
+## PROGRESS · S3-FIELDCONFIG-2 · RMIT University (RMIT) · 22 Dec 2026, 02:45:46 AEDT
+- Existing claim retained. § Live was read first at `ec0c40d`; no Western Sydney work was replayed.
+- #2472 was already executed for real by COORD-S1 at 01:45:37. Governed receipt `442662` (job `4416eafc-c5c4-4550-9d3b-63255a4ebd79`) withdrew 119171D row `ea89484b-6508-4cad-a226-506ec8835468` for `calendar_out_of_level_scope`. This restart did not repeat the correction. Quote “July” and year quote “(2027 total indicative)” are retained; re-admit is held `month_only_year_not_proved`.
+- February row `b3fa74ca-4afc-4ef4-b481-190ba46e511f` remains active and 119035A row `44b5c477-db17-4fad-806d-ad5f6912b0d3` remains untouched. Website v3 and Zoho v3 both omit 19 July 2027. Intake D74 held checks 0→0; dated-2027 coverage 266→265 is the deliberate unsafe-row correction, not a course loss; any-2027 remains 276.
+- Under #2473, provider identity, active fees v22 and four non-retired held RMIT fee specimens were verified before one governed `golden_recheck` call. Runs `f2261373-cea0-4614-a75f-857301347380`, `4a5306cb-71c6-4a28-9fdf-366e74f93e36`, `37599d56-bda4-43c4-84f7-1225e24c8cbf` and `e28ceed3-dabc-4130-abd6-2cba6fdb20a7` are open. At 02:45:46 they are 4/4 pending, with no job/result yet; fee golden holds remain 4→4. No replay.
+- Live totals: 507 active courses; 382 international 2027 fee courses; 276 any-2027 intake courses; 265 dated-2027 intake courses. Gain 0; pages completed 0; credits 0.
+- Keep RMIT. Poll those four existing checks only; after PASS, verify cleared holds and run governed fees Admit now with receipt, quote and both-consumer read-back. Preserve 119035A and FC-37.
