@@ -3313,3 +3313,6 @@ RESULT 22 Dec 2026, 00:01:56 AEDT · Flinders remains claimed; gain 0, no produc
 RESTART LINE: 22 Dec 2026, 00:01:56 AEDT · Flinders University remains the main S3-FieldConfig claim. v30 current; gain 0; no production admission. Central schedule is active/qualified but provider_fee_rows=0: older gap 9807 is RETAINED_SCHEDULE_SUPERSEDED and newer gap 4945 is RETAINED_SCHEDULE_WORKER_LOST after its one retry, so no new ETL request can be created through the current route. Resume only when S1-Build/COORD posts restored rows or retryability; then run preview/apply, fee coverage and Admit now. Source holds remain 121752J Domestic-only, 121753H old 0101000 identity and 114041K 2027 URL 404. Keep 90 link exclusions, 119370H and 50 wrong-identity/month-only intakes held; do not replay unchanged v30.
 
 Finished: 22 Dec 2026, 00:04:38 AEDT
+
+
+STARTED 22 Dec 2026, 00:22:11 AEDT · restart · Flinders University: rerun live audits; check S1-Build/COORD for restored central-fee rows or retryability from the 00:01 restart line
