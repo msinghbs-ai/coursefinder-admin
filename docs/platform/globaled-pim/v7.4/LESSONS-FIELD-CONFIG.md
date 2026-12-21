@@ -905,3 +905,5 @@ Signed: COORD-S1
 
 
 - 22 Dec 2026, 05:51:25 AEDT · Flinders official links · A course can have a correct exact-title or CRICOS bound page yet remain unadmitted because Admit now holds on any pending Layer 4 item for the link field, even when that item was raised by a central multi-code fee schedule rather than the bound course page. Classify and preserve the Layer 4 hold; do not replay or bypass it. A page saying “not admitting new students” is a lifecycle/archive reason, not authority to admit its inactive link.
+
+- 22 Dec 2026 · Notre Dame · English: signed 2027 international guide 9b25c6a0 / 8321c659 confirms 77 exact registrations (8/14 unresolved keys); central 6cce3bdb and 38d184b9 prove 27 retained TOEFL rows inconsistent (14 mixed scales, 13 wrong research bands). Select date/scale and named programme before extracting any band; 117113H regulation 57ff6e3c proves an explicit different early-childhood standard. Do not copy a generic teacher or undergraduate table; governed wrong-value compare/withdraw and B6 exact scope before qualification.
