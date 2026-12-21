@@ -181,3 +181,26 @@ Please add the cross-module reconciliation in the Western Sydney record to the m
 - ENGINE · S3-FIELDCONFIG-2 · Western Sydney University · intakes · 52 courses, 59 dates · L3 after L2 proof recovery. All 52 provider-owned same-address copies pass the current v34 international view, code and date checks. All 52 refind previews say already_proven on the existing address. Zero selected copies equal the passing evidence. The primary rebind candidate is domestic on all 52. Support an exact evidence ID under current identity, active module, audience, lock, rejection and Layer 4 checks. Keep official-link changes independent. No more captures needed for these proofs · 2cd4040d-8c21-4130-9970-23877f092e7d and 6b564fb2-ab55-4173-9873-8180cc62ea0a · release 105 B2 · 21 Dec 2026, 14:54:06 AEDT
 
 - HANDED-ON · Western Sydney remains claimed · 21 Dec 2026, 14:54:06 AEDT · Exact signed IDs in the university record. Recheck the supported selector after B2, verify each persisted ID before L4 and L5 and compare the 59 dates. No new captures for this cohort.
+
+
+STARTED 21 Dec 2026, 14:51:18 AEDT · restart · Western Sydney University
+
+CLAIM 21 Dec 2026, 14:51:18 AEDT · Western Sydney University · 1719c3ba-1ddf-483e-935e-c750124ba99c · continuing open claim
+
+## S3-FIELDCONFIG-2 · 21 Dec 2026, 14:57:12 AEDT · remaining intake evidence-selection checkpoint
+
+Live whole-university picture: 306 active courses. Filled / settled / open / no outcome: links 257 / 0 / 25 / 24; fees 179 / 0 / 126 / 1; dated intakes 179 / 36 / 42 / 49; deadline 0 / 160 / 146 / 0; English 295 / 4 / 6 / 1; academic entry 131 / 95 / 68 / 12; description 214 / 4 / 88 / 0; delivery 253 / 0 / 0 / 53; duration and campus 306 / 0 / 0 / 0. Intakes v34 remains the only switched-on module. UniScout gate is null; the current profile is still probing and the links, fees and intakes field verdicts remain false, so no duplicate university run was started.
+
+The live 24-hour held measure remains intakes `INTERNATIONAL_VIEW_UNPROVED` 117 checks on 55 courses. The earlier retained gain remains 58 additional 2027 dates on 53 courses, with no first-time dated-course fill.
+
+Recomputed every target-year intake printed by a recent signed `fields_v1` result and absent from the active catalogue. The remaining cohort is 61 date candidates on 52 courses:
+- 42 dates / 36 courses have an exact-code, signed international stored copy, but a different evidence ID is bound.
+- 19 dates / 17 courses have only a domestic or unproved selectable copy in the latest read (one course overlaps the 36-course cohort through an older international copy).
+
+Ran `course_page_refind_v1` preview for the 36-course international cohort, then apply only on the preview-eligible rows. All 36 returned `already_proven`; every same-URL family reported `no single preferred page`. Apply made no binding change. Read-back: 0/52 exact tested international copies bound; 52/52 still bind another copy. The allowed `course_page_preference` key selects among addresses and cannot select one evidence copy when the copies share the same address. No admission was run because no remaining candidate is both currently bound and signed international.
+
+BLOCKER · Western Sydney University · intakes · 52 courses / 61 candidate dates · engine · guarded refind preview+apply at 14:56 AEDT: 36/36 already_proven, no single preferred page; exact-copy read-back 0/52 · S2-Build · provide a governed evidence-id-aware binding/copy-selection route, then read those exact copies on active v34 and run whole-university intakes Admit now.
+
+Credits used this restart: 0. Claim total remains 44 Firecrawl credits; the fresh capture cohort already returned domestic/unproved copies and all windows are closed. No lock, Layer 4, identity conflict, status or setting was bypassed.
+
+HANDED-ON 21 Dec 2026, 14:57:12 AEDT · Western Sydney University · next: resume the 52-course exact-copy selection cohort after the governed evidence-id-aware binding route is live; re-read with v34, run whole-university intakes Admit now, verify receipts plus Website v3/Zoho v3, then continue links and fees. Do not claim RMIT.

@@ -503,3 +503,14 @@ The 42 audience cases and 10 blocked captures all have active CRICOS registratio
 | [071123A Master of Professional Accounting (Advanced)](https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-professional-accounting-advanced) | 2027-06-21, 2027-09-13 | 2661b4fd-2bae-4086-9071-444c290c44a4 | 8eadbe0b-4598-4b9a-b684-63e2c644feb9 | domestic |
 | [110871D Master of Sustainable Tourism, Hospitality and Event Management](https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-sustainable-tourism-hospitality-and-event-management) | 2027-03-01 | ecea9a84-83cd-4421-940c-7a3bd5179a4f | 319dded9-0d64-4282-affb-affed4f4f609 | domestic |
 | [111250C Master of Teaching (Early Childhood)](https://www.westernsydney.edu.au/future/study/courses/postgraduate/master-of-teaching-early-childhood) | 2027-03-01 | 5227be69-e3e7-4e17-914e-7e566494ddd1 | 7d7cdb24-b9aa-4106-8199-0be03af58582 | domestic |
+
+
+## FieldConfig-2 restart · 21 Dec 2026, 14:57:12 AEDT · exact-copy selection blocker
+
+S3-FIELDCONFIG-2 continued the open Western Sydney claim. Live whole-university picture (filled / settled / open / no outcome): links 257 / 0 / 25 / 24; fees 179 / 0 / 126 / 1; dated intakes 179 / 36 / 42 / 49; deadline 0 / 160 / 146 / 0; English 295 / 4 / 6 / 1; academic entry 131 / 95 / 68 / 12; description 214 / 4 / 88 / 0; delivery 253 / 0 / 0 / 53; duration and campus complete at 306. Intakes v34 remains active. UniScout gate is null; no duplicate run was started.
+
+The retained gain remains 58 additional 2027 dates on 53 courses, no first-time dated-course fill. The historical 24-hour held measure remains 117 `INTERNATIONAL_VIEW_UNPROVED` checks on 55 courses.
+
+A fresh signed-result-to-catalogue comparison found 61 absent candidate dates on 52 courses. Of these, 42 dates on 36 courses have an exact-code international stored copy that is not the bound evidence; 19 dates on 17 courses have a latest domestic/unproved read (one course overlaps through an older international copy). Guarded `course_page_refind_v1` preview and eligible apply returned `already_proven` for all 36 international-copy courses and `no single preferred page` for their same-URL copy families. Read-back remained 0/52 exact tested international copies bound. The provider rule key `all.course_page_preference` orders addresses, not evidence copies, so configuration cannot select the exact international copy from identical URLs.
+
+**Blocker:** `engine`, 52 courses / 61 candidate dates. Owner S2-Build. Retry only when a governed evidence-id-aware binding/copy-selection route is live; then read those exact copies on active v34 and run whole-university intakes Admit now. No admission replay was made. Credits this restart 0; claim total 44. Next step is the blocker retry, receipts and Website/Zoho verification, then links and fees.
