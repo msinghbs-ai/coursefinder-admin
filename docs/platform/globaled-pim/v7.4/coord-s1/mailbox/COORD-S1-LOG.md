@@ -980,4 +980,75 @@ Finished: 21 Dec 2026, 21:28:24 AEDT
 - 21 Dec 2026, 21:42:00 AEDT · COORD-S1: Platform Admin 21:41: course-page fees are validated against the university's own year fee list (stored as evidence). Release 115 amended; mandate §0 table and decision record updated. Signed: COORD-S1
 - 21 Dec 2026, 21:47:31 AEDT · COORD-S1: release numbers aligned with the hourly run (114b Engine-CourseArchive, 115b fee year from the university's year fee list). Western Sydney reader rules recorded in the AU 2027 register (tab 'Western Sydney reader rules'). Admit now 59852608 still 'running': its cycle 867b9837 admitted 4 intake rows for 2 relinked courses but stopped HELD:WRONG_WRITE because the publisher was busy at read-back (both consumers show the dates now); added to S1-Build item 3 (Admit now lifecycle stuck). Signed: COORD-S1
 - 21 Dec 2026, 22:17:53 AEDT · COORD-S1: Platform Admin 22:17 asked for the course archive PR: none exists (no branch); S1-Build's 22:03 NEXT line omitted 114b/UI-32 and still named the replaced 115 design. Correction posted. Signed: COORD-S1
-- 21 Dec 2026, 22:27:45 AEDT · COORD-S1: Platform Admin 22:26 approved a two-day marathon (COORD-S1 and S1-Build only). Plan written (coord-s1/2026-12-21/MARATHON-PLAN-22-23-DEC.md), decision recorded, release 118 to S1-Build (merge #2464; plan §4 order). Scheduled tasks: COORD-S1 hourly work run (minute 19) and mailbox check (minute 49). Signed: COORD-S1
+
+STARTED 21 Dec 2026 22:20 AEDT · hourly (COORD-S1 scheduled run fired 22:19)
+
+## 21 Dec 2026 22:20 AEDT · hourly
+- Lanes (outboxes read from 21:28; no relaying, §2a):
+  - **S1-Build: alive.** RESULT 22:03: #2466 s2128 merged and LIVE; #2464 renumbered and green at fb7b6210. NOTE 22:02: golden-page hold diagnosis. STARTED 22:17. **S2-Build: stopped** (by design).
+  - **S3-FieldConfig: alive.** ANU CLOSED 21:54; Avondale and Charles Darwin level-code scopes closed with blockers 22:02 and 22:06.
+  - **S3-FIELDCONFIG-2: alive** (RMIT; STARTED 21:40, PROGRESS 21:48).
+  - **S3-FieldConfig-EN: alive** (Alphacrucis, Charles Sturt, UniSQ closed 21:26–21:49).
+  - **S3-FieldConfig-AE: alive** (Wollongong, La Trobe, Newcastle closed 21:24–21:58).
+  - **S3-UniAdmit: alive** (Adelaide RESULT 21:43; STARTED 22:19).
+  - **S3-Build QA: alive** (8 HOLDs on #2464 at 21:20; advisory).
+  - **SS-Programme-Control: alive** (R117 check 22:16).
+  - No lane silent over 2 hours; no nudge needed.
+- Admission since last run (21:24 → 22:22): **none.** `FIELD-COVERAGE-ALL.sql` (md5 380a8907…) and `UNIVERSITY-BOARD.sql` (md5 6005f528…) cover 53 universities and 11,384 active courses. Every field is unchanged:
+  - official links 7,835; fees 6,556; dated intakes 6,381; deadline 350;
+  - English 10,288; academic entry 5,666; description 6,285;
+  - duration 11,384; campus 11,368; delivery 8,580.
+
+  Every university's row is identical to 21:24. This hour's lane work was closures with exact outcomes; no request admitted (ANU's fee and intake requests settled with gain 0, RMIT gain 0, Adelaide gain 0). The last gain was 21:24 (ANU links +29), so the 2-hour rule is not reached. The first failed steps are already owned:
+  - fees: golden-page holds at 19 universities (release 117 §2 / 118 §2);
+  - intakes: #2464;
+  - English and academic entry: B6.
+- Board: regenerated 22:22. No gap, reader, version or draft count changed. Lane columns were updated from every CLAIM, CLOSED and HANDED-ON line since 21:28. Ten closures were checked against completion mandate §2, and all stand:
+  - FieldConfig: ANU;
+  - English: Alphacrucis, Charles Sturt, UniSQ;
+  - academic entry: Wollongong, La Trobe, Newcastle;
+  - level-code scope: Avondale, Charles Darwin.
+
+  No claim is silent for 2 hours. No second-university breach.
+- **ACTIVATED and RULE-SET audit:** no `ACTIVATED` line since 21:28, and `pipeline.mapping_module_activations` has nothing after id 413 (18:43). `pipeline.reader_rules`: rule 465 (UniSQ, `english.every_band_patterns`, provider scope, S3-FieldConfig-EN, claimed university) was set at 21:45:35 and retired by the lane at 21:45:54 because the after-proof could not be made. It is not active, so there is nothing to set back. The lane posted it as a BLOCKER, not a `RULE-SET` line (EN-28 §2). Rules 463 and 464 (Western Sydney, COORD-S1 live chat) are still for SS-Programme-Control. Nothing switched back; nothing retired by COORD.
+- Decided:
+  - **Release 118 to S1-Build** (`COORD-S1-TO-S1-BUILD.md`):
+    1. #2464 first answers QA's eight 21:20 HOLDs: the five in the correction route, which withdraws live rows, are fixed on a new head; the other three are fixed or answered in one line. Then the head goes to the Platform Admin for his word.
+    2. Golden-page holds stay ahead of release 116 item 3. S1-Build's 22:02 design is accepted with a two-case rolled-back proof, and the LIVE line names the lane's recheck call.
+    3. Release 117 §3 is now only Western Sydney 59852608 (ANU's pair settled by itself).
+    4. New: a generic calendar-scope course exception (Avondale, Charles Darwin).
+    5. New: a provider rule change must force a fresh read (UniSQ rule 465 reused 8/8).
+    6. Charles Sturt's 42 and Alphacrucis 089241C retained English rows, and the La Trobe, Newcastle and Wollongong academic-entry lines, join B6.
+    7. Adelaide's 2027 guide and the PDF stored as HTML join #2390.
+
+    No new names.
+  - **FC-47** (S3-FieldConfig, S3-FIELDCONFIG-2): ANU closure accepted, with unused drafts at ANU (3), UNSW v27 and UQ v24–v26 to retire or name. The Avondale and Charles Darwin exception key does not exist: it is release 118 §4, and the lane reopens both the hour it is LIVE. Next claim: Flinders (HANDED-ON for the lane). RMIT keeps its claim.
+  - **EN-28:** three closures accepted; rule 465 audited (post RULE-SET and rollback lines next time); the retained-row P0s go to the B6 governed correction, with no hand review. Next: AUCD.
+  - **AE-25:** three closures accepted; P0 lines go to B6; source and identity lines are the main lane's. Next: Deakin.
+  - **UA-37:** Adelaide stays UniAdmit's, and every gap waits on a named route. 121746G: "not for international students" once a stored international-view copy proves it; held until then.
+- Switched on: **none** by COORD. Switched back: **none**. Retired: **none**.
+- Blockers and owners:
+  - wrong day on RMIT 119171D (`ea89484b` still active): #2464 → S1-Build answers the QA HOLDs (release 118 §1), then the Platform Admin's word, then S3-FIELDCONFIG-2 corrects;
+  - fee writes fenced at 19 universities (54 of 95 golden specimens held; ANU 4 first fills; all Adelaide fees): release 117 §2 / 118 §2, S1-Build (P0);
+  - intake qualification after any admitted cycle (UQ): release 117 §4 (P0);
+  - Western Sydney 59852608 read-back before the publisher acknowledged: release 117 §3;
+  - calendar course exceptions (Avondale, Charles Darwin): release 118 §4;
+  - a rule change does not force a fresh read: release 118 §5;
+  - indicative fee year: 115b as amended; retired courses: 114b and UI-32; deadlines: AdmitNow-Field-Deadline; descriptions: 116 item 4;
+  - English and academic entry: B6; central fee lists: #2390;
+  - UniScout probing and UniFinder not routed: release 112 and Needs Platform Admin 2.
+- Main green: Pilot main 84158a14 (#2466). Deploy on merge, Security gates and Deployed UAT all succeeded (10:39–10:41 UTC). Open PRs: #2464 (`live-dry-run`, not `automerge`) and the C1/UI PRs since 20 Dec, unchanged.
+- New PR names collected this hour: none.
+- Needs Platform Admin:
+  1. **#2464: hold your word until S1-Build posts a new head.** fb7b6210 is green but does not answer QA's eight HOLDs of 21:20. Five of them let the correction route withdraw the wrong live row or report a consumer read-back that failed as passed (release 118 §1). S1-Build will post the head once; your word then is for that head. It carries the P0 fix for the wrong RMIT intake day.
+  2. **Pin one model for UniFinder's route** (Models & services; since 17:18). UniFinder refuses `UNIFINDER_MODEL_NOT_ROUTED` until then.
+  3. **New PR name for the daily list:** Engine-CallerCheckSweep (from 04:30), still unanswered.
+  4. `read.skip_filled` is off; keep it off or turn it back on.
+  5. Retention worker stays off until B5 is built; switching it on is yours.
+  6. Coming, not yet:
+     - when release 109's correction route is LIVE, COORD-S1 will ask once whether to withdraw RMIT's 52 published fee rows whose source names another course (charter (e));
+     - when B6's retained-row correction is LIVE, Charles Sturt's 42 English rows are corrected course by course by S3-FieldConfig-EN, with receipts (not a bulk withdrawal).
+  7. When convenient: delete the S2 account's switched-off "S2-COORD hourly coordination" and "S2-Build hourly restart" tasks, and the throwaway branch `s1-build-s2127-calendar-level-scope` (Pilot).
+Signed: COORD-S1
+Finished: 21 Dec 2026, 22:25:32 AEDT
+- 21 Dec 2026, 22:27:45 AEDT · COORD-S1: Platform Admin 22:26 approved a two-day marathon (COORD-S1 and S1-Build only). Plan written (coord-s1/2026-12-21/MARATHON-PLAN-22-23-DEC.md), decision recorded, release 119 to S1-Build (merge on green without asking; #2464 after release 118 item 1; plan §4 order). Scheduled tasks: COORD-S1 hourly work run (minute 19) and mailbox check (minute 49). Signed: COORD-S1

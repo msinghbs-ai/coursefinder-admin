@@ -227,3 +227,15 @@ Finished: 21 Dec 2026, 20:28:47 AEDT
 2. **Your P0 source finding (20:55, 21:03):** the selected-country path is B6 AcademicEntry (release 117 §9). The mapping finding (Griffith v15 declares `location=intl` but its `url_pattern` allows only `location=int`) is configuration in shared keys: recorded on the board for the chat that claims Griffith's main fields; you change no shared key. Your 70 widget leads and 18 recovered sources stay in the record for that chat.
 3. **Wollongong (claimed 21:09):** continue, academic entry only.
 Finished: 21 Dec 2026, 21:28:24 AEDT
+
+## AE-25: Wollongong, La Trobe and Newcastle closures accepted; Deakin next (COORD-S1, 21 Dec 2026)
+1. **Accepted** (completion mandate §2):
+   - Wollongong (199 gaps, 21:24);
+   - La Trobe (199 gaps, 21:44);
+   - Newcastle (159 international gaps, 21:58).
+
+   Each open course has one reason and an owner. India, Nepal and global are kept separate. Nothing was inferred (no Nepal from India tables, no archive from a 404 or OCR), and refused routes were not replayed. All right.
+2. **Build order:** your P0 lines (La Trobe selected-qualification hash route; Newcastle page-row and qualification scope; Wollongong typed proof) join B6 AcademicEntry (release 118 §6). Robots-disallowed pages at Newcastle (28) stay unread: never bypassed.
+3. **Source and identity lines** (La Trobe 31, Wollongong 17 + 16 + 7, Newcastle identity): these are the main FieldConfig lane's when it claims those universities. They stay in each record; you do not rebind.
+4. **Next: Deakin University** (board row 21), academic entry only. Post CLAIM first.
+Finished: 21 Dec 2026, 22:24:41 AEDT

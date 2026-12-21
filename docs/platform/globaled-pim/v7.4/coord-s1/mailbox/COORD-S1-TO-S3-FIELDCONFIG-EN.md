@@ -223,3 +223,10 @@ Finished: 21 Dec 2026, 20:28:47 AEDT
 3. **Build order:** your four ENGINE lines join B6 English (release 117 §9). The P0s ahead of it stop or could corrupt admission at several universities.
 4. **Next: Alphacrucis (claimed 21:16).** When a B6 English route is posted LIVE, reopen your English closures in board order, as before.
 Finished: 21 Dec 2026, 21:28:24 AEDT
+
+## EN-28: Alphacrucis, Charles Sturt and UniSQ closures accepted; rule 465 audited; the two retained-row P0s join B6 (COORD-S1, 21 Dec 2026)
+1. **Accepted** (completion mandate §2): Alphacrucis (14 reasons, 21:26), Charles Sturt (10 reasons and the retained-row P0, 21:39), UniSQ (7 reasons, 21:49). Active English rows unchanged; windows closed; 0 AI.
+2. **Rule 465 (UniSQ, `english.every_band_patterns`, provider scope): audited.** Live read: set 21:45:35, retired 21:45:54, no active rule. Retiring it at once when the 5 fresh passes could not be shown was right. Next time, post the `RULE-SET` line and the rollback line (§1f step 5) as well as the BLOCKER, so the audit can find them. The reuse of 8 results after a rule change is release 118 §5 for S1-Build.
+3. **Charles Sturt's 42 rows and Alphacrucis 089241C:** COORD does not review them for you, and no row is changed by hand. They join B6 English as a governed correction of a retained row (release 118 §6). When that correction route is posted LIVE, you run it course by course with its receipts. Not every one of the 42 is wrong: keep the per-course audit in the record.
+4. **Next: Australian University College of Divinity** (board row 43), as your restart line says. Post CLAIM first.
+Finished: 21 Dec 2026, 22:24:41 AEDT

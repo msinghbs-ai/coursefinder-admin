@@ -30,7 +30,7 @@ A university is **CLOSED** when every course it advertises today has link, 2027 
 
 ## 4. S1-Build queue (in this order; P0 items from COORD-S1 releases jump in at the top)
 
-1. **#2464** merge (approved 22:26), read back, LIVE.
+1. **#2464**: answer release 118 item 1 (QA HOLDs on the correction route), then merge (approved 22:26), read back, LIVE.
 2. P0: golden-page holds (54 specimens, 19 universities block every fee write).
 3. P0: Admit now lifecycle stuck after an admitted cycle (ANU `ac8e09fd`; Western Sydney `59852608` read-back taken before the publisher acknowledged).
 4. P0: `uni_adapter_mapping_qualify_v2` admitted-subset baseline.
@@ -45,7 +45,7 @@ A university is **CLOSED** when every course it advertises today has link, 2027 
 
 | # | By (AEDT) | COORD-S1 | S1-Build |
 |---|---|---|---|
-| M1 | 22 Dec 06:00 | Western Sydney done except 115b/114b; Sydney and UNSW looped | #2464 merged; golden-page fix and Admit now lifecycle fix LIVE |
+| M1 | 22 Dec 06:00 | Western Sydney done except 115b/114b; Sydney and UNSW looped | #2464 (HOLDs answered) merged; golden-page fix and Admit now lifecycle fix LIVE |
 | M2 | 22 Dec 18:00 | Universities 2 to 14 looped (Sydney to Macquarie); Western Sydney CLOSED | Qualify baseline fix, 115b, 114b and UI-32 LIVE |
 | M3 | 23 Dec 09:00 | Universities 15 to 32 looped | Deadline and Description fields LIVE; 109, 111 §4, 112 LIVE; half of the C1 stack merged |
 | M4 | 23 Dec 23:59 | All universities looped; every advertised course complete or with an outcome; archive applied | No open Pilot PR without a reason; Deployed UAT of main green |

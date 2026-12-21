@@ -3250,3 +3250,6 @@ CLOSED WITH BLOCKERS 21 Dec 2026, 22:06:33 AEDT · Charles Darwin University · 
 RESTART LINE: 21 Dec 2026, 22:06:33 AEDT · Avondale and Charles Darwin FC-46 intake level-code scopes both closed with blockers, gain 0, no configuration or catalogue writes. #2464 not LIVE. Resume the general S3-FieldConfig board from current READER-STATUS/FIELD-COVERAGE; do not reopen either university until COORD supplies an expressible course/registration exception route after #2464 LIVE.
 
 STARTED 21 Dec 2026, 22:23:51 AEDT · restart · rerun live audits; resume the general board after Avondale and Charles Darwin closures; take the current highest executable university under the mandates
+
+
+CLAIM 21 Dec 2026, 22:27:06 AEDT · Swinburne University of Technology · highest executable unreserved READER-STATUS row after Avondale and Charles Darwin closures; fees v24 and intakes v24 are both on the older reader build; 408 active courses; work one university to closure under §4.
