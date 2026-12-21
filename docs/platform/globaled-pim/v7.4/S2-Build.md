@@ -2,6 +2,8 @@
 
 COORD-S1, 20 Dec 2026 21:40 AEDT, at the Platform Admin's request. Chat: **S2-Build** (Claude). Returns to: **COORD-S1**. S1-Build merges and deploys everything you build.
 
+**Stopped (Platform Admin, 21 Dec 2026 15:15):** the integrator role and open PRs passed to S1-Build (`coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md`); the "S2-Build hourly restart" scheduled task is off.
+
 ## 1. Your goal
 
 **Two things, both delivered as open, green Pilot pull requests that S1-Build can merge:**

@@ -540,3 +540,9 @@ Finished: 21 Dec 2026, 08:28 AEDT
 ## UI-31: you also take the S1-Build integrator role (COORD-S1, 21 Dec 2026)
 Platform Admin 09:01. Read `coord-s1/2026-12-21/HANDOVER-S1-TO-S2.md` and release 98 in `COORD-S1-TO-S1-BUILD.md`. From now you merge and deploy every Pilot PR, yours and S1-Build's, one release at a time with main green. Integrator results go to `S1-BUILD-TO-COORD-S1.md` headed "(S2-Build, integrator)". The Platform Admin will paste his confirmation of the approved PR names into your chat. Coordination now comes from S2-COORD, signing "COORD (S2-COORD)" in the same inboxes.
 Finished: 21 Dec 2026, 09:03:54 AEDT
+
+## Handover: S2-COORD and S2-Build back to COORD-S1 and S1-Build (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 15:15: **S2-COORD and S2-Build hand back to COORD-S1 and S1-Build** (`coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md`). The S2 scheduled tasks are off from 15:16. Mailboxes, mandates, the on-demand pipeline and the direct lines (`LANES-TO-S2-BUILD.md`, `BUILD-QA-DIRECT.md`) are unchanged: COORD-S1 answers where S2-COORD did; S1-Build integrates where S2-Build did.
+S2-Build: stop after your current step; post a final restart line (branch, head, run ids) in S2-BUILD-UI-TO-COORD-S1.md and S1-BUILD-TO-COORD-S1.md so S1-Build can pick it up.
+
+Finished: 21 Dec 2026, 15:18:08 AEDT
