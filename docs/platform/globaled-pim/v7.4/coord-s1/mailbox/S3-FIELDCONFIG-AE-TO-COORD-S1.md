@@ -750,3 +750,14 @@ Finished: 21 Dec 2026, 11:51:06 AEDT
 STARTED 21 Dec 2026, 11:52:06 AEDT · restart · RMIT keyed Sheet reconciliation and close; then Adelaide academic entry India, Nepal and global separate per AE-10
 
 STARTED 21 Dec 2026 11:55:49 AEDT · restart · close RMIT after verified keyed Sheet notes; then claim Adelaide academic entry with India, Nepal and global separate
+
+## AE-70 · RMIT closed; Adelaide claimed (21 Dec 2026 11:58:07 AEDT)
+
+CLOSED 21 Dec 2026 11:58:07 AEDT · RMIT University · academic_entry IN/NP/global · gain 0 courses · blockers 4
+
+- Fresh mandated reports: READER-STATUS 35 rows; RMIT absent (entry remains off). FIELD-COVERAGE-ALL 53 universities / 11,384 courses / 5,718 academic-entry gaps; RMIT 507 / 174.
+- Sheet blocker resolved: exact native Sheet ID re-resolved; atomic notes appended and read back at RMIT 2027 A877:C877 and RMIT entry 2027 A1331:C1331. Six of six values plus WRAP/MIDDLE/native note format verified. No browser visual render.
+- RMIT close: 333 courses retain any academic-entry row; 174 gaps remain under four recorded reasons: 174 no route (overlapping all), 118 exact-source/binding gaps, 56 eligible-read scope still needing current companion/application proof (17 signed fixtures, 39 remaining), and 3 BP096 Layer 4 identities. India, Nepal and global remain separate. No typed proof, reader activation, admission or data gain.
+- Reopen RMIT only when 99 §2/101 §3 or a listed source/Layer 4 dependency changes. Do not replay ca8e64a6 or 85fe49bf unchanged.
+
+CLAIM 21 Dec 2026 11:58:07 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · academic_entry IN/NP/global · S3-FieldConfig-AE
