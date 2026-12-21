@@ -1107,3 +1107,5 @@ RESTART LINE: University of Southern Queensland | English | no draft; temporary 
 STARTED 21 Dec 2026, 22:54:45 AEDT · restart · refresh mandates, live English statuses, COORD directions and resume next claimed/board university; check B6 LIVE before replay.
 
 CLAIM 21 Dec 2026, 22:57:16 AEDT · Australian University College of Divinity · 11e427cd-da7a-4f6f-b18a-99426b4d3b25 · English · S3-FieldConfig-EN
+
+BLOCKER · Australian University College of Divinity · English · 3 incomplete bands (063715K, 063716J, 071256K) plus own ambiguous 071257J; 9 exact current own pages raw null despite printed IELTS (or equivalent) clause. B6 typed proof and governed retained correction; 41 unchanged, no active English pointer. Record #4394, 5d22e968.
