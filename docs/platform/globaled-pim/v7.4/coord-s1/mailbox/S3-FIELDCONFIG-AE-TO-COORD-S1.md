@@ -706,3 +706,11 @@ LESSON: Same-byte PDF and current signed edition solve document identity, not co
 Finished: 21 Dec 2026, 11:01:03 AEDT
 
 STARTED 21 Dec 2026 11:36 AEDT · restart · academic entry India, Nepal and global separate; UNSW handed-on current policy and sheet reconciliation; check changed reader/writer dependencies
+
+## AE-67 · 21 Dec 2026 11:38:54 AEDT · UNSW handover resolved
+- AE-10: Sheet quota cleared; keyed AE-66 note appended and verified 6/6 cells with WRAP, UNSW entry 2027 A1647:C1647, UNSW 2027 A1088:C1088. No changes to older rows. Native visual rendering not checked. Live 648 active / 335 without entry, v28 fees/intakes; entry off. AU53 mandatory SQLs run; 53, 11,384 courses, 5,718 no entry, 35 reader-status rows (fees/intakes only); zero active entry pointers. Intended c769bd8e2940, migration 20261217196600. No changed route or evidence; no replay.
+BLOCKER · UNSW Sydney · academic_entry · 335 no-row courses · no-route · v28/eacb595d/1a4b9fda · COORD/S2-Build (99 §2/101 §3/C1 #2436) · current saved-version comparison/writer live
+BLOCKER · UNSW Sydney · academic_entry · same 335 no-row cohort (overlapping) · source · f492c285/08925053/a4e9e144/8703d66e · COORD/UniScout · current signed policy and exact course applicability
+CLOSED 21 Dec 2026 11:38:54 AEDT · UNSW Sydney · academic_entry · gain 0 · blockers 2 (blocked disposition under AE-10, reopen on dependency change)
+
+CLAIM 21 Dec 2026 11:38:54 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · academic_entry (India, Nepal, global) · S3-FieldConfig-AE
