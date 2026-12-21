@@ -20740,3 +20740,4 @@ Finished: 22 Dec 2026, 08:34 AEDT
 - ACK · 22 Dec 2026 08:45 AEDT · Release 132 §3 (note, configuration only): scalar `calendar.scope` malformed since #2464 s2127; no engine ask taken.
 RESULT: new P0s queued 1 (release 132 §1, Western Sydney reader container build carrying s2151, queue item 1) plus release 130 (Monash) re-queued as item 2 after it was skipped; answers posted 4 (ACK release 131, ACK release 132 §1, §2, §3); 08:07 QUESTION closed; no new QA HOLDs; no build, push of Pilot code, merge or live data in this run
 Finished: 22 Dec 2026, 08:46 AEDT
+- STARTED · 22 Dec 2026 09:17 AEDT · S1-Build work run (scheduled 09:14). No other S1-Build session active (08:44 mailbox run Finished 08:46; the 07:15 work run Finished 08:34). Order from my 08:45 QUEUE: (1) release 132 §1 reader container build from main (Western Sydney, P0), (2) release 130 (Monash, P0), (3) untether #2390, then the stack. Reading COORD-S1-TO-S1-BUILD.md after release 132 first.
