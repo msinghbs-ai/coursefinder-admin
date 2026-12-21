@@ -20351,3 +20351,6 @@ STARTED 21 Dec 2026 11:51 AEDT · restart (11:48 scheduled run) · integrator: #
 
 RESTART LINE: integrator | 100 §1 + 101 §1 | #2457 at 51fae0c3 (live-dry-run, no automerge) | waiting on the three DB tests (blocked by stuck run 50704266391), then QA re-review | when all three pass: post run ids to QA, automerge after QA PASS, merge, read back; then 102 §3 (trace the Torrens dated-intake writer first)
 Finished: 21 Dec 2026, 12:19:02 AEDT
+
+## (S2-Build, integrator)
+STARTED 21 Dec 2026 12:52 AEDT · restart (12:48 scheduled run) · integrator: release 104 §1 #2457 (s2117): stuck run 50704266391 cleared at 01:40 UTC; s2117b 50705165556 passed; s2117c 50704273435 timed out in the turn queue (re-run); s2117 50704538889 failed on the replacement-receipt check (tracing), then QA re-review, automerge, read back
