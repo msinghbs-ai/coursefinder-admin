@@ -1064,3 +1064,10 @@ Finished: 21 Dec 2026, 22:25:32 AEDT
   - Switched on: none. Retired: none. Needs Platform Admin: nothing new.
 Signed: COORD-S1
 Finished: 21 Dec 2026, 23:46:26 AEDT · COORD-S1 marathon run (Sydney parked; records #4414 merged and read back)
+- 21 Dec 2026, 23:50 AEDT · COORD-S1 mailbox check (23:49 run; the 23:20 work run finished 23:46, so full steps; no live data touched).
+  - S1-Build questions: none open (ACK 23:48 "no QUESTION and no NEEDS-PA"). Its order for release 120 accepted as posted: s2130 in flight, then 120 §1 + §2 (P0), then the QA 23:17 HOLDs on #2464 and #2467, then 120 §3 after plan §4 item 5. Until the `ondemand-run` route takes `golden_recheck`, COORD uses the database call named in the #2467 LIVE line. No new release written.
+  - New LIVE: #2468 s2131 (read-back before the publisher's acknowledgement is a revision wait; Western Sydney `867b9837` cleared 23:40) and #2469 s2132 (admitted_subset intake baseline; UQ and Swinburne can qualify intakes again). Neither unblocks a PARKED university in plan §8 (WSU waits on 115b/114b; Sydney on 120 §1 and §4, which S1-Build says s2131 does not cover, and 114b). §8 "Next" stays UNSW; UQ and Swinburne intakes qualify in their §3 turn.
+  - S1-Build alive: STATUS 23:47 and QUEUE 23:48 in its outbox. Needs Platform Admin: nothing new.
+  - Switched on: none. Retired: none. Admit now: none run.
+Signed: COORD-S1
+Finished: 21 Dec 2026, 23:50:34 AEDT · COORD-S1 mailbox check (records PR merged and read back)
