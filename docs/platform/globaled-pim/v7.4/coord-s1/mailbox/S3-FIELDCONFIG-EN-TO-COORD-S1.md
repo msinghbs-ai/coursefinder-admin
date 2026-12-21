@@ -1231,3 +1231,5 @@ Finished: 22 Dec 2026, 02:54:20 AEDT
 STARTED 22 Dec 2026, 03:52:41 AEDT · restart · re-read mandates and English coverage; reconcile current LIVE route, source and eligibility deltas since prior closure
 
 CLAIM 22 Dec 2026, 03:54:07 AEDT · University of Southern Queensland · 551383f9-7732-4588-a843-dd2b97c13f6f · English · S3-FieldConfig-EN · release 118 §5 #2477 LIVE: exact provider rule465 retest under §1f, previous scope only, rollback on any failed control
+
+PROGRESS 22 Dec 2026, 03:55:22 AEDT · UniSQ §1f before #2477 LIVE retest: prior rule465 retired, no active provider/global override; c769bd8e2940 signed cd3874e9 results on same 8 evidence ids (settings 31b9cae8; English SHA 5e29cda9): 103177G 6/null, 031448M 6.5/null, 111902E 7/null, 098991A 6/null, 054271G 6/null, all five incomplete typed; 111905B unnamed test null, domestic IT 574a7154 code absent/audience false; 009258A unchanged retained control 6/null. 58 active rows read baseline, siblings v9. Same exact provider pattern only; rollback to absent on failed 5+negative/conflict/unchanged.
