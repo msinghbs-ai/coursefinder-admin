@@ -45,3 +45,8 @@ The names approved on 20 Dec 22:55 and 21 Dec 13:37 apply to S1-Build as integra
 
 ## S1-Build owns review and merge (Platform Admin, 21 Dec 2026 16:45)
 "I would suggest s1 build not to be dependent on any other chat for qa and take full ownership of all. I want rapid development on the pending pr now." S1-Build reviews and merges every open Pilot PR on its own green proofs (required checks, rolled-back DB test, rehearsal and dry run, governance guards), one release at a time with main green (s1285). S3-Build QA is advisory. RULE 0 is unchanged: only approved names; a new name still goes to the Platform Admin. Recorded by COORD-S1, 21 Dec 2026, 16:46:17 AEDT.
+
+
+## Retired courses are archived, not held in Layer 4 (Platform Admin, 21 Dec 2026 20:32)
+Verbatim: "If courses are removed from cricos and uni, it should be archived not parked under layer 4. Like provider are archived, make sure courses are achived in same manner. When cricos is sync or uni courses are sync, retired courses should be archived and all telemetry should be adjusted to only available courses. Send to build for develop and ui"
+Recorded by COORD-S1 at 21 Dec 2026, 20:33:13 AEDT. Release 114 (S1-Build, Pilot PR **Engine-CourseArchive** approved by this message) and UI-32 (S2-Build-UI, **UI-CourseArchive**). Telemetry counts only courses that are not archived.

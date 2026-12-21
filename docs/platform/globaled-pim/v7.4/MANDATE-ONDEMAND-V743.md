@@ -23,7 +23,7 @@ Read this section first. If anything later in this file or in another file seems
 
 The only alternative is a recorded outcome for that field (admitted, held in Layer 4, absent on the page, not offered, or not for international students).
 
-A course the university no longer advertises still needs an outcome, but it is not filled with a value. Examples: an old CRICOS code, an exit-only award, a page that only exists in an old handbook year.
+A course the university no longer advertises is **archived**, not filled and not put in Layer 4 (Platform Admin 21 Dec 2026 20:32). Coverage counts only courses that are not archived. Examples: an old CRICOS code, an exit-only award, a page that only exists in an old handbook year.
 
 | Step | Do this | Exact call | Done when |
 |---|---|---|---|
@@ -42,7 +42,7 @@ A course the university no longer advertises still needs an outcome, but it is n
 | What you see | What it means | Do this yourself, now |
 |---|---|---|
 | The course is linked to an old handbook year, a research-centre page, a VET or pathway page, or an address that returns 404 | Wrong link | Find the university's current course page that prints the course's own CRICOS code. Capture it (step 2), then `security.course_page_rebind_v2('<course>', '<current url>', 'cricos_code', '<reason>')`. Then step 5. |
-| No current page prints the course's CRICOS code | The university no longer advertises it | Do not fill it. List it in the CLOSED line under **"Not offered: for the Platform Admin in Layer 4"**. |
+| No current page prints the course's CRICOS code | The university no longer advertises it | Do not fill it and do **not** put it in Layer 4. It is **archived** (Platform Admin 21 Dec 2026 20:32), the same way providers are, by the CRICOS or university course sync (release 114). Until that is LIVE, list it in the CLOSED line under **"To archive"** with its reason. Coverage counts only courses that are not archived. |
 | `NO_INTAKE_ROW`, `evidence_pending`, `queue_read` | Not read yet | Step 5 again after a switch-on or a rebind. If it is still held, check the course is linked to the current page. |
 | `fee_list` | The fee is in a central fee list | Run the registered list: `pipeline.svc_pilot_submit_nonce('fee-schedule-etl', '{"mode":"dry_run","schedule":"<key>","provider_id":"<p>"}')`, then the same with `"apply"`. |
 | The fee is printed with **no year** (for example "Indicative annual fee") and the year's fee list does not have the course | The year is not proved (GOLD2) | Do not write it. List the courses for the Platform Admin with the amount and the page. |

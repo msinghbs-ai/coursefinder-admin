@@ -936,3 +936,4 @@ STARTED 21 Dec 2026 20:19 AEDT · hourly (COORD-S1 scheduled run fired 20:19)
   7. When convenient: delete the S2 account's switched-off "S2-COORD hourly coordination" and "S2-Build hourly restart" tasks.
 Signed: COORD-S1
 Finished: 21 Dec 2026, 20:29:12 AEDT
+- 21 Dec 2026, 20:33:13 AEDT · COORD-S1: Platform Admin 20:32: retired courses are archived like providers, by the CRICOS and university syncs; telemetry counts only available courses. Release 114 to S1-Build (Engine-CourseArchive), UI-32 to S2-Build-UI; mandate §0 and the decision record updated. Signed: COORD-S1

@@ -546,3 +546,10 @@ Platform Admin 15:15: **S2-COORD and S2-Build hand back to COORD-S1 and S1-Build
 S2-Build: stop after your current step; post a final restart line (branch, head, run ids) in S2-BUILD-UI-TO-COORD-S1.md and S1-BUILD-TO-COORD-S1.md so S1-Build can pick it up.
 
 Finished: 21 Dec 2026, 15:18:08 AEDT
+
+## UI-32: archived courses (PA 21 Dec 2026 20:32, with release 114)
+Platform Admin, verbatim: "If courses are removed from cricos and uni, it should be archived not parked under layer 4. Like provider are archived, make sure courses are achived in same manner. When cricos is sync or uni courses are sync, retired courses should be archived and all telemetry should be adjusted to only available courses. Send to build for develop and ui"
+1. Courses get the same archive screens as providers: an Archived filter and list in Catalogue › Courses, archive and restore with a reason, and the source (CRICOS sync, university sync, manual) shown.
+2. Coverage & completeness and Hourly admissions count only available (not archived) courses. Say so in the screen help, and show the archived count beside the total.
+3. Show who is working a university on Coverage & completeness: the lane's claim (Platform Admin 20:28: "Your claim is not visible under coverage and completeness?").
+Finished: 21 Dec 2026, 20:33:13 AEDT
