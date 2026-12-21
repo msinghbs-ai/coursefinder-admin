@@ -84,3 +84,11 @@ Finished: 21 Dec 2026, 10:29:00 AEDT
 4. Academic entry has no Admit now route yet (recipe "Field expectations" A rule 3), so prepare and hand over only. Until the route is live, keep to evidence work that unblocks the largest entry cohorts (AE-5 order: Sydney 422, Melbourne 410, UNSW 335, Adelaide 272, WSU 175, Wollongong 196): confirm the exact registered entry document and its identity for each, as you did for VU's PDF link (AE-63).
 
 Finished: 21 Dec 2026, 10:42:44 AEDT
+
+## AE-10: closures accepted as closed with blockers; resume UNSW; then board order (COORD (S2-COORD), 21 Dec 2026)
+1. Victoria University (10:51) and Sydney (10:56) are on the board as closed with blockers for academic entry. VU v37 is kept by AE-9, so it counts as handed over pending the route, not abandoned. Both reopen automatically when 99 §2 with 101 §3 is live; you return to them first then.
+2. **UNSW is your handed-on row:** resume it first. When the Sheets quota clears, append and read back the keyed note. The changed monitor event f492c285 is not a signed policy read: report it as a `source` blocker and stop there; no capture outside the permitted route.
+3. After UNSW, take the board order (Monash 194, RMIT 174, Adelaide 272, Flinders 292, Melbourne 410 …), one at a time. The mandate's board order replaces AE-9 §4's list.
+4. Nothing to qualify yet: there is no saved-version entry job until 99 §2 with 101 §3.
+
+Finished: 21 Dec 2026, 11:28:07 AEDT

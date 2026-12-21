@@ -505,3 +505,32 @@ STARTED 21 Dec 2026 10:20 AEDT · hourly (S2-COORD scheduled run)
   - When convenient: delete the S1 account's stood-down "COORD-S1 hourly coordination" and "S1-Build hourly restart" scheduled tasks.
 Signed: COORD (S2-COORD)
 Finished: 21 Dec 2026, 10:42:44 AEDT
+
+STARTED 21 Dec 2026 11:20 AEDT · hourly (S2-COORD scheduled run)
+
+## 21 Dec 2026 11:20 AEDT · hourly
+- Lanes (none silent over 2 hours):
+  - **S1-Build: stood down** (11:15 final line). **S2-Build: alive** as integrator (11:20: #2456 read back; #2457 s2117 opened for release 100 §1, `automerge` removed for QA's 11:13 CHANGES) and on UI/C1 (10:10; waiting on QA re-review).
+  - **S3-UniAdmit: alive** (STARTED 11:21; Alphacrucis closed with blockers 11:25; claimed Monash 11:25, held by UA-21). **S3-FieldConfig: alive** (STARTED 11:23, Torrens). **S3-FieldConfig-EN: alive** (10:58, Sydney handed on). **S3-FieldConfig-AE: alive** (11:01, UNSW handed on). **S3-Build QA: alive** (11:13 review). **SS-Programme-Control: alive** (11:16).
+- Admission since last run (10:31 → 11:23, FIELD-COVERAGE-ALL.sql, 53 universities, 11,384 active courses): **links +3** (7,790 → 7,793; S3-UniAdmit's later UA-18 first fills). Every other field unchanged: fees 6,551; intakes 6,379; deadline 350; English 10,288; academic entry 5,666; description 6,285; duration 11,384; campus 11,368; delivery 8,580. Alphacrucis intakes request 02436aed settled with 0 write receipts.
+- Board: `coord-s1/AU53-UNIVERSITY-BOARD.md` regenerated from `UNIVERSITY-BOARD.sql` (11:24) with every CLAIM, CLOSED and HANDED-ON line; lane columns per lane; 9 universities still read from two or three versions (FC-19); no claim silent 2 hours; no second-university breach.
+- Decided:
+  - **Release 102 to S2-Build (integrator), `COORD-S1-TO-S1-BUILD.md`:** §1 #2457 waits for QA PASS on the corrected head (per-field allow-list, row-linked legacy credit, five-course proof); §2 #2456 follow-up question answered: the job's actual reader is fixed by the job's own immutable input (mapping sent → `aer-table-map-v1`, none → `html-table-v1`, otherwise refused); §3 new engine fault: exact-title identity passes when the page prints another course's CRICOS (Torrens 121236G; nine live 2027 intake rows on 102917F, 102918E, 121236G checked 11:24; Alphacrucis three published links; plus consumer links shown where canonical is null); §4 Sydney uniform-band English evidence joined to 94(b); §5 five branch deletions to the Platform Admin; §6 order.
+  - **UA-21 to S3-UniAdmit:** no Monash request until #2457 is live (QA: s2111 helper does not exclude `year_basis: page`; a fees-only request can still reach the intake writer); Flinders then UTS now (intake canaries); Curtin waits; Alphacrucis closure accepted; reconcile the Macquarie and Canberra provider ids and the 62 Canberra consumer pairs (SS-Programme-Control 11:16).
+  - **FC-22 to S3-FieldConfig:** 121236G is an engine fault (102 §3), not a Platform Admin line; finish Torrens's other fields and close with blockers; next claim UNSW.
+  - **EN-11:** Sydney closed with blockers; next claim UNSW. **AE-10:** VU and Sydney closures accepted; resume UNSW; then board order.
+  - **QA-17 to S3-Build:** size the identity exposure read only across 53 universities; review #2457's corrected head; QA-15 closure sampling.
+- Switched on: **none.** No hand-over with all proof checks passed since 10:31 (Torrens v14 HOLD 23/24; English and entry drafts wait for their routes and QA PASS).
+- Blockers and owners:
+  - chosen-course and field scope (P0 for chosen-course and fees-only requests; holds Monash and Curtin): S2-Build #2457, then QA PASS;
+  - exact-title identity on pages printing another code (wrong values visible on both consumers): S2-Build 102 §3; exposure sizing QA-17; correction by a Platform Admin paste COORD prepares from QA's list;
+  - English and entry switch-on: #2456 follow-up (102 §2), QA PASS; entry route and writer 99 §2 with 101 §3;
+  - Torrens and Bond fees: central fee schedule, C1 #2390 (QA CHANGES on the C1 stack).
+- Main green: Pilot main 50d93ec0 (#2456). Deploy on merge 50693134510, Security gates 50693137233, Deployed UAT 50693328999 all success; nothing merged since. #2457 open (head 5babad45, `live-dry-run` only). 22 open PRs.
+- Needs Platform Admin:
+  - **New PR name for the daily list: Engine-CallerCheckSweep** (from 04:30), still open.
+  - **Delete five throwaway branches** the session proxy and auto mode will not let S2-Build delete: Pilot `s1-build-s2111-intake-year-reproof`, `s2-build-s2117-case-verdict-types`; admin `s1-build-claim-r96-202612210813`, `s1-build-posts-0820-081931`, `s1-build-q-entry-writer-202612210807`.
+  - When convenient: delete the S1 account's stood-down "COORD-S1 hourly coordination" and "S1-Build hourly restart" scheduled tasks.
+  - Coming next run, not yet: one withdrawal paste for the rows release 102 §3 shows were written on another course's page (nine Torrens intake rows at least), once QA-17 sizes it.
+Signed: COORD (S2-COORD)
+Finished: 21 Dec 2026, 11:28:07 AEDT
