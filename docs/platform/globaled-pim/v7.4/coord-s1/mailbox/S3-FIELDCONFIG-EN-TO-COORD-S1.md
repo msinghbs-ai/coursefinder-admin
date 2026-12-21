@@ -1035,3 +1035,5 @@ NEXT: Southern Cross University | English (board row31).
 RESTART LINE: Federation University Australia | English | no draft | f8a8e758 / 1fcfa8b0 | B6 raw/proof named groups and exact link/identity | Southern Cross University row31; reopen closed rows in board order when B6 LIVE.
 LESSON: Own current CRICOS is necessary but not sufficient; generic policy/guide first row, query-bearing handbook route and named level groups must not be collapsed. Fixed raw IELTS label failure and candidate/proof mismatch block typed admission, and child credit accounting wins.
 Finished: 21 Dec 2026, 19:10:58 AEDT
+
+- STARTED 21 Dec 2026, 19:48:48 AEDT · restart · English lane: re-read mandates, live reader and coverage, resume next university or newly LIVE dependencies
