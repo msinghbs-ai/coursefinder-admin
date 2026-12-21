@@ -46,6 +46,188 @@ FIELD-PICTURE.sql has no English classes; the exact 238-course snapshots and all
 
 ## AE section
 
+### AE-85 · 21 Dec 2026, 23:05:30 AEDT · academic entry only
+**CLOSED with blockers, not switched on.** 238 active → 238; FIELD-COVERAGE-ALL 194 any AER/44 no rows unchanged; 28 domestic-only → 72 international gaps; 166 populated all/international. 817 active country-null rows, explicit India 0, Nepal 0. Row digest ecd9cc4f6e88bec009020f04a5d34b40 before/after; native outcomes 19 evidence_pending + 28 identity_unresolved (not direct counts). FIELD-PICTURE has no AE classes; links 198, fees 204, dated intakes 182 of 238. READER-STATUS no Deakin row (fees/intakes current v19); AE off, no open drafts, v19 shared intl_url lacks suffix as EN previously diagnosed; no other module or shared binding changed. No admission, 0 first fills, 0 partial improvements, writer identity/audience and receipts/consumer checks N/A.
+
+- Central 2027 guide 8a1015dd-0d03-406e-8076-80e6730d275d hash 618f7767e1709941ad789edd34ba4198e9fb09a4049eeabc6d6b3b58eadd45e8, signed 16b27998-9eb7-4837-b0aa-7532a0ffdc43; earlier 5157994e hash 7cd02c21530828f20d637dc099f2a783f68160fad03115cf73ff6a5c1dedbe38. 88 matrix internal codes, 87 exact distinct course CRICOS/code crosswalk (34 gaps,53 retained). India AISSCE XII minimum 5 subjects (4 core + 1 elective); campus B/WF/WP/WB distinct. IB country-free; A levels grouped named countries, not blanket global. No Nepal column; ATAR NP means not published, not Nepal. ATAR 2026 reference only; prerequisites, eligibility and override take priority. M325 Business matrix vs M370/095262C index and H326 Nursing vs H329/120445F are not interchangeable. Footnotes 7 maths, 8 LANTITE graduation, 9 Casper (exact course timing), 10 competitive ranking retained; do not copy over course override.
+- L2 signed fresh central c08c2415-30c2-44fc-93b4-f1135c532c31 hash 6db20a102f1711fa2fb035a26e561d946a6089812f516de41a5033de1c66391a says course/campus-specific qualification selector. Fresh Commerce 66be74c3-915e-4733-8827-31d8832df49c hash addde1a1a1e02d161e984413031c21bb2475ab22731f2a89ead4c9f488d84005; both browser and signed cc086570 agree course pages in essential maintenance (HTTP 200; no CRICOS); no bind/absence. 102377G own international refind https://www.deakin.edu.au/course/master-information-technology-management-international redirected to https://www.deakin.edu.au/discontinued-course (4b9ec7f1-fed7-47e9-8fea-122ebc0ffa19 hash ff55ba715e4cec6259e87fd74d81e23a70e7cb6067dfe1a916e963773251b40b, retained c0f5cf44 same generic page; signed d8ad95c5); current guide S738 still identifies this registration; conflict not archive. 109271E handbook result 2026 only; retain course-specific scope. Existing inbound df06c712/67a1a27b and DUELI shared evidence from EN record reused, no cross-registration copying. UniScout AE false; stage2a not dispatched (§5). No repeated capture of maintenance family.
+- L3 refind report 12 conflicts overall (9 gaps), guide multi-CRICOS cannot be a course binding. 31 exact read-only previews 26 no_proven_page/5 conflict. No shared rebind under AE-25. Signed 1bf08b61 / 3e940aed text prints 0100303 / 0101383 respectively but page_text codes[] empty; existing typed fields identity 0101383 current 7a0bb2f2 and 0100303 older e4608a80. Keep code/typed scope independent and no generic identity bypass.
+- L4 page_text jobs 1f416794-f512-440d-9eea-0775875f6242 13/13, cc086570-7d69-43c2-96fe-ca5f1b31f78f 2/2, d8ad95c5-85b8-430f-8886-2ead634359f0 2/2 (3 fresh captures,14 already stored); guide and other existing signed reads reused. 17/17 signed not entry proof; current fields build c769bd8e2940 b1be30d3/7a0bb2f2 international_view=true but no academic_entry/entry_requirements/entry_tables output. B6 release118 §6 not LIVE, prior entry_tables_v1 INVALID_ARGUMENT and no L5 academic writer unchanged; no replay or draft, no authority to modify shared view; not qualifying cases. L2 windows 3a54101c-263f-4ea1-a7bc-e9991f362aa0 crawls 7a02da88 and c85f9995 done 2 pages/2 child credits, plan 46548→46546; b8ae3f9e-9294-4afd-86a2-f130c60880ee crawl 7cc3bf81 done 1 redirect page/1 child credit plan 46548→46547. Parent telemetry 0 each; concurrent plan change between windows. Both closed; total 3 pages, 3 credits, 0 AI. No status write.
+
+#### Exact 87 index→matrix row candidates (review only; India and global IB separate, Nepal no column)
+| CRICOS | Internal code | India AISSCE XII % | Global IB points | Scope |
+|---|---|---|---|---|
+| 001806J | D300 | 70% | 25 | retained |
+| 001835D | S342 | 70% | 25 | international gap |
+| 001838A | M380 | B 75%; WF 70% | B 27; WF 25 | international gap |
+| 002452M | D308 | B 80%; WF 75% | B 33; WF 27 | retained |
+| 0100303 | S337 | WP 70%; WB 70% | WP 25; WB 23 | international gap |
+| 0100304 | S308 | 70% | 25 | retained |
+| 0100550 | D397 | B 80%; WF 75% | B 33; WF 27 | retained |
+| 0100730 | D399 | 70% | 25 | retained |
+| 0100819 | D376 | B 75%; WF 70% | B 27; WF 25 | retained |
+| 0100820 | M336 | 70% | 25 | retained |
+| 0101098 | H318 | 80% | 33 | retained |
+| 0101372 | D305 | 70% | 25 | retained |
+| 0101801 | M335 | 70% | 25 | retained |
+| 012753D | H313 | 70% | 25 | retained |
+| 015203K | D331 | 80% | 33 | international gap |
+| 015206G | D312 | B 80%; WF 75% | B 33; WF 27 | retained |
+| 015207F | H330 | 70% | 25 | retained |
+| 018323M | D381 | 75% | 27 | international gap |
+| 018327G | H326 | B 75%; WF 75%; WB 70% | B 27; WF 27; WB 25 | retained |
+| 026686F | M312 | B 80%; WF 75% | B 33; WF 27 | international gap |
+| 031151F | D379 | 75% | 27 | retained |
+| 035503K | D391 | 70% | 25 | international gap |
+| 045332G | H343 | 70% | 25 | international gap |
+| 052823G | H300 | 70% | 23 | international gap |
+| 053993D | S326 | 70% | 25 | retained |
+| 055178G | H355 | 75% | 27 | retained |
+| 055286D | S393 | 75% | 27 | international gap |
+| 057656M | D355 | 80% | 33 | international gap |
+| 057849B | A329 | 70% | 25 | retained |
+| 058665B | M320 | 70% | 25 | retained |
+| 060343B | M348 | 70% | 25 | international gap |
+| 060431B | D335 | 80% | 33 | international gap |
+| 072593G | M391 | 75% | 27 | retained |
+| 072594F | D394 | 75% | 27 | international gap |
+| 072834F | D309 | 75% | 27 | retained |
+| 073106G | S324 | 70% | 23 | retained |
+| 075365F | S369 | 70% | 25 | retained |
+| 075375D | A326 | 70% | 25 | retained |
+| 075376C | D377 | 75% | 27 | international gap |
+| 075455D | D329 | 70% | 25 | retained |
+| 075600M | D323 | B 80%; WF 75% | B 33; WF 27 | retained |
+| 077384J | A301 | 70% | 23 | international gap |
+| 079316E | H344 | 70% | 25 | international gap |
+| 079499D | D387 | 75% | 27 | international gap |
+| 079572M | D390 | 70% | 25 | retained |
+| 080117B | S346 | 70% | 25 | retained |
+| 080118A | D364 | 70% | 25 | international gap |
+| 080323G | D396 | 80% | 33 | retained |
+| 083228D | D302 | 80% | 33 | retained |
+| 083695K | S306 | 70% | 25 | international gap |
+| 083996G | S320 | 70% | 23 | retained |
+| 085577M | S323 | 75% | 27 | retained |
+| 085868M | D311 | 70% | 25 | retained |
+| 089295M | E377 | 70% | 25 | retained |
+| 089566D | D303 | 70% | 25 | international gap |
+| 089567C | D304 | 70% | 25 | international gap |
+| 091336M | S334 | 70% | 25 | retained |
+| 091788E | D380 | 70% | 25 | retained |
+| 092212D | S464 | 70% | 25 | retained |
+| 092876G | A306 | 70% | 25 | international gap |
+| 095258K | A351 | 70% | 25 | retained |
+| 095521M | H315 | 70% | 25 | international gap |
+| 095522K | D378 | 75% | 27 | retained |
+| 097569A | H309 | 80% | 33 | international gap |
+| 098469G | M340 | 70% | 25 | retained |
+| 098471C | D352 | B 75%; WF 70% | B 27; WF 25 | international gap |
+| 098564J | D333 | 70% | 25 | retained |
+| 102806B | E333 | 70% | 25 | retained |
+| 107525D | D310 | 70% | 25 | retained |
+| 109270F | A310 | 70% | 25 | retained |
+| 109271E | A317 | 70% | 25 | international gap |
+| 109272D | A318 | 70% | 25 | retained |
+| 109273C | A319 | 70% | 25 | retained |
+| 109274B | S379 | 70% | 25 | retained |
+| 109275A | S479 | 70% | 25 | retained |
+| 111439A | D339 | B 75%; WF 70% | B 27; WF 25 | retained |
+| 111440H | D306 | 70% | 25 | international gap |
+| 111441G | S406 | 70% | 25 | retained |
+| 111442F | S408 | 70% | 25 | international gap |
+| 111443E | S434 | 70% | 25 | international gap |
+| 111784F | A336 | 70% | 25 | international gap |
+| 113508K | S467 | 70% | 25 | international gap |
+| 113877G | D398 | 70% | 25 | international gap |
+| 115517D | D334 | B 80%; WF 75% | B 33; WF 27 | retained |
+| 116267J | S398 | 70% | 25 | international gap |
+| 117808K | D467 | 75% | 27 | retained |
+| 118365B | E359 | 70% | 25 | retained |
+
+#### All 72 international-scope gaps
+| CRICOS | Course UUID | Native scope | Group | Evidence prefixes | L3 and reason | Owner |
+|---|---|---|---|---|---|---|
+| 001835D | 29b0fc45-9b1c-4d46-b49d-19f3aaeca1da | domestic only | matrix | fb5b9e40, 8a1015dd | central row crosswalk · 2027 guide S342 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 001838A | 68901b03-78bb-4f09-a973-f82e195d5713 | domestic only | matrix | bc89a3a4, 8a1015dd, 66be74c3 | central row crosswalk · Stored identified old Commerce page; fresh signed 66be74c3 maintenance-only, never bind or mark absent. | COORD → S1-Build B6 / AE; main identity where specified |
+| 006239F | 1365b0ec-a14b-4b48-bb62-a56bcc164b80 | no native rows | own | 276eb8ad | signed current/retained evidence · Own HDR: related research project/thesis ≥25% full-time year at AQF8/9 with Deakin-equivalent 70%, OR related research masters. Preserve distinct alternative. | COORD → S1-Build B6 / AE; main identity where specified |
+| 0100303 | 0b2ca04d-c686-425d-8774-f08c14200116 | domestic only | matrix | 1bf08b61, 8a1015dd | central row crosswalk · Signed text prints numeric CRICOS 0100303 but codes[] empty; S337 campus split. Numeric identity proof needed. | COORD → S1-Build B6 / AE; main identity where specified |
+| 0101383 | 24b5f386-f916-4f03-aa4a-632f18b91fe5 | no native rows | own | 3e940aed, 8a1015dd | signed current/retained evidence · APAC 3-year psychology major or equivalent foundation sequence; 65% level-three methods AND 65% average level-2/3 core; >10yr currency condition. Printed numeric CRICOS omitted by codes extraction. | COORD → S1-Build B6 / AE; main identity where specified |
+| 0101803 | 6bf826a5-a356-4b06-acf4-4a0a2b4d29de | no native rows | unresolved_identity | ea3359f2 | no_proven_page · Stored candidate Master of Construction Management (Professional) has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 015203K | d7513f5a-fba7-42c4-a295-ac6321aa0195 | domestic only | matrix | ddc82449, 8a1015dd | central row crosswalk · 2027 guide D331 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 016887B | 032b65b1-831d-4606-8808-092351796c66 | no native rows | shared_mobility_dueli | 6c4a1683, 68827de4, df06c712 | no_proven_page · Inbound/English shared evidence; exact registration and applicable academic requirement unproved (see EN record). | Layer 4 / AE; review exact shared scope |
+| 018323M | cbffa8a0-bae1-46cb-9a59-cf108c719a5b | no native rows | matrix | 790f0119, 8a1015dd | central row crosswalk · 2027 guide D381 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 022030A | 11297dff-a432-4c47-b2d2-d1951c067221 | no native rows | own | 70e09baa | signed current/retained evidence · Internal Deakin pathway: 65% Research Methods B AND 65% core average; external APAC pathways: 65% methods AND 75% core average; >10yr currency; separate Indigenous stream not general. | COORD → S1-Build B6 / AE; main identity where specified |
+| 026686F | 464e3a87-401d-4a9e-9d45-fdf6690e4d48 | domestic only | matrix | fc2ae51f, 8a1015dd | central row crosswalk · Guide M312 exact row; stored course text lacks code/edition; campus split separate. | COORD → S1-Build B6 / AE; main identity where specified |
+| 027129E | 2d40d622-5f9c-44b4-a913-bd020ca6f771 | no native rows | other_code | e5c553b8, 465925ea | no_proven_page · Stored candidate prints other registration 117003C, 117003C. No transfer. | Layer 4 / main FieldConfig; AE after own source |
+| 028769J | 4a9b2954-784b-40cb-b7fb-64bb807686c1 | no native rows | own | a7802ae3 | signed current/retained evidence · Academic clause refers to English proficiency/DUELI placement; not a separate academic degree minimum. Preserve English stream alternatives; AE absence not yet verified. | COORD → S1-Build B6 / AE; main identity where specified |
+| 031768F | 1e244b0c-3484-4354-aff1-8b9d61b5455d | no native rows | shared_mobility_dueli | 8c2a849c, df06c712 | no_proven_page · Inbound/English shared evidence; exact registration and applicable academic requirement unproved (see EN record). | Layer 4 / AE; review exact shared scope |
+| 035503K | f1571d53-8b4a-491d-9194-a2341bedba0d | domestic only | matrix | 9cacd582, 8a1015dd | central row crosswalk · 2027 guide D391 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 045332G | 4543ecb8-e8c8-4725-adce-abce76e197d1 | domestic only | matrix | a8504f0c, 8a1015dd | central row crosswalk · 2027 guide H343 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 051673C | 71668462-a341-440a-8ca9-f44593b42ba0 | no native rows | shared_mobility_dueli | 093df804 | no_proven_page · Inbound/English shared evidence; exact registration and applicable academic requirement unproved (see EN record). | Layer 4 / AE; review exact shared scope |
+| 052823G | 1a894052-01c3-4976-b539-caf054065bf7 | domestic only | matrix | 39cf4b90, 8a1015dd | central row crosswalk · Guide H300 exact row; stored tri3 copy own code but 2027 absent in text; no edition inference. | COORD → S1-Build B6 / AE; main identity where specified |
+| 055286D | 4a8a3003-015f-4461-812e-4ccabba8ddee | domestic only | matrix | ff0a99c2, 8a1015dd | central row crosswalk · 2027 guide S393 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 057656M | 889ab436-190e-430f-a0f5-ff88fbd46c9a | no native rows | matrix | e35e1815, 8a1015dd | central row crosswalk · 2027 guide D355 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 060343B | f0bb9af5-33c8-4d78-8067-085a5f33014d | domestic only | matrix | 901f775e, 8a1015dd | central row crosswalk · 2027 guide M348 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 060431B | fd56dbda-57a7-4e74-8853-a93adc70bb94 | domestic only | matrix | 37912685, 8a1015dd | central row crosswalk · 2027 guide D335 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 072594F | 61137314-bbb3-4f54-a304-4a1efd62c778 | domestic only | matrix | 2a2dbc1d, 8a1015dd | central row crosswalk · 2027 guide D394 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 075361K | 476d5575-a6a9-4903-8be6-bb33dfd3ec80 | no native rows | unresolved_identity | 93e169a2 | no_proven_page · Stored candidate Jump to main content has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 075376C | 10d34659-8bf9-4396-8745-49d4a21b7741 | domestic only | matrix | e867ce65, 8a1015dd | central row crosswalk · 2027 guide D377 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 077384J | a4d809ff-959c-4eda-9fed-2dba4de3919c | domestic only | matrix | 815f4db3, 8a1015dd | central row crosswalk · 2027 guide A301 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 079316E | 3090fd8d-1b4a-4bae-8c8a-8c8616fb860a | domestic only | matrix | 60136787, 8a1015dd | central row crosswalk · 2027 guide H344 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 079320J | 9e8b1f01-075b-4c9b-b39a-0c0f2e87abff | no native rows | unresolved_identity | 0817178f, dd860218 | no_proven_page · Stored candidate Master of Construction Management (Research) has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 079499D | 40a14fa7-51f9-4692-9e6d-c89122e6b419 | no native rows | matrix | 0c6c84b6, 8a1015dd | central row crosswalk · 2027 guide D387 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 079996J | b5afeada-779b-4e51-a7e0-ec431b3d3c91 | no native rows | other_code | ba69b6e4, 8964e826 | no_proven_page · Stored candidate prints other registration 113508K. No transfer. | Layer 4 / main FieldConfig; AE after own source |
+| 079997G | 4486b7d6-5dc3-4a21-97a4-666730a9fcc9 | no native rows | unresolved_identity | 05ec095d, 8fdcf917 | no_proven_page · Stored candidate Bachelor of Engineering (Industry) (Honours) has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 079998G | 699c9320-d13f-4371-8ae0-0c360eb6f86e | no native rows | unresolved_identity | ce7557b0 | no_proven_page · Stored candidate City of Greater Geelong Scholarship (Engineering) has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 079999F | dd19dff7-dc02-4a40-b724-d52c89a7abf9 | no native rows | unresolved_identity | 1fa2e1be | no_proven_page · Stored candidate Bachelor of Engineering (Honours) has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 080118A | a4db6f7d-9d96-4ba0-af41-4851b3c25371 | domestic only | matrix | d261d18f, 8a1015dd | central row crosswalk · 2027 guide D364 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 083594D | 6f87ec8d-9b7f-41d1-8703-b083a2c3488d | no native rows | shared_mobility_dueli | dd044335 | no_proven_page · Inbound/English shared evidence; exact registration and applicable academic requirement unproved (see EN record). | Layer 4 / AE; review exact shared scope |
+| 083595C | f00fd1fb-91f5-4539-a423-a335e76f2c15 | no native rows | shared_mobility_dueli | 2c038f67 | no_proven_page · Inbound/English shared evidence; exact registration and applicable academic requirement unproved (see EN record). | Layer 4 / AE; review exact shared scope |
+| 083596B | 55269eb0-bd85-40fa-afa9-833636cd457d | no native rows | shared_mobility_dueli | 2c038f67, 2a2c6f80 | no_proven_page · Inbound/English shared evidence; exact registration and applicable academic requirement unproved (see EN record). | Layer 4 / AE; review exact shared scope |
+| 083695K | de2ae2cf-23ea-4dd9-9388-bde4f8f77119 | domestic only | matrix | 8b1ee0b8, 8a1015dd | central row crosswalk · 2027 guide S306 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 083981D | 511a3f2f-4e2d-492c-bf9b-0bcefd083629 | no native rows | guide_only | a826d3f9, 8a1015dd | conflict · Guide A759 own CRICOS but bound Cultural Heritage page has no matching programme; no transfer. | Layer 4 / main FieldConfig; AE after own source |
+| 083990C | f8fb720d-79f5-44ea-ba5c-7bac30506513 | no native rows | unresolved_identity | 2ad585a5 | no_proven_page · Stored candidate Social spin: the new world of public relations / this. has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 085722G | 58159352-6145-4451-934b-95e3d129f852 | no native rows | shared_mobility_dueli | 87408e99, c02ab812 | no_proven_page · Inbound/English shared evidence; exact registration and applicable academic requirement unproved (see EN record). | Layer 4 / AE; review exact shared scope |
+| 088431E | 63c8cf6b-beed-4a3a-85d7-8bd33b771a94 | no native rows | unresolved_identity | 27227916, aabe7e0d | no_proven_page · Stored candidate Master of Teaching (Secondary) has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 088432D | 0b7cddb4-e3e9-4727-b8a1-a873b0031671 | no native rows | unresolved_identity | bb96c64f | no_proven_page · Stored candidate Request an alternative exit / Students has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 088436M | 56a47b8c-45af-4a86-9552-006fd63ab322 | no native rows | unresolved_identity | 43cbe4f6, a995b1e1 | no_proven_page · Stored candidate Master of Teaching (Primary) has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 089566D | 1980ab1b-8ff2-4c52-8df0-de8c3708149c | domestic only | matrix | 100723ee, 8a1015dd | central row crosswalk · 2027 guide D303 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 089567C | 04ebf3a8-7c45-49ed-8bfc-34aa52ee2608 | domestic only | matrix | b94f3441, 8a1015dd | central row crosswalk · 2027 guide D304 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 092876G | 0478b206-cf2f-4093-8bf5-c1ba6099ae7e | no native rows | matrix | f1f828ae, 8a1015dd | central row crosswalk · Guide A306 own matrix row; bound Bachelor of Arts prints 109270F. No shared rebind. | COORD → S1-Build B6 / AE; main identity where specified |
+| 095002A | 5033e0e7-f4fa-444f-bf3b-b3ad914b77cf | no native rows | unresolved_identity | 05ec095d, c959222b | no_proven_page · Stored candidate Bachelor of Engineering (Industry) (Honours) has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 095262C | 2bc66924-be2c-4e68-9b21-101493cf8d95 | domestic only | own | 8921ec13, 8a1015dd | signed current/retained evidence · Guide index M370 but matrix Business M325; own selector unselected; no M325 numeric threshold copied. | COORD → S1-Build B6 / AE; main identity where specified |
+| 095521M | 9c060613-ea0a-4551-970c-0bddc064ff77 | domestic only | matrix | fa5cf8c1, 8a1015dd | central row crosswalk · 2027 guide H315 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 097569A | 93cf98c6-bf77-4c9b-8f95-3d11b704ad60 | domestic only | matrix | 1a2a68bc, 8a1015dd | central row crosswalk · 2027 guide H309 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 098471C | 6db4fd31-0e46-44ec-8a66-627f4fc8c773 | domestic only | matrix | 912d9f52, 8a1015dd | central row crosswalk · 2027 guide D352 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 099225J | 7fce847b-ae24-41b0-9b26-9d6cd91e5569 | no native rows | own | 32e572b7, 8a1015dd | signed current/retained evidence · Own 8/12/16 credit-point admission branches: related grad cert/dip or honours or related bachelor+2 years; 12cp related bachelor or any bachelor+2 years; 16cp any bachelor. Never flatten RPL branches. | COORD → S1-Build B6 / AE; main identity where specified |
+| 102280E | 9dcab6ba-92cc-44d9-b4c9-04829840e737 | no native rows | other_code | 3b6edaf5 | no_proven_page · Stored candidate prints other registration 015207F. No transfer. | Layer 4 / main FieldConfig; AE after own source |
+| 102377G | 81cbfbd4-2018-4910-8cbb-18115fb35e1a | no native rows | guide_only | 710bc811, 8a1015dd, 4b9ec7f1 | conflict · 2027 guide S738 own CRICOS but fresh international URL redirected to generic discontinued-course without CRICOS; prior domestic address same generic result. Conflict, not archive. | Layer 4 / main FieldConfig; AE after own source |
+| 102378F | a5fda355-ee8d-4f7f-a833-016bb23633af | no native rows | guide_only | bc40bb34, 475d94dd, 8a1015dd | conflict · Guide S739 own CRICOS but bound page prints 052316E (Master of Information Systems); no transfer. | Layer 4 / main FieldConfig; AE after own source |
+| 102807A | 6f381ca9-8503-472f-a613-21525f55b145 | no native rows | unresolved_identity | 27d5a5bb | no_proven_page · Stored candidate Unit has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 102878H | b70ef62e-e2a4-48a4-a041-6be091366379 | no native rows | unresolved_identity | 92e5700b, a7e3ef89 | no_proven_page · Stored candidate Master of Business (Arts and Cultural Management) has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 103877A | 5d29cc0f-96f7-4f3b-ae28-0bf5fb759bfe | no native rows | unresolved_identity | 15768f3b | no_proven_page · Stored candidate Alumni feature: Nazariah Sahu Palar / Faculty of Arts and Education content hub has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 109271E | 3ae014d6-5a21-41bb-956a-8d693a1aa4b2 | no native rows | matrix | 94c39f35, f41333ca, 8a1015dd | central row crosswalk · Guide A317 own matrix row; pathways page non-course and current older 2026 handbook search lead; fine arts rename not same CRICOS. | COORD → S1-Build B6 / AE; main identity where specified |
+| 111440H | 9164830d-516d-400d-a82d-63adc50ae2e0 | no native rows | matrix | 30fe1c03, 9b3cb48c, 8a1015dd | central row crosswalk · Guide D306 own matrix row; domestic double degree copy no printed CRICOS; link identity first. | COORD → S1-Build B6 / AE; main identity where specified |
+| 111442F | 4e2c0ad3-5532-46fa-8ba3-3d07a6a9eb17 | domestic only | matrix | e1d66652, 8a1015dd | central row crosswalk · 2027 guide S408 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 111443E | 85c01cc3-c8e8-4ac5-93b3-0e54083bbc52 | no native rows | matrix | ed6f8a64, 8fe86e3b, 8a1015dd | central row crosswalk · Guide S434 own matrix row; domestic copy no printed CRICOS; link identity first. | COORD → S1-Build B6 / AE; main identity where specified |
+| 111784F | ca64783d-9434-4fa2-84c0-c3cdd823f2c8 | domestic only | matrix | 66e7dfcb, 8a1015dd | central row crosswalk · 2027 guide A336 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 113508K | cc073821-0b14-4e6f-8467-c13db66aebb7 | domestic only | matrix | ba69b6e4, 8a1015dd | central row crosswalk · Guide S467 own matrix row; pin signed text lacks exact code/edition, other signed same URL 8964e826 prints 113508K; no selected rebind. | COORD → S1-Build B6 / AE; main identity where specified |
+| 113509J | 6a2cfc11-d2e2-44b7-bbd8-833312a5aeb6 | no native rows | unresolved_identity | bb96c64f | no_proven_page · Stored candidate Request an alternative exit / Students has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+| 113877G | b35767e2-406c-4213-a885-9a4c8531e721 | domestic only | matrix | f9f9742b, 8a1015dd | central row crosswalk · 2027 guide D398 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 114005C | 5b9a62f2-6b04-4413-afa4-2d52d7f7828c | no native rows | guide_only | bb96c64f, 8a1015dd | conflict · Guide A756 own CRICOS but linked alternative-exit page; current new course 121190E not automatically equivalent. | Layer 4 / main FieldConfig; AE after own source |
+| 116267J | c2d3425d-5e54-4cc4-bbff-8f345552d240 | domestic only | matrix | 002c8c4a, 8a1015dd | central row crosswalk · 2027 guide S398 exact CRICOS crosswalk and country column; own-course conditions still apply. | COORD → S1-Build B6 / AE; main identity where specified |
+| 118364C | 0aec834a-0069-42ec-aae7-141a267babe0 | no native rows | guide_only | 27227916, aabe7e0d, 8a1015dd | conflict · Guide E779 own CRICOS but same domestic exact-title page as old 088431E, code unproved; do not duplicate. | Layer 4 / main FieldConfig; AE after own source |
+| 120445F | c36b4f82-123c-41e0-8480-a0295363c41f | no native rows | own | d9e0dc05, 8a1015dd | signed current/retained evidence · Guide H329 Nursing (Clinical Leadership) distinct from H326 Nursing; own course selector/prerequisites, no H326 threshold transferred. | COORD → S1-Build B6 / AE; main identity where specified |
+| 121326E | 46713f6e-9c1b-4446-930e-b1e8c8711eb6 | no native rows | unresolved_identity | 90d62785 | no_proven_page · Stored candidate Bachelor of Design/Bachelor of Business has no eligible own CRICOS/edition or is non-course; retain identity hold. | Layer 4 / main FieldConfig; AE after own source |
+
+- BLOCKER · Deakin · AE · 41 keys (34 matrix +7 own signed, including language-pathway only 028769J) · no-route · 16b27998/1f416794, current fields b1be30d3/7a0bb2f2 no typed AE · COORD → S1-Build B6 release118 §6 · retry on LIVE; distinguish exact row/campus/qualification, country-free alternatives and own-course precedence. 53 retained matrix cases only improvements after proof.
+- BLOCKER · Deakin · AE · 31 keys (5 guide only,7 shared,3 other-code,16 unresolved) · layer4/source identity · table, exact previews, c08c2415/66be74c3/4b9ec7f1 · main lane/Layer 4 and AE when selector/own source restores · retry exact own scope, no archive/negative from generic pages. Main lane identity leads 102377G,092876G,109271E,111440H,111443E,113508K,026686F,052823G; no AE rebind.
+- BLOCKER · Deakin · AE country scope · Indian and Nepal explicit 0 each out of 238; 87 guide India and IB candidate rows only; Nepal selected score unavailable, course site maintenance; retained country-null not newly proved global · AE/S1-Build B6 · retry selected-country route when available. No Nepal inference.
+- Sheet verified: Deakin entry 2027 A685:L1399 (header +714 distinct country actions), Deakin 2027 A477:L549 (header +72 AE actions), E6:L6 AE summary, Field Configuration AU53 G26, all 0 mismatches. Preserve other lanes/history. Lesson: Lesson: join the signed course index CRICOS→exact internal code→the exact country/campus cell; never use a same-title different-code row, confuse ATAR NP with Nepal, or let a maintenance/discontinued redirect override a current guide. Numeric CRICOS text may be absent from codes[]; retain identity hold.
+- Next board row22 Tasmania; reopen Deakin on B6 LIVE / exact selected-country restoration / resolved identity.
+
+
 ## Switch-on log (COORD)
 | Time | Version | Modules | Qualification | Retired |
 |---|---|---|---|---|
