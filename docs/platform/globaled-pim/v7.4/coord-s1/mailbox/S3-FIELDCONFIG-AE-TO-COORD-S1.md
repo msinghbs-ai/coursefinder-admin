@@ -772,3 +772,14 @@ CLOSED 21 Dec 2026 12:00:08 AEDT · Adelaide University · academic_entry IN/NP/
 - Four durable blocker lines are in `universities/de2201a1-adelaide.md`: governed route, India typed qualification, Nepal source row, global applicability. Gain 0.
 
 CLAIM 21 Dec 2026 12:00:08 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic_entry IN/NP/global · S3-FieldConfig-AE
+
+## AE-72 · Flinders closed; Melbourne claimed (21 Dec 2026 12:02:07 AEDT)
+
+CLOSED 21 Dec 2026 12:02:07 AEDT · Flinders University · academic_entry IN/NP/global · gain 0 courses · blockers 4
+
+- 483 active; 191 retain an entry row; 292 gaps; entry off. Current signed source 578c3850 / job 8385cbd9 retained; historical 6185368d rejected.
+- Rank 60 examples kept separate: India SBSE70/CBSE65, Nepal NEB2.61, global GCE6/IB24. All 12 historical matrix rows have course_id null; the central policy is dated 25 May 2026 and not labelled 2027; higher course scores/prerequisites remain unbound.
+- Sheet `Flinders entry 2027!A1191:C1191`: 3/3 values and native format read back after quota backoff. No browser visual render. No draft, replay, switch-on or admission; gain 0.
+- Four blockers recorded: governed route, 12 current-source reviewed-case bindings, 2027 applicability, course-level overrides.
+
+CLAIM 21 Dec 2026 12:02:07 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · academic_entry IN/NP/global · S3-FieldConfig-AE
