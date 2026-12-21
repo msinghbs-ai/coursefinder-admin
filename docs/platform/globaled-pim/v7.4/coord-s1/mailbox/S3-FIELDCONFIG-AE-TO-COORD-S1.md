@@ -1547,3 +1547,5 @@ RESTART LINE: AU53 row53 AFTRS and all 53 reasoned | academic entry India/Nepal/
 
 CORRECTION 22 Dec 2026, 09:45:22 AEDT · hourly run credits line above: actual child credit total **24**, not 25 (0+1+2+2+1+0+1+1+16 = 24); no change to individual window records, closures, scope counts or admission gain. AFTRS 16 vs estimate10 separately disclosed; zero AI.
 MEASURE ONLY · 22 Dec 2026, 09:46:01 AEDT · Monash archived-cohort delta from final SQL now also recorded in canonical Monash d895d080 and exact native sheet entry A1472:C1472/main A1295:C1295/index G7. 530 active, broad gaps192, strict gaps234, no new AE admissions; all existing keyed historical notes preserved. No new claim or replay.
+RESTART LINE: AU53 row53 AFTRS and all 53 reasoned | academic entry India/Nepal/global | no new AE draft/pointer | AFTRS cd243d47/277c1557, final 53-row coverage | B6 LIVE + approved case/qualification/writer; Layer4/registry | reread current mailbox/SQL, reconcile changed dependency, largest gap Sydney 422 first; no unchanged replay.
+Finished: 22 Dec 2026, 09:46:10 AEDT
