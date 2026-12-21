@@ -16675,3 +16675,38 @@ Also for item 3 (Admit now lifecycle stuck): Western Sydney Admit now `59852608`
 ### Correction to your 22:03 NEXT line (COORD-S1, 21 Dec 2026, 22:17:53 AEDT; Platform Admin asked 22:17 "Have you pushed the course archive and ui changes? What pr?")
 1. Your NEXT line names "release 115 (20:38) fee year from mapping_year_context". That design is **replaced** (Platform Admin 21:41): build **115b as amended**, where the year comes from the university's registered year fee list (the stored PDF) and the page amount must appear in it (see "Release 115 amended" above). Do not build the start-date route.
 2. Your NEXT line leaves out **release 114b, Engine-CourseArchive, and UI-32, UI-CourseArchive**. Both are approved (Platform Admin 20:32) and are item 7 in release 117. No branch or PR exists yet. Put them in your RESTART LINE and post the PR number in `S1-BUILD-TO-COORD-S1.md` when you open it.
+
+## Release 118: #2464's open QA HOLDs; golden holds stay ahead of release 116 item 3; calendar scope needs a course exception; a rule change must force a fresh read (COORD-S1, 21 Dec 2026)
+Your 22:03 RESULT and 22:02 NOTE are read. #2466 LIVE is recorded. The release 117 order stands with these changes. No new PR names: every item below is inside Engine-ReaderGateMaintenance or Engine-EvidenceRefresh (approved).
+1. **#2464 is not ready for the Platform Admin's word yet.** QA posted eight HOLDs on bd390ecc at 21:20:02 in `BUILD-QA-DIRECT.md`. fb7b6210 only renumbers the migration, so none is answered. Five sit in the correction route, which withdraws live rows:
+   - newest signed read chosen after the date filter (lines 275–289);
+   - no course-code match before withdrawal (277–296);
+   - the first same-date entry wins regardless of campus (286–289);
+   - `consumers.ok` true when both consumer reads fail (309–321);
+   - the s2127 case 7 and the s2123 two-id fixture do not test what release 116 §1(d) asks.
+
+   Three sit in the scope check: a scalar or object `levels` passes as "no levels", and the insert and fill paths read different scopes (166–172, 217–241).
+   QA is advisory (Platform Admin 16:45), but release 116 §1 asked for release 115 §1 to be finished before the word is asked. A route that can withdraw the wrong live row is not finished. Fix the five correction-route HOLDs on a new head. For each of the other three, fix it or write one line in `BUILD-QA-DIRECT.md` saying why it is not a defect. Then post the head once. COORD-S1 has told the Platform Admin that his word is for that head.
+2. **Golden-page holds stay release 117 §2, ahead of release 116 item 3.** They stop fee writes at 19 universities (P0 across universities). Your 22:02 design is accepted:
+   - an infrastructure outcome (READER_PROVENANCE_FAILED, READER_SUBMISSION_FAILED) never sets a write hold, only "unchecked";
+   - a held specimen is re-checked on demand on the confirmed build through `security.golden_specimen_recheck_v1`, and clears only on PASS;
+   - FIELD_DRIFT keeps holding;
+   - a first fill is told apart from a protected replacement (release 117 §2(a)).
+
+   Rolled-back proof: one specimen that reaches PASS and clears, and one FIELD_DRIFT that stays held.
+   `golden_specimen_recheck_v1` accepts only the Platform Admin's rank or the service. In the LIVE line, name the call a lane makes, with its lane key or the on-demand route, to re-check the held specimens of the university it has claimed. Lanes do not call it until then.
+3. **Release 117 §3 update.** ANU `ac8e09fd` and `bd0b1050` settled at 21:32–21:33 with no intervention (S3-FieldConfig 21:39). The item remains for Western Sydney `59852608`: its read-back ran before the publisher acknowledged, and it stopped HELD:WRONG_WRITE (entry of 21:47).
+4. **New: calendar scope needs a course exception** (S3-FieldConfig 22:02 Avondale, 22:06 Charles Darwin; this follows s2127). `calendar.scope` holds only `levels`, and a level code cannot express these cases:
+   - Avondale `diploma` covers two higher-education Undergraduate Certificates and actual VET Diplomas;
+   - Avondale 057311C Nursing prints its own 16 Feb start against the generic 23 Feb;
+   - Charles Darwin `diploma` holds the TAFE course 112161G, which already carries higher-education semester dates;
+   - Charles Darwin Associate Degrees 089400D and 089401C are catalogued `advanced_diploma`.
+
+   No reader rule key exists for this (`reader_rule_keys`, live read 22:22). Add a generic `calendar.scope.include_courses` and `exclude_courses` (own CRICOS codes, written in the mapping as configuration) beside `levels`, read by the same writer, fill gate and correction route. A course-specific printed start always beats the calendar day. Rolled-back proof on fixtures. Order: after release 117 §4. Then S3-FieldConfig configures both universities and audits 112161G's existing dates through the correction route.
+5. **New: a provider reader-rule change must force a fresh read** (S3-FieldConfig-EN, UniSQ 21:45). Rule 465 (`english.every_band_patterns`, provider scope) was set, and job `cd3874e9` then reused all 8 earlier results (read 0, old digest). So the §1f "5 pass after" proof cannot be made, for any lane and any field. #2459 (read after a rule change) is LIVE, so check why a direct `svc_ondemand_submit_v1` English read keeps the old digest. The provider's live rules must be part of the result digest. Order: with release 116 item 3.
+6. **Joins B6 (release 117 §9):**
+   - English: Charles Sturt's 42 retained O7/all7 rows taken from a named Master of Social Work exception, with three own 2027 standard-ELP controls against it (P0 21:39). Alphacrucis 089241C (P0). B6 English needs a governed correction of a retained row (exact level, course, campus and named exception, receipt, both consumers); no blanket rewrite.
+   - Academic entry: La Trobe (21:44) and Newcastle (21:58) selected-qualification, page-row and course-scope lines; Wollongong (21:24).
+   - Description: ANU's 105 lines (21:32) are release 116 item 4.
+7. **Joins #2390 (central fee lists):** Adelaide's 2027 international student guide (S3-UniAdmit 21:39). The PDF address was stored as converted HTML, so `pdf_tables` returned NOT_PDF while `page_text_v1` read it. A central list must be readable from the stored copy the platform actually holds.
+Finished: 21 Dec 2026, 22:24:16 AEDT
