@@ -435,3 +435,110 @@ Next: **keep Curtin claim**. Find actual downloadable PDF behind official guide 
 - 117076H: Global candidate (untyped, not country-specific) — A three- or four-year Bachelor degree in a relevant field, OR successful completion of a Graduate Certificate or Graduate Diploma in International Relations or related field. ; India and Nepal not inferred; https://www.curtin.edu.au/study/offering/course-pg-master-of-international-security--mc-intsec/?region=int
 - 121206B: Global candidate (untyped, not country-specific) — New-to-discipline applicants must possess an Australian Qualifications Framework (AQF) Level 8 qualification, which includes an honours degree or any form of postgraduate qualification. ; India and Nepal not inferred; https://www.curtin.edu.au/study/offering/course-pg-master-of-applied-science-sustainability-and-climate-leadership--mc-sclead1/?region=int
 - 121214B: Global candidate (untyped, not country-specific) — Specifically, applicants require a bachelor or a post graduate degree. ; India and Nepal not inferred; https://www.curtin.edu.au/study/offering/course-pg-master-of-sustainability-and-climate-leadership--mc-sclead/?region=int
+
+## Academic entry — native identity and actual PDF follow-up · 21 Dec 2026, 18:10:44 AEDT
+99/99 exact native course_page_refind_v1(FALSE) previews now complete (no apply): 80 no_proven_page (official source search/capture still open), 10 already_proven (including adapter-code and shared pathway; not accepted as course AER proof), 1 current_page_proven, 2 conflict (006827G, 096501G; Layer 4), 6 would_rebind. Five of six point to 2015–21 archive, never bind for 2027 (051784G, 068621J, 098315D, 103293C, 103849E). 050344F preview target direct URL newer stored copies e871b3b2 and e10c1462 prove different course 4fe59757-6eea-49bc-82bb-a0242a1b6b27; only October old copy 4f708e0a proves requested identity. No rebind; require exact current registered-course source. Ten already_proven + one current_page_proven need current own signed international pages and scope, not a blind bind. 
+Actual official PDF URL discovered from public publication accessible Download PDF link (source lead only): https://publications.curtin.edu.au/37947/3262534/pdfs/8f30b250-d376-4978-8ace-ec851c691327.pdf. The viewer's original /page/52-53 corresponds to printed pp.50–51 English pathways, not signed country table. Two governed actual PDF captures, original href including content-disposition filename then direct PDF path, both returned FIRECRAWL_NOT_ACCEPTED_422; DIRECT_NOT_READABLE, 0 stored, 1 child credit each. Child 6637be13-bc8f-4af6-bccb-9d231b648f75 / 26d9cc26-8d81-4d15-82c7-a34c1208544c; parent e2b636e8-c7bb-4700-9845-49ee8d35d7d2 closed. Parent own telemetry 0 vs 2 child charged; shared plan 47154→47160 (not reconcilable as isolated delta, concurrent lanes/reservation accounting; don't assert net plan spend). Total Curtin 2 new shell pages, 2 refused PDF attempts, 4 child credits, 0 AI, all opened parents closed. No signed PDF/table, country attachment or score. 
+Sheet follow-up 200/200 refind/summary cells and 3/3 exact PDF follow-up cells verified (706/706 write verifications cumulatively incl prior 476+27). Academic entry still 143 missing; no consumer changes. No new draft, no AER admission, no binding from refind. 
+Next: official alternate first-party 2027 Perth international country qualification table or governed PDF capture support; for 80 no_proven_page search official course source leads by CRICOS and exact programme, then stage 3 capture where applicable, not just negative refind; 11 current/already proven inspect current signed view/course scope, 2 exact conflicts Layer 4, 6 rejected historical/other-registration holds. 27 previously own sources require handbook/HDR academic criterion. Reapply native route when B6 LIVE for 17 candidate cases, preserve distinct qualification systems and 095948F malformed HSC. No source marked prematurely. 
+| CRICOS | Exact course ID | Refind outcome | identity_basis | Proposed/existing URL |
+|---|---|---|---|---|
+| 003691K | b8f2c9bf-cc17-45fd-bddd-131aedc82904 | no_proven_page | not proved | none |
+| 003779B | fd168387-5445-40b1-8015-d8b1916a5445 | no_proven_page | not proved | none |
+| 003875B | 0416fb88-e175-4aaf-973f-3c5469a7be03 | no_proven_page | not proved | none |
+| 003887J | eb4e1a37-a3ab-4f18-a2c2-0bd3d2c0e254 | no_proven_page | not proved | none |
+| 003888G | 266e54ae-eff2-4a3a-9c3f-39f0c1202adf | no_proven_page | not proved | none |
+| 003890C | b06c9282-76b8-4390-8273-aec0fe9ba426 | no_proven_page | not proved | none |
+| 003903C | aef0c41c-c39c-4c84-b2b6-4ddaea3225ee | no_proven_page | not proved | none |
+| 003922M | d21acd63-4834-4273-8906-cf02c9782566 | no_proven_page | not proved | none |
+| 006093G | 3e6dcf57-8767-4397-8a81-c3a8dcf82ac2 | no_proven_page | not proved | none |
+| 006110A | eb04c768-31b7-48c5-a641-079952ed71e9 | already_proven | cricos_code | https://www.curtin.edu.au/study/offering/course-pg-master-of-health-administration--mc-hladmn/ |
+| 006112K | 00de58f6-2d8d-4791-9bc7-ca3a5063bb8e | current_page_proven | not proved | https://www.curtin.edu.au/study/offering/course-pg-graduate-diploma-in-business--gd-busi/ |
+| 006827G | 9e5fce8e-d46f-4881-ba08-a2252cad65f3 | conflict | not proved | none |
+| 0100482 | 1efffe79-f4e9-471c-87fd-4a9e2205655a | no_proven_page | not proved | none |
+| 0100585 | b3feb4bb-a9f9-46ad-baa9-5fd78e2bdd04 | no_proven_page | not proved | none |
+| 0101366 | 4a9d6e3d-3151-41e2-b312-1250b83df356 | no_proven_page | not proved | none |
+| 0101367 | 7a34912c-2561-4546-9211-2cf43c12bb67 | no_proven_page | not proved | none |
+| 0101368 | 446d8d9e-a92b-4eec-b2d0-8d6919930eee | no_proven_page | not proved | none |
+| 018029F | 6113490f-ddbc-45b1-9982-4b79818ce964 | no_proven_page | not proved | none |
+| 023967K | a826c632-3f21-444b-b8e6-60141887762b | no_proven_page | not proved | none |
+| 023976J | 71d21c60-043a-40cf-92ce-e6cf6e2c231c | already_proven | cricos_code | https://www.curtin.edu.au/study/offering/course-pg-graduate-certificate-in-development-planning--gc-devpln/ |
+| 027250D | ab2600b3-c3ba-44be-89d1-8aceba748893 | no_proven_page | not proved | none |
+| 029345C | 3b71b68d-5c95-47b0-81dd-716a47633c73 | no_proven_page | not proved | none |
+| 030948K | e4e3ccd8-0fdb-428d-8cbd-808be8531561 | no_proven_page | not proved | none |
+| 030949J | 7f663290-2db7-44ce-8f51-ad50918c392e | no_proven_page | not proved | none |
+| 032949D | d74c396a-1a81-451f-a923-7b6a439e2757 | no_proven_page | not proved | none |
+| 032988G | fc1b3bac-c90b-4b40-82f5-ea221a0955e0 | no_proven_page | not proved | none |
+| 038785D | e3b203b1-6a6b-4b24-9d4c-89ca5020656f | no_proven_page | not proved | none |
+| 041794K | 91f64fe8-7cd7-4f9f-a4e2-6f7a1fb6d363 | already_proven | adapter_code | https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-science-nursing-conversion-program-for-registered-nurses--b-nurscon/ |
+| 041930G | e1f2b043-f220-4381-8263-560496f174da | no_proven_page | not proved | none |
+| 043955D | 860942c2-4068-4378-9d94-f74c9ac3cd4a | no_proven_page | not proved | none |
+| 043993J | a04bdea5-3cb8-46dc-a879-a0c9ec27818f | no_proven_page | not proved | none |
+| 044636M | 390044e4-debb-4efb-971b-f0ce92fca86d | no_proven_page | not proved | none |
+| 046654D | 8a238ca3-92cd-414c-8208-5097dafbcc7b | no_proven_page | not proved | none |
+| 046656B | ca4c2fc2-2346-42dc-b4d9-08d3d19dc4bc | no_proven_page | not proved | none |
+| 049881B | 4ed3b2dd-8d84-4617-9179-e4c663531aea | no_proven_page | not proved | none |
+| 049883M | b8befccb-0782-4395-96cf-1a473ddcdc51 | no_proven_page | not proved | none |
+| 049886G | 4addd8ff-77f1-476d-9275-6d66eb5425c0 | no_proven_page | not proved | none |
+| 050344F | f84fc4c5-d5ee-4d7f-89aa-7428f053b9eb | would_rebind | not proved | https://www.curtin.edu.au/study/offering/course-pg-master-of-urban-and-regional-planning--mg-urplan2/ |
+| 050345E | 4d3cd6d0-7e8e-4623-be6b-327ce1efc3db | no_proven_page | not proved | none |
+| 051622C | 3083f186-d2b1-4902-a9fe-32ac53f543d4 | no_proven_page | not proved | none |
+| 051784G | 8a82e039-8a2b-4214-8a0d-a64b14debc4b | would_rebind | not proved | https://archive.handbook.curtin.edu.au/august2018/courses/31/319554.html |
+| 056083G | a0d726f9-bf7f-493c-9430-e96caa0208ca | no_proven_page | not proved | none |
+| 058470B | 79d278cf-57b9-45e3-b484-e1bfb8bcb10e | no_proven_page | not proved | none |
+| 061489J | a37783f4-ec0e-417c-9a3f-121211cce148 | no_proven_page | not proved | none |
+| 061498G | 954cc2ff-7dff-4c1b-ad7f-5b143b040920 | no_proven_page | not proved | none |
+| 061508M | bc6e3db7-f318-4c9d-8041-60674976fbc3 | no_proven_page | not proved | none |
+| 061542J | e90433f1-9e21-4519-922d-fe09027bccfb | no_proven_page | not proved | none |
+| 068621J | b3a762c5-259b-43d7-8a49-3d972fed5498 | would_rebind | not proved | https://archive-dev.handbook.curtin.edu.au/may2015/courses/31/319417.html |
+| 074660G | 9db178c3-dcb4-4813-895c-08bf07ba4333 | no_proven_page | not proved | none |
+| 074661F | a286f836-5461-41b3-a1e9-540baf7712fd | no_proven_page | not proved | none |
+| 074662E | 2b01b39b-5ac2-4df7-8135-f3a19859825a | no_proven_page | not proved | none |
+| 079264A | 4a980295-c058-476d-97fc-65840b24e823 | no_proven_page | not proved | none |
+| 084800F | 846f0c92-cac1-40ee-8f37-b785925061c0 | no_proven_page | not proved | none |
+| 088117D | d9dddb1f-4537-4525-8bc1-0052e7c052df | no_proven_page | not proved | none |
+| 094637G | d16d6f6d-5746-42d9-9b7e-a911e24f084d | no_proven_page | not proved | none |
+| 096303B | f2732ab1-217d-4eae-bc83-13241b237dc6 | no_proven_page | not proved | none |
+| 096304A | 0e571c54-5d77-44ba-93d4-f0e1803eaf69 | no_proven_page | not proved | none |
+| 096307J | bc32b12b-23ce-48bc-acb0-ed4fce8c854a | no_proven_page | not proved | none |
+| 096501G | dc097559-0f46-4823-ab23-95b81a4350cd | conflict | not proved | none |
+| 096502F | dea3c50b-24f8-47ec-be66-9fa11d3a673a | already_proven | cricos_code | https://www.curtin.edu.au/study/international-students/curtin-english/gateway-english |
+| 096503E | 4e5e40ff-93db-4c19-a81d-60f8637cf4b3 | already_proven | cricos_code | https://www.curtin.edu.au/study/international-students/curtin-english/gateway-english |
+| 096504D | 5be679fc-0b6b-495e-89d7-fd07f7621404 | already_proven | cricos_code | https://www.curtin.edu.au/study/international-students/curtin-english/gateway-english |
+| 097867B | 6ce52df1-7268-4b7c-a7c7-35a5b77e0588 | no_proven_page | not proved | none |
+| 098138E | d9f2521c-5361-447d-9f28-7ddbcccd0a81 | no_proven_page | not proved | none |
+| 098315D | a5e77ffa-5896-4e0b-afd3-5955395a07b0 | would_rebind | not proved | https://archive-dev.handbook.curtin.edu.au/october2019/courses/32/321733.html |
+| 099031G | 1e4f523a-62a6-4929-ab9d-0159e9bf2481 | already_proven | adapter_code | https://www.curtin.edu.au/study/offering/course-pg-master-of-occupational-health-and-safety--mc-ochlsf |
+| 099598B | bb95a2ff-7800-46dc-b425-2b08d3b15118 | already_proven | adapter_code | https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-science-psychology-bachelor-of-commerce-human-resource-management-and-industrial-relations--bb-psyhrm/ |
+| 102740D | 59b89ace-c130-45db-b86b-46dbf20aa832 | no_proven_page | not proved | none |
+| 103293C | d3406c15-01f2-4f11-95ed-4734f3c63e7c | would_rebind | not proved | https://archive-dev.handbook.curtin.edu.au/february2021/courses/32/322725.html |
+| 103848F | efdbdf14-2237-48f5-a7c2-7bbc2c14795c | no_proven_page | not proved | none |
+| 103849E | 3e59bd8f-cc87-4db2-8d30-ba9491f11052 | would_rebind | not proved | https://archive.handbook.curtin.edu.au/february2021/courses/32/320959.html |
+| 103853J | 8263190a-4a0e-4b11-b8d9-ece842873b4a | no_proven_page | not proved | none |
+| 103854H | 98cea640-3505-4da9-8eeb-319327b8a3cd | no_proven_page | not proved | none |
+| 107620E | 1c41eea4-ddd1-4067-91f0-21480c3a44e1 | no_proven_page | not proved | none |
+| 107622C | e95203e8-fa77-48d0-bc33-24d4fb4587ef | no_proven_page | not proved | none |
+| 107623B | fd0f3e48-6aee-42fd-8a92-7e575262a12d | no_proven_page | not proved | none |
+| 107624A | 74241b3d-a9d2-4707-af04-927ec7495c50 | no_proven_page | not proved | none |
+| 107666B | 7290b55c-8d6c-48dd-8633-492a3f73ca76 | no_proven_page | not proved | none |
+| 107668M | 3cc54154-a39c-46bf-8c8d-d89f90e08495 | no_proven_page | not proved | none |
+| 107670F | 4a2c7a4b-4fa8-4fd0-a44d-48e4ceb76f05 | no_proven_page | not proved | none |
+| 107678J | 73cbdec8-8cfc-47e7-942f-022e0bd902d2 | no_proven_page | not proved | none |
+| 107683A | f38561f7-0f7e-46f7-9e12-65e3ac32dc23 | no_proven_page | not proved | none |
+| 107684M | 0e7681ae-4b83-4286-88e7-ef0df6a5506e | no_proven_page | not proved | none |
+| 107685K | ecbd9e0b-c694-4aa4-bec7-3182730fd1ae | already_proven | adapter_code | https://www.curtin.edu.au/study/offering/course-pg-graduate-diploma-in-occupational-health-and-safety--gd-ochlsf/ |
+| 108520A | b196cd56-4661-4927-893d-332ab6166969 | already_proven | adapter_code | https://www.curtin.edu.au/study/offering/course-pg-master-of-advanced-practice--mc-advprc/ |
+| 108521M | fbafe6ec-ea6f-4a01-b105-30d23044ae78 | no_proven_page | not proved | none |
+| 108525G | fe876426-bdf9-416b-a834-8511b1daf37c | no_proven_page | not proved | none |
+| 110734B | 30998037-1aeb-4823-88dd-6e63499555f2 | no_proven_page | not proved | none |
+| 110825K | 3bb2e000-3eba-4610-a4c9-da3ccd022558 | no_proven_page | not proved | none |
+| 111195E | 9e1264c4-8582-448a-9601-415c28159bf6 | no_proven_page | not proved | none |
+| 111311F | e50c6e72-fc8b-4d93-b9e0-dfcafd929630 | no_proven_page | not proved | none |
+| 111434F | f2ba1a4f-34fc-4751-a408-cb0f60f9bc93 | no_proven_page | not proved | none |
+| 112417K | 9ce00c5d-b0da-4bc8-b9d3-50a3faf49194 | no_proven_page | not proved | none |
+| 113653A | ed18e9cb-59a4-45cd-a2df-e40895a290bb | no_proven_page | not proved | none |
+| 114123H | 42163e50-afb1-4e3e-b4c4-9e3e5bbc7694 | no_proven_page | not proved | none |
+| 114385H | ea31ac2e-c4ad-497a-9715-7b076c9504e8 | no_proven_page | not proved | none |
+| 114386G | a1b91ee1-3e7b-4b35-85f5-c6a30ee390cc | no_proven_page | not proved | none |
+| 116201E | 78b000e2-e4db-4765-a14e-f3f4f33a3823 | no_proven_page | not proved | none |
+| 120917A | ac1588ca-3b9a-4312-897a-2c9eb6e558dd | no_proven_page | not proved | none |
