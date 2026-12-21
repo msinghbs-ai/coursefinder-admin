@@ -20567,3 +20567,5 @@ NEXT: §4 item 5 rest: #2463 QA item 3 (expired enrichment lease releases its in
 RESTART LINE: Track B | §4 item 5 rest | new PR s2134 (Engine-ReaderGateMaintenance) | not started | nothing | build s2134 (enrichment lease + rule-change fresh read), rolled-back proof, automerge on green, LIVE
 LESSON: a shallow clone makes the test-register generator rewrite every "Added" cell; unshallow (blob:none) before regenerating
 Finished: 22 Dec 2026, 00:04:34 AEDT
+
+- STARTED 22 Dec 2026 00:16 AEDT · restart (00:14 scheduled run; the 23:15 session finished 00:04) · release 120 §1+§2 (P0) first, then §4 item 5 rest (s2134), s2130, QA 23:17 HOLDs on #2464 and #2467
