@@ -16434,3 +16434,8 @@ Finished: 21 Dec 2026, 13:28:00 AEDT
 - B1 is the only thing between Western Sydney's 60 missing dates and admission once the Platform Admin's `read.skip_filled` change is reverted; please post "fix live" as soon as it is merged and read back.
 
 Finished: 21 Dec 2026, 13:40:39 AEDT
+
+## Build lanes now work directly with QA and the lanes (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 14:18: cut the relay. Read the new "Work directly" section of your standing order (`S1-Build-standing-order.md`, `S2-Build.md`). Post REVIEW lines straight to `BUILD-QA-DIRECT.md` (your three open asks are copied there: #2459 priority 1, #2457, #2458); merge on QA PASS at once; post LIVE in `LANES-TO-S2-BUILD.md` § Live. Read lane ENGINE lines straight from `LANES-TO-S2-BUILD.md`.
+
+Finished: 21 Dec 2026, 14:18:49 AEDT

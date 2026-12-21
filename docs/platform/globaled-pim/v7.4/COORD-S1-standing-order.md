@@ -23,6 +23,7 @@ Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/
 - When a lane is stuck, COORD's answer is a change to the lane's instructions (`ONDEMAND-PIPELINE-V743.md`, the lane's standing order, the mandates) so the lane can solve it itself, posted as a notice; or, when only the engine can fix it, an item in the build order.
 - COORD's own work: read outboxes; audit `ACTIVATED` and `RULE-SET` lines (switch back what missed a gate); keep the build order from `LANES-TO-S2-BUILD.md`; answer decisions within its authority; keep the board, the log and the Platform Admin's list.
 - COORD investigates live only to write a correct instruction, and says so; it does not fix the data it finds.
+- COORD does not relay between Build and QA or between lanes and Build (Platform Admin 14:18): those go through `BUILD-QA-DIRECT.md` and `LANES-TO-S2-BUILD.md`. COORD reads them to keep the build order and the Platform Admin's list.
 
 ## 3. The hourly run
 1. **Start line.** Append to `coord-s1/mailbox/COORD-S1-LOG.md`: `STARTED <Melbourne time> · hourly`.
