@@ -967,3 +967,5 @@ NEXT: Deakin University · English · board row 21, seven English gaps; La Trobe
 RESTART LINE: Wollongong | English | no draft; fees v26/intakes v27 preserved | 771829c8 / d8ea0347 / ebb72b9c / 74f3e29b | exact conditional prior-study applicability / scoped outcome B6, 101 §1 PASS, earlier QUT typed bands and Griffith new delivery identity | claim Deakin row 21 only after fresh board/COORD/LIVE and register reads; work 7 exact gap keys; reopen earlier English closures in board order when B6 LIVE. Do not replay unchanged jobs.
 LESSON: Wollongong 095777J: newest exact international 2027 page prints prior BPPE progression, not IELTS; own code/intl true but no_ielts_label. Fresh central f74b1e18 refers to course-specific minima and prior English study case-by-case. Equivalence table needs established target score. Never use a default score or automatic exemption; no native absence write.
 Finished: 21 Dec 2026, 17:23:58 AEDT
+
+STARTED 21 Dec 2026, 17:51:15 AEDT · restart · reconcile live mandates, COORD decisions and board position; continue next eligible English-only university.
