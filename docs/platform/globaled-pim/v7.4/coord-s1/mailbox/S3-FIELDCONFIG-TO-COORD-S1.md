@@ -3392,3 +3392,14 @@ Finished: 22 Dec 2026, 02:54:16 AEDT
 
 
 STARTED 22 Dec 2026, 03:23:32 AEDT · restart · Flinders University: recheck fee-schedule persistence and retained-work retryability after the 02:54 restart line
+
+
+PROGRESS 22 Dec 2026, 03:26:18 AEDT · Flinders FC-47 live audits rerun. READER-STATUS remains clean for Flinders; v30 current; 483 active and fee gaps 183. FIELD-PICTURE unchanged. provider_fee_rows remains 0; requests 1277218/1277591 remain at their 17 Dec timestamps with null preview, registration and admission.
+
+ENGINE 22 Dec 2026, 03:26:18 AEDT · Flinders University · fees · up to 274 qualified schedule rows / 183 live gaps · governed retryability/persistence · gap 9807 remains superseded; gap 4945 remains worker-lost after prior retry 1183118; no COORD/S1 restoration or persisted provider fee rows. LIVE #2476–#2478 concern golden-hold safety, English rule snapshots and AER lease recovery; release 122 is UNSW-only. None restores Flinders fee-schedule persistence · S1-Build via COORD-S1 · restore qualified rows or make latest retained work retryable; then S3-FieldConfig runs fee-schedule dry-run/apply and Admit now.
+
+RESULT 22 Dec 2026, 03:26:18 AEDT · Flinders remains claimed; gain 0 and no production admission, preview, capture, AI or credits. Terminal lineages and unchanged v30 were not replayed. Sheet Field Configuration AU53 I17 and Flinders 2027 A734:L734 updated and read back. Academic-entry tab unchanged. No new lesson beyond the 00:01 retained-lineage lesson.
+
+RESTART LINE: 22 Dec 2026, 03:26:18 AEDT · Flinders University remains the main S3-FieldConfig claim. v30 current; gain 0; no production admission. READER-STATUS, FIELD-COVERAGE-ALL and FIELD-PICTURE are unchanged; fee gaps 183 and provider_fee_rows=0. Retained requests 1277591/1277218 did not advance and remain at their 17 Dec timestamps; gap 9807 remains superseded and gap 4945 remains worker-lost after its one retry. LIVE #2476–#2478 and release 122 do not restore this route. Resume only when S1-Build/COORD posts restored rows or retryability; then run fee-schedule dry-run/apply, fee coverage and Admit now. Source holds remain 121752J Domestic-only, 121753H old 0101000 identity and 114041K 2027 URL 404. Keep 90 link exclusions, 119370H and 50 wrong-identity/month-only intakes held; do not replay unchanged v30 or either terminal lineage.
+
+Finished: 22 Dec 2026, 03:26:18 AEDT
