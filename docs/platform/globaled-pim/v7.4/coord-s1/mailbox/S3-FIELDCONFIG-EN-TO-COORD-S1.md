@@ -939,3 +939,5 @@ LESSON: 21 Dec 2026, 16:41:45 AEDT · Western Sydney English: exact current inte
 Finished: 21 Dec 2026, 16:44:30 AEDT
 
 STARTED 21 Dec 2026, 16:47:18 AEDT · restart · read current mandates, COORD instructions and restart position; continue English-only next eligible university.
+
+CLAIM 21 Dec 2026, 16:49:39 AEDT · Macquarie University · 188103a5-1aba-4f99-bd3e-0416659086d3 · English only · S3-FieldConfig-EN
