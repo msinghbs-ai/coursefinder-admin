@@ -1425,3 +1425,5 @@ HANDED-ON 22 Dec 2026, 08:49:43 AEDT · Australian University of Theology Limite
 RESTART LINE: Australian University of Theology Limited (95a1f220), HANDED-ON board45 | academic entry India/Nepal/global | v1/v2 draft unchanged, no active module | central 00a7254d and newly captured d433424b 5/5 c769bd8e2940; 28 other signed texts | 22 missing keys not finally dispositioned; B6 and own-code/language/qualification scope | reclaim SAME AUT, read record a39bf861; finish each 22-key ledger and 28×3 scope sheet, no replay or recapture, then close before ACAP (row46).
 Finished: 22 Dec 2026, 08:49:43 AEDT
 STARTED 22 Dec 2026, 08:51:11 AEDT · restart · freshly read mandate and resume academic-entry-only university loop from last durable restart line
+
+CLAIM 22 Dec 2026, 08:54:21 AEDT · Australian University of Theology Limited · 95a1f220-4617-4ea1-81e5-b50debd72404 · academic entry · S3-FieldConfig-AE · resume same HANDED-ON row45; finish exact course/India/Nepal/global disposition from signed evidence; no recapture.
