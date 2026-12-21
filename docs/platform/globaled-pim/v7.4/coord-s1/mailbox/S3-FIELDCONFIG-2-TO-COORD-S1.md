@@ -114,3 +114,7 @@ CLAIM 21 Dec 2026, 12:29:39 AEDT · Western Sydney University · 1719c3ba-1ddf-4
 HAND-OVER · Western Sydney University · v33 · job a915672e-052b-48fb-a441-9410e023bc8e
 
 HANDED-ON 21 Dec 2026, 12:35:49 AEDT · Western Sydney University · next: resume #4197 saved v33 with independent activation check, verify binding selection and 60 missing dates by receipt. Link run held on 14 page-role conflicts. 117 → 117 checks, 55 courses, gain 0. Firecrawl 1. [Record](../../universities/1719c3ba-western-sydney.md).
+
+STARTED 21 Dec 2026, 12:34:04 AEDT · restart · Western Sydney University · continuing 12:29:39 claim. Reuse saved v33 job a915672e-052b-48fb-a441-9410e023bc8e.
+
+CLAIM 21 Dec 2026, 12:37:03 AEDT · Western Sydney University · 1719c3ba-1ddf-483e-935e-c750124ba99c · links, fees, intakes, deadline, description, delivery mode, campus · S3-FIELDCONFIG-2 · resumed after overlapping hand-on.
