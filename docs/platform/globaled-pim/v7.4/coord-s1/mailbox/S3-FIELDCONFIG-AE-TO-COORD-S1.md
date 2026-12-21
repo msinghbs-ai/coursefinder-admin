@@ -1118,3 +1118,6 @@ CLOSED 21 Dec 2026, 21:24:47 AEDT · University of Wollongong · academic entry 
 - BLOCKER · Wollongong · academic entry · 7 addresses · source · 28364618 / 3c5e3641 / 411ec46b / 649bf077 / 6d4bd4be / c122b68b / 0e783ca3 (DIRECT_HTTP_404 + FIRECRAWL_NOT_ACCEPTED_404) · FieldConfig · exact current refind. Page gone is not proof of course gone.
 - 14 child captures, 7 stored/7 failures, 14 actual child credits/0 AI, 4 windows closed (856139a1, c6c5f659, fab5bbb4, 1a40fb8e). Sheets 9,216/9,216 exact cells A621:L1388; summaries J6,G6,G51 and lesson verified. All 256 course keys × India/Nepal/Global in register. §4f no direct writer/consumer check because no writes. 14 recovered exact PhD link leads in university record, no rebind.
 NEXT: La Trobe, board row 19 (verify board/inbox and claim first); do not replay unchanged UOW reads.
+
+
+CLAIM 21 Dec 2026, 21:25:10 AEDT · La Trobe University · 4f86e09a-557c-4544-a0a3-3eb5dc8468a9 · academic entry (India, Nepal, Global separately) · S3-FieldConfig-AE
