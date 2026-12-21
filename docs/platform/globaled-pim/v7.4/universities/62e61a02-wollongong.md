@@ -36,6 +36,300 @@ FIELD-PICTURE.sql does not define English classes. Exact 256 course IDs and all 
 
 ## AE section
 
+### AE-84 · 21 Dec 2026, 21:24:10 AEDT · academic entry · CLOSED WITH RECORDED BLOCKERS (AE only)
+
+Claim c71bbf40 (21 Dec 2026); board row 18. Both mandatory status/coverage SQL run at restart. University active 256, exact active native AER course rows 60/256 (116 rows, all country_id NULL), 196/256 zero rows, unchanged at completion. Country-null active rows: international 43 rows/43 courses; all 59 rows/19 courses; domestic 14 rows/12 courses (overlap); combined international/all 57 unique; 3 domestic-only (081898D, 089656B, 094538K), so 199 international course gaps. Explicit country India 0, Nepal 0; unqualified global not inferred from null. Separately gap_closure_summary_v1 native outcome shows 178 admitted / 78 evidence_pending (48 queue_read) at both claim/close; that projection is not exact active country/requirement rows, no gain implied. 47 inactive rows retained (14 courses). Active module pointers fee v26 and intake v27 unchanged; no AE or English pointer; older versions/other lane shared keys preserved.
+
+**Current signed source work:** 196 exact missing-course keys all coverage-bound (145 code, 50 exact-title, 1 null basis; 105 address equal). 189 have newest exact 2027 international URL copies across 150 distinct evidence IDs, 181 keys had signed page_text results; eight unread new signed 8/8 job 63280894-d994-45bb-81e5-d3239973be61. After signed read: 134 exact own-code + international fee/table audience label (88 central academic-entry heading, 46 course entry section), 38 generic/no own code, 16 other code, 1 own code no international audience, 7 current exact URL not captured initially. Live browser 095777J: international selected, year 2027, own CRICOS; Honours BPPE 75% major + two distinction 300-level subjects and thesis outline; not generic school-leaver or a language requirement. Current exact signed 1d092181 / 771829c8; policy/old source first read 6fd719c4 (1/1), reused 2 b67c216c. Page text and cohort identity checked independently; no binding change.
+
+**Current central sources:** fresh signed ba769c65-e77b-4e6f-aa56-9415c22b1b70 (representatives international entry requirements) and e40bf531-a861-4fff-b145-2180f3df0204 (entry requirements; course-specific applicability) job aa7e8e79-bae5-40a2-a606-9c1c876ce2c2 2/2. India Group 1/2/3: listed state boards HSC 65/75/85%, other states 70/80/85%; CBSE 10.5/14/16 (positional grade points English or Hindi + best four other subjects, no percent conversion), CISCE 77/84/88% (English + best three). Nepal School Leaving 3.0/3.4/– on GPA /4; Proficiency Certificate 73/80/85%; preserve dash as unavailable group value, not zero. Global A Levels 8/11/13 aggregate of 3 out of 18, IB diploma 25/28/32 aggregate, European Bac 60/71/79%; no assumed country. All group-only, not course rows: course applicability, prerequisites, alternatives, separate discipline group and score basis required. Exclude scholarships. Prior offline entry overlay 0a20a828 31 rows/68 unknown_country cannot express group/scale. No current B6 release / entry_tables_v1 established; previous shared submit refusal unchanged (COORD AE-23/B6 release 116). No replay of refused unchanged route. No draft or qualified activation.
+
+**Selected variants / exception sources:** 35 existing alternate pins reviewed signed; 22 exact 2027 PhD major variants, 3 unread read 3/3 06a82b48-0031-4e7e-8d05-a2d156b82be8; 12 recovered own international variants (some same CRICOS across distinct majors e.g. 092063A; not universal). Official source refind for 072845C and 072793K current integrated PhD selected major captures accba42a and 6afe9ef0 signed f07ebe6b and 2fb74c50; each 4-year degree or coursework master's, average 65+ or GPA 3/4 plus proposal, not progression. Current 2027 handbook 0e2e8b41-671e-40c8-9635-dcd2a58f66c0 lists seven additional open codes by discipline; 079632D appears in more than one section, keep scope; progression 65% not initial admission; no no-longer-advertised inference. OH&S 0100650 base fresh ebc82469 no own code and domestic copy; search result a lead only. Doctor of Medicine 089196C own referral to international pathway captured 5fb70eab-4872-4226-aa23-ff4b82ccaf55 signed f07ebe6b: 2027 pathway, weighted GPA ≥5.5/7, GAMSAT ≥50 overall/each, alternative MCAT ≥495 overall and ≥123 each; qualifying degree, Casper/interview conditions, mixed 2026 Casper wording warrants hold; not nationwide country default. Domestic-only 3 legacy exact own course pages (2 current signed reused, 094538K c4f1c340 signed 8a733a26-9079-4538-8c45-771cac5d621e 1/1). No link rebind; source leads for FieldConfig.
+
+**Capture ledger:** 14 targeted attempt children, 7 stored, 7 DIRECT_HTTP_404 / FIRECRAWL_NOT_ACCEPTED_404, each child charged 1 credit (14 actual; parent window reported 0 due attribution mismatch; shared plan varied with other lanes), 0 AI. All four windows CLOSED: 856139a1, c6c5f659, fab5bbb4, 1a40fb8e. 7 failed URLs/request IDs in keyed table below. Fresh central 2/2 signed; MD plus handbook and selected-variant 3/3 signed f07ebe6b; 2/2 signed 2fb74c50. No whole-site crawl, no alternate domain, no write. Source search checked 16 other-code and 26 generic no-code old registrations: some historical 2026 or domestic copies, integrated PhD current handbook/variants proved seven additional central code references and two exact refinds. Do not assume obsolete merely from 404 or different current code. To archive: none certified for sync; exact identity/refind gaps recorded for 48 courses (7 central handbook, 17 identity, 16 conflict, 7 source, 1 audience; B6 exact and retained separate).
+
+**Key disposition:** 199 international course gaps = 151 own signed international current source leads (134 direct +14 selected variant +3 domestic-only existing) with typed B6 required, 7 current multi-code handbook needing discipline/identity, 17 missing exact identity, 16 conflicting CRICOS, 7 current addresses 404, 1 audience unresolved. 57 existing international/all country-null retained and country specificity reviewed, not falsely counted as fully proved. All 256 keys listed (one category per course). India, Nepal and Global each individually recorded in sheet; no scores copied into country scopes without proof.
+
+- B6 **134**: 000611F, 000612E, 001569F, 002936B, 003002G, 003126F, 006983G, 007054G, 0100307, 0100309, 0100315, 0100316, 0100648, 0100649, 0100651, 0100652, 0101655, 0101659, 012087M, 012088K, 012090E, 016108A, 016112E, 017740B, 020199C, 020206J, 027467J, 031274F, 036040F, 039553A, 048495J, 051350M, 061445K, 064122E, 067176M, 068533J, 068534G, 068537E, 068542G, 068718M, 075097K, 075271A, 080831J, 080833G, 080834F, 080835E, 081143C, 081145A, 081325G, 083033D, 083034C, 083339G, 083340D, 083341C, 083342B, 083343A, 083344M, 083346J, 083348G, 083349F, 083831G, 083839K, 083840F, 083844B, 084845D, 084846C, 084857M, 084858K, 084862C, 085261J, 085496A, 086228B, 086246M, 087688K, 088723D, 089196C, 092683F, 094207G, 094209E, 094210A, 094212K, 094213J, 094215G, 094218D, 094220K, 094221J, 094540E, 094750F, 094751E, 094791G, 094793F, 094799M, 095231K, 095777J, 096746G, 097263G, 097264G, 097266E, 097853G, 097854G, 099429G, 099634C, 099676D, 099679A, 099680G, 102881B, 102887G, 102893J, 102896F, 102897E, 103036J, 103037H, 103038G, 104748B, 104749A, 105701J, 108454F, 109392G, 109393F, 111163B, 113433B, 113585H, 115436E, 115526C, 115527B, 116691D, 116820M, 117997M, 118191H, 118192G, 118530E, 118533B, 118536K, 118537J
+- identity **17**: 001243F, 001244E, 001245D, 001246C, 003065C, 0100650, 012104D, 028400J, 048496G, 059329K, 066281G, 072792M, 072794J, 072855A, 083835C, 084854C, 111162C
+- retained **57**: 001709K, 003283D, 007732G, 0100310, 012095M, 013031G, 017737G, 048696M, 064117B, 073059K, 078345G, 078366C, 081894G, 083833E, 083838M, 087680G, 087681F, 087684C, 091515G, 094205J, 094802K, 095778G, 095779G, 098260C, 099973F, 099974E, 102894H, 108467A, 115301J, 115302H, 115303G, 117155J, 117389B, 118189B, 118535M, 120006G, 120007F, 120008E, 120009D, 120014G, 120015F, 120016E, 120532G, 120533F, 120534E, 120535D, 120537B, 120538A, 120539M, 120543D, 120546A, 120554A, 120555M, 120556K, 120557J, 120569E, 120570A
+- conflict **16**: 028395A, 069059M, 075096M, 094206G, 094208F, 094217E, 094794E, 094797B, 099636A, 099637M, 099678B, 102889E, 102891M, 102892K, 117696B, 117699K
+- B6-refind **14**: 072793K, 072845C, 087633C, 087634B, 087635A, 087636M, 087637K, 087638J, 087639G, 087640D, 087641C, 087642B, 087643A, 092063A
+- handbook **7**: 072905G, 074738A, 079632D, 092064M, 094535B, 094536A, 094537M
+- source **7**: 078316B, 091520M, 091522J, 091524G, 116960K, 117695C, 117697A
+- B6-domestic-only **3**: 081898D, 089656B, 094538K
+- audience **1**: 085500K
+
+| CRICOS | Course UUID (exact key) | Category | Signed evidence / capture | Job (where applicable) | Owner / next |
+|---|---|---|---|---|---|
+| 000611F | 8ca29f5f-a542-442e-b54f-798a55f70932 | B6 | c4cea714-1229-498b-a66a-803a6f114dfd | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 000612E | 681213cc-b2ac-42d4-9d24-9109aedf4243 | B6 | 078e560f-f404-4a43-8407-5b03a5c7d6ca | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 001243F | a67024ee-b232-4f27-8f88-4fba1584ddce | identity | 06575fb2-eb2f-44e8-9225-bd8dd1590805; older pin 754bb7a8-da29-49b5-a9b7-2ebc6e990f24 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | FieldConfig exact source refind |
+| 001244E | 6984a080-3c8c-4b3c-b524-dd34a92aa6d6 | identity | 06575fb2-eb2f-44e8-9225-bd8dd1590805; older pin b82dd7b0-9738-47e7-8946-9b5a234bef75 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | FieldConfig exact source refind |
+| 001245D | 2473f022-6c2b-4c40-9923-8e4fcaf6cdcb | identity | 06575fb2-eb2f-44e8-9225-bd8dd1590805; older pin 754bb7a8-da29-49b5-a9b7-2ebc6e990f24 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | FieldConfig exact source refind |
+| 001246C | b8694591-97a8-4273-9370-6ab184338c5c | identity | 06575fb2-eb2f-44e8-9225-bd8dd1590805; older pin 754bb7a8-da29-49b5-a9b7-2ebc6e990f24 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | FieldConfig exact source refind |
+| 001569F | 6fdca940-d590-4166-a95b-2c126e7f7400 | B6 | 3c6b7ee9-f29a-41dc-ab42-e20656a6c29b | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 001709K | b471b037-6010-496b-971f-539067e4781a | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 002936B | 4a568bbd-7dc4-4937-b23a-ddecf219dcea | B6 | 40383418-b1e1-413d-a097-d7a39b12747b | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 003002G | ac53ab23-15fa-4676-a4dc-eb4a7fe8f4e7 | B6 | dd208e40-3faa-4205-b8a6-215e9b48d017 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 003065C | f6548d6e-9e11-4a79-999e-a95063aef802 | identity | 06575fb2-eb2f-44e8-9225-bd8dd1590805; older pin 754bb7a8-da29-49b5-a9b7-2ebc6e990f24 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | FieldConfig exact source refind |
+| 003126F | a182b8cf-194a-40cc-a338-c25c987fdf66 | B6 | 5bb1b134-9fa7-479e-99db-258716901700 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 003283D | aff23954-080c-422e-b3e2-b58e550c7ffe | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 006983G | 71c9b7a1-f982-4b67-b125-c0ad09d77106 | B6 | 4fabece1-3028-477b-bf7f-ef6d17635ed9 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 007054G | 865d60cb-d75a-4be1-bb85-2ca31c1d0d59 | B6 | fcac3e4d-5bd0-4358-82a0-068bfd722bc5 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 007732G | 3aeb377e-50c6-437a-accd-101d1b0ee889 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 0100307 | 1d9a004e-5013-4681-a6b0-2d74a365abc3 | B6 | fee2b1cb-3358-41b8-b42d-b77012fe3c49 | 63280894-d994-45bb-81e5-d3239973be61 | COORD → S1-Build B6 |
+| 0100309 | 3cf4cc55-a473-4dda-9d7d-324103a384a0 | B6 | c65c201f-e864-4bb6-835e-91ce2e6932d6 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 0100310 | 0db60f16-df7f-42cf-9bba-2bf858a8ce19 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 0100315 | 7fcabdd1-17ac-4ccd-8780-29f516a69f4e | B6 | 0100e86b-eea9-4ce2-bc7e-575a1477c1d6 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 0100316 | a2b32236-8a29-4136-9f91-8f44ed3c3264 | B6 | 19aebcd7-bbc5-4fd1-9234-0ef8cdb14f8a | 63280894-d994-45bb-81e5-d3239973be61 | COORD → S1-Build B6 |
+| 0100648 | 1794f9ae-5d48-4cf6-85aa-70fbe0918fac | B6 | 08937e9e-e313-46d3-bd40-c162682a6912 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 0100649 | 23dcf22f-d34a-44be-a3fb-24c590607d5f | B6 | 3db79d2d-15f0-4997-9afb-9eedbde5281b | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 0100650 | d3bf5a24-0f93-4d2c-ac85-c0db1822da34 | identity | 1a66a825-4425-4d58-bafc-d578b86f608a; older pin 6e1dd391-0df7-4772-904d-eee5c9f36ceb | 4f41bc1a-44e6-4354-b68a-e32792740b3f | FieldConfig exact source refind |
+| 0100651 | a2e81bae-7306-4866-a7a9-0b6dd11d73db | B6 | 3d0dfa7f-d793-4729-b808-8ba165956f01 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 0100652 | 96989894-d4a3-4cf2-a752-3a8327844dcd | B6 | 128419eb-c84d-4267-9c0b-3cb00376486c | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 0101655 | d5eb7229-a678-47c5-b2d9-8c7f7dfe4857 | B6 | f3f220ca-3e00-4c10-9a9e-045572732d4b | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 0101659 | 00204c60-1ee0-49d1-8a79-c686c454fba1 | B6 | 6722b8ed-a055-475c-ad74-f190edfd147c | da575408-750d-4ec7-bbcf-b286de0c589a | COORD → S1-Build B6 |
+| 012087M | b741c0ca-4fd0-4280-95b1-483e9a1fd707 | B6 | be1ebb5f-b294-443e-8913-e9f4b65db857 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 012088K | f18ae065-b530-481d-85e8-e87e75b68956 | B6 | 14b9f725-f829-4359-8075-96f6d4b74a66 | db4522b5-8727-494e-aa81-07a2f528dcdd | COORD → S1-Build B6 |
+| 012090E | 2c3a3b11-4e2e-4006-a1fe-b66f8253f219 | B6 | d112810c-44a5-43fa-a8ed-dea78a129f70 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 012095M | ff88e50d-5a1b-41e1-a178-33fd76c66a3d | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 012104D | 13d31937-25a8-4114-8d93-9574d9671a2d | identity | 06575fb2-eb2f-44e8-9225-bd8dd1590805; older pin 754bb7a8-da29-49b5-a9b7-2ebc6e990f24 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | FieldConfig exact source refind |
+| 013031G | 6f56c5a7-69fb-4684-8c5c-2eb56e63fa90 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 016108A | 2122dd9f-3574-4f23-9618-3d1325eda5e9 | B6 | f8174c32-3d1b-4ac6-b58f-6e4f2a4abd64 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 016112E | 60e0fb50-425f-4b63-b866-4b4e3fa2254f | B6 | 518cd519-3416-43f1-8406-c82cb83b55d4 | 63280894-d994-45bb-81e5-d3239973be61 | COORD → S1-Build B6 |
+| 017737G | 78b8ae13-cb4c-4d7d-b9c2-31e750cc2480 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 017740B | 56397e8b-24bd-4b58-a322-bdc10acaf441 | B6 | ce0e6143-37d1-4987-8e73-9a1d8b99d190 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 020199C | d4574187-be37-4a10-b456-57908c7af28d | B6 | e2138718-58de-418c-8c65-d6479a68b1a6 | c06f9d9e-5354-45e1-9835-9dda5479ef58 | COORD → S1-Build B6 |
+| 020206J | cac965a7-eb18-4c26-a8e8-b9b9928f84ce | B6 | 745d6ca2-6f14-4cbd-8d48-76d558c4d81d | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 027467J | 0dbcc977-01b3-4af7-9140-e414e8b02ad8 | B6 | 502c1064-4e38-486d-a827-806ae549cd45 | da575408-750d-4ec7-bbcf-b286de0c589a | COORD → S1-Build B6 |
+| 028395A | 3fd98456-2c88-44bd-a5a0-ca1cb928351d | conflict | 70172540-7903-46eb-8036-d69ea321a83d; older pin 78808412-9db3-4fc3-aa05-11fba2cf5603 | 2379f657-3477-4e44-bcd6-10752f4f7f24 | FieldConfig exact refind / registry sync if no longer advertised |
+| 028400J | 6ba0441c-505d-4f70-8d34-16001516213e | identity | 06575fb2-eb2f-44e8-9225-bd8dd1590805; older pin 754bb7a8-da29-49b5-a9b7-2ebc6e990f24 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | FieldConfig exact source refind |
+| 031274F | 556e5b4d-8c05-4232-a6d0-4bc86a30d3c5 | B6 | c0bf9300-e5d3-4f59-9f99-7edb67a72f72 | 63280894-d994-45bb-81e5-d3239973be61 | COORD → S1-Build B6 |
+| 036040F | b871abe9-f044-4f2b-bd14-e57b95912924 | B6 | fde14c8c-fab5-4fe5-820e-1dc225e6a261 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 039553A | d08ff0fb-dc58-474a-af8e-a6e38cd57b61 | B6 | 87276248-4b95-47d4-9963-15710fe1e420 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 048495J | cc6e6066-c8db-4988-8f94-a7d1ccc4e606 | B6 | 34de9dd0-7342-437f-9695-277a6b6c07ab | 63280894-d994-45bb-81e5-d3239973be61 | COORD → S1-Build B6 |
+| 048496G | cefd03bf-fe2d-4f04-88f8-fc8b05cd4e80 | identity | 06575fb2-eb2f-44e8-9225-bd8dd1590805; older pin 754bb7a8-da29-49b5-a9b7-2ebc6e990f24 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | FieldConfig exact source refind |
+| 048696M | 18291d2f-c4ae-40f4-8867-67d6999ae3f0 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 051350M | b2e1e6e9-7639-4b3c-8b0d-a4ce6f6c333a | B6 | 1cb2606e-1709-4f15-824d-e49e0e789abe | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 059329K | ae386d98-0285-4672-93c4-8b934604104d | identity | 06575fb2-eb2f-44e8-9225-bd8dd1590805; older pin 754bb7a8-da29-49b5-a9b7-2ebc6e990f24 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | FieldConfig exact source refind |
+| 061445K | b294cf63-f583-4820-bb36-8914c015cee0 | B6 | 54dd55c7-19a1-42bf-90e9-9aa4c7c1f8a4 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 064117B | a60881de-74eb-4ab4-be90-eb7411c14b9d | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 064122E | 96824dba-24bc-461a-b38e-c4364440d8fb | B6 | 1afb6874-9e86-44a2-a781-3105bf5cf507 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 066281G | 879d4487-5013-4715-93a3-179af49179a3 | identity | 06575fb2-eb2f-44e8-9225-bd8dd1590805; older pin 754bb7a8-da29-49b5-a9b7-2ebc6e990f24 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | FieldConfig exact source refind |
+| 067176M | 57a617ef-7c50-4c22-bb12-d435e61eb804 | B6 | c8b7f7a9-4599-4c1e-a5cb-ebd4c84f1323 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 068533J | 67aa88bc-cc85-4381-9830-5e1d44b362fa | B6 | 721b7ab6-1972-4e2d-9f26-a6b6108ae032 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 068534G | 5a7decc2-0dbd-4c1b-b97a-635b5dbcb89f | B6 | 048c68d2-7f5f-41e2-a9ae-17009286f5db | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 068537E | 47dfc2a9-53c9-4f43-bdcb-8f776a79b1f2 | B6 | 9a82ee98-9b52-4e3f-bf48-9a8bb8233606 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 068542G | 36612d82-0fca-4c96-825b-d9f0ed445058 | B6 | 70171bda-c488-447d-8861-f777d9728596 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 068718M | c25610c8-1e34-4368-b7d5-03e10290dfc3 | B6 | 8efcf6a2-cdc5-47a7-93d9-c0c4db15b6e0 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 069059M | c379168d-2937-44a1-b264-3127cdb57cc1 | conflict | 4a9e5015-2069-4522-82e4-0f3cf4952b54; older pin 7a75aa40-dac2-474c-a07b-0330f93eb7a1 | 9cf2506b-73aa-489b-874b-67a3b336a29b | FieldConfig exact refind / registry sync if no longer advertised |
+| 072792M | 4e8ed8d0-cef6-4da6-a17b-2abcf9cc8864 | identity | 06575fb2-eb2f-44e8-9225-bd8dd1590805; older pin 754bb7a8-da29-49b5-a9b7-2ebc6e990f24 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | FieldConfig exact source refind |
+| 072793K | 22cb95ac-37fb-4b8d-a862-45cb42bf6e95 | B6-refind | 6afe9ef0-ea71-4298-9041-d44016e0582a | 2fb74c50-149c-4788-881c-f21cc563ec49 | COORD → S1-Build B6 / FieldConfig links |
+| 072794J | 471d62db-b1bb-4aea-955e-c28516dabcb3 | identity | 06575fb2-eb2f-44e8-9225-bd8dd1590805; older pin 754bb7a8-da29-49b5-a9b7-2ebc6e990f24 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | FieldConfig exact source refind |
+| 072845C | 3100c159-86ad-4a3f-b8a4-fe5285f35333 | B6-refind | accba42a-9252-4ac0-a848-67c6e1214059 | f07ebe6b-33e2-4b12-8a1d-7b95f62378d2 | COORD → S1-Build B6 / FieldConfig links |
+| 072855A | e1b6e4d5-1ee5-4599-a5dd-e2d2243c775e | identity | 06575fb2-eb2f-44e8-9225-bd8dd1590805; older pin b82dd7b0-9738-47e7-8946-9b5a234bef75 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | FieldConfig exact source refind |
+| 072905G | e473d535-aed8-4032-8d95-c63ea834bd69 | handbook | 0e2e8b41-671e-40c8-9635-dcd2a58f66c0 | f07ebe6b-33e2-4b12-8a1d-7b95f62378d2 | FieldConfig link refind / COORD B6 |
+| 073059K | 6d662f53-efda-4003-af3f-3c3b434a3931 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 074738A | b7b69aa7-f881-41ce-9932-0fa071b59cd2 | handbook | 0e2e8b41-671e-40c8-9635-dcd2a58f66c0 | f07ebe6b-33e2-4b12-8a1d-7b95f62378d2 | FieldConfig link refind / COORD B6 |
+| 075096M | 9195cab8-4a73-4159-8503-78fbc4ef043b | conflict | 931e3b85-ae26-4b71-88f2-dd93c24b7c47; older pin ef853daa-f75d-4297-8edd-3509171089e2 | 408159d1-53bb-4968-a0cd-68c9971bfccb | FieldConfig exact refind / registry sync if no longer advertised |
+| 075097K | 2c237c88-4cfb-483c-bbaa-c4b686737210 | B6 | 517146ab-1f35-4a23-997b-10594c0bee77 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 075271A | 1425a236-a97e-4c09-ae06-607a907e6022 | B6 | 92845558-2ba4-4de7-833d-025a2449070e | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 078316B | 6bd02d3d-c659-481f-995f-5e8fcd6eebe2 | source | 28364618-c53c-42e3-a9f6-135cb8844889 | — | FieldConfig exact source refind |
+| 078345G | e88e6dd8-1b79-4229-baf0-0b5002d0ea6e | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 078366C | 9c81e3db-0bb1-45c5-82c2-4031dd62b152 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 079632D | bc7042ce-b677-4e84-8631-c6bbbb1d4ecc | handbook | 0e2e8b41-671e-40c8-9635-dcd2a58f66c0 | f07ebe6b-33e2-4b12-8a1d-7b95f62378d2 | FieldConfig link refind / COORD B6 |
+| 080831J | 41e7d699-7fed-40d9-9258-1a1832981f58 | B6 | dbed6de8-5dfb-4114-a6c7-88840f0287d5 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 080833G | 93ce43fe-6697-431e-9aff-03bce1aee64f | B6 | 4568ab2b-11bb-4268-ac08-53e423168c33 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 080834F | db836517-5fdb-4d7e-b8cc-ef0af6fff3b5 | B6 | 3b4dbf41-f5c9-4baa-b1e5-261a8419c3d8 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 080835E | 05d21cd6-7041-414c-8145-7df2c30d000f | B6 | 7f6c6909-15af-46a2-9104-713801fcaa36 | da575408-750d-4ec7-bbcf-b286de0c589a | COORD → S1-Build B6 |
+| 081143C | 6b418e84-ae68-4702-8e5a-537fe28fb1fe | B6 | f6446071-5661-4df9-9f5a-f36229e2aaae | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 081145A | f9efae97-8d22-4b51-a5e5-0f10f4955c9e | B6 | ad1ace66-c458-48cd-9c17-8b172ba2f122 | db4522b5-8727-494e-aa81-07a2f528dcdd | COORD → S1-Build B6 |
+| 081325G | 428664f8-991f-4b69-8c9a-9aca5a7637d6 | B6 | 9c6b6032-ac11-48e0-8c6a-ee421c7445d8 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 081894G | d78d261c-a49a-439d-9eec-f732f2ce77cf | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 081898D | 2f90a63f-a9a9-4f3c-a456-80fc2e4974b5 | B6-domestic-only | 9342ecab-8a57-4ded-aaf4-58e00f1cab43 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 083033D | 71e4a2d3-a6b3-427f-afd0-e3484c8f5c4e | B6 | ea909b2e-af11-4cd2-a3fb-cda66c222b11 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 083034C | a0fb48d6-57f8-4107-9195-334c8af9b46f | B6 | 72562481-3b2b-4c3c-a89d-5ee6ebae7e61 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 083339G | 3c154d32-cee6-4bef-8f28-e6ac3944ca84 | B6 | bea282fa-fc15-419f-b877-6d3864021a32 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 083340D | 0ef299be-3f03-4e52-bd69-d150355df50a | B6 | a50e3f11-de4d-46ef-b062-fe10097bac23 | 63280894-d994-45bb-81e5-d3239973be61 | COORD → S1-Build B6 |
+| 083341C | a2871812-0a45-4119-b915-672df60580d9 | B6 | 0af12b54-f799-49be-8a39-03b0b3eee46f | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 083342B | 4c2e10b7-71f4-499d-87ad-eb4521aa68ec | B6 | 0f5b85f0-d423-435a-8a4a-5e3f96cab3d5 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 083343A | d8dc2635-31a5-47ca-beb1-31a1bbf5111f | B6 | 1637f94b-d546-41b2-bcda-9b70adf6ec8a | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 083344M | 5ec5fb88-e729-4d7a-9789-c3ee05036548 | B6 | 9029bcd1-acbf-443a-bfbd-e7ae374bbd0b | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 083346J | 810fb6ae-304e-49ba-8518-0e51a5e4bc25 | B6 | c5643b90-2bab-47cb-919e-fa732e4620c5 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 083348G | aa9f2e45-47a8-40ee-bf1c-179834217676 | B6 | 605518a0-ee72-4330-84fd-662752ae5e60 | 63280894-d994-45bb-81e5-d3239973be61 | COORD → S1-Build B6 |
+| 083349F | 068346df-e62a-4eaa-ae67-4bd45b63e7e5 | B6 | 2c2cde11-06b9-4abd-afdf-de3a08d30551 | da575408-750d-4ec7-bbcf-b286de0c589a | COORD → S1-Build B6 |
+| 083831G | 40789ee1-8730-4cbb-97a7-9ad4da4c2add | B6 | ec4e617f-d672-4fb9-8fac-059df7ae38c8 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 083833E | 4783f3ab-7752-4063-a127-ea89d02f3b7f | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 083835C | 6e91594f-09db-4acc-a44c-04cbe83774da | identity | dffbc6fd-af13-4650-bf69-6ba6a004de69; older pin 9839a7d1-aab5-49d7-8ec8-3d088c7be17d | f8a4e0ae-3724-4006-b52a-a6fe9eacba6e | FieldConfig exact source refind |
+| 083838M | 04eced3f-1fc1-42e9-b6b1-3fb998532324 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 083839K | 7ddec79a-8ea8-4841-9e06-dec23b1f7a18 | B6 | 68fbfe01-9282-4888-87d3-70d1b2da2927 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 083840F | b2ed0374-0da3-41fd-944a-02879c806c43 | B6 | dc2ced22-3ff3-405c-b535-e0645ebe4286 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 083844B | d23164bd-50d4-445f-9388-3b949e69fb7c | B6 | 4d337afc-7a2e-4178-b5fb-848ac8dda286 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 084845D | 2d427c9d-c391-4cd4-b361-6248af9ca180 | B6 | 6ad58c3b-41b7-451e-8097-1f16d661797f | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 084846C | 00e5f420-2a27-4562-b7ae-c9c5c7c0f95d | B6 | e271b8bb-750f-49f7-afc3-319d472b9c79 | da575408-750d-4ec7-bbcf-b286de0c589a | COORD → S1-Build B6 |
+| 084854C | 3e8d20c0-b78f-4dab-9de2-aa429ef31064 | identity | 06575fb2-eb2f-44e8-9225-bd8dd1590805; older pin 754bb7a8-da29-49b5-a9b7-2ebc6e990f24 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | FieldConfig exact source refind |
+| 084857M | d5e81fce-15fd-4e3f-b7ba-f4667d208dc2 | B6 | 0ae766b0-3c21-4bc2-a4a8-802544ea887a | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 084858K | 8467589e-e954-4231-8780-5a4fde23a132 | B6 | 670993f5-dd83-4de1-afa4-456b0cb96940 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 084862C | 05f53457-dfa9-4a8e-8322-01699d9293dc | B6 | 3ce2f641-18b7-48af-b468-c18d67821be4 | da575408-750d-4ec7-bbcf-b286de0c589a | COORD → S1-Build B6 |
+| 085261J | e9499f95-03b8-4176-9369-689ba83aa6a6 | B6 | e2f321cd-e930-4013-9ad6-5efaa0f58a01 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 085496A | 7964eaa5-2649-47ea-8b0e-3659997ab6c0 | B6 | 430748ca-645e-4f5a-bfae-0e5e15992e28 | c06f9d9e-5354-45e1-9835-9dda5479ef58 | COORD → S1-Build B6 |
+| 085500K | d931f566-fff6-437e-9023-84a6b53aa803 | audience | 010696f4-b16c-40e6-9c83-f1dcc18f303b; older pin 010696f4-b16c-40e6-9c83-f1dcc18f303b | 567ef3f2-8d04-4b65-b904-db978af121b2 | FieldConfig exact view / COORD B6 |
+| 086228B | 61e0cc10-cd1b-4221-b95d-6fdaee7a584f | B6 | 9f108a2c-9f21-496d-8251-872df04eff05 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 086246M | 0566ce92-c084-4b2d-8a5c-818a77eb2a44 | B6 | c8999823-f09a-4546-937e-e72fb2b1dad6 | da575408-750d-4ec7-bbcf-b286de0c589a | COORD → S1-Build B6 |
+| 087633C | ca1bb9d7-393b-4bcf-b649-62adb1c55e10 | B6-refind | 27951f3e-5bae-4dc5-a1af-41a9e8eba835 | b633387a-108a-4069-bb50-beb80f4e8f38 | COORD → S1-Build B6 / FieldConfig links |
+| 087634B | 75bdf471-8e5e-42d5-8eba-3f539b42cbd7 | B6-refind | f94aed77-2b31-4a44-a41d-904e1ab0d162 | dd41f3a7-cf7a-49e6-94ad-fdfcc9424d7b | COORD → S1-Build B6 / FieldConfig links |
+| 087635A | f31d985c-6aad-4e8c-b8df-30c0597687c6 | B6-refind | af210dcb-5dc2-4241-800c-8821f073daf3 | b633387a-108a-4069-bb50-beb80f4e8f38 | COORD → S1-Build B6 / FieldConfig links |
+| 087636M | e4bceedb-51a2-4591-bfaf-70874f6f9738 | B6-refind | 9492f4d5-e485-4040-bf3a-b19666531729 | b633387a-108a-4069-bb50-beb80f4e8f38 | COORD → S1-Build B6 / FieldConfig links |
+| 087637K | eee9b364-b550-4e2c-bd5a-9a909e327b4d | B6-refind | e76b10e0-abc6-4003-9233-d68298679501 | dd41f3a7-cf7a-49e6-94ad-fdfcc9424d7b | COORD → S1-Build B6 / FieldConfig links |
+| 087638J | 7003725b-3dd6-4b33-a522-d105891593c3 | B6-refind | 367ada6f-171c-44c9-ae28-44faea2a7e17 | b633387a-108a-4069-bb50-beb80f4e8f38 | COORD → S1-Build B6 / FieldConfig links |
+| 087639G | ccd2729e-40dd-4608-9d9c-408e0d53b37d | B6-refind | 165dcc3b-4f1d-4fba-881d-0591f18e4333 | b633387a-108a-4069-bb50-beb80f4e8f38 | COORD → S1-Build B6 / FieldConfig links |
+| 087640D | 00b6c446-e5bb-4490-ba4b-7ba387baa376 | B6-refind | cb13f1f2-53fc-475e-9948-20dc2a174c99 | dd41f3a7-cf7a-49e6-94ad-fdfcc9424d7b | COORD → S1-Build B6 / FieldConfig links |
+| 087641C | 98decd35-1f73-4d48-bfa7-d9d447a17aec | B6-refind | 6d078ae2-c811-416f-9720-0ae514907cac | dd41f3a7-cf7a-49e6-94ad-fdfcc9424d7b | COORD → S1-Build B6 / FieldConfig links |
+| 087642B | 972fd650-ff3a-48ee-8b86-43f816b828d8 | B6-refind | 154040e4-6847-4528-8487-1024d764fc03 | dd41f3a7-cf7a-49e6-94ad-fdfcc9424d7b | COORD → S1-Build B6 / FieldConfig links |
+| 087643A | b0e80816-b4d6-450d-a7d3-54eeec34977b | B6-refind | a5094baf-58fe-40ca-ac73-b033a6c18258 | dd41f3a7-cf7a-49e6-94ad-fdfcc9424d7b | COORD → S1-Build B6 / FieldConfig links |
+| 087680G | 1ffd1dca-3ec9-4e55-b877-890681b91119 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 087681F | 941714fc-26e0-4246-8ade-90670a85d3ad | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 087684C | 24da6bd2-dbf8-46e9-aa66-d678311e6af2 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 087688K | 7ebc3fa6-8611-43d0-be78-a37a041ab88b | B6 | 18b14061-2f65-4d46-9774-c0c26602d115 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 088723D | 7a366899-b1d0-414d-bea8-4b1078cd14c4 | B6 | d80ebaf2-2f49-4f8e-b63a-f50c8bc7d304 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 089196C | 3c49fa3e-335e-443e-a48b-bf72fb46ddef | B6 | c63e71e3-4572-4bd6-bbc6-cbd25c076083 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 089656B | 15242dcb-372f-4b16-88fb-8407f12493b4 | B6-domestic-only | e4c06ab0-3e0b-4666-9128-64983c9b45ac | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 091515G | 56d01266-88ad-4393-af1c-70b28ea7b49d | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 091520M | 9037a0d5-7775-4fa2-99b4-3398c39364fd | source | 3c5e3641-fb51-4419-b9e8-175c6673462d; older pin 8b8ef11f-4b2b-430e-8b00-47dad2e0a83c | — | FieldConfig exact source refind |
+| 091522J | a27e3170-bda3-4b9d-9eef-d84e125a8f45 | source | 411ec46b-abd2-441d-895f-6d2938b75e09; older pin 791bf795-975a-4a43-8f54-b9498fbacec9 | — | FieldConfig exact source refind |
+| 091524G | 345f4678-e3e0-43c9-b07f-e275d15f6b18 | source | 649bf077-6ff5-4ddd-b5dd-2189ad410c49; older pin 101ad9b2-45e1-4199-b229-70e9ace869a0 | — | FieldConfig exact source refind |
+| 092063A | bef05566-6e6e-4c79-b363-5eea9cbaa40c | B6-refind | b24026d4-5fb2-4d8c-92f2-aa3d742fee64 | b633387a-108a-4069-bb50-beb80f4e8f38 | COORD → S1-Build B6 / FieldConfig links |
+| 092064M | 54ee1bb7-3a89-4fff-a43b-17b465693716 | handbook | 0e2e8b41-671e-40c8-9635-dcd2a58f66c0 | f07ebe6b-33e2-4b12-8a1d-7b95f62378d2 | FieldConfig link refind / COORD B6 |
+| 092683F | 78e86f44-0d61-4986-ad31-709ed7a0200e | B6 | f26e7eda-3035-4f3d-903b-4bf679eeb8ef | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 094205J | 9e72b1b3-bf29-4045-a360-3242414859f0 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 094206G | 95fc1a5d-8f13-4387-89c1-04cb0f897fb0 | conflict | b80ddb24-6942-48f2-92c2-19dfc183501e; older pin 9abfc6b4-daa8-4e8a-bc62-734a96c0e39b | 567ef3f2-8d04-4b65-b904-db978af121b2 | FieldConfig exact refind / registry sync if no longer advertised |
+| 094207G | 5688b52a-81f9-40a7-82a1-7fcd8559a7e4 | B6 | 34b5ff48-6aef-480b-8c52-ee30ba430793 | 9cf2506b-73aa-489b-874b-67a3b336a29b | COORD → S1-Build B6 |
+| 094208F | 54c0d42d-3275-404d-8841-3834e540f6c4 | conflict | 34b5ff48-6aef-480b-8c52-ee30ba430793; older pin 14553377-8e79-4305-bd5d-0dd7fab92690 | 9cf2506b-73aa-489b-874b-67a3b336a29b | FieldConfig exact refind / registry sync if no longer advertised |
+| 094209E | d50c0d68-658a-454b-95a9-b3b08b8aae87 | B6 | 0ef7f599-fea4-449e-96ff-8d7c05a9cf72 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 094210A | 693e6d8e-019f-4a1d-8a4d-29d0e040336c | B6 | aba27a2f-f52e-4b45-ab15-ee644bcb1d65 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 094212K | 1dde8dcc-45f4-497b-be2f-9d8515c8934c | B6 | ca5b22e9-1e7f-493c-b53e-57542c082243 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 094213J | 12d2002c-f9cd-42cb-afb5-8cb7ff4cabc5 | B6 | 14e2807d-1e14-414a-9012-781250b37216 | 63280894-d994-45bb-81e5-d3239973be61 | COORD → S1-Build B6 |
+| 094215G | 3de74d21-6328-492b-8fc5-0d730a38ae1d | B6 | de4c5c8f-8237-443c-8f4e-922859135a59 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 094217E | c686e383-c847-4fd2-bdb3-a4f46b1e07ef | conflict | 1a8e9b1e-13cc-4ee9-8464-a97361447dbc; older pin 95823bed-843a-4dfe-ad0f-00bd049d41f3 | 2379f657-3477-4e44-bcd6-10752f4f7f24 | FieldConfig exact refind / registry sync if no longer advertised |
+| 094218D | 091d37a2-eaaa-4789-a7ce-0d73886795f9 | B6 | bbd5ced6-1f63-463c-8f88-47916cc488ee | da575408-750d-4ec7-bbcf-b286de0c589a | COORD → S1-Build B6 |
+| 094220K | eb6edd18-181c-41de-8299-3522bb86194f | B6 | 12849ce4-8bba-4244-81e7-4a3625222701 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 094221J | b1e25284-ba67-42c2-adfb-7a21419c4128 | B6 | e56c9e3b-a67c-472e-bc9d-c83e801bf2a2 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 094535B | 7b74ee69-756d-40a4-8436-7d504a76d925 | handbook | 0e2e8b41-671e-40c8-9635-dcd2a58f66c0 | f07ebe6b-33e2-4b12-8a1d-7b95f62378d2 | FieldConfig link refind / COORD B6 |
+| 094536A | caca4475-8ca6-45cc-aefa-5b9299457e13 | handbook | 0e2e8b41-671e-40c8-9635-dcd2a58f66c0 | f07ebe6b-33e2-4b12-8a1d-7b95f62378d2 | FieldConfig link refind / COORD B6 |
+| 094537M | 2d6cb167-da80-40ff-8717-5e0026d2c6bf | handbook | 0e2e8b41-671e-40c8-9635-dcd2a58f66c0 | f07ebe6b-33e2-4b12-8a1d-7b95f62378d2 | FieldConfig link refind / COORD B6 |
+| 094538K | 73565c4e-c1f3-4a86-a61a-bc303074d98f | B6-domestic-only | c4f1c340-a08c-4eba-90bd-58d1a8219fdd | 8a733a26-9079-4538-8c45-771cac5d621e | COORD → S1-Build B6 |
+| 094540E | b12e3175-a8e4-4d6b-af2a-dd72d2381d69 | B6 | 5dc8db18-aefd-4bcc-beed-b604e01e3c71 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 094750F | 2c3fec18-d3b8-454e-b328-c46fcbab5205 | B6 | 38216804-ffd9-474f-baf0-9f730348ef37 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 094751E | 7d66a044-c837-486c-acb0-81b25276b5a8 | B6 | 78360808-b513-42d2-860d-16458767762e | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 094791G | 54086b61-f45c-45b6-bdc1-e8587b2e5134 | B6 | 4cc73486-2e5a-46f2-93dd-0c3456aa6dd5 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 094793F | e119fc0d-4b18-44d4-a72a-5ae0c33e32f8 | B6 | 81cd0f39-3dc3-43af-89ae-082dc9c80a13 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 094794E | fe3d27cf-905d-44cb-9e47-0b6d2c171be1 | conflict | fb87ad29-6041-445b-b7da-5af8fceaa9d1; older pin de6cb5fb-fe86-4c6f-83c5-0e9dae4d798f | 9cf2506b-73aa-489b-874b-67a3b336a29b | FieldConfig exact refind / registry sync if no longer advertised |
+| 094797B | a287aede-b19f-4429-a132-4020cf87b7ac | conflict | 04c70e52-e3d9-46d9-a865-a6bb9b5fa383; older pin 94ac9514-5f18-4f4f-af24-ec44d41e40fa | 9cf2506b-73aa-489b-874b-67a3b336a29b | FieldConfig exact refind / registry sync if no longer advertised |
+| 094799M | 97a2eec3-aa5b-42a6-b930-17bf5b844e92 | B6 | a3aa9cdd-cb87-4509-b269-4d97995d2bef | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 094802K | fc7a6c09-b9d0-45a2-bb21-d77fbaa81ff4 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 095231K | ef2e50ce-53d0-43b8-8ef4-93994fea9e53 | B6 | 44fa791e-58eb-4efc-af17-482af8b93359 | d76de623-d808-466d-9e96-e18dd23c3aae | COORD → S1-Build B6 |
+| 095777J | 27064417-f78e-4474-b35b-8a35f26d4f0b | B6 | 1d092181-bacf-4de3-8c7a-caec6c5a86a6 | 771829c8-8c63-4095-86a2-474f1790f0d9 | COORD → S1-Build B6 |
+| 095778G | c4d2bc54-acba-49df-b4e9-e5001121ac32 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 095779G | 130407b7-19a4-41d7-ae49-aa7676182132 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 096746G | 755b84c6-746b-4422-b335-dc96df70288d | B6 | 7978ffa0-c8ed-4ee7-8618-16509287f884 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 097263G | 683cf538-1d32-43ab-b013-3d5e7c94de7e | B6 | 239d4a53-cc08-4964-a3ce-e3c4b8f98123 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 097264G | f58ddd30-9f05-40a6-a3c2-c3bdadc1479d | B6 | ec43b3ef-1ba4-4d61-be86-5976d91e23cd | db4522b5-8727-494e-aa81-07a2f528dcdd | COORD → S1-Build B6 |
+| 097266E | c81869e8-5021-4535-bf7e-0f59836c00d7 | B6 | 0f281b5f-ffc8-43b0-974a-13648576d3f9 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 097853G | 6af0a9c5-aaaf-4d6d-b0ab-2d8030ac27d1 | B6 | 042ccaf5-a211-43fd-9a3b-4df5d887a781 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 097854G | e6f22faa-dc27-4fb7-a93a-55fe7595789a | B6 | 6ba99120-d89e-480e-b1f6-8513a5230433 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 098260C | 8b0ce2b9-caff-4bb2-bc01-36777839896a | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 099429G | f7b8ce81-8c6f-4d4c-8f9f-34502c28b2e0 | B6 | 56a23f71-a530-4204-ac6e-73998d7e328e | db4522b5-8727-494e-aa81-07a2f528dcdd | COORD → S1-Build B6 |
+| 099634C | d722d3f4-1c95-475f-b248-900a0c3b6111 | B6 | c4193d74-febd-4ab8-a0b8-ee2e37503549 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 099636A | e841411b-bad3-4381-916c-ddee7e26c39e | conflict | 702fe628-6a13-4ac6-be7b-823ac2363c11; older pin 9f8b112a-aa2c-49bf-ac9a-fcfc2ea8e598 | 9cf2506b-73aa-489b-874b-67a3b336a29b | FieldConfig exact refind / registry sync if no longer advertised |
+| 099637M | 72641cf1-a19e-4b98-b914-30a7844ea492 | conflict | daa4b595-f449-49b1-b3f1-9e5fa3f640e7; older pin a13d7cc5-5475-45ae-b20e-55648913ef10 | 9cf2506b-73aa-489b-874b-67a3b336a29b | FieldConfig exact refind / registry sync if no longer advertised |
+| 099676D | 2fae71e2-c41b-44fb-a611-53ba1f25a788 | B6 | f4ac1df0-a5a5-4a2c-9c33-35a564a555a1 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 099678B | 06aad936-59c3-44d9-b70e-fdfe5ed1917e | conflict | 1489b0d9-d4bc-4a26-9cae-6d88d964d146; older pin 555f5eed-f8c7-4d29-8cc6-4f14b878aae7 | 2379f657-3477-4e44-bcd6-10752f4f7f24 | FieldConfig exact refind / registry sync if no longer advertised |
+| 099679A | 9c1eb402-4192-4c20-a8a6-e33e6a85382c | B6 | 1489b0d9-d4bc-4a26-9cae-6d88d964d146 | 2379f657-3477-4e44-bcd6-10752f4f7f24 | COORD → S1-Build B6 |
+| 099680G | 454fd515-b949-4068-8a18-a41143c79526 | B6 | 437369bf-3bbe-44a9-8330-58da97e79c10 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 099973F | 7185a2f8-a3db-4680-8d9b-b5f757d714c6 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 099974E | c067df4c-9317-4b92-846c-2aafbcd8b583 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 102881B | 67d32f80-4a82-4724-b5a1-9c72b46c73af | B6 | 931e3b85-ae26-4b71-88f2-dd93c24b7c47 | 408159d1-53bb-4968-a0cd-68c9971bfccb | COORD → S1-Build B6 |
+| 102887G | 31567371-de35-4d30-ae9a-37ec166345fa | B6 | 7869e783-5c6f-4bd6-9812-f0a4f7d4d3fb | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 102889E | 16a14763-31f7-48d7-8455-4f6b25667ff1 | conflict | 181202ec-f476-4f75-bc8f-2284ddd8119e; older pin 5df4df9e-a954-4e26-a61f-5c0fa8df8eba | 9cf2506b-73aa-489b-874b-67a3b336a29b | FieldConfig exact refind / registry sync if no longer advertised |
+| 102891M | e72bd178-8c7f-494e-a4b5-11f3206e2f7d | conflict | 8c9639a7-1d1f-40f5-84dc-5588723d2017; older pin 8e1799ef-a108-4174-a84e-c441985c010f | 9cf2506b-73aa-489b-874b-67a3b336a29b | FieldConfig exact refind / registry sync if no longer advertised |
+| 102892K | 207300ec-a6e6-439f-8425-96ef65df5805 | conflict | 64516d62-1e4c-492b-a734-aad72d6f013e; older pin 02aff213-d683-4da3-bb6f-0cbce88355e1 | 408159d1-53bb-4968-a0cd-68c9971bfccb | FieldConfig exact refind / registry sync if no longer advertised |
+| 102893J | 1ebaed82-6876-40d6-a674-219d48766c1c | B6 | aa7d458d-19a8-4dcd-b6da-22829eb831e2 | 4fdccd34-52c1-4f8c-b0db-f3ad3abbf989 | COORD → S1-Build B6 |
+| 102894H | 1ac24b39-96de-45c4-bbb0-08c0c2fda299 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 102896F | 8e1d5855-f6a2-43f0-9399-51042d3b238d | B6 | fea37162-fb10-418c-acb3-53956b546202 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 102897E | 9a45cd82-fba0-47d2-8223-bd613fa9cf91 | B6 | 9ea762d3-01a3-49f1-a4c4-6e50e414d7b6 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 103036J | 794235ef-8d89-40e3-aaf1-41b4175fecae | B6 | d93a342e-a4e3-4150-b13b-5539d0469f11 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 103037H | e3c208c1-0eeb-4599-8450-75fe76a8ea45 | B6 | 469a5375-c781-4153-92e5-55a19f64b31b | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 103038G | fe369864-acf9-4e6b-a76d-92148a95a7b1 | B6 | cce4dacd-6f58-432e-a855-6d672dae735f | db4522b5-8727-494e-aa81-07a2f528dcdd | COORD → S1-Build B6 |
+| 104748B | bbe6a57a-dd07-4369-b682-858246cb0877 | B6 | df64f202-719d-4dea-b566-0972ea1e29f3 | 2767876f-ec15-49c1-8443-bde48ed4ce97 | COORD → S1-Build B6 |
+| 104749A | 0a4301bb-86be-430e-a08e-9fff8a1fde4d | B6 | 38be4c93-1e3a-4084-85ec-a7e9c8b9ac0b | da575408-750d-4ec7-bbcf-b286de0c589a | COORD → S1-Build B6 |
+| 105701J | ed0e3f47-3121-4da5-82dd-7b299203ecc1 | B6 | 386a53be-6d32-4828-8720-3fda7c3ae00b | db4522b5-8727-494e-aa81-07a2f528dcdd | COORD → S1-Build B6 |
+| 108454F | ddcf0492-2098-453d-b741-34054fe824bc | B6 | 92e64467-0848-40cc-8df2-0086e4079251 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 108467A | 7406ed33-799a-4197-afb4-56d03dce7ff7 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 109392G | f6a613bd-3de9-48b5-ab06-ae56e3b685f0 | B6 | 5834f72d-24be-44df-baae-fa10bed22b66 | db4522b5-8727-494e-aa81-07a2f528dcdd | COORD → S1-Build B6 |
+| 109393F | 12fcea0b-aa2e-4051-ab36-8de3d3f05521 | B6 | 5caf76c5-fef6-4eb6-9f94-d36742a15fc6 | 2379f657-3477-4e44-bcd6-10752f4f7f24 | COORD → S1-Build B6 |
+| 111162C | c23d16b2-e141-4b1a-8f40-abb3dbdb8bff | identity | ecd834ca-7ed7-44bf-8537-36495682ff39; older pin 3d6c37fc-741f-4669-a793-6c7f94ab694f | 8b4e5506-778a-4a94-b4e4-8cdd6cbd6e69 | FieldConfig exact source refind |
+| 111163B | c7abb7e1-9fc6-4efd-9a62-e5c6e9876627 | B6 | eb381f50-aca0-4ade-a2d7-ad5fa5b08841 | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 113433B | 593b4fac-50a3-4cc0-9e46-e364bf82db71 | B6 | 50ac4199-0089-4986-bc1e-b19c04e4283a | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 113585H | 7dceee90-6bc4-4d51-a588-522cff8ef905 | B6 | 0d1c6e53-ce30-4c22-a6fc-2e2a54d4a5a7 | 2379f657-3477-4e44-bcd6-10752f4f7f24 | COORD → S1-Build B6 |
+| 115301J | b747ada1-233b-487a-95a6-251db99e7936 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 115302H | c326a796-7b79-4311-a44b-ce79efcc7a02 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 115303G | 55604dcf-dc36-4ee9-a224-dc44d56ee1fb | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 115436E | 64f12444-64fa-4014-82aa-863ecc7ab924 | B6 | ec4ca4cd-03f9-4e27-a28c-b149aa9eaa61 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 115526C | 7ed38d96-8da0-41e4-ad69-b07573942852 | B6 | 0fcbb2b1-ca23-4f8c-9a35-2ac724871995 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 115527B | 675e8b87-b75e-4c13-8ff0-5ee66bc5b103 | B6 | 1b6089bf-df9b-4486-a686-517909262c8e | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 116691D | 8cb9fe06-c113-4409-a3d8-5a4aa6c65a18 | B6 | 707b7b61-ca64-4e35-bf3b-fbfd33611739 | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 116820M | d8e36161-2884-41b6-9ff4-40af5fb84be5 | B6 | 485c64e6-3df9-4854-99c5-b24dba6fefbe | b2c24cba-0718-4b1b-9d09-12c126a193e3 | COORD → S1-Build B6 |
+| 116960K | a97a1b18-0f31-4c02-b11a-1b1848af856a | source | 6d4bd4be-e937-45c1-9b7f-be20df92a59a; older pin 3fa752a9-e481-46aa-9b71-9b95c4448346 | — | FieldConfig exact source refind |
+| 117155J | 84e1a76e-ff0e-4156-bc11-b309ca11a393 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 117389B | bfdecfcf-71be-4ce7-bb05-2d91c6afa21b | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 117695C | e805b65f-8dcc-428f-8af1-e558567fd1c2 | source | c122b68b-ea84-4bd0-99cf-8ba576ebd68d; older pin 48a57886-4eef-4659-8069-e17c0cd17189 | — | FieldConfig exact source refind |
+| 117696B | 12f154b1-5e31-4b9f-a311-32d03794d6c3 | conflict | 228c4f71-0a52-42f3-9f75-d0fcb224ff00; older pin 2b14cea5-49ed-4642-8cc8-a73406b20b0f | 916e29fc-94ef-40c4-bcd7-4df00789b4ac | FieldConfig exact refind / registry sync if no longer advertised |
+| 117697A | 331abe28-b54e-4518-bd7c-a4fa5cf42395 | source | 0e783ca3-6fbf-4e5f-a4cd-38ee2acbc748; older pin a47d53ce-c8cb-46c8-ab98-17aec584244a | — | FieldConfig exact source refind |
+| 117699K | 6bf00b4e-f14b-472a-9c91-54168fe38ae7 | conflict | ac9879c0-58cc-44a0-af62-1c5deb1ee980; older pin b0bd4d5d-4216-4b3a-96f4-de3e003c6be0 | 10c7b371-0a4b-4abf-8015-54aa4f68d7f9 | FieldConfig exact refind / registry sync if no longer advertised |
+| 117997M | 7d70f93f-f73d-4d02-93e5-62a951dac2e1 | B6 | 0d3d8cb2-dad7-4394-bdbd-91e0ea50081e | a1ffb067-08a3-45ee-96d8-79fa052cd1e5 | COORD → S1-Build B6 |
+| 118189B | 1b2c9488-d716-479e-8fdb-ba6c2393fc86 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 118191H | 33e1769f-b8e2-4161-82f3-254262af774c | B6 | daa4b595-f449-49b1-b3f1-9e5fa3f640e7 | 9cf2506b-73aa-489b-874b-67a3b336a29b | COORD → S1-Build B6 |
+| 118192G | 28cb9895-9643-4005-99ed-86fbf80d65a6 | B6 | 702fe628-6a13-4ac6-be7b-823ac2363c11 | 9cf2506b-73aa-489b-874b-67a3b336a29b | COORD → S1-Build B6 |
+| 118530E | 8c2cdffd-4840-4473-a21d-f86db336028b | B6 | 1a8e9b1e-13cc-4ee9-8464-a97361447dbc | 2379f657-3477-4e44-bcd6-10752f4f7f24 | COORD → S1-Build B6 |
+| 118533B | 115b96f3-c95f-4970-af58-b318a9a019bf | B6 | 706028a0-40b0-4131-8a5f-d54361a50133 | 9cf2506b-73aa-489b-874b-67a3b336a29b | COORD → S1-Build B6 |
+| 118535M | 2590f151-f9b1-4968-a9d2-e7a09f5598e9 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 118536K | e8c6e60f-014a-4b44-b440-cf9aa6336453 | B6 | 86afcff7-9120-4af8-af3f-d5aa0ab8b1b4 | 9cf2506b-73aa-489b-874b-67a3b336a29b | COORD → S1-Build B6 |
+| 118537J | 5a49a5a7-fc65-4569-8548-24e9db4341d5 | B6 | d309a7a8-779e-4374-ab45-bd70cf928222 | 408159d1-53bb-4968-a0cd-68c9971bfccb | COORD → S1-Build B6 |
+| 120006G | c37e615c-efae-4432-8870-f093f55d100a | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120007F | e59d6416-a8ce-4993-83bc-44d86d213208 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120008E | 167a2cb3-c2b5-42db-a8b1-abb461bd00ac | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120009D | 2162d4a3-50c7-460e-b6d8-e1a00e13114a | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120014G | 2ff85198-f10c-46b5-903e-fb1b355e2fe7 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120015F | 41d193f1-9582-48f3-9014-6c8887be7949 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120016E | 9c7fc99e-ec54-4f9b-b94b-9f391729eb53 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120532G | 23b57391-ee75-4f91-b392-2b5ea1241fa4 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120533F | 8428c8fc-d06f-4f5d-83ea-cac46d613f32 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120534E | f23a578a-8039-4354-8fb8-141f431f00fb | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120535D | 57d051e9-a5ff-47d5-831f-afc886bf2a24 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120537B | 05b535bf-54e5-4f0a-b1ba-55e6a55081b9 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120538A | 17f6d56e-d44f-41e0-bd12-adc5cd19b1f8 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120539M | 0a26a106-546d-43f9-80db-882f767d0ff8 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120543D | e1a157c3-199e-4358-ae48-0406096618d2 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120546A | 78036966-ca33-4ca5-a05d-bc1b7f494d38 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120554A | 0f11880e-42e0-4318-bcad-04e668035cea | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120555M | 5a9c4752-5db9-47c0-b23f-05617d7bc4c3 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120556K | 92124722-2492-4dda-a336-20355f5c4a7d | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120557J | d245c5c2-fdf8-438b-9189-05e2a0d21dd5 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120569E | 1b400c72-d17a-4334-92a0-1074f2084f56 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+| 120570A | 48b28f1f-bf39-48a7-a52a-4ece562b6ca9 | retained | Native active course_entry_requirements | — | COORD B6; preserve legacy rows |
+
+**Blocker lines:**
+- BLOCKER · Wollongong · academic entry · 151 exact own international courses (134+14+3) · no-route/config-cannot-express · 63280894, 06a82b48, f07ebe6b, 2fb74c50, 8a733a26; aa7e8e79 · COORD → S1-Build B6 · retry when typed route and controlled group/scale/conditions live, prove 5+1+1+1 before activation.
+- BLOCKER · Wollongong · academic entry · 7 multi-code 2027 handbook references · identity/applicability · 0e2e8b41 / f07ebe6b · FieldConfig exact major refind/COORD B6 · current handbook advertises codes, cannot apply generic 65% progression as entry.
+- BLOCKER · Wollongong · academic entry · 17 exact code missing + 16 other code + 1 audience unproved · identity/audience / source refind · per-key evidence table; OH&S ebc82469 unsigned audience, 0100650 own-code older pin only · FieldConfig · exact current own code selected audience or confirmed registry archive.
+- BLOCKER · Wollongong · academic entry · 7 exact registered URLs · source · 28364618-c53c-42e3-a9f6-135cb8844889, 3c5e3641-fb51-4419-b9e8-175c6673462d, 411ec46b-abd2-441d-895f-6d2938b75e09, 649bf077-6ff5-4ddd-b5dd-2189ad410c49, 6d4bd4be-e937-45c1-9b7f-be20df92a59a, c122b68b-ea84-4bd0-99cf-8ba576ebd68d, 0e783ca3-6fbf-4e5f-a4cd-38ee2acbc748 · FieldConfig refind · after current own source, do not archive on 404 alone.
+- 57 existing international/all country-null: retain; no explicit country rows, typed B6 only, not unqualified global proof.
+
+**§4f verification:** 0 first fills, 0 improvements, 0 writes; exact 256/60/196 unchanged, 199 international gaps; no native outcome edits, no manual archive, no lock changes, no draft/activation/receipts. Direct governed writer and Website v3/Zoho v3 positive checks N/A (no writes); source identity/audience independently read as above. Sheet exact API readback 9,216/9,216 values in Wollongong entry 2027 A621:L1388 (768 rows, 256 × 3 scopes); summary Wollongong 2027 J6, entry G6, Field Configuration AU53 G51 verified. Native visual rendering not checked. Previous snapshots retained. 
+Lesson: 21 Dec 2026, 21:24:10 AEDT · Wollongong / academic entry · signed current own CRICOS on 134 direct pages plus 14 selected-variant refinds and 3 domestic-only legacy corrections; seven additional codes on the 2027 integrated PhD handbook are discipline-specific, not single-course proof. Current central ba769c65 / aa7e8e79 confirms distinct India state-board/CBSE/CISCE, Nepal GPA/proficiency, global qualification scales and group 1/2/3. No provider-wide score, no conversion of research progression into entry, no archive based on page 404. MD companion 5fb70eab has explicit pathway requirements but mixed edition Casper wording; preserve conditions. Retry typed B6 and exact identity only.
+Next: La Trobe, board row 19 (next AE open; verify latest board and inbox before claim). No claim until this closure posted.
+
 ## Switch-on log (COORD)
 | Time | Version | Modules | Qualification | Retired |
 |---|---|---|---|---|
