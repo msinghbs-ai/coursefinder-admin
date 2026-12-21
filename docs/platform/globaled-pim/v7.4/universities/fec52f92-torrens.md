@@ -146,3 +146,16 @@ BLOCKER · Torrens University Australia · intakes · 1 failed control · config
 BLOCKER · Torrens University Australia · fees · 191 · source · fee_schedule_registrations=0 and fee-schedule work=0 for 03389E · COORD / C1 #2390 · signed official 2027 international schedule with printed period is registered
 
 **Next step** · Keep active intakes v12 and v14 HOLD. COORD owns the identity guard decision and C1 fee-schedule route. Retest the same 24 cases only after the guarded assigned-course comparison is live; do not remove the negative or exclude 099641D.
+
+### FieldConfig supplement · 21 Dec 2026 11:00:00 AEDT · identity gate and consumer exposure confirmed
+
+- Fresh `course_page_refind_v1` returns `no_proven_page` for 121236G. Its retained coverage binding is still `bound/read/exact_title` on evidence `bfcb4e66-2fde-4219-bc9e-38b8b9f2b696`; `stored_copy_identity_v1` returns no identity row.
+- The live `course_page_check_v1` nevertheless returns `verdict=pass`, `rule=identity_proof`, `own_code=false`, `names_course=true` and `other_courses_on_page=1`. That page prints CRICOS 099641D, not 121236G. This is an engine identity-gate defect, not a regex/configuration gap. Keep v14 HOLD and preserve the failed 121236G case.
+- All nine active 2027 start rows on 102917F, 102918E and 121236G are currently returned by both `website_v3_course` and `zoho_v3_course`: 15 Feb, 31 May and 13 Sep 2027 for each course. This confirms consumer exposure. FieldConfig did not withdraw, replace, replay or activate anything; COORD/S2-Build owns the governed incident correction.
+- Central-fee recheck is still empty: no `fee_schedule_registrations` for 03389E and no `brain_fee_schedule_work` for this provider. The three registered stored central sources remain `no_values`; the only dated fee context is 2026.
+- Private register updated and read back at `Torrens 2027!A328:G328`. Required audits remain unchanged and no gain is claimed.
+
+BLOCKER · Torrens University Australia · intakes · 3 courses / 9 consumer-visible rows · engine · `course_page_check_v1` passes exact-title proof with `own_code=false`; incident 53665177-8d96-4134-9cef-abaa645db42c · COORD → S2-Build · correct the nine rows through the governed incident route and require assigned-course/printed-CRICOS agreement before retesting v14
+
+**Next step** · Stay on Torrens. After the identity guard is live, rerun the retained 24-case v14 manifest and require 24/24. Separately wait for the signed official 2027 international fee schedule to enter C1 #2390; do not repeat the course-page fee sweep.
+
