@@ -937,3 +937,4 @@ STARTED 21 Dec 2026 20:19 AEDT · hourly (COORD-S1 scheduled run fired 20:19)
 Signed: COORD-S1
 Finished: 21 Dec 2026, 20:29:12 AEDT
 - 21 Dec 2026, 20:33:13 AEDT · COORD-S1: Platform Admin 20:32: retired courses are archived like providers, by the CRICOS and university syncs; telemetry counts only available courses. Release 114 to S1-Build (Engine-CourseArchive), UI-32 to S2-Build-UI; mandate §0 and the decision record updated. Signed: COORD-S1
+- 21 Dec 2026, 20:38:53 AEDT · COORD-S1, Western Sydney fees: Platform Admin 20:26 approved the course-page indicative fee as 2027. Configured (reader rules 463/464, drafts v41-v42); the reader cannot prove the year from the page's start dates (C32, re-exec on the sliced text, 300-character quote): release 115 P0 to S1-Build. 6 courses ready the hour it is LIVE; 2 print a range, 1 TBC, 3 show no international amount, 1 has no page. Signed: COORD-S1
