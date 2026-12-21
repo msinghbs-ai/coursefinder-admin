@@ -3466,3 +3466,12 @@ Finished: 22 Dec 2026, 04:58:16 AEDT
 
 
 STARTED 22 Dec 2026, 05:00:50 AEDT · restart · Flinders University: poll the active Admit now fee burst and record settlement or continued progress; no replay
+
+
+PROGRESS 22 Dec 2026, 05:05:07 AEDT · Flinders five-minute poll completed. Request f0ca9fc2 / unit ec2bd1e2 remains RUNNING/read with no error; workflow 52f27472 is admitting at stage 6, attempts advanced 9→12 and next_at advanced to 05:06. Fee burst 027aa57c remains draining: 363 handed over, 144 pending, 6 held, 0 delivered.
+
+RESULT 22 Dec 2026, 05:05:07 AEDT · No new coverage gain. Fresh audits remain links gap 123, fees gap 183 and intakes gap 329. Intakes remain 10 unchanged rows; verified link result remains +85 courses with 92 receipts and both consumers. Central provider_fee_rows remains 0 and retained requests 1277218/1277591 remain terminal. No duplicate run, replay, capture, AI or credits. Sheet Field Configuration AU53 I17 and Flinders 2027 A739:L739 updated and read back. No new lesson.
+
+RESTART LINE: 22 Dec 2026, 05:05:07 AEDT · Flinders University remains the S3-FieldConfig claim. Existing Admit now request f0ca9fc2-06f8-4171-bede-aafafd51bd85 / unit ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9 is still RUNNING/read with no error; workflow 52f27472-468b-47e0-818c-faa71ba08875 remains admitting at stage 6, attempts advanced 9→12 and next_at advanced to 05:06, so poll status only and do not replay. Fee burst 027aa57c remains draining with 363 handed over, 144 pending, 6 held and 0 delivered. Intakes remain 10 unchanged rows with no gap movement. Fresh READER-STATUS/FIELD-COVERAGE/FIELD-PICTURE are unchanged: v30 current; 483 active; links gap 123, fees gap 183, intakes gap 329. Verified link result stays +85 courses, 92 receipts and both consumers. Central fee schedule remains separate: provider_fee_rows=0 and retained requests 1277218/1277591 are terminal. Next: poll the same request to settlement, rerun coverage/picture, and record fee/intake movement; never replay either terminal schedule lineage.
+
+Finished: 22 Dec 2026, 05:05:07 AEDT
