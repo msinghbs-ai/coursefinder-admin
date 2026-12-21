@@ -3543,3 +3543,14 @@ Finished: 22 Dec 2026, 06:39:23 AEDT
 
 
 STARTED 22 Dec 2026, 06:45:05 AEDT · restart · Flinders University: poll the active Admit now fee burst to settlement, reconcile any field movement, and preserve the five classified link reasons; no replay
+
+
+PROGRESS 22 Dec 2026, 06:52:26 AEDT · Flinders University · The previous cycle had already closed the provider unit and recorded the drained fee burst. This restart did not duplicate it. Mandatory READER-STATUS remains clean for Flinders; coverage and FIELD-PICTURE are unchanged.
+
+ENGINE 22 Dec 2026, 06:52:26 AEDT · Flinders University · deadline · settled unit `ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9` reports 57 holds, all `PROOF_NOT_FROM_CONTAINER: EQUIVALENCE_NOT_CLEAN`, with zero deadline reads, fills, replacements, unchanged rows or receipts. Current `security.d74_deadline_proofs_pick_v1` across the two completed Flinders reader jobs exposes only one already-filled 28 Sep 2026 row and one 27 Feb 2026 row with `OFFICIAL_COURSE_BINDING_MISSING`; neither is authority for a 2027 deadline. Added one exact Flinders line to the existing AdmitNow-Field-Deadline route. No date invented, no retry and no new engine design requested.
+
+RESULT 22 Dec 2026, 06:52:26 AEDT · Live archive check still shows 107190M active, with Flinders 483 active / 0 archived; COORD's release 123 preview/apply receipt is still pending. Sheet `Field Configuration AU53!I17` and `Flinders 2027!A743:L743` updated and read back. No new lesson: the existing rule that container-equivalence holds are an unavailable-route record, not permission to reuse a nearby date, applies.
+
+RESTART LINE: 22 Dec 2026, 06:52:26 AEDT · Flinders University remains claimed. Unit ec2bd1e2 is DONE and fee burst 027aa57c is drained; do not replay. Coverage remains 483 active / links gap 123 / fees gap 183 / intakes gap 329 / deadline gap 482. Deadline has 57 settled holds, all PROOF_NOT_FROM_CONTAINER: EQUIVALENCE_NOT_CLEAN, zero receipts; the only current D74 picks are 2026 rows and do not establish 2027. 107190M remains active (483 active / 0 archived), awaiting COORD's release 123 archive receipt. Next: read that receipt, rerun mandatory status/coverage/picture/archive counts, then continue Flinders description, delivery mode and campus preparation while fees/deadline routes remain unavailable.
+
+Finished: 22 Dec 2026, 06:52:26 AEDT
