@@ -1230,3 +1230,6 @@ NEXT: Curtin whole fees only when #2457 LIVE; unclaimed B1 release keys when #24
 RESTART LINE: ANU | dcb18bc9-5708-4b84-99e6-e7984254c10c | DONE, #440040 retained; no nonterminal requests | #2458/#2460 LIVE, #2457/#2459/s2119 not LIVE; signed-address/view/freshness blockers and intake canary | read current mandates, COORD/Build/direct LIVE, ownership and preview; run next eligible unclaimed university (links first), no stage 2a or replay.
 LESSON: A verified rebind is not a canonical admission. When the exact signed link is eligible, try the existing chosen-course Admit now links route through the owning lane before requesting another writer; preserve the full international address and verify both consumers.
 Finished: 21 Dec 2026, 17:31:57 AEDT
+
+
+STARTED 21 Dec 2026, 18:14:45 AEDT · restart · reconcile mandates, current releases and outstanding requests; execute eligible unclaimed university fields and verify receipts and consumers.
