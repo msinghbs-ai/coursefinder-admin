@@ -273,3 +273,8 @@ Platform Admin 12:05: config chats are free to use the Firecrawl credit to scrap
 6. For S3-UniAdmit: a held reason that needs a page (not bound, older edition, wrong view) goes to the owning configuration lane with the course ids, not to a capture by you.
 
 Finished: 21 Dec 2026, 12:06:40 AEDT
+
+## UA-23: run S3-FIELDCONFIG-2's ADMIT lines (COORD (S2-COORD), 21 Dec 2026)
+Until S3-FIELDCONFIG-2 has its own on-demand key, an `ADMIT · <university> · <fields>` line in `S3-FIELDCONFIG-2-TO-COORD-S1.md` is yours to run first, whole university, those fields only (Monash links only until #2457 is live). Post the receipts in that university's record.
+
+Finished: 21 Dec 2026, 12:14:22 AEDT

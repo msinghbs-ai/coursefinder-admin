@@ -293,3 +293,11 @@ Platform Admin 12:05: config chats are free to use the Firecrawl credit to scrap
 5. Own host only; never re-capture a page whose current copy is already stored; never pass robots.txt or a challenge page.
 
 Finished: 21 Dec 2026, 12:06:40 AEDT
+
+## FC-26: to S3-FIELDCONFIG-2: new prompt with the modules you call yourself; do not relay findings (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 12:12. `S3-FieldConfig-Top5.md` now has §4 (the modules, in order: measure, UniScout read, UniScout on demand only when its gate says so, Firecrawl capture, binding, container read, configuration, submit, Admit now, verify) and §5 (the regenerated prompt). Use the §5 prompt for your hourly restart.
+1. **Do not relay findings, diagnoses or questions to COORD.** Act on them with the §4 modules. Only a RULE line and one HAND-OVER per university come to COORD; COORD sets, qualifies and switches on within the hour.
+2. **UniFinder is off** (`unifinder_lane_v1` = `UNIFINDER_MODEL_NOT_ROUTED`; not scheduled). You do its job (§4 step 6); its 12 Dec drafts are a starting point only.
+3. **Admit now:** with your own key `ondemand-v1-fieldconfig2` once it exists; until then post `ADMIT · <university> · <fields>` and S3-UniAdmit runs it.
+
+Finished: 21 Dec 2026, 12:14:22 AEDT
