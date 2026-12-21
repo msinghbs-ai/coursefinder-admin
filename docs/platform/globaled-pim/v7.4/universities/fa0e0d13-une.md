@@ -793,3 +793,6 @@ O=normalized literal located in original signed text; C=in current signed own pa
 | 117406F | a326f116-42bf-4772-b56f-b3da4994bd16 | e18b6e68 | all | 1/1/1/0 |
 | 117406F | c7db1a85-2d6e-4128-a94e-43103b7e2ece | e18b6e68 | international | 1/1/1/0 |
 | 119077B | 7a8d7121-24e3-4f76-878f-f833d5175bea | b4e53c48 | international | 1/0/0/0 |
+
+
+- 22 Dec 2026, 06:11:21 AEDT: Private sheet write succeeded, UNE entry A408:L805 398 rows exact full readback (390 distinct country/course keys, 397 qualification/ledger rows plus lesson); 10 BA qualifications, source leads held; main E6:J6/A289:C289, Field Configuration AU53 G29 only. Prior entry A404:L407 and main A288:L288 cell values unchanged; 21 other index values unchanged, 4 link formulas retained, new rows wrapped. Lesson commit d6a9ce7b09ce5ad249c22a7678d1594c15a6ee21. Closed for gap-record accounting only (15 B6/32 Layer4); no AE pointer or module qualified, no extra versions or archived registrations; 0 gain, no change to native rows. Next first open board row for AE; B6 / Layer4 retry only when route/live exact identity proof.
