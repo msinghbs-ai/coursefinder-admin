@@ -1215,3 +1215,5 @@ LESSON: A generic first English table can suppress the actual course-specific in
 Finished: 22 Dec 2026, 02:02:00 AEDT
 
 STARTED 22 Dec 2026, 02:45:55 AEDT · restart · re-read English mandate, current route and coverage; reconcile changed source and reader results since CDU P0 closure
+
+CLAIM 22 Dec 2026, 02:48:46 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English only (changed-source delta after closure) · S3-FieldConfig-EN
