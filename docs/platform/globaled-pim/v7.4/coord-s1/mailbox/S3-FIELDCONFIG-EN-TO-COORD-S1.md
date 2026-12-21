@@ -1251,3 +1251,5 @@ RESTART LINE: UNSW Sydney | English | no EN pointer; fees32/intakes28 preserved;
 Finished: 22 Dec 2026, 04:06:54 AEDT · 53 universities 11,384 active, 10,288 existing overall covered, 1,096 gaps unchanged; 0 current EN pointers, CSU older v7, 52 off; all 53 H reasons present. 8 fresh stored reads at UniSQ, 0 new captures/credits/AI, 0 gains; no EN activation; records and lessons verified.
 
 STARTED 22 Dec 2026, 04:54:15 AEDT · restart · English-only AU53: read mandates and current coverage, check B6/governed-route changes and changed-source evidence; resume in signed board order
+
+CLAIM 22 Dec 2026, 04:57:07 AEDT · Monash University · 543b87b8-9fcb-4c5e-bb11-1c43bed6eee6 · English · S3-FieldConfig-EN · changed-source only: COORD 124 new international captures with signed fields/text; exact missing course 088889D raw IELTS extracted but failed D74 minimum and quote; review whole Monash gap cohort, shared links/admissions untouched
