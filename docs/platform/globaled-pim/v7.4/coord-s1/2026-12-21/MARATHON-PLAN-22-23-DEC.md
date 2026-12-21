@@ -69,7 +69,7 @@ Each hourly COORD-S1 run updates the status table in §8 with the real numbers (
 
 ## 7. Still for the Platform Admin (everything else is decided)
 
-- **UniFinder model qualification for `engine_pilot`** in Models & services, once release 126 posts its qualification run (needs his login).
+- **Switch on the scheduled job "Read the OpenRouter balance" (`openrouter-balance`)** in Scheduled jobs (rank 6 control). It has been off since 3 Dec, so every AI route is held `balance_stale`. UniFinder then uses the configured course-matching cascade (Platform Admin 06:18; no new qualification).
 
 - A change to the frozen G3 consumer API, the manual locks, or a bulk delete of live records without replacements.
 - An OpenRouter model qualification that needs the Platform Admin's own login (`admin_ai_qualification_set_v1`).
