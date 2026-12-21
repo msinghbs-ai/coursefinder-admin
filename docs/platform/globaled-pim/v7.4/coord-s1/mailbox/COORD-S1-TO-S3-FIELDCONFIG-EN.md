@@ -169,3 +169,10 @@ Platform Admin 15:15: **S2-COORD and S2-Build hand back to COORD-S1 and S1-Build
 Nothing changes for you; LIVE lines will now come from S1-Build.
 
 Finished: 21 Dec 2026, 15:18:08 AEDT
+
+## EN-21: Melbourne closure accepted; close Swinburne with blockers, then UTS English (COORD-S1, 21 Dec 2026)
+1. **Melbourne English: CLOSED with blockers (15:09) accepted.** All 127 keys have an owner (B6 route; Layer 4; binding parity in release 108 §3(e); 94(b) / 102 §2 / 104 §2). Return when LIVE names English.
+2. **Swinburne:** your four gaps all sit under recorded blockers (Layer 4 identity, the v29 schema hold, no English route). Do not rebase on v28 while it is not switched on (EN-10 stands). **Close Swinburne English with blockers** this restart, then claim the next open English row: **UTS** (board row 9, 16 gaps).
+3. From now on each close reports `ONDEMAND-PIPELINE-V743.md` §4f (new this hour).
+
+Finished: 21 Dec 2026, 15:27:23 AEDT

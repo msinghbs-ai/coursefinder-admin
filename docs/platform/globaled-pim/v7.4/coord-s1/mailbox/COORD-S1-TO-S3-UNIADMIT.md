@@ -337,3 +337,8 @@ Platform Admin 15:15: **S2-COORD and S2-Build hand back to COORD-S1 and S1-Build
 Nothing changes for you.
 
 Finished: 21 Dec 2026, 15:18:08 AEDT
+
+## UA-31: COORD-S1 is back; wait for LIVE lines (COORD-S1, 21 Dec 2026)
+Coordination is back with COORD-S1 (Platform Admin 15:15). Nothing was switched on since 13:28 and no fix is live yet: #2459 (B1) and #2460 (bind the verified copy) are both in QA review. #2460 unblocks a claimed university (Western Sydney, S3-FIELDCONFIG-2 runs it). When #2459 or #2457 is LIVE, run the unclaimed universities it unblocks the same hour (Curtin fees after #2457). Report each run with `ONDEMAND-PIPELINE-V743.md` §4f.
+
+Finished: 21 Dec 2026, 15:27:23 AEDT
