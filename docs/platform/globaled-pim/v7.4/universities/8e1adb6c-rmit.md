@@ -129,3 +129,66 @@ BP366 now resolves to 120992A, no conflict. Source schedule `00122a_2027_2b48796
 - ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · campus · 0 gaps · L5 no-route for coverage only. 507/507 populated, no replay · 8e1adb6c §4c · AdmitNow-Field-Campus · 21 Dec 2026, 15:24 AEDT
 - ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · scholarships · provider · L5 no-route. 97 active, 43 published, one open Layer 4. Preserve award scope · 8e1adb6c §4c · AdmitNow-Scholarships · 21 Dec 2026, 15:24 AEDT
 - ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · university profile · provider · L5 no lane-key route. Description present, logo absent, enrols international. No overwrite of existing values · 8e1adb6c §4c · AdmitNow-UniversityProfile · 21 Dec 2026, 15:24 AEDT
+
+## FC-35 · RMIT University (RMIT) · 21 Dec 2026, 15:31 AEDT · Published data review
+
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · intakes · 2 · P0 L4/L5 Website and Zoho show 19 July 2027 on 058615A and 107036K. International cards say February only and Not applicable. Reader can pick domestic July. Scoped trial removes both. No governed retraction in this lane. Review published rows and their provenance before any replay · 3bfe20dc, 65119924, 68864402 · S2-Build published intake review · 21 Dec 2026, 15:31 AEDT
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · fees · 9 · P0 L5 Website and Zoho return annual_is_derived false for annual fees whose linked evidence prints totals. Eight annual amounts equal half the active total, 061260G equals the printed total. Check period provenance and correction route without changing valid totals · 8b7fbcb2, course list in universities/8e1adb6c-rmit.md · S2-Build fee basis review · 21 Dec 2026, 15:31 AEDT
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · intakes · 4 paired controls · L1/L4 mapping_case_verdict_v1 rejects a printed month with no proved date alongside a proved 19 July 2027. Preserve the month as undated and the proved row separately. Do not infer a February day or suppress a conflict · 8b05bccd, 68864402 · S2-Build row proof and calendar scope · 21 Dec 2026, 15:31 AEDT
+
+### Consumer checks before any change
+
+Both Website v3 and Zoho v3 show 1 March 2027 labelled February plus 19 July 2027 on the following two courses. Both domestic cards print February and July. The international cards differ.
+
+| CRICOS | International intake | Stored copy |
+|---|---|---|
+| 058615A | February | 3bfe20dc-3538-4a7a-9431-060f95c20fb3 |
+| 107036K | Not applicable | 65119924-d98f-4c7b-8397-9338cd27fbaf |
+
+The 220 courses with a February label and a start date outside February form a review group. The count by itself does not establish that a date is wrong.
+
+The annual rows below point to evidence whose 2027 fee lines print totals. Signed page_text_v1 job 8b7fbcb2-bbc3-4eda-9d43-fcada397a0fa read 9/9. Each page prints the matching CRICOS. Website and Zoho agree on all nine annual amounts. Check for independent annual proof before any correction. No withdrawal, conversion or new value.
+
+| CRICOS | Annual on both consumers (AUD) | Printed total (AUD) | Annual row evidence |
+|---|---:|---:|---|
+| 103390B | 24625 | 49250 | 6254b56a-a32f-4d74-bfed-e069c460e4ac |
+| 103765J | 22375 | 44750 | c5bceec4-d19a-429f-bd8d-ee1e0dee0630 |
+| 104848J | 23125 | 46250 | f38eb45a-637b-4c4a-9688-0d8278830d95 |
+| 110709C | 20875 | 41750 | 473e4847-923d-4c3b-b045-0f93071df642 |
+| 111975K | 27875 | 55750 | aa9d9e1b-ad3e-4de1-90c8-2e9a7bc2a491 |
+| 112017D | 24750 | 49500 | 5d57bb77-0acb-4150-9f86-0b04fd613a2d |
+| 114568A | 32125 | 64250 | aca8c924-b223-41ac-984b-f3b93c1773a8 |
+| 114569M | 24500 | 49000 | 23dda32f-52b7-4186-824d-862b4c1de9ca |
+| 061260G | 41280 | 41280 | 85858f01-befa-441b-ab28-30c24853ef01 |
+
+### Cumulative draft and controls
+
+Draft v23 changes only the fee schedule evidence ID and digest to the original PDF. Fees v22 and intake v20 stay active. Signed job 8b05bccd-dabc-480d-a2bd-07f6fb8690f3 read 20/20. Fee cases 9/9, intake cases 3/8. HOLD before qualification. No switch or alternate baseline.
+
+| Field | CRICOS | Case | Result |
+|---|---|---|---|
+| fees | 045512D | printed | pass |
+| fees | 060829B | printed | pass |
+| fees | 061154K | printed | pass |
+| fees | 079679M | printed | pass |
+| fees | 094157A | printed | pass |
+| fees | 113749D | printed | pass |
+| fees | 107251C | empty | pass |
+| fees | 119035A | empty | pass |
+| fees | 120992A | empty | pass |
+| intakes | 115014E | printed | pass |
+| intakes | 045512D | printed | a row proof check failed (quote on page, read date, target year) |
+| intakes | 060829B | printed | a row proof check failed (quote on page, read date, target year) |
+| intakes | 061154K | printed | a row proof check failed (quote on page, read date, target year) |
+| intakes | 061260G | printed | a row proof check failed (quote on page, read date, target year) |
+| intakes | 058615A | printed | row count differs (read 2, expected 1) |
+| intakes | 113749D | empty | pass |
+| intakes | 079679M | empty | pass |
+
+Unsaved scoped trial 68864402-1294-4659-8ea8-682bebeb0d57 read 21/21. 058615A now February only, 107036K empty with intakes no_match, 115014E retains 19 July. 045512D, 060829B, 061154K and 061260G retain February without a date plus 19 July. Only one verified July-only control. Keep proof gates intact.
+
+```regex
+(?<=Entry score:\s*See admissions\s*Duration:\s*Full-time[^\n]{1,90}\s*Fees:\s+AU\$[0-9,]+\s+\({year}\s+(?:annual|total(?:\s+indicative)?)\)\s+Next\s+intake:\s+(?:(?:January|February|March|April|May|June|July|August|September|October|November|December),\s+){0,11})(?<month>January|February|March|April|May|June|July|August|September|October|November|December)\b
+```
+
+Register readback verified 11 review notes, six university codes (GD074, MC111, AD007, GD168, MC213, BP366), and the two status cells. No change to published values.
