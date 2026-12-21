@@ -776,3 +776,5 @@ A current `description_v1` read can return plausible course text even when the b
 - AUT English: bilingual course pages can print two CRICOS and distinct language requirements. Never copy English-stream IELTS to Chinese registration. Explicit overseas directory is not proof of selected course audience; fresh course fields still false/incomplete; retain existing EN and compare exact registration-specific clauses.
 
 - ACAP: directory and old paths can redirect to different awards; neither professional accounting nor psychology practice nor community services exit awards may inherit MBA or Bachelor scores. Current controls demonstrate two complete D74 6.5 positives but integer/whole-band alternatives raw vs typed divergence, and two true null controls.
+
+- Avondale: central tab-specific English policy is a valuable source but can conflict with the course entry clause; the first tab is Nursing, not Uniprep. Preserve distinct destination-course language conditions and require a selected, exact title/registration companion block; never propagate first tab.

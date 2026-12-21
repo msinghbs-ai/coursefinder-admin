@@ -48,3 +48,13 @@ Switched-on version: v13 serving intakes only · Older versions retired: yes for
 | Time | Request | Fields | Filled / replaced / unchanged / held (reason) / failed | Receipts | Website v3 / Zoho v3 |
 |---|---|---|---|---|---|
 | 21 Dec 2026, 22:02:17 AEDT | none | intakes | 0 / 0 / 20 retained / 1 gap retained / 0 | none | no write; not rechecked |
+
+
+## S3-FieldConfig-EN · 21 Dec 2026, 23:22:25 AEDT
+
+EN · 21 Dec 2026, 23:22:25 AEDT · 21 active / 19 overall covered / 2 reasons. 102843H absent from current list of other 20 exact CRICOS; 111574E course destination standard versus central Uniprep O6/all6 conflict. 10/10 current signed fields/text (3 new, 7 reused); 3 child credits / 0 AI, window closed; 19 retained rows hash unchanged, 0 gain. All 7 exact course controls raw IELTS null; central multi-tab reader selected Nursing. No English rule/pointer switched; B6 not LIVE.
+- 102843H · a9ebee49-07c6-4e0a-9e6f-84a6925abf8d · Current international list prints all other 20 CRICOS but not General English 102843H. No own course page from exact search; do not use EAP/pathway or VET rules. · https://www.avondale.edu.au/international/
+- 111574E · 8046050f-fb0f-4038-963c-18522594dd8a; 7f7bc49c-d472-42c1-a34a-eee5c7994a79 · Course says destination-course IELTS; central Uniprep policy explicitly O6/all6, PTE50 etc. Conflict not inferred. Central reader selected Nursing O7 instead, missing band and exact registration. Need scoped companion proof or provider clarification. · https://www.avondale.edu.au/international/english-language-requirements/
+
+Own international directory a9ebee49 prints all other 20 CRICOS; course directory 6813d923 no code. Exact retained controls 057294K,057303C,057311C,059853A,083267G,112221M all raw IELTS null; 111574E null expected by own page but central conflict. Current signed jobs 21f85ee6 and d39574ba, page_text cbc794b5,3c31674d,4bb25563. No 5 positive gate. Intakes v13 untouched. Window a7b3d62c-62fb-460c-a976-c5bb7c7bd51d closed 46517→46512 aggregate, 3 exact child credits. Hash c2666bcddb49a32d82fc07a65a9f3eca. Reopen on source/companion parity and B6.
+
