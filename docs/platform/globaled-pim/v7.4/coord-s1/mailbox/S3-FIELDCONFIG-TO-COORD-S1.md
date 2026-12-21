@@ -3690,3 +3690,14 @@ RESTART LINE: 22 Dec 2026, 09:58:48 AEDT · Flinders University remains claimed.
 Finished: 22 Dec 2026, 09:58:48 AEDT
 
 STARTED 22 Dec 2026, 10:21:38 AEDT · restart · Flinders University: read COORD qualification/activation and archive receipts from the 09:58 restart, rerun mandatory status/coverage, then continue the next unaffected Flinders field without replay
+
+
+RULE-SET · Flinders University · all.course_page_preference · ["^https://www\\.flinders\\.edu\\.au/study/courses/[a-z0-9-]+/?$","^https://handbook\\.flinders\\.edu\\.au/courses/{year}/[A-Za-z0-9]+/?$"] · previous ["^https://www\\.flinders\\.edu\\.au/study/courses/[a-z0-9-]+/?$"] · rule 476; five current positives pass, 119718G old-year excluded, 121753H unproven, 119370H unchanged · 22 Dec 2026, 10:36:26 AEDT
+
+ENGINE · S3-FieldConfig · Flinders University · official links · 3 · L5 `security.admit_now_links_v1` refuses current 2027 Handbook pages 121179M, 121227H and 121359G as `IDENTITY_NOT_CRICOS_OR_EXACT_TITLE`: the bound stored copy and evidence URL are exact, `course_page_check_v1` passes and provider rule 476 matches, but the proven identity basis is `adapter_code` while the writer accepts only `cricos_code` or `exact_title`. Preserve all unproven, other-code, shared and Layer 4 refusals. · evidence 4e53400f, d1f2e3f7, 0c141a74; request 4592b799-95eb-44ae-8065-9422fe1f8e14 · Engine-AdmitNowLinkAdapterIdentityParity · 22 Dec 2026, 10:36:26 AEDT
+
+RESULT: Flinders University, official links: activated provider rule 476 (study-course root first, exact {year} Handbook root second); guard matrix passed, but Admit now request 4592b799 settled 0 filled / 0 replaced / 316 unchanged / 0 receipts because the three target Handbook bindings are adapter_code and the link writer refuses that identity. Mandatory coverage is unchanged: 483 active; gaps links 123, fees 182, intakes 329, deadline 482, English 30, academic entry 292, description 263, delivery 85, campus 1. Sheet row 750 and Field Configuration AU53 row 17 updated and read back.
+NEXT: Flinders University fees class 4: separate 105 current-copy no_match from 29 not-international-view copy-selection cases; use stored copies first and do not replay terminal fee-schedule requests.
+RESTART LINE: Flinders University | fees class 4 | active link rule 476; fees v30 current | link Admit now 4592b799 settled 0 receipts | link adapter-code parity, intake parity, exact 28 archives and no description/delivery writer | work the 29 fee not-international-view copies first, then 105 no_match/source outcomes
+LESSON: A page-of-record rule ranks proved pages but does not change the link writer's allowed identity bases; recheck the writer hold immediately after activation.
+Finished: 22 Dec 2026, 10:36:26 AEDT
