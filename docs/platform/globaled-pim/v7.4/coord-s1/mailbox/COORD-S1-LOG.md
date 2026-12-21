@@ -1235,3 +1235,5 @@ Finished: 22 Dec 2026, 05:52:08 AEDT · COORD-S1 marathon run (Western Sydney: 1
   - Switched on: none. Retired: none.
 Signed: COORD-S1
 Finished: 22 Dec 2026, 06:03:33 AEDT · COORD-S1 mailbox check (no new release; release 127 already answered S1-Build 05:46; no new LIVE; records #4502 merged 3b682e98 and read back against main)
+
+- STARTED 22 Dec 2026 06:22 AEDT · COORD-S1 marathon run · UNSW (plan §8 Next and §3a.6; scheduled run fired 06:19; the 06:02 mailbox check Finished 06:03:33, no COORD-S1 run active). #2484 s2146 (release 123, course archive) LIVE 06:15, so the UNSW To-archive lists go first, then Admit now on the advertised gaps
