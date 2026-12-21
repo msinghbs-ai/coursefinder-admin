@@ -2736,3 +2736,18 @@ RESULT: Torrens remains 114 links, 0 2027 fees, 114 dated-intake courses, 0 dead
 NEXT: COORD keeps the two exact hand-offs above. Do not ask FieldConfig to weaken the identity control or repeat the fee-page sweep.
 RESTART LINE: Torrens | links, fees and intakes | v14 HOLD | e00d7a32-062b-437c-b73b-2b190eb6c905 | COORD identity guard and C1 #2390 fee schedule | after guard is live, retest the same 24 cases; otherwise keep v12 and v14 off
 LESSON: A declared cricos_on_page rule is insufficient when extraction cannot compare the printed code with the assigned course; never repair it by excluding the legitimate twin code.
+
+### 21 Dec 2026 11:00:00 AEDT · Torrens 03389E · identity-gate and consumer-exposure supplement
+
+- Fresh re-find for 121236G: `no_proven_page`. The current raw binding remains `bound/read/exact_title` on bfcb4e66, while `stored_copy_identity_v1` returns no identity row.
+- Live `course_page_check_v1` still returns `identity_proof/pass` with `own_code=false`, `names_course=true` and `other_courses_on_page=1`. The signed page prints 099641D, not 121236G. This is an engine identity defect; configuration cannot compare the assigned CRICOS and must not exclude the legitimate twin.
+- Website v3 and Zoho v3 both expose 15 Feb, 31 May and 13 Sep 2027 for each of 102917F, 102918E and 121236G: nine rows total. No correction, activation or replay by FieldConfig.
+- Sheet `Torrens 2027!A328:G328`, university record and lessons updated/read back. Central fee registration/work still zero. Required audits unchanged; gain 0.
+
+BLOCKER · Torrens University Australia · intakes · 3 courses / 9 consumer-visible rows · engine · 53665177-8d96-4134-9cef-abaa645db42c and bfcb4e66-2fde-4219-bc9e-38b8b9f2b696 · COORD → S2-Build · correct through the governed incident route; require assigned-course/printed-CRICOS agreement before v14 retest
+
+RESULT: Torrens v14 remains HOLD 23/24; nine unproved starts confirmed live in Website v3 and Zoho v3; no activation or admission; gain 0.
+NEXT: Torrens only. COORD/S2-Build corrects the incident and identity guard; C1 #2390 still needs the signed 2027 international schedule.
+RESTART LINE: Torrens University Australia | intakes, fees, links, deadline, description, delivery mode, campus | v14 HOLD | e00d7a32-062b-437c-b73b-2b190eb6c905 | COORD/S2-Build identity correction and C1 #2390 | correct the nine consumer-visible rows, deploy assigned-course/printed-CRICOS guard, retest the retained 24 cases; stay on Torrens
+LESSON: Exact-title proof must not pass when the signed page prints a different CRICOS; consumer exposure must be checked before hand-off.
+
