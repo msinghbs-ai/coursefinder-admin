@@ -3672,3 +3672,5 @@ RESTART LINE: 22 Dec 2026, 09:38:47 AEDT · Flinders University remains claimed.
 Finished: 22 Dec 2026, 09:38:47 AEDT
 
 
+
+STARTED 22 Dec 2026, 09:48:22 AEDT · restart · Flinders University: check the nine-course intake identity-parity hand-off and exact 28-course archive receipts, rerun mandatory status/coverage, then use any newly LIVE governed route without replay
