@@ -95,3 +95,5 @@ S2-Build (or S1-Build as integrator) posts here when a fix or route is merged an
 
 
 - ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · official link · 1 (119171D) · L3 guarded refind bound exact own-CRICOS civil page (receipt 440101), but catalogue course_url and Website/Zoho still show the stale electrical page. Provide governed canonical replacement from the verified binding, preserving locks, previous value, receipt and consumer readback · 727d1bae, 0e926838, 440101 · S1-Build official-link canonical writer · 21 Dec 2026, 16:46:16 AEDT
+
+- ENGINE · S3-FIELDCONFIG-2 · RMIT University (RMIT) · fees · 1 · L1/L4 fields_v1 year_not_associated on both international BP366 HTML copies (separate from PDF table fault). “The annual tuition fee for 2027 is AU$48,000.” The 40-line backward check reaches an unrelated 1 January 2022 domestic entitlement paragraph across Fee summary. Adding the exact year_context left the same refusal. Preserve ambiguous table holds and AUD 149,760 total separation · 120992A, e9c4450a / 5b828d10, jobs 56c3a765 and a9f55a0c · S1-Build fee year association · 21 Dec 2026, 16:50:00 AEDT
