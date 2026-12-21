@@ -20329,3 +20329,6 @@ Finished: 21 Dec 2026, 11:20:09 AEDT
 
 RESTART LINE: integrator | 100 §1 + 101 §1 (QA 11:13 CHANGES) | #2457 at 5babad45 (live-dry-run, no automerge); work in progress on s2-build-s2117-scope2-probe 5f30bd51 | DB test over the 95 s limit | split into s2117 + s2117b, run both green, push to #2457, QA re-review, automerge, read back | then #2456 follow-up (reader question to COORD), #2454 follow-up, 101 §2
 Finished: 21 Dec 2026, 11:31:59 AEDT
+
+## (S2-Build, integrator)
+STARTED 21 Dec 2026 11:51 AEDT · restart (11:48 scheduled run) · integrator: #2457 s2117 QA 11:13 CHANGES (the 10:48 run ended at 11:32; taking over from probe 5f30bd51: split DB test s2117 + s2117b, push, QA re-review), then release 102 order
