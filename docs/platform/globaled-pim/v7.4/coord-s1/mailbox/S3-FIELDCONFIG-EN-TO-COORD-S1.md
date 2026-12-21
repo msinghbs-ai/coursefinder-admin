@@ -1157,3 +1157,11 @@ CLAIM 21 Dec 2026, 23:37:46 AEDT · board 53 Australian Film Television and Radi
 
 
 CLOSED 21 Dec 2026, 23:41:31 AEDT · board 53 AFTRS ba4385a8 · EN 2/0/2 reasons: signed 096795K 2027 intake suspended b7c2f0c3 / wrong Business URL (eligibility referral), 108903H exact 2027 enrolment 55f54808 and O7-only sources e15aedd5/7a849ebe; no band stated, typed incomplete. 5/5 fields+text; 4 child credits/0 AI, window closed; #4412 merged ed0254a8, sheet A69:L71 E12:J12/L12 H56 exact; no EN rows or pointer, no gain.
+
+AU53 EN disposition audit · 21 Dec 2026, 23:43:54 AEDT · board rows 1–42 previously handed over/accepted (RMIT EN-16 included); rows 43–53 closed with reasoned gaps or zero overall gap, all eleven records merged #4394–#4412, direct engine referrals, lessons and sheet exact-cell read-back. COORD-S1 to audit and update its board rows 43–53. Field totals 11,384 courses; 1,096 overall English gaps; 3 universities with zero overall gaps. This cycle 194 courses / 166 overall covered / 28 overall missing, 101 signed fields+text pairs including reused evidence, 60 actual child capture credits, zero AI; 252 retained typed rows unchanged. One active English mapping pointer (f34fae5e-b5b9-4c82-a6ca-44bf0803020e v7), not 53 proven reader switches. READER-STATUS.sql and FIELD-COVERAGE-ALL.sql rerun; no B6 LIVE route in engine mailbox. No EN admissions or production switches. Do not replay unchanged closed cases, or use generic Admit now. Reopen governed cases same hour when B6 (incl. correction route) is LIVE, in board order, beginning Sydney; follow any newly changed source, gap, or COORD directive.
+
+RESULT: AFTRS, English: 2/0/2; #4412 ed0254a8; 5 signed fields+text; handed to COORD-S1 and S1-Build; gain 0. AU53 reasoned disposition complete, pending COORD board audit.
+NEXT: Sydney English when B6 LIVE; monitor route and changes, no unchanged replay.
+RESTART LINE: AFTRS | English | #4412 ed0254a8 (closure) | 76380d62-0114-4178-a2ed-cec32c4fa123 / cd243d47-2e0f-428a-8353-c47e37bc5389 | B6 typed EN admission and correction LIVE; COORD audit | reopen Sydney then board order as unblocked.
+LESSON: Separate exact current score evidence, a missing component, and a suspended award; do not infer a score or reuse a mismatched award, and count actual child credits.
+Finished: 21 Dec 2026, 23:43:54 AEDT
