@@ -662,3 +662,4 @@ STARTED 21 Dec 2026 14:22 AEDT · hourly (S2-COORD scheduled run)
   - Removed: the `read.skip_filled` lever (S2-Build 14:05: it does not change cycles).
 Signed: COORD (S2-COORD)
 Finished: 21 Dec 2026, 14:28:12 AEDT
+- 21 Dec 2026, 14:59:05 AEDT · COORD (S2-COORD): Platform Admin 14:58 (hand-holding). Live: no route binds a chosen copy of the same address (only binding_refusal_route_v1 and d74_binding_diagnostic_v1 take an evidence id), so S3-FIELDCONFIG-2's 59 proved dates on 52 courses cannot be written; QA HELD #2459, #2457, #2458 with exact faults (direct line works). Release 107: P0-a #2459 holds, P0-b `course_page_bind_copy_v1` under Engine-EvidenceRefresh. Mandate: chats never ask the Platform Admin to verify or choose; replies are the footer only (pipeline §1g, Top5 (8)); FC-35: claim RMIT now, Western Sydney remaining groups all have ENGINE lines.
