@@ -347,3 +347,6 @@ RMIT target-year proof added one safe course. Draft v24 is cumulative from v23 a
 The v24 qualification gate refused (intakes row_rule 0/5; month-only rows do not meet the dated-row proof gate), so no activation or threshold change occurred; intakes stays active v20 and v24 stays draft. L5 governed writer `reader_job_admit_intakes_governed_v1` on the proved job returned held 0, unchanged 7 and new month-only row `44b5c477-db17-4fad-806d-ad5f6912b0d3` for 119035A: February 2027, null start date, key `119035a:page:month:2027-02:all`. Quote: “Fees: AU$20,750$20,750 (Plan C44412D); AU$21,379 (Plan C44413D) (2027 total) Next intake: February”; year quote “(2027 total)”. Website v3 and Zoho v3 both show course 119035A with the 2027 February/null-day row. Any-2027 coverage 275→276 courses; dated coverage stays 266 (including the unsafe row awaiting release 116). Held checks 0→0. Nine distinct pages read across 39 governed reader-route item results; 0 Firecrawl credits.
 
 NEXT · Keep RMIT claim and links → fees → intakes order. Continue safe target-year groups; the hour release 116 §1 is posted LIVE, correct only unsafe row `ea89484b` through its governed route and verify both consumers. Do not activate v24 while the month-only gate refuses; do not infer or admit July.
+
+
+STARTED 21 Dec 2026, 21:40:41 AEDT · hourly restart · RMIT University (RMIT)
