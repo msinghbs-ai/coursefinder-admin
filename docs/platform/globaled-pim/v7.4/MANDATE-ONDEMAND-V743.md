@@ -10,6 +10,47 @@ It does not rely on any chat's memory. Where they differ, the Platform Admin's l
 
 The design is v7.4.3 (`globaled-pim/v7.4/`).
 
+## 0. THE LOOP: do exactly this, in this order (Platform Admin, 21 Dec 2026 19:33: "complete data gap filled before moving on … clear for any dumb model to follow")
+
+Read this section first. If anything later in this file or in another file seems to say otherwise, this section wins. `<p>` is the university's provider id; `<key>` is your lane key (§3 of `ONDEMAND-PIPELINE-V743.md`).
+
+**One university at a time.** Do not start another university, and do not hand this one to another chat, until step 9 says CLOSED.
+
+**What "complete" means.** Take every course the university **advertises today**: its current course page prints the course's own CRICOS code. Each one has all three of:
+- an official link;
+- a 2027 international fee;
+- a 2027 start date.
+
+The only alternative is a recorded outcome for that field (admitted, held in Layer 4, absent on the page, not offered, or not for international students).
+
+A course the university no longer advertises still needs an outcome, but it is not filled with a value. Examples: an old CRICOS code, an exit-only award, a page that only exists in an old handbook year.
+
+| Step | Do this | Exact call | Done when |
+|---|---|---|---|
+| 1 | **Measure.** Write the "before" line. | `select * from security.gap_closure_summary_v1('<p>')`: admitted and held per field. Then list the codes printed on the university's current course pages (stored `fields_v1` reads of its course-page addresses) and split the courses into **advertised today** and **not advertised**. | Both counts are in your log line. |
+| 2 | **Fresh copies.** | `security.on_demand_open_v1('claude_session', '<reason>', array['<p>'::uuid], '{"direct_reads":N}', null, null)`, then for each course page `security.ondemand_page_capture_v3('<p>', '<url>', '<reason>', 'claude_session', 'direct_first', null, null)`. This costs $0; Firecrawl is used only if the site refuses a plain read. | Pages are stored. A 404 is recorded as "page gone". |
+| 3 | **Look at one live page** in the browser. | Read the page's markup and course data. Note where each field really is: in the visible text, in hidden blocks, or in the page's own course data (JSON). | You can name, for each field, where it sits. |
+| 4 | **Reader configuration**, only if a field has no switched-on reader or the reader is wrong. | `security.uni_adapter_mapping_save_v1` (draft). Read the fresh copies with `public.svc_ondemand_submit_v1('<p>', 'fields_v1', …)` **and** `'page_text_v1'`. Then `security.uni_adapter_mapping_qualify_v2('<p>', <draft>, '<job>', '<reason>', 'sample_only')`. | Every `sample[].verdict` is `ok` or `ok_calendar`, and 0 are contradicting. Then `security.mapping_module_activate_service_v1(…, 'coordination')`. If any verdict is `no_page_text`, run `page_text_v1` and qualify again. |
+| 5 | **ADMIT NOW, straight away.** Never skip this; never use another writer first. | `select public.ondemand_api_v1('<key>', 'admit_now', '{"universities":["<p>"],"fields":["links","fees","intakes","deadline"]}')`. Then every 5 minutes `public.ondemand_api_v1('<key>', 'status', '{"request":"<id>"}')`. | The status shows `settled` or `done`, with counts per field: filled, unchanged, held. |
+| 6 | **Fix each held course** with the table below, then go back to step 5. | | |
+| 7 | **Repeat steps 5 and 6** until a run fills 0 and every course still open has a reason from the table that only a person or S1-Build can act on. | | |
+| 8 | **Check the consumers.** | Open three courses on the Website and in Zoho and confirm the new values are there. | The values match. |
+| 9 | **CLOSED line** in your log, through a records PR with automerge. | Before and after per field. The open courses grouped by reason. Lessons go into `LESSONS-FIELD-CONFIG.md`. | Merged and read back. |
+
+**Held course: what to do (step 6)**
+
+| What you see | What it means | Do this yourself, now |
+|---|---|---|
+| The course is linked to an old handbook year, a research-centre page, a VET or pathway page, or an address that returns 404 | Wrong link | Find the university's current course page that prints the course's own CRICOS code. Capture it (step 2), then `security.course_page_rebind_v2('<course>', '<current url>', 'cricos_code', '<reason>')`. Then step 5. |
+| No current page prints the course's CRICOS code | The university no longer advertises it | Do not fill it. List it in the CLOSED line under **"Not offered: for the Platform Admin in Layer 4"**. |
+| `NO_INTAKE_ROW`, `evidence_pending`, `queue_read` | Not read yet | Step 5 again after a switch-on or a rebind. If it is still held, check the course is linked to the current page. |
+| `fee_list` | The fee is in a central fee list | Run the registered list: `pipeline.svc_pilot_submit_nonce('fee-schedule-etl', '{"mode":"dry_run","schedule":"<key>","provider_id":"<p>"}')`, then the same with `"apply"`. |
+| The fee is printed with **no year** (for example "Indicative annual fee") and the year's fee list does not have the course | The year is not proved (GOLD2) | Do not write it. List the courses for the Platform Admin with the amount and the page. |
+| `identity_unresolved` | The page is not proved to be this course | Rebind, as in the first row. |
+| A call is refused by a safety check, or something only code could fix | Engine fault | One line to S1-Build (`COORD-S1-TO-S1-BUILD.md`), marked P0. Carry on with the other courses. Never work around the check. |
+
+**Never:** wait for another chat; hand the university on; build engine code; write a value whose year or identity is not proved; stop to ask the Platform Admin before steps 1 to 8 are done.
+
 ## 1. What the Platform Admin asked for (verbatim, in order)
 | Time (AEDT) | Words |
 |---|---|
