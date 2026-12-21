@@ -385,3 +385,55 @@ Remaining course codes are 041034F, 041159D, 044792K, 064020M, 074199A, 084734M,
 | 079492M | 2027-03-01 | ebfa0b3e-1a50-40da-858b-126902f3f129 | e6ec3e04-3685-463a-9482-b67cea62f061 |
 | 079261D | 2027-06-21 | 9f1c0b2e-5690-4ca6-949d-51514b454f6c | f0168c45-7c35-4f75-8bce-8c3921afb2c8 |
 | 079261D | 2027-09-13 | f44c0f3a-48fd-40da-93e5-57f78b949ed4 | f0168c45-7c35-4f75-8bce-8c3921afb2c8 |
+
+## 21 Dec 2026, 14:45:48 AEDT · S3-FIELDCONFIG-2 · 58 additional dates on 53 courses including #4233
+
+Rechecked the remaining 124 of the 179 partially or fully dated courses. For 114 current singleton code and URL matches, joined each printed date to active rows. Job 90596c91-e542-4979-9a68-5de034b6947e read 51 earlier-build pages, 37 international. The wider comparison found 48 more partial courses. Excluded domestic readings before submission. Verified the 26 proof rows, audience, exact code, date-role quote, year and lock state on 12 international bindings. Submitted the bound IDs without overrides. Governed job 5fe37d3a-7fd8-4648-bc59-508b386c5c04 admitted 13 and kept 13. Publish acknowledged 12 and readback showed all 13. Independently matched signed stored quotes, Website v3 and Zoho v3 on 064831J (1 March), 097590D (13 September) and 095723A (1 March).
+
+| CRICOS | Date | Intake ID | Evidence ID |
+|---|---|---|---|
+| 064831J | 2027-03-01 | 8bfb1034-0c1b-4691-ae9b-70882d9cf159 | 0340febb-1fd3-4d26-bc71-99dcd0053c42 |
+| 080224K | 2027-03-01 | 2a3f630e-803e-4dc1-8cec-50a3aeb5e75c | 0c9d306d-6d3a-4544-9f74-988a8d8013b6 |
+| 096601C | 2027-03-01 | cc276b6f-e635-4be2-a435-4f58e03ab914 | 2d9e78a1-d2e3-4e1d-8fc6-215ce853d1e2 |
+| 097590D | 2027-06-21 | 9523fafe-ccdf-429b-82ff-e1093c7bf153 | 32657dd4-71c1-45de-91ed-697477acc61c |
+| 097590D | 2027-09-13 | 6f701946-1fa9-4702-a554-e4e2fb7b89f1 | 32657dd4-71c1-45de-91ed-697477acc61c |
+| 095723A | 2027-03-01 | ae2068b8-61cd-4e7c-b689-217548b51187 | 37ef5021-f4ce-471e-b320-d647f9235822 |
+| 061593J | 2027-03-01 | d2b8efcd-3f2f-4be1-837d-68727866db42 | 834f7265-98ea-45a2-ad48-158e84ee6d09 |
+| 109098B | 2027-03-01 | b530a6fb-df77-42fc-ad3f-24a8bfa71467 | acf4859c-f6f0-4436-94e4-eb8a00e67743 |
+| 063546M | 2027-03-01 | c9101943-cabb-427c-a623-338825592ea5 | bb5b1da5-e159-4210-8d01-e325845fa807 |
+| 059714A | 2027-03-01 | 85c15430-8672-43fa-9bb1-5a3ef7f44a8f | bf777c21-8dcb-4a9b-9d71-051a70d008c2 |
+| 057369G | 2027-03-01 | 52dd4843-33df-42f2-9ecd-a683b8d33c41 | ebc18334-50cd-4c12-888a-599543aa1327 |
+| 071442G | 2027-03-01 | deed69ea-8392-404c-846e-29e4bd018ae1 | f8d8d22f-bdb0-406c-a71d-ff09e7c231bf |
+| 083030G | 2027-03-01 | 00118f12-6c9b-4592-a3f4-9c2d0b78a7ba | fae3c009-8316-453c-9ef4-38bc328b725a |
+
+The final ten included two conflicting official addresses. Current job 16fd7c0e and fresh job d054e275 both found 064013K and 111250C domestic, unlike the older readings. The combined candidate list includes 117 previously absent course/date pairs across 105 courses. Of those, 58 are now active on 53 courses and 59 remain unverified on 52 courses. This count of 117 pairs is independent of the 117 historical checks on 55 courses in §4, unchanged before and after. §4b still returns no receipts. All 58 writer IDs are active with their bound evidence. No first fills. University request 5ce59a04 read 0 pages. Child ledger totals are 44 credits on 44 captures and two refusals. All outer windows closed.
+
+### Manual work for Build to remove
+
+- Checked all remaining bindings against signed results, including eight old international flags that failed under the active reader (8f1952f8). Refind preview said already_proven on all 36. Matched crawl IDs to stored evidence, checked 26 exact single codes and uncut copies (baef3721), then checked the audience separately (fd8a154a). All 26 were domestic. Ten existing captures below prevented another request. No locks bypassed or states edited.
+- 085662C · 59f3e198-b275-4530-91d0-9406cefebffa · 2026-12-18 10:06:14.482628+00
+- 074452D · 8bc13e0d-986e-49f7-918b-89fef26cfb3c · 2026-12-18 10:06:14.482628+00
+- 042014B · 4a94eaea-df5d-4751-92b7-47a5e717cf7e · 2026-12-18 10:06:14.482628+00
+- 110879G · 42dd2b0a-e79c-4b51-aeea-2f8cc6e40ead · 2026-12-18 10:06:14.482628+00
+- 095724M · 0d658b22-9f76-4e0c-8642-747e9a0d6cd8 · 2026-12-18 10:06:14.482628+00
+- 103728C · 32991025-23ce-43ae-ac42-a678d80cd8a2 · 2026-12-18 10:06:14.482628+00
+- 086124K · b8b52fd5-54da-44e6-bf1e-e64976cd1e12 · 2026-12-18 10:06:14.482628+00
+- 110869J · 4bd8c47c-19b7-41e0-9231-e830c0321606 · 2026-12-18 10:06:14.482628+00
+- 088714E · f9deaeca-f319-4656-8cf8-b9b93f5f60bf · 2026-12-18 10:06:14.482628+00
+- 041105G · aa8114ba-1824-4fd6-86a2-940d0da800b1 · 2026-12-18 10:06:14.482628+00
+
+- Compared open absence records to signed codes before copying into the register. 34 checked copy-specific no-source outcomes, six deadlines and 28 academic entry cases. Kept India and Nepal policy separate across 56 country rows. Preserved existing proof, formulas and holds. Other outcomes require further verification. Excluded these mismatches.
+- 041035E · deadline · printed 107743E · cac820d5-bedc-4aa3-9891-f51b89a27595
+- 079495G · deadline · printed 111601G · a44cc3f2-fc70-4c3d-acf7-2e0635d8df33
+- 082919G · deadline · printed 018941G · 01b4784a-e5b8-4598-aad1-92f6fda931e0
+- 085508B · deadline · printed 085507C · 16e12d55-9659-436c-9d0c-0ba31506c339
+- 096605K · deadline · printed 111857E · 5afcdcf8-d7d5-4edc-bfa7-4a8dd9641c37
+- 111859C · deadline · printed 121432C · 68801840-1527-48b9-8180-f9f047925a5e
+- 096605K · entry_requirements · printed 111857E · 5afcdcf8-d7d5-4edc-bfa7-4a8dd9641c37
+- 085508B · intakes · printed 085507C · 16e12d55-9659-436c-9d0c-0ba31506c339
+
+### Area checks
+
+306 active distinct CRICOS registrations, levels, durations and campus coverage. 257 official links. The proof query returned only refusal reasons. No new provider pattern passed a change case. The 14 link cases separate into ten archives, two generic pages and two domestic selections. No retry of 050308K. Fees 179, dated intakes 179, deadlines 0, English 295, entry 131, descriptions 214, delivery 253. No evidence supported a new cumulative draft through §1a. Delivery job 0b389d46-ad20-4004-9dd9-29ce0a5898d5 held per FC-34 despite 6/6 completed, no registered delivery cases in v34 or on-demand route. Two additional course-owned description reads returned read_meta, one with duplicate degree wording. 27 active scholarships, 23 published, two open Layer 4 items. Homepage read is promotional and logo absent. International enrolment true. Two accepted 2027 rankings are linked in ranking.observations. Route owners and tests are in the lane mailbox.
+
+Claim remains open. The next check is evidence selection for the remaining 52, then the B1 run once verified live. Compare exact active dates, not historical check volume.
