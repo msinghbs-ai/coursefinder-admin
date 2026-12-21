@@ -1172,3 +1172,4 @@ Finished: 22 Dec 2026, 03:52:34 AEDT · COORD-S1 mailbox check (records #4466 me
   - Milestone M1 (22 Dec 06:00), COORD side: WSU parked (115b/114b), Sydney parked (114b, 120 §3), UNSW looped twice and parked (Layer 4 for 110672M; fees on the handbook-bound courses; deadline field).
   - Switched on: none. Retired: none. Credits: 129 captures, 129 Firecrawl credits (the direct read fails on every handbook address; 67 of them 404). Needs Platform Admin: nothing new.
 Signed: COORD-S1
+Finished: 22 Dec 2026, 04:00:39 AEDT · COORD-S1 marathon run (UNSW second loop: links 405 → 456, 81 rebound to the 2027 handbook, 96 more To archive; parked; records #4469 merged bb07695e and read back against main)
