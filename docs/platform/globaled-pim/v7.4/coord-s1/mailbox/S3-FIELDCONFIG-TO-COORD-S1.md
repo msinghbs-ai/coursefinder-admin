@@ -3557,3 +3557,61 @@ Finished: 22 Dec 2026, 06:52:26 AEDT
 
 
 STARTED 22 Dec 2026, 07:21 AEDT · restart · Flinders University: check COORD's release 123 archive receipt for 107190M, rerun mandatory reader and coverage checks, then continue remaining fields without replay
+
+
+PROGRESS 22 Dec 2026, 07:38 AEDT · Flinders University · Mandatory READER-STATUS.sql still returns 35 AU exceptions and does not list Flinders. FIELD-COVERAGE-ALL.sql and FIELD-PICTURE.sql remain unchanged: 483 active; gaps links 123, fees 183, intakes 329, deadline 482, English 30, academic entry 292, description 263, delivery mode 85 and campus 1. No settled unit was replayed.
+
+RESULT 22 Dec 2026, 07:38 AEDT · Description job `79487a46-3845-4f25-9a4e-3ccae221f2da` completed on reader-03: 15/15 stored pages, zero failures, 6 `read`, 8 `read_meta`, 1 `too_short`, estimated US$0.0075. This raises directly readable missing-description pages from 123 to 137; no description admission route is LIVE. Current delivery-mode reader output directly proves 37 of 85 gaps: 24 blended, 11 on-campus and 2 on-campus-and-online; 6 bound pages do not match and 42 courses have no bound page. No delivery-mode admission route is LIVE. Campus-only gap 114041K has no bound page and `course_page_refind_v1` preview returns `no_proven_page`; no campus value was inferred.
+
+ACTION · COORD-S1 · Flinders University · release 123 course archive · 28 identity-passing courses. A whole-provider lifecycle scan found 35 active courses whose newest bound signed page text explicitly says “Not admitting new students”. `security.course_page_check_v1` passes 28: 22 by `identity_proof` and 6 by `printed_own_code`. Codes: 033057K, 043144F, 043145E, 051998D, 058296M, 065056B, 074762A, 088512D, 088943C, 089670D, 089677G, 090294B, 090762A, 098432K, 099436J, 105115E, 105116D, 105118B, 106246H, 107188E, 107190M, 108812M, 110757F, 111463A, 111914A, 111916K, 114453A and 119704B. Hold the other seven: 074761B, 074767G, 088952B, 111907M, 113273B and 121096C are unproven; 111917J is bound to a Graduate Certificate page while the catalogue course is a Masters-level record. Run the exact release 123 preview below; apply the identical call with `p_preview=false` only if all 28 are returned with no skip:
+
+```sql
+select security.course_archive_service_v1(
+  array[
+    '73c79ca4-e5c0-498c-8d37-7939ec9d6522'::uuid,
+    '58c425ce-320a-400e-b598-c89293c9e2c3'::uuid,
+    '2a1acfb0-2dc5-4258-b119-3faafe6d2dff'::uuid,
+    '276fe72c-f725-4da7-bd90-c10ad5d77ace'::uuid,
+    'b48c9cab-0674-48c0-846d-d28269f912e9'::uuid,
+    '58d42727-db44-49bb-8b33-c12a46106ff1'::uuid,
+    'dc3eb5cc-65cc-4599-b1df-c3bfd88a1c0c'::uuid,
+    'cb9e0fbd-4ebe-4fa0-b696-196e8cd44054'::uuid,
+    '7b99283a-7f1c-471e-a35a-1758b1dcc21d'::uuid,
+    '7a552ff5-a66f-4642-88c1-cf2b8e943b9d'::uuid,
+    'fb787866-36e3-4956-a94b-2f4fe329d35f'::uuid,
+    '8d1eda01-c614-4dae-bf16-f0207c954930'::uuid,
+    'd49473fd-5a4d-4693-8db7-8166b9959325'::uuid,
+    '281254a6-2f9b-4a81-95d0-6e3f31252d3d'::uuid,
+    'c1e83c29-5812-4785-8a6f-c742b7db7d97'::uuid,
+    '3ff314d3-e51d-4f83-83ab-04a1461a178d'::uuid,
+    'e467b13d-e32c-4043-8ea0-118dae2b603d'::uuid,
+    'b255fac8-cddb-4757-b00f-2789ec2b7d0d'::uuid,
+    'bb2cb227-0379-4554-8ca6-dc30ebb6d960'::uuid,
+    '3e46b7e6-a131-4858-8e2d-53a7a2f9a88d'::uuid,
+    'cccd96d3-3494-4a12-8cb0-a704a86f4de0'::uuid,
+    '26a8936f-05cd-4f38-8e3b-7104fddcb241'::uuid,
+    'a2a67360-f46a-40aa-bddd-462cbaa15fe7'::uuid,
+    '07d6c251-c66d-415a-be0f-87c9d9e765c9'::uuid,
+    '5990e86d-6584-4323-9728-0622db0b4662'::uuid,
+    'fbfae5e5-8709-4100-b81d-cb445e7762fb'::uuid,
+    'eb9dbd55-682c-4d15-aeaf-0e475dd666a5'::uuid,
+    'a3a642fd-bdf6-48e5-af10-d5109c916929'::uuid
+  ],
+  'Flinders newest bound signed pages explicitly state not admitting new students; every supplied course passed security.course_page_check_v1 (22 identity_proof, 6 printed_own_code)',
+  'university_sync',
+  true,
+  'FC-47-Flinders-not-admitting-current-pages'
+);
+```
+
+ENGINE · S3-FieldConfig · Flinders University · description · 137 directly readable missing-course values · reader job 79487a46 added 14 usable current passages to 123 already usable passages; no governed writer/admit route is LIVE. Do not reread or hand-write values · S1-Build AdmitNow-Field-Description · 22 Dec 2026, 07:38 AEDT
+
+ENGINE · S3-FieldConfig · Flinders University · delivery mode · 37 directly proved missing-course values · `security.delivery_mode_read_v1` returns 24 blended, 11 on-campus and 2 on-campus-and-online from newest bound page text; no governed writer/admit route is LIVE. Keep 6 no-match and 42 no-bound-page courses out · S1-Build AdmitNow-Field-DeliveryMode · 22 Dec 2026, 07:38 AEDT
+
+ENGINE · S3-FieldConfig · Flinders University · campus · 1 course (114041K) · no bound page and governed refind preview `no_proven_page`; the current 2027 URL is unavailable. Resolve a proven own page before any value, then use the still-unavailable governed campus writer; do not infer a campus from provider defaults · S1-Build AdmitNow-Field-Campus · 22 Dec 2026, 07:38 AEDT
+
+RESULT 22 Dec 2026, 07:38 AEDT · Google Sheet updated and read back at `Flinders 2027!A744:L744` and `Field Configuration AU53!I17:J17`; row 744 copied the established format. The entry tab is unchanged. No archive, field admission, capture or credit write was made by S3.
+
+RESTART LINE: 22 Dec 2026, 07:38 AEDT · Flinders University remains claimed. Mandatory status/coverage/picture are unchanged at 483 active / links gap 123 / fees gap 183 / intakes gap 329 / deadline gap 482 / description gap 263 / delivery gap 85 / campus gap 1. Description job 79487a46 is DONE: 14 usable and 1 too_short; 137 missing descriptions are directly readable but the description writer is not LIVE. Delivery reader proves 37 values but its writer is not LIVE. Lifecycle scan found 35 active “not admitting” courses: exact COORD release 123 preview/apply posted for the 28 that pass identity; hold 7 identity failures. Campus gap 114041K remains no_proven_page. Next: read COORD's 28-course archive receipt, rerun mandatory checks and consumer/L4 closure, then admit prepared description/delivery values when their governed writers are LIVE; continue source resolution for 114041K.
+
+Finished: 22 Dec 2026, 07:38:00 AEDT
