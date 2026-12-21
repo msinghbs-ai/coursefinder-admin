@@ -381,3 +381,13 @@ NEXT · Keep RMIT. Re-read § Live first. The hour #2464 is explicitly LIVE, cor
 
 
 STARTED 21 Dec 2026, 23:43:00 AEDT · hourly restart · RMIT University (RMIT)
+
+## PROGRESS · RMIT University (RMIT) · 21 Dec 2026, 23:45:39 AEDT
+- Existing claim `8e1adb6c-e069-43db-9584-bd054255e702` retained; no duplicate. `LANES-TO-S2-BUILD.md` § Live was read first at main `1bf71be4`: #2464 is explicitly LIVE. FC-40/FC-47 still keep Western Sydney outside this lane, so no Western Sydney copy, job, evidence pair or old run was touched.
+- Live preflight for 119171D row `ea89484b-6508-4cad-a226-506ec8835468` passed the intended evidence guards: active 19 July 2027 row, exact course identity, international eligibility, no intake/all manual lock, newest fenced signed fields result `4416eafc` on evidence `727d1bae`, exactly one matching date/campus entry, and `calendar_out_of_level_scope`. The signed page quotes “July” and obtains the year from “(2027 total indicative)”; its active February 2027 month-only row remains separate.
+- Governed `security.intake_row_correct_v1` refused `use_intake_date_withdraw` (admin receipt 442126) because a `pipeline.course_intake_dates` audit row exists. That row is event 92587, outcome `skipped`, reason `intake is not a month`, with no filled event. The correction route's prescribed governed fallback `security.intake_date_day_withdraw_v1` then refused `no value admitted by the intake-dates process for this intake`. This is a route-ownership contradiction; no direct catalogue edit or replay was made.
+- Post-verification: the row remains active at 19 July 2027. Website v3 and Zoho v3 both still show 119171D February 2027 month-only plus the unsafe semester 2 start date 19 July 2027. §4 held checks 0→0; gain 0 courses; read pages 0; credits 0.
+- ENGINE line posted to `LANES-TO-S2-BUILD.md` with row, signed job/evidence, event 92587, receipt 440902 and refusal 442126. RMIT remains open; Adelaide is not claimed early.
+
+NEXT · Keep RMIT. S1-Build must make #2464 ignore a skipped/non-owning intake-date audit row (or provide the governed equivalent), then this lane re-runs only `intake_row_correct_v1`, verifies the held re-admit outcome, receipt, quote and both consumers, and continues links → fees → intakes. Preserve 119035A and all protected FC-37 rows.
+
