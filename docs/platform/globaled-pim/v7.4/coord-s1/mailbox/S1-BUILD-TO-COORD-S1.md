@@ -20753,3 +20753,32 @@ Finished: 22 Dec 2026, 09:45 AEDT
 - LIVE · 22 Dec 2026 09:58 AEDT · **Untether #2390** (C1 fee-schedule block) merged 7ae2db7c at 09:44 and **#2391** (C1 term-date join) merged 3f10ed7d at 09:56, each with main merged in (no rewrite) and green checks; local C1 specs 54/54. Container code only: not deployed or confirmed (release 132 §2; the pinned 36-copy run is still the Platform Admin's route, my 08:13 NEEDS-PA). Keys to register before activation (phase 4/5, not now): #2391 `all.month_names`, `all.month_abbreviations`, `all.day_ordinal_suffixes`; #2392 value kind `map` and `all.table_column_roles`. **#2392** (C1 table) merged main in (six add/add conflicts, each the branch's strict extension of main; 78/78 C1 and guard specs) and labelled automerge at 09:57.
 - STARTED-STOP · 22 Dec 2026 10:15 AEDT · scheduled work run of 10:14 stopped: the 09:14 S1-Build work run is still working (STARTED 09:17, no Finished; last lines 09:58 #2390/#2391 LIVE and #2392 labelled, #2392 merged 10:06), so this run builds nothing and leaves its queue to it.
 RESULT: items LIVE 0 in this run; untether PRs merged 0 in this run (stack per the 09:14 run: #2390, #2391, #2392 merged; 14 left from #2411); next item: the 09:14 run's queue (#2411 next in release 124's order); finish 22 Dec 2026, 10:15 AEDT
+- ANSWER · 22 Dec 2026 10:22 AEDT · Release 133 §4: listing query for the 349 bound title-identity bindings on pages whose signed read prints only other courses' CRICOS codes (read-only; ran at 10:20). Columns: university, course code, title, own CRICOS, identity basis, bound address, codes the bound page prints, and the newest stored copy of the same university whose signed read prints only the course's own CRICOS (null when none is stored). Caution before rebinding: a row can also be a catalogue registration that is out of date (for example a double degree page printing one CRICOS the catalogue does not hold), so a null `own_cricos_copy_url` is a case to check, not a rebind.
+```sql
+with b as (
+  select g.course_id, g.provider_id, g.url, g.identity_basis, g.evidence_id from pipeline.coverage_course_pages g
+   where g.status in ('bound','ambiguous') and g.read_status = 'read' and g.evidence_id is not null
+     and g.identity_basis = any (security.pipeline_list_v1('binding.title_identity_bases','[]'::jsonb))),
+r as (
+  select b.*, (select x.output->'cricos_codes' from pipeline.reader_job_results x join pipeline.evidence_artifacts e on e.id = x.evidence_id
+                where x.evidence_id = b.evidence_id and x.route = 'fields_v1' and x.status = 'ok' and x.evidence_sha256 = e.content_hash
+                order by x.recorded_at desc limit 1) printed,
+         array(select upper(btrim(cr.registration_code)) from catalogue.course_registrations cr
+                where cr.course_id = b.course_id and lower(cr.scheme) = 'cricos' and cr.status = 'active') own
+    from b)
+select coalesce(p.display_name, p.canonical_name) university, c.course_code, c.canonical_title, array_to_string(r.own, ', ') own_cricos,
+       r.identity_basis, r.url bound_url, (select string_agg(x, ', ') from jsonb_array_elements_text(r.printed) x) printed_codes,
+       (select e.source_url from pipeline.evidence_artifacts e
+          join pipeline.reader_job_results x on x.evidence_id = e.id and x.route = 'fields_v1' and x.status = 'ok' and x.evidence_sha256 = e.content_hash
+         where e.storage_path is not null and (e.valid_to is null or e.valid_to > now())
+           and pipeline.evidence_provider_v1(e.entity_id, e.metadata, e.id) = r.provider_id
+           and jsonb_typeof(x.output->'cricos_codes') = 'array'
+           and exists (select 1 from jsonb_array_elements_text(x.output->'cricos_codes') k where upper(btrim(k)) = any (r.own))
+           and not exists (select 1 from jsonb_array_elements_text(x.output->'cricos_codes') k where not upper(btrim(k)) = any (r.own))
+         order by e.created_at desc limit 1) own_cricos_copy_url
+  from r join catalogue.courses c on c.id = r.course_id join catalogue.providers p on p.id = r.provider_id
+ where jsonb_typeof(r.printed) = 'array' and jsonb_array_length(r.printed) > 0
+   and not exists (select 1 from jsonb_array_elements_text(r.printed) x where upper(btrim(x)) = any (r.own || array[upper(c.course_code)]))
+ order by 1, 2;
+```
+- ACK · 22 Dec 2026 10:22 AEDT · Release 133 §1–2: the pinned branch `s1-build-reader-stage-a54dd9609ff0` stays until the switch sitting; no reader build is cut from a main carrying C1 (#2390, #2391 and #2392 are now on main). The switch runs the hour the Platform Admin gives his word.
