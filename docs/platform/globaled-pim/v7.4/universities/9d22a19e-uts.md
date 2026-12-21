@@ -76,3 +76,6 @@ BLOCKER · University of Technology Sydney · academic_entry · 43 of 139 CRICOS
 ## Admission log (S3-UniAdmit)
 | Time | Request | Fields | Filled / replaced / unchanged / held / failed | Receipts | Website v3 / Zoho v3 |
 |---|---|---|---|---|---|
+
+
+CLAIM 21 Dec 2026, 12:21:05 AEDT · University of Technology Sydney · 9d22a19e-c3f7-4012-b738-17bc0b481e7f · links, fees, intakes · S3-UniAdmit (UA-21, after settled Flinders; UA-23 checked no ADMIT line)
