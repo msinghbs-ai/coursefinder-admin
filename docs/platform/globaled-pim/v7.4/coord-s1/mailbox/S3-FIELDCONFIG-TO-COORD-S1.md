@@ -3009,3 +3009,14 @@ RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intak
 
 
 STARTED 21 Dec 2026, 15:50:00 AEDT · restart · resume UNSW from the non-Handbook identity audit; reconcile FC-35 and #2457/#2458/#2460/copy-binding releases, then continue the remaining no-proven-page link cohort
+
+
+## UNSW stored-sitemap successor-code audit · 21 Dec 2026, 16:01:21 AEDT
+
+RESULT · Mandatory close pictures are unchanged: 648 courses; links 243 gaps and 405/56/38/149 field classes; fees 368 gaps; intakes 206 gaps. Fresh refind applied one exact 2027 CRICOS-proved page for 085777C (evidence ff737db5, receipt 440022), but Website v3 and Zoho v3 still return the old study URL, so it is not a canonical gain. Ten exact-name current study URLs already stored were excluded because their signed copies prove successor/different CRICOS: 000947D→110653C, 001917B→110685F, 006681K→106822C, 081431F→110686E, 085131G→088865A, 085132G→088867K, 085167G→110684G, 085468E→109016J, 088868J→110671A, 110675H→110674J. No capture, no synthetic identity, no no-source outcome and no admission.
+
+SHEET · UNSW 2027 row 1099 and Field Configuration AU53 row 8 updated. Confirmed gains stay 41; receipt 440022 is recorded as writer/consumer pending.
+
+LESSON · An exact-name current URL can be a successor registration. The signed printed CRICOS decides; a guarded rebind counts only after canonical and both consumers agree.
+
+RESTART LINE: UNSW Sydney | all areas, links + fees + intakes first | fees/intakes active v28; rule 460 active; HDR calendar recorded; mandatory close pictures current | +4 fees; 3 prior verified 2027 rebinds; fresh refind applied 085777C→2027/2651 receipt 440022 but consumers still old; 10 exact-name current study pages proved successor/different CRICOS and stayed held; 0 canonical gain | #2457/#2458 under review; #2460 new head e57e5942 under review, none LIVE; classifier/applicability and capture-parity lines open | continue remaining no-proof stored-sitemap candidates; do not bind successor codes, use REVIEW heads or count receipt 440022 as admission; retest 110672M only when #2458 LIVE and 106117F only when #2460 LIVE
