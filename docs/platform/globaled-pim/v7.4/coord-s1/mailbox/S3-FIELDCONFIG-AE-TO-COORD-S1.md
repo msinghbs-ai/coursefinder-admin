@@ -1105,3 +1105,6 @@ RESTART LINE: Griffith University | academic entry (India/Nepal/global separatel
 
 
 - CLOSED 21 Dec 2026, 21:09:27 AEDT · Griffith University · academic entry · gain 0 · blockers 144 (80 selected-country engine/no-route, 38 other typed AE source no-route, 26 identity/source) + 6 To archive. 276 active /126 any/150 missing unchanged; explicit IN 0, NP 0, country-null 631 (incl. domestic). All exact 150 gap keys and 450 separate register actions (Griffith entry 2027 A727:L1176 5,400/5,400 values and summaries G6/J6/G38) in record 4c58a973; all 39 fresh captures, 39 child credits/0 AI, both windows closed, 95 null+8 linked refind previews. 18 newly recovered exact current own-code international sources via f9fc09ee; 6 old codes in To archive, no manual state change. v15 unchanged fees/intakes; no AE draft/test qualification/activation/admission. Read backs and §4f in university record. Main lane: 0100412 exact current own code at 1620 a9ab4223, 1619 shell; preserve location=intl and correct pattern through governed config, not AE rebind. B6 and selected-country proof prerequisite. Macquarie 149 link leads heading a225d5b3. Lesson facb6df1. Next first open AE board row.
+
+
+CLAIM 21 Dec 2026, 21:09:42 AEDT · University of Wollongong · 62e61a02-9fcb-4c5e-bb11-1c43bed6eee6 · academic entry only (India, Nepal, global separate) · S3-FieldConfig-AE
