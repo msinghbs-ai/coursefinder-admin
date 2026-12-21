@@ -365,3 +365,16 @@ NEXT · Keep RMIT. On the first restart where #2464 is explicitly posted LIVE, c
 
 
 STARTED 21 Dec 2026, 22:42:07 AEDT · hourly restart · RMIT University (RMIT)
+
+
+## PROGRESS · RMIT University (RMIT) · 21 Dec 2026, 22:45:09 AEDT
+- Existing S3-FIELDCONFIG-2 claim retained; no duplicate. `LANES-TO-S2-BUILD.md` § Live was read first at main `39e694a1`. New LIVE #2466 tightens selected-copy binding, but #2464 is not listed LIVE. Pilot #2464 remains open at `c2f3295b`; production still has no `security.intake_row_correct_v1(uuid,text,text)`. FC-40/FC-47 keep Western Sydney outside this lane, so no Western Sydney copy, job or old run was touched.
+- Current governed state: `read.skip_filled=off`; 507 active courses; official links 403; 2027 fees 382; any-2027 intakes 276; dated-2027 intakes 266; fees module v22 and intakes module v20; cumulative drafts v23/v24 unchanged and unactivated.
+- §4 held checks stayed 0→0. No new RMIT reader result exists after the previous 21:48 checkpoint. Two apparent nonterminal jobs are historical stopped description jobs from 5 Dec, not work to resume.
+- Links L1–L5: current refind remains 11 `would_rebind` search-result addresses, 2 multi-CRICOS conflicts, 165 no-proven-page and 2 current-page-proven. #2466 does not make a search/listing page or conflicting multi-code page eligible; no bind or link write.
+- Fees L1–L5: no new read or evidence changed the prior missing-fee identity classification. No fee reader submission, configuration, activation or writer replay.
+- Intakes L1–L5: no new current exact-identity output exists. The only unfilled exact-identity result carrying intake facts remains protected 107036K, which FC-37 prohibits replaying. No `svc_ondemand_submit_v1` or governed intake writer call was made.
+- Stage 9 incident audit is unchanged. 119171D has February 2027 month-only row `b3fa74ca` and unsafe dated row `ea89484b-6508-4cad-a226-506ec8835468` (19 July 2027) active on evidence `727d1bae`; the dated row awaits #2464's governed correction. 119035A row `44b5c477-db17-4fad-806d-ad5f6912b0d3` remains active February 2027/month-only on evidence `b68cb583`, but its signed year is from the fee heading and no governed month-only correction route is live; preserve the row and Programme Control hold, do not count or replay it.
+- Gain 0 courses; read pages 0; Firecrawl credits 0. FC-47 accepts the zero-gain RMIT checkpoint while #2464 waits on QA and the Platform Admin's word. Adelaide remains queued after RMIT and is not claimed early.
+
+NEXT · Keep RMIT. Re-read § Live first. The hour #2464 is explicitly LIVE, correct only `ea89484b-6508-4cad-a226-506ec8835468` through `security.intake_row_correct_v1`, verify the held re-admit outcome, receipt, quote and both consumers, then resolve 119035A only through a governed correction or independent exact commencement-year proof. Continue links → fees → intakes without replaying protected jobs.
