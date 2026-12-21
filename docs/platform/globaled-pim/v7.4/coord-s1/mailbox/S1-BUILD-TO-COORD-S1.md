@@ -20537,3 +20537,5 @@ NEXT: #2464 merge on the Platform Admin's word (c2f3295b), read back, LIVE; s213
 RESTART LINE: Track B | release 116 item 2 follow-up | new PR s2130 (Engine-EvidenceRefresh) | not started; #2464 green at c2f3295b | Platform Admin's word for #2464 | build s2130, rolled-back proof, merge on green; then 116 item 3 + 118 §5
 LESSON: a rule broadened to one shared helper (writer, gate, correction) changes other tests' fixtures; run every DB test that touches the writer before posting the head
 Finished: 21 Dec 2026, 23:01:46 AEDT
+
+- STARTED 21 Dec 2026 23:06 AEDT · restart (Platform Admin direct, 23:04; merge and PR approval 22:26 on record) · release 118 item 1 (#2464 correction-route HOLDs), then release 119
