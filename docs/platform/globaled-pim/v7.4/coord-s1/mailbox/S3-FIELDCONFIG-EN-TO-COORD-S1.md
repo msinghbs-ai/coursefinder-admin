@@ -1154,3 +1154,6 @@ CLAIM 21 Dec 2026, 23:35:03 AEDT · board 52 UQ College Limited (4d6daad6) · EN
 
 CLOSED 21 Dec 2026, 23:37:46 AEDT · board 52 UQ College 4d6daad6 · EN 4/4 overall, component/level reasons for all four; 9 retained EN rows hash unchanged. 5/5 current fields+text 0 credits/AI; four registrations insufficient for five positive gate, raw typed incomplete; no pointer or rule. #4410 merged b10f18dd; sheet E12:J12/L12 A61:L65 H55 exact; B6 not LIVE.
 CLAIM 21 Dec 2026, 23:37:46 AEDT · board 53 Australian Film Television and Radio School (ba4385a8) · EN only.
+
+
+CLOSED 21 Dec 2026, 23:41:31 AEDT · board 53 AFTRS ba4385a8 · EN 2/0/2 reasons: signed 096795K 2027 intake suspended b7c2f0c3 / wrong Business URL (eligibility referral), 108903H exact 2027 enrolment 55f54808 and O7-only sources e15aedd5/7a849ebe; no band stated, typed incomplete. 5/5 fields+text; 4 child credits/0 AI, window closed; #4412 merged ed0254a8, sheet A69:L71 E12:J12/L12 H56 exact; no EN rows or pointer, no gain.
