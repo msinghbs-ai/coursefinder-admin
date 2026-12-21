@@ -872,3 +872,5 @@ LESSON: Class 2 is not signed admissibility; existing non-null links can have a 
 Finished: 21 Dec 2026, 11:00:12 AEDT
 
 STARTED 21 Dec 2026, 11:21:22 AEDT · restart · fresh mandates, mailbox and handed-on university record; check outstanding requests and run eligible whole-university admissions, verify receipts and both consumers
+
+CLAIM 21 Dec 2026, 11:22:04 AEDT · Alphacrucis College · cb666a5e-3874-45b9-9e77-588cd9f750ab · links, fees, intakes · S3-UniAdmit (resume handed-on record; reconcile for closure with explicit blockers before UA-20)
