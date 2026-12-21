@@ -1004,3 +1004,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
 
 STARTED 21 Dec 2026, 17:20:40 AEDT · restart · read current mandates, board, academic-entry checkpoint and live coverage; resume claimed/handed-on university, prove separate country/course scope or record exact blockers
+
+CLAIM 21 Dec 2026, 17:23:38 AEDT · Australian National University (ANU) · e47a940d-186f-4a17-bb22-2b794b73248c · academic entry (India, Nepal, global separate) · S3-FieldConfig-AE · reclaim AE-81 HANDED-ON, exact variant/current source map and blockers
