@@ -80,3 +80,24 @@ AE: 279 international/all, 74 international/all min-grade courses, zero named-co
 - BLOCKER · RMIT University · english · 507 reader scope (9 gaps overlap) · no-route · f317a954 (35 prior exact direct cases 0 both flags), candidate 53246/f23c37d7 shared by 098980D and 113706D · COORD/S2-Build · release94(b) proof wording, 102 §2 QA PASS, five exact singleton positives + strict controls and admission route
 - BLOCKER · RMIT University · english · 519 overall-present empty component rows (15 IELTS,256 TOEFL,248 PTE; not all necessarily printed) · engine · release104 §2 / live coverage on 21 Dec · COORD/S2-Build · partial-band eligibility plus exact same-test source proof; no inference
 - Next: RMIT English evidence/gap work recorded with blockers, no draft. Main lane still owns two non-English pointers; await COORD closure audit/confirmed closure before next university (Flinders), unless #2456 QA or exact candidates change; never replay.
+
+## S3-FIELDCONFIG-2 · 21 Dec 2026, 15:03 AEDT · FC-35
+
+RULE-SET · RMIT University (RMIT) · all.course_page_preference · `^https://www[.]rmit[.]edu[.]au/study-with-us/levels-of-study/[a-z0-9-]+/[a-z0-9-]+/[a-z0-9-]+-([a-z]{2}[0-9]{3}|c[0-9]{4}|bp231ost)/?$` · previous none · rule 461, 10 pass / 2 refused before and after · 21 Dec 2026, 15:10 AEDT
+
+FC-35 · Reconciled all 82 historical LINK_NEEDS_PAGE_OF_RECORD courses (outside the current 24-hour window). 81 already have a URL on the same address as their binding. The one missing URL, 103225D, and separate 074927G now preview current_page_proven instead of ambiguous. Layer 4 items d1489692 and 04b846aa remain pending so no apply. Three exact-title keys print other codes. D74 yields 11 same-URL rebinds and no new URL, before and after. Held checks 31 at claim. No gain claimed for configuration. Western Sydney 52 pairs remain intact.
+
+§1f proof (signed evidence ID, course, before → after, D74 page-role guard after)
+
+- ceb537da-7868-4e60-b0b1-ddadc4c8699e · 012959A · pass → pass · course parent
+- 340b30ba-ca5f-43eb-b408-b702ad892449 · 061154K · pass → pass · course parent
+- 148df642-d613-40db-a752-a6d105299e74 · 061260G · pass → pass · course parent
+- 5cb18bf2-7451-4907-a73c-70502174d8a2 · 074927G · pass → pass · course parent
+- fd190971-5849-42be-8df1-9bd7f3dc5999 · 094157A · pass → pass · course parent
+- 27b83d54-5127-4d9b-abf2-62e1af77f14a · 103225D · pass → pass · course parent
+- 6d927be2-cd40-4a59-81b7-ae7143141ebf · 103225D · refuse → refuse · LINK_NOT_PAGE_OF_RECORD
+- b1f8da2e-cdb8-40bb-b53d-8d7ab6838739 · 103390B · pass → pass · course parent
+- ef607aaa-98b5-4a3c-b3e7-600f2d3e0b37 · 103765J · pass → pass · course parent
+- 012a7cb7-5e96-4217-bbd4-1a586299de2d · 104848J · pass → pass · course parent
+- 7834d1a6-ce92-4950-bb49-2041ee11f10e · 107251C · pass → pass · course parent
+- c565dc51-0f3d-4d7c-9e42-f69f78c76f42 · 119171D · refuse → refuse · shared page, different printed identity kept out
