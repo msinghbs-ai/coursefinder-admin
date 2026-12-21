@@ -1351,3 +1351,4 @@ CLOSED 22 Dec 2026, 06:11:21 AEDT · University of New England · academic entry
 RESTART LINE: University of New England CLOSED with blockers | academic entry | no own AE draft, v30 intakes unchanged | 39e13f04 signed country fragments; bcff0dde entry_tables_v1 proven=false | COORD B6/Layer4 | take next first open board row (verify).
 CLAIM 22 Dec 2026, 06:11:48 AEDT · James Cook University · fe6af182-f5ca-4a3c-bfb4-b0773ff1b113 · academic entry (India, Nepal, global separately) · S3-FieldConfig-AE · board row 36; UNE CLOSED 51e36a1f.
 STARTED 22 Dec 2026, 06:24:05 AEDT · restart · Continuing James Cook University AE claim; current selected-country and course calculator evidence, exact 39 strict gap ledger and original retained audit. UNE closed with blockers.
+STARTED 22/12/26, 06:32:31 AEDT · restart · continuing James Cook academic entry AE-95; verify signed 2027 HDR evidence, separate India/Nepal/global and complete audited sheet and exact gap register.
