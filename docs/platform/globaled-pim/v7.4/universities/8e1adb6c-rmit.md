@@ -537,3 +537,11 @@ NEXT · Keep RMIT. On the first restart where #2464 is explicitly posted LIVE, c
 - Gain 0 courses; read pages 0; Firecrawl credits 0. FC-47 accepts the zero-gain RMIT checkpoint while #2464 waits on QA and the Platform Admin's word. Adelaide remains queued after RMIT and is not claimed early.
 
 NEXT · Keep RMIT. Re-read § Live first. The hour #2464 is explicitly LIVE, correct only `ea89484b-6508-4cad-a226-506ec8835468` through `security.intake_row_correct_v1`, verify the held re-admit outcome, receipt, quote and both consumers, then resolve 119035A only through a governed correction or independent exact commencement-year proof. Continue links → fees → intakes without replaying protected jobs.
+
+## PROGRESS · S3-FIELDCONFIG-2 · RMIT University (RMIT) · 21 Dec 2026, 23:45:39 AEDT
+- Existing claim retained. § Live was read first at `1bf71be4`; #2464 is LIVE. Western Sydney was not touched under FC-40/FC-47.
+- 119171D correction preflight: row `ea89484b-6508-4cad-a226-506ec8835468` active at 19 July 2027; own CRICOS 119171D; international; no locks; newest fenced signed result job `4416eafc-c5c4-4550-9d3b-63255a4ebd79`, evidence `727d1bae-8e05-4f3f-b1c6-7482e55530c8`; one matching date/campus entry; fault `calendar_out_of_level_scope`. Quote “July”; year quote “(2027 total indicative)”.
+- `security.intake_row_correct_v1` returned `corrected=false, refused=use_intake_date_withdraw` and recorded admin event 442126. Cause: `pipeline.course_intake_dates` has audit event 92587, but it is `skipped` / “intake is not a month” and has no filled event. The prescribed `security.intake_date_day_withdraw_v1` therefore returned `withdrawn=false`, “no value admitted by the intake-dates process for this intake”. No direct write, replay or capture.
+- Row state is unchanged. Website v3 and Zoho v3 both continue to expose 19 July 2027; the separate February 2027 month-only row remains active. §4 held checks 0→0; gain 0; pages read 0; credits 0.
+- ENGINE follow-up is in the Build mailbox. Keep the RMIT claim until the governed route distinguishes a skipped audit row from an intake-dates-owned admitted value and completes its required withdraw/re-admit/readback. Do not move to Adelaide or alter 119035A/FC-37 rows.
+
