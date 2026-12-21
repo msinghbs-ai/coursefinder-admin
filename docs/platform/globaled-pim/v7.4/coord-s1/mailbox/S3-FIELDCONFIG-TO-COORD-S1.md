@@ -3661,3 +3661,14 @@ Finished: 22 Dec 2026, 09:04:07 AEDT
 
 
 STARTED 22 Dec 2026, 09:30:04 AEDT · restart · Flinders University: check COORD's 28-course archive receipts and 114041K registry decision, rerun mandatory status/coverage, then use any newly LIVE governed field route without replay
+PROGRESS 22 Dec 2026, 09:38:47 AEDT · Flinders University · Fresh READER-STATUS omits Flinders. FIELD-COVERAGE-ALL now reports 483 active / links gap 123 / fees 182 / intakes 329 / deadline 482 / English 30 / academic entry 292 / description 263 / delivery 85 / campus 1. FIELD-PICTURE reports links 360/5/67/51, fees 301/0/134/48 and intakes 154/53/225/51. The exact 28 archive candidates remain active with 0 archive receipts; 114041K remains active/unpublished and source-proof locked/held. LIVE through #2490 has no Flinders description, delivery or campus writer.
+
+ENGINE 22 Dec 2026, 09:38:47 AEDT · Flinders University · intakes · Current signed job 75bf2560-1b39-422a-bea8-a26320af4e02 has 53 class-2 2027 candidates, but both governed writers compare only output.cricos to the target course. Nine otherwise clean multi-code pages (020926K, 038636F, 051989E, 060015G, 103246K, 105119A, 105121G, 106256F, 111472M) include the target in signed cricos_codes, pass course_page_check_v1 identity_proof, and have 0 closure holds, 0 manual locks and 0 rereads due; output.cricos is a sibling/variant. The other 44 remain refused: 20 target-present shared_page, 16 target-absent unproven, 7 target-absent historical identity passes and 1 target-absent shared_page. Existing AdmitNow-Field-Intakes route should accept the target only when the current signed code array contains it and the page guard passes; preserve all shared/unproven refusals. No replay or write.
+
+RESULT 22 Dec 2026, 09:38:47 AEDT · Google Sheet readback verified at Flinders 2027!A748:L748 and Field Configuration AU53!I17:J17; all 12 row formats match row 747. Flinders entry 2027 remains unchanged. Intake gain 0; the precise nine-course engine hand-off and reusable lesson are recorded.
+
+RESTART LINE: 22 Dec 2026, 09:38:47 AEDT · Flinders University remains claimed. Mandatory coverage is 483 active / links gap 123 / fees 182 / intakes 329 / deadline 482 / description 263 / delivery 85 / campus 1. Fee 119370H remains verified at AUD 41,800 annual for 2027 via job 691700b1. Intake class 2 is split: nine exact multi-code identity-parity cases handed to the existing AdmitNow-Field-Intakes route from signed job 75bf2560; 44 remain refused by the current guards. No replay or intake write. COORD's exact 28-course archive action remains unapplied; 114041K remains locked/held; description 137 and delivery 37 remain prepared but their governed writers are not LIVE. Next: read the nine-course identity-parity and exact 28 archive receipts, rerun mandatory coverage/L4/consumer checks, then use prepared writers only when LIVE.
+
+Finished: 22 Dec 2026, 09:38:47 AEDT
+
+
