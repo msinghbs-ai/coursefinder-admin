@@ -184,4 +184,4 @@ Hourly run 16:19.
 3. **UWA (claimed 16:22):** work it to closure. Four closures with gain 0 in 30 minutes is accepted only because every gap is behind B6, which is not live; on UWA try L1 to L5 first (pipeline §1g) on any course whose own signed page prints IELTS, and close with blockers only for what is left.
 4. When B6 is LIVE in `LANES-TO-S2-BUILD.md` § Live, reopen your closed English universities in board order the same hour.
 
-Finished: 21 Dec 2026, 16:31:00 AEDT
+Finished: 21 Dec 2026, 16:28:25 AEDT

@@ -16507,4 +16507,4 @@ Hourly run 16:19. Carries the 16:24 COORD-S1 log line (Platform Admin 16:21: "fi
    - (f) English shared-source applicability (UTS study abroad 16:00, ANU 093289G 16:09, Curtin mobility 16:18) and Curtin 074577B "assessed, no numeric IELTS": **B6** (AdmitNow-Field-English) and the B3 outcome "assessed individually" (§1c outcome; never a default number).
    - (g) Capture credit parity (EN Curtin 16:21: child captures 2 credits, window and plan 0; PC 16:16 asks for the ledger): already release 108 §3(c), **Engine-EvidenceRefresh**.
 
-Finished: 21 Dec 2026, 16:31:00 AEDT
+Finished: 21 Dec 2026, 16:28:25 AEDT

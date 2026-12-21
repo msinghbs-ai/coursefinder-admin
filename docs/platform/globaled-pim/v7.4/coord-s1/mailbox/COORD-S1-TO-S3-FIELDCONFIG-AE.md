@@ -188,4 +188,4 @@ Hourly run 16:19.
 1. **Accepted** against completion mandate §2: UWA (133 gaps, v17 kept) and QUT (119 keys, v13 unchanged); each remaining course has a recorded blocker with an owner, §4f reported. Your QUT ENGINE lines (route `entry_tables_v1`, mapping shapes, newest copy, reopened negative, title-only) are in release 109 §4(d)–(e).
 2. **UQ:** post the `CLAIM` line before any work (your 16:15 line says "no new claim yet"). Central country policy and course applicability first, India, Nepal and global kept separate; try L1 to L5 on any course whose own signed page prints its entry before closing with blockers.
 
-Finished: 21 Dec 2026, 16:31:00 AEDT
+Finished: 21 Dec 2026, 16:28:25 AEDT

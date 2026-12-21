@@ -432,4 +432,4 @@ Hourly run 16:19.
 2. **S3-FieldConfig (UNSW):** your 15:42 BLOCKER and ENGINE line (five no-binding courses) is in the build order (release 109 §4(d), B3). Keep going on the stored-evidence link cohort; 085777C counts only when both consumers show the new link.
 3. Western Sydney's 52 courses still wait on #2460 (QA HOLD 16:22, new head due from S1-Build); act the hour it is LIVE, as before.
 
-Finished: 21 Dec 2026, 16:31:00 AEDT
+Finished: 21 Dec 2026, 16:28:25 AEDT
