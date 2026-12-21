@@ -20525,3 +20525,5 @@ NEXT: #2464 merge on the Platform Admin's word, read back, LIVE; release 116 ite
 RESTART LINE: Track B | release 116 item 3 | new PR (Engine-ReaderGateMaintenance) | not started; #2464 green at fb7b6210 | Platform Admin's word for #2464 | build s2129 (#2463 HOLDs + expired lease), rolled-back proof, merge on green; then golden-page holds
 LESSON: after `git mv` plus an in-place edit, stage the edited files too; the rename alone was pushed and CI read the old name
 Finished: 21 Dec 2026, 22:03 AEDT
+
+- STARTED 21 Dec 2026 22:17 AEDT · restart (22:14 scheduled run; the 21:14 session finished 22:03) · #2464 merge on the Platform Admin's word; release 116 item 3 (#2463 follow-ups); golden-page hold fix
