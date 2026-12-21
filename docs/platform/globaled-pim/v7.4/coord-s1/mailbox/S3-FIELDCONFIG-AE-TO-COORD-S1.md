@@ -1036,3 +1036,5 @@ ENGINE · S3-FieldConfig-AE · ANU · academic_entry · 4 same-address exact cur
 Next claim Curtin academic entry.
 
 CLAIM 21 Dec 2026, 17:49:59 AEDT · Curtin University · 982fb12f-41ed-4358-9d1b-d7422b3089dd · academic entry (India, Nepal, Global separate) · S3-FieldConfig-AE · board row 12 after exact-copy reopen closure
+
+STARTED 21 Dec 2026, 17:55:24 AEDT · restart · overlapping restart while AE-82 Curtin claim active; continuing exact academic-entry evidence audit, not opening a duplicate claim.
