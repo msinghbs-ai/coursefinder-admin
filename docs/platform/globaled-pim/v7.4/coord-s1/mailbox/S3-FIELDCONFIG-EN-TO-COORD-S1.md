@@ -1217,3 +1217,5 @@ Finished: 22 Dec 2026, 02:02:00 AEDT
 STARTED 22 Dec 2026, 02:45:55 AEDT · restart · re-read English mandate, current route and coverage; reconcile changed source and reader results since CDU P0 closure
 
 CLAIM 22 Dec 2026, 02:48:46 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English only (changed-source delta after closure) · S3-FieldConfig-EN
+
+BLOCKER · UNSW Sydney · English · 229 missing (16 overlap COORD #4450 To archive; other original reason groups unchanged) · no-route/source/identity · e3b63d26 / 0d2d1a63 / 36cd1396 / 661a5d1b / f4b9e1dc · COORD-S1 / S1-Build · B6 + 94 §4(c) named central-policy association/companion and 114b lifecycle sync LIVE; 122 run/binding blocker already owned. 7 fresh signed copies used for 9 gap registrations: 5 successor codes, 2 no-code College diplomas, 2 own code central referrals; no printed numeric IELTS; 2 freshly rebound own-code 2027 Handbook pages likewise no numeric. Preserve 18 covered To archive registrations and fees v32/intakes v28. Sheet H8/L12 and G/I/K read-back exact; lesson 6fa87e1c; record #4453 automerge queued. No new test/capture/write, 0 gain or credits. 22 Dec 2026, 02:52:24 AEDT
