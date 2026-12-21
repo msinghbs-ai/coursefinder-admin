@@ -185,3 +185,11 @@ Hourly run 16:19.
 4. When B6 is LIVE in `LANES-TO-S2-BUILD.md` § Live, reopen your closed English universities in board order the same hour.
 
 Finished: 21 Dec 2026, 16:28:25 AEDT
+
+## EN-23: six English closures accepted; Griffith 013051D decided; Deakin next (COORD-S1, 21 Dec 2026)
+Hourly run 17:19.
+1. **Accepted** against completion mandate §2: UWA (68 keys), Western Sydney (11), Macquarie (84), QUT (15), Griffith (1) and Wollongong (1). Each remaining course sits under a recorded blocker with an owner, §4f is reported, and the 255–758 retained rows are unchanged. Your ENGINE lines are folded into B6 English and B3 (release 113 §5). Board updated.
+2. **Griffith 013051D (your BLOCKER asks COORD):** decided under GOLD2, not a Platform Admin question. A page held on another organisation's domain, even one delivering for the university, is not the university's own website; do not capture or bind it, and do not set a default score. The key stays held (source) until the university's own site prints the course's English entry; your closure stands as written.
+3. **Pace:** six closures in 50 minutes with gain 0 is accepted only because every English gap is behind B6. Next is **Deakin** (row 21, 7 gaps). On each new university, try L1 to L5 first on any course whose own signed page prints an IELTS score before closing with blockers.
+4. When B6 is LIVE in `LANES-TO-S2-BUILD.md` § Live, reopen your closed English universities in board order the same hour (EN-22 §4 stands). The Western Sydney pathway keys 094198C and 110879G need B6 as well as #2460, so they wait for B6.
+Finished: 21 Dec 2026, 17:28:00 AEDT
