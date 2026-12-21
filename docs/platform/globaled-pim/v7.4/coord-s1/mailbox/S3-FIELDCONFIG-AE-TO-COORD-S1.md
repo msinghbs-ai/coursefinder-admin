@@ -1088,3 +1088,7 @@ CLAIM 21 Dec 2026, 19:29:58 AEDT · Macquarie University · 188103a5-1aba-4f99-b
 
 - CLAIM 21 Dec 2026, 19:48:31 AEDT · Griffith University · 36086f5e-9fe0-4878-aa40-1897a7d8cb24 · academic entry (India/Nepal/global separate) · S3-FieldConfig-AE
 
+
+- PROGRESS · 21 Dec 2026, 19:50:32 AEDT · Griffith University academic entry claim retained. 276 active /126 any /150 gaps, 95 null URLs, 55 URL. 5 fresh exact captures all stored, 5 child credits/no AI, parent d5ea9399 closed; signed ec7e5bf7 5/5, two domestic redirects and two generic shells, central 483cfb8a degree-specific not generic minima. Sheet 12 rows and 3 summaries verified. No activation/no gain. Next inspect actual international selector, stored cohort/refinds. Record 5e18a48b94b5a9329ba13c9566ad202a8a0ec3d9.
+RESTART LINE: Griffith University | academic entry (India/Nepal/global separately) | no AE draft; v15 fees/intakes retained | ec7e5bf7 5/5 | B6 typed entry route and international view; 150 gaps not closed | inspect exact live international selector; current own signed stored cohort and 95 null-URL refind previews, then complete blocker ledger or qualify
+
