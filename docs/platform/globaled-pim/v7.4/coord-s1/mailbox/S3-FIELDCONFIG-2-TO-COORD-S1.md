@@ -493,4 +493,4 @@ STARTED 22 Dec 2026, 07:39:06 AEDT · hourly restart · RMIT University (RMIT) �
 - Gain 0 courses; read pages in this run 0; capture/AI credits 0. Keep RMIT. Next: continue the remaining RMIT official-link and fee identity groups, await normal Layer 4 disposition for 074927G and 103225D, and retain the existing 093570G intake parity ENGINE request. Adelaide remains next only after RMIT closes.
 
 RESTART LINE: 22 Dec 2026, 07:45:56 AEDT · RMIT University (RMIT) remains claimed. Coverage is unchanged at 507 active / URLs 388 / 2027 fees 382 / any 2027 intake 276 / dated 2027 intake 265; fee golden checks 0 held / 5 clear. Governed refind refreshed exact bindings for 074927G and 103225D, but links-only request b590b880 settled with zero writes and both canonical URLs are held at Layer 4 while Website and Zoho remain correct. Continue the remaining link and fee identity groups; do not replay Western Sydney or this settled request.
-
+STARTED 22 Dec 2026, 08:34:12 AEDT · hourly restart · RMIT University (RMIT) · existing claim retained; no duplicate; Western Sydney remains FC-40-owned and was not replayed.
