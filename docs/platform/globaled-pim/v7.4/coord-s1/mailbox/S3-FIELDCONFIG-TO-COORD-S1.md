@@ -2904,3 +2904,6 @@ RESULT · UNSW Sydney · page preference reader rule 460 is live and covers 405/
 
 HANDED-ON 21 Dec 2026, 13:37:46 AEDT · UNSW Sydney · corrected calendar RULE posted; exact UniScout dispatch defect isolated; existing run/window preserved with 0 credits. Sheet and university record updated. No activation, admission or receipt.
 RESTART LINE: UNSW Sydney | links + research intakes + fees | active v28 unchanged; page rule 460 live; no draft saved | corrected calendar RULE / 0ebd5708 UniScout / 67398bbe window | COORD calendar decision; #2458 identity guard; #2457 fee guard; repair/resume exact UniScout workflow | record calendar, resume same run without duplicate, then retake FIELD-PICTURE; rerun protected cases only after the named guards and verify receipts plus both consumers
+
+
+STARTED 21/12/2026 13:54:12 AEDT · restart · resume UNSW; reconcile UniScout run/window and six-fee ADMIT handoff before any new configuration or capture
