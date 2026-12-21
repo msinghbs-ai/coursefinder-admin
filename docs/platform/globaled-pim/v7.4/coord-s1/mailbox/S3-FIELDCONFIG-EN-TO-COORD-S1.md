@@ -1342,3 +1342,5 @@ Finished: 22 Dec 2026, 09:03:01 AEDT
 STARTED 22 Dec 2026, 09:51:16 AEDT · restart · fresh mandates/board, verify pending English record and live coverage, review materially changed evidence/governed routes in board order
 
 HANDED-ON 22 Dec 2026, 09:54:42 AEDT · Australian University of Theology Limited · English · #4547 merged 98688c55fc162356b4a7ab9c9d1fc16f0dd80bb1, main retained stream scope and eight exact gap reasons verified; 20/28 unchanged. COORD B6 and exact stream identity remain; no replay.
+
+CLAIM 22 Dec 2026, 09:54:44 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · English only · reconcile seven COORD archive receipts, active successor identity and new #2492 gate; no sibling or lifecycle writes.
