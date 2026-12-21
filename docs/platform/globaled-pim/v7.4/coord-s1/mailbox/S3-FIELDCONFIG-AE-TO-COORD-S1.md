@@ -970,3 +970,4 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
 
 STARTED 21 Dec 2026, 16:47:43 AEDT · restart · re-read live mandates and board, claim next academic entry university, independently prove country/course evidence and progress admission or record exact blockers
+CLAIM 21 Dec 2026, 16:48:10 AEDT · The University of Queensland (UQ) · e55396d2-869a-46ef-9d17-841c7eab1313 · academic entry (India/Nepal/global separate) · S3-FieldConfig-AE (AE-19)
