@@ -547,3 +547,15 @@ No row altered. Original literal is a mechanical audit, not a semantic qualifica
 | 121754G | 8cfa4845-f77e-4442-bac1-148b0882c67e | all | 532303f6-aa8f-498f-b655-ec74a13d7c53 / 7457d073b9245e2933ff19a0b38993433111f19049de9de9b9b502b3f47b0c9f | 9067dcd9-6f1e-4f49-97f7-685fe6151352 / 8a2ea87ea80b | YES | false |
 
 **Disposition:** CLOSED academic-entry configuration investigation with recorded blockers, not a university declared complete/admitted. Main and English lanes independent, no shared changes. 
+
+
+### §4 blocker lines (AE-95)
+BLOCKER · James Cook University · academic entry · 30 (0100451, 0101385, 0102134, 010351E, 010441C, 031833B, 075190B, 081339B, 081345D, 081358K, 081362C, 081368G, 081369G, 081373M, 081375J, 081377G, 081379E, 081385G, 081931G, 085388E, 085452B, 086055G, 092515M, 098159M, 106731F, 106733D, 112845A, 113866K, 121155H, 121760J) · no-route / config-cannot-express · signed 2027 exact own source IDs/hashes/jobs in dfe0a8c2; native select validator refusal, source-only entry_tables_v1 a2bee268 proven=false; fields_v1 no AE keys · COORD → B6 build · retry when signed selected qualification/course, exact edition & typed receipt route LIVE; 5/1/1/1 independent cases
+
+BLOCKER · James Cook University · academic entry · 3 (044939G, 044940C, 046079G) · layer4 scope · signed handbook f08a1338 and mobility companions 633d18b4/a57c9789; current programme level/duration conflicts with register · Layer4/main · retry with exact programme and duration reconciliation, then B6
+
+BLOCKER · James Cook University · academic entry · 3 (0100968, 047821G, 075191A) · layer4 identity · 0100968 2027 012a0980 raw 100968 vs signed 80d450a4 code/course crosswalk; two refind no_proven_page; wrong prior evidence 794cf5e3 / bafc6d97 · Layer4/main · verify governed zero padding or exact own registration source; no lifecycle inference
+
+BLOCKER · James Cook University · academic entry · 3 (013245E, 082840C, 121157F) · layer4 edition/major scope · exact 013245E older handbook 6b1a8ec6 2027 attempted child aafe939f failed 404; 082840C acb25242 excludes Business in calculator; MBA36 db02e59e lacks 2027 cue; exact 2027 handbook lookup no result · Layer4/main · current exact edition or verified major applicability, no alternate course inheritance
+
+RETAINED-REVIEW · James Cook University · 187 active native, 184 original literal matches / 3 nontruncated misses (060146G 73b29922-eb86-4cd3-bd8e-affe6db12df8; 069811F e9e48d1a-43ae-42bd-bb5b-3e357e3a6baa; 095901K 5a842648-6ded-4ab6-b39a-2ba7f3f29021). Exact source/hash/job in dfe0a8c2; COORD B6 governed compare; retain, no automatic withdrawal. 0 explicit typed IN, NP, Global.
