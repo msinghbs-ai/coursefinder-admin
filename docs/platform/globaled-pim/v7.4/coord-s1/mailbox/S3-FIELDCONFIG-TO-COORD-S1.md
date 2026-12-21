@@ -3143,3 +3143,5 @@ HANDED-ON 21 Dec 2026, 20:16:48 AEDT · The University of Queensland · next: CO
 RESTART LINE: The University of Queensland | intakes v27 tested / qualified record v28 lacks intakes target | job 3c57b35f-0992-4bc7-b4cc-271c24aaf10d 11/11; fresh page_text ab6138a0; bindings 440897–440899 | waiting on COORD qualification/switch carrying intakes and on-demand intakes-only settlement independent of the 168-pending fees burst; active v23 retained; zero receipts | when both routes are LIVE, reread the three exact bound pages, Admit now, verify Website v3 and Zoho v3, remeasure UQ; otherwise take the board's next eligible university while preserving all UQ holds
 
 STARTED 21 Dec 2026, 20:28:59 AEDT · restart · resume from UQ hand-off; rerun the mandatory live pictures, verify whether UQ's named triggers are LIVE, otherwise take the board's next eligible university and work its highest-yield field cohort
+
+CLAIM 21 Dec 2026, 20:30:54 AEDT · Australian National University · e47a940d-186f-4a17-bb22-2b794b73248c · official links, fees, intakes, deadline, description, delivery mode and campus · S3-FieldConfig
