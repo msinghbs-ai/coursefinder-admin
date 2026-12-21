@@ -3082,3 +3082,14 @@ RESTART LINE: UNSW Sydney | academic entry next | fees/intakes active v28; intak
 STARTED 21 Dec 2026, 18:19:40 AEDT · restart · resume UNSW academic entry from the deadline route hold; inspect the current AER configuration, exact 2027 entry evidence and the largest recoverable cohort
 
 STARTED 21 Dec 2026, 18:28:24 AEDT · restart · resume UNSW from the exact-copy binding hold; reconcile live #2460/#2457/#2459 status, rerun mandatory pictures, then admit only current proved values through governed routes
+
+
+## 21 Dec 2026, 18:35:36 AEDT · UNSW description and delivery stored-page close
+- Re-ran `READER-STATUS.sql`, `FIELD-COVERAGE-ALL.sql` and `FIELD-PICTURE.sql`. UNSW v28 remains current. Gaps remain: link 243, fees 368, intakes 206, deadline 648, English 229, academic entry 335, description 323, delivery 182.
+- Description: gate `e103f54f-0848-48ac-999b-e43f20023c82` passed the requested five-positive/one-negative/one-conflict/one-unchanged-sibling pattern. Full jobs `8e23637d-750d-42e0-8c36-6ce1da4feb9b` and `32cbd01b-3b56-4f56-ae06-03f0bc5aa6b9` read 170/170 stored copies with zero failures. Disposition: 130 identity-proven extracts; 9 identity-held passages; 18 identity refusals; 13 meta-only; 1 not-course-page; 1 too-short; 146 no bound copy; 5 no page record.
+- BLOCKER · UNSW Sydney · description · 130 extracted eligible values · no-route · jobs e103f54f/8e23637d/32cbd01b · COORD-S1/S1-Build · run the registered description writer when live and exclude the 9 identity-held passages.
+- Delivery: current results plus `a275be07-f148-41f2-b144-028fb35eb069` produced 0 eligible values: 8 identity conflicts, 25 no-delivery-words, 3 exact pages with unsupported `Research`, 141 no bound copy, 5 no page record.
+- BLOCKER · UNSW Sydney · delivery · 182 gaps / 0 eligible · no-route plus source/identity · jobs 11dcd481/a275be07 · COORD-S1 · do not map `Research`; retry only with an exact bound page, supported delivery wording and live writer route.
+- No draft, qualification, activation or admission was attempted. Confirmed gains remain 41. Google Sheet readback verified at `UNSW 2027` rows 1105–1106 and `Field Configuration AU53` row 8.
+
+RESTART LINE: UNSW Sydney | scholarships and university profile next | description no-module/no-route; delivery 0 eligible/no-route | jobs e103f54f, 8e23637d, 32cbd01b, a275be07 | 130 identity-proven description extracts held for writer; delivery source/identity holds | inspect current stored scholarship/profile evidence, then refresh the whole-university blocker ledger
