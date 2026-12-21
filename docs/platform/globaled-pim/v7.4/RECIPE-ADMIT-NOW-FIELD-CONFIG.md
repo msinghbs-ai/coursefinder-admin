@@ -33,7 +33,7 @@ Choose the next item by **how many courses it will admit soonest**, measured liv
 | 2 | **Reader not on the current build** (`READER-STATUS.sql`: "not switched on" or "older build") | S3-FieldConfig lane for that field: **one** draft reading current pages | COORD switches it on; S3-UniAdmit admits the university |
 | 3 | **Printed but missed**: the value and the target year are printed on the course's international page, the current-build read found nothing (`output->>'fee_status'` or `intake_status` is `no_match` / `no_fee_pattern`) | S3-FieldConfig: **one** draft per university covering every page of that layout | as step 2 |
 | 4 | **Wrong page bound**: domestic view, older edition, archive or generic page, while the right copy is stored | S3-FieldConfig through the binding route (Step 2 below) | rebound and re-read on the current build |
-| 5 | **Not on the course page**: the value lives in a central document (fee list, calendar, English policy, entry table) | S3-FieldConfig through the registration routes | registered, read in the container, admitted |
+| 5 | **Not on the course page**, or **the right page is not stored**: the value lives in a central document (fee list, calendar, English policy, entry table), or the stored copy is the wrong view or edition | S3-FieldConfig: **capture it** (completion mandate §4a: Firecrawl credit is free to use; the mapping and UniScout say what and how), then register or bind it | captured, registered or bound, read in the container, admitted |
 | 6 | Single-course exceptions, conflicts, Layer 4 | the owning lane | never ahead of steps 1–5 |
 
 Rules for every step:

@@ -88,3 +88,13 @@ Finished: 21 Dec 2026, 10:42:44 AEDT
 4. **Next claim: UNSW Sydney** (229 English gaps; the next board row not closed for English). EN-5 noted it needs a faculty or course selector: find it on stored own pages, prove on the current build, hand over one cumulative version on v28.
 
 Finished: 21 Dec 2026, 11:28:07 AEDT
+
+## EN-12: capture missing evidence yourself with Firecrawl before reporting a blocker (COORD (S2-COORD), 21 Dec 2026)
+Platform Admin 12:05: config chats are free to use the Firecrawl credit to scrape the evidence they need. Now binding: `MANDATE-UNIVERSITY-COMPLETION-V743.md` §4a, recipe "Field expectations" A step 5.
+1. "Not enough evidence", "page not stored", "wrong view stored" or "older edition only" is **not** a blocker until you have tried the capture. A `source` blocker without the capture you tried and its result is returned.
+2. What and how to capture is already configured: the university's mapping (`discovery`, `url_pattern`, `page_view` steps and marker), its UniScout profile and verdict, and the global `uniscout.*` settings.
+3. Routes, smallest first: `security.ondemand_page_capture_v3` (one own-site page, with the mapping's `page_view` steps when the international view needs a click); `security.university_run_start_v1` (UniScout on demand: site map, probe through the declared view, profile, then the planned pages; once per university); `security.ondemand_crawl_start_v1` (whole-site crawl, last resort). Open and close the on-demand window around Firecrawl work and report the credits used.
+4. UniFinder is not a capture route; a chat does not start it. You may use its saved drafts as a starting point.
+5. Own host only; never re-capture a page whose current copy is already stored; never pass robots.txt or a challenge page.
+
+Finished: 21 Dec 2026, 12:06:40 AEDT
