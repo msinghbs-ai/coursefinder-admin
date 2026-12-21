@@ -1146,3 +1146,7 @@ CLAIM 21 Dec 2026, 23:29:52 AEDT · board 50 USQ - Sydney Education Centre (5823
 
 CLOSED 21 Dec 2026, 23:33:17 AEDT · board 50 USQ Sydney 58238b5c · EN 9/6/3 reasons; public centre no new enrolments and only three exact degrees; 4 capture calls provider-host refused (0 credits), browser challenge; 6/6 current fields+text all main-campus codes distinct, existing six retained hash unchanged. Governed partner host + eligibility audit to COORD/main; #4408 merged 4c5a48ff, sheet A69:L72 E12:J12/L12 H47 exact · no rule/pointer, 0 gain B6 not LIVE.
 CLAIM 21 Dec 2026, 23:33:17 AEDT · board 51 Moore College (a2a42020) · EN only.
+
+
+CLOSED 21 Dec 2026, 23:35:03 AEDT · board 51 Moore a2a42020 · EN 7/7 overall, 2 retained component-only reasons 111611E/111612D shared page exact all7; 5/5 signed fields+text raw IELTS null; 0 credits/AI; 7 retained hash unchanged, 0 gain. #4409 merged d1b9d8e2; sheet A66:L68 E12:J12/L12 H53 exact. No rule/pointer, B6 correction required.
+CLAIM 21 Dec 2026, 23:35:03 AEDT · board 52 UQ College Limited (4d6daad6) · EN only.
