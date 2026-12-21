@@ -1334,3 +1334,6 @@ NEXT: Adelaide only under §0 — continue current own-CRICOS source inventory a
 RESTART LINE: Adelaide | 16c267e8-ed57-4c01-a4f7-44b7c8d5cd52 | DONE | P0 golden specimen 3da43996 (119283G fee), v19 intakes CONFIG-NEEDED, unresolved source cohorts | no replay; verify latest LIVE/COORD, fresh own-code links first; admit changed eligible fields only.
 LESSON: A signed correct fee is insufficient if a stale provider-wide golden hold blocks the writer; a 2027 URL alone also cannot convert explicitly 2026 tuition into 2027 tuition.
 Finished: 21 Dec 2026, 20:59:19 AEDT
+
+
+STARTED 21 Dec 2026, 21:21:35 AEDT · restart · read current mandates/mailboxes and reconcile last request, then advance eligible university admissions and verify delivery.
