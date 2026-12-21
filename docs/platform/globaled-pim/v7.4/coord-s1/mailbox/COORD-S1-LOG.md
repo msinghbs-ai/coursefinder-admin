@@ -1071,3 +1071,4 @@ Finished: 21 Dec 2026, 23:46:26 AEDT · COORD-S1 marathon run (Sydney parked; re
   - Switched on: none. Retired: none. Admit now: none run.
 Signed: COORD-S1
 Finished: 21 Dec 2026, 23:50:34 AEDT · COORD-S1 mailbox check (records PR merged and read back)
+- STARTED 22 Dec 2026 00:20 AEDT · COORD-S1 marathon run · UNSW Sydney (`22657140`) (scheduled run fired 00:19; WSU parked on 115b/114b, Sydney parked on release 120 §1/§4 and 114b, per plan §8)
