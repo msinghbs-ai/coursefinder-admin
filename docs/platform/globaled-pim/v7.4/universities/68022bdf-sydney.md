@@ -99,3 +99,9 @@ Signed: COORD-S1
 - Sydney 2027 L574 and Field Configuration AU53 H6 amended with EN-only note; verified exact original+append and WRAP through native connector, not visually rendered. Sydney entry tab read, unchanged. COORD board remains its responsibility.
 - NEXT: re-open in board order at LIVE B6 typed admission/correction, with fresh correct audience view and bound exact own identity; when release 114b sync changes lifecycle re-measure. Do not replay an unchanged test or use generic Admit now.
 
+
+### COORD-S1 marathon, second pass · 22 Dec 2026, 01:20–01:50 AEDT
+- Before 351 / 322 / 350 (link / 2027 fee / 2027 dated intake), deadline 1. After 351 / 322 / 352.
+- 49 exact-title courses (release 120 §1): page text read for 37, second rebind proved none; fresh copies of all 45 addresses redirect to course search (39), `course-pages-unavailable.html` (4), a school page (1) or a discipline page (1); no Sydney read in 30 days prints any of the 49 codes. **To archive (114b)**, with the 39 from the first pass. Codes in `COORD-S1-LOG.md` (22 Dec 01:50).
+- Admit now `cef34d3d` / run `e99bdf7b`: +2 dated intakes; links 332 unchanged, held NO_BOUND_PAGE 174, IDENTITY_NOT_CRICOS_OR_EXACT_TITLE 110, LAYER4_PENDING 31, LINK_REPLACED_REJECTED_OR_HELD 2.
+- State: **PARKED** on 114b (archive of 88 known not-advertised registrations, plus the 185 for the sync to decide) and 120 §3 (083633B, 093857C, 105220D). Next pass when either is LIVE.
