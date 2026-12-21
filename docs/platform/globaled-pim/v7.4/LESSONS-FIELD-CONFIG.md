@@ -650,3 +650,6 @@ Each entry: date and time (AEDT) · university · field · what happened · evid
 
 
 - 21 Dec 2026, 18:18:54 AEDT · Bond EN · EN 169/184 unchanged, 15 held; 6 refinds no_proven_page, 9 already_proven incl PG. JD masters-coursework O6.5/all6 candidate, L4 d06081ac central selects unrelated O7/all7 and CRICOS105326E; exact JD null. Shared study abroad companion no numeric. 0 draft/activation/admission. Central policy may contain unrelated course codes and scores; bind exact named group and prove row/identity, do not use first match. No cross-variant or level default; 422 rows exact unchanged.
+
+
+- 21 Dec 2026, 18:29:35 AEDT · Canberra EN · EN row 27: 176/182 covered, 6 held (5 refind no own page; 090071F fee schedule only). 7 stored signed reads (1 reused, 6 new reads; 0 capture/credits); 2027 358JA v4/v5 error; central tiers/inbound study abroad no exact score association. 480 active rows unchanged. No draft/activation; B6 not live; cap hold. Canberra: a live CRICOS-to-local-code crosswalk on a fee schedule can guide a stored course-page search (358JA), but failed 2027 pages and a separate tier table cannot prove a course's IELTS; inbound mobility's duration-specific local codes require exact registration association. Reject outbound partner pages; no blanket scores. All six exact reasons, job and sheet read-back recorded in university EN section.
