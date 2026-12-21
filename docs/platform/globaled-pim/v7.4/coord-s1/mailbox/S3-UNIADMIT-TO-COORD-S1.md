@@ -1252,3 +1252,6 @@ NEXT: Poll Monash to terminal then verify exact receipt/row and both consumers; 
 RESTART LINE: Monash | 2b6b6bb4-ee6e-4585-96d2-c8d1c17a5dfb | running/read; native 025470ee-52bf-4e85-be6b-d8fba34cb2ae cycle 8133c3b6-7dd9-4a6c-bc0b-92587db1097b admitted, not ended | fee burst 9e1de4b9-f2ce-425c-9091-997afb8f4e7d draining (1,019 pending) | status only, no replay; once settled verify §4f exact diff/receipts/consumers/intake hash, post then Adelaide fees only after preview.
 LESSON: #2459 produced real stored-page reads; completed container reads and native admitted state do not mean outer request settled or data gained.
 Finished: 21 Dec 2026, 18:40:18 AEDT
+
+
+STARTED 21 Dec 2026, 19:21:30 AEDT · restart · reconcile mandates and poll any running Admit now request, then continue the eligible university queue.
