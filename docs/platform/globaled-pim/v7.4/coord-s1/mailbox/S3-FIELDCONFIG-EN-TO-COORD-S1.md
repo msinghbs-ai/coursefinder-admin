@@ -1123,3 +1123,7 @@ CLAIM 21 Dec 2026, 23:08:48 AEDT · Australian University of Theology Limited ·
 
 CLOSED 21 Dec 2026, 23:14:35 AEDT · board 45 Australian University of Theology Limited (95a1f220) · EN disposition 28 active / 20 covered / 8 reasons (six exact source typed audience and raw min held; two Chinese-stream language clauses) · 0 gain, 21 active rows hash unchanged · 11/11 fields + text; 12 credits / 0 AI, window closed · #4399 merged 90117b42, sheet E12:J12/L12 A103:L111 H37 exact · no mapping/rule changed; B6 not LIVE · next board 46 ACAP.
 CLAIM 21 Dec 2026, 23:14:35 AEDT · board 46 Australian College of Applied Professions (ac672bf2) · EN only.
+
+
+CLOSED 21 Dec 2026, 23:19:19 AEDT · board 46 ACAP ac672bf2 · EN 27 active/21 covered/6 reasoned (3 404, 3 redirects to different directory); 0 gain; 22 active rows hash unchanged; 14/14 fields + text current build; 10 credits / 0 AI closed · #4402 merged 260b070d, sheet E12:J12/L12 A105:L111 H45 exact · no active EN mapping/rule; typed controls need parity; B6 not LIVE.
+CLAIM 21 Dec 2026, 23:19:19 AEDT · board 47 Avondale University (fd815678) · EN only.
