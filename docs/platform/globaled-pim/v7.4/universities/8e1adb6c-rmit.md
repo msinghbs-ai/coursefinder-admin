@@ -27,7 +27,7 @@ AE: 279 international/all, 74 international/all min-grade courses, zero named-co
 | BP320 education own page | 466751f6-0a44-43e3-91a3-da3b9fe85457 | international 70% band, maths and teaching suitability |
 | BP096 software engineering (professional) own page | 6f86e202-25b8-481a-aa70-40dd495e97b1 | international 80% band, mathematics; exact plan/CRICOS control |
 | BP321 radiation own page | ece44c10-1bbd-4e16-8251-3f4c49405ef6 | international 65% band, science AND mathematics |
-| BH012 honours own page | 8add51bd-dfa2-46b9-9258-f41c3e584eaf | split plan-specific postgraduate-equivalent entry (honours following Bachelor), GPA scope |
+| BH012 honours own page | 8add51bd-dfa2-46b9-9258-f41c3e584eaf | split plan-specific honours entry following a completed Bachelor degree, GPA scope |
 
 ## AE section — AE-69 (21 Dec 2026, 11:50:08 AEDT)
 - Current signed stored central matrix text job 85fe49bf-2938-4db2-aba0-099f93548d9a, c769bd8e2940 (existing three reads, not replayed). Each country/IB URL carries all the tables; constrain country heading + exact qualification + level and score row. No unqualified fallback.
