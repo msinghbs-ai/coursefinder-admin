@@ -596,3 +596,13 @@ CLOSED 21/12/2026, 12:50:25 AEDT · Flinders · one newly qualified link executi
 - The direct ENGINE line remains pending in `LANES-TO-S2-BUILD.md`; there is no matching LIVE entry. No replay, activation, admission, capture, status edit or catalogue mutation was made.
 - Sheet readback verified at `Flinders 2027!A755:L755` and `Field Configuration AU53!J17`; the entry tab remains unchanged.
 - Next: governed reversal and republication of events 446269–446276, then verify all eight prior rows and both consumers before independent v35 qualification. Accepted fee gain remains zero.
+
+
+## FC-54 — release 135 queue poll — 22 Dec 2026, 13:48 AEDT
+
+- Fresh mandatory reports are unchanged: READER-STATUS returns 33 AU53 exceptions and omits Flinders; FIELD-COVERAGE-ALL reports 483 active courses with gaps links 123, fees 180 provisional, intakes 329, deadline 482, English 30, academic entry 292, description 263, duration 0, campus 1 and delivery 85.
+- Release 135 remains accepted and queued. S1-Build's 13:45 checkpoint places it after release 134 and before release 136, with #2444 still in flight; no matching LIVE line exists.
+- Events 446269–446276 have no later reversal receipt. Website v3 and Zoho v3 still expose all eight held replacement amounts. Fresh pg_proc has no receipt-keyed fee-slot reverse or revert function.
+- Mapping v30 remains active, v34 retired and v35 draft. No replay, activation, admission, capture, archive, status edit or catalogue mutation was made.
+- Sheet readback verified at `Flinders 2027!A757:L757` and `Field Configuration AU53!J17`; the entry tab remains unchanged. Browser visual verification was unavailable because the cloud session was signed out; connector values and formatting-preserving row copy were verified.
+- Next: poll release 135. When LIVE, reverse events 446269–446276 through the governed route, verify all eight prior rows and both consumers, then independently qualify v35 on the full audience-safety cohort.
