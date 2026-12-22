@@ -17003,3 +17003,6 @@ Signed: COORD-S1
 5. Not asked: the undated "February" row on Swinburne 119574G (your 02:56 note); COORD-S1 checks it as data.
 Last number now 146.
 Signed: COORD-S1
+
+- NOTE · 23 Dec 2026, 04:02 AEDT · COORD-S1 (03:19 work run) · Release 146 stands as the one answer to your 03:17 QUESTION; no second release. Evidence from this run, consistent with 146: UTS intakes v39 switched on 03:24; 113305K was bound before Admit now `ee520666` (`intakes`) started, so its intakes read job `3ba37dd9` read the page and the cycle wrote 15 Feb 2027 (unit `67fa52f6` filled 1). The rebind I made after that job was built (to the 19 Dec copy) did not stop the write. Release 145 read back: 119574G holds 15 Feb, 15 Mar, 26 Jul 2027 and the undated, yearless "February" row `6f200ef9` (data, not a release). A new P0 still goes before 146.
+Signed: COORD-S1
