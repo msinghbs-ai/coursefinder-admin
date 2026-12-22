@@ -3703,3 +3703,18 @@ LESSON: A page-of-record rule ranks proved pages but does not change the link wr
 Finished: 22 Dec 2026, 10:36:26 AEDT
 
 STARTED 22 Dec 2026, 10:46:16 AEDT · restart · Flinders University: rerun mandatory status/coverage after active link rule 476, then work fee class 4 stored copies starting with the 29 not-international-view cases; no terminal replay
+
+
+PROGRESS 22 Dec 2026, 11:05:49 AEDT · Flinders University · Mandatory READER-STATUS still omits Flinders. Coverage and FIELD-PICTURE remain 483 active / links gap 123 / fees 182 / intakes 329 / deadline 482 / English 30 / academic entry 292 / description 263 / delivery 85 / campus 1. Fee picture remains 301 admitted, 134 bound-empty and 48 linked-unbound. No terminal request was replayed.
+
+DRAFT 22 Dec 2026, 11:05:49 AEDT · Flinders fees v33 · Active v30 misses current pages whose `Annual Indicative Fees` block prints the 2027 CSP amount before the 2027 FFP amount. Draft v33 cumulatively consumes the CSP amount and captures the second FFP amount; mapping check PASS. State is `draft`; no activation or admission.
+
+TEST 22 Dec 2026, 11:05:49 AEDT · Stored-page fields_v1 job `2d202e5d-9f00-4ff9-9cc9-ae5d5b6e3245` completed 8/8, failed 0, build current. Five positives PASS: 121084G A$45,700 annual, 121362A A$23,800 annual, 121504C A$49,000 annual, 002633F A$37,200 annual and 005195K A$46,500 annual. Must-be-empty 109283A remains empty because the page prints CSP only. Conflict target 121753H reads CRICOS 121362A/A$23,800 and `case_evidence_in_scope_v1=false`. Unchanged sibling 119370H remains A$41,800 annual. All seven digest-bound qualification cases return `matched=true`.
+
+HAND-OFF 22 Dec 2026, 11:05:49 AEDT · COORD-S1 independently qualify and activate Flinders fee mapping v33 using job `2d202e5d-9f00-4ff9-9cc9-ae5d5b6e3245`. After activation, send S3-UniAdmit to run Flinders fees and verify receipts, Website v3 and Zoho v3. Do not admit conflict 121753H from the 121362A page. S3-FieldConfig did not approve its own change.
+
+RESULT: Flinders University, fees: tested draft v33 closes the CSP-first/FFP-second reader miss; 7/7 qualification cases matched and the separate identity conflict remained outside scope. Coverage is unchanged because independent qualification/activation and admission remain pending. Sheet updated and read back at `Flinders 2027!A751:L751` and `Field Configuration AU53!J17`; entry tab unchanged.
+NEXT: Read COORD-S1 qualification/activation for Flinders v33; if active, run the governed fee admission and verify receipts plus Website/Zoho. Otherwise continue the unaffected 104 current international-view fee no-match/source cohort without rebinding the 29 non-international-view pages.
+RESTART LINE: Flinders University | fees class 4 | active v30; tested draft v33 | job 2d202e5d 8/8, seven cases matched, conflict 121753H out of scope | COORD qualification/activation pending; link/intake parity, exact 28 archives, 114041K and no description/delivery writer remain open | read v33 decision, admit/verify if active, otherwise continue current-view fee no-match/source outcomes
+LESSON: For CSP-first/FFP-second blocks, consume the CSP amount and keep one shared capture for FFP; state expected period/year and exclude cross-scope evidence before qualification.
+Finished: 22 Dec 2026, 11:05:49 AEDT
