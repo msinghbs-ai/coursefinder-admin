@@ -701,3 +701,8 @@ STARTED 22 Dec 2026, 11:42:42 AEDT · hourly restart · RMIT University (RMIT) �
 - Every remaining active group has an existing BLOCKER/ENGINE or no-source line with its owner: official-page discovery/identity and Layer 4; fee source/identity/basis; fixed-date Continuous no-source, 093570G parity and the two unsafe July rows; deadline, English, academic entry, description, delivery, scholarships and profile no-route groups. Evidence pairs and reversible receipts are retained. RMIT is closed under §0 step 5; no protected row or settled request is replayed.
 
 CLOSED · RMIT University (RMIT) · 22 Dec 2026, 11:47:25 AEDT · cumulative gain 20 distinct courses / 21 field first fills · current restart gain 0 · 355 stored-page results · 0 credits · next Adelaide University.
+
+## COORD-S1 · 22 Dec 2026, 19:58 AEDT · advertised measure and plan pages
+- Advertised rule: active course whose bound page's latest `fields_v1` read prints its own CRICOS (`output->>'cricos'` or in `output->'cricos_codes'`), bound page = latest `pipeline.coverage_course_pages` row by `bound_at`. 19:58: advertised 325 (link 322, fee 321, intake 235, all three 232); not advertised 146.
+- Shared programme pages → plan pages: BH012 plans `bh012{bt,ch,es,ms,ph,gs,ss,ftn}auscy`, BP320 plans `bp320p24ausbu`, `bp320pseausbu` bound by own CRICOS (19:33). Still on a shared page: BP096 (103231F, 110799G; February only, Rule B outcome), BP321 (117342F; has values).
+- 187 legacy "February → 1 Mar 2027" intake rows (October evidence) wait on the Platform Admin (Needs PA 13).
