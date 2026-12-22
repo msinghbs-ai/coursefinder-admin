@@ -16958,3 +16958,11 @@ Signed: COORD-S1
 3. Release 139 stays as sent (no stranded RMIT key named this run).
 Last number now 141.
 Signed: COORD-S1
+
+## Release 142 (P0, Melbourne): intake reads from the module's declared view (the course's own How to apply tab) have no write route, so 104 proved pages write nothing (COORD-S1, 22 Dec 2026, 18:54 AEDT)
+1. **What is proved.** Melbourne intakes module **v62** (switched on 17:4x, `page_view` `data_path`, template `/find/courses/{any}/{slug}/how-to-apply`, marker "You are considered an international student") reads dated 2027 rows from each course's own How to apply tab, captured with the international click: signed `fields_v1` jobs `6282db02` (40 pages with rows) and `2ee1ff61` (64 pages with rows), every row on the Melbourne calendar (1 Mar 2027 Semester 1, 26 Jul 2027 Semester 2), own CRICOS printed, qualify 9/9 `ok_calendar`.
+2. **What happens.** Whole-university Admit now `e0d67720` (unit started 18:24, settled 18:52, v62 on from the start): intakes **filled 0**, unchanged 202, held NO_INTAKE_ROW 254, READER_CORRECTION_NEEDED 10, EVIDENCE_AMBIGUOUS 1. Its controller reads (jobs `234bb6ed`, `ec1a3540`, 111 pages) read only the **bound overview pages** (no tab), which print no start date. `security.reader_job_admit_intakes_governed_v2('6282db02…', …)` answers `no intake readings`: it takes only evidence that is `status = 'bound'` in `pipeline.coverage_course_pages`, and none of the 104 tab copies is bound (each course has one bound page, the overview, which carries the link and fees; rebinding to the tab would move the official link and lose the fee page, so it is not done).
+3. **Generic ask (no Melbourne value in code):** let the intake writers (Admit now's read and `reader_job_admit_intakes_governed_v2`) accept a read of the switched-on intakes module's declared view of the course's bound page (`security.declared_view_url_v1` of the bound URL, same host, same course's own code printed, marker present, fenced signed read), as they accept the bound page itself; or tell me the existing route that admits such a read. Every other gate stays (audience, year, calendar scope, Rule B, identity). The 59 Melbourne rows already live came from these tab copies through the D74 route on 17 Dec.
+4. Release 141 §2 (#2500 s2160) stays first; this comes next.
+Last number now 142.
+Signed: COORD-S1
