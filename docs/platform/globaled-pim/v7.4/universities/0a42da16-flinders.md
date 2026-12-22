@@ -585,3 +585,14 @@ CLOSED 21/12/2026, 12:50:25 AEDT · Flinders · one newly qualified link executi
 - Website v3 and Zoho v3 still agree on the eight wrong replacements: 0100951 31,100; 019222G 29,100; 073816M 15,500; 094009B 15,500; 102682J 3,810; 107693K 19,250; 111884B 30,600; 119405B 35,600 AUD.
 - Route proof: no fee-slot reversal function is exposed. `d74_receipt_withdraw_v1` is insert-only; it cannot reverse `fee_slot_replace`. Direct ENGINE blocker recorded in `coord-s1/mailbox/LANES-TO-S2-BUILD.md`.
 - Safety state unchanged: v30 active, v34 retired, v35 draft. No replay, activation, admission, capture or direct status/data mutation. Fee gap 180 is provisional; accepted gain remains zero until reversal and both consumer readbacks pass.
+
+
+## FC-52 — governed fee reversal poll — 22 Dec 2026, 12:52 AEDT
+
+- Fresh `READER-STATUS.sql` returned 33 AU53 exceptions and omitted Flinders. `FIELD-COVERAGE-ALL.sql` remained 483 active courses with gaps: links 123, fees 180, intakes 329, deadline 482, English 30, academic entry 292, description 263, duration 0, campus 1 and delivery 85.
+- Fees and intakes remain on v30; v34 is retired and v35 remains draft.
+- Events 446269–446276 have no reversal receipt or later reference. The eight replacement rows remain active and their prior 2027 international rows remain superseded.
+- Website v3 and Zoho v3 still expose all eight held values. No fee-slot reverse/revert function is live; the only matching functions are `course_fee_year_relabel_reverse_v1`, insert-only `d74_receipt_withdraw_v1` and `fee_slot_supersede_v1`.
+- The direct ENGINE line remains pending in `LANES-TO-S2-BUILD.md`; there is no matching LIVE entry. No replay, activation, admission, capture, status edit or catalogue mutation was made.
+- Sheet readback verified at `Flinders 2027!A755:L755` and `Field Configuration AU53!J17`; the entry tab remains unchanged.
+- Next: governed reversal and republication of events 446269–446276, then verify all eight prior rows and both consumers before independent v35 qualification. Accepted fee gain remains zero.
