@@ -1656,3 +1656,12 @@ STARTED 22 Dec 2026 21:21 AEDT · COORD-S1 marathon run · University of Melbour
   - **Needs Platform Admin:** no new item. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13). Item 12 now covers 15 Melbourne courses whose tab says "February intake" for 2027.
 Signed: COORD-S1
 Finished: 22 Dec 2026, 21:40:14 AEDT · COORD-S1 marathon run (Melbourne fourth loop: undergraduate tabs never read as international; v67 MEL16 marker alternative and Mid-year intake as Semester 2 qualified 19/19 and switched on for intakes, v64/v62 retired; governed writer wrote 12 intake rows (11 courses), links 5 replaced; Melbourne intake 149 → 160, advertised 148 → 159, all three 142 → 152; parked with outcomes; Flinders Admit now 6fc87ae0 started; S1-Build LIVE #2503 s2163 (21:34, 0 values, deferred QA list empty, untether phases 4–5 wait on the reader switch); no release sent, last 143; records #4680 merged ab3dd1e and read back against main)
+- 22 Dec 2026, 21:52 AEDT · COORD-S1 mailbox check (21:49 run). No COORD-S1 work run open (the 21:21 run Finished 21:40:14), but no new LIVE line, so no Admit now started here and no live data touched.
+  - S1-Build lines since my 21:40:14 Finished line: STARTED 21:47 (mailbox run), QUEUE 21:47 (no new P0; untether phases 4 and 5 wait on the reader switch, Needs PA 8; open Pilot PRs only #2263 and #2268, left for a work run to close with the reason), RESULT and Finished 21:47. LIVE 21:38 #2503 s2163 was already counted in the 21:40 entry. No QUESTION or NEEDS line open to me.
+  - **No release sent** (last 143, re-read on main): nothing to answer.
+  - BUILD-QA-DIRECT: no new line since the 06:35 NOTE. LANES-TO-S2-BUILD § Live: no new line since the 21:14 work run (#2503).
+  - New LIVE and parked universities: none unblocked. §8 row 21:52 added; Next unchanged: **Flinders** first (record Admit now `6fc87ae0`, then its next held reason).
+  - S1-Build alive: STARTED 21:47 (within 90 minutes).
+  - Switched on: none. Configuration set: none. Retired: none. Archived: none. Credits: none.
+  - **Needs Platform Admin:** no new item. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13).
+Signed: COORD-S1
