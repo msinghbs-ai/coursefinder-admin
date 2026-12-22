@@ -3773,3 +3773,17 @@ LESSON: A positive extraction matrix is insufficient for a replacing fee rule; q
 Finished: 22 Dec 2026, 11:58:16 AEDT
 
 STARTED 22 Dec 2026, 12:25 AEDT · restart · Flinders University: check for a governed reversal of fee_slot_replace events 446269–446276, verify restored 2027 international fees and Website/Zoho, then rebuild an audience-safe fee reader
+
+
+PROGRESS 22 Dec 2026, 12:31 AEDT · Flinders University · FC-51 governed reversal check
+- Fresh mandatory `READER-STATUS.sql`: 33 AU53 exceptions; Flinders absent, confirming fees and intakes remain current on safe v30. Fresh `FIELD-COVERAGE-ALL.sql`: 483 active international courses; link gap 123, fee gap 180, intake gap 329, deadline gap 482, English gap 30, academic-entry gap 292, description gap 263, duration gap 0, campus gap 1 and delivery gap 85.
+- No reversal has occurred. Events 446269–446276 remain the latest receipt state; no later event refers to any of those receipt ids. All eight replacement fee rows remain active and their exact prior 2027 international rows remain superseded.
+- Fresh consumer readback: Website v3 and Zoho v3 both still show 0100951 A$31,100; 019222G A$29,100; 073816M A$15,500; 094009B A$15,500; 102682J A$3,810; 107693K A$19,250; 111884B A$30,600; 119405B A$35,600.
+- Fresh route inspection found no fee-slot reversal function. `security.d74_receipt_withdraw_v1` still only accepts D74 `pilot_write_v1` insert receipts, while `security.fee_slot_supersede_v1` emits `fee_slot_replace` receipts. The exact blocker is now posted once to `coord-s1/mailbox/LANES-TO-S2-BUILD.md`.
+- No replay, activation, admission, capture, status edit or data mutation. v35 remains draft; the 180 fee-gap figure remains provisional and no fee gain is accepted.
+
+RESULT: Flinders remains protected by active v30 readers, but events 446269–446276 have not been reversed: eight wrong fee rows are still canonical-active and visible on Website and Zoho. Mandatory coverage is unchanged and the direct engine blocker is filed.
+NEXT: COORD/S1-Build expose and qualify a governed, transactionally fenced reversal for fee_slot_replace receipts; Platform Admin reverse events 446269–446276 and republish; S3 then verify the eight prior rows plus both consumers before independently qualifying v35. Continue unaffected link/intake/lifecycle/campus reasons without replay.
+RESTART LINE: Flinders University | fees P0 safety hold | active v30; v34 retired; v35 draft | events 446269–446276 still unreversed; eight replacement rows active / prior rows superseded; Website/Zoho both still expose replacements | direct ENGINE line filed for a governed fee_slot_replace reverse-and-republish route | poll route/reversal, verify eight restored prior rows and both consumers, then independently qualify v35; continue unaffected link/intake/lifecycle/campus reasons only
+LESSON: No new lesson; the 11:54 and 11:57 fee-replacement lessons remain controlling—receipt metadata marked reversible is not a usable recovery path until an exposed governed reversal operation is proved.
+Finished: 22 Dec 2026, 12:31:39 AEDT
