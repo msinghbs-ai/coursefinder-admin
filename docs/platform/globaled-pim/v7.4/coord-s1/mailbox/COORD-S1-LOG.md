@@ -1927,3 +1927,4 @@ Finished: 23 Dec 2026, 07:42:46 AEDT · COORD-S1 marathon run (Curtin second loo
   - **Needs Platform Admin:** no new item from this check. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14), (15).
 Signed: COORD-S1
 Finished: 23 Dec 2026, 07:52:28 AEDT · COORD-S1 mailbox check (work run STARTED 07:20 Finished 07:42:46, so steps 3 to 5 in full; no S1-Build QUESTION or NEEDS, nothing sent, last release 146; no new LIVE line since #2506, no Admit now, no live data touched; §8 Next stays UWA; S1-Build alive 07:16/07:17/07:45; Needs PA open (1), (2), (4), (5), (7), (8), (10) to (15); records #4759 merged 9905ca1 and read back against main)
+STARTED 23 Dec 2026 08:24 AEDT · COORD-S1 marathon run · University of Western Australia (UWA: step 1 measure and advertised split; Admit now on switched-on readers; then the held reason blocking the most courses; record Admit now `e7e2c67a` final counts for Curtin)
