@@ -537,3 +537,14 @@ CLOSED 21/12/2026, 12:50:25 AEDT · Flinders · one newly qualified link executi
 - Google Sheet readback verified at Flinders 2027!A748:L748 and Field Configuration AU53!I17:J17; all 12 cell formats match row 747. Flinders entry 2027 remains unchanged.
 
 
+
+
+## 22 Dec 2026, 11:04 AEDT — FC-49 fee draft v33
+
+- Mandatory status remained current for Flinders. Coverage before and after this configuration-only cycle is unchanged: 483 active courses; gaps official link 123, fees 182, intakes 329, deadline 482, English 30, academic entry 292, description 263, delivery mode 85 and campus 1.
+- Audited all 134 bound fee gaps: 104 current international-view copies, 29 non-international-view copies and one null audience view. The 29 alternate-copy candidates do not supply a current exact international fee, so no rebind was made.
+- Current pages expose a configuration-only miss: `Annual Indicative Fees` can print a 2027 CSP amount first and the 2027 FFP amount second. Draft v33 keeps active v30 behaviour and adds this CSP-first/FFP-second alternative; state remains `draft`.
+- Stored-page job `2d202e5d-9f00-4ff9-9cc9-ae5d5b6e3245` finished 8/8 with zero failures. Five positives matched: 121084G A$45,700, 121362A A$23,800, 121504C A$49,000, 002633F A$37,200 and 005195K A$46,500. Negative 109283A remained empty; unchanged sibling 119370H remained A$41,800. Conflict evidence for target 121753H prints CRICOS 121362A and is outside fee scope.
+- Seven digest-bound fee qualification cases all return `matched=true`. COORD-S1 must independently qualify and activate v33; S3-FieldConfig did not qualify, activate or admit it.
+- Google Sheet updated at `Flinders 2027!A751:L751` and `Field Configuration AU53!J17`; entry tab unchanged.
+- Next: COORD-S1 qualify/activate v33 from the complete job; once active, S3-UniAdmit runs Flinders fees and verifies receipts, Website v3 and Zoho v3. Continue open link/intake identity parity, exact 28 lifecycle archives, 114041K and unavailable description/delivery writers independently.
