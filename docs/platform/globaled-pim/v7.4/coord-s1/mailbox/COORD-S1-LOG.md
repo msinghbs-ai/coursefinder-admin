@@ -1615,3 +1615,4 @@ Finished: 22 Dec 2026, 19:51:52 AEDT · COORD-S1 mailbox check (work run STARTED
   - Captures 10 ($0 direct reads). Reads: fields `9cbe6f8a` (10), page text `52f39be5` (9) + reuse `48ee98bc` (1). Configuration set: none (relinks only). Switched on: none. Retired: none. Archived: none.
 Signed: COORD-S1
 Finished: 22 Dec 2026, 19:56:46 AEDT · COORD-S1 marathon run (RMIT: `fe6b9798` recorded, release 141 §2 read back; 10 courses on shared programme pages relinked to their own plan pages by own CRICOS; Admit now `fba5a5d0` wrote intake rows 10, links 10 replaced, fees 7 re-proved; RMIT intake 232 → 242, advertised 225 → 235; parked on Needs PA 11, 12 and new 13; no release sent, last 142; Melbourne waits on 142)
+STARTED 22 Dec 2026 20:21 AEDT · COORD-S1 marathon run · University of Melbourne (`de6d32b0`: release 142 LIVE 19:53 (#2501), Admit now `intakes` on the 101 declared-view reads, then the next held reason)
