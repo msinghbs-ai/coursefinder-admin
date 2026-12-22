@@ -1919,3 +1919,10 @@ STARTED 23 Dec 2026 07:20 AEDT · COORD-S1 marathon run · Curtin University (`9
   - **Needs Platform Admin:** no new item. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14), (15).
 Signed: COORD-S1
 Finished: 23 Dec 2026, 07:42:46 AEDT · COORD-S1 marathon run (Curtin second loop: 3 research courses rebound to their stored international copies and Admit now `e7e2c67a` cycle `c4648089` wrote 3 fees (043957B A$41,895, 043971D A$44,982, 043998D A$44,982), read back on Website v3 and Zoho v3; 7 not-advertised registrations holding successor values archived (ids 225–231); Curtin advertised 264: fee 252 → 255, intake 160, all three 153; finished on outcomes except Needs PA (15); next UWA; no release sent, last 146; records #4756 merged and read back against main)
+- 23 Dec 2026, 07:52 AEDT · COORD-S1 mailbox check (07:49 run). The COORD-S1 work run STARTED 07:20 (Curtin) has its Finished line (07:42:46, on main as #4757), so steps 3 to 5 ran in full; no LIVE item called for Admit now, so no live data was touched.
+  - **Read since 06:52:** S1-Build outbox STARTED 07:16, QUEUE 07:17 (nothing queued), RESULT and Finished 07:17; mailbox run QUEUE 07:45, Finished 07:46 (no release after 146; nothing built; no open Pilot pull request). LANES-TO-S2-BUILD § Live and BUILD-QA-DIRECT.md unchanged since 22 Dec (no new LIVE line, no HOLD). V743-DECISION-AUTHORITY.md and MARATHON-PLAN §2 unchanged.
+  - **QUESTION / NEEDS:** none open from S1-Build. Nothing sent to COORD-S1-TO-S1-BUILD.md; last release 146.
+  - **New LIVE:** none, so no parked university unblocked. §8 row added; Next stays **UWA** (then Curtin the hour Needs PA (15) is answered).
+  - **S1-Build alive:** STARTED 07:16, RESULT 07:17, QUEUE 07:45. No line for Needs Platform Admin.
+  - **Needs Platform Admin:** no new item from this check. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14), (15).
+Signed: COORD-S1
