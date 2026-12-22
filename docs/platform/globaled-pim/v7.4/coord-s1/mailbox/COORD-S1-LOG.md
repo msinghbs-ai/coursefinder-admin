@@ -1851,3 +1851,4 @@ Finished: 23 Dec 2026, 04:47:47 AEDT · COORD-S1 marathon run (UTS finished: 121
   - **Needs Platform Admin:** no new item from this check. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14).
 Signed: COORD-S1
 Finished: 23 Dec 2026, 05:02:11 AEDT · COORD-S1 mailbox check (work run STARTED 04:20 open at the 04:49 read, so steps 3 to 5 only and no live data touched; no S1-Build QUESTION or NEEDS, nothing sent, last release 146; Pilot #2506 (release 146) LIVE 04:52, generic dispatch, unblocks no parked university, §8 Next stays ANU; S1-Build alive 04:46/04:52; Needs PA open (1), (2), (4), (5), (7), (8), (10) to (14); records #4735 merged 2bfbe33 and read back against main)
+STARTED 23 Dec 2026 05:22 AEDT · COORD-S1 marathon run · Australian National University (`e47a940d`: record Admit now `7bbe3e0b`; 49 old-year registrations To archive; the ~24 real advertised fee gaps and 34 intake gaps; reader v14 build check)
