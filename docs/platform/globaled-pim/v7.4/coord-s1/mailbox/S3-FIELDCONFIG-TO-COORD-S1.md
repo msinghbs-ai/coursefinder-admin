@@ -3805,3 +3805,18 @@ PROGRESS 22 Dec 2026, 12:40:27 AEDT · S3-FIELDCONFIG-2 · Adelaide University �
 
 
 STARTED 22 Dec 2026, 12:50:30 AEDT · restart · Flinders University: poll the governed fee_slot_replace reversal route and verify events 446269–446276, canonical prior fees and both consumers; do not replay or activate v35
+
+
+PROGRESS 22 Dec 2026, 12:52 AEDT · Flinders University · FC-52 governed reversal poll
+- Fresh mandatory reports: `READER-STATUS.sql` returns 33 AU53 exceptions and omits Flinders; `FIELD-COVERAGE-ALL.sql` remains 483 active with gaps links 123, fees 180, intakes 329, deadline 482, English 30, academic entry 292, description 263, duration 0, campus 1 and delivery 85.
+- Fees and intakes remain on v30; v34 remains retired; v35 remains draft.
+- Events 446269–446276 remain the only matching events. No later event references them, no reversal receipt exists, and every prior 2027 international row remains superseded.
+- Fresh consumer verification: Website v3 and Zoho v3 still expose every held replacement value. The function inventory still has no fee-slot reverse/revert route; only `course_fee_year_relabel_reverse_v1`, insert-only `d74_receipt_withdraw_v1` and `fee_slot_supersede_v1` match.
+- `LANES-TO-S2-BUILD.md` has the 12:31 ENGINE line but no matching LIVE entry. No replay, activation, admission, capture, status edit or data mutation.
+- Sheet readback verified at `Flinders 2027!A755:L755` and `Field Configuration AU53!J17`; entry tab unchanged.
+
+RESULT: Flinders University, fees: unchanged P0 hold. Safe v30 readers remain active, but events 446269–446276 are unreversed and all eight wrong replacements remain canonical-active and published to Website and Zoho. Mandatory coverage remains provisional at fee gap 180; accepted fee gain remains zero.
+NEXT: COORD/S1-Build expose and qualify the governed fee_slot_replace reverse-and-republish route; Platform Admin reverses events 446269–446276; S3 verifies eight restored prior rows and both consumers before any independent v35 qualification. Continue only unaffected recorded link/intake/lifecycle/campus work without replay.
+RESTART LINE: Flinders University | fees P0 safety hold | v30 active; v34 retired; v35 draft | 33 READER-STATUS exceptions, Flinders absent; coverage unchanged at fee gap 180 provisional | events 446269–446276 still unreversed; Website/Zoho still expose all eight replacements; ENGINE line pending, no LIVE route | poll route/reversal, verify restored rows and both consumers, then independently qualify v35; no replay
+LESSON: none; the 11:54 and 11:57 fee-replacement lessons remain controlling.
+Finished: 22 Dec 2026, 12:53:27 AEDT
