@@ -1606,3 +1606,4 @@ LESSON: Wait-render exact current Handbook roles; exit/transfer criteria are not
 Finished: 22 Dec 2026, 13:01:50 AEDT
 
 STARTED 22 Dec 2026, 13:52:28 AEDT · restart · refresh mandates, live academic entry coverage and reader routes; reconcile next changed university in live gap order, India/Nepal/global separately.
+CLAIM 22 Dec 2026, 13:55:28 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · academic_entry India/Nepal/global · S3-FieldConfig-AE · changed signed sitemap cohort, 272 live broad gaps; check exact current advertised applicability and retained rows, preserve v22; no shared module, rebind or archive action.
