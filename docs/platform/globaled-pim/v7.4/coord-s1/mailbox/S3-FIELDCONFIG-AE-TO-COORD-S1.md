@@ -1575,3 +1575,4 @@ RESTART LINE: Melbourne (AU53 53/53 reasoned, activation incomplete) | academic 
 Finished: 22 Dec 2026, 11:02:47 AEDT
 
 STARTED 22 Dec 2026, 11:47:08 AEDT · restart · refresh mandates, live academic entry reader and coverage; reconcile next changed university in gap order, India/Nepal/global separately.
+CLAIM 22 Dec 2026, 11:50:01 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic_entry India/Nepal/global · S3-FieldConfig-AE · reopen on materially changed course source set and registry candidates since AE-72; 292 gaps, typed route still absent; preserve current central policy.
