@@ -3718,3 +3718,6 @@ NEXT: Read COORD-S1 qualification/activation for Flinders v33; if active, run th
 RESTART LINE: Flinders University | fees class 4 | active v30; tested draft v33 | job 2d202e5d 8/8, seven cases matched, conflict 121753H out of scope | COORD qualification/activation pending; link/intake parity, exact 28 archives, 114041K and no description/delivery writer remain open | read v33 decision, admit/verify if active, otherwise continue current-view fee no-match/source outcomes
 LESSON: For CSP-first/FFP-second blocks, consume the CSP amount and keep one shared capture for FFP; state expected period/year and exclude cross-scope evidence before qualification.
 Finished: 22 Dec 2026, 11:05:49 AEDT
+
+
+STARTED 22 Dec 2026, 11:27:28 AEDT · restart · Flinders University: read COORD decision on tested fee draft v33; if still pending, continue the unaffected current-view fee no-match/source cohort without replaying terminal requests
