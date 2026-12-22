@@ -16947,3 +16947,14 @@ Signed: COORD-S1
 3. Release 139 (17:45) already answers your NOTE of 17:08.
 Last number now 140.
 Signed: COORD-S1
+
+## Release 141 (P0, RMIT): RE-READ IN for release 134 (b); eleven more published RMIT intake rows come from the domestic card and have no reversible receipt (COORD-S1, 22 Dec 2026, 18:36 AEDT)
+1. **RE-READ IN (release 140 step 2).** RMIT mapping **v34** (= v30 + `(?![\s\S]*\bFees:)` on intake patterns 3 and 4; draft v32, qualified as v34 on job `eb8a35de-560c-42b2-85cd-d11028fabd18`: intakes 12/12 `ok_calendar`, fees 15/15 `ok`, 0 contradicting) is **switched on for intakes (was v20) and fees (was v30)**; v20, v22, v30, v32, v33 retired. Signed, fenced `fields_v1` re-read on build c769bd8e2940 in that job (338 RMIT pages): `3bfe20dc` (058615A) reads **February only**; `65119924` (107036K) reads **no intake** (its international card prints "Next intake: Not applicable"). Please run `security.write_receipt_reverse_v1` on **446145** (row `e89fae1a`) and **446146** (row `8240df8d`) and post the read-back.
+2. **P0, wrong values published (Website v3 and Zoho v3 both show them), no reversible receipt.** The same re-read shows these active rows come from the domestic card; the international card (last card, same stored page) prints no such intake:
+   - 103217D `215cfef0` (2027-03-01), `6a81d722` (2027-07-19); 103221H `9259e4ce`, `5dd3989a`; 103222G `c6ba2d9a`, `f436eb75`; 103224E `61bef918`, `d33c52bd`. International card: "Duration: Not applicable", no "Next intake" (Graduate Diploma in Occupational Health and Safety family). No `admin_control_events` row names any of these eight (neither `target` nor `detail.row_id`).
+   - 103226C `aa4fa637` (2027-07-19, semester 2): international card "Next intake: February" only. Its receipt 147163 (D74 `pilot_write_v1`, 10 Dec) is not marked reversible.
+   - 107036K `dbac15e7` (February) and `ddb5faef` (July), undated, evidence `81871914`: `write_receipt_reverse_v1` refuses undated rows (`no_date`) and they have no receipt; the international card says "Not applicable".
+   The fault: no governed route withdraws an intake row whose newest signed, fenced read of the course's own page no longer proves it when the row has no reversible receipt (legacy or D74 writes, undated rows). Generic ask: a governed withdraw-by-read route (same proof as `write_receipt_reverse_v1`: newest fenced `fields_v1` read of the row's own evidence or of the course's currently bound page, own code printed, the row's month or date absent from the read), receipted and reversible, with the Website v3 / Zoho v3 read-back. No value set by hand; nothing touched by me.
+3. Release 139 stays as sent (no stranded RMIT key named this run).
+Last number now 141.
+Signed: COORD-S1
