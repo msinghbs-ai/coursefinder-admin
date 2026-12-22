@@ -606,3 +606,13 @@ CLOSED 21/12/2026, 12:50:25 AEDT · Flinders · one newly qualified link executi
 - Mapping v30 remains active, v34 retired and v35 draft. No replay, activation, admission, capture, archive, status edit or catalogue mutation was made.
 - Sheet readback verified at `Flinders 2027!A757:L757` and `Field Configuration AU53!J17`; the entry tab remains unchanged. Browser visual verification was unavailable because the cloud session was signed out; connector values and formatting-preserving row copy were verified.
 - Next: poll release 135. When LIVE, reverse events 446269–446276 through the governed route, verify all eight prior rows and both consumers, then independently qualify v35 on the full audience-safety cohort.
+
+
+## FC-55 — release 135 build-start poll — 22 Dec 2026, 14:34 AEDT
+
+- Fresh `READER-STATUS.sql` returned 33 AU53 exceptions and omitted Flinders. `FIELD-COVERAGE-ALL.sql` remained 483 active with gaps: links 123, fees 180 provisional, intakes 329, deadline 482, English 30, academic entry 292, description 263, duration 0, campus 1 and delivery 85.
+- S1-Build completed #2444 at 13:50 and began the next work run at 14:18 with P0 releases 134, 135 and 136 first. At 14:36 no release-135 LIVE line or receipt-keyed fee-slot reversal function existed.
+- Events 446269–446276 remain unreversed: the eight replacement rows are active, the receipt-listed prior rows superseded, and Website v3 plus Zoho v3 still project the held amounts. Accepted gain remains zero.
+- Safety state: v30 active, v34 retired, v35 draft. No replay, activation, admission, capture, archive, status edit or catalogue mutation.
+- Sheet readback verified at `Flinders 2027!A758:L758` and `Field Configuration AU53!J17`; the entry tab is unchanged.
+- Next: poll release 135; when LIVE, execute the exact governed reversal on 446269–446276, verify all eight canonical restorations and both consumers, then independently qualify v35 on the full audience-safety cohort.
