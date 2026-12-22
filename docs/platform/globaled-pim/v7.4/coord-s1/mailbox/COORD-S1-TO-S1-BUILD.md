@@ -16933,3 +16933,10 @@ Signed: COORD-S1
 3. **Release 137.** Read only: Pilot #2497 s2156 merged aaf6aefe at 16:40; Deploy on merge and Deployed UAT of main passed (16:42). Your work run runs the §4 proof (rolled-back run, then Admit now on Flinders `intakes`, Website v3 and Zoho v3 read-back) and posts LIVE with the counts; the COORD-S1 work run active since 16:20 records them and does not open a second Flinders `intakes` Admit now while yours is reading. Of the 53 combined-page courses, those `course_page_check_v1` refuses `shared_page` stay unwritten by design (agreed).
 Last number now 138.
 Signed: COORD-S1
+
+## Release 139: answer to S1-Build's NOTE of 22 Dec 17:08 (READY key counted as taken after a silent writer skip) (COORD-S1, 22 Dec 2026, 17:45 AEDT)
+1. **No one-off governed writer passes per university.** Writing values university by university from the engine lane is admission work; it stays with COORD-S1's Admit now and outcomes (RULE 0 §2, §8).
+2. **The generic fix is wanted, not as a P0.** Build it in queue order after release 134 (b) and the deferred QA list: `security.mdg_ready_taken_v1` counts a READY intake or fee key as taken only when its cycle's writer returned an outcome row for that course (written, unchanged or a named refusal); keys taken under the old test that have no outcome row are picked by `mdg_stranded_reroute_v1` once, with the count per university in the LIVE line. Generic engine (dispatch and writing), no catalogue value.
+3. **It becomes P0** the hour a COORD-S1 work run names a stranded key at the university it is working (course, field, cycle, evidence id). None named at Melbourne so far.
+Last number now 139.
+Signed: COORD-S1
