@@ -1589,3 +1589,5 @@ NEXT: Macquarie University academic entry (276 broad gaps), changed dependencies
 RESTART LINE: Flinders (AU53 53/53 reasoned; activation incomplete) | academic entry India/Nepal/global | no new draft/pointer; v27 historical rejection | source-only 4ac2a89e 8/8 + ebc09efb 1/1 + b65fbcc8 1/1 + 3f100d87 3/3 | B6 LIVE typed saved-case/first-fill/correction; 28 registry lifecycle, scope/edition/identity | reconcile next changed dependency Macquarie 276; no unchanged replay
 LESSON: Academy diploma ATAR40 is not undergraduate direct-entry ATAR60; preserve separate foreign credential scales, strict applicant audience and HDR research-component versus entire degree grade.
 Finished: 22 Dec 2026, 12:02:00 AEDT
+
+STARTED 22 Dec 2026, 12:48:14 AEDT · restart · refresh mandates, live academic entry reader/coverage; reconcile next changed university in descending gap order, India/Nepal/global separately.
