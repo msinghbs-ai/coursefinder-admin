@@ -3789,3 +3789,6 @@ LESSON: No new lesson; the 11:54 and 11:57 fee-replacement lessons remain contro
 Finished: 22 Dec 2026, 12:31:39 AEDT
 
 SHEET READBACK 22 Dec 2026, 12:34 AEDT · Flinders 2027 A754:L754 = FC-51 exact 12/12 values; Field Configuration AU53 I17:J17 includes the 12:31 reversal state and next action. Copied native row format from row 753; Flinders 2027 grid extended to row 754. Entry tab unchanged. No unrelated sheet cells changed.
+
+
+STARTED 22 Dec 2026, 12:36:42 AEDT · restart · Adelaide University: resume existing request 34b29641 to settlement; verify current v25 pointers, §4b/C23 and both consumers without duplicate request or Western Sydney replay
