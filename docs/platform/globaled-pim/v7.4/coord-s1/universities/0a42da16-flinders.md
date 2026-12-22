@@ -501,3 +501,12 @@ BLOCKER · Flinders University · fees · eight wrong audience replacements #446
 
 RESTART LINE: Flinders University | fees | v34 retired; v30 restored | qualify job 2d202e5d-9f00-4ff9-9cc9-ae5d5b6e3245; Admit now ad0f7da4-e92b-4f16-9007-bc229ed2f319 settled 13 receipts / net +2 | waiting on governed reversal of fee_slot_replace events 446269–446276 and an audience-safe reader | verify eight restored prior rows plus Website/Zoho; then test the full extracted cohort before any fee admission
 
+
+## 22 Dec 2026, 13:32:26 AEDT — FC-53 release-135 poll
+
+- Mandatory state: READER-STATUS has 33 AU53 exceptions and omits Flinders; coverage remains 483 active / links 123 / fees 180 provisional / intakes 329 / deadlines 482 / English 30 / academic entry 292 / descriptions 263 / campus 1 / delivery 85.
+- Fee recovery: COORD release 135 is accepted and S1-Build queued it at 12:45, but the 13:16 checkpoint has no LIVE item and live pg_proc has no fee_slot_replace reversal route. Events 446269–446276 remain unreversed; replacement rows are active, prior rows superseded, and Website plus Zoho still publish all eight held amounts.
+- Unaffected fields: the 28 lifecycle hand-off courses remain active; no description, delivery, campus, link adapter-identity or intake multi-code parity writer route is LIVE. No replay or mutation.
+- Sheet: FC-53 read back at Flinders 2027!A756:L756; Field Configuration AU53!I17:J17 updated; entry tab unchanged.
+- Next: run only the governed release-135 route when LIVE, verify canonical and both consumers, then independently qualify v35 against the full extracted/replacement cohort.
+- Lesson: none; retain the 11:54 and 11:57 audience and reversible-receipt lessons.
