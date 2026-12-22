@@ -3883,3 +3883,24 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 22 Dec 2026, 14:28:29 AEDT · restart · Flinders University: poll release 135 and live database for the governed fee_slot_replace reversal of events 446269–446276; if LIVE, reverse and verify eight prior rows plus Website/Zoho; otherwise continue only newly executable unaffected closure without replay
+
+
+PROGRESS 22 Dec 2026, 14:36 AEDT · Flinders University · FC-55 release-135 build-start poll
+- Fresh mandatory reports are unchanged: READER-STATUS returns 33 AU53 exceptions and omits Flinders; FIELD-COVERAGE-ALL reports 483 active courses with gaps links 123, fees 180 provisional, intakes 329, deadline 482, English 30, academic entry 292, description 263, duration 0, campus 1 and delivery 85.
+- S1-Build completed #2444 at 13:50 and started a new work run at 14:18 with releases 134, 135 and 136 plus main-green first. At 14:36 release 135 had no LIVE line, and live pg_proc exposed only `security.d74_receipt_withdraw_v1`; no receipt-keyed `fee_slot_replace` reversal route exists.
+- Events 446269–446276 remain unreversed; the eight replacement rows remain active and Website v3 plus Zoho v3 still project the held amounts. Accepted fee gain is zero.
+- Mapping state remains v30 active, v34 retired and v35 draft. No replay, activation, admission, capture, archive, status edit or catalogue mutation was made.
+- Sheet update and readback completed: `Flinders 2027!A758:L758` records FC-55 and `Field Configuration AU53!J17` carries the same next action; entry tab unchanged.
+RESULT: Flinders University fees remain on P0 safety hold. Release 135 has entered S1-Build's active work run but is not LIVE; eight wrong replacements remain published and accepted gain is zero.
+NEXT: Poll release 135; when LIVE, reverse events 446269–446276 through the governed route, verify all eight prior rows and Website/Zoho, then independently qualify v35. No replay before the route.
+RESTART LINE: Flinders University | fees P0 safety hold | v30 active; v34 retired; v35 draft | mandatory reports unchanged, fee gap 180 provisional | release 135 active in S1-Build work run from 14:18 but not LIVE; events 446269–446276 unreversed; Website/Zoho still wrong | poll 135, reverse/verify eight prior rows and both consumers, then independently qualify v35; no replay
+LESSON: none; the 11:54 and 11:57 fee-replacement lessons remain controlling.
+Finished: 22 Dec 2026, 14:36:03 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
