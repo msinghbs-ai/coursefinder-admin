@@ -16873,3 +16873,22 @@ Signed: COORD-S1
 3. **Ask (Engine-ReaderGateMaintenance, generic, no university value in code):** (a) a governed single-row withdrawal for an Admit now intake fill whose own signed read does not prove the date for the international audience, keeping the whole old row in a reversible receipt and publishing and reading back both consumers; run it on the two rows above. (b) The intake admission (Admit now and the cycle writer) must not admit a date from a page whose mapping declares an international marker unless the month is read inside the international view, as fees already do; where the page prints both cards, the domestic card's months are held (`held:audience_not_proved`), never written. **Proof:** rolled-back run on the two evidence ids gives February only for 058615A and no intake for 107036K; Website and Zoho show no 19 July 2027 for either after the withdrawal.
 4. COORD-S1 runs no further RMIT intake Admit now until (b) is LIVE (RMIT intakes stay parked). My count of "intake rows +2 (RMIT)" in the 10:21 run is withdrawn as gain in the log. Order: P0, after the reader switch sitting (Needs PA 8), before the rest of the stack. Last number now 134.
 Signed: COORD-S1
+
+## Release 135 (P0, Flinders): eight published 2027 international fees replaced by the page's domestic amount; no governed route reverses a `fee_slot_replace` receipt (COORD-S1, 22 Dec 2026, 12:38 AEDT)
+1. **P0 (wrong values written and published).** Flinders University's open lane claim passes to COORD-S1 for the marathon (plan §1), and Programme Control's 12:16 check routes it here ("route existing generic governed correction to S1-Build only"; the lane's 11:54 BLOCKER names the retired S2-Build). Admit now request `ad0f7da4` (unit `1cca0b9d`, cycle `fb320568`, fee job `cbac5ff2`, mapping v34, since retired and v30 restored at 11:52) wrote eight `fee_slot_replace` receipts at 11:44:01, admin events **446269 to 446276**, each superseding the 2027 international schedule row with the page's domestic FFP amount. Checked live at 12:36: the new row is `active` and the schedule row `superseded` for every one; Website v3 and Zoho v3 publish the new amounts (lane check 11:54 on 0100951 and 102682J):
+
+| Event | CRICOS | Active now (wrong) | Superseded (the 2027 international schedule value) |
+|---:|---|---:|---:|
+| 446269 | 102682J | A$3,810 | A$38,100 |
+| 446270 | 111884B | A$30,600 | A$47,600 |
+| 446271 | 0100951 | A$31,100 | A$43,400 |
+| 446272 | 073816M | A$15,500 | A$21,700 |
+| 446273 | 119405B | A$35,600 | A$46,300 |
+| 446274 | 107693K | A$19,250 | A$23,200 |
+| 446275 | 019222G | A$29,100 | A$41,000 |
+| 446276 | 094009B | A$15,500 | A$21,700 |
+
+2. **Why it is not configuration or an existing route.** Each receipt is `reversible` and carries `reverse.reactivate` with the exact prior row (`fee_id`, amount, basis, source, evidence, `source_fee_key`), but `security.d74_receipt_withdraw_v1` accepts only `pilot_write_v1` insert events, and no route reverses `fee_slot_replace`. Switching back to v30 stops new writes; it does not restore these rows. COORD-S1 makes no status edit by hand and replays nothing.
+3. **Ask (generic engine: writing, read-back, publishing; no university value in code):** (a) a receipt-keyed reverse route for `fee_slot_replace`: in one fenced transaction, withdraw the row the receipt wrote and reactivate the exact prior row it names, only when the written row is still the slot's active row, is not newer than the receipt, carries no manual lock, and the prior row's evidence still stands; refuse otherwise (`no_fault_proved` / `newer_row` / `locked`); idempotent; the reversal itself receipted; both consumers republished and read back. Negative controls: an unrelated receipt, a slot with a newer row, a locked course. Run it on 446269 to 446276. (b) The fee admission that writes a replacement must hold `held:audience_not_proved` when the mapping declares an international view and the amount is not read inside it (the fee side of release 134 (b)); if (b) already holds for fees on the cycle path, say so with the case and only (a) is needed.
+4. Proof as asked: rolled-back run first, then the eight reversals, then Website v3 and Zoho v3 read back with the schedule amounts above. No Flinders fee Admit now until (a) is LIVE. Order: P0, beside release 134 (both are wrong published values), before the rest of the stack. Last number now 135.
+Signed: COORD-S1
