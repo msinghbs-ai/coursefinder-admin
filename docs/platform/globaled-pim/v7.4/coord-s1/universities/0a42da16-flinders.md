@@ -470,3 +470,34 @@ Next: poll unit `ec2bd1e2-abf1-4b7f-84a4-85b7817ad5f9` to settlement, rerun `REA
 - Link class 2 remains five: four exact-title rows are Layer 4 pending (004716J, 028941B, 048576G, 106667J); 107190M is the superseded 2026 BISES page and remains with the exact lifecycle/archive action. No bypass.
 - Next unaffected fee split from current bound copies: 105 `fee_status=no_match`, 29 `fee_status=not_international_view`. Work the 29 copy-selection cases first; no terminal fee-schedule request was replayed.
 - Google Sheet read-back verified at `Flinders 2027!A750:L750` and `Field Configuration AU53!I17:J17`; `Flinders entry 2027` remains unchanged. No capture, AI or Firecrawl credit was used.
+
+### 22 Dec 2026, 11:54:54 AEDT · FC-50 fee v34 whole-university audit and safety restore
+
+- Qualification: draft v33 job `2d202e5d-9f00-4ff9-9cc9-ae5d5b6e3245` saved qualified v34. Gates reported admitted subset 4/4, fee disagreements 0, seven of seven configured cases matched, one empty page matched, modules passed fees and intakes. Stored-copy check: seven same copy, one other copy in its declared view, zero wrong view.
+- Activation: fees and unchanged intakes switched v30→v34. Lane-owned unused drafts v31–v33 were retired.
+- Admit now: request `ad0f7da4-e92b-4f16-9007-bc229ed2f319`, unit `1cca0b9d-352f-4b5f-8ed3-50b735dd0a9d`, workflow `af9a767e-c6ee-4fac-b61c-1228b7ce6118`, MDG cycle `fb320568-b78e-4118-826a-55e77fd3fe0e`, fee job `cbac5ff2-7a81-4289-99da-11069a28e06c`. Settled DONE at 11:52 AEDT: 391 reads, 0 failed; 5 filled, 8 replaced, 64 unchanged, 13 receipts, one chunk, zero failed chunks. Coverage moved only 301→303 fee-covered courses, gap 182→180.
+- Net new covered courses: 121289E A$54,900 annual; 121504C A$49,000 annual. Website v3 and Zoho v3 expose both.
+- Receipt audit failed the audience assumption. Events #446269–#446276 are `fee_slot_replace` receipts that replaced eight existing 2027 international schedule values with the page's domestic FFP amount:
+
+| Event | CRICOS | Prior international schedule | v34 page FFP |
+|---:|---|---:|---:|
+| 446269 | 102682J | A$38,100 | A$3,810 |
+| 446270 | 111884B | A$47,600 | A$30,600 |
+| 446271 | 0100951 | A$43,400 | A$31,100 |
+| 446272 | 073816M | A$21,700 | A$15,500 |
+| 446273 | 119405B | A$46,300 | A$35,600 |
+| 446274 | 107693K | A$23,200 | A$19,250 |
+| 446275 | 019222G | A$41,000 | A$29,100 |
+| 446276 | 094009B | A$21,700 | A$15,500 |
+
+- Consumers currently project these replacements; compact checks confirmed Website v3 and Zoho v3 both show 0100951 A$31,100 and 102682J A$3,810. The receipt payloads retain the exact prior fee row ids and mark the operation reversible.
+- Safety action completed: fees and intakes reactivated on v30 at 11:52 AEDT; v34 retired. READER-STATUS again omits Flinders (both modules current). This prevents another v34 admission but does not reverse durable rows.
+- Reversal blocker: there is no exposed governed reverse function for `fee_slot_replace`. `security.d74_receipt_withdraw_v1` only accepts `pilot_write_v1` insert events, so it cannot accept #446269–#446276. Required: S2-Build supplies a transactionally fenced reverse-and-republish route; Platform Admin executes the eight receipts. Never update statuses by hand and never replay the whole request.
+- Controller blocker: the inner workflow parked at admit with `STAGE_ERROR: deadlock detected` after the cycle had committed and published the rows. The outer request later reconciled to DONE. Fix owner S2-Build; acceptance is automatic retry/reconciliation without hiding committed receipts.
+- Sheet: appended `Flinders 2027` row 752 / FC-50 and updated `Field Configuration AU53` row 17. The entry tab was unchanged.
+- Credits/spend: stored-only run; no capture or AI spend.
+
+BLOCKER · Flinders University · fees · eight wrong audience replacements #446269–#446276 · engine/no-route · receipt payloads contain prior rows but no governed reverse operation exists · S2-Build + Platform Admin · reverse eight events, republish, and verify canonical/Website v3/Zoho v3 before any new fee admission.
+
+RESTART LINE: Flinders University | fees | v34 retired; v30 restored | qualify job 2d202e5d-9f00-4ff9-9cc9-ae5d5b6e3245; Admit now ad0f7da4-e92b-4f16-9007-bc229ed2f319 settled 13 receipts / net +2 | waiting on governed reversal of fee_slot_replace events 446269–446276 and an audience-safe reader | verify eight restored prior rows plus Website/Zoho; then test the full extracted cohort before any fee admission
+
