@@ -1566,3 +1566,6 @@ Finished: 22 Dec 2026, 17:52:11 AEDT · COORD-S1 marathon run (Melbourne second 
   - **Needs Platform Admin:** no new item (list as in the 17:52 Finished entry).
 Signed: COORD-S1
 Finished: 22 Dec 2026, 18:03:33 AEDT · COORD-S1 mailbox check (work run active at 17:49, so no live data touched; no release sent: S1-Build's NOTE 17:08 and STATUS 17:26 already answered by the work run as releases 139 and 140, last 140; a duplicate draft 139 was withdrawn unmerged; RMIT first in §8 Next via release 140, Flinders on 139; S1-Build alive 17:45/17:47; records #4646 merged 3e7f45fb and read back against main)
+
+- STARTED 22 Dec 2026 18:24 AEDT · COORD-S1 marathon run · **RMIT University** first (release 140: release 134 (b) as configuration, v30 + last-card lookahead, qualify, switch on, signed re-read of `3bfe20dc` and `65119924`), then **University of Melbourne** (`de6d32b0`; record `5986175e`, Admit now for the 108 relinked) per §8 Next of 18:01. Scheduled run fired 18:19; the 17:21 work run Finished 17:52:11 and the 17:49 mailbox check Finished 18:03:33; no other COORD-S1 run active. S1-Build work run STARTED 18:17 (waits for RE-READ IN on 134 (b)).
+Signed: COORD-S1
