@@ -3787,3 +3787,5 @@ NEXT: COORD/S1-Build expose and qualify a governed, transactionally fenced rever
 RESTART LINE: Flinders University | fees P0 safety hold | active v30; v34 retired; v35 draft | events 446269–446276 still unreversed; eight replacement rows active / prior rows superseded; Website/Zoho both still expose replacements | direct ENGINE line filed for a governed fee_slot_replace reverse-and-republish route | poll route/reversal, verify eight restored prior rows and both consumers, then independently qualify v35; continue unaffected link/intake/lifecycle/campus reasons only
 LESSON: No new lesson; the 11:54 and 11:57 fee-replacement lessons remain controlling—receipt metadata marked reversible is not a usable recovery path until an exposed governed reversal operation is proved.
 Finished: 22 Dec 2026, 12:31:39 AEDT
+
+SHEET READBACK 22 Dec 2026, 12:34 AEDT · Flinders 2027 A754:L754 = FC-51 exact 12/12 values; Field Configuration AU53 I17:J17 includes the 12:31 reversal state and next action. Copied native row format from row 753; Flinders 2027 grid extended to row 754. Entry tab unchanged. No unrelated sheet cells changed.
