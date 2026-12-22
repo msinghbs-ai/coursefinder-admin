@@ -3721,3 +3721,8 @@ Finished: 22 Dec 2026, 11:05:49 AEDT
 
 
 STARTED 22 Dec 2026, 11:27:28 AEDT · restart · Flinders University: read COORD decision on tested fee draft v33; if still pending, continue the unaffected current-view fee no-match/source cohort without replaying terminal requests
+
+
+ACTIVATED · Flinders University · fees v34 (was v30) · qualify job 2d202e5d-9f00-4ff9-9cc9-ae5d5b6e3245 · admitted_subset matched 4/4, disagreements 0; 7/7 configured cases matched; empty page 1/1 · copy check 7 same / 1 other declared view / 0 wrong view · 22 Dec 2026, 11:35:00 AEDT
+
+PROGRESS 22 Dec 2026, 11:35:00 AEDT · Flinders fees · Admit now request ad0f7da4-e92b-4f16-9007-bc229ed2f319 started on active v34; whole-university fees only. Retired unused drafts v31-v33 after activation. Poll to settlement; no terminal fee-schedule lineage replay.
