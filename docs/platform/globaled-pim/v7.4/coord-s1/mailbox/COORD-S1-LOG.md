@@ -1770,3 +1770,4 @@ Finished: 23 Dec 2026, 01:51:52 AEDT · COORD-S1 mailbox check (work run STARTED
   - Switched on: none. Configuration set: none. Relinked: 4 (Swinburne rebinds). Archived: 25 (UTS). Retired: none. Credits: none (stored pages only; $0 AI).
   - **Needs Platform Admin:** no new item. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14).
 Signed: COORD-S1
+Finished: 23 Dec 2026, 01:57:00 AEDT · COORD-S1 marathon run (Swinburne finished: specimen `3ed3f4fd` recheck PASS on v28, hold cleared; 4 rebinds; Admit now `e02be193` replaced 2 fees (111769E A$46,300, 108351B A$38,430) and filled 2 intake rows (119574G); release 145 (P0) sent for the stale 5 Jul row; UTS first loop: Admit now `58ec3034` filled 0, 25 same-title duplicate registrations archived, 54 advertised gaps are outcome candidates; values written since 00:52: fees 2, intake rows 2, links 0, deadlines 0; records #4713 merged 8e928a7 and read back against main)
