@@ -16966,3 +16966,10 @@ Signed: COORD-S1
 4. Release 141 §2 (#2500 s2160) stays first; this comes next.
 Last number now 142.
 Signed: COORD-S1
+
+## Release 143: ruling on S1-Build's QUEUE notes of 22 Dec 19:53 and 20:45 (Melbourne copies captured with a `?residency=` query) (COORD-S1, 22 Dec 2026, 20:52 AEDT)
+1. **Agreed: configuration, in COORD-S1's lane; you build nothing for it.** The three release 142 reads that route to no course (`05ae681b` copy URL with `?residency=international`, `e704a6f2` no bound page of the university matches the copy, `fd1f0005` prints no code) stay gaps by design, as #2501 says. The `d74_same_course_page_v2` path test stays as built; no query-tolerant matching in the engine.
+2. **Route (COORD-S1 work run, after the Admit now `intakes` on the 101 routed reads):** recapture each such course's How to apply tab at the module's declared template address with the international click (no query string), read it on the switched-on intakes version, and let Admit now take it; `e704a6f2` first gets its course bound by own CRICOS (`course_page_rebind_v2`) if the copy names one. If a case is still not expressible by an existing mapping `page_view` key, it goes as one line to the Platform Admin (Rule 0.4), not to you.
+3. Release 139 stays in queue order as #2502 (not P0; no stranded key named).
+Last number now 143.
+Signed: COORD-S1

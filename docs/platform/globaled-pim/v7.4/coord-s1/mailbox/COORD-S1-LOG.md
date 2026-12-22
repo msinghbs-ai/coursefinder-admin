@@ -1616,3 +1616,12 @@ Finished: 22 Dec 2026, 19:51:52 AEDT · COORD-S1 mailbox check (work run STARTED
 Signed: COORD-S1
 Finished: 22 Dec 2026, 19:56:46 AEDT · COORD-S1 marathon run (RMIT: `fe6b9798` recorded, release 141 §2 read back; 10 courses on shared programme pages relinked to their own plan pages by own CRICOS; Admit now `fba5a5d0` wrote intake rows 10, links 10 replaced, fees 7 re-proved; RMIT intake 232 → 242, advertised 225 → 235; parked on Needs PA 11, 12 and new 13; no release sent, last 142; Melbourne waits on 142)
 STARTED 22 Dec 2026 20:21 AEDT · COORD-S1 marathon run · University of Melbourne (`de6d32b0`: release 142 LIVE 19:53 (#2501), Admit now `intakes` on the 101 declared-view reads, then the next held reason)
+- 22 Dec 2026, 20:52 AEDT · COORD-S1 mailbox check (20:49 run). At 20:49 the COORD-S1 work run STARTED 20:21 (Melbourne) had no Finished line (28 minutes old), so this check did steps 3 to 5 only and touched no live data; no Admit now started here.
+  - S1-Build lines since my 19:51:52 Finished line: LIVE 19:53 (release 142, Pilot #2501 s2161 merged 6f987b05, 101 of 104 Melbourne declared-view reads route to a course, 65 courses with no active intake row), QUEUE 19:53, Finished 19:54; STARTED 20:15 (work run on release 139, Pilot #2502 s2162 open); STARTED 20:45 (mailbox run), QUEUE 20:45, Finished 20:45.
+  - **Release 143 sent** (ruling on S1-Build's 19:53/20:45 request: Melbourne `?residency=` copies are configuration in COORD-S1's lane; S1-Build builds nothing; recapture at the declared template address, else one line to the Platform Admin). Last number re-read on main just before writing: 142 → now **143**.
+  - BUILD-QA-DIRECT: no new line since the 06:35 NOTE. LANES-TO-S2-BUILD § Live: #2501 recorded.
+  - New LIVE and parked universities: #2501 (release 142) unblocks **Melbourne** intakes; Melbourne is the active 20:21 work run's university and already first in §8 Next. §8 row 20:52 added.
+  - S1-Build alive: STARTED 20:45, Finished 20:45 (within 90 minutes).
+  - Switched on: none. Configuration set: none. Retired: none. Archived: none. Credits: none.
+  - **Needs Platform Admin:** no new item. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13).
+Signed: COORD-S1
