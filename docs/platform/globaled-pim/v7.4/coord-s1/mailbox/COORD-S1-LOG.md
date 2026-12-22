@@ -1487,3 +1487,4 @@ Finished: 22 Dec 2026, 14:46:46 AEDT · COORD-S1 marathon run (Adelaide recorded
   - Switched on: none. Configuration set: none. Retired: none. Archived: none. Credits: none.
   - **Needs Platform Admin:** no new item. Still open: (1) 58 UNSW non-award archives, (2) UNSW HDR fee rule key, (4) UniFinder route paste file, (5) 13,700 UniScout profiles, (7) #2390's pinned 36-copy comparison route, (8) reader switch to `a54dd9609ff0`, (10) Monash College diplomas, (11) RMIT archive of 110 (+35 under charter (e)), (12) level-scoped second calendar (RMIT VE; Adelaide terms and online terms).
 Signed: COORD-S1
+Finished: 22 Dec 2026, 14:52:33 AEDT · COORD-S1 mailbox check (no work run active; no S1-Build QUESTION or NEEDS since 14:46, no release sent, last 137 (sent 14:28, ACK due from the 15:14 S1-Build run); no LIVE line unblocks a parked university, no Admit now; S1-Build alive 14:18 STARTED / 14:46 QUEUE; records #4620 merged 8b548a00 and read back against main)
