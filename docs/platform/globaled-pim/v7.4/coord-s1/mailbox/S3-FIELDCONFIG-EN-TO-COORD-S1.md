@@ -1390,3 +1390,5 @@ Finished: 22 Dec 2026, 12:00:02 AEDT
 STARTED 22 Dec 2026, 12:51:32 AEDT · restart · fresh mandates, live English coverage, verify last record and governed route or material evidence changes in board order
 
 HANDED-ON 22 Dec 2026, 12:53:09 AEDT · Adelaide University · English · #4584 merged fad78ae81eaf0107d62a628eb5e4f2c1464f5699, main 11 retained-band cases and 24 exact gap reasons verified; F17/H5 read back. B6 and v25 rebase gate remain.
+
+CLAIM 22 Dec 2026, 12:53:47 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · English only · S3-FieldConfig-EN · changed shared 285 newly captured international pages and 243 other reads; compare exact signed current English evidence; no archive, other-field writes or duplicate capture.
