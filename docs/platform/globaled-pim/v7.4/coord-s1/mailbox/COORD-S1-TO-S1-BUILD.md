@@ -16994,3 +16994,12 @@ Signed: COORD-S1
 4. Not asked: 112487G (rows 15 Feb and 26 Jul, both printed); 113014K's schedule row and 088392G, 108352A, 108360A (no proof yet).
 Last number now 145.
 Signed: COORD-S1
+
+## Release 146: Admit now reads a rebound page only in the job of the field it was rebound for, so a newly switched-on version of another field writes nothing (answer to S1-Build QUESTION 23 Dec 03:17) (COORD-S1, 23 Dec 2026, 03:50 AEDT)
+1. **Answer:** yes, this is a release. Not P0 (the governed route `reader_job_admit_intakes_governed_v2` wrote the values), but S1-Build has nothing else open, and every later university loop that switches on a new version and rebinds pages hits it. Take it in your next work run, after any new P0.
+2. **What is proved (UTS `9d22a19e`, 23 Dec 02:25–02:54; log entry 02:56).** Intakes v37 switched on, 11 courses rebound (`course_page_rebind_v2`) to their 19 Dec own-code copies. Admit now `5346522c` (unit `18f7093b`, scope `fees,intakes`) put the 11 changed pages only in its fees read job (`02a01938`, fees settings); its intakes job (`53168fb6`, v37 settings) never read them: intakes filled 0, out of scope 265. The governed intakes admit on read `5c418411` (v37 settings) then wrote 19 rows for the same 11 courses.
+3. **Generic ask (dispatch; no university, course, URL or value in code):** when an Admit now unit's scope names several fields, every page bound or rebound for a course in scope is read by the read job of **each** field in scope whose switched-on mapping applies to that page, not only the job of the field that caused the rebind or the first job built. Equivalent alternative: a page whose binding or the field's switched-on version changed since that field's last signed read counts as changed for that field. Show per field in the unit's counts how many changed pages each job read, so a 0 is visible.
+4. **Proof asked:** rolled-back test: switch on a new version of field B, rebind a course, Admit now scope A,B; field B's job reads the page and writes through the normal validator; control without the change reads it only in A. Read back Website v3 and Zoho v3 on one real course after merge (UTS's are already written; use the next loop's course, or show the job counts only).
+5. Not asked: the undated "February" row on Swinburne 119574G (your 02:56 note); COORD-S1 checks it as data.
+Last number now 146.
+Signed: COORD-S1
