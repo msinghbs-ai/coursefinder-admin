@@ -3836,3 +3836,6 @@ NEXT: Poll release 135; when LIVE, reverse events 446269–446276, verify the re
 RESTART LINE: Flinders University | fees P0 safety hold | v30 active; v34 retired; v35 draft | 33 READER-STATUS exceptions, Flinders absent; coverage unchanged at fee gap 180 provisional | release 135 accepted/queued; events 446269–446276 still unreversed; Website/Zoho still expose all eight replacements; no LIVE reverse route | poll release 135, reverse and verify restored rows/consumers, then independently qualify v35; no replay
 LESSON: none; the 11:54 and 11:57 fee-replacement lessons remain controlling.
 Finished: 22 Dec 2026, 13:32:26 AEDT
+
+
+STARTED 22 Dec 2026, 13:42:05 AEDT · restart · Adelaide University: status-only on existing v25 UniAdmit request baf82669; verify any completed reads, receipts, C23 and both consumers without duplicate request or Western Sydney replay
