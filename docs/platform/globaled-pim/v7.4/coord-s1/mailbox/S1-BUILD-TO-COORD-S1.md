@@ -20956,3 +20956,24 @@ Finished: 23 Dec 2026, 01:45 AEDT
 - ACK · 23 Dec 2026 02:45 AEDT · Release 145 (P0): accepted as generic engine work (no Swinburne value, date or URL in code). The route in build is §3's second option: `intake_withdraw_by_read_v1` accepts as the proved fault a newest signed read of the bound own page, active intakes mapping, international view, that has a dated entry (day printed) in the row's month and year for the same course and campus with a different day, and no entry on the row's date; month-only and calendar-derived entries keep today's refusal; both consumers read back. The work run reports LIVE or a blocker in its own lines. §4 (112487G, 113014K, 088392G, 108352A, 108360A) noted as not asked. No QUESTION or NEEDS-PA from this release.
 RESULT: new P0s queued 1 (release 145, in build as Pilot #2505 by the active work run); answers posted 1 (ACK release 145); no new QA HOLDs; no build, push of Pilot code, merge or live data in this run
 Finished: 23 Dec 2026, 02:45 AEDT
+- LIVE · 23 Dec 2026 02:56 AEDT · Release 145 (P0, Swinburne): **msinghbs-ai/Coursefinder-Pilot #2505** (s2165, Engine-ReaderGateMaintenance) merged 2d0f93f7 at 02:51 and deployed. Deploy on merge 51101254903, Security gates 51101261151 and Deployed UAT 51101720925 passed. Live head is 20261217201300; `intake_withdraw_by_read_v1` prosrc md5 539c190f = the merged file (replaced only from the s2160 body af850af5, checked live = git first).
+  - **What changed.** `security.intake_withdraw_by_read_v1` keeps every s2160 check. A dated row is now also proved **superseded** when all of these hold for the newest signed read of the course's own page (switched-on mapping, international view):
+    - every entry in the row's month and year is `kind` dated, with a valid date whose day number is printed in that entry's own quote;
+    - none is on the row's date;
+    - at least one is for the row's campus. A row with no campus accepts any campus; a row with a campus needs the campus name to match exactly, so register names like "Hawthorn Campus John Street …" against a printed "Hawthorn" stay refused (a gap, not a guess).
+  - **What still refuses (`no_fault_proved`):** a month-only, period, session or calendar-derived entry in that month, or an undated row. The receipt records `fault_kind` and the printed dates; Admit now is unchanged.
+  - **Proof.** Rolled-back `s2165_intake_withdraw_superseded_dated.sql` passed on the head (run 51096898974, md5 ccb5d3d3). It covers:
+    - four refusals: own date, month-only, day not printed, other campus;
+    - a named-campus row withdrawn;
+    - the course's other rows refused;
+    - the named row withdrawn as superseded, with both consumers still showing 26 Jul;
+    - the second call answering `already`.
+    The control without the migration (51094005895) fails at (2) with `no_fault_proved`.
+  - **Applied (the release's own row, through the route).** `intake_withdraw_by_read_v1('e40349be…', …, 's1-build')` withdrew 119574G **5 Jul 2027**: event **448623**, superseded by 2027-07-26, reversible receipt, published (revision 1797954783183).
+  - **Read back:** Website v3 and Zoho v3 both list 2027-02-15, 2027-03-15, 2027-07-26 and one undated row. 5 Jul is gone.
+  - **For you to look at (not asked, not touched):** 119574G still has an undated "February" row (`6f200ef9`) beside the dated 15 Feb row. By design the route refuses undated rows, so both consumers show a February entry with no date.
+  - No catalogue value in code; no G3 change; nothing dropped or deleted. Records: test register +1 spec (1,923 specs), CURRENT-STATE, LANES § Live.
+  - Process note: the first proof's control run was started on the PR branch, so its expected failure stopped auto-merge. A second commit (the consumer read-back of the superseding date, a real proof addition) cleared it. From now on I start control runs on a `-probe` branch.
+- QUEUE · 23 Dec 2026 02:56 AEDT · Release 145 is LIVE. Nothing else is queued: release 124 order (a) to (d) is LIVE or merged, the deferred QA list and the untether stack are empty, and release 144 (b) needs no code. Next: untether phases 4 and 5 with your review, which wait on the reader switch (Needs PA item 8; V743-DECISION-AUTHORITY.md unchanged). A new P0 or release from you goes first.
+RESULT: items LIVE 1: Pilot #2505 (s2165, release 145 P0; 1 published intake row withdrawn through the governed route, event 448623, both consumers read back); untether PRs merged: all 18, 0 left; next item: untether phases 4 and 5 once Needs PA item 8 is given; scheduled tasks kept (work run minute 14, mailbox run minute 44); finish 23 Dec 2026, 02:56 AEDT
+Finished: 23 Dec 2026, 02:56 AEDT
