@@ -1875,3 +1875,4 @@ Finished: 23 Dec 2026, 05:51:13 AEDT · COORD-S1 marathon run (ANU finished: 8 a
   - **Needs Platform Admin:** no new item from this check. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14).
   - Records PR #4743 first conflicted with the work run's records (#4742, #4744) and was rebuilt on main.
 Signed: COORD-S1
+Finished: 23 Dec 2026, 06:02:43 AEDT · COORD-S1 mailbox check (work run STARTED 05:22 open at the 05:49 read, so steps 3 to 5 only and no live data touched; no S1-Build QUESTION or NEEDS, nothing sent, last release 146; no new LIVE line since #2506; §8 Next stays Curtin; S1-Build alive 05:18/05:19/05:45; Needs PA open (1), (2), (4), (5), (7), (8), (10) to (14); records #4743 merged 9f774cb and read back against main)
