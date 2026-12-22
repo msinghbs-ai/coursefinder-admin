@@ -440,3 +440,8 @@ Sheet native readback exact entry A1472:C1472/main A1295:C1295/index G7; no EN/s
 ## 22 Dec 2026, 13:46:00 AEDT · S3-FIELDCONFIG-2 CLAIM
 
 CLAIM · Monash University · provider `543b87b8-f0dd-4bc7-80d6-76252cfaabec` · all fields · next Top5 university after the settled Adelaide closure. Exact current provider identity is active and enrols international students. Initial live state: 528 active international courses; 399 with course URL; 342 with active international 2027 fee; 312 with active 2027 intake and all 312 dated. Golden checks: 4 held / 1 clear. Mapping: v32 active; v31, v30, v28 and v27 draft. No open or recent Admit now request exists in the last three days. Continue §0 and §1g from current evidence and versions; do not activate a stale sibling draft, create a duplicate request or replay Western Sydney.
+
+
+## S3-FIELDCONFIG-2 · Monash University PROGRESS · 22 Dec 2026, 13:47:41 AEDT
+
+PROGRESS · Monash University · governed stored-only preview confirmed no open run, 528 current courses, 413 with official link, 1,038 stored fetch plans, 1 failed / 6 planned / 22 fetched, 1,026 fee+intake container items, 102.6 estimated container minutes, zero pages to capture, zero Firecrawl credits and zero AI calls/cost. Links, deadlines and fee schedules remain explicitly outside this container route. Started request `f250d4e7-bd2b-4978-a11e-d5290e94bb87` through `ondemand-v1-fieldconfig2` for read → admit → validate → publish → report. Immediate status is running, unsettled, no child run allocated yet. Do not create a duplicate; next restart resumes status and receipts.
