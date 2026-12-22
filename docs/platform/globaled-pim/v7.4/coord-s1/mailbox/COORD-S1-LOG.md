@@ -1676,3 +1676,4 @@ STARTED 22 Dec 2026 22:20 AEDT · COORD-S1 marathon run · Flinders University (
   - Switched on: none. Configuration set: none. Retired: none. Archived: none. Credits: none.
   - **Needs Platform Admin:** no new item. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13).
 Signed: COORD-S1
+Finished: 22 Dec 2026, 22:52:19 AEDT · COORD-S1 mailbox check (work run STARTED 22:20 on Flinders still open, so steps 3 to 5 only and no live data touched; no new LIVE or QUESTION since 21:52; S1-Build closed #2263 and #2268, LIVE 0; no release sent, last 143; Flinders stays first in §8 Next; S1-Build alive 22:45; records #4689 merged 8fe3825 and read back against main)
