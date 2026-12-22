@@ -1625,3 +1625,4 @@ STARTED 22 Dec 2026 20:21 AEDT · COORD-S1 marathon run · University of Melbour
   - Switched on: none. Configuration set: none. Retired: none. Archived: none. Credits: none.
   - **Needs Platform Admin:** no new item. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13).
 Signed: COORD-S1
+Finished: 22 Dec 2026, 20:52:14 AEDT · COORD-S1 mailbox check (work run STARTED 20:21 active at 20:49, so no live data touched; release 143 sent (Melbourne `?residency=` copies are configuration, COORD-S1 lane); release 142 LIVE 19:53 (#2501) noted, Melbourne the active run's university; Flinders waits on 139 (#2502 open); S1-Build alive 20:45; records #4670 merged 86019ca and read back against main)
