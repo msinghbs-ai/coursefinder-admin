@@ -414,3 +414,10 @@ One row per exact course, preferring current-bound fresh signed copy if one exis
 | 118396F | `8471e59f-4d01-4d1e-81e8-2979190a00cf` | `ab2980b2-4e99-45a6-9460-28154f616b60` | `0d447a56c4dd3fa2f9e30702a144113877604994b50912f9899d1512142db208` | `c2b71f15-fd44-4535-af8b-7a85959ad379` | 6.5; 6/6/6/6 | bound; 2027 int | `727fda7f` |
 | 119283G | `e4a5bfd9-4d79-4929-b545-c244e8d09a8a` | `88a2712e-79fc-4f9e-a70f-d943f4ac9a98` | `a1be5b3d6221c5917471d99be8bdf3315783270f19466d4f1c666102921eabba` | `04c53137-2ee9-4763-b86b-d41fc4d650a6` | 6.5; 6/6/6/6 | bound; 2027 int | `727fda7f` |
 | 119371G | `94b7966c-6f9a-4825-bf63-d32ac1f2390d` | `a5474984-17ef-4598-87b3-afd59d967a92` | `d14b0884da0e7245ed42e48d4ed132f30b0e492366353e98967ee237f05406df` | `c187d860-ab30-4668-a711-aa8bf4dda482` | 6.5; 6/6/6/6 | bound; 2027 int | `727fda7f` |
+
+
+## 22 Dec 2026, 13:46:00 AEDT · S3-FIELDCONFIG-2 closure receipt
+
+Existing request `baf82669-7775-4f2e-96f6-51e8c02ccd81` is settled DONE: 499 courses, 7/7 chunks, zero failed chunks, zero errors, zero receipts, zero pages read. Links were 67 unchanged and 432 held: NO_BOUND_PAGE 209; LAYER4_PENDING 12; URL_NOT_THE_READ_EVIDENCE 170; LINK_REPLACED_REJECTED_OR_HELD 3; IDENTITY_NOT_CRICOS_OR_EXACT_TITLE 38. Fees were 55 unchanged. Intakes were 29 unchanged and 243 held NO_INTAKE_ROW. No open Adelaide Admit now request remains.
+
+CLOSED · all fields · live picture retained at 499 active international / 246 course URLs / 206 active international 2027 fee courses / 220 active 2027 intake courses / 220 dated 2027 intake courses; golden 0 held / 5 clear; mapping v25 active and no FC2-owned unused draft. Cumulative accepted FC2 gain is four fee first-fills (115678J A$48,600; 115684M A$54,300; 115731J A$54,300; 115755A A$43,400). Current status pass added zero and read zero pages; prior completed container read was 14 pages. Every remaining group keeps its exact recorded no-bound-page, layer4, evidence-role, identity or no-row blocker; no unchanged replay or duplicate request was created. Next Top5 claim: Monash University.
