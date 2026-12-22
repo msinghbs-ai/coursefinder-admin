@@ -16906,3 +16906,23 @@ Signed: COORD-S1
 3. **Ask (generic engine: dispatch and the D74 check machinery; no university value, amount or course code in code):** (a) the baseline for `UNCHANGED_EVIDENCE` is the last check whose READY key a writer took to an outcome (admitted, unchanged, or held with a reason); a READY key that a cycle recorded `out_of_scope`, or never reached, is not a baseline and stays READY for the next cycle whose write scope includes it; (b) one fenced, receipted pass that re-routes the keys already stranded this way (latest outcome `UNCHANGED_EVIDENCE`, an earlier READY with no writer outcome since, no admitted value for the target year), so the next Admit now writes them. Upper bound for scope (last 3 days, courses with an earlier READY, now `UNCHANGED_EVIDENCE`, no 2027 value; includes pages that print no fee, so not all are stranded): fees 1,284 (Adelaide 52), intakes 982 (Adelaide 7).
 4. **Proof:** rolled-back run first; then Admit now on Adelaide writes the three fees above from their own pages; Website v3 and Zoho v3 read back with A$54,300, A$58,900 and A$48,600. Negative control: a key with an admitted 2027 value and the same hash stays `UNCHANGED_EVIDENCE`. Order: P0 at the top beside 134 and 135. Last number now 136.
 Signed: COORD-S1
+
+## Release 137 (P0, Flinders): the intake writers compare only the read's primary `cricos`, so a course whose own page lists its code in the signed `cricos_codes` (a combined page) never gets its proved 2027 start dates (COORD-S1, 22 Dec 2026, 14:28 AEDT)
+1. **P0 (stops values being written now at the university COORD-S1 is working).** Flinders University (`0a42da16`), intakes. Nine advertised courses, each bound to its own current Flinders page; the newest signed `fields_v1` read (job `75bf2560`, `international_view` true, `intake_status` read) prints the course's own CRICOS in `cricos_codes`, and `security.course_page_check_v1` returns PASS `identity_proof`. Each has dated 2027 entries (calendar Semester 1 1 Mar 2027 and, for eight, Semester 2 26 Jul 2027; 17 rows) and **no** active 2027 intake row (read live 14:28):
+
+| CRICOS | Evidence | Read's primary `cricos` | Signed `cricos_codes` |
+|---|---|---|---|
+| 020926K | `66318e70` | 094009B | 094009B, 073816M, 020926K, 0100951 |
+| 038636F | `e6bbb071` | 038638D | 038638D, 038636F |
+| 051989E | `65bfb9fc` | 107771A | 107771A, 107770B, 051989E |
+| 060015G | `cc94bdc8` | 053051F | 053051F, 060015G |
+| 103246K | `9b84dc51` | 103247J | 103247J, 103246K |
+| 105119A | `ad69d423` | 105120H | 105120H, 105119A |
+| 105121G | `95435d0d` | 105122F | 105122F, 105121G |
+| 106256F | `3cb0f509` | 039996G | 039996G, 106256F (one row: 1 Mar 2027) |
+| 111472M | `26199bc0` | 111468G | 111468G, 111472M |
+
+2. **What happens.** `security.admit_now_intakes_v1` and `security.reader_job_admit_intakes_v1` each test `upper(output->>'cricos') = upper(course_code)` and never read `cricos_codes` (live `pg_proc` 14:27: 1 reference to `output->>'cricos'`, 0 to `cricos_codes`, in each). The reader picks one primary code per page, so on a combined page only one course can ever be written; the others stay without a start date whatever the configuration. No reader rule key chooses the primary, so configuration cannot express it (RULE 0 §4). First reported by S3-FieldConfig at 09:38 (`LANES-TO-S2-BUILD.md`, ENGINE line, Flinders intakes, 9 courses); not yet in the build order, so folded in here.
+3. **Ask (generic engine: the two intake writers; no university value or course code in code):** a course's identity on a read is proved when its own code is in the signed `cricos_codes` of that read **and** `security.course_page_check_v1` passes for the course and page (the same rule `check_printed_own_code` uses since #2482). Keep every current refusal: `shared_page`, `unproven`, `level`, a target absent from `cricos_codes`, audience, year and calendar-scope gates are unchanged. Flinders has 29 advertised courses in this shape; 20 are refused `shared_page` by the page check and must stay refused.
+4. **Proof:** rolled-back run on the nine, then Admit now on Flinders (`intakes`) writes the 17 rows; Website v3 and Zoho v3 read back. Negative control: one of the 20 `shared_page` courses (for example a target-present shared page from job `75bf2560`) stays unwritten. Order: P0 beside 134, 135 and 136. Last number now 137.
+Signed: COORD-S1
