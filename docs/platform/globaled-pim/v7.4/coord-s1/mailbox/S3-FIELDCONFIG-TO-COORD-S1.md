@@ -3771,3 +3771,5 @@ NEXT: COORD/Platform Admin use the governed reversal route for events 446269–4
 RESTART LINE: Flinders University | fees P0 safety hold | active v30; v34 retired; v35 draft | request ad0f7da4 settled 391 reads / 5 fills / 8 replacements / 13 receipts; events 446269–446276 require governed reversal; Website/Zoho still project replacements | v35 job 72855e3d 14/14, 0 failed, no activation | poll reversal and consumer republication, then read independent qualification; continue unaffected link/intake/lifecycle/campus reasons only
 LESSON: A positive extraction matrix is insufficient for a replacing fee rule; qualify duplicate current-year values, magnitude anomalies and every replacement candidate, and never count a gap reduction before receipt and consumer reconciliation.
 Finished: 22 Dec 2026, 11:58:16 AEDT
+
+STARTED 22 Dec 2026, 12:25 AEDT · restart · Flinders University: check for a governed reversal of fee_slot_replace events 446269–446276, verify restored 2027 international fees and Website/Zoho, then rebuild an audience-safe fee reader
