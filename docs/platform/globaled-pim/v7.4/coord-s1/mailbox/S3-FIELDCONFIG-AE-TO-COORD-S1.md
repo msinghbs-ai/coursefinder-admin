@@ -1604,3 +1604,5 @@ NEXT: Adelaide University academic entry (272 live broad gaps); changed dependen
 RESTART LINE: Macquarie (AU53 53/53 reasoned; actual activation incomplete) | academic_entry India/Nepal/global | no draft/pointer; shared v29 retained | source-only 22e6a253 16/16 + 36016b1d 3/3 + f26fdeb1 3/3 + ead99fb7 2/2 reused | B6 LIVE typed saved-case and first-fill/correction, registry/Layer4, selected international | next Adelaide 272, recheck dependencies; no unchanged replay
 LESSON: Wait-render exact current Handbook roles; exit/transfer criteria are not first-entry minima, and PDF country headers must not bleed across columns. Preserve separate ISC aggregation and Nepal HSEC; no correction outside governed writer.
 Finished: 22 Dec 2026, 13:01:50 AEDT
+
+STARTED 22 Dec 2026, 13:52:28 AEDT · restart · refresh mandates, live academic entry coverage and reader routes; reconcile next changed university in live gap order, India/Nepal/global separately.
