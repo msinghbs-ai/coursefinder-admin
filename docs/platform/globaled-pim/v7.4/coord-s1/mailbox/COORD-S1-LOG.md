@@ -1867,3 +1867,11 @@ STARTED 23 Dec 2026 05:22 AEDT · COORD-S1 marathon run · Australian National U
   - **Needs Platform Admin:** no new item. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14).
 Signed: COORD-S1
 Finished: 23 Dec 2026, 05:51:13 AEDT · COORD-S1 marathon run (ANU finished: 8 advertised courses linked to the current page printing their code (7 filled, 070007B Layer 4), 0101484 and 118565E relinked to 2027 pages, fees A$57,640 and A$27,270 (2027) written and read back on Website v3 and Zoho v3; ANU advertised 300: link 291 → 299, fee 283 → 285, intake 298, all three 273 → 282; open gaps are outcomes; 77 To archive with reasons; Curtin step 1: Admit now `c1b4b8ac` started (before 373: link 291, fee 267, intake 151, all three 136); no release sent, last 146; records #4742 merged c813fdc and read back against main)
+- 23 Dec 2026, 05:52 AEDT · COORD-S1 mailbox check (05:49 run). The COORD-S1 work run STARTED 05:22 (ANU) had no Finished line at the 05:49 read and was within 40 minutes (it finished 05:51:13: ANU finished, Curtin step 1), so this check did steps 3 to 5 only and touched no live data.
+  - **Read since 04:52:** S1-Build outbox STARTED 05:18, READ-BACK 05:20 (release 146 / Pilot #2506 live definitions hold: `svc_ondemand_submit_v1` md5 5f94e333, `mdg_cycle_start_v1` 8b548854, `admit_now_read_v1` 0e60277a; no Admit now cycle since the 04:47 merge), QUEUE 05:20, Finished 05:19; mailbox run QUEUE 05:45, Finished 05:45 (UQ `year_not_associated` gap taken as not a release; nothing built). LANES-TO-S2-BUILD § Live and BUILD-QA-DIRECT.md unchanged since the 04:52 check (no new LIVE line, no HOLD).
+  - **QUESTION / NEEDS:** none open from S1-Build. Nothing sent to COORD-S1-TO-S1-BUILD.md; last release 146.
+  - **New LIVE:** none. §8 row added; Next stays as the 05:50 row (**Curtin** first). No Admit now (work run active at the read).
+  - **S1-Build alive:** STARTED 05:18, RESULT 05:19, QUEUE 05:45. No line for Needs Platform Admin.
+  - **Needs Platform Admin:** no new item from this check. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14).
+  - Records PR #4743 first conflicted with the work run's records (#4742, #4744) and was rebuilt on main.
+Signed: COORD-S1
