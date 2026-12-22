@@ -1374,3 +1374,5 @@ Finished: 22 Dec 2026, 10:56:28 AEDT
 STARTED 22 Dec 2026, 11:50:07 AEDT · restart · fresh mandates and English coverage; verify last record, reconcile current proof and governed route changes only
 
 HANDED-ON 22 Dec 2026, 11:51:45 AEDT · RMIT University (RMIT) · English · #4570 merged b3d03df886af78da51b98ed58e37b7ea24513f4d, main archive and signed-index appendix verified; J12/H11 read back; 9 reasoned gaps remain.
+
+CLAIM 22 Dec 2026, 11:52:45 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · English only · S3-FieldConfig-EN · changed shared current evidence from 6efd6144 (11 exact signed IELTS groups, nine retained overall-only); compare identity, exact source and components without modifying sibling modules.
