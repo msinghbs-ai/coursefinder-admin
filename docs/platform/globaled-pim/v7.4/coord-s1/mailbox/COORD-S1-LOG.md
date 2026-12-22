@@ -1988,3 +1988,4 @@ STARTED 23 Dec 2026 10:23 AEDT · COORD-S1 marathon run · Macquarie University 
   - **S1-Build alive:** STARTED 10:15, RESULT 10:16, QUEUE 10:45. No line for Needs Platform Admin.
   - **Needs Platform Admin:** no new item from this check. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14), (15).
 Signed: COORD-S1
+Finished: 23 Dec 2026, 10:51:46 AEDT · COORD-S1 mailbox check (work run STARTED 10:23 on Macquarie second loop open, so steps 3 to 5 only; no live data touched; no S1-Build QUESTION or NEEDS, nothing sent, last release 146; no new LIVE line since #2506, no Admit now; §8 Next stays Macquarie second loop; S1-Build alive 10:15/10:45; Needs PA open (1), (2), (4), (5), (7), (8), (10) to (15); records #4776 merged 5d57b01 and read back against main)
