@@ -3839,3 +3839,6 @@ Finished: 22 Dec 2026, 13:32:26 AEDT
 
 
 STARTED 22 Dec 2026, 13:42:05 AEDT · restart · Adelaide University: status-only on existing v25 UniAdmit request baf82669; verify any completed reads, receipts, C23 and both consumers without duplicate request or Western Sydney replay
+
+
+STARTED 22 Dec 2026, 13:46:33 AEDT · restart · Flinders University: poll release 135 and live database for the governed fee_slot_replace reversal; if live, reverse events 446269–446276 and verify eight restored prior rows plus Website/Zoho before any v35 action
