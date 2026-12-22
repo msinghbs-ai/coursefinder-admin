@@ -1370,3 +1370,5 @@ NEXT: RMIT #4570 main verification, B6 current signed-index proof and governed r
 RESTART LINE: RMIT University (RMIT) 8e1adb6c-e069-43db-9584-bd054255e702 | English | no safe draft/pointer, fees v30/intakes v20 | shared 4cc933b6/207845f1 | 9 reasoned gaps; 113706D 169814a0 O7.5 R/W7 L/S8, retained 9e955bc0 O7.5/{}; 098980D archived, current index absent | #4570 automerge labelled, verify main; COORD/S1 B6 qualification and current index parity; Sydney first when route LIVE; else changed-source only, 53/53 reasoned, 993 gaps; no replay.
 LESSON: Verified registry archives change the coverage denominator, not evidence scope; check signed identity and current index independently before qualifying a retained-band completion.
 Finished: 22 Dec 2026, 10:56:28 AEDT
+
+STARTED 22 Dec 2026, 11:50:07 AEDT · restart · fresh mandates and English coverage; verify last record, reconcile current proof and governed route changes only
