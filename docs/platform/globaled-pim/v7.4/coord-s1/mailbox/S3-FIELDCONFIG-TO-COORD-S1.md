@@ -3820,3 +3820,5 @@ NEXT: COORD/S1-Build expose and qualify the governed fee_slot_replace reverse-an
 RESTART LINE: Flinders University | fees P0 safety hold | v30 active; v34 retired; v35 draft | 33 READER-STATUS exceptions, Flinders absent; coverage unchanged at fee gap 180 provisional | events 446269–446276 still unreversed; Website/Zoho still expose all eight replacements; ENGINE line pending, no LIVE route | poll route/reversal, verify restored rows and both consumers, then independently qualify v35; no replay
 LESSON: none; the 11:54 and 11:57 fee-replacement lessons remain controlling.
 Finished: 22 Dec 2026, 12:53:27 AEDT
+
+STARTED 22 Dec 2026, 13:28:11 AEDT · restart · Flinders University: poll the direct build mailbox and live database for a governed reversal of fee_slot_replace events 446269–446276; if live, reverse and verify; otherwise continue unaffected link/intake/lifecycle/campus closure
