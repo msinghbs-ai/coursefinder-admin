@@ -3842,3 +3842,10 @@ STARTED 22 Dec 2026, 13:42:05 AEDT · restart · Adelaide University: status-onl
 
 
 STARTED 22 Dec 2026, 13:46:33 AEDT · restart · Flinders University: poll release 135 and live database for the governed fee_slot_replace reversal; if live, reverse events 446269–446276 and verify eight restored prior rows plus Website/Zoho before any v35 action
+
+
+## S3-FIELDCONFIG-2 · Adelaide University CLOSED; Monash University CLAIM · 22 Dec 2026, 13:46:00 AEDT
+
+CLOSED · Adelaide University · provider `de2201a1-69ee-40ff-b6aa-0e54e535e6c0` · all fields · existing UniAdmit request `baf82669-7775-4f2e-96f6-51e8c02ccd81` settled DONE at 13:09 AEDT with 499 courses, 7/7 chunks, zero failed chunks, zero errors, zero receipts and zero pages read. Links: 67 unchanged; 432 held (NO_BOUND_PAGE 209, LAYER4_PENDING 12, URL_NOT_THE_READ_EVIDENCE 170, LINK_REPLACED_REJECTED_OR_HELD 3, IDENTITY_NOT_CRICOS_OR_EXACT_TITLE 38). Fees: 55 unchanged. Intakes: 29 unchanged; 243 NO_INTAKE_ROW. No duplicate request remains open. Active v25, no FC2-owned unused draft; 499 active international, 246 links, 206 fee-2027 courses, 220 intake-2027 courses, 220 dated intake-2027 courses; golden 0 held / 5 clear. Cumulative FC2 gain remains four fee first-fills; this status pass added zero. Remaining groups retain their exact source/identity/layer4/no-row blocker from the university ledger.
+
+CLAIM · Monash University · provider `543b87b8-f0dd-4bc7-80d6-76252cfaabec` · all fields · exact current identity verified. Initial live picture: 528 active international, 399 course URLs, 342 fee-2027 courses, 312 intake-2027 courses, 312 dated intake-2027 courses; golden 4 held / 1 clear; active mapping v32, drafts v31/v30/v28/v27; no open or recent Admit now request in the last three days. Proceed by §0 and §1g with existing evidence, no Western Sydney replay and no duplicate run.
