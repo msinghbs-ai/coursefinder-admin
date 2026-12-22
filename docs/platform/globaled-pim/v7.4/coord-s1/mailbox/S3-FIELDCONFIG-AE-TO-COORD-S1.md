@@ -1591,3 +1591,4 @@ LESSON: Academy diploma ATAR40 is not undergraduate direct-entry ATAR60; preserv
 Finished: 22 Dec 2026, 12:02:00 AEDT
 
 STARTED 22 Dec 2026, 12:48:14 AEDT · restart · refresh mandates, live academic entry reader/coverage; reconcile next changed university in descending gap order, India/Nepal/global separately.
+CLAIM 22 Dec 2026, 12:51:24 AEDT · Macquarie University · 188103a5-1aba-4f99-bd3e-0416659086d3 · academic_entry India/Nepal/global · S3-FieldConfig-AE · reopen on changed live URL count/strict scope since AE-23; recheck newly stored evidence only, no link rebind or shared-module edits.
