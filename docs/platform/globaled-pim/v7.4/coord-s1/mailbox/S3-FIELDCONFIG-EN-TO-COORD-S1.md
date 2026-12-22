@@ -1386,3 +1386,5 @@ NEXT: Adelaide #4584 main verification and COORD B6 retained-band/first-fill qua
 RESTART LINE: Adelaide University de2201a1-69ee-40ff-b6aa-0e54e535e6c0 | English | draft v23 held, fees/intakes both v25 active, AE v22 separate | previous saved 0bece0a4 8/8, fresh shared 6efd6144 et al. | 24 reasoned gaps, 11 band-only holds, #4584 open/automerge labelled, verify main | COORD B6 LIVE/current singleton index and binding; rebase EN only onto v25 and qualify before admission; Sydney first on release, otherwise material deltas only, 53/53 reasons, 993 gaps, no replay.
 LESSON: Current signed typed bands, current singleton index and exact bound copy are separate gates; never infer components from overalls or transfer signed evidence across hashes.
 Finished: 22 Dec 2026, 12:00:02 AEDT
+
+STARTED 22 Dec 2026, 12:51:32 AEDT · restart · fresh mandates, live English coverage, verify last record and governed route or material evidence changes in board order
