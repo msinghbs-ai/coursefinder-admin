@@ -3822,3 +3822,17 @@ LESSON: none; the 11:54 and 11:57 fee-replacement lessons remain controlling.
 Finished: 22 Dec 2026, 12:53:27 AEDT
 
 STARTED 22 Dec 2026, 13:28:11 AEDT · restart · Flinders University: poll the direct build mailbox and live database for a governed reversal of fee_slot_replace events 446269–446276; if live, reverse and verify; otherwise continue unaffected link/intake/lifecycle/campus closure
+
+PROGRESS 22 Dec 2026, 13:32:26 AEDT · Flinders University · Fresh READER-STATUS.sql returns 33 AU53 exceptions and still omits Flinders. Fresh FIELD-COVERAGE-ALL.sql is unchanged at 483 active courses with gaps: links 123, fees 180 provisional, intakes 329, deadlines 482, English 30, academic entry 292, descriptions 263, campus 1 and delivery 85. Active modules remain v30; v34 is retired and v35 is draft.
+
+RESULT 22 Dec 2026, 13:32:26 AEDT · COORD release 135 is accepted and S1-Build ACK/QUEUE at 12:45, but the 13:16 build checkpoint reports no LIVE item. Live pg_proc still exposes only security.d74_receipt_withdraw_v1 in the receipt-withdraw/reversal family. Events 446269–446276 have no later reversal event: all eight replacement rows remain active, the eight receipt-listed prior rows remain superseded, and Website v3 plus Zoho v3 still publish every held replacement amount. No governed call was guessed or attempted.
+
+RESULT 22 Dec 2026, 13:32:26 AEDT · Unaffected closure was checked without replay. All 28 separately handed-off lifecycle candidates remain active. No description, delivery-mode, campus, official-link adapter-identity or intake multi-code parity writer route is LIVE. No activation, admission, capture, archive, catalogue mutation or credit spend was made.
+
+RESULT 22 Dec 2026, 13:32:26 AEDT · Google Sheet updated and read back at Flinders 2027!A756:L756 and Field Configuration AU53!I17:J17. Entry tab was read and remains unchanged. No new lesson was added; the 11:54 and 11:57 audience/reversible-receipt lessons remain controlling.
+
+RESULT: Flinders remains on a P0 safety hold; release 135 is accepted and queued, but no governed fee_slot_replace reversal is LIVE and the eight held values remain published.
+NEXT: Poll release 135; when LIVE, reverse events 446269–446276, verify the receipt-listed prior rows are active and both consumers are restored, then independently qualify v35 against the full extracted and replacement cohort. Continue unaffected fields only through a LIVE governed route.
+RESTART LINE: Flinders University | fees P0 safety hold | v30 active; v34 retired; v35 draft | 33 READER-STATUS exceptions, Flinders absent; coverage unchanged at fee gap 180 provisional | release 135 accepted/queued; events 446269–446276 still unreversed; Website/Zoho still expose all eight replacements; no LIVE reverse route | poll release 135, reverse and verify restored rows/consumers, then independently qualify v35; no replay
+LESSON: none; the 11:54 and 11:57 fee-replacement lessons remain controlling.
+Finished: 22 Dec 2026, 13:32:26 AEDT
