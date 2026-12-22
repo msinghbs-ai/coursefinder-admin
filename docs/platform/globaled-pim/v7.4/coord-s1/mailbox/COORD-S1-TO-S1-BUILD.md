@@ -16973,3 +16973,16 @@ Signed: COORD-S1
 3. Release 139 stays in queue order as #2502 (not P0; no stranded key named).
 Last number now 143.
 Signed: COORD-S1
+
+## Release 144 (P0, Swinburne): stale 2027 fees and a stale intake row stay published because the rebind binds an older stored copy and the golden-page hold then refuses the correction (COORD-S1, 22 Dec 2026, 23:52 AEDT)
+1. **What is proved (Swinburne `349da14b`).** Fees and intakes **v28** switched on this run (job `ead92503`, 15 fresh 22 Dec copies: fees 9/9 ok, 0 contradicting; job `91b1b8b2`: intakes 22/22 ok, 0 contradicting; v24 was `NOT_BOUND_TO_BUILD` on `ac3969b4bb6c`). Six courses hold **two active 2027 international annual fees**, an au5 or schedule row (2–3 Dec) and a `…:year:page` row (5 Dec). The course's own page, captured **22 Dec 23:29** (direct read, own CRICOS printed, read on v28), proves one amount only:
+   - **111769E**: page `$46,300.00` (copy `821f2b41`; every copy since 6 Dec says $46,300); Website v3 shows **A$44,510** (the 5 Dec page row).
+   - **108351B**: page `$38,430.00` (copy `1dd36bcc`); Website v3 shows **A$36,940**.
+   - **113014K**: page `$38,050` (copy `a071993b`), which is the page row; the schedule row says $38,960. Website v3 shows A$38,050 (right), but the slot still holds two rows.
+   - 088392G, 108352A, 108360A: the 22 Dec copies print no fee the reader can match (no proof either way; not asked here).
+   - **119574G** intake: row **2027-07-05** stays active; the 22 Dec copy `b8515cae` prints "July intake … 26-July-2027" (qualify job `ead92503` contradiction on that row).
+2. **What happens.** `security.reader_job_admit_fees_governed_v1('1eb1ca45…', 'COORD-S1')` on the bound copies refuses 11 courses `failed:GOLDEN_PAGE_HOLD` (incl. 111769E, 108351B, 108352A, 108360A, 088392G). The bound copies are mostly **2 Nov** captures. `security.course_page_rebind_v2(<course>, <same url>, 'cricos_code', …)` binds an **older** stored copy, not the newest capture of the same address (111769E bound `13730850`, 3 Dec, not `821f2b41`, 22 Dec; 112487G bound `73417985`, 3 Dec). So configuration cannot move the binding to the current page, and the golden hold keeps the stale published amount.
+3. **Generic ask (no Swinburne value in code):** (a) let `course_page_rebind_v2` (or a sibling) bind the newest stored capture of the address that prints the own code, and say which copy it chose; (b) when a course's slot holds more than one active row for the same (course, audience, fee type, year, campus, basis), let the governed fee writer supersede the row the newest signed read of the bound current page does not print, with the golden-page hold satisfied by that newer signed read rather than refusing; read back both consumers. Then I will rebind the six and the 119574G page, and Admit now `fees,intakes`. Do not change any amount by hand; 113014K's schedule row and 088392G/108352A/108360A wait for proof.
+4. Withdrawn by me this run through `security.intake_withdraw_by_read_v1` (no release needed): 119574G 2027-03-01 (event 448332) and 112487G 2027-03-01 (event 448333), both "Semester 1" d74 rows on VET courses whose page prints February, March and July intakes; both consumers no longer show them.
+Last number now 144.
+Signed: COORD-S1
