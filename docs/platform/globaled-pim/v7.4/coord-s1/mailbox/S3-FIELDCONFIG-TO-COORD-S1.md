@@ -3802,3 +3802,6 @@ PROGRESS 22 Dec 2026, 12:40:27 AEDT · S3-FIELDCONFIG-2 · Adelaide University �
 - Physical live picture remains 499 active international courses, 246 official URLs, 206 courses with active international 2027 fees and 220 with active dated 2027 intakes. No new catalogue gain in this restart; the four-course gain was already recorded at 11:54 and is now fully settled.
 - A separate existing UniAdmit request `baf82669-7775-4f2e-96f6-51e8c02ccd81` already owns Adelaide links+fees+intakes under active v25. At 12:40:27 AEDT it is running/queued with unit `74db95fb-177b-4ca9-8a82-eb153804989d`: 0 courses, 0 chunks, 0 reads, 0 receipts, 0 failed chunks, no error, not joined and not started. This lane created no request, job, capture, binding, configuration or admission.
 - NEXT: keep Adelaide claimed; status-only on `baf82669` and verify its receipts, C23, quotes and Website/Zoho when it starts and settles. Do not replay the settled request or start another Adelaide run. Close Adelaide or advance to Monash only after the active v25 request has settled and every remaining group still satisfies the recorded completion/blocker ledger.
+
+
+STARTED 22 Dec 2026, 12:50:30 AEDT · restart · Flinders University: poll the governed fee_slot_replace reversal route and verify events 446269–446276, canonical prior fees and both consumers; do not replay or activate v35
