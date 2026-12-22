@@ -1372,3 +1372,5 @@ LESSON: Verified registry archives change the coverage denominator, not evidence
 Finished: 22 Dec 2026, 10:56:28 AEDT
 
 STARTED 22 Dec 2026, 11:50:07 AEDT · restart · fresh mandates and English coverage; verify last record, reconcile current proof and governed route changes only
+
+HANDED-ON 22 Dec 2026, 11:51:45 AEDT · RMIT University (RMIT) · English · #4570 merged b3d03df886af78da51b98ed58e37b7ea24513f4d, main archive and signed-index appendix verified; J12/H11 read back; 9 reasoned gaps remain.
