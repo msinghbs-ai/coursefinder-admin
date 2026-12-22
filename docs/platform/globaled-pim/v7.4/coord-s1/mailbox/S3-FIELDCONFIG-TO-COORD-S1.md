@@ -3757,3 +3757,17 @@ RESTART LINE: Flinders University | fees | v34 retired; v30 restored | qualify j
 LESSON: A passed sample does not prove audience when the page prints CSP and FFP together; compare the complete extracted cohort with any active international values before activation, and distinguish admission receipts from net course coverage.
 Finished: 22 Dec 2026, 11:54:54 AEDT
 
+
+
+PROGRESS 22 Dec 2026, 11:57 AEDT · Flinders University · FC-50 fee safety closure
+- Request `ad0f7da4-e92b-4f16-9007-bc229ed2f319` settled: 391 reads, 5 fills, 8 replacements, 64 unchanged, 13 receipts, zero failed chunks. Coverage 182→180 is provisional only.
+- Full receipt audit supersedes the 11:50 provisional six-row line: hold and reverse all eight `fee_slot_replace` events 446269–446276. Both Website v3 and Zoho v3 still project the replacement rows, including 0100951 A$31,100 and 102682J A$3,810.
+- Fees and intakes are restored to v30; v34 is retired. No replay.
+- Configuration-only successor v35 remains draft. Current-build job `72855e3d-1dec-4fb2-a0bc-bd9b1b78ebaf` completed 14/14 with zero failures: five positives and 119370H unchanged read; CSP-only, five dual-current-year-FFP pages and 102682J remained empty. Conflict 5c34c2e2 remains outside target scope. v35 does not independently clear 107693K or 094009B.
+- Sheet updated/read back at `Flinders 2027!A752:L752` and `Field Configuration AU53!J17`; entry tab unchanged. No capture, AI or credits.
+
+RESULT: Flinders v34 is retired and both modules are back on v30. The unsafe production reader is stopped, but the eight durable fee replacements remain visible and therefore no fee gain is accepted. Draft v35 is tested 14/14 and inactive.
+NEXT: COORD/Platform Admin use the governed reversal route for events 446269–446276, republish and verify Website v3 plus Zoho v3. Then independently qualify v35 against the full extracted and replacement cohort; do not admit or rerun it before that closure.
+RESTART LINE: Flinders University | fees P0 safety hold | active v30; v34 retired; v35 draft | request ad0f7da4 settled 391 reads / 5 fills / 8 replacements / 13 receipts; events 446269–446276 require governed reversal; Website/Zoho still project replacements | v35 job 72855e3d 14/14, 0 failed, no activation | poll reversal and consumer republication, then read independent qualification; continue unaffected link/intake/lifecycle/campus reasons only
+LESSON: A positive extraction matrix is insufficient for a replacing fee rule; qualify duplicate current-year values, magnitude anomalies and every replacement candidate, and never count a gap reduction before receipt and consumer reconciliation.
+Finished: 22 Dec 2026, 11:58:16 AEDT
