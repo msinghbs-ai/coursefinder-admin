@@ -548,3 +548,13 @@ CLOSED 21/12/2026, 12:50:25 AEDT · Flinders · one newly qualified link executi
 - Seven digest-bound fee qualification cases all return `matched=true`. COORD-S1 must independently qualify and activate v33; S3-FieldConfig did not qualify, activate or admit it.
 - Google Sheet updated at `Flinders 2027!A751:L751` and `Field Configuration AU53!J17`; entry tab unchanged.
 - Next: COORD-S1 qualify/activate v33 from the complete job; once active, S3-UniAdmit runs Flinders fees and verifies receipts, Website v3 and Zoho v3. Continue open link/intake identity parity, exact 28 lifecycle archives, 114041K and unavailable description/delivery writers independently.
+
+
+## FC-50 — fee receipt safety restore and v35 draft — 22 Dec 2026, 11:57 AEDT
+
+- Active fee/intake mapping is restored to v30; v34 is retired. Draft v35 is not active.
+- Whole-university fee request `ad0f7da4-e92b-4f16-9007-bc229ed2f319` settled after 391 stored-page reads: 5 filled, 8 replaced, 64 unchanged, 13 receipts and zero failed chunks. Fee coverage moved 182→180 only provisionally through first fills 121289E A$54,900 and 121504C A$49,000.
+- Full receipt audit supersedes the provisional six-row classification: all eight `fee_slot_replace` events 446269–446276 remain on safety hold pending governed reversal and republication. Website v3 and Zoho v3 still project the replacement values, including 0100951 A$31,100 and 102682J A$3,810. No exposed S3 reversal accepts these receipts; module rollback was Platform-Admin protected.
+- Draft v35 is the configuration-only guard. Stored-page job `72855e3d-1dec-4fb2-a0bc-bd9b1b78ebaf` completed 14/14 on current build c769bd8e2940 with zero failures. Five positive current pages read (121084G A$45,700; 121362A A$23,800; 121504C A$49,000; 002633F A$37,200; 005195K A$46,500) and 119370H remained A$41,800. CSP-only evidence stayed empty; five dual-FFP pages and 102682J A$3,810 stayed empty. Identity-conflict evidence 5c34c2e2 still reads 121362A and remains outside the target course scope.
+- v35 does not independently clear replacement rows 107693K or 094009B. COORD must reverse events 446269–446276, republish and verify both consumers, then independently qualify v35 only after the complete extracted/replacement cohort proves audience safety. No activation, admission, capture, AI or replay was made after the safety restore.
+- Google Sheet readback verified at `Flinders 2027!A752:L752` and `Field Configuration AU53!J17`; the entry tab remains unchanged.
