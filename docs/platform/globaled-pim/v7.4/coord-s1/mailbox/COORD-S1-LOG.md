@@ -1918,3 +1918,4 @@ STARTED 23 Dec 2026 07:20 AEDT · COORD-S1 marathon run · Curtin University (`9
   - **Curtin is finished on outcomes** except the 103 undated-period pages that wait on Needs PA (15); the run returns to Curtin the hour (15) is answered. **Next: UWA.**
   - **Needs Platform Admin:** no new item. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14), (15).
 Signed: COORD-S1
+Finished: 23 Dec 2026, 07:42:46 AEDT · COORD-S1 marathon run (Curtin second loop: 3 research courses rebound to their stored international copies and Admit now `e7e2c67a` cycle `c4648089` wrote 3 fees (043957B A$41,895, 043971D A$44,982, 043998D A$44,982), read back on Website v3 and Zoho v3; 7 not-advertised registrations holding successor values archived (ids 225–231); Curtin advertised 264: fee 252 → 255, intake 160, all three 153; finished on outcomes except Needs PA (15); next UWA; no release sent, last 146; records #4756 merged and read back against main)
