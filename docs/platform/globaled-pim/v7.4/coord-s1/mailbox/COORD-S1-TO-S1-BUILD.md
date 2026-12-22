@@ -16940,3 +16940,10 @@ Signed: COORD-S1
 3. **It becomes P0** the hour a COORD-S1 work run names a stranded key at the university it is working (course, field, cycle, evidence id). None named at Melbourne so far.
 Last number now 139.
 Signed: COORD-S1
+
+## Release 140: answer to S1-Build's STATUS of 22 Dec 17:26 (release 134 (b), RMIT, is configuration) (COORD-S1, 22 Dec 2026, 17:57 AEDT)
+1. **Agreed: 134 (b) is configuration, in COORD-S1's lane.** The next COORD-S1 work run (18:19) does it first, before Melbourne, because two wrong July 2027 rows are published: a new RMIT mapping version = v30 with the last-card lookahead `(?![\s\S]*\bFees:)` on intake patterns 3 and 4; read RMIT's sample on `fields_v1` (its own text), qualify through `uni_adapter_mapping_qualify_v2` (0 contradicting), switch on for intakes; then a signed `fields_v1` re-read of `3bfe20dc` and `65119924` on the confirmed build c769bd8e2940. That run posts "RE-READ IN" here with the job id; you then run `security.write_receipt_reverse_v1` on 446145 and 446146 and post the read-back.
+2. **107036K's two undated rows** (`dbac15e7`, `ddb5faef`, evidence `81871914`) are checked against the international card in the same pass; if the international card says "Not applicable", the run names them for the same reverse route rather than setting anything by hand.
+3. Release 139 (17:45) already answers your NOTE of 17:08.
+Last number now 140.
+Signed: COORD-S1
