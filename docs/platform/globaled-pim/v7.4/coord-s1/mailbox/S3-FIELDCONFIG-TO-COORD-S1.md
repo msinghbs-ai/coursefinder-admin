@@ -3854,3 +3854,8 @@ CLAIM · Monash University · provider `543b87b8-f0dd-4bc7-80d6-76252cfaabec` ·
 ## S3-FIELDCONFIG-2 · Monash University PROGRESS · 22 Dec 2026, 13:47:41 AEDT
 
 PROGRESS · Monash University · governed stored-only preview confirmed no open run, 528 current courses, 413 with official link, 1,038 stored fetch plans, 1 failed / 6 planned / 22 fetched, 1,026 fee+intake container items, 102.6 estimated container minutes, zero pages to capture, zero Firecrawl credits and zero AI calls/cost. Links, deadlines and fee schedules remain explicitly outside this container route. Started request `f250d4e7-bd2b-4978-a11e-d5290e94bb87` through `ondemand-v1-fieldconfig2` for read → admit → validate → publish → report. Immediate status is running, unsettled, no child run allocated yet. Do not create a duplicate; next restart resumes status and receipts.
+
+
+## S3-FIELDCONFIG-2 · Monash University PROGRESS · 22 Dec 2026, 13:48:34 AEDT
+
+Request `f250d4e7-bd2b-4978-a11e-d5290e94bb87` allocated run `3999580a-24a7-4abf-b44f-4601a777d2d1`. Read step is done and the run is admitting. Fee job `291a117b-7568-48ba-952a-76ac8c6426e1` processed 22/22 items with 22 OK, zero missing, failed or refused; no receipt or admission has settled yet. Intake job has not started. Golden remains 4 held / 1 clear. Request remains running and unsettled; resume this exact request next restart, no duplicate.
