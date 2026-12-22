@@ -1573,3 +1573,5 @@ BLOCKER · Melbourne · academic_entry India/Nepal/global qualification scope ·
 CLOSED 22 Dec 2026, 11:02:47 AEDT · The University of Melbourne (UniMelb) · academic_entry India/Nepal/global · gain 0 courses · blockers 5 (410 broad gap keys + separate country scope, overlaps only) · closed with blockers, not delivery complete
 RESTART LINE: Melbourne (AU53 53/53 reasoned, activation incomplete) | academic entry India/Nepal/global | no AE draft/pointer; fees v59/intakes v56 retained | source-only 313a8a33 6/6 + reused a985f408/52b56afb | B6 LIVE typed saved-case/first-fill/correction writer; registry/Layer4 scope | recheck dependencies; Flinders 292 next in live gap order; no unchanged replay
 Finished: 22 Dec 2026, 11:02:47 AEDT
+
+STARTED 22 Dec 2026, 11:47:08 AEDT · restart · refresh mandates, live academic entry reader and coverage; reconcile next changed university in gap order, India/Nepal/global separately.
