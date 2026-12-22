@@ -1402,3 +1402,5 @@ NEXT: Adelaide #4596 main verification and COORD/S1 B6 retained-band/first-fill,
 RESTART LINE: Adelaide University de2201a1-69ee-40ff-b6aa-0e54e535e6c0 | English | v23 held, both v25 active, separate AE v22 | saved 0bece0a4 8/8, shared 671f5307/cd1a6775/727fda7f/0a4aab06 | 24 reasons, 190 retained-band candidates plus prior unsampled 115780M/116007G; #4596 open/automerge labelled verify main; 262 proposed archive list no receipts | B6 LIVE and exact index, scope/binding; rebase EN only onto v25, qualify then admit; Sydney first after release, otherwise material deltas only; all 53 reasoned, 993 gaps, no replay.
 LESSON: Deduplicate by exact course, compare the whole retained cohort and separate prior typed proof, new copies, genuinely new typed keys and admissions. Generic-view signs do not replace source-scope checks; archive proposals are not receipts.
 Finished: 22 Dec 2026, 12:59:51 AEDT
+
+STARTED 22 Dec 2026, 13:47:34 AEDT · restart · verify last English manifest, fresh mandates, live coverage and material source or route changes in board order
