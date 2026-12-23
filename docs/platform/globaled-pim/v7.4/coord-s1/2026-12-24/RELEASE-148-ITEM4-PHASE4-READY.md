@@ -112,3 +112,20 @@ COORD-S1 release 151 (option (a)) built in `scripts/untether/equivalence.mjs`, r
 Live read (read-only, about 07:20; first written as 07:40): first component `f17083e1…4cc0` (15,228 pins, 10,610 copies, 1,096 without a page text reading: unchanged); second component `c175d92c4453116db5223b301ece35a95e2868f34515bb3951c3a1d9755983c7` (1 provider, 1 copy: `9952500b`); **new set digest `d0ce090b7594842da01142e03d55e757eaa1d7730187fd3589077e7f2244350b`**, replacing `f17083e1…4cc0` as the run input. The central harness yields 1 case (2027; five dated terms today). Guard spec 13/13; s42, s57, s120, s980 17/17. Unwired now: official_link_identity, table, pdf_cell_grid, band_ladder, fee_schedule_block. A re-pin replacing `60e27401…52e4` follows the Pilot merge.
 
 Finding (release 151 §4), recorded as found and open: the central term page a live D74 check reads has no evidence entity link, a gap in the one admittance flow (RULE 0.8). Linking it is configuration for the lane that owns evidence, not part of release 148.
+
+## 10. Live: Pilot #2513 merged, phase 4 re-pin over the two-component set (S1-Build, 24 Dec 2026 08:21 AEDT)
+
+Pilot #2513 merged 904ae743 at 07:35 after admin #4926; Security gates 51432330479 and Deployed UAT 51432713481 green. Re-pin run **51432398696** on main (read-only, load gate green; 07:36 to 08:20, about 44 minutes): **phase 4 pin `8474c1b3cec99b41889cb97e136e4859f244148c321ea15417485f6d628f30ec`** over set **`d0ce090b…350b`** (components: linked `f17083e1…4cc0`, 15,228 pins, 10,610 copies; central_term `c175d92c…83c7`, 1 provider, 1 copy), drafted configuration 12, 13, 14. It replaces `60e27401…52e4`.
+
+| Harness | Cases | Manifest |
+|---|---:|---|
+| term_date_join | 397 | `07ba42e8…c075` (unchanged) |
+| term_row_deadline | 776 | `268f1322…0ed0c` (unchanged) |
+| central_deadline_join | 1 | `023391bc…3f4d` (new) |
+| accordion | 1,896 (12 providers) | `3cafe245…56c1` |
+| list | 7,556 (53 providers) | `f68dd6ec…271f` |
+| labelled_value | 0 | none (no provider configures duration or delivery patterns) |
+
+Copies without a page text reading (term harnesses): 1,096. Unwired: official_link_identity, table, pdf_cell_grid, band_ladder, fee_schedule_block (release 152 answers the first two). The pin step's console output does not print the stored-bytes fault list (it is sealed in PIN.json in artifact `untether-equivalence-pin`, 14 days; this session's network cannot fetch artifacts); the list harness again has 7,556 cases, one for every pinned HTML copy, so no HTML copy faulted; the central copy's check is sealed in the pin and is re-checked by the run, which is NOT_RUN if it differs.
+
+To start phase 4 when Needs PA item 8 is given (partial: gate C stays incomplete while harnesses are unwired): dispatch `Untether equivalence` with mode `run`, cohort AU53, cutoff 2026-12-23T15:45:00Z, set digest `d0ce090b7594842da01142e03d55e757eaa1d7730187fd3589077e7f2244350b`, pin_run_id 51432398696.
