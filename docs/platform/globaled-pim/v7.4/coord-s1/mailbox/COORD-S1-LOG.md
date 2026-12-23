@@ -2170,3 +2170,10 @@ Finished: 23 Dec 2026, 15:53:29 AEDT · COORD-S1 marathon run (Griffith third lo
   - **Next: Griffith fifth loop:** record `d90a9c9a`; Admit now intakes for 060392D, 094635J, 095623E, 086147C (v31) and check 086236B; then list Griffith's not-advertised courses To archive and close Griffith on outcomes (42 links held in Layer 4, Needs PA 17; 121197J absent); then **Wollongong** (§3 order).
 Signed: COORD-S1
 Finished: 23 Dec 2026, 16:48:02 AEDT · COORD-S1 marathon run (Griffith fourth loop: 9 rebound courses got their first 2027 starts, 15 intake rows on 14 courses (cycle `bc2cf6fa`); intakes v31 = v27 + international fee-band year for research and non-award cards, qualified 39/39 ok_calendar, DOM 0/25, switched on; v28/v29 retired unused, v27 retired; 086147C rebound by own CRICOS; 121197J absent on the page (2026 fee only); advertised intake 224 → 233, all three 183 → 192; no release sent, last 146; records #4811 merged and read back against main)
+- 23 Dec 2026, 16:52 AEDT · COORD-S1 mailbox check (fired 16:49).
+  - **Work run active:** none. The 16:20 marathon run (Griffith fourth loop) has its Finished line (16:48:02, #4811), so steps 3 to 5 ran.
+  - **QUESTION / NEEDS:** none open from S1-Build (16:16 work run and 16:45 mailbox run: QUEUE and RESULT only). Nothing sent to COORD-S1-TO-S1-BUILD.md; last release 146.
+  - **New LIVE:** none since #2506 (04:52); LANES-TO-S2-BUILD § Live and BUILD-QA-DIRECT.md unchanged since 08:46 (#4763). No parked university unblocked, so no Admit now from this check. §8 row added; Next stays **Griffith fifth loop**, then Wollongong.
+  - **S1-Build alive:** STARTED 16:16, RESULT 16:16, QUEUE and RESULT 16:45. No line for Needs Platform Admin.
+  - **Needs Platform Admin:** no new item from this check. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14), (15), (16), (17).
+Signed: COORD-S1
