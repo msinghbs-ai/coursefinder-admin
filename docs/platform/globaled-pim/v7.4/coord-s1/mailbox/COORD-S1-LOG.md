@@ -2255,3 +2255,5 @@ Signed: COORD-S1
   - **Next: La Trobe second loop:** record `084c5640`; find the selector of La Trobe's student-type chooser in a stored rendered copy's markup, capture the ~35 coursework pages with wait + click, read on v24, rebind and write starts; successor check of the 75; fee source for the 42 (JSON copies as evidence, not links).
 Signed: COORD-S1
 Finished: 23 Dec 2026, 19:50:56 AEDT · COORD-S1 marathon run (La Trobe first loop: calendar scope bare word fixed by configuration, v24 switched on for fees and intakes (34/34, 0 contradicting); 30 courses rebound by own CRICOS to their international page; 8 intake rows on 6 courses (first 2027 starts) and 3 links written; advertised 174: link 115 → 117, fee 132, intake 110 → 116, all three 64 → 68; 42 unlinked held by Layer 4: Needs PA (19); no release sent, last 146; next La Trobe second loop; records #4830 merged and read back against main)
+- STARTED 23 Dec 2026, 20:20 AEDT · COORD-S1 marathon run · La Trobe University, second loop
+Signed: COORD-S1
