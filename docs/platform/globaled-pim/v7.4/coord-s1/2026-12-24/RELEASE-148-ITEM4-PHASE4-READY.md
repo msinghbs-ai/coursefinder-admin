@@ -59,7 +59,7 @@ The rolled-back comparison run itself (Untether-Equivalence): one runner over th
 
 **Local proof on live data (read-only, no pin kept):** term_date_join 397 of 397 match under the drafted month keys; term_row_deadline slice of 120 (60 per provider): 117 match, 3 review (today `no_rows`, C1 `term_label_unsupported`; both hold, nothing would be written either way). A changed draft or month key stops the run before any comparison.
 
-## 6. Live: Pilot #2510 merged, phase 4 pin sealed (S1-Build, 24 Dec 2026 03:50 AEDT)
+## 6. Live: Pilot #2510 merged, phase 4 pin sealed (S1-Build, 24 Dec 2026 03:48 AEDT)
 
 Pilot #2510 merged e271da43 at 03:41; Deployed UAT 51385087396 on e271da43 passed. Pin run 51384768905 on main (read-only, load gate green): **phase 4 pin `2063543e9ecac234a097cec94bacf028103ffc88fa9feaf90568be460955fb9e`** over set `f17083e1…4cc0` (15,228 pins, 10,610 copies), drafted configuration ids 12, 13, 14; term_date_join 397 cases (manifest `07ba42e8…c075`, the same digest as the local proof), term_row_deadline 776 cases (manifest `268f1322…0ed0c`); 9 harnesses unwired; 1,096 copies without a page text reading. Artifact `untether-equivalence-pin` (14 days).
 
