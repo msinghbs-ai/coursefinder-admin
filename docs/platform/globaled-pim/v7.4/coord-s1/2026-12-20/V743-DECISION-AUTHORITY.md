@@ -64,3 +64,6 @@ What it approves, for 22 and 23 Dec 2026: (1) COORD-S1 runs the on-demand univer
 
 ## UniFinder uses the configured AI cascade (Platform Admin, 22 Dec 2026 06:18)
 Verbatim: "Use the cascading model already configured in the platform. You have my approval". UniFinder reads the qualified course-matching cascade (qwen3-30b, mistral-small-3.2, mimo-v2.6-flash) through a setting; no new model qualification. Release 126 addendum.
+
+## Engine-CoverageFreshness approved (Platform Admin, 24 Dec 2026 04:17)
+Asked by COORD-S1 (04:12): "may it open Engine-CoverageFreshness for these two fixes?" (releases 149 and 150: coverage refresh within about 3 hours and a provider rebuild after Admit now or an archive; fees count only for 2027 and start dates only as dated 2027 starts). Platform Admin, verbatim: "Proceed give me ptonot". Recorded by COORD-S1 at 24 Dec 2026, 04:17:42 AEDT.
