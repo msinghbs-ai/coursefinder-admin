@@ -129,3 +129,17 @@ Pilot #2513 merged 904ae743 at 07:35 after admin #4926; Security gates 514323304
 Copies without a page text reading (term harnesses): 1,096. Unwired: official_link_identity, table, pdf_cell_grid, band_ladder, fee_schedule_block (release 152 answers the first two). The pin step's console output does not print the stored-bytes fault list (it is sealed in PIN.json in artifact `untether-equivalence-pin`, 14 days; this session's network cannot fetch artifacts); the list harness again has 7,556 cases, one for every pinned HTML copy, so no HTML copy faulted; the central copy's check is sealed in the pin and is re-checked by the run, which is NOT_RUN if it differs.
 
 To start phase 4 when Needs PA item 8 is given (partial: gate C stays incomplete while harnesses are unwired): dispatch `Untether equivalence` with mode `run`, cohort AU53, cutoff 2026-12-23T15:45:00Z, set digest `d0ce090b7594842da01142e03d55e757eaa1d7730187fd3589077e7f2244350b`, pin_run_id 51432398696.
+
+## 11. Table harness wired (S1-Build, 24 Dec 2026 08:24 AEDT): Untether-Equivalence, fourth part (release 152 item 2)
+
+New `cloudflare/reader-burst/test/c1/pinned-table-compare.mjs`, wired in `scripts/untether/equivalence.mjs` as a byte harness, read-only:
+
+| Part | What it does |
+|---|---|
+| Cases | Only where `all.table_column_roles` is configured, live or drafted (a map with at least one pattern). Today: **table: 0 configured cases** (no reader rule and no draft names the key). The first provider configured later gets cases by the same rule, with no code change. |
+| Request | The configured map as the key; input `identity` (the evidence id) and `required_roles` (every role the map names, sorted). No anchor: phase 4 has no caller. |
+| Baseline | Today's grid of the same stored bytes (`entry-html-table.ts htmlTableGrid`, pinned by source digest), compared with the chosen table cell by cell, white space folded; the first differing cell is named. |
+| Decisions | A refusal fails the case; unbacked values must be empty and every cell span must re-slice; a hold (no table or two tables carry the roles, a role on two columns) is a difference for the reviewer, never a pass. |
+| Report | Every harness with 0 cases is listed as "0 configured cases (wired; nothing compared, so nothing proved)". |
+
+Guard spec 16/16 (3 new, one on the fixture tables: a real match and a hold classed review); s42, s57, s120, s980 17/17. Set digest unchanged (`d0ce090b…350b`). Unwired now: official_link_identity, pdf_cell_grid, band_ladder, fee_schedule_block. A re-pin follows the Pilot merge.
