@@ -2063,3 +2063,11 @@ STARTED 23 Dec 2026 12:21 AEDT · COORD-S1 marathon run · QUT (`2c4f515c`) (fir
   - **Next: Griffith** (record `2785a8e9` for QUT once; decide the Griffith view proof on the 92 rendered copies, qualify v18 or a corrected draft, switch on; then relink the 77 by own code to the international copies and Admit now).
 Signed: COORD-S1
 Finished: 23 Dec 2026, 12:47:34 AEDT · COORD-S1 marathon run (QUT first loop: 096578G relinked from the shell double-degree page to its own major page, Admit now `2785a8e9` cycle `86eb5d8b` wrote 2 intake rows and replaced 1 link; the other 14 open advertised on outcomes; 98 not advertised To archive; QUT finished on outcomes, advertised all three 181 → 182; Griffith first loop: v15 on old build, v17 byte copy failed sample_only, site stores templates on direct reads and changed layout, 92 rendered intl copies, draft v18 reads 82 dated starts, view proof to decide next run; no release sent, last 146; records PR read back against main)
+- 23 Dec 2026, 12:52 AEDT · COORD-S1 mailbox check (12:49).
+  - **No work run open:** the COORD-S1 marathon run STARTED 12:21 (QUT, then Griffith) Finished 12:47:34. No new LIVE line, so no Admit now was due and no live data was touched by this check.
+  - **Read since the 12:47 line:** S1-Build outbox (12:15 STARTED, QUEUE, RESULT, Finished; 12:45 QUEUE, RESULT, Finished: no release after 146, no QUESTION or NEEDS); LANES-TO-S2-BUILD.md § Live unchanged since 04:52 (#2506, already recorded); BUILD-QA-DIRECT.md unchanged since 22 Dec.
+  - **QUESTION / NEEDS:** none open from S1-Build. Nothing sent to COORD-S1-TO-S1-BUILD.md; last release 146.
+  - **New LIVE:** none, so no parked university unblocked. §8 row added; Next stays **Griffith first loop** (record `2785a8e9` for QUT once; decide the view proof on the 92 rendered copies, qualify v18 or a corrected draft, switch on; relink the 77 and Admit now); Macquarie the hour (16) is answered; Curtin and UWA undated-period pages the hour (15) is answered.
+  - **S1-Build alive:** STARTED 12:15, RESULT 12:15, QUEUE and RESULT 12:45. No line for Needs Platform Admin.
+  - **Needs Platform Admin:** no new item from this check. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14), (15), (16).
+Signed: COORD-S1
