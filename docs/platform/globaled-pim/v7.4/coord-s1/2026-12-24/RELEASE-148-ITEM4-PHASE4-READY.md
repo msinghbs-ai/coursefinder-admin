@@ -159,3 +159,24 @@ official_link_identity, read-only, in `scripts/untether/equivalence.mjs` (the ex
 | Not compared | A copy whose content type the operation cannot read here (PDF: the PDF page reader step is not wired) is listed in the pin as not compared; gate C stays incomplete while any remains, and the report counts them. |
 
 Live read (one provider, read-only): 9 cases (no_link and course_url), reporting year 2027, 518 code owners; today ROW_VERIFIED 5, LINK_OLD_YEAR 2, IDENTITY_UNPROVED 2. Cohort size from the set: about 1,450 cases (active courses' HTML, Markdown and plain-text copies with a reading), and 35 PDF cases listed as not compared. Guard spec 20/20 (4 new: a real match on an invented page, and a changed course fact made a run fault); s42, s57, s120, s980 17/17. Set digest unchanged (`d0ce090b…350b`). Unwired now: pdf_cell_grid, band_ladder, fee_schedule_block.
+
+## 13. Live: Pilot #2515 merged, phase 4 re-pin with table and official_link_identity (S1-Build, 24 Dec 2026 09:13 AEDT)
+
+Pilot #2515 merged ab99ccd6 at 08:56 after admin #4939; Security gates 51447443595 and Deployed UAT 51447798077 green. Re-pin run **51447539013** on main (read-only, load gate green; 08:57 to 09:13, about 16 minutes): **phase 4 pin `d7577a42e1550d8cc9f350ccd7b65aa6f5b229c01bb2352f4f3409113cebe793`** over set `d0ce090b…350b` (15,228 pins, 10,610 copies), drafted configuration 12, 13, 14. It replaces `8474c1b3…30ec`.
+
+| Harness | Cases | Manifest |
+|---|---:|---|
+| term_date_join | 397 | `07ba42e8…c075` (unchanged) |
+| term_row_deadline | 776 | `268f1322…0ed0c` (unchanged) |
+| central_deadline_join | 1 | `023391bc…3f4d` (unchanged) |
+| accordion | 1,896 (12 providers) | `3cafe245…56c1` (unchanged) |
+| list | 7,556 (53 providers) | `f68dd6ec…271f` (unchanged) |
+| labelled_value | 0 configured cases | none |
+| table | 0 configured cases | none |
+| official_link_identity | 1,421 (47 providers) | `d9671eb9…` (new) |
+
+official_link_identity: 1,421 equals the live count of readable cases (872 HTML, 538 Markdown, 11 plain text), so no link copy faulted on its stored bytes; **39 PDF cases (35 copies) are listed as not compared** (the PDF page reader step is not wired), which keeps gate C incomplete. Unwired: pdf_cell_grid, band_ladder, fee_schedule_block. (Correction to §12: 35 PDF copies, 39 cases.)
+
+To start phase 4 when Needs PA item 8 is given (partial; gate C stays incomplete): dispatch `Untether equivalence` with mode `run`, cohort AU53, cutoff 2026-12-23T15:45:00Z, set digest `d0ce090b7594842da01142e03d55e757eaa1d7730187fd3589077e7f2244350b`, pin_run_id **51447539013**.
+
+Still to build for gate C: pdf_cell_grid and band_ladder (their harnesses take positioned PDF pages: the runner needs the container's PDF page reader on the stored PDF bytes, which would also let official_link_identity compare its 39 PDF cases), and fee_schedule_block (its harness runs under Deno with the schedule registrations).
