@@ -2127,3 +2127,5 @@ Finished: 23 Dec 2026, 14:51:54 AEDT · COORD-S1 mailbox check (the 13:19 work r
   - **Next: Griffith third loop:** record `5bc50f6f`; the 14 legacy-February courses; outcomes list; then **Wollongong** (§3 order).
 Signed: COORD-S1
 Finished: 23 Dec 2026, 15:10:43 AEDT · COORD-S1 marathon run (Griffith second loop: international view needs the ?location=intl request with a wait; 56 rendered captures; 54 relinked by own CRICOS; links 73 filled, intake rows 30 on 26 courses; advertised all three 111 → 182; Admit now `5bc50f6f` still reading; four superseded doubles To archive, preview refused (Needs PA 11/14); no release sent, last 146; records PR read back against main)
+- STARTED 23 Dec 2026, 15:20 AEDT · COORD-S1 marathon run · Griffith University (`36086f5e`), third loop
+Signed: COORD-S1
