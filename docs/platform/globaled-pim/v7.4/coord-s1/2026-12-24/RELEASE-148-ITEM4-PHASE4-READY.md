@@ -180,3 +180,19 @@ official_link_identity: 1,421 equals the live count of readable cases (872 HTML,
 To start phase 4 when Needs PA item 8 is given (partial; gate C stays incomplete): dispatch `Untether equivalence` with mode `run`, cohort AU53, cutoff 2026-12-23T15:45:00Z, set digest `d0ce090b7594842da01142e03d55e757eaa1d7730187fd3589077e7f2244350b`, pin_run_id **51447539013**.
 
 Still to build for gate C: pdf_cell_grid and band_ladder (their harnesses take positioned PDF pages: the runner needs the container's PDF page reader on the stored PDF bytes, which would also let official_link_identity compare its 39 PDF cases), and fee_schedule_block (its harness runs under Deno with the schedule registrations).
+
+## 14. Band ladder wired per field (S1-Build, 24 Dec 2026 09:31 AEDT): Untether-Equivalence, sixth part
+
+Correction first: §7 and §13 gave the band ladder the PDF reason ("its harness pins positioned PDF pages"). That was wrong. Its harness (`pinned-band-ladder-compare.mjs`) reads the tables of one stored HTML or Markdown page, as the operation does (`op-band-ladder.ts`: HTML and Markdown only). It needed no PDF step, only wiring as a byte harness. Only pdf_cell_grid waits on the PDF page reader step.
+
+| Part | What it does |
+|---|---|
+| Two harnesses, one per field | The operation serves english (ladder tables) and aer (board columns) with different keys. Each field is its own byte harness with its own manifest per provider: `band_ladder.english` and `band_ladder.aer`. |
+| Keys | Exactly the operation's KEYS for that field. They are register key names only: no test, band word or board in the runner. The guard spec checks the list against `op-band-ladder.ts`. |
+| Cases | Every pinned HTML and Markdown copy of a provider whose field key is configured, live or drafted: `english.observation_table_headers` for english, `aer.minimum_patterns` for aer. The other byte harnesses still read HTML only, and their case sets are unchanged. |
+| Manifest (R133) | The harness had only a bare case-set digest. It now also has `pinManifest` and `runPinned`: the whole semantic manifest (signed evidence hash, text hash, content type, field, keys, rules, and today's readings as the baseline; the C1 build and the baseline sources). No pin, a bare digest, a missing hash or any change is NOT_RUN. The existing `runLedger` and its spec are unchanged. |
+| Classes | An operation refusal carries its code, so a missing required key is pre-classed `config_gap`. A reading difference is `review`. |
+
+**Expected cases on the pinned set** (read-only count, 24 Dec about 09:27): 7,556 HTML and 336 Markdown copies, so **about 7,892 cases for each field** (53 providers). Both required keys are global rows, so every cohort provider has cases. Set digest unchanged (`d0ce090b…350b`).
+
+Guard spec `cf-247-untether-equivalence-contract` 23/23 (3 new: per-field wiring against the operation's keys; the manifest gate; pin and run with ladders and boards on HTML and Markdown matching today and a missing key classed config_gap). Band ladder spec unchanged and green; s42, s57, s120, s980 17/17. Test register regenerated. Still unwired: **pdf_cell_grid** (the PDF page reader step: unpdf on the stored PDF bytes in the node runner; this would also compare official_link_identity's 39 PDF cases) and **fee_schedule_block** (Deno harness). A re-pin follows the Pilot merge.
