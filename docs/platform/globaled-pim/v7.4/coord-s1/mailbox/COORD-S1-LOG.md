@@ -2331,3 +2331,4 @@ Signed: COORD-S1
   - **Needs Platform Admin:** no new item. Still open: (1), (2), (4), (5), (7), (8), (10) to (20).
   - **Next: La Trobe fifth loop:** record unit `0752bbba`; the 76 handbook-bound courses (own code on the current site, or a supersession proof, else To archive); the international page for the seven online-only courses; 0100732 and 0100798 links.
 Signed: COORD-S1
+Finished: 23 Dec 2026, 22:45:01 AEDT · COORD-S1 marathon run (La Trobe fourth loop: 5 fees written from bound international pages (071896M, 017544F, 0101141, 024379M, 029305M) so release 147 is no longer a P0; 2 links filled (091417K, 106838F; fee fragment cleared by rebind); intakes v35 switched on (multi-date Start dates line; 31/31, 0 contradicting), 2 intake rows (113594G first 2027 start, 065395E); all 249: link 182 → 184, fee 165 → 170, intake 124 → 125, all three 78 → 81; no release sent; no new Needs PA; #4832 closed; records #4849 merged and read back against main)
