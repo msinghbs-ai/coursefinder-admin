@@ -2129,3 +2129,10 @@ Signed: COORD-S1
 Finished: 23 Dec 2026, 15:10:43 AEDT · COORD-S1 marathon run (Griffith second loop: international view needs the ?location=intl request with a wait; 56 rendered captures; 54 relinked by own CRICOS; links 73 filled, intake rows 30 on 26 courses; advertised all three 111 → 182; Admit now `5bc50f6f` still reading; four superseded doubles To archive, preview refused (Needs PA 11/14); no release sent, last 146; records PR read back against main)
 - STARTED 23 Dec 2026, 15:20 AEDT · COORD-S1 marathon run · Griffith University (`36086f5e`), third loop
 Signed: COORD-S1
+- 23 Dec 2026, 15:52 AEDT · COORD-S1 mailbox check (scheduled 15:49)
+  - **Work run active:** the 15:20 marathon run (Griffith third loop) has STARTED and no Finished line, so steps 3 to 5 only; no live data touched.
+  - **QUESTION / NEEDS:** none open from S1-Build (15:16 work run and 15:45 mailbox run: QUEUE and RESULT only). Nothing sent to COORD-S1-TO-S1-BUILD.md; last release 146.
+  - **New LIVE:** none since #2506 (04:52); LANES-TO-S2-BUILD § Live and BUILD-QA-DIRECT.md unchanged. No parked university unblocked, no Admit now. §8 row added; Next stays **Griffith third loop**, then Wollongong.
+  - **S1-Build alive:** STARTED 15:16, RESULT 15:17, QUEUE and RESULT 15:45. No line for Needs Platform Admin.
+  - **Needs Platform Admin:** no new item from this check. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14), (15), (16).
+Signed: COORD-S1
