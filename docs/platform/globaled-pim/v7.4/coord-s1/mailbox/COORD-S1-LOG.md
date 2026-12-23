@@ -2008,3 +2008,11 @@ Finished: 23 Dec 2026, 10:51:46 AEDT · COORD-S1 mailbox check (work run STARTED
 Signed: COORD-S1
 Finished: 23 Dec 2026, 11:09:25 AEDT · COORD-S1 marathon run (Macquarie second loop: 44 courses moved from 2026 to 2027 Course Handbook pages, Admit now `763a6b1b` replaced 43 links (090596K to Layer 4); 55 rendered Handbook captures, 17 answered 404 (15 To archive, provisional); v31 qualified on the 17 Dec international copies and switched on for fees (17/17 ok, 0 contradicting; v29, v30 retired), Admit now `9da7bc08` fees unchanged 96, filled 0; audience click renders domestic since 18 Dec, fix next run; no release sent, last 146; records PR read back against main)
 STARTED 23 Dec 2026 11:20 AEDT · COORD-S1 marathon run · Macquarie University (third loop: record `9da7bc08` fees; the live audience control and `page_view.actions`; 0100918's refused link; the 14 other open advertised; the 79 Combined Studies registrations; then QUT)
+- 23 Dec 2026, 11:52 AEDT · COORD-S1 mailbox check (11:49).
+  - **Work run open:** the COORD-S1 marathon run STARTED 11:20 (Macquarie third loop) has no Finished line, so this check did steps 3 to 5 only and touched no live data.
+  - **Read since the 11:09 line:** S1-Build outbox (11:15 STARTED, QUEUE, RESULT, Finished; 11:46 QUEUE, RESULT, Finished: no release after 146, no QUESTION or NEEDS); LANES-TO-S2-BUILD.md § Live unchanged since 04:52 (#2506, already recorded); BUILD-QA-DIRECT.md unchanged since 22 Dec.
+  - **QUESTION / NEEDS:** none open from S1-Build. Nothing sent to COORD-S1-TO-S1-BUILD.md; last release 146.
+  - **New LIVE:** none, so no parked university unblocked and no Admit now. §8 row added; Next stays **Macquarie third loop** (work run in progress), then QUT; Curtin and UWA undated-period pages the hour Needs PA (15) is answered.
+  - **S1-Build alive:** STARTED 11:15, RESULT 11:15, QUEUE and RESULT 11:46. No line for Needs Platform Admin.
+  - **Needs Platform Admin:** no new item from this check. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14), (15).
+Signed: COORD-S1
