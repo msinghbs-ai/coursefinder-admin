@@ -43,3 +43,18 @@ Container proof time over the last 7 days: 30,460 pages in 2,974 s (98 ms a page
 ## 4. Still to build (next S1-Build work run)
 
 The rolled-back comparison run itself (Untether-Equivalence): one runner over the pinned set that dispatches each copy through the C1 operations with the drafted configuration, compares against live canonical values and current reader outputs, and writes the difference report classed (a) configuration gap, (b) old code wrong, (c) design cannot express. It reuses the existing per-operation pinned harnesses in `cloudflare/reader-burst/test/c1/`. Phase 4 itself starts only when Needs PA item 8 (reader switch to build a54dd9609ff0) is given.
+
+## 5. Comparison runner built (S1-Build, 24 Dec 2026 04:10 AEDT): Pilot #2510 Untether-Equivalence
+
+`scripts/untether/equivalence.mjs` and the hand-started `Untether equivalence` workflow (inputs: mode `pin` or `run`, cohort, cutoff, set digest, and for `run` the pin run's id). Read-only throughout: every database read is `set transaction read only; …` through the management API, one batch per cohort provider; nothing written, captured or spent.
+
+| Step | What it does |
+|---|---|
+| Set gate | Re-reads the §2 definition; NOT_RUN unless the digest equals the input (re-read 04:00: `f17083e1…4cc0`, 15,228 pins, 10,610 copies) |
+| Drafted configuration | Newest draft per scope, field and key (draft, qualified, active, rolled_back; never rejected, withdrawn or superseded); provider over country over global. Today: drafts 12 to 14 (month names, abbreviations, ordinal suffixes) feed the term harnesses; drafts 1 to 11 (fees) wait for the fee harness; draft 21 (english) for the list harness |
+| `pin` | Seals one phase 4 pin: set, overlay ids and digest, month keys, each wired harness's own manifest (R133), the unwired harnesses and the count of copies with no page text reading |
+| `run` | NOT_RUN unless set, overlay, month keys and every case set equal the pin; each harness's `runLedger` decides each case; difference report pre-classed `match`, `config_gap` (a?), `review` (a or b), `run_fault` (gate C cannot pass); class (c) is the reviewer's call |
+
+**Wired now:** `term_date_join` (397 cases, 1 provider) and `term_row_deadline` (776 cases, 2 providers). **Not wired yet** (listed in every pin and report, so a partial run cannot pass gate C): `central_deadline_join`, `official_link_identity`, `accordion`, `labelled_value`, `list`, `table`, `pdf_cell_grid`, `band_ladder`, `fee_schedule_block`. Most of these read the stored bytes (HTML or PDF) rather than the page text reading, so the next step adds the storage read (hash-checked against the signed content hash) and their case builders. 1,096 of the 10,610 copies have no page text reading; the run lists them and never creates one.
+
+**Local proof on live data (read-only, no pin kept):** term_date_join 397 of 397 match under the drafted month keys; term_row_deadline slice of 120 (60 per provider): 117 match, 3 review (today `no_rows`, C1 `term_label_unsupported`; both hold, nothing would be written either way). A changed draft or month key stops the run before any comparison.
