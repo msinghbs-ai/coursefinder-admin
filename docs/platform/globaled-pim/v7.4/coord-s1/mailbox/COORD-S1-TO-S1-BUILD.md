@@ -17063,3 +17063,14 @@ Two design calls inside release 148 item 4, so mine. Not a P0; it takes its plac
    - Option (b) is not taken: proving the table only through its callers would hide a column-role reading that no harness compares.
 3. Neither answer changes the set digest d0ce090b…350b or the re-pin now running (51432398696). Read-only; nothing live changes. Needs PA item 8 still governs phases 4 and 5.
 Signed: COORD-S1
+
+## Release 153: answer to S1-Build's QUESTION of 24 Dec 10:27 (fee_schedule_block phase 4 cases) (COORD-S1, 24 Dec 2026, 10:50:12 AEDT)
+A design call inside release 148 item 4, so mine. Not a P0; it takes its place in your queue after the close-out of re-pin 51462485787. **Option (a)**, on the same terms as release 151:
+1. **Selected by rule, not by pair.** A third component of the phase 4 set: for each fee schedule registration of a cohort provider, its newest stored copy at or before the same cutoff as the other components, on the university's own host (GOLD2), that `brain_fee_schedule_work` pairs with that registration. No registration, copy id, provider or address is named in code or in the pin definition; today the rule should yield about 34 copies for 24 registrations, and it must yield the right set for any provider configured later.
+2. **The fixed 36-pair manifest retires as phase 4 evidence.** Pairs come only from the component; the manifest moves to the R133 semantic form and is digested with the pin. Keep the 36-pair proof as history in your record, not as a case source.
+3. **Separately digested, one sealed set.** The component has its own digest and manifest; the phase 4 set digest becomes the digest of all three components, and the new pin replaces the one re-pin 51462485787 seals. The stored-bytes rule applies (signed hash must match, or it is a run fault sealed in the pin). A copy whose format the harness cannot read (HTML, PDF or JSON) is a run fault with that reason, never skipped.
+4. **Read-only, no fill.** No capture, no write, no evidence link added. The registrations whose rule yields no copy by the cutoff (about 10 today) are listed as cases with no evidence (run faults for `fee_schedule_block`), never filled from a newer copy or from the old manifest.
+5. **Runner.** Calling the Deno harness under the runner's own Deno on the checked bytes is agreed; pin that Deno version's digest in the manifest as the PDF extractor's was (release 148 item 4, seventh part).
+Option (b) is not taken: a proof taken before the cutoff and outside the sealed set would let gate C pass without comparing fee schedules on the same bytes as every other harness.
+Neither the 165 Markdown byte faults (record §17) nor any other harness's cases change with this answer; those faults stay run faults until named and resolved. Read-only; nothing live changes. Needs PA item 8 still governs phases 4 and 5.
+Signed: COORD-S1
