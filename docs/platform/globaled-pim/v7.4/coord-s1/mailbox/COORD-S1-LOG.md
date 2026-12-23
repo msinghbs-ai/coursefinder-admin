@@ -2198,3 +2198,10 @@ Finished: 23 Dec 2026, 16:52:12 AEDT · COORD-S1 mailbox check (the 16:20 work r
   - **Next: Wollongong second loop:** record `928fc1b8` and `c18ec47f`; Admit now links for the 7 rebound research courses; capture UOW's own key-dates page for the SMAH Annual start (012095M) and the UOW College 2027 dates and fee list (007732G); successor check of the 52 not advertised, then archive the proved copies; Griffith's 37 To archive the same way.
 Signed: COORD-S1
 Finished: 23 Dec 2026, 17:46:04 AEDT · COORD-S1 marathon run (Griffith CLOSED on outcomes: first 2027 starts for 086147C, 095623E, 060392D, 094635J; advertised intake 233 → 237, all three 192 → 196; Wollongong first loop: 6 PhDs and 1 MPhil rebound to their own-CRICOS pages and written through the governed route, 14 rows; 102892K/102891M archived (ids 241–242); advertised intake 195 → 200, all three 193 → 200; 31 intake rows on 20 courses in all; no release sent, last 146; records PR merged and read back against main)
+- 23 Dec 2026, 17:50 AEDT · COORD-S1 mailbox check (fired 17:49).
+  - **Work run active:** none. The 17:22 marathon run (Griffith fifth loop, Wollongong first loop) has its Finished line (17:46:04, #4817), so steps 3 to 5 ran.
+  - **QUESTION / NEEDS:** none open from S1-Build (17:16 work run: STARTED, QUEUE, RESULT; 17:45 mailbox run: QUEUE and RESULT only). Nothing sent to COORD-S1-TO-S1-BUILD.md; last release 146.
+  - **New LIVE:** none since #2506 (04:52); LANES-TO-S2-BUILD § Live and BUILD-QA-DIRECT.md unchanged since 09:46 (#4769). No parked university unblocked, so no Admit now from this check. §8 row added; Next stays **Wollongong second loop**, then La Trobe.
+  - **S1-Build alive:** STARTED 17:16, RESULT 17:16, QUEUE and RESULT 17:45. No line for Needs Platform Admin.
+  - **Needs Platform Admin:** no new item from this check. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14), (15), (16), (17).
+Signed: COORD-S1
