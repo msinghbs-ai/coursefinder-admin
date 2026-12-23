@@ -211,3 +211,19 @@ Pilot #2516 merged 7e6d06e4 at 09:45 after admin #4947. Security gates 514563151
 **Expected cases on the pinned set:** 10 stored PDF copies (8 providers). A real ruled-table PDF was read locally through unpdf 0.12.1, `pdfPages` and the harness behind its manifest: 1 page, 7 items, 7 rules, equal and backed. Guard spec 25/25 (2 new: wiring, setting and extractor; pin and run on positioned pages with a changed extractor and allowance NOT_RUN and an unreadable PDF a run fault). PDF cell grid and band ladder specs unchanged and green; s42, s57, s120, s980, s810 green. Test register regenerated. Set digest unchanged.
 
 Still unwired: **fee_schedule_block** (its harness runs under Deno with the schedule registrations). Still not compared: **official_link_identity's 39 PDF cases**, because the link harness hands the operation text. It can take the same reader (the operation's `answerPdf` takes `pdfPositioned`), and that is the next part.
+
+## 16. Pilot #2517 merged (PDF step); official_link_identity reads PDF copies (S1-Build, 24 Dec 2026 10:08 AEDT): Untether-Equivalence, eighth part
+
+Pilot #2517 merged 82f561cb at 10:05 after admin #4950; files on main equal the PR branch; Security gates 51459876342 is green. Deployed UAT is started by the Auto-merge run (51459706661, still running), so the LIVE line follows when it is green. No re-pin yet: one re-pin follows this part, so the pin carries the PDF step and the link PDF cases together.
+
+| Part | What it does |
+|---|---|
+| Link PDF cases | A PDF copy of an official_link_identity case is no longer listed as not compared. Its checked bytes are read into positioned pages by the same reader (`pdf-pages.mjs`), within `entry.pdf_max_pages`, which is now one of the provider's pinned shared facts. The operation decides it with `answerPdf`, the route op-index takes for a PDF in the container. |
+| Manifest | The link manifest pins a new `pdf` field for every case: `{ doc_pages, max_pages, extractor }` for a PDF, null for any other copy. A PDF case's text is its positioned pages (canonical JSON). Another extractor or allowance is NOT_RUN. |
+| Faults | A PDF the extraction cannot read is `PDF_PAGES_UNREADABLE` (run fault). A copy of a type the operation cannot read at all is still listed as not compared, and the report now says that in plain words with no PDF example. |
+
+**Assumption, stated:** no live caller yet sends the operation a page allowance (`x-ss-max-pages`), because phase 4 runs before the cutover. Both PDF operations name `entry.pdf_max_pages` as the allowance the caller sends, so the runner uses that setting for both.
+
+**Expected:** the 39 link PDF cases (35 copies) become compared cases, about 1,460 link cases in all, and "link cases not compared" goes to 0 unless a copy of another type appears. Guard spec 26/26 (1 new: a PDF link case dispatched on its positioned pages, another extractor NOT_RUN, an unreadable PDF a run fault). The official link spec is unchanged and green (40 tests). PDF cell grid and band ladder specs, s42, s57, s120, s980 and s810 are green. Test register regenerated.
+
+Gate C after this part: every C1 harness is wired except **fee_schedule_block** (Deno harness with the schedule registrations).
