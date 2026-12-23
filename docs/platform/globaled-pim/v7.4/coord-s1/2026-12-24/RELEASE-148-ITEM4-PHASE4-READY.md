@@ -143,3 +143,19 @@ New `cloudflare/reader-burst/test/c1/pinned-table-compare.mjs`, wired in `script
 | Report | Every harness with 0 cases is listed as "0 configured cases (wired; nothing compared, so nothing proved)". |
 
 Guard spec 16/16 (3 new, one on the fixture tables: a real match and a hold classed review); s42, s57, s120, s980 17/17. Set digest unchanged (`d0ce090b…350b`). Unwired now: official_link_identity, pdf_cell_grid, band_ladder, fee_schedule_block. A re-pin follows the Pilot merge.
+
+## 12. Live: Pilot #2514 (table); official_link_identity wired (S1-Build, 24 Dec 2026 08:43 AEDT): Untether-Equivalence, fifth part (release 152 item 1)
+
+Pilot #2514 merged 57b2de2b at 08:38 after admin #4937; Security gates 51444207615 and Deployed UAT 51444583513 green. No re-pin yet: one re-pin follows the official_link_identity merge, so the pin carries both.
+
+official_link_identity, read-only, in `scripts/untether/equivalence.mjs` (the existing pinned harness `pinned-link-compare.mjs` decides each case):
+
+| Part | What it does |
+|---|---|
+| Cases, by rule | Each pinned copy of an active course with a page text reading signed with its hash, for each kind its link state gives: **no_link** (no active official link), **course_url** (an active link and an empty course_url; the address that link carries, ordered as `d74_link_proofs_v1` orders links), **rebind** (an active link whose own copy has no page text reading; one per course, the primary link first). No course, provider, code or address in code. |
+| Facts | Code and title owners, own-code identifiers, code pattern, hosts, views, international views, the two link settings and the reporting year (`d74_reporting_year_v1`), read as `d74_link_proofs_v1` and `d74_link_rules_v1` build them; link rule keys live or drafted. |
+| Today's answer | Computed on the pinned copy with the same expressions: the basis CASE and `d74_link_page_refusal_v1`; `LINK_DATA_COPY_NO_TEMPLATE` when no address; `IDENTITY_UNPROVED` when no basis. The dispatcher's reasons (look-back and retry windows, run limit, dispositions, locks, Layer 4, filled or held links) stay outside, as the harness treats them. |
+| No drift | Each provider's inputs (shared facts, keys, every case with its addresses, course facts and today's answer) are written beside the manifests (`manifest-official_link_identity-cases@<provider>.json`) and digested in the pin. The run uses the pinned inputs; a case whose inputs differ from a read now is a run fault for that case (`PINNED_FACT_CHANGED` with the fields named, `LINK_CASE_GONE`, `LINK_CASE_NOT_IN_PIN`), never re-read. |
+| Not compared | A copy whose content type the operation cannot read here (PDF: the PDF page reader step is not wired) is listed in the pin as not compared; gate C stays incomplete while any remains, and the report counts them. |
+
+Live read (one provider, read-only): 9 cases (no_link and course_url), reporting year 2027, 518 code owners; today ROW_VERIFIED 5, LINK_OLD_YEAR 2, IDENTITY_UNPROVED 2. Cohort size from the set: about 1,450 cases (active courses' HTML, Markdown and plain-text copies with a reading), and 35 PDF cases listed as not compared. Guard spec 20/20 (4 new: a real match on an invented page, and a changed course fact made a run fault); s42, s57, s120, s980 17/17. Set digest unchanged (`d0ce090b…350b`). Unwired now: pdf_cell_grid, band_ladder, fee_schedule_block.
