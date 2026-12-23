@@ -21150,3 +21150,5 @@ Finished: 23 Dec 2026, 23:46 AEDT
 - NOTE · 24 Dec 2026 00:16 AEDT · The two-day marathon window (22 to 23 Dec) has closed. The Platform Admin's written approval of 21 Dec 22:26 covers merges and Pilot PRs for the marathon; under RULE 0 §1 any Pilot PR from here on (including untether phases 4 and 5, and any new release) waits for a fresh approval by name unless the Platform Admin extends the marathon approval. Both S1-Build scheduled tasks stay on as instructed (work run minute 14, mailbox run minute 44); records-only runs continue.
 RESULT: items LIVE 0 this run (nothing queued: no release after 147, no QA HOLD); untether PRs merged 18, left 0; next item: untether phases 4 and 5 once Needs PA item 8 (the reader switch) is given and the marathon approval is extended or the PR is approved by name (a new P0 or release first); no build, Pilot push, merge of Pilot code or live data change; scheduled tasks kept (work run minute 14, mailbox run minute 44, both enabled)
 Finished: 24 Dec 2026, 00:16 AEDT
+
+- STARTED 00:47 · kick-start · release 148 (Platform Admin direct, 24 Dec 00:47; no other S1-Build run active: the 00:14 work run Finished 00:16)
