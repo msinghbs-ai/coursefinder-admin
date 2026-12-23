@@ -2153,3 +2153,4 @@ Finished: 23 Dec 2026, 15:52:19 AEDT · COORD-S1 mailbox check (the 15:20 work r
   - **Next: Griffith fourth loop:** record `ea0ecd60`/`7be71577`; the 9 rebound and 086236B (Admit now intakes again if not written); outcomes for 060392D, 094635J, 095623E; then **Wollongong** (§3 order).
 Signed: COORD-S1
 Finished: 23 Dec 2026, 15:53:29 AEDT · COORD-S1 marathon run (Griffith third loop: Commencing-in card lookahead 3,000 → 4,000 as intakes v27, qualified 44/44 ok_calendar, switched on, v25 retired; Admit now `ea0ecd60` wrote 16 intake rows on 15 courses, 4 first 2027 starts; advertised intake 220 → 224, all three 182 → 183; 9 rebound by own CRICOS, waiting on the running unit; 42 Layer 4 link items, new Needs PA (17); no release sent, last 146; records PR read back against main)
+- STARTED 23 Dec 2026, 16:20 AEDT · COORD-S1 marathon run · Griffith University (`36086f5e`), fourth loop
