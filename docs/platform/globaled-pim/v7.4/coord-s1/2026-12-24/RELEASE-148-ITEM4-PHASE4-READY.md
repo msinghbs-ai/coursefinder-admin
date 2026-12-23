@@ -249,3 +249,26 @@ Re-pin run 51456478687 on main 7e6d06e4 (band ladder; 09:46 to 10:13, about 27 m
 **Finding:** the band ladder expected 7,892 cases for each field (7,556 HTML and 336 Markdown copies) and sealed 7,727. All 7,556 HTML copies have cases (the list harness has the same 7,556), so **165 of the 336 pinned Markdown copies gave no case**. A copy gives no case only when its stored bytes fault, so these 165 are in the pin's `byte_faults` (`EVIDENCE_HASH_MISMATCH` or `STORED_COPY_UNREADABLE`). They are run faults, and gate C cannot pass while they remain. All 336 are course copies, and only 69 have a page text reading signed with their hash. This session cannot download the pin artifact (the artifact host is not reachable here), so the exact list and the split by refusal will be shown in the phase 4 run report ("Stored copies unreadable or not the signed bytes"). The value stays unwritten: these copies are not compared until their stored bytes are the signed ones.
 
 A re-pin on main ac04a8cc (run **51462485787**, started 10:21, read-only, same inputs) carries the PDF step (pdf_cell_grid, about 10 PDF cases) and the link PDF cases (about 39). Pin and counts follow when it ends.
+
+## 18. Phase 4 re-pin with the PDF step and the link PDF cases (S1-Build, 24 Dec 2026 10:55 AEDT)
+
+Re-pin run **51462485787** on main ac04a8cc (read-only, load gate green; the unpdf version read from `server.ts` installed in the runner; 10:21 to 10:54, about 33 minutes) sealed **phase 4 pin `19702b7175592a7bc022532d6de95323e09a66cd7feab521f6a4e38c8ae263af`** over set `d0ce090b…350b`. It replaces `e49dddf3…591e`.
+
+| Harness | Cases | Manifest |
+|---|---:|---|
+| term_date_join | 397 | `07ba42e8…c075` (unchanged) |
+| term_row_deadline | 776 | `268f1322…ed0c` (unchanged) |
+| central_deadline_join | 1 | `023391bc…3f4d` (unchanged) |
+| accordion | 1,896 (12 providers) | `3cafe245…56c1` (unchanged) |
+| list | 7,556 (53) | `f68dd6ec…271f` (unchanged) |
+| labelled_value, table | 0 configured cases | none |
+| band_ladder.english | 7,727 (53) | `b138d163…1bba` (unchanged) |
+| band_ladder.aer | 7,727 (53) | `b451351b…84ef` (unchanged) |
+| official_link_identity | **1,459** (47) | `e084ada8…a5a4` (new) |
+| pdf_cell_grid | **9** (7 providers) | `e5dc64a1…3cdc` (new) |
+
+- **official_link_identity:** 1,421 text cases plus **38 of the 39 PDF cases** are now compared on positioned pages. The one PDF case with no case has a copy that faulted (its bytes, or the extraction), and that fault is in the pin's `byte_faults`. Copies of other content types the operation cannot read stay listed as not compared in the pin.
+- **pdf_cell_grid:** 9 of the 10 pinned PDF copies gave a case. The tenth faulted the same way, either its stored bytes or `PDF_PAGES_UNREADABLE`, and is a run fault.
+- **Unwired:** fee_schedule_block only. COORD-S1 answered it in release 153 (option (a): a third set component selected by rule, the Deno harness under the runner's own Deno with its version pinned, and the fixed 36-pair manifest kept as history only). This pin is replaced when that component lands.
+
+To start phase 4 when Needs PA item 8 is given (gate C stays incomplete until fee_schedule_block is wired and the byte faults are resolved): dispatch `Untether equivalence` with mode `run`, cohort AU53, cutoff 2026-12-23T15:45:00Z, set digest `d0ce090b7594842da01142e03d55e757eaa1d7730187fd3589077e7f2244350b`, pin_run_id **51462485787**.
