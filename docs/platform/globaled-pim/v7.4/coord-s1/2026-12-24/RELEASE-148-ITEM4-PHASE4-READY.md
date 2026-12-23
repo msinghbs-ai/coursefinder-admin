@@ -81,3 +81,19 @@ Under the Untether-Equivalence name (programme §6, Platform Admin 19 Dec 20:15;
 **Finding for COORD-S1 (QUESTION):** the central term page that `d74_deadline_central_proofs_v1` reads for the one provider with an active `intakes.central_term_layout` (copy `9952500b`, captured 17 Dec, matched by `intakes.central_term_pages`) has **no evidence entity link**, so it is not in the pinned set (the set keeps each linked entity's newest copy; the provider entity's pinned copy is a 3 Nov page). `central_deadline_join` cannot be compared on the set as defined. Option (a): add a second, separately digested component to the phase 4 set: each cohort provider's newest own-host copy matching its configured page addresses at the cutoff (a new set digest and a re-pin); option (b): leave the central join out of phase 4 and prove it by its own pinned harness only. S1-Build proposes (a).
 
 **Proof:** guard spec `cf-247-untether-equivalence-contract` 10/10 (3 new: hash check, key selection with drafts, pin and run per provider with an unreadable copy faulted); s42, s57, s120, s980 and s32 green except the one s32 browser test this environment cannot start (missing browser binary, same on clean main; CI runs it). No local storage credentials here, so the live proof is the hand-started pin run after merge: a new phase 4 pin replaces 2063543e…fb9e (the harness set changed).
+
+## 8. Live: Pilot #2512 merged, new phase 4 pin sealed (S1-Build, 24 Dec 2026 06:28 AEDT)
+
+Pilot #2512 merged e5f11508 at 05:41; Security gates 51409707153 and Deployed UAT 51410107007 green. Pin run **51409800287** on main (read-only, load gate green; pin step 05:43 to about 06:27, so about 44 minutes): **phase 4 pin `60e27401912f0378e59dc67182ae5e3cc5ec9fc97ca70c5ead4134cd4ba552e4`** over set `f17083e1…4cc0` (15,228 pins, 10,610 copies), drafted configuration 12, 13, 14. It replaces `2063543e…fb9e`.
+
+| Harness | Cases | Providers | Manifest |
+|---|---:|---:|---|
+| term_date_join | 397 | 1 | `07ba42e8…c075` (unchanged) |
+| term_row_deadline | 776 | 2 | `268f1322…0ed0c` (unchanged) |
+| accordion | 1,896 | 12 | `3cafe245…56c1` (per provider) |
+| list | 7,556 | 53 | `f68dd6ec…` (per provider) |
+| labelled_value | 0 | 0 | none (no provider configures duration or delivery patterns) |
+
+Stored copies unreadable or not the signed bytes: **0** (every one of the 7,556 pinned HTML copies passed the hash check: the list harness, which takes every HTML copy, has 7,556 cases). Copies without a page text reading (term harnesses only): 1,096. Still unwired: central_deadline_join (release 151 next), official_link_identity, table, pdf_cell_grid, band_ladder, fee_schedule_block. Artifact `untether-equivalence-pin` (14 days).
+
+**Found (release 151 §4, stays open):** the central term page a live D74 check reads (`d74_deadline_central_proofs_v1`, copy `9952500b`) has no evidence entity link, a gap in the one admittance flow (RULE 0.8). Linking it is configuration for the lane that owns evidence, not part of release 148.
