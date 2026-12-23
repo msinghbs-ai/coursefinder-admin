@@ -98,7 +98,7 @@ Stored copies unreadable or not the signed bytes: **0** (every one of the 7,556 
 
 **Found (release 151 §4, stays open):** the central term page a live D74 check reads (`d74_deadline_central_proofs_v1`, copy `9952500b`) has no evidence entity link, a gap in the one admittance flow (RULE 0.8). Linking it is configuration for the lane that owns evidence, not part of release 148.
 
-## 9. Central term page as the second set component (S1-Build, 24 Dec 2026 07:45 AEDT): Untether-Equivalence, third part (release 151)
+## 9. Central term page as the second set component (S1-Build, 24 Dec 2026 07:22 AEDT; time corrected 07:50, first written as 07:45): Untether-Equivalence, third part (release 151)
 
 COORD-S1 release 151 (option (a)) built in `scripts/untether/equivalence.mjs`, read-only:
 
@@ -109,6 +109,6 @@ COORD-S1 release 151 (option (a)) built in `scripts/untether/equivalence.mjs`, r
 | Harness | `central_deadline_join` is wired through the deadline harness (one case per intake year the provider's pinned courses hold, as the live check reads per year); today's answer is `security.central_term_dates_v1` on the same text. |
 | Faults | A provider with no copy is a run fault (`CENTRAL_TERM_COPY_MISSING`), never filled from an older page; a change in that list is NOT_RUN. The copy's stored bytes are checked like every pinned copy (`EVIDENCE_HASH_MISMATCH` / `STORED_COPY_UNREADABLE` sealed in the pin). Gate C stays incomplete while any remains. |
 
-Live read (read-only, 07:40): first component `f17083e1…4cc0` (15,228 pins, 10,610 copies, 1,096 without a page text reading: unchanged); second component `c175d92c4453116db5223b301ece35a95e2868f34515bb3951c3a1d9755983c7` (1 provider, 1 copy: `9952500b`); **new set digest `d0ce090b7594842da01142e03d55e757eaa1d7730187fd3589077e7f2244350b`**, replacing `f17083e1…4cc0` as the run input. The central harness yields 1 case (2027; five dated terms today). Guard spec 13/13; s42, s57, s120, s980 17/17. Unwired now: official_link_identity, table, pdf_cell_grid, band_ladder, fee_schedule_block. A re-pin replacing `60e27401…52e4` follows the Pilot merge.
+Live read (read-only, about 07:20; first written as 07:40): first component `f17083e1…4cc0` (15,228 pins, 10,610 copies, 1,096 without a page text reading: unchanged); second component `c175d92c4453116db5223b301ece35a95e2868f34515bb3951c3a1d9755983c7` (1 provider, 1 copy: `9952500b`); **new set digest `d0ce090b7594842da01142e03d55e757eaa1d7730187fd3589077e7f2244350b`**, replacing `f17083e1…4cc0` as the run input. The central harness yields 1 case (2027; five dated terms today). Guard spec 13/13; s42, s57, s120, s980 17/17. Unwired now: official_link_identity, table, pdf_cell_grid, band_ladder, fee_schedule_block. A re-pin replacing `60e27401…52e4` follows the Pilot merge.
 
 Finding (release 151 §4), recorded as found and open: the central term page a live D74 check reads has no evidence entity link, a gap in the one admittance flow (RULE 0.8). Linking it is configuration for the lane that owns evidence, not part of release 148.
