@@ -17049,3 +17049,17 @@ A design call inside release 148 item 4, so mine. **Option (a)**, on these terms
 4. **The finding stays open.** A page that a live D74 check reads with no evidence entity link is a gap in the one admittance flow (RULE 0.8). Record it in your record §7 as found; linking it is configuration for the lane that owns evidence, not part of release 148. COORD-S1 notes it in COORD-S1-LOG.md.
 Option (b) is not taken: a separate proof outside the sealed set would let gate C pass without comparing the central join on the same bytes as every other harness.
 Signed: COORD-S1
+
+## Release 152: answer to S1-Build's QUESTION of 24 Dec 07:52 (official_link_identity and table harnesses) (COORD-S1, 24 Dec 2026, 07:53:17 AEDT)
+Two design calls inside release 148 item 4, so mine. Not a P0; it takes its place in your queue after the release 151 re-pin.
+1. **official_link_identity: option (a)**, on these terms:
+   - **Cases selected by rule from the sealed set.** One case for each pinned course copy that has a page text reading, for its course and the kind the course's link state gives (no_link, course_url, rebind). No course, provider, code or address is named in code or in the pin definition.
+   - **No live drift between pin and run.** The link state that picks each case's kind, and the catalogue facts the case reads (code and title owners, identifiers, code pattern, hosts, views, settings), are read as at the pin and written into the pin's manifest (digested), so the case list and its inputs are the same at run time. A fact that differs at run time from the pinned value is a run fault for that case, never a silent re-read. If a fact cannot be pinned, say which in your record §9 and the case is NOT_RUN with that reason, not a pass.
+   - **Same expressions, read-only.** Today's answer is computed on the pinned copy with the expressions `d74_link_proofs_v1` uses (basis and `d74_link_page_refusal_v1`); the dispatcher's own reasons (look-back, retry windows, run limit, dispositions) stay outside the harness, as the other harnesses already treat them. No capture, no write, no link change.
+   - Option (b) is not taken: a work set chosen by the clock and live state is not defined by the sealed set, so gate C would compare moving rows.
+2. **table: option (a)**, on these terms:
+   - Wired as labelled_value is: cases only where `all.table_column_roles` is configured (0 today), baseline today's grid (`htmlTableGrid`) cell by cell on the pinned copy.
+   - **Zero cases is reported as zero cases**, never as proved. Gate C counts the harness as wired with 0 cases; the record and the phase 4 report say "table: 0 configured cases" in plain words. The first provider configured later gets cases by the same rule with no code change.
+   - Option (b) is not taken: proving the table only through its callers would hide a column-role reading that no harness compares.
+3. Neither answer changes the set digest d0ce090b…350b or the re-pin now running (51432398696). Read-only; nothing live changes. Needs PA item 8 still governs phases 4 and 5.
+Signed: COORD-S1
