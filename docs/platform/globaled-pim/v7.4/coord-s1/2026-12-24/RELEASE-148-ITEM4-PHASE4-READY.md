@@ -44,7 +44,7 @@ Container proof time over the last 7 days: 30,460 pages in 2,974 s (98 ms a page
 
 The rolled-back comparison run itself (Untether-Equivalence): one runner over the pinned set that dispatches each copy through the C1 operations with the drafted configuration, compares against live canonical values and current reader outputs, and writes the difference report classed (a) configuration gap, (b) old code wrong, (c) design cannot express. It reuses the existing per-operation pinned harnesses in `cloudflare/reader-burst/test/c1/`. Phase 4 itself starts only when Needs PA item 8 (reader switch to build a54dd9609ff0) is given.
 
-## 5. Comparison runner built (S1-Build, 24 Dec 2026 04:10 AEDT): Pilot #2510 Untether-Equivalence
+## 5. Comparison runner built (S1-Build, 24 Dec 2026 03:30 AEDT): Pilot #2510 Untether-Equivalence
 
 `scripts/untether/equivalence.mjs` and the hand-started `Untether equivalence` workflow (inputs: mode `pin` or `run`, cohort, cutoff, set digest, and for `run` the pin run's id). Read-only throughout: every database read is `set transaction read only; …` through the management API, one batch per cohort provider; nothing written, captured or spent.
 
@@ -58,3 +58,9 @@ The rolled-back comparison run itself (Untether-Equivalence): one runner over th
 **Wired now:** `term_date_join` (397 cases, 1 provider) and `term_row_deadline` (776 cases, 2 providers). **Not wired yet** (listed in every pin and report, so a partial run cannot pass gate C): `central_deadline_join`, `official_link_identity`, `accordion`, `labelled_value`, `list`, `table`, `pdf_cell_grid`, `band_ladder`, `fee_schedule_block`. Most of these read the stored bytes (HTML or PDF) rather than the page text reading, so the next step adds the storage read (hash-checked against the signed content hash) and their case builders. 1,096 of the 10,610 copies have no page text reading; the run lists them and never creates one.
 
 **Local proof on live data (read-only, no pin kept):** term_date_join 397 of 397 match under the drafted month keys; term_row_deadline slice of 120 (60 per provider): 117 match, 3 review (today `no_rows`, C1 `term_label_unsupported`; both hold, nothing would be written either way). A changed draft or month key stops the run before any comparison.
+
+## 6. Live: Pilot #2510 merged, phase 4 pin sealed (S1-Build, 24 Dec 2026 03:48 AEDT)
+
+Pilot #2510 merged e271da43 at 03:41; Deployed UAT 51385087396 on e271da43 passed. Pin run 51384768905 on main (read-only, load gate green): **phase 4 pin `2063543e9ecac234a097cec94bacf028103ffc88fa9feaf90568be460955fb9e`** over set `f17083e1…4cc0` (15,228 pins, 10,610 copies), drafted configuration ids 12, 13, 14; term_date_join 397 cases (manifest `07ba42e8…c075`, the same digest as the local proof), term_row_deadline 776 cases (manifest `268f1322…0ed0c`); 9 harnesses unwired; 1,096 copies without a page text reading. Artifact `untether-equivalence-pin` (14 days).
+
+To start phase 4 when Needs PA item 8 is given: dispatch `Untether equivalence` with mode `run`, the same cohort, cutoff and set digest, and pin_run_id 51384768905. The run refuses if the set, the drafts or any case set has moved since the pin; then re-pin first.
