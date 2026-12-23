@@ -2275,3 +2275,10 @@ Signed: COORD-S1
   - **Next: La Trobe third loop:** record `db7fdd04`; the ~20 addresses still a shell (try a capture that asks for a fresh page, or a longer wait, one test first); the 30 courses bound to 2021–2026 handbook pages (find their `www.latrobe.edu.au/courses/` page from the 2027 handbook or site map and capture it); whether `fee.period` can name the whole-course grad-cert fee; then the not-advertised list.
 Signed: COORD-S1
 Finished: 23 Dec 2026, 20:41:41 AEDT · COORD-S1 marathon run (La Trobe second loop: the waited capture was already the international view; view marker and rendered-fee pattern fixed by configuration, v27 switched on for fees and intakes (fees 9/9, intakes 29/29, 0 contradicting); 15 rebound by own CRICOS; 12 intake rows on 8 courses and 4 fees written, 10 links replaced; all 249: fee 159 → 163, intake 116 → 124, all three 68 → 78; 9 superseded registrations To archive; no release sent, last 146; next La Trobe third loop; records #4835 merged and read back against main)
+- 23 Dec 2026, 20:50 AEDT · COORD-S1 mailbox check (fired 20:49).
+  - **Work run active:** none. The 20:20 marathon run (La Trobe second loop) has its Finished line (20:41:41, records #4835, on main), so steps 3 to 5 ran.
+  - **QUESTION / NEEDS:** none open from S1-Build (20:15 work run: STARTED, QUEUE, RESULT, #4833; 20:46 mailbox run: QUEUE and RESULT only, #4837; it adds the window-accounting gap of `5ca11630` to its untaken note of `4b05c1f6`). Nothing sent to COORD-S1-TO-S1-BUILD.md; last release 146.
+  - **New LIVE:** none since #2506 (04:52, already recorded); LANES-TO-S2-BUILD § Live and BUILD-QA-DIRECT.md unchanged since #4787 (12:44); no open Pilot pull request (checked by REST). No parked university unblocked, so no Admit now from this check. §8 row added; Next stays **La Trobe third loop** (as the 20:40 row).
+  - **S1-Build alive:** STARTED and RESULT 20:15, QUEUE and RESULT 20:46. No line for Needs Platform Admin.
+  - **Needs Platform Admin:** no new item from this check. Still open: (1), (2), (4), (5), (7), (8), (10) to (19).
+Signed: COORD-S1
