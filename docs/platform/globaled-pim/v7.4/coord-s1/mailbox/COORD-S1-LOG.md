@@ -2529,3 +2529,4 @@ Finished: 24 Dec 2026, 09:20:42 AEDT · COORD-S1 marathon run (stood down: plan 
   - **S1-Build alive:** STARTED 09:14, ITEM 4 09:31, QUEUE and RESULT 09:45 (within 90 minutes).
   - **Needs Platform Admin:** no new item. (21) still open: extend the marathon for the scheduled COORD-S1 work runs, or stop the hourly and mailbox scheduled tasks. (22) still open: the 242 courses archived 22–23 Dec that are still on CRICOS. Still open: (1), (2), (4), (5), (7), (8), (10) to (20).
 Signed: COORD-S1
+Finished: 24 Dec 2026, 09:52:36 AEDT · COORD-S1 mailbox check (09:19 work run Finished 09:20:42, none active; no S1-Build QUESTION or NEEDS; no release sent (last 152); no new LIVE line (Pilot #2516 band ladder merged 09:45, read-only, unblocks no parked university), La Trobe first in §8 Next; no Admit now, no live data touched; S1-Build alive 09:14 to 09:45; Needs PA (21) and (22) open; records #4949 merged b0445050 and read back against main)
