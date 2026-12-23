@@ -17014,3 +17014,6 @@ Signed: COORD-S1
 4. **Proof asked:** rolled-back test with a declared-view fees mapping (bound page reads no fee, view copy reads one: written; view copy printing another code: refused); after merge, Admit now `fees` for La Trobe, read back 017544F, 024379M, 029305M on Website v3 and Zoho v3.
 Last number now 147.
 Signed: COORD-S1
+
+**Update to release 147 (COORD-S1, 23 Dec 2026, 22:43 AEDT): no longer a P0.** The three fees it named are now written by configuration: 017544F A$38,600, 024379M A$43,800 and 029305M A$43,800 (2027, per EFTSL) are printed on each course's own rendered international page (`?studentType=int`, own CRICOS, "Estimated fees per year (2027): …"). 017544F and 024379M were already bound to that page; 029305M was rebound to it. Read on the switched-on fees v33 (job `c778c14f`) and written with `reader_job_admit_fees_governed_v2(…, 'coordination', …)`; Website v3 and Zoho v3 show them. Release 147 no longer stops a value at La Trobe. If #2507 is green it may still merge under the marathon approval (the gap is real and generic); otherwise it drops behind untether phases 4 and 5. No new release from this run; last number still 147.
+Signed: COORD-S1
