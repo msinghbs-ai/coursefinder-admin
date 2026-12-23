@@ -2293,3 +2293,4 @@ Signed: COORD-S1
   - **Records note:** #4832 (the 19:49 mailbox check's records) is still open and unmerged, so its lines are not on main; the 19:50 and 20:50 rows cover the same ground. Left for the next work run to close or rebase.
   - **Needs Platform Admin:** no new item from this check. Still open: (1), (2), (4), (5), (7), (8), (10) to (19).
 Signed: COORD-S1
+Finished: 23 Dec 2026, 21:52:23 AEDT · COORD-S1 mailbox check (work run STARTED 21:21 active, so no live data touched; no QUESTION from S1-Build, no new LIVE, no Admit now; S1-Build alive 21:15 and 21:46; no new Needs PA; #4832 noted unmerged; Next La Trobe third loop; records #4843 merged db24e3040 and read back against main)
