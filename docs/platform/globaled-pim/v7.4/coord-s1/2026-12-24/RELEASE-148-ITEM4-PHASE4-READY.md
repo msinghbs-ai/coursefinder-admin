@@ -196,3 +196,18 @@ Correction first: §7 and §13 gave the band ladder the PDF reason ("its harness
 **Expected cases on the pinned set** (read-only count, 24 Dec about 09:27): 7,556 HTML and 336 Markdown copies, so **about 7,892 cases for each field** (53 providers). Both required keys are global rows, so every cohort provider has cases. Set digest unchanged (`d0ce090b…350b`).
 
 Guard spec `cf-247-untether-equivalence-contract` 23/23 (3 new: per-field wiring against the operation's keys; the manifest gate; pin and run with ladders and boards on HTML and Markdown matching today and a missing key classed config_gap). Band ladder spec unchanged and green; s42, s57, s120, s980 17/17. Test register regenerated. Still unwired: **pdf_cell_grid** (the PDF page reader step: unpdf on the stored PDF bytes in the node runner; this would also compare official_link_identity's 39 PDF cases) and **fee_schedule_block** (Deno harness). A re-pin follows the Pilot merge.
+
+## 15. Live: Pilot #2516 (band ladder); PDF page reader step and pdf_cell_grid wired (S1-Build, 24 Dec 2026 09:51 AEDT): Untether-Equivalence, seventh part
+
+Pilot #2516 merged 7e6d06e4 at 09:45 after admin #4947. Security gates 51456315124 and Deployed UAT 51456672941 are green. Re-pin run 51456478687 started on main at 09:46 (read-only, same inputs). That run carries the band ladder, not the PDF step below, so one more re-pin follows this part.
+
+| Part | What it does |
+|---|---|
+| PDF page reader step | New `scripts/untether/pdf-pages.mjs`. A pinned stored PDF's checked bytes are read into positioned pages by the container's own extraction: unpdf at the version `server.ts` imports (read from `server.ts`, never another; the runner refuses a different installed version) and the image's `pdf.ts pdfPages`. The page allowance is the setting `entry.pdf_max_pages` (G2), the value the caller sends the container. The workflow installs that unpdf version with no lockfile. |
+| Cases | Every pinned stored PDF of a cohort provider. Both keys (`all.pdf_page_scope_patterns`, `all.table_column_roles`) are optional, live or drafted; without the scope key the document is read whole, as the container reads it. One dispatch field, the first the table operation serves, as for the table harness. |
+| Manifest (R133) | The harness had only a bare case-set digest. It now also has `pinManifest` and `runPinned`, which pin the stored PDF's signed hash, the positioned pages, the field, keys, rules, input, page count, page allowance and today's answer (`server.ts pdfTablesScoped`), plus **the extractor's digest** (unpdf version and `pdf.ts`). Another extractor or another allowance is NOT_RUN. The existing `runLedger` and its spec are unchanged. |
+| Faults | A PDF whose bytes are not the signed ones keeps its existing fault. A PDF the extraction cannot read is the new run fault `PDF_PAGES_UNREADABLE`, so gate C cannot pass while one remains. |
+
+**Expected cases on the pinned set:** 10 stored PDF copies (8 providers). A real ruled-table PDF was read locally through unpdf 0.12.1, `pdfPages` and the harness behind its manifest: 1 page, 7 items, 7 rules, equal and backed. Guard spec 25/25 (2 new: wiring, setting and extractor; pin and run on positioned pages with a changed extractor and allowance NOT_RUN and an unreadable PDF a run fault). PDF cell grid and band ladder specs unchanged and green; s42, s57, s120, s980, s810 green. Test register regenerated. Set digest unchanged.
+
+Still unwired: **fee_schedule_block** (its harness runs under Deno with the schedule registrations). Still not compared: **official_link_identity's 39 PDF cases**, because the link harness hands the operation text. It can take the same reader (the operation's `answerPdf` takes `pdfPositioned`), and that is the next part.
