@@ -227,3 +227,25 @@ Pilot #2517 merged 82f561cb at 10:05 after admin #4950; files on main equal the 
 **Expected:** the 39 link PDF cases (35 copies) become compared cases, about 1,460 link cases in all, and "link cases not compared" goes to 0 unless a copy of another type appears. Guard spec 26/26 (1 new: a PDF link case dispatched on its positioned pages, another extractor NOT_RUN, an unreadable PDF a run fault). The official link spec is unchanged and green (40 tests). PDF cell grid and band ladder specs, s42, s57, s120, s980 and s810 are green. Test register regenerated.
 
 Gate C after this part: every C1 harness is wired except **fee_schedule_block** (Deno harness with the schedule registrations).
+
+## 17. Live: Pilot #2517 and #2518; band ladder re-pin sealed; final re-pin running (S1-Build, 24 Dec 2026 10:25 AEDT)
+
+Pilot #2517 (PDF step, pdf_cell_grid) merged 82f561cb at 10:05 after admin #4950; Security gates 51459876342 and Deployed UAT 51460217447 are green. Pilot #2518 (link PDF cases) merged ac04a8cc at 10:21 after admin #4952; Security gates 51462459417 and Deployed UAT 51462797161 are green. On both, the files on main equal the PR branch.
+
+Re-pin run 51456478687 on main 7e6d06e4 (band ladder; 09:46 to 10:13, about 27 minutes) sealed **pin `e49dddf30609d5524f6f6485525822e2101a66fd933f4014f7367f27224d591e`** over set `d0ce090b…350b`. It replaces `d7577a42…e793`.
+
+| Harness | Cases | Manifest |
+|---|---:|---|
+| term_date_join | 397 | `07ba42e8…c075` (unchanged) |
+| term_row_deadline | 776 | `268f1322…ed0c` (unchanged) |
+| central_deadline_join | 1 | `023391bc…3f4d` (unchanged) |
+| accordion | 1,896 (12 providers) | `3cafe245…56c1` (unchanged) |
+| list | 7,556 (53) | `f68dd6ec…271f` (unchanged) |
+| labelled_value, table | 0 configured cases | none |
+| band_ladder.english | **7,727** (53) | `b138d163…1bba` (new) |
+| band_ladder.aer | **7,727** (53) | `b451351b…84ef` (new) |
+| official_link_identity | 1,421 (47) | `d9671eb9…080a` (unchanged) |
+
+**Finding:** the band ladder expected 7,892 cases for each field (7,556 HTML and 336 Markdown copies) and sealed 7,727. All 7,556 HTML copies have cases (the list harness has the same 7,556), so **165 of the 336 pinned Markdown copies gave no case**. A copy gives no case only when its stored bytes fault, so these 165 are in the pin's `byte_faults` (`EVIDENCE_HASH_MISMATCH` or `STORED_COPY_UNREADABLE`). They are run faults, and gate C cannot pass while they remain. All 336 are course copies, and only 69 have a page text reading signed with their hash. This session cannot download the pin artifact (the artifact host is not reachable here), so the exact list and the split by refusal will be shown in the phase 4 run report ("Stored copies unreadable or not the signed bytes"). The value stays unwritten: these copies are not compared until their stored bytes are the signed ones.
+
+A re-pin on main ac04a8cc (run **51462485787**, started 10:21, read-only, same inputs) carries the PDF step (pdf_cell_grid, about 10 PDF cases) and the link PDF cases (about 39). Pin and counts follow when it ends.
