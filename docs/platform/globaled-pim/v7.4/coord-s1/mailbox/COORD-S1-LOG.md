@@ -2226,3 +2226,10 @@ Signed: COORD-S1
   - **Next: La Trobe** (§3 order) from step 1: check the build of every switched-on module first. Wollongong again only for Needs PA (18), the 8 to check, or the SMAH Annual dates (UOW's 2027 non-standard sessions PDF).
 Signed: COORD-S1
 Finished: 23 Dec 2026, 18:46:31 AEDT · COORD-S1 marathon run (Wollongong second loop: six PhD links published with the crawler's redirect marker corrected by configuration (captured at their final addresses, rebound, re-admitted; consumers clean); intakes v29 switched on (byte copy on current build, 36/36 ok_calendar), fees stay on v26 and the fee list; all 15 PhD area pages checked; advertised 202 unchanged (link 202, fee 201, intake 200, all three 200), open 2 on outcomes; 52 To archive, archive preview refused: Needs PA (18); values written: links 6 courses, fees 0, intakes 0; no release sent, last 146; next La Trobe; records PR read back against main)
+- 23 Dec 2026, 18:50 AEDT · COORD-S1 mailbox check (fired 18:49).
+  - **Work run active:** none. The 18:21 marathon run (Wollongong second loop) has its Finished line (18:46:31, on main as 68029f1), so steps 3 to 5 ran.
+  - **QUESTION / NEEDS:** none open from S1-Build (18:16 work run: STARTED, QUEUE, RESULT; 18:45 mailbox run: QUEUE and RESULT only, #4823). Nothing sent to COORD-S1-TO-S1-BUILD.md; last release 146.
+  - **New LIVE:** none since #2506 (04:52); LANES-TO-S2-BUILD § Live and BUILD-QA-DIRECT.md unchanged; no open Pilot pull request (checked by REST). No parked university unblocked, so no Admit now from this check. §8 row added; Next stays **La Trobe** (§3 order), Wollongong only for Needs PA (18), the 8 to check or the SMAH Annual dates.
+  - **S1-Build alive:** STARTED 18:16, RESULT 18:18, QUEUE and RESULT 18:45. No line for Needs Platform Admin.
+  - **Needs Platform Admin:** no new item from this check. Still open: (1), (2), (4), (5), (7), (8), (10), (11), (12), (13), (14), (15), (16), (17), (18).
+Signed: COORD-S1
