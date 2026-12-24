@@ -350,3 +350,25 @@ Selection lines that decide it (`scripts/untether/equivalence.mjs`):
 - fee component: `exists (select from pipeline.brain_fee_schedule_work w where w.schedule_key = fr.schedule_key and w.evidence_id = e.id)`: the new copies are paired with no registration, so the 2 registrations with no copy and the 4 copies in the wrong form stay as they were.
 
 So a re-pin at the new cutoff now would carry #2522 and #2523 but leave all 166 stored-copy faults and all 6 fee faults in run 3. Following release 158 item 3, the old rows are neither excluded nor filled from another copy, and the single re-pin is held for COORD-S1's answer (QUESTION in `mailbox/S1-BUILD-TO-COORD-S1.md`, 16:20). The cutoff needs no further move whatever the answer: all 12 rows were captured at 04:23:49 to 04:23:52 UTC, before `04:25:00Z`; a link or pairing written later changes the set digest only, and the one re-pin reads it.
+
+## 25. Release 159: re-pin with the faults kept, phase 4 run 3, and Engine-EvidenceRefresh (S1-Build, 24 Dec 2026 17:40 AEDT)
+
+**Re-pin (option (b)).** The set read live at the unchanged cutoff `2026-12-24T04:25:00Z` was `6a0dbd1b7e63afb5a086ce8619dbbe737c09ab4debb505c48170781d0c5aa177` (linked `ff52cbe9…d039`: 15,228 pins, 10,610 copies, the same counts as §24; the linked digest moved since 16:20 through catalogue writes before the cutoff; central `c175d92c…83c7` and fee `afff03fe…0c41` unchanged). Re-pin run **51525389301** on Pilot main b52129c0 (carries #2522 and #2523; read-only, 17:18 to 17:36) sealed **phase 4 pin `a027dbbd1d97eb6d45ba52953e19f57c201012d224aca3254e9aa2c40f26d054`**, drafted configuration 1 to 14 and 21, **unwired: none**. Kept as run faults, not classed, excluded or filled (release 159 item 1): 166 stored-copy faults and the 4 fee copies the harness cannot read (with the 2 registrations with no copy). Phase 4 **run 3** started 17:37: run **51528167685**.
+
+| Harness | Cases | Manifest |
+|---|---:|---|
+| term_date_join | 400 | `47f0be2c…e6b6` |
+| term_row_deadline | 776 | `ccf4ecbb…06e5` |
+| central_deadline_join | 1 | `bea78ecf…3c46` |
+| accordion | 1,896 | `ef176a7c…76aa` |
+| list | 7,556 | `69bbc815…409c` |
+| labelled_value, table | 0 configured cases | none |
+| band_ladder.english | 7,727 | `c84cf63e…3c7f` |
+| band_ladder.aer | 7,727 | `6b3d6448…8c6a` |
+| official_link_identity | 1,459 | `04582d7d…5923` |
+| pdf_cell_grid | 9 | `7e12dfe9…ff63` |
+| fee_schedule_block | 19 | `8cfffa43…6fdc` |
+
+**Engine-EvidenceRefresh (release 159 item 3).** Read live before building: **all 166 faulted pins are copies of registered fee lists** (165 Markdown copies: Flinders 135, Swinburne 19, Newcastle 7, Western Sydney 4; and the Charles Sturt PDF), linked through `catalogue.course_fees` rows. 330 active fee rows (2027, international) cite the 165 Markdown copies; their source is the legacy course page sweep, their copy's address is the registered list. None of the four universities is under a held fees golden page. Pilot **#2526** (s2169) builds both gaps of item 3 for the fee path, with the stored-object read-back of release 158 item 4 at both writes; details in `docs/CURRENT-STATE.md` (24 Dec, #2526). Rolled-back proof on this branch: Database integration test run 51527225021, 6 of 6 (equal value moves; changed value stays; links follow and the replaced copy closes; no stored object refused; another form refused; the work row re-pairs). Rehearsal 51527815352 passed against the live head.
+
+Known before COORD-S1's apply runs (item 4): **25 active rows on the faulted copies are marked `total`** (3 Flinders, 12 Newcastle, 10 Swinburne) while each list is registered annual, so the registered route writes `annual`: a different value, which does not move (a changed value stays with the normal write, which refuses a course that already holds a fee of the year). Those 25 course entities stay pinned to their faulted copies after the apply runs unless their rows are settled another way. The Western Sydney copies back no active fee row. Field reader values through Admit now (the other half of item 3's value rows) are not among the 166; that part is the next Engine-EvidenceRefresh PR.
