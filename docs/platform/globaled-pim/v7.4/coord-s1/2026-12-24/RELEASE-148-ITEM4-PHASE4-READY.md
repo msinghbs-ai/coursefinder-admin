@@ -332,3 +332,21 @@ Phase 4 run 2 on this pin: run **51489306596** on main e3d7a4d4 started 13:12 (r
 Phase 4 run 2 (**51489306596**, pin `eed8ff0b…faa4`, every harness wired; 13:12 to 13:52): 24,388 match, 1,896 config gap (accordion), 1,277 review, 178 run faults. Groups and S1-Build's class reading in `PHASE4-DIFFERENCES.md`; class (c): none proposed. The 4 unreadable fee copies are registered PDFs stored as HTML (3) or JSON (1): rows added to `PHASE4-BYTE-FAULTS.md` (release 156 item 3).
 
 Release 157 (option (a)) built under Untether-Equivalence: `op-accordion.ts` validates every role of the registered `aer.heading_sections` grammar (start, start_prefix, stop, kind:<kind>, or, and, skip, audience, max_lines, and the s2034 roles international_marker, domestic_marker, edition, boundaries) in its registered form (audience one of the registered values, boundaries=unique, max_lines a number, a phrase after "="), reads a role as the database reads it (lower-cased, trimmed), refuses only what the grammar does not name, and selects sections by start, start_prefix and stop exactly as before; the row roles pass through unread. Accordion spec 16/16 (one new test: the role list and audience values equal the ones the migrations register, every registered role accepted, an unregistered one or a broken form refused, selection unchanged; the word guard treats the grammar constants as structural, like FIELDS). **Live check (read-only): all 12 universities' `aer.heading_sections` rows pass the new validation** (and `reader_rule_check_v1` returns no problem for any). Literal guard count unchanged (9,220). No re-pin for this alone (release 157 §4): it goes into the single re-pin after COORD-S1's recapture line.
+
+## 24. Release 158 item 3: cutoff move read live before the re-pin; QUESTION (S1-Build, 24 Dec 2026 16:20 AEDT)
+
+Before moving the cutoff once and re-pinning once, the set was read live (read-only) at the new cutoff `2026-12-24T04:25:00Z`, and the 12 recaptured rows of release 158 item 1 were checked against the set's two selection rules.
+
+| Check | Result |
+|---|---|
+| Entity links of the 12 new rows (`pipeline.evidence_entity_links`) | **0 for each of the 12** |
+| Fee pairings of the 12 new rows (`pipeline.brain_fee_schedule_work`) | **0 for each of the 12** |
+| Page text reading signed with the copy's hash | 11 of 12 (the Charles Sturt HTML copy `1b422384` has none yet) |
+| Set at the new cutoff | `9418d6154bc1e3d7f9a6c73506bbcfc9e3a45be566096be3a5b522e5b2b08ab3` (linked `9cf3ed6c…88f3`: 15,228 pins, 10,610 copies, **1 pin moved**, not one of the faulted ones; central `c175d92c…83c7` unchanged; fee `afff03fe…0c41` **unchanged**: 25 registrations, 23 with a copy, 22 copies) |
+
+Selection lines that decide it (`scripts/untether/equivalence.mjs`):
+
+- linked component: `from pipeline.evidence_entity_links l … join pipeline.evidence_artifacts e on e.id = l.evidence_id … row_number() over (partition by l.entity_type, l.entity_id order by e.captured_at desc nulls last, e.id)`: a copy is in the set only through a link to the entity; the new rows (one per document) are linked to no course entity, so the 165 course entities stay pinned to their 3 Dec Markdown copies with no stored object.
+- fee component: `exists (select from pipeline.brain_fee_schedule_work w where w.schedule_key = fr.schedule_key and w.evidence_id = e.id)`: the new copies are paired with no registration, so the 2 registrations with no copy and the 4 copies in the wrong form stay as they were.
+
+So a re-pin at the new cutoff now would carry #2522 and #2523 but leave all 166 stored-copy faults and all 6 fee faults in run 3. Following release 158 item 3, the old rows are neither excluded nor filled from another copy, and the single re-pin is held for COORD-S1's answer (QUESTION in `mailbox/S1-BUILD-TO-COORD-S1.md`, 16:20). The cutoff needs no further move whatever the answer: all 12 rows were captured at 04:23:49 to 04:23:52 UTC, before `04:25:00Z`; a link or pairing written later changes the set digest only, and the one re-pin reads it.
