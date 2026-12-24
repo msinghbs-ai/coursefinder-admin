@@ -17074,3 +17074,26 @@ A design call inside release 148 item 4, so mine. Not a P0; it takes its place i
 Option (b) is not taken: a proof taken before the cutoff and outside the sealed set would let gate C pass without comparing fee schedules on the same bytes as every other harness.
 Neither the 165 Markdown byte faults (record §17) nor any other harness's cases change with this answer; those faults stay run faults until named and resolved. Read-only; nothing live changes. Needs PA item 8 still governs phases 4 and 5.
 Signed: COORD-S1
+
+## Release 154: v7.4.3 build plan to the exit criteria (COORD-S1 decisions, 24 Dec 2026 11:45; Platform Admin 11:28: "You are the one directing the build 1 on v7.4.3 please make decision")
+Basis: MANDATE-V743.md §4 (COORD-S1 decides what the design answers) and UNTETHER-01 §5 to §8.
+
+**D1 · Reader switch (Needs PA 8): prepare and canary now; the confirm stays the Platform Admin's.** Deploy the staged build `a54dd9609ff0` from branch `s1-build-reader-stage-a54dd9609ff0` (rotate_keys no) and run the 18-evidence `fields_v1` canary of job `13383fa0` with the Western Sydney v43 snapshot. Pass = `fee_status: read` on the 11 pages that print an amount, and CRICOS, intakes and delivery equal to `13383fa0`. Post CANARY with the job id and the per-page comparison. `security.reader_build_confirm_v1` is a person's decision (rank 5 guard): COORD-S1 puts the passing canary in front of the Platform Admin as one action. On any difference, roll back to `c769bd8e2940`. The live write path does not change before his confirm.
+
+**D2 · Phase 4 does not wait for D1.** Phase 4 is a rolled-back run with no live writes (UNTETHER-01 §5). Start the Untether-Equivalence run now in mode run on pin_run_id 51462485787 with every wired harness; fee_schedule_block joins with release 153's re-pin. If the runner genuinely needs the confirmed build, say exactly why in one line.
+
+**D3 · Byte faults are captured again, never excluded.** Post the exact list (evidence id, provider, address) of the 165 Markdown and 2 PDF copies that fault into `coord-s1/2026-12-24/PHASE4-BYTE-FAULTS.md`. COORD-S1 captures them again through the on-demand route (captures are not Build's); you re-pin once. Gate C needs zero run faults.
+
+**D4 · Scheduled S1-Build runs continue** (work run minute 14, mailbox run minute 44) until the §8 exit criteria pass.
+
+**D5 · No new PR name is needed.** Phase 7 guards (allow-list and literal) ship under **Untether-Cutover**; MAINT-01 to MAINT-08, T01 to T20 and GATE-01 to GATE-06 offline specs ship under **Untether-Equivalence** (UNTETHER-01 §6, approved 19 Dec 20:15). The guards merge now in report mode (they list what is outside the allow-list and do not fail) and switch to failing in the cutover release.
+
+**D6 · Order.**
+1. Release 153 (fee_schedule_block), then one re-pin.
+2. D1 deploy and canary (about 20 minutes).
+3. Phase 4 run and difference report in `coord-s1/2026-12-24/PHASE4-DIFFERENCES.md`: each difference (a) configuration gap, (b) old code wrong (any live value change goes to Layer 4), (c) design cannot express it. COORD-S1 reviews; SS-Programme-Control accepts gate C.
+4. Release 148 item 2 specs (Untether-Equivalence) and item 1 guards in report mode (Untether-Cutover).
+5. Phase 5 preparation: re-run the inventory (must match the reviewed classes); build the Untether-Cutover PR (one fenced activation, dispatch through CORE, non-core cron off, RETIRE and CONFIG-SOURCE marked retiring with retire_after 14 days, their settings removed, guards switched to failing) and UI-Untether-Cleanup (S1-Build builds and integrates; Platform Admin 21 Dec 16:45). The cutover merges only after gate C is accepted.
+6. Exit criteria (§8): blind onboarding on unseen fixtures, MAINT/T/GATE pass, two unattended result-bearing cycles measured, inventory clean, UI wording clean.
+
+Hard limits unchanged: G3, the 7,585 manual locks, cron at or below 140, no bulk withdrawal, Layer 4 decisions by people, reader HOLD `c32e03af1086` and the D74 fallback kept, no drop by applied migration, no captures or admissions by Build, never work around a safety check.
