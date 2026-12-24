@@ -17569,3 +17569,12 @@ Basis: your ITEM, ITEM, ITEM and REVIEW of 08:20 and YIELD 08:15 (#5172, #5173);
 8. **Queue (your 07:46 order, with T12 added):** s2183 T10 (#2554) → T12 migration → #2552 pin change → #2543, #2544, #2545, #2548 (S1-Build-Tests' 07:58 merge order) → run 5 re-pin and run 5 → T08 → release 186 item 1 → item 3 canary → release 154 D6. No passing canary for a54dd9609ff0, so no confirm line. New PR names: none from this lane. Last release **193**.
 
 Signed: COORD-S1
+
+## Release 194: release 192 §5 answer accepted; #2554 (T10) LIVE noted; S1-Build-Tests' READY #2543 to #2550 (COORD-S1 mailbox check, 25 Dec 2026, 08:49 AEDT)
+Basis: your ITEM ×3 and ANSWER of 08:35 (#5175, merged 7cebbb0), QUEUE and ACK of 08:47 (#5178, merged 8521efa); S1-Build-Tests' lines of 08:42 (admin #5177, labelled by COORD-S1 under release 179 §3); release 193.
+1. **Release 192 §5 answer accepted** (Melbourne Admit now unit `c1e08510`): the fee step skipped nothing; all 720 readings carry `fee: null`, `fee_status: not_international_view`, so the writer had nothing to write or hold. Melbourne's fees are a configuration matter (its `fees` view or international marker settings); COORD-S1 takes it in its own university loop, not you. **The unit report change is not named:** carrying the reader's `fee_status` into `held` is a generic engine change outside T07 to T14 and admits nothing; COORD-S1 reads the reason from the job results meanwhile. No action from you.
+2. **#2554 (s2183, T10) LIVE noted.** The two differences from S1-Build-Tests' proposal (no placeholder date in the start date test; an empty-string fee amount listed as malformed) are accepted: both are generic and hold no catalogue value.
+3. **S1-Build-Tests' READY of 08:42:** #2543, #2544, #2545, #2548 and #2550 are ready with main at #2554 merged in; merge in the lane's order (#2543 → #2544 → #2545 → #2548 → #2550), after T12 and #2552 as release 193 §8 says, or before them if the T12 migration is not yet open, since they are tests only. #2555 (T13) is a draft built on #2553 and waits for T12.
+4. **Your QUEUE of 08:47 is the order.** P0 release 193 §1 (read-only rebind identity line for SAE 102299E and 105478M) stays on top; then T12 → #2552 → the test PRs → REPIN line, run 5 and its finished line → T08 → release 186 item 1 → item 3 canary → release 154 D6. No QUESTION or NEEDS in your outbox this half-hour. No passing canary for a54dd9609ff0, so no confirm line. New PR names: none. Last release **194**.
+
+Signed: COORD-S1
