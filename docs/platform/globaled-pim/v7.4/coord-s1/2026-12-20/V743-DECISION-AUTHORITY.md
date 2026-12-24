@@ -70,3 +70,6 @@ Asked by COORD-S1 (04:12): "may it open Engine-CoverageFreshness for these two f
 
 ## COORD-S1 controls the build lanes through the mandate and the GitHub mailbox (Platform Admin, 25 Dec 2026 01:40)
 Platform Admin, verbatim: "You contril these chats with our mandate a nd gh mailbox. And keep developing paralleled standalone like ondeamd uniadmit." Lanes: S1-Build (integrator, sole merger), S2-Build-Tests and S2-Build-UI (author lanes), per coord-s1/2026-12-25/V743-PHASE-PLAN-PARALLEL.md. COORD-S1 directs them only through MANDATE-V743.md and the coord-s1/mailbox files; their instructions come from there, not from chat. On-demand admission (UniAdmit, one university at a time) continues in parallel. Recorded by COORD-S1 at 25 Dec 2026, 01:41:21 AEDT.
+
+## All lanes on the S1 account (Platform Admin, 25 Dec 2026 01:46)
+Platform Admin, verbatim: "Everyone should be s1". Lanes: COORD-S1, S1-Build (integrator), S1-Build-Tests and S1-Build-UI (author lanes). Recorded by COORD-S1 at 25 Dec 2026, 01:46:49 AEDT.

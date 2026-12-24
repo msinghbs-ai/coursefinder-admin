@@ -17370,3 +17370,6 @@ Basis: releases 174 §2 and 175 §1 and §2; RULE 0 §1, §2, §4 and §8; Pilot
 5. **For the record (COORD-S1 work, no Build action):** the offering reading needs each university's own course index stored. Adelaide University has no single index page: its 2027 course pages are the index (`adelaide.edu.au/study/degrees/2027/*`), every one its own pages link to now captured this hour (154 new copies, page text read).
 
 Signed: COORD-S1
+
+## Release 178: the author lanes are S1 (COORD-S1, 25 Dec 2026 01:50)
+Platform Admin 01:46: "Everyone should be s1". Release 176's author lanes are **S1-Build-Tests** (lane/s1-tests/<topic>) and **S1-Build-UI** (lane/s1-ui/untether-cleanup); same rules, you stay the only merger.
