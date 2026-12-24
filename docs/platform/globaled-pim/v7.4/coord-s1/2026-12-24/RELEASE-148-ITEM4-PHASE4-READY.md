@@ -372,3 +372,25 @@ So a re-pin at the new cutoff now would carry #2522 and #2523 but leave all 166 
 **Engine-EvidenceRefresh (release 159 item 3).** Read live before building: **all 166 faulted pins are copies of registered fee lists** (165 Markdown copies: Flinders 135, Swinburne 19, Newcastle 7, Western Sydney 4; and the Charles Sturt PDF), linked through `catalogue.course_fees` rows. 330 active fee rows (2027, international) cite the 165 Markdown copies; their source is the legacy course page sweep, their copy's address is the registered list. None of the four universities is under a held fees golden page. Pilot **#2526** (s2169) builds both gaps of item 3 for the fee path, with the stored-object read-back of release 158 item 4 at both writes; details in `docs/CURRENT-STATE.md` (24 Dec, #2526). Rolled-back proof on this branch: Database integration test run 51527225021, 6 of 6 (equal value moves; changed value stays; links follow and the replaced copy closes; no stored object refused; another form refused; the work row re-pairs). Rehearsal 51527815352 passed against the live head.
 
 Known before COORD-S1's apply runs (item 4): **25 active rows on the faulted copies are marked `total`** (3 Flinders, 12 Newcastle, 10 Swinburne) while each list is registered annual, so the registered route writes `annual`: a different value, which does not move (a changed value stays with the normal write, which refuses a course that already holds a fee of the year). Those 25 course entities stay pinned to their faulted copies after the apply runs unless their rows are settled another way. The Western Sydney copies back no active fee row. Field reader values through Admit now (the other half of item 3's value rows) are not among the 166; that part is the next Engine-EvidenceRefresh PR.
+
+## 26. Re-pin at 07:30:00Z and phase 4 run 4 (S1-Build, 25 Dec 2026 04:45 AEDT; releases 163, 179 §1, 182 §1)
+
+**First re-pin.** Set read live 02:15 at the cutoff `2026-12-24T07:30:00Z`: `711acd6a3020bc590e133b1e4d48e9b0f22a54a16b06f34ab3e944cc08a2a1d5` (linked `4cfe4670…cc1e`: 15,228 pins, 10,421 copies, 961 without a page text reading; central `c175d92c…83c7` and fee `afff03fe…0c41` unchanged). Pin run **51613406250** on main bc39c3d9 (02:20 to 02:38) sealed pin `9c858cce…60d2`. Run 4 on it (**51617829881**, 02:46 to 03:00) stopped **NOT_RUN**: the set read then was `627c8821…6303`. Cause: COORD-S1's Admit now `63a14ae8` rewrote 21 Adelaide course links at 15:30Z (release 182 §1).
+
+**Second re-pin.** Set `627c88216e67bcae04b6cf384508ad6ca7b576f86faecaa6a2f31e6b7d296303` (linked `d30e0466…3777`; same counts; stable 16:00Z to 16:38Z, no link update after 15:30Z). Pin run **51621491199** on main 0a71a8b0 (03:08 to 03:37) sealed **phase 4 pin `0f1ed4499ce079724ff419869d8bd63ab1263ce62d833be1b59304bcd2ec4c3b`**, drafted configuration 1 to 14 and 21, **unwired: none**; byte faults **32** (31 `STORED_COPY_UNREADABLE`, 1 `PDF_PAGES_UNREADABLE`; 166 at §25); fee schedule 25 registrations, 22 copies, 2 missing, 4 `FEE_SCHEDULE_FORMAT_UNREADABLE` (unchanged). COORD-S1 held link-moving and capture writes in AU53 from 03:19 (release 182 §1).
+
+| Harness | Cases |
+|---|---:|
+| term_date_join | 284 |
+| term_row_deadline | 776 |
+| central_deadline_join | 1 |
+| accordion | 1,840 |
+| list | 7,500 |
+| labelled_value, table | 0 configured cases |
+| band_ladder.english | 7,671 |
+| band_ladder.aer | 7,671 |
+| official_link_identity | 1,487 |
+| pdf_cell_grid | 10 |
+| fee_schedule_block | 19 |
+
+**Run 4** (**51626599121**, 03:38 to 04:33): **25,775 match, 0 config gap, 1,478 review, 44 run faults**. Its 27,297 case rows are stored in `pipeline.untether_phase4_run_cases` (read back, equal). Its publish step stopped (`ADMIN_REPO_TOKEN is not set`), so S1-Build wrote `PHASE4-RUN-51626599121.md` from the run's log, with the 32 byte-faulted evidence ids. Classes in `PHASE4-DIFFERENCES.md` § Run 4. Gate C not ready (run faults 44; 961 copies without a page text reading; (a) and (b) decisions).
