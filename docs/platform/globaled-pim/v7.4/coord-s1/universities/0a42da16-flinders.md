@@ -510,3 +510,18 @@ RESTART LINE: Flinders University | fees | v34 retired; v30 restored | qualify j
 - Sheet: FC-53 read back at Flinders 2027!A756:L756; Field Configuration AU53!I17:J17 updated; entry tab unchanged.
 - Next: run only the governed release-135 route when LIVE, verify canonical and both consumers, then independently qualify v35 against the full extracted/replacement cohort.
 - Lesson: none; retain the 11:54 and 11:57 audience and reversible-receipt lessons.
+
+## 25 Dec 2026, 00:35 AEDT · COORD-S1 loop 6 · CLOSED
+- **Step 7 met:** Admit now `3a19723e` (24 Dec 23:28 to 23:47, done, 9 chunks, 0 failed) filled 0 in every field with no new configuration: links unchanged 319 (held: identity not by CRICOS or exact title 101, no bound page 48, link replaced/rejected/held 4, Layer 4 pending 4, no stored evidence 1); fees unchanged 360; intakes unchanged 225, read 40, held `NO_INTAKE_ROW` 221; deadline held 52 (`PROOF_NOT_FROM_CONTAINER: EQUIVALENCE_NOT_CLEAN`).
+- **Checked this loop:** page text read in the container for the 65 newest course-page copies that had none (job `bf0433d3`, 65 of 65 ok, $0). Of 500 newest `www.flinders.edu.au/study/…` and `/international/…` copies, 463 have page text, and **none prints the CRICOS code of any of the 69 active courses with no official link**. The 22 Dec wrong-audience fee replacements (#446269 to #446276) are already reversed: all eight courses carry their international 2027 amounts again (rows updated 24 Dec 18:40), so that blocker is closed.
+- **Before (23 Dec, 483 active):** link 360, 2027 international fee 303, dated 2027 start 164, deadline 1.
+- **After (25 Dec 00:30, 477 active; 3 stale twins held, 3 more no longer active):** link 408, 2027 international fee 301, dated 2027 start 179, deadline 1.
+- **Open, by reason (only a person or S1-Build can act):**
+  - **Not advertised, still on CRICOS (Platform Admin list; never archived):** the 69 active courses with no link, no own page printing the code: 002614J, 0100140, 031343J, 037598D, 039989F, 039992M, 043141J, 048577G, 048585G, 054360G, 057078G, 058409G, 058412A, 058428D, 062120A, 063687J, 071844A, 071845M, 073349M, 074761B, 074764K, 074766G, 074767G, 074769E, 074785E, 074788B, 074789A, 074796B, 074797A, 074803G, 074805F, 074808C, 074809B, 074815D, 074817B, 074829J, 079411F, 079416A, 085903B, 088779K, 088942D, 088948J, 088949G, 090298J, 093038E, 093041K, 094674B, 095000C, 096846D, 106247G, 106248F, 106249E, 111206G, 111913B, 111917J, 113273B, 114010F, 114011E, 114012D, 114041K, 114942F, 119703C, 121083H, 121086E, 121091H, 121094E, 121096C, 121751K, 121753H. The links held on identity (101) are courses bound to a sibling's or a Handbook page that does not print their own code (loops 2 to 5); the 22 of loop 2 are Needs PA (22).
+  - **Research degrees and Honours years that print no start (about 55):** absent-on-page outcome once release 162 item 2 is LIVE (S1-Build queue item 3, release 174 §2).
+  - **February or October starts (13 pages):** no Flinders document dates them (calendar 68c54107); a gap, not a guess.
+  - **Deadline 52:** container proof not clean (engine note, S1-Build).
+  - **Layer 4 pending 4:** a signed-in curator.
+- Values written this loop: none. Captures 0; container page-text reads 65 ($0). Next university: **Adelaide University** (`de2201a1`), plan order #3.
+
+CLOSED · Flinders University · 25 Dec 2026 00:35 AEDT · COORD-S1
