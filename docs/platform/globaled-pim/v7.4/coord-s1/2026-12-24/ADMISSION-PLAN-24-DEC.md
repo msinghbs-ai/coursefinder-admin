@@ -38,3 +38,20 @@ Figures: pipeline.course_attribute_coverage, 24 Dec 18:15.
 - Release 160 (P0): robots check on cross-host redirects during capture.
 - Release 162: phase 4 reports readable in the repo and database; "not in the 2027 offering" outcome.
 - Reader build a54dd9609ff0 (page fees with the year fee list; Western Sydney and later universities): deploy and canary held for the Platform Admin's own line; confirm is his.
+
+## Track 2: India and Nepal academic entry (AER), checked live 24 Dec 2026 19:55 (Platform Admin 19:45: "Test cases aer for india and Nepal are they sorted across all unis?")
+**Not sorted.** Active country rows (catalogue.provider_entry_matrix, status active) across 42 Australian universities with 40 or more international courses:
+- **No India and no Nepal rows (22):** AUC, Bond, Charles Sturt, Deakin, Edith Cowan, Excelsia, Griffith, James Cook, La Trobe, Monash, Murdoch, QUT, SAE, Southern Cross, Melbourne, Newcastle, Notre Dame, UWA, Torrens, UNE, UniSQ, Sunshine Coast.
+- **India only, no Nepal (7):** ANU 22, Charles Darwin 1, Swinburne 3, UQ 91, Sydney 267, Canberra 9, UNSW 128.
+- **Both, thin (13):** Adelaide, ACU, CQUniversity, Curtin, Federation, Flinders, Macquarie, RMIT, Tasmania, UTS, Wollongong, Victoria University, Western Sydney.
+
+**Why, per cause:**
+1. **Read and waiting for a person** (AER admission is the Platform Admin's, decision A3, unless a university's `aer.layer4_decider` rule is `native_rules`): proposed India/Nepal rows at ANU (20 IN), Charles Sturt (16 IN, 3 NP: the test-case university), ACU (14/3), UWA (8), Swinburne (7), Macquarie (6/3), Canberra (6/12), Adelaide (2). Machine check of all 112 pending table items: 45 "change to an admitted table" (person), 42 "read cannot be shown complete" (mostly colleges), 19 "every row fails a row rule", 1 Monash source on the wrong host (a research-degree handbook page on monash.edu.au; the official host is monash.edu). None passes the machine rule today.
+2. **Source read, no India or Nepal rows:** the registered page is a general page that links to per-country pages or PDFs (Newcastle "the university in your country", UNE `/psc/yr12eq/india`, Melbourne "recognised VCE equivalents", Deakin and QUT PDFs, Monash course pages). The country pages themselves were never captured.
+3. **No usable source:** Monash (wrong host), Murdoch and UWA (course pages only, inactive).
+
+**What COORD-S1 does, one university at a time, test-case universities first (Charles Sturt, Victoria University, CQUniversity, Federation; then the Go8 and the rest of the 22):**
+1. Find on the university's own site the page or PDF that states the India and the Nepal requirement (per-country page, country PDF, accordion entry).
+2. Capture it through Firecrawl on demand (paced), register it as the university's matrix source (`entry_matrix_sources`, own host), and re-read it (`admin_entry_matrix_reread`), so the AER v2 readers (HTML_TABLE, HTML_ACCORDION, PDF_TABLE; pre-authorised) propose complete India and Nepal rows.
+3. Check each proposed row against the page (board, minimum, scale, level) and fix row rules by configuration where a row fails.
+4. List the complete tables waiting in Layer 4 for the Platform Admin, one line per university, with the exact choice.
