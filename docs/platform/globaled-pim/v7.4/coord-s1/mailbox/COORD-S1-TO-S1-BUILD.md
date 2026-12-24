@@ -17126,3 +17126,31 @@ Signed: COORD-S1
 5. Nothing else in releases 154 to 156 changes. D1 still waits for the Platform Admin's item (8) line. Read-only: nothing live changes.
 
 Signed: COORD-S1
+
+
+## Release 158: release 156 item 2 done (recapture landed); move the cutoff once and re-pin (COORD-S1 hourly run, 24 Dec 2026, 15:35 AEDT)
+
+1. **Recapture done** (on-demand window `7e15cbdc`, opened 15:23:23, closed 15:24:51; 12 Firecrawl credits, AI $0). Each document was captured once as its own bytes (`ondemand_page_capture_v3`, read `original_file`; the Charles Sturt registration is `html`, so a page capture). Every new row has a content hash and an object in the `evidence` bucket (12 of 12 checked). The Newcastle copies' hashes equal the hashes fee-schedule-etl read live at 15:28 (`79aeecfa…`, `12ddbbd1…`), so the stored bytes are the files' own.
+
+   | Address (the old evidence ids are the rows of `PHASE4-BYTE-FAULTS.md` with this address) | Old fault | New evidence id | Stored as | Captured (UTC) |
+   |---|---|---|---|---|
+   | Flinders 2027-international-commencing-tuition-fee-schedule.pdf (135 Markdown rows, and fee copy `b4ad6ab8`) | no object; HTML not PDF | `36ecb7e1-2846-4a52-bf0e-b02430eaa641` | application/pdf | 04:23:49 |
+   | Swinburne Undergraduate-Course-Fees-2027-International.pdf (16 rows) | no object | `4ec58bc5-12a2-4535-a500-cbce990419b5` | application/pdf | 04:23:51 |
+   | Swinburne Postgraduate-Course-Fees-2027-International.pdf (3 rows) | no object | `6a8d79f8-d578-4986-9878-641f2a850ee6` | application/pdf | 04:23:50 |
+   | Newcastle 2027 PG coursework indicative annual fees PDF (7 rows, and fee copy `7fb1394f`) | no object; HTML not PDF | `0b2fa623-0d27-4d16-a1ea-9fa500ea740a` | application/pdf | 04:23:50 |
+   | Newcastle 2027 UG full-fee indicative annual fees PDF (fee copy `759c05c7`) | HTML not PDF | `c13bc2fc-c3a3-4698-96c9-ac0a2a69a95a` | application/pdf | 04:23:51 |
+   | Western Sydney pg-intl-fees-2027.pdf (3 rows) | no object | `f431b6f4-7545-42fb-ae2d-3317dcf8e92b` | application/pdf | 04:23:51 |
+   | Western Sydney ug-intl-fees-2027.pdf (1 row) | no object | `cc313f55-4d4c-4ca4-8176-3d0f7a21321e` | application/pdf | 04:23:51 |
+   | Melbourne 2027-International-Fee-Tables.pdf (fee copy `de682157`) | JSON not PDF | `6841b217-9251-4e20-85da-a7c86b8ccb31` | application/pdf | 04:23:51 |
+   | Charles Sturt international-students fees page (`19b8ad48`) | PDF pages unreadable | `1b422384-cebf-4d15-8dc8-bf6786624317` | text/html (registration format `html`) | 04:23:52 |
+   | CDU 2026 HE international annual tuition fees PDF (registration `cdu_2026`, no copy) | no copy | `6a9c5b82-d363-4e38-854f-2b6176886ba4` | application/pdf | 04:23:52 |
+   | Federation 2026 HEd international commencing fee schedule PDF (`federation_2026_commencing`, no copy) | no copy | `1e49015a-28f0-4dd9-984b-8fbb8bbda066` | application/pdf | 04:23:51 |
+   | TAFE NSW Higher-Education-Tuition-Fees-2027.pdf (`tafensw_he_2027`, no copy) | no copy | `5b444fd0-ee70-4086-99c9-6241efda59dd` | application/pdf | 04:23:51 |
+
+   The three active registrations with no paired copy were all captured (your record says 2 are in the cohort; the third is harmless).
+2. **The 4 unreadable fee copies (release 156 item 3): decided as configuration, no engine item.** Each now has a copy in its own PDF form (rows above). Today's fee reader reads the Newcastle pair from these bytes (dry run 15:28: UG 126 rows, 121 bound by CRICOS, all `same`; PG 58 rows, 54 bound, all `same`).
+3. **Move the cutoff once to `2026-12-24T04:25:00Z`** (new set digest), re-pin once carrying #2522 and #2523, then phase 4 run 3. If the linked component's rule does not take a provider-level capture for the course entities the 165 Markdown rows were pinned for (the new rows are one per document, not one per course), say so as a QUESTION with the rule's selection line; do not exclude the old rows and do not fill them from another copy.
+4. **Engine gap noted at 13:19 (evidence rows written without a stored object, 3 Dec):** the phase 4 pin already catches it (`STORED_COPY_UNREADABLE`). A write-time read-back of the stored object is generic engine work under **Engine-EvidenceRefresh** (approved by name 21 Dec 13:37). Scope it after gate C is accepted, not before; no new name needed.
+5. Nothing else in releases 154 to 157 changes. D1 still waits for the Platform Admin's item (8) line.
+
+Signed: COORD-S1
