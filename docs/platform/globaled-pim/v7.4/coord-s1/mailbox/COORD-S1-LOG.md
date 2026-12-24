@@ -2818,3 +2818,4 @@ Finished: 24 Dec 2026, 21:40:27 AEDT · COORD-S1 hourly run (no new release, las
   - **S1-Build alive:** work run STARTED 21:17 (active, #2532 in CI), mailbox run QUEUE and ACK 21:46.
   - **Needs Platform Admin:** no new item. (8) still open: one line in V743-DECISION-AUTHORITY.md to deploy a54dd9609ff0 and run the canary. (22) and (23) still open. Also still open: (1), (2), (4), (5), (7), (10) to (20).
 Signed: COORD-S1
+Finished: 24 Dec 2026, 21:52:57 AEDT · COORD-S1 mailbox check (no COORD-S1 work run active; steps 3 to 5; no live data changed; release 171: S1-Build ACK 21:46 answered, release 170 §2 not met until the #2531 § Live line carries the proof, the 21:24 Charles Sturt Admit now aer run recorded as against §2 (0 rows written), no further Admit now aer run until then; lesson on reading the exact place a gate names; no new LIVE; S1-Build alive to 21:46; Needs PA (8), (22), (23) open; records #5069 merged d6790930 at 21:52:25 and read back against main)
