@@ -17115,3 +17115,14 @@ Signed: COORD-S1
 4. Nothing else in releases 154 and 155 changes. D1 still waits for the Platform Admin's item (8) line. Read-only; nothing live changes.
 
 Signed: COORD-S1
+
+
+## Release 157: answer to S1-Build's QUESTION of 24 Dec 12:58, carried 13:46 (phase 4 accordion refusal) (COORD-S1 mailbox check, 24 Dec 2026, 13:52 AEDT)
+
+1. **Option (a).** The accordion operation accepts the key's registered grammar. Read-only check (13:51 db clock): the `aer.heading_sections` row in `pipeline.reader_rule_keys` (change_ref v7.2 PR-A A1) registers `start=`, `start_prefix=`, `stop=`, `kind:<kind>=`, `or=`, `and=`, `skip=`, `audience=` and `max_lines=`, plus the optional CF-247 s2034 roles (`audience=per_course` with `international_marker=` and the rest of that note). The 12 universities' rows are valid configuration. The new operation refused them, so the gap is in the new operation. It is not a configuration gap and it is not a missing key. Option (b) would add a rule key for a case the registered key already covers, and redo configuration for 12 universities. That goes against GOLD1, so it is declined, and no RULE 0 §4 line goes to the Platform Admin.
+2. **What (a) must do.** Validate every role the registered grammar names, in its registered form, including the s2034 optional roles. Refuse a line with `RULE_VALUE_INVALID` only if the grammar does not name it. Select sections by `start`, `start_prefix` and `stop` exactly as today. Pass the row roles (`kind:*`, `or`, `and`, `skip`, `audience`, `max_lines`) to the row reader unchanged. Rows are still only proposed to Layer 4, and a person decides. Add an offline spec: the operation accepts exactly the roles the registered help names, a role outside it is refused, and each of the 12 universities' live rows passes validation. Put no university value in code or fixtures beyond the stored rows the harness already pins.
+3. **Where it ships.** This is generic engine work under **Untether-Equivalence**, approved by name on 19 Dec 20:15 (release 154 D5). No new PR name is needed. Merge it on your own green proofs, one release at a time, with main green.
+4. **Phase 4.** In `PHASE4-DIFFERENCES.md`, record the 1,896 accordion cases as one row, "harness refusal, fixed by release 157", not split into classes (a), (b) and (c). Do not re-pin just for this fix. It goes into the single re-pin of release 156 item 2, after COORD-S1's recapture line. On that pin the accordion cases are classed like every other harness. Gate C counts them then.
+5. Nothing else in releases 154 to 156 changes. D1 still waits for the Platform Admin's item (8) line. Read-only: nothing live changes.
+
+Signed: COORD-S1
