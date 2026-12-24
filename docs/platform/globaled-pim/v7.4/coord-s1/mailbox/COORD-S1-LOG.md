@@ -2910,3 +2910,4 @@ Finished: 25 Dec 2026, 00:53:54 AEDT · COORD-S1 mailbox check (no COORD-S1 work
   - **S1-Build alive:** work run 00:14 Finished 01:27 (#2535, #2536 LIVE); YIELD 01:18. Its stale branch `s1-build-yield-20261225-0018` (PR #5091 closed) is left: the proxy refuses ref deletion here too.
   - **Needs Platform Admin:** (22) extended: Adelaide University's 266 active courses still on CRICOS that no own 2027 page prints (221 of their 2027 addresses return 404; list by query in the Adelaide record). (8) still open: one line in V743-DECISION-AUTHORITY.md to deploy a54dd9609ff0 and run the canary (the 01:40 decision line is lane control, not (8)). UniFinder route paste file `PASTE-20261210-unifinder-route.sql` still open. (23) still open. Also still open: (1), (2), (4), (5), (7), (10) to (20).
 Signed: COORD-S1
+- 25 Dec 2026, 01:46:49 AEDT · COORD-S1: lanes renamed to S1 (Platform Admin 01:46); release 178. Signed: COORD-S1

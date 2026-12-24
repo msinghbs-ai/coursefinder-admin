@@ -6,12 +6,12 @@ Platform Admin 25 Dec 01:33: "Plan the phases one by one; can multiple chats cre
 | Lane | Writes | Merges | Touches only |
 |---|---|---|---|
 | **S1-Build** (integrator) | migrations, dispatch, cutover, container code it owns | **all PRs** | everything, as integrator |
-| **S2-Build-Tests** (author) | offline acceptance specs and fixtures | never | `tests/uat/` specs for MAINT, T, GATE; `tests/fixtures/`; the test register regeneration |
-| **S2-Build-UI** (author) | Admin screens for v7.4.3 | never | `src/` screens, `src/guide/`, `docs/UI-MAP.md` regeneration |
+| **S1-Build-Tests** (author) | offline acceptance specs and fixtures | never | `tests/uat/` specs for MAINT, T, GATE; `tests/fixtures/`; the test register regeneration |
+| **S1-Build-UI** (author) | Admin screens for v7.4.3 | never | `src/` screens, `src/guide/`, `docs/UI-MAP.md` regeneration |
 | **COORD-S1** | configuration, captures, reviews, releases | records PRs (admin repo) only | database configuration through service routes; admin repo |
 | **SS-Programme-Control** | independent acceptance (gate C, exit tests) | never | admin repo acceptance records |
 
-## 2. Rules for author lanes (S2-Build-Tests, S2-Build-UI)
+## 2. Rules for author lanes (S1-Build-Tests, S1-Build-UI)
 1. Work only on branches named `lane/<lane>/<topic>`; open the PR as a draft with the approved name in the title (for example "Untether-Equivalence: GATE-03 offline case"). Never add the `automerge` or `live-dry-run` label; never merge; never push to main.
 2. **No migrations.** A change that needs a database object is written as a proposed SQL file under `tests/fixtures/proposed-sql/` and a QUESTION to S1-Build; S1-Build writes the migration (version numbers must be strictly above main, so only the integrator numbers them).
 3. Stay inside the lane's paths (§1). A PR that touches another path is closed by S1-Build and the change moved.
@@ -26,11 +26,11 @@ On each READY: rebase on main, run the required checks, review against the relea
 | Phase | Work | Lane | Done when |
 |---|---|---|---|
 | **4 Equivalence** (now) | phase 4 run 3 and its report into the repo and database (release 162 item 1); difference review | S1-Build; COORD-S1 reviews | every difference classed; zero run faults; **SS-Programme-Control accepts gate C** |
-| 4 (parallel) | release 148 item 2 remainder: GATE-03, MAINT-06, GATE-01, GATE-05, GATE-04, T04, T06 to T10, T12 to T14, T17 to T20 | **S2-Build-Tests** | all pass on main |
-| 4 (parallel) | UI-Untether-Cleanup prepared on a branch: v7.4.3 module navigation, no Layer 2/3, Enrich or Adapter wording, guides | **S2-Build-UI** | PR ready, merged only with or after the cutover |
+| 4 (parallel) | release 148 item 2 remainder: GATE-03, MAINT-06, GATE-01, GATE-05, GATE-04, T04, T06 to T10, T12 to T14, T17 to T20 | **S1-Build-Tests** | all pass on main |
+| 4 (parallel) | UI-Untether-Cleanup prepared on a branch: v7.4.3 module navigation, no Layer 2/3, Enrich or Adapter wording, guides | **S1-Build-UI** | PR ready, merged only with or after the cutover |
 | Reader | reader build a54dd9609ff0: deploy and canary (needs the Platform Admin's own line), then his confirm | S1-Build; Platform Admin | confirmed build |
 | **5 Cutover** | one release: inventory re-run matches; dispatch through CORE; non-core cron off; RETIRE and CONFIG-SOURCE marked retiring (retire_after 14 days); their settings removed; phase 7 guards switched to failing | **S1-Build** | live; first CORE cycle result-bearing |
-| 5 (with it) | UI-Untether-Cleanup merged | S1-Build merges S2-Build-UI's PR | screens show only v7.4.3 modules |
+| 5 (with it) | UI-Untether-Cleanup merged | S1-Build merges S1-Build-UI's PR | screens show only v7.4.3 modules |
 | **6 Retire** | after 14 days with no use: the drop paste file for retired objects | S1-Build prepares; Platform Admin runs (drops are never in an applied migration) | inventory clean |
 | **7 Guards** | allow-list and literal guards failing on CI and live | S1-Build (in cutover) | guards green |
 | **Exit** | two unattended result-bearing CORE cycles measured; blind onboarding on unseen fixture universities by a non-developer; acceptance record | S1-Build measures; SS-Programme-Control (or the Platform Admin) runs the blind test | §8 criteria 1 to 5 pass |
@@ -39,7 +39,9 @@ Earliest sign-off: about 14 days after the cutover (phase 6 window).
 
 ## 5. Control (Platform Admin, 25 Dec 01:40: "You control these chats with our mandate and gh mailbox")
 - COORD-S1 directs every lane through MANDATE-V743.md, this plan and the mailbox; nothing from chat memory.
-- **Lane inbox:** `coord-s1/mailbox/COORD-S1-TO-LANES.md`. S2-Build-Tests and S2-Build-UI read it at every check, before their own queue; a line addressed to a lane overrides its queue order. S1-Build keeps its own inbox `COORD-S1-TO-S1-BUILD.md`.
+- **Lane inbox:** `coord-s1/mailbox/COORD-S1-TO-LANES.md`. S1-Build-Tests and S1-Build-UI read it at every check, before their own queue; a line addressed to a lane overrides its queue order. S1-Build keeps its own inbox `COORD-S1-TO-S1-BUILD.md`.
 - **Lane outbox:** `coord-s1/mailbox/LANES-TO-S2-BUILD.md` (STARTED, READY, QUESTION, RESULT). COORD-S1 answers every QUESTION within the hour; S1-Build answers REVIEW on the PR.
 - **Liveness:** a lane with no line for 90 minutes is listed once in COORD-S1-LOG.md; its work moves to S1-Build if it stays silent for a day.
 - On-demand admission (UniAdmit) runs alongside, one university at a time: fees and start dates (track 1), India and Nepal entry (track 2).
+
+**Lane accounts (Platform Admin, 25 Dec 2026 01:46: "Everyone should be s1").** Every lane runs on the S1 account: COORD-S1, S1-Build, S1-Build-Tests and S1-Build-UI. No S2 or S3 chat takes part. (S1 weekly usage resets Monday 3 PM; if it runs low, S1-Build-Tests continues first, S1-Build-UI pauses, and its PR waits for the cutover.)
