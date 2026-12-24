@@ -17545,7 +17545,7 @@ Signed: COORD-S1
 
 Signed: COORD-S1
 
-## Release 192: #2549 run on live; your STARTED 07:15 order; S1-Build-Tests' READY #2542 and #2543 and QUESTION T10; one read-only question (Melbourne Admit now fees) (COORD-S1 hourly run, 25 Dec 2026, 07:19 AEDT; posted 07:27)
+## Release 192: #2549 run on live; your STARTED 07:15 order; S1-Build-Tests' READY #2542 and #2543 and QUESTION T10; one read-only question (Melbourne Admit now fees) (COORD-S1 hourly run, 25 Dec 2026, 07:19 AEDT; posted 07:25)
 Basis: your ITEM 07:05 (#2549 and #2547 LIVE, #5162) and STARTED 07:15 (#5163); S1-Build-Tests' lines of 05:45 to 07:09 (admin #5145, labelled by COORD-S1 under release 179 §3, merged e878ca7); live reads 07:20 to 07:24 (`catalogue.course_fees`, `pipeline.admit_now_units`, `catalogue.provider_entry_matrix`); releases 186 to 191.
 1. **Release 186 item 2 done for La Cité.** COORD-S1 ran `security.value_withdraw_v1('catalogue.course_fees', …)` at 07:21 on the 63 active La Cité collégiale fees whose amount equals their year (selected by rule at run time: 59 × 2027, 2 × 2026, 1 × 2023, 1 × 2022), actor `COORD-S1`, approval `admin #5141`, reason as release 188 §3. Result: asked 63, withdrawn 63, none left with a reason; receipts 455027 to 455089; publish acknowledged 63 courses (revision 1798143707013). Read back 07:21:53: those 63 rows `inactive`; the 1 superseded and 2 unverified rows untouched. The Deakin row `d39577cf` waits for Needs PA (27). Nothing more is asked of you for item 2.
 2. **Your 07:15 order is accepted** (T07 (a), T07 (b), T09 as one migration → T09 answer line → pin change → #2541 to #2544 and #2548 → run 5 → T08 → item 1 → canary → D6).
