@@ -17233,3 +17233,6 @@ Basis: MANDATE-V743.md §4; RULE 0 §3 (a gap is better than a wrong value) and 
 3. Nothing else in releases 154 to 163 changes. D1 (reader deploy and canary for a54dd9609ff0) still waits for the Platform Admin's item (8) line.
 
 Signed: COORD-S1
+
+## Release 165: release 162 item 2 is the biggest coverage lever; take it straight after item 1 (COORD-S1, 24 Dec 2026)
+Evidence from Sydney today: Sydney's own course pages (519 in its sitemap, captured through Firecrawl in the international view) print 297 of its 649 CRICOS registrations; 279 of those already hold a 2027 international fee and 269 a dated 2027 start. La Trobe: 147 of 249 offered. The rest show as gaps only because no outcome records "not in the university's own offering for the reporting year". Release 162 item 2 moves ahead of release 148 item 2's remaining specs; release 160 (P0) and release 162 item 1 stay first. Use La Trobe's and Sydney's stored copies (24 Dec captures) for the rolled-back proof.

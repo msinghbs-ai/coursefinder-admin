@@ -1100,3 +1100,8 @@ Signed: COORD-S1
 - 24 Dec 2026, 18:51 AEDT · COORD-S1 · RULE 0 §8 · offering outcomes
   - **Absence from an index is not a page statement.** A course missing from the university's own course index (even its international index) is recorded as "not offered" only through a Layer 4 item a person accepts. The machine outcome "not for international students" needs a positive statement on the university's own international page. An index can be incomplete, and a gap is better than a wrong value (release 164).
   - **Check an index against what is already admitted.** If a course with an admitted value for the reporting year is missing from the index set, the index reading is incomplete and opens nothing.
+
+## Sydney, 24 Dec 2026 (COORD-S1): pace on-demand Firecrawl, and most of a Go8 "gap" is registrations the university no longer advertises
+- Firing about 500 click-view captures at once made Firecrawl refuse 402 (no answer or HTTP 500). Batches of 50 to 80 every three minutes succeeded at about 85 to 100 per cent. Pace on-demand captures; retry only the failed addresses.
+- Sydney's own sitemap (`/courses/sitemap.xml`) lists 519 course pages; captured with the mapping's international click view, they print **297** of Sydney's 649 CRICOS registrations. Of those 297, 279 already had a 2027 international fee and 269 a dated 2027 start before today's Admit now. The "348 incomplete" on the screen is mostly registrations Sydney does not advertise. Coverage will only show the truth once release 162 item 2 (the offering outcome) is LIVE.
+- Rebinding by the printed CRICOS code moved 28 courses onto their own current page (title-only or old handbook bindings before).
