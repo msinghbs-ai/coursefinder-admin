@@ -12,3 +12,9 @@ Earlier loops: 22 Dec 2026 (third and fourth loops, COORD-S1-LOG.md, v64 and v67
 - Phase 4 run 4 (51626599121) still in progress at 04:29, so release 182 §1 hold stays: no capture, Admit now, rebind or rule write. No COORD-S1 write to Melbourne this hour; the 03:25 before figures stand as the baseline.
 - **Added to this university's loop (release 184 §2):** Melbourne gets its own `intakes.date_role_patterns` and `all.audience_patterns`, worded from its own course pages and international dates page, trap-tested on its stored copies, then its `intakes` switch goes live. Sydney's lists are not copied.
 - Order once the hold lifts: (1) capture the indicative entry scores page and add it to rule 499 (track 2); (2) paced Firecrawl capture of the 2027 international tabs with no stored copy; (3) Admit now `fees`, `intakes`, `aer`; (4) date role and audience lists, trap test, switch.
+
+## Loop 5 (cont.) · 25 Dec 2026, 05:19 (COORD-S1 hourly run): hold lifted, track 2 step 1
+- AU53 hold lifted by phase 4 run 4's Finished line (04:41:42).
+- **Track 2:** window `4f829212` (05:29:02 to 05:35:11, 1 Firecrawl credit, AI $0). The indicative entry scores address redirects on the same host to `https://study.unimelb.edu.au/how-to-apply/undergraduate-study/recognised-vce-equivalent-qualifications`; stored `809be34a` (HTML, object present, 05:29:21). `aer.sources` set to the India page and this page: **rule 513** replaces 499 (`reader_rule_set_v2`, 05:35:06). On-demand Admit now `aer` request `e8e0b8fd` (05:35:11): see the log for its outcome.
+- Before (live 05:36): India 0 active (18 inactive, 43 superseded), Nepal none.
+- Next: check the read against the page (board, minimum, scale, level); table mapping by configuration if held `NOT_PROVEN`; then track 1 (paced capture of the 2027 international tabs with no stored copy, Admit now `fees`, `intakes`), then Melbourne's own `date_role_patterns` and `audience_patterns`, trap test, `intakes` switch.
