@@ -32,6 +32,46 @@ Gate C on this run: partial (fee_schedule_block was not yet wired; 166 stored co
 
 **Why the rows are not classed here yet:** the run's row-level report (DIFFERENCE-REPORT.json) is in the run artifact, and the artifact host is not reachable from S1-Build's sessions (the run log is). The runner now prints the differences grouped by harness, class, refusal, the harness's own class and the note's kind, with counts and sample evidence ids, and no page text, values or addresses (Untether-Equivalence follow-up PR). Run 2 below, on the pin with fee_schedule_block, carries that table, and the classes (a), (b) and (c) are written against it.
 
-## Run 2: pin with fee_schedule_block (all harnesses wired)
+## Run 2: pin eed8ff0b…faa4 (every harness wired), 24 Dec 2026
 
-To follow: re-pin run 51484788748 on main 7484bf77 (set `484a736a…f0cb`, started 12:42), then the run on that pin.
+Untether equivalence run **51489306596** on Pilot main e3d7a4d4, mode run, pin_run_id 51484788748 (pin `eed8ff0b44fde2171d7a8d428bc02b3769b28b2670c481f06ad9273a2dafb4aa`, set `484a736a…f0cb`: 15,228 pins, 10,610 copies, central term 1 of 1, fee schedule 22 copies for 25 registrations), drafted configuration 1 to 14 and 21. Started 13:12, ended 13:52 AEDT (about 40 minutes). Read-only. Every gate passed. Run 1's rows are unchanged in run 2 (same pin content for those harnesses); fee_schedule_block is new.
+
+| Harness | Match | Config gap (a?) | Review (a or b) | Run fault |
+|---|---:|---:|---:|---:|
+| term_date_join | 397 | 0 | 0 | 0 |
+| term_row_deadline | 763 | 0 | 13 | 0 |
+| central_deadline_join | 1 | 0 | 0 | 0 |
+| accordion | 0 | 1,896 | 0 | 0 |
+| labelled_value | 0 configured cases | | | |
+| list | 6,345 | 0 | 1,211 | 0 |
+| table | 0 configured cases | | | |
+| band_ladder.english | 7,723 | 0 | 1 | 3 |
+| band_ladder.aer | 7,710 | 0 | 14 | 3 |
+| official_link_identity | 1,426 | 0 | 33 | 0 |
+| pdf_cell_grid | 9 | 0 | 0 | 0 |
+| fee_schedule_block | 14 | 0 | 5 | 6 |
+| stored_bytes | 0 | 0 | 0 | 166 |
+| **Total** | **24,388** | **1,896** | **1,277** | **178** |
+
+### Classes, group by group (from the run's grouped table; no page text, values or addresses)
+
+| Harness | Rows | What the run says | Class (S1-Build's reading; COORD-S1 decides) |
+|---|---:|---|---|
+| accordion | 1,896 (12 providers) | Every case `RULE_VALUE_INVALID` on `aer.heading_sections` | **Harness refusal, fixed by release 157** (one row, not split, per release 157 §4). Pilot PR open; classed on the re-pin after the recapture line |
+| list | 1,124 (10 providers) | A difference with no harness note (the reading differs from today's without a typed reason) | **Not classed yet**: the grouped table cannot tell (a) from (b) for rows without a note. Next step: the group table also carries each row's equal, backed and re-sliced flags and the differing field, so the reviewer can split them |
+| list | 84 (5 providers) | Harness note "award … is not this item's words" (an award the operation reads is not in the item it names) | (b) candidate: today's list reader attaches an award to the wrong item; the operation keeps it with its own item. No live write here; any live change goes to Layer 4 |
+| list | 3 (3 providers) | Harness class **a**: `nested_item_today_merged` (today merges a nested item into its parent) | (a), as the harness already classes it |
+| official_link_identity | 33 (8 providers) | A difference with no harness note | Not classed yet (as list 1,124) |
+| term_row_deadline | 13 (2 providers) | A difference with no harness note | Not classed yet (as list 1,124) |
+| band_ladder.aer | 14 (1 provider) | "unclassified difference at t#:#:#" (the cell positions that differ) | Not classed yet: one university's board tables; cell-by-cell differences without a typed reason |
+| band_ladder.english | 1 | Harness class **b**: `number_with_words_today_unread` (a score written with words that today's reader leaves unread) | (b), as the harness classes it |
+| band_ladder.english / .aer | 3 + 3 (1 provider) | `TOO_LARGE` (run fault) | Run fault: three stored pages of one university are larger than the operation's byte allowance. Gate C needs them resolved: the allowance is a setting the caller sends, or the pages are captured in a smaller form; COORD-S1 decides |
+| fee_schedule_block | 4 (4 providers) | Qualifying with a typed class (`CLASSIFIED`: today keeps a row the operation excludes with a typed reason, or the operation keeps a row today held as differing) | (b) candidate per row, as the fee harness types them (EXCLUDED:<reason> or SCOPE_BEFORE_CONFLICT) |
+| fee_schedule_block | 1 | `UNBACKED_VALUES` with the readings equal | (b)/(review): the answer has a value without its proof span; not qualifying until backed |
+| fee_schedule_block | 2 | `FEE_SCHEDULE_COPY_MISSING` (run fault) | Recapture (release 156 item 2) |
+| fee_schedule_block | 4 | `FEE_SCHEDULE_FORMAT_UNREADABLE` (run fault): 3 stored as HTML, 1 as JSON, all registered PDFs | Recapture of the files' own PDF bytes (`PHASE4-BYTE-FAULTS.md`, release 156 item 3) |
+| stored_bytes | 166 | 165 Markdown rows with no stored object; 1 PDF the extraction cannot read | Recapture (release 156 item 2; `PHASE4-BYTE-FAULTS.md`) |
+
+**Class (c) (design cannot express it): none proposed by S1-Build on this run.** Every refusal found so far is either the new operation being narrower than the registered configuration (accordion, fixed by release 157), a capture fault (stored bytes, fee copies), or a size allowance (TOO_LARGE).
+
+**Gate C on run 2:** not ready (178 run faults; 1,896 accordion refusals until release 157 is in a pin). After COORD-S1's recapture line: move the cutoff once, re-pin once (with release 157), run phase 4 again; then the not-yet-classed groups are split with the row flags.

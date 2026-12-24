@@ -194,3 +194,16 @@ From the phase 4 pin `eed8ff0b44fde2171d7a8d428bc02b3769b28b2670c481f06ad9273a2d
 | `85faf321-b2b6-4757-b2e4-84ae207c81d8` | Western Sydney University | https://www.westernsydney.edu.au/content/dam/digital/pdf/international/ug-intl-fees-2027.pdf | 2026-12-03 | 1 course |
 
 Read-only: nothing was written, captured or spent to produce this list. When the captures land, the re-pin reads the newest copy at or before the cutoff only if the capture predates the cutoff; a capture made now is after the cutoff `2026-12-23T15:45:00Z`, so the set definition keeps the old copy. COORD-S1 decides whether the phase 4 cutoff moves (a new set digest and a re-pin) once the captures are in.
+
+## The 4 fee schedule copies the fee parser does not read (release 156 item 3)
+
+Each registration has no `html` format, so today's fee reader (fee-schedule-etl) and the harness both take the registered document to be a PDF: a non-Markdown copy goes to the PDF row reader. Each stored copy below is **not a PDF**: the address is the university's PDF, but the bytes stored are an HTML page or a JSON document (the capture stored a converted or wrapped form instead of the file's own bytes). The parser stops at the first step: the bytes do not open as a PDF (no `%PDF` signature), so no row is read. Today's reader would stop the same way on these bytes.
+
+| Evidence id | University | Address (the registered document) | Stored as | Captured | Registration format |
+|---|---|---|---|---|---|
+| `b4ad6ab8-b251-4971-929c-591852eabc52` | Flinders University | https://www.flinders.edu.au/content/dam/documents/study/international/2027-international-commencing-tuition-fee-schedule.pdf | text/html (`.html.gz`) | 2026-12-08 | none (PDF) |
+| `759c05c7-cffa-40dd-bd18-97dee7f03c6f` | The University of Newcastle | https://www.newcastle.edu.au/__data/assets/pdf_file/0006/1159899/2027-International-Full-Fee-Paying-Undergraduate-Indicative-Annual-Fees.pdf | text/html (`.html.gz`) | 2026-12-08 | none (PDF) |
+| `7fb1394f-67ec-4c6d-af9b-a36582dcf1b4` | The University of Newcastle | https://www.newcastle.edu.au/__data/assets/pdf_file/0007/1159900/2027-International-Fee-Paying-Postgraduate-Coursework-Indicative-Annual-Fees.pdf | text/html (`.html.gz`) | 2026-12-08 | none (PDF) |
+| `de682157-e68c-4485-9a0d-1679c2aaf061` | The University of Melbourne | https://study.unimelb.edu.au/__data/assets/pdf_file/0034/462949/2027-International-Fee-Tables.pdf | application/json (`.json.gz`) | 2026-12-13 | none (PDF) |
+
+S1-Build's reading (COORD-S1 decides): a capture of each file's own PDF bytes (configuration and capture, not engine) makes each a readable case; no engine change is indicated. They stay run faults until then.
