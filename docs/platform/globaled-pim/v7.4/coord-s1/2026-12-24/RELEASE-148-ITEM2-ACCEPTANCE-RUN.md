@@ -31,3 +31,16 @@
 ## Fixes
 
 No automated case fails on main, so there is no code fix to make. The gaps are missing evidence, not faults: offline specs for MAINT-02, MAINT-06, GATE-01 to GATE-05 and the NOT-EVIDENCED T cases on the existing routes are the remaining part of item 2 (Engine-UntetherGuards), after items 3 and 4.
+
+## Offline cases added, part 1 (S1-Build work run 15:14, 24 Dec 2026)
+
+**Pilot #2524** (Untether-Equivalence): `supabase/tests/untether_acceptance_rule_drafts.sql`, a rolled-back database case on the existing reader rule draft route (`security.reader_rule_draft_save_v1`, `_review_v1`, `_activate_v1`, `_rollback_v1`), guarded by `tests/uat/cf-247-untether-acceptance-gate-cases-contract.spec.mjs`. One provider and three registered keys are picked at run time; no catalogue value. Live, rolled back: **12 of 12 PASS** (direct run 15:22, and Database integration test run 51508853936); read-back 0 drafts, 0 rule rows, 0 events kept.
+
+| Case | Verdict now | What the case proves | Still missing (owner) |
+|---|---|---|---|
+| MAINT-02 | PASS (component) | One narrow draft and nothing live written; no write before an independent bound qualification (unreviewed activate, self review, unbound proof refused); unknown key, provider scope without provider, provider plus country, malformed value all fail closed | A supported wording change drafted from stored evidence end to end (QA, after the cutover) |
+| GATE-01 | PASS (component), rule route | Active value wins over a newer qualified draft; a stale draft holds only its key; no registered key can switch off a protected check | Mapping-version pointer (`mapping_module_state`) precedence: next part |
+| GATE-04 | Partial (component) | Malformed and stale children leave a healthy sibling eligible; unchanged replay writes zero | Lock and stale callback on the gap controller; active-rule change retries only affected keys (s2004 covers MAINT-04): next part |
+| GATE-05 | PASS (component), rule route | Prior qualified value restored with receipts and retired rows kept; lost-response retries cannot write twice; a later hand change is never reversed | Mapping-version roll back (`security.mapping_module_rollback_v1`): next part |
+
+Still NOT-EVIDENCED offline: GATE-02 (identity), GATE-03 (source join), MAINT-06 (lost apply, lease contention, partial publication), T04, T06 to T10, T12 to T14, T17 to T20. Next part: GATE-02 on the D74 identity routes, then GATE-03, MAINT-06 and the T cases.
