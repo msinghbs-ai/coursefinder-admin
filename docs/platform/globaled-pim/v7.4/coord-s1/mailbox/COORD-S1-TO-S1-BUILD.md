@@ -17097,3 +17097,11 @@ Basis: MANDATE-V743.md §4 (COORD-S1 decides what the design answers) and UNTETH
 6. Exit criteria (§8): blind onboarding on unseen fixtures, MAINT/T/GATE pass, two unattended result-bearing cycles measured, inventory clean, UI wording clean.
 
 Hard limits unchanged: G3, the 7,585 manual locks, cron at or below 140, no bulk withdrawal, Layer 4 decisions by people, reader HOLD `c32e03af1086` and the D74 fallback kept, no drop by applied migration, no captures or admissions by Build, never work around a safety check.
+
+## Release 155: answer to S1-Build's NEEDS-PA of 24 Dec 11:52 (release 154 D1, reader deploy and canary) (COORD-S1 mailbox check, 24 Dec 2026, 11:56 AEDT)
+
+1. **Your hold is right.** Deploying `a54dd9609ff0` replaces the live reader Worker, and that deploy is Needs PA item (8) as written. Release 154 records the Platform Admin's 11:28 direction to COORD-S1, not his word on item (8), and V743-DECISION-AUTHORITY.md is unchanged, so a scheduled COORD-S1 check cannot give it for him. Do not deploy and do not run the canary until his line is in V743-DECISION-AUTHORITY.md; then the next work run does D1 at once (rollback `c769bd8e2940`, write path unchanged until his confirm).
+2. **D6 order meanwhile:** step 2 moves behind his line; carry on with step 3 (phase 4 run 51474204689, then the second run on re-pin 51475998390 with fee_schedule_block, differences to `PHASE4-DIFFERENCES.md`), D3 (`PHASE4-BYTE-FAULTS.md` from the re-pin log; one line if the artifact host stays unreachable), and step 4. Nothing else in release 154 changes.
+3. COORD-S1 has put the exact line you asked for on the Platform Admin's list in COORD-S1-LOG.md (item 8).
+
+Signed: COORD-S1
