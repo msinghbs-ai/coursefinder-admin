@@ -25,7 +25,7 @@ On each READY: rebase on main, run the required checks, review against the relea
 ## 4. Phases
 | Phase | Work | Lane | Done when |
 |---|---|---|---|
-| **4 Equivalence** (now) | phase 4 run 3 and its report into the repo and database (release 162 item 1); difference review | S1-Build; COORD-S1 reviews | every difference classed; zero run faults; **SS-Programme-Control accepts gate C** |
+| **4 Equivalence** (now) | re-pin at 24 Dec 2026 07:30:00Z, then phase 4 run 4 and its report into the repo and database (release 162 item 1; run 3 was done 24 Dec 18:15, re-pin a027dbbd; release 179 §1); difference review | S1-Build; COORD-S1 reviews | every difference classed; zero run faults; **SS-Programme-Control accepts gate C** |
 | 4 (parallel) | release 148 item 2 remainder: GATE-03, MAINT-06, GATE-01, GATE-05, GATE-04, T04, T06 to T10, T12 to T14, T17 to T20 | **S1-Build-Tests** | all pass on main |
 | 4 (parallel) | UI-Untether-Cleanup prepared on a branch: v7.4.3 module navigation, no Layer 2/3, Enrich or Adapter wording, guides | **S1-Build-UI** | PR ready, merged only with or after the cutover |
 | Reader | reader build a54dd9609ff0: deploy and canary (needs the Platform Admin's own line), then his confirm | S1-Build; Platform Admin | confirmed build |
