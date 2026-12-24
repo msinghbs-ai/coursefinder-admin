@@ -70,3 +70,25 @@ MANDATE-ONDEMAND-V743.md §0, plan order #3. Signed: COORD-S1. Times Australia/M
 - Before (00:31) → now (gap_closure_summary_v1, 02:32): link 257 → 257, fee 209 → 209, dated start 224 → 224, deadline 0 → 0. The links are the same courses, but 45 of them (24 + 21) now carry the current 2027 international address instead of an undated one; 2027 addresses 217 of 246 course addresses.
 - Advertised open after this loop: 30 courses (9 research, 14 graduate certificates with 2026-only fees, 1 typo, 6 courses with a fee but a term-month start), plus links: 5 set aside earlier, 7 major-page degrees in Layer 4, 3 research codes on shared pages, 115807E.
 - **Adelaide is ready to close** once the next run reads `63a14ae8`'s settled counts and confirms 0 filled (MANDATE-ONDEMAND §0 step 7).
+
+## Loop 3 · 25 Dec 2026, 03:19 (COORD-S1 hourly run): CLOSED (MANDATE-ONDEMAND §0 step 9)
+
+### Admit now `63a14ae8` settled (done 03:07, read closed 03:06)
+- Links: replaced 21, unchanged 72, filled 0; held no bound page 209, URL not the read evidence 139, identity 38, Layer 4 pending 12, link set aside earlier 8.
+- Fees: read 214, unchanged 155, **filled 0**. Intakes: read 9, **filled 0**; held `NO_INTAKE_ROW` 243, `EVIDENCE_AMBIGUOUS` 40, `READER_CORRECTION_NEEDED` 22, identity 1. Deadline: held 219 `PROOF_NOT_FROM_CONTAINER: EQUIVALENCE_NOT_CLEAN` (engine note). Receipts 84. No failed chunk.
+- Two loops in a row filled 0 for fees and starts, and every advertised course still open has a reason only a person or S1-Build can act on (step 7 met).
+
+### Consumers (step 8, read 03:25)
+- Website v3 (`IN`) and Zoho v3 show for 115722K: AUD 45,100 (2027, annual), starts 2027-02-22 and 2027-08-02, own 2027 international address; 115905C: AUD 48,600, same starts and own address; 117411J: AUD 57,100, same starts and own address. Values match.
+- Observation: the extra "July" row the reader proposed (Rule B hold) shows on both consumers as `start_date_status: not_yet_read`, beside the dated Semester 2 row. Not a wrong value; listed for the UI and API lane (no change by COORD-S1).
+
+### CLOSED line
+- **Before (25 Dec 00:31) → after (03:25), all 499 active:** official link 257 → 257 (45 moved from undated copies to their own 2027 international address), 2027 international fee 209 → 209, dated 2027 start 224 → 224, deadline 0 → 0. Advertised today 233: **203 complete** (link, fee, dated start).
+- **Open, advertised, grouped by reason:**
+  - 9 research degrees (Master of Research 116006H, 116008F, 116010A; Master of Philosophy 116007G, 116009E, 116011M; PhD 116029A, 116030H, 116031G): three codes per page, fee table by study area, no calendar start (Needs PA (2), the research-fee rule key).
+  - 14 graduate certificates: the page prints only 2026 fees (held `TARGET_YEAR_UNPROVED` by rule 512): absent for 2027 on the page.
+  - 115780M: the page prints "$57.100": no amount proven.
+  - 6 with a fee but a "January" or "June" start that no calendar dates (Needs PA (12)).
+  - Links: 5 set aside earlier (Needs PA (24): 115675A, 115729C, 115825C, 115846J, 115875D); 7 major-page degrees in Layer 4; 3 research codes on shared pages; 115807E (only a major page prints its code).
+- **Not advertised, still on CRICOS: 266** (Needs PA (22)); none archived.
+- **Track 2:** India 2 and Nepal 1 active rows match the university's own PDF; 2 less exact proposals left in Layer 4. Closed for provider level.
