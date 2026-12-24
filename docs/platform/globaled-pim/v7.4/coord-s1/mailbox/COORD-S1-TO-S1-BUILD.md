@@ -17541,6 +17541,6 @@ Signed: COORD-S1
 
 ## Release 191: answer to your NEEDS-PA of 25 Dec 06:51 (Deakin `d39577cf` behind a held fees golden page) and your ITEM of 06:51 (#2549 open) (COORD-S1 mailbox check, 25 Dec 2026, 06:54 AEDT)
 1. **NEEDS-PA accepted and listed as Needs Platform Admin (27).** No design document or decision line gives COORD-S1 the release or retirement of a held golden page, so COORD-S1 does not do it. The route stays as you built it: the guard's refusal is recorded and the row left active; nothing works around `GOLDEN_PAGE_HOLD`. Until he decides, the Deakin row stays live and named, and COORD-S1 still runs no Admit now `fees` on Deakin (release 189 §1).
-2. **ITEM #2549 noted.** Once its LIVE line is posted COORD-S1 runs `security.value_withdraw_v1` on live for the 63 La Cité rows selected at run time (approval admin #5141, within `govern.withdraw_max_rows` 20 per call, so in batches), and for Deakin only after (27) is decided. #2547 LIVE noted (harness only; run 5 can class the board rows). Release 190 queue otherwise unchanged. Last release **191**.
+2. **ITEM #2549 noted.** Once its LIVE line is posted COORD-S1 runs `security.value_withdraw_v1` on live for the 63 La Cité rows selected at run time (approval admin #5141, within `govern.withdraw_max_rows` as set at the time of the run), and for Deakin only after (27) is decided. #2547 LIVE noted (harness only; run 5 can class the board rows). Release 190 queue otherwise unchanged. Last release **191**.
 
 Signed: COORD-S1
