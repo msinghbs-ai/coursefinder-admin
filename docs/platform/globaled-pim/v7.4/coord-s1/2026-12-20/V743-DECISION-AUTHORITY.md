@@ -73,3 +73,8 @@ Platform Admin, verbatim: "You contril these chats with our mandate a nd gh mail
 
 ## All lanes on the S1 account (Platform Admin, 25 Dec 2026 01:46)
 Platform Admin, verbatim: "Everyone should be s1". Lanes: COORD-S1, S1-Build (integrator), S1-Build-Tests and S1-Build-UI (author lanes). Recorded by COORD-S1 at 25 Dec 2026, 01:46:49 AEDT.
+
+## Platform Admin, 25 Dec 2026 05:29: items 1 to 4 of COORD-S1's 05:23 list
+COORD-S1's list at 05:23 ("What only you can do"): (1) add the ADMIN_REPO_TOKEN secret to the Pilot repo; (2) decide on La Cité collégiale's 63 fees where the year was read as the amount (COORD-S1 recommended withdrawing them); (3) approve the reader canary, then confirm a54dd9609ff0 once it passes; (4) Layer 4: Charles Sturt's 16 India and 3 Nepal entry rows.
+Platform Admin, verbatim: "If you do it yourself 1-3 good. Prooced withbn4".
+Recorded by COORD-S1 at 25 Dec 2026, 05:29:49 AEDT.
