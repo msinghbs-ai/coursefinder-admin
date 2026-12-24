@@ -18,3 +18,24 @@ Earlier loops: 22 Dec 2026 (third and fourth loops, COORD-S1-LOG.md, v64 and v67
 - **Track 2:** window `4f829212` (05:29:02 to 05:35:11, 1 Firecrawl credit, AI $0). The indicative entry scores address redirects on the same host to `https://study.unimelb.edu.au/how-to-apply/undergraduate-study/recognised-vce-equivalent-qualifications`; stored `809be34a` (HTML, object present, 05:29:21). `aer.sources` set to the India page and this page: **rule 513** replaces 499 (`reader_rule_set_v2`, 05:35:06). On-demand Admit now `aer` request `e8e0b8fd` (05:35:11): see the log for its outcome.
 - Before (live 05:36): India 0 active (18 inactive, 43 superseded), Nepal none.
 - Next: check the read against the page (board, minimum, scale, level); table mapping by configuration if held `NOT_PROVEN`; then track 1 (paced capture of the 2027 international tabs with no stored copy, Admit now `fees`, `intakes`), then Melbourne's own `date_role_patterns` and `audience_patterns`, trap test, `intakes` switch.
+
+## Loop 5 (cont.) · 25 Dec 2026, 06:19 (COORD-S1 hourly run): track 2 sources found; track 1 Admit now
+- **Track 2 read of rule 513 (request `e8e0b8fd`, done 05:40):** held `NOT_PROVEN` 6. Container `entry_tables_v1` on `809be34a`: "html-table-v1 proved no table" (two tables seen: intake routes, and "Country/Region | High school qualification", 39 rows). Page text of `809be34a` (job `e254c37f`): India is listed twice, "CBSE All India Senior School Certificate (AISSC) and CISCE Indian School Certificate (ISC)" and "Indian State Board Examinations", with **no minimum**; the page says "Each qualification page provides a guide to entry scores". **Nepal is not on the list of accepted qualifications** (absent on the page).
+- **Captured (window `ef962580`, 06:29:50 to 06:30:31, closed; Firecrawl plan 42,647 → 42,646; AI $0):** the university's own India qualification pages: CBSE/ISC `5549342b` (06:30:10; the old `…/qualifications/…` address redirects on the same host to `…/recognised-vce-equivalent-qualifications/india-all-india-senior-school-certificate-cbse-and-indian-school-certificate-isc`) and State Board `ae761643` (06:30:17). Page text job `7fdc3b90`, both `ok`.
+- **What the pages print (checked against the page text):** "Indicative entry scores for international students", table "Course name | Entry score guide | Approved … prerequisite subjects", best four final-year subjects:
+
+  | Degree | CBSE/ISC | State Board (Tamil Nadu HSC, Maharashtra HSC, Karnataka PUC) |
+  |---|---|---|
+  | Bachelor of Agriculture | 70 | 75 |
+  | Bachelor of Arts | 74 | 75 |
+  | Bachelor of Biomedicine | 89 | 90 |
+  | Bachelor of Commerce | 90 | 93 |
+  | Bachelor of Design | 80 | 85 |
+  | Bachelor of Fine Arts | NA | NA |
+  | Bachelor of Music | NA | NA |
+  | Bachelor of Oral Health | 94 | 95 |
+  | Bachelor of Science | 85 | 85 |
+- **`aer.sources` rule 514** (replaces 513, `reader_rule_set_v2` at 06:31:03): the India page, the recognised VCE-equivalent page and the two qualification pages. (Its reason text says 06:33; the real time is 06:31:03.)
+- On-demand Admit now `aer` `f799fa77` (about 06:31): still running at 06:32. Expected to hold `NOT_PROVEN` again: the table is one minimum **per degree by exact title**, and no current `aer-table-map-v1` shape (`band_ladder`, `label_by_level`, `heading_panels`, `pdf_rows`) is known to bind a row to a course by title with the country fixed. Read-only question to S1-Build (release 189 §6); if no shape expresses it, it goes to the Platform Admin (RULE 0 §4). No row written or proposed by hand. India active rows: 0 before and after; Nepal: none (not on the page).
+- **Track 1:** Admit now `bd2307af` (links, fees, intakes, deadline; 06:22:45), first Admit now for Melbourne since 22 Dec and the first since #2546 went live. Links done: unchanged 249, held: no bound page 67, URL not the read evidence 63, Layer 4 pending 35, identity not CRICOS or exact title 19, replaced-or-held 7; filled 0. Fees, intakes and deadline still reading at 06:32; the next run reads the settled counts.
+- **Gap shape (live 06:2x, 440 active):** fee gap 119 and start gap 280 split by the bound address: study.unimelb.edu.au 25 and 110 (of 260), handbook.unimelb.edu.au 21 and 68 (of 72), no address 73 and 102 (of 108; mostly research, exchange and honours registrations; 52 of them have a linked study.unimelb copy). Next: the advertised split (codes printed on the stored study.unimelb course pages), rebind the 72 Handbook-bound courses to the course page that prints their own code, then a paced capture of the 2027 international tabs with no stored copy.
