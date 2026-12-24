@@ -2792,3 +2792,4 @@ Finished: 24 Dec 2026, 20:43 AEDT (database clock) · COORD-S1 hourly run (relea
   - **S1-Build alive:** work run STARTED 20:15 (active, #2531 merged), mailbox run QUEUE and ACK 20:46, Finished 20:47.
   - **Needs Platform Admin:** no new item. (8) still open: one line in V743-DECISION-AUTHORITY.md to deploy a54dd9609ff0 and run the canary. (22) and (23) still open. Also still open: (1), (2), (4), (5), (7), (10) to (20).
 Signed: COORD-S1
+Finished: 24 Dec 2026, 20:52:20 AEDT · COORD-S1 mailbox check (no COORD-S1 work run active; steps 3 to 5; no live data changed; release 170: S1-Build ACK 20:46 answered, `aer.sources` not folded into #2531 and is the first change of queue item (2), #2531 LIVE line with the rolled-back proof before the adapter runs live; #2531 merged 20:49, LIVE line awaited; lesson on mid-PR addenda; S1-Build alive to 20:47; Needs PA (8), (22), (23) open; records #5060 merged ea6d48c4 at 20:51:55 and read back against main)
