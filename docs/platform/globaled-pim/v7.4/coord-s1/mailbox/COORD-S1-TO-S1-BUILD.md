@@ -17272,3 +17272,5 @@ Platform Admin 20:10: "use unifinder ai integration to sort this out, there are 
 
 **COORD-S1 in parallel:** finds and captures each university's own India and Nepal page or PDF (Firecrawl, paced), registers it as an entry source, and qualifies UniFinder's AER drafts (no self-approval).
 **Order:** release 160 (P0) → this release → release 162 → the rest of release 154 D6.
+
+**Addendum to release 168 (24 Dec 20:40): the source register is configuration.** Add a generic `aer` rule key `sources` (a list of the university's own entry page addresses, like `english.sources`), read by the AER field of the on-demand run in place of `entry_matrix_sources` rows that only a discovery job can create; addresses must be on the university's own host and have a stored copy. COORD-S1's register of addresses already captured: `coord-s1/2026-12-24/AER-INDIA-NEPAL-SOURCES.md`.
