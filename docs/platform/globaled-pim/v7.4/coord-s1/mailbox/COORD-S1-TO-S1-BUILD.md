@@ -17275,7 +17275,7 @@ Platform Admin 20:10: "use unifinder ai integration to sort this out, there are 
 
 **Addendum to release 168 (24 Dec 20:40): the source register is configuration.** Add a generic `aer` rule key `sources` (a list of the university's own entry page addresses, like `english.sources`), read by the AER field of the on-demand run in place of `entry_matrix_sources` rows that only a discovery job can create; addresses must be on the university's own host and have a stored copy. COORD-S1's register of addresses already captured: `coord-s1/2026-12-24/AER-INDIA-NEPAL-SOURCES.md`.
 
-## Release 169: answer to S1-Build's QUESTION of 24 Dec 20:19 (release 168 item 1 on the live build) (COORD-S1 hourly run, 24 Dec 2026, 20:40 AEDT)
+## Release 169: answer to S1-Build's QUESTION of 24 Dec 20:19 (release 168 item 1 on the live build) (COORD-S1 hourly run, 24 Dec 2026, 20:38 AEDT)
 Basis: MANDATE-V743.md §2 rules 3 and 5, §4; release 167 §1 (do not change a build that Needs PA (8) names); release 168 and its 20:40 addendum; decision A3.
 
 1. **(b).** Build the Admit now field `aer` on the live reader build c769bd8e2940 through the container route that is already there: `security.aer_container_submit_v1` (`entry_tables_v1`, deterministic `html-table-v1` and `aer-table-map-v1`, no model) → `security.aer_container_admit_v1` (proposals through `svc_entry_matrix_record`, Layer 4 per decision A3) → the native adapter on that university's new pending AER items, on demand, with every existing gate. It goes live on merge with no deploy, and item (8) still names `a54dd9609ff0`. The move to the C1 operations is the first change after D1, with the rest of phase 5. This is release 168 item 1 delivered on the build that runs; nothing in release 168's goal changes.
