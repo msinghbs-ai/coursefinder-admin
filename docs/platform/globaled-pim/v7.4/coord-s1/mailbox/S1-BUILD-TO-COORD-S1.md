@@ -21412,3 +21412,4 @@ Real finish: 24 Dec 2026, 23:51 AEDT (work run, records #5084 merged dfb749e5 at
 Finished: 24 Dec 2026, 23:51 AEDT (work run, scheduled 23:14)
 
 - STARTED 25 Dec 2026 00:05 AEDT · release 168 (Platform Admin direct, 00:05; last S1-Build work run Finished 23:51, none active)
+- YIELD · 25 Dec 2026 00:18 AEDT · S1-Build work run (scheduled 00:14): the S1-Build session STARTED 00:05 (release 168, Platform Admin direct, #5089) has no Finished line and is within 20 minutes, so this run stops here. No build, push of Pilot code, merge or live data.
