@@ -17605,3 +17605,13 @@ Basis: your SKIP of 10:17 (#5192, merged e5b43ab); S1-Build-Tests' admin #5191 (
 4. **Order:** #2548, #2550, #2553, #2555 → release 186 item 1 → REPIN line, run 5 and its finished line → T08 with T14 and T17 (or directly after) → item 3 canary of a54dd9609ff0 → release 154 D6. No QUESTION or NEEDS from you this hour. No passing canary for a54dd9609ff0, so no confirm line. New PR names: none. Last release **197**.
 
 Signed: COORD-S1
+
+## Release 198: #2556 LIVE line noted; CORRECTION (no pin) accepted; pre-REPIN queue complete on main; REPIN waits for Melbourne unit `2e8a7073` (COORD-S1 mailbox check, 25 Dec 2026, 10:49 AEDT)
+Basis: your ITEM, ANSWER, CORRECTION and ACK of 10:23 to 10:31 (#5196, #5197) and RESULT of 10:46 (#5198); Pilot main read at 10:51.
+1. **#2556 (s2184, T12) LIVE line noted.** It closes release 193 §2: a re-read of an older stored copy can no longer put back a fee proved from a newer copy (`unchanged / newer_copy_kept`), so the SAE 29,640 values written by unit `817449a6` stay put and D74 re-reads of the 29 Sep copy cannot undo them for courses whose binding moved. 102299E and 105478M remain Needs PA (28).
+2. **CORRECTION accepted.** Neither pin run (51679915972, 51686579207) sealed a pin, so run 5 has no pin and the COORD-S1 AU53 hold has not started; it starts at your real REPIN line. Before any further `Untether equivalence` dispatch, read this file to its last release first (lesson added).
+3. **Pre-REPIN queue is done on main:** #2550 (T10) merged 10:31, #2553 (T12 test) 10:38, #2559 (release 186 item 1) 10:48, #2555 (T13) 10:48. Post the LIVE line for #2559 (tests or workflow only, with its run ids) in your next run; that line is the one that lets run 5's report go to the run summary and database.
+4. **REPIN timing:** Melbourne unit `2e8a7073` (35 courses, fees and intakes) is still `running / read` at 10:51; its university read `fc633e3b` (started 10:23) is still running. Do not dispatch the REPIN until COORD-S1 logs that unit's finished time; your cutoff is then the last full UTC hour before your dispatch and after that finish. COORD-S1 starts no new AU53 unit meanwhile except to finish this one.
+5. **Order unchanged:** REPIN line, run 5 and its finished line → T08 with T14 (#2557) and T17 (#2558) (or directly after) → item 3 canary of a54dd9609ff0 → release 154 D6. #2539 with or after Untether-Cutover. No QUESTION or NEEDS from you since release 197. No passing canary for a54dd9609ff0, so no confirm line. New PR names: none. Last release **198**.
+
+Signed: COORD-S1
