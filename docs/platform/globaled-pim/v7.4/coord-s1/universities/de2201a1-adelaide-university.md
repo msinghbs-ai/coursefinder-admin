@@ -32,3 +32,41 @@ MANDATE-ONDEMAND-V743.md §0, plan order #3. Signed: COORD-S1. Times Australia/M
 - Several major pages, bound elsewhere: 22 (next run).
 - `URL_NOT_THE_READ_EVIDENCE` 150 and `NO_BOUND_PAGE` 209: mostly the not-advertised 266 (their old bound addresses are on the retired `adelaideuni.edu.au` host or 404); the next run splits the advertised part.
 - Deadline: engine note (container proof), as at Flinders.
+
+## Loop 2 · 25 Dec 2026, 02:19 to 02:35 (COORD-S1 hourly run)
+
+### Admit now `39ae623d` settled (done 02:17)
+- Fees: read 229, unchanged 149, filled 0. Intakes: read 229, unchanged 159, filled 0; held `NO_INTAKE_ROW` 243, `held:rule_b_month_differs` 127, `EVIDENCE_AMBIGUOUS` 42, `READER_CORRECTION_NEEDED` 20, `held:month_only_year_not_proved` 17. Deadline held 457 (engine note). Links as at 01:40.
+- The 127 Rule B holds are extra July rows: pages print "July" for Semester 2 and the 2027 calendar dates Semester 2 at 2 August, so they are held (Rule B: the stated month must be the calendar start month). The courses already carry their dated February start. No value is lost.
+
+### Advertised today: what is still open (233 advertised, own 2027 international pages)
+- **All 209 admitted 2027 fees are advertised courses; 203 of 233 advertised courses have fee and dated start.**
+- Fee open 24, each with a reason configuration cannot change:
+  - 9 research degrees (Master of Research 116006H, 116008F, 116010A; Master of Philosophy 116007G, 116009E, 116011M; Doctor of Philosophy 116029A, 116030H, 116031G): one page prints three codes and a fee table by study area; no rule key reads a research fee table yet (as Needs PA (2), UNSW).
+  - 14 graduate certificates print "Published fees are for international students starting in 2026" and "$… per 0.5 of a year": the 2027 fee is not published (115789B, 115790J, 115793F, 115795D, 115796C, 115799M, 115804H, 115809C, 115811J, 115824D, 115827A, 115830F, 115831E, 117264D; 115796C also prints "$22.550").
+  - 115780M prints "$57.100" (the university's own typo): no amount is proven.
+- Dated start open 18: the 9 research degrees (no calendar for research starts); 115789B, 115799M, 115811J, 115932M print "June", and 115794E, 115899G, 115953F, 115954E, 115955D print "January": term months with no calendar date (Needs PA (12), Adelaide terms), so no dated start is written.
+
+### Configuration this run
+- **Rule `fees.year_disclaimer_patterns` (provider, id 512):** `fees are for international students starting in (?!{year})[0-9]{4}`. Checked on stored page text before setting: 0 of the 209 admitted fee pages match; 53 of 107 graduate-certificate copies match; the same sentence with the target year does not. Effect: a page that says its fee is for another year can never prove a 2027 fee (held `TARGET_YEAR_UNPROVED`). Previous value: none (global `[]`).
+
+### Rebinds (`security.course_page_rebind_v2`, `cricos_code`): 24
+- 24 advertised degrees were bound to an undated copy. Each now points at its own 2027 international page (the degree's own address, not a major), which prints only its code: 115658B, 115679H, 115682B, 115689F, 115690B, 115695H, 115719E, 115722K, 115723J, 115728D, 115729C, 115730K, 115760D, 115812H, 115846J, 115849F, 115858E, 115875D, 115877B, 115889J, 115903E, 115905C, 115906B, 117411J. All 24 "relinked".
+- Not rebound: 115807E (the only 2027 page printing its code is the Systems Engineering major, not its own title).
+
+### Admit now `63a14ae8` (started 02:29:35)
+- Links (done 02:30): **replaced 21** (21 receipts), unchanged 72; held: no bound page 209, URL not the read evidence 139, identity 38, Layer 4 pending 12, link set aside earlier 8.
+- Website v3 and Zoho v3 show the new 2027 address for 115722K, 115905C and 117411J.
+- **Held, link set aside earlier (5 advertised):** 115675A, 115729C, 115825C, 115846J, 115875D. Their 2027 international address was written on 3 Dec and later set `inactive` in `catalogue.course_links`, so the writer will not put it back (`course_link_hold_basis_v1`, route superseded). A person reinstates it or confirms the old address; added to Needs PA.
+- Fees, intakes and deadline still reading at the run's finish (the read takes about 40 minutes); the next run reads the settled counts. Nothing new is expected for fees or starts (all advertised gaps above have reasons).
+
+### Track 2 · India and Nepal entry (checked this run)
+- Source `aer.sources`: `AU_Undergraduate_Admission_By_Country.pdf` (own host), table mapping `95efba51` (trial, `pdf_rows`, column "Country").
+- **Active rows already match the document:** India 2 (All India Senior School Certificate / Indian School Certificate 70%, and Higher Secondary Certificate from a State Board 80%, both best four subjects); Nepal 1 (National Examinations Board, "See Note B", no number).
+- 2 proposed India rows (`be1b1a92`, `13fcab01`) are the same minimums with the qualification collapsed to "Class 12 (10+2)", so they are less exact than the active rows: **not promoted.** They stay in Layer 4 (AER decisions are the Platform Admin's).
+- Track 2 needs nothing more at provider level. Course-level board tables (188 pairs, 24 courses, S3-FieldConfig-AE 22 Dec) are a later item.
+
+### Status after loop 2
+- Before (00:31) → now (gap_closure_summary_v1, 02:32): link 257 → 257, fee 209 → 209, dated start 224 → 224, deadline 0 → 0. The links are the same courses, but 45 of them (24 + 21) now carry the current 2027 international address instead of an undated one; 2027 addresses 217 of 246 course addresses.
+- Advertised open after this loop: 30 courses (9 research, 14 graduate certificates with 2026-only fees, 1 typo, 6 courses with a fee but a term-month start), plus links: 5 set aside earlier, 7 major-page degrees in Layer 4, 3 research codes on shared pages, 115807E.
+- **Adelaide is ready to close** once the next run reads `63a14ae8`'s settled counts and confirms 0 filled (MANDATE-ONDEMAND §0 step 7).
