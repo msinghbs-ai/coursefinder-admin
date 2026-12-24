@@ -128,3 +128,54 @@ Against run 2: the 1,896 accordion refusals are gone (release 157): 575 now matc
 **Class (c): none proposed on this run.**
 
 **Gate C on run 3: not ready.** It needs: (1) zero run faults: the 166 stored-copy faults move once COORD-S1 runs the registered lists through #2526 (25 `total` rows will not move, see `RELEASE-148-ITEM4-PHASE4-READY.md` §25), the 6 fee faults, and the 6 TOO_LARGE pages; (2) the 1,159 rows whose spans do not re-slice (1,125 list, 34 accordion) explained or fixed: S1-Build proposes it as the next Untether-Equivalence item; (3) COORD-S1's decision on the (a) candidates (5 link rows, 13 term rows) and acceptance of the (b) candidates.
+
+## Run 4: pin 0f1ed449…4c3b (cutoff 07:30:00Z, after #2526 to #2536), 25 Dec 2026
+
+Untether equivalence run **51626599121** on Pilot main 0a71a8b0, mode run, pin_run_id 51621491199 (pin `0f1ed4499ce079724ff419869d8bd63ab1263ce62d833be1b59304bcd2ec4c3b`, set `627c8821…6303` at the cutoff `2026-12-24T07:30:00Z` (release 163): 15,228 pins, **10,421 copies**, central term 1 of 1, fee schedule 22 copies for 25 registrations), drafted configuration 1 to 14 and 21. Started 03:38, ended 04:33 AEDT (about 55 minutes). Read-only; its 27,297 case rows are in `pipeline.untether_phase4_run_cases` and the full report is `PHASE4-RUN-51626599121.md`. A first run 4 (51617829881, pin `9c858cce…60d2` over set `711acd6a…a1d5`) stopped NOT_RUN: COORD-S1's Admit now `63a14ae8` rewrote 21 Adelaide course links at 15:30Z after the pin read the set (release 182 §1).
+
+| Harness | Cases | Match | Config gap (a?) | Review (a or b) | Run fault |
+|---|---:|---:|---:|---:|---:|
+| term_date_join | 284 | 284 | 0 | 0 | 0 |
+| term_row_deadline | 776 | 763 | 0 | 13 | 0 |
+| central_deadline_join | 1 | 1 | 0 | 0 | 0 |
+| accordion | 1,840 | 517 | 0 | 1,323 | 0 |
+| labelled_value | 0 configured | | | | |
+| list | 7,500 | 7,413 | 0 | 87 | 0 |
+| table | 0 configured | | | | |
+| band_ladder.english | 7,671 | 7,667 | 0 | 1 | 3 |
+| band_ladder.aer | 7,671 | 7,654 | 0 | 14 | 3 |
+| official_link_identity | 1,487 | 1,452 | 0 | 35 | 0 |
+| pdf_cell_grid | 10 | 10 | 0 | 0 | 0 |
+| fee_schedule_block | 19 cases + 6 registration faults | 14 | 0 | 5 | 6 |
+| stored_bytes | 32 copies | 0 | 0 | 0 | 32 |
+| **Total** | **27,297** | **25,775** | **0** | **1,478** | **44** |
+
+Against run 3: match +810, review −1,121, run faults −134. The 1,120 list rows and the 34 accordion rows whose spans did not re-slice under the harness's old regex slice now re-slice under the operation's tag boundary (#2529, release 163 §3) and count as matches. The stored-copy faults fell from 166 to 32 (COORD-S1's registered fee list apply through #2526). Case counts moved with the set (10,610 to 10,421 copies at the later cutoff; term_date_join 400 to 284).
+
+### Classes, group by group (no page text, values or addresses)
+
+| Harness | Rows (providers) | Shape and note | Class (S1-Build's reading; COORD-S1 decides) |
+|---|---:|---|---|
+| accordion | 1,323 (11) | harness class a `aria_panel_today_unread`; equal no, backed yes, re-sliced yes | As run 3: **(b) candidate** (today's reader reads only `<details>`); a live value change from it goes to Layer 4 |
+| list | 84 (5) | award "…" is not this item's words (one to three per row) | (b) candidate, unchanged |
+| list | 3 (3) | `nested_item_today_merged` (one with an award note) | (a)/(b) as before |
+| official_link_identity | 17 (1) | reason; today IDENTITY_UNPROVED, C1 LINK_NOT_COURSE_PAGE | Both refuse; reason only. Explained |
+| official_link_identity | 9 (4) | reason, url; today LINK_DATA_COPY_NO_TEMPLATE, C1 LINK_NOT_COURSE_PAGE | Both refuse; reason only. Explained (was 5 on 3 providers) |
+| official_link_identity | 1 (1) | reason, url; today LINK_OLD_YEAR, C1 OWNERSHIP_FACTS_INCOMPLETE | Both refuse; reason only. Explained |
+| official_link_identity | 5 (1) | basis, reason, url; today admits LINK_QUERY_PAGE by exact title, C1 refuses OWNERSHIP_FACTS_INCOMPLETE | **(a) candidate**, unchanged |
+| official_link_identity | 2 (1 each) | basis, reason; today ROW_VERIFIED by exact title or IDENTITY_UNPROVED, C1 cricos_code | **(b) candidate**, unchanged (GOLD2 order prefers the code) |
+| official_link_identity | 1 (1) | basis; both LINK_NOT_PAGE_OF_RECORD | Explained |
+| term_row_deadline | 13 (1) | hold; today no_scope (9) or no_rows (4), C1 term_label_unsupported | **(a) candidate**, unchanged |
+| band_ladder.aer | 14 (1) | unclassified cell differences | Not classed, unchanged: one university's board tables |
+| band_ladder.english | 1 | harness class b `number_with_words_today_unread` | (b) |
+| band_ladder.english / .aer | 3 + 3 (1) | `TOO_LARGE` (run fault) | Unchanged: three stored pages above the operation's byte allowance; COORD-S1 decides (allowance as a caller setting, or smaller captures) |
+| fee_schedule_block | 4 (4) | `CLASSIFIED` | (b) candidates per row |
+| fee_schedule_block | 1 | `EQUAL` with `UNBACKED_VALUES` | Not a match until backed |
+| fee_schedule_block | 6 | 2 `FEE_SCHEDULE_COPY_MISSING`, 4 `FEE_SCHEDULE_FORMAT_UNREADABLE` (3 HTML, 1 JSON) | Kept as run faults (release 159 item 1) |
+| stored_bytes | 32 | 31 `STORED_COPY_UNREADABLE` (Markdown, no bucket object: Swinburne 19, Flinders 4, Newcastle 4, Western Sydney 4), 1 `PDF_PAGES_UNREADABLE` (Charles Sturt) | Kept as run faults; ids listed in `PHASE4-RUN-51626599121.md` for COORD-S1 to capture again (release 182 §5) |
+
+C1 `marker_lines`: carried as a known difference open against gate C (release 173 §2); the grouped table names no row by it.
+
+**Class (c): none proposed on this run.**
+
+**Gate C on run 4: not ready.** It needs (1) zero run faults: the 32 stored-copy faults (COORD-S1 capture), the 6 fee faults, the 6 TOO_LARGE pages; (2) the 961 pinned copies with no page text reading (the run reports them; the pin does not compare them); (3) COORD-S1's decision on the (a) candidates (5 link rows, 13 term rows) and acceptance of the (b) candidates (1,323 accordion, 84 list award, 2 link, 1 band, 4 fee); (4) the 14 unclassified board rows and the 1 unbacked fee row explained. The re-slice item of run 3 is closed.
