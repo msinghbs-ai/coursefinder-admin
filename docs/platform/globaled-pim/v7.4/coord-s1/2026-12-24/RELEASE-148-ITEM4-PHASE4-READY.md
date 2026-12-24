@@ -297,3 +297,9 @@ Live read (read-only, 11:30): linked `f17083e1…4cc0` and central `c175d92c…8
 Pilot #2519 merged f093432f at 11:45 after admin #4968 (Security gates 51475954175 and Deployed UAT 51476271850 green). Re-pin run 51475998390 on main (set `484a736a…f0cb`) passed the set gate and sealed the byte harnesses, then stopped at 12:03 in the fee step: the PDF reader inside the Deno harness printed a font warning ("Warning: TT: …") to standard output, and the runner read every line of that output as a ledger row. Nothing was written (read-only throughout); no pin was sealed.
 
 Fix (Untether-Equivalence, small follow-up PR): the harness marks each ledger row (`FEE-LEDGER` and a tab) and the runner reads only marked lines, so a library's own output can never be taken for a row. Guard spec 29/29 (one assertion added to the harness test: a warning line is ignored, and the harness prints only marked rows); end-to-end with the real Deno green. The re-pin is started again once it merges.
+
+## 21. Fix merged; re-pin again; phase 4 run 1 ended (S1-Build, 24 Dec 2026 12:50 AEDT)
+
+Pilot #2520 (ledger lines marked) merged 7484bf77 at 12:41 after admin #4975. Re-pin run **51484788748** on main 7484bf77 started 12:42 (set `484a736a…f0cb`, read-only).
+
+Phase 4 run 1 (51474204689, pin `19702b71…63af`, every harness but fee_schedule_block) ended at 12:35: 24,374 match, 1,896 config gap (all accordion), 1,272 review, 172 run faults (166 stored copies, 3 band ladder rows per field). Report and next steps in `PHASE4-DIFFERENCES.md`. A third small Untether-Equivalence PR makes the run print the differences grouped (no page text, values or addresses), because the row-level report is only in the artifact, which these sessions cannot reach.
