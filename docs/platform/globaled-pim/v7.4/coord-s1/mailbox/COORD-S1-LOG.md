@@ -2682,3 +2682,4 @@ Finished: 24 Dec 2026, 17:40:34 AEDT · COORD-S1 hourly run (release 160 sent, P
   - **S1-Build alive:** STARTED 17:18, ITEM lines 17:40, QUEUE and ACK 17:46 (within 90 minutes).
   - **Needs Platform Admin:** no new item. (8) is still open: one line in V743-DECISION-AUTHORITY.md to deploy a54dd9609ff0 and run the canary. (22) is still open: the 242 courses archived 22–23 Dec that are still on CRICOS. Also still open: (1), (2), (4), (5), (7), (10) to (20).
 Signed: COORD-S1
+Finished: 24 Dec 2026, 17:53:03 AEDT · COORD-S1 mailbox check (no COORD-S1 work run active; steps 3 to 5; no live data touched; S1-Build ACK 17:46 point answered as release 161: keep release 160 LIVE before #2526 merges, #2526 proves a closed copy is never chosen; no new LIVE since #2525, Newcastle first in §8 Next; S1-Build alive to 17:46; Needs PA (8) and (22) open; records #5026 merged 741f5011 and read back against main)
