@@ -304,7 +304,7 @@ Pilot #2520 (ledger lines marked) merged 7484bf77 at 12:41 after admin #4975. Re
 
 Phase 4 run 1 (51474204689, pin `19702b71…63af`, every harness but fee_schedule_block) ended at 12:35: 24,374 match, 1,896 config gap (all accordion), 1,272 review, 172 run faults (166 stored copies, 3 band ladder rows per field). Report and next steps in `PHASE4-DIFFERENCES.md`. A third small Untether-Equivalence PR makes the run print the differences grouped (no page text, values or addresses), because the row-level report is only in the artifact, which these sessions cannot reach.
 
-## 22. Phase 4 pin with every harness wired (S1-Build, 24 Dec 2026 13:20 AEDT)
+## 22. Phase 4 pin with every harness wired (S1-Build, 24 Dec 2026 13:14 AEDT)
 
 Pilot #2521 (grouped differences in the run output) merged e3d7a4d4 at 12:56 after admin #4979. Re-pin run **51484788748** on main 7484bf77 (read-only, load gate green; 12:42 to 13:11, about 29 minutes) sealed **phase 4 pin `eed8ff0b44fde2171d7a8d428bc02b3769b28b2670c481f06ad9273a2dafb4aa`** over set **`484a736a…f0cb`** (linked `f17083e1…4cc0`, 15,228 pins, 10,610 copies; central term `c175d92c…83c7`, 1 copy; fee schedule `afff03fe…0c41`, 25 registrations, 22 copies), drafted configuration 1 to 14 and 21 (the fee drafts 1 to 11 now apply). It replaces `19702b71…63af`. **Unwired: none.**
 
@@ -322,7 +322,7 @@ Pilot #2521 (grouped differences in the run output) merged e3d7a4d4 at 12:56 aft
 | pdf_cell_grid | 9 (7) | `e5dc64a1…3cdc` (unchanged) |
 | **fee_schedule_block** | **19 (16 providers)** | `f20de777…0db5` (new; Deno 2.1.4 digest pinned) |
 
-- **fee_schedule_block:** 25 registrations; 2 have no copy by the cutoff (`FEE_SCHEDULE_COPY_MISSING`); of the 23 with a copy, 19 are cases and **4 are `FEE_SCHEDULE_FORMAT_UNREADABLE`** (copies `b4ad6ab8`, `759c05c7`, `de682157`, `7fb1394f`: stored in a form today's fee parser does not read for that registration, such as a JSON copy of a registration not marked html). All 6 are run faults, never filled.
+- **fee_schedule_block:** 25 registrations; 2 have no copy by the cutoff (`FEE_SCHEDULE_COPY_MISSING`); of the 23 with a copy, 19 are cases and **4 are `FEE_SCHEDULE_FORMAT_UNREADABLE`** (copies `b4ad6ab8`, `759c05c7`, `de682157`, `7fb1394f`: stored in a form today's fee parser does not read for that registration, such as a JSON copy of a registration not marked html, or an HTML copy of such a registration; today's reader would hand those bytes to its PDF reader and fail as well). All 6 are run faults, never filled.
 - **Stored bytes:** 166 faults, now named: 165 Markdown copies `STORED_COPY_UNREADABLE` and 1 PDF `PDF_PAGES_UNREADABLE`. Cause found read-only: **the 165 Markdown evidence rows have no object in the evidence bucket** (all captured 3 Dec under one folder; Flinders 135, Swinburne 19, Newcastle 7, Western Sydney 4); the PDF (Charles Sturt) is stored and signed but the container's extraction cannot read it. The list is in `PHASE4-BYTE-FAULTS.md` for COORD-S1 to capture again (D3).
 
 Phase 4 run 2 on this pin: run **51489306596** on main e3d7a4d4 started 13:12 (read-only). Its log prints the grouped differences; `PHASE4-DIFFERENCES.md` is completed from it.
