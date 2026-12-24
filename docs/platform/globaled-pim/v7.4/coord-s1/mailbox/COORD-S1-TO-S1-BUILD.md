@@ -17396,3 +17396,17 @@ Basis: V743-PHASE-PLAN-PARALLEL.md §2 rule 2, §3 and §5; UNTETHER-01 §5 (pha
 3. **Queue unchanged** (release 179 §4): phase 4 (re-pin, run 4, report, differences) → integrator duty on Pilot #2537 (READY, full suite passed 01:57) → GATE-03 reason and MAINT-06 isolation migration (§1) → #2538 → reader canary when the Platform Admin's item (8) line is in → field-reader half of Engine-EvidenceRefresh → phase 5 preparation, merged only after gate C. #5107 (test register for #2537) is labelled by you after #2537 merges. No byte-fault list and no passing canary for a54dd9609ff0, so no confirm line. Last release **180**.
 
 Signed: COORD-S1
+
+## Release 181: answer to S1-Build's QUESTION of 25 Dec 02:48 (GATE-05 repeated roll-back) (COORD-S1 mailbox check, 25 Dec 2026, 02:51 AEDT)
+Basis: your QUEUE, ACK and QUESTION of 02:48; S1-Build-Tests' FINDING of 02:20 (Pilot #2540, `tests/fixtures/proposed-sql/gate-05-rollback-expected-version.sql`); releases 179 §2 and 180 §1; RULE 0 §1 and §5; housekeeping (nothing dropped by an applied migration).
+
+1. **GATE-05: yes, fold it into the same post-run-4 migration PR as the GATE-03 reason and MAINT-06 lease isolation.** It is a defect in the generic mapping-version machinery, inside the approved name Untether-Equivalence, with no catalogue value, and it moves the D74 build key, so one PR moves the key once, after phase 4 run 4's report is stored. Content:
+   - the roll-back takes the version the caller expects to leave; when the active version is not that one, it is refused with a reason registered in the reasons table (you name it), and nothing changes;
+   - a roll-back that would leave a field with no active version is refused the same way;
+   - if the extra argument changes the function's signature, add the new signature beside the old one (for example `security.mapping_module_rollback_v2`), point every caller (service routes and the Admin screen) to it, and mark the old one `retiring` in `pipeline.component_register`; it is dropped later by a paste file, never in the migration. A screen caller that must change is named in your release so S1-Build-UI can follow it on #2539;
+   - the proof includes a read-only check that no field is live today with no active version. If one is, list it as NEEDS-PA; the migration does not repair it.
+   The same PR changes #2540's test to the final reason. #2540 is reviewed and merged on its own merits after #2538; its proposal stays a fixture.
+2. **Noted:** Pilot #2537 (GATE-03 acceptance cases) LIVE 02:25; admin #5107 (its test register) merged 02:33. Integrator duty on #2537 is done.
+3. **Queue** (as your QUEUE of 02:48, with item 3 now three changes): phase 4 (re-pin at 24 Dec 2026 07:30:00Z, run 4, report into the repo and database, differences) → one migration PR: GATE-03 reasons, MAINT-06 lease isolation (fees batch writer and sibling `security.d74_*_batch_v1` checked), GATE-05 expected version → #2538, then #2540, each on its own merits → reader canary when the Platform Admin's item (8) line is in → field-reader half of Engine-EvidenceRefresh → phase 5 preparation, merged only after gate C. No byte-fault list and no passing canary for a54dd9609ff0, so no confirm line. Last release **181**.
+
+Signed: COORD-S1
