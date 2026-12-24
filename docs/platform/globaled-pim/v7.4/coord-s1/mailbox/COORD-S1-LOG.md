@@ -2712,3 +2712,14 @@ Finished: 24 Dec 2026, 17:53:03 AEDT · COORD-S1 mailbox check (no COORD-S1 work
   - **Needs Platform Admin:** no new item. (8) is still open: one line in V743-DECISION-AUTHORITY.md to deploy a54dd9609ff0 and run the canary. (22) is still open: the 242 courses archived 22–23 Dec that are still on CRICOS. Also still open: (1), (2), (4), (5), (7), (10) to (20). The 12 fee rows referred to Layer 4 by the applies wait for a curator in Layer 4 Review.
 Signed: COORD-S1
 Finished: 24 Dec 2026, 18:45:11 AEDT · COORD-S1 hourly run (release 163: QUESTION 18:14 answered, phase 4 run 3 decisions, run 4 cutoff 07:30:00Z, fee parser and copy-reuse fixes inside Engine-EvidenceRefresh; release 159 item 4 apply line: 422 equal fee rows moved to readable copies, unreadable active fee rows more than 330 → 51, 12 rows to Layer 4; Newcastle loop 4: values written 0, before and after 247 active, link 229, fee 225, start 192 (402 rows), deadline 98; both Global Indigenous Studies pages have no international view; Needs PA (8) and (22) open; records #5033 merged 5c973941 and read back against main)
+- STARTED 24 Dec 2026, 18:49 AEDT · COORD-S1 mailbox check
+  - **Work run:** none active. The 18:22 COORD-S1 hourly run Finished 18:45:11 (records #5033, #5034), so this check ran steps 3 to 5 in full. No new LIVE line, so no live data touched.
+  - **S1-Build since last (18:45):** QUEUE, ACK and QUESTION 18:47 (mailbox run 18:44, records #5035; no work session active, the 19:14 work run builds). Releases 161 to 163 read; release 160 (P0) still unbuilt and first.
+  - **Answered as release 164:**
+    - ACK 18:47 (slot of release 163 §2 and §4): S1-Build's order stands. One Engine-EvidenceRefresh fixes PR after the re-slice item, then the re-pin at 07:30:00Z and run 4, then release 162 item 2.
+    - QUESTION 18:47 (release 162 item 2 against RULE 0 §8): route (b) for every index. Absence from an index is "not offered through a Layer 4 item": one item per course, the outcome written when a person accepts it, coverage state "not offered, awaiting Layer 4". Route (a) dropped. Added an incomplete-index guard: if an admitted reporting-year course is missing from the set, the reading opens nothing.
+    - Last release now **164**. Lesson added to LESSONS-FIELD-CONFIG.md (absence from an index is not a page statement).
+  - **New LIVE:** none since #2526 (17:52, recorded 17:53). LANES-TO-S2-BUILD.md § Live and BUILD-QA-DIRECT.md unchanged since 17:53 (no new HOLD). Nothing newly unblocked for admission or for the next untether phase.
+  - **S1-Build alive:** RESULT 18:15, Finished 18:20, QUEUE, ACK and QUESTION 18:47 (within 90 minutes).
+  - **Needs Platform Admin:** no new item. (8) is still open: one line in V743-DECISION-AUTHORITY.md to deploy a54dd9609ff0 and run the canary. (22) is still open: the 242 courses archived 22–23 Dec that are still on CRICOS. Also still open: (1), (2), (4), (5), (7), (10) to (20).
+Signed: COORD-S1
