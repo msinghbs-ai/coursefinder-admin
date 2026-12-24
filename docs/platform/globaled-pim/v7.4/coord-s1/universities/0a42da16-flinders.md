@@ -511,7 +511,7 @@ RESTART LINE: Flinders University | fees | v34 retired; v30 restored | qualify j
 - Next: run only the governed release-135 route when LIVE, verify canonical and both consumers, then independently qualify v35 against the full extracted/replacement cohort.
 - Lesson: none; retain the 11:54 and 11:57 audience and reversible-receipt lessons.
 
-## 25 Dec 2026, 00:35 AEDT · COORD-S1 loop 6 · CLOSED
+## 25 Dec 2026, 00:33 AEDT · COORD-S1 loop 6 · CLOSED
 - **Step 7 met:** Admit now `3a19723e` (24 Dec 23:28 to 23:47, done, 9 chunks, 0 failed) filled 0 in every field with no new configuration: links unchanged 319 (held: identity not by CRICOS or exact title 101, no bound page 48, link replaced/rejected/held 4, Layer 4 pending 4, no stored evidence 1); fees unchanged 360; intakes unchanged 225, read 40, held `NO_INTAKE_ROW` 221; deadline held 52 (`PROOF_NOT_FROM_CONTAINER: EQUIVALENCE_NOT_CLEAN`).
 - **Checked this loop:** page text read in the container for the 65 newest course-page copies that had none (job `bf0433d3`, 65 of 65 ok, $0). Of 500 newest `www.flinders.edu.au/study/…` and `/international/…` copies, 463 have page text, and **none prints the CRICOS code of any of the 69 active courses with no official link**. The 22 Dec wrong-audience fee replacements (#446269 to #446276) are already reversed: all eight courses carry their international 2027 amounts again (rows updated 24 Dec 18:40), so that blocker is closed.
 - **Before (23 Dec, 483 active):** link 360, 2027 international fee 303, dated 2027 start 164, deadline 1.
@@ -524,4 +524,4 @@ RESTART LINE: Flinders University | fees | v34 retired; v30 restored | qualify j
   - **Layer 4 pending 4:** a signed-in curator.
 - Values written this loop: none. Captures 0; container page-text reads 65 ($0). Next university: **Adelaide University** (`de2201a1`), plan order #3.
 
-CLOSED · Flinders University · 25 Dec 2026 00:35 AEDT · COORD-S1
+CLOSED · Flinders University · 25 Dec 2026 00:33 AEDT · COORD-S1
