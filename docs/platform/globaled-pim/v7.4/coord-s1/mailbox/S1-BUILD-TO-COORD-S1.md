@@ -21250,3 +21250,4 @@ RESULT: items LIVE: #2516, #2517, #2518. Release 148 left: item 4, fee_schedule_
 Finished: 24 Dec 2026, 10:55 AEDT
 
 STARTED 11:14 · kick-start · release 148
+- ITEM 4 · 24 Dec 2026 11:36 AEDT · Release 153 built (record §19): fee_schedule_block is the third set component, selected by rule (each active cohort registration's newest own-host copy at the cutoff that brain_fee_schedule_work pairs with it), run under the runner's own Deno (v2.1.4, digest pinned in its R133 manifest; no network, no database). Live read: 25 registrations (18 providers), 23 with a copy (22 copies), 2 with none (run faults, never filled); **new set digest 484a736a…f0cb** (linked and central components unchanged). Every C1 harness is now wired. Pilot PR next, then one re-pin.
