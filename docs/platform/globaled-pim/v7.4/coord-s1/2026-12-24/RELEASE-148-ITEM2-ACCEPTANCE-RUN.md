@@ -44,3 +44,13 @@ No automated case fails on main, so there is no code fix to make. The gaps are m
 | GATE-05 | PASS (component), rule route | Prior qualified value restored with receipts and retired rows kept; lost-response retries cannot write twice; a later hand change is never reversed | Mapping-version roll back (`security.mapping_module_rollback_v1`): next part |
 
 Still NOT-EVIDENCED offline: GATE-02 (identity), GATE-03 (source join), MAINT-06 (lost apply, lease contention, partial publication), T04, T06 to T10, T12 to T14, T17 to T20. Next part: GATE-02 on the D74 identity routes, then GATE-03, MAINT-06 and the T cases.
+
+## Offline cases added, part 2 (S1-Build work run 16:14, 24 Dec 2026)
+
+**Pilot #2525** (Untether-Equivalence): `supabase/tests/untether_acceptance_identity.sql`, a rolled-back database case on the existing D74 identity routes (`security.stored_copy_identity_v1`, the stored-copy match; `security.d74_intake_title_identity_v1`, the intake title binding), guarded by `tests/uat/cf-247-untether-acceptance-identity-contract.spec.mjs`. Providers, fenced stored copies and courses are picked at run time; no catalogue value. Live, rolled back: **5 of 5 PASS** (Database integration test run 51517497779, test md5 82ef9eed); read-back: CRICOS registrations by status unchanged (nothing kept).
+
+| Case | Verdict now | What the case proves | Still missing (owner) |
+|---|---|---|---|
+| GATE-02 | PASS (component) | A unique title without a code identifies and binds one course where the active mapping allows title identity, and does not bind where it does not; a shared title, a conflicting registration and an unmatched printed code each identify nothing, with no own-code or title fallback; the intake title binding refuses any page that prints a code | The same on the C1 identity operation after the cutover, and deployed receipts (QA) |
+
+Still NOT-EVIDENCED or partial offline: GATE-03 (source join), MAINT-06 (lost apply, lease contention, partial publication), GATE-01 and GATE-05 on the mapping-version pointer, GATE-04 lock and stale callback, T04, T06 to T10, T12 to T14, T17 to T20. Next part: GATE-03.
