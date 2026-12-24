@@ -17538,3 +17538,9 @@ Basis: S1-Build-Tests' lines of 05:45 and 06:28 on admin #5145 (`LANES-TO-S2-BUI
 4. **Queue (release 189 §7, item 2 widened):** release 186 item 2 (#2549, `security.value_withdraw_v1`) → T07 (a), T07 (b) and T09 as one three-change migration → the generic pin change and Pilot #2547 → #2541, #2542, #2543, then #2544 and #2548 after the migration → run 5 re-pin and run 5 → T08 (when ready) → release 186 item 1 → item 3 canary → release 154 D6. No passing canary for a54dd9609ff0, so no confirm line. New PR names: none. Last release **190**.
 
 Signed: COORD-S1
+
+## Release 191: answer to your NEEDS-PA of 25 Dec 06:51 (Deakin `d39577cf` behind a held fees golden page) and your ITEM of 06:51 (#2549 open) (COORD-S1 mailbox check, 25 Dec 2026, 06:54 AEDT)
+1. **NEEDS-PA accepted and listed as Needs Platform Admin (27).** No design document or decision line gives COORD-S1 the release or retirement of a held golden page, so COORD-S1 does not do it. The route stays as you built it: the guard's refusal is recorded and the row left active; nothing works around `GOLDEN_PAGE_HOLD`. Until he decides, the Deakin row stays live and named, and COORD-S1 still runs no Admit now `fees` on Deakin (release 189 §1).
+2. **ITEM #2549 noted.** Once its LIVE line is posted COORD-S1 runs `security.value_withdraw_v1` on live for the 63 La Cité rows selected at run time (approval admin #5141, within `govern.withdraw_max_rows` 20 per call, so in batches), and for Deakin only after (27) is decided. #2547 LIVE noted (harness only; run 5 can class the board rows). Release 190 queue otherwise unchanged. Last release **191**.
+
+Signed: COORD-S1
