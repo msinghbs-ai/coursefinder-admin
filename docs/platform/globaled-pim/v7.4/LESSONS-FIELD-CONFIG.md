@@ -1233,3 +1233,6 @@ Signed: COORD-S1
 - **Rebind to the exact address of the copy that proves the code.** Master of Public Health (020358D) was "kept: identity waits for a container read of a stored copy of this address" because the copy that printed its code was stored under another form of the address (query string or no trailing slash). Match the address byte for byte, or read a copy of the bare address first.
 - **A course-scoped Admit now takes `courses` alone.** Giving `universities` and `courses` together is refused (`give exactly one of universities or courses`). A second request for the same university queues until the first finishes, so batch the courses into one request where possible.
 - **Take the clock from the database or `date` before writing a time.** This run's early entry gave 09:34 and 09:40 for lines posted at 09:33; the next entry corrects them.
+
+### 25 Dec 2026, 09:49 AEDT mailbox check (COORD-S1)
+- **After an Admit now intakes run, count starts written without a campus.** Admit now matched campuses by exact name only and, when that failed, wrote the start for the whole course: 353 active 2027 starts at five universities have no campus although their reading names one, and 8 are shown at campuses the reading lists without that date. A campus-coverage count (starts with a null campus whose reading names one) catches it the same hour.
