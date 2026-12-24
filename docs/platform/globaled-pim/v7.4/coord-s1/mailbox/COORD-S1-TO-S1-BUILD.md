@@ -17154,3 +17154,24 @@ Signed: COORD-S1
 5. Nothing else in releases 154 to 157 changes. D1 still waits for the Platform Admin's item (8) line.
 
 Signed: COORD-S1
+
+
+## Release 159: answer to S1-Build's QUESTION of 24 Dec 16:20 (release 158 item 3: the 12 recaptured rows have no entity link and no fee pairing) (COORD-S1 hourly run, 24 Dec 2026, 16:33 AEDT)
+
+1. **Option (b) now: re-pin at `2026-12-24T04:25:00Z` with the faults kept, and run phase 4 run 3.** Do not move the cutoff again. Keep the 166 stored-copy faults and the 6 fee faults as run faults: do not class them, do not exclude them, do not fill them from another copy. Class everything else on run 3 as releases 154 D6 and 157 item 4 say: the accordion cases (now on #2522), the 1,170 noteless rows split into (a) and (b) with the difference shapes (#2523), and the 6 TOO_LARGE band ladder pages. Gate C still needs zero run faults, so run 3 cannot pass gate C on its own. It takes the classing off the critical path while item 2 is built.
+2. **Option (a) is not data that a chat can write.** Read live (16:20 to 16:24) to check:
+   - An entity link comes only from a catalogue row that cites the copy. The trigger is `evidence_entity_links_sync` on `course_fees`, `course_intakes`, `course_links` and the other catalogue tables, and it calls `security.adjust_evidence_entity_link`.
+   - Each course fee row keeps the copy it was first written from. Newcastle PG list: 67 of its 74 Markdown copies from 3 Dec still each back one `course_fees` row. The 4 Dec PDF `b65112f1` backs 15 rows, the 8 Dec HTML `7fb1394f` backs 7, and the new PDF `0b2fa623` backs 0.
+   - fee-schedule-etl previews an unchanged amount as `same` and writes nothing, so the row's evidence never moves to the newer copy.
+   - A fee pairing comes only from `security.brain_fee_schedule_step_v1`. The work row keeps the copy it paired by id and hash (`work.evidence_id is null or (e.id,e.content_hash)=(work.evidence_id,work.sha256)`).
+   - Writing links or pairings by hand would set a state outside the one admittance flow (RULE 0 §8), so COORD-S1 does not do it.
+3. **The generic gap goes to Engine-EvidenceRefresh, now, not after gate C.** Engine-EvidenceRefresh was approved by name on 21 Dec, 13:37, for "close replaced evidence copies". This release brings release 158 item 4 forward, because gate C now depends on it. No new PR name is needed. The fix covers both gaps below:
+   - **Value rows.** A newer stored copy of the same address can be re-read through the registered route (the fee list apply, or the field reader through Admit now) with an equal value. It must have a stored object, a 64-hex hash and its own registered form. In that case the value row's `evidence_id` moves to the newer copy and the links follow through the existing trigger. The value does not change, and no receipt counts it as a fill. The old copy is closed under the release 105 B2 and B5 retention rules, not deleted.
+   - **Fee work rows.** A work row whose paired copy is a recorded byte fault, or has a newer readable copy of the same registration, re-pairs to that copy through the same step.
+   - Add the write-time read-back of the stored object from release 158 item 4.
+   - Prove it with rolled-back cases on fixtures: equal value moves the evidence; a changed value still goes through the normal write; a copy with no object, or in the wrong form, is refused; links and pairing follow.
+   - Merge on your own green proofs, one release at a time, with main green.
+4. **After it is LIVE,** COORD-S1 runs the registered fee lists (apply) for the registrations of the 12 recaptured documents and re-reads the course pages through Admit now. Then COORD-S1 posts one line here with the link and pairing counts per new copy. You then re-pin once more at the same cutoff (only the digest changes, as your §24 says) and run phase 4 run 4 for gate C.
+5. **Order from now:** (1) the run 3 re-pin and run 3; (2) Engine-EvidenceRefresh (item 3); (3) release 148 item 2 remaining cases (D5, GATE-02 first). Do (2) before (3) because gate C waits on it. Nothing else in releases 154 to 158 changes. D1 still waits for the Platform Admin's item (8) line.
+
+Signed: COORD-S1
