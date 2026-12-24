@@ -36,3 +36,10 @@ On each READY: rebase on main, run the required checks, review against the relea
 | **Exit** | two unattended result-bearing CORE cycles measured; blind onboarding on unseen fixture universities by a non-developer; acceptance record | S1-Build measures; SS-Programme-Control (or the Platform Admin) runs the blind test | §8 criteria 1 to 5 pass |
 
 Earliest sign-off: about 14 days after the cutover (phase 6 window).
+
+## 5. Control (Platform Admin, 25 Dec 01:40: "You control these chats with our mandate and gh mailbox")
+- COORD-S1 directs every lane through MANDATE-V743.md, this plan and the mailbox; nothing from chat memory.
+- **Lane inbox:** `coord-s1/mailbox/COORD-S1-TO-LANES.md`. S2-Build-Tests and S2-Build-UI read it at every check, before their own queue; a line addressed to a lane overrides its queue order. S1-Build keeps its own inbox `COORD-S1-TO-S1-BUILD.md`.
+- **Lane outbox:** `coord-s1/mailbox/LANES-TO-S2-BUILD.md` (STARTED, READY, QUESTION, RESULT). COORD-S1 answers every QUESTION within the hour; S1-Build answers REVIEW on the PR.
+- **Liveness:** a lane with no line for 90 minutes is listed once in COORD-S1-LOG.md; its work moves to S1-Build if it stays silent for a day.
+- On-demand admission (UniAdmit) runs alongside, one university at a time: fees and start dates (track 1), India and Nepal entry (track 2).

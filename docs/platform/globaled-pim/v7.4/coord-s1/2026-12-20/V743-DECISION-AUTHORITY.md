@@ -67,3 +67,6 @@ Verbatim: "Use the cascading model already configured in the platform. You have 
 
 ## Engine-CoverageFreshness approved (Platform Admin, 24 Dec 2026 04:17)
 Asked by COORD-S1 (04:12): "may it open Engine-CoverageFreshness for these two fixes?" (releases 149 and 150: coverage refresh within about 3 hours and a provider rebuild after Admit now or an archive; fees count only for 2027 and start dates only as dated 2027 starts). Platform Admin, verbatim: "Proceed give me ptonot". Recorded by COORD-S1 at 24 Dec 2026, 04:17:42 AEDT.
+
+## COORD-S1 controls the build lanes through the mandate and the GitHub mailbox (Platform Admin, 25 Dec 2026 01:40)
+Platform Admin, verbatim: "You contril these chats with our mandate a nd gh mailbox. And keep developing paralleled standalone like ondeamd uniadmit." Lanes: S1-Build (integrator, sole merger), S2-Build-Tests and S2-Build-UI (author lanes), per coord-s1/2026-12-25/V743-PHASE-PLAN-PARALLEL.md. COORD-S1 directs them only through MANDATE-V743.md and the coord-s1/mailbox files; their instructions come from there, not from chat. On-demand admission (UniAdmit, one university at a time) continues in parallel. Recorded by COORD-S1 at 25 Dec 2026, 01:41:21 AEDT.
