@@ -1367,3 +1367,9 @@ Signed: COORD-S1
 - **Re-read the inbox on main just before repeating a question (COORD-S1, 26 Dec 2026).** S1-Build repeated its case 15 question at 00:50, saying release 214 had not taken it; release 215 had answered it at 00:30. A repeat that crosses a merged answer costs a release cycle. Pull main and check the newest release number before posting a repeat.
 - **Griffith recommends application dates; it does not set a general closing date (S1-UniAdmit, 26 Dec 2026).** Its international application page says applications are accepted all year and gives recommended months only. Do not turn those into deadlines. The few real closing dates are on the course pages, under "Key dates".
 - **"Location : DOM" can appear on an international page (S1-UniAdmit, Griffith, 26 Dec 2026).** Choose domestic controls by the first state line ("Userdata / Location : DOM"), or a control set is really international copies and proves nothing.
+
+### Repeated Firecrawl captures of pages already stored (COORD-S1, 26 Dec 2026)
+- Platform Admin 26 Dec 01:14: "We have reading firecrawl repeatedly for same stored value."
+- Measured over 14 days (12 to 25 Dec): 128,168 captures of 27,060 addresses. The scheduled course-page cycle (`course_page_cycle_tick_v1`, requested as `course_cycle`) made 75,680 repeat captures, 45,321 of them within 24 hours of the last one: about 31,000 credits. It has not run since 20 Dec (no cron job; `mdg-daily-cycle` is off). Claude sessions since 21 Dec: 1,047 captures of pages with a good copy under 7 days old (783 credits, about 20% of session captures).
+- Rule: stored first (MANDATE-ONDEMAND §0 step 2a). Capture only addresses with no good copy younger than `ondemand.page_identity_max_age_days`; otherwise read the stored copy.
+- The capture call has no reuse check of its own; an engine guard (reuse a young stored copy unless a fault reason is given) is proposed to the Platform Admin as Engine-CaptureReuse.
