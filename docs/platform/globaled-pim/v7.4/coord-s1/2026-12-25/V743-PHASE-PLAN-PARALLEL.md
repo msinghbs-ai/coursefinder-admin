@@ -45,3 +45,18 @@ Earliest sign-off: about 14 days after the cutover (phase 6 window).
 - On-demand admission (UniAdmit) runs alongside, one university at a time: fees and start dates (track 1), India and Nepal entry (track 2).
 
 **Lane accounts (Platform Admin, 25 Dec 2026 01:46: "Everyone should be s1").** Every lane runs on the S1 account: COORD-S1, S1-Build, S1-Build-Tests and S1-Build-UI. No S2 or S3 chat takes part. (S1 weekly usage resets Monday 3 PM; if it runs low, S1-Build-Tests continues first, S1-Build-UI pauses, and its PR waits for the cutover.)
+
+## 6. Timeline to sign-off (COORD-S1, 25 Dec 2026 14:55; Platform Admin 14:50 "When is it going to finish? Give me pending phases and plans")
+| # | Phase | Left | Who | Target |
+|---|---|---|---|---|
+| 1 | Close phase 4 | read-only line on the 16 review rows; post-run-5 change set and the six drafts (T14, T17, T18, T19, T20, T08 setting); COORD-S1's 19 configuration cases | S1-Build, S1-Build-Tests, COORD-S1 | 25 Dec |
+| 2 | Gate C acceptance | independent review of run 5 (27,370 cases, 0 run faults, every difference classed) | **S1-Acceptance** | 26 Dec |
+| 3 | Reader build | canary a54dd9609ff0 (approved, admin #5141), then the confirm | S1-Build; COORD-S1 or the Platform Admin | 25–26 Dec |
+| 4 | Phase 5 cutover | inventory re-run; one release (dispatch through CORE, non-core cron off, retiring marks, settings removed, guards failing); UI-Untether-Cleanup with it | S1-Build | 27 Dec |
+| 5 | Two unattended cycles | result-bearing CORE cycles, database and container time measured | S1-Build | 27–28 Dec |
+| 6 | Blind onboarding | a non-developer onboards unseen fixture universities with permitted controls (one source change, one profile change, a rollback, an unsupported layout held) | **S1-Acceptance** or the Platform Admin | 29–30 Dec |
+| 7 | Retention window | 14 days, no use of retired objects | all | 27 Dec – 10 Jan |
+| 8 | Phase 6 retire | drop paste file prepared by S1-Build, run by the Platform Admin | S1-Build; Platform Admin | ~10 Jan |
+| 9 | Exit sign-off | inventory clean; §8 criteria 1 to 5 | **S1-Acceptance** | ~10–11 Jan |
+
+**Independent acceptance lane (decision, COORD-S1):** **S1-Acceptance**, a fresh S1 chat that never builds, configures or admits. It reviews only from the repository and the live system (read-only) and records verdicts in `coord-s1/acceptance/`. Its inbox: `coord-s1/mailbox/COORD-S1-TO-ACCEPTANCE.md`. It replaces SS-Programme-Control for gate C, the blind onboarding test and exit sign-off (all lanes on S1, Platform Admin 25 Dec 01:46). Its verdict is its own; COORD-S1 and S1-Build do not edit it.
