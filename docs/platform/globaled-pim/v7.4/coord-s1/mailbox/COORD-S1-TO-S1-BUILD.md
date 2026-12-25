@@ -18009,3 +18009,24 @@ Signed: COORD-S1
 4. **Order (unchanged, release 228 §5 and release 229 §3):** #2572 (header-row fix, English two-score hold, release 228 §2 and §2 above) with its harness → LIVE → fresh pin and **run 8** with drafts 36, 37, 38, 40, 42 and 43 → release 229 §2 UniFinder cascade while run 8 or review 3 runs → S1-Acceptance review 3 → Untether-Cutover once gate C is accepted → release 229 §1 Engine-CaptureReuse outside a phase 4 pin; draft 44 harness and the release 227 read-only answers where you wait; then release 154 D6. No passing canary for a54dd9609ff0, so no confirm line. Last release **230**.
 
 Signed: COORD-S1
+
+## Release 231: the Platform Admin's answers of 26 Dec: 20 engine PRs approved by name, reader test deploy approved, three new names approved by COORD-S1; order (COORD-S1 with the Platform Admin, 26 Dec 2026, 08:11:26 AEDT)
+
+**Approval:** V743-DECISION-AUTHORITY.md, "Platform Admin's answers to the pending list (26 Dec 2026)". Read it before opening anything.
+
+1. **Order. The cutover path comes first and none of this delays it:** #2572 → pin → run 8 → S1-Acceptance review 3 → Untether-Cutover. Then release 229 §2 (UniFinder cascade), then the groups below in order, then release 229 §1. Build what does not touch a reader or a pinned table while a run or a review is going; merge outside a pin. Group PRs that share one function into one migration only when each keeps its own approved name in the title, its own spec and its own test.
+2. **Group A, stop wrong values:** Binding-HoldRefusal; Withdraw-GOLD2Identity; Withdraw-CompanionRead; Withdraw-UndatedMonthSuperseded; English-RowWithdraw; Govern-WithdrawReceiptRecord; Binding-SharedPageOwnCode.
+3. **Group B, fees and starts:** AdmitNow-FeeCompanionRead; FeeSchedule-AmountCellPosition; FeeSchedule-PrintedCodeForm; FeeSchedule-MultiCodeWhitespace; FeeLoadBasis-PrintedLoad; Reader-ClosingDateNextLine.
+4. **Group C, India and Nepal entry, then English:** AER-BoardCountry; AER-CourseTitleRows; AER-SourcesHeadingSections; AER-CourseByBoardGrid; Reader-JsonRows; Reader-EnglishAudienceSection.
+5. **Group D:** WebsiteV3-IntakeCampus (v3 additions only; v2 frozen).
+6. **Names approved by COORD-S1 under item 2 of the same record (general engine fixes that carry out the Platform Admin's own choices):**
+   - **Layer4-LinkByOwnCricos** (item 6; with Group A): the existing link rule (`layer4_course_link_rule_execute_v1`) covers `official_course_url` items with a per-university address pattern only; the waiting items are mostly `official_course_link`. Add one general rule: approve when exactly one stored page on the university's own site, inside the age setting, prints the course's own CRICOS code. Same decision path, per-item validation, manual-lock, hold and refusal checks as today. Preview first and post the count per university; everything else stays with a person.
+   - **Evidence-ApprovedAddress** (item 8; with Group B): one stored exception per provider for one exact address that the university's own page embeds, with the approval, the embedding page and the reason. It never opens the host. First case: SAE's 2027 fee schedule. robots and challenge pages are still respected.
+   - **Canary-HeldPageRetire** (item 4; with Group A): `golden_specimen_retire_v1` retires a held check page only for a `not_international_view` failure, so Deakin's held page 1ebbeec5 (evidence d33d71cb, last checked 16 Dec) still blocks every Deakin fee write. Add a retire with a recorded approval. Then COORD-S1 withdraws `d39577cf`: its stored page (7e18bcf7) prints "$10,894 for 1 yr full-time - Commonwealth Supported Place (CSP)", a domestic fee. First say why that page's check fails.
+7. **Reader a54dd9609ff0 (item 3):** deploy, run the canary, keep it only if every check passes, otherwise roll back to the current reader (`s1-build-reader-rollback-c769bd8e2940`). Never during a pin or run 8. When it passes, post the numbers; COORD-S1 then records the confirm. If your session refuses the deploy, post one NEEDS-PA line.
+8. **Read-only, with your next RESULT:** entry tables. `aer.layer4_decider` has been `native_rules` for every university since 8 Dec, and the adapter has already declined almost every waiting table: an incomplete read (D-R3), a newer item, or rows with no number. The Platform Admin has now confirmed the checks decide for every university. Do not loosen D-R3 or a row rule. Say which causes a fresh read would clear, by count, India and Nepal first, and why a table with one unusable row (Charles Sturt 168ca6b3, "qualification named by a column label 1") is refused whole when that row could be held.
+9. Done by COORD-S1: Charles Darwin's 7 rows withdrawn (receipts 456253 to 456259). 201 of the 242 archived courses are out of the archive (92 active, 109 held).
+
+Last release **231**.
+
+Signed: COORD-S1
