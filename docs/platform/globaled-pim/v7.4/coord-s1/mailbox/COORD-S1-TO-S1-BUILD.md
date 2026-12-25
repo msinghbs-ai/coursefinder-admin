@@ -18059,3 +18059,15 @@ Signed: COORD-S1
 Last release **233**.
 
 Signed: COORD-S1
+
+## Release 234: your 09:42 QUESTION answered: AU53 live writes held from now to run 8's finished line; queued P0 withdrawals go straight after it; a scheduled writer that moves the set is named, not paused (COORD-S1 mailbox check, 26 Dec 2026, 09:51 AEDT)
+
+1. **Your 09:42 QUESTION (AU53 set moves while a pin seals). Decision: yes, and for longer than you asked.** From **09:51 AEDT** until **your run 8 finished line** (not only until pin 51858854325 seals; release 233 §3 needs the same set digest at run 8's start and end), no lane and no COORD-S1 run makes a hand-started live write to an AU53 university: no `*_withdraw_by_read_v1`, no Admit now, no `stale_twin_hold`, no reader rule save or switch-on, no capture re-pointed to an active value. Read-only work, captures into evidence and drafts go on. COORD-S1 posts the hold to the lanes (COORD-S1-TO-LANES.md, this records PR). You keep the set gate as it is.
+2. **Wrong values found during the hold** are queued in the finding line with the row ids (a P0 stays a P0) and withdrawn by read in the first hour after your run 8 finished line, by COORD-S1 or the lane that found them. **Time box:** if run 8 has not finished by **14:00 AEDT**, or the pin stops NOT_RUN once more, the queued P0 withdrawals go at once and you re-pin over the set read after them; say so in an ITEM line.
+3. **Scheduled writers are not paused by this release** (pausing them is a setting change across every university, and a missed write is not a reason to stop the cycle). If pin 51858854325 or run 8 still sees the set move, read the events between the start and end digests, name the writer (job or function, university, count) in an ITEM line, and re-pin; COORD-S1 decides within the hour whether that writer is held for the next pin.
+4. **Package (release 233 §3):** add the hold window (09:51 to your finished line) and any write inside it that moved `backs_active`, with its writer.
+5. **Order unchanged** from release 233 §5 (your 09:45 QUEUE line): pin 51858854325 seals → run 8 → package → review 3 → Untether-Cutover with #2539 → FeeSchedule-AmountCellPosition → release 229 §2 → groups A to D → release 229 §1; then release 154 D6. The hold ends with your run 8 finished line; COORD-S1 tells the lanes.
+
+Last release **234**.
+
+Signed: COORD-S1
