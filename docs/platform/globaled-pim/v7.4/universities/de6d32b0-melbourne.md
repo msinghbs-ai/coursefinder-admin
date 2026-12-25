@@ -149,3 +149,11 @@ Signed: COORD-S1
 - "February intake" is not read (Semester 1 is 1 Mar 2027; Rule B). Term-based graduate courses (Evaluation: "Term 1 intake study period begins 18 January 2027") need a second calendar (Needs PA 12).
 - **108 courses relinked** from 2026 Handbook pages (or none) to their study page by own CRICOS (106) or exact unique title (061720G, 077928D). Their how-to-apply copies read on v62 (job `2ee1ff61`): 64 pages with rows, 79 rows.
 - Next: record `5986175e`; course-scoped Admit now for the 108 (links, intakes); undergraduate tabs need an international view; research degrees print no start date (outcome).
+
+### COORD-S1 hourly, loop 14 (26 Dec 2026, 05:19–05:35 AEDT)
+- Live (`gap_closure_summary_v1`, 440 active): 2027 fees 321, dated 2027 starts 160, India and Nepal 0. Unchanged.
+- Measured from live rows: 280 courses have no dated 2027 start. 194 have no how-to-apply copy (150 with no start row at all, 44 with only undated months). 11 have a copy that prints "There are currently no scheduled dates or intakes for this course" (6 of them still carry undated month rows). 12 read `read` under v67 but write nothing: 5 print "Start Year (February 2027)", a month with no day (Rule B), and 7 are copies whose page prints a sibling's code.
+- **Sibling registrations, not stale twins:** 061197K (beside 061224A), 061210G (061198J), 077764G and 077766F (077475F) and 092759B (107111D) have their own CRICOS durations. No `stale_twin_hold` (loop 7's plan is withdrawn). They are listed as not advertised by their own code, still on CRICOS.
+- **085950F** Graduate Certificate in Science (Advanced) is linked to the Graduate Diploma page (prints 023188D). Its own address returned 404 (crawl 27be7b86, 1 Firecrawl credit, window 5897bef4 closed). Not advertised, still on CRICOS.
+- The 7 undated rows on the "no scheduled intakes" courses were refused by withdraw-by-read (the route reads the domestic bound copy, not the companion tab). This is with S1-Build (release 225 §2 (a)), and the rows stay.
+Signed: COORD-S1
