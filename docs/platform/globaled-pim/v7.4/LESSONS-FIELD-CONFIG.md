@@ -1290,3 +1290,17 @@ Signed: COORD-S1
 
 ## Swinburne, 25 Dec 2026, 16:49 mailbox check (COORD-S1): where a refused capture says why
 - **Read Firecrawl's own reason in `pipeline.firecrawl_calls.error` before calling a refused capture a route fault.** The crawl row keeps only `FIRECRAWL_NOT_ACCEPTED_500`; the call row says "Action(s) failed to complete … Error in action N: Element not found". Action 0 failing on a click-only step, or action 1 after a completed wait, means Firecrawl took the request and the selector is not on the page as rendered: a mapping change for the university's configuration, not an engine P0 and not a reason to retry (S1-Build, 16:32, calls 164697 to 164702).
+
+## Inventory review, 25 Dec 2026, 17:19 hourly run (COORD-S1): a class follows the caller's reviewed class
+- **Check each caller's own class in the reviewed inventory before accepting "CORE because something calls it".** Two of S1-Build's proposals named a caller that is itself RETIRE in the reviewed copy (`gap_controller_tick_v2` for `gap.pair_error_sample`; `gap_reevaluate_v2`, `unifinder_candidates_v1` and `brain_fee_schedule_step_v1` for `gap_cause_changed_at_v1`). An object called only by retiring objects retires with them; one live CORE or CONFIG-SOURCE caller keeps it.
+- **A function name inside a comment is not a caller.** `fee_schedule_copy_form_ok_v1` "names" `brain_fee_schedule_step_v1` only in a `-- CF-247 s2169` comment; a plain text search of `pg_proc` counts it as a caller. Read the line before classing.
+- **Retiring an object that a kept object still calls must re-point the caller in the same change.** `svc_entry_matrix_next` is RETIRE but `governed_aer_close_snapshot_v1` (CONFIG-SOURCE) still calls it; the cutover PR must change both together.
+
+## Run state, 25 Dec 2026, 17:49 mailbox check (COORD-S1): a green workflow is not the finished line
+- **A workflow run that ends `success` is not the lane's finished line.** Run 6 (`51732563211`) ended `success` at 17:29 AEDT, but the AU53 hold (release 204 §7) is tied to S1-Build's finished line, which reads the case rows and states the gate. Keep the hold, and judge nothing on the run, until that line is posted.
+
+## Gate C, 25 Dec 2026, 18:19 hourly run (COORD-S1): check the column holds the proof before classing on it
+- **Before accepting a class because "the row holds the quote", count the rows where that column is filled.** Release 202 §2 accepted 1,431 (b) rows on the reading that `new_value` was the quote; on run 5 it is filled on 3,330 of 27,370 rows and empty on every accordion, list and English (b) row (the harness fills it from `c1` only). The independent acceptance lane found it. A proof that is not stored is not a proof.
+- **A pin job and the measured run have different run ids.** 51732563211 sealed the pin at 17:29; run 6 is 51740635022, dispatched at 17:35. The 17:49 check called the pin job "run 6 completed". Name a run by the id its finished line will quote, and tie holds to that id.
+- **Printed codes do not make ownership.** Codes printed on a pathway college's pages belong to that college; adding them to the university's ownership facts to make a link match would break GOLD2. When both readers refuse for that reason, the difference is (b), not configuration.
+- **A governed card whose only action is done is retired with its function, not re-pointed.** `admin_governed_action` had one action, done on 27 Oct and refused on a repeat. Re-pointing its snapshot to keep a retiring reader alive keeps dead code; retire both, and keep the task and audit rows.
