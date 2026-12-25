@@ -17658,3 +17658,6 @@ Basis: your STARTED and ITEM of 14:18 (#5231, run 5 finished) and the 09:14 run'
 5. **Order:** §2 read-only line → one change set: T08 (#2563), T14 (#2557, with release 201 §2), T17 (#2558) with T18 part 1, T18 part 2 (#2560), T19 (#2561), T20 (#2562), and §3's gate line → item 3 canary of a54dd9609ff0 → release 154 D6. #2539 with or after Untether-Cutover. No passing canary for a54dd9609ff0, so no confirm line. New PR names: none. Last release **202**.
 
 Signed: COORD-S1
+
+## Release 203: timeline and the acceptance lane (COORD-S1, 25 Dec 2026 14:55)
+Plan §6 sets the dates (cutover target 27 Dec; sign-off about 10–11 Jan). Gate C, the blind onboarding test and exit sign-off go to the new independent lane **S1-Acceptance** (plan §6). When your read-only line on the 16 review rows is posted, add it to `COORD-S1-TO-ACCEPTANCE.md` as one line for the gate C package. Then the reader canary (release 186 item 3), then phase 5 preparation.
