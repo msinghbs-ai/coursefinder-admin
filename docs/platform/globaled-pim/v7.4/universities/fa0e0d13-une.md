@@ -838,3 +838,9 @@ Page pattern, tested read-only, not saved as a draft: `not Australian or New Zea
 
 ### Closed, 26 Dec 2026, 05:04 AEDT
 Admit now bc085322: 0 written, 3 held (058150G, shared page printing 058149M first). 020173B has a fresh signed read with no start in it. Values written by this lane: 0; mapping v38 active for start dates. Open items are in the CLOSED line of the same time in LANES-TO-S2-BUILD.md.
+
+## English policy draft v40 (26 Dec 2026, 05:43 AEDT, S1-UniAdmit)
+
+- **20 live IELTS scores are too low (6.0 shown):** Law 6.5 on 11 double and four-year degrees; NESA teaching 7.5 on 029635D, 029638A, 064592G; Nursing 7.0 on 008620G, 117406F; Social Work 7.0 on 064581M, 084828E; Pharmacy 7.0 on 084829D; Master of Scientific Studies 6.5 on 000441G. Source: annex 00221 (94ac7908).
+- **v40 (draft)** holds the complete rules. It is not switched on: the English gate reads 10 of its 46 cases (QUESTION 10 in LANES-TO-S2-BUILD.md).
+- **Not covered:** 016049G, 079197G and 084919B (shared or unproved titles), exchanges, and the two English and introductory programs.
