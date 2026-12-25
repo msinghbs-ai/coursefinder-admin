@@ -165,3 +165,12 @@ Signed: COORD-S1
 - No on-demand window opened; 0 Firecrawl credits.
 - Next: record 52a963ff's fee and intake outcome; the 56 Handbook-only courses (2027 Handbook copies print the code; a study page is the reader's source for fees and starts, so check each for a study page before binding the Handbook).
 Signed: COORD-S1
+
+### COORD-S1 hourly, loop 16 (26 Dec 2026, 07:19–07:50 AEDT)
+- **52a963ff settled (20:02 UTC, 07:02 AEDT):** links 2 filled, 1 replaced, held `LAYER4_PENDING` 4 and `LINK_REPLACED_REJECTED_OR_HELD` 3; fees read 363, filled 0 (no fee newly proved on the 10 rebound courses); intakes read 363, held `NO_INTAKE_ROW` 4 and `READER_CORRECTION_NEEDED` 3, filled 0; deadline held 20 (`MAPPING_NOT_ACTIVE`, `EQUIVALENCE_NOT_CLEAN`).
+- Live (440 active): links 334, 2027 international fees 321, dated 2027 starts 160, India and Nepal entry rows 0. Unchanged this hour.
+- Of the courses with no dated 2027 start: coursework 53 Handbook-linked, 88 no link, 80 study-page linked; research 14, 12 and 33.
+- **Site map of the course finder (window 35eab095, 07:26 to 07:28, 1 Firecrawl credit):** `ondemand_site_map_v2` on study.unimelb.edu.au, `/find/courses/graduate` and `/undergraduate`, map c3b4ee48: 49 addresses, all already stored or bound, or pages that are not CRICOS courses (Graduate Diploma in Counselling, Master of Clinical Ultrasound, Master of Education in Evidence-Based Teaching have no Melbourne CRICOS course). The earlier map's 25 unstored addresses are majors (not courses) plus three graduate pages with no matching course. Nothing captured, nothing rebound.
+- Track 2 unchanged: no AER shape binds Melbourne's entry rows by degree title (Needs PA (26)); no board-to-country key (S1-Build 06:46, item (54)).
+- Next: take the 53 Handbook-linked coursework courses from their 2027 Handbook copies (the Handbook prints the code but not the international fee or start, so check what the reader returns before binding); list those with no own-site page printing their code as not advertised by their own code, still on CRICOS; the 80 study-linked coursework courses with no dated start are mostly undergraduate tabs read in the domestic view and "Start Year (February 2027)" with no day (Rule B).
+Signed: COORD-S1
