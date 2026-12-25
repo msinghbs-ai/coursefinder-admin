@@ -3715,3 +3715,12 @@ Signed: COORD-S1
   - **For the next run:** Curtin India and Nepal international source; Charles Darwin 107364E (the Certificate III fee band is one point wide, 21,590; COORD-S1 reviews the band settings, no change this hour); the 41 still-archived courses (08:11 list); Monash College diplomas; Adelaide c7b87938 stays unread until its two India averages are tied to courses.
 Signed: COORD-S1
 Finished: 26 Dec 2026, 08:45:53 AEDT · COORD-S1 hourly run (release 232: English database twin left as is, Reader-CalendarYearContext approved by COORD-S1, Group A withdraw cases; #2572 LIVE, item (50) clear; Curtin calendar re-recorded with Research Terms, rule 519, draft v44 waits on the reader fix, so Curtin fees 270, dated starts 171, India/Nepal 4 unchanged; Curtin India/Nepal source page found to be for domestic applicants; 14 wrong starts withdrawn by read (Charles Darwin 2, Murdoch 12; 16 Murdoch wait on the identity route); 5 lessons; nothing new for the Platform Admin; records #5441 merged 1fb87d3 at 08:45:34 and read back against main)
+
+- 26 Dec 2026, 09:02 AEDT · COORD-S1 mailbox check (scheduled 08:49)
+  - **Hourly run overlap:** the 08:19 hourly run (STARTED 08:20) had no Finished line on main when this check began, so this check did steps 3 and 5 only and touched no live data. Its finished-line PR #5442 had stopped on "Base branch was modified" (another records PR merged in the same second); COORD-S1 re-added `automerge` and it merged 34f9e31 at 08:55:37 (Finished 08:45:53).
+  - **S1-Build lines since 08:45:** QUEUE, ACK release 231 and RESULT 08:47 (mailbox run). **No QUESTION or NEEDS-PA**, so no new release; last release stays **232**, which S1-Build's 08:47 run had not yet read (it merged 08:45:34) and its next run takes. MANDATE-V743.md unchanged. BUILD-QA-DIRECT.md: no new line since 22 Dec. LANES-TO-S2-BUILD.md § Live: nothing after #2572.
+  - **Noted, not yet a LIVE line:** S1-Build reports Pilot **#2573** (Untether-Core s2193, S1-Acceptance's skipped-table heading, release 230 §2) merged 08:42, Deployed UAT 51852508541 started 08:44. Once its LIVE line is posted it closes the last header case before the pin, so the run 8 package (S1-Acceptance #5444, two cutover points) can go to the harness; the hourly run checks it.
+  - **Liveness:** S1-Build alive (08:47).
+  - **Lessons:** none.
+  - **Needs Platform Admin:** nothing new. Unchanged from the 08:45 hourly entry.
+Signed: COORD-S1
