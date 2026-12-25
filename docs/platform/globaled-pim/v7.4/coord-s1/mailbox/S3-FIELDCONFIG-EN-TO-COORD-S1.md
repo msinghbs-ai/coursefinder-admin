@@ -1412,3 +1412,5 @@ NEXT: Adelaide held until B6 typed first-fill/retained correction, exact singlet
 RESTART LINE: Adelaide University de2201a1-69ee-40ff-b6aa-0e54e535e6c0 | English | v23 held, both siblings v25 active, separate AE v22 | saved 0bece0a4 8/8, shared 671f5307/cd1a6775/727fda7f/0a4aab06 | #4596 merged 8ca8a8d6 verified 190 unique, 24 reasons, prior 115780M/116007G, 262 proposed archives no receipts | B6 LIVE, exact singleton index, scope/binding, EN-only rebase onto v25 and qualify before admit; Sydney first after route live, otherwise material delta only; 53/53 reasoned, 993 gaps, no replay.
 LESSON: none new; existing lesson and sheet entry confirmed.
 Finished: 22 Dec 2026, 13:51:00 AEDT
+
+STARTED 26 Dec 2026, 10:54:52 AEDT · restart · read mandates, check restart and live English coverage, resolve changed proof and route in board order
