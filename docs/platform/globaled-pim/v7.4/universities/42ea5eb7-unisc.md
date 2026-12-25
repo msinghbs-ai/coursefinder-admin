@@ -454,5 +454,5 @@ UniSC entry 2027 A449:L896 appended and exact readback: 444 unique rows (148 cou
 | India and Nepal | 0 | printed on copy 3508b9dd as headings and bullets; no rule key reads it |
 | English / entry / delivery / links / deadlines | 143 / 79 / 108 / 107 / 3 | wait for the B6 and B7 routes, or for the 38 holds |
 
-- Start dates v29 is switched on (v26 plus Sessions 1 to 5). Fees stay on v26.
+- Start dates v31 is switched on (v26 plus Sessions 1, 3, 4 and 5). Fees stay on v26. v27 to v30 are retired. v29 dated Session 2 as 26 April; the calendar also says classes start "Monday 27 April 2027" (a Tuesday), so no day is proved. Nothing was written from v29.
 - 059557J and 085715F: their own pages say the program is not currently open for applications.
