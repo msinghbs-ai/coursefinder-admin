@@ -450,3 +450,39 @@ PROGRESS · Monash University · governed stored-only preview confirmed no open 
 ## S3-FIELDCONFIG-2 · Monash University PROGRESS · 22 Dec 2026, 13:48:34 AEDT
 
 Request `f250d4e7-bd2b-4978-a11e-d5290e94bb87` allocated run `3999580a-24a7-4abf-b44f-4601a777d2d1`. Read step is done and the run is admitting. Fee job `291a117b-7568-48ba-952a-76ac8c6426e1` processed 22/22 items with 22 OK, zero missing, failed or refused; no receipt or admission has settled yet. Intake job has not started. Golden remains 4 held / 1 clear. Request remains running and unsettled; resume this exact request next restart, no duplicate.
+
+## 26 Dec 2026, 10:43:40 AEDT · S3-FIELDCONFIG-2 · Monash University settlement and fee identity check
+
+Request `f250d4e7-bd2b-4978-a11e-d5290e94bb87` settled at 14:02:01 AEDT on 22 Dec. Run `3999580a-24a7-4abf-b44f-4601a777d2d1`, cycle `f61cb15e-c508-40b4-a0fc-c1462cff32ec`: C23 passed, 404/404 source outcomes and 22/22 fee items accounted for. Fee job `291a117b-7568-48ba-952a-76ac8c6426e1` reused 22 fenced stored-page results on build `c769bd8e2940`. Zero fresh reads, errors, first fills, other admissions or §4b receipts. The intake burst handed over all 180 keys as unchanged evidence without dispatching an intake job. Zero revisions and zero consumer samples for this request, so there is no new publication to attest on Website v3 or Zoho v3.
+
+All 22 fee copies still match their open evidence hashes and report an anchored international fee. They are bound across 23 active international courses that lack an active 2027 international fee. The live stored-copy identity helper proves a different course on four copies and returns no identity on the other 18 copies (19 courses). Course-to-copy associations below record the readback and retain the evidence. A fee quote and an existing bound status do not establish course identity.
+
+| Bound CRICOS | Evidence ID | 2027 fee read (AUD) | Stored-copy identity |
+|---|---|---:|---|
+| 013391F | `09f6c4f6-2f74-4d34-b05f-07480bcbbdac` | 52840 | No identity returned |
+| 017109C | `26453b73-1184-48cf-8d58-92ea1b3550f0` | 52840 | No identity returned |
+| 039974B | `a11be934-298c-49a3-86d5-71be521fda41` | 51340 | No identity returned |
+| 052603J | `1318135d-6a67-4600-a247-a4d6f7328539` | 51340 | No identity returned |
+| 075588B | `71c0422d-ee64-43d3-90e2-36442c999d51` | 51340 | No identity returned |
+| 076916E | `69abf875-67e4-43a2-8a8a-e5c0a4edfff8` | 47940 | No identity returned |
+| 078763A | `a4970bff-10fa-46c0-aee1-c22842a0dfb1` | 31740 | No identity returned |
+| 078847G | `72004bc9-17a9-4f06-b906-57a4a8eecf49` | 47940 | No identity returned |
+| 082334K | `2c8e85a6-3613-47dd-a2c9-582e0b0eb392` | 38740 | No identity returned |
+| 082370F | `34808cb6-0b35-4c1d-8894-1864cc79f007` | 63640 | 120970G (CRICOS) |
+| 083825E | `45d0eeee-cf62-4374-9c17-5a6a963cc9c2` | 38740 | No identity returned |
+| 084686C | `956e4cf7-3285-453a-993e-ea64495fa89b` | 38740 | No identity returned |
+| 085442D | `fd0d6c54-ed39-44cb-8501-d257379bf292` | 45440 | No identity returned |
+| 085444B | `9c39d43d-5cdd-428e-9b84-006235488842` | 45440 | No identity returned |
+| 085533A | `fc69100b-b957-4be0-adf5-21acbc09b4be` | 38740 | No identity returned |
+| 085574C | `bbb9e6ea-037c-4b15-a620-a3444a4be8d6` | 51340 | No identity returned |
+| 088686D | `0c54a303-d03e-49fd-9437-f87e7d1072c2` | 51840 | No identity returned |
+| 099543F | `10b818d9-bac0-4639-993b-449ad4564df6` | 62140 | 119227D (CRICOS) |
+| 099969B | `0c54a303-d03e-49fd-9437-f87e7d1072c2` | 51840 | No identity returned |
+| 103505G | `b6360671-8afa-45ae-99d7-d928401389c3` | 31740 | No identity returned |
+| 106665M | `0be92bdb-3f22-43e9-8d94-8310c30882fd` | 47940 | No identity returned |
+| 120133M | `0f50043f-56dd-4fb3-baa2-b62ba9965bb2` | 60040 | 085536J (CRICOS) |
+| 120134K | `3cce7b81-d6b2-400d-9956-2286727bd181` | 41640 | 084708B (exact title) |
+
+Live picture: 530 active courses, 528 open to international applicants. In scope: 399 course URLs, 342 international 2027 fees and 312 dated 2027 intakes. Fees and intakes both point to v32, `read.skip_filled` is off and golden checks stayed 4 held / 1 clear. §4c across all active courses (filled / settled / open / no outcome): links 401/0/127/2, fees 344/56/164/0, dated intakes 314/19/186/11, deadlines 3/356/168/3, English 516/5/4/5, academic entry 312/21/204/0, description 317/2/217/0, delivery 369/0/0/161, campus and duration 530/0/0/0 each. University scholarship report: 262 active, 232 published, three Layer 4 entries.
+
+Release 234 holds hand-started AU53 live writes until S1-Build posts run 8 finished. Keep Monash claimed and continue the identity ladder from the exact pairs above. First resolve each course to a current own page or admissible exact-scope companion. The present results are identity gaps, so no §1h no-source disposition is justified. Western Sydney stays with COORD-S1 under FC-40 and the 52-pair evidence record is retained. Gain 0. New read, capture and AI credits 0.
