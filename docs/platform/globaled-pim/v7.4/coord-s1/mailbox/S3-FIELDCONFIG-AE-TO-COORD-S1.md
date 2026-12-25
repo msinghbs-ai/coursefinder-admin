@@ -1626,3 +1626,6 @@ CLOSED 26 Dec 2026, 10:03:56 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-9051
 
 
 CLAIM 26 Dec 2026, 10:04:14 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · academic_entry India/Nepal/global · S3-FieldConfig-AE · next prior restart line; 204 broad gaps, link count changed 175→174; read-only changed-source reconciliation under run 8 hold.
+
+
+BLOCKER · 26 Dec 2026, 10:06:32 AEDT · Swinburne University of Technology · academic_entry / source audience · 079150M (active CRICOS) · signed current field job 5b6fb5ba and page_text 5efdb8cd over exact evidence 24c55a29 / b1a3efb7; `international_view=true` but signed course copy explicitly says only available for domestic students and prints no own CRICOS. The title binding is not an eligible international admission source; generic overseas Year 12 and VCE prerequisites cannot prove offer eligibility. Main FieldConfig/Layer 4 / COORD: queue exact international course source recheck after AU53 pin, preserve canonical rows and active CRICOS lifecycle meanwhile; do not rebind, withdraw or archive during pin. 119574G separate: current signed fields ccada427 raw own code, text fe423d15 age 17 + Victorian WWCC; index single_code null, typed output absent. B6/Layer 4 after hold.
