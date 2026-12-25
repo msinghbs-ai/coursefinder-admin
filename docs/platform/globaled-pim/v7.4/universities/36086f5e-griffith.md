@@ -278,3 +278,13 @@ Switched on: fees v15, intakes v31 (no configuration change was needed).
 
 - Research intakes 2027 (22 February, 19 April, 5 July, 11 October; copy d817a003): QUESTION 5 to COORD-S1.
 - Scholarships: no on-demand route (waits for B7).
+
+### CLOSED 01:54 AEDT, 26 Dec 2026
+| Field (276 active) | Before | After |
+|---|---|---|
+| Dated 2027 start rows | 334 | 495 |
+| Courses with a dated 2027 start | 253 | 253 |
+| 2027 international fee | 254 | 254 |
+| English | 275 | 275 |
+
+Start dates v33, fees v15; v31 retired. Open: 103741F (Admit now 46312120), 7 closing dates, research intakes (no numbered dates printed), India and Nepal, 13 delivery modes, scholarships, Layer 4 links.
