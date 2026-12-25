@@ -456,3 +456,6 @@ UniSC entry 2027 A449:L896 appended and exact readback: 444 unique rows (148 cou
 
 - Start dates v31 is switched on (v26 plus Sessions 1, 3, 4 and 5). Fees stay on v26. v27 to v30 are retired. v29 dated Session 2 as 26 April; the calendar also says classes start "Monday 27 April 2027" (a Tuesday), so no day is proved. Nothing was written from v29.
 - 059557J and 085715F: their own pages say the program is not currently open for applications.
+
+### Closed, 26 Dec 2026, 03:59 AEDT
+Admit now 2b0307ae settled and wrote 2 starts: 073869J 8 March 2027 and 088886G 12 July 2027, both checked on Website and Zoho. Courses with a dated 2027 start 102 to 103; start rows 203 to 205; fees 126 unchanged. Correction: v31 was switched on at about 03:28. Still showing beside the new rows: an undated "March" row on 073869J and an undated "July" row on 088886G (left for COORD-S1). Open items are in the CLOSED line of the same time in LANES-TO-S2-BUILD.md.

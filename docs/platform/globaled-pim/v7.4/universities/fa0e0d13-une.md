@@ -796,3 +796,25 @@ O=normalized literal located in original signed text; C=in current signed own pa
 
 
 - 22 Dec 2026, 06:11:21 AEDT: Private sheet write succeeded, UNE entry A408:L805 398 rows exact full readback (390 distinct country/course keys, 397 qualification/ledger rows plus lesson); 10 BA qualifications, source leads held; main E6:J6/A289:C289, Field Configuration AU53 G29 only. Prior entry A404:L407 and main A288:L288 cell values unchanged; 21 other index values unchanged, 4 link formulas retained, new rows wrapped. Lesson commit d6a9ce7b09ce5ad249c22a7678d1594c15a6ee21. Closed for gap-record accounting only (15 B6/32 Layer4); no AE pointer or module qualified, no extra versions or archived registrations; 0 gain, no change to native rows. Next first open board row for AE; B6 / Layer4 retry only when route/live exact identity proof.
+
+## S1-UniAdmit run (STARTED 26 Dec 2026, 03:59 AEDT; open)
+Before: 130 active; 2027 fees 93; courses with a 2027 start 91 (181 rows, 15 with campus); English 114; entry 84; delivery 105; links 106; India and Nepal 0. Nothing written yet.
+
+**Fees.** Dry run of the registered 2027 list (`une_2027`, page d21942dd, "correct at 6/08/2026"): 93 rows, 92 the same as live, nothing new.
+
+| Group | Courses | State |
+|---|---|---|
+| In the list by code, passed over by the list reader | 000446C (39,168 for 2 years, 37,168 for 1.5 years); 119285E, 119284F (36,528, two codes in one cell); 116073H ($10,128) | open, reader gap |
+| In the list by title, code "x" | 000437D (33,024); 114684H, 114685G (33,216) | the list says no code means online only; proposed not written |
+| Not in the list | 008627M, 012207G, 051776G, 084073K, 084919B, 108318C, 111164A; 096384G shares a page with 012207G's code | QUESTION 8 |
+| Page still prints last year's amenities fee ($373) | 069344F (32,016) | blank |
+
+Page pattern, tested read-only, not saved as a draft: `not Australian or New Zealand citizens or residents\.\s*\$([0-9]{1,3},[0-9]{3})\*`. 108 stored pages: 100 read, 84 of 85 agree with the 2027 list, 0 took the $20,000 online rate. It needs a reader build that knows `fee.year_from_schedule`.
+
+**Eight 2026 fees that look like 2027 amounts** (page prints $384 amenities, the list's 2027 figure): 000446C, 008627M, 051776G, 084073K, 108318C, 111164A, 119284F, 119285E. With COORD-S1.
+
+**Starts.** Live starts agree with the bound pages, except 116073H 18 October 2027 (`88c1ccf9`): its page marks Trimester 3 "Not Offered" at every location. With COORD-S1 to withdraw.
+
+**India and Nepal** (rule 497; India f0346484 copy e19b9662, Nepal a9628b1d copy 038f1ed7): a two-column table, "Qualifications" and "Standard Entry". Tried in a local copy of the reader only, nothing saved. India gives CBSE and CISCE 60% and state boards 65%, but Punjab, Haryana and NIOS (70%) are dropped as `unknown_country`; Nepal gives a 65% average and loses the GPA alternative (2.41 or 2.61). Without a skip, Nepal's "Indian post-Year 10" row would be credited to India. A mapping that drops rows is not saved.
+
+**020173B** prints "This course is currently not available to international students".
