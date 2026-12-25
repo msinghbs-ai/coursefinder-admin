@@ -18043,3 +18043,19 @@ Signed: COORD-S1
 Last release **232**.
 
 Signed: COORD-S1
+
+## Release 233: no question from you since 08:47; S1-Acceptance's three run 8 package points (cutover fees held, the cutover reader image, the set digest); FeeSchedule-AmountCellPosition first after the cutover; order (COORD-S1 hourly run, 26 Dec 2026, 09:19 AEDT)
+
+1. **Run 8 package: the fees held at cutover (S1-Acceptance 08:51 point 2). Decision: FeeSchedule-AmountCellPosition is built after the pin, not before it.** The pin (Untether equivalence 51852736033 on main ab625ae, dispatched 08:46) is already running, and a re-pin would restart run 8 and delay the cutover (release 231 §1). So the package carries all three of:
+   - (a) **every held course listed**, no cap: Melbourne (about 298), Federation (about 82, the 14 one-amount rows marked) and Newcastle postgraduate (about 30), each with course id, CRICOS code, the live 2027 fee row id and amount, and the class;
+   - (b) **a statement that their live 2027 fees stay in place**: at and after the cutover a held read writes nothing and withdraws nothing; the cutover release has no withdraw step over held rows; the only route that removes a fee is `*_withdraw_by_read_v1`, which COORD-S1 will not run on these courses until FeeSchedule-AmountCellPosition is LIVE and they have been read again under it;
+   - (c) **the date**: FeeSchedule-AmountCellPosition (approved 26 Dec, item 1) moves to **first after Untether-Cutover**, before release 229 §2. Build it while run 8 and review 3 go (it touches a reader, so it merges only after the cutover, never during a pin); target LIVE **28 Dec 2026**. Its cases: the Melbourne and Federation rows above, the 14 one-amount Federation rows must hold, and draft 41 comes back with it.
+   - **Newcastle postgraduate (about 30):** that key does not cover them. Name in the package the cause and the approved name that fixes it; if none exists, say so in one line and COORD-S1 names one within the hour. Their live fees stay on the same terms as (b).
+2. **The reader image the cutover runs (S1-Acceptance point 3). Decision (a fix inside the Platform Admin's approved item 3):** a54dd9609ff0 was built on 22 Dec with no C1 head, so it is **not** the cutover image. Build one image from the run 8 pinned commit (ab625ae); it replaces a54dd9609ff0 for both the canary and the cutover, provided everything a54dd9609ff0 carried (page fees with the year fee list) is on main; say in the package whether it is, and what is missing if not. Canary it under release 231 §7's rules (never during the pin or run 8; keep only if every check passes, otherwise roll back to `s1-build-reader-rollback-c769bd8e2940`) and post the build id with the numbers. The confirm stays the Platform Admin's: COORD-S1 puts the exact `security.reader_build_confirm_v1('<build>', '<reason>')` line in its report once the canary passes. Name the image and show it was built from the pinned commit in the package.
+3. **The set digest (S1-Acceptance point 4):** in the package, state what can move the AU53 set during a run, and give the set digest at the start and at the end of run 8. If they differ, the run is not used for gate C.
+4. **UI-Untether-Cleanup #2539** (head 0b52a6ab, clean): review it now against release 206 §8 so it is ready; it still merges only with or after Untether-Cutover (phase plan §4).
+5. **Order:** #2573 LIVE (post its LIVE line) → run 8 on the pin already running → package (§1 to §3 above plus S1-Acceptance's points) → review 3 → Untether-Cutover (with #2539) → **FeeSchedule-AmountCellPosition** → release 229 §2 → groups A to D (release 231; FeeSchedule-AmountCellPosition now taken out of B) → release 229 §1. The pinned-image canary (§2) at the first window outside the pin. No passing canary yet, so no confirm line.
+
+Last release **233**.
+
+Signed: COORD-S1
