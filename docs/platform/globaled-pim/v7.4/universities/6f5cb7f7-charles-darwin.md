@@ -492,3 +492,33 @@ All three scope gaps on each course have the same precondition: exact own 2027 i
 - BLOCKER · Charles Darwin University · academic_entry · 112 retained strict-course scope gaps (not additive to 63 initial gaps) · no-route + layer4 · 515512cb/2cbc2c4b/3512eece/81f5c312/b1580c47, alternate 3e7593b1 and fields aac87aa2 · COORD/B6 and Layer4 · exact proof of course-level prerequisites, alternatives, country, grade scales and audience; review 38 flagged retained rows, never manually withdraw. 24 lack exact original match; 109632G has alternate current VET source. 0100739 bound shared pattern outside_url_pattern main lane.
 - **Sheet:** Charles Darwin entry 2027 A696:L1139 444 per-scope rows (36×3 and 112×3); previous 27×3 AE-87 kept. Charles Darwin 2027 A433:L469 36 action rows plus dated lesson. Field Configuration AU53 G31 only; read back all 444+37 cells rows exact, G31 exact, H31 and remaining A31:L31 preserved. No sheet link publicised.
 - **Next:** operationally closed with recorded blockers; no newly opened AE draft, no module switch, no receipts, no gains. COORD review closure and assign lifecycle/retained correction case; reopen exact cases when B6 LIVE or verified source changes. Next lane row 29 Edith Cowan University. Do not retry unchanged blocked routes.
+
+## S1-UniAdmit run (STARTED 26 Dec 2026, 05:33 AEDT; open)
+Before: 175 active; 2027 fees 142; courses with a dated 2027 start 120 (287 rows); English 164; links 154; India 1, Nepal 0.
+
+- **Audit against the newest stored pages (150 courses):** fees 131 of 136 agree; starts 111 of 117 agree. Wrong starts reported: 112399G, 107550C, 112161G (July). Missing a 15 November Summer Semester start: 003847F (own code printed); 0101693 and 060254C are old codes whose page belongs to a newer course.
+- **Fees:** mapping v13 active for fees (TAFE wording); 107364E and 109632G rebound to their 2027 page; Admit now 8293428e running. 112161G held `year_not_associated`.
+- **Old codes:** 0102122 (118544K), 058608M (114022B), 109439H (116328A), 0101691 (116327B), 103122M (116326C), 109437K (118227A), 103124J (118951F), 108290K (118256G), 0101029 (118220H), 0101041 and 108296D (118219A), 0101375 and 110435B (116458B). The code in brackets is the one the page prints, already an active course.
+- **English:** the 22 December finding (LESSONS, EN CDU P0: 30 courses with a generic PTE or TOEFL score that conflicts with their page) still stands; there is no route to write English (B6).
+- **India and Nepal:** table mapping v2 (trial) reads CDU's own entry page; `aer` run 9f3c98f0 queued.
+
+## English audit against each page's own international table (26 Dec 2026, 06:01 AEDT, S1-UniAdmit)
+
+Live values on all of these are PTE 50 and TOEFL 60, with no IELTS.
+
+| Page asks (IELTS / PTE / TOEFL) | Courses | Codes |
+|---|---|---|
+| 6.5 / 58 / 79 | 54 | 0101045, 0101046, 0101048, 0101050, 0101051, 0101052, 0101053, 0101373, 0101375, 0101689, 0101691, 0101693, 068567K, 075071J, 082431J, 085265E, 085365A, 089412M, 093307M, 103122M, 103123K, 103433G, 107550C, 107551B, 107552A, 107553M, 108084E, 108085D, 108260E, 108261D, 109439H, 110435B, 110626F, 111117H, 112673E, 113894F, 116324E, 116326C, 116328A, 116332E, 116336A, 116337M, 116458B, 116878D, 118194E, 118196C, 118200A, 118201M, 118221G, 118254J, 118255H, 118270J, 121273B, 121388B |
+| 7.0 / 65 / 94 | 22 | 0101041, 0101380, 058608M, 077777C, 096877G, 097217C, 108289C, 108290K, 108296D, 110623J, 110624H, 110625G, 111118G, 113099M, 113100A, 113101M, 113890K, 113895E, 115407K, 115408J, 118219A, 118256G |
+| 8.0 / 82 / 110 | 2 | 118228M, 118268C |
+| 7.0 / 65 / 79 | 2 | 108288D, 121281B |
+| 7.0 / 65 / 95 | 1 | 0101690 |
+| 5.5 / 42 / 46 (live too high) | 2 | 0100739, 0100740 |
+
+- **IELTS too low:** 116327B (6.0, page 6.5), 114022B (6.0, page 7.0).
+- **Unsettled:** 108291J and 112399G print only the general table, so their column is not proved.
+- **Source:** each course's bound stored copy, `page_text_v1`.
+
+## Superseded codes held (26 Dec 2026, 07:15 AEDT, S1-UniAdmit)
+
+19 old codes on `stale_twin_hold` (events 456093 to 456111). 156 courses active. Reverse with `security.course_fact_correct_reverse_v1(<event id>, reason)`. The list and the test are in LANES-TO-S2-BUILD.md, same time.

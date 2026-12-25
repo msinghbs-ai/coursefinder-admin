@@ -149,3 +149,28 @@ Signed: COORD-S1
 - "February intake" is not read (Semester 1 is 1 Mar 2027; Rule B). Term-based graduate courses (Evaluation: "Term 1 intake study period begins 18 January 2027") need a second calendar (Needs PA 12).
 - **108 courses relinked** from 2026 Handbook pages (or none) to their study page by own CRICOS (106) or exact unique title (061720G, 077928D). Their how-to-apply copies read on v62 (job `2ee1ff61`): 64 pages with rows, 79 rows.
 - Next: record `5986175e`; course-scoped Admit now for the 108 (links, intakes); undergraduate tabs need an international view; research degrees print no start date (outcome).
+
+### COORD-S1 hourly, loop 14 (26 Dec 2026, 05:19–05:35 AEDT)
+- Live (`gap_closure_summary_v1`, 440 active): 2027 fees 321, dated 2027 starts 160, India and Nepal 0. Unchanged.
+- Measured from live rows: 280 courses have no dated 2027 start. 194 have no how-to-apply copy (150 with no start row at all, 44 with only undated months). 11 have a copy that prints "There are currently no scheduled dates or intakes for this course" (6 of them still carry undated month rows). 12 read `read` under v67 but write nothing: 5 print "Start Year (February 2027)", a month with no day (Rule B), and 7 are copies whose page prints a sibling's code.
+- **Sibling registrations, not stale twins:** 061197K (beside 061224A), 061210G (061198J), 077764G and 077766F (077475F) and 092759B (107111D) have their own CRICOS durations. No `stale_twin_hold` (loop 7's plan is withdrawn). They are listed as not advertised by their own code, still on CRICOS.
+- **085950F** Graduate Certificate in Science (Advanced) is linked to the Graduate Diploma page (prints 023188D). Its own address returned 404 (crawl 27be7b86, 1 Firecrawl credit, window 5897bef4 closed). Not advertised, still on CRICOS.
+- The 7 undated rows on the "no scheduled intakes" courses were refused by withdraw-by-read (the route reads the domestic bound copy, not the companion tab). This is with S1-Build (release 225 §2 (a)), and the rows stay.
+Signed: COORD-S1
+
+### COORD-S1 hourly, loop 15 (26 Dec 2026, 06:19–06:55 AEDT)
+- Of the 280 courses with no dated 2027 start: 102 have no consumer link, 68 a Handbook link, 107 a study page (102 of those already have a how-to-apply copy). Of the 170 with no link or a Handbook link, 67 have a stored own-site copy that prints their code; **10 have a study page that prints only their own CRICOS code**: 020358D, 061211F, 073115G, 075490A (the Music Theatre page prints the Bachelor of Fine Arts code), 079279E, 080605G, 096347A, 105697M, 107556H, 120886C. 56 others are printed only on 2027 Handbook pages.
+- `course_page_rebind_v2(…, 'cricos_code', …)` on the stored copies, no capture: 020358D and 120886C relinked (their `?residency=international` copies), the other eight "read again" (binding already right). `course_held_v1` false for all ten.
+- Course-scoped Admit now **52a963ff** (links, fees, intakes, deadline; uniadmit route as in d2952669): links 2 filled (080605G, 107556H), 1 replaced (020358D), 4 held `LAYER4_PENDING`, 3 held `LINK_REPLACED_REJECTED_OR_HELD`; fees and intakes still reading at 06:55. Live links 332 → 334; fees 321 and dated starts 160 unchanged so far.
+- No on-demand window opened; 0 Firecrawl credits.
+- Next: record 52a963ff's fee and intake outcome; the 56 Handbook-only courses (2027 Handbook copies print the code; a study page is the reader's source for fees and starts, so check each for a study page before binding the Handbook).
+Signed: COORD-S1
+
+### COORD-S1 hourly, loop 16 (26 Dec 2026, 07:19–07:32 AEDT)
+- **52a963ff settled (20:02 UTC, 07:02 AEDT):** links 2 filled, 1 replaced, held `LAYER4_PENDING` 4 and `LINK_REPLACED_REJECTED_OR_HELD` 3; fees read 363, filled 0 (no fee newly proved on the 10 rebound courses); intakes read 363, held `NO_INTAKE_ROW` 4 and `READER_CORRECTION_NEEDED` 3, filled 0; deadline held 20 (`MAPPING_NOT_ACTIVE`, `EQUIVALENCE_NOT_CLEAN`).
+- Live (440 active): links 334, 2027 international fees 321, dated 2027 starts 160, India and Nepal entry rows 0. Unchanged this hour.
+- Of the courses with no dated 2027 start: coursework 53 Handbook-linked, 88 no link, 80 study-page linked; research 14, 12 and 33.
+- **Site map of the course finder (window 35eab095, 07:26 to 07:28, 1 Firecrawl credit):** `ondemand_site_map_v2` on study.unimelb.edu.au, `/find/courses/graduate` and `/undergraduate`, map c3b4ee48: 49 addresses, all already stored or bound, or pages that are not CRICOS courses (Graduate Diploma in Counselling, Master of Clinical Ultrasound, Master of Education in Evidence-Based Teaching have no Melbourne CRICOS course). The earlier map's 25 unstored addresses are majors (not courses) plus three graduate pages with no matching course. Nothing captured, nothing rebound.
+- Track 2 unchanged: no AER shape binds Melbourne's entry rows by degree title (Needs PA (26)); no board-to-country key (S1-Build 06:46, item (54)).
+- Next: take the 53 Handbook-linked coursework courses from their 2027 Handbook copies (the Handbook prints the code but not the international fee or start, so check what the reader returns before binding); list those with no own-site page printing their code as not advertised by their own code, still on CRICOS; the 80 study-linked coursework courses with no dated start are mostly undergraduate tabs read in the domestic view and "Start Year (February 2027)" with no day (Rule B).
+Signed: COORD-S1

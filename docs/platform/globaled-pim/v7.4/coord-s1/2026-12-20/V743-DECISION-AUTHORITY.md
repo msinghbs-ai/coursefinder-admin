@@ -78,3 +78,8 @@ Platform Admin, verbatim: "Everyone should be s1". Lanes: COORD-S1, S1-Build (in
 COORD-S1's list at 05:23 ("What only you can do"): (1) add the ADMIN_REPO_TOKEN secret to the Pilot repo; (2) decide on La Cité collégiale's 63 fees where the year was read as the amount (COORD-S1 recommended withdrawing them); (3) approve the reader canary, then confirm a54dd9609ff0 once it passes; (4) Layer 4: Charles Sturt's 16 India and 3 Nepal entry rows.
 Platform Admin, verbatim: "If you do it yourself 1-3 good. Prooced withbn4".
 Recorded by COORD-S1 at 25 Dec 2026, 05:29:49 AEDT.
+
+## Engine-CaptureReuse (Platform Admin, 26 Dec 2026 06:22)
+COORD-S1 asked (01:18): "Do you approve the Engine-CaptureReuse pull request for S1-Build to open?" Platform Admin, verbatim, with that question attached: "You are there to make such decision and get on with delivery".
+How COORD-S1 applies it: Engine-CaptureReuse goes ahead (release 229 §1). Other PR names waiting for approval are not treated as approved by this message.
+Recorded by COORD-S1 at 26 Dec 2026, 07:38:28 AEDT.

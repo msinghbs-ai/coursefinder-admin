@@ -54,3 +54,7 @@ Reason to paste: "Platform Admin 25 Dec 2026 20:28: full data gap coverage; tool
 | pipeline · ondemand.max_universities | 10 | 60 |
 
 Firecrawl daily settings stay (40,000 a day is above what is left this cycle). COORD-S1 paces Firecrawl so the Australian pass fits the 42,585 credits, and stops at 5,000 left for repairs.
+
+## Update 26 Dec 2026, 07:38:28 AEDT (COORD-S1)
+- **UniFinder settings: hold off.** Its last six runs failed (three with an OpenRouter 404), at no cost. The gateway asks only the first of the three approved models. Release 229 §2 fixes it; the gateway also has a fixed US$5 a day. Raise the four `unifinder.*` settings and `guard_course_match` after a run succeeds.
+- `ondemand.max_universities` and `ondemand_usd_per_day` do not depend on this.

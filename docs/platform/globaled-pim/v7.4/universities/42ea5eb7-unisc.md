@@ -445,3 +445,17 @@ UniSC entry 2027 A449:L896 appended and exact readback: 444 unique rows (148 cou
 **Lesson:** 22 Dec 2026, 05:15:48 AEDT · AE-92 UniSC academic entry: 2027 fee schedules may still list archived/teach-out registrations; distinguish continuing fee liability from new-entry eligibility. 080426M teach-out/current page prints 116689J; old engineering codes differ from consolidated 120806H/119891E. Numeric CRICOS can be present in raw heading and D74 identity despite page_text codes=[] (0101332, 0101885/6); use exact signed identity, not an empty structured list. No provider-country conversion over course prerequisite, HDR or mobility. 84/84 strict gaps classified; no typed reader/activation or admission.
 
 **CLOSED with blockers**: strict 64/148 unchanged, every strict gap reason and owner recorded, every country/scope independent, no own draft; no academic-entry active reader (B6 engine route unmet). Do not report switched on or filled. Reopen only when B6 typed route, eligibility or current source/identity owner resolves. Next board row 34 The University of Notre Dame Australia, academic entry only. 
+
+## S1-UniAdmit run (STARTED 26 Dec 2026, 03:01 AEDT; open)
+| Field (148 active) | Before | Open because |
+|---|---|---|
+| 2027 fees | 126 | closed or held programs, exchange and study abroad |
+| Courses with a dated 2027 start | 102 (203 rows) | session courses in Admit now 25001ef3; held and closed programs |
+| India and Nepal | 0 | printed on copy 3508b9dd as headings and bullets; no rule key reads it |
+| English / entry / delivery / links / deadlines | 143 / 79 / 108 / 107 / 3 | wait for the B6 and B7 routes, or for the 38 holds |
+
+- Start dates v31 is switched on (v26 plus Sessions 1, 3, 4 and 5). Fees stay on v26. v27 to v30 are retired. v29 dated Session 2 as 26 April; the calendar also says classes start "Monday 27 April 2027" (a Tuesday), so no day is proved. Nothing was written from v29.
+- 059557J and 085715F: their own pages say the program is not currently open for applications.
+
+### Closed, 26 Dec 2026, 03:59 AEDT
+Admit now 2b0307ae settled and wrote 2 starts: 073869J 8 March 2027 and 088886G 12 July 2027, both checked on Website and Zoho. Courses with a dated 2027 start 102 to 103; start rows 203 to 205; fees 126 unchanged. Correction: v31 was switched on at about 03:28. Still showing beside the new rows: an undated "March" row on 073869J and an undated "July" row on 088886G (left for COORD-S1). Open items are in the CLOSED line of the same time in LANES-TO-S2-BUILD.md.

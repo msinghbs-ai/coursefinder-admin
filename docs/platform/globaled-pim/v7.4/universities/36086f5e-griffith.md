@@ -261,3 +261,30 @@ Switched on: fees v15, intakes v31 (no configuration change was needed).
 - On-demand window 917144fc: opened 00:23:17, closed 00:24:37; 15 pages stored, 15 Firecrawl credits.
 - Page not found on the university's own site: Graduate Diploma of Flight Management (099490C), Graduate Diploma of Early Childhood Education (117116E, address tried), Bachelor of Child, Youth and Family Practice (0101980, address tried).
 - Advertised, so not for archive: 090585B, 114026J.
+
+### Update 01:03 AEDT, 26 Dec 2026
+- Switched on: fees v15, intakes v33 (00:56; test job 35eaab1f, domestic controls 3d02d36a). v31 is kept until the queued runs settle, then retired.
+- **Deadlines: no general closing date to admit.** The university accepts applications all year and prints only recommended months. Read, waiting for a reader change (closing date on the line below its label):
+
+| Course | Trimester 1 applications close | Evidence |
+|---|---|---|
+| 062206F Doctor of Philosophy | 28 December 2026 | 22a8d2b7 |
+| 005100M Master of Philosophy | 28 December 2026 | 9f39e257 |
+| 117151B Master of Health and Medical Research | 28 December 2026 | bd0d5057 |
+| 082410C Doctor of Education | 4 January 2027 | 06b61cad |
+| 083101G Master of Education and Professional Studies Research | 4 January 2027 | 64a7edad |
+| 085930K Master of Science | 4 January 2027 | 493c17ac |
+| 062441F Doctor of Visual Arts | 4 January 2027 | 0047b476 |
+
+- Research intakes 2027 (22 February, 19 April, 5 July, 11 October; copy d817a003): QUESTION 5 to COORD-S1.
+- Scholarships: no on-demand route (waits for B7).
+
+### CLOSED 01:54 AEDT, 26 Dec 2026
+| Field (276 active) | Before | After |
+|---|---|---|
+| Dated 2027 start rows | 334 | 495 |
+| Courses with a dated 2027 start | 253 | 253 |
+| 2027 international fee | 254 | 254 |
+| English | 275 | 275 |
+
+Start dates v33, fees v15; v31 retired. Open: 103741F (Admit now 46312120), 7 closing dates, research intakes (no numbered dates printed), India and Nepal, 13 delivery modes, scholarships, Layer 4 links.

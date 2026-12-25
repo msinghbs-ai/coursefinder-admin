@@ -106,3 +106,29 @@ Retained original audit 31/32 literal normalised; 068972G domestic STAT row a0a6
 Proof: initial 64 distinct 44 current re-reads a9f8fa09/ff60cde4/4debbbe6 +20 reused; additional 39 latest distinct 13 fresh 64426b06 +26 reused; 4 wait 2beee999 4/4; d889fd0d from existing current a1c68b0b separately reused. Fresh 6 course copies fields_v1 cf44c354-4f15-4406-aea7-2b9c72fb658d done6/6 diagnostic only. 7 captured and 1 refused = 11 child credits, 2 windows 6e1145ee and 456f1252 closed, 45453 Firecrawl left and OpenRouter US$68.72 unchanged; no AI. No capture refusal bypass. Refind preview36 only no apply; misleading already_proven for Insight/fees, course link owners informed. Google Sheet readback 208/208 ranges, 138 existing A:I preserved; 201 course-country decisions (67 each India/Nepal/global), three provider leads. Entry tab rows60–197 and 201–267, main E6:J6 / notes343, index G30. B6 addendum 72ae2ca87b31b667cca98ea8b4d8a903781254bd.
 
 Lesson: CSU AE: actual live central link points older-named matrix, with 29 exact active codes but leading zero lost and Environmental Science different CRICOS; source-only 354b4f6d says no table despite four outlines. Preserve named IN board columns, two Nepal scales, IB and UK A-level separate, N/A/competitive/minimum and extra criteria; don't infer current 2027 edition. Fresh 7s page wait recovered exact 120704C ed513558 (1/4), other three shells lack selected year/code/entry. Do not retry same shell; use exact signed selected scope, not Insight/fee code or unrelated exit/parent. No typed B6 admission.
+## S1-UniAdmit run (STARTED 26 Dec 2026, 01:18 AEDT; still open at 01:31)
+Switched on: fees v19, start dates v21 (test job 876d9fff), English v7.
+
+| Field (67 active) | Before | Open |
+|---|---|---|
+| Dated 2027 starts missing on their own page | 0101014 (1 March), 120703D and 120704C (1 March, 12 July) | Admit now 66932b29, then a second run on v21 |
+| Links held in Layer 4 | 12 courses | a person decides; 068869G and 119743F have starts and fees ready on copies a175b8cf and 4d8057d2 |
+| No usable stored copy | 010599C, 012005G, 077426D, 107952G, 117250K, 117252H, 117253G, 068968D | the page's course panel did not load |
+| India and Nepal | 16 and 3 rows proposed in Layer 4 | needs the Platform Admin (COORD-S1's list) |
+
+- 120703D: rebound to its own page (copy d889fd0d), then set back to the fee list address with status mismatch at the next cycle. To be repaired after Admit now settles.
+- On-demand window ca727b79: closed; 28 pages stored, 29 credits (see STORED-FIRST in the lane mailbox).
+
+## S1-UniAdmit run CLOSED (26 Dec 2026, 02:27 AEDT)
+| Field (67 active) | Before | After |
+|---|---|---|
+| Dated 2027 start rows | 72 | 76 |
+| Courses with a dated 2027 start | 31 | 34 |
+| 2027 fees | 53 | 53 |
+| English / delivery / links / entry / deadlines | 57 / 49 / 47 / 4 / 0 | unchanged |
+
+- Written (4): 0101014 1 March; 120704C 1 March and 12 July; 103015C 1 March (copy 9f54b41d).
+- Switched on: fees v19, start dates v21, English v7. Retired: v15, v20.
+- 120703D is on an open remediation hold (this corrects the note above, which said it would be repaired). No further change until a person lifts it.
+- 0101020 Bachelor of Communication: fee list prints 101020 and AUD 29,040. No zero is added by hand.
+- 057781F and 029254F 12 July 2027 are online only on their own page; 029254F lists only partner campuses in China.

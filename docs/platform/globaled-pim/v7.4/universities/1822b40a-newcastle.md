@@ -224,3 +224,19 @@ Raw current build c769bd8e2940 `a6577f3d-46c5-435e-957e-9c211949c4a3` 8/8. Saved
 | 118244M | 6b5091b7-3364-4c86-98ef-cf68d7b5670e | no native AER | Current signed own code; course-specific entry/edition/audience need proof, not generic link | 18f37df1 | Own code present, source may have only link to entry section/handbook; no signed typed country clause or proof. |
 | 119422A | 674b3327-106f-473a-8a64-6d1ed4ff0795 | no native AER | 2027 international exact two programme CRICOS, explicit nomination variant | 3a8df615 | Signed GPA2.0/4.0 or equivalent plus individual subject prerequisites; exchange nomination/approval, preserve distinct programme identities. |
 | 119423M | 52ec44fc-560c-4d99-81db-e6725f332ded | no native AER | 2027 international exact two programme CRICOS, explicit nomination variant | 3a8df615 | Signed GPA2.0/4.0 or equivalent plus individual subject prerequisites; exchange nomination/approval, preserve distinct programme identities. |
+
+## S1-UniAdmit check of a closed university, 26 Dec 2026, 05:04 AEDT
+COORD-S1 closed Newcastle on 24 December (247 active; 2027 fees 225; courses with a dated 2027 start 192, 402 rows; English 236). I compared live values with the stored pages instead of repeating the passes.
+
+| Check | Result |
+|---|---|
+| English | 172 of 173 printed IELTS scores match; the other page (117172H) prints a blank |
+| Start dates against the international section | 160 pages: 130 agree, 25 have a start the section does not offer, 3 are missing "Midyear", 2 are Online campus views (022956K, 102238G; not judged) |
+| Pages bound in the domestic view | 10 with a live start (018786B, 111382B, 113053C, 116244E, 092849M, 088062C, 032765A, 111304E, 003693G, 096509K): no international section to check; open |
+
+Mapping v56 active for start dates: international section only, plus "Midyear". Admit now cc595fb8 running. The 25 wrong starts are with COORD-S1.
+
+India and Nepal: the 2027 South Asia prospectus (a0eaf6cf, pages 67 and 68) prints scores per degree and board; no mapping shape reads it (RULE 0 §4 line, "AER-CourseByBoardGrid").
+
+### Result, 26 Dec 2026, 05:33 AEDT
+Admit now cc595fb8 settled: 3 written (21 June 2027 on 079533G, 079631E, 114390M), checked on Website and Zoho.
