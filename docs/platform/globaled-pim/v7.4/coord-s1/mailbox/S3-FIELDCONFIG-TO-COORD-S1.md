@@ -3906,3 +3906,23 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 10:29:31 AEDT · restart · Flinders University: reconcile release 135 receipts, current coverage and fee configuration against the AU53 hold.
+
+
+PROGRESS 26 Dec 2026, 10:33:01 AEDT · Flinders University · FC-56 release 135 readback
+- 8/8 restored international amounts independently verified in canonical, Website v3 and Zoho v3, with matching receipt lineage 447036–447042 and 447047. COORD loop 6 closure #5093 stands.
+- Mandatory reports: 29 AU53 reader exceptions, Flinders absent; 477 active, gaps links 114, fees 176, intakes 298, deadline 476, English 30, academic entry 289, description 262, duration 0, campus 1, delivery 85. Sheet FC-56 verified at A759:L759 and J17 on Field Configuration AU53.
+- Only class-2 fee gap is 121362A. Draft job 72855e3d proof 110996 used faeccb66. Own bound 85a7505e returns no_match under v30. Release 234 applies; preserve v35 as a regression case and take the fee through the governed proof path when eligible.
+
+RESULT: Flinders fees — eight release-135 corrections verified in canonical, Website v3 and Zoho v3. 121362A traced to draft job 72855e3d. New Admit now gain 0.
+NEXT: Flinders, resolve 121362A current-copy audience proof and v35 disposition. UTS is next in FC-47 after lane closure.
+RESTART LINE: Flinders University | fees/links closure reconciliation | fees v30, intakes v39 current; v35 regression draft | 72855e3d; release 135 reversals 447036–447042 and 447047 verified | release 234 hold and current-copy audience proof for 121362A | reconcile v35 disposition and 121362A under current gates before claiming UTS
+LESSON: Verify the current fee by course, year, audience and amount alongside reversal receipts and both consumer payloads. After later governed fee work, seven of eight correct active Flinders rows use different IDs from the original receipt’s prior row. Do not reverse an already settled receipt to recreate an old row ID.
+Finished: 26 Dec 2026, 10:33:01 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
