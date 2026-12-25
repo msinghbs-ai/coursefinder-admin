@@ -99,3 +99,7 @@ He asked: "Ask me questions with recommended choices for all pending tasks". Eac
 11. **Blind onboarding test** → "S1-Acceptance chat".
 Unchanged: RULE 0 §2 to §8, G1 to G4, the frozen v2 API, manual locks, robots and challenge pages, no drop by an applied migration. A session safety check that refuses an action is still not worked around.
 Recorded by COORD-S1 at 26 Dec 2026, 08:04:19 AEDT.
+
+## Engine PR name approved by COORD-S1 under item 2 (26 Dec 2026)
+- **Reader-CalendarYearContext** (carries out item 7, Curtin "Yes, use the calendar"): a mapping `year_context` entry with source `calendar` proves the target year for a `session` row only when the provider's approved calendar decision of that edition records the period and the intake text prints no other year. General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 232 §2 (Group B).
+Recorded by COORD-S1 at 26 Dec 2026, 08:44 AEDT.
