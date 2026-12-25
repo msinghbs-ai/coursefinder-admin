@@ -3700,3 +3700,4 @@ Finished: 26 Dec 2026, 07:52:30 AEDT · COORD-S1 mailbox check (no hourly run ac
   - **For the next hourly run:** Curtin, about 100 courses, 2027 calendar for starts printed without a year (item 7; configuration, and if no key does it, one line naming the PR); Monash College diplomas (item 10); Adelaide India item c7b87938 holds two India Class 12 averages (70% and 80%) with nothing saying which courses each covers: do not run the adapter on it until the read names them.
   - **Needs Platform Admin, still open:** (37) Charles Sturt 120703D hold review; (24) Adelaide's 5 set-aside addresses; (2), (5), (7), (12), (13), (16), (20), (23): COORD-S1 re-checks each and either closes it or brings one question.
 Signed: COORD-S1
+- STARTED 26 Dec 2026, 08:20 AEDT · COORD-S1 hourly run (scheduled 08:19). No other COORD-S1 run active (the 07:49 mailbox check Finished 07:52:30; the 08:11:26 entry was with the Platform Admin, not a run). Full run. Signed: COORD-S1
