@@ -1290,3 +1290,8 @@ Signed: COORD-S1
 
 ## Swinburne, 25 Dec 2026, 16:49 mailbox check (COORD-S1): where a refused capture says why
 - **Read Firecrawl's own reason in `pipeline.firecrawl_calls.error` before calling a refused capture a route fault.** The crawl row keeps only `FIRECRAWL_NOT_ACCEPTED_500`; the call row says "Action(s) failed to complete … Error in action N: Element not found". Action 0 failing on a click-only step, or action 1 after a completed wait, means Firecrawl took the request and the selector is not on the page as rendered: a mapping change for the university's configuration, not an engine P0 and not a reason to retry (S1-Build, 16:32, calls 164697 to 164702).
+
+## Inventory review, 25 Dec 2026, 17:19 hourly run (COORD-S1): a class follows the caller's reviewed class
+- **Check each caller's own class in the reviewed inventory before accepting "CORE because something calls it".** Two of S1-Build's proposals named a caller that is itself RETIRE in the reviewed copy (`gap_controller_tick_v2` for `gap.pair_error_sample`; `gap_reevaluate_v2`, `unifinder_candidates_v1` and `brain_fee_schedule_step_v1` for `gap_cause_changed_at_v1`). An object called only by retiring objects retires with them; one live CORE or CONFIG-SOURCE caller keeps it.
+- **A function name inside a comment is not a caller.** `fee_schedule_copy_form_ok_v1` "names" `brain_fee_schedule_step_v1` only in a `-- CF-247 s2169` comment; a plain text search of `pg_proc` counts it as a caller. Read the line before classing.
+- **Retiring an object that a kept object still calls must re-point the caller in the same change.** `svc_entry_matrix_next` is RETIRE but `governed_aer_close_snapshot_v1` (CONFIG-SOURCE) still calls it; the cutover PR must change both together.
