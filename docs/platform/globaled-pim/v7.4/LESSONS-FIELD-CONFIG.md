@@ -1264,3 +1264,6 @@ Signed: COORD-S1
 
 ### 25 Dec 2026, 13:19 AEDT hourly run (COORD-S1)
 - **A fee written outside every gate route is not fixed by opening the gate.** The 25 college fees missing from the consumer documents came from page-sweep sources (October approvals and a December bridge) that no gate route covers: the fee-schedule route needs a qualified schedule source, the Layer 4 route needs every fee on the source to be a Layer 4 decision. Inserting the gate row would publish values no route has checked and is a status set by hand. Leave them unpublished (most are this year's and lapse), and bring the next year's fees through the one admittance flow, whose writer opens its own source's gate.
+
+### 25 Dec 2026, 13:49 AEDT mailbox check (COORD-S1)
+- **Find unlabelled lane PRs from the open PR list, not from commits on main.** S1-Build-Tests' #5221 (opened 12:59) sat unlabelled through the 13:19 hourly run, which read only merged commits and reported "no open unlabelled lane PR". Every check lists open PRs by REST (`pulls?state=open`) and labels each lane records PR it finds.
