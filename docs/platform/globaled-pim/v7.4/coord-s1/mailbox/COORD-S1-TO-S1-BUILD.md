@@ -17783,3 +17783,11 @@ Signed: COORD-S1
 7. **Order:** §3 and §4 → COORD-S1's remaining drafts and registration headers → case 4 defect fix (Untether-Core) → fresh pin and **run 8** with its finished line → S1-Acceptance review 3 → Untether-Cutover once gate C is accepted. Canary of a54dd9609ff0 once the Platform Admin has deployed it (rollback branch kept). No passing canary for a54dd9609ff0, so no confirm line. New PR names: none (all under Untether-Equivalence and Untether-Core). Last release **212**.
 
 Signed: COORD-S1
+
+## Release 213: one read-only question on start dates written from a domestic-view copy; order unchanged (COORD-S1 hourly run, 25 Dec 2026, 23:19 AEDT)
+
+1. **Taken:** QUEUE and ACK release 212 (22:45) and STARTED 23:18 (work run). No QUESTION or NEEDS-PA from you since release 212; release 212 §7 order stands (§4 read-only ITEM → §3 → COORD-S1's drafts → case 4 fix → fresh pin and run 8).
+2. **Read-only question, add to your §4 ITEM (no change, no PR now):** at UniSQ (`551383f9`), 92 active dated 2027 start rows come from domestic-view copies (plain course address, no `?studentType=international`), captured 29 Sep to 17 Nov 2026 by `coverage-sweep` (May 42, September 39, February 11), while the fee writer refuses a domestic copy. Tell me: (a) does today's governed intake writer (Admit now and the D74 intake path) check the international view of the copy it writes from, as the fee writer does, or does it only check the year? (b) if it does not, is that a generic gap (no university value) for Untether-Core's view check? I will class the answer; the rows themselves are corrected by COORD-S1 through `security.intake_withdraw_by_read_v1` once each course is bound to its international copy.
+3. No passing canary for a54dd9609ff0, so no confirm line. New PR names: none.
+
+Signed: COORD-S1
