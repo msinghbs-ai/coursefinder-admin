@@ -3691,3 +3691,4 @@ Finished: 26 Dec 2026, 07:34 AEDT · COORD-S1 hourly run (release 228: S1-Accept
   - **Liveness:** S1-Build alive (STARTED 07:16, RESULT 07:46).
   - **Needs Platform Admin:** nothing new. Unchanged from the 07:31 hourly entry: (54) to (51), (50) (checked at the next hourly run on #2572's new head), (49) and the rest listed there.
 Signed: COORD-S1
+Finished: 26 Dec 2026, 07:52:30 AEDT · COORD-S1 mailbox check (no hourly run active; no S1-Build QUESTION or NEEDS-PA; release 230: S1-Acceptance's skipped-table header case closes in #2572 before the pin, new head needs its own harness; no new LIVE line, no lesson; S1-Build alive 07:46; nothing new for the Platform Admin; records #5433 merged a61e484 at 07:52:06 and read back against main)
