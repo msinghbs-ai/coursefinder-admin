@@ -1615,3 +1615,5 @@ NEXT: UNSW Sydney academic entry (224 live broad gaps; materially changed active
 RESTART LINE: Adelaide (AU53 53/53 reasoned; actual activation incomplete) | academic_entry India/Nepal/global | preserve v22 draft; fees/intakes v25 untouched | source-only 994bd24c 3/3+dcbc789b 1/1+1c5748a2 1/1+8a84cb11 1/1 | B6 LIVE typed saved-case/first-fill/correction; registry/Layer4, selected international & singleton index | next UNSW 224 (changed active registry), then Swinburne 204; no unchanged replay
 LESSON: NEB Note B requires additional SAT/ACT/AP, never direct NEB alone; exact course override precedes provider minimum; URL /int/ is not selected audience and progression GPA is not admission. Count archive receipts only.
 Finished: 22 Dec 2026, 14:10:39 AEDT
+
+STARTED 26 Dec 2026, 09:54:27 AEDT · restart · refresh mandates, live academic-entry coverage and latest changed dependency; India, Nepal and global separately.
