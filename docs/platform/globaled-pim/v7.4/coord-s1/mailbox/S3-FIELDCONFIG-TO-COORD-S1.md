@@ -3928,3 +3928,25 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 10:46:40 AEDT · restart · Flinders University: check release 234 and current-copy audience proof for 121362A, reconcile v35 disposition and refresh the AU53 reports.
+
+
+PROGRESS 26 Dec 2026, 10:54:13 AEDT · Flinders University · FC-57
+- Live Flinders International panel for 121362A shows annual indicative 2027 A$23,800 FFP, Domestic A$4,940 CSP. Official schedule 36ecb7e1 omits the exact course (signed PDF and page text); retained controls 107693K and 094009B agree with schedule and current rows.
+- Evidence-only toggle capture aabcc1ac, crawl 3635cac8, used one credit (42,507 remaining). Signed page text ba5fad7b flattens both panels. Exact v30 fields test 93cad7d5 gives no_match; v35 remains regression evidence only.
+- Both AU53 reports ran: 29 reader exceptions and unchanged Flinders coverage (477 active; fees 176 gaps). Sheet row 760 and summary J17 verified. Release 234 remains in force at last check. No admission or new activation.
+BLOCKER · Flinders University · fees · 121362A · signed audience proof missing · aabcc1ac / ba5fad7b / 93cad7d5: toggle capture signed text retains both panels; current v30 gives no_match · S3-FieldConfig · resume with an audience-isolated signed source or a configuration that passes the amount-to-audience controls
+HANDED-ON 26 Dec 2026, 10:54:13 AEDT · Flinders University · next: resume exact 121362A proof, v35 disposition and lane closure before claiming UTS.
+
+RESULT: Flinders fees. Verified A$23,800 in the live international panel for 121362A. Evidence-only toggle capture and v30 test found no signed fee proof. Gain 0.
+NEXT: Flinders, resolve signed selected-panel proof and v35 disposition. UTS follows closure.
+RESTART LINE: Flinders University | fees 121362A | active fees v30/intakes v39; v35 regression only | toggle copy aabcc1ac, page-text ba5fad7b and v30 fields 93cad7d5 | release 234 and signed amount-to-audience proof | resolve the selected-panel proof and retire unusable v35 through the governed route after the hold, then close lane and claim UTS
+LESSON: A live student-view toggle can prove which amount the university displays while a stored scrape still flattens both audiences. Require signed row-local audience proof before admission.
+Finished: 26 Dec 2026, 10:55:03 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
