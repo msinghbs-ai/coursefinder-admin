@@ -118,3 +118,17 @@ Switched on: fees v19, start dates v21 (test job 876d9fff), English v7.
 
 - 120703D: rebound to its own page (copy d889fd0d), then set back to the fee list address with status mismatch at the next cycle. To be repaired after Admit now settles.
 - On-demand window ca727b79: closed; 28 pages stored, 29 credits (see STORED-FIRST in the lane mailbox).
+
+## S1-UniAdmit run CLOSED (26 Dec 2026, 02:27 AEDT)
+| Field (67 active) | Before | After |
+|---|---|---|
+| Dated 2027 start rows | 72 | 76 |
+| Courses with a dated 2027 start | 31 | 34 |
+| 2027 fees | 53 | 53 |
+| English / delivery / links / entry / deadlines | 57 / 49 / 47 / 4 / 0 | unchanged |
+
+- Written (4): 0101014 1 March; 120704C 1 March and 12 July; 103015C 1 March (copy 9f54b41d).
+- Switched on: fees v19, start dates v21, English v7. Retired: v15, v20.
+- 120703D is on an open remediation hold (this corrects the note above, which said it would be repaired). No further change until a person lifts it.
+- 0101020 Bachelor of Communication: fee list prints 101020 and AUD 29,040. No zero is added by hand.
+- 057781F and 029254F 12 July 2027 are online only on their own page; 029254F lists only partner campuses in China.
