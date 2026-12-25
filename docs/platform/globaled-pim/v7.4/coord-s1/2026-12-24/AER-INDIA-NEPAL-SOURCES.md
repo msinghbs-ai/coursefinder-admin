@@ -23,3 +23,6 @@ Next (hourly runs, one university at a time): Newcastle (country pages), La Trob
 | Deakin | none | | previous-study-academic-requirements redirects to the general entry-requirements page (stored b787bf2d); the country selector needs a capture that selects India and Nepal |
 
 Admit now `aer` `f0d3e7de` (22:23 to 22:25): every source read `ok` in the container, every item held `NOT_PROVEN` (no table mapping yet); filled 0. Next: table mappings, authored by UniFinder (prompt v3) once its route is enabled, or by COORD-S1.
+
+## Curtin (COORD-S1, 26 Dec 2026, 09:33 AEDT)
+Curtin publishes India and Nepal only in "2026 Overseas qualifications recognised by Curtin University" (s30991.pcdn.co PDF), linked from a page headed "Domestic applicants with overseas qualifications"; the `?region=int` view (evidence 8517efe3) serves the same domestic text. No international source found, so no `aer.sources` rule is set. The 4 live rows (CBSE 60%, CISCE 60%, Indian HSC 65%, Nepal HSEB 68%) stay. Platform Admin choice (55): may this list serve international applicants?
