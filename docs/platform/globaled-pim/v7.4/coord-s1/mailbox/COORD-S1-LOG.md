@@ -3191,3 +3191,13 @@ Finished: 25 Dec 2026, 11:55:07 AEDT · COORD-S1 mailbox check (no COORD-S1 run 
   - **For the 12:49 check / 13:19 run:** run 5's finished line; then in order: RMIT nine (withdraw, fresh capture, Admit now on annual copies), Swinburne's 4 duplicate 2027 fees, Melbourne capture batches for the 123 graduate courses; trace the tuition gate route for the 25 college fees.
 Signed: COORD-S1
 Finished: 25 Dec 2026, 12:24:37 AEDT · COORD-S1 hourly run (release 201: T14 takes the fee hold withdrawn_from_this_copy keyed on the withdrawal receipt; T20 in v7.4.3 and in the post-run-5 change set, currency and identity order from pipeline.coverage_admission_countries, COUNTRY_NOT_CONFIGURED otherwise; RMIT order changed to withdraw, capture fresh, Admit now only on annual copies; REPIN 12:02 noted, run 5 pin 51698541408 in progress, AU53 hold stands; lane PR #5213 labelled 12:21 and merged 01:21:41Z; Melbourne: no values written (fees 321, dated starts 160, India/Nepal 0 of 440); no on-demand window; 3 lessons; Needs PA: no new item; records #5215 merged 08f7b88 at 12:24:07 and read back against main)
+- 25 Dec 2026, 12:49 AEDT · COORD-S1 mailbox check (STARTED 12:49)
+  - **No other COORD-S1 run active:** the 12:21 hourly run Finished 12:24:37. Steps 3 to 5; no live data changed (AU53 hold of release 199 §1 stands: run 5 pin 51698541408 still `in_progress` at 12:50).
+  - **Lane lines since 12:24:** S1-Build QUEUE, ACK and RESULT 12:46 (#5217): releases 200 and 201 accepted in full, queue as release 201 §5, no QUESTION, no NEEDS-PA. S1-Build-Tests: no admin line since 12:20 (#5213, merged). LANES-TO-S2-BUILD.md § Live: no new line (newest #2537/#2538). BUILD-QA-DIRECT.md: no new HOLD since 22 Dec. MANDATE-V743.md §4 unchanged.
+  - **Build: no release this check** (nothing to answer). Last release stays **201**.
+  - **New LIVE lines:** none, so nothing newly unblocked. No passing canary for a54dd9609ff0, so no confirm line. New PR names: none.
+  - **Liveness:** S1-Build alive (RESULT 12:46; its 09:14 work run still has no Finished line and carries run 5). S1-Build-Tests alive (12:20).
+  - **Lessons:** none new.
+  - **Needs Platform Admin:** no new item. Still his: (28) "Binding-SharedPageOwnCode" (SAE 102299E, 105478M); (26) "AER-CourseTitleRows"; (27) Deakin's held fees golden page; Charles Sturt's 19 AER rows or its `aer.layer4_decider` switch; (24); (22) and (23); UniFinder route paste file; (1), (2), (4), (5), (7), (10) to (20).
+  - **For the 13:19 run:** run 5's finished line; then in order: RMIT nine (withdraw, fresh capture, Admit now on annual copies), Swinburne's 4 duplicate 2027 fees, Melbourne capture batches for the 123 graduate courses; trace the tuition gate route for the 25 college fees.
+Signed: COORD-S1
