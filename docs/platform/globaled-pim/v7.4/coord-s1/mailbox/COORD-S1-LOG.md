@@ -3617,3 +3617,4 @@ Finished: 26 Dec 2026, 04:28:54 AEDT · COORD-S1 hourly run (release 223: #2569 
   - **Needs Platform Admin:** updated: (44) "FeeSchedule-AmountCellPosition" now also covers case 15 (Federation: 67 two-amount rows with no column header, and 14 one-amount rows that carry only the semester amount and must stay held). No new item. Others unchanged from the 04:27 entry.
 Signed: COORD-S1
 Finished: 26 Dec 2026, 04:55:19 AEDT · COORD-S1 mailbox check (release 224: S1-Acceptance early look taken; draft 43 replaces draft 39 (cell break); draft 41 harness only, out of run 8; case 15 joins item (44); S1-UniAdmit P0 English finding and QUESTION 9 left for the 05:19 hourly; S1-Build alive 04:46; records #5397 merged 4d45d763 at 04:54:55 and read back against main)
+- STARTED 26 Dec 2026, 05:20 AEDT · COORD-S1 hourly run (scheduled 05:19). No other COORD-S1 run active (the 04:49 mailbox check Finished 04:55:19). Full run. Signed: COORD-S1
