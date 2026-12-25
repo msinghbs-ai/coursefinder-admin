@@ -818,3 +818,20 @@ Page pattern, tested read-only, not saved as a draft: `not Australian or New Zea
 **India and Nepal** (rule 497; India f0346484 copy e19b9662, Nepal a9628b1d copy 038f1ed7): a two-column table, "Qualifications" and "Standard Entry". Tried in a local copy of the reader only, nothing saved. India gives CBSE and CISCE 60% and state boards 65%, but Punjab, Haryana and NIOS (70%) are dropped as `unknown_country`; Nepal gives a 65% average and loses the GPA alternative (2.41 or 2.61). Without a skip, Nepal's "Indian post-Year 10" row would be credited to India. A mapping that drops rows is not saved.
 
 **020173B** prints "This course is currently not available to international students".
+
+### Start dates and English, 26 Dec 2026, 04:36 AEDT
+**Answered by COORD-S1 at 04:27:** 116073H 18 October withdrawn; the three online-only fees and the group not in the list stay blank; the four coded rows wait for the fee-list reader.
+
+**Start dates.** Mapping v38 active (v30 without its three month-heading patterns); 38 of 38 ok, job 2c527022. Every live 2027 start was compared with its page's offering grid: all agree except 020173B (3 dated starts, no campus offered). 058150G should gain three dated starts; Admit now bc085322 running. 097601F (Sydney) and 069344F have no 2027 on-campus start on their current pages and were not rebound. Research degrees print "Research Period 1" and "Research Period 2" with no date (000448A, 000449M, 000477G, 119284F); 008627M and 051776G print "Not Offered - Pending Review". The other gaps are held or have no own page.
+
+**English: 17 live scores too low** (default 6.0; own page heading against annex 94ac7908).
+
+| Category on the course page | Courses | Annex, IELTS |
+|---|---|---|
+| AASW-accredited Social Work | 064581M, 084828E | 7.0, each part 7.0 |
+| Nursing | 008620G, 117406F | 7.0, writing 6.5, others 7.0 |
+| NESA-accredited Education | 029635D, 029638A, 064592G | 7.5, speaking and listening 8.0, reading and writing 7.0 |
+| School of Law | 016022G, 016024E, 055675B, 065085G, 069338D, 012209F, 016020J, 052146G, 055749M | 6.5, writing 6.5, others 6.0 |
+| Higher Degree Research/Other | 000441G | 6.5, no part below 6.0 |
+
+**English gaps (16), read, waiting for the B6 route:** 058149M, 058150G, 099083G and 116073H print "Standard" (6.0, no part below 5.5, fe149fae); 099083G is a paralegal course, so the earlier Law question on it stands. 051776G is a research degree (6.5, no part below 6.0). 012927J, 066961E, 088984E, 076006K and 083280M have no own page; six are held.
