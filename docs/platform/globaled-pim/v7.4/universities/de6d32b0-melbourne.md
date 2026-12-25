@@ -166,7 +166,7 @@ Signed: COORD-S1
 - Next: record 52a963ff's fee and intake outcome; the 56 Handbook-only courses (2027 Handbook copies print the code; a study page is the reader's source for fees and starts, so check each for a study page before binding the Handbook).
 Signed: COORD-S1
 
-### COORD-S1 hourly, loop 16 (26 Dec 2026, 07:19–07:50 AEDT)
+### COORD-S1 hourly, loop 16 (26 Dec 2026, 07:19–07:32 AEDT)
 - **52a963ff settled (20:02 UTC, 07:02 AEDT):** links 2 filled, 1 replaced, held `LAYER4_PENDING` 4 and `LINK_REPLACED_REJECTED_OR_HELD` 3; fees read 363, filled 0 (no fee newly proved on the 10 rebound courses); intakes read 363, held `NO_INTAKE_ROW` 4 and `READER_CORRECTION_NEEDED` 3, filled 0; deadline held 20 (`MAPPING_NOT_ACTIVE`, `EQUIVALENCE_NOT_CLEAN`).
 - Live (440 active): links 334, 2027 international fees 321, dated 2027 starts 160, India and Nepal entry rows 0. Unchanged this hour.
 - Of the courses with no dated 2027 start: coursework 53 Handbook-linked, 88 no link, 80 study-page linked; research 14, 12 and 33.
