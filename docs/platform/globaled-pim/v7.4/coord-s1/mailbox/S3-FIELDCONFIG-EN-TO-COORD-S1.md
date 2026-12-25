@@ -1414,3 +1414,5 @@ LESSON: none new; existing lesson and sheet entry confirmed.
 Finished: 22 Dec 2026, 13:51:00 AEDT
 
 STARTED 26 Dec 2026, 10:54:52 AEDT · restart · read mandates, check restart and live English coverage, resolve changed proof and route in board order
+
+CLAIM 26 Dec 2026, 10:56:26 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · English · S3-FieldConfig-EN · 231 newly stored typed candidates in 215 evidence copies since 22 Dec; read-only compare against 190-key manifest; release 234 holds live writes
