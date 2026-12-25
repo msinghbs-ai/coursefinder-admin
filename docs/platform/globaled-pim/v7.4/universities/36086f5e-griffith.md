@@ -240,3 +240,24 @@ Current `page_text_v1` job ec7e5bf7-51e1-4143-b389-3049bd928f18 done 5/5 reader 
 | 121196K | 6ab9c931-28df-421a-a64a-a39ba492a28c | engine/no-route | 78acc63c-ccc8-494b-95f1-3729e0a21127 / 57bd265c63e4be54444829888adf5e0724908f6b54099e162dec45b01230c15a | https://www.griffith.edu.au/study/degrees/bachelor-of-information-technology-bachelor-of-design-1728?location=intl | Own-code signed international page prints country selector, not selected country qualification/minimum rows. B6 typed route + view parity required. | COORD/S1-Build B6 and selected-view capture |
 | 121197J | 3c394c56-0f61-48a6-a938-72d1fb44be6f | engine/no-route | b4ea44ac-e271-4426-93ce-07616b0d7d1c / 0f1d486735757cc9b68b718b8d3e8e56cd70f9bd5ab6b75de0a91315bd897b58 | https://www.griffith.edu.au/study/degrees/bachelor-of-construction-management-hons-bachelor-of-business-1726?location=dom | Own-code signed international page prints country selector, not selected country qualification/minimum rows. B6 typed route + view parity required. | COORD/S1-Build B6 and selected-view capture |
 | 121350E | c26619a6-11fe-476f-8e85-c7653ef61309 | engine/no-route | dfd475a9-3c07-41c0-810e-47192b1d0f58 / 6027134d23abf664bdd7a8a55b2f5b73551251795189b15985fed6bc0990a398 | https://www.griffith.edu.au/study/degrees/bachelor-of-design-bachelor-of-communication-1731?location=dom | Own-code signed international page prints country selector, not selected country qualification/minimum rows. B6 typed route + view parity required. | COORD/S1-Build B6 and selected-view capture |
+
+## S1-UniAdmit run (STARTED 25 Dec 2026, 23:44 AEDT; still open at 00:34 on 26 Dec)
+Switched on: fees v15, intakes v31 (no configuration change was needed).
+
+| Field | Before | At 00:34 | Open |
+|---|---|---|---|
+| 2027 international fee | 254 of 276 | 254 | 22 with no fee: no current own page, exit award, or page not open to student visas |
+| Dated 2027 start (courses) | 253 | 254 | |
+| Dated 2027 start (rows) | 334 | 491 | 5 more expected from Admit now ee1aa448 |
+| English | 275 | 275 | 013051D (ELICOS) |
+| Course entry | 126 | 126 | no change this run |
+| India and Nepal | 1 | 1 | the page's country selector is stored unselected (names the countries, no scores); typed reader needed |
+| Deadlines | 1 | 1 | not worked yet this run |
+| Campus and duration | 276 | 276 | |
+| Delivery | 263 | 263 | 13 courses; waits for the B6 route |
+
+- Admit now: 6c455560 (128 courses, links and intakes; links replaced 50, unchanged 57, held in Layer 4 21; intakes settling), ee1aa448 (10 courses, links, fees and intakes; queued).
+- Rebound by own CRICOS code: 61. By exact unique title: 044347J, 061457F, 032140A, 083392C.
+- On-demand window 917144fc: opened 00:23:17, closed 00:24:37; 15 pages stored, 15 Firecrawl credits.
+- Page not found on the university's own site: Graduate Diploma of Flight Management (099490C), Graduate Diploma of Early Childhood Education (117116E, address tried), Bachelor of Child, Youth and Family Practice (0101980, address tried).
+- Advertised, so not for archive: 090585B, 114026J.
