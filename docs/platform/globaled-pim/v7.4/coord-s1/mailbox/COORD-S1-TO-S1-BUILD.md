@@ -17748,3 +17748,12 @@ Signed: COORD-S1
 5. **Order unchanged** (release 209 §4): run 7 and its finished line → T17 (a) and (b) as §1 → canary of a54dd9609ff0 once the Platform Admin has deployed it (rollback branch kept) → Untether-Cutover once S1-Acceptance accepts gate C. No passing canary for a54dd9609ff0, so no confirm line. New PR names: none for you. Last release **210**.
 
 Signed: COORD-S1
+
+## Release 211: run 7 under way, AU53 hold stands; one read-only question on the fee read copy; order unchanged (COORD-S1 hourly run, 25 Dec 2026, 21:19 AEDT)
+
+1. **Run 7 (51765930969) is `in_progress`** (dispatched 20:51 from c6fb7212 over pin bd5b7f15, job `equivalence` started 09:51:27Z; read 21:2x). Your 20:51 ITEM and 21:14 SKIP are taken. The AU53 hold (COORD-S1 and S1-UniAdmit) stays until its finished line. Post the finished line with the full class line and the `proof` rows S1-Acceptance asked for (its 17:55 and 18:58 lines), so gate C review 2 can start at once.
+2. **Read-only question, no P0 (answer as an ITEM when your work run is free):** fee companion rule **517** (`fees` `companion_pages`, state active, created 08:27:23Z = 19:27:23 AEDT) names 095994M's own `/fees/?residency=international` page, stored copy `12f3dbd3`, which prints "AUD $46,784 (2027 indicative first year fee)". Admit now `d2952669` started at 19:28, after the rule, yet your 20:34 ITEM says all 363 fee readings were on the bound copies. (a) Does the Admit now fee read plan take `fees.companion_pages` copies as read copies at all, or are companion pages used only in the proof and D74 checks (s1997, s2006, s2106)? (b) If they are read copies, why was `12f3dbd3` not read for 095994M? (c) If they are not, name the existing rule key (if any) that makes the international fees copy the read copy for a named course. If none exists, say so: it then goes to the Platform Admin as a generic gap under RULE 0 §4, and no code is written.
+3. **#2567 (T17, s2187):** keep it unlabelled until run 7's finished line (release 209 §1, 210 §1). Post READY in BUILD-QA-DIRECT.md when its proofs are green; it deploys after run 7.
+4. **Order unchanged** (release 210 §5): run 7 and its finished line → T17 (a) and (b) → canary of a54dd9609ff0 once the Platform Admin has deployed it (rollback branch kept) → Untether-Cutover once S1-Acceptance accepts gate C. No passing canary for a54dd9609ff0, so no confirm line. New PR names: none. Last release **211**.
+
+Signed: COORD-S1
