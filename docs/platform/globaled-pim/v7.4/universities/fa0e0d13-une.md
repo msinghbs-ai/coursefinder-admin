@@ -835,3 +835,6 @@ Page pattern, tested read-only, not saved as a draft: `not Australian or New Zea
 | Higher Degree Research/Other | 000441G | 6.5, no part below 6.0 |
 
 **English gaps (16), read, waiting for the B6 route:** 058149M, 058150G, 099083G and 116073H print "Standard" (6.0, no part below 5.5, fe149fae); 099083G is a paralegal course, so the earlier Law question on it stands. 051776G is a research degree (6.5, no part below 6.0). 012927J, 066961E, 088984E, 076006K and 083280M have no own page; six are held.
+
+### Closed, 26 Dec 2026, 05:04 AEDT
+Admit now bc085322: 0 written, 3 held (058150G, shared page printing 058149M first). 020173B has a fresh signed read with no start in it. Values written by this lane: 0; mapping v38 active for start dates. Open items are in the CLOSED line of the same time in LANES-TO-S2-BUILD.md.
