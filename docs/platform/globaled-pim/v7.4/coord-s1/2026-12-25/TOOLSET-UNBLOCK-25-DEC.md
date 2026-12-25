@@ -36,3 +36,21 @@ Reason to paste: "Platform Admin 25 Dec 2026 20:28: full data gap coverage; tool
 ## Account top-ups (the Platform Admin's decision)
 - Firecrawl: one full pass of the 42 Australian universities with re-reads is about 25,000 to 35,000 pages; New Zealand and Canada about 15,000 more. Top up or move to a larger plan so at least 100,000 credits are available this month.
 - OpenRouter: top up to at least US$150 (low-balance warning at US$10).
+
+## Update 25 Dec 23:34 (Platform Admin)
+"Firecrawl we are in 100k plan and lets use open router with this capacity, havnt used it yet."
+- No top-ups. Firecrawl 100,000-credit plan, 42,585 left this cycle: enough for the Australian pass (about 25,000 to 35,000 pages). New Zealand and Canada go into the next cycle.
+- OpenRouter US$50, unused: UniFinder drafts cost about US$0.05 each; 42 universities x 7 fields is about 300 drafts, about US$15. The US$50 covers Australian readers with room for re-drafts.
+- Settings still at old values (checked 23:34). Reduced list sized to the US$50 balance:
+
+| Setting | Now | Set to |
+|---|---|---|
+| pipeline · unifinder.daily_cap_usd | 2 | 25 |
+| pipeline · unifinder.universities_per_run | 3 | 50 |
+| pipeline · unifinder.calls_per_university | 1 | 5 |
+| pipeline · unifinder.sample_pages | 12 | 40 |
+| openrouter · guard_course_match | 5 | 30 |
+| openrouter · ondemand_usd_per_day | 10 | 30 |
+| pipeline · ondemand.max_universities | 10 | 60 |
+
+Firecrawl daily settings stay (40,000 a day is above what is left this cycle). COORD-S1 paces Firecrawl so the Australian pass fits the 42,585 credits, and stops at 5,000 left for repairs.
