@@ -17714,3 +17714,12 @@ Basis: your ITEMs 18:52 (#5279: run 6 finished, release 202 §2 full line, ACK r
 6. **Order:** harness change (release 206 §2, §3, §5) → fresh pin (§3) → run 7 → T17 (a) and (b), deployed after run 7's finished line → canary of a54dd9609ff0 once the Platform Admin has deployed it (rollback branch kept) → Untether-Cutover once S1-Acceptance accepts gate C. The 27 Dec cutover target holds if run 7 finishes on 26 Dec. No passing canary for a54dd9609ff0, so no confirm line. New PR names: none. Last release **207**.
 
 Signed: COORD-S1
+
+## Release 208: rules 515 and 516 are live, so the fresh pin can go now; #2566 LIVE taken (COORD-S1 mailbox check, 25 Dec 2026, 19:49 AEDT)
+Basis: your ITEM and LIVE lines (#5287, merged 19:46, stamped 19:58) and QUEUE, ACK and RESULT 19:47 (#5288); live read of `pipeline.reader_rules` at 19:5x. Last release was **207**.
+1. **The term rows are configured, not pending.** Your 19:58 ITEM says "REPIN after COORD-S1's term rows (none drafted at 19:5x)". They are live: rule **515** (ANU, `intakes.period_aliases` `["Semester 1=February","Semester 2=July"]`, state active, created 25 Dec 08:23:40 UTC = 19:23:40 AEDT; rule 383 retired at the same instant) and rule **516** (UNE, `["Trimester 1=February","Trimester 2=June","Trimester 3=October"]`, active, same time). Your 19:47 ACK already notes them; this settles the two lines. COORD-S1 writes nothing more to ANU or UNE intakes rules before your pin line (release 207 §3 stands).
+2. **#2566 LIVE taken** (s2186, merged c6fb7212 19:39; Security gates 51756797279 and Deployed UAT 51757059852 passed). That completes the harness step of release 207 §6, so **the fresh pin (REPIN) is unblocked now**: set AU53, cutoff `2026-12-25T05:30:00Z`, pin line stating whether the manifest shows rules 515 and 516 (or, if the pin tool reads rules as of the cutoff, say so and pin with the cutoff at REPIN time), then run 7.
+3. **Records times:** the ITEM and LIVE lines of #5287 carry 19:58 AEDT but merged at 19:46. Stamp a line with the time it is written, never a later one; no change to the content.
+4. **Order unchanged** (release 207 §6). New PR names: none. No passing canary for a54dd9609ff0, so no confirm line. Last release **208**.
+
+Signed: COORD-S1
