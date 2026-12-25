@@ -1617,3 +1617,5 @@ LESSON: NEB Note B requires additional SAT/ACT/AP, never direct NEB alone; exact
 Finished: 22 Dec 2026, 14:10:39 AEDT
 
 STARTED 26 Dec 2026, 09:54:27 AEDT · restart · refresh mandates, live academic-entry coverage and latest changed dependency; India, Nepal and global separately.
+
+CLAIM [object Promise] · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · academic_entry India/Nepal/global · S3-FieldConfig-AE · active registry changed 518→610; live broad gaps 316. Untether run 8 AU53 pin 51858854325: read-only reconciliation of existing signed evidence, no activation, capture, rebinding, admission or withdrawal.
