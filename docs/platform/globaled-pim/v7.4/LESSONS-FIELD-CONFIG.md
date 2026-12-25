@@ -1298,3 +1298,9 @@ Signed: COORD-S1
 
 ## Run state, 25 Dec 2026, 17:49 mailbox check (COORD-S1): a green workflow is not the finished line
 - **A workflow run that ends `success` is not the lane's finished line.** Run 6 (`51732563211`) ended `success` at 17:29 AEDT, but the AU53 hold (release 204 §7) is tied to S1-Build's finished line, which reads the case rows and states the gate. Keep the hold, and judge nothing on the run, until that line is posted.
+
+## Gate C, 25 Dec 2026, 18:19 hourly run (COORD-S1): check the column holds the proof before classing on it
+- **Before accepting a class because "the row holds the quote", count the rows where that column is filled.** Release 202 §2 accepted 1,431 (b) rows on the reading that `new_value` was the quote; on run 5 it is filled on 3,330 of 27,370 rows and empty on every accordion, list and English (b) row (the harness fills it from `c1` only). The independent acceptance lane found it. A proof that is not stored is not a proof.
+- **A pin job and the measured run have different run ids.** 51732563211 sealed the pin at 17:29; run 6 is 51740635022, dispatched at 17:35. The 17:49 check called the pin job "run 6 completed". Name a run by the id its finished line will quote, and tie holds to that id.
+- **Printed codes do not make ownership.** Codes printed on a pathway college's pages belong to that college; adding them to the university's ownership facts to make a link match would break GOLD2. When both readers refuse for that reason, the difference is (b), not configuration.
+- **A governed card whose only action is done is retired with its function, not re-pointed.** `admin_governed_action` had one action, done on 27 Oct and refused on a repeat. Re-pointing its snapshot to keep a retiring reader alive keeps dead code; retire both, and keep the task and audit rows.
