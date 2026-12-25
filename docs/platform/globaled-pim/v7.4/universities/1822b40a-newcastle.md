@@ -237,3 +237,6 @@ COORD-S1 closed Newcastle on 24 December (247 active; 2027 fees 225; courses wit
 Mapping v56 active for start dates: international section only, plus "Midyear". Admit now cc595fb8 running. The 25 wrong starts are with COORD-S1.
 
 India and Nepal: the 2027 South Asia prospectus (a0eaf6cf, pages 67 and 68) prints scores per degree and board; no mapping shape reads it (RULE 0 §4 line, "AER-CourseByBoardGrid").
+
+### Result, 26 Dec 2026, 05:33 AEDT
+Admit now cc595fb8 settled: 3 written (21 June 2027 on 079533G, 079631E, 114390M), checked on Website and Zoho.
