@@ -558,3 +558,5 @@ CLOSED · RMIT University (RMIT) · 22 Dec 2026, 11:47:25 AEDT · cumulative gai
 
 
 CLAIM 22 Dec 2026, 11:47:25 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · all university, course, entry and scholarship fields · S3-FIELDCONFIG-2
+
+STARTED 26 Dec 2026, 10:39:40 AEDT · restart · Monash University · resumed the claim and request from Admin #4605–#4607 and the Monash record. Checked LANES § Live first. Read-only reconciliation under release 234. Western Sydney remains with COORD-S1 under FC-40.
