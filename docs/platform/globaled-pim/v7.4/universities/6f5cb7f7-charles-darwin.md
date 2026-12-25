@@ -492,3 +492,12 @@ All three scope gaps on each course have the same precondition: exact own 2027 i
 - BLOCKER · Charles Darwin University · academic_entry · 112 retained strict-course scope gaps (not additive to 63 initial gaps) · no-route + layer4 · 515512cb/2cbc2c4b/3512eece/81f5c312/b1580c47, alternate 3e7593b1 and fields aac87aa2 · COORD/B6 and Layer4 · exact proof of course-level prerequisites, alternatives, country, grade scales and audience; review 38 flagged retained rows, never manually withdraw. 24 lack exact original match; 109632G has alternate current VET source. 0100739 bound shared pattern outside_url_pattern main lane.
 - **Sheet:** Charles Darwin entry 2027 A696:L1139 444 per-scope rows (36×3 and 112×3); previous 27×3 AE-87 kept. Charles Darwin 2027 A433:L469 36 action rows plus dated lesson. Field Configuration AU53 G31 only; read back all 444+37 cells rows exact, G31 exact, H31 and remaining A31:L31 preserved. No sheet link publicised.
 - **Next:** operationally closed with recorded blockers; no newly opened AE draft, no module switch, no receipts, no gains. COORD review closure and assign lifecycle/retained correction case; reopen exact cases when B6 LIVE or verified source changes. Next lane row 29 Edith Cowan University. Do not retry unchanged blocked routes.
+
+## S1-UniAdmit run (STARTED 26 Dec 2026, 05:33 AEDT; open)
+Before: 175 active; 2027 fees 142; courses with a dated 2027 start 120 (287 rows); English 164; links 154; India 1, Nepal 0.
+
+- **Audit against the newest stored pages (150 courses):** fees 131 of 136 agree; starts 111 of 117 agree. Wrong starts reported: 112399G, 107550C, 112161G (July). Missing a 15 November Summer Semester start: 003847F (own code printed); 0101693 and 060254C are old codes whose page belongs to a newer course.
+- **Fees:** mapping v13 active for fees (TAFE wording); 107364E and 109632G rebound to their 2027 page; Admit now 8293428e running. 112161G held `year_not_associated`.
+- **Old codes:** 0102122 (118544K), 058608M (114022B), 109439H (116328A), 0101691 (116327B), 103122M (116326C), 109437K (118227A), 103124J (118951F), 108290K (118256G), 0101029 (118220H), 0101041 and 108296D (118219A), 0101375 and 110435B (116458B). The code in brackets is the one the page prints, already an active course.
+- **English:** the 22 December finding (LESSONS, EN CDU P0: 30 courses with a generic PTE or TOEFL score that conflicts with their page) still stands; there is no route to write English (B6).
+- **India and Nepal:** table mapping v2 (trial) reads CDU's own entry page; `aer` run 9f3c98f0 queued.
