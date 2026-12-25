@@ -1642,3 +1642,4 @@ LESSON: CRICOS restoration changes denominator, not admission; signed own-code f
 Finished: 26 Dec 2026, 10:08:52 AEDT
 
 STARTED 26 Dec 2026, 10:49:11 AEDT · restart · refresh mandates, live academic entry coverage and next changed university after previous restart; India/Nepal/global independently.
+CLAIM 26 Dec 2026, 10:51:37 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · academic_entry India/Nepal/global · S3-FieldConfig-AE · live coverage 192 broad gaps; reconcile changed evidence, B6 route and pinned run 8 live-write hold.
