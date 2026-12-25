@@ -257,3 +257,6 @@ FIELD-PICTURE.sql has no English classes; the exact 238-course snapshots and all
 - **Changed names, not merged:** Deakin sends 109271E's address to Bachelor of Fine Arts (121009G) and 114005C's to Master of Humanitarian, Development and Disaster Studies (121190E). The titles differ, so both old codes stay active.
 - **Discontinued:** one of the two Writing and Literature international addresses (083987J, 083988G) leads to Deakin's "Discontinued course" page and the other to a domestic page with no fee.
 - **Starts:** 20 correct semester dates live; 30 wrong trimester dates wait for COORD-S1.
+
+## CLOSED by S1-UniAdmit, 26 Dec 2026, 07:47 AEDT
+Active 236, 2027 fees 205, courses with a dated 2027 start 183, English 229, links 208, India and Nepal 0. Intakes v22 and fees v19 are active. All ten semester courses show only their v22 dates on Website and Zoho. Open: India and Nepal (B6 or B7 route), six English scores shown too low (item 53), about 27 courses with no own-code page.
