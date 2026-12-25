@@ -518,3 +518,7 @@ Live values on all of these are PTE 50 and TOEFL 60, with no IELTS.
 - **IELTS too low:** 116327B (6.0, page 6.5), 114022B (6.0, page 7.0).
 - **Unsettled:** 108291J and 112399G print only the general table, so their column is not proved.
 - **Source:** each course's bound stored copy, `page_text_v1`.
+
+## Superseded codes held (26 Dec 2026, 07:15 AEDT, S1-UniAdmit)
+
+19 old codes on `stale_twin_hold` (events 456093 to 456111). 156 courses active. Reverse with `security.course_fact_correct_reverse_v1(<event id>, reason)`. The list and the test are in LANES-TO-S2-BUILD.md, same time.

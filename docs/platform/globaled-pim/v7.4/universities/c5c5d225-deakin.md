@@ -249,3 +249,11 @@ FIELD-PICTURE.sql has no English classes; the exact 238-course snapshots and all
 - **Postgraduate Nursing (0a4dfa7d):** 8 February and 5 July; no active international course here prints one of its codes.
 - **Fees:** every 2027 fee read on a page that prints the course's code matches the live fee.
 - **Before:** 238 active, 2027 fees 205, dated starts 182, English 231, links 211.
+
+## Identity and superseded codes (26 Dec 2026, 07:15 AEDT, S1-UniAdmit)
+
+- **Rebound:** 111440H, 111443E, 083989G, 118364C, 026686F, 118363D (printed CRICOS code); 113508K (exact title).
+- **`stale_twin_hold`:** 012762C (current 109270F), 088430F (current 114296J). 236 active.
+- **Changed names, not merged:** Deakin sends 109271E's address to Bachelor of Fine Arts (121009G) and 114005C's to Master of Humanitarian, Development and Disaster Studies (121190E). The titles differ, so both old codes stay active.
+- **Discontinued:** one of the two Writing and Literature international addresses (083987J, 083988G) leads to Deakin's "Discontinued course" page and the other to a domestic page with no fee.
+- **Starts:** 20 correct semester dates live; 30 wrong trimester dates wait for COORD-S1.
