@@ -157,3 +157,11 @@ Signed: COORD-S1
 - **085950F** Graduate Certificate in Science (Advanced) is linked to the Graduate Diploma page (prints 023188D). Its own address returned 404 (crawl 27be7b86, 1 Firecrawl credit, window 5897bef4 closed). Not advertised, still on CRICOS.
 - The 7 undated rows on the "no scheduled intakes" courses were refused by withdraw-by-read (the route reads the domestic bound copy, not the companion tab). This is with S1-Build (release 225 §2 (a)), and the rows stay.
 Signed: COORD-S1
+
+### COORD-S1 hourly, loop 15 (26 Dec 2026, 06:19–06:55 AEDT)
+- Of the 280 courses with no dated 2027 start: 102 have no consumer link, 68 a Handbook link, 107 a study page (102 of those already have a how-to-apply copy). Of the 170 with no link or a Handbook link, 67 have a stored own-site copy that prints their code; **10 have a study page that prints only their own CRICOS code**: 020358D, 061211F, 073115G, 075490A (the Music Theatre page prints the Bachelor of Fine Arts code), 079279E, 080605G, 096347A, 105697M, 107556H, 120886C. 56 others are printed only on 2027 Handbook pages.
+- `course_page_rebind_v2(…, 'cricos_code', …)` on the stored copies, no capture: 020358D and 120886C relinked (their `?residency=international` copies), the other eight "read again" (binding already right). `course_held_v1` false for all ten.
+- Course-scoped Admit now **52a963ff** (links, fees, intakes, deadline; uniadmit route as in d2952669): links 2 filled (080605G, 107556H), 1 replaced (020358D), 4 held `LAYER4_PENDING`, 3 held `LINK_REPLACED_REJECTED_OR_HELD`; fees and intakes still reading at 06:55. Live links 332 → 334; fees 321 and dated starts 160 unchanged so far.
+- No on-demand window opened; 0 Firecrawl credits.
+- Next: record 52a963ff's fee and intake outcome; the 56 Handbook-only courses (2027 Handbook copies print the code; a study page is the reader's source for fees and starts, so check each for a study page before binding the Handbook).
+Signed: COORD-S1
