@@ -4064,3 +4064,26 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 13:51:05 AEDT · restart · Flinders Academy 109283A: test fee and intake scope on signed records, review cumulative version status.
+
+
+PROGRESS 26 Dec 2026, 13:53:55 AEDT · Flinders · FC-63
+- Both mandatory SQL reports ran: 29 AU53 reader exceptions, Flinders absent. Flinders 477 active; gaps 114 links, 176 fees, 298 intakes, 476 deadlines, 30 English, 289 academic entry, 262 description, 0 duration, 1 campus, 85 delivery.
+- Saved cumulative **v40 draft** via existing governed save route. Readback shows base fees v30 and intakes v39; only `patterns.fee` changes, with one branch requiring CRICOS 109283A and its Academy key-information block including Annual Fees, reporting year and AUD. Calendar, intake patterns and settings are unchanged. Test `38b48d40-76f2-4e7e-84fd-bb8388e84ee9` completed 9/9 with no failures: own-bound `200bd7fc` signed 2027 annual AUD 37,000 with all required fee checks true (domestic_view and year_disclaimer false); five previously proved positives agreed; 121362A, its sibling conflict and 094009B page control produced no fee. Active 2027 international fee for 109283A remains absent. Independent qualification required before any switch-on or exact admission.
+- Academy calendar `acbe8b50`: `calendar_v1` job `7f415b06` returned zero typed rows. Signed PDF table coordinates from `4b805e7a` place 28 June and 18 October in Trimester Start. February is orientation and Trimester 1 teaches from 1 March. Academy course text explicitly allocates February to 12 months and June/October to 8 months; this course's catalogue duration is 52 weeks. Preserve the two scopes until exact course-specific offering and teaching date can be joined. No entry added from this calendar.
+- Draft and stored reads only: zero admissions, capture credits or module switch-ons. Native connector verified Flinders 2027 row 766 and Field Configuration AU53 J17. Academic-entry tab reviewed.
+HAND-OVER · COORD-S1 · Qualify cumulative v40 for fees using 38b48d40 on exact own-bound 109283A and existing signed controls. Fee-only scope; no intake switch or write from this draft.
+HANDED-ON 26 Dec 2026, 13:53:55 AEDT · Flinders · next: independent v40 review; resolve Academy intake scope before closure.
+
+RESULT: Flinders 109283A fee draft v40 saved after a 9/9 read. A$37,000 annual for 2027 is signed. Academy intakes remain held. Admit now gain 0.
+NEXT: Independent qualification and scoped fee-only admission if eligible. Resolve exact Academy programme-to-calendar scope before date admission.
+RESTART LINE: Flinders University | Academy fees and intakes | fees v30, intakes v39; fee draft v40 | fees 38b48d40, calendar 7f415b06 and PDF 4b805e7a | independent v40 qualification, scoped Academy intake match, 121362A and 3 Layer 4 links | qualify v40 before fee-only admission; no 8-/12-month cross-assignment; close Flinders before UTS
+LESSON: An Academy calendar can prove a teaching date without proving it belongs to a particular registration. Keep the 8-month and 12-month offering evidence separate from the annual tuition proof.
+Finished: 26 Dec 2026, 13:54:30 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
