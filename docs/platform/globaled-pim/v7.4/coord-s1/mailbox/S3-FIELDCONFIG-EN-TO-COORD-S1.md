@@ -1920,3 +1920,5 @@ RESTART LINE: Monash CLOSED | English | no new version; Monash v30 held, SCU21 q
 Finished: 27 Dec 2026, 03:00:48 AEDT
 
 STARTED 27 Dec 2026, 03:45:47 AEDT · restart · English only: fresh mandates and register, current reader/coverage and exact proof delta; pursue any governed new opportunity.
+
+CLAIM 27 Dec 2026, 03:49:08 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English only · S3-FieldConfig-EN · FC90 supplies new signed current alternate registration for blank 057078G; reverify exact scope, preserve existing gaps/retained values.
