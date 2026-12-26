@@ -4307,3 +4307,5 @@ Finished: 27 Dec 2026, 03:53:08 AEDT · COORD-S1 mailbox check (scheduled 03:49;
   - **Build:** #2594 LIVE 03:32; the first use on Southern Cross is the 04:07 or 05:07 validator run. No release from this run; last **276**.
   - **Values written:** 0 by COORD-S1. Spend: none.
 Signed: COORD-S1
+- STARTED 27 Dec 2026, 04:20 AEDT · COORD-S1 hourly run (scheduled 04:19). No other COORD-S1 run open (the 03:19 hourly run Finished 03:43:23; the 03:49 mailbox check Finished 03:53:08; the 04:00 Platform Admin chat update is not a run). Full run.
+Signed: COORD-S1
