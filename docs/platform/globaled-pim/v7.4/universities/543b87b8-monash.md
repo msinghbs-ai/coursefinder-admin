@@ -753,6 +753,73 @@ The Monash central [graduate research commencement guide](https://www.monash.edu
 
 Twenty-eight reader pages, one in the final reader job. One new stored central capture and one Firecrawl credit; plan 41,062 → 41,061, window closed, zero AI. Golden 4 held / 1 clear before and after. Two courses corrected, four wrong month labels removed, zero first fills. Monash stays open for course-scoped fixed starts and the exact current 089230F link. Western Sydney remains with COORD-S1 under FC-40.
 
+### 27 Dec 2026, 02:44 AEDT · S3-FIELDCONFIG-2 · Cross-registration intake correction and fee hold
+
+The current signed page-text job `19c32a71-eaa4-4ba6-82b7-0af0ea8a3c3f` read seven original fee/intake citations. Every signed SHA matches the actual stored copy. Each full reading prints a sole, different active CRICOS. Current fields job `15f9a24f-a18b-47a6-af17-eb613a9079cb` independently checked the selected bindings for the eight affected registrations on `ab625ae58695`. The selected copies also print solely another course. For the Accounting pair the bound handbook is 112890G and the official B6038 source behind the values is 112793H. All target registrations are active with no fee, intake or course-wide locks. Two existing academic-entry reviews relate to different fields. Scoped refind on all eight returned `no_proven_page`.
+
+| Affected registration | Selected bound evidence | Sole CRICOS on current bound read |
+|---|---|---|
+| 0100566 | `97fbd683-5d1a-4a17-a86d-2db6bb1fee9b` | 103000K |
+| 055711C | `376a22d2-232b-4961-9840-0c6358fe4780` | 108901K |
+| 075122C | `bb81acfe-248e-4611-bf94-c6f89006742f` | 078862J |
+| 086381D | `f3bc771f-2add-4912-846a-af984f7d61c1` | 021276J |
+| 088629B | `2d9cb728-36b7-4144-a38a-d4ef88d19256` | 112890G |
+| 089233C | `2d9a4e61-6fdc-496e-b855-d8d148365e4e` | 098319M |
+| 095692C | `2d9cb728-36b7-4144-a38a-d4ef88d19256` | 112890G |
+| 097253K | `4a949e87-c982-46a6-9aa4-b505d549981b` | 102718B |
+
+**Intake corrections.** One scoped `security.value_withdraw_v1` call corrected the named rows. It carries each row's exact original source in the full native receipt. All 15 receipts record the row as withdrawn and reversible. Scoped publisher revision `1798299585924` acknowledged all eight. Final Website v3 and Zoho v3 reads show empty intake lists for all eight. No D74-batch receipt appeared under §4b; the 15 native receipts were individually read back. Dated 2027 courses 312 → 306. No first fills or new dates.
+
+| Registration | Old intake label and day | Withdrawn row | CRICOS on original copy | Original evidence | Receipt |
+|---|---|---|---|---|---|
+| 0100566 | February / 2027-03-01 | `b9e7f210-8761-48c2-bd67-dbe9f3e808ba` | 103000K | `5273b66c-8aa3-4bd7-9ca9-600b6ac381b5` | 458405 |
+| 0100566 | July / 2027-07-26 | `52f0e46e-fa2f-4197-9c86-bdad1306cff5` | 103000K | `5273b66c-8aa3-4bd7-9ca9-600b6ac381b5` | 458399 |
+| 055711C | February / 2027-03-01 | `b1ff6967-5a14-4a51-a28c-c96dd515959d` | 108901K | `ecb05a54-9c8f-4f49-9bf1-0e748c41fe3f` | 458404 |
+| 075122C | February (undated) | `c7cd41fa-2c2f-473e-91e8-adaa35008c6d` | 078862J | `5e382bd5-35d4-4350-bf52-ab74f090970c` | 458407 |
+| 075122C | July / 2027-07-26 | `90feec01-6a1a-492d-988a-4f1bfaa6c38e` | 078862J | `5e382bd5-35d4-4350-bf52-ab74f090970c` | 458403 |
+| 086381D | February / 2027-03-01 | `1e6f8d4e-e424-4adc-b859-1d13552f1140` | 021276J | `ec2d407e-d493-44ac-88fc-91de1dfc1a3d` | 458397 |
+| 086381D | July / 2027-07-26 | `8ba7e655-01a7-45f3-a56e-b78ae42f0a8f` | 021276J | `ec2d407e-d493-44ac-88fc-91de1dfc1a3d` | 458402 |
+| 088629B | February (undated) | `f90c36c1-20b4-488e-bb41-de8f2504efb8` | 112793H | `0021caa5-6323-47e0-a810-2d1042cde246` | 458411 |
+| 088629B | July (undated) | `de85c72f-a9d1-4296-aa74-70affb494d05` | 112793H | `0021caa5-6323-47e0-a810-2d1042cde246` | 458408 |
+| 089233C | February / 2027-03-01 | `e0ffb9d9-511c-4363-8d54-bbd7170f37f6` | 098319M | `0bcbb192-71db-4487-8954-9b412f262f23` | 458409 |
+| 089233C | July / 2027-07-26 | `886ef270-5000-4a5e-ba9e-e6ce15643eca` | 098319M | `0bcbb192-71db-4487-8954-9b412f262f23` | 458401 |
+| 095692C | February (undated) | `5aa38fd1-ad49-4233-b9ff-a64ae8e2ea5e` | 112793H | `0021caa5-6323-47e0-a810-2d1042cde246` | 458400 |
+| 095692C | July (undated) | `e5c59e95-9eb4-4503-8f16-30f5ed489dc3` | 112793H | `0021caa5-6323-47e0-a810-2d1042cde246` | 458410 |
+| 097253K | February / 2027-03-01 | `3d726fdf-7fb4-4bd9-a31f-931a37708645` | 102718B | `e3e7048c-d4a1-4bf6-8516-f2e56b74e71d` | 458398 |
+| 097253K | July / 2027-07-26 | `bb80f0e6-bb00-41e8-aa14-36627a40bd56` | 102718B | `e3e7048c-d4a1-4bf6-8516-f2e56b74e71d` | 458406 |
+
+**Fee hold.** The governed fee withdrawal returned `GOLDEN_PAGE_HOLD` on all seven rows. Both consumers still show the old annual amounts. No new fee schedule or other writer was used. The past canary checks all failed provenance on `8932310b5ecc`. The lane opened one governed `golden_recheck` per held specimen on the confirmed reader, events 458491–458494. Runs `880cf105-0df9-4d06-b188-d819333f83f9`, `8d7144ae-014a-4014-9682-2f201af52aa6`, `c03549d7-1142-43f9-80aa-523292504c58` and `73bd8aea-9d28-4e72-8381-80e67f38e73f` each completed one reader item and were still awaiting a verdict at this checkpoint. The safe resume point is their outcome under the existing gate; do not duplicate the rechecks or the intake withdrawals.
+
+| Registration | Retained fee row | Old amount | CRICOS on original copy | Original evidence |
+|---|---|---|---|---|
+| 0100566 | `53430632-17a9-4be6-aa27-92bc8928177d` | A$60,040 annual | 103000K | `5273b66c-8aa3-4bd7-9ca9-600b6ac381b5` |
+| 055711C | `65c198b0-4f72-44e2-92ea-bd7413bf69de` | A$51,140 annual | 108901K | `ecb05a54-9c8f-4f49-9bf1-0e748c41fe3f` |
+| 086381D | `8a6f055f-8412-402b-a1c0-ead0bc47501c` | A$59,140 annual | 021276J | `ec2d407e-d493-44ac-88fc-91de1dfc1a3d` |
+| 088629B | `2295b2f5-209d-4aac-88bf-d27f5e6f3d81` | A$62,140 annual | 112793H | `0021caa5-6323-47e0-a810-2d1042cde246` |
+| 089233C | `506a8bdc-5f25-43cd-b359-17bff101cc57` | A$47,040 annual | 098319M | `0bcbb192-71db-4487-8954-9b412f262f23` |
+| 095692C | `2462d0ef-e4bf-4e1f-ade2-41f0be3426d7` | A$62,140 annual | 112793H | `0021caa5-6323-47e0-a810-2d1042cde246` |
+| 097253K | `08034295-8128-4005-b334-1a5f1c8e038b` | A$58,740 annual | 102718B | `e3e7048c-d4a1-4bf6-8516-f2e56b74e71d` |
+
+**089230F link identity.** The live canonical URL is `https://www.monash.edu/study/courses/find-a-course/law-3379` on Website v3 and Zoho v3. Signed job `ca540597-7098-4e6b-9513-08d34b29657d` on the newest stored base copy `7b006143-0d5d-420a-9d65-8702b8b0ba6e` prints the Law title without course CRICOS. The exact international variant, copy `1f0951a4-e061-41e9-ae9a-506273aa96df`, SHA256 `c3bd26fc4fe203e3f17176f178072eb595086a6ff7f2559d21edc46d99ae9321`, has current signed text `33485661-c9ca-49ae-848a-e07b21688f4d` and fields `41ad456c-fc99-46a9-bfc2-71b520801ae2`. These prove only 046125G and the stored identity route returns that course UUID. The binding check nonetheless passes 089230F on the international variant with `printed_codes=[046125G]` and `printed_other=false`. Re-find cannot prove the correct current source. The official handbook distinguishes [Arts 4071 / 089230F](https://www3.monash.edu/pubs/2019handbooks/courses/4071.html) and [Law 3379 / 046125G](https://www3.monash.edu/pubs/handbooks/courses/3379.html). The exact guard discrepancy is recorded in LANES for S1-Build. No link or identity value was changed.
+
+Course-link register notes for the nine exact course rows and the AU53 checkpoint passed readback. All sheet values and captured formatting were preserved. Monash counts at checkpoint: 528 active international, 399 with course URL, 342 with 2027 fees and 306 with dated 2027 starts. Golden 4 held / 1 clear. Twenty-one reader pages including four canary reads; one page in the last reader job. No Firecrawl or AI. Monash remains open. Western Sydney remains under FC-40.
+
+### 27 Dec 2026 · S3-FIELDCONFIG-2 · Fee correction verified
+
+Four governed fee rechecks passed at 02:44 AEDT (events 458491–458494, reader jobs `199e1b45-998b-4df2-9cb3-b9f279cf3929`, `2d21adae-1ee2-4142-a951-813a918dd321`, `cc8abfb3-70aa-42b3-9f12-659f167ea987`, `66104919-13d9-44be-9f3a-804770aa6d3c`). The lane went from four held and one clear to zero held and five clear. Rechecked active course and fee identity, locks, signed original evidence and current source before calling `value_withdraw_v1` for the same seven rows. The writer marked all seven inactive and produced native reversible receipts 458516–458522. Website and Zoho agreed for all seven after publication revision 1798299896740. The amounts still visible in both are CRICOS-registered course totals with derived annual estimates.
+
+| Target CRICOS | Sole CRICOS in signed source | 2027 annual provider fee withdrawn | Receipt | CRICOS course total in both consumers |
+| --- | --- | ---: | ---: | ---: |
+| `0100566` | `103000K` | A$60,040 | 458520 | A$123,682 |
+| `055711C` | `108901K` | A$51,140 | 458521 | A$223,718 |
+| `086381D` | `021276J` | A$59,140 | 458522 | A$228,355 |
+| `088629B` | `112793H` | A$62,140 | 458517 | A$123,394 |
+| `089233C` | `098319M` | A$47,040 | 458519 | A$96,902 |
+| `095692C` | `112793H` | A$62,140 | 458518 | A$123,394 |
+| `097253K` | `102718B` | A$58,740 | 458516 | A$121,004 |
+
+The restart corrected eight courses and withdrew 22 wrong-source rows (15 intake and seven provider fee), with no first fills. Live counts across 528 active international courses moved from 342 to 335 with 2027 provider fees and from 312 to 306 with dated intakes. Course URLs remained at 399. Both consumers verified empty intake lists for all eight corrections and the fallback tuition basis above. The final reader job read one stored page, with 21 stored pages across the restart and zero Firecrawl or AI credits. The 089230F link identity decision remains open.
+
 ### Academic entry — 110790E progression misclassified
 P0 26 Dec 2026, 23:00:44 AEDT · Monash 110790E A7002 · exact one active course AER row 30636a1e-6451-488e-83c5-27c54e1ff9cc, course 7de68fc0-0f0c-44d5-be68-b8c4f3ff9612, kind minimum_grade audience all, old selected a71384e0-0ca1-4a15-8fe9-24354f980d9b. Its own quote is a 70% in-program coursework-to-research progression condition, not admission. Same text reproduced literally on exact 2027 A7002 alternative nonselected copy 1f854035-e252-4dc3-a043-de543a6a9dad SHA 09c99a3d2ddb2881b4a17e96d4bd062e8ddaa976c5d6d811b2ed361328029b50 signed f63da03f-4656-4d89-b289-31522a99314b build ab625ae58695; fields b4e036a8 singleton 110790E but intl=false. No country threshold or direct entry criterion. Retained row is sole active AE, so the broad/strict counts overstate valid admission coverage by at least this one course. Request COORD-S1 scope-specific governed containment/PA decision for this exact course-entry row; value_withdraw_v1 accepts only fees/intakes, new entry_matrix_row_withdraw_v1 is provider matrix only and release262 holds further use. No approval to mutate; no use of generic matrix or direct SQL. Preserve actual progression condition as diagnostic, not direct entry.
 26 Dec 2026, 23:01:03 AEDT · AE Monash 110790E P0: sole retained active all-audience minimum_grade row 30636a1e is in-program coursework→research progression, NOT admission. Exact 2027 signed A7002 alternative source 1f854035 / f63da03f / SHA 09c99a3d2ddb2881b4a17e96d4bd062e8ddaa976c5d6d811b2ed361328029b50 repeats the same 70% rule; fields b4e036a8 singleton exact but intl=false, unselected. IN/NP no named threshold; global no direct admission number. Existing 2026 selected a71384e0, no bind or value overwrite. COORD-S1 asked for exact row containment/PA; no live course-entry withdrawal route. 530 active, 192 broad/234 strict raw gaps; one additional suspect covered course, no canonical change. Lesson: classify progression distinctly even if literal quote and CRICOS match.
