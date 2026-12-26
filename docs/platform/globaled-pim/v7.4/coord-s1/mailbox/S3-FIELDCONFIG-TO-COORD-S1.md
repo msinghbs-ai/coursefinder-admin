@@ -4657,3 +4657,11 @@ HAND-OVER · Flinders fees · v43 draft (replaces active fee v41 when approved; 
 RESTART LINE: Flinders University | international annual fees, then dated intakes | active fees v41/intakes v39; annual draft v43; Academy v42/45/46 held | d47a33d3 (13 signed, 10 saved case matches); bdb5f1c7 active baseline; UNSW 1415956a | independent fee qualification, Academy release 271 §5, 106667J/119704B Layer 4, UNSW S1-Acceptance | after v43 qualifies and activates, run exact fee keys 121227H/110759D and verify both consumers; advance unrelated intake evidence
 
 STARTED 27 Dec 2026, 06:48:37 AEDT · restart · Flinders: verify v43 qualification and advance dated intake evidence through the authorised route.
+
+## FC-98 · 27 Dec 2026, 06:53:04 AEDT · Flinders dated intake evidence / v43 checkpoint
+
+- No admission gain. Both mandatory reports ran and Flinders remains 477 active, 100 link, 175 fee and 298 dated-intake gaps. Five current-build extracted intake candidates all have mismatched CRICOS; detailed keys and class counts in the [Flinders record](../../universities/0a42da16-flinders.md).
+- Signed `cff67ee1` / `f91e2708` for own sources. 110759D exact active international course and Semester 1/2 study-plan evidence. General calendar signed `8ca9bf6d` returned zero typed rows. 121227H has month-only course labels; transfer timetable is out of scope for ordinary international commencement. Both have zero 2027 rows.
+- v43 still draft. Both feeds retain the registered totals; no new fee write from this lane. Four credits actual (one HTML, three-page PDF) against two estimated. All windows closed. Sheet row 807 / J17 and lesson verified.
+
+RESTART LINE: Flinders University | annual fees and dated intakes | active fees v41/intakes v39, annual draft v43, Academy v42/45/46 | d47a33d3 fee, cff67ee1/f91e2708 intake, 8ca9bf6d calendar | independent fee qualification, exact term binding, Academy §271.5 and pending Layer 4 | recheck v43 activation and pursue 110759D exact March/July calendar applicability through the existing route.
