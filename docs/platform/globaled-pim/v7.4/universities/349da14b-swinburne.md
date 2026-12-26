@@ -486,3 +486,17 @@ Lesson: 27 Dec 2026, 08:55:33 AEDT · Swinburne English · #2602 LIVE and govern
 ### 27 Dec 2026, 10:05:07 AEDT · S3-FieldConfig-AE · release286 §4 first-use receipts
 - 28/28 exact manifest IDs match live receipts 460236–460263 with before active / after inactive / current inactive on 085632J,088407E,092167D,092168C,092508K,092704F,111771M. All seven correct-registration controls count 31 active (095881J 4,107339F 9,107340B 6,107341A 4,107342M 4,119073F 2,119096K 2). No lifecycle action, restoral or replay. 396 active/205 broad gaps, no replacement or switch. A1491:L1497, G9/L6 verified. Lesson: match approved UID manifest, not only receipt counts.
 
+### 27 Dec 2026, 10:11:49 AEDT · S3-FieldConfig-EN · #2602 first-use independent read-back
+
+27 Dec 2026, 10:11:49 AEDT · EN #2602/R281+R283 first use by COORD read-back: 7/7 exact approved wrong-registration IELTS UUIDs withdrew (receipts 460265–460271, active→withdrawn; 085632J,111771M,088407E active; 092167D,092168C,092508K,092704F suspended). Canonical no active English on these exact keys. Search has_english=false for 3 active, no doc for suspended; both live v3 SQL contracts [] for active, NOT_FOUND for suspended. All 7 own-registration controls 095881J/107339F/107340B/107341A/107342M/119073F/119096K retain expected O6 or O6.5/all6, both contract payloads agree. Coverage 389/396, 7 gaps (3 new correctly blank, not a gain); all existing earlier gaps preserved; exact proof/own identity + B6 required for replacement. No EN lane withdrawal, replay, activation, credit or replacement.
+
+Exact receipts (COORD-S1 delegated):
+- 085632J 88245aef-6343-48e4-8605-843f0a674051 receipt 460265
+- 111771M 97604feb-ad3a-4957-93b4-72b94efc8562 receipt 460266
+- 088407E 57e34a32-3335-4ab6-b4d2-96417a40c82f receipt 460267
+- 092167D 90d0816a-5d6f-4434-b5d2-908ee23603da receipt 460268
+- 092168C 2f935a13-871b-47d5-9199-49c17684f092 receipt 460269
+- 092508K 755d50f7-143a-48c6-8865-bf62d540eddd receipt 460270
+- 092704F f91c111a-c8ce-410e-80db-d7e7ed6ac4c2 receipt 460271
+
+The seven current control row UUIDs/score: 095881J 59ac3215-28e3-486e-894c-6caabb6d17e9 O6.50/all6; 107339F 59aad09c-c990-43fa-8a24-b77009e62bca O6.00/all6; 107340B 37d3993c-8231-43fc-b2b2-295922fcd365 O6.00/all6; 107341A e5537481-7e2c-4d2f-a6b9-b2bbd2f1b993 O6.00/all6; 107342M 1da7c8d2-9ebc-4a92-9d68-f8cf64e0d002 O6.50/all6; 119073F f01fe6af-8cb3-447e-a579-52130f952225 O6.50/all6; 119096K fe73fccf-f3b5-4d6e-9193-ac7c893f8798 O6.50/all6. Contract read-back performed through database interfaces, not separate public HTTP/UI.
