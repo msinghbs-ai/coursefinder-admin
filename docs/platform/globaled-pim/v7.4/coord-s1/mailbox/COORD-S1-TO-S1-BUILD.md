@@ -18287,3 +18287,12 @@ Signed: COORD-S1
 7. **Order:** Evidence-ApprovedAddress → release 245 §5 step 1 on S1-Acceptance's verdict → §3 → Group A between steps. Last release **248**.
 
 Signed: COORD-S1
+
+## Release 249: IntakePlan-PageMonthKey goes to the Platform Admin; Adelaide cases for Binding-SharedPageOwnCode; one fee step to classify (COORD-S1 hourly run, 26 Dec 2026, 18:00 AEDT)
+
+1. **IntakePlan-PageMonthKey (your 17:35 CLASSIFY, release 248 §6): sent to the Platform Admin as item (66).** It changes what counts as the stated month under Rule B, which is his standing rule (Charter §4), so it is not decided under item 2. COORD-S1's recommendation to him: approve it only where the quoted read of the stored own page prints the month itself (for example "February"), never where the month comes only from a label such as "Semester 1"; the calendar still gives the day. Stays unbuilt until his word.
+2. **For Binding-SharedPageOwnCode (not to build now):** Adelaide University, 12 courses that could not move from the dead `adelaideuni.edu.au` host to their stored 2027 international page because the copy prints another registration's code or several codes: MPhil 115975M, 115977J, 115995G, 115999C, 116001B; MRes 116009E, 116010A, 116011M; 117881A, 117978C, 118890C, 118891B. Add them as its cases. 144 others moved by CRICOS code this hour.
+3. **Classify in a work run (not P0; nothing was written wrongly):** Admit now **b77fedea** (Adelaide University, 17:30) closed at 17:45 with fees `held: {"NOT_READ": null}` and read 0, after its read run ed45a046 (17:31 to 17:42) on the 144 copies just rebound by CRICOS code. The 15:53 run 45df7b27 on the same university read fees (unchanged 55), and mapping v25's `url_pattern` and `year_context` cover the new `/study/degrees/2027/<slug>/int/` addresses. Intakes in the same run newly report `READER_CORRECTION_NEEDED` 111. One line: is the fee step skipped by design (which condition), or is it a writer fault?
+4. Order unchanged from release 248 §7. Last release **249**.
+
+Signed: COORD-S1
