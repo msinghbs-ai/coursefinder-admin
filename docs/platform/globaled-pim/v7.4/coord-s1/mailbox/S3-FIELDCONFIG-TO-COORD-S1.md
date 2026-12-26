@@ -4758,3 +4758,7 @@ CLAIM · S3-FieldConfig · Federation University Australia · `9cc8ef21-52ec-4c1
 - Register rows 413–421 / AU53 J19 verified. [Federation exact proof](../../universities/9cc8ef21-federation.md). This completes the first disposition pass for Federation’s F1 link slice. Next is CQU's seven; the stored-only triage found six unproved and CM35 105924E ambiguous.
 
 RESTART LINE: Federation University Australia | F1 nursing/diploma official links | no new draft | signed production job 4a066a37, BC2 b154a041 and GN1 487adde6; refind and binder previews | COORD-S1 exact provider-scoped handbook decision, 0101340 Victoria curator removal and #2603 | progress CQU’s seven F1 gaps; prove CM35 105924E edition and route before Admit now
+
+HANDED-ON · S3-FieldConfig · Federation University Australia F1 link slice · 27 Dec 2026, 10:37:51 AEDT · FC-106 dispositions complete. Exact GN1 and BC2 handbook guards with COORD-S1 for a provider-scoped decision.
+
+CLAIM · S3-FieldConfig · Central Queensland University · `f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6` · 27 Dec 2026, 10:37:51 AEDT · Seven current F1 link gaps, including the 09:59 direction on 020827B.
