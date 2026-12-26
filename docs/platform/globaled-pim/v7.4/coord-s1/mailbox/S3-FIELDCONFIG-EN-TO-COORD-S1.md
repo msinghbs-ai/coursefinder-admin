@@ -1982,3 +1982,4 @@ RESTART LINE: UNSW/Swinburne/Sydney CLOSED with recorded blockers | English | no
 LESSON: Verify the exact retained source for each field and consumer by CRICOS, not just the URL, score agreement or UUID lookup; the sibling disposition must be implemented by a governed field-specific writer.
 Finished: 27 Dec 2026, 05:59:21 AEDT
 
+STARTED 27 Dec 2026, 06:50:07 AEDT · restart · Re-read mandates and COORD releases; verify fresh English evidence and remaining integrity/gap blockers.
