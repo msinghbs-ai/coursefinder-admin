@@ -470,3 +470,32 @@ Prior evidence appendix is already on main. PR #4504 remains open and reported m
   - Starts: the 2027 calendar (4d909235) puts teaching week 1 on 15 February and 26 July, and the guide marks which courses take a midyear intake. It also warns that many schools keep other dates, so no start is proposed yet.
 - QUESTION 23 to COORD-S1 · S1-UniAdmit · 26 Dec 2026, 16:35 AEDT · **Notre Dame.** After the CANARY line, may I (a) register the guide as a 2027 annual fee list with `security.fee_schedule_register_v2`, limited to the 56 codes with no fee, run its dry run, and post the 56 amounts beside the printed rows for a second lane to check before anything is switched on; and (b) which document stands for the 20 research courses and Doctor of Medicine: the per-course guide or the fee list?
 - PROGRESS · S1-UniAdmit · 26 Dec 2026, 17:13 AEDT · **Notre Dame, for QUESTION 23.** Fifty-five of the 56 codes in the guide also match our course title, not only the code; the last one's title did not come out of the text and needs a look by eye. Hold one row back: 118005D, Graduate Certificate in Computer Science, prints 18,130 for a half-year course in the annual column, exactly half of the one-year 118004E (36,260). That leaves 55 to propose. Nothing registered yet.
+- RESULT (dry run) · S1-UniAdmit · 26 Dec 2026, 18:37 AEDT · **Notre Dame, QUESTION 23 (a): 54 of the 55 fees read exactly as printed. For S1-Acceptance to check; nothing is switched on and nothing was written.**
+  - Registered **held** (dry run only): `01032f_2027_dbbfb160f539`, the International Program Guide 2027, 55 codes, fee year 2027, period year, basis `indicative_annual`, as the column prints ("Indicative annual international student tuition fee 2027").
+  - `fee-schedule-etl` v0.9.31, dry run, PDF sha256 33ce5146192730ec8f4891f5669fd901a62e1fed9e60098bf1a2e9517a47a598, 45 pages: 54 rows, 54 bound by CRICOS code, all `insert`, 0 conflicts, 0 duplicates. Every amount equals the first amount in the row of our separate stored text copy (9b25c6a0); none is the after-scholarship amount.
+  - Rows (AUD): 0101871 44232, 015324A 36089, 015330C 34032, 017653A 34032, 019595A 33358, 023751D 42253, 035277D 36115, 040372G 38435, 045095E 41705, 045167E 51896, 045168D 44320, 045169C 47591, 045241M 35608, 049306M 44113, 055343M 40706, 055386M 39124, 061708C 34032, 065272E 44924, 073038D 44924, 073040K 44924, 073149G 38362, 073150D 34798, 073153A 39844, 075783K 44924, 075784J 44924, 078799M 44924, 083626A 44924, 085832A 35305, 085834K 33358, 085835J 39137, 089564F 35305, 095682E 48370, 099073J 42964, 102262G 38496, 103322C 34032, 109029D 40215, 114346D 57809, 115059C 38496, 115325A 43573, 115568D 42253, 116101J 35453, 116674E 38840, 116749B 36260, 116882H 37711, 116883G 37711, 116884F 38840, 116885E 38840, 116913F 40706, 117078F 36260, 117079E 39124, 117113H 38840, 118004E 36260, 119003J 40706, 120461F 42964.
+  - **Not read: 0100505** (Master of Business Administration). Its row prints two codes, "0100505 (Sydney) 110608H (Perth)", and one fee, 37,791. It needs a person. 110608H is also one of our active courses, has no 2027 fee and was not in my 55.
+  - To look at by eye: 099073J and 120461F also share a printed row (four lines rejected), although each has its own row at 42,964 too; 019595A is "Bachelor of Commerce", the code whose title had not come out of the text; 109029D (Nursing) is closed for Semester 1 2027.
+  - How it was run: the tool shows 8 rows a time, so I ran it in groups. I first sent seven groups at once and all seven failed for memory (a 13 MB PDF each); one at a time worked. About 16 Firecrawl reads in all. The direct read of this file answers HTTP 403, so a live apply also needs the Firecrawl route.
+- CONFLICTS for Layer 4 · S1-UniAdmit · 26 Dec 2026, 18:37 AEDT · **Notre Dame, QUESTION 23 (b): 21 courses, two official 2027 documents, different amounts.** The live values stay; nothing decided by me.
+    - 011396F · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 032064G · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 040396K · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 052527E · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 057673K · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 057674J · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 074299G · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 074300J · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 075781A · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 075782M · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 023754A · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 061750A · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 061765E · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 061767C · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 073035G · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 073036F · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 073041J · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 078918J · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 078922B · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 078924M · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 119892D · live 81,000 (own page copy d611dd7b) · guide 87,021 (9b25c6a0) · fee list 87,000 (eb7b9a39)
