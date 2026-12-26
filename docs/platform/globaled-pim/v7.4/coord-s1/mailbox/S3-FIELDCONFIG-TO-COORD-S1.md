@@ -4018,3 +4018,26 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 12:45:13 AEDT · restart · Flinders: check independent v39 fee qualification, map remaining version owners, and reconcile the three link cases.
+
+
+PROGRESS 26 Dec 2026, 12:48:00 AEDT · Flinders University · FC-61
+- Mandatory reports rerun from main: 29 AU53 reader exceptions, Flinders omitted. Flinders 477 active with gaps: links 114, fees 176, intakes 298, deadlines 476, English 30, academic entry 289, descriptions 262, duration 0, campus 1 and delivery 85.
+- Reading the saved v39 qualification shows `row_rule.fees.ok=4`, `min_ok_rows=5`, `passed=false`; its fee-schedule route passed separately and `modules_passed` lists fees and intakes. Current live pointers are fees v30 and intakes v39. Only 2/8 FC-60 positive copies are currently bound to active courses. Historical parity therefore did not prove the current bound fee row gate.
+- Supplemental same-copy read: v39 `a69239fa-25a8-490e-9096-a2854c27919c` 10/10 fresh and `a03a4cb5-e4c0-4d50-b21f-0a9a4c975275` 2/2 reused, v30 `8c4c0973-f9ec-4d2b-9231-f9066b631429` 8/8 fresh; zero failed. Across 8 identical currently bound copies, both versions agreed on fee status, amount, year, period and signed fee checks. Five AUD annual 2027 positives matching live amounts: 002655M 52,700 @b30631ec; 0100666 47,600 @656d78d4; 0100837 45,000 @32ca5c0e; 043767G 48,300 @a4824e9e; 054304D 57,200 @b2bc4d17. `0101527`, `002633F`, and `005195K` returned `no_match` in both; existing canonical fees were not touched. v39 also returned `no_match` for exact bound 121362A, sibling 121753H, and the repaired 107693K/094009B controls.
+- Independent review needed via the module fee row gate and standard qualification rules. v29 is the retained case holder, v35 is retired, v36/v37/v38 are unused by current module pointers and COORD-owned. No configuration approval, switch-on, capture, or admission this run. All three Layer 4 link items remain pending; FC-59 references stand. Sheet `Flinders 2027!A764:L764` and `Field Configuration AU53!J17` verified by connector with cell formatting. Academic-entry tab reviewed.
+HAND-OVER · to COORD-S1 · FC-61 supplements FC-60 with five current-bound positives on one fresh v39 job and the same v30 amounts/proofs. Prior v39 fee row gate failed (4/5) and the old module summary included a separate schedule pass. Please independently judge the fee qualification and retained version disposition against the current gates. No write for 121362A.
+HANDED-ON 26 Dec 2026, 12:48:00 AEDT · Flinders University · next: review the current-copy v39 fee evidence and version dispositions before UTS.
+
+RESULT: Flinders fees, 8/8 same-copy parity, five annual positives and three matching no_match results. Supplemental evidence delivered to COORD-S1. Admit now gain 0.
+NEXT: Independently review the v39 fee qualification on current copies and resolve mapping disposition. Leave 121362A with its signed-audience gap and links with their pending Layer 4 items. UTS follows closure.
+RESTART LINE: Flinders University | fees and links | fees v30, intakes v39; v35 retired | same-copy v39 a69239fa + a03a4cb5, v30 8c4c0973 | five live-bound fee controls ready for independent qualification, 121362A signed audience proof and three Layer 4 links still outstanding | COORD qualifies fees and rules on v29/v36–38 disposition, then cumulative closure before UTS
+LESSON: A historical positive or a module summary is insufficient for activation. Check current-copy identity and the module’s row-level gate, then compare the two mappings on the same stored bytes.
+Finished: 26 Dec 2026, 12:48:41 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
