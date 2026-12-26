@@ -1450,3 +1450,5 @@ NEXT: Flinders University | English | 30 missing, 311 shared new candidates; the
 RESTART LINE: The University of Sydney | English | none | shared jobs 4cd0bb0f/8709aff8/d8f88904 | 34 reasoned missing, 8 fresh retained conflicts need selected international binding and B6 correction; release 232/234 hold, run 8 finished/cutover confirmation awaited | Flinders University English 30 gaps / 311 shared rows; preserve old closures, revalidate other changed cohorts.
 LESSON: A new signed typed row is not necessarily a complete applicable IELTS group; even a complete changed-hash lower score on the same URL must be checked against the old selected scope and bound exact source before governed correction; CRICOS lifecycle change and English admissions are separate.
 Finished: 26 Dec 2026, 11:09:51 AEDT
+
+STARTED 26 Dec 2026, 11:46:03 AEDT · restart · fresh mandates, English exact-gap and changed proof reconciliation from durable restart; check live cutover and activate only if permitted
