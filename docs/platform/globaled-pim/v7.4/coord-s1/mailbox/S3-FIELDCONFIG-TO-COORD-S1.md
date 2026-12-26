@@ -4667,3 +4667,11 @@ STARTED 27 Dec 2026, 06:48:37 AEDT · restart · Flinders: verify v43 qualificat
 RESTART LINE: Flinders University | annual fees and dated intakes | active fees v41/intakes v39, annual draft v43, Academy v42/45/46 | d47a33d3 fee, cff67ee1/f91e2708 intake, 8ca9bf6d calendar | independent fee qualification, exact term binding, Academy §271.5 and pending Layer 4 | recheck v43 activation and pursue 110759D exact March/July calendar applicability through the existing route.
 
 STARTED 27 Dec 2026, 07:24:38 AEDT · restart · Check current Flinders fee qualification and progress the next authorised field.
+
+## FC-99 · 27 Dec 2026, 07:35:27 AEDT · Flinders 2027 intake calendar and HDR deadlines
+
+- Approved general semester calendar `b663df1a` is live in the decision register. 110759D has a separate exact course commencement-year hold on March/July. The 121227H official MBAN plan `ea1256a3` / `ac7db26a` confirms separate study periods. Neither course has an admitted 2027 intake. v43 remains draft.
+- BLOCKER · Flinders · deadlines · two 0101987 intake IDs `77732b3a` / `fb920f50` · typed proof and companion scope · original `ffec6500`, signed `a82f643b` and `5b8486fb` · COORD-S1 / S1-Build · Add the original PDF to the existing page-isolation case (271 §5: page 1 punctuation crosses row rule; page 2 group coordinates retained). Live companion binding returns false because the list prints MHCR/R and no CRICOS. Review the governed own-programme code association before allowing the first-half 31 Oct 2026 and second-half 31 Mar 2027 values. No approval request for the TBC clinical-psychology row.
+- Both reports ran: 34 AU53 reader exceptions. Flinders 100 links, 175 fees, 298 dated intakes, 476 deadlines missing. Row 808 / J17 and lessons verified. 7 crawl credits, all windows closed, no admissions.
+
+RESTART LINE: Flinders University | intakes and international HDR deadlines | fees v41, intakes v39, annual fee draft v43 | 110759D cff67ee1/f91e2708; 121227H ac7db26a; 0101987 a82f643b/5b8486fb | v43 independent qualification; exact course commencement year for 110759D; original PDF page recovery and MHCR/R companion identity | progress eligible deadline and other fields, and run only cleared exact keys
