@@ -1864,3 +1864,5 @@ CLAIM · 26 Dec 2026, 17:02:39 AEDT · Alphacrucis College · AE India/Nepal/glo
 CLOSED · 26 Dec 2026, 17:03:20 AEDT · Alphacrucis College AE · 30 broad/30 strict gaps reasoned; sheet A302:L304 verified. No new read/credits/switch/admit; B6 / CANARY. Next SAE.
 
 CLAIM · 26 Dec 2026, 17:03:26 AEDT · SAE University College · AE India/Nepal/global · read-only delta; CANARY HOLD
+
+CLOSED · 26 Dec 2026, 17:04:14 AEDT · SAE University College AE · 26 broad/26 strict gaps reasoned; sheet A211:L219 verified. No new read/credits/switch/admit; B6 / CANARY. Next Australian University of Theology.
