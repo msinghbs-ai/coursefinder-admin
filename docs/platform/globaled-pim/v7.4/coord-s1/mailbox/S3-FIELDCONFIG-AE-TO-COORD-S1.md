@@ -1766,3 +1766,6 @@ CLOSED 26 Dec 2026, 14:57:38 AEDT · Torrens AE · 191 active, 96 broad/strict g
 RESTART LINE: Torrens | AE IN/NP/global | no active entry pointer | 96b51b8f | B6 exact course & official linked CDN eligibility | Southern Cross next.
 
 CLAIM 26 Dec 2026, 14:57:51 AEDT · Southern Cross University · f30cd2cd-01fc-458e-a061-b7aa5faa8a00 · academic entry only IN/NP/global · S3-FieldConfig-AE (strict delta).
+
+CLOSED 26 Dec 2026, 15:01:26 AEDT · Southern Cross AE · 153 active, 88 broad/95 strict gap all prior AE-91 exact UUIDs, 459 separate scope rows. 153 IN/NP course-specific each, provider matrix 0/0. Registered current job c0b6a5ec 1/1 mapped0/proven false, latest same-address source still equivalence; no changed gap pins, 173 retained (170 active +3 proposed) unchanged. No switch/gain, 0 credits/AI, 1 current result. Sheet A928:L928, J6/D24/G24 verified. Record undefined, lesson undefined. Next ANU 87.
+RESTART LINE: Southern Cross | AE IN/NP/global | no active entry pointer | c0b6a5ec | B6 typed qualification; source/identity | ANU next (87 broad).
