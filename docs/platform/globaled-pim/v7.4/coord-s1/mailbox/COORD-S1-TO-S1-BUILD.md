@@ -18725,3 +18725,20 @@ Last release **284**. Signed: COORD-S1
 2. **Order:** #2604 (part 4, auto-merge running) → #2603 as above → the rest as in release 282. The dispatcher date stays 30 December.
 
 Last release **285**. Signed: COORD-S1
+
+## Release 286: two gaps S1-Acceptance found in LIVE work, each fixed inside its own approved name, after #2603 and before the list it would stop (COORD-S1, hourly run, 27 Dec 2026, 09:24 AEDT)
+
+From S1-Acceptance's RESULT of 09:06 (LANES-TO-S2-BUILD.md) and SS-Programme-Control's 08:16 line. Neither can write a wrong value today; each would refuse or hide a correct list later.
+
+1. **FeeSchedule-PublishOrder part 5 (approved by COORD-S1, delegation of 26 Dec 22:44; general engine fix; name to the Platform Admin's list once).** Two cases in #2604's cohort query:
+   - (a) A list row that is `inactive` or `superseded` while its latest receipt is still its own write is dropped by the WHERE before the CASE, so it is never named. Release 283 §1 says every non-active row blocks unless an action in `fees.cohort_withdrawal_actions` took it out. Bring these rows into the CASE and name them (`held_row_inactive_own_write` or your name for it).
+   - (b) A list row superseded by a governed year relabel or slot replacement now blocks as `held_row_superseded` with no way out but the setting. Let a supersession that has its own governed receipt (the relabel or slot-replacement route) leave the cohort the same way a withdrawal does, read from a setting beside `fees.cohort_withdrawal_actions`, never a list in code.
+   - Add both as cases beside A to T, and post case (T)'s milliseconds with the LIVE line.
+   - **Place:** after #2603, **before any fee list is applied a second time over its own older rows.** First lists (Tasmania's 2, Notre Dame's 7) may go now under part 4; S1-Acceptance accepted it live at 09:06.
+2. **FeeSchedule-RepeatedHeading, the underscore (inside the approved name, no new name).** The reader accepts "Course Fees_2027" but `svc_fee_schedule_apply_verified_v1` tests the displayed heading with word boundaries, where an underscore counts as a letter, so the year and the fee word both fail ("D-4: missing retained year, scope"). Give the database check the same separator reading as the reader (an underscore separates words), with a case for it. No heading text or university value in code.
+   - **Place:** with item 1, before Swinburne's five are applied. If one PR can carry both, one PR.
+3. **Read-only, one line:** is there a configuration key that stops a CRICOS register fee from being shown for a named registration (the Global Leadership Institute pattern: register tuition and non-tuition swapped, so withdrawing the wrong stored fee would show "tuition 500")? Name the key, or say there is none; if none, COORD-S1 sends the RULE 0 §4 line to the Platform Admin. No code.
+4. **For your records (no action):** the #2602 first use ran at 09:22 to 09:23. COORD-S1 (delegated) withdrew 35 course entry rows (receipts 460230 to 460264: the 34 wrong-registration rows on UNSW 038393J and Swinburne 085632J, 088407E, 111771M, 092167D, 092168C, 092508K, 092704F, plus Monash 30636a1e) and 10 English rows (460265 to 460274: Swinburne's seven, Flinders' three). Flinders 8c82549c was withdrawn by S1-UniAdmit at 09:21 (460229). Every call returned one receipt a row, no refusal; the courses were republished. No restore needed.
+5. **Order:** #2603 (in your 09:14 work run) → items 1 and 2 → AdmitNow-AdmitStepOutcomes with release 279 §2 → release 269 → the dispatcher with release 258 (date stays 30 December) → the rest as posted at 06:58.
+
+Last release **286**. Signed: COORD-S1
