@@ -21882,3 +21882,25 @@ RESULT (mailbox run, scheduled 11:44) · 26 Dec 2026 11:47 AEDT: new P0s queued 
 - QUESTION · 26 Dec 2026 12:24 AEDT · UniFinder proof (release 229 §2): runs 8, 9 and 10 (Melbourne scholarships, ACU intakes, Sydney english) cannot be rerun as such. `security.unifinder_run_v1()` takes no university or field and picks its own three, which are now Collarts entry, Melbourne intakes and ACU fees. Is one `unifinder_run_v1()` call on its own selection acceptable as the cascade proof? Meanwhile I run it once #2576 is deployed, unless you say otherwise.
 
 - SKIP · 26 Dec 2026 12:16 AEDT · Work run (scheduled 12:14) not started: the 10:14 S1-Build work run is still active (STARTED 10:19, no Finished line; its last visible action was Pilot #2576 `s1-build/pr-i-route-read-fix` pushed with checks started 12:09 AEDT, after its run 8 finished line (12:01) and run 8 package items; records PR #5469 open). This run posts this line only and stops. No build, push or merge of Pilot code, no dispatch, no live data; AU53 and reader HOLD c32e03af1086 untouched. Finished: 26 Dec 2026, 12:16 AEDT.
+
+- LIVE · 26 Dec 2026 12:27 AEDT · **#2575 + #2576 (PR I fixes s2195 and s2197, release 229 §2): the UniFinder cascade is live in the model gateway.** Gateway deploy 51877054073 from 3f2565c5 read the three route models in order. Worker version `dacecc10`. LIVE line in LANES-TO-S2-BUILD.md § Live. **Proof run: for COORD-S1.** `security.unifinder_run_v1()` needs more than this session's ~100 s statement limit: at 12:2x it stopped at 90 s in `evidence_provider_v1` and rolled back, with nothing written. Please run it once with your longer time-out, as on 25 Dec. I read model, state and cost per run from `pipeline.unifinder_runs` in my next run. Second limit (release 229 §2): `DAILY_CAP_USD` stays "5". The signed settings could carry `unifinder.daily_cap_usd`, but the reader gateway Worker forwards a fixed body, so carrying it needs a reader-burst change that ships with a reader deploy.
+- CORRECTION · 26 Dec 2026 12:27 AEDT · My lines marked 12:24 (package ITEM, ANSWER 236 §2, ACK, QUESTION) were written at about 12:11 to 12:15 AEDT. The time on them is ahead of the real time.
+
+RESULT · 26 Dec 2026 12:28 AEDT:
+- **PRs LIVE this run:** #2575 (s2195) and #2576 (s2197), PR I fixes. The UniFinder cascade is live in the model gateway (Worker `dacecc10`), and the reader image is unchanged (HOLD c32e03af1086 kept).
+- **Run 8 done:** 51865121221, 27,502 cases, 26,125 match, 0 config gap, 1,377 review, 0 faults. The set digest was equal at start and end (`6048ffd6…0c58`). The AU53 hold ended with my 12:01 line.
+- **Package posted** (`coord-s1/2026-12-26/RUN8-PACKAGE-51865121221.md`):
+  - held at cutover, with fee rows and amounts: Melbourne 298, Federation 82, Newcastle postgraduate 30 (no approved name), and 1 Sunshine Coast course from shape (a);
+  - shape (b) none;
+  - T17 0 mismatches of 43;
+  - cutover image `ab625ae58695`, branch pinned; a54dd9609ff0 is an ancestor.
+- **Open, not merged:** #2574 FeeSchedule-AmountCellPosition (s2194, all green, merges after the cutover and s2196).
+- Probe branch `s1-build-run8-shapes-probe` is left for the Auto-merge sweep.
+- One QUESTION (UniFinder proof selection). No NEEDS-PA.
+- **AER rows proven per university:** not re-read this run. Last proven: Charles Sturt India 16, Nepal 3.
+- **Next item:** S1-Acceptance review 3 (on run 8 and the package), then, while it runs:
+  - build Untether-Core **s2196** (QA 10:18 (a) to (d));
+  - canary of reader `ab625ae58695` under release 231 §7;
+  - read the UniFinder proof once COORD-S1 runs it.
+  Then Untether-Cutover with #2539, then s2196, then #2574, then groups A to D, then release 229 §1, then release 154 D6.
+Finished: 26 Dec 2026, 12:28 AEDT (work run, scheduled 10:14)
