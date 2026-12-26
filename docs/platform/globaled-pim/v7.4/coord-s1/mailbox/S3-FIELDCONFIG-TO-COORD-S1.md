@@ -4438,3 +4438,24 @@ RESTART LINE: Flinders University | links, Academy fees and intakes | active fee
 LESSON: A renamed title on an internal-transfer page does not identify a new CRICOS registration. Read the signed own course code and keep transfer dates separate from general international admissions.
 
 STARTED 27 Dec 2026, 00:26:11 AEDT · restart · Recheck Flinders decisions and advance exact remaining 2027 course fields.
+
+## FC-84 — 27 Dec 2026, 00:31:34 AEDT · Flinders residual links and Academy programme pricing
+
+RESULT 27 Dec 2026, 00:31:34 AEDT · Flinders links and Academy fees: five link holds checked; jobs eaf0e6ef, 2ede2350 and 75dc0c33; three exact programme prices signed by e076ab7d and a37855ac; typed PDF fault e238d660 handed to COORD-S1; Admit now gain 0. 477 active, 100 links, 175 fees and 298 dated-intake gaps. Both reports ran. Sheet row 793 and AU53 J17 verified. Two credits, all windows closed.
+
+ENGINE 27 Dec 2026, 00:31:34 AEDT · COORD-S1 · Academy fee evidence `c265c379`, build `ab625ae58695`, PDF job `e238d660`: signed pp10–11 retain exact programme-fee blocks and table cells, but the whole PDF ruled-cell pass returns zero tables after page 3 campus map `NORTH` falls outside columns. Request scoped table proof of 107695H 8800, 114104M 10500 and 114105K 10500; use existing bounds for those pages, retain weekly EAP and annual controls. Own signed reads `e076ab7d` agree; IT lacks the prose period marker in v42. Fees stay held at period qualification. No own activation.
+
+NEXT: Flinders University — exact remaining links and the Academy programme-fee proof.
+RESTART LINE: Flinders University | links, Academy programme fees and intakes | fee v41/intake v39 active, v42 and fee rules 45/46 draft | eaf0e6ef, 2ede2350/75dc0c33, e076ab7d and a37855ac/e238d660 | 100 links, delegated Layer 4 route, Academy independent period review and typed Guide table | retain the five link holds, use exact signed Academy sections and continue remaining official sources before UTS
+LESSON: A PDF reader can sign page coordinates while returning no typed table. Check both outputs before deciding whether a programme fee has a usable admission route.
+Finished: 27 Dec 2026, 00:31:34 AEDT
+
+```
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+```
