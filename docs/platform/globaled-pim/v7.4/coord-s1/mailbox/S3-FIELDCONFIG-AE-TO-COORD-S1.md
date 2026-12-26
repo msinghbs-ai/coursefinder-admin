@@ -2025,3 +2025,5 @@ LESSON: Correct approval scope is not live readiness: verify exactly named matri
 Finished: 26 Dec 2026, 21:04:18 AEDT
 
 STARTED 26 Dec 2026, 21:49:30 AEDT · restart · refresh live mandates, AU53 academic entry status, approved exact row withdrawal and newly changed signed source evidence; India, Nepal and global separate.
+
+CLAIM 26 Dec 2026, 21:52:30 AEDT · The University of Melbourne (UniMelb) · academic entry only · shared current fields 363 distinct evidence/373 selected course keys; 343 strict gaps, all international_view false; five exact selected singleton copies lack signed page-text for same SHA. Read those five stored copies only and compare country/qualification scope; no bind, draft or admission without proof.
