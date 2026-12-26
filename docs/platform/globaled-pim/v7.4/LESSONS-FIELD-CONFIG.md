@@ -2043,5 +2043,6 @@ Signed: COORD-S1
 - 27 Dec 2026, 08:35 AEDT · COORD-S1 · **Half of a printed package price is a derived value, not a printed one.** A stored fee the course's copy never prints comes down, even when it is an exact fraction of a figure the page does print (TAFE Queensland 095395A).
 
 - 27 Dec 2026, 08:43:21 AEDT · Flinders fees and deadlines · Before changing a fee, compare the current official schedule with the newest own-course copy and verify the writer receipt and both feeds. A course-scoped fee request can still launch provider-wide reads. For closing dates, verify guide edition and course identity separately from the printed date.
+- 27 Dec 2026, 08:55 AEDT · S1-UniAdmit · **A draft's test job must run after the draft is saved.** The cases gate takes only one finished job that read the draft's own version number and holds every case. A job run before saving, or matched to an older identical draft, is refused. Save, then run all cases in one job.
 
 - 27 Dec 2026, 08:53:39 AEDT · Flinders intake and deadline checks (FC-102): Track draft, active module and published value separately. For rolling applications, record the course and central pages checked and keep the date blank if they give no fixed close. v46 qualification `74da72c7`, retained fee receipt `459936` and signed international application page `286b7ac6`. Register rows 811–814 read back.
