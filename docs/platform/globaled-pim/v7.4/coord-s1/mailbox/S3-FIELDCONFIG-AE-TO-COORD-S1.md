@@ -1684,3 +1684,5 @@ NEXT: Griffith University academic_entry (150 broad gaps), then Bond 148, Curtin
 RESTART LINE: RMIT CLOSED WITH BLOCKERS (WSU and UTas also closed) | academic_entry India/Nepal/global | no AE draft; RMIT siblings34/34, WSU intact, UTas18/18 | UTas 31c8f73a / RMIT 1e3959ca NOT_PROVEN; WSU P0 six original PDF rows | release234 hold ENDED, exact safe withdrawal/replace route and consumer readback COORD; B6 separate country-heading+qualification-column+level+alternative, course companion applicability/current index | next Griffith 150/Bond148/Curtin136; changed sources only.
 LESSON: Same-hash headings and printed units are authoritative over typed rows; current exact CRICOS plan identity does not prove its missing academic threshold. A current registered-source signed read may be structurally valid yet NOT_PROVEN; do not draft an unsafe single-country/column mapping, collapse alternatives or treat archived registrations as admission gain.
 Finished: 26 Dec 2026, 12:10:15 AEDT
+
+STARTED 26 Dec 2026, 12:49:40 AEDT · restart · reconcile current academic entry coverage, COORD instructions and next university; India, Nepal and global separately.
