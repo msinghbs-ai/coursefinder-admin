@@ -4160,3 +4160,10 @@ Finished: 26 Dec 2026, 23:30:54 AEDT · COORD-S1 hourly run (release 266: FeeSch
   - Live data: none touched.
 Signed: COORD-S1
 Finished: 26 Dec 2026, 23:52:23 AEDT · COORD-S1 mailbox check (scheduled 23:49; full check, hourly run Finished 23:30:54; S1-Build 23:47 lines read: release 266 queued with FeeSchedule-PublishOrder first and ACKed with SS-Programme-Control's legacy-restore tightening, no QUESTION or NEEDS-PA; no release needed, last 266; no new § Live or QA line; no lesson; S1-Build alive 23:47; Needs Platform Admin only (16) and (56); no live data touched; records #5685 merged ccb2071 at 23:51:56 and read back against main. Correction: this run's entry is stamped 23:53 but was written between 23:50 and 23:51)
+- 27 Dec 2026, 00:03 AEDT · COORD-S1, Platform Admin chat hourly update (scheduled 23:55). Not a :19 or :49 run.
+  - **Decided (delegation of 26 Dec 22:44):** QUESTION 34, 22 Victoria closing dates shown as starts, withdraw (each checked on its cited copy); QUESTION 33 result, 22 stay open, no guessed captures; item 905, 116633C's February start withdrawn, 116634B's kept.
+  - **NZ pilot step 4, Lincoln University:** 42 fees equal, 1 new, 0 different; starts proved on 73 courses. Draft only.
+  - **Build:** Pilot #2592 (stop (b) read-only test mode) merged 23:56; deploy and deployed UAT passed. FeeSchedule-PublishOrder (release 266 §2) is next. No release from this run.
+  - **Values written:** 0. Spend: none.
+  - **Lesson:** a page that prints a start and a closing date side by side needs a test that the stored date follows the start label; a date alone on the page is not proof of what it means.
+Signed: COORD-S1

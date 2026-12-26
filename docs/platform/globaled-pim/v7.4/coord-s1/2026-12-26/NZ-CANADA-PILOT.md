@@ -69,3 +69,16 @@ Signed: COORD-S1
 - **Next:** Lincoln University. Then one calendar step for Canterbury and Massey.
 
 Signed: COORD-S1
+
+## Step 4, Lincoln University (27 Dec 2026, 00:03 AEDT)
+- Draft mapping v1; provider rules 529 (`all.course_code_patterns`, the programme page address) and 530 (`fees.basis_patterns`, the global list plus "120 credits"). Jobs 763a4bb3 (text) and 6fd4576d (fields, done, 110 of 110). Stored pages, $0, nothing written, nothing switched on.
+- **Best result so far: fees and dated starts both prove from the university's own programme page, with no calendar needed.** The page prints "Fee estimate 2027 … International: $39,000 (120 credits)" and "Semester 1 - 22 Feb 2027".
+- **Fees: 42 courses equal to live, 1 new (Bachelor of Commerce (Sustainability), 37,000), 0 different,** 1 page with no course (Bachelor of Science, environmental science major).
+- **Starts: ROW_VERIFIED on 73 courses,** none of which has a dated 2027 start today. 1 course already filled (Master of Parks Management). 3 pages name no course (Master of Landscape Architecture, Master of Water Science and Management, the environmental science major).
+- Every proved course's title was compared with its page address: all agree.
+- **Trap for the reviewer:** the older page bindings are wrong on at least 10 pages (for example the Diploma in Applied Science page is also bound to "Certificate in Livestock Health", a course no longer on the site). The proof matches by the course's own official link, not by those bindings, so none reached a proved row. Do not use the older bindings for Lincoln.
+- Not read, by design: fees printed for 60, 180 or 240 credits (not a yearly fee); the November Summer School start.
+- **For the reviewer (S3-FieldConfig-2, after Wollongong v26, Canterbury, Otago and Massey):** Lincoln can go first of the four: it needs no calendar and no fee basis decision.
+- **Next:** Victoria University of Wellington.
+
+Signed: COORD-S1
