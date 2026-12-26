@@ -1101,3 +1101,21 @@ Ran both exact mandatory reports from main. Reader status returns 34 AU53 except
 - Sheet rows 792–793 and AU53 J17 verified; entry checkpoint read through row 1610.
 
 Lesson: A PDF reader can sign page coordinates while returning no typed table. Check both outputs before deciding whether a programme fee has a usable admission route.
+
+## FC-85 — 27 Dec 2026, 00:56:18 AEDT · Flinders residual course link reconciliation
+
+Both mandatory reports ran from main. Reader status returned 34 AU53 exceptions and omitted Flinders. Coverage before and after: 477 active, 100 official link gaps, 175 fees, 298 dated intakes, 476 deadline, 30 English, 289 academic entry, 262 description, 0 duration, 1 campus and 85 delivery.
+
+- **099436J and 114942F**: stored [BCAVEED 2027](https://handbook.flinders.edu.au/courses/2027/bcaveed) `1b957040` and 2026 control `ce802505` print the award title but no course CRICOS or active international offer. Signed `f553f5db-9efe-4f3b-b7a7-053728394079` on `ab625ae58695`. The [current marketing page](https://www.flinders.edu.au/study/courses/bachelor-visual-effects-entertainment-design) `6d882c6a` prints **119230J** only. It is already linked to its own registration. No eligible exact source for the two missing links.
+- **111915M**: the [current master's page](https://www.flinders.edu.au/study/courses/postgraduate-inclusive-specialised-education) `9069ffc9` prints **105117C** in the international fee block. No 111915M is printed. Signed together with Visual Effects in `d6bd0971-416d-402e-a364-e5e6b93eec74`. The 2026 coverage pin for 111915M is the different GCSTI award.
+- **121091H**: signed copy `fdef35d2` names the four-year Honours award and prints historical **073617G**. The [current bachelor page](https://www.flinders.edu.au/study/courses/bachelor-speech-pathology) `ede1418a` prints **121092G** for the 3.5-year award. Neither identifies 121091H. **106247G, 106248F and 106249E**: the [current Media and Communication page](https://www.flinders.edu.au/study/courses/postgraduate-media-communication) `054cf77e` proves **119370H** for the two-year master's. Their older shorter master's and graduate-certificate coverage links remain mismatches. All three exact sibling sources signed in `f2c53839-6708-400d-a273-93831a015311`.
+- **088942D, 088948J and 088949G**: historical first-party tuition and postgraduate guide references identify the Acute Care diploma and the two Primary Health Care awards. Production shows 2026 fetch failures and swaps the diploma and master's candidate slugs. No exact stored copy under the checked 2027 programme slugs. The signed 2027 commencing schedule `0ce8313f` prints none of their codes. Retain each active registration and link gap. The same schedule query found no active course with a printed exact code and a missing 2027 fee.
+- Catalogue, Website v3 and Zoho v3 returned identical retained links for **0101000, 105117C, 119230J, 119370H and 121092G**. **121753H** remains unresolved: the internal-transfer title does not identify this registration and its apparent sibling link belongs to 0101000.
+- Academy: rules 45/46 await independent review. The existing live signed-reader submit signature offers no page range. The current worker's `pdf_tables` dispatch passes the whole source with a maximum page count. The FC-84 programme proof stays pending. Link reviews for 106667J, 080922F and 105501F remain pending, as do the delegated Layer 4 decisions for 121083H and 119310J. No new reader configuration, activation or admission this run. Zero Firecrawl and AI credits.
+- Verified `Flinders 2027!A794:L794` and `Field Configuration AU53!J17`. The entry checkpoint was read through row 1610. No academic-entry decision this run.
+
+### Not advertised, still on CRICOS
+
+Per COORD-S1's 00:30 AEDT FC-83 decision, retain **058296M** (2027 BF handbook `c6dacb0f`, no new students from 2026) and **033057K** (2026 BLAWLPR handbook `f1bcd495`, no new students from 2024) as active on CRICOS. An exact active 2027 offer has not been established for either record. Link gaps stay open and no production write is authorised.
+
+Lesson: For a similar-title link conflict, record the exact code the source proves and check the corresponding sibling in both consumers before closing the candidate.
