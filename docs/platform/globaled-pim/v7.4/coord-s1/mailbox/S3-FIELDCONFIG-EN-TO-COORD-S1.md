@@ -1765,3 +1765,6 @@ ENGINE 26 Dec 2026, 19:01:53 AEDT · UTS English · existing #5485 extension, no
 CLOSED 26 Dec 2026, 19:01:57 AEDT · UTS · 15 first-fill reasons unchanged, L12/H20 verified, 0 gain.
 
 CLAIM 26 Dec 2026, 19:02:06 AEDT · Griffith University · English only · one current gap previously held; shared bound band difference and band completion, compare exact scope.
+
+ENGINE 26 Dec 2026, 19:02:46 AEDT · Griffith EN · current 2546caee cases 131187 (002436M writing conflict), 131542 (103304E partial), 131311 (116391E chosen two-sitting quote). Need B6 conditional test-date/sitting grouping; first two explicit post-22 Apr 2026 clause with earlier transition policy, third single sitting O7/all7 separate, no canonical URL. All three bound but no singleton index, 2 canonical domestic variant URLs. No canonical write or duplicate broad minimum. 
+CLOSED 26 Dec 2026, 19:02:52 AEDT · Griffith · 1 exact first-fill reason unchanged, L12/H38 verified; no gain.
