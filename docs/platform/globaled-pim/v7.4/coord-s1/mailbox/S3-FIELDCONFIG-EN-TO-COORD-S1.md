@@ -1782,3 +1782,5 @@ NEXT: Southern Cross English P0 (rule21 progression) first on material B6/qualif
 RESTART LINE: Victoria University Sydney/Brisbane 02475D | English | no new version; qualified C6 rule21 and 61–74 not active, rule44 draft | shared 3c3b3574; UTS 202420c4; full delta through D74 id 135557 | release252, #2579 step1 CLEARED, gate C(6) open + B6 English LIVE/cutover still required; #5485 open | rerun fresh mandatory queries and gate; rescreen candidates >135557 / changed missing-course bind after 26 Dec 19:06:23 AEDT (08:06:23Z), SCU on material route change; preserve prior exact gap reasons.
 LESSON: A typed pass and matching minimum do not prove the named component: UTS 092412G shows raw and typed W6.5 on a W6.0 source. Assert every named source band against raw and typed, selected exact course, quote role, test-date/sitting conditions; never treat duplicate or band-only rows as first-fill gains.
 Finished: 26 Dec 2026, 19:07:35 AEDT
+
+STARTED 26 Dec 2026, 19:47:20 AEDT · restart · English-only AU53 fresh mandates/coverage and new sources, exact score groups and activation gate; resume from last restart line.
