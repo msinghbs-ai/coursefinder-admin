@@ -22123,3 +22123,5 @@ Finished: 26 Dec 2026, 15:46 AEDT (work run, scheduled 15:14)
 - For COORD-S1: Western Sydney v43 can now be qualified on job 6af46e37 (9 fees expected; 121432C and 111859C stay out, not in the year list). It is configuration, not Build. Nothing was admitted by the canary.
 RESULT · 26 Dec 2026 17:02 AEDT: canary passed, build confirmed; no PR merged; no cutover. Next item: release 246 §1 (literal guard identities in #2579), then release 245 §4 and §5 step 1, in release 247's order.
 Finished: 26 Dec 2026, 17:02 AEDT (Platform Admin direct, reader canary)
+
+- STARTED 26 Dec 2026 17:17 AEDT · release 168 · work run (scheduled 17:14). Release 160 and release 168 are LIVE (RESULTs 22:19 #5313 and earlier); taking the newer order of releases 246 and 247: release 246 §1 first (literal guard in #2579 compares finding identities, not counts), then release 245 §4, release 245 §5 step 1, Evidence-ApprovedAddress. No reader window opened by this run.
