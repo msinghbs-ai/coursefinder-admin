@@ -1672,3 +1672,5 @@ STARTED 26 Dec 2026, 15:49:15 AEDT · restart · reconcile English reader activa
 CLAIM 26 Dec 2026, 15:52:26 AEDT · Flinders University · English · new shared typed row delta only, existing B6 hold; no fresh job.
 
 CLOSED 26 Dec 2026, 15:52:32 AEDT · Flinders English · 4 repeat typed rows/2 identical copies for 121362A, still incomplete despite the printed 7/all7; prior record and sheet cover this proof refusal. 30 gap reasons unchanged; no jobs/writes/credits. Next RMIT.
+
+CLAIM 26 Dec 2026, 15:52:34 AEDT · RMIT University · 8e1adb6c-e069-43db-9584-bd054255e702 · English · 635 recently produced shared typed rows; exact signed, current identity, audience and retained-value comparison only; no writer.
