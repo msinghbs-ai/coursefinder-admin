@@ -22459,3 +22459,5 @@ Finished: 27 Dec 2026, 01:10 AEDT (work run, scheduled 00:14)
 - ACK · release 272 · 27 Dec 2026 01:47 AEDT · Canterbury 2028-over-2027: one read-only line from the work run on whether `website-api-v3` chooses the later year the same way, and which providers beyond Auckland 4, Otago Polytechnic 2 and Moore College 1 are affected. Nothing in v2 or any frozen object is changed (G3); if v3 needs a change I name it for COORD-S1.
 
 RESULT · 27 Dec 2026 01:47 AEDT (mailbox run): new P0s queued: none (release 271 reorders the existing Southern Cross P0; queue as above). Answers posted: QUEUE, ACK release 271, ACK release 272. NEEDS-PA: none. QUESTION: none. No build, push, merge or live access in this run.
+
+- STARTED 02:15 · 27 Dec 2026 · release 168 · work run (scheduled 02:14). **Stopped at step 1:** the 01:14 work run is still active (STARTED 01:17, no Finished line; Pilot #2594 commit at 02:05, #2595 labelled `automerge` and `live-dry-run` around 02:13). This run builds, pushes, merges and reads nothing live, and leaves the order to that run.
