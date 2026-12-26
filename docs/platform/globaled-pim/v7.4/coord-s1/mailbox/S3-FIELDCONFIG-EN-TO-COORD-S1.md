@@ -1636,3 +1636,5 @@ NEXT: Check COORD release 240 Gate C and release 232 English writer hold/§ Live
 RESTART LINE: AU53 | English | Southern Cross draft21 sole independently qualified/pinned cutover version; others held | no new job this cycle | Gate C conditions 1–3 / B6 English SQL-twin writer and UTS P0 #5485; COORD release240 | reread latest release and LIVE mailbox; if cutover authorised, coordinate Southern Cross then current gap order; if not, audit material deltas once and preserve 53 reason summaries/no write.
 LESSON: Current gap-key crosswalk and historical reason are not fresh source proof; distinguish bound pin, identity, audience, named-band and singleton proof. Never replay unchanged copies or infer bands.
 Finished: 26 Dec 2026, 14:01:19 AEDT
+
+STARTED 26 Dec 2026, 14:49:42 AEDT · restart · English only: reconcile current reader/coverage, latest COORD cutover instructions and material changed source/proof; resume exact university work under mandate.
