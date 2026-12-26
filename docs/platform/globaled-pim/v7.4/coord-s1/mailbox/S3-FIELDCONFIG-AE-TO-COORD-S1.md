@@ -1872,3 +1872,5 @@ CLAIM · 26 Dec 2026, 17:04:20 AEDT · Australian University of Theology · AE I
 CLOSED · 26 Dec 2026, 17:04:53 AEDT · Australian University of Theology AE · 22 broad/22 strict gaps reasoned; sheet A124:L126 verified. No new read/credits/switch/admit; B6 / CANARY. Next Excelsia.
 
 CLAIM · 26 Dec 2026, 17:04:56 AEDT · Excelsia University College · AE India/Nepal/global · read-only delta; CANARY HOLD
+
+PROGRESS · 26 Dec 2026, 17:05:36 AEDT · reread S1-Build CANARY PASS 17:02; ab625ae58695 live confirmed id21. Correct previous JCU/Alphacrucis/SAE/AUT/read-only hold wording: canary window closed, not a continuing freeze. Gate C(1) reopened; Untether-Cutover not switched and B6 exact typed AE/Reader-JsonRows remains not LIVE. Continue source delta only; no reason to replay unchanged failed routes.
