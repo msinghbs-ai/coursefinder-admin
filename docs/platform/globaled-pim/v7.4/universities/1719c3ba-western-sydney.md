@@ -816,3 +816,19 @@ P0 26 Dec 2026, 11:56:36 AEDT · Western Sydney University 1719c3ba · India pro
 - - 26 Dec 2026, 11:59:05 AEDT · Western Sydney University academic entry: same-hash signed original PDF 606f3853-29ad-47f9-988e-07c95f6e7a12/92aadee2605f275c1502381c693b368a8f29b302905eaa2c0e7aed4b7fd37af6 jobs 33f8d47e + d8f89721 proves six active India CBSE/ISC provider entries have GPA 5/6 in place of printed 50/55/60% (GPA wording followed by percent sign); explicit best-four subject group missing for those and three state-board entries. Registered trial 68af3751 proven=true 39 rows is insufficient: Nepal takes first HSC value, truncates nursing-only, misses separate NEB and qualification alternatives; no global IB/GAC/GCE. Always compare the original same-hash full cell, numeric scale and condition grouping, not partial quote or proven flag. Matrix run 6f7e117b spans 461 active rows/72 countries: only exact row correction after hold; whole-run withdrawal would harm sound siblings.
 - CLOSED WITH BLOCKERS; actual switch-on incomplete, next UTas after this claim.
 
+## English · 26 Dec 2026, 13:01:46 AEDT · stored-only material delta
+
+26 Dec 2026, 13:01:46 AEDT · EN Western Sydney 295/306, 11 current exact gaps unchanged: four mobility no URL, 086119G title-only, three outdated/exit, two pathway companion and 097592B exact MD companion O7/all7 still untyped. One changed shared exact 121442A b44e9962: raw O6.5 “minimum 6.0 in each subset”, typed incomplete, existing overall6.5/empty bands, no current bound/index. Not first-fill or absent evidence; no duplicate draft/capture. Existing 5 retained conflicts preserved; no English switch/write before cutover. COORD owns other fields. Lesson: universal subset floor is explicit but still requires same-group typed proof and selected binding.
+
+- 021693C / b78b4222-c417-4263-97a9-08d5bd60757f · mobility identity/no own URL · no bound
+- 021694B / 4961872e-d6f9-413c-ba2e-f05302194773 · mobility identity/no own URL · no bound
+- 021695A / afc75f5d-8378-468d-a1d5-e810a9b08144 · mobility identity/no own URL · no bound
+- 021696M / ab469a07-3302-4fbc-8666-227dcb901cd5 · mobility identity/no own URL · no bound
+- 086119G / f84895c5-1876-405d-ab88-a29061fece42 · title-only / source identity · 5d0b88ca-8ca4-4b7e-b1b8-705deeb1296f
+- 094198C / 25e39c39-f012-4e10-af66-59a8a4d17044 · pathway vs teaching qualification scope · 79709179-2ed4-4f83-9662-b7ed9f1481cb
+- 097005D / 7dcc3394-0de5-491d-bf91-105b88e20e21 · old edition/exit role · ed52a89f-9727-4fa6-852d-625b36a92694
+- 097592B / e610b51c-f0da-4e6c-8caf-e1654f82a692 · MD exact companion untyped · eb8fc633-e6d4-48a1-8eee-104a6ff99cb2
+- 103730J / 3b8ae55d-b91b-4c44-bacc-341acabbc0c2 · old edition/exit role · eaa1bd3c-5081-4158-8943-bb2e40ed2d73
+- 110879G / 0dc09ae4-f665-4078-b8af-24249332a994 · pathway vs teaching qualification scope · 6289659d-f0a5-4f54-88db-2a8921b17f07
+- 114850K / 652baaa3-7056-4aae-a527-50d4f2357da5 · old edition/exit role · c1fe00c6-cae0-4c0b-95eb-6684d4edaf71
+- 121442A · D74 124108 · 6909b2dd-6fcd-4d88-aaad-e5011a44f705 / 239a9b79f1ce73fda0d28052aa6f5171591d99762a402c430a9cbe3681c8b75d · b44e9962-906a-4c69-b160-9ee60e1974c1 · IELTS 6.5 overall score with a minimum 6.0 in each subset, or equivalent English language proficiency. Overseas qualifications must be deemed by the Australian Education International - National Offic · [{"id":"1f6a83d2-9c8a-4800-b18a-b5efab63fa84","bands":{},"overall":6.5,"evidence":"be6c1f42-1827-4d65-a113-152a43ea04e7"}] · bound=false, index=false; held.
