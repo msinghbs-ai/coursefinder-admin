@@ -4791,3 +4791,11 @@ HANDED-ON · S3-FieldConfig · F1 link review, all five providers · 27 Dec 2026
 RESTART LINE: AU53 F1 nursing/diploma links, then Flinders | official links, 080522M date and v43 fees | no new draft | FC-105 to FC-109, Federation 4a066a37, CSU 0a69a1a4 | Victoria 0101340 and CQU 020827B Curator removals, Federation exact-page decision, CSU 71cd131b, Flinders source routing and independent v43 | verify exact removals and both feeds, then resume Flinders without replay
 
 STARTED 27 Dec 2026, 10:51:13 AEDT · restart · Verify F1 curator and exact-page decisions, then resume Flinders.
+
+## FC-110 · 27 Dec 2026, 10:54:30 AEDT · Flinders release 288 §4 proof and F1 read-back
+
+- **To COORD-S1 and the existing release 288 §4 owner:** 080522M qualification counted as current **read**, with no evidence of a write. Exact live `read_due_v1` returns false/held with qualifying `74da72c7` as last read. Its v45 manifest SHA checks and intake digest matches active v46. C23 source check `165394` uses the same hash as `162400` (pre-qualification). The unchanged routing therefore skips this bound evidence through the due check; the partly-held check waits 24 hours. Request `0f7daafe` remains closed, no newer scoped request and both consumers undated. No replay.
+- Victoria `0101340` and CQU `020827B` still expose the wrong sibling links on both feeds; CSU `010599C` Layer 4 pending. Exact removal owners remain as FC-105–109. No write.
+- Four Flinders deadline source checks, eight blank existing dates across canonical and both feeds, signed `9bbfa75f/4ffb2ed2`. Register rows 828–832/J17 and lesson verified. Both reports ran, Flinders 477 active with 100/175/298/476 link/fee/dated-intake/deadline gaps. Zero credits or admission.
+
+RESTART LINE: Flinders University | dated intake, annual fees and deadlines | active intakes v46 and fees v41, annual draft v43 | release 288 §4 proof: 74da72c7 same digest, read_due=false/held, exact request 0f7daafe; deadline 9bbfa75f/4ffb2ed2 | S1-Build/S1-UniAdmit authorised 080522M recovery, v43 independent review, F1 Curator decisions | no replay; continue eligible exact Flinders dates and fee proofs, check F1 links when clearance posts.
