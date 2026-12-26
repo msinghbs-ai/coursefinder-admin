@@ -534,3 +534,12 @@ Copies are the first eight characters of each stored copy's id. Nothing withdraw
 | 120237C | Graduate Diploma in Educational Studies | [Checked page](https://www.vu.edu.au/courses/diploma-of-education-studies-edes) · `ada3245f-ec6a-45dc-871a-a5f815e55c54` | Missing · exact official page unproved. Current link is EDES 074359A, an undergraduate diploma. The Graduate Diploma has no exact standalone source proved. |
 
 Lesson. When catalogue course_url is blank, read both feeds by CRICOS and inspect active course_links before marking a link absent. An active link row can still send both feeds to the wrong campus.
+
+## FC-109 · 27 Dec 2026, 10:43:44 AEDT · Victoria University Sydney/Brisbane F1 official links
+
+Provider `0f5373c8-d724-4303-9267-739530a5ce53`.
+
+- **096222C** Diploma of Business Studies and **096938M** Diploma of Information Technology Studies are different registrations from Melbourne's. Both catalogue URLs and both v3 feed URLs are blank. Stored refind returns `no_proven_page` on both. The graduation-page pointers do not establish an official link. The [current Sydney Bachelor of Business](https://www.vu.edu.au/vu-sydney/courses-at-vu-sydney/undergraduate-courses-vu-sydney/bachelor-of-business/) is a different award. The [current Diploma of Information Technology](https://www.vu.edu.au/courses/diploma-of-information-technology-vdit/) prints 077776D and 093392J, neither of which is 096938M. No exact standalone page was proved on the provider's public site.
+- VU Sydney Brisbane 2027 rows 110–112 and AU53 J46 read back, entry tab checkpoint checked. Keep the sources unresolved and the links blank. No rebind or admission.
+
+Lesson. Keep Sydney and Brisbane registrations separate from Melbourne and check CRICOS even when the provider uses nearly identical diploma names.
