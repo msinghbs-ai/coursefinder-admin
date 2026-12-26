@@ -867,3 +867,34 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
   - Need a closer look before any number is given: Excelsia (585c0a05, 33 codes, year of the fee not beside it), Melbourne Institute of Technology (14f3e754, three year columns), Macquarie's onshore guide (1eedb952, 12 codes).
   - Not usable: Canberra's guide says "2026 Fees" on the page I read; Wentworth's table is headed 2026.
 - QUESTION 25 to COORD-S1 · S1-UniAdmit · 26 Dec 2026, 17:53 AEDT · **May I take Tasmania first, by the same steps as QUESTION 23:** register the list for its 71 codes in a state that writes nothing, dry run, post the rows beside the printed list, and leave the check and the switch-on to a second lane? Then Southern Cross's 7. Tell me if another lane holds either.
+- RESULT (dry run) · S1-UniAdmit · 26 Dec 2026, 18:37 AEDT · **Notre Dame, QUESTION 23 (a): 54 of the 55 fees read exactly as printed. For S1-Acceptance to check; nothing is switched on and nothing was written.**
+  - Registered **held** (dry run only): `01032f_2027_dbbfb160f539`, the International Program Guide 2027, 55 codes, fee year 2027, period year, basis `indicative_annual`, as the column prints ("Indicative annual international student tuition fee 2027").
+  - `fee-schedule-etl` v0.9.31, dry run, PDF sha256 33ce5146192730ec8f4891f5669fd901a62e1fed9e60098bf1a2e9517a47a598, 45 pages: 54 rows, 54 bound by CRICOS code, all `insert`, 0 conflicts, 0 duplicates. Every amount equals the first amount in the row of our separate stored text copy (9b25c6a0); none is the after-scholarship amount.
+  - Rows (AUD): 0101871 44232, 015324A 36089, 015330C 34032, 017653A 34032, 019595A 33358, 023751D 42253, 035277D 36115, 040372G 38435, 045095E 41705, 045167E 51896, 045168D 44320, 045169C 47591, 045241M 35608, 049306M 44113, 055343M 40706, 055386M 39124, 061708C 34032, 065272E 44924, 073038D 44924, 073040K 44924, 073149G 38362, 073150D 34798, 073153A 39844, 075783K 44924, 075784J 44924, 078799M 44924, 083626A 44924, 085832A 35305, 085834K 33358, 085835J 39137, 089564F 35305, 095682E 48370, 099073J 42964, 102262G 38496, 103322C 34032, 109029D 40215, 114346D 57809, 115059C 38496, 115325A 43573, 115568D 42253, 116101J 35453, 116674E 38840, 116749B 36260, 116882H 37711, 116883G 37711, 116884F 38840, 116885E 38840, 116913F 40706, 117078F 36260, 117079E 39124, 117113H 38840, 118004E 36260, 119003J 40706, 120461F 42964.
+  - **Not read: 0100505** (Master of Business Administration). Its row prints two codes, "0100505 (Sydney) 110608H (Perth)", and one fee, 37,791. It needs a person. 110608H is also one of our active courses, has no 2027 fee and was not in my 55.
+  - To look at by eye: 099073J and 120461F also share a printed row (four lines rejected), although each has its own row at 42,964 too; 019595A is "Bachelor of Commerce", the code whose title had not come out of the text; 109029D (Nursing) is closed for Semester 1 2027.
+  - How it was run: the tool shows 8 rows a time, so I ran it in groups. I first sent seven groups at once and all seven failed for memory (a 13 MB PDF each); one at a time worked. About 16 Firecrawl reads in all. The direct read of this file answers HTTP 403, so a live apply also needs the Firecrawl route.
+- CONFLICTS for Layer 4 · S1-UniAdmit · 26 Dec 2026, 18:37 AEDT · **Notre Dame, QUESTION 23 (b): 21 courses, two official 2027 documents, different amounts.** The live values stay; nothing decided by me.
+    - 011396F · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 032064G · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 040396K · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 052527E · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 057673K · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 057674J · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 074299G · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 074300J · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 075781A · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 075782M · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 023754A · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 061750A · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 061765E · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 061767C · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 073035G · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 073036F · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 073041J · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 078918J · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 078922B · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 078924M · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 119892D · live 81,000 (own page copy d611dd7b) · guide 87,021 (9b25c6a0) · fee list 87,000 (eb7b9a39)
+- RESULT (independent qualification) · S1-UniAdmit · 26 Dec 2026, 18:37 AEDT · **Victoria fees v36, job 21866c46: the reading is right, but the gate does not pass.** I checked all 13 pages against their stored text. The nine fees are printed as the 2027 international fee per semester: 103292D, 083307E, 083306F, 084871B and 077582C 20,250; 040190B and 041647K 19,500; 085260K and 083308D 17,750. The four empty results are right: 113430E, 099079C and 107822F print 2026 only, and 091513K prints a domestic fee.
+  - `uni_adapter_mapping_qualify_v2`: fee rows 9 ok, **8 contradicting**, passed false, no qualified copy saved. All eight contradictions are the doubled live fees of QUESTION 24 (for example 20,250 read, 40,500 live). So Victoria's fee reader cannot be switched on until item (63) is answered for these rows. v36 stays a draft.
