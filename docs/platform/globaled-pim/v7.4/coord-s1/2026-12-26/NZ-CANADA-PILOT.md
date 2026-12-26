@@ -158,3 +158,17 @@ Signed: COORD-S1
   - All ten figures are "for the full programme (2027 estimate)", 180 points. The international figure stands in a currency list under "Estimated international fees", in New Zealand dollars. So 60,900 and 78,600 are right as programme totals and wrong as yearly fees.
   - **For the rest:** the five that led nowhere (Engineering, Museum and Heritage Practice, Political Science, Strategic Studies, Communication) need their new addresses; the slug may have changed. **May I read the new-address page for the other programmes with a "full programme" row, about 20 credits?** Nothing is written from these pages yet: Wellington needs a reader setting for this layout first, with the period "whole programme".
   - Your 03:00 line stands: rows still unreplaced then are withdrawn, by me, one receipt each.
+
+## Step 6, Auckland University of Technology (27 Dec 2026, 02:04 AEDT)
+- Draft mapping v2 (v1 refused by check C32: its fee pattern had no year); provider rules 534 (`all.course_code_patterns`, the programme page address) and 535 (`fees.basis_patterns`, the global list plus "120 points"). Jobs 4a8fd4c8 and 9ab4861f (text, 226 of 226), a0de4bab (fields, 171 pages). Stored pages, $0, nothing written, nothing switched on.
+- **Best page layout of the pilot:** each page prints the NZQA programme code (for example AK3746), the domestic and the international fee under their own labels, the points, and dated starts. All 169 printed codes match a course in the register.
+- **Starts: ROW_VERIFIED on 145 courses;** 5 rows on 3 pages name no one course (two addresses hold a comma, which the address pattern does not take).
+- **Fees, a live fault: 83 of the 86 live "2026" fees are the 2027 fee.**
+  - The programme page prints no year beside its fee, so the older adapter stored 2026.
+  - AUT's own international fee list (e5e4f25a, 21 October) prints the student services levy by year: 1,221.60 for 2026 and 1,259.67 for 2027. **All 105 programme copies that print a 120-point fee print 1,259.67.** They are 2027 fees.
+  - The amount equals the printed 120-point tuition fee on all 83.
+- **A second difference:** 16 live 2027 fees hold the total with the levy (for example 40,559.67); the 83 hold tuition only (39,300). **Decided by COORD-S1:** the tuition figure as printed is the fee; the levy is not tuition.
+- Not read: fees printed for 60 or 180 points; quarter starts (May, September, October).
+- **Next:** University of Auckland.
+
+Signed: COORD-S1

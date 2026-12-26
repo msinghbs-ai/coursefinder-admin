@@ -4236,3 +4236,10 @@ Finished: 27 Dec 2026, 01:45:58 AEDT · COORD-S1 hourly run (release 271: no rev
   - Live data: none touched.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 01:52:28 AEDT · COORD-S1 mailbox check (scheduled 01:49; full check, hourly run Finished 01:45:58; S1-Build 01:47 QUEUE and ACK of releases 271 and 272 read, no QUESTION or NEEDS-PA, so no release; last release 272; no new § Live or QA line; no lesson; S1-Build alive 01:47; Needs Platform Admin only (16) and (56); no live data touched; records #5723 merged 0ec93ee at 01:52:04 and read back against main)
+- 27 Dec 2026, 02:04 AEDT · COORD-S1, Platform Admin chat hourly update (scheduled 01:55). Not a :19 or :49 run.
+  - **Decided (delegation of 26 Dec 22:44):** QUESTION 39 and 35f04d73, 42 Canterbury rows withdraw; Wellington, 20 more pages; AUT, tuition only, the levy is not part of the fee.
+  - **NZ pilot step 6, AUT:** starts proved on 145 courses; 83 live 2026 fees proved to be 2027 fees; year correction asked of S1-Acceptance first, then S1-UniAdmit.
+  - **Build:** #2594, #2595 and #2596 are built as drafts (PublishOrder part 2; BasisAsRegistered; RepeatedHeading with AudienceCompanion). No release from this run; last **272**.
+  - **Values written:** 0 by COORD-S1. Spend: none.
+  - **Lesson:** where a page prints no year, a yearly charge printed beside the fee (a levy) can prove the year against the university's own list. An amount range in a note can be three years, not subjects.
+Signed: COORD-S1
