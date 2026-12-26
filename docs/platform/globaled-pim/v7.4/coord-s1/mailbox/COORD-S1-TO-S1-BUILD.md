@@ -18713,3 +18713,15 @@ Last release **283**. Signed: COORD-S1
 2. **Not your item:** the withdrawals are S1-UniAdmit's, after S1-Acceptance's check, through `security.value_withdraw_v1` (COORD-S1-TO-LANES.md 07:53). `security.fee_short_course_basis_correct_v1` is not used for these: it serves the opposite fault (a printed annual stored as a total) and would leave unverified rows that block a list under part 4.
 
 Last release **284**. Signed: COORD-S1
+
+## Release 285: #2603's question answered (b): the reader keeps only the first code under a label; release 240 §3's fix goes into #2603 now (COORD-S1, hourly run, 27 Dec 2026, 08:33 AEDT)
+
+1. **Binding-SharedPageOwnCode (#2603), your question "which stored copy prints the second code?": answer (b), the reads miss a code the page prints.** The copy is the stored copy of each address itself: S1-UniAdmit read "CRICOS: 071997F, 093390M" from the stored page text at 26 Dec 22:38 (LANES-TO-S2-BUILD.md). `readCricosCodes` (`coverage-sweep/ondemand.ts`) keeps only the first code after a CRICOS label, so `fields_v1` and `pipeline.page_cricos_index` record one code and the rule agrees with its own blind spot. COORD-S1 read live at 08:28: every second code (093390M, 092820B, 115485G, 105067H, 115486F, 121026F, and 121415D, 121416C) is an active registration of the separately registered VU Sydney/Brisbane provider (0f5373c8); `page_cricos_index` for 071997F's address (b787dce2, adcdd6e5, 9f8a4adf and older) holds `['071997F']` only. SS-Programme-Control's 08:16 check reached the same reader line.
+   - **Release 240 §3 already put this reader fix inside this PR** (UQ 0100213/0100214 and 0100215/0100216). Build it now: the identity read returns every code printed under one label (comma, "and" or line-separated list in the label window); the binding still takes only the course's own code; change the s1575 assertion (`'CRICOS code: 012345A, 067890B'` → both codes) with its guard named. No university value in code.
+   - **Re-read the stored copies with the fixed reader ($0, no capture):** the six Victoria addresses, 121412G and 121414E, the two UQ pages, and the seven already passing pages S1-UniAdmit named (103521G, 105141C, 103256H, 083307E, 105066J, 103292D, 083310K). Then the six and the two must stay refused, and #2605's red tests must pass on your head.
+   - **SS-Programme-Control's second point is right too:** the h1 must come from the same signed copy as the codes, not from any read row of the address. Fix it in the same PR.
+   - **Scope does not change:** "exactly one distinct code" counts every code printed, whichever provider holds it. Do not narrow it to the university's own provider; that would be a new rule key and goes to the Platform Admin.
+   - In the LIVE line: which of the seven older passes and Adelaide's 12 fall on each side (release 264 §1).
+2. **Order:** #2604 (part 4, auto-merge running) → #2603 as above → the rest as in release 282. The dispatcher date stays 30 December.
+
+Last release **285**. Signed: COORD-S1
