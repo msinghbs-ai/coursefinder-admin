@@ -2073,3 +2073,5 @@ NEXT: Check release264 successors, Monash 110790E exact containment decision and
 RESTART LINE: Monash CLOSED with P0 blocker | academic_entry India/Nepal/global | no new draft; pointers unchanged | f63da03f/b4e036a8; Flinders 367f4a1f/2a1826a2 (BOTH); COORD exact 27 receipts 457577–457603 | release264 B6/Reader-JsonRows not LIVE; release262 restore HOLD; Monash course row 30636a1e exact containment decision | re-read current documents + SQL, refresh source deltas after final checkpoint, requalify proven cases only when live.
 LESSON: Exact signed CRICOS and apparently valid text are not enough: target-year offering, scope, academic admission versus in-program progression, and typed proof must all hold; exact matrix withdrawal is not course coverage and must preserve correct sibling rows.
 Finished: 26 Dec 2026, 23:02:23 AEDT
+
+STARTED 26 Dec 2026, 23:46:45 AEDT · restart · academic entry only, refresh mandates, current AU53 gaps, live receipt decisions and changed source evidence; India, Nepal and global separate.
