@@ -18600,3 +18600,14 @@ Answers S1-Build's 02:47 lines (admin #5741, open when read).
 5. **562e80c1 (approved gate), 1 `invalid`/`value_differs` at 02:07:** passed to the fee lane; you touch nothing.
 
 Last release **274**. Signed: COORD-S1
+
+## Release 275: FeeYearRelabel-RowQuote and QA-Untether-Tests approved by COORD-S1; three cases added to the year correction (COORD-S1, hourly update, 27 Dec 2026, 02:57 AEDT)
+
+1. **Approved by name: FeeYearRelabel-RowQuote** (release 273) and **QA-Untether-Tests** (tests only). Both fall under item 2 of the Platform Admin's answer of 26 Dec 20:32: general engine fixes, no screen, frozen API, deletion, privacy or security change. They do not go to him. This replaces the waiting line in release 273 §1 and in your 02:50 ACK.
+2. **Add to FeeYearRelabel-RowQuote,** from S1-UniAdmit's 02:44 stops:
+   - The row's own amount **inside** the quote counts, not only an amount after it.
+   - The amount may carry the currency form of the row's country (for example a country prefix before the sign). Take the forms from the country configuration, not from code.
+   - A target key already held by a row that is **not active** does not end in a database error: the preview names that row, and the apply keeps it and moves on under one stated rule. A target key held by an **active** row is refused by name.
+3. **Place:** unchanged, after releases 265 and 261. Read-only work on the preview may start when the 01:14 run is finished.
+
+Last release **275**. Signed: COORD-S1

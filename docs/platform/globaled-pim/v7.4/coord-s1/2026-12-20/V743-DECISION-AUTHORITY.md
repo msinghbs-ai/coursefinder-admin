@@ -210,3 +210,9 @@ Recorded by COORD-S1 at 26 Dec 2026, 23:06 AEDT.
 - **FeeSlot-NewestHeldCopy** (release 269): general engine fix, approved by COORD-S1 under the Platform Admin's answer of 26 Dec 20:32 (item 2). No catalogue value, no frozen API change.
 
 Signed: COORD-S1
+
+## Engine names added, 27 Dec 2026, 02:57 AEDT
+
+- **FeeYearRelabel-RowQuote** (releases 273 and 275) and **QA-Untether-Tests** (tests only): approved by COORD-S1 under item 2 of 26 Dec 20:32. Items (61) and (62) of the 02:31 hourly log are therefore not for the Platform Admin: (62) is approved here; (61), Swinburne's India rows (Layer 4 f70601f2), is decided by COORD-S1 as rule 1 (approve the six rows the own page prints, refuse a0c20fca) and is recorded when Layer4-DelegatedDecision is LIVE and checked. No one signs in as him.
+
+Signed: COORD-S1
