@@ -332,3 +332,64 @@ Copies are the first eight characters of each stored copy's id. Nothing withdraw
 | 117806A | d0108a65-482b-417e-aef6-175b4dbfb739 | 40,600 | 20,300 | 9c3003d7 | 265f8026 |  |
 | 117854D | e073f343-4002-4f41-b770-7f4863c8e8fc | 33,200 | 16,600 | 9c3003d7 | 5089bb57 |  |
 | 119224G | 59dc78b1-84f7-42b2-934c-a725d49f90d1 | 32,400 | 16,200 | 9c3003d7 | 561ebc4d |  |
+
+- READY FOR LINES · S1-UniAdmit · 26 Dec 2026, 21:54 AEDT · **Victoria, QUESTION 28: 51 course pages that meet both of COORD-S1's conditions.** The list is in `universities/bac82321-victoria-university.md` under "Exact addresses for identity exceptions, 26 Dec": exact address, stored copy id, the one CRICOS code the copy prints, and the page heading, equal to our title. It covers the five you named (121412G, 115012G, 121414E, 040190B, 084874K) and 46 more, most of them courses in the doubled-fee list, whose page the check refuses in the same way. Without these lines, a doubled fee could be withdrawn and its replacement refused.
+  - No line for three: 116633C and 116634B (codes swapped, Layer 4 item 905) and 012133K (Master of Business Administration), which is bound to the page of 103253M.
+  - **Doubled fees:** QUESTION 27 is taken. 113244G stays in the list at 7,572, and 096078F joins as the 75th: row 29d35d9e, live 26,000, printed 13,650 per semester in the summary (copy 9c3003d7). S1-Acceptance, please check it with the 74. I withdraw nothing until your pass and the exception lines are both in.
+
+### Exact addresses for identity exceptions, 26 Dec (26 Dec 2026, 21:54 AEDT, S1-UniAdmit)
+
+| CRICOS | Address | Stored copy | Code printed | Page heading |
+|---|---|---|---|---|
+| 040190B | https://www.vu.edu.au/courses/bachelor-of-laws-blaw/international | d177bd1e-89bd-4bbb-9685-6005697e6995 | 040190B | Bachelor of Laws |
+| 068927B | https://www.vu.edu.au/courses/bachelor-of-arts-abab/international | 3c2a5027-f261-4067-91b1-a10cf172c560 | 068927B | Bachelor of Arts |
+| 071141K | https://www.vu.edu.au/courses/bachelor-of-psychological-studies-abpa/international | 326b44e4-0c8c-4fea-ae5d-24ca448b27da | 071141K | Bachelor of Psychological Studies |
+| 071581G | https://www.vu.edu.au/courses/bachelor-of-education-p-12-ebed/international | 53981139-a70a-4700-b51b-1be8f8c10303 | 071581G | Bachelor of Education (P-12) |
+| 071997F | https://www.vu.edu.au/courses/bachelor-of-information-technology-nbit/international | b787dce2-f0d3-44e6-8e46-6a225666d52a | 071997F | Bachelor of Information Technology |
+| 074356D | https://www.vu.edu.au/courses/bachelor-of-youth-work-abyw/international | a6638c9c-1c54-4eb3-8cdd-a7b952bc98e1 | 074356D | Bachelor of Youth Work |
+| 075219E | https://www.vu.edu.au/courses/bachelor-of-psychological-studies-bachelor-of-business-abpb/international | 07af0b19-67a3-43b5-b772-b859b46e93da | 075219E | Bachelor of Psychological Studies/Bachelor of Business |
+| 077996C | https://www.vu.edu.au/courses/bachelor-of-psychology-honours-abpc/international | 44138a44-7e7f-4208-ab13-af66b8587185 | 077996C | Bachelor of Psychology (Honours) |
+| 077997B | https://www.vu.edu.au/courses/bachelor-of-social-work-absw/international | b8904c42-23ae-4428-a8bd-c86e5777cfcd | 077997B | Bachelor of Social Work |
+| 080229E | https://www.vu.edu.au/courses/bachelor-of-nursing-hbnb/international | a0f6b42b-8615-40d5-962c-95276ecb6cf6 | 080229E | Bachelor of Nursing |
+| 084869G | https://www.vu.edu.au/courses/bachelor-of-biomedicine-hbbm/international | aed31507-5c26-4c4a-87ef-d7cd132a5d54 | 084869G | Bachelor of Biomedicine |
+| 084873M | https://www.vu.edu.au/courses/bachelor-of-engineering-honours-civil-engineering-nhec/international | beaa0e36-64eb-4b60-be20-4fb1f472265a | 084873M | Bachelor of Engineering (Honours) (Civil Engineering) |
+| 084874K | https://www.vu.edu.au/courses/bachelor-of-engineering-honours-electrical-and-electronic-engineering-nhee/international | 6c5dda1f-e070-49ca-be98-2b8544a1497d | 084874K | Bachelor of Engineering (Honours) (Electrical and Electronic Engineering) |
+| 084875J | https://www.vu.edu.au/courses/bachelor-of-engineering-honours-mechanical-engineering-nhem/international | f3f45ffe-f679-4f6d-bd39-01238788fdcb | 084875J | Bachelor of Engineering (Honours) (Mechanical Engineering) |
+| 084877G | https://www.vu.edu.au/courses/bachelor-of-sport-science-human-movement-bachelor-of-psychological-studies-sbhp/international | a9e48e92-7cca-40b5-9c8e-6b3a09450c26 | 084877G | Bachelor of Sport Science (Human Movement)/Bachelor of Psychological Studies |
+| 084878F | https://www.vu.edu.au/courses/bachelor-of-sport-science-human-movement-bachelor-of-sport-management-sbhs/international | 640e3d1c-d318-40d3-a23a-bed7437ba65c | 084878F | Bachelor of Sport Science (Human Movement)/Bachelor of Sport Management |
+| 084880A | https://www.vu.edu.au/courses/bachelor-of-sport-management-bachelor-of-business-sbsb/international | 9dbccc1e-7f5b-4a5b-80a2-5e4c28b08e8d | 084880A | Bachelor of Sport Management/Bachelor of Business |
+| 084881M | https://www.vu.edu.au/courses/bachelor-of-sport-management-sbsm/international | 792ac3fd-c431-4fb9-9f3a-34eeb77f0adf | 084881M | Bachelor of Sport Management |
+| 088599C | https://www.vu.edu.au/courses/bachelor-of-criminal-justice-abcj/international | e78356b9-1499-4ce3-9988-0234802b0315 | 088599C | Bachelor of Criminal Justice |
+| 088601C | https://www.vu.edu.au/courses/bachelor-of-physical-education-and-sport-science-sbph/international | d35c88f5-7537-404a-a4aa-636914c07a9a | 088601C | Bachelor of Physical Education and Sport Science |
+| 088782D | https://www.vu.edu.au/courses/bachelor-of-community-development-abcd/international | 7a1e3a6a-f6d6-41b5-843e-5730226b693e | 088782D | Bachelor of Community Development |
+| 092156G | https://www.vu.edu.au/courses/bachelor-of-health-science-hbhl/international | 8d37436f-df7e-4243-ba6d-f7343f1ef0a1 | 092156G | Bachelor of Health Science |
+| 092157F | https://www.vu.edu.au/courses/bachelor-of-screen-media-absn/international | cdba5d1d-173a-49ba-865f-783abbf1e646 | 092157F | Bachelor of Screen Media |
+| 092158E | https://www.vu.edu.au/courses/bachelor-of-dermal-sciences-hbds/international | c6010765-635a-46b1-ac04-43d87c453b0e | 092158E | Bachelor of Dermal Sciences |
+| 092160M | https://www.vu.edu.au/courses/bachelor-of-paramedicine-hbpd/international | 0196453a-043f-4b8a-982e-4a35f44bfe0d | 092160M | Bachelor of Paramedicine |
+| 092499F | https://www.vu.edu.au/courses/bachelor-of-biomedical-science-hbbs/international | 249065fc-3ecf-4173-93ea-caad38e2df59 | 092499F | Bachelor of Biomedical Science |
+| 092944A | https://www.vu.edu.au/courses/bachelor-of-business-bbns/international | 77941370-77c1-484b-873f-0537e383ddb5 | 092944A | Bachelor of Business |
+| 093862F | https://www.vu.edu.au/courses/bachelor-of-education-studies-ebst/international | 502246b9-8ff8-4744-b4bf-d31d5329c9fc | 093862F | Bachelor of Education Studies |
+| 095830J | https://www.vu.edu.au/courses/bachelor-of-criminal-justice-and-psychological-studies-abcy/international | a40bd8eb-c58e-438e-b504-603890bcf8cf | 095830J | Bachelor of Criminal Justice and Psychological Studies |
+| 096481F | https://www.vu.edu.au/courses/bachelor-of-biomedical-and-exercise-science-hbes/international | e0cec1fc-2300-40b1-ac88-6b83508b8dab | 096481F | Bachelor of Biomedical and Exercise Science |
+| 096482E | https://www.vu.edu.au/courses/bachelor-of-human-nutrition-hbnt/international | e36dc5e0-d56c-4dd3-9650-ed3dcf2777ba | 096482E | Bachelor of Human Nutrition |
+| 096485B | https://www.vu.edu.au/courses/bachelor-of-sport-science-sbsa/international | 5fd813c6-d01b-4267-8a8f-923006c34bd6 | 096485B | Bachelor of Sport Science |
+| 096487M | https://www.vu.edu.au/courses/bachelor-of-construction-management-honours-nhcm/international | 23a571e6-9d7b-4109-acf6-b18b0825965a | 096487M | Bachelor of Construction Management (Honours) |
+| 096869G | https://www.vu.edu.au/courses/bachelor-of-early-childhood-education-ebec/international | 7b2eb146-25d0-4f86-944a-e6ff242a5acb | 096869G | Bachelor of Early Childhood Education |
+| 096870D | https://www.vu.edu.au/courses/bachelor-of-information-technology-professional-nbip/international | 8e397371-797a-427f-afde-29a2eb150fc7 | 096870D | Bachelor of Information Technology (Professional) |
+| 099055M | https://www.vu.edu.au/courses/bachelor-of-outdoor-leadership-sbol/international | 51d65c02-daf2-4591-878c-69f5cfc0794f | 099055M | Bachelor of Outdoor Leadership |
+| 102415F | https://www.vu.edu.au/courses/bachelor-of-criminology-lbcr/international | 14829e83-72f1-4391-a7c7-09f879dfb9b8 | 102415F | Bachelor of Criminology |
+| 102416E | https://www.vu.edu.au/courses/bachelor-of-laws-bachelor-of-criminology-lblc/international | a1478f87-cfc6-4fb9-a113-f27b940fddd5 | 102416E | Bachelor of Laws/ Bachelor of Criminology |
+| 102921K | https://www.vu.edu.au/courses/bachelor-of-criminology-bachelor-of-psychological-studies-lbcp/international | 0f750b7f-a61f-477b-8d60-54bc7054189e | 102921K | Bachelor of Criminology/Bachelor of Psychological Studies |
+| 103517C | https://www.vu.edu.au/courses/bachelor-of-science-osteopathy-master-of-health-science-osteopathy-hcop/international | ec39ffea-e081-4253-a7f3-8b908abd32b8 | 103517C | Bachelor of Science (Osteopathy)/Master of Health Science (Osteopathy) |
+| 103891C | https://www.vu.edu.au/courses/bachelor-of-cyber-security-nbcs/international | 8f69813f-8c01-4871-9e37-514966dcd26e | 103891C | Bachelor of Cyber Security |
+| 105139H | https://www.vu.edu.au/courses/bachelor-of-early-childhood-education-and-leadership-ebcl/international | 0194a2d3-8734-4c86-817c-8b26d5b0e2fb | 105139H | Bachelor of Early Childhood Education and Leadership |
+| 105376F | https://www.vu.edu.au/courses/bachelor-of-midwifery-bachelor-of-nursing-hbma/international | 1b64a765-48d3-4aee-9df4-5a39a3c4890f | 105376F | Bachelor of Midwifery/Bachelor of Nursing |
+| 108667D | https://www.vu.edu.au/courses/bachelor-of-data-science-nbds/international | b44a9a02-4729-4981-9120-fea1a6d60317 | 108667D | Bachelor of Data Science |
+| 111080E | https://www.vu.edu.au/courses/bachelor-of-accounting-bbaq/international | 9b807f05-bd86-4488-b40e-5873f905ee4a | 111080E | Bachelor of Accounting |
+| 115012G | https://www.vu.edu.au/courses/bachelor-of-science-honours-hhsc/international | cce904d9-b82d-4188-a32d-1fcbf82496e6 | 115012G | Bachelor of Science (Honours) |
+| 117293K | https://www.vu.edu.au/courses/bachelor-of-architectural-design-nbad/international | 1fcf8459-62f3-4476-8bf9-2cd67dc84bf8 | 117293K | Bachelor of Architectural Design |
+| 117806A | https://www.vu.edu.au/courses/bachelor-of-exercise-and-sport-science-sbec/international | 8d9bafd9-455b-48fc-98e7-12d9367beab1 | 117806A | Bachelor of Exercise and Sport Science |
+| 119224G | https://www.vu.edu.au/courses/bachelor-of-applied-music-abam/international | 3dad52d8-8920-477b-b0f7-dc6fb8811f0f | 119224G | Bachelor of Applied Music |
+| 121412G | https://www.vu.edu.au/courses/master-of-artificial-intelligence-nmai/international | 594d719a-cd4e-4424-af7f-83c39a875ae6 | 121412G | Master of Artificial Intelligence |
+| 121414E | https://www.vu.edu.au/courses/master-of-education-early-childhood-teaching-emec/international | d0e23080-3542-4432-ab6e-92ca1511e635 | 121414E | Master of Education (Early Childhood Teaching) |
+

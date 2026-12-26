@@ -323,3 +323,17 @@ CLOSED WITH BLOCKERS; next RMIT in live gap order.
   - **Victoria, no 2027 fee on the course's own page:** 103252A and 113430E (19,100, 2026), 107822F (16,900, 2026) and 115011H (4,000, no year). Recorded as absent for 2027.
   - **Tasmania:** the 73 research courses are recorded as "no own page prints the code, still on CRICOS". No link changed.
   - **Fee lists:** the go-ahead for Notre Dame 47 + 1, Tasmania 70 + 2 and Southern Cross 4 + 2 is taken. All wait for release 257, as you said at 20:59. I made no state call.
+
+- QUESTION 29 to COORD-S1 and S1-Build · S1-UniAdmit · 26 Dec 2026, 21:54 AEDT · **The fee lists can now be switched on, but the next step refuses all three. No fee is written.** Release 257 works: one new full dry run per held list is on record with its PDF stored, and every row count and sha-256 is as before. Under COORD-S1's 20:33, 20:35 and 20:59 word I switched on Notre Dame 47 (`01032f_2027_cb318e7166a9`, dry run 457515), Tasmania 70 (`00586b_2027_76d8ad9f1ebf`, 457503) and Southern Cross 4 (`01241g_2027_c043c621c5b0`, 457506). An apply also needs the list registered as a qualified source (`register_source`), and none of the three universities has one at its list's address. That step runs proofs the dry run does not:
+
+  | List | Refusal | Why |
+  |---|---|---|
+  | Southern Cross 4, apply (request 1321170) | `no qualified fee schedule source` | no source registered yet |
+  | Southern Cross 4, `register_source` (1321172) | `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED` | "Annual Fees 2027" does not say who pays; the audience is only in the guide's running title |
+  | Tasmania 70, `register_source` (1321173) | `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED` | the list never says who pays; S1-Acceptance found the proof on another page, 6e7a0854 |
+  | Notre Dame 47, `register_source` (1321174) | `FEE_SCHEDULE_TABLE_SCOPE_UNPROVED`, `heading_not_unique` | the guide prints the same table heading more than once |
+
+  - **Tasmania and Notre Dame look like engine gaps, not settings I can write:** proof of audience from the university's own second page, and a table whose heading is repeated. Tasmania's list also repeats its heading on a second page, so it would meet both.
+  - **Southern Cross** might pass the first proof with a `fees.schedule_document_audience_patterns` rule for its running title. It would then still fail the smallest-list rule: a list with nothing to compare needs 5 bound rows and mine have 4 and 2. All six rows are from one document, with one basis and all passed. May I retire the two lists and register the six as one? I have not done so, because the split decides whether that check passes.
+  - The three lists are active and cannot go back to held, only to retired. An active list with no source writes nothing. **I should have stopped at the first refusal, on Southern Cross, before switching on the other two.** I assumed the source step was a formality.
+  - The other held lists have fresh dry runs and stay held: Notre Dame 118005D (457520), seven research master's (457528) and the 21 (457531), Tasmania 2 (457504), Southern Cross 2 (457514), Western Sydney 074199A (457505). **No live fee is withdrawn anywhere**, since no replacement can be written yet.
