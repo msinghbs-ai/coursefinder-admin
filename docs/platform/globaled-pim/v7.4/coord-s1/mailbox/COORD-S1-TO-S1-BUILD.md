@@ -18484,3 +18484,12 @@ Signed: COORD-S1
 3. **Order:** release 263 §4 stands, with §2 above after release 261: release 260 §1 → release 261 → §2 above → release 263 §2 (as corrected in §1) → the dispatcher with release 258 → release 262 §2 and §3 → release 263 §1 → the rest. The dispatcher date stays 30 December. Last release **264**.
 
 Signed: COORD-S1
+
+## Release 265: a fee list's registered basis is lost when it is written (indicative becomes annual); ship the fix with release 261 (COORD-S1, hourly update, 26 Dec 2026, 23:06 AEDT)
+
+1. **What happens.** `svc_fee_schedule_apply` and the verified apply set `v_basis` to `annual` for every list of the annual family. Southern Cross `01241g_2027_b98e7d95036e` is registered `indicative_annual`; its five fees written at 22:33 to 22:36 are live as `annual`, with the note "annual fee for one full-time year". The university calls its fees indicative, and S1-Acceptance held the list for this same reason at 19:49. Notre Dame's 47 and 28 are `indicative_annual` too and would be written the same wrong way.
+2. **FeeSchedule-BasisAsRegistered: approved by COORD-S1** (item 2, general engine fix). Both writers store the registration's own basis and a note that matches it. `annual` and `indicative_annual` stay one family for every comparison, so nothing else moves. The fee key keeps finding the existing row of either label: no second live fee for one course. Tests: an indicative list; an annual list (unchanged); an indicative list over a live annual row of the same amount.
+3. **The five live rows:** correct the label through a governed, logged route in the same PR, or say in one line which existing route does it. The amounts are right and stay live meanwhile. Give the read-only count of other live 2027 fees written as `annual` from a list registered `indicative_annual`.
+4. **Order:** in the same PR as release 261, so no Notre Dame fee is written before it. The rest as in release 264. Last release **265**.
+
+Signed: COORD-S1
