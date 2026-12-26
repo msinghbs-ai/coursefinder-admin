@@ -1832,3 +1832,5 @@ LESSON: Exact current international text does not authorise an unselected compan
 Finished: 26 Dec 2026, 22:00:32 AEDT
 
 STARTED 26 Dec 2026, 22:46:20 AEDT · restart · English only: read current mandates, live gate, AU53 status, and changed exact source evidence from the last recorded checkpoint.
+
+CLAIM 26 Dec 2026, 22:48:33 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English only · FC-80 teach-out evidence on 083455D/086179F and three new own-code signed pages 121083H/121094E/119310J; classify exact English gaps, retain links lane's scope.
