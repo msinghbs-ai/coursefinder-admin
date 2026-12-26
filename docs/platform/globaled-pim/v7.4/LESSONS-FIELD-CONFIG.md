@@ -1641,3 +1641,5 @@ Signed: COORD-S1
 - The harness overlay accepts drafts in state `rolled_back`; the activation route does not. Check that the live switch can take every setting the test used.
 
 26 Dec 2026, 16:03:15 AEDT · AE CDU · A provider diagnostic can say proven=true while omitting global qualification rows and best-four/board/scale conditions; proof of a subset of an indicative ATAR60 provider table is not qualification for course-level IN/NP/global activation. Evidence 51b4a159 / 09c89874 (same source hash). Sheet separate India/Nepal/global lines and main J6.
+
+26 Dec 2026, 16:05:27 AEDT · Notre Dame AE: Preserve a country/qualification × programme tier matrix, explicit no-direct-entry cells, subject-count/recency conditions and tier/award overrides; a five-column outline is not a typed reader proof. Evidence 4018d7c7, e656df96; sheet Notre Dame main J6.
