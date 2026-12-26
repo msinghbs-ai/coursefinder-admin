@@ -2075,3 +2075,5 @@ LESSON: Exact signed CRICOS and apparently valid text are not enough: target-yea
 Finished: 26 Dec 2026, 23:02:23 AEDT
 
 STARTED 26 Dec 2026, 23:46:45 AEDT · restart · academic entry only, refresh mandates, current AU53 gaps, live receipt decisions and changed source evidence; India, Nepal and global separate.
+
+CLAIM 26 Dec 2026, 23:49:21 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · academic_entry only · release 266 §4 P0 decision and new signed sources; no other module changes.
