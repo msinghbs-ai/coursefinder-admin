@@ -548,3 +548,94 @@ Sheet Wollongong entry 2027 J1594:K1596, Wollongong 2027 K6 and Field Configurat
   - **For S3-FieldConfig-2, with v26:** 092063A is bound to its Education page, so the fee reader would write 18,264 for the whole code. Leave 092063A out of the reader's fee scope.
   - Items 906, 907 and 908 stay open until the delegated route is LIVE.
   - 105701J (23,064 per session) goes with the 123, once v26 is qualified.
+
+## S3-FieldConfig-AE · 27 Dec 2026, 09:01:17 AEDT · shared UOW current signed entry delta
+- READER-STATUS/coverage: university 191 broad gaps; national broad 11,181 active, 5,616 missing and 5,565 covered, 53 reason ledger rows complete; no academic_entry active pointer. Shared job d7564374-8627-44ec-835c-764ab6d7e1d2 contains 123 distinct current signed page_text copies; 80 distinct active selected pins join exact current coverage course (all hashes equal; 79 no active AER and one retained), 43 not selected; never assign a source to an unproved registration. 77 own singleton printed CRICOS, 2027 international URL and exact bounded Entry Requirements → English Language Requirements blocks (29 distinct block texts); no India/Nepal named qualification threshold in those blocks. No inferred national equivalence. Global signed prerequisites, alternatives, assumed/recommended studies, research pathway and merit wording held separately, never admitted from plain text. 085500K old handbook own code but no bounded entry block; 091520M 120006G no own code/non-selected intl URL, latter one active row preserved. 
+- Exact selected manifest (all evidence hashes verified, rows from d7564374). The 77 have zero active AER; 085500K and 091520M also zero, 120006G one existing. Entry register global column G keeps signed bounded whole block verbatim for all 77, India and Nepal explicitly unproved separately. 
+
+| CRICOS | Registration UUID | Selected evidence | SHA-256 prefix | Outcome |
+|---|---|---|---|---|
+| 002936B | 4a568bbd-7dc4-4937-b23a-ddecf219dcea | 3de52dfa-c9e6-4206-a466-700f27490fee | a36d79d546632e5a | B6: own signed entry block |
+| 003002G | ac53ab23-15fa-4676-a4dc-eb4a7fe8f4e7 | 36306d98-b9cb-44c0-bca8-e5ed7380cc26 | 98d65492afc1991a | B6: own signed entry block |
+| 012087M | b741c0ca-4fd0-4280-95b1-483e9a1fd707 | 09ecc9c0-bed1-41cb-be68-a13fd17f09b4 | 585794278fe4a314 | B6: own signed entry block |
+| 012088K | f18ae065-b530-481d-85e8-e87e75b68956 | 1fc5e308-baa9-45a2-a2f1-de0143754782 | c62f6237cfe771bc | B6: own signed entry block |
+| 017740B | 56397e8b-24bd-4b58-a322-bdc10acaf441 | b392d578-01de-458f-94ce-d7c70e5f80e2 | 43d7296886733c86 | B6: own signed entry block |
+| 020206J | cac965a7-eb18-4c26-a8e8-b9b9928f84ce | 93d67e85-111e-4c43-be15-86649483ab9b | e8f5c134b6456d0b | B6: own signed entry block |
+| 027467J | 0dbcc977-01b3-4af7-9140-e414e8b02ad8 | 830e8e5f-9d01-4169-99b3-cc13957ded1a | c0827da643db2d59 | B6: own signed entry block |
+| 036040F | b871abe9-f044-4f2b-bd14-e57b95912924 | 56f7d298-6b89-4340-8365-76175e19dbc0 | 771b2fb2ed8c63e3 | B6: own signed entry block |
+| 048495J | cc6e6066-c8db-4988-8f94-a7d1ccc4e606 | f3fb60ad-e7f1-4f6d-9a04-91ba2f7787cc | 7327fe9d643e43ab | B6: own signed entry block |
+| 051350M | b2e1e6e9-7639-4b3c-8b0d-a4ce6f6c333a | 57ea819b-5466-4b60-bde6-ae9ded52b441 | 72579b8f7754327f | B6: own signed entry block |
+| 061445K | b294cf63-f583-4820-bb36-8914c015cee0 | 4dc2db86-f83a-414d-b517-3b236fc5a2b7 | bd9251a9e626e6fa | B6: own signed entry block |
+| 064122E | 96824dba-24bc-461a-b38e-c4364440d8fb | 5e7b3871-bd50-4b2d-9b3f-27d7ea180989 | d0c2c1897bee0f77 | B6: own signed entry block |
+| 067176M | 57a617ef-7c50-4c22-bb12-d435e61eb804 | 3f3def48-aea4-43ef-b572-aa5e375a0310 | b036c52418630ef5 | B6: own signed entry block |
+| 068542G | 36612d82-0fca-4c96-825b-d9f0ed445058 | 7cdc6687-fd8e-4bd4-82a0-f36b9252abf8 | a4130fd390767894 | B6: own signed entry block |
+| 068718M | c25610c8-1e34-4368-b7d5-03e10290dfc3 | 41eb0d7a-e47e-44b9-b626-100ff199285c | c7a74258ff005610 | B6: own signed entry block |
+| 072793K | 22cb95ac-37fb-4b8d-a862-45cb42bf6e95 | 6afe9ef0-ea71-4298-9041-d44016e0582a | 80c681c706d5b25e | B6: own signed entry block |
+| 072845C | 3100c159-86ad-4a3f-b8a4-fe5285f35333 | accba42a-9252-4ac0-a848-67c6e1214059 | 1117ccf0ef7349dc | B6: own signed entry block |
+| 072905G | e473d535-aed8-4032-8d95-c63ea834bd69 | 8d7f2d01-9662-4e7c-9399-8cf4fda80202 | e09156d013173c49 | B6: own signed entry block |
+| 074738A | b7b69aa7-f881-41ce-9932-0fa071b59cd2 | 6cc5da5c-d200-4944-9760-9503052deaa5 | e9aee4324c3a17b0 | B6: own signed entry block |
+| 075271A | 1425a236-a97e-4c09-ae06-607a907e6022 | fdb1c93b-ef6a-4881-8053-5385f603b14e | 96b93189efb1c820 | B6: own signed entry block |
+| 080833G | 93ce43fe-6697-431e-9aff-03bce1aee64f | febfa4e1-6248-43ba-ac1d-439556458e7a | 9b862c894e1cbbd0 | B6: own signed entry block |
+| 080834F | db836517-5fdb-4d7e-b8cc-ef0af6fff3b5 | 795fb0b8-845d-430a-8c8c-ac38b0de12ac | 21cc3a1f59a6dcff | B6: own signed entry block |
+| 081143C | 6b418e84-ae68-4702-8e5a-537fe28fb1fe | c985c7f7-69ad-4956-9715-0b4fdb25f836 | e516322ace77ee4e | B6: own signed entry block |
+| 081145A | f9efae97-8d22-4b51-a5e5-0f10f4955c9e | 9943d50a-7d11-4f09-a8e0-60974328efb0 | f0154755da8f5b39 | B6: own signed entry block |
+| 083033D | 71e4a2d3-a6b3-427f-afd0-e3484c8f5c4e | 0dcd52f9-89fa-4bc1-928e-e9d0020d641d | 9565ea08a3ab2f62 | B6: own signed entry block |
+| 083034C | a0fb48d6-57f8-4107-9195-334c8af9b46f | fbb2b3c3-7cb7-49ed-af25-f11f796cf7fe | ecf2f8c9dcf7758f | B6: own signed entry block |
+| 083341C | a2871812-0a45-4119-b915-672df60580d9 | 00938e99-8a44-441c-8c7e-11214617db3f | 939c7801f16969fa | B6: own signed entry block |
+| 083344M | 5ec5fb88-e729-4d7a-9789-c3ee05036548 | 60358089-3ee6-4153-8bba-ac2b5c42b288 | 7a97c805230fe06e | B6: own signed entry block |
+| 083348G | aa9f2e45-47a8-40ee-bf1c-179834217676 | 3e6b38f0-0901-4489-b6ef-28d5da53ff95 | 764b3b8cddca87e5 | B6: own signed entry block |
+| 083349F | 068346df-e62a-4eaa-ae67-4bd45b63e7e5 | cce830a0-f872-4ec8-b74c-0a556679c3df | d48fa37232ec2ee0 | B6: own signed entry block |
+| 083840F | b2ed0374-0da3-41fd-944a-02879c806c43 | bad8d3b5-1d53-4945-9b8d-c6a0d328a01d | b47b6100e0f5aecf | B6: own signed entry block |
+| 083844B | d23164bd-50d4-445f-9388-3b949e69fb7c | 546de069-6a91-4e8e-9fb9-e4da6fd21a78 | 7ea348b008368a54 | B6: own signed entry block |
+| 084845D | 2d427c9d-c391-4cd4-b361-6248af9ca180 | 59964196-1e75-4379-8609-a4e8352748ac | 01a36c1e780e3c14 | B6: own signed entry block |
+| 084857M | d5e81fce-15fd-4e3f-b7ba-f4667d208dc2 | f176fa0d-f5a2-4ca6-9888-d98578636648 | 79f99559598ea933 | B6: own signed entry block |
+| 084858K | 8467589e-e954-4231-8780-5a4fde23a132 | ac9b6644-b43c-4049-a0d4-15045e69d3ed | 9deff0c52e61b826 | B6: own signed entry block |
+| 085261J | e9499f95-03b8-4176-9369-689ba83aa6a6 | 38552e1c-0c59-4cd3-a6c7-9f58bb05cd8e | 5b55c8ac652ed647 | B6: own signed entry block |
+| 085500K | d931f566-fff6-437e-9023-84a6b53aa803 | 010696f4-b16c-40e6-9c83-f1dcc18f303b | e0516c542156add7 | source edition/section hold |
+| 086228B | 61e0cc10-cd1b-4221-b95d-6fdaee7a584f | 0ab7c30f-2c9a-467b-81f0-da11d124d621 | 771448f3848b61f1 | B6: own signed entry block |
+| 087633C | ca1bb9d7-393b-4bcf-b649-62adb1c55e10 | 77565594-50ef-48a2-bd8f-f0082a5464d8 | de33ba7c49fe6592 | B6: own signed entry block |
+| 087635A | f31d985c-6aad-4e8c-b8df-30c0597687c6 | 976fdb1b-ef98-4e5c-95d0-aa6504664b88 | 3df22625267cd893 | B6: own signed entry block |
+| 087636M | e4bceedb-51a2-4591-bfaf-70874f6f9738 | 8bad0b67-1cd1-4bf8-826e-bb24b656a8e7 | a0dbbc8291903295 | B6: own signed entry block |
+| 087638J | 7003725b-3dd6-4b33-a522-d105891593c3 | 8289936f-efbb-4e29-a453-5420574a1704 | cc4fc01916d6c717 | B6: own signed entry block |
+| 087639G | ccd2729e-40dd-4608-9d9c-408e0d53b37d | 248010f8-1c71-49fb-8077-fe8b9049aaf7 | 99a9ce7d48685fdc | B6: own signed entry block |
+| 087688K | 7ebc3fa6-8611-43d0-be78-a37a041ab88b | 64f59024-09f7-4394-84f0-a00fc5b4fd60 | 21884d65d3be26c0 | B6: own signed entry block |
+| 091520M | 9037a0d5-7775-4fa2-99b4-3398c39364fd | 8b8ef11f-4b2b-430e-8b00-47dad2e0a83c | 090d3314ea31a5d4 | identity hold |
+| 092683F | 78e86f44-0d61-4986-ad31-709ed7a0200e | a596afe2-1424-4f7f-9bcf-9396a9857ff9 | 058e945db6995173 | B6: own signed entry block |
+| 094209E | d50c0d68-658a-454b-95a9-b3b08b8aae87 | 194ae3aa-842a-4c84-ae89-f629ffa2532e | 733ba23bdede91d9 | B6: own signed entry block |
+| 094210A | 693e6d8e-019f-4a1d-8a4d-29d0e040336c | 95c233d5-8eca-4da4-b31c-d33ad105bdb7 | ce029092e5c0e7a8 | B6: own signed entry block |
+| 094212K | 1dde8dcc-45f4-497b-be2f-9d8515c8934c | a6db69ec-ec15-4a66-9bd7-65c1db2308ab | 87ea35014f4c0d36 | B6: own signed entry block |
+| 094213J | 12d2002c-f9cd-42cb-afb5-8cb7ff4cabc5 | 1f6882ff-bcd5-46f9-970e-05cdf61cead4 | 7e964a533ca40fe8 | B6: own signed entry block |
+| 094215G | 3de74d21-6328-492b-8fc5-0d730a38ae1d | 9daedb13-e087-4d51-8267-3d1e094765d4 | 4f50de0361c9e7cb | B6: own signed entry block |
+| 094218D | 091d37a2-eaaa-4789-a7ce-0d73886795f9 | fe1f27ea-a1e6-449e-bd1a-78fca11c1f6a | 12aa7b6203094217 | B6: own signed entry block |
+| 094535B | 7b74ee69-756d-40a4-8436-7d504a76d925 | 8519afff-fa20-4388-b20d-cf4cd244dfc7 | da0d7e7cff75a988 | B6: own signed entry block |
+| 094537M | 2d6cb167-da80-40ff-8717-5e0026d2c6bf | f17b0b53-21b4-4360-880b-7652cd633729 | 25e286ecaaf96730 | B6: own signed entry block |
+| 094540E | b12e3175-a8e4-4d6b-af2a-dd72d2381d69 | d6a61665-192d-4828-ae09-e35d3ac2ff48 | ac76d0e84637f662 | B6: own signed entry block |
+| 094750F | 2c3fec18-d3b8-454e-b328-c46fcbab5205 | c44ac9c2-bc96-482b-b649-ebde4474ad18 | 4c12b789409c1aba | B6: own signed entry block |
+| 094791G | 54086b61-f45c-45b6-bdc1-e8587b2e5134 | c3f983f4-ac05-4646-bcd7-6f69297a496b | 88b0a3c5a34ea6d5 | B6: own signed entry block |
+| 094799M | 97a2eec3-aa5b-42a6-b930-17bf5b844e92 | ad1df475-0a01-4a0e-aa54-c9fbd2a8fde1 | 45336c2ccc8c7f70 | B6: own signed entry block |
+| 097263G | 683cf538-1d32-43ab-b013-3d5e7c94de7e | cff1f94d-36ba-4d08-b81b-ec57cb24d020 | 2108859345370a1e | B6: own signed entry block |
+| 097264G | f58ddd30-9f05-40a6-a3c2-c3bdadc1479d | 9b5bd991-b86b-49e4-9a9c-fdcdaa7182b6 | 22ea0cfcf7c55700 | B6: own signed entry block |
+| 099429G | f7b8ce81-8c6f-4d4c-8f9f-34502c28b2e0 | b15d39ec-cd94-4959-8337-25b802e04120 | 70a852e55837191e | B6: own signed entry block |
+| 102881B | 67d32f80-4a82-4724-b5a1-9c72b46c73af | 2cf592fa-9bf8-4f60-aabb-9f1b0aed2d79 | 219d2e8e4d647202 | B6: own signed entry block |
+| 102887G | 31567371-de35-4d30-ae9a-37ec166345fa | e608c7d1-a5b7-47c7-b34d-bc4d71434a72 | 6bcf96dc5e16ab8a | B6: own signed entry block |
+| 103036J | 794235ef-8d89-40e3-aaf1-41b4175fecae | 46873acf-88c5-4fa2-9b12-fea52f608d0c | 5ae3d203d847f724 | B6: own signed entry block |
+| 103037H | e3c208c1-0eeb-4599-8450-75fe76a8ea45 | 0e02b51c-cea7-49f6-a467-7a37e61f17f3 | 34ac3bd0d755edd3 | B6: own signed entry block |
+| 108454F | ddcf0492-2098-453d-b741-34054fe824bc | f37c9d92-954a-48f3-9ca2-79268e1cad79 | 1d7613fb41e28953 | B6: own signed entry block |
+| 109392G | f6a613bd-3de9-48b5-ab06-ae56e3b685f0 | 729603f7-e7c6-4a42-ade4-bcc7e4ed8f6f | 35f4315757d907ed | B6: own signed entry block |
+| 111163B | c7abb7e1-9fc6-4efd-9a62-e5c6e9876627 | 5b9a76a1-fa0e-4b6f-bba4-a26699835dbd | 6d6648f3f7ea1419 | B6: own signed entry block |
+| 113433B | 593b4fac-50a3-4cc0-9e46-e364bf82db71 | fcbb56d2-433d-4385-be1c-a9916756c614 | e3a3bd9ede0bb4cc | B6: own signed entry block |
+| 115436E | 64f12444-64fa-4014-82aa-863ecc7ab924 | 86f4e7e3-aec5-44cd-9246-fa4ae890b593 | 21f8832f9a12dc45 | B6: own signed entry block |
+| 115527B | 675e8b87-b75e-4c13-8ff0-5ee66bc5b103 | 95268df0-bfac-4e58-a6b2-cc7e043b9bf2 | e74012c924ab78ae | B6: own signed entry block |
+| 116820M | d8e36161-2884-41b6-9ff4-40af5fb84be5 | e9a47a33-ae5c-4d3c-a181-0f20e5ed279a | 5dea2de6c503b700 | B6: own signed entry block |
+| 117997M | 7d70f93f-f73d-4d02-93e5-62a951dac2e1 | 6b40da51-1c86-4caa-8055-9c766d86fc90 | 2b4b1f1e13846b03 | B6: own signed entry block |
+| 118191H | 33e1769f-b8e2-4161-82f3-254262af774c | c94b1226-241f-42ef-9392-d5fb014201cd | 0e81da13c1c9531a | B6: own signed entry block |
+| 118192G | 28cb9895-9643-4005-99ed-86fbf80d65a6 | 1b88cb76-389e-4c76-ade2-644ea3981d37 | 1f31c6534eae23ae | B6: own signed entry block |
+| 118530E | 8c2cdffd-4840-4473-a21d-f86db336028b | 330115a7-159a-4844-a657-f9fefd8aa88c | a68df2c633623f0c | B6: own signed entry block |
+| 118533B | 115b96f3-c95f-4970-af58-b318a9a019bf | d3c0e115-747b-4ab6-be5f-86a0fb8bf97a | 578ce44a6984a4d6 | B6: own signed entry block |
+| 118536K | e8c6e60f-014a-4b44-b440-cf9aa6336453 | b3ba8a2d-e75c-43c1-9e10-5d7b580ea1c4 | 5d63bc5ab8b9b576 | B6: own signed entry block |
+| 118537J | 5a49a5a7-fc65-4569-8548-24e9db4341d5 | 1ce3a7cb-5f5b-4bfb-a3de-b751aad6b9eb | 015ec8a1876ca781 | B6: own signed entry block |
+| 120006G | c37e615c-efae-4432-8870-f093f55d100a | aa9671e7-bb95-45de-8bb4-615e3bf462a3 | 7794cda8197e9427 | retained identity hold |
+
+- 41 equivalent-13-year schooling required-score referrals are not printed scores; individual Maths prerequisites remain distinct from assumed/recommended knowledge, not global general grade. E.g. 017740B 50% Honours OR bachelor+GC OR bachelor + appropriate experience, 067176M Physics 65% OR any degree with specified prior physics/maths 75%, 109392G multiple public health prior degree/WAM alternatives, 094540E one year social science content plus acceptable prior degree within ten years OR relevant current experience if older; preserve clause group. HDR research proposals/merit not direct national boards. Existing R256 Nepal provider wrong-label withdrawal remains separate; no replay or restoration. All gaps previously recorded owner/reason; this delta narrows source evidence for 77 but cannot qualify or write typed case. 
+- Sheet Wollongong entry 2027 A1597:L1836 (240 scope rows) and Field Configuration AU53 G51; exact values all 240, prior row and WRAP confirmed, no visual render. No own capture or read submission, no draft, switch, admission or gain. 
+
