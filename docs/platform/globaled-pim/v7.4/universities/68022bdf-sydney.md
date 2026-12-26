@@ -193,3 +193,6 @@ Fresh 649 active / 227 covered / 422 academic entry gaps, unchanged. New shared 
 - 615/649 scored, 34 gaps and all reasons unchanged, no typed first fill or safe new version. No EN-specific job, capture, activation, admit or write. Sheet Sydney 2027 L574 / Field Configuration AU53 H6 updated and verified.
 BLOCKER · English · numeric course scope not proved; B6 typed first-fill/activation held. 
 Lesson: A signed course heading and mandatory English requirement are not a numeric course-specific requirement. Keep independently cited policy rows separate.
+
+### 27 Dec 2026, 07:02:44 AEDT · S3-FieldConfig-AE · R281 §4 disposition
+Sydney 649 active /422 gaps. COORD release 281 06:24 §4 explicitly excludes 11 retained recitation rows on six active course keys from withdrawal because selected own international copies corroborate the quotes. Current signed e626985e already screened on previous pass: 068826G same own code and full OR plus conditional interview, 090781J exact 2027 international; no later Sydney signed page-text result. Governed re-citation/full B6 scope remains, not a wrong-value withdrawal. Sydney entry G6 and AU53 G6 exact native readback. No course change, reader switch or admit.
