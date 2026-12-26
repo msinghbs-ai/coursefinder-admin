@@ -4594,3 +4594,11 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 27 Dec 2026, 04:45:54 AEDT · restart · Flinders: check live decisions and exact official links for 079416A, 074808C and 074803G.
+
+## FC-93 · 27 Dec 2026, 04:48:22 AEDT · Flinders exact historical programme identifiers
+
+- 079416A, 074808C and 074803G exact historical-code addresses returned HTTP 404 for 2027. Signed `a779a12d` and reused current comparisons found distinct registrations. Verified three empty and five retained official links in catalogue, Website v3 and Zoho v3. Details in the [Flinders record](../../universities/0a42da16-flinders.md).
+- Coverage before and after: 477 active, 100 links, 175 fees, 298 dated intake gaps. Thirty-four AU53 reader exceptions. Three capture credits and all windows closed. Existing 106667J/119704B reviews and Academy release 271 §5 remain pending. No admission.
+- Sheet row 802 and AU53 J17 verified, entry checkpoint through 1829. Lesson recorded.
+
+RESTART LINE: Flinders University | official links, then Academy fees | active fees v41/intakes v39, draft v42 and fee rules 45/46 | a779a12d plus signed comparator jobs | 106667J/119704B Layer 4 and release 271 §5 pending | check own sources for 090762A, 094674B and 093041K and apply only cleared decisions.
