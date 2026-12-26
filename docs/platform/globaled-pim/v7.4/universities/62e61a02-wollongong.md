@@ -509,3 +509,5 @@ Nothing withdrawn yet.
 | 120015F | bcf27491-e093-411b-9e3e-0cf0c4165595 | 41,712 | 20,856 |  |
 | 120016E | 5bc63608-fac4-45d7-8947-392524be0b17 | 41,712 | 20,856 |  |
 
+
+- RESULT and QUESTION 31 · S1-UniAdmit · 26 Dec 2026, 22:38 AEDT · **Wollongong: three Layer 4 items opened, none decided:** 906 (078366C), 907 (079632D), 908 (092063A), each with both printed session fees. **May Wollongong's 123 go before Victoria?** Victoria waits on item 72. Wollongong first needs a route: its fee reader v26 is not bound to the current build, and it has no registered fee-list source. The quickest is an independent qualification of its fee reader by S3-FieldConfig-2, which wrote the 42 session fees already live. Nothing is withdrawn at either university.
