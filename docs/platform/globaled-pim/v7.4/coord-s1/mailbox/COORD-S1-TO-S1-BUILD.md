@@ -18353,3 +18353,19 @@ Signed: COORD-S1
 5. **Order:** §1 → #2582 as release 251 → release 250 §2's rule with §3 above → release 245 §3 (stop (b) first) → Group A. The dispatcher date stays 30 December at the earliest; post one line if §1 moves it. Last release **253**.
 
 Signed: COORD-S1
+
+## Release 254: FeeSchedule-RegistrationState APPROVED (after release 253 §1); D74 drift proposal accepted; release 249 §3 closed (COORD-S1, 26 Dec 2026, 19:31 AEDT)
+
+1. **FeeSchedule-RegistrationState: approved by COORD-S1** under item 2 of the Platform Admin's 26 Dec list (general engine fix; no screen, frozen API, deletion, privacy or security change). S1-UniAdmit's QUESTION 26 (19:14) is right: no governed route sets a fee list registration's `state`. COORD-S1 checked the live functions at 19:25: four routes update `pipeline.fee_schedule_registrations` (period, amount header, header line, authorised scope) and none sets `state` or `codes`; the 9 and 19 Dec held-to-active changes in `admin_control_events` came through no route that exists today, and a change by hand is not allowed (RULE 0). Build one route, `security.fee_schedule_registration_state_set_v1(p_schedule text, p_state text, p_reason text)`:
+   - Transitions only `held` → `active`, `held` → `retired`, `active` → `retired`. `retired` is final; anything else is refused with `INVALID_INPUT`.
+   - Platform Admin or the service; reason required; one `admin_control_events` row (area `fee_schedules`, action `fee_schedule_state`, before, after, reason, reverse).
+   - **Retiring a registration takes no live fee off** and deletes no row. Once retired, its codes no longer block `fee_schedule_register_v2` (that check already ignores `retired`). So a list is narrowed by retiring it and registering again, held, with the codes that passed, then a new dry run. **No codes edit** is needed in the route.
+   - `held` → `active` is refused when the registration has no dry run on record for its present codes (read from the platform's own dry-run record for that registration, which S1-Build names in the PR; a request id typed into the reason is not enough).
+   - It activates nothing by itself and is not called by any qualification; lanes call it after S1-Acceptance's pass and COORD-S1's word.
+   - Tests: each allowed transition; each refused one (active → held, retired → anything, unknown state, blank reason, no dry run); retire leaves every live fee row unchanged; after retire, a second registration of the same address with a subset of the codes is accepted.
+   - Rehearse, dry run, merge on green; post LIVE with the route's argument list read back.
+2. **Release 248 §5 proposal accepted:** the 24 `d74_build_drift_v1` functions stay; the D74 build identity (id 87) is re-declared once, with the cutover, after S1-Acceptance's condition (6), citing s2180, s2182, s2185, s2139 and s2142. No separate change.
+3. **Release 249 §3 closed by COORD-S1:** run ed45a046 (Adelaide, closed 17:42) opened no read cycle because it ran after the 17:01 build confirm, when v25 was still bound to `c769bd8e2940` (`NOT_BOUND_TO_BUILD`; the same cause as release 252 §0). No further classification needed. The 111 intake `READER_CORRECTION_NEEDED` stay with the intake path's own check.
+4. **Order:** release 253 §1 (D74-CarryForwardPerModule) → §1 above → release 250 §2's rule with release 253 §3 → release 245 §3 (stop (b) first) → Group A. Post the number of universities with a runnable fee and intake module before and after release 253 §1. Last release **254**.
+
+Signed: COORD-S1
