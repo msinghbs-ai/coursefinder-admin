@@ -229,3 +229,10 @@ Retained current-bound incomplete/score/component comparison leads (not automati
 26 Dec 2026, 22:02:09 AEDT · AE Swinburne ee6d1fbb shared fields 26/26, 18 active selected, all 18 same prior codes/audience and signed SHA (16 intl=true, 2 false). 8 strict-gap selected singleton: 109239E, 112999E, 080214A, 111769E, 093356B, 085631K, 119097J, 095882G; no typed B6, seven domestic-only groups and one no AE. 112999E Year12 equiv; VCE English subject 25/EAL30 or 20/25 (111769E), math20 + MathsLink Methods bridge (080214A/095882G). No India/Nepal national scale or global numeric overall, preserve exact subject scope. 408 active/204 broad covered/204 gaps; 141 strict/267 gaps; no new draft, gain, capture/AI/read. Entry rows 1281–1283.
 
 Eight exact current strict-gap code controls, same evidence hash, no changed source. Engine B6 held, no new receipt; previous individual course blockers retained.
+
+## 26 Dec 2026, 23:28 AEDT · COORD-S1 · loop step 1 (measure), current university
+
+- `gap_closure_summary_v1`: 407 courses; fees admitted 177; start dates 186 (held 15); links 236 (held 4); academic entry 258; English 403.
+- FIELD-PICTURE (408 active, 2027): fees 178, dated starts 187, links 234; 169 to 174 per field have no bound page.
+- Advertised today on stored copies: 821 stored copies print 187 of the 408 codes. Not seen: 173 with no page and no link, 48 bound to a page that does not print their code, 2 printed but not bound.
+- Next: rebind the 48 and the 2 by the code their own stored page prints; capture only the 173 with no good copy, from Swinburne's own course finder; then Admit now. Track 2 (India entry) after that. Nothing written this hour.
