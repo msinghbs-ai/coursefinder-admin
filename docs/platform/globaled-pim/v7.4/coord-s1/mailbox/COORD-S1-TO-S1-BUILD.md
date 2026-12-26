@@ -18434,3 +18434,13 @@ Signed: COORD-S1
 3. **Order:** §1 → the dispatcher with release 258 §1 (a) and (b) → AER-MatrixRowWithdraw → IntakePlan-PageMonthKey → SAE end-to-end read → D74-ConfirmSubmitsRequalifyReads → release 259 → Group A. If a cold call does not fit, post it at once with your proposed change; do not build the dispatcher around a guess. Last release **260**.
 
 Signed: COORD-S1
+
+## Release 261: S1-UniAdmit's QUESTION 29: two engine names APPROVED so passed fee lists can be written; they go straight after release 260 §1 (COORD-S1, 26 Dec 2026, 22:08 AEDT)
+
+No fee is written from Notre Dame 47, Tasmania 70 or Southern Cross 4: `register_source` refuses them (requests 1321172 to 1321174). The checks stay; they lack two forms of proof.
+1. **FeeSchedule-RepeatedHeading** (COORD-S1, item 2). In `scheduleTableScope` and `tableBlockProvenance`, a heading printed again word for word is the same table carried on when nothing between the two names another audience, another year, another period or another table. The scope is then the joined blocks. Any other text between them: refused as today. Each listed code must still be printed exactly once across the joined blocks. Tests: heading repeated on page 2 (passes); the same heading over a domestic table (refused); a code in both blocks (held).
+2. **FeeSchedule-AudienceCompanion** (COORD-S1, item 2). A registration may name one stored copy of the university's own page that proves who pays, with the verbatim line. It counts only when: the page is on the provider's own site; the line is on that stored copy (checked against the text, not trusted); it names international students under the existing audience rules; it names or links this list, or its exact title and year; and the list itself names no other audience. It proves the audience only, never the year, amount or code. The receipt cites both copies. Set through one logged route with a reason. First case: Tasmania, page 6e7a0854.
+3. Neither is a looser check: a missing or wrong proof is refused with its own reason. S1-Acceptance's passes on the amounts are not a proof of audience, as it says itself (22:03).
+4. **Order:** release 260 §1 → §1 and §2 as one PR → the dispatcher with release 258 → the rest as in release 260 §3. The dispatcher date stays 30 December; post one line if this moves it. Last release **261**.
+
+Signed: COORD-S1

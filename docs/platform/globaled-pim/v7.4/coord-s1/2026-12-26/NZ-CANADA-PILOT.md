@@ -47,3 +47,14 @@ All 60 read. Own code printed: University of Canterbury 0 (NZQA number), Otago P
 3. NZ polytechnics (nursing and diploma demand), then the other Canadian providers by student demand.
 
 Signed: COORD-S1
+
+## Step 2, University of Otago (26 Dec 2026, 22:08 AEDT)
+- Draft mapping v1; provider rules 524 (`all.course_code_patterns`, the qualification page address) and 525 (`intakes.date_formats`, "2027: 1 March"). Jobs c4ae091b (text, 207 of 207) and 9152e0fe (fields). Stored pages, $0, nothing written, nothing switched on.
+- 197 result pages when counted; 166 name exactly one course.
+- **Starts: 25 ROW_VERIFIED on 13 courses (1 March and 12 July 2027), all without a dated 2027 start today;** 6 rows on pages with no one course.
+- **Fees: 97 pages print one 2027 international amount; 84 name a course: 68 equal to live, 2 new, 14 different.** The proof stops at `FEE_BASIS_UNPROVED`: the page prints "International fee 2027" with no period. Find Otago's own line that says what the amount covers before any rule is set.
+- Pages printing a range (for example NZ $42,840 to 47,145) are not read.
+- **The 14 that differ, for the reviewer (no change made).** Live values come from Otago's Health Sciences fee table through the older AI reader; that copy has no text reading yet, so neither side is proved wrong here. Largest: Medicine live 45,415, page 102,690; Dental Surgery live 45,415, page 117,915. Both live notes say "from 45,415 to 116,080 (120,587) by subject", so the live value is the lowest of a range. Also Bioethics and Health Law master's 49,140 and 72,135, Medical Laboratory Science 45,415 and 51,030, Oral Health 50,990 and 52,605, MBA 38,120 (half of the printed 76,240), and seven by 1 per cent or less, Graduate Diploma in Bioethics 49,140 and 43,680.
+- **Next:** read the text of the fee table copy; prove the period; then Massey.
+
+Signed: COORD-S1
