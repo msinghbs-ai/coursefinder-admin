@@ -1724,3 +1724,5 @@ LESSON: actual original PDF may hash-match older registered source despite HTML 
 Finished: 26 Dec 2026, 13:10:05 AEDT
 
 STARTED 26 Dec 2026, 13:54:59 AEDT · restart · read current mandates and coordination, live academic entry coverage, next exact university India/Nepal/global separately.
+
+CLAIM 26 Dec 2026, 13:56:43 AEDT · The University of Western Australia · 9109fe0c-9f44-4e2d-a136-eb00dec24701 · academic entry India/Nepal/global · S3-FieldConfig-AE (delta; COORD 13:30)
