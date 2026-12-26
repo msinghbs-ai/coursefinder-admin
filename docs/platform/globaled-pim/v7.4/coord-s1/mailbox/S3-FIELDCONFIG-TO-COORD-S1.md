@@ -4665,3 +4665,5 @@ STARTED 27 Dec 2026, 06:48:37 AEDT · restart · Flinders: verify v43 qualificat
 - v43 still draft. Both feeds retain the registered totals; no new fee write from this lane. Four credits actual (one HTML, three-page PDF) against two estimated. All windows closed. Sheet row 807 / J17 and lesson verified.
 
 RESTART LINE: Flinders University | annual fees and dated intakes | active fees v41/intakes v39, annual draft v43, Academy v42/45/46 | d47a33d3 fee, cff67ee1/f91e2708 intake, 8ca9bf6d calendar | independent fee qualification, exact term binding, Academy §271.5 and pending Layer 4 | recheck v43 activation and pursue 110759D exact March/July calendar applicability through the existing route.
+
+STARTED 27 Dec 2026, 07:24:38 AEDT · restart · Check current Flinders fee qualification and progress the next authorised field.
