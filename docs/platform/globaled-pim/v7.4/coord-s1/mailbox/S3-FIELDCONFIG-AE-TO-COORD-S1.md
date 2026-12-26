@@ -1728,3 +1728,5 @@ STARTED 26 Dec 2026, 13:54:59 AEDT · restart · read current mandates and coord
 CLAIM 26 Dec 2026, 13:56:43 AEDT · The University of Western Australia · 9109fe0c-9f44-4e2d-a136-eb00dec24701 · academic entry India/Nepal/global · S3-FieldConfig-AE (delta; COORD 13:30)
 
 CLOSED 26 Dec 2026, 14:00:15 AEDT · UWA · academic entry IN/NP/global · gain 0 · blockers 131 inherited broad + 29 strict-only; IN 325/NP 325/global strict 160, all keys accounted; 29 own 2027 signed 7f26397f + one provider IB f8c31dd6 proven=false (unmapped). 664 broad nonwithdrawn rows unchanged fingerprint 2fa9fde3905d7523c36fffd44178bf76; no writer/consumer receipts, no capture/AI, 30 stored reads. Sheet A950:L1110 verified; record fc87f80ad4485d034bffd02df8f3434e190a0ea7; lesson 7e0748cb1a3afb94adcbb3a7b41f7ef8a02f7438; technical AE off. Next QUT.
+
+CLAIM 26 Dec 2026, 14:00:35 AEDT · Queensland University of Technology (QUT) · 2c4f515c-c146-4e90-ba8a-294130aa1f40 · academic entry India/Nepal/global · S3-FieldConfig-AE (strict delta)
