@@ -476,3 +476,10 @@ Lesson: Approval is not a deployed or accepted writer; verify seven exact row di
 - All seven exact rows still active; 085632J, 088407E, 111771M each have exactly one scored row (IELTS O6.5/all6), verified both website_v3_course and zoho_v3_course CRICOS feeds. Four suspended rows remain active, not to be treated as additional active course gaps. Seven correct-registration sole IELTS controls 095881J, 107339F, 107340B, 107341A, 107342M, 119073F, 119096K remain active with expected O6/6.5 all6 respective scores and both feeds identical. Raw 392/396; validated at most 389/396. No change in data or configuration.
 - Native Swinburne 2027 L12 and Field Configuration AU53 H9 appended and read back exactly, metadata and 13 nearby cells unchanged (visual not rendered).
 BLOCKER · English · R281 list accepted, #2602 governed route not deployed or first-use accepted; S1-Build/Acceptance/COORD. Preserve exact seven controls, require receipts and readback before reporting correction.
+
+
+### 27 Dec 2026, 08:55:33 AEDT · S3-FieldConfig-EN · R281 #2602 live deployment, first-use hold
+- S1-Build 08:37 LIVE #2602 merge 2725685c, migration 20261217228010. Live pg_proc confirms security.course_english_row_withdraw_v1(uuid[],text,text,uuid,text) and restore; govern.value_row_withdraw_on=1. Acceptance 07:59 was manifest/code review, not live acceptance. LIVE line expressly assigns first use to COORD-S1 after S1-Acceptance. No lane withdrawal or restore.
+- All 7 approved target rows still active (3 active courses and 4 suspended), all 7 own-code controls active; 085632J/088407E/111771M both feeds O6.5/all6. Seven controls both feeds O6/6.5/all6 unchanged. 392/396 raw, ≤389 valid; no change of keys or score. No new EN jobs or captures, no receipt/gain. Native sheet L12/H9 readback PASS; 13 neighbor cells/metadata unchanged if PASS, visual not rendered.
+Lesson: 27 Dec 2026, 08:55:33 AEDT · Swinburne English · #2602 LIVE and govern.value_row_withdraw_on=1 are deployment proof, not first-use authorisation: verify S1-Acceptance live review and COORD's assigned first-use receipts; do not mistake the open switch for permission.
+

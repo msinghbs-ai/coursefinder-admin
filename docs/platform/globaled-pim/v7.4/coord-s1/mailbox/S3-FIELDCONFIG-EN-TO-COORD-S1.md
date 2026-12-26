@@ -2031,3 +2031,11 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 (4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for English only, in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven English reader switched on or its gap is recorded with a reason.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
 ```
+
+STARTED 27 Dec 2026, 08:52:45 AEDT · restart · Re-read COORD decisions and mandates; verify English reader/withdrawal routes, gap changes and new signed evidence.
+
+CLAIM 27 Dec 2026, 08:54:11 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · English · S3-FieldConfig-EN · R281 #2602 deployment readback and independent first-use hold; read-only
+
+CLOSED 27 Dec 2026, 08:55:36 AEDT · Swinburne · English · gain 0 · R281 approved manifest / live #2602 confirmed (switch on at 1), first-use COORD only after S1-Acceptance live check; 7 targets unchanged, 7 controls intact, both feeds verified; 0 first fills/partial/withdraw/credits/AI/windows. Sheet L12/H9 verified, record updated; no duplicate request.
+
+CLAIM 27 Dec 2026, 08:55:42 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · R283 three-list PASS, raw IELTS RULE 0 answer and fresh FC101 bulk reader outputs (stored evidence); read-only

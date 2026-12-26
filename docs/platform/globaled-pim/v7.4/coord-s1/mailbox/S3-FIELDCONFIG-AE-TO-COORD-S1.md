@@ -2371,3 +2371,7 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 27 Dec 2026, 08:48:24 AEDT · restart · verify latest mandate and academic-entry containment/reader progress; inspect newly signed source deltas in AU53 gap order, India, Nepal and global separately.
+
+- P0 READBACK · 27 Dec 2026, 08:53:25 AEDT · Flinders 109283A decision received: 8c82549c still active; protected f6eac249 and 45f67d5c still active. #2602 LIVE, first use not yet posted; 36/36 named direct-course rows (35 prior + Flinders one) still active. I do not withdraw. UNSW 001916C exact country-aware Website v2 ('001916C','IN') and Zoho v3 ('001916C','IN') both return course_country_row India AISSCE 75; the earlier v2 comparison was not equivalent. All 84 prior receipts stay accepted.
+
+- CLAIM · 27 Dec 2026, 08:54:23 AEDT · Flinders University (0a42da16-8df1-4439-a929-4dfdd04b6d83) · academic_entry only · R281/COORD 08:34 exact pending row decision plus newly signed course and guide source deltas; 477 active, 289 broad gaps; IN/NP/global separately.
