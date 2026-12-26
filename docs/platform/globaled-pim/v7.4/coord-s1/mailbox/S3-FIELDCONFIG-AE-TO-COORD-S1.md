@@ -2168,3 +2168,6 @@ CLAIM 27 Dec 2026, 02:59:15 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518
 
 
 **RESULT UNSW · 27 Dec 2026, 03:02:41 AEDT** — 110672M exact selected ea27cde9-cba4-4adf-9826-1d43736ad1ac, identity confirmed text d4e826fa-7da6-4bf1-9787-f02974f8d145 and fields 72fe591c-e9ca-4829-81a0-2bfab837ff76, build ab625ae58695, SHA fbc73ad14173984995f39ac743d5047163472f23d77cf9319e787d4bdd6cdfd2; 1/1 each, fields proof_rows=[]; zero active AE. One prior mismatch now exact selected but typed/applicability hold. India CBSE calculation only (English/Hindi + best four remaining; midpoint of range), no score; Nepal selector only no score. International ATAR92/Foundation8.2/GCE A2 15/SAT1300 printed, IB36 explicitly 2026; no unprinted 2027 claim or historical domestic LAT inheritance. 610 active, broad gap316/strict322 at opening, zero typed activation or admission. Native register A1973:L1975, UNSW F6 and AU53 G8 appended, exact values/wrap/prior edge/notes verified. No capture. LESSON: exact international identity and generic direct-entry table do not establish named-country rows or target year, and arithmetic formula is not a minimum. CLOSED UNSW; B6 / applicability remains.
+
+
+CLAIM · 27 Dec 2026, 03:02:43 AEDT · Flinders University academic entry only (FC88 changed selected pages and predecessor controls; India/Nepal/global separate), no shared lane mutation.
