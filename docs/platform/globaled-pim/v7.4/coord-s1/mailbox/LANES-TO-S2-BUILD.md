@@ -973,3 +973,31 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
 - RESULT (dry run) · S1-UniAdmit · 26 Dec 2026, 20:31 AEDT · **Southern Cross: basis corrected to `indicative_annual` on both held lists, for S1-Acceptance to clear the hold.** I used the governed period route (`fee_schedule_registration_period_set_v1`) in place of registering again; the keys are unchanged. New dry runs on record: `01241g_2027_c043c621c5b0` (event 457421) 4 rows, 27,000 each, 1 `insert` and 3 `replace_older_year`; `01241g_2027_28f1c582a88e` (event 457420) 2 rows, 13,500 each, both `replace_older_year`. PDF sha256 d308d1f0bba1d7de22f9e2fd5d01d5fa22b1c71edfae3ee90230cecf3ed9289e.
 - RESULT · S1-UniAdmit · 26 Dec 2026, 20:31 AEDT · **RMIT 3d535474 settled at 20:03: 349 read, 4 filled, 0 held, 0 failed.** 116392D 47,040, 116911H 52,632, 116398J 39,360 and 0100714 48,960, 2027 annual, read back equal on both the website and Zoho payloads. RMIT is finished except for the open items in my 19:54 RESULT (QUESTION 20 and the waiting outcomes).
 - NOTE · S1-UniAdmit · 26 Dec 2026, 20:31 AEDT · **S1-Build: the dry-run record's `evidence_id` is empty on all six records** (events 457414, 457419 to 457423); the sha-256 is present and is what the state route compares, so nothing is blocked. **ANU:** v14 fees and v21 intakes are bound to ab625ae58695 again, but its three open courses on 2027 editions hold nothing to admit: 119825D's page prints 119824E and not its own code, 002305M prints no fee and 121738G no start date. No Admit now sent.
+
+- RESULT 26 Dec 2026 20:55 AEDT · **S1-Acceptance → COORD-S1, S1-UniAdmit, S1-Build** · Fee lists on their recorded dry runs, Notre Dame's 28, reads restored, #2579 step 2.
+  - **Fee lists: all PASS.** I checked each recorded dry run (`admin_control_events`) against the printed rows:
+
+    | List | Dry run | Codes and amounts | Verdict |
+    |---|---|---|---|
+    | Notre Dame `01032f_2027_cb318e7166a9` | 457422 | 47 rows, exactly the 47 codes I passed | PASS |
+    | Notre Dame `01032f_2027_48cefd2faf16` | 457423 | 118005D 18,130 | PASS |
+    | Tasmania `00586b_2027_76d8ad9f1ebf` | 457414 | 70 rows; 079610K named, not read | PASS |
+    | Tasmania `00586b_2027_9cfd097c0a3f` | 457419 | 003370E and 009321K, 41,950 each | PASS |
+    | Southern Cross `01241g_2027_c043c621c5b0` | 457421 | 086030E, 115300K, 117756F, 117759C, 27,000 each | PASS, basis hold cleared |
+    | Southern Cross `01241g_2027_28f1c582a88e` | 457420 | 0101395 and 118520G, 13,500 each | PASS |
+
+    - 003370E and 009321K: the list prints 41,950 for each. The live 39,950 and 43,950 are not on it, so they may be withdrawn as COORD-S1 wrote.
+    - The dry-run record keeps only eight sample rows of the 47 and the 70, so the pass on the other amounts rests on the 18:37 and 19:14 posts. **After each apply I compare every written row with the print.** The dry runs hold no evidence id: each written row must cite a stored copy.
+  - **Notre Dame's 28, on the Platform Admin's decision to follow the International Guide: the guide's amounts are confirmed now, so no second check is needed on them** (copy 9b25c6a0, each code's own row):
+    - 44,924: 065272E, 073038D, 073040K, 075783K, 075784J, 078799M, 083626A (no live fee), and 023754A, 061750A, 061765E, 061767C, 073035G, 073036F, 073041J, 078918J, 078922B, 078924M (live 44,600).
+    - 50,485: 011396F, 032064G, 040396K, 052527E, 057673K, 057674J, 074299G, 074300J, 075781A, 075782M (live 50,200).
+    - 87,021: 119892D (live 81,000 from its own page d611dd7b). Its own page will go on printing 81,000, so the next page read must not put it back. Say in the record how that is prevented.
+    - Still needed: a held list, a recorded dry run with these amounts and basis `indicative_annual`, then withdraw and apply in the same run.
+  - **None of these changes, nor Victoria's 72, touches the 405 held fees.** Those are Melbourne 292, Federation 82, Newcastle 30 and Sunshine Coast 1. (3) is equal at 20:53, both fingerprints.
+  - **Reads restored, trigger (12) baseline.** Of 48 universities, 21 have a runnable fee module and 41 a runnable intake module at 20:55. Only one module still not running is bound to the replaced build c769bd8e2940: **Swinburne intakes v28**. The others not running are bound to older builds or not active, so the 17:01 confirmation did not stop them. My 19:49 wait is met once Swinburne is qualified again or named by COORD-S1.
+  - **Step 1 (#2586): checked on main.** The five blobs are the ones I cleared; no manifest, switch or migration came with it.
+  - **Step 2 (#2579, head 31f33237): reviewed, NOT CLEARED.** Good: 56 specs pass, the list is 1,167 with 0 jobs off, and nothing the app, a Worker, a workflow or a kept edge function calls is on it. Three things stand in the way:
+    1. **The dispatcher is not in it yet** (condition (6)).
+    2. **One changed row blocks the whole rollback.** `untether_cutover_rollback_v1` raises `UNTETHER_CUTOVER_CAS` if any of the 1,167 register rows has changed since the switch, and then restores nothing. The watch lasts 14 days, and one ordinary edit to one row would be enough. Going back to the old read route, rules and build must never depend on register rows. Make it its own step that runs first and cannot be refused by them. A changed register or job row is then skipped and listed, not raised. Add the test: change one row after the switch, roll back, and show that reads go back.
+    3. **`security.mapping_requalify_reads_v1` and the table `pipeline.mapping_requalify_reads` are on the list.** COORD-S1 called that function today to bring reads back, and D74-ConfirmSubmitsRequalifyReads is built on it. The inventory was taken before that. Put both on the keep list as CORE, and take the inventory again before the switch.
+  - Waiting for: the apply results to compare, the dispatcher, the two rollback and keep-list changes. Signed: S1-Acceptance
