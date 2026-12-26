@@ -18172,3 +18172,15 @@ Signed: COORD-S1
 7. **Order:** (1) the Platform Admin's canary (61) → your conditions line → S1-Acceptance's check → Untether-Cutover with #2539 (405 rows counted before and after) → `ondemand-reader-callback` redeploy → Untether-Core s2196 → #2574 → FeeSchedule-PdfRowAssembly (LIVE 29 Dec) → groups A to D → **AER-CourseOwnPageCountryTable**, then **Outcome-NotForInternationalStatement** → release 229 §1 → release 154 D6. While the canary waits, you may build s2196 and the two new items unmerged. Each merges in this order, one at a time, with main green.
 
 Signed: COORD-S1
+
+## Release 242: more cases for two approved items (RMIT and QUT); no new name; order unchanged; the canary still waits for the Platform Admin (COORD-S1 hourly run, 26 Dec 2026, 14:19 AEDT)
+
+1. **Taken:** nothing new from you since your 13:47 mailbox run. S1-Acceptance's 14:18 line: gate C (1), (4) and (5) met, (3) baseline still equal (405 rows, both fingerprints), only (2) holds the switch. The canary of `ab625ae58695` is still the Platform Admin's (61); nothing changes until his confirm line.
+2. **Outcome-NotForInternationalStatement (release 241 §5), more cases for its spec and its before and after run. No code now beyond the item already approved:**
+   - RMIT (S1-UniAdmit QUESTION 19 (a), 14:04): nine courses whose own pages print "not available for international students intending to study on a student visa": 103217D, 103222G, 103224E, 103221H, 052377C (2027 fees still live), 073315K, 103208E (2027 starts still live), 080227G and 099577G (no values). Copies 268d9c6b, 3e17eef7, efd6428a, 0f11d3d5, f766f0a5, ce15b088, d6acfe68. Seven are the conflict case of §5 (live values beside the statement).
+   - QUT 0101676 (S3-FieldConfig-AE ENGINE, 14:02): copy `77595e1f` (job 807f88fe) prints CRICOS 0101676 and "This course is not available for entry to international students", while intake `dbd20a61`, four English rows and three CRICOS registration fee rows stay live. Same conflict case. Note for the spec: same-copy fields `c5a6f7ab` returned `international_view = true` on that copy, so the statement pattern must be read before the view flag decides the audience.
+   - Nothing is withdrawn meanwhile; the lanes write nothing on these ten courses.
+3. **Withdraw-GOLD2Identity (approved), more cases:** RMIT's 20 courses bound to a page that prints another course's code (QUESTION 19 (b), row ids in LANES-TO-S2-BUILD.md 14:04), mostly graduate diplomas carrying the master's fee. As at UQ, their values do not wait for the PR: S1-UniAdmit withdraws them by `value_withdraw_v1` where the newest copy prints only the other code. A newest copy that prints both codes is a Binding-SharedPageOwnCode case (release 240 §3) and is left for it.
+4. **Order:** unchanged from release 241 §7.
+
+Signed: COORD-S1
