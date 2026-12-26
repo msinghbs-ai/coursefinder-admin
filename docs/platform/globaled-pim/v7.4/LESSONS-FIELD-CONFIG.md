@@ -1980,3 +1980,5 @@ Signed: COORD-S1
 
 - 27 Dec 2026, 05:00:20 AEDT · Monash AE: current signed same-hash P6007 6d69d4f4/77d549f6 upgrades text control only, not a typed binding of normal vs Scholars 2027 tables. 069109F is named in Arts 037831M registration list but generic research ability applies to group; selected domestic copy no own CRICOS and original 2027 request 404. Keep India/Nepal/global separated, no unsupported direct-entry minimum, sheet A1854:L1859.
 - 27 Dec 2026, 05:19 AEDT · S1-UniAdmit · **A page record is not a link.** The platform keeps pages it tried and rejected (`mismatch`). Check for an active official link before saying a course points to the wrong page: at UNSW it was 1 of 22.
+
+- 27 Dec 2026, 05:26:22 AEDT · Flinders links (FC-94), 090762A copies `cd5e0a74` / `d4ef0eb9` signed by `2930f396` / `bd736205`. Canonical link is blank while both feeds show the 2026 teach-out fallback. Check canonical links and consumer fallback URLs separately. A blank canonical link can still publish an older Handbook page, so verify its offer status before closing the check. Flinders 2027 row 803.
