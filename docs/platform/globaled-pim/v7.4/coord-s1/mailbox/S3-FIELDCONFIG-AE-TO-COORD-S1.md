@@ -1790,3 +1790,5 @@ LESSON: Active-only and nonterminal coverage are different; preserve proposals a
 Finished: 26 Dec 2026, 15:08:56 AEDT
 
 STARTED 26 Dec 2026, 15:46:49 AEDT · restart · academic entry only; re-read mandates and COORD-S1, current audit, resume precise gap and source proof per lane.
+
+CLAIM · S3-FieldConfig-AE · [object Promise] · The University of Queensland · e55396d2-869a-46ef-9d17-841c7eab1313 · academic entry only · 79 broad gaps, changed-copy and separate IN/NP/global checks; B6 gated unless live proof changes.
