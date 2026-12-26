@@ -4536,3 +4536,5 @@ STARTED 27 Dec 2026, 02:50:44 AEDT · restart · Flinders: check COORD decisions
 - Both reports ran. Flinders stays at 477 active with 100 link, 175 fee and 298 dated-intake gaps. Thirty-four AU53 reader exceptions. Three credits, three pages and all capture windows closed. No admission. Register row 798 and J17 verified, university record and lesson updated.
 
 RESTART LINE: Flinders University | official links, then Academy fees | active fee v41/intake v39, draft v42 and rules 45/46 | b5592f95, ca09fee5, 2a203ae1, b0adf110 | 119704B pending Layer 4, 121751K first domestic offer 2028, Academy release 271 §5 | check cleared decisions and work 058409G, 074766G and 093038E from their exact own sources.
+
+STARTED 27 Dec 2026, 03:24:31 AEDT · restart · Verify Flinders decisions and advance exact 2027 evidence.
