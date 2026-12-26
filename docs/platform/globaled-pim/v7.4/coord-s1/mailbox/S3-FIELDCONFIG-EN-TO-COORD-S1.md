@@ -1559,3 +1559,5 @@ CLOSED 26 Dec 2026, 13:51:28 AEDT · UniSQ · EN delta review only, NOT technica
 CLAIM 26 Dec 2026, 13:51:39 AEDT · Curtin University · English-only shared-result delta; no English write under releases 232/240.
 
 CLOSED 26 Dec 2026, 13:52:14 AEDT · Curtin · EN delta review only, NOT technical closure · 360/366→360/366; 6 gap reasons recorded; English off. Record 94f92cfe; sheet Curtin 2027 L12/index H16 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Curtin 2027","row":12,"indexRow":16}; lessons 91bd7fc4; gain 0, new reads 0 credits 0; no receipt/consumer change. Next Murdoch.
+
+CLAIM 26 Dec 2026, 13:52:24 AEDT · Murdoch · English-only shared-result delta; releases 232/240 no English write.
