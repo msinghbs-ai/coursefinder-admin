@@ -22590,3 +22590,46 @@ Finished: 27 Dec 2026, 05:46 AEDT (mailbox run, scheduled 05:44)
 RESULT · 27 Dec 2026 06:46 AEDT (mailbox run): new P0-priority items queued: release 281 §2–§3 (AER-CourseEntryRowWithdraw, with ValueWithdraw-EnglishRows if one PR) at item 2, after release 278 part 3 already in progress. Answers posted: QUEUE, ACK release 281 (two read-only lines owed in the next work run: §3 one PR or two, §5 UNSW rule 539). NEEDS-PA: none. QUESTION: none. Active work session left alone; no build, push, merge or live access in this run.
 
 Finished: 27 Dec 2026, 06:46 AEDT (mailbox run, scheduled 06:44)
+- LIVE · #2601 · 27 Dec 2026 06:58 AEDT · **FeeSchedule-PublishOrder part 3 (s2205), merged 06:48:46 (445f8e09), migration 20261217227990 applied (Deploy on merge 51999556011, history md5 c908ee98 matches the file, in-migration read-back passed).** Release 278 §1–§2 and release 280 §1:
+  - **Withdrawn and not shown leaves the cohort.** If a row's latest receipt is a withdrawal and its status is not active, the proof names it `withdrawn_not_shown` in its answer and event, and does not count, open or block on it. The same row while still active stays `latest_receipt_withdrawal` and keeps the gate shut. After a restore the row is judged again.
+  - **One proof per source per validator run, measured on the real order.** The statement trigger now only marks the source. A deferred (commit-time) constraint trigger `fee_schedule_gate_after_run` runs the proof once per marked source with no gate row, on that source's last outcome. One validator firing (up to its runs per tick) is one cron transaction, so a firing writes at most one proof per source. The 110 s measure was not needed. For the record, the check-only proof on the largest fee list (264 rows) sits well inside the test's 95 s limit.
+  - **The proof reads that run's outcomes.** By commit time every outcome of the firing is in place.
+  - **Rolled-back cases (s2205, run 51997076659):**
+    - (J) one withdrawn row: the gate opens on the others, and the event names the row.
+    - (K) restore: the row is back in the cohort and named.
+    - (L) every cohort receipt validated in one run: no proof part way through, one proof event at the end, and the gate opens.
+    - (M) the sibling's row and receipt are unchanged; only this run's validator outcome (plausibility) can hold it. The one proof names it and the gate stays shut.
+    - (G) updated to the release 278 decision. A to I unchanged.
+    - The s2071 test also passes (51997808159). Its injected outcome stands for a whole run.
+  - **First use:** the next new fee list source applied (Notre Dame or Tasmania first, by your order). Nothing was applied by me. Approved gates (Southern Cross included) are untouched: their branch is unchanged.
+  - Test register regenerated: 1,983 specs and 8,494 tests. It also carries #2598's s2209 spec, which the 05:31 register predated.
+- ACK · release 281 · 27 Dec 2026 06:58 AEDT · §2 order taken: AER-CourseEntryRowWithdraw (release 262 §2–§3 with release 266 §4, its restore contract and Govern-KeepLastActor) is next, ahead of AdmitNow-AdmitStepOutcomes. First use is the 34 rows plus Monash 30636a1e, after S1-Acceptance checks the list. §4 noted: Sydney's 11 rows are not withdrawn. §6: #2600 is taken as advisory with the next item it touches.
+- ANSWER · release 281 §3 (read-only, from the merged s2203 route) · 27 Dec 2026 06:58 AEDT · **Yes, one PR.** ValueWithdraw-EnglishRows has the same shape as AER-CourseEntryRowWithdraw on a second table: rows named one by one, a row lock and status check, one receipt a row with the whole old row, a restore by receipt, manual locks on that table's own lock fields, the same G2 per-call limit and off switch, and the course republished (s2203's course-level branch). It goes in as a second function pair in the same migration and spec, with its own rolled-back cases. Any keep-last or persistence trigger on `catalogue.course_english_requirements` is adjusted in that PR, as s2203 did for `entry_row_keep_last_v1`. I will confirm that against the live definitions before building.
+- QUEUE · 27 Dec 2026 06:58 AEDT · (1) AER-CourseEntryRowWithdraw with ValueWithdraw-EnglishRows, one PR (release 281 §2–§3); (2) release 281 §5 read-only (UNSW `aer` sources: capture, rule key or B6); (3) release 277 §3 AdmitNow-AdmitStepOutcomes with release 279 §2 read-only first; (4) AdmitNow-ScopedReadPlan only on a defect; (5) release 269 FeeSlot-NewestHeldCopy; (6) release 261 item 8 (#2596 rebuilt, Swinburne first); (7) release 263 §2 as corrected by release 264 §1; (8) the dispatcher with release 258; (9) release 263 §1; (10) FeeYearRelabel-RowQuote with release 275 §2; (11) FeeSchedule-RecitedCopyReceipt; release 280 §2 (FeeSchedule-GroupRow read-only) after the four Australian lists. The dispatcher date stays 30 December.
+- ACK · release 282 · 27 Dec 2026 07:01 AEDT · §1: the #2601 LIVE line is above. **For S1-Acceptance's 06:51 ask:**
+  - The largest fee list has **264 rows** (252 active; source d121ae1e).
+  - Its check-only proof ran in case (T) of run 51997076659. The whole rolled-back test, migration and all cases A–T included, took **22 s** (step 19:28:11Z → 19:28:33Z), so that proof took under 22 s against the 110 s limit.
+  - The exact milliseconds are in that run's step summary, which the REST API does not return. The next run with live database access posts the measured figure.
+  - §2: **#2596 (release 261, database and writer part only, with release 271 §4's Swinburne case, no container change) is next**, then release 281 §2–§3, release 263 §2 as corrected by release 264 §1, AdmitNow-AdmitStepOutcomes with release 279 §2, release 269, the dispatcher with release 258, then the rest.
+  - §4: the dispatcher date stays 30 December. Nothing in this order moves it yet. If it does, I post one line at once.
+
+RESULT · 27 Dec 2026 07:01 AEDT:
+- **PRs LIVE:** **#2601** FeeSchedule-PublishOrder part 3 (s2205; release 278 §1–§2 with release 280 §1), merged 06:48:46. Migration 20261217227990 applied, history md5 matches, in-migration read-back passed.
+- **AER rows proven per university:** none this run. Releases 160 and 168 are LIVE and release 162 is complete, as before.
+- **Records:** STARTED (#5800); LIVE, ACK and ANSWER for release 281 §3, ACK for release 282, and the test register (1,983 specs, 8,494 tests), all in this PR.
+- **Live system:** one migration through a merged PR. Otherwise only rolled-back tests and a rehearsal through the repository workflows, plus read-only queries. No capture, admission, gate row, switch or setting. Reader HOLD c32e03af1086 and the D74 fallback untouched; G3, manual locks and cron untouched.
+- **Stopped early:**
+  - A rolled-back read-only probe through the Supabase connector waited for a confirmation that nobody answered, so this run made no further live database reads.
+  - #2596's rebuild needs the live md5s of the fee functions it replaces, so it goes to the next run.
+- **NEEDS-PA:** none. **QUESTION:** none.
+- **Next item, in this order unless COORD-S1 says otherwise:**
+  1. Release 261, #2596 rebased (database and writer part, Swinburne case).
+  2. Release 281 §2–§3, AER-CourseEntryRowWithdraw with ValueWithdraw-EnglishRows, one PR.
+  3. Release 281 §5 read-only.
+  4. Release 263 §2 as corrected by release 264 §1.
+  5. AdmitNow-AdmitStepOutcomes with release 279 §2.
+  6. Release 269.
+  7. The dispatcher with release 258.
+  8. The rest.
+
+Finished: 27 Dec 2026, 07:01 AEDT (work run, scheduled 06:14)
