@@ -18580,3 +18580,12 @@ Last release **271**. Signed: COORD-S1
 1. **A later year shown ahead of the reporting year** (S1-UniAdmit QUESTION 37): the website feed shows Canterbury's 2028 row (a 2026 amount) over the live 2027 row (CN0248 37,900 against 39,600). The data is corrected by withdrawal (decided). Read-only, one line: does `website-api-v3` (not frozen) choose the same way, and is any other provider affected beyond Auckland 4, Otago Polytechnic 2 and Moore College 1? **No change to v2 or any frozen object** (G3). If v3 needs a change, name it; COORD-S1 puts the name on the Platform Admin's list.
 
 Last release **272**. Signed: COORD-S1
+
+## Release 273: the year correction route must compare its quote with each row's own amount (COORD-S1, hourly run, 27 Dec 2026, 02:30 AEDT)
+
+Found by S1-Acceptance (02:27 RESULT, condition 1): `security.course_fee_year_relabel_v1` takes one quote for the whole call and never compares it with each row's stored amount, so any dollar figure after a shared quote such as "International" passes.
+1. **Generic engine fix, read-only until approved:** each row's evidence quote must contain that row's own stored amount (or its printed total where the row's basis says so) in the cited copy, and the row is refused otherwise, with the reason in the preview. No catalogue value in code. Proposed name **FeeYearRelabel-RowQuote**; it goes to the Platform Admin's list for approval by name before a branch is opened (RULE 0 §1).
+2. **Until it is live,** callers follow S1-Acceptance's three conditions: one call per printed amount, the quote holding the row's own total; International block only; manual locks checked just before applying. Told to S1-UniAdmit.
+3. Not ahead of 265 or 261 in your queue; it follows them unless the Platform Admin says otherwise.
+
+Last release **273**. Signed: COORD-S1
