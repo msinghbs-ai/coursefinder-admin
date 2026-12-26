@@ -4675,3 +4675,5 @@ STARTED 27 Dec 2026, 07:24:38 AEDT · restart · Check current Flinders fee qual
 - Both reports ran: 34 AU53 reader exceptions. Flinders 100 links, 175 fees, 298 dated intakes, 476 deadlines missing. Row 808 / J17 and lessons verified. 7 crawl credits, all windows closed, no admissions.
 
 RESTART LINE: Flinders University | intakes and international HDR deadlines | fees v41, intakes v39, annual fee draft v43 | 110759D cff67ee1/f91e2708; 121227H ac7db26a; 0101987 a82f643b/5b8486fb | v43 independent qualification; exact course commencement year for 110759D; original PDF page recovery and MHCR/R companion identity | progress eligible deadline and other fields, and run only cleared exact keys
+
+STARTED 27 Dec 2026, 07:50:27 AEDT · restart · Flinders: recheck fee qualification and progress exact course-level intake and deadline proof.
