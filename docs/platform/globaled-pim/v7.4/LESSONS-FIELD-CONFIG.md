@@ -1562,3 +1562,5 @@ Signed: COORD-S1
 - 26 Dec 2026, 13:51:23 AEDT · EN UniSQ · A proved named four-component phrase can remain raw null/typed incomplete even on a current exact signed course; 103177G #124579 plus 54 retained same-layout controls, 2 mixed W minima. Retired rules 465/470 are not qualified. Preserve existing rows, retest on raw+typed parity after cutover, not by rerunning unchanged evidence.
 
 - 26 Dec 2026, 13:52:09 AEDT · EN Curtin · Own CRICOS is insufficient if IELTS speaks of progression rather than course entry; 003896G ff79504f #115104 correctly cannot write the 6.0 target. Keep four stale identity cases, generic NFD FAQ and MBA nonnumeric assessment separate.
+
+- 26 Dec 2026, 13:52:40 AEDT · EN Murdoch · Exact Murdoch combined-programme selector cannot inherit a standalone threshold. Current chiropractor mixed minima two controls have stricter retained writing than page; no automatic overwrite; explicitly extend B6 parity cases.
