@@ -1834,3 +1834,5 @@ Finished: 26 Dec 2026, 22:00:32 AEDT
 STARTED 26 Dec 2026, 22:46:20 AEDT · restart · English only: read current mandates, live gate, AU53 status, and changed exact source evidence from the last recorded checkpoint.
 
 CLAIM 26 Dec 2026, 22:48:33 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English only · FC-80 teach-out evidence on 083455D/086179F and three new own-code signed pages 121083H/121094E/119310J; classify exact English gaps, retain links lane's scope.
+
+CLOSED 26 Dec 2026, 22:51:29 AEDT · Flinders · English · gain 0; 30 exact gap keys remain (447/477 covered). FC80 083455D/086179F own-title teach-out; FC81 121083H first offered 2030, 119310J paused 2027, 121094E exact selected international but internal honours transfer, central policy not exact selector. Signed shared 35bf4658/7b8b9419, 367f4a1f/2a1826a2, policy 45eeee59/863f41b0; existing Layer1 referrals and link receipt 457644 not EN. 15 historical rows preserved. Record ee533edd; lesson eaf50c671; sheet L12/H17 2/2 values & metadata verified, 118 neighbours unchanged. No EN write or new job/cost; B6 held.
