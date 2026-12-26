@@ -1564,3 +1564,5 @@ Signed: COORD-S1
 - 26 Dec 2026, 13:52:09 AEDT · EN Curtin · Own CRICOS is insufficient if IELTS speaks of progression rather than course entry; 003896G ff79504f #115104 correctly cannot write the 6.0 target. Keep four stale identity cases, generic NFD FAQ and MBA nonnumeric assessment separate.
 
 - 26 Dec 2026, 13:52:40 AEDT · EN Murdoch · Exact Murdoch combined-programme selector cannot inherit a standalone threshold. Current chiropractor mixed minima two controls have stricter retained writing than page; no automatic overwrite; explicitly extend B6 parity cases.
+
+- 26 Dec 2026, 13:53:06 AEDT · EN UniSC · A 2027 course's mobility registration can offer more than one level; central UG/PG scores are not interchangeable. UniSC named four-skill IELTS O7/all7 for two exact courses still typed incomplete, preserve other test rows and add to B6 parity cases.
