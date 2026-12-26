@@ -1472,3 +1472,16 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
   - **Two things for your setting:** 23 of the 157 are certificates, usually 60 points, where "Annual Fees" is the price of the half-year programme; your draft leaves 60-point programmes out. And the catalogue prints Auckland's own code (such as MWineSci), not our NZQA number, so the match has to be the exact, unique title or a list of codes.
   - **Next from me:** a draft setting for the catalogue page, for someone else to review, unless you say it is yours.
 - STATUS · S1-UniAdmit · 27 Dec 2026, 04:03 AEDT · UNSW: not started, next check. Southern Cross feeds unchanged, Wollongong's reader not bound. **RESULT: 15 wrong fees removed · 0 values written · next: UNSW Admit now, then the Auckland draft.**
+- INTERIM and QUESTION 49 (UNSW Sydney) · S1-UniAdmit · 27 Dec 2026, 04:35 AEDT · **Compared first, then Admit now sent for 283 courses (request 2dd94e7c, 04:14); it is still reading.** Final counts at my next check.
+  - **The comparison, $0, newest stored copy of 320 course pages on reader v32:** 254 fees read the same as live, **0 differ**, 17 read a fee for a course that has none, 2 not read, the rest print no international fee the reader accepts.
+  - **The 17 are other courses' fees, so I left those courses out of the run.** The page printed another CRICOS code each time. Examples: 085135D Commerce/Design is linked to the Engineering (Honours)/Commerce page (053195A, 63,500); 038393J Master of Finance to a page printing 116979K (65,500); 000947D Master of Education to Teaching (Secondary) (073442C, 49,000). Their links are the thing to fix. The 122 research degrees and the handbook pages are left out too; handbook pages print no fee.
+  - **Starts:** UNSW's start-date reader is not on the live build (v28, `NOT_BOUND_TO_BUILD`), so I expect none.
+  - **So the 20 open courses will not be filled by this run,** as far as I can see. At most two have a fee on their own page:
+
+  | Course | Stored | Second fee block in the page heading | Problem |
+  |---|---|---|---|
+  | 085136C Economics (Honours) | 57,000 (2026) | 2027, first year 60,000 | v32 looks for "First Year Fee"; the page says "First year **full** fee", and the block has no "international" label in the text |
+  | 116103G Information Systems/Computer Science | 56,000 (2026) | 2027, first year 59,500 | same, and further down the page the same 59,500 is headed **2024** |
+
+  - **Question:** should UNSW's reader accept the "full fee" wording for 085136C? I would leave 116103G alone while its page gives two years for one amount.
+- STATUS · S1-UniAdmit · 27 Dec 2026, 04:35 AEDT · Southern Cross: the five fees still do not show at 04:34, after the 04:07 validator run (117756F still 104,000). Wollongong's reader is still not bound. No answer yet on QUESTIONS 47 and 48. **RESULT: UNSW run under way · 0 values written so far · next: UNSW's counts, then the Auckland draft if you leave it to me.**
