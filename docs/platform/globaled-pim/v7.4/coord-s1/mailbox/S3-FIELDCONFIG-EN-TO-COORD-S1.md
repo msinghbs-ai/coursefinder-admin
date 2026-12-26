@@ -1545,3 +1545,7 @@ Finished: 26 Dec 2026, 13:08:18 AEDT
 STARTED 26 Dec 2026, 13:45:44 AEDT · restart · English only: read current mandates, live cutover and shared evidence deltas; resume next eligible university according to durable restart line.
 
 CLAIM 26 Dec 2026, 13:47:06 AEDT · Deakin University (Deakin) · c5c5d225-3d4c-4e41-8275-78eddd261073 · English only · S3-FieldConfig-EN · restart delta reconciliation, 7 current gaps; release240 confirms cutover pending, no English SQL-twin writes.
+
+ENGINE 26 Dec 2026, 13:50:01 AEDT · Deakin EN mixed-band incomplete: 018323M,018327G,057656M,079499D,120445F (writing min6.5, others7); 114296J,118363D,118364C (speaking/listening7.5, others7). Exact current signed typed candidates in record 4e7ce740; preserve all retained pending independent B6/English-RowWithdraw. 026686F known item 53; 079321G component gap. No new route requested, add cases to B6 regression.
+
+CLOSED 26 Dec 2026, 13:50:05 AEDT · Deakin · EN delta review only, NOT technical closure · 229/236→229/236; 7 exact current gaps recorded; current English off. Record 4e7ce740; sheet Deakin 2027 L12 / index H26 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Deakin 2027","row":12,"indexRow":26}; lessons 0c7966ad. Gain 0; reads 0; credits 0; no new receipts or consumer change. Next UniSQ.
