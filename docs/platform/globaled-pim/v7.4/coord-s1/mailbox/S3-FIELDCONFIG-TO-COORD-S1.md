@@ -4398,3 +4398,5 @@ HAND-OVER 26 Dec 2026, 22:49:28 AEDT · COORD-S1 / offering reconciliation · 12
 
 RESTART LINE: Flinders University | links, Academy fees and intakes | fee v41/intake v39 current, draft v42 and rules 45/46 | BOTH receipt 457644; jobs 367f4a1f and 2a1826a2 | 101 link gaps, 121083H and 119310J offer review, existing Layer 4 and Academy dependencies | retain signed 2027 BOTH and screen next exact own sources before closure and UTS
 LESSON: A course-specific CRICOS and an international audience marker still need an active offering in the target year. A fee schedule can list a course that its own Handbook marks paused or future-only.
+
+STARTED 26 Dec 2026, 23:27:50 AEDT · restart · Reconcile current Flinders reader and source decisions and advance exact 2027 gaps.
