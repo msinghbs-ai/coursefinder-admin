@@ -1800,3 +1800,5 @@ LESSON: A passing numeric registration clause is not own admission; an internati
 Finished: 26 Dec 2026, 19:55:27 AEDT
 
 STARTED 26 Dec 2026, 20:47:04 AEDT · restart · English only: read current mandates, verify AU53 coverage and current reader eligibility, review material changed exact evidence and close or hand on.
+
+CLAIM 26 Dec 2026, 20:50:00 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · English only · current shared requalification reads, two previously unseen evidence-copy candidates for missing bands; compare exact retained manifest and holds, no other module action.
