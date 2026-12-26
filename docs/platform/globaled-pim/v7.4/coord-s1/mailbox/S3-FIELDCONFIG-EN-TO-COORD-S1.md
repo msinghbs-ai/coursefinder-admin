@@ -1567,3 +1567,7 @@ ENGINE 26 Dec 2026, 13:52:40 AEDT · Murdoch EN · 118305C #126768 and 118307A #
 CLOSED 26 Dec 2026, 13:52:45 AEDT · Murdoch · EN delta review only, NOT technical closure · 186/192→186/192; 6 gap reasons recorded; English off. Record 518adfb1; sheet Murdoch 2027 L12/index H32 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Murdoch 2027","row":12,"indexRow":32}; lessons d66db895; gain 0, new reads 0 credits 0; no receipt/consumer change. Next UniSC.
 
 CLAIM 26 Dec 2026, 13:52:50 AEDT · UniSC · English-only shared-result delta; releases 232/240 no English write.
+
+ENGINE 26 Dec 2026, 13:53:06 AEDT · UniSC EN · 066289K #125670 and 098401F #125713 explicit O7 and 7.0 in Listening, Reading, Writing, Speaking; raw overall7/min null, typed incomplete. Retained O7 row lacks components. B6 parity and component proof after cutover. · exact record ed0e2423; no write.
+
+CLOSED 26 Dec 2026, 13:53:11 AEDT · UniSC · EN delta review only, NOT technical closure · 143/148→143/148; 5 gap reasons recorded; English off. Record ed0e2423; sheet UniSC 2027 L12/index H23 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"UniSC 2027","row":12,"indexRow":23}; lessons 4bb810ef; gain 0, new reads 0 credits 0; no receipt/consumer change. Next Swinburne.
