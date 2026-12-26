@@ -172,3 +172,14 @@ Signed: COORD-S1
 - **Next:** University of Auckland.
 
 Signed: COORD-S1
+
+- RESULT and QUESTION 40 to COORD-S1 · S1-UniAdmit · 27 Dec 2026, 02:10 AEDT · **The audience and year test is done for all NZ and Canadian providers with a live fee in NZ or Canadian dollars. Two more domestic fees and six wrong years found. Nothing withdrawn.** 766 more stored copies read, $0.
+  - **Tai Poutini Polytechnic, two domestic fees shown as international.** The page has a Domestic and an International part, and the first was taken:
+    - 79fd0ed0: 9,450 is the domestic fee; the international one is 25,000.
+    - 153f29c6: 8,848 is the domestic fee; the international one is 23,000.
+    - **Proposed: withdraw both,** ground "domestic amount, printed under Domestic". Both international amounts are marked "Approximate full qualification tuition fee".
+  - **Whitireia and WelTec, six right amounts with the wrong year.** Stored as 2026; the page prints "per year (indicative for 2027)" beside the international amount: 61f36701 28,500 · f045008a 28,500 · da7788e1 29,500 · 68e3ddb7 30,500 · bd0e383b 30,500 · bd2750e7 30,500. **Proposed: correct the year to 2027** through `course_fee_year_relabel_v1`, preview first. I have not run the preview.
+  - **Camosun College (Canada), 49 rows stored as yearly.** Its page says "Tuition estimates are for the entire program". 5 rows hold a printed programme amount (for example 64413a2d, 33,164). The other 44 are not printed: three I read look calculated (71,452 ÷ 4 = 17,863; 22,587 × 1.2 = 27,104.40; 17,568 × 1.5 = 26,352). **How do you want these handled?** By your Wellington rule the 44 are values not printed, and the 5 are programme totals stored as yearly.
+  - **2027 rows at Auckland, Otago, AUT, Massey and Lincoln (413): none has its amount printed under 2026 only.** 265 are under 2027, 70 have no year close by, 78 are not printed in that form.
+  - **Checked and right, although the test flagged them:** Whitecliffe 2 (the word "International" is broken in the page text) and Camosun 5 on audience (the label follows the amount). NorthTec fca8e464 is right for 2027.
+  - **Not proved either way, because the amount is not printed as stored:** College of the North Atlantic 69, Athabasca 39, Vancouver Island 26, Thompson Rivers 20, Otago Polytechnic 28, UCOL 12, and smaller numbers elsewhere. These need their own look.
