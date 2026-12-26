@@ -1905,3 +1905,5 @@ LESSON: Exact CRICOS and 2027 edition do not prove a 2027 intake where offering 
 Finished: 27 Dec 2026, 01:54:28 AEDT
 
 STARTED 27 Dec 2026, 02:52:28 AEDT · restart · English only: fresh mandate and register read, mandatory reports, current gate and exact proof delta.
+
+CLAIM 27 Dec 2026, 02:58:01 AEDT · Monash University · English only · material shared D74 comparison delta: 8 rows (137917–137932), verify selected-pin vs historical copy, retained component gaps, no B6 write. Flinders FC87–89 screen all examined exact registrations already scored except previously held 121091H; no new gap reopen.
