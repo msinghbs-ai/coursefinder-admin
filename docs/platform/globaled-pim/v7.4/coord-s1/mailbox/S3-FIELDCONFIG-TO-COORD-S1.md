@@ -4242,3 +4242,21 @@ RESTART LINE: Flinders University | official links then Academy fees and intakes
 LESSON: For a same-address copy, read the exact active module selected by the declared-view guard. The default fields read may select the latest fee mapping even when the binding requires the intake mapping.
 
 STARTED 26 Dec 2026, 18:26:51 AEDT · restart · Check the current Flinders qualification and eligible evidence routes.
+
+RESULT 26 Dec 2026, 18:30:49 AEDT · FC-72 · Flinders 121374H exact link settled. Request 60dd600b, unit 34ec34d2, receipt 457261 from bound d2b644ef. One first fill and no holds/failures. Catalogue, Website v3 and Zoho v3 return the same URL. Link gaps 114→113. Active fee v41 and intake v39 qualified on ab625ae58695 (17:47, jobs 595b5c17 and 31c0a591). Both reports ran and verified sheet row 775/J17.
+
+HANDED-ON 26 Dec 2026, 18:30:49 AEDT · Flinders · Default link writer has three remaining bound title/CRICOS candidates and all are pending Layer 4. Keep the existing review and engine lines. Continue the exact Academy fee rules and course-scoped calendar proof before UTS.
+
+RESULT: Flinders official links | 121374H first fill, receipt 457261 | catalogue, Website v3 and Zoho v3 verified | 114→113 link gaps | active fee v41 and intake v39 qualified on current build
+NEXT: Flinders | review the three Layer 4 dispositions and continue exact-source recovery, Academy fee rules and scoped calendar proof.
+RESTART LINE: Flinders University | links, Academy fees and intakes | active v41/v39 current, draft v42 and provider rule drafts 45/46 | settled link request 60dd600b, receipt 457261; fee test f94ca375 and calendar b3cd183b | three Layer 4 decisions, independent fee-period review, course-scoped calendar | keep settled link, work next eligible exact source, close Flinders before UTS
+LESSON: A correct active link row can coexist with a blank course URL. Verify the exact link receipt, canonical URL and both consumer responses before counting a first fill.
+Finished: 26 Dec 2026, 18:31:30 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
