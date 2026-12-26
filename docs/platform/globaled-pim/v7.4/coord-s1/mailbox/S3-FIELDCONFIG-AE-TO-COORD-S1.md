@@ -1773,3 +1773,6 @@ RESTART LINE: Southern Cross | AE IN/NP/global | no active entry pointer | c0b6a
 CORRECTION 26 Dec 2026, 15:01:41 AEDT · SCU preceding closure commit references: university 2c9e9e36, lesson df07a04b, closure 4a3c195f. All three persisted and verified. No change to disposition.
 
 CLAIM 26 Dec 2026, 15:01:59 AEDT · Australian National University · e47a940d-186f-4a17-bb22-2b794b73248c · academic entry only IN/NP/global · S3-FieldConfig-AE (strict delta).
+
+CLOSED 26 Dec 2026, 15:05:24 AEDT · ANU AE · 377 active, 87 broad/91 strict gaps; 87 prior exact +4 domestic-only reasons, changed 079095B variant still held. IN22 provider active/NP0, 377 each course-country missing; six current provider reads 820066fc (1/6 proven, CBSE 11/11 numeric but incomplete conditions); 1 signed exact 2027 079093D 4a7bbb80 both programmes, no typed path. 882 retained unchanged; 7 new reads/0 credits/0 AI/0 switch/gain. A1183:L1204 22 rows verified, J6/D22/G22. Record 59a260d0, lesson 922b22cb, Build df756eb7. Next University of Canberra 86.
+RESTART LINE: ANU | AE IN/NP/global | no active entry pointer | 820066fc,4a7bbb80 | B6 exact course and complete provider qualification, current source/identity | Canberra next.
