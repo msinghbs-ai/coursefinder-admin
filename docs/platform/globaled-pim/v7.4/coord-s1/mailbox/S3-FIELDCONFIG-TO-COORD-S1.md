@@ -4711,3 +4711,5 @@ STARTED 27 Dec 2026, 08:48:46 AEDT · restart · Flinders: verify fee request se
 - **027824D, 054304D and 090620D:** recorded `not_on_this_page` against the specific course pages and central international application page, with no fixed date. Signed `66646a7a`, `286b7ac6`, `1e49a4e3`. Catalogue and both consumer deadline fields blank. Both mandatory reports ran and coverage remains 477 active with 100 link, 175 fee, 298 dated-intake and 476 deadline gaps. Register rows 811–814 and J17 verified, one credit and both windows closed. No new admission.
 
 RESTART LINE: Flinders University | intakes, fees and course-level deadlines | v46 intake live, v41 fee active, v43 draft | v46 independent job 74da72c7, deadline 66646a7a/1e49a4e3 and central 286b7ac6, fee 459936 | S1-UniAdmit exact 080522M write and consumers, 2dbae7c8 report lag, v43 qualification and deadline companion gates | verify 080522M and fee status without replay, then work the next exact deadline group.
+
+STARTED 27 Dec 2026, 09:23:46 AEDT · restart · Recheck Flinders receipts and progress the next cleared course field.
