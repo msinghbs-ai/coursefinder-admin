@@ -4302,3 +4302,5 @@ HAND-OVER 26 Dec 2026, 19:52:00 AEDT · COORD-S1 / Layer 1 lifecycle reconciliat
 
 RESTART LINE: Flinders University | links, Academy fees and intakes | fee v41/intake v39 current, draft v42 and rules 45/46 | 119703C link receipt 457360, source jobs 0a209dae/78492d4e, fields 826a412e | Layer 1 reviews, existing Layer 4 holds, independent fee-period review and scoped calendar | retain settled CLAWHA link, continue exact 2027 evidence for remaining gaps, finish Flinders before UTS
 LESSON: Use the programme code in the current fee list to find the exact Handbook edition, then check the rendered offer and the successor’s signed CRICOS. The fee-list row alone does not establish new intake.
+
+STARTED 26 Dec 2026, 20:29:28 AEDT · restart · Verify Flinders link and Academy dispositions, then work the next eligible case.
