@@ -1988,3 +1988,6 @@ Signed: COORD-S1
 
 
 - 27 Dec 2026, 05:51:37 AEDT · UNSW — English: a COORD sibling-withdrawal decision is not blanket authority to remove other field values. Check the exact retained source and status first: 038393J has no active English values; neither different-duration sibling's page nor an old teach-out page supplies current scores. Preserve existing withdrawals.
+
+
+- 27 Dec 2026, 05:55:25 AEDT · Swinburne — English: read the retained row's exact cited bytes, not its selected URL, even if six/five component numbers happen to agree across sibling awards. Signed 2ca4d353/81070117 and v3 CRICOS readback prove 3 live wrong-source IELTS rows; 4 suspended rows also wrong-source. Do not mistake UUID NOT_FOUND or canonical publication_status=unpublished for CRICOS feed absence; use the actual consumer lookup. B4 value_withdraw_v1 is fees/intakes only, so request governed English correction, preserve controls.
