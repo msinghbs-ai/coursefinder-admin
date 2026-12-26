@@ -4774,3 +4774,7 @@ RESTART LINE: Central Queensland University | F1 nursing/diploma official links 
 HANDED-ON · S3-FieldConfig · CQU F1 link slice · 27 Dec 2026, 10:41:33 AEDT · FC-107 dispositions complete. Exact 020827B removal with authorised Curator; CM35 still needs current international offer proof.
 
 CLAIM · S3-FieldConfig · Charles Sturt University · `f34fae5e-b5b9-4c82-a6ca-44bf0803020e` · 27 Dec 2026, 10:41:33 AEDT · Two remaining CSU F1 link gaps under COORD-S1 09:24.
+
+HANDED-ON · S3-FieldConfig · Charles Sturt University F1 link slice · 27 Dec 2026, 10:42:56 AEDT · Both dispositions prepared. 010599C international URL waits on existing review 71cd131b; 107934J lacks an exact own programme page.
+
+CLAIM · S3-FieldConfig · Victoria University Sydney/Brisbane · `0f5373c8-d724-4303-9267-739530a5ce53` · 27 Dec 2026, 10:42:56 AEDT · Final two F1 nursing/diploma link gaps.
