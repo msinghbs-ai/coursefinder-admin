@@ -4713,3 +4713,12 @@ STARTED 27 Dec 2026, 08:48:46 AEDT · restart · Flinders: verify fee request se
 RESTART LINE: Flinders University | intakes, fees and course-level deadlines | v46 intake live, v41 fee active, v43 draft | v46 independent job 74da72c7, deadline 66646a7a/1e49a4e3 and central 286b7ac6, fee 459936 | S1-UniAdmit exact 080522M write and consumers, 2dbae7c8 report lag, v43 qualification and deadline companion gates | verify 080522M and fee status without replay, then work the next exact deadline group.
 
 STARTED 27 Dec 2026, 09:23:46 AEDT · restart · Recheck Flinders receipts and progress the next cleared course field.
+
+## FC-103 · 27 Dec 2026, 09:29:46 AEDT · Flinders fee settlement and seven deadline dispositions
+
+- 0100912 fee request `2dbae7c8` settled at 09:25:00 AEDT with 1 replacement (receipt 459936), 0 first fills, 0 failures. Both feeds confirmed annual 2027 A$47,600. One selected course and 363 fee reads; release 279 §2 remains open.
+- 080522M v46 exact intake request `0f7daafe` started (run `9fcc3669`), with no 2027 canonical date or consumer publication confirmed at the checkpoint. S1-UniAdmit owns it. No duplicate submission.
+- Six Flinders course FAQs refer to SATAC, with no applicable fixed 2027 date on the course or central Flinders pages. 106256F remains held for identity; shared page mentions its code in scholarship instructions only for that registration. All 13 exact catalogue intake deadlines and feed copies are blank. [Evidence and dates checked](../../universities/0a42da16-flinders.md).
+- Both reports ran. 33 AU53 reader exceptions. Flinders 477 active, 100 link, 175 fee, 298 dated intake and 476 deadline gaps. Register rows 815–822 and J17 verified. Zero new credit or admission.
+
+RESTART LINE: Flinders University | dated intakes, annual fees and deadlines | active intake v46, active fee v41, fee draft v43 | intake qualification 74da72c7 and exact request 0f7daafe; fee receipt 459936/request 2dbae7c8 settled; seven signed deadline cases in FC-103 | S1-UniAdmit exact intake receipt and both feeds, independent v43 qualification, 106256F Layer 4 identity and exact SATAC source | verify 080522M without replay, then continue cleared Flinders fee and deadline keys
