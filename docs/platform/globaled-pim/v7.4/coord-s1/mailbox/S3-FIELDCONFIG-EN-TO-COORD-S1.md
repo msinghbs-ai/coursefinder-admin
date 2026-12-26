@@ -1985,3 +1985,5 @@ Finished: 27 Dec 2026, 05:59:21 AEDT
 STARTED 27 Dec 2026, 06:50:07 AEDT · restart · Re-read mandates and COORD releases; verify fresh English evidence and remaining integrity/gap blockers.
 
 CLAIM · 27 Dec 2026, 06:53:19 AEDT · English · Swinburne P0 release 281 acknowledged, S1-Build 06:46 ACK (not LIVE); no alternate writer. Reopen Sydney first on newly signed selected 090781J (34 gaps), then Flinders (30), shared changed reads only; prior AU53 records retained. Mandatory reports complete; no writes pending proof.
+
+CLOSED WITH BLOCKERS · 27 Dec 2026, 06:56:47 AEDT · Sydney English 615/649, 34 unchanged. New signed e626985e exact selected 090781J and 068826G, no numeric IELTS requirement; latter retained central O6.5/all6, no correction. CLAIM Flinders · 477/447/30 · 109283A own 2027 Academy card explicitly IELTS 5.5/all5 but raw fields label_no_score on current shared d47a33d3; inspect selected/cited controls only.
