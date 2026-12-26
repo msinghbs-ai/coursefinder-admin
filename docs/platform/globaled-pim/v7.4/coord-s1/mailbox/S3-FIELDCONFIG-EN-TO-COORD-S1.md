@@ -1746,3 +1746,5 @@ CLOSED 26 Dec 2026, 18:57:23 AEDT · Southern Cross University · English · sha
 CLAIM 26 Dec 2026, 18:57:47 AEDT · Adelaide University · English only · 24 gaps; current shared bound candidates show six potential same-overall band completions; inspect exact signed source and selected view, no admission.
 
 CLOSED 26 Dec 2026, 18:58:31 AEDT · Adelaide University · English current-build shared e23830ef seven same-byte confirmations, six prior band-only + one unchanged control, 24 reasons unchanged. No new first-fill or activation; F17/H5 verified, 70 neighbours preserved.
+
+CLAIM 26 Dec 2026, 18:58:41 AEDT · La Trobe University · English · current shared sweep 3 potential retained overall differences and 48 same-overall missing-component leads; exact scope and prior record check only, 15 first-fill gaps.
