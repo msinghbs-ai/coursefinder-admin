@@ -1756,3 +1756,6 @@ Finished: 26 Dec 2026, 14:11:38 AEDT
 STARTED 26 Dec 2026, 14:49:40 AEDT · restart · academic entry only, read current mandates, live reader and coverage, reconcile exact country/global gaps from durable restart line and prove eligible readers.
 
 CLAIM 26 Dec 2026, 14:50:36 AEDT · Victoria University (bac82321-ded7-4e10-a71d-b18f3ae4d1c7) · academic entry India/Nepal/global · S3-FieldConfig-AE (strict delta; COORD 14:30).
+
+CLOSED 26 Dec 2026, 14:55:51 AEDT · Victoria University Melbourne 00124K · AE only · 210 active, 101 broad/149 strict gaps; 210 IN and NP course-specific each, 8/6 active provider-level rows retained; new exact linked source 2ce116db signed 215643b6, 8 IN/9 NP/5 Global indicative level rows; 3 Nepal missing, five Global typed omissions remain B6; 78/78 stored current read acabbb6f + 1 fresh source, 7 reused; 54 own-code leads, 39 unproved bindings, 56 mismatches; 6 child credits (plan -6, window aggregate 0), 0 AI, 190 rows unchanged; no switch or admission. Sheet A522:L674 153 rows exact and wrapped, main J6/index D14/G14 verified. Record a744dc3b, lesson 4e232aef, existing B6 fixture Build 76629ac5. Next Torrens.
+RESTART LINE: Victoria University Melbourne | AE IN/NP/global | v37 draft held | acabbb6f, 215643b6 | B6 exact course proof, identity | Torrens next (96 broad gaps).
