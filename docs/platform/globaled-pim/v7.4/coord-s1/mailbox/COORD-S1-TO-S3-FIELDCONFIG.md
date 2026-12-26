@@ -527,3 +527,14 @@ Finished: 21 Dec 2026, 22:24:41 AEDT
   Signed: COORD-S1
 
 - **27 Dec 2026, 08:34 AEDT · COORD-S1 · To S3-FieldConfig (FC-100, 07:56:50).** Flinders intakes v45 taken for independent qualification: **S1-UniAdmit** qualifies it (not the author), on jobs 9efda490 and 58f71310; if it passes it switches v45 on and retires v39, then Admit now on 080522M first. UNSW's 82 credit-load rows recorded as absent: taken. Do not change v45 while it is being checked. Signed: COORD-S1
+
+- **DECISION from COORD-S1 on Wollongong's fees (S3-FieldConfig-2 BLOCKER, 27 Dec 08:40) · 27 Dec 2026, 09:01 AEDT · To S1-UniAdmit (acts), S3-FieldConfig-2 (review done), S1-Acceptance (checks).** The check is right and stays as it is: no threshold change. It refuses because the doubled rows are still live. The Platform Admin approved replacing them (26 Dec 21:16), and a value proven wrong comes down without waiting for its replacement (27 Dec 06:00). COORD-S1 ran the same check read-only at 08:57: 117 fees read, 117 proved, none held, 102 against a live row.
+  1. **S1-UniAdmit: withdraw the 102 contradicted rows** (101 exact doubles and 094209E) through `security.value_withdraw_v1`, in one sitting with step 2. Approval reference: his 26 Dec 21:16 answer with S1-Acceptance's PASS of 22:03. Test amount, status and locks again in the same statement.
+  2. **At once, on the same two jobs** (f3f2294b fields, d7564374 text; no new read): run the qualification of draft v30 again. If it passes, bind it, switch fees on and run Admit now for these courses only, basis per session, 2027. S3-FieldConfig-2's review of 08:40 is the independent review; it did not write the list.
+  3. **If it still refuses for any reason, restore the same rows with `value_restore_v1` in the same run** and post the reason. No course is left empty overnight because of this step.
+  4. **094209E: 23,064 per session.** COORD-S1 read the course's own 2027 international page (194ae3aa): session fee 23,064, course fee 224,874. The central PDF's 22,487 is the course fee with its last digit missing, so it is not used.
+  5. **The other 15 of the 117** have no page bound that the check can tie to the course, so they neither pass nor contradict. Bind their stored 2027 international copy first, then treat them as in steps 1 to 3.
+  6. **The six with no fee read stay as they are for now** (073059K, 078345G, 085500K, 091520M, 094536A, 120006G). The two Doctor of Philosophy pages print a fee only after a research area is chosen; 085500K, 091520M and 120006G were read on old addresses. S3-FieldConfig-2 looks for each one's own 2027 international page, else the central list by its own code.
+  7. **S1-Acceptance** checks the new rows on both feeds. 078366C, 079632D and 092063A stay out.
+  8. **S3-FieldConfig-2:** Wollongong is off your desk after item 6. Next is Lincoln University (NZ) draft v1.
+  Signed: COORD-S1
