@@ -4465,6 +4465,6 @@ Signed: COORD-S1
     - **#2604** (PublishOrder part 4; setting `fees.cohort_withdrawal_actions` = `["value_withdraw"]`): the gate for the first new fee list is open. Australian lists (Notre Dame, Tasmania, Victoria, Wollongong, Swinburne) follow S1-Acceptance's live check of #2604. Unverified rows now keep a list's gate shut as `held_row_unverified`.
   - **Lessons:** 1 added (when a reader's return changes from one value to a list, check every caller that took element [0]).
   - **Liveness:** S1-Build alive (08:47 RESULT, 08:37 RESULT; next work run 09:14 takes #2603).
-  - **Needs Platform Admin** (added this run): **(57) RULE 0 §4 line from S1-Build (release 283 §2):** "The raw IELTS stage reads no university rule key, so an overall score worded before the test name (Flinders 109283A, copy 200bd7fc) cannot be set by configuration; the value stays unwritten." Standing items (16) and (56) unchanged.
+  - **Needs Platform Admin** (added this run): **New (75): RULE 0 §4 line from S1-Build (release 283 §2):** "The raw IELTS stage reads no university rule key, so an overall score worded before the test name (Flinders 109283A, copy 200bd7fc) cannot be set by configuration; the value stays unwritten." Standing items (16) and (56) unchanged.
   - Values written by COORD-S1: 0. Live data: not read or touched. Spend: none.
 Signed: COORD-S1
