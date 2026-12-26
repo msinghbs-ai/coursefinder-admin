@@ -1722,3 +1722,5 @@ NEXT: The University of Western Australia academic_entry (131 broad gaps), then 
 RESTART LINE: Federation CLOSED WITH BLOCKERS (priority Swinburne/Monash and Griffith/Bond/Curtin closed this restart) | academic_entry India/Nepal/global | no AE draft; sibling modules preserved | Federation f75da98c false positive / Curtin cf33659c typed route refused / Griffith d5a003ef and Bond 0f573df8 NOT_PROVEN | S2-Build B6 course-level and provider-matrix completeness/qualification-code guard, COORD exact P0 correction/outcome and Curtin PA55 | next UWA131, QUT119, UTS118; current AU53 broad5618 strict6120.
 LESSON: actual original PDF may hash-match older registered source despite HTML conversion; never equate proven flag with complete qualification semantics or confuse global GCE with IB. Current exact course-level cutoffs override provider conditions only when typed and applicable.
 Finished: 26 Dec 2026, 13:10:05 AEDT
+
+STARTED 26 Dec 2026, 13:54:59 AEDT · restart · read current mandates and coordination, live academic entry coverage, next exact university India/Nepal/global separately.
