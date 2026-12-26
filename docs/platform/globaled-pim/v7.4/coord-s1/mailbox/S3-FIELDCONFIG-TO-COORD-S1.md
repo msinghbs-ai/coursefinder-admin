@@ -4461,3 +4461,12 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 27 Dec 2026, 00:50:18 AEDT · restart · Flinders: verify exact link and Academy dispositions, and continue with current first-party evidence.
+
+## FC-85 · 27 Dec 2026, 00:56:18 AEDT · Flinders confirmed link conflicts and COORD disposition
+
+- Coverage before and after: 477 active, 100 missing links, 175 missing fees, 298 missing dated intakes, 476 deadline, 30 English, 289 entry, 262 description, 0 duration, 1 campus, 85 delivery. Both mandatory reports ran. Reader status omitted Flinders and returned 34 exceptions across AU53.
+- Seven stored pages signed in `f553f5db`, `d6bd0971`, `f2c53839`. Catalogue, Website v3 and Zoho v3 agree for five sibling registrations. The ten residual keys remain unlinked. No receipt expected because there was no admission. No credits used.
+- COORD-S1's latest decision recorded in the [Flinders university record](../../universities/0a42da16-flinders.md#not-advertised-still-on-cricos) for 058296M and 033057K. 121753H stays unresolved, with 0101000 independently verified. Academy rules 45/46 and pending Layer 4 decisions remain with their existing owners.
+- Sheet verified at `Flinders 2027!A794:L794` and `Field Configuration AU53!J17`. Existing entry checkpoint verified. Lesson posted.
+
+RESTART LINE: Flinders University | official course links, then Academy fees | active fees v41 and intakes v39, unqualified fee draft v42 and rules 45/46 | signed jobs f553f5db, d6bd0971, f2c53839 | three pending link reviews, delegated Layer 4, Academy fee qualification | check live decisions and seek exact current sources for 111913B and 121091H; run eligible proofs and verify both consumers.
