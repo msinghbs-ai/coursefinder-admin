@@ -360,3 +360,14 @@ Next: La Trobe, board row 19 (next AE open; verify latest board and inbox before
 - other/multiple printed codes: 6 strict (6 broad) — 091524G, 099678B, 117695C, 117696B, 117697A, 117699K.
 
 Broad-only three retain legacy rows. India and Nepal named-country missing across active 249 course IDs, separate provider matrix findings above (no automatic assignment to all 249). Global exact prerequisites first. All counts reflect active registrations and current proof, no new source absence decision. Sheet Wollongong entry 2027 A1389:L1593 205/205 rows exact, 2460/2460 WRAP/TOP; AU53 D51/G51 exact, prior entry and neighbouring index cells unchanged; native visual render not checked. One zero-credit stored read, no capture, AI, live row/activation, admission/withdrawal or consumer receipt. Closed with blockers, not technical delivery complete.
+
+## EN shared-read delta · 26 Dec 2026, 13:55:19 AEDT
+
+26 Dec 2026, 13:55:19 AEDT · EN shared delta 248/249, 1 held. 095777J own current bound a3872bbf signed fields_v1 f8efaf12 c769bd8e2940, exact CRICOS international=true, IELTS null no_ielts_label (same prior 1d092181). Policy f74b1e18 case-by-case prior English study: never automatic exemption or generic undergraduate floor. Honours BPPE 75% and distinctions academic only. No new qualifying numeric typed result or retained comparison lead. COORD Layer4/B6 scoped outcome/exact changed source, no negative settlement. Release240/232 B6/Gate C hold, no activation or canonical write; zero gain/credits/reads.
+
+Current exact gaps (old evidence/reasons retained above):
+- 095777J · 27064417-f78e-4474-b35b-8a35f26d4f0b · bound · a3872bbf-4b95-4135-9687-995bdcfb5bd4 · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+
+Retained current-bound incomplete/score/component comparison leads (not automatic corrections): 0 tuples. 
+
+248/249 unchanged; no receipt/consumer delta. Retry on actual changed dependency, COORD independent qualification and exact source identity, never rerun unchanged.
