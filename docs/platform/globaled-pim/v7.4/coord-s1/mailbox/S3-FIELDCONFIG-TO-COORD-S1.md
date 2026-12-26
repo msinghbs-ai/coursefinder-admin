@@ -4722,3 +4722,5 @@ STARTED 27 Dec 2026, 09:23:46 AEDT · restart · Recheck Flinders receipts and p
 - Both reports ran. 33 AU53 reader exceptions. Flinders 477 active, 100 link, 175 fee, 298 dated intake and 476 deadline gaps. Register rows 815–822 and J17 verified. Zero new credit or admission.
 
 RESTART LINE: Flinders University | dated intakes, annual fees and deadlines | active intake v46, active fee v41, fee draft v43 | intake qualification 74da72c7 and exact request 0f7daafe; fee receipt 459936/request 2dbae7c8 settled; seven signed deadline cases in FC-103 | S1-UniAdmit exact intake receipt and both feeds, independent v43 qualification, 106256F Layer 4 identity and exact SATAC source | verify 080522M without replay, then continue cleared Flinders fee and deadline keys
+
+STARTED 27 Dec 2026, 09:49:08 AEDT · restart · Flinders: verify the exact 080522M result and progress source-backed fee and deadline groups.
