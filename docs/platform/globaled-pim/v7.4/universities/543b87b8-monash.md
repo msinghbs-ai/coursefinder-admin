@@ -719,6 +719,40 @@ Course-link register notes verified on Monash 2027 rows 979, 1095, 1118, 1188, 1
 
 Two stored reader pages, one in the final job, no new captured copies, eight paid Firecrawl fallback credits, zero AI and no §4b receipts. Golden checks 4 held / 1 clear before and after. Monash stays open. Next, work advertised live course URLs with exact registrations, and revisit the archived-edition addresses only when a current course listing is evidenced. Western Sydney stays with COORD-S1 under FC-40.
 
+### 27 Dec 2026, 01:48 AEDT · S3-FIELDCONFIG-2 · Research start evidence and correction of four month rows
+
+**Twelve course pages.** All twelve already had a 2027 international fee and lacked a dated 2027 start. Current-build fields job `75ca9162-264a-4d7b-aa02-c64667dd89ef` and full-text job `e19f90a4-d531-4106-a0d5-63c243d726fd` read their selected copies on `ab625ae58695`. Exact CRICOS, international view, stored SHA and current binding matched each time. Fields returned `no_match` and zero intake rows. Governed D74 proof returned no candidate. Nine exact pages label the start as throughout the year: 003925G, 0100729, 037832K, 039994J, 041044D, 041047A, 041059G, 049254G, 079177M. Three instead say they accept applications at any time: 078750F, 087676C, 096918D. Their recorded absence rows still carry the earlier evidence or identity reasons. The register records today's proof while those catalogue outcomes remain open.
+
+| CRICOS | Selected evidence | Course page wording |
+|---|---|---|
+| 003925G | `d1e00b0f-af33-4911-bc74-af258cfce7af` | Start date Throughout the year |
+| 0100729 | `e4bc7f50-3bd9-4bb6-9d5b-1036755ddd40` | Start date Throughout the year |
+| 037832K | `3c97dc32-25ef-4329-9648-d931e8a80fc4` | Start date Throughout the year |
+| 039994J | `f2e82e98-1a4c-41aa-9bee-84778c78c031` | Start date Throughout the year |
+| 041044D | `290c362c-892f-457a-b119-db7782de8191` | Start date Throughout the year |
+| 041047A | `44a3d472-a879-49e0-91ce-621c3858a177` | Start date Throughout the year |
+| 041059G | `520f055f-521c-4434-8cb7-89b99eb09246` | Start date Throughout the year |
+| 049254G | `2159c7f6-a433-46f1-bb58-f8d79b9f67a2` | Start date Throughout the year |
+| 078750F | `8bd2e44d-0e87-4893-85ef-77a4798dbb68` | Start date Applications for this course can be accepted at anytime. |
+| 079177M | `f6aacddb-2eb6-404e-8837-53afab028bfc` | Start date Throughout the year |
+| 087676C | `9371992a-91ca-4a76-a88c-7cbe37536b9a` | Start date Applications for this course can be accepted at anytime. |
+| 096918D | `8170bdec-2d10-4540-8f2f-1b40067bedb1` | Start date Applications for this course can be accepted at anytime. |
+
+The Monash central [graduate research commencement guide](https://www.monash.edu/graduate-research/study/accept/commencement-date) was confirmed live before capture and no recent copy was stored. Governed crawl `68f5b996-852b-4b3c-be2e-18f782920a6b` and closed request `2ea29002-41bb-4182-8c01-3d50334be47d` produced evidence `ce1e0a1b-226d-4fa7-a073-d81aaac35f15`, SHA256 `34355ddb0924fcc8f9e9903d11353243b428e5e747bc373c09b4fed93bc15f19`, signed in `4e55d586-01e2-416d-ae01-0410a4123f21`. The table gives faculty preferences. Monash says the approved date is specified in the offer of admission. No general semester date or faculty window endpoint was used as a fixed course date.
+
+**Four wrong-source rows.** The legacy months for 0100729 and 089230F all cited the identical October B7001 artifact `b5297938-0c88-42f3-8b5e-d40feb19d105`, SHA256 `9154357f6902bf2686c338ceda75f760f0a68cf4e25d01ca530d21bb5efbaf93`. Current signed read `f757df8e-138b-4007-9f96-b4598456d93c` proves only CRICOS **110786A** on the exact cited copy and prints February and July in its start-date section. Live catalogue rows confirmed distinct active registrations, undated and unyearbound legacy values, and no intake or course-wide manual lock or pending review for either corrected course. The selected 0100729 source says throughout the year. The title-only Law link selected for 089230F, copy `07abe007-cc1e-4505-b2ba-166c7444da88`, has no course CRICOS or dated intake on signed jobs `da4c4b39-c3b4-45c9-bde4-6a12ea69b637` and `52bf40bf-f1ea-4466-b08a-c39f718a4647`. The [earlier handbook registration](https://www3.monash.edu/pubs/2017handbooks/courses/4071.html) associates 089230F with Arts 4071, so current official-link applicability remains open.
+
+| Corrected registration | Old active label | Withdrawn row | Native reversible receipt |
+|---|---|---|---|
+| 0100729 | February | `3db527ca-8be8-40ec-b774-cb52ad2ebae7` | 457999 |
+| 0100729 | July | `728b9785-c026-4c8c-9389-370068c30552` | 458000 |
+| 089230F | February | `2df90b31-0cc1-43bb-a6a7-14e2e96df398` | 458003 |
+| 089230F | July | `994294c5-71fb-458a-8ca1-35466875c299` | 458004 |
+
+`security.value_withdraw_v1` fenced each two-row correction and retained the old values in its receipts. Scoped publication acknowledged revisions 1798296256541 and 1798296368003. Website v3 and Zoho v3 both returned empty intake lists for both courses on final readback. None of the active Monash intake rows still cite the wrong B7001 artifact. §4b returned zero D74 batch receipts and the four native withdrawal receipts passed readback. Course-link register notes and the AU53 checkpoint were verified with cell values and formatting preserved. No new fixed date or settled absence was written.
+
+Twenty-eight reader pages, one in the final reader job. One new stored central capture and one Firecrawl credit; plan 41,062 → 41,061, window closed, zero AI. Golden 4 held / 1 clear before and after. Two courses corrected, four wrong month labels removed, zero first fills. Monash stays open for course-scoped fixed starts and the exact current 089230F link. Western Sydney remains with COORD-S1 under FC-40.
+
 ### Academic entry — 110790E progression misclassified
 P0 26 Dec 2026, 23:00:44 AEDT · Monash 110790E A7002 · exact one active course AER row 30636a1e-6451-488e-83c5-27c54e1ff9cc, course 7de68fc0-0f0c-44d5-be68-b8c4f3ff9612, kind minimum_grade audience all, old selected a71384e0-0ca1-4a15-8fe9-24354f980d9b. Its own quote is a 70% in-program coursework-to-research progression condition, not admission. Same text reproduced literally on exact 2027 A7002 alternative nonselected copy 1f854035-e252-4dc3-a043-de543a6a9dad SHA 09c99a3d2ddb2881b4a17e96d4bd062e8ddaa976c5d6d811b2ed361328029b50 signed f63da03f-4656-4d89-b289-31522a99314b build ab625ae58695; fields b4e036a8 singleton 110790E but intl=false. No country threshold or direct entry criterion. Retained row is sole active AE, so the broad/strict counts overstate valid admission coverage by at least this one course. Request COORD-S1 scope-specific governed containment/PA decision for this exact course-entry row; value_withdraw_v1 accepts only fees/intakes, new entry_matrix_row_withdraw_v1 is provider matrix only and release262 holds further use. No approval to mutate; no use of generic matrix or direct SQL. Preserve actual progression condition as diagnostic, not direct entry.
 26 Dec 2026, 23:01:03 AEDT · AE Monash 110790E P0: sole retained active all-audience minimum_grade row 30636a1e is in-program coursework→research progression, NOT admission. Exact 2027 signed A7002 alternative source 1f854035 / f63da03f / SHA 09c99a3d2ddb2881b4a17e96d4bd062e8ddaa976c5d6d811b2ed361328029b50 repeats the same 70% rule; fields b4e036a8 singleton exact but intl=false, unselected. IN/NP no named threshold; global no direct admission number. Existing 2026 selected a71384e0, no bind or value overwrite. COORD-S1 asked for exact row containment/PA; no live course-entry withdrawal route. 530 active, 192 broad/234 strict raw gaps; one additional suspect covered course, no canonical change. Lesson: classify progression distinctly even if literal quote and CRICOS match.
