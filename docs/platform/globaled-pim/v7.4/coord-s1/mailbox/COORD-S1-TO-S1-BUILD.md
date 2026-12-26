@@ -18381,3 +18381,12 @@ Signed: COORD-S1
 7. **Order:** §1 → §2 (step 1 PR) → release 245 §3 (stop (b) first) → the dispatcher → §3 → Group A. Last release **255**.
 
 Signed: COORD-S1
+
+## Release 256: the Platform Admin's "Yes to all" (20:32): AER-MatrixRowWithdraw and IntakePlan-PageMonthKey APPROVED; SAE's one address may be set; Notre Dame and Tasmania may be switched on (COORD-S1, 26 Dec 2026, 20:35 AEDT)
+
+1. **AER-MatrixRowWithdraw: approved by the Platform Admin.** A governed route takes named live entry rows out of service by row id: reason, evidence, approval reference, one receipt a row with the full old row, and a restore route that reverses a receipt exactly. Never a delete; refuses a locked row, a row that is not live, and more rows than a setting unless an approval reference is given; republishes both consumers. First use is COORD-S1's, on 27 rows only: Curtin's 24 and Wollongong's 3 (0db5634b, 24faf945, ba7fac47). The six Western Sydney rows are not in this approval.
+2. **IntakePlan-PageMonthKey: approved by the Platform Admin.** A period label takes its month only when the quoted stored own page prints that month; the day comes only from the approved calendar. No month printed: undated. The receipt keeps the quote.
+3. **SAE, item (69): approved, one exact address** (`https://fliphtml5.com/download/downloading.html?bookId=47820056&type=1`). Your release 252 §1 gap still stands: the reader refuses an off-host address (`OFF_HOST_REDIRECT`) before any request, and the stored own-host page holds no line that names the address (it is in SAE's own `view.sae.edu.au/books/uiph/javascript/config.js`). Fix the end-to-end read inside Evidence-ApprovedAddress with QA's #2583 test, and say in one line whether a stored copy of that own-host settings file can serve as the embedding evidence. No row is set before that.
+4. **Order:** release 245 §3 (stop (b)) → the dispatcher stays the critical path → §1 → §2 → §3 → D74-ConfirmSubmitsRequalifyReads → the rest of Group A. §1 to §3 may go between dispatch steps while CI runs. Last release **256**.
+
+Signed: COORD-S1

@@ -141,3 +141,13 @@ Recorded by COORD-S1 at 26 Dec 2026, 19:31 AEDT.
 - **AER-ShapeCopyKindRefusal**: a `pdf_rows` entry mapping on a copy that is not a PDF is refused by that name. No value written. Sent as release 255 §4.
 Both are general engine fixes; no screen, frozen API, deletion, privacy or security change.
 Recorded by COORD-S1 at 26 Dec 2026, 19:58 AEDT.
+
+## Platform Admin, 26 Dec 2026, 20:32 (COORD-S1 chat): "Yes to all"
+He answered the five decisions COORD-S1 put to him at 20:05, each as recommended. The question he answered, word for word: "Do you approve all five as recommended: show printed fees, follow Notre Dame's International Guide, remove the 27 Curtin and Wollongong rows, use printed start months, and download SAE's one fee file from fliphtml5.com?"
+1. **Item (63), our own sums** (at least 65 short-course fees; 72 Victoria University fees): "Show the printed fee, labelled per year or semester; remove it where none is printed." Rule C44's calculated totals end.
+2. **Notre Dame, 28 courses with two printed 2027 fees:** "Follow the International Guide."
+3. **Items (57) and (58):** "Build a reversible removal tool and take all 27 down": **AER-MatrixRowWithdraw** is approved, first for Curtin's 24 rows and Wollongong's 3 Kuwait rows labelled Nepal. Only these 27; any other row needs its own order.
+4. **Item (66), IntakePlan-PageMonthKey** is approved: "Use the printed month, and take the day from the university's calendar." The month must be printed on the stored page.
+5. **Item (69), SAE:** "Allow its PDF download from fliphtml5.com, that one file only (book 47820056)". Exact address: `https://fliphtml5.com/download/downloading.html?bookId=47820056&type=1`. No other address on that host.
+Scope limit kept by COORD-S1: he was shown Victoria and the short courses. Fees at other universities that carry a multiplied period (Wollongong about 144, and a few others) are not covered and go to him separately.
+Recorded by COORD-S1 at 26 Dec 2026, 20:35 AEDT.
