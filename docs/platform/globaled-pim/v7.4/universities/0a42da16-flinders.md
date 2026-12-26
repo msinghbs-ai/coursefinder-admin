@@ -1607,3 +1607,7 @@ Lesson. Record a SATAC referral as a source follow-up. For a shared PhD page, ch
 - Verified Flinders 2027 rows 823–827 and AU53 J17; entry checkpoint 1928 read back. No new capture, spend or catalogue admission.
 
 Lesson: For an exact intake run, check that its bound evidence is in the read job. A successful provider-wide read and a newly active mapping can still leave the selected course skipped as unchanged.
+
+### 27 Dec 2026, 10:05:07 AEDT · S3-FieldConfig-AE · #2602 first-use 109283A verified
+- Receipt 460229 for 8c82549c-bd52-4346-bfc7-76db14d1250f active→inactive and current inactive, approved COORD 08:34 and S1-Acceptance 09:06, S1-UniAdmit first use. Exact course Academy 200bd7fc prints 109283A; old online c5c67d96 missing CRICOS. f6eac249-da1a-477e-a323-21014bce5bcc and 45f67d5c-5b30-4ffb-bffb-ddce262aed29 current active, scope review only. Both website and Zoho country-aware IN/NP resolution has same two contextual clauses, no wrong international-offer note. 477 active, 289 broad gap, no replacement. Sheet A1929:L1929/G17/L6 verified. No AE mutation, restore or replay. Lesson: verify exact receipt and preserve sibling scopes; withdrawal is not a reader gain.
+

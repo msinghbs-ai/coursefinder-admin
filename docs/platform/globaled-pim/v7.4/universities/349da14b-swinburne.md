@@ -483,3 +483,6 @@ BLOCKER · English · R281 list accepted, #2602 governed route not deployed or f
 - All 7 approved target rows still active (3 active courses and 4 suspended), all 7 own-code controls active; 085632J/088407E/111771M both feeds O6.5/all6. Seven controls both feeds O6/6.5/all6 unchanged. 392/396 raw, ≤389 valid; no change of keys or score. No new EN jobs or captures, no receipt/gain. Native sheet L12/H9 readback PASS; 13 neighbor cells/metadata unchanged if PASS, visual not rendered.
 Lesson: 27 Dec 2026, 08:55:33 AEDT · Swinburne English · #2602 LIVE and govern.value_row_withdraw_on=1 are deployment proof, not first-use authorisation: verify S1-Acceptance live review and COORD's assigned first-use receipts; do not mistake the open switch for permission.
 
+### 27 Dec 2026, 10:05:07 AEDT · S3-FieldConfig-AE · release286 §4 first-use receipts
+- 28/28 exact manifest IDs match live receipts 460236–460263 with before active / after inactive / current inactive on 085632J,088407E,092167D,092168C,092508K,092704F,111771M. All seven correct-registration controls count 31 active (095881J 4,107339F 9,107340B 6,107341A 4,107342M 4,119073F 2,119096K 2). No lifecycle action, restoral or replay. 396 active/205 broad gaps, no replacement or switch. A1491:L1497, G9/L6 verified. Lesson: match approved UID manifest, not only receipt counts.
+
