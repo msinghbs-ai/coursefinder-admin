@@ -1802,3 +1802,5 @@ CLOSED WITH BLOCKERS · S3-FieldConfig-AE · 26 Dec 2026, 15:54:52 AEDT · Murdo
 CLAIM · S3-FieldConfig-AE · 26 Dec 2026, 15:55:11 AEDT · Charles Sturt University · f34fae5e-b5b9-4c82-a6ca-44bf0803020e · academic entry only; 63 broad gaps; check current stored page and separate country evidence.
 
 CLOSED WITH BLOCKERS · S3-FieldConfig-AE · 26 Dec 2026, 15:57:08 AEDT · Charles Sturt 67/4/63 broad and strict; all 63×3 exact scope reasons confirmed. 32 shared current signed copies 25 Dec (dddd1322/0a69a1a4), 29 shells, 3 own code with alternative requirements; 103015C/0101014 actual selected changed, 068869G unbound, year/audience contradiction held. IN16/NP3 proposed, 0 active. B6 held. 0 new jobs/captures/credits/gain; entry A268:L277, main and index D30/G30 verified; index 38→63 corrected denominator, not loss from this session. Next ACU.
+
+CLAIM · S3-FieldConfig-AE · 26 Dec 2026, 15:57:21 AEDT · Australian Catholic University · 030992c3-72c6-452d-8a3b-10ceb0fd77f2 · academic entry only, 57 broad gaps; current exact scope and provider qualification proof.
