@@ -1519,3 +1519,5 @@ CLAIM 26 Dec 2026, 13:01:27 AEDT · Western Sydney University · 1719c3ba-1ddf-4
 CLOSED 26 Dec 2026, 13:01:50 AEDT · Western Sydney · English delta only · 295/306, 11 exact reasons, 121442A incomplete same-overall companion no bound/index; 0 first-fill, 0 live write. b3d44d914c0322b943618807b42729f5b3e1ca73; L12/H27 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Western Sydney 2027","row":12,"indexRow":27}, lesson 0ee126b9a2f792865b8bf358eddb7b8fad2c7633; COORD other fields unchanged.
 
 CLAIM 26 Dec 2026, 13:02:02 AEDT · University of Newcastle · 1822b40a-8b13-44dc-8c37-106ae31bb447 · English only · 11 current gaps, 420 shared rows, exact stored comparison.
+
+CLOSED 26 Dec 2026, 13:02:56 AEDT · Newcastle · English delta only · 11 exact gaps, 236/247; 362 full across 161 independent, 157 matches/4 retained-band exact comparisons (3 bound/no singleton), no first-fill. v52 held, rebase onto current siblings. 2e8c3ab7920d3b213dde7636e5733c722b37799b; J19/H4 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Newcastle 2027","row":19,"indexRow":4}, lesson 15792e99f5cf0fff9ffdeb3d9ba65379d7dde511. 0 read/capture/AI/switch/admit.
