@@ -2008,3 +2008,5 @@ Signed: COORD-S1
 
 - 27 Dec 2026, 06:34:26 AEDT · Flinders links · A matching CRICOS in a shared historical Handbook page does not establish an active 2027 link. Re-read the current copy and test for the full award and own code before binding (345c9f8b / 17387a46).
 - 27 Dec 2026, 06:34:26 AEDT · UNSW research fees · Check Handbook credit load as well as faculty and research level before applying an indicative faculty total. Keep the published amount and unit basis together; 144/72 UOC programmes need separate evidence or an explicit decision against the 192/96 UOC table (f35ccc7d / 1415956a).
+
+- 27 Dec 2026, 06:41:59 AEDT · Flinders fees · Apply a narrower test to dual domestic/international cards when a broad annual-fee branch starts reading a held registration. Keep known holds as signed negative controls (2307a686, d47a33d3).
