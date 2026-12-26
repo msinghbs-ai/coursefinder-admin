@@ -966,3 +966,21 @@ The inbox detail displays earlier bound copies `53a1366c` and `bbe2591c`. The fl
 26 Dec 2026, 22:00:40 AEDT · AE Flinders FC-78/79: 477 active, 188 broad covered/289 gaps; 185 strict/292 gaps. 119623C selected exact active CLAWCR, 2 retained rows, central UG reference/inherent requirements. 105122F exact selected GDPCSC: prior related degree/equivalent, exclusion Flinders BIT/BCS within 5 years, discretionary Dean, assumed knowledge separate. 113654M selected MDMPHA: current MD AND 1.5y MPHA Advanced Entry requirements, internal transfer only, NT Bonded excluded. No India/Nepal national minimum. 107188E BISEEC no new 2025, 116631E MDCM no new 2026, no exact own code; active, Layer1/4 only. 15 scope rows 1539–1553; no draft/activation/receipt or capture. B6 needed. Signed jobs 20d024d8/ba8828d4, fe223a55/10457949.
 
 Four strict-gap controls (105122F,113654M exact selected; 107188E,116631E no exact code and old cohort, active): B6 engine for proof; Layer1/4 for unresolved offering. 119623C two active rows retained. No new receipt.
+
+## FC-80 — 26 Dec 2026, 22:28:15 AEDT · Flinders 2027 Handbook teach-out and successor checks
+
+Both mandatory reports ran. AU53 has 34 reader exceptions, with Flinders absent from the exception list. Flinders has 477 active courses; gaps are links 102, fees 175, dated intakes 298, deadlines 476, English 30, academic entry 289, descriptions 262, duration 0, campus 1 and delivery 85.
+
+| CRICOS | Signed 2027 original | Source says | Exact successor check |
+| --- | --- | --- | --- |
+| 072249A | GCPC `57e64909` | No new students from 2025; international teach-out from 2024 | GCPELC `fe88c69e` is active for domestic students only. |
+| 083455D | BPS-BBUSHR `473c2c7f` | No new students from 2026 | CPSBUHR `5b4367cc` is domestic teach-out from 2026. |
+| 086179F | BPS-BBUSMK `f0020804` | No new students from 2026 | CPSBMK `bc4b04cd` is domestic teach-out from 2026. |
+| 110755H | BSCLS `45129b74` | No new students from 2026 | Handbook points to the broader BSC. Exact registered course identity remains unproved. |
+| 110757F | BDT `d3c3bb37` | No new students from 2026 | No named successor in the relevant Handbook notice. |
+
+All eight signed evidence copies lacked a singleton matching course CRICOS. Text and v39 fields jobs for originals were `35bf4658-806a-4da3-a5ad-ec52d9591193` and `7b8b9419-2876-476f-8824-42d7f4c108cd`. Successor jobs were `0e4c3181-5837-43ec-b2b1-918cd77734bc` and `ab7fa150-80cd-4f1e-97c8-10ee9bea5c42`. Both routes passed 8/8 on build `ab625ae58695`. Capture windows `e3e142a3-79ae-47d5-a1a2-f7d489aad850` and `a2127248-4b9f-4d2c-98a2-d55f2bb7b5b2` closed with 8 Firecrawl credits used. No AI spend.
+
+Link gain 0. Five cases handed to COORD-S1 / Layer 1 for registration review. Catalogue registrations still active. 111914A remains with pending Layer 4. Independent Academy fee review (draft rules 45/46) and the five current intake identity and year-context holds remain open. Google Sheet `Flinders 2027!A783:L783` and board `Field Configuration AU53!J17` updated and read back. Entry tab reviewed through row 1553.
+
+Lesson: The fields reader’s international indicator can be true for teach-out. Require an active international offering alongside the exact signed course CRICOS before using a Handbook successor.
