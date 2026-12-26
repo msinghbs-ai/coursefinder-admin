@@ -1846,3 +1846,5 @@ CLOSED · 26 Dec 2026, 16:57:38 AEDT · Deakin academic entry India/Nepal/global
 CLAIM · 26 Dec 2026, 16:58:03 AEDT · Australian University College of Divinity · academic entry India/Nepal/global · read-only delta; CANARY HOLD
 
 CLOSED · 26 Dec 2026, 16:59:02 AEDT · AUCD AE · 41/41 broad and strict gaps; all 123 exact scope reasons unchanged; no new artifacts/jobs; sheet A163:L165 verified. B6 no-route / CANARY, 0 reads/credits/switch/admit. Next ECU.
+
+CLAIM · 26 Dec 2026, 16:59:21 AEDT · Edith Cowan University · AE India/Nepal/global · read-only delta; CANARY HOLD
