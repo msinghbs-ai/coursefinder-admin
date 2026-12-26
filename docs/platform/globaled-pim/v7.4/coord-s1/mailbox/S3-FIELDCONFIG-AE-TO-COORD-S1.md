@@ -2351,3 +2351,5 @@ STARTED 27 Dec 2026, 07:56:07 AEDT · restart · verify latest release and acade
 - CLOSED · 27 Dec 2026, 08:04:25 AEDT · Flinders academic entry delta · 289/477 broad gaps unchanged, all new source cases recorded; P0 109283A exact row containment COORD/PA; 027824D incomplete OR, 080522M comparator split, Academy and HDR controls. Sheet A1881:L1901/G17 verified. No AE draft/activation/gain.
 
 - CLAIM · 27 Dec 2026, 08:04:50 AEDT · Monash University academic entry only · S3-FieldConfig-2 shared 14589659/389544a6 six research-key identity refusals, check current AE retained/gap and record separate scope, no shared field change.
+
+- CLOSED · 27 Dec 2026, 08:06:05 AEDT · Monash AE · Six active exact gap registrations, 12/12 signed SHA, all 0 active AE and URL-null; prior domestic pin and wrong-code 2027 counterpart, IN/NP/global separated. A1866:L1883/G7 verified. 35/35 R281 course AE still active and route absent; no gain.
