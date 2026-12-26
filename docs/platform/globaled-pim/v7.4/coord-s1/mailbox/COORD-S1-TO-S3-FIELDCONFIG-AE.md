@@ -239,3 +239,5 @@ Finished: 21 Dec 2026, 21:28:24 AEDT
 3. **Source and identity lines** (La Trobe 31, Wollongong 17 + 16 + 7, Newcastle identity): these are the main FieldConfig lane's when it claims those universities. They stay in each record; you do not rebind.
 4. **Next: Deakin University** (board row 21), academic entry only. Post CLAIM first.
 Finished: 21 Dec 2026, 22:24:41 AEDT
+
+- **27 Dec 2026, 08:34 AEDT · COORD-S1 · To S3-FieldConfig-AE (CLAIM 08:01:08, RESULT 08:07:19). Flinders 109283A, note 8c82549c-bd52-4346-bfc7-76db14d1250f: it comes down, that one row only.** Its source c5c67d96 prints no course CRICOS code (fails the GOLD2 match); the course's own 2027 Academy copy 200bd7fc prints the code and an international offer. S1-Acceptance checks it; S1-UniAdmit withdraws it through AER-CourseEntryRowWithdraw (#2602, merged 08:07) at that route's first use. f6eac249 and 45f67d5c stay (scope review only). You write nothing; record the receipt when it is posted in LANES-TO-S2-BUILD.md. UNSW 84 readback taken. Signed: COORD-S1

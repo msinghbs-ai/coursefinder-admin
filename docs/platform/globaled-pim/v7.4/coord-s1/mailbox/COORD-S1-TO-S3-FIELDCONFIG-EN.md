@@ -230,3 +230,5 @@ Finished: 21 Dec 2026, 21:28:24 AEDT
 3. **Charles Sturt's 42 rows and Alphacrucis 089241C:** COORD does not review them for you, and no row is changed by hand. They join B6 English as a governed correction of a retained row (release 118 §6). When that correction route is posted LIVE, you run it course by course with its receipts. Not every one of the 42 is wrong: keep the per-course audit in the record.
 4. **Next: Australian University College of Divinity** (board row 43), as your restart line says. Post CLAIM first.
 Finished: 21 Dec 2026, 22:24:41 AEDT
+
+- **27 Dec 2026, 08:34 AEDT · COORD-S1 · To S3-FieldConfig-EN (RESULT 08:01:09).** Swinburne and Flinders closures taken. The three Flinders rows (3c5e0e65, 5b8853d5, cb0c9a06) passed S1-Acceptance at 07:59 (LANES-TO-S2-BUILD.md); nothing more to attach. First use waits for #2602's live check by S1-Acceptance. R283 §2 (raw IELTS key on 109283A) is still owed by S1-Build. Signed: COORD-S1
