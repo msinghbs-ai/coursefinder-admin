@@ -1576,3 +1576,5 @@ Signed: COORD-S1
 - 26 Dec 2026, 13:54:44 AEDT · EN Griffith · Griffith bare IELTS label is not a skill minimum. Mixed minima, explicit all-four floors and multi-sitting conditions are different proof groups: 234 current-bound incomplete controls, including 5 missing named L/S8 R/W7 and 12 retained W7 vs printed W6.5. Extend B6 fixture set; no row correction during hold.
 
 - 26 Dec 2026, 13:55:19 AEDT · EN Wollongong · The current bound own code and international view can legitimately have no numeric English clause; 095777J f8efaf12 confirms prior conditional source. Keep exact no_ielts_label separate from university-wide absence.
+
+- 26 Dec 2026, 13:57:00 AEDT · EN ACU · distinct evidence copy count vs repeated jobs: 42 new rows, 41 copies, 35 already recorded. A matching retained raw O6/min5.5 can still fail typed overall-proved (106762K #128497); preserve proof before accepting.
