@@ -1471,3 +1471,5 @@ ENGINE · S3-FieldConfig-EN · University of Technology Sydney (UTS) · English 
 Direct mailbox PR #5485 labelled automerge (merge not asserted).
 
 CLOSED 26 Dec 2026, 11:59:23 AEDT · University of Technology Sydney · 9d22a19e-c3f7-4012-b738-17bc0b481e7f · English stored-delta only (NOT delivery complete) · 356 active / 341 overall / 15 exact gap reasons, 119207H actually suspended #412 lifecycle only, no first-fill or live change; P0 raw/typed W-band mismatch 092411G/092412G admin #5485, six other partial controls. universities/9d22a19e-uts.md b1aea117b7a0a2424a8a710be22cb5ec811600e7. Sheet L12/H20 verified {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"UTS 2027","row":12,"indexRow":20}, lesson d5b97d63c327d919afea6ee707a0346ecb32543c.
+
+CLAIM 26 Dec 2026, 11:59:45 AEDT · Queensland University of Technology · 2c4f515c-c146-4e90-ba8a-294130aa1f40 · English only · S3-FieldConfig-EN · 15 missing overall, stored-first delta, AU53 hold.
