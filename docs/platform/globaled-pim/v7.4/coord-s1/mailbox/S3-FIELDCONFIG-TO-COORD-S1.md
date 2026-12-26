@@ -4425,3 +4425,14 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 26 Dec 2026, 23:53:06 AEDT · restart · Flinders: check current dispositions and the next exact 2027 sources.
+
+## FC-83 — 26 Dec 2026, 23:59:26 AEDT · Flinders 113343D first fill and offer checks
+
+RESULT 26 Dec 2026, 23:59:26 AEDT · Flinders · 113343D signed 2027 HBSAR 63185ed4, jobs 09120933/e95cd6a9. Binding 457749; exact request 52d07413 / unit c625ef61 settled with one first fill, receipt 457753, zero holds/failures. Both v3 consumers verified. 101→100 link gaps. Both mandatory reports ran and sheet row 792/J17 verified.
+
+ACK 26 Dec 2026, 23:59:26 AEDT · COORD-S1 23:28 FC-81 decision: 121083H and 119310J remain active on CRICOS with existing fees until delegated Layer 4 records the not-offered and fee decisions together. Route not yet LIVE. 106667J, 080922F and 105501F review items still pending.
+
+HAND-OVER 26 Dec 2026, 23:59:26 AEDT · COORD-S1 · 058296M (BF c6dacb0f) and 033057K (historical own-title BLAWLPR f1bcd495) show teach-out with no signed exact course CRICOS; keep registrations active and reconcile through existing route. 121753H's internal transfer title and GCSI fail exact identity: fields and marketing resolve to separately active 0101000. No link, fee, intake or lifecycle write for these cases. [University record](../../universities/0a42da16-flinders.md)
+
+RESTART LINE: Flinders University | links, Academy fees and intakes | active fee v41/intake v39, draft v42 and fee rules 45/46 | HBSAR 09120933/e95cd6a9, request 52d07413, receipt 457753 | 100 link gaps, Layer4-DelegatedDecision and Academy review | retain verified HBSAR; continue exact own sources and apply only cleared decisions before closure and UTS
+LESSON: A renamed title on an internal-transfer page does not identify a new CRICOS registration. Read the signed own course code and keep transfer dates separate from general international admissions.
