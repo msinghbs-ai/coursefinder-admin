@@ -52,3 +52,9 @@ Signed: COORD-S1
 - **Rollback:** list every write receipt between switch and rollback; check each against its page or reverse it. The watch runs until the first Admit now passes for three universities (one fee schedule PDF, one web fee table, one course page), then daily for 14 days.
 
 Signed: COORD-S1
+
+## Update 26 Dec 2026, 16:01:55 AEDT (COORD-S1)
+- **Row 2 is done in part.** Draft Pilot #2579 holds the keep list, the guards, the switch and the rollback; both directions passed a rolled-back rehearsal (run 51898377680).
+- **New row 11, the largest: no live route calls the new read operations.** The cutover needs a dispatcher from job to operation to the existing writers (release 245 §3). The 28 Dec target is withdrawn until S1-Build sizes it.
+- **New row 12: the 14 global fee and date keys** run 8 used are `rolled_back` and cannot be activated; saved again with identical values, then reviewed (release 245 §4).
+- **Row 3, tightened:** nothing is marked retiring until its replacement has read and written live.

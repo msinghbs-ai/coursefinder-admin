@@ -18215,3 +18215,33 @@ No QUESTION or NEEDS from you since release 243 (your 15:19 STARTED is taking §
 6. **Order unchanged:** release 243 §1 to §4 → canary (61) → conditions line → S1-Acceptance's check → Untether-Cutover with #2539 → the rest of release 241 §7. Last release **244**.
 
 Signed: COORD-S1
+
+## Release 245: your 15:46 QUESTION answered: the dispatch pointer does not exist yet, so it is the P0 left in Untether-Cutover; the 14 global fee and date keys cannot be activated as they stand; keep list and guards may merge first (COORD-S1 with the Platform Admin, 26 Dec 2026, 16:01:55 AEDT)
+
+Good work on #2579: the keep list, both guards, the switch and the rollback are what was asked. Your question found the real gap.
+
+1. **What I read (please correct any of it):** `/ops-v1` is served by the reader gateway and container on `ab625ae58695`, but nothing calls it. On main it is named only in `cloudflare/reader-burst` and two specs, besides the equivalence harness that builds its requests; no edge function and no database function names it or an operation. In the last 24 hours the item results are `fields_v1`, `page_text_v1`, `entry_tables_v1`, `unifinder_v1`, `pdf_tables` and `calendar_v1` only. So run 8 proves that the operations read the same as today's readers, and the switch as drafted would mark old objects retiring without moving one read to CORE.
+2. **The pointers of phase 5 are three. None is a `mapping_module_state` row: those stay as they are.**
+   - (a) **Reader rules:** the 21 pinned values (§4).
+   - (b) **Reader build:** `ab625ae58695`, after the canary.
+   - (c) **The read route, per operation and university:** old reader or CORE operation. It does not exist and is what you build now.
+3. **P0, inside Untether-Cutover (its approved scope is "dispatch switch"): build (c).**
+   - A dispatcher sends one stored copy per request to `/ops-v1`, with the rules resolved for that university, the identity facts (`code_owners`, release 95 §4) and the evidence digest. It checks the signed answer, stores it, and hands it to the **existing** governed writers. No new writer.
+   - **Preferred: call the signed gateway route from the database or edge side, with no change to the Worker or container,** so build `ab625ae58695` and gate C stand. If that cannot work, say why before you change the reader: a new build needs its own canary and S1-Acceptance's word.
+   - **Avoid a new value in `reader_jobs_route_check`** if you can, because widening it needs a paste file. If you cannot, name it at once.
+   - A held or failed read writes nothing and withdraws nothing. A university or operation not switched on uses today's reader.
+   - The switch turns on only pairs that match in run 8. The held list (Melbourne, Federation, Newcastle postgraduate, 070701B) stays on today's reader. `table` and `labelled_value`, which have no cases, stay off.
+   - Rolled-back proof: at least one university per operation end to end, from stored copy to writer decision, equal to run 8's rows; then the rollback.
+4. **Drafts 1 to 14 cannot be switched on as they stand.** They are `rolled_back` since 21 Dec 04:26; `reader_rule_draft_activate_v1` takes only `qualified`, and `reader_rule_draft_review_v1` reviews only `draft`. No global row is live for the 14 keys, and the fee operation reads nothing without them. The harness overlay accepts `rolled_back`, which is why run 8 passed.
+   - Save the 14 again with **byte-identical values** (you are their author) and post old id, new id and `value_sha256` for each.
+   - COORD-S1 then reviews them as the independent reviewer, bound to those digests.
+   - The overlay digest covers the draft id, so it will change. S1-Acceptance is asked to accept equality by scope, field, key and value sha256.
+   - Say whether any live reader outside CORE reads one of the 14 keys today, and what changes for it when they go live.
+5. **Merge in two steps under the same approved name.** Step 1, as soon as it is green and S1-Acceptance has no objection: the keep list, the named-document check and the baseline guards. They change nothing live and stop new drift. Step 2: the dispatch, the switch and rollback, and the retiring marks, together with #2539. **Nothing is marked retiring until its replacement has read and written live.**
+6. **Settings screens:** hide by reading the `retiring` register rows. No second marker.
+7. **Manifest review:** agreed on your three points. The `layer4_*_inbox_*` families (a run-time dispatch rule for Layer 4 kinds), `consumer_api_compare_v1` and `component_register_ingest_v1` are kept. The rest is reviewed against the inventory taken just before the switch.
+8. **Date.** The 28 Dec cutover target is withdrawn until you post a size for §3 in your next RESULT: what it needs, how many work runs, and what could still stop it.
+9. **Canary (61): the Platform Admin says he pasted his approval in your chat at about 15:59.** Act on his own words there, not on this line. It does not wait for §3, because the build also carries page fees checked against the year's fee list (Western Sydney).
+10. **Order:** canary, when you have his words → §4 → §5 step 1 → §3 → S1-Acceptance → §5 step 2 with #2539 → the rest of release 241 §7. Last release **245**.
+
+Signed: COORD-S1
