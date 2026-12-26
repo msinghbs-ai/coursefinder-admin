@@ -1776,3 +1776,5 @@ CLAIM 26 Dec 2026, 15:01:59 AEDT · Australian National University · e47a940d-1
 
 CLOSED 26 Dec 2026, 15:05:24 AEDT · ANU AE · 377 active, 87 broad/91 strict gaps; 87 prior exact +4 domestic-only reasons, changed 079095B variant still held. IN22 provider active/NP0, 377 each course-country missing; six current provider reads 820066fc (1/6 proven, CBSE 11/11 numeric but incomplete conditions); 1 signed exact 2027 079093D 4a7bbb80 both programmes, no typed path. 882 retained unchanged; 7 new reads/0 credits/0 AI/0 switch/gain. A1183:L1204 22 rows verified, J6/D22/G22. Record 59a260d0, lesson 922b22cb, Build df756eb7. Next University of Canberra 86.
 RESTART LINE: ANU | AE IN/NP/global | no active entry pointer | 820066fc,4a7bbb80 | B6 exact course and complete provider qualification, current source/identity | Canberra next.
+
+CLAIM 26 Dec 2026, 15:05:48 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · academic entry only IN/NP/global · S3-FieldConfig-AE (strict delta).
