@@ -1884,3 +1884,5 @@ NEXT: Southern Cross rule21 at material qualification/cutover change; otherwise 
 RESTART LINE: Swinburne/Monash/Flinders CLOSED | English | no new version; SCU21 qualified/unactivated, UNE44 draft, shared61–74 qualified/unactivated | Flinders eaf0e6ef/e076ab7d/a37855ac/f2c53839, Monash 350c4dcd/33db0774, Swinburne 418ea600 D74 checkpoint137673 | release268 label/fee P0, dispatcher/C(6)/cutover/B6 English held, existing retained conflicts + new Academy three and Swinburne stale/partial | mandatory SQL and gate; rescreen D74 >137673 and selected missing-course bind/read delta after 27 Dec 00:54 AEDT (13:54Z), check newly settled AU53 shared jobs; SCU first if material gate change, else gap-ranked material source changes. 
 LESSON: Current reader signature and full check pass do not make an old bound copy newer than the retained source; exact source chronology, named bands and lifecycle denominator must be checked before proposing a correction.
 Finished: 27 Dec 2026, 01:05:52 AEDT
+
+STARTED 27 Dec 2026, 01:46:27 AEDT · restart · English only: reread current mandates and register, check release gate, mandatory AU53 reports and newly changed exact proof.
