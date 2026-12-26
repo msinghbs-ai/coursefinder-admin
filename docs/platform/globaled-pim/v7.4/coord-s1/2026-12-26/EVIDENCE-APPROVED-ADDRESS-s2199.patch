@@ -1,43 +1,16 @@
-From 7437a0f610d74ac9652cab6dd85ad36877a97b57 Mon Sep 17 00:00:00 2001
-From: Claude <noreply@anthropic.com>
-Date: Sat, 26 Dec 2026 17:32:54 +1100
-Subject: [PATCH] Evidence-ApprovedAddress (s2199): one exact off-host address
- a provider's own page embeds, never its host
-MIME-Version: 1.0
-Content-Type: text/plain; charset=UTF-8
-Content-Transfer-Encoding: 8bit
-
-pipeline.evidence_approved_addresses with logged set and withdraw routes (Platform Admin or the service): the
-approval, the own-host embedding page and its stored copy, the reason. security.evidence_approved_address_v1
-matches the exact https address only. The capture gate (ondemand_page_capture_v2) and the page host answer
-(provider_page_host_v1, 'own') take it; provider_hosts_v1 is unchanged, so the host is never opened. Both
-replaced definitions are md5-checked before replacement and read back after. No catalogue value; no edge
-function change (redirects off the address stay refused; robots.txt still read on that host).
-COORD-S1 release 231 §6 (name approved under the Platform Admin's 26 Dec item 2), release 247 §3.
-
-Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_01A4GjyCYqvywfax8xaNvsx8
----
- ..._cf247_s2199_evidence_approved_address.sql | 267 ++++++++++++++++++
- .../tests/s2199_evidence_approved_address.sql |  67 +++++
- ...vidence-approved-address-contract.spec.mjs |  58 ++++
- 3 files changed, 392 insertions(+)
- create mode 100644 supabase/migrations/20261217227500_cf247_s2199_evidence_approved_address.sql
- create mode 100644 supabase/tests/s2199_evidence_approved_address.sql
- create mode 100644 tests/uat/cf-247-s2199-evidence-approved-address-contract.spec.mjs
-
 diff --git a/supabase/migrations/20261217227500_cf247_s2199_evidence_approved_address.sql b/supabase/migrations/20261217227500_cf247_s2199_evidence_approved_address.sql
 new file mode 100644
-index 000000000..ee7339bd9
+index 000000000..93b012ab7
 --- /dev/null
 +++ b/supabase/migrations/20261217227500_cf247_s2199_evidence_approved_address.sql
-@@ -0,0 +1,267 @@
-+-- CF-247 s2199 Evidence-ApprovedAddress (COORD-S1 release 231 §6, name approved by COORD-S1 under the Platform Admin's 26 Dec item 2 delegation,
+@@ -0,0 +1,281 @@
++-- CF-247 s2199 Evidence-ApprovedAddress (COORD-S1 release 231 §6; release 248 §2 adds the approval date and the linking line; name approved by COORD-S1 under the Platform Admin's 26 Dec item 2 delegation,
 +-- recorded in V743-DECISION-AUTHORITY.md; carries out the Platform Admin's 26 Dec item 8 "Allow that one address"; release 247 §3: built for any
 +-- number of single addresses). Generic engine; no university, address, host or value in this file.
 +-- One stored exception per (provider, exact address) for a document that the university's own page embeds but that is served from another host:
-+--   * pipeline.evidence_approved_addresses holds each one with its approval (who, when, the words), the embedding page (an own-host address and the
-+--     id of its stored copy) and the reason. Set with security.evidence_approved_address_set_v1 (Platform Admin or the service), withdrawn with
++--   * pipeline.evidence_approved_addresses holds each one with its approval (who, the words, and the approval date), the embedding page (an own-host
++--     address, the id of its stored copy and the line of that copy that links the address) and the reason. One approval names one document: a
++--     changed address matches nothing and needs its own row and approval (COORD-S1 release 248 §2). Set with security.evidence_approved_address_set_v1 (Platform Admin or the service), withdrawn with
 +--     security.evidence_approved_address_withdraw_v1. Both log to pipeline.admin_control_events.
 +--   * security.evidence_approved_address_v1(provider, url): true only for that exact https address (fragment dropped, host lower-cased; path and query
 +--     as written). It never opens the host: security.provider_hosts_v1 is unchanged, so discovery, site maps, crawls and link rules do not see it.
@@ -49,7 +22,8 @@ index 000000000..ee7339bd9
 +--     'unknown_host'.
 +--   * A withdrawn row stops new captures and new 'own' answers at once; nothing already stored or admitted is withdrawn by this change.
 +-- The database cannot read a stored copy, so the set route checks that the embedding page is on the provider's own host and that the named stored
-+-- copy is that page's, for this provider; that the copy embeds the address is the approver's statement in the approval and is kept with it.
++-- copy is that page's, for this provider, and that the linking line names the approved address's host; that the line is really in the stored copy
++-- is the setter's statement and is kept with it (release 248 §2). The approval date is refused when absent or later than today (Melbourne).
 +-- Live definitions replaced (read 26 Dec 2026 17:4x AEDT, live head 20261217227000; the migration stops if either differs):
 +--     security.ondemand_page_capture_v2(uuid, text, text, text, text, text)    definition md5 f120b7d817dc51b3d0b6c3ea0cd3f1a3
 +--     security.provider_page_host_v1(uuid, text)                               definition md5 2af79164c5f92d0e6e5aeceb7783e7ee
@@ -75,7 +49,9 @@ index 000000000..ee7339bd9
 +  address text not null check (address ~ '^https://[a-z0-9.-]+[/?]'),
 +  embedding_page_url text not null,
 +  embedding_evidence_id uuid not null references pipeline.evidence_artifacts(id),
++  embedding_line text not null check (length(btrim(embedding_line)) > 0),
 +  approval text not null check (length(btrim(approval)) >= 10),
++  approved_on date not null,
 +  reason text not null check (length(btrim(reason)) >= 10),
 +  state text not null default 'approved' check (state in ('approved', 'withdrawn')),
 +  created_by text,
@@ -86,7 +62,7 @@ index 000000000..ee7339bd9
 +);
 +create unique index if not exists evidence_approved_addresses_one_live
 +  on pipeline.evidence_approved_addresses (provider_id, address) where state = 'approved';
-+comment on table pipeline.evidence_approved_addresses is 'CF-247 s2199 Evidence-ApprovedAddress: one exact address per row that a provider''s own page embeds but another host serves, approved by a person (approval words, embedding own page and its stored copy, reason). The exact address may be captured and counts as the provider''s own page; its host is never opened. Set and withdrawn only through security.evidence_approved_address_set_v1 and security.evidence_approved_address_withdraw_v1.';
++comment on table pipeline.evidence_approved_addresses is 'CF-247 s2199 Evidence-ApprovedAddress: one exact address per row that a provider''s own page embeds but another host serves, approved by a person (approval words and date, embedding own page, its stored copy and the line that links the address, reason). The exact address may be captured and counts as the provider''s own page; its host is never opened. Set and withdrawn only through security.evidence_approved_address_set_v1 and security.evidence_approved_address_withdraw_v1.';
 +alter table pipeline.evidence_approved_addresses enable row level security;
 +revoke all on pipeline.evidence_approved_addresses from public, anon, authenticated;
 +
@@ -118,7 +94,8 @@ index 000000000..ee7339bd9
 +revoke all on function security.evidence_approved_address_v1(uuid, text) from public, anon, authenticated;
 +
 +create or replace function security.evidence_approved_address_set_v1(p_provider uuid, p_address text, p_embedding_page_url text,
-+                                                                     p_embedding_evidence uuid, p_approval text, p_reason text, p_author text default null)
++                                                                     p_embedding_evidence uuid, p_embedding_line text, p_approval text,
++                                                                     p_approved_on date, p_reason text, p_author text default null)
 + returns jsonb
 + language plpgsql
 + security definer
@@ -136,6 +113,11 @@ index 000000000..ee7339bd9
 +  if v_embed is null then raise exception 'INVALID_INPUT: the embedding page must be one https address' using errcode = '22023'; end if;
 +  if length(v_addr) > 1000 then raise exception 'INVALID_INPUT: the address is longer than 1,000 characters' using errcode = '22023'; end if;
 +  if length(btrim(coalesce(p_approval, ''))) < 10 then raise exception 'INVALID_INPUT: give the approval (who, when, the words), at least 10 characters' using errcode = '22023'; end if;
++  if p_approved_on is null then raise exception 'INVALID_INPUT: give the approval date' using errcode = '22023'; end if;
++  if p_approved_on > (now() at time zone 'Australia/Melbourne')::date then  -- fixed: the platform's calendar day
++    raise exception 'INVALID_INPUT: the approval date % is in the future', p_approved_on using errcode = '22023'; end if;
++  if btrim(coalesce(p_embedding_line, '')) = '' then raise exception 'INVALID_INPUT: give the line of the stored page that links the address' using errcode = '22023'; end if;
++  if length(p_embedding_line) > 4000 then raise exception 'INVALID_INPUT: the linking line is longer than 4,000 characters' using errcode = '22023'; end if;  -- fixed: input size guard
 +  if length(btrim(coalesce(p_reason, ''))) < 10 then raise exception 'INVALID_INPUT: give a reason of at least 10 characters' using errcode = '22023'; end if;
 +  v_host := regexp_replace(substring(v_addr from '^https://([^/?#:]+)'), '^www\.', '');
 +  v_ehost := regexp_replace(substring(v_embed from '^https://([^/?#:]+)'), '^www\.', '');
@@ -153,20 +135,24 @@ index 000000000..ee7339bd9
 +                    and (e.entity_id = p_provider or e.metadata->>'provider_id' = p_provider::text)) then
 +    raise exception 'INVALID_INPUT: the stored copy % is not the provider''s copy of the embedding page', p_embedding_evidence using errcode = '22023';
 +  end if;
++  -- the linking line names the approved address's host (the database cannot read the stored copy; the line is the setter's statement)
++  if position(v_host in lower(p_embedding_line)) = 0 then
++    raise exception 'INVALID_INPUT: the linking line does not name the approved address''s host %', v_host using errcode = '22023';
++  end if;
 +  if exists (select 1 from pipeline.evidence_approved_addresses a where a.provider_id = p_provider and a.address = v_addr and a.state = 'approved') then
 +    raise exception 'INVALID_INPUT: this address is already approved for the provider' using errcode = '22023';
 +  end if;
-+  insert into pipeline.evidence_approved_addresses (provider_id, address, embedding_page_url, embedding_evidence_id, approval, reason, created_by)
-+  values (p_provider, v_addr, v_embed, p_embedding_evidence, btrim(p_approval), btrim(p_reason), v_actor)
++  insert into pipeline.evidence_approved_addresses (provider_id, address, embedding_page_url, embedding_evidence_id, embedding_line, approval, approved_on, reason, created_by)
++  values (p_provider, v_addr, v_embed, p_embedding_evidence, btrim(p_embedding_line), btrim(p_approval), p_approved_on, btrim(p_reason), v_actor)
 +  returning id into v_id;
 +  insert into pipeline.admin_control_events (area, action, target, detail, actor)
 +  values ('evidence_approved_address', 'approve', 'approved_address:' || v_id,
 +          jsonb_build_object('id', v_id, 'provider_id', p_provider, 'address', v_addr, 'embedding_page_url', v_embed, 'embedding_evidence_id', p_embedding_evidence,
-+                             'approval', btrim(p_approval), 'reason', btrim(p_reason), 'by', v_actor, 'change_ref', 'CF-247 s2199 Evidence-ApprovedAddress'), auth.uid());
++                             'embedding_line', btrim(p_embedding_line), 'approval', btrim(p_approval), 'approved_on', p_approved_on, 'reason', btrim(p_reason), 'by', v_actor, 'change_ref', 'CF-247 s2199 Evidence-ApprovedAddress'), auth.uid());
 +  return jsonb_build_object('ok', true, 'id', v_id, 'address', v_addr, 'state', 'approved');
 +end $function$;
-+comment on function security.evidence_approved_address_set_v1(uuid, text, text, uuid, text, text, text) is 'CF-247 s2199 Evidence-ApprovedAddress: record one exact off-host address that the provider''s own page embeds, with the approval, the embedding page and its stored copy, and the reason (Platform Admin or the service; logged).';
-+revoke all on function security.evidence_approved_address_set_v1(uuid, text, text, uuid, text, text, text) from public, anon, authenticated;
++comment on function security.evidence_approved_address_set_v1(uuid, text, text, uuid, text, text, date, text, text) is 'CF-247 s2199 Evidence-ApprovedAddress: record one exact off-host address that the provider''s own page embeds, with the approval words and date, the embedding page, its stored copy and the line that links the address, and the reason (Platform Admin or the service; logged).';
++revoke all on function security.evidence_approved_address_set_v1(uuid, text, text, uuid, text, text, date, text, text) from public, anon, authenticated;
 +
 +create or replace function security.evidence_approved_address_withdraw_v1(p_id bigint, p_reason text, p_author text default null)
 + returns jsonb
@@ -301,10 +287,10 @@ index 000000000..ee7339bd9
 +end $post$;
 diff --git a/supabase/tests/s2199_evidence_approved_address.sql b/supabase/tests/s2199_evidence_approved_address.sql
 new file mode 100644
-index 000000000..88b8cc235
+index 000000000..73be415e3
 --- /dev/null
 +++ b/supabase/tests/s2199_evidence_approved_address.sql
-@@ -0,0 +1,67 @@
+@@ -0,0 +1,85 @@
 +-- CF-247 s2199 Evidence-ApprovedAddress (COORD-S1 release 231 §6; release 247 §3), rolled back. No university, address or host is written here: the
 +-- provider and its embedding page are taken from a live stored own-host copy, and the approved address is an invented one on a reserved name
 +-- (.invalid), set and read inside this transaction only. No capture is sent: the invented address carries a language query parameter, so once the
@@ -313,12 +299,14 @@ index 000000000..88b8cc235
 +--   (2) before approval, the capture gate refuses the address and provider_page_host_v1 answers 'unknown_host';
 +--   (3) after approval: the exact address passes the capture gate, answers 'own', and the fragment is ignored; another path on the same host
 +--       is still refused by the gate and still 'unknown_host' (the host is never opened); another provider gets nothing;
++--   (1b) release 248 §2: it refuses no approval date, a future approval date, a blank linking line and a line naming another host;
 +--   (4) after withdrawal: the gate refuses it again and it answers 'unknown_host'; both changes are logged.
 +-- Ends with CF-DBTEST-PASSED. Everything is rolled back (scripts/ci/db-test.sh). No temporary objects.
 +set local statement_timeout = '95s';  -- fixed: below the Management API's 100-second answer limit
 +do $t$
 +declare v_p uuid; v_other uuid; v_ev uuid; v_page text; v_own text; v_addr text := 'https://s2199-fixture.invalid/doc/fees-2027?lang=en';
 +        v_res jsonb; v_id bigint; v_refused boolean; v_err text;
++        v_line text := '<a href="https://s2199-fixture.invalid/doc/fees-2027?lang=en">Fees 2027 (PDF)</a>';
 +begin
 +  -- a provider with a stored copy of a page on its own hosts
 +  select e.entity_id, e.id, e.source_url into v_p, v_ev, v_page
@@ -331,15 +319,29 @@ index 000000000..88b8cc235
 +  v_own := 'https://' || (security.provider_hosts_v1(v_p))[1] || '/s2199-fixture';
 +
 +  -- (1) refusals of the set route
-+  v_refused := false; begin perform security.evidence_approved_address_set_v1(v_p, v_own, v_page, v_ev, 'test approval words', 'test reason words', 's2199 test');
++  v_refused := false; begin perform security.evidence_approved_address_set_v1(v_p, v_own, v_page, v_ev, v_line, 'test approval words', current_date - 1, 'test reason words', 's2199 test');
 +  exception when others then v_refused := sqlerrm like '%own hosts; no exception%'; end;
 +  if not v_refused then raise exception 's2199 (1): an own-host address was accepted'; end if;
-+  v_refused := false; begin perform security.evidence_approved_address_set_v1(v_p, v_addr, 'https://s2199-other.invalid/page', v_ev, 'test approval words', 'test reason words', 's2199 test');
++  v_refused := false; begin perform security.evidence_approved_address_set_v1(v_p, v_addr, 'https://s2199-other.invalid/page', v_ev, v_line, 'test approval words', current_date - 1, 'test reason words', 's2199 test');
 +  exception when others then v_refused := sqlerrm like '%embedding page%not on the provider''s own hosts%'; end;
 +  if not v_refused then raise exception 's2199 (1): an embedding page off the provider''s hosts was accepted'; end if;
-+  v_refused := false; begin perform security.evidence_approved_address_set_v1(v_p, v_addr, v_own, v_ev, 'test approval words', 'test reason words', 's2199 test');
++  v_refused := false; begin perform security.evidence_approved_address_set_v1(v_p, v_addr, v_own, v_ev, v_line, 'test approval words', current_date - 1, 'test reason words', 's2199 test');
 +  exception when others then v_refused := sqlerrm like '%is not the provider''s copy of the embedding page%'; end;
 +  if not v_refused then raise exception 's2199 (1): a stored copy of another page was accepted'; end if;
++
++  -- (1b) release 248 §2: the approval date and the linking line
++  v_refused := false; begin perform security.evidence_approved_address_set_v1(v_p, v_addr, v_page, v_ev, v_line, 'test approval words', null, 'test reason words', 's2199 test');
++  exception when others then v_refused := sqlerrm like '%give the approval date%'; end;
++  if not v_refused then raise exception 's2199 (1b): no approval date was accepted'; end if;
++  v_refused := false; begin perform security.evidence_approved_address_set_v1(v_p, v_addr, v_page, v_ev, v_line, 'test approval words', current_date + 2, 'test reason words', 's2199 test');
++  exception when others then v_refused := sqlerrm like '%approval date%is in the future%'; end;
++  if not v_refused then raise exception 's2199 (1b): a future approval date was accepted'; end if;
++  v_refused := false; begin perform security.evidence_approved_address_set_v1(v_p, v_addr, v_page, v_ev, '   ', 'test approval words', current_date - 1, 'test reason words', 's2199 test');
++  exception when others then v_refused := sqlerrm like '%line of the stored page that links the address%'; end;
++  if not v_refused then raise exception 's2199 (1b): a blank linking line was accepted'; end if;
++  v_refused := false; begin perform security.evidence_approved_address_set_v1(v_p, v_addr, v_page, v_ev, '<a href="https://s2199-other.invalid/doc">Fees</a>', 'test approval words', current_date - 1, 'test reason words', 's2199 test');
++  exception when others then v_refused := sqlerrm like '%linking line does not name the approved address''s host%'; end;
++  if not v_refused then raise exception 's2199 (1b): a line naming another host was accepted'; end if;
 +
 +  -- (2) before approval
 +  if security.provider_page_host_v1(v_p, v_addr) <> 'unknown_host' then raise exception 's2199 (2): the address is % before approval', security.provider_page_host_v1(v_p, v_addr); end if;
@@ -348,8 +350,10 @@ index 000000000..88b8cc235
 +  if not v_refused then raise exception 's2199 (2): the capture gate took an unapproved address'; end if;
 +
 +  -- (3) approved
-+  v_res := security.evidence_approved_address_set_v1(v_p, v_addr, v_page, v_ev, 'test approval words', 'test reason words', 's2199 test');
++  v_res := security.evidence_approved_address_set_v1(v_p, v_addr, v_page, v_ev, v_line, 'test approval words', current_date - 1, 'test reason words', 's2199 test');
 +  v_id := (v_res->>'id')::bigint;
++  if not exists (select 1 from pipeline.evidence_approved_addresses a where a.id = v_id and a.approved_on = current_date - 1 and a.embedding_line = v_line) then
++    raise exception 's2199 (3): the approval date or the linking line was not kept'; end if;
 +  if not security.evidence_approved_address_v1(v_p, v_addr || '#section') then raise exception 's2199 (3): the fragment changed the match'; end if;
 +  if security.provider_page_host_v1(v_p, v_addr) <> 'own' then raise exception 's2199 (3): the approved address is not own'; end if;
 +  v_res := security.ondemand_page_capture_v2(v_p, v_addr, 's2199 rolled-back test');
@@ -370,15 +374,229 @@ index 000000000..88b8cc235
 +  if not v_refused then raise exception 's2199 (4): the gate took a withdrawn address'; end if;
 +  if (select count(*) from pipeline.admin_control_events c where c.area = 'evidence_approved_address' and c.target = 'approved_address:' || v_id) <> 2 then
 +    raise exception 's2199 (4): approve and withdraw are not both logged'; end if;
-+  raise notice 'CF-DBTEST-PASSED s2199 evidence approved address';
++  raise exception 'CF-DBTEST-PASSED s2199 evidence approved address: (1) (1b) (2) (3) (4) all held';
 +end $t$;
+diff --git a/tests/fixtures/untether-acceptance/functions.json b/tests/fixtures/untether-acceptance/functions.json
+index c7c3047bb..203bebd46 100644
+--- a/tests/fixtures/untether-acceptance/functions.json
++++ b/tests/fixtures/untether-acceptance/functions.json
+@@ -44,6 +44,8 @@
+   "security.aer_matrix_machine_effective_v1": "c4ab0cb4fa3690489ec84b0264167e5f",
+   "security.aer_matrix_machine_exclusions_v1": "61b7f1a8e289d8a59d45bddf20247116",
+   "security.aer_quote_has_value_v1": "917698886227f88ba85908de1cf70bb7",
++  "security.c23_course_payloads_v1": "1cfba4a64a612eb26925c0920baf035d",
++  "security.c23_row_readback_v1": "899e19d1fc4c036cb4a0689d70def6bb",
+   "security.calendar_approved_proposal_starts_v1": "eb8294d86259921fed80a81beee17a6b",
+   "security.calendar_level_in_scope_v1": "9fcb0b1ec1fc352d77b5d84c5201b8ec",
+   "security.central_term_dates_v1": "f63cf95922912d0a85e0e621dfbbe1b8",
+@@ -150,6 +152,8 @@
+   "security.entry_matrix_row_hash_v1": "a5127bafe2e7b87ad7b88b608b963834",
+   "security.entry_resolve_v1": "23ad1a57a17cbb8e91eebc1ce2881805",
+   "security.entry_resolve_v3": "71ab7379eff7645c7389fc4962e33e62",
++  "security.evidence_address_norm_v1": "006084e2bec9438eddbab020fbba126e",
++  "security.evidence_approved_address_v1": "5646d442c2ee19a452ccaa6fcf66e344",
+   "security.fee_amount_forms_rx_v1": "1997e2a2259572cf17378e3d6016632d",
+   "security.fee_annualise_v1": "a27c090a3702d0d2d5afec27f85ba2c3",
+   "security.fee_basis_family_v1": "f7a6c57188566e9701976d72925c4c67",
+@@ -247,6 +251,8 @@
+   "security.reader_rule_v1": "793d23bc8ce7441905f01e97e16b2d94",
+   "security.reader_rules_country_fp_v1": "d1bcc7761afa37d5f9eb7b1f659eb4a0",
+   "security.refresh_revision_ack_v1": "35575b38731a03003208169a790ba009",
++  "security.refresh_revision_hold_stale_v1": "new in 20261217224000 (s2187)",
++  "security.refresh_revision_readback_v1": "new in 20261217224000 (s2187)",
+   "security.refresh_revision_request_v1": "00748e842bffef2217b5e26b6249acc8",
+   "security.search_refresh_requested_v1": "02824c9abe7595d766fcdf5bf59f59c5",
+   "security.site_host_v1": "04938c208412f46735c7a3f99348612c",
+@@ -268,11 +274,7 @@
+   "security.write_receipt_reverse_readback_v1": "a5811a8d883549d4fd5e43c98d75eaf0",
+   "security.write_receipt_reverse_v1": "be377cbc1b762b8e16374de162b8bb7f",
+   "security.zoho_v2_course_extra_v1": "95d188d374b3edbf0b5cdcdc910c2e1a",
+-  "security.zoho_v2_provider_cricos_v1": "1f778e86c1cacdb24c6c713a098d848a",
+-  "security.c23_course_payloads_v1": "1cfba4a64a612eb26925c0920baf035d",
+-  "security.c23_row_readback_v1": "899e19d1fc4c036cb4a0689d70def6bb",
+-  "security.refresh_revision_readback_v1": "new in 20261217224000 (s2187)",
+-  "security.refresh_revision_hold_stale_v1": "new in 20261217224000 (s2187)"
++  "security.zoho_v2_provider_cricos_v1": "1f778e86c1cacdb24c6c713a098d848a"
+  },
+  "cases": {
+   "gate-03": [
+@@ -311,6 +313,8 @@
+    "security.provider_country_currency_v1",
+    "security.provider_country_registers_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.reader_layout_v1",
+    "security.reader_rule_country_v1",
+@@ -397,6 +401,8 @@
+    "security.provider_country_currency_v1",
+    "security.provider_country_registers_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.reader_rule_country_v1",
+    "security.reader_rule_regex_v1",
+@@ -509,6 +515,8 @@
+    "security.provider_country_currency_v1",
+    "security.provider_country_registers_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.reader_rule_country_v1",
+    "security.reader_rule_regex_v1",
+@@ -563,6 +571,8 @@
+    "security.page_view_declared_v1",
+    "security.pipeline_num_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.read_due_v1",
+    "security.read_needed_v1",
+@@ -662,6 +672,8 @@
+    "security.provider_country_currency_v1",
+    "security.provider_country_registers_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.reader_job_admit_intakes_v1",
+    "security.reader_rule_country_v1",
+@@ -835,6 +847,8 @@
+    "security.provider_country_currency_v1",
+    "security.provider_country_registers_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.provider_presentable_name",
+    "security.provider_university_groups",
+@@ -1025,6 +1039,8 @@
+    "security.provider_country_currency_v1",
+    "security.provider_country_registers_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.provider_presentable_name",
+    "security.provider_university_groups",
+@@ -1221,6 +1237,8 @@
+    "security.provider_country_currency_v1",
+    "security.provider_country_registers_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.provider_presentable_name",
+    "security.provider_university_groups",
+@@ -1397,6 +1415,8 @@
+    "security.provider_country_currency_v1",
+    "security.provider_country_registers_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.provider_presentable_name",
+    "security.provider_university_groups",
+@@ -1602,6 +1622,8 @@
+    "security.provider_country_currency_v1",
+    "security.provider_country_registers_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.provider_presentable_name",
+    "security.provider_university_groups",
+@@ -1802,6 +1824,8 @@
+    "security.provider_country_currency_v1",
+    "security.provider_country_registers_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.provider_presentable_name",
+    "security.provider_university_groups",
+@@ -1978,6 +2002,8 @@
+    "security.provider_country_currency_v1",
+    "security.provider_country_registers_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.provider_presentable_name",
+    "security.provider_university_groups",
+@@ -2164,6 +2190,8 @@
+    "security.provider_country_currency_v1",
+    "security.provider_country_registers_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.provider_presentable_name",
+    "security.provider_university_groups",
+@@ -2380,6 +2408,8 @@
+    "security.provider_country_currency_v1",
+    "security.provider_country_registers_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.provider_presentable_name",
+    "security.provider_university_groups",
+@@ -2586,6 +2616,8 @@
+    "security.provider_country_currency_v1",
+    "security.provider_country_registers_v1",
+    "security.provider_hosts_v1",
++   "security.evidence_address_norm_v1",
++   "security.evidence_approved_address_v1",
+    "security.provider_page_host_v1",
+    "security.provider_presentable_name",
+    "security.provider_university_groups",
+diff --git a/tests/fixtures/untether-acceptance/tables.sql b/tests/fixtures/untether-acceptance/tables.sql
+index 16266c390..4fd974cd6 100644
+--- a/tests/fixtures/untether-acceptance/tables.sql
++++ b/tests/fixtures/untether-acceptance/tables.sql
+@@ -1060,6 +1060,30 @@ create table pipeline.entry_matrix_sources (
+   CHECK ((status = ANY (ARRAY['found'::text, 'reading'::text, 'read'::text, 'failed'::text, 'robots_disallowed'::text, 'pdf_step_b'::text, 'inactive'::text]))),
+   CHECK ((url ~ '^https?://'::text))
+ );
++create table pipeline.evidence_approved_addresses (
++  id bigint generated always as identity not null,
++  provider_id uuid not null,
++  address text not null,
++  embedding_page_url text not null,
++  embedding_evidence_id uuid not null,
++  embedding_line text not null,
++  approval text not null,
++  approved_on date not null,
++  reason text not null,
++  state text default 'approved'::text not null,
++  created_by text,
++  created_at timestamp with time zone default now() not null,
++  withdrawn_at timestamp with time zone,
++  withdrawn_reason text,
++  CHECK ((address ~ '^https://[a-z0-9.-]+[/?]'::text)),
++  CHECK ((length(btrim(embedding_line)) > 0)),
++  CHECK ((length(btrim(approval)) >= 10)),
++  CHECK ((length(btrim(reason)) >= 10)),
++  CHECK ((state = ANY (ARRAY['approved'::text, 'withdrawn'::text]))),
++  CHECK (((state = 'withdrawn'::text) = (withdrawn_at IS NOT NULL))),
++  PRIMARY KEY (id)
++);
++CREATE UNIQUE INDEX evidence_approved_addresses_one_live ON pipeline.evidence_approved_addresses USING btree (provider_id, address) WHERE (state = 'approved'::text);
+ create table pipeline.evidence_artifacts (
+   id uuid default extensions.gen_random_uuid() not null,
+   entity_id uuid,
 diff --git a/tests/uat/cf-247-s2199-evidence-approved-address-contract.spec.mjs b/tests/uat/cf-247-s2199-evidence-approved-address-contract.spec.mjs
 new file mode 100644
-index 000000000..cdb6c4b84
+index 000000000..db7694a8f
 --- /dev/null
 +++ b/tests/uat/cf-247-s2199-evidence-approved-address-contract.spec.mjs
-@@ -0,0 +1,58 @@
-+// Guards: CF-247 s2199 Evidence-ApprovedAddress (COORD-S1 release 231 §6, name approved by COORD-S1 under the Platform Admin's 26 Dec item 2; his item 8 "Allow that one address"; release 247 §3): one exact off-host address a provider's own page embeds may be captured and counts as its own page; its host is never opened.
+@@ -0,0 +1,68 @@
++// Guards: CF-247 s2199 Evidence-ApprovedAddress (COORD-S1 release 231 §6 and release 248 §2, name approved by COORD-S1 under the Platform Admin's 26 Dec item 2; his item 8 "Allow that one address"; release 247 §3): one exact off-host address a provider's own page embeds may be captured and counts as its own page; its host is never opened.
 +// Source contract on the migration (no database): the table and its two logged routes, the exact-address check, the capture gate and the page host
 +// answer, the md5 pre-flight of both replaced definitions, and no catalogue value. The rolled-back database proof is supabase/tests/s2199_evidence_approved_address.sql.
 +import { test, expect } from '@playwright/test'
@@ -423,7 +641,17 @@ index 000000000..cdb6c4b84
 +  expect(sql).toContain("the embedding page % is not on the provider''s own hosts")
 +  expect(sql).toContain("is not the provider''s copy of the embedding page")
 +  expect(sql).toMatch(/give the approval \(who, when, the words\)/)
-+  for (const f of ['evidence_address_norm_v1(text)', 'evidence_approved_address_v1(uuid, text)', 'evidence_approved_address_set_v1(uuid, text, text, uuid, text, text, text)', 'evidence_approved_address_withdraw_v1(bigint, text, text)'])
++  // release 248 §2: an approval date (never absent, never in the future) and the stored page's linking line, which names the address's host
++  expect(sql).toMatch(/approved_on date not null,/)
++  expect(sql).toMatch(/embedding_line text not null check \(length\(btrim\(embedding_line\)\) > 0\),/)
++  expect(sql).toContain("give the approval date")
++  expect(sql).toMatch(/p_approved_on > \(now\(\) at time zone 'Australia\/Melbourne'\)::date then/)
++  expect(sql).toContain("give the line of the stored page that links the address")
++  expect(sql).toContain("if position(v_host in lower(p_embedding_line)) = 0 then")
++  const t = fs.readFileSync(DBT, 'utf8')
++  for (const k of ["'s2199 (1b): no approval date was accepted'", "'s2199 (1b): a future approval date was accepted'", "'s2199 (1b): a blank linking line was accepted'", "'s2199 (1b): a line naming another host was accepted'"])
++    expect(t).toContain(k)
++  for (const f of ['evidence_address_norm_v1(text)', 'evidence_approved_address_v1(uuid, text)', 'evidence_approved_address_set_v1(uuid, text, text, uuid, text, text, date, text, text)', 'evidence_approved_address_withdraw_v1(bigint, text, text)'])
 +    expect(sql).toContain(`revoke all on function security.${f} from public, anon, authenticated;`)
 +})
 +
@@ -436,6 +664,3 @@ index 000000000..cdb6c4b84
 +  for (const u of t.match(/https:\/\/[a-z0-9.-]+/gi) || []) expect(u).toMatch(/\.invalid$/)
 +  expect(t).not.toMatch(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i)
 +})
--- 
-2.43.0
-
