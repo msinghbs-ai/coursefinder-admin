@@ -21922,3 +21922,50 @@ Finished: 26 Dec 2026, 12:28 AEDT (work run, scheduled 10:14)
 RESULT (mailbox run, scheduled 12:44) · 26 Dec 2026 12:47 AEDT: new P0s queued 0. Answers posted 2 (ACK release 238, ACK release 239). No QUESTION, no NEEDS-PA. Next item for the 13:14 work run: draft reviews 36, 37, 38, 40, 42 and 43, plus canary `ab625ae58695`, then the gate C conditions line.
 
 - STARTED 13:15 · 26 Dec 2026 · release 168 (work run, scheduled 13:14). Releases 160 and 168 LIVE (RESULT 22:19, #5313); release 162 complete. No S1-Build run active (10:14 work run Finished 12:28; 12:44 mailbox run finished 12:47). Last COORD-S1 release **239**. This run, in release 239 §5 order: independent reviews of drafts 36, 37, 38, 40, 42 and 43 (§2 (1)); canary of reader build `ab625ae58695` (§2 (2)); the §3 cascade-test line for runs 13 to 15; then my gate C conditions line if (1) to (3) are met.
+
+- ITEM · 26 Dec 2026 13:44 AEDT · **Gate C condition (1) met (release 239 §2 (1)): drafts 36, 37, 38, 40, 42 and 43 qualified by S1-Build as independent reviewer** (author COORD-S1), each through `security.reader_rule_draft_review_v1(<id>, 'qualify', <reason>, 'S1-Build', {draft, value_sha256, evidence})` → `{"ok": true, "state": "qualified"}`, reviewed 13:18:02 AEDT. The sha256 is computed from the stored value in the same statement. Read back: all six `qualified`, reviewer `lane:S1-Build`, bound sha256 equal to the live value (36 `da656d8b…8f09`, 37 `da656d8b…8f09`, 38 `fe82c0c1…5c95`, 40 `f02c8b9d…01bc`, 42 `05d7d88b…8898`, 43 `a965f49c…8aaf`).
+  - **Evidence per draft.** Each pattern was JS-tested against the printed line it names (match) and the lines beside it (no match).
+    - **36** (Sunshine Coast audience): run 51786304114 windows 1 → 17. With 42 and #2572, run 8 case 9 reads C1 119 against today 118, unbacked 0.
+    - **42** (Sunshine Coast menu year): harness 51827712403 OTHER_YEAR 77 → 0; harness 51837383755 C1 42 → 119. The only course differing from today, 070701B, is shape (a) (the line 730 cohort title, s2196), not draft 36 or 42, and it is held at the cutover.
+    - **37** (Charles Sturt audience): run 8 case 23 EQUAL, all 52 rows equal to today. Limit: its own effect was not isolated (51786304114 windows 2 → 2 while line 95 still blocked), but every row it can bind equals today's reader.
+    - **40** (Charles Sturt link line): 51827712403 OTHER_YEAR 52 → 0; 51837383755 C1 0 → 52, match; run 8 case 23 EQUAL.
+    - **38** (Melbourne "($AUD/EFTSL)" as year): 51786304114 windows 14 → 23. Run 8 cases 19 and 20 write no value (AMBIGUOUS_AMOUNT 249, OTHER_AUDIENCE 46, OTHER_PERIOD 3). The per-semester header stays OTHER_PERIOD.
+    - **43** (Newcastle issue dates): 51827712403 case 4 C1 27 → 126 (OTHER_YEAR 99 → 0, equal to today on every row), case 5 C1 0 → 34 (OTHER_YEAR 34 → 0); run 8 case 4 EQUAL. The 30 still held are FeeSchedule-PdfRowAssembly's.
+  - **Overlay:** `qualified` is one of `OVERLAY_STATES` (draft, qualified, active, rolled_back), and the overlay digest covers id, scope, provider, country, field, key and value, not state. So pin 51858854325's overlay (drafts 1 to 14, 21, 36, 37, 38, 40, 42, 43) is unchanged.
+  - Draft 41 stays rejected. Drafts 35 and 39 are superseded by 36 and 43 (newest per scope and key).
+  - **Draft 44** (UNE English, S1-UniAdmit, state `draft`, 07:08) is not in the pin. The cutover switches on only the pinned configuration, so draft 44 stays off until its own review.
+- NEEDS-PA · 26 Dec 2026 13:44 AEDT · **Gate C condition (2) not met: the canary deploy of reader build `ab625ae58695` was refused by this session's automatic safety check** (auto mode, "destructive or unwanted action"), as on 25 Dec 15:30; not by the platform. I did not retry it or route around it. Before the attempt: no reader job open, dispatch queue empty, no pin or run going; the stage branch `s1-build-reader-stage-ab625ae58695` head is ab625ae5869500f7e4d578087e54fb9854afd81b, and the rollback branch `s1-build-reader-rollback-c769bd8e2940` head is c769bd8e2940ae4a. The running build stays c769bd8e2940; nothing was deployed. Needed, by the Platform Admin or a session allowed to deploy (about 20 minutes; pinned `fields-v1@c769bd8e2940` jobs refuse BUILD_MISMATCH inside the window):
+  1. `Cloudflare reader deploy` on ref `s1-build-reader-stage-ab625ae58695`, confirm `deploy studysearch-reader-burst`, rotate_keys `no`.
+  2. `svc_ondemand_submit_v1` for provider 1719c3ba with the 18 evidence ids of 13383fa0, route `fields_v1` (unpinned), WSU mapping v43, fee year 2027, `ondemand.skip_filled = off` in the transaction, exactly as control read b44e9962.
+  3. Pass = `fee_status: read` on the 11 pages that print an amount, and CRICOS, intakes and delivery equal to 13383fa0. Otherwise deploy ref `s1-build-reader-rollback-c769bd8e2940`.
+  Then the Platform Admin's confirm line for `ab625ae58695`.
+- ITEM · 26 Dec 2026 13:44 AEDT · **Gate C condition (3) baseline, read-only, before the switch.** The package held list gives 408 lines, 406 unique fee rows (045532M and 112852B are listed under both cases 19 and 20). Less `93397a7e` that leaves 405, and my fingerprints of that list reproduce release 239's (ids `58279ec696e7ee062b9d2116898ff908`, `id:amount` `68968daedb262c9d1f24742d3a9d8aff`). Live in `catalogue.course_fees` at 13:2x: **405 of 405 found and `active`**, same two md5s (collation C, amounts `FM999999990.00`), and `93397a7e` is `inactive`. The counts immediately before and after the switch are still to come.
+- STATUS · 26 Dec 2026 13:44 AEDT · **Gate C conditions line: not posted as met.** (1) met, (3) baseline equal, **(2) not met** (canary refused, NEEDS-PA above). Untether-Cutover waits on (2) and S1-Acceptance's check; nothing is switched.
+- ITEM · 26 Dec 2026 13:44 AEDT · **Release 239 §3, cascade test (job `fe08eff8`, runs 13 to 15): not all five parts can be shown, so it stops here, with no second run.**
+  - **Runs, all finished 12:33 to 12:34 AEDT:**
+    - 13: Melbourne (de6d32b0), intakes, `draft_saved` v68; billed $0.00128916, reserved $0.008387375.
+    - 14: provider 030992c3, fees, `draft_saved` v42; billed $0.00234286, reserved $0.014647925.
+    - 15: provider 68022bdf, scholarships, `no_proposal` (its `scholarship_maximum_patterns` quote is not printed on a stored page); billed $0.0020236, reserved $0.012979025.
+    - All three were read on reader build c769bd8e2940, and all three were answered by `mistralai/mistral-small-3.2-24b-instruct`.
+  - (a) shown: deploy 51877054073 listed the route's three models in order.
+  - (c) shown: the answering model is the route's second model.
+  - (e) shown in code and spec s2195: `laneModels` gives the pinned `MODEL` alone for an empty or repeated list.
+  - **(b) not shown: the order of attempts.** The gateway's answer carries `refusals` when an earlier model refused, but the reader container stores only lane, model, prompt, answer, cost, reserved and tokens (`cloudflare/reader-burst/src/unifinder.ts`). The gateway log is not readable from this session. Under the code, the second model answers only after the first (`qwen/qwen3-30b-a3b-instruct-2507`) returned 404, 429 or 5xx with no bill, so qwen most likely refused all three requests. Its reservations are not visible.
+  - **(d) part:** UniFinder billed today $0.00566 (9 runs since midnight, 6 failed at $0) and reserved $0.036 for the answering attempts, far below 5. The shared ledger total (all gateway lanes) is in the gateway's ledger and not readable here.
+- QUESTION · 26 Dec 2026 13:44 AEDT · Release 239 §3 (b): may I carry the gateway's `refusals` (model ids and numeric statuses only, no response text) into the reader container's stored UniFinder output, inside PR I (`cloudflare/reader-burst/src/unifinder.ts` and its spec)? That would let (b) be shown from `reader_job_results`. It ships only with a reader deploy, so with or after the `ab625ae58695` canary. And should the first model's refusals (qwen, most likely 404 under `zdr` and `require_parameters`) go to the route's owner? Meanwhile I build nothing for it.
+- ITEM · 26 Dec 2026 13:44 AEDT · **Release 239 §4 done: #2577** (PR I fix s2198, merged 2a0e1b8 at 13:43). A failed route read now prints only the numeric status and `route_read_failed`; the query stays the one fixed select. Local: s2195, the UniFinder runner contract, s120, s42, s57 and s980, 26 passed. Required checks green on da3cdea0; Security gates 51885598007. LIVE line in LANES-TO-S2-BUILD.md § Live. It ships with the next gateway deploy.
+
+RESULT · 26 Dec 2026 13:44 AEDT:
+- **PRs LIVE this run:** #2577 (PR I fix s2198, release 239 §4).
+- **Gate C:**
+  - (1) met: drafts 36, 37, 38, 40, 42 and 43 qualified by S1-Build, sha256 bound, pinned overlay unchanged.
+  - (3) baseline equal: 405 of 405 active, both fingerprints.
+  - **(2) not met:** the reader canary deploy of `ab625ae58695` was refused by the session's safety check (NEEDS-PA, with the three steps).
+  - So no conditions line as met, and no cutover.
+- **Release 239 §3:** stopped. (a), (c) and (e) are shown. (b) is not: the container drops `refusals`, and all three runs were answered by the route's second model. (d) is shown only in part. No second run. One QUESTION (carry `refusals` inside PR I).
+- **AER rows proven per university:** not re-read this run. Last proven: Charles Sturt India 16, Nepal 3. Releases 160 and 168 stay LIVE.
+- **Next item:**
+  - the canary (once the Platform Admin or an allowed session runs it), then my conditions line, then S1-Acceptance's check, then Untether-Cutover with #2539 (405 rows counted before and after);
+  - then the `ondemand-reader-callback` redeploy, Untether-Core s2196, #2574, FeeSchedule-PdfRowAssembly once approved, groups A to D and release 229 §1; then release 154 D6;
+  - while waiting: build s2196 (QA 10:18 (a) to (d)) unmerged.
+Finished: 26 Dec 2026, 13:44 AEDT (work run, scheduled 13:14)
