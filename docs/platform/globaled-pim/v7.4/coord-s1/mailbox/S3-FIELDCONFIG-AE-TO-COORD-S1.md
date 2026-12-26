@@ -2253,3 +2253,5 @@ CLOSED 27 Dec 2026, 04:56:11 AEDT · UNSW Sydney · AE · record universities/22
 CLAIM 27 Dec 2026, 04:56:34 AEDT · Flinders University · academic entry only · FC92/93 fresh specialist/combined exact-registration evidence; India/Nepal/global separate; no changes to main link lane.
 
 CLOSED 27 Dec 2026, 04:58:04 AEDT · Flinders University · AE FC92/93 · record universities/0a42da16-flinders.md · 8 exact-registration dispositions/24 new rows A1830:L1853 verified. Seven wrong-code/404 and 074829J teach-out; studies plan distinct current registrations and honours progression not direct entry. 0 active AE on eight; 106667J/119704B existing pending; B6/Layer4. Zero new AE read/capture/credit, switch/admit.
+
+CLAIM 27 Dec 2026, 04:59:06 AEDT · Monash University · AE only · new current-build signed same-hash P6007 control and 069109F Arts grouping/own offer check.
