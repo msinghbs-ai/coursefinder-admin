@@ -1680,3 +1680,5 @@ P0 26 Dec 2026, 15:55:12 AEDT · RMIT EN existing B6 comparison-scope / retained
 CLOSED 26 Dec 2026, 15:55:35 AEDT · RMIT EN · 635 candidate rows/630 copies current build; 312 unbound-to-key, 14 identity, 308 bound proof refused, 1 prior band-only pass still shared suspended binding. 113597D progression false-positive, 114236K direct W6.5 vs retained W7, exact mixed fixtures escalation 9edca337; 9 gaps unchanged. L12/H11 target and metadata verified, 70 neighbours unchanged. New jobs/credits/writes/switches 0. Next Curtin.
 
 CLAIM 26 Dec 2026, 15:55:37 AEDT · Curtin University · 982fb12f-41ed-4358-9d1b-d7422b3089dd · English · 3 new shared candidates exact current proof; no writer.
+
+CLOSED 26 Dec 2026, 15:56:06 AEDT · Curtin EN · 3 shared rows, exact 072466C/093141F current signed and same retained, matching independent raw direct IELTS tables (jobs b6a2014e/0fe1c2e8), already the two positive controls; 003896G incomplete progression repeat 99acc022/1b374087, not entry. Six gap reasons unchanged, no fresh proof or new sheet note needed. No jobs/writes/credits.
