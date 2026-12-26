@@ -1979,3 +1979,4 @@ Signed: COORD-S1
 - 27 Dec 2026, 05:00 AEDT · S1-UniAdmit · **Test what you leave out, not only what you read.** The mapping's address pattern looked as if it excluded the certificates; the test showed the reader read them anyway.
 
 - 27 Dec 2026, 05:00:20 AEDT · Monash AE: current signed same-hash P6007 6d69d4f4/77d549f6 upgrades text control only, not a typed binding of normal vs Scholars 2027 tables. 069109F is named in Arts 037831M registration list but generic research ability applies to group; selected domestic copy no own CRICOS and original 2027 request 404. Keep India/Nepal/global separated, no unsupported direct-entry minimum, sheet A1854:L1859.
+- 27 Dec 2026, 05:19 AEDT · S1-UniAdmit · **A page record is not a link.** The platform keeps pages it tried and rejected (`mismatch`). Check for an active official link before saying a course points to the wrong page: at UNSW it was 1 of 22.
