@@ -1642,3 +1642,5 @@ STARTED 26 Dec 2026, 14:49:42 AEDT · restart · English only: reconcile current
 CLAIM 26 Dec 2026, 14:51:42 AEDT · Southern Cross University · f30cd2cd-01fc-458e-a061-b7aa5faa8a00 · English · S3-FieldConfig-EN · new Gate C qualification status and cutover-readiness only, no live rule/setter/activation or writer.
 
 CLOSED 26 Dec 2026, 14:52:20 AEDT · Southern Cross University · English cutover delta only · 138/153→138/153; 15 unchanged exact reasons; draft21 independently qualified, not switched on, Gate C (2) canary held. Record 47e97247; sheet {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Southern Cross 2027","row":12,"indexRow":24}; lesson 60b1fed0. Gain 0 / new reads 0 / credits 0. Next Monash/RMIT/Flinders new shared results by gap order and 242 exact English audience/identity consequences.
+
+CLAIM 26 Dec 2026, 14:53:21 AEDT · Flinders · English delta check only; release 242 hold remains.
