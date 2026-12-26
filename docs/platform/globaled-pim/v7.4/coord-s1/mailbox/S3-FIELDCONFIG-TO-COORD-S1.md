@@ -4561,3 +4561,11 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 27 Dec 2026, 03:53:28 AEDT · restart · Flinders: check decisions and verify exact combined-award sources for 074767G, 074789A and 074796B.
+
+## FC-91 · 27 Dec 2026, 03:56:59 AEDT · Flinders combined-award comparisons
+
+- Six official-link gaps retained. Current BLAWLPRHBIRPS and BLLAWHBSC are domestic teach-out and the new CLAWHIR/CLAWHSC registrations already have their own URLs. The remaining variant outcomes and exact evidence are in the [Flinders record](../../universities/0a42da16-flinders.md). Ten new signed reads and six reused, jobs `67ed0d0a`, `ae6219e7`, `28b417b7`. Both consumers agree with the catalogue on six held links and nine retained controls.
+- Coverage before and after: 477 active, 100 links, 175 fees and 298 dated intake gaps. AU53 reader exceptions 34. Two Firecrawl credits, two stored pages and all windows closed. No admissions. Existing 119704B review and Academy release 271 §5 remain pending.
+- Sheet row 800 and AU53 J17 verified, with entry checkpoint through 1805. Lesson recorded.
+
+RESTART LINE: Flinders University | official links, then Academy fees | active fees v41/intakes v39, draft v42 and fee rules 45/46 | 67ed0d0a, ae6219e7, 28b417b7 | pending Layer 4, release 271 §5 and exact remaining links | check 074805F, 074809B, 074815D and 074817B against their own sources and apply only cleared decisions.
