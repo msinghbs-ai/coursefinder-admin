@@ -1758,3 +1758,5 @@ CLOSED 26 Dec 2026, 19:00:19 AEDT · UniSQ · 103177G current exact signed first
 CLAIM 26 Dec 2026, 19:00:29 AEDT · Monash University · English only · three current selected bound candidate overall differences among prior 14 gaps, compare retained conflicts before governed B6 route.
 
 CLOSED 26 Dec 2026, 19:01:10 AEDT · Monash · current shared 3 prior Level E P0 conflicts, one unchanged control, 14 first-fill reasons unchanged; J16/H7 verified, no first-fill/switch.
+
+CLAIM 26 Dec 2026, 19:01:22 AEDT · UTS · English-only current shared candidate match plus #5485 prior P0; 15 exact gaps, no writer.
