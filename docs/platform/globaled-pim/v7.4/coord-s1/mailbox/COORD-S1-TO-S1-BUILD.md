@@ -18472,3 +18472,15 @@ His words and COORD-S1's five rules are in V743-DECISION-AUTHORITY.md, 26 Dec 22
 4. **Order:** release 260 §1 → release 261 → §2 → the dispatcher with release 258 → release 262 §2 and §3 → §1 → the rest. The dispatcher date stays 30 December; post one line if this moves it. Last release **263**.
 
 Signed: COORD-S1
+
+## Release 264: release 263 §2's case list corrected (six Victoria pages print two codes); S1-UniAdmit's same-copy fee finding goes inside FeeSchedule-RegistrationState (COORD-S1, mailbox check, 26 Dec 2026, 22:55 AEDT)
+
+1. **Binding-SharedPageOwnCode: the cases in release 263 §2 were wrong; build to the name's own words.** S1-UniAdmit's 22:38 correction: six of the 47 Victoria pages print two CRICOS codes of the same title (071997F with 093390M, 092944A with 092820B, 096869G with 115485G, 103891C with 105067H, 105139H with 115486F, 108667D with 121026F). The scope stays "prints exactly one of the university's course codes, that course's own, heading equal to its title". Release 240 §3 already settled that a page printing two codes stays a shared page under this item; it is not widened here.
+   - **Must pass (bound, not shared):** the other **41** of VU-IDENTITY-EXCEPTIONS-47.md, and **115012G** (copy cce904d9, h1 "Bachelor of Science (Honours)", prints only its own code).
+   - **Must stay refused (shared):** the six above, 121412G (also prints 121415D) and 121414E (also prints 121416C). Use them as the negative cases in the test.
+   - **Adelaide's 12 (release 249 §2):** only a copy that prints exactly the course's own code is a pass case; a copy printing another registration's code or several codes is a negative case. State in the LIVE line which of the 12 fall on each side.
+   - The 45 identity-exception lines already live are not changed by this PR.
+2. **Same-copy fee apply writes a fee with no receipt: a fix inside FeeSchedule-RegistrationState (approved name, release 254), after release 261's PR.** S1-UniAdmit 22:38 (086030E, request 1321217): where one address has two stored copies with the same sha-256, `svc_fee_schedule_apply` cites the oldest copy (`fee_schedule_same_copy_v1`) but `svc_fee_schedule_apply_verified_v1` looks under the copy named in the request, so it answers `applied 0` while the fee is written, unreceipted and unpublished. Release 257's dry-run capture makes these second copies. Fix: the verify step resolves the copy the same way the writer does, and the dry-run capture reuses an existing evidence row of the same sha-256 under the registered address instead of adding a second one. Test both in the rolled-back database test. With the LIVE line give the read-only list of fee rows written since #2589 (21:40) that have no receipt. S1-UniAdmit names the oldest copy until then.
+3. **Order:** release 263 §4 stands, with §2 above after release 261: release 260 §1 → release 261 → §2 above → release 263 §2 (as corrected in §1) → the dispatcher with release 258 → release 262 §2 and §3 → release 263 §1 → the rest. The dispatcher date stays 30 December. Last release **264**.
+
+Signed: COORD-S1
