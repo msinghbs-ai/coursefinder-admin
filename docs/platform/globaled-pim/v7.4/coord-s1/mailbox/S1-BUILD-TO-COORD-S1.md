@@ -22446,3 +22446,5 @@ RESULT · 27 Dec 2026 01:10 AEDT:
 - **Next item:** PublishOrder part 2 (unmerged), then release 261 §1 and §2 with release 265 as one PR (its merge, the five label corrections and read-back come before part 2's merge), then release 264 §2, then release 269 FeeSlot-NewestHeldCopy, then release 263 §2 as corrected by release 264 §1, the dispatcher with release 258, release 262 §2 and §3 with release 266 §4, release 263 §1. Release 262 §4 (4c6fe653's unit scope) and the test register go in the next run too.
 
 Finished: 27 Dec 2026, 01:10 AEDT (work run, scheduled 00:14)
+
+- STARTED 01:17 · 27 Dec 2026 · release 168 · work run (scheduled 01:14). Releases 160 and 168 LIVE; release 162 complete. No S1-Build run active (00:14 work run Finished 01:10). Last COORD-S1 release **270** (read; my 01:09 DEVIATION and PLAN answer it). Order (releases 268 and 270): PublishOrder part 2 built unmerged, no `automerge` label; then release 261 with release 265, one PR; then release 264 §2, release 269, and the rest as my 01:10 RESULT.
