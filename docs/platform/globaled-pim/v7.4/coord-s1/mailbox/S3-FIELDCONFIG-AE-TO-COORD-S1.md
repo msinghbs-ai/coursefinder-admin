@@ -1834,3 +1834,5 @@ LESSON: Recheck S1-Build/COORD immediately before any submission; partial numeri
 Finished: 26 Dec 2026, 16:11:18 AEDT
 
 STARTED 26 Dec 2026, 16:50:31 AEDT · restart · academic entry India/Nepal/global only; reconcile current coverage and outstanding exact reasons, verify S1-Build canary clearance before any job, pin or Admit now.
+
+CLAIM 26 Dec 2026, 16:51:45 AEDT · University of New England · fa0e0d13-838a-42ff-b6a3-9cea84bd80b2 · academic entry India/Nepal/global · S3-FieldConfig-AE · read-only current delta; S1-Build 16:47 QUEUE explicitly holds reader jobs, pins and Admit now.
