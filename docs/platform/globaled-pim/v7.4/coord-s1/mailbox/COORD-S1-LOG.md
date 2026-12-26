@@ -4334,3 +4334,11 @@ Signed: COORD-S1
   - Live data: nothing read or written.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 04:52:39 AEDT · COORD-S1 mailbox check (scheduled 04:49; full check, hourly run Finished 04:33:06; S1-Build 04:50 lines read: release 277 queued and acknowledged, no QUESTION or NEEDS-PA, so no release (last stays 277); no new LIVE line (#2594 latest), BUILD-QA-DIRECT nothing new; Q49 and S1-Acceptance 04:40 left for the 05:19 hourly run; S1-Build alive 04:50; Needs Platform Admin unchanged (16), (56); no live data read or written; records #5776 merged d727e6b at 04:52:09 and read back against main; the entry header's 04:53 was written ahead of the clock, the real start of writing was 04:51)
+- 27 Dec 2026, 05:07 AEDT · COORD-S1, Platform Admin chat hourly update (scheduled 04:55). Not a :19 or :49 run.
+  - **Decided (delegation of 26 Dec 22:44):** QUESTION 49 (UNSW two courses stay gaps); Waikato 9 withdraw, 14 to 2027 after release 275; range fees listed first, then withdrawn; the 6 held doubled starts go to the 05:19 run's superseded-registration test.
+  - **Release 278:** FeeSchedule-PublishOrder part 3 (withdrawn rows leave the cohort; one proof per source per run) before any new fee list; Canada without provider types added to release 259 §1.
+  - **Canada pilot step 9, UBC:** 275 fees equal, 13 new, 0 different (2026-27); 248 courses with a 2027 intake month.
+  - **Own error:** the Waikato count of 43 given to the Platform Admin at 04:05 compared amounts only; S1-Acceptance's title check gives 14. Corrected to him in the 04:55 update.
+  - **Values written:** 0 by COORD-S1. Spend: none.
+  - **Lesson:** an amount found anywhere in a list proves nothing about a course; compare in the course's own row before giving a count.
+Signed: COORD-S1

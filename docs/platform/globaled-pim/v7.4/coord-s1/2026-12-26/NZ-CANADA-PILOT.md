@@ -347,3 +347,17 @@ Signed: COORD-S1
     - The reader does not apply the address pattern itself: it still read the certificates in the test. **The address list in `fees.companion_pages` is what must keep them out.** I have not set that rule, since it is live configuration. Proposed value, the same as the draft's address pattern: `study\.auckland\.ac\.nz/ords/r/uoa/catalogue/[Pp]rogram\?p5_code=(?!PGCert|GradCert|Cert|BC(?:/|%2F)LLB|DMedSc|MBChB)`
     - All 211 courses have an active official link, which the companion rule needs.
     - **No New Zealand fee can be written this way yet.** The proof step (`d74_container_rows_pages_v1`) takes Australian universities only; that is part of the cutover (T20, #2562).
+
+**Correction to step 8, 27 Dec 2026:** the amount-only count (43 of 59) was unsafe. S1-Acceptance checked title by title at 04:40: 14 rows are the 2027 fee, none is the 2026 fee, 45 are not proved. Use `acceptance/WAIKATO-2027-YEAR-CHECK.md`.
+
+## Step 9, University of British Columbia, graduate programmes (27 Dec 2026, 05:07 AEDT)
+- Draft mapping v1 (starts only). Jobs f1f510ac and acba9477 (text, 539 pages) and 295b449f (fields, 328 of 328). Stored pages (5 October to 1 December), $0, nothing written, nothing switched on. 328 of the 539 pages are the graduate school's programme pages; the rest are faculty and calendar pages, not read here.
+- **View:** one page prints Canadian and international side by side, each under its own column. No doubt about audience.
+- **Match:** 323 of 328 pages name exactly one course by the official link's address; none is shared.
+- **Fees: 288 pages print an international tuition per year. 275 equal live, 13 are new, 0 differ.** The page prints no year; it is the current 2026-27 figure and says it rises 2 to 5 per cent a year. Live holds them as 2026, which is right. **None is written as 2027.** No fee pattern was saved (check C32).
+- **Starts: 270 pages print a 2027 intake with its month and year ("September 2027 Intake"), 248 courses.** Live holds these courses with a month and no year. No day is printed: the day needs UBC's own 2027 term dates.
+- **Also printed, not read yet:** separate application deadlines for international applicants, and English scores.
+- **Not provable yet:** the D74 proof refuses every Canadian provider, because none has a type and the type rules know only the Australian and New Zealand registers. Added to release 259 §1 by release 278 §3.
+- **Next:** Conestoga College (diplomas), then a UBC term date and the undergraduate programmes.
+
+Signed: COORD-S1
