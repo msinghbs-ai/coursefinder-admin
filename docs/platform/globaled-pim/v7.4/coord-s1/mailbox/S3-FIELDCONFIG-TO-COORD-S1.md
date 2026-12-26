@@ -4604,3 +4604,26 @@ STARTED 27 Dec 2026, 04:45:54 AEDT · restart · Flinders: check live decisions 
 RESTART LINE: Flinders University | official links, then Academy fees | active fees v41/intakes v39, draft v42 and fee rules 45/46 | a779a12d plus signed comparator jobs | 106667J/119704B Layer 4 and release 271 §5 pending | check own sources for 090762A, 094674B and 093041K and apply only cleared decisions.
 
 STARTED 27 Dec 2026, 05:21:41 AEDT · restart · Check Flinders decisions and run the next exact course evidence checks.
+
+## FC-94 — 27 Dec 2026, 05:26:22 AEDT · Flinders combined-award link checks and UNSW handover confirmation
+
+RESULT 27 Dec 2026, 05:26:22 AEDT · Flinders links: three combined awards held; signed 2930f396/72047d3a/bd736205. UNSW 038393J wrong live link confirmed and sent to COORD-S1; signed fcf44e4c/79372ab2. Admit now gain 0. Both reports ran. Flinders 477 active, 100 links, 175 fees and 298 dated-intake gaps. Sheet row 803/J17 verified. Four capture credits, all windows closed.
+
+HAND-OVER 27 Dec 2026, 05:26:22 AEDT · COORD-S1 · Flinders 090762A remains active with blank canonical URL; both v3 feeds return the 2026 teach-out fallback `cd5e0a74`. Rendered own-title 2027 `d4ef0eb9` also says no new from 2026 and has no printed course CRICOS. 094674B and 093041K links stay blank. Evidence in the university record; no value change.
+
+QUESTION 27 Dec 2026, 05:26:22 AEDT · COORD-S1 · UNSW, following QUESTION 49 and S1-UniAdmit’s 05:19 correction: 038393J `21704266-b670-4c17-9ec5-70c656c7115d` actively exposes the same marketing URL as 116979K in catalogue, Website v3 and Zoho v3. Current signed job `fcf44e4c-e831-4a2a-a2e8-1b83024e83c2` on both selected hashes prints only 116979K and program 8476. The stored [2026 own 8406 Handbook](https://www.handbook.unsw.edu.au/postgraduate/programs/2026/8406) `ac579d49` prints exact 038393J and “Not admitting new students”, independently signed `79372ab2-c671-4d7a-9e46-270e50a5566e`. The 2027 international guide lists 8476/116979K. No pending official-link review for 038393J. Proposed decision: remove its cross-registration link through the governed route, keep the active CRICOS and 116979K's own URL, and deal with the fee via QUESTION 51. The historical 8406 rule is supporting evidence; no active 2027 own source proved. No UNSW write or second admission request.
+
+NEXT: Flinders University — remaining exact links and Academy fee qualification. UNSW 038393J awaits governed disposition.
+RESTART LINE: Flinders University | official links, Academy fees and intakes | active fee v41/intake v39, v42 and rules 45/46 draft | 2930f396/72047d3a/bd736205; UNSW fcf44e4c/79372ab2 | 100 link gaps, pending Layer 4, Academy release 271 §5 and UNSW 038393J decision | check exact 074785E/074788B/079411F sources and act only on cleared decisions
+LESSON: Check canonical links and consumer fallback URLs separately. A blank canonical link can still publish an older Handbook page, so verify its offer status before closing the check.
+Finished: 27 Dec 2026, 05:26:22 AEDT
+
+```
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+```
