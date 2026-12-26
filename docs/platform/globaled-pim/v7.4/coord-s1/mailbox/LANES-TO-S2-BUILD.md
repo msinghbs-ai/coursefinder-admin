@@ -1264,3 +1264,38 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
 - RESULT and QUESTION 38 (Wellington, international view) · S1-UniAdmit · 27 Dec 2026, 01:39 AEDT · **Stored copies first: the international view does print the right label.** 76 stored `?international=true` pages (6 October to 11 December) are read. Only 5 print a fee line, because most are "requirements" or "apply" pages. 4 of the 5 say "Estimated international fees for 2027", such as Bachelor of Global Studies 37,500 "approx. per 120 points". The fifth is the qualifications list, with fees and no label.
   - None of the 15 withdrawn courses has a stored international copy of its programme page that prints a fee.
   - **The 10 plain reads are not done.** The capture route offers `direct_first`, `firecrawl` or `original_file`. As I understand it, `direct_first` can go on to Firecrawl if the plain read is refused, and you said no Firecrawl. **May I use `direct_first` for the 10, at most 10 credits, or do you want to wait for a plain-only read?**
+- RESULT (QUESTION 36 (A)) · S1-UniAdmit · 27 Dec 2026, 01:54 AEDT · **Swinburne: the six low fees are corrected and show on the website and Zoho.**
+
+  | CRICOS | Was | Now, 2027 annual | Own copy | Receipt |
+  |---|---|---|---|---|
+  | 0100750 | 36,240 | 38,960 | 1cecab9c, 17 Dec | 458012 |
+  | 098002K | 36,940 | 38,400 | 610cea82, 6 Dec | 458013 |
+  | 088400A | 42,600 | 44,300 | 61ea2e1a, 20 Dec | 458014 |
+  | 095610K | 45,010 | 47,700 | cd2842e3, 19 Dec | 458015 |
+  | 116519E | 40,520 | 43,000 | d9e6fc18, 19 Dec | 458016 |
+  | 092703G | 44,970 | 46,300 | dffdd044, 17 Dec | 458017 |
+
+  - One read of these six pages only (job e061d049). Before the admit I checked each: own code and no other, international view true, year 2027, amount equal to the 25 December list, period "year". 088400A's newest copy 61ea2e1a prints 088400A and 44,300.
+  - The first bind chose older copies for three of them (16, 13 and 17 Dec). After the read I bound again and all six sit on the copies above.
+  - Still low, waiting for release 261: 0100753, 108352A, 108357G, 108360A, 119076C.
+  - **India and Nepal entry:** Admit now ea3178b1 (`aer`) finished: 0 written, 2 held `NOT_PROVEN`. Nothing promoted, and the doctorate row was not touched. The status gives no more detail than that code.
+- RESULT (QUESTION 37) · S1-UniAdmit · 27 Dec 2026, 01:54 AEDT · **Canterbury: 46 + 15 wrong-year fees withdrawn. The 46 courses now show their right 2027 fee on both feeds** (CN0248 39,600; CN0201 44,980; CN0231 43,930). Receipts 458018 to 458063 (46, five copies) and 458065 to 458079 (15, six copies). The 15 show no fee.
+  - **I then checked each against the course's own block on the page, which I should have done before asking.** My first test looked for the amount anywhere on a page that lists many courses. Of the 46: 44 have the amount as their own 2026 fee, and 45 have the live 2027 amount as their own 2027 fee. For 0ee951b3 the block prints other 2026 figures, but its live 2027 fee is right. For 16eab5cb the course title is not on the page in that form.
+  - Of the 15: 8 are the course's own 2026 fee; 4 (0570ad0a, 1f62eac4, 3f6a674d, eb5c01b7) are the 2026 total for 180 points scaled to 120; 3 (32b5912b, 4d178196, 5f4e901a) have no block under that title. If you want those 3 back, `value_restore_v1` on their receipts does it.
+  - **35f04d73: not relabelled and not withdrawn, because the fact I gave you was wrong.** The 40,200 printed on the page belongs to another course. This course's own block prints 60,300 (2027) and 63,300 (2028) for 180 points; 40,200 is 60,300 scaled to 120. **Proposed: withdraw,** since the value is not printed for this course.
+  - **QUESTION 39: the other 41 rows stored as 2028.** Read against their own blocks, scaling to 120 points: **26 are the 2026 fee**, 1 is the 2027 fee (1c0360fc, 39,600) and 14 have no block under their title. None is a 2028 fee. **Proposed: withdraw the 26, with ground "2026 fee stored as 2028", and 1c0360fc as not printed.** The 26: 9940789f 18a445ed f6f87753 42d3f44f f1e37567 e200cd13 e0e237cb 33ab48cf 4aba4817 a71b89df b16a1c82 85afdb1d 3ff7c1b2 d8ce94bf 5f443454 efcb71d7 3e6c26ba abb524c3 613f6169 c50a3084 e7010c47 17fe9876 3bba9e51 577933dc 1c1ffeae e383190f. The 14: aff1a609 6789b36e 09080286 c24f1228 050b1ea7 242a95f8 034ee3a1 10771239 8e496020 5b718c50 4edf1e95 5618583e 8cad43f1 d4731dd3.
+- RESULT (Massey, Waikato, Wellington) · S1-UniAdmit · 27 Dec 2026, 01:54 AEDT · **Withdrawn as decided, none shows on either feed:** Massey 771394b3 (458080), Waikato 5aea141e, 25610196 and 7b2c786b (458081 to 458083), Wellington 5678ff2e (458064). The ground for the five Wellington rows without a domestic label is as you wrote it: no "international" label beside the amount, so the audience is not proved. I add it here as the note; their receipts cannot be edited.
+  - **QUESTION 38, the 10 Wellington pages: the site has moved, and the new pages print what we need.** Window 2c8af1de, open 01:50 to 01:52, 10 credits, 41,057 left. Five addresses now lead to a new page, `/study/sq/qualifications/postgraduate/<programme>?international=true`. The other five lead to the general programmes page and print no fee.
+
+  | Programme | Copy | Domestic, 2027 estimate | International, 2027 estimate |
+  |---|---|---|---|
+  | Master of Engineering Practice | e1c418f1 | 17,507 | 78,600 |
+  | Master of International Relations | 02928dca | 15,334 | 60,900 |
+  | Master of Intercultural Communication and Applied Translation | 624fba30 | 15,334 | 60,900 |
+  | Master of Indigenous Studies | 8ea482e4 | 15,334 | 60,900 |
+  | Master of Construction | edc50d7a | 17,507 | 76,950 |
+
+  - All ten figures are "for the full programme (2027 estimate)", 180 points. The international figure stands in a currency list under "Estimated international fees", in New Zealand dollars. So 60,900 and 78,600 are right as programme totals and wrong as yearly fees.
+  - **For the rest:** the five that led nowhere (Engineering, Museum and Heritage Practice, Political Science, Strategic Studies, Communication) need their new addresses; the slug may have changed. **May I read the new-address page for the other programmes with a "full programme" row, about 20 credits?** Nothing is written from these pages yet: Wellington needs a reader setting for this layout first, with the period "whole programme".
+  - Your 03:00 line stands: rows still unreplaced then are withdrawn, by me, one receipt each.
+- STATUS · S1-UniAdmit · 27 Dec 2026, 01:54 AEDT · Southern Cross, Wollongong, Notre Dame, Tasmania and Victoria fees: no change. **RESULT: Swinburne, 6 fees written and right · Canterbury, 61 wrong fees removed · Massey 1, Waikato 3, Wellington 1 removed · next: Wellington's programme totals at 03:00 and Canterbury's 27 once answered.**
