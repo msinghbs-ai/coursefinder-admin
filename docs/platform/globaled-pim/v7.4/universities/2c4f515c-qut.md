@@ -186,3 +186,23 @@ CLOSED 21 Dec 2026, 16:12:09 AEDT · QUT · academic entry · gain 0 (first fill
 | 114470M | a043bb49-906a-40bf-ae17-49f83ede8115 | identity / Layer 4 | 57712c00 | Signed replacement 116995K Engineering/Master Data Science, not 114470M. No transfer. |
 
 Owners: main FieldConfig/Layer 4 for 11 exact registration gaps; COORD/Build B3 for 3 no-fixed-numeric outcome recording; COORD/Build B6 and 94(a)/(d)/101 §1 for 103173M link/variant aggregation and complete typed proof. Sheet read back QUT 2027 A606:L620 and E12:L12, QUT entry 2027 A810:L824 and Field Configuration AU53 H13. No visual QA claim. No replay of prior failed 403/404; re-open when exact current source or B6 LIVE.
+
+## S3-FieldConfig-EN · 26 Dec 2026, 12:00:40 AEDT · current stored-first English delta
+
+26 Dec 2026, 12:00:40 AEDT · EN stored-first delta: 294 active / 279 non-null overall / 15 missing; same 15 exact code/UUID reasons (11 identity/source, 3 verified no fixed numeric, 1 source-positive 103173M incomplete typed). 208 new D74 rows/207 copies, 179 active courses in join, 207 exact; 207 incomplete, sole full 096570E same O6.5/all6 as retained and unbound though singleton-indexed. No first-fill, no 5-positive set. Nine bound gap records current same-hash raw IELTS null, only 3 exact own code (no fixed numeric). 103173M generic chooser still null; six variant prior O7.5 L/S8 R/W7 source proves but not complete typed; preserve parent. Fees/intakes v16, English off; AU53 hold and B6. No capture/AI/new job/writes.
+
+All 15 exact current gap keys matched prior 21 Dec EN manifest by code and UUID, no changed reason; six lack a bound page, eleven lack canonical URL. Current signed 9 bound copies job IDs and hashes below, each international view true but only 3 own code and no raw IELTS. Generic chooser 103173M has no exact code, preserve its linked own-code variants; do not arbitrarily choose major or infer minima. No new typed gap candidates. No changed lifecycle or sibling write. Current retained exact candidate 096570E D74 #115765, evidence 630d53c2-a149-44b7-863d-6407f5dfac0d, hash 35f561fc30ee35babb7e251a57274f51aae88c103155bdffa6fd602b6ae8722b, fields job 6bca5f92-d9bd-471f-8c7b-a91e17fefb27: source quote "IELTS Academic / One Skill Retake Overall 6.5 Listening 6 Reading 6 Writing 6 Speaking 6", raw and typed same four bands/all6 and O6.5 as native 737219a8-8f1c-4062-bfdd-90e2ba56aa28. This is one independent existing control, not first-fill, exact singleton indexed but not bound. No draft, qualification, rule save, rebind or admission under hold.
+
+| CRICOS | Bound evidence | SHA256 | Signed fields job | Codes | IELTS |
+|---|---|---|---|---|---|
+| 0100530 | 64b75561-4b4d-44be-8b45-d42c023ff357 | f551e9d27848d8606112140a6af771dc96036131355c84a57f5a947d0d0d904e | c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | [] | null |
+| 0100531 | 257edb32-589d-4ba5-bd51-e2eb5b452971 | 90b72e4e39d40e8be5f282bb7e1a553e8d4cd7ac18987104fb188cdf3f4d1cb1 | c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | [] | null |
+| 062077K | 8d121a44-30fa-41ad-90d1-66238e652f20 | c9054399a9c0105b0666f6cbf8f9425bf7fa29706a833dec440a641dee77b93e | c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | ["062077K"] | null |
+| 096698M | 6e432d98-6695-4ea3-ab0b-ec3adcca174a | 318d4bcc89dfe29233b020122d1ce532a4c57a6a5d40db7bb8acabe06f0eb5e7 | c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | ["096698M"] | null |
+| 096699K | 518c94f7-9c11-4df5-86d3-34b06b3b10bf | 1e72a0203df83a4ebaa812f5885edd60bacc1a6c8dd74f4efc297c3c2479cf7a | c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | ["096699K"] | null |
+| 103171B | 6fa42495-5f97-4072-afbc-5e71bddc805e | cc2b2a2ebf81cd2af1cc75dd952ac7d05ed716b67b2ab31ee0c90476ff360867 | c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | [] | null |
+| 103173M | 6245d0a0-782c-427b-8478-d8a7cad8e20f | b556af6508f2e6993c56e91b5176a53a6fd254a4047424152db47467dfad0e04 | c8d8adb7-bcfb-4df3-9733-2f715d65192d | [] | null |
+| 103174K | 8ffbb99e-976a-442e-8b24-fb43f16c32ff | d8bf99986a15021c339b38e83bf83e85bc83bcbb8a292b1d5ae9d133f0608bd1 | c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | [] | null |
+| 114462M | c722f394-c710-4dc8-a353-cab84fcffe27 | 274788fcb173cfabbe7744f71d1a352f329f2d421c67d97025cf094f1945961c | c5a6f7ab-afb1-41b5-af55-397ca84fcbfc | [] | null |
+
+Retain prior sources and owners per exact 15-key ledger. Resume B6/94(a)/(d)/B3 and governed exact binding/variant aggregation once live. Native register L12/H13 only.
