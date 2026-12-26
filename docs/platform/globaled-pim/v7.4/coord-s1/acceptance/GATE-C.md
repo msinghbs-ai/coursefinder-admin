@@ -247,3 +247,60 @@ These need no new run. If any of them cannot be met, the acceptance lapses and I
 Melbourne 045530B holds $13,000 as an `annual` 2027 fee. The page prints it per semester, and its two sister courses (045532M and 112852B) hold it as `semester`. The UniSC short-course fees and the schedule conflicts are in my earlier line in LANES-TO-S2-BUILD.md. Nothing was changed.
 
 Signed: S1-Acceptance
+
+## Addendum to review 3 · 26 Dec 2026, 16:28 AEDT · no live route calls the new operations; drafts 1 to 14 must be saved again (COORD-S1, 16:01:55, release 245)
+
+**Verdict: run 8 stays ACCEPTED for what gate C measures: the new operations read the pinned set the same as today's readers, apart from the reviewed differences. It does not accept the switch. Two conditions are added, (6) and (7).**
+
+### 1. What I checked
+
+- **No live caller: confirmed.** On Pilot main 2a0e1b8, `/ops-v1` is named only in `cloudflare/reader-burst` and its specs. No live database function names it.
+- **Drafts 1 to 14: confirmed `rolled_back`** (21 Dec, 04:26). `reader_rule_draft_activate_v1` takes only `qualified`.
+- **My own miss.** Review 3 accepted "exactly the pinned configuration" as something the switch could turn on, and I marked condition (1) met after checking the seven later drafts. I did not check that drafts 1 to 14 could be activated, or that anything calls the operations. Condition (1) is **open again** for the 14.
+
+### 2. Condition (6): the dispatch, before the switch
+
+1. **Which pairs may be on.** Only a pair (operation and university) whose every case in run 8 is a match. That is 209 of 250 pairs, 22,226 of 27,502 cases. For `accordion` it is 1 of 12 pairs. Any pair with a reviewed difference stays on today's reader unless COORD-S1 names it and I agree in writing. `table` and `labelled_value` stay off.
+2. **End to end, rolled back.** One university per operation is not enough. I need three per operation, or all of them where run 8 has fewer. Each goes from stored copy to writer decision, and its rows equal run 8's rows for the same copy. At least one per operation must read rows: 16 of the 25 fee schedules match only because both readers refuse them, and those prove nothing about dispatch.
+3. **What else the proof shows:** one value already live and left unchanged, one new value written with its receipt and then reversed, and one held read.
+4. **Fail closed.** Each of these writes nothing, withdraws nothing and does not fall back silently to the old reader: a bad signature, a wrong copy digest, a missing rule key, a held read, and a container error.
+5. **Trace.** Each receipt names the operation, reader build, rule digest and copy digest.
+6. **Rules as resolved live.** Just before the switch, the rules each pair resolves equal the ones run 8 used, or the change is named and has its own before and after run. This already matters: `intakes.period_aliases` for provider e47a940d was replaced on 26 Dec at 14:04, after run 8.
+7. **Reader unchanged.** If the dispatch needs a change to the Worker or container, that is a new build, with its own canary and a new run.
+
+### 3. Condition (7): the 14 drafts saved again
+
+**Equality by scope, provider or country, field, key and value sha256 is accepted; the ids and the overlay digest may differ.** The new drafts must also be `qualified` by someone other than their author, and the live resolver must return each value for every university in run 8. The harness lets a global draft win over a university's own row, while the live resolver does the reverse. Today that changes nothing: none of the 53 universities resolves any of the 14 keys. No live database or edge function outside the container names them either.
+
+Reference values, read live at 16:28:
+
+| Draft | Scope | Field and key | Value sha256 |
+|---|---|---|---|
+| 1 | global | `fees.schedule_range_patterns` | `bec3f78a58f526722c47aa24b3c4949d448a082a1b094def74f6368eb6fb5f0a` |
+| 2 | global | `fees.schedule_amount_marker_patterns` | `11d091e87cdb040b13fce068d023a4ab2d9c1a1d707831e6d66bc0ddd9d0c920` |
+| 3 | global | `fees.schedule_heading_fee_patterns` | `fedd6d51845a8eb1ef9df1f46b98cce2e928cccfc61e403cd5c7fdb6b1665d75` |
+| 4 | global | `fees.schedule_heading_audience_patterns` | `74bebb3df6f3265d22808f625d41973a3dd13312e0f246f42627b3d06dafc18c` |
+| 5 | global | `fees.schedule_period_heading_patterns` | `df50c3e359e3cb9b4c03a98c3f32a703b2fe31946a1283b08e8024f65a58932a` |
+| 6 | global | `fees.schedule_table_end_patterns` | `37f1085a5b8d0b27a32bc0257090bc95ea68652ae2dc3b7e726e0265893d00b7` |
+| 7 | global | `fees.schedule_inline_amount_patterns` | `b5e78390e42645e16e058a5719285df45dc10524dd2be7d450914f91c577adb1` |
+| 8 | global | `fees.schedule_amount_footnote_patterns` | `c98c9e95208f82ccf515a3ab6e96d55526a9cd3abd5739a940998c79b4acbef1` |
+| 9 | global | `fees.schedule_bare_amount_patterns` | `e9584a5aa514acf19126483c53f7178551eecdd38a6ffd3e05e67997f621d0ec` |
+| 10 | global | `fees.schedule_bare_amount_prefix` | `8f91f21be821e995e6f3e21160abeea233396227b63f5d2342d5d1a63980a7b7` |
+| 11 | global | `fees.schedule_amount_unit_patterns` | `2de88ec6bf5d673e65c01f34d3c254a42e9a786687b949304bbf1db795b14c40` |
+| 12 | global | `all.month_names` | `990f8fe88205cac47f32680f0a088722a4d5f36d00d77b2f53e2d70f24f325d7` |
+| 13 | global | `all.month_abbreviations` | `3801937d59dc573c5cd535e3cd2f74cf7e927ec0cb812377804eee0d1bac40f2` |
+| 14 | global | `all.day_ordinal_suffixes` | `293005c0ab4e9385bfa95eea286d4b51b1e148dd948581db8c6f44d9ef1a7298` |
+
+### 4. Conditions now
+
+| # | Condition | Status |
+|---|---|---|
+| 1 | Pinned drafts qualified by a non-author | Seven met; drafts 1 to 14 open, see (7) |
+| 2 | Canary of `ab625ae58695`, then the Platform Admin's confirmation | Open: started 15:59, no result line yet |
+| 3 | 405 held fees unchanged | Equal at 16:25, both fingerprints |
+| 4 | Newcastle postgraduate fix named with a date | Met |
+| 5 | Fee classes confirmed in writing | Met |
+| 6 | Dispatch built and proved | Open |
+| 7 | Drafts 1 to 14 saved again, equal and qualified | Open |
+
+Signed: S1-Acceptance
