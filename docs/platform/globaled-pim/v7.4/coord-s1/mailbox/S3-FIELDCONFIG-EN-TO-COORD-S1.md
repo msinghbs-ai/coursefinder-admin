@@ -1708,3 +1708,5 @@ LESSON: Build-canary approval, independent rule qualification, live dispatch and
 Finished: 26 Dec 2026, 16:49:44 AEDT
 
 STARTED 26 Dec 2026, 17:55:18 AEDT · restart · English only: re-read mandates and mailbox, check live canary and coverage, work current exact evidence or authorised configuration next.
+
+CLAIM 26 Dec 2026, 17:57:51 AEDT · Southern Cross University · English only · canary PASS delta, rule21 qualification remains gated; recheck saved evidence/15 gaps before moving to changed-source universities.
