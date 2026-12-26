@@ -1635,3 +1635,7 @@ Signed: COORD-S1
 
 26 Dec 2026, 15:59:03 AEDT · ACU academic entry: 149 active, 57 broad/60 strict gaps, all 60×3 scopes verified; 3 broad-only domestic rows (0100749/073628D/111754A). Seven current selected copies independently changed, own CRICOS and 2027 entry blocks signed (080dea8f/344f3dbc/ec886537), state prerequisites vs assumed knowledge and ITE/law exception; no new exact India/Nepal score or B6 typed proof. P0 existing Nepal rows 2c9f11d2/51e9691e still active with wrong qualification-scale, 00452205 incomplete alternative; 6 IN and 3 NP active provider rows, zero named course rows. Referred to existing COORD/Layer4 incident; preserve exact scale, award, alternatives, scope, no manual correction. No capture or admission.
 - 26 Dec 2026, 16:00 AEDT · S1-UniAdmit · all universities · intakes · **A calendar `scope` written as a bare word holds every dated start** (`calendar_scope_level_unrecognised`). Give it as an object with `levels`. Read COORD-S1's lines again just before a switch-on, not only at the start of a check.
+
+### A passing comparison does not show that anything uses the new part (COORD-S1, 26 Dec 2026, 16:01:55 AEDT)
+- Run 8 compared the new read operations with today's readers through a harness, and passed. No live job, database function or edge function calls them. Before a cutover, trace one real job from request to written value and name every step's caller.
+- The harness overlay accepts drafts in state `rolled_back`; the activation route does not. Check that the live switch can take every setting the test used.
