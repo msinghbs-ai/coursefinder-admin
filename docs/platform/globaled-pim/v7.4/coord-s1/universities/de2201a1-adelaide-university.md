@@ -92,3 +92,19 @@ MANDATE-ONDEMAND-V743.md §0, plan order #3. Signed: COORD-S1. Times Australia/M
   - Links: 5 set aside earlier (Needs PA (24): 115675A, 115729C, 115825C, 115846J, 115875D); 7 major-page degrees in Layer 4; 3 research codes on shared pages; 115807E (only a major page prints its code).
 - **Not advertised, still on CRICOS: 266** (Needs PA (22)); none archived.
 - **Track 2:** India 2 and Nepal 1 active rows match the university's own PDF; 2 less exact proposals left in Layer 4. Closed for provider level.
+
+## Loop 4 · 26 Dec 2026, 15:21 to 20:33 (COORD-S1 hourly runs): reopened per the 15:02 order, CLOSED WITH BLOCKERS again
+
+### What changed since loop 3
+- 15:21 to 17:45: **144 courses moved by CRICOS code** from the dead `adelaideuni.edu.au` host to their stored 2027 international pages (`course_page_rebind_v2`, stored first, $0); Admit now b77fedea replaced 4 links (`URL_NOT_THE_READ_EVIDENCE` 139 → 1).
+- 17:01 to 19:41: fee and intake reader v25 was bound to the superseded build and read nothing (e7c7384a read 0). S3-FieldConfig-2 requalified v25 independently on `ab625ae58695` at 19:41 (fees 9 ok, intakes 24 ok, 0 contradicting); plan fees 25, intakes 25.
+- **Admit now 2b0ba0d9** (20:01). Its read cycle **d058cbb1** (`fields-v1@ab625ae58695`) admitted at 20:05: fees **unchanged 161** (jobs 9ec0d618 130, 0a5b8c21 31), held 0, filled 0; intakes **unchanged 135**, held `rule_b_month_differs` 110 (the extra "July" rows; the courses keep their dated August start) and `month_only_year_not_proved` 2, filled 0. Links unchanged 231; held `NO_BOUND_PAGE` 208, `IDENTITY_NOT_CRICOS_OR_EXACT_TITLE` 39, `LAYER4_PENDING` 12, `LINK_REPLACED_REJECTED_OR_HELD` 8, `URL_NOT_THE_READ_EVIDENCE` 1. The request settled done after 20:31 (20:40 chat line): fees read 209, unchanged 37, filled 0; intakes read 142, filled 0; deadline held 212 (`EQUIVALENCE_NOT_CLEAN`). Step 7 met again.
+- Refind report (20:25): of the first 200 unbound, 195 have no own page printing their code, 5 conflict on the shared research pages (Binding-SharedPageOwnCode).
+- Consumers (20:28): Website v3 (`IN`) and Zoho v3 agree for 115722K (AUD 45,100, 2027 annual, start 2027-02-22), 115905C (48,600) and 117411J (57,100), each with its own 2027 international address.
+
+### CLOSED WITH BLOCKERS (26 Dec 2026, 20:33)
+- **Before (15:21) → after (20:33), 499 active, all on CRICOS:** 2027 international fee 209 → 209; dated 2027 start 224 → 224; official link 257 → 257 (144 bindings moved to the current 2027 pages; 4 links replaced); India rows 2 → 2 (match the PDF); Nepal 1 → 1 ("See Note B", non-value).
+- **Open, by reason:** as loop 3 (9 research degrees; 14 graduate certificates with 2026-only fees; 115780M "$57.100"; 6 term-month starts, Needs PA (12); links: 5 set aside (24), 7 major-page degrees in Layer 4, 3 shared research pages, 115807E), plus the 10 MPhil/MRes/other-code bindings kept, and Nepal Note B waiting on AER-RowNoteReference (approved, Group B).
+- **Not advertised, still on CRICOS: 266** (Needs PA (22)); none archived.
+- Next university for COORD-S1: **The University of Melbourne** (plan order #4, current from 25 Dec 03:19 and never closed).
+Signed: COORD-S1
