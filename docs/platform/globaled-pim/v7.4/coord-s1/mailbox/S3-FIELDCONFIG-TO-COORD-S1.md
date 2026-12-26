@@ -4436,3 +4436,5 @@ HAND-OVER 26 Dec 2026, 23:59:26 AEDT · COORD-S1 · 058296M (BF c6dacb0f) and 03
 
 RESTART LINE: Flinders University | links, Academy fees and intakes | active fee v41/intake v39, draft v42 and fee rules 45/46 | HBSAR 09120933/e95cd6a9, request 52d07413, receipt 457753 | 100 link gaps, Layer4-DelegatedDecision and Academy review | retain verified HBSAR; continue exact own sources and apply only cleared decisions before closure and UTS
 LESSON: A renamed title on an internal-transfer page does not identify a new CRICOS registration. Read the signed own course code and keep transfer dates separate from general international admissions.
+
+STARTED 27 Dec 2026, 00:26:11 AEDT · restart · Recheck Flinders decisions and advance exact remaining 2027 course fields.
