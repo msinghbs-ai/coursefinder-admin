@@ -1487,3 +1487,5 @@ STARTED 26 Dec 2026, 12:52:27 AEDT · restart · fresh mandates and live English
 CLAIM 26 Dec 2026, 12:54:33 AEDT · SAE University College · 141c895b-9fd5-4c10-9427-bf457593de37 · English only · S3-FieldConfig-EN · 15 live missing; review 16 changed shared candidates and exact prior reasons under release 232; no English write before cutover.
 
 CLOSED 26 Dec 2026, 12:56:09 AEDT · SAE University College · English delta only (NOT delivery complete) · 42/57; 15 exact gap reasons unchanged; 16 bound current same-retained controls 22c66d41, four full proof 12 flag-failed, no singleton, no first-fill or conflict. v13 saved 8/8 remains held; fees/intakes v12 unchanged. 3a7d726c218215e55727f1d0f13aa34ee84a7d9e; sheet L12/H40 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"SAE 2027","row":12,"indexRow":40}; lesson 144f6ad7e8748ab96b734f596a0bc47a5df523dd. 0 new read/capture/AI/admit or switch.
+
+CLAIM 26 Dec 2026, 12:56:26 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English only · 15 post-checkpoint shared D74 rows; narrowly reopen material delta, no repeat old evidence/English writes.
