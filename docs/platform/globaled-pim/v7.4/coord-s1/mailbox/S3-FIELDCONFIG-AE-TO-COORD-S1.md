@@ -1741,3 +1741,10 @@ CLOSED 26 Dec 2026, 14:08:55 AEDT · UTS academic entry delta · 356 active | br
 RESTART LINE: UTS | academic entry IN/NP/global | v35 draft | 0844db55, a6473fb0, 49ec6d0c | B6 exact course typed route; identity/compound scope | Newcastle academic entry next (lane order).
 
 CLAIM 26 Dec 2026, 14:09:45 AEDT · Newcastle (1822b40a) · academic entry only · next live AU53 gap priority; reconcile accepted AE-84 exact keys and current signed South Asia/ROW source, B6 gate hold.
+
+CLOSED 26 Dec 2026, 14:11:30 AEDT · Newcastle AE delta · 247 active | 117 broad and 159 strict all/international missing; all 159 exact current keys matched previous AE-84 and separate India/Nepal/Global 741 register rows verified; India 247 / Nepal 247 course-specific gaps | provider policy job b3d5857a 1/1 c769bd8e2940 mapped 0/no HTML table | 2027 South Asia/ROW 54 exact course matrix rows held B6 exact course/board grid | 165 retained digest unchanged | no activation/admission, 0 capture credits | sheet Newcastle entry 2027 A1415:L1415 readback exact, main F18/index D4/G4 verified | record 92c26643, lesson be8ae6e8.
+RESULT: UWA, QUT, UTS and Newcastle academic entry gap delta reconciled; 57 new stored read results, 0 Firecrawl/AI credits, 0 admission gain; current B6 exact course route/Gate C remains held. QUT 0101676 P0 sent Build/COORD, no direct withdrawal. Fresh opening FIELD-COVERAGE-ALL 53 universities / 11193 active courses / 5618 broad missing; this is not all AU53 new clearance.
+NEXT: Victoria University academic entry, then Torrens if live gap order unchanged.
+RESTART LINE: Newcastle | academic entry India/Nepal/global | no active entry pointer / no new draft | b3d5857a-5f8e-464c-8796-f61aaf4933bc | B6 exact course-by-board route & strict qualification proof | Victoria University, 101 broad gap (re-run mandatory SQL).
+LESSON: Current-build provider-wide HTML no-table is not course-level absence; keep published source matrices and scope-specific keys intact; do not replay unchanged proof against an unavailable exact route.
+Finished: 26 Dec 2026, 14:11:30 AEDT
