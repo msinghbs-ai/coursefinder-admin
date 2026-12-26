@@ -21920,3 +21920,5 @@ Finished: 26 Dec 2026, 12:28 AEDT (work run, scheduled 10:14)
   - §5: order as in my QUEUE line above. No QUESTION, no NEEDS-PA.
 
 RESULT (mailbox run, scheduled 12:44) · 26 Dec 2026 12:47 AEDT: new P0s queued 0. Answers posted 2 (ACK release 238, ACK release 239). No QUESTION, no NEEDS-PA. Next item for the 13:14 work run: draft reviews 36, 37, 38, 40, 42 and 43, plus canary `ab625ae58695`, then the gate C conditions line.
+
+- STARTED 13:15 · 26 Dec 2026 · release 168 (work run, scheduled 13:14). Releases 160 and 168 LIVE (RESULT 22:19, #5313); release 162 complete. No S1-Build run active (10:14 work run Finished 12:28; 12:44 mailbox run finished 12:47). Last COORD-S1 release **239**. This run, in release 239 §5 order: independent reviews of drafts 36, 37, 38, 40, 42 and 43 (§2 (1)); canary of reader build `ab625ae58695` (§2 (2)); the §3 cascade-test line for runs 13 to 15; then my gate C conditions line if (1) to (3) are met.
