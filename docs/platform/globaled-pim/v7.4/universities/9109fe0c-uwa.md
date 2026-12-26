@@ -271,3 +271,19 @@ AE-79 · 21 Dec 2026 · CLOSED WITH BLOCKERS by COORD-S1 AE-18, not a reader swi
 - Written: 17 intake rows on 10 courses (cycle `6c8ee1d0`). Advertised 252: link 252, fee 243, intake 122, all three 122.
 - Advertised query: own code in `page_cricos_index`, `fields_v1` `cricos`/`cricos_codes`, or "CRICOS code / <code>" in the bound page's `page_text_v1`, on a uwa.edu.au copy stored in 45 days.
 - Open: 99 bachelor/combined Handbook entries print no intake (Needs PA 15); research pages (outcomes); 73 not advertised to prove from the course list.
+
+### 26 Dec 2026, 11:06:11 AEDT · English delta review (UWA; read-only)
+
+26 Dec 2026, 11:05:50 AEDT · EN read-only delta: 334 active, 266 overall, 68 exact existing gaps unchanged (65 scoped holds + 3 independently checked exact page negatives, not institutional absence). Five new shared c769bd8e2940 outputs ea78aff1: three exact bound clinical variants 077708E/077709D/077710M still only O7 quote (incomplete); 119495F exact bound retained complete O7/all7, full printed same group yet output incomplete 115110 (new regression control); 026607K 115114 shared four codes CELT bridging quote, international=false, retained 6.5/all6 untouched. 0 qualifying, all five already overall-covered, no change to 68. No EN switch/admit/write or capture under B6/232/234.
+
+All 68 current gap CRICOS matched the 21 Dec exact manifest (65 held, 3 scoped negatives). Five rows in shared signed job ea78aff1-1bcf-4ffc-b720-6ee2a817ace0; 4 exact identity/bound but none singleton indexed; all 4 incomplete; fifth bound shared/multi-code and international=false. Retained 077708E, 077709D, 077710M each O7 only; existing mixed-band cases (L/R/S7 W6.5) stay held. 119495F has complete retained O7/all7 and current signed same requirement quote explicitly naming 4 components, but reader returns null; keep as unchanged positive control for B6/complete group, no rule save during release 234. 026607K retained O6.5/all6; quote is role-specific bridging pathway and says higher than 6.5, not exact admission minimum. Never treat shared CELT copy as per-course direct admission proof.
+
+| CRICOS | Typed id | evidence | sha256 | selected quote |
+|---|---:|---|---|---|
+| 119495F | 115110 | 4016cf60-65d0-4cab-a941-a827ef512b98 | 4ad18a826336a813c11d22797095917317caf61a0ee8d5b5474d30f3491495e1 | IELTS (academic module) with a minimum overall score of 7 and a minimum score of 7 in each of the four components (listening, reading, writing and speaking). |
+| 077709D | 115111 | 6f8c08c4-d0e8-47c5-bfe6-7c7e451021fa | d2c53cd1056b58bca0fdc74721110fd2f86676564dd51a8669cb3f42837054f5 | IELTS) Minimum scores: Overall 7.0 |
+| 077708E | 115112 | 7a5a90b0-5994-4fa5-b8ac-088153579066 | 59d8ac5a95c423980ef07d911a19aed54d6200e137cfab6c8f46d7f0b9c8c05b | IELTS) Minimum scores: Overall 7.0 |
+| 077710M | 115113 | a083f4fa-34ac-41df-a1bf-3c0cd72fd054 | d7e1d6f0d2841e5ad77c700b28d482aed12dfe84af29f4b375786fe00fcd269d | IELTS) Minimum scores: Overall 7.0 |
+| 026607K | 115114 | a46cbce4-edeb-4c49-9584-fe20f6b0a89c | 7d7676c8f1492ae01aca8a616a2a934dd5c2032b6c2885321d442c5ef4ba1832 | IELTS score higher than 6.5 overall (with no band below 6.0), the Bridging Course can still support your degree entry, depending on your current English level. For the 10-week Bridging Course, you can |
+
+Sheet UWA 2027 L12 and Field Configuration AU53 H28 exact text verified; 70 neighbour cells and target metadata unchanged, visual render not performed. No activation, rebind, new read, admission, withdrawal, captures or AI; no consumer receipts. Existing v16 intakes, AE v17 and other module controls not touched. Next: Sydney changed cohort; current English mutation hold release 232/234.
