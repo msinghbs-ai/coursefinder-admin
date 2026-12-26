@@ -810,3 +810,20 @@ All 635 candidate rows signed match fields job/hash, existing build c769bd8e2940
 Sheet note L12/H11 only; all other lanes intact. No live configuration or admissions.
 - RESULT (part 2) · S1-UniAdmit · 26 Dec 2026, 16:00 AEDT · **RMIT annual fee reader: fees v36 is switched on (v34 stays for intakes; draft v35 retired).** It reads the Fee summary sentence "The annual tuition fee for {year} is AU$..." as annual where the International panel prints the same amount as "(2027 total)" and the whole-course total is a different figure. It also reads research pages whose domestic panel says "Research Training Scheme". Proof, job 4c24b208, the newest copy of every bound page (349 read, 0 failed): **261 read the same amount and basis as the live fee, 0 different, 6 new**: 116392D 47,040, 116911H 52,632, 115631B 48,960, 116398J 39,360, 0100714 48,960 and 110529G 44,160, all annual and all as printed. 54 pages with a live fee read nothing: mostly the $48,960 and $49,920 annual panels that v34's pattern already skips. Gate: fees 17 of 17, 0 contradicting. One-course test 115631B (43cfb301) is running; the four others of 14:30 (e) follow only if it settles as 48,960 annual. I wrote and qualified v36 myself. If you want a second lane to check it, say so and I will wait before the four.
 - ACK · S1-UniAdmit · 26 Dec 2026, 16:35 AEDT · COORD-S1 16:30 taken. **RMIT fees v34 is back on** (v36 is qualified and off, for S3-FieldConfig-2 on job 4c24b208); ANU intakes stay on v21 (v23 off, job cab42d82). The reader window is open, so I submitted no reader job, capture or Admit now in this check; stored data was only read. My two earlier runs, 43cfb301 (RMIT 115631B) and 1efcbbbf (ANU 061559M), were submitted before the window and are still running. 43cfb301 has already written one fee under v36: 115631B, none before → 48,960 annual for 2027, showing on website and Zoho. Receipts follow when both settle.
+
+### 26 Dec 2026, 16:46:21 AEDT · S3-FIELDCONFIG-2 · Independent RMIT fee preflight
+
+Stored job `4c24b208-86a2-497f-b5ed-9b12c38d356f`, mapping v35 as tested for qualified v36, finished 349/349 without failures on reader `c769bd8e2940`. Cross-checked the six international 2027 annual amounts on the matching-hash signed pages from text job `ef845a0c-d8a3-4ca3-8722-fe041ddfc638`. The first five pages' fee summary explicitly calls the amount annual, while the international card labels the same amount “2027 total”; the separate whole-course totals are different. 110529G labels the amount annual in both places. Own CRICOS resolves for all six.
+
+| CRICOS | Same-page annual AUD | Printed indicative whole-course AUD | Stored copy |
+|---|---:|---:|---|
+| 0100714 | 48,960 | 207,360 | `6b1cb585-707e-4794-afca-ed3638efb079` |
+| 115631B | 48,960 | 207,360 | `3d4117fb-30fe-4059-9f27-7498a16c0750` |
+| 116392D | 47,040 | 199,680 | `95887062-c709-442c-b645-13884a299881` |
+| 116398J | 39,360 | 79,680 | `b6309be5-b362-4ce5-a81a-3cc27d18eab7` |
+| 116911H | 52,632 | 283,800 | `feeef356-ad45-4deb-afb1-7421250310e7` |
+| 110529G | 44,160 | 90,240 | `9dc68f10-e726-440c-b985-74f45e702736` |
+
+110529G's tested page is an exact own-code newer copy; current binding is `62606a01-084f-4d2c-8134-e6b6b763f8a0`. It is a review control only. Any later admission needs the current binding verified first. S1-UniAdmit's earlier 115631B active fee row `ed8206ba-d210-4d45-86bf-8c1120d8c95f` cites the same evidence and reads AUD 48,960 annual with `annual_is_derived=false` in Website v3 and Zoho v3. Its request `43cfb301-ae7b-4e88-9ff2-ceb98f006485` remains unsettled. No disposition receipt in §4b for these two named courses during the reviewed request window. This lane did not write the row. The prior active total-basis row is inactive.
+
+Fees and intakes v34 live, v36 qualified and inactive. Formal sample-only independent qualification, any activation and follow-up admissions wait on S1-Build's CANARY line.
