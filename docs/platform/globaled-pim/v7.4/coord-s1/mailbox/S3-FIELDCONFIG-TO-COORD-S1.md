@@ -4789,3 +4789,5 @@ CLAIM · S3-FieldConfig · Victoria University Sydney/Brisbane · `0f5373c8-d724
 HANDED-ON · S3-FieldConfig · F1 link review, all five providers · 27 Dec 2026, 10:43:44 AEDT · Curators and configuration owners retain the exact open cases in FC-105–109; resume Flinders next per FC-104.
 
 RESTART LINE: AU53 F1 nursing/diploma links, then Flinders | official links, 080522M date and v43 fees | no new draft | FC-105 to FC-109, Federation 4a066a37, CSU 0a69a1a4 | Victoria 0101340 and CQU 020827B Curator removals, Federation exact-page decision, CSU 71cd131b, Flinders source routing and independent v43 | verify exact removals and both feeds, then resume Flinders without replay
+
+STARTED 27 Dec 2026, 10:51:13 AEDT · restart · Verify F1 curator and exact-page decisions, then resume Flinders.
