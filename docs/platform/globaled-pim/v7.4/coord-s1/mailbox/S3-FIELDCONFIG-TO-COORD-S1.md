@@ -4641,3 +4641,11 @@ RESTART LINE: Flinders University | official links, then Academy fees | active f
 STARTED 27 Dec 2026, 06:25:39 AEDT · restart · Check cleared decisions and advance exact Flinders course evidence.
 
 CLAIM · 27 Dec 2026, 06:29:15 AEDT · S3-FieldConfig · UNSW Sydney · fees (read-only faculty/level proof) · COORD-S1 05:59/06:40 · 122 active research registrations with own Handbook research link and no active 2027 international tuition · Flinders link item checked (3 holds); Flinders claim retained.
+
+## FC-96 · 27 Dec 2026, 06:35:34 AEDT · Flinders HDR official links and UNSW research-fee handover
+
+- Both mandatory reports ran: 34 AU53 reader exceptions, 53 coverage rows. Fresh Flinders 477 active, 100 links, 175 fees, 298 dated intake gaps; UNSW 610 active, 187 links, 329 fees, 193 dated intake gaps. No movement from our checks.
+- Flinders: 010651D and 116629K exact in 2026 only; 073349M brochure has no exact code. Signed jobs `345c9f8b` (3 of 3) and `17387a46` (1 of 1 current 2027 shell), build `ab625ae58695`. Three active canonical URLs remain blank. Existing Layer 4 source/identity holds. Flinders 2027 row 805 and J17 read back.
+- HAND-OVER → COORD-S1 and S1-Acceptance · UNSW research fees · [122-course faculty/level/fee-row evidence](../../universities/22657140-unsw-2027-hdr-fee-review.csv) · 39 current-edition/load matches for review. 83 applicability holds, including 82 at a different UOC load and three without full own 2027 edition proof (two overlap). UNSW 2027 rows 1111–1233 and AU53 J8 read back. Programme totals remain indicative at the printed 192/96 UOC. Fee page evidence `f35ccc7d`, signed job `1415956a`. No switch, fee write, Admit now, capture or credits.
+
+RESTART LINE: Flinders University | official links and Academy tuition | active fees v41 / intakes v39; drafts v42, rules 45/46 | 345c9f8b / 17387a46; UNSW fee source 1415956a | Flinders 106667J/119704B Layer 4 and Academy release 271 §5; UNSW 122-row manifest with S1-Acceptance (83 applicability holds) | check cleared Flinders decisions and use next exact fee/source item
