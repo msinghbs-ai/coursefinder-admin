@@ -1436,3 +1436,5 @@ CLOSED 26 Dec 2026, 11:05:12 AEDT · Macquarie University · English delta revie
 CLAIM 26 Dec 2026, 11:05:14 AEDT · The University of Western Australia · 9109fe0c-9f44-4e2d-a136-eb00dec24701 · English only · S3-FieldConfig-EN · 68 gaps; five changed shared outputs since last checkpoint, read-only review
 
 CLOSED 26 Dec 2026, 11:06:11 AEDT · The University of Western Australia · English delta review only · gain 0 · blockers 68 (all exact previous reasons unchanged). ea78aff1 five rows, four exact bound incomplete, one shared CELT not international. 119495F 115110 explicit complete printed quote but null typed (unchanged control); 3 clinical retained partial groups. Sheet L12/H28 verified; no new draft or activate/admit. B6/232/234 hold.
+
+CLAIM 26 Dec 2026, 11:06:32 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · English only · S3-FieldConfig-EN · 34 first-fill gaps, 436 changed shared outputs; compare stored proof read-only under release 234.
