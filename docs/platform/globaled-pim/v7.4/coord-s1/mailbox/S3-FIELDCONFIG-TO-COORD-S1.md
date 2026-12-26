@@ -3972,3 +3972,25 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 11:48:18 AEDT · restart · Flinders 121362A: check release 234 and look for a first-party signed fee source before the lane closure.
+
+
+PROGRESS 26 Dec 2026, 11:52:08 AEDT · Flinders University · FC-59
+- 105501F (`659dbdc5`, 104 weeks) has no canonical URL. Its bound [2027 Handbook page](https://handbook.flinders.edu.au/courses/2027/MCEXP) prints its own singleton CRICOS on `bc71135a` (page text `93caa69c`, fields `775cacd7`, international_view=true, official_link=null). Put this copy before the curator on pending item `d635cefc`; the similar [study page](https://www.flinders.edu.au/study/courses/master-clinical-exercise-physiology) prints `121503D` on live page and signed `bf650078` (job `b0dea0fc`). The catalogue shows 121503D separately active at 78 weeks. This is a same-title identity conflict and not grounds to change CRICOS lifecycle.
+- 048576G and 106667J are the other two class-2 links; both have exact-title/no-code evidence and pending Layer 4 items `1c8644b4` and `c796e141`. All three items still cite multi-course schedule `b4ad6ab8`, so their proposed links require the course-specific evidence comparison. Newer same-URL copies `e3f4cfaf` and `a1016e62` confirm titles only.
+- 121362A: capture `3635cac8` returned HTTP 200 and stored `aabcc1ac`. Firecrawl call `01a2af9e-e6a3-76ba-b368-80e5a079eca8` records the exact toggle click and 600 ms wait, so the requested steps reached the capture service. The stored signed text still combines both panels and no signed audience signal exists on the artifact. Do not rerun the same capture or reuse the v35 positional match. The FC-58 ENGINE line already owns the capture-to-reader issue.
+- Both AU53 reports and Flinders FIELD-PICTURE ran. READER-STATUS has 29 exceptions and omits Flinders. Flinders 477 active; gaps links 114, fees 176, intakes 298, deadlines 476, English 30, academic entry 289, descriptions 262, duration 0, campus 1, delivery 85. Link classes 2/4/5: 3/62/49. Run 8 remains in progress and release 234 holds live writes. No activation, admission, or new capture. Native Sheet `Flinders 2027!A762:L762` and `Field Configuration AU53!J17` read back; academic-entry register reviewed.
+HANDED-ON 26 Dec 2026, 11:52:08 AEDT · Flinders University · next: preserve exact Layer 4 link evidence; resume signed fee proof and governed v35 disposition, then close the lane before UTS.
+
+RESULT: Flinders links and fees. All three class-2 links have pending Layer 4 items. 105501F has signed Handbook evidence and a distinct same-title study-page conflict. 121362A capture action verified in the request log. Admit now gain 0.
+NEXT: Flinders. Keep 105501F on the exact 2027 Handbook evidence for Layer 4 and 121362A held for signed fee audience proof. Check release 234 before v35 retirement. UTS follows lane closure.
+RESTART LINE: Flinders University | links and fees | v30 fees, v39 intakes; v35 regression draft | 105501F bc71135a / 93caa69c and 121362A aabcc1ac / ba5fad7b / 93cad7d5 | Layer 4 d635cefc, 1c8644b4, c796e141; fee audience proof; release 234 | check curator dispositions and the existing fee ENGINE line, govern v35 retirement when permitted, then close the lane and claim UTS
+LESSON: Check the code and duration before accepting a marketing page as a link for a same-title 2027 Handbook registration. HTTP 200 and a logged click also cannot prove the audience of a stored fee row.
+Finished: 26 Dec 2026, 11:52:54 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
