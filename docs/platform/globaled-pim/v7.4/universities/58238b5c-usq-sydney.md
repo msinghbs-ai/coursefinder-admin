@@ -25,3 +25,16 @@ CLOSED WITH BLOCKERS: USQ Sydney Education Centre 02225M (distinct from UniSQ 00
 | 113364K | 84e74443-f894-4596-9764-4e19725956ab | 21ad942f-474f-487d-ae9e-8a6fb68a3b7a / 07e801853c92fa17eef26fdbe040db4bdca1ccc54ae2b4f3a181fa507f314d6d / 74abd95f-b73c-463e-93fb-f772e658adc0 | Layer4 / registry — Sydney exact entry source and eligibility unproved; Signed negative 0101854 (parent UniSQ, not Sydney award 113364K); EN prior public partner list shows code, but no new enrolments stated; exact signed Sydney eligibility/entry still unproved. | IN: no proved Sydney qualification/scale; NP: no proved Sydney qualification/scale |
 
 Sheet USQ Sydney entry J35:L52/A54:L63, USQ Sydney main E6:L6/A73:C73, AU53 G47 27/27 scope verified, H47 EN untouched. First obtain supported partner source/registry authority, then typed B6 if applicable. No request to bypass a challenge or transfer sibling data. Next Moore.
+
+## EN shared-read delta · 26 Dec 2026, 13:53:57 AEDT
+
+26 Dec 2026, 13:53:57 AEDT · EN shared delta 6/9, 3 held. 0100421 e09fd799 wrong parent degree; 082460D ad39b38c parent double-degree listing, no own code; 092894F no selected evidence, unrelated media mismatch. Existing partner public preview lists only 082459G/0100420/113364K and says no new enrolments; prior partner capture refused host allowlist and robot challenge, not signed evidence. COORD/registry/Layer4 approved own Sydney host and exact course eligibility, no archive or UniSQ parent threshold inference. No matching new typed candidate or retained comparison lead. Release240/232 B6/Gate C hold, no activation or canonical write; zero gain/credits/reads.
+
+Current exact gaps (old evidence/reasons retained above):
+- 0100421 · cdc2f438-4343-4ff1-b58a-7d45633432eb · mismatch · e09fd799-ffad-4fdc-acf6-d7a4ad057ce9 · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+- 082460D · 9a83a325-fbf5-423c-bd6d-87e367af406e · mismatch · ad39b38c-eacb-4fec-983b-c73d3ce9db29 · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+- 092894F · 0dc68431-e151-43de-a82d-d1aef952979c · mismatch · no selected evidence · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+
+Retained current-bound incomplete/score/component comparison leads (not automatic corrections): 0 tuples. 
+
+6/9 unchanged; no receipt/consumer delta. Retry on actual changed dependency, COORD independent qualification and exact source identity, never rerun unchanged.
