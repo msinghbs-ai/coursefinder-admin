@@ -1491,3 +1491,5 @@ CLOSED 26 Dec 2026, 12:56:09 AEDT · SAE University College · English delta onl
 CLAIM 26 Dec 2026, 12:56:26 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English only · 15 post-checkpoint shared D74 rows; narrowly reopen material delta, no repeat old evidence/English writes.
 
 CLOSED 26 Dec 2026, 12:56:51 AEDT · Flinders · English post-checkpoint delta only · 30 previously exact gaps unchanged, 15 new signed typed rows; 005195K/121362A named proof printed but incomplete typed, 121362A audience/sibling held. No 5 positives, no new draft/activation/admit. 90a7ef296639adb31c6ca0b06415273396c80512; L12/H17 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Flinders 2027","row":12,"indexRow":17}; lesson 7099f6f620948fff298d829f22ae0712f99d9a5e.
+
+26 Dec 2026, 12:57:01 AEDT · EN Flinders correction: 15 post-checkpoint typed rows, 13 distinct copies, 11 course keys (not 12 copies); no change to proof or gap dispositions.
