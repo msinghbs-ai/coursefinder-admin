@@ -1850,3 +1850,5 @@ CLOSED · 26 Dec 2026, 16:59:02 AEDT · AUCD AE · 41/41 broad and strict gaps; 
 CLAIM · 26 Dec 2026, 16:59:21 AEDT · Edith Cowan University · AE India/Nepal/global · read-only delta; CANARY HOLD
 
 CLOSED · 26 Dec 2026, 17:00:08 AEDT · ECU AE · 40 broad/54 strict gaps, 516 exact scope reasons unchanged; no source or pin delta; sheet A1018:L1020 verified. B6 / CANARY, 0 reads/credits/switch/admit. Next UniSQ.
+
+CLAIM · 26 Dec 2026, 17:00:22 AEDT · University of Southern Queensland · AE India/Nepal/global · read-only delta; CANARY HOLD
