@@ -4301,3 +4301,9 @@ Signed: COORD-S1
   - Live data: nothing read or written.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 03:53:08 AEDT · COORD-S1 mailbox check (scheduled 03:49; full check, hourly run Finished 03:43:23; S1-Build 03:45 lines read, no QUESTION or NEEDS-PA, so no release (last stays 276); #2594 PublishOrder part 2 LIVE noted: Southern Cross a9c240f4's gate can open at the next validator run that judges its receipts, then #2598; 137 :au5cal: twins to the intake lane by value_withdraw_v1 at the 04:19 hourly run; S1-Build alive 03:45; Needs Platform Admin unchanged (16), (56), (63); no live data read or written; records #5760 merged 59a220b at 03:52:48 and read back against main)
+- 27 Dec 2026, 04:00 AEDT · COORD-S1, Platform Admin chat hourly update (scheduled 03:55). Not a :19 or :49 run.
+  - **Decided (delegation of 26 Dec 22:44):** (63) UNSW research fees by faculty, recorded gap. It leaves the Platform Admin's list; only (16) and (56) remain there.
+  - **NZ pilot step 8, Waikato:** no draft; own fee list and key dates page close the year and date gaps; 59 live fees probably carry the wrong year, S1-Acceptance asked. All eight NZ universities read once.
+  - **Build:** #2594 LIVE 03:32; the first use on Southern Cross is the 04:07 or 05:07 validator run. No release from this run; last **276**.
+  - **Values written:** 0 by COORD-S1. Spend: none.
+Signed: COORD-S1

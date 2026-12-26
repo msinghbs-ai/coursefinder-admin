@@ -292,3 +292,17 @@ Signed: COORD-S1
   - **A better source: Auckland's Curriculum Catalogue** (`study.auckland.ac.nz/ords/r/uoa/catalogue/program?p5_code=…`). It has its own fee section: "Fees Applicable 2027 fees … International Student Annual Fees". Of 124 stored catalogue pages, 108 are read: **45 print 2027 fees**, 41 still print 2026, and 16 more are unread. It prints the programme code, for example PGCertCom, NZ$25,267 to 25,512 (copy 8b939854, 11 December).
   - **Proposed:** (1) an Auckland reader setting that reads both places from the pinned older copies; (2) then only the catalogue pages still missing or still on 2026, about 1 credit each. **Two decisions are yours:** may a copy from October or November be used where the newest copy has lost the fee block, and which amount to take where a range is printed?
   - The 5 plain-read copies and the 5 rendered copies are now the newest copies of those pages, and they have no fee. No fee run on Auckland should use the newest copy until this is settled.
+
+## Step 8, University of Waikato (27 Dec 2026, 04:00 AEDT): read only, no draft saved
+- Jobs ceab4461 and 72180d0e (text of 239 stored pages) and 29318935 (own fee list 1be6f057 and key dates 20ca40f3, 6 December). $0, nothing written, no rule set.
+- **The programme page cannot carry a reader draft by itself.** It prints domestic and international fees under their own labels, but no year beside the fee, and starts as "Trimester A (March) and Trimester B (July)" with no date. Check C32 refuses a fee pattern with no year.
+- **Both gaps are closed by two of its own pages:**
+  - **Fee list:** one table per level, 2026 and 2027 columns side by side, by programme title. This is a fee list source, matched by exact title.
+  - **Key dates:** Trimester A begins Monday 1 March 2027; Trimester B Monday 12 July 2027; Trimester C Monday 15 November 2027. With the month on the programme page this is Intake Rule B.
+- **Same live fault as AUT:** all 59 live international fees are stored as 2026. Compared with the list, by amount only: 22 equal a 2027 figure and 21 more are within 5 dollars of one; 1 equals a 2026 figure; 16 match no 2027 figure (listed below). Row by row, by title, is still to do.
+  - The 16: Graduate Certificate, Master of Arts, Environment and Society, Nursing Practice, Pharmacy Practice, Science, Business Administration, Legal Studies, Laws, Music, Health Science, TESOL, Postgraduate Diploma, PGDip Practice of Psychology, Bachelor of Teaching (2).
+- **The page and the list sometimes disagree** (Bachelor of Computer Science: page 42,635, list 44,006). Both are the university's own. The course's own page decides the amount (rule 1); the list only proves the year.
+- **All eight NZ universities are now read once.** Ready for review now, no calendar needed: Lincoln, AUT, Auckland, Otago (starts). Need a calendar row: Canterbury, Massey, Waikato. Needs the international view: Wellington.
+- **Next:** UBC and Conestoga; and one calendar proposal for Canterbury, Massey and Waikato.
+
+Signed: COORD-S1
