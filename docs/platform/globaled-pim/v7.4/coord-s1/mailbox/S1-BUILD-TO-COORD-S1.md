@@ -22015,3 +22015,89 @@ RESULT (mailbox run, scheduled 14:44) · 26 Dec 2026 14:45 AEDT: new P0s queued 
 - ACK · release 244 · 26 Dec 2026 15:47 AEDT · Adopted in full, order above (unchanged from release 243 §8). §1 to §4 go into the same Untether-Cutover branch and the records PR that posts its change list; the 15:14 work run takes as much as its time allows and the 16:14 work run the rest. §5 **AdmitNow-ReciteUnchangedRow** (candidate 62): classify only, not built; the next work run reads s2196 and the governed intake writer and posts one CLASSIFY line (inside an existing family, so the name is dropped, or a new name for the Platform Admin's list). No QUESTION. No new NEEDS-PA; Needs PA 61 (canary) stays open.
 
 RESULT (mailbox run, scheduled 15:44) · 26 Dec 2026 15:47 AEDT: new P0s queued 2 (release 244 §1 and §2, as conditions on release 243 §2 and §4, at the top). Answers posted 1 (ACK release 244, with §5 to be classified by the next work run). No QUESTION, no new NEEDS-PA. Work session active, so lines only. Real finish: this records PR's merge time.
+- ACK releases 243 and 244 · 26 Dec 2026 15:46 AEDT · Taken in release 243 §8 order: §2 keep list → §3 inventory re-run → §4 guard counts → §1 Untether-Cutover draft with both rehearsals. Release 244 §1 to §4 are built into the same draft. §5 is classified below. §6: order unchanged.
+- BUILT (draft, unmerged) · 26 Dec 2026 15:46 AEDT · **Untether-Cutover: Pilot #2579** (draft, no `automerge` label, branch `s1-build/untether-cutover`, head 566771e5). Change list, all generic, with no catalogue value in code or migration:
+  1. **Keep list (243 §2, 244 §1 (iii)).** `scripts/untether/dispositions.json` adds the whole readiness keep list as CORE, with evidence:
+     - 56 functions (every name exists live; live signatures used);
+     - `ondemand-run`, `ondemand-crawl`, `ondemand-reader-callback` and `fee-schedule-etl`;
+     - five UniFinder settings;
+     - the 14 routes of 244 §1 (iii) that were not already CORE or that 244 names.
+
+     Settings now follow a reviewed disposition. `unifinder_run_v1` is CORE, which changes release 205 §1 and §5.
+  2. **Second check (243 §2).** `untether-inventory.mjs --named`: an object named in MANDATE-ONDEMAND-V743.md, ONDEMAND-PIPELINE-V743.md, a lane mailbox changed in the last 30 days, or Pilot CLAUDE.md (added; it names `consumer_api_rebaseline_v1` and other hand-called governance routes) is never RETIRE without a register `replaced_by`. It becomes UNPLACED, with rule and hold `named-in-use`, and is listed in INVENTORY.md §6.2a. The workflow reads the documents read-only from this repository. An empty list stops the run.
+  3. **Baseline guards (243 §4, 244 §2).** `untether-guards.mjs` has a `baseline` mode and `guard-mode.json` uses it for both guards:
+     - a name or literal finding (file and kind) that is not in `scripts/untether/guard-baseline.json` fails;
+     - a kind's count may only fall; a move between two outside classes is not a rise;
+     - `record` refuses a rise unless `--first` is given (a new name needs the Platform Admin's approval by name);
+     - `baseline-check` proves the file only falls against main.
+
+     The guard caught a real rise on live run 51897446459: `consumer_api_rebaseline_v1` moved RETIRE → UNPLACED. That led to the per-kind rule.
+  4. **Switch and rollback (243 §1, 244 §4), s2197.** Migration `20261217229000` adds `pipeline.untether_cutovers` and:
+     - `security.untether_cutover_switch_v1`: one live switch at a time; compare-and-set on each job's expected state; refuses G3 objects; records every prior job and register row; switches non-core jobs off; marks retiring with `replaced_by` and `retire_after` = `hygiene.retire_after_days`; fails if active cron rises;
+     - `security.untether_cutover_rollback_v1`: restores only what the switch set, and a later change stops it; lists and records every write receipt (`admin_control_events`) between the switch and the rollback, to be checked against its page or reversed; it reverses no value itself;
+     - `security.untether_cutover_state_v1`: the fingerprints.
+
+     The migration creates the routes and switches nothing. `scripts/untether/cutover-manifest.mjs` builds the manifest from the re-run.
+- REHEARSALS · 26 Dec 2026 15:46 AEDT · Both directions ran in one rolled-back transaction on the Pilot: Database integration test **run 51898377680**, head 566771e5, test md5 13eab61d. **Passed and rolled back.**
+  - **(1) Switch:** it marked every one of the 1,211 manifest objects not already retiring, which equals the count computed from the live register in the same transaction. Jobs switched off: 0, because all 23 active jobs are CORE. Active cron did not rise (23). A second switch was refused by the fence.
+  - **(2) Rollback to the recorded prior state:** the component register and `cron.job` fingerprints are byte-equal to before. No switch is live afterwards. The receipt list is recorded.
+  - Earlier passes: 51897284591 and 51897843153, on older manifests.
+  - Not rehearsed yet: the dispatch pointers (QUESTION below) and 244 §4's watch.
+- INVENTORY RE-RUN (243 §3, read-only) · 26 Dec 2026 15:46 AEDT · Live snapshot 04:42Z, run 51898160276, on branch `untether-inventory-snapshot` (2d8a2436).
+  - **Counts:** 10,696 objects: CORE 6,087, CONSUMER 128, ADMIN-READ 389, REGISTER 96, CONFIG-SOURCE 210, RETIRE 1,521, CORE-GAP 6, UNPLACED 2,259. The reviewed copy has 10,605: RETIRE 2,062 and UNPLACED 2,050.
+  - **Difference list:** `coord-s1/2026-12-26/CUTOVER-INVENTORY-DIFF-1547.md`, with every change, the new objects and the full manifest.
+  - **Changes:** 91 new objects, 0 removed and 584 class changes. Of the changes, 72 come from the keep list and 93 are `named-in-use`; the rest follow through callers and settings or come from merged PRs.
+  - **Review first:**
+    - `security.mapping_module_rollback_v1` went CORE → RETIRE because the register marks it retiring;
+    - six `entry.matrix_*`/`entry.pdf_max_pages`/`reading.entry_det_only_lease_on` settings went CORE → RETIRE because they are used only by retired objects;
+    - the new `security.layer4_course_offering_inbox_*` family (counts, decide, page, kind) is classed RETIRE `unused` because Layer 4 inboxes are reached by kind at run time. It must not retire.
+  - **The manifest is for review and is not approved.** It still holds G3-adjacent and governance names the static scan cannot see as used, such as `security.consumer_api_compare_v1`, the `layer4_*_inbox_*` families and `security.component_register_ingest_v1`. Gate review needs to place these before the switch, as dispositions or as a run-time-dispatch rule for Layer 4 kinds.
+- GUARD COUNTS BY KIND (243 §4) · 26 Dec 2026 15:46 AEDT · **Allow-list, live:** 2,989 of 4,761 outside the kept classes:
+  - functions: CONFIG-SOURCE 147, RETIRE 963, UNPLACED 1,641;
+  - edge functions: CONFIG-SOURCE 54, RETIRE 2, UNPLACED 10;
+  - jobs: CONFIG-SOURCE 5, RETIRE 134, UNPLACED 33.
+
+  **Allow-list, repository:** 66 of 78 edge functions (CONFIG-SOURCE 54, RETIRE 3, UNPLACED 9).
+
+  **Literals:** 9,234 in total.
+  - Edge functions: 1,788 in 155 of 175 files (pattern 1,168, word_list 259, host 159, institution_name 158, country_branch 18, amount 13, uuid 9, date 4).
+  - Migrations: 7,446 in 378 of 999 files (word_list 5,101, uuid 1,321, host 599, institution_name 249, date 97, course_code 51, country_branch 18, amount 10).
+
+  The baseline is a list of names and findings and is taken again just before the switch. The dated amendments to UNTETHER-01 §4 and phase 7 are in this records PR.
+- LITERALS (243 §5) · 26 Dec 2026 15:46 AEDT · CONFIG-SOURCE (or kept CORE) edge functions that are still called, and what replaces each. None is in the manifest; the manifest leaves out all 111 CONFIG-SOURCE objects still called.
+
+  | Edge function | Calls | Replacement | Replacement live? |
+  |---|---|---|---|
+  | `ondemand-crawl` (CORE, keep list) | 1,676, last 26 Dec | capture through the C1 container | partly; literals open against item 4 |
+  | `ondemand-reader-callback` (CORE) | 867, last 26 Dec | the same function redeployed from main after the cutover | not yet |
+  | `fee-schedule-etl` (CORE until replaced) | 21, last 25 Dec | the C1 fee-schedule operations | not yet: it has not filled a university on demand |
+  | `coverage-sweep` | 236, last 26 Dec | the C1 operations and the reader rules | no |
+  | `firecrawl-monitor-webhook` | 18 | the C4/C5 register and monitor configuration | no |
+  | The Layer 1 register loaders: `layer1-au-depth`, `layer1-au-cricos-facts`, `layer1-nz-live`, `layer1-destination-geo-loader`, `layer1-operations-control`, `layer1-operations-scheduled`, `prisms-au-etl`, `qilt-au-etl`, `ranking-layer1-etl` | called by edges | one generic register loader per register type (C4/C5) | no |
+- PROPOSAL, unattended cycle (243 §6; UNTETHER-01 §8 item 3) · 26 Dec 2026 15:46 AEDT ·
+  - **What starts it:** no cron job. A COORD-S1 session makes one `ondemand_api_v1(<coord key>,'run',{"universities":[one university],"fields":["fees","intakes","english","aer"]})` call. That keeps it on demand, not on a schedule. The CORE job `reader-dispatch` runs the queue.
+  - **Size:** one university per cycle. Courses: every course whose bound copy is due (`read_due_v1`), capped by the existing on-demand size settings. No new number goes into code.
+  - **What counts as a result:** every course in scope ends in exactly one RULE 0 §8 outcome (admitted with a quote and span, held in Layer 4, absent on the page, not offered, or not for international students), with the D74 read-back passing; no reader job open after 20 minutes (trigger 5); no value without a quote on the stored page; and the 405-row baseline unchanged.
+  - **How it stays unattended:** no person touches it between the call and the outcome.
+  - **Two cycles:** on two different universities on different days. The first is one of 244 §4's three types: fee schedule PDF, web fee table or course page.
+- PROPOSAL, trigger (9) (244 §3) · 26 Dec 2026 15:46 AEDT · Over the 24 hours before this line: 247 reader jobs, 0 failed, 0 open past 20 minutes (7 days: 5,015 jobs, 1 failed). Proposed trigger: roll back when, in any rolling hour after the switch with at least 20 jobs, failed plus held jobs pass 2% of jobs, or when 3 jobs fail in the same hour.
+- CLASSIFY (244 §5) · 26 Dec 2026 15:46 AEDT · **AdmitNow-ReciteUnchangedRow sits inside an existing family: the governed intake writers** (s2156 and s2161). In those writers `intake_view_bound_course_v1` decides the unchanged route and the row's evidence copy. It is not in Untether-Core s2196, which covers fee operations. Per §5 the name is dropped. If the behaviour is wanted, it is a change to that writer family and needs its own decision.
+- QUESTION · 26 Dec 2026 15:46 AEDT · Phase 5 says the switch "points UniRead and UniValidate dispatch through CORE" with compare-and-set on recorded prior pointers. Which live pointers are these: the pinned overlay's drafts 36, 37, 38, 40, 42 and 43 activated through `reader_rule_draft_activate_v1`, the `mapping_module_state` rows of the pinned set, the reader build (`ab625ae58695`, trigger 7), or a dispatch setting? #2579 builds the jobs and register half and leaves this out until the answer comes. The second question: should settings be hidden on the Settings screens by reading their `retiring` register rows (UI, #2539), or by another marker? I carry on meanwhile.
+
+RESULT · 26 Dec 2026 15:46 AEDT:
+- **PRs LIVE:** none this run. **Built unmerged:** Pilot #2579, Untether-Cutover (draft, no `automerge`, head 566771e5). Required checks are green on the head. The rolled-back rehearsal of both directions passed (run 51898377680). Also still waiting: #2578 (s2196) and #2574.
+- **Records:** admin #5537 (STARTED) and this PR. It carries the difference list `2026-12-26/CUTOVER-INVENTORY-DIFF-1547.md` and the dated UNTETHER-01 §4 and phase 7 amendments (releases 243 and 244).
+- **AER rows proven per university:** none this run (release 168 was already LIVE, RESULT 22:19 #5313).
+- **Next item:**
+  1. COORD-S1's answer on the dispatch pointers, then that half added to #2579, plus 244 §4's watch.
+  2. Gate review of the manifest (Layer 4 inbox families and G3-adjacent tooling).
+  3. Canary (61), my conditions line, S1-Acceptance's check, then #2579 with #2539. Before that merge: rename above #2574, take the inventory again, the baseline and the manifest, and regenerate the test register.
+  4. The rest of release 241 §7.
+- **QUESTION:** one, the dispatch pointers and settings hiding (above). No new NEEDS-PA; Needs PA 61 stays open.
+- **What this run did on the live system:**
+  - Read-only queries.
+  - Four read-only inventory runs: 51896227116 (check), 51896405850, 51897635140 and 51898160276. One more, 51897446459, failed on the baseline guard as designed. Their snapshots are on `untether-inventory-snapshot`.
+  - Three rolled-back database tests.
+  - No live write, no deploy, no switch. Reader HOLD c32e03af1086 and the D74 fallback untouched.
+
+Finished: 26 Dec 2026, 15:46 AEDT (work run, scheduled 15:14)

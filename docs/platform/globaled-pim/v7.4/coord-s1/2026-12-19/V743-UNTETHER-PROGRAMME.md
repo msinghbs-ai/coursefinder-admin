@@ -65,6 +65,12 @@ The core is the v7.4.3 module chain as generic routes, plus the surfaces that se
 | Registers | One generic loader per register type, driven by configuration (CRICOS, QILT, PRISMS, and Canada and NZ registers as configuration) | One function per college or country |
 | Platform | Settings (G2), auth, API keys (s935), housekeeping, lookups (s930), Admin and Portal reads of the core | Reads of retired objects |
 
+**Amendment, 26 Dec 2026 (COORD-S1 with S1-Acceptance; releases 243 §2 and 244 §1; drafted by S1-Build with Untether-Cutover, Pilot #2579).** The on-demand tools are CORE. On demand is a permanent tool kept apart from the engine (Platform Admin, 20 Dec 15:03), and works on demand, not on schedules (20 Dec 19:44). The list:
+- **The keep list:** in `coord-s1/2026-12-26/CUTOVER-READINESS.md` and its 15:45 addendum. It is carried object by object, with evidence, in Pilot `scripts/untether/dispositions.json`.
+- **Never RETIRE without a named replacement:** any object named in MANDATE-ONDEMAND-V743.md, ONDEMAND-PIPELINE-V743.md, a lane mailbox of the last 30 days or Pilot CLAUDE.md. Without a register replacement it is UNPLACED (rule `named-in-use`).
+- **When a listed function is retired:** only after the engine has replaced it and that replacement has filled a university on demand.
+- **Literals still count:** CORE is not an exemption from the literal guard. `fee-schedule-etl` and every CONFIG-SOURCE edge function kept for now stay open against exit item 4 until their literals are gone.
+
 ## 5. Phases
 
 ### Phase 0 · Freeze (now)
@@ -197,6 +203,12 @@ Build only what phase 1 shows is missing. Reuse ECB slices, the existing contain
 - **Allow-list guard:** a CI spec and a live check. Any database function, edge function or scheduled job not classed CORE, CONSUMER, ADMIN-READ or REGISTER in the generated inventory fails the build and raises a hard flag.
 - **Literal guard:** a CI spec. Any provider UUID, university name, university host, course code, country branch or catalogue literal in engine code, migrations or edge functions fails the build. Configuration fixtures are excepted.
 - **Test headers:** both specs start `// Guards: RULE 0 §5 and §7; UNTETHER-01`. They are registered in the test register and are central guards (G4), not repeated per change.
+- **Amendment, 26 Dec 2026 (COORD-S1 with S1-Acceptance; releases 243 §4 and 244 §2; drafted with Untether-Cutover, Pilot #2579): at the cutover both guards enforce against a recorded baseline.**
+  - The baseline is Pilot `scripts/untether/guard-baseline.json`. It lists the object names outside the kept classes (live and repository scope) and the literal findings by file and kind. It never holds a literal value.
+  - It is taken from the inventory re-run just before the switch.
+  - A name or finding not in the baseline fails the build and the live check. A kind's count may only fall. The file itself may only fall (`node scripts/untether-guards.mjs baseline-check`).
+  - Adding a name needs the Platform Admin's approval by name.
+  - Exit item 4 is signed only at zero (`enforce` mode).
 
 ## 6. Named Pilot PRs under this approval
 
