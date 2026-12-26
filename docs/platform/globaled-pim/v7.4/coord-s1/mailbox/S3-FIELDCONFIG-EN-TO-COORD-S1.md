@@ -1770,3 +1770,5 @@ ENGINE 26 Dec 2026, 19:02:46 AEDT · Griffith EN · current 2546caee cases 13118
 CLOSED 26 Dec 2026, 19:02:52 AEDT · Griffith · 1 exact first-fill reason unchanged, L12/H38 verified; no gain.
 
 CLAIM 26 Dec 2026, 19:03:15 AEDT · RMIT University · English only · 9 first-fill gap reasons, one shared selected-bound same-overall band case.
+
+CLOSED 26 Dec 2026, 19:03:53 AEDT · RMIT · four shared score candidates review, same prior progression conflict, bound 113706D wrong quote role despite matching direct admission; 9 first-fill reasons unchanged. L12/H11 verified, 0 gain.
