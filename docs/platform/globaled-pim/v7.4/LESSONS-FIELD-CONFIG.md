@@ -1570,3 +1570,5 @@ Signed: COORD-S1
 - 26 Dec 2026, 13:53:31 AEDT · EN Swinburne · Swinburne exact mixed minima are not a uniform floor. Both 0100750 and 097923K have retained under-minimum skills; protect rows pending English-RowWithdraw and B6, do not treat overall filled as complete.
 
 - 26 Dec 2026, 13:53:57 AEDT · EN USQ Sydney · Partner-specific 02225M source cannot be substituted with parent 00244B. Host refusal/robots and public list are leads, not definitive archive proof; wait approved host and registry confirmation.
+
+- 26 Dec 2026, 13:53:55 AEDT · S3-FieldConfig · Flinders Academy 109283A · An Academy calendar can prove a teaching date without proving it belongs to a particular registration. Keep the 8-month and 12-month offering evidence separate from the annual tuition proof. Evidence 200bd7fc and acbe8b50; fees 38b48d40; PDF table 4b805e7a.
