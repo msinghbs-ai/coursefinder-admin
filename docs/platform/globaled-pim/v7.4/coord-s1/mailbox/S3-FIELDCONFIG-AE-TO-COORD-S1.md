@@ -1764,3 +1764,5 @@ CLAIM 26 Dec 2026, 14:56:00 AEDT · Torrens University Australia · fec52f92-a8a
 
 CLOSED 26 Dec 2026, 14:57:38 AEDT · Torrens AE · 191 active, 96 broad/strict gaps same 96 exact AE-86 keys; 191 each IN/NP course-specific, no provider matrix IN/NP; 573 existing separate scope rows verified. Current registered policy job 96b51b8f 1/1 mapped0, proven false, general AQF and statistics outline only. 397 retained unchanged, 0 credits/gain, no switch. Sheet A1091:L1091, J6/G18 verified; record 89853fef, lesson fe05a1b9. Next Southern Cross 88 broad.
 RESTART LINE: Torrens | AE IN/NP/global | no active entry pointer | 96b51b8f | B6 exact course & official linked CDN eligibility | Southern Cross next.
+
+CLAIM 26 Dec 2026, 14:57:51 AEDT · Southern Cross University · f30cd2cd-01fc-458e-a061-b7aa5faa8a00 · academic entry only IN/NP/global · S3-FieldConfig-AE (strict delta).
