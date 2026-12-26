@@ -1946,3 +1946,5 @@ CLOSED · [object Promise] · Flinders AE 121374H · 289 broad/292 strict gaps u
 CLAIM · [object Promise] · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · academic entry only: reuse new shared source job a25d19c7 and compare registered sheet country/qualification scope, no link-lane changes
 
 CLOSED · [object Promise] · Adelaide AE 272 broad/273 strict unchanged; new shared page_text a25d19c7 on existing 69c448a0, signed same PDF hash. Separate India/Nepal/global exact qualifications and Note B in existing L1446:L1448 + F18/G5; readback verified. No new reader job, capture, binding, draft, activation or admission. Release249 12 shared-code cases queued, no lane mutation. Next Melbourne release250 draft-only UniFinder output.
+
+CLAIM · [object Promise] · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · AE only: inspect fresh shared UniFinder draft result ede52666 for qualification/scale acceptance; no activation
