@@ -1,0 +1,441 @@
+From 7437a0f610d74ac9652cab6dd85ad36877a97b57 Mon Sep 17 00:00:00 2001
+From: Claude <noreply@anthropic.com>
+Date: Sat, 26 Dec 2026 17:32:54 +1100
+Subject: [PATCH] Evidence-ApprovedAddress (s2199): one exact off-host address
+ a provider's own page embeds, never its host
+MIME-Version: 1.0
+Content-Type: text/plain; charset=UTF-8
+Content-Transfer-Encoding: 8bit
+
+pipeline.evidence_approved_addresses with logged set and withdraw routes (Platform Admin or the service): the
+approval, the own-host embedding page and its stored copy, the reason. security.evidence_approved_address_v1
+matches the exact https address only. The capture gate (ondemand_page_capture_v2) and the page host answer
+(provider_page_host_v1, 'own') take it; provider_hosts_v1 is unchanged, so the host is never opened. Both
+replaced definitions are md5-checked before replacement and read back after. No catalogue value; no edge
+function change (redirects off the address stay refused; robots.txt still read on that host).
+COORD-S1 release 231 §6 (name approved under the Platform Admin's 26 Dec item 2), release 247 §3.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01A4GjyCYqvywfax8xaNvsx8
+---
+ ..._cf247_s2199_evidence_approved_address.sql | 267 ++++++++++++++++++
+ .../tests/s2199_evidence_approved_address.sql |  67 +++++
+ ...vidence-approved-address-contract.spec.mjs |  58 ++++
+ 3 files changed, 392 insertions(+)
+ create mode 100644 supabase/migrations/20261217227500_cf247_s2199_evidence_approved_address.sql
+ create mode 100644 supabase/tests/s2199_evidence_approved_address.sql
+ create mode 100644 tests/uat/cf-247-s2199-evidence-approved-address-contract.spec.mjs
+
+diff --git a/supabase/migrations/20261217227500_cf247_s2199_evidence_approved_address.sql b/supabase/migrations/20261217227500_cf247_s2199_evidence_approved_address.sql
+new file mode 100644
+index 000000000..ee7339bd9
+--- /dev/null
++++ b/supabase/migrations/20261217227500_cf247_s2199_evidence_approved_address.sql
+@@ -0,0 +1,267 @@
++-- CF-247 s2199 Evidence-ApprovedAddress (COORD-S1 release 231 §6, name approved by COORD-S1 under the Platform Admin's 26 Dec item 2 delegation,
++-- recorded in V743-DECISION-AUTHORITY.md; carries out the Platform Admin's 26 Dec item 8 "Allow that one address"; release 247 §3: built for any
++-- number of single addresses). Generic engine; no university, address, host or value in this file.
++-- One stored exception per (provider, exact address) for a document that the university's own page embeds but that is served from another host:
++--   * pipeline.evidence_approved_addresses holds each one with its approval (who, when, the words), the embedding page (an own-host address and the
++--     id of its stored copy) and the reason. Set with security.evidence_approved_address_set_v1 (Platform Admin or the service), withdrawn with
++--     security.evidence_approved_address_withdraw_v1. Both log to pipeline.admin_control_events.
++--   * security.evidence_approved_address_v1(provider, url): true only for that exact https address (fragment dropped, host lower-cased; path and query
++--     as written). It never opens the host: security.provider_hosts_v1 is unchanged, so discovery, site maps, crawls and link rules do not see it.
++--   * security.ondemand_page_capture_v2: the capture gate also accepts the exact approved address. robots.txt and challenge pages are still
++--     respected by ondemand-crawl (robotsGate on that host), and any redirect off the address is refused (REDIRECTED) because the hosts passed to
++--     the edge function are the provider's own only. No edge function change.
++--   * security.provider_page_host_v1: the exact approved address answers 'own', so the stored copy goes through the same flow as any own page
++--     (RULE 0 §8: the reader its settings name, the GOLD2 match, the validator, one recorded outcome). Any other address on that host stays
++--     'unknown_host'.
++--   * A withdrawn row stops new captures and new 'own' answers at once; nothing already stored or admitted is withdrawn by this change.
++-- The database cannot read a stored copy, so the set route checks that the embedding page is on the provider's own host and that the named stored
++-- copy is that page's, for this provider; that the copy embeds the address is the approver's statement in the approval and is kept with it.
++-- Live definitions replaced (read 26 Dec 2026 17:4x AEDT, live head 20261217227000; the migration stops if either differs):
++--     security.ondemand_page_capture_v2(uuid, text, text, text, text, text)    definition md5 f120b7d817dc51b3d0b6c3ea0cd3f1a3
++--     security.provider_page_host_v1(uuid, text)                               definition md5 2af79164c5f92d0e6e5aeceb7783e7ee
++-- Version 20261217227500 sits below the open #2574 (228000) and #2579 (229000) so neither needs a rename.
++-- G3 untouched (no consumer object). Nothing dropped or deleted. No job, no setting. No temporary objects. Spend: none.
++-- Replaces: security.ondemand_page_capture_v2(uuid, text, text, text, text, text) and security.provider_page_host_v1(uuid, text), in place
++-- Retires: nothing
++-- Guards: tests/uat/cf-247-s2199-evidence-approved-address-contract.spec.mjs; rolled-back database test supabase/tests/s2199_evidence_approved_address.sql
++
++set local lock_timeout = '10s';  -- fixed: lock wait for the function definitions
++
++do $pre$
++begin
++  if md5(pg_get_functiondef('security.ondemand_page_capture_v2(uuid,text,text,text,text,text)'::regprocedure)) <> 'f120b7d817dc51b3d0b6c3ea0cd3f1a3' then
++    raise exception 's2199 pre-flight: security.ondemand_page_capture_v2 differs from the definition read'; end if;
++  if md5(pg_get_functiondef('security.provider_page_host_v1(uuid,text)'::regprocedure)) <> '2af79164c5f92d0e6e5aeceb7783e7ee' then
++    raise exception 's2199 pre-flight: security.provider_page_host_v1 differs from the definition read'; end if;
++end $pre$;
++
++create table if not exists pipeline.evidence_approved_addresses (
++  id bigint generated always as identity primary key,
++  provider_id uuid not null references catalogue.providers(id),
++  address text not null check (address ~ '^https://[a-z0-9.-]+[/?]'),
++  embedding_page_url text not null,
++  embedding_evidence_id uuid not null references pipeline.evidence_artifacts(id),
++  approval text not null check (length(btrim(approval)) >= 10),
++  reason text not null check (length(btrim(reason)) >= 10),
++  state text not null default 'approved' check (state in ('approved', 'withdrawn')),
++  created_by text,
++  created_at timestamptz not null default now(),
++  withdrawn_at timestamptz,
++  withdrawn_reason text,
++  check ((state = 'withdrawn') = (withdrawn_at is not null))
++);
++create unique index if not exists evidence_approved_addresses_one_live
++  on pipeline.evidence_approved_addresses (provider_id, address) where state = 'approved';
++comment on table pipeline.evidence_approved_addresses is 'CF-247 s2199 Evidence-ApprovedAddress: one exact address per row that a provider''s own page embeds but another host serves, approved by a person (approval words, embedding own page and its stored copy, reason). The exact address may be captured and counts as the provider''s own page; its host is never opened. Set and withdrawn only through security.evidence_approved_address_set_v1 and security.evidence_approved_address_withdraw_v1.';
++alter table pipeline.evidence_approved_addresses enable row level security;
++revoke all on pipeline.evidence_approved_addresses from public, anon, authenticated;
++
++-- the one form an approved address is held and compared in: https only, fragment dropped, host lower-cased, path and query as written
++create or replace function security.evidence_address_norm_v1(p_url text)
++ returns text
++ language sql
++ immutable
++ set search_path to ''
++as $function$
++  select case when u ~* '^https://[^/?#@\s]+([/?][^\s]*)?$'
++              then 'https://' || lower(substring(u from '^https://([^/?#]+)')) || coalesce(substring(u from '^https://[^/?#]+([/?].*)$'), '/') end
++    from (select regexp_replace(regexp_replace(btrim(coalesce(p_url, '')), '#.*$', ''), '^https://', 'https://', 'i') u) x
++$function$;
++comment on function security.evidence_address_norm_v1(text) is 'CF-247 s2199: an https address as Evidence-ApprovedAddress holds and compares it (fragment dropped, host lower-cased); null for anything else.';
++revoke all on function security.evidence_address_norm_v1(text) from public, anon, authenticated;
++
++create or replace function security.evidence_approved_address_v1(p_provider uuid, p_url text)
++ returns boolean
++ language sql
++ stable security definer
++ set search_path to ''
++as $function$
++  select p_provider is not null and security.evidence_address_norm_v1(p_url) is not null
++     and exists (select 1 from pipeline.evidence_approved_addresses a
++                  where a.provider_id = p_provider and a.state = 'approved' and a.address = security.evidence_address_norm_v1(p_url))
++$function$;
++comment on function security.evidence_approved_address_v1(uuid, text) is 'CF-247 s2199 Evidence-ApprovedAddress: true only for the exact https address approved for this provider (never its host).';
++revoke all on function security.evidence_approved_address_v1(uuid, text) from public, anon, authenticated;
++
++create or replace function security.evidence_approved_address_set_v1(p_provider uuid, p_address text, p_embedding_page_url text,
++                                                                     p_embedding_evidence uuid, p_approval text, p_reason text, p_author text default null)
++ returns jsonb
++ language plpgsql
++ security definer
++ set search_path to ''
++as $function$
++declare v_addr text := security.evidence_address_norm_v1(p_address); v_embed text := security.evidence_address_norm_v1(p_embedding_page_url);
++        v_host text; v_ehost text; v_id bigint; v_actor text := coalesce(case when auth.uid() is not null then 'user:' || auth.uid()::text end, nullif('lane:' || btrim(coalesce(p_author, '')), 'lane:'));
++begin
++  if current_user <> 'postgres' and coalesce(auth.role(), '') <> 'service_role' and coalesce(security.current_role_rank(), 0) < 5 then
++    raise exception 'Platform Admin or the service required' using errcode = '42501';
++  end if;
++  if v_actor is null then raise exception 'INVALID_INPUT: name who records the approval' using errcode = '22023'; end if;
++  if not exists (select 1 from catalogue.providers p where p.id = p_provider) then raise exception 'INVALID_INPUT: unknown provider' using errcode = '22023'; end if;
++  if v_addr is null then raise exception 'INVALID_INPUT: the approved address must be one https address' using errcode = '22023'; end if;
++  if v_embed is null then raise exception 'INVALID_INPUT: the embedding page must be one https address' using errcode = '22023'; end if;
++  if length(v_addr) > 1000 then raise exception 'INVALID_INPUT: the address is longer than 1,000 characters' using errcode = '22023'; end if;
++  if length(btrim(coalesce(p_approval, ''))) < 10 then raise exception 'INVALID_INPUT: give the approval (who, when, the words), at least 10 characters' using errcode = '22023'; end if;
++  if length(btrim(coalesce(p_reason, ''))) < 10 then raise exception 'INVALID_INPUT: give a reason of at least 10 characters' using errcode = '22023'; end if;
++  v_host := regexp_replace(substring(v_addr from '^https://([^/?#:]+)'), '^www\.', '');
++  v_ehost := regexp_replace(substring(v_embed from '^https://([^/?#:]+)'), '^www\.', '');
++  -- an address on the provider's own hosts needs no exception
++  if exists (select 1 from unnest(security.provider_hosts_v1(p_provider)) h where h <> '' and (v_host = h or v_host like '%.' || h)) then
++    raise exception 'INVALID_INPUT: % is on the provider''s own hosts; no exception is needed', v_host using errcode = '22023';
++  end if;
++  -- the embedding page is on the provider's own hosts (not through another approved address)
++  if not exists (select 1 from unnest(security.provider_hosts_v1(p_provider)) h where h <> '' and (v_ehost = h or v_ehost like '%.' || h)) then
++    raise exception 'INVALID_INPUT: the embedding page % is not on the provider''s own hosts', v_ehost using errcode = '22023';
++  end if;
++  -- the named stored copy is that page's, for this provider
++  if not exists (select 1 from pipeline.evidence_artifacts e
++                  where e.id = p_embedding_evidence and security.evidence_address_norm_v1(e.source_url) = v_embed
++                    and (e.entity_id = p_provider or e.metadata->>'provider_id' = p_provider::text)) then
++    raise exception 'INVALID_INPUT: the stored copy % is not the provider''s copy of the embedding page', p_embedding_evidence using errcode = '22023';
++  end if;
++  if exists (select 1 from pipeline.evidence_approved_addresses a where a.provider_id = p_provider and a.address = v_addr and a.state = 'approved') then
++    raise exception 'INVALID_INPUT: this address is already approved for the provider' using errcode = '22023';
++  end if;
++  insert into pipeline.evidence_approved_addresses (provider_id, address, embedding_page_url, embedding_evidence_id, approval, reason, created_by)
++  values (p_provider, v_addr, v_embed, p_embedding_evidence, btrim(p_approval), btrim(p_reason), v_actor)
++  returning id into v_id;
++  insert into pipeline.admin_control_events (area, action, target, detail, actor)
++  values ('evidence_approved_address', 'approve', 'approved_address:' || v_id,
++          jsonb_build_object('id', v_id, 'provider_id', p_provider, 'address', v_addr, 'embedding_page_url', v_embed, 'embedding_evidence_id', p_embedding_evidence,
++                             'approval', btrim(p_approval), 'reason', btrim(p_reason), 'by', v_actor, 'change_ref', 'CF-247 s2199 Evidence-ApprovedAddress'), auth.uid());
++  return jsonb_build_object('ok', true, 'id', v_id, 'address', v_addr, 'state', 'approved');
++end $function$;
++comment on function security.evidence_approved_address_set_v1(uuid, text, text, uuid, text, text, text) is 'CF-247 s2199 Evidence-ApprovedAddress: record one exact off-host address that the provider''s own page embeds, with the approval, the embedding page and its stored copy, and the reason (Platform Admin or the service; logged).';
++revoke all on function security.evidence_approved_address_set_v1(uuid, text, text, uuid, text, text, text) from public, anon, authenticated;
++
++create or replace function security.evidence_approved_address_withdraw_v1(p_id bigint, p_reason text, p_author text default null)
++ returns jsonb
++ language plpgsql
++ security definer
++ set search_path to ''
++as $function$
++declare r pipeline.evidence_approved_addresses%rowtype; v_actor text := coalesce(case when auth.uid() is not null then 'user:' || auth.uid()::text end, nullif('lane:' || btrim(coalesce(p_author, '')), 'lane:'));
++begin
++  if current_user <> 'postgres' and coalesce(auth.role(), '') <> 'service_role' and coalesce(security.current_role_rank(), 0) < 5 then
++    raise exception 'Platform Admin or the service required' using errcode = '42501';
++  end if;
++  if v_actor is null then raise exception 'INVALID_INPUT: name who withdraws the approval' using errcode = '22023'; end if;
++  if length(btrim(coalesce(p_reason, ''))) < 10 then raise exception 'INVALID_INPUT: give a reason of at least 10 characters' using errcode = '22023'; end if;
++  select * into r from pipeline.evidence_approved_addresses a where a.id = p_id for update;
++  if r.id is null then raise exception 'INVALID_INPUT: unknown approved address %', p_id using errcode = '22023'; end if;
++  if r.state <> 'approved' then return jsonb_build_object('ok', true, 'id', r.id, 'state', r.state, 'changed', false); end if;
++  update pipeline.evidence_approved_addresses set state = 'withdrawn', withdrawn_at = now(), withdrawn_reason = btrim(p_reason) where id = r.id;
++  insert into pipeline.admin_control_events (area, action, target, detail, actor)
++  values ('evidence_approved_address', 'withdraw', 'approved_address:' || r.id,
++          jsonb_build_object('id', r.id, 'provider_id', r.provider_id, 'address', r.address, 'reason', btrim(p_reason), 'by', v_actor,
++                             'change_ref', 'CF-247 s2199 Evidence-ApprovedAddress'), auth.uid());
++  return jsonb_build_object('ok', true, 'id', r.id, 'state', 'withdrawn', 'changed', true);
++end $function$;
++comment on function security.evidence_approved_address_withdraw_v1(bigint, text, text) is 'CF-247 s2199 Evidence-ApprovedAddress: withdraw one approved address with a reason (Platform Admin or the service; logged). New captures and own-page answers stop at once; nothing stored or admitted is withdrawn.';
++revoke all on function security.evidence_approved_address_withdraw_v1(bigint, text, text) from public, anon, authenticated;
++
++-- security.ondemand_page_capture_v2: the capture gate also accepts the exact approved address
++CREATE OR REPLACE FUNCTION security.ondemand_page_capture_v2(p_provider uuid, p_url text, p_reason text, p_via text DEFAULT 'claude_session'::text, p_read text DEFAULT 'direct_first'::text, p_cookie text DEFAULT NULL::text)
++ RETURNS jsonb
++ LANGUAGE plpgsql
++ SECURITY DEFINER
++ SET search_path TO ''
++AS $function$
++declare v_id uuid := gen_random_uuid(); v_req jsonb; v_res jsonb; v_why text; v_site text; v_host text; v_url text; v_limit int; v_map int;
++        v_path text; v_query text; v_seg text;
++        v_open_via text := case when p_via in ('claude_session', 'admin_screen', 'fi', 'aer', 'desc', 's1') then p_via else 'claude_session' end;
++begin
++  if current_user <> 'postgres' and coalesce(auth.role(), '') <> 'service_role' and coalesce(security.current_role_rank(), 0) < 5 then
++    raise exception 'Platform Admin or the service required' using errcode = '42501';
++  end if;
++  if coalesce(btrim(p_reason), '') = '' then raise exception 'INVALID_INPUT: a reason is required' using errcode = '22023'; end if;
++  -- s1802: original_file asks for the university's document itself (direct read first, then Firecrawl rawBase64)
++  if coalesce(p_read, '') not in ('direct_first', 'firecrawl', 'original_file') then raise exception 'INVALID_INPUT: read is direct_first, firecrawl or original_file' using errcode = '22023'; end if;
++  -- s1678: one Cookie header (name=value pairs separated by "; "), on the direct read only
++  if p_cookie is not null then
++    if length(p_cookie) > 500 or p_cookie !~ '^[A-Za-z0-9_-]+=[^;\s]*(; [A-Za-z0-9_-]+=[^;\s]*)*$' then
++      raise exception 'INVALID_INPUT: the cookie is name=value pairs separated by "; " (at most 500 characters)' using errcode = '22023';
++    end if;
++    if p_read <> 'direct_first' then raise exception 'INVALID_INPUT: a cookie capture is a direct read only' using errcode = '22023'; end if;
++  end if;
++  v_url := regexp_replace(btrim(coalesce(p_url, '')), '#.*$', '');  -- only the fragment goes; the query string is the page
++  if v_url !~* '^https://[^/?#@\s]+([/?][^\s]*)?$' then raise exception 'INVALID_INPUT: the address must be one https address' using errcode = '22023'; end if;
++  select lower(regexp_replace(regexp_replace(coalesce(p.website, ''), '^https?://', '', 'i'), '^www\.|[/:?#].*$', '', 'g')) into v_site
++    from catalogue.providers p where p.id = p_provider;
++  v_host := lower(substring(v_url from '^https://([^/?#]+)'));
++  if coalesce(v_site, '') = '' then raise exception 'INVALID_INPUT: the provider has no registered website' using errcode = '22023'; end if;
++  -- s1659 (COORD-197): the provider's hosts (website, host aliases, approved extra domains) and their subdomains
++  -- CF-247 s2199 Evidence-ApprovedAddress: or this one exact address, approved for this provider (never its host)
++  if not exists (select 1 from unnest(security.provider_hosts_v1(p_provider)) h where v_host = h or v_host like '%.' || h)
++     and not security.evidence_approved_address_v1(p_provider, v_url) then
++    raise exception 'INVALID_INPUT: % is not one of the provider''s hosts (%)', v_host, array_to_string(security.provider_hosts_v1(p_provider), ', ') using errcode = '22023';
++  end if;
++  v_url := 'https://' || v_host || coalesce(substring(v_url from '^https://[^/?#]+([/?].*)$'), '/');
++  if length(v_url) > 1000 then raise exception 'INVALID_INPUT: the address is longer than 1,000 characters' using errcode = '22023'; end if;
++  -- D41 (COORD-20261204-087, 088): English only, refused before anything is reserved or fetched, so no credit is spent
++  v_path := lower(coalesce(substring(v_url from '^https://[^/?#]+(/[^?#]*)'), '/'));
++  v_query := coalesce(substring(v_url from '\?(.*)$'), '');
++  if v_query ~* '(^|&)(language|lang|hl|locale)=' then
++    v_why := 'HELD:NOT_ENGLISH (D41): a language query parameter';
++  else
++    select s.seg into v_seg
++      from unnest(string_to_array(btrim(v_path, '/'), '/')) with ordinality s(seg, n)
++     where s.seg ~ '^[a-z]{2,3}([-_]([a-z]{2}|hans|hant|latn|cyrl|arab|[0-9]{3}))?$'
++       and (s.seg ~ '[-_]' or s.n = 1 and security.language_segment_counts_v1(p_provider, v_host))  -- s1816 (COORD-435 item 2): a bare first segment is a language only by the reader rule
++       and split_part(replace(s.seg, '_', '-'), '-', 1) <> 'en'
++       and exists (select 1 from ref.languages l where l.code = split_part(replace(s.seg, '_', '-'), '-', 1) and l.status = 'active')
++     limit 1;
++    if v_seg is not null then v_why := 'HELD:NOT_ENGLISH (D41): language path segment /' || v_seg || '/'; end if;
++  end if;
++  select x.version into v_map from pipeline.uni_adapter_mapping_versions x where x.provider_id = p_provider and x.state in ('qualified', 'active')
++   order by x.version desc limit 1;
++  v_limit := greatest(ceil(security.pipeline_num_v1('ondemand.scrape_worst_credits', 5))::int, 1);
++  v_why := coalesce(v_why, case when security.pipeline_num_v1('ondemand.crawl_on', 0) < 1 then 'HELD:CRAWL_OFF'
++                when exists (select 1 from pipeline.ondemand_crawls c where c.page_url = v_url and c.request_cookie is not distinct from p_cookie and c.state in ('starting', 'running')) then 'a capture of this address is in progress' end);
++  if v_why is null then
++    v_req := security.on_demand_open_v1(v_open_via, btrim(p_reason), array[p_provider],
++                                        jsonb_build_object('credit_cap', v_limit, 'crawl', v_id, 'page_capture', true, 'url', v_url), null, array['firecrawl']);
++    v_res := security.spend_reserve_v1('ondemand-crawl:' || v_id::text, v_limit, 'ondemand_crawl', p_provider, v_url, (v_req->>'id')::uuid, 'ondemand-crawl:' || v_id::text);
++    if not coalesce((v_res->>'reserved')::boolean, false) then v_why := 'spend ' || coalesce(v_res->>'refusal', 'refused'); perform security.on_demand_close_v1((v_req->>'id')::uuid); end if;
++  end if;
++  insert into pipeline.ondemand_crawls (id, provider_id, mapping_version, request_id, reservation_key, include_paths, page_limit, page_url, page_read, state, refused, reason, requested_via, finished_at, request_cookie, page_format)
++  values (v_id, p_provider, coalesce(v_map, 0), (v_req->>'id')::uuid, 'ondemand-crawl:' || v_id::text, '{}'::text[], 1, v_url, case when p_read = 'original_file' then 'direct_first' else p_read end,
++          case when v_why is null then 'starting' else 'refused' end, v_why, btrim(p_reason), coalesce(p_via, 'claude_session'), case when v_why is not null then now() end, p_cookie, case when p_read = 'original_file' then 'original_file' end);
++  if v_why is not null then return jsonb_build_object('crawl_id', v_id, 'state', 'refused', 'refused', v_why, 'url', v_url); end if;
++  perform pipeline.svc_pilot_submit_nonce('ondemand-crawl', jsonb_build_object('action', case when p_via='mapping_build' then 'mapping_document' else 'page' end, 'crawl_id', v_id, 'provider_id', p_provider, 'url', v_url, 'read', p_read,
++                                                                               'hosts', to_jsonb(security.provider_hosts_v1(p_provider)),
++                                                                               -- CF-247 s1930: the capture lane whose format profile ondemand-crawl uses
++                                                                               'lane', coalesce(nullif(current_setting('cf.capture_lane', true), ''), 'capture_' || coalesce(nullif(p_via, ''), 'claude_session'))) || case when p_via in ('provider_small','mapping_build') then jsonb_build_object('provider_small',p_via='provider_small',
++   'document_max_bytes',security.pipeline_num_v1('entry.pdf_max_bytes',0)::int) else '{}'::jsonb end || case when p_cookie is not null then jsonb_build_object('cookie', p_cookie) else '{}'::jsonb end
++   || case when p_read = 'original_file' then jsonb_build_object('document_max_bytes', security.pipeline_num_v1('entry.pdf_max_bytes', 0)::int) else '{}'::jsonb end
++   -- v7.2 close item 8: the declared view's Firecrawl steps, checked and set for this call only by security.ondemand_page_capture_v3
++   || case when nullif(current_setting('cf.capture_actions', true), '') is not null then jsonb_build_object('actions', current_setting('cf.capture_actions', true)::jsonb) else '{}'::jsonb end);
++  return jsonb_build_object('crawl_id', v_id, 'state', 'starting', 'url', v_url, 'read', p_read, 'reserved', v_limit, 'request_id', v_req->>'id',
++                            'next', 'select state, pages_stored, credits_used, refused from pipeline.ondemand_crawls where id = ''' || v_id || '''');
++end $function$;
++
++-- security.provider_page_host_v1: the exact approved address answers 'own'
++CREATE OR REPLACE FUNCTION security.provider_page_host_v1(p_provider uuid, p_url text)
++ RETURNS text
++ LANGUAGE sql
++ STABLE SECURITY DEFINER
++ SET search_path TO ''
++AS $function$
++  with u as (select regexp_replace(lower(coalesce(substring(p_url from '^https?://([^/?#:]+)'), '')), '^www\.', '') host)
++  select case when u.host = '' then 'no_url'
++              when exists (select 1 from unnest(security.provider_hosts_v1(p_provider)) h where h <> '' and (u.host = h or u.host like '%.' || h)) then 'own'
++              -- CF-247 s2199 Evidence-ApprovedAddress: one exact address approved for this provider counts as its own page; its host does not
++              when security.evidence_approved_address_v1(p_provider, p_url) then 'own'
++              when exists (select 1 from catalogue.providers o, lateral (select regexp_replace(lower(coalesce(substring(o.website from '^(?:https?://)?([^/?#:]+)'), '')), '^www\.', '') b) ob
++                            where o.id <> p_provider and o.lifecycle_status = 'active' and ob.b <> '' and (u.host = ob.b or u.host like '%.' || ob.b)) then 'other_provider'
++              else 'unknown_host' end
++    from u
++$function$;
++
++do $post$
++begin
++  if pg_get_functiondef('security.ondemand_page_capture_v2(uuid,text,text,text,text,text)'::regprocedure) not like '%and not security.evidence_approved_address_v1(p_provider, v_url) then%' then
++    raise exception 's2199 read-back: the capture gate does not take the approved address'; end if;
++  if pg_get_functiondef('security.provider_page_host_v1(uuid,text)'::regprocedure) not like '%when security.evidence_approved_address_v1(p_provider, p_url) then ''own''%' then
++    raise exception 's2199 read-back: provider_page_host_v1 does not take the approved address'; end if;
++end $post$;
+diff --git a/supabase/tests/s2199_evidence_approved_address.sql b/supabase/tests/s2199_evidence_approved_address.sql
+new file mode 100644
+index 000000000..88b8cc235
+--- /dev/null
++++ b/supabase/tests/s2199_evidence_approved_address.sql
+@@ -0,0 +1,67 @@
++-- CF-247 s2199 Evidence-ApprovedAddress (COORD-S1 release 231 §6; release 247 §3), rolled back. No university, address or host is written here: the
++-- provider and its embedding page are taken from a live stored own-host copy, and the approved address is an invented one on a reserved name
++-- (.invalid), set and read inside this transaction only. No capture is sent: the invented address carries a language query parameter, so once the
++-- host gate passes the capture is held (HELD:NOT_ENGLISH, D41) before anything is reserved or submitted.
++--   (1) the set route refuses an address on the provider's own hosts, an embedding page off its hosts, and a stored copy of another page;
++--   (2) before approval, the capture gate refuses the address and provider_page_host_v1 answers 'unknown_host';
++--   (3) after approval: the exact address passes the capture gate, answers 'own', and the fragment is ignored; another path on the same host
++--       is still refused by the gate and still 'unknown_host' (the host is never opened); another provider gets nothing;
++--   (4) after withdrawal: the gate refuses it again and it answers 'unknown_host'; both changes are logged.
++-- Ends with CF-DBTEST-PASSED. Everything is rolled back (scripts/ci/db-test.sh). No temporary objects.
++set local statement_timeout = '95s';  -- fixed: below the Management API's 100-second answer limit
++do $t$
++declare v_p uuid; v_other uuid; v_ev uuid; v_page text; v_own text; v_addr text := 'https://s2199-fixture.invalid/doc/fees-2027?lang=en';
++        v_res jsonb; v_id bigint; v_refused boolean; v_err text;
++begin
++  -- a provider with a stored copy of a page on its own hosts
++  select e.entity_id, e.id, e.source_url into v_p, v_ev, v_page
++    from pipeline.evidence_artifacts e
++   where e.entity_id is not null and e.source_url ~* '^https://' and e.metadata->>'kind' = 'ondemand_crawl_page'
++     and security.provider_page_host_v1(e.entity_id, e.source_url) = 'own'
++   order by e.created_at desc limit 1;
++  if v_p is null then raise exception 's2199: no own-host stored copy to test with'; end if;
++  select p.id into v_other from catalogue.providers p where p.id <> v_p order by p.id limit 1;
++  v_own := 'https://' || (security.provider_hosts_v1(v_p))[1] || '/s2199-fixture';
++
++  -- (1) refusals of the set route
++  v_refused := false; begin perform security.evidence_approved_address_set_v1(v_p, v_own, v_page, v_ev, 'test approval words', 'test reason words', 's2199 test');
++  exception when others then v_refused := sqlerrm like '%own hosts; no exception%'; end;
++  if not v_refused then raise exception 's2199 (1): an own-host address was accepted'; end if;
++  v_refused := false; begin perform security.evidence_approved_address_set_v1(v_p, v_addr, 'https://s2199-other.invalid/page', v_ev, 'test approval words', 'test reason words', 's2199 test');
++  exception when others then v_refused := sqlerrm like '%embedding page%not on the provider''s own hosts%'; end;
++  if not v_refused then raise exception 's2199 (1): an embedding page off the provider''s hosts was accepted'; end if;
++  v_refused := false; begin perform security.evidence_approved_address_set_v1(v_p, v_addr, v_own, v_ev, 'test approval words', 'test reason words', 's2199 test');
++  exception when others then v_refused := sqlerrm like '%is not the provider''s copy of the embedding page%'; end;
++  if not v_refused then raise exception 's2199 (1): a stored copy of another page was accepted'; end if;
++
++  -- (2) before approval
++  if security.provider_page_host_v1(v_p, v_addr) <> 'unknown_host' then raise exception 's2199 (2): the address is % before approval', security.provider_page_host_v1(v_p, v_addr); end if;
++  v_refused := false; begin perform security.ondemand_page_capture_v2(v_p, v_addr, 's2199 rolled-back test');
++  exception when others then v_refused := sqlerrm like '%is not one of the provider''s hosts%'; end;
++  if not v_refused then raise exception 's2199 (2): the capture gate took an unapproved address'; end if;
++
++  -- (3) approved
++  v_res := security.evidence_approved_address_set_v1(v_p, v_addr, v_page, v_ev, 'test approval words', 'test reason words', 's2199 test');
++  v_id := (v_res->>'id')::bigint;
++  if not security.evidence_approved_address_v1(v_p, v_addr || '#section') then raise exception 's2199 (3): the fragment changed the match'; end if;
++  if security.provider_page_host_v1(v_p, v_addr) <> 'own' then raise exception 's2199 (3): the approved address is not own'; end if;
++  v_res := security.ondemand_page_capture_v2(v_p, v_addr, 's2199 rolled-back test');
++  if v_res->>'state' <> 'refused' or v_res->>'refused' not like 'HELD:NOT_ENGLISH%' then raise exception 's2199 (3): the capture gate answered %', v_res; end if;
++  if security.provider_page_host_v1(v_p, 'https://s2199-fixture.invalid/other') <> 'unknown_host' then raise exception 's2199 (3): another path on the host is not unknown_host'; end if;
++  v_refused := false; begin perform security.ondemand_page_capture_v2(v_p, 'https://s2199-fixture.invalid/other', 's2199 rolled-back test');
++  exception when others then v_refused := sqlerrm like '%is not one of the provider''s hosts%'; end;
++  if not v_refused then raise exception 's2199 (3): the gate opened the host'; end if;
++  if security.evidence_approved_address_v1(v_other, v_addr) then raise exception 's2199 (3): another provider got the approval'; end if;
++  if (security.provider_hosts_v1(v_p) @> array['s2199-fixture.invalid']) then raise exception 's2199 (3): the host entered provider_hosts_v1'; end if;
++
++  -- (4) withdrawn
++  v_res := security.evidence_approved_address_withdraw_v1(v_id, 'test withdrawal reason', 's2199 test');
++  if not (v_res->>'changed')::boolean then raise exception 's2199 (4): withdraw changed nothing'; end if;
++  if security.provider_page_host_v1(v_p, v_addr) <> 'unknown_host' then raise exception 's2199 (4): a withdrawn address is still own'; end if;
++  v_refused := false; begin perform security.ondemand_page_capture_v2(v_p, v_addr, 's2199 rolled-back test');
++  exception when others then v_refused := sqlerrm like '%is not one of the provider''s hosts%'; end;
++  if not v_refused then raise exception 's2199 (4): the gate took a withdrawn address'; end if;
++  if (select count(*) from pipeline.admin_control_events c where c.area = 'evidence_approved_address' and c.target = 'approved_address:' || v_id) <> 2 then
++    raise exception 's2199 (4): approve and withdraw are not both logged'; end if;
++  raise notice 'CF-DBTEST-PASSED s2199 evidence approved address';
++end $t$;
+diff --git a/tests/uat/cf-247-s2199-evidence-approved-address-contract.spec.mjs b/tests/uat/cf-247-s2199-evidence-approved-address-contract.spec.mjs
+new file mode 100644
+index 000000000..cdb6c4b84
+--- /dev/null
++++ b/tests/uat/cf-247-s2199-evidence-approved-address-contract.spec.mjs
+@@ -0,0 +1,58 @@
++// Guards: CF-247 s2199 Evidence-ApprovedAddress (COORD-S1 release 231 §6, name approved by COORD-S1 under the Platform Admin's 26 Dec item 2; his item 8 "Allow that one address"; release 247 §3): one exact off-host address a provider's own page embeds may be captured and counts as its own page; its host is never opened.
++// Source contract on the migration (no database): the table and its two logged routes, the exact-address check, the capture gate and the page host
++// answer, the md5 pre-flight of both replaced definitions, and no catalogue value. The rolled-back database proof is supabase/tests/s2199_evidence_approved_address.sql.
++import { test, expect } from '@playwright/test'
++import fs from 'node:fs'
++
++const MIG = 'supabase/migrations/20261217227500_cf247_s2199_evidence_approved_address.sql'
++const DBT = 'supabase/tests/s2199_evidence_approved_address.sql'
++const sql = fs.readFileSync(MIG, 'utf8')
++
++test('housekeeping header, md5 pre-flight of both replaced definitions and a read-back', () => {
++  expect(sql).toMatch(/^-- Replaces: security\.ondemand_page_capture_v2\(uuid, text, text, text, text, text\) and security\.provider_page_host_v1\(uuid, text\), in place$/m)
++  expect(sql).toMatch(/^-- Retires: nothing$/m)
++  expect(sql).toContain("md5(pg_get_functiondef('security.ondemand_page_capture_v2(uuid,text,text,text,text,text)'::regprocedure)) <> 'f120b7d817dc51b3d0b6c3ea0cd3f1a3'")
++  expect(sql).toContain("md5(pg_get_functiondef('security.provider_page_host_v1(uuid,text)'::regprocedure)) <> '2af79164c5f92d0e6e5aeceb7783e7ee'")
++  expect(sql).toMatch(/do \$post\$[\s\S]*s2199 read-back/)
++  expect(sql).toMatch(/comment on table pipeline\.evidence_approved_addresses is /)
++  expect(sql).toMatch(/alter table pipeline\.evidence_approved_addresses enable row level security;/)
++  expect(sql).not.toMatch(/^\s*(drop|delete|truncate)\b/im)
++  expect(sql).not.toMatch(/create\s+temp/i)
++})
++
++test('the exception is one exact address: never the host', () => {
++  // the capture gate takes the exact approved address beside the provider's hosts; provider_hosts_v1 is not replaced
++  expect(sql).toContain('and not security.evidence_approved_address_v1(p_provider, v_url) then')
++  expect(sql).not.toMatch(/function security\.provider_hosts_v1/i)
++  // the page host answer: the exact approved address is 'own', placed after the own-host test
++  const host = sql.slice(sql.indexOf('CREATE OR REPLACE FUNCTION security.provider_page_host_v1'))
++  expect(host.indexOf("when security.evidence_approved_address_v1(p_provider, p_url) then 'own'")).toBeGreaterThan(host.indexOf("then 'own'"))
++  // the match is on the normalised address, for the provider, approved only
++  expect(sql).toMatch(/a\.provider_id = p_provider and a\.state = 'approved' and a\.address = security\.evidence_address_norm_v1\(p_url\)/)
++  expect(sql).toMatch(/create unique index if not exists evidence_approved_addresses_one_live[\s\S]*where state = 'approved'/)
++})
++
++test('set and withdraw: Platform Admin or the service, own-host embedding page and its stored copy, approval and reason, logged', () => {
++  for (const fn of ['evidence_approved_address_set_v1', 'evidence_approved_address_withdraw_v1']) {
++    const body = sql.slice(sql.indexOf(`create or replace function security.${fn}(`)).split('$function$;')[0]
++    expect(body).toContain("coalesce(security.current_role_rank(), 0) < 5")
++    expect(body).toContain("insert into pipeline.admin_control_events")
++    expect(body).toMatch(/give a reason of at least 10 characters/)
++  }
++  expect(sql).toContain("is on the provider''s own hosts; no exception is needed")
++  expect(sql).toContain("the embedding page % is not on the provider''s own hosts")
++  expect(sql).toContain("is not the provider''s copy of the embedding page")
++  expect(sql).toMatch(/give the approval \(who, when, the words\)/)
++  for (const f of ['evidence_address_norm_v1(text)', 'evidence_approved_address_v1(uuid, text)', 'evidence_approved_address_set_v1(uuid, text, text, uuid, text, text, text)', 'evidence_approved_address_withdraw_v1(bigint, text, text)'])
++    expect(sql).toContain(`revoke all on function security.${f} from public, anon, authenticated;`)
++})
++
++test('no catalogue value in the migration or the database test (RULE 0 §5)', () => {
++  const code = sql.split('\n').filter((l) => !/^\s*--/.test(l)).join('\n')
++  expect(code).not.toMatch(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i)
++  expect(code).not.toMatch(/https?:\/\/[a-z0-9-]+\.[a-z]/i)
++  const t = fs.readFileSync(DBT, 'utf8')
++  expect(t).toContain('CF-DBTEST-PASSED')
++  for (const u of t.match(/https:\/\/[a-z0-9.-]+/gi) || []) expect(u).toMatch(/\.invalid$/)
++  expect(t).not.toMatch(/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i)
++})
+-- 
+2.43.0
+
