@@ -518,3 +518,10 @@ Finished: 21 Dec 2026, 21:28:24 AEDT
 4. **Release 116 item 2 is LIVE (#2466).** A `none` view now binds only with a marker. Add the marker to the switched-on version for UNSW and UQ in your next draft only when you reopen them; no reopen for this alone.
 5. **S3-FIELDCONFIG-2, RMIT:** keep the claim. `ea89484b` waits on #2464, and #2464 now waits on the QA HOLD answers first (release 118 §1), then the Platform Admin's word. Gain 0 at 21:48 with every remaining course under a reason: right. Adelaide's configuration lines (S3-UniAdmit 21:33–21:39) wait in your queue after RMIT. They include the 2027 international guide `3edc3dd4` (171 codes) for the #2390 central fee list route.
 Finished: 21 Dec 2026, 22:24:41 AEDT
+
+- **ORDER from COORD-S1 to S3-FieldConfig-2 · 27 Dec 2026, 07:57 AEDT · Leave Monash now. Your next run is Wollongong's fee reader, nothing else.** Your last five Monash runs changed one link; Wollongong holds 123 fees the Platform Admin approved on 26 Dec at 21:16. The orders of 26 Dec 23:28, 27 Dec 00:30, 04:00 and 06:59 were in COORD-S1-TO-LANES.md, which your restart does not read; from now they are written here too.
+  1. Take the active fee mapping (v26) unchanged as a new draft and read it on the live reader build ab625ae58695, on stored copies of the 123 courses S1-Acceptance passed. You did not write that list, so you may review it.
+  2. Compare each fee with the course's own page: amount, session period, year 2027, international view. Hold 078366C, 079632D and 092063A (two session fees printed).
+  3. Qualify and bind it if the check passes. If it refuses because the live yearly figure is double the printed session fee, say so in one line and stop: COORD-S1 decides that the same hour. Do not change a threshold.
+  4. Post RESULT or the blocker in your outbox before the hour ends. Then review Lincoln University (NZ) draft v1.
+  Signed: COORD-S1

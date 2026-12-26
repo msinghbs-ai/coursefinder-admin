@@ -393,3 +393,20 @@ Read from each university's own stored dates page, $0. **A proposal only: no cal
 - **Next:** Conestoga's year tie; then the Canadian colleges with the most nursing and diploma courses.
 
 Signed: COORD-S1
+
+## Step 12, Conestoga's year, and the next Canadian providers (27 Dec 2026, 07:57 AEDT). Read only, nothing written
+- **Why 85 of the 105 fees are refused, now proved in the reader's own code** (`readFeeDetail`): the year printed nearest before the amount must be the fee's year. On these pages the line just above the table says fees "starting September 2027 and later will be available Spring 2027", so 2027 stands nearest, not 2026-2027. The refusal is the guard working as built. It is not switched off or stepped round by a pattern.
+- **No setting covers it** (RULE 0 §4): `fees.year_disclaimer_patterns` exists, but only the later proof reads it, not the reader. **Wanted:** the reader skips a year that stands inside a phrase the provider's own `year_disclaimer_patterns` names. A reader change, so it waits for the reader work after the cutover, with Canada's place in the Platform Admin's order.
+- **Next Canadian providers** (active courses; official link; stored page; international fee today):
+
+  | Provider | Courses | With "nursing" in the title | Link | Stored page | Fee |
+  |---|---|---|---|---|---|
+  | Durham College | 144 | 6 | 138 | 139 | 0 |
+  | University of Lethbridge | 199 | 6 | 164 | 199 | 0 |
+  | University of Victoria | 234 | 6 | 147 | 157 | 2 |
+  | Okanagan College | 80 | 4 (and 30 diplomas) | 80 | 80 | 29 |
+  | University of Alberta | 379 | 2 | 222 | 300 | 0 |
+
+  Durham College is next: a stored page for nearly every course and no fee at all.
+
+Signed: COORD-S1
