@@ -1907,3 +1907,5 @@ Finished: 27 Dec 2026, 01:54:28 AEDT
 STARTED 27 Dec 2026, 02:52:28 AEDT · restart · English only: fresh mandate and register read, mandatory reports, current gate and exact proof delta.
 
 CLAIM 27 Dec 2026, 02:58:01 AEDT · Monash University · English only · material shared D74 comparison delta: 8 rows (137917–137932), verify selected-pin vs historical copy, retained component gaps, no B6 write. Flinders FC87–89 screen all examined exact registrations already scored except previously held 121091H; no new gap reopen.
+
+CLOSED 27 Dec 2026, 03:00:13 AEDT · Monash University · English · 516/530 scored, 14 gaps unchanged, 8 shared D74 rows 137917–137932 on ab625ae58695, 7 typed checks pass, only two selected-pin unchanged complete controls; 098319M previously proved asymmetric bands on selected f2c044bb (109390, older build), 021276J selected 109169 and historical 137926 both quote/minimum false. No first-fill, no new current-build selected partial-band proof. Prior v30 held. University record a8399788, lesson 056c21c6, Monash J16/AU53 H7 verified values, native formats, validation/neighbours. No new EN read, credits, activation or admission.
