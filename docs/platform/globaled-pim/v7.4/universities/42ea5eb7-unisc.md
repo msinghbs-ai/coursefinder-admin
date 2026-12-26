@@ -459,3 +459,18 @@ UniSC entry 2027 A449:L896 appended and exact readback: 444 unique rows (148 cou
 
 ### Closed, 26 Dec 2026, 03:59 AEDT
 Admit now 2b0307ae settled and wrote 2 starts: 073869J 8 March 2027 and 088886G 12 July 2027, both checked on Website and Zoho. Courses with a dated 2027 start 102 to 103; start rows 203 to 205; fees 126 unchanged. Correction: v31 was switched on at about 03:28. Still showing beside the new rows: an undated "March" row on 073869J and an undated "July" row on 088886G (left for COORD-S1). Open items are in the CLOSED line of the same time in LANES-TO-S2-BUILD.md.
+
+## EN shared-read delta · 26 Dec 2026, 13:53:06 AEDT
+
+26 Dec 2026, 13:53:06 AEDT · EN shared delta 143/148, 5 held. 026639B/056828D exact own mobility pages no direct numeric; policy 48ac4252 UG O6/all5.5 vs PG O6.5/all6, both levels on same code; preserve variant requirement. 039195G/056829C shared inbound/no individual code (056829C wrong Study Abroad pin); 059941A EAP partner page prints 050110B, no own selected capture. No new scoped typed result. 066289K #125670 and 098401F #125713 signed IELTS O7/all7, raw min null/typed incomplete; retained overall-only threshold, separate other test row not combined. Candidate component completion not permitted. Release240/232 B6/Gate C hold, no activation or canonical write; zero gain/credits/reads.
+
+Current exact gaps (old evidence/reasons retained above):
+- 026639B · 526bd77f-97c3-43c3-9761-ab2720d9e6c3 · bound · 81ff5a60-3147-4c42-9274-b6cfe1ece5f9 · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+- 039195G · f1ea05d1-2989-4881-9c7c-fa78b60540bb · bound · no selected evidence · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+- 056828D · 8292990b-9df7-472d-a0fa-4b1549614087 · bound · 298bf78d-1a6e-4f74-9cd9-bdcf057953da · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+- 056829C · a60b5399-d5df-4277-be31-128046183dd2 · mismatch · 90723611-284d-4b88-9e74-7b3bebbbadad · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+- 059941A · 098623ce-1001-42b8-8919-40b42a965f62 · bound · no selected evidence · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+
+Retained current-bound incomplete/score/component comparison leads (not automatic corrections): 2 tuples. 066289K #125670 2c18f5b0-7624-4996-be7e-3e520563b6ff · raw {"quote":"IELTS (Academic): Overall 7.0 with 7.0 in Listening, Reading, Writing, and Speaking ","overall":7,"lowest_band":null} · typed {"source":"incomplete","overall":null,"components":null,"minimum_band":null} · retained [{"overall":7,"evidence":"0af1f76b-52b7-4a36-8be3-8b0a9f325bcd","components":{}},{"overall":65,"evidence":"0af1f76b-52b7-4a36-8be3-8b0a9f325bcd","components":{}}]; 098401F #125713 d0a95b42-ad85-47ac-88bc-a734ce2135c8 · raw {"quote":"IELTS (Academic): Overall 7.0 with 7.0 in Listening, Reading, Writing, and Speaking ","overall":7,"lowest_band":null} · typed {"source":"incomplete","overall":null,"components":null,"minimum_band":null} · retained [{"overall":7,"evidence":"150c9aaa-6ac4-4f6f-8b77-f806841c640a","components":{}},{"overall":65,"evidence":"150c9aaa-6ac4-4f6f-8b77-f806841c640a","components":{}}]
+
+143/148 unchanged; no receipt/consumer delta. Retry on actual changed dependency, COORD independent qualification and exact source identity, never rerun unchanged.
