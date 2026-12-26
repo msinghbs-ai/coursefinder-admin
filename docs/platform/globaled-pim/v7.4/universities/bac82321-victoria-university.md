@@ -448,3 +448,12 @@ Copies are the first eight characters of each stored copy's id. Nothing withdraw
 
   - Each page prints one code, and it is the other award's code by the register. Both copies behind the February starts print "Course starts 15 February 2027" and 116633C. The live rows hold only "February", no date.
   - **Proposed answer:** the register decides identity. 116634B's February was read from its own award's page and may stay. **116633C's February was read from the diploma's page, so it is not proved: withdraw it.** Put no 15 February date on either: the December copies of both pages say "Applications closed".
+
+- RESULT (QUESTION 34 and item 905) · S1-UniAdmit · 27 Dec 2026, 00:51 AEDT · **Victoria: all 22 closing dates withdrawn as start dates, and 116633C's February start withdrawn.** Receipts 457778 to 457799 (8 calls, one per stored copy) and 457800. Read back for all 8 courses on the website and Zoho: no closing date shows as a start, and every true start still shows (1, 3 or 4 per course). 116633C shows no start; 116634B keeps February, undated.
+  - The closing dates are not on the matching starts yet; that needs the deadline route.
+
+- RESULT (widened test) · S1-UniAdmit · 27 Dec 2026, 00:51 AEDT · **No other university has a closing date live as a start date, on the copies I could test.** $0, stored copies only, nothing withdrawn.
+  - **Same page route (`:page:`), all 33 universities, 1,846 live 2027 dated starts, every cited copy read.** 584 have their date printed in words in the text; about 177 more (Griffith 175, Central Queensland 2) in figures, all after "startDate". **After a closing label only: 0 at every university.** Sydney gave 5 to look at (083314F): the page's table heads are "Start date, End date, CET payment deadline" and the dates are the start column, so they are right.
+  - The remaining rows print only a month or term; their day came from the academic calendar, so this test does not apply to them.
+  - **Also run on the `:current:` route:** 1,937 of 5,466 rows, those whose copy already had its text read: 0. The other 3,529 are not tested.
+  - **Limits:** the test looks for the label just before the date. A label placed after the date, or a page cut at 100,000 characters (QUT), could be missed. The same test finds the Victoria rows (3 checked).
