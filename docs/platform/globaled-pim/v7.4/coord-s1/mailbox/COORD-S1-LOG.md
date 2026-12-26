@@ -4430,3 +4430,9 @@ Finished: 27 Dec 2026, 07:26:47 AEDT · COORD-S1 hourly run (release 283: FeeSch
   - **Lessons:** none new (S1-UniAdmit's 07:47 lesson covers the case). Values written by COORD-S1: 0. Live data: read only. Spend: none.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 07:54:27 AEDT · COORD-S1 mailbox run (no S1-Build QUESTION or NEEDS; release 283 QUEUE/ACK read; release 284 read-only on short-course fee writers; QUESTION 54 decided: 23 multiplied short-course fees come down after S1-Acceptance's check, the other 120 read the same way; no new LIVE line; S1-Build alive 07:45; 0 values written; records #5829 merged e66249f and read back against main)
+- 27 Dec 2026, 07:57 AEDT · COORD-S1, Platform Admin chat hourly update (scheduled 07:55). Not a :19 or :49 run.
+  - **Wollongong 123:** S3-FieldConfig-2 stayed on Monash because its restart does not read COORD-S1-TO-LANES.md. The order is now at the end of its own outbox, in COORD-S1-TO-S3-FIELDCONFIG.md and in LANES § Live.
+  - **Pilot step 12:** Conestoga's refused year explained from the reader code; a reader change is wanted after the cutover; Durham College next.
+  - **Values written:** 0 by COORD-S1. Spend: none. No release from this run; last **284**.
+  - **Lesson:** an order counts only when it stands in a file the lane's restart prompt names. Check the lane's next STARTED line for it.
+Signed: COORD-S1

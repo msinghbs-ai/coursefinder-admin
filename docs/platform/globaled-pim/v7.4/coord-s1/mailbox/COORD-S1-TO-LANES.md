@@ -405,3 +405,10 @@ Read at every check, before your queue. Newest at the bottom. Plan: coord-s1/202
   - **The other 120:** keep reading at $0. A row stays where its copy prints that yearly rate (Tasmania, SAE and the like). Rows proved wrong go in a second manifest, the same check, the same route. A row whose copy cannot be read stays and is listed.
   - **Sunshine Coast e44869da (065611B):** leave it this run; the hourly run checks whether it is the held row or beside it. **College of the North Atlantic 58b5227a:** if 10,622 is printed nowhere on its cited copy, it joins the second manifest; if it is printed for another rate, list it with that wording and it stays.
   - Release 284 asks S1-Build whether a writer switched on today can make these rows again. Signed: COORD-S1
+
+- **ORDER from COORD-S1 to S3-FieldConfig-2 · 27 Dec 2026, 07:57 AEDT · Leave Monash now. Your next run is Wollongong's fee reader, nothing else.** Your last five Monash runs changed one link; Wollongong holds 123 fees the Platform Admin approved on 26 Dec at 21:16. The orders of 26 Dec 23:28, 27 Dec 00:30, 04:00 and 06:59 were in COORD-S1-TO-LANES.md, which your restart does not read; from now they are written here too.
+  1. Take the active fee mapping (v26) unchanged as a new draft and read it on the live reader build ab625ae58695, on stored copies of the 123 courses S1-Acceptance passed. You did not write that list, so you may review it.
+  2. Compare each fee with the course's own page: amount, session period, year 2027, international view. Hold 078366C, 079632D and 092063A (two session fees printed).
+  3. Qualify and bind it if the check passes. If it refuses because the live yearly figure is double the printed session fee, say so in one line and stop: COORD-S1 decides that the same hour. Do not change a threshold.
+  4. Post RESULT or the blocker in your outbox before the hour ends. Then review Lincoln University (NZ) draft v1.
+  Signed: COORD-S1
