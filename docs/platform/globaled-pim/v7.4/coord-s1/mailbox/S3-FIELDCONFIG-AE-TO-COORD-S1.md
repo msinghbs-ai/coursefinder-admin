@@ -1659,3 +1659,5 @@ LESSON: A registered-source matrix route can be live even while exact course AE 
 Finished: 26 Dec 2026, 11:07:42 AEDT
 
 STARTED 26 Dec 2026, 11:52:33 AEDT · restart · reconcile latest live academic entry sources/gap coverage and continue from last recorded university; India, Nepal and global kept separate.
+
+CLAIM 26 Dec 2026, 11:55:07 AEDT · Western Sydney University · 1719c3ba-1ddf-483e-935e-c750124ba99c · academic_entry India/Nepal/global · S3-FieldConfig-AE · reconcile 175 remaining broad gaps, signed central sources and exact current course scope; release 234 hold in force.
