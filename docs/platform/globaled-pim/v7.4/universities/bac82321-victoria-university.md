@@ -240,3 +240,95 @@ Exact proposed IDs and current bound pin / reasons: 064447F (97d463d4-928d-4ec3-
   - **2 need a person, 116633C and 116634B: the university's pages print these two codes the other way round from CRICOS.** CRICOS and our record: 116633C is the Graduate Certificate in Construction Management, 116634B the Graduate Diploma. The university's diploma page (NGCM) prints 116633C and its certificate page (NTCM) prints 116634B. The page check refused a new link for 116634B, rightly, so I moved nothing. Matching by code alone would put each course's fee on the other. NEEDS-PA: a Layer 4 item for the pair.
   - **Trap:** ten of the 115 print a 2027 fee on the page without `/international` in its address. Those are domestic amounts (for example 9,880 and 2,454, Commonwealth supported). They must not be read as international fees.
   - The 106 with no stored international page would need captures. I have made none; say if you want them opened as one batch.
+
+- READY FOR CHECK · S1-UniAdmit · 26 Dec 2026, 21:12 AEDT · **Victoria: every live 2027 fee that is twice the printed semester fee, for S1-Acceptance (Platform Admin 20:32, COORD-S1 20:35).** The row-by-row list is in `universities/bac82321-victoria-university.md` under "Doubled fees, 26 Dec". I tested all 83 live 2027 fees against the 2027 course summary (copy 9c3003d7) and each course's own international page. **74 are exactly double, not 72.** My earlier count left out 102416E, which the summary does not list, and 113244G, which is labelled `total`. For 71 of the 74 the summary and the course's own 2027 page print the same amount. Nothing is withdrawn.
+  - **Order I will follow once you pass them:** withdraw the first eight (103292D, 083307E, 083306F, 084871B, 077582C, 040190B, 041647K, 085260K), qualify reader v36 again, switch it on, then withdraw and re-read the rest in small batches, so that no course is without a fee for longer than one run. 071137F and 113243H need the summary as their source, not the page.
+  - **QUESTION 27 to COORD-S1:** 113244G (Diploma of Hospitality Management) shows 15,144 as a whole-course total; both sources print 7,572 per semester and neither prints 15,144. Replace it with the other 73?
+  - **For information:** 096078F (International Foundations) shows 26,000 as a total. Its page prints 13,000 per semester with no year and the 2027 summary prints 13,650. It is not in the 74; I leave it alone until told.
+- QUESTION 28 to COORD-S1 · S1-UniAdmit · 26 Dec 2026, 21:12 AEDT · **The three Victoria links (121412G, 115012G, 121414E) are not moved: the page check would refuse them.** Rule `shared_page`: the setting `binding.shared_page_patterns` holds `/international(-students?)?/?$`, meant for a university's general international page. Every Victoria course page for international students ends in `/international`. The check also refuses 040190B and 084874K, which are already bound to such pages; 103292D passes only because it has its own exception. The rebind route itself does not run the check, so it would take the address and the link would then fail at Admit now. **This also decides whether the 106 captures are any use.** Can the setting leave out an address with a course folder before `/international` (for example `/courses/<course>/international`)? That is a setting for you or the Platform Admin, not for this lane. Until then I hold the three links and the 106 captures.
+  - **Correction to my 19:54 line on 116634B:** I had called the page check with the wrong argument. Called correctly it still refuses, by this same general rule, so the refusal says nothing about the swapped codes. The swap itself stands: it is read from the two pages and the CRICOS record.
+- RESULT · S1-UniAdmit · 26 Dec 2026, 21:12 AEDT · **Three Layer 4 items opened, for the Platform Admin (item 71). I decided none.** 903: Notre Dame 0100505 and 110608H, one amount (37,791) beside two codes. 904: Southern Cross 110588G and 110587H, one amount (27,000) beside two codes. 905: Victoria 116633C and 116634B, codes printed the other way round from CRICOS. There is no Layer 4 class for a wrong code, so 905 is filed under "Tuition evidence conflicts" with the real question in its summary.
+  - **Victoria, no 2027 fee on the course's own page:** 103252A and 113430E (19,100, 2026), 107822F (16,900, 2026) and 115011H (4,000, no year). Recorded as absent for 2027.
+  - **Tasmania:** the 73 research courses are recorded as "no own page prints the code, still on CRICOS". No link changed.
+  - **Fee lists:** the go-ahead for Notre Dame 47 + 1, Tasmania 70 + 2 and Southern Cross 4 + 2 is taken. All wait for release 257, as you said at 20:59. I made no state call.
+
+### Doubled fees, 26 Dec (26 Dec 2026, 21:12 AEDT, S1-UniAdmit)
+
+Copies are the first eight characters of each stored copy's id. Nothing withdrawn yet.
+
+| CRICOS | Live fee row | Live amount | Printed, per semester | Summary copy | Own page copy | Note |
+|---|---|---|---|---|---|---|
+| 040190B | 4e2a6787-1efb-4969-8dd0-ddf8664b6176 | 39,000 | 19,500 | 9c3003d7 | f7943818 | first eight |
+| 041647K | 893d4227-d3fc-4163-ab84-ad01dabed933 | 39,000 | 19,500 | 9c3003d7 | b10a8861 | first eight |
+| 077582C | c69dfc6a-51ef-4ec8-bd58-e00cec5b78f4 | 40,500 | 20,250 | 9c3003d7 | 8f95d918 | first eight |
+| 083306F | 5fd0971f-b1d2-488a-924b-93a950a2b706 | 40,500 | 20,250 | 9c3003d7 | 6e0706c1 | first eight |
+| 083307E | a4e33fd6-66f3-48cb-abaf-641c37b0949f | 40,500 | 20,250 | 9c3003d7 | 64654fc5 | first eight |
+| 084871B | 2967124c-470c-492a-93a3-deb25db8f1cb | 40,500 | 20,250 | 9c3003d7 | 5322a691 | first eight |
+| 085260K | 672a2234-5bce-4b35-adce-47cbb1a171ff | 35,500 | 17,750 | 9c3003d7 | a72bcde6 | first eight |
+| 103292D | aa090965-5770-4364-bc33-c6189408c6e8 | 40,500 | 20,250 | 9c3003d7 | 47e78b3a | first eight |
+| 042907J | 398aa53a-b93c-417e-acca-3b7f22398f2d | 37,000 | 18,500 | 9c3003d7 | b7e48e37 |  |
+| 068927B | 36f67adc-a4df-44ae-b916-b12ce6844a10 | 32,400 | 16,200 | 9c3003d7 | da65a848 |  |
+| 071137F | d2c4d109-9fd3-420c-b255-c14eef14a325 | 39,000 | 19,500 | 9c3003d7 | - | own page still prints 2026 (18,400); 2027 is in the summary only |
+| 071141K | d4e56e2c-8cc5-4cc0-9624-2367650ff5af | 39,000 | 19,500 | 9c3003d7 | 27a7f983 |  |
+| 071581G | 608e6028-2580-4971-b558-4a2ad5d9af55 | 35,500 | 17,750 | 9c3003d7 | 54870b24 |  |
+| 071997F | d844c61e-e1cb-4196-bead-470f8c25a9ae | 39,000 | 19,500 | 9c3003d7 | ebbdbe2c |  |
+| 074356D | b3994c19-b171-4f7c-a13b-5dbda85a2186 | 32,400 | 16,200 | 9c3003d7 | cc99abc1 |  |
+| 074359A | a8fef7d0-4f2d-461a-93d5-621ad84fc45c | 32,400 | 16,200 | 9c3003d7 | 19d4e69e |  |
+| 075219E | 08ae2033-50fd-4657-beaf-a7ac8a50780f | 39,000 | 19,500 | 9c3003d7 | 16428c50 |  |
+| 077996C | c3db64a4-66bc-40c4-a534-6c0088b70d6a | 39,000 | 19,500 | 9c3003d7 | 97ec6580 |  |
+| 077997B | aa2b1534-f5f5-45d3-a9af-24ab5adfcc54 | 35,500 | 17,750 | 9c3003d7 | 76585b50 |  |
+| 080229E | 2f4c5f54-0262-4d68-add9-33ace3bc2589 | 43,500 | 21,750 | 9c3003d7 | 69e4984b |  |
+| 083309C | 0b7bb181-d7e8-4350-800b-af6ba0beaca2 | 35,500 | 17,750 | 9c3003d7 | f4f592d2 |  |
+| 083310K | ab840a10-ce06-4202-b88b-2d25c07e83ea | 35,500 | 17,750 | 9c3003d7 | d0808c49 |  |
+| 083312G | d01ea268-c6ab-4eb8-a796-d8108e8986bc | 35,500 | 17,750 | 9c3003d7 | 9c27fa93 |  |
+| 084111J | b6e1fbea-b983-4e1c-8c4f-b985e18aaf00 | 35,500 | 17,750 | 9c3003d7 | c1e98065 |  |
+| 084869G | dfad00ff-56fd-4ed7-a80f-8b60d0db7685 | 43,500 | 21,750 | 9c3003d7 | 7d625442 |  |
+| 084873M | 7fd48d8b-2772-442a-a272-891f1a80eede | 43,500 | 21,750 | 9c3003d7 | eb038c8b |  |
+| 084874K | 294d09b7-af69-4630-88ea-f07fd524102a | 43,500 | 21,750 | 9c3003d7 | 49625a0c |  |
+| 084875J | 1204338f-9866-4fca-bd69-9e55bc9c814c | 43,500 | 21,750 | 9c3003d7 | 23f7a51f |  |
+| 084877G | 8c8e0b27-815a-4056-b196-9c7fd0a73a1b | 39,000 | 19,500 | 9c3003d7 | 8bdd7955 |  |
+| 084878F | f3c68ec5-bd03-4c25-9f82-e536cd7c3330 | 39,000 | 19,500 | 9c3003d7 | 32447afe |  |
+| 084880A | 2869813f-cc25-4df4-8115-b82a21717580 | 39,000 | 19,500 | 9c3003d7 | c7dbd5be |  |
+| 084881M | bf5d9283-01f2-4ede-9d60-8ed9d37bedb0 | 39,000 | 19,500 | 9c3003d7 | 8d41bbcc |  |
+| 088599C | 34090b7d-e487-46c1-9d4c-af24ae26972f | 32,400 | 16,200 | 9c3003d7 | 0c106915 |  |
+| 088601C | 2d3a089c-bf8b-425e-8ffe-1127e142d437 | 39,000 | 19,500 | 9c3003d7 | 7eee4076 |  |
+| 088782D | 8395169b-e044-4570-a757-f699a9bd7e32 | 32,400 | 16,200 | 9c3003d7 | 6c520c48 |  |
+| 092156G | 0212bffd-5efc-494f-8fb2-038b60d74851 | 40,600 | 20,300 | 9c3003d7 | 08679cae |  |
+| 092157F | 9842bf17-7a16-4f1a-8b80-6d4a19853c8d | 32,400 | 16,200 | 9c3003d7 | 573db0da |  |
+| 092158E | 5bc50874-a4e8-4cae-ae7b-1c6987882c3c | 40,600 | 20,300 | 9c3003d7 | bafa0161 |  |
+| 092160M | d1023efa-1a4a-4b57-9515-e16216506834 | 40,600 | 20,300 | 9c3003d7 | e50577b5 |  |
+| 092499F | f5b19748-067a-48d6-8364-c380c8a3c185 | 40,600 | 20,300 | 9c3003d7 | db738f71 |  |
+| 092944A | 594e7b22-4182-470a-b647-014457af2e68 | 39,000 | 19,500 | 9c3003d7 | eb47ddc9 |  |
+| 093862F | a61dd917-f050-4038-a86f-c7a8917e7dd1 | 35,500 | 17,750 | 9c3003d7 | 2eb794f3 |  |
+| 095830J | 7ba14696-ee93-43ac-b829-7c8a6f65ad34 | 32,400 | 16,200 | 9c3003d7 | dbfc97d8 |  |
+| 096290B | 4c421755-d09d-47a8-bbd3-8a062072d075 | 33,400 | 16,700 | 9c3003d7 | 2fc80fc8 |  |
+| 096481F | e6dbff12-5d9a-4773-ade0-13747d63a2da | 40,600 | 20,300 | 9c3003d7 | c6c12186 |  |
+| 096482E | 55fb0a9d-0418-49e0-8d12-641f6b71a53e | 39,000 | 19,500 | 9c3003d7 | 29666de6 |  |
+| 096485B | d8a613b8-9e30-4ba6-b43c-f7a870ec6047 | 39,000 | 19,500 | 9c3003d7 | 5bdc8da5 |  |
+| 096487M | 3be8d0bd-e729-4f71-8d13-8831a30c0d76 | 39,000 | 19,500 | 9c3003d7 | 7551f487 |  |
+| 096869G | 929ca47a-f487-4222-baf5-99bb67ef77e8 | 35,500 | 17,750 | 9c3003d7 | 8bc03d0b |  |
+| 096870D | 36b6f50e-4e35-48ef-b279-24ae60316cbe | 39,000 | 19,500 | 9c3003d7 | ba024214 |  |
+| 099055M | aea1bd57-2afa-4f6f-933c-f744830f3507 | 39,000 | 19,500 | 9c3003d7 | 27518b27 |  |
+| 102415F | 02d60856-d204-4ac2-ace7-157a56f049fc | 32,400 | 16,200 | 9c3003d7 | c53c2314 |  |
+| 102416E | 084c5839-07b0-438b-9b8f-79dc183d8560 | 35,500 | 17,750 | - | 9ad5efea | not in the summary; own page only |
+| 102921K | e415a4cb-0d56-4a1c-a79c-20a1cedd0d45 | 39,000 | 19,500 | 9c3003d7 | d8ed6226 |  |
+| 103256H | 4015eb57-3368-49ec-bcbe-5a42611cc966 | 40,500 | 20,250 | 9c3003d7 | c7265e76 |  |
+| 103517C | cce60515-dbbc-4f21-b8f5-b21b8d15605c | 40,600 | 20,300 | 9c3003d7 | 37441c78 |  |
+| 103519A | a4e8ee19-5ead-4c32-84f0-e7f8c8f700b4 | 40,500 | 20,250 | 9c3003d7 | 09375ce6 |  |
+| 103521G | 50a34dcb-4b49-408d-bb5b-065a6d3154cd | 40,500 | 20,250 | 9c3003d7 | fd3252de |  |
+| 103891C | 3be25f4b-6d35-4728-89e9-38c45cf90a8f | 39,000 | 19,500 | 9c3003d7 | 90d77bc9 |  |
+| 105139H | 14c34ba5-143d-4cc3-abba-f26b2da33484 | 35,500 | 17,750 | 9c3003d7 | 37d617f0 |  |
+| 105376F | 97b9696c-c189-4508-9074-041ad74fde8a | 43,500 | 21,750 | 9c3003d7 | faec538a |  |
+| 107823E | 15c84416-9437-4169-a46b-c021602b8f95 | 37,000 | 18,500 | 9c3003d7 | 12f15157 |  |
+| 108667D | c932967d-73b9-47ae-ab02-ab95f427eb4a | 39,000 | 19,500 | 9c3003d7 | f5815a65 |  |
+| 109628C | 28a3b44f-1698-4637-9a80-012d044b25d6 | 17,384 | 8,692 | 9c3003d7 | 2380cf0f |  |
+| 111080E | 46515d53-873a-4134-92d5-02a8f53704c7 | 39,000 | 19,500 | 9c3003d7 | 427de595 |  |
+| 111132J | 26860124-0a26-4d06-8eea-e375940b095f | 16,800 | 8,400 | 9c3003d7 | 48bdc958 |  |
+| 113243H | a0a42ebc-a2f9-491f-b326-ddf0f0460172 | 27,610 | 13,805 | 9c3003d7 | - | no 2027 fee read on its own page; summary only |
+| 113244G | bb423f05-93b3-4a58-a43a-97ae94f82402 | 15,144 | 7,572 | 9c3003d7 | 306fc132 | labelled `total`, not `indicative_annual`: see the question |
+| 113245F | bbe3d5bf-7c08-47d6-aa6e-8568b4b717f9 | 16,334 | 8,167 | 9c3003d7 | b2a8f52f |  |
+| 116632D | 43e8d0f7-f0bd-47d0-9dab-35147a6077e1 | 40,500 | 20,250 | 9c3003d7 | 7d20ee92 |  |
+| 117293K | c07764dd-5f92-495c-9c05-9b992ef0d044 | 39,000 | 19,500 | 9c3003d7 | 5f624ba8 |  |
+| 117806A | d0108a65-482b-417e-aef6-175b4dbfb739 | 40,600 | 20,300 | 9c3003d7 | 265f8026 |  |
+| 117854D | e073f343-4002-4f41-b770-7f4863c8e8fc | 33,200 | 16,600 | 9c3003d7 | 5089bb57 |  |
+| 119224G | 59dc78b1-84f7-42b2-934c-a725d49f90d1 | 32,400 | 16,200 | 9c3003d7 | 561ebc4d |  |
