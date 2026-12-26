@@ -1752,3 +1752,5 @@ CLAIM 26 Dec 2026, 18:58:41 AEDT · La Trobe University · English · current sh
 CLOSED 26 Dec 2026, 18:59:25 AEDT · La Trobe University · 55 distinct current bound candidates, 48 potential band completions (31 indexed), 3 old P0 conflicts, 4 controls, 15 exact gaps unchanged. Register L12/H39 verified; no first-fill or EN switch. Current manifest linked in provider record to aid governed replay.
 
 CLAIM 26 Dec 2026, 18:59:45 AEDT · University of Southern Queensland · English only · one current shared signed first-fill candidate among seven prior held gaps; verify prior reason and exact course scope.
+
+CLOSED 26 Dec 2026, 19:00:19 AEDT · UniSQ · 103177G current exact signed first-fill candidate 135307, same incomplete failure before gate, 7 gap reasons unchanged. Register L12/H44 verified; 0 gain. No duplicate engine request; existing B6 parity.
