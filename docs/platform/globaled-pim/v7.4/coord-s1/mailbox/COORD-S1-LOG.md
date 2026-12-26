@@ -4368,3 +4368,11 @@ Finished: 27 Dec 2026, 05:39:24 AEDT · COORD-S1 hourly run (release 279: #2598 
   - **Lessons:** none. Values written: 0. Live data: none touched.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 05:51:32 AEDT · COORD-S1 mailbox run (no S1-Build QUESTION or NEEDS; no release, last stays 279; #2598 merge time corrected to 05:22:44; UNSW 2dd94e7c settled and QUESTION 52 left for the 06:19 hourly; S1-Build alive 05:46; 0 values written; records #5795 merged d80c0af and read back against main)
+- 27 Dec 2026, 06:08 AEDT · COORD-S1, Platform Admin chat hourly update (scheduled 05:55). Not a :19 or :49 run.
+  - **Platform Admin's four answers (06:00)** recorded in V743-DECISION-AUTHORITY.md: wrong values down at once (closes (74)); Australian gaps, New Zealand, Canada after the cutover; UNSW research degrees use the faculty fee as a programme total (replaces the 04:00 gap); Canada shows 2026-27 as 2026.
+  - **Release 280:** one more case for PublishOrder part 3; UNSW faculty fee read-only first, FeeSchedule-GroupRow if a change is needed.
+  - **Decided:** QUESTION 52; Conestoga 4 withdraw, 9 to 2026.
+  - **Canada pilot step 10, Conestoga:** 20 of 105 two-term fees read, 85 refused on the year; starts not safe (offering icons lost in text).
+  - **Values written:** 0 by COORD-S1. Spend: none.
+  - **Lesson:** an icon can carry the audience; text alone then proves nothing about who may apply.
+Signed: COORD-S1

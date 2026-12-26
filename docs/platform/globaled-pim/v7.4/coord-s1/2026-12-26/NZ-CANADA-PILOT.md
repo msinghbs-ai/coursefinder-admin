@@ -361,3 +361,15 @@ Signed: COORD-S1
 - **Next:** Conestoga College (diplomas), then a UBC term date and the undergraduate programmes.
 
 Signed: COORD-S1
+
+## Step 10, Conestoga College, full-time programmes (27 Dec 2026, 06:08 AEDT)
+- Draft mapping v2 (2026-27 fee only). Jobs 87181e99 and 60131155 (text, 261 pages), 5e77a776 and b876c12e (fields, 239 pages, year 2026). Stored pages (12 October to 27 November), $0, nothing written, nothing switched on.
+- **View and year:** each page prints Canadian and international tuition side by side, for a number of terms, under a line naming the 2026-2027 academic year. It says 2027-2028 comes in spring 2027. A dash in the international column means no international fee.
+- **Fees:** 121 pages print an international tuition (105 for 2 terms, 9 for 1 term, 7 for 3 terms); 37 print a dash. **The reader took 20 of the 105, all equal to the page; the other 85 were refused safely (`year_not_associated`).** The likely cause, not yet proved: the page names two academic years. The next draft must tie the fee to the first.
+- **Coverage today:** 18 of 270 programmes hold an international fee. The 105 pages would give most of the rest a 2026 fee.
+- **Live faults found:** 9 fees stored as 2027 are the 2026-27 fee (each cited copy says so). 4 more are wrong amounts. Orders in COORD-S1-TO-LANES.md, 06:08.
+- **Starts are not safe from text yet:** the page lists start months ("SEP 2027 | Waterloo") but marks Canadian and international offerings with icons that the stored text loses. 43 pages also print "Suspended". No start is read until the icon is read from the page itself.
+- **Not provable yet:** as for UBC, no Canadian provider has a type (release 278 §3).
+- **Next:** the year tie and the offering icon for Conestoga; then one calendar proposal for Canterbury, Massey, Waikato and UBC. After the cutover the Platform Admin's order is Australian gaps, New Zealand, then Canada.
+
+Signed: COORD-S1
