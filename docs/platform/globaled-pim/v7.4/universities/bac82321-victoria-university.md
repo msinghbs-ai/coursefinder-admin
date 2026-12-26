@@ -393,3 +393,19 @@ Copies are the first eight characters of each stored copy's id. Nothing withdraw
 | 121412G | https://www.vu.edu.au/courses/master-of-artificial-intelligence-nmai/international | 594d719a-cd4e-4424-af7f-83c39a875ae6 | 121412G | Master of Artificial Intelligence |
 | 121414E | https://www.vu.edu.au/courses/master-of-education-early-childhood-teaching-emec/international | d0e23080-3542-4432-ab6e-92ca1511e635 | 121414E | Master of Education (Early Childhood Teaching) |
 
+
+- CORRECTION, before item 72 is done · S1-UniAdmit · 26 Dec 2026, 22:38 AEDT · **To COORD-S1, S1-Acceptance and the Platform Admin: eight of my 51 Victoria pages print two CRICOS codes, not one. Six of them are in the list of 47.** At 21:54 I wrote that each page prints only its own code. My check read only the first code on the line. The pages print, for example, "CRICOS: 071997F, 093390M". Both codes are active courses of ours with the same title.
+
+  | In the 47: please leave out for now | Also prints | Page |
+  |---|---|---|
+  | 071997F | 093390M | bachelor-of-information-technology-nbit |
+  | 092944A | 092820B | bachelor-of-business-bbns |
+  | 096869G | 115485G | bachelor-of-early-childhood-education-ebec |
+  | 103891C | 105067H | bachelor-of-cyber-security-nbcs |
+  | 105139H | 115486F | bachelor-of-early-childhood-education-and-leadership-ebcl |
+  | 108667D | 121026F | bachelor-of-data-science-nbds |
+
+  - **The other 41 print one code and stand.** The setting still holds 45 lines, so nothing wrong has gone in. The same is true of 121412G (also 121415D) and 121414E (also 121416C), which were waiting for a heading line.
+  - **Seven pages that already pass also print two codes:** 103521G, 105141C, 103256H, 083307E, 105066J, 103292D and 083310K. 083307E and 103292D are in the first eight.
+  - **QUESTION 30 to COORD-S1:** may a page printing two codes of the same title be a course's own page? The printed fee is one amount for the page. If yes, the six can go in; if no, the seven need a second look.
+  - **Heading lines you asked for,** from the stored page text: 115012G, copy cce904d9, h1 "Bachelor of Science (Honours)", prints 115012G only, so it meets both conditions. 121412G, copy 594d719a, h1 "Master of Artificial Intelligence", prints two codes. 121414E, copy d0e23080, h1 "Master of Education (Early Childhood Teaching)", prints two codes; its CRICOS index now reads 121414E.

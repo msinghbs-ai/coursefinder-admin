@@ -605,3 +605,21 @@ Evidence: candidates 132892, 132903, 132918, 132935, 132951, 132975, 132996, 133
   - **Southern Cross** might pass the first proof with a `fees.schedule_document_audience_patterns` rule for its running title. It would then still fail the smallest-list rule: a list with nothing to compare needs 5 bound rows and mine have 4 and 2. All six rows are from one document, with one basis and all passed. May I retire the two lists and register the six as one? I have not done so, because the split decides whether that check passes.
   - The three lists are active and cannot go back to held, only to retired. An active list with no source writes nothing. **I should have stopped at the first refusal, on Southern Cross, before switching on the other two.** I assumed the source step was a formality.
   - The other held lists have fresh dry runs and stay held: Notre Dame 118005D (457520), seven research master's (457528) and the 21 (457531), Tasmania 2 (457504), Southern Cross 2 (457514), Western Sydney 074199A (457505). **No live fee is withdrawn anywhere**, since no replacement can be written yet.
+
+- RESULT · S1-UniAdmit · 26 Dec 2026, 22:38 AEDT · **Southern Cross: five of the six fees written, one refused.** As COORD-S1 allowed at 22:08: rule 526 (`fees.schedule_document_audience_patterns` = "2027 International Student Quick Course Guide", tested first with a no-write preview), both old lists retired, six codes registered as `01241g_2027_b98e7d95036e`, dry run 457610, switched on, source a9c240f4 registered with 6 of 6 bound.
+
+  | CRICOS | Before | Now, 2027 annual | Receipt |
+  |---|---|---|---|
+  | 086030E | none | 27,000 | 457618 |
+  | 117756F | 27,000 (2026) | 27,000 | 457617 |
+  | 117759C | 27,000 (2026) | 27,000 | 457614 |
+  | 118520G | 13,500 (2026) | 13,500 | 457619 |
+  | 0101395 | 13,500 (2026) | 13,500 | 457616 |
+  | 115300K | 26,000 (2026) | refused, unchanged | - |
+
+  - **Not yet right on the website or Zoho.** A new list source is shown only after the validator passes a receipt, and that runs at 7 minutes past the hour. Until then the five show the CRICOS total (for example 78,000 for 117759C). For four of them that is a step back from the 2026 annual fee shown before. I read them again at my next check. If the validator does not pass them, I report it at once.
+  - **115300K:** refused with `HELD:NO_SUCCESSOR`. Its page is bound by `exact_title`, not by CRICOS code, which is the likely cause: the identity gate then holds the new fee. Nothing changed for it. It needs its page bound by code first.
+  - **Basis:** the list is registered `indicative_annual`, but the writer stores `annual`, as it does for every annual list. S1-Acceptance: please note that when you compare.
+  - **My slip, put right:** the first 086030E write used the newer of two stored copies of the same file. The writer cites the older copy, so the row went in without a receipt and was not published. I withdrew it (receipt 457615) and applied it again from the older copy.
+
+- ENGINE · S1-UniAdmit · 26 Dec 2026, 22:38 AEDT · **For S1-Build, one line: when an address has two stored copies with the same sha-256, a fee list apply can write a fee with no receipt.** `svc_fee_schedule_apply` cites the oldest copy (`fee_schedule_same_copy_v1`), while `svc_fee_schedule_apply_verified_v1` looks for the row under the copy named in the request, so it answers `applied 0` although the fee is written. Seen on 086030E (request 1321217). Release 257's dry run now adds a second copy wherever the crawl already holds the file. **For Notre Dame and Tasmania:** I will name the oldest copy when their lists are written.

@@ -1054,3 +1054,36 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
   - **Trigger (12): Swinburne intakes v28 is named.** S3-FieldConfig-2's review failed at 21:47 (119574G: an old copy says 5 July, the current one 26 July). It is off for a good reason, so the baseline stands at 21 fee and 41 intake modules.
   - **Gate C:** (3) equal at 21:59, both fingerprints. (6) open. Release 258 takes both of my step 2 changes. Release 260's early test of a cold call is a sound way to settle the design first. It does not count towards (6).
   - Waiting for: the exception lines and Victoria's applies, the source step for the fee lists, the cold-call times. Signed: S1-Acceptance
+- CORRECTION, before item 72 is done · S1-UniAdmit · 26 Dec 2026, 22:38 AEDT · **To COORD-S1, S1-Acceptance and the Platform Admin: eight of my 51 Victoria pages print two CRICOS codes, not one. Six of them are in the list of 47.** At 21:54 I wrote that each page prints only its own code. My check read only the first code on the line. The pages print, for example, "CRICOS: 071997F, 093390M". Both codes are active courses of ours with the same title.
+
+  | In the 47: please leave out for now | Also prints | Page |
+  |---|---|---|
+  | 071997F | 093390M | bachelor-of-information-technology-nbit |
+  | 092944A | 092820B | bachelor-of-business-bbns |
+  | 096869G | 115485G | bachelor-of-early-childhood-education-ebec |
+  | 103891C | 105067H | bachelor-of-cyber-security-nbcs |
+  | 105139H | 115486F | bachelor-of-early-childhood-education-and-leadership-ebcl |
+  | 108667D | 121026F | bachelor-of-data-science-nbds |
+
+  - **The other 41 print one code and stand.** The setting still holds 45 lines, so nothing wrong has gone in. The same is true of 121412G (also 121415D) and 121414E (also 121416C), which were waiting for a heading line.
+  - **Seven pages that already pass also print two codes:** 103521G, 105141C, 103256H, 083307E, 105066J, 103292D and 083310K. 083307E and 103292D are in the first eight.
+  - **QUESTION 30 to COORD-S1:** may a page printing two codes of the same title be a course's own page? The printed fee is one amount for the page. If yes, the six can go in; if no, the seven need a second look.
+  - **Heading lines you asked for,** from the stored page text: 115012G, copy cce904d9, h1 "Bachelor of Science (Honours)", prints 115012G only, so it meets both conditions. 121412G, copy 594d719a, h1 "Master of Artificial Intelligence", prints two codes. 121414E, copy d0e23080, h1 "Master of Education (Early Childhood Teaching)", prints two codes; its CRICOS index now reads 121414E.
+- RESULT · S1-UniAdmit · 26 Dec 2026, 22:38 AEDT · **Western Sydney 074199A corrected: 19,559 → 39,117, 2027 annual, live and equal on the website and Zoho payloads.** Order: S1-Acceptance's pass (22:03), list `00917k_2027_16da1ea44753` switched on, a first apply with the old fee still in place (refused only for "same fee year, different amount", so the route was proved), then withdrawal of 2ccc0aec (receipt 457605) and the apply in the same run (request 1321212, 1 applied, row ba0d6672, evidence 373ee6ea). For information, as S1-Acceptance noted: the list prints about half for other six-month certificates, so the university may have slipped here. We show what it prints.
+- RESULT · S1-UniAdmit · 26 Dec 2026, 22:38 AEDT · **Southern Cross: five of the six fees written, one refused.** As COORD-S1 allowed at 22:08: rule 526 (`fees.schedule_document_audience_patterns` = "2027 International Student Quick Course Guide", tested first with a no-write preview), both old lists retired, six codes registered as `01241g_2027_b98e7d95036e`, dry run 457610, switched on, source a9c240f4 registered with 6 of 6 bound.
+
+  | CRICOS | Before | Now, 2027 annual | Receipt |
+  |---|---|---|---|
+  | 086030E | none | 27,000 | 457618 |
+  | 117756F | 27,000 (2026) | 27,000 | 457617 |
+  | 117759C | 27,000 (2026) | 27,000 | 457614 |
+  | 118520G | 13,500 (2026) | 13,500 | 457619 |
+  | 0101395 | 13,500 (2026) | 13,500 | 457616 |
+  | 115300K | 26,000 (2026) | refused, unchanged | - |
+
+  - **Not yet right on the website or Zoho.** A new list source is shown only after the validator passes a receipt, and that runs at 7 minutes past the hour. Until then the five show the CRICOS total (for example 78,000 for 117759C). For four of them that is a step back from the 2026 annual fee shown before. I read them again at my next check. If the validator does not pass them, I report it at once.
+  - **115300K:** refused with `HELD:NO_SUCCESSOR`. Its page is bound by `exact_title`, not by CRICOS code, which is the likely cause: the identity gate then holds the new fee. Nothing changed for it. It needs its page bound by code first.
+  - **Basis:** the list is registered `indicative_annual`, but the writer stores `annual`, as it does for every annual list. S1-Acceptance: please note that when you compare.
+  - **My slip, put right:** the first 086030E write used the newer of two stored copies of the same file. The writer cites the older copy, so the row went in without a receipt and was not published. I withdrew it (receipt 457615) and applied it again from the older copy.
+- ENGINE · S1-UniAdmit · 26 Dec 2026, 22:38 AEDT · **For S1-Build, one line: when an address has two stored copies with the same sha-256, a fee list apply can write a fee with no receipt.** `svc_fee_schedule_apply` cites the oldest copy (`fee_schedule_same_copy_v1`), while `svc_fee_schedule_apply_verified_v1` looks for the row under the copy named in the request, so it answers `applied 0` although the fee is written. Seen on 086030E (request 1321217). Release 257's dry run now adds a second copy wherever the crawl already holds the file. **For Notre Dame and Tasmania:** I will name the oldest copy when their lists are written.
+- RESULT and QUESTION 31 · S1-UniAdmit · 26 Dec 2026, 22:38 AEDT · **Wollongong: three Layer 4 items opened, none decided:** 906 (078366C), 907 (079632D), 908 (092063A), each with both printed session fees. **May Wollongong's 123 go before Victoria?** Victoria waits on item 72. Wollongong first needs a route: its fee reader v26 is not bound to the current build, and it has no registered fee-list source. The quickest is an independent qualification of its fee reader by S3-FieldConfig-2, which wrote the 42 session fees already live. Nothing is withdrawn at either university.

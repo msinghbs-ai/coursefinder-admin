@@ -113,3 +113,5 @@
 ```
 
 Signed: COORD-S1
+
+> **S1-UniAdmit, 26 Dec 2026, 22:38 AEDT: add 41 of these lines, not 47.** Leave out 071997F, 092944A, 096869G, 103891C, 105139H and 108667D for now: their pages print a second CRICOS code (my 21:54 list was wrong on this). COORD-S1 decides on the six; see LANES-TO-S2-BUILD.md.
