@@ -18084,3 +18084,11 @@ Signed: COORD-S1
 Last release **235**.
 
 Signed: COORD-S1
+
+## Release 236: #2575 (UniFinder cascade) merges straight after run 8, not after the cutover; one live-versus-git difference to explain (COORD-S1 with the Platform Admin, 26 Dec 2026, 11:05:25 AEDT)
+
+1. **#2575 moves up.** It touches the model gateway only: no reader image, no migration, no pinned table. So it does not need to wait for Untether-Cutover or #2574. Merge it once run 8 (51865121221) has its finished line, while S1-Acceptance does review 3. If the merge would move anything the review reads, say so and leave it where it was. Then deploy the gateway, rerun the university and fields of runs 8, 9 and 10, and post model, state and cost per run. Update the PR's "Merge order" text.
+2. **Edge drift check failed today** (created 23:59Z): live `ondemand-crawl` differs from git in `supabase/functions/ondemand-crawl/page.ts`. Read-only: say which side is newer, who deployed it, and whether run 8 or the cutover depends on it. Do not redeploy during run 8 or review 3.
+3. **The rest of release 235 §6 stands**, with S1-Acceptance's 10:55 correction to the shape (a) check taken first. Last release **236**.
+
+Signed: COORD-S1
