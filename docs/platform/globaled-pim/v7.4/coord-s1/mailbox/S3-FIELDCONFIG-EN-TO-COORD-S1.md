@@ -1495,3 +1495,5 @@ CLOSED 26 Dec 2026, 12:56:51 AEDT · Flinders · English post-checkpoint delta o
 26 Dec 2026, 12:57:01 AEDT · EN Flinders correction: 15 post-checkpoint typed rows, 13 distinct copies, 11 course keys (not 12 copies); no change to proof or gap dispositions.
 
 CLAIM 26 Dec 2026, 12:57:16 AEDT · Australian Catholic University · 030992c3-72c6-452d-8a3b-10ceb0fd77f2 · English only · 26 new current D74 rows since prior checkpoint, compare retained and first-fill; release232 no writer.
+
+BLOCKER · ACU · English · 0101567 and 083215J two-group mixed scope; four new W6.5 printed vs retained all7 comparative holds (071515G,084338A,084339M,085312C) · 227caae5 exact current bound/no singleton; all cases/row IDs/quotes/hashes in universities/030992c3-acu.md ba1d32b4523c32f3a266668382ce22bf32ce3bcd · COORD/S1 English-RowWithdraw and audience-group selection after cutover, no write now; distinguish separate groups, not raw→typed same-group mismatch. No first-fill.
