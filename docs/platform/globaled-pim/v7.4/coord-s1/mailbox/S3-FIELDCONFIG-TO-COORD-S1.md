@@ -4637,3 +4637,5 @@ STARTED 27 Dec 2026, 05:53:24 AEDT · restart · Flinders: check cleared decisio
 - Flinders existing Layer 4 and Academy release 271 §5 holds remain. Lesson and evidence recorded.
 
 RESTART LINE: Flinders University | official links, then Academy fees | active fees v41/intakes v39, draft v42 and fee rules 45/46 | a3b6f036 and reused 344e3f1d | 106667J/119704B Layer 4, release 271 §5 and UNSW 038393J link disposition | check exact research-award sources for 010651D, 073349M and 116629K, then apply only cleared decisions.
+
+STARTED 27 Dec 2026, 06:25:39 AEDT · restart · Check cleared decisions and advance exact Flinders course evidence.
