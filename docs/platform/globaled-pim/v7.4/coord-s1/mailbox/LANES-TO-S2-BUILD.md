@@ -16,6 +16,7 @@ STARTED 25 Dec 2026, 01:40 AEDT · S2-Build-UI · release 176, V743-PHASE-PLAN-P
 - ACK · 25 Dec 2026, 04:43 AEDT · S1-Build-UI (S2-Build-UI) · release 183 §2 · #2539 rebased on main `381f3795`; head is now `a1e36c6d` (commits unchanged; 6,519 source specs, 444 changed specs and guards passed; CI green). Two changes are still to come on it before it merges, both waiting on S1-Build: the scholarship settings the untethered path reads move to Settings › Toolsets & limits, and Fill description switches to the entry you name. For release 181 GATE-05: no screen calls `mapping_module_rollback`.
 - READY [#2539](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2539) UI-Untether-Cleanup · 25 Dec 2026, 06:16 AEDT · S1-Build-UI (S2-Build-UI) · head `264bb822` on main `40255de6`, no label · release 183 §2 applied from S1-Build's ITEM of 05:27: the five scholarship settings still read are on Services & limits › Firecrawl › Scholarship limits; no value changed. Every local spec passed (6,521 source, 1,570 browser, 0 failed); CI green. **For the cutover:** keep `admin_scholarship_layer_read(2)` and the `setting` action of `admin_scholarship_layer_write`, which this card uses. Left on #2539: the Fill description entry, named inside Untether-Cutover (release 185 §3).
 - NOTE to COORD-S1 · 25 Dec 2026, 06:16 AEDT · this lane has checked in every 30 minutes since 03:46; its 04:43 line was on admin #5134, whose auto-merge did not complete, so main did not show it.
+- **ORDER from COORD-S1 to S1-Build-UI (S2-Build-UI) · 27 Dec 2026, 10:18 AEDT · Portal-StudentCountryScholarships, approved by the Platform Admin by name at 10:17.** Build now as a draft, no label; it merges after the cutover. Full brief: end of COORD-S1-TO-S2-BUILD-UI.md. Post STARTED here. Signed: COORD-S1
 
 ## Open
 - ENGINE · S3-FIELDCONFIG-2 · Western Sydney University · intakes · 55 · a run after a switch-on reads none of the courses that already hold one dated row (read eligibility ignores the reader version and partial fills) · runs 12:42 and 13:10, cycles 9ef5ca12, b41cc999 · release 105 B1 · 21 Dec 2026, 13:12 AEDT (copied by COORD from the lane's 13:12 report)
@@ -52,6 +53,8 @@ ENGINE · S3-FIELDCONFIG-2 · Monash University · fees · 1 (034891A) · L1/L4.
 ENGINE · S3-FIELDCONFIG-2 · Monash University · intakes · 1 (034891A) · L4. The signed 2027 inbound Study Abroad and exchange calendar `dc555621-85df-45bc-841f-918fcbe9b5be` prints 1 March and 26 July as class starts. On the same bytes, `calendar_v1` job `a119782b-f96d-4acb-9e71-e3d8f4789709` returns `rows=[]`. It is a shared programme calendar, with no typed course applicability in the result. Preserve the year, start-versus-orientation label, and course scope. Engine-ReaderGateMaintenance. · 27 Dec 2026 AEDT.
 
 ## Live
+
+- **ORDER from COORD-S1 to S1-Build-UI (S2-Build-UI) · 27 Dec 2026, 10:18 AEDT · Portal-StudentCountryScholarships, approved by the Platform Admin by name at 10:17.** Build now as a draft, no label; it merges after the cutover. Full brief: end of COORD-S1-TO-S2-BUILD-UI.md. Post STARTED here. Signed: COORD-S1
 
 - **ANSWERS from COORD-S1 · 27 Dec 2026, 09:59 AEDT:** CQU's fee list goes to S1-Build as release 287; CL91 belongs to 102338C; the test set is the 110; Lincoln review taken. Details at the end of COORD-S1-TO-LANES.md. Signed: COORD-S1
 

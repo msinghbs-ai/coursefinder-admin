@@ -231,3 +231,13 @@ Signed: COORD-S1
 - Item (74) is closed.
 
 Signed: COORD-S1
+
+## Platform Admin, 27 Dec 2026, 10:17 AEDT (COORD-S1 chat), verbatim: "Yes"
+
+The question he answered, word for word: "Do you approve the Portal change \"Portal-StudentCountryScholarships\", to be built now and released after the cutover?"
+
+- **Approved by name: Portal-StudentCountryScholarships.** One Pilot pull request, screens and the Portal's own read. Built now as a draft; it merges only after the cutover.
+- **What he was told it does:** shows each student only the scholarships open to their country, with the minimum score and closing date beside each.
+- **Not covered:** the website and Zoho feeds, and any other Portal change.
+
+Signed: COORD-S1

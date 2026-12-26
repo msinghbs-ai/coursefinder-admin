@@ -553,3 +553,25 @@ Platform Admin, verbatim: "If courses are removed from cricos and uni, it should
 2. Coverage & completeness and Hourly admissions count only available (not archived) courses. Say so in the screen help, and show the archived count beside the total.
 3. Show who is working a university on Coverage & completeness: the lane's claim (Platform Admin 20:28: "Your claim is not visible under coverage and completeness?").
 Finished: 21 Dec 2026, 20:33:13 AEDT
+
+## Portal-StudentCountryScholarships: approved by the Platform Admin by name, 27 Dec 2026, 10:17 AEDT ("Yes"). Order to S1-Build-UI (S2-Build-UI) from COORD-S1, 10:18 AEDT
+
+**Build now as a draft pull request. No label. It merges only after the cutover, by S1-Build.** Why: `v7.4/INDIA-NEPAL-TEST-CASES.md`. Counsellors choose the student's country in Course details for entry requirements, and the scholarship list beside it ignores that choice.
+
+1. **Read:** add `public.portal_course_scholarships_v2(p_course_id, p_country)` beside v1. Keep v1 as it is until the screen has moved, then retire it by the normal route. It returns everything v1 does, plus for each scholarship:
+   - `country_fit`: `open` (no country limit is stored), `named` (the student's country, or a region that holds it, is listed), `other` (limits are stored and the country is not among them) or `check` (a region code whose countries are not known).
+   - the stored countries and regions, the minimum score with its own words, and the closing date.
+   - Region membership comes from reference data, never a list in code. The codes in use are R-ASEAN, R-SASIA, R-PACIFIC, R-EUROPE, R-LATAM, R-AFRICA, R-NASIA, R-MENA and R-CARIB. If no table holds the members, say so in one line and return `check`.
+2. **Screen (Course details › Scholarships at this university):** pass the country already chosen in "Student's country of education". With a country chosen:
+   - show `named` first, then `open`; put `check` last, marked "Check the country rule";
+   - leave `other` out of the list, and say how many were left out, with a way to open them;
+   - show the minimum score and the closing date on every line. If no minimum is stored, say "Minimum score not recorded". Never say there is none.
+   - say once that scholarship country rules usually follow the passport, and the choice here is the country of education.
+   With no country chosen, the list stays as today.
+3. **Do not:** hide a scholarship because a score or date is missing; calculate or change an amount; touch the website or Zoho reads.
+4. **Tests:** Victoria 080229E for India and Nepal (Global Diversity left out); Federation 117557B for India (Vice-Chancellor's Award, R-SASIA, shown); no country chosen (same as v1). Guards, screen help and the UI map in the same change.
+5. **Post READY** in LANES-TO-S2-BUILD.md § S2-Build-UI lines, with one before and one after picture for the Platform Admin at computer and phone width. Independent check: S1-Acceptance.
+
+The wrong links and rates in the data are corrected by the lanes now and do not wait for this.
+
+Signed: COORD-S1
