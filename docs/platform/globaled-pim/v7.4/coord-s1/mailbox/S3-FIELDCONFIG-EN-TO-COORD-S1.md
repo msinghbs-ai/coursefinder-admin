@@ -1959,3 +1959,6 @@ CLOSED 27 Dec 2026, 05:52:03 AEDT · UNSW · English · gain 0 · blockers 218 �
 
 
 CLAIM 27 Dec 2026, 05:52:05 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · English only · S3-FieldConfig-EN · COORD 05:26 three distinct siblings; verify English retained rows against cited signed evidence, including five suspended sibling controls, no replay or bypass.
+
+
+P0 27 Dec 2026, 05:53:00 AEDT · Swinburne · English · COORD 05:26 applies to exact retained-source evidence: active 085632J row 88245aef-6343-48e4-8605-843f0a674051 cites 226b43d3 (signed SHA c27c432b… prints only 119073F), 111771M row 97604feb-ad3a-4957-93b4-72b94efc8562 cites 385efe75 (SHA c22c696f… prints only 119096K), both IELTS 6.5/all6. Job 2ca4d353 current build. Wrong-registration English rows remain active, even though fee/start corrections done; do not re-use sibling values. Four suspended English rows also cite newer codes; checking third active/different evidence and exact controls. B6 governed retained correction is held; hand over exact IDs to COORD/PC, no manual writes.
