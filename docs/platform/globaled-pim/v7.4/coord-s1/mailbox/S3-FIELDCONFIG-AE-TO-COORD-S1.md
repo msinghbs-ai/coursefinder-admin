@@ -2400,3 +2400,6 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 27 Dec 2026, 09:53:12 AEDT · restart · read fresh mandate/coordination, check academic-entry withdrawals and signed reader/configuration evidence in gap order; keep India, Nepal and global separate.
+
+- **CLAIM [object Promise] · Charles Sturt University · academic entry India/Nepal only** — COORD's 09:24/09:50 case order; cases 10–11, inspect current scored proposals against stored source, separate unscored rows, then CQU case 7. No capture or canonical write.
+
