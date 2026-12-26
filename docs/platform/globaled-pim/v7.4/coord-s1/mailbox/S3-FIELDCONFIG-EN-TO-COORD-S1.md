@@ -1983,3 +1983,5 @@ LESSON: Verify the exact retained source for each field and consumer by CRICOS, 
 Finished: 27 Dec 2026, 05:59:21 AEDT
 
 STARTED 27 Dec 2026, 06:50:07 AEDT · restart · Re-read mandates and COORD releases; verify fresh English evidence and remaining integrity/gap blockers.
+
+CLAIM · 27 Dec 2026, 06:53:19 AEDT · English · Swinburne P0 release 281 acknowledged, S1-Build 06:46 ACK (not LIVE); no alternate writer. Reopen Sydney first on newly signed selected 090781J (34 gaps), then Flinders (30), shared changed reads only; prior AU53 records retained. Mandatory reports complete; no writes pending proof.
