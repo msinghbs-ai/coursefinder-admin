@@ -169,3 +169,34 @@ Recorded by COORD-S1 at 26 Dec 2026, 21:44 AEDT.
 - **FeeSchedule-AudienceCompanion:** a fee list that does not say who pays may cite one stored copy of the university's own page whose printed line says so. It proves the audience only.
 General engine fixes for passed lists (release 261); no screen, frozen API, deletion, privacy or security change.
 Recorded by COORD-S1 at 26 Dec 2026, 22:08 AEDT.
+
+## Platform Admin, 26 Dec 2026, 22:44 (COORD-S1 chat), verbatim: "You need to make decisions as controller, you have access to all rules applicable to platform. Please spare me layer 4 decision, we can always review later if someone raises data gap or request correction."
+**COORD-S1 decides Layer 4 items and data questions from now on, by the platform's rules. They are not sent to him.** Only COORD-S1 uses this; a lane posts its evidence and COORD-S1 decides.
+
+How COORD-S1 decides, in this order:
+1. The university's own stored copy prints the value in the course's own row or page, and the course is matched by CRICOS code, then the university's own code, then the exact unique title: accept as printed, with the printed period.
+2. The register decides identity. A page whose printed code disagrees with its own heading is bound by the exact title when that title is the register's title for the course; the printed code is recorded as the page's mistake.
+3. One amount printed beside two codes in one row applies to both codes.
+4. Two amounts for one code, and no own page that prints only one: no value. A live value printed nowhere is taken down.
+5. Not provable from stored evidence: close as not proved, leave the field empty, keep the evidence. A gap is better than a wrong value. A correction request or a data-gap report opens it again.
+
+Every decision is logged as "COORD-S1, by delegation of 26 Dec 2026 22:44" with its evidence, rule and reverse. It is never recorded as the Platform Admin's own.
+**Unchanged:** manual locks, the frozen website and Zoho API, no deletion, robots and challenge pages, S1-Acceptance's and the reviewers' independent checks. A refused action is not worked around.
+**Still goes to him, as one line with the exact step:** something only his own account, sign-in or settings can do; spend beyond the plans; a change to the frozen API; an irreversible deletion; a privacy or security change.
+
+### Decided by COORD-S1 at 26 Dec 2026, 22:46 AEDT
+| Item | Decision | Rule |
+|---|---|---|
+| 903 Notre Dame 0100505 (Sydney), 110608H (Perth) | 37,791 applies to both | 3 |
+| 904 Southern Cross 110588G, 110587H | 27,000 applies to both | 3 |
+| 905 Victoria 116633C, 116634B | Follow CRICOS: 116633C is the Graduate Certificate, 116634B the Graduate Diploma. Bind each to the page whose heading is its title | 2 |
+| (71) Flinders 080922F, d21b9ae3 | Refuse the fee schedule as a course link. Outcome "not offered for 2027" on the own page that says no new students; the course stays active | 5 |
+| (68) Flinders 106667J, c796e141 | Link the stored 2027 handbook page (copy 0257edbf), not the fee schedule | 1 |
+| (73) Wollongong 105701J | 23,064 per session replaces 46,128 | 1 |
+| Wollongong 078366C, 079632D, 092063A | Two session fees printed. Use the course's own page if it prints one; otherwise take the doubled fee down and leave it empty | 4 |
+| (13) RMIT, 187 starts dated 1 March 2027 | Keep: 1 March is the start of Semester 1 in RMIT's own calendar. No bulk withdrawal | 1 |
+| (72) Victoria, 47 pages | Not a settings change by him. Binding-SharedPageOwnCode, which he approved on 26 Dec at about 08:00, covers a page that prints the course's own code (release 263 §2) | 1 |
+| Otago, 14 fees | Reviewer compares the two Otago documents; the course's own page decides | 1 |
+
+**Engine name recorded:** **Layer4-DelegatedDecision** (release 263 §1). It carries out his words above; COORD-S1 does not rest it on item 2, because it concerns who may decide.
+Recorded by COORD-S1 at 26 Dec 2026, 22:46 AEDT.

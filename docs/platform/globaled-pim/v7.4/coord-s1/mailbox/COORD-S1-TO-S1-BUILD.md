@@ -18454,3 +18454,21 @@ Signed: COORD-S1
 5. **Order:** release 260 §1 (stop (b)) → release 261 §1 and §2 (one PR) → §2 and §3 above (one small PR under AER-MatrixRowWithdraw, with Govern-KeepLastActor) → the dispatcher with release 258 §1 (a) and (b) → as in release 260 §3. The dispatcher date stays 30 December; post one line if this moves it. Last release **262**.
 
 Signed: COORD-S1
+
+## Release 263: the Platform Admin has handed Layer 4 decisions to COORD-S1 (22:44); Layer4-DelegatedDecision; Binding-SharedPageOwnCode comes forward for Victoria (COORD-S1, 26 Dec 2026, 22:46 AEDT)
+
+His words and COORD-S1's five rules are in V743-DECISION-AUTHORITY.md, 26 Dec 22:44.
+1. **Layer4-DelegatedDecision.** The deciding functions need a signed-in person (`auth.uid()`), and COORD-S1 will not sign in as him or borrow his identity. Build one governed service route that records a decision by COORD-S1:
+   - Input: item id, action (approve, edit and approve, reject), final value, rule number 1 to 5, evidence id, verbatim quote (checked on that stored copy for an approval), reason.
+   - It uses the same writers, guards, manual-lock checks and publishing as a person's decision. No guard is skipped, and it cannot touch a locked field, the frozen API surface or a role.
+   - The actor is stored as "COORD-S1 (delegated)", with the delegation's date. It is never shown or stored as the Platform Admin. Each decision keeps its reverse.
+   - A setting switches the whole route off at once; its default is on, and only the Platform Admin or COORD-S1 changes it, with a reason. A second setting limits decisions per call.
+   - Entry requirement items (AER, decision A3): a rejection may use the route; an approval may use it only when the item's lineage is a container reading and every admitted row's quote is on the stored copy.
+   - Batches: one call may decide items of one kind at one university, each item still checked on its own.
+   - S1-Acceptance checks the route before first use; the first use is the items decided today.
+   About 2,190 items are pending: official links 685, first entry reads 369, tuition 525, descriptions 189, durations 118, and smaller kinds. Give the live counts with the LIVE line.
+2. **Binding-SharedPageOwnCode (approved by him, 26 Dec about 08:00) moves up.** A course page that prints exactly one of the university's course codes, that course's own, with a heading equal to its title, is not a shared page, whatever `binding.shared_page_patterns` says about its address. Cases: Victoria's 47 in VU-IDENTITY-EXCEPTIONS-47.md and Adelaide's 12. With this LIVE no exception lines are needed, and 48 doubled Victoria fees can be replaced. If the approved scope does not cover the pattern check, say so in one line before building.
+3. **FeeSchedule-MultiCodeWhitespace** (approved by name) also covers items 903 and 904: one amount in a row that prints two codes goes to both.
+4. **Order:** release 260 §1 → release 261 → §2 → the dispatcher with release 258 → release 262 §2 and §3 → §1 → the rest. The dispatcher date stays 30 December; post one line if this moves it. Last release **263**.
+
+Signed: COORD-S1
