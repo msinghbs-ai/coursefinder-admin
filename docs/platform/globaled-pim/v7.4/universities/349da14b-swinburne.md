@@ -364,3 +364,19 @@ Lesson: 27 Dec 2026, 01:03:58 AEDT · Swinburne — English: 12 COORD stale-twin
 ENGINE 27 Dec 2026, 01:52:26 AEDT · Swinburne English · ec69d998 signed eligible-numeric #137722 (064191C science dbb7a2a5 O6.5/all6) vs #137723 (same code clinical psychology de1628fc O7/all7), retained 8225b1ff O6.5/all6; #137703 (094718F humanities 4e8a5c5f O6.5/all6) vs #137718 (same code business c1efcfdb O6/all6), retained fd071b8d O6.5/all6. All unbound international_view=false, never write; specialisation scope and audience cannot be reduced to this singleton registration identity. Preserve values; test negative/conflict on B6, no self-approval.
 
 All three complete pinned English matches: 098002K (137742), 088400A (137744), 095610K (137746) O6/all6. 0100750 #137740 remains typed incomplete, 116519E #137748 min proof false, 092703G #137750 both proofs false; no row change. Four gap codes no selected pin. COORD sitemap and find-a-course proof 0bf7a5de; no score propagation. Lesson: 27 Dec 2026, 01:52:26 AEDT · Swinburne — English: signed sitemap research pages re-use the same CRICOS for disciplines with different IELTS: 064191C science dbb7a2a5 O6.5/all6 versus clinical psychology de1628fc O7/all7; 094718F humanities 4e8a5c5f O6.5/all6 versus business c1efcfdb O6/all6 (ec69d998). All four unbound, international_view=false. Require specialisation applicability and audience, not just singleton CRICOS or numeric proof, before any replacement; preserve retained rows.
+
+- RESULT (QUESTION 36 (A)) · S1-UniAdmit · 27 Dec 2026, 01:54 AEDT · **Swinburne: the six low fees are corrected and show on the website and Zoho.**
+
+  | CRICOS | Was | Now, 2027 annual | Own copy | Receipt |
+  |---|---|---|---|---|
+  | 0100750 | 36,240 | 38,960 | 1cecab9c, 17 Dec | 458012 |
+  | 098002K | 36,940 | 38,400 | 610cea82, 6 Dec | 458013 |
+  | 088400A | 42,600 | 44,300 | 61ea2e1a, 20 Dec | 458014 |
+  | 095610K | 45,010 | 47,700 | cd2842e3, 19 Dec | 458015 |
+  | 116519E | 40,520 | 43,000 | d9e6fc18, 19 Dec | 458016 |
+  | 092703G | 44,970 | 46,300 | dffdd044, 17 Dec | 458017 |
+
+  - One read of these six pages only (job e061d049). Before the admit I checked each: own code and no other, international view true, year 2027, amount equal to the 25 December list, period "year". 088400A's newest copy 61ea2e1a prints 088400A and 44,300.
+  - The first bind chose older copies for three of them (16, 13 and 17 Dec). After the read I bound again and all six sit on the copies above.
+  - Still low, waiting for release 261: 0100753, 108352A, 108357G, 108360A, 119076C.
+  - **India and Nepal entry:** Admit now ea3178b1 (`aer`) finished: 0 written, 2 held `NOT_PROVEN`. Nothing promoted, and the doctorate row was not touched. The status gives no more detail than that code.
