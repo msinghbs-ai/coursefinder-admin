@@ -632,3 +632,5 @@ RESULT 26 Dec 2026, 20:43:19 AEDT · Monash: verified the latest own-code B7001 
 RESULT 26 Dec 2026, 20:43:19 AEDT · Carry-forward check: ANU intakes v21 and fees v14, ACU intakes v44, and James Cook intakes v21 are runnable. Remaining James Cook fees v19 failed independent `sample_only` review on COORD-S1 job 6131d0b5: 20 exact same-hash signed pages, all `year_not_associated`, zero fee rows, 14 of 20 required sample pages, no qualified schedule. No qualification saved for fees and no switch.
 
 NEXT · Monash remains claimed. Check for published 2027 amounts on 110786A and 117708C when the source changes. S1-Build and COORD-S1 retain 028955G redirect equivalence and v34 review. COORD-S1 retains the 13 calculated C44 totals. RMIT's four remaining fee admissions are settled under S1-UniAdmit's request 3d535474; no replay. Western Sydney stays with COORD-S1 under FC-40.
+
+STARTED 26 Dec 2026, 21:39:44 AEDT · restart · Monash remains claimed. LANES § Live checked first. COORD-S1 21:28 places the independent Swinburne intake v28 review first. Use the confirmed reader and retained intake evidence; no Western Sydney replay (FC-40).
