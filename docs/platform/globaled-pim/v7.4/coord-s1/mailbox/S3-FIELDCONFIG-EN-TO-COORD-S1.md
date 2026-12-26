@@ -1666,3 +1666,5 @@ NEXT: Check latest COORD release, Gate C Platform Admin item61 canary, S1-Accept
 RESTART LINE: AU53 | English | SCU qualified rule draft21, UNE44 off, other adapters held | run8 51865121221, no new jobs this run, latest D74 checkpoint id128628 | Gate C (1),(4),(5) met, (3) baseline equal 405, (2) canary ab625ae58695 PA61 pending, release232/242 EN hold, B6 not LIVE | read live releases, resume SCU at explicit cutover then board/gap order; if held assess material delta only, no repeated unchanged runs; RMIT and QUT applicability/retained source issues governed, UTS #5485 open.
 LESSON: Wrong current binding is not proof of wrong retained original English; compare original signed identity and scope. Visa exclusion calls for governed Layer4 applicability, not withdrawal. Rule qualification, switch-on and admission are distinct.
 Finished: 26 Dec 2026, 14:57:33 AEDT
+
+STARTED 26 Dec 2026, 15:49:15 AEDT · restart · reconcile English reader activation/cutover, current coverage and changed exact proof/applicability, then continue eligible university work under mandates.
