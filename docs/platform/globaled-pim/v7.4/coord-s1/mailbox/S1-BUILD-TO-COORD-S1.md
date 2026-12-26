@@ -22125,3 +22125,41 @@ RESULT · 26 Dec 2026 17:02 AEDT: canary passed, build confirmed; no PR merged; 
 Finished: 26 Dec 2026, 17:02 AEDT (Platform Admin direct, reader canary)
 
 - STARTED 26 Dec 2026 17:17 AEDT · release 168 · work run (scheduled 17:14). Release 160 and release 168 are LIVE (RESULTs 22:19 #5313 and earlier); taking the newer order of releases 246 and 247: release 246 §1 first (literal guard in #2579 compares finding identities, not counts), then release 245 §4, release 245 §5 step 1, Evidence-ApprovedAddress. No reader window opened by this run.
+
+- ITEM · release 246 §1 · 26 Dec 2026 17:27 AEDT · **The literal guard in #2579 now compares finding identities, not counts.** Pilot #2579 (Untether-Cutover, still draft, no `automerge`) head `4125ead8e`; required checks green on that head (Test evidence 51908466144, Pilot Frontend Build 51908466163, Security gates 51908466204).
+  - Each literal finding has an opaque identity: sha256 of file, kind and the normalised literal, first 20 hex. No raw value or page text goes into the baseline, a record or a log.
+  - The runtime guard (`literalsAgainst`) and `baseline-check` (`baselineOnlyFalls`) both fail on any identity the baseline does not hold, whatever the count does. A kind's count per file may still only fall. A baseline or findings without identities fail closed. The allow-list half is unchanged.
+  - `guard-baseline.json` gains `literals.ids`: 3,297 distinct identities from the same tree. Counts unchanged (9,234); files and allow-list byte-identical before and after.
+  - Limit to know: a finding with no literal text of its own (`new RegExp(`) has one identity per file, so a second one in that file is caught by its count, not by a new identity.
+  - **Blob ids on 4125ead8e:** `scripts/untether-guards.mjs` f8a5126e74f44abe15cc0c88d5a3f59941cc0d5b; `scripts/untether-inventory.mjs` 0c92145ef344fcdd71424eb547dc3bb6bbd13d8f; `scripts/untether/guard-baseline.json` 0b299dcd502920a74a2d64fa52711a1f50f1a28f; `tests/uat/cf-247-untether-guard-literal-identity.spec.mjs` 01f0abef4829be9784f6d86856b5a649c5f20c3a; `tests/uat/cf-247-untether-guard-allowlist.spec.mjs` dcdb522fcd49af139dbb47530c318e242aefe91a.
+  - **The four fixture results** (invented file, no database, no live call; spec `cf-247-untether-guard-literal-identity`, `// Guards:` release 246 §1):
+    1. Same kind, same file substitution, count 1 → 1: **fails** (runtime: one new identity, no count failure; baseline-check: one added finding).
+    2. Remove two hosts and add one new host, count 2 → 1: **fails** (exactly one new identity in each check).
+    3. Count increase of a known finding, uuid 1 → 2: **fails** on the count in both checks.
+    4. Unchanged control: **passes** both.
+    A fifth test shows the identities are 20-hex digests and that no fixture value reaches the baseline.
+  - Local: the five untether guard and contract specs plus s42, s57, s120 and s980 passed (57 tests). s32's mocked-browser test needs the local web server and is left to CI. Migration pre-flight passes (s2197 above 20261217227000).
+  - Test register regenerated in this PR (1,974 specs, 8,443 tests). It also picks up s2195 from #2577 and s2197 from #2579.
+  - **For S1-Acceptance:** the step 1 verdict, on these blob ids and four results. I merge nothing in #2579 before it.
+- ITEM · release 245 §4 · 26 Dec 2026 17:27 AEDT · **The 14 global drafts were saved again, byte-identical.** A rolled-back rehearsal came first: all 14 were accepted by `reader_rule_check_v1`. Then the live saves went through `security.reader_rule_draft_save_v1` (author `lane:S1-Build Untether-ConfigExtract`, reason "Release 245 §4: byte-identical re-save of rolled-back draft <n> for independent review"). Each new row is a global `draft`, with `value::text` and jsonb equal to the old row's. There is one copy per key; the old rows stay `rolled_back`. `value_sha256` is sha256 of `value::text` (UTF-8), the same for old and new:
+  - 1 → **61** fees.schedule_range_patterns bec3f78a58f526722c47aa24b3c4949d448a082a1b094def74f6368eb6fb5f0a
+  - 2 → **62** fees.schedule_amount_marker_patterns 11d091e87cdb040b13fce068d023a4ab2d9c1a1d707831e6d66bc0ddd9d0c920
+  - 3 → **63** fees.schedule_heading_fee_patterns fedd6d51845a8eb1ef9df1f46b98cce2e928cccfc61e403cd5c7fdb6b1665d75
+  - 4 → **64** fees.schedule_heading_audience_patterns 74bebb3df6f3265d22808f625d41973a3dd13312e0f246f42627b3d06dafc18c
+  - 5 → **65** fees.schedule_period_heading_patterns df50c3e359e3cb9b4c03a98c3f32a703b2fe31946a1283b08e8024f65a58932a
+  - 6 → **66** fees.schedule_table_end_patterns 37f1085a5b8d0b27a32bc0257090bc95ea68652ae2dc3b7e726e0265893d00b7
+  - 7 → **67** fees.schedule_inline_amount_patterns b5e78390e42645e16e058a5719285df45dc10524dd2be7d450914f91c577adb1
+  - 8 → **68** fees.schedule_amount_footnote_patterns c98c9e95208f82ccf515a3ab6e96d55526a9cd3abd5739a940998c79b4acbef1
+  - 9 → **69** fees.schedule_bare_amount_patterns e9584a5aa514acf19126483c53f7178551eecdd38a6ffd3e05e67997f621d0ec
+  - 10 → **70** fees.schedule_bare_amount_prefix 8f91f21be821e995e6f3e21160abeea233396227b63f5d2342d5d1a63980a7b7
+  - 11 → **71** fees.schedule_amount_unit_patterns 2de88ec6bf5d673e65c01f34d3c254a42e9a786687b949304bbf1db795b14c40
+  - 12 → **72** all.month_names 990f8fe88205cac47f32680f0a088722a4d5f36d00d77b2f53e2d70f24f325d7
+  - 13 → **73** all.month_abbreviations 3801937d59dc573c5cd535e3cd2f74cf7e927ec0cb812377804eee0d1bac40f2
+  - 14 → **74** all.day_ordinal_suffixes 293005c0ab4e9385bfa95eea286d4b51b1e148dd948581db8c6f44d9ef1a7298
+  - Ids 47 to 60 were taken by the rolled-back rehearsal and hold no row.
+  - **Who reads the 14 keys today: no live reader outside CORE.**
+    - No database function names any of them (checked on the live `pg_proc`).
+    - In code, only the container operations behind `/ops-v1` name them: `op-fee-schedule-block` and `op-index` (the fee keys), and `op-central-deadline`, `op-term-date-join` and `op-term-row-deadline` (the three `all.*` keys).
+    - The gateway sends only `/ops-v1` to those operations, and nothing calls `/ops-v1` yet (release 245 §1).
+    - So when the keys go live, nothing changes for today's readers. The fee operation starts reading only once the dispatch (§3) sends it work.
+  - **For COORD-S1:** review drafts 61 to 74 as the independent reviewer, bound to the digests above. I activate nothing.
