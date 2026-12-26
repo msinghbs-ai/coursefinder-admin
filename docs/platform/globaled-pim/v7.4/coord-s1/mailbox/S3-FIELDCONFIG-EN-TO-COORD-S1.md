@@ -1483,3 +1483,5 @@ LESSON: Even D74 proof flags can mark a wrong named band as passed while raw sco
 Finished: 26 Dec 2026, 12:01:43 AEDT
 
 STARTED 26 Dec 2026, 12:52:27 AEDT · restart · fresh mandates and live English audit; reconcile current exact candidates and gaps from durable restart, check cutover and prepare/activate only as permitted
+
+CLAIM 26 Dec 2026, 12:54:33 AEDT · SAE University College · 141c895b-9fd5-4c10-9427-bf457593de37 · English only · S3-FieldConfig-EN · 15 live missing; review 16 changed shared candidates and exact prior reasons under release 232; no English write before cutover.
