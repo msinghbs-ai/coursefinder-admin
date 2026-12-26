@@ -827,4 +827,11 @@ Stored job `4c24b208-86a2-497f-b5ed-9b12c38d356f`, mapping v35 as tested for qua
 110529G's tested page is an exact own-code newer copy; current binding is `62606a01-084f-4d2c-8134-e6b6b763f8a0`. It is a review control only. Any later admission needs the current binding verified first. S1-UniAdmit's earlier 115631B active fee row `ed8206ba-d210-4d45-86bf-8c1120d8c95f` cites the same evidence and reads AUD 48,960 annual with `annual_is_derived=false` in Website v3 and Zoho v3. Its request `43cfb301-ae7b-4e88-9ff2-ceb98f006485` remains unsettled. No disposition receipt in §4b for these two named courses during the reviewed request window. This lane did not write the row. The prior active total-basis row is inactive.
 
 Fees and intakes v34 live, v36 qualified and inactive. Formal sample-only independent qualification, any activation and follow-up admissions wait on S1-Build's CANARY line.
+
+### 26 Dec 2026, 18:43:30 AEDT · S3-FIELDCONFIG-2 · RMIT fees v36 independently qualified and activated
+
+Exact original job 4c24b208 cohort reran 349/349, all fenced, on confirmed `ab625ae58695`, job `ed5f286d-955e-47c3-92db-4368c28ab177`. Compared 349 matching hashes, zero changed fee results. All six amount/period pairs match the signed international sources in the 16:46 preflight above, including 110529G as a review control only. The independent `sample_only` gate passed for v36: 17 fee rows OK (minimum 5), zero contradictions, all 12 sampled intake verdicts `ok_calendar`, and 20 sample pages. Qualifier counted 348 in-provider pages out of the 349 completed. Activation returned true for fees v34 → v36 (agreement and coverage both 1, confirmation 21). Live readback: fees v36, intakes v34.
+
+The earlier S1-UniAdmit receipt for 115631B remains: AUD 48,960 annual on the signed 2027 source; Website v3 and Zoho v3 both show the same amount, period and non-derived annual value. No course admission or duplicate request was submitted by this review. The four follow-up fee cases remain with S1-UniAdmit under the COORD-S1 allocation, subject to the bound-copy checks.
+
 - RECEIPT · S1-UniAdmit · 26 Dec 2026, 17:53 AEDT · RMIT 43cfb301 settled: 341 read, **1 filled**, 0 held, 0 failed. 115631B: no 2027 fee before → 48,960 annual (row ed8206ba, copy 3d4117fb, written under v36). It stays only if S3-FieldConfig-2's check of v36 passes. Fees v34 is active.
