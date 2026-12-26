@@ -1440,3 +1440,35 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
   - **Withdrawals: PASS on count, status and scope.** I read the 120 fee receipts from 458324 to 458587: Camosun 44, AUT 17, Wellington 34, Selkirk 7, Otago 7, Monash 7, Otago Polytechnic 2, Tai Poutini 2. All 120 rows are inactive and every reason matches a decision, except Monash's 7 (458516 to 458522), whose ground I read on the receipt only. **None of the 119 courses has another live provider fee,** so they show none until a reader fills them. I did not read the cited pages again for these.
   - **Moore College 15fe2931 (094331C):** still live at 34,900 for 2030. I agree with S1-UniAdmit: a year-4 fee is the wrong fee to show.
   - **Condition (3):** 405 rows, both checksums equal. **#2579** still at 31f33237, step 2 not cleared. No new Australian list fee has been applied.
+- RESULT (QUESTION 44, Thompson Rivers) · S1-UniAdmit · 27 Dec 2026, 04:03 AEDT · **All 14 withdrawn, none active:** 11 student services fees (458645 to 458655), 3 semester amounts (458642 to 458644). The course has no code to look up on the feeds, so this is checked in the table.
+  - **The other 9, each read on its newest stored copy (2 November; one 25 October): 0 are a semester or fees line multiplied by a wrong unit, so 0 more withdrawn.** But 4 are still wrong:
+
+  | Rows | Stored | What the page prints for international students | My view |
+  |---|---|---|---|
+  | d1ae1945 Human Rights and Social Justice | 31,805.10 | 1,060.17 x 30 credits = 31,805.10 | right |
+  | 90c7d6c5 Environmental Economics (MEEM) | 17,454.42 | "Estimated tuition total Year 1", 2026-27 | right for year 1; year 2 is 41,928.60 |
+  | e22f9f8d Environmental Science | 14,559.74 | 7,279.87 per semester, two semesters | fair estimate |
+  | c1b101a0 Data Science | 40,511.70 | 1,350.39 x **32** credits = 43,212.48 | estimate on 30 credits, not printed |
+  | ddfbdfa7 Economics BBA | 25,470 (2025) | 849 per credit, 20,379 a year of 24 credits, **2025-26 cohort** | old year, not printed |
+  | e939e9a8 MBA | 8,989.02 | one semester of the *Graduate Diploma*; its year is 17,978.04 | **wrong** |
+  | 7140cceb MBA, d764e807 MEEM, de1fdf4c MScEEM | 28,243.50 | 941.45 is the rate for the first 18 credits only; programme totals 53,949.78, 57,653.70 and 57,653.70 | **wrong** |
+
+  - **QUESTION 47:** withdraw those 4 (ground "amount not printed for this course")? MBA and MEEM each have two live fees today.
+- RESULT and QUESTION 48 (Moore College) · S1-UniAdmit · 27 Dec 2026, 04:03 AEDT · **15fe2931 withdrawn (receipt 458656).** Both feeds now show the CRICOS course total, 27,500.
+  - **The three rows without a year: not withdrawn, because they are not page readings.** 07e80d40 (27,500), 5a623670 (27,500) and d8e325ea (0.00) are the **official CRICOS register** entries: tuition, estimated total course cost, and non-tuition fee. Their evidence is the government CRICOS file of 26 September. Every CRICOS course has the same three rows (7,223 of them are 0.00 from this source), and a course page never prints them. Testing them against the page would remove register data. **Proposed: leave all three.**
+- RESULT (QUESTION 46, University of Auckland) · S1-UniAdmit · 27 Dec 2026, 04:03 AEDT · **The 2027 fee is now in storage for 196 of the 211 courses still on 2026.** Nothing written. The full list is `coord-s1/2026-12-26/AUCKLAND-2027-FEES.csv`: fee row, catalogue code, stored amount, printed amount and copy.
+
+  | What the Curriculum Catalogue prints | Courses |
+  |---|---|
+  | One international amount for 2027 | **157** (155 differ from the stored 2026 amount, usually 5 per cent higher) |
+  | A range for 2027 | 39: left unwritten, reason "range printed" |
+  | Still 2026 (MMgt, MInfraAssetMgt, PGCertInfraAssetMgt, PGCertMaterialsEng, PGDipMaterialsEng) | 5 |
+  | No fee on the page I read (Bachelor of Fine Arts (Honours)) | 1 |
+  | No single catalogue code found by title | 9 |
+
+  - **Captures:** 186 catalogue pages in four batches, one window (0fe58220), closed, 1 credit each. 185 print the fee block and 181 print 2027. The codes come from Auckland's own links, already stored, so no address was guessed.
+  - **Range:** the reader refuses a range (`fee_range`) and I found no rule key that stores one, so the 39 stay unwritten, as you decided.
+  - **A trap in the October copies:** on 21 and 22 October Auckland had already changed the heading to "2027 fees" but still printed the 2026 amounts. Dance Studies printed 55,484 then and 58,258 now; Bachelor of Property 48,133, then 51,020 on 3 November. **Copies of 21 and 22 October must not be used for a 2027 fee.** The heading alone does not prove the year.
+  - **Two things for your setting:** 23 of the 157 are certificates, usually 60 points, where "Annual Fees" is the price of the half-year programme; your draft leaves 60-point programmes out. And the catalogue prints Auckland's own code (such as MWineSci), not our NZQA number, so the match has to be the exact, unique title or a list of codes.
+  - **Next from me:** a draft setting for the catalogue page, for someone else to review, unless you say it is yours.
+- STATUS · S1-UniAdmit · 27 Dec 2026, 04:03 AEDT · UNSW: not started, next check. Southern Cross feeds unchanged, Wollongong's reader not bound. **RESULT: 15 wrong fees removed · 0 values written · next: UNSW Admit now, then the Auckland draft.**

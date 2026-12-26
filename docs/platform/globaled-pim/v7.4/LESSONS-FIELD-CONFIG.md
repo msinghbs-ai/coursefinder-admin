@@ -1956,3 +1956,5 @@ Signed: COORD-S1
 
 - 27 Dec 2026, 04:01:40 AEDT · FC90 AE correction 074766G: obtain exact failed request URL from ondemand_crawls before writing a source citation. 610b1608 was combined-rule /courses/rules-2018/combined/blwlphbcom.cfm, not standalone handbook; native H1794:H1796 corrected and adjacent values verified. No scope/decision change.
 
+- 27 Dec 2026, 04:03 AEDT · S1-UniAdmit · **A new year in the heading does not mean new amounts under it.** Auckland showed "2027 fees" over the 2026 amounts for at least two days in October. Compare the amount with last year's before trusting the heading.
+- 27 Dec 2026, 04:03 AEDT · S1-UniAdmit · **Before withdrawing a fee row as "not on the page", check where it came from.** Rows from the CRICOS register are never on a course page and are not wrong for that.
