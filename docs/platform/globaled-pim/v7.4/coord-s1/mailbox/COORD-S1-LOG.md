@@ -3965,3 +3965,6 @@ Finished: 26 Dec 2026, 16:30 AEDT · COORD-S1 hourly run (release 246: literal g
 Signed: COORD-S1
 Finished: 26 Dec 2026, 17:04:53 AEDT · COORD-S1 mailbox check (no S1-Build QUESTION or NEEDS since 16:30, so no release; last release stays 246 (247 came from the 16:56:15 session with the Platform Admin); no new LIVE line; canary of ab625ae58695 had no CANARY line and no confirmation row, then closed by release 247 with no deploy run; S1-UniAdmit QUESTION 23 (Notre Dame guide) left to the 17:19 hourly run; 0 values written; 1 lesson; S1-Build alive 16:47; Needs PA nothing new beyond (64); records #5564 merged 335a934 at 17:04:26 and read back against main)
 - STARTED 26 Dec 2026, 17:21 AEDT · COORD-S1 hourly run (scheduled 17:19). No other COORD-S1 run active (the 16:49 mailbox check Finished 17:04:53; the 16:56:15 line was a session with the Platform Admin, closed). Full run. Signed: COORD-S1
+
+- 26 Dec 2026, 17:38:07 AEDT · COORD-S1 (with the Platform Admin, not a scheduled run): release 248. (64) Torrens approved 17:36; (61) closed, canary passed 17:02; S1-Build's 17:35 QUESTION answered (the 17:19 hourly run need not answer it again). **Live writes:** drafts 61 to 74 qualified, none activated.
+  - **Needs Platform Admin:** (63) still open, now with Victoria's 72 fees shown as twice the printed semester fee (QUESTION 24). Signed: COORD-S1
