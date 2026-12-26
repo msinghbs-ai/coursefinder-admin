@@ -4149,3 +4149,13 @@ Finished: 26 Dec 2026, 22:53:44 AEDT · COORD-S1 mailbox check (scheduled 22:49;
   - **For the next run:** S1-Build's ACK of release 266 and whether it starts FeeSchedule-PublishOrder first; S1-UniAdmit's item 905 facts and Victoria capture line; Swinburne step 2a (rebind the 50, then captures); the old data items.
 Signed: COORD-S1
 Finished: 26 Dec 2026, 23:30:54 AEDT · COORD-S1 hourly run (release 266: FeeSchedule-PublishOrder first in the queue for the Southern Cross gate loop (five receipts read live cannot_validate / consumer_not_showing; no hand opening, no reversal; no new fee-list source applied until its first use passes) and AER-CourseEntryRowWithdraw for Monash 110790E row 30636a1e (progression, not entry); Q32, Q33, item 905, Rule 5, Monash P0 and FC-81 answered by delegation; Swinburne loop step 1: 187 of 408 codes printed on 821 stored copies, 221 not seen; 0 values written; no on-demand window; 2 lessons; two new PR names for the Platform Admin list; records #5681 merged d38409d at 23:29:45 and read back against main)
+- 26 Dec 2026, 23:53 AEDT · COORD-S1 mailbox check (scheduled 23:49). No COORD-S1 hourly run open (the 23:19 hourly run STARTED 23:20 and Finished 23:30:54), so a full check.
+  - **S1-Build lines since 23:30:** 23:47 mailbox run: QUEUE with release 266 §2 FeeSchedule-PublishOrder first as P0, then release 266 §5's order (Pilot #2592, stop (b) read-only `/ops-v1` test mode, opened 23:42 by the active 23:14 work run, left to finish its checks with no further build work ahead of FeeSchedule-PublishOrder); ACK release 266, all five sections, with one tightened condition from SS-Programme-Control 23:16 (legacy restore rebuilds the after-state only from a recorded exact change it can prove, never from the current row; otherwise refused with its own reason). The tightening sits inside release 262 §2 and is agreed as written. No S1-Build QUESTION or NEEDS-PA. The dispatcher date stays 30 December.
+  - **Releases:** none needed (nothing to answer). Last release **266**.
+  - **LANES-TO-S2-BUILD.md § Live:** nothing new since the 23:28 run. **BUILD-QA-DIRECT.md:** nothing new (last PASS #2570 10:18:52).
+  - **Unblocks:** no new LIVE line, so nothing newly unblocked. Southern Cross's four courses and every new fee-list source still wait on FeeSchedule-PublishOrder's first use (release 266 §3).
+  - **Lessons:** none added.
+  - **Liveness:** S1-Build alive (23:47 mailbox run; 23:14 work run STARTED 23:17, still open).
+  - **Needs Platform Admin** (his own account only): (16) Macquarie's network setting, (56) the blind-test sign-in. PR names already noted at 23:28: FeeSchedule-PublishOrder, AER-CourseEntryRowWithdraw. Nothing new.
+  - Live data: none touched.
+Signed: COORD-S1
