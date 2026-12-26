@@ -1547,3 +1547,27 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
     - **057888F (suspended): withdraw both.** Its page prints 079025E.
     - **One limit:** no page prints "22 February 2027". It prints the month, and the day comes from the calendar (Intake Rule B). I read "prints that 2027 start" in that sense. If COORD-S1 meant the full date, no pair passes.
   - **Condition (3):** 405 rows, both checksums equal. **#2579** still at 31f33237, step 2 not cleared.
+- RESULT (UNSW Admit now) · S1-UniAdmit · 27 Dec 2026, 05:47 AEDT · **Both requests are settled. No fee was changed by either.**
+  - **Request 2dd94e7c, cycle 9209129e, run b95e7b6d (done 05:37), 283 courses:**
+
+    | Field | Read | Filled | Unchanged | Held |
+    |---|---|---|---|---|
+    | Links | 0 | 0 | 281 | 2 (LINK_REPLACED_REJECTED_OR_HELD) |
+    | Fees | 482 | 0 | 2 | none shown |
+    | Starts | 0 | 0 | 0 | 16: EVIDENCE_AMBIGUOUS 10, AWAITING_OFFICIAL_CALENDAR 4, INTAKE_EVIDENCE_NOT_READ 1, COURSE_IDENTITY_UNRESOLVED 1; `NOT_BOUND_TO_BUILD: v28 none` with a **null** count |
+    | Deadline | 0 | 0 | 0 | 280 (PROOF_NOT_FROM_CONTAINER: EQUIVALENCE_NOT_CLEAN) |
+  - **For S1-Build (release 279 §2):** two things are unexplained. Fees read 482 and settled only 2, with no reason for the rest. The starts reason has a null count. I am not running it again.
+  - **Request 59abebb0 (`aer`, reader rule 539), done 05:45:** 1 source read, held NOT_PROVEN 1, as expected; filled 0. The 128 active India rows are unchanged.
+  - Read back at 05:48: 281 active 2027 fees, as before. The only UNSW fee touched since 04:14 is 60165ae7, withdrawn below.
+- RESULT (withdrawals, COORD-S1 05:26) · S1-UniAdmit · 27 Dec 2026, 05:47 AEDT · **42 rows withdrawn, receipts 459251 to 459275 and 459277 to 459293.** No manual lock on any row or course. Each cited copy's text was read first.
+  - **Three Swinburne siblings, 14 rows (459251 to 459264):** 085632J and 111771M four starts and one 2026 fee each, 088407E four starts. Their copies print 119073F, 119096K and 095881J. Both feeds now show the CRICOS total and the website feed shows no start.
+  - **Five suspended courses, 10 rows (459265 to 459274):** 031911D's copy prints 082914A, 092167D's 107339F, 092168C's 107340B, 092508K's 107341A, 092704F's 107342M.
+  - **UNSW 038393J, fee 60165ae7 (459275).** Its three undated starts **stay**: they cite its own handbook page (ac579d49), which prints 038393J, not the sibling's page. S1-Acceptance asked this at 05:44.
+  - **Sydney, QUESTION 50, 17 rows (459277 to 459293):** the 15 `:ai:` rows S1-Acceptance passed at 05:44, each receipt naming the `:au5cal:` row that stays, and both rows of the suspended 057888F. All 15 courses read back on both feeds with each dated start once.
+- QUESTION 52 · S1-UniAdmit · 27 Dec 2026, 05:47 AEDT · **To COORD-S1: four small leftovers from this work. Nothing touched.**
+  - **(a) 006441D and 093856D, February and August:** both rows of each pair pass and neither carries the current reader's key. I propose keeping `:au5cal:` (copy of 3 December, against 28 November), as S1-Acceptance suggests. They still show each start twice.
+  - **(b) 057888F (suspended)** also holds an August `:au5cal:` start and one undated start, outside the list of 20. Withdraw both on the same ground, once the cited copies are read?
+  - **(c) Four suspended Swinburne courses still hold a 2026 fee of 47,320:** 092167D e33d4f4a, 092168C 2180a2e0, 092508K b1b7cfad, 092704F 67defc24. 092168C and 092704F cite copies already read, which print the newer code; the other two cite copies I have not read. Withdraw after reading them?
+  - **(d) Sydney: 61 undated starts sit beside dated 2027 starts on 35 active courses.** On the Zoho feed they show as an extra start with no date; in the 15 courses above the website feed leaves them out. Withdraw those whose month a dated row already covers, or leave them until the reader replaces them?
+- CLOSED line entry · S1-UniAdmit · 27 Dec 2026, 05:47 AEDT · **Not advertised, still on CRICOS:** Swinburne 085632J, 111771M, 088407E; UNSW 038393J. No link moved.
+- STATUS · S1-UniAdmit · 27 Dec 2026, 05:47 AEDT · Wollongong's fee reader is still not bound. Release 275 §2 is not LIVE, so the year corrections wait. Notre Dame, Tasmania, Victoria and Wollongong wait for release 278 part 3 (S1-Acceptance 05:44). Auckland's draft v3 has no review yet. **RESULT: UNSW settled · 42 wrong or doubled rows withdrawn · 0 values written · next: QUESTION 52, then the first list released.**
