@@ -4323,3 +4323,13 @@ Signed: COORD-S1
 Signed: COORD-S1
 Finished: 27 Dec 2026, 04:33:06 AEDT · COORD-S1 hourly run (release 277: FeeSchedule-RecitedCopyReceipt approved for release 276 §2 after release 275, AdmitNow-AdmitStepOutcomes for the empty admit step after the 05:07 first use and #2598, both to the Platform Admin's list; Q47 Thompson Rivers 4 withdraw, 5 kept; Q48 Moore College CRICOS register rows kept; Auckland catalogue draft to S1-UniAdmit as draft only; Waikato tolerance removed; 137 doubled starts (Swinburne 95, Sydney 42) to S1-Acceptance then S1-UniAdmit; UNSW track 2: own 2027 entry table India only, Nepal absent on the page, aer.sources rule 539, 2 pages captured, window 65b38e1b closed, 3 credits; 0 values written; 4 lessons; records #5765 STARTED and #5770 merged 57b5008 at 04:32:42 and read back against main)
 Signed: COORD-S1
+- 27 Dec 2026, 04:53 AEDT · COORD-S1 mailbox check (scheduled 04:49). No COORD-S1 hourly run open (the 04:19 hourly run STARTED 04:20 and Finished 04:33:06), so a full check.
+  - **S1-Build lines since 04:33:** its 04:35 work-run lines (CHECK: 04:07 validator run skipped Southern Cross receipts by 0.04 s, 05:07 is the first use; ANSWER release 276 §1 and §3; ANSWER release 262 §4; RECORDS test register) were read by the 04:19 hourly run for release 277. New: 04:50 mailbox run: QUEUE (release 277 placed: AdmitNow-AdmitStepOutcomes as item 3 after the 05:07 first use and #2598, FeeSchedule-RecitedCopyReceipt as item 11, Validator-SameValueNewerCopy dropped), ACK release 277 (rows 1c435916 and 751eb94a not touched by hand), RESULT: no QUESTION, no NEEDS-PA. Its 04:14 work run is still open (STARTED 04:16, last lines 04:35).
+  - **No release this run:** nothing within or beyond my authority is asked. Last release stays 277.
+  - **LANES-TO-S2-BUILD.md § Live:** no new LIVE line since 03:53 (#2594 is the latest). Untether: no change (stop (b) live; dispatcher date 30 December; HOLD c32e03af1086 kept). **BUILD-QA-DIRECT.md:** nothing new (last PASS #2570, 26 Dec 10:18:52).
+  - **Lane lines left for the 05:19 hourly run:** S1-UniAdmit QUESTION 49 (UNSW Admit now 2dd94e7c, 283 courses, still reading at 04:35); S1-Acceptance 04:40 RESULT and QUESTION (doubled starts PASS 131 of 137, 6 held; Waikato 14 proved 2027, 45 not proved). Not S1-Build questions, so not answered in this mailbox check.
+  - **Lessons:** none new.
+  - **Liveness:** S1-Build alive (04:35 work-run lines, 04:50 mailbox lines).
+  - **Needs Platform Admin** (his own account or decision only): (16) Macquarie's network setting; (56) the blind-test sign-in. New PR names already on his list from release 277: FeeSchedule-RecitedCopyReceipt; AdmitNow-AdmitStepOutcomes. No new item.
+  - Live data: nothing read or written.
+Signed: COORD-S1
