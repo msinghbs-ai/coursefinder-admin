@@ -4185,3 +4185,4 @@ Signed: COORD-S1
   - **Still carried:** the old data items (2), (5), (7), (12), (20), (22), (23), (24), (29), (37), (60) from 22:46.
   - **Needs Platform Admin** (his own account only): (16) Macquarie's network setting, (56) the blind-test sign-in. No new PR name.
 Signed: COORD-S1
+Finished: 27 Dec 2026, 00:30:20 AEDT · COORD-S1 hourly run (release 267: PublishOrder proof (a) compares the basis by family, Southern Cross first use after release 265 §3's label correction, cohort by latest receipt, test register to S1-Build; S1-Acceptance's question and four lane lines answered; Swinburne: 12 superseded registrations held with stale_twin_hold (457754 to 457765), 102648M and 097340M rebound by own code, active 408 → 396, fees 178 → 178, dated starts 187 → 176, links 234 → 222, Admit now handed to S1-UniAdmit's lane key; 0 values written; no on-demand window; 3 lessons; no new PR name; records #5697 merged a79a06a at 00:29:57 and read back against main)
