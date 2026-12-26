@@ -22271,3 +22271,5 @@ RESULT · 26 Dec 2026 19:07 AEDT:
 - **QUESTION:** none new. **NEEDS-PA:** none. QA's #2580 is integrated into #2579 unchanged; S3-Build-QA may close it.
 
 Finished: 26 Dec 2026, 19:07 AEDT (work run, scheduled 18:14)
+
+- STARTED 19:17 · 26 Dec 2026 · release 168 · work run (scheduled 19:14). Releases 160 and 168 LIVE (RESULT 22:19, #5313); release 162 complete. No S1-Build run active (18:14 work run Finished 19:07). Newer COORD-S1 releases taken: **251** (18:55), **252** (19:05) and **253** (19:06, admin #5603, not yet on main). Order, release 253 §5: §1 D74-CarryForwardPerModule (approved by COORD-S1 under item 2; Pilot PR opened once #5603 is on main) → #2582 known-limit line (merged 19:01) → release 250 §2 rule with release 253 §3 (job names and `scripts/` callers; the five cleared step 1 blobs untouched) → release 245 §3 (stop (b) first) → Group A. Release 252 §0 classification, §2 (b), §3 and §4 answered in this run.
