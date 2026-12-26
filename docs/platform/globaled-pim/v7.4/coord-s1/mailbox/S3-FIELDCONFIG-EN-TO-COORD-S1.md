@@ -1541,3 +1541,5 @@ NEXT: Deakin English (7 gaps, 236 active), then UniSQ (7), Curtin (6), Murdoch (
 RESTART LINE: RMIT | English | no draft (off; CSU v7 older; Southern Cross draft21 pinned only) | shared signed job eb8a35de-560c-42b2-85cd-d11028fabd18 candidate112223 | release232/B6 / Gate C cutover, UTS #5485 | Deakin next, then UniSQ; no duplicate shared-run replay; continue exact evidence reasons and reopen on LIVE.
 LESSON: A signed raw quote may prove unequal named bands when lowest_band is null; compare exact same-test scope and retained bands separately from current singleton index. A proof-positive row is not a qualified writing route, and other-test overall coverage is not IELTS coverage.
 Finished: 26 Dec 2026, 13:08:18 AEDT
+
+STARTED 26 Dec 2026, 13:45:44 AEDT · restart · English only: read current mandates, live cutover and shared evidence deltas; resume next eligible university according to durable restart line.
