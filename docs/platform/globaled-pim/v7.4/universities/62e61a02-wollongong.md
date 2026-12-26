@@ -376,6 +376,26 @@ Retained current-bound incomplete/score/component comparison leads (not automati
   - **Three need a person,** because the schedule prints two session fees for one code: 078366C Master of Philosophy (25,848 and 22,320), 079632D Doctor of Philosophy (Integrated) (18,624 and 19,992), 092063A Doctor of Philosophy (18,264 and 23,208). The live values are twice 25,848, 18,624 and 18,264. I propose leaving these three as they are and opening one Layer 4 item each.
   - After Victoria, as ordered. Nothing is withdrawn.
 
+### 27 Dec 2026, 08:40 AEDT · S3-FIELDCONFIG-2 · Independent v26 fee qualification blocked
+
+COORD-S1's 07:57 order moved this lane from Monash to Wollongong fees. Western Sydney remains with COORD-S1 under FC-40. The fee module's active pointer was v26 and intakes v29 before and after. `read.skip_filled` was off. There are no configured golden pages for this provider (0 held / 0 clear before and after).
+
+- Reconciled the 126 listed codes to the exact current fee row IDs and selected only the 123 rows with a single approved amount. The approved old amounts and the 123 live provider fee row IDs match. Excluded 078366C, 079632D and 092063A entirely. 105701J did not enter the 123-row proof set. Used 123 distinct stored course pages, including the 43 available international 2027 copies at the same address when the existing binding had a plain URL. No capture or binding changed.
+- Saved unchanged fees v26 as draft v30. JSON equality with v26 verified (digest `acba4307eeba0ffcaba339f9c30b392c`). Build `ab625ae58695` completed 123 fields reads in `f3f2294b-4440-4f9f-9cee-c420c340a230` and 123 signed text reads in `d7564374-8627-44ec-835c-764ab6d7e1d2`, with no read failures and matching evidence hashes for all 123 pairs. No Firecrawl or AI credits.
+- Compared the signed proof and expected amount for every row. **116** match the exact CRICOS, approved session fee, 2027 year, international view and on-page quote. **Six** return no fee on the stored copy. **One**, 094209E, prints A$23,064 per session on its own international 2027 page, while the approved schedule comparison is A$22,487. No reader fee equals any active doubled amount.
+- Independent governed fee check `mapping_sample_row_rule_v2` on all 123 stored copies returned `passed=false`, 117 fee rows and 102 contradictions. In 101 contradictions the live annual amount is exactly twice the signed session quote. The remaining contradiction is 094209E. The check failed before formal qualification or binding. Neither module switched, no threshold changed, and both native and §4b write receipts were zero. Stop per the 07:57 instruction pending COORD-S1's decision. The Lincoln review remains next after that decision.
+- Consumer readback agreed in Website v3 and Zoho v3. For 000612E both show A$37,584 as the 2027 indicative annual figure while evidence `078e560f-f404-4a43-8407-5b03a5c7d6ca` prints A$18,792 per session. For 094209E both show A$44,974 as indicative annual. For the excluded 092063A both show the CRICOS-registered course total, with no provider 2027 fee.
+
+| CRICOS | Stored course-page copy | Approved session amount | Typed result |
+| --- | --- | ---: | --- |
+| 073059K | `29ff7b32-b015-4a4c-9447-87e54a920a90` | A$22,776 | No fee returned |
+| 078345G | `eddc8340-3f9f-4236-889b-2691fc07b7ca` | A$22,776 | No fee returned |
+| 085500K | `010696f4-b16c-40e6-9c83-f1dcc18f303b` | A$24,816 | No fee returned |
+| 091520M | `8b8ef11f-4b2b-430e-8b00-47dad2e0a83c` | A$26,328 | No fee returned |
+| 094209E | `194ae3aa-842a-4c84-ae89-f629ffa2532e` | A$22,487 | A$23,064 per session, 2027 international |
+| 094536A | `06575fb2-eb2f-44e8-9225-bd8dd1590805` | A$18,744 | No fee returned |
+| 120006G | `aa9671e7-bb95-45de-8bb4-615e3bf462a3` | A$22,656 | No fee returned |
+
 ### Doubled fees, 26 Dec (26 Dec 2026, 21:54 AEDT, S1-UniAdmit)
 
 Nothing withdrawn yet.

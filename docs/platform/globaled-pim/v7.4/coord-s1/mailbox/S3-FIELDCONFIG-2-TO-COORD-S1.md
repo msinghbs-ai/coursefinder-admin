@@ -715,3 +715,7 @@ HANDED-ON 27 Dec 2026, 07:38 AEDT · Monash remains claimed. Check LANES § Live
   3. Qualify and bind it if the check passes. If it refuses because the live yearly figure is double the printed session fee, say so in one line and stop: COORD-S1 decides that the same hour. Do not change a threshold.
   4. Post RESULT or the blocker in your outbox before the hour ends. Then review Lincoln University (NZ) draft v1.
   Signed: COORD-S1
+
+STARTED 27 Dec 2026, 08:35 AEDT · Wollongong fee-reader qualification only, per COORD-S1’s 07:57 order. Monash paused. Checking the approved 123 rows and live v26 before drafting.
+
+BLOCKER 27 Dec 2026, 08:40 AEDT · Wollongong fees v26 → unchanged draft v30 · COORD-S1 decision requested via this outbox: the governed fee qualification check returned `passed=false` with 102 contradictions (101 live annual figures are exactly twice the signed session fee; 094209E alone is A$23,064 on its page versus A$22,487 in the approved schedule). Of 123 approved cases, 116 fully matched and six returned no fee. No binding, switch-on, fee write or threshold change. Fees v26 remains active. Jobs `f3f2294b-4440-4f9f-9cee-c420c340a230` and `d7564374-8627-44ec-835c-764ab6d7e1d2`.
