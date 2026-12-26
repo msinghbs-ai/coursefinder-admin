@@ -1948,3 +1948,5 @@ NEXT: Southern Cross English first on a material gate change; otherwise gap-rank
 RESTART LINE: UNSW/Monash CLOSED | English | no new version; Monash v30 held, SCU21 qualified/unactivated, UNE44 draft, shared61–74 qualified/unactivated | 438f2df4/e94f5d57 and 4c8f4848/755268ca/77d549f6 D74 checkpoint138957; FC91–93 screened | R277 fee-only, #2594 first use 05:07, Gate C(6)/dispatcher/C6/step2/cutover/B6 held | mandatory reports then D74 >138957, overlap selected missing-course bind/read delta from 27 Dec 04:55 AEDT (26 Dec 17:55Z), newly settled AU53 shared jobs; Southern Cross first on material gate change, otherwise gap-ranked evidence; reopen closed universities in board order on B6 LIVE.
 LESSON: Numeric pass gates alone do not establish a correct AU course or complete named-band proof; compare raw, typed, exact current selected/hash-indexed identity and retained values before qualification.
 Finished: 27 Dec 2026, 04:58:26 AEDT
+
+STARTED 27 Dec 2026, 05:47:04 AEDT · restart · Recheck English gate and fresh AU53 signed evidence, reconcile held English cases in board/gap order.
