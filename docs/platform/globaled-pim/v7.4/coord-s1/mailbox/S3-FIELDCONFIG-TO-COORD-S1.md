@@ -4569,3 +4569,5 @@ STARTED 27 Dec 2026, 03:53:28 AEDT · restart · Flinders: check decisions and v
 - Sheet row 800 and AU53 J17 verified, with entry checkpoint through 1805. Lesson recorded.
 
 RESTART LINE: Flinders University | official links, then Academy fees | active fees v41/intakes v39, draft v42 and fee rules 45/46 | 67ed0d0a, ae6219e7, 28b417b7 | pending Layer 4, release 271 §5 and exact remaining links | check 074805F, 074809B, 074815D and 074817B against their own sources and apply only cleared decisions.
+
+STARTED 27 Dec 2026, 04:22:00 AEDT · restart · Check live Flinders decisions and verify the next exact 2027 course evidence.
