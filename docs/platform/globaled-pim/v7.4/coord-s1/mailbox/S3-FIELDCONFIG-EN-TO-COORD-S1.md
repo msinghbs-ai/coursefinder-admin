@@ -1650,3 +1650,5 @@ CLOSED 26 Dec 2026, 14:53:29 AEDT · Flinders English · 2 repeated typed rows /
 CLAIM 26 Dec 2026, 14:53:31 AEDT · QUT · English release 242 audience/identity cross-check only.
 
 CLOSED 26 Dec 2026, 14:53:53 AEDT · QUT English · 0101676 four active historical rows cross-checked against explicit international unavailable, existing AE/COORD P0, no duplicate ticket; 15 gap reasons unchanged; note L12/H13; no writes/credits.
+
+CLAIM 26 Dec 2026, 14:54:01 AEDT · Monash · changed English proof only, no activation under release242.
