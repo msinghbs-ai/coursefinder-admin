@@ -1993,3 +1993,6 @@ RESULT 26 Dec 2026, 20:55:32 AEDT · AE Adelaide: 499 active, 227 broad/272 gap,
 CLOSED Adelaide · academic entry · FC-77 evidence delta recorded, activation held (B6 typed route).
 
 CLAIM Wollongong · academic entry reopened · 26 Dec 2026, 20:58:41 AEDT · FC-77 / release 256 exact approved matrix rows, read-only verification, COORD-S1 first use; no withdrawal.
+
+CLOSED Wollongong academic entry reopened · 26 Dec 2026, 20:59:07 AEDT · AE Wollongong release 256 §1: live readback confirms all 3 erroneous Nepal Shahadat Al-Thanawiya rows (70/75/80 foundation/diploma) still active; row IDs 0db5634b-bea1-4b4e-982c-65c1fa18d9a1, 24faf945-5bfa-486e-ba77-eed1df822079, ba7fac47-e5fd-4fc0-b2e1-483b98b8ee1b; evidence 0f573983. PA approved governed exact-row withdrawal ONLY, COORD-S1 first use; route not LIVE. Preserve six separate Nepal Proficiency Certificate rows (60%,63%,70%,73%,80%,85%); IN/global rows unchanged. No mutation or receipt. Lesson: PA approval is not a live route; retain valid sibling qualifications and never withdraw the whole country. · A1594:L1596/K6/G51 verified exact; 0 reads/captures/receipts.
+CLAIM Curtin · academic entry reopened · 26 Dec 2026, 20:59:17 AEDT · release 256 exact approved domestic-guide matrix, read-only verification.
