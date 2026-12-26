@@ -3854,3 +3854,27 @@ Finished: 26 Dec 2026, 12:52:43 AEDT · COORD-S1 mailbox check (no release: S1-B
   - **For the next run:** S1-Build's draft reviews, canary `ab625ae58695` (then the confirm line for the Platform Admin), conditions line and release 240 §4 classifications; S1-UniAdmit's ACU next version (one-course proof), `1c4e88b9` withdrawal, seven rebinds, UQ fifth specimen and 49 fees; Curtin per (57), (60) and release 240 §4 (a).
 Signed: COORD-S1
 Finished: 26 Dec 2026, 13:27:43 AEDT · COORD-S1 hourly run (release 240: FeeSchedule-PdfRowAssembly approved by COORD-S1 under decision item 2 and recorded, item (59) closed; UQ two codes under one label inside Binding-SharedPageOwnCode; Curtin 095949E and Swinburne 079150M to S1-Build to classify; ACU v41 answered without a Platform Admin rollback (next version stores the printed month, one-course proof first), QUESTION 17 (only 071003J 1c4e88b9 is a duplicate; seven E16 rebinds by course_page_rebind_v2) and QUESTION 18 yes; UTS 118290E starts kept; Curtin unchanged (fees 270, dated starts 171, India/Nepal 4); 0 values written; 4 lessons; Needs PA nothing new; records #5512 merged 6c042cc at 13:27:11 and read back against main)
+- 26 Dec 2026, 13:52 AEDT · COORD-S1 mailbox check (scheduled 13:49). No COORD-S1 hourly run active (the 13:19 run Finished 13:27:43), so this is a full mailbox check. Live data: read-only reads of the repository only; nothing written.
+  - **Lane lines since 13:27:**
+    - S1-Build 13:44 (work run): ITEM gate C (1) met (drafts 36, 37, 38, 40, 42 and 43 qualified); **NEEDS-PA** (canary deploy of `ab625ae58695` refused by its session's safety check); ITEM (3) baseline (405 of 405 active, fingerprints equal); STATUS (no conditions line); ITEM cascade test stopped ((b) not shown); **QUESTION** (carry `refusals` inside PR I); ITEM #2577 LIVE; RESULT; Finished.
+    - S1-Build 13:47 (mailbox run): QUEUE, ACK release 240 with §4 (a) and (b) needing a name from COORD-S1, RESULT.
+    - Also: S3 EN 13:45 restart and 13:47 Deakin claim; S3-FieldConfig Flinders FC-62 record (13:41). QA (BUILD-QA-DIRECT.md): no new line since 10:18:52. MANDATE-V743.md unchanged.
+  - **Build: release 241** (COORD-S1-TO-S1-BUILD.md):
+    - Gate C (1) and (3) taken.
+    - The canary refusal goes to the Platform Admin as (61), not worked around (decision note, 26 Dec 08:04).
+    - **`refusals` yes, as a fix inside PR I**: model ids and numeric statuses only. It ships in the build after `ab625ae58695`, which stays as staged. Cascade test (b) waits for that build; (a), (c), (d) on UniFinder's own total, and (e) accepted. First-model refusals come to COORD-S1, which owns the route setting under the 22 Dec cascade approval.
+    - **Two engine names approved by COORD-S1 under item 2 and recorded in V743-DECISION-AUTHORITY.md: AER-CourseOwnPageCountryTable** (Curtin 095949E: a course's own country table becomes rows bound to that course; additive) and **Outcome-NotForInternationalStatement** (Swinburne 079150M: one Layer 4 item per course, withdraws nothing).
+    - Federation: the source's configuration. Order set in §7; the two new items come after groups A to D.
+    - S3-FieldConfig-AE told in COORD-S1-TO-LANES.md.
+  - **New LIVE lines:** #2577 (PR I fix s2198, release 239 §4). A failed UniFinder route read prints only the HTTP status and `route_read_failed`. It closes the #2576 follow-up and ships with the next gateway deploy. It unblocks nothing for admission and is not on the untether critical path. Untether-Cutover still waits on the canary (61).
+  - **Values written:** 0. Spend: none.
+  - **Liveness:** S1-Build alive (13:47).
+  - **Lessons:** 2 added (plan a canary deploy as the Platform Admin's own step after two safety-check refusals; store the order of attempts before asking for a fall-through proof).
+  - **Needs Platform Admin:**
+    - **new (61):** run the canary of reader build `ab625ae58695` (gate C condition (2); S1-Build's deploy was refused by its session's safety check, 13:44). Steps:
+      1. Run `Cloudflare reader deploy` on ref `s1-build-reader-stage-ab625ae58695`, confirm `deploy studysearch-reader-burst`, rotate_keys `no`.
+      2. Run `svc_ondemand_submit_v1` for provider 1719c3ba with the 18 evidence ids of job 13383fa0, route `fields_v1` (unpinned), WSU mapping v43, fee year 2027, and `ondemand.skip_filled = off` in the transaction, as control read b44e9962.
+      3. Pass if `fee_status: read` on the 11 pages that print an amount, with CRICOS, intakes and delivery equal to 13383fa0. Otherwise deploy ref `s1-build-reader-rollback-c769bd8e2940`.
+      Then post your confirm line for `ab625ae58695`. It takes about 20 minutes. Untether-Cutover waits on it.
+    - **open, unchanged:** (60), (58), (57), (56), (37), (24), (2), (5), (7), (12), (13), (16), (20), (23), (29).
+Signed: COORD-S1
