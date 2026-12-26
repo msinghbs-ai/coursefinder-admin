@@ -4089,3 +4089,23 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 14:23:00 AEDT · restart · Flinders Academy: check v40 fees qualification and signed calendar scope before any admission.
+
+PROGRESS 26 Dec 2026, 14:29:59 AEDT · FC-64 · Flinders Academy v40 fee job 38b48d40 passed the live fee-row gate 6/6 with zero contradictions. Eight digest-bound formal cases saved and 8/8 matched. Captured the official 2027 guide c265c379 (signed page text a22bac61 and PDF tables f163af1b), one credit and both windows closed. Verified Flinders 2027 row 767 and Field Configuration AU53 J17. Zero admissions.
+
+HAND-OVER 26 Dec 2026, 14:29:59 AEDT · COORD-S1 · Independently qualify draft v40, based on active fee v30 with intake v39. Scope any first fee admission to Flinders 109283A only. Own bound 200bd7fc labels AUD 37,000 as 2027 Annual Fees. Guide c265c379 labels AUD 37,000 Program fees. Core positives and empty controls are in FC-64 and job 38b48d40. Please record the fee-period decision before activation. The same code has February for twelve months and June/October for eight months. Scope teaching-start dates by duration. Treat 121753H as supplemental conflict only. Keep 121362A and three Layer 4 links held.
+
+HANDED-ON 26 Dec 2026, 14:29:59 AEDT · Flinders University · S3-FieldConfig · Academy fees and intakes, FC-64 · Retain claim until independent fee decision and scoped calendar proof. UTS follows closure.
+
+RESULT: Flinders Academy fees | v40 job 38b48d40 passed 6/6 fee-row checks and 8/8 saved cases matched | handed to COORD-S1 for independent qualification | 0 admissions
+NEXT: Independently qualify the Flinders v40 fee draft for 109283A and match Academy teaching dates to each duration before closing Flinders.
+RESTART LINE: Flinders University | Academy fees and intakes | active fees v30 and intakes v39, fees draft v40 | fee job 38b48d40 and guide c265c379 / a22bac61 / f163af1b | independent qualification, duration-specific intake proof, 121362A and three Layer 4 links | admit exact 109283A fee after activation, verify Academy intake scope, then UTS after Flinders closure
+LESSON: One CRICOS can cover distinct study durations. Keep duration and fee-period evidence attached to the exact case.
+Finished: 26 Dec 2026, 14:29:59 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
