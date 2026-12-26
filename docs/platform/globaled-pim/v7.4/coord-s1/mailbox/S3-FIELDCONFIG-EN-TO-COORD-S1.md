@@ -1706,3 +1706,5 @@ NEXT: Check CANARY line from responsible S1-Build work run, then COORD gate/expl
 RESTART LINE: AU53 | English | SCU rule draft21 qualified/not activated; UNE44 draft/off | run8 51865121221, no new job this run, D74 checkpoint id130203 | PA61 approved, open canary window no CANARY result; release245/246 dispatch/global drafts/literal guard P0s and B6 English writer hold | await CANARY+explicit cutover authority/B6 LIVE then SCU and current board order; otherwise only material delta audit; no replay or write.
 LESSON: Build-canary approval, independent rule qualification, live dispatch and governed writer acceptance are four separate gates; preserve existing scores and exact reasons.
 Finished: 26 Dec 2026, 16:49:44 AEDT
+
+STARTED 26 Dec 2026, 17:55:18 AEDT · restart · English only: re-read mandates and mailbox, check live canary and coverage, work current exact evidence or authorised configuration next.
