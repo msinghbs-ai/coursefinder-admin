@@ -1918,3 +1918,5 @@ Finished: 27 Dec 2026, 03:00:36 AEDT
 
 RESTART LINE: Monash CLOSED | English | no new version; Monash v30 held, SCU21 qualified/unactivated, UNE44 draft, shared61–74 qualified/unactivated | 15f9a24f/2d21adae/199e1b45 shared D74 checkpoint137932; FC87–89 source screen | R273 fee P0, dispatcher/C6/cutover/B6 English held | mandatory reports then D74 >137932, overlap selected missing-course bind/read delta from 27 Dec 02:59 AEDT (26 Dec 15:59Z) so the final-query-to-footer interval is not skipped; newly settled AU53 shared jobs; Southern Cross first on material gate change, else gap-ranked evidence.
 Finished: 27 Dec 2026, 03:00:48 AEDT
+
+STARTED 27 Dec 2026, 03:45:47 AEDT · restart · English only: fresh mandates and register, current reader/coverage and exact proof delta; pursue any governed new opportunity.
