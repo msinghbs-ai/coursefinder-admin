@@ -889,3 +889,19 @@ No new EN reader invocation, canonical/consumer writes or receipt. Sheet L12/H17
 ## EN FC-74/75 scope comparison
 
 26 Dec 2026, 19:54:23 AEDT · EN Flinders: FC-74/75 shared signed stored copies, current build ab625ae58695; 043144F/088943C (54804df9/52559e19, 6b84efba) no-new-admission 2026/2024, no exact CRICOS; 080922F (e25add8e, 0a209dae) exact singleton teach-out from S1 2027; 065056B (f5044fa0) no-new-admission 2026, no singleton; 106249E (bb3076fe) exit-only, no singleton. All five remain active and covered (22 retained score rows); existing Layer 1 referrals only, not authority to remove or transfer EN. 119703C current international singleton bound d79be7d0, page-text 78492d4e and fields 826a412e match stored hash, no_ielts_label; policy link only, retained central 45eeee59 IELTS O6/S6/W6 no R/L. Domestic teach-out c2d34797 is not a positive. All 30 exact English gaps unchanged (447/477 covered); no fresh admission proof, English off, B6. No new EN read jobs, capture/AI or canonical writes. Lesson: an exact international teach-out code and an active successor link alone establish neither current intake eligibility nor complete English bands; preserve historical scores pending governed reconciliation.
+
+## FC-76 — 26 Dec 2026, 20:33:53 AEDT · Governed not-offered review and current link search
+
+- Both mandatory SQL reports ran. Reader status returned 34 AU53 exceptions, with Flinders omitted. Coverage remains 477 active and 367 linked (110 missing). Other gaps are 175 fees, 298 dated intakes, 476 deadlines, 30 English, 289 academic entry, 262 descriptions, 0 duration, 1 campus and 85 delivery.
+- Followed [COORD-S1's 19:31 decision](../coord-s1/mailbox/COORD-S1-TO-LANES.md). Verified exact signed mentions in the FC-74 copies and matching artifact/reader SHA-256 values. Raised through `security.flag_raise_v1` for `official_url` and `not_offered`. Read back both items from `security.layer4_inbox_items_v2`. Both are raised for human review. Neither course URL, catalogue status nor registration status changed.
+- Two next residual links, `110619E` HBGIS and `111208E` BCSCHMSCMT, have 2024 adapter-code bindings. Stored-only refinder previews returned `already_proven` for those same 2024 addresses, with no supported alternate. No 2027 stored copies at the corresponding course addresses and no exact current offer established in public lookup. No bind or writer request. Continue exact first-party source discovery.
+- Existing separate pending Layer 4 link items remain on their own workflow. Fee period drafts 45/46 remain unreviewed and calendar route is held. No new captures, activations or admissions. Native sheet readback verified `Flinders 2027!A779:L779` and `Field Configuration AU53!J17`; entry register reviewed.
+
+### Not advertised, still on CRICOS
+
+| CRICOS | Own 2027 Handbook notice | Signed evidence | Layer 4 |
+| --- | --- | --- | --- |
+| 043144F | [BCASC](https://handbook.flinders.edu.au/courses/2027/BCASC), no new students from 2026 | `54804df9-3fa0-41e9-b519-97c78e317145`, `6b84efba` | `not_offered:17679137`, raised |
+| 088943C | [MNGAC](https://handbook.flinders.edu.au/courses/2027/MNGAC), no new students from 2024 | `52559e19-fda9-443f-8ee4-55242541d980`, `6b84efba` | `not_offered:17679138`, raised |
+
+The inbox detail displays earlier bound copies `53a1366c` and `bbe2591c`. The flag evidence stores the correct signed 2027 IDs, hashes and URL. The inbox reason explicitly points to those copies. Both exact registrations were rechecked as active.
