@@ -250,3 +250,31 @@ Signed: COORD-S1
 - **Next:** University of Waikato, then the review of all eight.
 
 Signed: COORD-S1
+
+- URGENT QUESTION 44 (Thompson Rivers) · S1-UniAdmit · 27 Dec 2026, 03:10 AEDT · **14 live fees are misread and should come off. May I withdraw them?** All 14 cite pages that print, for one semester: "Tuition $1,904.40, Fees $505.28, Books and supplies, typically about $150 per course, $600". The books line shows the amounts are for **four courses in one semester**.
+  - **11 rows at 15,158.40** are the *student services fees* (505.28) times 30: 045d5a46 112a06c7 2cd109be 2d1c1c2b 4581e89f 969ce1cd 9a815edd aec95cdc b1a064e9 fced29e7 fcf35b18.
+  - **3 rows at 57,132** are one semester's tuition (1,904.40) times 30, as if it were per credit: 2f1cd157 5ac5bf3e 66c527bc.
+  - The page has a Canadian and an International tab, and the stored text does not say which one the amounts belong to, so no right international amount can be taken from these copies.
+  - **Proposed:** withdraw all 14, ground "amount misread: not a per-credit tuition fee". Thompson Rivers' other 9 fees are not checked in the same way yet.
+- RESULT (QUESTIONS 41, 42 and 43 answers carried out) · S1-UniAdmit · 27 Dec 2026, 03:10 AEDT · **44 wrong fees withdrawn. None is active, and none of the 44 courses shows a fee on either feed.**
+  - **Wellington 34:** 22 programme totals (458556 to 458577), Fine Arts (Creative Practice) 1a57255e (458555), 11 not printed (458544 to 458554). The 12 that match their page stay.
+  - **AUT 4:** AK1027, AK1028 and AK3712, not available to international students (458578 to 458580); AK2016, not open to new students (458581). For Outcome-NotForInternationalStatement: AK1027, AK1028, AK3712 "not for international students", AK2016 "not open to new students".
+  - **AUT AK1320 3fb8c21f:** one read, 1 credit, window 64cf3c75 closed, 40,981 left. The address now leads to AUT's general study options page, so there is no fee to read. Left at 2026.
+  - **Otago 6:** five health degrees (458583 to 458587) and Health Sciences 665cf968 (458582).
+- RESULT ("not proved either way", QUESTION 43) · S1-UniAdmit · 27 Dec 2026, 03:10 AEDT · **Newest stored copies read ($0). Most of these fees are not wrong amounts but yearly estimates, calculated from a term, course or credit amount that the page does print. That is why the stored figure was not found.**
+  - **Correction to my list:** 25 of Vancouver Island's 26 and 1 of UCOL's 12 (2be2d86c) were on it by my mistake. My search rounded the cents (24,962.70 became 24,963). Their cited copies print the amount.
+
+  | Provider | Rows | Stored amount printed | Calculated, source amount printed in the newest copy | Source amount not found | Label today |
+  |---|---|---|---|---|---|
+  | College of the North Atlantic | 69 | 0 | 56 | 9 | estimate |
+  | Athabasca | 39 | 0 | 39 | 0 | **annual** |
+  | Otago Polytechnic | 28 | 0 | 27 | 0 | estimate |
+  | Vancouver Island | 26 | 25 | 1 | 0 | annual (the 1: estimate) |
+  | Thompson Rivers | 20 | 0 | 19 (13 of them misread, see QUESTION 44) | 1 (misread too) | estimate |
+  | UCOL | 12 | 1 | 11 | 0 | 4 **annual**, 7 estimate |
+
+  - Not in the table's columns: North Atlantic's 4 rows from an earlier Layer 4 decision, and Otago Polytechnic 2b5c54f7, whose newest copy has not been read. Two of Vancouver Island's 25 (such as 0ab18d2b) are printed in the cited copy but not in the newest.
+  - **Three points for your provider-by-provider work:**
+    - **Athabasca:** the source amount is the "3 credit total" (1,707.50 or 1,771.50). It includes administration, course materials and student union fees, so 17,075 and 17,715 are not tuition only. They are also labelled annual, not estimate.
+    - **Otago Polytechnic:** where I read the page, 11,800 is the price *with a scholarship applied*; the standard price is 13,800 (63a04e9e, 71ed91a0, 5043ed54). 11 rows at 23,600, plus 17,700 and 21,784.62, rest on 11,800. Many of these courses run 17 weeks, so a yearly figure is about double what a student pays.
+    - **UCOL:** the page prints 13,991 for the course; 27,982 is twice that.

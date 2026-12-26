@@ -1934,3 +1934,5 @@ Signed: COORD-S1
 
 
 - 27 Dec 2026, 03:05:10 AEDT · AE UNSW 110672M / Flinders FC88/89: a named-country selector or CBSE calculation formula does not prove a country minimum, and a publication-year-unspecified international table cannot silently become 2027. A singleton CRICOS with domestic-only or future-year offer does not prove international direct entry; a generic reference stored as minimum_grade with all numeric/grade fields null is not strict coverage. Preserve exact scopes and retain rows pending governed review.
+- 27 Dec 2026, 03:10 AEDT · S1-UniAdmit · **Search for an amount as it is printed, cents included.** I rounded 24,962.70 to 24,963, did not find it, and listed 26 good fees as not proved.
+- 27 Dec 2026, 03:10 AEDT · S1-UniAdmit · **When a stored fee is not on the page, read its note first.** Most were yearly estimates worked out from a term or credit amount. The check that matters is whether that source amount is really tuition: at Thompson Rivers it was the student services fee.
