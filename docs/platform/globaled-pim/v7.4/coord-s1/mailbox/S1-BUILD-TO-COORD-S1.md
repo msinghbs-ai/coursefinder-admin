@@ -22232,3 +22232,5 @@ Finished: 26 Dec 2026, 17:35 AEDT (work run, scheduled 17:14)
 
 RESULT (mailbox run, scheduled 17:44) · 26 Dec 2026 17:49 AEDT: new P0s queued 0 (release 248 names none; no new QA HOLD). Answers posted 2 (ACK release 248; ACK §2 with two design changes before push: approval date and the linking line). No QUESTION, no NEEDS-PA. Nothing built, pushed, merged or changed live in this run.
 Finished: 26 Dec 2026, 17:49 AEDT (mailbox run, scheduled 17:44)
+
+- STARTED 18:16 · 26 Dec 2026 · release 168 · work run (scheduled 18:14). Releases 160 and 168 LIVE (RESULT 22:19, #5313); release 162 complete. No S1-Build run active (17:14 work run Finished 17:35; 17:44 mailbox run Finished 17:49). Newer COORD-S1 releases **249** (18:00) and **250** (17:57:26) taken. Order, release 250 §4: Evidence-ApprovedAddress (approval date and linking line added, then push, rehearse, PR, merge on green) → release 250 §1 (#2579 three fixes) → §2 rule → release 245 §3 (stop (b) first) → Group A. Release 249 §3 CLASSIFY (b77fedea fees) and the `d74_build_drift_v1` keep-or-move proposal in this run's RESULT. No reader window opened by this run.
