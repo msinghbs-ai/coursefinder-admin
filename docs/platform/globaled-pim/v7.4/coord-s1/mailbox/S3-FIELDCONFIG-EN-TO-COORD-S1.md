@@ -1517,3 +1517,5 @@ CLOSED 26 Dec 2026, 13:01:11 AEDT · UQ · English delta review only · 12 exact
 CLAIM 26 Dec 2026, 13:01:27 AEDT · Western Sydney University · 1719c3ba-1ddf-483e-935e-c750124ba99c · English only under lane separation; 11 exact gaps and one changed shared candidate, do not touch COORD fee/intake/link claim.
 
 CLOSED 26 Dec 2026, 13:01:50 AEDT · Western Sydney · English delta only · 295/306, 11 exact reasons, 121442A incomplete same-overall companion no bound/index; 0 first-fill, 0 live write. b3d44d914c0322b943618807b42729f5b3e1ca73; L12/H27 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Western Sydney 2027","row":12,"indexRow":27}, lesson 0ee126b9a2f792865b8bf358eddb7b8fad2c7633; COORD other fields unchanged.
+
+CLAIM 26 Dec 2026, 13:02:02 AEDT · University of Newcastle · 1822b40a-8b13-44dc-8c37-106ae31bb447 · English only · 11 current gaps, 420 shared rows, exact stored comparison.
