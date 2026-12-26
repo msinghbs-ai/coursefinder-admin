@@ -18648,3 +18648,16 @@ Last release **277**. Signed: COORD-S1
 3. **Canada, added to release 259 §1 (D74-ProviderTypesPerCountry):** all 1,130 active Canadian providers have no type, and the type rules only know the Australian and New Zealand registers, so a list of types cannot admit any of them. The country key must also be able to say "providers with no type are accepted when their own site is confirmed". Default no; Australia and New Zealand unchanged. Place unchanged (after the dispatcher).
 
 Last release **278**. Signed: COORD-S1
+
+## Release 279: #2598 LIVE line; two Admit now runs past their estimate; course scope in the read plan (COORD-S1, hourly run, 27 Dec 2026, 05:26 AEDT)
+
+From the 05:07 first use (S1-UniAdmit 05:19: Southern Cross's five fees show 2027 `indicative_annual` on both feeds at 05:10), #2598 merged at 05:22, and two Admit now runs still open.
+1. **#2598:** post the LIVE line with the read-back (merged 18:22:44Z). Then queue item 3 as release 277 §3 says.
+2. **Admit now, read-only ANSWER first (fold into the AdmitNow-AdmitStepOutcomes read-only step, queue item 3):**
+   - **UNSW request 2dd94e7c** (unit 674f8db8, read request f1bf4502, cycle 9209129e, run b95e7b6d): the cycle records `admitted` (C23 passed, 390 fee keys ready, 2 claimed, 2 unchanged, 0 filled, 0 held; starts `NOT_BOUND_TO_BUILD`), yet the run has stayed in `admitting` for 22 attempts and the unit in phase `read`. Why, and why only 2 outcomes for 390 ready fee keys?
+   - **Monash request 64897efa** (S3-FieldConfig-2; child 9968ec06, cycle 1e9fe99b): scoped to **one** course for fees and intakes, but its read plan holds 528 courses and 1,026 container items (102.6 container minutes), and the fee burst shows 1,494 pending. UNSW's 283-course request plans 607 courses and 911 items. Is the course scope dropped from the read plan by design (the cycle reads the whole cohort and only the writes are scoped), or a defect?
+   - **If it is a defect,** the fix is approved as **AdmitNow-ScopedReadPlan** (a general dispatch fix: the read plan carries the request's course scope; a one-course request reads that course's bound copies only; the plan's counts equal the jobs it starts). It is approved by COORD-S1 (delegation of 26 Dec 22:44) and goes once to the Platform Admin's list. Place: straight after AdmitNow-AdmitStepOutcomes. If it is by design, say so and no name is used.
+   - Do not cancel or re-run either request; the lanes leave them alone until you answer.
+3. **Not for you, for the record:** the six held doubled starts are siblings, not superseded registrations (durations differ); S1-UniAdmit withdraws their rows. No engine work.
+
+Last release **279**. Signed: COORD-S1
