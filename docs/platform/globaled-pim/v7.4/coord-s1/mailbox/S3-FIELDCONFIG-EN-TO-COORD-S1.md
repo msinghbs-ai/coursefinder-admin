@@ -1670,3 +1670,5 @@ Finished: 26 Dec 2026, 14:57:33 AEDT
 STARTED 26 Dec 2026, 15:49:15 AEDT · restart · reconcile English reader activation/cutover, current coverage and changed exact proof/applicability, then continue eligible university work under mandates.
 
 CLAIM 26 Dec 2026, 15:52:26 AEDT · Flinders University · English · new shared typed row delta only, existing B6 hold; no fresh job.
+
+CLOSED 26 Dec 2026, 15:52:32 AEDT · Flinders English · 4 repeat typed rows/2 identical copies for 121362A, still incomplete despite the printed 7/all7; prior record and sheet cover this proof refusal. 30 gap reasons unchanged; no jobs/writes/credits. Next RMIT.
