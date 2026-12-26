@@ -4687,3 +4687,11 @@ STARTED 27 Dec 2026, 07:50:27 AEDT · restart · Flinders: recheck fee qualifica
 RESTART LINE: Flinders University | dated intake and annual fees | active intakes v39/fees v41, intake draft v45 and fee draft v43 | 9efda490 and 58f71310 (10 in-scope verdicts); fee d47a33d3 | independent v45/v43 qualification, Academy release 271 §5 and Layer 4 | after clearance, verify 080522M Honours 8 Feb and the two exact fees on both consumers; continue course-level deadline evidence.
 
 STARTED 27 Dec 2026, 08:26:25 AEDT · restart · Check clearance and continue the next exact Flinders gap evidence.
+
+## FC-101 · 27 Dec 2026, 08:43:21 AEDT · Flinders 0100912 fee refresh and Psychology deadlines
+
+- 0100912 current 2027 annual amount A$47,600 is signed on the newest own copy and corroborated by the approved schedule; old active A$45,600. Exact same-URL bind event `459932` verified. Fees-only request `2dbae7c8` remains in progress at last verification, no receipt. Run `2aea48ac` holds only this course in its fees write scope but launched 363 fee and 366 intake read items; another exact release 279 §2 case. Actual fees job `1611ca50` read A$47,600. No duplicate request.
+- Deadline originals `4dbb5066` and `3d849576`: 080522M 6 Nov, 039996G 30 Oct and 051844M 28 Sep (all 2026, 2027 entry) held. The course pages prove own identities and links to the guides; the guides omit course CRICOS, companion refuses, and table reads `c264bb24/0589bab1` return zero. Record both relevant-page parsing failures with the existing PDF proof issue. Preserve older/TBC and scholarship controls. S1-UniAdmit owns independent v45 qualification under COORD 08:34.
+- Both mandatory reports ran; 34 reader exceptions. Two credits, all capture windows closed. Flinders 2027 row 810 and AU53 J17 updated. Zero confirmed admissions.
+
+RESTART LINE: Flinders University | 0100912 fee refresh and Psychology deadlines | active fees v41/intakes v39; drafts v43/v45 | fees 8d708f87, binding 645f830e/event 459932, exact request 2dbae7c8; guides bda5b746/29504b36 | fee receipt and both consumer readbacks, independent v43/v45, PDF table and companion CRICOS gates | check 2dbae7c8 first without duplicate submission; verify exact write scope and continue remaining Flinders fields
