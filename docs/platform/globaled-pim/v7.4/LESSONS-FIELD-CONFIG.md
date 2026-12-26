@@ -1566,3 +1566,5 @@ Signed: COORD-S1
 - 26 Dec 2026, 13:52:40 AEDT · EN Murdoch · Exact Murdoch combined-programme selector cannot inherit a standalone threshold. Current chiropractor mixed minima two controls have stricter retained writing than page; no automatic overwrite; explicitly extend B6 parity cases.
 
 - 26 Dec 2026, 13:53:06 AEDT · EN UniSC · A 2027 course's mobility registration can offer more than one level; central UG/PG scores are not interchangeable. UniSC named four-skill IELTS O7/all7 for two exact courses still typed incomplete, preserve other test rows and add to B6 parity cases.
+
+- 26 Dec 2026, 13:53:31 AEDT · EN Swinburne · Swinburne exact mixed minima are not a uniform floor. Both 0100750 and 097923K have retained under-minimum skills; protect rows pending English-RowWithdraw and B6, do not treat overall filled as complete.
