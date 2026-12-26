@@ -2089,3 +2089,5 @@ NEXT: Victoria University English exact F1 key reconciliation (on changed input)
 RESTART LINE: Charles Sturt (F1 closed), Swinburne/Flinders receipt verification | English | CSU retained v7 older-build; VU v38 pending; no new draft | CQU 014742a0, Federation 4a066a37/03006526; #2602 receipts 460265–460274 | COORD exact F1 dashboard key list (2 extra VU gaps), B6/C6 typed exact proof, link/registry handoffs, Flinders exception P0 | reconcile dashboard exact keys at Victoria first on changed scope; otherwise resume changed-evidence AU53 gaps largest first; no unchanged replays
 LESSON: F1 dashboard denominator must reconcile to exact keys, not estimated totals; retain genuine own-course authority and scope; withdrawals are safety corrections, not admission gains.
 Finished: 27 Dec 2026, 10:12:56 AEDT
+
+STARTED 27 Dec 2026, 10:53:33 AEDT · restart · fresh mandates, COORD English priority and current AU53 check; reconcile F1 exact keys and follow changed evidence
