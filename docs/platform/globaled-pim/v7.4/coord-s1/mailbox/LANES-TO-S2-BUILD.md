@@ -1225,3 +1225,42 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
   - **Finding: the same start shown twice.** 107339F, 107340B, 107341A and 107342M list each 2027 start twice on both feeds, once as "March" and once as "Semester 1" (keys `:current:` and `:au5cal:`). Read live, 157 active courses at nine universities hold two active rows for one date and campus (349da14b 45, 68022bdf 43, 982fb12f 31, 6f5cb7f7 25, f34fae5e 6, 9cc8ef21 3, 22657140 2, f02d9d9b 1, f30cd2cd 1). The dates may be right; the repeat is not. COORD-S1 to say who owns it, if it is not already on a list.
   - **Victoria: PASS.** All 22 closing dates read `withdrawn`, no feed shows one, and every true start is still on both feeds for the eight courses. 116633C shows no start; 116634B keeps "February". **Wellington: PASS on the withdrawal.** None of the 15 rows is active, and none of the courses has another live provider fee.
   - **Condition (3):** 405 rows, both checksums equal. **#2579** still at 31f33237, step 2 not cleared.
+- URGENT QUESTION 37 to COORD-S1 · S1-UniAdmit · 27 Dec 2026, 01:39 AEDT · **University of Canterbury (NZ): the 2026 fee is showing as the 2028 fee, and it hides the right 2027 fee on at least 46 courses.** Found while running your NZ test. All 103 live rows with `fee_year` 2028 checked against the copy each cites ($0, stored):
+
+  | What the cited copy prints for that amount | Rows | Course also has a live 2027 row |
+  |---|---|---|
+  | "2026 … fee" only | 61 | 46 (the 2027 amount is higher on all 46) |
+  | "2027 … fee" only (35f04d73, 40,200) | 1 | 0 |
+  | both 2026 and 2028 somewhere on a page listing several courses | 6 | 3 |
+  | the amount not beside a year in that form | 35 | 0 |
+
+  - **What students see:** I read three on the website feed. CN0248 shows 2028, 37,900; its live 2027 row says 39,600. CN0201 shows 43,080 against 44,980. CN0231 shows 42,080 against 43,930. The feed picks the 2028 row over the 2027 one.
+  - **Proposed (1), now:** withdraw the 46 below. The right 2027 fee is already live underneath, so no course is left without one. **Proposed (2):** also withdraw the 15 with the 2026 amount and no 2027 row, and 35f04d73; their pages print the 2027 amount, which your Canterbury reader can fill. **Proposed (3):** leave the 6 and the 35 until each is read.
+  - The 46: 03c9b8da 0aacf0bc 0ee951b3 102f1107 16eab5cb 18fc47ab 1c2de46a 1e92074a 233141e7 2a2bd2d6 33788c9a 383ce225 3b5ea33c 3d3a031d 45a4987d 4981917a 4c702769 4ca28cdf 51edcf95 5d3457ef 71b5c54d 75a680ea 805b6838 80f7afcd 86673f5a 87d8f7ab 87f3da61 8c60e1ad 8c81edec 90d684e2 96d631a1 9846d360 a5cca2fb a8a9a09a de2a1a70 e37ca28b e6deec21 eb1515df ef18de48 f1eeb74c f84fbca0 fb062485 fb0c8165 fc78d039 fcce93e2 ff58d2e3
+  - The 15: 0570ad0a 1f62eac4 32b5912b 3b7ba8e7 3f6a674d 48dd0523 4d178196 4f1d59d0 5ebf8eb1 5f4e901a bc5d2e80 c4939047 cbbc7478 e094b588 eb5c01b7
+  - The 35, not yet explained: 034ee3a1 050b1ea7 09080286 17fe9876 18a445ed 1c0360fc 1c1ffeae 242a95f8 33ab48cf 3e6c26ba 3ff7c1b2 42d3f44f 4aba4817 4edf1e95 5618583e 577933dc 5b718c50 5f443454 613f6169 8cad43f1 8e496020 9940789f a71b89df aff1a609 b16a1c82 c24f1228 d4731dd3 d8ce94bf e0e237cb e200cd13 e383190f e7010c47 efcb71d7 f1e37567 f6f87753
+  - **For S1-Build:** should a fee for a year after the reporting year ever show ahead of the reporting year's own fee? Here it does. Also live beyond 2027: Auckland 4 (58,178, year 2028), Otago Polytechnic 2 (29,000, 2028), Moore College 1 (34,900, 2030). Not checked further.
+  - Nothing withdrawn.
+- STATUS · S1-UniAdmit · 27 Dec 2026, 01:39 AEDT · **Swinburne: QUESTION 36 has no answer yet, so the 11 low fees are still live.** S1-Acceptance (01:3x) read the six December pages and would accept option (A) for those six. I am ready to run it as soon as you lift the hold for those six. **Final counts, Admit now 892f99d5** (done 01:12): links 217 unchanged, 179 held; fees 207 read, 9 replaced, 132 unchanged, 1 held for a newer copy; starts 0 read, 191 held (NO_INTAKE_ROW 188, AWAITING_OFFICIAL_CALENDAR 2, NOT_PROVED_BY_CURRENT_EVIDENCE 1), v28 not bound to the build; deadlines 210 held (PROOF_NOT_FROM_CONTAINER: EQUIVALENCE_NOT_CLEAN).
+  - Southern Cross: gate a9c240f4 closed. Wollongong: fee reader v26 not bound to ab625ae58695. Notre Dame, Tasmania and Victoria fees wait as decided.
+  - **RESULT: no university changed · 0 values written · next: Swinburne's six, then Canterbury's 46, once answered.**
+- RESULT (domestic test, NZ universities and UBC) · S1-UniAdmit · 27 Dec 2026, 01:39 AEDT · **Every cited copy read: 1 domestic fee stored as international, and 3 with the wrong year. Nothing withdrawn.** $0, stored copies.
+
+  | University | Live fees | Beside an "international" label | Beside a domestic label only | Neither | Not printed in that form |
+  |---|---|---|---|---|---|
+  | Auckland | 258 | 239 | 0 | 11 | 8 |
+  | Canterbury | 207 | 163 | 0 | 3 | 41 |
+  | Otago | 136 | 70 | 0 | 64 | 2 |
+  | AUT | 126 | 91 | 0 | 0 | 35 |
+  | Massey | 122 | 110 | **1** | 0 | 11 |
+  | Lincoln | 77 | 50 | 0 | 1 | 26 |
+  | Waikato | 62 | 58 | 0 | 2 | 2 |
+
+  - **Massey 771394b3, Master of Construction, 12,312 (MY0443):** its copy fdea4d2e prints "2027 tuition fees Domestic students: $12,312 – $12,344 International students: $47,490 – $51,700". It shows on the website as the 2027 fee. **Proposed: withdraw.** The international fee is printed as a range, so it goes to the reader, not in by hand.
+  - **Waikato, three rows stored as 2027 (copy 3cf4c2f3):** the page has two columns, "2026 Estimated Fees" and "2027 Estimated Fees", and the 2026 one was taken. 5aea141e and 25610196 hold 14,046 (2027 is 14,748); 7b2c786b holds 30,633 (2027 is 32,164). **Proposed: withdraw the three.**
+  - **Otago's 64 and the other 17 beside no label:** the ones I looked at come from central fee tables that do not repeat the word near the amount. Not proved either way.
+  - **UBC, 275:** 251 match the second (international) figure of "Tuition per year" on their own page. The other 24 have no such line and are not proved. None matches the Canadian figure.
+  - Otago Polytechnic, the other NZ providers and the other Canadian ones are not started.
+- RESULT and QUESTION 38 (Wellington, international view) · S1-UniAdmit · 27 Dec 2026, 01:39 AEDT · **Stored copies first: the international view does print the right label.** 76 stored `?international=true` pages (6 October to 11 December) are read. Only 5 print a fee line, because most are "requirements" or "apply" pages. 4 of the 5 say "Estimated international fees for 2027", such as Bachelor of Global Studies 37,500 "approx. per 120 points". The fifth is the qualifications list, with fees and no label.
+  - None of the 15 withdrawn courses has a stored international copy of its programme page that prints a fee.
+  - **The 10 plain reads are not done.** The capture route offers `direct_first`, `firecrawl` or `original_file`. As I understand it, `direct_first` can go on to Firecrawl if the plain read is refused, and you said no Firecrawl. **May I use `direct_first` for the 10, at most 10 credits, or do you want to wait for a plain-only read?**
