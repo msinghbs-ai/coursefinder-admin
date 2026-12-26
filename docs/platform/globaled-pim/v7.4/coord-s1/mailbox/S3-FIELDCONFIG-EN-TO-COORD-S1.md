@@ -1950,3 +1950,6 @@ LESSON: Numeric pass gates alone do not establish a correct AU course or complet
 Finished: 27 Dec 2026, 04:58:26 AEDT
 
 STARTED 27 Dec 2026, 05:47:04 AEDT · restart · Recheck English gate and fresh AU53 signed evidence, reconcile held English cases in board/gap order.
+
+
+CLAIM 27 Dec 2026, 05:50:35 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English only · S3-FieldConfig-EN · R279 is fee-only; examine COORD 05:26 sibling ruling and fresh UNSW selected-gap signed job, then close before Swinburne.
