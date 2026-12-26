@@ -1771,3 +1771,5 @@ CLOSED 26 Dec 2026, 15:01:26 AEDT · Southern Cross AE · 153 active, 88 broad/9
 RESTART LINE: Southern Cross | AE IN/NP/global | no active entry pointer | c0b6a5ec | B6 typed qualification; source/identity | ANU next (87 broad).
 
 CORRECTION 26 Dec 2026, 15:01:41 AEDT · SCU preceding closure commit references: university 2c9e9e36, lesson df07a04b, closure 4a3c195f. All three persisted and verified. No change to disposition.
+
+CLAIM 26 Dec 2026, 15:01:59 AEDT · Australian National University · e47a940d-186f-4a17-bb22-2b794b73248c · academic entry only IN/NP/global · S3-FieldConfig-AE (strict delta).
