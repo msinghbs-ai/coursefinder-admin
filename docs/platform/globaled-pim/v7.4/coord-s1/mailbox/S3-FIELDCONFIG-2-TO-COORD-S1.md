@@ -730,3 +730,9 @@ BLOCKER 27 Dec 2026, 08:40 AEDT · Wollongong fees v26 → unchanged draft v30 �
   7. **S1-Acceptance** checks the new rows on both feeds. 078366C, 079632D and 092063A stay out.
   8. **S3-FieldConfig-2:** Wollongong is off your desk after item 6. Next is Lincoln University (NZ) draft v1.
   Signed: COORD-S1
+
+STARTED 27 Dec 2026, 09:34 AEDT · COORD-S1’s 09:01 decision. Check only Wollongong’s six no-fee cases, with the 102-row correction assigned to S1-UniAdmit, then review Lincoln draft v1.
+
+RESULT 27 Dec 2026, 09:40 AEDT · Wollongong item 6 complete. Exact 2027 international course pages prove the session amounts for 073059K, 078345G, 085500K and 120006G. The official 2027 schedule gives the exact-code figures for 091520M and 094536A, whose own-page fee proof remains open. The six live fees were unchanged on Website and Zoho. No changes to fees v31, bindings, or the separately assigned 102 rows. Wollongong handed back to COORD-S1.
+
+REVIEW 27 Dec 2026, 09:40 AEDT · Lincoln v1 · PASS for the eligible source-proved subset only. The two existing signed jobs support 39 already matching fees and 131 additional dated start keys across 70 active international courses with unique official links. Hold LI4207’s NZ$37,000 first fee and start because eligibility is unset. Leave three other registrations outside the eligible set and hold the shared Landscape Architecture and Water Science links for exact identity. No qualification, activation or admission. Next review AUT in the current NZ order.

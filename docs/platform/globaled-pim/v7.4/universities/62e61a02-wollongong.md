@@ -396,6 +396,22 @@ COORD-S1's 07:57 order moved this lane from Monash to Wollongong fees. Western S
 | 094536A | `06575fb2-eb2f-44e8-9225-bd8dd1590805` | A$18,744 | No fee returned |
 | 120006G | `aa9671e7-bb95-45de-8bb4-615e3bf462a3` | A$22,656 | No fee returned |
 
+### 27 Dec 2026, 09:40 AEDT · S3-FIELDCONFIG-2 · Six Wollongong source checks completed
+
+COORD-S1's 09:01 item 6 supplied the scope. The 102-row correction belongs to S1-UniAdmit. Live fees were already on v31 and intakes v29 at pickup. There were no configured module golden checks. This review kept all six live fees and all bindings in place. The three previously excluded research registrations were not proposed for any write.
+
+| CRICOS | Own 2027 international session amount | Signed source and disposition |
+| --- | --- | --- |
+| 073059K | A$22,776 | `931b3cbe-8e19-4fa4-8e72-9a834d84e964`, Integrated PhD Health Science. Exact course and year. |
+| 078345G | A$22,776 | `853a52ca-56c9-4678-a492-0e0b96237651` and `72872537-7e25-4312-8fcc-990a3426dc4c` for Nursing, same exact 2027 fee. |
+| 085500K | A$24,816 | `cc738a3f-5400-4162-be6c-94b86cf30040` and `9f6c4934-f687-4439-ab3a-b603cee8ce70`, Physics and Medical and Radiation Physics. Both print the same exact fee. |
+| 091520M | A$26,328 in central schedule | The specific 2027 Civil Engineering course view returned HTTP 404 from both direct read and fallback. Use the exact-code central schedule proof if the separate fee-list route is approved. |
+| 094536A | A$18,744 in central schedule | The university's 2027 integrated PhD handbook associates the code with Creative Arts. The selected non-integrated Creative Arts page prints 087639G. Exact-code central schedule proof only. |
+| 120006G | A$22,656 | `517bcae9-7f09-41de-8129-133259eae08d`, Bachelor of Science – Bachelor of Arts. Exact course and year. |
+
+All four typed session amounts agree with the signed 2027 central schedule `4bf7f2a8-cd05-4d6a-b9d2-32601d8a3d87`. The [official schedule](https://documents.uow.edu.au/content/groups/public/@web/@unia/documents/doc/uow281291.pdf) labels the figures as commencing session fees. The current-build schedule text was obtained in `2c57b93e-1b53-4335-a757-d707362e0c10`. The other stored major pages were treated as identity comparisons only when they printed different CRICOS codes. The four matching course pages remain evidence for COORD-S1 and S1-UniAdmit; a field read did not itself change canonical data.
+
+Fresh reader work was 11 fields (`3f88a90c-cf50-4d26-8ce3-6f606d5b13da`) and 12 text (`2c57b93e-1b53-4335-a757-d707362e0c10`) pages on `ab625ae58695`. Ten more results were reused across the two routes. Four Firecrawl credits on the individual crawl receipts, zero AI. The capture window closed. Both consumers agreed on the six unchanged indicative annual amounts. No write receipts for this review.
 ### Doubled fees, 26 Dec (26 Dec 2026, 21:54 AEDT, S1-UniAdmit)
 
 Nothing withdrawn yet.
