@@ -4262,3 +4262,12 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 18:51:31 AEDT · restart · Flinders: verify recent link dispositions, current-build qualification and remaining configuration work.
+
+## FC-73 — 26 Dec 2026, 18:57:09 AEDT · Flinders 2027 official link admissions
+
+RESULT 26 Dec 2026, 18:57:09 AEDT · Flinders · 121179M and 121359G signed current exact-copy job 3697f866, bound under v39 (457282 and 457283), then exact links-only request cac5c18b / unit 0d83ed1a. Two first fills, receipts 457286 and 457285, zero holds/failures. Catalogue and both v3 consumers show exact URLs. 113→111 link gaps of 477 active; other counts unchanged. Both mandatory reports ran. Sheet row 776/AU53 J17 verified.
+
+HANDED-ON 26 Dec 2026, 18:57:09 AEDT · COORD-S1 · Flinders · The two previously adapter-code-held cases now have canonical links through the existing route. Fifteen adapter-code cases remain with their source reasons, three separate Layer 4 cases remain held, and Academy qualification/calendar dependencies stand. Retain Flinders claim before UTS. [University record](../../universities/0a42da16-flinders.md)
+
+RESTART LINE: Flinders University | links, Academy fees and intakes | active v41/v39 current, draft v42 and rules 45/46 | link job 3697f866, request cac5c18b, receipts 457285/457286 | 15 residual adapter-code links, three Layer 4 cases, independent fee-period review and scoped calendar | use rendered first-party proof where it can be recovered, keep confirmed exceptions and close Flinders before UTS
+LESSON: Before treating an adapter-code link as a writer limit, search all stored copies of the exact 2027 address. A signed copy with the single correct CRICOS can qualify through the existing binding and link writer.
