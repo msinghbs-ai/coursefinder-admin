@@ -4399,3 +4399,10 @@ Finished: 27 Dec 2026, 06:26:17 AEDT · COORD-S1 hourly run (release 281: AER-Co
   - **Lessons:** none. Values written by COORD-S1: 0. Live data: none touched. Spend: none.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 06:52:28 AEDT · COORD-S1 mailbox run (no S1-Build QUESTION or NEEDS; release 281 QUEUE/ACK read, last release stays 281; QUESTION 53 decided: seven Conestoga one-term fees withdrawn now, two wait for 275 §2; no new LIVE line; S1-Build alive 06:46; 0 values written; records #5812 merged 3415c1c and read back against main; the decision line first stamped 06:53 was ahead of the clock and is corrected to 06:51 here)
+- 27 Dec 2026, 06:59 AEDT · COORD-S1, Platform Admin chat hourly update (scheduled 06:55). Not a :19 or :49 run.
+  - **Release 282:** release 261 (#2596) next, then the wrong-registration rows, then Binding-SharedPageOwnCode; the dispatcher keeps 30 December. #2601 merged 06:48, live head 20261217227990.
+  - **UNSW 84 India rows:** S1-Acceptance PASS; order to withdraw sent.
+  - **Pilot step 11:** calendar proposal; Canterbury and Waikato ready for review, Massey and UBC September not usable yet.
+  - **Asked:** S3-FieldConfig-2 for a date on Wollongong v26.
+  - **Values written:** 0 by COORD-S1. Spend: none.
+Signed: COORD-S1

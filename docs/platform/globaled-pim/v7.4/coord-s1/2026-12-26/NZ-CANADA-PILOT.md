@@ -373,3 +373,23 @@ Signed: COORD-S1
 - **Next:** the year tie and the offering icon for Conestoga; then one calendar proposal for Canterbury, Massey, Waikato and UBC. After the cutover the Platform Admin's order is Australian gaps, New Zealand, then Canada.
 
 Signed: COORD-S1
+
+## Step 11, 2027 calendar proposal for Canterbury, Massey, Waikato and UBC (27 Dec 2026, 06:59 AEDT)
+Read from each university's own stored dates page, $0. **A proposal only: no calendar row recorded, nothing written.** None of the four holds an approved 2027 calendar today.
+
+| University | Stored copy | Printed line | 2027 date | What the course pages print | Result |
+|---|---|---|---|---|---|
+| Canterbury | eee4f37f (13 Nov) | "Lectures start for Semester One (S1) and Whole Year (W) courses" | 22 February | "Semester 1 or 2 (February or July)" on 170 of 244 pages | Month agrees: Rule B applies |
+| Canterbury | same | "Lectures start for Semester Two (S2) courses" | 19 July | same | Month agrees |
+| Waikato | 20ca40f3 (6 Dec) | "Trimester A and full-year classes begin" | 1 March | "Trimester A (March) and Trimester B (July)" on at least 93 pages | Month agrees: Rule B applies |
+| Waikato | same | "Trimester B begins" | 12 July | same | Month agrees |
+| Massey | eade11f7 (13 Nov) | "Semester and lectures start", Semester One | 22 February | No start semester found on the qualification pages | **Dates known, but not which course starts when.** No course start may be written from them |
+| Massey | same | same, Semester Two | 12 July | same | same |
+| UBC | 76c77e14, 746c3248 (2 Dec) | "Start", Winter Term 2 and Summer Session 2027 | 5 January, 10 May, 5 July | "January / May / September 2027 Intake" | **September 2027 is not printed yet**: most UBC intakes stay without a day |
+
+- **Left out on purpose:** Summer School (Canterbury and Massey 15 November; Massey's creative arts college 1 November) and Waikato's Trimester C (15 November). They are not entry terms for a degree unless a course page says so.
+- **UBC limit:** the dates pages are for the Vancouver and Okanagan calendars; graduate programmes may start research on another day. The reviewer decides.
+- **To record (Canterbury and Waikato first):** S3-FieldConfig-2 checks this table against the copies, then S1-UniAdmit records it through `security.calendar_decision_record_evidence_v1` with the copy named. After the cutover, in the Platform Admin's order.
+- **Next:** Conestoga's year tie; then the Canadian colleges with the most nursing and diploma courses.
+
+Signed: COORD-S1
