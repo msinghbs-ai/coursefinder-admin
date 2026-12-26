@@ -4746,3 +4746,7 @@ CLAIM · S3-FieldConfig · Victoria University (Melbourne) · `bac82321-ded7-4e1
 - Victoria University 2027 rows 441–470 and AU53 J14 verified. [Exact proof and dispositions](../../universities/bac82321-victoria-university.md). Victoria test-set link slice complete for reporting. Next priority is Federation's eight exact F1 link gaps.
 
 RESTART LINE: Victoria University Melbourne | nursing/diploma official links | no new draft | 29 stored refind previews; 0101340 guard and signed df6c57be/76cf85f7 | COORD curator removal of Sydney link and #2603 proof for the shared Melbourne page | verify the exact wrong link withdrawal on both feeds when recorded; continue Federation's eight exact F1 link gaps
+
+HANDED-ON · S3-FieldConfig · Victoria University Melbourne F1 link slice · 27 Dec 2026, 10:34:03 AEDT · 29 dispositions verified in FC-105. COORD-S1 holds curator action on 0101340; #2603 owns the shared-page correction. The rest of the university remains open.
+
+CLAIM · S3-FieldConfig · Federation University Australia · `9cc8ef21-52ec-4c18-849a-598ba1072459` · 27 Dec 2026, 10:34:03 AEDT · Eight live F1 nursing/diploma link gaps under COORD-S1 09:24 order.
