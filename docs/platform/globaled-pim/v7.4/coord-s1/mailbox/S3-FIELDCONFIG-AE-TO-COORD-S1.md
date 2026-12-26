@@ -2049,3 +2049,5 @@ LESSON: International entry companions can turn a domestic overview into correct
 Finished: 26 Dec 2026, 22:05:30 AEDT
 
 STARTED 26 Dec 2026, 22:53:44 AEDT · restart · academic entry only, refresh mandates, AU53 live status, governed withdrawal and changed exact evidence; India, Nepal and global separate.
+
+CLAIM 26 Dec 2026, 22:56:59 AEDT · Curtin University · academic entry reopened · reconcile COORD-S1's first-use governed receipts (read-only); exact 24 withdrawn rows, India/Nepal/global scope, preserve all other rows.
