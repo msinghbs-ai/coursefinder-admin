@@ -1643,3 +1643,5 @@ Signed: COORD-S1
 26 Dec 2026, 16:03:15 AEDT · AE CDU · A provider diagnostic can say proven=true while omitting global qualification rows and best-four/board/scale conditions; proof of a subset of an indicative ATAR60 provider table is not qualification for course-level IN/NP/global activation. Evidence 51b4a159 / 09c89874 (same source hash). Sheet separate India/Nepal/global lines and main J6.
 
 26 Dec 2026, 16:05:27 AEDT · Notre Dame AE: Preserve a country/qualification × programme tier matrix, explicit no-direct-entry cells, subject-count/recency conditions and tier/award overrides; a five-column outline is not a typed reader proof. Evidence 4018d7c7, e656df96; sheet Notre Dame main J6.
+
+26 Dec 2026, 16:07:14 AEDT · UniSC AE: Heading/list country sources can be valid text yet have no HTML table; preserve explicitly excluded subjects, board ORs, distinct Nepal qualifications and IB per-subject minimum, never promote generic eligibility to a programme cutoff. 7bafc143 and b0360652; sheet UniSC main J6.
