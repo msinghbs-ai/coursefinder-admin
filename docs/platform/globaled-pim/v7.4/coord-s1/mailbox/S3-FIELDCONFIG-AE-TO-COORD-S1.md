@@ -1752,3 +1752,5 @@ Finished: 26 Dec 2026, 14:11:30 AEDT
 CORRECTION 26 Dec 2026, 14:11:38 AEDT · run totals: 56 new stored reader results (UWA 30 + QUT 3 + UTS 22 + Newcastle 1), not 57; QUT one reused and UTS current changed-page signed proof reused are not new. No change to coverage or restart line.
 RESTART LINE: Newcastle | academic entry India/Nepal/global | no active entry pointer / no new draft | b3d5857a-5f8e-464c-8796-f61aaf4933bc | B6 exact course-by-board route & strict qualification proof | Victoria University, 101 broad gap (re-run mandatory SQL).
 Finished: 26 Dec 2026, 14:11:38 AEDT
+
+STARTED 26 Dec 2026, 14:49:40 AEDT · restart · academic entry only, read current mandates, live reader and coverage, reconcile exact country/global gaps from durable restart line and prove eligible readers.
