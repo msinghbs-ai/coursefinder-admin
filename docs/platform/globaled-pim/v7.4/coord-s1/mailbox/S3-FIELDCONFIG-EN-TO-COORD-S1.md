@@ -2037,3 +2037,5 @@ STARTED 27 Dec 2026, 08:52:45 AEDT · restart · Re-read COORD decisions and man
 CLAIM 27 Dec 2026, 08:54:11 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · English · S3-FieldConfig-EN · R281 #2602 deployment readback and independent first-use hold; read-only
 
 CLOSED 27 Dec 2026, 08:55:36 AEDT · Swinburne · English · gain 0 · R281 approved manifest / live #2602 confirmed (switch on at 1), first-use COORD only after S1-Acceptance live check; 7 targets unchanged, 7 controls intact, both feeds verified; 0 first fills/partial/withdraw/credits/AI/windows. Sheet L12/H9 verified, record updated; no duplicate request.
+
+CLAIM 27 Dec 2026, 08:55:42 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · R283 three-list PASS, raw IELTS RULE 0 answer and fresh FC101 bulk reader outputs (stored evidence); read-only
