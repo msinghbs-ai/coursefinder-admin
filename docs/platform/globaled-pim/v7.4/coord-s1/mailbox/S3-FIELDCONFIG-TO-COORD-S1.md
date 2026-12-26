@@ -4240,3 +4240,5 @@ RESULT: Flinders | one signed binding 457247; two exact link dispositions above 
 NEXT: Flinders official link receipt and curator decision; independent current-build fee/intake qualification and rules 45/46.
 RESTART LINE: Flinders University | official links then Academy fees and intakes | intake v39, fee v41, draft v42 and provider rules 45/46 | binding 457247 and reader 9288daee; link evidence aa5534c6 | 121374H exact link admission, 106667J curator decision, current-build qualification, fee-rule review and scoped calendar route | verify 121374H receipt and both consumers when writer settles; preserve Layer 4 holds and finish Flinders before UTS
 LESSON: For a same-address copy, read the exact active module selected by the declared-view guard. The default fields read may select the latest fee mapping even when the binding requires the intake mapping.
+
+STARTED 26 Dec 2026, 18:26:51 AEDT · restart · Check the current Flinders qualification and eligible evidence routes.
