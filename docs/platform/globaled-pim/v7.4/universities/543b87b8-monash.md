@@ -613,3 +613,30 @@ S1-Build's 12:01 AEDT run 8 finished line ended the release 234 AU53 live-write 
 
 - Rebound 028955G exact course 66a2c0ec-cd48-4fef-8498-ba488b408847, evidence bda3ecdf-93bf-42a1-a5c1-790ada131f0c, SHA dc6e9b8524db828edff6126e41586e36a01586f2ed95956d4400b6c7d020c210. Existing signed page_text 67577959-4625-4f3c-bb5b-10834fcc1869 (previous build, hash exact); current build ab625ae58695 signed fields c63d8814 and 0f6c3d9b show international_view true and exact own CRICOS. Same hash, no new AE reader replay. Six existing active all-audience course rows 01dad7fd,20e20eb8,40cbe1dd,4e1145ce,bc86d94b,f8431b79 all exact normalized source quote matches. No source or row replacement. Distinct qualification OR groups, keep clinical off-campus industry restriction as separate offering condition. India and Nepal national scales not stated for this PG course; do not inherit general undergrad thresholds or create national rows. Global course narrative retained; B6 typed exact case not LIVE. No 5/1/1/1 proof or admission.
 - Sheet Monash entry 2027 A1726:L1728, F17 and AU53 G7; 36/36 values WRAP/TOP and summary deltas verified. Native read-back, no visual render. CLOSED with prior 192 broad/234 strict gap reasons; this one delta is retained and no extra strict gap. Other lane v34 and active sibling modules untouched. 0 credits/admission.
+
+## EN shared post-canary typed audit
+26 Dec 2026, 18:03:26 AEDT · EN Monash: 43 shared D74 rows / 21 unique copies / 20 courses on ab625ae58695 (587d5e4e,62703ddb,0f6c3d9b). 21/21 signed fields and page-text hash match, 20 full text (075117M truncated); eight typed copies pass score proof (7 distinct courses, one unbound duplicate 028955G); six retained scores+bands unchanged, one known component completion 095646J O6.5 L/R6.5 W/S6, retained row 60f0cb5b O6.5/no bands. Exact own M6030 page, bound singleton and existing matching index 045535b5, signed full 8992504a; D74 130263/130287. Ready for governed component completion once B6 LIVE, not five new positives. Twelve numeric copies fail quote/minimum (incl sole first-fill prospect 088889D, 130255, O7/all6.5, no canonical link/index); 075117M incomplete. v30 held, v32 sibling / v34 intake test not EN version. 516/530 covered, 14 exact gaps unchanged; no canonical or pointer writes, no EN charge/credits. Lesson: current shared proof can revalidate an exact asymmetric band completion; don't substitute 12 unanchored numeric values or count unchanged controls as gains.
+| Code | Latest candidate | Copy | Complete typed proof | Bound singleton | Note |
+|---|---:|---|---|---|---|
+| 017092G | 130281 | 015a2621-0a5a-4bbf-a70e-3fb3903355d2 | no | yes | quote/minimum refused |
+| 075117M | 130283 | 0193f1ef-785f-4f75-98f0-2165632f54fe | no | yes | incomplete |
+| 083203B | 130285 | 0340028f-6e56-4a52-ae51-bdc7c2432d11 | no | yes | quote/minimum refused |
+| 095646J | 130287 | 045535b5-da77-4a87-bd83-25d7187a5f61 | yes | yes | known component completion, held B6 |
+| 079053A | 130289 | 070b8698-940c-4543-9a4a-a0d043446c5a | yes | yes | unchanged retained |
+| 111153D | 130291 | 07585d26-5e2c-4b39-bc93-989c9e270778 | no | yes | quote/minimum refused |
+| 112900K | 130293 | 07d97a13-df2e-433a-99b2-70c99d196ded | yes | yes | unchanged retained |
+| 097258E | 130295 | 08fc35d3-3f97-4edf-a382-20389acf538e | no | yes | quote/minimum refused |
+| 085535K | 130297 | 098a359b-f4af-4258-89ca-fb1269c4f8fc | no | yes | quote/minimum refused |
+| 090745B | 130299 | 0dfc721b-86ab-45e5-849f-4761f65c7685 | no | yes | quote/minimum refused |
+| 093655B | 130301 | 0fc4a085-0b11-471e-8d72-d8c26d2b5ba8 | yes | yes | unchanged retained |
+| 058486E | 130303 | 1068eca3-2c33-4a17-b5b7-fc2de57be54a | no | yes | quote/minimum refused |
+| 097256G | 130305 | 42508828-3de5-4d2f-b277-d114ebe4cc75 | no | yes | quote/minimum refused |
+| 028955G | 130307 | 4bcf4b95-2af8-4501-a2f1-4084aaa884c5 | yes | no | unchanged retained |
+| 079582J | 130308 | 51e3f1c6-69cb-4a1a-bb89-c506e344237c | yes | yes | unchanged retained |
+| 088889D | 130255 | 5b9d7e22-92e7-4bd6-95cd-db57916df13d | no | yes | first-fill prospect, link + quote refused |
+| 056414D | 130310 | 700e75e0-9b11-4edd-91aa-d62df87cd1d0 | no | yes | quote/minimum refused |
+| 085441E | 130312 | 8e7102f8-6c8f-44eb-9b7f-8e0c8dc1337b | no | yes | quote/minimum refused |
+| 077237J | 130314 | b813e10f-ddb5-434c-83bb-027328358e8f | no | yes | quote/minimum refused |
+| 028955G | 130316 | bda3ecdf-93bf-42a1-a5c1-790ada131f0c | yes | yes | unchanged retained |
+| 079580M | 130318 | dbde0c32-fac7-4fc1-9e85-4fda5f01b9cd | yes | yes | unchanged retained |
+095646J exact course UUID 48a75def-d854-4ed7-a0c5-6b5e71898396 and row 60f0cb5b-0425-4bb2-aba3-8f800253e339, evidence 045535b5-da77-4a87-bd83-25d7187a5f61 SHA 7360b1acd65793319ee7a61027734881172e856d6f1d5ec54442e4ffe946b0b5; matching single_code index prepared fields-v1#c769bd8e2940 (historical, not current rebuild). Current signed job has same exact own code and text; Level B clause directly prints four named bands. No admission before writer and cutover. Sheet J16/H7 readback verified 2 values/metadata/70 neighbours, no visual render. CLOSED with all 14 reasons unchanged.
