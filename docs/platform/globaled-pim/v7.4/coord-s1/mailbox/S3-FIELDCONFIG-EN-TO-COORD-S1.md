@@ -1971,3 +1971,6 @@ CLOSED 27 Dec 2026, 05:55:33 AEDT · Swinburne · English · gain 0 · 4 origina
 
 
 CLAIM 27 Dec 2026, 05:56:03 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · English only · S3-FieldConfig-EN · COORD/S1-UniAdmit 05:47 suspended sibling 031911D and 057888F, exact retained English source checks and controls.
+
+
+CLOSED 27 Dec 2026, 05:57:15 AEDT · Sydney · English · gain 0 · 34 gaps unchanged · 27 Dec 2026, 05:57:10 AEDT · EN Sydney COORD/S1-UniAdmit sibling follow-up: suspended 031911D and 057888F each hold historical IELTS 6.5/all6 from approved central policy 579b99c6 (signed 94228241, content hash matches; standard minimum explicitly admits faculty/course exceptions), NOT sibling page. Both v3 feeds NOT_FOUND by CRICOS. Active 079025E O7/all6 exactly printed in own dd87847c signed 2fe1a632 and both feeds; 082914A O6.5/all6 central minimum on both, no own bound page; existing applicability hold, do not infer from sibling. No English withdrawal warranted by the wrong-source intake ruling alone. 615/649 scored, 34 gaps unchanged. No new EN read/capture/activation/admit. Native L574/H6 exact readback; university record and lesson appended.
