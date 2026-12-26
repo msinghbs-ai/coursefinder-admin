@@ -1755,3 +1755,5 @@ Signed: COORD-S1
 
 26 Dec 2026, 19:05:50 AEDT · EN VU Sydney/Brisbane · exact current signed 117853E VU Brisbane named L/S7 R/W6.5 agrees overall 7 but held components empty; record separately from overall gap. Four matching indexed controls do not qualify provider route. No evidence inheritance from Melbourne or sibling; keep 121416C campus-specific hold. 0 gain/credits/AI, B6 held.
 - 26 Dec 2026, 19:14 AEDT · S1-UniAdmit · Notre Dame, Tasmania · fees · **Register a fee list only with the codes you expect to pass.** A held registration cannot be narrowed, switched on or retired through any route today, and its codes block a second registration of the same list. Check own-page conflicts, shared rows and half-year courses first.
+
+- 26 Dec 2026, 19:28:19 AEDT · Flinders official links · Signed rendered copies `54804df9` / `52559e19`, job `6b84efba`, exposed old-cohort notices missing from the stored shell. A 2027 Handbook page can serve continuing students after new admissions have ended. Render the page and check the admission notice before binding a dated successor.
