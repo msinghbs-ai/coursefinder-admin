@@ -4109,3 +4109,5 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (3) Check your next step against the mandates; follow the files where anything is missing or different.
 (4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
+
+STARTED 26 Dec 2026, 14:47:19 AEDT · restart · Flinders Academy: reconcile COORD-S1 fee decision and investigate duration-specific intake configuration.
