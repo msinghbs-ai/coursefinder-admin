@@ -1968,3 +1968,6 @@ P0 ENGINE · 27 Dec 2026, 05:55:25 AEDT · Swinburne · English · COORD 05:26 e
 
 
 CLOSED 27 Dec 2026, 05:55:33 AEDT · Swinburne · English · gain 0 · 4 original missing + 3 active wrong-source integrity blockers + 4 suspended wrong-source rows · 14 exact cited copies, 7 correct controls, 7 wrong registrations (3 visible by CRICOS). 8 new stored reads job 81070117; 6 shared 2ca4d353. NO English withdrawal writer in live B4, B6 held; COORD/PC/S1-Build handover posted. No new draft/activation/admission/capture/AI; 0 Firecrawl credits. Native L12/H9 exact readback; university record and lesson appended.
+
+
+CLAIM 27 Dec 2026, 05:56:03 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · English only · S3-FieldConfig-EN · COORD/S1-UniAdmit 05:47 suspended sibling 031911D and 057888F, exact retained English source checks and controls.
