@@ -1555,3 +1555,5 @@ CLAIM 26 Dec 2026, 13:50:23 AEDT · University of Southern Queensland (UniSQ) ·
 ENGINE 26 Dec 2026, 13:51:23 AEDT · UniSQ · existing B6 raw/typed parity regression scope: 103177G #124579 and 54 retained named-component same-layout plus 093153B #124530 and 121725A #124570 mixed writing minima (retained W7 vs printed W6.5). Exact 56 retained controls recorded 54a8aaee. No activation; retry on B6/Gate C.
 
 CLOSED 26 Dec 2026, 13:51:28 AEDT · UniSQ · EN delta review only, NOT technical closure · 58/65→58/65; seven exact gap reasons. Record 54a8aaee; sheet UniSQ 2027 L12 and index H44 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"UniSQ 2027","row":12,"indexRow":44}; lessons 28ea4968. Gain 0, reads 0 credits 0; no receipt/consumer change. Next Curtin.
+
+CLAIM 26 Dec 2026, 13:51:39 AEDT · Curtin University · English-only shared-result delta; no English write under releases 232/240.
