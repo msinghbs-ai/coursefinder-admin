@@ -157,3 +157,8 @@ Tested offline on 153 stored pages (258 ms); a match proves both semesters. For 
 ```
 (?:City Campus|Joondalup|South West) FT(?: PT)? FT(?: PT)?(?=\s*\n)(?<=International students\s*-\s*estimated 1st year indicative fee[\s\S]*)
 ```
+
+
+## AE read-only delta · 26 Dec 2026, 17:00:02 AEDT
+26 Dec 2026, 17:00:02 AEDT · ECU AE: 172 active, 132 broad/40 gap, 118 strict/54 gap; all 516 course×scope reasons verified; native 266 active unchanged counts, 0 explicit country/matrix/pointer. No source snapshot/pin delta since 22 Dec. Registered sources d3aa7f9f,08208723 signed page text ae367c68, older 872ed452 no table. India and Nepal selector separate, 3 prior terminal 500; global exact course-band/award, CRPL and placement exclusion stand, no typed B6. Lesson: signed native select shell and generic secondary-school policy are not a selected-country relation, and CRPL is not admission. No switch/admit; CANARY HOLD.
+Native digest 266 / 48443ba24928c478ca8e173e826b1467; 202 all + 4 international + 60 domestic. All 172×3 exact rows in AE-88, own exact code column B/UUID C. FIELD-PICTURE still fees/intakes/links only. 19 missing/mismatch bound course pages retained as reasons. Registered source hashes unchanged; no new source snapshot/current pin since 22 Dec. Sheet A1018:L1020 36 cells; main/index read-back. No new readers/captures/test/credit/admission. Next UniSQ.
