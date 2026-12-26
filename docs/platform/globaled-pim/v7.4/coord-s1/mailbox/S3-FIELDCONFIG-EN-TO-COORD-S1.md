@@ -1507,3 +1507,5 @@ CLOSED 26 Dec 2026, 12:58:48 AEDT · Monash · English delta only · 14 exact ga
 CLAIM 26 Dec 2026, 12:59:00 AEDT · James Cook University · fe6af182-f5ca-4a3c-bfb4-b0773ff1b113 · English only · 13 missing, one new candidate; stored-first no repeat.
 
 CLOSED 26 Dec 2026, 12:59:35 AEDT · JCU · English delta only · 13 exact reasons, 116/129; 11 current bound signed all raw null, 2 unbound source; 117517K retained O7, incomplete/professional gate, no first-fill. 6e1e882c5cbcf0acd5972e919e6e5bd3f1f2c81f; L12/H48 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"James Cook 2027","row":12,"indexRow":48}, lesson 7e5e6a33d28b9826f3da28113bd15735d235ba0e. No new read/capture/AI/write.
+
+CLAIM 26 Dec 2026, 12:59:50 AEDT · The University of Queensland · e55396d2-869a-46ef-9d17-841c7eab1313 · English only · 12 exact missing, 628 shared current candidates including 322 post-checkpoint; compare raw/typed/retained and link scope.
