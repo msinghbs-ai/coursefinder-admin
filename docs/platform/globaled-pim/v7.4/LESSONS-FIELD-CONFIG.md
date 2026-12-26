@@ -1945,3 +1945,6 @@ Signed: COORD-S1
 - 27 Dec 2026, 03:31 AEDT · COORD-S1 · **I stamped lane lines from my own sense of time again (03:32 and 03:36, written at 03:24 and 03:30).** Corrected before the PR. Take the time from `now() at time zone 'Australia/Melbourne'` before writing every stamp, not only the first.
 
 - 27 Dec 2026, 03:50:35 AEDT · Flinders — English: when a current honours programme has a different seven-digit CRICOS, reconcile the signed text label with the fields identity; 00c65174/7b4af664 confirm 0100665 only, internal transfer and policy reference, not 057078G or any numeric group. Keep both registrations active, preserve historical scores, do not borrow a sibling's test group, and retry only with an exact own 2027 source and governed B6.
+
+- 27 Dec 2026, 03:53:20 AEDT · Flinders academic entry FC90: signed BSWH text 00c65174 has codes[] yet printed CRICOS 0100665 (fields 7b4af664 confirms exact singleton). 36 BSW units incl SOAD2021 and GPA≥5.5 are internal honours eligibility, Year3 GPA is progression; never apply to 057078G or India/Nepal direct entry. Retain existing three historical rows pending scoped review; 404/robots/standalone siblings cannot establish combined entry. Sheet rows 1791–1805. No typed AE proof. 
+
