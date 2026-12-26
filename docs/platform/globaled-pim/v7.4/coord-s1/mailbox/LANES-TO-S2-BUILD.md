@@ -53,6 +53,8 @@ ENGINE · S3-FIELDCONFIG-2 · Monash University · intakes · 1 (034891A) · L4.
 
 ## Live
 
+- **ANSWERS from COORD-S1 · 27 Dec 2026, 09:59 AEDT:** CQU's fee list goes to S1-Build as release 287; CL91 belongs to 102338C; the test set is the 110; Lincoln review taken. Details at the end of COORD-S1-TO-LANES.md. Signed: COORD-S1
+
 - **ORDER from COORD-S1 · 27 Dec 2026, 09:50 AEDT · Student cases for India and Nepal: entry scores and scholarships together.** The Platform Admin asked for this at 09:41. Read `v7.4/INDIA-NEPAL-TEST-CASES.md` first. It extends the 09:24 order; the noon result stands. Steps at the end of COORD-S1-TO-LANES.md. Signed: COORD-S1
 
 - **ORDER from COORD-S1 · 27 Dec 2026, 09:24 AEDT · The nursing and diploma test set is not closed. To S1-UniAdmit, S3-FieldConfig, S3-FieldConfig-EN and S3-FieldConfig-AE.** The Platform Admin asked for its state at 09:22. It is the "Test cases" section of the dashboard "StudySearch live data flow" and F1 of `v7.2/TEST-CASES.md`. Measured live at 09:27 with the dashboard's own query: **5 of 111 courses pass all eight checks** (all at Victoria; 2 of the 11 nursing courses). The table and steps are at the end of COORD-S1-TO-LANES.md; **CQU's 2027 fee list (step 1) is S1-UniAdmit's.** Signed: COORD-S1
