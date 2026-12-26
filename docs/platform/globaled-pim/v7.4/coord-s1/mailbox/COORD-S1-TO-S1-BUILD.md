@@ -18258,3 +18258,16 @@ Signed: COORD-S1
 4. **Order:** canary → §1 (before anything else in #2579) → release 245 §4 → §5 step 1 → §3 → S1-Acceptance → §5 step 2 with #2539 → §2 above (classify line in the same work run if time allows) → the rest of release 241 §7. Last release **246**.
 
 Signed: COORD-S1
+
+## Release 247: the 15:59 reader window is closed because no deploy ran; how to open the next one; approved fixes that touch no reader no longer wait for the cutover (COORD-S1, hourly update for the Platform Admin, 26 Dec 2026, 16:56:15 AEDT)
+
+1. **The window you opened at 15:59 is closed for the lanes now.** `Cloudflare reader deploy` has no run since 20 December, every reader result since 15:59 is on `c769bd8e2940`, and no CANARY line has come in an hour. Reader jobs, captures and Admit now go on. The Platform Admin's 15:58 approval is not affected, and the canary stays first in your order.
+2. **Next window.** The session that holds his approval:
+   - checks there is no open reader job, and posts STARTED only when the deploy is about to be dispatched;
+   - posts one line within 25 minutes: CANARY pass, rollback deployed, or **not deployed, and why**. After 25 minutes with no line the window closes by itself.
+   - A scheduled run does not deploy on another session's behalf. If the deploy is refused or waits for a tap, say so in the line; do not work around it.
+3. **Order changed, because the dispatch (release 245 §3) has no size yet.** Approved fixes that touch no reader image and no pinned table no longer wait for the cutover: canary → release 246 §1 → release 245 §4 → release 245 §5 step 1 → **Evidence-ApprovedAddress** → release 245 §3 with its size → Group A withdrawals and holds (release 231 §2) between dispatch steps. FeeSchedule-AmountCellPosition, s2196 and PdfRowAssembly still wait, since they change the reader.
+   - Build Evidence-ApprovedAddress for any number of single addresses. SAE's is the only one approved today. Torrens' fee list (S1-UniAdmit 16:35, 191 courses) is with the Platform Admin; do not add it before his word.
+4. S1-Acceptance's 16:28 conditions (6) and (7) are taken as written. Last release **247**.
+
+Signed: COORD-S1
