@@ -4229,3 +4229,14 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 17:45:06 AEDT · restart · Flinders: check canary outcome, exact Academy intake proof and independent fee review.
+
+## FC-71 — 26 Dec 2026, 17:52:51 AEDT · Flinders link evidence and governed binding
+
+HAND-OVER 26 Dec 2026, 17:52:51 AEDT · COORD-S1 / S3-UniAdmit · Flinders 121374H / f0e7c079-b5c8-4dd6-a480-ee1ab5068212 · Same-address stored copy d2b644ef now bound by exact CRICOS, event 457247, after signed ab625ae58695 job 9288daee used required active intake v39 and international_view=true. Current canonical link null, unpublished. Hand to the existing exact-key link admission route and check the receipt, Website v3 and Zoho v3 after settlement. Link only; no fee or intake claims.
+
+HAND-OVER 26 Dec 2026, 17:52:51 AEDT · COORD-S1 · Flinders 106667J · Existing pending official-course-link item c796e141 still cites a multi-course fee schedule. Stored 2027 handbook 0257edbf, current signed page-text aa5534c6, exact singleton 106667J and full expected title. Please carry this evidence into the existing Layer 4 decision. 105501F/121503D identity contrast and 048576G title-only control confirmed. No Layer 4 state changed.
+
+RESULT: Flinders | one signed binding 457247; two exact link dispositions above | link ready class 3 → 4, published coverage 363/477 | 0 admissions, no capture spend | both mandatory reports and sheet row 774/AU53 J17 verified
+NEXT: Flinders official link receipt and curator decision; independent current-build fee/intake qualification and rules 45/46.
+RESTART LINE: Flinders University | official links then Academy fees and intakes | intake v39, fee v41, draft v42 and provider rules 45/46 | binding 457247 and reader 9288daee; link evidence aa5534c6 | 121374H exact link admission, 106667J curator decision, current-build qualification, fee-rule review and scoped calendar route | verify 121374H receipt and both consumers when writer settles; preserve Layer 4 holds and finish Flinders before UTS
+LESSON: For a same-address copy, read the exact active module selected by the declared-view guard. The default fields read may select the latest fee mapping even when the binding requires the intake mapping.
