@@ -238,3 +238,15 @@ Signed: COORD-S1
   - **Stay (120 points, amount equals the page):** 769abc44, 2cf4a9b5 (Master of Arts, 120-point version), 86abfb9f, 91cab974, 999409c3, bf0395dc, de1497c9, e5f1fe40, ee330071, 52b108a4, f06dda83, 3f349c12.
   - **Withdraw, the page prints another amount:** 923de390 (41,100), 5bb7f303 (48,150), 3fd5912a (39,600), 8c65c770 (49,750), 8db4be87 (40,100), 469cb13b (40,100), 2729d89d, 8773b243 and ad286e94 (44,600 each): all nine are stored 50 dollars higher. b893fa54 (TESOL, 180 points) prints 60,900 against 40,600 stored. All go on the not-printed ground.
   - **Withdraw, not read:** abd93e8a (Master of Musical Arts); its address now leads to Master of Music.
+
+## Step 7, University of Auckland (27 Dec 2026, 03:08 AEDT)
+- Draft mapping v1; provider rules 536 (`all.course_code_patterns`, the programme page address), 537 (`fees.basis_patterns`, the global list plus "full-time study (120 points") and 538 (`intakes.date_formats`, "2027 Semester One – 1 March"). Jobs 87e16525 and d2ad1e75 (text, 393 of 393) and 4af4e752 (fields, 311 of 311). Stored pages, $0, nothing written, nothing switched on.
+- **View and year:** the page prints domestic and international under their own labels, and the fee's year in its heading ("2027 fees"). No doubt about either.
+- **Starts: ROW_VERIFIED on 225 courses, the most of any NZ university** (1 March and 19 July 2027). 7 rows name no one course. Titles compared with the address on the first 40 pages (28 courses): all agree. The reviewer checks the rest.
+- **Fees: almost none are in storage.** Only 26 of 303 stored programme pages hold the fee block; the copies of 2 November (254) and 30 November (21) were kept without it. 5 fees were read: 3 new for 2027 (63,302; 57,974; 58,258, where live holds the 2026 fee) and 2 equal to live to the nearest dollar.
+- **Live today:** 211 of 258 live international fees are for 2026. The pages now print 2027.
+- **Not read, by design:** ranges ("NZ$53,124 – $65,260"), 60-point programmes, 2026 headings, and pages with no international line.
+- **Needed:** one fresh read of about 280 programme pages with the fee block present; a plain read first, on 5 pages, to see whether the block is in the page or loaded later.
+- **Next:** University of Waikato, then the review of all eight.
+
+Signed: COORD-S1

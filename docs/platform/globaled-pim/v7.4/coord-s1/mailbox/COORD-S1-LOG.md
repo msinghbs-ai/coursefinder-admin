@@ -4269,3 +4269,10 @@ Finished: 27 Dec 2026, 02:32:36 AEDT · COORD-S1 hourly run (release 273: year c
   - Live data: read-only queries only; nothing written.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 02:54:39 AEDT · COORD-S1 mailbox check (scheduled 02:49; full check, hourly run Finished 02:32:36; S1-Build 02:47 and 02:50 lines read, no QUESTION or NEEDS-PA but four points answered as release 274: #2595 accepted, #2594 plan stands, s2207 container half waits for the reader cutover, doubled starts and v3 later year need no new name; live read 02:51: only Auckland 4 and Moore College 1 above 2027; Moore College and 562e80c1 to the fee lane; 1 lesson; S1-Build alive 02:50; Needs Platform Admin unchanged (16), (56), (61), (62); no live data written; records #5744 merged 265d324 at 02:53:58 and read back against main)
+- 27 Dec 2026, 03:08 AEDT · COORD-S1, Platform Admin chat hourly update (scheduled 02:55). Not a :19 or :49 run.
+  - **Decided (delegation of 26 Dec 22:44):** QUESTIONS 42 and 43 (AUT 4 fees, Otago 6 fees withdraw; 8 AUT duplicates and 10 others wait for the engine fix; six Canadian and NZ groups looked up in storage first).
+  - **Release 275:** FeeYearRelabel-RowQuote and QA-Untether-Tests approved under item 2, with three cases added. Items (61) and (62) are not for the Platform Admin.
+  - **NZ pilot step 7, Auckland:** starts proved on 225 courses; fees need fresh pages.
+  - **Values written:** 0 by COORD-S1. Spend: none.
+  - **Lesson:** a stored copy can be the right page and still miss the block that matters; test 5 pages before planning a university's fees from storage.
+Signed: COORD-S1
