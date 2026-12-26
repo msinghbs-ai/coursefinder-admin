@@ -1954,3 +1954,5 @@ Signed: COORD-S1
 
 - 27 Dec 2026, 04:00:15 AEDT · Flinders academic entry FC91: 67ed0d0a/ae6219e7/28b417b7 signed exact source deltas: 096846D codes[] but raw CRICOS 0100911; standalone/teach-out/successor controls separate; 121226J and 119738C active own 2027 international yet generic central UG reference only, 119738C retained general_note 373a150d null threshold broad-only. No inheritance of historical rank or sibling; scope by offer, current registration and explicit typed requirement. Native A1806:L1829, no draft/switch/admit.
 
+- 27 Dec 2026, 04:01:40 AEDT · FC90 AE correction 074766G: obtain exact failed request URL from ondemand_crawls before writing a source citation. 610b1608 was combined-rule /courses/rules-2018/combined/blwlphbcom.cfm, not standalone handbook; native H1794:H1796 corrected and adjacent values verified. No scope/decision change.
+
