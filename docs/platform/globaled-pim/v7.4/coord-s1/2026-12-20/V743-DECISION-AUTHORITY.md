@@ -103,3 +103,8 @@ Recorded by COORD-S1 at 26 Dec 2026, 08:04:19 AEDT.
 ## Engine PR name approved by COORD-S1 under item 2 (26 Dec 2026)
 - **Reader-CalendarYearContext** (carries out item 7, Curtin "Yes, use the calendar"): a mapping `year_context` entry with source `calendar` proves the target year for a `session` row only when the provider's approved calendar decision of that edition records the period and the intake text prints no other year. General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 232 §2 (Group B).
 Recorded by COORD-S1 at 26 Dec 2026, 08:44 AEDT.
+
+## Engine PR name approved by COORD-S1 under item 2 (26 Dec 2026, 13:24)
+- **FeeSchedule-PdfRowAssembly** (gate C condition (4), Newcastle postgraduate's 30 courses): PDF rows that the extractor interleaves, and a column header wrapped into word cells, are reassembled into printed rows before the fee heading walk. General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 240 §2; target LIVE 29 Dec 2026 after #2574. It had been listed for the Platform Admin as item (59) at 12:45; that item is closed.
+- Not approved under item 2, and left with the Platform Admin: **AER-MatrixRowWithdraw** (item (58)), because it adds a new route that takes live rows off, which is on the "deletions" side of item 2's scope.
+Recorded by COORD-S1 at 26 Dec 2026, 13:24 AEDT.
