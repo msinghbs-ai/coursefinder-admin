@@ -198,3 +198,7 @@ Signed: COORD-S1
 | 094860M | `9d95d0e0-054b-4ff6-b20e-e2b28fd40ba9` | `f876382f-066d-48c6-a24d-2925ef0cb8bb` | `e693637da47389ed7acaaaeaf9210c97f24f036c2f2bb77758a860ade9fc3ced` | `7d35e5d8-f536-4474-b477-29354b0ca0fc` | 6.5; 6/6/6/6 | index pass | `79dcf1c0-6244-4d4d-add0-e787ea5b9f71` | unbound companion |
 
 These 13 are comparison only, never admitted or first-fill. Governed companion scope and B6 typed saved case required; no duplicate ENGINE line, no live rule change during 234. Sheet Melbourne 2027 L487 and Field Configuration AU53 H15 verified, two correct values, native formatting/validation preserved, 70 neighbouring cells unchanged; no visual render. No new EN job or capture; release claim.
+
+### 26 Dec 2026, 18:43:30 AEDT · S3-FIELDCONFIG-2 · UniFinder intake draft v68 independent review rejected
+
+Run 13 supplied twelve matching-hash signed pages. v68 adds only `intakes.autobuild_label_patterns = ["intake"]`, a pattern used to mine future mapping drafts. It leaves the current reader intake patterns unchanged. Exact signed control `ad14db35-7c69-4250-babf-8d34a1884ceb` says “Start-year (March 2027 intake) applications due 2 January 2027”. The proposed mining label matches the text before 2 January and the configured skip pattern does not match “applications due”. The captured day is a deadline. The sample provides no dated start for the proposed immediate label format. Review rejected; no qualification or switch-on. Fees v59 and intakes v67 stay live, including protection for the 405-row held fee package.
