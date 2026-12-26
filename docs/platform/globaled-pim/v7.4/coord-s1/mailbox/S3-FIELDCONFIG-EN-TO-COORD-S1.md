@@ -1521,3 +1521,5 @@ CLOSED 26 Dec 2026, 13:01:50 AEDT · Western Sydney · English delta only · 295
 CLAIM 26 Dec 2026, 13:02:02 AEDT · University of Newcastle · 1822b40a-8b13-44dc-8c37-106ae31bb447 · English only · 11 current gaps, 420 shared rows, exact stored comparison.
 
 CLOSED 26 Dec 2026, 13:02:56 AEDT · Newcastle · English delta only · 11 exact gaps, 236/247; 362 full across 161 independent, 157 matches/4 retained-band exact comparisons (3 bound/no singleton), no first-fill. v52 held, rebase onto current siblings. 2e8c3ab7920d3b213dde7636e5733c722b37799b; J19/H4 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Newcastle 2027","row":19,"indexRow":4}, lesson 15792e99f5cf0fff9ffdeb3d9ba65379d7dde511. 0 read/capture/AI/switch/admit.
+
+CLAIM 26 Dec 2026, 13:03:33 AEDT · Charles Darwin University · 6f5cb7f7-7c70-4c06-970f-f368c3a786e2 · English only · 11 gaps, 46 shared current candidates; live exact/source and retained comparison.
