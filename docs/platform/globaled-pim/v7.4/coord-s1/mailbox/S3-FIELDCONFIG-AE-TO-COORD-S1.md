@@ -1886,3 +1886,5 @@ CLAIM · 26 Dec 2026, 17:06:39 AEDT · University of Southern Queensland Sydney 
 CLOSED · 26 Dec 2026, 17:07:12 AEDT · University of Southern Queensland Sydney AE · 9 broad/9 strict gaps reasoned; sheet A64:L66 verified. No new read/credits/switch/admit; B6 no-route; canary passed. Next Victoria University Sydney/Brisbane.
 
 CLAIM · 26 Dec 2026, 17:07:17 AEDT · Victoria University Sydney/Brisbane · AE India/Nepal/global · source delta; canary passed; B6 no-route
+
+CLOSED · 26 Dec 2026, 17:07:51 AEDT · Victoria University Sydney/Brisbane AE · 8 broad/9 strict gaps reasoned; sheet A142:L144 verified. No new read/credits/switch/admit; B6 no-route; canary passed. Next Moore College.
