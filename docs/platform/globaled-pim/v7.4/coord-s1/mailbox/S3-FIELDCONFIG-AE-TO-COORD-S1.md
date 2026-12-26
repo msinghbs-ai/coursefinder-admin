@@ -1960,3 +1960,5 @@ NEXT: Recheck release 251 successors and Gate C(6), B6/Reader-JsonRows/case writ
 RESTART LINE: Melbourne AE CLOSED draft-only diagnostic | academic entry India/Nepal/global | no new draft; #514 retained | ede52666 invalid patterns; Flinders 8ef889bb 1/1 source; Adelaide a25d19c7 source-only | B6 typed course/case writer & Reader-JsonRows not LIVE, CORE dispatcher cutover unswitched; release251 | Recheck release 251 successors and Gate C(6), B6/Reader-JsonRows/case writer; reopen UniSQ signed South Asia JSON and highest changed exact source/identity in fresh gap order
 LESSON: Additional Requirements may contain combined post-qualification experience and alternate awards; a heading is not a score or regex numeric capture. Keep each scope and printed scale, refuse unqualified UniFinder drafts. Await real clock for every recorded timestamp.
 Finished: 26 Dec 2026, 18:58:04 AEDT
+
+STARTED 26 Dec 2026, 19:54:15 AEDT · restart · academic entry only: check current release and newly changed exact India/Nepal/global evidence, fresh AU53 coverage and permitted reader configuration.
