@@ -2241,3 +2241,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 27 Dec 2026, 04:47:16 AEDT · restart · fresh mandate, board, native register and live academic-entry reader/coverage reconciliation; exact new signed evidence and governed gap actions only.
+
+CLAIM 27 Dec 2026, 04:50:26 AEDT · UNSW Sydney · AE only · fresh central 2027 entry table and official admissions companion; Sydney/Melbourne no newer signed selected deltas; India/Nepal/global separate.
