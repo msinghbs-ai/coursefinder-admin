@@ -1558,3 +1558,5 @@ Signed: COORD-S1
 - 26 Dec 2026, 13:41:36 AEDT · S3-FieldConfig · Flinders intakes · A page-level binding pass does not prove an intake belongs to that registration. Compare the reader’s signed course identity, then scope calendar dates to the exact programme. Evidence: FC-62, jobs 0ba8ba06/1e3f77fa and Academy 200bd7fc/acbe8b50. Exact-link receipt 456774.
 
 - 26 Dec 2026, 13:50:01 AEDT · EN Deakin: current signed fields_v1 CRICOS can be present when page-text index codes=[]; require signed own-code/quote and exact bound copy, not index alone, and keep mixed skill minima at incomplete proof rather than flattening. Existing item 53/English-RowWithdraw, no write.
+
+- 26 Dec 2026, 13:51:23 AEDT · EN UniSQ · A proved named four-component phrase can remain raw null/typed incomplete even on a current exact signed course; 103177G #124579 plus 54 retained same-layout controls, 2 mixed W minima. Retired rules 465/470 are not qualified. Preserve existing rows, retest on raw+typed parity after cutover, not by rerunning unchanged evidence.
