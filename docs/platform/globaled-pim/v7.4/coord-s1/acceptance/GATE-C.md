@@ -304,3 +304,24 @@ Reference values, read live at 16:28:
 | 7 | Drafts 1 to 14 saved again, equal and qualified | Open |
 
 Signed: S1-Acceptance
+
+## Status after the reader canary · 26 Dec 2026, 17:35 AEDT
+
+**Condition (2) is MET. The switch is still not accepted: (6) is open and (7) is half done.**
+
+- **(2), checked against the stored results.** Job 6af46e37 ran on `ab625ae58695`: 18 pages, 18 fresh reads, 0 failed, the same copies as job 13383fa0. I compared all 18 results field by field. Only the fee, its status and refusal, the null reasons and the proof differ; CRICOS, starts and delivery are equal. The 10 fees equal the amounts printed on their pages. The other 8 pages rightly give none: three are not course pages, one prints a range ("From AUD $36,000 to $42,000"), one prints "TBC" and three print no amount. Confirmation 21 names the Platform Admin and his words. New jobs run on the new build.
+- **What the canary does not show.** It used `fields_v1`. The deployed `/ops-v1` route has still not read a live page, so that stays part of (6).
+- **(7), equality met.** Drafts 61 to 74 equal drafts 1 to 14: same scope, field, key and value text, 14 of 14. They are still `draft` and need a reviewer who is not S1-Build.
+- **Added to (6): the 24 changed D74 functions.** `security.d74_build_drift_v1()` lists 22 changed and 2 added, among them the fee, intake and English proofs. The writer decision in (6) depends on them, so S1-Build's cause and the keep or move decision come before that proof is run.
+
+| # | Condition | Status |
+|---|---|---|
+| 1 | Pinned drafts qualified by a non-author | Seven met; the other 14 through (7) |
+| 2 | Canary and confirmation of `ab625ae58695` | **Met** |
+| 3 | 405 held fees unchanged | Equal at 17:30, both fingerprints |
+| 4 | Newcastle postgraduate fix named with a date | Met |
+| 5 | Fee classes confirmed in writing | Met |
+| 6 | Dispatch built and proved, D74 drift settled first | Open |
+| 7 | Drafts 61 to 74 equal and qualified | Equal; review open |
+
+Signed: S1-Acceptance
