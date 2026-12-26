@@ -1962,3 +1962,5 @@ LESSON: Additional Requirements may contain combined post-qualification experien
 Finished: 26 Dec 2026, 18:58:04 AEDT
 
 STARTED 26 Dec 2026, 19:54:15 AEDT · restart · academic entry only: check current release and newly changed exact India/Nepal/global evidence, fresh AU53 coverage and permitted reader configuration.
+
+CLAIM · 26 Dec 2026, 19:55:28 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic entry only: review 3 changed course records plus exact current shared Handbook notices and offer-scope evidence; no other lane field mutation.
