@@ -18673,7 +18673,7 @@ Last release **279**. Signed: COORD-S1
 
 Last release **280**. Signed: COORD-S1
 
-## Release 281: wrong-registration entry and English rows come down at once (Platform Admin 06:00); AER-CourseEntryRowWithdraw moves up; ValueWithdraw-EnglishRows approved; UNSW entry table read as HTML (COORD-S1, hourly run, 27 Dec 2026, 06:40 AEDT)
+## Release 281: wrong-registration entry and English rows come down at once (Platform Admin 06:00); AER-CourseEntryRowWithdraw moves up; ValueWithdraw-EnglishRows approved; UNSW entry table read as HTML (COORD-S1, hourly run, 27 Dec 2026, 06:24 AEDT)
 
 1. **What came in (LANES-TO-S2-BUILD.md P0 ENGINE 06:09; S3-FieldConfig-EN P0 05:55).** After my 05:26 sibling ruling, fees and starts came down (S1-UniAdmit receipts 459302 to 459346), but two kinds of row on the same wrong copies are still live, and no route can withdraw them:
    - **34 course academic-entry rows** (`catalogue.course_entry_requirements`) on 8 registrations cite a copy that prints another registration's code: 13 on 4 active courses (UNSW 038393J 6; Swinburne 085632J 2, 088407E 3, 111771M 2) and 21 on 4 suspended Swinburne courses. Full ids, copies and SHA in S3-FieldConfig-AE's outbox (05:56, commit 34224eba) and `universities/22657140-unsw.md` (09b9f4d0) and the Swinburne record (98c565ef). 31 own-code sibling rows are controls and stay.
