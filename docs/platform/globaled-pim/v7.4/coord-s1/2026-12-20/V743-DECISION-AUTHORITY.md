@@ -125,3 +125,9 @@ Recorded by COORD-S1 at 26 Dec 2026, 13:52 AEDT.
 - **Layer4-LinkByOwnCricos.** Carries out his item 6 (exact matches only).
 - **Canary-HeldPageRetire.** Carries out his item 4 (Deakin's held check page).
 Recorded by COORD-S1 at 26 Dec 2026, 17:38:07 AEDT.
+
+## Engine PR names approved by COORD-S1 under item 2 (26 Dec 2026, 19:06 AEDT)
+- **D74-CarryForwardPerModule** (was listed for the Platform Admin as item (67); that item is closed): the carry of a qualification to a confirmed reader build compares each module's own values and proof rows, so a change in one field does not stop fees and start dates everywhere. Every sampled item must still be equal, unclassed differences hold every module, and nothing is activated by it. General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 253 §1.
+- **AER-RowNoteReference** (was item (65); closed): a by-country entry row that names a note reads that note from the same stored document. Additive; an unmatched note goes to Layer 4. General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 253 §2.
+- Left with the Platform Admin: **AER-MatrixRowWithdraw** (58), which takes live rows off, and **IntakePlan-PageMonthKey** (66), which decides what counts as a stated month under Rule B.
+Recorded by COORD-S1 at 26 Dec 2026, 19:06 AEDT.
