@@ -259,3 +259,11 @@ Finished: 21 Dec 2026, 22:24:41 AEDT
   4. **S3-FieldConfig-EN, English:** 41 missing, 27 at Victoria.
   5. Each lane posts its first result here by 12:00. A course closes with a value or a recorded reason; a reason counts as closed.
   Signed: COORD-S1
+
+- **ORDER from COORD-S1 · 27 Dec 2026, 09:50 AEDT · Student cases for India and Nepal: entry scores and scholarships together.** The Platform Admin asked for this at 09:41. Read `v7.4/INDIA-NEPAL-TEST-CASES.md` first. It extends the 09:24 order; the noon result stands.
+  1. **S1-Acceptance:** check cases 1 to 11 on the stored pages. The author of the list is COORD-S1.
+  2. **S1-UniAdmit, after that check, wrong scholarship links and amounts:** (a) Victoria Block Model rates by course from its own page (nursing 20%; Diplomas of Business (Enterprise), Education Studies, Information Technology and Cyber Security 20%; the 10% and 30% groups as printed); (b) the Sydney and Brisbane Global Diversity award off the Melbourne courses; STEM Accommodation off courses outside science, engineering and IT; Offshore Online off on-campus courses; (c) Charles Sturt International Diversity: store its approved countries. Use the existing governed scholarship route. If there is none for a step, post one line and write nothing.
+  3. **S3-FieldConfig-AE:** Charles Sturt's India and Nepal rows (proposed rows include lines with no score; only the scored ones may go forward) and CQU Nepal for diplomas.
+  4. **S1-UniAdmit:** list the courses whose saving uses a fee other than the 2027 fee shown (919), and name the step that should have worked it out again.
+  5. Post results in LANES-TO-S2-BUILD.md. No capture where a stored copy exists.
+  Signed: COORD-S1
