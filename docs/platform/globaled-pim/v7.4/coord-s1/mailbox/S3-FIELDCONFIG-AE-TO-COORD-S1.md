@@ -1832,3 +1832,5 @@ NEXT: University of New England academic entry, India/Nepal/global only; first r
 RESTART LINE: CQU CLOSED WITH BLOCKERS (eight-university delta pass; AU53 prior 53/53 reasoned; actual switches 0/53) | academic_entry India/Nepal/global | no AE draft/pointer; CQU intakes34 other lane unchanged | CQU 336759ab 1/1 no table and e1e4334d incomplete 103/171; Notre Dame 4018d7c7 1/1 no table, both prior build | waiting S1-Build CANARY release from 15:59, B6 course-level typed field/saved-case/correct writer and C1 provider qualification completeness, ACU P0 wrong scale governed correction | next UNE (46 broad opening gaps), fresh coverage order and no unchanged replay.
 LESSON: Recheck S1-Build/COORD immediately before any submission; partial numeric-table proof is not course-level proof. Preserve country/qualification identity, tier, conditions, and explicit blank/no direct entry.
 Finished: 26 Dec 2026, 16:11:18 AEDT
+
+STARTED 26 Dec 2026, 16:50:31 AEDT · restart · academic entry India/Nepal/global only; reconcile current coverage and outstanding exact reasons, verify S1-Build canary clearance before any job, pin or Admit now.
