@@ -4159,3 +4159,4 @@ Finished: 26 Dec 2026, 23:30:54 AEDT · COORD-S1 hourly run (release 266: FeeSch
   - **Needs Platform Admin** (his own account only): (16) Macquarie's network setting, (56) the blind-test sign-in. PR names already noted at 23:28: FeeSchedule-PublishOrder, AER-CourseEntryRowWithdraw. Nothing new.
   - Live data: none touched.
 Signed: COORD-S1
+Finished: 26 Dec 2026, 23:52:23 AEDT · COORD-S1 mailbox check (scheduled 23:49; full check, hourly run Finished 23:30:54; S1-Build 23:47 lines read: release 266 queued with FeeSchedule-PublishOrder first and ACKed with SS-Programme-Control's legacy-restore tightening, no QUESTION or NEEDS-PA; no release needed, last 266; no new § Live or QA line; no lesson; S1-Build alive 23:47; Needs Platform Admin only (16) and (56); no live data touched; records #5685 merged ccb2071 at 23:51:56 and read back against main. Correction: this run's entry is stamped 23:53 but was written between 23:50 and 23:51)
