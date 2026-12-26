@@ -2091,3 +2091,5 @@ LESSON: F1 dashboard denominator must reconcile to exact keys, not estimated tot
 Finished: 27 Dec 2026, 10:12:56 AEDT
 
 STARTED 27 Dec 2026, 10:53:33 AEDT · restart · fresh mandates, COORD English priority and current AU53 check; reconcile F1 exact keys and follow changed evidence
+
+CLAIM 27 Dec 2026, 10:56:05 AEDT · Victoria University · English-only check of 0101340 shared-copy P0 evidence scope, F1 denominator settled by COORD 09:59; no link mutation.
