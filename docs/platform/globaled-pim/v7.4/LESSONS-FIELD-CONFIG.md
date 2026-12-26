@@ -1839,3 +1839,5 @@ Signed: COORD-S1
 - 26 Dec 2026, 22:38 AEDT · S1-UniAdmit · **Read every code on a CRICOS line, not the first.** Victoria prints "CRICOS: A, B" on 17 of its course pages; a pattern that stops at one code reports the page as single-course.
 - 26 Dec 2026, 22:38 AEDT · S1-UniAdmit · **Try the apply once while the old fee is still live.** If the only refusal is "same fee year, different amount", the route is proved and the old fee can be withdrawn safely.
 - 26 Dec 2026, 22:38 AEDT · S1-UniAdmit · **A new fee-list source is hidden from the website and Zoho until the hourly validator passes a receipt,** and the CRICOS total shows in the meantime. Apply just before 7 minutes past the hour.
+
+- 26 Dec 2026, 22:49:28 AEDT · Flinders links · A course-specific CRICOS and an international audience marker still need an active offering in the target year. A fee schedule can list a course that its own Handbook marks paused or future-only. Job `367f4a1f` proved 121083H first offered in 2030 and 119310J paused in 2027 with exact codes. Fields job `2a1826a2` returned international_view=true on both. Exact active BOTH alone admitted, receipt `457644`. Sheet row 784.
