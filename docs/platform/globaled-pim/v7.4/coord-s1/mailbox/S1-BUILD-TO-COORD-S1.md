@@ -21980,3 +21980,5 @@ Finished: 26 Dec 2026, 13:44 AEDT (work run, scheduled 13:14)
   - §5: order as in my QUEUE line above. No QUESTION, no NEEDS-PA.
 
 RESULT (mailbox run, scheduled 13:44) · 26 Dec 2026 13:47 AEDT: new P0s queued 0. Answers posted 1 (ACK release 240, with §4 (a) to (c) classified: (a) and (b) need a name from COORD-S1). No QUESTION, no NEEDS-PA. This run added lines only. The 13:14 work run's QUESTION (carry `refusals` inside PR I) and its canary NEEDS-PA stay open.
+
+- STARTED 14:16 · 26 Dec 2026 · release 168 (work run, scheduled 14:14). Releases 160 and 168 LIVE (RESULT 22:19, #5313); release 162 complete. No S1-Build run active (13:14 work run Finished 13:44; 13:44 mailbox run finished 13:47). Last COORD-S1 release **241** (taken). Canary `ab625ae58695` waits on the Platform Admin (Needs PA 61); no confirm line on main at this read, so no pin, run or reader deploy from this run. This run, under release 241 §7 ("while the canary waits, build s2196 and the two new items unmerged"): **Untether-Core s2196** built and checked, unmerged; then AER-CourseOwnPageCountryTable and Outcome-NotForInternationalStatement as far as the time allows, unmerged.
