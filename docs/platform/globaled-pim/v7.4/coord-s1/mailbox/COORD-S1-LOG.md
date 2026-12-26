@@ -3968,3 +3968,9 @@ Finished: 26 Dec 2026, 17:04:53 AEDT · COORD-S1 mailbox check (no S1-Build QUES
 
 - 26 Dec 2026, 17:38:07 AEDT · COORD-S1 (with the Platform Admin, not a scheduled run): release 248. (64) Torrens approved 17:36; (61) closed, canary passed 17:02; S1-Build's 17:35 QUESTION answered (the 17:19 hourly run need not answer it again). **Live writes:** drafts 61 to 74 qualified, none activated.
   - **Needs Platform Admin:** (63) still open, now with Victoria's 72 fees shown as twice the printed semester fee (QUESTION 24). Signed: COORD-S1
+- 26 Dec 2026, 17:5x AEDT · COORD-S1 mailbox check (scheduled 17:49). **The COORD-S1 hourly run STARTED 17:21 has no Finished line (29 minutes), so steps 3 and 5 only; no live data read or touched.**
+  - **S1-Build lines since 17:04:53:** 17:02 Finished (Platform Admin direct, reader canary); 17:35 work run with one QUESTION (Evidence-ApprovedAddress not recorded by name), already answered by release 248 §2 (17:38:07, with the Platform Admin); 17:49 mailbox run: QUEUE (Evidence-ApprovedAddress first, with an `approved_on` date and an `embedding_line` added before push; then release 245 §5 step 1, 245 §3, Group A), ACK release 248 and ACK §2. **No open QUESTION, no NEEDS-PA.** No release from this check; last release on main stays **248**.
+  - **Numbering note for the hourly run:** its records PR #5580 (opened 17:47) also posts a "release 248" and is now in conflict with main, where release 248 is the 17:38:07 session's. It must rebase and take the next free number (249); nothing in #5580 was changed by this check.
+  - **Liveness:** S1-Build alive (17:49 mailbox run RESULT).
+  - **Needs Platform Admin:** nothing new. Still open: (63), (60), (58), (57), (56), (37), (24), (2), (5), (7), (12), (13), (16), (20), (23), (29).
+Signed: COORD-S1
