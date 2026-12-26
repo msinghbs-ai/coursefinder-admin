@@ -4389,3 +4389,12 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 26 Dec 2026, 22:45:20 AEDT · restart · Flinders: check recent source dispositions and work exact 2027 cases.
+
+## FC-81 — 26 Dec 2026, 22:49:28 AEDT · Flinders 121094E link and two offer-date exceptions
+
+RESULT 26 Dec 2026, 22:49:28 AEDT · Flinders · 121094E first fill to 2027 BOTH, exact request aaf8a489 / unit 6b715ed3, receipt 457644, zero holds/failures. Catalogue plus both v3 consumers agree. Link gaps 102→101. Both required reports ran, sheet row 784/J17 verified.
+
+HAND-OVER 26 Dec 2026, 22:49:28 AEDT · COORD-S1 / offering reconciliation · 121083H BPTH 43d49b02 exactly prints CRICOS and first offered in 2030. 119310J GCTS c1be5263 exactly prints CRICOS and paused in 2027 for domestic and international offerings. Both active CRICOS rows and live 2027 fees remain. Signed job 367f4a1f; fields job 2a1826a2 reports international_view=true on both. No bind, fee or lifecycle changes to either. [University record](../../universities/0a42da16-flinders.md)
+
+RESTART LINE: Flinders University | links, Academy fees and intakes | fee v41/intake v39 current, draft v42 and rules 45/46 | BOTH receipt 457644; jobs 367f4a1f and 2a1826a2 | 101 link gaps, 121083H and 119310J offer review, existing Layer 4 and Academy dependencies | retain signed 2027 BOTH and screen next exact own sources before closure and UTS
+LESSON: A course-specific CRICOS and an international audience marker still need an active offering in the target year. A fee schedule can list a course that its own Handbook marks paused or future-only.
