@@ -1769,3 +1769,5 @@ CLAIM 26 Dec 2026, 14:57:51 AEDT · Southern Cross University · f30cd2cd-01fc-4
 
 CLOSED 26 Dec 2026, 15:01:26 AEDT · Southern Cross AE · 153 active, 88 broad/95 strict gap all prior AE-91 exact UUIDs, 459 separate scope rows. 153 IN/NP course-specific each, provider matrix 0/0. Registered current job c0b6a5ec 1/1 mapped0/proven false, latest same-address source still equivalence; no changed gap pins, 173 retained (170 active +3 proposed) unchanged. No switch/gain, 0 credits/AI, 1 current result. Sheet A928:L928, J6/D24/G24 verified. Record undefined, lesson undefined. Next ANU 87.
 RESTART LINE: Southern Cross | AE IN/NP/global | no active entry pointer | c0b6a5ec | B6 typed qualification; source/identity | ANU next (87 broad).
+
+CORRECTION 26 Dec 2026, 15:01:41 AEDT · SCU preceding closure commit references: university 2c9e9e36, lesson df07a04b, closure 4a3c195f. All three persisted and verified. No change to disposition.
