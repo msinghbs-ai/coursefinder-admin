@@ -1,0 +1,46 @@
+# Cutover readiness: what could stop it, and what we do first (COORD-S1, 26 Dec 2026, 15:02:12 AEDT)
+
+Platform Admin, 26 Dec 14:58: "Progress update, i suspect at acceptance and cutover you gonna find roadblocks, better be prepared for it. How to do ondemand data gap filling."
+
+## Where it stands
+Gate C is ACCEPTED on run 8, with five conditions. (1), (4) and (5) are met, (3)'s baseline is equal, and (2), the reader test of build `ab625ae58695`, is open. There is no Untether-Cutover branch or pull request yet.
+
+## Roadblocks, most likely first
+| # | Roadblock | Evidence today | What we do | Owner |
+|---|---|---|---|---|
+| 1 | The reader deploy is refused by S1-Build's session safety check | Refused 25 Dec 15:30 and 26 Dec 13:44 | The Platform Admin approves it himself in the S1-Build chat, or starts the GitHub workflow. The rollback deploy and the cutover's own deploys are named in the same message, so a rollback is never stuck behind the same check | Platform Admin |
+| 2 | The cutover change is not built | No branch; planned "after gate C" | Build it now as a draft, rehearse it rolled back, merge nothing | S1-Build |
+| 3 | **The cutover would mark the on-demand tools as retiring** | The inventory's rule "unused" means no automatic caller. It classes `ondemand_api_v1`, `course_page_rebind_v2`, `unifinder_run_v1`, `gap_closure_summary_v1` and others RETIRE, and `ondemand-crawl` and `fee-schedule-etl` CONFIG-SOURCE. Sessions call them daily | Keep list below, reviewed into `scripts/untether/dispositions.json` before the re-run. A second check: no object named in the on-demand mandate, the pipeline guide or the lane mailboxes of the last 30 days may be RETIRE | S1-Build proposes; COORD-S1 reviews |
+| 4 | **The guards stop every merge the moment they enforce** | The reviewed copy holds about 2,050 UNPLACED objects (1,464 functions); the allow-list fails on any | Enforce at the cutover against a recorded baseline: any new finding fails, and the count may only fall. Zero stays an exit criterion (UNTETHER-01 §8 item 4), so sign-off does not get easier | S1-Build; S1-Acceptance checks |
+| 5 | The inventory re-run differs from the reviewed copy and stops the cutover | The 25 Dec re-run found 74 new objects and 37 class changes; more pull requests have merged since | Re-run now, review the difference today, and again just before the switch | S1-Build; COORD-S1 |
+| 6 | Live data moves under the acceptance | The held list has already changed by one named row | No lane withdraws or replaces the 405 held fees before the switch. Any correction to them is named to S1-Acceptance first | All lanes |
+| 7 | Rollback has never been tried | Only described | Rehearse switch and rollback on the rolled-back run. Roll back when any trigger below fires, without asking first | S1-Build |
+| 8 | Migration numbers clash after the cutover | #2574 and #2578 already carry versions | The cutover takes its version last; both are renamed above it before they merge | S1-Build |
+| 9 | S1 usage runs out in the middle | All lanes share the S1 allowance, reset Monday 28 Dec 15:00; it ran out on 21 Dec | Start the switch only with the whole sequence and a rollback in hand. If usage is short, admission lanes pause first and the switch waits for the reset | COORD-S1 |
+| 10 | "Two unattended cycles" and the blind test have no set-up | Most scheduled jobs are off, so a cycle has no definition; the test needs a limited sign-in (56) | S1-Build proposes the cycle (which job, how many courses, what counts as a result) with the cutover draft; COORD-S1 sends the sign-in list the same day | S1-Build; COORD-S1; Platform Admin |
+
+## Roll back at once if any of these is seen after the switch
+1. The 405 held fees are not the same rows and amounts.
+2. Any admitted 2027 fee, start, English score or link is lost without a receipt.
+3. The Website or Zoho check fails, or `consumer-api-guard` raises a flag.
+4. The first Admit now after the switch fails, or fills a value its page does not print.
+5. Reader jobs stay open for more than 20 minutes.
+
+Rollback is the switch back to the recorded earlier pointers and the previous reader build. Nothing is dropped for 14 days.
+
+## Keep list (on-demand tools; CORE, never RETIRE)
+Basis: Platform Admin 20 Dec 15:03, on-demand is a permanent tool kept apart from the engine (releases 77 and 80); 20 Dec 19:44, on demand, not schedules.
+
+**API and admission:** `security.ondemand_api_v1`, `public.ondemand_api_v1`, `ondemand_api_key_issue_v1`, `public.svc_basic_admit_now_v1`, edge function `ondemand-run`.
+**Capture and binding:** edge functions `ondemand-crawl` and `ondemand-reader-callback`, `declared_view_prepare_v1`, `declared_view_capture_v1`, `declared_view_capture_due_v1`, `declared_view_url_v1`, `first_party_sitemap_v1`, `course_page_bind_copy_v1`, `course_page_rebind_v1`, `course_page_rebind_v2`, `course_page_refind_v1`, `course_page_refind_report_v1`.
+**Readers and UniFinder:** `unifinder_run_v1`, `unifinder_candidates_v1`, `unifinder_prompt_set_v1`, the settings `unifinder.calls_per_university`, `daily_cap_usd`, `retry_hours`, `sample_pages` and `universities_per_run`, `reader_rule_draft_save_v1`, `reader_rule_draft_review_v1`, `reader_rule_draft_activate_v1`, `admin_reader_rule_drafts_v1`, `aer_table_mapping_save_v1`, `uni_adapter_mapping_retire_v1`, `mapping_qualify_case_set_v1`, `mapping_case_verdict_v1`, `ai_route_v1`.
+**Fees, calendars and entry:** `fee_schedule_register_v1`, edge function `fee-schedule-etl` until its replacement has filled a university, `pipeline.svc_pilot_submit_nonce`, `calendar_decision_record_v1`, `calendar_decision_record_evidence_v1`, `reader_job_admit_fees_governed_v1`, `reader_job_admit_intakes_governed_v1`, `aer_container_submit_v1`, `aer_decision_adapter_v1`, `aer_decision_adapter_run_v1`, `aer_decision_adapter_caller_v1`.
+**Corrections and undo:** `value_withdraw_v1`, `value_restore_v1`, `intake_withdraw_by_read_v1`, `d74_receipt_withdraw_v1`, `intake_undated_retire_v1`, `course_previous_year_supersede_v1`, `course_fact_correct_v1`, `course_fact_correct_reverse_v1`, `course_offering_hold_v1`, `course_held_v1`, `course_archive_service_v1`, `course_restore_service_v1`, `aer_matrix_machine_withdraw_v1`, `golden_specimen_refresh_v1`, `golden_specimen_recheck_held_v1`.
+**Measuring:** `gap_closure_summary_v1`, `course_coverage_build_v1`, `field_absence_classify_v1`, `read_needed_v1`, `read_due_v1`.
+
+A function on this list that the engine truly replaces is retired only after the replacement has filled a university on demand.
+
+## On-demand gap filling through the cutover
+It keeps running. It pauses only (a) for the 20-minute reader test, (b) for a phase 4 pin if one is ever needed again, and (c) from one hour before the switch until the first Admit now after it passes.
+
+Signed: COORD-S1
