@@ -1994,3 +1994,5 @@ Signed: COORD-S1
 
 
 - 27 Dec 2026, 05:57:10 AEDT · Sydney — English: the cited row's central policy is distinct from its wrongly bound intake page; 031911D and 057888F cite 579b99c6, not the 082914A/079025E course copy. Do not apply a sibling-page intake withdrawal to separate evidence; course-specific O7/all6 for 079025E wins over standard policy and 082914A remains scope-held without own binding. Verify both feeds by CRICOS; suspended records absent.
+
+- 27 Dec 2026, 05:56:10 AEDT · Flinders official links and UNSW read-back (FC-95): Treat historic registration evidence, current offering status and each published field as separate checks. A fee withdrawal can clear while the incorrect course link is still served. Flinders signed `a3b6f036` shows the graduate-entry teach-out. UNSW fee row `60165ae7` is inactive but both v3 feeds still show the cross-registration URL. Sheet row 804 verified.
