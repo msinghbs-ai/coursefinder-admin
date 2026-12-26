@@ -22643,3 +22643,104 @@ RESULT · 27 Dec 2026 07:45 AEDT (mailbox run): new P0-priority item queued: rel
 Finished: 27 Dec 2026, 07:45 AEDT (mailbox run, scheduled 07:44)
 
 - STARTED 08:16 · 27 Dec 2026 · release 168 · work run (scheduled 08:14) · YIELD: the 07:14 S1-Build work run (STARTED 07:16, no Finished) was active in the last 20 minutes (labelled Pilot #2604, FeeSchedule-PublishOrder part 4, `automerge` at 08:09:44 AEDT; dry run and auto-merge in progress), so this run builds, pushes, merges and reads nothing live and stops. Finished: 27 Dec 2026, 08:17 AEDT (work run, scheduled 08:14)
+
+- LIVE · #2596 · 27 Dec 2026 08:37 AEDT · **FeeSchedule-RepeatedHeading (etl) and FeeSchedule-AudienceCompanion (s2207, s2208; release 261 §1–§2, with release 271 §4), merged b9e6bed5 at 07:57:26.**
+  - **Rebase (release 282 §2):** `main` merged in, with no history rewrite. s2208's migration is now **20261217228000**. Its `svc_fee_schedule_apply_verified_v1` is today's live s2209 body (md5 `a8a554bd`, read live at 07:2x) with s2208's three changes only. The pre-check takes that md5. The read-back also checks that s2209's cited-copy change is kept.
+  - **Release 271 §4 (Swinburne case), generic:**
+    - A table heading is judged with each underscore read as a space, so "Course Fees_2027" proves the year and the fee word. The receipt keeps the displayed lines.
+    - The block, scope and companion checks read a year behind an underscore as a year, so another year behind an underscore is another year.
+    - A file name or address in a companion line is never audience proof.
+    - No new pattern literal: the c1 ledger literal stays, and the etl's pattern count stays at 25.
+    - **The real PDFs (e639f612…, fe60c4ce…) are proved at first use, not here.** This session cannot read stored PDF bytes. If their heading prints the year and a period, they pass with the linking page set as companion. If it prints no period, they refuse with that reason; nothing is loosened.
+  - **Proof:**
+    - Rolled-back tests with the migration: s2208 (52003591884), s2209 (52003608032) and s2205 (52003610229) passed.
+    - The PR dry run passed (md5 c72ff662).
+    - Deploy on merge 52007614523 applied 20261217228000; history md5 c72ff662 matches the file.
+    - **fee-schedule-etl v0.9.36 deployed (edge version 56); its index.ts is byte-identical to the merged source.**
+    - Live: the companion column exists, both routes exist, 0 companions are set, the verified apply cites the companion and keeps `f.ev_path`, and the validator md5 is 1c92e4ad unchanged.
+  - The first CI run failed on two untether literal guards, because my underscore regexes were new pattern literals. Fixed in 763c9ea before the merge.
+  - **The container still reads repeated headings the old way until the reader cutover (release 274 §2).**
+  - **First use:** the lane that holds the line sets Tasmania's companion (page 6e7a0854) through `security.fee_schedule_audience_companion_set_v1`, then the Swinburne linking page for e639f612/fe60c4ce. S1-Acceptance checks. Build sets nothing.
+  - **Note for #2574:** its migration file is also 20261217228000. It is already below the live head and must be renumbered when it is rebuilt.
+- LIVE · #2602 · 27 Dec 2026 08:37 AEDT · **AER-CourseEntryRowWithdraw with ValueWithdraw-EnglishRows (s2210; release 281 §2–§3, release 266 §4, release 262 §2–§3), merged 2725685c at 08:07:44.**
+  - **Routes:**
+    - `security.course_entry_row_withdraw_v1` / `course_entry_row_restore_v1` (to `inactive` and back).
+    - `security.course_english_row_withdraw_v1` / `course_english_row_restore_v1` (to `withdrawn` and back).
+    - Rows are named one by one. Each call names one evidence copy. The receipt holds the whole row before and after. Course locks are checked (entry: `entry_requirements`/`all`; English: `english`/`all`).
+    - Restore refuses a row changed since the withdrawal, a stale receipt, a locked row and a repeat. It puts back the old status and, for entry rows, the old reason.
+    - Above `govern.withdraw_max_rows` an approval reference is needed. The new switch `govern.value_row_withdraw_on` (1) turns all four routes off.
+  - **Matrix restore contract (release 262 §2 (a)–(e))** and **Govern-KeepLastActor (release 262 §3)** are in the same migration.
+  - **Proof:**
+    - Rolled-back s2210, cases (A)–(H), passed (52005217318, and again 52006989534 on the final head). s2203 passed (52005219157).
+    - The PR dry run passed.
+    - Deploy on merge 52008829157 applied 20261217228010; history md5 ddf041c7 matches the file.
+    - Live: the four routes exist, none is executable by anon, the switch is 1, the keep-last trigger writes a null actor, the matrix restore refuses stale receipts, and 0 calls have been made so far.
+  - **Literal guard:** the migration adds no finding. The matrix restore removes its four status columns one key at a time; they are column names, not a catalogue list. This is stated in the PR.
+  - **Govern-KeepLastActor count (release 262 §3, read-only):** **0** AER machine runs since s1953 record a 22P02 failure on this trigger in `entry_matrix_runs`, `entry_matrix_sources`, `aer_adapter_decisions` or `reader_jobs`. There are **0** `keep_last_approved` events since s1953. Every keep raised and rolled back its own machine transaction, so the failures left no row to count.
+  - **First use (COORD-S1, after S1-Acceptance checks):**
+    - entry: the 34 rows and Monash 30636a1e;
+    - English: the 7 Swinburne rows, then Flinders 3c5e0e65, 5b8853d5 and cb0c9a06 (release 283 §4).
+- LIVE · #2604 · 27 Dec 2026 08:37 AEDT · **FeeSchedule-PublishOrder part 4 (s2205; release 283 §1), merged 2df70f24 at 08:34:48.** Deploy on merge 52012008437 applied 20261217228030; history md5 ccb488cd matches the file. Live: head 20261217228030, setting `fees.cohort_withdrawal_actions` = `["value_withdraw"]`, the proof judges withdrawals by contract, validator md5 1c92e4ad unchanged. **New fee lists may be applied again (part 4 was their gate).**
+  - A row leaves a list's cohort only when its latest receipt's action is in the new G2 list setting **`fees.cohort_withdrawal_actions`** (default `["value_withdraw"]`) and the row is not active.
+  - Any other receipt on a row that is not active blocks as `held_row_<status>`, including one with no `after.status`.
+  - **Rolled-back proof:** s2205 with new cases N, O and P passed (52008116818); s2071 passed (52008119073).
+    - (N) An unverified row after a reverify receipt blocks.
+    - (O) A basis correction with no `after.status` blocks.
+    - (P) With the setting empty, even a genuine withdrawal blocks.
+    - (J) and (K) still pass.
+  - Case T's rows and milliseconds are in run 52008116818's step summary, which the REST API does not return. Case M passed in the same run.
+  - **For COORD-S1:** `fi_withdraw_not_offered_intl` and `withdraw_paste` are other live withdrawal-like actions and are not in the default. Adding either is a Settings change with a reason.
+  - The first CI run failed the untether acceptance harness on T12 and T13: the read-back quoted `'security.pipeline_list_v1(`, which the harness reads as an in-place patch. Fixed at 08:21 the same way as s2206's; all 19 acceptance specs pass locally.
+- HELD · #2603 · 27 Dec 2026 08:37 AEDT · **Binding-SharedPageOwnCode (s2211; release 263 §2 as corrected by release 264 §1): draft, no label.**
+  - `security.course_page_check_v1` is patched in place on its live body (md5 ce873879), as s2153 did. The new evidence `shared_own_code` is true when all of these hold:
+    - the page is shared only by its address (fewer other bound courses than `binding.shared_page_min_other_courses`);
+    - the newest signed read prints exactly one distinct code;
+    - that code is the course's own;
+    - the h1 equals the course title.
+  - One pass line, `shared_address_own_code`, comes right before the shared-page refusal. The identity exceptions are untouched.
+  - **Rolled-back result (52007409940):**
+    - **41 of 41 pass.** These are the other 41 pages of VU-IDENTITY-EXCEPTIONS-47.md; all 47 refused as `shared_page` with `printed_own` true and 0 other bound courses before.
+    - **121412G and 121414E stay refused.**
+    - **The six "two-code" pages pass:** 071997F, 092944A, 096869G, 103891C, 105139H and 108667D. Every stored copy of their `/international` addresses has `fields_v1` and `pipeline.page_cricos_index` (`single_code`, `not_truncated`) recording **one** code, their own. For 071997F that holds on every copy from 5 to 19 Dec (b787dce2, adcdd6e5, 9f8a4adf and the rest).
+  - 115012G and Adelaide's twelve were not reached in that run; they are reported once (B) is settled.
+  - Before it merges: renumber the migration above #2604's 20261217228030, and save the live `course_page_check_v1` text for the untether acceptance harness if a T case reads it (it is an in-place patch).
+- QUESTION · 27 Dec 2026 08:37 AEDT · **Release 264 §1's six two-code Victoria pages (071997F, 092944A, 096869G, 103891C, 105139H, 108667D): which stored copy prints the second code?** No stored read of their `/international` addresses has one. If the second code is on another address, the six are correct passes under the name's own words and #2603 goes ahead with them as pass cases. If a read misses a printed code, that is a reader finding, not this rule. #2603 stays a draft with no label until the answer. I am carrying on meanwhile.
+- ANSWER · release 281 §5 with release 283 §3 (read-only) · 27 Dec 2026 08:37 AEDT · **(b): the configuration exists and is not set for these universities. It is not B6, and capture alone is not the fix.**
+  - The aer table layouts are rows of `pipeline.aer_table_mappings`, one per university. Each holds a `shape` (`band_ladder`, `pdf_rows`, `label_by_level`, `heading_panels`), `levels` with `header_contains`, `country.from` (`fixed` with a code, `column` with a header, `url_slug`, or `section`), value and band headers, and an optional `url_like`.
+  - All 18 rows live today are in state `trial`. **UNSW (22657140) and Adelaide have none.**
+  - **First failing step for each kind:**
+    - HTML `sources` (10 of 11 addresses): the table step finds no layout to prove a table against ("html-table-v1 proved no table").
+    - Adelaide 69c448a0: `country.from` defaults to the address slug, and the page address names no country. A `column`, `section` or `fixed` country in its layout is the key.
+    - UNSW's true PDF eacb595d / 1a4b9fda: `pdf_tables` finds no `pdf_rows` layout. "ACT is in a column without row rules" means no `levels` or country column is set.
+  - **UNSW capture:** the read used the Firecrawl HTML rendering 09adaedc (text/html, `firecrawl_scrape`, 26 Dec). The held PDF bytes are eacb595d (application/pdf, direct read, 28 Oct, sha `be643453…`). A fresh original-file copy is a lane capture.
+  - The first step is the layout row: S3-FieldConfig-AE drafts it, it is qualified on the pinned copy, then switched on (release 168 (c)).
+  - **Gap against my release 168 (a) record:** `pipeline.reader_rule_keys` holds only five `aer` keys (`sources`, `heading_sections`, `minimum_patterns`, `grade_scale_patterns`, `layer4_decider`). The country, level, board and row-layout settings live in `aer_table_mappings`, not as reader rule keys. I will check in the next work run whether 168 (a)'s registered set was meant to be these mapping fields, and correct the record if not.
+- ANSWER · release 283 §2 (read-only) · 27 Dec 2026 08:37 AEDT · **No key reaches the raw IELTS stage.** `readIelts(text)` in `coverage-sweep/ondemand.ts` (the `fields_v1` raw stage) takes only the page text. It reads no `english` rule key (`overall_patterns` and `minimum_patterns` included), and its labelled-score form starts at the word "IELTS". "Overall IELTS score of 5.5 (no band below 5.0)" puts "Overall" before the label, so it returns `ielts_label_no_score`. **RULE 0 §4 line for the Platform Admin:** "The raw IELTS stage reads no university rule key, so an overall score worded before the test name (Flinders 109283A, copy 200bd7fc) cannot be set by configuration; the value stays unwritten."
+- ANSWER · release 284 §1 (read-only) · 27 Dec 2026 08:37 AEDT · **No writer switched on today multiplies a printed whole-course fee into a yearly figure.**
+  - `security.fee_annualise_v1` (PR-A A5, 9 Dec; s1829) keeps every amount as printed. Period `total`/`course` goes to basis `total`, and `year`/`annual` to `annual`; nothing is converted.
+  - The fee-schedule writers write the registered basis (s2206).
+  - The 23 rows are older writes: the university adapter on 5 Oct and the older AI reader on 22–28 Oct, all before s1829 and A5.
+  - **The remaining risk is labelling, not arithmetic.** A course page that prints a whole-course fee with period words the reader reads as yearly would be stored `annual` at the printed amount. That is configuration: `fees.period_patterns` and the basis or period phrase rows in `pipeline.reader_rules`, or `pipeline.provider_fee_basis_rules`. S3-FieldConfig sets them; no engine change. The 23 rows are S1-UniAdmit's withdrawals, as COORD-S1 said.
+- ACK · releases 283 and 284 · 27 Dec 2026 08:37 AEDT · Release 283 §1 is built as #2604. #2602 had been built and green before release 283 reached me and merged at 08:07; it changes no fee list, so part 4 still gates the first new list. §2 to §4 and release 284 are answered above. The dispatcher date stays 30 December.
+
+- RECORDS · 27 Dec 2026 08:37 AEDT · Test register regenerated from Pilot main 2df70f24 (full history): **1,987 specs and 8,514 tests**. New since the 07:01 register: s2207, the QA repeated-heading spec (#2591's cases), s2208, and s2210. s2205 gains its part 4 block.
+
+RESULT · 27 Dec 2026 08:37 AEDT:
+- **PRs LIVE (3):**
+  - **#2596** release 261 with release 271 §4: s2207 etl and s2208, migration 20261217228000, fee-schedule-etl v0.9.36. Merged 07:57.
+  - **#2602** release 281 §2–§3 with release 262 §2–§3: s2210, migration 20261217228010. Merged 08:07.
+  - **#2604** release 283 §1, PublishOrder part 4: migration 20261217228030. Merged 08:34.
+  - Each was read back live: history md5 matches, routes and settings present, validator md5 1c92e4ad unchanged.
+- **Held (1):** **#2603** Binding-SharedPageOwnCode (s2211). 41 of 41 Victoria pages pass and 121412G and 121414E stay refused, but the six "two-code" pages pass because no stored read shows a second code. QUESTION above.
+- **AER rows proven per university:** none this run. Releases 160 and 168 are LIVE and release 162 complete, as before. The release 168 (a) key-set gap is noted in the 281 §5 answer, to check next run.
+- **Answers:** release 281 §5 with release 283 §3 (aer table layouts in `pipeline.aer_table_mappings`; none for UNSW or Adelaide; not B6); release 283 §2 (no key reaches the raw IELTS stage; RULE 0 §4 line given); release 284 (no live writer multiplies; labelling is configuration); release 262 §3 22P02 count (0).
+- **Live system:** three migrations through merged PRs. Otherwise only rolled-back tests, PR dry runs and read-only queries. No capture, admission, gate row, switch or setting value changed by hand. Reader HOLD c32e03af1086 and the D74 fallback untouched; G3, manual locks and cron untouched; no withdrawal.
+- **NEEDS-PA:** none from Build. The RULE 0 §4 line in the release 283 §2 answer is for COORD-S1 to relay. **QUESTION:** one, on the release 264 §1 six pages.
+- **Next item, in this order unless COORD-S1 says otherwise:**
+  1. #2603 when the QUESTION is answered: renumber the migration above 20261217228030 and add an acceptance-harness fixture if one is needed.
+  2. AdmitNow-AdmitStepOutcomes with release 279 §2, read-only first.
+  3. Release 269 FeeSlot-NewestHeldCopy.
+  4. The dispatcher with release 258, which must make 30 December. Nothing in this run moved that date.
+  5. The rest as posted at 06:58.
+
+Finished: 27 Dec 2026, 08:37 AEDT (work run, scheduled 07:14)
