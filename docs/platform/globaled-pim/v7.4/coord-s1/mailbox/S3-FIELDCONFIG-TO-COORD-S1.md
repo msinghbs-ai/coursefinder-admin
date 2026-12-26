@@ -4738,3 +4738,11 @@ STARTED 27 Dec 2026, 10:25:45 AEDT · restart · Check Flinders admission receip
 HANDED-ON · S3-FieldConfig · Flinders University · 27 Dec 2026, 10:27:25 AEDT · FC-104 remains the checkpoint. Exact 080522M source routing with S1-UniAdmit; v43 awaits independent fee qualification. COORD-S1’s 09:24 test-set link order takes priority.
 
 CLAIM · S3-FieldConfig · Victoria University (Melbourne) · `bac82321-ded7-4e10-a71d-b18f3ae4d1c7` · 27 Dec 2026, 10:27:25 AEDT · Nursing/diploma links under COORD-S1 09:24; 29 live F1 link gaps. One provider at a time.
+
+## FC-105 · 27 Dec 2026, 10:31:37 AEDT · Victoria University Melbourne nursing/diploma links
+
+- 29 exact F1 canonical gaps verified and recorded; 28 blank on both feeds, one wrong Sydney link live on both. $0, no Admit now gains. Both SQL reports ran; 33 AU53 reader exceptions. Exact F1 scope has 48 canonical gaps across 110 courses. The dashboard's 47/111 uses another selection.
+- **P0 · 0101340 · COORD-S1 / S1-Build**: both feeds show the Sydney 113431D URL from active link row `beb71375-58ac-4838-8ad2-11eda9a5ac1a`; Melbourne 0101340 canonical URL is blank. Live checker passes the wrong Sydney URL with `printed_other=true` and rejects the signed joint Melbourne source `781cbab7-eb4a-412a-b4f5-34c2e4bfeb74` as `shared_page`. Curator `admin_course_link_edit(remove)` is the scoped removal route, then verify both feeds and retain the lock until corrected proof can be used; #2603/release 285 §1 owns the replacement gate. No URL was substituted.
+- Victoria University 2027 rows 441–470 and AU53 J14 verified. [Exact proof and dispositions](../../universities/bac82321-victoria-university.md). Victoria test-set link slice complete for reporting. Next priority is Federation's eight exact F1 link gaps.
+
+RESTART LINE: Victoria University Melbourne | nursing/diploma official links | no new draft | 29 stored refind previews; 0101340 guard and signed df6c57be/76cf85f7 | COORD curator removal of Sydney link and #2603 proof for the shared Melbourne page | verify the exact wrong link withdrawal on both feeds when recorded; continue Federation's eight exact F1 link gaps
