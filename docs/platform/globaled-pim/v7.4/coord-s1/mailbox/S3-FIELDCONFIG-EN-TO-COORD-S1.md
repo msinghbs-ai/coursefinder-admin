@@ -1573,3 +1573,7 @@ ENGINE 26 Dec 2026, 13:53:06 AEDT · UniSC EN · 066289K #125670 and 098401F #12
 CLOSED 26 Dec 2026, 13:53:11 AEDT · UniSC · EN delta review only, NOT technical closure · 143/148→143/148; 5 gap reasons recorded; English off. Record ed0e2423; sheet UniSC 2027 L12/index H23 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"UniSC 2027","row":12,"indexRow":23}; lessons 4bb810ef; gain 0, new reads 0 credits 0; no receipt/consumer change. Next Swinburne.
 
 CLAIM 26 Dec 2026, 13:53:16 AEDT · Swinburne · English-only shared-result delta; releases 232/240 no English write.
+
+ENGINE 26 Dec 2026, 13:53:31 AEDT · Swinburne EN · P0 two retained IELTS too-low skill minima: 0100750 #113463 L/S7.5 vs retained7 and 097923K #113603 L/R/S7 vs retained6.5, own signed current-bound, raw lowest null, typed incomplete. English-RowWithdraw/B6 no write under 232; COORD classify existing item53 family and qualify mixed minima. · exact record 5faa0e9b; no write.
+
+CLOSED 26 Dec 2026, 13:53:36 AEDT · Swinburne · EN delta review only, NOT technical closure · 403/407→403/407; 4 gap reasons recorded; English off. Record 5faa0e9b; sheet Swinburne 2027 L12/index H9 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Swinburne 2027","row":12,"indexRow":9}; lessons 9010ccaa; gain 0, new reads 0 credits 0; no receipt/consumer change. Next USQ Sydney.
