@@ -1754,3 +1754,5 @@ CLOSED 26 Dec 2026, 18:59:25 AEDT · La Trobe University · 55 distinct current 
 CLAIM 26 Dec 2026, 18:59:45 AEDT · University of Southern Queensland · English only · one current shared signed first-fill candidate among seven prior held gaps; verify prior reason and exact course scope.
 
 CLOSED 26 Dec 2026, 19:00:19 AEDT · UniSQ · 103177G current exact signed first-fill candidate 135307, same incomplete failure before gate, 7 gap reasons unchanged. Register L12/H44 verified; 0 gain. No duplicate engine request; existing B6 parity.
+
+CLAIM 26 Dec 2026, 19:00:29 AEDT · Monash University · English only · three current selected bound candidate overall differences among prior 14 gaps, compare retained conflicts before governed B6 route.
