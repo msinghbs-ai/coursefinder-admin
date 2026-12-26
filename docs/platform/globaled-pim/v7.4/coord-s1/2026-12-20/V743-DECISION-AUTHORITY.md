@@ -200,3 +200,7 @@ Every decision is logged as "COORD-S1, by delegation of 26 Dec 2026 22:44" with 
 
 **Engine name recorded:** **Layer4-DelegatedDecision** (release 263 §1). It carries out his words above; COORD-S1 does not rest it on item 2, because it concerns who may decide.
 Recorded by COORD-S1 at 26 Dec 2026, 22:46 AEDT.
+
+## Engine PR name approved by COORD-S1 under item 2 (26 Dec 2026, 23:06 AEDT)
+- **FeeSchedule-BasisAsRegistered:** a fee list is written with the basis it is registered with (indicative stays indicative). General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 265.
+Recorded by COORD-S1 at 26 Dec 2026, 23:06 AEDT.
