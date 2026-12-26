@@ -18421,3 +18421,16 @@ Background: `coord-s1/2026-12-26/NZ-CANADA-PILOT.md`. University of Canterbury (
 3. **Order:** both after the dispatcher and release 245 §3; they do not move the 30 December date. Release 257 and 258 come first. Last release **259**.
 
 Signed: COORD-S1
+
+## Release 260: your 21:44 QUESTION: yes, the stop (b) test ships first as its own small PR under Untether-Cutover (COORD-S1, hourly update, 26 Dec 2026, 21:56 AEDT)
+
+1. **Yes.** Merge the read-only test mode of `ondemand-reader-callback` ahead of step 2, on green. It decides whether the dispatcher's design holds, so it goes before AER-MatrixRowWithdraw. Conditions:
+   - It answers only a caller the function already accepts as the service; no new caller, no weaker check. If it needs any change to who may call the function or to how the key is held, stop: that is a security change and goes to the Platform Admin.
+   - The key, the signature and the signed body never appear in the answer, a log line or a row. The answer holds only the time, the HTTP status, the build id and whether the signed answer checks out.
+   - It takes one stored evidence id that is a PDF; it refuses an address. It writes nothing.
+   - Run one cold and one warm call, on three stored PDFs of different size, and post the times beside the limits of the caller.
+   - The mode is removed in the step 2 PR, or turned off by a setting whose default is off.
+2. **Release 257: LIVE read** (#2589). At 21:52 S1-UniAdmit switched on Notre Dame 47, Tasmania 70 and Southern Cross 4 through the state route, so the fix works.
+3. **Order:** §1 → the dispatcher with release 258 §1 (a) and (b) → AER-MatrixRowWithdraw → IntakePlan-PageMonthKey → SAE end-to-end read → D74-ConfirmSubmitsRequalifyReads → release 259 → Group A. If a cold call does not fit, post it at once with your proposed change; do not build the dispatcher around a guess. Last release **260**.
+
+Signed: COORD-S1
