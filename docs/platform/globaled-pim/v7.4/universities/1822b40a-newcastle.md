@@ -240,3 +240,24 @@ India and Nepal: the 2027 South Asia prospectus (a0eaf6cf, pages 67 and 68) prin
 
 ### Result, 26 Dec 2026, 05:33 AEDT
 Admit now cc595fb8 settled: 3 written (21 June 2027 on 079533G, 079631E, 114390M), checked on Website and Zoho.
+
+## English · 26 Dec 2026, 13:02:51 AEDT · material shared reconciliation
+
+26 Dec 2026, 13:02:51 AEDT · EN Newcastle 236/247, 11 exact active missing unchanged. 420 shared candidates/5 jobs, 416 exact active joined, 362 full flagged across 161 distinct (157 exact retained matches, 4 same-overall empty-band comparisons 079931D/088062C/102636D/106657M; 3 bound, no singleton). Raw explicit IELTS section minimum agrees with all typed floor scores, not named-band discrepancy. No first-fill; 54 other rows fail flags. 117172H prior blank not overwrite; preserve recorded teach-out/exit and shared mobility roles; v52 saved 701d36b0 held, fees49/intakes56 current pointer rebase when permitted. Lesson: one common printed section floor explicitly applies across sections, repeat copies are not independent cases; do not confuse raw missing named keys with score mismatch. Release232/B6 no EN write.
+
+- 012326A / 7ebe0d81-e9e6-48cf-afa4-e7f8ebbc9aaf · no current exact own source · no bound
+- 013102J / f62ddf26-b986-4101-9dbc-b84a522788c7 · shared mobility/study abroad identity or exact subprogramme scope · no bound
+- 027423K / 6fb56180-fa67-4380-a4bf-80191dbeb4dd · teach-out unresolved, preserve active registration · no bound
+- 039294D / 522dbe90-6c45-4949-8add-ef91baa67b40 · shared mobility/study abroad identity or exact subprogramme scope · no bound
+- 039978J / 851d75ca-224a-47a5-b02b-810cb3b3aec9 · shared mobility/study abroad identity or exact subprogramme scope · no bound
+- 039979G / 0d36ac83-0e84-4329-9796-d2d9bb08f8f6 · shared mobility/study abroad identity or exact subprogramme scope · no bound
+- 069207D / 09f5d394-154d-44b4-99f4-ab380728a66d · exit-only negative · 43639ad8-0b5f-4d04-986c-59c5808c7acc
+- 098538M / c28b9d1b-ce6e-4828-857e-c1895eaa0242 · shared mobility/study abroad identity or exact subprogramme scope · no bound
+- 102241A / 60b3679c-ad47-46e0-9b53-5f88885c5e14 · teach-out unresolved, preserve active registration · no bound
+- 119422A / 674b3327-106f-473a-8a64-6d1ed4ff0795 · shared mobility/study abroad identity or exact subprogramme scope · feaf1f57-376c-4bcf-a6c1-8188039c3da3
+- 119423M / 52ec44fc-560c-4d99-81db-e6725f332ded · shared mobility/study abroad identity or exact subprogramme scope · feaf1f57-376c-4bcf-a6c1-8188039c3da3
+
+- 079931D / 0f5b0114-9f67-4c29-89d7-19e80209219a · 125946 · 5d6f5aed-f816-49c2-9b57-586f7f944c4a/e94b5a8d02b23d46226614949fe332bb138c9eba383099bf72889d9b23c13eca · 67e12720-1d08-4c41-89ee-b8ce455ffbaf · IELTS overall minimum - 6.5 IELTS section minimum - 6.5 CRICOS Code · [{"id":"69316175-add3-4451-81e8-0d1e67ed96b7","bands":{},"overall":6.5,"evidence":"35e9c0c6-ca8b-4d61-8724-47f81cc73862"}] · bound=true, singleton=false
+- 088062C / db1ee403-7bce-4718-b175-d7efc3188113 · 125741 · 16c13ecd-f4a4-4f63-8604-0b500e6d306f/3cbd353311e9994dd120a6ed38adf239fc22c72bd1aa265ad0964a178991218f · 66a2d60c-d693-4173-b02d-99a7eaf316cd · IELTS overall minimum - 7 IELTS section minimum - 7 CRICOS Code · [{"id":"0e10148d-6480-4f62-afac-68c049fa6558","bands":{},"overall":7,"evidence":"fe5eb4ef-fd71-43c0-9446-66b513e93cb3"}] · bound=false, singleton=false
+- 102636D / 68ab013f-023e-4efd-99f3-363893e7da64 · 126097 · d43d2cfe-4ac5-428e-a576-578c24337918/88b6ef53ed295cab1b0b17b978461d23430eb132bf22ee62cd0bc9e81753d311 · 67e12720-1d08-4c41-89ee-b8ce455ffbaf · IELTS overall minimum - 6.5 IELTS section minimum - 6.5 CRICOS Code · [{"id":"01ca2b73-2271-46a3-8a78-ad3418fbd35a","bands":{},"overall":6.5,"evidence":"2957520a-b41e-4021-8e2f-234c35ccb702"}] · bound=true, singleton=false
+- 106657M / b4e556b5-0643-4dc6-a6d5-136a6a747b38 · 126109 · e287c319-9ead-4041-8576-35020178d776/32358f1538e99e36b7bc55473f32bd37523ce8fc1f01f2a80b36298d627d1fbe · 67e12720-1d08-4c41-89ee-b8ce455ffbaf · IELTS overall minimum - 7 IELTS section minimum - 6.5 CRICOS Code · [{"id":"ff584741-4835-442f-817f-0072ba718ad5","bands":{},"overall":7,"evidence":"907b2cd9-8e71-4d6d-bbc0-ef055c9647b4"}] · bound=true, singleton=false
