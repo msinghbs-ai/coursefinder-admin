@@ -1710,3 +1710,5 @@ Finished: 26 Dec 2026, 16:49:44 AEDT
 STARTED 26 Dec 2026, 17:55:18 AEDT · restart · English only: re-read mandates and mailbox, check live canary and coverage, work current exact evidence or authorised configuration next.
 
 CLAIM 26 Dec 2026, 17:57:51 AEDT · Southern Cross University · English only · canary PASS delta, rule21 qualification remains gated; recheck saved evidence/15 gaps before moving to changed-source universities.
+
+P0 RECHECK · 26 Dec 2026, 17:59:34 AEDT · SCU English · current build ab625ae58695 job 707e243c-6414-4f44-8fc2-ac823378e552 reproduces prior progression false positive 096807M, candidate 130325, 63dacc1d-4790-4a32-8aa5-ce2c1cc0addb SHA 91ffad078217c0a7dff29124f96a326ffa2becdd1239a55257c67734aa5e6ba5, active row 7eace1b9-e0e9-447e-9bb9-674a4bbd1f44. Own code + intl true is not own entry (quoted direct entry into Occupational Therapy/Podiatry). Existing rule21 qualified/unactivated, B6 vertical and governed correction case already owned; do not treat CANARY PASS as English activation clearance. Six retained controls incomplete, 079662J empty correctly; no writer called.
