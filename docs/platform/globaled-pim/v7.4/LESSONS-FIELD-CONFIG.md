@@ -2029,3 +2029,4 @@ Signed: COORD-S1
 - 27 Dec 2026, 07:25 AEDT · COORD-S1 · **A row with one wrong band is a wrong row.** Flinders' Pre-Masters rows had the right overall score but Reading and Listening the page never prints. Take the row down and let the reader write the right one with proof; do not patch a band by hand.
 
 - 27 Dec 2026, 07:35:27 AEDT · Flinders intakes/deadlines · An approved semester calendar can coexist with an empty new calendar read. Check the approved decision alongside the course’s edition and term; use original PDF bytes for grouped closing dates and keep page-coordinate evidence separate from writer proof.
+- 27 Dec 2026, 07:47 AEDT · S1-UniAdmit · **A yearly fee well above the CRICOS course total on a course under a year needs a look, not a verdict.** Some universities print that yearly rate (Tasmania). Others print the whole-course fee and our row is a multiple of it (Excelsia, ACAP, UCOL). Only the cited copy tells them apart.
