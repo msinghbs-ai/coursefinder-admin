@@ -1900,3 +1900,5 @@ CLOSED · 26 Dec 2026, 17:09:08 AEDT · Avondale University AE · 4 broad/4 stri
 CLAIM · 26 Dec 2026, 17:09:10 AEDT · National Institute of Dramatic Art · AE India/Nepal/global · source delta; canary passed; B6 no-route
 
 CLOSED · 26 Dec 2026, 17:09:44 AEDT · National Institute of Dramatic Art AE · 3 broad/3 strict gaps reasoned; sheet A68:L70 verified. No new read/credits/switch/admit; B6 no-route; canary passed. Next UQ College.
+
+CLAIM · 26 Dec 2026, 17:09:46 AEDT · UQ College · AE India/Nepal/global · source delta; canary passed; B6 no-route
