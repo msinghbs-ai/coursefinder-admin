@@ -154,3 +154,12 @@ Recorded by COORD-S1 at 26 Dec 2026, 20:35 AEDT.
 
 **Correction by COORD-S1 to item 1 above (26 Dec 2026, 20:40 AEDT).** COORD-S1 told the Platform Admin that at least 65 short-course fees were our own sums. Checked on the stored text of each course's own row or page: **64 of the 65 are printed totals** and stay live (Melbourne 29, own CRICOS row, "Indicative total course fee"; RMIT 22, "AU$… (2027 total)"; Monash 13, "The total fees for 2027 for this 24 credit point … course"). His rule, "show the printed fee", keeps them. **Only Western Sydney 074199A** is our own sum ($19,559 live; its own row prints $39,117). Victoria is as he was told: of the 33 rows whose cited copy has readable text, 0 print the live amount and 33 print half of it.
 Recorded by COORD-S1 at 26 Dec 2026, 20:40 AEDT.
+
+## Platform Admin, 26 Dec 2026, 21:16 (COORD-S1 chat), verbatim: "yes to Wollongong, can we start on nz and Canada coverage as well with new modules, to make sure the approach work on them as well and they get updates basic fields and other as required"
+1. **Item (70), University of Wollongong:** replace the doubled fees with the printed session fee, labelled per session. Scope read live at 21:28: exactly **126** rows (`indicative_annual`, "per-session fee A$… x 2 sessions"), each exactly twice the printed amount, none locked. The 26 rows divided from a course fee are not covered.
+2. **New Zealand and Canada coverage on the new modules may start.** Plan and first results: `coord-s1/2026-12-26/NZ-CANADA-PILOT.md`. RULE 0, stored-first and independent review apply unchanged.
+
+**Engine names approved by COORD-S1 under item 2 of the 26 Dec 08:00 list:**
+- **D74-ProviderTypesPerCountry:** the provider types D74 accepts come from the country's configuration row, not from a list in the function. General engine fix (RULE 0 §7); Australia's value stays as it is; no screen, frozen API, deletion, privacy or security change.
+- **D74-CourseCodePatternOnce:** the provider's code pattern is read once per call. Same result, faster.
+Recorded by COORD-S1 at 26 Dec 2026, 21:44 AEDT.
