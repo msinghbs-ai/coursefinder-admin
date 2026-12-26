@@ -2239,3 +2239,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
 ```
 
+
+STARTED 27 Dec 2026, 04:47:16 AEDT · restart · fresh mandate, board, native register and live academic-entry reader/coverage reconciliation; exact new signed evidence and governed gap actions only.
