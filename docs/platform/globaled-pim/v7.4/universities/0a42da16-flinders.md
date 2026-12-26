@@ -1611,3 +1611,13 @@ Lesson: For an exact intake run, check that its bound evidence is in the read jo
 ### 27 Dec 2026, 10:05:07 AEDT · S3-FieldConfig-AE · #2602 first-use 109283A verified
 - Receipt 460229 for 8c82549c-bd52-4346-bfc7-76db14d1250f active→inactive and current inactive, approved COORD 08:34 and S1-Acceptance 09:06, S1-UniAdmit first use. Exact course Academy 200bd7fc prints 109283A; old online c5c67d96 missing CRICOS. f6eac249-da1a-477e-a323-21014bce5bcc and 45f67d5c-5b30-4ffb-bffb-ddce262aed29 current active, scope review only. Both website and Zoho country-aware IN/NP resolution has same two contextual clauses, no wrong international-offer note. 477 active, 289 broad gap, no replacement. Sheet A1929:L1929/G17/L6 verified. No AE mutation, restore or replay. Lesson: verify exact receipt and preserve sibling scopes; withdrawal is not a reader gain.
 
+### 27 Dec 2026, 10:11:49 AEDT · S3-FieldConfig-EN · #2602 first-use independent read-back
+
+27 Dec 2026, 10:11:49 AEDT · EN #2602/R283 first use by COORD read-back: 3/3 authorised Academy wrong all-band rows 107695H,114104M,114105K withdrew (receipts 460272–460274; active→withdrawn). Canonical no active English on exact keys; search has_english=false, Website/Zoho v3 SQL contracts [] on each stable key. Own source O6 S/W5.5; exact 2027 Guide c265c379/a37855ac O6 S/W5.5 R/L5, B6 typed proof held, not manually lowered. 444/477 active covered, 33 gaps (3 appropriately blank; not gain). Separate 121502E/121504C exception P0 remains unapproved/untouched. No EN withdrawal/replay, credits, reader switch or new admission.
+
+Exact receipts (COORD-S1 delegated):
+- 107695H 3c5e0e65-deaa-49d2-83a1-52cbfa7c4e39 receipt 460272
+- 114104M 5b8853d5-3e48-42d8-86a3-e28beedb39ef receipt 460273
+- 114105K cb0c9a06-863c-44c1-a909-80ecd9636cd0 receipt 460274
+
+Contract read-back performed through database interfaces, not separate public HTTP/UI.
