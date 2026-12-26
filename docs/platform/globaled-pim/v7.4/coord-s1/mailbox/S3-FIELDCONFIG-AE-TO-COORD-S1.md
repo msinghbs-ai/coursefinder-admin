@@ -1856,3 +1856,5 @@ CLAIM · 26 Dec 2026, 17:00:22 AEDT · University of Southern Queensland · AE I
 CLOSED · 26 Dec 2026, 17:01:31 AEDT · UniSQ AE · 37 broad/39 strict gaps; all scopes reasoned, signed South Asia JSON 6738b5e7/ee221f30 verifies source branches, ISC grade label ambiguous; Reader-JsonRows + B6 still not LIVE. 10 strict-gap pins reviewed, 0 credits/read/switch/admit; sheet A239:L274. Next JCU.
 
 CLAIM · 26 Dec 2026, 17:01:37 AEDT · James Cook University · AE India/Nepal/global · read-only delta; CANARY HOLD
+
+CLOSED · 26 Dec 2026, 17:02:32 AEDT · JCU AE · 35 broad/39 strict gaps reasoned; 3 pins inspected, no selected signed calculator result, B6 no-route / CANARY. Sheet A968:L979 verified. 0 new read/credit/switch/admit. Next Alphacrucis.
