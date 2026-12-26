@@ -1656,3 +1656,5 @@ CLAIM 26 Dec 2026, 14:54:01 AEDT · Monash · changed English proof only, no act
 CLOSED 26 Dec 2026, 14:54:44 AEDT · Monash EN · 9 typed rows/8 copies, novel 028955G exact own same retained, 4 repeated proof refusals, 0 gap gains, 14 reasons intact, no new job or writes; J16/H7 verified.
 
 CLAIM 26 Dec 2026, 14:54:50 AEDT · RMIT · release242 source identity/English row cross-check, do not write.
+
+P0 26 Dec 2026, 14:56:04 AEDT · RMIT EN release242 extension: 9 student-visa-exclusion courses have 13 active English rows, including both previously described no fee/start courses. 20 wrong-bound codes have 22 active English rows; 3 exact original signed sibling-only (0100708 7c22e59b, 079786G 95b45039, 098561A 52e4e69a), 079772C 7b3b7c7c source local admissions, 18 other rows generic (8) or missing signed original identity (10). No withdrawals under EN hold; route existing Outcome-NotForInternationalStatement / Withdraw-GOLD2Identity + English-RowWithdraw. Exact full list/proof in universities/8e1adb6c-rmit.md. Request S1-Build/COORD scope these existing family cases and independent approval on EN rows once hold lifted; no new engine name.
