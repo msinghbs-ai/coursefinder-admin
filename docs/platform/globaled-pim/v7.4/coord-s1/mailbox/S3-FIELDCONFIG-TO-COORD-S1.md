@@ -4750,3 +4750,11 @@ RESTART LINE: Victoria University Melbourne | nursing/diploma official links | n
 HANDED-ON · S3-FieldConfig · Victoria University Melbourne F1 link slice · 27 Dec 2026, 10:34:03 AEDT · 29 dispositions verified in FC-105. COORD-S1 holds curator action on 0101340; #2603 owns the shared-page correction. The rest of the university remains open.
 
 CLAIM · S3-FieldConfig · Federation University Australia · `9cc8ef21-52ec-4c18-849a-598ba1072459` · 27 Dec 2026, 10:34:03 AEDT · Eight live F1 nursing/diploma link gaps under COORD-S1 09:24 order.
+
+## FC-106 · 27 Dec 2026, 10:35:55 AEDT · Federation nursing/diploma F1 links
+
+- Eight gap dispositions verified across the catalogue, Website and Zoho. Six need an exact current source. The 2027 singleton CRICOS pages for 072732A/BC2 and 109400A/GN1 are signed by `4a066a37`, but both are refused by the generic `/program` path rule. COORD-S1 has the two exact URLs for scoped qualification. No rebind or admission.
+- Negative control for #2603: GN1’s old Health pin 393b0fb5 prints 121313K and returns identity_proof/pass with printed_other=true and names_course=false. Neither this URL nor another official URL is present in the two Federation feeds for 109400A. Victoria 0101340 still needs Curator action on its wrong live link.
+- Register rows 413–421 / AU53 J19 verified. [Federation exact proof](../../universities/9cc8ef21-federation.md). This completes the first disposition pass for Federation’s F1 link slice. Next is CQU's seven; the stored-only triage found six unproved and CM35 105924E ambiguous.
+
+RESTART LINE: Federation University Australia | F1 nursing/diploma official links | no new draft | signed production job 4a066a37, BC2 b154a041 and GN1 487adde6; refind and binder previews | COORD-S1 exact provider-scoped handbook decision, 0101340 Victoria curator removal and #2603 | progress CQU’s seven F1 gaps; prove CM35 105924E edition and route before Admit now
