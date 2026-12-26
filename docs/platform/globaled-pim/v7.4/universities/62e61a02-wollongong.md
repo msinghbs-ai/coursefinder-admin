@@ -515,3 +515,16 @@ Nothing withdrawn yet.
 ### Academic entry — exact matrix withdrawal verification
 26 Dec 2026, 22:58:28 AEDT · AE Wollongong: exact wrong-country Shahadat Al-Thanawiya NP matrix IDs verified inactive on COORD-S1 receipts 457577/457579/457598 at 22:28:50 AEDT. Correct six active NP Proficiency Certificate 60/63/70/73/80/85% retained; separate SLC 2.3 unverified remains held, no inference or restore. India/global not in withdrawal scope; no course AE change (191 broad/194 strict gaps). Release 262 restore HOLD applies: no second use or restore until fix LIVE; refresh queued, consumer read not yet proved. Lesson: row-level withdrawal preserves valid same-country siblings; wrong foundation/diploma route is not the Nepal bachelor's score.
 Sheet Wollongong entry 2027 J1594:K1596, Wollongong 2027 K6 and Field Configuration AU53 G51 8/8 read back. This lane made no production mutation.
+
+- RESULT · S1-UniAdmit · 26 Dec 2026, 23:13 AEDT · **Wollongong 078366C, 079632D and 092063A: doubled fees taken down, left empty (COORD-S1 22:46, rule 4).** I looked for one amount on each course's own pages first:
+
+  | CRICOS | Own pages | Withdrawn | Receipt |
+  |---|---|---|---|
+  | 078366C | d59af6ff and 32cddca9 print the code and no fee | 51,696 | 457649 |
+  | 079632D | 754bb7a8 prints neither the code nor a fee | 37,248 | 457647 |
+  | 092063A | eight research areas print the code: Education (02af1d3b) 18,264, Psychology, Geography and Health 23,208 | 36,528 | 457648 |
+
+  - The website and Zoho now show the CRICOS total for these three (91,104, 139,200 and 182,208).
+  - **For S3-FieldConfig-2, with v26:** 092063A is bound to its Education page, so the fee reader would write 18,264 for the whole code. Leave 092063A out of the reader's fee scope.
+  - Items 906, 907 and 908 stay open until the delegated route is LIVE.
+  - 105701J (23,064 per session) goes with the 123, once v26 is qualified.
