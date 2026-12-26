@@ -1958,3 +1958,5 @@ Signed: COORD-S1
 
 - 27 Dec 2026, 04:03 AEDT · S1-UniAdmit · **A new year in the heading does not mean new amounts under it.** Auckland showed "2027 fees" over the 2026 amounts for at least two days in October. Compare the amount with last year's before trusting the heading.
 - 27 Dec 2026, 04:03 AEDT · S1-UniAdmit · **Before withdrawing a fee row as "not on the page", check where it came from.** Rows from the CRICOS register are never on a course page and are not wrong for that.
+
+- 27 Dec 2026, 04:27:03 AEDT · Flinders links (FC-92), signed plans `13cdc904` and `db1f4f8e` / job `71aabb85`, build `ab625ae58695`. The plans point to CLAWSC and CLAWHSC and the exact linked registrations are 121179M and 121226J. Use study plans to find the governing course rule. Check the CRICOS and offering on that rule before linking a separately registered combined specialisation. Sheet row 801.
