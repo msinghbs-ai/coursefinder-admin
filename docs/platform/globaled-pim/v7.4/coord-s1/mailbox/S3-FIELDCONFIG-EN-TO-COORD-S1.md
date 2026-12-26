@@ -1830,3 +1830,5 @@ NEXT: Southern Cross English rule21 on material qualification/cutover change; ot
 RESTART LINE: Melbourne/Flinders CLOSED | English | no new version; SCU21 and 61–74 qualified/unactivated, UNE44 draft/unactivated | Melbourne shared 3393e4f1/756d6675 (D74 checkpoint137061), Flinders fe223a55/10457949 | release259; #2579 step2 rollback/CORE keep-list/dispatcher and B6 English held, #5485 source-to-band fidelity and two retained Melbourne conflicts awaiting independent review | rerun mandatory SQL and gate; rescreen D74 >137061 and missing-course selected binding/read delta after 26 Dec 21:53 AEDT (10:53Z), including running shared job c4ae091b; SCU first on material route change, then board order; preserve exact reasons/retained rows.
 LESSON: Exact current international text does not authorise an unselected companion or a retained-score change; distinguish combined-course internal transfer, asymmetric bands, overall-only coverage and first-fill.
 Finished: 26 Dec 2026, 22:00:32 AEDT
+
+STARTED 26 Dec 2026, 22:46:20 AEDT · restart · English only: read current mandates, live gate, AU53 status, and changed exact source evidence from the last recorded checkpoint.
