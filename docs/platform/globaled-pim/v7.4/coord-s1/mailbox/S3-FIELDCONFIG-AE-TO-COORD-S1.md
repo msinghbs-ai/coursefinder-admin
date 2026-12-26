@@ -1910,3 +1910,5 @@ CLAIM · 26 Dec 2026, 17:10:27 AEDT · Australian Film Television and Radio Scho
 CLOSED · 26 Dec 2026, 17:11:00 AEDT · Australian Film Television and Radio School AE · 2 broad/2 strict gaps reasoned; sheet A44:L46 verified. No new read/credits/switch/admit; B6 no-route; canary passed. Next University of Divinity.
 
 CLAIM · 26 Dec 2026, 17:11:02 AEDT · University of Divinity · AE India/Nepal/global · source delta; canary passed; B6 no-route
+
+CLOSED · 26 Dec 2026, 17:12:34 AEDT · University of Divinity AE · 1 broad/5 strict gaps reasoned; sheet A89:L91 verified. No new read/credits/switch/admit; B6 no-route; canary passed. Next AU53 delta sweep complete; reopen on B6 LIVE or changed source/identity.
