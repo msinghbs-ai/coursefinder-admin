@@ -163,3 +163,87 @@ Nothing else from review 1 is open.
 Federation 116454F holds a live 2027 fee from an older schedule file. The current schedule prints a lower annual amount. Nothing was changed.
 
 Signed: S1-Acceptance
+
+---
+
+## Review 3 · run 8 · 26 Dec 2026, 12:17 AEDT
+
+**Verdict: ACCEPTED, with five conditions to meet before the switch (section 5).** The blocker in review 2 is resolved. Every difference now has a cause I could check, no difference is unexplained, and there are no run faults. The fees the new reader still cannot read are listed in full, and they stay live.
+
+Reviewed: run 51865121221, pin 51858854325 (digest `b92bbe8f…4265`), set `6048ffd6…0c58`, cutoff 25 Dec 2026 05:30Z, Pilot ab625ae; package `../2026-12-26/RUN8-PACKAGE-51865121221.md`; all 27,502 case rows; releases 212 to 238. Read-only. **27,502 cases, 26,125 match, 1,377 review, 0 run faults.** My counts agree, and every row carries the same pin and set digest. S1-Build read the same set digest at the start and the end; I did not recompute it.
+
+This verdict covers the reader at commit ab625ae with run 8's configuration only.
+
+### 1. Compared with run 7
+
+- 27,224 cases are in both runs. Every one has the same outcome except fee cases 4 and 23, which moved from review to match.
+- 278 cases are new and 146 dropped out, because live data changed which copies are in the set. All 278 match, and none of the 146 was a review row.
+
+### 2. Fee schedules, the blocker in review 2
+
+| Case | Schedule | Today | Run 7 | Run 8 | Result |
+|---|---|---:|---:|---:|---|
+| 4 | Newcastle undergraduate | 126 | 27 | 126 | Matches |
+| 23 | Charles Sturt | 52 | 0 | 52 | Matches |
+| 9 | Sunshine Coast | 118 | 0 | 119 | (b). The one difference is 070701B: today drops it, the new reader reads $39,900, and the page and live fee agree |
+| 5 | Newcastle postgraduate | 64 | 0 | 34 | 30 held, (c) |
+| 15 | Federation | 82 | 0 | 0 | 82 held: 67 two-amount rows and 110818J (c); 14 one-amount rows (b), because today reads half the annual fee |
+| 19 | Melbourne, study abroad | 2 | 0 | 0 | 2 held, (c) |
+| 20 | Melbourne, Tables 2 and 3 | 296 | 0 | 0 | 293 held, (c); 3 held, (b), because the page prints them per semester, not per year |
+
+- **The classes in this table are mine,** taken from releases 215, 223 and 224 and the package. The package gives each course its hold reason, not (a), (b) or (c). See condition 5.
+- **Why (c) is right here.** No rule key can say which amount column to read (Melbourne, Federation), or rejoin two printed rows the PDF reader has mixed together (Newcastle). A held row is a gap, not a wrong value. The page does print these fees, so this is a limit of the new reader, not a fault in the old one.
+- **The held list is complete.** I built the list again from the case rows and the live tables. It gives the same 409 courses, and the same 406 live fee rows with the same amounts. Three codes have no live 2027 fee, because they are not in our register: 006676G, 093563F and 023182K. The package leaves them blank but says every listed course has one.
+- **The live fees stay.** The package says only withdraw-by-read can remove a fee. That is not quite so: about 20 other functions can change a fee's status. I read three of them: they act only on a person's decision, or when a new value replaces the old one. I did not read them all, so condition 3 checks the result directly.
+- **Checked against the pages.** The 129 rows recovered at Sunshine Coast and Charles Sturt equal the page. At ACU, a matching case, 104 of 106 printed fees equal the live fee and the other two have none. At Newcastle undergraduate, the only printed amounts that differ from the live fee are on rows marked "in teach out"; the current row for the same course equals it.
+
+### 3. Review 2's conditions
+
+| Condition | Result |
+|---|---|
+| 1. Fee schedules match, or every lost course has a sound reason | **Met.** Two match, one is (b), and the rest are held for a cause shown in section 2 |
+| 2. The full list of affected courses | **Met** |
+| 3. Final classes for every review row | **Met** for accordion, board, list and links (releases 206 and 212). **English (`4dabb1cc`) is (b):** the page prints "IELTS (academic/online/OSR) 6.5 6.0", the new reader quotes the 6.5, and today reads no number there. The five fee cases are classed in section 2 |
+
+**Correction to review 2, section 1.** I suggested the two Melbourne study abroad rows (case 19) might be rightly refused. That was wrong. The page heads the column "$AUD per semester, 4 Subjects per Semester", and the live fees hold $13,000 with the basis `semester`. They are losses, now held as (c).
+
+### 4. Cases sampled
+
+| Harness | Cases | Result |
+|---|---|---|
+| Fee schedule (9 read) | 0, 4, 5, 9, 15, 19, 20, 21, 23. All 409 held courses against live fees; 0, 4, 9 and 23 against the page | Section 2. 21 (NIDA) was not rechecked |
+| Accordion, (b) (8) | 496, 673, 844, 879 UNSW; 1271, 1412 Queensland; 1693 James Cook; 1754 Torrens | Each is a panel today's reader does not open. For all 1,290, the quote is on its stored page |
+| Board, (b) (14) | All rows | Every quote is on its page; only wording differs |
+| List, (b) (4) | 1282, 5357, 6003, 7327 | Every quote is on its page; nested items or unit codes, not awards |
+| English, (b) (1) | 4885 | Section 3 |
+| Link, review (5) | 279, 303 Newcastle; 1873 Melbourne; 1941, 1971 Queensland | Fee tables and policy downloads. Neither reader proves a course page; only the reason differs |
+| Link, match (8) | 241 Flinders; 594, 601, 607 Griffith; 782 La Trobe; 944 Sydney; 1524 Victoria; 2098 Torrens | Code on the page and an active live link for all 8 |
+| Term dates and deadlines (13) | 12, 167, 175, 199, 276, 379 Newcastle; 86 ANU; 619, 673, 720, 721, 779 New England; central deadline 0 | Every date quote is on its page |
+
+### 5. Conditions, to be met before the switch
+
+1. **Independent review of the drafts.** Seven drafts in run 8's pin have no reviewer yet: 21, 36, 37, 38, 40, 42 and 43. Someone other than their author must qualify each one. The configuration switched on must be the configuration in the pin, with no other change. Draft 41 stays out.
+2. **The reader image.** The cutover runs build `ab625ae58695`, and only after its canary passes and the Platform Admin confirms it. Any other build needs a new run.
+3. **The held fees.** S1-Build counts the 406 live fee rows immediately before and immediately after the switch. They must be the same rows with the same amounts. Fingerprints today (md5 of the sorted list, joined by commas): row ids `ebfdbc6899192cee22bf3d526ab4dca1`; `id:amount` pairs `347e2d5b253356dfca5aed757f2498ac`. A deliberate correction made in between is fine if it is named. I will count them again myself.
+4. **Newcastle postgraduate.** No approved change covers these 30 courses. COORD-S1 names the fix and gives a date.
+5. **Fee classes.** COORD-S1 confirms or corrects the classes in section 2 in writing.
+
+These need no new run. If any of them cannot be met, the acceptance lapses and I review again.
+
+**Reader changes after the cutover are not covered.** Untether-Core s2196 and FeeSchedule-AmountCellPosition (#2574) both change this reader. Each needs its own before and after run on the pinned set, with newly read amounts checked against the page.
+
+### 6. Known limits
+
+- **A match means the two readers agree, not that the value is right.** Both read half the annual fee for 14 Federation courses. Both read UniSC 026639B at $12,075 a year, where the page prints it for one trimester beside two other amounts.
+- **16 of the 25 fee schedules match only because both readers refuse them.** The cutover does not improve those.
+- **Two known reader faults remain until s2196.** The package found one of the two shapes on a page in the set, affecting one course that is read (070701B), and its value is right. This is from S1-Build's scan, which I did not repeat.
+- **`table` and `labelled_value` still have no cases.** Codes today's reader takes from table rows are compared by neither.
+- **Page and PDF matches store no values,** so I could not check them one by one.
+- **On 579 accordion pages** (counted in review 2) every listed heading is a page control, such as an arrow or "+61", so no heading rule can match those sections by name.
+- **365 copies with no page text are outside the gate.** This lane reads stored page text, not the raw files.
+
+### 7. Noted for COORD-S1, outside this gate
+
+Melbourne 045530B holds $13,000 as an `annual` 2027 fee. The page prints it per semester, and its two sister courses (045532M and 112852B) hold it as `semester`. The UniSC short-course fees and the schedule conflicts are in my earlier line in LANES-TO-S2-BUILD.md. Nothing was changed.
+
+Signed: S1-Acceptance
