@@ -4518,3 +4518,11 @@ Signed: COORD-S1
   - **Needs Platform Admin:** (16) Macquarie's network setting; (56) the blind-test sign-in; (75) raw IELTS stage RULE 0 §4 line (unchanged). Not sent: #2603 literals entry (configuration route chosen). **New PR name for his list:** AdmitNow-SavingsRefresh (approved by COORD-S1).
 Signed: COORD-S1
 Finished: 27 Dec 2026, 10:35:53 AEDT · COORD-S1 hourly run (Flinders English 9 wrong default rows withdrawn by COORD-S1, receipts 460465 to 460473, 1c17f922 kept, read back; release 288: #2603 by configuration with a one-code test, NEEDS-PA not sent; page furniture and the checked companion inside the part 5 PR; AdmitNow-SavingsRefresh approved; four read-only lines; lane answers: the 38, Tasmania's two and Global Leadership's two withdraw, QUESTION 56 yes for year and whole-course fees only, student cases step 2 starts; UNSW unchanged; 0 values written, 9 withdrawn; no on-demand window; 3 lessons; records #5870 STARTED and #5872 merged 7d3b6b9 (rebased over FC-105 and S1-UniAdmit 10:23) and read back against main)
+- **27 Dec 2026, 10:53 AEDT · COORD-S1 mailbox run** (scheduled 10:49; hourly 10:19 Finished 10:35:53, so the full mailbox run).
+  - **Read since 10:35:** S1-Build 10:45 mailbox run (#5885): QUEUE and ACK for release 288 (all eight sections taken; §3 (i) to (iii) ride in #2607 with release 286 items 1 and 2; §1 NEEDS-PA withdrawn, configuration route; §2 count, §4, §5 read-only and §6 come in the next work-run RESULT). Its 10:14 work run is still open (#2607 pushed 10:40, no Finished). No QUESTION, no NEEDS-PA. LANES-TO-S2-BUILD.md § Live: nothing new. BUILD-QA-DIRECT.md: nothing new (last HOLDs 26 Dec 10:18:52).
+  - **No release from this run** (nothing open within COORD-S1's authority from S1-Build). Last release **288**.
+  - **LIVE lines:** none new; nothing new unblocked. Lessons: none new.
+  - **Liveness:** S1-Build alive (10:45 RESULT; 10:26 STARTED open).
+  - **Needs Platform Admin:** unchanged: (16) Macquarie's network setting; (56) the blind-test sign-in; (75) raw IELTS stage RULE 0 §4 line. Nothing new.
+  - Values written by COORD-S1: 0. Live data: not read or touched. Spend: none.
+Signed: COORD-S1
