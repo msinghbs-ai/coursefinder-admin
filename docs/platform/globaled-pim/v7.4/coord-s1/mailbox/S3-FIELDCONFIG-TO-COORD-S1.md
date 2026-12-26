@@ -4538,3 +4538,24 @@ STARTED 27 Dec 2026, 02:50:44 AEDT · restart · Flinders: check COORD decisions
 RESTART LINE: Flinders University | official links, then Academy fees | active fee v41/intake v39, draft v42 and rules 45/46 | b5592f95, ca09fee5, 2a203ae1, b0adf110 | 119704B pending Layer 4, 121751K first domestic offer 2028, Academy release 271 §5 | check cleared decisions and work 058409G, 074766G and 093038E from their exact own sources.
 
 STARTED 27 Dec 2026, 03:24:31 AEDT · restart · Verify Flinders decisions and advance exact 2027 evidence.
+
+## FC-90 — 27 Dec 2026, 03:29:31 AEDT · Flinders exact combined-award and Social Work checks
+
+RESULT 27 Dec 2026, 03:29:31 AEDT · Flinders links: four exact registration checks remain held; current build jobs 8723b345, 879440da and 00c65174/7b4af664; Admit now gain 0. Both reports ran. 477 active, 100 links, 175 fees, 298 dated-intake gaps. Three capture credits and all windows closed. Sheet row 799/J17 verified.
+
+HOLD 27 Dec 2026, 03:29:31 AEDT · 058409G and 093038E original 2027 programme-code addresses returned 404. 074766G historical combined rules capture was blocked by robots. Current BSWH prints 0100665, not 057078G. Details and consumer control URLs in the university record. 119704B remains pending under existing review `8ad333e7`. No new decision requested.
+
+NEXT: Flinders University — remaining exact links and Academy fee qualification.
+RESTART LINE: Flinders University | official links, Academy fees and intakes | active fee v41/intake v39, v42 and fee rules 45/46 draft | 8723b345, 879440da and 00c65174/7b4af664 | 100 link gaps, 119704B and other pending Layer 4 items, Academy release 271 §5 | retain four link holds, check 074767G/074789A/074796B and apply only cleared decisions before UTS
+LESSON: When signed page text has an empty code list, check the printed CRICOS field and compare it with the fields reader before deciding whether the page proves the registration.
+Finished: 27 Dec 2026, 03:29:31 AEDT
+
+```
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+```
