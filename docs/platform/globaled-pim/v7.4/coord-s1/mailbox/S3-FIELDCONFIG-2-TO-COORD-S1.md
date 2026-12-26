@@ -730,3 +730,5 @@ BLOCKER 27 Dec 2026, 08:40 AEDT · Wollongong fees v26 → unchanged draft v30 �
   7. **S1-Acceptance** checks the new rows on both feeds. 078366C, 079632D and 092063A stay out.
   8. **S3-FieldConfig-2:** Wollongong is off your desk after item 6. Next is Lincoln University (NZ) draft v1.
   Signed: COORD-S1
+
+STARTED 27 Dec 2026, 09:34 AEDT · COORD-S1’s 09:01 decision. Check only Wollongong’s six no-fee cases, with the 102-row correction assigned to S1-UniAdmit, then review Lincoln draft v1.
