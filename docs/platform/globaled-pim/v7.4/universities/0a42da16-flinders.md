@@ -909,3 +909,31 @@ The inbox detail displays earlier bound copies `53a1366c` and `bbe2591c`. The fl
 ## EN 114941G successor applicability delta
 
 26 Dec 2026, 20:54:51 AEDT · EN Flinders 114941G, previously no own current source: shared current-build job 8e9678ae signed 86620dd8 (SHA 2c83792fa04f97b0e3eb65d54222256245e8c0315a61def9c1975c9e3995e071), exact singleton 2027 BLLAWH-BPS says teach-out, no new students from 2027, points to CLAWHPS. Main lane's new bound same-code successor fb397e8e / SHA 697d4a6f28c239b1f4806c8c4fda924902d6efc21e9db87a30c2291477f861e2, signed 413aa1c4 full untruncated international active offer and fields c8b2d73d own singleton/intl true, raw IELTS null no_ielts_label/D74 none. No direct score, only central English reference. Signed policy 45eeee59/863f41b0 gives Psychological Science O6.5/all6 and Law and Legal Practice (Honours) O7/all6.5 in distinct categories, no combined-award precedence; amended 04a0a313/10edcd73 general O6 S/W6, no R/L, higher course requirements preserved. Move this one gap reason from historical identity to exact programme selector/evidence hold; do not infer the higher or lower category. Same CRICOS successor active, so no not-offered flag for this course or archive. FC-76 separate 043144F/088943C Layer4 17679137/17679138 raised, both active and existing retained score rows intact. All 30 exact EN gaps remain; 447/477 overall, no EN writes, new jobs, capture or AI. Lesson: a teach-out notice can lead to an active same-CRICOS successor; the successor still needs its own printed combined-programme English selector, not a guessed higher category.
+
+## FC-77 — 26 Dec 2026, 20:54:34 AEDT · Five exact 2027 combined-degree links
+
+- Both mandatory SQL reports ran. Reader status showed 34 AU53 exceptions and omitted Flinders. Coverage after the write was **372 of 477 official links** (110→105 gaps), 175 fee gaps, 298 dated intakes, 476 deadlines, 30 English, 289 academic entry, 262 descriptions, 0 duration, 1 campus and 85 delivery. Fee v41 and intake v39 remain current; draft v42 and provider rules 45/46 await independent review.
+- Latest COORD-S1 20:33 decision is recorded below and applies to the three FC-75 cases. No change to their catalogue status, active CRICOS, existing fees, or existing review.
+- Signed page-text job `8e9678ae-0d34-43e8-8dc4-b7f0472b2c9f` read six pages on `ab625ae58695`, including five rendered 2027 Handbook pages and stored HBNTD. 119719F shows domestic first, then active international offerings in later campus blocks. 119718G and 121086E also show active international offerings with their own exact singleton. Fields job `e422bd90-2ac2-4baf-a040-98eb03ad156d` proved exact codes and international view under active v39. Refinder applied exact 2027 bindings 119719F `457446`, 119718G `457448`, 121086E `457450`.
+- Two older 2027 pages name new Handbook addresses. `BLANGBIRPS` copy `868f69c4` says no new admissions from 2027 and points to `CLAIRPS`. `BLLAWHBPS` copy `86620dd8` says no new admissions from 2027 and points to `CLAWHPS`. Signed successor job `413aa1c4-04ec-407a-b093-132aaa9fdb25` confirms both active international offers and exact singleton codes. Fields job `c8b2d73d-3a34-449d-ae4f-eb8e89f5e85a` confirms exact codes and international view under v39. Binding `457454` follows exact refinder preview for 121225K. For 114941G the automated preview preferred newer stored BLLAWHBPS even though that edition is in teach-out. Explicit governed rebind `457455` followed the own-code page check with signed CLAWHPS; lock and pending link review checks were clear. Retain the teach-out copy as evidence.
+- Negative control 121096C: own-title 2027 HBNTD `835fccc2` has no singleton and shows teach-out from 2026. Its linked four-year BNTDH `cf56ac80` prints **073616G**, and also says teach-out from 2027. The target remains held for exact own current evidence. No lifecycle inference or rebind.
+- Exact links-only request `2c4282e9-6d30-4bbf-b879-7c1b6e1c0321`, unit `2697a798-15f9-438f-891b-ffaebed54cb8`, settled 20:54:00 AEDT. Five examined, five first fills, five receipts, zero held/replaced/failed. Each fills a previously null canonical URL. Catalogue and Website v3 and Zoho v3 `item.official_url` all match.
+ 
+| CRICOS | 2027 official link | Evidence copy | Write receipt |
+| --- | --- | --- | --- |
+| 114941G | [CLAWHPS](https://handbook.flinders.edu.au/courses/2027/CLAWHPS) | `fb397e8e-0035-4fc5-9677-dbbdd75120a9` | `457461` |
+| 119718G | [CLAWHIR](https://handbook.flinders.edu.au/courses/2027/CLAWHIR) | `764d804b-ea6e-444d-9330-6fd9007ec112` | `457459` |
+| 119719F | [CACCR](https://handbook.flinders.edu.au/courses/2027/CACCR) | `7197439f-00ad-417a-ae78-18d7fb02a891` | `457458` |
+| 121086E | [CLAWMS](https://handbook.flinders.edu.au/courses/2027/CLAWMS) | `78c856c6-6214-42d0-9dda-6c6ef65f4b6f` | `457460` |
+| 121225K | [CLAIRPS](https://handbook.flinders.edu.au/courses/2027/CLAIRPS) | `f5f8c7b6-f432-4446-ad1b-7818c7ef2158` | `457457` |
+
+- Six Firecrawl credits from six terminal child captures, parent and child windows all closed, global plan balance 41,549→41,543. Zero AI, activations, fees or intakes written. Sheet `Flinders 2027!A780:L780` and AU53 J17 verified; entry tab reviewed.
+- Lesson: Read every offering block on a rendered Handbook page. A course can list a domestic offering first and active international offerings further down. When editions show the same CRICOS, use the page that proves an active international offering.
+
+### Not advertised, still on CRICOS (FC-77)
+
+| CRICOS | Latest disposition from COORD-S1, 20:33 AEDT | Evidence |
+| --- | --- | --- |
+| 080922F | Still active on CRICOS. Open Layer 4 item `d21b9ae3` carries the human not-offered decision. Its live 2027 fee remains pending that decision. | BCLSMD `e25add8e`, exact own code and teach-out from Semester 1 2027 |
+| 106249E | Still active on CRICOS. Own programme is exit-only and has no exact 2027 international offer proof. | GCMCM `bb3076fe`, job `0a209dae`; own fee schedule confirms the programme key |
+| 065056B | Still active on CRICOS. Own-title Handbook shows no new students from 2026 and no singleton CRICOS. | BAF `f5044fa0`, job `0a209dae` |
