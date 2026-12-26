@@ -3996,3 +3996,23 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 12:29:53 AEDT · restart · Flinders: reconcile the fee proof route, curator dispositions and release 234 before lane closure.
+
+
+PROGRESS 26 Dec 2026, 12:35:48 AEDT · Flinders · FC-60. Run 8 hold ended 12:01. Verified v35 retired event 456656. Both reports ran; 29 AU53 exceptions, Flinders omitted, 477 active and 176 fee gaps. Three Layer 4 links still pending. Register A763:L763 and AU53 J17 verified.
+HAND-OVER · to COORD-S1 · Flinders · fee parity on cumulative v39 (replaces active fee v30 only after independent qualification). Stored-only job 5b207d81 read 24/24 with zero failures and matched all 22 v29 controls (8 positive, 14 empty); the 121362A and sibling controls gave no_match, and 107693K/094009B are correct on Website and Zoho. v29 owns test cases; v36/v37/v38 owned by COORD-S1. Gain 0.
+RULE 0 §4 · to COORD-S1 · Flinders 121362A fees · release 238 §4 tested: active `declared_view_prepare_v1` UNSUPPORTED_DECLARED_VIEW and `declared_view_capture_v1` no_buildable_view. The already tested click prepares the same URL but yields signed mixed-panel bytes (164808 / aabcc1ac / ba5fad7b); v39 5b207d81 no_match. No supported declared step tested preserves amount-to-audience proof; published fee stays unwritten.
+HANDED-ON 26 Dec 2026, 12:35:48 AEDT · Flinders University · next: independent v39 fee qualification, curator and audience exceptions, cumulative version closure before UTS.
+
+RESULT: Flinders fees and links | v35 retired, receipt 456656 | v39 matched 22/22 fee controls in 5b207d81 and sent to COORD-S1 | 121362A and three link cases held | 0 admissions.
+NEXT: Flinders: independently qualify cumulative v39 fee parity, preserve 121362A until signed audience evidence exists, and resolve version disposition before moving to UTS.
+RESTART LINE: Flinders University | fees and links | fees v30, intakes v39, v35 retired | v39 fee parity 5b207d81, retire receipt 456656 | independent review, signed 121362A audience proof, three Layer 4 items, cumulative version closure | retain v29 case set, reconcile versions, then claim UTS
+LESSON: A prepared capture address is not a stored view. The capture call resolves the current mapping independently. A click accepted by the capture service still needs signed fee-to-audience proof.
+Finished: 26 Dec 2026, 12:35:48 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
