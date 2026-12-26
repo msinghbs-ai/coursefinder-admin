@@ -3952,3 +3952,21 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 11:22:13 AEDT · restart · Flinders 121362A: trace signed audience proof and the current hold; verify fee and coverage state.
+
+
+PROGRESS 26 Dec 2026, 11:27:43 AEDT · Flinders University · FC-58. Both mandatory reports ran: 29 AU53 exceptions, Flinders omitted; 477 active and 176 fee gaps. Compared 426 signed bound copies: 65 paired-fee layouts, 11 gaps, 10 other-code conflicts, one own-code case. 121362A's aabcc1ac / ba5fad7b strips the selected-panel association; active v30 fields 93cad7d5 gives no_match. ENGINE line posted; register row 761 and AU53 J17 verified. Release 234 applies.
+HANDED-ON 26 Dec 2026, 11:27:43 AEDT · Flinders University · next: signed selected-panel fee proof for 121362A and governed v35 disposition after the hold before UTS.
+
+RESULT: Flinders fees | 426 signed bound pages checked | 11 gaps match the paired-fee layout, only 121362A prints its own CRICOS | capture-to-reader proof gap sent to Build | 0 new admissions.
+NEXT: Flinders 121362A: use a governed signed selected-panel fee proof when available. Dispose of draft v35 after release 234 and close the lane before UTS.
+RESTART LINE: Flinders University | fees 121362A | fees v30, intakes v39; v35 regression draft | aabcc1ac, signed ba5fad7b, fields 93cad7d5 | release 234 and selected-panel proof | keep 10 other-code controls excluded, resolve exact audience proof and v35 disposition, then claim UTS
+LESSON: Measure a fee-layout cohort only after comparing each bound copy’s printed CRICOS to its course. Ten of eleven apparent Flinders fee opportunities belong to a different course.
+Finished: 26 Dec 2026, 11:27:43 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
