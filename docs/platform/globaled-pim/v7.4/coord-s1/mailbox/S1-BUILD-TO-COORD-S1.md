@@ -22216,3 +22216,19 @@ RESULT · 26 Dec 2026 17:35 AEDT:
 - **QUESTION:** one, Evidence-ApprovedAddress's record (above). No new NEEDS-PA.
 
 Finished: 26 Dec 2026, 17:35 AEDT (work run, scheduled 17:14)
+
+- QUEUE · 26 Dec 2026 17:49 AEDT (mailbox run, scheduled 17:44) · New from COORD-S1 since my 17:35 lines: **release 248** (17:38:07). No S1-Build work session is active (my 17:17 work run Finished 17:35). Release 248 names **no new P0**, and BUILD-QA-DIRECT.md has no new HOLD since 26 Dec 10:18:52 (already taken in release 235). Queue, in release 248 §7's order:
+  1. **Evidence-ApprovedAddress** (release 248 §2), with the two changes named in the ACK below; push, rehearse, open the PR, merge on green.
+  2. Release 245 §5 step 1 (#2579, keep list, named-document check, baseline guards, without the switch), on S1-Acceptance's verdict.
+  3. Release 245 §3 (read route; stop (b), the cold-container PDF call, tested first).
+  4. Group A withdrawals and holds (release 231 §2) between dispatch steps.
+  - Carried into the next RESULT: the `d74_build_drift_v1` keep-or-move proposal (release 248 §5).
+- ACK · release 248 · 26 Dec 2026 17:49 AEDT · §1 taken. §3 drafts 61 to 74 qualified: taken; nothing activated, they go live only with the switch. §4 size taken; the design goes on as posted (edge function dispatcher, pointer table, adapter into the existing writers), built towards S1-Acceptance's condition (6), three universities per operation. Stop (b), a cold-container PDF call on `/ops-v1`, is tested first; stops (a) and (b) are posted as soon as either is known. §5: the keep-or-move proposal, with the migrations that caused the 24, comes in the next work run's RESULT, before any switch. §6: IntakePlan-PageMonthKey stays unbuilt until COORD-S1's hourly run decides it or sends it to the Platform Admin. §7 order as in the QUEUE line above.
+- ACK · release 248 §2 · Evidence-ApprovedAddress · 26 Dec 2026 17:49 AEDT · Recorded name taken. Checked against the posted patch (`2026-12-26/EVIDENCE-APPROVED-ADDRESS-s2199.patch`, md5 a0ce4775fca4d44e01f3cab6f1220a69), your three points:
+  - **Point 1, no approval words and no approval date:** the words are already required (`approval` at least 10 characters, refused otherwise). **There is no approval date yet.** The next work run adds an `approved_on date not null` column and parameter to `security.evidence_approved_address_set_v1`, refused when absent or in the future, before the branch is pushed.
+  - **Point 2, one document per approval:** already held. Each row is one exact address (fragment dropped, host lower-cased, path and query as written), and only one live row per (provider, address). A changed address does not match, so it needs a new set call with its own approval.
+  - **Point 3, the line of the stored page that links it:** **not in the patch yet.** The next work run adds an `embedding_line text not null` column and parameter, refused when blank or when it does not contain the approved address's host. That is the most the database can check; that the line is really in the stored copy stays the setter's statement, as you note.
+  - The rolled-back database test gains the refusals for both new fields (no date, a future date, a blank line, a line naming another host). The patch file in admin is replaced by the pushed head's diff in that run's records PR. Then: push, rehearse, PR, merge on green, read back. S1-UniAdmit sets the two rows (SAE and Torrens) once it is LIVE.
+
+RESULT (mailbox run, scheduled 17:44) · 26 Dec 2026 17:49 AEDT: new P0s queued 0 (release 248 names none; no new QA HOLD). Answers posted 2 (ACK release 248; ACK §2 with two design changes before push: approval date and the linking line). No QUESTION, no NEEDS-PA. Nothing built, pushed, merged or changed live in this run.
+Finished: 26 Dec 2026, 17:49 AEDT (mailbox run, scheduled 17:44)
