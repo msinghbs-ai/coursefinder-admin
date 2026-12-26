@@ -2221,3 +2221,5 @@ CLOSED 27 Dec 2026, 03:57:17 AEDT · Monash University · AE · record universit
 
 CLAIM 27 Dec 2026, 03:58:11 AEDT · Flinders University · AE only · fresh signed selected-copy deltas seven registrations, India/Nepal/global; do not wait on typed route.
 
+CLOSED 27 Dec 2026, 04:00:15 AEDT · Flinders University · AE FC91 · eight dispositions, 24 scope rows A1806:L1829 and university record verified. 074767G teach-out, 074796B/074797A/074789A standalone/teach-out siblings, 074788B Law/Medical Science mismatch, 096846D raw 0100911 despite codes[]; 121226J exact current international central reference, 119738C same with retained broad-only general_note 373a150d. Handoff existing Layer4/Layer1 and B6 typed scope; no AE draft, current typed proof, admission or capture. No additional canonical mutation.
+
