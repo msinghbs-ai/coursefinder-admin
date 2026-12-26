@@ -4400,3 +4400,26 @@ RESTART LINE: Flinders University | links, Academy fees and intakes | fee v41/in
 LESSON: A course-specific CRICOS and an international audience marker still need an active offering in the target year. A fee schedule can list a course that its own Handbook marks paused or future-only.
 
 STARTED 26 Dec 2026, 23:27:50 AEDT · restart · Reconcile current Flinders reader and source decisions and advance exact 2027 gaps.
+
+## FC-82 — 26 Dec 2026, 23:35:42 AEDT · Flinders link hold inventory and signed alternatives
+
+RESULT 26 Dec 2026, 23:35:42 AEDT · Flinders links: classified 101 outstanding links, checked six missing 2027 addresses and three alternatives; signed jobs eac95282 and 458a82a9; sent exact Layer 4 evidence and the 105501F pause to COORD-S1; Admit now gain 0. Classed 101/101 link gaps in sheet rows 785–791; J17 verified. 9 capture credits and all windows closed.
+
+ROUTE 26 Dec 2026, 23:35:42 AEDT · COORD-S1 · 22:46 decisions are pending implementation. 106667J `c796e141`: use own HBIRPS `0257edbf` / `aa5534c6`, exact CRICOS and active international offering; canonical link blank. 080922F `d21b9ae3`: not offered for 2027, own `e25add8e` / `0a209dae`, exact CRICOS and teach-out from S1 2027. Both remain pending through Release 263 Layer4-DelegatedDecision. No replay or bypass.
+
+QUESTION 26 Dec 2026, 23:35:42 AEDT · COORD-S1 · 105501F `d635cefc`: own `bc71135a` / `aa5534c6` says “Offer status: Paused in 2027” for the international block. Proposed answer: record the pause against the pending item and retain its blank link and active registration. For 111913B, signed own 2025 `7704e975` / `eac95282` confirms “This course is no longer available to commencing students from 2024.” Its 2027 address returns 404. Proposed answer: leave the link gap and refer for governed offering reconciliation, with the registration active.
+
+NEXT: Flinders University — remaining official links, then Academy fees and intakes.
+RESTART LINE: Flinders University | links, Academy fees and intakes | active fee v41/intake v39, draft v42 and fee rules 45/46 | eac95282/458a82a9; aa5534c6/0a209dae | 101 link gaps, Layer4-DelegatedDecision release 263, 105501F pause disposition, Academy independent fee review and course-scoped calendar | resume with differently named official sources and run only cleared exact keys; close Flinders before UTS
+LESSON: A 404 on the expected Handbook edition is an address result. Use exact historical identity and current official alternatives to distinguish a moved course, a different registration and a published cessation of new admissions.
+Finished: 26 Dec 2026, 23:35:42 AEDT
+
+```
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+```
