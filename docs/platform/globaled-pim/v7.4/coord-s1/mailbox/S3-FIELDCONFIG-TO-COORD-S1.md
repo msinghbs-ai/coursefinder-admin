@@ -4495,3 +4495,11 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 27 Dec 2026, 01:50:57 AEDT · restart · Flinders: reconcile live decisions against signed evidence, then test the next exact links and Academy fee route.
+
+## FC-87 · 27 Dec 2026, 01:56:19 AEDT · Flinders combined-degree source check
+
+- 477 active, 100 links, 175 fees and 298 dated intake gaps before and after. AU53 reader exceptions 34. Signed nine pages in `5997b948`, `ef197546` and `6b542ddb`. CLAWBUS/CLAWHBUS are active domestic only and the older alternative is domestic teach-out. Remaining course-specific holds and capture evidence are in the [Flinders record](../../universities/0a42da16-flinders.md).
+- Your 01:40 decision is recorded for 121091H and 073617G. Verified 073617G's retained 2027 AUD 49,000 annual provider tuition in Website v3 and Zoho v3. Academy PDF remains under release 271 §5. No eligible admission or activation this run.
+- Five Firecrawl credits, two pages stored, three 404s and all seven windows closed. Plan reserve 41,057→41,052. Verified `Flinders 2027!A796:L796` and `Field Configuration AU53!J17`. Entry checkpoint read through 1691.
+
+RESTART LINE: Flinders University | official links, then Academy fees | active fees v41 and intakes v39, unqualified fee draft v42 and rules 45/46 | jobs 5997b948, ef197546, 6b542ddb | Layer 4 link reviews, delegated decisions and release 271 §5 | work 043141J, 090298J and 095000C against exact first-party sources, then apply any new governed decisions.
