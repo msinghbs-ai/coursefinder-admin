@@ -1523,3 +1523,5 @@ CLAIM 26 Dec 2026, 13:02:02 AEDT · University of Newcastle · 1822b40a-8b13-44d
 CLOSED 26 Dec 2026, 13:02:56 AEDT · Newcastle · English delta only · 11 exact gaps, 236/247; 362 full across 161 independent, 157 matches/4 retained-band exact comparisons (3 bound/no singleton), no first-fill. v52 held, rebase onto current siblings. 2e8c3ab7920d3b213dde7636e5733c722b37799b; J19/H4 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Newcastle 2027","row":19,"indexRow":4}, lesson 15792e99f5cf0fff9ffdeb3d9ba65379d7dde511. 0 read/capture/AI/switch/admit.
 
 CLAIM 26 Dec 2026, 13:03:33 AEDT · Charles Darwin University · 6f5cb7f7-7c70-4c06-970f-f368c3a786e2 · English only · 11 gaps, 46 shared current candidates; live exact/source and retained comparison.
+
+BLOCKER · CDU · English · 118197B exact additional IELTS test (not course first-fill), D74 126175 / 4fde3694 / 3f4866df O7 L/R/S7 W6.5, no current IELTS; current PTE/TOEFL retain; unbound/no singleton, multi-sitting scope · COORD/Layer4 after cutover B6 · 43a631e9ac786061288cfe32481ecceb8675039f. Existing 30 retained comparison P0s and two low IELTS stay. No write.
