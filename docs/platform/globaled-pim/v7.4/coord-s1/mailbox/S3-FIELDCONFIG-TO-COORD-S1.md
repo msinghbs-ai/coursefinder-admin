@@ -4677,3 +4677,11 @@ STARTED 27 Dec 2026, 07:24:38 AEDT · restart · Check current Flinders fee qual
 RESTART LINE: Flinders University | intakes and international HDR deadlines | fees v41, intakes v39, annual fee draft v43 | 110759D cff67ee1/f91e2708; 121227H ac7db26a; 0101987 a82f643b/5b8486fb | v43 independent qualification; exact course commencement year for 110759D; original PDF page recovery and MHCR/R companion identity | progress eligible deadline and other fields, and run only cleared exact keys
 
 STARTED 27 Dec 2026, 07:50:27 AEDT · restart · Flinders: recheck fee qualification and progress exact course-level intake and deadline proof.
+
+## FC-100 · 27 Dec 2026, 07:56:50 AEDT · Flinders v45 intake handover and UNSW programme totals
+
+- **HAND-OVER to COORD-S1 for independent qualification:** Flinders intakes **v45**, replaces v39 only if approved. Exact 080522M Honours **8 Feb 2027**, signed quotes from bound `5bc6c96e` and newer same-URL `2f03fd4a`. Jobs `9efda490` and `58f71310`, ten in-scope verdicts matched. v44 had an out-of-scope fixture and is superseded by v45's identical module digest with a clean fixture set. v43 fees remain a separate draft. No self-qualification, module switch or admission. Both feeds still show February undated.
+- **UNSW 07:24 decision recorded:** all 82 credit-load mismatches documented against manifest rows 1112–1233. 80 current-edition rows have programme total absent on the page; two older-edition rows carry the same published-load absence note and retain their edition hold. The third edition hold and 39 S1-Acceptance candidates remain intact. Verified all 122 rows by CRICOS and AU53 J8. No programme total derived or admitted.
+- Both AU53 reports ran. Flinders coverage unchanged at 477 active, 100 link, 175 fee and 298 dated-intake gaps. Sheet Flinders 2027 row 809/J17 and lessons verified. No additional spend.
+
+RESTART LINE: Flinders University | dated intake and annual fees | active intakes v39/fees v41, intake draft v45 and fee draft v43 | 9efda490 and 58f71310 (10 in-scope verdicts); fee d47a33d3 | independent v45/v43 qualification, Academy release 271 §5 and Layer 4 | after clearance, verify 080522M Honours 8 Feb and the two exact fees on both consumers; continue course-level deadline evidence.
