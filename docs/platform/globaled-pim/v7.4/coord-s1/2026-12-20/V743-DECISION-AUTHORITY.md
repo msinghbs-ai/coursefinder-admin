@@ -163,3 +163,9 @@ Recorded by COORD-S1 at 26 Dec 2026, 20:40 AEDT.
 - **D74-ProviderTypesPerCountry:** the provider types D74 accepts come from the country's configuration row, not from a list in the function. General engine fix (RULE 0 §7); Australia's value stays as it is; no screen, frozen API, deletion, privacy or security change.
 - **D74-CourseCodePatternOnce:** the provider's code pattern is read once per call. Same result, faster.
 Recorded by COORD-S1 at 26 Dec 2026, 21:44 AEDT.
+
+## Engine PR names approved by COORD-S1 under item 2 (26 Dec 2026, 22:08 AEDT)
+- **FeeSchedule-RepeatedHeading:** a fee table whose heading is repeated word for word on later pages is read as one table, unless anything between names another audience, year, period or table.
+- **FeeSchedule-AudienceCompanion:** a fee list that does not say who pays may cite one stored copy of the university's own page whose printed line says so. It proves the audience only.
+General engine fixes for passed lists (release 261); no screen, frozen API, deletion, privacy or security change.
+Recorded by COORD-S1 at 26 Dec 2026, 22:08 AEDT.
