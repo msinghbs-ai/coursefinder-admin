@@ -82,3 +82,15 @@ Signed: COORD-S1
 - **Next:** Victoria University of Wellington.
 
 Signed: COORD-S1
+
+## Step 5, Victoria University of Wellington (27 Dec 2026, 01:04 AEDT)
+- Draft mapping v1; provider rules 531 (`all.course_code_patterns`, the programme page address, or the `programme=` name in it) and 532 (`fees.basis_patterns`, the global list plus "120 points"). Jobs f958467a (text, 205 of 205) and 13bead5d (fields, 155 pages). Stored pages, $0, nothing written, nothing switched on.
+- **The stored pages cannot give this university's fees.** Its site shows domestic figures unless the visitor says they are international. 49 stored copies print "Estimated domestic fees"; only 26 print an international 2027 amount, and one of those is for a 120-point year in the form read (Master of Health Research, 40,150). The same page address with `?international=true` shows the international view (seen on 11 stored addresses).
+- **Starts: ROW_VERIFIED on 32 courses** (Trimester 1, 22 February; Trimester 2, 5 July 2027); all 32 titles agree with the page address. 26 rows name no single course or a course whose official link differs. **For the reviewer:** most of these copies are the domestic view. The trimester dates are the same for everyone, but whether an international student may start in Trimester 2 must come from the international view.
+- **Live fault found on the way:** 15 live 2026 "international" fees are the domestic fee, stored by the older university adapter from 2 November copies. Withdrawal ordered (COORD-S1-TO-LANES.md 01:01).
+- **To check:** 2027 fees of 58,950 to 78,600 stored as `annual` look like the total of a 180-point programme ("for the full programme").
+- **Next for Wellington:** read the `?international=true` page of each programme (stored first, then a plain $0 read), then fees and starts from that view only.
+- **Lesson for every NZ and Canadian university:** check which view a stored copy shows before trusting any fee on it.
+- **Next university:** Auckland University of Technology (AUT).
+
+Signed: COORD-S1

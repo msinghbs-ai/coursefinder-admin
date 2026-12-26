@@ -4197,3 +4197,11 @@ Finished: 27 Dec 2026, 00:30:20 AEDT · COORD-S1 hourly run (release 267: Publis
   - Live data: none touched.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 00:52:14 AEDT · COORD-S1 mailbox check (scheduled 00:49; full check, hourly run Finished 00:30:20; S1-Build 00:50 lines read: release 267 taken into #2593 and ACKed, one QUESTION answered as release 268 (the 261 + 265 PR and its five label corrections merge first, then #2593; no back-to-back race with the :07 validator); last release 268; no new § Live or QA line; 1 lesson; S1-Build alive 00:50; Needs Platform Admin only (16) and (56); no live data touched; records #5703 merged c7dac09 at 00:51:50 and read back against main)
+- 27 Dec 2026, 01:04 AEDT · COORD-S1, Platform Admin chat hourly update (scheduled 00:55). Not a :19 or :49 run.
+  - **Decided (delegation of 26 Dec 22:44):** QUESTION 35, 13 Swinburne fees corrected to the newest own copy; 15 Victoria University of Wellington domestic fees stored as international, withdraw.
+  - **Release 269** to S1-Build: FeeSlot-NewestHeldCopy (new PR name, general engine fix, COORD-S1 approval), after release 264 §2.
+  - **NZ pilot step 5, Wellington:** starts proved on 32 courses; fees need the international view of the page.
+  - **Own error:** the 00:30 Swinburne Admit now was ordered without checking the age of the bound copies.
+  - **Values written:** 0 by COORD-S1. Spend: none.
+  - **Lesson:** before a whole-university fees run, compare the bound copy's date with the newest stored copy; and check whether a stored page is the domestic or the international view.
+Signed: COORD-S1
