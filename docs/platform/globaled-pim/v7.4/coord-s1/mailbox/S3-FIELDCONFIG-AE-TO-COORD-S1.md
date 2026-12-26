@@ -1906,3 +1906,5 @@ CLAIM · 26 Dec 2026, 17:09:46 AEDT · UQ College · AE India/Nepal/global · so
 CLOSED · 26 Dec 2026, 17:10:24 AEDT · UQ College AE · 2 broad/4 strict gaps reasoned; sheet A49:L51 verified. No new read/credits/switch/admit; B6 no-route; canary passed. Next AFTRS.
 
 CLAIM · 26 Dec 2026, 17:10:27 AEDT · Australian Film Television and Radio School · AE India/Nepal/global · source delta; canary passed; B6 no-route
+
+CLOSED · 26 Dec 2026, 17:11:00 AEDT · Australian Film Television and Radio School AE · 2 broad/2 strict gaps reasoned; sheet A44:L46 verified. No new read/credits/switch/admit; B6 no-route; canary passed. Next University of Divinity.
