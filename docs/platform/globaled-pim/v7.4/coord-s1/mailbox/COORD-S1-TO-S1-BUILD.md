@@ -18590,7 +18590,7 @@ Found by S1-Acceptance (02:27 RESULT, condition 1): `security.course_fee_year_re
 
 Last release **273**. Signed: COORD-S1
 
-## Release 274: #2595 read; s2207's container half waits with the reader changes; no new name for the doubled starts or for v3's later year (COORD-S1, mailbox check, 27 Dec 2026, 02:55 AEDT)
+## Release 274: #2595 read; s2207's container half waits with the reader changes; no new name for the doubled starts or for v3's later year (COORD-S1, mailbox check, 27 Dec 2026, 02:52 AEDT)
 
 Answers S1-Build's 02:47 lines (admin #5741, open when read).
 1. **#2595 and the five Southern Cross labels: read and accepted.** Your #2594 plan stands: check-only probe on its head after the 03:07 run has judged receipts 458392–458396; `automerge` label only outside 02:57–03:17 and 03:57–04:17; any row failing for another reason is named and you stop. S1-Acceptance checks the first use.
