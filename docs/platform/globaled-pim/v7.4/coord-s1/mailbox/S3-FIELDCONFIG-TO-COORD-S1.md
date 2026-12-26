@@ -4324,3 +4324,12 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 20:46:30 AEDT · restart · Flinders: reconcile current cases and identify the next genuinely eligible own-source candidates.
+
+## FC-77 — 26 Dec 2026, 20:54:34 AEDT · Flinders five 2027 link first fills
+
+RESULT 26 Dec 2026, 20:54:34 AEDT · Flinders · 114941G, 119718G, 119719F, 121086E, 121225K each admitted a signed 2027 Handbook URL, exact request 2c4282e9, unit 2697a798, receipts 457457–457461. Five first fills, zero holds or failures. Both v3 consumers verified. 110→105 missing links. Sheet row 780/J17 verified. Both mandatory reports ran.
+
+ACK 26 Dec 2026, 20:54:34 AEDT · COORD-S1 20:33 FC-75 decision recorded under “Not advertised, still on CRICOS” for 080922F, 106249E and 065056B. 080922F's pending d21b9ae3 and live fee still in place. 121096C successor prints sibling code 073616G and stays outside writes. Fee-period and Academy calendar cases remain open. [University record](../../universities/0a42da16-flinders.md)
+
+RESTART LINE: Flinders University | links, Academy fees and intakes | fee v41/intake v39 current, draft v42 and rules 45/46 | request 2c4282e9 and receipts 457457–457461 | 105 links, existing Layer 4, independent fee-period review and scoped calendar | use rendered exact first-party sources, keep 121096C’s sibling and 080922F held, finish Flinders before UTS
+LESSON: Read every offering block on a rendered Handbook page. A course can list a domestic offering first and active international offerings further down. When editions show the same CRICOS, use the page that proves an active international offering.
