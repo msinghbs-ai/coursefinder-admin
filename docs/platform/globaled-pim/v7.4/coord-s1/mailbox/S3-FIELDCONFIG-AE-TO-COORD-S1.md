@@ -1844,3 +1844,5 @@ CLAIM 26 Dec 2026, 16:53:43 AEDT · Deakin University · c5c5d225-3d4c-4e41-8275
 CLOSED · 26 Dec 2026, 16:57:38 AEDT · Deakin academic entry India/Nepal/global · operational reason register only. 236 active; 44 broad/86 strict gaps reasoned; sheet A1400:L1465 independently verified 66 rows/summary after blank/null comparison; no replay. New own-code evidence for 4 keys, one still no exact code; 2 same-hash unsigned sources. No pointer/test/admit, 0 credits; CANARY/B6. Next AUCD.
 
 CLAIM · 26 Dec 2026, 16:58:03 AEDT · Australian University College of Divinity · academic entry India/Nepal/global · read-only delta; CANARY HOLD
+
+CLOSED · 26 Dec 2026, 16:59:02 AEDT · AUCD AE · 41/41 broad and strict gaps; all 123 exact scope reasons unchanged; no new artifacts/jobs; sheet A163:L165 verified. B6 no-route / CANARY, 0 reads/credits/switch/admit. Next ECU.
