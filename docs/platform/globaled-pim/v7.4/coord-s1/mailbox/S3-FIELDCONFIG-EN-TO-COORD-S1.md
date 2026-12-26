@@ -1844,3 +1844,5 @@ NEXT: Southern Cross rule21 on material qualification/cutover progress; otherwis
 RESTART LINE: Flinders CLOSED | English | no new version; SCU21 qualified/unactivated, shared 61–74 qualified/unactivated, UNE44 draft | Flinders 35bf4658/7b8b9419/367f4a1f/2a1826a2, D74 checkpoint137061 | release263, dispatcher/gate C(6)/cutover/B6 held, #5485 and Melbourne retained conflicts open, Rule5 proposal 1d309cbd | rerun mandatory SQL and gate; rescreen D74 >137061 and missing-course selected binding/read delta after 26 Dec 22:49 AEDT (11:49Z), including late jobs, SCU first on material route change; preserve exact reasons and retained rows.
 LESSON: Exact own code plus international audience is not an active target-year offering or a programme-specific English score; read rendered availability and transfer scope before any default.
 Finished: 26 Dec 2026, 22:53:27 AEDT
+
+STARTED 26 Dec 2026, 23:49:18 AEDT · restart · English only: reread current mandates, registers, AU53 live reader/coverage status and newly changed exact English proof since last restart.
