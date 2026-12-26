@@ -1874,3 +1874,5 @@ CLAIM 27 Dec 2026, 00:59:40 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6
 CLOSED 27 Dec 2026, 01:00:28 AEDT · Monash University · English · 084708B signed 350c4dcd/33db0774 onshore student visa restriction, other audiences conditional; existing Layer4 main outcome; gap remains blank, 516/530, 14 gaps, no admission. Record 824fc9c0, lesson 5f159578, Monash J16/AU53 H7 verified. B6 held.
 
 CLAIM 27 Dec 2026, 01:00:57 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · English · S3-FieldConfig-EN
+
+ENGINE 27 Dec 2026, 01:03:58 AEDT · Swinburne English · 095885E #137481/137612 job418ea600 Nov2 old selected 82fce055 / duplicate d350efa7 fully typed O6/all6 conflicts retained 722587f5 from Dec2 UTC signed c3bae405 text7d80e251 / fields6ace3949 O6.5/all6: ensure source-freshness guard and verify exact newer copy before any B6 admission; no overwrite. 098499B #137455 exact 6bb02d47 raw O7 R/L/S7 W6.5, typed all7 minimum_proved=false; retained 028c1318 O7/no bands, asymmetric proof required. Prior 0100750/097923K conflicts still held.
