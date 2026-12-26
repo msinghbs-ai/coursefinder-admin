@@ -1864,3 +1864,5 @@ Finished: 26 Dec 2026, 23:57:12 AEDT
 STARTED 27 Dec 2026, 00:53:55 AEDT · restart · English only: reread current mandates and registers, run AU53 coverage/reader reports, check release gate and material changed source evidence from last restart.
 
 CLAIM 27 Dec 2026, 00:57:40 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN
+
+ENGINE 27 Dec 2026, 00:59:06 AEDT · Flinders English Academy exact 107695H/114104M/114105K: signed 2027 guide c265c379/a37855ac (SHA 5a92ffafef6e5c30877aabf6998e4e5f1ca6746d6dbd51a87266a1e4719cc6bc), Program Index O6/S5.5/W5.5/R5/L5 each, current own e076ab7d only S/W5.5. Retained O6 all5.5; R/L conflict 3 courses. PDF e238d660 unparsed; B6 typed exact row/column and independent qualification/authorised retained score review required. Preserve rows; no write.
