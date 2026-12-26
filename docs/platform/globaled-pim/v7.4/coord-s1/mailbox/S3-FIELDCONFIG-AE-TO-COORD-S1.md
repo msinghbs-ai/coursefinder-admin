@@ -2431,3 +2431,4 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
 ```
 
+STARTED 27 Dec 2026, 10:51:26 AEDT · restart · fresh mandate and coordination check, academic-entry signed-evidence delta and exact held cases; India, Nepal and global separate.
