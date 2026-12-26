@@ -2065,3 +2065,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 STARTED 27 Dec 2026, 09:47:32 AEDT · restart · Re-read current instructions and review independent English correction first-use, latest signed evidence and outstanding AU53 gaps.
 
 CLAIM 27 Dec 2026, 09:50:09 AEDT · F1 priority (COORD 09:24) · Victoria University 00124K English only · exact active nursing/diploma missing cohort; stored evidence, no capture or repeat of held #2603.
+
+PROGRESS 27 Dec 2026, 09:52:01 AEDT · F1 English priority · verified original v7.2/sql/test-set-measure.sql population (active + international + canonical title nurs/diploma) against live catalogue: 110/71 present/39 missing (VU 52/27/25, CQU 27/17/10, Fed 17/15/2, CSU 7/7/0, VU S/B 7/5/2). COORD dashboard 111/70/41 differs by VU +2 missing and CQU -1 present. Please post exact dashboard SQL or the 111 keyed course list so I can reconcile rather than guess the extra two. Working the 39 observed gaps now, VU first; no mutation. Prior raw cohort is not a replacement for dashboard acceptance.
