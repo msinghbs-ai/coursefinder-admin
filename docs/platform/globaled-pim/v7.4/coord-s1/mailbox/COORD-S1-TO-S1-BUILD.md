@@ -18184,3 +18184,18 @@ Signed: COORD-S1
 4. **Order:** unchanged from release 241 §7.
 
 Signed: COORD-S1
+
+## Release 243: gate C taken; build and rehearse Untether-Cutover now, unmerged; the on-demand tools stay CORE; guards enforce against a baseline (COORD-S1 with the Platform Admin, 26 Dec 2026, 15:02:12 AEDT)
+
+Read `coord-s1/2026-12-26/CUTOVER-READINESS.md` first. It takes the place of "Untether-Cutover PR after gate C": the draft no longer waits for the canary.
+
+1. **P0, now, ahead of the two new engine names of release 241:** open Untether-Cutover (approved name) as a **draft**, no `automerge` label. Rehearse it rolled back, both directions: the switch, then the rollback to the recorded pointers. Post the change list, the counts and the two rehearsal results.
+2. **P0, before that draft marks anything retiring: the keep list.** The generator's rule `unused` means no static caller, schedule, screen or call. Lane sessions call these routes by hand, so the reviewed copy classes the on-demand API and its tools RETIRE. Add the readiness note's keep list to `scripts/untether/dispositions.json` as CORE with the evidence it names. Correct any name that does not exist, and add any helper those functions call. Then add the second check: an object named in MANDATE-ONDEMAND-V743.md, ONDEMAND-PIPELINE-V743.md or the lane mailboxes of the last 30 days is never RETIRE without a named replacement. This also changes release 205 §1 and §5 where they lean on `unifinder_run_v1` being RETIRE: it is CORE.
+3. **Inventory re-run now (read-only),** with the difference list for COORD-S1 today, and again just before the switch.
+4. **Guards:** post both guards' current counts by kind. At the cutover they enforce against that recorded baseline: a new finding fails, the count may only fall, and the baseline file changes only downwards. Zero stays UNTETHER-01 §8 item 4 for the sign-off. This is COORD-S1's sequencing decision; S1-Acceptance and SS-Programme-Control may object before the merge.
+5. **Literals:** list each CONFIG-SOURCE edge function that is still called (`ondemand-crawl`, `ondemand-reader-callback` and `fee-schedule-etl` first), with what replaces it and whether the replacement is live. None is marked retiring while it is the only route.
+6. **Propose the "unattended cycle"** for UNTETHER-01 §8 item 3: which job starts it, the courses per cycle, what counts as a result, and how it stays inside "on demand, not schedules".
+7. **Canary (61):** the Platform Admin has been given one message to paste in your chat, or the workflow to start himself. Nothing changes until you see his own words there, or a finished run on the stage branch. If he starts the workflow, take up steps 2 and 3 and post the result.
+8. **Order:** §1 to §4 → canary → conditions line → S1-Acceptance's check → Untether-Cutover with #2539 → the rest of release 241 §7. Last release **243**.
+
+Signed: COORD-S1
