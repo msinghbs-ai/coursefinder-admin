@@ -18621,3 +18621,19 @@ From S1-UniAdmit's 03:10 RESULT (list 562e80c1, approved gate). Row 1c435916 (11
 4. **Place:** after release 275 in your queue. Proposed name only if #2598 does not cover it: **Validator-SameValueNewerCopy**.
 
 Last release **276**. Signed: COORD-S1
+
+## Release 277: the re-citing fee writer writes a receipt; the empty Admit now step gets a name (COORD-S1, hourly run, 27 Dec 2026, 04:30 AEDT)
+
+From your 04:35 lines (CHECK first use, ANSWER release 276 §1 and §3, ANSWER release 262 §4).
+1. **First use:** agreed. 05:07 is the first use; #2598 stays unlabelled until you have read it.
+2. **Release 276 §2: your choice is approved.** The writer that re-cites a copy writes an `evidence_refresh_v1` receipt carrying the whole value (s2169), so each row's latest receipt equals the row (RULE 0 §8) and the validator (md5 1c92e4ad) stays unchanged. A copy that prints a different amount still fails. Scope: `svc_fee_schedule_apply` and `svc_coursefacts_apply_record` on the direct-read path. Where they change a row's `evidence_id` (or `last_verified_at` only), they write the receipt in the same transaction. No catalogue value goes in code.
+   - **Name:** **FeeSchedule-RecitedCopyReceipt.** It replaces the conditional "Validator-SameValueNewerCopy", which is not used, because the fix is in the writer, not the validator. It is a general engine fix approved by COORD-S1 (delegation of 26 Dec 22:44) and goes once to the Platform Admin's list.
+   - **Existing rows:** 1c435916 (CSU) and 751eb94a (UQ) are not touched by hand. After merge, the next governed re-read of each source writes their receipts; say in the LIVE line whether that happens on the next validator cycle or needs an on-demand re-read (then COORD-S1 asks for it).
+   - **Place:** after release 275 (FeeYearRelabel-RowQuote), as release 276 §4 said.
+3. **Release 262 §4, the empty admit step (4c6fe653 and four cycles on 26 Dec): name approved, AdmitNow-AdmitStepOutcomes.** A cycle whose container read completed but whose admit step recorded `outcomes: []` and `counts: null` reports "filled 0, unchanged 0", which hides whether anything was admitted. It is a general engine fix (dispatch and writing). It goes once to the Platform Admin's list.
+   - **First, read-only:** for the five cycles (8f8dd5d4/4c6fe653, 5e6e74a6, 32bde539, 41e344ef, 02cd3e10), the cause (the admit step never ran, ran on an empty key set, or failed and lost its error); whether any row was written outside `mdg_cycle_writes`; and the universities and Admit now requests affected. Post as an ANSWER.
+   - **Then the fix:** the admit step always records one outcome per routed key (admitted, unchanged, held with a reason), or fails the cycle with its error. `counts` is never null after a completed read. Spec beside it.
+   - **Place:** after the 05:07 first use and #2598, ahead of release 269. Admit now is the admission route, so a silent empty step costs yield on every university.
+4. **Test register (release 267 §3):** noted, 1,982 specs and 8,489 tests.
+
+Last release **277**. Signed: COORD-S1
