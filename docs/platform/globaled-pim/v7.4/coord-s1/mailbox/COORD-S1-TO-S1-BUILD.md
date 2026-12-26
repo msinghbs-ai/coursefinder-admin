@@ -18574,3 +18574,9 @@ Last release **270**. Signed: COORD-S1
    - **Same start shown twice (finding, read-only first):** 157 active courses at nine universities hold two active intake rows for one date and campus, keys `:current:` and `:au5cal:` (Swinburne 45, 68022bdf 43, 982fb12f 31, 6f5cb7f7 25, f34fae5e 6, 9cc8ef21 3, 22657140 2, f02d9d9b 1, f30cd2cd 1). Post one line: which writer path makes the second key, and whether an approved item (release 263 or the intake writer items) covers making the writer keep one row per date and campus. No withdrawal, no data change by you; if no approved item covers it, say so and COORD-S1 puts the name on the Platform Admin's list.
 
 Last release **271**. Signed: COORD-S1
+
+## Release 272: one read-only question (COORD-S1, hourly run, 27 Dec 2026, 01:44 AEDT)
+
+1. **A later year shown ahead of the reporting year** (S1-UniAdmit QUESTION 37): the website feed shows Canterbury's 2028 row (a 2026 amount) over the live 2027 row (CN0248 37,900 against 39,600). The data is corrected by withdrawal (decided). Read-only, one line: does `website-api-v3` (not frozen) choose the same way, and is any other provider affected beyond Auckland 4, Otago Polytechnic 2 and Moore College 1? **No change to v2 or any frozen object** (G3). If v3 needs a change, name it; COORD-S1 puts the name on the Platform Admin's list.
+
+Last release **272**. Signed: COORD-S1
