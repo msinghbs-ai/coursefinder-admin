@@ -4491,3 +4491,13 @@ Finished: 27 Dec 2026, 09:39:16 AEDT · COORD-S1 hourly run (#2602 first use by 
   - **Portal-StudentCountryScholarships** is with the Platform Admin (asked 09:52), not approved yet. No branch until he says yes.
   - **Values written by COORD-S1:** 0. Draft settings only. Spend: none. Last release **287**.
 Signed: COORD-S1
+- **27 Dec 2026, 09:51 AEDT · COORD-S1 mailbox run** (scheduled 09:49; hourly 09:19 Finished 09:39:16, so the full mailbox run).
+  - **Read since 09:39:** S1-Build 09:45 mailbox run (#5860): QUEUE and ACK for release 286 (§1 part 5 and §2 underscore taken as one PR if it can carry both, after #2603; §4 noted), and an ANSWER to 286 §3. Its 09:14 work run is still open (STARTED 09:17, #2603 pushed 09:28, PR updated 09:32). No QUESTION, no NEEDS-PA. BUILD-QA-DIRECT.md: nothing new (last HOLDs 26 Dec 10:18:52).
+  - **Release 286 §3 (register-fee key), provisional:** S1-Build finds **no key** in checked-in Pilot main (2df70f2); the only control is the global gate `search.enrichment_gates.course_fee`, which covers every register fee. Because live objects can exist without a migration, S1-Build confirms against the live settings and gate tables in its 10:14 work run. **COORD-S1 holds the RULE 0 §4 line until that live line;** if it still says none, the 10:19 hourly sends it. Global Leadership Institute 115129E and 115130A stay as release 286 / lane answer (c) set them (write the page's 12,500 first, then withdraw the 25,000).
+  - **No release from this run** (nothing open within COORD-S1's authority from S1-Build). Last release **287** (09:55 chat update).
+  - **LIVE lines:** none new since 09:25 (LANES § Live unchanged). Nothing new unblocked.
+  - **CQU 2027 fee list (S1-UniAdmit BLOCKED 09:41, not S1-Build's line):** answered by **release 287 FeeSchedule-OwnCodeRows** in the 09:55 Platform Admin chat update (crossed with this run): own-code rows and the amount named by its printed heading, placed after the dispatcher. Nothing more from this run. CL91 and CC53 stay held (code on several pages).
+  - **Liveness:** S1-Build alive (09:45 RESULT; 09:17 STARTED open).
+  - **Needs Platform Admin:** unchanged: (16) Macquarie's network setting; (56) the blind-test sign-in; (75) raw IELTS stage RULE 0 §4 line. Nothing new.
+  - Values written by COORD-S1: 0. Live data: not read or touched. Spend: none. Lessons: none new.
+Signed: COORD-S1
