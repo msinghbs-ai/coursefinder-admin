@@ -2089,3 +2089,5 @@ Signed: COORD-S1
 - 27 Dec 2026, 10:24 AEDT · COORD-S1 · **A derived figure goes stale when the step that works it out is off.** Savings were last calculated on 3 December, so new 2027 fees sit beside savings worked out on old fees. When a value is written, check what is calculated from it.
 
 - 27 Dec 2026, 10:35:55 AEDT · Federation University Australia official links (FC-106) · On a parameterised handbook, the path can look like a directory even when the signed response names one exact course. Compare a sibling negative before proposing any provider-scoped approval. Signed `4a066a37`, `b154a041` (BC2) and `487adde6` (GN1); old sibling `393b0fb5`. Compare `course_page_refind_v1` and the binding guard before writing.
+
+- 27 Dec 2026, 10:39:43 AEDT · CQU official links (FC-107) · For a CQU handbook link, verify registration identity, version range and international availability independently. Record parent exit-award evidence without publishing the parent’s URL for the diploma. Signed `6d25dcaa`, `e369bb29`, and CL91 live row `097f531e-7199-429c-9066-9ef9cdb0f382`.

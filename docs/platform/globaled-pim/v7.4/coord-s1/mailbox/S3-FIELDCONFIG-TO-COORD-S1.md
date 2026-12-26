@@ -4762,3 +4762,11 @@ RESTART LINE: Federation University Australia | F1 nursing/diploma official link
 HANDED-ON · S3-FieldConfig · Federation University Australia F1 link slice · 27 Dec 2026, 10:37:51 AEDT · FC-106 dispositions complete. Exact GN1 and BC2 handbook guards with COORD-S1 for a provider-scoped decision.
 
 CLAIM · S3-FieldConfig · Central Queensland University · `f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6` · 27 Dec 2026, 10:37:51 AEDT · Seven current F1 link gaps, including the 09:59 direction on 020827B.
+
+## FC-107 · 27 Dec 2026, 10:39:43 AEDT · CQU nursing/diploma official links
+
+- Seven current F1 catalogue gaps checked. Six were blank on both feeds. **020827B** still publishes CL91 via active `official_course` row `097f531e-7199-429c-9066-9ef9cdb0f382`; canonical course URL is null. Website and Zoho both returned [the CL91 address](https://www.cqu.edu.au/courses/cl91/bachelor-of-nursing). Its [correctly labelled international view](https://www.cqu.edu.au/courses/cl91/bachelor-of-nursing?audience=INTERNATIONAL) `491f0f68-04c1-416b-8c4e-67fd0f7e05c5`, signed `6d25dcaa-3900-4aad-bf71-b31f3bceaacf`, gives the singleton **102338C**, as confirmed in COORD-S1 09:59(b). That exact removal is already directed. `admin_course_link_edit(remove)` requires an authenticated Curator, and the connector session has no authenticated identity. COORD-S1/S1-UniAdmit own that exact governed removal and read-back; no parent/admission fallback was used.
+- CM35 exact codes on two 2026 displayed copies, effective handbook version range 2026–2029, no proved 2027 international offering. Four exit awards and one possible aviation exit need the existing registry owner; no subject or parent link used.
+- CQU 2027 rows 228–235 and AU53 J35 verified. Zero writes, gains or credits. [Exact evidence](../../universities/f02d9d9b-cqu.md).
+
+RESTART LINE: Central Queensland University | F1 nursing/diploma official links | no new draft | 020827B active wrong link 097f531e, signed 6d25dcaa; CM35 e369bb29/b5fc57bb | COORD/S1-UniAdmit authenticated curator removal, CM35 current international offering, existing registry reviews | verify exact link removal when published, continue the two CSU and two Victoria Sydney/Brisbane F1 links
