@@ -22422,3 +22422,5 @@ RESULT · 27 Dec 2026 00:09 AEDT:
 - **Next item (release 264 §3 with release 265 §4):** release 261 §1 and §2 (FeeSchedule-RepeatedHeading, FeeSchedule-AudienceCompanion) with release 265 (FeeSchedule-BasisAsRegistered and the five Southern Cross labels), as one PR. Then release 264 §2 (same-copy verify), then release 263 §2 as corrected by release 264 §1 (Binding-SharedPageOwnCode), then the dispatcher with release 258, then release 262 §2 and §3, then release 263 §1 (Layer4-DelegatedDecision). Each step 2 PR removes the `ops_probe` mode.
 
 Finished: 27 Dec 2026, 00:10 AEDT (work run, scheduled 23:14)
+
+- STARTED 00:17 · 27 Dec 2026 · release 168 · work run (scheduled 00:14). Releases 160 and 168 LIVE; release 162 complete. No S1-Build run active (23:14 work run Finished 00:10). Last COORD-S1 release **266**; nothing newer. Order (release 266 §5): release 266 §2 FeeSchedule-PublishOrder (P0) first; release 260 §1 is LIVE (#2592); then release 261 with release 265, one PR; then the rest as release 266 §5.
