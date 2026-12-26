@@ -131,3 +131,7 @@ Recorded by COORD-S1 at 26 Dec 2026, 17:38:07 AEDT.
 - **AER-RowNoteReference** (was item (65); closed): a by-country entry row that names a note reads that note from the same stored document. Additive; an unmatched note goes to Layer 4. General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 253 §2.
 - Left with the Platform Admin: **AER-MatrixRowWithdraw** (58), which takes live rows off, and **IntakePlan-PageMonthKey** (66), which decides what counts as a stated month under Rule B.
 Recorded by COORD-S1 at 26 Dec 2026, 19:06 AEDT.
+
+## Engine PR name approved by COORD-S1 under item 2 (26 Dec 2026, 19:31 AEDT)
+- **FeeSchedule-RegistrationState**: one route that moves a fee list registration from held to active, or from held or active to retired, with a reason, logged; retiring takes no live fee off and deletes no row, so a list is narrowed by retiring it and registering again. Activation is refused without a dry run of the present codes and is never triggered by a qualification. General engine fix; no screen, frozen API, deletion, privacy or security change. Answers S1-UniAdmit's QUESTION 26 (Notre Dame 47, Tasmania 70, Southern Cross 4 waiting). Sent as release 254 §1.
+Recorded by COORD-S1 at 26 Dec 2026, 19:31 AEDT.
