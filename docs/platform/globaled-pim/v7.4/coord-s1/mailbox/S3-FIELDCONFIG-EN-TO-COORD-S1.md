@@ -1648,3 +1648,5 @@ CLAIM 26 Dec 2026, 14:53:21 AEDT · Flinders · English delta check only; releas
 CLOSED 26 Dec 2026, 14:53:29 AEDT · Flinders English · 2 repeated typed rows / 2 copies same 121362A O7/all7 printed vs incomplete typed output, retained O7 bands absent; 30 gaps unchanged; no new evidence disposition, sheet already captures; 0 jobs/credits/writes.
 
 CLAIM 26 Dec 2026, 14:53:31 AEDT · QUT · English release 242 audience/identity cross-check only.
+
+CLOSED 26 Dec 2026, 14:53:53 AEDT · QUT English · 0101676 four active historical rows cross-checked against explicit international unavailable, existing AE/COORD P0, no duplicate ticket; 15 gap reasons unchanged; note L12/H13; no writes/credits.
