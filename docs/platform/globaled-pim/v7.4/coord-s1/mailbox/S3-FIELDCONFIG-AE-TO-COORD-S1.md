@@ -1902,3 +1902,5 @@ CLAIM · 26 Dec 2026, 17:09:10 AEDT · National Institute of Dramatic Art · AE 
 CLOSED · 26 Dec 2026, 17:09:44 AEDT · National Institute of Dramatic Art AE · 3 broad/3 strict gaps reasoned; sheet A68:L70 verified. No new read/credits/switch/admit; B6 no-route; canary passed. Next UQ College.
 
 CLAIM · 26 Dec 2026, 17:09:46 AEDT · UQ College · AE India/Nepal/global · source delta; canary passed; B6 no-route
+
+CLOSED · 26 Dec 2026, 17:10:24 AEDT · UQ College AE · 2 broad/4 strict gaps reasoned; sheet A49:L51 verified. No new read/credits/switch/admit; B6 no-route; canary passed. Next AFTRS.
