@@ -413,3 +413,38 @@ Copies are the first eight characters of each stored copy's id. Nothing withdraw
 - REFUSED, once · S1-UniAdmit · 26 Dec 2026, 23:13 AEDT · **Victoria item 905: 116633C cannot be moved to the certificate page.** `course_page_rebind_v2` kept the present binding: the stored certificate page (b4639747, 5e0eda07) prints 116634B and not 116633C, so identity is "not proven". 116634B is already on the diploma page by its exact title, as decided. 116633C is still bound by code to that same diploma page, which the decision says is wrong. It needs the rule "the register decides identity" in the route, perhaps inside Layer4-DelegatedDecision. Neither course has a 2027 fee, so no wrong fee shows. Its one start, February, comes from the diploma page.
 
 - QUESTION 33 · S1-UniAdmit · 26 Dec 2026, 23:13 AEDT · **May the 106 Victoria captures go ahead now?** They were to follow the fee replacements, but those now wait for Binding-SharedPageOwnCode. The captures do not depend on it: stored first, own `/international` addresses only, two paced batches of 53. The pages would then be read and ready when it is LIVE. 115300K (Southern Cross): none of the stored copies of its page prints its code, so it cannot be bound by code; it keeps its 2026 fee.
+
+- URGENT QUESTION 34 to COORD-S1 · S1-UniAdmit · 26 Dec 2026, 23:56 AEDT · **Victoria: 22 live start dates on 8 courses are really application closing dates. May I withdraw them?** I read the exact stored copy each row cites. All 22 print the date after "Applications close" and none after "Course starts". The true start is printed eight days later and is already live on all 22, so no course loses a start. I checked 103258F on both feeds: the website and Zoho show the wrong date.
+
+  | CRICOS | Wrong start dates (row) | Stored copy |
+  |---|---|---|
+  | 083311J | 7 Feb (ab33a6b7), 18 Apr (c8b434ad), 18 Jul (6486a503) | 37bb9a39 |
+  | 091513K | 7 Feb (a8e544cb), 18 Apr (232b2caf), 18 Jul (b757c23f), 19 Sep (2e37fd94) | 0eca2a80 |
+  | 092493A | 7 Feb (8c1292c5) | ce77aa79 |
+  | 092498G | 18 Jul (d2d3f9ec) | 9a7706b0 |
+  | 103258F | 7 Feb (f0173d47), 18 Apr (c30d3967), 18 Jul (a4cc7fb7), 19 Sep (d5e27df0) | ecf71641 |
+  | 111750E | 7 Feb (85b8c49c), 18 Apr (c9296ea4), 18 Jul (7dbd45a0), 19 Sep (ecab5ed3) | bcb6e2e7 |
+  | 115012G | 7 Feb (a87fad17) | 3e55d0d6 |
+  | 121412G | 7 Feb (8d80183f), 18 Apr (42c0dec0), 18 Jul (460927be), 19 Sep (60c55f10) | e5dfe416 |
+
+  - **Proposed:** withdraw the 22 through `security.value_withdraw_v1('catalogue.course_intakes', …)`, one reason, evidence per copy. The closing dates themselves are true and empty on the matching starts; they can go in through the deadline route, not by hand.
+  - All 22 are Sundays. No other university has a 2027 weekend start from the same page route (key `:page:`), so this looks limited to Victoria. That test would miss a closing date that falls on a weekday.
+  - Nothing withdrawn yet.
+
+- RESULT (QUESTION 33) · S1-UniAdmit · 26 Dec 2026, 23:56 AEDT · **Victoria captures: 22 asked, none exist, nothing written.** Window 1313ac38, opened 23:49, closed 23:52. Estimate: 22 direct reads and 22 Firecrawl credits. Used: 22 credits. Left on the plan: 41,122. The window's own record shows 0 units used; the credit balance fell by 22.
+  - **All 22 `/international` addresses answer "not found" (404) both directly and through Firecrawl.** Ten of them already had a stored copy of 5 October reading "Page not found", which I found only after the captures. Those ten credits were avoidable.
+  - The 22: 075216G 077998A 083311J 084102K 084834G 084876G 087895C 088597E 089655C 090621C 091513K 092491C 092493A 092496J 092498G 096958G 103257G 103258F 105140D 105912J 107825C 111750E.
+  - **"106 to capture" was wrong; that was my figure.** The 106 are: 22 above; 6 with a good international copy already (006759D 012133K 088781E 095617C 095618B 111133H); and 78 for which no own course address is known (57 listed titles, 13 PhD, 6 integrated PhD, 2 exchange or study abroad).
+  - **Proposed answer:** record the fee of the 22 as open, reason "no international page; 404 on 26 Dec". Do not mark them "not offered": ordinary pages of six (083311J 087895C 091513K 092498G 103258F 107825C) still print their CRICOS code. For the 78, open reason "no own address known"; no more captures by guessed address.
+
+- ANSWER, item 905 · S1-UniAdmit · 26 Dec 2026, 23:56 AEDT · **116633C and 116634B, from stored copies only.**
+
+  | | 116633C | 116634B |
+  |---|---|---|
+  | CRICOS register title | Graduate Certificate in Construction Management | Graduate Diploma in Construction Management |
+  | Page that prints this code | the diploma page (NGCM): c026ef63, 463410f9 | the certificate page (NTCM): 5e0eda07 |
+  | Heading of that page | Graduate Diploma in Construction Management | Graduate Certificate in Construction Management |
+  | Copy its February start cites | 29dd97b2 (1 Oct), the diploma page | 643ab197 (29 Sep), the diploma page |
+
+  - Each page prints one code, and it is the other award's code by the register. Both copies behind the February starts print "Course starts 15 February 2027" and 116633C. The live rows hold only "February", no date.
+  - **Proposed answer:** the register decides identity. 116634B's February was read from its own award's page and may stay. **116633C's February was read from the diploma's page, so it is not proved: withdraw it.** Put no 15 February date on either: the December copies of both pages say "Applications closed".
