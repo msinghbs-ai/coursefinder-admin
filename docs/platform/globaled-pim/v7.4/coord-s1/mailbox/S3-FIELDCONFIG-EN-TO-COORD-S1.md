@@ -1798,3 +1798,5 @@ NEXT: AU53 material changes in fresh gap order; reopen Southern Cross first on a
 RESTART LINE: Flinders/RMIT CLOSED | English | no new version; SCU C6 draft21 qualified/unactivated, 61–74 qualified/unactivated, UNE44 draft | RMIT c271fee0, Flinders 6b84efba/0a209dae/78492d4e/826a412e; D74 checkpoint 136188 | release254, #2579 step1 cleared, step2 not cleared, C(6) open, D74 carry-forward and explicit cutover/B6 LIVE required; #5485 open | re-run mandatory reports and gates, rescreen D74 >136188 and changed exact missing-course source/binding after 26 Dec 19:54:51 AEDT (08:54:51Z); preserve all exact gap reasons and existing scores.
 LESSON: A passing numeric registration clause is not own admission; an international teach-out code or active successor link is not proof of new intake or a full English requirement group. Preserve historical rows pending governed reconciliation.
 Finished: 26 Dec 2026, 19:55:27 AEDT
+
+STARTED 26 Dec 2026, 20:47:04 AEDT · restart · English only: read current mandates, verify AU53 coverage and current reader eligibility, review material changed exact evidence and close or hand on.
