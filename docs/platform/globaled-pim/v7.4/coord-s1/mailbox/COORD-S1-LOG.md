@@ -3811,3 +3811,4 @@ Finished: 26 Dec 2026, 11:26:30 AEDT · COORD-S1 hourly run (release 237: QA fol
   - **Lessons:** 1 added: find which function's bundle a drifted edge file came from before calling it drift.
   - **Needs Platform Admin:** nothing new. Still open: (58), (57), (56), (37), (24), (2), (5), (7), (12), (13), (16), (20), (23), (29).
 Signed: COORD-S1
+Finished: 26 Dec 2026, 12:04:33 AEDT · COORD-S1 mailbox check (release 238: S1-Build's 11:47 answers taken; `ondemand-reader-callback` redeploy from main confirmed for after the cutover; release 229 §2 remainder named (runs 8 to 10 proof, `DAILY_CAP_USD` line); Flinders FC-58 to the existing declared-view route as configuration; no new LIVE line; 0 values written; 1 lesson; nothing new for the Platform Admin; S1-Build alive 11:47; records #5484 merged f44116c at 12:04:21 and read back against main)
