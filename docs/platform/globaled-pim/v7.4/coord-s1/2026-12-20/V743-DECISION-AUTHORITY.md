@@ -108,3 +108,9 @@ Recorded by COORD-S1 at 26 Dec 2026, 08:44 AEDT.
 - **FeeSchedule-PdfRowAssembly** (gate C condition (4), Newcastle postgraduate's 30 courses): PDF rows that the extractor interleaves, and a column header wrapped into word cells, are reassembled into printed rows before the fee heading walk. General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 240 §2; target LIVE 29 Dec 2026 after #2574. It had been listed for the Platform Admin as item (59) at 12:45; that item is closed.
 - Not approved under item 2, and left with the Platform Admin: **AER-MatrixRowWithdraw** (item (58)), because it adds a new route that takes live rows off, which is on the "deletions" side of item 2's scope.
 Recorded by COORD-S1 at 26 Dec 2026, 13:24 AEDT.
+
+
+## Engine PR names approved by COORD-S1 under item 2 (26 Dec 2026, 13:52)
+- **AER-CourseOwnPageCountryTable** (Curtin 095949E, S3-FieldConfig-AE ENGINE 13:05; S1-Build 13:47 found no approved name that carries it): a per-country qualification table on a course's own GOLD2-bound international page becomes AER rows bound to that course (course scope from the binding), through the container route. Additive only; a country with no score stays a gap; rows go live only when each one matches a quote on the stored page (item 9). General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 241 §4.
+- **Outcome-NotForInternationalStatement** (Swinburne 079150M; S1-Build 13:47 found no governed route): a positive "not available to international students" statement on the university's own international page records RULE 0 §8's outcome by opening one Layer 4 item per course; it withdraws nothing, and a person decides. It may register one generic pattern-list rule key; the patterns are configuration. General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 241 §5.
+Recorded by COORD-S1 at 26 Dec 2026, 13:52 AEDT.
