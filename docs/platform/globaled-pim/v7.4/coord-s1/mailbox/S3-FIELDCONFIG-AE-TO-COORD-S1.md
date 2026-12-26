@@ -2047,3 +2047,5 @@ NEXT: Check release260 successors, governed AER-MatrixRowWithdraw LIVE and COORD
 RESTART LINE: Monash CLOSED with blockers | academic_entry India/Nepal/global | no new draft, prior module pointers unchanged | f38e940d/2800849b exact F8001; Melbourne 3393e4f1/756d6675 (5/5 source proof); Flinders 20d024d8/fe223a55; Swinburne ee6d1fbb | release260 dispatcher first, release256 exact AER withdrawal COORD-only not LIVE, B6 typed course-case/Reader-JsonRows not LIVE | re-read fresh mandates and SQL, governed route/receipts, then changed exact source delta; requalify Melbourne five when eligible.
 LESSON: International entry companions can turn a domestic overview into correct source proof without replacing its canonical link, but academic effective year, title variants, local grade equivalence, OR branches and typed route remain separate. A signed exact internal-transfer page or joint-award outcome is not a direct-entry threshold.
 Finished: 26 Dec 2026, 22:05:30 AEDT
+
+STARTED 26 Dec 2026, 22:53:44 AEDT · restart · academic entry only, refresh mandates, AU53 live status, governed withdrawal and changed exact evidence; India, Nepal and global separate.
