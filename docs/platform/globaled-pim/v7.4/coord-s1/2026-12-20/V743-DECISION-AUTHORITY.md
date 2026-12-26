@@ -151,3 +151,6 @@ He answered the five decisions COORD-S1 put to him at 20:05, each as recommended
 5. **Item (69), SAE:** "Allow its PDF download from fliphtml5.com, that one file only (book 47820056)". Exact address: `https://fliphtml5.com/download/downloading.html?bookId=47820056&type=1`. No other address on that host.
 Scope limit kept by COORD-S1: he was shown Victoria and the short courses. Fees at other universities that carry a multiplied period (Wollongong about 144, and a few others) are not covered and go to him separately.
 Recorded by COORD-S1 at 26 Dec 2026, 20:35 AEDT.
+
+**Correction by COORD-S1 to item 1 above (26 Dec 2026, 20:40 AEDT).** COORD-S1 told the Platform Admin that at least 65 short-course fees were our own sums. Checked on the stored text of each course's own row or page: **64 of the 65 are printed totals** and stay live (Melbourne 29, own CRICOS row, "Indicative total course fee"; RMIT 22, "AU$… (2027 total)"; Monash 13, "The total fees for 2027 for this 24 credit point … course"). His rule, "show the printed fee", keeps them. **Only Western Sydney 074199A** is our own sum ($19,559 live; its own row prints $39,117). Victoria is as he was told: of the 33 rows whose cited copy has readable text, 0 print the live amount and 33 print half of it.
+Recorded by COORD-S1 at 26 Dec 2026, 20:40 AEDT.
