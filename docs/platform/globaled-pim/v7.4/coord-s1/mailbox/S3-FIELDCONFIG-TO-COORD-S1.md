@@ -4293,3 +4293,12 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 19:44:10 AEDT · restart · Flinders: reconcile latest admissions, then recover exact current course evidence and check fee/calendar decisions.
+
+## FC-75 — 26 Dec 2026, 19:52:00 AEDT · Flinders exact successor link and lifecycle proofs
+
+RESULT 26 Dec 2026, 19:52:00 AEDT · Flinders · 119703C CLAWHA signed current, same exact CRICOS and active international offer. Jobs 78492d4e/826a412e; bind 457358; request 53c64762, unit 5b2ef265, first-fill receipt 457360. One examined, one first fill, zero holds/failures. Catalogue, Website v3 and Zoho v3 agree. 111→110 link gaps, other field counts unchanged. Sheet row 778/AU53 J17 verified.
+
+HAND-OVER 26 Dec 2026, 19:52:00 AEDT · COORD-S1 / Layer 1 lifecycle reconciliation · Flinders 080922F e25add8e signed exact CRICOS and no new students from Semester 1 2027 (pending Layer 4 d21b9ae3). 106249E bb3076fe current GCMCM is exit-only with no singleton; 065056B f5044fa0 title-matched BAF no new students from 2026, no code. Three active registrations remain. 080922F and 106249E also have live 2027 fees. Reconcile exact registration and offering against job 0a209dae and own fee schedule 36ecb7e1 in the existing route. No lifecycle or fee changes.
+
+RESTART LINE: Flinders University | links, Academy fees and intakes | fee v41/intake v39 current, draft v42 and rules 45/46 | 119703C link receipt 457360, source jobs 0a209dae/78492d4e, fields 826a412e | Layer 1 reviews, existing Layer 4 holds, independent fee-period review and scoped calendar | retain settled CLAWHA link, continue exact 2027 evidence for remaining gaps, finish Flinders before UTS
+LESSON: Use the programme code in the current fee list to find the exact Handbook edition, then check the rendered offer and the successor’s signed CRICOS. The fee-list row alone does not establish new intake.
