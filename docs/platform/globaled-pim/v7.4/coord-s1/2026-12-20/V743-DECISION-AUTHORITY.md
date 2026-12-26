@@ -204,3 +204,9 @@ Recorded by COORD-S1 at 26 Dec 2026, 22:46 AEDT.
 ## Engine PR name approved by COORD-S1 under item 2 (26 Dec 2026, 23:06 AEDT)
 - **FeeSchedule-BasisAsRegistered:** a fee list is written with the basis it is registered with (indicative stays indicative). General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 265.
 Recorded by COORD-S1 at 26 Dec 2026, 23:06 AEDT.
+
+## Engine name added, 27 Dec 2026, 01:01 AEDT
+
+- **FeeSlot-NewestHeldCopy** (release 269): general engine fix, approved by COORD-S1 under the Platform Admin's answer of 26 Dec 20:32 (item 2). No catalogue value, no frozen API change.
+
+Signed: COORD-S1
