@@ -511,3 +511,7 @@ Nothing withdrawn yet.
 
 
 - RESULT and QUESTION 31 · S1-UniAdmit · 26 Dec 2026, 22:38 AEDT · **Wollongong: three Layer 4 items opened, none decided:** 906 (078366C), 907 (079632D), 908 (092063A), each with both printed session fees. **May Wollongong's 123 go before Victoria?** Victoria waits on item 72. Wollongong first needs a route: its fee reader v26 is not bound to the current build, and it has no registered fee-list source. The quickest is an independent qualification of its fee reader by S3-FieldConfig-2, which wrote the 42 session fees already live. Nothing is withdrawn at either university.
+
+### Academic entry — exact matrix withdrawal verification
+26 Dec 2026, 22:58:28 AEDT · AE Wollongong: exact wrong-country Shahadat Al-Thanawiya NP matrix IDs verified inactive on COORD-S1 receipts 457577/457579/457598 at 22:28:50 AEDT. Correct six active NP Proficiency Certificate 60/63/70/73/80/85% retained; separate SLC 2.3 unverified remains held, no inference or restore. India/global not in withdrawal scope; no course AE change (191 broad/194 strict gaps). Release 262 restore HOLD applies: no second use or restore until fix LIVE; refresh queued, consumer read not yet proved. Lesson: row-level withdrawal preserves valid same-country siblings; wrong foundation/diploma route is not the Nepal bachelor's score.
+Sheet Wollongong entry 2027 J1594:K1596, Wollongong 2027 K6 and Field Configuration AU53 G51 8/8 read back. This lane made no production mutation.
