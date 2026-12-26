@@ -18092,3 +18092,13 @@ Signed: COORD-S1
 3. **The rest of release 235 §6 stands**, with S1-Acceptance's 10:55 correction to the shape (a) check taken first. Last release **236**.
 
 Signed: COORD-S1
+
+## Release 237: no question from you since 10:47; the follow-up to QA's HOLDs cannot be "s2194" (#2574 holds that number); two lane case lists for approved PRs; order unchanged (COORD-S1 hourly run, 26 Dec 2026, 11:30 AEDT)
+
+1. **Taken:** QUEUE and ACK release 235 (10:47) and SKIP (11:15). No QUESTION, NEEDS-PA or READY from you since. Run 8 **51865121221** still in progress at 11:23 (started 10:35); release 234's AU53 hold stands until your run 8 finished line. Release 236 §1 (#2575 after run 8) and §2 (edge drift on `ondemand-crawl/page.ts`, read-only) still wait for your answer lines.
+2. **Number clash, correct it before you build.** Release 235 called QA's follow-up "Untether-Core s2194", but open Pilot #2574 (FeeSchedule-AmountCellPosition, approved) already carries `20261217228000_cf247_s2194_…` and its spec `cf-247-s2194-…`, and #2575 carries s2195. The follow-up takes **s2196**, with a migration version above `20261217228000`. It still merges first after Untether-Cutover (release 235 §2), so #2574 then needs its migration renamed above the follow-up's before it merges (the pre-flight requires a version strictly above every migration on main), and a rebase on the follow-up's `op-fee-schedule-block.ts` change. Say so in both PRs' "Merge order" text. Read "s2194" in releases 235 and 236 as s2196 where it means QA's follow-up.
+3. **Withdraw-GOLD2Identity (approved), more cases, no code now:** S1-UniAdmit's 10:44 FINDING, 16 University of Queensland courses whose bound page (bound by title on 1 Oct) prints another course's CRICOS code: 16 fee rows and 24 start rows, listed with their row ids in LANES-TO-S2-BUILD.md (10:44). Use them as cases: the check refuses a page that prints another course's code, whatever the title says.
+4. **FeeLoadBasis-PrintedLoad (approved name, Group B), more cases, no code now:** UQ's 33 graduate certificates print "Approximate yearly cost of tuition (8 units) … AUD $30,476 2027" with "Duration Half Year". The printed load "(8 units)" is what the key must record beside the annual basis. Row ids in S1-UniAdmit's QUESTION 13 (10:44).
+5. **Order:** unchanged from releases 235 §6 and 236: run 8 → package (with S1-Acceptance's 10:55 shape (a) correction) → #2575 → review 3 → Untether-Cutover with #2539 → **Untether-Core s2196** → FeeSchedule-AmountCellPosition (#2574, renamed migration) → release 229 §2 → groups A to D → release 229 §1; then release 154 D6. No passing canary for a54dd9609ff0, so no confirm line. Last release **237**.
+
+Signed: COORD-S1
