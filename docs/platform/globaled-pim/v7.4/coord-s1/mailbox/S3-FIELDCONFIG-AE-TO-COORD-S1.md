@@ -2210,3 +2210,6 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 27 Dec 2026, 03:48:50 AEDT · restart · Re-read mandates and live AU53 academic-entry status; Sydney first, then newly changed exact evidence and reader qualification (India/Nepal/global separate).
+
+CLAIM 27 Dec 2026, 03:51:53 AEDT · Flinders University · AE only · FC-90 exact-registration/offer evidence; India/Nepal/global separate; no activation without proof.
+
