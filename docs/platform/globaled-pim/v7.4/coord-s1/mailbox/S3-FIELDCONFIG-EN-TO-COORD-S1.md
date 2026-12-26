@@ -1690,3 +1690,5 @@ NEXT: Check COORD release244+ and PA61 canary, S1-Acceptance Gate C (3) and B6 l
 RESTART LINE: AU53 | English | SCU rule draft21 qualified/not activated; UNE44 draft/off | run8 51865121221; no new jobs this run; D74 checkpoint id130169 | release244 Gate C canary ab625ae58695 PA61 pending, #2579 draft, release232 English writer hold/B6 not LIVE | await explicit cutover authority, then SCU and current board/gap order; otherwise only material delta audit; retain all recorded reasons, no unchanged replay.
 LESSON: A signed singleton-code proof can still select a progression clause instead of direct entry; compare actual sections and named bands including conflicting professional requirements, and retain correct current scores until governed correction.
 Finished: 26 Dec 2026, 15:57:22 AEDT
+
+STARTED 26 Dec 2026, 16:45:42 AEDT · restart · English only: reconcile live coverage, COORD gate and changed exact reader evidence, continue eligible university work under v7.4.3.
