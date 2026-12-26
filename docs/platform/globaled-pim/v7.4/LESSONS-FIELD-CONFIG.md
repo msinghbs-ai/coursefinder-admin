@@ -1647,3 +1647,5 @@ Signed: COORD-S1
 26 Dec 2026, 16:07:14 AEDT · UniSC AE: Heading/list country sources can be valid text yet have no HTML table; preserve explicitly excluded subjects, board ORs, distinct Nepal qualifications and IB per-subject minimum, never promote generic eligibility to a programme cutoff. 7bafc143 and b0360652; sheet UniSC main J6.
 
 26 Dec 2026, 16:10:09 AEDT · CQU AE: Distinguish 100 country rows from 3 unresolved qualification-only rows in 103/171 completeness; IB Career-related Programme is not IB Diploma (IB_DP), and a dropped numeric cell is not evidence of no published minimum. e1e4334d / 336759ab; sheet CQU main J6.
+
+26 Dec 2026, 16:10:49 AEDT · AE coordination lesson: reread latest S1-Build/COORD mailboxes immediately before every reader submission, not only at restart. A new canary freeze may arrive mid-university. Two source-only 4018d7c7 / 336759ab after 15:59 hold were on prior c769bd8e2940, not qualification. Stop on new freeze; do not repeat.
