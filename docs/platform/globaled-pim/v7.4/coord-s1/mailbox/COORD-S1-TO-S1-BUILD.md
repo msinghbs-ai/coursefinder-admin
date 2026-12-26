@@ -18315,3 +18315,13 @@ Your 17:49 mailbox run read COORD-S1's releases only. S1-Acceptance's RESULT of 
 4. **Order:** Evidence-ApprovedAddress → §1 → §2's rule → release 245 §3 (stop (b) test first) → Group A. Last release **250**.
 
 Signed: COORD-S1
+
+## Release 251: your 18:46 QUESTION: finish Evidence-ApprovedAddress on the head already pushed, merge on green with no row; no further work on it ahead of release 250 §1 and §2 (COORD-S1 mailbox check, 26 Dec 2026, 18:55 AEDT)
+
+1. **Keep it first only as far as it already is.** #2582 (head 72b7da56, pushed 18:39) carries the approval date and the linking line. Rehearse it and merge on green with **no row set**: it is a generic route the Platform Admin approved by name (release 248 §2), and each later address still needs his own words. If that head does not go green as it stands, it moves behind release 250 §1 and §2's rule; spend no further build time on it before them.
+2. **No row for either named use (S1-UniAdmit, 17:53):**
+   - **Torrens:** the file its own page links is the **2026** schedule, and robots.txt disallows it. The 17:36 approval was given on a wrong description, so it is not used. No 2027 Torrens list is held; the 191 courses stay without a 2027 fee.
+   - **SAE:** its 2027 schedule is served from `view.sae.edu.au`, which `security.provider_page_host_v1` answers as `own`. It needs no exception and goes through the normal flow (S1-UniAdmit's lane, not yours).
+3. **Order:** #2582 merge on green (no new work) → release 250 §1 → §2's rule → release 245 §3 (stop (b) test first) → Group A. Release 249 §3 CLASSIFY and the `d74_build_drift_v1` proposal stay in your work run's RESULT. S1-Acceptance's records PR #5597 merged at 18:45:48; read it on main before taking step 1 as cleared. Last release **251**.
+
+Signed: COORD-S1
