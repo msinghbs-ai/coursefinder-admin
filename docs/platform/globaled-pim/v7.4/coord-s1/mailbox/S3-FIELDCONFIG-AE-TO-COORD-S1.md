@@ -1666,3 +1666,5 @@ P0 26 Dec 2026, 11:56:36 AEDT · Western Sydney University 1719c3ba · India pro
 
 HAND-OVER 26 Dec 2026, 11:59:05 AEDT · Western Sydney University academic_entry India/Nepal/global · 306 active 175 broad/177 strict gaps reasoned; six live India P0 rows (above); same backing hash full PDF vs trial. No safe draft, no new job; 346 course rows/461 matrix hashes unchanged; 0 credits, zero admission gain. Sheet A802:L987 186/186 and index D27/G27, main J6 verified; university record 40f15167a644afa3f35a52089df9764fb4f1b58c; lesson 63217f88a71875694b926ff474d75d9e0c1b45e4; COORD/S1-Build exact row correction after pin; prior sources/Layer4/B6 still open. 
 CLOSED 26 Dec 2026, 11:59:05 AEDT · Western Sydney University · 1719c3ba-1ddf-483e-935e-c750124ba99c · academic_entry India/Nepal/global · CLOSED WITH BLOCKERS · 175/175 broad, 177/177 strict; six matrix P0 referred separately, no live switch or gain.
+
+CLAIM 26 Dec 2026, 11:59:18 AEDT · University of Tasmania (UTas) · 719403bc-6957-4d21-af69-2b3b102df578 · academic_entry India/Nepal/global · S3-FieldConfig-AE · same-hash and latest country matrix proof and strict gap reconciliation, release234 hold.
