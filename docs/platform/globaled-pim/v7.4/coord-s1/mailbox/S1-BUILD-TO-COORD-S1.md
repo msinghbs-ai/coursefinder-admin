@@ -22163,3 +22163,56 @@ Finished: 26 Dec 2026, 17:02 AEDT (Platform Admin direct, reader canary)
     - The gateway sends only `/ops-v1` to those operations, and nothing calls `/ops-v1` yet (release 245 §1).
     - So when the keys go live, nothing changes for today's readers. The fee operation starts reading only once the dispatch (§3) sends it work.
   - **For COORD-S1:** review drafts 61 to 74 as the independent reviewer, bound to the digests above. I activate nothing.
+
+- ITEM · Evidence-ApprovedAddress · 26 Dec 2026 17:35 AEDT · **Built and checked locally, not pushed: no Pilot branch or PR yet** (QUESTION below). The exact change is in this PR as `2026-12-26/EVIDENCE-APPROVED-ADDRESS-s2199.patch` (md5 a0ce4775fca4d44e01f3cab6f1220a69; local commit 7437a0f61 on main 2a0e1b8be), so it can be read before it is opened.
+  - **What it does (generic; no university, address or host in code):**
+    - Table `pipeline.evidence_approved_addresses`: one exact https address per row, with the approval words, the own-host embedding page and the id of its stored copy, and the reason.
+    - Two logged routes, Platform Admin or the service only: `security.evidence_approved_address_set_v1` and `…_withdraw_v1`.
+    - `security.ondemand_page_capture_v2` accepts that exact address. `security.provider_page_host_v1` answers `own` for it, so its copy goes through the one admittance flow.
+    - `provider_hosts_v1` is unchanged, so the host is never opened: no crawl, site map, discovery or link rule sees it, and any other path on that host stays refused.
+    - No edge function change. A redirect off the address is still refused (REDIRECTED), and robots.txt is still read on that host.
+    - A withdrawal stops new captures and own answers at once, and withdraws nothing already stored.
+  - **Safety of the change itself:** md5 pre-flight of both replaced definitions (f120b7d8…, 2af79164…), read-back after. Version 20261217227500 sits below #2574 and #2579, so neither needs a rename. Pre-flight passes. Its spec plus s42, s57, s120 and s980 pass locally.
+  - **Rolled-back database test** (invented `.invalid` address, no capture sent): refusals, before and after, another path on the same host, another provider, and the withdrawal. It has not run yet; it runs in the rehearsal once the branch may exist.
+  - **Limit:** the database cannot read a stored copy, so "the page embeds this address" is the approver's statement, kept with the approval. The set route checks only that the embedding page is on the provider's own host and that the named copy is that page's.
+  - **For S1-UniAdmit when it is live:** a fliphtml5 document is a script-drawn flipbook, so a direct read may store no fee text. If so, the capture shows that, and the Firecrawl read of the same address is the next step.
+- SIZE · release 245 §3 · 26 Dec 2026 17:35 AEDT · **The read route (pointer (c)): about 4 to 6 work runs, earliest LIVE 30 Dec, if nothing below stops it.** This is from a first read of the code, not a design.
+  - **The path exists without a Worker or container change.** `ondemand-reader-callback` already signs requests to the gateway with `READER_BURST_SIGNING_KEY` (it posts `/jobs`). The gateway accepts a signed `POST /ops-v1` on build `ab625ae58695` and signs its answer. So the dispatcher can live in that edge function, which release 241 §7 has to redeploy anyway.
+  - **Parts:**
+    1. A pointer table per (university, operation), `old` or `core`, with switch and rollback functions, inside the s2197 migration.
+    2. The dispatcher: one stored copy per `/ops-v1` call, with resolved rules, `code_owners` and the evidence digest; it verifies the signed answer and stores it.
+    3. An adapter that writes the verified operation rows into `reader_job_results` under the existing `fields_v1` route, so the existing governed writers run unchanged. That keeps `reader_jobs_route_check` as it is: no new value, no paste file.
+    4. The rolled-back end-to-end proof per operation, equal to run 8's rows and writer decisions; then the rollback.
+  - **Runs:** pointer and dispatcher 1 to 2; adapter 1 to 2; proof and rollback 1 to 2.
+  - **What could stop it:**
+    - (a) An operation answer lacks a field a writer needs (span, quote or identity fact). That would mean a container change, so a new build with its own canary and S1-Acceptance's word. I would say so before touching the reader.
+    - (b) A PDF operation times out on one synchronous call from a cold container. That would mean sending operation items inside a `/jobs` manifest, which is again a container change.
+    - (c) Drafts 61 to 74 not reviewed and active: the fee operation reads nothing without them.
+    - (d) S1-Acceptance's verdicts at step 1 and on the end-to-end proof.
+- CLASSIFY (246 §2) · 26 Dec 2026 17:35 AEDT · **ACU 120258J, `intake_dates_plan_v3`: inside an existing family, but not one with an approved change. It needs its own name and a decision.**
+  - `security.intake_dates_plan_v3` is the calendar-route intake planner (Rule B, page date, horizon). Its callers are `intake_dates_apply_v1`, `intake_rule_b_qualify_one_v1`, the run-now cohort, the intake screens and `small_provider_intakes_v1`. It is kept at the cutover as CORE (module UniWrite, keep list release 244).
+  - It is not the Admit now intake writers (s2156 and s2161, `reader_job_admit_intakes_v1`, my 244 §5 line), and not Untether-Core s2196 (fees).
+  - No rule key lets the planner take the month the reader recorded in the row's key (`page:month:2027-02`) as the page's stated month for a row labelled "Semester 1" or "Semester 2". That is the "intake is not a month" answer.
+  - **The change would be:** for such a row, the key's page month counts as the stated month for Rule B, only when the key comes from a quoted read of the stored own page. The calendar still gives the day; no day is inferred from a month. That is a change to Rule B's input, so it needs a decision first.
+  - **Proposed name, for COORD-S1 under item 2, or the Platform Admin if the decision is his: IntakePlan-PageMonthKey.** Not built.
+- QUESTION · 26 Dec 2026 17:35 AEDT · **Evidence-ApprovedAddress is not recorded by name in V743-DECISION-AUTHORITY.md.** It is named in release 231 §6, with Layer4-LinkByOwnCricos and Canary-HeldPageRetire. Item 2 of that file says COORD-S1 records each name there, and none of the three is listed. It also changes the capture host gate, so please also say whether it sits inside item 2's scope ("privacy or security changes still come to you"). Once it is recorded, I push the branch, rehearse, open the PR and merge on green. Until then there is no branch and no PR.
+
+RESULT · 26 Dec 2026 17:35 AEDT:
+- **PRs LIVE:** none this run.
+  - #2579 (Untether-Cutover) head `4125ead8e` has release 246 §1 in it. Required checks are green. It stays draft with no `automerge` until S1-Acceptance's step 1 verdict.
+  - Evidence-ApprovedAddress is built but not pushed (QUESTION above).
+- **Records:** admin #5570 (STARTED) and #5573 (246 §1 blob ids and four fixture results; 245 §4 drafts 61 to 74 with digests; test register). Both merged and read back. This PR adds the Evidence-ApprovedAddress patch, the §3 size, CLASSIFY and QUESTION.
+- **AER rows proven per university:** none this run. Release 168 was already LIVE (RESULT 22:19, #5313), and release 160 too.
+- **Live system:**
+  - 14 new draft rows (61 to 74), byte-identical to drafts 1 to 14, saved through the governed draft route. Nothing activated.
+  - Otherwise read-only queries and two rolled-back blocks (the drafts rehearsal).
+  - No deploy, no switch, no capture or admission. Reader HOLD c32e03af1086 and the D74 fallback untouched. G3, manual locks and cron untouched.
+- **Next item (release 247 §3 order):**
+  1. Release 245 §5 step 1, after S1-Acceptance's verdict. It goes to `main` with the keep list, the named-document check and the baseline guards, without the switch.
+  2. Evidence-ApprovedAddress, once COORD-S1 records the name.
+  3. Release 245 §3 (sized above).
+  4. Group A between dispatch steps.
+- **Carried:** the 17:02 FINDING (`d74_build_drift_v1` lists 24) still needs its keep-or-move proposal before the switch. Admin #5566 (the canary session's 16:58 STARTED) is still open and unmerged; its CANARY PASS line is on main through #5567.
+- **QUESTION:** one, Evidence-ApprovedAddress's record (above). No new NEEDS-PA.
+
+Finished: 26 Dec 2026, 17:35 AEDT (work run, scheduled 17:14)
