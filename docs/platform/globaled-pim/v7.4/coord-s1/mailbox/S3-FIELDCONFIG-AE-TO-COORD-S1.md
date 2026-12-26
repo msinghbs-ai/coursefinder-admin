@@ -1686,3 +1686,5 @@ LESSON: Same-hash headings and printed units are authoritative over typed rows; 
 Finished: 26 Dec 2026, 12:10:15 AEDT
 
 STARTED 26 Dec 2026, 12:49:40 AEDT · restart · reconcile current academic entry coverage, COORD instructions and next university; India, Nepal and global separately.
+
+CLAIM 26 Dec 2026, 12:52:03 AEDT · Swinburne University of Technology | academic entry | COORD-S1 priority reopen 079150M; India/Nepal/global separate.
