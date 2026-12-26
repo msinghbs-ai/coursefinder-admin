@@ -1991,3 +1991,6 @@ Signed: COORD-S1
 
 
 - 27 Dec 2026, 05:55:25 AEDT · Swinburne — English: read the retained row's exact cited bytes, not its selected URL, even if six/five component numbers happen to agree across sibling awards. Signed 2ca4d353/81070117 and v3 CRICOS readback prove 3 live wrong-source IELTS rows; 4 suspended rows also wrong-source. Do not mistake UUID NOT_FOUND or canonical publication_status=unpublished for CRICOS feed absence; use the actual consumer lookup. B4 value_withdraw_v1 is fees/intakes only, so request governed English correction, preserve controls.
+
+
+- 27 Dec 2026, 05:57:10 AEDT · Sydney — English: the cited row's central policy is distinct from its wrongly bound intake page; 031911D and 057888F cite 579b99c6, not the 082914A/079025E course copy. Do not apply a sibling-page intake withdrawal to separate evidence; course-specific O7/all6 for 079025E wins over standard policy and 082914A remains scope-held without own binding. Verify both feeds by CRICOS; suspended records absent.
