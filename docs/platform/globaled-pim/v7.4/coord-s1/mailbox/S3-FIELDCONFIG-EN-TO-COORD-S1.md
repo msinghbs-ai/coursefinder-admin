@@ -1772,3 +1772,5 @@ CLOSED 26 Dec 2026, 19:02:52 AEDT · Griffith · 1 exact first-fill reason uncha
 CLAIM 26 Dec 2026, 19:03:15 AEDT · RMIT University · English only · 9 first-fill gap reasons, one shared selected-bound same-overall band case.
 
 CLOSED 26 Dec 2026, 19:03:53 AEDT · RMIT · four shared score candidates review, same prior progression conflict, bound 113706D wrong quote role despite matching direct admission; 9 first-fill reasons unchanged. L12/H11 verified, 0 gain.
+
+CLAIM 26 Dec 2026, 19:04:04 AEDT · Victoria University Sydney and Brisbane (02475D) · English only · 4 gap reasons, one shared selected-bound band completion; do not conflate with Melbourne 00124K.
