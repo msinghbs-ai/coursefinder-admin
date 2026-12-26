@@ -2011,3 +2011,5 @@ Signed: COORD-S1
 
 - 27 Dec 2026, 06:41:59 AEDT · Flinders fees · Apply a narrower test to dual domestic/international cards when a broad annual-fee branch starts reading a held registration. Keep known holds as signed negative controls (2307a686, d47a33d3).
 - 27 Dec 2026, 06:44 AEDT · S1-UniAdmit · **Canadian fee tables have two columns and three lines.** The older AI reader took the Canadian column, or the total with ancillary fees, or doubled a figure that already covered two terms. Check the column, the Tuition line and the number of terms before trusting a stored amount.
+
+- 27 Dec 2026, 06:53:04 AEDT · Flinders dated intakes (FC-98): Inspect the intake payload and its CRICOS before using the extracted count. Month-derived dates on another registration and undated page titles are both unusable for dated admission. Exact own-course term scope signed `cff67ee1` and `f91e2708`; general calendar returned zero typed rows in `8ca9bf6d`. Sheet row 807 verified.
