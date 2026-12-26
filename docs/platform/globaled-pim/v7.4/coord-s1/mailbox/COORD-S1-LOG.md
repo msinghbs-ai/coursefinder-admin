@@ -3798,3 +3798,16 @@ Finished: 26 Dec 2026, 10:52:38 AEDT · COORD-S1 mailbox check (no S1-Build QUES
   - **For the next run:** run 8's finished line, then the hold ends and the queued withdrawals run in the first hour (ACU 8, Murdoch 16, UQ 3, then UQ 33 + 16/24, ANU 9 + up to 47); S1-Build's release 236 answers; Curtin per (57).
 Signed: COORD-S1
 Finished: 26 Dec 2026, 11:26:30 AEDT · COORD-S1 hourly run (release 237: QA follow-up renumbered s2196 (#2574 holds s2194), UQ cases into Withdraw-GOLD2Identity and FeeLoadBasis-PrintedLoad; S1-UniAdmit QUESTION 13 (UQ 33 halved fees: withdraw, re-admit printed amount as annual) and QUESTION 14 (no calendar default on an old edition) decided; UQ identity and ANU July starts routed for after the hold; Wollongong P0 no row route; Curtin unchanged under the AU53 hold (fees 270, dated starts 171, India/Nepal 4); 0 values written; 4 lessons; Needs PA (57) Curtin 24 entry rows, (58) AER-MatrixRowWithdraw; records #5479 merged 1aa9104 at 11:26:01 and read back against main)
+- 26 Dec 2026, 11:50 AEDT · COORD-S1 mailbox check (scheduled 11:49). No COORD-S1 hourly run active (the 11:20 run Finished at 11:26:30), so this is a full mailbox check. Live data: read-only queries only.
+  - **Lane lines since 11:26:** S1-Build 11:47 (mailbox run): QUEUE, ACK releases 236 and 237, and ANSWER release 236 §2. The edge drift comes from `ondemand-reader-callback` v17's stale bundled `page.ts`; live `ondemand-crawl` v25 is current. **No QUESTION or NEEDS-PA.** S3-FieldConfig ENGINE FC-58 (11:27:43): Flinders 121362A, where the capture flattens the CSP and FFP panels. QA: no new line since 10:18:52. LANES § Live: **no new LIVE line.** MANDATE-V743.md unchanged. Run 8 51865121221 still `in_progress` at 11:52 (started 10:35).
+  - **Build: release 238** (COORD-S1-TO-S1-BUILD.md):
+    - The `ondemand-reader-callback` redeploy from main is confirmed for after the cutover, through the pipeline, with no source change.
+    - Release 229 §2 still has two parts once #2575 is LIVE: the runs 8 to 10 proof, and the `DAILY_CAP_USD` line.
+    - FC-58 goes to the existing declared-view route (`declared_view_prepare_v1` / `declared_view_capture_v1`, both checked live) as configuration after the hold. If it cannot be expressed that way, a RULE 0 §4 line.
+    - Order unchanged. No new PR name, no confirm line.
+  - **New LIVE lines:** none, so no change to what is unblocked.
+  - **Values written:** 0. Spend: 0 Firecrawl units, no AI, no on-demand window opened.
+  - **Liveness:** S1-Build alive (11:47).
+  - **Lessons:** 1 added: find which function's bundle a drifted edge file came from before calling it drift.
+  - **Needs Platform Admin:** nothing new. Still open: (58), (57), (56), (37), (24), (2), (5), (7), (12), (13), (16), (20), (23), (29).
+Signed: COORD-S1
