@@ -4273,3 +4273,21 @@ RESTART LINE: Flinders University | links, Academy fees and intakes | active v41
 LESSON: Before treating an adapter-code link as a writer limit, search all stored copies of the exact 2027 address. A signed copy with the single correct CRICOS can qualify through the existing binding and link writer.
 
 STARTED 26 Dec 2026, 19:22:49 AEDT · restart · Check Flinders link dispositions and the next eligible Academy proof.
+
+HAND-OVER 26 Dec 2026, 19:28:19 AEDT · COORD-S1 / Layer 1 lifecycle reconciliation · FC-74 Flinders 043144F and 088943C. Their active registration rows conflict with the rendered 2027 own-title Handbook pages' no-new-students notices (BCASC from 2026; MNGAC from 2024). Signed 6b84efba on 54804df9/52559e19, codes empty on both; reconcile exact registration and new-student intake without moving either to the successor award. No bind, lifecycle mutation or admission.
+
+PROGRESS 26 Dec 2026, 19:28:19 AEDT · 47 bound/title gaps screened, 29 stored 2027 copies for 27 registrations, no target CRICOS. Two rendered notices captured for two credits, both child and parent windows closed. Both reports rerun and rows 777/J17 verified. 48 AU53 exceptions and no Flinders coverage movement. Fee drafts 45/46 and three Layer 4 items remain pending.
+
+RESULT: Flinders | two rendered 2027 Handbook admission notices signed on 6b84efba | two active registration conflicts for Layer 1 review | 0 admissions
+NEXT: Flinders | reconcile the two Handbook and register cases, recover the next exact eligible link, and check Academy fee and calendar decisions.
+RESTART LINE: Flinders University | links, Academy fees and intakes | fee v41/intake v39 current, drafts v42 and 45/46 | 6b84efba on 54804df9/52559e19 | exact-code Layer 1 review, three Layer 4 links, independent fee-period review and scoped calendar | keep links held where admissions are closed, test the next eligible exact source, finish Flinders before UTS
+LESSON: A 2027 Handbook page can serve continuing students after new admissions have ended. Render the page and check the admission notice before binding a dated successor.
+Finished: 26 Dec 2026, 19:29:00 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
