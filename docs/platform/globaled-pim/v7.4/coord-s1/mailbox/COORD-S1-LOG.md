@@ -4468,3 +4468,4 @@ Signed: COORD-S1
   - **Needs Platform Admin** (added this run): **New (75): RULE 0 §4 line from S1-Build (release 283 §2):** "The raw IELTS stage reads no university rule key, so an overall score worded before the test name (Flinders 109283A, copy 200bd7fc) cannot be set by configuration; the value stays unwritten." Standing items (16) and (56) unchanged.
   - Values written by COORD-S1: 0. Live data: not read or touched. Spend: none.
 Signed: COORD-S1
+Finished: 27 Dec 2026, 09:05:28 AEDT · COORD-S1 mailbox run (no S1-Build QUESTION or NEEDS open: its 08:37 QUESTION closed by release 285 and its own 08:47 ACK; no release, last 285; LIVE #2596, #2602, #2604 noted (part 4 opens the first new fee list after S1-Acceptance's check; #2602 first uses left for the 09:19 hourly); New (75) raw IELTS RULE 0 §4 line to the Platform Admin; 1 lesson; S1-Build alive 08:47; 0 values written; live data not touched; records #5845 merged 4149f6a and read back against main)
