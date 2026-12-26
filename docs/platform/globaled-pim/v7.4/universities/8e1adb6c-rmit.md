@@ -714,3 +714,23 @@ CLOSED · RMIT University (RMIT) · 22 Dec 2026, 11:47:25 AEDT · cumulative gai
 - 216 strict gap keys: 115 no canonical URL (L2/Layer 4 identity, not blanket absence of source); 101 missing own current index. Of those 101, 73 have current signed fields own code and 33 have current signed page_text, not typed or applicability proof. Ten changed current own-plan bindings 0101486, 0101487, 0101488, 0101489, 0101490, 113709A, 116298B, 121138J, 121139H, 121140D: signed fields `1b41b0fc` sole own code; current untruncated plan text jobs c0008a65/52f39be5/9cbe6f8a print “See admissions” only, no explicit academic grade. Do not treat the old common BP320/BH012 programme copy as exact plan evidence; preserve separately the previously proved special Mathematics/Statistics honours GPA and other prerequisites until companion binds and typed course route qualify. A current own-CRICOS plan is not current proof of its academic threshold.
 - 216/216 exact strict gap keys now have India/Nepal/Global action rows; previous India/Nepal rows retained, added 204 Global, 30 changed-plan rows (10 ×3), 3 source scope summaries. RMIT entry 2027 A1332:L1568 verified 237/237 values, 2844/2844 WRAP/TOP, previous A1327:L1331 exact, Field Configuration AU53 D11/G11 and RMIT 2027 J6 readback. Native visual render not available. 3 stored pages, 0 Firecrawl/AI credits, no live change, no consumer mutation to verify.
 - ENGINE/B6 COORD/S1: country heading + distinct column qualification/level + alternatives + exact companion/override/current index must be supported in deployed reader before safe C6 draft. Preserve release234/235 run8 write hold. No activation, case sets, admission or withdrawal. 152/152 broad and 216/216 strict gap reasons recorded.
+
+## English · S3-FieldConfig-EN · 26 Dec 2026, 13:07:17 AEDT · delta review CLOSED WITH BLOCKERS
+
+- Active 471, overall-covered 462, missing 9; 36 already-archived registrations excluded, no change to their retained requirements. Current shared signed c769bd8e2940 candidate join: 414 rows / 337 distinct copies / 7 jobs, of which 407 exact identity and 7 identity failures. Four classes: 361 incomplete bound, 45 incomplete unbound, 7 identity, 1 band-only. Exactly one full proof candidate; zero first-fill, zero complete bound/current singleton-index passes. No independent English test dispatched.
+- 113706D course 6a6c55e9-df95-4f95-bf9d-d7839a7a7c44 candidate 112223, job eb8a35de-560c-42b2-85cd-d11028fabd18, evidence 169814a0-2ba9-43e2-9c75-9eca11aafa02 sha256 8a3556bd3c6fadef570be35021892a1bdb670ffd5a727cfc395b7a5d014a0051: signed quote explicitly IELTS Academic O7.5 R7 W7 L8 S8; typed value agrees, all relevant proof checks true. Raw lowest_band null is not a contradiction when the named quote explicitly proves bands. Retained key 9e955bc0-5914-49ab-bc1a-6dd6d849a9fe O7.5/{} on older evidence bb94d1c2-fd44-4887-a784-ee407e5f1b47. Bound yes, exact current singleton no; retained-band/cutover parity remains COORD/S1 B6; no enrichment, no first fill. Do not transfer the archived sibling or infer other tests.
+- Nine exact current missing keys and reasons (all catalogue URL null, prior source checks maintained; not claim of no publication):
+
+| CRICOS | Course UUID | Current binding | Reason |
+|---|---|---|---|
+| 018594K | 224193a3-9aa2-43df-9438-0870fe810f34 | none | Mobility scope; refind search result 07e519f7 is not course proof |
+| 053516M | 1d312e88-4dab-4693-b119-ad9680ffb804 | none | Mobility scope; refind search result 671522de is not course proof |
+| 091377B | 943e169f-f91b-4a41-963f-4cf57b4f0173 | 55defaf4-8ada-43c2-a7d1-7505d5df5b88 | Mobility enrolment navigation; bound raw IELTS null |
+| 091378A | 638834a0-3402-40a8-b59d-a14e41b0fa03 | 55ce7728-096b-43cd-b12b-531b1901e722 | Partner exchange navigation; bound raw IELTS null |
+| 104537B | 79b87e35-7ddb-431b-9401-e5e4d6b321f2 | none | Search listing 15641fcb, not own course |
+| 110536H | a7b92ac2-fa8e-4b0f-b213-70431894549e | none | Wrong course 111190K (48628aae) |
+| 112049G | 26f1cab8-223e-47d7-b33f-fbe4296c5529 | none | Different C4441 course |
+| 114571F | bae34511-c53b-4e35-8b1f-cfaa663c3a9d | 79a96332-8d17-4490-befe-8de76dc4f1b9 | Design directory, bound raw IELTS null |
+| 117032J | ab13ae55-7515-4d64-8838-c1a17d44cecf | none | AD019 associate pathway, wrong award |
+
+- EN off; no draft, reader, capture, qualification, activation, write, consumer change or credits. Existing non-English lanes untouched. Release232 English write hold / Gate C 239 conditions still govern: no SQL-twin activation. Record current singleton index and partial bands as separate gates before retest.
