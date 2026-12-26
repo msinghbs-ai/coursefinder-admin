@@ -43,6 +43,8 @@ STARTED 25 Dec 2026, 01:40 AEDT · S2-Build-UI · release 176, V743-PHASE-PLAN-P
 
 ENGINE · S3-FIELDCONFIG-2 · Monash University · official links · 1 (082334K / B6007) · L3: `course_page_refind_v1(..., false, ...)` ranks `ce9cd02a-9fd8-4bfb-ab67-1ef1721dfbe2` as `would_rebind` / `cricos_code`. Signed page text on `07f0feea-ae2e-46fd-9aa5-0b25bd2a90f1` shows the code only in the no-results search sentence. `course_page_check_v1` correctly refuses `search_result` / `COURSE_IDENTITY_UNRESOLVED`. Apply was skipped. Exclude search-result candidates before ranking under the existing course-page identity work. The 2027 B6007 programme copy `eeca2022-cfbf-45f0-bf35-491535b4644b` names the degree and prints no CRICOS · 27 Dec 2026, 03:44 AEDT.
 
+ENGINE · S3-FIELDCONFIG-2 · Monash University · official links · 1 (069109F / 3940) · L3: `course_page_refind_report_v1` reports conflict on the Arts grouping page, but `course_page_check_v1` returns `identity_proof` / pass with `printed_own=false`, `printed_codes=[037831M]`, `printed_other=false`. Signed job `6d69d4f4-8938-4c80-bf16-c47eb732eee3` on copy `031eb1db-7736-45f6-9f00-cfdd272512a9` proves 037831M is the lead registration and 069109F appears only in the specialisation list. Preserve page and course identity boundaries. The dedicated 2027 3940 URL returned 404 (crawl `891c3ba7-4962-4845-9dda-2f11717171f9`). No apply. Existing course-page identity work · 27 Dec 2026 AEDT.
+
 ## Live
 S2-Build (or S1-Build as integrator) posts here when a fix or route is merged and read back live: `LIVE · <Pilot PR> · <item> · <what it unblocks: field, universities, courses> · <Melbourne time>`. Lanes read this file on every restart and run stage 8 for what it unblocks the same hour.
 
