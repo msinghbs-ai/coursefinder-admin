@@ -1740,3 +1740,5 @@ Finished: 26 Dec 2026, 18:05:20 AEDT
 STARTED 26 Dec 2026, 18:53:11 AEDT · restart · English-only AU53 fresh mandates/coverage, changed reader evidence and qualification/cutover gates; pick exact material source cases by rank.
 
 CLAIM 26 Dec 2026, 18:55:35 AEDT · Southern Cross University · English only · reopened for #2579 step 1 independent clearance and new shared signed candidates; review against exact 15-gap record, no English write or switch before cutover.
+
+CLOSED 26 Dec 2026, 18:57:23 AEDT · Southern Cross University · English · shared job afa19ac7 (19 incomplete, 5 explicit band leads, no selected bound proof), 15 exact reasons preserved; 0 gain. #2579 step1 CLEARED but no B6/switch. Register Southern Cross 2027 L12 + Field Configuration AU53 H24 exact 2 updates, 2 metadata and 70 unchanged neighbours. Next ranked changed-source groups.
