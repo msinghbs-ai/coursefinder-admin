@@ -1814,3 +1814,5 @@ NEXT: Southern Cross English rule21 progression first on material qualification/
 RESTART LINE: Adelaide/Flinders CLOSED | English | no new version; SCU21 and 61–74 qualified/unactivated, UNE44 draft/unactivated | Adelaide 0a5b8c21/9ec0d618, Flinders 8e9678ae/413aa1c4/c8b2d73d; D74 checkpoint136865 | release256 #2584 and #2586 step1 LIVE, #2579 step2/C(6)/dispatcher/cutover/B6 English held; #5485 source-to-band fidelity open | rerun mandatory SQL and gate; rescreen candidates >136865 and missing-course selected binding/read delta after 26 Dec 20:55:19 AEDT (09:55:19Z); preserve exact gap reasons/retained rows, SCU first on material route change.
 LESSON: Fresh signed same-code successor can resolve identity without proving programme-specific English; require explicit combined-award selector, and reconcile refreshed band-only candidates to existing exact keys rather than counting requalification as gains.
 Finished: 26 Dec 2026, 20:57:44 AEDT
+
+STARTED 26 Dec 2026, 21:49:10 AEDT · restart · English only: reread current mandates and registers, verify AU53 coverage and activation gate, inspect newly changed exact evidence.
