@@ -4335,3 +4335,21 @@ RESTART LINE: Flinders University | links, Academy fees and intakes | fee v41/in
 LESSON: Read every offering block on a rendered Handbook page. A course can list a domestic offering first and active international offerings further down. When editions show the same CRICOS, use the page that proves an active international offering.
 
 STARTED 26 Dec 2026, 21:29:43 AEDT · restart · Check current Flinders dispositions and work the next eligible exact source.
+
+RESULT 26 Dec 2026, 21:35:45 AEDT · FC-78 · 119623C CLAWCR exact 2027 active international page signed in 20d024d8 and ba8828d4; binding 457493. Links-only 024253d6 settled with one first fill and receipt 457495. Canonical and both v3 consumers agree. Link gaps 105→104. Both reports ran and register row 781/J17 verified.
+
+HAND-OVER 26 Dec 2026, 21:35:45 AEDT · COORD-S1 / Layer 1 lifecycle reconciliation · 107188E current own-title BISEEC copy 7b074663, signed 20d024d8, no new students and teach-out from 2025, no exact CRICOS. Registration remains active. Preserve the held link and check the exact registration separately from the named successor. No status change or fee/intake decision.
+
+RESULT: Flinders official links | 119623C first fill, receipt 457495 | catalogue and both v3 consumers verified | link gaps 105→104
+NEXT: Flinders | recover the next exact current link and check Academy fee-period and scoped calendar decisions.
+RESTART LINE: Flinders University | links, Academy fees and intakes | active v41/v39, draft v42 and rules 45/46 | 20d024d8, ba8828d4, request 024253d6, receipt 457495 | 104 link gaps, BISEEC teach-out review, existing Layer 4, independent fee review, scoped calendar | retain verified CLAWCR and test the next eligible source before Flinders closure and UTS
+LESSON: When stored text is only a Handbook shell, wait for the course content and verify the signed CRICOS and offer status before binding.
+Finished: 26 Dec 2026, 21:36:18 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
