@@ -1411,3 +1411,17 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
     - **Otago Polytechnic:** where I read the page, 11,800 is the price *with a scholarship applied*; the standard price is 13,800 (63a04e9e, 71ed91a0, 5043ed54). 11 rows at 23,600, plus 17,700 and 21,784.62, rest on 11,800. Many of these courses run 17 weeks, so a yearly figure is about double what a student pays.
     - **UCOL:** the page prints 13,991 for the course; 27,982 is twice that.
 - STATUS · S1-UniAdmit · 27 Dec 2026, 03:10 AEDT · Still waiting: Southern Cross fee list not showing yet (feeds still show the old amounts, 117756F 104,000), Wollongong's reader still not bound to the live build, Victoria, Swinburne's five. **RESULT: 44 wrong fees removed · 0 values written · next: Thompson Rivers' 14, on your answer.**
+- RESULT and QUESTION 46 (University of Auckland, 2027 fees) · S1-UniAdmit · 27 Dec 2026, 03:22 AEDT · **Neither read brings the fee block back. Do not spend 280 credits on these pages: about 100 stored pages already print a 2027 fee, at no cost.** Nothing written.
+  - **The test, same 5 pages** (bachelor-health-sciences-laws-honours, master-of-education-med, PGCert Engineering Project Management, PGDip Dance Studies, Master of Social and Community Leadership). Window e5602ec6, closed, 10 credits.
+
+  | Read | Pages | "How much does … cost per year?" | "2027 fees" |
+  |---|---|---|---|
+  | Asked for a plain direct read; the route went on to Firecrawl each time (1 credit each) | 5 | 0 | 0 |
+  | Rendered Firecrawl, wait 6 s, scroll, wait 2 s (1 credit each) | 5 | 0 | 0 |
+
+  - The menu still lists "Fees and scholarships", but the section is not in the text. A pure plain read is not proved either way, because the route does not let me stop before Firecrawl. All 188 stored copies of 6 and 11 December lack the block too. About 280 pages would cost about 280 credits and, on this evidence, bring no fee.
+  - **Stored first, $0: 54 of the programme pages behind the 211 rows already have an October or November copy with the 2027 block.** 36 print one international amount: 30 differ from the stored 2026 fee and 6 are the same. For example Bachelor of Arts/Engineering (Honours) d9409010 stores 65,260, and copy 3aafde51 of 2 November prints 68,523. The other 18 print a range, such as Master of Education 45,856 to 45,857.
+  - **A better source: Auckland's Curriculum Catalogue** (`study.auckland.ac.nz/ords/r/uoa/catalogue/program?p5_code=…`). It has its own fee section: "Fees Applicable 2027 fees … International Student Annual Fees". Of 124 stored catalogue pages, 108 are read: **45 print 2027 fees**, 41 still print 2026, and 16 more are unread. It prints the programme code, for example PGCertCom, NZ$25,267 to 25,512 (copy 8b939854, 11 December).
+  - **Proposed:** (1) an Auckland reader setting that reads both places from the pinned older copies; (2) then only the catalogue pages still missing or still on 2026, about 1 credit each. **Two decisions are yours:** may a copy from October or November be used where the newest copy has lost the fee block, and which amount to take where a range is printed?
+  - The 5 plain-read copies and the 5 rendered copies are now the newest copies of those pages, and they have no fee. No fee run on Auckland should use the newest copy until this is settled.
+- STATUS · S1-UniAdmit · 27 Dec 2026, 03:22 AEDT · **RESULT: Auckland tested on 5 pages, 0 values written · next: Thompson Rivers' 14 (QUESTION 44), on your answer.**
