@@ -823,3 +823,25 @@ Exact native sheet notes L12/H17 verified 2/2 and target metadata, 70 neighbours
 - Link control job `aa5534c6` completed 6/6. 105501F's Handbook `bc71135a` again printed singleton 105501F; its same-title marketing copy `bf650078` printed 121503D. 048576G `04e3619d` remains title-only. 063691B's Handbook `9d7f2e18` prints its exact code; its existing marketing page `83c0552d` is a title-only control and that course already has a canonical link. The three existing Layer 4 link items remain pending. No unnecessary replacement or capture.
 - After binding, link classes 2/4/5 changed from 3/62/49 to 4/62/48. Published link coverage remains 363 of 477. Eight stored pages read across three jobs, zero new captures, admissions or activations. Native readback verified row 774 formatting and values plus AU53 J17; entry tab reviewed. The Academy tests and fee review in FC-68–70 remain the next fee/intake work.
 - Lesson: For a same-address copy, read the exact active module selected by the declared-view guard. The default fields read may select the latest fee mapping even when the binding requires the intake mapping.
+
+## EN shared current-build delta
+26 Dec 2026, 18:00:33 AEDT · EN Flinders current-build shared read delta: 18 D74 rows / 16 signed copies / 15 distinct active retained courses, jobs f94ca375, 595b5c17, 31c0a591, ab625ae58695. All 16 own parsed CRICOS/intl=true and full signed text hash match; 12/15 exact current bound copies; every typed IELTS incomplete. 121362A (85a7505e bound, 5c34c2e2 not bound) again explicitly 7 overall and all four 7, candidate 130238, retained O7/no bands; not an admission. Others print only O6/O7 in candidate quote, 110759D/113274A already retain S/W6; do not infer missing bands. 447/477 covered; 30 exact gap reasons unchanged, no first fill. Release232 B6 writer hold, no new mapping or replay; no capture/AI/reader cost attributed to EN. Lesson: current-build shared rows are reusable diagnostics, not complete named-component or admission evidence.
+| Code | Candidate | Copy | Job | Printed candidate text |
+|---|---:|---|---|---|
+| 098433J | 130229 | 04233694-9436-4c25-aece-7456155551e3 | 31c0a591-2403-4985-86a1-e69630521b56 | IELTS overall 6.0 |
+| 111908K | 130232 | 0ab76bdc-bf17-40f5-941d-8b748e3b1178 | 31c0a591-2403-4985-86a1-e69630521b56 | IELTS overall 7.0 |
+| 119232G | 130234 | 14daddfb-64b7-4982-825e-99e89292b5be | 31c0a591-2403-4985-86a1-e69630521b56 | IELTS overall 6.0 |
+| 121087D | 130237 | 194164ef-9115-475c-8f2e-e2d8085eb737 | 31c0a591-2403-4985-86a1-e69630521b56 | IELTS overall 7.0 |
+| 058294B | 130240 | 28ae3456-da4a-43fd-9c82-e00e8633b0fe | 31c0a591-2403-4985-86a1-e69630521b56 | IELTS overall 6.0 |
+| 110759D | 130243 | 2cb46e34-bd21-4ef0-897a-76c281bb0088 | 31c0a591-2403-4985-86a1-e69630521b56 | IELTS overall 6.0 |
+| 121093F | 130244 | 2f68f732-7545-4b12-a69d-9968378830d5 | 31c0a591-2403-4985-86a1-e69630521b56 | IELTS overall 7.0 |
+| 113274A | 130246 | 38239fb7-6d18-464e-a845-71a63b468a55 | 31c0a591-2403-4985-86a1-e69630521b56 | IELTS overall 6.0 |
+| 083451G | 130247 | 3886922f-103c-4fcf-a310-ca992aa5dc61 | 31c0a591-2403-4985-86a1-e69630521b56 | IELTS overall 6.0 |
+| 116862A | 130248 | 3b826f02-132f-4e67-9d20-66a53192e96a | 31c0a591-2403-4985-86a1-e69630521b56 | IELTS overall 7.0 |
+| 121362A | 130235 | 5c34c2e2-8763-4a9e-9b85-dbd9b367f668 | 595b5c17-08cd-439b-a263-9595367413ac | IELTS 7.0 overall and 7.0 in Writing, Speaking, Reading and Listening. |
+| 121095D | 130249 | 7a7afd62-1e1e-4d5c-9b68-3ce2cf7d91a7 | 31c0a591-2403-4985-86a1-e69630521b56 | IELTS overall 7.0 |
+| 121362A | 130238 | 85a7505e-0e2f-460b-8a83-328640df2e37 | 595b5c17-08cd-439b-a263-9595367413ac | IELTS 7.0 overall and 7.0 in Writing, Speaking, Reading and Listening. |
+| 023581F | 130251 | 93ef57fa-8f27-442c-af9d-0501d247d69a | 31c0a591-2403-4985-86a1-e69630521b56 | IELTS overall 6.0 |
+| 092433B | 130253 | bb283a09-a8af-43d9-bf0c-be2d4a6e7bc2 | 31c0a591-2403-4985-86a1-e69630521b56 | IELTS overall 6.0 |
+| 114450D | 130254 | df1064c4-a038-436f-87c2-797abe8509d9 | 31c0a591-2403-4985-86a1-e69630521b56 | IELTS overall 6.0 |
+No new EN reader invocation, canonical/consumer writes or receipt. Sheet L12/H17 values, metadata and 70 neighbours verified; no visual render. CLOSED with existing reasons, B6.
