@@ -1428,3 +1428,5 @@ CLAIM 26 Dec 2026, 11:00:10 AEDT · The University of Melbourne (UniMelb) · de6
 HANDED-ON 26 Dec 2026, 11:01:30 AEDT · The University of Melbourne · English · 127 exact existing gaps unchanged; 13 held retained-band companion cases, 5 complete matches, all 18 unbound; 8 indexed, 3 same-hash audience disparity; exact manifest and sheet L487/H15 verified. No B6 or new admission. Next Macquarie material proof per live gap order.
 
 CLAIM 26 Dec 2026, 11:01:41 AEDT · Macquarie University · 188103a5-1aba-4f99-bd3e-0416659086d3 · English only · S3-FieldConfig-EN · next changed cohort by live gaps (84); read-only shared typed proof comparison
+
+HANDED-ON 26 Dec 2026, 11:04:40 AEDT · Macquarie University · English · 306 active, 222 overall, 84 exact reasons unchanged. 364 shared typed rows/9 jobs: 327 incomplete, 37 historical non-international unresolved, 161 exact indexed but incomplete; 0 eligible complete proof. 075265K conflict stays held; record + sheet L12/H10 verified; no capture, activate, admit or withdraw. B6/232/234 hold. Release claim; next UWA changed cohort.
