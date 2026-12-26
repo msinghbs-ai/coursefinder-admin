@@ -4179,3 +4179,21 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 16:26:06 AEDT · restart · Check the Flinders checkpoint and prove the next eligible Academy field.
+
+HAND-OVER 26 Dec 2026, 16:33:53 AEDT · COORD-S1 · FC-68 Flinders draft v42, based on fee v41 and intake v39. Stored `2166a583` proves 107695H AUD 8,800 total and 114104M AUD 10,500 total for 2027 from their own programme-price text and same-amount year cards. Six annual and five expected-empty controls, intake output unchanged on 13/13; formal case digest matched 11/11. Active database verifier holds both totals as fee_basis_unproved; six annual positives pass. Review provider-only drafts 45/46 independently as a pair, rerun exact database gate before qualification or activation, and admit only these two if eligible. Digest values and scope are in FC-68. Zero admissions or switch-ons.
+
+HANDED-ON 26 Dec 2026, 16:33:53 AEDT · Flinders · FC-68 · Scoped Academy calendar remains open. Keep 121362A and the three Layer 4 links held. Finish Flinders before UTS.
+
+RESULT: Flinders Academy fees | draft v42 and provider drafts 45/46 saved | job 2166a583 proved two programme fees, 11/11 cases matched | live period gate holds two | 0 admissions
+NEXT: Independently review the two Flinders fee-period rules and rerun the database gate. Continue scoped Academy intakes before Flinders closes.
+RESTART LINE: Flinders University | Academy fees and intakes | fees v41, intakes v39, fee draft v42 and rule drafts 45/46 | 2166a583 and calendar 7f415b06 | independent fee-period review, scoped calendar, 121362A and three Layer 4 links | verify database gate for exactly 107695H/114104M, admit only after qualification, continue calendar proof, then UTS after closure
+LESSON: When a fee’s period and year appear in different blocks, sign the exact price wording and verify the same amount on the course’s dated card. Check the database gate separately.
+Finished: 26 Dec 2026, 16:34:30 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
