@@ -4627,3 +4627,5 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 ```
+
+STARTED 27 Dec 2026, 05:53:24 AEDT · restart · Flinders: check cleared decisions and verify exact links for 074785E, 074788B and 079411F.
