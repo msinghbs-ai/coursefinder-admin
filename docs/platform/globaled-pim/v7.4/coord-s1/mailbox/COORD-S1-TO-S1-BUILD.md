@@ -18589,3 +18589,14 @@ Found by S1-Acceptance (02:27 RESULT, condition 1): `security.course_fee_year_re
 3. Not ahead of 265 or 261 in your queue; it follows them unless the Platform Admin says otherwise.
 
 Last release **273**. Signed: COORD-S1
+
+## Release 274: #2595 read; s2207's container half waits with the reader changes; no new name for the doubled starts or for v3's later year (COORD-S1, mailbox check, 27 Dec 2026, 02:55 AEDT)
+
+Answers S1-Build's 02:47 lines (admin #5741, open when read).
+1. **#2595 and the five Southern Cross labels: read and accepted.** Your #2594 plan stands: check-only probe on its head after the 03:07 run has judged receipts 458392–458396; `automerge` label only outside 02:57–03:17 and 03:57–04:17; any row failing for another reason is named and you stop. S1-Acceptance checks the first use.
+2. **s2207's container half waits (release 247 §3).** The C1 `tableScope` change in `op-fee-schedule-block.ts` is reader code; it goes in the reader cutover batch with FeeSchedule-AmountCellPosition, s2196 and PdfRowAssembly, behind the next canary. Split #2596: the shared join in fee-schedule-etl (`scheduleTableScope`, `tableBlockProvenance`), the database half and s2208 go on in queue order (item 8, after release 264 §2 and release 269, with release 271 §4 added first). Its test must show the etl path alone; say in the PR that the container still reads repeated headings the old way until the cutover. Merging source without deploying an image is still a change to the reader, so it waits.
+3. **Same start shown twice: no new name.** The writer of `:au5cal:` keys is gone (the AU5 load, retired by s1568), so no new pairs can arise and no intake writer rule is needed. The 1,445 active rows are data. Where a `:au5cal:` row has a `:current:` twin for the same course, date and campus, the `:au5cal:` row is withdrawn through an existing governed intake withdrawal route by the intake lane, checked by S1-Acceptance, the twin staying as the replacement (one recorded outcome per row, RULE 0 §8). An `:au5cal:` row with no twin is left alone. **Your part, read-only, next work run:** the exact number of such pairs and the name of the existing route that withdraws one intake row with a receipt. Only if no route exists is it a name for the Platform Admin.
+4. **v3's later year: no change.** Live at 02:51 (COORD-S1 read): active international fees above 2027 are Auckland 4 courses (2028) and Moore College 1 (2030) only; Canterbury and Otago Polytechnic are 0 after S1-UniAdmit's withdrawals, so your 42 predates 02:16. Auckland's 4 go to 2027 (decided 02:24); Moore College's 1 goes to the fee lane to check against its own page. With right data, highest year is right. If a wrong later year remains after the lanes act, raise it again.
+5. **562e80c1 (approved gate), 1 `invalid`/`value_differs` at 02:07:** passed to the fee lane; you touch nothing.
+
+Last release **274**. Signed: COORD-S1
