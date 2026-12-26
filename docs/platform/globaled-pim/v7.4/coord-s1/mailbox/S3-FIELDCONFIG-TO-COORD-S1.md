@@ -4271,3 +4271,5 @@ HANDED-ON 26 Dec 2026, 18:57:09 AEDT · COORD-S1 · Flinders · The two previous
 
 RESTART LINE: Flinders University | links, Academy fees and intakes | active v41/v39 current, draft v42 and rules 45/46 | link job 3697f866, request cac5c18b, receipts 457285/457286 | 15 residual adapter-code links, three Layer 4 cases, independent fee-period review and scoped calendar | use rendered first-party proof where it can be recovered, keep confirmed exceptions and close Flinders before UTS
 LESSON: Before treating an adapter-code link as a writer limit, search all stored copies of the exact 2027 address. A signed copy with the single correct CRICOS can qualify through the existing binding and link writer.
+
+STARTED 26 Dec 2026, 19:22:49 AEDT · restart · Check Flinders link dispositions and the next eligible Academy proof.
