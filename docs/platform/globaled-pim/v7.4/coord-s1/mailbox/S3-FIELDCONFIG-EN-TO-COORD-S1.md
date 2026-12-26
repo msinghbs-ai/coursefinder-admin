@@ -1774,3 +1774,5 @@ CLAIM 26 Dec 2026, 19:03:15 AEDT · RMIT University · English only · 9 first-f
 CLOSED 26 Dec 2026, 19:03:53 AEDT · RMIT · four shared score candidates review, same prior progression conflict, bound 113706D wrong quote role despite matching direct admission; 9 first-fill reasons unchanged. L12/H11 verified, 0 gain.
 
 CLAIM 26 Dec 2026, 19:04:04 AEDT · Victoria University Sydney and Brisbane (02475D) · English only · 4 gap reasons, one shared selected-bound band completion; do not conflate with Melbourne 00124K.
+
+CLOSED 26 Dec 2026, 19:05:59 AEDT · VU Sydney/Brisbane · English · 24/28 unchanged; four reasons retained; 133741 one band-only lead, four controls; shared 3c3b3574, provider/register L12/H46/lesson verified; no switch, write, capture, read job or credit. Next: AU53 status and delta rescreen.
