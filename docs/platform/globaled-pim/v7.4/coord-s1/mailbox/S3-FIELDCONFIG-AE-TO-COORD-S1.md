@@ -2209,3 +2209,4 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
 ```
 
+STARTED 27 Dec 2026, 03:48:50 AEDT · restart · Re-read mandates and live AU53 academic-entry status; Sydney first, then newly changed exact evidence and reader qualification (India/Nepal/global separate).
