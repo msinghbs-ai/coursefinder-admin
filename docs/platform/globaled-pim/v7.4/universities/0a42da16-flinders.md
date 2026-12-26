@@ -1533,3 +1533,8 @@ Correction (27 Dec 2026, 08:06:05 AEDT): the bounded Flinders signed evidence de
 - Two original PDFs captured, 2 Firecrawl credits (one each), no AI. Both child and parent capture windows closed. Plan snapshot 40,728 at close. Flinders 2027 row 810 and AU53 J17 updated.
 
 Lesson: Flinders fees and deadlines · Before changing a fee, compare the current official schedule with the newest own-course copy and verify the writer receipt and both feeds. A course-scoped fee request can still launch provider-wide reads. For closing dates, verify guide edition and course identity separately from the printed date.
+
+## FC-101 result update · 27 Dec 2026, 08:45:21 AEDT · 0100912 fee replacement verified
+
+- Audit receipt **459936** at 08:44:00 AEDT, writer job `1611ca50-422d-4078-8c62-35ebb71079ed`: active **AUD 47,600 annual, 2027 international** `951602d8-92c1-4945-883c-2150278c8ded` cites exact bound `7b30722e`. Prior **AUD 45,600** row `5a5405fb` is superseded. The writer job produced one fee-slot replacement. Website v3 and Zoho v3 both return course 0100912, 2027 provider-current annual AUD 47,600. No first-fill gain; Flinders still has 175 fee gaps.
+- The higher-level `2dbae7c8` status still reports running/read with zero published counters at this checkpoint, despite the writer receipt and both readbacks. Do not resubmit. The underlying run also launched provider-wide fee/intake reads while recording a one-course fees write scope (release 279 §2). Flinders 2027 E810:J810 and Field Configuration AU53 J17 updated and verified.
