@@ -4199,3 +4199,9 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 16:47:18 AEDT · restart · Flinders: verify independent fee-rule review and prepare scoped Academy calendar evidence within canary limits.
+
+## FC-69 — 26 Dec 2026, 16:49:21 AEDT · Flinders Academy calendar evidence
+
+PROGRESS 26 Dec 2026, 16:49:21 AEDT · Flinders · 0 gains · Coverage unchanged (477 active; 114 links, 175 fees, 298 dated intakes missing). Both mandatory reports rerun. Signed PDF `4b805e7a` isolates the Pre-Masters teaching-date column and finds duplicate programme headings across tables. Eight candidate pairs across 107695H, 114105K and 114104M, with Health August excluded. Existing calendar job `7f415b06` returned zero typed rows. No new reader run or activation during the S1-Build canary hold. v42 and fee rules 45/46 still await independent review as recorded in FC-68. Sheet row 772 and AU53 J17 verified. [Evidence and controls](../../universities/0a42da16-flinders.md#fc-69--26-dec-2026-164921-aedt--academy-pdf-programme-and-commencement-columns)
+
+RESTART LINE: Flinders University | Academy intakes and fees | intake v39, fees v41, draft v42 and rules 45/46 | signed PDF 4b805e7a, zero-row calendar 7f415b06, fee test 2166a583 | S1-Build canary clearance, scoped calendar proof and independent fee review | after clearance test the exact calendar and excluded rows, then verify eligible fees through the database gate; retain 121362A and the three Layer 4 holds; finish Flinders before UTS.
