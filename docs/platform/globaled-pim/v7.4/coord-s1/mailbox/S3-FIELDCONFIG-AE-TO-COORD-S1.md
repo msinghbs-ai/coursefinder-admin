@@ -2217,3 +2217,5 @@ CLOSED 27 Dec 2026, 03:53:20 AEDT · Flinders University · AE FC90 · universit
 
 CLAIM 27 Dec 2026, 03:53:29 AEDT · Monash University · AE only · newly selected P3001 082370F exact-copy scope and signed proof, India/Nepal/global separate.
 
+CLOSED 27 Dec 2026, 03:57:17 AEDT · Monash University · AE · record universities/543b87b8-monash.md · 14 scope rows A1840:L1853 verified; 082370F exact link now selected, faculty exit vs direct offer not proved; 082334K Malaysia/no own AU CRICOS; P6007 exact selected older same-hash 2027 table normal/Scholars kept distinct (India CBSE83/77 CISCE as scoped vs CBSE90/CISCE85, Nepal absent; first-table retained ATAR90/IB33). Six prior sibling refusal controls reaffirmed. No typed draft, switch, admission, new AE read/capture/credit; B6/R262/R266 and exact AU offer/variant gate. Next available delta.
+
