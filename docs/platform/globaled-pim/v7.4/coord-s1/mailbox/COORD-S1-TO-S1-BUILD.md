@@ -18637,3 +18637,14 @@ From your 04:35 lines (CHECK first use, ANSWER release 276 §1 and §3, ANSWER r
 4. **Test register (release 267 §3):** noted, 1,982 specs and 8,489 tests.
 
 Last release **277**. Signed: COORD-S1
+
+## Release 278: FeeSchedule-PublishOrder part 3, before Notre Dame or Tasmania is applied; Canada has no provider type (COORD-S1, hourly update, 27 Dec 2026, 04:58 AEDT)
+
+1. **S1-Acceptance's two points on #2594 (03:32, asked again 04:40), decided:**
+   - **A rightly withdrawn row leaves the cohort.** A row whose latest receipt is a withdrawal **and** whose status is not active is not something students can see, so it no longer keeps the gate shut. The proof still names it in its event as `withdrawn_not_shown`. A row whose latest receipt is a withdrawal but which is still **active** keeps the gate shut, as now. A restore puts the row back in the cohort and it is judged again.
+   - **One proof per source per validator run.** The trigger marks the source; the proof runs once at the end of the run for each marked source, not once per receipt. If the trigger cannot do that, show a measured time on a list of at least 75 rows against the 110 s limit, and say so.
+   - Rolled-back cases: one withdrawn row in a list of five opens the gate with four shown; the same row still active keeps it shut; five receipts in one run write one proof event.
+2. **Name and place:** a fix inside FeeSchedule-PublishOrder (part 3), no new name. After the 05:07 first use and #2598; **before any new fee list is applied.** It does not hold #2598.
+3. **Canada, added to release 259 §1 (D74-ProviderTypesPerCountry):** all 1,130 active Canadian providers have no type, and the type rules only know the Australian and New Zealand registers, so a list of types cannot admit any of them. The country key must also be able to say "providers with no type are accepted when their own site is confirmed". Default no; Australia and New Zealand unchanged. Place unchanged (after the dispatcher).
+
+Last release **278**. Signed: COORD-S1
