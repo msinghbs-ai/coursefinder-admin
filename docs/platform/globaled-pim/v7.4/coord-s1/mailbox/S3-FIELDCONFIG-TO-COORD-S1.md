@@ -4364,3 +4364,5 @@ HAND-OVER 26 Dec 2026, 21:52:27 AEDT · COORD-S1 / Layer 1 · 116631E active reg
 
 RESTART LINE: Flinders University | links, Academy fees and intakes | active v41/v39, draft v42 and fee rules 45/46 | links 783db7b6, receipts 457534–457535; source fe223a55 and 4a875a27 | 102 link gaps, 116631E registration review, five current intake identity holds, independent fee review and scoped calendar | retain settled 2027 links and test the next exact source before closure and UTS
 LESSON: Check signed course identity and year context before treating an extracted date as eligible. On shared pages the reader can name a sibling, while a guide link can supply a year to a month-only start.
+
+STARTED 26 Dec 2026, 22:23:13 AEDT · restart · Check the current Flinders handover and work the next exact eligible case.
