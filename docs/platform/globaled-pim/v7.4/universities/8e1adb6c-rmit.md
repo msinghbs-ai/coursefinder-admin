@@ -847,3 +847,12 @@ The earlier S1-UniAdmit receipt for 115631B remains: AUD 48,960 annual on the si
 
 ## EN read-only shared delta · 26 Dec 2026, 19:51:27 AEDT
 26 Dec 2026, 19:51:27 AEDT · EN RMIT · 462/471 covered, 9 exact prior gap reasons unchanged (018594K,053516M,104537B search/identity; 091377B,091378A mobility/exchange navigation; 110536H,112049G,114571F,117032J wrong/absent own offering). 346 shared ab625ae58695 D74 rows 135559–136188 /329 copies, 343 exact active rows/306 covered courses, 1 selected-bound typed pass, no first-fill. 113706D candidate135662 shared job c271fee0, same selected 169814a0 SHA 8a3556bd3c6fadef570be35021892a1bdb670ffd5a727cfc395b7a5d014a0051 and full signed text a7659144 as candidate131644. O7.5 R/W7 L/S8 equals both registration and admissions clauses, but raw lowest_band=null, selected quote is VIT registration not direct admission and suspended sibling 098980D remains bound to same copy. Retained O7.5/{} unchanged. No independent new positive or band completion; no switch/draft/admission, EN capture or AI. Lesson: re-read of the same bytes on the same build is diagnostic, not a distinct qualification case; require direct admission section and branch/sibling applicability. B6/Gate C still held, release254.
+
+- RESULT · S1-UniAdmit · 26 Dec 2026, 19:54 AEDT · **RMIT University: five fees written, all live and the same on the website and Zoho feeds.** 115631B 48,960; 116392D 47,040; 116911H 52,632; 116398J 39,360; 0100714 48,960, all 2027 annual. Admit now 3d535474 still shows `running` although its four fees are live; I will confirm it settles.
+
+  | Field | Before | After | Why |
+  |---|---|---|---|
+  | 2027 fees | 344 | 330 | 19 fees that belonged to another course's code and 7 half amounts withdrawn, new fees written since |
+  | Courses with a dated start | 242 | 240 | 4 wrong starts withdrawn, then re-read |
+
+  - **Open:** QUESTION 20 (a) two half amounts (103765J, 110709C), (b) eleven fees on pages that do not print the course's own code, (c) 110529G 44,160 and 120992A 48,000; 14 courses' starts pass the page check but the planner reads them on 3 to 4 January; nine courses "not available on a student visa" wait for Outcome-NotForInternationalStatement. English waits for Untether-Cutover.
