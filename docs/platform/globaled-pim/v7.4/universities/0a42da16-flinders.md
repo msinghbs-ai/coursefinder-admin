@@ -1015,3 +1015,37 @@ FIELD-PICTURE scoped read: fees 302 admitted / 2 current / 2 older / 126 bound /
 | 119310J | c1be5263-ae2c-42e9-8ad9-1c4c389673c6 / 367f4a1f-8ef9-4c1c-813b-e37f7425e212 / SHA 5bedefde9d5a727ba6b5e3fd9f9776d3bf7c9850a2136114427ebf15051cc283 | Exact singleton intl=true, degree/equivalent OR diploma/equivalent in education or aligned curriculum area AND ≥5 years post-qualification professional experience incl leadership; Dean discretion. Paused 2027, not eligible. |
 | 121094E | e29000b8-4482-4700-8fd0-617dadecbef4 / 367f4a1f-8ef9-4c1c-813b-e37f7425e212 / SHA 6eff16e05d5272b3e8d30102ccfbc6c8427d9b4ec04576c27e2b30433e4a458f | Exact selected 2027 active international BOTH. Internal transfer: 3 years FTE in BOT AND level-3 GPA≥5.0; >3 years normally ineligible, first 90 units assessed with conditional offer/GPA, ranked, supervisor/project availability and discretionary Dean entry. Inherent/placement and progression separate. Not direct-country entry. |
 Sheet A1554:L1577, F6 and G17 verified. No new production writes by this lane.
+
+## FC-82 — 26 Dec 2026, 23:35:42 AEDT · Flinders link inventory and Layer 4 decisions
+
+Both reports ran from main. AU53 reader exceptions: 34, with Flinders absent. Flinders has 477 active courses and 101 link, 175 fee, 298 dated-intake, 476 deadline, 30 English, 289 entry, 262 description, 0 duration, 1 campus and 85 delivery gaps. Scoped FIELD-PICTURE link classes: 376 admitted, 3 current extracted, 52 bound with nothing extracted and 46 evidence linked without a bound page. Flinders 2027 rows 785–791 and AU53 J17 verified; entry register read through 1577.
+
+| Course | Exact 2027 address attempted | Capture | Outcome |
+| --- | --- | --- | --- |
+| 031343J | https://handbook.flinders.edu.au/courses/2027/hbbsc | `cc4a6010-5c75-4c1e-bda8-210b0bccd2e8` | HTTP 404 |
+| 048585G | https://handbook.flinders.edu.au/courses/2027/bcadr | `3c908ba0-f947-4f3f-a186-73d4189d067e` | HTTP 404 |
+| 088779K | https://handbook.flinders.edu.au/courses/2027/mpara | `6933aa68-393f-4ebc-8131-950cea9a2951` | HTTP 404 |
+| 106247G | https://handbook.flinders.edu.au/courses/2027/mmci | `ea04c386-12d1-473f-b1e6-b96eba9aaf67` | HTTP 404 |
+| 106248F | https://handbook.flinders.edu.au/courses/2027/mmca | `87794ba4-7b5b-4ce0-8404-c6d0a47e0d5a` | HTTP 404 |
+| 111913B | https://handbook.flinders.edu.au/courses/2027/MCPEPA | `4e14dc0a-80d0-428d-8d5c-f920b0c9da54` | HTTP 404 |
+
+- 031343J: current [HBPS](https://handbook.flinders.edu.au/courses/2027/hbps) `439dbc02` has active onshore international offering and prints singleton **080522M**. No transfer of link.
+- 121091H: current [BSPT](https://handbook.flinders.edu.au/courses/2027/BSPT) `fa728572` has active onshore international offering and prints singleton **121092G**. No transfer of link.
+- 111913B: own [2025 MCPEPA](https://handbook.flinders.edu.au/courses/2025/mcpepa) `7704e975` prints exact 111913B and “This course is no longer available to commencing students from 2024.” Active registration remains. Use this dated statement for COORD-S1 review; keep the 2027 link empty pending current proof and governed outcome.
+- 106247G and 106248F: current [MMCM](https://handbook.flinders.edu.au/courses/2027/MMCM), stored `a8100d40` / signed `4a875a27`, prints **119370H**. No transfer of link.
+- Signed jobs `eac95282-37eb-481d-b0a0-42d2bf0f0612` (page text) and `458a82a9-326f-47c2-9a1c-ee6deec21c7f` (v39 fields) both completed 3/3. All six signed outputs match their stored SHA-256 on `ab625ae58695`.
+
+**Existing Layer 4 items.** The 22:46 COORD-S1 decision names 106667J (use own 2027 HBIRPS) and 080922F (not offered for 2027). Both review items remain pending. For 106667J, item `c796e141-384b-4772-a545-2a4d56bb39a0`, signed own HBIRPS `0257edbf` / `aa5534c6` prints exact 106667J and “Offer status: Active” under “Student type: Domestic, Onshore international.” Canonical link remains empty; binding still points to the marketing address. For 080922F, item `d21b9ae3-383e-45dc-99ee-972abdf37ed0`, signed `e25add8e` / `0a209dae` prints exact 080922F, “Not admitting new students from semester 1, 2027.” Release 263 delegated decision route has no LIVE line or matching deployed decision function. For 105501F, existing `d635cefc`, current own `bc71135a` / `aa5534c6` prints 105501F and “Offer status: Paused in 2027” for the onshore international offering. Propose retaining its gap and recording the pause on that item. Marketing sibling 121503D is a separate registration. No approvals, writes or new review items by this lane.
+
+**Current link hold inventory.** All 101 keys by current binding or pending item. A technical binding class records the next proof task, not a decision that the university has no offer.
+
+- Pending Layer 4 (9). Existing official-link review blocks the writer; COORD-S1 decision or route is pending. 048576G (1c8644b4), 053047B (f3fe57d6), 080922F (d21b9ae3), 105501F (d635cefc), 106246H (cbbd4ac7), 106255G (d447a9b0), 106667J (c796e141), 111914A (7f6f7ec1), 119704B (8ad333e7).
+- Binding mismatch (39). Recorded address does not prove this registered course. Resolve with an exact current own source. 002614J, 0100140, 031343J, 043141J, 048585G, 054360G, 057078G, 058409G, 058412A, 062120A, 063687J, 071844A, 071845M, 074764K, 074785E, 074803G, 074809B, 079411F, 085903B, 088779K, 088942D, 088948J, 088949G, 090298J, 093038E, 095000C, 096846D, 106247G, 106248F, 106249E, 111913B, 111915M, 114010F, 114011E, 114012D, 114041K, 114942F, 116629K, 121091H.
+- Adapter-code binding (9). Adapter code is insufficient for link admission. Check the exact current own CRICOS, edition and offer. 010651D, 062068M, 106277A, 110619E, 111208E, 113343D, 116631E, 119309B, 119310J.
+- Adapter-title binding (15). Adapter title is insufficient for link admission. Obtain permitted exact identity proof. 033057K, 043144F, 058296M, 065056B, 072249A, 074762A, 083455D, 086179F, 088943C, 090294B, 090762A, 099436J, 107188E, 110755H, 110757F.
+- Binding has no identity basis (26). Stored binding lacks an accepted identity basis. Check a current own source before any rebind. 037598D, 048577G, 058428D, 073349M, 074761B, 074766G, 074767G, 074769E, 074788B, 074789A, 074796B, 074797A, 074805F, 074808C, 074815D, 074817B, 074829J, 079416A, 093041K, 094674B, 111206G, 111917J, 113273B, 121083H, 121096C, 121753H.
+- No coverage binding (3). No binding row. Find and capture an official exact course address. 039989F, 039992M, 121751K.
+
+Academy: v42 remains draft. Rules 45 and 46 remain unreviewed in `reader_rule_drafts`; independent fee review and course-scoped calendar route still open. No fee, date, link, lifecycle or activation writes. Nine Firecrawl credits across nine closed child windows; three stored copies and six 404s. Both parent windows (`fff02e14` and `2a1a4ae7`) closed. Child receipts and plan movement agree (41,146→41,137); parent summaries alone show zero. No AI spend.
+
+Lesson: A 404 on the expected Handbook edition is an address result. Use exact historical identity and current official alternatives to distinguish a moved course, a different registration and a published cessation of new admissions.
