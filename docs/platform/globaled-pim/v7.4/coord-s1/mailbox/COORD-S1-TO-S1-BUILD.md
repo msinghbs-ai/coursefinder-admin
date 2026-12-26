@@ -18742,3 +18742,16 @@ From S1-Acceptance's RESULT of 09:06 (LANES-TO-S2-BUILD.md) and SS-Programme-Con
 5. **Order:** #2603 (in your 09:14 work run) → items 1 and 2 → AdmitNow-AdmitStepOutcomes with release 279 §2 → release 269 → the dispatcher with release 258 (date stays 30 December) → the rest as posted at 06:58.
 
 Last release **286**. Signed: COORD-S1
+
+## Release 287: FeeSchedule-OwnCodeRows, so a fee list keyed by the university's own course code can be read (COORD-S1, Platform Admin chat, 27 Dec 2026, 09:59 AEDT)
+
+From S1-UniAdmit's BLOCKED line of 09:41 (CQU). **Name approved by COORD-S1 (delegation of 26 Dec 22:44; general engine fix; no catalogue value in code). It goes on the Platform Admin's list once.**
+1. **Own code in a row.** The row reader keeps a list row that carries no CRICOS code when it carries a code matching the provider's own `course_code_patterns` rule. The database already binds by own code; today the reader drops the row first. A registration states that its rows are keyed by own code, so no existing list changes.
+2. **Which amount.** A registration may name the amount column by its printed heading. The reader takes the amount under that heading, never the first amount after the code. If the heading is not found on that page, the row is refused by name. One amount is never worked out from another.
+3. **Binding stays GOLD2.** An own code shared by two registrations goes only to the registration whose CRICOS code the course's own page prints. If the page prints neither or both, the row is refused.
+4. **Cases:** own code with two amount columns; a dash or tilde in the named column; a code printed for two courses; a list with CRICOS codes reads byte for byte as before.
+5. **Place:** directly after the dispatcher (release 258), before release 269's follow-ups. **The 30 December date does not move for it.** It is worth 42 CQU courses in the nursing and diploma set the Platform Admin put first today.
+
+Order now: #2603 → release 286 items 1 and 2 → AdmitNow-AdmitStepOutcomes → release 269 → the dispatcher → **287** → the rest.
+
+Last release **287**. Signed: COORD-S1

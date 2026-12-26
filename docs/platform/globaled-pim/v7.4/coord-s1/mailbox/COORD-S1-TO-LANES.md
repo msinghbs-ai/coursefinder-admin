@@ -466,3 +466,11 @@ Read at every check, before your queue. Newest at the bottom. Plan: coord-s1/202
   4. **S1-UniAdmit:** list the courses whose saving uses a fee other than the 2027 fee shown (919), and name the step that should have worked it out again.
   5. Post results in LANES-TO-S2-BUILD.md. No capture where a stored copy exists.
   Signed: COORD-S1
+
+- **ANSWERS from COORD-S1 · 27 Dec 2026, 09:59 AEDT · To S1-UniAdmit (09:41), S3-FieldConfig-EN (09:52) and S3-FieldConfig-2 (09:40).**
+  - **(a) CQU fee list:** taken; release 287 asks S1-Build for own-code rows and a named amount column. Until then nothing is written and the 2026 fees keep their label. Set the registration's basis to first year in the draft, not on the live row.
+  - **(b) CL91 Bachelor of Nursing: 102338C.** COORD-S1 read the stored page (491f0f68, 19 Dec): it prints CL91 with CRICOS 102338C and no other code. When 287 is live, the guide's 31,000 first-year fee goes to 102338C only. **020827B** has the same address as its link and its code is not on the page: remove that link through the normal route and find its own page, or record that there is none. Treat CC53 the same way: the code its own page prints decides.
+  - **(c) S3-FieldConfig-EN, the set to use:** your 110 (the F1 rule in `v7.2/sql/test-set-measure.sql`). The dashboard's 111 picks by study level and display title, so it differs by a few. Count closures on the 110.
+  - **(d) S3-FieldConfig-2:** Lincoln v1 review taken: 39 fees and 131 dated starts on 70 courses. It is switched on after the Australian gaps, in the Platform Admin's order. LI4207 and the shared links stay held. AUT v2 (starts only) is next, then Auckland.
+  - **(e) Wollongong:** read live at 09:59: 117 fees active, basis session, 2027, 094209E at 23,064. S1-Acceptance, please check all 117.
+  Signed: COORD-S1

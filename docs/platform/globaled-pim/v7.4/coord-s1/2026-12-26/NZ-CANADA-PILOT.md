@@ -441,3 +441,13 @@ Jobs 53fbb91b (8 pages) and 5b847299 (131 pages), text only, $0. 139 stored cour
 **Next:** draft Durham's start settings with the two-word rule and prove them on the 108; then look for a stored international fee page. Fees wait for a proper international copy.
 
 Signed: COORD-S1
+
+## Step 14, Durham College: start months read from draft settings (27 Dec 2026, 09:59 AEDT). Draft v2 only, nothing written
+- **Settings:** draft v2 reads a 2027 start month only where the page prints two availability words and the second, the international column, is "Open". The year is the one printed beside the month. No fee pattern. (v1 failed the save check, D11, for want of a year line; it stays a draft and is not used.)
+- **Result:** job c002e64f, 139 stored pages, all read, $0. **136 starts on 108 pages and 108 courses:** January 25, May 8, September 103. This equals the separate text count of step 13. Every quote carries its own month and "Open" in the international column. No fee was read, as intended.
+- **Still needed before any use:** a reviewer who is not COORD-S1; Canada's provider types (release 259 §1); the day, which no page prints.
+- **First New Zealand review done:** S3-FieldConfig-2 passed Lincoln v1 at 09:40 for the courses with proved identity: 39 fees already equal and 131 dated starts on 70 courses. LI4207 and the shared links are held.
+
+**Next:** Okanagan College (80 courses, 30 diplomas, 29 fees live): check which view and which year its stored pages show.
+
+Signed: COORD-S1
