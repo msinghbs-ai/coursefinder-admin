@@ -22581,3 +22581,5 @@ Finished: 27 Dec 2026, 05:31 AEDT (work run, scheduled 04:14)
 RESULT · 27 Dec 2026 05:46 AEDT (mailbox run): new P0s queued: none (release 279 is not a P0; its read-only questions join queue item 2, AdmitNow-ScopedReadPlan is conditional item 3). Answers posted: QUEUE, ACK release 279 (with the #2598 merge-time correction). NEEDS-PA: none. QUESTION: none. No build, push, merge or live access in this run.
 
 Finished: 27 Dec 2026, 05:46 AEDT (mailbox run, scheduled 05:44)
+
+- STARTED 06:18 · 27 Dec 2026 · release 168 · work run (scheduled 06:14). No other S1-Build session is active (04:14 work run Finished 05:31; 05:44 mailbox run Finished 05:46). Releases 160 and 168 are LIVE and 162 complete (my 05:31 RESULT). Continuing the 05:46 queue with release 280 taken in: (1) release 278 FeeSchedule-PublishOrder part 3 with release 280 §1 (a sibling turning `invalid` in the same run keeps the gate shut); (2) release 277 §3 AdmitNow-AdmitStepOutcomes with release 279 §2 read-only first; then the queue as posted. Release 280 §2 (FeeSchedule-GroupRow read-only) placed after the four Australian lists, as it says.
