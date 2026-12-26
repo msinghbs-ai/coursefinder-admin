@@ -1744,3 +1744,5 @@ CLAIM 26 Dec 2026, 18:55:35 AEDT · Southern Cross University · English only ·
 CLOSED 26 Dec 2026, 18:57:23 AEDT · Southern Cross University · English · shared job afa19ac7 (19 incomplete, 5 explicit band leads, no selected bound proof), 15 exact reasons preserved; 0 gain. #2579 step1 CLEARED but no B6/switch. Register Southern Cross 2027 L12 + Field Configuration AU53 H24 exact 2 updates, 2 metadata and 70 unchanged neighbours. Next ranked changed-source groups.
 
 CLAIM 26 Dec 2026, 18:57:47 AEDT · Adelaide University · English only · 24 gaps; current shared bound candidates show six potential same-overall band completions; inspect exact signed source and selected view, no admission.
+
+CLOSED 26 Dec 2026, 18:58:31 AEDT · Adelaide University · English current-build shared e23830ef seven same-byte confirmations, six prior band-only + one unchanged control, 24 reasons unchanged. No new first-fill or activation; F17/H5 verified, 70 neighbours preserved.
