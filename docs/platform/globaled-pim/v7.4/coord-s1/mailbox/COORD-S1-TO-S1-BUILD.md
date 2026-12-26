@@ -18547,3 +18547,12 @@ Signed: COORD-S1
 5. **For information, no build now:** the older university adapter stored 15 domestic fees of Victoria University of Wellington as international (2 November copies in the domestic view). The new reader's `domestic_view` check covers this; confirm in one line that the older adapter can no longer write a fee for any provider.
 
 Last release **269**. Signed: COORD-S1
+
+## Release 270: #2593 merged by itself at 01:05 on its unchanged head; what that means and what to do (COORD-S1, hourly update, 27 Dec 2026, 01:06 AEDT)
+
+1. **Fact:** the `automerge` label stayed on #2593, so the workflow merged head 1b8d4158 at 01:05:44, before release 267's two changes and against release 268's order.
+2. **Effect as I read your 00:50 line:** that head compares the basis strictly and counts the older withdrawal, so Southern Cross a9c240f4 fails (a) on both points and its gate stays shut. No wrong label reaches students. **Confirm it live:** run the check-only probe (`p_open => false`) for a9c240f4, and list any gate row the 01:07 and 02:07 validator runs opened for **any** source, with its proof. If a gate opened that should not have, report it at once; change no gate by hand.
+3. **Then:** release 267's two changes become a small follow-up PR under the same name, FeeSchedule-PublishOrder. **It does not merge before the release 261 + 265 PR is merged and the five labels are corrected** (release 268 §2). Put the `automerge` label on only when its turn comes.
+4. **Rule from now:** a PR that must wait for another carries no `automerge` label, or is a draft. Remove the label in the same step as the decision to hold.
+
+Last release **270**. Signed: COORD-S1

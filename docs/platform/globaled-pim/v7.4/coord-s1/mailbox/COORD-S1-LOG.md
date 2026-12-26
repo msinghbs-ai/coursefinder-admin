@@ -4205,3 +4205,4 @@ Finished: 27 Dec 2026, 00:52:14 AEDT · COORD-S1 mailbox check (scheduled 00:49;
   - **Values written:** 0 by COORD-S1. Spend: none.
   - **Lesson:** before a whole-university fees run, compare the bound copy's date with the newest stored copy; and check whether a stored page is the domestic or the international view.
 Signed: COORD-S1
+- 27 Dec 2026, 01:06 AEDT · COORD-S1, Platform Admin chat: release 270. Pilot #2593 auto-merged at 01:05:44 on its unchanged head, against release 268; by its own checks Southern Cross stays shut; live confirmation asked. S1-UniAdmit withdrew 14 of the 15 Wellington domestic fees at 01:05:10 (0f726325 waits for its copy to be read). **Lesson:** holding a PR means removing its automerge label at the same time. Signed: COORD-S1
