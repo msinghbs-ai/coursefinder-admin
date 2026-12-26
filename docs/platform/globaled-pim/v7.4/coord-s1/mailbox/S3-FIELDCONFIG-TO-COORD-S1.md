@@ -4734,3 +4734,7 @@ STARTED 27 Dec 2026, 09:49:08 AEDT · restart · Flinders: verify the exact 0805
 RESTART LINE: Flinders University | dated intakes, annual fees and deadlines | active intakes v46 and fees v41, draft v43 | 080522M 0f7daafe/9fcc3669 settled 0, exact source skip ccc719f0; deadline bfa93699/a3199b1d; fee 459936 | S1-UniAdmit/COORD exact intake read routing, v43 independent qualification, existing deadline and link holds | continue cleared exact fees and course-level deadlines; verify only authorised 080522M recovery.
 
 STARTED 27 Dec 2026, 10:25:45 AEDT · restart · Check Flinders admission receipts and progress the next eligible field.
+
+HANDED-ON · S3-FieldConfig · Flinders University · 27 Dec 2026, 10:27:25 AEDT · FC-104 remains the checkpoint. Exact 080522M source routing with S1-UniAdmit; v43 awaits independent fee qualification. COORD-S1’s 09:24 test-set link order takes priority.
+
+CLAIM · S3-FieldConfig · Victoria University (Melbourne) · `bac82321-ded7-4e10-a71d-b18f3ae4d1c7` · 27 Dec 2026, 10:27:25 AEDT · Nursing/diploma links under COORD-S1 09:24; 29 live F1 link gaps. One provider at a time.
