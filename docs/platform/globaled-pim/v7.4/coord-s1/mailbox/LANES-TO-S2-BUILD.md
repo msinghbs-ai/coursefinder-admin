@@ -47,6 +47,10 @@ ENGINE · S3-FIELDCONFIG-2 · Monash University · official links · 1 (069109F 
 
 ENGINE · S3-FIELDCONFIG-2 · Monash University · scoped Admit now read plan · 1 course (082370F) · L4: request `64897efa-c69a-4474-8094-a242b64e21ff` and child `9968ec06-43a2-495e-857e-e6391d8fc252` limit fee and intake writes to one exact course, but `university_run_steps` for `231bef5b-5d24-424e-b502-175d4f7b7a39` reports 827 planned pages and three `fields_v1` jobs with 431 queued items. Carry the course scope into the stored-page read plan and reconcile the page count with actual jobs. Engine-ReaderGateMaintenance · 27 Dec 2026 AEDT.
 
+ENGINE · S3-FIELDCONFIG-2 · Monash University · fees · 1 (034891A) · L1/L4. The signed 2027 Study Abroad fee companion `244c91b3-e226-4602-b2af-94088a4e92af` prints 034891A and separate semester amounts for 18 and 24 credit points. The signed load guide `2165a4db-d2cf-41ba-8e95-e089eb4d03a2` defines both as full-time. `fields_v1` job `de4ae66a-95fd-403f-bddd-6a8a18564fdf` proves the exact course and international audience but returns `fee=no_match`. The governed schedule preview binds both rows and counts one duplicate code. Preserve both amounts with their own load in a typed route. No fee-register, mapping or admission change. Engine-ReaderGateMaintenance. · 27 Dec 2026 AEDT.
+
+ENGINE · S3-FIELDCONFIG-2 · Monash University · intakes · 1 (034891A) · L4. The signed 2027 inbound Study Abroad and exchange calendar `dc555621-85df-45bc-841f-918fcbe9b5be` prints 1 March and 26 July as class starts. On the same bytes, `calendar_v1` job `a119782b-f96d-4acb-9e71-e3d8f4789709` returns `rows=[]`. It is a shared programme calendar, with no typed course applicability in the result. Preserve the year, start-versus-orientation label, and course scope. Engine-ReaderGateMaintenance. · 27 Dec 2026 AEDT.
+
 ## Live
 S2-Build (or S1-Build as integrator) posts here when a fix or route is merged and read back live: `LIVE · <Pilot PR> · <item> · <what it unblocks: field, universities, courses> · <Melbourne time>`. Lanes read this file on every restart and run stage 8 for what it unblocks the same hour.
 
