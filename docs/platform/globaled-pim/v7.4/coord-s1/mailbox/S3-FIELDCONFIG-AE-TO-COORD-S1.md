@@ -1756,3 +1756,20 @@ Finished: 26 Dec 2026, 14:11:38 AEDT
 STARTED 26 Dec 2026, 14:49:40 AEDT · restart · academic entry only, read current mandates, live reader and coverage, reconcile exact country/global gaps from durable restart line and prove eligible readers.
 
 CLAIM 26 Dec 2026, 14:50:36 AEDT · Victoria University (bac82321-ded7-4e10-a71d-b18f3ae4d1c7) · academic entry India/Nepal/global · S3-FieldConfig-AE (strict delta; COORD 14:30).
+
+CLOSED 26 Dec 2026, 14:55:51 AEDT · Victoria University Melbourne 00124K · AE only · 210 active, 101 broad/149 strict gaps; 210 IN and NP course-specific each, 8/6 active provider-level rows retained; new exact linked source 2ce116db signed 215643b6, 8 IN/9 NP/5 Global indicative level rows; 3 Nepal missing, five Global typed omissions remain B6; 78/78 stored current read acabbb6f + 1 fresh source, 7 reused; 54 own-code leads, 39 unproved bindings, 56 mismatches; 6 child credits (plan -6, window aggregate 0), 0 AI, 190 rows unchanged; no switch or admission. Sheet A522:L674 153 rows exact and wrapped, main J6/index D14/G14 verified. Record a744dc3b, lesson 4e232aef, existing B6 fixture Build 76629ac5. Next Torrens.
+RESTART LINE: Victoria University Melbourne | AE IN/NP/global | v37 draft held | acabbb6f, 215643b6 | B6 exact course proof, identity | Torrens next (96 broad gaps).
+
+CLAIM 26 Dec 2026, 14:56:00 AEDT · Torrens University Australia · fec52f92-a8a3-4de8-a862-06f355e4e2f7 · academic entry only IN/NP/global · S3-FieldConfig-AE (strict delta).
+
+CLOSED 26 Dec 2026, 14:57:38 AEDT · Torrens AE · 191 active, 96 broad/strict gaps same 96 exact AE-86 keys; 191 each IN/NP course-specific, no provider matrix IN/NP; 573 existing separate scope rows verified. Current registered policy job 96b51b8f 1/1 mapped0, proven false, general AQF and statistics outline only. 397 retained unchanged, 0 credits/gain, no switch. Sheet A1091:L1091, J6/G18 verified; record 89853fef, lesson fe05a1b9. Next Southern Cross 88 broad.
+RESTART LINE: Torrens | AE IN/NP/global | no active entry pointer | 96b51b8f | B6 exact course & official linked CDN eligibility | Southern Cross next.
+
+CLAIM 26 Dec 2026, 14:57:51 AEDT · Southern Cross University · f30cd2cd-01fc-458e-a061-b7aa5faa8a00 · academic entry only IN/NP/global · S3-FieldConfig-AE (strict delta).
+
+CLOSED 26 Dec 2026, 15:01:26 AEDT · Southern Cross AE · 153 active, 88 broad/95 strict gap all prior AE-91 exact UUIDs, 459 separate scope rows. 153 IN/NP course-specific each, provider matrix 0/0. Registered current job c0b6a5ec 1/1 mapped0/proven false, latest same-address source still equivalence; no changed gap pins, 173 retained (170 active +3 proposed) unchanged. No switch/gain, 0 credits/AI, 1 current result. Sheet A928:L928, J6/D24/G24 verified. Record undefined, lesson undefined. Next ANU 87.
+RESTART LINE: Southern Cross | AE IN/NP/global | no active entry pointer | c0b6a5ec | B6 typed qualification; source/identity | ANU next (87 broad).
+
+CORRECTION 26 Dec 2026, 15:01:41 AEDT · SCU preceding closure commit references: university 2c9e9e36, lesson df07a04b, closure 4a3c195f. All three persisted and verified. No change to disposition.
+
+CLAIM 26 Dec 2026, 15:01:59 AEDT · Australian National University · e47a940d-186f-4a17-bb22-2b794b73248c · academic entry only IN/NP/global · S3-FieldConfig-AE (strict delta).
