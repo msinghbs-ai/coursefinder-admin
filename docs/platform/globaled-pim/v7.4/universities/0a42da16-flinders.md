@@ -1175,3 +1175,12 @@ Both mandatory reports ran from main. AU53 reader exceptions 34, Flinders omitte
 - Verified sheet row 795 and AU53 J17; entry checkpoint read through 1691.
 
 Lesson: An exact successor CRICOS can be published years before it opens. Read the first-offered year in the signed offering blocks, and reconcile any older registration still presenting a current fee.
+
+## English delta — 27 Dec 2026, 01:50:56 AEDT · FC86 reuse, no new job
+
+27 Dec 2026, 01:50:56 AEDT • EN FC86: 477 active, 447 covered, 30 gaps, no active English pointer. 121091H signed exact successor 21989390 (e8c8af6c/6069d02a) all 2030 first-offered, policy link only/no IELTS. Class 5/current stored exact but no 2027 applicable numeric source; keep blank and active pending main/COORD offering disposition. 073617G signed 14aca7f0 (6ecab990/b3d0f6c1) 2027 teach-out, 3 historical scored rows retained; 121092G separate 2 retained. 111206G/113273B no exact code and teach-out, 5 retained each; 111917J historical exact 2023 5afc40bc/e9b28b0f, no current offer, 1 retained; 111913B prior 2025 teach-out/2027 absent, gap unchanged. No new EN job, switch or spend, B6 held.
+
+Proof: raw signed 121091H BSPTH says “English Language requirements / International Student English Requirements” only, first offered 2030 in every offering block; fields no_ielts_label, international=true and exact CRICOS. 073617G predecessor no new students from 2027, onshore international teach-out, fields no_ielts_label; retained PTE65 all65, IELTS7 all7, TOEFL94 R24/W27/S23/L24 (IDs 0f1ea1ac, f182affa, 25ce66e6). 121092G distinct own registration, 2 scored rows. Signed 434635ab/30e4ffa8 and e9b28b0f source comparisons do not support new numeric requirement. Current mandate: no renewal, withdrawal or sibling fanout. Main lane owns offering/fee escalation. B6 English still held, no draft.
+
+Lesson: 27 Dec 2026, 01:50:56 AEDT · Flinders — English: 2027 Handbook BSPTH 21989390 / signed e8c8af6c,6069d02a prints exact 121091H but all offering blocks first offered 2030, English policy link only; BSPPTH 14aca7f0 / 6ecab990,b3d0f6c1 prints 073617G teach-out from 2027 (3 retained rows). Exact CRICOS and a 2027 edition do not prove a current 2027 entry requirement; never inherit from predecessor, retain historical scores and leave future course blank.
+
