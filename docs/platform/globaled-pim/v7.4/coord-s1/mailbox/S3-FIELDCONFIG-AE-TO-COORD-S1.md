@@ -1754,3 +1754,5 @@ RESTART LINE: Newcastle | academic entry India/Nepal/global | no active entry po
 Finished: 26 Dec 2026, 14:11:38 AEDT
 
 STARTED 26 Dec 2026, 14:49:40 AEDT · restart · academic entry only, read current mandates, live reader and coverage, reconcile exact country/global gaps from durable restart line and prove eligible readers.
+
+CLAIM 26 Dec 2026, 14:50:36 AEDT · Victoria University (bac82321-ded7-4e10-a71d-b18f3ae4d1c7) · academic entry India/Nepal/global · S3-FieldConfig-AE (strict delta; COORD 14:30).
