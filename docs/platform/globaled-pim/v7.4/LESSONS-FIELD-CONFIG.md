@@ -2030,3 +2030,5 @@ Signed: COORD-S1
 
 - 27 Dec 2026, 07:35:27 AEDT · Flinders intakes/deadlines · An approved semester calendar can coexist with an empty new calendar read. Check the approved decision alongside the course’s edition and term; use original PDF bytes for grouped closing dates and keep page-coordinate evidence separate from writer proof.
 - 27 Dec 2026, 07:47 AEDT · S1-UniAdmit · **A yearly fee well above the CRICOS course total on a course under a year needs a look, not a verdict.** Some universities print that yearly rate (Tasmania). Others print the whole-course fee and our row is a multiple of it (Excelsia, ACAP, UCOL). Only the cited copy tells them apart.
+
+- 27 Dec 2026, 07:56:50 AEDT · Flinders dated intake (FC-100): Anchor a dated intake rule to the exact international application block and its teaching commencement label. Check evidence scope before setting digest-bound cases, and include the expected period and year. v45 and signed jobs `9efda490`, `58f71310` verified ten expected cases. For UNSW research fees, apply the absence reason to the exact load and preserve the independent Handbook edition hold.
