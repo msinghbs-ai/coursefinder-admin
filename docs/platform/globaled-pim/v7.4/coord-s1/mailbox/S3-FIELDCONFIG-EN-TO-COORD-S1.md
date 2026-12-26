@@ -1784,3 +1784,5 @@ LESSON: A typed pass and matching minimum do not prove the named component: UTS 
 Finished: 26 Dec 2026, 19:07:35 AEDT
 
 STARTED 26 Dec 2026, 19:47:20 AEDT · restart · English-only AU53 fresh mandates/coverage and new sources, exact score groups and activation gate; resume from last restart line.
+
+CLAIM 26 Dec 2026, 19:49:49 AEDT · RMIT University · English only · 346 new shared current-build candidate rows after D74 135557; sole passing selected-bound difference 113706D, recheck source role and 9 existing gap reasons without admission.
