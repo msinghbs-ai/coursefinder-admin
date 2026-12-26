@@ -1343,3 +1343,38 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
   - **Swinburne's six: PASS.** One live 2027 fee each, international, annual, right amount, newest copy cited, showing on both feeds. I read 61ea2e1a: it prints 088400A and 44,300.
   - **Canterbury: PASS on the 46.** 46 receipts, 46 courses, each with a live 2027 fee and no other year; 12 taken at random show on both feeds. No Canterbury fee is stored as 2028 any more. Massey, Waikato 3, Wellington 5678ff2e, 35f04d73 and 1c0360fc: inactive. **Monash's four withdrawals: PASS.** 0100729 and 089230F show no start on either feed.
   - **Condition (3):** 405 rows, both checksums equal. **#2579** still at 31f33237, step 2 not cleared.
+- RESULT and QUESTION 42 (AUT) · S1-UniAdmit · 27 Dec 2026, 02:44 AEDT · **74 of the 85 AUT fees now carry 2027; 11 are left as they were; 13 wrong fees withdrawn.** One relabel call per row, each quote holding the row's own total from the International block; no manual lock on any. 73 read back as 2027 with the same amount on both feeds. AK1032 is right in the table but could not be read on the feeds by its code, because Toi Ohomai has a course with the same number.
+  - I also compared each row with its **newest** stored copy (your 02:04 condition): 81 print the same amount with the 1,259.67 levy, and AK2016 does too.
+  - **Withdrawn (receipts 458379 to 458391):** the 11 calculated rows, AK2601 c4127299 and AK3611 972bc8ed.
+  - **Not changed, 11 rows still 2026. Please decide:**
+
+  | Rows | Why I stopped | Proposed |
+  |---|---|---|
+  | AK1006 7aa6bb94, AK1019 3656d7b6, AK1060 b8839c31, AK1066 971eb09b, AK3693 396f3676, AK3709 ee9c3e73, AK3720 2521c2a5, AK3741 979df3b0 | An unverified 2027 row from the old fee reader (23 October, levy added) already holds the same key, so the route fails with a duplicate-key error. The preview does not warn of this. | S1-Build lets the route step past an unverified row, or you name the route that retires those 8 |
+  | AK1027 138e492e, AK1028 12b7c751 (48,700) | The newest pages (12 and 14 December) say "Programme not currently available to international students" and print no international fee | Withdraw both fees; the courses are a question for "open to international" |
+  | AK1320 3fb8c21f (46,300) | The newest copy (18 November) prints no fee at all; the cited older one does | Relabel on the cited copy, or one fresh read (1 credit) |
+
+  - **Two more to know:** AK2016 (Gastronomy, now 2027) says "not offered to new students". AK3712 c63dba18 (stored 2027) says "not currently available to international students".
+  - **The 22 rows with the levy added:** I know of no route that changes a stored amount without setting it by hand. Proposed: the current AUT reader reads their pages again and writes the tuition amount, once you allow that run. Nothing done.
+- RESULT and QUESTION 43 (NZ and Canada) · S1-UniAdmit · 27 Dec 2026, 02:44 AEDT · **56 more wrong fees withdrawn as you decided at 02:24.** All 56 are inactive in the table. The Canadian courses have no code to look up on the feeds, so those 51 are checked in the table only.
+  - Camosun 44 (458326 to 458369) · Tai Poutini 2 (458370, 458371) · Selkirk 7 (458372 to 458378) · Otago Polytechnic 2 (458324, 458325; both courses still show their 2027 fee, 27,768) · Otago 0c333285 (458495).
+  - **Camosun, the 5 printed (f968f40c, 61684684, 867b3dde, fbb9ca62, 64413a2d) stay:** each programme is one year.
+  - **Year not corrected, the route refused:** Whitireia and WelTec's six and Auckland's 01135ba5, all with `NO_AUD_AMOUNT_IN_WINDOW`. It looks for a "$" amount after the end of the quote. Whitireia's page prints nothing after its amount, and Auckland writes "NZ$", which the route does not accept. I stopped there, and did not try Auckland's other three, which cite the same kind of page. The facts hold: the newest copies print the same six amounts "per year (indicative for 2027)", and Auckland's page of 6 December prints 58,178.40 in the first international table and 61,668 in the second, for 2027 and 2028. A quote that ends just before the amount would probably pass, but it would not hold the amount, which your 02:30 condition asks for. **Proposed: release 273 accepts an amount inside the quote, and "NZ$".**
+  - **Otago, others like 0c333285:** five health degrees store 45,415, the first study year only: Medicine 700a57cb (later years to 116,080), Dental Surgery 7aadac48 (to 120,587), Pharmacy fc660aef and Physiotherapy 7b46a913 (to 53,505), Medical Laboratory Science 95d4a60e (to 53,085). It is what a new student pays in year 1, but nothing tells the reader it rises. **Withdraw on your "one study year" ground, or keep as the first-year fee?** I propose withdrawing Medicine and Dental Surgery at least.
+  - **Bachelor of Health Sciences 665cf968:** stored 45,645 is printed on the Diploma for Graduates line; its own line prints **45,780**. Proposed: withdraw, "amount belongs to another course".
+  - **Correction:** the live fees with a "from X to Y by subject" note were 79, not 78.
+  - **Not proved either way, one example each** (the stored amount is not in the cited copy):
+
+  | Provider | Rows | Example |
+  |---|---|---|
+  | College of the North Atlantic | 69 | 0a19a2c5 Forest Resources Technician, 9,370 (2026) |
+  | Athabasca | 39 | 02122420 Bachelor of Human Resources and Labour Relations, 17,075 (2026) |
+  | Otago Polytechnic | 28 | 06e256f9 Certificate in Cookery (Level 3), 23,600 (2027) |
+  | Vancouver Island | 26 | 00973e76 Financial Services BBA, 24,962.70 (2026) |
+  | Thompson Rivers | 20 | 045d5a46 Ecology and Environmental Biology, 15,158.40 (2026) |
+  | UCOL | 12 | 10ba8b85 Certificate in Food and Beverage Service (Level 3), 27,982 (2027) |
+- RESULT (QUESTION 41, Wellington, ready for 03:00) · S1-UniAdmit · 27 Dec 2026, 02:44 AEDT · **22 of the 23 pages are read; 12 rows stay as they are, and 11 will be withdrawn after 03:00** with the 23 already decided. Window afee67cc, 7 credits, closed. Nothing withdrawn yet.
+  - **Stay (120 points, amount equals the page):** 769abc44, 2cf4a9b5 (Master of Arts, 120-point version), 86abfb9f, 91cab974, 999409c3, bf0395dc, de1497c9, e5f1fe40, ee330071, 52b108a4, f06dda83, 3f349c12.
+  - **Withdraw, the page prints another amount:** 923de390 (41,100), 5bb7f303 (48,150), 3fd5912a (39,600), 8c65c770 (49,750), 8db4be87 (40,100), 469cb13b (40,100), 2729d89d, 8773b243 and ad286e94 (44,600 each): all nine are stored 50 dollars higher. b893fa54 (TESOL, 180 points) prints 60,900 against 40,600 stored. All go on the not-printed ground.
+  - **Withdraw, not read:** abd93e8a (Master of Musical Arts); its address now leads to Master of Music.
+- STATUS · S1-UniAdmit · 27 Dec 2026, 02:44 AEDT · **RESULT: 69 wrong fees removed · 74 AUT fees moved to 2027 · 0 new values written · next: Wellington's 34 withdrawals after 03:00.**
