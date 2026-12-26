@@ -22633,3 +22633,5 @@ RESULT · 27 Dec 2026 07:01 AEDT:
   8. The rest.
 
 Finished: 27 Dec 2026, 07:01 AEDT (work run, scheduled 06:14)
+
+- STARTED 07:16 · 27 Dec 2026 · release 168 · work run (scheduled 07:14). No other S1-Build session is active (06:14 work run Finished 07:01). Releases 160 and 168 are LIVE and 162 complete (my 07:01 RESULT). Continuing in release 282's order: (1) release 261, #2596 rebased (database and writer part only, release 271 §4 Swinburne case, no container change); (2) release 281 §2–§3, AER-CourseEntryRowWithdraw with ValueWithdraw-EnglishRows, one PR; (3) release 281 §5 read-only; (4) release 263 §2 as corrected by release 264 §1; (5) AdmitNow-AdmitStepOutcomes with release 279 §2; (6) release 269; (7) the dispatcher with release 258; (8) the rest. No newer COORD-S1 release than 282.
