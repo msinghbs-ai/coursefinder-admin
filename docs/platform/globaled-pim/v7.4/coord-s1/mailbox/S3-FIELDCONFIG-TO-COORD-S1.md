@@ -4685,3 +4685,5 @@ STARTED 27 Dec 2026, 07:50:27 AEDT · restart · Flinders: recheck fee qualifica
 - Both AU53 reports ran. Flinders coverage unchanged at 477 active, 100 link, 175 fee and 298 dated-intake gaps. Sheet Flinders 2027 row 809/J17 and lessons verified. No additional spend.
 
 RESTART LINE: Flinders University | dated intake and annual fees | active intakes v39/fees v41, intake draft v45 and fee draft v43 | 9efda490 and 58f71310 (10 in-scope verdicts); fee d47a33d3 | independent v45/v43 qualification, Academy release 271 §5 and Layer 4 | after clearance, verify 080522M Honours 8 Feb and the two exact fees on both consumers; continue course-level deadline evidence.
+
+STARTED 27 Dec 2026, 08:26:25 AEDT · restart · Check clearance and continue the next exact Flinders gap evidence.
