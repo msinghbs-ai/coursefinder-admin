@@ -1953,3 +1953,7 @@ STARTED 27 Dec 2026, 05:47:04 AEDT · restart · Recheck English gate and fresh 
 
 
 CLAIM 27 Dec 2026, 05:50:35 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English only · S3-FieldConfig-EN · R279 is fee-only; examine COORD 05:26 sibling ruling and fresh UNSW selected-gap signed job, then close before Swinburne.
+
+
+CLOSED 27 Dec 2026, 05:52:03 AEDT · UNSW · English · gain 0 · blockers 218 · 27 Dec 2026, 05:51:37 AEDT · EN UNSW: COORD 05:26 confirmed 038393J distinct from 116979K. Exact 038393J has 0 active English rows, four prior Bengaluru policy rows already withdrawn; 2026/2027 marketing copies eb910375/3885cb2d (fcf44e4c, ab625ae58695) print solely 116979K, generic English policy links; own 2026 8406 handbook ac579d49 (79372ab2) prints 038393J and “Not admitting new students”, no numeric IELTS. Keep active CRICOS; 218 gaps unchanged, no withdrawal or first-fill. R279 fee-only; B6 remains held. Native sheet L12/H8 exact readback; university record and lesson appended. 0 EN credits/jobs/AI/activation/admit.
+
