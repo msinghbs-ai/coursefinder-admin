@@ -1736,3 +1736,5 @@ NEXT: Southern Cross English P0 progression rule21 + B6; check changed source/qu
 RESTART LINE: Western Sydney | English | no new mapping; Monash v30 held; SCU C6 draft21 qualified/unactivated | 707e243c-6414-4f44-8fc2-ac823378e552; f43f0b71-86f6-4ec6-b9c2-8bc8a11906e7; latest D74 130333 | CANARY PASS; release250 step1+retirement guard+dispatch+explicit cutover/B6 English LIVE; UTS #5485 open | recheck fresh reports and delta since 26 Dec 18:04:45 AEDT (07:04:45Z), preserve reasons, next SCU on material route change; otherwise rank new exact source/binding cases.
 LESSON: A passing canary is not proof of an English admission group; current-build reproduction still exposes SCU progression and Adelaide false international flags. A score candidate is not a qualified reader or a receipt; revalidate exact signed course/section, never overwrite retained values.
 Finished: 26 Dec 2026, 18:05:20 AEDT
+
+STARTED 26 Dec 2026, 18:53:11 AEDT · restart · English-only AU53 fresh mandates/coverage, changed reader evidence and qualification/cutover gates; pick exact material source cases by rank.
