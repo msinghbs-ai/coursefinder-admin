@@ -38,3 +38,9 @@ Current exact gaps (old evidence/reasons retained above):
 Retained current-bound incomplete/score/component comparison leads (not automatic corrections): 0 tuples. 
 
 6/9 unchanged; no receipt/consumer delta. Retry on actual changed dependency, COORD independent qualification and exact source identity, never rerun unchanged.
+
+
+## AE read-only delta · 26 Dec 2026, 17:07:08 AEDT
+26 Dec 2026, 17:07:08 AEDT · USQ Sydney 02225M AE 9 active,0 broad/strict,9 gaps; all 27 exact course/scope reasons checked; no native, registered source, scoped matrix or AE pointer, no new source/pins. Prior six parent mismatches, two other pages, one missing. New signed UniSQ 00244B JSON is NOT this separate provider. Prior partner site allowlist refusal/robot challenge, reported no new enrolments only three listed, no signed evidence; release247 Evidence-ApprovedAddress only SAE approved. Lesson: parent country matrix cannot be inherited by separately registered branch. Canary passed; B6/approved partner source/registry holds.
+Native digest [{"n":0,"digest":null,"named":0}]; matrix (IN/NP/null) []; mapping state [{"provider_id":"58238b5c-07df-4140-b90f-0280f925f0c7","module":"fees","active_version":9,"updated_at":"2026-12-07 21:23:15.350671+00"},{"provider_id":"58238b5c-07df-4140-b90f-0280f925f0c7","module":"intakes","active_version":9,"updated_at":"2026-12-07 21:23:15.350671+00"}]. Fees/intakes v9 untouched; 092894F has no bound evidence; 0100420/082459G/113364K listed in old public partner preview only.
+Sheet A64:L66, 36 cells, WRAP/TOP; main/index readback. No new reads, credits, mapping, test, receipt or admission. Next Victoria University Sydney/Brisbane.
