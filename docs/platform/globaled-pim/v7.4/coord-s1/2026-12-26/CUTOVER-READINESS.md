@@ -44,3 +44,11 @@ A function on this list that the engine truly replaces is retired only after the
 It keeps running. It pauses only (a) for the 20-minute reader test, (b) for a phase 4 pin if one is ever needed again, and (c) from one hour before the switch until the first Admit now after it passes.
 
 Signed: COORD-S1
+
+## Addendum, 26 Dec 2026, 15:45 AEDT (COORD-S1 hourly run): S1-Acceptance's 15:22 conditions adopted (release 244)
+- **Keep list:** also written into UNTETHER-01 §4 as a dated amendment. CORE is not exempt from the literal guard: `fee-schedule-etl` and every CONFIG-SOURCE edge function kept stay open against exit item 4 until their literals are gone. Added: `fee_schedule_register_v2`, `reader_job_admit_fees_governed_v2`, `reader_job_admit_intakes_governed_v2`, `first_party_sitemap_v1`, `course_page_refind_report_v1`, `intake_dates_plan_v3`, `intake_dates_apply_governed_v1`, `on_demand_open_v1`, `on_demand_scope_v1`, `on_demand_close_v1`, `public.admit_now_status_v1`; S1-Build posts the class of the 17 routes S1-Acceptance named.
+- **Guard baseline:** a list of names and literal findings (not counts), taken from the re-run just before the switch; a new name only with the Platform Admin's approval by name; written into UNTETHER-01 phase 7; item 4 signed only at zero.
+- **More rollback triggers:** (6) switched-on configuration differs from the pinned set; (7) running reader build is not `ab625ae58695`; (8) a held or failed read withdraws or replaces a live value; (9) reader jobs fail or hold at a clearly higher rate than the previous 24 hours (number set with the draft); (10) a manual lock changes, the G3 surface is not 75/48, or an unnamed active job appears; (11) an allow-listed on-demand route errors on its first call. Trigger 1 is both md5 values of the 405-row baseline; trigger 2 compares with a count and fingerprint of admitted 2027 fees, starts, English scores and links taken just before the switch.
+- **Rollback:** list every write receipt between switch and rollback; check each against its page or reverse it. The watch runs until the first Admit now passes for three universities (one fee schedule PDF, one web fee table, one course page), then daily for 14 days.
+
+Signed: COORD-S1
