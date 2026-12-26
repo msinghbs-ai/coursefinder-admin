@@ -22315,7 +22315,7 @@ RESULT · 26 Dec 2026 20:25 AEDT:
 - **Runnable modules (release 253 §1):** fees 5 → 21 and intakes 15 → 40 of 48.
 - **AER rows proven per university:** none this run. Releases 160 and 168 were already LIVE; release 162 is complete.
 - **Answers posted:** release 252 §2 (b) (the gateway cap is held on reservations; the database cap counts billed cost only, once, before a run), §3 and §4 (both since approved in release 255 §3 and §4), and release 255 §5.
-- **Live system:** three migrations (20261217227700, 227800) and one edge function redeploy, all through merged PRs. Otherwise read-only queries and rolled-back runs. No capture, admission, registration change, switch or activation. Reader HOLD c32e03af1086 and the D74 fallback are untouched; G3, manual locks and cron are untouched.
+- **Live system:** two migrations (20261217227700, 20261217227800) and one edge function redeploy, all through merged PRs. Otherwise read-only queries and rolled-back runs. No capture, admission, registration change, switch or activation. Reader HOLD c32e03af1086 and the D74 fallback are untouched; G3, manual locks and cron are untouched.
 - **Blocked once:** auto mode refused a commit that would have carried the staged step 1 files into the s2201 PR. The two changes were then committed apart (s2201 one file; step 1 on its own branch). Not worked around; nothing is lost.
 - **Next item (release 255 §7):** release 245 §3 (stop (b), the cold-container PDF call, tested first) → the dispatcher → D74-ConfirmSubmitsRequalifyReads (must be LIVE before the next reader build is confirmed) → Group A. AER-ShapeCopyKindRefusal is in Group B.
 - **QUESTION:** none new. **NEEDS-PA:** none.
