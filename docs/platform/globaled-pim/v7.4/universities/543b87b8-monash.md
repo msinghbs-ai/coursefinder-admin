@@ -804,6 +804,22 @@ The current signed page-text job `19c32a71-eaa4-4ba6-82b7-0af0ea8a3c3f` read sev
 
 Course-link register notes for the nine exact course rows and the AU53 checkpoint passed readback. All sheet values and captured formatting were preserved. Monash counts at checkpoint: 528 active international, 399 with course URL, 342 with 2027 fees and 306 with dated 2027 starts. Golden 4 held / 1 clear. Twenty-one reader pages including four canary reads; one page in the last reader job. No Firecrawl or AI. Monash remains open. Western Sydney remains under FC-40.
 
+### 27 Dec 2026 · S3-FIELDCONFIG-2 · Fee correction verified
+
+Four governed fee rechecks passed at 02:44 AEDT (events 458491–458494, reader jobs `199e1b45-998b-4df2-9cb3-b9f279cf3929`, `2d21adae-1ee2-4142-a951-813a918dd321`, `cc8abfb3-70aa-42b3-9f12-659f167ea987`, `66104919-13d9-44be-9f3a-804770aa6d3c`). The lane went from four held and one clear to zero held and five clear. Rechecked active course and fee identity, locks, signed original evidence and current source before calling `value_withdraw_v1` for the same seven rows. The writer marked all seven inactive and produced native reversible receipts 458516–458522. Website and Zoho agreed for all seven after publication revision 1798299896740. The amounts still visible in both are CRICOS-registered course totals with derived annual estimates.
+
+| Target CRICOS | Sole CRICOS in signed source | 2027 annual provider fee withdrawn | Receipt | CRICOS course total in both consumers |
+| --- | --- | ---: | ---: | ---: |
+| `0100566` | `103000K` | A$60,040 | 458520 | A$123,682 |
+| `055711C` | `108901K` | A$51,140 | 458521 | A$223,718 |
+| `086381D` | `021276J` | A$59,140 | 458522 | A$228,355 |
+| `088629B` | `112793H` | A$62,140 | 458517 | A$123,394 |
+| `089233C` | `098319M` | A$47,040 | 458519 | A$96,902 |
+| `095692C` | `112793H` | A$62,140 | 458518 | A$123,394 |
+| `097253K` | `102718B` | A$58,740 | 458516 | A$121,004 |
+
+The restart corrected eight courses and withdrew 22 wrong-source rows (15 intake and seven provider fee), with no first fills. Live counts across 528 active international courses moved from 342 to 335 with 2027 provider fees and from 312 to 306 with dated intakes. Course URLs remained at 399. Both consumers verified empty intake lists for all eight corrections and the fallback tuition basis above. The final reader job read one stored page, with 21 stored pages across the restart and zero Firecrawl or AI credits. The 089230F link identity decision remains open.
+
 ### Academic entry — 110790E progression misclassified
 P0 26 Dec 2026, 23:00:44 AEDT · Monash 110790E A7002 · exact one active course AER row 30636a1e-6451-488e-83c5-27c54e1ff9cc, course 7de68fc0-0f0c-44d5-be68-b8c4f3ff9612, kind minimum_grade audience all, old selected a71384e0-0ca1-4a15-8fe9-24354f980d9b. Its own quote is a 70% in-program coursework-to-research progression condition, not admission. Same text reproduced literally on exact 2027 A7002 alternative nonselected copy 1f854035-e252-4dc3-a043-de543a6a9dad SHA 09c99a3d2ddb2881b4a17e96d4bd062e8ddaa976c5d6d811b2ed361328029b50 signed f63da03f-4656-4d89-b289-31522a99314b build ab625ae58695; fields b4e036a8 singleton 110790E but intl=false. No country threshold or direct entry criterion. Retained row is sole active AE, so the broad/strict counts overstate valid admission coverage by at least this one course. Request COORD-S1 scope-specific governed containment/PA decision for this exact course-entry row; value_withdraw_v1 accepts only fees/intakes, new entry_matrix_row_withdraw_v1 is provider matrix only and release262 holds further use. No approval to mutate; no use of generic matrix or direct SQL. Preserve actual progression condition as diagnostic, not direct entry.
 26 Dec 2026, 23:01:03 AEDT · AE Monash 110790E P0: sole retained active all-audience minimum_grade row 30636a1e is in-program coursework→research progression, NOT admission. Exact 2027 signed A7002 alternative source 1f854035 / f63da03f / SHA 09c99a3d2ddb2881b4a17e96d4bd062e8ddaa976c5d6d811b2ed361328029b50 repeats the same 70% rule; fields b4e036a8 singleton exact but intl=false, unselected. IN/NP no named threshold; global no direct admission number. Existing 2026 selected a71384e0, no bind or value overwrite. COORD-S1 asked for exact row containment/PA; no live course-entry withdrawal route. 530 active, 192 broad/234 strict raw gaps; one additional suspect covered course, no canonical change. Lesson: classify progression distinctly even if literal quote and CRICOS match.
