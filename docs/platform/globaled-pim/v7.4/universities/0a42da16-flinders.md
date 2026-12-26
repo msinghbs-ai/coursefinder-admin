@@ -1346,3 +1346,5 @@ Mandatory reports rerun at 03:57:55 AEDT; AU53 unchanged. Current Flinders 477/2
 
 Lesson: when fresh source resolves a formerly combined course to standalone or changed specialisation, reconcile printed code and offering status rather than copying its historic guaranteed rank; exact active international course can still have only a central reference, not a numeric minimum.
 
+Correction 27 Dec 2026, 04:01:40 AEDT · AE FC90 074766G: I transcribed the URL of the standalone BLLAWH rather than the actual failed combined-rule address. Direct read of pipeline.ondemand_crawls id 610b1608-2755-4bd5-bc90-0a01960b3c46 confirms https://www.flinders.edu.au/courses/rules-2018/combined/blwlphbcom.cfm (failed, no credits). FC90 held reason remains robots-disallowed per FC90 log, no bypass, no exact own 2027 source. Corrected only native H1794:H1796; exact readback and other cells unchanged. No canonical change.
+
