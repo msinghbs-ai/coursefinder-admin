@@ -1980,3 +1980,5 @@ NEXT: Check release255 successors, Gate C and new 13 shared stored-read jobs (30
 RESTART LINE: Victoria University Melbourne CLOSED with blockers | academic_entry India/Nepal/global | no new draft, #174 compare only | 68162f6a shared page_text, Flinders 3697f866/78492d4e/826a412e, Adelaide a25d19c7 prior source | B6 typed AE/Reader-JsonRows/course case writer not LIVE; Gate C/dispatcher before Group B; release255 | fresh AU53 delta and new shared jobs, UniSQ JSON once governed route exists; compare exact source identity first.
 LESSON: Preserve mandatory versus assumed knowledge; a nonaccepted qualification note is not a minimum; a shared signed page with a different selected evidence SHA or award/campus is not a typed reader pass.
 Finished: 26 Dec 2026, 20:02:27 AEDT
+
+STARTED 26 Dec 2026, 20:51:02 AEDT · restart · academic entry only: refresh mandates, inspect release and shared stored-read delta, prove and record changed exact India, Nepal and global course scopes.
