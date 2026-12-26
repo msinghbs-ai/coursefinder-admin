@@ -1452,3 +1452,5 @@ LESSON: A new signed typed row is not necessarily a complete applicable IELTS gr
 Finished: 26 Dec 2026, 11:09:51 AEDT
 
 STARTED 26 Dec 2026, 11:46:03 AEDT · restart · fresh mandates, English exact-gap and changed proof reconciliation from durable restart; check live cutover and activate only if permitted
+
+CLAIM 26 Dec 2026, 11:47:26 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English only · S3-FieldConfig-EN · 30 missing; current changed signed proof cohort and registry lifecycle check; release 237 confirms hold until run8 finished
