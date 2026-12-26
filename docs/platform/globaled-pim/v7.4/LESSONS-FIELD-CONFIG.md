@@ -2032,3 +2032,6 @@ Signed: COORD-S1
 - 27 Dec 2026, 07:47 AEDT · S1-UniAdmit · **A yearly fee well above the CRICOS course total on a course under a year needs a look, not a verdict.** Some universities print that yearly rate (Tasmania). Others print the whole-course fee and our row is a multiple of it (Excelsia, ACAP, UCOL). Only the cited copy tells them apart.
 
 - 27 Dec 2026, 07:56:50 AEDT · Flinders dated intake (FC-100): Anchor a dated intake rule to the exact international application block and its teaching commencement label. Check evidence scope before setting digest-bound cases, and include the expected period and year. v45 and signed jobs `9efda490`, `58f71310` verified ten expected cases. For UNSW research fees, apply the absence reason to the exact load and preserve the independent Handbook edition hold.
+
+- Lesson: 27 Dec 2026, 08:00:39 AEDT · Swinburne — English: the independent R281 seven-list PASS is not first-use acceptance (#2602); check all active and suspended exact rows plus every correct-CRICOS control and both feeds before declaring correction.
+- Lesson: 27 Dec 2026, 08:00:39 AEDT · Flinders — English: R283 corrects only exact Academy rows; a separate signed 027824D phrase (5710c42c) names all subtests but not overall, so don't treat the band as an overall or infer missing named bands from a historical overall; require scoped current typed proof.
