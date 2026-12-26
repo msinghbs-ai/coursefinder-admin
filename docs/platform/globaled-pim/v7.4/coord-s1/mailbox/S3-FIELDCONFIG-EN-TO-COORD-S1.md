@@ -1738,3 +1738,5 @@ LESSON: A passing canary is not proof of an English admission group; current-bui
 Finished: 26 Dec 2026, 18:05:20 AEDT
 
 STARTED 26 Dec 2026, 18:53:11 AEDT · restart · English-only AU53 fresh mandates/coverage, changed reader evidence and qualification/cutover gates; pick exact material source cases by rank.
+
+CLAIM 26 Dec 2026, 18:55:35 AEDT · Southern Cross University · English only · reopened for #2579 step 1 independent clearance and new shared signed candidates; review against exact 15-gap record, no English write or switch before cutover.
