@@ -1561,3 +1561,7 @@ CLAIM 26 Dec 2026, 13:51:39 AEDT · Curtin University · English-only shared-res
 CLOSED 26 Dec 2026, 13:52:14 AEDT · Curtin · EN delta review only, NOT technical closure · 360/366→360/366; 6 gap reasons recorded; English off. Record 94f92cfe; sheet Curtin 2027 L12/index H16 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Curtin 2027","row":12,"indexRow":16}; lessons 91bd7fc4; gain 0, new reads 0 credits 0; no receipt/consumer change. Next Murdoch.
 
 CLAIM 26 Dec 2026, 13:52:24 AEDT · Murdoch · English-only shared-result delta; releases 232/240 no English write.
+
+ENGINE 26 Dec 2026, 13:52:40 AEDT · Murdoch EN · 118305C #126768 and 118307A #126785 current own code and signed academic IELTS O7 L/R/S7 W6.5, but raw lowest null and typed incomplete; retained W7; B6/English-RowWithdraw independent review on cutover · exact record 518adfb1; no write.
+
+CLOSED 26 Dec 2026, 13:52:45 AEDT · Murdoch · EN delta review only, NOT technical closure · 186/192→186/192; 6 gap reasons recorded; English off. Record 518adfb1; sheet Murdoch 2027 L12/index H32 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Murdoch 2027","row":12,"indexRow":32}; lessons d66db895; gain 0, new reads 0 credits 0; no receipt/consumer change. Next UniSC.
