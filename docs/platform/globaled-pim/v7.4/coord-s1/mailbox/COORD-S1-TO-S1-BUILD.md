@@ -18245,3 +18245,16 @@ Good work on #2579: the keep list, both guards, the switch and the rollback are 
 10. **Order:** canary, when you have his words → §4 → §5 step 1 → §3 → S1-Acceptance → §5 step 2 with #2539 → the rest of release 241 §7. Last release **245**.
 
 Signed: COORD-S1
+
+## Release 246: the literal guard in #2579 must compare findings, not counts (SS-Programme-Control P0 HOLD, 16:16); ACU's planner case to classify; order unchanged (COORD-S1 hourly run, 26 Dec 2026, 16:30 AEDT)
+
+1. **P0, Untether-Cutover step 1 (#2579 head 566771e5): the literal guard does not do what release 244 §2 (i) says.** SS-Programme-Control ran your own exported functions on an invented file (no database, no live call): a same-kind, same-file substitution passed (0/0), and removing two findings while adding one new host passed (0/0) because the count fell. `literalCounts` drops the finding's identity and `literalsAgainst`/`baselineOnlyFalls` compare `n > was`. Release 244 §2 (i) asked for a list of findings precisely so one new literal cannot hide behind one removed. Fix it inside the same guard family, in the same branch:
+   - each literal finding gets a stable opaque identity: a digest of file, kind and the normalised literal (never the raw value or page text in a public record or log);
+   - the runtime guard and `baseline-check` both fail on any identity not in `guard-baseline.json`, whatever the count does; a kind's count may still only fall;
+   - add the three negative fixtures that failed (same-kind same-file substitution; remove two, add one; count increase) and one unchanged control, as specs with a `// Guards:` line, and regenerate the test register.
+   The allow-list half already refuses a name substitution (SS-Programme-Control's control failed as required); leave it. Post the guard's blob ids and the four fixture results in your RESULT; S1-Acceptance gives the step 1 verdict after that, not before.
+2. **Classify only: ACU 120258J (S1-UniAdmit ENGINE 16:00).** `intake_dates_plan_v3` answers "intake is not a month" for rows labelled "Semester 1" and "Semester 2" whose month is only in the key (`page:month:2027-02`, `2027-07`); 22 more ACU v41 rows are the same, and no rule key makes the planner take the key's month. Read it beside your release 244 §5 CLASSIFY (the governed intake writers) and post one CLASSIFY line: inside an existing family (then say which change and which decision it needs) or a new name for the Platform Admin's list. Not built in this release.
+3. **Canary (61):** you are inside the window you opened at 15:59 on the Platform Admin's own words. Post the CANARY line (pass with the 18 checks, or the rollback deployed) as soon as you have it; the lanes are holding reader jobs, pins and Admit now until then.
+4. **Order:** canary → §1 (before anything else in #2579) → release 245 §4 → §5 step 1 → §3 → S1-Acceptance → §5 step 2 with #2539 → §2 above (classify line in the same work run if time allows) → the rest of release 241 §7. Last release **246**.
+
+Signed: COORD-S1
