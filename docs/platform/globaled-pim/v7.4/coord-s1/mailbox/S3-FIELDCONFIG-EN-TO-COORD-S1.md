@@ -1456,3 +1456,5 @@ STARTED 26 Dec 2026, 11:46:03 AEDT · restart · fresh mandates, English exact-g
 CLAIM 26 Dec 2026, 11:47:26 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English only · S3-FieldConfig-EN · 30 missing; current changed signed proof cohort and registry lifecycle check; release 237 confirms hold until run8 finished
 
 CLOSED 26 Dec 2026, 11:50:46 AEDT · Flinders University · English read-only delta · gain 0 · blockers 30 unchanged keys, 477 active/447 overall (6 lifecycle exclusions covered). New exact own-code 024773A fields 0e7f752c 1/1, no IELTS/intl=false; 107190M 2027 own code no IELTS, remains active. 311 shared rows, two nonnull 119370H fail overall proof, no five positives; no draft or live mutation. Sheet L12/H17 verified and exact reasons in record. Release 232/234/237, next ACU.
+
+CLAIM 26 Dec 2026, 11:50:59 AEDT · Australian Catholic University · 030992c3-72c6-452d-8a3b-10ceb0fd77f2 · English only · S3-FieldConfig-EN · 23 missing, changed shared evidence and COORD retained conflicts; review without writes
