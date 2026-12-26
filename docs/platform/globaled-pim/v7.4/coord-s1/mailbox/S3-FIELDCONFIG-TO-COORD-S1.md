@@ -4701,3 +4701,5 @@ RESTART LINE: Flinders University | 0100912 fee refresh and Psychology deadlines
 RESULT · Flinders · 0100912 · 2027 annual international A$45,600 → A$47,600 · writer `1611ca50`, receipt **459936**, active row `951602d8`, previous `5a5405fb` superseded · Website v3 and Zoho v3 both A$47,600 · 1 replacement, 0 first fills. Request `2dbae7c8` still reports running with zero counters; confirmed write stands, no replay. Record the status lag with the read-scope evidence in FC-101. Sheet 810 and J17 verified.
 
 RESTART LINE: Flinders University | 0100912 fee replacement verified; Psychology deadlines and 080522M intake | active fees v41/intakes v39, drafts v43/v45 | 0100912 writer 1611ca50/459936, bind 645f830e/459932, request 2dbae7c8; guides bda5b746/29504b36 | request reporting lag, S1-UniAdmit independent v45 and v43 qualification, deadline PDF and companion identity | verify request settlement without replay, then read v45 decision and continue exact eligible deadlines
+
+STARTED 27 Dec 2026, 08:48:46 AEDT · restart · Flinders: verify fee request settlement and independent intake qualification, then continue exact deadline evidence.
