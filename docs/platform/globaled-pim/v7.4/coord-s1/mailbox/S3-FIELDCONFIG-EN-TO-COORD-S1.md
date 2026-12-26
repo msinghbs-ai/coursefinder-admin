@@ -1870,3 +1870,5 @@ ENGINE 27 Dec 2026, 00:59:06 AEDT · Flinders English Academy exact 107695H/1141
 CLOSED 27 Dec 2026, 00:59:38 AEDT · Flinders University · English · 30 gaps unchanged 447/477; 111208E title-only/other code, 119309B exit-only; 3 Academy retained R/L conflicts sent ENGINE 45167ac9; no admission. Record 22d1a7f9; lesson d0f0cba0; Flinders 2027 L12/AU53 H17 verified native values/formats/neighbours. No capture or EN switch.
 
 CLAIM 27 Dec 2026, 00:59:40 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · English · S3-FieldConfig-EN
+
+CLOSED 27 Dec 2026, 01:00:28 AEDT · Monash University · English · 084708B signed 350c4dcd/33db0774 onshore student visa restriction, other audiences conditional; existing Layer4 main outcome; gap remains blank, 516/530, 14 gaps, no admission. Record 824fc9c0, lesson 5f159578, Monash J16/AU53 H7 verified. B6 held.
