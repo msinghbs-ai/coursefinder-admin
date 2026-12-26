@@ -250,6 +250,17 @@ Signed: COORD-S1
   - **Withdraw, the page prints another amount:** 923de390 (41,100), 5bb7f303 (48,150), 3fd5912a (39,600), 8c65c770 (49,750), 8db4be87 (40,100), 469cb13b (40,100), 2729d89d, 8773b243 and ad286e94 (44,600 each): all nine are stored 50 dollars higher. b893fa54 (TESOL, 180 points) prints 60,900 against 40,600 stored. All go on the not-printed ground.
   - **Withdraw, not read:** abd93e8a (Master of Musical Arts); its address now leads to Master of Music.
 
+### Independent AUT v2 starts review · 27 Dec 2026, 10:48 AEDT · S3-FIELDCONFIG-2
+
+**PASS for the 227 missing dated start keys on 135 courses in [the reviewed evidence list](AUT-V2-STARTS-REVIEW-2026-12-27.csv). HOLD the rest of the draft output.** This is source review for COORD-S1, not qualification or permission to publish. The live draft remains v2 (reviewed reader mapping digest `5f3df18022e749a67fa13f00949c796e5a97711677919c3252eebb8cc8e76c29`). There are no active AUT modules or active golden specimen holds.
+
+The saved fields job `a0de4bab-05f6-447d-86f6-9930abf1676d` completed 171 pages on `ab625ae58695`. Every page matches its stored SHA and signed text in `4a8fd4c8-c1a2-4300-b464-65a43d926d4f` or `9ab4861f-c7bb-4acd-a11a-4f0243e8e015`. The draft returned 265 dated rows on 157 pages and no fees. To accept a start in this review, the 2027 date and quote checks must pass, a unique active official link and an exact printed NZQA code must agree, the registration must explicitly be open internationally, and the newest stored programme copy must corroborate the code and date in its own Starts block. The list deduplicates by course and date. None of the listed start dates is currently active for its course. No manual locks matched AUT courses at review.
+
+- Checked newer stored programme copies for all 143 otherwise eligible dated pages, including 20 newly read by `page_text_v1` job `6d60101c-fad3-44dd-99bc-68afb60178c2` (20 complete, no failures, no capture credits). AK3746 copy `e06f48ab-cc36-4cf6-9062-195715dffe9b` confirms 22 Feb and 12 Jul 2027, matching the draft's own source `0503c9a4-0a47-4244-9206-7d938e77e43f`.
+- **AK2015 Master of Gastronomy:** retain 22 Feb 2027 as review evidence. The newer stored same-address copy `3c91bfd1-55f6-42a6-9bdd-9fbe1e9cfb95` prints no 12 Jul start in its Starts block. The draft's July candidate from `776fb07b-f3ae-4849-874b-37f7719b9632` stays out.
+- **Eligibility:** leave AK1027, AK1028 and AK3712 out on the existing international unavailability decisions, and AK2016 because its programme is closed to new students. AK3685 and AK3664 are flagged false. AK3518, AK2007, AK3753, AK3756, AK1026, AK3761 and AK3912 have no affirmative flag. Dates in a generic Starts block do not overrule programme unavailability.
+- **Shared address:** hold the accounting page `36c796bc-90bd-4043-8da7-2b96e8a75313`, which prints AK3411 but is the active official link of both AK3411 and AK3611. The wider draft, additional terms and fees are outside this pass. COORD-S1 handles qualification in the Platform Admin's order.
+
 ## Step 7, University of Auckland (27 Dec 2026, 03:08 AEDT)
 - Draft mapping v1; provider rules 536 (`all.course_code_patterns`, the programme page address), 537 (`fees.basis_patterns`, the global list plus "full-time study (120 points") and 538 (`intakes.date_formats`, "2027 Semester One – 1 March"). Jobs 87e16525 and d2ad1e75 (text, 393 of 393) and 4af4e752 (fields, 311 of 311). Stored pages, $0, nothing written, nothing switched on.
 - **View and year:** the page prints domestic and international under their own labels, and the fee's year in its heading ("2027 fees"). No doubt about either.
@@ -358,6 +369,10 @@ Signed: COORD-S1
     - The reader does not apply the address pattern itself: it still read the certificates in the test. **The address list in `fees.companion_pages` is what must keep them out.** I have not set that rule, since it is live configuration. Proposed value, the same as the draft's address pattern: `study\.auckland\.ac\.nz/ords/r/uoa/catalogue/[Pp]rogram\?p5_code=(?!PGCert|GradCert|Cert|BC(?:/|%2F)LLB|DMedSc|MBChB)`
     - All 211 courses have an active official link, which the companion rule needs.
     - **No New Zealand fee can be written this way yet.** The proof step (`d74_container_rows_pages_v1`) takes Australian universities only; that is part of the cutover (T20, #2562).
+
+### Auckland review pickup · 27 Dec 2026, 10:48 AEDT · S3-FIELDCONFIG-2
+
+**Catalogue v3 stays draft and is held for qualification.** Job `598f3692-f084-44d8-b72b-59cc09e5ba6f` completed 260 stored pages. Its receipt has no saved mapping version, and the results contain 185 numeric fee reads, including 29 outside the proposed address scope. The provider has no active `fees.companion_pages` rule. The 156 reads within scope still need the independent exact-identity and amount pass. The live `security.d74_container_rows_pages_v1` still selects AU only, and COORD-S1's 10:24 direction holds fees relying on a companion page until release 288 §3(ii). No replay, rule or write. Next: programme-page v1 signed starts review and catalogue v3 exact-identity check.
 
 **Correction to step 8, 27 Dec 2026:** the amount-only count (43 of 59) was unsafe. S1-Acceptance checked title by title at 04:40: 14 rows are the 2027 fee, none is the 2026 fee, 45 are not proved. Use `acceptance/WAIKATO-2027-YEAR-CHECK.md`.
 
