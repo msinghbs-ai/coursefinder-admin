@@ -4111,3 +4111,25 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 14:47:19 AEDT · restart · Flinders Academy: reconcile COORD-S1 fee decision and investigate duration-specific intake configuration.
+
+
+PROGRESS 26 Dec 2026, 14:51:19 AEDT · Flinders · FC-65
+- COORD-S1 14:47 confirms 109283A fee basis annual as the exact Academy page prints. S1-UniAdmit independently qualified v40 as **v41** on job `38b48d40`, fee row gate 6/6, 0 contradictions, then activated fees (event 473). Fees v41 and intakes v39 active; draft v40 retired.
+- **One first fill verified.** 109283A has active AUD 37,000 annual 2027 fee `b35a4ebf-77b2-47a3-8519-7f012a5b4052` at 14:44:00 AEDT, with exact copy `200bd7fc` and writer job `24ba9dc5`. Website v3 and Zoho v3 both return amount 37000, AUD, year 2027, basis annual, provider_current. Outer request `5ba6719a` and fees-only unit `71372386` (109283A only) were still running (unit phase read, zero posted unit receipts) at the last check. Record the verified published value separately from any eventual request counts. Do not replay. No active 2027 starts for 109283A.
+- Academy residuals on nine active Academy-linked rows: four have 2027 fees; five gaps are 107695H, 114104M and 114105K (seven-week Pre-Masters, exact own copied pages plus guide label programme fees; AUD 8,800 / 10,500 / 10,500) and 109331J/109332H (shared dual-code Foundation page, eight/twelve months, AUD 32,000 in the guide for each). Do not extend the 109283A annual rule to these five. Compare their programme period and exact intake scope independently. For 109283A, leave February/12 months and June–October/8 months separate. No dates from the Academy guide. 121362A still has no current international fee; three Layer 4 items pending.
+- Both mandatory reports ran: 29 AU53 reader exceptions. Flinders omitted, 477 active, links 114, fees **175** (was 176), intakes 298, deadlines 476, English 30, academic entry 289, descriptions 262, duration 0, campus 1 and delivery 85. FC-65 register `Flinders 2027!A768:L768` and `Field Configuration AU53!J17` passed cell readback; academic-entry tab reviewed. No new capture or admissions by this lane.
+HANDED-ON 26 Dec 2026, 14:51:19 AEDT · Flinders · next: reconcile exact scoped request receipt, duration-specific intake and residual fee evidence before closure.
+
+RESULT: Flinders Academy 109283A first fee verified in canonical and both consumers. A$37,000 annual, fees v41. One published first fill.
+NEXT: Verify the scoped request’s final receipt without replay, then continue duration-specific intake and remaining Academy fee proof.
+RESTART LINE: Flinders University | Academy fees and intakes | fees v41, intakes v39; fee draft v40 retired | 109283A fee b35a4ebf, writer 24ba9dc5, scoped request 5ba6719a | settlement receipt, duration-specific calendar join, 121362A and three Layer 4 links | check settled counts without replay; prepare next fee cases and intake scope before closure and UTS
+LESSON: Check the active canonical row and both consumers separately from the outer request. A published first fill can be visible while its scoped request is still settling.
+Finished: 26 Dec 2026, 14:52:10 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
