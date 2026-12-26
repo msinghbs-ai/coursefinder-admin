@@ -1527,3 +1527,5 @@ CLAIM 26 Dec 2026, 13:03:33 AEDT · Charles Darwin University · 6f5cb7f7-7c70-4
 BLOCKER · CDU · English · 118197B exact additional IELTS test (not course first-fill), D74 126175 / 4fde3694 / 3f4866df O7 L/R/S7 W6.5, no current IELTS; current PTE/TOEFL retain; unbound/no singleton, multi-sitting scope · COORD/Layer4 after cutover B6 · 43a631e9ac786061288cfe32481ecceb8675039f. Existing 30 retained comparison P0s and two low IELTS stay. No write.
 
 CLOSED 26 Dec 2026, 13:04:25 AEDT · CDU · English delta only · 145/156; 11 exact gap reasons, 46 shared candidates, 3 independent matching VET, 118197B additional missing IELTS not course first-fill, hold. 43a631e9ac786061288cfe32481ecceb8675039f; L12/H31 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Charles Darwin 2027","row":12,"indexRow":31}, lesson 393e3ce71c826bde0cdeec7a957a83e456d0a2ff. No new job/capture/AI/activation/admit.
+
+CLAIM 26 Dec 2026, 13:04:38 AEDT · Charles Sturt University · f34fae5e-b5b9-4c82-a6ca-44bf0803020e · English only · older v7 pointer, 10 missing, 17 changed shared candidate rows; no switch until cutover.
