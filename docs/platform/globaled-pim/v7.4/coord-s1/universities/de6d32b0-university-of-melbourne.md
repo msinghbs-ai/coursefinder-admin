@@ -59,3 +59,9 @@ Earlier loops: 22 Dec 2026 (third and fourth loops, COORD-S1-LOG.md, v64 and v67
 - **Live (gap_closure_summary_v1, 21:2x, 440 active):** fees admitted 321 (absent not published for year 117, evidence pending 2); intakes admitted 160 (held 80; evidence pending 104, identity unresolved 79, not on this page 17); official link 362 (held 19, needs source discovery 59). India entry rows: 18 inactive, 43 superseded, 0 active; Nepal none.
 - **Fee read copy:** rule 517 (fees `companion_pages`) was active from 19:27:23, before Admit now `d2952669` (19:28), yet its readings came from the bound copies only. Asked of S1-Build read-only (release 211 §2) whether the Admit now read plan uses companion copies, before the next fee Admit now.
 - **Ready for run 7's finished line:** four `stale_twin_hold` calls (061197K with 18fb592a / 061224A; 061210G with a0d8ef8d / 061198J; 077764G and 077766F with 04193d51 / 077475F); 095994M fee once release 211 §2 is answered; 093585M and the 9 no-code pages; the 73 unbound courses.
+
+## Loop 17 · 26 Dec 2026, 21:21 (COORD-S1 hourly run): step 1, Admit now
+- **Before (gap_closure_summary_v1, 21:24, 440 active):** fees admitted 320 (absent not published for year 117, evidence pending 2, identity unresolved 1); dated 2027 starts 160 (held 80; absent evidence pending 104, identity unresolved 79, not on this page 17); official link 362 (held 19, needs source discovery 59).
+- Modules on build `ab625ae58695`: fees v59, intakes v67, both runnable. The 25 Dec `stale_twin_hold` list stays dropped (sibling registrations by duration).
+- **Admit now 4c6fe653** (21:22): links unchanged 251, held as before; fees, intakes and deadline in the read phase at 21:33. Result in the next run.
+- Track 2: rule 514 unchanged; India 0 active; Nepal absent on the page; waits on (26).

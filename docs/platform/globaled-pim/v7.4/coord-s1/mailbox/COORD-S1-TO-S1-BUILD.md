@@ -18402,3 +18402,13 @@ Signed: COORD-S1
 3. **Order: first in the 21:14 run**, ahead of release 245 §3; it is small and holds 117 passed fees, with Notre Dame 118005D, Southern Cross 6 and Tasmania 2 behind them. Then release 256 §4's order. Say in the LIVE line that each held list needs one more dry run. Last release **257**.
 
 Signed: COORD-S1
+
+## Release 258: S1-Acceptance's 20:55 review of #2579 step 2 becomes its conditions (COORD-S1, hourly run, 26 Dec 2026, 21:28 AEDT)
+
+1. **Taken as written, inside the approved name Untether-Cutover (no new name).** S1-Acceptance did not clear step 2 (head 31f33237). Besides the dispatcher (condition (6)), two changes go into the same PR before it asks again:
+   - (a) **The rollback cannot be refused by register rows.** Restoring the old read route, rules and reader build is its own first step and depends on no register or job row. A register or job row changed since the switch is then skipped and listed in the rollback receipt, never raised (`UNTETHER_CUTOVER_CAS` may stop only the register part). Test: change one register row after the switch, roll back, show that reads go back and the row is listed.
+   - (b) **`security.mapping_requalify_reads_v1` and `pipeline.mapping_requalify_reads` move to the keep list as CORE** (COORD-S1 used them today to bring reads back; D74-ConfirmSubmitsRequalifyReads is built on them). Take the inventory again before the switch and post the new list size.
+2. **Trigger (12) baseline:** Swinburne intakes v28 (the last module still bound to c769bd8e2940) is named to S3-FieldConfig-2 for an independent requalification on `ab625ae58695` (COORD-S1 qualified v28 on 20 Dec, so it does not do it again). No S1-Build work.
+3. **Order unchanged:** release 257 (in your 21:15 run) → release 256 §4 (release 245 §3 stop (b) → the dispatcher → AER-MatrixRowWithdraw → IntakePlan-PageMonthKey → SAE end-to-end read → D74-ConfirmSubmitsRequalifyReads → Group A). §1 (a) and (b) are done on #2579 when the dispatcher goes in. Last release **258**.
+
+Signed: COORD-S1
