@@ -1422,3 +1422,5 @@ HANDED-ON 26 Dec 2026, 10:58:30 AEDT · Adelaide University · English · 26 Dec
 CLAIM 26 Dec 2026, 10:58:40 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English only · S3-FieldConfig-EN · live largest gap, 92 restored active courses missing overall; reconcile exact reasons without live writes during release 234
 
 HANDED-ON 26 Dec 2026, 10:59:55 AEDT · UNSW Sydney · English · 218 current exact reasons (92 restored active no URL + 126 previous groups), 392 overall/610 active; 92 receipt IDs and all codes in updated university record; E12:L12/H8 exact; no new EN typed or receipt. No B6/English-row correction route LIVE; release 232/234 hold. Next highest live changed cohort; no replay.
+
+CLAIM 26 Dec 2026, 11:00:10 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · English only · S3-FieldConfig-EN · next largest material candidate delta: 99 typed rows; read-only comparison and exact gap reasons
