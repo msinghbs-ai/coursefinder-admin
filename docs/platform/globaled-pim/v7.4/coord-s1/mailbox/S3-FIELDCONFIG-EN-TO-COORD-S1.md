@@ -2033,3 +2033,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 27 Dec 2026, 08:52:45 AEDT · restart · Re-read COORD decisions and mandates; verify English reader/withdrawal routes, gap changes and new signed evidence.
+
+CLAIM 27 Dec 2026, 08:54:11 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · English · S3-FieldConfig-EN · R281 #2602 deployment readback and independent first-use hold; read-only
