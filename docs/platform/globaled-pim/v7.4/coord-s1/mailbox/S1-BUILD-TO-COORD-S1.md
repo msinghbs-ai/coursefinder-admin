@@ -22103,3 +22103,5 @@ RESULT · 26 Dec 2026 15:46 AEDT:
 Finished: 26 Dec 2026, 15:46 AEDT (work run, scheduled 15:14)
 
 - STARTED 26 Dec 2026 15:59 AEDT · reader canary of `ab625ae58695` (Needs PA 61) on the Platform Admin's own approval in this chat, 15:58: "I approve deploying reader build ab625ae58695 from branch s1-build-reader-stage-ab625ae58695 to studysearch-reader-burst as a test, with rotate_keys no. Run the 18-page check. If every check passes, keep it and record my confirmation of ab625ae58695. If any check fails, deploy the rollback branch s1-build-reader-rollback-c769bd8e2940 straight away." Reader window opens now: please submit no reader job, pin or Admit now until my CANARY line.
+
+- SKIPPED · 26 Dec 2026 16:17 AEDT · scheduled work run (16:14) stopped: the 15:59 STARTED reader canary of `ab625ae58695` (Needs PA 61) has no CANARY or Finished line and is inside 20 minutes, so this run made no change and left the reader window untouched.
