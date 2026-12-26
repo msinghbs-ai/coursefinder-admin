@@ -1503,3 +1503,5 @@ CLOSED 26 Dec 2026, 12:57:54 AEDT · ACU · English material post-checkpoint del
 CLAIM 26 Dec 2026, 12:58:05 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · English only · 14 current gaps and 6 new D74 rows; verify stored evidence/retained and exact reasons.
 
 CLOSED 26 Dec 2026, 12:58:48 AEDT · Monash · English delta only · 14 exact gaps, 516/530, 6 shared rows: repeat 3 known Level E conflicts and 121126B incomplete, 088889D repeat quote/minimum refusal despite exact bound; 0101138 matching control. v30 held, v32 siblings. a506ea4bb9eb1f06516b3333db49346484c2e455; J16/H7 {"targets":2,"meta":2,"neighbours":56,"other":[],"tab":"Monash 2027","row":16,"indexRow":7}, lesson bb864fc9e6403f19e99cda55586cffa2c9855f7f. No live writes or EN cost/gain.
+
+CLAIM 26 Dec 2026, 12:59:00 AEDT · James Cook University · fe6af182-f5ca-4a3c-bfb4-b0773ff1b113 · English only · 13 missing, one new candidate; stored-first no repeat.
