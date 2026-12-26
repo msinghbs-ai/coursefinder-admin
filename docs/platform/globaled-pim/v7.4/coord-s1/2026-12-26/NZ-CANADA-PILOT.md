@@ -58,3 +58,14 @@ Signed: COORD-S1
 - **Next:** read the text of the fee table copy; prove the period; then Massey.
 
 Signed: COORD-S1
+
+## Step 3, Massey University (26 Dec 2026, 23:05 AEDT)
+- Draft mapping v1; provider rules 527 (`all.course_code_patterns`: Massey's own programme code at the end of the page address, for example UBACC) and 528 (`fees.basis_patterns`: "full-time study (120 credits)"). Jobs 76065bc4 (text) and d0368ee1 (fields, done, 175 of 175). Stored pages, $0, nothing written, nothing switched on.
+- 170 of 175 pages name exactly one course.
+- **Fees: 89 read and matched by address: 87 equal to live, 2 new, 0 different.** D74 proof on all 89: 85 FIELD_ALREADY_FILLED, 2 FEE_BASIS_UNPROVED, 2 OFFICIAL_COURSE_BINDING_MISSING.
+- The 86 pages with no fee read: **47 print "International students: Not applicable"**, 17 print a range, 15 print one amount without the 120-credit line, 1 has no international line, 6 other.
+- The 47 are a positive statement on the university's own page: they are cases for Outcome-NotForInternationalStatement, not gaps.
+- Starts: the pages print no date; Massey needs its 2027 semester dates as a calendar.
+- **Next:** Lincoln University. Then one calendar step for Canterbury and Massey.
+
+Signed: COORD-S1
