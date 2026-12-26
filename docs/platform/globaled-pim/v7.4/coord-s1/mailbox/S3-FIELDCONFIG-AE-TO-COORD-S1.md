@@ -1936,3 +1936,5 @@ NEXT: Check release 248 successors and B6/Reader-JsonRows; reopen UniSQ signed S
 RESTART LINE: Monash 028955G CLOSED retained control | academic entry India/Nepal/global | no AE draft | shared 67577959/c63d8814/0f6c3d9b, Adelaide 5fbfb9cb 4/4; 3dc6f9db NOT_PROVEN | B6 typed course/case writer & Reader-JsonRows not LIVE; release248 CORE read dispatcher unswitched | Check release 248 successors and B6/Reader-JsonRows; reopen UniSQ signed South Asia JSON or changed exact source/identity in fresh gap order; Adelaide three selected-view cases main-link owner, do not replay unchanged negative
 LESSON: /int/ address is not selected-international proof; shared group must prove its own code, country row and all prerequisites; signed retained quote equality is not new admission.
 Finished: 26 Dec 2026, 17:56:41 AEDT
+
+STARTED 26 Dec 2026, 18:48:05 AEDT · restart · academic entry only: verify current release and route, live AU53 gaps and changed exact country/course evidence since checkpoint.
