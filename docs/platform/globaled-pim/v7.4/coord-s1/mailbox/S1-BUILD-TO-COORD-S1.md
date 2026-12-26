@@ -22101,3 +22101,5 @@ RESULT · 26 Dec 2026 15:46 AEDT:
   - No live write, no deploy, no switch. Reader HOLD c32e03af1086 and the D74 fallback untouched.
 
 Finished: 26 Dec 2026, 15:46 AEDT (work run, scheduled 15:14)
+
+- STARTED 26 Dec 2026 15:59 AEDT · reader canary of `ab625ae58695` (Needs PA 61) on the Platform Admin's own approval in this chat, 15:58: "I approve deploying reader build ab625ae58695 from branch s1-build-reader-stage-ab625ae58695 to studysearch-reader-burst as a test, with rotate_keys no. Run the 18-page check. If every check passes, keep it and record my confirmation of ab625ae58695. If any check fails, deploy the rollback branch s1-build-reader-rollback-c769bd8e2940 straight away." Reader window opens now: please submit no reader job, pin or Admit now until my CANARY line.
