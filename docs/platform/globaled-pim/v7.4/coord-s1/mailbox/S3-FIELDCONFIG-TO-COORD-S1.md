@@ -4703,3 +4703,11 @@ RESULT · Flinders · 0100912 · 2027 annual international A$45,600 → A$47,600
 RESTART LINE: Flinders University | 0100912 fee replacement verified; Psychology deadlines and 080522M intake | active fees v41/intakes v39, drafts v43/v45 | 0100912 writer 1611ca50/459936, bind 645f830e/459932, request 2dbae7c8; guides bda5b746/29504b36 | request reporting lag, S1-UniAdmit independent v45 and v43 qualification, deadline PDF and companion identity | verify request settlement without replay, then read v45 decision and continue exact eligible deadlines
 
 STARTED 27 Dec 2026, 08:48:46 AEDT · restart · Flinders: verify fee request settlement and independent intake qualification, then continue exact deadline evidence.
+
+## FC-102 · 27 Dec 2026, 08:53:39 AEDT · Flinders v46 verified and allied-health deadline evidence
+
+- **080522M:** confirmed S1-UniAdmit’s independent qualification on `74da72c7`, 10 done / 0 failed, 8 February 2027 held in the signed output. Active intake v46 has the same digest as v45. Both v3 feeds and catalogue still show undated February. No new exact intake request visible in the provider ledger at the check. S1-UniAdmit owns the exact admission. Fee v43 still draft.
+- **0100912:** fee receipt `459936` still visible in both feeds as annual 2027 A$47,600. Controller `2dbae7c8` remains running/read with zero counters and exact fees scope. No replay.
+- **027824D, 054304D and 090620D:** recorded `not_on_this_page` against the specific course pages and central international application page, with no fixed date. Signed `66646a7a`, `286b7ac6`, `1e49a4e3`. Catalogue and both consumer deadline fields blank. Both mandatory reports ran and coverage remains 477 active with 100 link, 175 fee, 298 dated-intake and 476 deadline gaps. Register rows 811–814 and J17 verified, one credit and both windows closed. No new admission.
+
+RESTART LINE: Flinders University | intakes, fees and course-level deadlines | v46 intake live, v41 fee active, v43 draft | v46 independent job 74da72c7, deadline 66646a7a/1e49a4e3 and central 286b7ac6, fee 459936 | S1-UniAdmit exact 080522M write and consumers, 2dbae7c8 report lag, v43 qualification and deadline companion gates | verify 080522M and fee status without replay, then work the next exact deadline group.
