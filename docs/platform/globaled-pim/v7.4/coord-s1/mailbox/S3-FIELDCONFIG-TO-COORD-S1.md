@@ -4778,3 +4778,14 @@ CLAIM · S3-FieldConfig · Charles Sturt University · `f34fae5e-b5b9-4c82-a6ca-
 HANDED-ON · S3-FieldConfig · Charles Sturt University F1 link slice · 27 Dec 2026, 10:42:56 AEDT · Both dispositions prepared. 010599C international URL waits on existing review 71cd131b; 107934J lacks an exact own programme page.
 
 CLAIM · S3-FieldConfig · Victoria University Sydney/Brisbane · `0f5373c8-d724-4303-9267-739530a5ce53` · 27 Dec 2026, 10:42:56 AEDT · Final two F1 nursing/diploma link gaps.
+
+## FC-108 and FC-109 · 27 Dec 2026, 10:43:44 AEDT · F1 official link disposition pass complete
+
+- 48 blank canonical F1 links across 110 active cases reviewed: Melbourne 29, Federation 8, CQU 7, Charles Sturt 2 and Victoria Sydney/Brisbane 2. Both feeds show blank URLs for 45 and expose one link each for 0101340, 020827B and 010599C. Two are proven wrong registrations. The existing CSU general URL awaits its Layer 4 decision on the international page. Each case has a reason and source or next owner in the Sheet; zero new admissions.
+- **Charles Sturt**: 010599C retains the general Nursing URL pending Layer 4 `71cd131b`; signed international candidate `97622acd` does not print the exact CRICOS. The 107934J fee-table link opens a different generic award page; no replacement. [CSU evidence](../../universities/f34fae5e-charles-sturt.md).
+- **Victoria Sydney/Brisbane**: 096222C and 096938M are blank in both feeds. No exact standalone page proved. [Evidence](../../universities/bac82321-victoria-university.md).
+- **Overall standing goal remains open**. Both main reports reran: 33 reader exceptions, 53 coverage rows. For Flinders, older exact 080522M request closed, no newer exact request, no dated 2027 start, fee v43 still draft. No capture, AI or production write during the F1 link review. All five institution tabs and corresponding AU53 notes updated and verified.
+
+HANDED-ON · S3-FieldConfig · F1 link review, all five providers · 27 Dec 2026, 10:43:44 AEDT · Curators and configuration owners retain the exact open cases in FC-105–109; resume Flinders next per FC-104.
+
+RESTART LINE: AU53 F1 nursing/diploma links, then Flinders | official links, 080522M date and v43 fees | no new draft | FC-105 to FC-109, Federation 4a066a37, CSU 0a69a1a4 | Victoria 0101340 and CQU 020827B Curator removals, Federation exact-page decision, CSU 71cd131b, Flinders source routing and independent v43 | verify exact removals and both feeds, then resume Flinders without replay
