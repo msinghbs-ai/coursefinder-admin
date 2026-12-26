@@ -4450,3 +4450,9 @@ Signed: COORD-S1
   - **Needs Platform Admin** (his own account or decision only): (16) Macquarie's network setting; (56) the blind-test sign-in. No new PR name this hour (the reader fix sits inside the approved Binding-SharedPageOwnCode by release 240 §3).
 Signed: COORD-S1
 Finished: 27 Dec 2026, 08:34:25 AEDT · COORD-S1 hourly run (release 285: #2603 answered (b), the reader keeps only the first code under a label, so release 240 §3's fix goes into #2603 and the six Victoria pages stay refused; Zoho without AISSCE is by design (v2 names no country); 085777C keeps its 2026 row; 095395A withdraws with the 120 after PASS; Flinders v45 to S1-UniAdmit for independent qualification; Flinders note 8c82549c comes down alone through #2602; UNSW unchanged; 0 values written by COORD-S1; no on-demand window; 3 lessons; records #5835 STARTED and #5838 merged cb01a5c and read back against main)
+- 27 Dec 2026, 09:01 AEDT · COORD-S1, Platform Admin chat hourly update (scheduled 08:55). Not a :19 or :49 run.
+  - **Wollongong decided** (S3-FieldConfig-2 BLOCKER 08:40): the 102 contradicted rows come down and v30 is qualified again in the same sitting; restore if it refuses. 094209E takes its own page's 23,064. Threshold unchanged. In COORD-S1-TO-LANES.md, LANES § Live and S3-FieldConfig-2's outbox.
+  - **S1-UniAdmit QUESTION 55 (08:55)** is left for the 09:19 run to answer; not answered here, to avoid two answers.
+  - **Pilot step 13:** Durham College. Starts readable on 108 pages; fees refused because the copy does not say which audience is showing.
+  - **Values written:** 0 by COORD-S1. Spend: none. No release from this run; last **285**.
+Signed: COORD-S1

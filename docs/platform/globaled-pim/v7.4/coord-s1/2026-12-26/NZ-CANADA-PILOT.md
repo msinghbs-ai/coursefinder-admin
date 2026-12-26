@@ -410,3 +410,23 @@ Signed: COORD-S1
   Durham College is next: a stored page for nearly every course and no fee at all.
 
 Signed: COORD-S1
+
+## Step 13, Durham College: how its pages print fees and starts (27 Dec 2026, 09:01 AEDT). Stored pages only, no draft yet, nothing written
+Jobs 53fbb91b (8 pages) and 5b847299 (131 pages), text only, $0. 139 stored course pages read.
+- **Fees: not safe to read from these copies.** 119 pages carry a "Tuition Rate: Domestic / International" switch and 115 print amounts, at most 1,234 to 5,468 a semester. The label beside the amounts names both audiences and never says which one is showing. Domestic is named first and the amounts are far below the usual international level, so they are most likely the domestic rate; that is an inference, not proof. No fee pattern is drafted. **Wanted:** a copy with the switch on International, or the college's own international fee page. The year is printed clearly: 2026-2027 (his answer of 06:00: shown as the 2026 fee).
+- **Starts: good.** 138 pages print an "Intakes and Availability" table with a domestic and an international column. Where both columns hold a word, the second is international:
+
+  | 2027 start | International open | International closed or waitlisted |
+  |---|---|---|
+  | January | 25 | 13 |
+  | May | 8 | 1 |
+  | September | 103 | 0 |
+
+  108 pages have at least one 2027 start open to international students. 28 pages print one word only for every 2027 start; the text does not show which column it belongs to, so those are refused.
+- **Live today:** 149 start months at Durham with no year, and no fee. Nothing here is proved wrong.
+- **The two central pages held** (tuition fees, important dates) are empty shells of 172 and 496 characters.
+- **Lesson:** a page that prints "International" beside a fee may only be printing a switch. Look for the selected state, not the word.
+
+**Next:** draft Durham's start settings with the two-word rule and prove them on the 108; then look for a stored international fee page. Fees wait for a proper international copy.
+
+Signed: COORD-S1
