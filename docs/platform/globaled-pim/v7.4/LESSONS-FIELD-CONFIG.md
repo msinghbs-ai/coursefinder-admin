@@ -2063,3 +2063,5 @@ Signed: COORD-S1
 - 27 Dec 2026, 09:24 AEDT · COORD-S1 · **Check what the screen falls back to before withdrawing.** A withdrawn fee can uncover a CRICOS register figure that is wrong too (the Global Leadership Institute's swapped tuition). Write the page's value first, then withdraw, in one sitting; if the page value cannot be written, hold and ask.
 
 - 27 Dec 2026, 09:52:19 AEDT · Flinders exact intake and deadlines (FC-104): For an exact intake run, check that its bound evidence is in the read job. A successful provider-wide read and a newly active mapping can still leave the selected course skipped as unchanged. 080522M C23 `8eb94838` and intake job `ccc719f0` show the omitted bound copy. The four signed deadline results `bfa93699/a3199b1d` were recorded in rows 824–827.
+
+27 Dec 2026, 09:54:43 AEDT · Victoria University Melbourne 00124K · English F1: central policy 3299ec65 demands own diploma page; signed youth-work fc8c7fef says domestic even where fields_v1 intl=true; current international 68162f6a is 404. Refuse fanout and wrong identity; dashboard 54/27 vs live 52/25 requires exact keyed reconciliation, not inferred additional courses.
