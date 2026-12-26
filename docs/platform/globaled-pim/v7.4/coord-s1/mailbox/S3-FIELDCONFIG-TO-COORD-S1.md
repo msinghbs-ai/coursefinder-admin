@@ -4503,3 +4503,5 @@ STARTED 27 Dec 2026, 01:50:57 AEDT · restart · Flinders: reconcile live decisi
 - Five Firecrawl credits, two pages stored, three 404s and all seven windows closed. Plan reserve 41,057→41,052. Verified `Flinders 2027!A796:L796` and `Field Configuration AU53!J17`. Entry checkpoint read through 1691.
 
 RESTART LINE: Flinders University | official links, then Academy fees | active fees v41 and intakes v39, unqualified fee draft v42 and rules 45/46 | jobs 5997b948, ef197546, 6b542ddb | Layer 4 link reviews, delegated decisions and release 271 §5 | work 043141J, 090298J and 095000C against exact first-party sources, then apply any new governed decisions.
+
+STARTED 27 Dec 2026, 02:29:21 AEDT · restart · Verify current Flinders rulings and work the next exact 2027 course gaps.
