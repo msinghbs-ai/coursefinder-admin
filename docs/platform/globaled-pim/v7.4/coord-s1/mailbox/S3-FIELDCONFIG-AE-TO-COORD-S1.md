@@ -2095,3 +2095,5 @@ LESSON: Exact identity is necessary but not sufficient: joint award/block credit
 Finished: 26 Dec 2026, 23:54:41 AEDT
 
 STARTED 27 Dec 2026, 00:53:45 AEDT · restart · academic entry only; refresh current mandates, live AU53 gaps, receipt decisions, signed source changes; India, Nepal and global separate.
+
+CLAIM 27 Dec 2026, 00:56:22 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · academic_entry only · COORD-S1 00:30 exact stale-twin hold/rebind and source-identity exposure; read-only, fees HOLD observed.
