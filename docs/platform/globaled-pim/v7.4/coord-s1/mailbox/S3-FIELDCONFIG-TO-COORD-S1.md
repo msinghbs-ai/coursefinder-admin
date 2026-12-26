@@ -4724,3 +4724,11 @@ STARTED 27 Dec 2026, 09:23:46 AEDT · restart · Recheck Flinders receipts and p
 RESTART LINE: Flinders University | dated intakes, annual fees and deadlines | active intake v46, active fee v41, fee draft v43 | intake qualification 74da72c7 and exact request 0f7daafe; fee receipt 459936/request 2dbae7c8 settled; seven signed deadline cases in FC-103 | S1-UniAdmit exact intake receipt and both feeds, independent v43 qualification, 106256F Layer 4 identity and exact SATAC source | verify 080522M without replay, then continue cleared Flinders fee and deadline keys
 
 STARTED 27 Dec 2026, 09:49:08 AEDT · restart · Flinders: verify the exact 080522M result and progress source-backed fee and deadline groups.
+
+## FC-104 · 27 Dec 2026, 09:52:19 AEDT · Flinders exact-run read evidence and four deadline dispositions
+
+- **BLOCKER · Flinders · intakes · 080522M · first failed step source routing · S1-UniAdmit / COORD-S1.** Exact `0f7daafe` settled 09:52 with zero admission and receipt. Its bound copy `5bc6c96e` was `UNCHANGED_EVIDENCE/same_hash_as_baseline` in v46 cycle `8eb94838`, absent from reader job `ccc719f0`, which read 390 other intake items; six fee items were also read. The approved exact date is 8 Feb 2027, but catalogue and both v3 feeds still show February undated. Added exact evidence to the existing release 279 §2 issue. No replay.
+- 002701K, 005195K, 039814G and 079421D: five dated 2027 starts with no fixed international closing date on the checked course or central pages. Signed `bfa93699/a3199b1d` and reused `286b7ac6`. Five blank deadline values verified in catalogue and both feeds. Source-scoped `not_on_this_page` recorded in the Sheet.
+- Both mandatory reports ran. Flinders remains 477 active, 100 links, 175 fees, 298 dated intakes and 476 deadline gaps. v43 pending. Register rows 823–827/J17 and lesson verified. Zero new credits or admissions.
+
+RESTART LINE: Flinders University | dated intakes, annual fees and deadlines | active intakes v46 and fees v41, draft v43 | 080522M 0f7daafe/9fcc3669 settled 0, exact source skip ccc719f0; deadline bfa93699/a3199b1d; fee 459936 | S1-UniAdmit/COORD exact intake read routing, v43 independent qualification, existing deadline and link holds | continue cleared exact fees and course-level deadlines; verify only authorised 080522M recovery.
