@@ -1862,3 +1862,5 @@ CLOSED · 26 Dec 2026, 17:02:32 AEDT · JCU AE · 35 broad/39 strict gaps reason
 CLAIM · 26 Dec 2026, 17:02:39 AEDT · Alphacrucis College · AE India/Nepal/global · read-only delta; CANARY HOLD
 
 CLOSED · 26 Dec 2026, 17:03:20 AEDT · Alphacrucis College AE · 30 broad/30 strict gaps reasoned; sheet A302:L304 verified. No new read/credits/switch/admit; B6 / CANARY. Next SAE.
+
+CLAIM · 26 Dec 2026, 17:03:26 AEDT · SAE University College · AE India/Nepal/global · read-only delta; CANARY HOLD
