@@ -1903,3 +1903,5 @@ NEXT: Southern Cross rule21 on material gate/qualification change; otherwise gap
 RESTART LINE: Flinders/Swinburne CLOSED | English | no new draft; SCU21 qualified/unactivated, UNE44 draft, shared61–74 qualified/unactivated | FC86 e8c8af6c/6069d02a; Swinburne ec69d998/8cc622c8/e061d049 D74 checkpoint137750; FC87 5997b948 screened | R272, fee P0, dispatcher/C6/cutover/B6 English held, retained conflicts | mandatory reports then D74 >137750, missing selected binding/read delta after 27 Dec 01:53 AEDT (14:53Z), newly settled AU53 shared jobs; SCU first on gate change, otherwise gap-rank new evidence. 
 LESSON: Exact CRICOS and 2027 edition do not prove a 2027 intake where offering starts in 2030; same CRICOS across disciplines may print materially different IELTS bands. Prove offering, discipline and audience before any write.
 Finished: 27 Dec 2026, 01:54:28 AEDT
+
+STARTED 27 Dec 2026, 02:52:28 AEDT · restart · English only: fresh mandate and register read, mandatory reports, current gate and exact proof delta.
