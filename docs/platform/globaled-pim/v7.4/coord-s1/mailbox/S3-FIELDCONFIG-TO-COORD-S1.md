@@ -4135,3 +4135,21 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 15:24:33 AEDT · restart · Verify the current FieldConfig claim, coordinator decisions and next eligible proof.
+
+PROGRESS 26 Dec 2026, 15:30:55 AEDT · FC-66 · Flinders 109283A scoped request 5ba6719a settled with one fee receipt b35a4ebf and zero fee holds/failures. This is the previous first fill, checked again on both consumers. Trial 09c0b2c6 restored 6 annual controls and retained 4 empty/conflict cases. The three Pre-Masters amounts fail basis_proved and period_allowed. Hold them for exact period proof. No activation, replay or new admissions. Both reports ran, and sheet row 769 and board J17 were verified.
+
+HANDED-ON 26 Dec 2026, 15:30:55 AEDT · Flinders · S3-FieldConfig · FC-66 · Continue scoped Academy calendar proof: 4 Jan, 17 May, 9 Aug under Pre-Masters Class Commences. Health excludes August. 43 wider extracted intake gaps lack course-specific year proof. Resolve the Academy fee period and retain the 121362A and three Layer 4 holds. UTS after Flinders closure.
+
+RESULT: Flinders | 109283A request 5ba6719a settled with one previously verified first fill | job 09c0b2c6 preserved 6 annual and 4 empty controls, 3 programme fees held | 0 new admissions
+NEXT: Flinders Academy intake proof and Pre-Masters fee period, then UTS after Flinders closure.
+RESTART LINE: Flinders University | Academy fees and intakes | fees v41 and intakes v39 active, trial unsaved | fee job 09c0b2c6, calendar 7f415b06 and 554dd7a8 | three programme fee proofs, Academy calendar scope, 121362A and three Layer 4 links | qualify exact period and match the calendar by programme and duration before admission and closure
+LESSON: Adding a period selector can suppress existing annual values. Test retained annual cases and verify the new period proof independently before saving.
+Finished: 26 Dec 2026, 15:32:06 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
