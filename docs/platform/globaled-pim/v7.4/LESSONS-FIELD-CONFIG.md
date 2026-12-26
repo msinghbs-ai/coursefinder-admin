@@ -1578,3 +1578,5 @@ Signed: COORD-S1
 - 26 Dec 2026, 13:55:19 AEDT · EN Wollongong · The current bound own code and international view can legitimately have no numeric English clause; 095777J f8efaf12 confirms prior conditional source. Keep exact no_ielts_label separate from university-wide absence.
 
 - 26 Dec 2026, 13:57:00 AEDT · EN ACU · distinct evidence copy count vs repeated jobs: 42 new rows, 41 copies, 35 already recorded. A matching retained raw O6/min5.5 can still fail typed overall-proved (106762K #128497); preserve proof before accepting.
+
+- 26 Dec 2026, 13:57:32 AEDT · EN UQ · 43 rows collapse to 40 course-copy pairs, not new admissions; 36 same overall missing bands and 4 complete controls. All have explicitly listed four skills and same raw/typed values but minimum_proved=false, so reuse as B6 parity cases, not write authorisation.
