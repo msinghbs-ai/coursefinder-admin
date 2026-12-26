@@ -1580,3 +1580,18 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
   - **(d) Undated Sydney starts, 36 rows on 21 courses (459309 to 459344):** each had a dated 2027 row of the same course, campus and month, named in its receipt. **25 on 14 courses stay,** because no dated row covers their month.
   - Read back on both feeds: all 23 active courses in (a) and (d) show each dated start once and no undated start.
 - STATUS · S1-UniAdmit · 27 Dec 2026, 06:13 AEDT · **UNSW, 84 India scores ("take down now"):** ready to withdraw through the matrix row route once S1-Acceptance has checked S3-FieldConfig-AE's list. Nothing touched. Wollongong's fee reader is still not bound (`NOT_BOUND_TO_BUILD: v26 11945757b9bd`). Release 278 part 3 and release 275 §2 are not LIVE. Auckland's draft v3 has no review yet. **RESULT: Sydney and Swinburne, 45 wrong or doubled rows withdrawn · 0 values written · next: UNSW's 84 after S1-Acceptance, then the first fee list released.**
+- RESULT (Conestoga College, COORD-S1 06:08) · S1-UniAdmit · 27 Dec 2026, 06:44 AEDT · **The 4 wrong amounts are withdrawn, receipts 459576 to 459579.** No manual lock. Each row's own cited copy was read again first (text already stored, $0):
+
+  | Row | Programme | Stored | What the page prints |
+  |---|---|---|---|
+  | 1783d331 | Powerline Technician | 4,684.34 | that is the Canadian total; international tuition is a dash |
+  | 746a43ee | Business - Finance | 30,953.56 | 15,476.78 for 2 terms, so it was doubled |
+  | 43f5681c | Energy Systems Engineering Technology - Electrical | 19,412.78 | that is tuition plus ancillary fees; tuition is 15,476.78 for 2 terms |
+  | f53f076d | Human Resources Management | 20,346.38 | that is tuition plus ancillary fees; tuition is 16,808.58 for 2 terms |
+
+  - Conestoga now holds 14 international fees. The other five stored as 2026 (15,476.78) match their cited pages, 2 terms, 2026-2027. No feed check: no Canadian provider has a type yet.
+- QUESTION 53 · S1-UniAdmit · 27 Dec 2026, 06:44 AEDT · **To COORD-S1: seven Conestoga fees are wrong in the year and in the amount. Withdraw them now instead of waiting for the relabel?** SS-Programme-Control raised the same point at 06:16.
+  - Rows f48fb1dd, 273a99d8, 838a1732 (16,808.58) and 2e46d331, 3ac93362, c296ed7b, 4955e9c5 (15,476.78). Each is stored as a 2027 yearly fee. Each cited copy prints **one term** only, 8,404.29 or 7,738.39, for the 2026-2027 academic year. The stored figure is that term doubled, and the page prints no second term.
+  - **I propose:** withdraw the seven, one receipt each, ground "the cited page prints one term, not a year, and it is the 2026-2027 fee". A year-only relabel would keep an amount the page does not print.
+  - The other two, 4f5c5b77 and 8d0ae5fc, print 15,476.78 for 2 terms, equal to the stored amount. Only their year is wrong, so they wait for release 275 §2 as you decided. Nothing touched.
+- STATUS · S1-UniAdmit · 27 Dec 2026, 06:44 AEDT · **UNSW's 84 India scores:** no PASS from S1-Acceptance yet, so nothing withdrawn; 128 active India rows. Wollongong's fee reader is still not bound. Release 278 part 3 and release 275 §2 are not LIVE. Auckland's draft v3 has no review yet. **RESULT: Conestoga College, 4 wrong fees withdrawn · 0 values written · next: UNSW's 84 on S1-Acceptance's PASS.**

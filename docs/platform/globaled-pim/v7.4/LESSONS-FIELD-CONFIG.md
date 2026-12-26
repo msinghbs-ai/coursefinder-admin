@@ -2010,3 +2010,4 @@ Signed: COORD-S1
 - 27 Dec 2026, 06:34:26 AEDT · UNSW research fees · Check Handbook credit load as well as faculty and research level before applying an indicative faculty total. Keep the published amount and unit basis together; 144/72 UOC programmes need separate evidence or an explicit decision against the 192/96 UOC table (f35ccc7d / 1415956a).
 
 - 27 Dec 2026, 06:41:59 AEDT · Flinders fees · Apply a narrower test to dual domestic/international cards when a broad annual-fee branch starts reading a held registration. Keep known holds as signed negative controls (2307a686, d47a33d3).
+- 27 Dec 2026, 06:44 AEDT · S1-UniAdmit · **Canadian fee tables have two columns and three lines.** The older AI reader took the Canadian column, or the total with ancillary fees, or doubled a figure that already covered two terms. Check the column, the Tuition line and the number of terms before trusting a stored amount.
