@@ -1918,3 +1918,5 @@ NEXT: AU53 delta sweep complete; check changed dependencies and reopen UniSQ JSO
 RESTART LINE: University of Divinity | academic entry India/Nepal/global | no new draft | no new job (historic 51c86d17/698a0e1e/1eb0734e) | B6 typed AE/case writer/Reader-JsonRows not LIVE, untether cutover not switched | AU53 delta sweep complete; check changed dependencies and reopen UniSQ JSON and other changed exact source/identity cases on B6 LIVE; otherwise largest unmet gap under live lane order
 LESSON: Signed provider JSON and course identities are leads until typed case proof; canary PASS is not academic-entry release.
 Finished: 26 Dec 2026, 17:13:52 AEDT
+
+STARTED 26 Dec 2026, 17:49:14 AEDT · restart · checking AU53 academic-entry release dependencies, fresh coverage and exact changed-source cases (India, Nepal and global separately).
