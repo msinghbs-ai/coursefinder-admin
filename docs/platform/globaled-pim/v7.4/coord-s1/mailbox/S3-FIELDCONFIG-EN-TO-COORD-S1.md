@@ -1763,3 +1763,5 @@ CLAIM 26 Dec 2026, 19:01:22 AEDT · UTS · English-only current shared candidate
 
 ENGINE 26 Dec 2026, 19:01:53 AEDT · UTS English · existing #5485 extension, not new PR: current confirmed ab625ae58695 shared 202420c4 candidate130849/092412G source W6.0 but raw and typed W6.5 despite min6 and passing proof flags; 130953/092411G source/raw/typed W6.0 now match. Same previously recorded source bytes, both own bound/indexed, text 4a751273. Add raw-versus-source named-band assertion as well as typed-versus-raw; keep P0 open, no writer. 
 CLOSED 26 Dec 2026, 19:01:57 AEDT · UTS · 15 first-fill reasons unchanged, L12/H20 verified, 0 gain.
+
+CLAIM 26 Dec 2026, 19:02:06 AEDT · Griffith University · English only · one current gap previously held; shared bound band difference and band completion, compare exact scope.
