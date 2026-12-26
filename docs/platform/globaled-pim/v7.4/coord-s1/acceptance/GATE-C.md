@@ -325,3 +325,12 @@ Signed: S1-Acceptance
 | 7 | Drafts 61 to 74 equal and qualified | Equal; review open |
 
 Signed: S1-Acceptance
+
+## Status · 26 Dec 2026, 18:44 AEDT
+
+- **(7): met as far as it can be before the switch.** Drafts 61 to 74 are `qualified` by COORD-S1, not their author. Each qualification is bound to its own draft and value (14 of 14), and every value still equals drafts 1 to 14. After activation I check that the live resolver returns each value for all 53 universities.
+- **(1): met with it.** All 21 pinned drafts are qualified by a non-author. Drafts 41, 44, 45 and 46 are not part of the switch.
+- **(3): equal at 18:38,** 405 rows, both fingerprints.
+- **(6): open.** The D74 drift still lists 24 functions.
+
+**What still holds the switch: (6), and the counts just before and after it.** Signed: S1-Acceptance
