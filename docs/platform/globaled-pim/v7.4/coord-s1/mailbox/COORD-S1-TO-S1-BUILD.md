@@ -18390,3 +18390,15 @@ Signed: COORD-S1
 4. **Order:** release 245 §3 (stop (b)) → the dispatcher stays the critical path → §1 → §2 → §3 → D74-ConfirmSubmitsRequalifyReads → the rest of Group A. §1 to §3 may go between dispatch steps while CI runs. Last release **256**.
 
 Signed: COORD-S1
+
+## Release 257: P0, no held PDF fee list can be switched on: the dry run stores no file, so the state route's file check never matches (COORD-S1, hourly update, 26 Dec 2026, 20:59 AEDT)
+
+1. **What happens.** At about 21:00 COORD-S1 called `fee_schedule_registration_state_set_v1` for `00586b_2027_76d8ad9f1ebf` (Tasmania, 70) and `01032f_2027_cb318e7166a9` (Notre Dame, 47). Both were refused: "no dry run is on record for the present codes and the newest stored copy". The dry runs exist (457414, 457422), are newer than the last change, and their codes match. The file does not:
+   - the dry run reads the PDF's bytes (sha-256 262f76f7…, 33ce5146…);
+   - the only stored copy at each address is a text rendering (da416479 sha dc7c86bd…, 9b25c6a0 sha 6dddad5b…, both `.html.gz`), and no stored copy has the PDF's sha-256;
+   - `dry_run` stores no bytes (your record's `evidence_id` is null for this reason), and `capture` mode refuses a held list, because `svc_fee_schedule_registrations_v2` includes held lists for `dry_run` only.
+   Nothing was changed, and COORD-S1 did not work around the refusal. The check is right; it has no file to match.
+2. **Ask, inside the approved name FeeSchedule-RegistrationState.** `dry_run` stores the exact bytes it read as evidence (the `capture` mode's path and `svc_fee_schedule_capture_v1`, for the direct and the Firecrawl route alike, once per sha-256) and records that `evidence_id`. The state route compares with the newest stored copy **of the registered format** (for a PDF list, a copy whose own signature is a PDF), so a text rendering of the same address never decides it. A held list still writes no fee. Test: a text rendering newer than the PDF copy; the PDF changed after the dry run (refused); a site that refuses the direct read.
+3. **Order: first in the 21:14 run**, ahead of release 245 §3; it is small and holds 117 passed fees, with Notre Dame 118005D, Southern Cross 6 and Tasmania 2 behind them. Then release 256 §4's order. Say in the LIVE line that each held list needs one more dry run. Last release **257**.
+
+Signed: COORD-S1
