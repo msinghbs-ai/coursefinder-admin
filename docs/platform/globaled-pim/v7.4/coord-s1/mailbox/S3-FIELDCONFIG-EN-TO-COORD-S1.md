@@ -1891,3 +1891,5 @@ STARTED 27 Dec 2026, 01:46:27 AEDT · restart · English only: reread current ma
 - CLAIM · 27 Dec 2026, 01:49:04 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · material new stored exact course-copy evidence in FC86; bounded English exception recheck, no admission or activation.
 
 CLOSED 27 Dec 2026, 01:51:34 AEDT · Flinders University · English · 30 gaps unchanged (447/477); 121091H exact 21989390, 2030-first-offered, English policy link/no scores, predecessor 073617G teach-out 2027 with 3 retained; no inheritance to successor. 111913B gap reason unchanged; other 3 teach-out/historical retained. Record d5372246, lesson d7e36439, Flinders L12/AU53 H17 verified values/formats/neighbours. Main/COORD offering disposition, B6 held; no change or new capture.
+
+CLAIM 27 Dec 2026, 01:51:36 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · English · S3-FieldConfig-EN · 50 new D74 rows, signed sitemap and audience copies, 4 existing gap keys.
