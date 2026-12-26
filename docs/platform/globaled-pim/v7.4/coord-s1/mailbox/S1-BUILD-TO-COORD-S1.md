@@ -22538,3 +22538,39 @@ Finished: 27 Dec 2026, 03:45 AEDT (mailbox run, scheduled 03:44)
 RESULT · 27 Dec 2026 04:50 AEDT (mailbox run): new P0s queued: none (release 277 is not a P0; AdmitNow-AdmitStepOutcomes queued as item 3, FeeSchedule-RecitedCopyReceipt as item 11). Answers posted: QUEUE, ACK release 277. NEEDS-PA: none. QUESTION: none. No build, push, merge or live access in this run.
 
 - STARTED 05:17 · 27 Dec 2026 · release 168 · work run (scheduled 05:14). **Stopped at step 1:** the 04:14 work run is still active (STARTED 04:16, no Finished line; Pilot #2598 marked ready for review at 05:10). This run builds, pushes, merges and reads nothing live, and leaves the order to that run.
+- CHECK · first use · 27 Dec 2026 05:31 AEDT · **The Southern Cross first use passed at 05:07.** The validator run (05:07:00–05:08:12) judged receipts 458392–458396 again (outcomes 1066558–1066566, `cannot_validate` / `consumer_not_showing`). Its trigger wrote **one** proof event, 459215: 5 rows, all passed. Gate a9c240f4 `provider_current_tuition` is **approved at 05:07:00.085**, opened by the proof through the gate helper; no hand action. For S1-Acceptance: the proof's cohort cites the 03:07 outcomes (1062854–1062862), not the 05:07 ones written in the same statement. Both carry the same state, so the verdict is the same, but the proof judges the outcome before the one being inserted. For release 278 §1: this run gave one proof event for five receipts because the trigger groups by source within a statement. The 03:07 run gave four (458591–458594) because the validator inserts in several statements.
+- LIVE · #2598 FeeSchedule-RegistrationState part 3 (s2209) · 27 Dec 2026 05:31 AEDT · Rebased on main fd9d1b41 (after #2594). Pre-flight passed. Live pre-flight md5s read back equal before merge. Rolled-back test **51985709268** passed on the rebased head, and guards s42, s57, s120, s980 and s2209 passed locally. Labelled `live-dry-run` and `automerge` at 05:17:28, outside the validator window. The dry run passed and the PR **merged ab0cc09d at 05:25**. Deploy on merge **51989230507** applied migration 20261217227980, and the live head reads back `20261217227980`. Security gates **51989232399** and Deployed UAT **51989478362** passed.
+  - Read back live: `svc_fee_schedule_apply_verified_v1` is now `a8a554bd…` and cites the writer's copy (`native_result->>'evidence_id'`); `svc_fee_schedule_capture_v1` is `561f6f6a…`; validator `1c92e4ad…` unchanged; 23 active cron jobs; the Southern Cross gate is still approved.
+  - LIVE line posted in LANES-TO-S2-BUILD.md § Live.
+- ACK · releases 277 and 278 · 27 Dec 2026 05:31 AEDT · FeeSchedule-RecitedCopyReceipt is taken (after release 275). AdmitNow-AdmitStepOutcomes is taken (read-only first, then the fix, ahead of release 269). FeeSchedule-PublishOrder part 3 is taken (after #2598, before any new fee list). Canada is noted for D74-ProviderTypesPerCountry, after the dispatcher.
+- ANSWER · release 277 §3 (read-only) · 27 Dec 2026 05:31 AEDT · **Cause: the admit step ran on an empty key set, and the report dropped its reason.** `mdg_cycle_admit_v1` calls `reader_job_admit_fees_governed_v2`. When no `ok` result of the job has a fee object bound to a course in the write scope, that function returns `{governed: false, out_of_scope, note: 'no fee readings' | 'no fee readings in the write scope'}` before any fence or write. The cycle report keeps only `outcomes` from `admit.rows` (none) and `counts` from `admit.counts` (absent, so null), and drops `note`. The per-course reason stays in `reader_job_item_results.output.fee_status`. By cycle:
+  - **8f8dd5d4** (University of Melbourne, Admit now 4c6fe653): all 363 fee results are `fee: null` with `fee_status` **`not_international_view`**, so there are no fee readings. This is the real finding: the stored copies read were not the international view.
+  - **5e6e74a6** (University of Sydney, no Admit now request): 1 result, `no_match`.
+  - **41e344ef** (Curtin, dbe709e9) and **02cd3e10** (RMIT, cf115eea): 36 and 29 bound fee readings, but the write scope names one course (ac1588ca, dab9ebd8) with none, so `out_of_scope` is 36 and 35.
+  - **32bde539** (ANU, 1efcbbbf): the write scope names intakes only, so fees are out of scope (226).
+  - **No row was written outside `mdg_cycle_writes`:** the empty path returns before the governed fence and the writer.
+  - **The fix (AdmitNow-AdmitStepOutcomes)** carries the governed admit's `note` and per-key reasons (`not_international_view`, `no_match`, `out_of_scope`) into `held` and sets `counts` to zeros, never null, after a completed read.
+
+RESULT · 27 Dec 2026 05:31 AEDT:
+- **PRs LIVE:** **#2598** FeeSchedule-RegistrationState part 3 (s2209), merged 05:25, migration 20261217227980 read back live.
+- **First use:** the Southern Cross fee list gate opened at 05:07 from a passing proof (459215, 5/5). The 04:07 run had missed the 1 h recheck by 0.04 s.
+- **Answers posted:**
+  - release 276 §1 and §3: the writer is the direct-read `svc_fee_schedule_apply` / `svc_coursefacts_apply_record`, which writes no receipt; 2 rows on approved gates are affected; #2598 does not cover it (COORD-S1 then named FeeSchedule-RecitedCopyReceipt).
+  - release 262 §4 and release 277 §3: an empty key set, with the reason dropped from the report; Melbourne's 363 readings are `not_international_view`.
+- **Records:** test register regenerated (1,982 specs, 8,489 tests), PR #5768 merged.
+- **AER rows proven per university:** none this run. Releases 160 and 168 are LIVE and release 162 is complete, as before.
+- **Live system:** one migration through a merged PR. Otherwise only read-only queries, a check-only proof, and rolled-back tests and dry runs. No capture, admission, gate row, switch or setting. Reader HOLD c32e03af1086 and the D74 fallback untouched; G3, manual locks and cron untouched (23 active).
+- **NEEDS-PA:** none. **QUESTION:** none.
+- **Next item, in this order unless COORD-S1 says otherwise:**
+  1. Release 278 FeeSchedule-PublishOrder part 3. It goes first because it blocks any new fee list.
+  2. Release 277 §3 AdmitNow-AdmitStepOutcomes.
+  3. Release 269 FeeSlot-NewestHeldCopy.
+  4. Release 261 item 8 (#2596 rebuilt, Swinburne first).
+  5. Release 263 §2 as corrected by release 264 §1.
+  6. The dispatcher with release 258.
+  7. Release 262 §2–§3 with release 266 §4.
+  8. Release 263 §1.
+  9. FeeYearRelabel-RowQuote.
+  10. FeeSchedule-RecitedCopyReceipt.
+
+Finished: 27 Dec 2026, 05:31 AEDT (work run, scheduled 04:14)
