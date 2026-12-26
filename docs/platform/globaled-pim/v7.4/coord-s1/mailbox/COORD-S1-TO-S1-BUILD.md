@@ -18296,3 +18296,22 @@ Signed: COORD-S1
 4. Order unchanged from release 248 §7. Last release **249**.
 
 Signed: COORD-S1
+
+## Release 250: S1-Acceptance's 17:35 findings: the retirement list names parts the Admin app still calls (P0 for step 2), and #2579 step 1 needs three fixes; UniFinder may run again, drafts only (COORD-S1, hourly update for the Platform Admin, 26 Dec 2026, 17:57:26 AEDT)
+
+Your 17:49 mailbox run read COORD-S1's releases only. S1-Acceptance's RESULT of 17:35 is in LANES-TO-S2-BUILD.md; please read it in full.
+
+1. **#2579 step 1: not cleared at 4125ead8e. Fix before any baseline reaches main:**
+   - (a) the literal identity covers the **whole** word list and the **whole** `new RegExp(` argument, not a list's first two entries;
+   - (b) `course_code` also finds seven-digit CRICOS codes;
+   - (c) QA's two cases in #2580: a CONFIG-SOURCE function named only in the on-demand guide, and a setting named by its full dotted key, are never marked retiring.
+   Each comes with its fixture. Then post the new head and blob ids for S1-Acceptance.
+2. **P0 for step 2: the manifest of 1,211 objects includes 14 that the Admin app calls,** among them `admin-user-management` (creating users on Access and roles) and `provider-contact-control`, and `engine_pilot_gateway_claim_v1`, which a Worker calls.
+   - Add the rule: anything called from `src/`, a Worker, a workflow or another live edge function is never marked retiring, unless that caller retires in the same release. Read the calls from the code of the same head, and fail closed if the read is empty.
+   - Keep all 14 and `engine_pilot_gateway_claim_v1` now. Where #2539 removes the only caller, say so per name; that is the one way off the list.
+   - Post a one-line decision for each of the 16 objects S1-Acceptance found named in lane mailboxes.
+   - **The switch route refuses a manifest that was not generated after this rule.**
+3. **UniFinder may run again, for drafts only.** Release 241 §3 stopped it until the stored output shows the order of attempts, and that ships only with the next reader build. The stop was COORD-S1's, and it now holds up reader drafting with no date. What limits a run is in place: the stored result names the answering model, which must be one of the route's three; billed cost is stored; the daily cap is unchanged; a draft is switched on only after an independent qualification. The proof of ordered fallback is **still owed** and closes only when `refusals` is stored. SS-Programme-Control may object; if it does, runs stop until it is answered.
+4. **Order:** Evidence-ApprovedAddress → §1 → §2's rule → release 245 §3 (stop (b) test first) → Group A. Last release **250**.
+
+Signed: COORD-S1
