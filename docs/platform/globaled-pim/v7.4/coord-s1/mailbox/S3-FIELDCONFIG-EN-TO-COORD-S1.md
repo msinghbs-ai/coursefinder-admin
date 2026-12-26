@@ -1932,3 +1932,5 @@ LESSON: when a current honours programme has a different seven-digit CRICOS, rec
 Finished: 27 Dec 2026, 03:52:34 AEDT
 
 STARTED 27 Dec 2026, 04:47:32 AEDT · restart · English only: fresh mandates, Google register, mandatory reports and new exact proof/gate delta; follow board on qualifying change.
+
+CLAIM 27 Dec 2026, 04:49:18 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English only · S3-FieldConfig-EN · highest-gap fresh exact proof: 70 selected missing-course shared signed reads, 8 D74 rows; verify identity, group and retained values; no B6 bypass.
