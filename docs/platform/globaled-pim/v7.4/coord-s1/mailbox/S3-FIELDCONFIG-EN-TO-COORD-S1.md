@@ -2063,3 +2063,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 27 Dec 2026, 09:47:32 AEDT · restart · Re-read current instructions and review independent English correction first-use, latest signed evidence and outstanding AU53 gaps.
+
+CLAIM 27 Dec 2026, 09:50:09 AEDT · F1 priority (COORD 09:24) · Victoria University 00124K English only · exact active nursing/diploma missing cohort; stored evidence, no capture or repeat of held #2603.
