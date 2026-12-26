@@ -4770,3 +4770,7 @@ CLAIM · S3-FieldConfig · Central Queensland University · `f02d9d9b-0eb2-4f0e-
 - CQU 2027 rows 228–235 and AU53 J35 verified. Zero writes, gains or credits. [Exact evidence](../../universities/f02d9d9b-cqu.md).
 
 RESTART LINE: Central Queensland University | F1 nursing/diploma official links | no new draft | 020827B active wrong link 097f531e, signed 6d25dcaa; CM35 e369bb29/b5fc57bb | COORD/S1-UniAdmit authenticated curator removal, CM35 current international offering, existing registry reviews | verify exact link removal when published, continue the two CSU and two Victoria Sydney/Brisbane F1 links
+
+HANDED-ON · S3-FieldConfig · CQU F1 link slice · 27 Dec 2026, 10:41:33 AEDT · FC-107 dispositions complete. Exact 020827B removal with authorised Curator; CM35 still needs current international offer proof.
+
+CLAIM · S3-FieldConfig · Charles Sturt University · `f34fae5e-b5b9-4c82-a6ca-44bf0803020e` · 27 Dec 2026, 10:41:33 AEDT · Two remaining CSU F1 link gaps under COORD-S1 09:24.
