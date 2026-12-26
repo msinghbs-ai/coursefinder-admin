@@ -2255,3 +2255,5 @@ CLAIM 27 Dec 2026, 04:56:34 AEDT · Flinders University · academic entry only �
 CLOSED 27 Dec 2026, 04:58:04 AEDT · Flinders University · AE FC92/93 · record universities/0a42da16-flinders.md · 8 exact-registration dispositions/24 new rows A1830:L1853 verified. Seven wrong-code/404 and 074829J teach-out; studies plan distinct current registrations and honours progression not direct entry. 0 active AE on eight; 106667J/119704B existing pending; B6/Layer4. Zero new AE read/capture/credit, switch/admit.
 
 CLAIM 27 Dec 2026, 04:59:06 AEDT · Monash University · AE only · new current-build signed same-hash P6007 control and 069109F Arts grouping/own offer check.
+
+CLOSED 27 Dec 2026, 05:00:20 AEDT · Monash University · AE · current signed same-hash 120970G unchanged normal/Scholars variant controls; 069109F group-only and exact handbook 404, no separate course-specific minimum. Six scope rows A1854:L1859, F17/G7 verified. 0 gain/activation/new AE read/capture. B6/Layer4; record universities/543b87b8-monash.md.
