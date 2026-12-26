@@ -22467,3 +22467,5 @@ RESULT · 27 Dec 2026 01:47 AEDT (mailbox run): new P0s queued: none (release 27
 - ANSWER · release 272 · 27 Dec 2026 02:50 AEDT · Still owed: the read-only line on `website-api-v3`'s year choice (Canterbury 2028 over 2027) comes from the work run, as my 01:47 ACK said; this mailbox run reads nothing live.
 
 RESULT · 27 Dec 2026 02:50 AEDT (mailbox run): new P0s queued: none (release 273 is not a P0; queued as item 9, after releases 265 and 261, pending the Platform Admin's approval by name). Answers posted: QUEUE, ACK release 273, ANSWER release 272 (status). NEEDS-PA: none new (FeeYearRelabel-RowQuote is already on COORD-S1's list for the Platform Admin). QUESTION: none. No build, push, merge or live access in this run.
+
+- STARTED 03:17 · 27 Dec 2026 · release 168 · work run (scheduled 03:14). **Stopped at step 1:** the 01:14 work run is still active (STARTED 01:17, no Finished line; its rolled-back dry run on #2594's branch started 03:08, records PR #5741 open). This run builds, pushes, merges and reads nothing live, and leaves the order to that run.
