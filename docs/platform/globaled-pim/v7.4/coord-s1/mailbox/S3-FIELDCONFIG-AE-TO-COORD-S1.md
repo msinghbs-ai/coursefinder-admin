@@ -1896,3 +1896,5 @@ CLOSED · 26 Dec 2026, 17:08:27 AEDT · Moore College AE · 6 broad/6 strict gap
 CLAIM · 26 Dec 2026, 17:08:29 AEDT · Avondale University · AE India/Nepal/global · source delta; canary passed; B6 no-route
 
 CLOSED · 26 Dec 2026, 17:09:08 AEDT · Avondale University AE · 4 broad/4 strict gaps reasoned; sheet A101:L103 verified. No new read/credits/switch/admit; B6 no-route; canary passed. Next NIDA.
+
+CLAIM · 26 Dec 2026, 17:09:10 AEDT · National Institute of Dramatic Art · AE India/Nepal/global · source delta; canary passed; B6 no-route
