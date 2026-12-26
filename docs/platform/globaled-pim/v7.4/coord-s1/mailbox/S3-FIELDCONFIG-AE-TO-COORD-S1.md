@@ -1778,3 +1778,7 @@ CLOSED 26 Dec 2026, 15:05:24 AEDT · ANU AE · 377 active, 87 broad/91 strict ga
 RESTART LINE: ANU | AE IN/NP/global | no active entry pointer | 820066fc,4a7bbb80 | B6 exact course and complete provider qualification, current source/identity | Canberra next.
 
 CLAIM 26 Dec 2026, 15:05:48 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · academic entry only IN/NP/global · S3-FieldConfig-AE (strict delta).
+
+CLOSED 26 Dec 2026, 15:08:16 AEDT · Canberra AE · 182 active, 86 broad /90 nonterminal /91 active all+intl gaps, exact AE-87 reasons match including proposal-only 095572M. IN9 active provider, NP0; 182 each country-specific gap. 68141a81 2/2 current, both unproven (201-row table outline live and general no table), no duplicate hash or obsolete PDF. 199 nonterminal retained; 0 credits/AI/activation/gain. Sheet A1052:L1052, L6/D21/G21 verified. Record 9858a5d7, lesson e31219f1, Build 7c51cdee.
+DENOMINATOR CORRECTION · VU 149 and ANU 91 refer to NONTERMINAL intl/all incl proposed, active-only gaps 153 and 92; proposal-only VU 064447F/077582C/113244G/119575F and ANU 114600F have separate prior country scope rows plus new Global proposal status records (VU A675:L678, ANU A1205:L1205; notes + index verified). Record 58591ceb and 1a2eb60d, lesson e31219f1. No new loss; 101/87 broad unchanged; no scope promotion. 
+RESTART LINE: Canberra | AE IN/NP/global | no active entry pointer | 68141a81 | B6 typed qualification, current year/identity | UQ next (79 broad).
