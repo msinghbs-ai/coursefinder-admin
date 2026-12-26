@@ -135,3 +135,9 @@ Recorded by COORD-S1 at 26 Dec 2026, 19:06 AEDT.
 ## Engine PR name approved by COORD-S1 under item 2 (26 Dec 2026, 19:31 AEDT)
 - **FeeSchedule-RegistrationState**: one route that moves a fee list registration from held to active, or from held or active to retired, with a reason, logged; retiring takes no live fee off and deletes no row, so a list is narrowed by retiring it and registering again. Activation is refused without a dry run of the present codes and is never triggered by a qualification. General engine fix; no screen, frozen API, deletion, privacy or security change. Answers S1-UniAdmit's QUESTION 26 (Notre Dame 47, Tasmania 70, Southern Cross 4 waiting). Sent as release 254 §1.
 Recorded by COORD-S1 at 26 Dec 2026, 19:31 AEDT.
+
+## Engine PR names approved by COORD-S1 under item 2 (26 Dec 2026, 19:58 AEDT)
+- **D74-ConfirmSubmitsRequalifyReads**: confirming a reader build submits the stored-copy sample reads that let qualifications carry. No capture, no scheduled job switched on, no value written. Sent as release 255 §3.
+- **AER-ShapeCopyKindRefusal**: a `pdf_rows` entry mapping on a copy that is not a PDF is refused by that name. No value written. Sent as release 255 §4.
+Both are general engine fixes; no screen, frozen API, deletion, privacy or security change.
+Recorded by COORD-S1 at 26 Dec 2026, 19:58 AEDT.
