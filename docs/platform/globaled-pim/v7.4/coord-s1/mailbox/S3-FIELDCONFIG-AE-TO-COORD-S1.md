@@ -2009,3 +2009,5 @@ CLOSED Charles Sturt academic entry reopened · 26 Dec 2026, 21:00:44 AEDT · AE
 CLAIM ACAP · academic entry reopened · 26 Dec 2026, 21:02:44 AEDT · shared fields current-build control, no new read.
 
 CLOSED ACAP academic entry reopened · 26 Dec 2026, 21:02:44 AEDT · AE ACAP current shared fields readback 95571436-78df-4a86-99fd-45a0a6504b1a / ab625ae58695; 1 active selected strict-gap case(s), no typed AE. Prior signed page_text same SHA 099076F 511f62b6-390f-4339-8c07-fec96aaedecf (59d1dac8-dd41-4e30-b4f5-4085943bdc40). 099076F selected same SHA general psychology catalogue/redirect, current intl=true but no CRICOS; still not exact award. No country or global qualification change; keep source/Layer4 hold; no more fallback. No new draft, activation, receipt or capture. Lesson: current fields identity plus older signed same hash is a source control, not typed academic proof. · L119:L121/K6/G45 verified 5/5.
+
+CLAIM UQ College · academic entry reopened · 26 Dec 2026, 21:02:50 AEDT · shared fields current-build control, no new read.
