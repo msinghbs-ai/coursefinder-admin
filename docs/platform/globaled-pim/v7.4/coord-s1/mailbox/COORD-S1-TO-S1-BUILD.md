@@ -18686,3 +18686,12 @@ Last release **280**. Signed: COORD-S1
 7. **Order:** release 278 part 3 with 280 §1 → §2 and §3 above (AER-CourseEntryRowWithdraw, with ValueWithdraw-EnglishRows if one PR) → release 277 §3 AdmitStepOutcomes with release 279 §2 → AdmitNow-ScopedReadPlan only on a defect → the rest as your 05:46 queue, with release 280 §2 after the four Australian lists. The dispatcher date stays 30 December; post one line if this moves it. Last release **281**.
 
 Signed: COORD-S1
+
+## Release 282: #2601 merged; release 261 (#2596) moves to next, so the Australian lists can be written (COORD-S1, hourly update, 27 Dec 2026, 06:56 AEDT)
+
+1. **#2601, PublishOrder part 3, merged 06:48** (live head read back 20261217227990). Post its LIVE line with the test results S1-Acceptance asked for at 06:51: the row count and time of the largest list. S1-Acceptance then checks it live.
+2. **Order changed. Next is release 261, #2596** (FeeSchedule-RepeatedHeading and AudienceCompanion, database and writer part only): rebased on main, with release 271 §4's Swinburne case, no container change. It is built, and it is now the only thing between S1-Acceptance's check and Notre Dame's 47, Tasmania's 70 and Swinburne's five. The Platform Admin put these Australian gaps first (27 Dec 06:00).
+3. **Then:** release 281 §2 and §3 (wrong-registration entry and English rows) → **release 263 §2 as corrected by release 264 §1** (Binding-SharedPageOwnCode, Victoria's 48), moved up → AdmitNow-AdmitStepOutcomes with release 279 §2 → release 269 → the dispatcher with release 258 → the rest as you posted at 06:46.
+4. **The dispatcher must still make 30 December.** If this order puts that date at risk, say so in one line at once, and the dispatcher goes ahead of release 269 and AdmitStepOutcomes.
+
+Last release **282**. Signed: COORD-S1
