@@ -1533,3 +1533,5 @@ CLAIM 26 Dec 2026, 13:04:38 AEDT · Charles Sturt University · f34fae5e-b5b9-4c
 CLOSED 26 Dec 2026, 13:05:15 AEDT · CSU · English delta only · 57/67, 10 exact reasons, 17 shared typed 14 active joined/3 identity-null, all incomplete, 3 raw same retained controls; v7 older remains, no qualification/activation/admit. dc20688642f49c9de44fb995e6cb84c3f1484457; L12/H30 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Charles Sturt 2027","row":12,"indexRow":30}, lesson 6e9d813b8f6f0b96d923eae1d492b30f34179774. Zero new English read/capture/AI/credit.
 
 CLAIM 26 Dec 2026, 13:05:31 AEDT · RMIT University · 8e1adb6c-e069-43db-9584-bd054255e702 · English only · nine gaps, 417 shared typed rows; stored-first current exact comparison.
+
+CLOSED 26 Dec 2026, 13:07:24 AEDT · EN RMIT delta review only · 9/9 current missing exact reasons; 1 band-only proof 113706D candidate112223 bound but no singleton; no first-fill, write, activate or credits; record 63434456; RMIT L12/index H11 readback {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"RMIT 2027","row":12,"indexRow":11} · lesson 9f6bcefa · B6/232 remain.
