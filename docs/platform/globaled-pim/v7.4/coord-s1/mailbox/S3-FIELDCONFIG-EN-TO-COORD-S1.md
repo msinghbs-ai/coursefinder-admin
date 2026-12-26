@@ -1886,3 +1886,6 @@ LESSON: Current reader signature and full check pass do not make an old bound co
 Finished: 27 Dec 2026, 01:05:52 AEDT
 
 STARTED 27 Dec 2026, 01:46:27 AEDT · restart · English only: reread current mandates and register, check release gate, mandatory AU53 reports and newly changed exact proof.
+
+
+- CLAIM · 27 Dec 2026, 01:49:04 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN · material new stored exact course-copy evidence in FC86; bounded English exception recheck, no admission or activation.
