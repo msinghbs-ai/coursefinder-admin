@@ -4470,3 +4470,5 @@ STARTED 27 Dec 2026, 00:50:18 AEDT · restart · Flinders: verify exact link and
 - Sheet verified at `Flinders 2027!A794:L794` and `Field Configuration AU53!J17`. Existing entry checkpoint verified. Lesson posted.
 
 RESTART LINE: Flinders University | official course links, then Academy fees | active fees v41 and intakes v39, unqualified fee draft v42 and rules 45/46 | signed jobs f553f5db, d6bd0971, f2c53839 | three pending link reviews, delegated Layer 4, Academy fee qualification | check live decisions and seek exact current sources for 111913B and 121091H; run eligible proofs and verify both consumers.
+
+STARTED 27 Dec 2026, 01:21:11 AEDT · restart · Recheck Flinders evidence and advance exact eligible 2027 fields.
