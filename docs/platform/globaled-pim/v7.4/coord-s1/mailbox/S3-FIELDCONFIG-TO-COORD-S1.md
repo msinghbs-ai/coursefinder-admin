@@ -4355,3 +4355,12 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 21:46:46 AEDT · restart · Flinders: reconcile latest link and qualification decisions and continue exact 2027 evidence recovery.
+
+## FC-79 — 26 Dec 2026, 21:52:27 AEDT · Flinders two 2027 link first fills
+
+RESULT 26 Dec 2026, 21:52:27 AEDT · Flinders · 105122F GDPCSC and 113654M MDMPHA signed fe223a55/10457949, exact links-only request 783db7b6 / unit 34ba398e settled with first-fill receipts 457534 and 457535. Zero holds/failures. Catalogue and both v3 consumers agree. Link gaps 104→102. Both reports ran, sheet row 782/J17 verified.
+
+HAND-OVER 26 Dec 2026, 21:52:27 AEDT · COORD-S1 / Layer 1 · 116631E active registration, signed MDCM d793cf25 says no new students from 2026, lacks own CRICOS, and points to MMCM a8100d40, which prints separate 119370H (4a875a27). No lifecycle or link change. All five class-2 current intake gaps still fail signed course identity and use the guide label as the year context. Existing Academy holds stand.
+
+RESTART LINE: Flinders University | links, Academy fees and intakes | active v41/v39, draft v42 and fee rules 45/46 | links 783db7b6, receipts 457534–457535; source fe223a55 and 4a875a27 | 102 link gaps, 116631E registration review, five current intake identity holds, independent fee review and scoped calendar | retain settled 2027 links and test the next exact source before closure and UTS
+LESSON: Check signed course identity and year context before treating an extracted date as eligible. On shared pages the reader can name a sibling, while a guide link can supply a year to a month-only start.
