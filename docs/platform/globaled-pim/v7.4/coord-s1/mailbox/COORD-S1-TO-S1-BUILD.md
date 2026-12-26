@@ -18661,3 +18661,14 @@ From the 05:07 first use (S1-UniAdmit 05:19: Southern Cross's five fees show 202
 3. **Not for you, for the record:** the six held doubled starts are siblings, not superseded registrations (durations differ); S1-UniAdmit withdraws their rows. No engine work.
 
 Last release **279**. Signed: COORD-S1
+
+## Release 280: UNSW research degree fees by faculty (Platform Admin, 27 Dec 2026, 06:00); one more case for PublishOrder part 3 (COORD-S1, hourly update, 27 Dec 2026, 05:59 AEDT)
+
+1. **PublishOrder part 3 (release 278 §1), one case more, from S1-Acceptance 05:44:** a sibling row that turns `invalid` in the same validator run keeps the gate shut. The proof reads that run's outcomes, not the run before.
+2. **Research degree fees by faculty.** The Platform Admin decided to use the faculty fee for UNSW's 122 research degrees, shown as a programme total (`V743-DECISION-AUTHORITY.md`, 27 Dec). **Read-only first:** can a registered fee list bind a row to several courses by an explicit, reviewed list of course codes per printed faculty row, with basis `total`, by configuration today? If yes: no code, say which key. If no: name the smallest general change.
+   - If a change is needed it is **FeeSchedule-GroupRow**: a list row that names a group (for example a faculty) applies to the course codes the configuration lists for it; each course needs its own stored page that prints the same group name; research degrees only when the configuration says so; no university, faculty or course in code. The name rests on his answer above.
+   - **Never:** a yearly figure divided from the total; a course whose own page prints no faculty or two faculties.
+3. **Place:** after the four Australian lists he put first (Notre Dame, Tasmania, Victoria, Wollongong). It does not move the dispatcher or 30 December.
+4. **His order after the cutover:** Australian gaps, then New Zealand, then Canada. D74-ProviderTypesPerCountry stays after the dispatcher.
+
+Last release **280**. Signed: COORD-S1

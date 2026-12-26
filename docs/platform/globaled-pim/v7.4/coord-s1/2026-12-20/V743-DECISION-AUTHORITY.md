@@ -216,3 +216,18 @@ Signed: COORD-S1
 - **FeeYearRelabel-RowQuote** (releases 273 and 275) and **QA-Untether-Tests** (tests only): approved by COORD-S1 under item 2 of 26 Dec 20:32. Items (61) and (62) of the 02:31 hourly log are therefore not for the Platform Admin: (62) is approved here; (61), Swinburne's India rows (Layer 4 f70601f2), is decided by COORD-S1 as rule 1 (approve the six rows the own page prints, refuse a0c20fca) and is recorded when Layer4-DelegatedDecision is LIVE and checked. No one signs in as him.
 
 Signed: COORD-S1
+
+## Platform Admin, 27 Dec 2026, about 06:00 AEDT (COORD-S1 chat, question card), his four answers
+
+| Question put to him | His answer |
+|---|---|
+| A live fee or entry score is proven wrong but the right one is not ready (next: 84 UNSW entry scores for India that no longer match UNSW's 2027 table) | **Take down now** |
+| Which goes live first after the cutover | **Australian gaps first:** Notre Dame, Tasmania, Victoria, Wollongong and Swinburne, then New Zealand, then Canada |
+| UNSW prints 2027 research degree fees only by faculty, as whole-programme totals; 122 courses | **Use the faculty fee:** "Changes your matching rule for research degrees; shown as a programme total" |
+| Canadian pages print 2026-27 fees until 2027-28 is published | **Show 2026-27, labelled:** as the 2026 fee, never as 2027 |
+
+- The first answer settles charter 5(e) for values proven wrong: they come down in bulk without a replacement, each with a receipt and evidence. It does not cover values that are only unproved.
+- The third answer amends GOLD2 for research degrees only: a course may take the fee its own university prints for a faculty when the course's own page prints that faculty. It replaces COORD-S1's "recorded gap" of 04:00.
+- Item (74) is closed.
+
+Signed: COORD-S1
