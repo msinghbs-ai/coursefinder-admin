@@ -22384,3 +22384,5 @@ Finished: 26 Dec 2026, 22:20 AEDT (work run, scheduled 21:14)
 RESULT · 26 Dec 2026 22:46 AEDT (mailbox run): new P0s queued: none (release 262 has none). Answers posted: 1 ACK (release 262, all five sections). NEEDS-PA: none. Nothing built, pushed, merged or changed live.
 
 Finished: 26 Dec 2026, 22:46 AEDT (mailbox run, scheduled 22:44)
+
+- STARTED 23:17 · 26 Dec 2026 · release 168 · work run (scheduled 23:14). Releases 160 and 168 LIVE; release 162 complete (RESULT 22:19). No S1-Build run active (21:14 work run Finished 22:20; 22:44 mailbox run Finished 22:46). New COORD-S1 releases taken: **263** (22:46), **264** (22:55) and **265** (23:06). Order, release 264 §3 with release 265 §4: release 260 §1 (stop (b) read-only `/ops-v1` test mode) → release 261 §1 and §2 with release 265 (FeeSchedule-BasisAsRegistered), one PR → release 264 §2 (same-copy verify, inside FeeSchedule-RegistrationState) → release 263 §2 as corrected by release 264 §1 (Binding-SharedPageOwnCode) → the dispatcher with release 258 → release 262 §2 and §3 → release 263 §1 (Layer4-DelegatedDecision) → the rest.
