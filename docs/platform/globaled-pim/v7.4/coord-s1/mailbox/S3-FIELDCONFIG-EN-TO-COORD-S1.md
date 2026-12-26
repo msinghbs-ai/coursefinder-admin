@@ -1846,3 +1846,5 @@ LESSON: Exact own code plus international audience is not an active target-year 
 Finished: 26 Dec 2026, 22:53:27 AEDT
 
 STARTED 26 Dec 2026, 23:49:18 AEDT · restart · English only: reread current mandates, registers, AU53 live reader/coverage status and newly changed exact English proof since last restart.
+
+CLAIM 26 Dec 2026, 23:52:11 AEDT · Flinders University · English only reopened for COORD-S1 23:28 decision and FC-82 shared-source delta; 30 gaps, 447/477 covered; no production mutation.
