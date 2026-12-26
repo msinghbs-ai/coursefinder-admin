@@ -1850,3 +1850,5 @@ STARTED 26 Dec 2026, 23:49:18 AEDT · restart · English only: reread current ma
 CLAIM 26 Dec 2026, 23:52:11 AEDT · Flinders University · English only reopened for COORD-S1 23:28 decision and FC-82 shared-source delta; 30 gaps, 447/477 covered; no production mutation.
 
 CLOSED 26 Dec 2026, 23:53:50 AEDT · Flinders University · English only · COORD 23:28 five gaps stay blank; 080922F historical two rows preserved, FC-82 111913B historical cessation and two sibling identity negatives; 30 gaps/447 of 477 unchanged; 28 historical scored rows on seven affected exact codes unchanged. University record 58fdf0f3 and lessons 611b9df4; sheet Flinders 2027 L12 and AU53 H17 exact value, formats and neighbours verified. No new EN read, credit, draft, switch, receipt or admission. Next: Monash shared current-source delta (retained scores only), then missing-reader gate.
+
+CLAIM 26 Dec 2026, 23:54:12 AEDT · Monash University · EN only reopened for five 2027 shared signed pages, three new selected pins, retained course scores; 14 gaps of 530, no production mutation.
