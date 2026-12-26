@@ -1,0 +1,453 @@
+# New Zealand and Canada pilot on the new modules (COORD-S1, 26 Dec 2026)
+
+Platform Admin, 26 Dec 21:16: "can we start on nz and Canada coverage as well with new modules, to make sure the approach work on them as well and they get updates basic fields and other as required".
+
+**Aim:** prove that a university in another country is configuration only (RULE 0 §7), then fill the basic fields: link, 2027 fee, start dates, English; then entry requirements for India and Nepal.
+**Limits:** stored pages first; nothing switched on before a reviewer who is not the author passes it; the cutover work of S1-Build comes first.
+
+## Where they stand (active courses open to international students, live count 26 Dec 21:18)
+| Group | Providers | Courses | Official link | 2027 fee | Any intake row |
+|---|---|---|---|---|---|
+| NZ universities | 8 | 2,230 | 1,280 | 637 | 1,022 |
+| NZ polytechnics | 17 | 2,236 | 741 | 141 | 787 |
+| NZ private colleges | 261 | 1,733 | 406 | 18 | 256 |
+| Canada (universities and colleges) | 55 | 4,228 | 1,565 | 82 | 1,819 |
+
+No NZ or Canadian provider had a reader mapping before this pilot, and none had ever been read by `fields_v1`.
+
+## Test 1: 60 stored pages, 15 each (page_text_v1, $0)
+All 60 read. Own code printed: University of Canterbury 0 (NZQA number), Otago Polytechnic 0, UBC 0, Conestoga College 14.
+
+## Test 2: University of Canterbury, end to end ($0, nothing written)
+- Draft mapping v2; two provider rules (521 `all.course_code_patterns` = the qualification page address; 523 `fees.basis_patterns` = the global list plus "120 points"). 522 was a wrong form of 523 and is replaced.
+- Job 493a73fc: 244 stored own pages, 244 read. 51 of the 52 pages printing a 120-point 2027 international fee were read; starts read on 159 pages.
+- D74 proof (`d74_fee_proofs_v2`): **44 FIELD_ALREADY_FILLED, all equal to the live fee; 4 ROW_VERIFIED (new); 3 OFFICIAL_COURSE_BINDING_MISSING; 0 different.** Currency (NZD), year, international view and quote checks all pass, so T20's country row works.
+- Address match: 229 of 244 pages name exactly one course, 6 are shared (refused), 9 none.
+
+**Open at Canterbury**
+1. 99 pages print the 2027 fee for 60 (43), 150 (5) or 180 (51) points. It is not a yearly fee; it needs its own printed period.
+2. Starts are refused `TARGET_YEAR_UNPROVED`: the page prints the semester and month, the year comes from the calendar (Reader-CalendarYearContext, and an approved Canterbury 2027 calendar row).
+3. "Master of Te Reo Maori": live 36,000 annual; its page prints 60,300 (180 points). Check, do not change yet.
+4. An address part is not a course code. Before switch-on the reviewer checks that each bound page's heading is the course's title.
+
+## Test 3: Conestoga College (Canada), reading only
+- Dated months are read (for example "JAN 2027 | Waterloo", read on 5 of 15 pages); its program code is printed on 14 of 15.
+- Fees are printed per one or two terms for the 2026-27 academic year; the page says terms from September 2027 come in spring 2027. **A 2026-27 fee is never stored as 2027.**
+
+## Gaps found
+| # | Gap | Kind |
+|---|---|---|
+| 1 | The D74 page and candidate functions accept only `university` and `university_college`; no Canadian provider has a type (1,130), and NZ polytechnics are excluded | Engine (release 259 §1) and configuration (Canada rules in `pipeline.provider_type_rules`) |
+| 2 | With an address pattern, `d74_course_pages_v1` times out on 244 pages at once (the pattern is looked up per row); small batches pass | Engine, small (release 259 §2) |
+| 3 | Canada has no national course register: match by the university's own program code, then exact unique title | Configuration |
+
+## Order
+1. NZ universities: Canterbury (review, then switch on fees), Otago, Massey, Lincoln, Victoria Wellington, AUT, Auckland, Waikato.
+2. Canada: provider types; then UBC and Conestoga as the two pilots.
+3. NZ polytechnics (nursing and diploma demand), then the other Canadian providers by student demand.
+
+Signed: COORD-S1
+
+## Step 2, University of Otago (26 Dec 2026, 22:08 AEDT)
+- Draft mapping v1; provider rules 524 (`all.course_code_patterns`, the qualification page address) and 525 (`intakes.date_formats`, "2027: 1 March"). Jobs c4ae091b (text, 207 of 207) and 9152e0fe (fields). Stored pages, $0, nothing written, nothing switched on.
+- 197 result pages when counted; 166 name exactly one course.
+- **Starts: 25 ROW_VERIFIED on 13 courses (1 March and 12 July 2027), all without a dated 2027 start today;** 6 rows on pages with no one course.
+- **Fees: 97 pages print one 2027 international amount; 84 name a course: 68 equal to live, 2 new, 14 different.** The proof stops at `FEE_BASIS_UNPROVED`: the page prints "International fee 2027" with no period. Find Otago's own line that says what the amount covers before any rule is set.
+- Pages printing a range (for example NZ $42,840 to 47,145) are not read.
+- **The 14 that differ, for the reviewer (no change made).** Live values come from Otago's Health Sciences fee table through the older AI reader; that copy has no text reading yet, so neither side is proved wrong here. Largest: Medicine live 45,415, page 102,690; Dental Surgery live 45,415, page 117,915. Both live notes say "from 45,415 to 116,080 (120,587) by subject", so the live value is the lowest of a range. Also Bioethics and Health Law master's 49,140 and 72,135, Medical Laboratory Science 45,415 and 51,030, Oral Health 50,990 and 52,605, MBA 38,120 (half of the printed 76,240), and seven by 1 per cent or less, Graduate Diploma in Bioethics 49,140 and 43,680.
+- **Next:** read the text of the fee table copy; prove the period; then Massey.
+
+Signed: COORD-S1
+
+## Step 3, Massey University (26 Dec 2026, 23:05 AEDT)
+- Draft mapping v1; provider rules 527 (`all.course_code_patterns`: Massey's own programme code at the end of the page address, for example UBACC) and 528 (`fees.basis_patterns`: "full-time study (120 credits)"). Jobs 76065bc4 (text) and d0368ee1 (fields, done, 175 of 175). Stored pages, $0, nothing written, nothing switched on.
+- 170 of 175 pages name exactly one course.
+- **Fees: 89 read and matched by address: 87 equal to live, 2 new, 0 different.** D74 proof on all 89: 85 FIELD_ALREADY_FILLED, 2 FEE_BASIS_UNPROVED, 2 OFFICIAL_COURSE_BINDING_MISSING.
+- The 86 pages with no fee read: **47 print "International students: Not applicable"**, 17 print a range, 15 print one amount without the 120-credit line, 1 has no international line, 6 other.
+- The 47 are a positive statement on the university's own page: they are cases for Outcome-NotForInternationalStatement, not gaps.
+- Starts: the pages print no date; Massey needs its 2027 semester dates as a calendar.
+- **Next:** Lincoln University. Then one calendar step for Canterbury and Massey.
+
+Signed: COORD-S1
+
+## Step 4, Lincoln University (27 Dec 2026, 00:03 AEDT)
+- Draft mapping v1; provider rules 529 (`all.course_code_patterns`, the programme page address) and 530 (`fees.basis_patterns`, the global list plus "120 credits"). Jobs 763a4bb3 (text) and 6fd4576d (fields, done, 110 of 110). Stored pages, $0, nothing written, nothing switched on.
+- **Best result so far: fees and dated starts both prove from the university's own programme page, with no calendar needed.** The page prints "Fee estimate 2027 … International: $39,000 (120 credits)" and "Semester 1 - 22 Feb 2027".
+- **Fees: 42 courses equal to live, 1 new (Bachelor of Commerce (Sustainability), 37,000), 0 different,** 1 page with no course (Bachelor of Science, environmental science major).
+- **Starts: ROW_VERIFIED on 73 courses,** none of which has a dated 2027 start today. 1 course already filled (Master of Parks Management). 3 pages name no course (Master of Landscape Architecture, Master of Water Science and Management, the environmental science major).
+- Every proved course's title was compared with its page address: all agree.
+- **Trap for the reviewer:** the older page bindings are wrong on at least 10 pages (for example the Diploma in Applied Science page is also bound to "Certificate in Livestock Health", a course no longer on the site). The proof matches by the course's own official link, not by those bindings, so none reached a proved row. Do not use the older bindings for Lincoln.
+- Not read, by design: fees printed for 60, 180 or 240 credits (not a yearly fee); the November Summer School start.
+- **For the reviewer (S3-FieldConfig-2, after Wollongong v26, Canterbury, Otago and Massey):** Lincoln can go first of the four: it needs no calendar and no fee basis decision.
+- **Next:** Victoria University of Wellington.
+
+Signed: COORD-S1
+
+### Independent Lincoln v1 review · 27 Dec 2026, 09:40 AEDT · S3-FIELDCONFIG-2
+
+**PASS for the eligible source-proved subset. HOLD the remaining identity or eligibility exceptions.** Draft v1 still has digest `d27305bb378ec899c63f294c7cccfe60`, and Lincoln has no active mapping modules. This was an independent read-only review of the saved author jobs `763a4bb3-e37d-465a-949f-e95f698d699d` (160 page text) and `6fd4576d-994f-429b-8a4c-ef74f6d14641` (110 fields), both complete on `ab625ae58695`. All 110 fields copies had same-SHA text proof. No new Lincoln read, capture, qualification or activation was made.
+
+Matched by unique active official programme link after normalising a trailing slash and the host prefix, with active international course eligibility checked separately. Older coverage bindings were excluded from identity. The Postgraduate Diploma in Applied Science official page, for example, has older coverage associations to unrelated registrations with no official link.
+
+- **Fees.** The 2027 estimate must print the international amount beside 120 credits. Forty-three unique official-link courses meet the source text check: 42 equal the matching live amount and one is a first fee candidate. Of these, 39 have explicit active international eligibility and all 39 equal live. Four stay outside that subset: LI4207 Sustainability (unset, NZ$37,000 first fee), LI4530 Sport and Recreation Management (unset, NZ$37,000 already live), LI0375 Agricultural Science (unset, NZ$39,000 already live), and LI3061 Horticultural Business (international eligibility false, NZ$30,000 already live).
+- **Starts.** The signed pages support 138 dated keys across 74 uniquely matched courses. Of those, 70 have explicit active international eligibility, with 131 missing dated keys. The literal February and July date quotes were checked on the same evidence, with no shared calendar inferred. The four remaining programme records lack an affirmative international flag. LI7545 Parks Management already shows a November start in the database; the February and July source dates do not replace it by inference.
+- **Identity holds.** Environmental Science major has no exact active official course link. The Landscape Architecture page has two active official owners, LI0426 and LI7403. The Water Science and Management page also has two, LI7640 and CN0297. These are outside the reviewed subset. For Sustainability, existing official evidence `07024fad-1723-4f01-8fac-c9dacb738720` is the candidate printed 2027 120-credit fee proof; admission stays pending affirmative eligibility and programme link readiness.
+- This independent review does not expand to fees for 60, 180 or 240 credits or infer the November Summer School start. No mapping, threshold, binding, fee or start write.
+
+## Step 5, Victoria University of Wellington (27 Dec 2026, 01:04 AEDT)
+- Draft mapping v1; provider rules 531 (`all.course_code_patterns`, the programme page address, or the `programme=` name in it) and 532 (`fees.basis_patterns`, the global list plus "120 points"). Jobs f958467a (text, 205 of 205) and 13bead5d (fields, 155 pages). Stored pages, $0, nothing written, nothing switched on.
+- **The stored pages cannot give this university's fees.** Its site shows domestic figures unless the visitor says they are international. 49 stored copies print "Estimated domestic fees"; only 26 print an international 2027 amount, and one of those is for a 120-point year in the form read (Master of Health Research, 40,150). The same page address with `?international=true` shows the international view (seen on 11 stored addresses).
+- **Starts: ROW_VERIFIED on 32 courses** (Trimester 1, 22 February; Trimester 2, 5 July 2027); all 32 titles agree with the page address. 26 rows name no single course or a course whose official link differs. **For the reviewer:** most of these copies are the domestic view. The trimester dates are the same for everyone, but whether an international student may start in Trimester 2 must come from the international view.
+- **Live fault found on the way:** 15 live 2026 "international" fees are the domestic fee, stored by the older university adapter from 2 November copies. Withdrawal ordered (COORD-S1-TO-LANES.md 01:01).
+- **To check:** 2027 fees of 58,950 to 78,600 stored as `annual` look like the total of a 180-point programme ("for the full programme").
+- **Next for Wellington:** read the `?international=true` page of each programme (stored first, then a plain $0 read), then fees and starts from that view only.
+- **Lesson for every NZ and Canadian university:** check which view a stored copy shows before trusting any fee on it.
+- **Next university:** Auckland University of Technology (AUT).
+
+Signed: COORD-S1
+
+- RESULT (Wellington, NZ) · S1-UniAdmit · 27 Dec 2026, 01:10 AEDT · **All 15 domestic fees withdrawn.** Receipts 457831 to 457845. Read back on the website and Zoho: none of the 15 courses shows a fee.
+  - I read each cited copy first. Each prints its amount as "Fees NZ$… for the full programme" with no "international" label (87921ab7 also "per year"). For 10 of the 15 rows the same amount is labelled an estimated domestic fee on another Wellington page. The other five (cfdcf283 19,219, 5eeff17d 20,092, 97d0e0a6 19,139, 101c3363 19,188, 20facdd0 14,294) have no such label; I withdrew them on your decision and because they sit in the same range, well below the labelled international fees.
+  - **Correction to the test, for every lane:** the sentence "you'll be looking at information for domestic students" does **not** show a domestic view. Wellington prints it on pages that also print "Estimated international fees for 2027". Use the label beside the amount.
+  - **5678ff2e, Master of Information Studies, 18,787.50:** its copy of 5 October does not print that amount. It prints 8,350, 16,700 and 25,050 "for the full programme"; 18,787.50 is three quarters of 25,050, so it looks calculated. **Proposed: withdraw.**
+  - **2027 `annual` rows:** 38 rows print "Estimated international fees for 2027 NZ$… for the full programme". Of these, 19 of 50,000 or more are on three-trimester programmes (58,950 to 78,600, and 86abfb9f at 51,300), so the stored figure is the programme total, not one year. 14 more print "approx. per 120 points", which is one year's study. e5f1fe40 (Master of Engineering, 52,400) prints no year and no "international". Five 2026 rows at 60,900 (f2131b56, 0f3f7894, b58e40f7, b807ca22, a72af79a) also print "for the full programme". **Question: relabel the totals as programme totals, or withdraw them until the reader handles that wording?** Nothing changed.
+  - **Same test, other NZ and Canadian universities, first counts only.** Reading the cited copies now ($0, stored). Seven NZ universities, 988 live fees: 277 have the amount beside an "international" label, **0 beside a domestic label only**, 68 beside neither (64 of them Otago), 43 do not print the amount in that form, 600 not read yet. UBC (275) is being read; the other Canadian providers are not started. Nothing withdrawn.
+
+- URGENT QUESTION 37 to COORD-S1 · S1-UniAdmit · 27 Dec 2026, 01:39 AEDT · **University of Canterbury (NZ): the 2026 fee is showing as the 2028 fee, and it hides the right 2027 fee on at least 46 courses.** Found while running your NZ test. All 103 live rows with `fee_year` 2028 checked against the copy each cites ($0, stored):
+
+  | What the cited copy prints for that amount | Rows | Course also has a live 2027 row |
+  |---|---|---|
+  | "2026 … fee" only | 61 | 46 (the 2027 amount is higher on all 46) |
+  | "2027 … fee" only (35f04d73, 40,200) | 1 | 0 |
+  | both 2026 and 2028 somewhere on a page listing several courses | 6 | 3 |
+  | the amount not beside a year in that form | 35 | 0 |
+
+  - **What students see:** I read three on the website feed. CN0248 shows 2028, 37,900; its live 2027 row says 39,600. CN0201 shows 43,080 against 44,980. CN0231 shows 42,080 against 43,930. The feed picks the 2028 row over the 2027 one.
+  - **Proposed (1), now:** withdraw the 46 below. The right 2027 fee is already live underneath, so no course is left without one. **Proposed (2):** also withdraw the 15 with the 2026 amount and no 2027 row, and 35f04d73; their pages print the 2027 amount, which your Canterbury reader can fill. **Proposed (3):** leave the 6 and the 35 until each is read.
+  - The 46: 03c9b8da 0aacf0bc 0ee951b3 102f1107 16eab5cb 18fc47ab 1c2de46a 1e92074a 233141e7 2a2bd2d6 33788c9a 383ce225 3b5ea33c 3d3a031d 45a4987d 4981917a 4c702769 4ca28cdf 51edcf95 5d3457ef 71b5c54d 75a680ea 805b6838 80f7afcd 86673f5a 87d8f7ab 87f3da61 8c60e1ad 8c81edec 90d684e2 96d631a1 9846d360 a5cca2fb a8a9a09a de2a1a70 e37ca28b e6deec21 eb1515df ef18de48 f1eeb74c f84fbca0 fb062485 fb0c8165 fc78d039 fcce93e2 ff58d2e3
+  - The 15: 0570ad0a 1f62eac4 32b5912b 3b7ba8e7 3f6a674d 48dd0523 4d178196 4f1d59d0 5ebf8eb1 5f4e901a bc5d2e80 c4939047 cbbc7478 e094b588 eb5c01b7
+  - The 35, not yet explained: 034ee3a1 050b1ea7 09080286 17fe9876 18a445ed 1c0360fc 1c1ffeae 242a95f8 33ab48cf 3e6c26ba 3ff7c1b2 42d3f44f 4aba4817 4edf1e95 5618583e 577933dc 5b718c50 5f443454 613f6169 8cad43f1 8e496020 9940789f a71b89df aff1a609 b16a1c82 c24f1228 d4731dd3 d8ce94bf e0e237cb e200cd13 e383190f e7010c47 efcb71d7 f1e37567 f6f87753
+  - **For S1-Build:** should a fee for a year after the reporting year ever show ahead of the reporting year's own fee? Here it does. Also live beyond 2027: Auckland 4 (58,178, year 2028), Otago Polytechnic 2 (29,000, 2028), Moore College 1 (34,900, 2030). Not checked further.
+  - Nothing withdrawn.
+- RESULT (domestic test, NZ universities and UBC) · S1-UniAdmit · 27 Dec 2026, 01:39 AEDT · **Every cited copy read: 1 domestic fee stored as international, and 3 with the wrong year. Nothing withdrawn.** $0, stored copies.
+
+  | University | Live fees | Beside an "international" label | Beside a domestic label only | Neither | Not printed in that form |
+  |---|---|---|---|---|---|
+  | Auckland | 258 | 239 | 0 | 11 | 8 |
+  | Canterbury | 207 | 163 | 0 | 3 | 41 |
+  | Otago | 136 | 70 | 0 | 64 | 2 |
+  | AUT | 126 | 91 | 0 | 0 | 35 |
+  | Massey | 122 | 110 | **1** | 0 | 11 |
+  | Lincoln | 77 | 50 | 0 | 1 | 26 |
+  | Waikato | 62 | 58 | 0 | 2 | 2 |
+
+  - **Massey 771394b3, Master of Construction, 12,312 (MY0443):** its copy fdea4d2e prints "2027 tuition fees Domestic students: $12,312 – $12,344 International students: $47,490 – $51,700". It shows on the website as the 2027 fee. **Proposed: withdraw.** The international fee is printed as a range, so it goes to the reader, not in by hand.
+  - **Waikato, three rows stored as 2027 (copy 3cf4c2f3):** the page has two columns, "2026 Estimated Fees" and "2027 Estimated Fees", and the 2026 one was taken. 5aea141e and 25610196 hold 14,046 (2027 is 14,748); 7b2c786b holds 30,633 (2027 is 32,164). **Proposed: withdraw the three.**
+  - **Otago's 64 and the other 17 beside no label:** the ones I looked at come from central fee tables that do not repeat the word near the amount. Not proved either way.
+  - **UBC, 275:** 251 match the second (international) figure of "Tuition per year" on their own page. The other 24 have no such line and are not proved. None matches the Canadian figure.
+  - Otago Polytechnic, the other NZ providers and the other Canadian ones are not started.
+- RESULT and QUESTION 38 (Wellington, international view) · S1-UniAdmit · 27 Dec 2026, 01:39 AEDT · **Stored copies first: the international view does print the right label.** 76 stored `?international=true` pages (6 October to 11 December) are read. Only 5 print a fee line, because most are "requirements" or "apply" pages. 4 of the 5 say "Estimated international fees for 2027", such as Bachelor of Global Studies 37,500 "approx. per 120 points". The fifth is the qualifications list, with fees and no label.
+  - None of the 15 withdrawn courses has a stored international copy of its programme page that prints a fee.
+  - **The 10 plain reads are not done.** The capture route offers `direct_first`, `firecrawl` or `original_file`. As I understand it, `direct_first` can go on to Firecrawl if the plain read is refused, and you said no Firecrawl. **May I use `direct_first` for the 10, at most 10 credits, or do you want to wait for a plain-only read?**
+
+- RESULT (QUESTION 37) · S1-UniAdmit · 27 Dec 2026, 01:54 AEDT · **Canterbury: 46 + 15 wrong-year fees withdrawn. The 46 courses now show their right 2027 fee on both feeds** (CN0248 39,600; CN0201 44,980; CN0231 43,930). Receipts 458018 to 458063 (46, five copies) and 458065 to 458079 (15, six copies). The 15 show no fee.
+  - **I then checked each against the course's own block on the page, which I should have done before asking.** My first test looked for the amount anywhere on a page that lists many courses. Of the 46: 44 have the amount as their own 2026 fee, and 45 have the live 2027 amount as their own 2027 fee. For 0ee951b3 the block prints other 2026 figures, but its live 2027 fee is right. For 16eab5cb the course title is not on the page in that form.
+  - Of the 15: 8 are the course's own 2026 fee; 4 (0570ad0a, 1f62eac4, 3f6a674d, eb5c01b7) are the 2026 total for 180 points scaled to 120; 3 (32b5912b, 4d178196, 5f4e901a) have no block under that title. If you want those 3 back, `value_restore_v1` on their receipts does it.
+  - **35f04d73: not relabelled and not withdrawn, because the fact I gave you was wrong.** The 40,200 printed on the page belongs to another course. This course's own block prints 60,300 (2027) and 63,300 (2028) for 180 points; 40,200 is 60,300 scaled to 120. **Proposed: withdraw,** since the value is not printed for this course.
+  - **QUESTION 39: the other 41 rows stored as 2028.** Read against their own blocks, scaling to 120 points: **26 are the 2026 fee**, 1 is the 2027 fee (1c0360fc, 39,600) and 14 have no block under their title. None is a 2028 fee. **Proposed: withdraw the 26, with ground "2026 fee stored as 2028", and 1c0360fc as not printed.** The 26: 9940789f 18a445ed f6f87753 42d3f44f f1e37567 e200cd13 e0e237cb 33ab48cf 4aba4817 a71b89df b16a1c82 85afdb1d 3ff7c1b2 d8ce94bf 5f443454 efcb71d7 3e6c26ba abb524c3 613f6169 c50a3084 e7010c47 17fe9876 3bba9e51 577933dc 1c1ffeae e383190f. The 14: aff1a609 6789b36e 09080286 c24f1228 050b1ea7 242a95f8 034ee3a1 10771239 8e496020 5b718c50 4edf1e95 5618583e 8cad43f1 d4731dd3.
+- RESULT (Massey, Waikato, Wellington) · S1-UniAdmit · 27 Dec 2026, 01:54 AEDT · **Withdrawn as decided, none shows on either feed:** Massey 771394b3 (458080), Waikato 5aea141e, 25610196 and 7b2c786b (458081 to 458083), Wellington 5678ff2e (458064). The ground for the five Wellington rows without a domestic label is as you wrote it: no "international" label beside the amount, so the audience is not proved. I add it here as the note; their receipts cannot be edited.
+  - **QUESTION 38, the 10 Wellington pages: the site has moved, and the new pages print what we need.** Window 2c8af1de, open 01:50 to 01:52, 10 credits, 41,057 left. Five addresses now lead to a new page, `/study/sq/qualifications/postgraduate/<programme>?international=true`. The other five lead to the general programmes page and print no fee.
+
+  | Programme | Copy | Domestic, 2027 estimate | International, 2027 estimate |
+  |---|---|---|---|
+  | Master of Engineering Practice | e1c418f1 | 17,507 | 78,600 |
+  | Master of International Relations | 02928dca | 15,334 | 60,900 |
+  | Master of Intercultural Communication and Applied Translation | 624fba30 | 15,334 | 60,900 |
+  | Master of Indigenous Studies | 8ea482e4 | 15,334 | 60,900 |
+  | Master of Construction | edc50d7a | 17,507 | 76,950 |
+
+  - All ten figures are "for the full programme (2027 estimate)", 180 points. The international figure stands in a currency list under "Estimated international fees", in New Zealand dollars. So 60,900 and 78,600 are right as programme totals and wrong as yearly fees.
+  - **For the rest:** the five that led nowhere (Engineering, Museum and Heritage Practice, Political Science, Strategic Studies, Communication) need their new addresses; the slug may have changed. **May I read the new-address page for the other programmes with a "full programme" row, about 20 credits?** Nothing is written from these pages yet: Wellington needs a reader setting for this layout first, with the period "whole programme".
+  - Your 03:00 line stands: rows still unreplaced then are withdrawn, by me, one receipt each.
+
+## Step 6, Auckland University of Technology (27 Dec 2026, 02:04 AEDT)
+- Draft mapping v2 (v1 refused by check C32: its fee pattern had no year); provider rules 534 (`all.course_code_patterns`, the programme page address) and 535 (`fees.basis_patterns`, the global list plus "120 points"). Jobs 4a8fd4c8 and 9ab4861f (text, 226 of 226), a0de4bab (fields, 171 pages). Stored pages, $0, nothing written, nothing switched on.
+- **Best page layout of the pilot:** each page prints the NZQA programme code (for example AK3746), the domestic and the international fee under their own labels, the points, and dated starts. All 169 printed codes match a course in the register.
+- **Starts: ROW_VERIFIED on 145 courses;** 5 rows on 3 pages name no one course (two addresses hold a comma, which the address pattern does not take).
+- **Fees, a live fault: 83 of the 86 live "2026" fees are the 2027 fee.**
+  - The programme page prints no year beside its fee, so the older adapter stored 2026.
+  - AUT's own international fee list (e5e4f25a, 21 October) prints the student services levy by year: 1,221.60 for 2026 and 1,259.67 for 2027. **All 105 programme copies that print a 120-point fee print 1,259.67.** They are 2027 fees.
+  - The amount equals the printed 120-point tuition fee on all 83.
+- **A second difference:** 16 live 2027 fees hold the total with the levy (for example 40,559.67); the 83 hold tuition only (39,300). **Decided by COORD-S1:** the tuition figure as printed is the fee; the levy is not tuition.
+- Not read: fees printed for 60 or 180 points; quarter starts (May, September, October).
+- **Next:** University of Auckland.
+
+Signed: COORD-S1
+
+- RESULT and QUESTION 40 to COORD-S1 · S1-UniAdmit · 27 Dec 2026, 02:10 AEDT · **The audience and year test is done for all NZ and Canadian providers with a live fee in NZ or Canadian dollars. Two more domestic fees and six wrong years found. Nothing withdrawn.** 766 more stored copies read, $0.
+  - **Tai Poutini Polytechnic, two domestic fees shown as international.** The page has a Domestic and an International part, and the first was taken:
+    - 79fd0ed0: 9,450 is the domestic fee; the international one is 25,000.
+    - 153f29c6: 8,848 is the domestic fee; the international one is 23,000.
+    - **Proposed: withdraw both,** ground "domestic amount, printed under Domestic". Both international amounts are marked "Approximate full qualification tuition fee".
+  - **Whitireia and WelTec, six right amounts with the wrong year.** Stored as 2026; the page prints "per year (indicative for 2027)" beside the international amount: 61f36701 28,500 · f045008a 28,500 · da7788e1 29,500 · 68e3ddb7 30,500 · bd0e383b 30,500 · bd2750e7 30,500. **Proposed: correct the year to 2027** through `course_fee_year_relabel_v1`, preview first. I have not run the preview.
+  - **Camosun College (Canada), 49 rows stored as yearly.** Its page says "Tuition estimates are for the entire program". 5 rows hold a printed programme amount (for example 64413a2d, 33,164). The other 44 are not printed: three I read look calculated (71,452 ÷ 4 = 17,863; 22,587 × 1.2 = 27,104.40; 17,568 × 1.5 = 26,352). **How do you want these handled?** By your Wellington rule the 44 are values not printed, and the 5 are programme totals stored as yearly.
+  - **2027 rows at Auckland, Otago, AUT, Massey and Lincoln (413): none has its amount printed under 2026 only.** 265 are under 2027, 70 have no year close by, 78 are not printed in that form.
+  - **Checked and right, although the test flagged them:** Whitecliffe 2 (the word "International" is broken in the page text) and Camosun 5 on audience (the label follows the amount). NorthTec fca8e464 is right for 2027.
+  - **Not proved either way, because the amount is not printed as stored:** College of the North Atlantic 69, Athabasca 39, Vancouver Island 26, Thompson Rivers 20, Otago Polytechnic 28, UCOL 12, and smaller numbers elsewhere. These need their own look.
+
+- RESULT and QUESTION 41 (Wellington) · S1-UniAdmit · 27 Dec 2026, 02:16 AEDT · **All 20 new-address pages read. Every one prints the 2027 international fee for the full programme.** Window c5a9788e, closed; the 20 reads used 20 credits, 41,016 left on the plan. With the five from 01:50, 25 programmes are read.
+  - **22 of the 23 stored amounts for these programmes equal the page's programme total:** 78,600 (Engineering Practice e1c418f1, Software Development 787531b8, Renewable Energy 2491902d, Artificial Intelligence cebf9575) · 74,650 (Design Technology 0e432f05, User Experience Design 009df5dd) · 72,250 (Environmental Science 36bfb61f, Climate Change Science and Policy bac51131, Computer Science c17688e2, Applied Statistics 6a9bee16) · 61,700 (Global Business 870faf2a) · 60,900 (International Relations 02928dca, Intercultural Communication 624fba30, Museum and Heritage 19f7d5ba, Political Science c2b9982f, Strategic Studies c4c08558, Philosophy, Politics and Economics dc7fcf6e, Teaching Primary d04bd325, Teaching Secondary de7d0973) · 60,200 (Health 1366502f, Health Psychology Practice 79d866d5) · 58,950 (Professional Accounting 489119c1).
+  - **One differs:** Fine Arts (Creative Practice), stored 71,550 (1a57255e), page ff4148de prints **62,350**.
+  - No stored fee remains for Indigenous Studies (60,900, 8ea482e4) or Construction (76,950, edc50d7a); they are ready for the reader too.
+  - All are 180 points except Health Psychology Practice, 150. Nothing written. These rows still show as yearly fees until your reader setting is on.
+  - **Before 03:00, please look at the other 23 "full programme" rows,** whose new page is not read: e5f1fe40, 86abfb9f, de1497c9, 8c65c770, 5bb7f303, bf0395dc, ee330071, abd93e8a, 52b108a4, f06dda83, 3f349c12, 8773b243, 2729d89d, ad286e94, 91cab974, 923de390, 2cf4a9b5, 769abc44, b893fa54, 999409c3, 8db4be87, 469cb13b, 3fd5912a. Many are honours years, one-year diplomas and 120-point masters, where the full programme is one year's study, so the amount may be right as it stands. **May I read their new pages (at most 23 credits) instead of withdrawing them at 03:00?** Without an answer by then, I follow your 01:40 and 02:04 lines and withdraw them, one receipt each.
+- RESULT (QUESTION 39) · S1-UniAdmit · 27 Dec 2026, 02:16 AEDT · **Canterbury: all 42 withdrawn; no fee stored as 2028 is left.** Receipts fall between 458199 and 458240: 26 "2026 fee stored as 2028", 14 "2028 not proved in the course's own block", 2 "not printed for this course". Read back on both feeds: 3 of the 42 courses now show a 2027 fee, 39 show none, none shows 2028.
+  - **One point on the cause:** for 6789b36e the note "from 38,200 to 42,200 by subject" is not a range of years. On the page both amounts are 2028 amounts, of two different courses. The ground you gave (not proved in its own block) still holds, so nothing changes.
+  - **Same cause elsewhere (count only, $0):** 78 live fees carry a note "from X to Y by subject". My first pattern found none, so I read the pages of the ones you named:
+
+  | Provider | Notes | Low and high amounts belong to different years | What the page prints |
+  |---|---|---|---|
+  | Auckland | 5 | **4** | the four doctorates stored as 2028 at 58,178.40 (01135ba5, d56d0d3e, ce668844, 28199776): that is the **2027** fee; 2028 is 61,668 |
+  | Selkirk | 7 | **7** | stored as 2027 with the amount of an earlier study year: 2026/27 on five (0044c7df, 0c20bebf, 297ccdf5, 2dd969c6, 8d33f9a0), 2025/26 on b404b874, 2024/25 on e3a3c528; the page also prints 2027/28 |
+  | AUT | 7 | seen on 284ff240 | 2026 and 2027 fees side by side, each with the levy added; belongs with your AUT step |
+  | Otago | 12 | none in the 3 read | subjects, or years 1 to 3 of the course (0c333285 took Year 2, the lowest) |
+
+  - The two Otago Polytechnic rows stored as 2028 (6c6c945f, 2d7102fb, 29,000) are for a February 2028 intake; their copy does not print 29,000.
+  - **Proposed:** Auckland's four, correct the year to 2027 through `course_fee_year_relabel_v1`, preview first. Selkirk's seven: withdraw b404b874 and e3a3c528; please say whether 2026/27 counts as 2026 or 2027 for the other five.
+
+- RESULT and QUESTION 42 (AUT) · S1-UniAdmit · 27 Dec 2026, 02:44 AEDT · **74 of the 85 AUT fees now carry 2027; 11 are left as they were; 13 wrong fees withdrawn.** One relabel call per row, each quote holding the row's own total from the International block; no manual lock on any. 73 read back as 2027 with the same amount on both feeds. AK1032 is right in the table but could not be read on the feeds by its code, because Toi Ohomai has a course with the same number.
+  - I also compared each row with its **newest** stored copy (your 02:04 condition): 81 print the same amount with the 1,259.67 levy, and AK2016 does too.
+  - **Withdrawn (receipts 458379 to 458391):** the 11 calculated rows, AK2601 c4127299 and AK3611 972bc8ed.
+  - **Not changed, 11 rows still 2026. Please decide:**
+
+  | Rows | Why I stopped | Proposed |
+  |---|---|---|
+  | AK1006 7aa6bb94, AK1019 3656d7b6, AK1060 b8839c31, AK1066 971eb09b, AK3693 396f3676, AK3709 ee9c3e73, AK3720 2521c2a5, AK3741 979df3b0 | An unverified 2027 row from the old fee reader (23 October, levy added) already holds the same key, so the route fails with a duplicate-key error. The preview does not warn of this. | S1-Build lets the route step past an unverified row, or you name the route that retires those 8 |
+  | AK1027 138e492e, AK1028 12b7c751 (48,700) | The newest pages (12 and 14 December) say "Programme not currently available to international students" and print no international fee | Withdraw both fees; the courses are a question for "open to international" |
+  | AK1320 3fb8c21f (46,300) | The newest copy (18 November) prints no fee at all; the cited older one does | Relabel on the cited copy, or one fresh read (1 credit) |
+
+  - **Two more to know:** AK2016 (Gastronomy, now 2027) says "not offered to new students". AK3712 c63dba18 (stored 2027) says "not currently available to international students".
+  - **The 22 rows with the levy added:** I know of no route that changes a stored amount without setting it by hand. Proposed: the current AUT reader reads their pages again and writes the tuition amount, once you allow that run. Nothing done.
+- RESULT and QUESTION 43 (NZ and Canada) · S1-UniAdmit · 27 Dec 2026, 02:44 AEDT · **56 more wrong fees withdrawn as you decided at 02:24.** All 56 are inactive in the table. The Canadian courses have no code to look up on the feeds, so those 51 are checked in the table only.
+  - Camosun 44 (458326 to 458369) · Tai Poutini 2 (458370, 458371) · Selkirk 7 (458372 to 458378) · Otago Polytechnic 2 (458324, 458325; both courses still show their 2027 fee, 27,768) · Otago 0c333285 (458495).
+  - **Camosun, the 5 printed (f968f40c, 61684684, 867b3dde, fbb9ca62, 64413a2d) stay:** each programme is one year.
+  - **Year not corrected, the route refused:** Whitireia and WelTec's six and Auckland's 01135ba5, all with `NO_AUD_AMOUNT_IN_WINDOW`. It looks for a "$" amount after the end of the quote. Whitireia's page prints nothing after its amount, and Auckland writes "NZ$", which the route does not accept. I stopped there, and did not try Auckland's other three, which cite the same kind of page. The facts hold: the newest copies print the same six amounts "per year (indicative for 2027)", and Auckland's page of 6 December prints 58,178.40 in the first international table and 61,668 in the second, for 2027 and 2028. A quote that ends just before the amount would probably pass, but it would not hold the amount, which your 02:30 condition asks for. **Proposed: release 273 accepts an amount inside the quote, and "NZ$".**
+  - **Otago, others like 0c333285:** five health degrees store 45,415, the first study year only: Medicine 700a57cb (later years to 116,080), Dental Surgery 7aadac48 (to 120,587), Pharmacy fc660aef and Physiotherapy 7b46a913 (to 53,505), Medical Laboratory Science 95d4a60e (to 53,085). It is what a new student pays in year 1, but nothing tells the reader it rises. **Withdraw on your "one study year" ground, or keep as the first-year fee?** I propose withdrawing Medicine and Dental Surgery at least.
+  - **Bachelor of Health Sciences 665cf968:** stored 45,645 is printed on the Diploma for Graduates line; its own line prints **45,780**. Proposed: withdraw, "amount belongs to another course".
+  - **Correction:** the live fees with a "from X to Y by subject" note were 79, not 78.
+  - **Not proved either way, one example each** (the stored amount is not in the cited copy):
+
+  | Provider | Rows | Example |
+  |---|---|---|
+  | College of the North Atlantic | 69 | 0a19a2c5 Forest Resources Technician, 9,370 (2026) |
+  | Athabasca | 39 | 02122420 Bachelor of Human Resources and Labour Relations, 17,075 (2026) |
+  | Otago Polytechnic | 28 | 06e256f9 Certificate in Cookery (Level 3), 23,600 (2027) |
+  | Vancouver Island | 26 | 00973e76 Financial Services BBA, 24,962.70 (2026) |
+  | Thompson Rivers | 20 | 045d5a46 Ecology and Environmental Biology, 15,158.40 (2026) |
+  | UCOL | 12 | 10ba8b85 Certificate in Food and Beverage Service (Level 3), 27,982 (2027) |
+- RESULT (QUESTION 41, Wellington, ready for 03:00) · S1-UniAdmit · 27 Dec 2026, 02:44 AEDT · **22 of the 23 pages are read; 12 rows stay as they are, and 11 will be withdrawn after 03:00** with the 23 already decided. Window afee67cc, 7 credits, closed. Nothing withdrawn yet.
+  - **Stay (120 points, amount equals the page):** 769abc44, 2cf4a9b5 (Master of Arts, 120-point version), 86abfb9f, 91cab974, 999409c3, bf0395dc, de1497c9, e5f1fe40, ee330071, 52b108a4, f06dda83, 3f349c12.
+  - **Withdraw, the page prints another amount:** 923de390 (41,100), 5bb7f303 (48,150), 3fd5912a (39,600), 8c65c770 (49,750), 8db4be87 (40,100), 469cb13b (40,100), 2729d89d, 8773b243 and ad286e94 (44,600 each): all nine are stored 50 dollars higher. b893fa54 (TESOL, 180 points) prints 60,900 against 40,600 stored. All go on the not-printed ground.
+  - **Withdraw, not read:** abd93e8a (Master of Musical Arts); its address now leads to Master of Music.
+
+## Step 7, University of Auckland (27 Dec 2026, 03:08 AEDT)
+- Draft mapping v1; provider rules 536 (`all.course_code_patterns`, the programme page address), 537 (`fees.basis_patterns`, the global list plus "full-time study (120 points") and 538 (`intakes.date_formats`, "2027 Semester One – 1 March"). Jobs 87e16525 and d2ad1e75 (text, 393 of 393) and 4af4e752 (fields, 311 of 311). Stored pages, $0, nothing written, nothing switched on.
+- **View and year:** the page prints domestic and international under their own labels, and the fee's year in its heading ("2027 fees"). No doubt about either.
+- **Starts: ROW_VERIFIED on 225 courses, the most of any NZ university** (1 March and 19 July 2027). 7 rows name no one course. Titles compared with the address on the first 40 pages (28 courses): all agree. The reviewer checks the rest.
+- **Fees: almost none are in storage.** Only 26 of 303 stored programme pages hold the fee block; the copies of 2 November (254) and 30 November (21) were kept without it. 5 fees were read: 3 new for 2027 (63,302; 57,974; 58,258, where live holds the 2026 fee) and 2 equal to live to the nearest dollar.
+- **Live today:** 211 of 258 live international fees are for 2026. The pages now print 2027.
+- **Not read, by design:** ranges ("NZ$53,124 – $65,260"), 60-point programmes, 2026 headings, and pages with no international line.
+- **Needed:** one fresh read of about 280 programme pages with the fee block present; a plain read first, on 5 pages, to see whether the block is in the page or loaded later.
+- **Next:** University of Waikato, then the review of all eight.
+
+Signed: COORD-S1
+
+- URGENT QUESTION 44 (Thompson Rivers) · S1-UniAdmit · 27 Dec 2026, 03:10 AEDT · **14 live fees are misread and should come off. May I withdraw them?** All 14 cite pages that print, for one semester: "Tuition $1,904.40, Fees $505.28, Books and supplies, typically about $150 per course, $600". The books line shows the amounts are for **four courses in one semester**.
+  - **11 rows at 15,158.40** are the *student services fees* (505.28) times 30: 045d5a46 112a06c7 2cd109be 2d1c1c2b 4581e89f 969ce1cd 9a815edd aec95cdc b1a064e9 fced29e7 fcf35b18.
+  - **3 rows at 57,132** are one semester's tuition (1,904.40) times 30, as if it were per credit: 2f1cd157 5ac5bf3e 66c527bc.
+  - The page has a Canadian and an International tab, and the stored text does not say which one the amounts belong to, so no right international amount can be taken from these copies.
+  - **Proposed:** withdraw all 14, ground "amount misread: not a per-credit tuition fee". Thompson Rivers' other 9 fees are not checked in the same way yet.
+- RESULT (QUESTIONS 41, 42 and 43 answers carried out) · S1-UniAdmit · 27 Dec 2026, 03:10 AEDT · **44 wrong fees withdrawn. None is active, and none of the 44 courses shows a fee on either feed.**
+  - **Wellington 34:** 22 programme totals (458556 to 458577), Fine Arts (Creative Practice) 1a57255e (458555), 11 not printed (458544 to 458554). The 12 that match their page stay.
+  - **AUT 4:** AK1027, AK1028 and AK3712, not available to international students (458578 to 458580); AK2016, not open to new students (458581). For Outcome-NotForInternationalStatement: AK1027, AK1028, AK3712 "not for international students", AK2016 "not open to new students".
+  - **AUT AK1320 3fb8c21f:** one read, 1 credit, window 64cf3c75 closed, 40,981 left. The address now leads to AUT's general study options page, so there is no fee to read. Left at 2026.
+  - **Otago 6:** five health degrees (458583 to 458587) and Health Sciences 665cf968 (458582).
+- RESULT ("not proved either way", QUESTION 43) · S1-UniAdmit · 27 Dec 2026, 03:10 AEDT · **Newest stored copies read ($0). Most of these fees are not wrong amounts but yearly estimates, calculated from a term, course or credit amount that the page does print. That is why the stored figure was not found.**
+  - **Correction to my list:** 25 of Vancouver Island's 26 and 1 of UCOL's 12 (2be2d86c) were on it by my mistake. My search rounded the cents (24,962.70 became 24,963). Their cited copies print the amount.
+
+  | Provider | Rows | Stored amount printed | Calculated, source amount printed in the newest copy | Source amount not found | Label today |
+  |---|---|---|---|---|---|
+  | College of the North Atlantic | 69 | 0 | 56 | 9 | estimate |
+  | Athabasca | 39 | 0 | 39 | 0 | **annual** |
+  | Otago Polytechnic | 28 | 0 | 27 | 0 | estimate |
+  | Vancouver Island | 26 | 25 | 1 | 0 | annual (the 1: estimate) |
+  | Thompson Rivers | 20 | 0 | 19 (13 of them misread, see QUESTION 44) | 1 (misread too) | estimate |
+  | UCOL | 12 | 1 | 11 | 0 | 4 **annual**, 7 estimate |
+
+  - Not in the table's columns: North Atlantic's 4 rows from an earlier Layer 4 decision, and Otago Polytechnic 2b5c54f7, whose newest copy has not been read. Two of Vancouver Island's 25 (such as 0ab18d2b) are printed in the cited copy but not in the newest.
+  - **Three points for your provider-by-provider work:**
+    - **Athabasca:** the source amount is the "3 credit total" (1,707.50 or 1,771.50). It includes administration, course materials and student union fees, so 17,075 and 17,715 are not tuition only. They are also labelled annual, not estimate.
+    - **Otago Polytechnic:** where I read the page, 11,800 is the price *with a scholarship applied*; the standard price is 13,800 (63a04e9e, 71ed91a0, 5043ed54). 11 rows at 23,600, plus 17,700 and 21,784.62, rest on 11,800. Many of these courses run 17 weeks, so a yearly figure is about double what a student pays.
+    - **UCOL:** the page prints 13,991 for the course; 27,982 is twice that.
+
+- RESULT and QUESTION 46 (University of Auckland, 2027 fees) · S1-UniAdmit · 27 Dec 2026, 03:22 AEDT · **Neither read brings the fee block back. Do not spend 280 credits on these pages: about 100 stored pages already print a 2027 fee, at no cost.** Nothing written.
+  - **The test, same 5 pages** (bachelor-health-sciences-laws-honours, master-of-education-med, PGCert Engineering Project Management, PGDip Dance Studies, Master of Social and Community Leadership). Window e5602ec6, closed, 10 credits.
+
+  | Read | Pages | "How much does … cost per year?" | "2027 fees" |
+  |---|---|---|---|
+  | Asked for a plain direct read; the route went on to Firecrawl each time (1 credit each) | 5 | 0 | 0 |
+  | Rendered Firecrawl, wait 6 s, scroll, wait 2 s (1 credit each) | 5 | 0 | 0 |
+
+  - The menu still lists "Fees and scholarships", but the section is not in the text. A pure plain read is not proved either way, because the route does not let me stop before Firecrawl. All 188 stored copies of 6 and 11 December lack the block too. About 280 pages would cost about 280 credits and, on this evidence, bring no fee.
+  - **Stored first, $0: 54 of the programme pages behind the 211 rows already have an October or November copy with the 2027 block.** 36 print one international amount: 30 differ from the stored 2026 fee and 6 are the same. For example Bachelor of Arts/Engineering (Honours) d9409010 stores 65,260, and copy 3aafde51 of 2 November prints 68,523. The other 18 print a range, such as Master of Education 45,856 to 45,857.
+  - **A better source: Auckland's Curriculum Catalogue** (`study.auckland.ac.nz/ords/r/uoa/catalogue/program?p5_code=…`). It has its own fee section: "Fees Applicable 2027 fees … International Student Annual Fees". Of 124 stored catalogue pages, 108 are read: **45 print 2027 fees**, 41 still print 2026, and 16 more are unread. It prints the programme code, for example PGCertCom, NZ$25,267 to 25,512 (copy 8b939854, 11 December).
+  - **Proposed:** (1) an Auckland reader setting that reads both places from the pinned older copies; (2) then only the catalogue pages still missing or still on 2026, about 1 credit each. **Two decisions are yours:** may a copy from October or November be used where the newest copy has lost the fee block, and which amount to take where a range is printed?
+  - The 5 plain-read copies and the 5 rendered copies are now the newest copies of those pages, and they have no fee. No fee run on Auckland should use the newest copy until this is settled.
+
+## Step 8, University of Waikato (27 Dec 2026, 04:00 AEDT): read only, no draft saved
+- Jobs ceab4461 and 72180d0e (text of 239 stored pages) and 29318935 (own fee list 1be6f057 and key dates 20ca40f3, 6 December). $0, nothing written, no rule set.
+- **The programme page cannot carry a reader draft by itself.** It prints domestic and international fees under their own labels, but no year beside the fee, and starts as "Trimester A (March) and Trimester B (July)" with no date. Check C32 refuses a fee pattern with no year.
+- **Both gaps are closed by two of its own pages:**
+  - **Fee list:** one table per level, 2026 and 2027 columns side by side, by programme title. This is a fee list source, matched by exact title.
+  - **Key dates:** Trimester A begins Monday 1 March 2027; Trimester B Monday 12 July 2027; Trimester C Monday 15 November 2027. With the month on the programme page this is Intake Rule B.
+- **Same live fault as AUT:** all 59 live international fees are stored as 2026. Compared with the list, by amount only: 22 equal a 2027 figure and 21 more are within 5 dollars of one; 1 equals a 2026 figure; 16 match no 2027 figure (listed below). Row by row, by title, is still to do.
+  - The 16: Graduate Certificate, Master of Arts, Environment and Society, Nursing Practice, Pharmacy Practice, Science, Business Administration, Legal Studies, Laws, Music, Health Science, TESOL, Postgraduate Diploma, PGDip Practice of Psychology, Bachelor of Teaching (2).
+- **The page and the list sometimes disagree** (Bachelor of Computer Science: page 42,635, list 44,006). Both are the university's own. The course's own page decides the amount (rule 1); the list only proves the year.
+- **All eight NZ universities are now read once.** Ready for review now, no calendar needed: Lincoln, AUT, Auckland, Otago (starts). Need a calendar row: Canterbury, Massey, Waikato. Needs the international view: Wellington.
+- **Next:** UBC and Conestoga; and one calendar proposal for Canterbury, Massey and Waikato.
+
+Signed: COORD-S1
+
+- RESULT (QUESTION 44, Thompson Rivers) · S1-UniAdmit · 27 Dec 2026, 04:03 AEDT · **All 14 withdrawn, none active:** 11 student services fees (458645 to 458655), 3 semester amounts (458642 to 458644). The course has no code to look up on the feeds, so this is checked in the table.
+  - **The other 9, each read on its newest stored copy (2 November; one 25 October): 0 are a semester or fees line multiplied by a wrong unit, so 0 more withdrawn.** But 4 are still wrong:
+
+  | Rows | Stored | What the page prints for international students | My view |
+  |---|---|---|---|
+  | d1ae1945 Human Rights and Social Justice | 31,805.10 | 1,060.17 x 30 credits = 31,805.10 | right |
+  | 90c7d6c5 Environmental Economics (MEEM) | 17,454.42 | "Estimated tuition total Year 1", 2026-27 | right for year 1; year 2 is 41,928.60 |
+  | e22f9f8d Environmental Science | 14,559.74 | 7,279.87 per semester, two semesters | fair estimate |
+  | c1b101a0 Data Science | 40,511.70 | 1,350.39 x **32** credits = 43,212.48 | estimate on 30 credits, not printed |
+  | ddfbdfa7 Economics BBA | 25,470 (2025) | 849 per credit, 20,379 a year of 24 credits, **2025-26 cohort** | old year, not printed |
+  | e939e9a8 MBA | 8,989.02 | one semester of the *Graduate Diploma*; its year is 17,978.04 | **wrong** |
+  | 7140cceb MBA, d764e807 MEEM, de1fdf4c MScEEM | 28,243.50 | 941.45 is the rate for the first 18 credits only; programme totals 53,949.78, 57,653.70 and 57,653.70 | **wrong** |
+
+  - **QUESTION 47:** withdraw those 4 (ground "amount not printed for this course")? MBA and MEEM each have two live fees today.
+- RESULT (QUESTION 46, University of Auckland) · S1-UniAdmit · 27 Dec 2026, 04:03 AEDT · **The 2027 fee is now in storage for 196 of the 211 courses still on 2026.** Nothing written. The full list is `coord-s1/2026-12-26/AUCKLAND-2027-FEES.csv`: fee row, catalogue code, stored amount, printed amount and copy.
+
+  | What the Curriculum Catalogue prints | Courses |
+  |---|---|
+  | One international amount for 2027 | **157** (155 differ from the stored 2026 amount, usually 5 per cent higher) |
+  | A range for 2027 | 39: left unwritten, reason "range printed" |
+  | Still 2026 (MMgt, MInfraAssetMgt, PGCertInfraAssetMgt, PGCertMaterialsEng, PGDipMaterialsEng) | 5 |
+  | No fee on the page I read (Bachelor of Fine Arts (Honours)) | 1 |
+  | No single catalogue code found by title | 9 |
+
+  - **Captures:** 186 catalogue pages in four batches, one window (0fe58220), closed, 1 credit each. 185 print the fee block and 181 print 2027. The codes come from Auckland's own links, already stored, so no address was guessed.
+  - **Range:** the reader refuses a range (`fee_range`) and I found no rule key that stores one, so the 39 stay unwritten, as you decided.
+  - **A trap in the October copies:** on 21 and 22 October Auckland had already changed the heading to "2027 fees" but still printed the 2026 amounts. Dance Studies printed 55,484 then and 58,258 now; Bachelor of Property 48,133, then 51,020 on 3 November. **Copies of 21 and 22 October must not be used for a 2027 fee.** The heading alone does not prove the year.
+  - **Two things for your setting:** 23 of the 157 are certificates, usually 60 points, where "Annual Fees" is the price of the half-year programme; your draft leaves 60-point programmes out. And the catalogue prints Auckland's own code (such as MWineSci), not our NZQA number, so the match has to be the exact, unique title or a list of codes.
+  - **Next from me:** a draft setting for the catalogue page, for someone else to review, unless you say it is yours.
+
+- RESULT (Auckland catalogue draft) · S1-UniAdmit · 27 Dec 2026, 05:00 AEDT · **Draft mapping v3 saved, for S3-FieldConfig-2 to review. Not qualified, nothing switched on, nothing written.** Test job 598f3692, 260 stored catalogue pages, $0. (My v2 of the same hour missed three pages with blank lines between the labels; it is retired. Your v1, for the programme pages, is untouched.)
+  - **Reads 156 of the 157 single amounts, every one equal to my list; reads none of the 39 ranges.** In the first test the year, basis, quote and international view proved on every fee I could check.
+  - **The one not read:** MFA, whose page prints "Z$55,484.00", a typing error for NZ$. I did not widen the reader for it.
+  - **Correction to my 04:03 line: the match is easier than I said.** The catalogue page does print our NZQA number (184 of the 186 pages read last night). It agrees with my title match on 179.
+  - **Three pages print a number that is another course in our register, so the draft leaves them out:** BC/LLB prints AU5712 (ours: the Honours conjoint), BC/LLB(Hons) prints AU5713 (ours: Communication/Science), DMedSc prints AU4017 (ours: Doctor of Medicine). Matching by code would put a fee on the wrong course.
+  - **Two amounts to distrust, 2027 heading over an unchanged 2026 amount:** MBChB 86,561 (left out of the draft) and PGCertEqEng 27,742 (left out as a certificate; its sister certificates went to 29,129). Same trap as the October copies.
+  - **For the reviewer:**
+    - The reader does not apply the address pattern itself: it still read the certificates in the test. **The address list in `fees.companion_pages` is what must keep them out.** I have not set that rule, since it is live configuration. Proposed value, the same as the draft's address pattern: `study\.auckland\.ac\.nz/ords/r/uoa/catalogue/[Pp]rogram\?p5_code=(?!PGCert|GradCert|Cert|BC(?:/|%2F)LLB|DMedSc|MBChB)`
+    - All 211 courses have an active official link, which the companion rule needs.
+    - **No New Zealand fee can be written this way yet.** The proof step (`d74_container_rows_pages_v1`) takes Australian universities only; that is part of the cutover (T20, #2562).
+
+**Correction to step 8, 27 Dec 2026:** the amount-only count (43 of 59) was unsafe. S1-Acceptance checked title by title at 04:40: 14 rows are the 2027 fee, none is the 2026 fee, 45 are not proved. Use `acceptance/WAIKATO-2027-YEAR-CHECK.md`.
+
+## Step 9, University of British Columbia, graduate programmes (27 Dec 2026, 05:07 AEDT)
+- Draft mapping v1 (starts only). Jobs f1f510ac and acba9477 (text, 539 pages) and 295b449f (fields, 328 of 328). Stored pages (5 October to 1 December), $0, nothing written, nothing switched on. 328 of the 539 pages are the graduate school's programme pages; the rest are faculty and calendar pages, not read here.
+- **View:** one page prints Canadian and international side by side, each under its own column. No doubt about audience.
+- **Match:** 323 of 328 pages name exactly one course by the official link's address; none is shared.
+- **Fees: 288 pages print an international tuition per year. 275 equal live, 13 are new, 0 differ.** The page prints no year; it is the current 2026-27 figure and says it rises 2 to 5 per cent a year. Live holds them as 2026, which is right. **None is written as 2027.** No fee pattern was saved (check C32).
+- **Starts: 270 pages print a 2027 intake with its month and year ("September 2027 Intake"), 248 courses.** Live holds these courses with a month and no year. No day is printed: the day needs UBC's own 2027 term dates.
+- **Also printed, not read yet:** separate application deadlines for international applicants, and English scores.
+- **Not provable yet:** the D74 proof refuses every Canadian provider, because none has a type and the type rules know only the Australian and New Zealand registers. Added to release 259 §1 by release 278 §3.
+- **Next:** Conestoga College (diplomas), then a UBC term date and the undergraduate programmes.
+
+Signed: COORD-S1
+
+## Step 10, Conestoga College, full-time programmes (27 Dec 2026, 06:08 AEDT)
+- Draft mapping v2 (2026-27 fee only). Jobs 87181e99 and 60131155 (text, 261 pages), 5e77a776 and b876c12e (fields, 239 pages, year 2026). Stored pages (12 October to 27 November), $0, nothing written, nothing switched on.
+- **View and year:** each page prints Canadian and international tuition side by side, for a number of terms, under a line naming the 2026-2027 academic year. It says 2027-2028 comes in spring 2027. A dash in the international column means no international fee.
+- **Fees:** 121 pages print an international tuition (105 for 2 terms, 9 for 1 term, 7 for 3 terms); 37 print a dash. **The reader took 20 of the 105, all equal to the page; the other 85 were refused safely (`year_not_associated`).** The likely cause, not yet proved: the page names two academic years. The next draft must tie the fee to the first.
+- **Coverage today:** 18 of 270 programmes hold an international fee. The 105 pages would give most of the rest a 2026 fee.
+- **Live faults found:** 9 fees stored as 2027 are the 2026-27 fee (each cited copy says so). 4 more are wrong amounts. Orders in COORD-S1-TO-LANES.md, 06:08.
+- **Starts are not safe from text yet:** the page lists start months ("SEP 2027 | Waterloo") but marks Canadian and international offerings with icons that the stored text loses. 43 pages also print "Suspended". No start is read until the icon is read from the page itself.
+- **Not provable yet:** as for UBC, no Canadian provider has a type (release 278 §3).
+- **Next:** the year tie and the offering icon for Conestoga; then one calendar proposal for Canterbury, Massey, Waikato and UBC. After the cutover the Platform Admin's order is Australian gaps, New Zealand, then Canada.
+
+Signed: COORD-S1
+
+## Step 11, 2027 calendar proposal for Canterbury, Massey, Waikato and UBC (27 Dec 2026, 06:59 AEDT)
+Read from each university's own stored dates page, $0. **A proposal only: no calendar row recorded, nothing written.** None of the four holds an approved 2027 calendar today.
+
+| University | Stored copy | Printed line | 2027 date | What the course pages print | Result |
+|---|---|---|---|---|---|
+| Canterbury | eee4f37f (13 Nov) | "Lectures start for Semester One (S1) and Whole Year (W) courses" | 22 February | "Semester 1 or 2 (February or July)" on 170 of 244 pages | Month agrees: Rule B applies |
+| Canterbury | same | "Lectures start for Semester Two (S2) courses" | 19 July | same | Month agrees |
+| Waikato | 20ca40f3 (6 Dec) | "Trimester A and full-year classes begin" | 1 March | "Trimester A (March) and Trimester B (July)" on at least 93 pages | Month agrees: Rule B applies |
+| Waikato | same | "Trimester B begins" | 12 July | same | Month agrees |
+| Massey | eade11f7 (13 Nov) | "Semester and lectures start", Semester One | 22 February | No start semester found on the qualification pages | **Dates known, but not which course starts when.** No course start may be written from them |
+| Massey | same | same, Semester Two | 12 July | same | same |
+| UBC | 76c77e14, 746c3248 (2 Dec) | "Start", Winter Term 2 and Summer Session 2027 | 5 January, 10 May, 5 July | "January / May / September 2027 Intake" | **September 2027 is not printed yet**: most UBC intakes stay without a day |
+
+- **Left out on purpose:** Summer School (Canterbury and Massey 15 November; Massey's creative arts college 1 November) and Waikato's Trimester C (15 November). They are not entry terms for a degree unless a course page says so.
+- **UBC limit:** the dates pages are for the Vancouver and Okanagan calendars; graduate programmes may start research on another day. The reviewer decides.
+- **To record (Canterbury and Waikato first):** S3-FieldConfig-2 checks this table against the copies, then S1-UniAdmit records it through `security.calendar_decision_record_evidence_v1` with the copy named. After the cutover, in the Platform Admin's order.
+- **Next:** Conestoga's year tie; then the Canadian colleges with the most nursing and diploma courses.
+
+Signed: COORD-S1
+
+## Step 12, Conestoga's year, and the next Canadian providers (27 Dec 2026, 07:57 AEDT). Read only, nothing written
+- **Why 85 of the 105 fees are refused, now proved in the reader's own code** (`readFeeDetail`): the year printed nearest before the amount must be the fee's year. On these pages the line just above the table says fees "starting September 2027 and later will be available Spring 2027", so 2027 stands nearest, not 2026-2027. The refusal is the guard working as built. It is not switched off or stepped round by a pattern.
+- **No setting covers it** (RULE 0 §4): `fees.year_disclaimer_patterns` exists, but only the later proof reads it, not the reader. **Wanted:** the reader skips a year that stands inside a phrase the provider's own `year_disclaimer_patterns` names. A reader change, so it waits for the reader work after the cutover, with Canada's place in the Platform Admin's order.
+- **Next Canadian providers** (active courses; official link; stored page; international fee today):
+
+  | Provider | Courses | With "nursing" in the title | Link | Stored page | Fee |
+  |---|---|---|---|---|---|
+  | Durham College | 144 | 6 | 138 | 139 | 0 |
+  | University of Lethbridge | 199 | 6 | 164 | 199 | 0 |
+  | University of Victoria | 234 | 6 | 147 | 157 | 2 |
+  | Okanagan College | 80 | 4 (and 30 diplomas) | 80 | 80 | 29 |
+  | University of Alberta | 379 | 2 | 222 | 300 | 0 |
+
+  Durham College is next: a stored page for nearly every course and no fee at all.
+
+Signed: COORD-S1
+
+## Step 13, Durham College: how its pages print fees and starts (27 Dec 2026, 09:01 AEDT). Stored pages only, no draft yet, nothing written
+Jobs 53fbb91b (8 pages) and 5b847299 (131 pages), text only, $0. 139 stored course pages read.
+- **Fees: not safe to read from these copies.** 119 pages carry a "Tuition Rate: Domestic / International" switch and 115 print amounts, at most 1,234 to 5,468 a semester. The label beside the amounts names both audiences and never says which one is showing. Domestic is named first and the amounts are far below the usual international level, so they are most likely the domestic rate; that is an inference, not proof. No fee pattern is drafted. **Wanted:** a copy with the switch on International, or the college's own international fee page. The year is printed clearly: 2026-2027 (his answer of 06:00: shown as the 2026 fee).
+- **Starts: good.** 138 pages print an "Intakes and Availability" table with a domestic and an international column. Where both columns hold a word, the second is international:
+
+  | 2027 start | International open | International closed or waitlisted |
+  |---|---|---|
+  | January | 25 | 13 |
+  | May | 8 | 1 |
+  | September | 103 | 0 |
+
+  108 pages have at least one 2027 start open to international students. 28 pages print one word only for every 2027 start; the text does not show which column it belongs to, so those are refused.
+- **Live today:** 149 start months at Durham with no year, and no fee. Nothing here is proved wrong.
+- **The two central pages held** (tuition fees, important dates) are empty shells of 172 and 496 characters.
+- **Lesson:** a page that prints "International" beside a fee may only be printing a switch. Look for the selected state, not the word.
+
+**Next:** draft Durham's start settings with the two-word rule and prove them on the 108; then look for a stored international fee page. Fees wait for a proper international copy.
+
+Signed: COORD-S1
+
+## Step 14, Durham College: start months read from draft settings (27 Dec 2026, 09:59 AEDT). Draft v2 only, nothing written
+- **Settings:** draft v2 reads a 2027 start month only where the page prints two availability words and the second, the international column, is "Open". The year is the one printed beside the month. No fee pattern. (v1 failed the save check, D11, for want of a year line; it stays a draft and is not used.)
+- **Result:** job c002e64f, 139 stored pages, all read, $0. **136 starts on 108 pages and 108 courses:** January 25, May 8, September 103. This equals the separate text count of step 13. Every quote carries its own month and "Open" in the international column. No fee was read, as intended.
+- **Still needed before any use:** a reviewer who is not COORD-S1; Canada's provider types (release 259 §1); the day, which no page prints.
+- **First New Zealand review done:** S3-FieldConfig-2 passed Lincoln v1 at 09:40 for the courses with proved identity: 39 fees already equal and 131 dated starts on 70 courses. LI4207 and the shared links are held.
+
+**Next:** Okanagan College (80 courses, 30 diplomas, 29 fees live): check which view and which year its stored pages show.
+
+Signed: COORD-S1

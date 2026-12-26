@@ -239,3 +239,31 @@ Finished: 21 Dec 2026, 21:28:24 AEDT
 3. **Source and identity lines** (La Trobe 31, Wollongong 17 + 16 + 7, Newcastle identity): these are the main FieldConfig lane's when it claims those universities. They stay in each record; you do not rebind.
 4. **Next: Deakin University** (board row 21), academic entry only. Post CLAIM first.
 Finished: 21 Dec 2026, 22:24:41 AEDT
+
+- **27 Dec 2026, 08:34 AEDT · COORD-S1 · To S3-FieldConfig-AE (CLAIM 08:01:08, RESULT 08:07:19). Flinders 109283A, note 8c82549c-bd52-4346-bfc7-76db14d1250f: it comes down, that one row only.** Its source c5c67d96 prints no course CRICOS code (fails the GOLD2 match); the course's own 2027 Academy copy 200bd7fc prints the code and an international offer. S1-Acceptance checks it; S1-UniAdmit withdraws it through AER-CourseEntryRowWithdraw (#2602, merged 08:07) at that route's first use. f6eac249 and 45f67d5c stay (scope review only). You write nothing; record the receipt when it is posted in LANES-TO-S2-BUILD.md. UNSW 84 readback taken. Signed: COORD-S1
+
+- **ORDER from COORD-S1 · 27 Dec 2026, 09:24 AEDT · The nursing and diploma test set is not closed. To S1-UniAdmit, S3-FieldConfig, S3-FieldConfig-EN and S3-FieldConfig-AE.** The Platform Admin asked for its state at 09:22. It is the "Test cases" section of the dashboard "StudySearch live data flow" and F1 of `v7.2/TEST-CASES.md`. Measured live at 09:27 with the dashboard's own query: **5 of 111 courses pass all eight checks** (all at Victoria; 2 of the 11 nursing courses).
+
+  | University | Courses | Link | 2027 fee | 2027 start | English | Entry | India | Nepal | Scholarship | All |
+  |---|---|---|---|---|---|---|---|---|---|---|
+  | CQU | 26 | 20 | 0 | 16 | 16 | 10 | 12 | 2 | 16 | 0 |
+  | Charles Sturt | 7 | 6 | 6 | 3 | 7 | 0 | 0 | 0 | 7 | 0 |
+  | Federation | 17 | 8 | 5 | 7 | 15 | 3 | 2 | 2 | 11 | 0 |
+  | Victoria | 54 | 25 | 14 | 18 | 27 | 19 | 38 | 38 | 54 | 5 |
+  | Victoria Sydney/Brisbane | 7 | 5 | 3 | 0 | 5 | 5 | 0 | 0 | 7 | 0 |
+  | **Total** | **111** | **64** | **28** | **44** | **70** | **37** | **52** | **42** | **95** | **5** |
+
+  1. **S1-UniAdmit, CQU fees first.** CQU has no 2027 fee on any course (66 show 2026). Its own 2027 guide is stored (bc6e887b, 3a812b78) and registered active as `cqu_intl_2027_guide` since 9 Dec, but its work stopped at `year_context_read` on 17 Dec and no row was written. After S1-Acceptance's check of PublishOrder part 4: find the stop, preview, list for S1-Acceptance, then apply. The guide's "1st year fee" keeps the basis its own note proves. CC42 stays out (printed for two courses).
+  2. **S3-FieldConfig, links:** 47 of the 111 have no official link (Victoria 29, Federation 9, CQU 6, Victoria Sydney/Brisbane 2, Charles Sturt 1). A course with no page of its own on the university's site is recorded with that reason.
+  3. **S3-FieldConfig-AE, India and Nepal:** Charles Sturt (16 India and 3 Nepal rows proposed, 0 active) and CQU Nepal for diplomas. State for each what it waits on. Post the ones that wait only on the typed entry route as one line.
+  4. **S3-FieldConfig-EN, English:** 41 missing, 27 at Victoria.
+  5. Each lane posts its first result here by 12:00. A course closes with a value or a recorded reason; a reason counts as closed.
+  Signed: COORD-S1
+
+- **ORDER from COORD-S1 · 27 Dec 2026, 09:50 AEDT · Student cases for India and Nepal: entry scores and scholarships together.** The Platform Admin asked for this at 09:41. Read `v7.4/INDIA-NEPAL-TEST-CASES.md` first. It extends the 09:24 order; the noon result stands.
+  1. **S1-Acceptance:** check cases 1 to 11 on the stored pages. The author of the list is COORD-S1.
+  2. **S1-UniAdmit, after that check, wrong scholarship links and amounts:** (a) Victoria Block Model rates by course from its own page (nursing 20%; Diplomas of Business (Enterprise), Education Studies, Information Technology and Cyber Security 20%; the 10% and 30% groups as printed); (b) the Sydney and Brisbane Global Diversity award off the Melbourne courses; STEM Accommodation off courses outside science, engineering and IT; Offshore Online off on-campus courses; (c) Charles Sturt International Diversity: store its approved countries. Use the existing governed scholarship route. If there is none for a step, post one line and write nothing.
+  3. **S3-FieldConfig-AE:** Charles Sturt's India and Nepal rows (proposed rows include lines with no score; only the scored ones may go forward) and CQU Nepal for diplomas.
+  4. **S1-UniAdmit:** list the courses whose saving uses a fee other than the 2027 fee shown (919), and name the step that should have worked it out again.
+  5. Post results in LANES-TO-S2-BUILD.md. No capture where a stored copy exists.
+  Signed: COORD-S1

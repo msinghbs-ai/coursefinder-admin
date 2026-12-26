@@ -371,3 +371,287 @@ Current exact gaps (old evidence/reasons retained above):
 Retained current-bound incomplete/score/component comparison leads (not automatic corrections): 0 tuples. 
 
 248/249 unchanged; no receipt/consumer delta. Retry on actual changed dependency, COORD independent qualification and exact source identity, never rerun unchanged.
+
+- READY FOR CHECK · S1-UniAdmit · 26 Dec 2026, 21:54 AEDT · **Wollongong: the 126 doubled fees (Platform Admin 21:16), for S1-Acceptance.** The list is in `universities/62e61a02-wollongong.md` under "Doubled fees, 26 Dec". I compared every row with the university's own 2027 schedule (`uow281291.pdf`, text copy 4bf7f2a8), whose column is "Commencing Session Fee". **123 are exactly twice the one amount printed for their code.** Basis will be `session`.
+  - **Three need a person,** because the schedule prints two session fees for one code: 078366C Master of Philosophy (25,848 and 22,320), 079632D Doctor of Philosophy (Integrated) (18,624 and 19,992), 092063A Doctor of Philosophy (18,264 and 23,208). The live values are twice 25,848, 18,624 and 18,264. I propose leaving these three as they are and opening one Layer 4 item each.
+  - After Victoria, as ordered. Nothing is withdrawn.
+
+### 27 Dec 2026, 08:40 AEDT · S3-FIELDCONFIG-2 · Independent v26 fee qualification blocked
+
+COORD-S1's 07:57 order moved this lane from Monash to Wollongong fees. Western Sydney remains with COORD-S1 under FC-40. The fee module's active pointer was v26 and intakes v29 before and after. `read.skip_filled` was off. There are no configured golden pages for this provider (0 held / 0 clear before and after).
+
+- Reconciled the 126 listed codes to the exact current fee row IDs and selected only the 123 rows with a single approved amount. The approved old amounts and the 123 live provider fee row IDs match. Excluded 078366C, 079632D and 092063A entirely. 105701J did not enter the 123-row proof set. Used 123 distinct stored course pages, including the 43 available international 2027 copies at the same address when the existing binding had a plain URL. No capture or binding changed.
+- Saved unchanged fees v26 as draft v30. JSON equality with v26 verified (digest `acba4307eeba0ffcaba339f9c30b392c`). Build `ab625ae58695` completed 123 fields reads in `f3f2294b-4440-4f9f-9cee-c420c340a230` and 123 signed text reads in `d7564374-8627-44ec-835c-764ab6d7e1d2`, with no read failures and matching evidence hashes for all 123 pairs. No Firecrawl or AI credits.
+- Compared the signed proof and expected amount for every row. **116** match the exact CRICOS, approved session fee, 2027 year, international view and on-page quote. **Six** return no fee on the stored copy. **One**, 094209E, prints A$23,064 per session on its own international 2027 page, while the approved schedule comparison is A$22,487. No reader fee equals any active doubled amount.
+- Independent governed fee check `mapping_sample_row_rule_v2` on all 123 stored copies returned `passed=false`, 117 fee rows and 102 contradictions. In 101 contradictions the live annual amount is exactly twice the signed session quote. The remaining contradiction is 094209E. The check failed before formal qualification or binding. Neither module switched, no threshold changed, and both native and §4b write receipts were zero. Stop per the 07:57 instruction pending COORD-S1's decision. The Lincoln review remains next after that decision.
+- Consumer readback agreed in Website v3 and Zoho v3. For 000612E both show A$37,584 as the 2027 indicative annual figure while evidence `078e560f-f404-4a43-8407-5b03a5c7d6ca` prints A$18,792 per session. For 094209E both show A$44,974 as indicative annual. For the excluded 092063A both show the CRICOS-registered course total, with no provider 2027 fee.
+
+| CRICOS | Stored course-page copy | Approved session amount | Typed result |
+| --- | --- | ---: | --- |
+| 073059K | `29ff7b32-b015-4a4c-9447-87e54a920a90` | A$22,776 | No fee returned |
+| 078345G | `eddc8340-3f9f-4236-889b-2691fc07b7ca` | A$22,776 | No fee returned |
+| 085500K | `010696f4-b16c-40e6-9c83-f1dcc18f303b` | A$24,816 | No fee returned |
+| 091520M | `8b8ef11f-4b2b-430e-8b00-47dad2e0a83c` | A$26,328 | No fee returned |
+| 094209E | `194ae3aa-842a-4c84-ae89-f629ffa2532e` | A$22,487 | A$23,064 per session, 2027 international |
+| 094536A | `06575fb2-eb2f-44e8-9225-bd8dd1590805` | A$18,744 | No fee returned |
+| 120006G | `aa9671e7-bb95-45de-8bb4-615e3bf462a3` | A$22,656 | No fee returned |
+
+### 27 Dec 2026, 09:40 AEDT · S3-FIELDCONFIG-2 · Six Wollongong source checks completed
+
+COORD-S1's 09:01 item 6 supplied the scope. The 102-row correction belongs to S1-UniAdmit. Live fees were already on v31 and intakes v29 at pickup. There were no configured module golden checks. This review kept all six live fees and all bindings in place. The three previously excluded research registrations were not proposed for any write.
+
+| CRICOS | Own 2027 international session amount | Signed source and disposition |
+| --- | --- | --- |
+| 073059K | A$22,776 | `931b3cbe-8e19-4fa4-8e72-9a834d84e964`, Integrated PhD Health Science. Exact course and year. |
+| 078345G | A$22,776 | `853a52ca-56c9-4678-a492-0e0b96237651` and `72872537-7e25-4312-8fcc-990a3426dc4c` for Nursing, same exact 2027 fee. |
+| 085500K | A$24,816 | `cc738a3f-5400-4162-be6c-94b86cf30040` and `9f6c4934-f687-4439-ab3a-b603cee8ce70`, Physics and Medical and Radiation Physics. Both print the same exact fee. |
+| 091520M | A$26,328 in central schedule | The specific 2027 Civil Engineering course view returned HTTP 404 from both direct read and fallback. Use the exact-code central schedule proof if the separate fee-list route is approved. |
+| 094536A | A$18,744 in central schedule | The university's 2027 integrated PhD handbook associates the code with Creative Arts. The selected non-integrated Creative Arts page prints 087639G. Exact-code central schedule proof only. |
+| 120006G | A$22,656 | `517bcae9-7f09-41de-8129-133259eae08d`, Bachelor of Science – Bachelor of Arts. Exact course and year. |
+
+All four typed session amounts agree with the signed 2027 central schedule `4bf7f2a8-cd05-4d6a-b9d2-32601d8a3d87`. The [official schedule](https://documents.uow.edu.au/content/groups/public/@web/@unia/documents/doc/uow281291.pdf) labels the figures as commencing session fees. The current-build schedule text was obtained in `2c57b93e-1b53-4335-a757-d707362e0c10`. The other stored major pages were treated as identity comparisons only when they printed different CRICOS codes. The four matching course pages remain evidence for COORD-S1 and S1-UniAdmit; a field read did not itself change canonical data.
+
+Fresh reader work was 11 fields (`3f88a90c-cf50-4d26-8ce3-6f606d5b13da`) and 12 text (`2c57b93e-1b53-4335-a757-d707362e0c10`) pages on `ab625ae58695`. Ten more results were reused across the two routes. Four Firecrawl credits on the individual crawl receipts, zero AI. The capture window closed. Both consumers agreed on the six unchanged indicative annual amounts. No write receipts for this review.
+### Doubled fees, 26 Dec (26 Dec 2026, 21:54 AEDT, S1-UniAdmit)
+
+Nothing withdrawn yet.
+
+| CRICOS | Live fee row | Live amount | Printed, per session | Note |
+|---|---|---|---|---|
+| 000612E | b1fc40b4-07c3-4c07-a0a1-bdbd434260c4 | 37,584 | 18,792 |  |
+| 002936B | c2a26573-80b5-4963-8778-8e2ff1042cf7 | 44,832 | 22,416 |  |
+| 003002G | 6349d5ba-d469-4432-bdc3-5cedee388472 | 46,848 | 23,424 |  |
+| 003283D | 2362e7bf-0a5d-4944-bc4c-956ce674a1b6 | 45,312 | 22,656 |  |
+| 007054G | d3bc54b1-81a4-47fe-b6aa-62e3d45815e1 | 45,792 | 22,896 |  |
+| 012087M | 320dbdda-c5c9-4c42-833a-8aff9cfdf3a7 | 43,728 | 21,864 |  |
+| 012088K | a1725a4d-be28-4b16-8c4a-892a39057d84 | 44,832 | 22,416 |  |
+| 016108A | 6767f36e-a97d-429b-9ad3-fa9a9b3e7bbd | 44,832 | 22,416 |  |
+| 016112E | def9cb56-9e3d-4495-8919-be980c9b4ed1 | 43,584 | 21,792 |  |
+| 017737G | 0fb2cf8d-745d-4a7b-ad5c-bca527414259 | 49,632 | 24,816 |  |
+| 017740B | f995e483-7816-4229-80c4-4de0b7a8063a | 40,704 | 20,352 |  |
+| 020206J | 09ee5f43-b94f-4846-9e4e-986b23dca8b7 | 39,120 | 19,560 |  |
+| 027467J | e3bb2e5f-c9a7-4647-bea8-0f024bebf6b0 | 44,688 | 22,344 |  |
+| 031274F | 74780d31-876a-4289-822b-9a3b502a1120 | 49,632 | 24,816 |  |
+| 036040F | e85ccf1b-91a2-445c-8d52-b7de7037173c | 44,832 | 22,416 |  |
+| 039553A | ad962c23-c29a-41e3-a54d-b8313fc34322 | 43,488 | 21,744 |  |
+| 048495J | 15411744-6325-4f46-9edd-5fb2d6f6776a | 49,632 | 24,816 |  |
+| 051350M | 20e202b2-2e32-43c9-8b63-6540f69e29c7 | 51,024 | 25,512 |  |
+| 061445K | bb7e162f-bbc4-4bca-9383-656c88b6c7ba | 44,832 | 22,416 |  |
+| 064117B | e9321a7e-d858-4300-9cfa-712240b9b528 | 35,664 | 17,832 |  |
+| 064122E | f0734e6a-f45e-4cb1-8f3e-9ab3064dc1c4 | 37,584 | 18,792 |  |
+| 067176M | 8c57c6e0-8f0f-4ae5-a4e3-f39badeaedbb | 52,080 | 26,040 |  |
+| 068533J | 3f73f495-3939-44f6-b330-2d7878c714ff | 45,552 | 22,776 |  |
+| 068542G | db5fcdf0-e40d-469c-9d11-cd50500673b6 | 40,704 | 20,352 |  |
+| 068718M | ce20d0b7-b141-4dad-9373-43f5cadbcdcb | 44,832 | 22,416 |  |
+| 072793K | 7e26a1d1-dcb4-4b50-b1ec-0ab494ddc0cf | 44,640 | 22,320 |  |
+| 072845C | 1fb48943-7cfd-4816-96f6-119af31c1790 | 47,616 | 23,808 |  |
+| 072905G | 2ed30da7-6323-44a3-a694-4288fe8850e8 | 51,696 | 25,848 |  |
+| 073059K | d78c8c4e-cbcd-4fbe-ab8e-ed25fb4a7487 | 45,552 | 22,776 |  |
+| 074738A | a5d5ccaa-ee08-44a4-bf50-fc255d133d78 | 44,640 | 22,320 |  |
+| 075271A | 4fd8d12d-260c-4375-9e03-d6fd65888736 | 41,712 | 20,856 |  |
+| 078345G | 87fb164a-998a-4ec3-bf03-4a2ac6a3c756 | 45,552 | 22,776 |  |
+| 078366C | d70e7fbe-461b-4873-b528-8eb626887c6f | 51,696 | 22,320 or 25,848 | two amounts printed for this code: a person decides |
+| 079632D | 62aee0d3-7581-4393-a0b7-bc8db144fc17 | 37,248 | 18,624 or 19,992 | two amounts printed for this code: a person decides |
+| 080833G | a7bf5a1b-4786-4cb4-8c13-0f4d06ad5075 | 36,000 | 18,000 |  |
+| 080834F | ff0663f1-e4ae-49ab-aa7a-e466509cbeec | 34,944 | 17,472 |  |
+| 081143C | 25a5d531-07a7-4ad2-8e38-24dbb64b163e | 37,536 | 18,768 |  |
+| 081145A | e2473165-cfe8-44c9-bfd6-df5bcd651b6d | 38,352 | 19,176 |  |
+| 081894G | 2d698295-6873-446b-95a9-81f6963a09ef | 44,832 | 22,416 |  |
+| 081898D | 438fd164-c9aa-47ad-b192-f174ccd838eb | 44,832 | 22,416 |  |
+| 083033D | 90001291-6072-48be-adbc-edde09563687 | 43,056 | 21,528 |  |
+| 083034C | 42856c1e-7dc1-4411-8b7f-4a185879b5cc | 45,120 | 22,560 |  |
+| 083339G | 3c07ea34-17df-4cf9-a672-4a2a0c5a43ca | 51,024 | 25,512 |  |
+| 083341C | 81cbb1ed-f653-4bf7-9e15-a0e49cec566f | 51,024 | 25,512 |  |
+| 083343A | 5b163baa-4694-4fd7-9a3b-b2bc3696a6b9 | 51,024 | 25,512 |  |
+| 083344M | ae456d05-14cd-475b-b045-c7de0913ea92 | 51,024 | 25,512 |  |
+| 083346J | 05c6825d-4d51-44f8-9d36-4384fd7a0647 | 51,024 | 25,512 |  |
+| 083348G | 5307a118-3c67-461d-9a62-c62fb6352945 | 51,024 | 25,512 |  |
+| 083349F | 15ab4003-5de4-46d2-994b-8e1f8a0d5442 | 51,024 | 25,512 |  |
+| 083833E | f2b1a595-61b8-4aaf-9995-cdb50e18384a | 36,624 | 18,312 |  |
+| 083839K | 51f4fd99-e2c2-47f8-87d3-29a80dd0b9fb | 45,456 | 22,728 |  |
+| 083840F | f619400b-279e-408b-af03-0e19a4452efd | 44,736 | 22,368 |  |
+| 083844B | 420634b1-63c0-4f12-b2c8-d4a2a4f94a13 | 51,024 | 25,512 |  |
+| 084845D | 13cbab46-78c5-4c90-af26-8741253b9c0f | 43,728 | 21,864 |  |
+| 084846C | 432ae05c-1155-444b-af68-754853c58759 | 43,728 | 21,864 |  |
+| 084857M | b614f581-0dd4-400c-8550-a258b9e93e95 | 45,696 | 22,848 |  |
+| 084858K | 291cc2ad-e1b6-4728-a225-b7a8ef350632 | 46,272 | 23,136 |  |
+| 084862C | 89cf5702-6b66-4e0d-a887-df3a97075f02 | 46,272 | 23,136 |  |
+| 085261J | 4c697e89-878a-4dff-b7fa-cb3eb96fb4f5 | 45,840 | 22,920 |  |
+| 085500K | b269b945-2669-4b81-9200-6064e29721c4 | 49,632 | 24,816 |  |
+| 086228B | 5b33b608-9328-4423-b665-c342248d521d | 43,728 | 21,864 |  |
+| 086246M | 51981007-c694-4596-af94-e2a13f5786e5 | 46,272 | 23,136 |  |
+| 087633C | e9e8ebb1-2748-4b47-81d0-653dbd6aa301 | 39,504 | 19,752 |  |
+| 087635A | 3f7a6c03-dd41-4e2c-86c6-46a581bc256f | 51,696 | 25,848 |  |
+| 087636M | d62945c5-a7e3-4d38-8356-8298e991c06f | 44,640 | 22,320 |  |
+| 087638J | 2f42e4f6-6446-4ed1-83f0-030a2ca9466b | 37,248 | 18,624 |  |
+| 087639G | 530b8769-71f7-4205-ab68-469d2f2e18eb | 37,488 | 18,744 |  |
+| 087688K | bb073d74-3732-4b66-9e79-893304f13239 | 38,640 | 19,320 |  |
+| 089196C | 665caf11-4970-4f4f-9dba-67cf87eb7bcc | 91,536 | 45,768 |  |
+| 089656B | 25224d11-8f45-40a6-9875-869dc8521b19 | 46,272 | 23,136 |  |
+| 091520M | 8f848dd6-96d5-4a47-82ac-8f119672d710 | 52,656 | 26,328 |  |
+| 092063A | d6991748-8e7c-4b04-bd4a-26d29fd3d0e6 | 36,528 | 18,264 or 23,208 | two amounts printed for this code: a person decides |
+| 092683F | 3a45b94d-cae8-4ef1-844e-0f2d11fe070b | 40,224 | 20,112 |  |
+| 094205J | e3816e99-0846-45e9-964a-28dbf3014756 | 46,128 | 23,064 |  |
+| 094209E | c21bfbd0-b4f7-4d00-8614-aefe6d3061cb | 44,974 | 22,487 |  |
+| 094210A | 4c5ea518-6380-4c4a-88d1-bdf6f6611576 | 46,128 | 23,064 |  |
+| 094212K | 289d2e60-44e4-49f6-9c42-1b9f1438c883 | 46,128 | 23,064 |  |
+| 094213J | b1fc9909-c0ec-4556-b94b-8f14966069a6 | 46,128 | 23,064 |  |
+| 094215G | f7d74901-0922-4508-8378-0098fe335298 | 46,128 | 23,064 |  |
+| 094218D | 872f8f00-a371-450c-98c5-1f7b9a4d4a55 | 46,128 | 23,064 |  |
+| 094220K | ef557a15-fd1e-41f6-96b8-d6ca15a1f33d | 46,128 | 23,064 |  |
+| 094535B | 3634d023-87db-405f-ad72-ba83ae5e3015 | 39,504 | 19,752 |  |
+| 094536A | a42ff5d5-07d9-4f7f-ac11-184576df633b | 37,488 | 18,744 |  |
+| 094537M | 29456d2e-a2e1-4ae2-ab5a-770b97f7c682 | 51,696 | 25,848 |  |
+| 094538K | 168a05ab-a588-42b6-afbe-16410887e237 | 45,840 | 22,920 |  |
+| 094540E | 455e11a7-43c4-4cca-be63-e76e130bf3c4 | 40,752 | 20,376 |  |
+| 094750F | 3ed85114-2e04-4c8f-b6d5-895200df8a66 | 43,728 | 21,864 |  |
+| 094791G | 492d4272-01ee-48b5-a75c-93bcac75190f | 39,792 | 19,896 |  |
+| 094799M | 848d84ea-aded-4b05-a64d-fcbe0f3a5dce | 46,128 | 23,064 |  |
+| 097263G | a1ec268c-12ed-4837-a4a6-0f6b25f73e5d | 45,168 | 22,584 |  |
+| 097264G | d4ac184d-bc5e-4c0a-ba42-722bcb8f48bd | 45,168 | 22,584 |  |
+| 097266E | 0d8c217f-0b11-4e48-b9ad-83d008b7e60f | 44,784 | 22,392 |  |
+| 099429G | c34f3d52-7d83-40c7-8c86-9911163499ab | 44,688 | 22,344 |  |
+| 099679A | b938efe0-02b2-4b6f-acdb-5034e2bccdab | 40,320 | 20,160 |  |
+| 099680G | f6596634-d40f-46f7-9a9b-9cad31e925f6 | 40,320 | 20,160 |  |
+| 102881B | 25994441-d3e1-44d6-ae44-39abf29b2276 | 41,712 | 20,856 |  |
+| 102887G | 0a066e38-b37a-46b5-890c-399b86b96dd0 | 46,128 | 23,064 |  |
+| 103036J | 52805900-5d4c-4df5-b57e-a9ec2957876d | 51,024 | 25,512 |  |
+| 103037H | 5b90c5ca-720b-44fa-824b-5b502d5d26ce | 45,312 | 22,656 |  |
+| 103038G | ed21c526-2b06-49ba-a69e-2b3a960dbdff | 51,024 | 25,512 |  |
+| 104749A | 3f916adf-0e38-4119-909e-0889b396da63 | 40,704 | 20,352 |  |
+| 108454F | 41715a9a-e030-4268-8045-5e6cca49949b | 45,456 | 22,728 |  |
+| 109392G | fb626800-f2e6-4971-831c-f918f8cc8bad | 42,816 | 21,408 |  |
+| 111163B | 9278705a-6872-4a78-95d5-73623a85ee5d | 45,456 | 22,728 |  |
+| 113433B | fc7f61ef-6ff5-47b9-96f2-d531d45acdeb | 41,712 | 20,856 |  |
+| 113585H | d2414e31-abb3-426c-bcdb-9ce5ed13fb66 | 43,776 | 21,888 |  |
+| 115436E | dea87ee5-e675-42f0-bf24-8e884439a82a | 41,712 | 20,856 |  |
+| 115527B | 34dc4edf-dfe7-4378-b3b7-69b926c3aa13 | 39,120 | 19,560 |  |
+| 116820M | 00fcb347-92c7-4a17-ad2c-98b5766a8486 | 46,128 | 23,064 |  |
+| 117389B | 45c0e61c-5141-4d7b-a4f9-507aa8224274 | 37,584 | 18,792 |  |
+| 117997M | e58d35b5-d661-417a-80f0-8b2e7c37b401 | 47,280 | 23,640 |  |
+| 118189B | 091eb8ce-f325-4e9e-af14-f3583473f1ca | 37,584 | 18,792 |  |
+| 118191H | 32818a3f-1136-4500-a999-804d3be2f9b3 | 48,480 | 24,240 |  |
+| 118192G | be9f82f5-dcd6-4e32-a32c-3f6fe46b7dc5 | 38,688 | 19,344 |  |
+| 118530E | 1121051e-7e04-4481-8ec5-effb6a646966 | 46,128 | 23,064 |  |
+| 118533B | 521f35a6-dae7-4424-9b07-623cdecd2a77 | 38,688 | 19,344 |  |
+| 118535M | 6566cd3b-eec5-4d6f-8f0f-182de65fd587 | 38,688 | 19,344 |  |
+| 118536K | 370b6361-f907-4a90-ab79-4af46e063cbc | 41,712 | 20,856 |  |
+| 118537J | eb6d73b2-2f67-45e7-a55d-408fc0c5bd3a | 39,792 | 19,896 |  |
+| 120006G | 04a09655-efb5-445f-be9c-52d13986a629 | 45,312 | 22,656 |  |
+| 120007F | 88ee6aab-6a49-406e-8432-f8eec59766ef | 41,712 | 20,856 |  |
+| 120008E | 35e65309-f40e-4c7b-bc7f-8c9904ffc78f | 39,792 | 19,896 |  |
+| 120009D | 12a4568f-b1d4-41ef-8e2b-5b6317b8e4a5 | 37,584 | 18,792 |  |
+| 120014G | e1fd3d66-4ec1-4f98-a667-cc7fef6a6e33 | 39,792 | 19,896 |  |
+| 120015F | bcf27491-e093-411b-9e3e-0cf0c4165595 | 41,712 | 20,856 |  |
+| 120016E | 5bc63608-fac4-45d7-8947-392524be0b17 | 41,712 | 20,856 |  |
+
+
+- RESULT and QUESTION 31 · S1-UniAdmit · 26 Dec 2026, 22:38 AEDT · **Wollongong: three Layer 4 items opened, none decided:** 906 (078366C), 907 (079632D), 908 (092063A), each with both printed session fees. **May Wollongong's 123 go before Victoria?** Victoria waits on item 72. Wollongong first needs a route: its fee reader v26 is not bound to the current build, and it has no registered fee-list source. The quickest is an independent qualification of its fee reader by S3-FieldConfig-2, which wrote the 42 session fees already live. Nothing is withdrawn at either university.
+
+### Academic entry — exact matrix withdrawal verification
+26 Dec 2026, 22:58:28 AEDT · AE Wollongong: exact wrong-country Shahadat Al-Thanawiya NP matrix IDs verified inactive on COORD-S1 receipts 457577/457579/457598 at 22:28:50 AEDT. Correct six active NP Proficiency Certificate 60/63/70/73/80/85% retained; separate SLC 2.3 unverified remains held, no inference or restore. India/global not in withdrawal scope; no course AE change (191 broad/194 strict gaps). Release 262 restore HOLD applies: no second use or restore until fix LIVE; refresh queued, consumer read not yet proved. Lesson: row-level withdrawal preserves valid same-country siblings; wrong foundation/diploma route is not the Nepal bachelor's score.
+Sheet Wollongong entry 2027 J1594:K1596, Wollongong 2027 K6 and Field Configuration AU53 G51 8/8 read back. This lane made no production mutation.
+
+- RESULT · S1-UniAdmit · 26 Dec 2026, 23:13 AEDT · **Wollongong 078366C, 079632D and 092063A: doubled fees taken down, left empty (COORD-S1 22:46, rule 4).** I looked for one amount on each course's own pages first:
+
+  | CRICOS | Own pages | Withdrawn | Receipt |
+  |---|---|---|---|
+  | 078366C | d59af6ff and 32cddca9 print the code and no fee | 51,696 | 457649 |
+  | 079632D | 754bb7a8 prints neither the code nor a fee | 37,248 | 457647 |
+  | 092063A | eight research areas print the code: Education (02af1d3b) 18,264, Psychology, Geography and Health 23,208 | 36,528 | 457648 |
+
+  - The website and Zoho now show the CRICOS total for these three (91,104, 139,200 and 182,208).
+  - **For S3-FieldConfig-2, with v26:** 092063A is bound to its Education page, so the fee reader would write 18,264 for the whole code. Leave 092063A out of the reader's fee scope.
+  - Items 906, 907 and 908 stay open until the delegated route is LIVE.
+  - 105701J (23,064 per session) goes with the 123, once v26 is qualified.
+
+## S3-FieldConfig-AE · 27 Dec 2026, 09:01:17 AEDT · shared UOW current signed entry delta
+- READER-STATUS/coverage: university 191 broad gaps; national broad 11,181 active, 5,616 missing and 5,565 covered, 53 reason ledger rows complete; no academic_entry active pointer. Shared job d7564374-8627-44ec-835c-764ab6d7e1d2 contains 123 distinct current signed page_text copies; 80 distinct active selected pins join exact current coverage course (all hashes equal; 79 no active AER and one retained), 43 not selected; never assign a source to an unproved registration. 77 own singleton printed CRICOS, 2027 international URL and exact bounded Entry Requirements → English Language Requirements blocks (29 distinct block texts); no India/Nepal named qualification threshold in those blocks. No inferred national equivalence. Global signed prerequisites, alternatives, assumed/recommended studies, research pathway and merit wording held separately, never admitted from plain text. 085500K old handbook own code but no bounded entry block; 091520M 120006G no own code/non-selected intl URL, latter one active row preserved. 
+- Exact selected manifest (all evidence hashes verified, rows from d7564374). The 77 have zero active AER; 085500K and 091520M also zero, 120006G one existing. Entry register global column G keeps signed bounded whole block verbatim for all 77, India and Nepal explicitly unproved separately. 
+
+| CRICOS | Registration UUID | Selected evidence | SHA-256 prefix | Outcome |
+|---|---|---|---|---|
+| 002936B | 4a568bbd-7dc4-4937-b23a-ddecf219dcea | 3de52dfa-c9e6-4206-a466-700f27490fee | a36d79d546632e5a | B6: own signed entry block |
+| 003002G | ac53ab23-15fa-4676-a4dc-eb4a7fe8f4e7 | 36306d98-b9cb-44c0-bca8-e5ed7380cc26 | 98d65492afc1991a | B6: own signed entry block |
+| 012087M | b741c0ca-4fd0-4280-95b1-483e9a1fd707 | 09ecc9c0-bed1-41cb-be68-a13fd17f09b4 | 585794278fe4a314 | B6: own signed entry block |
+| 012088K | f18ae065-b530-481d-85e8-e87e75b68956 | 1fc5e308-baa9-45a2-a2f1-de0143754782 | c62f6237cfe771bc | B6: own signed entry block |
+| 017740B | 56397e8b-24bd-4b58-a322-bdc10acaf441 | b392d578-01de-458f-94ce-d7c70e5f80e2 | 43d7296886733c86 | B6: own signed entry block |
+| 020206J | cac965a7-eb18-4c26-a8e8-b9b9928f84ce | 93d67e85-111e-4c43-be15-86649483ab9b | e8f5c134b6456d0b | B6: own signed entry block |
+| 027467J | 0dbcc977-01b3-4af7-9140-e414e8b02ad8 | 830e8e5f-9d01-4169-99b3-cc13957ded1a | c0827da643db2d59 | B6: own signed entry block |
+| 036040F | b871abe9-f044-4f2b-bd14-e57b95912924 | 56f7d298-6b89-4340-8365-76175e19dbc0 | 771b2fb2ed8c63e3 | B6: own signed entry block |
+| 048495J | cc6e6066-c8db-4988-8f94-a7d1ccc4e606 | f3fb60ad-e7f1-4f6d-9a04-91ba2f7787cc | 7327fe9d643e43ab | B6: own signed entry block |
+| 051350M | b2e1e6e9-7639-4b3c-8b0d-a4ce6f6c333a | 57ea819b-5466-4b60-bde6-ae9ded52b441 | 72579b8f7754327f | B6: own signed entry block |
+| 061445K | b294cf63-f583-4820-bb36-8914c015cee0 | 4dc2db86-f83a-414d-b517-3b236fc5a2b7 | bd9251a9e626e6fa | B6: own signed entry block |
+| 064122E | 96824dba-24bc-461a-b38e-c4364440d8fb | 5e7b3871-bd50-4b2d-9b3f-27d7ea180989 | d0c2c1897bee0f77 | B6: own signed entry block |
+| 067176M | 57a617ef-7c50-4c22-bb12-d435e61eb804 | 3f3def48-aea4-43ef-b572-aa5e375a0310 | b036c52418630ef5 | B6: own signed entry block |
+| 068542G | 36612d82-0fca-4c96-825b-d9f0ed445058 | 7cdc6687-fd8e-4bd4-82a0-f36b9252abf8 | a4130fd390767894 | B6: own signed entry block |
+| 068718M | c25610c8-1e34-4368-b7d5-03e10290dfc3 | 41eb0d7a-e47e-44b9-b626-100ff199285c | c7a74258ff005610 | B6: own signed entry block |
+| 072793K | 22cb95ac-37fb-4b8d-a862-45cb42bf6e95 | 6afe9ef0-ea71-4298-9041-d44016e0582a | 80c681c706d5b25e | B6: own signed entry block |
+| 072845C | 3100c159-86ad-4a3f-b8a4-fe5285f35333 | accba42a-9252-4ac0-a848-67c6e1214059 | 1117ccf0ef7349dc | B6: own signed entry block |
+| 072905G | e473d535-aed8-4032-8d95-c63ea834bd69 | 8d7f2d01-9662-4e7c-9399-8cf4fda80202 | e09156d013173c49 | B6: own signed entry block |
+| 074738A | b7b69aa7-f881-41ce-9932-0fa071b59cd2 | 6cc5da5c-d200-4944-9760-9503052deaa5 | e9aee4324c3a17b0 | B6: own signed entry block |
+| 075271A | 1425a236-a97e-4c09-ae06-607a907e6022 | fdb1c93b-ef6a-4881-8053-5385f603b14e | 96b93189efb1c820 | B6: own signed entry block |
+| 080833G | 93ce43fe-6697-431e-9aff-03bce1aee64f | febfa4e1-6248-43ba-ac1d-439556458e7a | 9b862c894e1cbbd0 | B6: own signed entry block |
+| 080834F | db836517-5fdb-4d7e-b8cc-ef0af6fff3b5 | 795fb0b8-845d-430a-8c8c-ac38b0de12ac | 21cc3a1f59a6dcff | B6: own signed entry block |
+| 081143C | 6b418e84-ae68-4702-8e5a-537fe28fb1fe | c985c7f7-69ad-4956-9715-0b4fdb25f836 | e516322ace77ee4e | B6: own signed entry block |
+| 081145A | f9efae97-8d22-4b51-a5e5-0f10f4955c9e | 9943d50a-7d11-4f09-a8e0-60974328efb0 | f0154755da8f5b39 | B6: own signed entry block |
+| 083033D | 71e4a2d3-a6b3-427f-afd0-e3484c8f5c4e | 0dcd52f9-89fa-4bc1-928e-e9d0020d641d | 9565ea08a3ab2f62 | B6: own signed entry block |
+| 083034C | a0fb48d6-57f8-4107-9195-334c8af9b46f | fbb2b3c3-7cb7-49ed-af25-f11f796cf7fe | ecf2f8c9dcf7758f | B6: own signed entry block |
+| 083341C | a2871812-0a45-4119-b915-672df60580d9 | 00938e99-8a44-441c-8c7e-11214617db3f | 939c7801f16969fa | B6: own signed entry block |
+| 083344M | 5ec5fb88-e729-4d7a-9789-c3ee05036548 | 60358089-3ee6-4153-8bba-ac2b5c42b288 | 7a97c805230fe06e | B6: own signed entry block |
+| 083348G | aa9f2e45-47a8-40ee-bf1c-179834217676 | 3e6b38f0-0901-4489-b6ef-28d5da53ff95 | 764b3b8cddca87e5 | B6: own signed entry block |
+| 083349F | 068346df-e62a-4eaa-ae67-4bd45b63e7e5 | cce830a0-f872-4ec8-b74c-0a556679c3df | d48fa37232ec2ee0 | B6: own signed entry block |
+| 083840F | b2ed0374-0da3-41fd-944a-02879c806c43 | bad8d3b5-1d53-4945-9b8d-c6a0d328a01d | b47b6100e0f5aecf | B6: own signed entry block |
+| 083844B | d23164bd-50d4-445f-9388-3b949e69fb7c | 546de069-6a91-4e8e-9fb9-e4da6fd21a78 | 7ea348b008368a54 | B6: own signed entry block |
+| 084845D | 2d427c9d-c391-4cd4-b361-6248af9ca180 | 59964196-1e75-4379-8609-a4e8352748ac | 01a36c1e780e3c14 | B6: own signed entry block |
+| 084857M | d5e81fce-15fd-4e3f-b7ba-f4667d208dc2 | f176fa0d-f5a2-4ca6-9888-d98578636648 | 79f99559598ea933 | B6: own signed entry block |
+| 084858K | 8467589e-e954-4231-8780-5a4fde23a132 | ac9b6644-b43c-4049-a0d4-15045e69d3ed | 9deff0c52e61b826 | B6: own signed entry block |
+| 085261J | e9499f95-03b8-4176-9369-689ba83aa6a6 | 38552e1c-0c59-4cd3-a6c7-9f58bb05cd8e | 5b55c8ac652ed647 | B6: own signed entry block |
+| 085500K | d931f566-fff6-437e-9023-84a6b53aa803 | 010696f4-b16c-40e6-9c83-f1dcc18f303b | e0516c542156add7 | source edition/section hold |
+| 086228B | 61e0cc10-cd1b-4221-b95d-6fdaee7a584f | 0ab7c30f-2c9a-467b-81f0-da11d124d621 | 771448f3848b61f1 | B6: own signed entry block |
+| 087633C | ca1bb9d7-393b-4bcf-b649-62adb1c55e10 | 77565594-50ef-48a2-bd8f-f0082a5464d8 | de33ba7c49fe6592 | B6: own signed entry block |
+| 087635A | f31d985c-6aad-4e8c-b8df-30c0597687c6 | 976fdb1b-ef98-4e5c-95d0-aa6504664b88 | 3df22625267cd893 | B6: own signed entry block |
+| 087636M | e4bceedb-51a2-4591-bfaf-70874f6f9738 | 8bad0b67-1cd1-4bf8-826e-bb24b656a8e7 | a0dbbc8291903295 | B6: own signed entry block |
+| 087638J | 7003725b-3dd6-4b33-a522-d105891593c3 | 8289936f-efbb-4e29-a453-5420574a1704 | cc4fc01916d6c717 | B6: own signed entry block |
+| 087639G | ccd2729e-40dd-4608-9d9c-408e0d53b37d | 248010f8-1c71-49fb-8077-fe8b9049aaf7 | 99a9ce7d48685fdc | B6: own signed entry block |
+| 087688K | 7ebc3fa6-8611-43d0-be78-a37a041ab88b | 64f59024-09f7-4394-84f0-a00fc5b4fd60 | 21884d65d3be26c0 | B6: own signed entry block |
+| 091520M | 9037a0d5-7775-4fa2-99b4-3398c39364fd | 8b8ef11f-4b2b-430e-8b00-47dad2e0a83c | 090d3314ea31a5d4 | identity hold |
+| 092683F | 78e86f44-0d61-4986-ad31-709ed7a0200e | a596afe2-1424-4f7f-9bcf-9396a9857ff9 | 058e945db6995173 | B6: own signed entry block |
+| 094209E | d50c0d68-658a-454b-95a9-b3b08b8aae87 | 194ae3aa-842a-4c84-ae89-f629ffa2532e | 733ba23bdede91d9 | B6: own signed entry block |
+| 094210A | 693e6d8e-019f-4a1d-8a4d-29d0e040336c | 95c233d5-8eca-4da4-b31c-d33ad105bdb7 | ce029092e5c0e7a8 | B6: own signed entry block |
+| 094212K | 1dde8dcc-45f4-497b-be2f-9d8515c8934c | a6db69ec-ec15-4a66-9bd7-65c1db2308ab | 87ea35014f4c0d36 | B6: own signed entry block |
+| 094213J | 12d2002c-f9cd-42cb-afb5-8cb7ff4cabc5 | 1f6882ff-bcd5-46f9-970e-05cdf61cead4 | 7e964a533ca40fe8 | B6: own signed entry block |
+| 094215G | 3de74d21-6328-492b-8fc5-0d730a38ae1d | 9daedb13-e087-4d51-8267-3d1e094765d4 | 4f50de0361c9e7cb | B6: own signed entry block |
+| 094218D | 091d37a2-eaaa-4789-a7ce-0d73886795f9 | fe1f27ea-a1e6-449e-bd1a-78fca11c1f6a | 12aa7b6203094217 | B6: own signed entry block |
+| 094535B | 7b74ee69-756d-40a4-8436-7d504a76d925 | 8519afff-fa20-4388-b20d-cf4cd244dfc7 | da0d7e7cff75a988 | B6: own signed entry block |
+| 094537M | 2d6cb167-da80-40ff-8717-5e0026d2c6bf | f17b0b53-21b4-4360-880b-7652cd633729 | 25e286ecaaf96730 | B6: own signed entry block |
+| 094540E | b12e3175-a8e4-4d6b-af2a-dd72d2381d69 | d6a61665-192d-4828-ae09-e35d3ac2ff48 | ac76d0e84637f662 | B6: own signed entry block |
+| 094750F | 2c3fec18-d3b8-454e-b328-c46fcbab5205 | c44ac9c2-bc96-482b-b649-ebde4474ad18 | 4c12b789409c1aba | B6: own signed entry block |
+| 094791G | 54086b61-f45c-45b6-bdc1-e8587b2e5134 | c3f983f4-ac05-4646-bcd7-6f69297a496b | 88b0a3c5a34ea6d5 | B6: own signed entry block |
+| 094799M | 97a2eec3-aa5b-42a6-b930-17bf5b844e92 | ad1df475-0a01-4a0e-aa54-c9fbd2a8fde1 | 45336c2ccc8c7f70 | B6: own signed entry block |
+| 097263G | 683cf538-1d32-43ab-b013-3d5e7c94de7e | cff1f94d-36ba-4d08-b81b-ec57cb24d020 | 2108859345370a1e | B6: own signed entry block |
+| 097264G | f58ddd30-9f05-40a6-a3c2-c3bdadc1479d | 9b5bd991-b86b-49e4-9a9c-fdcdaa7182b6 | 22ea0cfcf7c55700 | B6: own signed entry block |
+| 099429G | f7b8ce81-8c6f-4d4c-8f9f-34502c28b2e0 | b15d39ec-cd94-4959-8337-25b802e04120 | 70a852e55837191e | B6: own signed entry block |
+| 102881B | 67d32f80-4a82-4724-b5a1-9c72b46c73af | 2cf592fa-9bf8-4f60-aabb-9f1b0aed2d79 | 219d2e8e4d647202 | B6: own signed entry block |
+| 102887G | 31567371-de35-4d30-ae9a-37ec166345fa | e608c7d1-a5b7-47c7-b34d-bc4d71434a72 | 6bcf96dc5e16ab8a | B6: own signed entry block |
+| 103036J | 794235ef-8d89-40e3-aaf1-41b4175fecae | 46873acf-88c5-4fa2-9b12-fea52f608d0c | 5ae3d203d847f724 | B6: own signed entry block |
+| 103037H | e3c208c1-0eeb-4599-8450-75fe76a8ea45 | 0e02b51c-cea7-49f6-a467-7a37e61f17f3 | 34ac3bd0d755edd3 | B6: own signed entry block |
+| 108454F | ddcf0492-2098-453d-b741-34054fe824bc | f37c9d92-954a-48f3-9ca2-79268e1cad79 | 1d7613fb41e28953 | B6: own signed entry block |
+| 109392G | f6a613bd-3de9-48b5-ab06-ae56e3b685f0 | 729603f7-e7c6-4a42-ade4-bcc7e4ed8f6f | 35f4315757d907ed | B6: own signed entry block |
+| 111163B | c7abb7e1-9fc6-4efd-9a62-e5c6e9876627 | 5b9a76a1-fa0e-4b6f-bba4-a26699835dbd | 6d6648f3f7ea1419 | B6: own signed entry block |
+| 113433B | 593b4fac-50a3-4cc0-9e46-e364bf82db71 | fcbb56d2-433d-4385-be1c-a9916756c614 | e3a3bd9ede0bb4cc | B6: own signed entry block |
+| 115436E | 64f12444-64fa-4014-82aa-863ecc7ab924 | 86f4e7e3-aec5-44cd-9246-fa4ae890b593 | 21f8832f9a12dc45 | B6: own signed entry block |
+| 115527B | 675e8b87-b75e-4c13-8ff0-5ee66bc5b103 | 95268df0-bfac-4e58-a6b2-cc7e043b9bf2 | e74012c924ab78ae | B6: own signed entry block |
+| 116820M | d8e36161-2884-41b6-9ff4-40af5fb84be5 | e9a47a33-ae5c-4d3c-a181-0f20e5ed279a | 5dea2de6c503b700 | B6: own signed entry block |
+| 117997M | 7d70f93f-f73d-4d02-93e5-62a951dac2e1 | 6b40da51-1c86-4caa-8055-9c766d86fc90 | 2b4b1f1e13846b03 | B6: own signed entry block |
+| 118191H | 33e1769f-b8e2-4161-82f3-254262af774c | c94b1226-241f-42ef-9392-d5fb014201cd | 0e81da13c1c9531a | B6: own signed entry block |
+| 118192G | 28cb9895-9643-4005-99ed-86fbf80d65a6 | 1b88cb76-389e-4c76-ade2-644ea3981d37 | 1f31c6534eae23ae | B6: own signed entry block |
+| 118530E | 8c2cdffd-4840-4473-a21d-f86db336028b | 330115a7-159a-4844-a657-f9fefd8aa88c | a68df2c633623f0c | B6: own signed entry block |
+| 118533B | 115b96f3-c95f-4970-af58-b318a9a019bf | d3c0e115-747b-4ab6-be5f-86a0fb8bf97a | 578ce44a6984a4d6 | B6: own signed entry block |
+| 118536K | e8c6e60f-014a-4b44-b440-cf9aa6336453 | b3ba8a2d-e75c-43c1-9e10-5d7b580ea1c4 | 5d63bc5ab8b9b576 | B6: own signed entry block |
+| 118537J | 5a49a5a7-fc65-4569-8548-24e9db4341d5 | 1ce3a7cb-5f5b-4bfb-a3de-b751aad6b9eb | 015ec8a1876ca781 | B6: own signed entry block |
+| 120006G | c37e615c-efae-4432-8870-f093f55d100a | aa9671e7-bb95-45de-8bb4-615e3bf462a3 | 7794cda8197e9427 | retained identity hold |
+
+- 41 equivalent-13-year schooling required-score referrals are not printed scores; individual Maths prerequisites remain distinct from assumed/recommended knowledge, not global general grade. E.g. 017740B 50% Honours OR bachelor+GC OR bachelor + appropriate experience, 067176M Physics 65% OR any degree with specified prior physics/maths 75%, 109392G multiple public health prior degree/WAM alternatives, 094540E one year social science content plus acceptable prior degree within ten years OR relevant current experience if older; preserve clause group. HDR research proposals/merit not direct national boards. Existing R256 Nepal provider wrong-label withdrawal remains separate; no replay or restoration. All gaps previously recorded owner/reason; this delta narrows source evidence for 77 but cannot qualify or write typed case. 
+- Sheet Wollongong entry 2027 A1597:L1836 (240 scope rows) and Field Configuration AU53 G51; exact values all 240, prior row and WRAP confirmed, no visual render. No own capture or read submission, no draft, switch, admission or gain. 
+

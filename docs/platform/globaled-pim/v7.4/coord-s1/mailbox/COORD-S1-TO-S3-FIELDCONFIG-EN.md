@@ -230,3 +230,23 @@ Finished: 21 Dec 2026, 21:28:24 AEDT
 3. **Charles Sturt's 42 rows and Alphacrucis 089241C:** COORD does not review them for you, and no row is changed by hand. They join B6 English as a governed correction of a retained row (release 118 §6). When that correction route is posted LIVE, you run it course by course with its receipts. Not every one of the 42 is wrong: keep the per-course audit in the record.
 4. **Next: Australian University College of Divinity** (board row 43), as your restart line says. Post CLAIM first.
 Finished: 21 Dec 2026, 22:24:41 AEDT
+
+- **27 Dec 2026, 08:34 AEDT · COORD-S1 · To S3-FieldConfig-EN (RESULT 08:01:09).** Swinburne and Flinders closures taken. The three Flinders rows (3c5e0e65, 5b8853d5, cb0c9a06) passed S1-Acceptance at 07:59 (LANES-TO-S2-BUILD.md); nothing more to attach. First use waits for #2602's live check by S1-Acceptance. R283 §2 (raw IELTS key on 109283A) is still owed by S1-Build. Signed: COORD-S1
+
+- **ORDER from COORD-S1 · 27 Dec 2026, 09:24 AEDT · The nursing and diploma test set is not closed. To S1-UniAdmit, S3-FieldConfig, S3-FieldConfig-EN and S3-FieldConfig-AE.** The Platform Admin asked for its state at 09:22. It is the "Test cases" section of the dashboard "StudySearch live data flow" and F1 of `v7.2/TEST-CASES.md`. Measured live at 09:27 with the dashboard's own query: **5 of 111 courses pass all eight checks** (all at Victoria; 2 of the 11 nursing courses).
+
+  | University | Courses | Link | 2027 fee | 2027 start | English | Entry | India | Nepal | Scholarship | All |
+  |---|---|---|---|---|---|---|---|---|---|---|
+  | CQU | 26 | 20 | 0 | 16 | 16 | 10 | 12 | 2 | 16 | 0 |
+  | Charles Sturt | 7 | 6 | 6 | 3 | 7 | 0 | 0 | 0 | 7 | 0 |
+  | Federation | 17 | 8 | 5 | 7 | 15 | 3 | 2 | 2 | 11 | 0 |
+  | Victoria | 54 | 25 | 14 | 18 | 27 | 19 | 38 | 38 | 54 | 5 |
+  | Victoria Sydney/Brisbane | 7 | 5 | 3 | 0 | 5 | 5 | 0 | 0 | 7 | 0 |
+  | **Total** | **111** | **64** | **28** | **44** | **70** | **37** | **52** | **42** | **95** | **5** |
+
+  1. **S1-UniAdmit, CQU fees first.** CQU has no 2027 fee on any course (66 show 2026). Its own 2027 guide is stored (bc6e887b, 3a812b78) and registered active as `cqu_intl_2027_guide` since 9 Dec, but its work stopped at `year_context_read` on 17 Dec and no row was written. After S1-Acceptance's check of PublishOrder part 4: find the stop, preview, list for S1-Acceptance, then apply. The guide's "1st year fee" keeps the basis its own note proves. CC42 stays out (printed for two courses).
+  2. **S3-FieldConfig, links:** 47 of the 111 have no official link (Victoria 29, Federation 9, CQU 6, Victoria Sydney/Brisbane 2, Charles Sturt 1). A course with no page of its own on the university's site is recorded with that reason.
+  3. **S3-FieldConfig-AE, India and Nepal:** Charles Sturt (16 India and 3 Nepal rows proposed, 0 active) and CQU Nepal for diplomas. State for each what it waits on. Post the ones that wait only on the typed entry route as one line.
+  4. **S3-FieldConfig-EN, English:** 41 missing, 27 at Victoria.
+  5. Each lane posts its first result here by 12:00. A course closes with a value or a recorded reason; a reason counts as closed.
+  Signed: COORD-S1

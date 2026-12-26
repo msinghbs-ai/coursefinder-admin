@@ -72,3 +72,6 @@ Admin repo `msinghbs-ai/coursefinder-admin`, branch main, folder `docs/platform/
 - Needs Platform Admin: <only what MANDATE-V743 §4 lists, or "nothing">
 Finished: DD MMM YYYY, HH:mm:ss AEDT
 ```
+
+## Amendment, 26 Dec 2026, 22:44 (Platform Admin, verbatim in V743-DECISION-AUTHORITY.md)
+COORD-S1 decides Layer 4 items and data questions by the platform's rules and logs each one as its own, with evidence and reverse. They are not sent to the Platform Admin. He reviews later if someone reports a gap or asks for a correction. Only these still go to him: something only his account, sign-in or settings can do, spend beyond the plans, the frozen API, an irreversible deletion, or a privacy or security change.

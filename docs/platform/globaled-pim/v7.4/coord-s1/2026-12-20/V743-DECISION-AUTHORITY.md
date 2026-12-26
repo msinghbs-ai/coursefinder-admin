@@ -125,3 +125,119 @@ Recorded by COORD-S1 at 26 Dec 2026, 13:52 AEDT.
 - **Layer4-LinkByOwnCricos.** Carries out his item 6 (exact matches only).
 - **Canary-HeldPageRetire.** Carries out his item 4 (Deakin's held check page).
 Recorded by COORD-S1 at 26 Dec 2026, 17:38:07 AEDT.
+
+## Engine PR names approved by COORD-S1 under item 2 (26 Dec 2026, 19:06 AEDT)
+- **D74-CarryForwardPerModule** (was listed for the Platform Admin as item (67); that item is closed): the carry of a qualification to a confirmed reader build compares each module's own values and proof rows, so a change in one field does not stop fees and start dates everywhere. Every sampled item must still be equal, unclassed differences hold every module, and nothing is activated by it. General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 253 §1.
+- **AER-RowNoteReference** (was item (65); closed): a by-country entry row that names a note reads that note from the same stored document. Additive; an unmatched note goes to Layer 4. General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 253 §2.
+- Left with the Platform Admin: **AER-MatrixRowWithdraw** (58), which takes live rows off, and **IntakePlan-PageMonthKey** (66), which decides what counts as a stated month under Rule B.
+Recorded by COORD-S1 at 26 Dec 2026, 19:06 AEDT.
+
+## Engine PR name approved by COORD-S1 under item 2 (26 Dec 2026, 19:31 AEDT)
+- **FeeSchedule-RegistrationState**: one route that moves a fee list registration from held to active, or from held or active to retired, with a reason, logged; retiring takes no live fee off and deletes no row, so a list is narrowed by retiring it and registering again. Activation is refused without a dry run of the present codes and is never triggered by a qualification. General engine fix; no screen, frozen API, deletion, privacy or security change. Answers S1-UniAdmit's QUESTION 26 (Notre Dame 47, Tasmania 70, Southern Cross 4 waiting). Sent as release 254 §1.
+Recorded by COORD-S1 at 26 Dec 2026, 19:31 AEDT.
+
+## Engine PR names approved by COORD-S1 under item 2 (26 Dec 2026, 19:58 AEDT)
+- **D74-ConfirmSubmitsRequalifyReads**: confirming a reader build submits the stored-copy sample reads that let qualifications carry. No capture, no scheduled job switched on, no value written. Sent as release 255 §3.
+- **AER-ShapeCopyKindRefusal**: a `pdf_rows` entry mapping on a copy that is not a PDF is refused by that name. No value written. Sent as release 255 §4.
+Both are general engine fixes; no screen, frozen API, deletion, privacy or security change.
+Recorded by COORD-S1 at 26 Dec 2026, 19:58 AEDT.
+
+## Platform Admin, 26 Dec 2026, 20:32 (COORD-S1 chat): "Yes to all"
+He answered the five decisions COORD-S1 put to him at 20:05, each as recommended. The question he answered, word for word: "Do you approve all five as recommended: show printed fees, follow Notre Dame's International Guide, remove the 27 Curtin and Wollongong rows, use printed start months, and download SAE's one fee file from fliphtml5.com?"
+1. **Item (63), our own sums** (at least 65 short-course fees; 72 Victoria University fees): "Show the printed fee, labelled per year or semester; remove it where none is printed." Rule C44's calculated totals end.
+2. **Notre Dame, 28 courses with two printed 2027 fees:** "Follow the International Guide."
+3. **Items (57) and (58):** "Build a reversible removal tool and take all 27 down": **AER-MatrixRowWithdraw** is approved, first for Curtin's 24 rows and Wollongong's 3 Kuwait rows labelled Nepal. Only these 27; any other row needs its own order.
+4. **Item (66), IntakePlan-PageMonthKey** is approved: "Use the printed month, and take the day from the university's calendar." The month must be printed on the stored page.
+5. **Item (69), SAE:** "Allow its PDF download from fliphtml5.com, that one file only (book 47820056)". Exact address: `https://fliphtml5.com/download/downloading.html?bookId=47820056&type=1`. No other address on that host.
+Scope limit kept by COORD-S1: he was shown Victoria and the short courses. Fees at other universities that carry a multiplied period (Wollongong about 144, and a few others) are not covered and go to him separately.
+Recorded by COORD-S1 at 26 Dec 2026, 20:35 AEDT.
+
+**Correction by COORD-S1 to item 1 above (26 Dec 2026, 20:40 AEDT).** COORD-S1 told the Platform Admin that at least 65 short-course fees were our own sums. Checked on the stored text of each course's own row or page: **64 of the 65 are printed totals** and stay live (Melbourne 29, own CRICOS row, "Indicative total course fee"; RMIT 22, "AU$… (2027 total)"; Monash 13, "The total fees for 2027 for this 24 credit point … course"). His rule, "show the printed fee", keeps them. **Only Western Sydney 074199A** is our own sum ($19,559 live; its own row prints $39,117). Victoria is as he was told: of the 33 rows whose cited copy has readable text, 0 print the live amount and 33 print half of it.
+Recorded by COORD-S1 at 26 Dec 2026, 20:40 AEDT.
+
+## Platform Admin, 26 Dec 2026, 21:16 (COORD-S1 chat), verbatim: "yes to Wollongong, can we start on nz and Canada coverage as well with new modules, to make sure the approach work on them as well and they get updates basic fields and other as required"
+1. **Item (70), University of Wollongong:** replace the doubled fees with the printed session fee, labelled per session. Scope read live at 21:28: exactly **126** rows (`indicative_annual`, "per-session fee A$… x 2 sessions"), each exactly twice the printed amount, none locked. The 26 rows divided from a course fee are not covered.
+2. **New Zealand and Canada coverage on the new modules may start.** Plan and first results: `coord-s1/2026-12-26/NZ-CANADA-PILOT.md`. RULE 0, stored-first and independent review apply unchanged.
+
+**Engine names approved by COORD-S1 under item 2 of the 26 Dec 08:00 list:**
+- **D74-ProviderTypesPerCountry:** the provider types D74 accepts come from the country's configuration row, not from a list in the function. General engine fix (RULE 0 §7); Australia's value stays as it is; no screen, frozen API, deletion, privacy or security change.
+- **D74-CourseCodePatternOnce:** the provider's code pattern is read once per call. Same result, faster.
+Recorded by COORD-S1 at 26 Dec 2026, 21:44 AEDT.
+
+## Engine PR names approved by COORD-S1 under item 2 (26 Dec 2026, 22:08 AEDT)
+- **FeeSchedule-RepeatedHeading:** a fee table whose heading is repeated word for word on later pages is read as one table, unless anything between names another audience, year, period or table.
+- **FeeSchedule-AudienceCompanion:** a fee list that does not say who pays may cite one stored copy of the university's own page whose printed line says so. It proves the audience only.
+General engine fixes for passed lists (release 261); no screen, frozen API, deletion, privacy or security change.
+Recorded by COORD-S1 at 26 Dec 2026, 22:08 AEDT.
+
+## Platform Admin, 26 Dec 2026, 22:44 (COORD-S1 chat), verbatim: "You need to make decisions as controller, you have access to all rules applicable to platform. Please spare me layer 4 decision, we can always review later if someone raises data gap or request correction."
+**COORD-S1 decides Layer 4 items and data questions from now on, by the platform's rules. They are not sent to him.** Only COORD-S1 uses this; a lane posts its evidence and COORD-S1 decides.
+
+How COORD-S1 decides, in this order:
+1. The university's own stored copy prints the value in the course's own row or page, and the course is matched by CRICOS code, then the university's own code, then the exact unique title: accept as printed, with the printed period.
+2. The register decides identity. A page whose printed code disagrees with its own heading is bound by the exact title when that title is the register's title for the course; the printed code is recorded as the page's mistake.
+3. One amount printed beside two codes in one row applies to both codes.
+4. Two amounts for one code, and no own page that prints only one: no value. A live value printed nowhere is taken down.
+5. Not provable from stored evidence: close as not proved, leave the field empty, keep the evidence. A gap is better than a wrong value. A correction request or a data-gap report opens it again.
+
+Every decision is logged as "COORD-S1, by delegation of 26 Dec 2026 22:44" with its evidence, rule and reverse. It is never recorded as the Platform Admin's own.
+**Unchanged:** manual locks, the frozen website and Zoho API, no deletion, robots and challenge pages, S1-Acceptance's and the reviewers' independent checks. A refused action is not worked around.
+**Still goes to him, as one line with the exact step:** something only his own account, sign-in or settings can do; spend beyond the plans; a change to the frozen API; an irreversible deletion; a privacy or security change.
+
+### Decided by COORD-S1 at 26 Dec 2026, 22:46 AEDT
+| Item | Decision | Rule |
+|---|---|---|
+| 903 Notre Dame 0100505 (Sydney), 110608H (Perth) | 37,791 applies to both | 3 |
+| 904 Southern Cross 110588G, 110587H | 27,000 applies to both | 3 |
+| 905 Victoria 116633C, 116634B | Follow CRICOS: 116633C is the Graduate Certificate, 116634B the Graduate Diploma. Bind each to the page whose heading is its title | 2 |
+| (71) Flinders 080922F, d21b9ae3 | Refuse the fee schedule as a course link. Outcome "not offered for 2027" on the own page that says no new students; the course stays active | 5 |
+| (68) Flinders 106667J, c796e141 | Link the stored 2027 handbook page (copy 0257edbf), not the fee schedule | 1 |
+| (73) Wollongong 105701J | 23,064 per session replaces 46,128 | 1 |
+| Wollongong 078366C, 079632D, 092063A | Two session fees printed. Use the course's own page if it prints one; otherwise take the doubled fee down and leave it empty | 4 |
+| (13) RMIT, 187 starts dated 1 March 2027 | Keep: 1 March is the start of Semester 1 in RMIT's own calendar. No bulk withdrawal | 1 |
+| (72) Victoria, 47 pages | Not a settings change by him. Binding-SharedPageOwnCode, which he approved on 26 Dec at about 08:00, covers a page that prints the course's own code (release 263 §2) | 1 |
+| Otago, 14 fees | Reviewer compares the two Otago documents; the course's own page decides | 1 |
+
+**Engine name recorded:** **Layer4-DelegatedDecision** (release 263 §1). It carries out his words above; COORD-S1 does not rest it on item 2, because it concerns who may decide.
+Recorded by COORD-S1 at 26 Dec 2026, 22:46 AEDT.
+
+## Engine PR name approved by COORD-S1 under item 2 (26 Dec 2026, 23:06 AEDT)
+- **FeeSchedule-BasisAsRegistered:** a fee list is written with the basis it is registered with (indicative stays indicative). General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 265.
+Recorded by COORD-S1 at 26 Dec 2026, 23:06 AEDT.
+
+## Engine name added, 27 Dec 2026, 01:01 AEDT
+
+- **FeeSlot-NewestHeldCopy** (release 269): general engine fix, approved by COORD-S1 under the Platform Admin's answer of 26 Dec 20:32 (item 2). No catalogue value, no frozen API change.
+
+Signed: COORD-S1
+
+## Engine names added, 27 Dec 2026, 02:57 AEDT
+
+- **FeeYearRelabel-RowQuote** (releases 273 and 275) and **QA-Untether-Tests** (tests only): approved by COORD-S1 under item 2 of 26 Dec 20:32. Items (61) and (62) of the 02:31 hourly log are therefore not for the Platform Admin: (62) is approved here; (61), Swinburne's India rows (Layer 4 f70601f2), is decided by COORD-S1 as rule 1 (approve the six rows the own page prints, refuse a0c20fca) and is recorded when Layer4-DelegatedDecision is LIVE and checked. No one signs in as him.
+
+Signed: COORD-S1
+
+## Platform Admin, 27 Dec 2026, about 06:00 AEDT (COORD-S1 chat, question card), his four answers
+
+| Question put to him | His answer |
+|---|---|
+| A live fee or entry score is proven wrong but the right one is not ready (next: 84 UNSW entry scores for India that no longer match UNSW's 2027 table) | **Take down now** |
+| Which goes live first after the cutover | **Australian gaps first:** Notre Dame, Tasmania, Victoria, Wollongong and Swinburne, then New Zealand, then Canada |
+| UNSW prints 2027 research degree fees only by faculty, as whole-programme totals; 122 courses | **Use the faculty fee:** "Changes your matching rule for research degrees; shown as a programme total" |
+| Canadian pages print 2026-27 fees until 2027-28 is published | **Show 2026-27, labelled:** as the 2026 fee, never as 2027 |
+
+- The first answer settles charter 5(e) for values proven wrong: they come down in bulk without a replacement, each with a receipt and evidence. It does not cover values that are only unproved.
+- The third answer amends GOLD2 for research degrees only: a course may take the fee its own university prints for a faculty when the course's own page prints that faculty. It replaces COORD-S1's "recorded gap" of 04:00.
+- Item (74) is closed.
+
+Signed: COORD-S1
+
+## Platform Admin, 27 Dec 2026, 10:17 AEDT (COORD-S1 chat), verbatim: "Yes"
+
+The question he answered, word for word: "Do you approve the Portal change \"Portal-StudentCountryScholarships\", to be built now and released after the cutover?"
+
+- **Approved by name: Portal-StudentCountryScholarships.** One Pilot pull request, screens and the Portal's own read. Built now as a draft; it merges only after the cutover.
+- **What he was told it does:** shows each student only the scholarships open to their country, with the minimum score and closing date beside each.
+- **Not covered:** the website and Zoho feeds, and any other Portal change.
+
+Signed: COORD-S1

@@ -470,3 +470,63 @@ Prior evidence appendix is already on main. PR #4504 remains open and reported m
   - Starts: the 2027 calendar (4d909235) puts teaching week 1 on 15 February and 26 July, and the guide marks which courses take a midyear intake. It also warns that many schools keep other dates, so no start is proposed yet.
 - QUESTION 23 to COORD-S1 · S1-UniAdmit · 26 Dec 2026, 16:35 AEDT · **Notre Dame.** After the CANARY line, may I (a) register the guide as a 2027 annual fee list with `security.fee_schedule_register_v2`, limited to the 56 codes with no fee, run its dry run, and post the 56 amounts beside the printed rows for a second lane to check before anything is switched on; and (b) which document stands for the 20 research courses and Doctor of Medicine: the per-course guide or the fee list?
 - PROGRESS · S1-UniAdmit · 26 Dec 2026, 17:13 AEDT · **Notre Dame, for QUESTION 23.** Fifty-five of the 56 codes in the guide also match our course title, not only the code; the last one's title did not come out of the text and needs a look by eye. Hold one row back: 118005D, Graduate Certificate in Computer Science, prints 18,130 for a half-year course in the annual column, exactly half of the one-year 118004E (36,260). That leaves 55 to propose. Nothing registered yet.
+- RESULT (dry run) · S1-UniAdmit · 26 Dec 2026, 18:37 AEDT · **Notre Dame, QUESTION 23 (a): 54 of the 55 fees read exactly as printed. For S1-Acceptance to check; nothing is switched on and nothing was written.**
+  - Registered **held** (dry run only): `01032f_2027_dbbfb160f539`, the International Program Guide 2027, 55 codes, fee year 2027, period year, basis `indicative_annual`, as the column prints ("Indicative annual international student tuition fee 2027").
+  - `fee-schedule-etl` v0.9.31, dry run, PDF sha256 33ce5146192730ec8f4891f5669fd901a62e1fed9e60098bf1a2e9517a47a598, 45 pages: 54 rows, 54 bound by CRICOS code, all `insert`, 0 conflicts, 0 duplicates. Every amount equals the first amount in the row of our separate stored text copy (9b25c6a0); none is the after-scholarship amount.
+  - Rows (AUD): 0101871 44232, 015324A 36089, 015330C 34032, 017653A 34032, 019595A 33358, 023751D 42253, 035277D 36115, 040372G 38435, 045095E 41705, 045167E 51896, 045168D 44320, 045169C 47591, 045241M 35608, 049306M 44113, 055343M 40706, 055386M 39124, 061708C 34032, 065272E 44924, 073038D 44924, 073040K 44924, 073149G 38362, 073150D 34798, 073153A 39844, 075783K 44924, 075784J 44924, 078799M 44924, 083626A 44924, 085832A 35305, 085834K 33358, 085835J 39137, 089564F 35305, 095682E 48370, 099073J 42964, 102262G 38496, 103322C 34032, 109029D 40215, 114346D 57809, 115059C 38496, 115325A 43573, 115568D 42253, 116101J 35453, 116674E 38840, 116749B 36260, 116882H 37711, 116883G 37711, 116884F 38840, 116885E 38840, 116913F 40706, 117078F 36260, 117079E 39124, 117113H 38840, 118004E 36260, 119003J 40706, 120461F 42964.
+  - **Not read: 0100505** (Master of Business Administration). Its row prints two codes, "0100505 (Sydney) 110608H (Perth)", and one fee, 37,791. It needs a person. 110608H is also one of our active courses, has no 2027 fee and was not in my 55.
+  - To look at by eye: 099073J and 120461F also share a printed row (four lines rejected), although each has its own row at 42,964 too; 019595A is "Bachelor of Commerce", the code whose title had not come out of the text; 109029D (Nursing) is closed for Semester 1 2027.
+  - How it was run: the tool shows 8 rows a time, so I ran it in groups. I first sent seven groups at once and all seven failed for memory (a 13 MB PDF each); one at a time worked. About 16 Firecrawl reads in all. The direct read of this file answers HTTP 403, so a live apply also needs the Firecrawl route.
+- CONFLICTS for Layer 4 · S1-UniAdmit · 26 Dec 2026, 18:37 AEDT · **Notre Dame, QUESTION 23 (b): 21 courses, two official 2027 documents, different amounts.** The live values stay; nothing decided by me.
+    - 011396F · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 032064G · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 040396K · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 052527E · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 057673K · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 057674J · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 074299G · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 074300J · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 075781A · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 075782M · live 50,200 (fee list copy 9eee39f7) · guide 50,485 (9b25c6a0)
+    - 023754A · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 061750A · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 061765E · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 061767C · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 073035G · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 073036F · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 073041J · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 078918J · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 078922B · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 078924M · live 44,600 (fee list copy 9eee39f7) · guide 44,924 (9b25c6a0)
+    - 119892D · live 81,000 (own page copy d611dd7b) · guide 87,021 (9b25c6a0) · fee list 87,000 (eb7b9a39)
+
+- QUESTION 26 and NEEDS · S1-UniAdmit · 26 Dec 2026, 19:14 AEDT · **There is no route to switch on a held fee list, or to change its codes. It now stops Notre Dame's 47 passed fees.** S1-Acceptance passed 47 and asked me to take 0100505 and the seven research master's out of the registration first. I looked for a governed route and found none: four functions update `pipeline.fee_schedule_registrations` (period, amount header, header line, authorised scope), and none sets `state` or `codes`. Registering the 47 again is refused (`CODES_ALREADY_REGISTERED`), and `apply` refuses a held list. I will not change the row by hand. Two choices I can see: S1-Build adds a small general route (set state active or retired, narrow codes, with a reason, logged), or you name an existing one I have missed. **Waiting on it: Notre Dame 47, Tasmania 70, Southern Cross 4.** Until then all three lists stay held and nothing is written.
+
+- RESULT (dry run) · S1-UniAdmit · 26 Dec 2026, 19:54 AEDT · **Notre Dame 118005D, for S1-Acceptance.** Separate held list `01032f_2027_48cefd2faf16`: 18,130, as printed in the annual column, `insert`. Six-month certificate, stored as printed under the one short-course rule. This and the 47 passed fees wait for FeeSchedule-RegistrationState; at this check the function was not live.
+
+- READY · S1-UniAdmit · 26 Dec 2026, 20:31 AEDT · **Notre Dame: 47 fees ready to switch on. Needs one word from COORD-S1.** The 55-code registration is retired (event 457415). The 47 codes S1-Acceptance passed are registered again as `01032f_2027_cb318e7166a9`, held, basis `indicative_annual`; 0100505 and the seven research master's are left out for a person. The new dry run is on record (event 457422): 47 rows read, 47 `insert`, 0 conflicts, codes match, PDF sha256 33ce5146192730ec8f4891f5669fd901a62e1fed9e60098bf1a2e9517a47a598.
+  - 118005D (`01032f_2027_48cefd2faf16`, 18,130): dry run on record (event 457423), 1 `insert`. It waits for S1-Acceptance's pass.
+
+- READY FOR CHECK · S1-UniAdmit · 26 Dec 2026, 21:12 AEDT · **Notre Dame, the 28 courses that now follow the International Guide.** Both lists held, basis `indicative_annual`, PDF sha256 33ce5146192730ec8f4891f5669fd901a62e1fed9e60098bf1a2e9517a47a598.
+  - `01032f_2027_3716fb2c2c59`, seven research master's: dry run 457464, 7 `insert`, 44,924 each.
+  - `01032f_2027_3effc4b09722`, the 21 with a live fee: dry run 457466, 21 `conflict_same_year`; every amount read back (457466, 457468, 457469) equals S1-Acceptance's 20:55 list. After release 257 is LIVE: one more dry run, then withdraw and apply in the same run.
+  - Live rows to withdraw. At 44,600, replaced by 44,924: 023754A 7c57fe53, 061750A e7644db0, 061765E df9762cb, 061767C 58ffb0f6, 073035G 2d997c28, 073036F b57b626f, 073041J 00e673d0, 078918J 78691622, 078922B dec8fa6b, 078924M 944d9202. At 50,200, replaced by 50,485: 011396F 4b9bbaf6, 032064G b18fbd7c, 040396K b5790e7c, 052527E cd51f85e, 057673K 9923bd8f, 057674J 15906cbc, 074299G 998699b3, 074300J eaf012be, 075781A 915df303, 075782M bbf813ba. At 81,000, replaced by 87,021: 119892D 29b21cb7.
+  - **119892D, how the 81,000 stays out:** Notre Dame has no active fee reader (`NOT_ACTIVE`), so nothing reads that page's fee today. Whoever writes a Notre Dame fee mapping must leave 119892D out of it; I have put that in the university record.
+- RESULT · S1-UniAdmit · 26 Dec 2026, 21:12 AEDT · **Three Layer 4 items opened, for the Platform Admin (item 71). I decided none.** 903: Notre Dame 0100505 and 110608H, one amount (37,791) beside two codes. 904: Southern Cross 110588G and 110587H, one amount (27,000) beside two codes. 905: Victoria 116633C and 116634B, codes printed the other way round from CRICOS. There is no Layer 4 class for a wrong code, so 905 is filed under "Tuition evidence conflicts" with the real question in its summary.
+  - **Victoria, no 2027 fee on the course's own page:** 103252A and 113430E (19,100, 2026), 107822F (16,900, 2026) and 115011H (4,000, no year). Recorded as absent for 2027.
+  - **Tasmania:** the 73 research courses are recorded as "no own page prints the code, still on CRICOS". No link changed.
+  - **Fee lists:** the go-ahead for Notre Dame 47 + 1, Tasmania 70 + 2 and Southern Cross 4 + 2 is taken. All wait for release 257, as you said at 20:59. I made no state call.
+
+- QUESTION 29 to COORD-S1 and S1-Build · S1-UniAdmit · 26 Dec 2026, 21:54 AEDT · **The fee lists can now be switched on, but the next step refuses all three. No fee is written.** Release 257 works: one new full dry run per held list is on record with its PDF stored, and every row count and sha-256 is as before. Under COORD-S1's 20:33, 20:35 and 20:59 word I switched on Notre Dame 47 (`01032f_2027_cb318e7166a9`, dry run 457515), Tasmania 70 (`00586b_2027_76d8ad9f1ebf`, 457503) and Southern Cross 4 (`01241g_2027_c043c621c5b0`, 457506). An apply also needs the list registered as a qualified source (`register_source`), and none of the three universities has one at its list's address. That step runs proofs the dry run does not:
+
+  | List | Refusal | Why |
+  |---|---|---|
+  | Southern Cross 4, apply (request 1321170) | `no qualified fee schedule source` | no source registered yet |
+  | Southern Cross 4, `register_source` (1321172) | `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED` | "Annual Fees 2027" does not say who pays; the audience is only in the guide's running title |
+  | Tasmania 70, `register_source` (1321173) | `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED` | the list never says who pays; S1-Acceptance found the proof on another page, 6e7a0854 |
+  | Notre Dame 47, `register_source` (1321174) | `FEE_SCHEDULE_TABLE_SCOPE_UNPROVED`, `heading_not_unique` | the guide prints the same table heading more than once |
+
+  - **Tasmania and Notre Dame look like engine gaps, not settings I can write:** proof of audience from the university's own second page, and a table whose heading is repeated. Tasmania's list also repeats its heading on a second page, so it would meet both.
+  - **Southern Cross** might pass the first proof with a `fees.schedule_document_audience_patterns` rule for its running title. It would then still fail the smallest-list rule: a list with nothing to compare needs 5 bound rows and mine have 4 and 2. All six rows are from one document, with one basis and all passed. May I retire the two lists and register the six as one? I have not done so, because the split decides whether that check passes.
+  - The three lists are active and cannot go back to held, only to retired. An active list with no source writes nothing. **I should have stopped at the first refusal, on Southern Cross, before switching on the other two.** I assumed the source step was a formality.
+  - The other held lists have fresh dry runs and stay held: Notre Dame 118005D (457520), seven research master's (457528) and the 21 (457531), Tasmania 2 (457504), Southern Cross 2 (457514), Western Sydney 074199A (457505). **No live fee is withdrawn anywhere**, since no replacement can be written yet.

@@ -230,3 +230,307 @@ Exact proposed IDs and current bound pin / reasons: 064447F (97d463d4-928d-4ec3-
   - The other 12 are in it. Four print one fee per semester: 0101340 A$16,900, 118572F A$9,242, 119575F A$9,000 and 109765E A$7,607. Six research degrees print a range (A$18,150 to A$21,500), and two English courses print a weekly fee (A$560); those eight stay blank.
   - Draft fees v36 (S3-FieldConfig, job 21866c46, nine semester results) still waits for independent qualification. I am not its author and can do that check if you give it to me.
 - QUESTION 24 to COORD-S1 · S1-UniAdmit · 26 Dec 2026, 17:13 AEDT · **Victoria: 72 of its 83 live 2027 fees are twice the printed semester fee.** Example: 084874K shows 43,500 a year; the summary prints A$21,750 per semester. They are labelled `indicative_annual` with notes such as "per-session fee x 2", and none of the 72 amounts is on the page its row cites. The four fees read by D74 are stored per semester, as printed. This looks like your UQ and RMIT ruling on halves, the other way round, and also like item (63). Do they stay, or are they replaced by the printed semester fee once v36 is on? Nothing changed; it is a bulk change, so I will not start it without an answer.
+- RESULT (independent qualification) · S1-UniAdmit · 26 Dec 2026, 18:37 AEDT · **Victoria fees v36, job 21866c46: the reading is right, but the gate does not pass.** I checked all 13 pages against their stored text. The nine fees are printed as the 2027 international fee per semester: 103292D, 083307E, 083306F, 084871B and 077582C 20,250; 040190B and 041647K 19,500; 085260K and 083308D 17,750. The four empty results are right: 113430E, 099079C and 107822F print 2026 only, and 091513K prints a domestic fee.
+  - `uni_adapter_mapping_qualify_v2`: fee rows 9 ok, **8 contradicting**, passed false, no qualified copy saved. All eight contradictions are the doubled live fees of QUESTION 24 (for example 20,250 read, 40,500 live). So Victoria's fee reader cannot be switched on until item (63) is answered for these rows. v36 stays a draft.
+
+- FINDING · S1-UniAdmit · 26 Dec 2026, 19:54 AEDT · **Victoria University: the 115 active courses missing from the 2027 course summary.** Stored copies only; 39 stored international pages had never been read, so I had their text read ($0). Nothing written.
+  - **9 of the 115** have a stored international page that prints a course code of ours; the other 106 have none stored.
+  - **3 print a 2027 international fee:** 121412G 20,250, 115012G 19,500 and 121414E 17,750, each **per semester**. They are bound to the domestic version of the page. They wait for item (63), because reader v36 is held by the eight doubled fees.
+  - **4 print an older or no 2027 fee:** 103252A 19,100 (2026), 113430E 19,100 (2026), 107822F 16,900 (2026), 115011H 4,000 for four weeks (no year). Not usable as 2027 fees.
+  - **2 need a person, 116633C and 116634B: the university's pages print these two codes the other way round from CRICOS.** CRICOS and our record: 116633C is the Graduate Certificate in Construction Management, 116634B the Graduate Diploma. The university's diploma page (NGCM) prints 116633C and its certificate page (NTCM) prints 116634B. The page check refused a new link for 116634B, rightly, so I moved nothing. Matching by code alone would put each course's fee on the other. NEEDS-PA: a Layer 4 item for the pair.
+  - **Trap:** ten of the 115 print a 2027 fee on the page without `/international` in its address. Those are domestic amounts (for example 9,880 and 2,454, Commonwealth supported). They must not be read as international fees.
+  - The 106 with no stored international page would need captures. I have made none; say if you want them opened as one batch.
+
+- READY FOR CHECK · S1-UniAdmit · 26 Dec 2026, 21:12 AEDT · **Victoria: every live 2027 fee that is twice the printed semester fee, for S1-Acceptance (Platform Admin 20:32, COORD-S1 20:35).** The row-by-row list is in `universities/bac82321-victoria-university.md` under "Doubled fees, 26 Dec". I tested all 83 live 2027 fees against the 2027 course summary (copy 9c3003d7) and each course's own international page. **74 are exactly double, not 72.** My earlier count left out 102416E, which the summary does not list, and 113244G, which is labelled `total`. For 71 of the 74 the summary and the course's own 2027 page print the same amount. Nothing is withdrawn.
+  - **Order I will follow once you pass them:** withdraw the first eight (103292D, 083307E, 083306F, 084871B, 077582C, 040190B, 041647K, 085260K), qualify reader v36 again, switch it on, then withdraw and re-read the rest in small batches, so that no course is without a fee for longer than one run. 071137F and 113243H need the summary as their source, not the page.
+  - **QUESTION 27 to COORD-S1:** 113244G (Diploma of Hospitality Management) shows 15,144 as a whole-course total; both sources print 7,572 per semester and neither prints 15,144. Replace it with the other 73?
+  - **For information:** 096078F (International Foundations) shows 26,000 as a total. Its page prints 13,000 per semester with no year and the 2027 summary prints 13,650. It is not in the 74; I leave it alone until told.
+- QUESTION 28 to COORD-S1 · S1-UniAdmit · 26 Dec 2026, 21:12 AEDT · **The three Victoria links (121412G, 115012G, 121414E) are not moved: the page check would refuse them.** Rule `shared_page`: the setting `binding.shared_page_patterns` holds `/international(-students?)?/?$`, meant for a university's general international page. Every Victoria course page for international students ends in `/international`. The check also refuses 040190B and 084874K, which are already bound to such pages; 103292D passes only because it has its own exception. The rebind route itself does not run the check, so it would take the address and the link would then fail at Admit now. **This also decides whether the 106 captures are any use.** Can the setting leave out an address with a course folder before `/international` (for example `/courses/<course>/international`)? That is a setting for you or the Platform Admin, not for this lane. Until then I hold the three links and the 106 captures.
+  - **Correction to my 19:54 line on 116634B:** I had called the page check with the wrong argument. Called correctly it still refuses, by this same general rule, so the refusal says nothing about the swapped codes. The swap itself stands: it is read from the two pages and the CRICOS record.
+- RESULT · S1-UniAdmit · 26 Dec 2026, 21:12 AEDT · **Three Layer 4 items opened, for the Platform Admin (item 71). I decided none.** 903: Notre Dame 0100505 and 110608H, one amount (37,791) beside two codes. 904: Southern Cross 110588G and 110587H, one amount (27,000) beside two codes. 905: Victoria 116633C and 116634B, codes printed the other way round from CRICOS. There is no Layer 4 class for a wrong code, so 905 is filed under "Tuition evidence conflicts" with the real question in its summary.
+  - **Victoria, no 2027 fee on the course's own page:** 103252A and 113430E (19,100, 2026), 107822F (16,900, 2026) and 115011H (4,000, no year). Recorded as absent for 2027.
+  - **Tasmania:** the 73 research courses are recorded as "no own page prints the code, still on CRICOS". No link changed.
+  - **Fee lists:** the go-ahead for Notre Dame 47 + 1, Tasmania 70 + 2 and Southern Cross 4 + 2 is taken. All wait for release 257, as you said at 20:59. I made no state call.
+
+### Doubled fees, 26 Dec (26 Dec 2026, 21:12 AEDT, S1-UniAdmit)
+
+Copies are the first eight characters of each stored copy's id. Nothing withdrawn yet.
+
+| CRICOS | Live fee row | Live amount | Printed, per semester | Summary copy | Own page copy | Note |
+|---|---|---|---|---|---|---|
+| 040190B | 4e2a6787-1efb-4969-8dd0-ddf8664b6176 | 39,000 | 19,500 | 9c3003d7 | f7943818 | first eight |
+| 041647K | 893d4227-d3fc-4163-ab84-ad01dabed933 | 39,000 | 19,500 | 9c3003d7 | b10a8861 | first eight |
+| 077582C | c69dfc6a-51ef-4ec8-bd58-e00cec5b78f4 | 40,500 | 20,250 | 9c3003d7 | 8f95d918 | first eight |
+| 083306F | 5fd0971f-b1d2-488a-924b-93a950a2b706 | 40,500 | 20,250 | 9c3003d7 | 6e0706c1 | first eight |
+| 083307E | a4e33fd6-66f3-48cb-abaf-641c37b0949f | 40,500 | 20,250 | 9c3003d7 | 64654fc5 | first eight |
+| 084871B | 2967124c-470c-492a-93a3-deb25db8f1cb | 40,500 | 20,250 | 9c3003d7 | 5322a691 | first eight |
+| 085260K | 672a2234-5bce-4b35-adce-47cbb1a171ff | 35,500 | 17,750 | 9c3003d7 | a72bcde6 | first eight |
+| 103292D | aa090965-5770-4364-bc33-c6189408c6e8 | 40,500 | 20,250 | 9c3003d7 | 47e78b3a | first eight |
+| 042907J | 398aa53a-b93c-417e-acca-3b7f22398f2d | 37,000 | 18,500 | 9c3003d7 | b7e48e37 |  |
+| 068927B | 36f67adc-a4df-44ae-b916-b12ce6844a10 | 32,400 | 16,200 | 9c3003d7 | da65a848 |  |
+| 071137F | d2c4d109-9fd3-420c-b255-c14eef14a325 | 39,000 | 19,500 | 9c3003d7 | - | own page still prints 2026 (18,400); 2027 is in the summary only |
+| 071141K | d4e56e2c-8cc5-4cc0-9624-2367650ff5af | 39,000 | 19,500 | 9c3003d7 | 27a7f983 |  |
+| 071581G | 608e6028-2580-4971-b558-4a2ad5d9af55 | 35,500 | 17,750 | 9c3003d7 | 54870b24 |  |
+| 071997F | d844c61e-e1cb-4196-bead-470f8c25a9ae | 39,000 | 19,500 | 9c3003d7 | ebbdbe2c |  |
+| 074356D | b3994c19-b171-4f7c-a13b-5dbda85a2186 | 32,400 | 16,200 | 9c3003d7 | cc99abc1 |  |
+| 074359A | a8fef7d0-4f2d-461a-93d5-621ad84fc45c | 32,400 | 16,200 | 9c3003d7 | 19d4e69e |  |
+| 075219E | 08ae2033-50fd-4657-beaf-a7ac8a50780f | 39,000 | 19,500 | 9c3003d7 | 16428c50 |  |
+| 077996C | c3db64a4-66bc-40c4-a534-6c0088b70d6a | 39,000 | 19,500 | 9c3003d7 | 97ec6580 |  |
+| 077997B | aa2b1534-f5f5-45d3-a9af-24ab5adfcc54 | 35,500 | 17,750 | 9c3003d7 | 76585b50 |  |
+| 080229E | 2f4c5f54-0262-4d68-add9-33ace3bc2589 | 43,500 | 21,750 | 9c3003d7 | 69e4984b |  |
+| 083309C | 0b7bb181-d7e8-4350-800b-af6ba0beaca2 | 35,500 | 17,750 | 9c3003d7 | f4f592d2 |  |
+| 083310K | ab840a10-ce06-4202-b88b-2d25c07e83ea | 35,500 | 17,750 | 9c3003d7 | d0808c49 |  |
+| 083312G | d01ea268-c6ab-4eb8-a796-d8108e8986bc | 35,500 | 17,750 | 9c3003d7 | 9c27fa93 |  |
+| 084111J | b6e1fbea-b983-4e1c-8c4f-b985e18aaf00 | 35,500 | 17,750 | 9c3003d7 | c1e98065 |  |
+| 084869G | dfad00ff-56fd-4ed7-a80f-8b60d0db7685 | 43,500 | 21,750 | 9c3003d7 | 7d625442 |  |
+| 084873M | 7fd48d8b-2772-442a-a272-891f1a80eede | 43,500 | 21,750 | 9c3003d7 | eb038c8b |  |
+| 084874K | 294d09b7-af69-4630-88ea-f07fd524102a | 43,500 | 21,750 | 9c3003d7 | 49625a0c |  |
+| 084875J | 1204338f-9866-4fca-bd69-9e55bc9c814c | 43,500 | 21,750 | 9c3003d7 | 23f7a51f |  |
+| 084877G | 8c8e0b27-815a-4056-b196-9c7fd0a73a1b | 39,000 | 19,500 | 9c3003d7 | 8bdd7955 |  |
+| 084878F | f3c68ec5-bd03-4c25-9f82-e536cd7c3330 | 39,000 | 19,500 | 9c3003d7 | 32447afe |  |
+| 084880A | 2869813f-cc25-4df4-8115-b82a21717580 | 39,000 | 19,500 | 9c3003d7 | c7dbd5be |  |
+| 084881M | bf5d9283-01f2-4ede-9d60-8ed9d37bedb0 | 39,000 | 19,500 | 9c3003d7 | 8d41bbcc |  |
+| 088599C | 34090b7d-e487-46c1-9d4c-af24ae26972f | 32,400 | 16,200 | 9c3003d7 | 0c106915 |  |
+| 088601C | 2d3a089c-bf8b-425e-8ffe-1127e142d437 | 39,000 | 19,500 | 9c3003d7 | 7eee4076 |  |
+| 088782D | 8395169b-e044-4570-a757-f699a9bd7e32 | 32,400 | 16,200 | 9c3003d7 | 6c520c48 |  |
+| 092156G | 0212bffd-5efc-494f-8fb2-038b60d74851 | 40,600 | 20,300 | 9c3003d7 | 08679cae |  |
+| 092157F | 9842bf17-7a16-4f1a-8b80-6d4a19853c8d | 32,400 | 16,200 | 9c3003d7 | 573db0da |  |
+| 092158E | 5bc50874-a4e8-4cae-ae7b-1c6987882c3c | 40,600 | 20,300 | 9c3003d7 | bafa0161 |  |
+| 092160M | d1023efa-1a4a-4b57-9515-e16216506834 | 40,600 | 20,300 | 9c3003d7 | e50577b5 |  |
+| 092499F | f5b19748-067a-48d6-8364-c380c8a3c185 | 40,600 | 20,300 | 9c3003d7 | db738f71 |  |
+| 092944A | 594e7b22-4182-470a-b647-014457af2e68 | 39,000 | 19,500 | 9c3003d7 | eb47ddc9 |  |
+| 093862F | a61dd917-f050-4038-a86f-c7a8917e7dd1 | 35,500 | 17,750 | 9c3003d7 | 2eb794f3 |  |
+| 095830J | 7ba14696-ee93-43ac-b829-7c8a6f65ad34 | 32,400 | 16,200 | 9c3003d7 | dbfc97d8 |  |
+| 096290B | 4c421755-d09d-47a8-bbd3-8a062072d075 | 33,400 | 16,700 | 9c3003d7 | 2fc80fc8 |  |
+| 096481F | e6dbff12-5d9a-4773-ade0-13747d63a2da | 40,600 | 20,300 | 9c3003d7 | c6c12186 |  |
+| 096482E | 55fb0a9d-0418-49e0-8d12-641f6b71a53e | 39,000 | 19,500 | 9c3003d7 | 29666de6 |  |
+| 096485B | d8a613b8-9e30-4ba6-b43c-f7a870ec6047 | 39,000 | 19,500 | 9c3003d7 | 5bdc8da5 |  |
+| 096487M | 3be8d0bd-e729-4f71-8d13-8831a30c0d76 | 39,000 | 19,500 | 9c3003d7 | 7551f487 |  |
+| 096869G | 929ca47a-f487-4222-baf5-99bb67ef77e8 | 35,500 | 17,750 | 9c3003d7 | 8bc03d0b |  |
+| 096870D | 36b6f50e-4e35-48ef-b279-24ae60316cbe | 39,000 | 19,500 | 9c3003d7 | ba024214 |  |
+| 099055M | aea1bd57-2afa-4f6f-933c-f744830f3507 | 39,000 | 19,500 | 9c3003d7 | 27518b27 |  |
+| 102415F | 02d60856-d204-4ac2-ace7-157a56f049fc | 32,400 | 16,200 | 9c3003d7 | c53c2314 |  |
+| 102416E | 084c5839-07b0-438b-9b8f-79dc183d8560 | 35,500 | 17,750 | - | 9ad5efea | not in the summary; own page only |
+| 102921K | e415a4cb-0d56-4a1c-a79c-20a1cedd0d45 | 39,000 | 19,500 | 9c3003d7 | d8ed6226 |  |
+| 103256H | 4015eb57-3368-49ec-bcbe-5a42611cc966 | 40,500 | 20,250 | 9c3003d7 | c7265e76 |  |
+| 103517C | cce60515-dbbc-4f21-b8f5-b21b8d15605c | 40,600 | 20,300 | 9c3003d7 | 37441c78 |  |
+| 103519A | a4e8ee19-5ead-4c32-84f0-e7f8c8f700b4 | 40,500 | 20,250 | 9c3003d7 | 09375ce6 |  |
+| 103521G | 50a34dcb-4b49-408d-bb5b-065a6d3154cd | 40,500 | 20,250 | 9c3003d7 | fd3252de |  |
+| 103891C | 3be25f4b-6d35-4728-89e9-38c45cf90a8f | 39,000 | 19,500 | 9c3003d7 | 90d77bc9 |  |
+| 105139H | 14c34ba5-143d-4cc3-abba-f26b2da33484 | 35,500 | 17,750 | 9c3003d7 | 37d617f0 |  |
+| 105376F | 97b9696c-c189-4508-9074-041ad74fde8a | 43,500 | 21,750 | 9c3003d7 | faec538a |  |
+| 107823E | 15c84416-9437-4169-a46b-c021602b8f95 | 37,000 | 18,500 | 9c3003d7 | 12f15157 |  |
+| 108667D | c932967d-73b9-47ae-ab02-ab95f427eb4a | 39,000 | 19,500 | 9c3003d7 | f5815a65 |  |
+| 109628C | 28a3b44f-1698-4637-9a80-012d044b25d6 | 17,384 | 8,692 | 9c3003d7 | 2380cf0f |  |
+| 111080E | 46515d53-873a-4134-92d5-02a8f53704c7 | 39,000 | 19,500 | 9c3003d7 | 427de595 |  |
+| 111132J | 26860124-0a26-4d06-8eea-e375940b095f | 16,800 | 8,400 | 9c3003d7 | 48bdc958 |  |
+| 113243H | a0a42ebc-a2f9-491f-b326-ddf0f0460172 | 27,610 | 13,805 | 9c3003d7 | - | no 2027 fee read on its own page; summary only |
+| 113244G | bb423f05-93b3-4a58-a43a-97ae94f82402 | 15,144 | 7,572 | 9c3003d7 | 306fc132 | labelled `total`, not `indicative_annual`: see the question |
+| 113245F | bbe3d5bf-7c08-47d6-aa6e-8568b4b717f9 | 16,334 | 8,167 | 9c3003d7 | b2a8f52f |  |
+| 116632D | 43e8d0f7-f0bd-47d0-9dab-35147a6077e1 | 40,500 | 20,250 | 9c3003d7 | 7d20ee92 |  |
+| 117293K | c07764dd-5f92-495c-9c05-9b992ef0d044 | 39,000 | 19,500 | 9c3003d7 | 5f624ba8 |  |
+| 117806A | d0108a65-482b-417e-aef6-175b4dbfb739 | 40,600 | 20,300 | 9c3003d7 | 265f8026 |  |
+| 117854D | e073f343-4002-4f41-b770-7f4863c8e8fc | 33,200 | 16,600 | 9c3003d7 | 5089bb57 |  |
+| 119224G | 59dc78b1-84f7-42b2-934c-a725d49f90d1 | 32,400 | 16,200 | 9c3003d7 | 561ebc4d |  |
+
+- READY FOR LINES · S1-UniAdmit · 26 Dec 2026, 21:54 AEDT · **Victoria, QUESTION 28: 51 course pages that meet both of COORD-S1's conditions.** The list is in `universities/bac82321-victoria-university.md` under "Exact addresses for identity exceptions, 26 Dec": exact address, stored copy id, the one CRICOS code the copy prints, and the page heading, equal to our title. It covers the five you named (121412G, 115012G, 121414E, 040190B, 084874K) and 46 more, most of them courses in the doubled-fee list, whose page the check refuses in the same way. Without these lines, a doubled fee could be withdrawn and its replacement refused.
+  - No line for three: 116633C and 116634B (codes swapped, Layer 4 item 905) and 012133K (Master of Business Administration), which is bound to the page of 103253M.
+  - **Doubled fees:** QUESTION 27 is taken. 113244G stays in the list at 7,572, and 096078F joins as the 75th: row 29d35d9e, live 26,000, printed 13,650 per semester in the summary (copy 9c3003d7). S1-Acceptance, please check it with the 74. I withdraw nothing until your pass and the exception lines are both in.
+
+### Exact addresses for identity exceptions, 26 Dec (26 Dec 2026, 21:54 AEDT, S1-UniAdmit)
+
+| CRICOS | Address | Stored copy | Code printed | Page heading |
+|---|---|---|---|---|
+| 040190B | https://www.vu.edu.au/courses/bachelor-of-laws-blaw/international | d177bd1e-89bd-4bbb-9685-6005697e6995 | 040190B | Bachelor of Laws |
+| 068927B | https://www.vu.edu.au/courses/bachelor-of-arts-abab/international | 3c2a5027-f261-4067-91b1-a10cf172c560 | 068927B | Bachelor of Arts |
+| 071141K | https://www.vu.edu.au/courses/bachelor-of-psychological-studies-abpa/international | 326b44e4-0c8c-4fea-ae5d-24ca448b27da | 071141K | Bachelor of Psychological Studies |
+| 071581G | https://www.vu.edu.au/courses/bachelor-of-education-p-12-ebed/international | 53981139-a70a-4700-b51b-1be8f8c10303 | 071581G | Bachelor of Education (P-12) |
+| 071997F | https://www.vu.edu.au/courses/bachelor-of-information-technology-nbit/international | b787dce2-f0d3-44e6-8e46-6a225666d52a | 071997F | Bachelor of Information Technology |
+| 074356D | https://www.vu.edu.au/courses/bachelor-of-youth-work-abyw/international | a6638c9c-1c54-4eb3-8cdd-a7b952bc98e1 | 074356D | Bachelor of Youth Work |
+| 075219E | https://www.vu.edu.au/courses/bachelor-of-psychological-studies-bachelor-of-business-abpb/international | 07af0b19-67a3-43b5-b772-b859b46e93da | 075219E | Bachelor of Psychological Studies/Bachelor of Business |
+| 077996C | https://www.vu.edu.au/courses/bachelor-of-psychology-honours-abpc/international | 44138a44-7e7f-4208-ab13-af66b8587185 | 077996C | Bachelor of Psychology (Honours) |
+| 077997B | https://www.vu.edu.au/courses/bachelor-of-social-work-absw/international | b8904c42-23ae-4428-a8bd-c86e5777cfcd | 077997B | Bachelor of Social Work |
+| 080229E | https://www.vu.edu.au/courses/bachelor-of-nursing-hbnb/international | a0f6b42b-8615-40d5-962c-95276ecb6cf6 | 080229E | Bachelor of Nursing |
+| 084869G | https://www.vu.edu.au/courses/bachelor-of-biomedicine-hbbm/international | aed31507-5c26-4c4a-87ef-d7cd132a5d54 | 084869G | Bachelor of Biomedicine |
+| 084873M | https://www.vu.edu.au/courses/bachelor-of-engineering-honours-civil-engineering-nhec/international | beaa0e36-64eb-4b60-be20-4fb1f472265a | 084873M | Bachelor of Engineering (Honours) (Civil Engineering) |
+| 084874K | https://www.vu.edu.au/courses/bachelor-of-engineering-honours-electrical-and-electronic-engineering-nhee/international | 6c5dda1f-e070-49ca-be98-2b8544a1497d | 084874K | Bachelor of Engineering (Honours) (Electrical and Electronic Engineering) |
+| 084875J | https://www.vu.edu.au/courses/bachelor-of-engineering-honours-mechanical-engineering-nhem/international | f3f45ffe-f679-4f6d-bd39-01238788fdcb | 084875J | Bachelor of Engineering (Honours) (Mechanical Engineering) |
+| 084877G | https://www.vu.edu.au/courses/bachelor-of-sport-science-human-movement-bachelor-of-psychological-studies-sbhp/international | a9e48e92-7cca-40b5-9c8e-6b3a09450c26 | 084877G | Bachelor of Sport Science (Human Movement)/Bachelor of Psychological Studies |
+| 084878F | https://www.vu.edu.au/courses/bachelor-of-sport-science-human-movement-bachelor-of-sport-management-sbhs/international | 640e3d1c-d318-40d3-a23a-bed7437ba65c | 084878F | Bachelor of Sport Science (Human Movement)/Bachelor of Sport Management |
+| 084880A | https://www.vu.edu.au/courses/bachelor-of-sport-management-bachelor-of-business-sbsb/international | 9dbccc1e-7f5b-4a5b-80a2-5e4c28b08e8d | 084880A | Bachelor of Sport Management/Bachelor of Business |
+| 084881M | https://www.vu.edu.au/courses/bachelor-of-sport-management-sbsm/international | 792ac3fd-c431-4fb9-9f3a-34eeb77f0adf | 084881M | Bachelor of Sport Management |
+| 088599C | https://www.vu.edu.au/courses/bachelor-of-criminal-justice-abcj/international | e78356b9-1499-4ce3-9988-0234802b0315 | 088599C | Bachelor of Criminal Justice |
+| 088601C | https://www.vu.edu.au/courses/bachelor-of-physical-education-and-sport-science-sbph/international | d35c88f5-7537-404a-a4aa-636914c07a9a | 088601C | Bachelor of Physical Education and Sport Science |
+| 088782D | https://www.vu.edu.au/courses/bachelor-of-community-development-abcd/international | 7a1e3a6a-f6d6-41b5-843e-5730226b693e | 088782D | Bachelor of Community Development |
+| 092156G | https://www.vu.edu.au/courses/bachelor-of-health-science-hbhl/international | 8d37436f-df7e-4243-ba6d-f7343f1ef0a1 | 092156G | Bachelor of Health Science |
+| 092157F | https://www.vu.edu.au/courses/bachelor-of-screen-media-absn/international | cdba5d1d-173a-49ba-865f-783abbf1e646 | 092157F | Bachelor of Screen Media |
+| 092158E | https://www.vu.edu.au/courses/bachelor-of-dermal-sciences-hbds/international | c6010765-635a-46b1-ac04-43d87c453b0e | 092158E | Bachelor of Dermal Sciences |
+| 092160M | https://www.vu.edu.au/courses/bachelor-of-paramedicine-hbpd/international | 0196453a-043f-4b8a-982e-4a35f44bfe0d | 092160M | Bachelor of Paramedicine |
+| 092499F | https://www.vu.edu.au/courses/bachelor-of-biomedical-science-hbbs/international | 249065fc-3ecf-4173-93ea-caad38e2df59 | 092499F | Bachelor of Biomedical Science |
+| 092944A | https://www.vu.edu.au/courses/bachelor-of-business-bbns/international | 77941370-77c1-484b-873f-0537e383ddb5 | 092944A | Bachelor of Business |
+| 093862F | https://www.vu.edu.au/courses/bachelor-of-education-studies-ebst/international | 502246b9-8ff8-4744-b4bf-d31d5329c9fc | 093862F | Bachelor of Education Studies |
+| 095830J | https://www.vu.edu.au/courses/bachelor-of-criminal-justice-and-psychological-studies-abcy/international | a40bd8eb-c58e-438e-b504-603890bcf8cf | 095830J | Bachelor of Criminal Justice and Psychological Studies |
+| 096481F | https://www.vu.edu.au/courses/bachelor-of-biomedical-and-exercise-science-hbes/international | e0cec1fc-2300-40b1-ac88-6b83508b8dab | 096481F | Bachelor of Biomedical and Exercise Science |
+| 096482E | https://www.vu.edu.au/courses/bachelor-of-human-nutrition-hbnt/international | e36dc5e0-d56c-4dd3-9650-ed3dcf2777ba | 096482E | Bachelor of Human Nutrition |
+| 096485B | https://www.vu.edu.au/courses/bachelor-of-sport-science-sbsa/international | 5fd813c6-d01b-4267-8a8f-923006c34bd6 | 096485B | Bachelor of Sport Science |
+| 096487M | https://www.vu.edu.au/courses/bachelor-of-construction-management-honours-nhcm/international | 23a571e6-9d7b-4109-acf6-b18b0825965a | 096487M | Bachelor of Construction Management (Honours) |
+| 096869G | https://www.vu.edu.au/courses/bachelor-of-early-childhood-education-ebec/international | 7b2eb146-25d0-4f86-944a-e6ff242a5acb | 096869G | Bachelor of Early Childhood Education |
+| 096870D | https://www.vu.edu.au/courses/bachelor-of-information-technology-professional-nbip/international | 8e397371-797a-427f-afde-29a2eb150fc7 | 096870D | Bachelor of Information Technology (Professional) |
+| 099055M | https://www.vu.edu.au/courses/bachelor-of-outdoor-leadership-sbol/international | 51d65c02-daf2-4591-878c-69f5cfc0794f | 099055M | Bachelor of Outdoor Leadership |
+| 102415F | https://www.vu.edu.au/courses/bachelor-of-criminology-lbcr/international | 14829e83-72f1-4391-a7c7-09f879dfb9b8 | 102415F | Bachelor of Criminology |
+| 102416E | https://www.vu.edu.au/courses/bachelor-of-laws-bachelor-of-criminology-lblc/international | a1478f87-cfc6-4fb9-a113-f27b940fddd5 | 102416E | Bachelor of Laws/ Bachelor of Criminology |
+| 102921K | https://www.vu.edu.au/courses/bachelor-of-criminology-bachelor-of-psychological-studies-lbcp/international | 0f750b7f-a61f-477b-8d60-54bc7054189e | 102921K | Bachelor of Criminology/Bachelor of Psychological Studies |
+| 103517C | https://www.vu.edu.au/courses/bachelor-of-science-osteopathy-master-of-health-science-osteopathy-hcop/international | ec39ffea-e081-4253-a7f3-8b908abd32b8 | 103517C | Bachelor of Science (Osteopathy)/Master of Health Science (Osteopathy) |
+| 103891C | https://www.vu.edu.au/courses/bachelor-of-cyber-security-nbcs/international | 8f69813f-8c01-4871-9e37-514966dcd26e | 103891C | Bachelor of Cyber Security |
+| 105139H | https://www.vu.edu.au/courses/bachelor-of-early-childhood-education-and-leadership-ebcl/international | 0194a2d3-8734-4c86-817c-8b26d5b0e2fb | 105139H | Bachelor of Early Childhood Education and Leadership |
+| 105376F | https://www.vu.edu.au/courses/bachelor-of-midwifery-bachelor-of-nursing-hbma/international | 1b64a765-48d3-4aee-9df4-5a39a3c4890f | 105376F | Bachelor of Midwifery/Bachelor of Nursing |
+| 108667D | https://www.vu.edu.au/courses/bachelor-of-data-science-nbds/international | b44a9a02-4729-4981-9120-fea1a6d60317 | 108667D | Bachelor of Data Science |
+| 111080E | https://www.vu.edu.au/courses/bachelor-of-accounting-bbaq/international | 9b807f05-bd86-4488-b40e-5873f905ee4a | 111080E | Bachelor of Accounting |
+| 115012G | https://www.vu.edu.au/courses/bachelor-of-science-honours-hhsc/international | cce904d9-b82d-4188-a32d-1fcbf82496e6 | 115012G | Bachelor of Science (Honours) |
+| 117293K | https://www.vu.edu.au/courses/bachelor-of-architectural-design-nbad/international | 1fcf8459-62f3-4476-8bf9-2cd67dc84bf8 | 117293K | Bachelor of Architectural Design |
+| 117806A | https://www.vu.edu.au/courses/bachelor-of-exercise-and-sport-science-sbec/international | 8d9bafd9-455b-48fc-98e7-12d9367beab1 | 117806A | Bachelor of Exercise and Sport Science |
+| 119224G | https://www.vu.edu.au/courses/bachelor-of-applied-music-abam/international | 3dad52d8-8920-477b-b0f7-dc6fb8811f0f | 119224G | Bachelor of Applied Music |
+| 121412G | https://www.vu.edu.au/courses/master-of-artificial-intelligence-nmai/international | 594d719a-cd4e-4424-af7f-83c39a875ae6 | 121412G | Master of Artificial Intelligence |
+| 121414E | https://www.vu.edu.au/courses/master-of-education-early-childhood-teaching-emec/international | d0e23080-3542-4432-ab6e-92ca1511e635 | 121414E | Master of Education (Early Childhood Teaching) |
+
+
+- CORRECTION, before item 72 is done · S1-UniAdmit · 26 Dec 2026, 22:38 AEDT · **To COORD-S1, S1-Acceptance and the Platform Admin: eight of my 51 Victoria pages print two CRICOS codes, not one. Six of them are in the list of 47.** At 21:54 I wrote that each page prints only its own code. My check read only the first code on the line. The pages print, for example, "CRICOS: 071997F, 093390M". Both codes are active courses of ours with the same title.
+
+  | In the 47: please leave out for now | Also prints | Page |
+  |---|---|---|
+  | 071997F | 093390M | bachelor-of-information-technology-nbit |
+  | 092944A | 092820B | bachelor-of-business-bbns |
+  | 096869G | 115485G | bachelor-of-early-childhood-education-ebec |
+  | 103891C | 105067H | bachelor-of-cyber-security-nbcs |
+  | 105139H | 115486F | bachelor-of-early-childhood-education-and-leadership-ebcl |
+  | 108667D | 121026F | bachelor-of-data-science-nbds |
+
+  - **The other 41 print one code and stand.** The setting still holds 45 lines, so nothing wrong has gone in. The same is true of 121412G (also 121415D) and 121414E (also 121416C), which were waiting for a heading line.
+  - **Seven pages that already pass also print two codes:** 103521G, 105141C, 103256H, 083307E, 105066J, 103292D and 083310K. 083307E and 103292D are in the first eight.
+  - **QUESTION 30 to COORD-S1:** may a page printing two codes of the same title be a course's own page? The printed fee is one amount for the page. If yes, the six can go in; if no, the seven need a second look.
+  - **Heading lines you asked for,** from the stored page text: 115012G, copy cce904d9, h1 "Bachelor of Science (Honours)", prints 115012G only, so it meets both conditions. 121412G, copy 594d719a, h1 "Master of Artificial Intelligence", prints two codes. 121414E, copy d0e23080, h1 "Master of Education (Early Childhood Teaching)", prints two codes; its CRICOS index now reads 121414E.
+
+- REFUSED, once · S1-UniAdmit · 26 Dec 2026, 23:13 AEDT · **Victoria item 905: 116633C cannot be moved to the certificate page.** `course_page_rebind_v2` kept the present binding: the stored certificate page (b4639747, 5e0eda07) prints 116634B and not 116633C, so identity is "not proven". 116634B is already on the diploma page by its exact title, as decided. 116633C is still bound by code to that same diploma page, which the decision says is wrong. It needs the rule "the register decides identity" in the route, perhaps inside Layer4-DelegatedDecision. Neither course has a 2027 fee, so no wrong fee shows. Its one start, February, comes from the diploma page.
+
+- QUESTION 33 · S1-UniAdmit · 26 Dec 2026, 23:13 AEDT · **May the 106 Victoria captures go ahead now?** They were to follow the fee replacements, but those now wait for Binding-SharedPageOwnCode. The captures do not depend on it: stored first, own `/international` addresses only, two paced batches of 53. The pages would then be read and ready when it is LIVE. 115300K (Southern Cross): none of the stored copies of its page prints its code, so it cannot be bound by code; it keeps its 2026 fee.
+
+- URGENT QUESTION 34 to COORD-S1 · S1-UniAdmit · 26 Dec 2026, 23:56 AEDT · **Victoria: 22 live start dates on 8 courses are really application closing dates. May I withdraw them?** I read the exact stored copy each row cites. All 22 print the date after "Applications close" and none after "Course starts". The true start is printed eight days later and is already live on all 22, so no course loses a start. I checked 103258F on both feeds: the website and Zoho show the wrong date.
+
+  | CRICOS | Wrong start dates (row) | Stored copy |
+  |---|---|---|
+  | 083311J | 7 Feb (ab33a6b7), 18 Apr (c8b434ad), 18 Jul (6486a503) | 37bb9a39 |
+  | 091513K | 7 Feb (a8e544cb), 18 Apr (232b2caf), 18 Jul (b757c23f), 19 Sep (2e37fd94) | 0eca2a80 |
+  | 092493A | 7 Feb (8c1292c5) | ce77aa79 |
+  | 092498G | 18 Jul (d2d3f9ec) | 9a7706b0 |
+  | 103258F | 7 Feb (f0173d47), 18 Apr (c30d3967), 18 Jul (a4cc7fb7), 19 Sep (d5e27df0) | ecf71641 |
+  | 111750E | 7 Feb (85b8c49c), 18 Apr (c9296ea4), 18 Jul (7dbd45a0), 19 Sep (ecab5ed3) | bcb6e2e7 |
+  | 115012G | 7 Feb (a87fad17) | 3e55d0d6 |
+  | 121412G | 7 Feb (8d80183f), 18 Apr (42c0dec0), 18 Jul (460927be), 19 Sep (60c55f10) | e5dfe416 |
+
+  - **Proposed:** withdraw the 22 through `security.value_withdraw_v1('catalogue.course_intakes', …)`, one reason, evidence per copy. The closing dates themselves are true and empty on the matching starts; they can go in through the deadline route, not by hand.
+  - All 22 are Sundays. No other university has a 2027 weekend start from the same page route (key `:page:`), so this looks limited to Victoria. That test would miss a closing date that falls on a weekday.
+  - Nothing withdrawn yet.
+
+- RESULT (QUESTION 33) · S1-UniAdmit · 26 Dec 2026, 23:56 AEDT · **Victoria captures: 22 asked, none exist, nothing written.** Window 1313ac38, opened 23:49, closed 23:52. Estimate: 22 direct reads and 22 Firecrawl credits. Used: 22 credits. Left on the plan: 41,122. The window's own record shows 0 units used; the credit balance fell by 22.
+  - **All 22 `/international` addresses answer "not found" (404) both directly and through Firecrawl.** Ten of them already had a stored copy of 5 October reading "Page not found", which I found only after the captures. Those ten credits were avoidable.
+  - The 22: 075216G 077998A 083311J 084102K 084834G 084876G 087895C 088597E 089655C 090621C 091513K 092491C 092493A 092496J 092498G 096958G 103257G 103258F 105140D 105912J 107825C 111750E.
+  - **"106 to capture" was wrong; that was my figure.** The 106 are: 22 above; 6 with a good international copy already (006759D 012133K 088781E 095617C 095618B 111133H); and 78 for which no own course address is known (57 listed titles, 13 PhD, 6 integrated PhD, 2 exchange or study abroad).
+  - **Proposed answer:** record the fee of the 22 as open, reason "no international page; 404 on 26 Dec". Do not mark them "not offered": ordinary pages of six (083311J 087895C 091513K 092498G 103258F 107825C) still print their CRICOS code. For the 78, open reason "no own address known"; no more captures by guessed address.
+
+- ANSWER, item 905 · S1-UniAdmit · 26 Dec 2026, 23:56 AEDT · **116633C and 116634B, from stored copies only.**
+
+  | | 116633C | 116634B |
+  |---|---|---|
+  | CRICOS register title | Graduate Certificate in Construction Management | Graduate Diploma in Construction Management |
+  | Page that prints this code | the diploma page (NGCM): c026ef63, 463410f9 | the certificate page (NTCM): 5e0eda07 |
+  | Heading of that page | Graduate Diploma in Construction Management | Graduate Certificate in Construction Management |
+  | Copy its February start cites | 29dd97b2 (1 Oct), the diploma page | 643ab197 (29 Sep), the diploma page |
+
+  - Each page prints one code, and it is the other award's code by the register. Both copies behind the February starts print "Course starts 15 February 2027" and 116633C. The live rows hold only "February", no date.
+  - **Proposed answer:** the register decides identity. 116634B's February was read from its own award's page and may stay. **116633C's February was read from the diploma's page, so it is not proved: withdraw it.** Put no 15 February date on either: the December copies of both pages say "Applications closed".
+
+- RESULT (QUESTION 34 and item 905) · S1-UniAdmit · 27 Dec 2026, 00:51 AEDT · **Victoria: all 22 closing dates withdrawn as start dates, and 116633C's February start withdrawn.** Receipts 457778 to 457799 (8 calls, one per stored copy) and 457800. Read back for all 8 courses on the website and Zoho: no closing date shows as a start, and every true start still shows (1, 3 or 4 per course). 116633C shows no start; 116634B keeps February, undated.
+  - The closing dates are not on the matching starts yet; that needs the deadline route.
+
+- RESULT (widened test) · S1-UniAdmit · 27 Dec 2026, 00:51 AEDT · **No other university has a closing date live as a start date, on the copies I could test.** $0, stored copies only, nothing withdrawn.
+  - **Same page route (`:page:`), all 33 universities, 1,846 live 2027 dated starts, every cited copy read.** 584 have their date printed in words in the text; about 177 more (Griffith 175, Central Queensland 2) in figures, all after "startDate". **After a closing label only: 0 at every university.** Sydney gave 5 to look at (083314F): the page's table heads are "Start date, End date, CET payment deadline" and the dates are the start column, so they are right.
+  - The remaining rows print only a month or term; their day came from the academic calendar, so this test does not apply to them.
+  - **Also run on the `:current:` route:** 1,937 of 5,466 rows, those whose copy already had its text read: 0. The other 3,529 are not tested.
+  - **Limits:** the test looks for the label just before the date. A label placed after the date, or a page cut at 100,000 characters (QUT), could be missed. The same test finds the Victoria rows (3 checked).
+
+## 27 Dec 2026, 09:54:43 AEDT · S3-FieldConfig-EN · F1 priority · Victoria Melbourne 00124K (25 observed missing; dashboard cohort reconciliation open)
+- Mandatory read-only reports: READER-STATUS 33 rows (fees/intakes only), FIELD-COVERAGE-ALL AU53 11,181 active; 1,090 English gaps; Victoria 178/210, 32 gaps. F1 historical SQL population 52 active diploma/nursing, 27 active English, 25 absent. COORD dashboard 54/27/27; exact dashboard list requested; current search.course_documents matches historical SQL exactly, no guessing two additional keys.
+- 24 absent official URL (18 mismatch, six “bound” without identity). Stored exact entity evidence scan returned only non-own category/repository/unitset or regulatory identity records aside from 089655C. Central signed policy e8668b5b / 3299ec65, hash 5a39b2e1df78b782b46be8e917267c4b4267f4d8889ebf7fbb2033efe9c19f3f explicitly directs certificates/diplomas/advanced diplomas to each own course page. No blanket IELTS fanout from bachelor or graduate diploma.
+- 089655C pinned e62236b6 / dbf2896e and 19 Dec newer f598fe01 / fc8c7fef both print “Domestic only”; /international 524805ab / 68162f6a current-build signed Page not found (hash 2d3c4312546548ee74d6521e6bd25f2cf12c690e5fe625248c04a0a4b1ce3e57). Historical fields_v1 reported intl=true while signed heading explicitly domestic; not qualifying. S1-UniAdmit record 26 Dec 23:56 confirms 404 recapture. No repeated capture. Exact award availability needs existing Layer4 disposition, not a status write in EN lane. Prior draft v38 not qualified/live; #2603 shared page correction remains held, no changes. Zero new admissions, test jobs, capture/AI or credits; no new switch or draft.
+
+| CRICOS | Course key | Current pin/status | Current locator | First failed transition; owner/trigger |
+|---|---|---|---|---|
+| 088604M | 412841cb-62d1-4919-a202-fbe568ee3468 | mismatch; none | https://www.vu.edu.au/student-experience/graduation/melbourne-graduation-ceremonies | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 089655C | ffcb3dfc-58b8-42e5-972f-2e0918627932 | bound; e62236b6-c61a-4928-8dc0-dc41ed921449 | https://www.vu.edu.au/courses/diploma-of-youth-work-chc50425 | Domestic-only current available own page, international copy 404; Layer4/FieldConfig verify offering; no English inference |
+| 089849D | 72ecaa03-7c85-4825-9da5-692e33498312 | mismatch; 2d247a20-9052-40af-ba20-378d7be96548 | https://www.vu.edu.au/courses/graduate-diploma-in-international-community-development-agid | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 092151A | 4c852961-0432-4d15-9403-b9a01cfd5d4a | bound; 72224617-2f18-4eb5-8128-9dcdb7b5c6ae | https://www.vu.edu.au/courses/browse-by-study-area/law-justice | Bound status without identity; category/unit/document rather than exact own offering or no evidence; FieldConfig/UniScout prove exact official link then English proof |
+| 092152M | e8f0ab60-ec7e-48dc-a9f8-416567c35b7c | mismatch; none | https://www.vu.edu.au/about-vu/news-events/vu-blog/from-sim-lab-to-real-life-ardras-nursing-journey | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 092153K | fd545b69-ce80-4929-b98b-13db2bf1522e | mismatch; 291e192c-72d8-4606-acbb-85a94503ae5b | https://www.vu.edu.au/student-experience/graduation/melbourne-graduation-ceremonies | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 092154J | 0326fb97-3bb8-4d4d-ad23-483ba3379fb2 | mismatch; 291e192c-72d8-4606-acbb-85a94503ae5b | https://www.vu.edu.au/student-experience/graduation/melbourne-graduation-ceremonies | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 092155G | 3315c9ac-6434-4f44-ac8b-98e0299d2881 | bound; f7a4998c-4ebd-485e-b2b9-b825e2b398f6 | https://www.vu.edu.au/courses/browse-by-study-area/arts-humanities/screen-media | Bound status without identity; category/unit/document rather than exact own offering or no evidence; FieldConfig/UniScout prove exact official link then English proof |
+| 092844E | 21157d22-122e-4ff3-9469-6994b48bc354 | bound; none | https://www.vu.edu.au/node/10908756 | Bound status without identity; category/unit/document rather than exact own offering or no evidence; FieldConfig/UniScout prove exact official link then English proof |
+| 096293K | 1bbfef19-75d2-4c84-a227-0e3ff8dd9df8 | mismatch; none | https://www.vu.edu.au/student-experience/graduation/melbourne-graduation-ceremonies | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 096483D | afaaaead-323f-4578-b66d-ac93d9ad4c84 | mismatch; none | https://www.vu.edu.au/courses/bachelor-of-human-nutrition-hbnt | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 096486A | 3b66ddba-e321-4678-997b-8f55ee9dd35c | mismatch; none | https://www.vu.edu.au/student-experience/graduation/melbourne-graduation-ceremonies | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 097014C | 01c2177d-5429-4cde-ac5d-7b3c79d9c77d | mismatch; e0a6cf32-90b1-4b52-bfd3-a3e774c087c9 | https://www.vu.edu.au/courses/bachelor-of-business-bbns | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 097015B | 37909438-a2ca-40fa-b8ba-4e24307551a5 | mismatch; none | https://www.vu.edu.au/student-experience/graduation/melbourne-graduation-ceremonies | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 097016A | 9f0ed84b-5c94-4e9a-8243-7a91ace58954 | mismatch; 291e192c-72d8-4606-acbb-85a94503ae5b | https://www.vu.edu.au/student-experience/graduation/melbourne-graduation-ceremonies | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 097017M | 312ed04f-6805-4419-8fc3-cc130025f4fd | mismatch; none | https://www.vu.edu.au/student-experience/graduation/melbourne-graduation-ceremonies | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 097018K | 133b7b0e-67a2-4524-93c2-238a7bef830d | mismatch; none | https://www.vu.edu.au/student-experience/graduation/melbourne-graduation-ceremonies | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 097019J | 96888311-aa91-4e2d-8d48-2d0ca09f3148 | mismatch; dce0bb78-4531-499a-b852-fb3bdab2dd6f | https://www.vu.edu.au/courses/bachelor-of-youth-work-bachelor-of-sport-management-ebys | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 097899E | 8456c1e5-90b6-4ac9-8a10-e8e506b52754 | mismatch; none | https://www.vu.edu.au/courses/graduate-diploma-in-building-surveying-ngbs | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 097900F | 294eedbd-7288-4d2f-8f11-be4b10067538 | bound; none | https://www.vu.edu.au/sites/default/files/documents/2026-03/2026-vdss-engineering.pdf | Bound status without identity; category/unit/document rather than exact own offering or no evidence; FieldConfig/UniScout prove exact official link then English proof |
+| 097901E | b1f12745-5b69-49d5-a904-2af499cddfe3 | mismatch; none | https://www.vu.edu.au/courses/bachelor-of-criminal-justice-and-psychological-studies-abcy | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 099053B | b491f971-62c6-4216-b58c-28dc9961eb83 | bound; 88a86cad-f30a-4cae-abe4-2449019d314e | https://vuir.vu.edu.au/743/ | Bound status without identity; category/unit/document rather than exact own offering or no evidence; FieldConfig/UniScout prove exact official link then English proof |
+| 099054A | 0435fdca-8dd0-4c90-a10e-e46e70f69ade | mismatch; none | https://www.vu.edu.au/student-experience/graduation/melbourne-graduation-ceremonies | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+| 099056K | d2da33ae-a753-458c-a785-c7c6334ff7ef | bound; 95c16b98-63e6-4b20-aae0-40db13822d51 | https://www.vu.edu.au/courses/unitsets/outdoor-recreation-leadership-smaout | Bound status without identity; category/unit/document rather than exact own offering or no evidence; FieldConfig/UniScout prove exact official link then English proof |
+| 119225F | 0ebd0a12-2900-46b3-84c5-29bc4274c78b | mismatch; none | https://www.vu.edu.au/courses/bachelor-of-applied-music-abam | Wrong award/navigation; no exact own course URL; FieldConfig/UniScout exact official link then English proof |
+
+- All 25 observed gaps with reason; COORD owns discrepancy on two unenumerated dashboard keys; F1 closure provisional until exact list. Do not call 25/27 proof or admission.
+
+## FC-105 · 27 Dec 2026, 10:31:37 AEDT · Nursing and diploma official links
+
+- Both main SQL reports ran. 33 AU53 reader exceptions. The exact `v7.2/sql/test-set-measure.sql` F1 cohort has 110 courses. Joining those same IDs to `catalogue.courses` gives **48 blank canonical links** (VU 29, Federation 8, CQU 7, CSU 2 and VU Sydney/Brisbane 2). The 09:27 dashboard's 47/111 is a different selection. On the F1 Victoria Melbourne slice, 23 of 52 have canonical links.
+- Reviewed all 29 exact VU Melbourne keys and checked both live v3 feeds by CRICOS. All 29 stored-only refinds returned `no_proven_page`; no key was admitted. The feeds show blank links for 28; **0101340** shows the wrong Sydney address on both.
+- **P0 · 0101340:** an active `catalogue.course_links` row `beb71375-58ac-4838-8ad2-11eda9a5ac1a` publishes [the Sydney page](https://www.vu.edu.au/vu-sydney/courses-at-vu-sydney/postgraduate-courses-vu-sydney/graduate-diploma-in-early-childhood-education) even though `catalogue.courses.course_url` is null. Its signed source `34e116a7-731b-4ca4-a979-3e0daa15e8ff` prints 113431D. Live `course_page_check_v1` for that wrong URL says `identity_proof/pass` with `printed_other=true` and `printed_own=false`. A separate check of [the joint international page](https://www.vu.edu.au/courses/graduate-diploma-in-early-childhood-education-egec/international) returns `shared_page/refuse`. Signed copy `781cbab7-eb4a-412a-b4f5-34c2e4bfeb74`, job `df6c57be-38f3-4e72-9aea-f73b91e24f33`, SHA `f4c3eac7dbbee50761007a82081b813a7364ed45f780e760941b1e0c395aa813`, prints both codes and the Melbourne 2027 intake section. The [2027 VU international summary](https://www.vu.edu.au/sites/default/files/documents/2026-08/2027-international-course-summary.pdf) `9c3003d7-6399-4513-8f9c-4db48f497431`, signed `76cf85f7-0689-4218-9eba-88636e075c8f`, prints Melbourne EGEC/0101340. Checked the deployed operations: `value_withdraw_v1` supports fees/intakes, and `course_page_refind_reverse_v1` has no 0101340 event to reverse. `admin_course_link_edit(remove)` is the authenticated curator route and sets an official-URL lock. **COORD-S1 owns the curated removal of this exact wrong live link**, the publication read-back and the eventual lock release for the corrected link. The replacement remains held by #2603 / release 285 §1, with the Sydney page as the negative control.
+- **083305G** has an exact 2026 international AGDM listing and a 2027 domestic guide reference. Both prospective standalone course URLs return a page-not-found response. The historical ads and exit-award records for **092151A** and **092153K** do not establish a current standalone course page. All 25 other cases have no exact own current page proved from repository, stored refind or discovery. The signed 2027 international summary names only **0101340** out of the 29 exact course codes.
+- Register verified in Victoria University 2027 rows 441–470 and AU53 J14. Academic-entry tab checkpoint checked. No capture, no AI, no draft or production write. The link slice is dispositioned; the 29 canonical link gaps persist and the provider’s other fields are not closed.
+
+| CRICOS | Course | Source checked | Disposition |
+| --- | --- | --- | --- |
+| 0101340 | Graduate Diploma in Early Childhood Education | [Checked page](https://www.vu.edu.au/courses/graduate-diploma-in-early-childhood-education-egec/international) · `ed8de0c1-2c61-456e-a6c3-bad010e015f9` | Held · wrong live link and shared-page refusal. Both feeds display the Sydney 113431D URL for Melbourne 0101340. The shared Melbourne international page prints both codes. The live guard refuses the better shared URL and passes the Sydney URL with printed_other=true. Retain hold for governed correction. |
+| 083305G | Graduate Diploma in Digital Media | [Checked page](https://www.vu.edu.au/courses/graduate-diploma-in-digital-media-agdm/international) | Missing · historical exact registration only. 2026 international guide prints exact AGDM/083305G. 2027 domestic guide lists AGDM, but the expected public course URLs return Page not found. No current international standalone page proved. |
+| 084116D | Doctor of Philosophy (General Nursing) | [Checked page](https://www.vu.edu.au/courses/doctor-of-philosophy-integrated-upae) | Missing · exact official page unproved. The stored candidate differs from the exact registered award. Stored search and 2027 international guide did not identify an own-page link. |
+| 088604M | Diploma of Educational Studies | [Checked page](https://www.vu.edu.au/courses/diploma-of-education-studies-edes) | Missing · exact official page unproved. Search finds EDES 074359A, not this Diploma of Educational Studies registration. Current pin is a graduation information page. |
+| 089849D | Diploma of Community Studies | [Checked page](https://www.vu.edu.au/courses/graduate-diploma-in-international-community-development-agid) · `2d247a20-9052-40af-ba20-378d7be96548` | Missing · exact official page unproved. The stored candidate differs from the exact registered award. Stored search and 2027 international guide did not identify an own-page link. |
+| 092151A | Diploma of Criminal Justice Studies | [Checked page](https://www.vu.edu.au/sites/default/files/CCLT/course_management/pdfs/Arts_Consultation_Apr4.pdf#page=2) · `72224617-2f18-4eb5-8128-9dcdb7b5c6ae` | Missing · historical exit-award evidence. VU’s historical course consultation describes ADCJ as an exit award from Bachelor of Criminal Justice. The current law category provides no exact standalone link. |
+| 092152M | Diploma of Health Science | [Checked page](https://www.vu.edu.au/courses/bachelor-of-health-science-hbhl) | Missing · exact official page unproved. Current search surfaces Bachelor of Health Science 092156G and nursing news. Neither supplies this diploma’s own link. |
+| 092153K | Diploma of Music Studies | [Checked page](https://www.vu.edu.au/sites/default/files/CCLT/course_management/pdfs/Arts_Consultation_Apr4.pdf#page=33) · `291e192c-72d8-4606-acbb-85a94503ae5b` | Missing · historical exit-award evidence. VU’s historical course consultation describes ADMC as an exit award from Bachelor of Music. The graduation page supplies no exact standalone link. |
+| 092154J | Diploma of Paramedic Studies | [Checked page](https://www.vu.edu.au/courses/bachelor-of-paramedicine-hbpd) · `291e192c-72d8-4606-acbb-85a94503ae5b` | Missing · exact official page unproved. Current source is the Bachelor of Paramedicine page. The graduation page supplies no exact standalone link. |
+| 092155G | Diploma of Screen Media | [Checked page](https://www.vu.edu.au/courses/browse-by-study-area/arts-humanities/screen-media) · `f7a4998c-4ebd-485e-b2b9-b825e2b398f6` | Missing · exact official page unproved. The stored page does not establish the exact course. Stored search and 2027 international guide did not identify an own-page link. |
+| 092844E | Diploma of Arts | [Checked page](https://www.vu.edu.au/node/10908756) | Missing · exact official page unproved. The stored page does not establish the exact course. Stored search and 2027 international guide did not identify an own-page link. |
+| 096293K | Diploma of Business Studies | [Checked page](https://www.vu.edu.au/student-experience/graduation/melbourne-graduation-ceremonies) | Missing · exact official page unproved. The graduation page is generic. Stored search and 2027 international guide did not identify an own-page link. |
+| 096483D | Diploma of Human Nutrition | [Checked page](https://www.vu.edu.au/courses/bachelor-of-human-nutrition-hbnt) | Missing · exact official page unproved. The stored candidate differs from the exact registered award. Stored search and 2027 international guide did not identify an own-page link. |
+| 096486A | Diploma of Information Technology Studies | [Checked page](https://www.vu.edu.au/courses/diploma-of-information-technology-vdit/international) | Missing · exact official page unproved. Current Diploma of Information Technology is VDIT. It does not establish the exact Diploma of Information Technology Studies registration. |
+| 097014C | Diploma of Commerce Studies | [Checked page](https://www.vu.edu.au/courses/bachelor-of-business-bbns) · `e0a6cf32-90b1-4b52-bfd3-a3e774c087c9` | Missing · exact official page unproved. The stored candidate differs from the exact registered award. Stored search and 2027 international guide did not identify an own-page link. |
+| 097015B | Diploma of Biomedical Exercise Studies | [Checked page](https://www.vu.edu.au/student-experience/graduation/melbourne-graduation-ceremonies) | Missing · exact official page unproved. The graduation page is generic. Stored search and 2027 international guide did not identify an own-page link. |
+| 097016A | Diploma of Biomedical Studies | [Checked page](https://www.vu.edu.au/student-experience/graduation/melbourne-graduation-ceremonies) · `291e192c-72d8-4606-acbb-85a94503ae5b` | Missing · exact official page unproved. The graduation page is generic. Stored search and 2027 international guide did not identify an own-page link. |
+| 097017M | Diploma of Dermal Studies | [Checked page](https://www.vu.edu.au/courses/bachelor-of-dermal-sciences-hbds) | Missing · exact official page unproved. Current search surfaces Bachelor of Dermal Sciences 092158E, a different award. |
+| 097018K | Diploma of Sport Science Studies | [Checked page](https://www.vu.edu.au/courses/bachelor-of-sport-science-sbsa) | Missing · exact official page unproved. The graduation page is generic. Stored search and 2027 international guide did not identify an own-page link. |
+| 097019J | Diploma of Sport Management Studies | [Checked page](https://www.vu.edu.au/courses/bachelor-of-sport-management-sbsm) · `dce0bb78-4531-499a-b852-fb3bdab2dd6f` | Missing · exact official page unproved. Current Bachelor of Sport Management is 084881M. The Youth Work/Sport Management page is also a different award. |
+| 097899E | Diploma of Building Studies | [Checked page](https://www.vu.edu.au/courses/graduate-diploma-in-building-surveying-ngbs) | Missing · exact official page unproved. The stored candidate differs from the exact registered award. Stored search and 2027 international guide did not identify an own-page link. |
+| 097900F | Diploma of Engineering Studies | [Checked page](https://www.vu.edu.au/sites/default/files/documents/2026-03/2026-vdss-engineering.pdf) | Missing · exact official page unproved. The stored page does not establish the exact course. Stored search and 2027 international guide did not identify an own-page link. |
+| 097901E | Diploma of Criminal Justice and Psychological Studies | [Checked page](https://www.vu.edu.au/courses/bachelor-of-criminal-justice-and-psychological-studies-abcy/international) | Missing · exact official page unproved. Current Bachelor of Criminal Justice and Psychological Studies is 095830J, a different award. |
+| 099053B | Diploma of Osteopathic Studies | [Checked page](https://vuir.vu.edu.au/743/) · `88a86cad-f30a-4cae-abe4-2449019d314e` | Missing · exact official page unproved. The stored page does not establish the exact course. Stored search and 2027 international guide did not identify an own-page link. |
+| 099054A | Diploma of Physical Education and Sport Science Studies | [Checked page](https://www.vu.edu.au/courses/bachelor-of-physical-education-and-sport-science-sbph) | Missing · exact official page unproved. Current Bachelor of Physical Education and Sport Science is 088601C, a different award. |
+| 099056K | Diploma of Outdoor Leadership | [Checked page](https://www.vu.edu.au/courses/bachelor-of-outdoor-leadership-sbol) · `95c16b98-63e6-4b20-aae0-40db13822d51` | Missing · exact official page unproved. Current Bachelor of Outdoor Leadership is 099055M. The coverage URL is a unit set. |
+| 107824D | Graduate Diploma in Global Public Health | [Checked page](https://www.vu.edu.au/courses/graduate-diploma-in-international-community-development-agid) | Missing · exact official page unproved. The stored candidate differs from the exact registered award. Stored search and 2027 international guide did not identify an own-page link. |
+| 119225F | Diploma of Applied Music | [Checked page](https://www.vu.edu.au/courses/bachelor-of-applied-music-abam) | Missing · exact official page unproved. The stored candidate differs from the exact registered award. Stored search and 2027 international guide did not identify an own-page link. |
+| 120237C | Graduate Diploma in Educational Studies | [Checked page](https://www.vu.edu.au/courses/diploma-of-education-studies-edes) · `ada3245f-ec6a-45dc-871a-a5f815e55c54` | Missing · exact official page unproved. Current link is EDES 074359A, an undergraduate diploma. The Graduate Diploma has no exact standalone source proved. |
+
+Lesson. When catalogue course_url is blank, read both feeds by CRICOS and inspect active course_links before marking a link absent. An active link row can still send both feeds to the wrong campus.

@@ -518,3 +518,41 @@ Finished: 21 Dec 2026, 21:28:24 AEDT
 4. **Release 116 item 2 is LIVE (#2466).** A `none` view now binds only with a marker. Add the marker to the switched-on version for UNSW and UQ in your next draft only when you reopen them; no reopen for this alone.
 5. **S3-FIELDCONFIG-2, RMIT:** keep the claim. `ea89484b` waits on #2464, and #2464 now waits on the QA HOLD answers first (release 118 §1), then the Platform Admin's word. Gain 0 at 21:48 with every remaining course under a reason: right. Adelaide's configuration lines (S3-UniAdmit 21:33–21:39) wait in your queue after RMIT. They include the 2027 international guide `3edc3dd4` (171 codes) for the #2390 central fee list route.
 Finished: 21 Dec 2026, 22:24:41 AEDT
+
+- **ORDER from COORD-S1 to S3-FieldConfig-2 · 27 Dec 2026, 07:57 AEDT · Leave Monash now. Your next run is Wollongong's fee reader, nothing else.** Your last five Monash runs changed one link; Wollongong holds 123 fees the Platform Admin approved on 26 Dec at 21:16. The orders of 26 Dec 23:28, 27 Dec 00:30, 04:00 and 06:59 were in COORD-S1-TO-LANES.md, which your restart does not read; from now they are written here too.
+  1. Take the active fee mapping (v26) unchanged as a new draft and read it on the live reader build ab625ae58695, on stored copies of the 123 courses S1-Acceptance passed. You did not write that list, so you may review it.
+  2. Compare each fee with the course's own page: amount, session period, year 2027, international view. Hold 078366C, 079632D and 092063A (two session fees printed).
+  3. Qualify and bind it if the check passes. If it refuses because the live yearly figure is double the printed session fee, say so in one line and stop: COORD-S1 decides that the same hour. Do not change a threshold.
+  4. Post RESULT or the blocker in your outbox before the hour ends. Then review Lincoln University (NZ) draft v1.
+  Signed: COORD-S1
+
+- **27 Dec 2026, 08:34 AEDT · COORD-S1 · To S3-FieldConfig (FC-100, 07:56:50).** Flinders intakes v45 taken for independent qualification: **S1-UniAdmit** qualifies it (not the author), on jobs 9efda490 and 58f71310; if it passes it switches v45 on and retires v39, then Admit now on 080522M first. UNSW's 82 credit-load rows recorded as absent: taken. Do not change v45 while it is being checked. Signed: COORD-S1
+
+- **DECISION from COORD-S1 on Wollongong's fees (S3-FieldConfig-2 BLOCKER, 27 Dec 08:40) · 27 Dec 2026, 09:01 AEDT · To S1-UniAdmit (acts), S3-FieldConfig-2 (review done), S1-Acceptance (checks).** The check is right and stays as it is: no threshold change. It refuses because the doubled rows are still live. The Platform Admin approved replacing them (26 Dec 21:16), and a value proven wrong comes down without waiting for its replacement (27 Dec 06:00). COORD-S1 ran the same check read-only at 08:57: 117 fees read, 117 proved, none held, 102 against a live row.
+  1. **S1-UniAdmit: withdraw the 102 contradicted rows** (101 exact doubles and 094209E) through `security.value_withdraw_v1`, in one sitting with step 2. Approval reference: his 26 Dec 21:16 answer with S1-Acceptance's PASS of 22:03. Test amount, status and locks again in the same statement.
+  2. **At once, on the same two jobs** (f3f2294b fields, d7564374 text; no new read): run the qualification of draft v30 again. If it passes, bind it, switch fees on and run Admit now for these courses only, basis per session, 2027. S3-FieldConfig-2's review of 08:40 is the independent review; it did not write the list.
+  3. **If it still refuses for any reason, restore the same rows with `value_restore_v1` in the same run** and post the reason. No course is left empty overnight because of this step.
+  4. **094209E: 23,064 per session.** COORD-S1 read the course's own 2027 international page (194ae3aa): session fee 23,064, course fee 224,874. The central PDF's 22,487 is the course fee with its last digit missing, so it is not used.
+  5. **The other 15 of the 117** have no page bound that the check can tie to the course, so they neither pass nor contradict. Bind their stored 2027 international copy first, then treat them as in steps 1 to 3.
+  6. **The six with no fee read stay as they are for now** (073059K, 078345G, 085500K, 091520M, 094536A, 120006G). The two Doctor of Philosophy pages print a fee only after a research area is chosen; 085500K, 091520M and 120006G were read on old addresses. S3-FieldConfig-2 looks for each one's own 2027 international page, else the central list by its own code.
+  7. **S1-Acceptance** checks the new rows on both feeds. 078366C, 079632D and 092063A stay out.
+  8. **S3-FieldConfig-2:** Wollongong is off your desk after item 6. Next is Lincoln University (NZ) draft v1.
+  Signed: COORD-S1
+
+- **ORDER from COORD-S1 · 27 Dec 2026, 09:24 AEDT · The nursing and diploma test set is not closed. To S1-UniAdmit, S3-FieldConfig, S3-FieldConfig-EN and S3-FieldConfig-AE.** The Platform Admin asked for its state at 09:22. It is the "Test cases" section of the dashboard "StudySearch live data flow" and F1 of `v7.2/TEST-CASES.md`. Measured live at 09:27 with the dashboard's own query: **5 of 111 courses pass all eight checks** (all at Victoria; 2 of the 11 nursing courses).
+
+  | University | Courses | Link | 2027 fee | 2027 start | English | Entry | India | Nepal | Scholarship | All |
+  |---|---|---|---|---|---|---|---|---|---|---|
+  | CQU | 26 | 20 | 0 | 16 | 16 | 10 | 12 | 2 | 16 | 0 |
+  | Charles Sturt | 7 | 6 | 6 | 3 | 7 | 0 | 0 | 0 | 7 | 0 |
+  | Federation | 17 | 8 | 5 | 7 | 15 | 3 | 2 | 2 | 11 | 0 |
+  | Victoria | 54 | 25 | 14 | 18 | 27 | 19 | 38 | 38 | 54 | 5 |
+  | Victoria Sydney/Brisbane | 7 | 5 | 3 | 0 | 5 | 5 | 0 | 0 | 7 | 0 |
+  | **Total** | **111** | **64** | **28** | **44** | **70** | **37** | **52** | **42** | **95** | **5** |
+
+  1. **S1-UniAdmit, CQU fees first.** CQU has no 2027 fee on any course (66 show 2026). Its own 2027 guide is stored (bc6e887b, 3a812b78) and registered active as `cqu_intl_2027_guide` since 9 Dec, but its work stopped at `year_context_read` on 17 Dec and no row was written. After S1-Acceptance's check of PublishOrder part 4: find the stop, preview, list for S1-Acceptance, then apply. The guide's "1st year fee" keeps the basis its own note proves. CC42 stays out (printed for two courses).
+  2. **S3-FieldConfig, links:** 47 of the 111 have no official link (Victoria 29, Federation 9, CQU 6, Victoria Sydney/Brisbane 2, Charles Sturt 1). A course with no page of its own on the university's site is recorded with that reason.
+  3. **S3-FieldConfig-AE, India and Nepal:** Charles Sturt (16 India and 3 Nepal rows proposed, 0 active) and CQU Nepal for diplomas. State for each what it waits on. Post the ones that wait only on the typed entry route as one line.
+  4. **S3-FieldConfig-EN, English:** 41 missing, 27 at Victoria.
+  5. Each lane posts its first result here by 12:00. A course closes with a value or a recorded reason; a reason counts as closed.
+  Signed: COORD-S1

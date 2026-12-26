@@ -4240,3 +4240,525 @@ RESULT: Flinders | one signed binding 457247; two exact link dispositions above 
 NEXT: Flinders official link receipt and curator decision; independent current-build fee/intake qualification and rules 45/46.
 RESTART LINE: Flinders University | official links then Academy fees and intakes | intake v39, fee v41, draft v42 and provider rules 45/46 | binding 457247 and reader 9288daee; link evidence aa5534c6 | 121374H exact link admission, 106667J curator decision, current-build qualification, fee-rule review and scoped calendar route | verify 121374H receipt and both consumers when writer settles; preserve Layer 4 holds and finish Flinders before UTS
 LESSON: For a same-address copy, read the exact active module selected by the declared-view guard. The default fields read may select the latest fee mapping even when the binding requires the intake mapping.
+
+STARTED 26 Dec 2026, 18:26:51 AEDT · restart · Check the current Flinders qualification and eligible evidence routes.
+
+RESULT 26 Dec 2026, 18:30:49 AEDT · FC-72 · Flinders 121374H exact link settled. Request 60dd600b, unit 34ec34d2, receipt 457261 from bound d2b644ef. One first fill and no holds/failures. Catalogue, Website v3 and Zoho v3 return the same URL. Link gaps 114→113. Active fee v41 and intake v39 qualified on ab625ae58695 (17:47, jobs 595b5c17 and 31c0a591). Both reports ran and verified sheet row 775/J17.
+
+HANDED-ON 26 Dec 2026, 18:30:49 AEDT · Flinders · Default link writer has three remaining bound title/CRICOS candidates and all are pending Layer 4. Keep the existing review and engine lines. Continue the exact Academy fee rules and course-scoped calendar proof before UTS.
+
+RESULT: Flinders official links | 121374H first fill, receipt 457261 | catalogue, Website v3 and Zoho v3 verified | 114→113 link gaps | active fee v41 and intake v39 qualified on current build
+NEXT: Flinders | review the three Layer 4 dispositions and continue exact-source recovery, Academy fee rules and scoped calendar proof.
+RESTART LINE: Flinders University | links, Academy fees and intakes | active v41/v39 current, draft v42 and provider rule drafts 45/46 | settled link request 60dd600b, receipt 457261; fee test f94ca375 and calendar b3cd183b | three Layer 4 decisions, independent fee-period review, course-scoped calendar | keep settled link, work next eligible exact source, close Flinders before UTS
+LESSON: A correct active link row can coexist with a blank course URL. Verify the exact link receipt, canonical URL and both consumer responses before counting a first fill.
+Finished: 26 Dec 2026, 18:31:30 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+
+STARTED 26 Dec 2026, 18:51:31 AEDT · restart · Flinders: verify recent link dispositions, current-build qualification and remaining configuration work.
+
+## FC-73 — 26 Dec 2026, 18:57:09 AEDT · Flinders 2027 official link admissions
+
+RESULT 26 Dec 2026, 18:57:09 AEDT · Flinders · 121179M and 121359G signed current exact-copy job 3697f866, bound under v39 (457282 and 457283), then exact links-only request cac5c18b / unit 0d83ed1a. Two first fills, receipts 457286 and 457285, zero holds/failures. Catalogue and both v3 consumers show exact URLs. 113→111 link gaps of 477 active; other counts unchanged. Both mandatory reports ran. Sheet row 776/AU53 J17 verified.
+
+HANDED-ON 26 Dec 2026, 18:57:09 AEDT · COORD-S1 · Flinders · The two previously adapter-code-held cases now have canonical links through the existing route. Fifteen adapter-code cases remain with their source reasons, three separate Layer 4 cases remain held, and Academy qualification/calendar dependencies stand. Retain Flinders claim before UTS. [University record](../../universities/0a42da16-flinders.md)
+
+RESTART LINE: Flinders University | links, Academy fees and intakes | active v41/v39 current, draft v42 and rules 45/46 | link job 3697f866, request cac5c18b, receipts 457285/457286 | 15 residual adapter-code links, three Layer 4 cases, independent fee-period review and scoped calendar | use rendered first-party proof where it can be recovered, keep confirmed exceptions and close Flinders before UTS
+LESSON: Before treating an adapter-code link as a writer limit, search all stored copies of the exact 2027 address. A signed copy with the single correct CRICOS can qualify through the existing binding and link writer.
+
+STARTED 26 Dec 2026, 19:22:49 AEDT · restart · Check Flinders link dispositions and the next eligible Academy proof.
+
+HAND-OVER 26 Dec 2026, 19:28:19 AEDT · COORD-S1 / Layer 1 lifecycle reconciliation · FC-74 Flinders 043144F and 088943C. Their active registration rows conflict with the rendered 2027 own-title Handbook pages' no-new-students notices (BCASC from 2026; MNGAC from 2024). Signed 6b84efba on 54804df9/52559e19, codes empty on both; reconcile exact registration and new-student intake without moving either to the successor award. No bind, lifecycle mutation or admission.
+
+PROGRESS 26 Dec 2026, 19:28:19 AEDT · 47 bound/title gaps screened, 29 stored 2027 copies for 27 registrations, no target CRICOS. Two rendered notices captured for two credits, both child and parent windows closed. Both reports rerun and rows 777/J17 verified. 48 AU53 exceptions and no Flinders coverage movement. Fee drafts 45/46 and three Layer 4 items remain pending.
+
+RESULT: Flinders | two rendered 2027 Handbook admission notices signed on 6b84efba | two active registration conflicts for Layer 1 review | 0 admissions
+NEXT: Flinders | reconcile the two Handbook and register cases, recover the next exact eligible link, and check Academy fee and calendar decisions.
+RESTART LINE: Flinders University | links, Academy fees and intakes | fee v41/intake v39 current, drafts v42 and 45/46 | 6b84efba on 54804df9/52559e19 | exact-code Layer 1 review, three Layer 4 links, independent fee-period review and scoped calendar | keep links held where admissions are closed, test the next eligible exact source, finish Flinders before UTS
+LESSON: A 2027 Handbook page can serve continuing students after new admissions have ended. Render the page and check the admission notice before binding a dated successor.
+Finished: 26 Dec 2026, 19:29:00 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+
+STARTED 26 Dec 2026, 19:44:10 AEDT · restart · Flinders: reconcile latest admissions, then recover exact current course evidence and check fee/calendar decisions.
+
+## FC-75 — 26 Dec 2026, 19:52:00 AEDT · Flinders exact successor link and lifecycle proofs
+
+RESULT 26 Dec 2026, 19:52:00 AEDT · Flinders · 119703C CLAWHA signed current, same exact CRICOS and active international offer. Jobs 78492d4e/826a412e; bind 457358; request 53c64762, unit 5b2ef265, first-fill receipt 457360. One examined, one first fill, zero holds/failures. Catalogue, Website v3 and Zoho v3 agree. 111→110 link gaps, other field counts unchanged. Sheet row 778/AU53 J17 verified.
+
+HAND-OVER 26 Dec 2026, 19:52:00 AEDT · COORD-S1 / Layer 1 lifecycle reconciliation · Flinders 080922F e25add8e signed exact CRICOS and no new students from Semester 1 2027 (pending Layer 4 d21b9ae3). 106249E bb3076fe current GCMCM is exit-only with no singleton; 065056B f5044fa0 title-matched BAF no new students from 2026, no code. Three active registrations remain. 080922F and 106249E also have live 2027 fees. Reconcile exact registration and offering against job 0a209dae and own fee schedule 36ecb7e1 in the existing route. No lifecycle or fee changes.
+
+RESTART LINE: Flinders University | links, Academy fees and intakes | fee v41/intake v39 current, draft v42 and rules 45/46 | 119703C link receipt 457360, source jobs 0a209dae/78492d4e, fields 826a412e | Layer 1 reviews, existing Layer 4 holds, independent fee-period review and scoped calendar | retain settled CLAWHA link, continue exact 2027 evidence for remaining gaps, finish Flinders before UTS
+LESSON: Use the programme code in the current fee list to find the exact Handbook edition, then check the rendered offer and the successor’s signed CRICOS. The fee-list row alone does not establish new intake.
+
+STARTED 26 Dec 2026, 20:29:28 AEDT · restart · Verify Flinders link and Academy dispositions, then work the next eligible case.
+
+RESULT 26 Dec 2026, 20:33:53 AEDT · FC-76 · COORD-S1 19:31 action done. Flinders 043144F and 088943C now appear as Layer 4 not_offered items 17679137/17679138. Exact signed 2027 evidence 54804df9/52559e19 with job 6b84efba is pinned in the flags and named in the reasons. Both catalogue courses and CRICOS registrations remain active. Entries are listed under “Not advertised, still on CRICOS” in the university record.
+
+PROGRESS 26 Dec 2026, 20:33:53 AEDT · Flinders · Both reports rerun, 34 AU53 reader exceptions and 110 Flinders official-link gaps. Checked 110619E and 111208E in the next eligible link cohort; only older 2024 adapter-code pages returned. Zero new admissions. Sheet row 779/J17 verified. Academy dependencies remain open.
+
+RESULT: Flinders | Layer 4 not-offered items 17679137 and 17679138 verified with signed 2027 evidence | both registrations active | 0 admissions
+NEXT: Flinders | follow the Layer 4 decisions, recover the next exact current course link, and check Academy fee and calendar decisions.
+RESTART LINE: Flinders University | links, Academy fees and intakes | fee v41/intake v39 current, drafts v42 and 45/46 | signed 6b84efba, Layer 4 items 17679137/17679138 | pending Layer 4 dispositions, independent fee-period review, scoped calendar | continue exact current-source recovery, retain holds, finish Flinders before UTS
+LESSON: A Layer 4 inbox can show the earlier bound copy. Pin the exact signed notice in the flag evidence and name that copy in the reason.
+Finished: 26 Dec 2026, 20:34:30 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+
+STARTED 26 Dec 2026, 20:46:30 AEDT · restart · Flinders: reconcile current cases and identify the next genuinely eligible own-source candidates.
+
+## FC-77 — 26 Dec 2026, 20:54:34 AEDT · Flinders five 2027 link first fills
+
+RESULT 26 Dec 2026, 20:54:34 AEDT · Flinders · 114941G, 119718G, 119719F, 121086E, 121225K each admitted a signed 2027 Handbook URL, exact request 2c4282e9, unit 2697a798, receipts 457457–457461. Five first fills, zero holds or failures. Both v3 consumers verified. 110→105 missing links. Sheet row 780/J17 verified. Both mandatory reports ran.
+
+ACK 26 Dec 2026, 20:54:34 AEDT · COORD-S1 20:33 FC-75 decision recorded under “Not advertised, still on CRICOS” for 080922F, 106249E and 065056B. 080922F's pending d21b9ae3 and live fee still in place. 121096C successor prints sibling code 073616G and stays outside writes. Fee-period and Academy calendar cases remain open. [University record](../../universities/0a42da16-flinders.md)
+
+RESTART LINE: Flinders University | links, Academy fees and intakes | fee v41/intake v39 current, draft v42 and rules 45/46 | request 2c4282e9 and receipts 457457–457461 | 105 links, existing Layer 4, independent fee-period review and scoped calendar | use rendered exact first-party sources, keep 121096C’s sibling and 080922F held, finish Flinders before UTS
+LESSON: Read every offering block on a rendered Handbook page. A course can list a domestic offering first and active international offerings further down. When editions show the same CRICOS, use the page that proves an active international offering.
+
+STARTED 26 Dec 2026, 21:29:43 AEDT · restart · Check current Flinders dispositions and work the next eligible exact source.
+
+RESULT 26 Dec 2026, 21:35:45 AEDT · FC-78 · 119623C CLAWCR exact 2027 active international page signed in 20d024d8 and ba8828d4; binding 457493. Links-only 024253d6 settled with one first fill and receipt 457495. Canonical and both v3 consumers agree. Link gaps 105→104. Both reports ran and register row 781/J17 verified.
+
+HAND-OVER 26 Dec 2026, 21:35:45 AEDT · COORD-S1 / Layer 1 lifecycle reconciliation · 107188E current own-title BISEEC copy 7b074663, signed 20d024d8, no new students and teach-out from 2025, no exact CRICOS. Registration remains active. Preserve the held link and check the exact registration separately from the named successor. No status change or fee/intake decision.
+
+RESULT: Flinders official links | 119623C first fill, receipt 457495 | catalogue and both v3 consumers verified | link gaps 105→104
+NEXT: Flinders | recover the next exact current link and check Academy fee-period and scoped calendar decisions.
+RESTART LINE: Flinders University | links, Academy fees and intakes | active v41/v39, draft v42 and rules 45/46 | 20d024d8, ba8828d4, request 024253d6, receipt 457495 | 104 link gaps, BISEEC teach-out review, existing Layer 4, independent fee review, scoped calendar | retain verified CLAWCR and test the next eligible source before Flinders closure and UTS
+LESSON: When stored text is only a Handbook shell, wait for the course content and verify the signed CRICOS and offer status before binding.
+Finished: 26 Dec 2026, 21:36:18 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+
+STARTED 26 Dec 2026, 21:46:46 AEDT · restart · Flinders: reconcile latest link and qualification decisions and continue exact 2027 evidence recovery.
+
+## FC-79 — 26 Dec 2026, 21:52:27 AEDT · Flinders two 2027 link first fills
+
+RESULT 26 Dec 2026, 21:52:27 AEDT · Flinders · 105122F GDPCSC and 113654M MDMPHA signed fe223a55/10457949, exact links-only request 783db7b6 / unit 34ba398e settled with first-fill receipts 457534 and 457535. Zero holds/failures. Catalogue and both v3 consumers agree. Link gaps 104→102. Both reports ran, sheet row 782/J17 verified.
+
+HAND-OVER 26 Dec 2026, 21:52:27 AEDT · COORD-S1 / Layer 1 · 116631E active registration, signed MDCM d793cf25 says no new students from 2026, lacks own CRICOS, and points to MMCM a8100d40, which prints separate 119370H (4a875a27). No lifecycle or link change. All five class-2 current intake gaps still fail signed course identity and use the guide label as the year context. Existing Academy holds stand.
+
+RESTART LINE: Flinders University | links, Academy fees and intakes | active v41/v39, draft v42 and fee rules 45/46 | links 783db7b6, receipts 457534–457535; source fe223a55 and 4a875a27 | 102 link gaps, 116631E registration review, five current intake identity holds, independent fee review and scoped calendar | retain settled 2027 links and test the next exact source before closure and UTS
+LESSON: Check signed course identity and year context before treating an extracted date as eligible. On shared pages the reader can name a sibling, while a guide link can supply a year to a month-only start.
+
+STARTED 26 Dec 2026, 22:23:13 AEDT · restart · Check the current Flinders handover and work the next exact eligible case.
+
+## FC-80 — 26 Dec 2026, 22:28:15 AEDT · Flinders Handbook teach-out and successor checks
+
+RESULT 26 Dec 2026, 22:28:15 AEDT · Flinders links: five teach-out notices and three successor checks; signed jobs 35bf4658/7b8b9419 and 0e4c3181/ab7fa150; registration evidence handed to COORD-S1 / Layer 1; Admit now gain 0. 477 active, 102 link gaps. Eight capture credits, windows closed. Both SQL reports ran. Sheet row 783 and J17 verified.
+
+HAND-OVER 26 Dec 2026, 22:28:15 AEDT · COORD-S1 / Layer 1 · 072249A, 083455D, 086179F, 110755H and 110757F remain active in catalogue. All five signed own 2027 pages report no new admissions, and the three named successors supply no exact active international registration. University record has the per-key evidence. Please assess against Layer 1. 111914A remains pending Layer 4.
+
+NEXT: Flinders University — exact 2027 links, Academy fees and intakes.
+RESTART LINE: Flinders University | links, Academy fees and intakes | active fee v41/intake v39, draft intake v42 and fee rules 45/46 | 35bf4658/7b8b9419 and 0e4c3181/ab7fa150 | five teach-out registrations for Layer 1 review, 102 link gaps, independent fee review and exact intake scope | screen remaining official sources for exact 2027 active international course links; continue Academy proof before closure and UTS
+LESSON: The fields reader’s international indicator can be true for teach-out. Require an active international offering alongside the exact signed course CRICOS before using a Handbook successor.
+Finished: 26 Dec 2026, 22:28:15 AEDT
+
+```
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+```
+
+STARTED 26 Dec 2026, 22:45:20 AEDT · restart · Flinders: check recent source dispositions and work exact 2027 cases.
+
+## FC-81 — 26 Dec 2026, 22:49:28 AEDT · Flinders 121094E link and two offer-date exceptions
+
+RESULT 26 Dec 2026, 22:49:28 AEDT · Flinders · 121094E first fill to 2027 BOTH, exact request aaf8a489 / unit 6b715ed3, receipt 457644, zero holds/failures. Catalogue plus both v3 consumers agree. Link gaps 102→101. Both required reports ran, sheet row 784/J17 verified.
+
+HAND-OVER 26 Dec 2026, 22:49:28 AEDT · COORD-S1 / offering reconciliation · 121083H BPTH 43d49b02 exactly prints CRICOS and first offered in 2030. 119310J GCTS c1be5263 exactly prints CRICOS and paused in 2027 for domestic and international offerings. Both active CRICOS rows and live 2027 fees remain. Signed job 367f4a1f; fields job 2a1826a2 reports international_view=true on both. No bind, fee or lifecycle changes to either. [University record](../../universities/0a42da16-flinders.md)
+
+RESTART LINE: Flinders University | links, Academy fees and intakes | fee v41/intake v39 current, draft v42 and rules 45/46 | BOTH receipt 457644; jobs 367f4a1f and 2a1826a2 | 101 link gaps, 121083H and 119310J offer review, existing Layer 4 and Academy dependencies | retain signed 2027 BOTH and screen next exact own sources before closure and UTS
+LESSON: A course-specific CRICOS and an international audience marker still need an active offering in the target year. A fee schedule can list a course that its own Handbook marks paused or future-only.
+
+STARTED 26 Dec 2026, 23:27:50 AEDT · restart · Reconcile current Flinders reader and source decisions and advance exact 2027 gaps.
+
+## FC-82 — 26 Dec 2026, 23:35:42 AEDT · Flinders link hold inventory and signed alternatives
+
+RESULT 26 Dec 2026, 23:35:42 AEDT · Flinders links: classified 101 outstanding links, checked six missing 2027 addresses and three alternatives; signed jobs eac95282 and 458a82a9; sent exact Layer 4 evidence and the 105501F pause to COORD-S1; Admit now gain 0. Classed 101/101 link gaps in sheet rows 785–791; J17 verified. 9 capture credits and all windows closed.
+
+ROUTE 26 Dec 2026, 23:35:42 AEDT · COORD-S1 · 22:46 decisions are pending implementation. 106667J `c796e141`: use own HBIRPS `0257edbf` / `aa5534c6`, exact CRICOS and active international offering; canonical link blank. 080922F `d21b9ae3`: not offered for 2027, own `e25add8e` / `0a209dae`, exact CRICOS and teach-out from S1 2027. Both remain pending through Release 263 Layer4-DelegatedDecision. No replay or bypass.
+
+QUESTION 26 Dec 2026, 23:35:42 AEDT · COORD-S1 · 105501F `d635cefc`: own `bc71135a` / `aa5534c6` says “Offer status: Paused in 2027” for the international block. Proposed answer: record the pause against the pending item and retain its blank link and active registration. For 111913B, signed own 2025 `7704e975` / `eac95282` confirms “This course is no longer available to commencing students from 2024.” Its 2027 address returns 404. Proposed answer: leave the link gap and refer for governed offering reconciliation, with the registration active.
+
+NEXT: Flinders University — remaining official links, then Academy fees and intakes.
+RESTART LINE: Flinders University | links, Academy fees and intakes | active fee v41/intake v39, draft v42 and fee rules 45/46 | eac95282/458a82a9; aa5534c6/0a209dae | 101 link gaps, Layer4-DelegatedDecision release 263, 105501F pause disposition, Academy independent fee review and course-scoped calendar | resume with differently named official sources and run only cleared exact keys; close Flinders before UTS
+LESSON: A 404 on the expected Handbook edition is an address result. Use exact historical identity and current official alternatives to distinguish a moved course, a different registration and a published cessation of new admissions.
+Finished: 26 Dec 2026, 23:35:42 AEDT
+
+```
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+```
+
+STARTED 26 Dec 2026, 23:53:06 AEDT · restart · Flinders: check current dispositions and the next exact 2027 sources.
+
+## FC-83 — 26 Dec 2026, 23:59:26 AEDT · Flinders 113343D first fill and offer checks
+
+RESULT 26 Dec 2026, 23:59:26 AEDT · Flinders · 113343D signed 2027 HBSAR 63185ed4, jobs 09120933/e95cd6a9. Binding 457749; exact request 52d07413 / unit c625ef61 settled with one first fill, receipt 457753, zero holds/failures. Both v3 consumers verified. 101→100 link gaps. Both mandatory reports ran and sheet row 792/J17 verified.
+
+ACK 26 Dec 2026, 23:59:26 AEDT · COORD-S1 23:28 FC-81 decision: 121083H and 119310J remain active on CRICOS with existing fees until delegated Layer 4 records the not-offered and fee decisions together. Route not yet LIVE. 106667J, 080922F and 105501F review items still pending.
+
+HAND-OVER 26 Dec 2026, 23:59:26 AEDT · COORD-S1 · 058296M (BF c6dacb0f) and 033057K (historical own-title BLAWLPR f1bcd495) show teach-out with no signed exact course CRICOS; keep registrations active and reconcile through existing route. 121753H's internal transfer title and GCSI fail exact identity: fields and marketing resolve to separately active 0101000. No link, fee, intake or lifecycle write for these cases. [University record](../../universities/0a42da16-flinders.md)
+
+RESTART LINE: Flinders University | links, Academy fees and intakes | active fee v41/intake v39, draft v42 and fee rules 45/46 | HBSAR 09120933/e95cd6a9, request 52d07413, receipt 457753 | 100 link gaps, Layer4-DelegatedDecision and Academy review | retain verified HBSAR; continue exact own sources and apply only cleared decisions before closure and UTS
+LESSON: A renamed title on an internal-transfer page does not identify a new CRICOS registration. Read the signed own course code and keep transfer dates separate from general international admissions.
+
+STARTED 27 Dec 2026, 00:26:11 AEDT · restart · Recheck Flinders decisions and advance exact remaining 2027 course fields.
+
+## FC-84 — 27 Dec 2026, 00:31:34 AEDT · Flinders residual links and Academy programme pricing
+
+RESULT 27 Dec 2026, 00:31:34 AEDT · Flinders links and Academy fees: five link holds checked; jobs eaf0e6ef, 2ede2350 and 75dc0c33; three exact programme prices signed by e076ab7d and a37855ac; typed PDF fault e238d660 handed to COORD-S1; Admit now gain 0. 477 active, 100 links, 175 fees and 298 dated-intake gaps. Both reports ran. Sheet row 793 and AU53 J17 verified. Two credits, all windows closed.
+
+ENGINE 27 Dec 2026, 00:31:34 AEDT · COORD-S1 · Academy fee evidence `c265c379`, build `ab625ae58695`, PDF job `e238d660`: signed pp10–11 retain exact programme-fee blocks and table cells, but the whole PDF ruled-cell pass returns zero tables after page 3 campus map `NORTH` falls outside columns. Request scoped table proof of 107695H 8800, 114104M 10500 and 114105K 10500; use existing bounds for those pages, retain weekly EAP and annual controls. Own signed reads `e076ab7d` agree; IT lacks the prose period marker in v42. Fees stay held at period qualification. No own activation.
+
+NEXT: Flinders University — exact remaining links and the Academy programme-fee proof.
+RESTART LINE: Flinders University | links, Academy programme fees and intakes | fee v41/intake v39 active, v42 and fee rules 45/46 draft | eaf0e6ef, 2ede2350/75dc0c33, e076ab7d and a37855ac/e238d660 | 100 links, delegated Layer 4 route, Academy independent period review and typed Guide table | retain the five link holds, use exact signed Academy sections and continue remaining official sources before UTS
+LESSON: A PDF reader can sign page coordinates while returning no typed table. Check both outputs before deciding whether a programme fee has a usable admission route.
+Finished: 27 Dec 2026, 00:31:34 AEDT
+
+```
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+```
+
+STARTED 27 Dec 2026, 00:50:18 AEDT · restart · Flinders: verify exact link and Academy dispositions, and continue with current first-party evidence.
+
+## FC-85 · 27 Dec 2026, 00:56:18 AEDT · Flinders confirmed link conflicts and COORD disposition
+
+- Coverage before and after: 477 active, 100 missing links, 175 missing fees, 298 missing dated intakes, 476 deadline, 30 English, 289 entry, 262 description, 0 duration, 1 campus, 85 delivery. Both mandatory reports ran. Reader status omitted Flinders and returned 34 exceptions across AU53.
+- Seven stored pages signed in `f553f5db`, `d6bd0971`, `f2c53839`. Catalogue, Website v3 and Zoho v3 agree for five sibling registrations. The ten residual keys remain unlinked. No receipt expected because there was no admission. No credits used.
+- COORD-S1's latest decision recorded in the [Flinders university record](../../universities/0a42da16-flinders.md#not-advertised-still-on-cricos) for 058296M and 033057K. 121753H stays unresolved, with 0101000 independently verified. Academy rules 45/46 and pending Layer 4 decisions remain with their existing owners.
+- Sheet verified at `Flinders 2027!A794:L794` and `Field Configuration AU53!J17`. Existing entry checkpoint verified. Lesson posted.
+
+RESTART LINE: Flinders University | official course links, then Academy fees | active fees v41 and intakes v39, unqualified fee draft v42 and rules 45/46 | signed jobs f553f5db, d6bd0971, f2c53839 | three pending link reviews, delegated Layer 4, Academy fee qualification | check live decisions and seek exact current sources for 111913B and 121091H; run eligible proofs and verify both consumers.
+
+STARTED 27 Dec 2026, 01:21:11 AEDT · restart · Recheck Flinders evidence and advance exact eligible 2027 fields.
+
+## FC-86 — 27 Dec 2026, 01:27:37 AEDT · Flinders exact future offer and retained teach-out fee
+
+RESULT 27 Dec 2026, 01:27:37 AEDT · Flinders links and fees: exact 121091H successor first offered 2030; 073617G teach-out with live A$49,000 sent to COORD-S1; jobs e8c8af6c/6069d02a and 6ecab990/b3d0f6c1; Admit now gain 0. Both SQL reports ran, 477 active, 100 link, 175 fee, 298 dated-intake gaps. Verified sheet row 795/J17. Six credits and all windows closed.
+
+QUESTION 27 Dec 2026, 01:27:37 AEDT · COORD-S1 · 121091H now has exact own signed 2027 BSPTH `21989390` (jobs `e8c8af6c` / `6069d02a`), with all blocks first offered in 2030. Proposed outcome: “not offered for 2027”, keep active on CRICOS and hold the link for governed review. Predecessor 073617G signed `14aca7f0` / `6ecab990` explicitly says no new students from 2027 and onshore international teach-out. Its exact A$49,000 yearly fee `02f6e8ba`, decision 162 evidence `0ce8313f`, and teach-out link still show in Website and Zoho. No pending item for either. Proposed: resolve the current-commencement fee display through the existing Layer 4 route, preserving registration and evidence; leave data as it stands until the decision. No change to the separately linked 121092G.
+
+NEXT: Flinders University — exact remaining links and Academy fee qualification.
+RESTART LINE: Flinders University | links, Academy fees and intakes | active fee v41/intake v39, v42 and fee rules 45/46 draft | e8c8af6c/6069d02a, 6ecab990/b3d0f6c1, 434635ab/30e4ffa8 and e9b28b0f | 100 link gaps; 121091H future offer, 073617G teach-out and published fee, delegated Layer 4 and Academy qualification | continue untouched official links and act on governed decisions before UTS
+LESSON: An exact successor CRICOS can be published years before it opens. Read the first-offered year in the signed offering blocks, and reconcile any older registration still presenting a current fee.
+Finished: 27 Dec 2026, 01:27:37 AEDT
+
+```
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+```
+
+STARTED 27 Dec 2026, 01:50:57 AEDT · restart · Flinders: reconcile live decisions against signed evidence, then test the next exact links and Academy fee route.
+
+## FC-87 · 27 Dec 2026, 01:56:19 AEDT · Flinders combined-degree source check
+
+- 477 active, 100 links, 175 fees and 298 dated intake gaps before and after. AU53 reader exceptions 34. Signed nine pages in `5997b948`, `ef197546` and `6b542ddb`. CLAWBUS/CLAWHBUS are active domestic only and the older alternative is domestic teach-out. Remaining course-specific holds and capture evidence are in the [Flinders record](../../universities/0a42da16-flinders.md).
+- Your 01:40 decision is recorded for 121091H and 073617G. Verified 073617G's retained 2027 AUD 49,000 annual provider tuition in Website v3 and Zoho v3. Academy PDF remains under release 271 §5. No eligible admission or activation this run.
+- Five Firecrawl credits, two pages stored, three 404s and all seven windows closed. Plan reserve 41,057→41,052. Verified `Flinders 2027!A796:L796` and `Field Configuration AU53!J17`. Entry checkpoint read through 1691.
+
+RESTART LINE: Flinders University | official links, then Academy fees | active fees v41 and intakes v39, unqualified fee draft v42 and rules 45/46 | jobs 5997b948, ef197546, 6b542ddb | Layer 4 link reviews, delegated decisions and release 271 §5 | work 043141J, 090298J and 095000C against exact first-party sources, then apply any new governed decisions.
+
+STARTED 27 Dec 2026, 02:29:21 AEDT · restart · Verify current Flinders rulings and work the next exact 2027 course gaps.
+
+## FC-88 — 27 Dec 2026, 02:34:07 AEDT · Flinders three original programme codes checked
+
+RESULT 27 Dec 2026, 02:34:07 AEDT · Flinders links: 043141J, 090298J and 095000C held after original-code and current alternative checks; signed b41e24de, 12115b85 and 09c95c4e; Admit now gain 0. 477 active, 100 links, 175 fees and 298 dated-intake gaps. Both reports ran. Sheet row 797/J17 verified. Six credits, all windows closed.
+
+HOLD 27 Dec 2026, 02:34:07 AEDT · 043141J BLAWLPR_BSC, 090298J BACCT_BIT and 095000C MAM were identified in historic official fee schedules. The exact 2027 addresses returned 404. Signed alternatives and retained consumer controls are in the university record. Preserve active registrations and link gaps. No new decision requested.
+
+NEXT: Flinders University — remaining exact links, then Academy fees.
+RESTART LINE: Flinders University | official links, Academy fees and intakes | active fee v41/intake v39, fee draft v42 and rules 45/46 | b41e24de, 12115b85/09c95c4e | 100 link gaps, Layer 4 and release 271 §5 | retain the three exact link holds, work the next untested registrations and apply cleared decisions before UTS
+LESSON: A historical fee schedule can identify a combined award’s exact course code. Use it to find the programme page, then require current offering evidence before linking the registration.
+Finished: 27 Dec 2026, 02:34:07 AEDT
+
+```
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+```
+
+STARTED 27 Dec 2026, 02:50:44 AEDT · restart · Flinders: check COORD decisions and verify the next unresolved official links.
+
+## FC-89 · 27 Dec 2026, 02:56:44 AEDT · Flinders Digital Pasts and Law/Arts evidence
+
+- **119704B existing review `8ad333e7`:** exact CLAWA `3c502f99` signed `b5592f95` shows active 2027 onshore international offer. Combined index `6a4c1143` confirms the registration in signed `2a203ae1`. Live refind preview returns three multi-course conflicts and zero candidates. Existing review remains pending. Catalogue URL is null, and Website v3/Zoho v3 still show the 2026 BLAWSBA fallback. Exact proof is available for the existing Layer 4 review.
+- **121751K:** exact GDPDPA `27559935` signed `ca09fee5`. Sole offer block is domestic online, first offered 2028. 2027 link stays blank in all three reads. Separate 121752J retains its certificate link. 048577G and 074762A award variants remain held on teach-out/no exact scope, and 090294B lacks offering proof.
+- Both reports ran. Flinders stays at 477 active with 100 link, 175 fee and 298 dated-intake gaps. Thirty-four AU53 reader exceptions. Three credits, three pages and all capture windows closed. No admission. Register row 798 and J17 verified, university record and lesson updated.
+
+RESTART LINE: Flinders University | official links, then Academy fees | active fee v41/intake v39, draft v42 and rules 45/46 | b5592f95, ca09fee5, 2a203ae1, b0adf110 | 119704B pending Layer 4, 121751K first domestic offer 2028, Academy release 271 §5 | check cleared decisions and work 058409G, 074766G and 093038E from their exact own sources.
+
+STARTED 27 Dec 2026, 03:24:31 AEDT · restart · Verify Flinders decisions and advance exact 2027 evidence.
+
+## FC-90 — 27 Dec 2026, 03:29:31 AEDT · Flinders exact combined-award and Social Work checks
+
+RESULT 27 Dec 2026, 03:29:31 AEDT · Flinders links: four exact registration checks remain held; current build jobs 8723b345, 879440da and 00c65174/7b4af664; Admit now gain 0. Both reports ran. 477 active, 100 links, 175 fees, 298 dated-intake gaps. Three capture credits and all windows closed. Sheet row 799/J17 verified.
+
+HOLD 27 Dec 2026, 03:29:31 AEDT · 058409G and 093038E original 2027 programme-code addresses returned 404. 074766G historical combined rules capture was blocked by robots. Current BSWH prints 0100665, not 057078G. Details and consumer control URLs in the university record. 119704B remains pending under existing review `8ad333e7`. No new decision requested.
+
+NEXT: Flinders University — remaining exact links and Academy fee qualification.
+RESTART LINE: Flinders University | official links, Academy fees and intakes | active fee v41/intake v39, v42 and fee rules 45/46 draft | 8723b345, 879440da and 00c65174/7b4af664 | 100 link gaps, 119704B and other pending Layer 4 items, Academy release 271 §5 | retain four link holds, check 074767G/074789A/074796B and apply only cleared decisions before UTS
+LESSON: When signed page text has an empty code list, check the printed CRICOS field and compare it with the fields reader before deciding whether the page proves the registration.
+Finished: 27 Dec 2026, 03:29:31 AEDT
+
+```
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+```
+
+STARTED 27 Dec 2026, 03:53:28 AEDT · restart · Flinders: check decisions and verify exact combined-award sources for 074767G, 074789A and 074796B.
+
+## FC-91 · 27 Dec 2026, 03:56:59 AEDT · Flinders combined-award comparisons
+
+- Six official-link gaps retained. Current BLAWLPRHBIRPS and BLLAWHBSC are domestic teach-out and the new CLAWHIR/CLAWHSC registrations already have their own URLs. The remaining variant outcomes and exact evidence are in the [Flinders record](../../universities/0a42da16-flinders.md). Ten new signed reads and six reused, jobs `67ed0d0a`, `ae6219e7`, `28b417b7`. Both consumers agree with the catalogue on six held links and nine retained controls.
+- Coverage before and after: 477 active, 100 links, 175 fees and 298 dated intake gaps. AU53 reader exceptions 34. Two Firecrawl credits, two stored pages and all windows closed. No admissions. Existing 119704B review and Academy release 271 §5 remain pending.
+- Sheet row 800 and AU53 J17 verified, with entry checkpoint through 1805. Lesson recorded.
+
+RESTART LINE: Flinders University | official links, then Academy fees | active fees v41/intakes v39, draft v42 and fee rules 45/46 | 67ed0d0a, ae6219e7, 28b417b7 | pending Layer 4, release 271 §5 and exact remaining links | check 074805F, 074809B, 074815D and 074817B against their own sources and apply only cleared decisions.
+
+STARTED 27 Dec 2026, 04:22:00 AEDT · restart · Check live Flinders decisions and verify the next exact 2027 course evidence.
+
+## FC-92 — 27 Dec 2026, 04:27:03 AEDT · Flinders specialist Law/Science and BCSCH link checks
+
+RESULT 27 Dec 2026, 04:27:03 AEDT · Flinders links: five registration checks held; signed jobs a0e240c5, 71aabb85 and 0ee6aee4/599d55e0; two active matches in the 2027 signed-code scan await Layer 4; Admit now gain 0. Both reports ran. 477 active, 100 links, 175 fees, 298 dated-intake gaps. Three capture credits and all windows closed. Sheet row 801/J17 verified.
+
+HOLD 27 Dec 2026, 04:27:03 AEDT · No signed exact active international 2027 course source among the five checked keys. For the full 100 blank-link scan only 106667J and 119704B have an active international 2027 block and exact singleton signed text; both still pending Layer 4. No new decision requested.
+
+NEXT: Flinders University — exact links and Academy fee qualification.
+RESTART LINE: Flinders University | official links, Academy fees and intakes | active fee v41/intake v39, v42 and rules 45/46 draft | a0e240c5, 71aabb85, 0ee6aee4/599d55e0 | 100 link gaps, exact 106667J/119704B Layer 4 and Academy release 271 §5 | seek exact 079416A/074808C/074803G sources and apply only cleared decisions before UTS
+LESSON: Use study plans to find the governing course rule. Check the CRICOS and offering on that rule before linking a separately registered combined specialisation.
+Finished: 27 Dec 2026, 04:27:03 AEDT
+
+```
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+```
+
+STARTED 27 Dec 2026, 04:45:54 AEDT · restart · Flinders: check live decisions and exact official links for 079416A, 074808C and 074803G.
+
+## FC-93 · 27 Dec 2026, 04:48:22 AEDT · Flinders exact historical programme identifiers
+
+- 079416A, 074808C and 074803G exact historical-code addresses returned HTTP 404 for 2027. Signed `a779a12d` and reused current comparisons found distinct registrations. Verified three empty and five retained official links in catalogue, Website v3 and Zoho v3. Details in the [Flinders record](../../universities/0a42da16-flinders.md).
+- Coverage before and after: 477 active, 100 links, 175 fees, 298 dated intake gaps. Thirty-four AU53 reader exceptions. Three capture credits and all windows closed. Existing 106667J/119704B reviews and Academy release 271 §5 remain pending. No admission.
+- Sheet row 802 and AU53 J17 verified, entry checkpoint through 1829. Lesson recorded.
+
+RESTART LINE: Flinders University | official links, then Academy fees | active fees v41/intakes v39, draft v42 and fee rules 45/46 | a779a12d plus signed comparator jobs | 106667J/119704B Layer 4 and release 271 §5 pending | check own sources for 090762A, 094674B and 093041K and apply only cleared decisions.
+
+STARTED 27 Dec 2026, 05:21:41 AEDT · restart · Check Flinders decisions and run the next exact course evidence checks.
+
+## FC-94 — 27 Dec 2026, 05:26:22 AEDT · Flinders combined-award link checks and UNSW handover confirmation
+
+RESULT 27 Dec 2026, 05:26:22 AEDT · Flinders links: three combined awards held; signed 2930f396/72047d3a/bd736205. UNSW 038393J wrong live link confirmed and sent to COORD-S1; signed fcf44e4c/79372ab2. Admit now gain 0. Both reports ran. Flinders 477 active, 100 links, 175 fees and 298 dated-intake gaps. Sheet row 803/J17 verified. Four capture credits, all windows closed.
+
+HAND-OVER 27 Dec 2026, 05:26:22 AEDT · COORD-S1 · Flinders 090762A remains active with blank canonical URL; both v3 feeds return the 2026 teach-out fallback `cd5e0a74`. Rendered own-title 2027 `d4ef0eb9` also says no new from 2026 and has no printed course CRICOS. 094674B and 093041K links stay blank. Evidence in the university record; no value change.
+
+QUESTION 27 Dec 2026, 05:26:22 AEDT · COORD-S1 · UNSW, following QUESTION 49 and S1-UniAdmit’s 05:19 correction: 038393J `21704266-b670-4c17-9ec5-70c656c7115d` actively exposes the same marketing URL as 116979K in catalogue, Website v3 and Zoho v3. Current signed job `fcf44e4c-e831-4a2a-a2e8-1b83024e83c2` on both selected hashes prints only 116979K and program 8476. The stored [2026 own 8406 Handbook](https://www.handbook.unsw.edu.au/postgraduate/programs/2026/8406) `ac579d49` prints exact 038393J and “Not admitting new students”, independently signed `79372ab2-c671-4d7a-9e46-270e50a5566e`. The 2027 international guide lists 8476/116979K. No pending official-link review for 038393J. Proposed decision: remove its cross-registration link through the governed route, keep the active CRICOS and 116979K's own URL, and deal with the fee via QUESTION 51. The historical 8406 rule is supporting evidence; no active 2027 own source proved. No UNSW write or second admission request.
+
+NEXT: Flinders University — remaining exact links and Academy fee qualification. UNSW 038393J awaits governed disposition.
+RESTART LINE: Flinders University | official links, Academy fees and intakes | active fee v41/intake v39, v42 and rules 45/46 draft | 2930f396/72047d3a/bd736205; UNSW fcf44e4c/79372ab2 | 100 link gaps, pending Layer 4, Academy release 271 §5 and UNSW 038393J decision | check exact 074785E/074788B/079411F sources and act only on cleared decisions
+LESSON: Check canonical links and consumer fallback URLs separately. A blank canonical link can still publish an older Handbook page, so verify its offer status before closing the check.
+Finished: 27 Dec 2026, 05:26:22 AEDT
+
+```
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+```
+
+STARTED 27 Dec 2026, 05:53:24 AEDT · restart · Flinders: check cleared decisions and verify exact links for 074785E, 074788B and 079411F.
+
+## FC-95 · 27 Dec 2026, 05:56:10 AEDT · Flinders link checks and UNSW 038393J read-back
+
+- Flinders 079411F own-title 2027 BLAWLPRGH is teach-out from 2024 and has no own printed code. 074788B's exact original-code URL returned 404 and 074785E's candidate is a distinct registration. Job `a3b6f036` and five reused controls `344e3f1d`. Both mandatory reports ran. Before and after: 477 active, 100 links, 175 fees and 298 dated-intake gaps. Register row 804 and J17 verified. Two credits, all windows closed. No admission.
+- **UNSW 038393J, read-back of COORD's 05:26 decision:** `60165ae7` is inactive. Both v3 feeds now return the registered-course total rather than the withdrawn provider fee. The 116979K sibling shows its own 2027 A$65,500 tuition in both feeds. All three active undated starts cite the 2026 own 8406 Handbook, not the sibling marketing page, so they were outside that conditional withdrawal. Catalogue and both v3 feeds still show the disputed `/study/postgraduate/master-of-finance` link for 038393J. Existing link disposition from FC-94 remains open. No UNSW writes or admission request in this run.
+- Flinders existing Layer 4 and Academy release 271 §5 holds remain. Lesson and evidence recorded.
+
+RESTART LINE: Flinders University | official links, then Academy fees | active fees v41/intakes v39, draft v42 and fee rules 45/46 | a3b6f036 and reused 344e3f1d | 106667J/119704B Layer 4, release 271 §5 and UNSW 038393J link disposition | check exact research-award sources for 010651D, 073349M and 116629K, then apply only cleared decisions.
+
+STARTED 27 Dec 2026, 06:25:39 AEDT · restart · Check cleared decisions and advance exact Flinders course evidence.
+
+CLAIM · 27 Dec 2026, 06:29:15 AEDT · S3-FieldConfig · UNSW Sydney · fees (read-only faculty/level proof) · COORD-S1 05:59/06:40 · 122 active research registrations with own Handbook research link and no active 2027 international tuition · Flinders link item checked (3 holds); Flinders claim retained.
+
+## FC-96 · 27 Dec 2026, 06:35:34 AEDT · Flinders HDR official links and UNSW research-fee handover
+
+- Both mandatory reports ran: 34 AU53 reader exceptions, 53 coverage rows. Fresh Flinders 477 active, 100 links, 175 fees, 298 dated intake gaps; UNSW 610 active, 187 links, 329 fees, 193 dated intake gaps. No movement from our checks.
+- Flinders: 010651D and 116629K exact in 2026 only; 073349M brochure has no exact code. Signed jobs `345c9f8b` (3 of 3) and `17387a46` (1 of 1 current 2027 shell), build `ab625ae58695`. Three active canonical URLs remain blank. Existing Layer 4 source/identity holds. Flinders 2027 row 805 and J17 read back.
+- HAND-OVER → COORD-S1 and S1-Acceptance · UNSW research fees · [122-course faculty/level/fee-row evidence](../../universities/22657140-unsw-2027-hdr-fee-review.csv) · 39 current-edition/load matches for review. 83 applicability holds, including 82 at a different UOC load and three without full own 2027 edition proof (two overlap). UNSW 2027 rows 1111–1233 and AU53 J8 read back. Programme totals remain indicative at the printed 192/96 UOC. Fee page evidence `f35ccc7d`, signed job `1415956a`. No switch, fee write, Admit now, capture or credits.
+
+RESTART LINE: Flinders University | official links and Academy tuition | active fees v41 / intakes v39; drafts v42, rules 45/46 | 345c9f8b / 17387a46; UNSW fee source 1415956a | Flinders 106667J/119704B Layer 4 and Academy release 271 §5; UNSW 122-row manifest with S1-Acceptance (83 applicability holds) | check cleared Flinders decisions and use next exact fee/source item
+
+## FC-97 · 27 Dec 2026, 06:41:59 AEDT · Flinders 2027 annual fees, v43 ready for independent review
+
+HAND-OVER · Flinders fees · v43 draft (replaces active fee v41 when approved; active intakes v39 unaffected) · COORD-S1 and S1-UniAdmit · signed `d47a33d3` on `ab625ae58695`: 13/13, 9 positive reads and 4 empty, 10/10 digest-bound case verdicts. Exact bound-course A$46,400 annual for 121227H and A$45,600 annual for 110759D, both 2027 and international. Active baseline `bdb5f1c7` returned no match; v43 guards split domestic CSP/FFP cards. Both 121362A controls, 094009B earlier-year international and 121291M/121292K conflict remain empty. Academy v42 and rules 45/46 are still held. Flinders 2027 row 806 / AU53 J17 checked. 175 fees missing; zero course writes or crawl credits. Please qualify independently, switch on fees if gates pass, then admit these two exact keys and verify both consumers.
+
+RESTART LINE: Flinders University | international annual fees, then dated intakes | active fees v41/intakes v39; annual draft v43; Academy v42/45/46 held | d47a33d3 (13 signed, 10 saved case matches); bdb5f1c7 active baseline; UNSW 1415956a | independent fee qualification, Academy release 271 §5, 106667J/119704B Layer 4, UNSW S1-Acceptance | after v43 qualifies and activates, run exact fee keys 121227H/110759D and verify both consumers; advance unrelated intake evidence
+
+STARTED 27 Dec 2026, 06:48:37 AEDT · restart · Flinders: verify v43 qualification and advance dated intake evidence through the authorised route.
+
+## FC-98 · 27 Dec 2026, 06:53:04 AEDT · Flinders dated intake evidence / v43 checkpoint
+
+- No admission gain. Both mandatory reports ran and Flinders remains 477 active, 100 link, 175 fee and 298 dated-intake gaps. Five current-build extracted intake candidates all have mismatched CRICOS; detailed keys and class counts in the [Flinders record](../../universities/0a42da16-flinders.md).
+- Signed `cff67ee1` / `f91e2708` for own sources. 110759D exact active international course and Semester 1/2 study-plan evidence. General calendar signed `8ca9bf6d` returned zero typed rows. 121227H has month-only course labels; transfer timetable is out of scope for ordinary international commencement. Both have zero 2027 rows.
+- v43 still draft. Both feeds retain the registered totals; no new fee write from this lane. Four credits actual (one HTML, three-page PDF) against two estimated. All windows closed. Sheet row 807 / J17 and lesson verified.
+
+RESTART LINE: Flinders University | annual fees and dated intakes | active fees v41/intakes v39, annual draft v43, Academy v42/45/46 | d47a33d3 fee, cff67ee1/f91e2708 intake, 8ca9bf6d calendar | independent fee qualification, exact term binding, Academy §271.5 and pending Layer 4 | recheck v43 activation and pursue 110759D exact March/July calendar applicability through the existing route.
+
+STARTED 27 Dec 2026, 07:24:38 AEDT · restart · Check current Flinders fee qualification and progress the next authorised field.
+
+## FC-99 · 27 Dec 2026, 07:35:27 AEDT · Flinders 2027 intake calendar and HDR deadlines
+
+- Approved general semester calendar `b663df1a` is live in the decision register. 110759D has a separate exact course commencement-year hold on March/July. The 121227H official MBAN plan `ea1256a3` / `ac7db26a` confirms separate study periods. Neither course has an admitted 2027 intake. v43 remains draft.
+- BLOCKER · Flinders · deadlines · two 0101987 intake IDs `77732b3a` / `fb920f50` · typed proof and companion scope · original `ffec6500`, signed `a82f643b` and `5b8486fb` · COORD-S1 / S1-Build · Add the original PDF to the existing page-isolation case (271 §5: page 1 punctuation crosses row rule; page 2 group coordinates retained). Live companion binding returns false because the list prints MHCR/R and no CRICOS. Review the governed own-programme code association before allowing the first-half 31 Oct 2026 and second-half 31 Mar 2027 values. No approval request for the TBC clinical-psychology row.
+- Both reports ran: 34 AU53 reader exceptions. Flinders 100 links, 175 fees, 298 dated intakes, 476 deadlines missing. Row 808 / J17 and lessons verified. 7 crawl credits, all windows closed, no admissions.
+
+RESTART LINE: Flinders University | intakes and international HDR deadlines | fees v41, intakes v39, annual fee draft v43 | 110759D cff67ee1/f91e2708; 121227H ac7db26a; 0101987 a82f643b/5b8486fb | v43 independent qualification; exact course commencement year for 110759D; original PDF page recovery and MHCR/R companion identity | progress eligible deadline and other fields, and run only cleared exact keys
+
+STARTED 27 Dec 2026, 07:50:27 AEDT · restart · Flinders: recheck fee qualification and progress exact course-level intake and deadline proof.
+
+## FC-100 · 27 Dec 2026, 07:56:50 AEDT · Flinders v45 intake handover and UNSW programme totals
+
+- **HAND-OVER to COORD-S1 for independent qualification:** Flinders intakes **v45**, replaces v39 only if approved. Exact 080522M Honours **8 Feb 2027**, signed quotes from bound `5bc6c96e` and newer same-URL `2f03fd4a`. Jobs `9efda490` and `58f71310`, ten in-scope verdicts matched. v44 had an out-of-scope fixture and is superseded by v45's identical module digest with a clean fixture set. v43 fees remain a separate draft. No self-qualification, module switch or admission. Both feeds still show February undated.
+- **UNSW 07:24 decision recorded:** all 82 credit-load mismatches documented against manifest rows 1112–1233. 80 current-edition rows have programme total absent on the page; two older-edition rows carry the same published-load absence note and retain their edition hold. The third edition hold and 39 S1-Acceptance candidates remain intact. Verified all 122 rows by CRICOS and AU53 J8. No programme total derived or admitted.
+- Both AU53 reports ran. Flinders coverage unchanged at 477 active, 100 link, 175 fee and 298 dated-intake gaps. Sheet Flinders 2027 row 809/J17 and lessons verified. No additional spend.
+
+RESTART LINE: Flinders University | dated intake and annual fees | active intakes v39/fees v41, intake draft v45 and fee draft v43 | 9efda490 and 58f71310 (10 in-scope verdicts); fee d47a33d3 | independent v45/v43 qualification, Academy release 271 §5 and Layer 4 | after clearance, verify 080522M Honours 8 Feb and the two exact fees on both consumers; continue course-level deadline evidence.
+
+STARTED 27 Dec 2026, 08:26:25 AEDT · restart · Check clearance and continue the next exact Flinders gap evidence.
+
+## FC-101 · 27 Dec 2026, 08:43:21 AEDT · Flinders 0100912 fee refresh and Psychology deadlines
+
+- 0100912 current 2027 annual amount A$47,600 is signed on the newest own copy and corroborated by the approved schedule; old active A$45,600. Exact same-URL bind event `459932` verified. Fees-only request `2dbae7c8` remains in progress at last verification, no receipt. Run `2aea48ac` holds only this course in its fees write scope but launched 363 fee and 366 intake read items; another exact release 279 §2 case. Actual fees job `1611ca50` read A$47,600. No duplicate request.
+- Deadline originals `4dbb5066` and `3d849576`: 080522M 6 Nov, 039996G 30 Oct and 051844M 28 Sep (all 2026, 2027 entry) held. The course pages prove own identities and links to the guides; the guides omit course CRICOS, companion refuses, and table reads `c264bb24/0589bab1` return zero. Record both relevant-page parsing failures with the existing PDF proof issue. Preserve older/TBC and scholarship controls. S1-UniAdmit owns independent v45 qualification under COORD 08:34.
+- Both mandatory reports ran; 34 reader exceptions. Two credits, all capture windows closed. Flinders 2027 row 810 and AU53 J17 updated. Zero confirmed admissions.
+
+RESTART LINE: Flinders University | 0100912 fee refresh and Psychology deadlines | active fees v41/intakes v39; drafts v43/v45 | fees 8d708f87, binding 645f830e/event 459932, exact request 2dbae7c8; guides bda5b746/29504b36 | fee receipt and both consumer readbacks, independent v43/v45, PDF table and companion CRICOS gates | check 2dbae7c8 first without duplicate submission; verify exact write scope and continue remaining Flinders fields
+
+## FC-101 result update · 27 Dec 2026, 08:45:21 AEDT · 0100912 replaced and visible
+
+RESULT · Flinders · 0100912 · 2027 annual international A$45,600 → A$47,600 · writer `1611ca50`, receipt **459936**, active row `951602d8`, previous `5a5405fb` superseded · Website v3 and Zoho v3 both A$47,600 · 1 replacement, 0 first fills. Request `2dbae7c8` still reports running with zero counters; confirmed write stands, no replay. Record the status lag with the read-scope evidence in FC-101. Sheet 810 and J17 verified.
+
+RESTART LINE: Flinders University | 0100912 fee replacement verified; Psychology deadlines and 080522M intake | active fees v41/intakes v39, drafts v43/v45 | 0100912 writer 1611ca50/459936, bind 645f830e/459932, request 2dbae7c8; guides bda5b746/29504b36 | request reporting lag, S1-UniAdmit independent v45 and v43 qualification, deadline PDF and companion identity | verify request settlement without replay, then read v45 decision and continue exact eligible deadlines
+
+STARTED 27 Dec 2026, 08:48:46 AEDT · restart · Flinders: verify fee request settlement and independent intake qualification, then continue exact deadline evidence.
+
+## FC-102 · 27 Dec 2026, 08:53:39 AEDT · Flinders v46 verified and allied-health deadline evidence
+
+- **080522M:** confirmed S1-UniAdmit’s independent qualification on `74da72c7`, 10 done / 0 failed, 8 February 2027 held in the signed output. Active intake v46 has the same digest as v45. Both v3 feeds and catalogue still show undated February. No new exact intake request visible in the provider ledger at the check. S1-UniAdmit owns the exact admission. Fee v43 still draft.
+- **0100912:** fee receipt `459936` still visible in both feeds as annual 2027 A$47,600. Controller `2dbae7c8` remains running/read with zero counters and exact fees scope. No replay.
+- **027824D, 054304D and 090620D:** recorded `not_on_this_page` against the specific course pages and central international application page, with no fixed date. Signed `66646a7a`, `286b7ac6`, `1e49a4e3`. Catalogue and both consumer deadline fields blank. Both mandatory reports ran and coverage remains 477 active with 100 link, 175 fee, 298 dated-intake and 476 deadline gaps. Register rows 811–814 and J17 verified, one credit and both windows closed. No new admission.
+
+RESTART LINE: Flinders University | intakes, fees and course-level deadlines | v46 intake live, v41 fee active, v43 draft | v46 independent job 74da72c7, deadline 66646a7a/1e49a4e3 and central 286b7ac6, fee 459936 | S1-UniAdmit exact 080522M write and consumers, 2dbae7c8 report lag, v43 qualification and deadline companion gates | verify 080522M and fee status without replay, then work the next exact deadline group.
+
+STARTED 27 Dec 2026, 09:23:46 AEDT · restart · Recheck Flinders receipts and progress the next cleared course field.
+
+## FC-103 · 27 Dec 2026, 09:29:46 AEDT · Flinders fee settlement and seven deadline dispositions
+
+- 0100912 fee request `2dbae7c8` settled at 09:25:00 AEDT with 1 replacement (receipt 459936), 0 first fills, 0 failures. Both feeds confirmed annual 2027 A$47,600. One selected course and 363 fee reads; release 279 §2 remains open.
+- 080522M v46 exact intake request `0f7daafe` started (run `9fcc3669`), with no 2027 canonical date or consumer publication confirmed at the checkpoint. S1-UniAdmit owns it. No duplicate submission.
+- Six Flinders course FAQs refer to SATAC, with no applicable fixed 2027 date on the course or central Flinders pages. 106256F remains held for identity; shared page mentions its code in scholarship instructions only for that registration. All 13 exact catalogue intake deadlines and feed copies are blank. [Evidence and dates checked](../../universities/0a42da16-flinders.md).
+- Both reports ran. 33 AU53 reader exceptions. Flinders 477 active, 100 link, 175 fee, 298 dated intake and 476 deadline gaps. Register rows 815–822 and J17 verified. Zero new credit or admission.
+
+RESTART LINE: Flinders University | dated intakes, annual fees and deadlines | active intake v46, active fee v41, fee draft v43 | intake qualification 74da72c7 and exact request 0f7daafe; fee receipt 459936/request 2dbae7c8 settled; seven signed deadline cases in FC-103 | S1-UniAdmit exact intake receipt and both feeds, independent v43 qualification, 106256F Layer 4 identity and exact SATAC source | verify 080522M without replay, then continue cleared Flinders fee and deadline keys
+
+STARTED 27 Dec 2026, 09:49:08 AEDT · restart · Flinders: verify the exact 080522M result and progress source-backed fee and deadline groups.
+
+## FC-104 · 27 Dec 2026, 09:52:19 AEDT · Flinders exact-run read evidence and four deadline dispositions
+
+- **BLOCKER · Flinders · intakes · 080522M · first failed step source routing · S1-UniAdmit / COORD-S1.** Exact `0f7daafe` settled 09:52 with zero admission and receipt. Its bound copy `5bc6c96e` was `UNCHANGED_EVIDENCE/same_hash_as_baseline` in v46 cycle `8eb94838`, absent from reader job `ccc719f0`, which read 390 other intake items; six fee items were also read. The approved exact date is 8 Feb 2027, but catalogue and both v3 feeds still show February undated. Added exact evidence to the existing release 279 §2 issue. No replay.
+- 002701K, 005195K, 039814G and 079421D: five dated 2027 starts with no fixed international closing date on the checked course or central pages. Signed `bfa93699/a3199b1d` and reused `286b7ac6`. Five blank deadline values verified in catalogue and both feeds. Source-scoped `not_on_this_page` recorded in the Sheet.
+- Both mandatory reports ran. Flinders remains 477 active, 100 links, 175 fees, 298 dated intakes and 476 deadline gaps. v43 pending. Register rows 823–827/J17 and lesson verified. Zero new credits or admissions.
+
+RESTART LINE: Flinders University | dated intakes, annual fees and deadlines | active intakes v46 and fees v41, draft v43 | 080522M 0f7daafe/9fcc3669 settled 0, exact source skip ccc719f0; deadline bfa93699/a3199b1d; fee 459936 | S1-UniAdmit/COORD exact intake read routing, v43 independent qualification, existing deadline and link holds | continue cleared exact fees and course-level deadlines; verify only authorised 080522M recovery.
+
+STARTED 27 Dec 2026, 10:25:45 AEDT · restart · Check Flinders admission receipts and progress the next eligible field.
+
+HANDED-ON · S3-FieldConfig · Flinders University · 27 Dec 2026, 10:27:25 AEDT · FC-104 remains the checkpoint. Exact 080522M source routing with S1-UniAdmit; v43 awaits independent fee qualification. COORD-S1’s 09:24 test-set link order takes priority.
+
+CLAIM · S3-FieldConfig · Victoria University (Melbourne) · `bac82321-ded7-4e10-a71d-b18f3ae4d1c7` · 27 Dec 2026, 10:27:25 AEDT · Nursing/diploma links under COORD-S1 09:24; 29 live F1 link gaps. One provider at a time.
+
+## FC-105 · 27 Dec 2026, 10:31:37 AEDT · Victoria University Melbourne nursing/diploma links
+
+- 29 exact F1 canonical gaps verified and recorded; 28 blank on both feeds, one wrong Sydney link live on both. $0, no Admit now gains. Both SQL reports ran; 33 AU53 reader exceptions. Exact F1 scope has 48 canonical gaps across 110 courses. The dashboard's 47/111 uses another selection.
+- **P0 · 0101340 · COORD-S1 / S1-Build**: both feeds show the Sydney 113431D URL from active link row `beb71375-58ac-4838-8ad2-11eda9a5ac1a`; Melbourne 0101340 canonical URL is blank. Live checker passes the wrong Sydney URL with `printed_other=true` and rejects the signed joint Melbourne source `781cbab7-eb4a-412a-b4f5-34c2e4bfeb74` as `shared_page`. Curator `admin_course_link_edit(remove)` is the scoped removal route, then verify both feeds and retain the lock until corrected proof can be used; #2603/release 285 §1 owns the replacement gate. No URL was substituted.
+- Victoria University 2027 rows 441–470 and AU53 J14 verified. [Exact proof and dispositions](../../universities/bac82321-victoria-university.md). Victoria test-set link slice complete for reporting. Next priority is Federation's eight exact F1 link gaps.
+
+RESTART LINE: Victoria University Melbourne | nursing/diploma official links | no new draft | 29 stored refind previews; 0101340 guard and signed df6c57be/76cf85f7 | COORD curator removal of Sydney link and #2603 proof for the shared Melbourne page | verify the exact wrong link withdrawal on both feeds when recorded; continue Federation's eight exact F1 link gaps
+
+HANDED-ON · S3-FieldConfig · Victoria University Melbourne F1 link slice · 27 Dec 2026, 10:34:03 AEDT · 29 dispositions verified in FC-105. COORD-S1 holds curator action on 0101340; #2603 owns the shared-page correction. The rest of the university remains open.
+
+CLAIM · S3-FieldConfig · Federation University Australia · `9cc8ef21-52ec-4c18-849a-598ba1072459` · 27 Dec 2026, 10:34:03 AEDT · Eight live F1 nursing/diploma link gaps under COORD-S1 09:24 order.
+
+## FC-106 · 27 Dec 2026, 10:35:55 AEDT · Federation nursing/diploma F1 links
+
+- Eight gap dispositions verified across the catalogue, Website and Zoho. Six need an exact current source. The 2027 singleton CRICOS pages for 072732A/BC2 and 109400A/GN1 are signed by `4a066a37`, but both are refused by the generic `/program` path rule. COORD-S1 has the two exact URLs for scoped qualification. No rebind or admission.
+- Negative control for #2603: GN1’s old Health pin 393b0fb5 prints 121313K and returns identity_proof/pass with printed_other=true and names_course=false. Neither this URL nor another official URL is present in the two Federation feeds for 109400A. Victoria 0101340 still needs Curator action on its wrong live link.
+- Register rows 413–421 / AU53 J19 verified. [Federation exact proof](../../universities/9cc8ef21-federation.md). This completes the first disposition pass for Federation’s F1 link slice. Next is CQU's seven; the stored-only triage found six unproved and CM35 105924E ambiguous.
+
+RESTART LINE: Federation University Australia | F1 nursing/diploma official links | no new draft | signed production job 4a066a37, BC2 b154a041 and GN1 487adde6; refind and binder previews | COORD-S1 exact provider-scoped handbook decision, 0101340 Victoria curator removal and #2603 | progress CQU’s seven F1 gaps; prove CM35 105924E edition and route before Admit now
+
+HANDED-ON · S3-FieldConfig · Federation University Australia F1 link slice · 27 Dec 2026, 10:37:51 AEDT · FC-106 dispositions complete. Exact GN1 and BC2 handbook guards with COORD-S1 for a provider-scoped decision.
+
+CLAIM · S3-FieldConfig · Central Queensland University · `f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6` · 27 Dec 2026, 10:37:51 AEDT · Seven current F1 link gaps, including the 09:59 direction on 020827B.
