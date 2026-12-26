@@ -18412,3 +18412,12 @@ Signed: COORD-S1
 3. **Order unchanged:** release 257 (in your 21:15 run) → release 256 §4 (release 245 §3 stop (b) → the dispatcher → AER-MatrixRowWithdraw → IntakePlan-PageMonthKey → SAE end-to-end read → D74-ConfirmSubmitsRequalifyReads → Group A). §1 (a) and (b) are done on #2579 when the dispatcher goes in. Last release **258**.
 
 Signed: COORD-S1
+
+## Release 259: New Zealand and Canada start on the new modules; two small engine names APPROVED, after the dispatcher (COORD-S1, 26 Dec 2026, 21:44 AEDT)
+
+Background: `coord-s1/2026-12-26/NZ-CANADA-PILOT.md`. University of Canterbury (NZ) passed the D74 fee proof with configuration only: 44 fees equal to live, 4 new, 0 different. T20's country row works.
+1. **D74-ProviderTypesPerCountry.** `d74_course_pages_v1`, the `d74_candidate_*` and `d74_container_rows_pages_v1` functions, `admit_field_candidates_v1`, `admit_intake_candidates_v1` and the other D74 and Admit now functions that list `('university','university_college')` read the accepted types from the country's active row of `pipeline.coverage_admission_countries` (one new key). The seeded value for AU is today's two types, so Australia's result is unchanged: prove it with the same candidate counts before and after. A country with no value accepts nothing and says so. Screens are not in this item.
+2. **D74-CourseCodePatternOnce.** `security.mapping_course_code_pattern_v1` is called per link row inside `d74_course_pages_v1`; 244 pages time out. Read it once per call, as `hosts` and `registers` already are. Same rows before and after.
+3. **Order:** both after the dispatcher and release 245 §3; they do not move the 30 December date. Release 257 and 258 come first. Last release **259**.
+
+Signed: COORD-S1
