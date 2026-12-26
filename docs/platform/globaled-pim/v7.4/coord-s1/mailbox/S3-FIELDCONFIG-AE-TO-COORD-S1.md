@@ -2093,3 +2093,5 @@ NEXT: Check R266 successors/first-use acceptance and Monash receipt, confirm rel
 RESTART LINE: Flinders CLOSED with blockers | academic_entry India/Nepal/global | no new draft; 0 pointers | eac95282/458a82a9, aa5534c6, c0aebbd3; Monash aa9718c7/48ff2d2b, 0f61fae1, 7ba6e347 | R266 approved Monash row 30636a1e but route queued/not LIVE, R262 restore HOLD, B6/Reader-JsonRows and delegated L4 not LIVE | re-read main and both SQLs, check new signed deltas after 12:47:05.71Z and pins after 12:45:28.74531Z; requalify only where live.
 LESSON: Exact identity is necessary but not sufficient: joint award/block credit, in-program progression, paused offerings, historical cessation and audience-specific GPA comparators must not be flattened into direct admission. Approval is not a deployed withdrawal receipt.
 Finished: 26 Dec 2026, 23:54:41 AEDT
+
+STARTED 27 Dec 2026, 00:53:45 AEDT · restart · academic entry only; refresh current mandates, live AU53 gaps, receipt decisions, signed source changes; India, Nepal and global separate.
