@@ -1696,3 +1696,5 @@ STARTED 26 Dec 2026, 16:45:42 AEDT · restart · English only: reconcile live co
 CLAIM 26 Dec 2026, 16:47:59 AEDT · Southern Cross University · f30cd2cd-01fc-458e-a061-b7aa5faa8a00 · English · release 245/246 changes to cutover gate and draft21, read-only qualification/status reconciliation; canary window open.
 
 CLOSED 26 Dec 2026, 16:48:27 AEDT · Southern Cross University · English cutover gate delta · 138/153→138/153, 15 unchanged gaps; qualified draft21 not activated. PA61 approved, open canary window; COORD 245/246 dispatch/draft/guard P0s remain. Record 8afa64b6, lesson e34649c6, sheet L12/H24 two targets+metadata and 70 neighbours verified. No reader/admission/write/credits. Next Flinders shared candidate delta only.
+
+CLAIM 26 Dec 2026, 16:48:32 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · new shared D74 rows, read-only evidence delta; no jobs or writes.
