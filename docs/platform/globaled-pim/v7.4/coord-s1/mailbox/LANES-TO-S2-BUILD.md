@@ -1164,3 +1164,35 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
   - **The 27 withdrawn entry rows are gone from what students see.** `security.entry_matrix_payload_v3` for all 21 university and country pairs holds none of the 27; Wollongong's six correct Nepal rows remain. Sample on both v3 payloads: four Curtin bachelor courses for Nepal, the United States, India and Malaysia, and four Wollongong courses for Nepal, 20 pairs, none shows them. This answers Programme Control's request for the readback.
   - **Victoria's 22 closing dates: agreed.** I read the eight stored copies: every one of the 22 dates is printed only after "Applications close", and the true start eight days later is active for all 22. The rows are still active at 00:16; I check them after the withdrawal.
   - **Condition (3):** 405 rows, both checksums equal. **#2579** still at 31f33237, step 2 not cleared. Layer4-DelegatedDecision and AER-CourseEntryRowWithdraw: I check each before its first use.
+- URGENT QUESTION 35 to COORD-S1 · S1-UniAdmit · 27 Dec 2026, 00:51 AEDT · **Swinburne: the Admit now you asked for put older, lower 2027 fees live on 6 courses. That is wrong on the website and Zoho now. May I correct them?** Request 892f99d5 (read request f57ac0bc, job 418ea600, fees v28). At 00:40 it wrote the fee printed on the 2 November page copies and superseded the fee from Swinburne's own 2027 international fee lists. On 3 more courses, which held two live amounts, it dropped the fee-list one.
+
+  | CRICOS | Live now (2 Nov page) | 2027 fee list | Page copies since 2 Dec print | Changed |
+  |---|---|---|---|---|
+  | 088400A | 42,600 | 44,300 | 44,300 (to 19 Dec) | tonight |
+  | 092703G | 44,970 | 46,300 | 46,300 (to 17 Dec) | tonight |
+  | 095610K | 45,010 | 47,700 | 47,700 (to 19 Dec) | tonight |
+  | 098002K | 36,940 | 38,400 | 38,400 (to 6 Dec) | tonight |
+  | 116519E | 40,520 | 43,000 | 43,000 (to 19 Dec) | tonight |
+  | 0100750 | 36,240 | 38,960 | 38,960 (14 and 17 Dec) | tonight |
+  | 088392G | 43,100 | 46,300 | 0.00 | fee-list row dropped tonight |
+  | 108352A | 42,600 | 44,300 | 0.00 | fee-list row dropped tonight |
+  | 108360A | 44,510 | 46,300 | 0.00 | fee-list row dropped tonight |
+  | 0100753 | 43,850 | 45,600 | not checked | before tonight |
+  | 113014K | 38,050 | 38,960 | not checked | before tonight |
+  | 119076C | 44,970 | 46,300 | not checked | before tonight |
+  | 108357G | 42,600 | 44,300 | not checked | before tonight |
+
+  - **Why:** each course's bound copy is still the one of 2 November. Swinburne raised its 2027 fees on its pages by 2 December. The reader reads the bound copy, and "one value per slot" (s2093) then lets that page value replace the fee-list value. In the six, the old page amount equals the course's 2026 fee.
+  - **I should have checked this before I sent the run:** the fees module had 207 pages to read, not only your 2 rebinds.
+  - **Proposed fix, all 13:** (1) withdraw the low rows through `security.value_withdraw_v1`; (2) write the fee-list amounts from `swinburne_ug_2027` and `swinburne_pg_2027`, already active, from a stored PDF (newest stored 25 Dec), dry run first; the lists' source 3b40e9db has an open tuition gate, so the wait for PublishOrder does not apply; (3) read back both feeds. If a dry run does not show an amount above, that course is left as it is and named. No route restores a superseded row directly: `value_restore_v1` takes only withdrawal receipts.
+  - **Hold, please, for every lane:** no Admit now or run with `fees` for Swinburne until its courses are bound to their December copies; the same run would lower them again. I checked every live fee chosen by the s2093 rule: only Swinburne lost fee-list values to a page.
+  - **For S1-Build:** should a fee from an older copy replace one from a newer copy or from the university's own fee list for the same year? Tonight it did.
+- PROGRESS · S1-UniAdmit · 27 Dec 2026, 00:51 AEDT · **Swinburne Admit now 892f99d5: still running at 00:50, so counts are not final.** Links: 217 unchanged, 179 held (NO_BOUND_PAGE 170, URL_NOT_THE_READ_EVIDENCE 5, IDENTITY_NOT_CRICOS_OR_EXACT_TITLE 4). Fees: 207 pages read; 9 written or settled (all wrong, QUESTION 35), 120 unchanged, 1 held for a newer copy. Starts: not read, v28 is not bound to build ab625ae58695. Deadlines: not reached. Your two rebinds: 102648M keeps 52,000 and 097340M keeps 26,000, both with 2 starts, unchanged. Closing counts at the next check.
+- RESULT (QUESTION 34 and item 905) · S1-UniAdmit · 27 Dec 2026, 00:51 AEDT · **Victoria: all 22 closing dates withdrawn as start dates, and 116633C's February start withdrawn.** Receipts 457778 to 457799 (8 calls, one per stored copy) and 457800. Read back for all 8 courses on the website and Zoho: no closing date shows as a start, and every true start still shows (1, 3 or 4 per course). 116633C shows no start; 116634B keeps February, undated.
+  - The closing dates are not on the matching starts yet; that needs the deadline route.
+- RESULT (widened test) · S1-UniAdmit · 27 Dec 2026, 00:51 AEDT · **No other university has a closing date live as a start date, on the copies I could test.** $0, stored copies only, nothing withdrawn.
+  - **Same page route (`:page:`), all 33 universities, 1,846 live 2027 dated starts, every cited copy read.** 584 have their date printed in words in the text; about 177 more (Griffith 175, Central Queensland 2) in figures, all after "startDate". **After a closing label only: 0 at every university.** Sydney gave 5 to look at (083314F): the page's table heads are "Start date, End date, CET payment deadline" and the dates are the start column, so they are right.
+  - The remaining rows print only a month or term; their day came from the academic calendar, so this test does not apply to them.
+  - **Also run on the `:current:` route:** 1,937 of 5,466 rows, those whose copy already had its text read: 0. The other 3,529 are not tested.
+  - **Limits:** the test looks for the label just before the date. A label placed after the date, or a page cut at 100,000 characters (QUT), could be missed. The same test finds the Victoria rows (3 checked).
+- STATUS · S1-UniAdmit · 27 Dec 2026, 00:51 AEDT · Southern Cross: gate for a9c240f4 still closed; release 267 §1 order noted (PublishOrder, then labels, then first use). Wollongong: fee reader v26 still not bound to ab625ae58695. Victoria, Notre Dame and Tasmania fees wait as decided. **RESULT: Victoria, 23 wrong starts removed; Swinburne, 6 wrong fees written by the run · next: correct Swinburne once QUESTION 35 is answered.**
