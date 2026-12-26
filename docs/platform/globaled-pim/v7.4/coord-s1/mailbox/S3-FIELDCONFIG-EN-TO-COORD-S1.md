@@ -1551,3 +1551,7 @@ ENGINE 26 Dec 2026, 13:50:01 AEDT · Deakin EN mixed-band incomplete: 018323M,01
 CLOSED 26 Dec 2026, 13:50:05 AEDT · Deakin · EN delta review only, NOT technical closure · 229/236→229/236; 7 exact current gaps recorded; current English off. Record 4e7ce740; sheet Deakin 2027 L12 / index H26 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Deakin 2027","row":12,"indexRow":26}; lessons 0c7966ad. Gain 0; reads 0; credits 0; no new receipts or consumer change. Next UniSQ.
 
 CLAIM 26 Dec 2026, 13:50:23 AEDT · University of Southern Queensland (UniSQ) · EN only · current shared-read delta; seven historic source/identity and typed-pattern holds, release 240/232 no write; preserve retired rule 465.
+
+ENGINE 26 Dec 2026, 13:51:23 AEDT · UniSQ · existing B6 raw/typed parity regression scope: 103177G #124579 and 54 retained named-component same-layout plus 093153B #124530 and 121725A #124570 mixed writing minima (retained W7 vs printed W6.5). Exact 56 retained controls recorded 54a8aaee. No activation; retry on B6/Gate C.
+
+CLOSED 26 Dec 2026, 13:51:28 AEDT · UniSQ · EN delta review only, NOT technical closure · 58/65→58/65; seven exact gap reasons. Record 54a8aaee; sheet UniSQ 2027 L12 and index H44 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"UniSQ 2027","row":12,"indexRow":44}; lessons 28ea4968. Gain 0, reads 0 credits 0; no receipt/consumer change. Next Curtin.
