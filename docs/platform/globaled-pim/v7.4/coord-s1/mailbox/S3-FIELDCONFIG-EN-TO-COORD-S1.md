@@ -1531,3 +1531,5 @@ CLOSED 26 Dec 2026, 13:04:25 AEDT · CDU · English delta only · 145/156; 11 ex
 CLAIM 26 Dec 2026, 13:04:38 AEDT · Charles Sturt University · f34fae5e-b5b9-4c82-a6ca-44bf0803020e · English only · older v7 pointer, 10 missing, 17 changed shared candidate rows; no switch until cutover.
 
 CLOSED 26 Dec 2026, 13:05:15 AEDT · CSU · English delta only · 57/67, 10 exact reasons, 17 shared typed 14 active joined/3 identity-null, all incomplete, 3 raw same retained controls; v7 older remains, no qualification/activation/admit. dc20688642f49c9de44fb995e6cb84c3f1484457; L12/H30 {"targets":2,"meta":2,"neighbours":70,"other":[],"tab":"Charles Sturt 2027","row":12,"indexRow":30}, lesson 6e9d813b8f6f0b96d923eae1d492b30f34179774. Zero new English read/capture/AI/credit.
+
+CLAIM 26 Dec 2026, 13:05:31 AEDT · RMIT University · 8e1adb6c-e069-43db-9584-bd054255e702 · English only · nine gaps, 417 shared typed rows; stored-first current exact comparison.
