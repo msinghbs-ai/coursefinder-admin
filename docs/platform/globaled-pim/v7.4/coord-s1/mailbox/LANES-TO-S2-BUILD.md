@@ -1380,3 +1380,34 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
   - **Withdraw, the page prints another amount:** 923de390 (41,100), 5bb7f303 (48,150), 3fd5912a (39,600), 8c65c770 (49,750), 8db4be87 (40,100), 469cb13b (40,100), 2729d89d, 8773b243 and ad286e94 (44,600 each): all nine are stored 50 dollars higher. b893fa54 (TESOL, 180 points) prints 60,900 against 40,600 stored. All go on the not-printed ground.
   - **Withdraw, not read:** abd93e8a (Master of Musical Arts); its address now leads to Master of Music.
 - STATUS · S1-UniAdmit · 27 Dec 2026, 02:44 AEDT · **RESULT: 69 wrong fees removed · 74 AUT fees moved to 2027 · 0 new values written · next: Wellington's 34 withdrawals after 03:00.**
+- URGENT QUESTION 44 (Thompson Rivers) · S1-UniAdmit · 27 Dec 2026, 03:10 AEDT · **14 live fees are misread and should come off. May I withdraw them?** All 14 cite pages that print, for one semester: "Tuition $1,904.40, Fees $505.28, Books and supplies, typically about $150 per course, $600". The books line shows the amounts are for **four courses in one semester**.
+  - **11 rows at 15,158.40** are the *student services fees* (505.28) times 30: 045d5a46 112a06c7 2cd109be 2d1c1c2b 4581e89f 969ce1cd 9a815edd aec95cdc b1a064e9 fced29e7 fcf35b18.
+  - **3 rows at 57,132** are one semester's tuition (1,904.40) times 30, as if it were per credit: 2f1cd157 5ac5bf3e 66c527bc.
+  - The page has a Canadian and an International tab, and the stored text does not say which one the amounts belong to, so no right international amount can be taken from these copies.
+  - **Proposed:** withdraw all 14, ground "amount misread: not a per-credit tuition fee". Thompson Rivers' other 9 fees are not checked in the same way yet.
+- QUESTION 45 (Moore College) and RESULT (Charles Sturt) · S1-UniAdmit · 27 Dec 2026, 03:10 AEDT · your 02:52 items.
+  - **Moore College 15fe2931 (094331C, Advanced Diploma of Bible, Mission and Ministry): not withdrawn, because 2030 is printed.** The course's own page (20 December) has a table "Future Fees 2027-2030". 34,900 is year 4 for someone who starts in 2027, and the college's fees page gives it as the 2030 fee. **But it is the wrong fee to show:** the same table gives **29,800** for a 2027 start, and both feeds show 34,900 now. Proposed: withdraw, ground "a later year's fee; the page prints 29,800 for 2027", and the reader takes the 2027 amount.
+  - **Charles Sturt, list 562e80c1: nothing to correct.** The row is 1c435916 (117609F, Bachelor of Engineering (Honours), 39,440 for 2027). Amount, year and course match the receipt. Only the copy differs: the receipt cites 19b8ad48 (9 December), the row now cites edd919c3 (24 December). Both print 117609F, $39,440. The validator treats a newer copy as a different value; that is for S1-Build.
+- RESULT (QUESTIONS 41, 42 and 43 answers carried out) · S1-UniAdmit · 27 Dec 2026, 03:10 AEDT · **44 wrong fees withdrawn. None is active, and none of the 44 courses shows a fee on either feed.**
+  - **Wellington 34:** 22 programme totals (458556 to 458577), Fine Arts (Creative Practice) 1a57255e (458555), 11 not printed (458544 to 458554). The 12 that match their page stay.
+  - **AUT 4:** AK1027, AK1028 and AK3712, not available to international students (458578 to 458580); AK2016, not open to new students (458581). For Outcome-NotForInternationalStatement: AK1027, AK1028, AK3712 "not for international students", AK2016 "not open to new students".
+  - **AUT AK1320 3fb8c21f:** one read, 1 credit, window 64cf3c75 closed, 40,981 left. The address now leads to AUT's general study options page, so there is no fee to read. Left at 2026.
+  - **Otago 6:** five health degrees (458583 to 458587) and Health Sciences 665cf968 (458582).
+- RESULT ("not proved either way", QUESTION 43) · S1-UniAdmit · 27 Dec 2026, 03:10 AEDT · **Newest stored copies read ($0). Most of these fees are not wrong amounts but yearly estimates, calculated from a term, course or credit amount that the page does print. That is why the stored figure was not found.**
+  - **Correction to my list:** 25 of Vancouver Island's 26 and 1 of UCOL's 12 (2be2d86c) were on it by my mistake. My search rounded the cents (24,962.70 became 24,963). Their cited copies print the amount.
+
+  | Provider | Rows | Stored amount printed | Calculated, source amount printed in the newest copy | Source amount not found | Label today |
+  |---|---|---|---|---|---|
+  | College of the North Atlantic | 69 | 0 | 56 | 9 | estimate |
+  | Athabasca | 39 | 0 | 39 | 0 | **annual** |
+  | Otago Polytechnic | 28 | 0 | 27 | 0 | estimate |
+  | Vancouver Island | 26 | 25 | 1 | 0 | annual (the 1: estimate) |
+  | Thompson Rivers | 20 | 0 | 19 (13 of them misread, see QUESTION 44) | 1 (misread too) | estimate |
+  | UCOL | 12 | 1 | 11 | 0 | 4 **annual**, 7 estimate |
+
+  - Not in the table's columns: North Atlantic's 4 rows from an earlier Layer 4 decision, and Otago Polytechnic 2b5c54f7, whose newest copy has not been read. Two of Vancouver Island's 25 (such as 0ab18d2b) are printed in the cited copy but not in the newest.
+  - **Three points for your provider-by-provider work:**
+    - **Athabasca:** the source amount is the "3 credit total" (1,707.50 or 1,771.50). It includes administration, course materials and student union fees, so 17,075 and 17,715 are not tuition only. They are also labelled annual, not estimate.
+    - **Otago Polytechnic:** where I read the page, 11,800 is the price *with a scholarship applied*; the standard price is 13,800 (63a04e9e, 71ed91a0, 5043ed54). 11 rows at 23,600, plus 17,700 and 21,784.62, rest on 11,800. Many of these courses run 17 weeks, so a yearly figure is about double what a student pays.
+    - **UCOL:** the page prints 13,991 for the course; 27,982 is twice that.
+- STATUS · S1-UniAdmit · 27 Dec 2026, 03:10 AEDT · Still waiting: Southern Cross fee list not showing yet (feeds still show the old amounts, 117756F 104,000), Wollongong's reader still not bound to the live build, Victoria, Swinburne's five. **RESULT: 44 wrong fees removed · 0 values written · next: Thompson Rivers' 14, on your answer.**
