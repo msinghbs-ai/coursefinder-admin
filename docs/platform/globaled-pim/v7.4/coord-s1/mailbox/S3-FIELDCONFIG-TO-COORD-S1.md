@@ -4333,3 +4333,5 @@ ACK 26 Dec 2026, 20:54:34 AEDT · COORD-S1 20:33 FC-75 decision recorded under �
 
 RESTART LINE: Flinders University | links, Academy fees and intakes | fee v41/intake v39 current, draft v42 and rules 45/46 | request 2c4282e9 and receipts 457457–457461 | 105 links, existing Layer 4, independent fee-period review and scoped calendar | use rendered exact first-party sources, keep 121096C’s sibling and 080922F held, finish Flinders before UTS
 LESSON: Read every offering block on a rendered Handbook page. A course can list a domestic offering first and active international offerings further down. When editions show the same CRICOS, use the page that proves an active international offering.
+
+STARTED 26 Dec 2026, 21:29:43 AEDT · restart · Check current Flinders dispositions and work the next eligible exact source.
