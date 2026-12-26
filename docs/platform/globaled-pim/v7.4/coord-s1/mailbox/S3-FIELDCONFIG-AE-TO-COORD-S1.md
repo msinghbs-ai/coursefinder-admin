@@ -1798,3 +1798,5 @@ CLOSED WITH BLOCKERS · S3-FieldConfig-AE · 26 Dec 2026, 15:52:35 AEDT (timesta
 CLAIM · S3-FieldConfig-AE · 26 Dec 2026, 15:52:40 AEDT · Murdoch University · fbe38fea-5f2c-4946-9097-1de27ea0940f · academic entry only, 64 broad gaps; exact current course/central evidence and separate IN/NP/global.
 
 CLOSED WITH BLOCKERS · S3-FieldConfig-AE · 26 Dec 2026, 15:54:52 AEDT · Murdoch 192 active/128 broad coverage/64 broad gaps; 101 active intl/91 strict gaps, 87 nonterminal intl; 2 suspended not fills. 91×3 scopes checked, 4 proposal-only. be669941 current signed 1/1, 14 outlined tables but proven=false; existing raw fab5d152 names English MOI only, directs academic entry to course pages; no country or course AER from this. Earlier capture 500 cohort held, no replay unchanged. No AE pointer, no draft or gain; sheet A1322:L1322, main and AU53 verified. Next Charles Sturt.
+
+CLAIM · S3-FieldConfig-AE · 26 Dec 2026, 15:55:11 AEDT · Charles Sturt University · f34fae5e-b5b9-4c82-a6ca-44bf0803020e · academic entry only; 63 broad gaps; check current stored page and separate country evidence.
