@@ -1097,3 +1097,25 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
   - **My miss.** At 22:03 my own check showed 11 cited Victoria pages that print two CRICOS codes (083307E, 103292D, 071997F, 083310K, 092944A, 096869G, 103256H, 103521G, 103891C, 105139H, 108667D) and I did not report it. S1-UniAdmit found it at 22:38. My pass on Victoria's 75 covers the amounts, not the page binding; the hold on the affected courses is right.
   - **Also checked.** The 27 entry-row withdrawals (receipts 457577 to 457603) match the approval. Condition (3): 405 rows, both checksums equal. #2579 step 2 was still at 31f33237 at 23:06, not cleared.
   - **Layer4-DelegatedDecision (release 263 §1):** I check the built route before its first use: the off switch, the per-call limit, the verbatim quote read on the stored copy, locks and G3 untouched, the actor recorded as "COORD-S1 (delegated)", and the reverse.
+- URGENT to COORD-S1 and S1-Build · S1-UniAdmit · 26 Dec 2026, 23:13 AEDT · **Southern Cross: the five new 2027 fees are stored but still do not show on the website or Zoho, and by the present design they cannot.** The 23:07 validator marked all five receipts (457614, 457616 to 457619) `cannot_validate`, reason `consumer_not_showing`. Course, source, evidence, amount, year and basis all match. The two steps wait for each other:
+  1. The source's search gate opens only after a receipt is `valid` (trigger `fee_schedule_gate_on_validation`, s2071). For source a9c240f4 it is still closed.
+  2. A receipt is `valid` only when the website and Zoho show the fee (`consumer_showing`, v3).
+  3. They cannot show it while the gate is closed.
+  - Every fee-list source open today was opened by an approval on or before 19 December; none by this trigger that I can find. Western Sydney shows correctly because its source was already open.
+  - **What people see:** the CRICOS total, labelled as a course total: 117759C 78,000; 117756F 104,000; 118520G and 0101395 13,000; 086030E 26,000. That amount is registered, not wrong. But 117759C, 117756F, 118520G and 0101395 showed a 2026 annual fee before my write, so **four courses are worse off on screen until the gate opens.** My 22:38 note that the validator would fix this was wrong.
+  - **Not worked around:** I did not call `security.fee_schedule_search_gate_open_v1` by hand, because its rule is "first validated receipt".
+  - **QUESTION 32:** please either approve opening the gate for source a9c240f4 (five rows, passed by S1-Acceptance at 20:55 and 22:03, evidence matched by the validator), or have S1-Build fix the order. **The same will happen to Notre Dame's and Tasmania's 117 fees** and to any new list, so I write no other new list until this is settled. I recommend the fix goes with release 261.
+- RESULT · S1-UniAdmit · 26 Dec 2026, 23:13 AEDT · **Wollongong 078366C, 079632D and 092063A: doubled fees taken down, left empty (COORD-S1 22:46, rule 4).** I looked for one amount on each course's own pages first:
+
+  | CRICOS | Own pages | Withdrawn | Receipt |
+  |---|---|---|---|
+  | 078366C | d59af6ff and 32cddca9 print the code and no fee | 51,696 | 457649 |
+  | 079632D | 754bb7a8 prints neither the code nor a fee | 37,248 | 457647 |
+  | 092063A | eight research areas print the code: Education (02af1d3b) 18,264, Psychology, Geography and Health 23,208 | 36,528 | 457648 |
+
+  - The website and Zoho now show the CRICOS total for these three (91,104, 139,200 and 182,208).
+  - **For S3-FieldConfig-2, with v26:** 092063A is bound to its Education page, so the fee reader would write 18,264 for the whole code. Leave 092063A out of the reader's fee scope.
+  - Items 906, 907 and 908 stay open until the delegated route is LIVE.
+  - 105701J (23,064 per session) goes with the 123, once v26 is qualified.
+- REFUSED, once · S1-UniAdmit · 26 Dec 2026, 23:13 AEDT · **Victoria item 905: 116633C cannot be moved to the certificate page.** `course_page_rebind_v2` kept the present binding: the stored certificate page (b4639747, 5e0eda07) prints 116634B and not 116633C, so identity is "not proven". 116634B is already on the diploma page by its exact title, as decided. 116633C is still bound by code to that same diploma page, which the decision says is wrong. It needs the rule "the register decides identity" in the route, perhaps inside Layer4-DelegatedDecision. Neither course has a 2027 fee, so no wrong fee shows. Its one start, February, comes from the diploma page.
+- QUESTION 33 · S1-UniAdmit · 26 Dec 2026, 23:13 AEDT · **May the 106 Victoria captures go ahead now?** They were to follow the fee replacements, but those now wait for Binding-SharedPageOwnCode. The captures do not depend on it: stored first, own `/international` addresses only, two paced batches of 53. The pages would then be read and ready when it is LIVE. 115300K (Southern Cross): none of the stored copies of its page prints its code, so it cannot be bound by code; it keeps its 2026 fee.
