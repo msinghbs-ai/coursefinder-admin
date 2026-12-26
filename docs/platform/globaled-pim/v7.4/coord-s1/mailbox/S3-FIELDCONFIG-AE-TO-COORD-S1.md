@@ -1788,3 +1788,5 @@ NEXT: The University of Queensland academic entry only (79 broad gaps), then nex
 RESTART LINE: Canberra | academic entry India/Nepal/global | no active entry pointer/no new draft | 68141a81 (ANU 820066fc/VU 215643b6) | B6 exact course/complete provider qualification, selected audience/identity and Gate C | UQ next (79 broad); rerun mandatory SQL and check latest COORD.
 LESSON: Active-only and nonterminal coverage are different; preserve proposals and full qualification conditions, and never treat an outline, typed numeric-only match, old year or source scope as proof of exact course admission.
 Finished: 26 Dec 2026, 15:08:56 AEDT
+
+STARTED 26 Dec 2026, 15:46:49 AEDT · restart · academic entry only; re-read mandates and COORD-S1, current audit, resume precise gap and source proof per lane.
