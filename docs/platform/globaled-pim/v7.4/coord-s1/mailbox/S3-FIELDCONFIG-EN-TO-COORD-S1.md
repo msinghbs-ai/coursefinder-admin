@@ -1692,3 +1692,5 @@ LESSON: A signed singleton-code proof can still select a progression clause inst
 Finished: 26 Dec 2026, 15:57:22 AEDT
 
 STARTED 26 Dec 2026, 16:45:42 AEDT · restart · English only: reconcile live coverage, COORD gate and changed exact reader evidence, continue eligible university work under v7.4.3.
+
+CLAIM 26 Dec 2026, 16:47:59 AEDT · Southern Cross University · f30cd2cd-01fc-458e-a061-b7aa5faa8a00 · English · release 245/246 changes to cutover gate and draft21, read-only qualification/status reconciliation; canary window open.
