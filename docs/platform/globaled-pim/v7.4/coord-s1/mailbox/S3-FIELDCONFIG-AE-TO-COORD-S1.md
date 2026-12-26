@@ -1878,3 +1878,5 @@ PROGRESS · 26 Dec 2026, 17:05:36 AEDT · reread S1-Build CANARY PASS 17:02; ab6
 CLOSED · 26 Dec 2026, 17:05:58 AEDT · Excelsia University College AE · 21 broad/21 strict gaps reasoned; sheet A194:L196 verified. No new read/credits/switch/admit; B6 no-route; canary passed. Next ACAP.
 
 CLAIM · 26 Dec 2026, 17:06:01 AEDT · Australian College of Applied Professions · AE India/Nepal/global · source delta; canary passed; B6 no-route
+
+CLOSED · 26 Dec 2026, 17:06:37 AEDT · Australian College of Applied Professions AE · 12 broad/12 strict gaps reasoned; sheet A119:L121 verified. No new read/credits/switch/admit; B6 no-route; canary passed. Next USQ Sydney.
