@@ -2121,3 +2121,5 @@ LESSON: Verify the cited evidence's own CRICOS (not a technical-report ID), dist
 Finished: 27 Dec 2026, 01:04:53 AEDT
 
 STARTED 27 Dec 2026, 01:52:23 AEDT · restart · academic entry only; refresh current mandates, AU53 gaps, COORD decisions and newly signed source/binding changes; India, Nepal and global separate.
+
+CLAIM 27 Dec 2026, 01:54:53 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · academic_entry only · COORD Track 2 rule 533 and current signed catalogue discovery, six changed pins; read-only, S1-UniAdmit owns aer read.
