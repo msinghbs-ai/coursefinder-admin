@@ -4043,3 +4043,22 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 (5) Record results, the sheet update and lessons; end with the response footer in section 8.
 
 STARTED 26 Dec 2026, 13:29:11 AEDT · restart · Flinders: check independent v39 fees qualification, exact unresolved cases and cumulative closure before UTS.
+
+
+PROGRESS 26 Dec 2026, 13:41:36 AEDT · Flinders · FC-62. Both reports ran; 29 exceptions, Flinders absent, 477 active / 114 link / 176 fee / 298 intake gaps. 109283A rebind 456772 and link-only settlement 3d36d7a3 / 15056195 corrected the official link, receipt 456774, both consumers verified. No first fill. 063691B signed teach-out 9d7f2e18 / 01e2a0c0; native register row 765 and AU53 J17 verified.
+HAND-OVER · COORD-S1 · v39 exact fee row-rule on a69239fa passed 5/5 with zero contradictions (same v30 on 8c4c0973). Read-only evaluation under the live rule, independent formal qualification and version disposition remain. Current module pointers unchanged.
+HANDED-ON 26 Dec 2026, 13:41:36 AEDT · Flinders · next: Academy-specific fee/intake qualification for 109283A on 200bd7fc/acbe8b50; retain 121362A audience and three Layer 4 link holds; cumulative close before UTS.
+
+RESULT: Flinders 109283A official link replaced and verified on Website v3 and Zoho v3 (456774); 0 first fills. v39 fee row gate 5/5, zero contradictions; independent qualification pending.
+NEXT: Flinders 109283A: qualify Academy-scoped fee and intake rules on signed evidence. Retain the teach-out and audience/identity holds, then reconcile cumulative qualification and close before UTS.
+RESTART LINE: Flinders University | links, fees and intakes | fees v30, intakes v39, v35 retired | 109283A link receipt 456774, Academy 200bd7fc/acbe8b50 and fields f1fe4fd8; v39 fee gate a69239fa | Academy mapping, independent v39 qualification, 121362A audience proof and three Layer 4 links | qualify Academy scope and close lane before UTS
+LESSON: A page-level binding pass does not prove an intake belongs to that registration. Compare the reader’s signed course identity, then scope calendar dates to the exact programme.
+Finished: 26 Dec 2026, 13:41:36 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
