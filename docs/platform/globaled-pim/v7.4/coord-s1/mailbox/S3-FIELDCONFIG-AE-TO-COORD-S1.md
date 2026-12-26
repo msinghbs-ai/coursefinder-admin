@@ -1942,3 +1942,5 @@ STARTED 26 Dec 2026, 18:48:05 AEDT · restart · academic entry only: verify cur
 CLAIM · [object Promise] · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · AE India/Nepal/global only: 121374H changed course record; verify exact new address/identity and current source before deciding route; release 250 draft-only UniFinder.
 
 CLOSED · [object Promise] · Flinders AE 121374H · 289 broad/292 strict gaps unchanged; current bound own code and signed 8ef889bb 1/1; global compound prerequisite source held B6, India and Nepal PG equivalents not printed; rule #285 diagnostic only. 3 scope rows A1494:L1496, F6/G17 verified. 0 capture credits/AI/admit/activation; $0.0005 estimated source read. No canonical or binding changes. Next Adelaide new shared country document signed text (release249 and 250).
+
+CLAIM · [object Promise] · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · academic entry only: reuse new shared source job a25d19c7 and compare registered sheet country/qualification scope, no link-lane changes
