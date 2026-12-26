@@ -1982,3 +1982,5 @@ LESSON: Preserve mandatory versus assumed knowledge; a nonaccepted qualification
 Finished: 26 Dec 2026, 20:02:27 AEDT
 
 STARTED 26 Dec 2026, 20:51:02 AEDT · restart · academic entry only: refresh mandates, inspect release and shared stored-read delta, prove and record changed exact India, Nepal and global course scopes.
+
+CLAIM 26 Dec 2026, 20:53:16 AEDT · Flinders · academic entry only · FC-77 five exact current signed sources, old-cohort controls, no rebind or new capture.
