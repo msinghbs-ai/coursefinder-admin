@@ -2157,3 +2157,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 27 Dec 2026, 02:51:48 AEDT · restart · academic entry (India/Nepal/global), fresh mandate, register and live coverage; continue from persisted checkpoint
+
+CLAIM 27 Dec 2026, 02:54:19 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · academic_entry only · S3-FieldConfig-AE · central diagnostic settled, inspect linked admission criteria and new signed selected copies
