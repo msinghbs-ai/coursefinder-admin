@@ -2009,3 +2009,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 STARTED 27 Dec 2026, 07:52:31 AEDT · restart · Review COORD decisions, English withdrawal and typed route status; verify fresh selected evidence and outstanding gaps.
 
 CLAIM 27 Dec 2026, 07:56:37 AEDT · Swinburne University of Technology · English only · R281 independent list acceptance / first-use hold verification (seven exact rows); no mutation
+
+CLOSED 27 Dec 2026, 07:57:56 AEDT · Swinburne · R281 independent seven-list PASS, 7/7 still active (3 live sole IELTS consumers, 4 suspended), 7 controls intact; #2602 not LIVE/first-use accepted. 392/396 raw, ≤389 validated, +0; sheet L12/H9 verified; no mutation.
