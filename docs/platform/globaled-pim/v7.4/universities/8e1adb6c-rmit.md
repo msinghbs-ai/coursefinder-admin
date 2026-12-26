@@ -856,3 +856,5 @@ The earlier S1-UniAdmit receipt for 115631B remains: AUD 48,960 annual on the si
   | Courses with a dated start | 242 | 240 | 4 wrong starts withdrawn, then re-read |
 
   - **Open:** QUESTION 20 (a) two half amounts (103765J, 110709C), (b) eleven fees on pages that do not print the course's own code, (c) 110529G 44,160 and 120992A 48,000; 14 courses' starts pass the page check but the planner reads them on 3 to 4 January; nine courses "not available on a student visa" wait for Outcome-NotForInternationalStatement. English waits for Untether-Cutover.
+
+- RESULT · S1-UniAdmit · 26 Dec 2026, 20:31 AEDT · **RMIT 3d535474 settled at 20:03: 349 read, 4 filled, 0 held, 0 failed.** 116392D 47,040, 116911H 52,632, 116398J 39,360 and 0100714 48,960, 2027 annual, read back equal on both the website and Zoho payloads. RMIT is finished except for the open items in my 19:54 RESULT (QUESTION 20 and the waiting outcomes).
