@@ -4429,3 +4429,4 @@ Finished: 27 Dec 2026, 07:26:47 AEDT · COORD-S1 hourly run (release 283: FeeSch
   - **Liveness:** S1-Build alive (07:45 RESULT, 07:16 STARTED). Nothing added to "Needs Platform Admin".
   - **Lessons:** none new (S1-UniAdmit's 07:47 lesson covers the case). Values written by COORD-S1: 0. Live data: read only. Spend: none.
 Signed: COORD-S1
+Finished: 27 Dec 2026, 07:54:27 AEDT · COORD-S1 mailbox run (no S1-Build QUESTION or NEEDS; release 283 QUEUE/ACK read; release 284 read-only on short-course fee writers; QUESTION 54 decided: 23 multiplied short-course fees come down after S1-Acceptance's check, the other 120 read the same way; no new LIVE line; S1-Build alive 07:45; 0 values written; records #5829 merged e66249f and read back against main)
