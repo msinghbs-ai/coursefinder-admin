@@ -4695,3 +4695,9 @@ STARTED 27 Dec 2026, 08:26:25 AEDT · restart · Check clearance and continue th
 - Both mandatory reports ran; 34 reader exceptions. Two credits, all capture windows closed. Flinders 2027 row 810 and AU53 J17 updated. Zero confirmed admissions.
 
 RESTART LINE: Flinders University | 0100912 fee refresh and Psychology deadlines | active fees v41/intakes v39; drafts v43/v45 | fees 8d708f87, binding 645f830e/event 459932, exact request 2dbae7c8; guides bda5b746/29504b36 | fee receipt and both consumer readbacks, independent v43/v45, PDF table and companion CRICOS gates | check 2dbae7c8 first without duplicate submission; verify exact write scope and continue remaining Flinders fields
+
+## FC-101 result update · 27 Dec 2026, 08:45:21 AEDT · 0100912 replaced and visible
+
+RESULT · Flinders · 0100912 · 2027 annual international A$45,600 → A$47,600 · writer `1611ca50`, receipt **459936**, active row `951602d8`, previous `5a5405fb` superseded · Website v3 and Zoho v3 both A$47,600 · 1 replacement, 0 first fills. Request `2dbae7c8` still reports running with zero counters; confirmed write stands, no replay. Record the status lag with the read-scope evidence in FC-101. Sheet 810 and J17 verified.
+
+RESTART LINE: Flinders University | 0100912 fee replacement verified; Psychology deadlines and 080522M intake | active fees v41/intakes v39, drafts v43/v45 | 0100912 writer 1611ca50/459936, bind 645f830e/459932, request 2dbae7c8; guides bda5b746/29504b36 | request reporting lag, S1-UniAdmit independent v45 and v43 qualification, deadline PDF and companion identity | verify request settlement without replay, then read v45 decision and continue exact eligible deadlines
