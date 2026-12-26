@@ -2213,3 +2213,5 @@ STARTED 27 Dec 2026, 03:48:50 AEDT · restart · Re-read mandates and live AU53 
 
 CLAIM 27 Dec 2026, 03:51:53 AEDT · Flinders University · AE only · FC-90 exact-registration/offer evidence; India/Nepal/global separate; no activation without proof.
 
+CLOSED 27 Dec 2026, 03:53:20 AEDT · Flinders University · AE FC90 · university record universities/0a42da16-flinders.md · 5 registrations/15 scope rows 1791–1805 verified; 058409G/093038E 404; 074766G robots refused; 057078G sibling-only; 0100665 signed exact internal honours/progression GPA, three historical retained rows scoped review, no direct country threshold. No qualified typed draft; B6/R262/R266 and Layer4 exact-copy/offer gates. No gain/activation/new reader job/capture/credit. Move on.
+
