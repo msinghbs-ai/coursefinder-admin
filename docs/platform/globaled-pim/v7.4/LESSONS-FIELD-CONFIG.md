@@ -2076,3 +2076,5 @@ Signed: COORD-S1
 27 Dec 2026, 10:05:46 AEDT · Federation English F1 · AE's existing BC2 b154a041 proves 072732A (not old BC3); GN1 487adde6 proves 109400A. Same-build 03006526 2/2 exact identities and intl=true but raw ielts_label_no_score / empty proof on “Overall Academic IELTS band score of”; stop at raw reader, not at presumed missing source. Reuse stored AE discoveries across lanes, no capture/rebind from EN.
 
 27 Dec 2026, 10:07:16 AEDT · VU Sydney/Brisbane 02475D English F1 · b508fe7a/5843d694 lists Diploma Business (Enterprise) and IT rather than historic 096222C/096938M Studies registrations. Both exact keys have no own URL/evidence and mismatch Melbourne graduation. Registry owner decides lifecycle; never transfer sibling or Melbourne minimum, re-capture young directories, or withdraw by hand.
+
+- 27 Dec 2026, 10:10:29 AEDT · EN CSU F1: 7/7 nonempty is not seven exact proofs. A flagged Decision 227 campus-policy default and a current course-specific referral to NMBA scores cannot prove the numeric floor; retain audit/authority boundaries, distinguish absence of a number from contradiction, use exact governed correction only after proof.
