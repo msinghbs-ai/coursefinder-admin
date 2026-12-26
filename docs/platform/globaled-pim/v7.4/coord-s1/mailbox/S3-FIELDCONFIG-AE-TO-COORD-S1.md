@@ -1920,3 +1920,5 @@ LESSON: Signed provider JSON and course identities are leads until typed case pr
 Finished: 26 Dec 2026, 17:13:52 AEDT
 
 STARTED 26 Dec 2026, 17:49:14 AEDT · restart · checking AU53 academic-entry release dependencies, fresh coverage and exact changed-source cases (India, Nepal and global separately).
+
+CLAIM · 26 Dec 2026, 17:51:10 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · academic entry India/Nepal/global only · changed course URLs and fresh current-build entry_tables_v1 result; no work on other lanes' fields.
