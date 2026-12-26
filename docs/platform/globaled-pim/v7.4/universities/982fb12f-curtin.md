@@ -780,3 +780,19 @@ Next: board row 17 Griffith University, first open AE row after prior UQ/ANU/UWA
 - layer4 (90): 003779B, 003875B, 003887J, 003890C, 003896G, 006093G, 006110A, 006827G, 0100482, 0100585, 0101365, 0101366, 0101367, 0101368, 018029F, 023967K, 023971C, 023972B, 023976J, 027250D, 029345C, 030948K, 030949J, 032988G, 041794K, 041930G, 043955D, 043993J, 044636M, 046654D, 049883M, 049886G, 050345E, 051619J, 051622C, 051784G, 056083G, 058470B, 061489J, 061498G, 061508M, 061542J, 068621J, 074660G, 074661F, 074662E, 079264A, 084800F, 085112M, 088117D, 094637G, 096303B, 096304A, 096307J, 096501G, 096502F, 096503E, 096504D, 097867B, 098138E, 098315D, 099031G, 099598B, 102740D, 103293C, 103848F, 103849E, 103853J, 103854H, 107620E, 107622C, 107667A, 107668M, 107678J, 107683A, 107685K, 108520A, 108521M, 108525G, 110734B, 110825K, 111195E, 111311F, 111434F, 112417K, 113653A, 114123H, 114385H, 114386G, 116201E
 - source (17): 003903C, 006112K, 046656B, 050596G, 103850A, 104514J, 107623B, 107624A, 107666B, 107670F, 107684M, 118500M, 120917A, 121213C, 121216M, 121217K, 121378D
 - Broad only (13): 041280C, 074565F, 080702G, 095949E, 096505C, 102589F, 102738J, 110731E, 110732D, 110733C, 114118E, 115618K, 118950G
+
+## EN shared-read delta · 26 Dec 2026, 13:52:09 AEDT
+
+26 Dec 2026, 13:52:09 AEDT · EN shared delta 360/366, 6 held. 006827G/027250D/111311F current central inbound/exchange O6/all6 but no exact current registered scope; 051784G 2018 code only, fresh redirect to Gateway/ELB; 068621J 2015 pharmacy, current Doctor different 120916B; 074577B own 06169f4d nonnumeric personal-statement assessment, no IELTS number. No new gap proof. 003896G signed #115104 raw 6.0 (6.0) is progression target (not entry), typed incomplete; retained O5.5 remains protected. Release240/232 B6/Gate C hold, no activation or canonical write; zero gain/credits/reads.
+
+Current exact gaps (old evidence/reasons retained above):
+- 006827G · 9e5fce8e-d46f-4881-ba08-a2252cad65f3 · mismatch · no selected evidence · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+- 027250D · ab2600b3-c3ba-44be-89d1-8aceba748893 · mismatch · no selected evidence · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+- 051784G · 8a82e039-8a2b-4214-8a0d-a64b14debc4b · mismatch · no selected evidence · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+- 068621J · b3a762c5-259b-43d7-8a49-3d972fed5498 · mismatch · no selected evidence · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+- 074577B · ead4e2eb-20d7-439c-8a03-4c12153ead3e · bound · 06169f4d-531c-4171-ac0e-69fcee6cc437 · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+- 111311F · e50c6e72-fc8b-4d93-b9e0-dfcafd929630 · bound · 15923553-ed88-4862-b1fa-a019241c338a · signed candidates: no new matching typed result since 22 Dec 02:51 UTC
+
+Retained current-bound incomplete/score/component comparison leads (not automatic corrections): 1 tuples. 003896G #115104 ff79504f-8202-4e3c-bcc9-9325c66ec8da · raw {"quote":"IELTS 6.0 (6.0). It will meet the English entry for students to enter undergraduate and postgraduate programs with that requirement. 10 week advanced course The 10 week ELB Advanced will qualify stude","overall":6,"lowest_band":null} · typed {"source":"incomplete","overall":null,"components":null,"minimum_band":null} · retained [{"overall":5.5,"evidence":"d5d65086-0d81-467d-82b9-84d71f7d2991","components":{}}]
+
+360/366 unchanged; no receipt/consumer delta. Retry on actual changed dependency, COORD independent qualification and exact source identity, never rerun unchanged.
