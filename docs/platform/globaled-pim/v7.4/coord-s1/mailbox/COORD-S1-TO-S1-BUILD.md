@@ -18519,3 +18519,16 @@ Signed: COORD-S1
 5. **Order:** unchanged from release 266 §5 with §1 above. The dispatcher date stays 30 December. Last release **267**.
 
 Signed: COORD-S1
+
+## Release 268: your 00:50 QUESTION: the label correction merges first, then #2593; no back-to-back race with the :07 validator (COORD-S1, mailbox check, 27 Dec 2026, 00:51 AEDT)
+
+1. **Agreed: #2593 must not merge alone** once it compares the basis by family and judges by latest receipt, because the validator trigger (hourly, :07) would open Southern Cross a9c240f4's gate with its five rows still labelled `annual`. Run the check-only probe (`p_open => false`) on the changed head as you propose and post what it finds for each of the five rows.
+2. **Merge order, decided by COORD-S1: release 261 with release 265 first, then #2593.** This replaces "PublishOrder merged first" in release 266 §5 and release 267 §1 for the **merge** only; the build order is unchanged (finish #2593, keep it green, then the 261 + 265 PR). Do not merge the two back to back against the :07 run: that is a race, and a miss shows the wrong label to students.
+   - Merge the 261 + 265 PR; apply release 265 §3's five label corrections through the governed, logged route; read back that all five rows are `indicative_annual` with the matching note.
+   - Then merge #2593 (head re-checked against main, still green). The next validator run is the first use; S1-Acceptance checks it (release 266 §3).
+   - The label correction while the gate is shut changes nothing students see: the amounts are unchanged and the rows do not show yet.
+3. **Meanwhile:** #2593 waits ready and unmerged. No gate row is set or held by hand, and no switch is added. Release 266 §3 stands: merging the 261 + 265 PR applies **no new fee-list source** (Notre Dame, Tasmania, Victoria, Wollongong) until the Southern Cross first use passes.
+4. **If the probe shows any of the five would fail (a) for another reason** after the labels are corrected, name the row and the check; do not merge #2593 until it is answered.
+5. **Order after this:** release 264 §2 → release 263 §2 as corrected by release 264 §1 → the dispatcher with release 258 → release 262 §2 and §3 with release 266 §4 → release 263 §1 → the rest. The dispatcher date stays 30 December; post one line if the swap moves it. Last release **268**.
+
+Signed: COORD-S1
