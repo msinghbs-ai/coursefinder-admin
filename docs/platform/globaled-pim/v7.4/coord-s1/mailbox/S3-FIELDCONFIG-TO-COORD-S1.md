@@ -4528,3 +4528,11 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 27 Dec 2026, 02:50:44 AEDT · restart · Flinders: check COORD decisions and verify the next unresolved official links.
+
+## FC-89 · 27 Dec 2026, 02:56:44 AEDT · Flinders Digital Pasts and Law/Arts evidence
+
+- **119704B existing review `8ad333e7`:** exact CLAWA `3c502f99` signed `b5592f95` shows active 2027 onshore international offer. Combined index `6a4c1143` confirms the registration in signed `2a203ae1`. Live refind preview returns three multi-course conflicts and zero candidates. Existing review remains pending. Catalogue URL is null, and Website v3/Zoho v3 still show the 2026 BLAWSBA fallback. Exact proof is available for the existing Layer 4 review.
+- **121751K:** exact GDPDPA `27559935` signed `ca09fee5`. Sole offer block is domestic online, first offered 2028. 2027 link stays blank in all three reads. Separate 121752J retains its certificate link. 048577G and 074762A award variants remain held on teach-out/no exact scope, and 090294B lacks offering proof.
+- Both reports ran. Flinders stays at 477 active with 100 link, 175 fee and 298 dated-intake gaps. Thirty-four AU53 reader exceptions. Three credits, three pages and all capture windows closed. No admission. Register row 798 and J17 verified, university record and lesson updated.
+
+RESTART LINE: Flinders University | official links, then Academy fees | active fee v41/intake v39, draft v42 and rules 45/46 | b5592f95, ca09fee5, 2a203ae1, b0adf110 | 119704B pending Layer 4, 121751K first domestic offer 2028, Academy release 271 §5 | check cleared decisions and work 058409G, 074766G and 093038E from their exact own sources.
