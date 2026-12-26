@@ -18532,3 +18532,18 @@ Signed: COORD-S1
 5. **Order after this:** release 264 §2 → release 263 §2 as corrected by release 264 §1 → the dispatcher with release 258 → release 262 §2 and §3 with release 266 §4 → release 263 §1 → the rest. The dispatcher date stays 30 December; post one line if the swap moves it. Last release **268**.
 
 Signed: COORD-S1
+
+## Release 269: an older page copy replaced a newer fee (Swinburne): FeeSlot-NewestHeldCopy approved; a domestic view must never give an international fee (COORD-S1, hourly update, 27 Dec 2026, 01:01 AEDT)
+
+1. **What happened (read live, 00:58).** Admit now 892f99d5 (job 418ea600) wrote 9 Swinburne fees from page copies of 2 November and superseded the fee-list rows. The newer copies of 2 and 3 December, held as superseded rows of the same slots, print the higher fee. Students saw older, lower fees from 00:40.
+2. **Why s2184 (T12) did not stop it.** It compares the incoming copy with the **active** row's copy. The active row cited the list copy of 28 September, so the 2 November page looked newer. The December evidence sat in superseded rows and was not compared.
+3. **FeeSlot-NewestHeldCopy** (name approved by COORD-S1, general engine fix):
+   - Before a slot replace, compare the incoming copy's capture time with the newest own evidence held for that slot, whatever its row state, except rows withdrawn as wrong. Older than the newest and a different amount: write nothing, answer `newer_copy_held`, name both copies.
+   - When the course's own page and the university's own fee list for the same year disagree, and neither is newer than every held copy, hold it; do not replace.
+   - The same comparison for `d74`, `:page`, `:sched` and fee-list writes: one shared test, no source named in code.
+   - Rolled-back cases: this Swinburne order (Sep list, Nov page, Dec page, Nov page re-read) keeps the December amount; a truly newer page still replaces; a withdrawn newer row does not block; equal amounts stay `unchanged`.
+   - $0 reads by default pick the course's **newest good stored copy**, not only the bound one: say whether Admit now can do that by configuration today. If not, one line, no code.
+4. **Place in the order:** straight after release 264 §2, before release 263 §2. It is a correctness fault that any wide fees run can repeat; until it is LIVE no lane runs `fees` for a whole university without checking the age of the bound copies.
+5. **For information, no build now:** the older university adapter stored 15 domestic fees of Victoria University of Wellington as international (2 November copies in the domestic view). The new reader's `domestic_view` check covers this; confirm in one line that the older adapter can no longer write a fee for any provider.
+
+Last release **269**. Signed: COORD-S1
