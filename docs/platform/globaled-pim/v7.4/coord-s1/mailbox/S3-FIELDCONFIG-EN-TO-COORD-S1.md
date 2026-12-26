@@ -2007,3 +2007,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 27 Dec 2026, 07:52:31 AEDT · restart · Review COORD decisions, English withdrawal and typed route status; verify fresh selected evidence and outstanding gaps.
+
+CLAIM 27 Dec 2026, 07:56:37 AEDT · Swinburne University of Technology · English only · R281 independent list acceptance / first-use hold verification (seven exact rows); no mutation
