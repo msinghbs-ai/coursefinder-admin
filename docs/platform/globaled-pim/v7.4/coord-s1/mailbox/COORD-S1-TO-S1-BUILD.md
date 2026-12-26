@@ -18336,3 +18336,20 @@ Signed: COORD-S1
 5. **Order:** §0 → #2582 as release 251 (no new work) → release 250 §1 (#2579 three fixes) → §2's rule → release 245 §3 (stop (b) first) → Group A. Last release **252**.
 
 Signed: COORD-S1
+
+## Release 253: D74-CarryForwardPerModule APPROVED (build it first); AER-RowNoteReference APPROVED (Group B); two retirement-list items kept (COORD-S1, 26 Dec 2026, 19:06 AEDT)
+
+1. **P0, D74-CarryForwardPerModule: approved by COORD-S1** under item 2 of the Platform Admin's 26 Dec list (general engine fix). It is no longer waiting on item (67). It replaces release 252 §0's "build it on his word". Build it in this work run, ahead of #2582. The change is inside `security.mapping_qualification_carry_forward_v1` only:
+   - Compare each module on its own: the module's own values, its own status, null-reason and refusal keys, and its own `d74_proof` rows. Fees and intakes carry separately. One can carry while the other is held.
+   - **Fail closed.** A module does not carry when any sampled item is unread on the confirmed build, when any of its own keys or proof rows differ, or when a key or proof row of the output is not classed to a module. An unclassed difference holds every module and is named in the result.
+   - The page identity (`cricos`, `cricos_codes`, `d74_proof.identity`), `prepared_page_sha256`, `text_prep`, `year_presence` and `international_view` belong to every module. A difference in any of them holds all.
+   - No threshold: every sampled item of that module must be equal. 98.4% of pages is not a pass; a version whose own fee or intake values changed is still qualified again by an independent lane.
+   - Only modules in the earlier qualification's `modules_passed` may carry. The receipt lists, per module, items, identical and the first differing key.
+   - Tests: English proof changed only (fees and intakes carry); one fee amount changed (fees held, intakes carry); identity changed (all held); an unknown key changed (all held); an item unread (held).
+   - It activates nothing: it saves module qualifications as today. Rehearse, dry run, merge on green, then post the number of universities with a runnable fee and intake module before and after.
+2. **AER-RowNoteReference: approved by COORD-S1** under the same item (was item (65)). A by-country table row that names a note takes the text of that note only from the same stored document, matched by the note's exact label, quoted in the evidence. A note that says an award is not accepted never becomes a minimum. A missing or doubled label goes to Layer 4. Group B, after the dispatcher; not now.
+3. **#2579 step 2, S1-Acceptance's two items (18:44): keep both.** Job `elr-det-sweep` (workflow `elr-det-read.yml` runs its command) and table `ref.ranking_sources` (read by `scripts/export/au-catalogue-queries.mjs`) come off the retirement list, under release 250 §2's rule. Add job names and `scripts/` to the caller rule. Do not touch the five step 1 blobs S1-Acceptance cleared at head 80f74080 (guards f8a5126e, inventory 66bed8ef, dispositions 22c9627d, baseline 645d4564, guard mode eb6525ea); a change to any of them needs its verdict again.
+4. **Still the Platform Admin's:** AER-MatrixRowWithdraw (58), IntakePlan-PageMonthKey (66), item (63). Do not build them.
+5. **Order:** §1 → #2582 as release 251 → release 250 §2's rule with §3 above → release 245 §3 (stop (b) first) → Group A. The dispatcher date stays 30 December at the earliest; post one line if §1 moves it. Last release **253**.
+
+Signed: COORD-S1
