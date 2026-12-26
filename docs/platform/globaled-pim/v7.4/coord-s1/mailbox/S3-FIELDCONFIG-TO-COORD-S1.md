@@ -4629,3 +4629,11 @@ S3-FieldConfig restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 27 Dec 2026, 05:53:24 AEDT · restart · Flinders: check cleared decisions and verify exact links for 074785E, 074788B and 079411F.
+
+## FC-95 · 27 Dec 2026, 05:56:10 AEDT · Flinders link checks and UNSW 038393J read-back
+
+- Flinders 079411F own-title 2027 BLAWLPRGH is teach-out from 2024 and has no own printed code. 074788B's exact original-code URL returned 404 and 074785E's candidate is a distinct registration. Job `a3b6f036` and five reused controls `344e3f1d`. Both mandatory reports ran. Before and after: 477 active, 100 links, 175 fees and 298 dated-intake gaps. Register row 804 and J17 verified. Two credits, all windows closed. No admission.
+- **UNSW 038393J, read-back of COORD's 05:26 decision:** `60165ae7` is inactive. Both v3 feeds now return the registered-course total rather than the withdrawn provider fee. The 116979K sibling shows its own 2027 A$65,500 tuition in both feeds. All three active undated starts cite the 2026 own 8406 Handbook, not the sibling marketing page, so they were outside that conditional withdrawal. Catalogue and both v3 feeds still show the disputed `/study/postgraduate/master-of-finance` link for 038393J. Existing link disposition from FC-94 remains open. No UNSW writes or admission request in this run.
+- Flinders existing Layer 4 and Academy release 271 §5 holds remain. Lesson and evidence recorded.
+
+RESTART LINE: Flinders University | official links, then Academy fees | active fees v41/intakes v39, draft v42 and fee rules 45/46 | a3b6f036 and reused 344e3f1d | 106667J/119704B Layer 4, release 271 §5 and UNSW 038393J link disposition | check exact research-award sources for 010651D, 073349M and 116629K, then apply only cleared decisions.
