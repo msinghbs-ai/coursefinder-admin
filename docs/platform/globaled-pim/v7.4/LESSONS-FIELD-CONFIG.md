@@ -1568,3 +1568,5 @@ Signed: COORD-S1
 - 26 Dec 2026, 13:53:06 AEDT · EN UniSC · A 2027 course's mobility registration can offer more than one level; central UG/PG scores are not interchangeable. UniSC named four-skill IELTS O7/all7 for two exact courses still typed incomplete, preserve other test rows and add to B6 parity cases.
 
 - 26 Dec 2026, 13:53:31 AEDT · EN Swinburne · Swinburne exact mixed minima are not a uniform floor. Both 0100750 and 097923K have retained under-minimum skills; protect rows pending English-RowWithdraw and B6, do not treat overall filled as complete.
+
+- 26 Dec 2026, 13:53:57 AEDT · EN USQ Sydney · Partner-specific 02225M source cannot be substituted with parent 00244B. Host refusal/robots and public list are leads, not definitive archive proof; wait approved host and registry confirmation.
