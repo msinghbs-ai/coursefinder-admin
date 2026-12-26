@@ -4207,3 +4207,23 @@ PROGRESS 26 Dec 2026, 16:49:21 AEDT · Flinders · 0 gains · Coverage unchanged
 RESTART LINE: Flinders University | Academy intakes and fees | intake v39, fees v41, draft v42 and rules 45/46 | signed PDF 4b805e7a, zero-row calendar 7f415b06, fee test 2166a583 | S1-Build canary clearance, scoped calendar proof and independent fee review | after clearance test the exact calendar and excluded rows, then verify eligible fees through the database gate; retain 121362A and the three Layer 4 holds; finish Flinders before UTS.
 
 STARTED 26 Dec 2026, 17:29:53 AEDT · restart · Verify the Flinders handover and work the next eligible field.
+
+PROGRESS 26 Dec 2026, 17:34:32 AEDT · FC-70 · Current-build proof on ab625ae58695. v41 fees 9/9 equal, v39 intakes 31/31 equal; both active qualifications still show older build. v42 f94ca375 passed all 11 saved case checks. Two totals still held on the live fee-period rule; drafts 45/46 remain in independent review. Zero admissions.
+
+ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters courses / 8 candidate course-dates · On current build ab625ae58695, calendar_v1 b3cd183b returns zero typed rows on signed PDF acbe8b50, and pdf_tables 740c8503 finds no table (first row not a header). FC-69 signed coordinates 4b805e7a retain the Class Commences role. Existing level-only scope is non_aqf_award across 12 courses and cannot isolate these 3. Include this case alongside the Monash 094912D signed calendar case (15:46:52) in existing table and course-scoped term binding work. Expected: 107695H and 114105K January/May/August, 114104M January/May only. Refuse Health August, EAP, Foundation/Diploma, orientation and broad level scope. Zero writes · 26 Dec 2026, 17:34:32 AEDT
+
+HANDED-ON 26 Dec 2026, 17:34:32 AEDT · Flinders · Retain the claim through the independent fee review and exact Academy calendar route. FC-70 results and sheet readback recorded.
+
+RESULT: Flinders | new build ab625ae58695 | active replay v41 fees 9/9 and v39 intakes 31/31 match | v42 fee cases 11/11 match, two live period holds | 0 admissions
+NEXT: Flinders | independent fee-rule and current-build qualification, then exact Academy calendar proof.
+RESTART LINE: Flinders University | Academy intakes and fees | active v39/v41, draft v42 and rules 45/46 | 31c0a591, 595b5c17, f94ca375, calendar b3cd183b and PDF 740c8503 | new-build qualification, fee-rule review, course-scoped calendar route, 121362A, three Layer 4 links | check reviewer and route updates, continue exact proofs before closure and UTS
+LESSON: A current-build replay can match every historical test row while the active version still needs current qualification. Record parity and qualification separately.
+Finished: 26 Dec 2026, 17:35:17 AEDT
+
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
