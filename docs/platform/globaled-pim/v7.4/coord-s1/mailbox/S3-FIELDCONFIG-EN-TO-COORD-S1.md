@@ -1543,3 +1543,5 @@ LESSON: A signed raw quote may prove unequal named bands when lowest_band is nul
 Finished: 26 Dec 2026, 13:08:18 AEDT
 
 STARTED 26 Dec 2026, 13:45:44 AEDT · restart · English only: read current mandates, live cutover and shared evidence deltas; resume next eligible university according to durable restart line.
+
+CLAIM 26 Dec 2026, 13:47:06 AEDT · Deakin University (Deakin) · c5c5d225-3d4c-4e41-8275-78eddd261073 · English only · S3-FieldConfig-EN · restart delta reconciliation, 7 current gaps; release240 confirms cutover pending, no English SQL-twin writes.
