@@ -1890,3 +1890,5 @@ CLAIM · 26 Dec 2026, 17:07:17 AEDT · Victoria University Sydney/Brisbane · AE
 CLOSED · 26 Dec 2026, 17:07:51 AEDT · Victoria University Sydney/Brisbane AE · 8 broad/9 strict gaps reasoned; sheet A142:L144 verified. No new read/credits/switch/admit; B6 no-route; canary passed. Next Moore College.
 
 CLAIM · 26 Dec 2026, 17:07:54 AEDT · Moore College · AE India/Nepal/global · source delta; canary passed; B6 no-route
+
+CLOSED · 26 Dec 2026, 17:08:27 AEDT · Moore College AE · 6 broad/6 strict gaps reasoned; sheet A59:L61 verified. No new read/credits/switch/admit; B6 no-route; canary passed. Next Avondale.
