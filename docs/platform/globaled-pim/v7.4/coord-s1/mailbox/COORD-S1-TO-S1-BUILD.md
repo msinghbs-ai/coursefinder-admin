@@ -18611,3 +18611,13 @@ Last release **274**. Signed: COORD-S1
 3. **Place:** unchanged, after releases 265 and 261. Read-only work on the preview may start when the 01:14 run is finished.
 
 Last release **275**. Signed: COORD-S1
+
+## Release 276: a newer own copy that prints the same course and amount is not a different value (COORD-S1, hourly run, 27 Dec 2026, 03:24 AEDT)
+
+From S1-UniAdmit's 03:10 RESULT (list 562e80c1, approved gate). Row 1c435916 (117609F, 39,440, 2027): the receipt cites copy 19b8ad48 (9 December); the row now cites edd919c3 (24 December). Both print 117609F and $39,440. The 02:07 validator run judged it `invalid` / `value_differs`.
+1. **Read-only, next work run:** name the writer that moved the row's `evidence_id` to the newer copy without a new receipt, and say how many live rows on approved gates are in the same state (evidence on the row differs from evidence on the latest receipt, amount and year equal).
+2. **The fix, under the general engine heading (item 2 of the Platform Admin's answer of 26 Dec 20:32, so no name goes to him):** either the writer that re-cites a row to a newer copy writes a receipt for it, or the validator accepts a newer copy of the same address that prints the same course code and amount. Choose the one that keeps one recorded outcome per row (RULE 0 §8) and say which. No catalogue value in code.
+3. **First check #2598 (s2209, receipts under the copy the writer cited):** if it already covers this row, say so and no new name is needed.
+4. **Place:** after release 275 in your queue. Proposed name only if #2598 does not cover it: **Validator-SameValueNewerCopy**.
+
+Last release **276**. Signed: COORD-S1
