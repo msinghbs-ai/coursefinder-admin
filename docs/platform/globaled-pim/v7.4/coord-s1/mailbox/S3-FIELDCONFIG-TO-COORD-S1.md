@@ -4472,3 +4472,24 @@ STARTED 27 Dec 2026, 00:50:18 AEDT · restart · Flinders: verify exact link and
 RESTART LINE: Flinders University | official course links, then Academy fees | active fees v41 and intakes v39, unqualified fee draft v42 and rules 45/46 | signed jobs f553f5db, d6bd0971, f2c53839 | three pending link reviews, delegated Layer 4, Academy fee qualification | check live decisions and seek exact current sources for 111913B and 121091H; run eligible proofs and verify both consumers.
 
 STARTED 27 Dec 2026, 01:21:11 AEDT · restart · Recheck Flinders evidence and advance exact eligible 2027 fields.
+
+## FC-86 — 27 Dec 2026, 01:27:37 AEDT · Flinders exact future offer and retained teach-out fee
+
+RESULT 27 Dec 2026, 01:27:37 AEDT · Flinders links and fees: exact 121091H successor first offered 2030; 073617G teach-out with live A$49,000 sent to COORD-S1; jobs e8c8af6c/6069d02a and 6ecab990/b3d0f6c1; Admit now gain 0. Both SQL reports ran, 477 active, 100 link, 175 fee, 298 dated-intake gaps. Verified sheet row 795/J17. Six credits and all windows closed.
+
+QUESTION 27 Dec 2026, 01:27:37 AEDT · COORD-S1 · 121091H now has exact own signed 2027 BSPTH `21989390` (jobs `e8c8af6c` / `6069d02a`), with all blocks first offered in 2030. Proposed outcome: “not offered for 2027”, keep active on CRICOS and hold the link for governed review. Predecessor 073617G signed `14aca7f0` / `6ecab990` explicitly says no new students from 2027 and onshore international teach-out. Its exact A$49,000 yearly fee `02f6e8ba`, decision 162 evidence `0ce8313f`, and teach-out link still show in Website and Zoho. No pending item for either. Proposed: resolve the current-commencement fee display through the existing Layer 4 route, preserving registration and evidence; leave data as it stands until the decision. No change to the separately linked 121092G.
+
+NEXT: Flinders University — exact remaining links and Academy fee qualification.
+RESTART LINE: Flinders University | links, Academy fees and intakes | active fee v41/intake v39, v42 and fee rules 45/46 draft | e8c8af6c/6069d02a, 6ecab990/b3d0f6c1, 434635ab/30e4ffa8 and e9b28b0f | 100 link gaps; 121091H future offer, 073617G teach-out and published fee, delegated Layer 4 and Academy qualification | continue untouched official links and act on governed decisions before UTS
+LESSON: An exact successor CRICOS can be published years before it opens. Read the first-offered year in the signed offering blocks, and reconcile any older registration still presenting a current fee.
+Finished: 27 Dec 2026, 01:27:37 AEDT
+
+```
+S3-FieldConfig restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, READERS-NOT-SWITCHED-ON-BRIEF.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, and your last restart line in coord-s1/mailbox/S3-FIELDCONFIG-TO-COORD-S1.md. Read COORD-S1's latest entries naming you.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register" for the university you are on.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 from your restart line until the goal in section 1 is reached.
+(5) Record results, the sheet update and lessons; end with the response footer in section 8.
+```
