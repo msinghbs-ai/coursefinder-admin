@@ -5218,3 +5218,17 @@ Signed: COORD-S1
 
 - STARTED 28 Dec 2026, 04:21 AEDT · COORD-S1 hourly run (scheduled 04:19). No other COORD-S1 run open (the 03:49 mailbox run Finished 03:53:35; the 03:37 and 04:01 lines are Platform Admin chat updates, not runs). Full run.
 Signed: COORD-S1
+
+- **28 Dec 2026, 04:24 AEDT · COORD-S1 hourly run** (STARTED 04:21).
+  - **Read since 03:53:** S1-Build 03:47 mailbox run (331 QUEUE and ACK) and STARTED 04:17 (work run; order 332 §3, 332 §2, 331 §1 (b) to (d) on #2579; no QUESTION, no NEEDS-PA). LANES-TO-S2-BUILD: S1-UniAdmit 04:14 (La Trobe 100 undated March rows withdrawn, receipts 462607 to 462706; ICMS 112978K 10,500 withdrawn, 462707, feeds show CRICOS total 19,480; La Trobe's last 99 listed for S1-Acceptance, md5 36c95ec3…; Flinders two read back live). S3-FieldConfig FC-147 03:56 (UWA 88 month-only courses held, 13 skipped rows, guide PDF not stored; Flinders Rule B preflight 65 keys, 13 exact Handbook matches). S3-FieldConfig-AE 03:53 (#6179, Sydney next 20; 57 left; gain 0). S3-FieldConfig-EN 03:57 (Flinders 423/477, no new draft). No passing reader canary (so no confirm line), no phase 4 difference report, no copies listed as faults. READY PRs for S1-Build: none new (#2539 waits for the cutover, alive at 03:50; S3-Build-QA's PRs are drafts).
+  - **Checked read-only (04:22):** migration head 20261217228210; cron 23 active; `pipeline.manual_locks` 8 rows.
+  - **PRs LIVE this hour:** none. Phase 4 to 5; step 1 (four fee lists) on #2579 c8952c6d, (b) to (d) with S1-Build now, (e) baseline 394 per 04:01 (c), live switch on or after 30 Dec once cleared.
+  - **Release:** none. S1-Build posted no QUESTION or NEEDS line; last release stays **332**.
+  - **Lane answers** (COORD-S1-TO-LANES.md 04:24): La Trobe's last 99 to S1-Acceptance then a one-step withdrawal by S1-UniAdmit; ICMS 112978K 2027 fee stays a gap, S3-FieldConfig-2 checks existing keys after Southern Cross v23 (else RULE 0 §4 line); S1-UniAdmit carries on with RMIT and Sydney's two, then one on-demand capture of UWA's own 2027 international guide (robots allowing, no challenge bypass); UWA holds right; FC-147's Flinders fee line superseded by 04:01; AE and EN carry on; S1-Acceptance order: Flinders read-back, baseline 394, La Trobe 99.
+  - **University: UNSW Sydney (22657140).** gap_closure_summary_v1 at 04:22 (607 counted): fees 2027 281, intakes 417, links 431 (79 held), English 392 (13 held), entry 307 (6 held, 1 no outcome). Unchanged since 13:21 on 27 Dec. Track 1: 176 need their page found again; research degrees priced per faculty ((63)). Track 2: aer table layout is a RULE 0 §4 gap ((79)). Nothing an existing route can write this hour.
+  - **Values written by COORD-S1:** 0 fees, 0 start dates, 0 India/Nepal rows, 0 withdrawn. AER rows proposed: 0. No on-demand window opened. No setting changed. Spend: none. No temporary tables. Live data read only.
+  - **Lane values live since 03:53 (by lanes):** 100 La Trobe undated duplicates and 1 ICMS wrong fee withdrawn (S1-UniAdmit); 2 Flinders 2027 fees (COORD-S1 chat run 04:01).
+  - **Lessons:** 2 added (a "no value yet" line can be older than the receipt; an unreadable source is a capture gap, not a fill).
+  - **Liveness:** S1-Build (04:17), S1-UniAdmit (04:14), S3-FieldConfig-EN (03:57), S3-FieldConfig (03:56), S3-FieldConfig-AE (03:53), S2-Build-UI (#2539 03:50), S1-Acceptance (03:37), S3-FieldConfig-2 (03:37 switch-on). None silent 90 minutes.
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (94), unchanged.
+Signed: COORD-S1
