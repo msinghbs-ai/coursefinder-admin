@@ -762,3 +762,7 @@ ACTIVATED 27 Dec 2026, 13:34 AEDT · Flinders v48 independently passed 14/14 cas
 RESULT 27 Dec 2026, 13:38 AEDT · Queensland's five bound own-code copies confirm the adjacent domestic 2026 disclaimer and separate printed 2027 AUD amount. The official international schedule index was read, but the linked PDF capture refused ROBOTS_DISALLOWED. One Firecrawl credit, three new signed reads overall. The audience-scoped year proof and exact cases are in the build mailbox. No course changes.
 
 STARTED 27 Dec 2026, 14:37 AEDT · restart · Flinders admission read-back, Queensland release 296 §3 hold, then Otago starts-only independent review in the NZ order.
+
+RESULT 27 Dec 2026, 14:44 AEDT · Confirmed FC-118's two Flinders fees on both live consumers (121503D A$47,600, 110759D A$45,600); S3-FieldConfig wrote them. No replay of 64ae2bd8. Queensland stays at release 296 §3.
+
+REVIEW 27 Dec 2026, 14:44 AEDT · Otago starts v1: only OO0005's March and July dates are corroborated in the newest copies. Twenty-three dates on twelve courses wait for a full current signed dates panel; six other rows have no official binding. Canterbury's four missing NZ$40,200 fees have current exact course source and 120-point proof, the complete governed fee recheck timed out. Massey: 84 exact live matches and MY0108 NZ$86,750 confirmed in current text; v1's quote omits the basis. Canterbury, Massey and Waikato already have approved and used calendars. No duplicate calendar, module activation or admission. Next: Waikato course-level review and the NZ intake/fee proof gates.
