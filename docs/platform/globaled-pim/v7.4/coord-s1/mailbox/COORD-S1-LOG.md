@@ -5375,3 +5375,6 @@ Signed: COORD-S1
 
 - **28 Dec 2026, 08:08 AEDT · COORD-S1, hourly update.** James Cook 031833B: link moved to its own international page (refind log 5381) and six 2027 starts admitted, 6 of 6 showing on both feeds. Link case three decided: `replace`. Values written: 6 start dates. $0.
 Signed: COORD-S1
+
+- STARTED 28 Dec 2026, 08:21 AEDT · COORD-S1 hourly run (scheduled 08:19). No other COORD-S1 run open (the 07:49 mailbox run Finished 07:51:56; the 08:05 and 08:08 entries are chat updates, not runs). Full run.
+Signed: COORD-S1
