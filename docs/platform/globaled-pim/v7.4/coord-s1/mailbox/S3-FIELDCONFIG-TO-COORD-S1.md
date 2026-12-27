@@ -4811,3 +4811,12 @@ STARTED 27 Dec 2026, 11:21:05 AEDT · restart · Check the F1 link correction re
 RESTART LINE: Flinders University | 2027 annual fees and current course link | draft fees v47, active fees v41 and intakes v46 | 63b12883: 14/14 saved case matches; exact link 6a089011 settled held | COORD-S1/S1-UniAdmit independent v47 qualification, exact inactive URL reactivation, release 288 §4 for 080522M | after clearance admit fees for 121503D, 121227H and 110759D individually and verify both feeds
 
 STARTED 27 Dec 2026, 11:52:20 AEDT · restart · Check independent v47 qualification and the exact Flinders link handover, then continue the next eligible field.
+
+## FC-112 · 27 Dec 2026, 11:57:57 AEDT · Flinders exact deadline inventory and intake triage
+
+- Flinders 477 active. 100 link, 175 fee, 298 dated-intake and 476 deadline gaps before and after. Both main reports ran (33 reader exceptions, 53 coverage rows).
+- Stored jobs `af7bffc2` and `4937ac02` confirmed 12 exact Engineering and Teaching registrations have no fixed deadline on the bound or newest stored copies and the central international application instructions. All 23 matched 2027 deadline cells remain blank in canonical, Website v3 and Zoho v3. Source-scoped reasons recorded in register rows 836–849 and AU53 J17, verified.
+- The 43 extracted dated-intake gaps resolve to 40 different primary codes, two missing primary codes and the already-escalated exact 080522M (release 290 §2). The 063691B own 2027 handbook provides registration and onshore audience, with no commencement term or date. Older fee and course-guide years stay out of commencement proof.
+- Existing action owners: independent v47 fee qualification (FC-111), exact 121503D inactive-link decision (FC-111), 080522M no replay (release 290 §2). Both feeds retain 121503D’s old link and 2026 fee. 24 stored reads, zero captures or admissions. [Exact university record](../../universities/0a42da16-flinders.md).
+
+RESTART LINE: Flinders University | exact 2027 fees, links and intakes | fees v47 draft, active fees v41 and intakes v46 | 63b12883 v47; deadline jobs af7bffc2/4937ac02; release 290 §2 for 080522M | independent fees v47 qualification, 121503D link reactivation, 080522M qualified-rule due fix | verify qualification, receipts and both feeds; continue other exact links/fees and seek own-course commencement evidence for 063691B and shared programme blocks
