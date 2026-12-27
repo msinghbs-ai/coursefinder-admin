@@ -2518,3 +2518,5 @@ STARTED 28 Dec 2026, 08:54:23 AEDT · restart · English-only AU53: read current
 CLAIM · UNSW Sydney · english · [object Promise] · reopen exact 119192K changed 2027 exit-only Handbook lead (S1-UniAdmit 07:58(g)); confirm own source and no direct entry. No capture or write.
 
 CLAIM [object Promise] · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · english · S3-FieldConfig-EN (same claim, exact §4d format)
+
+CLOSED [object Promise] · UNSW Sydney · english · gain 0 · blockers 218 (78 not-advertised including 119192K; other 140 earlier exact gap reasons). S1-UniAdmit 07:58(g) independently corroborated from f32ee059 and da5672eb; no direct entry is stronger than title similarity. No capture or write. Record 15df5b94; register L12/H8 readback.
