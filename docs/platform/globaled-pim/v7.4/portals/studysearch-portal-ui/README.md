@@ -2,7 +2,7 @@
 
 **What it is:** the counsellors' portal. Pilot `portal/`, Worker `studysearch-portal`. The planned address is `portal.studysearch.ai`.
 
-**What it stays:** the one portal for counsellors and subagents. Nothing from the Admin moves into it.
+**What it stays:** the one portal for counsellors and subagents. Only the "Report an issue" form moves into it, from the old Admin's counsellor app.
 
 **People today:** 18 Counsellors. No Subagent, Partner Manager or Viewer accounts. 28 branches are registered, 8 people have a Portal profile and none is linked to a branch. 6 proposals exist, from 3 people.
 

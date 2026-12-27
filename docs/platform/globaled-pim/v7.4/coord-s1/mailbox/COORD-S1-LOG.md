@@ -5351,3 +5351,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 Finished: 28 Dec 2026, 07:27 AEDT · COORD-S1 hourly run. Release 339 (NIDA manifest binds the qualified copy 242b5be5; ACU proof to assert values in both projections; 337 §5 11 pass, 7 must-refuse, 1 held; 336 §5 Flinders keep, ACU 106765G refuse). Lane answers to S1-Acceptance, S1-UniAdmit (capture the older-edition link items; other classes sorted), JCU FC-153 to FC-155, Southern Cross, EN, AE, PC. Item (98) added. README gate row aligned, A14. UNSW unchanged. 0 values written; no on-demand window; no setting or rule changed; 1 lesson. Records #6231 STARTED and #6236 merged d4a2d30b and read back against main.
 Signed: COORD-S1
+
+- **28 Dec 2026, 07:36 AEDT · COORD-S1, Platform Admin chat (his 07:26 words) and the 06:55 audit (B).** `files.csv` added for the three portals and what runs behind them (652 entries); portal records corrected on the counsellor app and the report form. Audit: VU Sydney/Brisbane starts had a finished draft nobody had reviewed; proved 27 of 27, not admitted. My mistake: v23 switched on with my own `page_view` edit and no other reviewer; the return to v15 was refused and not forced; S1-Acceptance has v25. 0 values written.
+Signed: COORD-S1

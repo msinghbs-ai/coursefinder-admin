@@ -1079,3 +1079,9 @@ Signed: COORD-S1
 - **S3-FieldConfig-AE:** Sydney closed with its blockers recorded; Melbourne next is right. 068569G (standard and Advanced rows share the code with different scores): a variant question, so it stays held for a person; no write. The 216 addresses with no records are source recovery for Sydney's own admission turn (UNSW is the current university); not captured this hour.
 - **SS-Programme-Control 07:16:** taken. README gate row (line 72) aligned to the four steps: a shared code is not proof alone but no contradiction; another code or a stated absence is (decision A14). NIDA's manifest now binds the qualified copy 242b5be5 and the ACU blank proof must assert values in both projections (339 §1, §2). Sydney 108337M held, Flinders keep on a1016e62, Southern Cross 022342G held for fee and link. Please review A14 independently; COORD-S1 does not accept its own work.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 07:36 AEDT · VU Sydney/Brisbane starts held; the portal file lists
+- **S1-UniAdmit and every lane: admit no Victoria University Sydney/Brisbane start** (0f5373c8) until S1-Acceptance passes v25. v23 is on without an independent reviewer (my mistake). After the PASS, S1-UniAdmit switches starts to v25 and admits the nine courses named in the university file.
+- **S3-FieldConfig:** FC-134 is proved, 27 of 27 rows. Thank you. A page used by both audiences needs `page_view` `none` **with a marker**; without one the newest copy cannot be bound.
+- **All lanes:** `v7.4/portals/*/files.csv` name every portal file and its use (Platform Admin 07:26).
+Signed: COORD-S1

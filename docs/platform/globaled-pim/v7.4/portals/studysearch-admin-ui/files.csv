@@ -1,0 +1,68 @@
+file,use,screen,module_v743,operation,database_functions,lines,in_the_merge
+admin/index.html,The page the browser opens,Every page,App frame,Support,,15,Stays
+admin/package.json,Libraries and build commands,No screen,"Build, test and release",Support,,23,Stays
+admin/vite.config.js,Build settings,No screen,"Build, test and release",Support,,17,Stays
+admin/wrangler.jsonc,The Cloudflare Worker: studysearch-admin,No screen,"Build, test and release",Support,,14,Stays
+admin/README.md,How to build and deploy it,No screen,"Build, test and release",Support,,46,Stays
+admin/.env.example,Names of the public settings the build needs,No screen,"Build, test and release",Support,,7,Stays
+admin/.gitignore,Files left out of the repository,No screen,"Build, test and release",Support,,6,Stays
+admin/public/_headers,Browser security headers,No screen,"Build, test and release",Support,,19,Stays
+admin/public/brand/study-square-logo.png,Logo for light screens,Every page,App frame,Support,,0,Stays
+admin/public/brand/study-square-logo-light.png,Logo for the dark menu,Every page,App frame,Support,,0,Stays
+admin/public/brand/study-square-mark.png,Small logo mark,Every page,App frame,Support,,0,Stays
+admin/src/main.jsx,Starts the app,Every page,App frame,Support,,12,admin/src/app/
+admin/src/App.jsx,Sign-in state and which screen to show,Every page,App frame,View,,67,admin/src/app/
+admin/src/styles.css,"All styles, light and dark",Every page,Shared parts,Support,,230,admin/src/lib/ or components/
+admin/src/components/NavMenu.jsx,The menu: frequent screens and all screens,Every page,App frame,View,,69,admin/src/app/
+admin/src/components/Prefs.jsx,Theme and pinned screens for each person,Every page,App frame,Settings,admin_prefs_v1,55,admin/src/app/
+admin/src/components/RunNow.jsx,Preview and start a run for one university,"University funnel, Maintenance & freshness","UniAdmit, UniWrite, UniPublish",Run a job,admin_ondemand_requests_v1 admin_ondemand_run_v1,154,admin/src/modules/admission/
+admin/src/components/ui.jsx,"Headings, badges, empty states and load time",Every page,Shared parts,Support,,53,admin/src/lib/ or components/
+admin/src/lib/screens.js,"The list of 39 screens, their roles and state",Every page,App frame,Support,,71,admin/src/app/
+admin/src/lib/nav.js,Which screens are frequent or pinned,Every page,App frame,Support,,38,admin/src/app/
+admin/src/lib/access.js,Who may open the app and each screen,Every page,App frame,Support,,23,admin/src/app/
+admin/src/lib/controls.js,"Every button that changes something, and what it calls",Every page,App frame,Support,,109,admin/src/app/
+admin/src/lib/controlState.js,Hides a button when what it calls is retired,Every page,App frame,Support,admin_control_state_v1,23,admin/src/app/
+admin/src/lib/pilotAdmin.js,Links to the matching CourseFinder Admin screen,Every page,App frame,Support,,53,admin/src/app/
+admin/src/lib/prefs.js,Stores theme and menu choices,Every page,App frame,Support,,63,admin/src/app/
+admin/src/lib/supabase.js,Connection to the database,Every page,Shared parts,Support,admin_read,24,admin/src/lib/ or components/
+admin/src/lib/api.js,"Calls to the database, with timing",Every page,Shared parts,Support,,38,admin/src/lib/ or components/
+admin/src/lib/apiErrors.js,Database errors in plain words,Every page,Shared parts,Support,,25,admin/src/lib/ or components/
+admin/src/lib/edge.js,Calls to the user service,"Users & roles, Sign-in & email",Access,Support,admin-user-management,56,admin/src/modules/access/
+admin/src/lib/authErrors.js,Sign-in errors in plain words,Every page,App frame,Support,,25,admin/src/app/
+admin/src/lib/keyInfo.js,Checks the build's public key,Every page,Shared parts,Support,,18,admin/src/lib/ or components/
+admin/src/lib/format.js,Dates and numbers,Every page,Shared parts,Support,,32,admin/src/lib/ or components/
+admin/src/lib/chunkReload.js,Reloads a tab left open during a release,Every page,Shared parts,Support,,56,admin/src/lib/ or components/
+admin/src/lib/accessView.js,Display rules for Users & roles,Users & roles,Access,Support,,122,admin/src/modules/access/
+admin/src/lib/branchesView.js,Display rules for Branches & teams,"Branches & teams, Users & roles",Portal management,Support,,27,admin/src/modules/portal/
+admin/src/lib/freshnessView.js,Display rules for Maintenance & freshness,Maintenance & freshness,UniTrace,Support,,123,admin/src/modules/admission/
+admin/src/lib/inboxView.js,Display rules for the Requests inbox,Requests inbox,Portal management,Support,,39,admin/src/modules/portal/
+admin/src/lib/jobView.js,Display rules for Jobs,"Jobs, burst & spend",UniTrace,Support,,27,admin/src/modules/operations/
+admin/src/lib/layer4View.js,Display rules for the Layer 4 inbox,Layer 4 inbox,UniGovern,Support,,59,admin/src/modules/admission/
+admin/src/lib/mappingView.js,Display rules for Universities & mappings,Universities & mappings,"UniFinder, UniRead",Support,,32,admin/src/modules/readers/
+admin/src/lib/mappingConfigView.js,Editing rules for a reader's settings,Universities & mappings,"UniFinder, UniRead",Support,,128,admin/src/modules/readers/
+admin/src/lib/portalSettingsView.js,Editing rules for Portal settings,Portal settings & branding,Portal management,Support,,50,admin/src/modules/portal/
+admin/src/lib/rulesView.js,Display rules for reader rules,Rules,"UniFinder, UniRead",Support,,71,admin/src/modules/readers/
+admin/src/lib/signInView.js,Rules for links and emails,Sign-in & email,Access,Support,,66,admin/src/modules/access/
+admin/src/lib/workflowView.js,Display rules for Workflow & automations,Workflow & automations,UniTrace,Support,,78,admin/src/modules/operations/
+admin/src/screens/Shell.jsx,"The frame, and which file draws each screen",Every page,App frame,View,,77,admin/src/app/
+admin/src/screens/SignIn.jsx,Sign-in,Every page,App frame,View,,51,admin/src/app/
+admin/src/screens/SetPassword.jsx,Set a new password,Every page,App frame,Edit,,36,admin/src/app/
+admin/src/screens/BrandPanel.jsx,Side panel on the sign-in page,Every page,App frame,View,,21,admin/src/app/
+admin/src/screens/InterimAccess.jsx,"The ""open it in the CourseFinder Admin"" page",13 screens not built yet,App frame,View,,35,admin/src/app/
+admin/src/screens/Autonomy.jsx,"Home, Roadblocks, University funnel, Playbooks, Exceptions, Onboarding, Learning and Digest","Home, Roadblocks, University funnel, Playbooks, Exceptions, Onboarding, Learning, Digest",UniTrace,View,,480,admin/src/modules/home/
+admin/src/screens/BrainControls.jsx,The decision and switch buttons on those screens,"Roadblocks, Playbooks, Exceptions, Digest",UniTrace,Decide,,193,admin/src/modules/operations/
+admin/src/screens/ServedCost.jsx,"What was admitted but not served, and cost",Home,UniTrace,View,,89,admin/src/modules/home/
+admin/src/screens/Catalogue.jsx,"Courses, Providers and Scholarships (read only)","Courses, Providers, Scholarships",Catalogue,View,admin_catalogue_v1,83,admin/src/modules/catalogue/
+admin/src/screens/Configuration.jsx,An index of configuration screens; the new menu replaces it,Configuration,Settings,View,,36,Remove; the menu does this job
+admin/src/screens/Mappings.jsx,Universities & mappings. Its list cannot load yet,Universities & mappings,"UniFinder, UniRead",Decide,admin_mapping_modules_v1 admin_mapping_overview_v1,250,admin/src/modules/readers/
+admin/src/screens/MappingConfig.jsx,Edit a reader's settings as a new draft,Universities & mappings,"UniFinder, UniRead",Edit,admin_mapping_config_v1,176,admin/src/modules/readers/
+admin/src/screens/Rules.jsx,"Reader rules, for all universities or one",Rules,"UniFinder, UniRead",Settings,admin_adapter_builder_basics admin_reader_rule_set_v1 admin_reader_rule_set_v2 admin_reader_rules_v1,183,admin/src/modules/readers/
+admin/src/screens/Jobs.jsx,"Jobs, burst & spend. Cannot load yet","Jobs, burst & spend",UniTrace,View,admin_jobs_overview_v1 admin_ondemand_requests_v1,124,admin/src/modules/operations/
+admin/src/screens/Workflow.jsx,Workflow & automations,Workflow & automations,UniTrace,View,,143,admin/src/modules/operations/
+admin/src/screens/Layer4.jsx,"Layer 4 inbox by cause, with batch decisions",Layer 4 inbox,UniGovern,Decide,,161,admin/src/modules/admission/
+admin/src/screens/Freshness.jsx,Maintenance & freshness by university,Maintenance & freshness,UniTrace,Run a job,,152,admin/src/modules/admission/
+admin/src/screens/Requests.jsx,Requests inbox. Cannot load yet,Requests inbox,Portal management,Decide,admin_inbox_act_v1 admin_inbox_v1,124,admin/src/modules/portal/
+admin/src/screens/PortalSettings.jsx,Portal settings & branding,Portal settings & branding,Portal management,Settings,admin_portal_settings_v1,135,admin/src/modules/portal/
+admin/src/screens/Branches.jsx,Branches & teams (read only),Branches & teams,Portal management,View,portal_branches_v1,54,admin/src/modules/portal/
+admin/src/screens/Users.jsx,Users & roles. Blocked at the user service,Users & roles,Access,Edit,portal_branches_v1,298,admin/src/modules/access/
+admin/src/screens/SignInEmail.jsx,Sign-in links and email,Sign-in & email,Access,Settings,admin_auth_template_settings_read admin_auth_template_settings_save admin_email_delivery_read admin_email_delivery_save,206,admin/src/modules/access/

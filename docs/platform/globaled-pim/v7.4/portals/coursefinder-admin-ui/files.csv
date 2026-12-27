@@ -1,0 +1,321 @@
+file,use,screen,module_v743,operation,database_functions,lines,in_the_merge
+src/mature-main.jsx,"The app itself: sign-in, menu, and which screen each address opens. Also draws the Courses, Providers and Rankings lists",Every page,App frame,View,admin_adapter_autobuild admin_pipeline_settings_read admin_provider_publish admin_provider_sch_search admin_provider_set_type admin_provider_type_rules admin_reference_sources_read admin_screen_open admin_services_read statistics_dataset_registry_read,1196,Closes with the old Admin
+src/nav-map.js,"The menu: every page and tab, the lowest role for each, and where old addresses go",Every page,App frame,Support,,468,Closes with the old Admin
+src/ui-v1/AdminShell.jsx,The frame: top bar and left menu,Every page,App frame,View,,28,Closes with the old Admin
+src/ui-v1/admin-menu.js,Works out which menu pages a role sees,Every page,App frame,Support,,6,Closes with the old Admin
+src/HelpDrawer.jsx,"The ""?"" help panel on each main screen",Every page,App frame,View,,33,Closes with the old Admin
+src/CreditBanner.jsx,Banner on every page when a service runs out of credit or hits a limit,Every page,App frame,View,admin_credit_notices,38,Closes with the old Admin
+src/ReleaseNotes.jsx,The version pill and its release notes,Every page,App frame,View,,61,Closes with the old Admin
+src/release-manifest.js,The version number and current release notes,Every page,App frame,Support,,47,Closes with the old Admin
+src/release-history-legacy.js,"Old release notes, read when the release history is built",Every page,App frame,Support,,95,Closes with the old Admin
+src/PageSearch.jsx,Search bar at the top of long pages,Every page,App frame,View,,176,Closes with the old Admin
+src/lib/page-search.js,How that search finds a setting or section,Every page,App frame,Support,,125,Closes with the old Admin
+src/lib/recent-activity.js,"""Continue where you left off"" on the Dashboard",Every page,App frame,Support,,65,Closes with the old Admin
+src/ui-v1/DashboardView.jsx,The Dashboard,Dashboard,UniTrace,View,admin_automations_read,128,admin/src/modules/home/
+src/health-exec.js,Turns platform checks into plain sentences for the Dashboard and Platform health,Dashboard,UniTrace,Support,,75,admin/src/modules/home/
+src/CatalogueColumns.jsx,Choose and save the columns of the Courses list,Courses; Providers; Scholarships,Catalogue,Edit,admin_table_layout,375,admin/src/modules/catalogue/
+src/catalogue-columns.js,The course columns and their defaults,Courses,Catalogue,Support,,233,admin/src/modules/catalogue/
+src/CourseArchive.jsx,"Archived courses: why, and restore",Courses › Archived courses,Catalogue,Edit,admin_course_archive_read_v1 admin_course_archive_v1 admin_course_restore_v1,76,admin/src/modules/catalogue/
+src/CourseAudit.jsx,"""What happened"" on a course, and read it again now",Courses; Providers; Scholarships,Catalogue,Run a job,admin_aer admin_course_audit admin_course_read_now,118,admin/src/modules/catalogue/
+src/CourseDescriptionOnDemand.jsx,Fill or recheck a course description,Courses; Providers; Scholarships,Catalogue,Run a job,admin_course_description_item_v1 admin_course_description_machine_withdraw_v1 admin_course_description_state_v1 admin_enrich_fields,289,admin/src/modules/catalogue/
+src/CourseDetailPolish.jsx,"The top of the course panel, and which fee is used",Courses; Providers; Scholarships,Catalogue,View,,58,admin/src/modules/catalogue/
+src/CourseFieldOutcomes.jsx,The recorded outcome of each field of a course,Courses,Catalogue,View,admin_course_field_outcomes_v1,41,admin/src/modules/catalogue/
+src/CourseLinks.jsx,A course's links and who can apply,Courses,Catalogue,Edit,admin_course_applicants_edit admin_course_link_edit admin_course_links_read admin_provider_applicants_edit admin_provider_applicants_read,106,admin/src/modules/catalogue/
+src/CourseRecognition.jsx,Recognition card on a course,Courses,Catalogue,View,admin_course_destination_read admin_course_recognition_read,45,admin/src/modules/catalogue/
+src/CorrelatedBlade.jsx,"Related sections on a course: city, careers, visa, entry, rankings",Courses; Providers; Scholarships,Catalogue,View,admin_aer admin_aer_global_qualifications_v1 admin_course_destination_read admin_destination_review admin_entry_requirements admin_provider_destination_read,181,admin/src/modules/catalogue/
+src/lib/correlation-adapters.js,Prepares the data for those sections,Courses,Catalogue,Support,,159,admin/src/modules/catalogue/
+src/ContextualInsights.jsx,Related insights and funding on a course,Courses; Providers; Scholarships,Catalogue,View,,83,admin/src/modules/catalogue/
+src/DetailSummary.jsx,The summary block in the course and provider panels,Courses,Catalogue,View,,89,admin/src/modules/catalogue/
+src/FieldGapContext.jsx,"Missing-field pills, and ""Add official URL""",Courses,Catalogue,Edit,admin_course_edit,21,admin/src/modules/catalogue/
+src/lib/field-gap.js,"Why a field is missing, in words",Courses,Catalogue,Support,,41,admin/src/modules/catalogue/
+src/FieldProvenance.jsx,Lock and source pills on fields,Courses,Catalogue,View,,40,admin/src/modules/catalogue/
+src/field-provenance.js,Rules for those pills,Courses,Catalogue,Support,,54,admin/src/modules/catalogue/
+src/field-provenance-api.js,Reads field locks from the database,Courses,Catalogue,Support,admin_layer4_inbox,20,admin/src/modules/catalogue/
+src/RecordEditor.jsx,Edit a course or provider by hand,Courses; Providers; Scholarships,Catalogue,Edit,admin_course_edit admin_course_edit_read admin_course_links_read admin_course_restore_v1 admin_priority_read admin_priority_search admin_provider_archive admin_provider_edit admin_provider_edit_read admin_provider_restore,284,admin/src/modules/catalogue/
+src/ListEdit.jsx,Edit courses and providers in the list,Courses,Catalogue,Edit,admin_catalogue_edit_rows,158,admin/src/modules/catalogue/
+src/CompletenessBar.jsx,Completeness bar and the bulk action bar on lists,Courses,Catalogue,View,,133,admin/src/modules/catalogue/
+src/CsvExport.jsx,CSV export button on the catalogue lists,Courses,Catalogue,Run a job,,63,admin/src/modules/catalogue/
+src/lib/csv-export.js,Builds the CSV file,Courses,Catalogue,Support,,108,admin/src/modules/catalogue/
+src/RecordTrace.jsx,One record's path through the pipeline,Courses; Providers; Scholarships,Catalogue,View,admin_field_coverage admin_pim_operational_recovery_measure_v1 admin_pim_provider_trace_v1 admin_pim_record_trace_v1 admin_priority_search,205,admin/src/modules/catalogue/
+src/ArchivedReview.jsx,Archived providers: review and restore,Providers › Archived,Catalogue,Edit,admin_archive_read admin_archive_restore_bulk admin_course_edit admin_provider_restore,61,admin/src/modules/catalogue/
+src/BulkPrimaryCampus.jsx,Set the primary campus for several providers,Courses; Providers; Scholarships,Catalogue,Edit,campus_primary_apply campus_primary_preview,34,admin/src/modules/catalogue/
+src/ProviderDestination.jsx,Campuses and city cards on a provider,Providers,Catalogue,View,admin_provider_destination_read,30,admin/src/modules/catalogue/
+src/ProviderFillFields.jsx,Fill a provider's description on demand,Courses; Providers; Scholarships,Catalogue,Run a job,provider_publication provider_status,335,admin/src/modules/catalogue/
+src/provider-fill-stages.js,Words for each stage of that job,Providers,Catalogue,Support,,229,admin/src/modules/catalogue/
+src/provider-description-run-api.js,Calls that start and follow that job,Providers,Catalogue,Support,admin_provider_description_fill_v1 admin_provider_description_prompt_v1 admin_provider_description_run_v1,28,admin/src/modules/catalogue/
+src/ProviderListParts.jsx,"Rows, flags and filters of the Providers list",Providers,Catalogue,View,,60,admin/src/modules/catalogue/
+src/ProviderLogo.jsx,"Show, upload or request a provider logo",Providers,Catalogue,Edit,admin_provider_logo_capability admin_provider_logo_find_request provider-asset-access provider-asset-upload,229,admin/src/modules/catalogue/
+src/ProviderContactsWorkspace.jsx,Provider contacts,Provider contacts,Catalogue,Edit,,157,admin/src/modules/catalogue/
+src/ScholarshipCoverage.jsx,Each provider's scholarships against its own listing page,Scholarships › Coverage; Scholarships › Finding & reading,Catalogue,Run a job,admin_jobs admin_scholarship_coverage_provider admin_scholarship_coverage_read admin_scholarship_coverage_write admin_scholarship_provider_coverage admin_scholarship_skip_rules,222,admin/src/modules/catalogue/
+src/ScholarshipLayer.jsx,Finding and reading scholarships,Scholarships › Finding & reading,Catalogue,Run a job,admin_scholarship_layer_read admin_scholarship_layer_write,135,admin/src/modules/catalogue/
+src/ScholarshipActions.jsx,Start a scholarship job for a university,Scholarships,Catalogue,Run a job,admin_enrich_plan admin_jobs admin_provider_sch_search,101,admin/src/modules/catalogue/
+src/ScholarshipRecord.jsx,"One scholarship: facts, courses, evidence",Courses; Providers; Scholarships,Catalogue,Edit,admin_scholarship_edit admin_scholarship_record_read,177,admin/src/modules/catalogue/
+src/ScholarshipEligibility.jsx,"Who can apply, inside the scholarship record",Scholarships,Catalogue,View,,42,admin/src/modules/catalogue/
+src/ScholarshipExtraction.jsx,Settings and tests for reading scholarship pages,Scholarships › Coverage,Catalogue,Settings,admin_scholarship_ai,194,admin/src/modules/catalogue/
+src/ui-v1/ScholarshipJourneyView.jsx,What each scholarship job did,Scholarships; Scheduled jobs,Catalogue,View,admin_scholarship_job_journey admin_scholarship_provider_runs,137,admin/src/modules/catalogue/
+src/AerWorkspace.jsx,Entry requirements: the four tabs,Entry requirements,Catalogue,Edit,admin_aer admin_aer_outcomes admin_aer_schedule,656,admin/src/modules/catalogue/
+src/AerReadNow.jsx,Read a university's entry requirements now,Entry requirements,Catalogue,Run a job,admin_aer_read_now,113,admin/src/modules/catalogue/
+src/AerSourceManage.jsx,Add and manage entry requirement sources,Entry requirements,Catalogue,Edit,admin_aer_discovery admin_aer_source,98,admin/src/modules/catalogue/
+src/aer-countries.js,Country order for entry requirements,Entry requirements,Catalogue,Support,,26,admin/src/modules/catalogue/
+src/EntryRequirements.jsx,Entry requirements inside the course and provider panels,Courses; Providers; Scholarships,Catalogue,View,admin_entry_requirements provider_matrix,114,admin/src/modules/catalogue/
+src/GlobalQualifications.jsx,"Qualifications accepted from any country, such as the IB",Entry requirements,Catalogue,View,admin_aer_global_qualifications_v1,40,admin/src/modules/catalogue/
+src/lib/global-qualifications.js,Display rules for those,Entry requirements,Catalogue,Support,,34,admin/src/modules/catalogue/
+src/AttachmentNotes.jsx,Notes for counsellors on how entry and scholarships attach to courses,Scholarships › Scholarships,Catalogue,View,,47,admin/src/modules/catalogue/
+src/ComparisonWorkspace.jsx,Compare providers or courses side by side,Rankings & statistics › Compare,Catalogue,View,,86,admin/src/modules/catalogue/
+src/RankingEditions.jsx,Publish or withdraw a ranking edition,Rankings & statistics › Datasets,Catalogue,Decide,admin_ranking_editions_v1,37,admin/src/modules/catalogue/
+src/RankingLinks.jsx,Link a ranked university to a provider,Rankings & statistics,Catalogue,Decide,,52,admin/src/modules/catalogue/
+src/StatisticsDatasets.jsx,The list of statistics datasets,Rankings & statistics › Datasets,Catalogue,Edit,statistics_dataset_registry_read statistics_dataset_registry_write,46,admin/src/modules/catalogue/
+src/DestinationData.jsx,"Destination data: the five tabs, with approval",Destination data,Catalogue,Decide,admin_destination_overview admin_destination_review admin_job_run_now_v1,254,admin/src/modules/catalogue/
+src/lib/destination-drafts.js,Counts drafts ready for bulk approval,Destination data,Catalogue,Support,,8,admin/src/modules/catalogue/
+src/lib/destination-metric-types.js,City cost and climate types,Destination data,Catalogue,Support,,30,admin/src/modules/catalogue/
+src/lib/climate-icons.js,Climate icons,Destination data,Catalogue,Support,,26,admin/src/modules/catalogue/
+src/KeyDates.jsx,Key dates,Reference data,Catalogue,Edit,admin_key_date_action admin_key_date_save admin_key_dates_read,132,admin/src/modules/catalogue/
+src/ReferenceTables.jsx,API field dictionary and grade scales,Reference data,Catalogue,View,admin_reference_table_read,60,admin/src/modules/catalogue/
+src/ui-v1/ReferenceSourcesView.jsx,Third-party sites the platform refers to,Reference data,Catalogue,Edit,admin_reference_source_action admin_reference_source_save admin_reference_sources_read,121,admin/src/modules/catalogue/
+src/ui-v1/Layer1RegisterView.jsx,"The Registers page: health, schedule and run now",Registers,UniScout,Run a job,admin_layer1_parser_reinfer_request admin_layer1_parser_status admin_layer1_policy_run_v1 admin_layer1_schedule admin_read,390,admin/src/modules/sources/
+src/ui-v1/Layer1InductionWizardView.jsx,Add a new register in six steps,Registers,UniScout,Edit,admin_layer1_induction_activate admin_layer1_induction_cancel admin_layer1_induction_read admin_layer1_induction_save admin_registration_scheme_register_v1,200,admin/src/modules/sources/
+src/ui-v1/Layer1BaselinePreviewView.jsx,Preview of what a new register will create,Registers,UniScout,View,,38,admin/src/modules/sources/
+src/lib/sample-parse.js,Reads a sample file inside the wizard,Registers,UniScout,Support,,31,admin/src/modules/sources/
+src/pipeline-ops-entry.jsx,Older Sources and Jobs panels,Registers; Scheduled jobs › Jobs,UniScout,Run a job,admin_jobs,120,admin/src/modules/sources/
+src/EvidenceWorkspace.jsx,Saved copies of pages and files,University pages & captures › Saved copies,UniScout,View,,262,admin/src/modules/sources/
+src/EvidenceAuditTrail.jsx,Audit trail of the latest reading runs,University pages & captures › Saved copies,UniScout,View,admin_ops_audit_v1,32,admin/src/modules/sources/
+src/CourseSources.jsx,Each university's official course pages,University pages & captures › Course pages,UniScout,Decide,admin_course_sources,106,admin/src/modules/sources/
+src/AdaptersWorkspace.jsx,Reader workbench › Universities: each university's readers,Reader workbench › Universities,"UniFinder, UniRead",Run a job,admin_adapters admin_calendar_status_read admin_fee_rules_report admin_firecrawl_write admin_layer23 admin_provider_fee_range admin_provider_onboarding,406,admin/src/modules/readers/
+src/AdapterBuilderTab.jsx,Reader workbench: build or change a reader,Reader workbench › Reader workbench,"UniFinder, UniRead",Edit,admin_adapter_builder admin_adapter_builder_basics admin_course_list admin_course_search_queue admin_provider_central_page admin_provider_domain_moved admin_provider_website_check admin_provider_website_set,396,admin/src/modules/readers/
+src/BuildAdapter.jsx,Generate a reader from stored pages,Reader workbench › Universities,"UniFinder, UniRead",Run a job,admin_adapter_build,166,admin/src/modules/readers/
+src/ReaderConfigs.jsx,"Reader configurations: draft, switch on, discard",Reader workbench › Reader workbench,"UniFinder, UniRead",Decide,admin_reader_configs_v1,148,admin/src/modules/readers/
+src/ReaderGateMaintenance.jsx,Reader & gate maintenance across universities,Reader workbench › Reader & gate maintenance,"UniFinder, UniRead",Decide,admin_reader_gate_field_config_v1 admin_reader_gate_maintenance_members_v1 admin_reader_gate_maintenance_v1 admin_reader_gate_review_activate_v1 admin_reader_gate_review_v1,187,admin/src/modules/readers/
+src/lib/review-selection.js,Grouped selection for that review,Reader workbench,"UniFinder, UniRead",Support,,98,admin/src/modules/readers/
+src/FeeSchedules.jsx,A university's published fee lists,Reader workbench,"UniFinder, UniRead",Decide,admin_provider_fee_schedule_decide admin_provider_fee_schedules_read,104,admin/src/modules/readers/
+src/FeeReader.jsx,Fee reader by provider,Data delivery,"UniAdmit, UniWrite, UniPublish",Run a job,admin_fee_reader,100,admin/src/modules/admission/
+src/ProviderPolicies.jsx,English policies and academic calendars,Reader workbench,"UniFinder, UniRead",Decide,admin_provider_calendar_set admin_provider_policies_read admin_provider_policy_decide admin_provider_policy_decide_bulk admin_semester_intakes_read,186,admin/src/modules/readers/
+src/EnglishGroups.jsx,Links groups of courses to an English policy,Reader workbench,"UniFinder, UniRead",Settings,admin_automation_control admin_provider_english_groups_set_v1 admin_provider_english_status_read admin_provider_policies_read,73,admin/src/modules/readers/
+src/OfferingRules.jsx,Rules for course start dates,Reader workbench,"UniFinder, UniRead",Decide,admin_intake_offering_decide_v1 admin_intake_offering_rules_read_v1,50,admin/src/modules/readers/
+src/ProviderOnboarding.jsx,Bring a new university on,Reader workbench,"UniFinder, UniRead",Run a job,admin_provider_onboarding,169,admin/src/modules/readers/
+src/FieldCheckReport.jsx,Field checks per university,Reader workbench › Universities,"UniFinder, UniRead",View,admin_field_check_report_v1,32,admin/src/modules/readers/
+src/UniversitiesCoverage.jsx,Rows of the Universities tab,Reader workbench › Universities,"UniFinder, UniRead",View,admin_exit_awards admin_host_pages admin_provider_fee_range admin_university_courses_read admin_university_reread,261,admin/src/modules/readers/
+src/AdmitNow.jsx,Admit now: write proved values for a university,Data delivery,"UniAdmit, UniWrite, UniPublish",Run a job,admin_basic_admit_now_v1,207,admin/src/modules/admission/
+src/RunNow.jsx,Run now: an on-demand run for one or more universities,Reader workbench › Universities; Data delivery,"UniAdmit, UniWrite, UniPublish",Run a job,admin_ondemand_requests_v1 admin_ondemand_run_v1,241,admin/src/modules/admission/
+src/lib/ondemandRequests.js,Follows the requests those two start,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,,71,admin/src/modules/admission/
+src/ProviderListPicker.jsx,Pick universities for a run,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,admin_provider_pick_v1,62,admin/src/modules/admission/
+src/FirecrawlWork.jsx,Page capture work by university,Reader workbench › Universities; Models & services › Services & limits,"UniFinder, UniRead",Run a job,admin_adapter_builder admin_adapter_evaluation admin_firecrawl_read admin_firecrawl_report admin_firecrawl_write admin_uni_adapter_control admin_uni_adapter_read admin_uni_adapter_review admin_uni_adapter_write,305,admin/src/modules/readers/
+src/EnrichFields.jsx,"Older field-filling controls, folded inside other screens",Data delivery,"UniAdmit, UniWrite, UniPublish",Run a job,admin_enrich_fields,220,admin/src/modules/admission/
+src/EnrichPlan.jsx,Old enrichment plan. No screen uses it; only tests read it,No screen,Not used,Run a job,admin_enrich_plan,172,Remove
+src/Layer4Inbox.jsx,The Layer 4 inbox,Layer 4 Review › Inbox,UniGovern,Decide,admin_layer4_aer_queue admin_layer4_inbox layer4_aer_review_read,446,admin/src/modules/admission/
+src/Layer4Focus.jsx,Default view: one waiting item with its evidence,Layer 4 Review › Inbox,UniGovern,Decide,admin_layer4_inbox,178,admin/src/modules/admission/
+src/Layer4Grid.jsx,Grid view for deciding many items,Layer 4 Review › Inbox,UniGovern,Decide,admin_layer4_grid_read_v1 admin_layer4_item_trace_v1 admin_saved_view_archive_v1 admin_saved_view_save_v1 admin_saved_views_read_v1,178,admin/src/modules/admission/
+src/Layer4Groups.jsx,Items grouped by what a person must do,Layer 4 Review,UniGovern,View,admin_layer4_groups admin_layer4_navigate,47,admin/src/modules/admission/
+src/Layer4RuleGroups.jsx,Items grouped by rule,Layer 4 Review,UniGovern,View,,41,admin/src/modules/admission/
+src/Layer4Clusters.jsx,"Items held for the same reason, together",Layer 4 Review,UniGovern,Decide,admin_layer4_inbox,69,admin/src/modules/admission/
+src/Layer4GroupDecide.jsx,One decision for a group,Layer 4 Review,UniGovern,Decide,admin_layer4_group_decide_read_v1 admin_layer4_group_decide_v1,50,admin/src/modules/admission/
+src/Layer4StandardBulk.jsx,Bulk decisions on ticked rows,Layer 4 Review › Inbox,UniGovern,Decide,admin_layer4_inbox,44,admin/src/modules/admission/
+src/Layer4LockedBulk.jsx,Bulk update of locked fields,Layer 4 Review,UniGovern,Decide,admin_layer4_inbox admin_layer4_locked_update_bulk,56,admin/src/modules/admission/
+src/Layer4DecisionBar.jsx,The approve and refuse bar,Layer 4 Review,UniGovern,Decide,admin_ai_overview_v1 admin_layer4_cd_provider_verified_v1,59,admin/src/modules/admission/
+src/Layer4SettleBox.jsx,Settle a university's items by rule,Layer 4 Review,UniGovern,Decide,admin_layer4_inbox,34,admin/src/modules/admission/
+src/Layer4HoldReasons.jsx,Why entry items are held,Layer 4 Review › Inbox,UniGovern,View,admin_layer4_aer_queue admin_layer4_inbox,71,admin/src/modules/admission/
+src/Layer4PrimaryFilters.jsx,Main filters,Layer 4 Review,UniGovern,Support,admin_aer admin_layer4_inbox,68,admin/src/modules/admission/
+src/Layer4AdvancedFilters.jsx,More filters,Layer 4 Review,UniGovern,Support,,31,admin/src/modules/admission/
+src/Layer4Intervention.jsx,A correction shown in place of the source value,Courses; Providers; Scholarships,UniGovern,Edit,layer4_effective_entity layer4_override_apply layer4_override_history layer4_override_revert layer4_publication_state,122,admin/src/modules/admission/
+src/Layer4ItemLifecycle.jsx,Progress of one item after a decision,Layer 4 Review › Inbox,UniGovern,View,admin_layer4_lifecycle,93,admin/src/modules/admission/
+src/Layer4Journey.jsx,How an item got here,Courses; Providers; Layer 4 Review,UniGovern,View,admin_record_journey_v1,72,admin/src/modules/admission/
+src/layer4-deep-link.js,Opens the inbox on one item,Layer 4 Review,UniGovern,Support,,13,admin/src/modules/admission/
+src/AerCourseLinks.jsx,Decide which course an entry row belongs to,Layer 4 Review › Inbox,UniGovern,Decide,admin_entry_course_link_decide admin_entry_course_links,55,admin/src/modules/admission/
+src/AerRuleChecks.jsx,Rule checks beside an entry item,Layer 4 Review,UniGovern,View,layer4_aer_review_read,27,admin/src/modules/admission/
+src/CourseDescriptionPanel.jsx,Course descriptions waiting for a decision,Layer 4 Review,UniGovern,Decide,admin_course_description_queue,150,admin/src/modules/admission/
+src/DescriptionEditAdmit.jsx,Edit and approve a description,Layer 4 Review › Inbox,UniGovern,Edit,admin_layer4_inbox,112,admin/src/modules/admission/
+src/ReportedIssues.jsx,Problems reported by users,Layer 4 Review,UniGovern,Decide,,111,admin/src/modules/admission/
+src/reportFlags.jsx,Reads the reported issues,Layer 4 Review,UniGovern,Support,admin_reported_issues_v1,30,admin/src/modules/admission/
+src/FlagsPanel.jsx,"Flags: raise, release, hold",Layer 4 Review › Flags,UniGovern,Decide,admin_flags,108,admin/src/modules/admission/
+src/ui-v1/AerCoverageView.jsx,Entry coverage line above the inbox,Layer 4 Review,UniGovern,View,,22,admin/src/modules/admission/
+src/lib/l4-rules.js,Inbox rules and wording,Layer 4 Review,UniGovern,Support,,187,admin/src/modules/admission/
+src/lib/cdesc-hold.js,Why a course description is held,Layer 4 Review,UniGovern,Support,,41,admin/src/modules/admission/
+src/lib/description-check.js,Live checks on an edited description,Layer 4 Review,UniGovern,Support,,77,admin/src/modules/admission/
+src/lib/layer4-grid.js,Grid columns and export,Layer 4 Review,UniGovern,Support,,17,admin/src/modules/admission/
+src/lib/layer4-clusters.js,How items are clustered,Layer 4 Review,UniGovern,Support,,50,admin/src/modules/admission/
+src/lib/l4-preservation-map.js,Record of what the inbox redesign kept. No screen or test uses it,No screen,Not used,Support,,33,Remove
+src/m2-3-intelligence-entry.jsx,Older Layer 4 screen. Nothing opens it,No screen,Not used,Decide,layer4_batch_decide_v1 layer4_claim_v1 layer4_review_batches_v1 layer4_review_context layer4_review_decide layer4_review_desk_v1 layer4_team_forecast_v1 provider_contact_reconciliation_decide,232,Remove
+src/layer4-mass-operations-entry.jsx,Older bulk decisions. Used only by the screen above,No screen,Not used,Decide,layer4_mass_operations_history layer4_mass_summary layer4_provider_departure_decide layer4_provider_departures_read layer4_quality_diagnostics layer4_quality_finding_resolve layer4_quality_finding_upsert layer4_quality_findings_read layer4_review_bulk_decide layer4_review_groups layer4_scholarship_scope_bulk_decide layer4_scholarship_scope_groups layer4_scholarship_scope_preview,104,Remove
+src/DataDelivery.jsx,"Data delivery: written, validated and served",Data delivery,"UniAdmit, UniWrite, UniPublish",View,admin_aer_delivery_progress admin_course_recognition_delivery admin_layer23,460,admin/src/modules/admission/
+src/PimDelivery.jsx,Delivery by lane and record,Platform health › Queues & yield; Scheduled jobs › Automations,"UniAdmit, UniWrite, UniPublish",View,admin_field_coverage,367,admin/src/modules/admission/
+src/PimConsumerSample.jsx,A sample of what the website and Zoho receive,Data delivery,"UniAdmit, UniWrite, UniPublish",View,,57,admin/src/modules/admission/
+src/PimJobsMonitor.jsx,Jobs behind each delivery lane,Scheduled jobs › Automations,"UniAdmit, UniWrite, UniPublish",View,admin_pim_jobs_v1,175,admin/src/modules/admission/
+src/GovernedIntake.jsx,Data packages sent in by producers,Data delivery,"UniAdmit, UniWrite, UniPublish",View,admin_data_intake_status_v1,98,admin/src/modules/admission/
+src/ProducerAccess.jsx,Give or remove a producer's access,Data delivery,"UniAdmit, UniWrite, UniPublish",Settings,admin_data_intake_capabilities_v1 admin_data_intake_capability_revoke_v1,84,admin/src/modules/admission/
+src/GovernedActions.jsx,Approved one-off actions,Data delivery,"UniAdmit, UniWrite, UniPublish",Run a job,admin_governed_action,77,admin/src/modules/admission/
+src/LaneFunnels.jsx,A funnel for each data lane,Data delivery,"UniAdmit, UniWrite, UniPublish",Run a job,admin_automation_control admin_lane_funnel_v1,165,admin/src/modules/admission/
+src/ProcessResults.jsx,What each process gained,Data delivery,"UniAdmit, UniWrite, UniPublish",View,,177,admin/src/modules/admission/
+src/process-results-api.js,Reads those results,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,admin_automation_control admin_intake_progress_v1 admin_process_results_v1,25,admin/src/modules/admission/
+src/AutomationProgress.jsx,Progress of each automation,Data delivery,"UniAdmit, UniWrite, UniPublish",View,,219,admin/src/modules/admission/
+src/MissingIntakesCard.jsx,Missing start dates and why,Data delivery,"UniAdmit, UniWrite, UniPublish",View,admin_intakes_absence_summary_v1,60,admin/src/modules/admission/
+src/RuleBRegister.jsx,Universities allowed to take start days from their calendar,Data delivery,"UniAdmit, UniWrite, UniPublish",Decide,admin_intake_rule_b_approve_v1 admin_intake_rule_b_read_v1 admin_intake_rule_b_request_v1,50,admin/src/modules/admission/
+src/IntakeRunValidate.jsx,Run and check start dates,Data delivery,"UniAdmit, UniWrite, UniPublish",Run a job,,182,admin/src/modules/admission/
+src/intake-run-api.js,Starts that run,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,admin_intake_cohort_prepare_v1 admin_intake_run_now_v1 admin_intake_run_read_v1,22,admin/src/modules/admission/
+src/intake-stage-timeline.js,Stages of a start-date run,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,,40,admin/src/modules/admission/
+src/intake-parity.js,Compares start dates with the website and Zoho,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,,43,admin/src/modules/admission/
+src/intake-controls-view.js,Shows the settings behind the start-date job,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,,23,admin/src/modules/admission/
+src/intake-evidence-view.js,Shows the stored evidence of a start date,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,,18,admin/src/modules/admission/
+src/intake-job-health.js,Says whether a job did useful work,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,,30,admin/src/modules/admission/
+src/intake-run-outcome.js,Says what a run admitted,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,,15,admin/src/modules/admission/
+src/intake-error-message.js,Plain words for a failed run,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,,17,admin/src/modules/admission/
+src/ui-v1/Layer23OperationsView.jsx,The operations part of Data delivery,Data delivery,"UniAdmit, UniWrite, UniPublish",Run a job,admin_automation_control admin_layer23 admin_progress_read admin_provider_onboarding,81,admin/src/modules/admission/
+src/ui-v1/StudySearchCoverage/index.jsx,Coverage & completeness: loads the page,Coverage & completeness,UniTrace,View,admin_course_archive_counts_v1,92,admin/src/modules/admission/
+src/ui-v1/StudySearchCoverage/dashboard.jsx,The coverage table and totals,Coverage & completeness,UniTrace,View,,205,admin/src/modules/admission/
+src/ui-v1/StudySearchCoverage/panels.jsx,Panels for one university,Coverage & completeness,UniTrace,View,,66,admin/src/modules/admission/
+src/ui-v1/StudySearchCoverage/activity.jsx,Hourly admissions,Coverage & completeness,UniTrace,View,,101,admin/src/modules/admission/
+src/ui-v1/StudySearchCoverage/coverage.js,Coverage calculations,Coverage & completeness,UniTrace,Support,,102,admin/src/modules/admission/
+src/ui-v1/StudySearchCoverage/operations.js,Reads the hourly figures,Coverage & completeness,UniTrace,Support,,63,admin/src/modules/admission/
+src/ui-v1/StudySearchCoverage/report.js,The one database read for the page,Coverage & completeness,UniTrace,Support,admin_course_delivery_v1,49,admin/src/modules/admission/
+src/ui-v1/StudySearchCoverage/styles.js,Links the page to its styles,Coverage & completeness,UniTrace,Support,,5,admin/src/modules/admission/
+src/ui-v1/FieldCoverageView.jsx,Every field in every country,Data delivery,UniTrace,View,admin_field_coverage admin_provider_descriptions,225,admin/src/modules/admission/
+src/CompletenessReport.jsx,Completeness by country and category,Platform health › Country & category completeness,UniTrace,View,admin_completeness_report admin_enrichment_category_field_set admin_ops_telemetry,72,admin/src/modules/admission/
+src/HumanEditsAudit.jsx,Human edits and the six-monthly audit,Human Edits & Periodic Audit › My Human Edits; Human Edits & Periodic Audit › All Human Edits (Admin Governance),UniGovern,Decide,admin_layer4_inbox,133,admin/src/modules/admission/
+src/ui-v1/PlatformHealthView.jsx,Health checks,Platform health › Health checks,UniTrace,View,admin_ops_learning_v1 admin_platform_alerts,251,admin/src/modules/operations/
+src/ui-v1/PipelineBoardView.jsx,Four-stage pipeline board,Platform health,UniTrace,View,,42,admin/src/modules/operations/
+src/lib/health-read.js,Reads the stored health result,Platform health,UniTrace,Support,,6,admin/src/modules/operations/
+src/lib/ops-pulse.js,Calculations for the board,Platform health,UniTrace,Support,,126,admin/src/modules/operations/
+src/QueueWatch.jsx,Queues & yield,Platform health › Queues & yield,UniTrace,View,admin_queue_watch,92,admin/src/modules/operations/
+src/Stats15m.jsx,The last 15 minutes,Platform health,UniTrace,View,admin_stats_15m,40,admin/src/modules/operations/
+src/GapCauses.jsx,Why values are missing,Platform health,UniTrace,View,admin_gap_causes,47,admin/src/modules/operations/
+src/BoostQueue.jsx,The Boost queue,Platform health › Queues & yield,UniTrace,View,admin_boost_queue_read,49,admin/src/modules/operations/
+src/IntegrationQueue.jsx,Integration queue,Platform health › Queues & yield; Platform health › Integration queue,UniTrace,View,admin_integration_queue admin_pipeline_yield,148,admin/src/modules/operations/
+src/RetentionScreen.jsx,"Storage & retention, with purge",Platform health › Storage & retention,UniTrace,Run a job,admin_retention,78,admin/src/modules/operations/
+src/StagingRetention.jsx,Staging data and how long it is kept,Platform health,UniTrace,View,admin_ops_telemetry,45,admin/src/modules/operations/
+src/StorageSizes.jsx,Database and file sizes by day,Platform health,UniTrace,View,admin_storage_sizes admin_storage_sizes_measure,46,admin/src/modules/operations/
+src/ui-v1/ScheduledRuntimeHealthView.jsx,Health of scheduled runs,Scheduled jobs › Automations,UniTrace,View,admin_read,56,admin/src/modules/operations/
+src/ui-v1/AutomationsView.jsx,Automations: every scheduled job,Scheduled jobs › Automations,UniTrace,Run a job,admin_automation_control admin_automations_read,137,admin/src/modules/operations/
+src/automation-schedule.js,Schedules in plain words,Scheduled jobs,UniTrace,Support,,30,admin/src/modules/operations/
+src/ui-v1/PipelineMaintenanceView.jsx,Pause every scheduled job,Scheduled jobs,UniTrace,Run a job,admin_pipeline_maintenance,106,admin/src/modules/operations/
+src/AdminTasks.jsx,"Task manager: running jobs, pause and cancel",Scheduled jobs › Jobs; Scheduled jobs › Task manager,UniTrace,Run a job,admin_jobs admin_jobs_pulse,173,admin/src/modules/operations/
+src/EnginePilotReview.jsx,"Engine test results, inside Task manager",Scheduled jobs › Task manager,UniTrace,View,admin_engine_pilot_review_v1,69,admin/src/modules/operations/
+src/LessonRuleBatch.jsx,Batch of rules learnt from lessons,Scheduled jobs › Task manager,UniTrace,Run a job,admin_lesson_rule_batch_v1,126,admin/src/modules/operations/
+src/Progress.jsx,Shared progress of jobs by stage,Data delivery; Models & services › Services & limits,"UniAdmit, UniWrite, UniPublish",View,admin_automation_control admin_evidence_reuse_today admin_firecrawl_search_resume admin_live_error_ack admin_progress_read admin_provider_onboarding admin_scholarship_ai,292,admin/src/modules/admission/
+src/JobButton.jsx,"The shared ""start a job"" button",Scheduled jobs,UniTrace,Run a job,admin_jobs,48,admin/src/modules/operations/
+src/PipelineSettings.jsx,Settings: every pipeline setting,Settings › Settings,Settings,Settings,admin_pipeline_settings_read admin_pipeline_settings_write,100,admin/src/modules/settings/
+src/SettingsRegister.jsx,Settings register and policy tables,Settings › Settings,Settings,Settings,admin_policy_tables_read admin_policy_tables_write admin_settings_register_read admin_toolsets_write,223,admin/src/modules/settings/
+src/ui-v1/KeyControls.jsx,The few controls an operator changes most,Settings,Settings,Settings,admin_toolsets_read admin_toolsets_write,54,admin/src/modules/settings/
+src/InstitutionTypeRules.jsx,Rules for the type of institution,Settings,Settings,Settings,admin_provider_type_rules,50,admin/src/modules/settings/
+src/EngineControl.jsx,"Engine control: run, hold and reorder",Settings › Engine control,Settings,Settings,admin_engine_control_v1 admin_engine_control_write_v1 admin_toolsets_write,144,admin/src/modules/settings/
+src/SettingsBackup.jsx,Backup & restore,Settings › Backup & restore,Settings,Run a job,admin_settings_backup,94,admin/src/modules/settings/
+src/ApiUsagePanel.jsx,API usage and keys for the website and Zoho,Settings › API usage,Settings,Settings,admin_api_key_end_previous admin_api_key_rotate admin_api_key_set_enabled admin_api_usage admin_api_usage_refresh,171,admin/src/modules/settings/
+src/PortalBrandingSettings.jsx,"The Portal's brand, footer and display settings",Settings › Portal UI & Branding,Portal management,Settings,admin_portal_settings_v1,107,admin/src/modules/portal/
+src/SearchCapCard.jsx,Daily limit for course-page searches,Models & services,Settings,Settings,admin_course_link_search_settings,43,admin/src/modules/settings/
+src/Toolsets.jsx,Services & limits: switches and daily limits,Models & services › Services & limits,Settings,Settings,admin_firecrawl_search_resume admin_platform_notices_read admin_provider_website_set admin_toolsets_read admin_toolsets_write,211,admin/src/modules/settings/
+src/ModelsServices.jsx,On and off for each AI model and page service,Models & services › Services & limits,Settings,Settings,admin_services_control admin_services_read,74,admin/src/modules/settings/
+src/AiModelsServices.jsx,"AI: key, models, services and usage",Models & services › AI,Settings,Settings,admin_ai_model_set_v1 admin_ai_overview_v1 admin_ai_qualification_set_v1 admin_ai_route_set_v1 admin_toolsets_write,546,admin/src/modules/settings/
+src/lib/ai-overview.js,Calculations for the AI page,Models & services,Settings,Support,,228,admin/src/modules/settings/
+src/ProviderDescriptionPrompt.jsx,The prompt for provider descriptions,Models & services,Settings,Settings,admin_provider_description_prompt_v1,77,admin/src/modules/settings/
+src/FirecrawlCredits.jsx,Capture credits used per university,Models & services › Services & limits,Settings,View,admin_firecrawl_credits admin_firecrawl_search_resume,70,admin/src/modules/settings/
+src/FirecrawlAcceptance.jsx,Capture acceptance results,Models & services › Services & limits,Settings,View,admin_firecrawl_acceptance_v1,58,admin/src/modules/settings/
+src/FirecrawlFormatProfiles.jsx,What to save from each kind of page,Models & services › Services & limits,Settings,Settings,admin_fc_profiles_read_v1 admin_fc_profiles_set_v1 admin_toolsets_write,170,admin/src/modules/settings/
+src/lib/fc-profiles.js,Rules for those profiles,Models & services,Settings,Support,,102,admin/src/modules/settings/
+src/layer2-provider-entry.jsx,Page service keys,Models & services › Services & limits,Settings,Settings,,78,admin/src/modules/settings/
+src/retired-services.js,Services no longer shown,Models & services,Settings,Support,,14,admin/src/modules/settings/
+src/EnvironmentMigrationWorkspace.jsx,Go-live checklist and Integrations,Settings › Integrations; Go-live checklist,Settings,Settings,,138,admin/src/modules/settings/
+src/PlatformResourcesPanel.jsx,"Resource use, forecast and cost",Go-live checklist,Settings,View,admin_admission_lifecycle_read_v1 admin_platform_cost_model_save_v1 admin_platform_resources_read_v1,91,admin/src/modules/settings/
+src/platform-maturity-entry.jsx,Older platform readiness panels,Go-live checklist,Settings,View,,163,admin/src/modules/settings/
+src/access-roles-entry.jsx,Users & roles,Users & roles › Users & roles,Access,Edit,,136,admin/src/modules/access/
+src/access-roles-api.js,Calls to the user service,Users & roles,Access,Support,admin-user-management,47,admin/src/modules/access/
+src/CreateUserWizard.jsx,Create a user in four steps,Users & roles › Users & roles,Access,Edit,,80,admin/src/modules/access/
+src/AuthEmailTemplates.jsx,Sign-in links and email templates,Users & roles › Links & Email Templates,Access,Settings,admin_auth_template_settings_read admin_auth_template_settings_save admin_email_delivery_read admin_email_delivery_save,183,admin/src/modules/access/
+src/RichEmailEditor.jsx,Editor for the email text,Users & roles,Access,Edit,,62,admin/src/modules/access/
+src/PlatformGuide.jsx,The platform guide,Guides › Platform guide,Guides,View,,136,admin/src/modules/guides/
+src/RoleGuides.jsx,A guide for each role,Guides › Role guides,Guides,View,,39,admin/src/modules/guides/
+src/Sops.jsx,Procedures for Platform Admins and operators,Guides › Platform Admin SOP; Guides › Operator SOP,Guides,View,,50,admin/src/modules/guides/
+src/ScreenUse.jsx,Which screens are used,Platform health › Health checks,UniTrace,View,admin_screen_usage,32,admin/src/modules/operations/
+src/ui-v1/CoverageNoticeView.jsx,What StudySearch covers,Guides,Guides,View,,20,admin/src/modules/guides/
+src/guide/platformGuide.js,Text of the platform guide,Guides,Guides,Support,,174,admin/src/modules/guides/
+src/guide/roleGuides.js,Text of the role guides,Guides,Guides,Support,,133,admin/src/modules/guides/
+src/guide/sops.js,Text of the procedures,Guides,Guides,Support,,579,admin/src/modules/guides/
+src/guide/filterReference.js,Text: what each filter means,Guides,Guides,Support,,134,admin/src/modules/guides/
+src/guide/layer4Guide.js,Text: how to review Layer 4,Guides,Guides,Support,,31,admin/src/modules/guides/
+src/guide/entityModel.js,Text: how the data connects,Guides,Guides,Support,,25,admin/src/modules/guides/
+src/guide/workedExamples.js,Text: worked examples,Guides,Guides,Support,,23,admin/src/modules/guides/
+src/guide/operatingWords.js,Shared wording for guides and screens,Guides,Guides,Support,,94,admin/src/modules/guides/
+src/ui-v1/CounsellorApp.jsx,"A separate counsellor app: a Counsellor who signs in here gets this, not the Admin",Counsellor view,Counsellor,View,,32,Remove once Counsellors sign in to the Portal
+src/ui-v1/CoursesView.jsx,Its Courses screen,Counsellor view,Counsellor,View,,169,Remove once Counsellors sign in to the Portal
+src/ui-v1/ProvidersView.jsx,Its Universities & Providers screen,Counsellor view,Counsellor,View,admin_provider_representation_read_v1 provider_partner_contacts_v1,97,Remove once Counsellors sign in to the Portal
+src/ui-v1/ScholarshipsView.jsx,Its Scholarships screen,Counsellor view,Counsellor,View,counsellor_scholarships_list,57,Remove once Counsellors sign in to the Portal
+src/ui-v1/GuideView.jsx,Its guide,Counsellor view,Counsellor,View,,17,Remove once Counsellors sign in to the Portal
+src/ui-v1/FeedbackReport.jsx,"Its ""Report an issue"" form",Counsellor view,Counsellor,Edit,counsellor_feedback_list_v1 counsellor_feedback_submit_v1,61,"Move to the Portal, which has no such form"
+src/ui-v1/saved-store.js,Its saved courses,Counsellor view,Counsellor,Support,saved_course_toggle_v1 saved_courses_read_v1,48,Remove once Counsellors sign in to the Portal
+src/ui-v1/format.js,Its display helpers,Counsellor view,Counsellor,Support,,41,Remove once Counsellors sign in to the Portal
+src/DataTable.jsx,The shared table (short link to the new one),Every page,Shared parts,Support,,13,shared/
+src/ui-v1/DataTableView.jsx,The shared table,Every page,Shared parts,Support,,15,shared/
+src/ui-v1/ExpandListView.jsx,List with rows that open,Every page,Shared parts,Support,,32,shared/
+src/ui-v1/kit.jsx,Small shared parts for operations screens,Every page,Shared parts,Support,,34,shared/
+src/ui-kit.jsx,"Shared chips, badges, buttons and empty states",Every page,Shared parts,Support,,163,shared/
+src/Card.jsx,A card that folds,Every page,Shared parts,Support,,43,shared/
+src/Overlay.jsx,Side panels and dialogs,Every page,Shared parts,Support,,45,shared/
+src/ShowAllToggle.jsx,"""Show all"" on a long list",Every page,Shared parts,Support,,13,shared/
+src/SnapshotStamp.jsx,When the figures were taken,Every page,Shared parts,Support,,20,shared/
+src/table-resize.js,Drag to resize table columns,Every page,Shared parts,Support,,74,shared/
+src/lib/column-widths.js,Remembers column widths,Every page,Shared parts,Support,,6,shared/
+src/lib/supabase.js,"Connection to the database, sign-in and shared reads",Every page,Shared parts,Support,admin_evidence_copy_roles admin_evidence_summary admin_ranking_link admin_read provider_contact_export_audit provider_contact_manage admin-evidence-access provider-asset-access provider-contact-control provider-contact-import,429,shared/
+src/lib/errors.js,"Errors in plain words, and error reporting",Every page,Shared parts,Support,admin_ui_error_report,70,shared/
+src/lib/workerErrors.js,"Errors from background workers, in plain words",Every page,Shared parts,Support,,31,shared/
+src/lib/format.js,"Dates, numbers and money",Every page,Shared parts,Support,,201,shared/
+src/lib/lookups.js,Live lists for every filter and picker,Every page,Shared parts,Support,admin_lookups_v1,47,shared/
+src/lib/viewer.js,The signed-in person's role,Every page,Shared parts,Support,,20,shared/
+src/lib/field-visibility.js,Which fields each role sees,Every page,Shared parts,Support,,80,shared/
+src/lib/shown-words.js,Swaps retired words for current ones,Every page,Shared parts,Support,,47,shared/
+src/lib/settings-list.js,Reads settings that hold a list,Every page,Shared parts,Support,,16,shared/
+src/lib/entities.js,Cleans up quoted page text,Every page,Shared parts,Support,,25,shared/
+src/lib/chunkReload.js,Reloads a tab left open during a release,Every page,Shared parts,Support,,56,shared/
+src/styles.css,Base styles,Every page,Shared parts,Support,,2,shared/
+src/FlagsPanel.css,Look of Layer 4 Review,Layer 4 Review,UniGovern,Support,,35,admin/src/modules/admission/
+src/access-roles.css,Look of Users & roles,Users & roles,Access,Support,,60,admin/src/modules/access/
+src/admin-pages.css,Base look of the app,Every page,Shared parts,Support,,966,shared/
+src/aer-read-now.css,Look of Entry requirements,Entry requirements,Catalogue,Support,,29,admin/src/modules/catalogue/
+src/aer-workspace.css,Look of Entry requirements,Entry requirements,Catalogue,Support,,101,admin/src/modules/catalogue/
+src/ai-models-services.css,Look of Models & services,Models & services,Settings,Support,,176,admin/src/modules/settings/
+src/attachment-notes.css,Look of Entry requirements,Entry requirements,Catalogue,Support,,9,admin/src/modules/catalogue/
+src/auth-email-templates.css,Look of Users & roles,Users & roles,Access,Support,,47,admin/src/modules/access/
+src/automation-progress.css,Look of Data delivery,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,,26,admin/src/modules/admission/
+src/boost-queue.css,Look of Platform health,Platform health,UniTrace,Support,,11,admin/src/modules/operations/
+src/catalogue-columns.css,Look of Courses,Courses,Catalogue,Support,,52,admin/src/modules/catalogue/
+src/completeness-bar.css,Look of Courses,Courses,Catalogue,Support,,36,admin/src/modules/catalogue/
+src/completeness-report.css,Look of Coverage & completeness,Coverage & completeness,UniTrace,Support,,17,admin/src/modules/admission/
+src/contextual-theme.css,Look of Providers,Providers,Catalogue,Support,,27,admin/src/modules/catalogue/
+src/correlated-blade.css,Look of Courses,Courses,Catalogue,Support,,48,admin/src/modules/catalogue/
+src/country-ui.css,Base look of the app,Every page,Shared parts,Support,,2,shared/
+src/course-description-on-demand.css,Look of Courses,Courses,Catalogue,Support,,55,admin/src/modules/catalogue/
+src/data-delivery.css,Look of Data delivery,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,,131,admin/src/modules/admission/
+src/destination-data.css,Look of Destination data,Destination data,Catalogue,Support,,31,admin/src/modules/catalogue/
+src/detail-summary.css,Look of Courses,Courses,Catalogue,Support,,56,admin/src/modules/catalogue/
+src/environment-migration.css,Look of Go-live checklist,Go-live checklist,Settings,Support,,8,admin/src/modules/settings/
+src/evidence-workspace.css,Look of University pages & captures,University pages & captures,UniScout,Support,,100,admin/src/modules/sources/
+src/fc-format-profiles.css,Look of Models & services,Models & services,Settings,Support,,52,admin/src/modules/settings/
+src/field-visibility.css,Base look of the app,Every page,Shared parts,Support,,5,shared/
+src/global-qualifications.css,Look of Entry requirements,Entry requirements,Catalogue,Support,,17,admin/src/modules/catalogue/
+src/human-edits.css,Look of Human edits,Human edits,UniGovern,Support,,39,admin/src/modules/admission/
+src/intake-run-validate.css,Look of Data delivery,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,,38,admin/src/modules/admission/
+src/lane-funnels.css,Look of Data delivery,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,,45,admin/src/modules/admission/
+src/layer2-provider.css,Look of Models & services,Models & services,Settings,Support,,30,admin/src/modules/settings/
+src/layer23.css,Look of Reader workbench,Reader workbench,"UniFinder, UniRead",Support,,15,admin/src/modules/readers/
+src/layer4-inbox.css,Look of Layer 4 Review,Layer 4 Review,UniGovern,Support,,329,admin/src/modules/admission/
+src/layer4-item-lifecycle.css,Look of Layer 4 Review,Layer 4 Review,UniGovern,Support,,69,admin/src/modules/admission/
+src/layer4-mass-operations.css,Look of the older Layer 4 screens,No screen,Not used,Support,,6,Remove
+src/m2-3-intelligence.css,Look of the older Layer 4 screens,No screen,Not used,Support,,92,Remove
+src/mature.css,Base look of the app,Every page,Shared parts,Support,,644,shared/
+src/ops-pulse.css,Look of Platform health,Platform health,UniTrace,Support,,101,admin/src/modules/operations/
+src/overlay.css,Base look of the app,Every page,Shared parts,Support,,18,shared/
+src/page-search.css,Look of Every page,Every page,App frame,Support,,29,Closes with the old Admin
+src/pim-jobs.css,Look of Data delivery,Data delivery,"UniAdmit, UniWrite, UniPublish",Support,,78,admin/src/modules/admission/
+src/pipeline-ops.css,Look of Registers,Registers,UniScout,Support,,28,admin/src/modules/sources/
+src/platform-maturity.css,Look of Go-live checklist,Go-live checklist,Settings,Support,,52,admin/src/modules/settings/
+src/platform-resources.css,Look of Go-live checklist,Go-live checklist,Settings,Support,,28,admin/src/modules/settings/
+src/provider-contacts.css,Look of Provider contacts,Provider contacts,Catalogue,Support,,11,admin/src/modules/catalogue/
+src/provider-description-prompt.css,Look of Models & services,Models & services,Settings,Support,,13,admin/src/modules/settings/
+src/provider-description-run.css,Not loaded by any screen,No screen,Not used,Support,,34,Remove
+src/provider-fill-fields.css,Look of Providers,Providers,Catalogue,Support,,70,admin/src/modules/catalogue/
+src/provider-list.css,Look of Providers,Providers,Catalogue,Support,,48,admin/src/modules/catalogue/
+src/ranking-dataset-theme.css,Look of Rankings & statistics,Rankings & statistics,Catalogue,Support,,168,admin/src/modules/catalogue/
+src/reference-tables.css,Look of Reference data,Reference data,Catalogue,Support,,15,admin/src/modules/catalogue/
+src/release-notes.css,Look of Every page,Every page,App frame,Support,,25,Closes with the old Admin
+src/settings.css,Look of Settings,Settings,Settings,Support,,47,admin/src/modules/settings/
+src/tokens.css,Base look of the app,Every page,Shared parts,Support,,248,shared/
+src/ui-kit.css,Base look of the app,Every page,Shared parts,Support,,124,shared/
+src/ui-standard.css,Base look of the app,Every page,Shared parts,Support,,50,shared/
+src/ui-v1/tokens.css,Base look of the app,Every page,Shared parts,Support,,84,shared/
+src/ui-v1/ui-kit.css,Base look of the app,Every page,Shared parts,Support,,1180,shared/
+src/ui-v1/StudySearchCoverage/coverage.module.css,Look of Coverage & completeness,Coverage & completeness,UniTrace,Support,,260,admin/src/modules/admission/
