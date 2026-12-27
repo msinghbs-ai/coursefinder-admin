@@ -869,3 +869,19 @@ The protected intake proof route returned zero eligible pages from the draft job
 | `2416` | New Zealand Diploma in Architectural Technology (Level 6) | 2027-02-15, 2027-06-28 | `cb3cfaba` |
 | `2418` | Postgraduate Diploma in Information Technology (Level 8) | 2027-02-15, 2027-07-12 | `a4956634` |
 | `ST4803` | Bachelor of Nursing (Level 7) | 2027-02-22 | `5d0d130f` |
+
+
+## Step 33 · Ara Institute of Canterbury (NZ): one panel prints everything a student needs (28 Dec 2026, 10:10 AEDT). Stored pages, $0, nothing switched on, nothing written
+- **179 active courses, 165 with a stored page, 56 with a fee, none with a dated 2027 start.** Job 18014309: 45 newest stored copies, 43 read when counted.
+- **The best layout in New Zealand so far.** Each programme page ends with one "Information" panel. On the pages that have it, the panel prints:
+  - its own code ("Code CH3757", "Code NZ2416"), the number in our record, sometimes with NZ in front;
+  - **"May be available for Study Visa? Yes"**, the answer international students need;
+  - full dates by campus ("Madras Street Campus … Start date: 15 February 2027"), with part-time starts named as such;
+  - fees by year and audience: "Fees for 2027 Domestic Fee $9,084 - $10,107 per year International Fee $31,101 per year".
+- **So one setting can give fees and starts with no calendar and no guess.** 23 of the 43 pages print a 2027 start; 11 print a 2027 international fee. The six live 2027 fees compared with their page are equal: Medical Imaging 31,101, Enrolled Nursing 27,768 and four from its 2027 guide not contradicted by the page.
+- **Newer copies matter:** the 11 December copies print 2027 fees; most 19 November copies print 2026 only. 14 live fees are for 2026.
+- **Traps for the setting:** (1) "Part Time" starts are not for a student visa; read only a start whose line does not say Part Time. (2) 2028 starts are printed too. (3) A page with no study visa line (Audio Engineering Level 6, NZ3423) is held. (4) The student services fee is separate and is not tuition.
+- **Wrong links found:** Diploma in Culinary Practice and Diploma in Business open the Cybersecurity page; Graduate Diplomas in Accounting and in Food and Beverage Management open Applied Management; Master of Nursing opens a news story; Bachelor of Music Theatre (CH3972) and Bachelor of Midwifery (CH3991) open pages with another code (CH4086, TP5225), perhaps their replacements.
+- **Next:** Ara Institute of Canterbury, second step: a first draft of its settings (code in the panel first, then the name; international fee for the target year; full-time starts), run on every stored programme page; for S3-FieldConfig-2 to review.
+
+Signed: COORD-S1
