@@ -2155,3 +2155,5 @@ LESSON: named PG exceptions and OET selected-area list are different gates; a li
 Finished: 27 Dec 2026, 13:02:29 AEDT
 
 STARTED 27 Dec 2026, 13:52:48 AEDT · restart · English lane: recover current COORD orders and last restart checkpoint, verify current reader/coverage, complete next permitted evidence and C6 work.
+
+CLAIM · 27 Dec 2026, 13:54:57 AEDT · EN · Central Queensland University | C6 drafts 77/78 independent wording verdict, check effective inheritance and signed route. Flinders independent review followed by exact unresolved accounting/OET scope; no canonical correction by EN.
