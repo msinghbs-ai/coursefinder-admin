@@ -804,3 +804,5 @@ RESULT 27 Dec 2026, 22:34 AEDT · Flinders own-code intake triage: 88 active int
 STARTED 27 Dec 2026, 23:36 AEDT · restart · Read back 080522M and independently compare signed Flinders intake evidence for the release ordered at 23:28.
 
 RESULT 27 Dec 2026, 23:37 AEDT · Flinders 23:28 intake comparison: 094010J's dated rows 8b81589e/7135ee72 are review candidates, its exact current bound fields read ccc719f0 returns no dates and all identified 2027 Engineering Science marketing is 114861G. 119370H's two July rows 8bc92fba/939acc19 are review candidates: signed exact international card shows March only. 080526G's approved-calendar dates stand, corroborated by the signed exact 2027 Handbook and March/July international card. Both feeds confirm the current rows. 080522M remains due, undated, with no later Flinders cycle. Seven existing signed results, zero new reads, credits, gain or writes. Victoria Sydney qualification remains after cutover; Western Sydney remains with COORD-S1.
+
+STARTED 28 Dec 2026, 00:33 AEDT · restart · Verify the five authorised Flinders intake withdrawals and assemble the signed source comparisons for the next list.
