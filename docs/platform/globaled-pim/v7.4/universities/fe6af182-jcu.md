@@ -652,3 +652,46 @@ Three exact 2027 calendar PDFs were already stored under successor filenames. `c
 | Trimester 3 | 13 September 2027 | same trimester PDF | d26e124b |
 
 Scope starts with the [university’s Australia calendar landing page](https://www.jcu.edu.au/students/academic-calendars/academic-calendars-2027/2027-calendars-and-important-dates) and the course’s exact onshore offering. That page publishes separate Singapore calendars. 18 active February/July/May/September courses with null-day rows and no dated 2027 intake in this canonical filter. 11 selected reads print a different registration. The only read with dates, 121754G (job 1bc4f51d), gets the year from tuition and its signed proof does not prove the international view. Keep it held. The cohort is distinct from the initial 32 in the wider COORD run. No calendar approved, mapping saved or dated start written. James Cook register A208:L208 and AU53 J48 verified.
+
+## FC-149 · 28 Dec 2026, 04:57:00 AEDT · James Cook Rule B calendar and course proof
+
+Active intakes v21. 46 of 129 dated 2027, 83 gaps before and after. Current-build stored text job `db21f204-99ef-4158-9a7b-f3c50c056584` read all three sources with matching SHA-256. Current PDF table job `523fddf4-30ed-4c7b-b79e-010288f7c47e` read Semester 2 and the three-page trimester grid, and refused the stored Semester 1 as `NOT_PDF`: the evidence metadata records text/html. Existing calendar_v1 a9bb00dc produced zero typed rows. Approved JCU 2027 calendar register lookup returned zero rows. The [official Australia calendar index](https://www.jcu.edu.au/students/academic-calendars/academic-calendars-2027/2027-calendars-and-important-dates) establishes Australian campus scope. Singapore uses a separate calendar.
+
+| Period | Month heading | Teaching row | Start shown by layout | Exact evidence SHA-256 | Read-only qualification |
+| --- | --- | --- | --- | --- | --- |
+| Semester 1 | February 2027 | MON 22 Semester 1 begins | 2027-02-22 | `b970b013785878539868b878e952bdd5d812a88bb167254f070d60464a662d43` | AMBIGUOUS_OR_ABSENT_PRINTED_DATE |
+| Semester 2 | July 2027 | MON 26 Semester 2 begins | 2027-07-26 | `fa9cbe064c4fd095409d176b9f52700d932882eb330c27c976acf94cfb9e43a8` | AMBIGUOUS_OR_ABSENT_PRINTED_DATE |
+| Trimester 1 | February 2027 | MON 15 Trimester 1 begins | 2027-02-15 | `3b992630eb5b5cf7e6302630c9a4e9ad06412b1f27c4b387d440b423bb53d888` | AMBIGUOUS_OR_ABSENT_PRINTED_DATE |
+| Trimester 2 | May 2027 | MON 31 Trimester 2 begins | 2027-05-31 | `3b992630eb5b5cf7e6302630c9a4e9ad06412b1f27c4b387d440b423bb53d888` | AMBIGUOUS_OR_ABSENT_PRINTED_DATE |
+| Trimester 3 | September 2027 | MON 13 Trimester 3 begins | 2027-09-13 | `3b992630eb5b5cf7e6302630c9a4e9ad06412b1f27c4b387d440b423bb53d888` | AMBIGUOUS_OR_ABSENT_PRINTED_DATE |
+
+PDF coordinates corroborate the heading/row grouping on Semester 2 page 1 and trimester pages 1, 2, 3. The heading and day tokens share the left column (x=42.8), with each matching teaching event in the second column (x=133.5) on the same row as its day. Semester 1 is corroborated by signed HTML text and the public original. All five exact quotes and month headings passed the source presence check. Each raw teaching row has no complete date under the active date grammar and the grouped dates fail both standalone quote and calendar-gap preview. No fabricated joined quote. No approved record, switch, or engine request. Exact next proof: first-party full-date teaching row eligible to the existing calendar route, or independently accepted grouped evidence under an existing control.
+
+### Course-level refusal ledger
+
+18 distinct current international courses with an undated February, July, May or September and no dated 2027 start. Governed planner returned zero proposals. The [JCU 2027 enrolment planner index](https://www.jcu.edu.au/course-enrolment-planners) gives an independent February/TR1 lead for the Occupational Therapy international variants and Pharmacy; no signed planner copy is stored. Preserve the existing September outcomes until the exact current source and governance decide them.
+
+| CRICOS | Current undated months | Bound evidence | Signed text job | Reason |
+| --- | --- | --- | --- | --- |
+| 0100968 | July | [7a97b281](https://www.jcu.edu.au/courses/master-of-philosophy) | `0d21ef6a-e201-4252-b9b9-091b17d38a94` | Shared research page or code list does not prove an exact 2027 international coursework commencement. |
+| 0101080 | February, May, September | [d395eee9](https://www.jcu.edu.au/courses/bachelor-of-tourism-hospitality-and-events) | `247de5cc-a935-4208-bc82-7dba118ecb1b` | The bound card does not prove an exact 2027 onshore intake term. |
+| 081339B | July | [59ff1185](https://www.jcu.edu.au/courses/master-of-philosophy) | `cd7451b9-d35d-4be1-a115-966c1b103785` | Shared research page or code list does not prove an exact 2027 international coursework commencement. |
+| 081358K | July | [7a97b281](https://www.jcu.edu.au/graduate-research-school/master-of-philosophy-candidates) | `0d21ef6a-e201-4252-b9b9-091b17d38a94` | Shared research page or code list does not prove an exact 2027 international coursework commencement. |
+| 081362C | July | [7a97b281](https://www.jcu.edu.au/courses/master-of-philosophy) | `0d21ef6a-e201-4252-b9b9-091b17d38a94` | Shared research page or code list does not prove an exact 2027 international coursework commencement. |
+| 081368G | July | [59ff1185](https://www.jcu.edu.au/courses/master-of-philosophy) | `cd7451b9-d35d-4be1-a115-966c1b103785` | Shared research page or code list does not prove an exact 2027 international coursework commencement. |
+| 081377G | July | [e0455a66](https://www.jcu.edu.au/courses/doctor-of-philosophy) | `cd7451b9-d35d-4be1-a115-966c1b103785` | Shared research page or code list does not prove an exact 2027 international coursework commencement. |
+| 081379E | July | [4ffc35c9](https://www.jcu.edu.au/courses/doctor-of-philosophy) | `247de5cc-a935-4208-bc82-7dba118ecb1b` | Shared research page or code list does not prove an exact 2027 international coursework commencement. |
+| 081385G | July | [e0455a66](https://www.jcu.edu.au/courses/doctor-of-philosophy) | `cd7451b9-d35d-4be1-a115-966c1b103785` | Shared research page or code list does not prove an exact 2027 international coursework commencement. |
+| 081931G | July | [7a97b281](https://www.jcu.edu.au/courses/master-of-philosophy) | `0d21ef6a-e201-4252-b9b9-091b17d38a94` | Shared research page or code list does not prove an exact 2027 international coursework commencement. |
+| 082840C | February, May, September | [eddba261](https://www.jcu.edu.au/courses/diploma-of-higher-education) | `18b67306-638b-4b58-9790-aa957c654c85` | The bound card does not prove an exact 2027 onshore intake term. |
+| 094677K | September | [d4459043](https://www.jcu.edu.au/courses/bachelor-of-occupational-therapy-honours?international) | `5c67d50b-28b5-4bc5-9a29-4c5fc32bf706` | Existing September row conflicts with February in the exact bound international card. Official 2027 international TR1 planner is a source lead, pending a signed registration match. |
+| 106731F | July | [7a97b281](https://www.jcu.edu.au/courses/master-of-philosophy) | `0d21ef6a-e201-4252-b9b9-091b17d38a94` | Shared research page or code list does not prove an exact 2027 international coursework commencement. |
+| 106733D | July | [e0455a66](https://www.jcu.edu.au/courses/doctor-of-philosophy) | `cd7451b9-d35d-4be1-a115-966c1b103785` | Shared research page or code list does not prove an exact 2027 international coursework commencement. |
+| 111728C | February | [f0a9c208](https://handbook.jcu.edu.au/course/2026/121504) | `6e799c50-7aca-4298-b95b-81373cadd334` | Bound Handbook is the 2026 edition and does not prove a 2027 start. |
+| 113584J | September | [560273ce](https://www.jcu.edu.au/courses/bachelor-of-pharmacy-honours?international) | `5c67d50b-28b5-4bc5-9a29-4c5fc32bf706` | Existing September row conflicts with February in the exact bound international card. Official 2027 TR1 planner is a source lead. Check campus and international scope before any replacement. |
+| 113866K | July, May | [f9e96fe9](https://www.jcu.edu.au/courses/diploma-of-tourism,-hospitality-and-events-pathway) | `247de5cc-a935-4208-bc82-7dba118ecb1b` | Pathway card does not prove the exact 2027 international term, campus and study mode. |
+| 121754G | September | [62cd4921](https://www.jcu.edu.au/courses/master-of-environment?international) | `9ab8921f-daea-4cb3-9fa1-5c8351deb2de` | September is printed. Job 1bc4f51d gives dates using the fee year and signs international_view=false. |
+
+Lesson: A grouped calendar heading can prove a month and year to a reviewer while the governed quote validator still requires a complete printed date. Keep both source pieces and the refusal, and require the exact international course term separately.
+
+No new paid capture, mapping save, admission or consumer mutation.
