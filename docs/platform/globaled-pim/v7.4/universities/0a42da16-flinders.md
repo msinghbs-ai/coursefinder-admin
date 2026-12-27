@@ -2452,3 +2452,130 @@ For 096844F, the old published link row is `bb5b413a-380d-45f3-ae28-af79b2d25462
 119701E and 119715K remain with their manual bindings under 16:30 (h). No newer directive for the two FC-121 deadline rows. Coverage before/after 477 active; 100 blank canonical links, 173 fees, 299 dated intakes, 476 deadlines, 52 English, 289 academic entry, 262 descriptions, 1 campus, 85 delivery, 0 duration. AU53 reader-status 32 exceptions, coverage 53 rows. Four new signed stored results including the FAQ, zero admissions. Updated and verified Flinders 2027 A923:L930 and AU53 J17. Flinders entry 2027 A2122:L2124 read.
 
 Lesson: Check that the writer accepts the exact signed job and live rules before opening an approved scope. For delivery, match the mode, audience and status in the same course offering.
+
+### 27 Dec 2026, 17:05:30 AEDT · Flinders EN · **GOVERNED WITHDRAWAL EXECUTED, no EN activation** · COORD-S1 15:58(e),16:30(f), S1-Acceptance 16:06(8) PASS 68, R297 §1 / PA 06:00. Exact 68 OET withdrawals (four 17-row bounded batches), receipts 461053–461120, publisher acknowledged 17/17 each revisions 1798351195424, 1798351204428, 1798351206952, 1798351209231. 68/68 both Website v3 and Zoho v3 OET absent; other DET/IELTS/PTE/TOEFL retained; OET 232→164 exact unchanged remaining rows, six Nursing and 121751K untouched. 089466G four cross-applied test rows (DET105, PTE50 W/S50, IELTS6 W/S6, TOEFL72 W/S18) all from 45eeee59; independently examined 19 own signed copies, no own named numeric requirement/no IELTS6.0; exact-title signed 2026 guide f9756198-e8f6-46c9-9f60-ee396b139027 IELTS6.5/all6 not replacement authority for 2027. Conditional order met; 4 rows withdrawn receipts 461121–461124, revision 1798351369071 acknowledged 1/1; Website and Zoho English[]; record all-test gap, no invented replacement. 095000C flag 17679143 unchanged. **7 independently reviewable new OET candidates** 059113D,109406F,080523K,109405G,080524J,085900E,106667J (exact 2027 singleton current onshore international, central policy only, discipline absent 34-name list; NEED S1-Acceptance before any action). 063691B exact BENGSC international teach-out from 2026 (REVIEW_LIFECYCLE); 106249E GCMCM exit-only no exact own CRICOS, current fee schedule lists it, scope/lifecycle check, still unresolved. Diagnostic-only jobs c68e3a64-9247-4a6a-93d1-bcb84c3a7c8b 6/6 and edb1616b-ee56-4a87-92bc-19bc22da0f14 16/16, build ab625ae58695. 6 Firecrawl credits, 6 child windows and parent b2de925b-264b-415c-a539-9a38459e7b4e closed; 22 page_text outputs $0.011 estimated, 0 AI; no English reader or admission. Active remaining 164 OET = 124 unresolved (58 refined/66 untouched) +7 new candidates +12 lifecycle +4 combined +7 named +1 pathway +3 excluded +6 Nursing. Broad coverage AU53 10063/11181 (1118 gaps), Flinders 424/477 (53 gaps), 52 EN off; CSU v7 older build, CQU 73/106 unchanged, F1 69/110 unchanged. Zero Admit-now gains. R297 §2 generic work after cutover; v50 all-null no English field read, CQU 77/78 waiting B6.
+
+Exact withdrawal ledger (one receipt per row, all returned withdrawn=true; governed reverse exists, not executed):
+
+| CRICOS | English row UUID | course UUID | receipt |
+|---|---|---|---|
+| 119737D | 08082860-000e-4e4f-bf69-029c11b16259 | fc4fa191-f047-443f-8c87-351d20907e29 | 461053 |
+| 103305D | 0ed0901d-9e00-419b-ba6e-896effbaed6f | bd07dc2b-66d9-4a97-a8e0-a275f1d4a715 | 461054 |
+| 119703C | 1ff4ce22-982c-43d1-8e75-5bb5bbfe75ad | a17a43ae-cefc-4b93-b1e9-5b145c1ab3e3 | 461055 |
+| 091849G | 32bf8c9a-9bee-4928-8766-906af1397cc1 | 70160fcc-e62d-40a9-9df4-cfa08fdbc06a | 461056 |
+| 119623C | 480c91a6-3b3f-42a5-9986-8b07ebc55983 | df04b388-4ba9-4960-97db-643842f7515e | 461057 |
+| 105122F | 4cc044bc-a0a2-48ac-a83b-3aea658a4dca | 486ed99f-09f3-4ef5-9649-1dec1d9878d8 | 461058 |
+| 119738C | 5068fe95-3cdd-4d74-9dfa-ac98132ee548 | e71d0ff0-6335-4f19-8db7-e7c1acbbc465 | 461059 |
+| 031353G | 55f53d7a-f335-4175-84e2-aac0006548d6 | 0f4591fd-5ec3-46d4-bd8d-f17c68416066 | 461060 |
+| 119718G | 6fd733d3-b289-489b-b096-1a581918fefb | f9cbb1cf-9512-4de1-bb80-9ec9b4a1bcf5 | 461061 |
+| 121225K | 748da368-d87a-4d3f-8016-f43a0a736f39 | e640a320-37db-450f-a2cf-729721a072d0 | 461062 |
+| 119734G | 8df45cba-444e-4b8a-923a-979f720e8c12 | dc754c15-212d-4c06-9a71-648ee4aa9515 | 461063 |
+| 119719F | 919b810a-0e2b-423a-8e59-e5915b9a7ba4 | e78cab2a-290b-4c26-a90e-ada13b5d2760 | 461064 |
+| 119736E | 96a50fc1-eb74-4d25-9e6c-bb84c6218471 | e621564f-9ee7-439b-b486-06825b4da06d | 461065 |
+| 011854G | a324fe89-a92b-4fcd-8c53-80b82588568b | bab88088-c53f-41f7-8c1c-f13fab8908fc | 461066 |
+| 119733H | a4a6d591-8210-4126-8def-6c0f18e66c5c | 96ee9d6b-0d07-42d1-9ea3-b0e8e4931a88 | 461067 |
+| 118384K | b511849a-3618-48e0-9c03-35be2b715b12 | 5b3edf4c-b9cc-4813-8a19-ef72d9e9009b | 461068 |
+| 091861A | ca14fdc2-994d-44d9-aec4-182e8e1948b8 | 298b74ba-c204-487b-ac96-91494b227b2f | 461069 |
+| 119735F | 052184cb-2c3a-4025-b4be-acbbc05ff2a4 | 4200da89-f7a8-44ed-bbe5-2096cee09a2a | 461070 |
+| 103247J | 09479472-3b94-4752-a7fb-b897796b9808 | 65c63913-c0d1-4864-9a1b-8a343e44e1dc | 461071 |
+| 111906A | 0e1bc007-80c5-427f-8f77-ea13a457b794 | a9a325c4-feed-4da4-b33c-bef5d99cf485 | 461072 |
+| 093039D | 56f3cf33-46ab-4b8e-8934-e79113a9dd5c | 59123b05-1852-4ba9-9f6f-c2bdb20528c5 | 461073 |
+| 119231H | 63b28ec7-27a9-4fa6-a0d0-6dd9407e88a4 | ad5c8cd0-5553-4770-96b0-b4f279ccc124 | 461074 |
+| 117735M | aa289dfe-6252-4cb2-8866-b8ad3774855d | 15dced9f-f35e-43e2-a2af-bf6c7e6b3a4e | 461075 |
+| 096848B | ad05d768-d1ac-452d-9754-33df32dba74f | 9db26103-e7ee-4980-b690-a71d6cb55c81 | 461076 |
+| 0101593 | b56627b8-3071-4067-ba68-7e2e4ce8ca12 | 3a428dee-e5a6-453f-807d-f230cafc02a6 | 461077 |
+| 107771A | b57302e1-3026-43e2-a79d-c3eb3541aa60 | 7c9f7104-ce52-498f-bc7b-4ef6066b8040 | 461078 |
+| 111240E | b712a930-c0da-4c91-84f2-becde59d69fd | 69cca0ee-c813-4068-bf54-301bef33e466 | 461079 |
+| 053050G | bc33c331-6995-4871-bec4-8c6b08fc8299 | 9fbe68f9-5f74-4c76-ba25-5ffd0b62b691 | 461080 |
+| 110621M | c1b25bd2-3319-4131-afd1-1feb59a9905f | 213e0973-31d2-4e1c-a3a1-35c9bcbfee3d | 461081 |
+| 110620A | c62c7c92-f7be-44f4-973e-f62d86204d37 | 4b70e535-40c8-4e17-a81f-d5c8783339b1 | 461082 |
+| 047375C | d66fcc2e-4bcf-4ff7-8889-146eeb8899ab | 26c9d650-c0c2-49a8-8712-e88735cf3987 | 461083 |
+| 102682J | e812f2f6-fe47-4ff1-a88b-fb134e4265ac | 3b5a3184-ca3a-4b89-be40-41cd01436251 | 461084 |
+| 105120H | e817cadc-2bda-459a-bd51-0137f63e2c92 | e66005ae-7525-445e-aa08-d88c4915dede | 461085 |
+| 045233M | ea02cffa-277d-4809-b4a9-b48c7815e720 | 03b56c6a-cbf5-4918-9979-299943d40ca8 | 461086 |
+| 107182M | 038d8963-fa37-4761-a56c-8b2683a8d075 | a72f9a11-7059-47f7-ae55-2f52c376ec72 | 461087 |
+| 103246K | 19256b2b-5309-4a46-92b7-821deccbb04a | 95a1ff8e-f98a-4b79-b3c7-3f90d91606b3 | 461088 |
+| 038638D | 1aa10f59-5cb6-4727-91a3-52c0985688f0 | 900c83c4-78f3-40ad-95b0-15c8ddada9b0 | 461089 |
+| 114861G | 5443c85f-fcf7-4b40-9100-9282da5a1854 | fed53f5f-08e0-4fde-a79d-a0d1ca11c676 | 461090 |
+| 055942K | 6534b51d-2ec9-4e58-9153-f4573188bcc5 | 6549f27a-f573-4b8f-a029-8622bc216159 | 461091 |
+| 111207F | 7439eaca-2598-4c74-9272-9bdf443fa62d | b779831f-da91-4cd5-9854-802f4083986b | 461092 |
+| 105121G | 7759f408-bab2-432b-b5fc-c03f388c664d | b52565de-2800-4cb5-af36-f505457340ae | 461093 |
+| 107770B | 803a0198-55d1-48fe-8369-bcf159e2c3bb | 7de9ea6e-2fc9-4791-8d47-9c53d3c344c6 | 461094 |
+| 105123E | 81664dc5-fcd8-4665-953b-1c0296a6a09f | 5880cacc-0c20-4c10-b5bd-2896d5c35216 | 461095 |
+| 107181A | 8ca1f69d-9c15-4ca8-81c9-5559ae22812b | 43115da8-c8d9-4352-ac3c-b4cb9fdb355a | 461096 |
+| 046437B | 91f96792-0341-4384-96ac-4d45a7eda475 | f630f58a-8cba-455d-a35e-0479adee3a3f | 461097 |
+| 111239J | a0621c90-be32-4ba1-87f9-4c7d15f9fc18 | 9e1ae758-b04b-4c29-ad22-37c870577a1f | 461098 |
+| 0101527 | a2cbfb7b-fe55-4512-9dd4-529bf6c89bfe | 4a1160ee-ae0c-4ef1-bfa5-da0b8324d588 | 461099 |
+| 045234K | caca7ab5-4be4-46b5-9edd-3f277cd8d9b2 | 63ef0be1-ce32-4e9a-84b2-08feebb5cfc7 | 461100 |
+| 079418K | cc7565c1-37b4-4194-bfff-71de18d09a6c | 3309660c-89f8-44bd-bcf6-87277eaed84b | 461101 |
+| 113436K | cfd1f8e9-9fb8-4514-b3ff-64820736bfcb | 3bdf5635-26d3-4259-8645-7855fa4f4e38 | 461102 |
+| 047376B | d47d4fe5-90ae-48bb-abcf-9e8cb52ab497 | bbeaa827-a298-4c33-8014-eea1516281ff | 461103 |
+| 079419J | 018d13ce-a812-4516-9665-238bfae1d4e0 | 88a388a2-433f-4ef4-8a96-ffae5b4f404a | 461104 |
+| 119715K | 0662e05f-657c-43a6-a2f7-8b69bb9c7a4a | 49c58808-1dc8-4cc2-b767-a6bd1e38fddc | 461105 |
+| 0100837 | 0aee1be3-1e9d-4228-b885-9d62c32a1732 | 18a46506-39e8-4109-b6bd-6542cc705eb7 | 461106 |
+| 110622K | 1465217d-4d79-4717-b09e-66c8d682211d | 903c5153-0672-42c3-b71f-8eb900cedb7e | 461107 |
+| 096844F | 3263b70d-919b-4572-b5b1-ec4c2deac4d0 | 1b57b44f-7b7e-4185-a60c-e81268d74f7b | 461108 |
+| 109403J | 3f4e2c60-c39e-4171-bd31-14eed56b310c | 8be1ae1c-7dfc-4df5-b3cb-97c9ce2e6861 | 461109 |
+| 038636F | 4e4b9ed2-4f4e-4d06-bd4d-9b3a55d87d42 | eaa2a85f-85ef-4ce8-9b16-ce185bf9e5c8 | 461110 |
+| 111238K | 5cbc28ef-5c62-4acb-b564-5bc69c7929b9 | 14d82b51-02f9-40b8-a8b6-a075cba3f6b3 | 461111 |
+| 102683H | 6395587c-cec6-4db4-8e9e-f90211489a8f | 64f18fc5-fe99-4782-a64f-ef7a2416854c | 461112 |
+| 047377A | 66344e82-1b26-4e1f-8ea3-0c60a0e11ec3 | e7c16cc0-6b42-472d-8171-97b616aa9ce8 | 461113 |
+| 109404H | 7e1b50e8-aa84-4938-a961-52efa0ec084d | 79532554-bff8-4107-811e-ed70153dc7a3 | 461114 |
+| 119701E | a68fb498-d9ff-4f2a-bccb-1df44ec3656e | 4960f49a-c6d2-484e-a219-ced78785c902 | 461115 |
+| 075592F | a7e13514-cafc-4afc-964c-ab80717c93ed | 79046065-f6e3-4f04-9330-49de2906c699 | 461116 |
+| 119704B | ae545752-5242-41d6-8030-8c61715e9218 | a3a642fd-bdf6-48e5-af10-d5109c916929 | 461117 |
+| 099208K | bf3b3aa3-1592-43d7-a26c-dcdf5952be64 | aaa89c68-25b4-4d07-89fa-4b62120014e9 | 461118 |
+| 051989E | fb74dd3c-a493-45bd-80ac-e05c700950b4 | 96288239-a911-41db-a8ae-302c8706fea4 | 461119 |
+| 107766J | fba37b23-8446-4294-b647-13706687b793 | 63ea3886-55b4-4b3a-9b6e-ed26401362c5 | 461120 |
+| 089466G | 242589b6-9eb1-45dd-b30f-34c6c3ad335a | 0ece6747-2cc3-4fb1-877e-c350a61da1a1 | 461121 |
+| 089466G | 77f0ac4a-a453-461d-aa19-08f18967dbb5 | 0ece6747-2cc3-4fb1-877e-c350a61da1a1 | 461122 |
+| 089466G | 8dfcf271-9c8a-41d6-a23c-45f43ae966d1 | 0ece6747-2cc3-4fb1-877e-c350a61da1a1 | 461123 |
+| 089466G | c07cbe30-8e50-4006-bfbd-e28daf79ac4c | 0ece6747-2cc3-4fb1-877e-c350a61da1a1 | 461124 |
+
+Source evidence for new candidates and lifecycle/exit refinement (same-build page_text):
+
+| CRICOS | exact active OET row | programme | signed evidence | SHA256 | job |
+|---|---|---|---|---|---|
+| 059113D | 6d4b35aa-2159-4843-88dc-c2b2151942d5 | gcarch | 124bb216-07d7-4b4f-8bf5-bf58b3ba8b04 | 74adc47cd45754e6bdf257695d407945d09af8ca65a89d0dc36e14944107935a | c68e3a64-9247-4a6a-93d1-bcb84c3a7c8b |
+| 109406F | de965881-e397-45ea-8b26-ad3407e98821 | gcvp | 72173d5b-f98f-41f0-83c9-0ec0856e7342 | 28fe0f240cbb2caeeb1f78a51b0b3b988200c2ecfd29d431410d8b5012ac14b3 | c68e3a64-9247-4a6a-93d1-bcb84c3a7c8b |
+| 080523K | 59758c85-8e46-48f6-9457-0a59b19b68d9 | gdpahm | 54cc2c4c-7a29-4d84-84c5-2534880bafcc | 318b6c6e21c7d147a965f92f62260775518be30f2cbb4c853ddcb39eabea40f2 | c68e3a64-9247-4a6a-93d1-bcb84c3a7c8b |
+| 109405G | c767c0ea-f065-41c5-8a99-77c993aacefd | gdpvp | 18ad2f54-e0c7-43ad-bd1d-2209842fad57 | 1958242945f53c2cc669d7728adbe86eacd30d5872db6fc0fe23bd652c15e95b | c68e3a64-9247-4a6a-93d1-bcb84c3a7c8b |
+| 080524J | 5e73dc88-886a-4ec2-9d11-96ce52389557 | mahm | 34d764cd-6c25-4cf8-95dc-301ba97d53c1 | 79cfcc5b5f2ffb7bd4603e1fdb42cdf0a048513f85108b9f9d15334760309f84 | c68e3a64-9247-4a6a-93d1-bcb84c3a7c8b |
+| 085900E | 667e46d2-c4bf-44b8-852c-a44bb08bbfaa | mahma | e42279f9-11df-44ef-a45e-80bb52b27470 | 1ffcbb0a9515424bd097cd97294c90e9c52a2fcba23a7bf7dd6e1db3230bf947 | c68e3a64-9247-4a6a-93d1-bcb84c3a7c8b |
+| 106667J | d227c40b-5e75-4a0a-8edd-3c1dac98c152 | hbirps | 0257edbf-7028-411f-9ea6-61a760fc545b | 4c46ac0fcaafe07a82cbbcbc45131f36d9df1c4beea60830d49bc658825e8154 | aa5534c6-a48b-4905-b8ac-803d5a9c5404 |
+| 063691B | 55cdbf91-2133-4fcf-bbb6-18cd20c18bf3 | bengsc | 9d7f2e18-f6d0-485f-b261-e2a32876ba9d | 59dd1da21d1195c5ca9f6be71ca99784e7bd143e6a0cd0d7401f9b71cc54061b | 292890f6-967c-4945-bc94-204e682573f0 |
+| 106249E | b162e87b-e58c-4dc7-a35b-36c27c40c7be | gcmcm | bb3076fe-4f67-4f31-98f3-918beb8bebc7 | 82848f1ee3b3e8c2f07beaeaebadf12fab80313a11303f200c37458e4e52a6f3 | 0a209dae-b240-4390-a280-7e7868fca230 |
+
+Capture batch (each done, 1 page/1 credit):
+- 97ec5887-b781-44f5-b29d-1e34f23ec334 · acd96633-e3e9-4568-8611-db3a568887f5 · https://handbook.flinders.edu.au/courses/2027/GCARCH?year=2027
+- 69474067-71a1-46da-b0af-436bf737c93f · 14c80307-edef-4afc-9c9f-829f0b8bec5c · https://handbook.flinders.edu.au/courses/2027/GCVP
+- a6c6d531-44e9-41d2-bf3a-1a51af449dc7 · b9031af0-dc46-499c-b1e2-1b8df6bf3363 · https://handbook.flinders.edu.au/courses/2027/gdpahm
+- 94843642-7fab-433f-9b72-30721457e4d6 · d35a0d15-0636-4368-93e3-2583045a9db4 · https://handbook.flinders.edu.au/courses/2027/GDPVP
+- 886d5478-6b2a-4dc7-b749-9603a226a598 · a9d2f439-5133-48b7-88c3-9f7400877498 · https://handbook.flinders.edu.au/courses/2027/mahm
+- 51c77228-155a-49be-b347-4edd1667e75c · 1c9f1ce0-2cda-4a77-9776-65bd7003930b · https://handbook.flinders.edu.au/courses/2027/MAHMA
+
+089466G signed source set (19 own plus guide; no numeric replacement authorised):
+- 17cf5c8c-cb60-4179-8569-53f1e21f6209 / 2c4a14371e970ef5bab45f552b8eda75fd99bad8c5b06fad231fc05eaf9cb8f9 / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- 27837707-6793-4fb7-8fac-472136f0a18c / 86c72808307291f5076559b81dddc1a9b88ba18489a0ec04dbf127d9b7d4207d / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- 3fe1cd34-9f6f-4f0a-a0e7-588fd60b36c9 / 4e004fc94923bd4d765a1c977dde8fe152284dd6fb83d1610491776d58193597 / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- 447e3fd7-922a-4892-8dea-cda36456d04e / 9d4474fc088997885be9ea0878b0a759a2b62440818166004f684d7b4fd0980e / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- 4b135066-782c-4654-9688-bdd350fcf923 / d44cfa64ec3b21a1caa8e7982d3bf77676c246b8018c9eb92b58860d4ddfa516 / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- 4f1bc6eb-900c-44dd-861b-1d2572125a1c / 876a0e8b24e0ec7c190de080c652c1f8549326839b192185c0aa7d3b73328201 / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- 55655624-f405-4666-8fcb-b0eb29b98342 / e4c87b4f9f5dc19e9cc738adbf8db8bece8ca41b54b657cf895c8e12a7ffc416 / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- 6d689cd9-07f5-464b-9a17-0c0e1ac9406f / 1b7106d55eb2ce935e9c40a428521f62a7e312af7839712c4949030c0740c425 / 69cfc495-d00c-4fc5-8fbe-a6f8c8c5bf55 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- 7cede140-44f3-4b83-b0c3-fd1bbb9b26ca / 445e2664d1423e604256ebd77fded007402fb6045056f66055de68b9ef4202e6 / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- 7ea09105-578e-4e44-9eb5-e947a5d68a25 / c498960e602a044f79944a16f157fff58f3ea081f2cf6e8bb7557e7818882357 / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- 7fa339eb-82f6-4163-b884-7f455985574d / e0f148f0f04c175bda0f79d630830f10aaf8c3cdd530dd5a251d85fe6fcf3717 / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- 8f6663af-14fb-447a-a6b1-96cfce120c72 / 8e09ebfe6db506fb4d265eb261d23f623cfa0f645c8adfd044aa8635dc898295 / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- a27b6671-2dde-4b9e-9b33-d253c7a22311 / edd45a1993b258d53565bfac56b8008b4dfcda90c5e6304624a9390bda77733e / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- c2c09ef3-3ef9-443e-af96-5b13571dd74b / 6db4622bb0922faeefcb3c43d65b5860f203d53c0107c4d19dfc9d031ee9f056 / a244429c-a07b-4430-92f1-832c375879f7 / https://handbook.flinders.edu.au/courses/2027/maffp
+- c89c93fa-0f25-4c22-9fea-9f3739e3e592 / 502b50d3fca3462d1294d29a0cbf7a791458bf638b5394e5c7c86b7431e14a28 / 69cfc495-d00c-4fc5-8fbe-a6f8c8c5bf55 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- daea09f0-3bed-4b06-aad8-0f4d84541407 / ae476d7aca36d4a0a0938f64593cf7bd53f4aea651cfd148198acb2484b9ec95 / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- df64ac48-797e-46be-b5b6-acddbb649b19 / e6297a91247a4f1aac9560ee00d3324f1e0dea86d2dcb55d04309d3f65e9f265 / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- f22e9555-7492-429b-acb6-d7fcbdbde0ba / 1c0e8fe105a6378aa437da0e4208402c0b61ed7cc9b9b46bc90e6d0374dc12ac / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- f2829345-f57a-4160-897f-41ca2bfbf50d / b5355b74aafbcd347609b7f7e202a95b40117cbecc9e948356ed58545f1a6b52 / edb1616b-ee56-4a87-92bc-19bc22da0f14 / https://www.flinders.edu.au/study/courses/postgraduate-accounting-finance
+- f9756198-e8f6-46c9-9f60-ee396b139027 / 7ef0750f6c1965888c6cbcc2769cd99bfcd149c2cb9aa9a3b1ee26b109dfd640 / a244429c-a07b-4430-92f1-832c375879f7 / https://www.flinders.edu.au/content/dam/documents/study/international/2026-international-mini-guide.pdf
+
+Fee schedule discovery evidence 0ce8313f-f27e-43cb-a3fe-d6033dfdc598 / 1696a483-ef98-4206-9802-c595457df44a / 19515afb6463ab788890307648715a777835c03f33f75d4181946b109cd9fa2d; next inspect remaining lead programme slugs, no blind capture or retry of 114012D: 048576G=HBARCH, 011853G=HBCOM, 063691B=BENGSC, 106667J=HBIRPS, 011329F=HBSC, 059113D=GCARCH, 111469F=GCDPL, 111470B=GCDP, 113437J=GCLMHWWC, 106249E=GCMCM, 113747F=GCOACW, 079417M=GCSCWRM, 109406F=GCVP, 080523K=GDPAHM, 106250A=GDPMCM, 109405G=GDPVP, 080524J=MAHM, 085900E=MAHMA, 105119A=MDSC, 111468G=MDPLA, 111472M=MDPL, 080526G=MEH, 0100912=MPPSC, 083454E=MSCB, 083454E=MSCCM, 083454E=MSCES, 083454E=MSCMT, 083454E=MSCPS, 082818A=MSCAQ.
+
+27 Dec 2026, 17:05:30 AEDT · Flinders / English · withdrawal proof must follow the latest explicit governed decision, not an earlier hold; R297 no test-scope key means English read can reinsert unsupported OET: keep English jobs blocked, run only page_text for exact signed sources; 68+4 row receipts 461053–461124, two-consumer readback, job c68e3a64-9247-4a6a-93d1-bcb84c3a7c8b. 2027 central fee-list programme IDs are discovery leads, not proof of English applicability; require own singleton CRICOS/audience/lifecycle and independently review every proposed withdrawal.
