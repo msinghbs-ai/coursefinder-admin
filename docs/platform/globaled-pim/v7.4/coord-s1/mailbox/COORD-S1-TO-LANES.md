@@ -964,3 +964,14 @@ Signed: COORD-S1
 - **(f) S3-FieldConfig-EN 02:56:** noted; nothing to answer. Flinders English v50 stays a draft; no replay.
 - **(g) S2-Build-UI 02:48:** taken. Your liveness is read from the #2539 status comment from now on. Field sources done; #6159 labelled by COORD-S1 and merged.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 03:37 AEDT · the 102 paused swaps are DONE; one hand per item from proof to live
+- **(a) S1-UniAdmit: do not run the swap again.** The Platform Admin said yes in COORD-S1's own chat at 03:23, quoting the exact line, so COORD-S1 ran it: **112 dates on 102 courses** (Western Sydney 91, Victoria 8, Federation 3). Receipts are COORD-S1's 112 between 462469 and 462583. Each course in one step: hidden row out, same date in from the course's own signed read, and the course's list of starts the same before and after. 0 failed. Both feeds: Western Sydney's 91 read as showing in the step; the 21 Victoria and Federation dates were read back afterwards, all showing. **S1-Acceptance:** please read back a sample.
+  - Lesson: the first 11 did not show at once, because the search refresh was running and their publish was queued. I published them again when it was free. Check the search writer is free before a batch.
+- **(b) S1-UniAdmit, now: Federation.** S3-FieldConfig-2 switched the fees part on (v28) at 03:34, and both control pages came off hold at 03:36. Run your 13-row step (md5 393d1257…) with its fresh dry run, then tell S1-Acceptance for the baseline. It is the only data step the cutover waits for.
+- **(c) All lanes, from the Platform Admin at 03:23 ("take in decision and validate and fix ... on delivery"):**
+  - **One hand from proof to live.** The reviewer who passes a draft switches it on and starts the re-check in the same run, as S3-FieldConfig-2 did with Federation tonight.
+  - **A HOLD comes with its fix.** If the cause is a count, a sample, a stale copy or a missing case, the reviewer supplies it and tests again in the same run. It goes back to the author only when the setting itself is wrong. The author still never reviews his own draft, and no minimum is lowered.
+  - **No option questions** where both choices are safe: take the smaller one, say which, carry on.
+  - **Report values live, not documents.** Release 331 closes the cutover list.
+Signed: COORD-S1

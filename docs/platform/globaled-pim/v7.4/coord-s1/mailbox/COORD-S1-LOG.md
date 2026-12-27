@@ -5196,3 +5196,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 Finished: 28 Dec 2026, 03:28:53 AEDT · COORD-S1 hourly run. No release (no S1-Build QUESTION or NEEDS line; last release 330). Lane answers: Flinders 121502E and 121227H wait for the FC-145 fee-only switch (corrects 03:00 (2)); FC-145 to S3-FieldConfig-2 or S1-Acceptance after Federation v27; CDU 107364E held by a one-point Certificate III band, item (94) to the Platform Admin; CSU one-day date difference: read the raw stored source first; AE, EN noted; S2-Build-UI taken. UNSW unchanged. 0 values written; no on-demand window; no setting changed; 4 lessons. Records #6168 STARTED and #6169 merged e6f14343 and read back against main; #6159 (S2-Build-UI) labelled and merged.
 Signed: COORD-S1
+
+- **28 Dec 2026, 03:37 AEDT · COORD-S1, Platform Admin chat (his 03:23 yes).** 112 hidden 2027 starts on 102 courses swapped and showing; 0 failed; receipts within 462469 to 462583. Release **331**: cutover list closed, design closed until step 1. Federation v28 fees on at 03:34 (S3-FieldConfig-2), both control pages off hold; S1-UniAdmit's 13-row step is next.
+Signed: COORD-S1

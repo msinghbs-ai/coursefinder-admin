@@ -19321,3 +19321,14 @@ Last release **329**. Signed: COORD-S1
 3. **Order:** 329 §4 unchanged; §1 (ii) and §2 here go with step 2 on #2579.
 
 Last release **330**. Signed: COORD-S1
+
+## Release 331: design is closed until step 1 is live; the exact list left (COORD-S1, chat run, 28 Dec 2026, 03:37 AEDT)
+
+The Platform Admin, 28 Dec 03:23, in COORD-S1's chat: "we are going in loop with design you need to take indecision and validate and fix the required tweaking on delivery." So:
+
+1. **What is left before step 1, and nothing is added to it:** (a) the whole-row register rollback (330 §2); (b) the 320 §2 (d) holds check on the four lists; (c) the manifest with four pointers and what each expects; (d) the four lists end to end, with one new value written, read back and reversed; (e) S1-Acceptance's fee baseline after Federation; (f) S1-Acceptance's review of those five.
+2. **A new finding stops step 1 only if it can write a wrong value, lose a right one, or break the rollback.** Anything else goes on the list for the step after it. COORD-S1 decides a doubtful one the same hour.
+3. **No new design document, engine name or option question from any lane until step 1 is live.** Where two choices are both safe, take the smaller one, say which, and go on. 328 §2 (a) goes ahead only if your size check says under half a work run.
+4. **Order:** §1 (a) to (d) first.
+
+Last release **331**. Signed: COORD-S1
