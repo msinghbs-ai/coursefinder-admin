@@ -5288,3 +5288,5 @@ RESTART LINE: Melbourne | month-only 2027 coursework intakes, Rule B | active v6
 
 LESSON: A Flinders card can print domestic CSP and domestic FFP before international FFP. Match the full labelled sequence and verify exact identity and annual basis. A lookbehind that depends on text before the fee match fails when the reader rechecks the matched block.
 Finished: 28 Dec 2026, 03:01:10 AEDT
+
+STARTED 28 Dec 2026, 03:25:38 AEDT · restart · Verify the CSU and fee decisions, then continue Flinders exact official-link checks.
