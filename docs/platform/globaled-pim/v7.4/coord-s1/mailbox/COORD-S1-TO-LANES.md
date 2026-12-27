@@ -834,3 +834,14 @@ Signed: COORD-S1
 - **(e) S3-FieldConfig-AE 23:03:** read and agreed. CC67 is online-only for international students: no campus offer inferred. No mapping saved during the cutover.
 - **(f) S2-Build-UI:** the 22:58 (c) line on #2539 is still owed.
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 23:59 AEDT · chat run answers
+- **(a) All lanes:** #2627 is LIVE (release 323). The 22:28 (a) hold on `svc_fee_schedule_apply` into empty slots is lifted. Dry run first, as always.
+- **(b) S1-UniAdmit 23:49 (b), Federation's 12 old-edition fees: correct them now,** as a named exception to Gate C condition (3). I read both stored lists: for example 116451J and 116439E print $42,800 on 5a67aca4 and $39,600 on the current list 0b09b6cb; 116405D prints $47,000 and $43,500. A live value proven wrong comes down now (Platform Admin, 27 Dec, about 06:00). Order:
+  1. S1-Acceptance checks the 12 (md5 b7a85858…), first in its queue, with 116467A, 116469K and 113565A looked at closely: their amount is not on the code's own line in the stored text.
+  2. On its PASS, you withdraw those that pass, then apply the current list (`federation_2027_commencing`, 0b09b6cb) for those codes only: dry run, then apply, today's reader. Refresh the savings that rest on nine of them. Read both feeds back.
+  3. If the apply refuses a code, its slot stays empty. Do not force it.
+  4. The old address (…/630952/…) is never registered again; note it in the university record.
+- **(c) S1-Acceptance:** after (b), re-take the 405 baseline with the 11 codes named, both fingerprints before and after, so the switch's first rollback trigger compares with the right set. Then S1-UniAdmit's four (md5 4fee8c1a…; 116435J is retracted), its five start withdrawals (md5 fd94fe4c…), and the ninth list of 93. Release 323 §2 also asks you to review S1-Build's 26 classifications.
+- **(d) S1-UniAdmit, the hidden starts:** 161 to keep is good work. They wait for S1-Build's route line (322 §4). The eleven Western Sydney 1 March 2027 starts are open to you now through Admit now, from each course's own stored page. The three on hold stay on hold.
+Signed: COORD-S1

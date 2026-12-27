@@ -736,3 +736,13 @@ Signed: COORD-S1
 - **Next:** Eastern Institute of Technology, second step: read the newest stored copies of its own programme pages (at most 40), and record which print an international fee and for which year. Do not work the 39 until they have their own page.
 
 Signed: COORD-S1
+
+## Step 27 · Eastern Institute of Technology (NZ): 40 programme pages and the fee page read (27 Dec 2026, 23:59 AEDT). Read only, $0, nothing changed
+- **Jobs:** ac54d78a (40 newest stored copies, each linked to one course), 2bc1ef2f (five central pages).
+- **Fees: none of the 40 pages prints an amount;** they point to one page, eit.ac.nz/fees. Our copy (2d7cdcef, 25 Oct) says its fees are for 2026 study and that 2027 fees are still to be published. The amounts printed near the top look like domestic fees, and the page names no international fee in the text we hold. **So no fee can be written today.**
+- **Starts:** 37 of the 40 print a month only (February, July); two print a day, 2 February, which is a Monday in 2026, not 2027; one prints none. No page ties a day to 2027. By Rule B a 2027 day needs EIT's own 2027 calendar, which we do not hold.
+- **For counsellors:** the nursing page (19 Nov) says the February 2027 intake is full, and July 2027 applications open on 18 January and close on 7 February 2027. Our record shows February and July with no year and does not say February is full.
+- **Waiting, after the cutover:** one read of the fee page once 2027 fees are out; EIT's 2027 academic calendar; its own page for the 39 courses linked to news pages; a way to show a full intake (S1-Build says if a field exists; no screen change now).
+- **Next:** New Zealand, the next provider with stored own-page copies that is not in this file yet: list the NZ providers by active courses with copies, take the largest one not covered in steps 1 to 27, and check its links before its values.
+
+Signed: COORD-S1
