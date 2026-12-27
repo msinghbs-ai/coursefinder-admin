@@ -872,15 +872,15 @@ The protected intake proof route returned zero eligible pages from the draft job
 
 
 ## Step 33 · Ara Institute of Canterbury (NZ): one panel prints everything a student needs (28 Dec 2026, 10:10 AEDT). Stored pages, $0, nothing switched on, nothing written
-- **179 active courses, 165 with a stored page, 56 with a fee, none with a dated 2027 start.** Job 18014309: 45 newest stored copies, 43 read when counted.
+- **179 active courses, 165 with a stored page, 56 with a fee, none with a dated 2027 start.** Job 18014309: 45 newest stored copies, all read; 37 print a programme code in the panel.
 - **The best layout in New Zealand so far.** Each programme page ends with one "Information" panel. On the pages that have it, the panel prints:
   - its own code ("Code CH3757", "Code NZ2416"), the number in our record, sometimes with NZ in front;
   - **"May be available for Study Visa? Yes"**, the answer international students need;
   - full dates by campus ("Madras Street Campus … Start date: 15 February 2027"), with part-time starts named as such;
   - fees by year and audience: "Fees for 2027 Domestic Fee $9,084 - $10,107 per year International Fee $31,101 per year".
-- **So one setting can give fees and starts with no calendar and no guess.** 23 of the 43 pages print a 2027 start; 11 print a 2027 international fee. The six live 2027 fees compared with their page are equal: Medical Imaging 31,101, Enrolled Nursing 27,768 and four from its 2027 guide not contradicted by the page.
+- **So one setting can give fees and starts with no calendar and no guess.** Of the 45 pages, 35 say yes to a study visa, 28 print a 2027 start, 13 print a 2027 international fee and 7 only a 2026 one. **Nine live 2027 fees equal their own page** (CH3757, CH4018, CH3756, 2889, 5354, 3109, 3736, 3837, 2520). Three show 2026 where the page now prints 2027: CH3866 and CH3880 (27,237), CH3981 (27,768). One differs: Midwifery CH3991 shows 31,001, its page (TP5225) prints 31,101. S1-Acceptance to check; no change made.
 - **Newer copies matter:** the 11 December copies print 2027 fees; most 19 November copies print 2026 only. 14 live fees are for 2026.
-- **Traps for the setting:** (1) "Part Time" starts are not for a student visa; read only a start whose line does not say Part Time. (2) 2028 starts are printed too. (3) A page with no study visa line (Audio Engineering Level 6, NZ3423) is held. (4) The student services fee is separate and is not tuition.
+- **Traps for the setting:** (1) "Part Time" starts should not be shown for a student visa; read only a start whose line does not say Part Time. (2) 2028 starts are printed too. (3) A page with no study visa line (Audio Engineering Level 6, NZ3423) is held. (4) The student services fee is separate and is not tuition.
 - **Wrong links found:** Diploma in Culinary Practice and Diploma in Business open the Cybersecurity page; Graduate Diplomas in Accounting and in Food and Beverage Management open Applied Management; Master of Nursing opens a news story; Bachelor of Music Theatre (CH3972) and Bachelor of Midwifery (CH3991) open pages with another code (CH4086, TP5225), perhaps their replacements.
 - **Next:** Ara Institute of Canterbury, second step: a first draft of its settings (code in the panel first, then the name; international fee for the target year; full-time starts), run on every stored programme page; for S3-FieldConfig-2 to review.
 
