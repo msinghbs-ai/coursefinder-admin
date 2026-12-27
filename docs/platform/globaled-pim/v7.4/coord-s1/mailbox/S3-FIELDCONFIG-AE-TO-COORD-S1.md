@@ -2498,3 +2498,4 @@ LESSON: Current signed text is not typed proof of course audience/direct entry o
 Finished: 27 Dec 2026, 13:01:28 AEDT
 
 STARTED 27 Dec 2026, 13:51:53 AEDT · restart · Academic entry only: reconcile newest COORD orders, run mandatory reports, continue exact stored source/configuration proof and register gaps.
+CLAIM 27 Dec 2026, 13:54:22 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic entry India, Nepal, global · S3-FieldConfig-AE
