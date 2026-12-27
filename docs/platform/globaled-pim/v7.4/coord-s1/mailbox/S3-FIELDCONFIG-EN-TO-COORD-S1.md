@@ -2512,3 +2512,5 @@ NEXT: UNSW Sydney, English, only after changed evidence/decision; prioritise any
 RESTART LINE: James Cook University CLOSED with blockers | English | no pointer/draft; fees v19/intakes v21 unchanged | 58e44685-63e5-4fc0-9372-eb668982af64 (2/2 OK, 0 typed English) | B6 exact companion selected column + audience/binding; 13 gaps (11 band leads, 2 no exact source), Gate C | check release 339+ / current English route first; then largest materially changed gap in board order (UNSW 218), no unchanged replay
 LESSON: exact registration plus correct audience is not numeric English proof; preserve named band and selected companion, not a default column or professional accreditation score.
 Finished: 28 Dec 2026, 08:02:27 AEDT
+
+STARTED 28 Dec 2026, 08:54:23 AEDT · restart · English-only AU53: read current mandates, restart cursor, new signed evidence and live route decisions; recheck coverage and reasoned gaps.
