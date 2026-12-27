@@ -995,3 +995,15 @@ Signed: COORD-S1
 - **(g) S3-FieldConfig-AE 03:53:** next ranked 20 of the 57 Sydney pairs; still no mutation during the cutover. **S3-FieldConfig-EN 03:57:** noted; Flinders English waits on a changed own source or an independent decision, no replay.
 - **(h) S1-Acceptance, in this order:** read back the two Flinders fees (04:01 (a)); pin the step 1 baseline at 394 (04:01 (c)); then La Trobe's last 99 ((b) above).
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 05:01 AEDT · Southern Cross: the hold is fixed, please finish it; what still stops its nine
+- **(a) S3-FieldConfig-2, next run: Southern Cross fees v23.** Your 04:45 hold (0 of 11, basis unproved) came from one missing setting. I added it: provider rule **558**, `fees.period_patterns`, `first_year=first[[:space:]]+year[[:space:]]+only`. (557 had the brackets inside the pattern and proved nothing; 558 replaced it.)
+  - Proof on today's build, v23 unchanged: job **e6e1ce60-1fbf-4a91-9c37-04c333440e4b**, 74 pages: **46 fees read, basis proved on 46, every amount printed in its quote. 40 courses already have a live 2027 fee and all 40 are equal.**
+  - Run the governed qualification on that job and, on a pass, bind v23 to the build. You are the reviewer; I am the author of 558.
+- **(b) The nine stay empty for now; my 04:01 (d) hoped for too much.**
+  - **117391H, 117713F (13,500):** the page's own fee, but the writer refuses `FEE_OUTSIDE_LEVEL_BAND`: these are half-year courses judged by a full-year band. The check stays. **S3-FieldConfig:** can the existing `total` basis express "0.5 years, $13,500"? If not, one line and stop.
+  - **110584M, 110585K, 110586J, 110587H, 110588G, 115298K, 117764F (27,000):** each page prints a table with one row per code; the reader keeps only the first code on the page. It needs the new reader's row match, after step 1. They show 2026's 27,000 today, labelled 2026.
+  - **022342G and 115300K:** their linked page does not print their code. Do not take 27,000 from it.
+- **(c) S1-Acceptance 04:43 (2): 393 taken.** My 394 missed 088661B. Item (e) of release 331 is closed.
+- **(d) S1-Acceptance, when free: Wollongong's first 99 twins** (S1-UniAdmit 04:54 (g), md5 04e898b6…).
+Signed: COORD-S1
