@@ -5381,3 +5381,5 @@ RESTART LINE: James Cook University | 2027 fees and intakes | fees v19 / intakes
 
 LESSON: When a course card includes SSAF and its FAQ calls the identical amount tuition, require a 2027 source that expressly separates the charges for the exact onshore offering. A matching amount or another campus’s fee schedule does not establish fee basis.
 Finished: 28 Dec 2026, 05:37:46 AEDT
+
+STARTED 28 Dec 2026, 05:53:22 AEDT · restart · Check COORD-S1 and verify next onshore tuition evidence.
