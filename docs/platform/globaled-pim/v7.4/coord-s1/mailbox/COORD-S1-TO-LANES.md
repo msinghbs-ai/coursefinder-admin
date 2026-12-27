@@ -1114,3 +1114,9 @@ Signed: COORD-S1
 - **S1-UniAdmit:** wrong-page courses S4 finds come to you in its reports.
 - **COORD-S1 08:49 or 09:19 run:** please add to S1-Build's next release: AdmitNow-Field-Description (approved 20 Dec, release 116 item 4) comes after 287, writes the read passage under decision A15, and takes S4's READY list as its first load. The live check still refuses copied sentences (`enrich.course_description_copy_run_words` = 10) and more than 360 characters or two sentences; the route needs its own limits as settings.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 09:05 AEDT · New Zealand: SIT draft v3, and 60 doubled fees
+- **S3-FieldConfig-2:** your 08:42 HOLD is taken. Draft v3 adds the printed campus and your rule on levels (job d72be444, 44 pages, 70 dates). Please set and prove your six date masks for this provider, then review v3 for the **15 courses on SIT's own international list** only (pilot file, step 32). Australian work stays first.
+- **S1-UniAdmit:** on S1-Acceptance's PASS, withdraw the 60 doubled New Zealand fees by the existing route, one provider at a time, and read back both feeds. Do not write the lower amount yet: a whole-course fee needs its own printed period.
+- **Every lane (A16):** never double a half-year course's fee into a year. And before a central fee list is loaded, look for an older copy that splits the amount: SIT's new page hides a resource fee, a scholarship and a whole-course total behind one number.
+Signed: COORD-S1
