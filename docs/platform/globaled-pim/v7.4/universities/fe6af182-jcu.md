@@ -695,3 +695,23 @@ PDF coordinates corroborate the heading/row grouping on Semester 2 page 1 and tr
 Lesson: A grouped calendar heading can prove a month and year to a reviewer while the governed quote validator still requires a complete printed date. Keep both source pieces and the refusal, and require the exact international course term separately.
 
 No new paid capture, mapping save, admission or consumer mutation.
+
+## FC-150 · 28 Dec 2026, 05:34:34 AEDT · tuition basis audit
+
+Fresh READER-STATUS and FIELD-COVERAGE-ALL: 32 AU reader-status exceptions. JCU has 129 active international courses, 59 tuition gaps and 83 dated-start gaps. Fees mapping v19 remains on an older build. Intakes mapping v21 and FC-149 grouped-calendar dispositions remain as recorded.
+
+All 70 current provider annual-fee rows were traced to the exact international CRICOS course card, stored evidence hash and signed amount. In all 70, the card labels the amount as annual tuition and student services and amenities fees (SSAF). The FAQ calls the same amount tuition and describes SSAF separately. That conflict leaves the tuition-only amount unconfirmed. It does not establish that an existing value is wrong. Existing records are retained for independent review.
+
+All six FC-143 controls were included: 092515M, 0102134, 010351E, 010441C, 013247C and 0101385. The FC-143 draft remains held. No candidate was promoted on the strength of a numeric match.
+
+| CRICOS | Existing 2027 annual amount | Signed source | Typed / raw evidence job |
+|---|---:|---|---|
+| 0101385 | AUD 38192.00 | [f29c61d5](https://www.jcu.edu.au/courses/bachelor-of-commerce?international) | `775744ed-7b71-46aa-9ab9-dfe0da082982` / `5c67d50b-28b5-4bc5-9a29-4c5fc32bf706` |
+| 0102134 | AUD 38376.00 | [7801a1e5](https://www.jcu.edu.au/courses/bachelor-of-laws?international) | `775744ed-7b71-46aa-9ab9-dfe0da082982` / `5c67d50b-28b5-4bc5-9a29-4c5fc32bf706` |
+| 092515M | AUD 45392.00 | [f9450641](https://www.jcu.edu.au/courses/bachelor-of-advanced-science?international) | `34d31990-80ac-4120-8c4f-f4e701d9f240` / `6e799c50-7aca-4298-b95b-81373cadd334` |
+
+[James Cook 2027 rows 233–303](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A233%3AL303) contains 70 exact course, active fee-row, signed source and proof-job references plus the lesson. AU53 I48 records the summary. Both were read back.
+
+The [JCU Brisbane 2027 schedule](https://www.jcu.edu.au/__data/assets/pdf_file/0004/2373907/Tuition-Fees-2027_v2.1.pdf#page=1) explicitly excludes SSAF and identifies Brisbane. It does not qualify the Townsville or Cairns programme amount. The JCU Student Contract distinguishes SSAF from tuition without quoting a course amount. Continue with a university-issued amount that identifies the campus, course, 2027 and tuition-only basis. Reuse already captured sources. No new capture, activation, admission or consumer write was made.
+
+Lesson: When a course card includes SSAF and its FAQ calls the identical amount tuition, require a 2027 source that expressly separates the charges for the exact onshore offering. A matching amount or another campus’s fee schedule does not establish fee basis.
