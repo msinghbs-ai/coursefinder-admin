@@ -5273,3 +5273,5 @@ RESTART LINE: Charles Sturt University | 117250K and 117253G intakes, then Flind
 
 LESSON: CSU: a calendar-derived session needs an explicit course-level year_context. Keep the exact session wording as the offering proof and use the approved teaching calendar for dates.
 Finished: 28 Dec 2026, 02:29:09 AEDT
+
+STARTED 28 Dec 2026, 02:52:29 AEDT · restart · Follow Charles Sturt cutover clearance and trace the next Flinders official links.
