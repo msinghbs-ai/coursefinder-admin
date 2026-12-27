@@ -4963,3 +4963,11 @@ STARTED 27 Dec 2026, 17:27:23 AEDT · restart · Verify the latest Flinders link
 RESTART LINE: Flinders University | delivery evidence and official-link review | delivery drafts 79/80, fees v49, intakes v46 | 4710b5e2 signed offshore control; e2d49c5a qualified job has no candidates | exact qualified delivery proof for 119703C/121094E/121226J and item (86) for pending link evidence | verify exact delivery proof after clearance and continue eligible Flinders source recovery
 
 STARTED 27 Dec 2026, 17:52:14 AEDT · restart · Read COORD-S1’s latest Flinders decisions and advance the next eligible field.
+
+## FC-126 · 27 Dec 2026, 18:00:06 AEDT · Flinders annual fees draft v51 for independent qualification
+
+- **121374H: A$47,600 annual international fee, 2027.** The [course page](https://www.flinders.edu.au/study/courses/master-advanced-practice-health-leadership-innovation) shows that fee under Annual Indicative Fees after switching to International. The domestic panel shows A$11,916 CSP. Exact bound singleton copy `d2b644ef` passes all typed fee checks and reports `ROW_VERIFIED` in `371ab10a`. Current Website and Zoho still show regulatory course total A$73,066, and no canonical 2027 fee row exists.
+- **Independent review requested for saved fees-only v51**, based on v49. Only `patterns.fee` changes. Saved-version job `ebed3b65-3f4b-4ced-963f-18ffa6057894`, `ab625ae58695`: ten of ten case verdicts match digest `df84b59dc47353140c40d6d4f638a829`. Six unchanged annual positives. 121362A, 121227H and shared MHML stay empty. Activate fees only if the independent reviewer passes it; then exact 121374H through existing admission and consumer verification gates. No author qualification or write. Flinders 173 fee gaps unchanged. [Full evidence](../../universities/0a42da16-flinders.md)
+- Both AU53 reports ran (32 reader exceptions, 53 coverage rows). Sheet A935:L938 and AU53 J17 verified; entry read through 2148. No Firecrawl, AI or admissions. FC-125 delivery and item (86) link evidence follow COORD-S1 17:30 (f).
+
+RESTART LINE: Flinders University | 121374H 2027 annual fee | v51 fees draft from v49; intakes v46 | 371ab10a and ebed3b65, ten case matches | independent v51 qualification and fee-only switch-on, then exact admission and feed readback | check COORD-S1 decisions and continue eligible Flinders sources
