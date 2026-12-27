@@ -4858,3 +4858,5 @@ RESTART LINE: Flinders University | three Health Administration link redirects a
 - Verified register rows 879–882, AU53 J17 and both APIs. FC-115 exact redirect and 023592C date cases are still with COORD-S1. [Proof](../../universities/0a42da16-flinders.md).
 
 RESTART LINE: Flinders University | 2027 annual fees, legacy Health Administration links and 023592C starts | v48 fees draft, v41 fees and v46 intakes active | bb673775 14/14 cases; f7797625/1696a483 redirect and fee proofs | independent v48 qualification, COORD-S1 review of FC-115 exact rows, 077675J governed correction and 080522M release 290 §2 | verify qualified v48 and exact fee receipts on both feeds, then continue 121227H audience-specific source checks and other eligible fields
+
+STARTED 27 Dec 2026, 13:23:46 AEDT · restart · Check Flinders fee qualification, published link correction and the next eligible field.
