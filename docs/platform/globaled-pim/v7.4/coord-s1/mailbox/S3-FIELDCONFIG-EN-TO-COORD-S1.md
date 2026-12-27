@@ -2169,3 +2169,5 @@ LESSON: A complete signed central score row and schema-valid exact selector are 
 Finished: 27 Dec 2026, 14:08:25 AEDT
 
 STARTED 27 Dec 2026, 14:53:27 AEDT · restart · English lane: recover current orders, independent draft and scope verdicts, current reader/coverage, and continue next permitted evidence/configuration work.
+
+CLAIM 27 Dec 2026, 14:55:19 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN
