@@ -321,3 +321,7 @@ Signed: COORD-S1
   3. **Nothing waits for him because it fills a data gap.** COORD-S1 decides and gets on with it, inside the rules already in force.
 - **What it does not change:** a screen by name, the frozen website and Zoho API, irreversible deletion, spend beyond the plans, privacy or security, and anything only his own account can do still go to him. Every check stays.
 Signed: COORD-S1
+
+## Engine PR name approved by COORD-S1 under item 2 (28 Dec 2026, 02:38 AEDT)
+- **Cycle-NoTimerWait:** a university run no longer waits for the next 5-minute and 2-minute timer between its steps. General engine fix; no screen, frozen API, deletion, privacy or security change; every check stays. Sent as release 328, after the Platform Admin's question of 28 Dec, 02:35.
+Signed: COORD-S1
