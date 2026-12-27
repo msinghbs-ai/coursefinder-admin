@@ -2183,3 +2183,7 @@ LESSON: Separate exact study-area applicability, current offer, numeric test pro
 Finished: 27 Dec 2026, 15:04:47 AEDT
 
 STARTED 27 Dec 2026, 15:47:35 AEDT · restart · English lane: recover current mandates and COORD orders; verify current status/coverage, continue exact permitted source and configuration work from the recorded checkpoint.
+
+
+CLAIM [object Promise] · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN
+
