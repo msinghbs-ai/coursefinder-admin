@@ -2245,3 +2245,5 @@ HANDED-ON 27 Dec 2026, 19:02:02 AEDT · Flinders University · provider 0a42da16
 
 RESTART LINE: Flinders University | English | no EN draft or active pointer (do not replay v50; fees/intakes other lanes) | page_text_v1 b5aaf939-250b-42f5-95d8-7a87c92ad14e 7/7 diagnostic; governed withdrawals 461611–461619 | R297 test-scope B6 + independent after-fact check; 0100912 exact guide IELTS7 each only via authorised reader, 011329F retain; no admission/activation | resume HANDED-ON: 107 remaining unresolved OET (six no-code lifecycle leads), 45 recorded scope/lifecycle holds, 54 English gaps; 060409M exact teach-out referred; do not repeat seven current captures or BSCH prior failed thin capture; search remaining exact programme identifiers from signed own fee-schedules/handbook refs, stored first, exact non-sibling edition and active international offer.
 Finished: 27 Dec 2026, 19:02:02 AEDT
+
+STARTED 27 Dec 2026, 19:48:42 AEDT · restart · English lane: read latest COORD and restart line, live coverage and exact scope/evidence review; only governed approved actions.
