@@ -2198,3 +2198,5 @@ LESSON: Thin 2027 Handbook shells can hide the real new programme identifier; co
 Finished: 27 Dec 2026, 15:59:39 AEDT
 
 STARTED 27 Dec 2026, 16:53:17 AEDT · restart · English lane: recover current mandates and COORD orders, verify live status and coverage, then progress current exact source/selector cases from recorded restart line.
+
+CLAIM 27 Dec 2026, 16:55:27 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN
