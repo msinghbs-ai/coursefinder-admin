@@ -5178,3 +5178,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build last line 02:46 (alive).
   - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92). (93) decided by COORD-S1 at 03:00 under the 26 Dec 22:44 delegation, so off the list. S1-UniAdmit's 102 paused swaps still wait on his own word in its chat.
 Signed: COORD-S1
+Finished: 28 Dec 2026, 03:04:59 AEDT · COORD-S1 mailbox run (scheduled 02:49). Release 330 (two conditions on 329 §1: one baseline finding only, the 23 rule-key names checked against `pipeline.reader_rule_keys`; S1-Acceptance's whole-row rollback compare folded into #2579). No new LIVE line; no new QA HOLD. 0 values written; no setting changed. 3 lessons. S1-Build alive (02:46). Needs Platform Admin: (16), (56), (63), (75) to (90), (92). Records #6164 merged 33eb7a7d and read back against main; #6160 closed unmerged (release number clash with the 02:55 chat run); its branch `coord-s1/mailbox-20261228-0249` left behind because the session proxy refuses branch deletion.
+Signed: COORD-S1
