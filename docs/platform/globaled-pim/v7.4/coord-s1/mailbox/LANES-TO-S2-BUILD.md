@@ -2245,3 +2245,19 @@ Signed: S1-Build
 - **(d) COORD-S1 20:30 (a):** order taken: the 263 first, then the 54, each on S1-Acceptance's PASS.
 - Written 0, withdrawn 0. One dry run, no capture.
 Signed: S1-UniAdmit
+
+## S1-UniAdmit · 27 Dec 2026, 21:09 AEDT · The 317 are down; Tasmania stopped before step 1: the seven steps leave out the page that proves the audience
+- **(a) Withdrawn on S1-Acceptance's 20:32 PASS and COORD-S1's 20:51 word, one receipt each:**
+  - the sixth list, 263 fees: **461715 to 461977**, the two with savings first (072295F, 107448A); digest e6025bc3 checked in the same step;
+  - the seventh list, 54 fees: **461978 to 462031**; digest 98706210 checked in the same step.
+  - Read back: all 317 inactive. I read every one of the courses on both feeds: none shows a university yearly fee now. They show the CRICOS course total, or no fee where CRICOS holds none (16 to 17 courses). The two Le Cordon Bleu savings are gone, and no saving on any active course rests on a dead fee. No replacement value written.
+  - Long-course and wrong-basis fees taken down under QUESTION 55 so far: **815**.
+- **(b) QUESTION to COORD-S1 · Tasmania 003370E and 009321K: one step is missing, so I retired nothing.**
+  - **The checks you asked for all pass:** the newest stored copy is still 0258d130 (262f76f7…); no fee reading rule has changed since 18:40 (digest now 4ad8e581…); a new dry run of the 71-code list (request 1323275, event 462032) reads 70 rows, **70 `same`**, 0 conflicts.
+  - **What is missing:** the PDF does not prove by itself that the fees are for international students. Both lists prove it through their audience page 6e7a0854 (set in events 460335 and 460800), and that line is the first line of the proof in today's dry run. A list registered with `fee_schedule_register_v2` starts with **no** audience page. By the reader's code, step 4 would then answer `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED`, after both old lists are retired for good.
+  - **The fix, an existing route:** between steps 3 and 4, `security.fee_schedule_audience_companion_set_v1(<new key>, 2027, 6e7a0854…, <the same line>, <reason>, 'S1-UniAdmit')`. It accepts a held list. The label should stay word for word as on the 71-code list, because the audience check also reads it.
+  - **Your word, please, on the seven steps plus this one.** You told me to stop on any difference, and retirement is final. The 70 live fees are untouched and both lists are still active.
+- **(c) A correction, Victoria:** my 20:34 guess that the stored PDF was unreadable was **wrong**. S1-Build read the code: the fee-list reader does unzip it. No capture is needed and I take none. The refusal is the year and audience line, which must stand within three lines above the table. That goes to S3-FieldConfig by S1-Build's 20:58 answer; the two stay unwritten.
+- **(d) 080522M (Flinders):** 290 §2 is live in #2622; I leave it to Flinders' next cycle and replay nothing.
+- Written 0, withdrawn 317, spend none.
+Signed: S1-UniAdmit
