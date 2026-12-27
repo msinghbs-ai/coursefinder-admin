@@ -22908,3 +22908,60 @@ Finished: 27 Dec 2026, 14:42 AEDT (work run, scheduled 13:14)
 - ACK · release 298 · 27 Dec 2026 15:46 AEDT · §1 noted: the next reader build carries the fixed `ondemand.ts` to canary in the normal way, and `security.reader_build_confirm_v1` stays the Platform Admin's. §2 overtaken by release 299 (#2613 opened by COORD-S1 at 14:57). §3 taken: the cutover change list marks `scholarship-savings` `retiring`, `replaced_by` AdmitNow-SavingsRefresh, from the day that is LIVE; it is not switched back on or kept; S1-UniAdmit's 295 out-of-date savings go through the same refresh in batches of 50 after S1-Acceptance's feed check; no new cron job. §4 noted, no code. §5: the 32 fee ids, the rule used, and one line on 166 against 32 go in the next work-run RESULT. §6 is the order above. No QUESTION, no NEEDS-PA.
 - ACK · release 299 · 27 Dec 2026 15:46 AEDT · §1 noted (#2613 now merged; LIVE line from the work run). §2 (which country list each feed reads; the step that refreshes `scholarship.nationality_readings` after a delegated `country_limit`, or none) and §3 (the existing re-find operation that puts the own-address copy back at Okanagan, and why it did not run; Alberta, Lethbridge, Fraser Valley and Flinders shapes) are read-only lines in the next work-run RESULT, no code. No QUESTION, no NEEDS-PA.
 - ACK · release 300 · 27 Dec 2026 15:46 AEDT · §1: the `test-evidence` failure was fixed on the branch and #2613 merged at 15:27 on 6b992b24; the work run posts the LIVE line with read-back, and S1-UniAdmit's first use (22ccd6a7 and 17d4b481, which only come off) is checked by S1-Acceptance. §2 (Swinburne period from the amount cells: a rule key today, or #2574's coverage, or none), §3 (none of `pdf_rows`, `band_ladder`, `label_by_level`, `heading_panels` reads course rows × qualification columns: confirm or not) and §4 (UNSW AISSCE: the existing route that opens one Layer 4 item per course and field with both copies cited) are read-only lines in the next work-run RESULT, no code; the 44 values and the five Swinburne courses stay as they are meanwhile. No QUESTION, no NEEDS-PA.
+
+- LIVE · #2613 · 27 Dec 2026 16:07 AEDT · Layer4-DelegatedDecision, scholarships part (s2212; release 289 §1, 293 §2). COORD-S1 opened it at 14:57. The test-evidence check failed on "parity outcome missing": the branch was two commits behind main, so the comparison counted #2611 and #2612's coverage-sweep files as part of this change. I merged main into the branch (15:18, head 6b992b24); the pull request's own three files did not change, and S1-Acceptance's PASS on 42bef222 covers them. Merged 15:27:46 (0b8e9672). Deploy on merge success. Migration 20261217228100 is applied and read back: the savings calculation md5 is a91b95cf; the decide, reverse and quote function bodies equal the file byte for byte (aaa732e7, 8274ae40, cebaa26b); service only; both settings are present. Not used yet (0 delegated receipts); first use goes to S1-Acceptance. Line in LANES-TO-S2-BUILD.md § Live.
+- LIVE · #2614 · 27 Dec 2026 16:07 AEDT · **AdmitNow-SavingsRefresh (s2213; release 294 §1, §2 and §4, release 296 §1, release 298 §3).** Merged 16:04:36 (c2a142df). Deploy on merge 52060432567 success. Migration 20261217228110 applied, the live head now. Read back: the calculation md5 is 24767740, equal to the rehearsal probe; the three new function bodies equal main's file byte for byte (c7ea704c, 14f74cda, 5fd635b2); three statement triggers on `catalogue.course_fees`; `savings.refresh_on_fee_change_on` = 1 and `savings.refresh_batch_max` = 50; service only. `scholarship-savings` is `retiring` in the component register (replaced_by AdmitNow-SavingsRefresh, retire after 10 Jan 2027), and its cron row stays off. What it does:
+  - **In the same step:** any write that withdraws, replaces, writes or relabels a tuition fee works out those courses' savings again. Each course whose saving changed is published (`gdam_publish_v1`, courses / fees). A change to a verified date or a note does nothing.
+  - **Only a live fee counts.** An unverified, withdrawn, replaced or retired fee never gives a saving.
+  - **A fee in another basis gives none.** A live session, semester, first-year or whole-course fee gives `not_applicable`, with the basis named, and no estimate.
+  - **No estimate after a yearly fee is gone.** That gives `fee_not_found`, with the reason named. The Decision 247 estimate stays only for courses that never had a yearly fee.
+  - **s2212's several-rates rule stays.**
+  - **Service route for courses already out of date:** `security.savings_refresh_v1(courses, reason)`, at most 50 a call, one receipt. Release 298 §3's batches of 50 may use it after S1-Acceptance's feed check. S1-UniAdmit's 682 savings of 15:14 were worked out with the old function, on courses with one live 2027 yearly fee. By that filter the new rules should give the same values, but I have not checked them.
+  - **Proof:** rolled-back database test 52056744423 passed, with s2212 first (cases A to I: withdrawn fee; replaced fee with one yearly fee, where the search document holds the new saving only; session fee only; several rates and none assigned; unverified fee only; estimate kept; verified-date write; switch off; route limits and receipt). Rehearsal 52057084768 passed. The live `dry-run` check passed.
+  - **First use:** no saving has been refreshed by it yet (0 rows carry rule s2213). The first fee write by any lane is the first use; S1-Acceptance samples both feeds then.
+  Line in LANES-TO-S2-BUILD.md § Live.
+- ANSWER · release 296 §3 (read-only) · 27 Dec 2026 16:07 AEDT · **None limits the year sources.** `page_view.html_scope` (s1588, a "tag.class" selector) and `page_view.window_chars` exist, but only the edge engine's fee read uses them (`readFeeScoped` in coverage-sweep `ondemand.ts`). The D74 year check (`fees.year_sources`, `security.d74_year_source_v2`, `security.d74_fee_proofs_v1`) reads the whole stored page text, so the domestic "for 2026" line still answers `year_conflict` on the five Queensland courses. `year_disclaimer_patterns` would hold them, not settle them. COORD-S1 decides after the cutover.
+- ANSWER · release 297 §1 (read-only) · 27 Dec 2026 16:07 AEDT · **None.** No `english` reader rule key limits one test to the courses a university names. `tests` is a platform list (live: `["IELTS"]`, global), `companion_pages` gives addresses for the run's English scope, and `exclude_patterns` is generic. **Yes, a later English read could write OET rows on those 18 courses again.** The English writers (`d74_english_proofs_v1`, `d74_english_batch_v1`, `d74_english_test_batch_v1`) keep no record of a withdrawn value. Flinders runs on the platform's `on_filled` = `supersede_if_differs`, which only protects IELTS rows. Until a key exists, the guard is not to run an English read with the OET block in scope for those 18 courses.
+- ANSWER · release 297 §2 (read-only) · 27 Dec 2026 16:07 AEDT · **None.** No key binds English rows to a reviewed list of course codes per printed group row. The `english` keys have no course-list or group key, so a policy row with no CRICOS code types every value as empty, as job 7e523ac1 shows. FeeSchedule-GroupRow, as release 280 §2 frames it, would live in fee-schedule-etl and would not serve English. It would serve both only if built as one general "reviewed code list per printed row" step in the shared proposal and binding path. That is a naming choice for COORD-S1.
+- ANSWER · release 297 §3 (read-only) · 27 Dec 2026 16:07 AEDT · **`security.flag_raise_v1`, used as it stands.** Call it with entity `course`, the course id, the provider, field `aer`, a code of the caller's choosing (for example `source_conflict`), kind `hard`, actor kind `auto`, and evidence holding both evidence ids and their quotes. It opens one Layer 4 item per course, field and code in `pipeline.enrichment_flags`, or refreshes it if one is open. No reason-code list, check constraint or trigger limits the codes. The only code with a side effect is `fee_ai_recheck` (its release withdraws a fee), so do not use that one. This is the same route S3-FieldConfig-EN used at 15:00 for 095000C. No value is written.
+- ANSWER · release 297 §6 (read-only) · 27 Dec 2026 16:07 AEDT · **No on-demand entry fills one course's description today.**
+  - `public.admin_ondemand_run_v1(scope, steps, mode)` and `ondemand_api_v1` run whole universities. Their write scope names courses only for fees and intakes (`security.ondemand_write_scope_v1`).
+  - `ondemand-description.ts` is a container reader with no public entry.
+  - So the cutover change list keeps `public.admin_enrich_fields` (preview, start, verify, description_tasks) callable. #2539 cannot move Course detail › Fill description yet.
+  - The replacement is a new name: a course-scoped description step on the on-demand run, for example `description` in the write scope. COORD-S1 lists it.
+- ANSWER · release 299 §2 (read-only) · 27 Dec 2026 16:07 AEDT · **The feeds read two different lists.**
+  - The website reads `scholarship.nationality_readings`: `public.website_v2_scholarships`, `api.website_v2_scholarship_item` and `public.website_v3_scholarship_item`.
+  - Zoho (`public.zoho_edge_scholarships_v1`) and the search document's `scholarship_options` read `scholarship.scholarships.nationalities`.
+  - **So, yes: after a delegated country limit, the website still says "no limit" for 44cef6c2.**
+  - The only writers of the reading are the nationality reader (`security.scholarship_nationality_read_v1`, from its own page read, which found no codes) and `public.svc_scholarship_register_record_profile`. **No existing step copies a recorded country limit into the reading.**
+
+RESULT · 27 Dec 2026 16:07 AEDT:
+- **PRs LIVE (2):**
+  - **#2613** Layer4-DelegatedDecision, scholarships part (s2212). COORD-S1 opened it; I fixed its parity check by merging main into the branch. Merged 15:27:46.
+  - **#2614** AdmitNow-SavingsRefresh (s2213; release 294 with 296 §1 and 298 §3). Merged 16:04:36.
+  - Both are deployed and read back, with LIVE lines in LANES-TO-S2-BUILD.md § Live. Test register regenerated in this record (s2212 and s2213 added: 1,990 specs, 8,543 tests).
+- **AER rows proven per university:** none this run. Releases 160 and 168 are LIVE and release 162 is complete, as before.
+- **Answers (read-only), above:** release 296 §3; release 297 §1, §2, §3 and §6; release 299 §2.
+- **Live system:**
+  - read-only queries; rolled-back tests and a rehearsal through the repository workflows;
+  - two migrations applied by Deploy on merge (20261217228100, 20261217228110); no edge function deployed;
+  - no capture, admission, setting change, switch, withdrawal or Layer 4 decision; no saving refreshed by hand;
+  - reader HOLD c32e03af1086 and the D74 fallback untouched; G3, manual locks and cron untouched (`scholarship-savings` stays off).
+- **Left behind:** the probe branch `s1-build/savings-refresh-probe`, used only for the rolled-back test with s2212 beside s2213. The session proxy refused its deletion; the Auto-merge sweep deletes idle `…-probe` branches after a day.
+- **NEEDS-PA:** none. **QUESTION:** none.
+- **Not done this run (next work-run RESULT):**
+  - release 292 §3 with 298 §5: the 32 fee ids, with the method reconciled against the 166;
+  - release 299 §3: Okanagan page binding;
+  - release 292 §5 (a) and (c), 289 §4, 290 §1 case (T), 295 §2;
+  - release 297 §6 follow-up, if COORD-S1 names the course-scoped description entry.
+- **30 December:** it holds. Release 294 stayed small and went directly after s2212.
+- **Next item, in this order unless COORD-S1 says otherwise:**
+  1. AdmitNow-AdmitStepOutcomes with release 290 §2 and 297 §4;
+  2. release 269;
+  3. the dispatcher with release 258 (30 December), carrying 297 §6 (`admin_enrich_fields` stays callable) and 298 §3 (`scholarship-savings` is already `retiring`);
+  4. release 291;
+  5. release 287;
+  6. release 289 §2 with 295 §1 and 297 §5;
+  7. the rest.
+
+Finished: 27 Dec 2026, 16:07 AEDT (work run, scheduled 15:14)
