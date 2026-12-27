@@ -500,3 +500,28 @@ Exact receipts (COORD-S1 delegated):
 - 092704F f91c111a-c8ce-410e-80db-d7e7ed6ac4c2 receipt 460271
 
 The seven current control row UUIDs/score: 095881J 59ac3215-28e3-486e-894c-6caabb6d17e9 O6.50/all6; 107339F 59aad09c-c990-43fa-8a24-b77009e62bca O6.00/all6; 107340B 37d3993c-8231-43fc-b2b2-295922fcd365 O6.00/all6; 107341A e5537481-7e2c-4d2f-a6b9-b2bbd2f1b993 O6.00/all6; 107342M 1da7c8d2-9ebc-4a92-9d68-f8cf64e0d002 O6.50/all6; 119073F f01fe6af-8cb3-447e-a579-52130f952225 O6.50/all6; 119096K fe73fccf-f3b5-4d6e-9193-ac7c893f8798 O6.50/all6. Contract read-back performed through database interfaces, not separate public HTTP/UI.
+
+### FC-162 · 28 Dec 2026, 09:59:18 AEDT · independent Swinburne starts-only v30 review: HOLD
+
+COORD-S1 09:52 directed a shared page view declared `none` with an international marker for `121173F`. The saved v30 remained `click`. The only changed top-level key from active v28 is `page_view`. No draft was saved or altered by the reviewer. Author's current-build fields job `bc930956-bb33-455e-9829-6d2cb3415dd5` completed 50/50 signed hash matches. Independent page-text job `decb6eb2-e130-4a02-9f20-df626031b629` completed 12/12 signed hash matches on the exact author and old-conflict copies.
+
+| CRICOS | Evidence | Draft fee marker in signed text | Signed audience on author job | Read starts (same codes may have more than one copy) |
+|---|---|---|---|---|
+| 121173F (old) | 6fadc3d9 | absent | false on existing job 418ea600 | old 2027-01-01 |
+| 112487G | 7d1e08eb | absent | true | 2027-02-15, 2027-07-26 |
+| 074405M | 3653fe8b | absent | true |  |
+| 121175D | a5e76f80 | present | true | 2027-03-01, 2027-08-02 |
+| 001742J | 0c8d597a | present | true | 2027-03-01, 2027-08-02 |
+| 121173F | 53a367e4 | present | true | 2027-03-01, 2027-08-02 |
+| 095825F | 7e35d979 | absent | true |  |
+| 121396B | efe5d930 | present | true | 2027-03-01, 2027-08-02 |
+| 112487G | 08a39631 | absent | true | 2027-02-15, 2027-07-26 |
+| 121174E | 1361837f | present | true | 2027-03-01, 2027-08-02 |
+| 079135K | 993281c6 | absent | true | 2027-03-01 |
+| 119574G | b8515cae | present | true | 2027-02-15, 2027-02-15, 2027-03-15, 2027-07-26, 2027-07-26 |
+
+All five copies of the four author-designated negative courses lack the fee marker in the signed full text. V30 signs all five international and emits one start for 079135K and two starts each on two separate copies of 112487G (five candidate rows, three distinct course/date pairs). This is a failure of the proposed marker as an audience control. It does not set an availability outcome on those courses. The six marker-positive controls include VET 119574G; none of the six full-text matches occurs in the first 16,000 characters of the signed text. This is a prefix diagnostic only.
+
+The [current 121173F course page](https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-criminology-and-criminal-justice/) corroborates Hawthorn 1 March and 2 August 2027. Newer signed copy `53a367e4-d88e-4517-ab5a-dfc7b7c5f19f` contains both. The older `6fadc3d9` proof remains the conflict: it prints 1 January; that row is withdrawn. The previous 1 March row is inactive. 2 August is active and visible on Website v3 and Zoho v3. The current bound evidence is still the November copy. No bind, withdrawal, admission or activation by this review. Register Swinburne 2027 rows 865–877 and AU53 row 9.
+
+Lesson: Compare the saved page-view type with the approved design and test the signed audience output on marker-absent controls. A positive main course can coexist with a failing scope gate.
