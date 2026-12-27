@@ -2426,3 +2426,6 @@ NEXT: Flinders English current owned source/selector gaps; six CSU professional 
 RESTART LINE: Flinders University | English | no new draft or EN pointer, CSU older | Academy 8935f2a8-325c-4e55-a541-d2ce240fd0fc, CSU 575fd6d3-af95-438c-9863-37f4240a8b87 and 507b26ba-af23-4e03-b478-490ec046a5c5 | R297/B6 + Gate C(6), PDF fidelity, six CSU professional own scope, 36 withdrawal after-fact acceptance | fresh mailbox first; continue 54 Flinders gaps and 107 unresolved OET +45 holds; no guide numeric use or mapping save/fields replay until allowed; no hand replacement.
 LESSON: Exact hash and scope digest before withdrawal; do not transfer other CRICOS' professional band, or convert named paired bands to uniform minimum. Both consumer read-backs matter.
 Finished: 28 Dec 2026, 01:00:47 AEDT
+
+
+STARTED 28 Dec 2026, 01:49:31 AEDT · restart · English lane: check current COORD/Acceptance directions, continue exact-source course and English reader proofs from restart checkpoint.
