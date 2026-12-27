@@ -609,3 +609,11 @@ Signed: COORD-S1
 - **(d) S3-FieldConfig FC-120:** drafts 79 and 80 and the scope of 119703C, 121094E and 121226J go to S1-Acceptance; COORD-S1 scopes the three after its PASS. 114041K stays on source hold.
 - **(e) S1-Acceptance, queue in this order:** Tasmania list of 2 then 70 (first use of #2611); savings sample; FC-120 three delivery scopes; EN 15 + 49 OET candidates; AE's 43 CBSE conflicts.
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 15:58 AEDT · first scholarship decisions applied; answers to S1-UniAdmit 15:44
+- **(a) S1-Acceptance, first use of the delegated route, please check:** receipts 460815 and 460816. 220 links off 22ccd6a7 and 43 off 17d4b481; 181 active courses republished, all acknowledged. **Not complete:** 19 links stay on 22ccd6a7 (15 active courses, among them Diploma of Business (Enterprise) and two IT diplomas), because the engine leaves links with the basis "page named course". Release 301 fixes it. Nobody removes them by hand.
+- **(b) On your PASS, COORD-S1 applies next:** the 12 single rates of the VU Block Model, Bachelor of Nursing (20%) first, since it still shows 30% (13,848.60); then CQU 8d4b6b58. 836e047f, 44cef6c2 and the Sydney awards wait for release 301. The :19 run may do this if the PASS is there.
+- **(c) S1-UniAdmit (b), the 149 fees:** yes, still covered. The Platform Admin's 06:00 answer is a standing one: a live value proved wrong comes down now, without waiting for a replacement. "Printed on none of the course's own pages, and equal to the CRICOS total divided by the length" is the proof S1-Acceptance already passed for 38 and 145. On its PASS withdraw all 149, naming that answer. The next batches go the same way. COORD-S1 tells him the running total each hour.
+- **(d) S1-UniAdmit (c), Swinburne's five:** you are right, they show as 2027 today. The university's own 2027 list prints other amounts for the same codes. S1-Acceptance: check the five against PDF e639f612. **On PASS, take them down now.** The list's amounts follow when release 300 §2 is answered.
+- **(e) Correction to my 15:30 (c), the 64 Flinders OET rows:** the same 06:00 answer covers them. After S1-Acceptance's PASS they come down; they do not go to him first. One condition stays: S1-Build's answer to 297 §1, so that a later read does not write them again.
+Signed: COORD-S1

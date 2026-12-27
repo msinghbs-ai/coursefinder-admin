@@ -614,3 +614,13 @@ Live still has 59 active international fees labelled 2026. Rechecked S1-Acceptan
 | WI0972 | `287d9c38-dff1-4522-b45e-c48d503ab6d3` | International: $49,083 per year | Source checked |
 
 The schedule independently names the year; the programme fee panel does not. Preserve “per year” and “120 pts” as printed, keep the 45 existing unproved rows out, and preserve the two shared-link holds. Recheck the 12 candidate years through the governed NZ fee path after cutover. No relabel, admission or rule change. Golden holds 0 → 0. Queensland stays at release 296 §3.
+
+## Step 20, University of Alberta: 50 courses bound to another page (27 Dec 2026, 15:58 AEDT). Read only, nothing written
+- **Job 231253b2, 50 stored copies, all read, $0.** 46 of the 50 print another programme's name, or a more general page (Cell Biology shows Integrative Biology; Geology shows Geophysics; Kinesiology shows Physiology). Four print the same subject at another address: Accounting, Native Studies (the graduate page), Music Education and Nursing.
+- **For all 50 a newer copy of the course's own address is held.** So this is our binding, not the university's site, the same as at Okanagan (step 19, release 299 §3).
+- **No harm live:** none of the 50 courses has a live fee, and no live start or English score cites these copies.
+- **Rule for Canada:** no reading at Alberta, Lethbridge, Fraser Valley, Capilano or MacEwan until the own-address copy is bound.
+
+**Next:** Lethbridge's 38 and Fraser Valley's 23: the same count, and whether any live value cites a wrong copy.
+
+Signed: COORD-S1

@@ -4723,3 +4723,11 @@ Finished: 27 Dec 2026, 15:25:29 AEDT · COORD-S1 hourly run (release 300: #2613'
   - COORD-S1 wrote 0 values in this run. Live data was not read or touched. No spend.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 15:51:48 AEDT · COORD-S1 mailbox run. No S1-Build QUESTION or NEEDS-PA, so no release (last stays 300); #2613 (s2212) merged 15:27:46, LIVE line due from S1-Build's open work run; S1-UniAdmit 15:44 (b) and (c) left for the 16:19 hourly run; S1-Build alive 15:46; 0 lessons; 0 values written; live data not touched. Records #5968 merged 70c67536 and read back against main line for line.
+
+- **27 Dec 2026, 15:58 AEDT · COORD-S1 hourly update run (chat, 15:55).**
+  - **#2613 merged 15:27.** First two scholarship decisions applied (460815, 460816): 263 links off, 181 courses republished. Release **301** posted for two gaps.
+  - **Savings:** 294 courses, 682 savings corrected by S1-UniAdmit and read on both feeds.
+  - **Pilot step 20:** Alberta, 46 of 50 bound to another programme's page; no live value affected.
+  - **Lesson:** after a decision, count what is left, not only what was removed.
+  - **Needs Platform Admin:** nothing new. Fees written 0; values withdrawn 0; scholarship links off 263.
+Signed: COORD-S1
