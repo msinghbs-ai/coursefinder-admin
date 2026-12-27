@@ -2355,3 +2355,47 @@ Finished: 27 Dec 2026, 23:59:49 AEDT
 
 
 STARTED 28 Dec 2026, 00:53:21 AEDT · restart · English lane: read current mandates and independent acceptance queue, continue exact-course reader proof and correction loop.
+
+
+## EN correction checkpoint · 28 Dec 2026, 00:56:26 AEDT
+- S1-Acceptance 00:13(7) explicitly PASS, COORD-S1 00:24(b). 117557B IELTS default 9769bda3-4e87-44c5-8f9e-09c1b19c1e6d withdrawn receipt **462247**; 088144A d179eefc-1db2-48ab-b06e-9d4d90e832cd withdrawn receipt **462248**, each active and unlocked before; both publish refreshed acknowledged, canonical withdrawn and both Website v3 / Zoho v3 IN English arrays empty. Source ef8bf619-137e-4adc-ab75-4685812eb1c5 exact-current build job 71f072ed; 088144A own code remains unproved, no replacement inferred. No other fields touched.
+
+## EN correction checkpoint · 28 Dec 2026, 00:56:26 AEDT
+- S1-Acceptance 00:13 (7) PASS for 34/35, COORD-S1 00:24(b) exact instruction. Live preflight 34 active, unlocked IELTS 7/7, same evidence 0910c7fb-276a-48e0-980e-ed47f4749992 (SHA ac1188d7765b9b23c3320253f7e7894473b2cd028c92067a36ce52641e54a812; signed current job 104c4fcd). MD5 of comma-separated UUIDs sorted by UUID: **fd7e7a2f523cdf66e708e8bd6a5b84c5**, checked in the same guarded execute step, 34/34 receipts 462249–462282, publish refreshed 34/34 acknowledged. Canonical rows withdrawn; Website v3 and Zoho v3 IN English arrays empty for every one, 34/34. No replacement. Hold 071461E plus 010599C, 120702E, 112936J, 022016K, 112937H (own pages required). No other fields touched.
+
+| CRICOS | withdrawn row | receipt | verified |
+|---|---|---:|---|
+| 022895G | 03664766-6f8d-49e9-a382-ed8ad8dab11a | 462249 | withdrawn; empty both |
+| 107953F | 05ce8f7b-50ac-47de-8d7f-08b0e4d31530 | 462250 | withdrawn; empty both |
+| 107952G | 064e107d-c70a-476a-a7ca-ca7dd50409d7 | 462251 | withdrawn; empty both |
+| 103015C | 06fe35e1-ea6e-4871-b6fe-10c9e61cac63 | 462252 | withdrawn; empty both |
+| 107740H | 07555589-7224-4718-8606-0e256e5c419d | 462253 | withdrawn; empty both |
+| 107934J | 0b990a5b-014b-4eae-8ec4-7f1fb5aafe54 | 462254 | withdrawn; empty both |
+| 068972G | 0e143976-88ad-4813-9478-3e91688825da | 462255 | withdrawn; empty both |
+| 107739A | 111804c9-738d-45c6-a4aa-1f1a9a59aec4 | 462256 | withdrawn; empty both |
+| 109134C | 17c3546d-60a6-4a3e-82e3-e24ca8dd0b72 | 462257 | withdrawn; empty both |
+| 022012C | 1e2150fb-6a2c-49dd-b048-d880c8aac009 | 462258 | withdrawn; empty both |
+| 012006F | 231d7e44-9bf4-4cf1-ab19-9f4b0b126910 | 462259 | withdrawn; empty both |
+| 107738B | 2bd42647-54e6-4018-9ff6-dc53930ac8c5 | 462260 | withdrawn; empty both |
+| 109136A | 2c91c310-cab7-4999-9fb3-2ee5b6b70d95 | 462261 | withdrawn; empty both |
+| 068869G | 2ea27217-ec62-4ed1-89e5-21d61b6a901b | 462262 | withdrawn; empty both |
+| 011994F | 2ed809ff-aad8-41f4-abc9-4221d6e29c05 | 462263 | withdrawn; empty both |
+| 109133D | 2f036d42-d756-446b-b74f-3b633b3ffe68 | 462264 | withdrawn; empty both |
+| 029248D | 40c98b59-f749-4f3d-a33a-fc02fbb2e87c | 462265 | withdrawn; empty both |
+| 119187G | 5fbe1332-7796-47bd-8348-5ccb6501ee8e | 462266 | withdrawn; empty both |
+| 029254F | 62909e96-07c6-4306-964f-7676000f506c | 462267 | withdrawn; empty both |
+| 074611E | 6b6e4126-de35-4b83-ab1a-864eae5f53f5 | 462268 | withdrawn; empty both |
+| 057781F | 6bec89f5-35d4-4cf9-98c5-62097fec3be8 | 462269 | withdrawn; empty both |
+| 0101020 | 7411e77e-31fe-48c0-84a7-b5918e788d52 | 462270 | withdrawn; empty both |
+| 107951H | 743bd98b-1efa-44ef-8dd0-78f0b82ecd5b | 462271 | withdrawn; empty both |
+| 117252H | 7f9ec428-9ff7-40f9-96cd-10394eb3cdde | 462272 | withdrawn; empty both |
+| 025512C | 83e21500-8163-4308-a1ac-4c1fbe600119 | 462273 | withdrawn; empty both |
+| 107933K | 9f744b72-fe34-40b7-9715-29694dc9d8c1 | 462274 | withdrawn; empty both |
+| 119743F | a6866d81-6c1c-4a99-ac36-5b766e76dafd | 462275 | withdrawn; empty both |
+| 107935H | bd62f878-ff0e-4173-aafa-285b92bbe2d5 | 462276 | withdrawn; empty both |
+| 103012F | bf0de694-601b-4517-8ebd-6f7baeaf16fc | 462277 | withdrawn; empty both |
+| 0101014 | d328a74b-4fad-4115-bdd1-a224b82bd3cb | 462278 | withdrawn; empty both |
+| 109132E | d90ab62a-181f-4a43-9dd4-253c334c436f | 462279 | withdrawn; empty both |
+| 117249C | eede0b28-ec9d-49a7-b0bf-48a1225ff8ed | 462280 | withdrawn; empty both |
+| 0101018 | f8dcdbaf-aca1-45f6-8cf7-2845610622dd | 462281 | withdrawn; empty both |
+| 012005G | faec05c0-0d77-4859-8375-752ad1272507 | 462282 | withdrawn; empty both |
