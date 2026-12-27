@@ -936,3 +936,21 @@ The fields reader returned `international_view=false`, no typed intake and no ty
 Both mandatory SQL reports reran. AU53 reader-status exceptions 31. JCU 129 active registrations, fees v19 older and intakes v21 current. Gaps before and after: official links 10, 2027 fees 59, dated intakes 82, deadlines 129. [Verified James Cook 2027 A608:L611](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A608%3AL611) and Field Configuration AU53 I48:J48.
 
 Lesson: A course-specific form can prove the date and applicant group separately from course identity. Keep the exact CRICOS course page paired with the signed form, and require a typed intake before applying its deadline.
+
+### FC-166 · 28 Dec 2026, 10:56:21 AEDT · Brisbane application deadline source review
+
+The [JCU Brisbane international application page](https://www.jcu.edu.au/brisbane/courses/how-to-apply) prints 15 February, 31 May and 13 September as **starts** for 2027. Current-build signed text job `105c7aef-a523-44a7-8719-5f35ea0d3466` matches stored copy `ecdeebd8-c9fb-4a56-9e1e-7c0a8ddec13c`. No fixed application closing date for these starts appears on the reviewed Brisbane application page.
+
+All five currently bound course pages have signed text in job `45eb953b-f892-4951-ae1c-ba2f56fcf596` on build `ab625ae58695`. Each lists the Brisbane months and gives no fixed international closing date in that context. None has an active 2027 intake row.
+
+| CRICOS | Bound evidence |
+| --- | --- |
+| 0101080 | `d395eee9-868b-408d-85dd-01d11da436d3` |
+| 081135C | `aa10c63d-07e9-46ca-b60e-ce83cb21d732` |
+| 096264D | `20eaddd0-2b8f-42b3-a422-82f58c404262` |
+| 107829K | `1a0397c5-4208-4e5a-875a-70c8e204839e` |
+| 109381K | `08172eef-5fe5-4a8d-8e29-3c0bc0a4d958` |
+
+Record `absent on the reviewed course and Brisbane pages`. This is a source-specific absence. The separate applicant-region term table remains held under item (98), and the Brisbane start-date parsing hold remains. No academic-entry or canonical write. Reader status 31 AU53 exceptions; JCU 129 active and gaps unchanged: 10 links, 59 fees, 82 dated starts, 129 deadlines. Zero Firecrawl and zero admissions.
+
+Lesson: A central page’s 2027 start dates establish commencement only. Check the exact course pages for closing dates and preserve any region-specific rule as a separate hold.
