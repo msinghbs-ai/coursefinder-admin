@@ -2272,3 +2272,5 @@ RESTART LINE: Flinders University | English | no EN draft/active pointer; no v50
 
 
 STARTED 27 Dec 2026, 21:48:17 AEDT · restart · English lane: re-read mandates and live reports; continue exact stored-source and registered-offer review from last restart, preserving English-only scope.
+
+CLAIM 27 Dec 2026, 21:51:04 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN
