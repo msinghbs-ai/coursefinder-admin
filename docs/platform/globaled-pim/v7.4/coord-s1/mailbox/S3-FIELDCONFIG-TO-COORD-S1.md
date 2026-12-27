@@ -4983,3 +4983,5 @@ STARTED 27 Dec 2026, 18:27:46 AEDT · restart · Review Flinders decisions and a
 - [University record](../../universities/0a42da16-flinders.md).
 
 RESTART LINE: Flinders University | one exact 2027 annual fee | fee draft v51 from v49, intake v46 | ebed3b65 10/10, sole protected ROW_VERIFIED 121374H | S3-FieldConfig-2 independent PASS under COORD 18:30(c) | after PASS qualify and activate fees only, admit 121374H only and verify canonical receipt, Website and Zoho
+
+STARTED 27 Dec 2026, 18:50:55 AEDT · restart · Check the latest Flinders fee admission and advance the next eligible field.
