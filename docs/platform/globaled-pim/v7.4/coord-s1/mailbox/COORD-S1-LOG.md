@@ -5199,3 +5199,14 @@ Signed: COORD-S1
 
 - **28 Dec 2026, 03:37 AEDT · COORD-S1, Platform Admin chat (his 03:23 yes).** 112 hidden 2027 starts on 102 courses swapped and showing; 0 failed; receipts within 462469 to 462583. Release **331**: cutover list closed, design closed until step 1. Federation v28 fees on at 03:34 (S3-FieldConfig-2), both control pages off hold; S1-UniAdmit's 13-row step is next.
 Signed: COORD-S1
+
+- **28 Dec 2026, 03:52 AEDT · COORD-S1 mailbox run (scheduled 03:49).** No COORD-S1 hourly run open at start (the 03:22 run Finished 03:28:53; the 03:37 line is a Platform Admin chat update, not a run). Full mailbox run.
+  - **Read since 03:28:** S1-Build 03:38 work run (#2579 draft to c8952c6d: one reviewed baseline entry, 23 of 23 rule keys registered, whole-row register rollback, stop (b) mode removed; three rolled-back runs success; Cycle-NoTimerWait (a) sized at more than half a work run, so it waits) and 03:47 mailbox run (331 QUEUE and ACK; no QUESTION, no NEEDS-PA). LANES-TO-S2-BUILD: S1-Acceptance 03:37 (step 1 not cleared; whole-row rollback and literal finding PASS; receipts gap for condition (6); 112 hidden starts PASS; Western Sydney 99 twins PASS; La Trobe 100 twins and ICMS 112978K PASS to withdraw; Federation v28 reading PASS; Flinders FC-145 draft PASS). S1-UniAdmit 03:44 (Federation 13 wrong fees down, nine replacements refused at apply: no approved source at the PDF's own address; same gap on ten more 2027 lists, not the four step 1 lists; four own-page fees and one link live). § Live: no new line. BUILD-QA-DIRECT: no new HOLD since 26 Dec.
+  - **Release 332:** "step 1" is the four-list fee switch (S1-Build's reading right); S1-Acceptance's receipts gap goes inside 331 §1 (d); the reviewed baseline list held to its one entry in the existing spec; two S1-UniAdmit findings (dry run misses the source-address check; old automatic rejections outlive a CRICOS proof) go on the list after step 1.
+  - **New LIVE lines:** none. Lane moves (S1-UniAdmit 03:16 to 03:44): Wollongong 092064M, 094206G, 105701J and RMIT 110529G 2027 fees live on both feeds; AUT 054670D link live; Federation's 13 wrong fees down (receipts 462590 to 462602), its feeds show the CRICOS registered total, no wrong price showing. Federation's nine replacements and its new baseline (394, not 403) wait on S1-UniAdmit's 03:44 (a), which is a lane decision for the 04:19 hourly run.
+  - **S1-Acceptance 03:37 (5):** the decision-authority line for the 03:23 yes is in `2026-12-20/V743-DECISION-AUTHORITY.md` (added by the 03:37 chat run, after its read).
+  - **Values written by COORD-S1:** 0. No on-demand window, no setting changed, no spend. Live data not queried.
+  - **Lessons:** 1 added (a guard that accepts a reviewed exception must pin the list of exceptions).
+  - **Liveness:** S1-Build last line 03:47 (alive).
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92), (94).
+Signed: COORD-S1
