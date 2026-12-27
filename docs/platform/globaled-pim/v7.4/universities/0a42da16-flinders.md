@@ -2704,3 +2704,26 @@ COORD-S1 17:30(d) + S1-Acceptance 17:15(7) PASS and PA 06:00 "take down now": al
 - `READER-STATUS.sql`: 32 exceptions. `FIELD-COVERAGE-ALL.sql`: 53 rows. Flinders 477 active, 100 link, 173 fee, 299 dated intake, 476 deadline, 53 English, 289 academic entry, 262 description, 85 delivery and one campus gap. Flinders 2027 A939:L941 and AU53 J17 exact readback passed. Entry tab read through 2148. Zero admissions, Firecrawl and AI.
 
 The read-only stored fee preview for `ebed3b65` reports only 121374H as writable in its result set. Source-selector diagnostic fell back to the D74 database proof while container equivalence was not clean for the saved job. The draft preview cannot stand in for a current active-rule admission job or a canonical receipt. Preserve five verified steps: independent PASS, successful qualification, fees-only pointer readback, exact write receipt, both consumers.
+
+## FC-126 independent fee review · 27 Dec 2026, 18:41 AEDT · S3-FIELDCONFIG-2
+
+**PASS · Flinders draft v51 fees, 10/10 cases.** Verified saved-version job `ebed3b65-3f4b-4ced-963f-18ffa6057894` on confirmed build `ab625ae58695`: mapping v51, full job mapping SHA-256 `eabf3000828b77663e20ad963a36b8f5edac0c178472eba5200727ae4babca44`, 10/10 complete, zero unfenced, all stored hashes match. The live module digest and each of the ten registered case digests agree with `df84b59dc47353140c40d6d4f638a829`. Independently called `security.mapping_case_verdict_v1` for all ten cases; seven positive and three expected-empty results matched.
+
+The mapping differs from active fees v49 only at `patterns.fee`. The added branch requires the annual labels, the target-year CSP/FFP order, the Tonsley delivery wording and the full programme title. Existing fee branches and the active v46 intake settings are preserved.
+
+| Registration | Signed evidence | Expected v51 result | Verdict |
+| --- | --- | --- | --- |
+| 0100837 | `32ca5c0e-1c7c-4461-99d2-af45d52bb25b` | A$45,000 annual | PASS |
+| 0100666 | `656d78d4-a70d-4176-a0c2-e6285f7d0561` | A$47,600 annual | PASS |
+| 043767G | `a4824e9e-b68d-43c9-8e6f-af5c5630eb9f` | A$48,300 annual | PASS |
+| 054304D | `b2bc4d17-75ee-4adf-ab29-afd0d0ee460d` | A$57,200 annual | PASS |
+| 121503D | `bf650078-65ca-450b-8251-739016f067ee` | A$47,600 annual | PASS |
+| 121374H | `d2b644ef-a68a-44a4-9240-6bca3e5c0b44` | A$47,600 annual | PASS |
+| 110759D | `f5db6d9d-ee17-4441-9f3f-1f8179d0f389` | A$45,600 annual | PASS |
+| 121227H | `828eea1f-7e4f-479c-9784-858ea66389c7` | No fee | PASS |
+| 121362A | `85a7505e-0e2f-460b-8a83-328640df2e37` | No fee | PASS |
+| 121291M / 121292K | `99a3127b-2b7c-43b9-b619-9551b09aa8b6` | No fee | PASS |
+
+**121374H only:** its bound exact source `d2b644ef-a68a-44a4-9240-6bca3e5c0b44` and signed text `8ef889bb` print the same programme and singleton CRICOS 121374H. The fee card lists A$11,916 CSP separately from A$47,600 FFP. The bounded live `d74_fee_proofs_v2` read on the saved job returned `ROW_VERIFIED` for A$47,600 annual 2027 on that course only. The course is active and open internationally, with no fee lock or active 2027 provider fee. Website v3 and Zoho v3 currently agree on A$73,066 regulatory course total.
+
+Per COORD-S1 18:30, S3-FieldConfig owns the fees-only qualification and activation and the scoped 121374H Admit now, subject to the current validator and route directions. No production writes, activation, capture or new reader job from this review. Fees v49 and intakes v46 remain active at read-back, golden holds 0 → 0.
