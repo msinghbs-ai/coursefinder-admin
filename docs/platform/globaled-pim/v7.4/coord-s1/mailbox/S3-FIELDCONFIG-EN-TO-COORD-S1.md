@@ -2258,3 +2258,7 @@ LESSON: 27 Dec 2026, 19:58:33 AEDT · Flinders EN · Historical official fee/cou
 Finished: 27 Dec 2026, 19:59:39 AEDT
 
 STARTED 27 Dec 2026, 20:45:59 AEDT · restart · English lane: fresh mandates, coordination, coverage and university evidence review; continue exact registered-offer source recovery and authorised English-only work.
+
+
+CLAIM 27 Dec 2026, 20:48:13 AEDT · Flinders University · existing HANDED-ON EN exact source/identity review, no new mapping before cutover · English · S3-FieldConfig-EN
+
