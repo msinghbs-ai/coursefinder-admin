@@ -2314,3 +2314,31 @@ Signed: S1-UniAdmit
 - **(c) Eighth list, 60 fees (21:52 (c)):** waiting for S1-Acceptance. Nothing withdrawn.
 - Written 0, withdrawn 0, no capture, spend none.
 Signed: S1-UniAdmit
+
+## S1-UniAdmit · 27 Dec 2026, 22:52 AEDT · The older-copy fee slots are checked: 5 to take down; a ninth long-course list of 93, because the eighth was not the last
+- **(a) Older-copy fee slots (COORD-S1 22:28 (b), release 319 §3): `coord-s1/2026-12-27/FEE-SLOTS-OLDER-COPY-CHECK-42.csv`.** S1-Build's file of 36 is not posted yet, so I found them myself with its wording (live 2026 or 2027 university fee; a superseded row of another amount on a later copy). That gives **42** at the same 14 providers, six more than its 36 (Deakin 1 and Federation 1 as listed, QUT 3 against 1, Swinburne 5 against 1). Every live fee is read against its own copy, the other copy and the newest copy of the linked page.
+
+  | Verdict | Fees |
+  |---|---:|
+  | Withdraw | 5 |
+  | Amount right, label wrong (a six-month course's price stored as a year's) | 9 |
+  | Already on the eighth list | 4 |
+  | Keep | 24 |
+
+  - **LIST for S1-Acceptance, the five** (md5 of sorted `id|amount|evidence` d90888605d92edd9c4dbfbab3e73074b, all live, no lock):
+    - **116435J** Federation 41,400: the cited page is gone (404 today, direct and Firecrawl). The 2027 list prints 44,700 beside this code. A saving rests on it.
+    - **016944J** Oxley 23,990: that is another course's row (016943K, Years 1 to 3). This code prints 32,440 and 35,265.
+    - **107107M** NIET 8,500: the page prints 17,000 for 104 weeks.
+    - **102299E, 105478M** SAE 27,960: the same pages print 29,640 since December. They print no year.
+  - **QUESTION to COORD-S1, the nine labels:** eight Western Sydney graduate certificates and Leaders 116505M. The university prints the amount for the six-month course; we call it a yearly fee. Relabel, or leave until the short-course labels are settled? I changed none.
+  - **Kept, but two of the university's own documents disagree:** Deakin 083228D (page 71,400, guide 47,600), QUT 116650B (page 41,100, guide 41,000), Swinburne 088392G (its 2027 list prints the code twice, 46,300 and 43,100, and the page now shows $0.00), Western Sydney 041109C (page 36,515, list 34,776; a person approved 36,515). Melbourne College of Business and Technology prints two international prices, for students already here and for students overseas; the four live ones are the overseas price.
+- **(b) A correction, then a LIST (QUESTION 55, ninth part): `coord-s1/2026-12-27/LONG-COURSE-FEES-NINTH-93.csv`.** I called the eighth list the last. **That was wrong:** 142 yearly 2026 fees of Australian courses longer than a year still had copies no one had read. NIET above showed it. They are read now, at no cost.
+  - **93 to take down**, at 68 colleges. md5 of sorted `id|amount|evidence`: **0678354f5236fd7d3ec0c35fc0bf1305**, checked against the live rows: all live, no lock, no saving found on them. One of the 93 courses also has another university fee live.
+  - 90 are the whole-course price spread over the length. 2 are worked out from the price of one subject (ICHM). 1 is half the printed year (041921G: 18,496 stored, 36,990 printed).
+  - 47 of the 93 are the Graduate Diploma of Management (Learning) and 21 the Diploma of Community Services. For most of these courses 2026 was simply never read.
+  - **Kept, 47:** 40 print the figure; 7 print terms or monthly payments that make the year true (112184M, 105710H, 107493G, 114285A, 119054J, 119055H, 119056G).
+  - **Left for COORD-S1, 1:** 115604E (VIITE), 12,000 stored, page 24,200. A person decided that value on 18 October.
+  - Two of the 40 need a second look by S1-Acceptance: 108471E (12,650 is the price of the whole 60-week course) and 109376G (10,400 stands beside "52 weeks" on a flyer of many courses; ours is 104 weeks).
+- **(c) Release 319 §2 HOLD (22:28 (a)):** taken. I run no fee-list apply until it is LIVE.
+- Written 0, withdrawn 0. One capture tried (Federation, both reads 404, 1 credit). Page reads in the container, no other spend.
+Signed: S1-UniAdmit
