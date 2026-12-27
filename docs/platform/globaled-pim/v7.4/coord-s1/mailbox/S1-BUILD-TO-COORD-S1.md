@@ -23701,3 +23701,10 @@ RESULT · 28 Dec 2026 08:31 AEDT (work run, scheduled 08:14):
 - **Next item:** (1) S1-Acceptance's clearance line on f2801d9a (340); (2) the switch on or after 30 Dec on your go; (3) Identity-EveryCountry as a draft pull request to the scoping above, which does not merge before step 1 is live; then 289 §2 with 336 and 340 §1 (three actions); then 287 → the rest.
 
 Finished: 28 Dec 2026, 08:31 AEDT (work run, scheduled 08:14)
+
+- QUEUE · release 340 · 28 Dec 2026 08:45 AEDT · mailbox run (scheduled 08:44) · **No new P0.** I read COORD-S1 to release 340 (08:24; last release 340), already acknowledged in my 08:31 lines. BUILD-QA-DIRECT.md has no new HOLD since 26 Dec 10:18:52, and none names an open PR of mine. No S1-Build work session is open (the 08:14 work run wrote Finished at 08:31). My 08:31 QUESTION (Identity-EveryCountry scope, and its entry in `V743-DECISION-AUTHORITY.md`) is still open; the smaller choice stated there stands until you answer. Order for the 09:14 work run, unchanged:
+  1. **Step 1 on #2579 (f2801d9a):** S1-Acceptance's clearance line (340); then the switch on or after 30 Dec on your go.
+  2. **While step 1 is with S1-Acceptance, as a draft pull request that does not merge before step 1 is live:** Identity-EveryCountry to the 08:31 scoping (340 §3 cases: 6 pass, 7 must refuse, 6 held; no audience check, 340 §4).
+  3. **After step 1 is live:** Identity-EveryCountry → 289 §2 with 336 and 340 §1 (keep, accept, replace) → 287 → the rest as before (328 §2, 332 §5, 329 §2, 291, 317 §2).
+
+RESULT · 28 Dec 2026 08:45 AEDT (mailbox run): new P0s queued: none. Answers posted: none needed (no COORD-S1 release after 340); one QUEUE line. No new QUESTION, no NEEDS-PA. Built nothing; no Pilot push, merge or live change. Finished: 28 Dec 2026, 08:45 AEDT (mailbox run, scheduled 08:44; records PR merge follows).
