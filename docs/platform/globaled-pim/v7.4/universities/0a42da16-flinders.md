@@ -2425,3 +2425,30 @@ For 096844F, the old published link row is `bb5b413a-380d-45f3-ae28-af79b2d25462
 - India/Nepal no named qualification equivalence in these sources; global no invented country score or denominator. Google sheet Flinders entry 2027 A2101:L2124, G6; Flinders 2027 L6; Field Configuration AU53 G17, all 288 new values and three note cells read back, WRAP retained; native visual render not obtained. No new AE reader job, spend, captures, AI, draft, qualification, activation, admission or consumer change. v3 trial/CQU75/76 stay held. No full closure; next step same university under completion mandate.
 - Lesson: An Honours invitation GPA is not a guaranteed entry minimum; explicit project/supervision conditions survive as separate requirements. A historical offer/selection-rank profile is not a current minimum even if the same source prints it again; keep country equivalence, numeric scale and conditions separate.
 
+## FC-124 · 27 Dec 2026, 16:57:53 AEDT · Flinders approved delivery scope, live writer gate and official-link review evidence
+
+**COORD-S1 16:30 (h), independent PASS 16:06 (7).** Only 119703C, 121094E and 121226J are authorised for delivery. Provider rule drafts 79 and 80 stay drafts. The dry proof on `598dbba5-2578-4ff7-bc9e-20fcc32adb53` still shows three exact `AUTHORISED_SCOPE_MISSING` candidates and four filled controls. Before any production scope or batch write, the live writer preflight returns `d74_job_mapping_qualified_v1=false` and `d74_proof_source_v1=rules_changed` for that overlay. It would reject before checking the scope. No prior batch exists for that job.
+
+`e2d49c5a-e6b6-43ba-a7c0-3a4cfa26c040` reread the same three exact stored copies on live v49/v46 and ab625ae58695. It passes mapping qualification and proof-source selection, but `d74_delivery_proofs_from_candidates_v1` returned zero rows:
+
+| CRICOS | Reader's raw modes | Canonical course mode | Website v3 and Zoho v3 |
+|---|---|---|---|
+| 119703C | none | null | on_campus |
+| 121094E | on_campus, online | null | on_campus |
+| 121226J | none | null | on_campus |
+
+121094E's online evidence is in separate domestic regional notes. The signed onshore international offerings explicitly say In person at Bedford Park and City. No scope was set without a writer-eligible signed proof. A direct Layer 4 scalar action creates a human override with no evidence attached and leaves canonical and search unchanged, so it cannot complete this action. Once a qualifying job can produce three exact candidates using the allowed active rules, the existing sequence is scope three UUIDs from FC-120, re-preview for exactly three `ROW_VERIFIED`, then `security.d74_delivery_batch_v1(provider,eligible_job,2027,limit)` with receipts and feed readback. The blocked overlay is not that eligible job.
+
+**Online control.** Of 49 signed 2027 Handbook course bindings with delivery blocks examined, 33 had a literal active onshore international row and all 33 label it In person. Some of the same pages separately print domestic Online or Online plus placement/intensive. These are a bounded sample. Flinders' own [Online FAQ](https://www.flinders.edu.au/online/about), copy `3988c521-eb86-4f2d-8948-554bac98c599` SHA `9a3ca04da20be86626ba537e9ae1696d248fa96fddb791c918ce87c47fb7e141`, signed `8eeb4e0e-5df8-4d07-868c-543262fc7929`, contains opposing statements about whether offshore international students can enrol online. The FAQ is insufficient to prove a provider-wide mode or an exact international online positive. Separate exact online offers from the onshore delivery cohort. One Firecrawl credit, crawl `5639c913-4971-4495-bb3a-cab6e9b5ab9b`, child `9c20b7d9` and parent `a10afaac` closed, plan 40,688→40,687. Zero AI.
+
+**Three exact official-link review items.** The pending items all still pin central fee PDF `b4ad6ab8`. Each exact 2027 successor passes `course_page_check_v1`, but `layer4_course_link_accept_check_v1` returned no eligible row on the existing item. The generic edit-and-approve URL route retains the existing item's evidence. COORD-S1's exact-source instruction is recorded against each item; attaching by overwrite or creating a second decision would fail the existing process.
+
+| CRICOS | Existing Layer 4 item | Passing successor | Both consumer feeds now |
+|---|---|---|---|
+| 096844F | `b5ed2758-d2ad-4f30-96df-aa5dba12e937` | [Exact 2027 page](https://handbook.flinders.edu.au/courses/2027/CCRHIR) `08b2c7ff-1a50-45d3-a8c6-28d715c66ead` | https://handbook.flinders.edu.au/courses/2026/bcrimhbirps |
+| 106667J | `c796e141-384b-4772-a545-2a4d56bb39a0` | [Exact 2027 page](https://handbook.flinders.edu.au/courses/2027/HBIRPS) `0257edbf-7028-411f-9ea6-61a760fc545b` | https://www.flinders.edu.au/study/courses/honours-bachelor-international-relations-political-science |
+| 119704B | `8ad333e7-a3f6-4e6c-8861-6dbd1e51332b` | [Exact 2027 page](https://handbook.flinders.edu.au/courses/2027/CLAWA) `3c502f99-c727-47b3-9a3a-af21a0a3b26a` | https://handbook.flinders.edu.au/courses/2026/BLAWSBA |
+
+119701E and 119715K remain with their manual bindings under 16:30 (h). No newer directive for the two FC-121 deadline rows. Coverage before/after 477 active; 100 blank canonical links, 173 fees, 299 dated intakes, 476 deadlines, 52 English, 289 academic entry, 262 descriptions, 1 campus, 85 delivery, 0 duration. AU53 reader-status 32 exceptions, coverage 53 rows. Four new signed stored results including the FAQ, zero admissions. Updated and verified Flinders 2027 A923:L930 and AU53 J17. Flinders entry 2027 A2122:L2124 read.
+
+Lesson: Check that the writer accepts the exact signed job and live rules before opening an approved scope. For delivery, match the mode, audience and status in the same course offering.
