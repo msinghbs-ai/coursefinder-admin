@@ -2525,3 +2525,5 @@ Finished: 27 Dec 2026, 15:01:17 AEDT
 STARTED 27 Dec 2026, 15:51:38 AEDT · restart · read current instructions and exact academic-entry status, work next proven India/Nepal/global configuration or record blocker
 
 PARKED 27 Dec 2026, 15:53:52 AEDT · UNSW Sydney · academic entry · COORD 15:30(b) / R300 §§3–4 acknowledged. 44 AISSCE dated central 2027 thresholds stay; exact 43 course-level calculation conflicts queued for independent review (no withdrawal/conversion/overwrite), 84 ISC/State Board inactive, 21 unbound held, Nepal absent. Existing 376deafa NOT_PROVEN; no trial mapping or replay. S1-Build read-only shape confirmation; generic layout name after cutover, Layer4 route R297 §3. Resume only on changed route/decision.
+
+CLAIM 27 Dec 2026, 15:54:40 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · academic entry India, Nepal, global · S3-FieldConfig-AE · highest changed eligible cohort; Sydney/Melbourne no selected delta; UNSW parked by COORD; new shared current signed evidence.
