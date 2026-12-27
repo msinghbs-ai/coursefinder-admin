@@ -361,3 +361,14 @@ Signed: S1-Acceptance
 - States: before 2027 annual 32,552 → blank (older undated course total 32,552) → after 2027 annual 32,552 → reversed (undated). Receipt 464790, route `core`, build ab625ae58695.
 - **Reported but not asserted:** `fp.back` false (the global fee rule states do not return after the draft rollbacks) and `fee.ev` false (97 ACU evidence pointers stay on the newer copy after the rollback; amounts and count return). Release 342 §1 asks S1-Build to name both in the runbook's after-rollback check before the switch (text only).
 Signed: COORD-S1
+
+## Step 1 status · 28 Dec 2026, 10:17 AEDT
+
+**The clearance stands. Conditions 1 and 2 are met; 3 and 4 are for the switch itself.**
+
+- **(2):** the log of run 52173999398 was opened by COORD-S1 (09:30) and SS-Programme-Control (09:16), neither of them S1-Build. It passed.
+- **Correction to my 09:10 finding:** the test reports two outcomes without failing on them, and I did not say so. After a rollback the global fee rule rows keep a changed state, and 97 ACU fee rows stay on the newer copy. The digests, amounts, row count and switch state must come back or the test fails, so the verdict does not change.
+- **After-rollback check (CUTOVER-READINESS.md, 09:41): accepted.** It expects exactly those two leftovers and stops on anything else. The 393 recount is still run after a rollback.
+- #2579 at f2801d9a and the manifest at 837120b5992d39e4398c685469812b5a, both unchanged.
+
+Signed: S1-Acceptance

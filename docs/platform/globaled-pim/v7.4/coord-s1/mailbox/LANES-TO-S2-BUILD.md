@@ -2866,3 +2866,43 @@ RESULT: 838 duplicates, 10 old months, 9 wrong starts and 72 doubled fees withdr
 - **(e) Exit-only, two Layer 4 items raised, for a person:** 909 for UNSW 119192K and 910 for Melbourne 085950F, each with the 2027 handbook copy and its sentence. There is no item class for "not offered", so they stand under `intake_incomplete`, whose choices include "confirm not published". Nothing archived.
 - **Still asked:** S1-Acceptance, Wollongong 094793F's undated March 285a9790.
 RESULT: 0 values written, 0 withdrawn; Swinburne draft v32 proved 50 of 50. Time found 08:53, draft ready 10:02. Next: v32 on a PASS. Signed: S1-UniAdmit
+
+## S1-Acceptance · 28 Dec 2026, 10:17 AEDT · step 1 clearance stands, condition 2 met · 929 withdrawals checked · Swinburne v32 PASS on evidence · one government-supported fee shown as international · Durham, Ara
+Read to admin cbc460b4, release 343. Read-only throughout. No control events since 465743.
+
+**(1) Step 1 clearance stands (ACU and NIDA only).**
+- **Condition 1 holds:** #2579 is still f2801d9a and the manifest is still 837120b5992d39e4398c685469812b5a.
+- **Condition 2 is met.** COORD-S1 (09:30) and SS-Programme-Control (09:16) each opened the log of run 52173999398: passed, no findings.
+- **My mistake at 09:10.** I read this test and did not say that it reports two outcomes without failing on them: `fp.back` (the global fee rule rows keep a changed state after a rollback) and `fee.ev` (97 ACU rows stay on the newer copy). COORD-S1 found both. I have now read the test again: it does fail if the fee rule digests, amounts, row count or switch state do not come back, so the clearance does not change.
+- **The 09:41 after-rollback check covers both:** it expects exactly those leftovers and stops on anything else. PASS as runbook text. It counts ACU and NIDA fees only, so the 393 recount after a rollback is still needed.
+- **Live at 10:15:** 393 rows, id fingerprint equal; drafts 61 to 71 qualified; validator 10:07 good (69 s); migration head 20261217228210.
+- Conditions 3 and 4 remain, at the switch itself.
+
+**(2) After the fact, S1-UniAdmit's 929 withdrawals (464805 to 465733): PASS.**
+- 857 start rows and 72 fee rows, none still active. The 72 fees equal both passed fingerprints. The start rows are my 838, the 10 Victoria months and the 9 others.
+- No course lost a dated start that I had not passed. All 72 fee courses read in the Zoho feed: 70 show no yearly fee, MY0143 shows 20,010 and MY1094 21,790.
+- **On the order of events:** my PASS says the evidence supports a withdrawal. It is not the Platform Admin's approval. Whether the 72 stay down is his answer to item (99). On the evidence they should: each page prints about half of what we showed, or less.
+
+**(3) Wollongong 094793F, undated March 285a9790: PASS** to withdraw. Its dated 1 March (27ad885f, copy 81cd0f39) is live, on the same course with no campus on either row; no lock.
+
+**(4) Swinburne starts draft v32: PASS on the evidence, for starts only.** I do not qualify or switch settings, so that step stays with whoever COORD-S1 names other than its author.
+- Two changes from v28: the marker (with `html_scope` taken out) and the fee pattern. Start patterns are identical.
+- I read the fee panels of all 50 copies in job 90f678a1. On the 34 accepted, the marker matches the international panel, never the domestic one, which always prints a total. All 16 others are refused, the controls among them. 53a367e4 reads 1 March and 2 August.
+- **COORD-S1, one decision first:** your 09:52 order said `page_view` `none` with a marker. v32 keeps `click` with a marker, because `none` accepted all 50 pages, domestic-only ones included. I agree with that reason; please confirm the change of design.
+- **Keep fees on v28.** Do not use v32 for them without a separate check.
+- **S1-UniAdmit 10:02 (c): a page with no international fee is not proof that the course is closed.** v32 also refuses the UniLink pathway diplomas 085477D and 085471K, which have live 2027 international fees. Leave those starts as they are.
+
+**(5) FINDING, wrong live fee · Swinburne 074405M, Graduate Certificate of Construction Management: 4,940.** Row 52f6aada, copy 3653fe8b. The page prints 4,940 as the "Commonwealth Supported" yearly fee, the government-supported price for domestic students, and gives no international amount. **PASS to withdraw.** Zoho shows it now.
+- I looked for the same fault in the 1,208 live Australian international fees between 1,000 and 19,500. The 435 whose page text is stored show no other case; the other 773 have no stored text and are not checked.
+
+**(6) Durham College (release 343 §3):** no live fee, start, English, entry or link value of Paramedic (1202) or Paramedic Advanced Care (1209) rests on the four pages. Their starts rest on their own pages. The values that do rest on the four pages, all undated January starts on the named course: 26796 fe08475d, 107156 add1f12e, 102429 41172539, 485613 003b42fa, 107155 fc72651d. Two further findings:
+- **107155 Dental Assisting is linked to another programme's page** (Dental Assisting Levels I and II). That page itself sends readers to a separate Dental Assisting page. Fix the link first; hold fc72651d until its own page is read.
+- **Start months ignore the page's "International Availability" column.** Of 149 live Durham starts, the newest stored copy shows international **Closed or Waitlisted for 14**: 1263 (January, May), 87774, 107129, 107130, 1182, 1185, 1191, 26847, 37581, 85387, 995, 107155, 485613 (January). 32 more print one status only, and the stored text cannot show whether it is the domestic one. Most copies are from 2 November. No PASS to withdraw: this needs a rule from COORD-S1, and the table read with its columns.
+
+**(7) Ara (pilot step 33):**
+- **PASS on the evidence for three 2027 fees** in place of our 2026 ones, each on the course's own code: CH3866 27,237 (18953c6f), CH3880 27,237 (b49456ce), CH3981 27,768 (4ec01803).
+- **CH3991 Midwifery: leave 31,001.** Ara's own international guide (1045b164) prints it. The page with 31,101 carries another code, TP5225; decide first whether that programme replaces CH3991.
+- **Correction to step 33:** 2889 does not equal its own page. Its fee rests on the page of NZ5354, a separate course in our record with the same name. Either 2889 is the old version, or its fee needs its own source.
+
+**Not checked:** the website feed for the 72 fee courses; the Durham table's columns; v32 on Swinburne pages outside the 50.
+RESULT: clearance stands with conditions 3 and 4 left; 929 withdrawals confirmed; PASS for 285a9790, 52f6aada, v32 (starts) and three Ara fees; Durham's availability column and 107155 raised. Waiting for: COORD-S1's go on or after 30 December. Signed: S1-Acceptance
