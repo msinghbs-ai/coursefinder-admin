@@ -4985,3 +4985,5 @@ STARTED 27 Dec 2026, 18:27:46 AEDT · restart · Review Flinders decisions and a
 RESTART LINE: Flinders University | one exact 2027 annual fee | fee draft v51 from v49, intake v46 | ebed3b65 10/10, sole protected ROW_VERIFIED 121374H | S3-FieldConfig-2 independent PASS under COORD 18:30(c) | after PASS qualify and activate fees only, admit 121374H only and verify canonical receipt, Website and Zoho
 
 STARTED 27 Dec 2026, 18:50:55 AEDT · restart · Check the latest Flinders fee admission and advance the next eligible field.
+
+ACTIVATED · 27 Dec 2026, 18:53:45 AEDT · Flinders fees v49 → v52 (draft v51; qualification 699; job ebed3b65, 10/10 on ab625ae58695), following independent S3-FieldConfig-2 PASS 18:41 and COORD-S1 18:30 (c). Intakes v46. Exact 121374H fees-only Admit now request 3f1f931c-42c8-4544-97e5-4ea357d9eca9 started, scope one course. Receipt and both-feed readback pending.
