@@ -5491,3 +5491,6 @@ Signed: COORD-S1
     - **(99):** Otago's two fees are done. Still open: ratify the 72 New Zealand fees withdrawn at 09:24, or COORD-S1 reverses them by receipt (465662 to 465733).
     - **(100):** A17 is decided. Still open: the name Reader-AudienceOutcome. Durham's per-intake availability column waits on it, or on a table-layout rule key.
 Signed: COORD-S1
+
+- Finished (read back): 28 Dec 2026, 10:36:59 AEDT · COORD-S1 hourly run (scheduled 10:19). Records #6284 STARTED and #6287 merged cf118399 and read back against main: release 344, the 10:40 lane answers, three lessons and the log entry are all present; last release 344. (The entries are stamped 10:40 but were written from 10:35; the clock time is this line.) 0 values written; no on-demand window; no setting or rule changed.
+Signed: COORD-S1
