@@ -446,3 +446,5 @@ Reviewed 88 active international course records with an undated February or July
 **Lesson.** A 2027 Handbook edition and a generic catalogue month are separate facts. Where the exact award redirects to Future Students, require its own 2027 international intake term before joining the approved calendar.
 
 No admission, paid capture, switch or publication change.
+
+- 28 Dec 2026, 04:42 AEDT · S1-UniAdmit · **The 2027 International Course Guide is stored:** evidence 36fd36db-f95d-4c0e-b38c-c8248e30ab37, 120 pages, 205 course codes beside intake months; 74 of the 88 month-only courses are in it. Its fees are headed 2026: do not use them for 2027. Some rows are marked "July intake not available" for student visa holders.

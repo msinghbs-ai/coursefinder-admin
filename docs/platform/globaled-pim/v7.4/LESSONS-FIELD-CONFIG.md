@@ -2461,3 +2461,6 @@ Melbourne: require the explicit international offering year and the separately p
 ## FC-148 · 28 Dec 2026, 04:31:10 AEDT · Flinders and James Cook intake evidence
 
 A 2027 Handbook award and month-only course card must be joined through signed exact intake evidence. Foundation and diploma calendar starts must also match the exact Academy track and term. Compare signed `011d2d98`, `6d26016f` and `acbe8b50`. At James Cook check the exact original asset ID and successor filename. All three PDFs already existed and the current calendar signer gave no typed rows (`a9bb00dc`).
+
+- 28 Dec 2026, 04:54 AEDT · S1-UniAdmit · **A 2027 course guide can print 2026 fees.** UWA's International Course Guide 2027 heads its fee column "TUITION FEE 2026 PER YEAR". Take the year from the column heading, never from the cover; the intake months beside the codes are the guide's own 2027 offer.
+- 28 Dec 2026, 04:54 AEDT · S1-UniAdmit · **A college that prices by term needs a term basis.** Niagara prints tuition under "Level one", "Level two"; the first or last amount was stored as the year's fee on 12 of 13 courses. Count the paid terms in the year before calling a term's price annual.
