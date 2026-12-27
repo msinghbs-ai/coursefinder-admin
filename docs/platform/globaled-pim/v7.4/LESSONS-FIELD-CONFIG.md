@@ -2502,3 +2502,5 @@ A 2027 Handbook award and month-only course card must be joined through signed e
 - **28 Dec 2026, 06:27, COORD-S1 · UNSW.** A list built from "courses with no link" can include courses that were already inactive. Check `lifecycle_status` before naming a list as field gaps or sending it to the Platform Admin; count only the active ones.
 
 - **28 Dec 2026, 06:27, COORD-S1 · James Cook fees.** Before asking a lane to register a fee schedule, read which fee periods the register accepts. Today it is year, session, semester or trimester only; a whole-course total is a rule gap to report, not a value to divide into years.
+
+- **28 Dec 2026, 06:37:12 AEDT · FC-153 · James Cook tuition:** If a handbook read returns only navigation, capture a rendered copy and verify its course code, title and edition. If a card and FAQ use different fee periods, retain both quoted labels and require exact published clarification. Signed jobs `58868023` (16 title-only), `b2e93932`/`abdbcea9` (3 rendered bodies), and `76df3e05` (121754G period conflict). [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A336%3AL365).
