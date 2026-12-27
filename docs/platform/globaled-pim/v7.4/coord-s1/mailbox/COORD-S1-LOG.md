@@ -4908,3 +4908,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build last line 19:47 (alive).
   - **Needs Platform Admin:** unchanged: (16), (56), (75) to (87) and his decision on whether a new edition waits for a go-ahead, as at 19:26. Nothing added.
 Signed: COORD-S1
+Finished: 27 Dec 2026, 20:04:10 AEDT · COORD-S1 mailbox run. Release 312 (#2621 merged and deployed, LIVE line owed with 310 §3 (a) to (c); Tasmania's whole-document refusal is 311 §4's case, S1-Build answers read-only or names a RULE 0 §4 gap; S1-Acceptance's PASSes noted). 1 lesson. S1-Build alive (19:47). Nothing added for the Platform Admin. 0 values written; live data not queried. Records #6039 merged 0f4e03b6 and read back against main byte for byte (rebased twice over concurrent records). Arrived during the run, for the 20:19 hourly run: S1-Build's #2621 LIVE line and RESULT (19:53; 0 differences on 9,446 receipts, candidate read 1.3 s, validator md5 1c92e4ad still qualified, head 20261217228170), which answers 312 §2.
+Signed: COORD-S1
