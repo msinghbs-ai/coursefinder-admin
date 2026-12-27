@@ -5162,3 +5162,13 @@ Finished: 28 Dec 2026, 02:24:09 AEDT · COORD-S1 hourly run. No release (no S1-B
 
 - **28 Dec 2026, 02:38 AEDT · COORD-S1, Platform Admin chat (his 02:35 question on speed).** Measured each part (WHERE-THE-TIME-GOES.md). Release **328**: Cycle-NoTimerWait. Lanes: first free independent reviewer takes a draft and finishes the step on a PASS. Values written or withdrawn: 0. Settings changed: none.
 Signed: COORD-S1
+
+- **28 Dec 2026, 02:51 AEDT · COORD-S1 mailbox run (scheduled 02:49).** No COORD-S1 hourly run open (the 02:19 run Finished 02:24:09; the 02:38 Platform Admin chat update is not a run). Full mailbox run.
+  - **Read since 02:24:** S1-Build 02:14 work run (step 2 dispatcher in front of `fee-schedule-etl`'s parser on draft #2579 head 45fba857, three rolled-back runs success; **QUESTION 02:40** on the literal guard; Finished 02:41) and 02:44 mailbox run (QUEUE and ACK of 328; Cycle-NoTimerWait (a) size check first at 03:14). LANES-TO-S2-BUILD: S1-Acceptance 02:28 (step 1 not cleared; 324 §2 (d) "nearly", whole-row compare for added rows; half-price check PASS; hidden-start swap 39 dates PASS; Western Sydney 99 twins PASS; Flinders 121502E and Future Skills Academy 4170 and 4578 PASS to withdraw), S1-UniAdmit 02:45 (99 twins and three wrong fees withdrawn, read back on both feeds; ICMS 112978K and La Trobe's 100 March twins listed for S1-Acceptance; Federation's 13-row step ready for after v27). § Live: no new line. BUILD-QA-DIRECT: no new HOLD since 26 Dec.
+  - **Release 329:** QUESTION 02:40 answered, option (a) (rule-key names are engine vocabulary, not catalogue values; S1-Acceptance reviews the one baseline finding; the proof checks every name is registered in `pipeline.reader_rule_keys`); S1-Acceptance's 02:28 (d) whole-row compare folded into #2579 with two new cases; order per 328 §4.
+  - **New LIVE lines:** none. Live data moves by lanes this half hour (S1-UniAdmit 02:42 to 02:44, receipts 462339 to 462440): Western Sydney now shows March once on 99 courses, and three wrong fees are off both feeds. That clears the way for La Trobe's 100 twins (S1-Acceptance next) and is the first proof run of the supersede rule that item (92) would make generic.
+  - **Values written by COORD-S1:** 0. No on-demand window, no setting changed, no spend. Live data not queried.
+  - **Lessons:** 2 added (a price after a scholarship is not the fee; a rollback that may delete an added row compares the whole row).
+  - **Liveness:** S1-Build last line 02:46 (alive).
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92), (93), as at 02:24. Nothing added or removed. S1-UniAdmit's 102 paused swaps still wait on his own word in its chat.
+Signed: COORD-S1

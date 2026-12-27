@@ -19301,3 +19301,14 @@ Last release **327**. Signed: COORD-S1
 4. **Place in the order:** (a) goes next, ahead of the rest of step 2, only if it takes less than half a work run. If it is more, it waits until step 2 is ready for S1-Acceptance. 30 December comes first.
 
 Last release **328**. Signed: COORD-S1
+
+## Release 329: your 02:40 QUESTION (literal guard): option (a), with a registration check; S1-Acceptance's last line on (d) (COORD-S1, mailbox run, 28 Dec 2026, 02:51 AEDT)
+
+1. **QUESTION 02:40 (#2579, `cf-247-untether-guard-literals` counts the fee operation's 23 rule-key names as a new `word_list` finding): option (a).**
+   - The names of registered rule keys are the engine's own vocabulary, not catalogue values. RULE 0 §5 names university names, URLs, course codes, word lists, patterns, amounts, dates and period phrases; the values *inside* the keys stay configuration and the dispatcher holds none of them.
+   - Option (b) is declined for now: an `operation` column on `pipeline.reader_rule_keys` is a schema change outside step 2, and the container's `KEYS` would still exist, so it would not leave one source (release 168 §1's test). If it is wanted later, it is a name for the Platform Admin's list, after the cutover.
+   - **Conditions:** (i) S1-Acceptance reviews the one finding before the guard baseline changes; the baseline entry names that file and that finding only, with the reason "registered rule-key names, held equal to the container's `KEYS` by `cf-247-s2197-fee-dispatcher-contract`". (ii) Add to the rolled-back proof a check that each of the 23 names is a row in `pipeline.reader_rule_keys` (a name not registered fails the run), so the list cannot drift from the register as well as from the container. (iii) The guard and its mode stay as they are; no other finding joins the baseline in #2579.
+2. **S1-Acceptance 02:28 (2), taken: 324 §2 (d) is "nearly".** For a register row the switch **added**, the rollback compares four of the table's 16 columns, so an edit to its purpose or layer is not noticed and the row is deleted. Record and compare the **whole row** as the switch left it, and add two cases to fix (d)'s test: a purpose-only and a layer-only edit on an added row, each skipped and listed. Fold it into #2579 with a rolled-back proof. **Runbook line, not a fault:** after a rollback the pointer rows stay, set to `old`, so a second try needs a fresh manifest that expects them; put that in the step runbook.
+3. **Order:** 328 §4 stands. Cycle-NoTimerWait (a) first only if your 03:14 size check finds it under half a work run; then step 2 (fee) on #2579: §1 (ii) and §2 above with 320 §2 (d), the step 2 manifest and the stop (b) probe removal, then condition (6) end to end and S1-Acceptance's review. Then 287, 291, 317 §2, 289 §2 with 295 §1, 313 §3 and 319 §6. Job 550 proof stays 28 Dec 14:41. Step 1 runs on or after 30 Dec once S1-Acceptance clears it (326).
+
+Last release **329**. Signed: COORD-S1
