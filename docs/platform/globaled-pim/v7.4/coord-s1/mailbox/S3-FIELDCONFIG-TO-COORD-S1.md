@@ -4828,3 +4828,5 @@ RESTART LINE: Flinders University | exact 2027 fees, links and intakes | fees v4
 - Description coverage stays 215 of 477; the five remain blank on both feeds. Register rows 850–855 and AU53 J17 exact; zero admissions or capture. FC-112 deadline disposition remains logged.
 
 RESTART LINE: Flinders University | official links, 2027 fees and descriptions | fee draft v47, description mapping trial in FC-113 | 63b12883 fee; e7a7df67 description 10/10; 4937ac02 deadlines | COORD-S1 independent fee and description qualification, 121503D governed link decision, B6 description delivery, release 290 §2 for 080522M | verify activation and receipts, work exact own-course commencement and remaining available primary fields
+
+STARTED 27 Dec 2026, 12:26:19 AEDT · restart · Check Flinders v47 qualification, exact admissions and link decisions.
