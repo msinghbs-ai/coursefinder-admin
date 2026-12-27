@@ -2287,3 +2287,5 @@ NEXT: Flinders English, six urgent CSU cases recorded per COORD 21:50(c); revisi
 RESTART LINE: Flinders University | English | no EN pointer/draft; CSU v7 older | Flinders b2f8efb8-658d-4ad5-82f7-b8e88ff2b4d0 1/1, CSU 104c4fcd-9726-4df6-b2c8-0a12ef7f5fc2 5/5 | R297/B6 + Gate C(6), Flinders PDF fidelity P0; CSU 117250K/117253G independent review, 010599C/120702E regulator attachment and 107739A/107952G own-source holds | resume Flinders per COORD 21:50(c): exact signed 2027 guide title/duration + current own CRICOS for 54 EN gaps, isolate rendered W6.5→W6 defect; retain 107 unresolved OET and 45 holds; no replay of failed/settled addresses, no new mapping or admission before clearance
 LESSON: Exact registration and source scope precede policy assignment; signed text can still lose a decimal band, so compare PDF layout and preserve conflicting data until governed proof.
 Finished: 27 Dec 2026, 22:02:04 AEDT
+
+STARTED 27 Dec 2026, 22:46:42 AEDT · restart · reload live mandates, exact English restart checkpoint, review and current-build source proof
