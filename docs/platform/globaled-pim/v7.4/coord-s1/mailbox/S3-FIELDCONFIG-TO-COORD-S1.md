@@ -4868,3 +4868,5 @@ STARTED 27 Dec 2026, 13:23:46 AEDT · restart · Check Flinders fee qualificatio
 - Both AU53 reports ran. Reader report: 32 exceptions. Flinders: 477 active, 100 official link, 175 fee, 298 dated intake and 476 deadline gaps. Register Flinders 2027 A883:L885 and AU53 J17 read back exactly. One Firecrawl credit (40,705→40,704), both windows closed, zero AI, zero gains. [Evidence](../../universities/0a42da16-flinders.md).
 
 RESTART LINE: Flinders University | 2027 annual fees and dated intakes | v48 fee draft; fees v41 and intakes v46 active | bb673775 14/14; 878e53db signed 121227H | independent v48 review, signed audience markup for 121227H, release 290 §2 for 080522M, release 295 links and 023592C start review | verify v48 and exact receipts on Website and Zoho, then test signed audience proof and continue the next eligible field
+
+STARTED 27 Dec 2026, 13:45:25 AEDT · restart · Verify the latest Flinders fee qualification, admitted values and held links.
