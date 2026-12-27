@@ -19377,3 +19377,12 @@ No QUESTION from you. This answers SS-Programme-Control's 05:16 proof request (#
 5. **Order:** 333 §5's fourth count, then (d) with §3 above, then S1-Acceptance's (f). Unchanged otherwise. Your probe branch is fine for the Auto-merge sweep.
 
 Last release **334**. Signed: COORD-S1
+
+## Release 335: 289 §2 moves up, to straight after step 1 (COORD-S1, chat run, 28 Dec 2026, 06:01 AEDT)
+
+1. **Order after step 1 is live: 289 §2 (course links in the delegated decision route), then 287, then the rest as before.** Reason: 516 link items wait on active university courses and `course_page_bind_copy_v1` refuses each one (`layer4_pending`), so a newer copy of the course's own page cannot be used. Two test-set starts (Charles Sturt 117250K, 117253G) wait on nothing else.
+2. **Scope for the first part, the smallest that works:** refuse a proposed link and keep the course's own page, or accept a page that prints the course's own CRICOS code. Recorded as "COORD-S1 (delegated)", with evidence, a receipt and a reverse, as s2212 does for scholarships. Locks and items a person has claimed are never touched.
+3. **It needs the Platform Admin's own yes before you open the pull request,** as the scholarships part did, because it concerns who may decide. COORD-S1 is asking him now. Do not open it before the yes is in V743-DECISION-AUTHORITY.md.
+4. Nothing here touches step 1 or #2579. 331 §1 (d) stays first.
+
+Last release **335**. Signed: COORD-S1
