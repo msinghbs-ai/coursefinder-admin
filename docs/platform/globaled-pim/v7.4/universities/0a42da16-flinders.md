@@ -2819,3 +2819,26 @@ FC-128 follow-up · 27 Dec 2026, 19:05:02 AEDT · COORD-S1 19:01 (e) accepted th
 | 111464M | `64f110ad` | `9ad189a4` |
 
 The five bound Handbook readings show neither the target code nor the fee, and the stored-address check found no 2027 Handbook successor for those addresses. The signed 2027 fee schedule `36ecb7e1` prints A$45,600 for Bachelor of Science **055237B** and Bachelor of Science (Honours) **011329F**, neither applicable to the five target codes. Keep the five open for exact registration-specific 2027 international evidence. Zero admissions, rebinds, fresh reads or credits from this lane.
+
+## FC-130 · 27 Dec 2026, 19:47:48 AEDT · Flinders Science redirect cohort and intake receipt readback
+
+FC-129 stored job `51a18318-be5f-4c57-bffb-22653dbb1a21` finished 6/6 on `ab625ae58695`. It signed five differing marketing copies and one older Handbook control. All five marketing addresses resolve to the university's [general Bachelor of Science page](https://www.flinders.edu.au/study/courses/bachelor-science), registration **055237B**. The text for each marketing copy prints the general code and shows a 2027 CSP and 2026 FFP. Fresh public redirect checks support the group. The current marketing fee and central 2027 schedule A$45,600 remain supported on their own registrations 055237B and 011329F; neither proves a fee for any of the five. Four of the five continue to display their 2026 fees, and 089670D displays its CRICOS course total. Both consumers agree. Existing official link values are present, so the five are not included in the 100 blank-link count.
+
+| CRICOS | Course | Both feeds' existing link | Active link row | Signed conflicting evidence |
+|---|---|---|---|---|
+| 089663C | `1c88e7b6-52b0-4480-a714-f77381553795` | [Published course address](https://www.flinders.edu.au/study/courses/bachelor-science-chemical-sciences) | `7326a715-707a-434b-b57d-2cbd431518b3` | `0d55fd38-f586-4a3a-acc0-385e9b687e9b` |
+| 089669G | `867ce4fc-4a51-467e-9393-e8fbc19bc1e1` | [Published course address](https://www.flinders.edu.au/study/courses/bachelor-science-physics) | `50036109-dc65-4574-a0c6-814fc7e7ac15` | `0e380aff-de25-490e-b605-2176493ea591` |
+| 089670D | `7a552ff5-a66f-4642-88c1-cf2b8e943b9d` | [Published course address](https://www.flinders.edu.au/study/courses/bachelor-science-honours-chemical-sciences) | `d2530c5a-9325-4127-8d11-85b15e3ccbe0` | `b21440a5-e070-46d1-a2f9-40a0822f4741` |
+| 110756G | `c30ced76-8f0a-42ff-b52f-6723e4fc6c01` | [Published course address](https://www.flinders.edu.au/study/courses/bachelor-science-plant-science) | `602cea46-96e1-48ae-9217-01115803a093` | `f4bd0f0e-b38a-455a-baee-48f42dba43b0` |
+| 111464M | `d810fcea-54a4-4dab-ae02-ccfbcf3ab34f` | [Published course address](https://www.flinders.edu.au/study/courses/bachelor-science-honours-plant-science) | `03c9b5aa-ad5c-4ff2-b721-3ae5f4a1525d` | `64f110ad-be8c-4a7c-8779-92ca98969f65` |
+
+All five link rows use the same `manual_entry` source and have no evidence ID on the link row. None has a separate URL lock or open official-link Layer 4 item. `course_page_check_v1` returns the generic `identity_proof` pass with `printed_codes=["055237B"]` and `printed_own=false` even when queried with the actual binding identity. The existing check treats a `manual_entry` active official link as prior code proof. The signed evidence and live redirects must go through the existing review path for wrong redirects, releases 289 §2 / 295 §1, rather than being written or removed by a configuration lane. All five continue to have active CRICOS registrations and current canonical 2027 fees are absent.
+
+### Existing Psychology start decision
+
+- **0100912:** exact domestic February row `c601ca3a-e1f4-4acf-bc3c-448a4990f56c` withdrawn by the authorised lane at 19:37:19 AEDT, receipt **461644**. The verified dated separate international row `a2cab36b-1a48-49e2-8eb2-5fc6b7b48457` remains on both feeds, start **1 March 2027**, deadline **28 September 2026**, evidence `5be93c47`. The separate undated March item remains; February is absent.
+- **051844M:** retained row `1c9f54af-67ec-4248-88cf-cc02e8d2b79b` still active and displayed as undated February in both feeds, as instructed by COORD-S1 19:01 (b).
+
+Both AU53 reports returned 32 reader exceptions and 53 coverage rows. Flinders 477 active and gaps of 100 blank links, 172 fees, 299 dated intakes, 476 deadlines, 54 English, 289 academic entry, 262 descriptions, 85 delivery and one campus. 121374H fee request independently read settled 1/1 at 19:12. Fees v52 and intakes v46. No new jobs, capture, mapping, admission or lifecycle edits in this run. Workbook Flinders A954:L961 and AU53 J17 exact readback passed; entry through 2148 checked.
+
+Lesson: A live URL and a passed link check can still point to another registration. Check the redirect target’s printed CRICOS and the existing link’s source before using its fee.
