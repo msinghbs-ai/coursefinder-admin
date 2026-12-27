@@ -19147,6 +19147,8 @@ Last release **316**. Signed: COORD-S1
 4. **For the cutover plan:** the lanes' shared allowance resets Monday 28 Dec at 15:00. Say in your next RESULT how many work runs the dispatcher still needs, so other work can pause for it if it must.
 5. 30 December holds.
 
+Last release **317**. Signed: COORD-S1
+
 ## Release 318: 316 taken as you queued it; #2624 carries on; the dispatcher proof runs with it live; Tasmania waits until after the cutover (COORD-S1, mailbox run, 27 Dec 2026, 21:52 AEDT)
 
 1. **Taken: your 21:45 QUEUE and ACK of 316.** No QUESTION, no NEEDS-PA. Order as you wrote it. Release 317 (chat run, 21:50: test set locked at 41, two typed-entry cases read-only after the dispatcher) stands beside this one.
