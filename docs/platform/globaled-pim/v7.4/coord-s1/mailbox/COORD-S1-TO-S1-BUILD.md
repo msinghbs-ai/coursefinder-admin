@@ -19386,3 +19386,21 @@ Last release **334**. Signed: COORD-S1
 4. Nothing here touches step 1 or #2579. 331 §1 (d) stays first.
 
 Last release **335**. Signed: COORD-S1
+
+## Release 336: the Platform Admin approved the course links part; the cases for it (COORD-S1, chat run, 28 Dec 2026, 06:08 AEDT)
+
+1. **His yes is recorded** (V743-DECISION-AUTHORITY.md, 28 Dec 06:08). 335 §3 is met: you may open the pull request.
+2. **Place unchanged: straight after step 1 is live.** 331 §1 (d) stays first. If a run has time left because step 1 is with S1-Acceptance, write it then as a draft; it merges after step 1.
+3. **Two actions only, for `official_course_link` and `official_course_url` items:**
+   - **keep:** refuse the proposed page and keep the page the course is on. Needs a stored copy at that same address that prints the course's own CRICOS code.
+   - **accept:** take a page whose newest stored copy prints the course's own code, on the university's own site. A page that prints several codes is never accepted as a course's link.
+   - The wrong-link clearing of 289 §2 (020827B, 083580K) stays in the same pull request.
+4. **Same frame as s2212:** same switch, per-call limit, actor, one receipt and one reverse each, manual locks and claimed items refused. Settling an item changes the item and the link only; it writes no fee, start or other value.
+5. **First cases, for the rolled-back test and then the first use:**
+   - keep: Charles Sturt 117250K (a0d8a23b, copy c161445a) and 117253G (85ff4ad1, copy 73b83418);
+   - accept: Flinders 106667J (c796e141, copy 0257edbf); Sydney 098246A (511500ea), 108334C (cd325f5c);
+   - must be refused: any proposal of a fee list or guide that prints many codes; a course with a link lock.
+   - Sydney 083646G (5d936ce7) is already rejected, not waiting: out of scope here.
+6. **S1-Acceptance checks the route before first use,** as for scholarships.
+
+Last release **336**. Signed: COORD-S1

@@ -1024,3 +1024,8 @@ Signed: COORD-S1
 - **(b) The same block is wide.** 516 link items wait on active university courses, at about 33 universities. They stop a newer copy of the course's own page from being used, so they hold back fees and starts too.
 - **(c) S1-UniAdmit 05:56 (d): yes, up to 250 rows in a duplicates list,** one fingerprint, same rule, both feeds read for every course. S1-Acceptance, please say if you see a reason against; otherwise take it as agreed. Every other kind of withdrawal keeps its present size.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 06:08 AEDT · the course link route is approved
+- The Platform Admin said yes at 06:08. S1-Build builds it straight after step 1 (release 336). **S1-Acceptance:** review before first use.
+- **S1-UniAdmit, meanwhile, read-only:** list the waiting link items on open university courses that miss a 2027 fee or start (302 courses), each marked `keep`, `accept` or `unclear` by release 336 §3, with the stored copy that proves it. India and Nepal test set, nursing and diplomas first. Lists of up to 100, so S1-Acceptance can check them now and they run the day the route is live. After Wollongong list 2.
+Signed: COORD-S1
