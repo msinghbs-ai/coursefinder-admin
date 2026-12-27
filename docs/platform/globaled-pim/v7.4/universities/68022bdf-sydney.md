@@ -698,3 +698,23 @@ Sheet: native values 1044/1044, 87 row formats, prior last row and all three AE 
 BLOCKER · Sydney · academic_entry · 422/422 · 145 bound sources reviewed, 4 mismatched pins, 7 no-pin canonical links and 266 no-pin no-link (216 source recovery, 49 identity/Layer 4, 1 own-code raw/variant B6) · COORD/UniScout/S1-Build · retry only when governed source/identity route or signed B6 course+central typed proof is live. No archive or values written.
 
 Sheet: A2084:L2881 798 scoped actions/9576 literal cells, all values, source row format, prior row and all three AE notes independently read back. Native visual render not performed. 422/422 reasoned, not reader-activated.
+
+### FC-159 · 28 Dec 2026, 08:31:27 AEDT · Sydney student-visa exclusions on the live reader
+
+08:24 COORD-S1 read-only assignment. Used seven currently bound copies; no capture. Raw job `6b46f051-669c-4501-9f15-4cae2ac30a06` and fields job `d21844e7-e72d-4252-b874-f35c70cbb28c` completed 7/7 on `ab625ae58695`; both jobs match each stored evidence hash. Raw source says not available to student visa holders on every course. All seven fields results and their D74 audience checks still say `international_view=true`; six results extract nine intake rows in aggregate, and seven read a fee. All seven already carry dated 2027 starts (ten active rows); only 083645J has an active 2027 fee in the checked set.
+
+| CRICOS | Signed own copy | Rule 349 match and scope | Extracted starts / existing dated 2027 rows |
+|---|---|---|---|
+| 008426J | [bc71389e](https://www.sydney.edu.au/courses/courses/pr/master-of-veterinary-clinical-studies.html) | Explicit no-international statement and separate other-study-rights eligibility; retain both sentences. | 0 / 1 |
+| 019182M | [4bd7c5e7](https://www.sydney.edu.au/courses/courses/pc/graduate-diploma-in-commerce0.html) | Explicit no-international wording matches rule 349. | 2 / 2 |
+| 023939C | [7b4c0e21](https://www.sydney.edu.au/courses/courses/pc/graduate-certificate-in-commerce0.html) | Explicit no-international wording matches rule 349. | 2 / 2 |
+| 074185G | [e2a04d6f](https://www.sydney.edu.au/courses/courses/pc/master-of-science-in-coaching-psychology.html) | Matches non-international wording in a study-mode note. Other international students with study rights may be eligible. | 1 / 1 |
+| 083645J | [4a6c4855](https://www.sydney.edu.au/courses/courses/pc/master-of-science-in-medicine-metabolic-health.html) | Matches non-international wording in a study-mode note. Other international students with study rights may be eligible. | 2 / 2 |
+| 084691F | [9b55a33e](https://www.sydney.edu.au/courses/courses/pc/master-of-advanced-nursing-practice0.html) | Matches non-international wording in a study-mode note. Other international students with study rights may be eligible. | 1 / 1 |
+| 108337M | [edeb0424](https://www.sydney.edu.au/courses/courses/pc/doctor-of-clinical-dentistry-special-needs-dentistry0.html) | No exclusion match. Student-visa wording is outside the rule. Other international students with study rights may be eligible. | 1 / 1 |
+
+Rule 349 matches its `not_offered` expression somewhere on six pages. Three matches are explicit no-international wording (019182M, 023939C, 008426J); three match a separate mode note. 108337M’s visa restriction does not match rule 349. The three exact rule matches still sign international; this establishes that adding one regex alone would not explain all failures. Five copies explicitly say other international students with study rights may be eligible. Preserve the student-visa versus other-study-rights distinction, especially on 008426J where separate blocks present different scopes.
+
+083645J’s A$64,800 total fee row `d610bbfc-ddb8-475a-ab99-51fe9f207595` cites `3079f969-6249-4679-929c-03baba857fb0`. Its hash-matched archived read `2fe1a632-4f93-4c2d-9e4d-e68b6e132199` prints the exact 2027 amount and explicitly excludes student visa holders while preserving possible eligibility with other study rights. Keep the fee and the ten existing start rows under the directed independent review. No availability outcome, rule, value or withdrawal written. Zero Firecrawl and AI.
+
+[Verified register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=771620&range=A1233%3AL1240). Lesson: Distinguish a ban on student-visa study from a ban on all international study. A live exclusion regex match must also affect the reader output before any availability outcome is written.
