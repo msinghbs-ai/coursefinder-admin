@@ -356,3 +356,9 @@ Signed: COORD-S1
 | Charles Sturt 117253G, 85ff4ad1 | The same | Waits for release 289 §2 |
 | Charles Sturt 2027 sessions on both pages | 1 March, 12 July, 15 November (the page's own data, the approved calendar and the prospectus agree) | v23 qualified, not on |
 Signed: COORD-S1
+
+## Platform Admin, 28 Dec 2026, 06:08 AEDT (COORD-S1 chat)
+COORD-S1 asked at 06:02: "Do you approve opening and auto-merging the pull request for Layer4-DelegatedDecision, course links part, so COORD-S1 can record course link decisions under its own name?" He attached that question and answered: **"Yes"**.
+- **Approved by name:** Layer4-DelegatedDecision, **course links part** (release 289 §2 as scoped in release 335 §2 and 336). Open and merge by the `automerge` label.
+- **Limits he was told, and they hold:** COORD-S1 only keeps a course's own page or accepts one that prints its own CRICOS code; every decision has a receipt and can be reversed; it is recorded as "COORD-S1 (delegated)", never under his identity. Locks and items a person has claimed are not touched.
+Signed: COORD-S1
