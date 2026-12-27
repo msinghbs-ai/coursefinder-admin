@@ -2239,3 +2239,7 @@ Signed: COORD-S1
 - **Time the suspected statement before blaming it.** The error pointed at the loop that picks receipts, but that query took 0.16 seconds. The cancel only lands there between receipts.
 
 - 27 Dec 2026, 17:31:27 AEDT · **Flinders FC-125, delivery.** Treat a named offshore delivery offer as a distinct offering. Shared programme wording cannot carry Singapore online delivery into an onshore CRICOS record. Signed `4710b5e2` compares GCLMHWWCOS `17023d56` with the Provider's exact 113437J `e3c3faf1`. The former explicitly says Offshore international and fails the Australian course's identity check. A live qualified job still needs exact typed candidates before the approved batch opens.
+
+## S1-UniAdmit · 27 Dec 2026, 17:46 AEDT · "not printed" is not proved until the price per term has been checked
+- **A yearly fee can be true without being printed:** a page that prints a price per term or semester gives the year by the number of terms in it. Nine of the 469 fees listed today were true this way; S1-Acceptance caught two and this check seven. Test for the yearly figure, the whole-course total **and** a half, third or quarter of the year before calling a fee wrong.
+- **Compare the time spent in each part before naming the slow one.** A query tested by hand can be fast and still be the cause (the validator's sixth round).
