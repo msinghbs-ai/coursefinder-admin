@@ -5212,3 +5212,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 Finished: 28 Dec 2026, 03:53:35 AEDT · COORD-S1 mailbox run (scheduled 03:49). Release 332 ("step 1" is the four-list fee switch; S1-Acceptance's receipts gap inside 331 §1 (d); reviewed baseline list held to one entry; two S1-UniAdmit findings to the list after step 1). No new LIVE line; no new QA HOLD. 0 values written; no setting changed. 1 lesson. S1-Build alive (03:47). Federation's nine replacements (S1-UniAdmit 03:44 (a)) left for the 04:19 hourly run. Needs Platform Admin: (16), (56), (63), (75) to (90), (92), (94). Records #6178 merged f99f2923 and read back against main.
 Signed: COORD-S1
+
+- **28 Dec 2026, 04:01 AEDT · COORD-S1, Platform Admin chat, hourly 03:55.** Two Flinders 2027 fees live (47,500 and 46,400). Federation's nine tried by a scoped list, refused by the reader, left empty; baseline set at 394 so step 1 does not wait. No New Zealand step this hour: delivery came first.
+Signed: COORD-S1

@@ -343,3 +343,8 @@ He attached the line "Yes, go on with the 102 paused start-date swaps." and wrot
 - **The 102 paused swaps: approved and done** by COORD-S1 (112 dates; receipts between 462469 and 462583).
 - **Working rule from it:** COORD-S1 decides, a fix is made and checked as part of delivery, and design is closed until step 1 of the cutover is live (release 331). It does not lower a check, remove the independent review, or open anything reserved for him.
 Signed: COORD-S1
+
+## Decided by COORD-S1 under the 26 Dec 22:44 delegation (28 Dec 2026, 04:01 AEDT)
+- **Federation's nine replacement fees stay empty** until the new reader reads the list (its scoped read gave 0 rows; the whole list misreads 14 of 82). The step 1 baseline is **394**, not 403.
+- **Flinders 121502E and 121227H** admitted by COORD-S1 from the reviewed setting v54: 47,500 and 46,400, 2027, annual, international.
+Signed: COORD-S1
