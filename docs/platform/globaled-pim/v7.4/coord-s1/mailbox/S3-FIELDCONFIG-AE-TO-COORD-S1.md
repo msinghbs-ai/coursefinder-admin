@@ -2548,3 +2548,10 @@ LESSON: An Honours invitation GPA is not a guaranteed entry minimum; explicit pr
 Finished: 27 Dec 2026, 16:57:27 AEDT
 
 STARTED 27 Dec 2026, 17:51:29 AEDT · restart · academic entry only: check fresh acceptance and source decisions, reconcile AU53 and continue exact India, Nepal and global proof.
+
+HANDED-ON 27 Dec 2026, 17:56:28 AEDT · Flinders University · 121290A flag 17679146 done; new six sibling rows to independent acceptance, remaining typed country scope.
+RESULT: Flinders academic entry — 121290A one exact hard aer review flag 17679146 raised; signed quotes both copies, 1 event and retained Dean exception verified. Seven additional exact signed course scopes: 4 zero row own sources B6 held; 2 archaeology 6 cross-award suspect rows, independent review requested; 113437J retained, Singapore offshore exclusion. Native 24 separated scope rows A2125:L2148 288/288 + G6/L6/G17 readback. 53/11,181/5,622 AE broad gaps, Flinders 477/289 broad,292 strict,287 intl broad; no AE module pointer. 0 new AE jobs/capture/credit/AI/admission or activation; 32 fees/intakes reader exceptions not AE.
+NEXT: Flinders AE — new changed signed cohort and independent six-row archaeology review, 43 UNSW and 077675J PASS, B6/CQU proof.
+RESTART LINE: Flinders University | academic entry (India/Nepal/global separate) | v3 4d497265 trial; CQU75/76 drafts; UNSW R300 parked | 121290A flag 17679146 (PASS 17:15, raised under 17:30(e)); current signed c68e3a64 (6/6), 4710b5e2 (2/2); 080524J/085900E sibling-row proof | COORD/S1-Acceptance six archaeology cross-award rows; 43 UNSW CBSE conflicts and 077675J still wait PASS; B6 typed route, CQU R292§5(b) | next fresh Flinders signed cohort since 06:00Z excluding these 8, then highest eligible gap subject to COORD; no repeat flag or direct write
+LESSON: A retained partial row is not full completeness; a shared multi-award source is not authority to apply the sibling degree/duration or offshore eligibility to own CRICOS.
+Finished: 27 Dec 2026, 17:56:28 AEDT
