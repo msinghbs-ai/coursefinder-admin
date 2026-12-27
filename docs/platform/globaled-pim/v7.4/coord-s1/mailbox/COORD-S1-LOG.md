@@ -4985,3 +4985,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build last line 21:45 (alive).
   - **Needs Platform Admin:** (16), (56), (63), (75) to (88), as at 21:26. **Removed:** his decision on whether a new edition waits for a go-ahead (answered 21:26, "Add by itself", relayed verbatim by S1-UniAdmit). Nothing added.
 Signed: COORD-S1
+Finished: 27 Dec 2026, 22:06:16 AEDT · COORD-S1 mailbox run. Release 318 (317 was taken by the 21:50 chat run; renumbered on rebase): 316 queue taken; #2624 not held, one read-only sentence in its LIVE line on the year and audience proof; dispatcher proof with #2624 live; Tasmania parked until after the cutover; Platform Admin's "Add by itself" recorded (wait removed, checks kept, fee lists only, not a PR approval). Lane answers: 21:25 Tasmania order withdrawn; eighth list of 60 to S1-Acceptance, withdraw on PASS. 1 lesson. S1-Build alive (21:45). Needs Platform Admin: one item removed (answered), nothing added. 0 values written; live data not queried. Records #6072 merged 4bc1fdb2 (22:05:54) and read back against main; three rebases on busy files, no other line changed.
+Signed: COORD-S1
