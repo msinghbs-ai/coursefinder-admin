@@ -532,3 +532,11 @@ Sheet L12, AU53 H19 updated and verified.
 - S1-Acceptance 00:13(7) explicitly PASS, COORD-S1 00:24(b). 117557B IELTS default 9769bda3-4e87-44c5-8f9e-09c1b19c1e6d withdrawn receipt **462247**; 088144A d179eefc-1db2-48ab-b06e-9d4d90e832cd withdrawn receipt **462248**, each active and unlocked before; both publish refreshed acknowledged, canonical withdrawn and both Website v3 / Zoho v3 IN English arrays empty. Source ef8bf619-137e-4adc-ab75-4685812eb1c5 exact-current build job 71f072ed; 088144A own code remains unproved, no replacement inferred. No other fields touched.
 
 Sheet L12/AU53 H19 verified; 159/171 covered, 12 gaps.
+
+## S3-FieldConfig-2 · 28 Dec 2026, 01:42 AEDT · Federation fees v26 independent review HOLD
+
+COORD-S1 01:03(a) and 01:24(d). The live plan is fees v25 and intakes v25 on `ab625ae58695`. Draft v26 changes only how the fee pattern finds its own printed year. The intakes digest is identical to v25. Job `4386b959-aa07-45d4-9e5b-1d0d0cfb1fb0` has 39/39 successful results with matching stored hashes, 9 parsed fees and 30 empty. The five golden page values match the expected amounts, including A$38,000 on `2315e80e` and A$41,400 on `7be00d77`.
+
+**Stage 7 fee-basis gate fails.** All 9 fee proof rows say `basis_proved=false` despite the extracted “typical first-year enrolment” wording. The governed `uni_adapter_mapping_qualify_v2` trial ran in a rolled-back transaction, on the original job with `sample_only`. Its fee row rule returned 0 OK, 4 held `fee_basis_unproved`, minimum 5, 0 contradictions, `passed=false`. The aggregate response listed fees because the already-registered fee-schedule route passed (25 bound rows). Pipeline §1a requires the fee row rule to pass for a switch-on. The aggregate schedule pass does not satisfy it.
+
+Live read-back still shows fees v25, intakes v25, v26 draft, and both golden holds active. No activation, golden recheck, withdrawal or fee-list apply. The 12-fee correction remains with S1-UniAdmit once the two holds clear. Preserve the draft and exact signed specimens. Next, prove the fee basis accepted by row qualification on the same exact international page wording and give COORD-S1 the corrected evidence. No new page reads or credits.
