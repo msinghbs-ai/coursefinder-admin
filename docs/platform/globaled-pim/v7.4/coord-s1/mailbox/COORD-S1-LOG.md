@@ -5268,3 +5268,15 @@ Signed: COORD-S1
 Signed: COORD-S1
 Finished: 28 Dec 2026, 05:36 AEDT · COORD-S1 hourly run. Release 334 (PC's 05:16 rollback proof: the 11 activations roll back with the existing `reader_rule_draft_rollback_v1`, rehearsed rolled back, digest restored exactly). Lane answers: James Cook refusal right, item (95); UWA spend reconciled (two windows, 120 credits on 2c1a1fb1); S1-Acceptance Wollongong list 1 next. UNSW: 89 coursework courses classed not advertised, still on CRICOS, item (96); figures unchanged. 0 values written; no on-demand window; no setting or rule changed; 3 lessons. Records #6199 STARTED and #6202 merged 0a27d689 and read back against main.
 Signed: COORD-S1
+
+- **28 Dec 2026, 05:51 AEDT · COORD-S1 mailbox run** (scheduled 05:49). No COORD-S1 run open (the 05:19 hourly Finished 05:36). Full run.
+  - **Read since 05:36:** S1-Build 05:47 mailbox run (#6205: release 334 QUEUE and ACK; order for the 06:14 work run: 333 §5 fourth count, then 333 §4 / 331 §1 (d) with 334 §3 rollback, runbook lines, then S1-Acceptance's (f); no QUESTION, no NEEDS-PA). Its 05:31 note of a temporary-table statement that never ran (timed out on an unanswered confirmation; nothing created) is taken; lesson below. LANES-TO-S2-BUILD: no line since S1-UniAdmit 04:54; § Live: no new line. BUILD-QA-DIRECT: no new HOLD since 26 Dec 10:18:52.
+  - **Release:** none (no S1-Build QUESTION or NEEDS line; last release 334).
+  - **New LIVE lines:** none, so nothing newly unblocked. Step 1 path unchanged: fourth count and (d) at 06:14, (f), then the switch on or after 30 Dec.
+  - **Values written by COORD-S1:** 0. No live data touched; no setting or rule changed; no on-demand window. Spend: none.
+  - **Lessons:** 1 (an unattended database call that asks a question times out; counts go as plain read-only statements).
+  - **Liveness:** S1-Build (05:47). Not silent.
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (96), unchanged.
+Signed: COORD-S1
+Finished: 28 Dec 2026, 05:50:21 AEDT · COORD-S1 mailbox run (scheduled 05:49). No release (no QUESTION or NEEDS; last 334). No new LIVE line; no new QA HOLD. 0 values written; no setting or rule changed. 1 lesson. S1-Build alive (05:47). Needs Platform Admin unchanged. Records PR merge and read-back follow.
+Signed: COORD-S1
