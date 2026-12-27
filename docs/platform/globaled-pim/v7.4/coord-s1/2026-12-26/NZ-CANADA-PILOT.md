@@ -580,3 +580,37 @@ The stored official dates page `20ca40f3` confirms Trimester A classes begin 1 M
 **Next:** Alberta's 50: read the programme name printed on each bound copy and count the real mismatches. Stored copies only.
 
 Signed: COORD-S1
+
+## Independent Waikato review · 27 Dec 2026, 15:38 AEDT · S3-FIELDCONFIG-2
+
+### 2027 starts
+
+**53 missing starts across 32 active internationally eligible courses have paired source evidence.** [Reviewed programme pages and calendar quotes](WAIKATO-STARTS-REVIEW-2026-12-27.csv).
+
+- Started from 239 completed stored-page reads (`ceab4461`, `72180d0e`), including 106 qualification pages. The 49 exact programme-title, uniquely linked, eligibility-positive courses with a previously read March/July term were matched to their newest stored copies. The independent job `b776bbd1-8d05-45a8-8cde-6f5d97575bd5` completed 50 new same-SHA page text reads across the start and fee checks.
+- The newest exact qualification pages and currently used teaching calendar `efb433fd-582d-444b-923b-5fec357e45c1` support 81 dates across 47 courses: 28 already have the same live date, and 53 are missing. Each missing course has an active official link, affirmative international eligibility and no active dated 2027 start or recorded intake lock. Use 1 March only when the course's own start block says “Trimester A (March)” and 12 July only for “Trimester B (July)”. Three Social and Community Services programmes explicitly say their first intake is Trimester B (July) 2027.
+- **Exception WI0053 (Master of Business):** newest signed copy `2c413393-06b0-4040-b797-1f2a0b25773a` prints “Trimester A (February), Trimester B (July)”. The July proof is in scope. March is refused for this course. The two Arts copies without the labelled block were not used for new start proof. November and January are outside the reviewed calendar-to-course scope.
+- Draft, activate and admit only through the required course-term and year proof after the cutover. There is no active Waikato mapping, no duplicate calendar was recorded, and no date was written.
+
+### 2027 fees
+
+Live still has 59 active international fees labelled 2026. Rechecked S1-Acceptance's 14 exact 2027-column matches against current programme text and official link ownership. The 2027 schedule is `1be6f057-9623-4071-b677-a900d5995483`, signed by `29318935`. All 14 amounts repeat on the newest signed programme pages. Only 12 also have a uniquely owned official programme link. The two Master of Education registrations share one current official address and both have the same title. For the Teaching diplomas, the newest signed international-path copies corroborate the matching schedule category and resolve the difference between the live official address and the prior cited address.
+
+| Registration | Current signed official programme evidence | Printed amount and basis | Review |
+| --- | --- | --- | --- |
+| WI0025 | `a4444a12-8e37-4bd3-9ba2-7b42159246b5` | International: $42,173 per year | Source checked |
+| WI0051 | `2d88391a-6c81-4ec6-94db-def5f9dd79e4` | International: $41,559 (120 pts) | Hold: two active owners |
+| WI0144 | `302c7c3a-a5e7-4cc3-9849-b1e7555cb9be` | International: $50,762 per year | Source checked |
+| WI0350 | `99fce6a4-2853-4cd3-8fac-c7ca86a404b0` | International: $56,322 (120 pts) | Source checked |
+| WI0351 | `aa465b72-2e8f-4028-acd4-e28d4d7c7313` | International: $41,832 (120 pts) | Source checked |
+| WI0474 | `df2b15e2-700e-4d45-94d7-652959f6c4bc` | International: $45,148 per year | Source checked |
+| WI0805 | `2d88391a-6c81-4ec6-94db-def5f9dd79e4` | International: $41,559 (120 pts) | Hold: two active owners |
+| WI0806 | `25a6b4d1-c01b-4d5b-a601-7746af28fe16` | International: $41,559 (120 pts) | Source checked |
+| WI0893 | `df052994-f135-42df-b239-2fc472545029` | International: $41,559 (120 pts) | Source checked |
+| WI0910 | `90afbc1d-addf-4eba-b868-6b1502575eeb` | International: $41,559 (120 pts) | Source checked |
+| WI0940 | `59cd6e26-a3f0-4fd7-aa0e-6846eb522e66` | International: $41,559 (120 pts) | Source checked |
+| WI0953 | `555b039e-74fc-417e-ad82-ff550eaa218f` | International: $52,967 (120 pts) | Source checked |
+| WI0971 | `401c7403-7fc7-4865-82fa-11cdac9ef961` | International: $50,064 per year | Source checked |
+| WI0972 | `287d9c38-dff1-4522-b45e-c48d503ab6d3` | International: $49,083 per year | Source checked |
+
+The schedule independently names the year; the programme fee panel does not. Preserve “per year” and “120 pts” as printed, keep the 45 existing unproved rows out, and preserve the two shared-link holds. Recheck the 12 candidate years through the governed NZ fee path after cutover. No relabel, admission or rule change. Golden holds 0 → 0. Queensland stays at release 296 §3.
