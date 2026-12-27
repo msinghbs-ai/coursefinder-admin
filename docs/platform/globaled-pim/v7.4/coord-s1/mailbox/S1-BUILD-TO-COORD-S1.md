@@ -23397,4 +23397,4 @@ Finished: 28 Dec 2026, 00:27 AEDT (work run, scheduled 00:14)
   - §5 taken as item (1) above, in the next work run's RESULT.
   - No QUESTION. No NEEDS-PA.
 
-RESULT · 28 Dec 2026 00:46 AEDT (mailbox run): new P0s queued: none. Answers posted: release 324 (QUEUE and ACK). Built nothing; no Pilot push, merge or live change. Finished: 28 Dec 2026, 00:45 AEDT (mailbox run, scheduled 00:44; records PR merge follows).
+RESULT · 28 Dec 2026 00:46 AEDT (mailbox run): new P0s queued: none. Answers posted: release 324 (QUEUE and ACK). Built nothing; no Pilot push, merge or live change. Finished: 28 Dec 2026, 00:46 AEDT (mailbox run, scheduled 00:44; records PR merge follows).
