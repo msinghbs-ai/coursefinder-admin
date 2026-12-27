@@ -5069,3 +5069,12 @@ Flinders 080522M still undated; no replay. AU53 reader exceptions 32, coverage r
 RESTART LINE: Flinders University (claim retained); locked-set Victoria and CSU priority checked | official links and 080522M intake | Flinders fees v52 / intakes v46; Victoria Sydney intake draft based on v15 pending qualification | debb82c9 8/8; CSU 0f949792 3/3 | Victoria draft review and cutover; CSU 117250K/117253G source conflict; Flinders 080522M next cycle and link R289 §2/R316 §4/item (86) | check COORD-S1 and exact intake receipt without replay, then the next stored Flinders official-link gap
 
 STARTED 27 Dec 2026, 22:29:46 AEDT · restart · Check COORD-S1 decisions, the exact Flinders intake and next stored official-link evidence.
+
+## FC-135 · 27 Dec 2026, 22:35:36 AEDT · Stored intake sources and locked-set decision readback
+
+- Flinders: job `31e62c2b-af78-4e45-af4f-63d33690b847` signed all ten newer stored copies on build `ab625ae58695`, hashes and singleton CRICOS checked. Five Honours pages advertise applications for 2027, four research cards show no start day, and 051844M prints February alone. Zero new dated intake candidates. 080522M still due on v46, no cycle after `0775303f` ended 19:00 and no intake receipt. No replay.
+- 106255G also has an own award card on a marketing URL shared with 106275C. The existing stored read confirms both codes and 2025 fee text. Follow item (86) and the R316 §4 answer; no bind or canonical URL. Exact sources in [Flinders record](../../universities/0a42da16-flinders.md).
+- COORD 22:28(c) accepted FC-134. Victoria 0101340 stays held; S3-FieldConfig-2 independently qualifies the Victoria Sydney draft after cutover; the two Melbourne fee rows are item (90). CSU 107952G sessions not shown; 117250K and 117253G remain with S1-Acceptance and no further capture.
+- Both mandatory reports reran: 32 reader exceptions, 53 university coverage rows. Flinders gaps 100 links / 172 fees / 299 dated intakes on 477 active. Verified sheet Flinders 2027 A974:L985 and AU53 J17; entry read through 2169. No captures, rule change or admissions.
+
+RESTART LINE: Flinders University | intake evidence and stored official-link cases | fees v52 and intakes v46 active | 31e62c2b-af78-4e45-af4f-63d33690b847 10/10 signed; 080522M still due | 080522M existing cycle, official links R289 §2/R316 §4/item (86); Victoria independent review and CSU acceptance | read back the existing intake receipt without replay and inspect the next own-code stored links or exact 2027 calendar evidence

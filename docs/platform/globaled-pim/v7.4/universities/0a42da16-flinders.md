@@ -3050,3 +3050,34 @@ RESTART LINE: Flinders University (claim retained); locked-set Victoria and CSU 
 Applied COORD-S1's 21:50 own-code priority to active international Flinders courses with no active dated 2027 start, a current bound copy, and a latest hash-matched `fields_v1` result on confirmed build `ab625ae58695` whose CRICOS output is an exact singleton. This narrower screen returned **88 courses**. **86** have a successful reading of the international view. Of those, **85** carry no 2027 start in that reading and **one** reports a dated start. Two did not pass the successful international-view screen. These counts classify existing results and do not record an absence at source.
 
 The one typed date is the already known **080522M**, 8 February 2027, exact copy `5bc6c96e` and job `74da72c7`. The same copy remains due under intakes v46. There has been no new Flinders cycle since the 18:54 AEDT cycle start and no new intake write for that course. The active row and Website v3 and Zoho v3 remain February undated. Follow the next Flinders cycle without replay, per S1-UniAdmit 21:09(d). Fees v52 and intakes v46, zero golden holds. The five Science link holds await the sanctioned clear route. No new page reads, credits or writes.
+
+## FC-135 · 27 Dec 2026, 22:35:36 AEDT · Flinders newer stored intake evidence
+
+Own-host index scan found 15 singleton-key matches among undated intake gaps using marketing and 2027 Handbook addresses. For four keys a current typed result already exists: 0101527, 020070J and 106263G `no_match`, and 023592C March/July month labels with generated dates, an existing hold. 110754J's indexed copy predates its current binding so it was excluded. Ten newer, different-byte stored copies lacked a current signed text match for their hashes and were read once. `31e62c2b-af78-4e45-af4f-63d33690b847` completed 10/10 on `ab625ae58695` with exact SHA and singleton CRICOS for each. Estimated US$0.005 for the container, zero captures or AI. 
+
+| CRICOS | Exact stored evidence | Start-date finding |
+|---|---|---|
+| 0101593 | `d8b3a2d6-db09-42cb-b048-6d88aeee63f0` | Page prints applications for 2027 are open, with no teaching day. |
+| 011339D | `20ebb5a3-280b-430f-8c6f-cff7f7de5e71` | Exact research course card prints an older-fee year and no 2027 teaching day. |
+| 011854G | `7e9c0a1e-5c2a-41cf-99f2-3f8c99da111b` | Page prints applications for 2027 are open, with no teaching day. |
+| 022482F | `5eff4f5d-9437-4922-b70d-52b3b893f950` | Exact research course card prints an older-fee year and no 2027 teaching day. |
+| 031353G | `12b8b0f1-ddc3-48d0-926c-a37650637bab` | Page prints applications for 2027 are open, with no teaching day. |
+| 051844M | `b36b5a6f-f1d3-4374-a2a2-547c0530f5a8` | International card prints February without a day; 2027 labels its A$49,600 annual fee. Existing international fee already matches. |
+| 058780K | `3285216d-0486-4a53-9a95-fbf1bec50eef` | Exact research course card prints an older-fee year and no 2027 teaching day. |
+| 093037F | `38c769cc-c475-4925-8af9-cd17d8cc7c0d` | Page prints applications for 2027 are open, with no teaching day. |
+| 093039D | `206d6e9f-b994-494c-883b-c8577b5829a4` | Page prints applications for 2027 are open, with no teaching day. |
+| 106282D | `5280564b-7c9c-4c35-9f86-ac8804afe492` | Exact research course card prints an older-fee year and no 2027 teaching day. |
+
+051844M's February remains month-only and its existing 2027 annual fee of A$49,600 matches the card. 093037F has no active 2027 international fee and no exact row match in the signed central fee copies searched; navigation to generic international fees is not course-level proof. These findings do not settle dates that may be printed in a separate official source.
+
+080522M: independently checked bound source `5bc6c96e-ab30-4169-8fd1-cc3a04494285`, v46 `read_due_v1=switched_on_after_read`, latest proof job `74da72c7`. Latest Flinders cycle `0775303f` ended 19:00 AEDT with no later cycle or canonical intake receipt. February row `76f82414` is still undated and no replay was made.
+
+106255G: own card on [the public Education research page](https://www.flinders.edu.au/study/courses/doctor-philosophy-phd-education) prints exact 106255G and lists four years, but the same source contains the separate 106275C card. Copy `47563b58-8ce5-4ea8-a1d1-5386f2b9986c`, existing signed text `c0aebbd3-53f8-4c95-ac04-f4fd71734db7` on its historical build. The index agrees on both codes. No pending new bind, no active official URL, and no value from its 2025 price. R316 §4 confirms the existing shared-page route cannot bind it. Use item (86) if exact card attachment is made available.
+
+COORD 22:28(c) accepted FC-134 and owns Victoria fee item (90). Victoria Sydney draft assigned to S3-FieldConfig-2 after cutover. CSU 117250K and 117253G await independent review and no further capture; 107952G's own page does not show sessions.
+
+Both mandatory reports ran (32 reader exceptions and 53 provider rows); Flinders 477 active, gaps 100 links, 172 fees, 299 dated intakes, 476 deadlines, 54 English, 289 entry, 262 descriptions, 85 delivery, one campus and no duration. No admissions. Flinders 2027 A974:L985, AU53 J17 exact readback; entry checked through row 2169.
+
+Lesson: Check the label beside a date or year. Applications open for 2027 and a 2027 fee do not establish the course’s teaching start.
+
+RESTART LINE: Flinders University | intake evidence and stored official-link cases | fees v52 and intakes v46 active | 31e62c2b-af78-4e45-af4f-63d33690b847 10/10 signed; 080522M still due | 080522M existing cycle, official links R289 §2/R316 §4/item (86); Victoria independent review and CSU acceptance | read back the existing intake receipt without replay and inspect the next own-code stored links or exact 2027 calendar evidence
