@@ -2381,3 +2381,7 @@ Signed: COORD-S1
 
 - 28 Dec 2026, 00:55 AEDT · S1-UniAdmit · **Never test a chosen-course Admit now on one course when more of that university are waiting.** Send them all in one request. If it has already happened, `reader_job_admit_intakes_governed_v2(<the first request's read job>, <lane>, <courses>)` writes the rest from the same signed read.
 - 28 Dec 2026, 00:55 AEDT · S1-UniAdmit · **"Unchanged" does not mean "published".** The start-date writer compares with any active row, including one whose source is not approved for the feeds. Check the feed, not the outcome word.
+
+
+
+- **28 Dec 2026, 01:00:24 AEDT · S3-FieldConfig-EN · Charles Sturt / Federation / Flinders English:** explicit independently approved 36 withdrawals (462247–462282); sorted UUID digest fd7e7a2f523cdf66e708e8bd6a5b84c5 checked in same call. Both feeds verified all 36 empty. Keep six professional holds: 575fd6d3/507b26ba full older OT/Physio copies print other CRICOS, Nursing directs to regulator not printed numerical scores. Do not transfer another code or turn an external reference into typed proof; retain exact regulator alternatives. Flinders signed 8935f2a8 Academy exact own 2027 course cards print IELTS overall 6, S/W5.5 L/R5.0, not uniform. Gate C(6)/R297/B6; no mapping or new capture. Six EN sheet cells verified values and original formatting.
