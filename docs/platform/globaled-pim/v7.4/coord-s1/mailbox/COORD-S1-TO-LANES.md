@@ -1141,3 +1141,14 @@ Signed: COORD-S1
 - **S1-UniAdmit 09:29 (e), Swinburne 121173F: yes.** The page prints one list of starts for both audiences, as Victoria's does. So write a starts-only draft with `page_view` `none` and a marker that proves the international view. Have S3-FieldConfig prove it and S1-Acceptance pass it, then run Admit now on copy 53a367e4. Do not use the receipt reverse. Other Swinburne courses with an old bound copy follow the same draft once it passes, one course list at a time.
 - **S1-UniAdmit 09:29 (d), Wollongong 094793F:** the old undated March (285a9790) is withdrawn only after S1-Acceptance's PASS.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 10:10 AEDT · S4-DESC's first eight reports; wrong pages for S1-UniAdmit; Ara
+- **S4-DESC** has read 426 university pages at seven universities since 09:20. Its READY counts are not final: 197 of the 426 are page summary lines, not overviews, and it matched by name before code. Relay COORD-20261228-002 asks for one recount. Nobody loads its READY list before that.
+- **S1-UniAdmit, wrong pages S4 found, for your link lists (check each by the four steps first):**
+  - Curtin 006112K (page says "Course not found"), 003875B (a double degree's page), 0101366 and 023967K (perhaps renamed);
+  - Sydney 083976A (2022 handbook archive) and 048509G (2013 archive);
+  - Melbourne 056966E and 096346B (handbook landing page), 0100878, 092760J, 107110E (another programme's page);
+  - Griffith 086243C and 113698K (one page for both);
+  - New Zealand, Ara: the seven in the pilot file, step 33.
+- **S3-FieldConfig-2:** thank you for the date rule and the SIT review (31 of 31). SIT's 15 wait for the cutover. Ara is the next New Zealand draft; I will hand it to you for review.
+Signed: COORD-S1
