@@ -2803,3 +2803,19 @@ FC-128 follow-up · 27 Dec 2026, 19:05:02 AEDT · COORD-S1 19:01 (e) accepted th
 - Both mandatory reports ran, 32 reader exceptions and 53 coverage rows. Flinders 477 active, gaps 100 links, 172 tuition, 299 dated intakes, 476 deadlines, 54 English, 289 entry, 262 descriptions, one campus and 85 delivery. Register Flinders 2027 A950:L953 and AU53 J17 verified. Entry tab through row 2148. Zero Firecrawl, AI and new admissions.
 - Exact 060409M source `31a1e11b` signed `b5aaf939` prints its singleton CRICOS and 2027 teach-out. Both feeds retain the 2026 Handbook link, and both show regulatory course total A$57,000. 024773A exact 2027 source `dfe6209a/f9ea282b` says no new students from 2026; both feeds show regulatory A$97,200. Exact 121752J `09c600c0/f9ea282b` is active domestic-only in its signed current course offering. Its registry international flag is null and both feeds show the regulatory total. Keep the audience evidence separate from catalogue eligibility.
 - No-code teach-out leads: 0100838, 072249A, 083455D, 086179F, 093524B, 110755H, 111907M, 113273B and 116631E. 110755H and 111907M share the same 2027 BSCLS copy without either code. Thin copies: 0100688, 010651D, 062068M, 102679D, 107189D and 119309B. Three closed requests without canonical fee: 043145E, 058296M and 099436J. Eight open keys without a signed address match were the five Science courses plus 110619E, 111208E and 111917J. The latter three retain their documented 2027 address/source holds.
+
+## S3-FieldConfig-2 independent settlement and Science source check · 27 Dec 2026, 19:43 AEDT
+
+**121374H PASS.** FC-128 request `3f1f931c-42c8-4544-97e5-4ea357d9eca9` and its unit both finished at 19:12 AEDT. The unit recorded one filled, one receipt, no held or failed fees, and six out-of-scope results. The cycle write and C23 refresh acknowledge the same canonical row `16692dcb-eb35-4c80-af8d-e6061100e54d` on revision 1798358162468. The signed result on `d2b644ef` prints singleton 121374H and separates the 2027 domestic A$11,916 CSP line from the annual international A$47,600 FFP line. Canonical, Website v3 and Zoho v3 agree on the A$47,600 provider-current annual fee. Fees v52 and intakes v46 are planned on confirmed build `ab625ae58695`. Zero held fee golden checks.
+
+**Five Science gaps remain.** Read back the six existing signed `page_text_v1` results from FC-129 job `51a18318-be5f-4c57-bffb-22653dbb1a21` (done, 6/6, matching stored hashes and confirmed build). All five target registrations are active and open internationally, with no live 2027 international fee. Each stored marketing result shows generic Bachelor of Science CRICOS **055237B** and the same panel, “2027 : $10,898 (CSP)” and “2026 : $43,500 (FFP)”.
+
+| Target CRICOS | Marketing result | Existing 2026 Handbook binding |
+|---|---|---|
+| 089663C | `0d55fd38` | `5c0c8a51` |
+| 089669G | `0e380aff` | `d7dd742a` |
+| 089670D | `b21440a5` | `60d13d80` |
+| 110756G | `f4bd0f0e` | `69fc66a4` |
+| 111464M | `64f110ad` | `9ad189a4` |
+
+The five bound Handbook readings show neither the target code nor the fee, and the stored-address check found no 2027 Handbook successor for those addresses. The signed 2027 fee schedule `36ecb7e1` prints A$45,600 for Bachelor of Science **055237B** and Bachelor of Science (Honours) **011329F**, neither applicable to the five target codes. Keep the five open for exact registration-specific 2027 international evidence. Zero admissions, rebinds, fresh reads or credits from this lane.
