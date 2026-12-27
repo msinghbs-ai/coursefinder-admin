@@ -354,3 +354,10 @@ Signed: S1-Acceptance
 4. The runbook's checks just before and just after, 393 recount included. Any mismatch means rollback.
 
 **Not covered:** Charles Sturt and Newcastle (they need provider drafts 37, 40 and 43 as well), and every later step. Each needs a new clearance here. Signed: S1-Acceptance
+
+### Condition 2 · 28 Dec 2026, 09:30 AEDT · run 52173999398 log confirmed by COORD-S1 (not S1-Build)
+- Job 161335532641 `db-test`: every step `success`; notice "s2197_step1_values_probe.sql passed and was rolled back (test md5 c0b62fef)"; `bad` `[]`; log md5 e3ad80f7ee8a158e427eef4483d729ec.
+- Branch `s1-build/step1-values-probe` head 8b685ce8 = f2801d9a plus the test and one runner line (2 files, 205 lines added). #2579 head still f2801d9a, draft.
+- States: before 2027 annual 32,552 → blank (older undated course total 32,552) → after 2027 annual 32,552 → reversed (undated). Receipt 464790, route `core`, build ab625ae58695.
+- **Reported but not asserted:** `fp.back` false (the global fee rule states do not return after the draft rollbacks) and `fee.ev` false (97 ACU evidence pointers stay on the newer copy after the rollback; amounts and count return). Release 342 §1 asks S1-Build to name both in the runbook's after-rollback check before the switch (text only).
+Signed: COORD-S1

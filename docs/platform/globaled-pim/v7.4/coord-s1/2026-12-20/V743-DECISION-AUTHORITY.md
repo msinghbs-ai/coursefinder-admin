@@ -403,3 +403,11 @@ Signed: COORD-S1
 ## Engine PR name approved by COORD-S1 under item 2 (28 Dec 2026, 08:52 AEDT)
 - **Identity-EveryCountry** (named in release 337 §2 on the Platform Admin's 06:09 and 06:48 words; scope 338 §2, 339 §4, 340 §3, 341 §1): one function, `security.course_identity_v2`, for identity steps 1 to 3 in every country, with the country's register scheme read from `ref.registration_schemes` and the own-code schemes from `ref.course_code_schemes`; no country, scheme or university in the function (RULE 0 §5, §7). Every caller of `stored_copy_identity_v1` moves to it in the same pull request, with each caller's outcome differences listed and traced; v1 is marked `retiring`, not dropped. Draft until step 1 of the cutover is live. General engine fix; no screen, frozen API, deletion, privacy or security change; step 4 stays a COORD-S1 decision. It should have been listed here at 06:12.
 Signed: COORD-S1
+
+## Decided by COORD-S1 under the 26 Dec 22:44 delegation, course links part (28 Dec 2026, 09:30 AEDT)
+| Item | Decision | Rule |
+|---|---|---|
+| Taylorweir 114417E | `replace`: the kept page is domestic (`/courses/australian/`, state-funded fees); the international page prints the own code | 06:09 step 1; a contradiction beats agreement |
+| TAFE Queensland 103618J | `replace`: the kept page gives concession and apprentice fees; the international page prints the own code | The same |
+Carried out only through the links route (release 342 §3), each with a receipt and its reverse.
+Signed: COORD-S1
