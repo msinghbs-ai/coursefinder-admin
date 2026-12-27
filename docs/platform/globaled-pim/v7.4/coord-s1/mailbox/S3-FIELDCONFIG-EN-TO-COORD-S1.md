@@ -2135,3 +2135,5 @@ NEXT: F1 VU/CQU withdrawal receipts and six CQU row decision; Flinders P0 indepe
 RESTART LINE: Flinders | English | none | existing aa5534c6 / 63b12883 | S1-Acceptance four defaults/OET scope; COORD seven EN withdrawals; Federation release 290 §3 key or RULE 0 §4 plus BC2 onshore | no replay, check receipts and changed evidence, then resume Federation and board order.
 LESSON: A course counted as covered can contain a lower default despite a named exception. Inspect each retained row/test against the cited policy, verify programme/audience and exemption scope, then independent decision; do not refill by hand.
 Finished: 27 Dec 2026, 11:59:10 AEDT
+
+STARTED 27 Dec 2026, 12:53:26 AEDT · restart · English only: read fresh mandates, restart line, coordinator and lane status; verify priority F1 receipts and next proven or held English cohort.
