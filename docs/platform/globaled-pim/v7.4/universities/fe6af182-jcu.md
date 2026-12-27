@@ -880,3 +880,22 @@ The [university’s international coursework deadline page](https://www.jcu.edu.
 The existing central term reader returned zero rows for each regional label on the full signed source. It needs start and deadline labels in one block. The published intake has a single `application_deadline` and lacks the regional discriminator. Do not choose earliest/latest as a universal date, equate a campus to applicant region, or equate Study Period and Semester without an approved crosswalk. Forty-seven courses have 119 active dated 2027 rows with no deadline; the register identifies this review cohort without claiming this table applies to every row. Other JCU deadline work continues on exact course sources.
 
 After re-running both SQLs: AU53 31 reader exceptions, JCU 129 active / 10 link gaps / 59 fee gaps / 82 dated-start gaps / 129 deadline gaps. Gain independently verified from COORD-S1's FC-157 work: one course and six rows. This pass added no admissions or captures. [Verified register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A466%3AL519).
+
+### FC-160 · 28 Dec 2026, 08:57:32 AEDT · course-level delivery and published read-back
+
+Both mandatory reports ran before and after. Across AU53 there are 31 reader-status exceptions. James Cook has 129 active courses, fees v19 older build, intakes v21 current, 10 link gaps, 59 fee gaps, 82 dated-intake gaps and 129 deadline gaps. The current fee register covers the 59 held keys; no existing portable signed 2027 fee candidate matches those missing course keys by `identity.course_ids` or their exact source code. No capture or admission was attempted.
+
+**All 75 courses with `catalogue.courses.delivery_mode` blank** have at least one campus relationship and those rows record `on_campus`. `website_v3_course` and `zoho_v3_course` returned a published item and `delivery_modes: [on_campus]` for every exact code (75/75 on each). The 75 are a course-level catalogue gap. The public feeds are already showing a campus mode for them. No course-level value was copied from campus metadata.
+
+**Signed sample:** 11 gap courses and two retained controls. Current build `ab625ae58695` signed matching hashes on all 13 in fields jobs `263d9025-d209-4aee-9584-d2126587ce5f` and reuse `e6c46b81-0443-415c-90cc-8e57c3165e7f`; text jobs `a5274298-ef7d-4100-852b-3512fa005f02` and reuse `f6edf78a-bc52-4467-a499-337bb4c5c832`. All 13 had the exact code and an international fields view.
+- 013247C `4ccecb2f`: reader emits online; the Location block names Townsville, Cairns and an offshore-only online option. Its onshore campus offering must be preserved.
+- 102256E `8d1008fa`: reader emits online; the Location block names Cairns and Brisbane, while the narrative requires an extra online subject in some study periods. This is not independent proof of an online degree.
+- 027615B `b77f488c`: reader emits on-campus and online, omitting the attendance condition in the signed offshore wording. The standalone helper also reduces that wording to its two-mode enum.
+- 026849C, 026853G, 031833B, 040170F and 086285D include separate offshore qualification wording. 017881M, 028993A and 085453A corroborate the sampled campus results. 0101080 and 0101385 are retained controls. The live standalone helper also returns online for the signed online-application navigation sentence, so a page-wide wording match is an invalid negative control.
+- No typed delivery proof in the sampled proof rows. No delivery rule keys/provider wording were available from the checked existing configuration, and the B6 on-demand delivery writer remains unavailable. No saved draft, live configuration or course or campus value mutation.
+
+**031833B verification:** six active 2027 starts remain present and both v3 feeds independently show all six with the exact current international URL. The evidence binding is the exact marketing copy `ef774fd0`; the canonical raw URL still names the 2026 handbook. The previously admitted intake rows were not replayed. No separate canonical official link gain is inferred.
+
+James Cook 2027 rows 520–595 record the 75 exact dispositions and lesson. AU53 row 48 mirrors the split. Zero Firecrawl, zero AI and zero admissions in this pass.
+
+Lesson: Check the course-level field and both consumers separately. Keep offshore eligibility, required online subjects and on-campus attendance attached to the source offering.
