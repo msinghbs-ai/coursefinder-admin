@@ -2438,3 +2438,7 @@ Read back the exact canonical rows and both consumer views after a withdrawal. A
 - 28 Dec 2026, 03:30 AEDT · COORD-S1 · **A date that is out by exactly one day on every session points at the capture, not the university.** Charles Sturt's course cards show Sunday dates where the calendar shows the Monday. Read the stored page's raw source for the value behind the date (a time zone shift in rendering moves every date back one day) before choosing the page or the calendar.
 - 28 Dec 2026, 03:30 AEDT · COORD-S1 · **"Admit now" uses the active mapping, not a draft.** A value proved by an unsaved draft (Flinders 121502E, FC-145) is not ready for Admit now; order the review and switch first, then Admit now for those courses only.
 - 28 Dec 2026, 03:30 AEDT · COORD-S1 · **A lane that rewrites one status comment can look silent in the mailbox.** S2-Build-UI checked every 30 minutes but posted only on change; read the status comment it names before noting a lane as silent.
+
+## FC-146 · 28 Dec 2026, 03:32:14 AEDT · Melbourne intake year and session proof
+
+Melbourne: require the explicit international offering year and the separately printed start month before using the approved calendar. A deadline that follows the proposed start cannot establish its year. 096347A, 096348M and 096349K have September 2027 application deadlines beside an undated March intake, which cannot establish the March 2027 start. Compare the scoped positive cases and unchanged 058838G in `235e1e51` and `5e259dfc`.
