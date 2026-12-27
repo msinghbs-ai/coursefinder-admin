@@ -840,3 +840,5 @@ CORRECTION 28 Dec 2026, 07:36 AEDT · Southern Cross 022342G must refuse under A
 STARTED 28 Dec 2026, 08:39 AEDT · restart · Check the Australian holds and independently review Southern Institute of Technology starts v2, without switching it on.
 
 HOLD 28 Dec 2026, 08:42 AEDT · SIT starts v2, COORD-S1 08:05. Original jobs carry v1; exact v2 job f146fcf3 re-read 48 stored pages, 48 signed, 76 dates. Exact title first and catalogue-level fallback only when omitted gives 36 active international-eligible courses, 59 distinct candidate dates, none live. Seven pages unresolved, nursing duplicate and two eligibility flags unset. Explicit levels prevent Cookery/Music/Audio Engineering false matches. All 76 typed date-in-quote checks false; the six padded/unpadded date masks reproduce every quote read-only, and campus is blank. No live setting change, switch or admission. Golden holds 0 → 0, no capture or AI.
+
+STARTED 28 Dec 2026, 09:38 AEDT · restart · Prove the SIT provider date formats and independently review v3 for the 15 named international offerings.
