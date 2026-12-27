@@ -2416,3 +2416,9 @@ Read back the exact canonical rows and both consumer views after a withdrawal. A
 
 - **28 Dec 2026 · COORD-S1 · A wrong live link held by a Layer 4 item is fixed by the person, not around them.** Sydney's three links point to other courses, but each has a pending or rejected Layer 4 item, so Admit now held all three. The right move is to put the item numbers and the evidence (which page prints the course's own code) in front of the Platform Admin, not to look for another route.
 - **28 Dec 2026 · COORD-S1 · A closure in one stream is not a closure of the course.** Sydney 093744A stops new applications in one stream only. Hold that stream; leave the registration alone unless the university's own international page closes all of it.
+
+## FC-144 · 28 Dec 2026, 02:29:09 AEDT · Charles Sturt, Flinders and Charles Darwin
+
+- CSU: a calendar-derived session needs an explicit course-level year_context. Keep the exact session wording as the offering proof and use the approved teaching calendar for dates. Compare stored-copy jobs `bb6313c1` and `1895263b`. Retain the old pins as negative controls.
+- Flinders: a related single-award page cannot supply the combined award's official link. For 074808C, 074796B and 079416A, require the combined award's own international registration.
+- CDU: a positive fee reader proof can still fail the writer's level band. Check the proof reason when both feeds keep the prior year. For 107364E, `9867fe3c` returns `FEE_OUTSIDE_LEVEL_BAND`.
