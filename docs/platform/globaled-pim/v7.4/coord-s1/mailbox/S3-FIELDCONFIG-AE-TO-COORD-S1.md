@@ -2609,3 +2609,5 @@ NEXT: CQU current 2027 own handbook applicability and exact Federation/CSU outst
 RESTART LINE: AU53 locked set | AE India/Nepal/global | no new mapping during cutover; CQU75/76 and Flinders v3 held | VU b9e4018f/10e2b106/e751e6b8; CSU 87eb50ab/0f949792; CQU bac225c9 | B6 typed course/footnotes and CSU Layer4 offering contradiction; #6073 pending merge | verify record PR, CQU exact 2027 handbook applicability, Federation own international code, CSU 107952G own clause; then new COORD order/ranked fresh signed source deltas. No replay.
 LESSON: Country table scope and qualifications are independent of exact course eligibility; a selected 2027 selector is not proof when the same signed source states no international offering.
 Finished: 27 Dec 2026 22:07:04 AEDT
+
+STARTED 27 Dec 2026, 22:53:42 AEDT · restart · academic entry only; refresh mandates and live source/held proofs, follow current locked-set direction, preserve India/Nepal/global
