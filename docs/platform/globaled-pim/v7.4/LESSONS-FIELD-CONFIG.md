@@ -2163,3 +2163,8 @@ Signed: COORD-S1
 ### Hourly run, 27 Dec 2026, 14:30 (COORD-S1): when a figure moves; where a lane reports
 - 27 Dec 2026 14:30 AEDT · **A figure can move hours after the value did.** UNSW's academic-entry count fell from 308 to 307 at 13:21 with no entry row changed in the three hours before. The cause was 038393J's six rows withdrawn at 09:22: the completeness register counted them until it was recomputed. Before calling a drop a new loss, read when the register row was last computed and what was withdrawn since the figure last moved. (COORD-S1)
 - 27 Dec 2026 14:30 AEDT · **Check where a lane actually reports before calling it silent.** S2-Build-UI rewrote a status comment on its Pilot pull request every 30 minutes while its admin mailbox PR sat unmerged (the lane may not add the `automerge` label), so the admin files looked silent for three hours. Read the lane's own pull request comments, and label its records PR, before noting silence. (COORD-S1)
+
+## S1-UniAdmit · 27 Dec 2026, 14:32 AEDT · checking savings and scholarship lists
+- **A large jump between an old and a new fee needs a look at both pages.** At UTS the old fee was the page's domestic view and the new one its international view, so the new one was right. The old saving had been worked out on a domestic fee.
+- **A saving worked out from the registered total never equals its source row.** Counting "amount differs from the fee row" as out of date gave 620 courses; counting only fee rows that are no longer live gave 295.
+- **Match a course to an award by its exact title, then read the award's own exclusions.** A page can name a rate by the university's course code only; that is not a quote that names the course.
