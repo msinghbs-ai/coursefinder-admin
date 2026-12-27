@@ -179,3 +179,5 @@ Fresh job references 24 reads for 22 unique missing keys; 24 active gaps not rep
 | 119743F | 15bb6c41-ebba-4220-8209-d2cc9d47e843 | cd571c73-5693-475f-95d0-4e435b349d9c | No IELTS label/typed proof; own-course/central policy scope or identity review; prior/marketing/subject pages not authoritative |
 | 120703D | f38c6f20-ecf9-4f5b-96f6-e6941de2f862 | No fresh job pair | Prior recorded gap/withdrawal, no new exact result; source scope + B6/independent proof |
 | 120704C | 936817c9-2867-4ca3-928a-d7084141dfcd | ed513558-05bb-44d6-a026-88e8170df44a | No IELTS label/typed proof; own-course/central policy scope or identity review; prior/marketing/subject pages not authoritative |
+
+28 Dec 2026, 07:00:32 AEDT · Register Charles Sturt 2027 L12 / Field Configuration AU53 H30 exact appended values verified; adjacent cells and all returned metadata unchanged. Final coverage unchanged 67/21/46; retained digest aa35b446446d5b19bd0a2b1bbf664787 / e7706a1c90bb32cfb0227fe99585d9fb identical. Website/Zoho no changed values to verify. No visual rendering. No fresh proof-supported draft, rule or activation. COORD review candidate, B6/Gate C and source scope remain.
