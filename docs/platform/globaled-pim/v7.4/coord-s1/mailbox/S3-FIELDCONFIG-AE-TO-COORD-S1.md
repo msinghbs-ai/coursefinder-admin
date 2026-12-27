@@ -2572,3 +2572,5 @@ LESSON: International guide can corroborate a clause seen in domestic block; ind
 
 - 20:59:51 AEDT · #6057 was mergeable and labelled automerge; latest check now nonmergeable (concurrent shared record updates). Both PRs remain open, no replay; next rebase only exact recorded deltas, ideally split UNSW independent file from shared Flinders/lessons, verify main before closing originals. 0/53 academic pointers and Flinders strict 292 confirmed.
 Finished: 27 Dec 2026, 20:59:51 AEDT
+
+STARTED 27 Dec 2026, 21:55:51 AEDT · restart · academic entry only; current mandate and live proofs, reconcile exact record handoffs then new source cohorts (India, Nepal and global separate)
