@@ -5428,3 +5428,5 @@ RESTART LINE: James Cook University | official links and 2027 dated intakes | fe
 
 LESSON: Use the exact evidence address, including the query that selects the international view. For dates, applicant audience and the event role must be proved alongside the year and day.
 Finished: 28 Dec 2026, 07:34:15 AEDT
+
+STARTED 28 Dec 2026, 07:48:50 AEDT · restart · Recheck JCU official links, capped-course dates and the next exact fee or intake gap.
