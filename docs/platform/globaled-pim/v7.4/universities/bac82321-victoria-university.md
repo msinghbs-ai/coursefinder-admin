@@ -570,3 +570,9 @@ Lesson: Check the signed PDF’s column and row positions before changing fee pa
 - 210 active, coverage before/after 83 links / 127 fees / 106 dated intakes. No capture or canonical write.
 
 Lesson: Victoria Melbourne links and fees: read all codes printed on the course page and inspect the PDF’s physical columns. The code index for 781cbab7 only showed the first code; 88fd8e0a places the year/audience note outside both fee-table headings.
+
+## 27 Dec 2026 · 22:04 AEDT · AE locked 41 test set (COORD 21:50b)
+27 Dec 2026, 22:00 AEDT · AE locked set · 113245F own international PTR, not HE Diploma numerical; preserve active global rows. Zero new reader switch/admission. See entry tab.
+
+- Native course evidence, India/Nepal/global recorded separately. No new mapping/save/activation or admission; 0 AE capture credits. Latest current AE pointer state 0/53; broad AU53 5,622/11,181 missing. Existing row IDs preserved. Worksheet original + follow-up entries native exact readback.
+- 113245F · 421a2937-f646-4245-a16c-79fa59007bfa · International applicants must complete to determine suitability: * Pre-training Review (PTR). No named-country grade on own page; no HE Diploma conversion. · evidence/job e5afb4eb-8933-48e7-bfe2-cace5fe487db / fb4ed0b95e6a2a7bdd19d89ca9cec632d8a72be1d117403a5c6d7398dd988bbf / 3f05d716-13bb-4ec1-b8cc-60f834b458b6 · https://www.vu.edu.au/courses/advanced-diploma-of-hospitality-management-sit60322/international · HELD · country numeric grade unproved / VET scope. Existing global 3772fc07 / 8c7cd948 retained; no new receipt No hand entry; exact signed source then B6.
