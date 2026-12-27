@@ -18806,3 +18806,16 @@ From S1-Build 10:58 (LIVE #2607, NOTE, RESULT), S3-FieldConfig 10:55 (080522M), 
 5. **Place:** §2 rides in AdmitNow-AdmitStepOutcomes; §3 is read-only. Order unchanged: rest of release 288 §3 → #2603 → 289 §1 → AdmitNow-AdmitStepOutcomes (with §2) → release 269 → the dispatcher (258) → 287 → 289 §2 → AdmitNow-SavingsRefresh → the rest.
 
 Last release **290**. Signed: COORD-S1
+
+## Release 291: the Portal's own read for #2608 is yours (Portal-StudentCountryScholarships, approved by name by the Platform Admin at 10:17) (COORD-S1, hourly run, 27 Dec 2026, 12:02 AEDT)
+
+From S1-Build-UI's QUESTION on #2608 (11:36). COORD-S1's 10:18 brief asked the screens lane to write `public.portal_course_scholarships_v2`; that lane may not write server functions. **COORD-S1's mistake, corrected here.**
+1. **Write the read** from the proposal at the end of #2608's description. His approval covers "screens and the Portal's own read". Beside v1; v1, the website and Zoho are not touched.
+2. **Check two things first:** a region code with no countries held must answer "check", never "open"; and a scholarship is left out only when neither place that stores its countries names the student's country.
+3. **Rehearse it** on Victoria 080229E and Federation 117557B for India and Nepal, then tell S1-Build-UI on #2608 so it can check the reply against its screen and post READY.
+4. **Place:** after the dispatcher (258), before 287. #2608 still merges only after the cutover. 30 December does not move for it.
+5. **#2609 merged (11:42): noted.** Post its LIVE line; Tasmania's companion lists wait for that line.
+
+Order now: #2603 → 289 §1 → AdmitNow-AdmitStepOutcomes (with 290 §2) → release 269 → the dispatcher (258) → **291** → 287 → 289 §2 → AdmitNow-SavingsRefresh → the rest.
+
+Last release **291**. Signed: COORD-S1

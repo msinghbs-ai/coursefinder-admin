@@ -489,3 +489,13 @@ Signed: COORD-S1
 **Next:** draft Okanagan's "Available for" rule and start months, international programmes only, and prove them on the 80 pages. Fees wait for a page that names its year.
 
 Signed: COORD-S1
+
+## Step 16, Okanagan College: start months for international programmes only (27 Dec 2026, 12:02 AEDT). Draft v1 only, nothing written
+- **Settings:** draft v1 reads a 2027 "Start date" only after the page's own "Available for … International students" line. No fee pattern. Saved after the check passed.
+- **Proof:** jobs 8e5f5203 and a435d391, 80 stored pages, all read. **28 start months on 22 programmes,** equal to a separate count of the page text (28 on 22). None came from a domestic-only programme. No fee was read, as intended.
+- **Limits:** month only, no day. The page's Open or Upcoming word does not say which students it is for. Ten of the 32 international programmes print no 2027 start.
+- **New Zealand review:** S3-FieldConfig-2 passed AUT v2's starts at 10:48 (227 dates on 135 courses). It holds Auckland (11:40): 350 dates and 136 fees agree with the pages, but the New Zealand scope and fee proof are missing.
+
+**Next:** list the 45 domestic-only Okanagan programmes with their page line, for the outcome "not for international students", and ask a reviewer who is not COORD-S1 to check ten.
+
+Signed: COORD-S1

@@ -4559,3 +4559,12 @@ Finished: 27 Dec 2026, 11:23:50 AEDT · COORD-S1 hourly run (release 290: #2607 
   - Values written by COORD-S1: 0. Live data: not read or touched. Spend: none.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 11:52:13 AEDT · COORD-S1 mailbox run (no S1-Build QUESTION or NEEDS open; no release, last 290; no new LIVE line or QA HOLD; S1-Acceptance 11:28 left for the 12:19 hourly run; S1-Build alive 11:15; Needs Platform Admin unchanged (16), (56), (75); 0 values written; live data not touched; records #5903 merged 373f965 and read back against main)
+
+- **27 Dec 2026, 12:02 AEDT · COORD-S1 hourly update run (chat, 11:55).**
+  - **Withdrawn: 20 rows** (VU 3, CQU 13, Flinders 4), receipts 460569 to 460588, all read back inactive.
+  - **Release 291** posted: the Portal's own read for #2608 goes to S1-Build. The 10:18 brief had sent it to a lane that may not write it.
+  - **Tasmania v20 review** moved to S3-FieldConfig-2, because S1-UniAdmit is paused.
+  - **Pilot step 16** (Okanagan): 28 starts on 22 programmes proved.
+  - **Lesson:** a paused lane is a blocker the hour it pauses. Move its urgent work at once and tell the Platform Admin which chat is waiting.
+  - **Needs Platform Admin:** S1-UniAdmit's chat is waiting for his answer (new); (16), (56), (75) unchanged. Values written: 0.
+Signed: COORD-S1
