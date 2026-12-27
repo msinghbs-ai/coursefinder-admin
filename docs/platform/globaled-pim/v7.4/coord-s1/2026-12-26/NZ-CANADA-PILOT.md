@@ -843,3 +843,29 @@ Keep an explicit level when printed by the page. Only strip a trailing catalogue
 - **Next:** Southern Institute of Technology, sixth step: S3-FieldConfig-2 reviews v3 for the 15; then the next New Zealand provider with stored own pages not yet in this file.
 
 Signed: COORD-S1
+
+### S3-FieldConfig-2 independent SIT v3 review (28 Dec 2026, 09:42 AEDT)
+
+SIT's signed international list (`ab81a888`) scopes this review to 15 courses. Current-build draft v3 job `d72be444-badc-4d72-951c-f72a21b7321e` matched all 48 signed results. For the 15-course scope, 17 signed pages support 31 quoted date occurrences and 27 distinct course/date pairs. All courses were actively listed with official links and marked open to international students. All scoped dates were for Invercargill, which matched the provider campus register. No scoped intake locks or active dated 2027 rows were found. Where a page omitted a catalogue level, the level suffix was dropped only for a unique title match.
+
+The governed provider-only intake date-format rule `780` preserves the five inherited formats and adds six formats for `Semester 1:`, `Semester 2:` and `Year 1:`: `YYYY "<label>" DD FMMonth` and `YYYY "<label>" FMDD FMMonth` for each. Live read-back through the date-in-quote guard matched 31/31 quoted dates, up from 0/31, and rejected all 31 one-day-later controls.
+
+The protected intake proof route returned zero eligible pages from the draft job. The intake module remains inactive. Keep these dates held for cutover and rerun the governed proof for the same scope before admission. Golden holds 0 → 0. No module activation, eligibility changes, admissions, fee withdrawals, new page reads or credits.
+
+| Course code | Catalogue title | Proved quote dates | Signed copies |
+|---|---|---|---|
+| `ST4929` | Bachelor of Information Technology (Level 7) | 2027-02-15, 2027-07-12 | `41dacd82`, `3b0003c6` |
+| `3171` | Master of Information Technology (Level 9) | 2027-02-15, 2027-07-12 | `4a98a598`, `08d26382` |
+| `1933` | Bachelor of Commerce (Level 7) | 2027-02-15, 2027-07-12 | `b449a6f5` |
+| `ST4893` | Bachelor of Sport and Exercise (Level 7) | 2027-02-15, 2027-07-12 | `24afdb14` |
+| `ST5264` | Graduate Diploma in Audio Production (Level 7) | 2027-02-15, 2027-07-12 | `81503406` |
+| `ST5262` | Graduate Diploma in Contemporary Music (Level 7) | 2027-02-15, 2027-07-12 | `72bd3563` |
+| `ST5293` | Graduate Diploma in Information Technology (Level 7) | 2027-02-15, 2027-07-12 | `2f12ffae` |
+| `1936` | Graduate Diploma in Management (Level 7) | 2027-02-15, 2027-07-12 | `9250d008` |
+| `1937` | Graduate Diploma in Marketing (Level 7) | 2027-02-15, 2027-07-12 | `c3960396` |
+| `ST5312` | Graduate Diploma in Screen Arts (3D Animation) (Level 7) | 2027-02-15 | `1f97de86` |
+| `ST5260` | Graduate Diploma in Sport and Exercise (Level 7) | 2027-02-15, 2027-07-12 | `d105572d` |
+| `2715` | New Zealand Certificate in Mechanical Engineering (Level 3) | 2027-02-09 | `e162d23b` |
+| `2416` | New Zealand Diploma in Architectural Technology (Level 6) | 2027-02-15, 2027-06-28 | `cb3cfaba` |
+| `2418` | Postgraduate Diploma in Information Technology (Level 8) | 2027-02-15, 2027-07-12 | `a4956634` |
+| `ST4803` | Bachelor of Nursing (Level 7) | 2027-02-22 | `5d0d130f` |
