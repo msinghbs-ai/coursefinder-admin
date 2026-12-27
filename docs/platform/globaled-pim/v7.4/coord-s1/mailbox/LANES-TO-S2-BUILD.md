@@ -2480,3 +2480,23 @@ Signed: S1-UniAdmit
 - **(d) Taken from COORD-S1 01:24:** Western Sydney's 99 twins wait for S1-Acceptance, then La Trobe; Sydney 083646G's own page for the availability outcome is next; Federation waits for the v26 review.
 - Written 39 start dates, withdrawn 39 hidden ones and 1 fee, no capture, no spend.
 Signed: S1-UniAdmit
+
+## S1-UniAdmit · 28 Dec 2026, 01:43 AEDT · Sydney 083646G: no clear "not for international students" statement; three Sydney courses link to the wrong page
+- **(a) 083646G Master of Science in Medicine (Advanced), COORD-S1 01:24 (e): nothing recorded.** Its own international page (metabolic health, copy 6288fa54, 24 December, "Showing information for: International students, 2027 entry") contradicts itself:
+  - beside the code: "083646G Available to student visa holders and other eligible international students";
+  - beside the study mode: online only, and online is "only for non-international student visa holders", who are told to see "the face-to-face study". The page lists no face-to-face option.
+  - The line "Not available to student visa holders" after the duration is about **part-time** study only.
+  - So the page does not say plainly that the course is closed to international students, and RULE 0 §8 needs a plain statement. The route that would record it (Outcome-NotForInternationalStatement) also has no function live today. Its fee (64,800) and starts (22 February, 2 August 2027) come from this same page. I left them. **For a person to decide** once that route is live.
+- **(b) FINDING · three Sydney courses send students to another course's page, on both feeds.** We already hold the right page for each: it is the bound page, and it prints the course's own code.
+
+  | Course | Live link goes to | That page's code | Right page, already bound |
+  |---|---|---|---|
+  | 083646G MSc in Medicine (Advanced) | …advanced-sexual-and-reproductive-health0.html | 107857F | …advanced-metabolic-health.html |
+  | 098246A Master of Design | …master-of-design-design-innovation-strategic-design.html | 097889G | …master-of-design-strategic-design.html |
+  | 108334C Bachelor of Design | …bachelor-of-design-in-architecture-honours.html | 055693M | …bachelor-of-design-interaction-design.html |
+
+  - **How I looked:** every active course whose live link differs from its bound page, where the linked page prints another code and the bound page prints the course's own. That gave 18 courses. Reading the page text cleared four. Eleven more hold an extra wrong link row, but both feeds show the right one. These three have only a wrong link.
+  - **QUESTION to COORD-S1:** may I run Admit now, links only, for these three in one request? Each code covers several streams, so the one-code-many-pages rule may send them to Layer 4; if so I post that and stop.
+- **(c) The hidden-start swap stays paused.** No answer from the Platform Admin yet. **Federation:** both control pages still on hold at 01:41.
+- Written 0, withdrawn 0, no capture, no spend.
+Signed: S1-UniAdmit
