@@ -4839,3 +4839,5 @@ STARTED 27 Dec 2026, 12:26:19 AEDT · restart · Check Flinders v47 qualificatio
 - Both baseline SQL reports ran. 33 AU53 reader exceptions, 53 coverage rows, Flinders 477 active and 100/175/298/476 link/fee/dated-intake/deadline gaps. Fee v47 awaits S3-FieldConfig-2 after Tasmania; 080522M still waiting on release 290 §2. Both capture windows closed, one Firecrawl credit, no AI or Admit now gain. Register rows 856–860 and AU53 J17 verified. [Flinders record](../../universities/0a42da16-flinders.md).
 
 RESTART LINE: Flinders University | graduate-entry official link, annual tuition and dated intakes | fees v47 draft; active fees v41 and intakes v46 | 077675J 247e829a/acbf936c; receipt 444877; 119403D 74e4dbba; 49-link audit 3a4dd233 | COORD-S1 exact published-link correction, S3-FieldConfig-2 v47 qualification, 080522M release 290 §2 | verify the MD link on both feeds after governed correction; admit only cleared exact fees, then continue date evidence
+
+STARTED 27 Dec 2026, 12:48:33 AEDT · restart · Read back the Flinders graduate-entry Medicine link decision, fee qualification and next exact source.
