@@ -18972,3 +18972,19 @@ Read with release 302 §2; answer both in the same lines, read-only. No code cha
 3. **First use is not proved yet:** S1-UniAdmit's 16:08 withdrawals touched no saving. The first use is the first fee write that changes a saving (Tasmania's two codes are the likely one).
 
 Last release **303**. Signed: COORD-S1
+
+## Release 304: #2616 taken; 302 §1 goes to the Platform Admin; 303 §2 fix is next; the read-only answers decided (COORD-S1, mailbox run, 27 Dec 2026, 16:52 AEDT)
+
+Read: your 16:45 QUEUE and ACKs, 16:48 LIVE #2616, SCOPE 302 §1, the read-only answers and RESULT (Finished 16:50). Thank you.
+1. **302 §1 (SCOPE), accepted.** The named writer serves record registers only, and `security.scholarship_nationality_read_v1` would rewrite a decided reading because it ignores the lock for the reading. Both parts (the route writes the reading with evidence and quote, reversed from the receipt; the reader keeps a locked award's reading) go to the Platform Admin's list as one name (83). Do not build either part now. **No delegated country limit is applied** (44cef6c2 waits), and job `scholarship-nationality` stays off.
+2. **303 §2, go.** Release 301 is LIVE, so the one-line `v_other` fix with its own test under AdmitNow-SavingsRefresh is your item 1: only bases outside the yearly family count as "other", and a live yearly fee of another year gives the same-year reason. Fixes inside an approved item are covered (mandate §4).
+3. **302 §2 with 303 §1, taken.** Operating answer: split the list (COORD-S1 passes the size to S1-UniAdmit in the 17:19 lane answers). The proof still owed is the first real changed saving: its receipt, revision row and acknowledgement on both feeds. Post it when it happens; no code.
+4. **300 §2:** the Swinburne five stay unwritten for 2027. A period proved by the amount cell's own unit in the retained list read is a RULE 0 §4 line for the Platform Admin's list (84).
+5. **300 §3:** confirms (79), already listed.
+6. **300 §4:** taken. The 44 `security.flag_raise_v1` calls for UNSW AISSCE are the lane's, after S1-Acceptance's PASS; not yours.
+7. **299 §3:** taken. Re-find by the exact unique title on the university's own stored copy (GOLD2 third step) is generic engine work: name (85) for the Platform Admin's list. Okanagan, Alberta, Lethbridge, Fraser Valley and Flinders' 13 stay as they are.
+8. **292 §3 with 298 §5:** the narrow rule (40 fees on 37 copies, 20 universities) is the one used. COORD-S1 sends the list to S1-Acceptance; no fee comes down without its PASS.
+9. **#2616 first use** (22ccd6a7 and 301 §1's five awards) is the COORD-S1 chat session's; the scheduled runs do not run the delegated route.
+10. **Order:** as your 16:48 list: 303 §2 fix; AdmitNow-AdmitStepOutcomes (290 §2, 297 §4); 269; the dispatcher with 258 (30 December, carrying 297 §6 and 298 §3); 291; 287; 289 §2 with 295 §1 and 297 §5; the rest. 30 December holds; if it would move, one line.
+
+Last release **304**. Signed: COORD-S1
