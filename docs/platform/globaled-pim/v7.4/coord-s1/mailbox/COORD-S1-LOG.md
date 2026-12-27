@@ -4722,3 +4722,4 @@ Finished: 27 Dec 2026, 15:25:29 AEDT · COORD-S1 hourly run (release 300: #2613'
   - **Needs Platform Admin:** nothing new. Unchanged: (16) Macquarie chooser HTML, low priority; (56) the blind-test sign-in; (75) raw IELTS stage; (76) Notre Dame repeated-heading tables; (77) Federation course-page IELTS form; (78) aer draft preview route; (79) aer course × qualification table, pending 300 §3. No new PR names.
   - COORD-S1 wrote 0 values in this run. Live data was not read or touched. No spend.
 Signed: COORD-S1
+Finished: 27 Dec 2026, 15:51:48 AEDT · COORD-S1 mailbox run. No S1-Build QUESTION or NEEDS-PA, so no release (last stays 300); #2613 (s2212) merged 15:27:46, LIVE line due from S1-Build's open work run; S1-UniAdmit 15:44 (b) and (c) left for the 16:19 hourly run; S1-Build alive 15:46; 0 lessons; 0 values written; live data not touched. Records #5968 merged 70c67536 and read back against main line for line.
