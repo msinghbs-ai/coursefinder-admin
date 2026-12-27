@@ -582,3 +582,7 @@ Lesson: Victoria Melbourne links and fees: read all codes printed on the course 
 Current catalogue and both v3 consumers point to the VU Sydney diploma page. Signed bound `47fff429-4d90-44df-9a98-d279fbba39a4` / `34e116a7` prints **093392J**. The candidate [Melbourne international page](https://www.vu.edu.au/courses/diploma-of-information-technology-vdit/international) `c111e7f3-cc59-4825-a0d9-e4c9619110a8` / `901ea1f7` prints **077776D, 093392J** together; the live guard refuses `shared_page`. Its [bare address](https://www.vu.edu.au/courses/diploma-of-information-technology-vdit) `cc063696-6740-4140-b11b-9ef2daff547e` / `5fa0f8e6` expressly prints both codes too. The bare address guard passes because the index returns only the first code; the signed text overrides that apparent evidence. Neither copy is an eligible singleton. An address change is outside the same-address bind-copy route. Hold under COORD-S1 23:28(c), with no link write. Do not transfer the Sydney award's fields.
 
 Lesson: Read every code on the signed course page when the index returns only its first code. Both candidate URLs carry the same pair.
+
+## S1-UniAdmit · 28 Dec 2026, 00:35 AEDT · 096078F and 109765E
+- 096078F's 2027 fee of 26,000 is withdrawn (receipt 462241): it was the 2026 price doubled. The feeds show the CRICOS total, 27,300. Its start on 15 February is withdrawn too; 8 February and 21 June stay.
+- The 2027 summary prints 096078F at 13,650 a **trimester** and 109765E at 7,607 a semester. The list route refuses both (year and audience unproved, item (90)).
