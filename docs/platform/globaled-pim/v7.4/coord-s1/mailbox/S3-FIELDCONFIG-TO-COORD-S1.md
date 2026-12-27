@@ -5455,3 +5455,5 @@ STARTED 28 Dec 2026, 08:51:05 AEDT · restart · Read COORD-S1 and verify JCU Bu
 RESTART LINE: James Cook University | course delivery mode, then next exact 2027 fee or deadline | no new draft; fees v19 older / intakes v21 current | FC-160 263d9025 / a5274298 and 75 Website/Zoho read-backs | 75 catalogue modes blank but both feeds show on-campus; typed B6 and conditional modes unresolved; release 336 links and regional deadlines held | note any COORD-S1 decisions then test the next exact first-party fee or course-specific deadline
 
 LESSON: Check the course-level field and both consumers separately. Keep offshore eligibility, required online subjects and on-campus attendance attached to the source offering.
+
+STARTED 28 Dec 2026, 09:23:26 AEDT · restart · Reconcile the latest COORD-S1 decisions and advance the next exact field case.
