@@ -2315,3 +2315,9 @@ Signed: COORD-S1
 - 27 Dec 2026, 22:00 AEDT · AE locked set · Three exact landing pages defer to linked entry details; no qualification invented. Zero new reader switch/admission. See entry tab.
 - 27 Dec 2026, 22:00 AEDT · AE locked set · 085622M bound general bachelor/VET/work alternative but current audience and own code unresolved. Zero new reader switch/admission. See entry tab.
 - 27 Dec 2026, 22:00 AEDT · AE locked set · 107739A own international 2027 quote (undergraduate degree except Theology) counts for IN/NP per PA; country-free row absent. Three other current copies blank, no code. Zero new reader switch/admission. See entry tab.
+
+27 Dec 2026, 22:02:15 AEDT · Victoria Sydney/Brisbane intakes: capture the year from the immediately adjacent Fees heading and explicitly enable mapping_year_context in the intake proof. A parsed date alone left all 13 rows with date_in_quote=false (4517324d); the scoped proof passed all 13 (debb82c9).
+
+27 Dec 2026, 22:02:15 AEDT · Victoria Melbourne links and fees: read all codes printed on the course page and inspect the PDF’s physical columns. The code index for 781cbab7 only showed the first code; 88fd8e0a places the year/audience note outside both fee-table headings.
+
+27 Dec 2026, 22:02:15 AEDT · Charles Sturt intakes: check the offering selector as well as the key-information widget. Signed 0f949792 exposed three dates on each of two pages that also print no 2027 offering. Hold the conflict; a longer render alone does not establish eligibility.
