@@ -5093,3 +5093,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build last line 00:46 (alive).
   - **Needs Platform Admin:** (16), (56), (63), (75) to (91), as at 00:24. Nothing added or removed.
 Signed: COORD-S1
+Finished: 28 Dec 2026, 01:03:37 AEDT · COORD-S1 mailbox run. Release 325 (S1-Build's two 00:26 RULE 0 §4 lines answered by RULE 0 §8: the 169 hidden starts are re-admitted through Admit now under the coverage-sweep source, S1-UniAdmit's, no route built; a read-only exact-half check added to condition (6) on the four step 2 lists after S1-UniAdmit found the fee reader taking Federation's semester column on 14 of 82 rows; order unchanged). No new LIVE line; no new QA HOLD. 1 lesson. S1-Build alive (00:46). Needs Platform Admin unchanged ((16), (56), (63), (75) to (91)). 0 values written; live data not queried. Records #6122 merged 25ac5ccf (after one rebase on an append conflict) and read back against main.
+Signed: COORD-S1
