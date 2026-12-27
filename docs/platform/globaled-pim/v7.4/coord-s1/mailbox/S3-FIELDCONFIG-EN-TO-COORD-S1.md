@@ -2462,3 +2462,6 @@ Finished: 28 Dec 2026, 03:57:31 AEDT
 
 
 STARTED 28 Dec 2026, 04:52:58 AEDT · restart · Re-read mandates, COORD and register; verify current English coverage and changed exact-source proof or decision from the last handover.
+
+- PROGRESS 28 Dec 2026, 04:57:40 AEDT · Flinders English · FC-148 signed delta: 54 reasons stand, 107690B now signed own pathway/no numeric; 011d2d98/88887704/0fa7e90b, 0 admitted. Record 0b69a5cdacc9; Sheet Flinders 2027 L12/AU53 H17 verified. COORD 04:24(g), no replay.
+- CLAIM 28 Dec 2026, 04:57:40 AEDT · The University of Western Australia · English only · changed own source announced by S1-UniAdmit 04:54 (2027 international guide 36fd36db, signed e766af0f); previously closed blockers reopened for exact delta only, no Flinders replay.
