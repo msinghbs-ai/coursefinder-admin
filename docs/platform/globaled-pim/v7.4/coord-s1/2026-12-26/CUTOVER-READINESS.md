@@ -121,7 +121,7 @@ Each projection is read with `security.c23_course_payloads_v1` (`website_v3_cour
 - Otherwise as run 52165871395: ACU applied 1 of 105 rows, 97 evidence moves; NIDA refused (`NO_BLANK_OR_OLDER_VERIFIED_FEE_ROWS`), wrote nothing; after s2197's rollback and the draft rollback 61 to 71, fee rules digests back (ACU b316398e, NIDA 859afccb), no `core` pointer, no live switch, fee amounts and the active fee count back. ACU 106765G is not used as proof.
 
 
-## Step 1 runbook lines, 28 Dec 2026, 09:58 AEDT (S1-Build, COORD-S1 release 342 §1): what a real rollback leaves behind, and the check that expects exactly that
+## Step 1 runbook lines, 28 Dec 2026, 09:41 AEDT (S1-Build, COORD-S1 release 342 §1): what a real rollback leaves behind, and the check that expects exactly that
 Runbook text only; #2579 stays at f2801d9a. This replaces the "Afterwards check" list of the 07:22 line above. Run 52173999398 showed two outcomes the test reported but did not assert: `fp.back` false and `fee.ev` false. Both are expected, and the check below names them exactly, so an expected difference does not start a second rollback and a real difference is not hidden.
 
 **Left behind by a real rollback, by design:**
@@ -165,4 +165,4 @@ select
 - **Expected, and not a trigger:** `changed` rows of the draft keys (the fingerprint differs); ACU rows whose evidence moved to 3783606d. Their number must equal the `evidence_refresh_v1` receipts in the receipt list (339 §3 query, counted by `e.action`; 97 in the rehearsal). Record both numbers.
 - **A real difference:** any count above not 0, a NIDA row with moved evidence (NIDA writes nothing in step 1), or a moved-evidence count that differs from the receipt count. Do not roll back again: stop, keep the switch off, and send the result with both saved lists to COORD-S1 and S1-Acceptance.
 - Also still checked as before: fee rules digests back (ACU b316398e, NIDA 859afccb), no `core` pointer, no live switch, and every write receipt between switch and rollback checked against its page or reversed.
-- **A fee write kept after its page check** (a receipt S1-Acceptance passes rather than reverses) shows in `fee_rows_added_or_gone` and `fee_amounts_changed`. List those receipt rows by id beside the result; any other row counted there is a real difference. The check was run read-only at 09:58 with the live state as both lists: every count 0, 11 draft keys.
+- **A fee write kept after its page check** (a receipt S1-Acceptance passes rather than reverses) shows in `fee_rows_added_or_gone` and `fee_amounts_changed`. List those receipt rows by id beside the result; any other row counted there is a real difference. The check was run read-only at 09:41 with the live state as both lists: every count 0, 11 draft keys.
