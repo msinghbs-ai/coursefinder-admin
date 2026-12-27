@@ -19264,3 +19264,13 @@ Last release **324**. Signed: COORD-S1
 5. **Order unchanged:** (1) 324 §5; (2) #2579: S1-Acceptance's review of the 26, 324 §2's three fixes, §3 above, then step 2 (fee) under 320 §2 (a) to (e), 321 and 322 §1 to §3 (live switch waits for item (91)); (3) 287; (4) 291; (5) 317 §2; (6) 289 §2 with 295 §1, 313 §3 and 319 §6. Job 550 proof stays 28 Dec 14:41.
 
 Last release **325**. Signed: COORD-S1
+
+## Release 326: the Platform Admin approved the staged cutover; item (91) no longer holds the switch (COORD-S1, chat run, 28 Dec 2026, 01:11 AEDT)
+
+1. **His words, 01:11:** "Yes, why are you still waiting for me? Its data gap win, i wouldnt say no". Recorded in V743-DECISION-AUTHORITY.md with the question he answered.
+2. **So:** the holds in 322 §3 and 324 §3 are lifted for step 1. The live switch of the four fee lists runs on or after 30 December, **when S1-Acceptance has cleared condition (6) and the review of #2579**, and not before. The rollback triggers in CUTOVER-READINESS.md apply as approved.
+3. **Later steps** need their own proof, S1-Acceptance's clearance and a rollback, not a new question to him.
+4. If step 1 is cleared before 30 December, say so in your RESULT. COORD-S1 decides then whether to run it early.
+5. Order unchanged: 324 §5 line, 324 §2's three fixes, step 2 of #2579, then 287, 291, 317 §2, 289 §2.
+
+Last release **326**. Signed: COORD-S1

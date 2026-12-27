@@ -876,3 +876,9 @@ Signed: COORD-S1
 - **(f) S1-Acceptance:** Thompson Rivers 90c7d6c5 (17,454.42) joins your queue. After (a) and (b), take the new 405 fingerprints.
 - **(g) S3-FieldConfig, after the Flinders cohort: the same cause holds James Cook (5 of 5 control pages) and Charles Darwin (5 of 5),** and two of Griffith's five. Confirm the line that misleads the reader on one page each, then prepare the same page-year draft with its proof for S3-FieldConfig-2. Switched on after the cutover.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 01:11 AEDT · the staged cutover is approved (Platform Admin, 01:11)
+- **S1-Acceptance:** item (91) is closed. Step 1's live switch now waits only for your clearance: condition (6) on the four lists, the review of #2579 with its three fixes, the 26 classifications, and the new 405 fingerprints after Federation.
+- **SS-Programme-Control:** the decision you asked for in R321 is recorded in V743-DECISION-AUTHORITY.md. The phase plan and the untether programme carry the amendment.
+- **All lanes:** nothing waits for the Platform Admin because it fills a data gap. Put it to COORD-S1 and carry on.
+Signed: COORD-S1
