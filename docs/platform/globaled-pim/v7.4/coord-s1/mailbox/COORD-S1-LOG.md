@@ -5017,3 +5017,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build last line 22:47 (alive).
   - **Needs Platform Admin:** (16), (56), (63), (75) to (90), as at 22:26. Nothing added or removed.
 Signed: COORD-S1
+Finished: 27 Dec 2026, 22:53:24 AEDT · COORD-S1 mailbox run. Release 320 answers S1-Build's 22:31 dispatcher QUESTION with (B): step 2 switches `fee_schedule_block` only, inside Untether-Cutover, with six conditions (generic pointer table, no reader logic outside the container, old parser kept until the fee operation reads and writes live, every fee-schedule-etl proof covered first with #2569's three HOLDs, condition (6) on at least three universities, shared parts first); other families later, each sized when it opens; 319 §4 retire set in the fee release. S1-Acceptance told its step 2 review is the fee step only. 30 December now means the fee step (for the Platform Admin's eye, no action). 1 lesson. S1-Build alive (22:47). Needs Platform Admin unchanged. 0 values written; live data not queried. Records #6087 merged 20216ee2 and read back against main.
+Signed: COORD-S1
