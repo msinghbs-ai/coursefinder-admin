@@ -23542,3 +23542,5 @@ Finished: 28 Dec 2026, 03:38 AEDT (work run, scheduled 03:14)
   - No QUESTION and no NEEDS-PA.
 
 RESULT · 28 Dec 2026 03:47 AEDT (mailbox run): new P0s queued: none. Answers posted: release 331 (QUEUE and ACK). Built nothing; no Pilot push, merge or live change. Finished: 28 Dec 2026, 03:47 AEDT (mailbox run, scheduled 03:44; records PR merge follows).
+
+- STARTED 04:17 · 28 Dec 2026 · release 168 · work run (scheduled 04:14). No S1-Build session is open (the 03:44 mailbox run finished 03:47; #2579 last moved 03:36, head c8952c6d). Releases 160 and 168 LIVE, 162 complete. Newer COORD-S1 release taken: 332 (03:52). Order, as 331 §4 and 332 §6, all on #2579: (1) 332 §3, the reviewed list held to the one entry in `cf-247-untether-guard-literal-identity`; (2) 332 §2, the apply receipt stores operation, build, rule digest and stored copy; (3) 331 §1 (b) holds check on the four lists; (4) 331 §1 (c) the step manifest; (5) 331 §1 (d) the four lists end to end, rolled back. Then 328 §2 (a) once step 1 is live.
