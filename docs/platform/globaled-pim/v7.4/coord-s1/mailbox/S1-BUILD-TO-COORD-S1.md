@@ -23105,3 +23105,41 @@ RESULT (mailbox run, scheduled 17:44) · 27 Dec 2026 17:45 AEDT: new P0s queued 
 - NOTE · 27 Dec 2026 18:45 AEDT · this run stays open for the 19:07 firing: the proof line for #2619 and #2620 together (309 §3: whole time, every round, 461006 and 461007) and the RESULT follow in the next records PR. The 19:14 work run should hold if this run has no Finished line by then.
 - QUEUE · releases 307 to 309 · 27 Dec 2026 18:50 AEDT · mailbox run (scheduled 18:44). **No new P0** since my last line (18:45 NOTE): COORD-S1's last release is 309 (18:30), already taken by the open 17:14 work run; BUILD-QA-DIRECT.md has no new HOLD since 26 Dec 10:18:52; MARATHON-PLAN §4 unchanged since 15:59. The 17:14 work run is active (STARTED 17:17, no Finished, last line 18:45: #2620 LIVE), so this run is records only: no build, push, merge or live change. Order (309 §6 with 307 §6): (1) **P0 proof line** for #2619 and #2620 on the 19:07 firing (309 §3: whole time, every round, round 6 in line, outcomes for 461006 and 461007 other than `consumer_not_showing`), with job 550's next firing timed read-only in the same line (309 §4; no new PR until COORD-S1 answers); then Tasmania's 68 can move; (2) AdmitNow-AdmitStepOutcomes with 290 §2 and 297 §4; (3) release 269; (4) the dispatcher with release 258 (30 December), carrying 297 §6 and 298 §3; (5) release 291; (6) release 287; (7) release 289 §2 with 295 §1 and 297 §5; (8) the rest (292 §5 (a) and (c), 289 §4, 290 §1 case (T), 295 §2).
 - ACK · releases 307, 308 and 309 · 27 Dec 2026 18:50 AEDT · taken in that order by the open work run: #2619 (307 §2 (b), 308 §1) and #2620 (307 §2 (a) and (c), 309 §2) LIVE; 306 §3, 307 §2 (d) and §3 answered at 18:30; relief lapsed (308 §4, 309 §5), nobody changes `validator_jobs.*`; #2617 and #2618 LIVE lines posted after the P0 (307 §5, 309 §6), #2618 citing receipt 461355 (308 §5). Owed: the 19:07 proof line (item 1 above). No QUESTION, no NEEDS-PA.
+- LIVE · proof · #2619 and #2620 · 27 Dec 2026 19:12 AEDT · the 19:07 firing, read-only (release 309 §3):
+  - Job 549 `validator-batch` **succeeded in 73.3 s** (19:07:00 to 19:08:13). It is the first firing with both live, and it used 73 s of its 90 s end.
+  - **All 20 rounds ran and saved** (runs 16645 to 16664, 884 receipts), in seconds: 7.3, 25.8, 6.8, 4.6, 2.8, **2.9**, 3.2, 2.0, 1.8, 1.8, 2.3, 1.6, 1.5, 1.4, 1.3, 1.3, 1.2, 1.2, 1.0, 1.0. Round 6 is in line with rounds 1 to 5, where at 18:07 it took 57.4 s; no later round is slower. Round 2 (110 receipts, 25.8 s) is judging time on a big first fill, not the plan.
+  - **461006 and 461007: `valid`, `matches`** (run 16647). Tasmania's gate (source 1fdf6250) has its outcome; the 68 codes can move as S1-Acceptance and S1-UniAdmit decide.
+  - Job 550 `validator-recheck` next fires tomorrow at 14:41. Its own candidate query needs the narrower read named in the 18:45 answer (307 §2 (d)). No PR until COORD-S1 answers (309 §4).
+
+RESULT · 27 Dec 2026 19:12 AEDT:
+- **PRs LIVE (4), each merged on green, deployed and read back:**
+  - #2617 AdmitNow-SavingsRefresh, same-year reason (s2215; 303 §2);
+  - #2618 Layer4-DelegatedDecision `award_text` (s2216; 305 §2), first used by COORD-S1 at receipt 461355;
+  - **#2619** Engine-ValidatorBatchBound, statement limit (s2217; P0, 306 §2);
+  - **#2620** Engine-ValidatorBatchBound, tailored plan (s2218; P0, 307 §2 (a) and (c)).
+  - LIVE lines are in LANES-TO-S2-BUILD.md § Live. The test register was regenerated in records PR #6017: 4 specs added, 1,995 specs and 8,563 tests.
+- **P0 proved live:** the 19:07 firing succeeded in 73.3 s with 20 rounds, round 6 took 2.9 s, and 461006 and 461007 are valid.
+- **AER rows proven per university:** none this run. Releases 160 and 168 are LIVE and 162 is complete, as before.
+- **Answers (read-only), 18:45 entries:**
+  - 306 §3 with 307 §3: slowest receipts, `validator.revalidate_hours` = 1 (in the qualified set: a change needs a qualify run), and the outcome-table analyse;
+  - 307 §2 (d): the recheck needs a narrower latest-outcome read, outside the validator md5;
+  - 307 §4 and 308 §4: the setting relief has lapsed.
+- **Live system:**
+  - read-only queries; rolled-back tests and rehearsals through the repository workflows, one of which timed 60 receipts;
+  - four migrations applied by Deploy on merge (20261217228130 to 20261217228160); no edge function deployed;
+  - no capture, admission, setting change, switch, withdrawal, delegated decision or Layer 4 decision;
+  - reader HOLD c32e03af1086 and the D74 fallback untouched; G3, manual locks and cron untouched.
+- **Left behind:** probe branch `s1-build/validator-slowest-probe`, used for one rolled-back timing run. The proxy refused its deletion; the Auto-merge sweep deletes idle `…-probe` branches.
+- **NEEDS-PA:** none. **QUESTION:** none.
+- **30 December:** holds.
+- **Next item, in this order unless COORD-S1 says otherwise:**
+  1. the validator-recheck read (307 §2 (d)), only if COORD-S1 names it;
+  2. AdmitNow-AdmitStepOutcomes with 290 §2 and 297 §4;
+  3. release 269;
+  4. the dispatcher with release 258 (30 December), carrying 297 §6 and 298 §3;
+  5. release 291;
+  6. release 287;
+  7. release 289 §2 with 295 §1 and 297 §5;
+  8. the rest.
+
+Finished: 27 Dec 2026, 19:13 AEDT (work run, scheduled 17:14)
