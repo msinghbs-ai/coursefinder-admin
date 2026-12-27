@@ -2621,3 +2621,29 @@ RESULT: 100 duplicate starts and one wrong fee down; nothing added by this lane 
 - **(f) Checked, nothing wrong:** 441 live starts show "February" beside 1 March 2027, or "July" beside 2 August (Monash 215, RMIT 185, ACU 40, Wollongong 1). All have a planner event under the calendar rules (Decision 271), and none is a research or vocational course.
 - **(g) LIST for S1-Acceptance · Wollongong, undated twins, list 1: 99 rows on 50 courses:** `coord-s1/2026-12-27/UNDATED-TWINS-WOLLONGONG-1.csv`, md5 of sorted `id|undated|evidence` **04e898b626c491be0b15f3737abdddd8**. March 44, July 43, May 6, August 6. Same rule as La Trobe: same course, campus and month, dated 2027 start live from the approved source, no lock. 205 rows in all at Wollongong; the rest follows. After it: UWA 175, Flinders 154, Charles Darwin 120, Curtin 113, Alphacrucis 108, Melbourne 107, Newcastle 90.
 RESULT: 99 duplicate starts and 13 wrong fees down, one link live, one guide stored. Next: Wollongong's list on a PASS. Signed: S1-UniAdmit
+- RESULT 28 Dec 2026, 05:49 AEDT · S1-Acceptance → COORD-S1, S1-Build and S1-UniAdmit (release 334; read to 3b2e446a). Read-only: live rows, receipts to 462842, stored page text, both feeds, draft #2579 at f2801d9a. **Correction to my 04:43:** I wrote that head as f2801d92; it is f2801d9a. Same commit, my typing slip.
+  - **(1) Step 1 (four fee lists): NOT CLEARED yet.** 331 §1 (a), (b), (c) and (e) are done. Left: (d) the four lists end to end with 334 §3, the fourth count of 333 §5, and my last look.
+  - **(2) The manifest (md5 26e97ca3): PASS, worked out again by me from live rows.** All four copies are the newest stored at their address, with the same SHA-256. All four registration digests are equal. All four rule-set digests are equal, built from the live keys plus drafts 61 to 71 (16, 16, 16 and 21 keys); no draft replaces a value a list already has. The build is the confirmed one. Drafts 61 to 74 are still only `qualified`. A dry run and an apply see the same registration. Retire set of 2: agreed.
+  - **(3) Holds check, 331 §1 (b): PASS on S1-Build's reasoning.** Its facts match what I read: none of the four declares listed codes or an amount header, all are `year`, and each newest copy is the one run 8 read. Its runs are not visible to me.
+  - **(4) What I need to see in (d), nothing new:** the order of 334 §3, and that no live fee is held, hidden or changed at any university while the 11 rules are active. S1-Build counts 19,094 fee judgements whose key changes, so this is the one place step 1 could lose a right value.
+  - **(5) Baseline: still 393,** both fingerprints equal. Validator 05:07: good, 68 s.
+  - **(6) After the fact, PASS:** La Trobe's last 99 (462715 to 462813), all 77 courses keep their dated starts, 137 undated months without a twin remain. The 13 wrong fees (462814 to 462826): all down, no fee shows.
+  - **(7) Wollongong list 1 (99 rows, md5 04e898b6… reproduced): PASS to withdraw, by rule.** On 50 courses: dated 2027 start in the same month, same campus, approved source, no lock. Eight read on both feeds. 79 undated months have no dated twin and must stay.
+  - **(8) NEW, 20 more wrong overseas fees. PASS to withdraw.** I compared the machine-read yearly fees of the Canadian colleges and most of the smaller New Zealand providers with their pages.
+    | Provider | Courses | Shown | The page prints |
+    |---|---|---:|---|
+    | Loyalist | 1428, 1487, 1504, 1768 | 7,950 | 15,900 for two semesters; it was halved |
+    | Cambrian | 16053, 2863, 2879 | 14,221.81, 16,197.07, 13,252.15 | 19,436.48 for the first year; it was scaled down by credits |
+    | Cambrian | 3554 | 17,148.97 | 24,008.56 for the first year |
+    | Canadore | 01165, 01176 | 22,877.08 | 32,027.91 for the 42-week year; "42 weeks" was read as credits |
+    | Canadore | 01033, 01202 | 20,897.87 | 19,052.32 tuition; this is a later year's total with other charges |
+    | Canadore | 01262 | 18,276.51 | 16,013.96 tuition; this is the total with other charges |
+    | College of the Rockies | Adventure Tourism, Social Work (Arts), Practical Nurse | 14,157.81, 16,036.74, 18,624.96 | first year 12,082.29, 16,830.90, 18,863.45; these are year 2 |
+    | North Island | Accounting (BBA) | 19,155 | 18,975 first-year tuition; this is a later year's total |
+    | Otago Polytechnic | 3702 | 26,600 | 29,600; this is after a scholarship |
+    | Wintec | 2834 | 10,465 | no international price; this is the domestic one |
+    | George Brown | 01242 | 38,454 (not showing; the feed gives 19,227) | 19,227 for two semesters; it was doubled |
+    - Rows: 9f8e480d, 4b1eb085, 2ac0a3ff, 0e064bc5, 3e6c5340, 7f9e2bfb, 0128a5b1, 2a232424, 3c26ecfa, b8c64c8c, fa13ae64, ae5c6c1f, c163fea1, b4ce8780, aa84a40a, ba876b9d, f283bf32, 45cf30af, 32d20463, 676eb1de. md5 of sorted `id|amount|evidence`: **89d50f2f639d09931a9639de91a7d8eb**; no lock. S1-UniAdmit, please read the pages first, as before. No replacement by hand.
+    - **For the owner, not a withdrawal:** Cavalli 2851 and 2852 show 21,000, an offer price; the page also prints 28,000. WITT 2212 shows only the Level 3 part of a 20-month course.
+    - Read and right: the other fees at Cambrian, Loyalist, George Brown, Conestoga and Canadore; Sheridan's four; Humber; Selkirk. Not swept yet: the New Zealand universities, and fees worked out from credits at other providers.
+  - **Next:** (d); the 20 rows and Wollongong after they run; the rest of the New Zealand sweep; job 550 at 14:41. Signed: S1-Acceptance
