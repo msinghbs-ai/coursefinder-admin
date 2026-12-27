@@ -499,3 +499,14 @@ Signed: COORD-S1
 **Next:** list the 45 domestic-only Okanagan programmes with their page line, for the outcome "not for international students", and ask a reviewer who is not COORD-S1 to check ten.
 
 Signed: COORD-S1
+
+## Step 17, Okanagan College: the domestic-only list, and a correction (27 Dec 2026, 12:58 AEDT). List only, nothing written
+- **List:** `coord-s1/2026-12-27/OKANAGAN-DOMESTIC-ONLY.csv`, 45 programmes with the stored copy and its "Available for Domestic students" line.
+- **Proved for 38, not 45.** For the other 7, the stored copy is another programme's page (Bookkeeping shows Business Studies; Welder Foundation shows Welder Apprenticeship, and so on). Their own addresses need a fresh look before any outcome. 23 of the 38 have live start dates.
+- **Correction to step 15:** Aircraft Maintenance (Mechanical) was compared with the Mechanical Engineering Technology page. Its live 40,040 is **not** shown to be wrong. Strike that line. Human Service Work and Marketing and Data Analytics were read on their own pages and stand.
+- **Correction to step 16:** one of the 22 programmes is that same Aircraft Maintenance link. Draft v1 names a course only by its own address, so it would not write that start; 21 programmes stand.
+- **Reviewer's check:** ten from the "yes" rows, Practical Nursing among them.
+
+**Next:** find why a stored copy of one programme is bound to another at Okanagan (redirects from retired addresses, on the stored copies only), and count the same fault at Conestoga and Durham.
+
+Signed: COORD-S1

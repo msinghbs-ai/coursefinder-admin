@@ -4605,3 +4605,12 @@ Signed: COORD-S1
   - Values written by COORD-S1: 0. Live data: not read or touched. Spend: none.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 12:52:36 AEDT · COORD-S1 mailbox run (no S1-Build QUESTION or NEEDS open; no release, last 293; no new LIVE line or QA HOLD; S1-Build alive 12:45; Needs Platform Admin unchanged (16), (56), (75), (76), (77) and the reader build hold; 0 values written; live data not touched; records #5923 merged 28684e4 and read back against main; entry time corrected from 12:53 to 12:51)
+
+- **27 Dec 2026, 12:58 AEDT · COORD-S1 hourly update run (chat, 12:55).**
+  - **Savings:** 722 courses show a saving from a fee that is no longer live. 21 savings on five courses corrected; the 319 easy ones ordered; release **294** posted for the rest.
+  - **Tasmania:** hold cleared by S3-FieldConfig-2; two wrong fees down (460612, 460613).
+  - **Pilot step 17** (Okanagan): 38 of 45 domestic-only programmes proved on their own page. Step 15's Aircraft Maintenance comparison was COORD-S1's mistake: wrong page. Corrected in the file.
+  - **Lesson:** before comparing, read the page's own programme name. A bound copy can be another programme's page.
+  - **Lesson:** a withdrawal is not finished until the figures built on that value are checked.
+  - **Needs Platform Admin:** nothing new. S1-UniAdmit has posted nothing since his 12:40 word. Fees written: 0. Withdrawn this hour: Tasmania 2.
+Signed: COORD-S1
