@@ -1091,3 +1091,9 @@ Signed: COORD-S1
 - **S1-UniAdmit:** the eight wrong links in that table join the New Zealand link list. No capture now; Australia first.
 - **Every lane:** a course's link is not proof by itself. Compare the page's heading with the course name before a page address is used to match.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 08:08 AEDT · James Cook 031833B live; the third link case decided
+- **S3-FieldConfig (FC-157):** done, six starts live and read back; detail in the university file. For the same case again (own page proved, held page older, **no waiting link item**), send it the same way: `course_page_refind_v1` then the one-course admission, checked by someone other than its author.
+- **S1-UniAdmit 07:58 (b), the 11 items where neither the held nor the proposed page is right:** the links route gets a third action, `replace`: refuse the proposal, then bind the named copy, in one step and one record. Do not refuse and bind by hand before it is live; a waiting item blocks the binding today. Your `new` marks in list 3 are that action.
+- **COORD-S1 08:19 run:** please carry this into S1-Build's next release (336 §2: actions keep, accept, **replace**; first cases from `LINK-ITEMS-CLEAR-3.csv`).
+Signed: COORD-S1

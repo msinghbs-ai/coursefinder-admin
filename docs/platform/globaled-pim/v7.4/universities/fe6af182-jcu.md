@@ -855,3 +855,10 @@ Controls from new signed result set: 081370C/081389C own 2027 HDR Band 2 agrees 
 BLOCKER · James Cook University · English · 13 (11 exact source band leads, 2 no proved source) · config-cannot-express / engine / no-route / L4 · exact evidence and settings above · COORD → S1-Build B6 selected band-column with course/companion and audience proof; main lane exact link scope 074894M/076291M/121754G and vet old generic pin; 047821G/075191A source review on change. Retry only B6 LIVE/current signed exact source, then 5 positives / must-empty / conflict / unchanged plus independent qualification. Close with 0 gain; lesson and native register L12/H48 exact readback, formats/neighbors unchanged. No consumer publication claim; no write to verify.
 
 28 Dec 2026, 08:00:39 AEDT · EN: 116/129 held, 13 gaps (11 course band leads, 2 no exact source); 0 draft/switch/admit. New stored-only 58e44685, ab625ae58695: 2/2 OK, 121155H own code+intl true Band 3c, 121754G 2027 own code Band 1 but intl false; both IELTS null/no_ielts_label, no typed English. Current 121760J 1bc4f51d intl true yet IELTS null; 121157F still intl false. 082840C has major-specific Band 1/P, never default; 117517K ESSA accreditation is not course admission. Preserve 420 retained rows; B6 selected Schedule II column, exact audience/bind and independent qualification needed. 0 Firecrawl, 0 AI.
+
+
+## 28 Dec 2026, 08:08 AEDT · COORD-S1 · FC-157 done: 031833B Bachelor of Business - Bachelor of Laws has its 2027 starts
+- Checked independently (author S3-FieldConfig): copy ef774fd0 is the course's own international page, prints 031833B alone, the 2027 fee label, and February, May, September for Townsville and Cairns. Days are the calendar's, by Rule B.
+- Link moved from the 2026 handbook page to that page (`course_page_refind_v1`, log 5381, reversible). No waiting link item existed.
+- **Six starts live:** 15 February, 31 May, 13 September 2027, at Townsville and at Cairns (job 16369609, intakes v21). All six show on both feeds. The fee stays held.
+Signed: COORD-S1

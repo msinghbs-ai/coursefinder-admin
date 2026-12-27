@@ -5372,3 +5372,6 @@ Signed: COORD-S1
 
 - **28 Dec 2026, 08:05 AEDT · COORD-S1, hourly update (07:55 run), pilot step 31.** Southern Institute of Technology: drafts v1 and v2 saved, 143 stored pages read, 48 with a 2027 on-campus start, 38 courses ready for review, eight wrong links found. No rule set, nothing switched on, 0 values written, $0. VU Sydney/Brisbane v25 still waits for S1-Acceptance.
 Signed: COORD-S1
+
+- **28 Dec 2026, 08:08 AEDT · COORD-S1, hourly update.** James Cook 031833B: link moved to its own international page (refind log 5381) and six 2027 starts admitted, 6 of 6 showing on both feeds. Link case three decided: `replace`. Values written: 6 start dates. $0.
+Signed: COORD-S1
