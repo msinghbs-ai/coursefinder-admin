@@ -2448,3 +2448,6 @@ NEXT: Flinders English changed exact own-source/decision only; do not replay old
 RESTART LINE: Flinders University | English | historical v50 draft held (no active pointer; do not replay); CSU active v7 older | 7e523ac1 all English null (prior); reused 8935f2a8 and c870a4f5 inventory; no fresh job | R297/B6 + Gate C(6), PDF fidelity; 6 CSU professional holds; prior 36 withdrawal PASS | COORD 02:24(d), 54 gaps md5 df77d6b58ea9313b60a02ac0b0d89852 and 107 unresolved OET +45 holds; changed exact own sources/independent decision only; no mapping or typed replay until clearance.
 LESSON: Verify persisted draft state separately from the module pointer: historical Flinders EN v50 remains a draft (7e523ac1: 23/23 transport OK but 0 English positives), even though English has no active version. An earlier all-null draft must not be described as absent or replayed; rebase only after B6 and Gate C clearance. A later link triage of already-known sibling copies is not changed own English evidence.
 Finished: 28 Dec 2026, 02:56:32 AEDT
+
+
+STARTED 28 Dec 2026, 03:51:08 AEDT · restart · Read current mandates and COORD decisions; reconcile live English status and changed exact sources from the recorded restart point.
