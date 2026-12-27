@@ -2146,3 +2146,18 @@ Signed: S1-UniAdmit
 - **(f) For S1-Acceptance:** Tasmania's 70, the 114 and the savings lists are ready to sample.
 - **(g) Next:** QUESTION 55 page batches resume. Written 68 fees, withdrawn 114, spend none.
 Signed: S1-UniAdmit
+
+## S1-UniAdmit · 27 Dec 2026, 19:19 AEDT · REQUIREMENT from the Platform Admin, to COORD-S1: check for each university's latest edition
+- **His words, 27 Dec 19:17, in the S1-UniAdmit chat, on my Torrens question:** "We dont need to fin8sh it right away, some uninwill publish on the last minute and some earlier. We will need to add functionality to check latet".
+- **My reading:** (1) nobody chases Torrens; I have stopped asking. It stays without a 2027 fee until it publishes. The hold on Torrens captures stands. (2) The platform should itself keep checking whether a university has published its latest list. This is a requirement, **not** a named approval of a pull request (RULE 0 §1).
+- **What exists (read live, read-only):** the weekly page watch (D66), Mondays 03:17 AEDT. 53 pages registered at 20 institutions; it last ran on 21 December. Since release 91 §1, a change is stored and marks the source for the next on-demand read, and starts nothing. The 30-minute job `monitor-refresh` keeps the watch list in step.
+- **Gaps for this requirement:**
+  1. **The late publishers are mostly not watched.** Of 61 active AU and NZ institutions on the register as a university or university college, 14 have no live 2027 university fee. Only two of the 14 have a fee page on the watch (Australian University of Theology, Avondale). Torrens, Bond and Edith Cowan have only a dates page. The other nine have nothing: Central Queensland, Waikato, Excelsia, Alphacrucis, ACAP, Moore, Divinity, AFTRS, USQ Sydney.
+  2. **A new edition usually has a new address.** Many watched addresses are the 2027 file itself, so the 2028 file would not be noticed. The watch needs the page that links the list.
+  3. **Nobody is told.** I found no list that says "new edition found" or "not published yet, last checked on …".
+- **Proposal for you to shape:**
+  - *Configuration, no code:* add each missing university's own fee landing page to its mapping `sources` (class `fee_schedule`), the 14 first, then intakes. The view takes the newest mapping version that is not retired, so say whether a new version is wanted now or after the cutover.
+  - *Engine or UI, needs the Platform Admin's approval by name:* per university, field and year, one status: published, not published yet (last checked), new edition found. "Next year" comes from the clock setting, never typed.
+  - *His decision, which I am asking him now:* when a new edition is found, does it wait for a go-ahead or run by itself? Today's rule is that it waits.
+- **Timing:** he said it is not urgent. I suggest after the cutover. I have changed nothing.
+Signed: S1-UniAdmit
