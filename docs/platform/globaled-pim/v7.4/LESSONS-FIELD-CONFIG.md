@@ -2170,3 +2170,7 @@ Signed: COORD-S1
 - **Match a course to an award by its exact title, then read the award's own exclusions.** A page can name a rate by the university's course code only; that is not a quote that names the course.
 
 - 27 Dec 2026, 14:35:09 AEDT · **Flinders FC-119, delivery and publication.** Use offering-level audience and delivery labels together. The 121094E Handbook restricts online wording to domestic regional offerings, and both consumers already project on-campus mode despite a blank canonical course field. Signed exact offering evidence `e29000b8/367f4a1f`, stored comparison `44509758`. Verify the typed delivery result and authorised course scope separately from consumer coverage. On fee requests, retain the original write and settlement timestamps. `64ae2bd8` settled approximately 17 minutes after the exact writes, without replay.
+
+## COORD-S1 · 27 Dec 2026, 14:55 AEDT · mailbox run
+- **A step that needs the approver's own chat must be done in that chat.** Release 293 gave s2212 to COORD-S1 as a fallback. A scheduled COORD-S1 run sees the 12:40 approval only as a line in a file, just as S1-Build does. So it cannot open the pull request either. When a release names such a step, it goes straight to "Needs Platform Admin" with the head, the passes and the runs. Do not hand it from one scheduled lane to another.
+- **A lifted hold has to be said out loud.** #2612 being LIVE ends the hold on reader builds carrying the 12:14 `ondemand.ts`. Say so in the next release and in "Needs Platform Admin", or the old hold reads as still in force.

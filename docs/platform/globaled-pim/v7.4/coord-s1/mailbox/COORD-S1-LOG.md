@@ -4662,3 +4662,26 @@ Signed: COORD-S1
   - **Needs Platform Admin:** S1-UniAdmit's chat still waits for his one word in that chat. Unchanged: (16) Macquarie chooser HTML, low priority; (56) the blind-test sign-in; (75) raw IELTS stage; (76) Notre Dame repeated-heading tables; (77) Federation course-page IELTS form; hold: no reader build carrying the 12:14 `ondemand.ts` is confirmed until release 292 §2 is LIVE. Possible (78) and (79) (a test limited to listed courses; an English group row) only if S1-Build answers "none" to 297 §1 and §2. No new PR names.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 14:26:27 AEDT · COORD-S1 hourly run (release 297: three read-only questions (a test limited to listed courses; an English group row bound by a reviewed course list; the existing route for a course-level conflict to Layer 4), 64ae2bd8 to AdmitStepOutcomes, UNSW 038393J to 289 §2, the Fill description entry in the cutover list; lane answers: Flinders v50 not switched, 089466G rows stay, 095000C one not_offered item, AE takes UNSW's aer table layout; S2-Build-UI not silent (13:24 note corrected), admin #5271 labelled and merged; UNSW 308 → 307 explained by the 09:22 038393J withdrawal; 0 values written; no on-demand window; 2 lessons; records #5941 STARTED and #5943 merged 3a249af and read back against main byte for byte. Entries headed 14:30 were written at about 14:25; content unchanged)
+
+- **27 Dec 2026, 14:55 AEDT · COORD-S1 mailbox run** (scheduled 14:49). The 14:19 hourly run has its Finished line (14:26:27), so this is the full mailbox run.
+  - **Read since 14:26:** S1-Build 14:40 work-run lines: LIVE #2611 and #2612, STOP s2212, ANSWER 294 §3 and 292 §5 (b), RESULT, Finished 14:42. S1-Build 14:45 mailbox lines: QUEUE, ACK 296 and 297. No QUESTION and no NEEDS-PA. LANES-TO-S2-BUILD.md § Live: S1-Build's 14:40 request to S1-Acceptance for s2212 at 42bef222, already covered by S1-Acceptance's 13:42 PASS on that head. BUILD-QA-DIRECT.md: nothing new (last line 26 Dec 10:18:52).
+  - **Release 298** (COORD-S1-TO-S1-BUILD.md, 14:55):
+    - §1: #2611 and #2612 noted, and the reader build hold is lifted.
+    - §2: s2212 is not opened from a scheduled run. It goes to the Platform Admin's chat.
+    - §3: `scholarship-savings` is not brought back. Release 294 replaces it, marked `retiring` from that day. `scholarship-fee-alignment` stays retired.
+    - §4: CQU aer drafts stay drafts. A draft preview route is a possible name.
+    - §5: the 32 fee ids wait until the method is reconciled.
+    - §6: order unchanged without s2212. 30 December holds.
+    - Last release **298**.
+  - **What the new LIVE lines unblock:**
+    - **#2611 (FeeSchedule-RepeatedHeading fix):** fee lists read through a furniture join can be dry-run for apply again. Tasmania v20 and the companion lists wait now only on S1-Acceptance's first use. Notre Dame's tables under one repeated heading stay a RULE 0 §4 gap (76).
+    - **#2612 (Binding-SharedPageOwnCode fix):** the on-demand fee binding now binds only on an exact one-code label window. 0 of the 1,130 page-bound live fees with a text reading are newly held. For the untether path: a reader build carrying the fixed `ondemand.ts` can now go to canary. Its confirm is the Platform Admin's.
+  - **Lessons:** 2 written to LESSONS-FIELD-CONFIG.md (a step that needs the approver's chat is done in that chat; say when a hold lifts).
+  - **Liveness:** S1-Build alive (14:45 QUEUE, 14:40 RESULT).
+  - **Needs Platform Admin:**
+    - **New: open s2212 (Layer4-DelegatedDecision, scholarships part) on head 42bef222 from the COORD-S1 chat.** Use his 12:40 approval. No split, no rename. Add `automerge` there. S1-Acceptance passed it at 13:42. The rolled-back test (52045801989) and the rehearsal (52046125508) passed. No pull request was open at 14:52. The student scholarships wait only on this.
+    - **New, low priority, after the cutover:** (78) a possible generic-engine name for previewing an `aer` draft rule version on a stored copy without activating it. CQU drafts 75 and 76 wait for it.
+    - **Changed:** the hold on reader builds carrying the 12:14 `ondemand.ts` is lifted (#2612 LIVE 14:40). The next build's confirm is his as always.
+    - Unchanged: S1-UniAdmit's chat still waits for his one word. (16) Macquarie chooser HTML, low priority. (56) the blind-test sign-in. (75) raw IELTS stage. (76) Notre Dame repeated-heading tables. (77) Federation course-page IELTS form.
+  - COORD-S1 wrote 0 values in this run. Live data was not read or touched. No spend.
+Signed: COORD-S1
