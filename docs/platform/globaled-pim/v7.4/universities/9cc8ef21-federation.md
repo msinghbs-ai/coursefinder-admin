@@ -526,3 +526,9 @@ Sheet L12, AU53 H19 updated and verified.
 - **Never register or cite again:** `…/630952/2027_HEd_Intl_Tuition_Fee_Schedule_Commencing.pdf`, "Version: June 2025". Twelve live fees still rest on it (`coord-s1/2026-12-27/FEDERATION-OLD-EDITION-12.csv`).
 - Their correction is stopped by two fee control pages on hold (2315e80e, 7be00d77). Question to COORD-S1 at this time.
 - The list reader (v0.9.38) takes the semester column as the yearly fee on 14 rows. Do not apply the whole list until S1-Build has fixed it.
+
+
+## EN correction checkpoint · 28 Dec 2026, 00:56:26 AEDT
+- S1-Acceptance 00:13(7) explicitly PASS, COORD-S1 00:24(b). 117557B IELTS default 9769bda3-4e87-44c5-8f9e-09c1b19c1e6d withdrawn receipt **462247**; 088144A d179eefc-1db2-48ab-b06e-9d4d90e832cd withdrawn receipt **462248**, each active and unlocked before; both publish refreshed acknowledged, canonical withdrawn and both Website v3 / Zoho v3 IN English arrays empty. Source ef8bf619-137e-4adc-ab75-4685812eb1c5 exact-current build job 71f072ed; 088144A own code remains unproved, no replacement inferred. No other fields touched.
+
+Sheet L12/AU53 H19 verified; 159/171 covered, 12 gaps.
