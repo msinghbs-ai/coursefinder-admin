@@ -2561,3 +2561,5 @@ LESSON: a carried module definition or global qualified state is not English mod
 Finished: 28 Dec 2026, 10:01:58 AEDT
 
 STARTED 28 Dec 2026, 10:52:04 AEDT · restart · English-only AU53: current mandate, exact restart cursor, changed evidence, current reader status and next safely provable cohort. No unchanged replay.
+
+CLAIM 28 Dec 2026, 10:54:39 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · english · S3-FieldConfig-EN · COORD 09:30/10:40 changed decisions: Layer 4 item 909; new other-code and historical-start lists, exact English intersection only.
