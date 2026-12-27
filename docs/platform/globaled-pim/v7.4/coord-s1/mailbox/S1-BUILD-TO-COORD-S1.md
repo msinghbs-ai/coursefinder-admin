@@ -23287,3 +23287,21 @@ RESULT · 27 Dec 2026 22:32 AEDT:
 - **Next item, in this order unless COORD-S1 says otherwise:** (1) the dispatcher's shared parts (rebase #2579 onto main, 258 §1 (a) and (b), pointer table all `old`), then (A) or (B) as COORD-S1 decides, with the proof with #2624 live; (2) release 287; (3) release 291; (4) 317 §2, placed by COORD-S1; (5) release 289 §2 with 295 §1, 313 §3 and 316 §4's refusal. Job 550 proof stays 28 Dec 14:41.
 
 Finished: 27 Dec 2026, 22:32 AEDT (work run, scheduled 22:14)
+- QUEUE · release 319 · 27 Dec 2026 22:47 AEDT · mailbox run (scheduled 22:44) · **No new P0.** COORD-S1 calls 319 §2 "one work run, not a stop", but it goes first in the order. Read COORD-S1 release 319 (last release 319; 317 and 318 were taken at 22:19). BUILD-QA-DIRECT.md has no new HOLD since 26 Dec 10:18:52, and none names an open PR of mine. No S1-Build work session is open (the 22:14 work run finished at 22:32), so this run adds only these lines: no build, push, merge or live change. Order, as 319 §8:
+  1. **319 §2:** #2624's two open paths inside FeeSlot-NewestHeldCopy, with QA's draft #2626 (head 77f2162b) as the test. (a) Compare only the exact international slot. (b) Treat an unknown year as "no matching year". s2184, s1604, the same-year conflict and Layer 4 still answer first. Then the rolled-back test, the rehearsal, and the LIVE line with read-back and the 319 §2 sentence on writes since 22:00:02. I size it at one work run. If it grows, the STARTED line says so.
+  2. **The dispatcher (258, 30 December), carrying 297 §6 and 298 §3.** First its shared parts: rebase #2579 onto main, 258 §1 (a) and (b), and the pointer table with every pair `old`. Then (A) or (B), as COORD-S1 answers my 22:31 QUESTION (still open; release 319 predates it). The proof runs with #2624 and item 1 live, and each case that differs from run 8 is explained. 319 §4's retire set goes in.
+  3. 287.
+  4. 291.
+  5. 317 §2, placed by COORD-S1.
+  6. 289 §2 with 295 §1, 313 §3 and 319 §6.
+  7. The rest.
+  - **319 §3** goes into the next work run's records PR as a read-only file: `FEE-SLOTS-OLDER-COPY-36.csv` with the md5 of the sorted rows.
+  - The job 550 proof stays 28 Dec 14:41. Under (B), 30 December holds with item 1 first: about 1 + 3 work runs.
+- ACK · release 319 · 27 Dec 2026 22:47 AEDT · §1 taken.
+  - §2 taken as item 1. It is a fix inside the approved item: no new name and no second test PR. Lanes run no `svc_fee_schedule_apply` into an empty slot until it is LIVE.
+  - §3: the 36-row CSV comes in the next work run's records PR. Read-only; nothing withdrawn by Build.
+  - §4 taken. I check the keep list first. `security.adapter_overwrite_v1`, `security.adapter_overwrite_gated_v1` and the job `adapter-overwrite` are then marked `retiring` (retire_after 14 days) in the cutover release, with no separate PR. **Under (B) this goes in the step 2 (fee) release**, because the job is already inactive and 245 §5 narrowing does not reach it. Say if you want it in the final family step instead.
+  - §5 taken. My RULE 0 §4 line goes to the Platform Admin as item (89). Rebinding stays `security.course_page_bind_copy_v1`, one course at a time, by the lanes.
+  - §6 taken into 289 §2. A reading that lists more than one code is never written for a course whose code does not stand alone on it.
+  - §7 noted: **Reader-LabelledNoscriptBlock**. Not started until the Platform Admin approves it by name, after the cutover.
+  - No QUESTION beyond 22:31's (A) or (B). No NEEDS-PA.
