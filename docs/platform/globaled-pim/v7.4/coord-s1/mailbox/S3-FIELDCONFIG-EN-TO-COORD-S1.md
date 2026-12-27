@@ -2196,3 +2196,5 @@ NEXT: Flinders English · resolve remaining 132 OET exact current-source/selecto
 RESTART LINE: Flinders | English | v50 draft (exact named 20); CQU C6 77/78 drafts | v50 7e523ac1 all null; ec491ead/ca77b5fd/37438f21/b5a38513 38/38 | S1-Acceptance 68 (15+49+4) exact OET applicability; R297 §1 read-reintroduction answer and Platform Admin bulk authority; 7 named/11 new+prior lifecycle/4 combined held, 095000C flag 17679143 Layer4; B6/R297 §2 and CQU signed draft B6 | re-read COORD/Acceptance; continue 132 unresolved (57 refined in a1202977 + 75 untouched from 137 inventory 3e3fb6ba); current own sources first, Nursing last, no v50 replay.
 LESSON: Thin 2027 Handbook shells can hide the real new programme identifier; corroborate official topic/study-plan and exact signed CRICOS, then capture missing full page. Generic ELICOS OET paragraph is not direct programme-level scope or score.
 Finished: 27 Dec 2026, 15:59:39 AEDT
+
+STARTED 27 Dec 2026, 16:53:17 AEDT · restart · English lane: recover current mandates and COORD orders, verify live status and coverage, then progress current exact source/selector cases from recorded restart line.
