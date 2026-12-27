@@ -5397,3 +5397,10 @@ RESTART LINE: James Cook University | 2027 fees | fees v19 on older build; no ne
 LESSON: Check the linked fee guide’s edition and the amount’s original fee period before using a university’s current course page or schedule.
 
 STARTED 28 Dec 2026, 06:26:06 AEDT · restart · Check the latest coordinator decisions and continue the James Cook fee evidence review.
+
+- **FC-153 · 28 Dec 2026, 06:37:12 AEDT · James Cook fees:** register reconciles all 59 live gap keys. New priorities: 031833B (A$38,376 SSAF-basis conflict, job `43d11e71`) and 121754G (A$45,712 annual-versus-total conflict, job `76df3e05`). Keep both held for exact university clarification. No activation or admissions. 095901K, 111728C and 105717A have exact 2027 handbook bodies, with no tuition clause; need a separate official price. [Exact rows](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A336%3AL365).
+
+RESTART LINE: James Cook University | 2027 fees and intakes | fees v19 older / intakes v21 current; no new draft | FC-153 jobs 43d11e71 / 76df3e05 / 58868023 / b2e93932 / abdbcea9 | 59 named fee gaps, FC-143 basis and 121754G period conflicts; item 95 grouped dates and item 97 total schedule held | check central tuition-only or named offer evidence for the remaining handbook and successor cases, then test only the exact newly proved values
+
+LESSON: If a handbook read returns only navigation, capture a rendered copy and verify its course code, title and edition. If a card and FAQ use different fee periods, retain both quoted labels and require exact published clarification.
+Finished: 28 Dec 2026, 06:37:12 AEDT
