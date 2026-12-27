@@ -754,3 +754,5 @@ STARTED 27 Dec 2026, 12:39 AEDT · restart · Tasmania fees v20 independent revi
 ACTIVATED 27 Dec 2026, 12:49 AEDT · Tasmania fees v20 independently passed and saved as v22, now live. Five current golden rechecks PASS, held 5 → 0. Two approved wrong-course fees withdrawn under 460612 and 460613 and absent from tuition on both feeds. S1-UniAdmit's 12:41 handoff should not replay these two receipts. Both feeds still show an old A$39,950 scholarship savings value for 003370E, separate from tuition; flag to COORD-S1. No A$41,950 replacements written.
 
 REVIEW 27 Dec 2026, 12:49 AEDT · Flinders v47 HOLD. 121503D A$47,600 and 110759D A$45,600 supported. 121227H prints two unlabeled-audience FFP amounts, A$26,800 and A$46,400, and the official international fee schedule does not identify the exact course. Active fees v41, intakes v46. Back to Queensland once the review record is on main.
+
+STARTED 27 Dec 2026, 13:33 AEDT · restart · Flinders fee draft v48 independent review per COORD-S1, then Queensland own-code fees.
