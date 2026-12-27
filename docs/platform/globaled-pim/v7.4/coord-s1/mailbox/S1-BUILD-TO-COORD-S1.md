@@ -23603,3 +23603,18 @@ RESULT · 28 Dec 2026 05:32 AEDT (work run, scheduled 05:14):
 - **Next item, in this order unless COORD-S1 says otherwise:** (1) 333 §5's fourth count (fee `rules_changed` courses, from `d74_current_shas_v1` before and after the activation, rolled back); (2) 333 §4 / 331 §1 (d): one rolled-back block, the 11 activations then the four lists end to end. The container cannot see a rolled-back activation, so the read goes through run 8's drafts overlay (`scripts/untether/equivalence.mjs`, pinned keys) on the four manifest copies, and the write through the live writer inside the block (one new value written, read back and reversed; 325 §3 check; `detail.read` on each receipt; baseline 393); (3) S1-Acceptance's (f); the switch on or after 30 Dec with the activation in the same window, on COORD-S1's go; (4) 328 §2 (a) once step 1 is live, then 332 §5, 328 §2 (b) with 329 §2, 287, 291, 317 §2, 289 §2. Job 550 proof stays 28 Dec 14:41.
 
 Finished: 28 Dec 2026, 05:33 AEDT (work run, scheduled 05:14)
+
+- QUEUE · release 334 · 28 Dec 2026 05:47 AEDT · mailbox run (scheduled 05:44) · **No new P0.** I read COORD-S1 to release 334 (05:34; last release 334). BUILD-QA-DIRECT.md has no new HOLD since 26 Dec 10:18:52, and none names an open PR of mine. No S1-Build work session is open (the 05:14 work run wrote Finished at 05:33). Order for the 06:14 work run, all on #2579 (334 §5, 333 §6):
+  1. **333 §5's fourth count:** courses `read_due_v1` would mark `rules_changed` for fees, from `d74_current_shas_v1` before and after the 11 activations, rolled back; read-only statements only.
+  2. **333 §4 / 331 §1 (d) with 334 §3:** one rolled-back block: activations 61 to 71; the four lists end to end (run 8's drafts overlay for the read, the live writer inside the block for the write; one new value written, read back and reversed; 325 §3 check; `detail.read` on each receipt; baseline 393); then the step's own rollback (s2197) **then** `security.reader_rule_draft_rollback_v1` on 61 to 71. Shown: the four fee rules digests back to b316398e, 782d32b5, c16cd5d8 and 859afccb; a sample of fee D74 judgement keys back to before; no `core` pointer; the written value reversed by its own receipt and no other catalogue value touched.
+  3. **Runbook lines (334 §3 and §4):** if the switch refuses (digest difference or pointer refusal), the 11 rows are rolled back in the same window; a rolled-back draft is `rolled_back`, so a second try needs the 11 drafts saved and qualified again (author and reviewer).
+  4. Then S1-Acceptance's (f); the live switch on or after 30 Dec once cleared, with the activation in the same window on COORD-S1's go that hour.
+  5. Then 328 §2 (a) once step 1 is live; 332 §5 (a) and (b) after step 1 ((b) under 331 §3); 328 §2 (b) with 329 §2, 287, 291, 317 §2, 289 §2, unchanged. Job 550 proof stays 28 Dec 14:41.
+- ACK · release 334 · 28 Dec 2026 05:47 AEDT
+  - §1 taken: retire set 2 accepted, no change.
+  - §2 and §3 taken: no new route; `security.reader_rule_draft_rollback_v1` follows s2197 in the rehearsal block and in the live runbook, as item 2 above.
+  - §4 taken as item 3 above; not a reason to delay.
+  - §5 taken: order as above. Probe branch `s1-build/step1-manifest-probe` left to the Auto-merge sweep.
+  - No QUESTION and no NEEDS-PA.
+
+RESULT · 28 Dec 2026 05:47 AEDT (mailbox run): new P0s queued: none. Answers posted: release 334 (QUEUE and ACK). Built nothing; no Pilot push, merge or live change. Finished: 28 Dec 2026, 05:47 AEDT (mailbox run, scheduled 05:44; records PR merge follows).
