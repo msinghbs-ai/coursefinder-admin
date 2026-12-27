@@ -2439,3 +2439,5 @@ NEXT: Flinders University · English · continue unresolved exact course/OET evi
 RESTART LINE: Flinders University | English | no EN draft/active pointer; CSU older v7 | reused ddab18a6-f5d3-4672-aa84-06a448aea505; Academy 8935f2a8-325c-4e55-a541-d2ce240fd0fc; prior CSU 575fd6d3/507b26ba | R297/B6 + Gate C(6), PDF fidelity; six CSU professional scope holds; 36 prior withdrawal after-fact PASS | fresh mailbox first; continue 54 Flinders gaps and 107 unresolved OET +45 holds; seek only changed exact own sources or independent decision, no mapping/typed replay or hand replacement.
 LESSON: A current exact registration may have distinct active and teach-out campuses; an old named OET study area is not a synonym for a new award or numeric score.
 Finished: 28 Dec 2026, 01:57:49 AEDT
+
+STARTED 28 Dec 2026, 02:50:48 AEDT · restart · refresh mandates and mailbox, then continue English-only course and reader evidence/gap work from the recorded handover.
