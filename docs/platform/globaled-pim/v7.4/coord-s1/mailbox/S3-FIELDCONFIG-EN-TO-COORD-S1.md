@@ -2559,3 +2559,5 @@ NEXT: UNSW Sydney English 218 gaps on materially changed selected source/decisio
 RESTART LINE: Newcastle CLOSED with blockers | English | v52 retired, v53 older global qualified, v56 carries EN but no English pointer; fees49/intakes56 | e5c0f11b (6 positive / 2 audience-false empty) + 4b244e58 exact control | B6/Gate C, distinct in-scope empty/conflict and independent qualification; no English switch under R342 | next changed exact source in live gap order, UNSW 218 first.
 LESSON: a carried module definition or global qualified state is not English module qualification; a wrong-audience empty cannot establish the valid in-scope negative.
 Finished: 28 Dec 2026, 10:01:58 AEDT
+
+STARTED 28 Dec 2026, 10:52:04 AEDT · restart · English-only AU53: current mandate, exact restart cursor, changed evidence, current reader status and next safely provable cohort. No unchanged replay.
