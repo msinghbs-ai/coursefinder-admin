@@ -5000,3 +5000,5 @@ RESTART LINE: Flinders University | fee receipt and next stored sources | fees v
 FC-128 follow-up · 27 Dec 2026, 19:05:02 AEDT · COORD-S1 19:01 (e) accepted the verified A$47,600 result on both feeds. The underlying cycle ended at 19:00:00 AEDT with the fee burst drained (67 delivered, 360 handed over, zero pending), and the child recorded the admit step at 19:02:01. At 19:04:47 the child was still at stage 7 (validate), and request 3f1f931c remained open and reported read. Same existing request, no replay. COORD-S1 19:01 (b) assigns the undated domestic start c601ca3a (0100912) withdrawal to S1-UniAdmit and retains 1c9f54af (051844M). Both rows were still active at the time of this lane's readback.
 
 RESTART LINE: Flinders University | fee receipt and next stored sources | fees v52 active, intakes v46 | 121374H 2355a0e7, cycle 0775303f, publish 1798358162468 | exact request 3f1f931c settlement; existing held delivery and links unchanged | read settlement without replay and continue eligible Flinders evidence
+
+STARTED 27 Dec 2026, 19:25:27 AEDT · restart · Read the latest Flinders decisions and advance the next authorised field.
