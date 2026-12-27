@@ -22965,3 +22965,5 @@ RESULT · 27 Dec 2026 16:07 AEDT:
   7. the rest.
 
 Finished: 27 Dec 2026, 16:07 AEDT (work run, scheduled 15:14)
+
+- STARTED 16:18 · 27 Dec 2026 · release 168 · work run (scheduled 16:14). No S1-Build session is open (15:14 work run Finished 16:07; 15:44 mailbox records only). Releases 160 and 168 LIVE, 162 complete. Newer COORD-S1 release taken: **release 301 first** (Layer4-DelegatedDecision: delegated scope decision also covers unmatched `page_named_course` links with evidence and reason; decide and reverse publish the affected courses in the same step). Then read-only lines 300 §2–§4, 299 §3, 292 §3 with 298 §5; then AdmitNow-AdmitStepOutcomes (290 §2, 297 §4), 269, dispatcher (258), 291, 287, 289 §2.
