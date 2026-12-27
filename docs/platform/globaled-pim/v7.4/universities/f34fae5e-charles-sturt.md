@@ -379,3 +379,54 @@ Two current build (ab625ae58695) diagnostic jobs, hash-pinned page_text_v1 575fd
 - 022016K: 17deaa68-9622-403c-9b9c-42ee781fbcc3 title Pharmacy (Honours), shell without code/ELP; current bound lead is mismatched fee list. Hold exact Bachelor of Pharmacy, no score inferred.
 - 071461E: no own stored medical radiation/radiography URL found; only mismatch course-fees. Maintain independent hold, no diagnostic radiography scope inference.
 Post coverage CSU 21/67, 46 gaps, +34 deliberate wrong values down; sheet L12/H30 verified. No new capture, no mapping, no field write except approved rows. Lesson: full older own-title cards may print a sibling CRICOS; newer template shell alone is not source. A regulator reference is not a numeric field proof.
+
+## FC-144 · 28 Dec 2026, 02:29:09 AEDT · COORD-S1 02:00(d) · two exact CSU session reads
+
+Tested an unsaved adjustment to the active v21 configuration on exact signed 2027 international course copies. The two course cards show Sessions 1/2/3, on campus at Sydney and Melbourne, with the previous Sunday's day. The approved Principal Dates evidence `c13bd1e9-5337-4434-b489-f93e3eafac71` and decision `7e406d5f-9d73-42df-8112-a540ac3e1f08` supply the teaching dates. Exact new copies from signed text job `0f949792-8002-4673-8deb-7f75f5cb5475`:
+
+- [117253G](https://study.csu.edu.au/international/courses/graduate-diploma-of-business-data-analytics) · `73b83418-3411-49d2-9da1-c715977f10fc` · `2e4bff38ca34a6500ef0853c0883ba7836d06ea43cb95d5d42d6be572f6161aa`
+- [117250K](https://study.csu.edu.au/international/courses/graduate-diploma-of-project-management-and-leadership) · `c161445a-4254-4c25-86d1-b1164bf5f50c` · `d67dabc37454a8607d54900906e49c9db57b6f88ff874daa94f17354680c1f7b`
+
+Baseline `b41611a8-a382-4ae4-bd91-b520172ce88c` and initial draft `bb6313c1-1b4f-4150-b9a0-032c60443e80` each did 9/9 on build `ab625ae58695`. Both exact courses returned `no_match` because the initial draft lacked year_context. Corrected job `1895263b-e3f5-460b-91cd-1dea05cce51d` also did 9/9 and returned 1 March, 12 July and 15 November 2027 on both. The six facts preserve course quotes, signed hash and international audience; dates are traced to the official calendar rather than the course card. The current calendar guard returned no fault on all six. Draft intake digest `7b79a6f7cabfeb500bf159783f04fcc9a8a9c1dcc01d0725978eb98cc6112429`. 0101014, 057781F, 107739A, 029254F and 012006F outputs were identical to baseline. Older bound copies 82454e31 and d5c13af9 still produce no intake. No catalogue write.
+
+```json
+{
+  "append": {
+    "patterns.intakes": [
+      {
+        "kind": "session",
+        "re": "(?<period>Session) (?<num>1) : February 28, {year}\\nOn Campus\\nSydney, Melbourne(?=\\n|$)"
+      },
+      {
+        "kind": "session",
+        "re": "(?<period>Session) (?<num>2) : July 11, {year}\\nOn Campus\\nSydney, Melbourne(?=\\n|$)"
+      },
+      {
+        "kind": "session",
+        "re": "(?<period>Session) (?<num>3) : November 14, {year}\\nOn Campus\\nSydney, Melbourne(?=\\n|$)"
+      }
+    ]
+  },
+  "set": {
+    "year_context": [
+      {
+        "source": "text",
+        "re": "Study mode and sessions\\nOn Campus\\nNext session start: February 28, {year}\\nView all start dates & locations"
+      }
+    ],
+    "calendar": {
+      "note": "reference only (default_intakes off): official 2027 Session 1 begins 1 March 2027, Session 2 begins 12 July 2027, Session 3 begins 15 November 2027; course pages print their own dated session starts, which are read as printed",
+      "year": 2027,
+      "source": "Charles Sturt University 2027 Principal Dates",
+      "evidence_id": "c13bd1e9-5337-4434-b489-f93e3eafac71",
+      "periods": {
+        "Session 1": "2027-03-01",
+        "Session 2": "2027-07-12",
+        "Session 3": "2027-11-15"
+      }
+    }
+  }
+}
+```
+
+Keep the current generic dated pattern. Before qualification, independently confirm case handling and the intended calendar match; rebind each exact copy through the existing route after cutover. Then run the two-course Admit now and compare both feeds. This is a stored-copy result, with independent qualification pending. Google register A352:L353 and AU53 J30 verified.
