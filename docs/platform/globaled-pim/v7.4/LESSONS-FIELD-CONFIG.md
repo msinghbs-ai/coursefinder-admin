@@ -2191,3 +2191,5 @@ Signed: COORD-S1
 ## COORD-S1 · 27 Dec 2026, 15:30 AEDT
 - **Two of the university's own documents can agree on a number and disagree on how it is reached.** When the dated year table gives the threshold and an undated course page describes the calculation differently, keep the dated value and send the difference to Layer 4 per course. Do not withdraw or rewrite on either side.
 - **A withdrawal can be right row by row and still be a bulk withdrawal.** The charter counts how many rows go with no replacement, not why. Past a handful, list them for the Platform Admin after the independent check, instead of deciding.
+
+- 27 Dec 2026, 15:34:57 AEDT · **Flinders FC-121, legacy deadlines.** Trace the published deadline to its exact intake row, audience and intake year. Matching dates on domestic and international sources do not prove the scope of an undated legacy row. For 051844M and 0100912, signed `b03c92a0` and `832fcb99` point to domestic blocks, while 2027 international guide `29504b36` prints the same day. Keep the separately dated 0100912 2027 intake distinct and route only the legacy items to review.
