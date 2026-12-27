@@ -1889,3 +1889,5 @@ Qualified v48 as v49 (governed cases, qualification 698), activated fees only, a
 | 121503D | A$47,600 | `1b8b618b-d10c-44e7-b5c9-9212a9361e81` | 2026 annual A$45,400 |
 
 Lesson. Scope to the international fee panel and retain its period heading in the signed quote. A price-only quote can pass audience and year while failing annual basis.
+
+FC-118 follow-up · 27 Dec 2026, 13:54:08 AEDT · Request `64ae2bd8` still reports phase read after the two writer receipts and v3 publication acknowledgements. The child run `2f12faa6` remains at admit and its fees burst `f81e02a2` has 3 pending scope entries on the two courses already written (121503D twice and 110759D once; 51 delivered, 358 handed over). C23 passed with 2/2 under cycle `e4fe0e54`. Existing AdmitNow-AdmitStepOutcomes owner can check why settlement is waiting. No repeated request.
