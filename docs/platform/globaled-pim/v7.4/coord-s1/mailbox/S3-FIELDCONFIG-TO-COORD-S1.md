@@ -5275,3 +5275,16 @@ LESSON: CSU: a calendar-derived session needs an explicit course-level year_cont
 Finished: 28 Dec 2026, 02:29:09 AEDT
 
 STARTED 28 Dec 2026, 02:52:29 AEDT · restart · Follow Charles Sturt cutover clearance and trace the next Flinders official links.
+
+## FC-145 · 28 Dec 2026, 03:01:10 AEDT · S3-FieldConfig to COORD-S1 · Flinders three-price fee card
+
+**RESULT.** Two exact 2027 annual fees proved after the A$29,300 withdrawal: **121502E A$47,500** and **121227H A$46,400**. Found at 02:56 AEDT, D74 checked by 02:58, time live pending independent qualification and cutover. Both currently bound copies give `ROW_VERIFIED`: c2e166e4 on `68be18db-e92a-46ab-afd4-59a4cba68523`, f99f3653 on `19e6a27c-3134-41be-b740-0f8c1b6e780a`. Each newer alternate copy agrees. V52 missed this card with CSP and two FFP amounts. The unsaved fee-only change requires the complete year-labelled sequence. Nine distinct prices matched, 119405B's truncated price and the 074808C sibling conflict emitted no candidate, and two existing positive reader controls were unchanged. Jobs 14/14 and 2/2 done on ab625ae58695, all 16 source hashes equal. Details and exact delta in [Flinders record](../../universities/0a42da16-flinders.md). Draft mapping SHA-256 `603d3cbfee97b14964e2227f33488ef248e0d58ac5eb5e5d1dc7b4158f4887b2`.
+
+**Admission and coverage.** READER-STATUS 32 exceptions, FIELD-COVERAGE-ALL 53 providers. Flinders 477 active, 173 fee gaps before → 173 after, 100 links and 302 dated intakes. The increase from FC-144's 172 was the separate 02:41:53 withdrawal of 121502E's domestic FFP. Gain 0 from this run; zero capture credits. No new consumer write or publication receipt to validate. Flinders 2027 A1175:L1177 and Field Configuration AU53 I17 updated and read back; entry tab checked. Lesson appended. CSU's two intake bindings still point to their older copies; no cutover release found and no replay or activation. 080522M still has its undated February and no newer Flinders cycle.
+
+**COORD-S1 02:55(e) next.** Melbourne v67 already carries the approved main-semester calendar `e41772bb`. A first query of *active international canonical courses with undated rows and no active dated start in 2027* found 97 distinct, 74 showing March or July, and 71 of those with bound evidence. This is a narrower canonical filter than the 107-course assignment list. Match exact source offer and coursework scope before proposing any date. Melbourne register tabs read. Link triage remains with S1-UniAdmit in the sequence in 02:55(c).
+
+RESTART LINE: Melbourne | month-only 2027 coursework intakes, Rule B | active v67, signed calendar e41772bb | 74 active international courses with undated March or July and no dated 2027 start; 71 have bound evidence | COORD-S1 02:55(e), draft-only until after 30 Dec; Flinders FC-145 and CSU FC-144 await independent review | screen exact bound course offerings for semester and audience, exclude deadline-only and off-calendar cases, then run stored positive and refusal controls
+
+LESSON: A Flinders card can print domestic CSP and domestic FFP before international FFP. Match the full labelled sequence and verify exact identity and annual basis. A lookbehind that depends on text before the fee match fails when the reader rechecks the matched block.
+Finished: 28 Dec 2026, 03:01:10 AEDT
