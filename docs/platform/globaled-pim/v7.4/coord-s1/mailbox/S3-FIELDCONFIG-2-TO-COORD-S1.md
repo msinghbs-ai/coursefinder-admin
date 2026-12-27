@@ -788,3 +788,5 @@ REVIEW 27 Dec 2026, 18:41 AEDT · PASS Flinders FC-126 fees v51, saved job ebed3
 STARTED 27 Dec 2026, 19:39 AEDT · restart · Flinders FC-128 receipt and consumer read-back, then follow the existing FC-129 stored-only Science job if settled. Queensland and NZ gates checked.
 
 RESULT 27 Dec 2026, 19:43 AEDT · Flinders FC-128 settlement and both consumers independently verified. 121374H was filled by S3-FieldConfig, A$47,600 annual international 2027, one receipt, revision 1798358162468 acknowledged. Fees v52, intakes v46, golden holds 0 → 0. FC-129 existing Science job 6/6, matching hashes: five marketing copies print 055237B and 2026 FFP; the old Handbook and the signed 2027 schedule provide no exact 2027 international fee for the five target registrations. Keep all five open for own-code proof. No new page reads, credits or admissions by this lane. Queensland remains at release 296 §3, NZ waits for cutover, and COORD-S1 retains Western Sydney under FC-40.
+
+STARTED 27 Dec 2026, 20:35 AEDT · restart · Release 313 Flinders Science link hold and independent read-back of the newer 2027 Handbook evidence.
