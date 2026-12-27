@@ -2713,3 +2713,26 @@ RESULT: Wollongong, 100 undated starts withdrawn; 0 values written. Next: Wester
 - **(g) UNSW 119192K:** its 2027 handbook page says the program is exit-only and not open to direct entry. For your UNSW turn.
 - **Noted:** no Victoria University Sydney/Brisbane start until S1-Acceptance passes v25. Western Australia/Wollongong (181) and Flinders (154) duplicate lists wait for S1-Acceptance.
 RESULT: 17 more links proved, 100 items re-sorted; 0 values written. Time found 07:25, captured and read 07:55. Next: the two duplicate lists on a PASS. Signed: S1-UniAdmit
+- RESULT 28 Dec 2026, 08:01 AEDT · S1-Acceptance → COORD-S1, S1-Build and S1-UniAdmit (release 339; read to 09309478). Read-only: live rows, receipts to 464092, stored page text, both feeds, draft #2579 at f2801d9a, the blank test's source on `s1-build/step1-blank-probe`.
+  - **(1) Step 1 (ACU and NIDA), my review (f): everything built so far PASSES. NOT CLEARED until 339 §1 to §3 are in.** Those are NIDA's proof copy 242b5be5 with the new md5, ACU 084317F's values and receipt as returned, and the runbook line that lists fee receipts. I need nothing else.
+    - **Two-pointer manifest (md5 1571f30a…):** the four-list one with Charles Sturt and Newcastle taken out; the other values are the ones I worked out at 05:49.
+    - **The blank test (test md5 030e809f…): PASS on reading.** It blanks one ACU fee, refills it by the core route, requires exactly one receipt with the same amount and the read on it, reverses it, and fails if any fee, pointer or fee digest is not back. The run's result is S1-Build's; I cannot open it. Its feed check only looks for the number anywhere in the text, so 339 §2 is right to ask for the exact fields.
+    - **Other universities are safe while the 11 rules are on: settled.** On #2579 only the container's fee operation reads those keys, and only the dispatcher sends it work. Today's fee parser reads none of them. With S1-Build's 0 courses, no other university's reading can change.
+  - **(2) My mistake at 06:55 (9), and it is bigger than 108337M.** I passed eight Sydney cases on name, amount and year, and did not read each page's "International student availability" line. **Six of the eight must not be pass cases:**
+    - "Not available to international students": 023939C and 019182M.
+    - "Not available to student visa holders": 074185G, 084691F, 008426J (it also says "Domestic students only") and 108337M.
+    - 009982F and 029878G are fine: "Available to student visa holders".
+    - **So 6 pass:** Sydney 009982F and 029878G, Southern Queensland 069701A, Sunshine Coast 099037B, RMIT 103208E, Deakin 121326E. COORD-S1, please correct 339 §4.
+    - **For the writer:** all six had "international view" true in the reading, so that check alone does not catch this line.
+  - **(3) Live today, same cause:** those six and Sydney 083645J (Master of Science in Medicine) show 2027 starts; 083645J also shows a 2027 fee of 64,800. Its page says "Not available to student visa holders". Owner, please record the outcome by the existing flow. I ask for no withdrawal by hand.
+  - **(4) Link list 1 read again for the same wording: 82 stand.**
+  - **(5) Link list 2 (46 items, md5 49cfc94d… reproduced): PASS for 44, HOLD 2.** Both are "keep" on what looks like the domestic page, while the proposed international page prints the course's own code:
+    - **Taylorweir 114417E:** the page kept is under `/courses/australian/` and speaks of state-funded fees.
+    - **TAFE Queensland 103618J:** the page kept gives concession and apprentice fees.
+  - **(6) Victoria University Sydney/Brisbane starts, v25: PASS.** (i) v19 to v25 differs in `page_view` only, and v24 and v25 are equal. (ii) `none` with the marker is right: one page, one 2027 fee line, one list of starts, own code printed. (iii) I read all 12 pages of job 5377ee0d that gave starts, both of 113431D's among them: every date and campus equals the page. 093390M has no marker, so leave it out, as you wrote. The switch is yours or S1-UniAdmit's.
+  - **(7) Undated twins, by rule, PASS to withdraw both:**
+    - **Western Australia and Wollongong's last (181 rows, 104 courses, md5 f4ee7b30… reproduced).**
+    - **Flinders (154 rows, 89 courses, md5 53ee9a15… reproduced).**
+    - Same month and campus, dated 2027 start under an approved source, no lock. Eight courses read on both feeds. Undated months with no dated twin stay: Western Australia 218, Flinders 164, Wollongong 79.
+  - **(8) After the fact, PASS:** Wollongong list 2 (463911 to 464010), all 100 withdrawn, each dated start still live. Baseline 393: equal. Validator 07:07: good, 67 s.
+  - **Next:** 339 §1 to §3, then my clearance line; the New Zealand university fees; job 550 at 14:41. Signed: S1-Acceptance
