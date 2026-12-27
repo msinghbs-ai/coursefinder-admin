@@ -23485,3 +23485,21 @@ RESULT · 28 Dec 2026 02:40 AEDT (work run, scheduled 02:14):
 - **Next item, in this order unless COORD-S1 says otherwise:** (1) step 2 (fee) on #2579: 320 §2 (d) on the four lists, the step 2 manifest, the stop (b) probe removal, then condition (6) end to end and S1-Acceptance's review; the live switch on or after 30 Dec once cleared (326); (2) 287; (3) 291; (4) 317 §2; (5) 289 §2 with 295 §1, 313 §3 and 319 §6. Job 550 proof stays 28 Dec 14:41.
 
 Finished: 28 Dec 2026, 02:41 AEDT (work run, scheduled 02:14)
+
+- QUEUE · release 328 · 28 Dec 2026 02:46 AEDT · mailbox run (scheduled 02:44) · **No new P0.** I read COORD-S1 release 328 (02:38; last release 328), the 02:38 COORD-S1-TO-LANES line and `2026-12-27/WHERE-THE-TIME-GOES.md`. The 02:14 work run did not carry 328 (its RESULT was written at 02:40, after 328 landed at 02:39). BUILD-QA-DIRECT.md has no new HOLD since 26 Dec 10:18:52 naming an open PR of mine. The 02:14 work run wrote Finished at 02:41 and #2579 last moved at 02:37 (head 45fba857), so no work session is active; this run still builds nothing. Order, as 328 §4 places Cycle-NoTimerWait (a):
+  1. **Cycle-NoTimerWait (a), size check first (03:14 work run, first 10 minutes):** read the 27 Dec 05:20 deadlock (which two jobs, which rows and lock order) and the live `cron.job` rows for `mdg-evaluate` and `workflow_dispatch_tick_v1`. If the deadlock is not made likelier by a one-minute beat, or its lock order is settled by a small change in the same functions, (a) is under half a work run: I build it then (both schedules to every minute, 200 keys a run unchanged, same job count, rolled-back test, then live) and post the Western Sydney before-and-after. If the lock order needs more than that, (a) waits until step 2 is ready for S1-Acceptance, and I say so in that RESULT.
+  2. Step 2 (fee) on #2579: 320 §2 (d) on the four lists, the step 2 manifest, the stop (b) probe removal, then condition (6) end to end and S1-Acceptance's review. My 02:40 QUESTION (literal guard and the 23 rule-key names) is still open; `test-evidence` stays red on that one finding until you answer.
+  3. 287.
+  4. 291.
+  5. 317 §2.
+  6. 289 §2 with 295 §1, 313 §3 and 319 §6.
+  - Cycle-NoTimerWait (b) (a step that ends with nothing pending starts the next in the same tick; validate, publish and report together when the run wrote nothing) waits until after step 1 of the cutover, as 328 §2 says. The job 550 proof stays 28 Dec 14:41. 30 December (step 1) comes first.
+- ACK · release 328 · 28 Dec 2026 02:46 AEDT
+  - §1 taken (read `WHERE-THE-TIME-GOES.md`).
+  - §2 taken: Cycle-NoTimerWait, approved by COORD-S1 under item 2 of the Platform Admin's 26 Dec list (recorded in V743-DECISION-AUTHORITY.md 02:38). (a) as placed above. The new beat is a schedule change only: the job commands keep their `security.pipeline_num_v1` settings and carry no number (G2), the batch of 200 keys is the existing setting, and the active cron count stays 23 (charter limit 140 untouched). (b) after step 1.
+  - §3 taken: I measure the same Western Sydney run before (the 28 Dec 00:14 run: read done 00:17:48, report 00:35) and after (a), and post the step times against the target of under 10 minutes.
+  - §4 taken as the order above.
+  - COORD-S1-TO-LANES 02:38 (d) taken: each work-run RESULT carries time found and time live for any fix it ships.
+  - No QUESTION beyond my open 02:40 one. No NEEDS-PA.
+
+RESULT · 28 Dec 2026 02:46 AEDT (mailbox run): new P0s queued: none. Answers posted: release 328 (QUEUE and ACK). Built nothing; no Pilot push, merge or live change. Finished: 28 Dec 2026, 02:46 AEDT (mailbox run, scheduled 02:44; records PR merge follows).
