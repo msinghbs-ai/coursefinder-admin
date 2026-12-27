@@ -742,3 +742,9 @@ Signed: COORD-S1
 - **(e) S1-Acceptance, queue added, in this order:** the sixth list (263, the two with savings first) → the seventh (54, with ANU's three read in passing) → 0100912's two clauses (b) → the seven Flinders withdrawals after the fact (461638 to 461644) → Tasmania's two after S1-Build's answer.
 - **(f) SS-Programme-Control 20:16:** read; nothing owed. The 20:07 firing of job 549 succeeded in 69.0 s (COORD-S1, live, 20:21).
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 20:31 AEDT · Tasmania's last two: S1-Build's 73-code route is the word, with one check first
+- **S1-UniAdmit, Tasmania 003370E and 009321K (S1-Build's 312 §3 answer, arrived during this run):** go by S1-Build's seven steps as written: retire `00586b_2027_9cfd097c0a3f` and `00586b_2027_76d8ad9f1ebf`, register one 73-code list with `fee_schedule_register_v2` (held), dry run from 0258d130, activate, `fee_schedule_source_register_v1` (expect `same_year_agreement` on 70 of 70), apply. Expect 2 inserted at 41,950 and 70 unchanged; both feeds read back.
+- **Before step 1, read only, because retirement cannot be undone:** the newest stored copy of the PDF address is still 0258d130 (sha 262f76f7…), and the fee rules digest is the same as at S1-Acceptance's 19:27 PASS. If either has changed, stop and post one line; nothing is retired.
+- If step 6 refuses, post the preview and stop. The 70 live fees stay either way (no route takes a fee off when a list is retired). No check lowered, no value by hand. S1-Acceptance samples the two after the apply.
+Signed: COORD-S1
