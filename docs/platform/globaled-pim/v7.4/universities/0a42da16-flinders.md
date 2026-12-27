@@ -3422,3 +3422,19 @@ Fresh exact bound international pages read by current build ab625ae58695 hash-ma
 - 114104M Pre-Masters Program - Health: e487af10-824b-4daa-8d7c-4e3fd2a85fd5 / 690f2f7aee03d313c2b4dd907de0d7de678d94cac3d584c2840641fe510859a1 / https://www.flinders.edu.au/international/academy/courses/pre-masters-health-program; 2027 own course card and distinct named components; no admission.
 - 114105K Pre-Masters Program - Information Technology: c04b56ef-168d-4151-a74a-8a33936fa6a9 / 57d84546a52b650e9491a60825e23cd066e439107acf22c259a5e9cb099a5a3a / https://www.flinders.edu.au/international/academy/courses/pre-masters-information-technology-program; 2027 own course card and distinct named components; no admission.
 Flinders 423/477 covered, 54 gaps; 107 unresolved OET / 45 prior holds carried from existing recorded queue; no withdrawal request or lifecycle conclusion. Source-only proof strengthens three, not a new typed admission. Sheet L12 / AU53 H17 verified. Resume the outstanding 54 exact own sources and OET, current stored-first, do not replay failed or settled; PDF guide bands withheld until fidelity. Lesson: exact source band pairs do not imply equal minimum; typed proof must preserve all explicitly named components.
+
+## FC-142 · 28 Dec 2026, 01:33:12 AEDT · Independent-pass Flinders withdrawals
+COORD-S1 28 Dec 01:24(h) authorises the exact rows passed by S1-Acceptance 01:21(8). In the same governed SQL statement, all 13 rows matched provider, active status, unlocked state and digest `a30236ff6a6d2d0e3a50dcbfca1f6e37`. One receipt per row.
+| CRICOS | Proof | Withdrawn row → receipt | Website and Zoho read-back |
+|---|---|---|---|
+| 002701K | `5c4ca9e9` | `1942a82b-59f7-46f7-af46-71c80340831e` → 462323 | Neither feed has an intake. Own card prints January; exact day and year still to prove. |
+| 0101000 | `8136a07b` | `9638f742-39f0-4ee4-b876-5acd2cc91dc8` → 462324 | April and October month labels visible in both feeds. |
+| 094010J | `e7e83c3b` | `0f415ce1-84f2-46c2-917b-e52b00126a56` → 462335 | No intakes on either feed. Both show CRICOS registered total A$80,700, separately sourced. |
+| 094010J | `e7e83c3b` | `00517862-4fbf-4d2e-b631-bceffbd04b05` → 462333<br>`b7272d79-5da2-4f8c-a6da-9e510c053560` → 462334 | No intakes on either feed. Both show CRICOS registered total A$80,700, separately sourced. |
+| 111240E | `a396f755` | `389629a3-8c80-4ce4-bd8e-5e69dbdc3e71` → 462325<br>`ab2080d9-14da-44db-baa0-1ae5d9a5409b` → 462326 | 1 March 2027 remains on both feeds. |
+| 111906A | `73d36ba8` | `176e94b8-7567-4468-946c-d24fd934d4c8` → 462327<br>`251b637e-aaf7-4c92-80e1-1e966311f34a` → 462328 | 26 July 2027 remains, with July and October month labels; February is a remaining reader gap. |
+| 113748E | `cb85241a` | `1d31bbb4-d25f-4922-a70d-4e93285e8519` → 462329<br>`3152a5ff-6e70-4608-a0fd-bec5d51d6a8e` → 462330 | 1 March 2027 remains on both feeds. |
+| 121502E | `8c697fbc` | `6ad4df21-9405-488b-8ee1-fcfda4d51619` → 462331<br>`e6d8ad7d-e9cd-44a6-a33f-f64f43745354` → 462332 | 26 July 2027 remains on both feeds. |
+Twelve canonical intakes now read `withdrawn` and the historical 2020 fee reads `inactive`. Both consumers return both dated starts for 083454E and still return the held 121291M rows. 002701K requires its own January evidence with an applicable year and date. The other unresolved Flinders cases remain held for independent review or better provenance. No admissions, reader jobs or capture credits in this cycle.
+Both mandatory reports ran. The AU53 reader-status report had 32 exception rows. Flinders post-change coverage: 477 courses, with gaps in official links 100, fees 172, dated intakes 302, deadlines 476, English 54, academic entry 289, descriptions 262, campus 1 and delivery 85. Duration has zero gaps.
+Google register verified: `Flinders 2027!A1164:L1171` and `Field Configuration AU53!J17`.
