@@ -2637,3 +2637,5 @@ NEXT: Sydney highest remaining AE gap, check new COORD orders and current source
 RESTART LINE: AU53 locked set / ranked fresh deltas | AE India/Nepal/global | no new mapping during cutover; CQU75/76, Flinders v3 held | CSU current 0f949792; Federation signed PDF e1eb6125 (older build), COORD 23:28(a)2/(a)6 | B6 typed entry, source binding, Federation country outcome via aer; 107952G still CRICOS/offer bridge; record PR #6108 automerge pending | verify #6108, refresh COORD/B6, Sydney then Melbourne/UNSW/Flinders by live gap ranking; new exact signed source only, no resolved lock replay.
 LESSON: An explicit unavailable country pathway is not zero or absence; retain general course requirement. Template-wide negative can be superseded by independent own-registration offering proof, not by selector alone.
 Finished: 27 Dec 2026, 23:55:01 AEDT
+
+27 Dec 2026, 23:55:09 AEDT · #6108 follow-up: both university record additions now read back on main (Federation and Charles Sturt). No pending record merge; all 15 sheet rows verified. Next: check new exact evidence / B6 only.
