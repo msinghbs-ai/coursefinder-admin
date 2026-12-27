@@ -430,3 +430,14 @@ Baseline `b41611a8-a382-4ae4-bd91-b520172ce88c` and initial draft `bb6313c1-1b4f
 ```
 
 Keep the current generic dated pattern. Before qualification, independently confirm case handling and the intended calendar match; rebind each exact copy through the existing route after cutover. Then run the two-course Admit now and compare both feeds. This is a stored-copy result, with independent qualification pending. Google register A352:L353 and AU53 J30 verified.
+
+## FC-146 · 28 Dec 2026, 03:37:40 AEDT · COORD-S1 03:30(d) · archived Sunday/Monday discrepancy
+
+Both archives were downloaded through the Admin evidence viewer and their SHA-256 values matched the stored artifacts. On 117250K (c161445a; programme 2625ML) and 117253G (73b83418; 2625DA), the structured course-offering JSON attaches 202730, 202760 and 202790 to Sydney and Melbourne (SD/ME, on campus). The embedded teaching-session JSON marks the three as teaching and contains `start_Date` values 2027-03-01, 2027-07-12 and 2027-11-15, exactly the approved calendar. The archived HTML's rendered `session-detail` blocks contain 28 February, 11 July and 14 November. The structured dates are ISO date-only strings without Australian offsets. This proves the source/rendered difference, but the timezone mechanism is unverified. Leave FC-144 unsaved and hold both dates until independent review establishes the rendition or the exact structured source is admitted through a supported route. Withhold the date on a disagreeing rendered day when it lacks that proof. Existing v21 baseline job b41611a8 gives no candidate on both archived disagreement controls. Neither registration has a live dated 2027 intake.
+
+| Evidence | SHA-256 |
+| --- | --- |
+| `c161445a-4254-4c25-86d1-b1164bf5f50c` | `d67dabc37454a8607d54900906e49c9db57b6f88ff874daa94f17354680c1f7b` |
+| `73b83418-3411-49d2-9da1-c715977f10fc` | `2e4bff38ca34a6500ef0853c0883ba7836d06ea43cb95d5d42d6be572f6161aa` |
+
+The protected raw evidence reader must be able to show the exact teaching session behind the rendered label. Treat a mismatch without proven provenance as a refusal. Keep the 2027 intake rows empty pending independent source reconciliation.
