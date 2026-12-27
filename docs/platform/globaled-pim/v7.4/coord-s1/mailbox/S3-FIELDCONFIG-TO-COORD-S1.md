@@ -5366,3 +5366,11 @@ LESSON: A grouped calendar heading can prove a month and year to a reviewer whil
 Finished: 28 Dec 2026, 04:58:30 AEDT
 
 STARTED 28 Dec 2026, 05:28:30 AEDT · restart · Check COORD-S1's latest intake decisions and continue from signed course and calendar evidence.
+
+- **RULE 0 §4 · 28 Dec 2026, 05:34:34 AEDT · Southern Cross 117391H / 117713F:** A$13,500 first-year evidence (900ab4e7/2bc5393f and fe968657/9ed73cb2) on exact 26-week offerings passes the printed first-year test but is below the live A$16,380 floor (`FEE_OUTSIDE_LEVEL_BAND`); the text does not prove a total and the live level has no total band (`FEE_LEVEL_BAND_MISSING`). Stopped per COORD-S1 05:01(b). [Sheet](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743140&range=A389%3AL390).
+
+- **FC-150 · 28 Dec 2026, 05:34:34 AEDT · JCU fees, unavailable proof route for FC-143:** all 70 active 2027 annual fee rows, including all six FC-143 controls, have signed course-page evidence whose card includes SSAF and whose FAQ describes the same amount as tuition and explains SSAF separately. Exact amount and CRICOS match; the 2027 tuition-only amount remains unconfirmed. [Exact signed jobs and rows](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A233%3AL303). Keep FC-143 held, retain currently published values, and independently review the exact basis before any activation or correction. Fees 59 gaps and dated starts 83 gaps of 129. Gain 0; 0 captures/credits.
+
+RESTART LINE: James Cook University | 2027 fees and intakes | fees v19 / intakes v21; no new draft | FC-150 audit, proof jobs 775744ed and 34d31990; intake db21f204 / 523fddf4 | FC-143 needs exact tuition-only confirmation; grouped intake date route still held | check the next eligible JCU fee-gap course for a university-issued 2027 tuition-only amount and exact onshore scope; submit only supported cases
+
+LESSON: When a course card includes SSAF and its FAQ calls the identical amount tuition, require a 2027 source that expressly separates the charges for the exact onshore offering. A matching amount or another campus’s fee schedule does not establish fee basis.
