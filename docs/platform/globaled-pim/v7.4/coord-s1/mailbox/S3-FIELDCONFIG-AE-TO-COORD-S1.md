@@ -2642,3 +2642,5 @@ Finished: 27 Dec 2026, 23:55:01 AEDT
 
 RESTART LINE: AU53 locked set / ranked fresh deltas | AE India/Nepal/global | no new mapping during cutover; CQU75/76, Flinders v3 held | CSU current 0f949792; Federation signed PDF e1eb6125 (older build), COORD 23:28(a)2/(a)6 | B6 typed entry, source binding, Federation country outcome via aer; 107952G still CRICOS/offer bridge; record PR #6108 verified main | refresh COORD/B6, Sydney then Melbourne/UNSW/Flinders by live gap ranking; new exact signed source only, no resolved lock replay.
 Finished: 27 Dec 2026, 23:55:27 AEDT
+
+STARTED 28 Dec 2026, 00:49:08 AEDT · restart · academic entry only; refresh authority, current AE routes and ranked exact source deltas; keep India, Nepal and global separate
