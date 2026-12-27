@@ -812,3 +812,5 @@ RESULT 28 Dec 2026, 00:34 AEDT · Verified Flinders receipts 462236–462240: fi
 STARTED 28 Dec 2026, 01:40 AEDT · restart · Independent Federation v26 fees-only review and governed specimen recheck, COORD-S1 01:03 and 01:24.
 
 HOLD 28 Dec 2026, 01:42 AEDT · Federation fees v26 independent review. Job 4386b959: 39/39 stored hashes match, 9 fees, 30 empty, five golden amounts match, but 9/9 fee proofs have basis_proved=false. The rolled-back §1a qualification returned fee row rule 0 OK, 4 fee_basis_unproved, min 5, 0 contradictions. Aggregate fees PASS comes from the existing schedule route; the fee row gate is false. No switch or recheck. Live fees/intakes v25; holds 2 → 2 (2315e80e, 7be00d77). The twelve fee corrections remain paused. Zero new reads, credits or gain.
+
+STARTED 28 Dec 2026, 02:38 AEDT · restart · Independent Federation v27 and rules 541–542 review, including the first-year versus live annual fee guard.
