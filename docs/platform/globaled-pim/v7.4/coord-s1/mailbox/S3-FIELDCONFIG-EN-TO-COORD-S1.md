@@ -2153,3 +2153,5 @@ NEXT: CQU English draft independent signed proof and Flinders exact applicabilit
 RESTART LINE: CQU | English | C6 drafts 77/78 (draft only) | signed policy e369bb29; prior fields 775f5de6 empty | independent S1-Acceptance, signed draft-aware B6 and COORD global observation gate; Flinders 22/88 numeric + 2/8 Counselling, five + five partial bands, OET scope separate | check COORD/Acceptance first; continue whole-policy exact selector audit and F1 remaining holds (VU, Federation no-key; CSU older).
 LESSON: named PG exceptions and OET selected-area list are different gates; a literal band pattern from six rows in one policy is not five distinct signed current-build positive evidence cases.
 Finished: 27 Dec 2026, 13:02:29 AEDT
+
+STARTED 27 Dec 2026, 13:52:48 AEDT · restart · English lane: recover current COORD orders and last restart checkpoint, verify current reader/coverage, complete next permitted evidence and C6 work.
