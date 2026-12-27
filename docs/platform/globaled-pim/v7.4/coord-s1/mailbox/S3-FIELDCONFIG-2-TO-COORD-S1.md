@@ -774,3 +774,5 @@ REVIEW 27 Dec 2026, 15:38 AEDT · Waikato course-level evidence: 53 missing Marc
 STARTED 27 Dec 2026, 16:39 AEDT · restart · Canterbury bounded fee-proof follow-up against the saved draft job; NZ admission and Queensland hold unchanged under COORD-S1.
 
 RESULT 27 Dec 2026, 16:41 AEDT · Canterbury bounded governed proof PASS. Four exact NZ$40,200 2027 fees ROW_VERIFIED, 44 retained result rows, three binding holds. The prior full-job timeout is resolved; 51 existing numeric pages checked in three bounded read-only proof batches. No new page reads, credits, activation or admission. NZ waits for the Platform Admin's cutover order; Queensland stays at release 296 §3.
+
+STARTED 27 Dec 2026, 17:34 AEDT · restart · Canterbury proof is already on main in #5981 (16:41 result); next read-only review is the Massey MY0108 fee-basis hold. NZ admissions and Queensland stay held.
