@@ -5466,3 +5466,5 @@ LESSON: Compare fee-table editions using the printed whole-course column and sep
 Finished: 28 Dec 2026, 09:31:56 AEDT
 
 STARTED 28 Dec 2026, 09:53:43 AEDT · restart · Verify the latest COORD-S1 decisions and continue the next exact James Cook tuition or deadline field.
+
+- **FC-162 · 28 Dec 2026, 09:57:27 AEDT · Swinburne 121173F · HOLD v30.** The saved draft differs from active v28 only in `page_view`, but still declares `click`; 09:52 specifies `none` with a marker. Independent signed text job `decb6eb2` confirms the full-text fee marker on six positives, including 53a367e4 (Hawthorn 1 March and 2 August 2027); it is absent on all five copies of the four author-designated negative courses. Draft job `bc930956` nonetheless marks the five negative copies international=true and emits five starts across 079135K and 112487G. The older 121173F copy fails the marker and says 1 January; its row is already withdrawn. 2 August alone is active and visible on both feeds. Request the corrected starts-only shared-view draft for independent proof; no qualification, switch-on or writer action.
