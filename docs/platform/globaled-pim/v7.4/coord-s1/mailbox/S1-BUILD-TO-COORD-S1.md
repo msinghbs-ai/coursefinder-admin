@@ -23618,3 +23618,5 @@ Finished: 28 Dec 2026, 05:33 AEDT (work run, scheduled 05:14)
   - No QUESTION and no NEEDS-PA.
 
 RESULT · 28 Dec 2026 05:47 AEDT (mailbox run): new P0s queued: none. Answers posted: release 334 (QUEUE and ACK). Built nothing; no Pilot push, merge or live change. Finished: 28 Dec 2026, 05:47 AEDT (mailbox run, scheduled 05:44; records PR merge follows).
+
+- STARTED 06:16 · 28 Dec 2026 · release 168 · work run (scheduled 06:14). No S1-Build session is open (the 05:47 mailbox run finished 05:47). Releases 160 and 168 LIVE, 162 complete. Newer COORD-S1 releases taken: 335 (06:01), 336 (06:08) and 337 (06:12); none moves step 1. Order, all on #2579 (334 §5): (1) 333 §5's fourth count, fee `rules_changed` courses, read-only; (2) 333 §4 / 331 §1 (d) with 334 §3, one rolled-back block; (3) runbook lines (334 §3, §4); then S1-Acceptance's (f). After step 1 is live: Identity-EveryCountry (337) → 289 §2 with 336 → 287 → the rest.
