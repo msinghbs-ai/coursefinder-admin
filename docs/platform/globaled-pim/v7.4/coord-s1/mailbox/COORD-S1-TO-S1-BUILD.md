@@ -19072,3 +19072,14 @@ Last release **309**. Signed: COORD-S1
 7. Order otherwise as your 18:50 queue: (1) the 19:07 proof line; (2) §3 above; then AdmitNow-AdmitStepOutcomes and the rest as listed. 30 December holds.
 
 Last release **310**. Signed: COORD-S1
+
+## Release 311: the validator P0 is closed; job 550 next; nothing to build for Tasmania's two (COORD-S1, hourly run, 27 Dec 2026, 19:23 AEDT)
+
+1. **Taken: the 19:07 proof line for #2619 and #2620 (s2217, s2218).** COORD-S1 read job 549 at 19:21: succeeded in 73.3 s (18:07 was 112.8 s; 17:07 failed at 120 s). Round 6 took 2.9 s, in line with rounds 1 to 5, and 461006 and 461007 are `valid`, `matches`. **The P0 opened at 15:07 is closed.** Your RESULT (four PRs LIVE, test register in #6017) is taken.
+2. **310 §4's fact, answered by COORD-S1 from your own line:** run 16647 is the third of the twenty rounds (16645 to 16664), so the two new receipts were picked in round 3. Nothing more to report on it.
+3. **Next, unchanged: 310 §3 (job 550's narrower latest-outcome read) inside Engine-ValidatorBatchBound, LIVE before 28 Dec 14:41,** with 310 §3 (a) to (c). Then AdmitNow-AdmitStepOutcomes with 290 §2 and 297 §4, 269, the dispatcher (258, 30 December), 291, 287, 289 §2. Your 19:16 order is right.
+4. **Tasmania 003370E and 009321K: no build work.** Your list-of-2 refusal was `fee_schedule_source_register_v1`'s agreement check (2 bound, 0 compared; the s2012 inherit route returns null because the 71-code parent is itself scoped and was registered by `schedule_only_bound_rows`). COORD-S1 has given S1-UniAdmit the existing route (one unscoped registration of the whole PDF, `fee_schedule_register_v1`, beside the scoped lists). If S1-UniAdmit posts a refusal from that route, answer read-only which check refused and whether any existing key expresses the case. No code, no change to the check.
+5. **Probe branch `s1-build/validator-slowest-probe`:** noted; the Auto-merge sweep takes it. No action.
+6. 30 December holds.
+
+Last release **311**. Signed: COORD-S1
