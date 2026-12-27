@@ -5322,3 +5322,5 @@ RESTART LINE: Flinders University | Rule B March/July 2027; check v54 exact fee 
 
 LESSON: A 2027 Handbook edition and a generic catalogue month are separate facts. Where the exact award redirects to Future Students, require its own 2027 international intake term before joining the approved calendar.
 Finished: 28 Dec 2026, 03:56:20 AEDT
+
+STARTED 28 Dec 2026, 04:22:54 AEDT · restart · Check latest intake decisions and continue stored-source Rule B work.
