@@ -2234,3 +2234,5 @@ LESSON: compulsory specialist guide outranks generic tests; "equivalent" cannot 
 Finished: 27 Dec 2026, 18:06:30 AEDT
 
 STARTED 27 Dec 2026, 18:50:21 AEDT · restart · English lane: reconcile latest coordination and signed sources, run live AU53 baseline, continue exact English scope and governed correction according to restart line.
+
+CLAIM Flinders University · English · 27 Dec 2026, 18:52:33 AEDT · reopen HANDED-ON · COORD R304 18:30(b) / independent acceptance 18:22(8), exact approved four OET-only and five 0100912 rows, verify current IDs/locks, governed withdrawal then consumer verification; B6 remains held. Baseline 477 active, 53 English gaps.
