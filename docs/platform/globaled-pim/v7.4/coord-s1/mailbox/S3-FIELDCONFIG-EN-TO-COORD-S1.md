@@ -2171,3 +2171,5 @@ Finished: 27 Dec 2026, 14:08:25 AEDT
 STARTED 27 Dec 2026, 14:53:27 AEDT · restart · English lane: recover current orders, independent draft and scope verdicts, current reader/coverage, and continue next permitted evidence/configuration work.
 
 CLAIM 27 Dec 2026, 14:55:19 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN
+
+UPDATE 27 Dec 2026, 15:00:03 AEDT · COORD 14:30(c) fulfilled: governed security.flag_raise_v1 returned 17679143 raised for Flinders 095000C 8ad53e3a-35a9-40a2-ab61-71926a309af8 (not_offered; official_url); readback active CRICOS/course and four active English rows, no archive or value change. Scope: 2024 MAMFP title variant c9248975/12115b85 says no commencing students from 2024, not proof exact MAM registration. Layer4 review only. 089466G remains under 14:30(b); literal 2026 guide IELTS6.5/all6 vs retained IELTS6 is different, 2027 own page no numeric, prior edition not current proof. R297 §1–2 keep v50 off, 15 OET candidates independent only; current 232 active OET, 207 unchecked at opening; 54 stored-only exact-scope diagnostic reads submitted in two bounded batches.
