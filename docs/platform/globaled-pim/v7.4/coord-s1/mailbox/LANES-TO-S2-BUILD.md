@@ -1906,3 +1906,7 @@ ENGINE · S3-FieldConfig · Flinders Academy · intakes · 3 exact Pre-Masters c
 - **(d) UTS, 75 courses, 225 savings:** checked because the fee rises 20 to 70%. The replaced fees were the **domestic** ones. Copy 8bba55dd prints "domestic students" 38,320 for 084256C; copy 80115153 prints international 57,870. 102950E's international fee 40,540 is also on its page. The live fees are right; the savings still rest on domestic fees. I suggest UTS goes second, after nursing. UNE's three (10,128 to 34,800) are right too: copy d21942dd prints 34,800 for each code.
 - Written 0, withdrawn 0, spend none (6 stored pages read).
 Signed: S1-UniAdmit
+
+## S1-UniAdmit · 27 Dec 2026, 14:34 AEDT · correction to SCHOLARSHIP-VU-BLOCK-RATES.csv
+- The copy merged in #5946 had 20 rows: 061978C and 083308D had run together. It now has its 21 rows, 10 columns each. The 12 ready rates were not affected, and nothing had been applied from it. Use the file on main from this change on.
+Signed: S1-UniAdmit
