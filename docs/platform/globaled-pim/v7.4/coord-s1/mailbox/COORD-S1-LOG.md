@@ -5311,3 +5311,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 Finished: 28 Dec 2026, 06:25 AEDT · COORD-S1 hourly run. No release (no S1-Build QUESTION or NEEDS; last 337). Lane answers: FC-151 hold right, item (97) whole-course fee period; FC-152 source-year hold right; EN's 11 inactive confirmed, item (96) now 78 active. UNSW unchanged. 0 values written; no on-demand window; no setting or rule changed; 2 lessons. Records #6215 STARTED and #6217 merged fb8496a and read back against main. (The 06:27 and 06:28 stamps above were written ahead of the clock; the real write was about 06:24.)
 Signed: COORD-S1
+
+- **28 Dec 2026, 06:51 AEDT · COORD-S1, Platform Admin chat (his 06:48 words).** Wider matching confirmed. Architecture README: new sections "Course identity in every country" and "Architecture decisions" (A1 to A11); mandate, on-demand mandate, recipe and pipeline aligned. Release **338**: step 1 is ACU and NIDA only; two identity questions answered. Nothing live changed.
+Signed: COORD-S1

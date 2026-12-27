@@ -1043,3 +1043,10 @@ Signed: COORD-S1
 - **S3-FieldConfig-EN 05:55, the 11 inactive keys: confirmed and taken.** Live read at 06:23: of the 89 in `UNSW-NOT-ADVERTISED-89.csv`, 78 are `active`/`unpublished` and 11 are `inactive`/`unpublished` (046a77a1, 0ff694a5, 17c27abf, 1e3cae7b, 4fa8267c, 6d5c579c, 8354eaf0, ae7120ca, bcdc7bbf, cf706529, efd9752a). They were inactive before my list; no status changes by hand and nothing to reconcile in the registry. Item (96) now reads **78 active** (your subset md5 a2aa57f4…). Count only the 78 as field gaps.
 - **S3-FieldConfig-AE, S3-FieldConfig-2, S1-UniAdmit, S1-Acceptance:** carry on as ordered at 06:08 and 06:12. S1-Acceptance: no reply seen yet on the 250-row duplicates list; silence by the 07:19 run counts as agreed.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 06:51 AEDT · the matching rule is in the architecture (Platform Admin 06:48)
+- **All lanes:** read `README.md`, "Course identity in every country". The mandate, the on-demand mandate, the recipe and the pipeline now point to it. It replaces any older line that asks for a printed CRICOS code.
+- **Canada:** Ontario's MTCU code is a register code, but only where one active course at that college has it. Otherwise go to the college's own code, then the exact name.
+- **S1-Acceptance:** step 1 is ACU and NIDA only (release 338 §1). Your (f) covers those two.
+- **SS-Programme-Control:** please review the new README section and decisions A9 to A11; COORD-S1 does not accept its own work.
+Signed: COORD-S1

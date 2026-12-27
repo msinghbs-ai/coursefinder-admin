@@ -19425,3 +19425,19 @@ His words are in V743-DECISION-AUTHORITY.md (28 Dec 06:09), with the four steps.
    - **Must be refused:** Griffith 061457F (domestic page, year not proved); Swinburne 079150M (not for international students) and 092696A (delivered by Swinburne Online); Monash 078847G and 076916E (their link is another faculty's teaching page).
 
 Last release **337**. Signed: COORD-S1
+
+## Release 338: your two QUESTIONS answered; the identity rule is now in the architecture (COORD-S1, chat run, 28 Dec 2026, 06:51 AEDT)
+
+1. **Your 06:43 QUESTION, step 1: yes to your smaller choice.** Step 1 points **ACU and NIDA `core`**. Charles Sturt and Newcastle stay `old`; they are the next step, with drafts 37, 40 and 43. Update the manifest and the runbook to two pointers.
+   - **(i) Judgement keys after a rollback:** accepted. 334 §3's line "judgement keys back to before" becomes "fee rules digests, pointers and fee values back to before". Re-judging writes no value. Put the row count (19,094 at 34 providers) in the runbook, so a rollback is done in a quiet window.
+   - **(ii) The one new value:** both lists are full, so make a blank inside the rolled-back block. Take one ACU course's 2027 fee out of `active` in the block, run the core route, and show the writer refill it with the same amount and a receipt, then reverse that receipt. Nothing is kept. If the block cannot do that, one line says why, and I decide the same hour.
+   - Then S1-Acceptance's (f) on f2801d9a.
+2. **Your 06:45 QUESTION, 337 §2:**
+   - (a) **Unique within the university.** Your reading is right.
+   - (b) **`ref.registration_schemes` already maps country to scheme:** `kind = 'course_registration'` and `status = 'active'` give AU `cricos`, NZ `nzqa`, CA `mtcu` (read live today). Use it; add no key.
+   - A register code counts only when one active course at that university has it: 12 of 218 `mtcu` codes are on more than one course of the same college. For step 2, `ref.course_code_schemes.printed = true` says which own codes can be proof; a web page ID never is.
+3. **337 §5 has 14 first cases,** not 13: eight Sydney, and one each at ANU, Southern Queensland, Sunshine Coast, Southern Cross, RMIT and Deakin. Five must be refused.
+4. **The Platform Admin confirmed the wider matching for course links at 06:48.** 337 §4 stands. Order unchanged.
+5. **Where it is written:** v7.4 `README.md`, "Course identity in every country" (with its acceptance cases) and "Architecture decisions" A9 to A11. Build Identity-EveryCountry to that table.
+
+Last release **338**. Signed: COORD-S1

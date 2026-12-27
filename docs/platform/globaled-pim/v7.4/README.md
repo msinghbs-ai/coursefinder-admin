@@ -69,7 +69,7 @@ Report by provider, field and year. Distinguish course from offering counts. Com
 
 | Gate | Configurable within approved scope | Engine must enforce |
 |---|---|---|
-| Course identity | Title and main-heading selectors, suffixes, configured identifiers and matching order | Resolve one active course and offering. Exact unique title can qualify without a printed code where permitted. Conflicting, unknown or shared printed codes, ambiguous titles and different majors cannot fall back to title. |
+| Course identity (four steps for every country: [Course identity in every country](#course-identity-in-every-country)) | Title and main-heading selectors, suffixes, configured identifiers and matching order | Resolve one active course and offering. Exact unique title can qualify without a printed code where permitted. Conflicting, unknown or shared printed codes, ambiguous titles and different majors cannot fall back to title. |
 | Evidence and audience | Approved source roles, URL patterns, companion relationships, international markers and freshness limits | Enforce authorised hosts, provenance, retained hashes, scope, audience and visa exclusions. A URL parameter alone proves no audience. No implicit reuse across courses. |
 | Intakes and deadlines | Intake labels, date roles, application-round phrases, calendar references and allowed proof combinations | Require explicit offering, year, period, campus and stream applicability. Apply D11 and Rule B. Deadlines, orientation, rankings and fee years never establish commencement. |
 | Fees | Currency labels, schedule selectors, load, year and period vocabulary | Require identity, tuition role, currency, edition, amount and basis. Preserve first-year, annual, semester, whole-course and range semantics. No inferred conversion. |
@@ -111,6 +111,46 @@ Start with Melbourne stored evidence. Inventory each existing comparison and its
 | GATE-05 · rollback | Prior qualified digest restored, receipts preserved, no automatic reversal of retained data. Lost response cannot cause a duplicate write. |
 | GATE-06 · production | Independent QA verifies deployed revision, actual container execution vs reuse, comparable DB time and failures, first fills vs refreshes/corrections, net coverage and both consumers. Unknown evidence stays held. |
 
+
+## Course identity in every country
+
+Platform Admin, 28 Dec 2026, 06:09 and 06:48 AEDT. CRICOS is Australia's register only. A page is matched to a course in this order, in every country and for every field. The first step that proves one course ends the search.
+
+| Step | Proof | Where it is configured | Who uses it |
+|---|---|---|---|
+| 1. Register code | The page prints the course's code from its country's register, and only one active course at that university has the code | `ref.registration_schemes`, rows with `kind = course_registration` and `status = active`: Australia CRICOS, New Zealand NZQA, Canada MTCU (Ontario only). A new country is a new row | The platform, by itself |
+| 2. Own code | The university's own course code, printed on the page or in its address | The provider's code pattern and `ref.course_code_schemes` (`printed = true` only; a web page ID is never proof) | The platform, by itself |
+| 3. Exact name | The page title, main heading or breadcrumb equals the course name. Capitals, punctuation, "&" and "and" are ignored. Only one active course at that university has the name | Title and heading selectors and suffixes | The platform, by itself |
+| 4. Several attributes | The name is close, at least two other attributes agree, nothing contradicts, and only one course fits. Attributes: award and level, major or field, both halves of a double degree, length, campus, faculty, words in the address, the degree's short name | Recorded decision | COORD-S1 decides, under its own name, with the attributes written down and a reverse. Never a writer by itself |
+
+- **A contradiction beats any agreement:** another course's code on the page, another award or level, another major, a page for domestic students only, a past year. The page is refused.
+- **"No register code printed" is not a reason to refuse.** The next step is tried.
+- **A code shared by several courses proves nothing by itself.** On 28 Dec 2026, 12 of 218 MTCU codes were on more than one active course at the same college; CRICOS and NZQA had none.
+- **A list, guide or index of many courses is never a course's own page.** It can still be the source of a value read from the course's own row.
+- **Identity proves which course a page is about, and nothing else.** Year, international audience, fee basis, amount and locks keep their own checks.
+- **State on 28 Dec 2026:** linking pages already uses steps 1 to 3. The course-page fee writer (`security.reader_job_admit_fees_v1`) still takes CRICOS only, and the D74 page route (`security.d74_container_rows_pages_v1`) serves Australia only. **Identity-EveryCountry** (release 337) brings both to this table after step 1 of the cutover. Until it is live, those values stay unwritten.
+
+**Acceptance:** a page with the exact title and no code fills its fee; a New Zealand page fills by NZQA number and a Canadian page by programme code or exact name, through the same function; a page printing another course's code, a title shared by two courses, and a domestic page are refused; no country, scheme or university is named in the function.
+
+## Architecture decisions
+
+COORD-S1 takes the decisions this design needs and records them here (Platform Admin, 28 Dec 2026, 06:48 AEDT). The Platform Admin's exact words, and the evidence, are in [V743-DECISION-AUTHORITY.md](coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md). A decision that changes how the platform works is not finished until it is in this table. Newest at the bottom.
+
+| No. | Date | Decision | Taken by | State |
+|---|---|---|---|---|
+| A1 | 26 Dec | Read the stored copy first; no second paid capture of a page with a good recent copy | Platform Admin, 01:14 | In force |
+| A2 | 26 Dec | COORD-S1 decides Layer 4 and data questions by the platform's rules, under its own name, each with a receipt and a reverse | Platform Admin, 22:44 | In force. Scholarships live; course links approved 28 Dec, not built |
+| A3 | 26 Dec | The provider types a country accepts come from its configuration row, not from a list in the function (D74-ProviderTypesPerCountry) | COORD-S1 | Approved by name |
+| A4 | 27 Dec | A live value proved wrong comes down at once, even without a replacement | Platform Admin, about 06:00 | In force |
+| A5 | 27 Dec | UNSW research degrees use the faculty fee, shown as a programme total | Platform Admin, about 06:00 | Decided |
+| A6 | 27 Dec | A 2026–27 fee is shown as the 2026 fee, never as 2027 | Platform Admin, about 06:00 | Decided |
+| A7 | 28 Dec | The cutover to the generic core runs in steps, each with its own proof, clearance and rollback. Data gap work does not wait for the Platform Admin | Platform Admin, 01:11 | Step 1 on or after 30 Dec |
+| A8 | 28 Dec | Decide, check and fix as part of delivery; no new design round before step 1 is live | Platform Admin, 03:23 | In force |
+| A9 | 28 Dec | Course identity uses four steps in every country, not CRICOS alone | Platform Admin, 06:09; order and limits by COORD-S1 | Rule in force; writers wait for Identity-EveryCountry |
+| A10 | 28 Dec | An exact name must be unique **within the university**, not across the platform. The register code of a country is read from `ref.registration_schemes` | COORD-S1 | Sent as release 338 |
+| A11 | 28 Dec | Step 1 of the cutover points ACU and NIDA only. Charles Sturt (on campus) and Newcastle (undergraduate) follow in the next step, with their own rule drafts | COORD-S1 | Sent as release 338 |
+
+**Still the Platform Admin's:** a screen by name, the frozen website and Zoho API, an irreversible deletion, spend beyond the plans, a privacy or security change (including who may decide what), and anything only his own account can do.
 
 ## S3 draft support · PC-S3-AU53-01
 

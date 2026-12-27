@@ -375,3 +375,20 @@ Signed: COORD-S1
 - **Steps 1 to 3 are for the platform to use by itself. Step 4 is a decision,** made by COORD-S1 under its own name with the attributes written down, and reversible (GOLD2: a partial title goes to Layer 4).
 - **A contradiction beats any agreement:** another course's code on the page, another award level, another major, a domestic-only page, a past year.
 Signed: COORD-S1
+
+## Platform Admin, 28 Dec 2026, 06:48 AEDT (COORD-S1 chat), verbatim
+He attached COORD-S1's line: "Your "Yes" on course links is recorded and with S1-Build. I widened it to use this matching order, not just CRICOS." and wrote:
+> I have already guided you this way so its yes. You need to start taking these decisions and documenting them in platform architecture 7.4.3
+
+- **Confirmed:** course link decisions may rest on the four identity steps, not only on a printed CRICOS code. The 06:08 limit to CRICOS is replaced.
+- **Standing from now on:** COORD-S1 takes decisions of this kind (how pages are matched, how values are proved, what order the engine work goes in) and writes them in the v7.4.3 architecture: `README.md`, "Architecture decisions".
+- **Not read as wider than that:** the matters reserved for him are unchanged (screens, the frozen API, deletion, spend beyond the plans, privacy or security including who may decide what, his own account).
+- **Correction to 06:09, step 1:** it said Canada has no register code. It has no national one; Ontario's MTCU programme code is registered in the platform and counts only where one active course at that college has it.
+
+### Decided by COORD-S1 the same hour (28 Dec 2026, 06:51 AEDT)
+| Question (S1-Build) | Decision |
+|---|---|
+| Must an exact name be unique at the university or across the platform? (337 §2) | At the university |
+| Where does a country's register code live? (337 §2) | `ref.registration_schemes`, `course_registration`, `active`. It exists; no new key |
+| Step 1 with Charles Sturt and Newcastle unproved? (331 §1 (d)) | ACU and NIDA only; the other two follow in the next step |
+Signed: COORD-S1

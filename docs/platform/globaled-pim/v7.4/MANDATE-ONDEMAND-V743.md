@@ -16,7 +16,7 @@ Read this section first. If anything later in this file or in another file seems
 
 **One university at a time.** Do not start another university, and do not hand this one to another chat, until step 9 says CLOSED.
 
-**What "complete" means.** Take every course the university **advertises today**: its current course page prints the course's own CRICOS code. Each one has all three of:
+**What "complete" means.** Take every course the university **advertises today**: its current course page is proved to be the course's own by step 1, 2 or 3 of [Course identity in every country](README.md#course-identity-in-every-country). Each one has all three of:
 - an official link;
 - a 2027 international fee;
 - a 2027 start date.
@@ -42,8 +42,8 @@ A course is **archived** only when it is removed from **both** the CRICOS regist
 
 | What you see | What it means | Do this yourself, now |
 |---|---|---|
-| The course is linked to an old handbook year, a research-centre page, a VET or pathway page, or an address that returns 404 | Wrong link | Find the university's current course page that prints the course's own CRICOS code. Capture it (step 2), then `security.course_page_rebind_v2('<course>', '<current url>', 'cricos_code', '<reason>')`. Then step 5. |
-| No current page prints the course's CRICOS code | Not advertised on the site, but check CRICOS | **Still active on CRICOS: do not archive.** Leave it active, do not fill it from another course's page, and list it in the CLOSED line under **"Not advertised, still on CRICOS"** for the Platform Admin. **Gone from CRICOS and the site:** archived by the CRICOS or university course sync (Platform Admin 21 Dec 2026 20:32). Coverage counts only courses that are not archived. |
+| The course is linked to an old handbook year, a research-centre page, a VET or pathway page, or an address that returns 404 | Wrong link | Find the university's current page for the course: by its register code, then the university's own code, then the exact name in the title or heading. Capture it (step 2), then `security.course_page_rebind_v2('<course>', '<current url>', '<cricos_code, own_code or exact_title>', '<reason>')`; the platform proves the identity itself from the stored copy. Then step 5. If the name is only close, send COORD-S1 the attributes that agree and any that do not. |
+| No current page matches the course by code or exact name | Not advertised on the site, but check the register (CRICOS in Australia) | **Still active on CRICOS: do not archive.** Leave it active, do not fill it from another course's page, and list it in the CLOSED line under **"Not advertised, still on CRICOS"** for the Platform Admin. **Gone from CRICOS and the site:** archived by the CRICOS or university course sync (Platform Admin 21 Dec 2026 20:32). Coverage counts only courses that are not archived. |
 | `NO_INTAKE_ROW`, `evidence_pending`, `queue_read` | Not read yet | Step 5 again after a switch-on or a rebind. If it is still held, check the course is linked to the current page. |
 | `fee_list` | The fee is in a central fee list | Run the registered list: `pipeline.svc_pilot_submit_nonce('fee-schedule-etl', '{"mode":"dry_run","schedule":"<key>","provider_id":"<p>"}')`, then the same with `"apply"`. |
 | The fee is printed with **no year** (for example "Indicative annual fee") and the year's fee list does not have the course | The year is proved by the university's own fee list for that year, stored as evidence (Platform Admin 21 Dec 2026 21:41) | Register the year's fee list and set the university's rule that course-page fees are validated against it (release 115b). The page amount must appear in that list; the fee keeps both evidences and is marked indicative. Until release 115b is LIVE, list the courses with the amount, the page and the matching list amount. |
