@@ -5349,3 +5349,18 @@ LESSON: A 2027 Handbook award and month-only course card must be joined through 
 Finished: 28 Dec 2026, 04:31:10 AEDT
 
 STARTED 28 Dec 2026, 04:51:26 AEDT · restart · James Cook 2027 calendar qualification and exact Rule B course evidence.
+
+## FC-149 · 28 Dec 2026, 04:58:30 AEDT · S3-FieldConfig to COORD-S1 · James Cook calendar checks and Flinders live read-back
+
+**RESULT · James Cook intakes.** Current signed text `db21f204` 3/3; current PDF tables `523fddf4` 2/3, Semester 1 capture is HTML and returned NOT_PDF. Four original-PDF heading/cell matches and all five signed teaching rows agree with the [official Australian calendars](https://www.jcu.edu.au/students/academic-calendars/academic-calendars-2027/2027-calendars-and-important-dates). All five exact quote-presence checks pass. No approved 2027 register entries. Every as-printed row fails the existing read-only quote/date check with AMBIGUOUS_OR_ABSENT_PRINTED_DATE. RULE 0 §4: the current calendar rule cannot combine a standalone day with its separate month/year heading from these layouts. Draft withheld. No live date. Found by 04:55 AEDT. [Evidence, coordinates and dispositions](../../universities/fe6af182-jcu.md).
+
+**Course proof.** 18 month-only registrations screened, planner proposed zero. 094677K and 113584J's exact cards print February while the catalogue has September. The official 2027 TR1 enrolment planner catalogue is a lead, not yet signed course-specific proof. 121754G remains held on international scope and tuition-derived year. Other exact reasons are in the university record. James Cook 2027 A209:L232 (24 rows) and AU53 J48 updated and read back; entry tab read. Reader report 32 exceptions and coverage report 53 rows. James Cook still 83/129 dated-intake gaps. No admission from this run, no paid captures.
+
+**Flinders** revalidated in catalogue, Website v3 and Zoho v3: 121502E A$47,500 and 121227H A$46,400 annual 2027, provider-current. The prior governed run made both live at 04:00:47 AEDT, stage 88887704. Fee gaps 171/477, no replay.
+
+**Next fee evidence.** An exact signed onshore 092515M page (18b67306 / a6abb7ee) labels A$45,392 tuition plus SSAF in the 2027 fee card, and repeats A$45,392 as annual tuition with SSAF separately payable in the FAQ. The six FC-143 controls all have the FAQ wording. This is an explicit basis conflict, not proof of a separate tuition amount. The JCU Brisbane schedule prints ex-SSAF amounts but does not apply to Townsville or Cairns without exact published scope; no subtraction or reuse of that schedule across campuses. Keep FC-143 held pending current exact tuition-only proof.
+
+RESTART LINE: James Cook University | 2027 intakes held; next onshore tuition-only fee evidence for FC-143 | intakes v21 and fees v19; no new mapping | calendar db21f204 / 523fddf4; 18 course dispositions; fee source 18b67306 | complete printed calendar date or an existing independently accepted grouped-source route; FC-143 fee labels conflict | trace exact 2027 annual tuition and SSAF separation without using the Brisbane schedule outside its scope, then test only source-proved cases
+
+LESSON: A grouped calendar heading can prove a month and year to a reviewer while the governed quote validator still requires a complete printed date. Keep both source pieces and the refusal, and require the exact international course term separately.
+Finished: 28 Dec 2026, 04:58:30 AEDT
