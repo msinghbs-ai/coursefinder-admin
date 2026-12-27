@@ -5054,3 +5054,5 @@ STARTED 27 Dec 2026, 21:23:19 AEDT · restart · Check current Flinders directio
 - Report counts: 32 AU53 reader exceptions, 53 university coverage rows. Flinders 100 / 172 / 299 link / fee / dated-intake gaps, 477 active. Sheet proof for Flinders A970:L972 and AU53 J17, Victoria notes C470 and AU53 J14 verified. Zero capture, admission, withdrawal, new mapping or new reader jobs.
 
 RESTART LINE: Flinders University | official links and 080522M due read | fees v52 and intakes v46 active | existing 87c6c679; live #2622 read_due=switched_on_after_read | intake receipt on the next Flinders cycle, links R289 §2 / R316 §4 and item (86); Victoria R314 §2 referred under Rule 0 §4 | verify 080522M after the existing cycle without replay and continue the next exact stored link cohort
+
+STARTED 27 Dec 2026, 21:52:18 AEDT · restart · Verify Flinders 080522M and work the next stored official-link cases.
