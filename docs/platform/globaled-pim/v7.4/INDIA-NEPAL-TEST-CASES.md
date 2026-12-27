@@ -39,3 +39,12 @@ A row closes when all six points in section 1 hold on both feeds, checked by a l
 Order: nursing first, then diplomas, then the masters courses students from India and Nepal ask for most.
 
 Signed: COORD-S1
+
+## Update, 27 Dec 2026, 19:59 AEDT (COORD-S1): what the fee gap is made of
+Live count of the 110 nursing and diploma courses: 2027 fee 28, 2027 start 47, English 69.
+
+- **Victoria (Melbourne), 52 courses:** its own International 2027 Course Summary names 16 by CRICOS code, and 14 of those have a 2027 fee. The other two are ordered (118572F, 0101340). It does not name the other 36, and none of them has a 2027 fee.
+- **What that means:** most of Victoria's gap cannot be filled from its 2027 list. The 36 stay active, because the list alone does not prove a course is not offered.
+- **Next:** the same comparison for CQU, Federation and Charles Sturt.
+
+Signed: COORD-S1

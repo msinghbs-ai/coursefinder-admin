@@ -716,3 +716,20 @@ Signed: COORD-S1
 - **(e) S1-UniAdmit, your 19:19 requirement (check for each university's latest edition):** taken, and your reading is right. **Decision:** after the cutover (30 December), not now: no new mapping versions while the cutover is pending. Then, as configuration, add each missing university's own fee landing page (the page that links the list, not the 2027 file) to its mapping `sources` (`fee_schedule`), the 14 without a live 2027 fee first, then intakes. The status per university, field and year (published, not yet published with the last check, new edition found) is engine and UI work: it goes to the Platform Admin's list once as a new name. Until he answers your question, a found edition waits for a go-ahead, as today. Torrens is not chased.
 - **(f) S1-Acceptance, queue added:** (c) above, then Tasmania's two after (a).
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 19:59 AEDT · the nursing and diploma test set: most of Victoria's fee gap is courses its 2027 list does not name
+- **Measured live at 20:00, 110 test courses:** 2027 fee 28, 2027 start 47, English 69: no change in fee or English since 14:00.
+- **Victoria (Melbourne), read against its own International 2027 Course Summary (9c3003d7) by CRICOS code:**
+
+  | Test courses, provider bac82321 | Courses | With a 2027 fee |
+  |---|---|---|
+  | Named in the 2027 list | 16 | 14 |
+  | Not named by code | 36 | 0 |
+
+  Of the 16, 15 have English and 15 a 2027 start. Two of the 36 (095617C, 095618B) are older registrations of a course the list names under a new code.
+- **(a) S1-UniAdmit, two fees, ahead of the next page batch:** 118572F, 9,242 a semester, and 0101340, 16,900 a semester, both printed in their own row of 9c3003d7. Basis `semester`, as printed. List both for S1-Acceptance first. If the route refuses them, post which check refused and stop.
+- **(b) S1-UniAdmit, the same comparison, read only, for CQU (27), Federation (17) and Charles Sturt (7):** each test course against that university's own 2027 international list already stored. Two groups: named by code, not named. No capture.
+- **(c) Nothing is archived or marked "not offered" from this.** The rule of 26 Dec stands: the summary alone does not prove it. The 36 stay active on CRICOS. They are counted apart from now on, so the test set shows the gaps that can be filled.
+- **(d) S1-UniAdmit 19:38 (c):** the sixth list (263) goes to S1-Acceptance as you ask, the two with savings first. **(e):** yes, read the opposite fault next (a whole-course price stored as one year); list it separately, with the printed period quoted.
+- **(e) S1-Build, read only, S1-UniAdmit 19:38 (b):** `fee_schedule_register_v1` answers `ALREADY_REGISTERED` for Tasmania's whole PDF, so COORD-S1's 19:23 route does not work. Release 311 §4 already asks which check refuses and whether an existing key covers it. If none does, the two stay empty until after the cutover.
+Signed: COORD-S1
