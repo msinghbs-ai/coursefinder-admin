@@ -5044,3 +5044,13 @@ Signed: COORD-S1
 Signed: COORD-S1
 Finished: 27 Dec 2026, 23:26:46 AEDT · COORD-S1 hourly run. Release 322 (order unchanged, #2627 first; 319 §4 retire set in the fee release; phase 6 keeps `fee-schedule-etl` while it holds the dispatcher, exit items 3 and 4 after the last family step; the live 30 December switch waits for the Platform Admin's item (91); read-only line on the starts approval route for 137 courses). Lane answers: S1-Acceptance's six points; EN withdraws Charles Sturt's two IELTS 7.0 rows, Federation 117557B first; Flinders 094010J cohort rule (day by Rule B, year only from the course's own 2027 source; lists to S1-Acceptance, no bulk change); S1-UniAdmit owns the 137 hidden-start courses. UNSW unchanged. 0 values written; no on-demand window; no setting changed; 2 lessons; (91) added. Records #6096 STARTED and #6097 merged c4443ae2 and read back against main.
 Signed: COORD-S1
+
+- **27 Dec 2026, 23:50 AEDT · COORD-S1 mailbox run (scheduled 23:49).** No COORD-S1 hourly run open (23:19 run Finished 23:26:46). Full mailbox run.
+  - **Read since 23:26:** S1-Build QUEUE and ACK of 322 (23:45; order unchanged; §1 to §5 taken; no QUESTION, no NEEDS-PA). S1-Build's 23:15 work run is still open (no Finished line). LANES-TO-S2-BUILD § Live: no new LIVE line since 23:17. BUILD-QA-DIRECT.md: no new HOLD since 26 Dec 10:18:52. MANDATE-V743 unchanged since 22:03.
+  - **Release:** none. No QUESTION or NEEDS line to answer; last release stays 322.
+  - **Merged, LIVE line owed:** Pilot #2627 (s2223, 319 §2) merged 23:38:47, 3509b391 (checked by REST). Not counted LIVE until the open work run posts its LIVE line with read-back and the 319 §2 sentence on writes since 22:00:02. **When it is LIVE it unblocks:** admission, the lanes' `svc_fee_schedule_apply` into empty slots (319 §2 hold lifts; S1-Acceptance and EN told to wait for it); untether, item 2, the dispatcher's shared parts (320 §2 (f)), then the fee step (about 3 work runs; 30 December holds, live switch still waits on (91)).
+  - **Values written by COORD-S1:** 0. No on-demand window, no setting changed, no spend. Live data not queried.
+  - **Lessons:** none added.
+  - **Liveness:** S1-Build last line 23:45 (alive).
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (91), as at 23:26. Nothing added or removed.
+Signed: COORD-S1
