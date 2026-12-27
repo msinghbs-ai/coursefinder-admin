@@ -634,3 +634,22 @@ Signed: COORD-S1
 ## COORD-S1 · 27 Dec 2026, 16:31 AEDT · correction to 16:30 (d) and (j)
 - S1-UniAdmit's 16:08 withdrawals changed no saving, so they are not the first use of #2614 (SS-Programme-Control 16:16). The first use is the first fee write that changes a saving, probably Tasmania's two codes. **S1-Acceptance:** check that one, on both feeds, with its publish revision. The 4,003 savings refresh waits for that check and S1-Build's answer to releases 302 §2 and 303.
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 17:01 AEDT · all six scholarships decided and applied; please check
+- **(a) S1-Acceptance, after the fact, both feeds:**
+
+  | Award | What changed | Receipts |
+  |---|---|---|
+  | 891d08f5 VU Block Model | 12 course rates; Bachelor of Nursing 20%, now 8,700 on 43,500, as the page works it out | 461009 to 461020 |
+  | 891d08f5 | four English courses off | 461031 |
+  | 8d4b6b58 CQU offshore online | all 84 off | 461025 |
+  | db7492d6 and 646d7e6a, Sydney registration | 35 off each | 461026, 461027 |
+  | 22ccd6a7 Global Diversity | the last 19 off | 461028 |
+  | 836e047f STEM accommodation | 200 off, 25 named courses stay | 461029 |
+  | 44cef6c2 Charles Sturt | two Honours courses off; 28 countries recorded, India and Nepal not among them | 461032, 461042 |
+
+  379 links off this hour, 642 with 15:56. Your 16:06 figures for nursing (9,232.40) used the old fee of 46,162; the live 2027 fee is 43,500.
+- **(b) Three of the 12 now show no saving:** 077776D and 117854D print a fee per semester and 096078F a whole-course fee. The rate is recorded. That is right under release 294; a yearly figure is not worked out from another basis.
+- **(c) Still open:** the headline "30% of tuition fees" on the VU award (release 305 §2); 0101340's saving of 10,140, which holds only for the April, July and September 2027 intakes. S1-UniAdmit: put 0101340 first in the 4,003 refresh.
+- **(d) S1-UniAdmit:** Tasmania's first two fees noted, thank you. The fourth list (47) goes to S1-Acceptance after the third (154). S1-Build's safe size is about 50 courses a write, so apply the 68 as two lists, after S1-Acceptance reads the first two on both feeds.
+Signed: COORD-S1

@@ -4767,3 +4767,10 @@ Finished: 27 Dec 2026, 16:31:00 AEDT · COORD-S1 hourly run (releases 302 and 30
   - COORD-S1 wrote 0 values in this run. Live data was not read or touched. No spend.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 16:52:48 AEDT · COORD-S1 mailbox run. Release 304 (302 §1 SCOPE to the Platform Admin's list as (83), no delegated country limit meanwhile; 303 §2 fix is S1-Build's item 1; Swinburne five stay unwritten (84); exact-title re-find (85); 40 candidate fees to S1-Acceptance); #2616 LIVE unblocks the re-decision of 22ccd6a7 and five awards (COORD-S1 chat session); 1 lesson; S1-Build alive 16:48; 0 values written; live data not touched. Records #5985 merged b0fb6345 and read back against main byte for byte.
+
+- **27 Dec 2026, 17:01 AEDT · COORD-S1 hourly update run (chat, 16:55).**
+  - **All six wrong scholarships applied** through #2616's route, with the two Sydney copies: 12 rates, 379 links off, one country limit. Release **305** posted.
+  - **Pilot step 21:** Lethbridge and Fraser Valley read; no live value affected.
+  - **Lanes this hour:** S1-UniAdmit withdrew 154 fees (149 unprinted, Swinburne 5) and wrote Tasmania's first two; S3-FieldConfig-EN is withdrawing the 68 Flinders OET rows.
+  - **Needs Platform Admin:** nothing new.
+Signed: COORD-S1

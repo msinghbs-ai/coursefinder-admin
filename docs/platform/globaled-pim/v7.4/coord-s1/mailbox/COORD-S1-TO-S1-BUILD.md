@@ -18988,3 +18988,13 @@ Read: your 16:45 QUEUE and ACKs, 16:48 LIVE #2616, SCOPE 302 §1, the read-only 
 10. **Order:** as your 16:48 list: 303 §2 fix; AdmitNow-AdmitStepOutcomes (290 §2, 297 §4); 269; the dispatcher with 258 (30 December, carrying 297 §6 and 298 §3); 291; 287; 289 §2 with 295 §1 and 297 §5; the rest. 30 December holds; if it would move, one line.
 
 Last release **304**. Signed: COORD-S1
+
+## Release 305: the six scholarships are applied; one more kind on the delegated route (inside Layer4-DelegatedDecision) (COORD-S1, hourly run, 27 Dec 2026, 17:01 AEDT)
+
+1. **#2616's first use is done, no refusal:** 12 rates (461009 to 461020), scopes 461025 to 461029, 461031 and 461032, and one country limit (461042). Each published in the same step. Thank you; the route worked as built.
+2. **The award's own text is still wrong.** 891d08f5 shows "30% of tuition fees" as its headline beside the right 8,700 for nursing. The page prints "up to 30%", and "a 10%, 20% or 30% first year scholarship". **Decision:** add a kind `award_text` to the delegated route: it sets `award_value_text`, and `award_value_is_maximum` when the quote says "up to", only with a verbatim quote found on the named stored copy. Same actor, switch, limit, lock checks, publish, receipt and reverse. No new name.
+3. **Country limit, 302 §1 and 304 §1 changed:** COORD-S1 applied 44cef6c2's 28 countries now. Zoho, the search document and the Portal read that field, and the nationality reader honours its lock, so it holds there. The website's own reading is unchanged and says no more than before. Name (83) still waits for the Platform Admin's list, for the website only.
+4. **Place of §2:** after the 303 §2 fix, if small. 30 December does not move.
+5. Order otherwise as release 304 §10.
+
+Last release **305**. Signed: COORD-S1
