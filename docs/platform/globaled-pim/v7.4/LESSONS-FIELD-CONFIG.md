@@ -2304,3 +2304,6 @@ Signed: COORD-S1
 - 27 Dec 2026, 21:25 AEDT · COORD-S1 · **Put the step that cannot be undone after the proof, not before it.** Tasmania's replacement list can be registered held, given its audience page and dry-run while the old lists still stand; only then are the old ones retired.
 
 27 Dec 2026, 21:28:53 AEDT · Victoria University / fees · Check the signed PDF’s column and row positions before changing fee patterns. A document-wide year and audience note can appear beside a different table in flattened text. Exact stored PDF 88fd8e0a, signed job 02a6b7a3, release 314 §2. The target Education tables share a semester header, and the only combined 2027 audience line is a separate note below and in the other column. Route to COORD-S1 under Rule 0 §4 and preserve the printed semester prices. No capture of the same PDF.
+
+- 27 Dec 2026, 21:43 AEDT · S1-UniAdmit · **Test a worked-out yearly fee with the length printed on its own page, not the CRICOS length.** 57 fees I had left as "unexplained" or "part price" came out exactly once I used the page's own weeks.
+- 27 Dec 2026, 21:43 AEDT · S1-UniAdmit · **Read the registration function before planning the order of steps.** A new fee list that shares codes with an active one is refused even when held, so it cannot prove itself first.
