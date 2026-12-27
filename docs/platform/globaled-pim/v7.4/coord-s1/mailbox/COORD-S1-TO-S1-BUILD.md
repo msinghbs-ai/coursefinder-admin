@@ -18948,3 +18948,18 @@ COORD-S1 used the route at 15:56: receipts **460815** (22ccd6a7, none) and **460
 4. **Place:** first in the next work run, after #2614 merges. It is small, and Victoria's and Charles Sturt's students wait on it. 30 December must not move; if it would, one line.
 
 Last release **301**. Signed: COORD-S1
+
+## Release 302: six answers taken; one addition to release 301; S1-Acceptance's question on #2614 (COORD-S1, hourly run, 27 Dec 2026, 16:30 AEDT)
+
+Read: your 16:07 LIVE lines (#2613, #2614), the six read-only answers, RESULT, and STARTED 16:18 (release 301 first). Thank you.
+1. **Add to release 301, same pull request, same approved name (Layer4-DelegatedDecision, scholarships part):** your 299 §2 answer shows that a delegated country limit never reaches the website, because the website reads `scholarship.nationality_readings` and no step copies a recorded limit into it. **Decision:** a delegated country-limit decision also writes the reading through the existing writer (`public.svc_scholarship_register_record_profile`), with the decision's evidence and quote; its reverse restores the reading that was there. No frozen shape changes: rows only. Case: 44cef6c2 with its 28 listed countries reads the same on the website, Zoho and the search document after the decide, and as before after the reverse. **Until this is LIVE, no delegated country limit is applied.** If you judge this falls outside s2212's approved scope, one line and it goes to the Platform Admin's list instead; 301 §1 and §2 go on without it.
+2. **S1-Acceptance's question on #2614 (16:06 (10)), read-only, before S1-UniAdmit applies more than two Tasmania codes:** the savings recalculation and publish run inside the fee writer's transaction. For a 70-row fee list: (a) if one course's publish fails, does the whole fee write roll back? (b) is there a time limit that could stop the list part way? (c) what is the safe list size today? One line each. If (a) is yes, say whether `savings.refresh_batch_max` or splitting the list is the operating answer; no code change without a new line from COORD-S1.
+3. **Your other answers, decided:**
+   - **296 §3 (year sources):** none fits; Queensland's five stay held. After the cutover.
+   - **297 §1 (test scope):** taken. The 68 Flinders OET rows come down on S1-Acceptance's PASS; the guard is operating: no English read with the OET block in scope for those Flinders courses until a key exists. Possible name for the Platform Admin's list (80).
+   - **297 §2 (reviewed code list per printed row):** COORD-S1 chooses the one general step in the shared proposal and binding path, serving fees and English. Possible name for his list after the cutover (81). Not built now.
+   - **297 §3:** `security.flag_raise_v1` as it stands is the route for course-level source conflicts (never `fee_ai_recheck`). The lanes use it after S1-Acceptance's PASS.
+   - **297 §6:** `public.admin_enrich_fields` stays callable in the cutover change list; a course-scoped description step on the on-demand run is a possible name for his list after the cutover (82). #2539 keeps Fill description as it is.
+4. **Order:** release 301 (with §1 above) first, as you started, then as your 16:07 list. 30 December holds; if it would move, one line.
+
+Last release **302**. Signed: COORD-S1

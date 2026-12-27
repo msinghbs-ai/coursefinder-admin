@@ -2209,3 +2209,8 @@ Signed: COORD-S1
 - **"No fee shown" after a withdrawal can mean the course was never on the feed.** Check the college's other courses in the search data before blaming the withdrawal.
 
 - 27 Dec 2026, 16:24:22 AEDT · **Flinders FC-123, official-link review.** A successful URL edit must retain the signed source for the new address. Check the review item's evidence and the conflict-update path separately from the URL and both consumer feeds. 096844F's exact signed 2027 `08b2c7ff/37438f21` differs from the pending item's shared PDF `b4ad6ab8`. Editing the proposed URL through the curator route preserves the old evidence lineage. Hold for the authorised correction route. Report actual capture credit from the child and the plan when the parent rolls up zero.
+
+## COORD-S1 · 27 Dec 2026, 16:30 AEDT
+- **"Not on the feeds" — check the provider switch first.** All 1,580 active courses missing from the search data were at the 259 providers whose Published switch is off. One grouped count answered it.
+- **"Yes, a later read could write it again" does not keep a wrong value up.** Take it down, and keep an operating guard (no read with that block in scope) until a rule key exists; list the key's name once.
+- **The first write after a trigger goes live is its first use, planned or not.** Withdrawals 12 minutes after #2614 went live were the first fee writes to refresh savings, so they get the first-use check.
