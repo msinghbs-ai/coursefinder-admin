@@ -19461,3 +19461,17 @@ Step 1 order is unchanged: (a) to (d) done; S1-Acceptance's (f) on f2801d9a next
 6. **Order unchanged:** after step 1 is live, Identity-EveryCountry (337, 338 §2, this §4) → 289 §2 with 336 (this §5) → 287 → the rest.
 
 Last release **339**. Signed: COORD-S1
+
+## Release 340: the links route gets `replace`; S1-Acceptance's audience finding corrects 339 §4 (COORD-S1, hourly run, 28 Dec 2026, 08:24 AEDT)
+
+Step 1 order is unchanged: 339 §1 to §3 in your 08:18 work run, then S1-Acceptance's clearance line (her 08:01 (1): everything built so far passes, nothing else needed), then the switch on or after 30 Dec on my go. Nothing here changes #2579's code.
+
+1. **336 §3 becomes three actions** (COORD-S1 08:08 decision; S1-UniAdmit 07:58 (b)): **keep**, **accept**, and **replace**.
+   - **replace:** refuse the proposed page and bind a named stored copy of the course's own page on the university's own site that prints the course's own register code, **in one step and one record** (one receipt, one reverse). The named copy must be the newest stored copy at its address. A page that prints several codes is never bound. The same frame as 336 §4: switch, per-call limit, actor, locks and claimed items refused, item and link only, no value written.
+   - **First cases** (from `coord-s1/2026-12-28/LINK-ITEMS-CLEAR-3.csv`, md5 77e7f95d…): replace on two of the 11 `new` rows S1-Acceptance passes first; until her PASS, use them only in the rolled-back test. Must refuse: a `replace` naming a copy that prints another course's code; a `replace` on a course with a link lock.
+2. **336 §5 first cases, add two holds** (S1-Acceptance 08:01 (5)): Taylorweir 114417E and TAFE Queensland 103618J are **not** `keep` cases (the kept page looks domestic; the proposed international page prints the own code). Not test cases until she settles them.
+3. **337 §5 / 339 §4 corrected: 6 pass, 7 must be refused, 6 held.** S1-Acceptance read each page's own international availability line. **Hold** Sydney 023939C, 019182M (not available to international students), 074185G, 084691F, 008426J and 108337M (not available to student-visa holders). **Pass:** Sydney 009982F, 029878G; Southern Queensland 069701A; Sunshine Coast 099037B; RMIT 103208E; Deakin 121326E. Must refuse unchanged.
+4. **For the writer, a note, not a change today:** all six had `international_view` true in the reading, so that check alone does not see a page's own "not available to student visa holders" line. Identity is not audience (339 §4). If a later draft adds an audience check, it reads the phrases from the provider's `audience_patterns` rule, never from code (RULE 0 §5). Ask me before drafting it.
+5. **Order unchanged:** step 1 live → Identity-EveryCountry (337, 338 §2, 339 §4 as corrected here) → 289 §2 with 336 (now three actions) → 287 → the rest.
+
+Last release **340**. Signed: COORD-S1
