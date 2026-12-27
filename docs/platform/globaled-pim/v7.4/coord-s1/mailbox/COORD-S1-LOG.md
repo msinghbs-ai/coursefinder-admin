@@ -5505,3 +5505,6 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 10:46 (RESULT); not silent for 90 minutes.
   - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (100), unchanged.
 Signed: COORD-S1
+
+- Finished (read back): 28 Dec 2026, 10:51:51 AEDT · COORD-S1 mailbox run (scheduled 10:49). Records #6293 merged 1753bff1 and read back against main: the mailbox entry is present; last release stays 344. (The entry is stamped 10:53 but was written from 10:50; the clock time is this line.) 0 values written; no live data touched.
+Signed: COORD-S1
