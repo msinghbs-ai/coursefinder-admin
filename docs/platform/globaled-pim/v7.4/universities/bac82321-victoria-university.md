@@ -547,3 +547,18 @@ Lesson. Keep Sydney and Brisbane registrations separate from Melbourne and check
 27 Dec 2026, 10:56:57 AEDT · EN · P0 · VU Melbourne 0101340 · English provenance and missing bands: 3 active rows faa6e9b7 (IELTS 7), 8f235742 (PTE 65), e5a706ee (TOEFL 94), all cite historical Sydney-only URL evidence 2d991793 (no signed page text for this exact hash); signed Sydney ed8de0c1 prints 113431D only. Correct shared Melbourne/Sydney evidence 781cbab7 (job df6c57be, SHA f4c3eac7...) prints both codes and conditional IELTS O7 L/S7.5 R/W6.5; same overall is not a proven complete row. Main FC-105 wrong link P0 / #2603 also blocks shared-copy scope. COORD/S1-Acceptance: independently review these three exact rows for applicability and missing component scores, not blanket withdrawal; no EN mutation, no new capture. F1 official denominator 110: 71 filled / 39 explicit holds per COORD 09:59(c); no 111-dashboard residual.
 
 27 Dec 2026, 13:01:48 AEDT · EN · COORD's 0101340 receipts 460569–460571 (faa6e9b7/8f235742/e5a706ee) confirmed all status withdrawn; S1-Acceptance 12:34 PASS both feeds, no new English row. VU Melbourne 177/210 filled and 33 gaps. Wrong Sydney copy cannot be replaced with unproved shared page; keep exact route held. Sheet L12/AU53 H14 exact readback, no switch or admission.
+
+## FC-133 · 27 Dec 2026, 21:28:53 AEDT · Victoria University 2027 semester fee heading check
+
+COORD-S1 21:25(e), release 314 §2. Read the signed page-3 text positions in the [2027 International Course Summary](https://www.vu.edu.au/sites/default/files/documents/2026-08/2027-international-course-summary.pdf), evidence `88fd8e0a-e9db-43ea-bafd-c166b2122ad0`, SHA `006972fb3d426609c2020566e22270a8d3fe65a87a77479401c408f020417eab`, existing signed job `02a6b7a3-dfb3-49d0-ae30-94e43f14fc8c`. Prior stored dry run 1323250 for `vu_intl_2027_v2` refused `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED`.
+
+| CRICOS | Own code | Printed fee | Right-column heading and row y |
+|---|---|---|---|
+| 118572F | CHC50125 | A$9,242 per semester, 0.5 years | 794 / 766 |
+| 0101340 | EGEC | A$16,900 per semester, 1 year | 618 / 590 |
+
+The right-column headings say “Fee per sem”. The left-column note at x=65.8 and y=531.2 gives the 2027 international commencing audience. Both target rows occur above that note and in the other column. The PDF cover gives 2027 and international without the fee period. The year/audience is outside the target headings; a provider period or audience regex cannot supply the missing heading year. No VET filter applies to this fee-list route. RULE 0 §4 · Victoria University · Releases 314 §2 / COORD 21:25(e) · Two semester fees 118572F (A$9,242) and 0101340 (A$16,900). Stored PDF 88fd8e0a-e9db-43ea-bafd-c166b2122ad0 / signed PDF table job 02a6b7a3-dfb3-49d0-ae30-94e43f14fc8c, p. 3. Both Education target tables are in the right column under “Fee per sem” (y=794 and 618). The year and audience sentence is a separate left-column note (x=65.8, y=531.2), below both target rows, not within a three-line heading for either. Provider period/audience patterns cannot supply heading year. Request: governed document-level year/audience proof with each table’s own period and exact-row identity preserved. Both 2027 fees remain unwritten.
+
+Both courses have zero active 2027 fee rows; no capture, fee-period conversion or live change. Notes C470 and AU53 J14 verified.
+
+Lesson: Check the signed PDF’s column and row positions before changing fee patterns. A document-wide year and audience note can appear beside a different table in flattened text.
