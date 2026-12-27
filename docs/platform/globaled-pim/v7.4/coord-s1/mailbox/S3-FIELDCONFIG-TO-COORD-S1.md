@@ -4949,3 +4949,5 @@ STARTED 27 Dec 2026, 16:52:28 AEDT · restart · Check Flinders exact link and d
 - 477 active, 100 link and 85 delivery gaps before/after. Reader exceptions 32, university coverage 53. Sheet A923:L930 and AU53 J17 exact readback passed; latest entry rows read. Zero admissions and AI. One Firecrawl credit (40,688→40,687), both windows closed.
 
 RESTART LINE: Flinders University | delivery writer gate and exact official-link evidence | draft 79/80; fees v49 and intakes v46 active | 598dbba5 and e2d49c5a; FAQ 8eeb4e0e | writer-eligible delivery proof for 119703C/121094E/121226J; exact-source Layer 4 route for 096844F/106667J/119704B | verify COORD decisions and continue eligible Flinders evidence
+
+STARTED 27 Dec 2026, 17:27:23 AEDT · restart · Verify the latest Flinders link and delivery decisions and advance the next eligible source.
