@@ -912,3 +912,9 @@ Both mandatory reports ran before and after. AU53 has 31 reader-status exception
 Two Firecrawl credits (capture jobs `42124d13` and `8d070799`, closed windows), zero AI. The three-page signed read ran as `c601b9ec-71c2-4d8f-8af8-e7055c636026`. [Verified James Cook 2027 rows 596–605](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A596%3AL605) and Field Configuration AU53 I48:J48.
 
 Lesson: Compare fee-table editions using the printed whole-course column and separate charges. Match a deadline to its applicant group and a proved intake before writing it.
+
+### FC-163 · 28 Dec 2026, 09:59:18 AEDT · 098159M Diploma of Engineering [Pathway] deadline
+
+The [international course page](https://www.jcu.edu.au/courses/diploma-of-engineering-pathway?international) says applications close 31 January for teaching period 1 (semester 1). Exact signed copy `89c3ca0d-bbfe-4b5f-8866-708cce8debd4`, current page text job `3cf5f186-4b42-4bc3-b297-64e2e89dabb7` on `ab625ae58695`, prints 098159M and passed the exact source-quote check. Both 31 January 2026 and 31 January 2027 probes fail the complete-date check. Live 2027 intakes are **Trimester 1, 15 February** (`959feeb8`) and **Trimester 3, 13 September** (`95ed2e7c`). Neither carries a deadline. The source does not prove a calendar year or a Semester 1 to Trimester 1 crosswalk. Record the precise hold; no date inferred. The 060146G and 111728C exact newer pages remain unbound since FC-161. James Cook 2027 rows 606–607, AU53 row 48. Zero credits or admissions.
+
+Lesson: A yearless application date can remain unresolved even when the course has dated intakes. The source’s semester wording needs a proved match to the live trimester.
