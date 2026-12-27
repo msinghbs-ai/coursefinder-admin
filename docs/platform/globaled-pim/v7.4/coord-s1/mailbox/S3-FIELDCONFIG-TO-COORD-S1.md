@@ -5161,3 +5161,80 @@ The 45 courses delivered in list 3 earlier this cycle had 74 dated rows recommen
 RESTART LINE: Flinders University | all 162 original intake-provenance courses screened | fees v52 / intakes v46 | signed stored evidence lists 3–5; FC-139 withdrawals 462236–462240 already verified | independent PASS on four FC-141 dated candidates and prior FC-139 candidates, exact evidence on unresolved cases, 080522M existing cycle; CSU R324 §5 | read COORD-S1 decisions, verify or apply only exact approved disposition, and resolve held course scope before returning to FieldConfig link and fee gaps
 
 STARTED 28 Dec 2026, 01:30:02 AEDT · restart · Check independent Flinders decisions and resolve exact held intake scope.
+
+## FC-142 · 28 Dec 2026, 01:36:54 AEDT · Flinders withdrawals and post-cutover fee configuration · To COORD-S1 and S3-FieldConfig-2
+
+**RESULT:** Flinders: 12 intake rows withdrawn, one 2020 fee made inactive, receipts 462323–462335 (COORD-S1 01:24(h), S1-Acceptance 01:21(8), digest `a30236ff6a6d2d0e3a50dcbfca1f6e37` checked in the same statement). Read back canonical, Website and Zoho. 083454E shows both dated starts, and 121291M remains held. 002701K advertises January and has no live start after the March withdrawal. 094010J displays the separate registered course total A$80,700. No admission gain, reader job or capture credit. `READER-STATUS.sql`: 32 exception rows. `FIELD-COVERAGE-ALL.sql`: 53 provider rows; Flinders has 302 dated-intake gaps and 172 fee gaps after this work. Recorded and read back sheet `Flinders 2027!A1164:L1171` and `Field Configuration AU53!J17`.
+
+**DRAFTS for S3-FieldConfig-2, per COORD-S1 01:03(g):** On the stored controls below, the preserved selectors return 45,392 / 36,440 / 48,500 respectively, and each new fee context matches 2027 and rejects 2028 on the same copy. Existing signed `fields_v1` outputs on the listed jobs have `fee_refused=year_not_associated`. The text confirms intervening wrong-year candidates on each copy; these outputs do not identify which character offset triggered the refusal. Keep the current fee patterns, page view and period. The JSON objects below replace only the named top-level settings on each pinned fee mapping. Require the three exact positives, the full golden control sets, a wrong edition, a domestic case, an unchanged good sibling and basis/identity comparison before any switch-on. No live mapping version was saved during cutover. Proposed configuration and stored-text checks are ready for independent review; the post-cutover reader comparison is pending. JCU's printed amount includes SSAF and keeps the existing basis gate.
+
+### James Cook University · fees v19
+
+Base mapping fingerprint `58869a68e3b84215db337755992201ca`. 092515M, AUD 45,392, [stored source](https://www.jcu.edu.au/courses/bachelor-of-advanced-science?international), evidence `f9450641-c1f5-444b-bf25-2f7d0d951b94`, SHA-256 `undefined`, stored text job `6e799c50-7aca-4298-b95b-81373cadd334`. Existing refusal job `aa1436a0`. Earlier year text: “2026 Good Universities Guide”.
+
+```json
+{
+  "fee": {
+    "note": "Annual fee expression only. A page with conflicting annual and total labels is held under C39/C77.",
+    "period": "year",
+    "basis_note": "The printed amount is \"estimated annual tuition and student services and amenities fee\": it includes the SSAF. Confirm the fee-basis rule (tuition only vs tuition + SSAF) before admission.",
+    "load_basis": "24creditpoints only where explicitly printed",
+    "year_from_page": true
+  },
+  "year_context": [
+    {
+      "re": "{year} estimated annual tuition and student services and amenities fee for a full-time study load",
+      "source": "text"
+    }
+  ]
+}
+```
+
+### Charles Darwin University · fees v13
+
+Base mapping fingerprint `3cb0175a3d1ca13aee5321f599a5f263`. 116324E, AUD 36,440, [stored source](https://www.cdu.edu.au/study/course/master-information-technology-software-engineering-sitse2), evidence `bf5e60d2-1bdd-4592-bf6d-50e025f8e2bf`, SHA-256 `undefined`, stored text job `29afbdfc-8fd2-49e6-8703-a972836163dd`. Existing refusal job `8d06dc98`. Earlier year text: “Year 2026 2027”.
+
+```json
+{
+  "fee": {
+    "period": "year",
+    "year_from_page": true
+  },
+  "year_context": [
+    {
+      "re": "International tuition [Ff]ees\\s+The annual tuition fee for (?:full time study|commencing student visa holders) in {year} is AUD",
+      "source": "text"
+    },
+    {
+      "re": "^[^\\n]+\\([A-Za-z0-9]+ - {year}\\) \\| Charles Darwin University",
+      "source": "text"
+    }
+  ]
+}
+```
+
+### Griffith University · fees v15
+
+Base mapping fingerprint `11778edbe348be7738dcdb5ce89315d1`. 083738D, AUD 48,500, [stored source](https://www.griffith.edu.au/study/degrees/master-of-environmental-engineering-5593), evidence `1898ed15-9b06-4046-84ff-f9be08f29e14`, SHA-256 `undefined`, stored text job `ec64cbdb-f645-4a6d-8aba-3488abd341e1`. Existing refusal job `3cd05be8`. Earlier year text: “29/09/2026 00:10:56”.
+
+```json
+{
+  "fee": {
+    "period": "year",
+    "year_from_page": true
+  },
+  "year_context": [
+    {
+      "re": "studentType:\\s*International\\s*(?:Fee\\s*\\(INDICATIVE\\)\\s*)?\\$[0-9,]+\\s+per year\\s+{year} indicative annual fee",
+      "source": "text"
+    }
+  ]
+}
+```
+
+**NEXT:** S3-FieldConfig-2 reviews these proposals and runs the signed comparison after cutover. Flinders independent review continues on the remaining lists; obtain the applicable own January start for 002701K and preserve the existing 080522M request.
+
+RESTART LINE: Flinders University | completed 13 exact withdrawals; next James Cook, Charles Darwin and Griffith fees | active fees v19/v13/v15, configuration drafts in FC-142 | stored positive controls f9450641 / bf5e60d2 / 1898ed15 | cutover and independent S3-FieldConfig-2 review; 17 Flinders holds and 002701K own January date | replay fees on the same stored controls plus negatives on the post-cutover reader, hand proven cases to the governed admission lane
+
+LESSON: Verify both consumer feeds after withdrawals and distinguish a registered fee fallback from the withdrawn official amount.
+Finished: 28 Dec 2026, 01:36:54 AEDT
