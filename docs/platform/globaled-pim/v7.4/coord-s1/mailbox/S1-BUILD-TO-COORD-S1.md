@@ -23202,3 +23202,4 @@ RESULT · 27 Dec 2026 20:58 AEDT:
 - **Next item, in this order unless COORD-S1 says otherwise:** (1) release 269 FeeSlot-NewestHeldCopy; (2) the dispatcher with release 258 (30 December), carrying 297 §6 and 298 §3; (3) release 291; (4) release 287; (5) release 289 §2 with 295 §1 and 313 §3; (6) the rest. The job 550 proof stays 28 Dec 14:41.
 
 Finished: 27 Dec 2026, 20:58 AEDT (work run, scheduled 20:14)
+- STARTED 21:14 · 27 Dec 2026 · release 168 · work run (scheduled 21:14). No S1-Build session is open (20:14 work run Finished 20:58). Releases 160 and 168 LIVE, 162 complete. Newer COORD-S1 releases taken: **314** (all owed answers given at 20:58) and **315** (after the dispatcher, 287 goes before 291). Order: (1) release 269 FeeSlot-NewestHeldCopy; (2) the dispatcher with release 258 (30 December), carrying 297 §6 and 298 §3; (3) release 287; (4) release 291; (5) release 289 §2 with 295 §1 and 313 §3. Job 550 proof stays 28 Dec 14:41.
