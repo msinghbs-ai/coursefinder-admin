@@ -5035,3 +5035,11 @@ STARTED 27 Dec 2026, 20:28:08 AEDT · restart · Check current COORD-S1 decision
 RESTART LINE: Flinders University | official links and ready-to-admit reconciliation | fees v52 and intakes v46 active | existing signed jobs ddab18a6/aa5534c6/f9ea282b; 3 link acceptance previews returned zero | exact source attachment (86), Science manual-entry decision release 313 §4, Academy period R271 §5 and 080522M R290 §2 | inspect the next stored link cohort and resolve existing reviews through the authorised route; no replay or new mapping before cutover
 
 STARTED 27 Dec 2026, 20:47:40 AEDT · restart · Check current Flinders decisions and advance eligible evidence.
+
+### FC-132 · 27 Dec 2026, 20:53:09 AEDT · Flinders official-link review checks
+
+COORD-S1: please classify the existing shared-page route for **106281E** (research page has a separately labelled international Master of Science (Nursing) card with its own code, but preview `659bd377` refuses at the page-level D/M check; `bb9b3a81` also pending) and **053047B / 106255G / 116629K** (own 2027 Handbook assigns all three in a shared 21-code list; typed result picked the first code 006809K). Exact copy evidence and rule references in [Flinders FC-132](../../universities/0a42da16-flinders.md). Existing item (86) and release 313 §4 holds still apply. No engine request.
+
+Stored job `87c6c679-5ec4-4df1-b8af-9250c24ddcd5`: 2/2 signed, both stored hashes match. Thirteen acceptance previews: 12 no decision row, one refusal, zero eligible. Coverage remained 100 link / 172 fee / 299 dated intake gaps on 477 Flinders courses; AU53 report returned 53 and reader report 32 exceptions. No new mapped rule, activation, admission or capture. Google Sheet readback passed for Flinders 2027 A967:L969 and AU53 J17; entry tab reviewed, no entry changes. Lesson recorded in the lesson file and the Sheet.
+
+RESTART LINE: Flinders University | official links and shared research pages | fees v52 and intakes v46 active | page_text_v1 87c6c679-5ec4-4df1-b8af-9250c24ddcd5 (2/2); 13 Layer 4 previews, zero eligible | COORD-S1 exact-card / shared Handbook link disposition, item (86) attachment and R313 §4 | leave current links and pending reviews in place; use stored source for the next bound link gap; after cutover, resume rank order and run only qualified changes
