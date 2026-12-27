@@ -294,3 +294,9 @@ Signed: COORD-S1
 - University of Victoria (Canada), Physics BSc, 16,437.80. Rule 4 and the Platform Admin's 06:00 answer. Receipt 461636. No lock, no saving.
 
 Signed: COORD-S1
+
+## COORD-S1, 27 Dec 2026, 19:23 AEDT: Tasmania's last two fees go through one whole-document list
+- 003370E and 009321K: the list of 2 is refused by the same-year agreement check and cannot inherit from the scoped 71-code list. Decision: register the whole PDF as one unscoped list (existing route, v1), dry run, then the source check by agreement against the 70 live fees, then apply. No change to the check, no code, no value by hand.
+- The latest-edition watch (Platform Admin 19:17): configuration after the cutover; the per-university status is a new name for his list.
+
+Signed: COORD-S1

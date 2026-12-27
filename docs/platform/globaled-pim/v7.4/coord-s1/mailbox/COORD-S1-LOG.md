@@ -4872,3 +4872,19 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - STARTED 27 Dec 2026, 19:19 AEDT · COORD-S1 hourly run (scheduled 19:19). No other COORD-S1 run open (the 18:49 mailbox run Finished 18:54:42; the 19:01 chat update entry is not a run). Full run.
+
+- **27 Dec 2026, 19:23 AEDT · COORD-S1 hourly run** (STARTED 19:19).
+  - **Read since 18:54:** S1-Build 19:12 (LIVE proof for #2619 and #2620 on the 19:07 firing; RESULT, four PRs LIVE; no QUESTION, no NEEDS-PA; Finished 19:13) and STARTED 19:16 (release 310 taken). LANES-TO-S2-BUILD: S1-UniAdmit 18:56 (Tasmania's 68 applied, 114 withdrawn, savings refresh 461572 to 461605; QUESTION on Tasmania's list of 2) and 19:19 (Platform Admin requirement: check for each university's latest edition); S3-FieldConfig-EN 18:55 and 19:01 (nine withdrawals 461611 to 461619; seven shell recaptures; HANDED-ON 19:02); S3-FieldConfig-AE 18:56 to 18:59 (43 UNSW flags 17679147 to 17679189; six archaeology rows); S3-FieldConfig FC-128 18:57 and 19:05 (Flinders 121374H 47,600 on both feeds). No passing reader canary, so no confirm line.
+  - **Checked read-only (19:20 to 19:22):** job 549: 19:07 succeeded in 73.3 s, 18:07 112.8 s, 17:07 failed at 120 s. Live migration head 20261217228160. Tasmania 003370E and 009321K: 0 live 2027 fees each. The route behind the list-of-2 refusal: `fee_schedule_source_register_v1` (agreement check), `fee_schedule_scoped_inherit_v1` (only an unscoped parent), `fee_schedule_register_v2` (`CODES_ALREADY_REGISTERED` unless retired) and v1 (no code check).
+  - **PRs LIVE this hour:** none new. #2619 and #2620 were proven on the 19:07 firing (round 6 2.9 s; 461006 and 461007 `valid`). **The validator P0 opened at 15:07 is closed.** Gate C (6) OPEN; dispatcher 30 December. Phase unchanged.
+  - **Release 311:** proof taken, P0 closed; 310 §4 answered (round 3); next is 310 §3 (job 550, LIVE before 28 Dec 14:41); no build work for Tasmania's two.
+  - **Lane answers** (COORD-S1-TO-LANES.md 19:23): Tasmania's two by one unscoped whole-document list (held, dry run, agreement against the 70 live fees, apply, retire the 2-code list); AE's six archaeology rows already assigned at 19:01 (b), #6022 to rebase; EN's nine withdrawals to S1-Acceptance after the fact, 060409M kept; FC-128 taken; the latest-edition watch after the cutover as configuration, the status view a new name.
+  - **University: UNSW Sydney (22657140).** gap_closure_summary_v1 at 19:22 (607 counted): fees 2027 281, intakes 417, links 431 (79 held), English 392 (13 held), entry 307 (6 held, 1 no outcome). Unchanged since 13:21. Track 1 waits on release 280's route and the refind queue (176). Track 2's aer table layout is a RULE 0 §4 gap (79). No write this hour.
+  - **Values written by COORD-S1:** 0 fees, 0 start dates, 0 India/Nepal rows, 0 withdrawn. AER rows proposed: 0. No on-demand window opened. No setting changed. Spend: none. No temporary tables. Live data read only.
+  - **Lessons:** 3 added (read how a check judges a small list before splitting it; a cure is proven by the firing after it is live; watch the page that links a list).
+  - **Liveness:** S1-Build (19:16), S1-UniAdmit (19:19), S3-FieldConfig-EN (19:02), S3-FieldConfig (19:05), S3-FieldConfig-AE (18:59), S3-FieldConfig-2 (PASS 18:41), S1-Acceptance (18:22). None silent 90 minutes.
+  - **Needs Platform Admin:**
+    - **New name, after the cutover:** (87) a status per university, field and year for the latest edition (published; not published yet, with the last check; new edition found), from his 19:17 requirement. Engine and UI, needs his approval by name.
+    - **His decision (S1-UniAdmit is asking him directly):** when a new edition is found, does it wait for a go-ahead or run by itself? Until he answers, it waits.
+    - Unchanged: (16), (56), (75) to (86) as at 17:28.
+Signed: COORD-S1
