@@ -659,3 +659,22 @@ Signed: COORD-S1
 - The separate first-party “Tuition fees for international students” schedule copy `4b539942-935b-4861-a507-cbaae3deb15b`, newly signed in `16a4f1bf-e93e-4f8e-870d-32db4cce8ce4`, supplies two exact quotes in the same Bachelor's degrees table: “The estimates are for 1 year of full-time study (120 credits)” and “Bachelor of Veterinary Science | Estimate of fees for 2027 $86,750”. The adjacent “Bachelor of Veterinary Science Pre-Selection Semester” is NZ$43,570 and is excluded. The schedule and the newest own programme page agree independently on the target degree, audience, period, year and amount.
 
 Retain both signed copies. Use the governed NZ exact-title schedule proof after cutover, with the Bachelor's degrees table and its explicit 120-credit header. No draft, rule, binding, fee or intake was written. Five stored reads, zero capture and AI credits.
+
+## Step 22, Capilano and MacEwan: what the bound copies are (27 Dec 2026, 18:02 AEDT). Read only, nothing written
+- **Capilano: 16 of 18 courses, all 16 copies read** (job 555a3001). 11 print another programme or a general page: the two Environment and Society majors are swapped, Tourism Management and Applied Behaviour Analysis show post-baccalaureate diplomas, Motion Picture Arts shows a media release. Five print the same degree on an older calendar, a requirements page or a component page.
+- **MacEwan: 41 courses, 37 copies read** (job ae362c91). **The 14:59 count of 10 was wrong.** 18 print another programme or an unrelated page (English shows Theatre Production, Chemistry shows Biological Sciences, Applied Statistics shows a textbook exercise); 14 print only the general Arts, Commerce or Science degree page; nine print the course's own subject on the main site instead of the calendar.
+- **Own-address copies are held for all 57.** Capilano's are mostly older than the bound copy, but they are the right page.
+- **No harm live at either:** no active fee on these courses, and no start or English score cites these copies.
+- **Conestoga (271 copies) and Durham (145) are clean:** every bound copy is at the course's own address.
+
+| University | Bound copy at another address |
+|---|---|
+| Alberta | 50 |
+| MacEwan | 41 |
+| Lethbridge | 40 |
+| Fraser Valley | 23, mostly renames |
+| Capilano | 16 |
+
+**Next:** Conestoga: whether its own pages print an international fee and for which year, about 40 stored copies, read only.
+
+Signed: COORD-S1

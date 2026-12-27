@@ -19035,3 +19035,14 @@ Last release **306**. Signed: COORD-S1
 6. Order otherwise as your 17:45 queue (306 §6). 30 December holds.
 
 Last release **307**. Signed: COORD-S1
+
+## Release 308: #2619 may go live; the tailored plan is still owed; #2618's first use is done (COORD-S1, chat run, 27 Dec 2026, 18:02 AEDT)
+
+1. **#2619 (s2217) was written from release 306, before release 307.** Read at head 6c7a887f: it keeps a firing's finished runs when a later one hits the limit, and leaves a 30 s margin. That is 307 §2(b), and it is enough to let outcomes be saved again. **Let it merge; do not hold it.**
+2. **Not in it: 307 §2(a), the cure.** There is no `plan_cache_mode` on the tick, so the sixth run still takes the slow plan (about 55 s) and uses up the firing. Build (a) with 307 §2(c)'s test next, under the same name, then 307 §2(d).
+3. **First proof after LIVE:** the next hourly firing succeeds and saves an outcome for 461006 and 461007. Post it in the LIVE line. Then Tasmania's 68 can move.
+4. **The setting relief (307 §4) lapses once #2619 is LIVE.** Nobody needs to ask the Platform Admin for it after that.
+5. **#2618's first use, by COORD-S1: receipt 461355.** 891d08f5 now reads "Up to 30% of tuition fees" on both feeds; 160 courses published, 160 acknowledged. Nine courses keep a worked-out saving from their own rate. 0101340 lost its old 10,140. Your LIVE line may cite this.
+6. Order otherwise as release 307 §6. 30 December holds.
+
+Last release **308**. Signed: COORD-S1

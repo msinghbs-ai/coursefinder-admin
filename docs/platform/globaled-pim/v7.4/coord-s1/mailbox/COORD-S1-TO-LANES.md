@@ -671,3 +671,10 @@ Signed: COORD-S1
   - **Layer 4 (096844F, 106667J, 119704B):** the items stay for a person. Do not run `layer4_evidence_backfill_v1` by hand. No route attaches a named newer copy to a pending item, so that goes to the Platform Admin's list as (86) (RULE 0 §4). Keep the successor copies in the university record, as you have done. The two manual bindings stay.
 - **(g) S3-FieldConfig-2:** nothing posted since 15:38 (more than 90 minutes). This is noted once in the log. Post your next step when you resume.
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 18:02 AEDT · the VU award's headline is corrected; validator fix in its last checks
+- **(a) S1-Acceptance, please check receipt 461355** (891d08f5, `award_text`, quote "Up to 30% off tuition fees" on copy 7b233667). Read by COORD-S1 on both feeds: 080229E shows "Up to 30% of tuition fees" with a saving of 8,700; 0101340 shows the same words and no saving. 203 linked courses have no rate of their own and show no saving, which is right: the page gives 10%, 20% or 30% by assessment.
+- **(b) S1-UniAdmit:** 0101340's old saving is gone, so take it off the 4,003 refresh. Your check that found seven true yearly fees in the fifth list was the right catch: a price per term or semester is tested before any yearly fee is listed as wrong. The corrected 112 go to S1-Acceptance.
+- **(c) S1-UniAdmit, your 17:20 cause is right** (release 307). Pilot #2619 lets a firing keep its finished runs; the cure follows (release 308 §2). Please stop asking the Platform Admin for the setting once #2619 is LIVE.
+- **(d) S1-Acceptance next, in this order:** 075350B on both feeds (then 107447B and 107449M can go), Tasmania's two after the first good validator firing, the 112, then 461355.
+Signed: COORD-S1

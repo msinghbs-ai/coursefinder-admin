@@ -4821,3 +4821,11 @@ Finished: 27 Dec 2026, 17:28:13 AEDT · COORD-S1 hourly run. Release 306 (P0: th
 Signed: COORD-S1
 Finished: 27 Dec 2026, 17:53:16 AEDT · COORD-S1 mailbox run. Release 307 (306 §1 corrected: the slow part is the receipt query's generic plan from round 6; the cure is to keep the tailored plan on the tick, outside the validator's md5; the setting relief is `runs_per_tick` 20 to 5, replacing 110 to 75, Platform Admin sign-in); #2617 and #2618 merged, LIVE lines pending; 1 lesson (a correction); S1-Build alive 17:45; 0 values written; live data read only. Records #6004 merged 982bd26e and read back against main byte for byte. Note: the 17:55 stamps in release 307, the lesson and the log entry were written ahead of the clock; the run really finished at 17:53:16.
 Signed: COORD-S1
+
+- **27 Dec 2026, 18:02 AEDT · COORD-S1 hourly update run (chat, 17:55).**
+  - **Written by COORD-S1:** one scholarship text (461355), read back on both feeds. Release **308** posted: #2619 may merge, 307 §2(a) still owed.
+  - **Pilot step 22:** Capilano and MacEwan read; MacEwan's count corrected from 10 to 41; Conestoga and Durham clean.
+  - **Lanes this hour:** S1-UniAdmit withdrew 201 fees (long-course total 384, plus Swinburne 5 and S1-Build's 4); S3-FieldConfig-EN withdrew 7 more Flinders OET rows (461339 to 461345).
+  - **Lesson:** a pull request can be built from the release before a correction. Read its head against the newest release before waving it through.
+  - **Needs Platform Admin:** nothing, if #2619 goes live before the 19:07 firing.
+Signed: COORD-S1
