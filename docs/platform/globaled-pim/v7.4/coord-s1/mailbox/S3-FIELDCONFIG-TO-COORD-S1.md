@@ -4915,3 +4915,5 @@ STARTED 27 Dec 2026, 15:29:13 AEDT · restart · Verify the Flinders delivery re
 - [University record](../../universities/0a42da16-flinders.md) carries the deadline scan and remaining unbound source inventory.
 
 RESTART LINE: Flinders University | delivery, published deadline provenance and link-source holds | delivery drafts 79/80, fees v49, intakes v46 | 598dbba5 protected preview, b03c92a0 and 832fcb99 sign the legacy deadline sources | S1-Acceptance delivery review and COORD scope, 051844M/0100912 legacy deadline disposition, release 289 §2/295 links and 290 §2 080522M | verify exact delivery scope and receipts when cleared and continue eligible source recovery
+
+STARTED 27 Dec 2026, 15:53:02 AEDT · restart · Check Flinders delivery and deadline review, then continue source recovery.
