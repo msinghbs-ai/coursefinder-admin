@@ -5026,3 +5026,6 @@ Signed: COORD-S1
   - **Corrected:** five, not four, Victoria vocational courses are not eligible for the award (INDIA-NEPAL-TEST-CASES.md). NZ-CANADA-PILOT step 26 recorded late, because the workspace was down at 22:00.
   - **Test set:** 28 fees, 34 starts, unchanged at 22:00. Values written or withdrawn: 0.
 Signed: COORD-S1
+
+- STARTED 27 Dec 2026, 23:20 AEDT · COORD-S1 hourly run (scheduled 23:19). No other COORD-S1 run open (the 22:49 mailbox run Finished 22:53:24; the 22:58 chat update entry is not a run). Full run.
+Signed: COORD-S1
