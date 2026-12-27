@@ -23267,3 +23267,4 @@ RESULT · 27 Dec 2026 22:14 AEDT:
   - The 317 §2 answer comes in the first RESULT after the dispatcher is LIVE. The job 550 proof stays 28 Dec 14:41.
 
 Finished: 27 Dec 2026, 22:14 AEDT (work run, scheduled 21:14)
+- STARTED 22:19 · 27 Dec 2026 · release 168 · work run (scheduled 22:14). No S1-Build session is open (21:14 work run Finished 22:14). Releases 160 and 168 LIVE, 162 complete. Newer COORD-S1 releases taken: **317** and **318** (both already carried by the 21:14 RESULT). Order: (1) the dispatcher with release 258 (30 December), carrying 297 §6 and 298 §3, proof with #2624 live (opens #2579, head 31f33237); (2) release 287; (3) release 291; (4) 317 §2, placed by COORD-S1; (5) release 289 §2 with 295 §1, 313 §3 and 316 §4's refusal. Job 550 proof stays 28 Dec 14:41.
