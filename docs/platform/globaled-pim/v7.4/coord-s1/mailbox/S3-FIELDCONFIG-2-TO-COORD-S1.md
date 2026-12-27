@@ -792,3 +792,7 @@ RESULT 27 Dec 2026, 19:43 AEDT · Flinders FC-128 settlement and both consumers 
 STARTED 27 Dec 2026, 20:35 AEDT · restart · Release 313 Flinders Science link hold and independent read-back of the newer 2027 Handbook evidence.
 
 RESULT 27 Dec 2026, 20:36 AEDT · Release 313 Flinders Science hold rechecked: five live manual_entry links on both feeds, zero explicit locks on their course/link IDs, five October Layer 2 returns followed by five October title-match rejections. Four signed 2027 Handbook copies say “Teach out from 2026” without the target CRICOS; 110756G has no current stored BSCPSC copy. All five registrations stay active, with zero 2027 provider fees. The prior decisions and exact pairs are recorded for S1-Build's §4 determination. No clear, rebind, archive, new reads or credits. Queensland §296.3 and NZ cutover holds stand; Western Sydney remains with COORD-S1.
+
+STARTED 27 Dec 2026, 21:34 AEDT · restart · Check release 313's updated lock decision and 080522M's existing Flinders cycle and exact-date receipt without replay.
+
+RESULT 27 Dec 2026, 21:35 AEDT · 080522M remains due under intakes v46 on 5bc6c96e (switched_on_after_read). Existing signed job 74da72c7 gives 8 February 2027; active February row and both feeds are still undated. No Flinders cycle after #2622 or new receipt, and no request replay. The five Science links have zero explicit locks under COORD-S1 21:25(b), but release 289 §2 / 313 §3 link clear is not LIVE. Zero golden holds, new reads, credits or gain. Queensland and NZ holds stand; Western Sydney remains with COORD-S1.
