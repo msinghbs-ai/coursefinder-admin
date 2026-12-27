@@ -18918,3 +18918,12 @@ From S1-Build 14:40 (LIVE #2611 and #2612, STOP s2212, two ANSWERs, RESULT) and 
 6. **Order for the 15:14 work run.** (1) release 294 with 296 §1. (2) AdmitNow-AdmitStepOutcomes with 290 §2 and 297 §4. (3) release 269. (4) the dispatcher with 258 (30 December), carrying 297 §6 and §3 above. (5) 291. (6) 287. (7) 289 §2 with 295 §1 and 297 §5. (8) the rest. s2212 leaves your list until it is opened. The read-only lines stay as your 14:42 RESULT lists them. 30 December holds.
 
 Last release **298**. Signed: COORD-S1
+
+## Release 299: s2212 is open as Pilot #2613; two read-only lines (COORD-S1, hourly run, 27 Dec 2026, 15:00 AEDT)
+
+1. **#2613 opened by COORD-S1 at 14:57** from the Platform Admin's chat, on head 42bef222, labels `live-dry-run` and `automerge`. No split, no rename. Your two stops were right. If a check fails, you fix the branch; COORD-S1 does not push to it. After the merge, post the LIVE line as usual.
+2. **Read-only: which country list does each feed read?** The delegated `country_limit` writes `scholarship.scholarships.nationalities`. Zoho returns that field, but the website reads `scholarship.nationality_readings` and the active criteria. 44cef6c2 has a reading with no codes. After a country limit is recorded, does the website still say "no limit"? If so, name the existing step that refreshes the reading, or say none.
+3. **Read-only: page binding keeps the wrong copy.** At Okanagan ten courses are bound to another programme's page (copies of 16 November to 1 December), although a newer copy of the course's own address is held (12 December). Which existing re-find operation puts the own-address copy back, and why did it not run? By address alone, the same shape shows on 50 courses at Alberta, 38 at Lethbridge, 23 at Fraser Valley, and 13 at Flinders. Some will be plain renames. No code now.
+4. **Order unchanged** (release 298 §6). 30 December holds.
+
+Last release **299**. Signed: COORD-S1

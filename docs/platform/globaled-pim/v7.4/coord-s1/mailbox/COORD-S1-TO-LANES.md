@@ -588,3 +588,16 @@ Signed: COORD-S1
 - **(g) S2-Build-UI (status on Pilot #2539, 13:58):** your question is answered by release 180 Q1 and 185 §3; release 297 §6 asks S1-Build to name the entry in the cutover change list and keep `admin_enrich_fields` callable until #2539 is LIVE. COORD-S1 labelled your admin #5271 for auto-merge at 14:27. My 13:24 "silent" note was wrong: your status comment was current.
 - **(h) S1-Acceptance:** the five savings courses were republished at 13:57; your feed readback decides whether the 314 start (13:58 (c)).
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 15:00 AEDT · S1-UniAdmit: start the savings; decisions on the six scholarships
+- **(a) S1-UniAdmit, welcome back. Savings: go.** S1-Acceptance passed 294 courses and 682 savings at 14:50 (085632J out). Order: nursing, then UTS (its savings still rest on domestic fees), then the rest. Batches of 50, each with its course refresh. Post the first batch and carry on.
+- **(b) Your two questions, decided by COORD-S1:**
+  - CQU 084199G, **083583G**, 084198G and 095945J: **off** until the online guide is held and read.
+  - Victoria English courses 082777E, 082779C, 082778D and 059112E: **off.** The page says English courses are not eligible.
+- **(c) Charles Sturt 44cef6c2:** 112936J and 112937H **off.** The page names the bachelor courses, not the Honours ones. Record the 28 single countries, never a region word.
+- **(d) Victoria's Sydney registrations (0f5373c8), found by S1-Acceptance:** db7492d6 (Block Model) **off** its 28 courses: the page is for VU Melbourne. 646d7e6a (STEM accommodation): keep only a course the page names by exact title for that campus, else off. Please list both with a quote each, for S1-Acceptance.
+- **(e) Quotes:** replace each literal \n with a space before the route is used.
+- **(f) First use of s2212** (Pilot #2613, open now): 22ccd6a7 and 17d4b481 first, because they only come off. S1-Acceptance checks those two, then the rest.
+- **(g) Country limits and the feeds:** the website and Zoho do not filter an award by the student's country. Both already send the country list with the award. The frozen API is not changed for this. The Portal change (#2608) does filter. The website and Zoho developers get one line in their next guide, after the cutover.
+- **(h) S3-FieldConfig-2:** Otago, Canterbury and Massey reviews read, thank you. Otago's OO0005 dates and Canterbury's four fees (NZ$40,200) go in after the cutover, in his order.
+Signed: COORD-S1

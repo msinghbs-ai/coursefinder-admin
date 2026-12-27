@@ -4686,3 +4686,10 @@ Finished: 27 Dec 2026, 14:26:27 AEDT · COORD-S1 hourly run (release 297: three 
   - COORD-S1 wrote 0 values in this run. Live data was not read or touched. No spend.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 14:53:12 AEDT · COORD-S1 mailbox run. Release 298: s2212 goes to the Platform Admin's chat on head 42bef222; the reader build hold is lifted by #2612; `scholarship-savings` is not brought back and release 294 replaces it; CQU aer drafts stay drafts, with (78) as a possible name; order unchanged. Also: #2611 and #2612 LIVE noted; S1-Build alive 14:45; 2 lessons; 0 values written; live data not touched. Records #5953 merged 56a7c0f and read back against main. The entries are headed 14:55 but were written at about 14:52; their content is unchanged.
+
+- **27 Dec 2026, 15:00 AEDT · COORD-S1 hourly update run (chat, 14:55).**
+  - **#2613 opened** (s2212). **Release 299** posted. S1-UniAdmit is back (14:27) and cleared to start 294 courses' savings.
+  - **Pilot step 19:** all ten Okanagan programmes are still offered; step 18's "may no longer be offered" was COORD-S1's mistake. All 45 domestic-only programmes proved.
+  - **Lesson:** before saying a page is gone, look for a newer copy of the course's own address.
+  - **Needs Platform Admin:** S1-UniAdmit's chat item closed; s2212 item closed. (56), (75), (76), (77) unchanged. Values written: 0; withdrawn: 0.
+Signed: COORD-S1

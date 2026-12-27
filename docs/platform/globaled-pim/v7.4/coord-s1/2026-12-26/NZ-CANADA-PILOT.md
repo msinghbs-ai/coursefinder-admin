@@ -569,3 +569,14 @@ The signed 2027 page `eade11f7` confirms Semester One 22 February and Semester T
 ### Waikato calendar handoff
 
 The stored official dates page `20ca40f3` confirms Trimester A classes begin 1 March 2027 and Trimester B starts 12 July 2027. Live approved source `efb433fd` is already used with those dates. Its calendar also carries Trimester C/G; do not infer a November start without a course's own offer. Waikato's fee and course-level intake review is the next NZ item. No calendar was recorded or changed here.
+
+## Step 19: the ten Okanagan programmes are still offered; the binding holds the wrong copy (27 Dec 2026, 15:00 AEDT). Read only, nothing written
+- **Correction to step 18.** I wrote that the old addresses redirect and that the ten may no longer be offered. **That was wrong.** The college's own page for each of the ten is held, captured on 12 or 14 December, and prints the programme's own name (job 4485c2e6, 12 stored copies, $0).
+- **Seven say "Domestic students" only.** With the 38 of step 17, **all 45 domestic-only programmes are now proved on their own pages.** For these seven, use the December copies: 9c33812b, 6f9e23ef, 605ef90a, 6168c010, fa8d9f58, 00987148, 0dc8c3c8.
+- **Three are open to international students:** Aircraft Maintenance (Mechanical and Structures) and the Applied Bachelor of Arts. For the reviewer: the Mechanical page prints a first-year cost of 29,789 in Vernon, below the live fee of 40,040.
+- **The fault is ours:** the binding points at another page although a newer own copy is held (release 299 §3).
+- **Same shape elsewhere, by address only:** Alberta 50 of 201, Lethbridge 38 of 164, Fraser Valley 23 of 32, Capilano 16 of 18, MacEwan 10 of 42. New Zealand's Eastern Institute of Technology 14 of 87. Some are plain renames; none is proved wrong yet.
+
+**Next:** Alberta's 50: read the programme name printed on each bound copy and count the real mismatches. Stored copies only.
+
+Signed: COORD-S1
