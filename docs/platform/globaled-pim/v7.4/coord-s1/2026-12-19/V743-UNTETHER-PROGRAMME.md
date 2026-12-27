@@ -268,3 +268,9 @@ The UI items already approved are re-pointed:
 - The five items COORD-S1 proposed at 20:09 (Engine-RemoveHardcodedProviders, Engine-ReadInContainer, Engine-ConfiguredValidation, Engine-CountryGenericIdentity, Engine-FeeScheduleContainerRoute). They were never sent; they are phases 1–3 here.
 - The remaining #3831 items, F1–F5 and R1–R9, as separate engineering items. Each becomes a CORE-GAP input or an extracted configuration row.
 - Release 46's Canada and NZ conversion request, now C5.
+
+## Amendment, 28 Dec 2026, 01:11 AEDT: the cutover runs in steps (Platform Admin, 28 Dec 2026, 01:11)
+- Phase 5 (switch) runs one reading family at a time, not as one release. Step 1 is the fee-list reader for four proved lists (ACU, Charles Sturt on-campus, NIDA, Newcastle undergraduate), earliest 30 December. Every other list and family stays on today's reader until its own step, each with its own proof, S1-Acceptance clearance and rollback.
+- Phase 6 retires only what a finished step has replaced; `fee-schedule-etl` stays while it holds the dispatcher (release 322 §2). Exit items 3 and 4 are signed after the last step.
+- Approval: V743-DECISION-AUTHORITY.md, same time.
+Signed: COORD-S1

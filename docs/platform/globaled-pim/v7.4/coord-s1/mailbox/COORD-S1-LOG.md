@@ -5101,3 +5101,6 @@ Finished: 28 Dec 2026, 01:03:37 AEDT · COORD-S1 mailbox run. Release 325 (S1-Bu
   - **NZ pilot step 28:** Southern Institute of Technology prints full 2027 intakes.
   - **Item (91):** not answered yet. Values written or withdrawn by COORD-S1: 0. Container reads: jobs 7b6d3694, 4386b959, 7e207f8d.
 Signed: COORD-S1
+
+- **28 Dec 2026, 01:11 AEDT · COORD-S1, Platform Admin chat.** He approved the staged cutover at 01:11. Release **326**; phase plan and untether programme amended. **Needs Platform Admin: item (91) removed.** Values written or withdrawn: 0.
+Signed: COORD-S1

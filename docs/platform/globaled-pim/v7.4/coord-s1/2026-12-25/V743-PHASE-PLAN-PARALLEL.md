@@ -60,3 +60,9 @@ Earliest sign-off: about 14 days after the cutover (phase 6 window).
 | 9 | Exit sign-off | inventory clean; §8 criteria 1 to 5 | **S1-Acceptance** | ~10–11 Jan |
 
 **Independent acceptance lane (decision, COORD-S1):** **S1-Acceptance**, a fresh S1 chat that never builds, configures or admits. It reviews only from the repository and the live system (read-only) and records verdicts in `coord-s1/acceptance/`. Its inbox: `coord-s1/mailbox/COORD-S1-TO-ACCEPTANCE.md`. It replaces SS-Programme-Control for gate C, the blind onboarding test and exit sign-off (all lanes on S1, Platform Admin 25 Dec 01:46). Its verdict is its own; COORD-S1 and S1-Build do not edit it.
+
+## Amendment, 28 Dec 2026, 01:11 AEDT: the cutover runs in steps (Platform Admin, 28 Dec 2026, 01:11)
+- Phase 5 (switch) runs one reading family at a time, not as one release. Step 1 is the fee-list reader for four proved lists (ACU, Charles Sturt on-campus, NIDA, Newcastle undergraduate), earliest 30 December. Every other list and family stays on today's reader until its own step, each with its own proof, S1-Acceptance clearance and rollback.
+- Phase 6 retires only what a finished step has replaced; `fee-schedule-etl` stays while it holds the dispatcher (release 322 §2). Exit items 3 and 4 are signed after the last step.
+- Approval: V743-DECISION-AUTHORITY.md, same time.
+Signed: COORD-S1

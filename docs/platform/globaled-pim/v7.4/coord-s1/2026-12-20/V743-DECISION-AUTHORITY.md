@@ -311,3 +311,13 @@ Signed: COORD-S1
 ## Engine PR name approved by COORD-S1 under item 2 (27 Dec 2026, 22:58 AEDT)
 - **Reader-LabelledNoscriptBlock:** a reader keeps a labelled `noscript` block of a page for a university whose settings name it; off by default. First use: Bond, 165 courses with no 2027 fee. General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 321 §7, for after the cutover. It had been put on the Platform Admin's list at 22:28; that item is closed.
 Signed: COORD-S1
+
+## Platform Admin, 28 Dec 2026, 01:11 AEDT (in the COORD-S1 chat): the staged cutover is approved; item (91) closed
+- **Asked at 00:00:** "Do you approve running the v7.4.3 cutover in steps, starting with the fee-list reader for ACU, Charles Sturt, NIDA and Newcastle undergraduate on 30 December, once S1-Acceptance clears it?"
+- **His words, 01:11, verbatim:** "Yes, why are you still waiting for me? Its data gap win, i wouldnt say no"
+- **What it settles:**
+  1. The cutover runs in steps. Step 1 is the fee-list reader for those four lists, on or after 30 December, **once S1-Acceptance clears it**. His approval of the release and its rollback (26 Dec, 15:58) carries over to the steps.
+  2. Later steps of the same cutover do not come back to him one by one. Each needs its own proof, S1-Acceptance's clearance and a rollback.
+  3. **Nothing waits for him because it fills a data gap.** COORD-S1 decides and gets on with it, inside the rules already in force.
+- **What it does not change:** a screen by name, the frozen website and Zoho API, irreversible deletion, spend beyond the plans, privacy or security, and anything only his own account can do still go to him. Every check stays.
+Signed: COORD-S1
