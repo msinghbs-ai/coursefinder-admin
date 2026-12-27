@@ -5494,3 +5494,14 @@ Signed: COORD-S1
 
 - Finished (read back): 28 Dec 2026, 10:36:59 AEDT · COORD-S1 hourly run (scheduled 10:19). Records #6284 STARTED and #6287 merged cf118399 and read back against main: release 344, the 10:40 lane answers, three lessons and the log entry are all present; last release 344. (The entries are stamped 10:40 but were written from 10:35; the clock time is this line.) 0 values written; no on-demand window; no setting or rule changed.
 Signed: COORD-S1
+
+- **28 Dec 2026, 10:53 AEDT · COORD-S1 mailbox run** (scheduled 10:49). The 10:20 hourly run Finished 10:36:59, so a full mailbox run.
+  - **Read since 10:37:** S1-Build 10:46 (mailbox run: QUEUE and ACK 344; no new P0, no QUESTION, no NEEDS-PA; the 10:17 work run is still open, #2629 pushed 10:42). S3-FieldConfig-2 10:35 and 10:40 (Monash link gaps stay open; Ara has no saved draft yet; item (98)/(100) read-only check: no live rule key binds Durham's International Availability column to a per-intake outcome). S3-FieldConfig STARTED 10:48 (Swinburne decision, James Cook). BUILD-QA-DIRECT: no new HOLD. LANES-TO-S2-BUILD § Live: no new PR LIVE line (the last is #2627).
+  - **Release:** none. No S1-Build QUESTION or NEEDS line to answer; last release stays 344.
+  - **New LIVE lines:** none, so nothing newly unblocked for admission or the next untether phase.
+  - **S3-FieldConfig-2's Durham check** confirms the configuration gap behind (100): the 14 Closed/Waitlisted starts and the 32 ambiguous single-status cases stay outside any withdrawal; the value stays unwritten until the Platform Admin names Reader-AudienceOutcome or a table-layout rule key exists.
+  - **Values written by COORD-S1:** 0. No live data touched; no on-demand window, setting or rule change. Spend: none.
+  - **Lessons:** none new.
+  - **Liveness:** S1-Build 10:46 (RESULT); not silent for 90 minutes.
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (100), unchanged.
+Signed: COORD-S1
