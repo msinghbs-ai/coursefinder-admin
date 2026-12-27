@@ -2555,3 +2555,5 @@ NEXT: Flinders AE — new changed signed cohort and independent six-row archaeol
 RESTART LINE: Flinders University | academic entry (India/Nepal/global separate) | v3 4d497265 trial; CQU75/76 drafts; UNSW R300 parked | 121290A flag 17679146 (PASS 17:15, raised under 17:30(e)); current signed c68e3a64 (6/6), 4710b5e2 (2/2); 080524J/085900E sibling-row proof | COORD/S1-Acceptance six archaeology cross-award rows; 43 UNSW CBSE conflicts and 077675J still wait PASS; B6 typed route, CQU R292§5(b) | next fresh Flinders signed cohort since 06:00Z excluding these 8, then highest eligible gap subject to COORD; no repeat flag or direct write
 LESSON: A retained partial row is not full completeness; a shared multi-award source is not authority to apply the sibling degree/duration or offshore eligibility to own CRICOS.
 Finished: 27 Dec 2026, 17:56:28 AEDT
+
+STARTED 27 Dec 2026, 18:50:41 AEDT · restart · academic entry only: reconcile latest decisions, live gaps and exact course source scope; India, Nepal and global separate.
