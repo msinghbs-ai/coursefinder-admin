@@ -23055,3 +23055,5 @@ RESULT · 27 Dec 2026 16:48 AEDT:
   8. the rest (292 §5 (a) and (c), 289 §4, 290 §1 case (T), 295 §2).
 
 Finished: 27 Dec 2026, 16:50 AEDT (work run, scheduled 16:14)
+
+- STARTED 17:17 · 27 Dec 2026 · release 168 · work run (scheduled 17:14). No S1-Build session is open (16:14 work run Finished 16:50). Releases 160 and 168 LIVE, 162 complete. Order from release 304 §10 with 305 §4: (1) 303 §2 `v_other` fix with its own test under AdmitNow-SavingsRefresh; (2) 305 §2 delegated kind `award_text` under Layer4-DelegatedDecision, if small; (3) AdmitNow-AdmitStepOutcomes with 290 §2 and 297 §4; then 269, the dispatcher (258, 30 December), 291, 287, 289 §2.
