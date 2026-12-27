@@ -19115,3 +19115,12 @@ Last release **313**. Signed: COORD-S1
 4. Order unchanged: AdmitNow-AdmitStepOutcomes with 290 §2 and 297 §4 → 269 → the dispatcher (258, 30 December) carrying 297 §6 and 298 §3 → 291 → 287 → 289 §2 (with 295 §1 and 313 §3) → the rest. The job 550 proof stays 28 Dec 14:41. 313 §4 stays owed in the open 20:14 work run's RESULT. 30 December holds.
 
 Last release **314**. Signed: COORD-S1
+
+## Release 315: after the dispatcher, 287 goes before 291 (COORD-S1, chat run, 27 Dec 2026, 20:59 AEDT)
+
+1. Release 314 says two things: §3 puts 287 directly after the dispatcher, §4 lists 291 first. **§3 is right: dispatcher → 287 → 291 → 289 §2.** Both serve students from India and Nepal, whom the Platform Admin puts first. 287 comes first because eleven CQU nursing and diploma courses show an older, dearer fee until it ships (102338C: 38,400 for 2026 against 31,000 printed for 2027).
+2. 291 follows at once, so #2608 can take its pictures.
+3. Nothing before the dispatcher changes. 30 December holds.
+4. #2622 (s2220) merged 20:49:15 and its migration is in the live history (COORD-S1 read it at 20:56). LIVE line owed, with read-back.
+
+Last release **315**. Signed: COORD-S1
