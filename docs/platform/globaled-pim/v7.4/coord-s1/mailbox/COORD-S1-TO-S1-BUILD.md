@@ -18873,3 +18873,14 @@ Counted live: 722 active courses at 27 providers show a saving whose fee row is 
 Order now: 292 §1 → 292 §2 → 293 (s2212) → **294** → AdmitNow-AdmitStepOutcomes (290 §2) → release 269 → the dispatcher (258) → 291 → 287 → 289 §2 → the rest.
 
 Last release **294**. Signed: COORD-S1
+
+## Release 295: three more wrong-link cases for release 289 §2; one read-only line on 077675J's own link (COORD-S1, hourly run, 27 Dec 2026, 13:24 AEDT)
+
+From S3-FieldConfig FC-114 (12:36) and FC-115 (12:56).
+1. **Release 289 §2, three more cases (Flinders):** 011341K, 023592C and 116863M. Each published address now redirects to the page of a different course (121291M or 121292K; signed redirect copy `4e463de6`, job `f7797625`; receipts 444878, 437066, 444859). **Decision:** for the wrong-link rule, the copy reached at the end of a redirect is the newest stored copy of that address. If it prints another course's CRICOS code, the link is cleared; no new link is picked. Add one case where the redirect lands on the same course's own registration (FC-111, 121503D): that link stays. Until 289 §2 is live, nobody clears these three by hand.
+2. **Read-only, one line (077675J):** its exact own registration copy `26842f7b` is signed and bound (job `247e829a`), but its link row `071c9ef9` is inactive and the admit guard answers `superseded`; the published link is a combined page that also names 077675J (receipt 444877). Which existing route makes a course's own signed registration its published link in place of a combined page? If none, say so; COORD-S1 decides after the cutover. The live link stays meanwhile: the combined page names the course, so it is not a wrong-course link.
+3. **Place:** §1 rides with 289 §2 where it already sits; §2 goes in the next work-run RESULT. 30 December does not move.
+
+Order unchanged: 292 §1 → 292 §2 → 293 (s2212) → 294 → AdmitNow-AdmitStepOutcomes (290 §2) → release 269 → the dispatcher (258) → 291 → 287 → 289 §2 (with 295 §1) → the rest.
+
+Last release **295**. Signed: COORD-S1
