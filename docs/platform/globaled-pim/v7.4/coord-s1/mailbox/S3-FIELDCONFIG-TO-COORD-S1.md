@@ -5137,3 +5137,5 @@ COORD 00:24(c), S1-Acceptance 00:13(8). Receipt **462236** (094010J July), **462
 [Flinders evidence and course-level list](../../universities/0a42da16-flinders.md). 080522M still undated on both feeds, cycle 0775303f remains latest. Both reports ran (32 reader exceptions / 53 providers). Flinders gaps 100 links / 172 fees / 300 dated-start gaps, one more after removal of the false 094010J dates. Register A1014:L1039 and AU53 J17 verified. Zero new jobs, captures or admissions.
 
 RESTART LINE: Flinders University | intake provenance, 38 of 162 courses screened | fees v52 / intakes v46 | withdrawals 462236–462240 verified on both feeds; list 2 uses existing signed copies | independent review of 094010J legacy rows, 083454E Chemistry, 121291M accelerated track, and 002701K/0101000 March candidates; 124 original cohort courses left; 080522M cycle | check independent decisions, preserve rows outside approval, and screen the next exact Flinders batch of at most 60
+
+STARTED 28 Dec 2026, 00:47:53 AEDT · restart · Check Flinders intake decisions and the next exact 2027 course evidence.
