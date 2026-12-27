@@ -2219,3 +2219,5 @@ Finished: 27 Dec 2026, 17:06:10 AEDT
 STARTED 27 Dec 2026, 17:54:52 AEDT · restart · English-only mandate, current decisions, reader/coverage and exact source proof from last recorded claim
 
 CLAIM 27 Dec 2026, 17:57:36 AEDT · Flinders University / English · continue F1; 32 reader exceptions / 53 coverage rows; COORD-S1 17:30(d) and independent S1-Acceptance 17:15(7): preflight exact seven additional OET withdrawals, verify both consumers; then unresolved programme leads. R297 test-scope gate remains closed.
+
+27 Dec 2026, 17:59:52 AEDT · Flinders EN · GOVERNED WITHDRAWAL PASS (R281 §3; COORD-S1 17:30(d), S1-Acceptance 17:15(7)): 7/7 exact OET rows withdrawn, receipts 461339–461345, publisher refreshed 7/7 with head advanced (revision 1798354757791); 164→157 active OET, every other active OET ID unchanged; previous 72 receipts still withdrawn preflight; all 7 Website + Zoho v3 show exactly the same retained DET/IELTS/PTE/TOEFL_IBT arrays. Overall EN 424/477 (53 gap) unchanged. No locks or English reader run. R297 test-scope gate still absent; seven exact IDs and evidence to University record. Continue 16 fee-list programme leads.
