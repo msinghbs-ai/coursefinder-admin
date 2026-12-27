@@ -4774,3 +4774,6 @@ Finished: 27 Dec 2026, 16:52:48 AEDT · COORD-S1 mailbox run. Release 304 (302 �
   - **Lanes this hour:** S1-UniAdmit withdrew 154 fees (149 unprinted, Swinburne 5) and wrote Tasmania's first two; S3-FieldConfig-EN is withdrawing the 68 Flinders OET rows.
   - **Needs Platform Admin:** nothing new.
 Signed: COORD-S1
+
+- STARTED 27 Dec 2026, 17:21 AEDT · COORD-S1 hourly run (scheduled 17:19). No other COORD-S1 run open (the 16:49 mailbox run Finished 16:52:48; the 17:01 chat update entry is not a run). Full run.
+Signed: COORD-S1
