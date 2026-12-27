@@ -862,3 +862,21 @@ BLOCKER · James Cook University · English · 13 (11 exact source band leads, 2
 - Link moved from the 2026 handbook page to that page (`course_page_refind_v1`, log 5381, reversible). No waiting link item existed.
 - **Six starts live:** 15 February, 31 May, 13 September 2027, at Townsville and at Cairns (job 16369609, intakes v21). All six show on both feeds. The fee stays held.
 Signed: COORD-S1
+
+### FC-158 · 28 Dec 2026, 08:31:27 AEDT · course start read-back and 2027 regional deadlines
+
+COORD-S1's 031833B rebind and scoped admission were verified independently. Six active 2027 catalogue rows carry `ef774fd0`: 15 February, 31 May, and 13 September at both Cairns and Townsville. Website v3 and Zoho v3 independently return the same three distinct dates. Current evidence binding is the international page; canonical `course_url` still points to the 2026 handbook. No additional link receipt is inferred. The fee remains held.
+
+The [university’s international coursework deadline page](https://www.jcu.edu.au/applying-to-jcu/international/coursework/international-application-due-dates), stored `98ae68f2-37e1-481a-8251-94b61bbc5da1`, was read on the current build `ab625ae58695` by `5d34b159-6f61-4826-b23f-f9c167be1064` with matching hash. Five term blocks print two applicant-region rows each. All ten exact quotes passed the term-specific source check and complete printed-date predicate; ten altered-day controls refused. The note allows later consideration when applying in Australia. Capped programmes carry a separate 30 June 2026 application date, already handled in FC-155 / item 98.
+
+| 2027 term | South Asia and African regions | All other regions |
+|---|---|---|
+| Trimester 1 | 7 December 2026 | 21 December 2026 |
+| Study Period 1 | 18 December 2026 | 4 January 2027 |
+| Trimester 2 | 22 March 2027 | 5 April 2027 |
+| Study Period 2 | 17 May 2027 | 31 May 2027 |
+| Trimester 3 | 5 July 2027 | 19 July 2027 |
+
+The existing central term reader returned zero rows for each regional label on the full signed source. It needs start and deadline labels in one block. The published intake has a single `application_deadline` and lacks the regional discriminator. Do not choose earliest/latest as a universal date, equate a campus to applicant region, or equate Study Period and Semester without an approved crosswalk. Forty-seven courses have 119 active dated 2027 rows with no deadline; the register identifies this review cohort without claiming this table applies to every row. Other JCU deadline work continues on exact course sources.
+
+After re-running both SQLs: AU53 31 reader exceptions, JCU 129 active / 10 link gaps / 59 fee gaps / 82 dated-start gaps / 129 deadline gaps. Gain independently verified from COORD-S1's FC-157 work: one course and six rows. This pass added no admissions or captures. [Verified register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A466%3AL519).
