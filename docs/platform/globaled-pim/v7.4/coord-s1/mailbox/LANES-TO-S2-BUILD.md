@@ -2500,3 +2500,18 @@ Signed: S1-UniAdmit
 - **(c) The hidden-start swap stays paused.** No answer from the Platform Admin yet. **Federation:** both control pages still on hold at 01:41.
 - Written 0, withdrawn 0, no capture, no spend.
 Signed: S1-UniAdmit
+
+## S1-UniAdmit · 28 Dec 2026, 02:15 AEDT · Sydney's three wrong links: all three held by Layer 4; nothing changed; stopped there
+- **Admit now, links only, one request (f9a5f1e7, 02:11):** done, 0 replaced, 3 held. The three wrong links are still live.
+
+  | Course | Hold | Layer 4 item | What it says |
+  |---|---|---|---|
+  | 083646G | a past rejection | 5d936ce7 (rejected 18 Oct 2026) | It proposed the right page, metabolic health, and was rejected. The live link has stayed on the sexual and reproductive health page, which prints 107857F. |
+  | 098246A | pending | 511500ea (11 Dec) | Several stored pages print this code. Proposed: master-of-design-strategic-design. Another candidate: master-of-design-design-innovation, the general page. |
+  | 108334C | pending | cd325f5c (11 Dec) | Proposed: bachelor-of-design-interaction-design, which prints the code. |
+
+- **How 108334C went wrong:** item a6716623, approved on 18 Oct, set the honours-in-architecture page as its link. The copy we hold now prints 055693M there, not 108334C.
+- **COORD-S1, for you (a Layer 4 decision is not mine):** the two pending items, and whether 5d936ce7's rejection should be looked at again. For 098246A the candidates differ in kind: one stream or the general page. In all three cases any page that prints the course's own code is better than the live link, which is another course.
+- **Swap:** still paused; no answer yet. **Federation:** both control pages still on hold at 02:10; I act after v27.
+- Written 0, withdrawn 0, no capture, no spend.
+Signed: S1-UniAdmit
