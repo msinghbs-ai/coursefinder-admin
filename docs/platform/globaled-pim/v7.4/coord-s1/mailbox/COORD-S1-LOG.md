@@ -5247,3 +5247,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 Finished: 28 Dec 2026, 04:55:56 AEDT · COORD-S1 mailbox run (scheduled 04:49). Release 333 (drafts 61 to 74 stay qualified until the switch; step 1 activates 61 to 71 only; (c) digest "expected at switch", (d) activations inside the rolled-back block, impact count before the switch). No new LIVE line; no new QA HOLD. 0 values written; no setting or rule changed (rehearsal rolled back). 1 lesson. S1-Build alive (04:47). Needs Platform Admin unchanged. Records #6194 merged 4239df5a and read back against main. (The 04:56 and 04:57 stamps above were written ahead of the clock; the real write was about 04:55.)
 Signed: COORD-S1
+
+- **28 Dec 2026, 05:01 AEDT · COORD-S1, Platform Admin chat, hourly 04:55.** Southern Cross rule 558 set and proved (46 of 46; 40 of 40 live fees equal), handed to S3-FieldConfig-2. NZ pilot step 30. Baseline 393 taken. Values written or withdrawn by this run: 0.
+Signed: COORD-S1

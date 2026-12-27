@@ -765,3 +765,22 @@ Signed: COORD-S1
 - **Next:** Southern Institute of Technology, third step: a draft start setting that reads "2027 Semester/Year N: D Month" only where the page says On Campus, proved on about 40 pages; then the titles on the fee page against our active courses.
 
 Signed: COORD-S1
+
+## Step 30 · Southern Institute of Technology (NZ): on-campus 2027 starts, page by page (28 Dec 2026, 05:01 AEDT). Read only, $0, nothing changed
+- From job 7e207f8d (38 newest copies): 12 pages print "2027 Semester N" or "2027 Year N" with a day and month. SIT has no settings at all yet, so nothing can be written today.
+
+| Course | Copy | Printed study mode | 2027 starts printed |
+|---|---|---|---|
+| Bachelor of Information Technology | 41dacd82 | On Campus | 15 February, 12 July |
+| Postgraduate Diploma in Information Technology | a4956634 | On Campus | 15 February, 12 July |
+| Bachelor of Nursing | 5d0d130f | On Campus | Year 1: 22 February |
+| Diploma in Wellness and Relaxation Massage | 6cb38591 | On Campus | 8 February, 12 July |
+| Certificate in Equine Skills (Sporthorse Groom) | c9f26ef9 | On Campus | 19 July |
+| Certificate in Electrical Pre-Trade | df652c47 | On Campus | 9 February; "Semester 2: 10 February" (looks like a page error: hold) |
+| Certificate in Hairdressing (Professional Stylist) | 47fbaf8c | On Campus | 1 March |
+
+- **Three traps for the setting:** (1) nursing prints "2027 Year 2 and 3: 01 February" beside Year 1; only Year 1 is a start for a new student. (2) "Online with On Campus block modules" (Master of Nursing Science) and "Onsite or Flexible Distance" (Screen Arts) are not plain on campus: hold. (3) match "Study Modes: On Campus", never the words alone.
+- **One wrong link:** Graduate Certificate in Data Analytics and AI points to the Master of Information Technology page (status mismatch). Its dates must not be used.
+- **Next:** Southern Institute of Technology, fourth step: a first draft of its settings (exact programme title as identity, start pattern with the three traps, no fee), proved on these 38 copies; for S3-FieldConfig-2 to review after step 1 of the cutover.
+
+Signed: COORD-S1
