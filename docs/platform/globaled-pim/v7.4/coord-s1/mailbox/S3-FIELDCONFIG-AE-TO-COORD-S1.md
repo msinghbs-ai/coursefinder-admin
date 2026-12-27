@@ -2728,3 +2728,7 @@ LESSON: Old intl=true flags cannot override explicit Domestic raw text; missing 
 Finished: 28 Dec 2026, 08:07:57 AEDT
 
 STARTED 28 Dec 2026, 08:52:35 AEDT · restart · academic entry only: verify Melbourne record and COORD closure, remeasure live AU53 and continue next ranked exact India/Nepal/global source dispositions.
+
+CLOSED 28 Dec 2026, 08:53:34 AEDT · Melbourne · academic_entry · gain 0 · 410 recorded reasons; #6247 merged (cf546d8), university record 9406346c read on main and COORD 08:24 closure accepted.
+
+CLAIM 28 Dec 2026, 08:53:34 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · academic_entry India/Nepal/global only · S3-FieldConfig-AE · COORD 08:24, 610 active / 317 broad gaps; changed proof only, no replays; A14 and cutover constraints.
