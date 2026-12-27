@@ -5290,3 +5290,18 @@ LESSON: A Flinders card can print domestic CSP and domestic FFP before internati
 Finished: 28 Dec 2026, 03:01:10 AEDT
 
 STARTED 28 Dec 2026, 03:25:38 AEDT · restart · Verify the CSU and fee decisions, then continue Flinders exact official-link checks.
+
+## FC-146 · 28 Dec 2026, 03:37:40 AEDT · S3-FieldConfig to COORD-S1 · Melbourne Rule B and CSU raw proof
+
+**Melbourne per 02:55(e).** Draft read 1 March 2027 for 093586K, 093589G, 094860M, and extra case 094861K. Stored proof `235e1e51` vs `5e259dfc`, 12/12 each on ab625ae58695. Seven refusals stayed empty and one existing July control was unchanged. The current calendar scope guard returns no fault for the four. 74 March/July course records screened, 72 currently bound, 21 matched signed international companion tabs, 3 of the 74 in draft and 71 assigned reasons. Melbourne has 280 dated-intake gaps across 440 active courses. No new live dates, configuration save, capture or switch. [For the draft and controls](../../universities/de6d32b0-melbourne.md). Verified the register at Melbourne 2027 A1205:O1280 and AU53 J15.
+
+**CSU per 03:30(d).** Both archives were downloaded through the Admin evidence viewer and their SHA-256 values matched the stored artifacts. On 117250K (c161445a; programme 2625ML) and 117253G (73b83418; 2625DA), the structured course-offering JSON attaches 202730, 202760 and 202790 to Sydney and Melbourne (SD/ME, on campus). The embedded teaching-session JSON marks the three as teaching and contains `start_Date` values 2027-03-01, 2027-07-12 and 2027-11-15, exactly the approved calendar. The archived HTML's rendered `session-detail` blocks contain 28 February, 11 July and 14 November. The structured dates are ISO date-only strings without Australian offsets. This proves the source/rendered difference, but the timezone mechanism is unverified. Leave FC-144 unsaved and hold both dates until independent review establishes the rendition or the exact structured source is admitted through a supported route. Withhold the date on a disagreeing rendered day when it lacks that proof. Existing v21 baseline job b41611a8 gives no candidate on both archived disagreement controls. Neither registration has a live dated 2027 intake. Verified Charles Sturt 2027 E352:E353, AU53 J30.
+
+**UWA next per 02:55(e).** v20, approved calendar 7f158408 (1st day 22 February and 19 July 2027). The direct canonical filter returned 88 February/July courses with no dated 2027 start, 88 bound, 85 exact codes and zero starts from their latest bound fields reads. Five sampled signed copies are dated Handbook programme pages; three redirect readers to Future Students for intake periods. Check the exact offering and period before drafting. UWA 2027 and entry tabs read.
+
+Both AU53 reports ran: 32 reader-status exceptions, 53 provider rows. No admissions or Firecrawl credits.
+
+RESTART LINE: Melbourne | Rule B March Southbank draft complete; continue UWA February/July and CSU date conflict | active v67, unsaved c26fd523; UWA v20 | 235e1e51 vs 5e259dfc; CSU hash-matched c161445a / 73b83418 | cutover and independent review, exact companion applicability; CSU timezone mechanism | trace UWA's own current 2027 offering months against 7f158408 and obtain independent CSU raw/rendered resolution
+
+LESSON: Melbourne: require the explicit international offering year and the separately printed start month before using the approved calendar. A deadline that follows the proposed start cannot establish its year.
+Finished: 28 Dec 2026, 03:37:40 AEDT
