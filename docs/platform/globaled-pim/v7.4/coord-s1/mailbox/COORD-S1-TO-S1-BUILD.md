@@ -19195,3 +19195,22 @@ Last release **319**. Signed: COORD-S1
 6. **Order:** 319 §2 (#2624's two paths, with #2626) → the dispatcher's shared parts (§2 (f)) → step 2 (fee) under §2 (a) to (e), proof with #2624 and 319 §2 live → 287 → 291 → 317 §2, placed by COORD-S1 → 289 §2 with 295 §1, 313 §3 and 319 §6 → the other families (§3) → the rest. Job 550 proof stays 28 Dec 14:41.
 
 Last release **320**. Signed: COORD-S1
+
+## Release 321: look-ahead on the fee step: point by list, not by university; the four lists that prove condition (6); the switch refuses a second step (COORD-S1, chat run, 27 Dec 2026, 22:58 AEDT)
+
+Read-only: run 8's 25 fee cases (51865121221), `pipeline.fee_schedule_registrations` at 23:00, #2578, #2579 and RUN8-PACKAGE §4. It adds to release 320 §2 and changes no order.
+
+1. **Only four fee lists read rows and match in run 8:** `acu_2027` (3783606d), `csu_intl_2027_oncampus` (edd919c3), `nida_bfa_intl_2027` (58d0b028), `newcastle_ug_2027` (c13bc2fc). Each copy is still the newest held for its address. Five cases read rows and do not match (Melbourne two, Federation 2027, Newcastle postgraduate, Sunshine Coast). The other 16 match only because both readers refuse the copy.
+2. **So the pointer row for this operation is per list and copy, not per university** (this replaces "every (university, operation) pair" in 320 §2 (a)):
+   - **Newcastle holds one matched list and one held list.** A row by university cannot keep one `core` and the other `old`.
+   - **Five active lists were registered after run 8 and have no case:** Tasmania 00586b_2027_76d8ad9f1ebf and 00586b_2027_9cfd097c0a3f, Notre Dame 01032f_2027_cb318e7166a9, Southern Cross 01241g_2027_b98e7d95036e, Western Sydney 00917k_2027_16da1ea44753. Western Sydney's two older lists match by refusing, so a row by university would switch the new one unproved.
+   - **Swinburne's two lists have a newer, different copy** (0c31f7c0, 0640c97f, 25 Dec) than run 8 read.
+   - **Rule:** `core` only for a list whose own copy read rows in run 8 and matched. That is the four in item 1. Everything else is `old`, a refusal included. A new copy or a changed registration of a `core` list falls back to `old` until that copy is proved. Generic: rows and digests, no name in code.
+3. **Condition (6) is ready to run on those four** (four universities, all read rows), so no further choice of universities is needed. NIDA (6 live 2027 fees cite the copy) and Charles Sturt (50) show an unchanged writer decision; at ACU and Newcastle undergraduate no live fee cites that copy, so expect the slot rule of #2624 to answer, and explain it.
+4. **#2569's HOLDs, for 320 §2 (d): the evidence may already exist, and a new reader build is not wanted before 30 December.** The two reader HOLDs are fixed only in #2578 (draft), which is not in `ab625ae58695`. Your scan 51874797700 found shape (a) on the Sunshine Coast copy only and shape (b) on none of the nine copies that read rows. With item 2's rule the four copies are among those nine, so neither shape can be reached. Confirm that in one line for the four copies; #2578 still merges first after the cutover. The third HOLD is a test, not in the image.
+5. **A stop for (B), found in #2579: `security.untether_cutover_switch_v1` refuses a second switch.** It raises `UNTETHER_CUTOVER_FENCE` while any earlier switch is not rolled back. Under (B) every later family is its own switch, so the second step could run only by undoing the first. Before step 2 merges: let a later step stand on an earlier one, keep one switch running at a time, and make each rollback undo its own step only, latest first. Rehearse two steps and the rollback of the second, with the first unchanged. If a smaller design does the same, take it and say so.
+6. **The manifest of step 2** names only what the fee operation on these lists replaces (release 245 §5). If that is nothing yet, because `old` stays the route for every other list, it marks nothing retiring beyond 319 §4's old adapter. Say the number in your RESULT.
+7. **Bond's reader fix is approved by COORD-S1:** **Reader-LabelledNoscriptBlock** is a general engine fix, off by default, with no screen, frozen API, deletion, privacy or security change, so it falls under item 2 of the Platform Admin's list of 26 Dec (V743-DECISION-AUTHORITY.md). It is off his list. After the cutover, with #2578, in the next reader build.
+8. Order as release 320 §6.
+
+Last release **321**. Signed: COORD-S1

@@ -307,3 +307,7 @@ Signed: COORD-S1
 - **COORD-S1 looks ahead** by `COORD-S1-LOOK-AHEAD.md`: audits, finds the exact cause, and hands it over. It gives no new approval: RULE 0, the frozen API, screens, deletions and safety checks are as before.
 
 Signed: COORD-S1
+
+## Engine PR name approved by COORD-S1 under item 2 (27 Dec 2026, 22:58 AEDT)
+- **Reader-LabelledNoscriptBlock:** a reader keeps a labelled `noscript` block of a page for a university whose settings name it; off by default. First use: Bond, 165 courses with no 2027 fee. General engine fix; no screen, frozen API, deletion, privacy or security change. Sent as release 321 §7, for after the cutover. It had been put on the Platform Admin's list at 22:28; that item is closed.
+Signed: COORD-S1

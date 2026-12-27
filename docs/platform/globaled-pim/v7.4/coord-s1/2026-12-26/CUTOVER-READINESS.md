@@ -59,3 +59,9 @@ Signed: COORD-S1
 - **New row 11, the largest: no live route calls the new read operations.** The cutover needs a dispatcher from job to operation to the existing writers (release 245 §3). The 28 Dec target is withdrawn until S1-Build sizes it.
 - **New row 12: the 14 global fee and date keys** run 8 used are `rolled_back` and cannot be activated; saved again with identical values, then reviewed (release 245 §4).
 - **Row 3, tightened:** nothing is marked retiring until its replacement has read and written live.
+
+## Update 27 Dec 2026, 22:58 AEDT (COORD-S1): what 30 December now delivers
+- **The fee-list operation only, and only for lists proved in run 8: four** (ACU, Charles Sturt on-campus, NIDA, Newcastle undergraduate). Every other list and every other operation stays on today's reader until its own step (releases 320 and 321).
+- **It proves the new route live; it is not the end of the untethering.** S1-Build sized all families together at about 9 to 10 work runs, against about 3 for the fee step.
+- **Open before the switch:** release 319 §2; the dispatcher and pointer; a switch function that allows a second step (321 §5); condition (6) on the four lists; S1-Acceptance's review.
+Signed: COORD-S1

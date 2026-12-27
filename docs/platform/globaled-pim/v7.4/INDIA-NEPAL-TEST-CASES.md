@@ -76,7 +76,7 @@ List with the exact gap and owner per course: `coord-s1/2026-12-27/TEST-SET-LOCK
 | English, proved | 34 | Charles Sturt 6 show an unproved default of 7.0; Victoria 0101340 has none |
 | India entry | 24, and 3 not open to Indian students | 14 |
 | Nepal entry | 20, and 3 not open to Nepali students | 18 |
-| Scholarship | 41 | none (four Victoria vocational courses are not eligible) |
+| Scholarship | 41 | none (five Victoria vocational courses are not eligible) |
 | **All complete** | **14** | 27 |
 
 - **Found today, matters to counsellors:** Federation's own country guide (df8c1e10, 26 Dec; the same on 8bfc030d, 21 Dec) prints "Diploma pathway is not available" for India and for Nepal, and also for Bangladesh, Bhutan, Pakistan and Sri Lanka. Its three diplomas are in this set and the platform says nothing.

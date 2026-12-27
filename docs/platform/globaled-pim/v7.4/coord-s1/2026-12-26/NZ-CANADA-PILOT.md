@@ -728,3 +728,11 @@ Signed: COORD-S1
 **Next:** New Zealand, as his order puts it before Canada: Eastern Institute of Technology, 87 courses, where 14 stored copies stood at another address at the 14:59 count. Read those 14 and their printed names.
 
 Signed: COORD-S1
+
+## Step 26 · Eastern Institute of Technology (NZ): the links are the first fault (27 Dec 2026, 22:00 AEDT). Read only, nothing changed
+- **190 active course records** (the 87 of the 14:59 count was a narrower count). 0 hold a university fee; 93 hold a start.
+- **150 are linked to a programme page, 39 to news, profile or campus pages** (for example Postgraduate Diploma in Information Technology to an employer story), 1 to nothing. 28 programme pages are shared by 69 courses, some of them wrong: New Zealand Certificate in Retail is linked to the Cookery page.
+- **The nursing page (19 Nov) prints 2 February 2026 and 13 July 2026,** and no fee in the text we hold. So its starts are 2026 values.
+- **Next:** Eastern Institute of Technology, second step: read the newest stored copies of its own programme pages (at most 40), and record which print an international fee and for which year. Do not work the 39 until they have their own page.
+
+Signed: COORD-S1
