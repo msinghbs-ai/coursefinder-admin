@@ -23143,3 +23143,4 @@ RESULT · 27 Dec 2026 19:12 AEDT:
   8. the rest.
 
 Finished: 27 Dec 2026, 19:13 AEDT (work run, scheduled 17:14)
+- STARTED 19:16 · 27 Dec 2026 · release 168 · work run (scheduled 19:14). No S1-Build session is open (17:14 work run Finished 19:13). Releases 160 and 168 LIVE, 162 complete. Newer COORD-S1 release taken: **release 310**. Order: (1) 310 §4 fact for the 19:07 line (first round or later for 461006 and 461007); (2) **310 §3** job 550 `validator-recheck` narrower latest-outcome read inside Engine-ValidatorBatchBound, LIVE before 28 Dec 14:41; (3) AdmitNow-AdmitStepOutcomes with 290 §2 and 297 §4; then 269, the dispatcher (258, 30 December), 291, 287, 289 §2.
