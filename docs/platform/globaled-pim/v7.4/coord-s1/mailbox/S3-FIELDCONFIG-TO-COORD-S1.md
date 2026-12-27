@@ -5324,3 +5324,26 @@ LESSON: A 2027 Handbook edition and a generic catalogue month are separate facts
 Finished: 28 Dec 2026, 03:56:20 AEDT
 
 STARTED 28 Dec 2026, 04:22:54 AEDT · restart · Check latest intake decisions and continue stored-source Rule B work.
+
+## FC-148 · 28 Dec 2026, 04:31:10 AEDT · Flinders fee read-back, intake holds and JCU stored calendars
+
+FC-148 confirmed v54 fees live, at 04:00:47 AEDT on 28 December, through COORD's governed run. Website and Zoho agree on the provider-current annual amounts:
+- 121502E · A$47,500 annual 2027 · row `385dad51-61ab-406d-9192-bf656aff295d` · evidence `c2e166e4-5a42-4a88-bb3b-ac393733b3eb`. Both Website and Zoho match. Stage job `88887704`.
+- 121227H · A$46,400 annual 2027 · row `a6fe7fce-5b40-464b-8803-a62ee53d8f3a` · evidence `f99f3653-963c-48a4-9368-b6aabbfdb0fa`. Both Website and Zoho match. Stage job `88887704`.
+
+No replay. Fee coverage moved from 173 gaps to 171 of 477 in `FIELD-COVERAGE-ALL.sql`. This is the prior governed writer's gain, confirmed here. Dated-intake gaps remain 302.
+
+**Flinders Rule B.** 65 March/July courses have no dated 2027 canonical start. 58 distinct bound copies were reviewed through existing exact hash-matched reads and three missing signed text reads in `0fa7e90b`. Each course has its own reason in Flinders 2027 A1178:L1242. Classes: Year unproved 3 · Registration conflict 34 · Identity or audience unproved 9 · Year or term unproved 6 · Older edition 2 · Paused / teach-out hold 4 · Honours calendar scope 2 · Planner refused 1 · Academy calendar conflict 2 · Academy calendar and identity hold 1 · Companion proof hold 1. Fee readback rows A1243:L1244 and lesson A1245:L1245, with AU53 I17:J17 checked.
+
+- **110759D.** The exact bound HTML `f5db6d9d` and newer alternate `2cb46e34` show March/July. Exact Handbook `9812d26c` proves the award in 2027 but has no intake term. Under v46 both marketing copies and the Handbook produce `no_match`; signed `011d2d98` and reused `6d26016f`. The view-binding helper resolves neither alternate and the provider's `intakes.companion_pages` is empty. D74 returns no candidate for these cases. Merely registering a companion would not combine the year and term across results. RULE 0 §4: no supported signed join for this pair; require its exact own international offering with 2027 and month together.
+- **Negative controls.** `011d2d98` read 8/8 and reused 1/1, matching these stored hashes. 118384K remained empty on both copies. The four named paused/teach-out registrations remain held. Shared Aquaculture yields March/July under 082816C using a sitewide course guide year. Do not use that output for 082818A. Governed planner on the 65 returns zero proposed dates, two `page refused for this course` rows on 105122F and two E16 skips on 109283A.
+- **Academy.** Official 2027 calendar `acbe8b50-c94e-4c66-adc7-dbd5550563b7`: Foundation/Diploma teaching starts 1 March, 28 June, 18 October separately from orientation. 109280D and 109281C advertise February/July; their exact track or term is unproved. 109283A also has two durations and the E16 refusal. The stored calendar job `b3cd183b` yielded zero typed rows and no approved matching decision is on file. Do not apply main-semester dates or bridge the month mismatch.
+
+`READER-STATUS.sql`: 32 exception rows. `FIELD-COVERAGE-ALL.sql`: 53 providers; no new dated starts or capture credits.
+
+**JCU next.** Found all three 2027 teaching calendars as stored successor PDFs. Signed calendar job a9bb00dc produced zero typed rows. Draft proof and claimed period/date strings in [James Cook University record](../../universities/fe6af182-jcu.md), with register notes read back. Respect 02:55(e) and the cutover. CSU raw/rendered discrepancy remains held per 03:30(d). UWA guide acquisition is with S1-UniAdmit per 04:24(e).
+
+RESTART LINE: Flinders | 65 March/July intake holds recorded; v54 fees live; next James Cook calendar | Flinders intakes v46, JCU v21 | Flinders 011d2d98 / 6d26016f; JCU a9bb00dc | Flinders exact term-year proof and honours scope; JCU independent calendar qualification | establish eligible JCU 2027 own course period, campus and signed calendar before any Rule B draft advances
+
+LESSON: A 2027 Handbook award and month-only course card must be joined through signed exact intake evidence. Foundation and diploma calendar starts must also match the exact Academy track and term.
+Finished: 28 Dec 2026, 04:31:10 AEDT
