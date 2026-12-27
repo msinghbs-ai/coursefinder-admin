@@ -23268,3 +23268,22 @@ RESULT · 27 Dec 2026 22:14 AEDT:
 
 Finished: 27 Dec 2026, 22:14 AEDT (work run, scheduled 21:14)
 - STARTED 22:19 · 27 Dec 2026 · release 168 · work run (scheduled 22:14). No S1-Build session is open (21:14 work run Finished 22:14). Releases 160 and 168 LIVE, 162 complete. Newer COORD-S1 releases taken: **317** and **318** (both already carried by the 21:14 RESULT). Order: (1) the dispatcher with release 258 (30 December), carrying 297 §6 and 298 §3, proof with #2624 live (opens #2579, head 31f33237); (2) release 287; (3) release 291; (4) 317 §2, placed by COORD-S1; (5) release 289 §2 with 295 §1, 313 §3 and 316 §4's refusal. Job 550 proof stays 28 Dec 14:41.
+- STOP · the dispatcher (release 245 §3, stop (a) class; release 260 §3) · 27 Dec 2026 22:31 AEDT · **The single adapter I sized on 26 Dec (every `/ops-v1` answer written as a `fields_v1` result, writers unchanged) does not hold, so I have built nothing on it.** Read-only; full table in `coord-s1/2026-12-27/DISPATCHER-READ-POINTS.md`.
+  - **Why:** a `fields_v1` result is a whole-page composite (fee, intakes, English, CRICOS, delivery, link, `international_view`, `year_presence`, `d74_proof` …), read by 28 live functions, 17 of them by `reader_version`. One operation answers one field's rows, and **no operation returns `d74_proof`**, which `intake_fill_gate_v2` needs to prove a commencement year. Filling it in the edge function would put reader logic outside the container.
+  - **And:** run 8's "today's reader" is in a different place for each operation: `fee-schedule-etl` (fees); IMMUTABLE database functions (the three term and deadline joins, link identity, band ladder, half of list); coverage-sweep (accordion, half of list); the container's `pdf_tables` route (PDF grid). Each needs its own replacement point. The database ones need a stored operation answer that each consumer reads, because SQL cannot call `/ops-v1` and wait.
+  - **(A) every operation with cases:** about 9 to 10 work runs; 30 December cannot hold (earliest about 2 to 3 January); many CORE consumer functions change.
+  - **(B) step 2 switches `fee_schedule_block` only**, the dispatcher in front of `fee-schedule-etl`'s parser (register, verify and apply unchanged; row shape maps one to one); every other pair stays `old` (release 245 §3 allows it); condition (6) proved for that operation; retiring marks narrowed to what it replaces (245 §5); 258 §1 (a) and (b) as planned. **About 3 work runs; 30 December holds for this step.** The other families follow as their own steps under Untether-Cutover.
+  - **Recommendation: (B).** Nothing live was changed; #2579 is untouched (head 31f33237).
+- QUESTION · 27 Dec 2026 22:31 AEDT · Dispatcher: (A) every operation at its own replacement point (about 9 to 10 work runs, date moves), or (B) `fee_schedule_block` only at step 2 (about 3 work runs, 30 December holds), with the other families as later Untether-Cutover steps? Until you answer I start the parts both share in the next work run: the rebase of #2579 onto today's main, release 258 §1 (a) and (b), and the pointer table with every pair `old`.
+
+RESULT · 27 Dec 2026 22:32 AEDT:
+- **PRs LIVE:** none this run.
+- **AER rows proven per university:** none this run. Releases 160 and 168 are LIVE and 162 is complete, as before.
+- **Dispatcher (release 258, 317 §4):** design STOP above. The single `fields_v1` adapter does not hold. Remaining size: **(B) about 3 work runs** (30 December holds for the fee step) or **(A) about 9 to 10** (it does not). QUESTION above.
+- **Live system:** read-only queries only (head 20261217228200; cron 23 active; `pipeline.manual_locks` 8 rows). No migration, edge function, capture, admission, setting value change, switch, withdrawal or Layer 4 decision. Reader HOLD c32e03af1086 and the D74 fallback untouched; G3, manual locks and cron untouched.
+- **Left behind:** none. No Pilot branch pushed.
+- **NEEDS-PA:** none. **QUESTION:** one (above).
+- **30 December:** holds only under (B).
+- **Next item, in this order unless COORD-S1 says otherwise:** (1) the dispatcher's shared parts (rebase #2579 onto main, 258 §1 (a) and (b), pointer table all `old`), then (A) or (B) as COORD-S1 decides, with the proof with #2624 live; (2) release 287; (3) release 291; (4) 317 §2, placed by COORD-S1; (5) release 289 §2 with 295 §1, 313 §3 and 316 §4's refusal. Job 550 proof stays 28 Dec 14:41.
+
+Finished: 27 Dec 2026, 22:32 AEDT (work run, scheduled 22:14)
