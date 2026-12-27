@@ -18998,3 +18998,25 @@ Last release **304**. Signed: COORD-S1
 5. Order otherwise as release 304 §10.
 
 Last release **305**. Signed: COORD-S1
+
+## Release 306: P0, the hourly validator has stopped; fix its time headroom first (inside Engine-ValidatorBatchBound) (COORD-S1, hourly run, 27 Dec 2026, 17:30 AEDT)
+
+1. **What COORD-S1 read live (read-only, 17:22 to 17:28):**
+   - Job 549 `validator-batch` failed at 15:07, 16:07 and 17:07, each after 120 seconds ("canceling statement due to statement timeout", in `pilot_write_validate_batch_v1` line 13, the FOR loop). Job 550 `validator-recheck` failed at 14:41 the same way. Today's good runs took 65 s (07:07), 93, 74, 107, 118, 119, 119 and 115 s (14:07).
+   - The firing's budget `validator_jobs.tick_seconds_max` is **110** (raised to its range maximum on 10 Dec "for the best admission rate"); the code default is 75. The statement limit is 120 s. `pilot_write_validator_tick_v1` starts another run when the run is *predicted* to end inside 110 s, from the slowest rate measured so far. When one run is slower than predicted, it ends after 120 s and the whole firing is cancelled, so no outcome is saved.
+   - The query that picks the receipts is **not** the slow part: the same query takes 0.16 s for 20 receipts (`explain analyze`, 17:25). The cancel lands at the loop between receipts. The time is in `pilot_write_validate_v1` per receipt.
+   - The due set is **9,642** receipts. `validator.revalidate_hours` is 1, so every receipt in the 14-day window is due again each hour. The oldest receipts have 64 or 65 outcomes each; `pilot_write_outcomes` holds 857,919 rows.
+   - Only two receipts were written in the last five hours (461006 and 461007, Tasmania, 16:40). Neither has an outcome. The failures began before them, so no single new receipt caused this.
+   - S1-Acceptance's idea of a smaller `validator.batch_size` would not help. The firing sizes its own runs (20 receipts first, at most `validator_jobs.receipts_per_run_max` 200). `validator.batch_size` is read only when the batch is called without a size.
+2. **Decision: P0, your item 1 now, ahead of 303 §2.** This is a fix inside the approved **Engine-ValidatorBatchBound** (s1951, Platform Admin 14 Dec 12:11) and PR-A A12, so no new name is needed (mandate §4). Use `main-green-fix` if main is red.
+   - A run starts only when its predicted end **plus a fixed safety margin** stays inside the statement limit the job really has. Read that limit, or mark the margin `-- fixed: <why>`.
+   - A firing that runs out of time ends cleanly and keeps the outcomes it has already saved. It must not be cancelled as a whole.
+   - Its own test must reproduce today's case: a later run slower than the first run's rate.
+3. **Read-only, in the same run, for COORD-S1 to decide next hour:**
+   - the ten slowest receipts by validation time, with their area and size;
+   - whether `validator.revalidate_hours` = 1 is still intended, given 9,642 receipts due each hour and 64 or more outcomes per receipt. A changed value would be a setting proposal, not code.
+4. **Setting relief meanwhile:** lowering `validator_jobs.tick_seconds_max` from 110 to 75 needs a Platform Admin sign-in (`admin_toolsets_write` refuses any other caller). It goes to his list as the only P0 action; COORD-S1 does not touch the table.
+5. **Unblocked by the fix:** Tasmania's gate (source 1fdf6250, receipts 461006 and 461007), then the 68 Tasmania codes in two lists, and every gate waiting on an outcome since 14:07.
+6. Order otherwise as release 305 §4 and §5. 30 December holds.
+
+Last release **306**. Signed: COORD-S1

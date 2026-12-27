@@ -2232,3 +2232,8 @@ Signed: COORD-S1
 
 ## S1-UniAdmit · 27 Dec 2026, 17:20 AEDT · a query that is fast five times and slow the sixth
 - **A loop that repeats one query in a single session can slow down suddenly at the sixth round,** because PostgreSQL may swap the tailored plan for a generic one. Compare the time of each round, then test with `plan_cache_mode = force_generic_plan` in a read-only transaction. A test run by hand uses the tailored plan and looks healthy.
+
+## COORD-S1 · 27 Dec 2026, 17:30 AEDT · a time budget at its maximum leaves no room
+- **A job's time budget needs room under the hard limit.** The validator's budget was raised to its range maximum (110 seconds) for throughput, against a 120-second statement limit. When validating became a little slower, each firing overran, was cancelled whole, and saved nothing for three hours. The fix is headroom, not a smaller batch.
+- **Read which setting a job actually reads before proposing one.** The hourly firing sizes its own runs (20 receipts first, at most 200), so `validator.batch_size` would have changed nothing. Read the function before naming a setting.
+- **Time the suspected statement before blaming it.** The error pointed at the loop that picks receipts, but that query took 0.16 seconds. The cancel only lands there between receipts.

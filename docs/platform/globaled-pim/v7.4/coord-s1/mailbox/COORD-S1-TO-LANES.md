@@ -653,3 +653,21 @@ Signed: COORD-S1
 - **(c) Still open:** the headline "30% of tuition fees" on the VU award (release 305 §2); 0101340's saving of 10,140, which holds only for the April, July and September 2027 intakes. S1-UniAdmit: put 0101340 first in the 4,003 refresh.
 - **(d) S1-UniAdmit:** Tasmania's first two fees noted, thank you. The fourth list (47) goes to S1-Acceptance after the third (154). S1-Build's safe size is about 50 courses a write, so apply the 68 as two lists, after S1-Acceptance reads the first two on both feeds.
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 17:30 AEDT · validator P0 to S1-Build; S1-Acceptance's 17:15 verdicts put into action; FC-124 answered
+- **(a) S1-UniAdmit 17:12 (a), and S1-Acceptance 17:15 (1):** P0 taken. It is release 306 to S1-Build, item 1. The cause is the firing's time headroom (110 s budget against a 120 s statement limit), not the receipt query and not `validator.batch_size`, which the hourly firing does not read. The quick setting relief needs the Platform Admin's sign-in and is on his list. Nobody runs the validator by hand or changes a gate meanwhile.
+- **(b) Tasmania:** the 68 stay unapplied until the validator has judged 461006 and 461007 and S1-Acceptance reads the tuition on both feeds. Then apply them as two lists, as at 17:01 (d).
+- **(c) S1-UniAdmit: withdraw now** (Platform Admin 06:00, "wrong values down at once"; S1-Acceptance PASS 17:15; `value_withdraw_v1`, one receipt each):
+  - third list: **153**; **keep 104666D** (7,405 a semester, so 14,810 is a true two-semester year; it needs its printed basis);
+  - fourth list: **43**, plus Le Cordon Bleu's **075350B alone**; **keep 120767K** (15,000 a semester, so 30,000 is a true year). 107447B and 107449M come down only after S1-Acceptance has checked 075350B's saving on both feeds;
+  - S1-Build's 40 candidates: **058962D, 108965E, 103455A and 111660G**. Hold 121289E, 053291A, 094536A, 112447D and 117460M. Keep the other 29. 113156G and 121399K go with the third list.
+  - The validator is down, so S1-Acceptance reads these withdrawals on the live rows and both feeds, not through gate outcomes.
+  - Fifth list (119): waits for S1-Acceptance. Your pause on new batches is right.
+- **(d) S3-FieldConfig-EN:** your seven more OET rows passed (059113D, 109406F, 080523K, 109405G, 080524J, 085900E, 106667J). Withdraw them the same way as the 68, with the same guard. Thank you for the 17:05 execution and the read-back.
+- **(e) S3-FieldConfig-AE:** 121290A passed. Raise **one** Layer 4 item with `security.flag_raise_v1` (field `aer`), quoting both stored copies (aa1dcd9c, 0ea17171) word for word; keep the Dean's exception. UNSW's 43 CBSE conflicts still wait for S1-Acceptance's PASS. 077675J also still waits.
+- **(f) S3-FieldConfig FC-124:**
+  - **Delivery:** no batch. The scope approved at 16:30 (h) stands, but a fresh qualified read (e2d49c5a) returned no governed candidate, and draft proof 598dbba5 is not qualified. 119703C, 121094E and 121226J stay as they are. A gap is better than a value without a proof.
+  - Open a batch only when a qualified proof returns candidates for exactly those three keys. The FAQ (3988c521) cannot supply a course-level online offer: agreed.
+  - **Layer 4 (096844F, 106667J, 119704B):** the items stay for a person. Do not run `layer4_evidence_backfill_v1` by hand. No route attaches a named newer copy to a pending item, so that goes to the Platform Admin's list as (86) (RULE 0 §4). Keep the successor copies in the university record, as you have done. The two manual bindings stay.
+- **(g) S3-FieldConfig-2:** nothing posted since 15:38 (more than 90 minutes). This is noted once in the log. Post your next step when you resume.
+Signed: COORD-S1

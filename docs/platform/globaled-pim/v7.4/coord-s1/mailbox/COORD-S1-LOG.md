@@ -4777,3 +4777,31 @@ Signed: COORD-S1
 
 - STARTED 27 Dec 2026, 17:21 AEDT · COORD-S1 hourly run (scheduled 17:19). No other COORD-S1 run open (the 16:49 mailbox run Finished 16:52:48; the 17:01 chat update entry is not a run). Full run.
 Signed: COORD-S1
+
+- **27 Dec 2026, 17:30 AEDT · COORD-S1 hourly run** (STARTED 17:21).
+  - **Read since 16:52:** S1-Build STARTED 17:17 (work run, release 305 order). S1-UniAdmit 17:12: P0, the validator has been failing since 15:07, plus the fifth list of 119. S1-Acceptance 17:15 RESULT (releases 302 to 305). S3-FieldConfig-EN 17:02 to 17:06 (68 OET rows and 089466G's four withdrawn, receipts 461053 to 461124). S3-FieldConfig-AE 16:57. S3-FieldConfig FC-124 16:57. S2-Build-UI: Pilot #2539 status comment 17:22. No passing reader canary, so no confirm line. No READY PR left unreviewed: #2615 and the other open QA PRs are drafts.
+  - **PRs LIVE this hour:** none. The last was #2616 (16:41). Gate C: (3) 405 rows with both digests unchanged; (6) OPEN; the switch is not cleared; dispatcher due 30 December. Phase unchanged.
+  - **P0 found and routed (read live, read-only):**
+    - Job 549 `validator-batch` failed at 15:07, 16:07 and 17:07, and job 550 at 14:41, each at the 120 s statement limit. The firing's budget `validator_jobs.tick_seconds_max` is 110 (range maximum, 10 Dec); the code default is 75.
+    - The receipt query takes 0.16 s. 9,642 receipts are due, because `validator.revalidate_hours` is 1.
+    - No outcome has been saved since 14:07, so Tasmania's gate (1fdf6250) is still closed.
+    - Release **306** makes the headroom fix S1-Build's item 1, inside Engine-ValidatorBatchBound. The setting relief needs the Platform Admin's sign-in.
+  - **Lane answers** (COORD-S1-TO-LANES.md 17:30):
+    - S1-UniAdmit withdraws on S1-Acceptance's PASS: third list 153 (104666D stays); fourth list 43 plus 075350B alone (120767K stays; 107447B and 107449M after the check); and S1-Build's 4 (058962D, 108965E, 103455A, 111660G), 5 held.
+    - The Tasmania 68 wait for the validator.
+    - EN withdraws the seven OET rows that passed.
+    - AE raises one Layer 4 item for 121290A.
+    - FC-124: no delivery batch without a qualified proof; the three Layer 4 items stay for a person; (86) goes to the list.
+  - **University: UNSW Sydney (22657140).** gap_closure_summary_v1 at 17:27 (607 counted): fees 2027 281, intakes 417, links 431 (79 held), English 392 (13 held), entry 307 (6 held, 1 no outcome). Unchanged since 13:21.
+    - Track 1 waits on release 280's route and the refind queue (176).
+    - Track 2's aer table layout is a RULE 0 §4 gap (79).
+    - No write this hour: with the validator down, a new write would not be judged.
+  - **Values written by COORD-S1:** 0 fees, 0 start dates, 0 India/Nepal rows, 0 withdrawn, 0 scholarship decisions. AER rows proposed: 0. No on-demand window opened. No setting changed. Spend: none. No temporary tables. Live data read only.
+  - **Lessons:** 3 added (a time budget at its maximum leaves no room under the hard limit; read which setting a job actually reads; time the suspected statement before blaming it).
+  - **Liveness:** S1-Build (17:17), S2-Build-UI (17:22, Pilot #2539), S1-Acceptance (17:15), S1-UniAdmit (17:12), S3-FieldConfig-EN (17:06), S3-FieldConfig-AE (16:57), S3-FieldConfig (16:57). **S3-FieldConfig-2 silent since 15:38** (more than 90 minutes; noted once).
+  - **Needs Platform Admin:**
+    - **New, P0, his sign-in only:** Settings › Pipeline settings › `validator_jobs.tick_seconds_max`, from 110 to 75. Reason: "Validator firings overrun the 120 s statement limit since 15:07 (COORD-S1 release 306)". This gives each firing about 45 s of room until S1-Build's fix is live.
+    - **New name, after the cutover:** (86) attach a named newer stored copy to a pending Layer 4 item (FC-124: 096844F, 106667J, 119704B).
+    - **For information (covered by an existing approval):** the headroom fix ships under Engine-ValidatorBatchBound (s1951).
+    - Unchanged: (16), (56), (75) to (85) as at 16:52.
+Signed: COORD-S1
