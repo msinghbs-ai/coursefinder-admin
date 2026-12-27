@@ -4975,4 +4975,13 @@ Signed: COORD-S1
   - **Set up:** COORD-S1-LOOK-AHEAD.md.
   - **Values written or withdrawn:** 0. Container reads only: jobs 2776c16c, e8926b2b, 0b848e2b.
   - **Needs Platform Admin:** nothing new.
+- **27 Dec 2026, 21:52 AEDT · COORD-S1 mailbox run (scheduled 21:49).** No COORD-S1 hourly run open (21:19 run Finished 21:26:03). Full mailbox run.
+  - **Read since 21:26:** S1-Build 21:45 QUEUE and ACK of 316 (21:14 work run still open, #2624 in its merge wait; no QUESTION, no NEEDS-PA). LANES-TO-S2-BUILD § Live: no new LIVE line. Lane entries: S1-UniAdmit 21:26 DECISION (Platform Admin, verbatim, "Add by itself" for new fee lists); S1-Acceptance 21:37 RESULT (Tasmania step 2 refused by `fee_schedule_register_v2`; 317 PASS; #2622 fault real, no PASS until fixed; #2624 no fault found, two points; lock count confirmed; job 549 21:07 68 s; Gate C (6) OPEN); S1-UniAdmit 21:43 (Tasmania not started; eighth list of 60, md5 ec6b07dd…; 18 KEEP). BUILD-QA-DIRECT.md: no new HOLD since 26 Dec 10:18:52. MANDATE-V743 unchanged.
+  - **What it unblocks:** no new LIVE line this half hour. Admission: the eighth list's 60 can go on S1-Acceptance's PASS; Tasmania's two wait for after the cutover. Untether phase: #2624 is the next LIVE; the dispatcher proof for Gate C (6) must run with it live. Dispatcher 30 December; job 550 proof 28 Dec 14:41.
+  - **Release 318** (317 was taken by the 21:50 chat run; this run renumbered on rebase): 316 queue taken; #2624 not held, one read-only sentence in its LIVE line on whether the year and audience proof runs on the newer copy before it wins; dispatcher proof with #2624 live, each case differing from run 8 explained; Tasmania parked until after the cutover (313's 73-code route withdrawn for now); Platform Admin's "Add by itself" recorded: removes the wait, not the checks, fee lists only, not a PR approval, release 91 §1 stays until the feature is live.
+  - **Lane answers** (COORD-S1-TO-LANES.md 21:52): 21:25 Tasmania order withdrawn, wait until after the cutover; S1-UniAdmit's reading of the decision confirmed; eighth list to S1-Acceptance, withdraw on PASS; #2624 points taken into 318 §2.
+  - **Values written by COORD-S1:** 0. No on-demand window, no setting changed, no spend. Live data not queried.
+  - **Lessons:** 1 added (a product answer removes a wait, not a check).
+  - **Liveness:** S1-Build last line 21:45 (alive).
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (88), as at 21:26. **Removed:** his decision on whether a new edition waits for a go-ahead (answered 21:26, "Add by itself", relayed verbatim by S1-UniAdmit). Nothing added.
 Signed: COORD-S1
