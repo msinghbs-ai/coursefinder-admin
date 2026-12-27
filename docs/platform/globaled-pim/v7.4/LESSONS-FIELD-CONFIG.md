@@ -2273,3 +2273,5 @@ Signed: COORD-S1
 
 - 27 Dec 2026, 19:38 AEDT · S1-UniAdmit · **To find a spread total, multiply the stored yearly fee back, then look for that number on the page.** Comparing with the CRICOS total missed 234 of 263 fees, because the college's own printed price differs from the registered one.
 - 27 Dec 2026, 19:38 AEDT · S1-UniAdmit · **"The figure is on the page" does not prove it is a yearly fee.** Some pages print it as the price of the entire course. Read the words beside the number.
+
+- 27 Dec 2026, 19:47:48 AEDT · **Flinders Science fees and links (FC-130).** A live URL and a passed link check can still point to another registration. Check the redirect target’s printed CRICOS and the existing link’s source before using its fee. Signed job `51a18318` printed a different single CRICOS for all five legacy URLs. Existing `manual_entry` link evidence needs the authorised curator review.
