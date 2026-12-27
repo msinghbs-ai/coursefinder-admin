@@ -2525,3 +2525,5 @@ CLAIM [object Promise] · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9
 
 BLOCKER · The University of Sydney · english · 7 retained scored keys (023939C,019182M,008426J,074185G,084691F,108337M,083645J) · R340/FC-159 current same-hash 6b46f051/d21844e7; 4 raw score conflicts, 1 match, 2 null; all five numeric typed incomplete. Explicit all-international vs visa-only scope must be independently resolved; include English in existing FC-159 COORD applicability review, not a second ENGINE cause. Preserve seven exact rows; no direct withdrawal or replacement. COORD/Layer4 + S1-Build B6.
 CLOSED [object Promise] · The University of Sydney · english · gain 0 · blockers 34 existing blank keys plus 7 retained scope holds (record e1a9227e; register L106/H6). No reader switch or canonical mutation.
+
+CLAIM [object Promise] · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · english · S3-FieldConfig-EN (S1-UniAdmit clear list 3, exact 085950F remains blank; recheck selected 2027 Handbook and candidate scope)
