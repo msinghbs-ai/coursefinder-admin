@@ -1988,3 +1988,32 @@ S1-Acceptance requested independent review of exact 20 selector list and printed
 - Remaining delivery controls: **011854G, 031353G, 093037F, 093039D** have exact code but no course delivery label in the signed own text. Online application and campus footer lines give no mode proof. **119230J** appears with City and hybrid regional wording in one flattened delivery panel. **121361B** includes both In person (Tonsley) and Online in the flattened panel. Four previously unsigned bound copies returned 4/4 OK in the stored-only `44509758-e01c-44b2-946d-f2c01fab80f6` read on `ab625ae58695`. Preserve audience and offering scope before typing the latter two. No change to the campus-specific or course-level values.
 - **Fee controls.** Exact signed 2027 MHMLA `4bdd53e2` / `f7797625` (121291M) and MHML `2f52a80d` / `379dc9e1` (121292K) print independent active onshore offers but not A$46,300 or an annual fee row. The shared marketing copy `99a3127b` / `e2792afe` prints both codes and the amount without registration assignment. Both feeds retain their distinct regulatory totals. 121290A's own A$46,300 is a separate diploma. 121227H remains held at signed annual basis by COORD-S1 14:30 (e). Academy 107695H/114104M retain the release 271 §5 programme-period hold. The remaining 121362A amount is still a regulatory course total with no qualified provider annual fee.
 - **Campus · 114041K.** The 2025 SCME8300 topic lists GCVELE separately from GCVELEFP (Flinders City), without the course's exact CRICOS or a current offering for either. No stored copy exists for that alternative. The live source-proof request remains held at fetch_failed with no bound copy. Keep the earlier City Campus discovery and assessed sibling redirect under FC-47. [Official topic](https://handbook.flinders.edu.au/topics/2025/SCME8300)
+
+## FC-120 · 27 Dec 2026, 14:58:22 AEDT · Flinders scoped Handbook delivery proof
+
+- Existing confirmed fee request `64ae2bd8` remains settled (two receipts). No rerun. Both mandatory reports ran before and after: 32 reader exceptions and 53 coverage rows. Flinders 477 active, 100 link, 173 fee, 299 dated-intake, 476 deadline, 52 English, 289 academic entry, 262 description, 1 campus and 85 course-level delivery gaps. Base active fees v49 and intakes v46.
+- Reused stored 2027 Handbook captures in text jobs `f9ea282b-324a-4f1a-b2d2-3310d70e9001` and `ba159ff1-2604-4973-bf56-4ab1ad4ef376` on `ab625ae58695`. New signed `fields_v1` overlay `598dbba5-2578-4ff7-bc9e-20fcc32adb53`: 13/13, zero failures. Exact registration, on-page quote, one normalised mode, zero unknown labels, and no domestic view for each of seven positives. The regex matches one offering's printed In person, contiguous onshore international audience, and Active status.
+- **Three exact canonical fills** return `AUTHORISED_SCOPE_MISSING` from `d74_delivery_proofs_from_candidates_v1`, rather than the earlier empty proof set. Both consumers already project `on_campus` from campus mode. Four matching canonical controls (119623C, 119735F, 119718G, 121179M) return `FIELD_ALREADY_FILLED`. Six expected-empty controls: 121752J domestic-only online, 024773A no new students, 0100689/073616G/073617G teach-out and 105501F paused onshore / domestic teach-out. For 121094E only Bedford Park and City match, never the domestic regional rows.
+- Saved provider-only draft 79 (`all.delivery_mode_words`) and 80 (`all.delivery_patterns`), base values absent, via the governed draft route. The signed overlay used the exact saved values. Independent proof review and authorisation of the three course IDs are still required. No qualification, activation or production value write by the author.
+
+| Course code | Course ID | Signed stored copy | Proved value |
+| --- | --- | --- | --- |
+| 119703C | `a17a43ae-cefc-4b93-b1e9-5b145c1ab3e3` | `d79be7d0-64ae-4303-b9da-dcf1e1a3db53` | on_campus |
+| 121094E | `3c394974-e833-4825-a58e-fab65ba936ae` | `e29000b8-4482-4700-8fd0-617dadecbef4` | on_campus |
+| 121226J | `c611ff30-62e7-4837-a913-309d98de2f0d` | `f16733ed-25e7-4866-8961-cf06d0f75383` | on_campus |
+
+```json
+{
+  "delivery_patterns": [
+    "Mode of delivery:[ \\t]*(In person)[ \\t]*\\n[ \\t]*Study load:[^\\n]*\\n[ \\t]*Student type:[ \\t]*(?:Domestic,[ \\t]*)?Onshore international(?:,[ \\t]*Domestic)?[ \\t]*\\n[ \\t]*Offer status:[ \\t]*Active(?:[ \\t]*\\n|$)"
+  ],
+  "delivery_mode_words": [
+    "In person=on_campus"
+  ]
+}
+```
+
+- **114041K campus:** [City Handbook variant](https://handbook.flinders.edu.au/courses/2027/gcvelefp) capture `b0c05d17-5388-40b5-8aea-93dcdaf632db` returned `FIRECRAWL_NOT_ACCEPTED_NO_ANSWER; DIRECT_HTTP_404`, zero pages. GCVELE's exact 2027 address already returned 404; the [2025 topic](https://handbook.flinders.edu.au/topics/2025/SCME8300) names GCVELEFP but proves no current 114041K campus. Neither feed publishes a campus for the registration. Parent and child closed, both show zero Firecrawl and plan remained 40,693. No repeat capture.
+- Register rows 895–899/J17 and entry checkpoint read back. 26 stored results (13 page text, 13 typed; 0 failures, estimated US$0.013), no paid capture/AI, no new admission. Other known holds under FC-117/119 and releases 289, 290 and 295 remain separate.
+
+Lesson. Match delivery mode, student type and active offer status within one Handbook offering. A valid signed delivery candidate still needs exact authorised scope.
