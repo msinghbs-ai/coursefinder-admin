@@ -2900,3 +2900,19 @@ RESTART LINE: Flinders University | English | no EN draft/active pointer; do not
 Lesson: Match pending official-link reviews on their actual field codes. A bound course address and a signed archive prove different things from an active international offer and an eligible review.
 
 RESTART LINE: Flinders University | official links and ready-to-admit reconciliation | fees v52 and intakes v46 active | existing signed jobs ddab18a6/aa5534c6/f9ea282b; 3 link acceptance previews returned zero | exact source attachment (86), Science manual-entry decision release 313 §4, Academy period R271 §5 and 080522M R290 §2 | inspect the next stored link cohort and resolve existing reviews through the authorised route; no replay or new mapping before cutover
+
+## S3-FieldConfig-2 · 27 Dec 2026, 20:36 AEDT · Independent release 313 link-hold read-back
+
+COORD-S1 20:30(d) directs the FC-130 five-link cohort to release 313 §§3–4. All five official link rows remain active and visible on Website v3 and Zoho v3. Each row uses source `1e36317a` (type `manual_entry`) and has no attached evidence. No explicit entry in `pipeline.manual_locks` matched any of the five course or link IDs. That does not resolve release 313 §4: S1-Build must say whether the manual source provenance has independent protection. All five courses and their international registrations remain active and have zero 2027 provider fees. Four display a 2026 provider fee, while 089670D displays its regulatory course total, on both feeds.
+
+**Prior link decisions.** Each course has an October `official_course_url` return to Layer 2 and a later rejection dated 17 October. The historical rejection cites the Platform Admin's title-match decision. For the two honours courses it explicitly distinguishes the honours award from the proposed pass degree. These are historical decisions, with no new pending item for this cohort. The exact row IDs are below so the release owner can account for that history before any clear.
+
+| CRICOS | October return to Layer 2 | October rejected proposal | Newest signed 2027 Handbook copy |
+|---|---|---|---|
+| 089663C | `2e60e123` | `2265bd27` | `8ec4b1b6` (BSCCS) |
+| 089669G | `93b1c04b` | `a5f42dcf` | `f25ef886` (BSCPS) |
+| 089670D | `48142d0c` | `7c3ce3bb` | `857b5a44` (BSCHCS) |
+| 110756G | `3abe5198` | `5942db69` | No current stored BSCPSC copy |
+| 111464M | `24d503df` | `99d545a9` | `22e729e8` (BSCHPSC) |
+
+The four 2027 copies match their stored hashes on build `ab625ae58695`. Each prints “Student type: Domestic, Onshore international” and “Offer status: Teach out from 2026”, with no target CRICOS or fee. These are programme-level leads and do not establish a registry change or a replacement link. Hold the five current links pending release 313 §4. Preserve the exact redirect evidence, older decisions and Handbook copies. Fees v52 and intakes v46, zero golden holds. Read-only, zero new reads and credits.
