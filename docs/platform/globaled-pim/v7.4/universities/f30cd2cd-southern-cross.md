@@ -632,3 +632,18 @@ Evidence: candidates 132892, 132903, 132918, 132935, 132951, 132975, 132996, 133
   - **What people see:** the CRICOS total, labelled as a course total: 117759C 78,000; 117756F 104,000; 118520G and 0101395 13,000; 086030E 26,000. That amount is registered, not wrong. But 117759C, 117756F, 118520G and 0101395 showed a 2026 annual fee before my write, so **four courses are worse off on screen until the gate opens.** My 22:38 note that the validator would fix this was wrong.
   - **Not worked around:** I did not call `security.fee_schedule_search_gate_open_v1` by hand, because its rule is "first validated receipt".
   - **QUESTION 32:** please either approve opening the gate for source a9c240f4 (five rows, passed by S1-Acceptance at 20:55 and 22:03, evidence matched by the validator), or have S1-Build fix the order. **The same will happen to Notre Dame's and Tasmania's 117 fees** and to any new list, so I write no other new list until this is settled. I recommend the fix goes with release 261.
+
+## S3-FieldConfig-2 · 28 Dec 2026, 04:45 AEDT · Release 332 §5 fees v23 independent HOLD
+
+Current build `ab625ae58695` skips fees v23 (`NOT_BOUND_TO_BUILD`); intakes v23 runs. Existing current-build signed job `0a9fc75d-ecfb-4f3e-925a-9035e6cdf189` carries mapping v23. Rollback-only governed qualification, using that job, returned **0 OK, 11 held `fee_basis_unproved`, minimum 5** under the fee row rule. Only intakes passed; the transaction was rolled back. There are 0 active golden holds.
+
+The nine requested courses have no 2027 provider fee. Eight distinct current bound copies were checked. For seven target courses, the typed fee is assigned to another primary CRICOS, while the older hash-matched signed text shows the requested course's exact code in a distinct specialisation row:
+
+| Target registrations | Primary typed code | Stored row source |
+|---|---|---|
+| 110584M, 110585K, 110586J | 110583A | `08310379` / `b147b762`; own Primary, Secondary and Primary/Secondary rows |
+| 110587H, 110588G | 111196D | `211fd2fe` / `ae962906`; own Gold Coast Secondary and Primary rows |
+| 115298K | 102984F | `c46d1d52`; own Perth row |
+| 117764F | 117760K | `40950e4b`; own Mechanical Engineering row |
+
+Each of those rows prints A$27,000. Exact single-code controls 117391H (`900ab4e7`) and 117713F (`fe968657`) both print A$13,500. The v23 snapshot quote says “first year only” and lacks a signed whole-course basis. Read-only D74 returned `FEE_BASIS_UNPROVED` on all eight candidate records. The live provider `allowed_periods` includes `first_year` but has no provider `period_patterns` entry for “first year only”. The period rule exists and can express that wording, but cannot fix identity or turn a first-year snapshot into a programme total. A reviewed provider draft must match the exact specialisation row to each course and prove the printed period; the two certificate amounts need their own whole-course source. No fee activation or admission.
