@@ -76,12 +76,47 @@ Signed: COORD-S1
 - **Register rows after a rollback:** a register row the switch added or changed is restored (or removed, if the switch added it) only when every column is still as the switch left it. Any later edit (purpose, layer, note, dates, replacement) keeps the row as it is, and the rollback receipt lists it under `skipped`. Work through that list by hand after the rollback.
 
 ## Step 1 runbook lines, 28 Dec 2026, 07:22 AEDT (S1-Build, COORD-S1 releases 334 §3 and §4, 338 §1)
-- **Two pointers.** Step 1 points ACU (`acu_2027`) and NIDA (`nida_bfa_intl_2027`) `core`. Charles Sturt and Newcastle stay `old`; they are the next step, with provider drafts 37, 40 and 43. Manifest: `coord-s1/2026-12-28/STEP1-FEE-MANIFEST.json`, two pointers, md5 1571f30a (was 26e97ca3 with four).
+- **Two pointers.** Step 1 points ACU (`acu_2027`) and NIDA (`nida_bfa_intl_2027`) `core`. Charles Sturt and Newcastle stay `old`; they are the next step, with provider drafts 37, 40 and 43. Manifest: `coord-s1/2026-12-28/STEP1-FEE-MANIFEST.json`, two pointers, md5 **837120b5** (08:28, release 339 §1: NIDA's proof copy 242b5be5; was 1571f30a, and 26e97ca3 with four).
 - **Order in the switch window (COORD-S1's go in the same hour):** (1) activate drafts 61 to 71 with `security.reader_rule_draft_activate_v1`; (2) re-read each pointer's fee rules digest live; if it differs from the manifest's `fee_rules_digest_at_switch`, the switch refuses; (3) `security.untether_cutover_switch_v1` with the manifest.
 - **If the switch refuses** (digest difference or pointer refusal): roll back drafts 61 to 71 with `security.reader_rule_draft_rollback_v1` in the same window, so no new active fee rule outlives a refused switch.
 - **Rollback after a committed switch, in this order:** `security.untether_cutover_rollback_v1` (s2197), **then** `security.reader_rule_draft_rollback_v1` on 61 to 71. Afterwards check: fee rules digests back to before (ACU b316398e, NIDA 859afccb), no `core` pointer, no live switch, fee values and the active fee count back to before, and every write receipt between switch and rollback checked against its page or reversed.
 - **Not back after a rollback, by design (338 §1 (i)):** the fee D74 judgement keys. `security.d74_judgement_key_v1` hashes every global `fees`/`all` reader-rule row as id:state:retired_at, and the rolled-back rows stay in the table. About 19,094 fee judgement rows at 34 providers (read 28 Dec 05:31) are re-judged; this writes no value. Do a rollback in a quiet window.
 - **Not undone by either rollback:** the writer's evidence refresh. On ACU it moves about 97 to 98 fee rows' evidence to the cited copy, amounts unchanged (Newcastle about 24 when it is pointed). Today's route makes the same moves.
 - **A second try after a rollback** needs drafts 61 to 71 saved and qualified again (an author and a reviewer), because a rolled-back draft is `rolled_back`, not `qualified`; and a fresh manifest whose pointers expect `old` (line of 03:40 above).
-- **NIDA writes only when the request cites the copy its exact schedule qualification names** (242b5be5, same SHA-256 as the manifest copy 58d0b028) **and names its codes** (6 rows, under the edge function's floor of 10 otherwise). Otherwise the apply refuses and writes nothing.
+- **NIDA writes only when the request cites the copy its exact schedule qualification names** (242b5be5, which the manifest's NIDA proof names since 08:28, release 339 §1; same SHA-256 as the newer copy 58d0b028) **and names its codes** (6 rows, under the edge function's floor of 10 otherwise). Otherwise the apply refuses and writes nothing.
 - **Proof (rolled back):** db-integration-test run 52165871395 on probe branch `s1-build/step1-blank-probe` (test md5 030e809f, with both #2579 migrations): two-pointer switch; ACU 084317F's 2027 fee (32,552) taken out of `active` in the block and refilled by the core route with the same amount and one receipt (read: route `core`, build ab625ae58695, rule digest 7f77bd89, copy 20acca4c), read back on the website and Zoho payloads, reversed by its own receipt; no other value written; digests, pointers, fee values and count back.
+
+## Step 1 runbook lines, 28 Dec 2026, 08:28 AEDT (S1-Build, COORD-S1 release 339 §1 to §3)
+- **Manifest (339 §1):** NIDA's `proof.evidence_id` is the copy its exact schedule qualification names, `242b5be5-a298-418a-9185-85ea096ec6d7` (same URL and SHA-256 13f9f991 as 58d0b028). Pointers and the four bound values unchanged; the proof is stored with the pointer and is not one of the values the route compares. md5 **837120b5**. The qualification and the edge function's floor are unchanged.
+- **After any rollback of the switch, list every fee receipt written while the switch was on (339 §3).** The rollback records every receipt since the switch in its own row (`pipeline.untether_cutovers.prior -> receipts_since_switch`); this query turns that into receipt id, course, amount and route, and is what S1-Acceptance checks (a changed judgement key offers refused rows again). Put the switch's cutover id for `<cutover>`:
+
+  ```sql
+  select e.id receipt, c.course_code course, e.detail -> 'after' ->> 'amount' amount,
+         coalesce(e.detail -> 'read' ->> 'route', 'old') route, e.action
+    from pipeline.untether_cutovers u
+    cross join lateral jsonb_array_elements(u.prior -> 'receipts_since_switch') x
+    join pipeline.admin_control_events e on e.id = (x ->> 'id')::bigint
+    join catalogue.course_fees f on f.id = (e.detail ->> 'row_id')::uuid
+    join catalogue.courses c on c.id = f.course_id
+   where u.direction = 'rollback' and u.of_cutover = <cutover> and e.detail -> 'after' ? 'amount'
+   order by e.id;
+  ```
+
+  Evidence moves (`evidence_refresh_v1`) change no amount and are left out by the last condition; count them separately from the same list by `e.action`.
+- **Proof (rolled back, 339 §2 and §3):** db-integration-test run **52173999398** on probe branch `s1-build/step1-values-probe` (test md5 c0b62fef, both #2579 migrations, manifest md5 837120b5). See "ACU 084317F proof" below.
+
+### ACU 084317F proof (for S1-Acceptance's (f); release 339 §2)
+Each projection is read with `security.c23_course_payloads_v1` (`website_v3_course(code, 'IN')`, `zoho_v3_course(code)`), which serve the published search document. Each field is compared as a value: `item.course_code`, `item.tuition.year`, `.currency`, `.basis`, `.amount` (and Zoho `item.cricos_course_code`). No substring.
+
+| State | Website | Zoho |
+|---|---|---|
+| Before the blank | 084317F · 2027 · AUD · annual · 32552.00 | 084317F · 2027 · AUD · annual · 32552.00 · CRICOS 084317F |
+| Blank (row 0041cba6 `inactive`, published by `security.gdam_publish_v1`, head advanced) | 084317F · no year · AUD · course_total · 32552.00 | same |
+| After the core route's refill (the writer's own publication, head advanced) | 084317F · 2027 · AUD · annual · 32552.00 | 084317F · 2027 · AUD · annual · 32552.00 · CRICOS 084317F |
+| After the reversal by its own receipt | 084317F · no year · AUD · course_total · 32552.00 | same |
+
+- While the 2027 fee is blank, both projections fall back to an older undated row with **the same amount** (32,552, basis `course_total`, no year). An amount-only or substring check cannot tell blank from filled; the year and basis comparisons do.
+- **The receipt as stored:** id 464790, area `fees`, action `pilot_write_v1`, target and row dbb53020-b0e4-495e-9971-f3eca3028e85 (a new row; the blanked row 0041cba6 stays `inactive` until it is put back), before null. `read`: operation `fee_schedule_block`, op_version 1, route `core`, build `ab625ae58695`, rule_digest `7f77bd89dcf272334ff5cb0e1eea0b09178fdb916f546fe0d314de33a44c0332`, sha256 `20acca4c33714a5bf370d82793e78eb918d8937ac1fc2824330fe7d34c63f0e2`, evidence_id `3783606d-abd7-46cd-ab7f-7dc9692c6ec3`, request_id `s1-build-step1-e2e:acu_2027`. `after`: course 627e0352, fee_year 2027, fee_type `provider_current_tuition`, audience `international`, currency_code AUD, basis annual, amount 32552, status active, evidence 3783606d. Each read value equals the ACU pointer's in the manifest.
+- **The receipt list after the rollback (the query above, in the block):** 110 receipts listed (11 `set` for the activations, 1 `pilot_write_v1`, 97 `evidence_refresh_v1`, 1 `d74_receipt_withdraw`); fee writes: one, receipt 464790, 084317F, 32552.00, route `core`.
+- Otherwise as run 52165871395: ACU applied 1 of 105 rows, 97 evidence moves; NIDA refused (`NO_BLANK_OR_OLDER_VERIFIED_FEE_ROWS`), wrote nothing; after s2197's rollback and the draft rollback 61 to 71, fee rules digests back (ACU b316398e, NIDA 859afccb), no `core` pointer, no live switch, fee amounts and the active fee count back. ACU 106765G is not used as proof.
+

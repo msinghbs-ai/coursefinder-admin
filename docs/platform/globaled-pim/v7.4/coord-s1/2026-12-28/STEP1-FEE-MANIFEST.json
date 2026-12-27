@@ -1,5 +1,5 @@
 {
- "inventory_run": "step1-fee-2026-12-28 (retire set: release 319 §4, the two functions; job adapter-overwrite already retiring since 30 Nov and held by code-caller-v2; pointers: releases 321 §2, 333 §3; two pointers by release 338 §1: ACU and NIDA core, Charles Sturt and Newcastle stay old)",
+ "inventory_run": "step1-fee-2026-12-28 (retire set: release 319 §4, the two functions; job adapter-overwrite already retiring since 30 Nov and held by code-caller-v2; pointers: releases 321 §2, 333 §3; two pointers by release 338 §1: ACU and NIDA core, Charles Sturt and Newcastle stay old; NIDA proof copy 242b5be5 by release 339 §1)",
  "code_caller_rule": "code-caller-v2",
  "jobs_off": [],
  "retiring": [
@@ -19,7 +19,7 @@
    "registration": "dbf32c6df4507859460c119721720370bd084d1746871370592c8acb8a7b77d9",
    "rule_set_version": "94a2c04b38dfb6f845d496d16163a1d9347920cba8bbb02700438199285d16d6",
    "reader_build": "ab625ae58695",
-   "proof": {"evidence_id": "58d0b028-e850-4aec-a30c-0b4bdc81028e", "rule_set": "expected at switch: drafts 61 to 71 active (release 333 §3)", "keys_resolved": 21, "fee_rules_digest_at_switch": "1dfb27d2243b5d02c2f47c17bcf3140b4799ab613f1f995abd0def0b485a8c8c"},
+   "proof": {"evidence_id": "242b5be5-a298-418a-9185-85ea096ec6d7", "rule_set": "expected at switch: drafts 61 to 71 active (release 333 §3)", "keys_resolved": 21, "fee_rules_digest_at_switch": "1dfb27d2243b5d02c2f47c17bcf3140b4799ab613f1f995abd0def0b485a8c8c"},
    "expect": null}
  ]
 }
