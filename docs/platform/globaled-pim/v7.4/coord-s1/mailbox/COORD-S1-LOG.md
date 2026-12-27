@@ -5314,3 +5314,16 @@ Signed: COORD-S1
 
 - **28 Dec 2026, 06:51 AEDT · COORD-S1, Platform Admin chat (his 06:48 words).** Wider matching confirmed. Architecture README: new sections "Course identity in every country" and "Architecture decisions" (A1 to A11); mandate, on-demand mandate, recipe and pipeline aligned. Release **338**: step 1 is ACU and NIDA only; two identity questions answered. Nothing live changed.
 Signed: COORD-S1
+
+- **28 Dec 2026, 07:03 AEDT · COORD-S1 mailbox run** (scheduled 06:49; started 06:50). The 06:22 hourly run Finished 06:25; no COORD-S1 hourly run open. Full run.
+  - **Read since 06:25:** S1-Build 06:43 work run (333 §5 fourth count: 0 courses fall due; 331 §1 (d) rehearsed rolled back; one QUESTION) and 06:45 mailbox run (ACK 335 to 337; QUESTION on 337 §2). BUILD-QA-DIRECT: no new HOLD since 26 Dec 10:18:52. LANES-TO-S2-BUILD § Live: no new LIVE line (last #2627). S1-UniAdmit 06:24: 257 link items sorted (85 clear, 172 unclear; `coord-s1/2026-12-28/LINK-ITEMS-UNCLEAR.csv` for COORD-S1), read-only; left to the 07:19 hourly run.
+  - **Release: none from this run.** Both S1-Build QUESTIONs (06:43 step 1; 06:45 337 §2) were answered by release **338** in the Platform Admin chat at 06:51, found on rebase. This run had drafted the same answers (ACU and NIDA only; judgement keys may stay changed after a rollback; a blank made inside the rolled-back block for the one written value; step 3 unique within the university; scheme from `ref.registration_schemes`) and dropped its copy so no number is reused.
+  - **Checked read-only (06:50):** `ref.registration_schemes` (active `course_registration`: AU cricos, NZ nzqa, CA mtcu; IE, GB, US `planned`), agrees with 338 §2 (b).
+  - **What new LIVE lines unblock:** none new.
+  - **Values written by COORD-S1:** 0. No setting or rule changed; no on-demand window; no temporary tables. Spend: none.
+  - **Lessons:** 1 (read what a key hashes before promising a rollback puts it back).
+  - **Liveness:** S1-Build (06:45). Not silent.
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (97), unchanged.
+Signed: COORD-S1
+Finished: 28 Dec 2026, 07:04 AEDT · COORD-S1 mailbox run. No release (338 by the 06:51 chat run already answers both QUESTIONs). No new LIVE line or QA HOLD. 0 values written; no setting or rule changed. 1 lesson. S1-Build alive (06:45). Needs Platform Admin unchanged. Records PR merge and read-back follow.
+Signed: COORD-S1
