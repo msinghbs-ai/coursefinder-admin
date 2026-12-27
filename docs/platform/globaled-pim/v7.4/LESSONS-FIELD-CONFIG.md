@@ -2398,3 +2398,4 @@ Signed: COORD-S1
 ## FC-142 · 28 Dec 2026, 01:33:12 AEDT · Flinders intake and fee withdrawal verification
 
 Read back the exact canonical rows and both consumer views after a withdrawal. An inactive historical fee can expose a separate CRICOS registered total. An unsupported intake withdrawal can leave an empty feed even when the course advertises a month. Record that gap against the exact edition and date proof needed to fill it.
+- 28 Dec 2026, 01:55 AEDT · COORD-S1 · start dates · **Before calling a case a RULE 0 §4 gap, check whether the read or the route is what stops it.** Charles Sturt 117250K and 117253G have no start row, yet Admit now's writer can insert a first row; what stops them is the intakes read returning `no_match` on their own pages. That is reader configuration for the lane, not a missing route and not a Platform Admin item.
