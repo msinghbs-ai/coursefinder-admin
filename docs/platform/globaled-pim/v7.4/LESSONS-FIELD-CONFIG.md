@@ -2366,3 +2366,5 @@ Signed: COORD-S1
 
 - 28 Dec 2026, 00:24 AEDT · COORD-S1 · **A lane line in an open records PR is not on main.** S2-Build-UI's owed answer sat for 40 minutes in a PR with no `automerge` label, so it looked as if the lane had gone quiet. Before calling a lane silent, check its open records PRs too.
 - 28 Dec 2026, 00:24 AEDT · COORD-S1 · **Test a rollback against every shape its manifest allows.** In #2579, a pair named twice would record its own first change as the "before" state, so rolling back would leave it switched on. Refuse the shape outright rather than relying on nobody writing it.
+
+28 Dec 2026, 00:33:54 AEDT · Flinders / intakes · Match the international card’s month to the approved calendar. Graduate-entry Nursing and short courses may use a different calendar from the domestic offering. 002701K `5c4ca9e9` / `8b878a1a` prints January for international, and 0101000 `8136a07b` / `42a928b8` prints April/October. Both currently show a published March date; exact rows referred for independent review. Approved withdrawals for other courses removed four dated rows and one undated July, independently checked on both consumers.
