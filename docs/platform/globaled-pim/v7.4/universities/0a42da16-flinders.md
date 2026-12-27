@@ -3504,3 +3504,9 @@ Baseline jobs `b25905a6-8b79-419e-883a-ff787a681d80`, `4db7b147-26ab-4486-aa49-4
 **Lesson.** A Flinders card can print domestic CSP and domestic FFP before international FFP. Match the full labelled sequence and verify exact identity and annual basis. A lookbehind that depends on text before the fee match fails when the reader rechecks the matched block.
 
 **Next.** Independent review and post-cutover governed fees-only Admit now for 121502E and 121227H, followed by publication read-back in Website v3 and Zoho v3. Coverage remains 173 fees, 100 links and 302 dated-start gaps. This run did not change either feed.
+
+## S3-FieldConfig-2 · 28 Dec 2026, 03:37 AEDT · FC-145 fees v54 active
+
+COORD-S1 03:30(b). Reconstructed the exact FC-145 draft from fees v52 and the recorded three-price alternative. The mapping hash matches both signed job manifests, `603d3cbfee97b14964e2227f33488ef248e0d58ac5eb5e5d1dc7b4158f4887b2`. Both jobs on `ab625ae58695` returned 16/16 hash-matched results. The 119405B truncated amount stays empty on both copies and the 074808C sibling copy prints 023581F and stays empty. The three-price positives select the international FFP amount after the two domestic prices. The signed bound positives prove annual A$47,500 for 121502E and A$46,400 for 121227H.
+
+Saved exact draft v53. Governed qualification on `68be18db-e92a-46ab-afd4-59a4cba68523`: **11 fee rows OK, 0 held, 0 contradicting**, minimum 5. Activated the qualified successor **v54, fees only**. Agreement and coverage 100%, intakes v46. Under COORD-S1 03:30(a), S1-UniAdmit now runs fees-only Admit now for those two exact courses and verifies both feeds. No catalogue write or capture by this lane.
