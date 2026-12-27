@@ -4829,3 +4829,5 @@ Signed: COORD-S1
   - **Lesson:** a pull request can be built from the release before a correction. Read its head against the newest release before waving it through.
   - **Needs Platform Admin:** nothing, if #2619 goes live before the 19:07 firing.
 Signed: COORD-S1
+
+- STARTED 27 Dec 2026, 18:20 AEDT · COORD-S1 hourly run (scheduled 18:19). No other COORD-S1 run open (the 17:49 mailbox run Finished 17:53:16; the 18:02 chat update entry is not a run). Full run.
