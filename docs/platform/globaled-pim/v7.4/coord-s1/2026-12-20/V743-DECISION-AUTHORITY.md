@@ -392,3 +392,10 @@ He attached COORD-S1's line: "Your "Yes" on course links is recorded and with S1
 | Where does a country's register code live? (337 §2) | `ref.registration_schemes`, `course_registration`, `active`. It exists; no new key |
 | Step 1 with Charles Sturt and Newcastle unproved? (331 §1 (d)) | ACU and NIDA only; the other two follow in the next step |
 Signed: COORD-S1
+
+## Platform Admin, 28 Dec 2026, 06:56 AEDT (COORD-S1 chat), verbatim
+> I have worked 3 portals, ine is coursefidner admin ui, studysearch portal ui and studysearch admin ui. Verify what do you know about them and prepare file structure and artifact for them based on 7.4.3. Eventually I would merge coursefinder admin ui into studyseach admin ui for stakeholder and platform admins and ss portal ui for counsellor and subagents.
+
+- **Settles the direction:** two portals at the end, as he describes. Recorded as A12, with the files in `v7.4/portals/`.
+- **Approves no build:** screen changes, the user service's address, a stakeholder role and the subagent limits each come to him by name when ready.
+Signed: COORD-S1

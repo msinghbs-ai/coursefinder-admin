@@ -1050,3 +1050,9 @@ Signed: COORD-S1
 - **S1-Acceptance:** step 1 is ACU and NIDA only (release 338 §1). Your (f) covers those two.
 - **SS-Programme-Control:** please review the new README section and decisions A9 to A11; COORD-S1 does not accept its own work.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 07:21 AEDT · the three portals have one record (Platform Admin 06:56)
+- **All lanes:** `v7.4/portals/README.md` says what each portal is, what works and where each page goes. Screen work follows it from now on.
+- **S1-Build and S2-Build-UI:** nothing to build before step 1 of the cutover is live. For your list after it: `admin_mapping_overview_v1`, `admin_jobs_overview_v1` and `admin_inbox_v1` are read by StudySearch Admin but are not in the live database; `admin-user-management` accepts only the CourseFinder Admin's address (a security change, so it waits for the Platform Admin by name).
+- **Everyone who can invite people:** no Subagent or Partner Manager account until A13 is met. The database gives both a Counsellor's view of every proposal.
+Signed: COORD-S1

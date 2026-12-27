@@ -1,0 +1,40 @@
+section,screen,path,min,state,reads,becomes,note
+Home,Home,/,Curator,works,admin_brain_overview_v1 + admin_brain_streams_v1 + admin_served_and_cost_v1,Home,
+Catalogue,Courses,/courses,Curator,works,admin_catalogue_v1,Courses,Read only
+Catalogue,Providers,/providers,Curator,works,admin_catalogue_v1,Providers,Read only
+Catalogue,Provider contacts,/provider-contacts,Curator,link,admin_catalogue_v1,Provider contacts,
+Catalogue,Scholarships,/scholarships,Curator,works,admin_catalogue_v1,Scholarships,Read only
+Catalogue,Entry requirements,/entry-requirements,Curator,link,admin_aer,Entry requirements,
+Catalogue,Rankings & statistics,/rankings,Curator,link,admin_catalogue_v1,Rankings & statistics,
+Catalogue,Destination data,/destination-data,Curator,link,admin_destination_overview,Destination data,
+Catalogue,Reference data,/reference-data,Curator,link,,Reference data,
+Autonomy,Roadblocks,/roadblocks,Platform Admin,works,admin_brain_roadblocks_v1 + admin_brain_roadblock_classes_v1 + admin_brain_playbooks_v1,Engine steering,
+Autonomy,University funnel,/university-funnel,Platform Admin,works,admin_university_funnel_v1,Coverage & completeness,
+Autonomy,Playbooks,/playbooks,Platform Admin,works,admin_brain_playbooks_v1 + admin_brain_learning_v1,Engine steering,
+Autonomy,Exceptions,/exceptions,Platform Admin,works,admin_brain_exceptions_v1,Layer 4 Review,
+Autonomy,Onboarding,/onboarding,Platform Admin,works,admin_brain_onboarding_v1,Reader workbench,
+Autonomy,Learning,/learning,Platform Admin,works,admin_brain_learning_v1,Engine steering,
+Autonomy,Digest,/digest,Platform Admin,works,admin_brain_digest_v1 + admin_brain_overview_v1,Engine steering,
+Configuration,Configuration,/configuration,Curator,works,,Retire (the menu does this job),
+Configuration,Universities & mappings,/mappings,PIM Operator,broken,admin_mapping_overview_v1 + admin_mapping_modules_v1 + admin_mapping_config_v1,Reader workbench,admin_mapping_overview_v1 is not in the live database
+Configuration,Rules,/rules,Curator,works,admin_reader_rules_v1,Reader workbench,
+Configuration,Sources & editions,/sources,Curator,link,admin_sources_v1,Registers,
+Configuration,Routes & builds,/routes,PIM Operator,none,,Reader workbench,
+Configuration,"Jobs, burst & spend",/jobs,PIM Operator,broken,admin_jobs_overview_v1,Jobs,admin_jobs_overview_v1 is not in the live database
+Configuration,Workflow & automations,/workflow,Curator,works,admin_workflow_automations_v1,Jobs,
+Configuration,Layer 4 inbox,/layer4,Curator,works,admin_layer4_causes_v1,Layer 4 Review,
+Control plane,Requests inbox,/requests,Platform Admin,broken,admin_inbox_v1,Requests inbox,admin_inbox_v1 is not in the live database
+Control plane,Maintenance & freshness,/freshness,Curator,works,admin_currency_summary_v1,Coverage & completeness,
+Control plane,Countries,/countries,PIM Operator,none,,Countries,
+Quality,Evidence,/evidence,Curator,link,admin_evidence_v1,University pages & captures,
+Quality,Human edits,/human-edits,Pipeline Operator,link,admin_layer4_inbox,Human edits,
+Consumers & AI,Consumers & API,/consumers,Pipeline Operator,link,admin_api_usage,Consumers & API,
+Consumers & AI,AI routes,/ai,Curator,link,,Models & services,
+Portal,Portal settings & branding,/portal-settings,Platform Admin,works,admin_portal_settings_v1,Portal settings & branding,
+Portal,Branches & teams,/branches,Platform Admin,works,portal_branches_v1,Branches & teams,Read only
+Access,Users & roles,/users,Platform Admin,broken,admin-user-management + portal_branches_v1,Users & roles,admin-user-management accepts only the CourseFinder Admin address
+Access,Sign-in & email,/sign-in,Platform Admin,works,admin_auth_template_settings_read + admin_email_delivery_read,Sign-in & email,
+Governance,Owners & approvals,/owners,Curator,none,,Retire (decisions are in the architecture record),
+Governance,Settings,/settings,Platform Admin,link,,Settings,
+Governance,Go-live checklist,/go-live,Platform Admin,link,,Go-live checklist,
+Help,Guides,/guides,Curator,link,,Guides,

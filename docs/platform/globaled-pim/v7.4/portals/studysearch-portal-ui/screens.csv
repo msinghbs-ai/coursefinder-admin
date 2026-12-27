@@ -1,0 +1,13 @@
+screen,path,who,state,what
+Dashboard,/,Viewer and Counsellor,works,"Greeting, course search, pick up where you left off"
+Courses,/courses,Viewer and Counsellor,works,"Search in plain English, filters, cards or list, course details with entry, fees, intakes and scholarships"
+Entry Requirements,/entry-requirements,Viewer and Counsellor,works,Academic and English entry by the student's country
+Course Comparison,/saved,Counsellor,works,Saved courses side by side
+Proposals,/proposals,Counsellor,works,"Student proposals: list, edit, refresh to current data"
+Student sheet,/proposals/…/sheet,Counsellor,works,The printed or PDF page for the student
+Universities & Providers,/providers,Viewer and Counsellor,works,Provider list and profile
+Scholarships,/scholarships,Viewer and Counsellor,works,Published scholarships
+Scholarships by student country,in Course details,Counsellor,draft,"Approved 27 Dec; draft built, released after the cutover"
+"Report an issue, My reports",not built,Viewer and Counsellor,none,Designed (Portal mock-up v3); pairs with the Requests inbox in the Admin
+"Branch switch, branch branding",not built,Counsellor,none,Designed 30 Nov; needs people linked to branches first
+Subagent view,not built,Subagent,none,"Own proposals only, no internal notes: designed and approved 30 Nov, not enforced yet"
