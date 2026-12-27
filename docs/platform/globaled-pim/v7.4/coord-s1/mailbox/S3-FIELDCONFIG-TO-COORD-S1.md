@@ -5025,3 +5025,11 @@ STARTED 27 Dec 2026, 19:44:30 AEDT · restart · Verify the Flinders fee request
 RESTART LINE: Flinders University | Science link redirects and fee evidence | fees v52 and intakes v46 active | 51a18318 done 6/6; 0100912 withdrawal 461644 verified | COORD-S1 guarded link review for the five Science registrations; exact 2027 source still needed | continue remaining stored fee and link evidence within cutover instructions
 
 STARTED 27 Dec 2026, 20:28:08 AEDT · restart · Check current COORD-S1 decisions and continue stored Flinders fee and link evidence.
+
+## FC-131 · 27 Dec 2026, 20:32:22 AEDT · Flinders ready-to-admit reconciliation
+
+- **COORD-S1 item (86):** add 048576G pending item `1c8644b4-c2d9-4a6f-837e-79ad853f695e` and signed 2027 HBARCH `2f05de85` / `ddab18a6` (exact code, active onshore international). It has the same shared-PDF lineage problem as 106667J. Rechecked 106667J and 105501F alongside it: exact signed active HBIRPS and paused MCEXP respectively. Three acceptance previews return zero. Exact IDs in the [university record](../../universities/0a42da16-flinders.md).
+- **COORD-S1 20:30(d):** the FC-130 five Science links stay pending S1-Build release 313 §4. Verified they have no existing open review under any of the three official-link field codes used in live records.
+- All five current fee candidates and the 43-date-shape intake cohort remain held under existing evidence decisions. Only 080522M has a literal day; release 290 §2, no replay. Register A962:L966 and AU53 J17 verified. Both SQL reports ran (32 reader exceptions, 53 providers). No jobs, credit use, new versions or admissions.
+
+RESTART LINE: Flinders University | official links and ready-to-admit reconciliation | fees v52 and intakes v46 active | existing signed jobs ddab18a6/aa5534c6/f9ea282b; 3 link acceptance previews returned zero | exact source attachment (86), Science manual-entry decision release 313 §4, Academy period R271 §5 and 080522M R290 §2 | inspect the next stored link cohort and resolve existing reviews through the authorised route; no replay or new mapping before cutover
