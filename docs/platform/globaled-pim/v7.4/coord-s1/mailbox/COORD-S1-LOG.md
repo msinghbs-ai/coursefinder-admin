@@ -4695,3 +4695,18 @@ Finished: 27 Dec 2026, 14:53:12 AEDT · COORD-S1 mailbox run. Release 298: s2212
 Signed: COORD-S1
 
 - STARTED 27 Dec 2026, 15:20 AEDT · COORD-S1 hourly run (scheduled 15:19). No other COORD-S1 run open (the 14:49 mailbox run Finished 14:53:12; the 15:00 chat update entry is not a run). Full run.
+
+- **27 Dec 2026, 15:30 AEDT · COORD-S1 hourly run** (STARTED 15:20).
+  - **Read since 14:53:** S1-Build 15:16 STARTED (work run; order as 298 §6 and 299). No QUESTION or NEEDS. S1-UniAdmit 15:14: 682 savings corrected on both feeds; scholarship lists updated, nothing applied; Tasmania lists 2 and 70 dry-run clean; **QUESTION** on Swinburne's period. S3-FieldConfig-AE 14:55 to 15:01: UNSW table layout cannot be expressed (RULE 0 §4); 43 of 44 CBSE calculation conflicts. S3-FieldConfig-EN 15:00 to 15:04: 095000C flag 17679143; 49 new + 15 OET candidates. S3-FieldConfig FC-120 14:58: three Flinders delivery scopes for review. Pilot #2613: auto-merge stopped 15:13 on `test-evidence`, head 6b992b24.
+  - **Release 300** (COORD-S1-TO-S1-BUILD.md): §1 #2613's check is S1-Build's to fix; §2 read-only, Swinburne period from amount cells (and #2574); §3 read-only, confirm no aer table shape fits UNSW's course × qualification table; §4 UNSW CBSE conflict joins 297 §3. Order unchanged.
+  - **Lane answers** (COORD-S1-TO-LANES.md 15:30): S1-UniAdmit Swinburne stays unwritten, Tasmania on PASS; AE keeps the 44 AISSCE values, no trial mapping, parks UNSW aer; EN's 64 OET withdrawals wait for S1-Acceptance and 297 §1, then go to the Platform Admin as a bulk withdrawal; FC-120 to S1-Acceptance; S1-Acceptance queue set.
+  - **READY PRs:** none unreviewed. Phase 4 difference reports: none new; no copies listed as faults, nothing captured again. Reader canary a54dd9609ff0: no passing canary posted, so no confirm line.
+  - **University: UNSW Sydney (22657140).** gap_closure_summary_v1 at 15:25 (607 counted): fees 2027 281, intakes 417, links 431 (79 held), English 392 (13 held), entry 307 (6 held, 1 no outcome); unchanged since 13:21. India: 44 active rows (newest 12 Nov), 145 inactive; Nepal none (absent on the page). Track 1: fees wait on release 280's route and the refind queue (176). Track 2: aer table layout is a RULE 0 §4 gap (79); CBSE conflict to 297 §3.
+  - **Values written by COORD-S1:** 0 fees, 0 start dates, 0 India/Nepal rows, 0 withdrawn. AER rows proposed: 0. No on-demand window opened. Spend: none. No temporary tables. Live data read only.
+  - **Lessons:** 2 added (same number, different calculation; a bulk withdrawal is counted by rows, not reasons).
+  - **Liveness:** S1-Build (15:16), S1-UniAdmit (15:14), S3-FieldConfig-EN (15:04), S3-FieldConfig-AE (15:01), S3-FieldConfig (14:58), S2-Build-UI (15:06 on Pilot #2539). No lane silent 90 minutes.
+  - **Needs Platform Admin:**
+    - **New, low priority, after the cutover: (79)** a possible generic-engine name for an aer table of course rows × qualification columns (UNSW's 65 × 35 table). Pending S1-Build's one-line confirm (300 §3).
+    - **Coming, not yet:** Flinders OET, 64 withdrawals with no replacement, after S1-Acceptance's PASS.
+    - Unchanged: (16) Macquarie chooser HTML, low priority; (56) the blind-test sign-in; (75) raw IELTS stage; (76) Notre Dame repeated-heading tables; (77) Federation course-page IELTS form; (78) aer draft preview route. No new PR names.
+Signed: COORD-S1
