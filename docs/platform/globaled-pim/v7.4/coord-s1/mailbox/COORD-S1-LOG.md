@@ -5019,3 +5019,10 @@ Signed: COORD-S1
 Signed: COORD-S1
 Finished: 27 Dec 2026, 22:53:24 AEDT · COORD-S1 mailbox run. Release 320 answers S1-Build's 22:31 dispatcher QUESTION with (B): step 2 switches `fee_schedule_block` only, inside Untether-Cutover, with six conditions (generic pointer table, no reader logic outside the container, old parser kept until the fee operation reads and writes live, every fee-schedule-etl proof covered first with #2569's three HOLDs, condition (6) on at least three universities, shared parts first); other families later, each sized when it opens; 319 §4 retire set in the fee release. S1-Acceptance told its step 2 review is the fee step only. 30 December now means the fee step (for the Platform Admin's eye, no action). 1 lesson. S1-Build alive (22:47). Needs Platform Admin unchanged. 0 values written; live data not queried. Records #6087 merged 20216ee2 and read back against main.
 Signed: COORD-S1
+
+- **27 Dec 2026, 22:58 AEDT · COORD-S1, Platform Admin chat, hourly update with the first look-ahead (audit A, the cutover).**
+  - **Found:** the fee step moves four lists, not every matched pair; a pointer by university would switch unproved lists; #2579's switch refuses a second step. Release **321**.
+  - **Answered:** S1-UniAdmit's nine labels (leave), the five and the ninth list of 93 to S1-Acceptance. **Approved under item 2:** Reader-LabelledNoscriptBlock, off the Platform Admin's list.
+  - **Corrected:** five, not four, Victoria vocational courses are not eligible for the award (INDIA-NEPAL-TEST-CASES.md). NZ-CANADA-PILOT step 26 recorded late, because the workspace was down at 22:00.
+  - **Test set:** 28 fees, 34 starts, unchanged at 22:00. Values written or withdrawn: 0.
+Signed: COORD-S1
