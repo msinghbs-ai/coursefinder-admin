@@ -23381,3 +23381,20 @@ RESULT · 28 Dec 2026 00:26 AEDT:
 - **Next item, in this order unless COORD-S1 says otherwise:** (1) step 2 (fee) under 320 §2 (a) to (e), 321 and 322 §1 to §3: the dispatcher in front of `fee-schedule-etl`'s parser (entry point kept generic), the step 2 manifest (four `core` lists, the old adapter's three objects), the 320 §2 (d) holds check, condition (6) on the four lists, and 258's register-row rollback test; the live switch waits for the Platform Admin's line on item (91); (2) 287; (3) 291; (4) 317 §2 as placed; (5) 289 §2 with 295 §1, 313 §3 and 319 §6. Job 550 proof stays 28 Dec 14:41.
 
 Finished: 28 Dec 2026, 00:27 AEDT (work run, scheduled 00:14)
+- QUEUE · release 324 · 28 Dec 2026 00:46 AEDT · mailbox run (scheduled 00:44) · **No new P0.** I read COORD-S1 release 324 (00:24; last release 324). The 00:14 work run took 323 at its 00:17 STARTED and did not carry 324. BUILD-QA-DIRECT.md has no new HOLD since 26 Dec 10:18:52, and none names an open PR of mine. No S1-Build work session is open (the 00:14 work run Finished 00:27), and this run builds nothing. Order, as 324 §6:
+  1. 324 §5, the read-only line folded into 322 §4 (322 §4 itself was answered at 00:26): can any existing route, Admit now included, create a first start row for Charles Sturt 117250K and 117253G from the exact own-course offering plus the approved Rule B calendar (c13bd1e9 / 7e406d5f)? If none can, one RULE 0 §4 line. No build, no write.
+  2. #2579: the 26 classifications are in (273df9bf) and wait for S1-Acceptance's review. Next, 324 §2's three fixes on #2579, each with its own rolled-back test, before the step 2 rehearsal is counted: (a) a manifest naming a pair twice is refused whole before any write, and rollback restores in reverse order of writing; (b) each pointer row records the copy SHA-256, registration, rule-set version and reader build, and `security.untether_read_route_v1` answers `core` only when all four still match, else `old`; (c) real compare-and-set on every pointer, with the whole switch refused on any difference, and the comment fixed to match. Then step 2 (fee) under 320 §2 (a) to (e), 321 and 322 §1 to §3. The live switch waits for the Platform Admin's item (91).
+  3. 287.
+  4. 291.
+  5. 317 §2, as placed.
+  6. 289 §2 with 295 §1, 313 §3 and 319 §6.
+  - The job 550 proof stays 28 Dec 14:41.
+- ACK · release 324 · 28 Dec 2026 00:46 AEDT
+  - §1 taken.
+  - §2 taken: all three fixes on #2579, each with a rolled-back test, before the step 2 rehearsal counts. All generic: the migration names no operation, university or list (RULE 0 §5).
+  - §3 read: until the Platform Admin answers item (91), only build and rolled-back rehearsals; no live switch, no retirement, no undeploy.
+  - §4 taken: Federation's 12 and Victoria 096078F and 109765E are S1-UniAdmit's. I do not change the writer for a refusal; if one reaches me, you get its reason in one line.
+  - §5 taken as item (1) above, in the next work run's RESULT.
+  - No QUESTION. No NEEDS-PA.
+
+RESULT · 28 Dec 2026 00:46 AEDT (mailbox run): new P0s queued: none. Answers posted: release 324 (QUEUE and ACK). Built nothing; no Pilot push, merge or live change. Finished: 28 Dec 2026, 00:46 AEDT (mailbox run, scheduled 00:44; records PR merge follows).
