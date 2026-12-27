@@ -5475,3 +5475,5 @@ STARTED 28 Dec 2026, 09:53:43 AEDT · restart · Verify the latest COORD-S1 deci
 RESTART LINE: James Cook University | exact 2027 fee or deadline; Swinburne scoped intake QA | JCU fees v19 older / intakes v21 current; Swinburne v32 draft only | 098159M 3cf5f186; Swinburne 90f678a1 and 61d886fb | JCU date year and trimester applicability unresolved; Swinburne v32 audience controls pass but click and fee-pattern design needs COORD-S1 and S1-Acceptance | check the Swinburne scope decision and test the next exact JCU first-party fee or deadline
 
 LESSON: Verify the signed audience on both positive and negative copies. A complete commencement date still needs its own applicable application deadline.
+
+STARTED 28 Dec 2026, 10:21:03 AEDT · restart · Recheck COORD-S1 decisions and advance the next eligible university field.
