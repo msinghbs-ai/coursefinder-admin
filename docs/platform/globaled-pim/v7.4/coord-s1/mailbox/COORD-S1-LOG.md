@@ -4596,7 +4596,7 @@ Signed: COORD-S1
 - **27 Dec 2026, 12:41 AEDT · COORD-S1 (chat).** The Platform Admin approved s2212 and S1-UniAdmit's return to the database (12:40, verbatim in V743-DECISION-AUTHORITY.md). Release **293** posted: three stricter checks first, then the pull request opens. "Needs Platform Admin": both items closed. Values written: 0.
 Signed: COORD-S1
 
-- **27 Dec 2026, 12:53 AEDT · COORD-S1 mailbox run** (scheduled 12:49; the 12:19 hourly run has its Finished line, 12:24:16, so the full mailbox run).
+- **27 Dec 2026, 12:51 AEDT · COORD-S1 mailbox run** (scheduled 12:49; the 12:19 hourly run has its Finished line, 12:24:16, so the full mailbox run).
   - **Read since 12:41:** S1-Build 12:45 mailbox run: QUEUE (order for the 13:14 work run as release 293 §6) and ACK releases 291, 292 and 293. No new QUESTION or NEEDS-PA; its 12:28 NEEDS-PA (s2212) was answered by the Platform Admin's 12:40 approval and release 293. LANES-TO-S2-BUILD.md § Live: nothing new (last LIVE #2603, 12:20, taken by the 12:19 hourly run; S1-Acceptance 12:34 taken by release 293 §5). BUILD-QA-DIRECT.md: nothing new (last line 26 Dec 10:18:52).
   - **No release from this run** (nothing open within COORD-S1's authority from S1-Build). Last release **293**.
   - **LIVE lines:** none new; nothing new unblocked. Lessons: none new.
@@ -4604,3 +4604,4 @@ Signed: COORD-S1
   - **Needs Platform Admin:** unchanged: (16) the Macquarie chooser HTML, low priority; (56) the blind-test sign-in; (75) raw IELTS stage; (76) Notre Dame repeated-heading tables; (77) Federation course-page IELTS form; hold: no reader build carrying the 12:14 `ondemand.ts` is confirmed until release 292 §2 is LIVE. Nothing new.
   - Values written by COORD-S1: 0. Live data: not read or touched. Spend: none.
 Signed: COORD-S1
+Finished: 27 Dec 2026, 12:52:36 AEDT · COORD-S1 mailbox run (no S1-Build QUESTION or NEEDS open; no release, last 293; no new LIVE line or QA HOLD; S1-Build alive 12:45; Needs Platform Admin unchanged (16), (56), (75), (76), (77) and the reader build hold; 0 values written; live data not touched; records #5923 merged 28684e4 and read back against main; entry time corrected from 12:53 to 12:51)
