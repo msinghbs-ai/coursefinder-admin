@@ -1,0 +1,60 @@
+section,page,tab,min,group,target,state,note
+Home,Dashboard,,Viewer,Home,Home,partly,Home is built on different figures; the old Dashboard lists stay in the old Admin
+Catalogue,Courses,Courses,Viewer,Catalogue,Courses,partly,"List, search and read-only detail; no filters, column picker or editing"
+Catalogue,Courses,Archived courses,Curator,Catalogue,Courses › Archived,none,
+Catalogue,Providers,Providers,Viewer,Catalogue,Providers,partly,"List, search and read-only detail; no filters or editing"
+Catalogue,Providers,Campuses,Viewer,Catalogue,Providers › Campuses,link,
+Catalogue,Providers,Logos & assets,Pipeline Operator,Catalogue,Providers › Logos,link,
+Catalogue,Providers,Archived,Curator,Catalogue,Providers › Archived,link,
+Catalogue,Provider contacts,,Viewer,Catalogue,Provider contacts,link,
+Catalogue,Scholarships,Scholarships,Viewer,Catalogue,Scholarships,partly,"List, search and read-only detail; no filters or editing"
+Catalogue,Scholarships,Coverage,Curator,Catalogue,Scholarships › Coverage,link,
+Catalogue,Scholarships,Finding & reading,Pipeline Operator,Catalogue,Scholarships › Finding & reading,link,
+Catalogue,Entry requirements,Provider entry matrix,Viewer,Catalogue,Entry requirements › Provider matrix,link,
+Catalogue,Entry requirements,Course entry requirements,Viewer,Catalogue,Entry requirements › By course,link,
+Catalogue,Entry requirements,"Sources, reads and holds",Viewer,Catalogue,Entry requirements › Sources and holds,link,
+Catalogue,Entry requirements,Resolution inspection,Viewer,Catalogue,Entry requirements › How a course resolves,link,
+Catalogue,Rankings & statistics,Overview,Viewer,Catalogue,Rankings & statistics › Overview,link,
+Catalogue,Rankings & statistics,Compare,Viewer,Catalogue,Rankings & statistics › Compare,link,
+Catalogue,Rankings & statistics,Datasets,Viewer,Catalogue,Rankings & statistics › Datasets,link,
+Catalogue,Destination data,Overview & editions,Curator,Catalogue,Destination data › Overview,link,
+Catalogue,Destination data,Localities & postcodes,Curator,Catalogue,Destination data › Localities,link,
+Catalogue,Destination data,City metrics & costs,Curator,Catalogue,Destination data › City costs,link,
+Catalogue,Destination data,Study rules,Curator,Catalogue,Destination data › Study rules,link,
+Catalogue,Destination data,Careers & outcomes,Curator,Catalogue,Destination data › Careers,link,
+Catalogue,Reference data,,Curator,Catalogue,Reference data,link,
+Sources,Registers,,Curator,Sources,Registers,link,
+Sources,University pages & captures,Saved copies,Curator,Sources,University pages & captures › Saved copies,link,
+Sources,University pages & captures,Course pages,Curator,Sources,University pages & captures › Course pages,link,
+Readers,Reader workbench,Reader workbench,PIM Operator,Readers,Reader workbench,none,Universities & mappings and Rules are earlier versions of parts of it
+Readers,Reader workbench,Universities,Curator,Readers,Reader workbench › Universities,broken,"Universities & mappings is built, but the read behind its list is not in the database"
+Readers,Reader workbench,Reader & gate maintenance,Pipeline Operator,Readers,Reader workbench › Maintenance,none,
+Admission,Layer 4 Review,Inbox,Curator,Admission,Layer 4 Review › Inbox,partly,Groups by cause with one batch decision; not the full inbox
+Admission,Layer 4 Review,Flags,Curator,Admission,Layer 4 Review › Flags,none,
+Admission,Data delivery,,Curator,Admission,Data delivery,none,
+Admission,Coverage & completeness,,Viewer,Admission,Coverage & completeness,partly,Maintenance & freshness and University funnel cover parts of it
+Admission,Human Edits & Periodic Audit,My Human Edits,Pipeline Operator,Admission,Human edits › Mine,link,
+Admission,Human Edits & Periodic Audit,All Human Edits (Admin Governance),Platform Admin,Admission,Human edits › All,link,
+Operations,Platform health,Health checks,Curator,Operations,Platform health › Checks,none,
+Operations,Platform health,Queues & yield,Curator,Operations,Platform health › Queues & yield,none,
+Operations,Platform health,Integration queue,PIM Operator,Operations,Platform health › Integration queue,none,Check whether it is still used before carrying it over
+Operations,Platform health,Storage & retention,Platform Admin,Operations,Platform health › Storage & retention,none,
+Operations,Platform health,Country & category completeness,Curator,Admission,Coverage & completeness › By country,none,"Joins the coverage page, so coverage has one home"
+Operations,Scheduled jobs,Automations,Pipeline Operator,Operations,Jobs › Automations,partly,Workflow & automations shows them; it does not control them
+Operations,Scheduled jobs,Jobs,Pipeline Operator,Operations,Jobs › History,broken,"Jobs, burst & spend is built, but the read behind it is not in the database"
+Operations,Scheduled jobs,Task manager,Pipeline Operator,Operations,Jobs › Task manager,none,
+Platform settings,Settings,Settings,Platform Admin,Platform settings,Settings,link,
+Platform settings,Settings,Engine control,Platform Admin,Platform settings,Settings › Engine control,link,
+Platform settings,Settings,Integrations,Platform Admin,Platform settings,Settings › Integrations,link,
+Platform settings,Settings,API usage,Pipeline Operator,Platform settings,Consumers & API,link,
+Platform settings,Settings,Backup & restore,Platform Admin,Platform settings,Settings › Backup & restore,link,
+Platform settings,Settings,Portal UI & Branding,Platform Admin,Portal,Portal settings & branding,works,"Draft, then publish with a reason"
+Platform settings,Models & services,Services & limits,Pipeline Operator,Platform settings,Models & services › Services & limits,link,
+Platform settings,Models & services,AI,Curator,Platform settings,Models & services › AI,link,
+Platform settings,Go-live checklist,,Platform Admin,Platform settings,Go-live checklist,link,
+Administration,Users & roles,Users & roles,Platform Admin,Access,Users & roles,broken,"Built, but the user service only accepts calls from the CourseFinder Admin address"
+Administration,Users & roles,Links & Email Templates,Platform Admin,Access,Sign-in & email,partly,Reads and saves work; the email copy and test go through the same blocked user service
+Guides,Guides,Platform guide,Viewer,Guides,Guides › Platform guide,link,
+Guides,Guides,Role guides,Viewer,Guides,Guides › By role,link,
+Guides,Guides,Platform Admin SOP,Curator,Guides,Guides › Platform Admin procedure,link,
+Guides,Guides,Operator SOP,Curator,Guides,Guides › Operator procedure,link,

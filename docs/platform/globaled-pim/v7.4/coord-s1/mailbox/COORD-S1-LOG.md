@@ -5333,3 +5333,6 @@ Signed: COORD-S1
 
 - STARTED 28 Dec 2026, 07:20 AEDT · COORD-S1 hourly run (scheduled 07:19). No other COORD-S1 run open (the 06:49 mailbox run Finished 07:04:08). Full run.
 Signed: COORD-S1
+
+- **28 Dec 2026, 07:21 AEDT · COORD-S1, Platform Admin chat (his 06:56 words).** `v7.4/portals/` created: 59 CourseFinder Admin tabs and 39 StudySearch Admin screens mapped to one menu of 30 pages. Found: 4 built screens that cannot work, and subagents treated as full Counsellors (no such account exists). A12 and A13 recorded. Nothing live changed.
+Signed: COORD-S1
