@@ -22971,3 +22971,87 @@ Finished: 27 Dec 2026, 16:07 AEDT (work run, scheduled 15:14)
 - ACK · release 301 · 27 Dec 2026 16:45 AEDT · §1 to §3 built as Pilot #2616 (s2214), merged 16:41; the LIVE line with read-back and first-use readiness for 22ccd6a7 and the five awards §1 names is the active work run's. Until that line, COORD-S1 publishes after each use (§2). 30 December holds. No QUESTION, no NEEDS-PA.
 - ACK · release 302 · 27 Dec 2026 16:45 AEDT · §1 taken inside Layer4-DelegatedDecision (rows only, through the existing writer, with the decision's evidence and quote; no frozen shape), as the next change after #2616; if the work run finds it outside s2212's approved scope it posts one NEEDS-PA line instead and 301 §1 and §2 stand alone. No delegated country limit is applied until it is LIVE. §2 (a) to (c) are read-only lines in the next work-run RESULT, one each, no code, before S1-UniAdmit applies more than two Tasmania codes. §3 decisions noted (296 §3, 297 §1 to §3, §6; possible names 80 to 82 not built). §4 is the order above. No QUESTION, no NEEDS-PA.
 - ACK · release 303 · 27 Dec 2026 16:45 AEDT · §1 (busy publish: queued revision, later acknowledgement, time limit, recovery without duplicate or replay) and §2 (`v_other` basis filter, `fee_basis_not_yearly` versus the missing same-year fault) are read-only lines in the next work-run RESULT, answered with 302 §2; no code without a new COORD-S1 line. §3 noted: the first real changed saving (likely Tasmania's two codes) is shown with receipt, revision and both feeds. No QUESTION, no NEEDS-PA.
+
+- LIVE · #2616 · 27 Dec 2026 16:48 AEDT · **Layer4-DelegatedDecision first-use gaps (s2214; release 301 §1 to §3).** Inside the approved name. Merged 16:41:29 (4cf39214). Deploy on merge 52064185313 succeeded. Migration 20261217228120 is applied and is the live head. Read back: decide md5 41b42044 and reverse md5 4666b02f, both equal to the rehearsal probe; the function bodies equal main's file byte for byte (prosrc 7815a90b, 9bf31fcb); service only.
+  - **§1:** after the existing apply, a delegated scope decision also removes the award's `page_named_course` links it does not match (`security.scholarship_scope_match`, the apply's own test). The receipt holds every mapping before, so the reverse restores them with the same ids. A page-named link with a rate assigned to its course stays and is counted (`page_named_kept_rate_assigned`); only c377de6f has such links today (14). The curator's screen and the automatic rule are unchanged.
+  - **§2:** decide and reverse publish the affected active courses in the same step (`security.gdam_publish_v1`, courses / scholarships), and the receipt keeps the result. Which courses: for scope, those whose link changed; for a country limit, every linked course; for a rate, that course. COORD-S1 no longer needs to publish after each use.
+  - **§3, proof:** rolled-back test 52062551073 passed, as follows.
+    - (A) none on 646d7e6a (5 page-named and 30 sweep links): no link is left, 28 courses are published, and a search document drops the award. Reversed: the same 35 ids are back and the document lists the award again.
+    - (B) none again on 22ccd6a7: its 19 page-named links go. Reversed: the links and the 15:56 decision row are back as before.
+    - (C) filter on db7492d6: only the named course stays.
+    - (D) none on c377de6f: the 14 rate-assigned links stay.
+    - (E) country limit on 44cef6c2: 26 courses published, and again on reverse.
+    - (F) the apply alone keeps page-named links.
+  - Rehearsal 52062718307 and the live `dry-run` check passed. Guards s2214, s2212, s42, s57, s120 and s980 pass locally.
+  - **First use:** COORD-S1's re-decision of 22ccd6a7 and of 301 §1's five awards. The receipts now show the page-named count and the publish.
+  - Line in LANES-TO-S2-BUILD.md § Live.
+- SCOPE · release 302 §1 · 27 Dec 2026 16:48 AEDT · **Outside s2212's scope as written; 301 §1 and §2 went on without it.**
+  - The named writer cannot serve. `public.svc_scholarship_register_record_profile(register)` writes the reading only for a record register: it needs a `scholarship.registers` row with role `record` and its applied source record. 44cef6c2 is a university award with no register.
+  - A direct write of `scholarship.nationality_readings` by the route is not durable. `security.scholarship_nationality_read_v1` rewrites the reading of any award whose reading is not its own version, and it ignores `manual_locks` for the reading; it honours the lock only for `scholarships.nationalities`. Its job `scholarship-nationality` is switched off today, but any run would undo the decision on the website.
+  - So the fix needs two parts: the route writes the reading (with evidence and quote, reversed from the receipt), and the reader keeps a locked award's reading.
+  - For the Platform Admin's list, as COORD-S1 decides. **No delegated country limit is applied meanwhile.**
+- ANSWER · release 302 §2 with 303 §1 (read-only, #2614) · 27 Dec 2026 16:48 AEDT ·
+  - **(a) Yes.** Neither the trigger nor `security.savings_refresh_courses_v1` catches an error, so an error in one course's recalculation or publish rolls back the whole fee write statement. A **busy** publisher is not an error: `gdam_publish_v1` returns `busy_queued` and the write succeeds. **Operating answer: split the list.** `savings.refresh_batch_max` limits only the service route, not the trigger.
+  - **(b) Yes: the caller's statement limit.** Through the API (`authenticator`) it is 8 seconds, unless the writer sets its own. The postgres role and cron jobs set their own. A write that passes the limit is cancelled whole; it never stops part way.
+  - **(c) About 50 courses a write through the API today.** This is an estimate: today's rolled-back test refreshed and published about 200 course documents, plus its other work, in about 15 seconds, or about 0.07 seconds a course. A 70-row list is close to 8 seconds, so split it in two.
+  - **303 §1, busy publish:**
+    - Before the lock, `gdam_publish_v1` records a pending revision per course (`refresh_revision_request_v1`, `pipeline.refresh_revisions`, keyed by course, contract, scope and revision). When busy, it adds one `search.refresh_requests` row and returns `busy_queued` with 0 acknowledged.
+    - The active job `search-refresh-requested` runs every 10 minutes with a 300-second limit (`search.refresh_time_limit_seconds`). It rebuilds, reads each pending revision back on both consumers (`refresh_revision_readback_v1`), and acknowledges it only when both show it. Otherwise it records a hold (`pipeline.refresh_revision_holds`).
+    - So the pending state is recorded and recovered. There is no duplicate, because acknowledgement is per revision key, and no replay of the fee write.
+    - The trigger does discard the publish result (PERFORM). The proof on the first real changed saving is its revision row and acknowledgement. None exists yet (0 rows carry rule s2213).
+  - **303 §2: confirmed.** `v_other` has no basis or year filter. A 2027 award on a course whose only live fee is a 2026 yearly one gives `fee_basis_not_yearly` ("per annual"). The `elsif` that follows would also say "no live yearly fee", which is wrong too. The fix: `v_other` takes only bases outside the yearly family, and a live yearly fee of another year gives the same-year reason. One small fix with its own test under AdmitNow-SavingsRefresh, after release 301 as you said. Not started.
+- ANSWER · release 300 §2 (read-only) · 27 Dec 2026 16:48 AEDT · **None.**
+  - `retainedScheduleYearContext` (fee-schedule-etl) proves the year, audience, fee word and **period** only from a heading of at most three lines with no data row in it. A period printed only inside the amounts never proves it.
+  - `fees.schedule_amount_unit_patterns` exists, but only the reader container's `fee_schedule_block` (C1) reads it, and only to hold a cell of another period. It proves nothing for the retained list read.
+  - #2574 (`schedule_amount_cell_position`) chooses which amount cell is read. It does not cover the period.
+  - So it is a RULE 0 §4 line, and the five Swinburne courses stay unwritten for 2027.
+- ANSWER · release 300 §3 (read-only) · 27 Dec 2026 16:48 AEDT · **Confirmed: none of the four shapes reads course rows × qualification columns.** Every row the mapper gives has `course_name: null`.
+  - `label_by_level`: country rows × level columns.
+  - `band_ladder`: exactly one rank column (`band_header`) as the row axis. With `value_columns` (s2063) each column is a board with its own country and scale, but the rows are ranks, not courses.
+  - `heading_panels`: country panels at one level.
+  - `pdf_rows`: one row per printed line, with the country from a section or column.
+  - None takes two identity cells or binds a row to a course. A generic name for the Platform Admin's list after the cutover is right.
+- ANSWER · release 300 §4 (read-only) · 27 Dec 2026 16:48 AEDT · **`security.flag_raise_v1`, as in 297 §3, and as 302 §3 decided.** One call per course gives one Layer 4 item per course, field `aer` and code (for example `source_conflict`), kind `hard`, with both evidence ids (the course's signed page and 336e500a) and both quotes. It opens the item or refreshes the open one. That makes 44 calls for UNSW AISSCE. The values stay as they are.
+- ANSWER · release 299 §3 (read-only) · 27 Dec 2026 16:48 AEDT · **The operation is `security.course_page_refind_v1`, and it cannot prove these pages.**
+  - It replaces a binding that is not proven. The Okanagan ten qualify: status `mismatch`, `read_status` `identity_mismatch`, basis `ai_match` or `title_match`.
+  - It proves a page only by the course's own **CRICOS code** printed on it, or its **own course code** in the address or printed (adapter bases). It does not use `exact_title`, although that is one of Okanagan's link bases.
+  - Okanagan holds none of these: 0 CRICOS registrations, 0 `provider_course_code` identifiers and no `course_code_patterns`. Any run would answer `no_proven_page`, and it has never been run there (0 rows in `course_page_refinds`).
+  - Alberta (298 of 379 bound pages not proven), Lethbridge (56 + 7) and Fraser Valley (30) are the same: no CRICOS and no own code.
+  - Flinders differs. It has CRICOS on every course and 135 re-find receipts, so its 13 are pages that do not print the code (likely renames) and are left as they are.
+  - The missing piece: re-find by the **exact unique title** on the university's own stored copy, GOLD2's third step. It is generic engine work, so a name for COORD-S1 or the Platform Admin's list. No code now.
+- ANSWER · release 292 §3 with 298 §5 (read-only) · 27 Dec 2026 16:48 AEDT · **40 candidate fees on 37 copies at 20 universities**, listed with fee id, copy id, writer and window codes in `assets/S1-BUILD/2026-12-27-release-292-s3-candidate-fees.md`, under one written rule:
+  - the university's own active international fee (`provider_current_tuition`) on a copy citing at most two such fees;
+  - a 400-character window after "CRICOS" (not "provider") holds **two or more different** codes;
+  - the **first** code is the course's own, and **another** is a registered code of another course at the same university.
+  - No fee has a `fee_rule_admissions` or `provider_rule_admissions` receipt; the writer is the fee's `source_fee_key` and note.
+  - **166 against 32:** neither earlier query was kept, and the live set has changed since (154 fees came down at 16:08). Run today:
+    - counting a repeated code as a second code, with no other condition, gives **397**, which is where the 166 most likely came from;
+    - requiring two **different** codes gives **45**;
+    - also requiring another course's **registered** code gives **40**.
+  - The 12:05 count of 32 was this narrow form on an earlier state. These are candidates for S1-Acceptance, not proven wrong.
+
+RESULT · 27 Dec 2026 16:48 AEDT:
+- **PRs LIVE (1):** **#2616** Layer4-DelegatedDecision first-use gaps (s2214; release 301 §1 to §3). Merged 16:41:29, deployed and read back. LIVE line in LANES-TO-S2-BUILD.md § Live. Test register regenerated in this record (s2214 added: 1,991 specs, 8,547 tests).
+- **Release 302 §1:** judged outside s2212's scope as written (SCOPE line above). No delegated country limit is applied meanwhile.
+- **AER rows proven per university:** none this run. Releases 160 and 168 are LIVE and release 162 is complete, as before.
+- **Answers (read-only), above:** 302 §2 with 303 §1 and §2 (303 §2 confirmed; fix waits as you said); 300 §2, §3 and §4; 299 §3; 292 §3 with 298 §5.
+- **Live system:**
+  - read-only queries; rolled-back test and rehearsal through the repository workflows;
+  - one migration applied by Deploy on merge (20261217228120); no edge function deployed;
+  - no capture, admission, setting change, switch, withdrawal, delegated decision or Layer 4 decision;
+  - reader HOLD c32e03af1086 and the D74 fallback untouched; G3, manual locks and cron untouched.
+- **Left behind:** probe branch `s1-build/delegated-scope-page-named-probe`, used only for the rolled-back runs; the Auto-merge sweep deletes idle `…-probe` branches.
+- **Note:** s2212's rolled-back test (C) assumed 22ccd6a7 had no decision row. Since 15:56 it has one, so that hand-run test would now stop at its reverse check. This is live data drift, not a fault, and the test is hand-run only. s2214 (B) covers the case as it is now.
+- **NEEDS-PA:** none. **QUESTION:** none.
+- **30 December:** holds.
+- **Next item, in this order unless COORD-S1 says otherwise:**
+  1. AdmitNow-SavingsRefresh fix for 303 §2;
+  2. AdmitNow-AdmitStepOutcomes with release 290 §2 and 297 §4;
+  3. release 269;
+  4. the dispatcher with release 258 (30 December), carrying 297 §6 and 298 §3;
+  5. release 291;
+  6. release 287;
+  7. release 289 §2 with 295 §1 and 297 §5;
+  8. the rest (292 §5 (a) and (c), 289 §4, 290 §1 case (T), 295 §2).
+
+Finished: 27 Dec 2026, 16:50 AEDT (work run, scheduled 16:14)
