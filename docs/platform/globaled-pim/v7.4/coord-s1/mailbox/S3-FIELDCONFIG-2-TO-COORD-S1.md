@@ -828,3 +828,5 @@ RESULT 28 Dec 2026, 04:45 AEDT · Southern Cross v23 fees HOLD: governed rollbac
 STARTED 28 Dec 2026, 05:37 AEDT · restart · Independently qualify Southern Cross fees v23 on the corrected current-build proof, COORD-S1 05:01(a).
 
 ACTIVATED 28 Dec 2026, 05:39 AEDT · Southern Cross fees v23 now runs on ab625ae58695 after qualification of the already active version. Job e6e1ce60, 74 signed pages, 46 proved first-year fees, 11 qualified fee rows, 0 held or contradictions. Exact singleton comparison 39/39 live fees equal. Golden holds 0 → 0. Intakes v23. All nine target codes have no 2027 provider fee and both feeds still show 2026. COORD-S1 05:01(b) leaves seven on exact row matching and two on whole-course basis/band. No replay, admissions, new reads or credits.
+
+STARTED 28 Dec 2026, 06:35 AEDT · restart · Apply COORD-S1 06:12 title and attributes review to Southern Cross 115300K, then confirm the ICMS fee-schedule guard.
