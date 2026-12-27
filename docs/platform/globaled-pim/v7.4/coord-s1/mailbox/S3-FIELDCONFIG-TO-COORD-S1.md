@@ -5447,3 +5447,5 @@ RESTART LINE: James Cook University | 2027 deadlines, fees and intakes | fees v1
 
 LESSON: Prove each regional deadline within its own term and applicant group. A single deadline value on the intake cannot preserve different source dates for different applicants. Distinguish a ban on student-visa study from a ban on all international study. A live exclusion regex match must also affect the reader output before any availability outcome is written.
 Finished: 28 Dec 2026, 08:31:27 AEDT
+
+STARTED 28 Dec 2026, 08:51:05 AEDT · restart · Read COORD-S1 and verify JCU Business–Law and the next exact field gap.
