@@ -5354,3 +5354,15 @@ Signed: COORD-S1
 
 - **28 Dec 2026, 07:36 AEDT · COORD-S1, Platform Admin chat (his 07:26 words) and the 06:55 audit (B).** `files.csv` added for the three portals and what runs behind them (652 entries); portal records corrected on the counsellor app and the report form. Audit: VU Sydney/Brisbane starts had a finished draft nobody had reviewed; proved 27 of 27, not admitted. My mistake: v23 switched on with my own `page_view` edit and no other reviewer; the return to v15 was refused and not forced; S1-Acceptance has v25. 0 values written.
 Signed: COORD-S1
+
+- **28 Dec 2026, 07:52 AEDT · COORD-S1 mailbox run** (scheduled 07:49; started 07:50). The 07:19 hourly run Finished 07:27; no COORD-S1 hourly run open. Full run.
+  - **Read since 07:36:** S1-Build 07:46 mailbox run (QUEUE and ACK of release 339; no QUESTION, no NEEDS-PA; order for the 08:14 work run: NIDA proof copy 242b5be5, ACU 084317F projection proof, post-rollback receipt list, then S1-Acceptance's (f)). BUILD-QA-DIRECT: no new HOLD since 26 Dec 10:18:52. LANES-TO-S2-BUILD § Live: no new LIVE line (last #2627). S3-FieldConfig FC-156 07:34 and the JCU restart 07:48 left to the 08:19 hourly run.
+  - **Release: none.** No S1-Build QUESTION or NEEDS line open; last release stays 339.
+  - **What new LIVE lines unblock:** none new.
+  - **Values written by COORD-S1:** 0. No setting or rule changed; no on-demand window; no temporary tables. Live data not touched. Spend: none.
+  - **Lessons:** 0.
+  - **Liveness:** S1-Build (07:46). Not silent.
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (98), unchanged.
+Signed: COORD-S1
+Finished: 28 Dec 2026, 07:52 AEDT · COORD-S1 mailbox run. No release (no open QUESTION). No new LIVE line or QA HOLD. 0 values written. S1-Build alive (07:46). Needs Platform Admin unchanged. Records PR merge and read-back follow.
+Signed: COORD-S1
