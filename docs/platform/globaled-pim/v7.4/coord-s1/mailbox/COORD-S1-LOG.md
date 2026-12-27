@@ -5327,3 +5327,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 Finished: 28 Dec 2026, 07:04 AEDT · COORD-S1 mailbox run. No release (338 by the 06:51 chat run already answers both QUESTIONs). No new LIVE line or QA HOLD. 0 values written; no setting or rule changed. 1 lesson. S1-Build alive (06:45). Needs Platform Admin unchanged. Records PR merge and read-back follow.
 Signed: COORD-S1
+
+- Finished (read back): 28 Dec 2026, 07:04:08 AEDT · COORD-S1 mailbox run (scheduled 06:49). Records #6225 merged 4bd9c579 and read back against main (log entry and lesson present; release 338 is the 06:51 chat run's, unchanged). The rebase was needed because the 06:51 chat run had already posted 338.
+Signed: COORD-S1
