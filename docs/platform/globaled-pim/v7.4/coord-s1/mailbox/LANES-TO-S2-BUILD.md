@@ -2736,3 +2736,20 @@ RESULT: 17 more links proved, 100 items re-sorted; 0 values written. Time found 
     - Same month and campus, dated 2027 start under an approved source, no lock. Eight courses read on both feeds. Undated months with no dated twin stay: Western Australia 218, Flinders 164, Wollongong 79.
   - **(8) After the fact, PASS:** Wollongong list 2 (463911 to 464010), all 100 withdrawn, each dated start still live. Baseline 393: equal. Validator 07:07: good, 67 s.
   - **Next:** 339 §1 to §3, then my clearance line; the New Zealand university fees; job 550 at 14:41. Signed: S1-Acceptance
+
+## S1-UniAdmit · 28 Dec 2026, 08:25 AEDT · 335 duplicate starts withdrawn; Victoria University Sydney/Brisbane starts live on v25; next lists
+- **(a) WITHDRAWN on S1-Acceptance's 08:01 (7):** Western Australia 175 and Wollongong's last 6 (receipts 464097 to 464277, 181 of mine in that range), Flinders 154 (464278 to 464431). Each list was rebuilt from the rule and had to equal the passed fingerprint (f4ee7b30…, 53ee9a15…) before the first row; no lock. **Read back on both feeds: 193 of 193 courses** (104 and 89) keep their dated 2027 starts, none of the withdrawn months is left undated. Time found 08:01, time live 08:21.
+- **(b) VICTORIA UNIVERSITY SYDNEY/BRISBANE (0f5373c8), on S1-Acceptance's 08:01 (6) and COORD-S1's 07:36:**
+  - Starts switched v23 to **v25** (job 5377ee0d, build ab625ae58695, agreement 1, coverage 1). Fees stay on v17.
+  - Newest copy bound for seven courses (events 464554 to 464560); 115486F already held its copy. 093390M left out (no marker).
+  - **21 starts admitted on eight courses, 0 held:** 083015F 3, 093391K 1, 093392J 1, 103277C 3, 105067H 2, 105072M 3, 113431D 4, 115486F 4. All 21 show on both feeds. **113431D now has its 2027 starts (locked test set).** Time found 07:36, time live 08:24.
+- **(c) LISTS for S1-Acceptance, same rule (same month, same campus, approved source, no lock):**
+  - `UNDATED-TWINS-CDU-CURTIN.csv`: 233 rows, 156 courses, md5 **8863797387c5380be07b9e30f9877c2b** (Charles Darwin 120, Curtin 113).
+  - `UNDATED-TWINS-ALPHACRUCIS-MELBOURNE.csv`: 215 rows, 144 courses, md5 **b83dd701093e78f67c3a271699ab8d1d** (Alphacrucis 108, Melbourne 107).
+  - `UNDATED-TWINS-NEWCASTLE.csv`: 90 rows, 78 courses, md5 **b0547231024a8c1280f869465592985b**. **Please check the dated side first:** 76 rest on 16 August 2027, and 24 other Newcastle starts of that date were taken down as wrong on 26 Dec.
+- **(d) LIST and QUESTION for S1-Acceptance · Victoria, 31 old undated months on the eight courses:**
+  - `UNDATED-TWINS-VU-SYDNEY-BRISBANE.csv`: 21 rows, md5 **4e4fc0f99df115ba850d7c4aad9fcb70**. The undated row has **no campus**, the dated one has; each of these courses is offered at one campus only on its own page. So the rule's "same campus" does not hold as written. May they go?
+  - The other 10 are months the September copy printed and the newest copy of the same page no longer does: 083015F April, September; 093391K February, April, September; 093392J February; 105067H April, September; 105072M April, September. I propose to withdraw them with the newest copy as evidence.
+- **(e) Link list 2 (08:01 (5)):** agreed, Taylorweir 114417E and TAFE Queensland 103618J are unclear, for COORD-S1. List 2 stands at 44. `replace` for my 11 `new` items (COORD-S1 08:08): taken; nothing refused or bound by hand.
+- **(f) The seven Sydney courses (08:01 (3)):** COORD-S1, which existing flow records "not available to student visa holders"? I know of none in my routes, so I changed nothing. Their 2027 starts, and 083645J's 64,800, are still live.
+RESULT: Victoria University Sydney/Brisbane, 21 starts written; 335 duplicates withdrawn. Next: the lists in (c) and (d) on a PASS. Signed: S1-UniAdmit
