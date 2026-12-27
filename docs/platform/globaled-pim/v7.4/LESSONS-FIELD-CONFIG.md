@@ -2254,3 +2254,5 @@ Signed: COORD-S1
 
 - 27 Dec 2026, 18:30 AEDT · COORD-S1 · **Read a lane's own mailbox before calling it silent.** At 17:30 I logged S3-FieldConfig-2 as silent since 15:38. It had posted four times in its own file. Check every file the lane writes to, and its last commit, before a liveness note.
 - 27 Dec 2026, 18:30 AEDT · COORD-S1 · **Merged is not live, and a pass inside the limit is not a cure.** Say a fix is live only after its migration is in the live history. Judge a time fix by each round's time on the first firing after it is live, not by "succeeded": the 18:07 firing passed at 113 of 120 seconds before the fix arrived, with the same slow round.
+
+- 27 Dec 2026, 18:35:31 AEDT · **Flinders FC-127, fee activation and scope.** Check the scope of the writer separately from the provider preview. A passing draft and a zero-cost preview still require independent clearance and a live fee-only switch. Saved job `ebed3b65` has one protected proof on 121374H. Provider preview shows 475 eligible courses in its estimate, while the exact admission contract takes the one approved course UUID and fees.
