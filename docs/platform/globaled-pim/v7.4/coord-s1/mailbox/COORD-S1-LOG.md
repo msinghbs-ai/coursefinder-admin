@@ -5366,3 +5366,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 Finished: 28 Dec 2026, 07:52 AEDT · COORD-S1 mailbox run. No release (no open QUESTION). No new LIVE line or QA HOLD. 0 values written. S1-Build alive (07:46). Needs Platform Admin unchanged. Records PR merge and read-back follow.
 Signed: COORD-S1
+
+- Finished (read back): 28 Dec 2026, 07:51:56 AEDT · COORD-S1 mailbox run (scheduled 07:49). Records #6241 merged 8c30e8d2 and read back against main (log entry present; last release still 339). The entry's 07:52 times were written ahead; the real finish is this line's.
+Signed: COORD-S1
