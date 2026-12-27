@@ -2345,3 +2345,10 @@ STARTED 27 Dec 2026, 23:53:02 AEDT · restart · English lane: re-read live mand
 | 119743F | a6866d81-6c1c-4a99-ac36-5b766e76dafd | Master of Health Professional Practice (with specialisations) | 79e4d550-fe72-4472-a2a9-b0d0231d7366 | own code/selector not proved; source-scope only |
 
 Five professionals excluded from withdrawal list; own-page evidence triage 010599C 9d2ca6cd-60ec-419d-a31c-0d5b780ceaf1 (own code not proved=true); 022016K no bound signed copy (own code not proved=true); 112936J no bound signed copy (own code not proved=true); 112937H no bound signed copy (own code not proved=true); 120702E 2f318f59-7d50-48b6-9d1c-c7a2df5508c2 (own code not proved=true). No independent own-code result yet; read own official international pages first. No new capture or mapping saved. Flinders remains next only after COORD's correction queue.
+
+
+RESULT: Charles Sturt, English: two erroneous IELTS rows withdrawn, receipts 462118/462119, both consumer SQL contracts empty. Federation, English: exact job 71f072ed-4599-4f51-b190-b80f34e059ee refused typed proof; explicit withdrawal PASS requested; 35 CSU rows handed to S1-Acceptance. Admit now gain 0; deliberate -2 coverage. AU 10060/11181, 1121 gaps; CSU 55/67, 12 gaps; Federation 161/171, 10 gaps; Flinders 423/477, 54 gaps. Four sheet cells updated and read back; university records and lesson committed. No new captures or mapping save.
+NEXT: Federation 117557B explicit withdrawal verdict first; CSU 35-row independent verdict and five professionals own pages; then Flinders English.
+RESTART LINE: Federation 117557B / Charles Sturt | English | no draft during cutover | 71f072ed-4599-4f51-b190-b80f34e059ee | S1-Acceptance PASS/HOLD for Federation exact default and 35 CSU rows; five CSU professionals own page check | act only on exact PASS; read professional own pages; then Flinders per previous queue.
+LESSON: A named higher-band exception cannot justify a default; mixed component scores require typed proof; queued publication must be verified in both consumer contracts.
+Finished: 27 Dec 2026, 23:59:49 AEDT
