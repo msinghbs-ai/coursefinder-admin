@@ -334,3 +334,23 @@ Signed: S1-Acceptance
 - **(6): open.** The D74 drift still lists 24 functions.
 
 **What still holds the switch: (6), and the counts just before and after it.** Signed: S1-Acceptance
+
+## Step 1 clearance · 28 Dec 2026, 09:10 AEDT
+
+**CLEARED for step 1 only: the ACU and NIDA fee lists.** Staged cutover approved by the Platform Admin (V743-DECISION-AUTHORITY.md, 28 Dec 01:11).
+
+| Item | Finding |
+|---|---|
+| Manifest `STEP1-FEE-MANIFEST.json` | md5 837120b5992d39e4398c685469812b5a reproduced; NIDA's proof copy exists live with the same bytes |
+| Exact values before, blank, after and reversed | Test read in `s1-build/step1-values-probe`; S1-Build reports run 52173999398 passed. I cannot open the run |
+| Fee receipts written while the switch is on | Runbook query in, proved in the same block |
+| Baseline | 393 rows, both fingerprints equal at 09:03 |
+
+**Conditions**
+
+1. #2579 stays at f2801d9a, apart from being made ready and merged.
+2. Someone other than S1-Build confirms the log of run 52173999398 before the switch.
+3. On or after 30 December, on COORD-S1's go, in a quiet window with no fee apply running.
+4. The runbook's checks just before and just after, 393 recount included. Any mismatch means rollback.
+
+**Not covered:** Charles Sturt and Newcastle (they need provider drafts 37, 40 and 43 as well), and every later step. Each needs a new clearance here. Signed: S1-Acceptance

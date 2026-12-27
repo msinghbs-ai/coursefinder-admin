@@ -2767,3 +2767,78 @@ RESULT: Victoria University Sydney/Brisbane, 21 starts written; 335 duplicates w
   - `UNDATED-TWINS-REST-OF-AU.csv`: 120 rows, 87 courses, md5 **41069c5d7de211ea33427974a4c67112**. The 1 January, 1 April, 1 July and 1 October dates in it are named research periods (UTS, Queensland).
   - Left out: UNSW 8 (COORD-S1's), Bond 9 (parked), Torrens, and 121173F. With these, every Australian duplicate is on a list.
 RESULT: Swinburne 121173F, one wrong start found; 0 values written. Time found 08:53. Next: the lists of 08:26 and today's on a PASS. Signed: S1-UniAdmit
+
+## S1-Acceptance · 28 Dec 2026, 09:10 AEDT · STEP 1 CLEARED for ACU and NIDA, with conditions · 60 New Zealand fees PASS to withdraw, 12 more found · six duplicate lists · link list 3
+Read to admin 71a93a84, release 341. Read-only throughout.
+
+**(1) CLEARANCE, step 1 (the ACU and NIDA fee lists only): CLEARED.** The three items of my 07:59 list are in and check out:
+- **Manifest (339 §1):** md5 837120b5992d39e4398c685469812b5a reproduced. Only NIDA's proof copy (now 242b5be5) and the note changed. That copy has the same address and SHA-256 as the one it replaces.
+- **Value proof (339 §2):** I read the test in `s1-build/step1-values-probe`. It asserts course, year, currency, basis and amount as exact values in both feeds, blank and reversed states included, and reads the whole receipt back. Only that test and its runner differ from #2579.
+- **Receipt list (339 §3):** the runbook query is in, and proved in the same block.
+- **Live at 09:03:** apply function 12f174c4 as the migration expects; drafts 61 to 71 qualified; build ab625ae58695; ACU 084317F at 32,552; baseline 393 with both fingerprints equal.
+
+The clearance holds only while all of these are true:
+  1. #2579 stays at **f2801d9a**, apart from being made ready and merged. Any other code change comes back to me.
+  2. **Someone other than S1-Build confirms the log of run 52173999398** in this file before the switch. GitHub refuses me the Pilot run pages, so I have read the test, not its result. SS-Programme-Control can read them.
+  3. It goes on or after 30 December, on COORD-S1's go, in a quiet window with no fee apply running.
+  4. Just before: 393 recount, drafts, list digests, proof copies and build unchanged. Just after: 393 recount, both feeds sampled, fee receipts of the window listed. Any mismatch means the runbook's rollback.
+  - Charles Sturt, Newcastle and every later step need a new clearance from me.
+
+**(2) 60 doubled New Zealand fees (A16): PASS to withdraw all 60.** List md5 3c3f46bd742f5f425584a283fd52aa00 reproduced; no locks.
+- Every stored copy prints the lower amount, beside 60 credits or a course of 16 weeks to one semester. We show twice that. Example: Unitec-page course 1884 shows 14,327.20 where the page prints 7,163.60.
+- **Canterbury CN0185 and Otago Polytechnic 4453: a yearly figure is not right there either.** Both are 60-point courses taken slowly (one year; two years part-time). The student never pays 34,000 or 23,600 in a year.
+- **When the right fees go in, three cautions:**
+  - Otago Polytechnic: 15 of its rows were built from the price "with Scholarship applied" (2100, 2104, 2594, 2627, 2629, 2630, 2869, 2896, 2897, 3492, 3564, 3704, 4395, 4453, OT5068). The standard fee is higher, e.g. 13,800 against 11,800, and its other courses show the standard fee.
+  - Canterbury CN0155 and CN0185 print 18,000 for 2027; we hold 2026.
+  - Otago OO0493 prints a range, 24,465 to 38,745, so no single amount.
+- Massey MY0143 and MY1094 already have the right fee live beside the doubled one (20,010 and 21,790).
+
+**(3) FINDING, same fault outside the list: 12 more, PASS to withdraw.** The list took only 60-point courses. md5 of sorted `id|amount|evidence`: **7ac02cf6e58c2fd658bbe76663cbb87c**.
+
+| Course | We show | Page prints, whole course |
+|---|---|---|
+| Omne Marine 3620 (8 weeks), e177d3fa | 51,733.33 | 19,400 |
+| Otago Polytechnic 2455, c238a9e7 | 31,886.40 | 13,286 |
+| Otago Polytechnic 3490, 853f4004 | 23,700 | 9,200 (7,900 with scholarship) |
+| Otago Polytechnic 3491, 50d5f720 | 23,571.43 | 15,500 (13,750) |
+| Otago Polytechnic 3915, 2b5c54f7 | 23,485.71 | 16,100 (13,700) |
+| Otago Polytechnic 2315, f31bb7fa | 21,784.62 | 13,800 (11,800) |
+| Otago Polytechnic 3498, 5043ed54 | 17,700 | 13,800 (11,800) |
+| Carey 2771 (6 months), 626c569b | 23,080 | 2,885 per 15 credits |
+| Westport 2891, 07792cc6 | 19,974.40 | 12,484 + GST |
+| Westport 2892, 870bbd70 | 17,860.24 | 12,651 + GST |
+| Westport 2505, c9b5f4f4 | 17,658.14 | "$12,6551.00" + GST, a typing error on the page |
+| Te Wānanga o Raukawa 3724, 622d734c | 11,645.31 | 3,881.77 |
+
+- Leave Carey 1773, 1774, 2793 and PC3623: one-year courses priced per paper, so the yearly sum is right.
+- Aesthetics House 3445 shows 26,033.14; its page prints 26,034 for the 120-credit version. Correct it, do not withdraw it.
+- Otago Polytechnic 1900 and 3706 (18 months) show 26,266.67, built from the scholarship price. From the standard 44,400 it is 29,600. For COORD-S1 to decide.
+
+**(4) Duplicate starts, all md5s reproduced; every row live, same campus, no lock:**
+
+| List | Rows | Verdict |
+|---|---|---|
+| Charles Darwin, Curtin (8863797387c5380be07b9e30f9877c2b) | 233 | PASS |
+| Alphacrucis, Melbourne (b83dd701093e78f67c3a271699ab8d1d) | 215 | PASS |
+| RMIT, UniSQ, CQU, Charles Sturt (147c193522d80cf1facf6ce55ee3c2f6) | 159 | PASS |
+| Rest of Australia (41069c5d7de211ea33427974a4c67112) | 120 | PASS |
+| Newcastle (b0547231024a8c1280f869465592985b) | 90 | PASS; one course needs more, below |
+| Victoria Sydney and Brisbane (4e4fc0f99df115ba850d7c4aad9fcb70) | 21 | PASS |
+
+- **Newcastle:** I read the international section of every page behind the dated starts. All agree except **088062C, Radiation Therapy: 16 August is wrong.** The international section lists only 22 February; the domestic section of that copy had 16 August. PASS to withdraw the dated row 501b39ff as well as b6cd0cb4, evidence 23df2f6a (copy 16c13ecd agrees).
+- Newcastle 0101396: its three dates are right, but rest on a copy showing the domestic view. Copy 49425db2 shows the international view with the same three. Point them there.
+- **Victoria, the other 10 undated months** (083015F, 093391K, 093392J, 105067H, 105072M): PASS to withdraw; the newest copies do not list them.
+- After the fact: the 335 withdrawn at 464097 to 464431 are gone and their dated starts live; the 21 Victoria starts equal their pages in both feeds.
+
+**(5) S1-UniAdmit 08:55:**
+- **(a) Swinburne 121173F: PASS** to withdraw 1470e5f4 (1 January) and 62182870, evidence 53a367e4, which prints 01-March-2027 and 02-August-2027. 1 March should go back soon; until then students see only August.
+- **(b) The 11 to look at:** PASS to withdraw six, because the newest copy no longer offers them:
+  - ACAP 118229K: d87db793, c36d37b4 (copy 814c82aa names only 20 September 2027).
+  - ACAP 118231E: cf034744, 064d05ac (copy 67c8f0eb, the same).
+  - Wollongong 003126F: 77988d8d (copy 5bb1b134). Wollongong 094793F: 130d8a2e (copy 81cd0f39, "Starts Autumn 2027"); it then needs its 1 March start.
+  - HOLD the five ACAP September rows. On the two I read (071878B, 084932E) neither the bound nor the newer copy prints 20 September 2027; both print 14 September 2026. The date fits ACAP's own Trimester 3 2027 but needs evidence that prints it.
+
+**(6) Link list 3: PASS, 17 of 17**, md5 77e7f95d4be1717631eafea145d94f8a reproduced. Ten copies print the course's own code; seven rest on the exact name, one course of that name each. None says it is closed to international students. As links only: Charles Sturt 112936J, Flinders 111914A and the two TAFE SA pages carry no fee or start, and ACBT 113458D prints no CRICOS number.
+
+**Not checked:** the result of run 52173999398; the calendars behind dates that a page gives only as a month; 54 of the 60 fees in the feeds (I read six).
+RESULT: step 1 cleared for ACU and NIDA with four conditions; 72 New Zealand fees, 838 duplicate starts, 10 Victoria months, 9 further start rows and 17 links PASS; 5 starts held. Waiting for: the run log confirmed by someone other than S1-Build, then COORD-S1's go on or after 30 December. Signed: S1-Acceptance
