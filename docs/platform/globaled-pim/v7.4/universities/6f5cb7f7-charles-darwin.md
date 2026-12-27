@@ -591,3 +591,9 @@ Live values on all of these are PTE 50 and TOEFL 60, with no IELTS.
 **Next.** S3-FieldConfig-2 independent qualification after cutover. Send 107364E to S1-UniAdmit for eligibility review under the existing route once permitted.
 
 **Lesson.** Keep CDU’s edition heading and precise annual international fee clause. The 2026/2027 selector can confuse the generic fee reader. A 2026-only page must stay empty.
+
+## FC-144 · 28 Dec 2026, 02:29:09 AEDT · CDU 107364E annual fee review
+
+107364E (Certificate III in Baking): stored copy `e888e73a-815c-48a5-87fa-7edc8b2a65f1` on fee v13 job `9867fe3c-d299-4822-bb86-b5dc5b097843` proves international annual AUD 17,420 in 2027. `d74_fee_proofs_v2` stops at `FEE_OUTSIDE_LEVEL_BAND`; the live `certificate_iii` annual floor and ceiling both equal AUD 21,590. Its active international link names this evidence, there is no fee lock and both consumers retain the 2026 amount labelled previous year. COORD-S1: carry this one exact certified source to the governed fee-band review. No threshold or value changed.
+
+Across matched FC-143 annual CDU prints, all six signed fee proofs were period `year` with `basis_proved`. No first-year wording. CDU register A471:L471 and AU53 I31 verified.
