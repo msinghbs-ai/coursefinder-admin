@@ -2215,3 +2215,5 @@ NEXT: Flinders English (claim remains; work 16 unsigned leads then other unresol
 RESTART LINE: Flinders | English | v50 draft all-null; CQU v77/v78 held B6 | c68e3a64-9247-4a6a-93d1-bcb84c3a7c8b, edb1616b-ee56-4a87-92bc-19bc22da0f14 | S1-Acceptance exact 7 OET candidates, R297 EN test-scope guard/cutover and generic proof, lifecycle 063691B and 106249E | continue 16 unsigned discovery leads and 124 unresolved exact-source OET cases; no EN read while guard applies; maintain claim
 LESSON: Read only page_text while English read reinsert risk persists; fee-schedule programme IDs are discovery leads, not field proof; independently verify exact current signed scope and withdrawal receipts.
 Finished: 27 Dec 2026, 17:06:10 AEDT
+
+STARTED 27 Dec 2026, 17:54:52 AEDT · restart · English-only mandate, current decisions, reader/coverage and exact source proof from last recorded claim
