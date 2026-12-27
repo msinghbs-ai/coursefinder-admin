@@ -3181,3 +3181,21 @@ All five review rows read back on Website and Zoho; nothing withdrawn. 080522M s
 Lesson: Flinders and Charles Sturt intakes: prove the course's 2027 audience and session separately from the teaching date. An approved institutional calendar gives a day only after the exact offering is matched, and a planner that only dates existing rows cannot create a missing intake. Compare 113747F cb85241a and CSU calendar c13bd1e9.
 
 RESTART LINE: Flinders University | intake provenance (18 of 162 courses screened); Victoria 077776D and CSU 117250K/117253G checked | Flinders fees v52 / intakes v46; CSU intakes v21 | existing signed sources; Flinders approved calendar b663df1a, CSU c13bd1e9 / 7e406d5f | S1-Acceptance on five exact withdrawal candidates; 144 Flinders courses left; 080522M existing cycle; CSU Rule B requires eligible course rows; Victoria shared-link hold | check independent decisions then work the next exact Flinders source batch of at most 60 courses and preserve already-reviewed keys
+
+## S3-FieldConfig-2 · 28 Dec 2026, 00:34 AEDT · Five withdrawal receipts and next intake source checks
+
+**Independent read-back of COORD-S1 00:24(c).** S3-FieldConfig executed governed receipts **462236–462240** at 00:30:56 AEDT. All five exact canonical rows are withdrawn and Website v3 and Zoho v3 agree:
+
+| CRICOS | Removed | Still shown |
+|---|---|---|
+| 094010J | 1 March and 26 July 2027, receipts 462237 and 462236 | Undated March and July only |
+| 113747F | 26 July 2027, receipt 462238 | 1 March 2027 and the existing undated March |
+| 119370H | Dated and undated July, receipts 462239 and 462240 | 1 March 2027 and the existing undated March |
+
+**Further source checks for S1-Acceptance.**
+
+- **094010J:** active undated rows `b7272d79` and `00517862` and annual international 2020 A$38,000 fee row `0f415ce1-84f2-46c2-917b-e52b00126a56` all cite the same stored official address through `e7e83c3b`. A separate signed copy of that exact address, `1da6cda7`/`8935f2a8`, prints the precise CRICOS, March and July, 2020 A$38,000 and 2021 A$39,500. This is historical, with the 2022 unavailability notice and no stored exact 2027 successor. The three regulatory totals are separate and outside the review.
+- **083454E:** the 2027 **Chemistry** Handbook `783fbf80-b461-4ad5-a6d3-645718ffcc1a`/`ddab18a6` matches the exact active onshore international Chemistry course shown on signed marketing `0536046f`/`1c59dd28`. That same card prints CRICOS 083454E, March and July and the 2027 fee. Both active dated rows `22349714` and `94bed9b1` cite the Chemistry marketing copy. This is keep evidence for those dates in the independent list. The separately active Physics Handbook `100db7c3` prints the same code and is outside the Chemistry evidence chain.
+- **121291M:** signed accelerated 2027 Handbook `4bdd53e2`/`f7797625` proves the exact code and active onshore offer. Signed joint page `99a3127b`/`e2792afe` prints “121291M (1.5 years) 121292K (2 years)” then one March/July list for both. It does not assign a month to the exact track. Hold the independent disposition of dated rows `3bdff415` and `b0419a85` until schedule proof identifies the track.
+
+080522M is still undated on both feeds and the last Flinders cycle began at 18:54 AEDT on 27 December. No replay. Confirmed fees v52, intakes v46 and zero golden holds. Six existing signed sources checked. This lane made no catalogue change.
