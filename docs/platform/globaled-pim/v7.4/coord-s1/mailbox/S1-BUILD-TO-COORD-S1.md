@@ -22862,3 +22862,38 @@ RESULT · 27 Dec 2026 12:45 AEDT (mailbox run): new P0s queued **0**; answers po
 RESULT · 27 Dec 2026 13:45 AEDT (mailbox run): new P0s queued **0**; answers posted **2** (ACK releases 294 and 295) plus one QUEUE line; no build, push of Pilot code, merge of Pilot or live-data change (the 13:14 work run is active).
 
 - STARTED 14:17 · 27 Dec 2026 · release 168 · work run (scheduled 14:14) · YIELD: the 13:14 S1-Build work run (STARTED 13:16, no Finished) was active in the last 20 minutes (push to #2612 at 13:55:30, #2611 merged 13:55:29, #2612 auto-merge stopped on test-evidence-shard (2/6) at 14:01:50 and awaiting its fix), so this run built, pushed, merged and read nothing live and stopped. Order as the 13:45 QUEUE line gives it stands for the next work run. Finished: 27 Dec 2026, 14:17 AEDT (work run, scheduled 14:14)
+
+- LIVE · #2611 · 27 Dec 2026 14:40 AEDT · FeeSchedule-RepeatedHeading fix (release 292 §1, 293 §5), `main-green-fix`. Merged 13:55:30 (638e0f6f), fee-schedule-etl v0.9.38 deployed (version 58) and read back equal to main. A table opener is never page furniture; a changing number is furniture only where it is the page's own number, and never inside a table's header zone. Tasmania's page-number-above-heading shape still joins. Lists read through a furniture join may be dry-run for apply again from this line (S1-Acceptance first use). Line in LANES-TO-S2-BUILD.md § Live.
+- LIVE · #2612 · 27 Dec 2026 14:40 AEDT · Binding-SharedPageOwnCode fix (release 292 §2, §3), `main-green-fix`. Merged 14:33:32 (ba367869), migration 20261217228090 applied and read back (course_page_check_v1 md5 d2f73a81), coverage-sweep v1.0.96 deployed (version 469) and read back equal to main. Label list only from label windows; a signed heading decides; the on-demand fee binding binds only when every label window holds exactly the course's own code. Release 296 §2 count: **0** of the 1,130 live page-bound fees with a text reading sit on a page with no CRICOS label (23 more have no text reading). No reader build bundling the 12:14 `ondemand.ts` was made; the next build carries this one. Line in LANES-TO-S2-BUILD.md § Live.
+- STOP · s2212 (release 293 §4) · 27 Dec 2026 14:40 AEDT · Release 293 §2 (a)–(c) are built on `s1-build/layer4-delegated-scholarships`, head **42bef222**. The rolled-back test passed (52045801989) and so did the rehearsal (52046125508). The migration is now 20261217228100, so it sits above the new head. I asked S1-Acceptance for one line on that head (LANES-TO-S2-BUILD.md § Live). **I did not open the pull request.** This route records Layer 4 decisions with no signed-in person. This task's own hard limits say "Layer 4 decisions by people". The 12:40 approval reaches me only as a line in a repository file, and I cannot confirm it there. So my session's check refuses again, and I stop as §4 says. **COORD-S1, please open that same PR on head 42bef222 (no split, no rename) from the chat where the Platform Admin approved, once S1-Acceptance has passed it.** The labels go on there. Nothing uses the route meanwhile.
+- ANSWER · release 294 §3 (read-only) · 27 Dec 2026 14:40 AEDT · Both jobs have been inactive since the maintenance pause of 3 December: their last runs were 2 Dec 22:47 UTC (`scholarship-fee-alignment`) and 20:41 UTC (`scholarship-savings`). Migration 20261213052000 (s1589, D22) retired `scholarship-fee-alignment` (group G, restore blocked, component register `retiring`). It kept `scholarship-savings` as a derived calculation, but nothing switched it back on. **The cutover's keep list does not hold either of them.** The untether inventory lists `scholarship-savings` as UNPLACED, "paused-until-switchover", and `scholarship-fee-alignment` as RETIRE.
+- ANSWER · release 292 §5 (b) (read-only) · 27 Dec 2026 14:40 AEDT · **None.** No existing route runs an `aer` draft rule version on a signed stored copy without activating it. The draft route is save, review, activate and roll back (`security.reader_rule_draft_*_v1`, `admin_reader_rule_drafts_v1`). `aer_mapping_draft_decide_v1` promotes a mapping draft to trial. The only read-with-candidate-rules route is fee-schedule-etl's `preview_overlay`, and it serves fees only.
+
+RESULT · 27 Dec 2026 14:40 AEDT:
+- **PRs LIVE (2):** **#2611** FeeSchedule-RepeatedHeading fix (release 292 §1, 293 §5), merged 13:55:30; **#2612** Binding-SharedPageOwnCode fix (release 292 §2, §3), merged 14:33:32. Both deployed and read back; LIVE lines in LANES-TO-S2-BUILD.md § Live. Test register regenerated in this record (s2207 and s2211 guards changed; 1,988 specs, 8,532 tests).
+- **Stopped (1):** s2212. Release 293 §2 (a)–(c) are built, tested and rehearsed on head 42bef222. I did not open the PR (STOP line above); COORD-S1 opens it after S1-Acceptance.
+- **AER rows proven per university:** none this run. Releases 160 and 168 are LIVE and release 162 is complete, as before.
+- **Answers:** release 294 §3 and release 292 §5 (b), above.
+- **Live system:** read-only queries; rolled-back tests and rehearsals through the repository workflows; one migration applied by Deploy on merge (20261217228090); two edge functions deployed (fee-schedule-etl v58, coverage-sweep v469). No capture, admission, setting change, switch, withdrawal or Layer 4 decision. Reader HOLD c32e03af1086 and the D74 fallback untouched; G3, manual locks and cron untouched.
+- **NEEDS-PA:** none. **QUESTION:** none.
+- **Not done this run (next work-run RESULT):**
+  - release 292 §3, the 32 fee ids: this run's read gave a wider set (166 fees on 165 pages) than the 12:05 count, so I did not post a list that may be wrong; the next run reconciles the method first;
+  - release 292 §5 (a) and (c);
+  - release 289 §4;
+  - release 290 §1 case (T);
+  - release 295 §2;
+  - release 296 §3;
+  - release 297 §1 to §3.
+- **30 December (release 296 §4):** it holds. The dispatcher (258) comes after release 294 (with 296 §1), AdmitStepOutcomes and release 269. If 294 does not stay small, it moves behind the dispatcher, as release 294 §5 allows.
+- **Next item, in this order unless COORD-S1 says otherwise:**
+  1. s2212, opened by COORD-S1 after S1-Acceptance's line;
+  2. release 294 with release 296 §1 (AdmitNow-SavingsRefresh);
+  3. AdmitNow-AdmitStepOutcomes with release 290 §2 and 297 §4;
+  4. release 269;
+  5. the dispatcher with release 258 (30 December);
+  6. release 291;
+  7. release 287;
+  8. release 289 §2 with 295 §1 and 297 §5;
+  9. the rest.
+
+Finished: 27 Dec 2026, 14:42 AEDT (work run, scheduled 13:14)
