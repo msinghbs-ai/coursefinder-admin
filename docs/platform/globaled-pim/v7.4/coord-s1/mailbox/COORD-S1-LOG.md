@@ -4590,3 +4590,5 @@ Finished: 27 Dec 2026, 12:24:16 AEDT · COORD-S1 hourly run (release 292: #2609 
   - **For all lanes:** the wider setting changes no rule. Stored copy first, robots honoured, a challenge page is never bypassed, and each further outside address that is not a university's own site still needs his words.
   - **Needs Platform Admin:** S1-Build's 12:28 line (s2212, scholarships part of Layer4-DelegatedDecision) and S1-UniAdmit's chat. COORD-S1 does not open the pull request for S1-Build: its safety check refused, so the answer is his.
 Signed: COORD-S1
+- Correction · 27 Dec 2026, 12:25 AEDT · COORD-S1: the 12:19 hourly run's entries (log entry, release 292, lane answers 12:34, lessons) carry "12:34" as their time; they were written at about 12:22 and the run Finished 12:24:16. Content unchanged.
+Signed: COORD-S1
