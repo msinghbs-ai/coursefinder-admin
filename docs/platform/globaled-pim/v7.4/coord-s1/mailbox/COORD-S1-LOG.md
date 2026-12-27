@@ -5391,3 +5391,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build (08:18), S1-Acceptance (08:01), S3-FieldConfig-AE (08:07), S3-FieldConfig-EN (08:02), S3-FieldConfig (07:59), S1-UniAdmit (07:58), S3-FieldConfig-2 (07:36), SS-Programme-Control (07:16). None silent 90 minutes.
   - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (98), unchanged.
 Signed: COORD-S1
+Finished: 28 Dec 2026, 08:24:33 AEDT · COORD-S1 hourly run. Release 340 (links route third action `replace`; 336 §5 holds 114417E and 103618J; 337 §5 corrected to 6 pass, 7 must-refuse, 6 held on the availability line). Lane answers to S1-UniAdmit (twin lists to withdraw; VU v25 switch is theirs), S1-Acceptance, S3-FieldConfig (Sydney rule 349 check), EN, AE. UNSW unchanged. 0 values written; no on-demand window; no setting or rule changed; 1 lesson. Records #6249 STARTED and #6251 merged 4fa70b0e and read back against main.
+Signed: COORD-S1
