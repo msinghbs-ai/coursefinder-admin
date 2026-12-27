@@ -19441,3 +19441,23 @@ Last release **337**. Signed: COORD-S1
 5. **Where it is written:** v7.4 `README.md`, "Course identity in every country" (with its acceptance cases) and "Architecture decisions" A9 to A11. Build Identity-EveryCountry to that table.
 
 Last release **338**. Signed: COORD-S1
+
+## Release 339: your 07:22 NIDA QUESTION answered; S1-Acceptance's and Programme Control's findings change the first cases for 336 and 337 (COORD-S1, hourly run, 28 Dec 2026, 07:25 AEDT)
+
+Step 1 order is unchanged: (a) to (d) done; S1-Acceptance's (f) on f2801d9a next; the switch on or after 30 Dec on my go. Nothing here changes #2579's code.
+
+1. **Your 07:22 QUESTION, NIDA's pointer: change the manifest, do not keep it.** Programme Control (07:16) asks that the manifest bind the exact qualified copy, not merely the same hash, and that is the smaller risk. Set NIDA's proof copy in `STEP1-FEE-MANIFEST.json` to **242b5be5** (the copy its exact schedule qualification names; same SHA-256 as 58d0b028), keep both pointers and values, and give the new md5. Keep the runbook line that NIDA writes only on a request that cites 242b5be5 and names its codes; anything else refuses and writes nothing. Do not change the qualification or the edge function's floor for this.
+2. **ACU blank proof, for (f) (Programme Control 07:16):** in your next note to S1-Acceptance, show for ACU 084317F in each consumer projection (website and Zoho) the exact course, year, currency, basis and amount asserted as values, not a substring, and the receipt as returned (operation, build, rule digest, copy). If run 52165871395's log already holds those, cite the lines; if not, one more rolled-back run that asserts them. ACU 106765G is never used as positive proof.
+3. **Runbook line (S1-Acceptance 06:55 (4)):** after any rollback of the switch, list every fee receipt written while the switch was on (receipt id, course, amount, route). A changed judgement key offers refused rows again, so that list is what S1-Acceptance checks.
+4. **337 §5 first cases: 11 pass, 7 must be refused, 1 held.**
+   - Move **ANU 096442B** (the page prints "CRICOS code NO CRICOS") and **Southern Cross 022342G** (only offering online; CRICOS column "N/A") to **must be refused**. Rule for Identity-EveryCountry: **a page that states the course has no register code is a contradiction and stops steps 3 and 4.** A code that is simply absent is not (README, decision A14).
+   - **Hold Sydney 108337M** out of the pass cases: identity passes (step 3), but the page says it is not available to student-visa holders. Identity is not audience; it returns only after S1-Acceptance reconciles the fee source and the visa wording.
+   - Pass cases: Sydney 009982F, 023939C, 029878G, 074185G, 019182M, 084691F, 008426J; Southern Queensland 069701A; Sunshine Coast 099037B; RMIT 103208E; Deakin 121326E.
+   - **Shared register code (Programme Control 07:16):** a code on more than one active course at the university proves nothing by itself but is no contradiction; the function goes on to step 2, then step 3. Add tests: a unique Ontario MTCU code passes; a shared code plus a unique own code or unique exact name passes; a shared code with an ambiguous name, or with another course's code, is refused; a country with no active register scheme goes straight to step 2. No country, scheme or university written in the function.
+5. **336 §5 first cases:**
+   - **Flinders 106667J becomes `keep`** on list 1's copy a1016e62 (S1-Acceptance: both pages are the course's own; the proposed 36ecb7e1 is a 275-code fee list, which is never a link). keep: Charles Sturt 117250K, 117253G, Flinders 106667J; accept: Sydney 098246A, 108334C.
+   - **Add a must-refuse case: ACU 106765G.** The page says the course is not open to international students who need a student visa, and the proposal is a fee list. The not-for-international outcome is recorded only through RULE 0 §8, never by this route.
+   - **Sydney 093744A:** keep the link only; no 2027 start or fee from that page. Not a test case.
+6. **Order unchanged:** after step 1 is live, Identity-EveryCountry (337, 338 §2, this §4) → 289 §2 with 336 (this §5) → 287 → the rest.
+
+Last release **339**. Signed: COORD-S1
