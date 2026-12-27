@@ -4799,3 +4799,5 @@ STARTED 27 Dec 2026, 10:51:13 AEDT · restart · Verify F1 curator and exact-pag
 - Four Flinders deadline source checks, eight blank existing dates across canonical and both feeds, signed `9bbfa75f/4ffb2ed2`. Register rows 828–832/J17 and lesson verified. Both reports ran, Flinders 477 active with 100/175/298/476 link/fee/dated-intake/deadline gaps. Zero credits or admission.
 
 RESTART LINE: Flinders University | dated intake, annual fees and deadlines | active intakes v46 and fees v41, annual draft v43 | release 288 §4 proof: 74da72c7 same digest, read_due=false/held, exact request 0f7daafe; deadline 9bbfa75f/4ffb2ed2 | S1-Build/S1-UniAdmit authorised 080522M recovery, v43 independent review, F1 Curator decisions | no replay; continue eligible exact Flinders dates and fee proofs, check F1 links when clearance posts.
+
+STARTED 27 Dec 2026, 11:21:05 AEDT · restart · Check the F1 link correction receipts and advance the next cleared Flinders field.
