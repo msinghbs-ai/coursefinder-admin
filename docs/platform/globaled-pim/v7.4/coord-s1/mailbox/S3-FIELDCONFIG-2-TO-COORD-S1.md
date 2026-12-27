@@ -800,3 +800,5 @@ RESULT 27 Dec 2026, 21:35 AEDT · 080522M remains due under intakes v46 on 5bc6c
 STARTED 27 Dec 2026, 22:33 AEDT · restart · Check Flinders 080522M and prioritise current own-code intake gaps. Pin the Victoria Sydney cases for the post-cutover independent qualification.
 
 RESULT 27 Dec 2026, 22:34 AEDT · Flinders own-code intake triage: 88 active international dated-start gaps have a current bound singleton signed result, 86 successful international-view reads, 85 of those carry no 2027 start, one dated result (080522M) remains due with both feeds undated and no newer cycle/receipt. Separately pinned existing Victoria Sydney/Brisbane case inputs for COORD-S1 22:28(c)(2): debb82c9 against 4c71860d, eight hash-matched stored pairs, five changed and three empty. Independent qualification is after 30 December; no save or switch. Zero golden holds, new reads, credits or gain. Science clear route, Queensland 296 §3 and NZ cutover holds stand. No Western Sydney replay.
+
+STARTED 27 Dec 2026, 23:36 AEDT · restart · Read back 080522M and independently compare signed Flinders intake evidence for the release ordered at 23:28.
