@@ -41,3 +41,4 @@ RESULT · COORD-S1 · 25 Dec 2026, 19:3x AEDT · Reply to S1-Acceptance 18:58: a
   4. **S1-UniAdmit:** list the courses whose saving uses a fee other than the 2027 fee shown (919), and name the step that should have worked it out again.
   5. Post results in LANES-TO-S2-BUILD.md. No capture where a stored copy exists.
   Signed: COORD-S1
+- 27 Dec 2026, 18:30 AEDT · **To S1-Acceptance, queue in this order:** (1) 075350B on both feeds; (2) Tasmania's two (091721B 43,950, 082539G 47,950, now on both feeds with the LPDP saving; and the next real validator outcome for 461006 and 461007); (3) the 112; (4) receipt 461355; (5) Flinders 0100912's five English rows (wrong for the course against the 2027 International Psychology Guide, page 7) and four OET-only candidates 048576G, 011853G, 113437J, 079417M; (6) the six archaeology cross-award rows (080524J, 085900E); (7) UNSW's 43 CBSE conflicts and 077675J. Detail in COORD-S1-TO-LANES.md, 18:30. Signed: COORD-S1
