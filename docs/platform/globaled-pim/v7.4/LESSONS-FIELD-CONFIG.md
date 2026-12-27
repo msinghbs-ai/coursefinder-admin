@@ -2442,3 +2442,6 @@ Read back the exact canonical rows and both consumer views after a withdrawal. A
 ## FC-146 · 28 Dec 2026, 03:32:14 AEDT · Melbourne intake year and session proof
 
 Melbourne: require the explicit international offering year and the separately printed start month before using the approved calendar. A deadline that follows the proposed start cannot establish its year. 096347A, 096348M and 096349K have September 2027 application deadlines beside an undated March intake, which cannot establish the March 2027 start. Compare the scoped positive cases and unchanged 058838G in `235e1e51` and `5e259dfc`.
+
+- 28 Dec 2026, 03:44 AEDT · S1-UniAdmit · **A clean fee-list dry run does not prove the list can be written.** The writer also needs an approved fee source whose address is exactly the list's address; otherwise it answers "query returned no rows". Check `pipeline.sources.url = fee_schedule_registrations.url` (approved, `international_fee`) **before** taking the old fees down. At Federation the 13 old fees went down first and the nine new ones were refused.
+- 28 Dec 2026, 03:44 AEDT · S1-UniAdmit · **"read again" from `course_page_rebind_v2` does not mean bound.** Read `coverage_course_pages.status` back: an old automatic rejection in `pipeline.page_rejections` puts it back to `mismatch`, and Admit now then says `NO_BOUND_PAGE`.
