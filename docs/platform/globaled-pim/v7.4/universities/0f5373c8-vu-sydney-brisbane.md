@@ -107,3 +107,62 @@ Next: quarantine band-only lead for B6 governed same-scope independent checks; r
 - F1 5/7 retained, 2 missing matching dashboard. Whole provider 24/28, 4 gaps; no active English module. Exact two keys 096222C (4075980a-f947-48fa-ba06-1fddd8a44bdb) Diploma of Business Studies and 096938M (d0dc5074-8fc7-4289-ad02-918ebd11d03c) Diploma of Information Technology Studies: both no official URL, mismatched Melbourne graduation ceremonies, no evidence pin or own entity artifact. Current stored directories signed 55a283c7 / ae90ea69 (Sydney) and 1779aa76 / 1755aeda (Brisbane) omit both codes/titles; own higher-ed Diploma Sydney directory b508fe7a-1782-4c3e-801c-ef4107bdba0d/hash 2a04e3783110653a26860b03da0ebaa3349b7c25645034f546e0d554cebf81ca, 5843d694-ce5c-40d2-9df1-81a274b91de7 lists current Diploma of Business (Enterprise) and Diploma of Information Technology, not old Studies awards. Previous exact own sibling sources 62243443 (093391K) and 59369a1d (093392J) distinct; refuse cross-award or Melbourne 00124K transfer.
 - Earlier refind no_proven_page and existing R114 registry-sync referral remain; no new confirmed no-offer/archival decision and no status mutation. Own current award/registration and branch applicability required before English proof. No new source capture (good directory copies under 30 days), test job, rule, draft, switch, canonical write, credits, or gain. 
 - 2/2 reasons recorded: registry/identity owner must resolve exact course registration; then FieldConfig own URL, current English B6/C6 checks. Prior 121416C and 106418D outside this F1 set unchanged.
+
+## FC-134 · 27 Dec 2026, 22:02:15 AEDT · Locked test set (COORD-S1 21:50)
+
+- **Draft intake proof, provider 0f5373c8-d724-4303-9267-739530a5ce53.** Retain existing numbered intake patterns and append the five guarded alternatives below. They require the Sydney/Brisbane page title and the edition explicitly printed on the immediately preceding Fees line. Keep all existing rules; enable `mapping_year_context` only for intake year proof. No calendar fallback. Tested on a mapping snapshot read from active intake v15, whose identical content the manifest also identifies as active version 17. Draft snapshot digest `1089521e473b6f86e60a464aacd358ad7172d0ae0ea59f2ff1e777a3edf54bd6`; no saved Pilot mapping version.
+- On confirmed build `ab625ae58695`, baseline `4c71860d-51a3-4046-8456-14f9a01e601b` and draft `debb82c9-9504-40e3-87f3-e11c67d16fde` each completed 8/8, matching source hashes and zero missing/unfenced items. Across the five positive pages, baseline produced 0 dates, draft produced 13; every date passed D74 read/date/target-year/printed-quote checks with exact CRICOS identity. Negative index `55a283c7`, conflicting Melbourne two-code copy `781cbab7`, and unchanged Brisbane sibling 117853E `07ae26cd` produced zero each. Other extracted values and baseline non-intake D74 rows were unchanged across the eight. The first patterns-only attempt `4517324d` parsed dates but failed `date_in_quote` on all 13; use the complete draft.
+ 
+| Case | Stored evidence | Confirmed dates (2027) | Campus |
+|---|---|---|---|
+| 093391K | `62243443-8b48-4e9d-92fd-6ab30343e7fa` | 26 Jul | Sydney |
+| 093392J | `59369a1d-251b-4a5f-ab00-b9cbc53231a8` | 26 Jul | Sydney |
+| 113431D | `b5234598-edf7-46b3-8cdd-fe5e534bb8f4` | 15 Feb, 26 Apr, 26 Jul, 27 Sep | Sydney |
+| 093390M | `10754356-81a0-4a98-a7b4-1b0467d748eb` | 15 Feb, 26 Apr, 26 Jul, 27 Sep | Brisbane |
+| 083015F | `3e4fe559-ea0a-4d5d-96f6-7cb618f51f29` | 15 Feb, 26 Jul, 22 Nov | Brisbane |
+
+The three Sydney courses have no live 2027 start rows. Handed to COORD-S1 for independent qualification under the cutover order; no switch-on or admission. Active population 28, gaps 6 links / 17 fees / 27 dated intakes. The 0101340 Melbourne binding is a separate case.
+
+```json
+{
+  "append_to_patterns_intakes": [
+    {
+      "re": "(?<=^[^\\n]* (?<campus>VU Sydney|VU Brisbane) \\| Victoria University\\n[\\s\\S]{0,1800})Fees[ \\t]*\\((?<year>{year})\\)[ \\t]*:[^\\n]*\\nIntakes[ \\t]*:[ \\t]*(?:\\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December),[ \\t]*){0}(?<day>\\d{1,2}) (?<month>(?:January|February|March|April|May|June|July|August|September|October|November|December))(?=,|[ \\t]*\\n|$)",
+      "kind": "dated",
+      "period": "Intake 1"
+    },
+    {
+      "re": "(?<=^[^\\n]* (?<campus>VU Sydney|VU Brisbane) \\| Victoria University\\n[\\s\\S]{0,1800})Fees[ \\t]*\\((?<year>{year})\\)[ \\t]*:[^\\n]*\\nIntakes[ \\t]*:[ \\t]*(?:\\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December),[ \\t]*){1}(?<day>\\d{1,2}) (?<month>(?:January|February|March|April|May|June|July|August|September|October|November|December))(?=,|[ \\t]*\\n|$)",
+      "kind": "dated",
+      "period": "Intake 2"
+    },
+    {
+      "re": "(?<=^[^\\n]* (?<campus>VU Sydney|VU Brisbane) \\| Victoria University\\n[\\s\\S]{0,1800})Fees[ \\t]*\\((?<year>{year})\\)[ \\t]*:[^\\n]*\\nIntakes[ \\t]*:[ \\t]*(?:\\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December),[ \\t]*){2}(?<day>\\d{1,2}) (?<month>(?:January|February|March|April|May|June|July|August|September|October|November|December))(?=,|[ \\t]*\\n|$)",
+      "kind": "dated",
+      "period": "Intake 3"
+    },
+    {
+      "re": "(?<=^[^\\n]* (?<campus>VU Sydney|VU Brisbane) \\| Victoria University\\n[\\s\\S]{0,1800})Fees[ \\t]*\\((?<year>{year})\\)[ \\t]*:[^\\n]*\\nIntakes[ \\t]*:[ \\t]*(?:\\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December),[ \\t]*){3}(?<day>\\d{1,2}) (?<month>(?:January|February|March|April|May|June|July|August|September|October|November|December))(?=,|[ \\t]*\\n|$)",
+      "kind": "dated",
+      "period": "Intake 4"
+    },
+    {
+      "re": "(?<=^[^\\n]* (?<campus>VU Sydney|VU Brisbane) \\| Victoria University\\n[\\s\\S]{0,1800})Fees[ \\t]*\\((?<year>{year})\\)[ \\t]*:[^\\n]*\\nIntakes[ \\t]*:[ \\t]*(?:\\d{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December),[ \\t]*){4}(?<day>\\d{1,2}) (?<month>(?:January|February|March|April|May|June|July|August|September|October|November|December))(?=,|[ \\t]*\\n|$)",
+      "kind": "dated",
+      "period": "Intake 5"
+    }
+  ],
+  "append_to_year_context": [
+    {
+      "source": "text",
+      "re": "Fees[ \\t]*\\({year}\\)[ \\t]*:[^\\n]*\\nIntakes[ \\t]*:[ \\t]*[0-9]{1,2} [A-Za-z]+"
+    }
+  ],
+  "set_rules_intakes_year_sources": [
+    "quote",
+    "mapping_year_context"
+  ]
+}
+```
+
+Lesson: Victoria Sydney/Brisbane intakes: capture the year from the immediately adjacent Fees heading and explicitly enable mapping_year_context in the intake proof. A parsed date alone left all 13 rows with date_in_quote=false (4517324d); the scoped proof passed all 13 (debb82c9).
