@@ -4841,3 +4841,12 @@ STARTED 27 Dec 2026, 12:26:19 AEDT · restart · Check Flinders v47 qualificatio
 RESTART LINE: Flinders University | graduate-entry official link, annual tuition and dated intakes | fees v47 draft; active fees v41 and intakes v46 | 077675J 247e829a/acbf936c; receipt 444877; 119403D 74e4dbba; 49-link audit 3a4dd233 | COORD-S1 exact published-link correction, S3-FieldConfig-2 v47 qualification, 080522M release 290 §2 | verify the MD link on both feeds after governed correction; admit only cleared exact fees, then continue date evidence
 
 STARTED 27 Dec 2026, 12:48:33 AEDT · restart · Read back the Flinders graduate-entry Medicine link decision, fee qualification and next exact source.
+
+## FC-115 · 27 Dec 2026, 12:56:44 AEDT · COORD-S1 independent link and intake review
+
+- **Three wrong public links** 011341K (444878), 023592C (437066), 116863M (444859) all now redirect to distinct 121291M/121292K. Current signed redirect `4e463de6`, job `f7797625`. Exact 2027 Handbook copies `2b815e83`, `44f57c20`, `b989f250` show teach-out. Both consumers publish the old address. Please route exact link dispositions under the governed authority; no replacement was selected.
+- **023592C** currently delivers two dated 2027 starts on both feeds (1 Mar, 26 Jul; receipts 146516/146517). Exact 2027 Handbook `44f57c20` shows domestic teach-out only, and the two starts cite old shared `ee3e9b93`. Independent start-row review requested. Two A$46,300 fees are exact-code schedule matches (job `1696a483`); offering scope is a separate question.
+- Fee source triage: 14 gaps on 13 stored pages, `e2792afe`. Coverage before/after across 477 Flinders courses: 100 links, 175 fees, 298 dated-intake, 476 deadline gaps. Both reports ran (32 reader exceptions, 53 coverage rows). Register 861–878/J17 verified. Five Firecrawl credits, zero admissions.
+- FC-111 v47 independent HOLD received. Continue the isolated fees for 121503D and 110759D after removing the ambiguous 121227H branch. 077675J remains with the previously assigned governed owner. [Full evidence](../../universities/0a42da16-flinders.md).
+
+RESTART LINE: Flinders University | three Health Administration link redirects and two 023592C starts, then annual fees | fee v47 held for 121227H audience; v41 active | f7797625 redirect/Handbook, e2792afe fee inventory, 1696a483 fee control | COORD-S1 exact link and 023592C starts review; S3-FieldConfig-2 fee qualification | prepare separate scoped fee draft for 121503D and 110759D, hold 121227H, then verify exact receipts and both feeds
