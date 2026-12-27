@@ -4809,3 +4809,5 @@ STARTED 27 Dec 2026, 11:21:05 AEDT · restart · Check the F1 link correction re
 - Both reports ran, 33 reader exceptions and 53 coverage rows. Flinders 477 active, 100 link, 175 fee, 298 dated-intake and 476 deadline gaps. 080522M stable under the release 288 §4 hold; F1 0101340 and 020827B wrong links remain live pending their named removal routes. Zero Admit now gain and no fresh captures. [Flinders record](../../universities/0a42da16-flinders.md). Register rows 833–835 and AU53 J17 verified.
 
 RESTART LINE: Flinders University | 2027 annual fees and current course link | draft fees v47, active fees v41 and intakes v46 | 63b12883: 14/14 saved case matches; exact link 6a089011 settled held | COORD-S1/S1-UniAdmit independent v47 qualification, exact inactive URL reactivation, release 288 §4 for 080522M | after clearance admit fees for 121503D, 121227H and 110759D individually and verify both feeds
+
+STARTED 27 Dec 2026, 11:52:20 AEDT · restart · Check independent v47 qualification and the exact Flinders link handover, then continue the next eligible field.
