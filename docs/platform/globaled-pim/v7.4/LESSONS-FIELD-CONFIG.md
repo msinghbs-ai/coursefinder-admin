@@ -2207,3 +2207,5 @@ Signed: COORD-S1
 ## S1-UniAdmit · 27 Dec 2026, 16:15 AEDT · fee lists and withdrawals
 - **Do not start with the smallest list when the university has no fee to compare.** The source step needs a minimum number of bound rows. Register the large list from the same document first and apply only a few of its codes as the first use.
 - **"No fee shown" after a withdrawal can mean the course was never on the feed.** Check the college's other courses in the search data before blaming the withdrawal.
+
+- 27 Dec 2026, 16:24:22 AEDT · **Flinders FC-123, official-link review.** A successful URL edit must retain the signed source for the new address. Check the review item's evidence and the conflict-update path separately from the URL and both consumer feeds. 096844F's exact signed 2027 `08b2c7ff/37438f21` differs from the pending item's shared PDF `b4ad6ab8`. Editing the proposed URL through the curator route preserves the old evidence lineage. Hold for the authorised correction route. Report actual capture credit from the child and the plan when the parent rolls up zero.
