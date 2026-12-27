@@ -678,3 +678,15 @@ Retain both signed copies. Use the governed NZ exact-title schedule proof after 
 **Next:** Conestoga: whether its own pages print an international fee and for which year, about 40 stored copies, read only.
 
 Signed: COORD-S1
+
+## Step 23, University of Victoria (Canada): what its pages print (27 Dec 2026, 19:01 AEDT)
+- **Conestoga was the wrong "Next" in step 22.** Steps 10 and 12 already settled it: 105 pages print a 2026-27 international fee, and the reader refuses 85 because a second year stands nearer. That needs the reader change after the cutover. Its seven live fees were read again: every amount is printed on its page. Two still say 2027 and wait for release 275 §2.
+- **University of Victoria: 234 active courses, 157 stored copies.** None of the copies differs from a course link held, but 215 courses hold no link of their own to compare with. That is the first gap.
+- **40 copies read** (job d2c3821b), mostly graduate pages. **One prints a fee** (Elementary Post-Degree teacher education: international Year 1 38,065.32). Graduate pages send the reader elsewhere for fees.
+- **Undergraduate pages can print the fee, in some copies only.** Physics prints "International tuition fees (2 terms)", Year 1 37,576, under rates effective 1 May 2026; two of its older copies print no amount. A copy without the fee block is a capture fault, not an absence.
+- **One live fee was wrong and is down:** Physics 16,437.80, one tenth of the four-year total (receipt 461636). Music's 37,576 is right.
+- **Trap:** the block also prints a four-year total beside "2 terms". Only the "Year 1" line is the yearly fee.
+
+**Next:** the undergraduate pages of the University of Victoria: how many stored copies carry the fee block, and whether Year 1 is the same everywhere. Stored copies only.
+
+Signed: COORD-S1
