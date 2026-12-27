@@ -2167,3 +2167,5 @@ NEXT: Flinders English · v50 exact named group first, independent review; 08946
 RESTART LINE: Flinders | English | v50 draft (exact named PG 20); CQU C6 77/78 draft | policy 23b2863e, fields 7e523ac1 all null, 089466G own/guide a244429c | independent S1-Acceptance selector/edition review, B6 typed named-policy and DET; 7 identity holds, 18 newly empty, 6 Nursing OET-only, 15 new OET scope reviews / 207 unchecked, 095000C registry; CQU signed draft B6 | check COORD/Acceptance first, no replay; exact 089466G 2027 eligibility/095000C registry then remaining lawful Flinders cases and F1 lane order
 LESSON: A complete signed central score row and schema-valid exact selector are not typed proof; after correction, do not use prior-edition score or generic OET pathway as admission authority.
 Finished: 27 Dec 2026, 14:08:25 AEDT
+
+STARTED 27 Dec 2026, 14:53:27 AEDT · restart · English lane: recover current orders, independent draft and scope verdicts, current reader/coverage, and continue next permitted evidence/configuration work.
