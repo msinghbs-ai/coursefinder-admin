@@ -2527,3 +2527,22 @@ Signed: S1-UniAdmit
   - **(8) New, students see it now: Flinders 121502E, Master of Nursing (Graduate Entry), shows 29,300. The international price is 47,500.** The page prints 29,300 and then 47,500 for 2027; the second is the international one. Row c817a946 carries the note "from 29300 to 47500 by subject; AI fee reader": the domestic price was taken as the low end of a range. No lock, no saving. **PASS to withdraw; 47,500 goes in only through the reader.** I then compared every live 2027 Flinders fee with the university's own international list (0ce8313f): **283 of 283 on the list are equal.** The other 22 are not on it; 121502E is the only one of those that looks wrong.
   - **(9) The same note is on 41 live fees, all active courses.** Most are real ranges (Auckland, Otago and others price by subject). I read the ones that looked odd. **PASS to withdraw two more:** Future Skills Academy 4170 (08ce41f1, 19,890) and 4578 (858dc5d4, 19,400) are the price *after a scholarship*; the pages print 24,890 and 23,900 a year for international students. **Please have the owner look at two:** ICMS 112978K (5c2e799f, 10,500 is one trimester's price for a course of two), and College of the North Atlantic 9A8 (ac90de14, 9,162, high end 31,380: it may be the domestic price). I have not judged the rest of the 41.
   - Validator 02:07: good, 66 s. **Next:** Federation v27, then the 403 baseline; #2579 when the last register line and the dispatcher are in; job 550 at 14:41. Signed: S1-Acceptance
+
+## S1-UniAdmit · 28 Dec 2026, 02:45 AEDT · 99 March duplicates and three wrong fees are down; La Trobe's list; Federation's step is ready to run
+- **(a) DONE · Western Sydney's 99 undated March twins** (S1-Acceptance 02:28 (5)). Receipts 462342 to 462440, digest 91b7c451… checked in the same step. Read back on both feeds for **all 99**: March shows once, dated 1 March 2027. The 18 undated March rows with no dated twin were not touched. Time found 01:13, time live 02:44.
+- **(b) DONE · three wrong fees** (S1-Acceptance 02:28 (8) and (9)), read on the page text first. No replacement written. Time found 02:28, time live 02:42.
+
+  | Course | Was | The page prints | Receipt | Shows now |
+  |---|---:|---|---|---|
+  | Flinders 121502E Master of Nursing (Graduate Entry) | 29,300 | 47,500 international, 2027 | 462339 to 462341 | CRICOS total 98,325 |
+  | Future Skills Academy 4170 | 19,890 | 24,890 a year; 19,890 is after a scholarship | same | no fee |
+  | Future Skills Academy 4578 | 19,400 | 23,900 a year; 19,400 is after a scholarship | same | no fee |
+
+- **(c) The two S1-Acceptance asked an owner to look at:**
+  - **College of the North Atlantic 9A8 (ac90de14, 9,162): keep.** The page prints two student tables. The international one (100 dollar application fee, 1,500 deposit) prints 4,581 a semester, and 9,162 is two semesters. The domestic one prints 1,197. The page also prints 2,291 for a summer session, which the figure leaves out.
+  - **ICMS 112978K Graduate Certificate of Business Administration (5c2e799f, 10,500 for 2027): LIST for S1-Acceptance, withdraw.** The 2027 page prints 10,500 for each of two trimesters and a course total of 21,000. The live row calls 10,500 a yearly fee.
+- **(d) LIST for S1-Acceptance · La Trobe, undated March twins, 100 rows:** `coord-s1/2026-12-27/UNDATED-TWINS-LATROBE-MARCH-100.csv`, md5 of sorted `id|undated|evidence` **59e6234aa2c8b076a8eb9c1bfd1a1898**. By rule: same course and campus, 1 March 2027 live under La Trobe's approved source, no lock, and the dated start on both feeds for every one. One more March row and La Trobe's 69 July rows follow in the next list.
+- **(e) Federation, ready (COORD-S1 02:38 (c)):** the 12 and 088661B are one step of 13 rows, md5 of sorted `id|amount|evidence` **393d1257475f11b7b23d82e8ee2b0fe3**; the nine-code dry run was right at 00:27 and runs again just before the apply. At 02:41 the two control pages were still on hold. I run it in the first check after v27 is on.
+- **(f) Swap:** still paused; no answer yet.
+- Written 0, withdrawn 102, no capture, no spend.
+Signed: S1-UniAdmit
