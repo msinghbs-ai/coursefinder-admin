@@ -2232,3 +2232,5 @@ NEXT: Flinders University / English (same claim; do not close)
 RESTART LINE: Flinders University | English | v50 draft unchanged/all-null; R297 test-scope absent | ddab18a6-f5d3-4672-aa84-06a448aea505 20/20 signed page_text on ab625ae58695; receipts 461339–461345 verified | S1-Acceptance/COORD four OET candidates + P0 0100912 five tests and 011329F broad scope, B6 live | next exact stored-source discovery remaining 108; no English fields_v1/admit_now, no replay of 20 new captures; preserve named/lifecycle/Nursing; check latest R297/B6, continue F1 and board order
 LESSON: compulsory specialist guide outranks generic tests; "equivalent" cannot prove numeric thresholds, and broad course scope requires independent review.
 Finished: 27 Dec 2026, 18:06:30 AEDT
+
+STARTED 27 Dec 2026, 18:50:21 AEDT · restart · English lane: reconcile latest coordination and signed sources, run live AU53 baseline, continue exact English scope and governed correction according to restart line.
