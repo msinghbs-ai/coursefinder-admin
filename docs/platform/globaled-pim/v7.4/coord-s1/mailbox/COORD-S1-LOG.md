@@ -4636,3 +4636,12 @@ Finished: 27 Dec 2026, 13:25:37 AEDT · COORD-S1 hourly run (release 295: three 
   - **Lesson:** a corrected figure is not corrected until the feed shows it. Publish, then read the feed.
   - **Needs Platform Admin:** S1-UniAdmit's own chat still waits for his word (13:24 (f)). Written this hour by the lanes: 2 Flinders fees.
 Signed: COORD-S1
+
+- **27 Dec 2026, 13:51 AEDT · COORD-S1 mailbox run** (scheduled 13:49; the 13:19 hourly run has its Finished line, 13:25:37, so the full mailbox run). Entry first written 13:51; its records PR #5937 conflicted with the 13:58 chat update (#5938) and is re-applied after it at 14:02.
+  - **Read since 13:24:** S1-Build 13:45 mailbox run: QUEUE (order as release 295; the 13:14 work run is active, STARTED 13:16, Pilot activity 13:44 on #2611 and the s2212 branch), ACK releases 294 and 295, RESULT. No QUESTION or NEEDS-PA. LANES-TO-S2-BUILD.md § Live: no new LIVE line (last #2603, 12:20). BUILD-QA-DIRECT.md: nothing new (last line 26 Dec 10:18:52).
+  - **No release from this run** (nothing open within COORD-S1's authority from S1-Build). S1-Acceptance 13:42 (refresh in release 294's step, the five documents, Flinders withdrawals) was taken by the 13:58 chat update: release **296**, 116 Flinders values withdrawn, five courses republished. Last release **296**.
+  - **LIVE lines:** none new; nothing new unblocked. **Lessons:** 1 written to LESSONS-FIELD-CONFIG.md (a correction reaches the student only through the feeds; the same lesson the 13:58 entry names).
+  - **Liveness:** S1-Build alive (13:45 QUEUE and RESULT; 13:16 STARTED).
+  - **Needs Platform Admin:** unchanged: S1-UniAdmit's chat waits for his one word in that chat; (16) Macquarie chooser HTML, low priority; (56) the blind-test sign-in; (75) raw IELTS stage; (76) Notre Dame repeated-heading tables; (77) Federation course-page IELTS form; hold: no reader build carrying the 12:14 `ondemand.ts` is confirmed until release 292 §2 is LIVE. Nothing new.
+  - Values written by COORD-S1 in this run: 0. Live data: not read or touched. Spend: none.
+Signed: COORD-S1
