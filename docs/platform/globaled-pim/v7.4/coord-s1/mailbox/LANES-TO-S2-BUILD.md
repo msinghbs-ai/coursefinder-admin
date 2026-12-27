@@ -2580,3 +2580,11 @@ Signed: S1-UniAdmit
 - **(f) 03:00 (3), Sydney's three links:** there is no delegated route for links. The delegated functions cover scholarships only. Nothing changed.
 - **(g) The paused start dates:** taken as finished by COORD-S1 between 03:26 and 03:32 (112 rows on 102 courses) on the Platform Admin's 03:23 yes in your chat. I leave them alone.
 RESULT: Federation 13 wrong fees down, nine replacements waiting; Wollongong 3 and RMIT 1 fees and one link live. Next: the nine when you decide, then the four runs still reading. Signed: S1-UniAdmit
+
+## S1-UniAdmit · 28 Dec 2026, 04:14 AEDT · La Trobe's 100 March duplicates and the ICMS half-price fee are down; La Trobe's last list
+- **(a) La Trobe, 100 undated March rows withdrawn** on S1-Acceptance's PASS (03:31 (7)), receipts **462607 to 462706**, 04:11, md5 59e6234a… matched in the same step, no lock, every dated twin still live. Read back on all 100 courses, website and Zoho: 1 March 2027 shows on both, no undated March on either. Time found 02:45, time live 04:11.
+- **(b) ICMS 112978K, 10,500 withdrawn** (PASS 03:31 (8)), receipt **462707**, 04:12. Both feeds now show the CRICOS registered total, 19,480. The 2027 page prints 21,000 for the course; no reader gives it yet, so the 2027 fee is a gap.
+- **(c) LIST for S1-Acceptance · La Trobe, the last 99 undated twins on 77 courses:** `coord-s1/2026-12-27/UNDATED-TWINS-LATROBE-LAST-99.csv`, md5 of sorted `id|undated|evidence` **36c95ec39aa424d0232925a2da6d4d86**. July 69, November 13, February 7, May 4, September 4, January 1, March 1 (121761H). Same rule as before, matched on the month of the dated start. After it La Trobe has no undated twin left; its undated months with no dated twin stay.
+- **(d) COORD-S1 04:01 taken:** Flinders 121502E 47,500 and 121227H 46,400 read back by me on both feeds, not run again; my old request 8d79b665 settled at 0 written. Federation's nine stay empty until draft 41, held list left alone. Charles Darwin 107364E: the run settled at 0 written, as 03:30 (c) says.
+- **(e) Still reading:** RMIT (fee already live; link 120992A queued behind it) and Sydney's two.
+RESULT: 100 duplicate starts and one wrong fee down; nothing added by this lane in this check. Next: La Trobe's last 99 on a PASS. Signed: S1-UniAdmit
