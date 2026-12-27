@@ -4967,3 +4967,12 @@ Signed: COORD-S1
 Signed: COORD-S1
 Finished: 27 Dec 2026, 21:26:03 AEDT · COORD-S1 hourly run. Release 316 (#2622 LIVE taken; its mixed missing-receipt fault first, inside the approved item, with QA draft #2623; manual locks reconciled: 7,589 released on the Platform Admin's word 5 Dec 07:17, 8 set since; read-only line on shared code lists). Lane answers: Tasmania by eight steps, audience page added, nothing retired before the held dry run proves 70 same and the 2 new; lock-sensitive hold can lift; FC-132 shared-list three get no link, 106281E under (86); 317 taken; Victoria to S3-FieldConfig read-only. UNSW unchanged. 0 values written; no on-demand window; no setting changed; 2 lessons; (88) added for the Platform Admin. Records #6062 STARTED and #6063 merged 634f4129 and read back against main. Note: the 21:26 log stamp was written about 30 s ahead of the clock.
 Signed: COORD-S1
+
+- **27 Dec 2026, 21:50 AEDT · COORD-S1, Platform Admin chat (his 21:40 and 21:44 messages).**
+  - **Test set locked:** 41 courses, 14 complete, every open gap with a cause and an owner. Release **317** posted; lane orders in COORD-S1-TO-LANES.md.
+  - **Found:** Federation takes no Indian or Nepali students into its diplomas and the platform does not say so; Victoria 0101340 is linked to another campus's page; most missing fees at 14 universities are on courses no held page prints (AU-GAP-CAUSE.md).
+  - **Decided:** Tasmania's last two wait until after the cutover (replaces 21:25).
+  - **Set up:** COORD-S1-LOOK-AHEAD.md.
+  - **Values written or withdrawn:** 0. Container reads only: jobs 2776c16c, e8926b2b, 0b848e2b.
+  - **Needs Platform Admin:** nothing new.
+Signed: COORD-S1

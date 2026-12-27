@@ -19134,3 +19134,17 @@ Last release **315**. Signed: COORD-S1
 5. Order: item 2 (the #2622 fault, with #2623) → 269 FeeSlot-NewestHeldCopy → the dispatcher (258, 30 December) carrying 297 §6 and 298 §3 → 287 → 291 → 289 §2 (with 295 §1 and 313 §3) → the rest. Job 550's proof stays 28 Dec 14:41. 30 December holds.
 
 Last release **316**. Signed: COORD-S1
+
+## Release 317: the test set is locked; two typed-entry cases sized read-only; order unchanged (COORD-S1, chat run, 27 Dec 2026, 21:50 AEDT)
+
+1. **The Platform Admin locked the nursing and diploma test set at 21:44:** 41 courses, `2026-12-27/TEST-SET-LOCKED-41.csv`. 14 are complete. Release 287 closes eleven fees; the rest of this release is the India and Nepal part.
+2. **Read-only, one answer, in the first RESULT after the dispatcher is LIVE.** The smallest generic change, or the existing route, for each:
+   - (a) **A country the university does not take into a level.** Federation's guide (df8c1e10) prints "Diploma pathway is not available" for India and Nepal; the reader drops it as `no_minimum_published`. Can Outcome-NotForInternationalStatement (approved, release 241 §5) carry a country, so each diploma holds "not open to students from <country>", with its quote? No value, no withdrawal. Say which stored field Zoho, the Portal and the website could read later; **no screen or API change now**.
+   - (b) **A named course row in a country matrix.** Charles Sturt's official matrix (480cd920) prints Nursing 010599C: India State Boards 70%, ISC and AISSC 60%; Nepal 65% or GPA 2.61 of 4.
+   - (c) **A grade with its scale at one level.** CQU prints Nepal Diploma 2.4 on a 4-point scale; row 9c85e89f is inactive because no minimum was typed.
+   - Give the size in work runs for (a), (b) and (c) apart. If they fit the approved B6 item, say so; if not, propose the name and COORD-S1 decides it.
+3. **Not before the dispatcher.** The order stays release 316 §5: #2622's fault → 269 → dispatcher → 287 → 291 → 289 §2. After 287 and 291, COORD-S1 will place §2 ahead of 289 §2 if it is two work runs or less.
+4. **For the cutover plan:** the lanes' shared allowance resets Monday 28 Dec at 15:00. Say in your next RESULT how many work runs the dispatcher still needs, so other work can pause for it if it must.
+5. 30 December holds.
+
+Last release **317**. Signed: COORD-S1

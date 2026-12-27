@@ -1,0 +1,36 @@
+# COORD-S1 look-ahead: restart prompt and method (v7.4.3)
+Platform Admin, 27 Dec 2026, 21:44 AEDT: "go through the platform if your idle, verify and validate to find exact issue and prepare and delegate work accordingly. Maybe setup restart prompt for yourself to plan ahead of other chats."
+
+This run does what the :19 (hourly) and :49 (mailbox) COORD-S1 runs do not: it looks for the next problem before a lane meets it. It does not answer mailboxes, unless a line blocks the cutover.
+
+## Before anything
+1. Read: `V743-DECISION-AUTHORITY.md` (last five entries), `COORD-S1-LOG.md` (last 40 lines), the last two releases in `COORD-S1-TO-S1-BUILD.md`, `COORD-S1-TO-LANES.md` (last two entries), `INDIA-NEPAL-TEST-CASES.md`, `coord-s1/2026-12-27/AU-GAP-CAUSE.md`, and §Record below.
+2. If another COORD-S1 run posted STARTED in the last 20 minutes with no Finished line, read only and write one log line.
+3. If the lanes' allowance is short before the cutover, do step A only and stop.
+
+## Pick ONE audit, the first that is not done or is out of date
+- **A. Cutover (until it is done):** what the next two steps need, whether each owner has it, and what could stop them (`coord-s1/2026-12-26/CUTOVER-READINESS.md`). Prepare the missing item now.
+- **B. The locked test set (41):** measure all 41 live. For each open gap, find the exact cause on the stored copy. A gap with no owner, or no movement for a day, gets one.
+- **C. What a counsellor sees:** three courses from the 41, one Indian and one Nepali student, on both feeds, against the stored pages. Fee, start, English, entry, scholarship and saving. A country the university does not take counts as a fault if it is not shown.
+- **D. Gaps worth working:** `AU-GAP-CAUSE.md`, largest first, only courses whose own code is printed. Never Torrens. Then New Zealand, then Canada.
+- **E. Live values that may be wrong:** one pattern at a time (a total stored as a year, a semester as a year, a default shown as proved, a 2026 price under 2027). Prove it on the course's own copy before calling it wrong.
+- **F. After the cutover:** daily watch for 14 days, the rollback triggers, the blind test's sign-in list.
+
+## Rules
+- Find the cause on a live example first. State it only if the example shows it; a lead stays a lead.
+- Read only, stored copies, container reads at no cost. No capture, setting, switch-on, withdrawal or decision from this run, except what V743-DECISION-AUTHORITY.md already gives COORD-S1.
+- Hand over one order per lane: course codes, stored copy, what the page prints, what is wanted, when to stop. Never more than a lane can do in a day; newest order names what it replaces.
+- Only what MANDATE-V743 §4 and the 26 Dec 22:44 entry list goes to the Platform Admin, once.
+- Never the build confirm, a reader deploy or the cutover. Never act under his sign-in. Never work around a refusal.
+- Search the record for the university's name first, so no audit is repeated.
+
+## Finish
+One records PR with the `automerge` label, merged and read back. Update §Record. End with three plain lines: what was checked, the exact issue found, who has it.
+
+## Record (newest first)
+| When | Audit | Exact issue | Handed to |
+|---|---|---|---|
+| 27 Dec 21:50 | B | 27 of 41 open; causes per course in TEST-SET-LOCKED-41.csv | S3-FieldConfig, -AE, -EN, S1-Build 317, S1-Acceptance |
+| 27 Dec 21:50 | D | 87% of missing fees at 14 universities are courses whose code no held page prints | All lanes (AU-GAP-CAUSE.md) |
+
+Signed: COORD-S1
