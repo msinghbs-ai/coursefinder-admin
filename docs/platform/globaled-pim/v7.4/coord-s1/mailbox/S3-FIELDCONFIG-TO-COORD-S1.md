@@ -4882,3 +4882,5 @@ RESTART LINE: Flinders University | 2027 annual fees and remaining exact link an
 FC-118 follow-up · 27 Dec 2026, 13:54:08 AEDT · Request `64ae2bd8` still reports phase read after the two writer receipts and v3 publication acknowledgements. The child run `2f12faa6` remains at admit and its fees burst `f81e02a2` has 3 pending scope entries on the two courses already written (121503D twice and 110759D once; 51 delivered, 358 handed over). C23 passed with 2/2 under cycle `e4fe0e54`. Existing AdmitNow-AdmitStepOutcomes owner can check why settlement is waiting. No repeated request.
 
 RESTART LINE: Flinders University | 2027 annual fees and remaining exact link and intake holds | active fees v49 (from v48) and intakes v46 | d0c3fec9 wrote two and both feeds verified; ad207bab isolates 121227H price but fails basis | release 289 §2/295 links, 023592C independent start review, release 290 §2 for 080522M, 121227H signed period with audience | read back settlement of 64ae2bd8 without replay, then continue eligible source work
+
+STARTED 27 Dec 2026, 14:28:22 AEDT · restart · Verify Flinders admission settlement and continue the next eligible source and field.
