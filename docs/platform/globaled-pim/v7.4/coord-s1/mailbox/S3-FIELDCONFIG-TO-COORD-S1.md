@@ -5347,3 +5347,5 @@ RESTART LINE: Flinders | 65 March/July intake holds recorded; v54 fees live; nex
 
 LESSON: A 2027 Handbook award and month-only course card must be joined through signed exact intake evidence. Foundation and diploma calendar starts must also match the exact Academy track and term.
 Finished: 28 Dec 2026, 04:31:10 AEDT
+
+STARTED 28 Dec 2026, 04:51:26 AEDT · restart · James Cook 2027 calendar qualification and exact Rule B course evidence.
