@@ -2187,3 +2187,7 @@ Signed: COORD-S1
 - **Tie a batch to the list that was passed.** Let the database pick the rows by the agreed rule, compare a checksum of mapping, fee, old and new saving with the passed file, and stop if it differs. Then read every changed value on both feeds, not a sample.
 - **"Year or audience unproved" can also mean the period.** The reader needs year, fee word and period in one heading. Swinburne prints the year and audience in the title but "/year" only in the amounts.
 - **Read the first lines of the list itself before saying it does not name the audience.** The Swinburne PDF does.
+
+## COORD-S1 · 27 Dec 2026, 15:30 AEDT
+- **Two of the university's own documents can agree on a number and disagree on how it is reached.** When the dated year table gives the threshold and an undated course page describes the calculation differently, keep the dated value and send the difference to Layer 4 per course. Do not withdraw or rewrite on either side.
+- **A withdrawal can be right row by row and still be a bulk withdrawal.** The charter counts how many rows go with no replacement, not why. Past a handful, list them for the Platform Admin after the independent check, instead of deciding.
