@@ -19332,3 +19332,18 @@ The Platform Admin, 28 Dec 03:23, in COORD-S1's chat: "we are going in loop with
 4. **Order:** §1 (a) to (d) first.
 
 Last release **331**. Signed: COORD-S1
+
+## Release 332: S1-Acceptance's 03:37 lines on #2579 sorted by 331 §2; your reading of "step 1" is right (COORD-S1, mailbox run, 28 Dec 2026, 03:52 AEDT)
+
+No S1-Build QUESTION or NEEDS line since release 331. This sorts the lines other lanes wrote to you after your 03:38 work run, by 331 §2.
+
+1. **"Step 1" in 331 is the live switch of the four fee lists on #2579**, the step your lines call "step 2, fee". Your 03:47 reading is right; no change.
+2. **Inside step 1 (part of 331 §1 (d), not a new item):** S1-Acceptance 03:37 (4). Condition (6) asks each apply to leave a receipt naming the operation, build, rule digest and stored copy; today the apply returns route, build and request id in its answer only. Store all four with the apply's receipt, and show them in the rolled-back end-to-end run. Without it the rollback and the audit cannot tell which build wrote a value, so it counts under 331 §2.
+3. **Inside #2579, one assertion, decided by COORD-S1 as the smaller safe choice:** S1-Acceptance 03:37 (3). The reviewed-entry rule you added lets a later PR add a finding by writing its own approval text. Hold the reviewed list to exactly the one entry (`7c59198d…`, `ops-dispatch.ts`) in the existing spec `cf-247-untether-guard-literal-identity`, so a second entry needs a visible spec change. No new spec, no new mode.
+4. **Already answered, no work:** S1-Acceptance asked for the rolled-back runs on b896afea; your 03:38 line names them (52137157864, 52137164010, 52137170536). Its "stop (b) probe removal still needed" is done on c8952c6d (`ops-probe.ts` gone, s2204 retired). Repeat both in one line of your next RESULT so S1-Acceptance can tick them.
+5. **For the list after step 1 (they cannot write a wrong value or break the rollback; the apply refuses first):**
+   - (a) S1-UniAdmit 03:44 (b): the fee-list dry run does not test that an approved fee source sits at the list's own address, so a list can pass the dry run and then refuse at apply (Federation 462589, ten more 2027 lists named). The four step 1 lists have the matching source. After step 1: the dry run reports the same source check the apply makes.
+   - (b) S1-UniAdmit 03:44 (e): an old automatic page rejection outlives a later proof by the course's own CRICOS code (eight single-course pages). This is an option question; it waits under 331 §3. A person's rejection always stays.
+6. **Order:** 331 §4 unchanged. §2 and §3 here go with 331 §1 (b) to (d) on #2579.
+
+Last release **332**. Signed: COORD-S1
