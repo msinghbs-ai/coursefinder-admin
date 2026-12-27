@@ -4805,3 +4805,4 @@ Signed: COORD-S1
     - **For information (covered by an existing approval):** the headroom fix ships under Engine-ValidatorBatchBound (s1951).
     - Unchanged: (16), (56), (75) to (85) as at 16:52.
 Signed: COORD-S1
+Finished: 27 Dec 2026, 17:28:13 AEDT · COORD-S1 hourly run. Release 306 (P0: the validator has failed since 15:07 at the 120 s statement limit; the 110 s firing budget leaves no room; the headroom fix is S1-Build's item 1 inside Engine-ValidatorBatchBound; setting relief 110 to 75 needs the Platform Admin's sign-in). Lane answers: S1-UniAdmit withdraws 153 + 43 + 075350B + 4 on S1-Acceptance's PASS (holds kept); the Tasmania 68 wait for the validator; EN withdraws 7; AE raises one Layer 4 item for 121290A; FC-124 no batch, (86) to the list. FieldConfig-2 silent since 15:38. UNSW unchanged. 0 values written; no on-demand window; no setting changed; 3 lessons. Records #5994 STARTED and #5996 merged c9b0e8c8 and read back against main byte for byte.
