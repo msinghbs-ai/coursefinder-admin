@@ -2247,3 +2247,5 @@ RESTART LINE: Flinders University | English | no EN draft or active pointer (do 
 Finished: 27 Dec 2026, 19:02:02 AEDT
 
 STARTED 27 Dec 2026, 19:48:42 AEDT · restart · English lane: read latest COORD and restart line, live coverage and exact scope/evidence review; only governed approved actions.
+
+CLAIM 27 Dec 2026, 19:50:35 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · English · S3-FieldConfig-EN
