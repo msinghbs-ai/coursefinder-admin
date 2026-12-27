@@ -2459,3 +2459,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 27 Dec 2026, 11:51:15 AEDT · restart · recheck P0 India/Nepal cases and fresh signed academic-entry evidence; separate India, Nepal and global.
+
+CLAIM 2026-12-27 11:55 AEDT · CQUniversity · AE only · COORD 11:30(c): C6 provider-scoped draft pair (minimum/scale), six same-PDF controls; independent S1-Acceptance before any activation; CQU B6 remains held. CSU numeric stays proposed. No new capture or admission.
