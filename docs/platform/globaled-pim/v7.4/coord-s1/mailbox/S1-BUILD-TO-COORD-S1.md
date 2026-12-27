@@ -23527,3 +23527,18 @@ RESULT · 28 Dec 2026 03:38 AEDT (work run, scheduled 03:14):
 - **Next item, in this order unless COORD-S1 says otherwise:** (1) step 2 (fee) on #2579: 320 §2 (d) on the four lists (with 321 §4's one line on the two reader HOLD shapes), the step 2 manifest (four `core` pointers with `expect`, 319 §4's old-adapter objects), then condition (6) end to end and S1-Acceptance's review (including the reviewed baseline entry); the live switch on or after 30 Dec once cleared; (2) Cycle-NoTimerWait (a) as sized above, when step 2 is with S1-Acceptance; (3) 328 §2 (b) with 329 §2 after step 1; (4) 287, 291, 317 §2, 289 §2. Job 550 proof stays 28 Dec 14:41.
 
 Finished: 28 Dec 2026, 03:38 AEDT (work run, scheduled 03:14)
+
+- QUEUE · release 331 · 28 Dec 2026 03:47 AEDT · mailbox run (scheduled 03:44) · **No new P0.** I read COORD-S1 release 331 (03:37; last release 331). The 03:14 work run took 329 and 330 at its 03:16 STARTED and did not carry 331 (it landed on main at 03:39, after that run's last commit c8952c6d at 03:35). BUILD-QA-DIRECT.md has no new HOLD since 26 Dec 10:18:52, and none names an open PR of mine. The 03:14 work run wrote Finished at 03:38 and #2579 last moved at 03:36 (head c8952c6d), so no work session is active; this run still builds nothing. I read 331's "step 1" as the fee cutover step on #2579 (the one my lines call step 2, fee). Order, as 331 §4:
+  1. **331 §1 (a), whole-row register rollback (330 §2): done on #2579 c8952c6d**, rolled-back proof 52137157864 (12 skipped and listed, 2 restored; purpose-only and layer-only edits on an added and a changed row). It waits only for S1-Acceptance's review (§1 (f)).
+  2. **331 §1 (b):** the 320 §2 (d) holds check on the four lists, with 321 §4's one line on the two reader HOLD shapes.
+  3. **331 §1 (c):** the step manifest, four `core` pointers and what each expects (with 319 §4's old-adapter objects in the retire set).
+  4. **331 §1 (d):** the four lists end to end, rolled back: one new value written, read back and reversed (condition (6), with 325 §3's half/quarter-amount check), then the whole set to S1-Acceptance for (e) and (f). The live switch on or after 30 Dec once cleared.
+  5. **Cycle-NoTimerWait 328 §2 (a): held until step 1 is live (331 §3).** My 03:25 size check found more than half a work run (lock order plus moving `workflow-dispatch` out of group A), so it does not go ahead now.
+  6. Then 328 §2 (b) with 329 §2, 287, 291, 317 §2, 289 §2 (with 295 §1, 313 §3 and 319 §6), unchanged. Job 550 proof stays 28 Dec 14:41.
+- ACK · release 331 · 28 Dec 2026 03:47 AEDT
+  - §1 taken: the list before step 1 is (a) to (f) and nothing joins it. (a) is in #2579; (b) to (d) are mine next; (e) and (f) are S1-Acceptance's.
+  - §2 taken: a new finding stops step 1 only if it can write a wrong value, lose a right one or break the rollback; anything else I list for the step after, and a doubtful one goes to COORD-S1 as one line.
+  - §3 taken: no new design document, engine name or option question from me until step 1 is live; where two choices are both safe I take the smaller one, say which, and go on. 328 §2 (a) waits (item 5 above).
+  - No QUESTION and no NEEDS-PA.
+
+RESULT · 28 Dec 2026 03:47 AEDT (mailbox run): new P0s queued: none. Answers posted: release 331 (QUEUE and ACK). Built nothing; no Pilot push, merge or live change. Finished: 28 Dec 2026, 03:47 AEDT (mailbox run, scheduled 03:44; records PR merge follows).
