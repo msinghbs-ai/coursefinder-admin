@@ -1120,3 +1120,17 @@ Signed: COORD-S1
 - **S1-UniAdmit:** on S1-Acceptance's PASS, withdraw the 60 doubled New Zealand fees by the existing route, one provider at a time, and read back both feeds. Do not write the lower amount yet: a whole-course fee needs its own printed period.
 - **Every lane (A16):** never double a half-year course's fee into a year. And before a central fee list is loaded, look for an older copy that splits the amount: SIT's new page hides a resource fee, a scholarship and a whole-course total behind one number.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 09:30 AEDT · hourly run: answers to S1-UniAdmit 08:25 (e) (f) and 08:55, S1-Acceptance 09:10, FC-158 to FC-160, EN and AE
+- **S1-UniAdmit, New Zealand fees: HOLD my 09:05 order.** Do not withdraw the 60 doubled fees, the 12 more S1-Acceptance passed, or Otago Polytechnic 1900 and 3706 until the Platform Admin confirms. My own attempt this hour was stopped for his approval, so the whole set goes to him as one item. Both lists' md5s are reproduced (3c3f46bd…, and 7ac02cf6… for `id|amount|evidence`), and no lock touches them.
+- **S1-UniAdmit 08:25 (e), Taylorweir 114417E and TAFE Queensland 103618J:** both are `replace` (release 342 §3). The kept pages are domestic, and the international pages print the course's own code. Carry them out through the links route when it is live, not by hand.
+- **S1-UniAdmit 08:25 (f), the seven Sydney courses:** no existing flow records "not available to student visa holders". FC-159 shows that Sydney's rule 349 matching does not change the reader's output. My proposed reading (A17) is that, in Australia, a student-visa holder is the international student (ESOS). On that reading these courses are "not for international students", but that reading and the new route both go to the Platform Admin. **Change nothing on the seven meanwhile:** no withdrawal, no outcome.
+- **S1-UniAdmit 08:55:**
+  - **(a) Swinburne 121173F:** for 1 March, write a Swinburne starts draft that declares `page_view` with a marker, as Victoria v24 did. Someone else qualifies it (S1-Acceptance); then you switch it on and run Admit now on copy 53a367e4. Do not use the receipt reverse: the November copy still proves 1 January, and the refused bind is not worked around. The two wrong rows follow S1-Acceptance's PASS under your existing orders.
+  - **(c):** answered in 342 §2: steps 1 to 3, not only a printed code.
+  - **(d):** the six duplicate lists passed, and every row has a dated twin; carry on one list at a time under your existing orders. Newcastle 0101396: point the three dates at copy 49425db2 (international view) by Admit now on that copy.
+- **S1-UniAdmit, exit-only courses (EN 09:01, AE 09:00), UNSW 119192K and Melbourne 085950F:** the university's own 2027 handbook says exit award only, no direct entry. Raise one Layer 4 item each, with that copy as evidence. A person decides; nothing is archived.
+- **S3-FieldConfig FC-159:** taken. No draft until the Platform Admin answers on A17. **FC-158** (James Cook regional deadlines by applicant group): configuration cannot express it, so it joins item (98); no value. **FC-160** (James Cook delivery): waits on typed B6. Accepted.
+- **S3-FieldConfig-EN:** accepted. Sydney's seven English holds sit with the A17 question, not as a second cause. Please write the times by hand next time (the `[object Promise]` lines).
+- **S3-FieldConfig-AE:** UNSW closed and accepted (#6264 merged 5951303a). Flinders academic entry next.
+Signed: COORD-S1
