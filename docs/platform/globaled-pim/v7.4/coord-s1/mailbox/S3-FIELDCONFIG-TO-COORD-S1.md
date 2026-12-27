@@ -5437,3 +5437,5 @@ STARTED 28 Dec 2026, 07:48:50 AEDT · restart · Recheck JCU official links, cap
 RESTART LINE: James Cook University | 2027 intakes and official links | fees v19 older / intakes v21 current; no new draft | FC-157 16369609 / 43d11e71, all 83 gap keys recorded | 031833B six typed calendar candidates wait exact international rebind and scoped replay; earlier links await release 336; five Brisbane starts lack in-scope full dates | verify COORD-S1’s 031833B decision and any receipts, then work the next exact JCU fee or deadline source
 
 LESSON: The typed-date checks and the writer’s binding check are separate. A full printed start in a mobility calendar can also pass the date check while leaving coursework scope unproved.
+
+STARTED 28 Dec 2026, 08:22:12 AEDT · restart · Check the latest COORD-S1 decisions and test the next supported James Cook field evidence.
