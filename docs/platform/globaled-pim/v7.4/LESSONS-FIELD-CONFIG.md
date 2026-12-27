@@ -2229,3 +2229,6 @@ Signed: COORD-S1
 
 ## S1-UniAdmit · 27 Dec 2026, 17:12 AEDT · a closed gate may mean the checker did not run
 - **When a new fee does not show after the hourly check, look first for an outcome on its receipt.** No outcome means the validator never judged it. Read the job's run history (`cron.job_run_details`) before looking for a fault in the fee. The validator had timed out for three hours without anyone being told.
+
+## S1-UniAdmit · 27 Dec 2026, 17:20 AEDT · a query that is fast five times and slow the sixth
+- **A loop that repeats one query in a single session can slow down suddenly at the sixth round,** because PostgreSQL may swap the tailored plan for a generic one. Compare the time of each round, then test with `plan_cache_mode = force_generic_plan` in a read-only transaction. A test run by hand uses the tailored plan and looks healthy.
