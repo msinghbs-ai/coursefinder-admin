@@ -5374,3 +5374,10 @@ STARTED 28 Dec 2026, 05:28:30 AEDT · restart · Check COORD-S1's latest intake 
 RESTART LINE: James Cook University | 2027 fees and intakes | fees v19 / intakes v21; no new draft | FC-150 audit, proof jobs 775744ed and 34d31990; intake db21f204 / 523fddf4 | FC-143 needs exact tuition-only confirmation; grouped intake date route still held | check the next eligible JCU fee-gap course for a university-issued 2027 tuition-only amount and exact onshore scope; submit only supported cases
 
 LESSON: When a course card includes SSAF and its FAQ calls the identical amount tuition, require a 2027 source that expressly separates the charges for the exact onshore offering. A matching amount or another campus’s fee schedule does not establish fee basis.
+
+- **FC-150 follow-up · 28 Dec 2026, 05:37:46 AEDT · JCU mobility:** 3 of the 59 outstanding fee keys classified. 044939G and 044940C need exact offering/load evidence before applying the signed 2027 tuition-only table (8c7e9be0); 046079G is exchange and pays tuition at its home institution. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A304%3AL306). Zero admissions.
+
+RESTART LINE: James Cook University | 2027 fees and intakes | fees v19 / intakes v21; no new draft | FC-150 jobs 775744ed and 34d31990; mobility 8c7e9be0 / f08a1338; intake db21f204 / 523fddf4 | FC-143 awaits exact tuition-only proof; mobility 044939G/044940C await exact offering and load; grouped intake scope held | check the next uncovered non-mobility JCU course for a current university-issued tuition-only amount and matching onshore offering
+
+LESSON: When a course card includes SSAF and its FAQ calls the identical amount tuition, require a 2027 source that expressly separates the charges for the exact onshore offering. A matching amount or another campus’s fee schedule does not establish fee basis.
+Finished: 28 Dec 2026, 05:37:46 AEDT
