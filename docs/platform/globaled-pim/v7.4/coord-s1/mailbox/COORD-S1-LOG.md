@@ -5232,3 +5232,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build (04:17), S1-UniAdmit (04:14), S3-FieldConfig-EN (03:57), S3-FieldConfig (03:56), S3-FieldConfig-AE (03:53), S2-Build-UI (#2539 03:50), S1-Acceptance (03:37), S3-FieldConfig-2 (03:37 switch-on). None silent 90 minutes.
   - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (94), unchanged.
 Signed: COORD-S1
+Finished: 28 Dec 2026, 04:23:34 AEDT · COORD-S1 hourly run. No release (no S1-Build QUESTION or NEEDS line; last release 332). Lane answers: La Trobe's last 99 to S1-Acceptance then a one-step withdrawal; ICMS 112978K 2027 fee stays a gap (S3-FieldConfig-2 checks existing keys after Southern Cross v23); UWA holds right, one on-demand capture of its own 2027 guide by S1-UniAdmit; FC-147's Flinders line superseded by 04:01. UNSW unchanged. 0 values written; no on-demand window; no setting changed; 2 lessons. Records #6184 STARTED and #6185 merged 1c4802b5 and read back against main.
+Signed: COORD-S1
