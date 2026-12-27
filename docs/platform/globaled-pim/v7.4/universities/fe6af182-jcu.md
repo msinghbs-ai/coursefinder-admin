@@ -733,3 +733,5 @@ The current [JCU Brisbane tuition PDF](https://www.jcu.edu.au/__data/assets/pdf_
 | 113866K | Diploma absent from this PDF; no borrowing from the Bachelor. A$30,176 retained in canonical and both consumers. |
 
 No registration, reader draft, activation or admission. The reads are evidence probes; no change reached the 5-positive/negative/conflict/unchanged qualification gate. **59/129 fee gaps and 83/129 dated-intake gaps before and after.** FC-143 tuition-basis hold and calendar item (95) continue. [Register rows 307–311](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A307%3AL311).
+
+**121157F edition cross-check.** The [earlier Brisbane PDF](https://www.jcu.edu.au/__data/assets/pdf_file/0004/2373907/Tuition-Fees-2027_v2.1.pdf#page=1) distinguishes the `[36cp]` MBA (A$40,512 annual; A$60,768 estimated total) from the `[1.5-Year]` MBA (A$40,520 annual; A$60,780 estimated total). The successor drops the separate `[36cp]` row. The catalogue and signed course source identify 121157F as 36cp. Leave it held until JCU supplies an exact current variant and campus price.
