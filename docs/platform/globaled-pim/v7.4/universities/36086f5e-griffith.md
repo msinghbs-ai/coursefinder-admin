@@ -324,3 +324,46 @@ Retained current-bound incomplete/score/component comparison leads (not automati
 - 002436M · 131187 · evidence 4829e353-489e-4690-b1ef-e8e21001a56e / SHA 939c7e95793ebb9ca8dbcd49b0e6e31bc9a8704d4b4508645e2d7e225b9bd158 · signed text 19ae7b96-5487-4b07-b8d2-d5f8953af644 · retained 277b814d-8cf6-498d-a32c-f812c6a22f90 (7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}) · typed {"source":"block","overall":7,"components":{"reading":7,"writing":6.5,"speaking":7,"listening":7},"minimum_band":6.5} · index absent
 - 116391E · 131311 · evidence 66fef7b8-fd8f-4874-97c5-8d45da3f8ec8 / SHA 0b997a88a1ddb924291397abb30a8cd0ef88fa9e339bb7b95a5f951e7c078689 · signed text 94b783cf-e250-462f-b18f-b3ebf5c8eabc · retained 471c8221-da06-4002-8c3e-76f376c9f76d (7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}) · typed {"source":"block","overall":7,"components":{"reading":7,"writing":7,"speaking":7,"listening":7},"minimum_band":7} · index absent
 - 103304E · 131542 · evidence c9a21698-d00b-45df-ae35-c9de06bce84a / SHA 26177fe3eb4e1bca0b793e5752d813b80827199e0adc4f2adcbd3f6301af810b · signed text 58d42c26-7ddc-4c88-8f80-24ce02492599 · retained aa067a60-239d-4fc9-aeaa-04afa0a132c6 (7.00 {}) · typed {"source":"block","overall":7,"components":{"reading":7,"writing":6.5,"speaking":7,"listening":7},"minimum_band":6.5} · index absent
+
+## FC-143 · 28 Dec 2026, 01:55:35 AEDT · Griffith University 2027 fees
+
+**Held on domestic-view conflict.** COORD-S1 01:03(g). 22/276 fee gaps before → 22/276 after. No admission gain, canonical receipt or consumer delta. Stored pages only, zero Firecrawl credits. All six international-copy fees matched. 002436M and 005100M stayed empty on the draft. Domestic-addressed 0100672 still returned AUD 40,000, so the draft stays held. The retired v17 manifest is the exact same full mapping digest as the v15 baseline.
+
+**Evidence.** 083738D, [first-party stored page](https://www.griffith.edu.au/study/degrees/master-of-environmental-engineering-5593?location=intl), `8cf86f96-46e9-4059-ac18-f74babd2b099`, SHA-256 `e28db8d08994c13cf068cb655e5bb89b8b8af7814a58b749453573be2f246c96`, text job `2234a9a2-1bf6-43e5-8ba8-56ef1bc7e1f1`. September 2026 timestamp on old bare 083738D copy; newer bound international copy already reads AUD 48,500 on the baseline. Baseline jobs `fd768244-4838-4733-8021-4cbf2d90e37b`, `3d7003f8-2ae3-4a60-aee5-400379c63a3b`. Draft `8994f28e-7ce2-42e6-b30b-4c0e4865ee2e` done, 9/9 cases on reader `ab625ae58695`. The six intended fee rows passed identity, audience, quote, basis, target year and period checks. The ninth case is a failed conflict check and blocks qualification.
+
+**Unsaved rule** based on fee v15. Preserve the other settings. Mapping SHA-256 `cab0097676737f11af819ea8da559b35df8293b2e98dac5b3e8b890766195d1c`, fee rules SHA-256 `878ed786c9af81c8730757dd4b8d6fb16056e265ddcbfe29818d7ca605088666`.
+
+```json
+{
+  "remove": [
+    "patterns.fee"
+  ],
+  "set": {
+    "patterns.fee_page_year": "(?:studentType:\\s*International\\s*(?:Fee\\s*(?:\\(INDICATIVE\\))?\\s*)?|Fee\\s*\\(INDICATIVE\\)\\s*)\\$([0-9,]+)\\s*(?:per year\\s*)?20[0-9]{2} indicative annual fee(?=(?:(?!(?:studentType:|Fee\\s*\\(INDICATIVE\\)))[\\s\\S]){0,20000}?An International student pays tuition fees)",
+    "fee.year_from_page": true,
+    "page_view.window_chars": 8500
+  },
+  "append": {
+    "year_context": {
+      "re": "studentType:\\s*International\\s*(?:Fee\\s*\\(INDICATIVE\\)\\s*)?\\$[0-9,]+\\s+per year\\s+{year} indicative annual fee",
+      "source": "text"
+    }
+  }
+}
+```
+
+| Course or control | Case | Evidence | SHA-256 | Baseline | Draft |
+| --- | --- | --- | --- | --- | --- |
+| 083738D | positive | `8cf86f96-46e9-4059-ac18-f74babd2b099` | `e28db8d08994c13cf068cb655e5bb89b8b8af7814a58b749453573be2f246c96` | AUD 48,500, 2027 | AUD 48,500, 2027 |
+| 0100413 | positive | `f7c3bf24-fb48-4aab-91a5-eb6ba538f73b` | `3dee88b22e796912657369cde8d57468c28632b3c45339e4fd96b736c335afa6` | AUD 38,500, 2027 | AUD 38,500, 2027 |
+| 086337G | positive | `eb146b5e-9e97-4905-98da-e357bdd6c36f` | `3ffbbdf23564619ee137962cd610d4af6da6736d2cd68126ded6e75276454cc3` | AUD 47,000, 2027 | AUD 47,000, 2027 |
+| 081667G | positive | `1da568d3-d2f2-4078-aab8-7df8a25fc290` | `71349dd35f74bad275ef4d1f147ec67fe0819f5860d189f11de1f8947852943c` | AUD 43,000, 2027 | AUD 43,000, 2027 |
+| 084029C | positive | `5827a297-ae36-4b77-9219-e89714b00019` | `f6d1e61df1743b01e5de41a08cdff342cf4cc4ec6380d8aac164c7569b942338` | AUD 43,000, 2027 | AUD 43,000, 2027 |
+| 086345G | unchanged | `e3fce12a-0d47-4f0d-93b8-b7f420107634` | `a352e7647c2168f3e0a4697a4c31c82bcf22ab3520afa4707122f7434a22640f` | AUD 48,500, 2027 | AUD 48,500, 2027 |
+| 002436M domestic view without International marker | negative | `4829e353-489e-4690-b1ef-e8e21001a56e` | `939c7e95793ebb9ca8dbcd49b0e6e31bc9a8704d4b4508645e2d7e225b9bd158` | empty (not_international_view) | empty (no_page_year) |
+| 005100M domestic URL containing International content, $40,000 vs $37,000 in catalogue | conflict | `9f39e257-1b96-4930-bc2e-63869283d31e` | `2bb3697b379d4d6b68b120fbe70d2268cae048a78eb3354410e9be8fe88cadc7` | AUD 40,000, 2027 | empty (no_page_year) |
+| 0100672 domestic view with International marker | additional conflict | `33978a8f-9c07-465c-aae0-72f51988b667` | `54408aff72cf6ec73b4a3317c3814b12f4db8bd50a459d975f979034f6849900` | AUD 40,000, 2027 | AUD 40,000, 2027 |
+
+**Next.** COORD-S1: 0100672, evidence 33978a8f, still reads from ?location=dom despite its selected-view requirement. Keep held and find a clean stored international copy.
+
+**Lesson.** A domestic selector URL can carry an International marker and price. Test mandatory refusal with that exact copy before widening the reader’s view window.
