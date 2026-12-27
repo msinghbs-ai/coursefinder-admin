@@ -2629,3 +2629,65 @@ Lesson: 27 Dec 2026, 17:56:28 AEDT · Flinders / Academic entry — Independent 
 - AU53 reader status returned 32 exceptions and coverage 53 rows. Flinders 477 active, gaps 100 links, 173 fees, 299 dated intakes, 476 deadlines, 53 English, 289 entry, 262 description, 1 campus, 85 delivery. Zero Firecrawl and AI. Flinders 2027 A935:L938 and AU53 J17 verified, entry A2146:L2148 checked. COORD-S1 17:30 (f) holds FC-125 delivery and the pending link evidence.
 
 Lesson: A proof pattern must work after the reader slices text at the match. A forward check for the award title kept the annual fee quote intact; the live international toggle and the stored negative controls establish the audience distinction.
+
+## EN · 27 Dec 2026, 18:03:43 AEDT · F1 governed correction + all remaining signed fee-list programme leads read
+
+Fresh mandate and current decisions read; READER-STATUS 32 exceptions (fees/intakes), FIELD-COVERAGE-ALL 53 rows, AU English 10,063/11,181 with 1,118 gaps; English mapping status 52 not switched on, 1 older build, 0 current. Flinders 424/477, 53 gap. Gap-closure summary is stale (475 active / 422 admitted as of 19 Dec); live catalogue wins. STARTED 45c27e2efeb21c7c66c2ff44d2e29bf43e664b46; CLAIM b40efb61503c34351b95433c738ae0ec47ba72fc.
+
+COORD-S1 17:30(d) + S1-Acceptance 17:15(7) PASS and PA 06:00 "take down now": all 7 exact active OET rows from general source 45eeee59-cd28-4a75-b74f-f79845da6feb; no lock; active singleton AU CRICOS; OET 300/C+ and other 4 tests. Prior 72 receipts (461053–461124) verified still withdrawn. Governed security.course_english_row_withdraw_v1 only, evidence d3609236-01a0-466f-9cfc-fac53440fbc0, dated scope list 23 Jan 2020; 7/7 reversible exact receipts, publish refreshed 7/7 with head advanced, revision 1798354757791. Post: all 7 canonical rows withdrawn, every remaining 157 active OET row identical to opening 164 minus these seven; Website + Zoho v3 all 7 exact arrays preserve DET/IELTS/PTE/TOEFL_IBT values and omit OET, equality checked against preflight. Coverage unchanged 424/477. No other field write, no mapping change or approval, no English field/admit-now job (R297 test scope key absent).
+
+| CRICOS | withdrawn row | exact signed own evidence | receipt |
+|---|---|---|---|
+| 059113D | 6d4b35aa-2159-4843-88dc-c2b2151942d5 | 124bb216-07d7-4b4f-8bf5-bf58b3ba8b04 | 461342 |
+| 109406F | de965881-e397-45ea-8b26-ad3407e98821 | 72173d5b-f98f-41f0-83c9-0ec0856e7342 | 461345 |
+| 080523K | 59758c85-8e46-48f6-9457-0a59b19b68d9 | 54cc2c4c-7a29-4d84-84c5-2534880bafcc | 461339 |
+| 109405G | c767c0ea-f065-41c5-8a99-77c993aacefd | 18ad2f54-e0c7-43ad-bd1d-2209842fad57 | 461343 |
+| 080524J | 5e73dc88-886a-4ec2-9d11-96ce52389557 | 34d764cd-6c25-4cf8-95dc-301ba97d53c1 | 461340 |
+| 085900E | 667e46d2-c4bf-44b8-852c-a44bb08bbfaa | e42279f9-11df-44ef-a45e-80bb52b27470 | 461341 |
+| 106667J | d227c40b-5e75-4a0a-8edd-3c1dac98c152 | 0257edbf-7028-411f-9ea6-61a760fc545b | 461344 |
+
+**Next source step executed, not re-captured:** signed fee schedule 0ce8313f-f27e-43cb-a3fe-d6033dfdc598 discovery only. 20 distinct 2027 Handbook slugs for 16 codes had neither a stored exact address (case insensitive, no query string) nor prior recent crawl. 20 bounded direct_first captures all done; each 1 page/1 Firecrawl credit; child windows all closed; parent 09096e0a-b26c-41fe-aa84-4a1677f31c23 closed: plan 40,674→40,654 (20 credits, parent reports 0 but every child charged 1). 0 AI. Signed page_text_v1 ddab18a6-f5d3-4672-aa84-06a448aea505, 20/20 success, intended build ab625ae58695, estimated container $0.0100, 0 repeats. Central 34-name OET list signed d612cd43-bf2a-4c94-b613-4a50d2e99054, no numeric scope from list. All 20 texts no OET/Occupational English mentioned. All 16 canonical active OET rows still active, general policy evidence, no locks, other four tests. Six independent review candidates have exact printed singleton CRICOS + active onshore international offer and only central English policy pointer, none named on OET list (scope caution noted for broad science or regulated psychology). 113437J corroborating own marketing e3c3faf1-f40d-4747-81a0-6ed66450597e signed 4710b5e2, no OET; offshore GCLMHWWCOS unrelated and excluded. **No withdrawal of these six without independent PASS and COORD decision.**
+
+| CRICOS | live OET row | programme slug(s) | disposition |
+|---|---|---|---|
+| 0100912 | 448d9bb5-746a-4e5a-bddc-e7836e044a21 | MPPSC | candidate — Professional Psychology, not in list; registration prerequisite is NOT numeric English authority; independent check regulated-course context |
+| 011329F | f66e3ce8-645e-43b0-add5-52f0207001bd | HBSC | candidate — general Science Honours, no named study area; independent assess breadth |
+| 011853G | 914682fe-cffe-45b8-a0fd-8e0d1ecf1db3 | HBCOM | candidate — Commerce, no named study area |
+| 048576G | f01df2df-7009-4286-825b-1ad305ec72b8 | HBARCH | candidate — Archaeology, no named study area |
+| 079417M | 31ee77a4-4b0c-4e14-b18e-94c4065e0f9a | GCSCWRM | candidate — water resources (science), not Environmental Health Practice |
+| 080526G | 1bb12ff3-2ab4-4591-b12b-d2c26be277f5 | MEH | hold — Environmental Health Practice near match; no numeric OET authority |
+| 082818A | dff8ab37-9b8d-43d5-b8b8-968d6ad013ab | MSCAQ | hold — teach out 2026; lifecycle review |
+| 083454E | 15cb6bf2-ea3e-4539-b123-3e95820e5c62 | MSCB/MSCCM/MSCES/MSCMT/MSCPS | hold — five distinct programme variants under same CRICOS; not singular offering identity; all general EN policy links, no OET; independent cohort decision needed |
+| 105119A | 48abd7ef-09a7-4c66-8b5a-d8f8a2110571 | MDSC | hold — mixed live/teach-out offerings; identify current scope (one active and one teach out 2025) |
+| 106250A | f72c0de7-f49c-446c-96f0-6d13b3f65dcf | GDPMCM | hold — exit-only no CRICOS printed; exact fee lead not enrollment proof |
+| 111468G | 1cb7e3a7-1fb6-42ee-8df3-2af7f5af4206 | MDPLA | hold — disability policy/practice named/near match |
+| 111469F | 1944f8f6-79b7-418e-bcba-190fc2352467 | GCDPL | hold — disability policy/practice named/near match |
+| 111470B | 18827bb7-007d-42a1-8618-ef210d186903 | GCDP | hold — disability policy/practice named/near match |
+| 111472M | a8191b98-8d26-4855-ba28-ac5842784c47 | MDPL | hold — disability policy/practice named/near match |
+| 113437J | 70934ad1-532a-4ee2-af78-fd765687dfe2 | GCLMHWWC | candidate — workplace/community mental health, Human Sciences and Culture; exact marketing corroboration; no named OET discipline |
+| 113747F | 1179a8cb-1bf8-4000-91b2-a7cfe134ee0a | GCOACW | hold — older adult care overlaps aged care/healthy ageing; no numeric OET authority |
+
+| programme | signed evidence ID | SHA256 | capture ID | child window |
+|---|---|---|---|---|
+| GCDP | 6859f4a1-65f3-4cfb-8d94-04eb6314661c | 792f01b6eb3a33f1e7b20f69764781c0d645393d53bc8e11bdc6772a18ec76e2 | 82d13302-c107-46ab-b999-77cc4c53aebf | b9933fdc-d64f-459e-a847-0312d6e888e1 |
+| GCDPL | 524db5f0-4839-4fce-a29b-f647d35451b3 | 628851d31591fb952c9083583721bae15ca77491c30cefb1bba48502d06dee7c | 5aa52c3d-20fb-42a6-b92c-dbe74ba6dd55 | bac3067c-a892-479b-a953-580c04ae8fb7 |
+| GCLMHWWC | 8572d789-fb7f-428b-a500-b0f91f5b9a3a | 87a76f522daf3e86d6d4a1f69415646cd2aed85d64c71c70fad1846d3ccdfb9d | f02ea22c-4f95-4716-83ad-1d638badf5fd | 61e32869-2725-4030-9e4b-ce8500d97226 |
+| GCOACW | 5f773b8f-ca25-4fbd-865d-a82eb0b35c64 | 1d6ed3ba8860c323a54419eb28e9a81a3339dcea34448a9512df5436915acd07 | 85c23f0b-edfe-4c64-8a73-bc4f63e6f9a9 | dd58b335-d6ea-4ec1-aa54-8c268cf32728 |
+| GCSCWRM | 189060a5-7e63-446f-9f52-806f62a95d91 | b36d1fb679c66ef115638ca0e05c9819ee66f77042ea45f74691447f5924ac51 | 3823af2c-bde9-4af3-9571-82d33a796be3 | a50adc54-d9f0-4c62-987c-80472e808c04 |
+| GDPMCM | 3cb50c0f-a7e4-4044-9715-b92f3987aad1 | 2c3209c45874f9a7182f7ad8822651cdfbeb010e1e9b7ea086863e766012ff34 | ec295b5d-b9e2-4e8c-b1ca-c287b5ab852a | a8c85ec6-c5d3-4522-b62b-084e8c252df2 |
+| HBARCH | 2f05de85-25be-4bc3-a837-8715a1bc1759 | 633ef210b2ec3704014180aa727958458eef20c56168b17c11a23556b5a39232 | c01fec27-2f8b-433c-9cce-70ed74aaf900 | 8a911af7-ad8d-4f10-a72f-5754e40ae5d5 |
+| HBCOM | c68e8dc3-13c0-463a-9e27-026f115aea88 | 7c480214dcf4f360fd76a9372e8a1868c18e4954384a8d0caa14c5a32339c778 | 79015009-9979-4104-865e-2804b91009c8 | cff4c44f-86af-4cbb-89ab-52d550a38868 |
+| HBSC | 44eed1f1-9ae1-4d67-b505-674edcaeb7cf | 7d9c5c5a36376d9c9598218adf8d4a6ea8f09aca6a28e13ef0c6bad74edeb38a | 7bb2bcfd-fa8c-4be3-9cd1-41b5947028ed | e5c1bb5d-9af9-43f9-831a-669805502a1d |
+| MDPL | 1693c817-22fc-46c4-85b1-a61397fb41e7 | be75a79de0d3d9a0604fe00634d5149b1d9f790ccd06e022e43f1a821c2923cc | 8e711977-1beb-4b5e-910e-e256288647f8 | 0f802b74-d82b-41c6-9c51-94347f9e4747 |
+| MDPLA | bca8088f-963f-4d2d-b5c4-002f2e8212a6 | d2c93385eae28919307f7701b23522acba10f72998a44d3ef622dc4a2b1102ca | 0fd85150-00aa-4a76-afd6-5a4562cd094f | e0921d91-58b2-4a69-8d00-d13872855822 |
+| MDSC | 187759c2-d807-4ab5-8f28-87690f6ff8d0 | 57559e811f841a2c6b45d3b63343e764f230b3eff274ba7ce1459376048eccb1 | f7425721-007b-462c-86cd-0772417f7913 | 30a13e85-e055-4e27-9077-53be0becfc88 |
+| MEH | fdfe10dd-cb77-4222-aada-44bf80c07f2f | e5794a77186ef2acd66d559b94aa6dbe0ed3267a89a0280d4f943a488b279198 | 353cedab-5353-4624-9102-dfc9808ddb20 | e913f133-9871-4433-8097-849d4b1a0f8d |
+| MPPSC | a21dd08c-549e-4d29-abc4-e05aa333e337 | 72505d158d035b7db6a5f0fe8696e8da75912f741c07599e6009785741866fd7 | 34aa4c21-d59c-40b8-89b3-85dbe8579e03 | 13a9418d-5f8a-41cd-a53f-e758d80dea15 |
+| MSCAQ | 596126c5-f57e-4c16-84f8-21616ff70f2a | f537effc3d601183a6b804e5322f320deab903e0fcdcc31f94878136b37cb43f | 1f928eeb-f973-4a3c-bbdb-71196275bc66 | 9bf603d8-f66a-4e65-91c5-4431fedc4d44 |
+| MSCB | b5483891-cc02-4870-9cef-07df655c3ef8 | eb3bc65bc03b11e7055bc4be193f320a86e2ce9f9e4ba48fba8b48d7ab172dc1 | 4c2e8de0-be98-4ff4-821c-4badca2a1771 | e3c1e069-b1e4-4e27-a413-712a796f8946 |
+| MSCCM | 783fbf80-b461-4ad5-a6d3-645718ffcc1a | db7c3bcc58dcbf9ff61054f45b5dff6a8f8aa87262e5fc8dc1071ebe914b5e50 | 3d1b57f7-311b-4029-b80f-455fe9501f73 | 68fd20fd-6b0b-4659-85cf-7f1751690b8e |
+| MSCES | ad5b7dc8-a88c-4ed1-afaa-812a06c584a6 | a861f79eca287a938033d8de89f9df919cd3ec4d07e6c8ba7e5b0b4f26fed2c4 | 989abbcf-d16a-4300-a112-482718320c30 | eb4ed006-5a45-472d-be15-c1045d8a9e1c |
+| MSCMT | 8864971f-ba91-4a28-ac35-40803b12bb4f | 979b8f3914a7f19ef289c7728f6c6f5119cd2449b4f38ccee440d7138d650be7 | 687df573-f4fa-43f7-9861-ca6c6f479ab7 | 817e8896-8f6d-4897-bf00-63ba82177dd4 |
+| MSCPS | 100db7c3-2c3e-4e1a-aad8-56f6a2b5152d | 9041eb4d2d6d08114159df55bfb1c0adc04bfa830dd249dc0cb9dc0012ae2ec0 | 47017e90-a54f-41e7-a13b-19e9b090e635 | 305ab55b-27a2-461b-b02e-54d75b344ec5 |
+
+157 active OET = 108 remaining unresolved (prior 124 minus 16 investigated) + 6 new independent review candidates + 6 named/near discipline holds + 3 lifecycle/exit/mixed holds + 1 multi-programme hold + earlier 12 lifecycle + 4 combined + 7 named +1 pathway +3 excluded +6 Nursing. 16 narrowed, zero additional data writes. R297 §1 still blocks English field replay; continue exact own-source discovery for remaining 108, separate current lifecycle and test applicability, protect 6 Nursing and all named/mixed. CQU 77/78 B6 not live. Do not repeat v50, 114012D 404, or these 20 captures. Mandate §2 same university HANDED-ON, not done.
