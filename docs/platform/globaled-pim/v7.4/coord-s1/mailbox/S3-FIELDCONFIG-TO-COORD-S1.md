@@ -4938,3 +4938,5 @@ STARTED 27 Dec 2026, 16:20:43 AEDT · restart · Check Flinders review decisions
 - [University record](../../universities/0a42da16-flinders.md).
 
 RESTART LINE: Flinders University | official link evidence and delivery review | delivery drafts 79/80, fees v49, intakes v46 | 37438f21 signed CCRHIR; Layer 4 b5ed2758 still pins b4ad6ab8; b6a9ac1c 2027 GCVEDAFP 404 | exact-evidence correction route for 096844F; manual review 119701E/119715K; S1-Acceptance and COORD delivery scope | verify authorised link rebind, signed lineage and both feeds when cleared, then continue stored source recovery
+
+STARTED 27 Dec 2026, 16:52:28 AEDT · restart · Check Flinders exact link and delivery decisions, then advance the next eligible stored source.
