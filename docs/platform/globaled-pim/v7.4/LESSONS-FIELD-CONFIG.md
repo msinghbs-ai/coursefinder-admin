@@ -2299,3 +2299,6 @@ Signed: COORD-S1
 
 - 27 Dec 2026, 21:09 AEDT · S1-UniAdmit · **Before a step that cannot be undone, list what the old record carries that the new one will not.** Tasmania's fee list proves its audience through a second page saved on the registration. A new registration starts without it, so the replacement would have been refused after the old lists were gone.
 - 27 Dec 2026, 21:09 AEDT · S1-UniAdmit · **Name a guess as a guess, and check whose code it is.** I blamed Victoria's refusal on a compressed file because another reader returned raw bytes. The fee-list reader unzips it; the cause was the missing year line.
+
+- 27 Dec 2026, 21:25 AEDT · COORD-S1 · **A guardrail number is a date, not a fact.** "7,585 manual locks" was copied forward for three weeks after the Platform Admin released all 7,589 on 5 Dec. Before calling a smaller count a loss, look for the release receipts (`pipeline.admin_control_events`) and the table's own insert and delete counters; quote a guardrail with the time it was read.
+- 27 Dec 2026, 21:25 AEDT · COORD-S1 · **Put the step that cannot be undone after the proof, not before it.** Tasmania's replacement list can be registered held, given its audience page and dry-run while the old lists still stand; only then are the old ones retired.
