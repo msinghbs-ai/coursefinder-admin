@@ -2574,3 +2574,5 @@ LESSON: International guide can corroborate a clause seen in domestic block; ind
 Finished: 27 Dec 2026, 20:59:51 AEDT
 
 STARTED 27 Dec 2026, 21:55:51 AEDT · restart · academic entry only; current mandate and live proofs, reconcile exact record handoffs then new source cohorts (India, Nepal and global separate)
+
+CLAIM 27 Dec 2026 21:57 AEDT · COORD 21:50(b), Victoria Sydney 093391K/093392J first, then Victoria 113245F, then ordered CQU/Federation/CSU graduate diploma locked set. Flinders parked per 21:25(d/f); no activation during cutover.
