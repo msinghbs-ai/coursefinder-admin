@@ -2745,3 +2745,7 @@ LESSON: 28 Dec 2026, 08:58:24 AEDT · UNSW academic_entry — Item 96 exact mani
 Finished: 28 Dec 2026, 09:02:17 AEDT
 
 STARTED 28 Dec 2026, 09:52:12 AEDT · restart · verify latest academic entry record and COORD decisions, live coverage and next ranked India/Nepal/global source dispositions.
+
+CLOSED 28 Dec 2026, 09:53:48 AEDT · UNSW Sydney · academic_entry · gain 0 · #6264 merged 5951303a, main 0775bc1a read back; COORD 09:30 accepted all recorded reasons. 119192K own 2027 exit-only award routed by COORD to S1-UniAdmit for Layer 4, not archive.
+
+CLAIM 28 Dec 2026, 09:53:48 AEDT · Flinders University · academic_entry only; 477 active/289 broad gaps, current intended reader ab625ae58695, 0 pointers across AU53. Review changed exact signed copies/requirements since 27 Dec 20:57, no replay of unchanged held work, no write without typed B6/Gate C.
