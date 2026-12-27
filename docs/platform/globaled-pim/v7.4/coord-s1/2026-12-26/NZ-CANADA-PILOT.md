@@ -520,3 +520,52 @@ Signed: COORD-S1
 **Next:** look for the ten Okanagan programmes in the college's own stored programme index (is each one listed, under which address?), stored copies only.
 
 Signed: COORD-S1
+
+## Independent NZ review · 27 Dec 2026, 14:44 AEDT · S3-FIELDCONFIG-2
+
+### Otago v1, starts only
+
+**PASS source review for OO0005's two starts. HOLD the wider draft.** The signed v1 fields job `9152e0fe-ea71-4281-a56d-98cbb5608f1b` and text job `c4ae091b-1b39-49ea-9ec3-5579ce385e6d` both completed 207 items on `ab625ae58695`. The current D74 proof call returns 25 ROW_VERIFIED dates across 13 uniquely linked active international registrations, and six rows without an official binding (Commerce's two copies, Surveying, Clinical Dentistry). All 25 are missing as active dated 2027 starts. This proof job used the older selected evidence. In the newest same-address copies read by `3cc83566-2cad-4fc5-b5ce-06a85bfeb4a3`, the Otago Bachelor of Music (OO0005) still prints “Semester 1 2027: 1 March” and “Semester 2 2027: 12 July”; its part-time international restriction applies to study load. The other 12 current copies confirm the titles but omit the whole dates panel in their untruncated signed text, leaving 23 older dates without current corroboration. The missing panel is not a course-closure decision.
+
+| Registration | Saved v1 evidence | Newest signed comparison | Result |
+| --- | --- | --- | --- |
+| OO0001 | `d8f6d267-7a61-4f4a-a184-dcc48cee672f` | `0929eea3-2458-4d95-b26b-874814977b64` | Start dates panel missing |
+| OO0523 | `11ce41e6-8012-4303-a566-96581897d900` | `f48ffa9b-54a9-4cf9-9064-8fd81b613737` | Start dates panel missing |
+| OO0412 | `94dff39f-227c-49c5-be0c-6a8fd28cdf7a` | `41889f7f-5f2f-461b-8970-8aad4c5c21ea` | Start dates panel missing |
+| OO0543 | `b4914800-6ee5-4193-b5aa-ae5597d985eb` | `b39d436d-cdf8-4230-ae7d-809ad8ddb60b` | Start dates panel missing |
+| OO0547 | `c71dcb0c-f4d7-4f37-98f6-ef5c41fdffa8` | `cd3dc950-155d-45d6-bd16-72e75b7a5d90` | Start dates panel missing |
+| OO0528 | `ee5df271-1129-4d16-8ca9-eba0fe61247c` | `cc21780b-d576-4c3a-9e9e-2467dd5dca4a` | Start dates panel missing |
+| OO0005 | `813f2b38-db1e-4d84-98a8-a7cd23bd581e` | `cde2e42a-7e29-4c9a-8f8f-e1f50a227273` | 1 March and 12 July |
+| OO0492 | `c9cf05d8-d9d4-4092-bac7-5728f81097c2` | `c5364404-d998-48f0-930f-5f6dd7ab4096` | Start dates panel missing |
+| OO0016 | `d84a3f7e-3279-4781-84f0-6a5e86ac3257` | `b1cadcd8-5d3b-47ae-b5b3-484c7f4ed09c` | Start dates panel missing |
+| OO0432 | `2b26cf71-1e2f-42f0-82c1-4b67a960a6b8` | `22d4fc0b-7861-4f3c-add6-4c9d8de9cadc` | Start dates panel missing |
+| OO0439 | `4e8bc646-daaf-4914-abea-a35793a4a22f` | `e8e4de47-f663-421a-9643-43f298ddf4ce` | Start dates panel missing |
+| OO0539 | `84960aec-082d-4d22-b14c-c7d9cdc27839` | `9475b43e-6616-4c4e-ad22-f885a6433360` | Start dates panel missing |
+| OO0552 | `745cc485-a177-4725-9de6-86904ac009c9` | `e69096ab-4406-4f3e-926f-b844f9ea70e6` | Start dates panel missing |
+
+Keep Otago v1 as a draft. Bring the full newest programme dates panel into signed evidence for the 12 held registrations before accepting the wider job. Fees are outside this review.
+
+### Canterbury v2, fees and 2027 calendar
+
+**PASS evidence review for four 2027 international fee gaps.** The saved fields job `493a73fc-3ec2-438b-8495-11c08e16c054` completed 244 pages. Reviewed all 51 numeric fee rows separately against same-SHA text, a unique active official link, explicit eligibility, programme title, and live 2027 tuition. Of the strict matches, 39 distinct amounts already agree with live and four are missing. All four newest signed pages, job `0d281bc4-c260-4ed0-8818-bc1b42a5518e`, explicitly print “International students … 2027 tuition fee estimate: $40,200 (120 points)”. Domestic rates, late edition figures and coverage aliases stay outside the scope.
+
+| Registration | Saved v2 evidence | Newest signed comparison | 2027 international fee (120 points) |
+| --- | --- | --- | --- |
+| CN1974 | `17c6e8a7-33cb-4ba5-8c39-d578b4e8e2dc` | `be348a71-4539-4ee3-ac70-96c46642e72e` | NZ$40,200 |
+| CN1954 | `55941c50-16e3-49b5-b2a7-0820351376d0` | `2bd2a8b6-8278-4c66-a835-648c99156ce0` | NZ$40,200 |
+| CN1944 | `978bcaec-08fa-41e3-8626-b7de27a33023` | `8aa54cdc-45c0-4873-90cc-78f2cb35af64` | NZ$40,200 |
+| CN1934 | `6a8add8c-80ff-431a-acd5-4026f70a3e28` | `a41c4318-8d4e-4d71-9aaa-d425bb7eabf7` | NZ$40,200 |
+
+The full live D74 fee recheck timed out. Before activation or admission, revalidate the saved draft on a bounded current-copy scope through the governed route after the cutover. Verified the faculty-independent Calendar Rule B teaching dates under the exact 2027 heading on `eee4f37f`: Semester One 22 February and Semester Two 19 July. Live `calendar_sources_v1` already uses approved 2027 PDF copy `4fa3214a` with the same dates. Correct the earlier assertion that an approved calendar is missing. Course admission still needs course-specific term wording and the supported year proof; this is no request for a duplicate calendar.
+
+### Massey v1, fees and 2027 calendar
+
+The saved jobs `d0368ee1-1655-47fa-b8f3-cc0882b091c4` (175 fields) and `76065bc4-4e05-4f54-83cf-c1f475a7c9fb` (234 text) reproduce 89 numeric fee rows. Current governed fee proof has 85 matching rows across 84 already filled courses, two basis holds for one course, and two missing official bindings. All 84 distinct exact-title, internationally eligible and uniquely linked amounts match live under the strict source review. The two excluded specialisation URLs are Education (Graduate Diploma in Arts, `ef5a3e9d`) and Construction Law (Postgraduate Diploma in Construction, `b3a8d949`). The parent award is not an identity substitute.
+
+**MY0108 Bachelor of Veterinary Science:** the latest own copy `d8dccd83-bf5e-4bc3-8b9f-647556a56dbf`, signed by `ddad33be-23ae-414a-bd9d-88759834146d`, confirms the 2027 international estimate of NZ$86,750 and “The estimates are for full-time study (120 credits)” after the duplicated fee notes. Current fields quotes omit that clause, agreeing with the two `FEE_BASIS_UNPROVED` rows. Extend the quote boundary in a reviewed draft and prove that the basis belongs to the same price; keep the row unwritten under v1.
+
+The signed 2027 page `eade11f7` confirms Semester One 22 February and Semester Two 12 July under their respective year headings. The same copy is already approved and used in the live calendar set. The calendar does not establish which term a Massey qualification offers. No course intake is inferred from those dates.
+
+### Waikato calendar handoff
+
+The stored official dates page `20ca40f3` confirms Trimester A classes begin 1 March 2027 and Trimester B starts 12 July 2027. Live approved source `efb433fd` is already used with those dates. Its calendar also carries Trimester C/G; do not infer a November start without a course's own offer. Waikato's fee and course-level intake review is the next NZ item. No calendar was recorded or changed here.
