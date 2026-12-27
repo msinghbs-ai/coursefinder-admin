@@ -2714,3 +2714,5 @@ LESSON: 28 Dec 2026, 07:03:56 AEDT · Sydney · academic_entry — 266 unpinned/
 Finished: 28 Dec 2026, 07:06:29 AEDT
 
 STARTED 28 Dec 2026, 07:54:24 AEDT · restart · verifying previous records and current AU53 academic entry priorities; then next exact source and proof gaps, India/Nepal/global separate.
+
+CLAIM 28 Dec 2026, 07:57:12 AEDT · The University of Melbourne (UniMelb) · academic entry only, India / Nepal / global separated · Sydney #6229 closure confirmed on main and COORD 07:25 accepted. Current AU53 5,622 broad AE gaps, Melbourne 440 active/410 gaps; ab625ae58695, 0 AU53 academic_entry/aer module active. Read stored signed new/changed companions and A14 identity evidence; no new capture, no replay of unchanged cohort, no switch/admit without typed B6/current signed proof.
