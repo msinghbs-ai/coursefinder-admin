@@ -5067,3 +5067,5 @@ STARTED 27 Dec 2026, 21:52:18 AEDT · restart · Verify Flinders 080522M and wor
 Flinders 080522M still undated; no replay. AU53 reader exceptions 32, coverage rows 53. Zero new admissions, switches or canonical changes. Course-link/notes tabs verified at Victoria University A471:L475, Charles Sturt A347:L349 and Flinders A973:L973, AU53 J14/J17/J30/J46. Entry tabs read. University records and lessons appended.
 
 RESTART LINE: Flinders University (claim retained); locked-set Victoria and CSU priority checked | official links and 080522M intake | Flinders fees v52 / intakes v46; Victoria Sydney intake draft based on v15 pending qualification | debb82c9 8/8; CSU 0f949792 3/3 | Victoria draft review and cutover; CSU 117250K/117253G source conflict; Flinders 080522M next cycle and link R289 §2/R316 §4/item (86) | check COORD-S1 and exact intake receipt without replay, then the next stored Flinders official-link gap
+
+STARTED 27 Dec 2026, 22:29:46 AEDT · restart · Check COORD-S1 decisions, the exact Flinders intake and next stored official-link evidence.
