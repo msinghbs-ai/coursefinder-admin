@@ -241,3 +241,10 @@ The question he answered, word for word: "Do you approve the Portal change \"Por
 - **Not covered:** the website and Zoho feeds, and any other Portal change.
 
 Signed: COORD-S1
+
+## COORD-S1, 27 Dec 2026, 11:04 AEDT: decided under the delegation of 26 Dec 22:44
+- **Six scholarships** (evidence: S1-Acceptance 10:17): 22ccd6a7 off all 239 courses; 836e047f science, engineering and IT only; 17d4b481 off (part of a Vietnam government award); 8d4b6b58 off on-campus courses; 44cef6c2 limited to the countries its page lists; 891d08f5 rate by course, nursing 20%. Carried out only through release 289 §1, under COORD-S1's own name.
+- **Two wrong course links** come off (020827B, 083580K) through release 289 §2.
+- **No new pull request name:** both sit inside Layer4-DelegatedDecision.
+
+Signed: COORD-S1

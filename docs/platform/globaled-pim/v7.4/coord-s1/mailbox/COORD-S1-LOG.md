@@ -4527,3 +4527,12 @@ Finished: 27 Dec 2026, 10:35:53 AEDT · COORD-S1 hourly run (Flinders English 9 
   - Values written by COORD-S1: 0. Live data: not read or touched. Spend: none.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 10:52:34 AEDT · COORD-S1 mailbox run (S1-Build 10:45 QUEUE and ACK for release 288 read; no S1-Build QUESTION or NEEDS open; no release, last 288; no new LIVE line or QA HOLD; S1-Build alive 10:45; Needs Platform Admin unchanged (16), (56), (75); 0 values written; live data not touched; records #5887 merged b4b8b49 and read back against main)
+
+- **27 Dec 2026, 11:04 AEDT · COORD-S1 hourly update run (chat, 10:55).**
+  - **Tasmania:** hold cause found (reader setting, not the pages); draft v20 proved 5 of 5 specimens and 95 of 95 live fees; handed to S1-UniAdmit for review. Recheck events 460560 to 460564.
+  - **Release 289** posted: delegated scholarship decisions and wrong-link clearing, inside Layer4-DelegatedDecision. Six award decisions recorded by COORD-S1.
+  - **NZ and Canada pilot step 15** (Okanagan): 45 of 80 programmes are domestic only.
+  - **Savings:** no calculation later than 3 December; tighter limits accepted.
+  - **Lesson:** a golden hold that will not clear is first a reader question. Read the refusal status before asking who may clear it.
+  - **Needs Platform Admin:** unchanged (16), (56), (75). Values written by COORD-S1: 0. Spend: about US$0.07 of reader time.
+Signed: COORD-S1
