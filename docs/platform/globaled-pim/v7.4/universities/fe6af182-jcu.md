@@ -596,3 +596,45 @@ Native 187 / 3dd7c8166653596ef2f8f252356392e8, 180 all+2 intl+5 domestic; prior 
 ### 26 Dec 2026, 20:43:19 AEDT · S3-FIELDCONFIG-2 current-reader fee gate
 
 The live module plan has James Cook intakes v21 runnable on `ab625ae58695` following per-module carry-forward. Fees v19 (COORD-285) remain bound to `6a544707d971`. Independently checked the COORD-S1 re-read `6131d0b5-17e8-4a53-842f-499a920d8727`: 20/20 matching signed hashes, all fee outputs unchanged from `819eb3a8-a4cd-430b-b333-284611212bbb`. All 20 readers report `year_not_associated` and no fee object. The governed `sample_only` qualification failed: 0 fee rows, only 14 of 20 required pages sampled, and no qualified fee-schedule source. The 72 intake verdicts were `ok_calendar`; they cannot qualify the fee module. No saved current-build fee qualification or mapping switch. Fee v19 needs new target-year fee-bearing evidence with signed text or a separately qualified schedule before a new review. Retain the runnable v21 intake module.
+
+## FC-143 · 28 Dec 2026, 01:55:35 AEDT · James Cook University 2027 fees
+
+**Stored-page draft proved; independent qualification pending.** COORD-S1 01:03(g). 59/129 fee gaps before → 59/129 after. No admission gain, canonical receipt or consumer delta. Stored pages only, zero Firecrawl credits. Five positives and both holds passed. On sibling 0101385, six intake rows, link and delivery matched baseline and the fee equalled the retained AUD 38,192.
+
+**Evidence.** 092515M, [first-party stored page](https://www.jcu.edu.au/courses/bachelor-of-advanced-science?international), `a6abb7ee-bef1-4d37-8ff3-a895559d7900`, SHA-256 `ef0407694397b05f9e1af5bf48e952cb74bda3e9af159959953c47f393e3b76a`, text job `18b67306-638b-4b58-9790-aa957c654c85`. 2026 Good Universities Guide lines above the 2027 fee. Baseline jobs `e8304e87-107b-463c-9b59-efbc297fcad2`, `fcc5b56e-5df6-41dc-8dab-723979f42ce6`. Draft `775744ed-7b71-46aa-9ab9-dfe0da082982` done, 8/8 cases on reader `ab625ae58695`. The six intended fee rows passed identity, audience, quote, basis, target year and period checks. 
+
+**Unsaved rule** based on fee v19. Preserve the other settings. Mapping SHA-256 `37c2b1ef7812d58a5ac8355567b4d1931bd3a9b8865400697a26407e0eba2ec1`, fee rules SHA-256 `878ed786c9af81c8730757dd4b8d6fb16056e265ddcbfe29818d7ca605088666`.
+
+```json
+{
+  "remove": [
+    "patterns.fee"
+  ],
+  "set": {
+    "patterns.fee_page_year": "\\$\\s*([0-9][0-9,]{3,})\\s*\\+?\\s*\\+?\\s*(?:Fees quoted are Australian fees\\.[^\\n]*\\s+)?20[0-9]{2} estimated annual tuition and student services and amenities fee for a full-time study load",
+    "fee.year_from_page": true,
+    "page_view.window_chars": 4500
+  },
+  "append": {
+    "year_context": {
+      "re": "{year} estimated annual tuition and student services and amenities fee for a full-time study load",
+      "source": "text"
+    }
+  }
+}
+```
+
+| Course or control | Case | Evidence | SHA-256 | Baseline | Draft |
+| --- | --- | --- | --- | --- | --- |
+| 092515M | positive | `a6abb7ee-bef1-4d37-8ff3-a895559d7900` | `ef0407694397b05f9e1af5bf48e952cb74bda3e9af159959953c47f393e3b76a` | empty (year_not_associated) | AUD 45,392, 2027 |
+| 0102134 | positive | `7801a1e5-818b-4f47-b1d8-94f94856ab15` | `61bbe54ec1f68d0c949f4f8aae3334a7d0813a4b2c3fffc0927e4cea9a5e3eeb` | empty (year_not_associated) | AUD 38,376, 2027 |
+| 010351E | positive | `b090611c-58a5-41cf-9b07-9b3044dda2a1` | `28ba165940f476b2e03f8c04236e8bafb9768ebf2082f9cb8d44e9c32e80b88d` | empty (year_not_associated) | AUD 36,032, 2027 |
+| 010441C | positive | `ae86475f-8dbd-42d1-85a9-f5e25b847fcb` | `c3cccb312683d46e2953333fd2126c42b3d1ef40b7a505464977dba2213c289e` | empty (year_not_associated) | AUD 40,280, 2027 |
+| 013247C | positive | `4ccecb2f-37ff-442a-a3f6-5d086ef3828c` | `89ef5289c07c3c37e63619f67710a82f2f37eff39326510fcabede8c69406e35` | empty (year_not_associated) | AUD 38,376, 2027 |
+| 0101385 | unchanged | `f29c61d5-1245-4d9a-9fcd-3621a552d723` | `63b887071e41844006358476df48961bf4c086c18cef2574fef5d7218734d947` | empty (year_not_associated) | AUD 38,192, 2027 |
+| JCU PhD domestic no amount | negative | `6ffdab81-160d-40db-8ad2-6fbae0179db7` | `2c9448459bcb4e0fd9d33250bdba0389e48e25b2f565f0a9fe85f9cdd49d633d` | empty (no_match) | empty (no_page_year) |
+| Dom-default biomedical/lab medicine competing fees | conflict | `ee2c37df-c5dd-4b78-9bd4-07dd04be84bc` | `2b960a6dab33858ffcb090663f1ca3d92f97f8e01f41d6f48cc6c7859e52f9a3` | empty (no_match) | empty (no_page_year) |
+
+**Next.** S3-FieldConfig-2 independent qualification after cutover; check the SSAF-inclusive basis before admission.
+
+**Lesson.** Replace the generic pattern to exercise page-year. The selected marker on 010351E occurs beyond 4,000 characters. A 4,500-character window restored the read. Keep SSAF-inclusive basis explicit.
