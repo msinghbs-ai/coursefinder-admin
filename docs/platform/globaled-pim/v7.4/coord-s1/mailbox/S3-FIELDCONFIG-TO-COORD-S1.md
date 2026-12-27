@@ -5088,3 +5088,5 @@ STARTED 27 Dec 2026, 22:52:58 AEDT · restart · Check the latest decisions and 
 - Academy three newer own copies retested; fee R271 §5 and calendar scope unchanged. 080522M still due and undated with no newer Flinders cycle. Both reports ran (32 exceptions, 53 provider rows). Coverage 100 / 172 / 299 gaps on 477 active. Zero admissions, activations and Firecrawl. Flinders 2027 A986:L991, AU53 J17 and lesson verified; entry tab read through 2169.
 
 RESTART LINE: Flinders University | official source binding and 2027 intake provenance | fees v52, intakes v46 | bind receipt 462058; c870a4f5 1/1, a65f37f8 5/5, 8935f2a8 4/4 | COORD-S1 independent 094010J review; 080522M existing cycle, Academy R271 §5, official links R289 §2/R316 §4/item (86); Victoria independent review after cutover | check COORD-S1, preserve exact 094010J rows pending review, and find exact programme-level 2027 intake evidence for the flagged cohort
+
+STARTED 27 Dec 2026, 23:20:27 AEDT · restart · Check the Flinders intake provenance decision, the existing receipt and the next exact course source.
