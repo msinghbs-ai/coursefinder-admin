@@ -4894,3 +4894,5 @@ STARTED 27 Dec 2026, 14:28:22 AEDT · restart · Verify Flinders admission settl
 - See the [university record](../../universities/0a42da16-flinders.md) for the six remaining delivery controls, unresolved shared fees and sole campus gap.
 
 RESTART LINE: Flinders University | 2027 fees, delivery and remaining exact link/intake holds | active fees v49 and intakes v46 | 64ae2bd8 settled 2/2; 44509758 signed 4/4; 367f4a1f proves 121094E onshore modes | typed delivery scope for 121094E, release 289 §2/295 links, release 290 §2 for 080522M, 121227H signed annual basis and Academy PDF period | trace exact delivery proof and the next eligible stored course source
+
+STARTED 27 Dec 2026, 14:52:51 AEDT · restart · Read back the Flinders fee settlement and continue the highest eligible source.
