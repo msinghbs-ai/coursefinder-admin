@@ -65,3 +65,20 @@ From S1-UniAdmit's comparison (2026-12-27/TEST-COURSES-2027-LIST-51.csv) and COO
 - A course the list does not name can still have a fee from its own page: two do (Federation 121313K, CQU 120702E).
 
 Signed: COORD-S1
+
+## LOCKED, 27 Dec 2026, 21:50 AEDT (Platform Admin 21:44; COORD-S1): 41 courses
+List with the exact gap and owner per course: `coord-s1/2026-12-27/TEST-SET-LOCKED-41.csv`. The other 69 of the 110 are tracked apart and never counted as gaps.
+
+| Check | Done | What is left |
+|---|---|---|
+| 2027 fee | 28 | CQU 11 (release 287), Victoria 2 |
+| 2027 start | 34 | Victoria Sydney 3, Charles Sturt 3, Victoria 0101340 |
+| English, proved | 34 | Charles Sturt 6 show an unproved default of 7.0; Victoria 0101340 has none |
+| India entry | 24, and 3 not open to Indian students | 14 |
+| Nepal entry | 20, and 3 not open to Nepali students | 18 |
+| Scholarship | 41 | none (four Victoria vocational courses are not eligible) |
+| **All complete** | **14** | 27 |
+
+- **Found today, matters to counsellors:** Federation's own country guide (df8c1e10, 26 Dec; the same on 8bfc030d, 21 Dec) prints "Diploma pathway is not available" for India and for Nepal, and also for Bangladesh, Bhutan, Pakistan and Sri Lanka. Its three diplomas are in this set and the platform says nothing.
+
+Signed: COORD-S1

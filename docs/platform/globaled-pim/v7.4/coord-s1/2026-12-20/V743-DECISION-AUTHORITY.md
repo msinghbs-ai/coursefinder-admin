@@ -300,3 +300,10 @@ Signed: COORD-S1
 - The latest-edition watch (Platform Admin 19:17): configuration after the cutover; the per-university status is a new name for his list.
 
 Signed: COORD-S1
+
+## Platform Admin, 27 Dec 2026, 21:44 AEDT: the test set is locked, and COORD-S1 plans ahead
+- **Asked at 21:40:** lock the nursing and diploma test set to the courses on each university's 2027 list, and track the rest apart. **His words, 21:44:** "I like your plan take decision to deliver, go through the platform if your idle, verify and validate to find exact issue and prepare and delegate work accordingly. Maybe setup restart prompt for yourself to plan ahead of other chats."
+- **What it settles:** the test set is the 41 courses of `2026-12-27/TEST-SET-LOCKED-41.csv`: the 36 named in a 2027 list, three on Victoria's own Sydney course list, and two (Federation 121313K, Charles Sturt 120702E) that COORD-S1 added because their own 2027 page prints the fee. A course closes with a proved value, or a recorded reason from the university's own page.
+- **COORD-S1 looks ahead** by `COORD-S1-LOOK-AHEAD.md`: audits, finds the exact cause, and hands it over. It gives no new approval: RULE 0, the frozen API, screens, deletions and safety checks are as before.
+
+Signed: COORD-S1
