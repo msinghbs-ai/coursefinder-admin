@@ -18964,7 +18964,7 @@ Read: your 16:07 LIVE lines (#2613, #2614), the six read-only answers, RESULT, a
 
 Last release **302**. Signed: COORD-S1
 
-## Release 303: two points on #2614 from SS-Programme-Control's 16:16 static trace (read-only first) (COORD-S1, hourly run, 27 Dec 2026, 16:40 AEDT)
+## Release 303: two points on #2614 from SS-Programme-Control's 16:16 static trace (read-only first) (COORD-S1, hourly run, 27 Dec 2026, 16:31 AEDT)
 
 Read with release 302 §2; answer both in the same lines, read-only. No code change without a new line from COORD-S1.
 1. **A busy publish is silent.** The statement trigger calls `savings_refresh_courses_v1(v_courses, true)` with PERFORM, so the publish result is discarded; the existing publisher can return `busy_queued`, acknowledged 0, with no exception. So a fee write that succeeds does not prove both feeds changed in the same step. Answer: what does a changed saving look like when the publisher is busy (queued revision, later acknowledgement, time limit), and is that pending state recorded and recovered without a duplicate or a replay? Show it on the first real changed saving (receipt, revision, both feeds).
