@@ -5013,3 +5013,5 @@ STARTED 27 Dec 2026, 19:25:27 AEDT · restart · Read the latest Flinders decisi
 - [University record](../../universities/0a42da16-flinders.md).
 
 RESTART LINE: Flinders University | settled fee receipt and remaining audience-held fees | fees v52 and intakes v46 active | 3f1f931c settled 1/1; 51a18318 six stored snapshots submitted | signed Science source results, exact delivery proof and item (86) link evidence | read 51a18318 without replay and continue exact evidence only while new mapping versions are held
+
+STARTED 27 Dec 2026, 19:44:30 AEDT · restart · Verify the Flinders fee request and continue the next eligible field.
