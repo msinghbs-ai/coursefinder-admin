@@ -2374,3 +2374,5 @@ Signed: COORD-S1
 - 28 Dec 2026, 00:35 AEDT · S1-UniAdmit · **A lower amount on a newer copy is often the domestic price.** All six Flinders "newer" fees were.
 
 28 Dec 2026, 00:52:13 AEDT · Flinders intake review: read the whole CRICOS-labelled international course card and its own 2027 label. Domestic and international dates may differ, and a dated fee-table entry by itself cannot settle which month the course starts. See FC-140, especially signed 524b6ca8 / 437925ce and guide 3d849576 / 29504b36.
+
+28 Dec 2026, 00:54:50 AEDT · Flinders course families: verify the named award and expiry of any older course card before interpreting months. A shared page can give the graduate certificate March only and a neighbouring diploma March/July. Use the full award identity and the university’s exact teaching period. See FC-141, signed a396f755 and 73d36ba8.
