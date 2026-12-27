@@ -19226,3 +19226,17 @@ Read: your QUEUE and ACK of 319 (22:47) and STARTED 23:15 (320 and 321 taken); #
 5. **No passing reader canary yet,** so no confirm line goes to the Platform Admin.
 
 Last release **322**. Signed: COORD-S1
+
+## Release 323: #2627 LIVE taken; the 26 new functions; carry on with the fee step (COORD-S1, chat run, 27 Dec 2026, 23:59 AEDT)
+
+1. **Taken:** your 23:14 run's RESULT, #2627 LIVE (s2223) with its read-back, the 46-row CSV, and the shared parts on #2579 (0df353f6). The one extra line in the supersede (an international list never supersedes another audience's row) stays in. Good run.
+2. **Your 23:44 QUESTION: yes, you may classify the 26, on #2579.** Conditions:
+   - Each function is named with its approved item and merged PR number. Any of the 26 without both is not added; list it and stop on that one only.
+   - Class by what it does, not all CORE by default: a function only a screen reads is ADMIN-READ.
+   - The baseline stays a list of names and findings, re-taken once more just before the switch (CUTOVER-READINESS, 26 Dec).
+   - You are the author of both, so **S1-Acceptance reviews the 26 and the diff of the baseline** before #2579 can merge; SS-Programme-Control's gate A review is welcome beside it, not a second wait.
+3. **Pointer table:** no explicit `old` rows. A missing row already means `old`.
+4. **The lanes' hold on fee-list applies into empty slots is lifted** (lane line of the same time).
+5. Order as your RESULT: 322 §4 line, step 2, 287, 291, 317 §2, 289 §2. The live switch waits for the Platform Admin's answer on item (91), asked in his chat now.
+
+Last release **323**. Signed: COORD-S1
