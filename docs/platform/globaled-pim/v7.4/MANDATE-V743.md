@@ -9,7 +9,7 @@ Admit every value a university publishes, from its own stored pages, verified, a
 1. **Configuration first.** Everything about a country, university, course or field is configuration (reader rules, mappings, calendars, fee schedules, acceptance rules), changed through the existing routes. It is never code, a migration or a pull request (RULE 0).
 2. **The engine is generic.** It holds only how to read, check, write and publish. There are no university, country or course values in engine code.
 3. **Compute in the container.** Pages are read in the reader container on stored evidence. The database only checks signed results and stays small. There is no fallback to database or edge-function page parsing.
-4. **GOLD2.** Values come only from the university's own stored page. A course is matched by CRICOS (or the country's registry code), then the university's own code, then its exact unique title. A partial title goes to Layer 4. No value is invented: a date with no day stays without a day.
+4. **GOLD2.** Values come only from the university's own stored page. A course is matched by its country's register code (CRICOS in Australia only), then the university's own code, then its exact name in the page title, heading or breadcrumb. A close name with several agreeing attributes goes to Layer 4, where COORD-S1 decides. "No CRICOS printed" is not a reason to refuse. Full table: [Course identity in every country](README.md#course-identity-in-every-country) (Platform Admin, 28 Dec 2026, 06:09). No value is invented: a date with no day stays without a day.
 5. **One admittance flow.** Stored evidence, then the reader its configuration names, the identity match, the validator, and one recorded outcome. There are no side paths and no status set by hand.
 6. **On demand, not schedules.** Admission runs when asked, through the on-demand run (UI or API). Chats call it without a browser.
 
@@ -30,7 +30,7 @@ Admit every value a university publishes, from its own stored pages, verified, a
 **Handback (Platform Admin, 21 Dec 2026 15:15):** both roles return to the S1 account: **COORD-S1** coordinates again and **S1-Build** is again the sole integrator and deployer; S2-COORD and S2-Build stop (their scheduled tasks are off from 15:16). Same standing orders and mailboxes: `coord-s1/2026-12-21/HANDOVER-S2-TO-S1.md`.
 
 ## 4. Decisions
-- **COORD-S1 decides,** without asking the Platform Admin, everything this file and the design answer. It records each decision with the reference.
+- **COORD-S1 decides,** without asking the Platform Admin, everything this file and the design answer. It records each decision with the reference, and one that changes how the platform works also goes in the [Architecture decisions](README.md#architecture-decisions) table (Platform Admin, 28 Dec 2026, 06:48).
 - **Fixes inside an approved item** are covered by that approval.
 - **The Platform Admin is asked only for:**
   - new Pilot pull request names (one list a day);
