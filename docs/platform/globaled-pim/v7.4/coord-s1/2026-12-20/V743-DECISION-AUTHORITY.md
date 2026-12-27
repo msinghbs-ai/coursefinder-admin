@@ -348,3 +348,11 @@ Signed: COORD-S1
 - **Federation's nine replacement fees stay empty** until the new reader reads the list (its scoped read gave 0 rows; the whole list misreads 14 of 82). The step 1 baseline is **394**, not 403.
 - **Flinders 121502E and 121227H** admitted by COORD-S1 from the reviewed setting v54: 47,500 and 46,400, 2027, annual, international.
 Signed: COORD-S1
+
+## Decided by COORD-S1 under the 26 Dec 22:44 delegation (28 Dec 2026, 06:01 AEDT)
+| Item | Decision | State |
+|---|---|---|
+| Charles Sturt 117250K, a0d8a23b | Refuse the old fee-schedule page as the course link; keep the course's own page | Waits for release 289 §2 |
+| Charles Sturt 117253G, 85ff4ad1 | The same | Waits for release 289 §2 |
+| Charles Sturt 2027 sessions on both pages | 1 March, 12 July, 15 November (the page's own data, the approved calendar and the prospectus agree) | v23 qualified, not on |
+Signed: COORD-S1
