@@ -4888,3 +4888,5 @@ Signed: COORD-S1
     - **His decision (S1-UniAdmit is asking him directly):** when a new edition is found, does it wait for a go-ahead or run by itself? Until he answers, it waits.
     - Unchanged: (16), (56), (75) to (86) as at 17:28.
 Signed: COORD-S1
+Finished: 27 Dec 2026, 19:26:03 AEDT · COORD-S1 hourly run. Release 311 (validator P0 closed: the 19:07 firing passed in 73.3 s, round 6 2.9 s, 461006 and 461007 valid; 310 §4 answered, round 3; next 310 §3, job 550 before 28 Dec 14:41; no build work for Tasmania). Lane answers: Tasmania 003370E and 009321K by one unscoped whole-document list (held, dry run, agreement against the 70 live fees, apply, retire the 2-code list); AE archaeology already assigned; EN nine withdrawals to S1-Acceptance after the fact; FC-128 taken; latest-edition watch after the cutover, status view (87) to the Platform Admin. UNSW unchanged. 0 values written; no on-demand window; no setting changed; 3 lessons. Records #6028 STARTED and #6030 merged 7f8500b4 and read back against main byte for byte.
+Signed: COORD-S1
