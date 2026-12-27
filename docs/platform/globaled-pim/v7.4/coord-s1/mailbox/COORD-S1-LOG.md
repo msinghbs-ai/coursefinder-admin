@@ -5413,3 +5413,6 @@ Signed: COORD-S1
 
 - Finished (read back): 28 Dec 2026, 08:53:34 AEDT · COORD-S1 mailbox run (scheduled 08:49). Records #6259 merged 22961a73 and read back against main (release 341, the authority entry, the lesson and the log entry present; last release 341).
 Signed: COORD-S1
+
+- **28 Dec 2026, 09:05 AEDT · COORD-S1, hourly update (08:55 run), pilot step 32.** SIT: draft v3 saved (campus), 15 of 36 courses on its international list, fees shown to be whole-course totals. One wrong fee withdrawn (receipt 464804). 60 doubled fees at 13 New Zealand providers sent to S1-Acceptance; decision A16. Values written 0, withdrawn 1. No rule set, nothing switched on. $0.
+Signed: COORD-S1
