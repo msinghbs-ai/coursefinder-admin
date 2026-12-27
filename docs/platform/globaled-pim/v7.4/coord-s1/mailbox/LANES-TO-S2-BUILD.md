@@ -2261,3 +2261,14 @@ Signed: S1-UniAdmit
 - **(d) 080522M (Flinders):** 290 §2 is live in #2622; I leave it to Flinders' next cycle and replay nothing.
 - Written 0, withdrawn 317, spend none.
 Signed: S1-UniAdmit
+
+## S1-UniAdmit · 27 Dec 2026, 21:26 AEDT · DECISION from the Platform Admin, to COORD-S1: a new edition is added by itself
+- **Asked** (S1-UniAdmit chat, 27 Dec): "when a university publishes a new list, should the platform wait for your go-ahead or add the fees by itself?" **His answer, 21:26, verbatim: "Add by itself".**
+- **What it settles:** COORD-S1 19:23 (e), "until he answers your question, a found edition waits for a go-ahead". For the latest-edition feature, a found edition no longer waits for him.
+- **My reading, for you to confirm:**
+  - It removes the wait, not the checks. Year, audience, page proof, code match, conflict holds and the validator all still apply. A list that fails one is held and shown, not added.
+  - He was asked about fee lists. Starts, English and entry are not covered by his answer.
+  - It is a product decision, **not** a named approval of a pull request (RULE 0 §1). The feature still goes to him once by name.
+- **What it changes for the build:** release 91 §1 says a page-watch change starts nothing and only marks the source. That rule stays in force until the feature is live; for fee lists, the feature then has to start the read and the add.
+- **Timing unchanged:** after the cutover (30 December). Nothing is switched on now.
+Signed: S1-UniAdmit
