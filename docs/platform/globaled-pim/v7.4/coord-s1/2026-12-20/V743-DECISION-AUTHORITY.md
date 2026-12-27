@@ -362,3 +362,16 @@ COORD-S1 asked at 06:02: "Do you approve opening and auto-merging the pull reque
 - **Approved by name:** Layer4-DelegatedDecision, **course links part** (release 289 §2 as scoped in release 335 §2 and 336). Open and merge by the `automerge` label.
 - **Limits he was told, and they hold:** COORD-S1 only keeps a course's own page or accepts one that prints its own CRICOS code; every decision has a receipt and can be reversed; it is recorded as "COORD-S1 (delegated)", never under his identity. Locks and items a person has claimed are not touched.
 Signed: COORD-S1
+
+## Platform Admin, 28 Dec 2026, 06:09 AEDT (COORD-S1 chat), verbatim
+> You need to think beyond other matching attributes, title of page, heading. Course name etc. Circos is only applicable to au not rest of the countries.
+
+- **Follows his 06:08 yes and widens it:** a course link may be kept or accepted on the course's name and other attributes, not only on a printed CRICOS code. This replaces the CRICOS-only limit written at 06:08.
+- **How a page is matched to a course, every country (the order):**
+  1. **The country's register code,** where the country has one: CRICOS in Australia, the NZQA number in New Zealand. Which code belongs to which country is a setting, never code. Canada has none, so it starts at 2.
+  2. **The university's own course code,** on the page or in its address.
+  3. **The exact name:** the page title, main heading or breadcrumb equals the course name (capitals, punctuation, "&" and "and" ignored), and only one active course has that name.
+  4. **Several attributes together,** when the name is close but not equal: award and level, field or major, both halves of a double degree, length, campus, faculty, words in the address, the degree's short name. The name must be close, at least two others must agree, nothing may contradict, and only one course may fit.
+- **Steps 1 to 3 are for the platform to use by itself. Step 4 is a decision,** made by COORD-S1 under its own name with the attributes written down, and reversible (GOLD2: a partial title goes to Layer 4).
+- **A contradiction beats any agreement:** another course's code on the page, another award level, another major, a domestic-only page, a past year.
+Signed: COORD-S1
