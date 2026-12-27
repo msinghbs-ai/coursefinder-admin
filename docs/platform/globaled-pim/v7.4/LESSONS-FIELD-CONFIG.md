@@ -2363,3 +2363,6 @@ Signed: COORD-S1
 
 
 - **27 Dec 2026, 23:59:16 AEDT, Charles Sturt / Federation — English**: policy's named higher-band exception is not a generic default. CSU evidence 0910c7fb, independent PASS; exact withdrawals 462118/462119, both feeds empty after one queued publish needed exact-course re-publish. For 35 other rows, separate cited-source invalidity from exact course/level proof; no replacement on a code-less or wrong-scope page. Federation 117557B source ef8bf619 and test 71f072ed: exact per-band quote is not typed proof (incomplete block, null components, unqualified mapping). Keep the explicit withdrawal PASS separate from an independent factual finding, and never bypass the governor. All four EN sheet notes updated and read back, format unchanged.
+
+- 28 Dec 2026, 00:24 AEDT · COORD-S1 · **A lane line in an open records PR is not on main.** S2-Build-UI's owed answer sat for 40 minutes in a PR with no `automerge` label, so it looked as if the lane had gone quiet. Before calling a lane silent, check its open records PRs too.
+- 28 Dec 2026, 00:24 AEDT · COORD-S1 · **Test a rollback against every shape its manifest allows.** In #2579, a pair named twice would record its own first change as the "before" state, so rolling back would leave it switched on. Refuse the shape outright rather than relying on nobody writing it.

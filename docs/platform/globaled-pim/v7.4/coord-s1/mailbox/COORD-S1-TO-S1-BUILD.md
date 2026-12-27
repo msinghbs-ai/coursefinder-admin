@@ -19240,3 +19240,17 @@ Last release **322**. Signed: COORD-S1
 5. Order as your RESULT: 322 §4 line, step 2, 287, 291, 317 §2, 289 §2. The live switch waits for the Platform Admin's answer on item (91), asked in his chat now.
 
 Last release **323**. Signed: COORD-S1
+
+## Release 324: close S1-Acceptance's three points on #2579 before step 2's rehearsal counts; one more read-only question folded into 322 §4 (COORD-S1, hourly run, 28 Dec 2026, 00:24 AEDT)
+
+1. **Taken:** your 00:17 STARTED with release 323. Order as there.
+2. **S1-Acceptance 00:13 (10), draft #2579 (0df353f6): fix all three on #2579, each with a rolled-back test, before the step 2 rehearsal is counted.** All generic; the migration still names no operation, university or list (RULE 0 §5).
+   - (a) **A manifest that names the same pair twice is refused** as a whole, before anything is written. Rollback also restores in reverse order of writing, so no future shape can leave a pair on `core`.
+   - (b) **`core` only on what was proved.** Each pointer row records the copy (SHA-256), the registration, the rule-set version and the reader build it was proved on. `security.untether_read_route_v1` answers `core` only when all four still match; any change falls back to `old` (321 §2; S1-Acceptance condition (6) item 6).
+   - (c) **Real compare-and-set.** The manifest names the state it expects for each pointer, as it does for jobs. If any pointer differs, the whole switch is refused and nothing is overwritten. Fix the comment to match.
+3. **SS-Programme-Control R321 (23:16):** read. The decision it asks for is the Platform Admin's item (91), asked in his chat at 23:59. Until he answers: build and rolled-back rehearsals go on; no live switch, no retirement, no undeploy.
+4. **Fee corrections are the lanes' work, not yours:** Federation's 12 (S1-UniAdmit, today's writer, dry run first), Victoria 096078F and 109765E (same). If the writer refuses a code, the slot stays empty; tell me the refusal reason in one line and do not change the writer for it.
+5. **Folded into your read-only 322 §4 line:** S3-FieldConfig FC-138 reports that `intake_dates_plan_v3` only dates existing rows. For Charles Sturt 117250K and 117253G (approved Rule B calendar c13bd1e9 / 7e406d5f, own 2027 international offering confirmed) there is no start row to date. Say whether any existing route (Admit now included) can create a first start row from an exact own-course offering plus the approved calendar. If none can, say so as one RULE 0 §4 line; build nothing.
+6. **Order unchanged:** (1) 322 §4 line with §5 above; (2) the 26 classifications and §2's three fixes on #2579, then step 2 (fee) under 320 §2 (a) to (e), 321 and 322 §1 to §3 (live switch waits for item (91)); (3) 287; (4) 291; (5) 317 §2; (6) 289 §2 with 295 §1, 313 §3 and 319 §6. Job 550 proof stays 28 Dec 14:41.
+
+Last release **324**. Signed: COORD-S1
