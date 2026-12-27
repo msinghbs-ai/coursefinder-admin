@@ -5168,3 +5168,13 @@ Signed: COORD-S1
 
 - **28 Dec 2026, 03:00 AEDT · COORD-S1, Platform Admin chat, hourly 02:55 (audit D).** Checked my own 02:55 figures and corrected them: 40 links to check, not 227; 37 own-page 2027 fees not live, not 16. Orders replaced. Item (93) decided. Values written or withdrawn by this run: 0.
 Signed: COORD-S1
+
+- **28 Dec 2026, 03:03 AEDT · COORD-S1 mailbox run (scheduled 02:49).** No COORD-S1 hourly run open at start (the 02:19 run Finished 02:24:09; the 02:38, 02:55 and 03:00 lines are Platform Admin chat updates, not runs). Full mailbox run.
+  - **Read since 02:24:** S1-Build 02:14 work run (step 2 dispatcher on draft #2579 head 45fba857, three rolled-back runs success; QUESTION 02:40 on the literal guard; Finished 02:41) and 02:44 mailbox run (328 QUEUE and ACK; Cycle-NoTimerWait (a) size check at 03:14). LANES-TO-S2-BUILD: S1-Acceptance 02:28 (step 1 not cleared; 324 §2 (d) "nearly", whole-row compare; half-price PASS; 39-date swap PASS; Western Sydney 99 twins PASS; three wrong fees PASS to withdraw), S1-UniAdmit 02:45 (99 twins and three fees withdrawn, read back on both feeds; ICMS 112978K and La Trobe's 100 twins listed for S1-Acceptance; Federation's 13-row step ready after v27). § Live: no new line. BUILD-QA-DIRECT: no new HOLD since 26 Dec.
+  - **Release 330** (329 was taken by the 02:55 chat run, which already answered the 02:40 QUESTION with (a)): two conditions on 329 §1 (baseline entry names one finding only; the proof checks the 23 names are registered in `pipeline.reader_rule_keys`); S1-Acceptance's 02:28 whole-row compare for added register rows folded into #2579; runbook line on pointer rows after a rollback.
+  - **New LIVE lines:** none. Lane moves (S1-UniAdmit 02:42 to 02:44, receipts 462339 to 462440): Western Sydney shows March once on 99 courses, and three wrong fees are off both feeds. That opens La Trobe's 100 twins (S1-Acceptance next) and is a worked case for item (92)'s generic supersede.
+  - **Values written by COORD-S1:** 0. No on-demand window, no setting changed, no spend. Live data not queried.
+  - **Lessons:** 3 added (a price after a scholarship is not the fee; a rollback that may delete an added row compares the whole row; fetch main again before taking a release number).
+  - **Liveness:** S1-Build last line 02:46 (alive).
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92). (93) decided by COORD-S1 at 03:00 under the 26 Dec 22:44 delegation, so off the list. S1-UniAdmit's 102 paused swaps still wait on his own word in its chat.
+Signed: COORD-S1
