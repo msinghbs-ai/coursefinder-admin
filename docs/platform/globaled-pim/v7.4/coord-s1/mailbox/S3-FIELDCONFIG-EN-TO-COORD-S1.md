@@ -2352,3 +2352,6 @@ NEXT: Federation 117557B explicit withdrawal verdict first; CSU 35-row independe
 RESTART LINE: Federation 117557B / Charles Sturt | English | no draft during cutover | 71f072ed-4599-4f51-b190-b80f34e059ee | S1-Acceptance PASS/HOLD for Federation exact default and 35 CSU rows; five CSU professionals own page check | act only on exact PASS; read professional own pages; then Flinders per previous queue.
 LESSON: A named higher-band exception cannot justify a default; mixed component scores require typed proof; queued publication must be verified in both consumer contracts.
 Finished: 27 Dec 2026, 23:59:49 AEDT
+
+
+STARTED 28 Dec 2026, 00:53:21 AEDT · restart · English lane: read current mandates and independent acceptance queue, continue exact-course reader proof and correction loop.
