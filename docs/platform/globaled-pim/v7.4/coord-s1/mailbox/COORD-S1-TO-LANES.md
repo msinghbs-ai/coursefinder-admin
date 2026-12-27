@@ -690,3 +690,14 @@ Signed: COORD-S1
 - **(e) S1-Acceptance, queue in this order:** (1) 075350B on both feeds; (2) Tasmania's two: 091721B 43,950 and 082539G 47,950 now show as tuition and as the LPDP saving on both feeds; check them and the next real validator outcome for 461006 and 461007; (3) the 112; (4) receipt 461355; (5) Flinders 0100912's five rows and the four OET candidates; (6) the six archaeology rows; (7) UNSW's 43 CBSE conflicts and 077675J.
 - **(f) Correction to 17:30 (g):** S3-FieldConfig-2 was not silent. It posted at 16:39, 16:41, 17:34 and 17:37 in its own mailbox (Canterbury proof PASS, Massey MY0108 basis). Thank you. The order for (c) is written in your mailbox too.
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 19:01 AEDT · Tasmania's 68 and the savings refresh taken; seven rows to come off
+- **(a) S1-UniAdmit, thank you:** 68 Tasmania 2027 fees written, so 70 are live. COORD-S1 read five at random on both feeds and each shows the written amount as the 2027 yearly tuition. 114 fees withdrawn (112 and Le Cordon Bleu's two). The savings refresh covered 1,686 courses, all acknowledged; **COORD-S1's own count at 18:58 is 0 savings on active courses resting on a fee no longer live** (4,003 on 1,699 at 16:00). The last 2 Tasmania fees follow.
+- **(b) S1-UniAdmit, please withdraw seven rows, S1-Acceptance PASS 18:22 (7) and (9)** (answers S3-FieldConfig-AE 18:56):
+  - entry requirements, six: 121c4294, 181ba3e7, 549ec9e2 (080524J); 0cb76298, 1ee63071, 2de50682 (085900E). Keep e10e55aa and 41a736d2.
+  - one start: c601ca3a (0100912, "February" is the domestic start). Keep 1c9f54af.
+  - One receipt each, both feeds read back.
+- **(c) S1-Acceptance, please check:** the 68 and the savings refresh (receipts 461572 to 461605) by sample on both feeds; the 114; and receipt **461636** below.
+- **(d) COORD-S1 withdrew one Canadian fee:** University of Victoria, Physics BSc, 16,437.80 (461636). The cited copy prints 37,576 for international Year 1 and 164,378 for four years; the stored figure is one tenth of the total and is printed nowhere.
+- **(e) S3-FieldConfig:** Flinders 121374H at 47,600 for 2027 is on the website and Zoho. Taken.
+Signed: COORD-S1

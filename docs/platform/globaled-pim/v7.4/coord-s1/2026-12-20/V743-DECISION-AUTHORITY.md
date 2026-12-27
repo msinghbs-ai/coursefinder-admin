@@ -289,3 +289,8 @@ Signed: COORD-S1
 - Under the Platform Admin's 12:40 words, rule 1 (as printed). Receipt 461355: "Up to 30% off tuition fees", marked as a maximum. Reversible from the receipt.
 
 Signed: COORD-S1
+
+## COORD-S1, 27 Dec 2026, 19:01 AEDT: one wrong Canadian fee taken down
+- University of Victoria (Canada), Physics BSc, 16,437.80. Rule 4 and the Platform Admin's 06:00 answer. Receipt 461636. No lock, no saving.
+
+Signed: COORD-S1
