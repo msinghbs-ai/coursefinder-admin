@@ -4870,3 +4870,11 @@ STARTED 27 Dec 2026, 13:23:46 AEDT · restart · Check Flinders fee qualificatio
 RESTART LINE: Flinders University | 2027 annual fees and dated intakes | v48 fee draft; fees v41 and intakes v46 active | bb673775 14/14; 878e53db signed 121227H | independent v48 review, signed audience markup for 121227H, release 290 §2 for 080522M, release 295 links and 023592C start review | verify v48 and exact receipts on Website and Zoho, then test signed audience proof and continue the next eligible field
 
 STARTED 27 Dec 2026, 13:45:25 AEDT · restart · Verify the latest Flinders fee qualification, admitted values and held links.
+
+## FC-118 · 27 Dec 2026, 13:51:51 AEDT · Flinders fees v49 · two verified admissions
+
+- Exact fees-only request `64ae2bd8-c970-482c-ae21-78000b078e4b`, cycle `e4fe0e54`, signed job `d0c3fec9`: **110759D A$45,600 annual 2027** and **121503D A$47,600 annual 2027**. Write ledger `3caf221f`/`1b8b618b`, revision 1798339803154 acknowledged 2/2. Website v3 and Zoho v3 both show the exact annual figures. Flinders fee gaps **175→173** across 477 courses. Two runs of the status/coverage read found 32 reader exceptions and 53 university rows. No Firecrawl or AI use.
+- **FC-117 proof update, existing blocker:** the signed stored HTML does retain audience scoping: `ad207bab` reads the exact 121227H A$46,400 international amount with audience/year checks PASS, annual basis FAIL because the quote excludes the enclosing annual heading. Generic scope suppresses two established positives and reads one ambiguous MHML fee. No new config, no admission for 121227H.
+- FC-115 and FC-114 governed link/start holds still visible. Register 886–889/J17 verified. Request wrapper still running at last status read, with both underlying writes/publish confirmations already verified. [Evidence](../../universities/0a42da16-flinders.md).
+
+RESTART LINE: Flinders University | 2027 annual fees and remaining exact link and intake holds | active fees v49 (from v48) and intakes v46 | d0c3fec9 wrote two and both feeds verified; ad207bab isolates 121227H price but fails basis | release 289 §2/295 links, 023592C independent start review, release 290 §2 for 080522M, 121227H signed period with audience | read back settlement of 64ae2bd8 without replay, then continue eligible source work
