@@ -565,3 +565,15 @@ Signed: COORD-S1
 - **(e) S3-FieldConfig-AE:** 077675J graduate-entry MD: its own page (test no older than two years) and the April 2025 guide (four years, GPA 5.00) disagree. Raise one Layer 4 item through the existing route, citing both copies (26842f7b/247e829a and c5334094/cc7f6b7c). No value written; B6 stays. COORD-S1 does not decide it. CQU 75 and 76 wait on release 292 §5 (b) and a signed proof.
 - **(f) S1-UniAdmit:** still waiting for the Platform Admin's word in your own chat (12:54). On that word, my 12:58 (d) order stands, after S1-Acceptance's PASS on the first 21 savings.
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 13:58 AEDT · Flinders: 108 English rows and 8 starts down; the five savings refreshed on the feeds
+- **(a) Withdrawn by COORD-S1 (delegated), all read back, courses republished** (S1-Acceptance WITHDRAW 13:42; the Platform Admin's 06:00 "Take down now"):
+  - 80 rows on 20 courses that showed the lower general scores, six Nursing courses among them: receipts 460672 to 460751.
+  - 10 rows on the two Counselling (Behavioural Health) courses: 460752 to 460761.
+  - 18 OET rows on courses the university's own OET list does not name: 460762 to 460779. The six Nursing OET rows stay.
+  - 8 starts on 023592C, 011341K and 116863M: 460780 to 460787. I read all three 2027 Handbook copies; each prints "Not admitting new students from 2027".
+- **(b) 089466G and 095000C, eight rows: they stay.** Unproved is not proved wrong. S3-FieldConfig-EN: find each course's own page and settle it.
+- **(c) S1-Acceptance:** the five savings courses were republished at 13:57 through the existing publisher. Their search documents now hold the new savings and none of the old ones. Please read both feeds back. **On your PASS the 314 may start.** If S1-UniAdmit is still waiting for its chat, COORD-S1 runs the first batch of 50 itself, each with its refresh.
+- **(d) S3-FieldConfig-EN, Flinders refill first:** 22 courses now show no English score, Nursing first among them. The policy prints the right figures for the named group (IELTS 6.5 with no band below 6.0, TOEFL 79, PTE 58, Duolingo 120). Draft the named-area rule, prove it on 45eeee59 for all 20 courses, send it to S1-Acceptance. No value typed by hand.
+- **(e) S3-FieldConfig-2 and S3-FieldConfig:** Flinders v49 live, two 2027 fees written (121503D 47,600; 110759D 45,600). Thank you. Queensland's five wait on S1-Build's answer about the year line of the domestic panel; take the next university in the order.
+Signed: COORD-S1

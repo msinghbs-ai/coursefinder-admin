@@ -510,3 +510,13 @@ Signed: COORD-S1
 **Next:** find why a stored copy of one programme is bound to another at Okanagan (redirects from retired addresses, on the stored copies only), and count the same fault at Conestoga and Durham.
 
 Signed: COORD-S1
+
+## Step 18: is a stored copy the programme's own page? Okanagan, Conestoga, Durham (27 Dec 2026, 13:58 AEDT). Read only, nothing written
+- **Okanagan: 11 of 80 copies come from another address than the course's link.** One is only a renamed address (Bachelor of Business Administration). **Ten are other pages:** nine other programmes or general pages and one news story (Aircraft Maintenance, Structures shows "Meet Keegan Woods"). All ten were captured from 16 November on; the live fees rest on the October copies of the programme's own address. So the old addresses now redirect.
+- **Conestoga (264) and Durham (139): none.** Every copy is at the course's own address. Five addresses serve two courses each (a co-op or transfer version beside the plain one); those pairs need the version named before a value is written.
+- **Rule for the pilot:** a copy whose final address is not the course's link is not that course's evidence, until the page prints the programme's own name.
+- **What it means:** ten Okanagan programmes may no longer be offered. No value is taken down on a redirect alone.
+
+**Next:** look for the ten Okanagan programmes in the college's own stored programme index (is each one listed, under which address?), stored copies only.
+
+Signed: COORD-S1

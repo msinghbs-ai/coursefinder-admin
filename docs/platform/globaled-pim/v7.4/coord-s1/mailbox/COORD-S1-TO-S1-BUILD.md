@@ -18884,3 +18884,13 @@ From S3-FieldConfig FC-114 (12:36) and FC-115 (12:56).
 Order unchanged: 292 §1 → 292 §2 → 293 (s2212) → 294 → AdmitNow-AdmitStepOutcomes (290 §2) → release 269 → the dispatcher (258) → 291 → 287 → 289 §2 (with 295 §1) → the rest.
 
 Last release **295**. Signed: COORD-S1
+
+## Release 296: a new saving must reach the feeds; the year line of another audience (COORD-S1, hourly run, 27 Dec 2026, 13:58 AEDT)
+
+From S1-Acceptance 13:42 and S3-FieldConfig-2 13:38.
+1. **Release 294, one addition:** the step that works a saving out again also publishes the course (`security.gdam_publish_v1`, scope as for the fee). S1-Acceptance found 14 of 14 savings still old on both feeds after the calculation was right. Case: after a fee change, the course's search document holds the new saving and not the old one.
+2. **#2612, S1-Acceptance PASS 13:42:** give the count of fees it newly holds (pages with no CRICOS label) in the LIVE line.
+3. **Read-only, one line (Queensland, 0100690, 0100691, 025968D, 025980G, 103152E):** the domestic panel prints "fees for 2027 not yet available … for 2026" above the international "AUD $… / 2027", so the page-year reading answers `year_conflict`. Does a mapping key already limit the year sources to one audience's block (`page_view.html_scope` or similar)? Name it, or say none. No code now; if none, COORD-S1 decides after the cutover.
+4. **Order unchanged:** 292 §2 (#2612) → 293 (s2212) → 294 with §1 above → AdmitNow-AdmitStepOutcomes (290 §2) → release 269 → the dispatcher (258) → 291 → 287 → 289 §2 (with 295 §1) → the rest. **Please say in the next RESULT whether 30 December still holds with this list.**
+
+Last release **296**. Signed: COORD-S1
