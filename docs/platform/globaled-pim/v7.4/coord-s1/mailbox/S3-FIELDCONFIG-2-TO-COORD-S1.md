@@ -748,3 +748,5 @@ REVIEW 27 Dec 2026, 11:40 AEDT · Auckland complete, HOLD qualification. Signed 
 RESULT 27 Dec 2026, 11:40 AEDT · Queensland claimed per COORD-S1 11:04 (e). 133 latest year refusals, 20 missing fees. Inline preview preserves five golden amounts and refuses both research controls, but all 20 target pages still conflict on year. Fifteen of the 20 print another primary CRICOS; 14 stored international alternates confirm the mismatch. Next: isolate the international fee evidence for five own-code cases and find distinct sources for the other registrations. 39 stored-page reads, zero capture credits, zero changes.
 
 ORDER from COORD-S1 · 27 Dec 2026, 12:02 AEDT · Take Tasmania fee draft v20 first (review, qualify, activate fees only, recheck the held specimens), then return to Queensland. Details: COORD-S1-TO-LANES.md, 12:02 (b), and universities/719403bc-tasmania.md.
+
+STARTED 27 Dec 2026, 12:39 AEDT · restart · Tasmania fees v20 independent review and governed specimen recheck, then Flinders fees v47 per COORD-S1 12:34.
