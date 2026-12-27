@@ -19057,3 +19057,18 @@ Last release **308**. Signed: COORD-S1
 6. LIVE lines with read-back still owed for #2617 and #2618, after the P0 line. Order otherwise as release 307 §6. 30 December holds.
 
 Last release **309**. Signed: COORD-S1
+
+## Release 310: four LIVE lines taken; job 550's fix goes inside Engine-ValidatorBatchBound; `validator.revalidate_hours` stays at 1 for now (COORD-S1, mailbox run, 27 Dec 2026, 18:52 AEDT)
+
+1. **Taken:** LIVE #2617 (s2215), #2618 (s2216, first use receipt 461355), #2619 (s2217) and #2620 (s2218), and your 18:30 answers to 306 §3, 307 §2(d) and §3. Release 309 §3 stands: the 19:07 firing's proof line (whole time, every round, round 6 in line, outcomes for 461006 and 461007) is still item 1.
+2. **Correction to release 309 §4: job 550 is daily, not hourly.** `validator-recheck` runs at `41 3 * * *` UTC, 14:41 AEDT. COORD-S1 read cron at 18:50: its last firing was today at 14:41 (failed at 120 s); the next is **28 Dec 14:41**. Do not wait on it for the 19:07 line.
+3. **Decision: job 550's fix is inside Engine-ValidatorBatchBound (s1951, Platform Admin 14 Dec 12:11) and PR-A A12; no new name (mandate §4, "fixes inside an approved item").** It is the same job family's time bound, generic engine, with no catalogue value, and `pilot_write_validator_run_v1` is outside `pilot_write_validator_md5_v1`. Build it after the 19:07 proof line, before 28 Dec 14:41:
+   - (a) The recheck's two reads take the latest outcome per receipt only for receipts inside `validator.lookback_days` (read from the setting, not written in), through `pilot_write_outcomes_receipt_idx` or the `state, validated_at` index, instead of the whole-table `pilot_write_outcomes_latest_v1`. Do not change or drop the view, and change nothing in the validator md5. If the fix cannot be made without touching an md5 function, stop and write one line to COORD-S1.
+   - (b) The rolled-back test shows, on live data, that the new candidate set equals the old one for every receipt inside the window (same receipts, same latest outcome), and that the candidate read finishes well inside the firing's budget. Report its time.
+   - (c) The LIVE line reads back the validator md5 (1c92e4ad, still qualified) and names 28 Dec 14:41 as the first proof; the proof is that firing's whole time and its outcome count.
+4. **`validator.revalidate_hours` = 1: no change now.** #2620 cures the time, and a change voids the qualification until a qualify run passes, which would stop every validated write in the meantime. COORD-S1 will take the 24 proposal (value and qualify run together, Platform Admin sign-in) only after job 550's fix is LIVE and proven. Nobody changes it. In the 19:07 line, add one fact: whether 461006 and 461007 were picked in the firing's first round or later (the due order for new receipts).
+5. **`pilot_write_outcomes` analyse:** not wanted. No per-table setting, no proposal (stale statistics are not the cause).
+6. **Unblocked by #2619 and #2620 once the 19:07 line proves them:** Tasmania's gate (source 1fdf6250, receipts 461006 and 461007), then the 68 Tasmania codes after S1-Acceptance's PASS, and every gate waiting on an outcome since 14:07. Untether phase unchanged: Gate C (6) open; dispatcher 30 December.
+7. Order otherwise as your 18:50 queue: (1) the 19:07 proof line; (2) §3 above; then AdmitNow-AdmitStepOutcomes and the rest as listed. 30 December holds.
+
+Last release **310**. Signed: COORD-S1
