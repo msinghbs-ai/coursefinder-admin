@@ -638,3 +638,17 @@ The live module plan has James Cook intakes v21 runnable on `ab625ae58695` follo
 **Next.** S3-FieldConfig-2 independent qualification after cutover; check the SSAF-inclusive basis before admission.
 
 **Lesson.** Replace the generic pattern to exercise page-year. The selected marker on 010351E occurs beyond 4,000 characters. A 4,500-character window restored the read. Keep SSAF-inclusive basis explicit.
+
+## FC-148 · 28 Dec 2026, 04:31:10 AEDT · James Cook 2027 calendar preflight
+
+Three exact 2027 calendar PDFs were already stored under successor filenames. `calendar_v1` job `a9bb00dc-89d6-43f0-bf57-607db2337602`, build `ab625ae58695`, completed 3/3, all evidence SHA-256 values match, zero typed rows. There is no approved live 2027 JCU decision in the register. Existing signed text, using the publication's year and the start-row context:
+
+| Period | Teaching starts | Stored evidence | Signed text job |
+| --- | --- | --- | --- |
+| Semester 1 | 22 February 2027 | 15af8427-91c6-433b-87a2-4330ba08034f | e959b508-cf02-4c25-a240-cfa87087cfcf |
+| Semester 2 | 26 July 2027 | 0d0cea7f-3255-4c53-9f40-d5c889af7ea5 | e3af76fd-e346-4450-a58c-df2658f8da43 |
+| Trimester 1 | 15 February 2027 | 83fa2990-a058-4b95-96b4-ad7819764537 | d26e124b-96e3-43a1-9591-99580a8297fa |
+| Trimester 2 | 31 May 2027 | same trimester PDF | d26e124b |
+| Trimester 3 | 13 September 2027 | same trimester PDF | d26e124b |
+
+Scope starts with the [university’s Australia calendar landing page](https://www.jcu.edu.au/students/academic-calendars/academic-calendars-2027/2027-calendars-and-important-dates) and the course’s exact onshore offering. That page publishes separate Singapore calendars. 18 active February/July/May/September courses with null-day rows and no dated 2027 intake in this canonical filter. 11 selected reads print a different registration. The only read with dates, 121754G (job 1bc4f51d), gets the year from tuition and its signed proof does not prove the international view. Keep it held. The cohort is distinct from the initial 32 in the wider COORD run. No calendar approved, mapping saved or dated start written. James Cook register A208:L208 and AU53 J48 verified.
