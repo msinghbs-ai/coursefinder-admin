@@ -2475,3 +2475,5 @@ NEXT: Flinders academic entry (27 older signed page-text new-to-record copies; r
 RESTART LINE: Flinders | academic entry | AER source trial v3 4d497265; CQU C6 drafts75/76 | 52ab268e baseline; 798d62ea post-save; CQU signed source e1e4334d / local diagnostic only | independent S1-Acceptance, C6 draft-proof route, B6 exact programme-band/qualification/scale; CSU numeric stays proposed | review 27 fresh-to-record older page-text copies and remaining exact Flinders gap cohort, then ranked AU53 gaps; apply new COORD decisions first
 LESSON: A source trial 16/16 is complete only for mapped columns, not whole provider table or course eligibility. Keep the explicit CBSE/NEB scale/band distinct, do not apply mixed-panel ATAR as international threshold; governed withdrawal can increase apparent gaps while improving correctness.
 Finished: 27 Dec 2026, 12:07:12 AEDT
+
+STARTED 27 Dec 2026, 12:47:45 AEDT · restart · Academic entry only: reconcile COORD decisions, CQU and Flinders handovers, current signed evidence and AU53 gap register.
