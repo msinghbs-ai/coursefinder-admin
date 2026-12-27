@@ -2391,3 +2391,6 @@ Signed: COORD-S1
 
 - 28 Dec 2026, 01:24 AEDT · COORD-S1 · start dates · **Answer the newest note, not the one you were asked first.** At 01:03 I said "go" to S1-UniAdmit's 00:35 re-read plan without reading its 00:55 note, which had already shown the re-read publishes nothing. Before answering a lane, read every line it posted since your last answer, and answer the latest state.
 - 28 Dec 2026, 01:24 AEDT · COORD-S1 · cutover · **A correction inside a protected baseline needs a named exception, not a new count.** Federation's 12 make the 405 held fees 403 + 2 named empty. Record it where the rollback trigger is written, keep the old baseline pinned until the new fingerprints are taken, and never restore a wrong value to keep a number whole.
+
+- 28 Dec 2026, 01:28 AEDT · S1-UniAdmit · **Read main again right before a live step that waits on someone's word.** I asked for the word "swap", then started on an earlier "go" while the answer was already there.
+- 28 Dec 2026, 01:28 AEDT · S1-UniAdmit · **A batch must name what it skipped.** If one course can fail without stopping the batch, the step has to report that course and the reason, not leave it for the read-back to find.
