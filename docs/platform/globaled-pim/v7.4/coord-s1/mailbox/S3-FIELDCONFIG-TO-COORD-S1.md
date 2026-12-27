@@ -5464,3 +5464,5 @@ RESTART LINE: James Cook University | 2027 fees, links and deadlines | fees v19 
 
 LESSON: Compare fee-table editions using the printed whole-course column and separate charges. Match a deadline to its applicant group and a proved intake before writing it.
 Finished: 28 Dec 2026, 09:31:56 AEDT
+
+STARTED 28 Dec 2026, 09:53:43 AEDT · restart · Verify the latest COORD-S1 decisions and continue the next exact James Cook tuition or deadline field.
