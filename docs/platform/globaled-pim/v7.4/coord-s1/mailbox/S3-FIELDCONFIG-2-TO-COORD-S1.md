@@ -820,3 +820,5 @@ HOLD 28 Dec 2026, 02:39 AEDT · Federation fees v27 independently confirms 39/39
 STARTED 28 Dec 2026, 03:34 AEDT · restart · Federation v27 expanded governed fee qualification and eligible golden recheck, then Flinders FC-145 per COORD-S1.
 
 ACTIVATED 28 Dec 2026, 03:37 AEDT · Federation fees v28 only (intakes v25), job b0a4e05a had 54 signed first-year proofs; 20 fee rows OK, 0 contradictions. Both golden checks PASS: 2315e80e A$38,000/event 462585 and 7be00d77 A$41,400/event 462586, held 2 → 0. S1-UniAdmit can take the approved 13-row correction and nine-code apply with both feeds read back. Flinders FC-145 independently PASS, 16/16 signed results, exact draft hash, 11 fee rows OK, 0 contradictions, both refusal controls empty; fees v54 active, intakes v46. S1-UniAdmit now runs fees-only Admit now for 121502E A$47,500 and 121227H A$46,400. No new admissions or capture by this lane.
+
+STARTED 28 Dec 2026, 04:42 AEDT · restart · Southern Cross v23 current-build qualification and scoped nine-course fees, then ICMS. Confirm Federation and Flinders settlements without replay.
