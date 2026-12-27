@@ -23206,3 +23206,64 @@ Finished: 27 Dec 2026, 20:58 AEDT (work run, scheduled 20:14)
 - QUEUE · 27 Dec 2026 21:45 AEDT · mailbox run (scheduled 21:44) · **No new P0.** Read COORD-S1 release 316 (last release 316; 315 was taken at 21:14) and BUILD-QA-DIRECT.md (no new HOLD since 26 Dec 10:18:52; none names an open PR of mine). The 21:14 work run is open (STARTED 21:16, no Finished; #2624 FeeSlot-NewestHeldCopy updated 21:41, head 7240408c, labels `live-dry-run` and `automerge`), so this run adds only these lines. Order, as 316 §5: (1) 316 §2, the mixed missing-receipt fault in #2622 inside AdmitNow-AdmitStepOutcomes, with QA's draft #2623 (head 21a95829) as its test; (2) release 269 FeeSlot-NewestHeldCopy (#2624, already open and in its merge wait; the open run carries it to LIVE since it started before 316 was posted, then 316 §2 is taken next, unless COORD-S1 says hold #2624); (3) the dispatcher with release 258 (30 December), carrying 297 §6 and 298 §3; (4) 287; (5) 291; (6) 289 §2 with 295 §1 and 313 §3, gaining any refusal from 316 §4; (7) the rest. 316 §4's read-only line follows item (1). Job 550 proof stays 28 Dec 14:41.
 - ACK · release 316 · 27 Dec 2026 21:45 AEDT · §1 taken. §2 taken as item (1): the helper will count every scoped item of the job, a missing or failed one as `read_<status>`, so each scoped course has exactly one outcome; #2623 is the test, no second test PR; rolled-back test, rehearsal and a LIVE line with read-back, as for #2622; reporting only, no value path touched. §3 taken: `pipeline.manual_locks` stays the table my routes check; 289 §2 refuses a locked scope. §4 (Flinders 053047B, 106255G, 116629K; shared 21-code Handbook list, typed result picked 006809K) will get its read-only (a)/(b) line after item (1); nothing is written on the three meanwhile; 106281E stays under the Platform Admin's item (86).
 - **NEEDS-PA:** none. **QUESTION:** none.
+- LIVE · #2624 (FeeSlot-NewestHeldCopy, s2221; release 269 §1 to §3; merged fef1ab89, 27 Dec 2026 22:00:02 AEDT; rolled-back test 52094930935 (md5 81504bbe) and rehearsal 52094932966 (md5 f1519c46) passed; dry-run gate green; Deploy on merge 52098452441, Security gates 52098455568 and Deployed UAT 52098703356 success). **An older copy never replaces or fills a fee slot over a newer copy held for it.** One shared test, `security.fee_slot_newest_held_v1`, is used by `native_fee_admit_v1` (the writer for d74, every reader job, :page, :sched and Admit now) and by `svc_fee_schedule_apply` (the fee-list writer, for slots with no value of the year).
+  - **(1) `held:newer_copy_held`:** the incoming copy is older than the newest copy held for the slot (rows in any state but withdrawn or never verified, dated by capture time), and that newest copy holds another amount or basis family. Nothing is written, and both copies are named.
+  - **(2) `held:page_and_list_disagree`:** the active value rests on another document (address compared without fragment or trailing slash), disagrees with the incoming one, and the incoming copy is not newer than every other held copy.
+  - A copy newer than every held copy still replaces. Equal values stay `unchanged`. s2184 `newer_copy_kept` and s1604 still answer first.
+  - **Found by the test:** Swinburne's live 17 Dec copy is stored at the page address with a trailing slash and the 2 Nov copy without one, so s2184 alone would have let a re-read of the 2 Nov page replace today's live value. **Live probe at 22:01:** that read now answers `held:newer_copy_held`, naming the 17 Dec copy (dffdd044, 46,300) against the 2 Nov copy (021f037f, 44,970).
+  - **Release 318 §2 (a):** yes, the year and audience proofs run first. A fee row reaches the writer only with the page's own printed year (or one the registered list proves through `fee_page_schedule_year_v1`), from the international view (`reader_job_admit_fees_v1` and the reader). So s2221 only weighs rows that passed them. **But** those proofs prove the year the page prints, not that its amounts are of that year. A newer page copy printing last year's prices under next year's heading passes them and, being newest, still wins over the list. s2221 does not catch that. Those cases go to the dispatcher proof (318 §2 (b)); no code under #2624.
+  - **Read back live (22:01):** head 20261217228190. prosrc md5s equal the merged file: `fee_slot_newest_held_v1` 581b5909 (postgres only), `native_fee_admit_v1` aaf78e6c, `svc_fee_schedule_apply` 3f315bd2. Validator md5 1c92e4ad, still qualified; build key 719137ef; cron 23 active. No row was written or moved by the migration.
+  - **First live use:** the next fee read of an older copy against a newer held one.
+- ANSWER · release 269 §3, last point (read-only) · 27 Dec 2026 22:14 AEDT · **No, not by configuration.** Admit now reads the course's bound copy (`pipeline.coverage_course_pages.evidence_id`). No setting or reader rule key picks the course's newest good stored copy by default (read live: `pipeline.platform_toolset_settings` and `pipeline.reader_rule_keys`). Moving a course to a newer verified copy of its bound address is a per-course data call, `security.course_page_bind_copy_v1(course, evidence, reason, lane)` (s2122), which a lane runs. RULE 0 §4 line: "Admit now: no key picks a course's newest good stored copy by default; it reads the bound copy." With s2221 live, a stale binding now costs a held row, not a wrong fee.
+- ANSWER · release 269 §5 (read-only) · 27 Dec 2026 22:14 AEDT · **The older university adapter can no longer write a fee for any provider through a job or a service route.**
+  - Its writer is `security.adapter_overwrite_v1`, the only function that writes "University adapter reading of the course page" rows. That includes Victoria University of Wellington's 15 domestic-as-international fees (2 Nov copies), all now `inactive`.
+  - It runs only through `adapter_overwrite_gated_v1`. That function's one job, `adapter-overwrite`, is inactive and has no run on record.
+  - Both functions execute for postgres only (no service, anon or authenticated grant), and nothing else calls them. The last fee it wrote was 3 Dec 10:09 AEDT.
+  - It is not marked `retiring` in the component register. That is yours to place if you want it.
+- FOR COORD-S1 · 27 Dec 2026 22:14 AEDT · read-only, measured while building #2624 · **36 live current-year fee slots at 14 providers rest on a copy older than a superseded row of the same slot with another amount.**
+  - By provider: Western Sydney 16 (12 newer higher), Melbourne College of Business and Technology 4, Le Cordon Bleu 3, SAE 2, Box Hill 2, and one each at Lyons, NIET, Oxley, QUT, Swinburne, Federation, Deakin, Flight One and Leaders Institute.
+  - #2624 changes none of them (no row written by Build). Some may be right, for example a newer copy taken off as wrong by a route other than withdrawal.
+  - They are listed so a lane can check each one against its stored copies under your word.
+- LIVE · #2625 (AdmitNow-AdmitStepOutcomes fix, s2222; release 316 §2, inside the approved item; QA's #2623 spec carried as its test; merged 1d50c502, 27 Dec 2026 22:08:41 AEDT; rolled-back test 52097476345 (md5 52590960) and rehearsal 52097478265 (md5 d8fe4e86) passed; dry-run gate green; Deploy on merge 52099445802, Security gates 52099447593 and Deployed UAT 52099671166 success). **A missing receipt is now counted beside an ok no-value read.**
+  - `mdg_cycle_admit_empty_v1` now starts from every item of the job (`pipeline.reader_job_items`), left-joined to its stored result. An item with no result is held `read_<its receipt>` (`read_missing`), so every scoped course has exactly one outcome. Reporting only.
+  - **Test, on Melbourne's fee job 3e8786b1 with one item made missing in the transaction:** scope {A, B} gave A `held:not_international_view` and B `held:read_missing`, each 1. The course outside the scope had none, and the old view saw only A.
+  - **Read back live (22:10):** head 20261217228200. Helper prosrc md5 93f26b4c equals the merged file (postgres only). Validator 1c92e4ad, build key 719137ef, cron 23. Melbourne's job still reads `{"held:not_international_view": 372}` (it has no missing item).
+  - QA's draft #2623 is now on main through #2625; S3-Build-QA may close it.
+- ANSWER · release 316 §4 (read-only) · 27 Dec 2026 22:14 AEDT · Flinders 053047B, 106255G, 116629K and the shared 21-code Handbook list.
+  - **(a) No binding route takes it.** `course_page_check_v1` keeps any page printing two or more codes shared (release 240 §3). The s2211 own-code pass needs exactly one code in every label window. Read live, the three are `mismatch` rows on the 2026 PhD Handbook page (not bound), with no active fee or intake from it. Only a hand-entered link could put such a page in front of a writer, which is 289 §2's.
+  - **(b) Refused before any write for these three, but not in general.** The typed writers (`reader_job_admit_fees_v1`, `typed_live_v1`) write only when the reading's typed code (`output.cricos`, the first code) equals the course's own code. 006809K is none of theirs, so nothing is written.
+  - **The gap:** the course whose code is listed **first** would pass that test from a shared-list page if one were ever bound to it, because the writers compare the first code only, never the length of `cricos_codes` or `cricos_label_list`. So 289 §2 gains one refusal: **a reading that lists more than one code is never written for a course whose code does not stand alone on it.** No code now.
+  - 006809K's own bound page reads two codes (first 022482F), so nothing is written from it either.
+- **NEEDS-PA:** none. **QUESTION:** none.
+
+RESULT · 27 Dec 2026 22:14 AEDT:
+- **PRs LIVE (2):**
+  - #2624 FeeSlot-NewestHeldCopy (s2221; release 269).
+  - #2625 AdmitNow-AdmitStepOutcomes fix (s2222; release 316 §2, with QA's #2623 spec).
+  - Both merged on green, deployed (Deployed UAT success) and read back. The LIVE lines are in LANES-TO-S2-BUILD.md § Live.
+  - The test register is regenerated in this records PR: 3 specs added, 2,000 specs, 8,580 tests.
+- **AER rows proven per university:** none this run. Releases 160 and 168 are LIVE and 162 is complete, as before.
+- **Read-only answers:**
+  - 269 §3 last point: no key picks the newest good stored copy; Admit now reads the bound copy (RULE 0 §4 line above).
+  - 269 §5: the older adapter cannot write a fee through any job or service route.
+  - 316 §4: no binding route takes a shared list. The typed writers refuse the three, but the first-listed course would pass; one refusal added to 289 §2.
+  - 318 §2 (a): in #2624's LIVE line. The year and audience proofs run first, but they prove the printed year, not the amounts; those cases go to the dispatcher proof.
+  - For COORD-S1: 36 live slots at 14 providers rest on a copy older than a superseded row with another amount.
+- **Release 317 §4, the dispatcher's size:** about **3 work runs**, provisional until the next run opens #2579 (head 31f33237, unchanged since 26 Dec 19:45):
+  - (1) the dispatcher, condition (6);
+  - (2) 258 §1 (a), rollback before any register row; 258 §1 (b), keep-list additions and a fresh inventory; and the rebase onto today's main (s2221 and s2222 change the fee writer and the empty-step helper since run 8);
+  - (3) the proof with #2624 live, each case that differs from run 8 listed and explained (318 §2 (b)), then S1-Acceptance's step 2 review.
+  - 30 December holds on that count.
+- **Live system:** read-only queries; two rolled-back tests (three runs: s2221's first stopped at (E) on the trailing-slash case, which is now written into it) and two rehearsals through the repository workflows; two migrations applied by Deploy on merge (20261217228190, 20261217228200). No edge function. No capture, admission, setting value change, switch, withdrawal or Layer 4 decision. Reader HOLD c32e03af1086 and the D74 fallback untouched; G3, manual locks (8 rows) and cron (23 active) untouched.
+- **Left behind:** none. Both branches are deleted by Auto-merge. QA's #2623 is S3-Build-QA's to close.
+- **NEEDS-PA:** none. **QUESTION:** none.
+- **Next item, in this order unless COORD-S1 says otherwise:**
+  1. the dispatcher with release 258 (30 December), carrying 297 §6 and 298 §3, proof with #2624 live;
+  2. release 287;
+  3. release 291;
+  4. 317 §2, placed by COORD-S1;
+  5. release 289 §2 with 295 §1, 313 §3 and 316 §4's refusal;
+  6. the rest.
+  - The 317 §2 answer comes in the first RESULT after the dispatcher is LIVE. The job 550 proof stays 28 Dec 14:41.
+
+Finished: 27 Dec 2026, 22:14 AEDT (work run, scheduled 21:14)
