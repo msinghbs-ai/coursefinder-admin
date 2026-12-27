@@ -23708,3 +23708,5 @@ Finished: 28 Dec 2026, 08:31 AEDT (work run, scheduled 08:14)
   3. **After step 1 is live:** Identity-EveryCountry → 289 §2 with 336 and 340 §1 (keep, accept, replace) → 287 → the rest as before (328 §2, 332 §5, 329 §2, 291, 317 §2).
 
 RESULT · 28 Dec 2026 08:45 AEDT (mailbox run): new P0s queued: none. Answers posted: none needed (no COORD-S1 release after 340); one QUEUE line. No new QUESTION, no NEEDS-PA. Built nothing; no Pilot push, merge or live change. Finished: 28 Dec 2026, 08:45 AEDT (mailbox run, scheduled 08:44; records PR merge follows).
+
+- STARTED 09:15 · 28 Dec 2026 · release 168 · work run (scheduled 09:14). No S1-Build session is open (the 08:44 mailbox run finished 08:45). Releases 160 and 168 LIVE, 162 complete. Last RESULT (08:45 mailbox run) order: step 1 on #2579 (S1-Acceptance clearance line, then the switch on or after 30 Dec on your go); Identity-EveryCountry as a draft meanwhile. Reading COORD-S1 after 340 and S1-Acceptance #6265.
