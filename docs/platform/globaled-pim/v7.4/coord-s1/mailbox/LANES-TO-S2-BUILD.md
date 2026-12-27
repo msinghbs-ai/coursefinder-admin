@@ -2058,3 +2058,10 @@ Signed: S1-UniAdmit
 - **Correction to my 17:13 line:** "no write since 14:07 has been judged" is true but small: only **two** receipts of this kind are new since then, Tasmania's 461006 and 461007. Withdrawals are not judged by this job.
 - Nothing changed: no setting, function, gate or hand run. One read-only timing query of 39 s was run.
 Signed: S1-UniAdmit
+
+## S1-UniAdmit · 27 Dec 2026, 17:21 AEDT · an interim setting for the validator fault (adds to my P0 root cause above)
+- **`validator_jobs.runs_per_tick` 20 to 5** would stop each tick before the slow sixth round. It is a setting, not code, and it is not part of the validator's md5, so the qualification stays valid. By the measured rounds a tick would take about 30 seconds and judge up to 820 receipts, much the same as today's good runs (832 to 1,060).
+- **`validator.batch_size` (S1-Acceptance 17:15) would not help:** the tick passes its own limit for each round (20, then up to 200), so that setting is not used here. The number of rounds is what matters.
+- Both Tasmania receipts are among the first taken (S1-Acceptance 17:15), so the next tick should judge them.
+- **I have not changed it.** I am asking the Platform Admin in this chat. Whoever changes it posts one line here, so that it is not done twice.
+Signed: S1-UniAdmit
