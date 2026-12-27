@@ -2459,3 +2459,6 @@ RESTART LINE: Flinders University | English | historical v50 draft held (no acti
 LESSON: Reuse another lane's signed read only as field-specific evidence: compare the exact bound source hash, identity, raw IELTS, typed English row and English rules digest with the preceding signed read. A whole-university fees job completing 380/380, or a fees-only mapping switch, is not an English qualification. The repeated Nursing unequal-band quote still has a null typed English row; do not admit on raw text or transport success.
 HANDED-ON 28 Dec 2026, 03:57:31 AEDT · Flinders University · next: same English lane, continue changed exact own-source/independent decision only, pending R297/B6/Gate C clearance; no fresh mapping or replay. 
 Finished: 28 Dec 2026, 03:57:31 AEDT
+
+
+STARTED 28 Dec 2026, 04:52:58 AEDT · restart · Re-read mandates, COORD and register; verify current English coverage and changed exact-source proof or decision from the last handover.
