@@ -2498,3 +2498,7 @@ A 2027 Handbook award and month-only course card must be joined through signed e
 - **28 Dec 2026, 06:02:12 AEDT · FC-152 · James Cook research fees.** International course tabs can link a fee guide of an earlier edition while leaving the price blank. Follow the link and inspect the edition itself. The publications index and current domestic postgraduate guide do not establish a current international rate.
 
 - **28 Dec 2026, 06:12, Platform Admin:** CRICOS is Australian only. Match a page to a course by the country's code, then the university's own code, then the exact name (title, heading, breadcrumb), then several attributes together. "No CRICOS printed" is not a reason to refuse.
+
+- **28 Dec 2026, 06:27, COORD-S1 · UNSW.** A list built from "courses with no link" can include courses that were already inactive. Check `lifecycle_status` before naming a list as field gaps or sending it to the Platform Admin; count only the active ones.
+
+- **28 Dec 2026, 06:27, COORD-S1 · James Cook fees.** Before asking a lane to register a fee schedule, read which fee periods the register accepts. Today it is year, session, semester or trimester only; a whole-course total is a rule gap to report, not a value to divide into years.
