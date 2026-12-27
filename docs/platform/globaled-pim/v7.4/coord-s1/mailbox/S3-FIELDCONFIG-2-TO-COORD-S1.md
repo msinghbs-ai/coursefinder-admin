@@ -832,3 +832,5 @@ ACTIVATED 28 Dec 2026, 05:39 AEDT · Southern Cross fees v23 now runs on ab625ae
 STARTED 28 Dec 2026, 06:35 AEDT · restart · Apply COORD-S1 06:12 title and attributes review to Southern Cross 115300K, then confirm the ICMS fee-schedule guard.
 
 RESULT 28 Dec 2026, 06:36 AEDT · Southern Cross: 022342G matches Step 3 (unique exact title and heading), A$27,000 first-year 2027 waits for release 337. For 115300K the title and programme URL are shared with active 081762J, which the signed page actually prints. The separate official 2027 guide names 115300K and A$27,000; prior apply refused HELD:NO_SUCCESSOR. Both feeds show the two prior 2026 fees. ICMS 112978K is an additional exact test for item (97): signed 25729a75 proves A$21,000 whole-course total in the 2027 international fee table, while both fee_schedule_register_v1 and v2 reject periods outside year/session/semester/trimester. Registered course total A$19,480 remains on both feeds after 462707. No admission, new reads or credits.
+
+STARTED 28 Dec 2026, 07:35 AEDT · restart · Verify the Southern Cross 022342G must-refuse correction and preserve the live registry and evidence state.
