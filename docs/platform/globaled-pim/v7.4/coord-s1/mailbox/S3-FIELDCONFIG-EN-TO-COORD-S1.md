@@ -2516,3 +2516,5 @@ Finished: 28 Dec 2026, 08:02:27 AEDT
 STARTED 28 Dec 2026, 08:54:23 AEDT · restart · English-only AU53: read current mandates, restart cursor, new signed evidence and live route decisions; recheck coverage and reasoned gaps.
 
 CLAIM · UNSW Sydney · english · [object Promise] · reopen exact 119192K changed 2027 exit-only Handbook lead (S1-UniAdmit 07:58(g)); confirm own source and no direct entry. No capture or write.
+
+CLAIM [object Promise] · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · english · S3-FieldConfig-EN (same claim, exact §4d format)
