@@ -2745,3 +2745,27 @@ COORD-S1 18:30(b) + S1-Acceptance 18:22(8) independently PASS and exact authorit
 | 0100912 | TOEFL_IBT | eb23021d-2097-4203-81d8-bd35179df5d2 | 461618 | 3d849576-6bc7-4b01-8ecb-607fae2ff0ce | c1fed2b6b653a6cd2c9f9dc96778d7eb024d65db02d15b5bf3e44bddb464ba6f |
 
 All 9 receipts active→withdrawn, live after=withdrawn, published all 5 courses (revision last 1798358081572, each requested=acknowledged=head_advanced=1). 79 earlier receipt rows remained withdrawn preflight. Active OET exact IDs 157→152; only the 5 listed OET IDs removed, zero added; 21 other exact EN rows unchanged (including all five 011329F, retained as directed). Website + Zoho v3 each match before arrays minus exact approved rows on all 6 courses: 048576G,011853G,113437J,079417M each retain DET/IELTS/PTE/TOEFL_IBT, 0100912 now [] on both, 011329F unchanged. No score replacements or new reads, rule or mapping changes. Course-level EN 424→423/477 and gaps 53→54, AU53 10063→10062/11181 and gaps 1118→1119. A newly real gap, not loss of verified data. 0100912 waits R297 B6 test scope (use guide IELTS7 each only through reader once authorised). 152 active OET = 108 unresolved + 1 broad Science hold + 6 named/near +3 lifecycle/mixed/exit +1 multi +33 prior holds. Prior 53 gap reasons retained; add exact 0100912 specialist prior education + guide route. Continue own-source discovery, no English field read/replay or activation while test-scope gate is absent.
+
+## FC-128 · 27 Dec 2026, 18:57:25 AEDT · Flinders fee reader v52 and 121374H published
+
+- After independent S3-FieldConfig-2 PASS at 18:41 AEDT and COORD-S1 18:30 (c), the existing cases route saved draft **v51 as qualified successor v52**, qualification **699**, and activated **fees only** at 18:51:45 AEDT. All ten cases matched on `ebed3b65`, current confirmed reader `ab625ae58695` and module digest `df84b59dc47353140c40d6d4f638a829`. Intake module readback v46.
+- Exact `admit_now` request `3f1f931c-42c8-4544-97e5-4ea357d9eca9`: scope one course, fees only, 121374H / `f0e7c079-b5c8-4dd6-a480-ee1ab5068212`. Unit `2eb6d461`; provider request `dab6b4d4`; university run `457bf7c0`; cycle `0775303f-8712-4109-b3a3-1f87c5c58719`. Its three reader jobs accounted for 52 stored results, all successful, including 29 reused. Job `2355a0e7-36d5-4d88-a25e-8dd9fcd0e4c2` read the exact code and annual 2027 international A$47,600 from `d2b644ef-a68a-44a4-9240-6bca3e5c0b44`.
+- Cycle write ledger and canonical fee row **`16692dcb-eb35-4c80-af8d-e6061100e54d`** independently confirm **AUD 47,600.00 annual, international, fee year 2027**, inserted at 18:56:00 AEDT. Publish revision **1798358162468**, acknowledgement **1/1**, C23 PASS, zero consumer readback missing. Website v3 and Zoho v3 both return provider-current A$47,600 annual 2027, replacing the display of A$73,066 regulatory course total. Six other fee results were out of scope. Held 121227H, 121362A, 121291M and 121292K remain without provider current 2027 fees. No link, intake or eligibility edit.
+- Reported fee gaps **173→172** across 477 active. 100 official links, 299 dated intakes, 476 deadlines, 289 entry, 262 description, 85 delivery and one campus gap. English 53→54 independently of this fee write. AU53 mandatory reports 32 reader exceptions and 53 rows. Sheet Flinders 2027 A942:L949 and AU53 J17 verified. Entry A2146:L2148 read. Zero Firecrawl and AI.
+
+### Separate fee-source checks while the request ran
+
+Of the 43 active records flagged `READER_NOT_INTERNATIONAL_VIEW`, 25 still have a canonical 2027 fee gap. Six point to 2026 Handbook addresses and have stored 2027 counterparts. Four reads were reused and two new page-text results signed on `413925d0-db67-4638-bbee-58a7e6001525`. All six are insufficient to prove the current offer or price:
+
+| Course | 2027 evidence ID | Signed job | Outcome |
+|---|---|---|---|
+| 0100688 | `d796fbca-30a8-4baf-8adc-24c0281a5155` | `413925d0-db67-4638-bbee-58a7e6001525` | Exact CRICOS, onshore offer and fee heading absent in the stored copy |
+| 0100838 | `80445fb3-68de-4c11-aa29-0ea1a3da074c` | `ec491ead-c080-417b-b028-2ded2a7c2881` | Exact CRICOS, onshore offer and fee heading absent in the stored copy |
+| 060409M | `5772369c-4288-459f-add1-cd3ec0a11e12` | `ec491ead-c080-417b-b028-2ded2a7c2881` | Exact CRICOS, onshore offer and fee heading absent in the stored copy |
+| 093524B | `b9c5fa9f-9b76-4ffc-a81f-c370134c0bd5` | `ec491ead-c080-417b-b028-2ded2a7c2881` | Exact CRICOS, onshore offer and fee heading absent in the stored copy |
+| 102679D | `cbbb76c3-998a-4da1-89d7-2496a5176475` | `ec491ead-c080-417b-b028-2ded2a7c2881` | Exact CRICOS, onshore offer and fee heading absent in the stored copy |
+| 107189D | `345371c0-880d-45be-940f-b7a86ba9fbdc` | `413925d0-db67-4638-bbee-58a7e6001525` | Exact CRICOS, onshore offer and fee heading absent in the stored copy |
+
+The 2027 address alone does not establish a current course or tuition. Preserve existing link and lifecycle decisions. Some gap-ledger requests remain open for courses with an active fee. The real-gap count was joined against the active 2027 fee table.
+
+Lesson: Count a fee as published only after the scoped cycle's write ledger, catalogue and both consumers agree. A controller can still be draining after publication, so keep its request ID and check settlement without replay.
