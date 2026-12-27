@@ -4961,3 +4961,5 @@ STARTED 27 Dec 2026, 17:27:23 AEDT · restart · Verify the latest Flinders link
 - [University record](../../universities/0a42da16-flinders.md) holds the 147-address audit and both signed copies.
 
 RESTART LINE: Flinders University | delivery evidence and official-link review | delivery drafts 79/80, fees v49, intakes v46 | 4710b5e2 signed offshore control; e2d49c5a qualified job has no candidates | exact qualified delivery proof for 119703C/121094E/121226J and item (86) for pending link evidence | verify exact delivery proof after clearance and continue eligible Flinders source recovery
+
+STARTED 27 Dec 2026, 17:52:14 AEDT · restart · Read COORD-S1’s latest Flinders decisions and advance the next eligible field.
