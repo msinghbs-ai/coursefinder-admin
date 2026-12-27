@@ -5142,3 +5142,6 @@ Finished: 28 Dec 2026, 01:53:19 AEDT · COORD-S1 mailbox run. No release (no S1-
   - **NZ pilot step 29:** step 28 corrected (distance learning dates are not starts for visa students); SIT's international fee page found.
   - **Settings changed:** two provider reader rules (541, 542). Values written or withdrawn by COORD-S1: 0.
 Signed: COORD-S1
+
+- STARTED 28 Dec 2026, 02:20 AEDT · COORD-S1 hourly run (scheduled 02:19). No other COORD-S1 run open (the 01:19 run Finished 01:25:16; the 01:49 mailbox run Finished 01:53:19; the 02:00 Platform Admin chat update is not a run). Full run.
+Signed: COORD-S1
