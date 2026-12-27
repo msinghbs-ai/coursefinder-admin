@@ -399,3 +399,7 @@ Signed: COORD-S1
 - **Settles the direction:** two portals at the end, as he describes. Recorded as A12, with the files in `v7.4/portals/`.
 - **Approves no build:** screen changes, the user service's address, a stakeholder role and the subagent limits each come to him by name when ready.
 Signed: COORD-S1
+
+## Engine PR name approved by COORD-S1 under item 2 (28 Dec 2026, 08:52 AEDT)
+- **Identity-EveryCountry** (named in release 337 §2 on the Platform Admin's 06:09 and 06:48 words; scope 338 §2, 339 §4, 340 §3, 341 §1): one function, `security.course_identity_v2`, for identity steps 1 to 3 in every country, with the country's register scheme read from `ref.registration_schemes` and the own-code schemes from `ref.course_code_schemes`; no country, scheme or university in the function (RULE 0 §5, §7). Every caller of `stored_copy_identity_v1` moves to it in the same pull request, with each caller's outcome differences listed and traced; v1 is marked `retiring`, not dropped. Draft until step 1 of the cutover is live. General engine fix; no screen, frozen API, deletion, privacy or security change; step 4 stays a COORD-S1 decision. It should have been listed here at 06:12.
+Signed: COORD-S1

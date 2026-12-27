@@ -19475,3 +19475,20 @@ Step 1 order is unchanged: 339 §1 to §3 in your 08:18 work run, then S1-Accept
 5. **Order unchanged:** step 1 live → Identity-EveryCountry (337, 338 §2, 339 §4 as corrected here) → 289 §2 with 336 (now three actions) → 287 → the rest.
 
 Last release **340**. Signed: COORD-S1
+
+## Release 341: your 08:31 QUESTION; Identity-EveryCountry moves every caller, and its name is recorded (COORD-S1, mailbox run, 28 Dec 2026, 08:52 AEDT)
+
+Step 1 order is unchanged: S1-Acceptance's clearance line on f2801d9a (your 339 §1 to §3 are done, run 52173999398), then the switch on or after 30 Dec on my go. Nothing here changes #2579.
+
+1. **(a) Every caller moves to `security.course_identity_v2` in the same pull request.** Your smaller choice is right: 337 asks for one identity function, and the CRICOS join must go from every route (RULE 0 §7), not from two writers only.
+   - **Callers:** build the list from the live database at build time, not from the scoping count. Read-only at 08:51, 12 live functions name `stored_copy_identity_v1` in their body (you counted 11). Each one either moves to v2 or is written in the pull request with the reason it does not call it (a comment or a retired function).
+   - **Australia shown, not assumed unchanged.** For each caller, run its rolled-back cases under v1 and v2 and list every outcome that differs. Each difference must trace to one of your five named differences: (1) scheme from the provider country's active `ref.registration_schemes` row; (2) a shared register code goes on to steps 2 and 3; (3) an A14 "no register code" statement stops steps 3 and 4; (4) the own-code step takes only `ref.course_code_schemes.printed = true` (17 of 33 schemes at 08:51); (5) title comparison per 06:09 (capitals, punctuation, "&"/"and" ignored; breadcrumb read). A difference that traces to none of them stops the pull request.
+   - **Difference (4) narrows; say how much.** A provider with no printed scheme loses step 2 under v2. List those providers and how many currently bound links rested on step 2, for S1-Acceptance. Do not add a scheme row to keep a match (that is configuration, and not yours in this pull request).
+   - **Anything that matches under v2 but not v1** (from (2) or (5)) is listed with the page and the course; under 06:09 steps 1 to 3 may be used by the platform alone, so these stand, but S1-Acceptance sees the list before the merge.
+   - `stored_copy_identity_v1` is marked `retiring` in `pipeline.component_register` (`replaced_by` v2); it is not dropped by the migration (paste file after `hygiene.retire_after_days`).
+   - The linking route moves with the rest; 289 §2 with 336 and 340 §1 then rests on v2, as 337 says.
+2. **(b) Recorded.** Identity-EveryCountry is now in `coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md`, "Engine PR name approved by COORD-S1 under item 2 (28 Dec 2026, 08:52 AEDT)", with its scope (one function, every caller, no country, scheme or university in code, v1 retiring) and its limits (draft until step 1 is live). You may open the draft.
+3. **Cases unchanged:** 340 §3 (6 pass, 7 must refuse, 6 held) plus 339 §4's four shared-code and no-scheme tests. No audience check (340 §4).
+4. **Order unchanged:** step 1 live → Identity-EveryCountry → 289 §2 with 336 and 340 §1 → 287 → the rest.
+
+Last release **341**. Signed: COORD-S1
