@@ -550,3 +550,44 @@ Live values on all of these are PTE 50 and TOEFL 60, with no IELTS.
 - 118197B current non-IELTS rows PTE 28bcfb5d-e7f5-44d3-8828-a343428e9553 O63, TOEFL 5fc5a6d9-9944-4820-8173-83c3c84f4e82 O91, both evidence 91ce5078-a2b1-431f-9083-29a9b55a6f23; no direct mutation. 118228M D74 126223 f33aaacd, 2b692b23 incomplete current; prior overridden test table preserved.
 
 26 Dec 2026, 16:03:15 AEDT · AE CDU delta CLOSED WITH BLOCKERS. 26 Dec 2026, 16:01:29 AEDT · CDU academic entry: 156 active from 175 (19 earlier keys now suspended), 102 any/54 broad gaps, 101 active international/all/55 strict; all 156×3 scopes accounted, including 0100739 domestic-only. Current provider-only job 51b4a159 proven=true 63 numeric/qualifying rows, IN three / NP two; exact raw 09c89874 includes global IB24/6 and GCE6/3 with grade points and forecast+1 but typed result no global rows. One IN CBSE/CISCE active provider-only, zero NP/global. Best-four, subject exclusions, scale denominators, board distinctions and ATAR60 course applicability not fully structured. No universal score, B6/C1 completeness and exact course override remain needed; no new job, capture, activation or admission. 19 suspended: 0101041,0101373,058608M,060254C,085155M,108296D,109437K,110435B,0101026,0101029,0101691,0101693,068567K,077777C,096877G,103122M,103124J,108290K,109439H. 612 nonterminal native rows (603 active+9 proposed), digest d990c08e44e278d33bb1b6b61b9ca5dc before/after. Matrix source cf703482-3a0a-4f8f-b03a-fb9c9cad3aac / SHA 3aa589edf987194c01c6eaae5c54cf92628e92b80a4aba1b7854fdaebc4e506c; current typed 51b4a159-fe76-4c22-b003-177a62872d8c same-hash raw 09c89874-27ef-45c1-8c79-05691fc1b0f5. No new source since prior that changes AE. Fees v13/intakes v11 unchanged. Sheet Charles Darwin entry 2027 A1140:L1143 verified 48/48 and WRAP/TOP, main row 6, index row31 read back. Lesson: A provider diagnostic can say proven=true while omitting global qualification rows and best-four/board/scale conditions; proof of a subset of an indicative ATAR60 provider table is not qualification for course-level IN/NP/global activation. Next Notre Dame; no repeat unchanged, wait governed B6/complete matrix mapping.
+
+## FC-143 · 28 Dec 2026, 01:55:35 AEDT · Charles Darwin University 2027 fees
+
+**Stored-page draft proved; independent qualification pending.** COORD-S1 01:03(g). 31/156 fee gaps before → 31/156 after. No admission gain, canonical receipt or consumer delta. Stored pages only, zero Firecrawl credits. Five positives, unchanged fee sibling 003847F, the unavailable-course negative and the 2026 conflict passed. 0100444 changed from year_not_associated to AUD 15,896. 107364E already reads AUD 17,420 on v13 and has no active 2027 international fee.
+
+**Evidence.** 116324E, [first-party stored page](https://www.cdu.edu.au/study/course/master-information-technology-software-engineering-sitse2), `edf28c77-e5db-4856-95fe-ba8701138468`, SHA-256 `eaeb63f2905bcff5c8ab9b318a49303c893a8fa6b0f9bdc39dc71523ef5342a5`, text job `039be0ea-e06a-4d69-a47f-f3f7a63d118b`. 2026/2027 selector above the 2027 fee on 0100444. Baseline jobs `9867fe3c-d299-4822-bb86-b5dc5b097843`. Draft `7af5e829-9add-418f-9203-8fa88ab04a89` done, 8/8 cases on reader `ab625ae58695`. The six intended fee rows passed identity, audience, quote, basis, target year and period checks. 
+
+**Unsaved rule** based on fee v13. Preserve the other settings. Mapping SHA-256 `60b5e13d769b14d7b6dac8e2bcb275a81b2a1ab1731bca34257e699525d303bf`, fee rules SHA-256 `b53deb8c76b1982cc5274deb8abce9f30bad3d8c036a3f67f6fb063434652287`.
+
+```json
+{
+  "remove": [
+    "patterns.fee"
+  ],
+  "set": {
+    "patterns.fee_page_year": "International tuition [Ff]ees\\s+The annual tuition fee for (?:full time study|commencing student visa holders) in 20[0-9]{2} is AUD \\$([0-9][0-9,]*(?:\\.[0-9]{2})?)",
+    "fee.year_from_page": true
+  },
+  "append": {
+    "year_context": {
+      "re": "International tuition [Ff]ees\\s+The annual tuition fee for (?:full time study|commencing student visa holders) in {year} is AUD",
+      "source": "text"
+    }
+  }
+}
+```
+
+| Course or control | Case | Evidence | SHA-256 | Baseline | Draft |
+| --- | --- | --- | --- | --- | --- |
+| 116324E | positive | `edf28c77-e5db-4856-95fe-ba8701138468` | `eaeb63f2905bcff5c8ab9b318a49303c893a8fa6b0f9bdc39dc71523ef5342a5` | AUD 36,440, 2027 | AUD 36,440, 2027 |
+| 107364E | positive | `e888e73a-815c-48a5-87fa-7edc8b2a65f1` | `5174b7646497ef987811b0b23055ec71771bdd9827afa60c24d873b71bf94278` | AUD 17,420, 2027 | AUD 17,420, 2027 |
+| 0100444 | positive | `b5d84cc6-f93e-44fd-a753-2d2c27c29023` | `86cb79924730cba88575ad87d20058acc7ab0fd6f44e1464a37635b7faccea1c` | empty (year_not_associated) | AUD 15,896, 2027 |
+| 0100739 | positive | `77bd5858-d65d-4dc8-94f0-cb38b009c7be` | `cbaa53ccf5910b04c5dd6d563cd2a90bfdba3213adc4eb33535ff9e6d361fc1b` | AUD 31,208, 2027 | AUD 31,208, 2027 |
+| 0100740 | positive | `ffbb3b32-c381-4e12-b1b2-142b9275d5ab` | `aba4f59edd91c1b3fa54cf1a0e2a54d96102e5dc1989908683e827cf21088fd1` | AUD 34,272, 2027 | AUD 34,272, 2027 |
+| 003847F | unchanged | `e87fa878-f350-4a1f-be9a-c631105b8f7a` | `9b54942b26d7aff8cb9dc548065119adda9ac0086ad9b4b97a779f2f25c1a5ee` | AUD 34,856, 2027 | AUD 34,856, 2027 |
+| 108085D 2027 currently not available to international students | negative | `fd4a7e2c-d42a-4d5d-a68b-ac28b98579ee` | `9de76f4422319bd7136fe08d9cac7210a14e0950288e6792e13e61b787c89288` | empty (no_match) | empty (no_match) |
+| 107549G 2026 edition prints different year | conflict | `38635a7b-05a6-4e17-a435-f650ee42a513` | `7148f0b6b6b60182219edf8d918484b5a20ef1675d6abbbcc005d3088a333e86` | empty (no_match) | empty (year_conflict) |
+
+**Next.** S3-FieldConfig-2 independent qualification after cutover. Send 107364E to S1-UniAdmit for eligibility review under the existing route once permitted.
+
+**Lesson.** Keep CDU’s edition heading and precise annual international fee clause. The 2026/2027 selector can confuse the generic fee reader. A 2026-only page must stay empty.
