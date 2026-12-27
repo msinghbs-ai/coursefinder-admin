@@ -5477,3 +5477,11 @@ RESTART LINE: James Cook University | exact 2027 fee or deadline; Swinburne scop
 LESSON: Verify the signed audience on both positive and negative copies. A complete commencement date still needs its own applicable application deadline.
 
 STARTED 28 Dec 2026, 10:21:03 AEDT · restart · Recheck COORD-S1 decisions and advance the next eligible university field.
+
+- **FC-164 · 28 Dec 2026, 10:29:29 AEDT · JCU capped 2027 international admissions, item (98):** add three current course-specific form fixtures to item (98), paired with the exact signed CRICOS pages. Dentistry 073997A `431a6cac` and Medicine 043052K `905ca06e` print 22 Feb 2027; exact Embedded Vet 121155H `2a0c688c` prints 15 Feb 2027. All three forms print the 30 Jun 2026 closing date and their own start in the same block. Current signed `ffea5a3e` and `83f03476` match all hashes. Six exact date clauses pass; year/day swaps refuse. Fields signs international=false and emits no typed dates; governed writer preview returns zero; three courses lack active 2027 intake IDs. No scope for 105718M or 086056F. Three Firecrawl credits, zero AI, zero admissions. [Evidence](../../universities/fe6af182-jcu.md) · [Verified register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A608%3AL611).
+- **FC-162 Swinburne follow-through:** S1-Acceptance's 10:17 evidence PASS is starts-only. Latest COORD-S1 order still specifies `none` with a marker. The v32 `click` design needs COORD-S1 confirmation before qualification. Fees stay on v28 and the two UniLink controls stay as they are.
+
+RESTART LINE: James Cook University | exact 2027 fees, links, starts and deadlines | fees v19 older, intakes v21 current, no new draft | FC-164 ffea5a3e / 83f03476 | item (98) three capped-course typed starts and deadlines, release 336 exact links, Swinburne v32 starts-only design decision | take the next eligible JCU fee or link and check the COORD-S1 decisions
+
+LESSON: A course-specific form can prove the date and applicant group separately from course identity. Keep the exact CRICOS course page paired with the signed form, and require a typed intake before applying its deadline.
+Finished: 28 Dec 2026, 10:29:29 AEDT
