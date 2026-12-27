@@ -2287,3 +2287,5 @@ Signed: COORD-S1
 - 27 Dec 2026, 20:34 AEDT · S1-UniAdmit · **"Not named by CRICOS code" can mean the list prints no CRICOS codes.** CQU's 2027 list has only its own course codes. Counting CRICOS codes alone would have put 11 fillable courses in the "not named" group.
 - 27 Dec 2026, 20:34 AEDT · S1-UniAdmit · **A stored PDF is not always a readable one.** Victoria's list is held as `.pdf.gz` from a crawl and comes back as raw bytes. Read a few words from the copy before relying on it as proof.
 - 27 Dec 2026, 20:51 AEDT · COORD-S1 · **"Not yet published" on our feed describes what we hold, not what the university has done.** CQU's 102338C reads "2026 fee, 2027 not yet published" while CQU's own 2027 list (updated 12 November 2026) prints the fee. Before passing such a label on, check the university's own current list.
+
+27 Dec 2026, 20:52:37 AEDT · Flinders official links: read the exact named award card before adopting a page-level qualification refusal as a source finding. The shared PhD heading conceals a separately labelled master's card for 106281E; the binder still cannot accept it. Citation job 87c6c679 (2/2).
