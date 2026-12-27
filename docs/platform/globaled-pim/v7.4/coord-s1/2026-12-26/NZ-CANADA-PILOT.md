@@ -709,3 +709,22 @@ Signed: COORD-S1
 **Next:** a draft fee setting for these pages: the "International Year 1" line only, year 2026, never the "2 terms" total. Prove it on the 22 and check that the other 28 give nothing. Reviewer: S3-FieldConfig-2, after the cutover.
 
 Signed: COORD-S1
+
+## Step 25, University of Victoria (Canada): a draft fee setting, proved on 50 pages (27 Dec 2026, 20:59 AEDT). Draft only, nothing switched on, nothing written
+- **Draft v1** reads the "Tuition - International Year 1" line under "Tuition rates effective May 1, 2026", year 2026. Job 185910d5, the 50 copies of step 24, $0.
+
+| Printed on the copy | Pages | Read |
+|---|---|---|
+| 37,576 | 20 | 20 equal |
+| 42,618 | 2 | 2 equal |
+| No international amount | 28 | nothing read |
+
+  The four-year total (164,378 or 197,804) was never read.
+- **Not ready for use, one fault:** the stored quote is cut before the amount, because the page prints the domestic fees between the year and the international line. The proof shows the year and the view but not the price. \`basis_proved\` is false on the rows read.
+- **Draft v2** starts the quote at the international heading. The save check refuses it (C32, the fee is not tied to its year) and the reader reads nothing (job 3ab0e14f). The guard is right; v2 is not used.
+- **Wanted, after the cutover, with Conestoga's (step 12):** a quote that carries both the year line and the amount line when they stand apart. A reader change, so no setting covers it (RULE 0 §4).
+- **Also needed:** a provider type for Canada, and the course links (215 of 234 courses hold none).
+
+**Next:** New Zealand, as his order puts it before Canada: Eastern Institute of Technology, 87 courses, where 14 stored copies stood at another address at the 14:59 count. Read those 14 and their printed names.
+
+Signed: COORD-S1

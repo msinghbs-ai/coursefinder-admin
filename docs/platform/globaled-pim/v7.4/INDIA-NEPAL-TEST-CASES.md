@@ -48,3 +48,20 @@ Live count of the 110 nursing and diploma courses: 2027 fee 28, 2027 start 47, E
 - **Next:** the same comparison for CQU, Federation and Charles Sturt.
 
 Signed: COORD-S1
+
+## Update, 27 Dec 2026, 20:59 AEDT (COORD-S1): the gap that can be filled is known
+From S1-UniAdmit's comparison (2026-12-27/TEST-COURSES-2027-LIST-51.csv) and COORD-S1's own for Victoria (Melbourne):
+
+| University | Test courses | Named in its own 2027 international list | Of those, with a 2027 fee |
+|---|---|---|---|
+| Victoria (Melbourne) | 52 | 16 | 14 |
+| CQU | 27 | 11 | 0 |
+| Federation | 17 | 4 | 4 |
+| Charles Sturt | 7 | 5 | 5 |
+| **Total** | **103** | **36** | **23** |
+
+- **Fillable now: 13.** CQU's eleven wait on release 287, first after the dispatcher (release 315). Victoria's two wait on release 314 §2.
+- The seven at Victoria Sydney/Brisbane were not compared.
+- A course the list does not name can still have a fee from its own page: two do (Federation 121313K, CQU 120702E).
+
+Signed: COORD-S1

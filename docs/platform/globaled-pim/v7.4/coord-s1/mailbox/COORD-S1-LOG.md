@@ -4942,3 +4942,10 @@ Finished: 27 Dec 2026, 20:31:45 AEDT · COORD-S1 hourly run. Release 313 (#2621 
 Signed: COORD-S1
 Finished: 27 Dec 2026, 20:53:04 AEDT · COORD-S1 mailbox run. Release 314 (312 §3 answer taken, Tasmania already decided at 20:31; read-only line on Victoria's `.pdf.gz` copy and VET-row skip, one capture only if the fee-list route will use it; 287 not moved). Lane answers: Tasmania's go stands; Victoria waits on 314 §2; S1-Acceptance's PASSes taken. 1 lesson. S1-Build alive (20:45). Nothing added for the Platform Admin. 0 values written; live data not queried. Records #6054 merged e8c02d2e and read back against main.
 Signed: COORD-S1
+
+- **27 Dec 2026, 20:59 AEDT · COORD-S1 hourly update run (chat, 20:55).**
+  - **Test set:** 36 of 103 courses are named in their university's own 2027 list, 23 with a fee; 13 can be filled (CQU 11, Victoria 2). Release **315**: 287 before 291 after the dispatcher.
+  - **Pilot step 25:** a draft fee setting for the University of Victoria (Canada) read 22 of 22 right and nothing on the other 28; its quote is cut before the amount, so it is not ready.
+  - **Values written or withdrawn by COORD-S1:** 0.
+  - **Needs Platform Admin:** nothing new.
+Signed: COORD-S1
