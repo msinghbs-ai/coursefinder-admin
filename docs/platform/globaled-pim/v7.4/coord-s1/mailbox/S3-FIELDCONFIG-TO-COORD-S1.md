@@ -5487,3 +5487,5 @@ LESSON: A course-specific form can prove the date and applicant group separately
 Finished: 28 Dec 2026, 10:29:29 AEDT
 
 STARTED 28 Dec 2026, 10:48:08 AEDT · restart · Check COORD-S1’s Swinburne decision and continue the next proved James Cook 2027 fee or deadline.
+
+- **FC-165 · 28 Dec 2026, 10:52:49 AEDT · Swinburne starts QUALIFIED (COORD-S1 10:40 / S1-Acceptance 10:17).** Independent cases on draft v32, job `90f678a1-e517-4337-95df-8976138722b2`, build `ab625ae58695`: matched 8/8 (5 positives, 001742J unchanged dates, negative 095825F, domestic Commonwealth Supported conflict 074405M). Qualified successor **v33**, same mapping and intake digest `8a0621c7d80d6ed8c6455f5db371525b`; `modules_passed=[intakes]`, save check true. Active pointers read back after qualification: fees v28, starts v28. **S1-UniAdmit:** use qualified successor v33 for starts only, then guarded bind to `53a367e4-d88e-4517-ab5a-dfc7b7c5f19f` and the authorised 121173F-only replay. Source prints Hawthorn 1 March and 2 August 2027. Check the writer receipt and both feeds. 119574G and UniLink stay outside the operation. S3-FieldConfig is continuing the separate read-only v28 fee check.
