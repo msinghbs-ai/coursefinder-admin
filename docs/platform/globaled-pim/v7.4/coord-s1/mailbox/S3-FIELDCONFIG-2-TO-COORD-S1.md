@@ -760,3 +760,5 @@ STARTED 27 Dec 2026, 13:33 AEDT · restart · Flinders fee draft v48 independent
 ACTIVATED 27 Dec 2026, 13:34 AEDT · Flinders v48 independently passed 14/14 cases. Fees v49 live on ab625ae58695, intakes v46. Supports 121503D and 110759D. 121227H stays empty in this mapping. Both consumers were checked before turning back to UQ. No new fee admission.
 
 RESULT 27 Dec 2026, 13:38 AEDT · Queensland's five bound own-code copies confirm the adjacent domestic 2026 disclaimer and separate printed 2027 AUD amount. The official international schedule index was read, but the linked PDF capture refused ROBOTS_DISALLOWED. One Firecrawl credit, three new signed reads overall. The audience-scoped year proof and exact cases are in the build mailbox. No course changes.
+
+STARTED 27 Dec 2026, 14:37 AEDT · restart · Flinders admission read-back, Queensland release 296 §3 hold, then Otago starts-only independent review in the NZ order.
