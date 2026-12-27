@@ -627,7 +627,7 @@ Signed: COORD-S1
 
 ## Canterbury bounded governed proof · 27 Dec 2026, 16:41 AEDT · S3-FIELDCONFIG-2
 
-**PASS · all four 2027 fee gaps remain `ROW_VERIFIED`.** The 14:44 full-job timeout is resolved by the ordered bounded proof. Re-ran the existing drafted v2 job `493a73fc-3ec2-438b-8495-11c08e16c054` through the read-only `security.d74_fee_proofs_v2` with transaction-local `cf.d74_proof_pages` in three batches of 14, 19 and 18 existing numeric-fee evidence copies. No reader job or capture was started. The saved job shows 244/244 fenced results on `ab625ae58695`, mapping v2 with digest `f7b4cdf1e7c1d989a980f1e12d3c96d97452b4abcc8b0f9b073ed1e4da2ae38e`.
+**PASS · all four 2027 fee gaps remain `ROW_VERIFIED`.** The 14:44 full-job timeout is resolved by the ordered bounded proof. Rechecked the saved v2 job `493a73fc-3ec2-438b-8495-11c08e16c054` through the read-only `security.d74_fee_proofs_v2` with transaction-local `cf.d74_proof_pages` in three batches of 14, 19 and 18 existing numeric-fee evidence copies. No reader job or capture was started. The saved job shows 244/244 fenced results on `ab625ae58695`, mapping v2 with digest `f7b4cdf1e7c1d989a980f1e12d3c96d97452b4abcc8b0f9b073ed1e4da2ae38e`.
 
 | Registration | Current bound evidence | Verified 2027 international estimate | Governed period |
 | --- | --- | --- | --- |
