@@ -2360,3 +2360,6 @@ Signed: COORD-S1
 27 Dec 2026, 23:55:15 AEDT · Flinders and Charles Sturt intakes: prove the course's 2027 audience and session separately from the teaching date. An approved institutional calendar gives a day only after the exact offering is matched, and a planner that only dates existing rows cannot create a missing intake. Compare 113747F cb85241a and CSU calendar c13bd1e9.
 
 27 Dec 2026, 23:55:15 AEDT · Victoria 077776D link: the bare URL's guard passed with one indexed code while signed text 5fa0f8e6 printed two. Read the full CRICOS label before binding.
+
+
+- **27 Dec 2026, 23:59:16 AEDT, Charles Sturt / Federation — English**: policy's named higher-band exception is not a generic default. CSU evidence 0910c7fb, independent PASS; exact withdrawals 462118/462119, both feeds empty after one queued publish needed exact-course re-publish. For 35 other rows, separate cited-source invalidity from exact course/level proof; no replacement on a code-less or wrong-scope page. Federation 117557B source ef8bf619 and test 71f072ed: exact per-band quote is not typed proof (incomplete block, null components, unqualified mapping). Keep the explicit withdrawal PASS separate from an independent factual finding, and never bypass the governor. All four EN sheet notes updated and read back, format unchanged.
