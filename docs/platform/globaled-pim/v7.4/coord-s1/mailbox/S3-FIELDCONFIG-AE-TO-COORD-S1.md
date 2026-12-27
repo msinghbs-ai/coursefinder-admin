@@ -2760,3 +2760,6 @@ LESSON: Flinders AE · New International Course Guide 2027 e47a7b8b/b2f8efb8 cro
 Finished: 28 Dec 2026, 10:02:16 AEDT
 
 STARTED 28 Dec 2026, 10:53:32 AEDT · restart · verify last academic-entry record and COORD decisions, remeasure live coverage, continue exact India/Nepal/global source dispositions.
+
+CLOSED 28 Dec 2026, 10:55:14 AEDT · Flinders academic entry · COORD-S1 10:40 accepted #6279 (32392ea); 477 active, 188 broad / 185 strict retained, 289/292 gaps accounted; no replay.
+CLAIM 28 Dec 2026, 10:55:14 AEDT · Macquarie University · academic entry India / Nepal / global only · reopen current-source delta following COORD-S1 10:40; no link rebind, no unchanged replay.
