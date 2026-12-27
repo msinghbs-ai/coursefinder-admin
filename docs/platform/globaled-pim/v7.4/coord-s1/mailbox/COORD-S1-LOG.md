@@ -4890,3 +4890,11 @@ Signed: COORD-S1
 Signed: COORD-S1
 Finished: 27 Dec 2026, 19:26:03 AEDT · COORD-S1 hourly run. Release 311 (validator P0 closed: the 19:07 firing passed in 73.3 s, round 6 2.9 s, 461006 and 461007 valid; 310 §4 answered, round 3; next 310 §3, job 550 before 28 Dec 14:41; no build work for Tasmania). Lane answers: Tasmania 003370E and 009321K by one unscoped whole-document list (held, dry run, agreement against the 70 live fees, apply, retire the 2-code list); AE archaeology already assigned; EN nine withdrawals to S1-Acceptance after the fact; FC-128 taken; latest-edition watch after the cutover, status view (87) to the Platform Admin. UNSW unchanged. 0 values written; no on-demand window; no setting changed; 3 lessons. Records #6028 STARTED and #6030 merged 7f8500b4 and read back against main byte for byte.
 Signed: COORD-S1
+
+- **27 Dec 2026, 19:59 AEDT · COORD-S1 hourly update run (chat, 19:55).**
+  - **Test set:** counted live and compared with Victoria's own 2027 list: 16 of 52 Melbourne courses named, 14 with a fee. Two fees ordered; the same comparison ordered for the other three universities.
+  - **Pilot step 24:** 22 of 50 University of Victoria (Canada) undergraduate pages print an international Year 1 fee, for 2026.
+  - **Values written by COORD-S1:** 0. Withdrawn: 0.
+  - **Lesson:** before chasing a gap, check whether the university's own current list names the course.
+  - **Needs Platform Admin:** nothing new.
+Signed: COORD-S1

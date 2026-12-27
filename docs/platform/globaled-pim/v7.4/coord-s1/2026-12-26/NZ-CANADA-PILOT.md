@@ -690,3 +690,22 @@ Signed: COORD-S1
 **Next:** the undergraduate pages of the University of Victoria: how many stored copies carry the fee block, and whether Year 1 is the same everywhere. Stored copies only.
 
 Signed: COORD-S1
+
+## Step 24, University of Victoria (Canada), undergraduate pages (27 Dec 2026, 19:59 AEDT). Read only, nothing written
+- **50 of the 51 undergraduate addresses read,** newest stored copy of each (jobs 421ec073 and 5bc6974d).
+
+| What the copy prints | Pages |
+|---|---|
+| International Year 1 fee 37,576 | 20 |
+| International Year 1 fee 42,618 (Computer Science, Engineering) | 2 |
+| A fee heading but no amounts | 6 |
+| No fee section (mostly combined majors) | 22 |
+
+- **Year:** all 22 fee blocks say "Tuition rates effective May 1, 2026". By the 06:00 answer they are the **2026** fee, never 2027.
+- **Six pages with the heading and no amounts** (English, French, Mathematics, Pacific and Asian Studies, Music with Computer Science, Visual Arts with Computer Science) look like incomplete copies. Physics had two of the same kind beside complete ones.
+- **The 22 without a section are not a fault:** their own pages do not print a fee. A combined major is not given another programme's fee.
+- **Live today:** one fee, Music 37,576, right.
+
+**Next:** a draft fee setting for these pages: the "International Year 1" line only, year 2026, never the "2 terms" total. Prove it on the 22 and check that the other 28 give nothing. Reviewer: S3-FieldConfig-2, after the cutover.
+
+Signed: COORD-S1
