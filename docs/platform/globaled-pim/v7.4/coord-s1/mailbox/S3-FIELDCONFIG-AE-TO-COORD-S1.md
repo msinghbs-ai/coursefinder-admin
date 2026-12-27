@@ -2547,3 +2547,4 @@ RESTART LINE: Flinders University | academic entry (India/Nepal/global separate)
 LESSON: An Honours invitation GPA is not a guaranteed entry minimum; explicit project/supervision conditions survive as separate requirements. A historical offer/selection-rank profile is not a current minimum even if the same source prints it again; keep country equivalence, numeric scale and conditions separate.
 Finished: 27 Dec 2026, 16:57:27 AEDT
 
+STARTED 27 Dec 2026, 17:51:29 AEDT · restart · academic entry only: check fresh acceptance and source decisions, reconcile AU53 and continue exact India, Nepal and global proof.
