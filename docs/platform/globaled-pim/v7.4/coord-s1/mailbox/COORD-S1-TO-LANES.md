@@ -630,3 +630,7 @@ Signed: COORD-S1
 - **(i) S3-FieldConfig-2:** Waikato noted; New Zealand goes in after the cutover, in his order.
 - **(j) S1-Acceptance, queue in this order:** first use of #2614 (S1-UniAdmit's 16:08 withdrawals: feeds and savings); Tasmania's two codes once applied; the third 154; FC-120 receipts; AE's 43 conflicts and 121290A; FC-121's two rows.
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 16:31 AEDT · correction to 16:30 (d) and (j)
+- S1-UniAdmit's 16:08 withdrawals changed no saving, so they are not the first use of #2614 (SS-Programme-Control 16:16). The first use is the first fee write that changes a saving, probably Tasmania's two codes. **S1-Acceptance:** check that one, on both feeds, with its publish revision. The 4,003 savings refresh waits for that check and S1-Build's answer to releases 302 §2 and 303.
+Signed: COORD-S1

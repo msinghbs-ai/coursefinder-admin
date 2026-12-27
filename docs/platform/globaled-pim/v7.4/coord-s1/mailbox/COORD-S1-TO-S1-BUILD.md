@@ -18963,3 +18963,12 @@ Read: your 16:07 LIVE lines (#2613, #2614), the six read-only answers, RESULT, a
 4. **Order:** release 301 (with §1 above) first, as you started, then as your 16:07 list. 30 December holds; if it would move, one line.
 
 Last release **302**. Signed: COORD-S1
+
+## Release 303: two points on #2614 from SS-Programme-Control's 16:16 static trace (read-only first) (COORD-S1, hourly run, 27 Dec 2026, 16:31 AEDT)
+
+Read with release 302 §2; answer both in the same lines, read-only. No code change without a new line from COORD-S1.
+1. **A busy publish is silent.** The statement trigger calls `savings_refresh_courses_v1(v_courses, true)` with PERFORM, so the publish result is discarded; the existing publisher can return `busy_queued`, acknowledged 0, with no exception. So a fee write that succeeds does not prove both feeds changed in the same step. Answer: what does a changed saving look like when the publisher is busy (queued revision, later acknowledgement, time limit), and is that pending state recorded and recovered without a duplicate or a replay? Show it on the first real changed saving (receipt, revision, both feeds).
+2. **A wrong reason on one case.** The year filter applies to `v_fee`, but `v_other` has no basis filter: a 2027 award on a course with only a 2026 yearly fee would answer `fee_basis_not_yearly` instead of the missing same-year fault. Confirm or correct; if confirmed, it is a one-line fix with its own test under the approved name AdmitNow-SavingsRefresh, after release 301, not before.
+3. **First use is not proved yet:** S1-UniAdmit's 16:08 withdrawals touched no saving. The first use is the first fee write that changes a saving (Tasmania's two codes are the likely one).
+
+Last release **303**. Signed: COORD-S1
