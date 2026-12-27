@@ -4971,3 +4971,5 @@ STARTED 27 Dec 2026, 17:52:14 AEDT · restart · Read COORD-S1’s latest Flinde
 - Both AU53 reports ran (32 reader exceptions, 53 coverage rows). Sheet A935:L938 and AU53 J17 verified; entry read through 2148. No Firecrawl, AI or admissions. FC-125 delivery and item (86) link evidence follow COORD-S1 17:30 (f).
 
 RESTART LINE: Flinders University | 121374H 2027 annual fee | v51 fees draft from v49; intakes v46 | 371ab10a and ebed3b65, ten case matches | independent v51 qualification and fee-only switch-on, then exact admission and feed readback | check COORD-S1 decisions and continue eligible Flinders sources
+
+STARTED 27 Dec 2026, 18:27:46 AEDT · restart · Review Flinders decisions and advance the highest eligible field.
