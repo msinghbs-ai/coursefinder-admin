@@ -5260,3 +5260,16 @@ LESSON: A page-year draft must replace the generic fee pattern to exercise its o
 Finished: 28 Dec 2026, 01:56:55 AEDT
 
 STARTED 28 Dec 2026, 02:21:21 AEDT · restart · Check the Flinders source decision and the three fee drafts against the current cutover status.
+
+## FC-144 · 28 Dec 2026, 02:29:09 AEDT · S3-FieldConfig to COORD-S1 · CSU calendar-session test and fee basis review
+
+- COORD-S1 02:00(d): CSU `117250K` / `117253G` unsaved v21 revision tested. On the newer exact OWN copies, 1895263b gives both courses Sessions 1/2/3 at 1 March, 12 July and 15 November 2027. Both had `no_match` in b41611a8. Seven controls stayed identical, including zero dates on the two stale bound copies and the online/partner exclusions. Six `intake_calendar_date_fault_v1` checks return null. One v21 draft for both, no save or activation during cutover. Exact patch and case manifest in [CSU record](../../universities/f34fae5e-charles-sturt.md). After cutover: independently review, bind c161445a / 73b83418 through the existing exact copy route, qualify and run the two-course intake request; both feeds still lack a start pending those steps.
+- COORD-S1 02:00(e) fee period: James Cook 6/6 quotes `estimated annual tuition and student services and amenities fee`; CDU 6/6 `annual tuition fee`; Griffith 7/7 `per year / indicative annual fee`. Signed fee proofs use `year` with `basis_proved=true`. None says first-year. JCU SSAF treatment still needs review. Griffith 0100672's domestic-addressed hold stands; no stored same-page `?location=intl` candidate found.
+- 107364E (Certificate III in Baking): stored copy `e888e73a-815c-48a5-87fa-7edc8b2a65f1` on fee v13 job `9867fe3c-d299-4822-bb86-b5dc5b097843` proves international annual AUD 17,420 in 2027. `d74_fee_proofs_v2` stops at `FEE_OUTSIDE_LEVEL_BAND`; the live `certificate_iii` annual floor and ceiling both equal AUD 21,590. Its active international link names this evidence, there is no fee lock and both consumers retain the 2026 amount labelled previous year. COORD-S1: carry this one exact certified source to the governed fee-band review. No threshold or value changed.
+- Flinders: 074796B, 074808C and 079416A held for identity; stored copies print their single-award sibling codes. 080522M still undated on both feeds; 002701K still empty. No replay.
+- Both reports ran: 32 reader-status exceptions / 53 providers. CSU 67 active, 20 links / 14 fees / 33 dated intakes missing. Flinders 477 active, 100 links / 172 fees / 302 dated intakes missing. Sheets read back: CSU 2027 A352:L353 / AU53 J30; CDU 2027 A471:L471 / AU53 I31; Flinders 2027 A1172:L1174. No new admission or capture credit.
+
+RESTART LINE: Charles Sturt University | 117250K and 117253G intakes, then Flinders official links | v21 active, unsaved session draft 7b79a6f7 | 1895263b vs b41611a8 | cutover, independent review and exact rebind; CDU 107364E fee band; Griffith 0100672 clean international view | after clearance bind c161445a and 73b83418, qualify and run exact Admit now, then verify both feeds; continue Flinders exact link triage
+
+LESSON: CSU: a calendar-derived session needs an explicit course-level year_context. Keep the exact session wording as the offering proof and use the approved teaching calendar for dates.
+Finished: 28 Dec 2026, 02:29:09 AEDT
