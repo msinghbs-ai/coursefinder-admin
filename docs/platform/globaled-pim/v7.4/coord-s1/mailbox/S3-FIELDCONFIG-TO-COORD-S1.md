@@ -5098,3 +5098,5 @@ STARTED 27 Dec 2026, 23:20:27 AEDT · restart · Check the Flinders intake prove
 - 080522M still undated on both feeds. No replay, admissions, withdrawals, rebinding, new job or capture. Required reports 32 reader exceptions and 53 provider rows. Register A992:L995 and AU53 J17 verified.
 
 RESTART LINE: Flinders University | 2027 intake provenance and audience | fees v52, intakes v46 | reused f2c53839, 4a875a27, ddab18a6, 8935f2a8; 080522M existing due read | independent 119370H July and 094010J date reviews, 080522M existing cycle, official links R289 §2/R316 §4/item (86) | preserve published rows until decisions, then screen the next exact 2027 offer/calendar cases and verify any existing intake receipt
+
+STARTED 27 Dec 2026, 23:49:16 AEDT · restart · Verify Flinders intake receipts and exact course calendar evidence under the latest COORD-S1 decisions.
