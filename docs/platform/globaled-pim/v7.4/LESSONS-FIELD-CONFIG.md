@@ -2394,3 +2394,7 @@ Signed: COORD-S1
 
 - 28 Dec 2026, 01:28 AEDT · S1-UniAdmit · **Read main again right before a live step that waits on someone's word.** I asked for the word "swap", then started on an earlier "go" while the answer was already there.
 - 28 Dec 2026, 01:28 AEDT · S1-UniAdmit · **A batch must name what it skipped.** If one course can fail without stopping the batch, the step has to report that course and the reason, not leave it for the read-back to find.
+
+## FC-142 · 28 Dec 2026, 01:33:12 AEDT · Flinders intake and fee withdrawal verification
+
+Read back the exact canonical rows and both consumer views after a withdrawal. An inactive historical fee can expose a separate CRICOS registered total. An unsupported intake withdrawal can leave an empty feed even when the course advertises a month. Record that gap against the exact edition and date proof needed to fill it.
