@@ -2547,3 +2547,5 @@ RESTART LINE: The University of Melbourne CLOSED with blockers | english | no ne
 Finished: 28 Dec 2026, 09:04:27 AEDT
 
 STARTED 28 Dec 2026, 09:51:08 AEDT · restart · English-only AU53 live coverage and changed exact source/eligibility checks from the recorded restart line; no unchanged replay.
+
+CLAIM 28 Dec 2026, 09:56:18 AEDT · The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney · 1822b40a-8b13-44dc-8c37-106ae31bb447 · english · S3-FieldConfig-EN · newly bound international-view 0101396 control from COORD 09:30(d); compare current signed typed proof and retained exact key only.
