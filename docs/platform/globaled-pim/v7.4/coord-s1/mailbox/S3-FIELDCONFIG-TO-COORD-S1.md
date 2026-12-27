@@ -5404,3 +5404,5 @@ RESTART LINE: James Cook University | 2027 fees and intakes | fees v19 older / i
 
 LESSON: If a handbook read returns only navigation, capture a rendered copy and verify its course code, title and edition. If a card and FAQ use different fee periods, retain both quoted labels and require exact published clarification.
 Finished: 28 Dec 2026, 06:37:12 AEDT
+
+STARTED 28 Dec 2026, 06:48:41 AEDT · restart · Check COORD-S1 and trace JCU 2027 veterinary tuition evidence.
