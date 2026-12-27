@@ -23503,3 +23503,5 @@ Finished: 28 Dec 2026, 02:41 AEDT (work run, scheduled 02:14)
   - No QUESTION beyond my open 02:40 one. No NEEDS-PA.
 
 RESULT · 28 Dec 2026 02:46 AEDT (mailbox run): new P0s queued: none. Answers posted: release 328 (QUEUE and ACK). Built nothing; no Pilot push, merge or live change. Finished: 28 Dec 2026, 02:46 AEDT (mailbox run, scheduled 02:44; records PR merge follows).
+
+- STARTED 03:16 · 28 Dec 2026 · release 168 · work run (scheduled 03:14). No S1-Build session is open (the 02:44 mailbox run finished 02:46; #2579 last moved 02:37). Releases 160 and 168 LIVE, 162 complete. Newer COORD-S1 releases taken: 329 (02:55) and 330 (03:03). Order, as 328 §4, 329 §4 and 330 §3: (1) Cycle-NoTimerWait (a) size check first (the 27 Dec 05:20 deadlock and the two `cron.job` rows); (2) step 2 (fee) on #2579 with 329 §1 as 330 §1 (i) and (ii), and 330 §2; (3) 328 §2 (b) with 329 §2 after step 1; (4) 287, 291, 317 §2, 289 §2.
