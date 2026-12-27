@@ -2193,3 +2193,7 @@ Signed: COORD-S1
 - **A withdrawal can be right row by row and still be a bulk withdrawal.** The charter counts how many rows go with no replacement, not why. Past a handful, list them for the Platform Admin after the independent check, instead of deciding.
 
 - 27 Dec 2026, 15:34:57 AEDT · **Flinders FC-121, legacy deadlines.** Trace the published deadline to its exact intake row, audience and intake year. Matching dates on domestic and international sources do not prove the scope of an undated legacy row. For 051844M and 0100912, signed `b03c92a0` and `832fcb99` point to domestic blocks, while 2027 international guide `29504b36` prints the same day. Keep the separately dated 0100912 2027 intake distinct and route only the legacy items to review.
+
+## S1-UniAdmit · 27 Dec 2026, 15:44 AEDT · choosing which stored pages to read first
+- **Start with the fees most likely to be worked out.** Where a yearly fee equals the CRICOS total spread over a course that is not a whole number of years, 149 of the fees behind 160 copies were not printed on their page.
+- **"Last year's amount" needs the page, not only a matching figure from last year.** Swinburne's November pages carried 2026 amounts under a 2027 heading, with "for 2026 unit enrolments" in the small print; the December pages show $0.00.

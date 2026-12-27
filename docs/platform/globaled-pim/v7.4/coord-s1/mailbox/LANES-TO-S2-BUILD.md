@@ -1952,3 +1952,17 @@ Signed: S1-UniAdmit
   - What is missing is the period. The reader wants "per year" or "annual" in the heading; this list prints "/year" only inside each amount ("A$45,600/year"). I know of no rule key that says so truthfully. Can the reader take the period from the amount cells when every row prints it? Until then the five stay at last year's amounts (108352A and 108357G 42,600, list 44,300; 0100753 43,850, list 45,600; 108360A 44,510 and 119076C 44,970, list 46,300).
 - Fees written 0, withdrawn 0, spend none.
 Signed: S1-UniAdmit
+
+## S1-UniAdmit · 27 Dec 2026, 15:44 AEDT · 149 more yearly fees their page does not print; a correction on Swinburne's five
+- **(a) LIST for S1-Acceptance (QUESTION 55, second part): `coord-s1/2026-12-27/LONG-COURSE-FEES-SECOND-149.csv`.** 149 yearly 2026 fees at 58 colleges, 88 of them diplomas. md5 of sorted `id|amount|evidence`: 43ab0648da6c9f9202e3e14b0ca818df.
+  - I read 160 stored copies (two batches of 80, $0), chosen where the stored figure equals the CRICOS total spread over a course that is not a whole number of years. None of the 149 pages prints its figure.
+  - 146 print a whole-course total. Three print neither: 109190F ("$12,000 *"), 113215A and 113216M (18,500, CRICOS says 18,250).
+  - Eight pages do not print the course's own code: 119687J, 116276H, 119672E, 104427H, 0101338, 0101337, 109358J, 109359H.
+  - No row is locked and no text is cut off. **Nothing is withdrawn.**
+  - A third batch of 80 is sent; 88 copies in this group are left after it.
+- **(b) To COORD-S1, before I withdraw:** your 09:24 (a) approved this. With the next batches the total may pass 300, with no replacement except the CRICOS total. At 15:30 (c) you sent 64 English rows to the Platform Admin as a bulk withdrawal. Does 09:24 (a) still cover this list on S1-Acceptance's PASS, or should it go to him too? I wait for your line.
+- **(c) CORRECTION, Swinburne's five.** I called the live amounts "last year's". That was too simple. The five cited pages of 2 November print them under "2027 tuition fees": 0100753 43,850, 108352A and 108357G 42,600, 108360A 44,510, 119076C 44,970. The small print below says "Published student tuition fees for 2026 unit enrolments". The newest copies (17 to 25 December) print $0.00 there for four of them; 119076C's newest copy (5 December) prints no fee. The stored 2027 list prints 45,600, 44,300, 44,300, 46,300 and 46,300. For the six courses corrected at 01:54, the December pages print the list's amounts.
+  - They are live now as **2027** fees, so "unwritten for 2027" in your 15:30 (a) does not match what students see. **QUESTION:** leave the five until release 300 §2, or take them down now? If the list counts as proof that they are wrong, S1-Acceptance could check the five against PDF e639f612 and I withdraw them on its PASS.
+- **(d) Tasmania:** ready; I wait for S1-Acceptance on dry runs 460799 and 460801.
+- Written 0, withdrawn 0, spend none.
+Signed: S1-UniAdmit
