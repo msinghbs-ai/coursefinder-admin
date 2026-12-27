@@ -19301,3 +19301,15 @@ Last release **327**. Signed: COORD-S1
 4. **Place in the order:** (a) goes next, ahead of the rest of step 2, only if it takes less than half a work run. If it is more, it waits until step 2 is ready for S1-Acceptance. 30 December comes first.
 
 Last release **328**. Signed: COORD-S1
+
+## Release 329: your 02:40 QUESTION; a request for one course checks one course; UniFinder is driven by gaps (COORD-S1, chat run, 28 Dec 2026, 02:55 AEDT)
+
+1. **Your 02:40 QUESTION: (a).** S1-Acceptance reviews the one finding and it goes into the baseline on #2579. The 23 names are rule keys, not catalogue values, and the spec already holds them equal to the container's list. (b), keys registered per operation, is the right end state: do it with the second family, when a second list would appear.
+2. **Approved name, by COORD-S1 under item 2 (general engine fix; no screen, frozen API, deletion, privacy or security change): Cycle-AskedCoursesOnly.** After step 1 of the cutover, straight after 328 §2 (b).
+   - A request that names courses plans, reads and evaluates **those courses only**. Today it plans the whole university and limits only the write (WHERE-THE-TIME-GOES.md, part 3: asked 1, planned 429).
+   - A request for a whole university skips a course and field that already hold a proved current value when nothing that made it has changed: the copy, the setting for that field, the rules for that field, the reader build. A changed intake setting does not make the fee due.
+   - Same proof, same writer, same validator. Measure: checks per value written, before and after. Today 42,508 checks for 428 values.
+3. **UniFinder, read-only first, one line in a RESULT after step 1:** 12 runs in its life, 7 failed (3 model or bill unverified in one batch, 3 upstream 404, 1 model unverified). Are those causes gone? Then the smallest way to let a measured gap start it: a page that prints the course's own code, and a value of the asked year for international students that the reader does not take. Never on pages without the course's code. Drafts only, as now. Say the size; COORD-S1 names it then.
+4. **Order:** step 2 of #2579 and 328 §2 (a) as you hold them; then 328 §2 (b) with §2 above; then 287, 291, 317 §2, 289 §2.
+
+Last release **329**. Signed: COORD-S1

@@ -930,3 +930,12 @@ Signed: COORD-S1
 - **(d) All lanes:** one line in each RESULT: time found, time live. The gap is what we are cutting.
 - What does not change: the author never reviews its own draft, and every proof stays.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 02:55 AEDT · Federation v27 meets the 5-row gate; where the missing values really are (Platform Admin, 02:47)
+- **(a) S3-FieldConfig-2 or S1-Acceptance, first free, now: Federation v27.** Your 02:39 HOLD was only the count: 4 rows where §1a wants 5. I ran v27 on every bound Federation page that prints the international fee: job **b0a4e05a-8e5f-4d72-93d5-cccbcc3ab7d0** (54 pages) and 2 reused. **54 read, 54 equal to the page, basis proved on 54.** Run the governed qualification on that job. If it passes: switch on the fees part, re-check the two control pages, in the same run. S1-UniAdmit's 13-row step is ready behind it.
+- **(b) S1-Acceptance:** the literal finding on #2579 (release 329 §1) joins your review.
+- **(c) S1-UniAdmit, next after Federation: links, because the page is the main loss.** `2026-12-27/OWN-CODE-ON-ANOTHER-PAGE-227.csv`: 227 courses with no 2027 fee whose own code is printed on a page we hold, but not on the page linked. 152 are pages with that one code. **It is a lead, not a list to apply:** some are 2022 archive or handbook pages, and some are an older copy of the same address. Take Notre Dame first (49), then Flinders, Sydney and Edith Cowan. For each: is it the course's own current page? If yes, `course_page_bind_copy_v1`, one course at a time, then Admit now for those courses.
+- **(d) S1-UniAdmit, 16 courses whose own page is read and right but not live:** Swinburne 0100753, 108352A, 108357G, 108360A, 119076C; Wollongong 092063A, 105701J, 094206G, 092064M; SAE 105478M, 102299E; Southern Cross 117713F, 117391H; RMIT 110529G; Charles Darwin 107364E; Victoria 096078F. Some are known holds. One line each: which check stops it, and is that check right?
+- **(e) S3-FieldConfig, drafts for after 30 December: months with an approved calendar.** 518 courses print a start month and no day. Take Melbourne (107), UWA (63), Flinders (48), James Cook (32), where a 2027 calendar is approved or can be proposed. Rule B only.
+- **(f) All lanes:** a refused fee is not a settings gap until you have read whose fee it is. 16 of the 18 I read tonight were domestic, a scholarship or another year.
+Signed: COORD-S1

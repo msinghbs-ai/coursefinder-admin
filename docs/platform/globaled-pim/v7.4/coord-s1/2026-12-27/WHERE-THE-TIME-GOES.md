@@ -19,3 +19,27 @@ The Platform Admin asked at 02:35 which part is slowest. Read only, live system.
 **And the lanes themselves.** Federation's 12 wrong fees: found 23:49, still live at 02:36. The reading in that time took about a minute. The rest was one chat waiting for another chat's next hourly run.
 
 Signed: COORD-S1
+
+## Part 2: is it settings, UniFinder or a later module? (28 Dec 2026, 02:55 AEDT; the Platform Admin's question of 02:47)
+**Australian universities, active courses open to international students: 4,261 have no live 2027 university fee.**
+
+| Where it stops | Courses | Module |
+|---|---:|---|
+| No page linked at all | 1,489 | UniScout (finding the page) |
+| Page linked | 2,772 | |
+| – no dollar amount on that page | 1,418 | UniScout, or the university prints fees elsewhere |
+| – amounts, but no 2027 beside one | 717 | Edition not out, or another page |
+| – 2027 printed near an amount and not read | up to 206 | Settings. **But all 18 I read, at nine universities, were domestic, first-year domestic, a scholarship or another year,** bar two that need a look (Western Sydney Laws, RMIT C5402). Refusing them is right |
+| – **read, 2027, and not live** | **172** | Identity: 112 pages print another course's code, 44 print none, **16 print the course's own code** |
+
+The rest of the 2,772 were never read or have no stored text. Courses can sit on a list the page test does not see.
+- **By code:** the course's own code is on its linked page for 604, on another page we hold for 227, and on no page we hold for 3,430. Many universities do not print codes, so the last figure is a lead, not proof.
+- **Starts, same test:** 2,888 missing with a page linked; 293 read and not live; a dated 2027 day printed and not read on 120. 67 of those are Curtin's, and the seven I read were an open-day banner (21 January), not a start. 518 print a month only, which needs an approved calendar (Melbourne 107, UWA 63, Flinders 48, James Cook 32).
+- **UniFinder:** 12 runs in all, on 26 December, at three universities (ACU, Sydney, Melbourne). 7 failed, 1 proposed nothing, 4 saved a draft, none is live. It never ran where a gap was measured.
+
+**So the settings are not the main loss. The page is.**
+
+## Part 3: why we check far more than we fill
+- 72 runs in 72 h: 32,889 fee checks on 3,843 courses, **8.6 checks a course**; 24,916 (76%) already had the 2027 fee.
+- **Cause: a request for one course runs the whole university.** Asked for 1 Flinders course on 27 Dec 18:52, planned 429. Asked for 1 Western Sydney course on 28 Dec 00:11, planned 272. The write is limited to the course asked for; the plan, the read and the evaluation are not.
+Signed: COORD-S1
