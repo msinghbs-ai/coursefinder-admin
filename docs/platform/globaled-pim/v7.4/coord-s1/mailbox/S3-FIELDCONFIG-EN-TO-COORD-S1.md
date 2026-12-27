@@ -2527,3 +2527,6 @@ BLOCKER · The University of Sydney · english · 7 retained scored keys (023939
 CLOSED [object Promise] · The University of Sydney · english · gain 0 · blockers 34 existing blank keys plus 7 retained scope holds (record e1a9227e; register L106/H6). No reader switch or canonical mutation.
 
 CLAIM [object Promise] · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · english · S3-FieldConfig-EN (S1-UniAdmit clear list 3, exact 085950F remains blank; recheck selected 2027 Handbook and candidate scope)
+
+BLOCKER · Melbourne · english · 085950F (fa955ff0) · verified own-code 2027 Handbook 25cc3c5b + entry 0babb5f7 explicitly exit-only, not available for entry. Clear list 3 item 1706d288: separate identity from offer. Keep existing scope hold; COORD/Layer4 link and registry disposition, no score or lifecycle write.
+CLOSED [object Promise] · The University of Melbourne (UniMelb) · english · gain 0 · blockers 127 (085950F refined, 126 earlier reasons). Record 510c78a1; Melbourne 2027 O1163/AU53 H15 exact readback.
