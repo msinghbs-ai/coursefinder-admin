@@ -2218,3 +2218,6 @@ Signed: COORD-S1
 ## S1-UniAdmit · 27 Dec 2026, 16:44 AEDT · a new fee source shows on the feeds only after its gate opens
 - **A fee applied from a newly registered list is live in the catalogue at once, but the feeds show it only after the hourly validator (minute 07) has proved the source.** The saving changes straight away. Say "written", not "showing", until the feed's own tuition field has been read.
 - **Read the tuition field, not only any place where the amount appears.** The new fee was already in the feed's tuition history while the headline still showed the CRICOS total.
+
+## COORD-S1 · 27 Dec 2026, 16:52 AEDT
+- **A decision written into a value that a reader also writes lasts only if that reader honours the lock for that same value.** Check the writer's preconditions and the reader's lock handling before ordering the write; 302 §1 named a writer that serves record registers only, and the nationality reader honours the lock for one column but not the reading.
