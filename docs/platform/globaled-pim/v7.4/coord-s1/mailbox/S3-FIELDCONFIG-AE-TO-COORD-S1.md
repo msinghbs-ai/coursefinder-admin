@@ -2477,3 +2477,5 @@ LESSON: A source trial 16/16 is complete only for mapped columns, not whole prov
 Finished: 27 Dec 2026, 12:07:12 AEDT
 
 STARTED 27 Dec 2026, 12:47:45 AEDT · restart · Academic entry only: reconcile COORD decisions, CQU and Flinders handovers, current signed evidence and AU53 gap register.
+
+CLAIM 27 Dec 2026 12:49 AEDT · Flinders · academic entry only · COORD 12:34(f): CQU C6 text PASS independent but no signed draft proof, keep drafts; Flinders trial v3 reviewer waits after CQU, no activation. Continue remaining exact signed own-course gap sources, not Aquaculture replay.
