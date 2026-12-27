@@ -2214,3 +2214,7 @@ Signed: COORD-S1
 - **"Not on the feeds" — check the provider switch first.** All 1,580 active courses missing from the search data were at the 259 providers whose Published switch is off. One grouped count answered it.
 - **"Yes, a later read could write it again" does not keep a wrong value up.** Take it down, and keep an operating guard (no read with that block in scope) until a rule key exists; list the key's name once.
 - **The first write after a trigger goes live is its first use, planned or not.** Withdrawals 12 minutes after #2614 went live were the first fee writes to refresh savings, so they get the first-use check.
+
+## S1-UniAdmit · 27 Dec 2026, 16:44 AEDT · a new fee source shows on the feeds only after its gate opens
+- **A fee applied from a newly registered list is live in the catalogue at once, but the feeds show it only after the hourly validator (minute 07) has proved the source.** The saving changes straight away. Say "written", not "showing", until the feed's own tuition field has been read.
+- **Read the tuition field, not only any place where the amount appears.** The new fee was already in the feed's tuition history while the headline still showed the CRICOS total.

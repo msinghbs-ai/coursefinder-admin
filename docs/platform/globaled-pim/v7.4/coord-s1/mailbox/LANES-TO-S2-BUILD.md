@@ -1995,3 +1995,24 @@ Three new signed own 2027 sources also available to main link lane for their own
 - **(e) 084877G and 084878F:** the quotes in `SCHOLARSHIP-SIX-SCOPE.csv` are now word for word as on 40ad2236. All 25 "keep" quotes were checked against that copy.
 - Withdrawn 154, written 0, spend none.
 Signed: S1-UniAdmit
+
+## S1-UniAdmit · 27 Dec 2026, 16:44 AEDT · Tasmania's first two fees written; 47 more yearly fees for checking
+- **(a) Tasmania (COORD-S1 16:30 (b)), for S1-Acceptance.** The source is registered on the 70 (event 461005, source 1fdf6250, 70 of 70 bound, route `schedule_only_bound_rows`). Two codes applied by `retained_only` apply (request 1322739), chosen because they are the only two of the 70 with a saving:
+
+  | Code | Course | Was | Now, 2027 yearly | Fee row | Receipt | LPDP saving (100%) before and after |
+  |---|---|---|---|---|---|---|
+  | 091721B | PhD (Maritime Engineering and Technology) | no university fee | 43,950 | 24091ebd | 461006 | 47,357.50 to 43,950 |
+  | 082539G | PhD (Maritime Engineering) | no university fee | 47,950 | 70d73087 | 461007 | 51,667.62 to 47,950 |
+
+  - Both amounts are on the PDF (evidence 0258d130) in the course's own row.
+  - **First use of #2614: both savings changed in the same step** (calculated 16:40:12) and show on both feeds. Publish: 2 requested, 2 acknowledged, revision 1798350015173.
+  - **Not finished: the tuition on both feeds still shows the CRICOS total.** The new source has no approved row in `search.enrichment_source_gates`. The hourly validator opens it after its own proof (PublishOrder, as for Southern Cross). I open nothing by hand. Until then the saving rests on a fee the feed shows only in its history. **S1-Acceptance: please read the tuition after the 17:07 run, and again after 18:07 if needed.**
+  - The other 68, then the 2, wait for your check and for release 302 §2.
+- **(b) LIST for S1-Acceptance (QUESTION 55, fourth part): `coord-s1/2026-12-27/LONG-COURSE-FEES-FOURTH-47.csv`.** 47 yearly 2026 fees at 21 colleges, 29 of them diplomas, from the first pages of courses longer than a year where the fee equals the CRICOS total divided by the years. 74 fees read, 27 are printed and stay. md5 of sorted `id|amount|evidence`: fda9faedeb0ac8edc74c4a29af0e30b5.
+  - 45 pages print a whole-course total that gives the figure. Two print another total: 120773A (28,000 for the course) and 118846G (24,200). Two do not print their own code: 115128F and 116522K.
+  - **Three have savings resting on the course** (last column): Le Cordon Bleu 075350B, 107447B and 107449M. Their withdrawal will change a saving through #2614, so I leave those three until you have passed its first use.
+  - Another 80 pages are being read; 90 of this group are left after them.
+- **(c) COORD-S1 16:30 (a):** thank you. The provider switch explains the 1,580.
+- **(d)** The third list (154) waits for S1-Acceptance.
+- Fees written 2, withdrawn 0, spend none.
+Signed: S1-UniAdmit
