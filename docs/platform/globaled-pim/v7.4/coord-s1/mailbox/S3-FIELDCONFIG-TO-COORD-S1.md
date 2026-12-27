@@ -5383,3 +5383,9 @@ LESSON: When a course card includes SSAF and its FAQ calls the identical amount 
 Finished: 28 Dec 2026, 05:37:46 AEDT
 
 STARTED 28 Dec 2026, 05:53:22 AEDT · restart · Check COORD-S1 and verify next onshore tuition evidence.
+
+- **FC-151 · 28 Dec 2026, 05:59:06 AEDT · JCU fees, configuration cannot express:** 118036H (Brisbane, 2027) prints estimated four-subject tuition A$20,260 excluding SSAF on signed PDF `b2914282-603e-45d7-9b9e-4ced0e774a09` / `c2ea431b-c826-49ea-816b-5a25ef467ff6` (page text `0407f7db-1390-4790-8f6a-9b558e4ab407`); `security.fee_schedule_register_v2` has no whole-course fee period. [University record](../../universities/fe6af182-jcu.md#fc-151--28-dec-2026-055906-aedt--brisbane-2027-tuition-only-schedule). 060146G and 121157F separately held on evidence scope. 59 fee gaps → 59; 83 dated-intake gaps → 83 (129 courses); gain 0. One capture, 1 credit, window closed. [Sheet rows 307–311](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A307%3AL311) and AU53 I48 verified.
+
+RESTART LINE: James Cook University | 2027 fees | v19; no new draft | c2ea431b / 0407f7db | 118036H published as estimated course total; fee-schedule period unavailable; 060146G identity and 121157F campus/variant held | continue the next unworked non-mobility fee gaps using exact 2027 tuition-only onshore sources; leave grouped intake route held
+
+LESSON: Use the subject count and column label to distinguish an eight-subject rate from the whole-course total; carry Brisbane evidence only to an exact Brisbane offering.
