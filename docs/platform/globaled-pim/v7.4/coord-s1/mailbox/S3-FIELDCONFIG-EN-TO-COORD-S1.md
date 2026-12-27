@@ -2181,3 +2181,5 @@ NEXT: Flinders English · resolve 137 exact current-source/selector cases, indep
 RESTART LINE: Flinders | English | v50 draft (exact named 20); CQU C6 77/78 drafts | v50 7e523ac1 all null, current OET 437925ce/25ede537 54/54 | S1-Acceptance 15+49 exact applicability, 7 named/10 lifecycle/4 combined, 095000C flag 17679143 Layer4, R297 §1/2 B6; CQU signed draft B6 | check current COORD/Acceptance; 137 unresolved (44 stored unsigned, 17 discovery, 30 wrong code, 11 no code, 14 old/undated, 13 scope, 8 OET mentions), inspect current own copies and capture only genuinely missing; Nursing last; do not replay v50
 LESSON: Separate exact study-area applicability, current offer, numeric test proof and registry lifecycle; a generic pathway OET mention or related title is not proof.
 Finished: 27 Dec 2026, 15:04:47 AEDT
+
+STARTED 27 Dec 2026, 15:47:35 AEDT · restart · English lane: recover current mandates and COORD orders; verify current status/coverage, continue exact permitted source and configuration work from the recorded checkpoint.
