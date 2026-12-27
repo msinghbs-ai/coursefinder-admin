@@ -5449,3 +5449,9 @@ LESSON: Prove each regional deadline within its own term and applicant group. A 
 Finished: 28 Dec 2026, 08:31:27 AEDT
 
 STARTED 28 Dec 2026, 08:51:05 AEDT · restart · Read COORD-S1 and verify JCU Business–Law and the next exact field gap.
+
+- **FC-160 · 28 Dec 2026, 08:57:32 AEDT · JCU delivery, route unavailable:** 75 course-level modes blank; Website v3 and Zoho v3 both publish `on_campus` on 75/75 exact codes. Current signed jobs `263d9025-d209-4aee-9584-d2126587ce5f` / `a5274298-ef7d-4100-852b-3512fa005f02` show 013247C loses campus scope, 102256E reports online from a required online subject, and 027615B loses offshore on-campus attendance. No typed delivery proofs or live B6 writer. Register rows 520–595 / AU53 row 48 verified. [Exact evidence](../../universities/fe6af182-jcu.md). One existing 031833B international URL and six intake rows verified on each feed; no replay. 0 admissions, 0 credits.
+
+RESTART LINE: James Cook University | course delivery mode, then next exact 2027 fee or deadline | no new draft; fees v19 older / intakes v21 current | FC-160 263d9025 / a5274298 and 75 Website/Zoho read-backs | 75 catalogue modes blank but both feeds show on-campus; typed B6 and conditional modes unresolved; release 336 links and regional deadlines held | note any COORD-S1 decisions then test the next exact first-party fee or course-specific deadline
+
+LESSON: Check the course-level field and both consumers separately. Keep offshore eligibility, required online subjects and on-campus attendance attached to the source offering.
