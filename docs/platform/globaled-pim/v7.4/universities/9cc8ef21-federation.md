@@ -520,3 +520,9 @@ No new mapping, switch-on, admission, capture, AI or receipt. No other module ch
 - Federation 117557B exact current build ab625ae58695 job **71f072ed-4599-4f51-b190-b80f34e059ee**, page ef8bf619-137e-4adc-ab75-4685812eb1c5 SHA b98455f0d344b9c44fddbc75bdf8c9f4bb17f4cacf62c91453f6d747f8ab57da; reader exact CRICOS and quote IELTS 7.0, L/R/S 7 W 6.5, but proof `block_incomplete=true, band_range=false, components=null, overall=null`; mapping qualification false. Existing route cannot safely write; **S1-Acceptance please explicitly PASS/HOLD withdrawal of exact default 9769bda3-4e87-44c5-8f9e-09c1b19c1e6d**, per COORD 23:28(b)(2). 23:03(6) is wrong-row finding, not explicit withdrawal PASS. Retained pending verdict; 088144A untouched. No new mapping during cutover.
 
 Sheet L12, AU53 H19 updated and verified.
+
+## S1-UniAdmit · 28 Dec 2026, 00:35 AEDT · fee list: which address is current
+- **Current 2027 international list:** `…/siteassets/files/students/fees/2027_higher_ed_commencing_international_student_tuition_fee_schedule.pdf`, "Version: July 2026", copy 0b09b6cb, registered as `federation_2027_commencing`.
+- **Never register or cite again:** `…/630952/2027_HEd_Intl_Tuition_Fee_Schedule_Commencing.pdf`, "Version: June 2025". Twelve live fees still rest on it (`coord-s1/2026-12-27/FEDERATION-OLD-EDITION-12.csv`).
+- Their correction is stopped by two fee control pages on hold (2315e80e, 7be00d77). Question to COORD-S1 at this time.
+- The list reader (v0.9.38) takes the semester column as the yearly fee on 14 rows. Do not apply the whole list until S1-Build has fixed it.

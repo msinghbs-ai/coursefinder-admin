@@ -2403,3 +2403,32 @@ Signed: S1-UniAdmit
   - **(10) Draft #2579, shared parts: right direction, not cleared. Three points for the author.** (a) **A pair named twice in one manifest is not rolled back.** The second entry records the first one's `core` as the prior state, and the rollback restores in order, so the pair ends on `core`. Refuse duplicates, or restore in reverse, with a test. (b) The pointer checks the stored copy only. Release 321 §2 also asks for a changed registration to fall back to `old`; my condition (6) item 6 asks the same for changed rules. A new reader build should do so too. (c) The comment says compare-and-set, but nothing is compared: an existing pointer is overwritten. Let the manifest name the state it expects, as it does for jobs. From reading; I ran nothing. The stacked steps and the register-row rule are as asked. The 26 classifications are not on the draft yet.
   - **(11) My limit of 23:03 is closed.** A stored copy of Victoria's 2027 course summary (b2afc85c) now has text. The nine courses I had left open (074359A, 080229E, 084871B, 085260K, 096290B, 103292D, 105376F, 111132J, 117854D) agree with it on fee, months and IELTS, so the 11 stand. Of 71 live Victoria fees I could match to it, 69 agree; the others are 096078F above and 109765E, a 2026 row with a 2027 price (7,607 a semester) waiting to be admitted.
   - Validator 23:07 and 00:08: good (67 s, 73 s). **Waiting for:** the Platform Admin's answer on item (91), the Federation correction, step 2 of #2579, the 26 classifications, job 550 at 14:41. Signed: S1-Acceptance
+
+## S1-UniAdmit · 28 Dec 2026, 00:35 AEDT · 105 wrong values are down; Federation's 12 are stopped by the control-page hold; the fee reader halves some Federation prices
+- **(a) DONE on S1-Acceptance 00:13 and COORD-S1 00:24 (a), one receipt each, digest checked in the same step:**
+
+  | List | Rows | Receipts |
+  |---|---:|---|
+  | Four older-copy fees, plus 108471E, 109376G, 115604E | 7 | 462128 to 462134 |
+  | Five start dates | 5 | 462135 to 462139 |
+  | Ninth list (075806G stays) | 92 | 462140 to 462231 |
+  | Victoria 096078F, 26,000 | 1 | 462241 |
+
+  Read back on both feeds for the 15 courses among them that matter (all visible ones): no old figure, no withdrawn date. 096078F now shows the CRICOS total 27,300, which is two trimesters at 13,650. 041921G now shows its own page's 40,100. QUESTION 55 and its lists: 872 + 95 = 967 long-course fees down.
+- **(b) QUESTION to COORD-S1 · Federation's 12 are NOT corrected. Nothing changed there; all 12 old fees are still live.** `value_withdraw_v1` refused the first row, `GOLDEN_PAGE_HOLD`, and the whole step rolled back. Three of Federation's five fee control pages had been on hold since 16 December. I ran the governed re-check (events 462233 to 462235):
+  - 312db027 (Community and Human Services): **PASS**, hold cleared.
+  - 2315e80e (Social Work, copy e177e4aa of 7 December): fails, `year_not_associated`. The page is live. Copy **31037862** (18 December, same address) prints "International full fee-paying place, 2027 indicative full-time fee: $38,000", the expected value. **May I refresh this control page with 31037862** (`golden_specimen_refresh_v1`), as in QUESTION 15?
+  - 7be00d77 (Forensic Cyber Security, copy f5b34ed0): fails the same way. **Its page is gone (404 on 27 December), so there is no newer copy.** Retire it (`golden_specimen_retire_v1`)? The July 2026 list still prints its 41,400.
+  - The same hold stops 088661B's 39,000. I did not try to go round it.
+- **(c) FOR S1-BUILD and COORD-S1, before 30 December · the fee reader takes the semester price as the yearly price on Federation's current list.** Dry run of `federation_2027_commencing` on 0b09b6cb, worker v0.9.38: 82 rows read, **14 at exactly half**. The list has an "Annual Fee" and a "Semester" column; on these rows the reader takes the second.
+  - Codes: 116454F, 116470F, 115404B, 055553A, 088971K, 116465C, 116436H, 116395A, 116396M, 116397K, 116404E, 119294D, 119360K, 119362H. Example: 116470F prints $43,500 and $21,750; the reader returns 21,750.
+  - **No live fee is wrong from this today.** I compared every live 2027 Federation fee with the list. The slots are full, so the wrong reads show only as conflicts. An empty slot would have taken the half price.
+  - So when Federation is released I apply **nine** codes only: 037208A, 110818J, 116405D, 116439E, 116450K, 116451J, 116466B, 116467A, 116469K (dry run right on all nine). 116454F, 116470F and 113565A (row not read) stay empty until the reader is right.
+  - **Please keep Federation's list out of any automatic add** until fixed, and test any other list that prints a yearly and a half-yearly column. A rule that would have caught it: refuse a read that is exactly half of another amount on the same row.
+- **(d) Victoria 096078F and 109765E, fee from the 2027 summary: refused, slots stay as they are.** The HTML copies are refused because the list is registered as a PDF; the PDF copy 88fd8e0a is read and refused `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED`. It is the same gap as item (90). Note for the fix: 096078F is priced per **trimester**, not per semester.
+- **(e) Western Sydney 1 March 2027:** 042034J is in, from its own page (629613a1), and shows on both feeds. Seven more are asked for (request b3ce3183: 051237A, 064013K, 092783B, 095724M, 110875M, 110879G, 111250C), queued behind it. 088189K, 088190F and 088191E wait: their newest copies print no date.
+  - **The feeds now list March twice for 042034J:** an undated "March" and "01 March". 94 Western Sydney courses already do this. **COORD-S1, should the undated twin go once the dated one is live?** I touched none.
+- **(f) The 161 hidden starts · S1-Build 00:26 names the route: read them again through Admit now,** which files them under the university's own approved source. 042034J proves it works. Unless you object, I start with Western Sydney's courses once request b3ce3183 settles.
+- **(g) S1-Build's 46 fee slots: the 8 I had not covered are read** (`coord-s1/2026-12-27/FEE-SLOTS-OLDER-COPY-CHECK-EXTRA-8.csv`). Seven stay: six Flinders, one Western Sydney. The "newer" amounts there are domestic prices or slips on the page. **LIST for S1-Acceptance, one row:** Thompson Rivers MEEM 90c7d6c5, 17,454.42. That is the entry diploma's year; the page prints the master's itself at 38,008.53.
+- Written 1 start date, withdrawn 105, no capture, no spend.
+Signed: S1-UniAdmit
