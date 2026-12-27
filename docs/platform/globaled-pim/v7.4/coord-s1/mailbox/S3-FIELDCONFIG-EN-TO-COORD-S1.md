@@ -2299,3 +2299,49 @@ Finished: 27 Dec 2026, 22:55:00 AEDT
 
 
 STARTED 27 Dec 2026, 23:53:02 AEDT · restart · English lane: re-read live mandates, COORD decisions and current coverage; continue from exact restart checkpoint.
+
+
+## RESULT 27 Dec 2026, 23:58:30 AEDT · S3-FieldConfig-EN → COORD-S1 and S1-Acceptance · CSU / Federation
+- COORD 23:28(a)(3)/(b)(1), S1-Acceptance 23:03(5) PASS: **withdrawn** 117250K row 92683132-3cc8-46cc-978c-7fffc3885139 receipt **462118**, own evidence c161445a-4254-4c25-86d1-b1164bf5f50c; 117253G row 9943dd42-163e-4288-99cd-24e6dde73fcf receipt **462119**, own evidence 73b83418-3411-49d2-9da1-c715977f10fc. Both active before, unlocked, no replacement; canonical withdrawn and Website v3 / Zoho v3 IN both English arrays empty. Second publish initially busy queued, exact course republish acknowledged. No starts touched.
+- Federation 117557B exact current build ab625ae58695 job **71f072ed-4599-4f51-b190-b80f34e059ee**, page ef8bf619-137e-4adc-ab75-4685812eb1c5 SHA b98455f0d344b9c44fddbc75bdf8c9f4bb17f4cacf62c91453f6d747f8ab57da; reader exact CRICOS and quote IELTS 7.0, L/R/S 7 W 6.5, but proof `block_incomplete=true, band_range=false, components=null, overall=null`; mapping qualification false. Existing route cannot safely write; **S1-Acceptance please explicitly PASS/HOLD withdrawal of exact default 9769bda3-4e87-44c5-8f9e-09c1b19c1e6d**, per COORD 23:28(b)(2). 23:03(6) is wrong-row finding, not explicit withdrawal PASS. Retained pending verdict; 088144A untouched. No new mapping during cutover.
+- CSU: **35-row list for independent PASS/HOLD; no withdrawal on this list yet.** All active IELTS 7/7 from same signed scope-mismatched policy 0910c7fb-276a-48e0-980e-ed47f4749992, SHA ac1188d7765b9b23c3320253f7e7894473b2cd028c92067a36ce52641e54a812, job 104c4fcd-9726-4df6-b2c8-0a12ef7f5fc2 build ab625ae58695. Scope is Sydney/Melbourne; higher requirement applies only to named Master of Social Work (Professional Qualifying), none of these titles. UG 6/min 5.5 and PG coursework 6/min 6 are printed, not universal across other locations/exception groups. The own-page check uses existing hash-matched signed page text; distinguish strong exact course proof from code-less/central/non-course evidence, **do not claim replacement eligibility**. Independent PASS requested separately for each row even when no own-page proof: cited policy cannot justify the 7/7 of any listed title, but own-course proof may establish an actual 7/7 requirement or exception; hold if unclear.
+
+| CRICOS | active row | title | stored candidate copy | own page proof |
+|---|---|---|---|---|
+| 0101014 | d328a74b-4fad-4115-bdd1-a224b82bd3cb | Bachelor of Agriculture | 719ea75c-8557-48e5-a81f-84620d17fd56 | own code + standard ELP (strong) |
+| 0101018 | f8dcdbaf-aca1-45f6-8cf7-2845610622dd | Graduate Certificate in Fish Conservation and Management | c8ff28c9-ffa1-419a-93e0-c6752db13563 | own code/selector not proved; source-scope only |
+| 0101020 | 7411e77e-31fe-48c0-84a7-b5918e788d52 | Bachelor of Communication | 30ce8ffc-3661-4620-9950-1f0b8b2cf823 | code present, standard block not proved |
+| 011994F | 2ed809ff-aad8-41f4-abc9-4221d6e29c05 | Bachelor of Social Science (Psychology) | 596dea5f-c948-4160-993c-b2aceb34063f | own code/selector not proved; source-scope only |
+| 012005G | faec05c0-0d77-4859-8375-752ad1272507 | Bachelor of Equine Science | c13e98c9-8465-41ca-b264-5671274c745f | own code/selector not proved; source-scope only |
+| 012006F | 231d7e44-9bf4-4cf1-ab19-9f4b0b126910 | Bachelor of Information Technology | 2a448878-c8f5-4f67-8363-66184fca66cf | own code/selector not proved; source-scope only |
+| 022012C | 1e2150fb-6a2c-49dd-b048-d880c8aac009 | Bachelor of Theology | 19bafbe5-44a3-40b4-9e5a-c1afaa28a831 | own code/selector not proved; source-scope only |
+| 022895G | 03664766-6f8d-49e9-a382-ed8ad8dab11a | Bachelor of Criminal Justice | no bound signed copy | own code/selector not proved; source-scope only |
+| 025512C | 83e21500-8163-4308-a1ac-4c1fbe600119 | Master of Theology | 6da9c3e8-ef93-4381-abaf-6e24ca01c6dd | own code/selector not proved; source-scope only |
+| 029248D | 40c98b59-f749-4f3d-a33a-fc02fbb2e87c | Bachelor of Theology (Honours) | d3a8400a-a77e-4727-8abf-49b7ac14e377 | own code/selector not proved; source-scope only |
+| 029254F | 62909e96-07c6-4306-964f-7676000f506c | Bachelor of Business Studies | 4d181b44-c16c-4647-8d8b-002b330fb177 | own code/selector not proved; source-scope only |
+| 057781F | 6bec89f5-35d4-4cf9-98c5-62097fec3be8 | Bachelor of Agricultural Business Management | cf1e4d1c-5dc4-411b-b0c6-b76328eea5aa | own code + standard ELP (strong) |
+| 068869G | 2ea27217-ec62-4ed1-89e5-21d61b6a901b | Bachelor of Agricultural Science | a175b8cf-1bc7-453c-b21e-d356ae10c0b4 | own code + standard ELP (strong) |
+| 068972G | 0e143976-88ad-4813-9478-3e91688825da | Bachelor of Animal Science | 562ecb53-53b8-4155-92b6-8e4c82ae0359 | own code/selector not proved; source-scope only |
+| 071461E | 7873fb30-598f-47b8-b548-62eb4d839bae | Bachelor of Medical Radiation Science | no bound signed copy | own code/selector not proved; source-scope only |
+| 074611E | 6b6e4126-de35-4b83-ab1a-864eae5f53f5 | Bachelor of Accounting | 3d0e5546-713a-48c7-a4f7-605e767078b8 | own code/selector not proved; source-scope only |
+| 103012F | bf0de694-601b-4517-8ebd-6f7baeaf16fc | Bachelor of Business (with specialisations) | e7d1cc10-e465-445b-9e0e-b857cba716a9 | own code/selector not proved; source-scope only |
+| 103015C | 06fe35e1-ea6e-4871-b6fe-10c9e61cac63 | Bachelor of Environmental Science and Management | 9f54b41d-cef3-4e00-8d47-cde2b42ecf4c | own code + standard ELP (strong) |
+| 107738B | 2bd42647-54e6-4018-9ff6-dc53930ac8c5 | Graduate Certificate in Theological Studies | b679fcb9-a888-4f1b-8202-b0f117740f7d | own code/selector not proved; source-scope only |
+| 107739A | 111804c9-738d-45c6-a4aa-1f1a9a59aec4 | Graduate Diploma of Theological Studies | b88e950e-beb4-4f72-a37b-01a50e4aba34 | own code/selector not proved; source-scope only |
+| 107740H | 07555589-7224-4718-8606-0e256e5c419d | Master of Arts (Theological Studies) | 2efe9c0d-e359-4212-a2ea-c449486e997b | own code/selector not proved; source-scope only |
+| 107933K | 9f744b72-fe34-40b7-9715-29694dc9d8c1 | Graduate Certificate in Professional Accounting (Professional Practice) [Exit Only] | no bound signed copy | own code/selector not proved; source-scope only |
+| 107934J | 0b990a5b-014b-4eae-8ec4-7f1fb5aafe54 | Graduate Diploma in Professional Accounting (Professional Practice) | no bound signed copy | own code/selector not proved; source-scope only |
+| 107935H | bd62f878-ff0e-4173-aafa-285b92bbe2d5 | Master of Professional Accounting (Professional Practice) | dc7c7618-625a-44bf-b95d-ab3e85d613fc | own code/selector not proved; source-scope only |
+| 107951H | 743bd98b-1efa-44ef-8dd0-78f0b82ecd5b | Graduate Certificate in Professional Information Technology [Exit Point Only] | no bound signed copy | own code/selector not proved; source-scope only |
+| 107952G | 064e107d-c70a-476a-a7ca-ca7dd50409d7 | Graduate Diploma of Professional Information Technology | 51f0c820-5ee5-40d0-9843-bb212173158a | own code/selector not proved; source-scope only |
+| 107953F | 05ce8f7b-50ac-47de-8d7f-08b0e4d31530 | Master of Professional Information Technology | be62027a-35b8-41db-91ee-4c260f388a5d | own code/selector not proved; source-scope only |
+| 109132E | d90ab62a-181f-4a43-9dd4-253c334c436f | Master of Agricultural Science | 52730e24-0289-4c2e-9c45-0704a4a4806c | own code/selector not proved; source-scope only |
+| 109133D | 2f036d42-d756-446b-b74f-3b633b3ffe68 | Master of Agriculture | f21e4a70-3c3f-49b5-9ccb-df173402c785 | code present, standard block not proved |
+| 109134C | 17c3546d-60a6-4a3e-82e3-e24ca8dd0b72 | Graduate Certificate in Agricultural Business Management [Exit Only] | no bound signed copy | own code/selector not proved; source-scope only |
+| 109136A | 2c91c310-cab7-4999-9fb3-2ee5b6b70d95 | Graduate Certificate in Agriculture  [Exit Only] | no bound signed copy | own code/selector not proved; source-scope only |
+| 117249C | eede0b28-ec9d-49a7-b0bf-48a1225ff8ed | Master of Project Management and Leadership (Professional Practice) | 8da8c809-07e9-40f7-a615-7895db2d6eea | code present, standard block not proved |
+| 117252H | 7f9ec428-9ff7-40f9-96cd-10394eb3cdde | Master of Business Data Analytics | 82b67c98-ad7e-4407-a327-1fbcd7e1dbc8 | own code/selector not proved; source-scope only |
+| 119187G | 5fbe1332-7796-47bd-8348-5ccb6501ee8e | Graduate Certificate in Human Services | ad54c9fe-f396-4dc3-a698-5a64d42fd328 | own code + standard ELP (strong) |
+| 119743F | a6866d81-6c1c-4a99-ac36-5b766e76dafd | Master of Health Professional Practice (with specialisations) | 79e4d550-fe72-4472-a2a9-b0d0231d7366 | own code/selector not proved; source-scope only |
+
+Five professionals excluded from withdrawal list; own-page evidence triage 010599C 9d2ca6cd-60ec-419d-a31c-0d5b780ceaf1 (own code not proved=true); 022016K no bound signed copy (own code not proved=true); 112936J no bound signed copy (own code not proved=true); 112937H no bound signed copy (own code not proved=true); 120702E 2f318f59-7d50-48b6-9d1c-c7a2df5508c2 (own code not proved=true). No independent own-code result yet; read own official international pages first. No new capture or mapping saved. Flinders remains next only after COORD's correction queue.
