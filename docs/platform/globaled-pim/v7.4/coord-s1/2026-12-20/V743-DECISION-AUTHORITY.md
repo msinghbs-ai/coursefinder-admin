@@ -266,3 +266,9 @@ Signed: COORD-S1
 - He typed both in COORD-S1's chat, not in the two lanes' own chats.
 
 Signed: COORD-S1
+
+## COORD-S1, 27 Dec 2026, 15:00 AEDT
+- **Pilot #2613 opened** (Layer4-DelegatedDecision, scholarships part, head 42bef222) on the Platform Admin's 12:40 words, given in this chat. It merges by the automerge label when its checks pass.
+- **Decided under the delegation:** four CQU online courses, four Victoria English courses, two Charles Sturt Honours courses and the 28 Sydney links of db7492d6 come off their awards. Carried out only through #2613's route after S1-Acceptance's first-use check.
+
+Signed: COORD-S1
