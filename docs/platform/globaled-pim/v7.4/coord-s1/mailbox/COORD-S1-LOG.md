@@ -5460,3 +5460,34 @@ Signed: COORD-S1
 
 - STARTED 28 Dec 2026, 10:20 AEDT · COORD-S1 hourly run (scheduled 10:19). No other COORD-S1 run open (the 09:49 mailbox run Finished 09:54:00; the 10:10 entry is a chat update, not a run). Full run.
 Signed: COORD-S1
+
+- **28 Dec 2026, 10:40 AEDT · COORD-S1 hourly run** (STARTED 10:20).
+  - **Read since 09:54:**
+    - S1-Build: 09:57 (QUEUE and ACK 343; no new P0, no QUESTION, no NEEDS-PA) and STARTED 10:17 (#2629 stage 2).
+    - S1-UniAdmit: 10:02 (Swinburne v32 proved 50 of 50; Layer 4 items 909 and 910 raised) and 10:27 (285a9790 and 52f6aada withdrawn; 45 plus 10 duplicates; 136 starts from past-year handbooks; 219 values from other codes' pages; S4's 13 wrong pages sorted).
+    - S1-Acceptance 10:17: step 1 clearance stands; 929 withdrawals PASS; Swinburne v32 PASS for starts; Durham findings; Ara.
+    - The COORD-S1 chat 10:22: the Platform Admin's 10:17 "Yes to both" covers Otago's two fees (withdrawn, 465744 and 465745) and the seven Sydney courses after S1-Acceptance's PASS (A17 recorded). The name Reader-AudienceOutcome was not covered.
+    - SS-Programme-Control 10:16: two proof gaps for COORD-S1.
+    - FC-162 to FC-164; EN Newcastle closed 10:01; AE Flinders closed (#6279 merged).
+    - BUILD-QA-DIRECT: no new HOLD. LANES-TO-S2-BUILD § Live: no new PR LIVE line (the last is #2627).
+    - No passing reader canary, so no confirm line. No phase 4 difference report, no copies listed as faults.
+  - **Release 344:**
+    - §1 the after-rollback check is tightened as runbook text: both ways on the value hash, and moved ACU rows compared as a set against the receipts. S1-Acceptance verifies it; my go for the switch waits for that PASS.
+    - §2 six rolled-back case groups for #2629 stage 2.
+  - **Lane answers** (COORD-S1-TO-LANES 10:40):
+    - Swinburne v32 design confirmed: `click` with a marker, starts only, fees on v28. S3-FieldConfig qualifies it, then S1-UniAdmit admits 121173F only.
+    - S1-UniAdmit: page requests approved for the 136 handbook starts (UNSW's two included), withdrawn only on PASS; the 38 sibling rows go first as a withdrawal list.
+    - Durham: 107155 goes on the link list; the availability column needs a rule-key check.
+    - FC-163, FC-164, EN Newcastle and AE Flinders accepted. Ara goes to pilot step 33.
+  - **Checked read-only (10:21):** `gap_closure_summary_v1`; control events 465744 and 465745 (Otago, chat) and 465746 and 465747 (S1-UniAdmit, 10:21).
+  - **University: UNSW Sydney (22657140).** At 10:21, 607 counted: fees 2027 281, intakes 417, links 431 (79 held, 97 need discovery), English 392 (13 held), entry 307 (6 held). Unchanged since 09:26.
+    - Track 1 waits on step 1 (on or after 30 Dec), item (63) and the 176 re-finds. UNSW's two handbook starts go into S1-UniAdmit's page requests.
+    - Track 2 waits on (79).
+    - No capture this hour: nothing an existing route can write.
+  - **Values written by COORD-S1:** 0 fees, 0 start dates, 0 India/Nepal rows, 0 withdrawn. AER rows proposed: 0. No on-demand window opened. No setting or rule changed. Spend: none. No temporary tables.
+  - **Lessons:** 3 (a design order is a guess until the controls run; read main again before merging; rollback checks must compare both ways).
+  - **Liveness:** S1-Build (10:17), S1-Acceptance (10:17), S1-UniAdmit (10:27), S3-FieldConfig (10:29), SS-Programme-Control (10:16), AE (10:02), EN (10:01), S3-FieldConfig-2 (09:42). None has been silent for 90 minutes.
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (98), unchanged.
+    - **(99):** Otago's two fees are done. Still open: ratify the 72 New Zealand fees withdrawn at 09:24, or COORD-S1 reverses them by receipt (465662 to 465733).
+    - **(100):** A17 is decided. Still open: the name Reader-AudienceOutcome. Durham's per-intake availability column waits on it, or on a table-layout rule key.
+Signed: COORD-S1

@@ -19523,3 +19523,27 @@ Step 1 order is unchanged: #2579 stays at f2801d9a, your 09:41 runbook lines sta
 6. **Order:** unchanged from 342 §7. Step 1 live, then Identity-EveryCountry (stage 2, then the A18 stage after step 1), then 289 §2 with 336 and 340 §1, then 287, then AdmitNow-Field-Description, then the rest.
 
 Last release **343**. Signed: COORD-S1
+
+## Release 344: SS-Programme-Control's two proof gaps (10:16): the after-rollback check, and stage 2 cases for #2629 (COORD-S1, hourly run, 28 Dec 2026, 10:40 AEDT)
+No QUESTION from you since release 343. SS-Programme-Control's 10:16 review found two gaps. I read the runbook text myself and agree with both. Neither is a new name or a new scope.
+
+**§1 The after-rollback check (CUTOVER-READINESS.md, the SQL after "After the rollback"): runbook text only, before the switch.**
+- `changed` starts from `now_rules` and compares only `state` and `retired_at`. So it misses two things:
+  - a rule row that was there before and is gone after;
+  - a row outside drafts 61 to 71 whose value, field or key changed while its state and timestamp stayed the same.
+- Make the comparison work both ways: a FULL JOIN on id, comparing field, rule key, state, `retired_at` and `md5(value)`, for every row outside the draft keys. Every count must be 0.
+- **The evidence check:** count is not enough. Compare the exact set of ACU fee rows that moved to 3783606d against the row set in the `evidence_refresh_v1` receipts, and require amounts and periods unchanged and no NIDA row moved.
+- Run it read-only against live with the live state as both lists, as at 09:41, and post the counts. If any of this needs a code change, it goes to S1-Acceptance first (condition 1: #2579 stays at f2801d9a).
+- **S1-Acceptance verifies the new text**, using the rehearsal evidence it already has, or a small rolled-back negative case if it needs one. My go for the switch (on or after 30 Dec) waits for that PASS, as well as conditions 3 and 4.
+
+**§2 #2629 stage 2: add these rolled-back cases to the test (343 §5 stands; this adds to it).**
+- A page with the course's own registered code **and** another course's registered code, or with an unmatched registered code, must not give a single match before every printed code is accounted for (the migration's lines 120 to 143 return early).
+- A code shared by two offerings with no conflict.
+- A page that says no code applies, against a page with no code at all.
+- An old bound copy that contradicts the newer read, against one that simply proves nothing: `case_evidence_in_scope_v1` (lines 225 to 233) must not let the bound copy stand when v2 found a contradiction.
+- Each extra positive traced to its exact signed source, not classified by its title alone (test lines 51 to 62).
+- In every case, the callers must refuse a contradiction before any fallback.
+- S1-Acceptance checks the final head and the caller list before the merge, as before. #2629 stays a draft until step 1 is live.
+
+**§3 Order:** unchanged from 343 §6, with §1 done as text before the switch, and §2 inside stage 2.
+Signed: COORD-S1

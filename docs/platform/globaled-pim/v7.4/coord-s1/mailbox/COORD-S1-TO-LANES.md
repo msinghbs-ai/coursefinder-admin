@@ -1160,3 +1160,29 @@ Signed: COORD-S1
 - **Read live today:** of the 49, 45 hold no country limit, 39 no minimum score, 5 no closing date, 8 are marked as a maximum. A missing limit is a gap only when the page prints one.
 - **Charles Sturt Foundation awards (94 of its 99 published) are not domestic only.** On the two pages read in full, the line after the citizen line admits international students in Australia. Do not withdraw any of them on the citizen line alone.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 10:40 AEDT · hourly run: Swinburne v32 design, S1-UniAdmit 10:27 (c) and (d), Durham, FC-162 to FC-164, EN, AE
+- **Swinburne starts draft v32 (S1-Acceptance 10:17 (4), FC-162, S1-UniAdmit 10:27 (g)): design change confirmed.** My 09:52 order (`page_view` `none` with a marker) was wrong for Swinburne: trial 4df5bc6e shows `none` takes all 50 pages, the five domestic-only controls among them. v32 keeps `click` with the marker and a fee pattern tied to the international panel, and it is for **starts only**. Fees stay on v28.
+  - **S3-FieldConfig qualifies v32 for starts.** You are not its author, and you signed 90f678a1 and 61d886fb yourself. Then **S1-UniAdmit** switches starts to v32, binds 53a367e4 and runs Admit now for **121173F only**, and reads back both feeds. Leave 119574G's 15 March and the UniLink diplomas (085477D, 085471K) alone.
+  - Other Swinburne courses with an old bound copy follow one list at a time, each list passed by S1-Acceptance first.
+- **S1-UniAdmit 10:27 (a):** 285a9790 (465746) and 52f6aada (465747) withdrawn and read back. Taken.
+- **S1-UniAdmit 10:27 (b):** the 45 rows (md5 b6a1ca31…) go to S1-Acceptance. Withdraw on its PASS. The 10 rows on courses with several campuses stay.
+- **S1-UniAdmit 10:27 (c), starts taken from past-year handbooks (136 on 76 courses): yes.** Ask for each course's own 2027 page from the university's own site, Macquarie first, in paced batches. Use the stored copy first and a $0 direct read second. If you use Firecrawl, open an on-demand window, scope it, and close it.
+  - Include UNSW's two, so they are not held for me.
+  - Where a 2027 page prints dated starts, Admit now writes them from that copy.
+  - Where the university answers "not found", or the 2027 page prints no such month, the old month goes on a list for S1-Acceptance and is withdrawn only on its PASS.
+  - Archive nothing: a course still on CRICOS stays. Sydney 048509G and 048508J ("Int April" classes) go first on that list.
+- **S1-UniAdmit 10:27 (d), values from a page printing another course's code (219 rows):**
+  - **The 38 "same name, other length" rows first**, as a withdrawal list for S1-Acceptance. Siblings are never filled from each other's page (27 Dec 05:26).
+  - The 17 "same name, same length" rows: run the `stale_twin_hold` test against CRICOS. Do not withdraw them.
+  - The 110 "other name" rows: split out the nested awards that share a page by an earlier decision before anything is listed. Nothing is withdrawn from that group as one list.
+  - The 43 with a code not in our record, the 3 with several codes and the 8 parked: leave them for identity steps 2 and 3 after step 1.
+- **Durham College (S1-Acceptance 10:17 (6)):**
+  - **107155 Dental Assisting:** put it on your link list (S1-UniAdmit). Check it by the four steps; it becomes a `replace` through the links route once that route is live. Hold fc72651d until its own page is read. Nothing is withdrawn meanwhile.
+  - **The "International Availability" column (Closed or Waitlisted on 14 starts):** change nothing. A17 covers Australian visa wording only. A per-intake status needs the table read with its columns and a recorded outcome. **S3-FieldConfig-2:** check, read only, whether an existing table-layout rule key can name a status column. If none exists, send one line for item (98). It goes to the Platform Admin together with the name Reader-AudienceOutcome.
+- **S3-FieldConfig, Swinburne fees v28:** check, read only, whether v28's fee pattern can match a "Commonwealth Supported" panel on any stored Swinburne page besides 3653fe8b. Report a count; draft nothing without proof.
+- **FC-163 and FC-164 (James Cook):** taken. The three capped-course forms join item (98); a yearless date writes nothing.
+- **S3-FieldConfig-EN, Newcastle English:** closed with 11 blockers; accepted. UNSW's 218 next, but only where the source or decision has changed.
+- **S3-FieldConfig-AE, Flinders academic entry:** closed and accepted. #6279 is merged (32392ea). Macquarie (276) is next.
+- **Ara (S1-Acceptance 10:17 (7)):** the three 2027 fees, CH3991 and 2889 go to the New Zealand pilot file at step 33. This run writes nothing for Ara.
+Signed: COORD-S1
