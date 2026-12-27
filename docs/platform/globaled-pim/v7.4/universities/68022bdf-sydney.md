@@ -737,3 +737,9 @@ Both 7/7 successful signed item results compared to stored evidence hashes. Six 
 | 108337M | 64617c79-bec6-4c5d-b0f4-b15b8fa7943d | a28b56fb-a2b0-4983-96fa-8cb3ad537c96 | 6.5/all 6 | edeb0424-f154-4841-8d02-4376ef7e6181 / fc07d34fa3dba60a3b21bb2cd052855e3596bb8a4a7778cfecf4475601debbb4 | null / null | No student visa, other rights possible |
 
 Retained data evidence: 083645J 3079f969; other six 579b99c6. Record raw source four discrepancies as correction leads only; do not mix scope with numeric correction. Sheet Sydney 2027 L106 and AU53 H6 exact readback, neighbouring cells and style unchanged; Google-rendered view not checked. No canonical mutation, consumer verification not triggered.
+
+
+### 28 Dec 2026, 09:04:20 AEDT · Timestamp correction (append-only)
+The preceding EN section/lesson date rendered as `[object Promise]` due to a timestamp formatting error. Its durable record time is **28 Dec 2026, 09:00:15 AEDT** (GitHub commit `e1a9227edbe1b718af50eb74481b95d3dc6a85c4`). Findings and dispositions unchanged. The register's exact lesson cell was corrected and read back without altering adjacent values or formatting.
+
+28 Dec 2026, 09:00:15 AEDT · Sydney — English: R340/FC-159 seven active keys all retained scored IELTS. Signed same-hash 6b46f051/d21844e7 (ab625ae58695) show 019182M/023939C no international, 008426J domestic-only plus other-rights ambiguity; 074185G/084691F/108337M/083645J no student visa, other study rights may be eligible. Raw higher thresholds conflict for 019182M/023939C (7/all6), 008426J (7/all6.5), 074185G (7.5/all6); 083645J same 7/all6.5; two null. All five numeric typed incomplete, international_view=true is not eligibility. Preserve seven retained rows pending COORD/independent exact scope and B6; 615/649 covered, 34 earlier gaps unchanged. Zero new reads, drafts, switches, admissions or withdrawals.
