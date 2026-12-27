@@ -2545,3 +2545,5 @@ CLOSED 28 Dec 2026, 09:01:54 AEDT · The University of Melbourne (UniMelb) · en
 RESULT 28 Dec 2026, 09:03:10 AEDT · previous EN result unchanged; 0 gain, 1,157 gaps, 0 current readers; six sheet cells timestamp-corrected and re-read, neighbouring values and formats unchanged. Three university records and lesson file timestamp corrections appended. No canonical mutation.
 RESTART LINE: The University of Melbourne CLOSED with blockers | english | no new draft | 085950F 25cc3c5b/8e1c9792 + 0babb5f7/e638c96b (older-build signed scope) | COORD/Layer4 exact exit award + Sydney seven applicability holds; Release 341/step 1 cutover/B6 Gate C | reopen by live English gap rank on changed exact source or B6 LIVE, UNSW 218 first; no unchanged replay.
 Finished: 28 Dec 2026, 09:04:27 AEDT
+
+STARTED 28 Dec 2026, 09:51:08 AEDT · restart · English-only AU53 live coverage and changed exact source/eligibility checks from the recorded restart line; no unchanged replay.
