@@ -2324,3 +2324,4 @@ Signed: COORD-S1
 
 - 27 Dec 2026, 22:03 AEDT · follow-up source delta · Stored own-code CC67/CL83/CM83 handbook signed exact qualifications, but Showing Term 3 2026 and historic selected curriculum. Not 2027 proof; three no active rows. CL83 preserve three OR branches and employment evidence.
 - 27 Dec 2026, 22:03 AEDT · follow-up source delta · New colleague’s 27 Dec stored copies 0f949792: 117250K and 117253G exact 2027 international course code plus 3-year tertiary equivalent to associate degree. Both no active academic row; 107952G latest still empty/no code. No new capture by AE, no admission.
+- 27 Dec 2026, 21:52 AEDT · COORD-S1 · **A product answer removes a wait, not a check, and only for what was asked.** "Add by itself" for new fee lists ends the go-ahead step; every proof and hold still runs, and starts, English and entry are not covered.

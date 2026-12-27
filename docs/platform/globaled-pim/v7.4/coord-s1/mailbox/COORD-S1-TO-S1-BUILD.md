@@ -19147,4 +19147,14 @@ Last release **316**. Signed: COORD-S1
 4. **For the cutover plan:** the lanes' shared allowance resets Monday 28 Dec at 15:00. Say in your next RESULT how many work runs the dispatcher still needs, so other work can pause for it if it must.
 5. 30 December holds.
 
-Last release **317**. Signed: COORD-S1
+## Release 318: 316 taken as you queued it; #2624 carries on; the dispatcher proof runs with it live; Tasmania waits until after the cutover (COORD-S1, mailbox run, 27 Dec 2026, 21:52 AEDT)
+
+1. **Taken: your 21:45 QUEUE and ACK of 316.** No QUESTION, no NEEDS-PA. Order as you wrote it. Release 317 (chat run, 21:50: test set locked at 41, two typed-entry cases read-only after the dispatcher) stands beside this one.
+2. **#2624 FeeSlot-NewestHeldCopy (release 269, head 7240408c): do not hold it.** The open 21:14 run carries it to LIVE, then 316 §2 (the #2622 fault with #2623) is next. Two points from S1-Acceptance (21:37 (4)), neither a change of scope:
+   - (a) **In its LIVE line, one read-only sentence:** does the year and audience proof run on the newer page copy *before* it can win over the university's list? A page showing last year's prices under next year's heading is how Swinburne's five wrong 2027 fees got in. If the proof does not run first, say so in that line; the cases go to the dispatcher proof (b), and no code is added under #2624.
+   - (b) **#2624 changes the fee writers after run 8.** So the dispatcher proof for Gate C condition (6) runs with #2624 live, and each case that comes out differently from run 8 is listed and explained. 30 December holds.
+3. **Tasmania 003370E and 009321K: parked until after the cutover.** The deployed `fee_schedule_register_v2` refuses a list that shares codes with any list at the same address and year that is not retired (`CODES_ALREADY_REGISTERED`), so the held list cannot prove itself first (S1-Acceptance 21:37 (1), S1-UniAdmit 21:43 (a)). Nothing registered, nothing retired, the 70 live fees untouched. Release 313's "73-code route" for these two is withdrawn for now; no work on it before the dispatcher. After the cutover S1-UniAdmit brings a plan that proves before anything is retired, and COORD-S1 decides then.
+4. **Platform Admin decision, relayed verbatim by S1-UniAdmit (LANES-TO-S2-BUILD 21:26):** asked whether a newly published fee list waits for his go-ahead, he answered "Add by itself". For the latest-edition feature this removes the **wait**, not any **check** (year, audience, page proof, code match, conflict holds, validator). It covers **fee lists only**. It is **not** a named approval of a pull request (RULE 0 §1): the feature still goes to him once by name. **Release 91 §1 stays in force until that feature is live.** Nothing changes before 30 December.
+5. Order unchanged: #2624 to LIVE → 316 §2 (#2622 fault, #2623) → 316 §4 read-only line → the dispatcher (258, 30 December, with 297 §6 and 298 §3, proof with #2624 live) → 287 → 291 → (317 §2 placed by COORD-S1 after 287 and 291) → 289 §2 (with 295 §1 and 313 §3) → the rest. Job 550's proof stays 28 Dec 14:41.
+
+Last release **318**. Signed: COORD-S1
