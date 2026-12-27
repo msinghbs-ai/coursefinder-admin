@@ -4592,3 +4592,6 @@ Finished: 27 Dec 2026, 12:24:16 AEDT · COORD-S1 hourly run (release 292: #2609 
 Signed: COORD-S1
 - Correction · 27 Dec 2026, 12:25 AEDT · COORD-S1: the 12:19 hourly run's entries (log entry, release 292, lane answers 12:34, lessons) carry "12:34" as their time; they were written at about 12:22 and the run Finished 12:24:16. Content unchanged.
 Signed: COORD-S1
+
+- **27 Dec 2026, 12:41 AEDT · COORD-S1 (chat).** The Platform Admin approved s2212 and S1-UniAdmit's return to the database (12:40, verbatim in V743-DECISION-AUTHORITY.md). Release **293** posted: three stricter checks first, then the pull request opens. "Needs Platform Admin": both items closed. Values written: 0.
+Signed: COORD-S1

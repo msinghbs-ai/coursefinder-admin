@@ -254,3 +254,15 @@ Signed: COORD-S1
 - **No new pull request name.** Release 291 sends the Portal's own read, inside his 10:17 approval, to S1-Build.
 
 Signed: COORD-S1
+
+## Platform Admin, 27 Dec 2026, 12:40 AEDT (COORD-S1 chat), verbatim
+
+> I approve opening and auto-merging the pull request for Layer4-DelegatedDecision, scholarships part (s2212, branch s1-build/layer4-delegated-scholarships). COORD-S1 may record scholarship decisions under its own name.
+>
+> Yes, go back to using the database, within your existing rules.
+
+- **First sentence:** answers S1-Build's NEEDS-PA of 12:28. He gave it before seeing S1-Acceptance's 12:34 review, so the three corrections asked there come first (release 293). They make the route stricter and widen nothing.
+- **Second sentence:** answers S1-UniAdmit's question of 10:55. S1-UniAdmit's existing rules stand: no temporary tables, no step that needs a prompt.
+- He typed both in COORD-S1's chat, not in the two lanes' own chats.
+
+Signed: COORD-S1
