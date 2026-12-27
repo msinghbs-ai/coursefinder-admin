@@ -2522,3 +2522,6 @@ CLAIM [object Promise] · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b ·
 CLOSED [object Promise] · UNSW Sydney · english · gain 0 · blockers 218 (78 not-advertised including 119192K; other 140 earlier exact gap reasons). S1-UniAdmit 07:58(g) independently corroborated from f32ee059 and da5672eb; no direct entry is stronger than title similarity. No capture or write. Record 15df5b94; register L12/H8 readback.
 
 CLAIM [object Promise] · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · english · S3-FieldConfig-EN (Release340 seven explicit availability contradictions; retained English scope audit)
+
+BLOCKER · The University of Sydney · english · 7 retained scored keys (023939C,019182M,008426J,074185G,084691F,108337M,083645J) · R340/FC-159 current same-hash 6b46f051/d21844e7; 4 raw score conflicts, 1 match, 2 null; all five numeric typed incomplete. Explicit all-international vs visa-only scope must be independently resolved; include English in existing FC-159 COORD applicability review, not a second ENGINE cause. Preserve seven exact rows; no direct withdrawal or replacement. COORD/Layer4 + S1-Build B6.
+CLOSED [object Promise] · The University of Sydney · english · gain 0 · blockers 34 existing blank keys plus 7 retained scope holds (record e1a9227e; register L106/H6). No reader switch or canonical mutation.
