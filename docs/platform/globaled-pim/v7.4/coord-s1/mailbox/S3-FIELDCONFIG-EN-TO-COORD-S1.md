@@ -2119,3 +2119,5 @@ NEXT: Changed evidence/COORD decisions first; otherwise continue English lane se
 RESTART LINE: Federation | English | no new draft; Flinders English pointer off; CSU older v7 only | Federation 4a066a37/03006526, Flinders ccc719f0 and receipts 460465–460473, CQU 4e12dd07, VU df6c57be | B6 typed reader/current build, Federation handbook bind + raw proof, COORD independent VU 0101340 and CQU 020827B review, F1 39 reasoned holds | rerun reports, follow live approvals and changed exact evidence in lane order, no unchanged replay
 LESSON: A wrong link is a provenance signal, not authority to withdraw unrelated policy rows; distinguish source-located scores from complete typed proof and keep valid per-test controls.
 Finished: 27 Dec 2026, 11:02:03 AEDT
+
+STARTED 27 Dec 2026, 11:53:24 AEDT · restart · English-only: check fresh lane orders and live evidence, resolve next exact reader/configuration or record scoped holds.
