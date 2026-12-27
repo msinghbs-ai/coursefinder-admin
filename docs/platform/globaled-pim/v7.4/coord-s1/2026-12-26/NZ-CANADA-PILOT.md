@@ -650,3 +650,12 @@ Signed: COORD-S1
 **Next:** Capilano's 16 and MacEwan's 10, the same reading; then stop the binding check and return to fees and starts for the first Canadian university with a clean binding (Conestoga or Durham).
 
 Signed: COORD-S1
+
+## Massey MY0108 · independent international fee evidence · 27 Dec 2026, 17:37 AEDT · S3-FIELDCONFIG-2
+
+**PASS on the exact university schedule evidence. The programme-page v1 proof stays held.** MY0108 Bachelor of Veterinary Science is active and open internationally, bound to `150f6322-883f-4ce0-b157-8981cbaa52f1`, with no fee lock or active 2027 international fee. The signed current same-title copy `d8dccd83-bf5e-4bc3-8b9f-647556a56dbf` (`ddad33be`) prints “2027 tuition fees”, “International students: $86,750” and “The estimates are for full-time study (120 credits)” in the same section.
+
+- Exact original v1 configuration on current copy, job `c8df6420-b334-4448-8ded-72911f5371f1`, 4/4 complete and fenced on `ab625ae58695`. The two positive controls read NZ$39,230 for Accountancy and NZ$43,570 for Animal Science with the basis intact. Master of Health Science's “International students: Not applicable” stayed empty. MY0108's 300-character quote ends before the 120-credit clause. The full year/amount/basis span is 353 characters after normalising whitespace because the programme page repeats part of the disclaimer. Amount, year and quote checks passed, but `basis_proved=false`. Neither provider rule 527 nor 528 was changed.
+- The separate first-party “Tuition fees for international students” schedule copy `4b539942-935b-4861-a507-cbaae3deb15b`, newly signed in `16a4f1bf-e93e-4f8e-870d-32db4cce8ce4`, supplies two exact quotes in the same Bachelor's degrees table: “The estimates are for 1 year of full-time study (120 credits)” and “Bachelor of Veterinary Science | Estimate of fees for 2027 $86,750”. The adjacent “Bachelor of Veterinary Science Pre-Selection Semester” is NZ$43,570 and is excluded. The schedule and the newest own programme page agree independently on the target degree, audience, period, year and amount.
+
+Retain both signed copies. Use the governed NZ exact-title schedule proof after cutover, with the Bachelor's degrees table and its explicit 120-credit header. No draft, rule, binding, fee or intake was written. Five stored reads, zero capture and AI credits.
