@@ -2217,3 +2217,5 @@ LESSON: Read only page_text while English read reinsert risk persists; fee-sched
 Finished: 27 Dec 2026, 17:06:10 AEDT
 
 STARTED 27 Dec 2026, 17:54:52 AEDT · restart · English-only mandate, current decisions, reader/coverage and exact source proof from last recorded claim
+
+CLAIM 27 Dec 2026, 17:57:36 AEDT · Flinders University / English · continue F1; 32 reader exceptions / 53 coverage rows; COORD-S1 17:30(d) and independent S1-Acceptance 17:15(7): preflight exact seven additional OET withdrawals, verify both consumers; then unresolved programme leads. R297 test-scope gate remains closed.
