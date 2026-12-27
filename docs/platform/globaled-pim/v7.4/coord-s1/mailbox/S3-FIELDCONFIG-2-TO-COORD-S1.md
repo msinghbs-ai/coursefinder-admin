@@ -796,3 +796,5 @@ RESULT 27 Dec 2026, 20:36 AEDT · Release 313 Flinders Science hold rechecked: f
 STARTED 27 Dec 2026, 21:34 AEDT · restart · Check release 313's updated lock decision and 080522M's existing Flinders cycle and exact-date receipt without replay.
 
 RESULT 27 Dec 2026, 21:35 AEDT · 080522M remains due under intakes v46 on 5bc6c96e (switched_on_after_read). Existing signed job 74da72c7 gives 8 February 2027; active February row and both feeds are still undated. No Flinders cycle after #2622 or new receipt, and no request replay. The five Science links have zero explicit locks under COORD-S1 21:25(b), but release 289 §2 / 313 §3 link clear is not LIVE. Zero golden holds, new reads, credits or gain. Queensland and NZ holds stand; Western Sydney remains with COORD-S1.
+
+STARTED 27 Dec 2026, 22:33 AEDT · restart · Check Flinders 080522M and prioritise current own-code intake gaps. Pin the Victoria Sydney cases for the post-cutover independent qualification.
