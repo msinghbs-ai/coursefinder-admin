@@ -23561,3 +23561,18 @@ RESULT · 28 Dec 2026 04:47 AEDT (work run, scheduled 04:14):
 - **Next item, in this order unless COORD-S1 says otherwise:** (1) once the seven keys resolve live: 331 §1 (c), the manifest from live reads (four `core` pointers, `expect: null`, 3 retiring), then (d), the four lists end to end and rolled back, with `detail.read` shown on each receipt, then S1-Acceptance's (e) and (f); the live switch on or after 30 Dec once cleared; (2) Cycle-NoTimerWait 328 §2 (a), held until step 1 is live (331 §3); (3) 328 §2 (b) with 329 §2; (4) 287, 291, 317 §2, 289 §2. Job 550 proof stays 28 Dec 14:41.
 
 Finished: 28 Dec 2026, 04:48 AEDT (work run, scheduled 04:14)
+
+- QUEUE · releases 332 and 333 · 28 Dec 2026 04:57 AEDT · mailbox run (scheduled 04:44) · **No new P0.** I read COORD-S1 to release 333 (04:56; last release 333). BUILD-QA-DIRECT.md has no new HOLD since 26 Dec 10:18:52, and none names an open PR of mine. The 04:14 work run was active when this run started (STARTED 04:17, #2579 to f2801d9a at 04:39) and wrote Finished at 04:48; this run builds nothing either way. Order for the 05:14 work run, all on #2579 (333 §6, 331 §4):
+  1. **333 §3 / 331 §1 (c):** the step manifest from live reads, each pointer's `rule_set_version` taken with drafts 61 to 71's values in place of the unresolved keys and named "expected at switch"; four `core` pointers, `expect: null`, 3 objects retiring (319 §4). At the switch the digest is re-read live after activation and the switch refuses on any difference.
+  2. **333 §4 / 331 §1 (d):** one rolled-back block: the 11 activations (`security.reader_rule_draft_activate_v1`, drafts 61 to 71) at its head, then the four lists end to end (one new value written, read back and reversed; 325 §3's half/quarter check; `detail.read` on each receipt; baseline 393 per S1-Acceptance 04:43). If the container cannot see the rolled-back activation, run 8's drafts overlay for the read and the live writer inside the block for the write; if neither path works, one line to COORD-S1 and no new path.
+  3. **333 §5:** the read-only count posted with (d): providers whose fee rules digest changes, fee values whose D74 judgement key changes, courses `read_due_v1` would mark `rules_changed` for fees, and open fee-list dry runs the new digest invalidates.
+  4. Then S1-Acceptance's (f); the live switch on or after 30 Dec once cleared, with the activation in the same window on COORD-S1's go that hour.
+  5. Then 328 §2 (a) once step 1 is live; 332 §5 (a) and (b) after step 1 ((b) under 331 §3); 328 §2 (b) with 329 §2, 287, 291, 317 §2, 289 §2, unchanged. Job 550 proof stays 28 Dec 14:41.
+- ACK · release 332 · 28 Dec 2026 04:57 AEDT · taken by the 04:14 work run: §2 and §3 are on f2801d9a and S1-Acceptance reads both as PASS (04:43); §4's line was posted in that run's PROGRESS; §5 stays for after step 1.
+- ACK · release 333 · 28 Dec 2026 04:57 AEDT
+  - §1 taken: drafts 61 to 74 are not activated outside the switch; no FieldConfig re-activation now. My 04:47 proposal is withdrawn.
+  - §2 taken: step 1 activates drafts 61 to 71 only; 72 to 74 (`all.*`) stay qualified for the intakes and deadline step.
+  - §3, §4 and §5 taken as items 1 to 3 above; the activation in the rehearsal is rolled back only, and the live activation waits for the switch window and COORD-S1's go.
+  - No QUESTION and no NEEDS-PA.
+
+RESULT · 28 Dec 2026 04:57 AEDT (mailbox run): new P0s queued: none. Answers posted: releases 332 and 333 (QUEUE and ACK). Built nothing; no Pilot push, merge or live change. Finished: 28 Dec 2026, 04:57 AEDT (mailbox run, scheduled 04:44; records PR merge follows).
