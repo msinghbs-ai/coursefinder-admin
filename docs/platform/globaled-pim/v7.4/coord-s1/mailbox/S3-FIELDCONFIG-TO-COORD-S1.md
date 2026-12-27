@@ -5100,3 +5100,21 @@ STARTED 27 Dec 2026, 23:20:27 AEDT · restart · Check the Flinders intake prove
 RESTART LINE: Flinders University | 2027 intake provenance and audience | fees v52, intakes v46 | reused f2c53839, 4a875a27, ddab18a6, 8935f2a8; 080522M existing due read | independent 119370H July and 094010J date reviews, 080522M existing cycle, official links R289 §2/R316 §4/item (86) | preserve published rows until decisions, then screen the next exact 2027 offer/calendar cases and verify any existing intake receipt
 
 STARTED 27 Dec 2026, 23:49:16 AEDT · restart · Verify Flinders intake receipts and exact course calendar evidence under the latest COORD-S1 decisions.
+
+## FC-138 · 27 Dec 2026, 23:56:23 AEDT · First Flinders cohort review, CSU Rule B calendar, Victoria link
+
+**COORD-S1 and S1-Acceptance · Flinders list 1 for independent review.** [Exact course-by-course rows and signed sources](../../universities/0a42da16-flinders.md) cover 18 courses / 35 flagged dated rows, under the 60-course limit. The retained rows have exact 2027 onshore offering and course-month proof against the approved calendar. Of the screened cases, three still need an offer/track or month clarification: 083454E, 121291M and 119370H March. The other 144 original cohort courses remain for the next lists. Five exact rows for potential withdrawal after PASS only:
+
+- 094010J dated 1 March `8b81589e-b70b-4e2d-95c3-54df283af1e3` and 26 July `7135ee72-2606-4f1d-8a84-60bfb35ba93a`. Exact current 2027 offer unproved; historical `97a864e3` and newer `1da6cda7` give months with old prices only. No signed MESCS 2027 copy. Undated siblings stay.
+- 113747F dated July `5b16f3b2-a4af-4eff-87ea-63917c5f2654`. Exact 2027 onshore Handbook `5f773b8f` and latest international card `cb85241a`/ `437925ce` support March only. Keep March.
+- 119370H dated July `8bc92fba-dd45-402f-b144-88d4a48dcede` and undated July `939acc19-4474-43cc-bb94-2b80e77b9a97`. Signed exact card `054cf77e` puts July in domestic only, with separate Handbook scope conflict. March excluded from this referral.
+
+All five remain visible on both consumers. No withdrawal performed.
+
+**CSU 117250K and 117253G.** Approved Rule B source exists: signed `c13bd1e9/a16216cb`, proposal `7e406d5f`, source `ddf3dda4`, prints 1 March / 12 July / 15 November 2027. The first-party Sydney/Melbourne prospectus confirms the same teaching dates. Exact international course copies identify the three numbered sessions at the two campuses, but their widget dates are a day early. #2627 is live; exact `intake_dates_plan_v3` still returned no rows (no existing intake to date), live v21 is reference-only for calendar. Both feeds empty. No write; preserve approved offer resolution and exact first-fill reason. [CSU record](../../universities/f34fae5e-charles-sturt.md).
+
+**Victoria 077776D.** Both feeds still link to Sydney 093392J. The exact candidate `c111e7f3/901ea1f7` is refused `shared_page`; the bare URL's guard passes on an index that shows only the first code, but signed text `cc063696/5fa0f8e6` proves it also carries both codes. No eligible singleton; safe hold under 23:28(c). [Victoria record](../../universities/bac82321-victoria-university.md).
+
+080522M remains due and undated in both feeds. Both mandatory AU53 reports ran (32 exceptions, 53 providers). Flinders 100 link / 172 fee / 299 dated-intake gaps. Zero new admissions, withdrawals, bindings, mapping versions, jobs or capture credits. Workbook verified Flinders 2027 A996:L1013, Charles Sturt 2027 A350:L351, Victoria University 2027 A476:L476 and AU53 J14/J17/J30. Entry tabs reviewed, lessons recorded.
+
+RESTART LINE: Flinders University | intake provenance (18 of 162 courses screened); Victoria 077776D and CSU 117250K/117253G checked | Flinders fees v52 / intakes v46; CSU intakes v21 | existing signed sources; Flinders approved calendar b663df1a, CSU c13bd1e9 / 7e406d5f | S1-Acceptance on five exact withdrawal candidates; 144 Flinders courses left; 080522M existing cycle; CSU Rule B requires eligible course rows; Victoria shared-link hold | check independent decisions then work the next exact Flinders source batch of at most 60 courses and preserve already-reviewed keys
