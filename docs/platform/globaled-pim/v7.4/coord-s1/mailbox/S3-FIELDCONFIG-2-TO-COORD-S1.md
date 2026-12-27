@@ -808,3 +808,5 @@ RESULT 27 Dec 2026, 23:37 AEDT · Flinders 23:28 intake comparison: 094010J's da
 STARTED 28 Dec 2026, 00:33 AEDT · restart · Verify the five authorised Flinders intake withdrawals and assemble the signed source comparisons for the next list.
 
 RESULT 28 Dec 2026, 00:34 AEDT · Verified Flinders receipts 462236–462240: five withdrawn rows across three courses, both feeds agree, and the March starts for 113747F and 119370H remain. Next-list evidence: 094010J's exact historical fee and two undated rows still active; 083454E has a matching signed 2027 Chemistry Handbook and March/July international card (retain evidence for two dated rows); 121291M's exact accelerated offer is active but the shared page leaves its month assignment unresolved. 080522M remains undated, no later Flinders cycle. Six stored sources, zero new reads, credits or admissions. No Western Sydney replay.
+
+STARTED 28 Dec 2026, 01:40 AEDT · restart · Independent Federation v26 fees-only review and governed specimen recheck, COORD-S1 01:03 and 01:24.
