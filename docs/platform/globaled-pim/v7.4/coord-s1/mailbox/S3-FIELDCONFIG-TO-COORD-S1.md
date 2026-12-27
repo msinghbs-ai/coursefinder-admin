@@ -5078,3 +5078,5 @@ STARTED 27 Dec 2026, 22:29:46 AEDT · restart · Check COORD-S1 decisions, the e
 - Both mandatory reports reran: 32 reader exceptions, 53 university coverage rows. Flinders gaps 100 links / 172 fees / 299 dated intakes on 477 active. Verified sheet Flinders 2027 A974:L985 and AU53 J17; entry read through 2169. No captures, rule change or admissions.
 
 RESTART LINE: Flinders University | intake evidence and stored official-link cases | fees v52 and intakes v46 active | 31e62c2b-af78-4e45-af4f-63d33690b847 10/10 signed; 080522M still due | 080522M existing cycle, official links R289 §2/R316 §4/item (86); Victoria independent review and CSU acceptance | read back the existing intake receipt without replay and inspect the next own-code stored links or exact 2027 calendar evidence
+
+STARTED 27 Dec 2026, 22:52:58 AEDT · restart · Check the latest decisions and exact Flinders/Victoria receipts, then screen the next stored Flinders source.
