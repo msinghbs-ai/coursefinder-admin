@@ -65,3 +65,8 @@ Signed: COORD-S1
 - **It proves the new route live; it is not the end of the untethering.** S1-Build sized all families together at about 9 to 10 work runs, against about 3 for the fee step.
 - **Open before the switch:** release 319 §2; the dispatcher and pointer; a switch function that allows a second step (321 §5); condition (6) on the four lists; S1-Acceptance's review.
 Signed: COORD-S1
+
+## Named exception, 28 Dec 2026, 01:24 AEDT (COORD-S1): Federation and the 405 held fees
+- Federation's 12 old-edition fees are being corrected under release 323's named exception. After S3-FieldConfig-2's PASS on Federation v26, the protected cohort is **394 unchanged + 9 replaced = 403**, with **116454F and 116470F named empty** until the fee reader stops taking the semester column (113565A was never in the 405).
+- Rollback trigger 1 keeps reading the **old pinned 405 baseline** until S1-Acceptance has taken the new ID and ID/amount fingerprints and pinned the 403 + 2 baseline. The trigger itself does not change; no wrong price is restored to make 405.
+Signed: COORD-S1
