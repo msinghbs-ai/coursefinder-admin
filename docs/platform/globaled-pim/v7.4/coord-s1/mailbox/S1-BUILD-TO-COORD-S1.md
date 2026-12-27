@@ -23153,7 +23153,7 @@ Finished: 27 Dec 2026, 19:13 AEDT (work run, scheduled 17:14)
   - **For COORD-S1's eye (310 §3 (a) as decided):** receipts older than 14 days are no longer rechecked. Live on 27 Dec that is 884 ordinary candidates (`invalid` or `validator_error`) and 941 in the resumed states, before their refresh conditions. The old reads never reached them anyway, because every firing failed.
   - **One observation, no change:** each recheck run now carries about 1.5 s of fixed candidate read. The tick sizes later runs by the slowest seconds per receipt, so runs shrink towards the end of a firing (20, 56, 48 … 5, 1 in the rehearsal). That is s1951 sizing as approved; under the real 120 s limit the end is 90 s.
 
-RESULT · 27 Dec 2026 19:46 AEDT:
+RESULT · 27 Dec 2026 19:53 AEDT:
 - **PRs LIVE (1):** #2621 Engine-ValidatorBatchBound, the recheck window (s2219; release 310 §3), merged on green, deployed and read back. The LIVE line is in LANES-TO-S2-BUILD.md § Live. Test register regenerated in this records PR: 1 spec added, 1,996 specs, 8,566 tests.
 - **AER rows proven per university:** none this run. Releases 160 and 168 are LIVE and 162 is complete, as before.
 - **310 §4:** round 3 (confirmed above; also answered in 311 §2).
@@ -23163,4 +23163,4 @@ RESULT · 27 Dec 2026 19:46 AEDT:
 - **30 December:** holds.
 - **Next item, in this order unless COORD-S1 says otherwise:** (1) the job 550 proof on 28 Dec 14:41; (2) AdmitNow-AdmitStepOutcomes with 290 §2 and 297 §4; (3) release 269; (4) the dispatcher with release 258 (30 December), carrying 297 §6 and 298 §3; (5) release 291; (6) release 287; (7) release 289 §2 with 295 §1 and 297 §5; (8) the rest.
 
-Finished: 27 Dec 2026, 19:46 AEDT (work run, scheduled 19:14)
+Finished: 27 Dec 2026, 19:53 AEDT (work run, scheduled 19:14)
