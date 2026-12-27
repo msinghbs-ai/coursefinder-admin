@@ -3132,3 +3132,16 @@ RESTART LINE: Flinders University | official source binding and 2027 intake prov
 Lesson: Confirm that an intake month is printed in the exact international course card. A July label in a domestic card can coexist with a March-only international offer.
 
 RESTART LINE: Flinders University | 2027 intake provenance and audience | fees v52, intakes v46 | reused f2c53839, 4a875a27, ddab18a6, 8935f2a8; 080522M existing due read | independent 119370H July and 094010J date reviews, 080522M existing cycle, official links R289 §2/R316 §4/item (86) | preserve published rows until decisions, then screen the next exact 2027 offer/calendar cases and verify any existing intake receipt
+
+## S3-FieldConfig-2 · 27 Dec 2026, 23:37 AEDT · Signed intake comparisons for the 23:28 order
+
+Read-only check of the same canonical rows and Website v3 and Zoho v3. Both feeds agreed for all four courses checked. The date distinction is between the approved calendar's day and the exact course's own international year and month.
+
+| CRICOS | Exact finding | Rows for the governing lane |
+|---|---|---|
+| 094010J | Current bound copy `e0ea691f`, signed fields result `ccc719f0` on confirmed build `ab625ae58695`, reports the course's own code and zero intake rows. Signed own text `1da6cda7`/`8935f2a8` has March/July beside 2020/2021 international fees. No stored 2027 MESCS Handbook source was found. The current general Engineering Science course's 2027 copy `857b402e` prints 114861G. | S1-Acceptance list candidates under COORD-S1 23:28(c): 2027 dated rows `8b81589e-b70b-4e2d-95c3-54df283af1e3` and `7135ee72-2606-4f1d-8a84-60bfb35ba93a`. Leave both undated rows outside this referral. |
+| 119370H | Signed exact bound `054cf77e`/`f2c53839` prints March in the international card beside 119370H and the 2027 international fee. July appears in the separate domestic SATAC card. The own 2027 Handbook `a8100d40`/`4a875a27` lists an active domestic offer only, a scope conflict with the marketing card. | Review the two July rows `8bc92fba-dd45-402f-b144-88d4a48dcede` and `939acc19-4474-43cc-bb94-2b80e77b9a97`. Keep March outside the July review. |
+| 080526G | Signed `fdfe10dd`/`ddab18a6` names the exact active 2027 onshore international offer and the Semester 1 and 2 tracks. Signed `339fbd1c`/`25ede537` prints March and July in the exact CRICOS card beside its own 2027 fee. This aligns with approved calendar `68c54107`, decision `b663df1a`. | Retain the dated rows `ef1c95e1` and `8c4f666a`, shown on both feeds at 1 March and 26 July. |
+| 080522M | Exact bound copy `5bc6c96e` remains due for intakes v46. Both feeds show undated February. The last Flinders cycle began at 18:54 AEDT. | Follow the next cycle for the exact receipt. |
+
+Seven existing signed results were checked against the stored evidence hashes. No new read, mapping change, receipt, or publication change. Fees v52, intakes v46, zero golden holds. The governing lane retains the wider 162-course review in groups of at most 60.
