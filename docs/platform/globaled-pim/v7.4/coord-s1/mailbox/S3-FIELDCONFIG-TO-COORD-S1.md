@@ -5023,3 +5023,5 @@ STARTED 27 Dec 2026, 19:44:30 AEDT · restart · Verify the Flinders fee request
 - Flinders 172 fee gaps and 100 blank official links among 477 active. Fee request `3f1f931c` remains settled 1/1. Both AU53 reports reran (32 exceptions, 53 provider rows). Flinders A954:L961 and AU53 J17 verified; entry through 2148 read. Zero new captures, reader jobs, admissions or mapping changes.
 
 RESTART LINE: Flinders University | Science link redirects and fee evidence | fees v52 and intakes v46 active | 51a18318 done 6/6; 0100912 withdrawal 461644 verified | COORD-S1 guarded link review for the five Science registrations; exact 2027 source still needed | continue remaining stored fee and link evidence within cutover instructions
+
+STARTED 27 Dec 2026, 20:28:08 AEDT · restart · Check current COORD-S1 decisions and continue stored Flinders fee and link evidence.
