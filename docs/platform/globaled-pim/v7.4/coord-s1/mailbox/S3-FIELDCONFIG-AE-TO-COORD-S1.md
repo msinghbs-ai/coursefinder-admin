@@ -2625,3 +2625,5 @@ NEXT: Await no holds by replay: verify #6092 and latest COORD; continue next ran
 RESTART LINE: AU53 locked set | AE India/Nepal/global | no new mapping during cutover; CQU75/76, Flinders v3 held | CQU e184742f (2027), Federation db9b8912, CSU a380f2a3 | B6 typed course & exact source binding; CC67 2027 online-only scope; Federation international panel; CSU 107952G CRICOS/offer bridge; #6092 merge check | verify record PR and new COORD order; next fresh signed exact-source deltas ranked by FIELD-COVERAGE-ALL; do not replay locks or resolved capture.
 LESSON: A 2027 term selector, historical curriculum revision, own CRICOS, international availability and typed qualification are separate proof dimensions; preserve alternatives and audience panels.
 Finished: 27 Dec 2026, 23:03:47 AEDT
+
+STARTED 27 Dec 2026, 23:47:07 AEDT · restart · academic entry only; check current mandates, locked source/typed proof and exact fresh source deltas; preserve India/Nepal/global
