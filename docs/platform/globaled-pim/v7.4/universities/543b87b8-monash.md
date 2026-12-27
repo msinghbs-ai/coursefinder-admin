@@ -1058,3 +1058,10 @@ Lesson: Old coursefinder URLs may expose a domestic generic faculty admission cl
 ### 27 Dec 2026, 10:05:07 AEDT · S3-FieldConfig-AE · release286 §4 first-use receipt
 - 110790E exact 30636a1e-6451-488e-83c5-27c54e1ff9cc receipt 460264 active→inactive / current inactive. 70% coursework progression into research component, not initial course entry. 530 active/193 broad gaps. A1884:L1884 and G7 exact readback; existing Monash main tab has different layout, no arbitrary L6 edit. No AE mutation/replay or replacement. Lesson: distinguish admission threshold from internal progression.
 
+### 28 Dec 2026, 10:40 AEDT · S3-FIELDCONFIG-2 · Current official-link preview
+
+Monash remains claimed. Scope is 528 active international courses, with 401 official links, 335 international 2027 fees and 306 dated starts. Fees and intakes v32 remain live. Golden holds 0 → 0, five clear.
+
+The governed re-find report returned 4 would-rebind, 1 conflict and 130 without a proved page in its scan. The 2027 handbook previews for M8001/105415D (copy `7dc14f35`, SHA `ab46eb128566cdc99b109217980e0bf137342f0658f519a6976b81de4a6a72d2`) and L7001/110785B (copy `af82ff25`, SHA `0b6d451c4730ee20b02d7768b56811b777cf6406fbc2c22fb742296afd8cb5c2`) passed the exact own-code page check. Signed text job `feb59120` and fields job `de4ae66a` agree with each copy's hash. Both current-build fields results have `international_view=false`, and the signed text did not establish an international admissions section. The older marketing copies with `international_view=true` lack the own CRICOS. Preserve the selected evidence and both link gaps pending a source that proves the correct view and own identity together.
+
+The other report suggestions were a search page (082334K), an inbound financial-information page and a shared-page code conflict. None is a proved course page for the target registration. No apply, catalogue change, new read, capture or credits. No settled no-source outcomes.
