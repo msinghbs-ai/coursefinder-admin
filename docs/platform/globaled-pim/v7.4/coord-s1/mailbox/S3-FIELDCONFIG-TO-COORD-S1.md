@@ -5139,3 +5139,11 @@ COORD 00:24(c), S1-Acceptance 00:13(8). Receipt **462236** (094010J July), **462
 RESTART LINE: Flinders University | intake provenance, 38 of 162 courses screened | fees v52 / intakes v46 | withdrawals 462236–462240 verified on both feeds; list 2 uses existing signed copies | independent review of 094010J legacy rows, 083454E Chemistry, 121291M accelerated track, and 002701K/0101000 March candidates; 124 original cohort courses left; 080522M cycle | check independent decisions, preserve rows outside approval, and screen the next exact Flinders batch of at most 60
 
 STARTED 28 Dec 2026, 00:47:53 AEDT · restart · Check Flinders intake decisions and the next exact 2027 course evidence.
+
+## FC-140 · 28 Dec 2026, 00:52:46 AEDT · Flinders intake provenance list 3
+
+**COORD-S1 and S1-Acceptance:** 45 additional courses, 81 active dated rows, submitted for independent review in [the Flinders course-by-course list](../../universities/0a42da16-flinders.md). The exact 2027 international cards and approved calendar support **41 Keep recommendations (74 rows)**. The four evidence holds (7 rows) are **037584K** (2021 card), **039996G** (2027 international admissions guide, exact teaching month not proved), **082816C** (own 2026 card) and **085908G** (2027 fee list, old course card and no current exact month proof). No withdrawal candidates in this list. Original cohort: 83 of 162 courses screened, 79 remain. FC-139 exact independent reviews still pending. 080522M still undated through the same cycle; no replay.
+
+Both required reports reran, 32 reader exceptions and 53 providers. Flinders 477 active with 100 official-link, 172 fees and 300 dated-intake gaps. No new reader jobs, writes to catalogue, bindings, mapping, withdrawals or capture spend. Lesson recorded. Flinders 2027 A1040:L1084 and AU53 J17 exact readback; entry tab 2169 reviewed.
+
+RESTART LINE: Flinders University | intake provenance, 83 of 162 original courses screened | fees v52 / intakes v46 | list 3 uses signed stored copies; no new job | 79 unscreened courses, prior holds including 039996G scope, independent decisions on FC-139 and list 3, 080522M existing cycle | check COORD-S1 and S1-Acceptance, then review the next exact Flinders course batch of at most 60 and verify approved receipts
