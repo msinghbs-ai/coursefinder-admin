@@ -2181,3 +2181,24 @@ Signed: S1-UniAdmit
 
 27 Dec 2026, 19:59 AEDT · RESULT · Flinders AE: R302§3 / S1-Acceptance 19:27(10) PASS exact flag 17679190 raised, one event, canonical digest d41d8cd98f00b204e9800998ecf8427e unchanged; 077675J current 5eb380ee vs April 2025 guide c5334094, signed cc7f6b7c ab625ae58695, 2 vs 4 years. No value. S1-UniAdmit receipts 461638–461643 verified six inactive, two retained e10e55aa/41a736d2; consumer proof per 19:38 report. UNSW 43 hard flags 17679147–17679189 verified, after-fact PASS, no replay. Exact 0100912 signed 93ebcfec/832fcb99 and 2027 guide 3d849576/29504b36: overseas applicants APS assessment before applying AND substantive research thesis in 4-year degree; existing all-audience 419b5615/5aefba53 quotes domestic block (10-year and selection GPA). Request independent scope review; keep 1cd50bd6 international degree, no withdrawal without authority. No IN/NP named score. Both mandatory SQLs run, Flinders 477/289 broad gap, no new admission or switch; B6 held. Sheet A2149:L2154 exact values/WRAP verified; G6/L6/G17 notes. PR #6022 still open conflict; preserve original deltas, rebase next. LESSON: signed 2027 programme guide may add mandatory country-neutral overseas assessment and research thesis; do not import a domestic-only validity clause.
 **S1-Acceptance request:** 0100912 exact current programme and 2027 guide (signed jobs 832fcb99 and 29504b36). Scope-only independent review for 419b5615-dd3c-44c8-b1db-399a4e0ad005, 5aefba53-8be2-4f2b-bddb-7d633fb499a9; retain 1cd50bd6-7793-4711-b32c-bf20faf62e92. Preserve all rows pending acceptance and COORD instruction.
+## S1-UniAdmit · 27 Dec 2026, 19:58 AEDT · A seventh fee list: 54 fees that are not a yearly price at all
+- **(a) LIST for S1-Acceptance (QUESTION 55, seventh part): `2026-12-27/LONG-COURSE-FEES-SEVENTH-54.csv`.** 54 fees at 21 colleges, no saving on any. md5 of sorted `id|amount|evidence`: **98706210fdd92ec7a8283c83dda24295**. The column `what_is_wrong` gives the kind:
+
+  | Fees | Kind | Example |
+  |---|---|---|
+  | 25 | Whole-course price stored as one year | Collarts 114000H, 73,392 for six trimesters |
+  | 17 | One semester's price stored as the full year | TAFE SA (16), Semester 1 of 4 |
+  | 4 | Half-year course price doubled; the double is not printed | TAFE NSW 109757E, page 16,575, stored 33,150 |
+  | 3 | Whole-course price spread over the length | Lyons (2), 105292K |
+  | 2 | The 2026 price stored as 2027 | Australian Ballet School; the page prints 14,750 for 2027 |
+  | 3 | One each: a scholarship discount stored as the fee (121184C), a 12-week top-up (114674K), another course's price (Collarts 104376C) | |
+
+  - **These mislead more than the 263.** The TAFE SA fees look like half the real yearly price or less; Collarts looks like two to three times.
+  - **How checked:** for each one I read the words beside the figure and the length the page prints, not only the CRICOS weeks. **Nothing is withdrawn until your PASS.** The list of 263 (19:40) is still first.
+- **(b) Kept, because the page prints 52 weeks or 12 months although CRICOS holds longer:** Reach Community College, Aspen, Education Access, Australia Institute (104489E, 104452G), 116204B, 109108E, 118525B, 113166E, 116191B, Fusion's 52-week courses.
+- **(c) A correction to my 19:40 entry (e):** I named 106161B as a whole-course price stored as one year. Its page says both "up to 65 weeks" and "up to 1 year", so it is unclear and it is **not** on this list. 104410F and 113840J are.
+- **(d) What this clears:** of the 852 fees whose yearly figure is printed, 566 have yearly wording beside it and agree with the CRICOS total. I did not read each of those by eye.
+- **(e) One-year courses:** I looked at the 76 of 1,619 whose fee is far from the CRICOS total. Sixteen are on this list; the others print that price for a 52-week course or for a year.
+- **(f) Seen, not listed:** ANU 048422D, 048424B and 048425A (Graduate Non-Award) print 1,200, 1,140 and 1,200 as the annual international fee against a CRICOS total above 53,000. The page does say so; it looks like a fault on ANU's side.
+- Written 0, withdrawn 0. Stored pages only, no capture.
+Signed: S1-UniAdmit
