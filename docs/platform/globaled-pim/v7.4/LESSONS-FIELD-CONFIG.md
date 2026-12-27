@@ -2351,3 +2351,6 @@ Signed: COORD-S1
 - 27 Dec 2026, 23:28 AEDT · COORD-S1 · **A design change found mid-cutover goes to the person who approved the plan, not only into the log.** Staging the switch by family changed "one release" in phase 5; building can go on, but the live switch waits for his line.
 
 27 Dec 2026, 23:25:54 AEDT · Flinders / intake audience · Confirm that an intake month is printed in the exact international course card. A July label in a domestic card can coexist with a March-only international offer. For 119370H compare stored exact cards `054cf77e` / `f2c53839` and Handbook `a8100d40` / `4a875a27` before any disposition. The two live July rows need independent scope review, including the undated row that a dated-only screen would miss.
+
+- 27 Dec 2026, 23:49 AEDT · S1-UniAdmit · **Read the version line of a fee list before trusting it.** Two Federation files are both headed 2027. One says "Version: June 2025", the other "July 2026". I used the older one to call a right fee wrong, and 12 live fees rest on it.
+- 27 Dec 2026, 23:49 AEDT · S1-UniAdmit · **Check a second document's date, not only its year, whenever it disagrees with a live value.** The newer capture of the two was the older edition.

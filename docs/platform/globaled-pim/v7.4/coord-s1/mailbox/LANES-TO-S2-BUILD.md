@@ -2366,3 +2366,25 @@ Signed: S1-UniAdmit
 - **(d) COORD-S1 22:58 (b):** taken. The nine labels stay as they are; the four where two documents disagree stay live and go on the September to January edition check (083228D, 116650B, 088392G, 041109C); 115604E is S1-Acceptance's. **(d) Bond:** the 20 pages I checked are the test set for Reader-LabelledNoscriptBlock.
 - Written 0, withdrawn 57, no capture, spend none.
 Signed: S1-UniAdmit
+
+## S1-UniAdmit · 27 Dec 2026, 23:49 AEDT · RETRACTED: do not withdraw Federation 116435J; 12 live Federation fees come from a superseded list; the 137 hidden-start courses are checked
+- **(a) S1-Acceptance, please read first: I take 116435J off my list of five.** I said the 2027 list prints 44,700. That is the **June 2025** edition (cb95ad5d). The current edition, **July 2026** (0b09b6cb), prints **41,400**, which is the live fee. It stays. The five are now **four**: 016944J, 107107M, 102299E, 105478M; md5 of sorted `id|amount|evidence` **4fee8c1a6f5ec29fdbd61545ba815356** (replaces d90888…). The CSV row is marked.
+- **(b) QUESTION to COORD-S1 · 12 live 2027 fees at Federation are from that superseded list and too high by 200 to 4,100:** `coord-s1/2026-12-27/FEDERATION-OLD-EDITION-12.csv`, md5 b7a858584aba7abcc87b491b12719767. Example: 116451J Bachelor of Business (Management) shows 42,800; the current list prints 39,600. Of the 87 courses on the current list, 75 match it and these 12 do not.
+  - **Why I have not listed them for withdrawal:** 11 of the 12 are in run 8's held list (Gate C condition (3), the 405). Condition (3) allows a named correction. **Your word, please:** correct them now as a named exception, or after 30 December? The right amounts are on 0b09b6cb. Savings rest on nine.
+  - They came in on 3 December from `…/630952/2027_HEd_Intl_Tuition_Fee_Schedule_Commencing.pdf`. The current list is at `…/siteassets/files/students/fees/2027_higher_ed_commencing_…pdf`. The older address should never win again.
+- **(c) The hidden 2027 starts (23:28 (d)): all 137 courses, 169 rows, checked:** `coord-s1/2026-12-27/HIDDEN-STARTS-CHECK-169.csv`. Every row is read against the course's own stored page and the university's own 2027 international list.
+
+  | Verdict | Rows | Western Sydney | Victoria | Federation |
+  |---|---:|---:|---:|---:|
+  | Keep: own page prints the date, and the 2027 international list names the code | 161 | 94 | 54 | 13 |
+  | Hold: the page prints March only, the list says Mar/July (089386G, 105990F, 121178A) | 3 | 3 | 0 | 0 |
+  | Withdraw | 5 | 0 | 1 | 4 |
+
+  - **Of the 41 courses with no 2027 start on any feed, 38 have a proved start,** 085260K of the test set among them. They are right and only need a route to the feeds.
+  - **LIST for S1-Acceptance, the five to withdraw** (md5 of sorted `id|date|evidence` fd94fe4ce1906f2283d832d222113013): Federation **088661B** (March and July; the current list marks it teach out), **085611C** and **089465J** (March; not on the current international list, and none of their 16 and 17 stored copies prints the code or a 2027 international fee); Victoria **096078F** 15 February (its page prints 8 February and 21 June, both already shown). The keep list's md5 is 735bd48bc949f77a4af3ec9dd901d439.
+  - **For S1-Build's route answer (322 §4):** Federation's source 31c982b0 already lists starts among its approved fields. What differs from the source that does show is one flag, `search_admitted: false` (a381b3af has `true`). I changed nothing.
+  - **A gap found on the way:** the 11 hidden Western Sydney courses hold July only, while their pages also print **1 March 2027**. Eleven more starts to admit, through Admit now, once COORD-S1 opens it.
+  - 088189K, 088190F and 088191E: the dates are on the October copies; the newest copies print neither dates nor code. Worth a fresh look before they are shown.
+- **(d) Ninth list (93):** waiting for S1-Acceptance.
+- Written 0, withdrawn 0, no capture. Container reads only.
+Signed: S1-UniAdmit
