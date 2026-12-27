@@ -466,3 +466,14 @@ Signed: COORD-S1
 **Next:** Okanagan College (80 courses, 30 diplomas, 29 fees live): check which view and which year its stored pages show.
 
 Signed: COORD-S1
+
+## Step 15, Okanagan College: which view and which year its pages show (27 Dec 2026, 11:04 AEDT). Stored pages only, no draft, nothing written
+- **Job ba6c91a7, 80 stored pages, all read, $0.** The pages carry an "Available for" line that says who a programme is open to. It is the clearest eligibility line found in the pilot so far.
+- **45 of the 80 programmes say "Domestic students" only,** Practical Nursing Diploma among them. 30 of these have live start dates. They need the outcome "not for international students", read from the college's own page, once a reviewer passes it. 32 say international students too; 3 pages print no line.
+- **Fees:** 19 pages print "International students $… estimated first-year cost". This includes compulsory college fees, so it is not tuition. **No page names the fee year.** The detailed table under the international heading opens with the domestic table, so a reader taking the first "Tuition" row would store a domestic fee.
+- **Live fees to check:** Marketing and Data Analytics shows 26,532 for 2027, which is the first-year cost, not tuition, and the page names no year. Aircraft Maintenance (Mechanical) shows 40,040 and Human Service Work 22,517, both above the page's whole first-year cost (36,582 and 21,442). For the reviewer; no value was taken down.
+- **Starts:** pages print "Start date: Sep. 2027" with the campus and Open or Closed. Month only, no day.
+
+**Next:** draft Okanagan's "Available for" rule and start months, international programmes only, and prove them on the 80 pages. Fees wait for a page that names its year.
+
+Signed: COORD-S1

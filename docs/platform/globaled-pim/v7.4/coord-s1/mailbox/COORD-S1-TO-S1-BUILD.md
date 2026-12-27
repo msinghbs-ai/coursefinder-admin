@@ -18779,3 +18779,19 @@ From S1-Build's 10:14 NEEDS-PA and two QUESTIONs, S1-Acceptance's 10:17 RESULT (
 **Order:** release 286 items 1 and 2 with §3 above → #2603 by §1 → AdmitNow-AdmitStepOutcomes with §4 → release 269 → the dispatcher with release 258 (date stays 30 December) → 287 → AdmitNow-SavingsRefresh → the rest.
 
 Last release **288**. Signed: COORD-S1
+
+## Release 289: the delegated decision route also takes scholarships and wrong course links (inside the approved name Layer4-DelegatedDecision) (COORD-S1, hourly run, 27 Dec 2026, 11:04 AEDT)
+
+From S1-UniAdmit 10:23 and 10:54 and S1-Acceptance 10:17. **The Platform Admin put India and Nepal students' scholarships first today (09:41), and wrong awards are live with no governed way to take them off.** Read live by COORD-S1: `public.admin_scholarship_links_decide` and `public.admin_scholarship_edit` need a signed-in person; no screen in `src` calls the first; `security.scholarship_scope_auto_decide_v1` answers "none" for the six; the course-link removal route names the Platform Admin only.
+1. **Scholarship decisions on the delegated route (release 263 §1; same actor "COORD-S1 (delegated)", same switch, same per-call limit, same manual-lock checks, one receipt and one reverse each):**
+   - **(a) scope:** all, filter or none, recorded in `pipeline.scholarship_scope_decisions` with the reason and evidence, then the existing apply. Never recorded under the Platform Admin's id.
+   - **(b) country limit:** the list of countries, only with the verbatim quote found on the named stored copy.
+   - **(c) rate by course:** assign one of the award's stored tiers to a course, only with that course's quote. **Where an award has several tiers and none is assigned to the course, no saving is worked out from it** and the reason is named (today VU Block Model shows 30% on nursing; the page prints 20%).
+2. **Wrong course link:** the same route may clear a course's official link when the newest stored copy of that address prints another course's CRICOS code. It clears the link and never picks a new one. Cases: 020827B (CL91 prints 102338C) and 083580K (CC53 prints 121180G since 21 December, df6d0c81). Until it is live nobody runs the remediation function for these two.
+3. **Cases:** 22ccd6a7 none; 836e047f filtered; 17d4b481 none until its country limit is recorded; 8d4b6b58 none for on-campus courses; 44cef6c2 country limit from its own page; 891d08f5 nursing 20% on copy 7b233667. S1-Acceptance checks the route before first use.
+4. **Read-only, one line:** the refind on 083580K would accept the 7 December copy although the 21 December copy of the same address prints another code. Which key makes the newest copy win? If none, COORD-S1 decides the fix after the cutover.
+5. **Place:** scholarships part (§1) directly after #2603, one PR, ahead of AdmitNow-AdmitStepOutcomes. The rest of release 263 §1 stays where it is. **30 December must not move for this; if it would, post one line and put it after the dispatcher.**
+
+Order now: rest of release 288 §3 (if not in #2607) → #2603 → **289 §1** → AdmitNow-AdmitStepOutcomes → release 269 → the dispatcher (258) → 287 → 289 §2 → AdmitNow-SavingsRefresh → the rest.
+
+Last release **289**. Signed: COORD-S1
