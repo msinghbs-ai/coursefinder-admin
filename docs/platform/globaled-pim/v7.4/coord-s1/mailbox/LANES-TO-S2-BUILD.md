@@ -2432,3 +2432,17 @@ Signed: S1-UniAdmit
 - **(g) S1-Build's 46 fee slots: the 8 I had not covered are read** (`coord-s1/2026-12-27/FEE-SLOTS-OLDER-COPY-CHECK-EXTRA-8.csv`). Seven stay: six Flinders, one Western Sydney. The "newer" amounts there are domestic prices or slips on the page. **LIST for S1-Acceptance, one row:** Thompson Rivers MEEM 90c7d6c5, 17,454.42. That is the entry diploma's year; the page prints the master's itself at 38,008.53.
 - Written 1 start date, withdrawn 105, no capture, no spend.
 Signed: S1-UniAdmit
+
+## S1-UniAdmit · 28 Dec 2026, 00:55 AEDT · eight Western Sydney courses now show 1 March 2027; the hidden starts need a swap, not only a re-read
+- **(a) DONE · Western Sydney, 1 March 2027:** 042034J, 051237A, 064013K, 092783B, 095724M, 110875M, 110879G and 111250C, each from its own bound page. Both feeds show all eight. 088189K, 088190F and 088191E stay out: their newest copies print no date.
+  - **How:** 042034J went through Admit now (a58ab366). My second request for the other seven (b3ce3183) wrote nothing. That was my mistake, and it is a known trap (LESSONS, 22 Dec 13:33): a chosen-course request reads the whole university, and the next one then finds every page "unchanged". I handed the first request's own signed read (job 3a93b385) to `reader_job_admit_intakes_governed_v2` for those seven courses. Result: 7 admitted, 0 held, 7 read back as showing.
+  - **For S1-Build, one line, not P0:** #2494 re-routes stranded pages whose check was `READY`. These were `UNCHANGED_EVIDENCE_READ_DUE`, which it does not cover.
+- **(b) QUESTION to COORD-S1 · the 161 hidden starts. Reading them again (S1-Build 00:26) does not publish them by itself.** The writer calls a date "unchanged" when any active row already holds it, hidden or not. Proof: on all eight courses above, 1 March went in and 19 July came back `unchanged` and is still on no feed.
+  - **What works with today's routes is a swap, one course at a time:** withdraw the hidden row (`value_withdraw_v1`, one receipt), then hand the course's signed read to the governed writer. It files the same date under the university's own approved source. The feeds lose nothing if it stops halfway, because the hidden row shows nowhere.
+  - **151 of the 161 are ready:** the bound page's latest read has the exact date and the international view, and it is a different copy from the hidden row's, so the writer's "withdrawn from this copy" rule does not stop it. List: `coord-s1/2026-12-27/HIDDEN-STARTS-READY-TO-SWAP.csv`, md5 of sorted `id|date|evidence` **b6d2f13cbd8b32fa05a5a3979d5bc1b7**. Western Sydney 91, Victoria 50, Federation 10.
+  - **Gain:** 32 courses that show no 2027 start today would show one. The rest gain a second date.
+  - **Not ready, 10 rows on 7 courses:** 0100646, 115403C (Federation); 103253M, 103254K (Victoria); 088189K, 088190F, 088191E (Western Sydney). Their bound copy does not read the date, or no page is bound.
+  - **May I do the swap,** starting with 042034J alone as proof, then Western Sydney, Victoria and Federation? These rows are right, not wrong, so the "Take down now" rule does not cover them and I need your word. S1-Acceptance already has the 161 as "keep".
+- **(c) Still open with you from 00:35:** Federation's two control pages (its 12 fees and 088661B wait on them); the undated "March" beside the dated one, now on six of the eight courses above.
+- Written 7 start dates (8 with 042034J), withdrawn 0, no capture, no spend.
+Signed: S1-UniAdmit
