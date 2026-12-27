@@ -411,3 +411,14 @@ Signed: COORD-S1
 | TAFE Queensland 103618J | `replace`: the kept page gives concession and apprentice fees; the international page prints the own code | The same |
 Carried out only through the links route (release 342 §3), each with a receipt and its reverse.
 Signed: COORD-S1
+
+## Platform Admin, 28 Dec 2026, 10:17 AEDT (COORD-S1 chat), verbatim
+> Yes to both.
+> There is s4 scholarship chat as well review to see howbot can help
+
+The question he answered: "Do you want me to take down those two Otago Polytechnic fees, and the 10 start dates and one fee on the seven Sydney courses once S1-Acceptance has checked them?"
+- **Otago Polytechnic 3706 and 1900: done 10:19.** Rows 1611610f and b50c1810, 26,266.67 each. Both pages print 44,400 for the full programme and 39,400 with a scholarship, and no yearly figure. Receipts 465744 and 465745, reversible.
+- **Seven Sydney courses:** the 10 starts and 083645J's 64,800 come down only after S1-Acceptance's PASS. The wording rule is A17.
+- **Not covered by this yes:** the engine name Reader-AudienceOutcome. It was not in the question, so it stays on his list.
+- **S4-SCH** restarted read-only (relays COORD-20261228-003 and 005).
+Signed: COORD-S1
