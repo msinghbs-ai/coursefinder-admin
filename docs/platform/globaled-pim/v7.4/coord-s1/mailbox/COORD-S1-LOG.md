@@ -5162,3 +5162,6 @@ Finished: 28 Dec 2026, 02:24:09 AEDT · COORD-S1 hourly run. No release (no S1-B
 
 - **28 Dec 2026, 02:38 AEDT · COORD-S1, Platform Admin chat (his 02:35 question on speed).** Measured each part (WHERE-THE-TIME-GOES.md). Release **328**: Cycle-NoTimerWait. Lanes: first free independent reviewer takes a draft and finishes the step on a PASS. Values written or withdrawn: 0. Settings changed: none.
 Signed: COORD-S1
+
+- **28 Dec 2026, 02:55 AEDT · COORD-S1, Platform Admin chat (his 02:47 question on points 2 and 3).** Measured where values stop (WHERE-THE-TIME-GOES.md, parts 2 and 3): the page link is the main loss, not the settings. Release **329**. Federation v27: job b0a4e05a, 54 of 54, answers the 5-row gate. Links lead of 227 to S1-UniAdmit. Values written or withdrawn: 0.
+Signed: COORD-S1

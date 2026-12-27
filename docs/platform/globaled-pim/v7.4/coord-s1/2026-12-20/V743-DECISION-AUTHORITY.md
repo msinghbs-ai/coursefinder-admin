@@ -325,3 +325,7 @@ Signed: COORD-S1
 ## Engine PR name approved by COORD-S1 under item 2 (28 Dec 2026, 02:38 AEDT)
 - **Cycle-NoTimerWait:** a university run no longer waits for the next 5-minute and 2-minute timer between its steps. General engine fix; no screen, frozen API, deletion, privacy or security change; every check stays. Sent as release 328, after the Platform Admin's question of 28 Dec, 02:35.
 Signed: COORD-S1
+
+## Engine PR name approved by COORD-S1 under item 2 (28 Dec 2026, 02:55 AEDT)
+- **Cycle-AskedCoursesOnly:** a request for named courses plans, reads and evaluates those courses only, and a whole-university request skips a value that is already proved and unchanged. General engine fix; no screen, frozen API, deletion, privacy or security change; every check on a written value stays. Sent as release 329, for after step 1 of the cutover.
+Signed: COORD-S1
