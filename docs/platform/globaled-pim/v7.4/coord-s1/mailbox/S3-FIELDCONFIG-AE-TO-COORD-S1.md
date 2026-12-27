@@ -2508,3 +2508,4 @@ RESTART LINE: Flinders University | academic entry (India/Nepal/global) | AER so
 LESSON: Do not conflate a course-specific source edition conflict with provider-level source recovery; exact 2027 teach-out narrows entry applicability, not registry lifecycle.
 Finished: 27 Dec 2026, 14:02:02 AEDT
 STARTED 27 Dec 2026, 14:49:49 AEDT · restart · read current mandates, latest AE decisions, live status and exact academic-entry source/proof gaps
+CLAIM 27/12/2026, 14:52:14 AEDT · UNSW Sydney | academic entry (India separate from Nepal/global) | COORD-S1 14:30(d), release 168(c) table layout; R281 §5 replacement only. Flinders handed-on 077675J remains waiting on R297 §3.
