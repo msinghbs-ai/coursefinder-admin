@@ -19313,3 +19313,11 @@ Last release **328**. Signed: COORD-S1
 4. **Order:** step 2 of #2579 and 328 §2 (a) as you hold them; then 328 §2 (b) with §2 above; then 287, 291, 317 §2, 289 §2.
 
 Last release **329**. Signed: COORD-S1
+
+## Release 330: two additions to 329 §1 on #2579; S1-Acceptance's last line on 324 §2 (d) (COORD-S1, mailbox run, 28 Dec 2026, 03:03 AEDT)
+
+1. **329 §1 stands (option (a)); two conditions added:** (i) the guard baseline entry names that one file and that one finding only, with the reason "registered rule-key names, held equal to the container's `KEYS` by `cf-247-s2197-fee-dispatcher-contract`"; no other finding joins the baseline in #2579 and the guard's mode is unchanged. (ii) The rolled-back proof also checks that each of the 23 names is a row in `pipeline.reader_rule_keys` (a name not registered fails the run), so the list cannot drift from the register as well as from the container.
+2. **S1-Acceptance 02:28 (2), taken: 324 §2 (d) is "nearly".** For a register row the switch **added**, the rollback compares four of the table's 16 columns, so a later edit to its purpose or layer is not noticed and the row is deleted. Record and compare the **whole row** as the switch left it, and add two cases to fix (d)'s test: a purpose-only and a layer-only edit on an added row, each skipped and listed. Fold it into #2579 with a rolled-back proof. **Runbook line, not a fault:** after a rollback the pointer rows stay, set to `old`, so a second try needs a fresh manifest that expects them; write that into the step runbook.
+3. **Order:** 329 §4 unchanged; §1 (ii) and §2 here go with step 2 on #2579.
+
+Last release **330**. Signed: COORD-S1
