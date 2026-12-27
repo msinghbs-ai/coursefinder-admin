@@ -2429,3 +2429,13 @@ Finished: 28 Dec 2026, 01:00:47 AEDT
 
 
 STARTED 28 Dec 2026, 01:49:31 AEDT · restart · English lane: check current COORD/Acceptance directions, continue exact-source course and English reader proofs from restart checkpoint.
+
+
+## 28 Dec 2026, 01:57:49 AEDT · EN restart result · Flinders English
+Read all restart mandates and register. READER-STATUS 32 basic exceptions; EN projection 52 off, 1 older (CSU v7), 0 current. FIELD-COVERAGE-ALL 53 / 11,181 active / 10,024 covered / 1,157 EN gaps. Flinders 423/477, 54 gaps, 152 OET active identical sorted pipe UUID digest 1905ebc45b7a1a4f810389a5a64a9830. COORD 01:24(g) and Acceptance 01:21(5) after-fact PASS earlier 36 English receipts, digest reproduced, 13 sampled courses on both consumers no withdrawn value; no new withdrawals here. Six CSU professional cases explicitly remain held. Alternate URL signed inventory 19 raw, 18 excluding cross-mention 113748E; six previously held exact signed Handbook scopes reconciled, 082818A teach-out 2026, 105119A mixed active/teach-out campus, 111468G/111469F/111470B/111472M near named OET area, exact job ddab18a6. No new qualified positive or negative. No new signed source since last restart; no repeat job/capture or credit. University record f65b6c1277db and count correction bc9fba2eb253; lessons de91b2e0f809; Sheet Flinders 2027 L12, Field Configuration AU53 H17 value and format verified. No activation/admission, route still held. Global AU difference 38 gaps from prior 1,119, attribution not assumed.
+
+RESULT: Flinders University, English: independent after-fact PASS for previous 36 withdrawals (462247–462282); exact alternate signed job ddab18a6-f5d3-4672-aa84-06a448aea505 reused (six existing scope holds); no new draft, activation or Admit now gain; 423/477, 54 gaps.
+NEXT: Flinders University · English · continue unresolved exact course/OET evidence; do not replay settled or failed sources.
+RESTART LINE: Flinders University | English | no EN draft/active pointer; CSU older v7 | reused ddab18a6-f5d3-4672-aa84-06a448aea505; Academy 8935f2a8-325c-4e55-a541-d2ce240fd0fc; prior CSU 575fd6d3/507b26ba | R297/B6 + Gate C(6), PDF fidelity; six CSU professional scope holds; 36 prior withdrawal after-fact PASS | fresh mailbox first; continue 54 Flinders gaps and 107 unresolved OET +45 holds; seek only changed exact own sources or independent decision, no mapping/typed replay or hand replacement.
+LESSON: A current exact registration may have distinct active and teach-out campuses; an old named OET study area is not a synonym for a new award or numeric score.
+Finished: 28 Dec 2026, 01:57:49 AEDT
