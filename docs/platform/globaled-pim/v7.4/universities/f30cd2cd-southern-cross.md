@@ -647,3 +647,11 @@ The nine requested courses have no 2027 provider fee. Eight distinct current bou
 | 117764F | 117760K | `40950e4b`; own Mechanical Engineering row |
 
 Each of those rows prints A$27,000. Exact single-code controls 117391H (`900ab4e7`) and 117713F (`fe968657`) both print A$13,500. The v23 snapshot quote says “first year only” and lacks a signed whole-course basis. Read-only D74 returned `FEE_BASIS_UNPROVED` on all eight candidate records. The live provider `allowed_periods` includes `first_year` but has no provider `period_patterns` entry for “first year only”. The period rule exists and can express that wording, but cannot fix identity or turn a first-year snapshot into a programme total. A reviewed provider draft must match the exact specialisation row to each course and prove the printed period; the two certificate amounts need their own whole-course source. No fee activation or admission.
+
+## S3-FieldConfig-2 · 28 Dec 2026, 05:39 AEDT · Southern Cross fees v23 current-build PASS
+
+COORD-S1 05:01(a). Provider fee rule 558 is active and accepts “first year only”. Rule 557 is retired. Current-build job `e6e1ce60-1fbf-4a91-9c37-04c333440e4b` has 74/74 signed hash matches. All 46 fee results have matching quotes and proved `first_year` basis. Independent singleton-CRICOS comparison matched 39 distinct courses to live 2027 fees, with all 39 amounts equal and zero disagreement.
+
+Governed qualification on the already active v23 returned **11 fee rows OK, 0 held, 0 contradicting**; minimum 5. It saved the v23 current-build qualification for fees and intakes. The live plan now selects fees **v23 on `ab625ae58695`**, with intakes v23 and no skipped module. Requalification of the active version supplied the build binding, so the guarded activation call had no remaining row to act on. Zero golden holds before and after.
+
+The nine exact keys remain held per COORD-S1 05:01(b). Both Website and Zoho still label the existing fees 2026, and all nine have zero active 2027 provider fees. The seven shared-page keys require exact table-row matching. The two A$13,500 certificates, 117391H and 117713F, remain behind the whole-course proof and level-band guard. No admission, capture or fee replacement.
