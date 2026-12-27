@@ -5305,3 +5305,5 @@ RESTART LINE: Melbourne | Rule B March Southbank draft complete; continue UWA Fe
 
 LESSON: Melbourne: require the explicit international offering year and the separately printed start month before using the approved calendar. A deadline that follows the proposed start cannot establish its year.
 Finished: 28 Dec 2026, 03:37:40 AEDT
+
+STARTED 28 Dec 2026, 03:48:48 AEDT · restart · Trace UWA's February and July offering evidence against the approved 2027 calendar.
