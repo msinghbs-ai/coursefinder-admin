@@ -655,3 +655,12 @@ COORD-S1 05:01(a). Provider fee rule 558 is active and accepts “first year onl
 Governed qualification on the already active v23 returned **11 fee rows OK, 0 held, 0 contradicting**; minimum 5. It saved the v23 current-build qualification for fees and intakes. The live plan now selects fees **v23 on `ab625ae58695`**, with intakes v23 and no skipped module. Requalification of the active version supplied the build binding, so the guarded activation call had no remaining row to act on. Zero golden holds before and after.
 
 The nine exact keys remain held per COORD-S1 05:01(b). Both Website and Zoho still label the existing fees 2026, and all nine have zero active 2027 provider fees. The seven shared-page keys require exact table-row matching. The two A$13,500 certificates, 117391H and 117713F, remain behind the whole-course proof and level-band guard. No admission, capture or fee replacement.
+
+## S3-FieldConfig-2 · 28 Dec 2026, 06:36 AEDT · Southern Cross exact-name and shared registration check
+
+Applied the Platform Admin's 06:09 matching steps and COORD-S1's 06:12 correction to the active v23 fees plan on `ab625ae58695`.
+
+- **022342G, Bachelor of Legal and Justice Studies:** step 3 passes for page ownership. On current bound copy `3169a13e`, the signed title and main course heading match the only active course of that name. The official slug also matches. The course is active, open to international students and has a 156-week registration. The current v23 signed read `e6e1ce60` returns the international 2027 A$27,000 first-year quote. The fee still waits on release 337 as COORD-S1 directed.
+- **115300K, Graduate Diploma of Business:** exact name alone fails uniqueness. Bound copy `71073913` has a matching 2027 title and heading, and the address contains university programme code 1107295. Two active international registrations share both the name and the address. The signed campus rows and the current v23 typed read identify **081762J**, the other active registration. The separate Southern Cross 2027 International Student Quick Course Guide `e60307f9`/`446bab3c` prints “Graduate Diploma in Business March, June, October 1 year 115300K $27,000”. That is a separate, exact fee-list proof. The earlier scoped apply refused `HELD:NO_SUCCESSOR`; the course-page quote cannot be assigned to 115300K through this binding.
+
+Both Website and Zoho still show A$26,000 annual for 2026 on each course. Golden holds 0 → 0. No rebind, new reader run, or write. Preserve the signed page and exact list row for the governed route.
