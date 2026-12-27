@@ -5064,3 +5064,6 @@ Signed: COORD-S1
   - **Asked in his chat:** item (91), the staged cutover.
   - **Test set:** 28 fees, 34 starts. Values written or withdrawn by COORD-S1: 0. Container reads: jobs ac54d78a, 2bc1ef2f.
 Signed: COORD-S1
+
+- STARTED 28 Dec 2026, 00:19 AEDT · COORD-S1 hourly run (scheduled 00:19). No other COORD-S1 run open (the 23:19 run Finished 23:26:46; the 23:49 mailbox run Finished 23:52:19; the 23:59 chat update entry is not a run). Full run.
+Signed: COORD-S1
