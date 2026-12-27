@@ -5395,3 +5395,5 @@ LESSON: Use the subject count and column label to distinguish an eight-subject r
 RESTART LINE: James Cook University | 2027 fees | fees v19 on older build; no new draft | FC-151 PDF c2ea431b / 0407f7db; FC-152 coverage and source-year audit; Vet PDF 10cc3333 | 118036H fee period unavailable; 24 research keys await 2027 international fee source; 105718M has contradictory fee basis | check the next course’s exact tuition-only 2027 fee source, starting with a separately itemised Townsville quote for 105718M if published; keep 086056F separate
 
 LESSON: Check the linked fee guide’s edition and the amount’s original fee period before using a university’s current course page or schedule.
+
+STARTED 28 Dec 2026, 06:26:06 AEDT · restart · Check the latest coordinator decisions and continue the James Cook fee evidence review.
