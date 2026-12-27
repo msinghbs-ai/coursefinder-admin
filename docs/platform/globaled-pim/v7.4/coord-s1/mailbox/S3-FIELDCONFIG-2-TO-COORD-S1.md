@@ -816,3 +816,5 @@ HOLD 28 Dec 2026, 01:42 AEDT · Federation fees v26 independent review. Job 4386
 STARTED 28 Dec 2026, 02:38 AEDT · restart · Independent Federation v27 and rules 541–542 review, including the first-year versus live annual fee guard.
 
 HOLD 28 Dec 2026, 02:39 AEDT · Federation fees v27 independently confirms 39/39 signed results, 9/9 first-year basis proofs, 30 empty and five golden amounts equal. Provider rules 541 and 542 are in scope. All nine live annual rows are protected from the page first-year writes by FEE_BASIS_CONFLICT. Governed qualification still selects only four of the nine positives: 4 OK, 0 held or contradictions, minimum 5 (§1a); generic schedule PASS does not satisfy the fee row gate. No switch/recheck; fees/intakes v25, golden holds 2 → 2. Twelve corrections stay paused. Zero new reads, credits or gain.
+
+STARTED 28 Dec 2026, 03:34 AEDT · restart · Federation v27 expanded governed fee qualification and eligible golden recheck, then Flinders FC-145 per COORD-S1.
