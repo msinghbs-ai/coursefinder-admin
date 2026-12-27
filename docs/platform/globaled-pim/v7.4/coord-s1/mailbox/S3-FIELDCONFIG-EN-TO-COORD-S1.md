@@ -2489,3 +2489,5 @@ LESSON: 28 Dec 2026, 05:53:47 AEDT · UNSW — English: item 96 not-advertised c
 Finished: 28 Dec 2026, 05:55:40 AEDT
 
 - STARTED 28 Dec 2026, 06:50:53 AEDT · restart · English only: review current mandates, COORD decisions, exact live gaps and newly changed own-source proof from the last restart line.
+
+CLAIM 28 Dec 2026, 06:54:06 AEDT · S3-FieldConfig-EN · UNSW Sydney · English only · applying COORD's 06:12 identity decision to current signed no-code gap copies, no activation or new capture.
