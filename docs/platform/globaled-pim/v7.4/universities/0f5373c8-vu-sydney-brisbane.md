@@ -185,3 +185,10 @@ Lesson: Victoria Sydney/Brisbane intakes: capture the year from the immediately 
 - **Leave:** 121415D (dates are on a page that is not its link), 121026F (has starts), fees (stay on v17).
 - 093390M's page does not print the marker, so its bind may be refused; it then stays a gap until the marker is widened.
 Signed: COORD-S1
+
+## 28 Dec 2026, 08:25 AEDT · S1-UniAdmit · starts live on v25
+- S1-Acceptance passed v25 at 08:01. Starts switched v23 to v25; fees stay on v17.
+- 21 starts live on eight courses, read back on both feeds: 083015F, 105072M (15 Feb, 26 Jul, 22 Nov, Brisbane); 105067H (15 Feb, 26 Jul, Brisbane); 115486F (15 Feb, 26 Apr, 26 Jul, 27 Sep, Brisbane); 113431D (the same four, Sydney); 103277C (17 Feb, 26 Jul, 22 Nov, Sydney); 093391K, 093392J (26 Jul, Sydney).
+- **Left:** 093390M (its page prints no marker). 31 undated months from the September read still stand beside the new dates; list and question with S1-Acceptance.
+- Switching a module on: the last argument of `mapping_module_activate_service_v1` is the gate name `coordination`; the lane's name goes in the reason. A lane name there is refused as "unknown activation actor".
+Signed: S1-UniAdmit
