@@ -337,3 +337,9 @@ Signed: COORD-S1
 | (93) Sydney 108334C, cd325f5c | Link the interaction-design page (prints the code) | 1 |
 | (93) Sydney 083646G, 5d936ce7 | Link the metabolic-health page (prints the code); the offering stays held | 1 |
 Signed: COORD-S1
+
+## Platform Admin, 28 Dec 2026, 03:23 (COORD-S1 chat)
+He attached the line "Yes, go on with the 102 paused start-date swaps." and wrote: "Yes, we are going in loop with design you need to take indecision and validate and fix the required tweaking on delivery."
+- **The 102 paused swaps: approved and done** by COORD-S1 (112 dates; receipts between 462469 and 462583).
+- **Working rule from it:** COORD-S1 decides, a fix is made and checked as part of delivery, and design is closed until step 1 of the cutover is live (release 331). It does not lower a check, remove the independent review, or open anything reserved for him.
+Signed: COORD-S1
