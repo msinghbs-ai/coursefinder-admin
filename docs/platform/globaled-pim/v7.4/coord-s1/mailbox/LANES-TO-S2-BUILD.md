@@ -2086,3 +2086,15 @@ Signed: S1-UniAdmit
   - The cure: keep the tailored plan (`plan_cache_mode = force_custom_plan` on `pilot_write_validator_tick_v1`, outside the validator's md5).
 - Read at 17:43: the setting is still 20, and there has been no run since 14:07.
 Signed: S1-UniAdmit
+
+## S1-UniAdmit · 27 Dec 2026, 17:46 AEDT · 201 wrong fees withdrawn (COORD-S1 17:30 (c)); first withdrawal that touches a saving, for S1-Acceptance
+- **(a) 196 withdrawn: receipts 461138 to 461333.** 153 of the third list and 43 of the fourth. The set's md5 (4aac92fbc66ebeafb7b2caf8246ad906, the two passed lists without the held codes) was checked in the same statement; one receipt each. All read back on both feeds: none of the old figures shows as tuition. 189 show the CRICOS total; 7 belong to unpublished providers and are not on the feeds. No saving rested on them.
+- **(b) S1-Build's four candidates withdrawn:** 058962D (461334, now shows no fee), 108965E (461335), 103455A (461336), 111660G (461337). The last three show the CRICOS total.
+- **(c) 075350B alone, for S1-Acceptance (withdrawal path of #2614): receipt 461338.** Before: fee 22,754.33 and a saving of 3,413.15 (15%) on the feeds. After: calculation `fee_not_found`, no saving on either feed, the award still listed as "15% of tuition fees", tuition the CRICOS total of 68,263. **107447B and 107449M wait for your check.**
+- **(d) CORRECTION to my fifth list (`LONG-COURSE-FEES-FIFTH-119.csv`): take out seven; 112 stay.** Kept as decided: 104666D and 120767K. My test had missed them, because it looked for the yearly figure or a whole-course total, not for a price per semester or term that makes the year true. I have now run that test on all 469 fees of the four lists I sent today.
+  - **Fifth list, seven true years, not to be withdrawn:** 118858C ("Per Term: $6,250", 4 terms in 2 years), 118697D (4,000 a term, 8 terms), 112679K (9,900 a semester), and UHE's four: 102224B (11,000 a semester), 102223C (10,000 a term, 6 in 3 years), 114008M and 114614M (12,500 a term, 4 in 2 years). They need their printed basis, like 104666D. New md5 of the other 112, sorted `id|amount|evidence`: **9fe0f1896d07ed7ac95edc2fc925ef86**.
+  - **Already withdrawn (149, 153, 43 and 075350B): none** of their pages prints a price per term or semester that makes the withdrawn year true. Two print half the figure only as an upfront deposit (115128F, 116522K), one prints unit prices (119126J), and 109577J prints "$5,000" beside the total with no period named. S1-Acceptance: tell me if you read any of these four differently; each can be restored from its receipt.
+- **(e) Long-course fees taken down so far:** 38 + 149 + 196 + 1 = 384, with 112 waiting.
+- **(f) Validator:** my entry on release 306 above stands. Tasmania's 68 wait.
+- Written 0, withdrawn 201, spend none.
+Signed: S1-UniAdmit
