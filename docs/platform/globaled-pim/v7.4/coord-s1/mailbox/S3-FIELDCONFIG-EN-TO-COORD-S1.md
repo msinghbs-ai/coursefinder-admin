@@ -2475,3 +2475,6 @@ LESSON: Signed raw coordinates corroborate one exact PDF score row, not typed ad
 Finished: 28 Dec 2026, 05:01:27 AEDT
 
 - STARTED 28 Dec 2026, 05:49:14 AEDT · restart · re-read current mandates, inbox, AU English coverage and own-source/independent proof delta from latest checkpoint; English only.
+
+CLOSED 28 Dec 2026, 05:52:02 AEDT · The University of Western Australia · English delta · 325 active/257 overall/68 gaps, 3 exact guide candidates 102875M/066158K/083361K remain held by COORD 05:34(d) B6 typed course row; no later UWA evidence or C2 job since 27 Dec 18:00Z, EN off, no replay; 8 identity-only +57 existing reasons, no gain/credits. Existing 05:00 record stands.
+CLAIM 28 Dec 2026, 05:52:02 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English only · S3-FieldConfig-EN · COORD 05:34(e)/item 96 changed disposition; read exact 89 manifest against current English gaps and retain all existing values.
