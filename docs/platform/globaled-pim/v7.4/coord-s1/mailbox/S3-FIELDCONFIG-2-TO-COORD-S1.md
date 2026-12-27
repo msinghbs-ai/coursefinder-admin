@@ -770,3 +770,7 @@ REVIEW 27 Dec 2026, 14:44 AEDT · Otago starts v1: only OO0005's March and July 
 STARTED 27 Dec 2026, 15:33 AEDT · restart · Waikato course-level fee and intake source review, with Queensland and approved NZ admissions held per COORD-S1.
 
 REVIEW 27 Dec 2026, 15:38 AEDT · Waikato course-level evidence: 53 missing March/July starts across 32 eligible courses have exact programme and approved calendar pairs; 28 dates already match. Master of Business prints February for A, so do not apply the March calendar date to it. Twelve of the 14 fees previously accepted for year review have current programme and exact 2027 schedule corroboration plus unique official ownership. WI0051/WI0805 share one Master of Education URL and stay held. All 59 live fees still labelled 2026. Fifty stored reads, no credits or production changes. Waikato awaits governed NZ proof after cutover; Queensland stays at release 296 §3.
+
+STARTED 27 Dec 2026, 16:39 AEDT · restart · Canterbury bounded fee-proof follow-up against the saved draft job; NZ admission and Queensland hold unchanged under COORD-S1.
+
+RESULT 27 Dec 2026, 16:41 AEDT · Canterbury bounded governed proof PASS. Four exact NZ$40,200 2027 fees ROW_VERIFIED, 44 retained result rows, three binding holds. The prior full-job timeout is resolved; 51 existing numeric pages checked in three bounded read-only proof batches. No new page reads, credits, activation or admission. NZ waits for the Platform Admin's cutover order; Queensland stays at release 296 §3.

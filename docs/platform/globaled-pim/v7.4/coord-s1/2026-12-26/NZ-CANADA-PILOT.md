@@ -624,3 +624,19 @@ The schedule independently names the year; the programme fee panel does not. Pre
 **Next:** Lethbridge's 38 and Fraser Valley's 23: the same count, and whether any live value cites a wrong copy.
 
 Signed: COORD-S1
+
+## Canterbury bounded governed proof · 27 Dec 2026, 16:41 AEDT · S3-FIELDCONFIG-2
+
+**PASS · all four 2027 fee gaps remain `ROW_VERIFIED`.** The 14:44 full-job timeout is resolved by the ordered bounded proof. Rechecked the saved v2 job `493a73fc-3ec2-438b-8495-11c08e16c054` through the read-only `security.d74_fee_proofs_v2` with transaction-local `cf.d74_proof_pages` in three batches of 14, 19 and 18 existing numeric-fee evidence copies. No reader job or capture was started. The saved job shows 244/244 fenced results on `ab625ae58695`, mapping v2 with digest `f7b4cdf1e7c1d989a980f1e12d3c96d97452b4abcc8b0f9b073ed1e4da2ae38e`.
+
+| Registration | Current bound evidence | Verified 2027 international estimate | Governed period |
+| --- | --- | --- | --- |
+| CN1934 | `6a8add8c-80ff-431a-acd5-4026f70a3e28` | 40,200 NZD | year |
+| CN1944 | `978bcaec-08fa-41e3-8626-b7de27a33023` | 40,200 NZD | year |
+| CN1954 | `55941c50-16e3-49b5-b2a7-0820351376d0` | 40,200 NZD | year |
+| CN1974 | `17c6e8a7-33cb-4ba5-8c39-d578b4e8e2dc` | 40,200 NZD | year |
+
+- All four are active, open internationally and bound to those exact copies, with no recorded fee lock or live 2027 international fee. The current signed corroborating copies remain recorded above in the independent review. The printed 2027 international quote contains “$40,200 (120 points)” on each.
+- Across the 51 numeric results: four `ROW_VERIFIED`, 44 `FIELD_ALREADY_FILLED` across 42 courses, and three `OFFICIAL_COURSE_BINDING_MISSING`. The three held pages are BSc (Honours) (shared official address), Artificial Intelligence & Digital Education PGDip and Geospatial Data Science PGDip. No other fees reach the proposed write scope.
+- The ten independently checked retained controls (CN0102, CN0114, CN0124, CN0128, CN0224, CN0234, CN0248, CN0256, CN0274 and CN0306) match the snapped amounts and 2027 international/120-point quotes. Rule 521 is provider-scoped and identifies the qualification URL. Rule 523 is provider-scoped and accepts the printed 120-point basis. Neither rule was edited.
+- Zero golden holds. Fees and intake mappings have no active pointer. COORD-S1's cutover order governs qualification, activation and scoped admission of the four. The three binding holds and Queensland release 296 §3 remain separate.
