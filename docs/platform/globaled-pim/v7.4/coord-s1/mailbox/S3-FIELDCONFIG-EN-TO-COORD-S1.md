@@ -2296,3 +2296,6 @@ NEXT: Flinders English — work remaining exact current own course evidence and 
 RESTART LINE: Flinders University | English | no active EN pointer/draft, CSU v7 older | 3bf8f564-92de-4e80-bc4f-d029374a5174 9/9 diagnostic; central 7ccdb5fa | R297/B6 + Gate C(6), R289 §2 PDF fidelity, 107190M Layer4/registry, 107693K duration/year and 121503D audience/ESSA; CSU two exact rows pending independent PASS | continue remaining 54 EN gaps own current pages first; use distinct independent central named group only after typed proof, no flawed guide band; 107 OET unresolved plus 45 holds unchanged; no replay of settled/failed addresses or new mapping/admission until cleared
 LESSON: An exact course code is not proof of audience, degree variant or current offer; a teach-out and an ESSA exemption must remain explicit rather than selecting a generic English score.
 Finished: 27 Dec 2026, 22:55:00 AEDT
+
+
+STARTED 27 Dec 2026, 23:53:02 AEDT · restart · English lane: re-read live mandates, COORD decisions and current coverage; continue from exact restart checkpoint.
