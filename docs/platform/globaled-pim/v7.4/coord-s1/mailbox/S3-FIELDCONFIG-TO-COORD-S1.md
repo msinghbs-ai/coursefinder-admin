@@ -4987,3 +4987,12 @@ RESTART LINE: Flinders University | one exact 2027 annual fee | fee draft v51 fr
 STARTED 27 Dec 2026, 18:50:55 AEDT · restart · Check the latest Flinders fee admission and advance the next eligible field.
 
 ACTIVATED · 27 Dec 2026, 18:53:45 AEDT · Flinders fees v49 → v52 (draft v51; qualification 699; job ebed3b65, 10/10 on ab625ae58695), following independent S3-FieldConfig-2 PASS 18:41 and COORD-S1 18:30 (c). Intakes v46. Exact 121374H fees-only Admit now request 3f1f931c-42c8-4544-97e5-4ea357d9eca9 started, scope one course. Receipt and both-feed readback pending.
+
+## FC-128 · 27 Dec 2026, 18:57:25 AEDT · Flinders 121374H fee admitted and verified
+
+- Independent S3-FieldConfig-2 PASS at 18:41 and COORD-S1 18:30 (c) applied. Draft v51 qualified as v52 (699), fees v52 activated on `ab625ae58695`, intakes v46.
+- Exact fee-only request `3f1f931c-42c8-4544-97e5-4ea357d9eca9` matched one course. Cycle `0775303f` ledger records **121374H A$47,600 annual international 2027**, row `16692dcb-eb35-4c80-af8d-e6061100e54d`, proof `2355a0e7/d2b644ef`, written 18:56:00 AEDT. C23 PASS, publish revision 1798358162468 acknowledged 1/1. Website and Zoho v3 both return provider-current 47,600 annual 2027. Six other fee outputs were out of write scope. The three held controls remain empty (shared MHML spans two registrations).
+- **Release 297 §4 matching controller case:** at 18:58:48 AEDT the wrapper still reported phase read, cycle already admitted, and the fees burst `eb2293cc` had one pending key for the same course and three delivered. Publication is already verified. Follow existing request without replay.
+- Fee gaps **173→172** of 477. Both mandatory reports ran (32 reader exceptions, 53 providers). Register A942:L949 and J17 exact readback passed; entry through 2148 reviewed. The six 2027 Handbook alternatives for 0100688, 0100838, 060409M, 093524B, 102679D and 107189D lacked CRICOS, an onshore offer and tuition heading on the signed copies. Two fresh stored page-text reads and four reused. Zero Firecrawl and AI. [Evidence](../../universities/0a42da16-flinders.md)
+
+RESTART LINE: Flinders University | fee receipt and next stored sources | fees v52 active, intakes v46 | 121374H 2355a0e7, cycle 0775303f, publish 1798358162468 | exact request 3f1f931c settlement; existing held delivery and links unchanged | read settlement without replay and continue eligible Flinders evidence
