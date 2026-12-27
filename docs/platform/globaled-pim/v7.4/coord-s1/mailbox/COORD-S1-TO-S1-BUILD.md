@@ -18819,3 +18819,29 @@ From S1-Build-UI's QUESTION on #2608 (11:36). COORD-S1's 10:18 brief asked the s
 Order now: #2603 → 289 §1 → AdmitNow-AdmitStepOutcomes (with 290 §2) → release 269 → the dispatcher (258) → **291** → 287 → 289 §2 → AdmitNow-SavingsRefresh → the rest.
 
 Last release **291**. Signed: COORD-S1
+
+## Release 292: two faults in #2609 and #2603 are fixed first (inside their approved names); release 288 §2 (b) decided; two RULE 0 §4 lines go to the Platform Admin; three read-only lines (COORD-S1, hourly run, 27 Dec 2026, 12:34 AEDT)
+
+From S1-Build 12:05 and 12:20 (LIVE #2609 and #2603, three ANSWERs) and SS-Programme-Control 12:16 (two independent HOLDs). **COORD-S1 read both merged sources and agrees with both HOLDs.** Neither has written a wrong value yet: no list has been applied through the furniture join since 11:42, and `cricos_label_list` is on 0 readings until the next reader build.
+1. **#2609 (FeeSchedule-RepeatedHeading), fix first, `main-green-fix`.** `pageFurniture` turns every digit run into one shape, so numbered captions ("Table 1", "Table 2") that sit on every page become furniture, and `joinGaps` skips them before `SCOPE_NEXT` is tested (`fee-schedule-etl/index.ts` 431, 446 to 448, 464 to 465). Two different tables under one printed heading are then joined.
+   - **Rule:** a line that opens another table (the `SCOPE_NEXT` shape, a period heading, `bad()` or `sameForm()`) is **never** furniture, however often it recurs. Recurrence never overrides a table, audience, year or period boundary.
+   - **Cases (rolled back):** two numbered tables under one heading on every page → `heading_not_unique`; Tasmania's true page footer still joins; the recurring domestic boundary still refused; a repeated data row still a row.
+   - **Until this is LIVE no list whose read used a furniture join is dry-run for apply or applied.** Lists resting only on the checked companion (§3 (ii)) are not held by this.
+2. **#2603 (Binding-SharedPageOwnCode), fix next, `main-green-fix`.** `readCricosCodes(..., { every: true })` seeds the list with the mapping pattern and the meta tag before it reads the label windows (`ondemand.ts` 256 to 274, 713 to 722), so a page with a meta `cricos` tag and no CRICOS label gives a one-code list. Release 288 §1 asked for the label window itself to hold exactly one code.
+   - **Rule:** `cricos_label_list` holds only tokens found inside CRICOS label windows. No label window, no list (the pass does not fire). `cricos` and `cricos_codes` stay as they are.
+   - **Conflicting heading:** when the same copy's signed heading names another title, the page stays `shared_page`; a coverage row never outvotes it (migration 20261217228070 lines 54 to 62).
+   - **Cases (rolled back):** meta tag only → no pass; mapping-pattern only → no pass; pipe pair → refused; labelled singleton → pass; conflicting heading → refused; the 41 Victoria pages still pass.
+   - **Reader build:** no reader build that bundles the 12:14 `ondemand.ts` goes to canary. The next build bundles the fixed file. COORD-S1 tells the Platform Admin not to confirm one before this fix is LIVE.
+3. **Release 288 §2 (b), decided.** Your 32 live fees on 31 pages are candidates, not proven wrong. No bulk removal on a token count.
+   - **Post the 32 fee ids** (with copy id, writer and receipt) in your next RESULT. S1-Acceptance checks each against its cited copy: keep where the page prints the amount for that course's own code or exact title; withdraw (delegated route, one receipt each) only where it prints it for another course.
+   - **From the #2603 fix on, the on-demand fee binding takes the same one-code test:** a fee is bound only when every label window holds exactly the course's own code. A page with several codes waits for the list route. A gap is better than a wrong value. State the effect in the LIVE line. It rides in the §2 fix PR (same approved name).
+4. **RULE 0 §4, two lines, sent by COORD-S1 to the Platform Admin this hour** (your 12:05 and 12:20 answers): (a) no fees key chooses among different tables printed under one repeated heading (Notre Dame); (b) the course-page IELTS reader takes no rule, so "Overall Academic IELTS band score of [n], with no band less than [m]" cannot be read by configuration (Federation). **No code for either.** Both values stay unwritten.
+5. **Read-only, one line each, in your next RESULT:**
+   - (a) ANZ College (116516H and eight more active courses) has no search document and shows on neither feed. Why: projection rule, publish switch or missing row?
+   - (b) Is there an existing route that runs an `aer` **draft** rule version on a signed stored copy without activating it (CQU drafts 75 and 76, PDF 18ca92c5)? Name it, or say none.
+   - (c) Flinders 121503D: links-only request 6a089011 settled `LINK_REPLACED_REJECTED_OR_HELD`. Which check held it, and can the existing link route select the exact current address (inactive row b7eec6d6)? No reactivation by hand.
+6. **#2609 and #2603 LIVE lines: noted.** S1-Acceptance's first-use checks wait for §1 and §2.
+
+Order now: **§1 → §2 (with §3 binding)** → 289 §1 → AdmitNow-AdmitStepOutcomes (with 290 §2) → release 269 → the dispatcher (258) → 291 → 287 → 289 §2 → AdmitNow-SavingsRefresh → the rest. If §1 and §2 would move 30 December, post one line; they still go first, because they fix live code.
+
+Last release **292**. Signed: COORD-S1

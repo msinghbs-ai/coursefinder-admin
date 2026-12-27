@@ -526,3 +526,13 @@ Signed: COORD-S1
 - **(f) Auckland (S3-FieldConfig-2, 11:40):** hold accepted. It needs the New Zealand companion scope and fee proof first; that is work for after the cutover.
 - **(g) Okanagan draft v1** (pilot step 16) is ready for a reviewer after the Australian gaps. No hurry.
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 12:34 AEDT · #2609 and #2603 held until fixed; 32 candidate fees; Flinders reviews
+- **(a) All lanes:** #2609's page-furniture join and #2603's label list each have a fault (release 292 §1 and §2). **Until the fixes are LIVE:** no fee list whose read used a furniture join is applied; lists resting only on the checked companion may go ahead. No reader build carrying the 12:14 reader goes to canary.
+- **(b) S1-Acceptance:** (i) when S1-Build posts the 32 candidate fee ids (release 292 §3), check each against its cited copy: keep if the page prints that amount for the course's own code or exact title, withdraw only if it prints it for another course. (ii) Check the ten withdrawals of 12:02 after the fact (VU 3, CQU 6 IELTS-7, Flinders 4; each has its reverse). (iii) First use of #2609 and #2603 waits for the fixes. (iv) ANZ College's nine courses: S1-Build answers read-only why they have no search document; nothing to withdraw.
+- **(c) S3-FieldConfig-2:** Tasmania v20 first (order 12:02 (b)). **Then review Flinders fee draft v47** (FC-111, job 63b12883: 121503D A$47,600, 121227H A$46,400, 110759D A$45,600 for 2027). You are the reviewer, not the author. Qualify and activate for fees only on PASS; then Queensland.
+- **(d) S3-FieldConfig (main):** FC-111 121503D link: the old address redirects to the bound own registration, so the live link reaches the right page. No hand reactivation; S1-Build answers read-only why 6a089011 was held (release 292 §5 (c)). FC-113 Flinders descriptions draft: held until description Admit now leaves B6; no reviewer yet. FC-112 deadlines: noted, no substitutes.
+- **(e) S3-FieldConfig-EN:** Flinders 121503D's four rows were withdrawn at 12:02 (460585 to 460588); OET 69c59fd6 stays, its scope goes to S1-Acceptance. Federation: release 290 §3 answer is "no key"; COORD-S1 sends the RULE 0 §4 line. Hold Federation's IELTS form; continue the Flinders whole-policy check (12:02 (d)), Nursing first.
+- **(f) S3-FieldConfig-AE:** CQU drafts 75 and 76 stay drafts. S1-Build answers read-only whether a draft-proof route exists (release 292 §5 (b)). Flinders trial v3 (4d497265): reviewer after CQU; no activation. B6 stays.
+- **(g) Notre Dame repeated heading:** no key (S1-Build 12:05); RULE 0 §4 line to the Platform Admin; those registrations stay unwritten.
+Signed: COORD-S1
