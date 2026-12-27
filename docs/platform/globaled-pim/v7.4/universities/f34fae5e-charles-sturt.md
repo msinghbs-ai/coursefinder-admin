@@ -328,3 +328,54 @@ Lesson: Flinders and Charles Sturt intakes: prove the course's 2027 audience and
 Five professionals excluded from withdrawal list; own-page evidence triage 010599C 9d2ca6cd-60ec-419d-a31c-0d5b780ceaf1 (own code not proved=true); 022016K no bound signed copy (own code not proved=true); 112936J no bound signed copy (own code not proved=true); 112937H no bound signed copy (own code not proved=true); 120702E 2f318f59-7d50-48b6-9d1c-c7a2df5508c2 (own code not proved=true). No independent own-code result yet; read own official international pages first. No new capture or mapping saved. Flinders remains next only after COORD's correction queue.
 
 Sheet L12, AU53 H30 updated and verified.
+
+
+## EN correction checkpoint · 28 Dec 2026, 00:56:26 AEDT
+- S1-Acceptance 00:13 (7) PASS for 34/35, COORD-S1 00:24(b) exact instruction. Live preflight 34 active, unlocked IELTS 7/7, same evidence 0910c7fb-276a-48e0-980e-ed47f4749992 (SHA ac1188d7765b9b23c3320253f7e7894473b2cd028c92067a36ce52641e54a812; signed current job 104c4fcd). MD5 of comma-separated UUIDs sorted by UUID: **fd7e7a2f523cdf66e708e8bd6a5b84c5**, checked in the same guarded execute step, 34/34 receipts 462249–462282, publish refreshed 34/34 acknowledged. Canonical rows withdrawn; Website v3 and Zoho v3 IN English arrays empty for every one, 34/34. No replacement. Hold 071461E plus 010599C, 120702E, 112936J, 022016K, 112937H (own pages required). No other fields touched.
+
+| CRICOS | withdrawn row | receipt | verified |
+|---|---|---:|---|
+| 022895G | 03664766-6f8d-49e9-a382-ed8ad8dab11a | 462249 | withdrawn; empty both |
+| 107953F | 05ce8f7b-50ac-47de-8d7f-08b0e4d31530 | 462250 | withdrawn; empty both |
+| 107952G | 064e107d-c70a-476a-a7ca-ca7dd50409d7 | 462251 | withdrawn; empty both |
+| 103015C | 06fe35e1-ea6e-4871-b6fe-10c9e61cac63 | 462252 | withdrawn; empty both |
+| 107740H | 07555589-7224-4718-8606-0e256e5c419d | 462253 | withdrawn; empty both |
+| 107934J | 0b990a5b-014b-4eae-8ec4-7f1fb5aafe54 | 462254 | withdrawn; empty both |
+| 068972G | 0e143976-88ad-4813-9478-3e91688825da | 462255 | withdrawn; empty both |
+| 107739A | 111804c9-738d-45c6-a4aa-1f1a9a59aec4 | 462256 | withdrawn; empty both |
+| 109134C | 17c3546d-60a6-4a3e-82e3-e24ca8dd0b72 | 462257 | withdrawn; empty both |
+| 022012C | 1e2150fb-6a2c-49dd-b048-d880c8aac009 | 462258 | withdrawn; empty both |
+| 012006F | 231d7e44-9bf4-4cf1-ab19-9f4b0b126910 | 462259 | withdrawn; empty both |
+| 107738B | 2bd42647-54e6-4018-9ff6-dc53930ac8c5 | 462260 | withdrawn; empty both |
+| 109136A | 2c91c310-cab7-4999-9fb3-2ee5b6b70d95 | 462261 | withdrawn; empty both |
+| 068869G | 2ea27217-ec62-4ed1-89e5-21d61b6a901b | 462262 | withdrawn; empty both |
+| 011994F | 2ed809ff-aad8-41f4-abc9-4221d6e29c05 | 462263 | withdrawn; empty both |
+| 109133D | 2f036d42-d756-446b-b74f-3b633b3ffe68 | 462264 | withdrawn; empty both |
+| 029248D | 40c98b59-f749-4f3d-a33a-fc02fbb2e87c | 462265 | withdrawn; empty both |
+| 119187G | 5fbe1332-7796-47bd-8348-5ccb6501ee8e | 462266 | withdrawn; empty both |
+| 029254F | 62909e96-07c6-4306-964f-7676000f506c | 462267 | withdrawn; empty both |
+| 074611E | 6b6e4126-de35-4b83-ab1a-864eae5f53f5 | 462268 | withdrawn; empty both |
+| 057781F | 6bec89f5-35d4-4cf9-98c5-62097fec3be8 | 462269 | withdrawn; empty both |
+| 0101020 | 7411e77e-31fe-48c0-84a7-b5918e788d52 | 462270 | withdrawn; empty both |
+| 107951H | 743bd98b-1efa-44ef-8dd0-78f0b82ecd5b | 462271 | withdrawn; empty both |
+| 117252H | 7f9ec428-9ff7-40f9-96cd-10394eb3cdde | 462272 | withdrawn; empty both |
+| 025512C | 83e21500-8163-4308-a1ac-4c1fbe600119 | 462273 | withdrawn; empty both |
+| 107933K | 9f744b72-fe34-40b7-9715-29694dc9d8c1 | 462274 | withdrawn; empty both |
+| 119743F | a6866d81-6c1c-4a99-ac36-5b766e76dafd | 462275 | withdrawn; empty both |
+| 107935H | bd62f878-ff0e-4173-aafa-285b92bbe2d5 | 462276 | withdrawn; empty both |
+| 103012F | bf0de694-601b-4517-8ebd-6f7baeaf16fc | 462277 | withdrawn; empty both |
+| 0101014 | d328a74b-4fad-4115-bdd1-a224b82bd3cb | 462278 | withdrawn; empty both |
+| 109132E | d90ab62a-181f-4a43-9dd4-253c334c436f | 462279 | withdrawn; empty both |
+| 117249C | eede0b28-ec9d-49a7-b0bf-48a1225ff8ed | 462280 | withdrawn; empty both |
+| 0101018 | f8dcdbaf-aca1-45f6-8cf7-2845610622dd | 462281 | withdrawn; empty both |
+| 012005G | faec05c0-0d77-4859-8375-752ad1272507 | 462282 | withdrawn; empty both |
+
+### Six professional exceptions: retain on independent HOLD; current exact-source review 28 Dec 2026, 01:00:24 AEDT
+Two current build (ab625ae58695) diagnostic jobs, hash-pinned page_text_v1 575fd6d3-af95-438c-9863-37f4240a8b87 (6/6), 507b26ba-af23-4e03-b478-490ec046a5c5 (4/4), estimated US$0.005 total, no captures. All 6 live IELTS rows retained. Signed full-page source findings (source review, no typed candidate):
+- 010599C: international 97622acd-4c7e-4f5d-8795-5666ce1fa071 shell, no own code/number. Domestic older 657311c6-f0c9-4752-8c81-cf2ac04fda53 full page refers to NMBA 2025 and Ahpra 2026 transition; numeric scores external, not printed. No own international code, keep hold.
+- 120702E: 2f318f59-7d50-48b6-9d1c-c7a2df5508c2 latest shell; **acfb3f52-9f5e-4fc0-aaff-9a56a51753ea** older full exact code refers to same NMBA/Ahpra 2025/2026 linked scores and multiple alternative pathways; no printed numeric scores. Keep hold for current regulator attachment + institutional applicability, not reconstruct or use unrelated policy.
+- 112936J: latest international shell 7c9c8398-390c-4bc5-8ab8-c9a0cfea5dbd; full 1e14d534-92d5-43f6-ae9a-b0d510f4988b explicitly prints *other* CRICOS 016828B with 7/7 and conditional two sittings (6.5 floor). 2027 own-title Handbook b1faa697-f40c-4e21-8833-fdf4eb896111 states 7 overall/all7, no own printed CRICOS; do not apply sibling block. Retain independent hold until identity/offer/typed acceptance.
+- 112937H: international shell 9bec0059-0be0-48b1-bd62-4f0504e701b9; full 55ce6560-bce7-481b-8dd1-50d70b73563b prints 039053K, 7/7 + conditional two sittings; 2027 handbook 9132f131 is Associate Degree in Health Science exit-only, not this award. Hold own integrated-honours code.
+- 022016K: 17deaa68-9622-403c-9b9c-42ee781fbcc3 title Pharmacy (Honours), shell without code/ELP; current bound lead is mismatched fee list. Hold exact Bachelor of Pharmacy, no score inferred.
+- 071461E: no own stored medical radiation/radiography URL found; only mismatch course-fees. Maintain independent hold, no diagnostic radiography scope inference.
+Post coverage CSU 21/67, 46 gaps, +34 deliberate wrong values down; sheet L12/H30 verified. No new capture, no mapping, no field write except approved rows. Lesson: full older own-title cards may print a sibling CRICOS; newer template shell alone is not source. A regulator reference is not a numeric field proof.
