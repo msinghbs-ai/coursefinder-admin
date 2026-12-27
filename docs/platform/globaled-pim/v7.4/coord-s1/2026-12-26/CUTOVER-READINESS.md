@@ -120,3 +120,49 @@ Each projection is read with `security.c23_course_payloads_v1` (`website_v3_cour
 - **The receipt list after the rollback (the query above, in the block):** 110 receipts listed (11 `set` for the activations, 1 `pilot_write_v1`, 97 `evidence_refresh_v1`, 1 `d74_receipt_withdraw`); fee writes: one, receipt 464790, 084317F, 32552.00, route `core`.
 - Otherwise as run 52165871395: ACU applied 1 of 105 rows, 97 evidence moves; NIDA refused (`NO_BLANK_OR_OLDER_VERIFIED_FEE_ROWS`), wrote nothing; after s2197's rollback and the draft rollback 61 to 71, fee rules digests back (ACU b316398e, NIDA 859afccb), no `core` pointer, no live switch, fee amounts and the active fee count back. ACU 106765G is not used as proof.
 
+
+## Step 1 runbook lines, 28 Dec 2026, 09:58 AEDT (S1-Build, COORD-S1 release 342 §1): what a real rollback leaves behind, and the check that expects exactly that
+Runbook text only; #2579 stays at f2801d9a. This replaces the "Afterwards check" list of the 07:22 line above. Run 52173999398 showed two outcomes the test reported but did not assert: `fp.back` false and `fee.ev` false. Both are expected, and the check below names them exactly, so an expected difference does not start a second rollback and a real difference is not hidden.
+
+**Left behind by a real rollback, by design:**
+1. **Global reader rule rows.** Activating drafts 61 to 71 changes global `fees` rows of their eleven rule keys, and the draft rollback does not return those rows to their earlier `state` and `retired_at`. The fingerprint of global `fees`/`all` rows (id:state:retired_at) therefore stays different, and the fee D74 judgement keys with it (07:22 line: about 19,094 rows re-judged, no value written). The active rule of each key, and the fee rules digests, do come back.
+2. **ACU fee evidence.** The switch's evidence refresh (`evidence_refresh_v1`, 97 rows in the rehearsal) moves active ACU fee rows to the cited copy 3783606d with the amount unchanged. Neither rollback moves them back.
+
+**Just before the switch, save two lists with the step record:**
+
+```sql
+-- (A) global fees/all reader rules
+select r.id, r.field, r.rule_key, r.state, r.retired_at, md5(r.value::text) v
+  from pipeline.reader_rules r where r.scope = 'global' and r.provider_id is null and r.field in ('fees', 'all') order by r.id;
+-- (B) active fees of the step's providers (ACU and NIDA), one row each
+select f.id, c.provider_id, f.evidence_id, f.amount from catalogue.course_fees f join catalogue.courses c on c.id = f.course_id
+ where c.provider_id in (<ACU provider id>, <NIDA provider id>) and f.status = 'active' order by f.id;
+```
+
+**After the rollback, the check (every count must be 0; put the saved lists in `before_rules` and `before_fees`):**
+
+```sql
+with keys as (select distinct field, rule_key from pipeline.reader_rule_drafts where id between 61 and 71),
+now_rules as (select r.id, r.field, r.rule_key, r.state, r.retired_at, md5(r.value::text) v
+                from pipeline.reader_rules r where r.scope = 'global' and r.provider_id is null and r.field in ('fees', 'all')),
+changed as (select n.* from now_rules n left join before_rules b on b.id = n.id
+             where b.id is null or b.state is distinct from n.state or b.retired_at is distinct from n.retired_at),
+act as (select k.field, k.rule_key,
+               (select array_agg(n.v order by n.v) from now_rules n where n.field = k.field and n.rule_key = k.rule_key and n.state = 'active' and n.retired_at is null) a_now,
+               (select array_agg(b.v order by b.v) from before_rules b where b.field = k.field and b.rule_key = k.rule_key and b.state = 'active' and b.retired_at is null) a_before
+          from keys k),
+now_fees as (select f.id, c.provider_id, f.evidence_id, f.amount from catalogue.course_fees f join catalogue.courses c on c.id = f.course_id
+              where c.provider_id in (select distinct provider_id from before_fees) and f.status = 'active')
+select
+  (select count(*) from changed c where (c.field, c.rule_key) not in (select field, rule_key from keys))        as rule_rows_changed_outside_drafts_61_71,
+  (select count(*) from act where a_now is distinct from a_before)                                              as draft_keys_active_value_not_back,
+  (select count(*) from before_fees b full join now_fees n on n.id = b.id where b.id is null or n.id is null)    as fee_rows_added_or_gone,
+  (select count(*) from before_fees b join now_fees n on n.id = b.id where n.amount is distinct from b.amount)   as fee_amounts_changed,
+  (select count(*) from before_fees b join now_fees n on n.id = b.id
+    where n.evidence_id is distinct from b.evidence_id and n.evidence_id is distinct from '3783606d-abd7-46cd-ab7f-7dc9692c6ec3') as evidence_moved_elsewhere;
+```
+
+- **Expected, and not a trigger:** `changed` rows of the draft keys (the fingerprint differs); ACU rows whose evidence moved to 3783606d. Their number must equal the `evidence_refresh_v1` receipts in the receipt list (339 §3 query, counted by `e.action`; 97 in the rehearsal). Record both numbers.
+- **A real difference:** any count above not 0, a NIDA row with moved evidence (NIDA writes nothing in step 1), or a moved-evidence count that differs from the receipt count. Do not roll back again: stop, keep the switch off, and send the result with both saved lists to COORD-S1 and S1-Acceptance.
+- Also still checked as before: fee rules digests back (ACU b316398e, NIDA 859afccb), no `core` pointer, no live switch, and every write receipt between switch and rollback checked against its page or reversed.
+- **A fee write kept after its page check** (a receipt S1-Acceptance passes rather than reverses) shows in `fee_rows_added_or_gone` and `fee_amounts_changed`. List those receipt rows by id beside the result; any other row counted there is a real difference. The check was run read-only at 09:58 with the live state as both lists: every count 0, 11 draft keys.
