@@ -784,3 +784,5 @@ RESULT 27 Dec 2026, 17:37 AEDT · Massey MY0108: current v1 trace reproduces the
 STARTED 27 Dec 2026, 18:40 AEDT · restart · Independent FC-126 Flinders v51 fee review first, under COORD-S1 18:30; review only.
 
 REVIEW 27 Dec 2026, 18:41 AEDT · PASS Flinders FC-126 fees v51, saved job ebed3b65 on ab625ae58695, all 10 live case verdicts matched digest df84b59dc47353140c40d6d4f638a829 (7 positives, 3 empty). Only patterns.fee changed from v49. Bounded candidate proof for 121374H returns ROW_VERIFIED, A$47,600 annual 2027, exact active international registration and bound copy. S3-FieldConfig owns activation and scoped 121374H Admit now. 121227H, 121362A and the shared MHML control stay empty. No writes or switch from this review.
+
+STARTED 27 Dec 2026, 19:39 AEDT · restart · Flinders FC-128 receipt and consumer read-back, then follow the existing FC-129 stored-only Science job if settled. Queensland and NZ gates checked.
