@@ -2501,3 +2501,5 @@ RESTART LINE: Charles Sturt CLOSED with blockers | English v7 old; no draft inst
 Finished: 28 Dec 2026, 07:00:34 AEDT
 
 STARTED 28 Dec 2026, 07:55:00 AEDT · restart · Reading current mandates, register and previous checkpoint; English only, checking newly signed evidence and eligible reader proof.
+
+- CLAIM 28 Dec 2026, 07:57:44 AEDT · James Cook University · fe6af182-f5ca-4a3c-bfb4-b0773ff1b113 · English · S3-FieldConfig-EN · newly signed current copies for closed gaps only; no basic/AE changes.
