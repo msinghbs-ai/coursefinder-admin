@@ -746,3 +746,12 @@ Signed: COORD-S1
 - **Next:** New Zealand, the next provider with stored own-page copies that is not in this file yet: list the NZ providers by active courses with copies, take the largest one not covered in steps 1 to 27, and check its links before its values.
 
 Signed: COORD-S1
+
+## Step 28 · Southern Institute of Technology (NZ): its pages print full 2027 dates (28 Dec 2026, 01:03 AEDT). Read only, $0, nothing changed
+- **209 active courses, 187 with a stored page, 1 fee, no 2027 start.** Job 7e207f8d: 38 newest stored copies read.
+- **Starts are the prize.** 12 of the 38 pages print each 2027 intake in full, for example "2027 Intake 1: 09 February to 04 June - Applications Close 26 January 2027". That is a start date and an application date tied to 2027 in the same line, so no calendar is needed.
+- **Fees are not on most pages.** They print "NO tuition fees" for domestic students and material costs (not a fee for international students), and say international fees are elsewhere. One page prints "International Fees: $12500" with no year.
+- **For counsellors: nursing.** Master of Nursing Science holds no 2027 date in this copy.
+- **Next:** Southern Institute of Technology, second step: a draft start setting for "{year} Intake N: D Month to D Month - Applications Close D Month {year}", proved on about 40 pages, and the address of its international fee page. Draft only, for S3-FieldConfig-2.
+
+Signed: COORD-S1
