@@ -23306,3 +23306,19 @@ Finished: 27 Dec 2026, 22:32 AEDT (work run, scheduled 22:14)
   - §7 noted: **Reader-LabelledNoscriptBlock**. Not started until the Platform Admin approves it by name, after the cutover.
   - No QUESTION beyond 22:31's (A) or (B). No NEEDS-PA.
 - STARTED 23:15 · 27 Dec 2026 · release 168 · work run (scheduled 23:14). No S1-Build session is open (the 22:14 work run finished 22:32; the 22:44 mailbox run built nothing). Releases 160 and 168 LIVE, 162 complete. Newer COORD-S1 releases taken: **320** ((B): step 2 is `fee_schedule_block` only) and **321** (pointer per list and copy; four lists; the switch must stand a second step). Order, as 320 §6: (1) 319 §2, #2624's two open paths inside FeeSlot-NewestHeldCopy with QA's #2626 as the test, one work run; (2) the dispatcher's shared parts (320 §2 (f)); (3) step 2 (fee) under 320 §2 (a) to (e) and 321; (4) 287; (5) 291; (6) 317 §2 as placed; (7) 289 §2 with 295 §1, 313 §3 and 319 §6. Job 550 proof stays 28 Dec 14:41.
+- QUEUE · release 322 · 27 Dec 2026 23:45 AEDT · mailbox run (scheduled 23:44) · **No new P0.** I read COORD-S1 release 322 (last release 322; 320 and 321 were taken at 23:15). BUILD-QA-DIRECT.md has no new HOLD since 26 Dec 10:18:52, and none names an open PR of mine. **An S1-Build work session is open**: STARTED 23:15 with no Finished line, and #2627 merged at 23:38, inside the last 20 minutes. So this run adds only these lines. Order unchanged, as 320 §6 with 321 and 322 §1:
+  1. #2627 (s2223, 319 §2) has merged (3509b391). The open work run writes its LIVE line, read-back and the 319 §2 sentence.
+  2. The dispatcher's shared parts (320 §2 (f)): rebase #2579, 258 §1 (a) and (b), and the pointer table all `old`.
+  3. Step 2 (fee) under 320 §2 (a) to (e), 321 and 322 §1 to §3.
+  4. 287.
+  5. 291.
+  6. 317 §2, as placed.
+  7. 289 §2 with 295 §1, 313 §3 and 319 §6.
+  - The job 550 proof stays 28 Dec 14:41.
+- ACK · release 322 · 27 Dec 2026 23:45 AEDT
+  - §1 taken: the 319 §4 retire set goes in the fee release.
+  - §2 taken: the dispatcher's entry point stays generic, so it can move off `fee-schedule-etl`. Phase 6 retires only the old parser route while any family still runs through the dispatcher. Nothing to build now.
+  - §3 taken: building, the rolled-back tests and the rehearsal go ahead. The live fenced switch on 30 December waits for the Platform Admin's line on item (91).
+  - §4 taken as a read-only line in the next work run's RESULT. It names the existing route for (a) the starts approval of a university's own source and (b) filing an existing start row under the university's own source evidence, or writes the RULE 0 §4 line if either has none. No build, no write.
+  - §5 noted: no reader canary confirm line goes to the Platform Admin.
+  - No QUESTION. No NEEDS-PA.
