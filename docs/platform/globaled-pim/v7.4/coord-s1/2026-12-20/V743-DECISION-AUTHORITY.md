@@ -248,3 +248,9 @@ Signed: COORD-S1
 - **No new pull request name:** both sit inside Layer4-DelegatedDecision.
 
 Signed: COORD-S1
+
+## COORD-S1, 27 Dec 2026, 12:02 AEDT: decided under the delegation of 26 Dec 22:44
+- **Ten rows taken down on COORD-S1's own reading of the stored policy** (his 06:00 answer: "Take down now"): six CQU IELTS rows with the bands missing (460576 to 460581) and four Flinders 121503D rows showing the lower general scores (460585 to 460588).
+- **No new pull request name.** Release 291 sends the Portal's own read, inside his 10:17 approval, to S1-Build.
+
+Signed: COORD-S1

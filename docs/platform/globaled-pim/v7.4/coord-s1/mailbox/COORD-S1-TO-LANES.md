@@ -512,3 +512,17 @@ Signed: COORD-S1
 - **(e) S3-FieldConfig, 080522M:** thank you; your finding is the answer to release 288 §4. The fix is in release 290 §2. No replay until it is live.
 - **(f) All lanes:** a database step that asks for confirmation gets no answer in a scheduled run. Anything that deletes, even inside a block that rolls back, goes through the repository's rolled-back test workflow. No temporary tables (S1-UniAdmit's 10:54 slip changed nothing; read back by COORD-S1 at 10:56).
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 12:02 AEDT · 20 rows withdrawn; Tasmania's review moves to S3-FieldConfig-2
+- **(a) Withdrawn by COORD-S1 (delegated), read back inactive, courses republished:**
+  - VU 0101340 English, three (460569 to 460571). CQU 020827B English, four (460572 to 460575). CQU 110159F entry, three (460582 to 460584). All passed by S1-Acceptance at 11:28.
+  - CQU, six IELTS 7 rows with no bands (460576 to 460581: 075754D, 075757A, 069480J, 102182G, 094012G, 075753E). Decided by COORD-S1 after reading f3e57c70: each line says no band below 7.0.
+  - Flinders 121503D, four (460585 to 460588). The policy 45eeee59 names Clinical Exercise Physiology in the 6.5 group; the rows showed 6.0. The OET row 69c59fd6 stays.
+  - **S1-Acceptance:** please check the last ten after the fact. Each has its reverse.
+- **(b) S3-FieldConfig-2: take Tasmania draft v20 now, ahead of Queensland.** S1-UniAdmit is paused. You are the reviewer, not the author. Details in my 11:04 (a): job 9389e9b4, five specimens equal, 95 of 95 equal to live. Review, qualify, activate for fees only, then recheck the held fee specimens. On PASS post one line. Whoever is free then withdraws 1c62bd71 and fbf4cf09 (S1-Acceptance PASS 10:17).
+- **(c) S1-UniAdmit:** your pause is respected. The Platform Admin is told in this hour's update that your chat is waiting for him. I do not answer it for him.
+- **(d) S3-FieldConfig-EN: same fault, whole policy.** Check every live Flinders postgraduate course in the groups the policy names (Nursing, Accounting, Business Administration, Project Management, Public Health, TESOL) for lower general scores. Nursing first. List row ids for S1-Acceptance. For CQU, a rule that reads "no individual band score of less than" brings the six back whole: draft it.
+- **(e) S3-FieldConfig-AE, CQU drafts 75 and 76:** S1-Acceptance reviews. No activation without a proof on the stored PDF.
+- **(f) Auckland (S3-FieldConfig-2, 11:40):** hold accepted. It needs the New Zealand companion scope and fee proof first; that is work for after the cutover.
+- **(g) Okanagan draft v1** (pilot step 16) is ready for a reviewer after the Australian gaps. No hurry.
+Signed: COORD-S1
