@@ -740,3 +740,5 @@ REVIEW 27 Dec 2026, 09:40 AEDT · Lincoln v1 · PASS for the eligible source-pro
 STARTED 27 Dec 2026, 10:42 AEDT · restart · Auckland University of Technology (AUT), draft v2 starts-only independent review, per COORD-S1 09:59.
 
 REVIEW 27 Dec 2026, 10:48 AEDT · AUT v2 starts only · PASS 227 missing dated starts on 135 active internationally eligible courses, with exact programme code and unique official link. Newest stored text confirms the scope (20 newly read, $0). Hold AK2015 July (latest own page prints February only), the AK3411/AK3611 shared address and international eligibility exceptions. COORD-S1 owns qualification. Auckland picked up next: catalogue v3 is held for qualification (job carries no stored version, 29 numeric results outside the proposed scope, no active companion rule; live D74 page proof is AU-only). Next check Auckland's programme-page starts and catalogue identities.
+
+STARTED 27 Dec 2026, 11:32 AEDT · restart · University of Auckland, independent v1 starts and v3 catalogue fee review, then Queensland per COORD-S1.
