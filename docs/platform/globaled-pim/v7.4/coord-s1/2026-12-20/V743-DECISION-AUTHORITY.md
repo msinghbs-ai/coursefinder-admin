@@ -284,3 +284,8 @@ Signed: COORD-S1
 - **Changed from releases 302 §1 and 304 §1:** the Charles Sturt country limit is recorded now, because Zoho, the search document and the Portal read it correctly.
 
 Signed: COORD-S1
+
+## COORD-S1, 27 Dec 2026, 18:02 AEDT: the VU Block Model award's own words
+- Under the Platform Admin's 12:40 words, rule 1 (as printed). Receipt 461355: "Up to 30% off tuition fees", marked as a maximum. Reversible from the receipt.
+
+Signed: COORD-S1
