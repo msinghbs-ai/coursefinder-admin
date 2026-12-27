@@ -2157,3 +2157,5 @@ Finished: 27 Dec 2026, 13:02:29 AEDT
 STARTED 27 Dec 2026, 13:52:48 AEDT · restart · English lane: recover current COORD orders and last restart checkpoint, verify current reader/coverage, complete next permitted evidence and C6 work.
 
 CLAIM · 27 Dec 2026, 13:54:57 AEDT · EN · Central Queensland University | C6 drafts 77/78 independent wording verdict, check effective inheritance and signed route. Flinders independent review followed by exact unresolved accounting/OET scope; no canonical correction by EN.
+
+HANDED-ON · 27 Dec 2026, 13:55:17 AEDT · CQU English 77/78: S1-Acceptance 13:42 wording PASS all 21 programme rows, Nursing negative; live draft state reviewer/activation null, 77 effective empty and 78 effective four inherited patterns exactly unchanged. No draft-aware signed B6 route or activation; 73/106. CLAIM · 27 Dec 2026, 13:55:17 AEDT · Flinders English only: inspect 089466G/095000C and broader selected-area OET scope, exact current own evidence; 122 reviewed IDs still active (90 lower +18 OET withdraw recommendation, eight undecided, six keep). COORD owns decisions.
