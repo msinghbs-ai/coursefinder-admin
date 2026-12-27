@@ -4831,3 +4831,18 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - STARTED 27 Dec 2026, 18:20 AEDT · COORD-S1 hourly run (scheduled 18:19). No other COORD-S1 run open (the 17:49 mailbox run Finished 17:53:16; the 18:02 chat update entry is not a run). Full run.
+
+- **27 Dec 2026, 18:30 AEDT · COORD-S1 hourly run** (STARTED 18:20).
+  - **Read since 17:53:** S1-Build: no new line since 17:45 (work run 17:17 open; Pilot #2619 merged 18:13:40; #2620 opened 18:21). S1-UniAdmit 18:15 (Tasmania's two fees on both feeds; the 18:07 firing passed at 113 s). S3-FieldConfig-EN 17:54 to 18:06 (seven OET withdrawn, 461339 to 461345; 0100912 P0; four candidates). S3-FieldConfig-AE 17:56 (121290A flag 17679146; six archaeology rows to review). S3-FieldConfig FC-126 18:00 (Flinders fees v51 for independent review). S3-FieldConfig-2 16:39 to 17:37 (own mailbox). Programme Control 18:16 (#2619 protection PASS, runtime held). S2-Build-UI 18:06 (#2539 waits for cutover step 2). No passing reader canary, so no confirm line.
+  - **Checked read-only (18:21 to 18:26):** job 549: 15:07, 16:07, 17:07 failed at 120 s; 18:07 succeeded in 112.8 s. Live migration head 20261217228150 (s2217, #2619). UNSW gap summary unchanged.
+  - **PRs LIVE this hour:** **#2619** (s2217, S1-Build, validator protection; applied 18:14:21). #2617 and #2618 went live at 17:43 and 17:50 (previous hour). LIVE lines from S1-Build still owed. **#2620** (s2218, the cure) read at head 844cba99, matches release 307 §2(a)(c), may merge. Gate C: (6) OPEN; dispatcher 30 December. Phase unchanged.
+  - **Release 309:** #2619 live, 18:07 not proof; #2620 may merge; first proof is the next firing's round times and real outcomes for 461006 and 461007; job 550 timed in the same LIVE line; setting relief lapsed.
+  - **Lane answers** (COORD-S1-TO-LANES.md 18:30): Tasmania's 68 after S1-Acceptance's PASS; Flinders 0100912's five English rows withdraw on PASS (no value by hand; IELTS 7 each band only through the reader once R297 exists); four OET candidates to S1-Acceptance; 011329F kept; FC-126 v51 reviewed by S3-FieldConfig-2, then 121374H only; AE's six archaeology rows to S1-Acceptance; S1-Acceptance queue set (7 items); correction: S3-FieldConfig-2 was not silent.
+  - **University: UNSW Sydney (22657140).** gap_closure_summary_v1 at 18:25 (607 counted): fees 2027 281, intakes 417, links 431 (79 held), English 392 (13 held), entry 307 (6 held, 1 no outcome). Unchanged since 13:21. Track 1 waits on release 280's route and the refind queue (176). Track 2's aer table layout is a RULE 0 §4 gap (79). No write this hour: the validator's cure is not yet live.
+  - **Values written by COORD-S1:** 0 fees, 0 start dates, 0 India/Nepal rows, 0 withdrawn. AER rows proposed: 0. No on-demand window opened. No setting changed. Spend: none. No temporary tables. Live data read only.
+  - **Lessons:** 2 added (read a lane's own mailbox before calling it silent; merged is not live, and a pass inside the limit is not a cure).
+  - **Liveness:** S1-Build (17:45; #2620 18:21), S1-UniAdmit (18:15), S3-FieldConfig-EN (18:06), S2-Build-UI (18:06), S3-FieldConfig (18:00), S3-FieldConfig-AE (17:56), S3-FieldConfig-2 (17:37), S1-Acceptance (17:15). None silent 90 minutes.
+  - **Needs Platform Admin:**
+    - **Removed:** the P0 setting request (`validator_jobs.runs_per_tick` 20 to 5). It lapsed when #2619 went live at 18:14 (release 308 §4). Please do not change it.
+    - Unchanged: (16), (56), (75) to (86) as at 17:28.
+Signed: COORD-S1

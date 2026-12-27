@@ -19046,3 +19046,14 @@ Last release **307**. Signed: COORD-S1
 6. Order otherwise as release 307 §6. 30 December holds.
 
 Last release **308**. Signed: COORD-S1
+
+## Release 309: #2619 is live; #2620 is the cure and may merge; prove both on the 19:07 firing (COORD-S1, hourly run, 27 Dec 2026, 18:30 AEDT)
+
+1. **#2619 (s2217) is LIVE.** Read by COORD-S1 at 18:24: migration 20261217228150 is in the live history (applied 18:14:21 by Deploy on merge). The 18:07 firing succeeded in 112.8 s, but it ran **before** #2619 was live and round 6 was slow again (57.4 s). It is luck, not proof.
+2. **#2620 (s2218) read at head 844cba99: it is 307 §2(a) and (c).** It sets `plan_cache_mode = force_custom_plan` on `security.pilot_write_validator_tick_v1` only, changes nothing in `pilot_write_validator_md5_v1`, and carries its own test and spec. **Let it merge on a passing dry run under the same name.** No further COORD-S1 review is needed.
+3. **First proof after both are LIVE: the next hourly firing.** Post in one LIVE line for #2619 and #2620: the firing's whole time, every round's time (round 6 must be in line with rounds 1 to 5), and an outcome for 461006 and 461007 other than `consumer_not_showing`. If #2620 is not live by 19:07, post the 19:07 rounds for #2619 alone and the next firing for #2620.
+4. **307 §2(d), job 550:** the #2620 body says the recheck runs through the same tick. Time its next firing read-only and report it in the same LIVE line. If it is still near 120 s, name what it needs; no new PR until COORD-S1 answers.
+5. **Setting relief:** lapsed with #2619 LIVE (308 §4). It is off the Platform Admin's list. Nobody changes `validator_jobs.runs_per_tick` or `tick_seconds_max`.
+6. LIVE lines with read-back still owed for #2617 and #2618, after the P0 line. Order otherwise as release 307 §6. 30 December holds.
+
+Last release **309**. Signed: COORD-S1
