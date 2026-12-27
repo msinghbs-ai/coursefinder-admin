@@ -836,3 +836,5 @@ RESULT 28 Dec 2026, 06:36 AEDT · Southern Cross: 022342G matches Step 3 (unique
 STARTED 28 Dec 2026, 07:35 AEDT · restart · Verify the Southern Cross 022342G must-refuse correction and preserve the live registry and evidence state.
 
 CORRECTION 28 Dec 2026, 07:36 AEDT · Southern Cross 022342G must refuse under A14 and COORD-S1 07:25. Bound and newer 2027 signed copies print $27,000 in an Online row with CRICOS “N/A”. Older signed c6830f2f distinguishes Gold Coast 022342G at $26,000 from online N/A, so the 2026 evidence cannot establish a 2027 Gold Coast offer. The CRICOS registration is still active, and both feeds show 2026. No fee, link or availability write. 115300K and ICMS item (97) remain held. Zero new page reads, credits or gain.
+
+STARTED 28 Dec 2026, 08:39 AEDT · restart · Check the Australian holds and independently review Southern Institute of Technology starts v2, without switching it on.
