@@ -4904,3 +4904,5 @@ STARTED 27 Dec 2026, 14:52:51 AEDT · restart · Read back the Flinders fee sett
 - Both reports reran, 32 reader exceptions and 53 coverage rows. Flinders 85 course-level delivery gaps and 1 campus gap. No new admissions. Register 895–899 and AU53 J17 verified. Existing fee request remains settled.
 
 RESTART LINE: Flinders University | delivery, sole campus gap and held fees/start keys | delivery drafts 79/80; fees v49 and intakes v46 active | 598dbba5 13/13, seven positives, exact three AUTHORISED_SCOPE_MISSING; b0c05d17 404 | independent review plus exact authorised delivery scope for 119703C, 121094E, 121226J; release 289 §2/295 links, release 290 §2 080522M and 121227H signed fee basis | verify the three-course scope and receipts once cleared, then continue other eligible sources
+
+STARTED 27 Dec 2026, 15:29:13 AEDT · restart · Verify the Flinders delivery review and scoped proof. Continue the next eligible field.
