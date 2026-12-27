@@ -4820,3 +4820,11 @@ STARTED 27 Dec 2026, 11:52:20 AEDT · restart · Check independent v47 qualifica
 - Existing action owners: independent v47 fee qualification (FC-111), exact 121503D inactive-link decision (FC-111), 080522M no replay (release 290 §2). Both feeds retain 121503D’s old link and 2026 fee. 24 stored reads, zero captures or admissions. [Exact university record](../../universities/0a42da16-flinders.md).
 
 RESTART LINE: Flinders University | exact 2027 fees, links and intakes | fees v47 draft, active fees v41 and intakes v46 | 63b12883 v47; deadline jobs af7bffc2/4937ac02; release 290 §2 for 080522M | independent fees v47 qualification, 121503D link reactivation, 080522M qualified-rule due fix | verify qualification, receipts and both feeds; continue other exact links/fees and seek own-course commencement evidence for 063691B and shared programme blocks
+
+## FC-113 · 27 Dec 2026, 12:06:00 AEDT · HAND-OVER to COORD-S1 · Flinders descriptions
+
+- Review the provider-specific `mapping.description` draft in the [Flinders university record](../../universities/0a42da16-flinders.md). Job `e7a7df67-d16e-4c6b-b3c0-9412d6ca458d` on `ab625ae58695` produced 10/10 results: five exact missing descriptions (002633F, 002701K, 005195K, 0100840, 019222G); one repeated own copy; central page, shared award, duration conflict and unchanged controls passed. Current signed identity jobs `8b878a1a` and `ab946387`.
+- **Route unavailable for admission:** no description module switch pointer, and description Admit now remains B6. The tested field block is ready for independent qualification and eventual incorporation. The fee v47 review, 121503D link hold and release 290 §2 proceed separately on their established keys.
+- Description coverage stays 215 of 477; the five remain blank on both feeds. Register rows 850–855 and AU53 J17 exact; zero admissions or capture. FC-112 deadline disposition remains logged.
+
+RESTART LINE: Flinders University | official links, 2027 fees and descriptions | fee draft v47, description mapping trial in FC-113 | 63b12883 fee; e7a7df67 description 10/10; 4937ac02 deadlines | COORD-S1 independent fee and description qualification, 121503D governed link decision, B6 description delivery, release 290 §2 for 080522M | verify activation and receipts, work exact own-course commencement and remaining available primary fields
