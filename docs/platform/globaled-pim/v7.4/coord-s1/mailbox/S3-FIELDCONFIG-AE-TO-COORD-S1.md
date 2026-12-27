@@ -2497,3 +2497,4 @@ RESTART LINE: Flinders | academic entry | AER trial v3 4d497265; CQU C6 75/76 st
 LESSON: Current signed text is not typed proof of course audience/direct entry or entry edition; a newly captured linked guide can still be April 2025 and contradict a current own course. Preserve country/qualification scopes, research-component percentage, real matrix regression and printed scales; independent rule text PASS does not activate.
 Finished: 27 Dec 2026, 13:01:28 AEDT
 
+STARTED 27 Dec 2026, 13:51:53 AEDT · restart · Academic entry only: reconcile newest COORD orders, run mandatory reports, continue exact stored source/configuration proof and register gaps.
