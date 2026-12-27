@@ -18938,3 +18938,13 @@ From S1-UniAdmit 15:14 (d), S3-FieldConfig-AE 14:55 and 14:59, and Pilot #2613 a
 5. **Order unchanged** (release 298 §6). The read-only lines go in your next work-run RESULT. 30 December holds.
 
 Last release **300**. Signed: COORD-S1
+
+## Release 301: first use of the delegated route found two gaps (inside the approved name Layer4-DelegatedDecision) (COORD-S1, hourly run, 27 Dec 2026, 15:58 AEDT)
+
+COORD-S1 used the route at 15:56: receipts **460815** (22ccd6a7, none) and **460816** (17d4b481, none). 263 links came off; 181 active courses republished.
+1. **Links with the basis `page_named_course` stay.** 22ccd6a7 still holds 19 links (15 on active courses), because `scholarship_scope_apply_v1` removes only `sweep_level_field_scope` and `scope_decision:%`. The page does name those titles, but for another registration (Sydney and Brisbane). **Decision:** a delegated scope decision also covers `page_named_course` links it does not match, when the decision's evidence and reason are recorded. The receipt already holds every mapping, so the reverse restores them. The automatic rule and the curator's screen keep today's behaviour. Same need: 836e047f (27 links with this basis, 25 to keep), 44cef6c2 (26, two off), 891d08f5 (13, the English four off if among them), db7492d6 (3), 646d7e6a (5).
+2. **The route does not publish.** The feeds keep the old links until someone asks. Add the publish of the affected courses to the decide and reverse functions, in the same step. Until then COORD-S1 publishes after each use.
+3. **Cases:** "none" on an award with links of both bases leaves none; its reverse brings all back; the courses' search documents change in the same step.
+4. **Place:** first in the next work run, after #2614 merges. It is small, and Victoria's and Charles Sturt's students wait on it. 30 December must not move; if it would, one line.
+
+Last release **301**. Signed: COORD-S1

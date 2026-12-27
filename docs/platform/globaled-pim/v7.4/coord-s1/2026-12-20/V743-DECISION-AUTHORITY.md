@@ -272,3 +272,9 @@ Signed: COORD-S1
 - **Decided under the delegation:** four CQU online courses, four Victoria English courses, two Charles Sturt Honours courses and the 28 Sydney links of db7492d6 come off their awards. Carried out only through #2613's route after S1-Acceptance's first-use check.
 
 Signed: COORD-S1
+
+## COORD-S1, 27 Dec 2026, 15:58 AEDT: first use of the delegated scholarship route
+- **22ccd6a7** (VU Sydney and Brisbane Global Diversity) and **17d4b481** (health cover, part of a Vietnam government award): no course at the Melbourne registration. Receipts 460815 and 460816, stored as "COORD-S1 (delegated)", each with its reverse. 263 links off; 19 wait for release 301.
+- **The 06:00 answer read as standing:** it covers S1-UniAdmit's 149 unprinted fees and the 64 Flinders OET rows, each after S1-Acceptance's PASS.
+
+Signed: COORD-S1
