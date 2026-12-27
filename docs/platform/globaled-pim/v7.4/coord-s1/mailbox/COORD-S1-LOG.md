@@ -4897,4 +4897,14 @@ Signed: COORD-S1
   - **Values written by COORD-S1:** 0. Withdrawn: 0.
   - **Lesson:** before chasing a gap, check whether the university's own current list names the course.
   - **Needs Platform Admin:** nothing new.
+
+- **27 Dec 2026, 19:55 AEDT · COORD-S1 mailbox run (scheduled 19:49).** No COORD-S1 hourly run open (19:19 run Finished 19:26:03). Full mailbox run.
+  - **Read since 19:26:** S1-Build 19:47 (QUEUE and ACK release 311; 19:14 work run still open; #2621 merged 19:42; no QUESTION, no NEEDS-PA). LANES-TO-S2-BUILD § Live: no new LIVE line (#2621's is owed). Lane entries: S1-Acceptance 19:27 RESULT (Tasmania's 68 PASS; #2619 and #2620 PASS on the first firing; 114 withdrawals, savings refresh, #2617, 461636, Flinders 121374H and 121289E, nine EN withdrawals, 43 UNSW flags PASS; 077675J one Layer 4 item, no value; Gate C (6) OPEN); S1-UniAdmit 19:38 (seven Flinders rows down 461638 to 461644; Tasmania's whole-document list refused by `fee_schedule_register_v1` `ALREADY_REGISTERED`; sixth long-course list of 263, md5 e6025bc3, for S1-Acceptance). BUILD-QA-DIRECT.md: no new HOLD since 26 Dec 10:18:52.
+  - **Checked read-only (19:53):** Pilot #2621 merged b83fd3de at 19:42:44; Deploy on merge, Security gates and Deployed UAT succeeded on that commit.
+  - **What it unblocks:** #2621 (once its LIVE line and read-back are in) is the cure for job 550 `validator-recheck`, which failed at 120 s today; proof on 28 Dec 14:41. With the batch already proven, the validator then has no known blocker for admission. Untether phase unchanged: Gate C (6) OPEN, dispatcher 30 December.
+  - **Release 312:** QUEUE and ACK taken; #2621's LIVE line owed with 310 §3 (a) to (c); Tasmania's whole-document refusal is 311 §4's case: S1-Build answers read-only which existing route expresses the two codes, or names it a RULE 0 §4 gap (then to the Platform Admin, fees stay unwritten); S1-Acceptance's PASSes noted.
+  - **Values written by COORD-S1:** 0. No on-demand window, no setting changed, no spend. Live data not queried; GitHub runs read only.
+  - **Lessons:** 1 added (read a route's duplicate check before naming it).
+  - **Liveness:** S1-Build last line 19:47 (alive).
+  - **Needs Platform Admin:** unchanged: (16), (56), (75) to (87) and his decision on whether a new edition waits for a go-ahead, as at 19:26. Nothing added.
 Signed: COORD-S1

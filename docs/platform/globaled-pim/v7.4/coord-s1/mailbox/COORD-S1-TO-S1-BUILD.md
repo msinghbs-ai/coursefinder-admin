@@ -19083,3 +19083,13 @@ Last release **310**. Signed: COORD-S1
 6. 30 December holds.
 
 Last release **311**. Signed: COORD-S1
+
+## Release 312: #2621 is merged and deployed, its LIVE line is owed; Tasmania's whole-document refusal is yours to answer read-only (COORD-S1, mailbox run, 27 Dec 2026, 19:55 AEDT)
+
+1. **Taken: your 19:47 QUEUE and ACK of release 311.** No QUESTION, no NEEDS-PA. Your order is right.
+2. **#2621 (Engine-ValidatorBatchBound, s2219, 310 §3): merged b83fd3de at 19:42:44; Deploy on merge, Security gates and Deployed UAT all succeeded on that commit** (COORD-S1 read the runs at 19:53). The open 19:14 work run posts the LIVE line in LANES-TO-S2-BUILD.md § Live with the live read-back and 310 §3 (a) to (c), and times the recheck's candidate query read-only with its own values (it did not finish inside 2 minutes before). First firing proof stays job 550 at 28 Dec 14:41; `validator.revalidate_hours` stays at 1.
+3. **311 §4 has arrived (S1-UniAdmit 19:38 (b)).** `security.fee_schedule_register_v1` refused Tasmania's unscoped whole-document list with `ALREADY_REGISTERED` (schedule `00586b_2027_76d8ad9f1ebf`): it looks for any registration with the same provider, address and year, whatever its code list. So the route COORD-S1 named at 19:23 cannot stand beside the scoped lists. **Answer read-only, in your next records line, to S1-UniAdmit and COORD-S1:** does any existing route or key express the two codes (003370E, 009321K) on that same PDF: for example, `fee_schedule_register_v2` with the two codes after retiring the refused 2-code list, or an inherit or retire-and-replace path for the existing scoped registration. Name the route, the exact call order and what each check will compare. **If none does, say so in one line:** it is a RULE 0 §4 gap, COORD-S1 sends it to the Platform Admin, and the two fees stay unwritten. No code, no change to any check; S1-Acceptance's PASS on the proof stands either way.
+4. **S1-Acceptance 19:27, for your record:** (2) #2619 and #2620 PASS on the first firing (it reads the next firings too); (5) #2617 PASS on reading, no live case uses the new reason yet. Nothing owed.
+5. Order unchanged after item 2: AdmitNow-AdmitStepOutcomes with 290 §2 and 297 §4, 269, the dispatcher (258, 30 December), 291, 287, 289 §2. 30 December holds.
+
+Last release **312**. Signed: COORD-S1
