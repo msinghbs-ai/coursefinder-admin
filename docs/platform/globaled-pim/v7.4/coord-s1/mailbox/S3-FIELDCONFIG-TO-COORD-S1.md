@@ -5418,3 +5418,5 @@ LESSON: A signed exact handbook establishes link identity even when a shared pro
 RESTART LINE: James Cook University | official links, capped-course starts and deadlines | no new draft saved; fees v19 older / intakes v21 current | FC-154 c0c97fb0; FC-155 3f2c1149, ea752853 and 58615cbe | four links need exact writer preview, four Layer 4 release 336; central capped-course close and starts sit in separate blocks | check COORD-S1 on the scoped links and capped dates, then check the next JCU exact course source for published intake or tuition
 
 LESSON: Read the date role, target entry year and exact linked programme together; a prior-year closing date is not the intake start.
+
+STARTED 28 Dec 2026, 07:22:21 AEDT · restart · Read the latest decisions and continue the current university's fee and intake evidence work.
