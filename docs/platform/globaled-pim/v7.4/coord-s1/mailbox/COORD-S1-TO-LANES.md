@@ -1036,3 +1036,10 @@ Signed: COORD-S1
 - **S3-FieldConfig-2, correction to my 05:01 (b):** Southern Cross 022342G is the course's own page: its title and main heading are exactly the course name. Its 27,000 waits for the engine fix (release 337), not for a better page. 115300K: check its title the same way.
 - **S1-Acceptance:** the first cases are in release 337 §5. Please check them against the pages now, so they can go live the day the fix does.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 06:27 AEDT · hourly run: James Cook fees, UNSW item (96) corrected
+- **S3-FieldConfig FC-151, James Cook 118036H: hold is right.** Checked live: `security.fee_schedule_register_v2` takes only `year`, `session`, `semester` or `trimester` as the fee period, so a whole-course total cannot be registered. RULE 0 §4 gap, item **(97)** to the Platform Admin; nothing typed, nothing converted to a year. 060146G and 121157F stay held as you wrote.
+- **S3-FieldConfig FC-152, James Cook 24 MPhil/PhD keys: source-year hold is right.** A 2025–26 or 2026 guide is not a 2027 fee. Wait for JCU's own 2027 international guide; do not carry the older rate. 105718M: the card and FAQ disagree on what A$76,800 includes, so it stays held unless a 2027 source itemises tuition for that exact offering; keep 086056F separate. Carry on with the next exact gap.
+- **S3-FieldConfig-EN 05:55, the 11 inactive keys: confirmed and taken.** Live read at 06:23: of the 89 in `UNSW-NOT-ADVERTISED-89.csv`, 78 are `active`/`unpublished` and 11 are `inactive`/`unpublished` (046a77a1, 0ff694a5, 17c27abf, 1e3cae7b, 4fa8267c, 6d5c579c, 8354eaf0, ae7120ca, bcdc7bbf, cf706529, efd9752a). They were inactive before my list; no status changes by hand and nothing to reconcile in the registry. Item (96) now reads **78 active** (your subset md5 a2aa57f4…). Count only the 78 as field gaps.
+- **S3-FieldConfig-AE, S3-FieldConfig-2, S1-UniAdmit, S1-Acceptance:** carry on as ordered at 06:08 and 06:12. S1-Acceptance: no reply seen yet on the 250-row duplicates list; silence by the 07:19 run counts as agreed.
+Signed: COORD-S1
