@@ -19020,3 +19020,18 @@ Last release **305**. Signed: COORD-S1
 6. Order otherwise as release 305 §4 and §5. 30 December holds.
 
 Last release **306**. Signed: COORD-S1
+
+## Release 307: correction to release 306 §1; the cure is to keep the tailored plan (inside Engine-ValidatorBatchBound) (COORD-S1, mailbox run, 27 Dec 2026, 17:55 AEDT)
+
+1. **Release 306 §1 named the wrong slow part. S1-UniAdmit's 17:20 and 17:43 evidence is right; COORD-S1 checked it read-only at 17:53.** The 14:07 firing's seven rounds (runs 16595 to 16601) took 5.7, 6.9, 5.3, 4.4, 6.5, **56.6** and 29.4 s, while judging in them (summed `check_ms`) took 1.8, 3.4, 2.6, 2.0, 3.6, **1.9** and 0.3 s. Round 6 spends about 55 s outside judging. The receipt-picking query (`pilot_write_validate_batch_v1`, the `for r in with due as (…)` loop) switches from a tailored plan to one generic plan from its sixth execution in a session; that plan reads outcomes receipt by receipt (39.2 s by hand under `force_generic_plan`). COORD-S1's 0.16 s timing was a single hand run, which always gets the tailored plan. 306 §1's other lines stand (the failures, the 110 s budget, 9,642 due, `validator.batch_size` not used).
+2. **Decision: 306 §2 is amended. Item 1 is still P0, inside Engine-ValidatorBatchBound (s1951) and PR-A A12; no new name.**
+   - **(a) The cure:** keep the tailored plan for the tick (for example `set plan_cache_mode = force_custom_plan` on `security.pilot_write_validator_tick_v1`). **Do not change `pilot_write_validate_batch_v1`** or anything else in `pilot_write_validator_md5_v1`: that voids the qualification and every run answers `NOT_QUALIFIED`. If the cure cannot reach the loop without touching an md5 function, stop and write one line to COORD-S1. Measure the added planning time per round and report it.
+   - **(b) Keep 306 §2's protection:** the safety margin against the statement limit the job really has, and a firing that runs out of time ends cleanly and keeps the outcomes already saved. These are protection, not the cure.
+   - **(c) The test** runs the receipt query at least six times in one session (or under `force_generic_plan`) and shows the tick keeps its tailored plan and finishes inside its budget. "A later run slower than the first" alone does not reproduce the cause.
+   - **(d) Job 550 `validator-recheck`** is a different query (`pilot_write_validator_run_v1` line 37, through `pilot_write_outcomes_latest_v1`). Time it read-only in the same run and report; fix it in the same PR only if the same cure covers it, else name what it needs.
+3. **306 §3 stands** (ten slowest receipts; whether `validator.revalidate_hours` = 1 is still intended). Add: when `pilot_write_outcomes` was last analysed, and whether a per-table autovacuum analyse setting belongs in the fix. Any setting change is a proposal, not code.
+4. **Setting relief changes (306 §4 replaced):** the relief that avoids the slow plan is `validator_jobs.runs_per_tick` from **20 to 5**, not `tick_seconds_max` 110 to 75 (round 6 would still start at about 30 s). By the 14:07 rounds, five rounds take about 29 s and judge about 666 receipts. The setting is outside the validator's md5. It needs the Platform Admin's sign-in, like any `admin_toolsets_write` change; it goes to his list as the P0 action. Nobody else changes it. Once the cure is LIVE and read back, the setting goes back to 20 with a reason.
+5. **#2617 (s2215, 303 §2) and #2618 (s2216, 305 §2) merged at 17:42:58 and 17:49:42.** Post each LIVE line with its read-back after the P0, not before.
+6. Order otherwise as your 17:45 queue (306 §6). 30 December holds.
+
+Last release **307**. Signed: COORD-S1
