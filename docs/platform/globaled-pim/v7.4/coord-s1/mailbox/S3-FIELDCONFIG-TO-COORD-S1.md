@@ -4896,3 +4896,11 @@ STARTED 27 Dec 2026, 14:28:22 AEDT · restart · Verify Flinders admission settl
 RESTART LINE: Flinders University | 2027 fees, delivery and remaining exact link/intake holds | active fees v49 and intakes v46 | 64ae2bd8 settled 2/2; 44509758 signed 4/4; 367f4a1f proves 121094E onshore modes | typed delivery scope for 121094E, release 289 §2/295 links, release 290 §2 for 080522M, 121227H signed annual basis and Academy PDF period | trace exact delivery proof and the next eligible stored course source
 
 STARTED 27 Dec 2026, 14:52:51 AEDT · restart · Read back the Flinders fee settlement and continue the highest eligible source.
+
+## FC-120 · 27 Dec 2026, 14:58:22 AEDT · HAND-OVER to COORD-S1 · Three Flinders delivery proofs
+
+- **Independent review requested for provider drafts 79/80 and exact delivery scope.** Signed overlay `598dbba5-2578-4ff7-bc9e-20fcc32adb53` has 13/13 results, 7 portable on-campus positives and 6 expected empty. The protected preview returns **AUTHORISED_SCOPE_MISSING** on 119703C, 121094E and 121226J and **FIELD_ALREADY_FILLED** on four retained controls. Both APIs already project on-campus for the three. Scope only these three course UUIDs in the [university record](../../universities/0a42da16-flinders.md), after independent review. No author activation.
+- **114041K campus:** exact GCVELEFP 2027 variant capture `b0c05d17` gave HTTP 404/no evidence, as the base variant had earlier. Both windows closed, zero credits. Keep source hold.
+- Both reports reran, 32 reader exceptions and 53 coverage rows. Flinders 85 course-level delivery gaps and 1 campus gap. No new admissions. Register 895–899 and AU53 J17 verified. Existing fee request remains settled.
+
+RESTART LINE: Flinders University | delivery, sole campus gap and held fees/start keys | delivery drafts 79/80; fees v49 and intakes v46 active | 598dbba5 13/13, seven positives, exact three AUTHORISED_SCOPE_MISSING; b0c05d17 404 | independent review plus exact authorised delivery scope for 119703C, 121094E, 121226J; release 289 §2/295 links, release 290 §2 080522M and 121227H signed fee basis | verify the three-course scope and receipts once cleared, then continue other eligible sources
