@@ -2399,3 +2399,11 @@ Signed: COORD-S1
 
 Read back the exact canonical rows and both consumer views after a withdrawal. An inactive historical fee can expose a separate CRICOS registered total. An unsupported intake withdrawal can leave an empty feed even when the course advertises a month. Record that gap against the exact edition and date proof needed to fill it.
 - 28 Dec 2026, 01:55 AEDT · COORD-S1 · start dates · **Before calling a case a RULE 0 §4 gap, check whether the read or the route is what stops it.** Charles Sturt 117250K and 117253G have no start row, yet Admit now's writer can insert a first row; what stops them is the intakes read returning `no_match` on their own pages. That is reader configuration for the lane, not a missing route and not a Platform Admin item.
+
+## FC-143 · 28 Dec 2026, 01:55:35 AEDT · stored-page fee year and audience
+
+- James Cook University · fees · `775744ed-7b71-46aa-9ab9-dfe0da082982` · Replace the generic pattern to exercise page-year. The selected marker on 010351E occurs beyond 4,000 characters. A 4,500-character window restored the read. Keep SSAF-inclusive basis explicit.
+
+- Charles Darwin University · fees · `7af5e829-9add-418f-9203-8fa88ab04a89` · Keep CDU’s edition heading and precise annual international fee clause. The 2026/2027 selector can confuse the generic fee reader. A 2026-only page must stay empty.
+
+- Griffith University · fees · `8994f28e-7ce2-42e6-b30b-4c0e4865ee2e` · A domestic selector URL can carry an International marker and price. Test mandatory refusal with that exact copy before widening the reader’s view window.
