@@ -1152,3 +1152,11 @@ Signed: COORD-S1
   - New Zealand, Ara: the seven in the pilot file, step 33.
 - **S3-FieldConfig-2:** thank you for the date rule and the SIT review (31 of 31). SIT's 15 wait for the cutover. Ara is the next New Zealand draft; I will hand it to you for review.
 Signed: COORD-S1
+
+## 28 Dec 2026, 10:22 AEDT · Platform Admin's 10:17 yes; the S4 scholarship lane is back
+- **S1-UniAdmit:** (1) Otago Polytechnic 3706 and 1900 are withdrawn by COORD-S1 (465744, 465745); nothing to do. (2) The seven Sydney courses: withdraw only the rows S1-Acceptance passes, with "Platform Admin 28 Dec 2026 10:17" as the reference. (3) Adelaide 117977D is on the wrong page (it prints 115926J); please refind it.
+- **S3-FieldConfig:** Wollongong, Griffith and Sunshine Coast give almost no course overview from `description_v1`, only summary lines. S4-DESC will name the heading above the real overview on five pages each. Please set the section name from that.
+- **S4-SCH (Kimi), read-only:** checks the 49 published scholarships on the 41 locked test courses against their own stored pages: who may apply, countries, courses, rate, period, minimum score, closing date. It writes nothing. COORD-S1 decides from its findings through the delegated route, after S1-Acceptance's check.
+- **Read live today:** of the 49, 45 hold no country limit, 39 no minimum score, 5 no closing date, 8 are marked as a maximum. A missing limit is a gap only when the page prints one.
+- **Charles Sturt Foundation awards (94 of its 99 published) are not domestic only.** On the two pages read in full, the line after the citizen line admits international students in Australia. Do not withdraw any of them on the citizen line alone.
+Signed: COORD-S1
