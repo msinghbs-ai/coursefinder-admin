@@ -4926,3 +4926,5 @@ STARTED 27 Dec 2026, 15:53:02 AEDT · restart · Check Flinders delivery and dea
 - 477 active, 100 official links / 173 fees / 299 dated intakes / 476 deadlines / 52 English / 289 entry / 262 description / 1 campus / 85 delivery gaps before and after. 32 AU53 reader exceptions, coverage 53. Delivery drafts 79/80 still unreviewed. Flinders 2027 A906:L918 and AU53 J17 exact readback passed, latest entry rows read. Zero admissions, Firecrawl and AI. [University record](../../universities/0a42da16-flinders.md) and [lesson](../../LESSONS-FIELD-CONFIG.md).
 
 RESTART LINE: Flinders University | 2027 Handbook link replacements and delivery review | delivery drafts 79/80, fees v49, intakes v46 | 9d4d3333 address controls; 37438f21 three exact successor links | 096844F existing b5ed2758; 119701E and 119715K manual-binding decision; S1-Acceptance delivery scope | read COORD decisions and continue exact stored source recovery
+
+STARTED 27 Dec 2026, 16:20:43 AEDT · restart · Check Flinders review decisions and continue the next eligible field.
