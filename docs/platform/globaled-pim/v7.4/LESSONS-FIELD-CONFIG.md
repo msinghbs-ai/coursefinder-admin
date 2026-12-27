@@ -2528,3 +2528,5 @@ A 2027 Handbook award and month-only course card must be joined through signed e
 
 
 - 28 Dec 2026, 08:02:54 AEDT · Melbourne · academic_entry — old signed intl=true does not outweigh the explicitly selected Domestic raw text (six contradictions). Absence of printed course CRICOS is not stated N/A; a unique name requires audience and clause. 118471M internal progression isn't direct entry; 105697M current 2027 suspension is a registry review (page_text b1fe010b), not permission to archive. Keep India/Nepal/global and qualification scales separate; 35 source-copy actions and zero typed B6. Next: only after governed route/cutover; retain existing numeric values.
+
+- **28 Dec 2026, 08:24, COORD-S1 · an "international view" flag is not the audience.** A page can be read as the international view (address and markers right) and still say, in its own words, "Not available to student visa holders". Before a pass case or an admitted value rests on a page, read its availability line, not only the view flag. Six of eight Sydney pass cases were wrong for this reason. A check for it belongs in the provider's audience rule, read as configuration, never in code.
