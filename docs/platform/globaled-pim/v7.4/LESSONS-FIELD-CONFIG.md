@@ -2407,3 +2407,5 @@ Read back the exact canonical rows and both consumer views after a withdrawal. A
 - Charles Darwin University · fees · `7af5e829-9add-418f-9203-8fa88ab04a89` · Keep CDU’s edition heading and precise annual international fee clause. The 2026/2027 selector can confuse the generic fee reader. A 2026-only page must stay empty.
 
 - Griffith University · fees · `8994f28e-7ce2-42e6-b30b-4c0e4865ee2e` · A domestic selector URL can carry an International marker and price. Test mandatory refusal with that exact copy before widening the reader’s view window.
+
+- 28 Dec 2026, 01:56:29 AEDT · S3-FieldConfig-EN · Flinders English · **Don't convert award/campus or renamed-college proof into a test-score verdict.** Existing signed job ddab18a6-f5d3-4672-aa84-06a448aea505: 105119A active plus 2025 teach-out blocks; 082818A 2026 teach-out; 111468G/111469F/111470B/111472M exact onshore awards but old OET list near-name only. Preserve prior exact holds and current score until independent scope proof. No replay/capture. Independent 01:21 PASS confirms earlier 36 withdrawals, not new admission.
