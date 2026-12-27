@@ -2457,3 +2457,7 @@ Melbourne: require the explicit international offering year and the separately p
 - 28 Dec 2026, 04:24 AEDT · COORD-S1 · Flinders fees · A lane report written minutes before a live change reads as current when it lands. FC-147 (03:52) said the two Flinders fees had no 2027 amount; both went live at about 04:01. Before acting on a "no value yet" line, compare its time with the latest receipt times for the same courses.
 
 - 28 Dec 2026, 04:24 AEDT · COORD-S1 · UWA intakes · A source the public reader cannot open is a capture gap, not a licence to fill from a nearby fact. Capture the university's own file once by the on-demand route (robots allowing, never past a challenge page); until then the month-only rows stay held.
+
+## FC-148 · 28 Dec 2026, 04:31:10 AEDT · Flinders and James Cook intake evidence
+
+A 2027 Handbook award and month-only course card must be joined through signed exact intake evidence. Foundation and diploma calendar starts must also match the exact Academy track and term. Compare signed `011d2d98`, `6d26016f` and `acbe8b50`. At James Cook check the exact original asset ID and successor filename. All three PDFs already existed and the current calendar signer gave no typed rows (`a9bb00dc`).
