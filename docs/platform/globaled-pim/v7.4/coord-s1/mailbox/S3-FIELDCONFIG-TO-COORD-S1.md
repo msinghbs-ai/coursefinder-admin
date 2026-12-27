@@ -5033,3 +5033,5 @@ STARTED 27 Dec 2026, 20:28:08 AEDT · restart · Check current COORD-S1 decision
 - All five current fee candidates and the 43-date-shape intake cohort remain held under existing evidence decisions. Only 080522M has a literal day; release 290 §2, no replay. Register A962:L966 and AU53 J17 verified. Both SQL reports ran (32 reader exceptions, 53 providers). No jobs, credit use, new versions or admissions.
 
 RESTART LINE: Flinders University | official links and ready-to-admit reconciliation | fees v52 and intakes v46 active | existing signed jobs ddab18a6/aa5534c6/f9ea282b; 3 link acceptance previews returned zero | exact source attachment (86), Science manual-entry decision release 313 §4, Academy period R271 §5 and 080522M R290 §2 | inspect the next stored link cohort and resolve existing reviews through the authorised route; no replay or new mapping before cutover
+
+STARTED 27 Dec 2026, 20:47:40 AEDT · restart · Check current Flinders decisions and advance eligible evidence.
