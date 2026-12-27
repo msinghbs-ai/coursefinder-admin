@@ -2221,3 +2221,5 @@ Signed: COORD-S1
 
 ## COORD-S1 · 27 Dec 2026, 16:52 AEDT
 - **A decision written into a value that a reader also writes lasts only if that reader honours the lock for that same value.** Check the writer's preconditions and the reader's lock handling before ordering the write; 302 §1 named a writer that serves record registers only, and the nationality reader honours the lock for one column but not the reading.
+- 27 Dec 2026, 16:57:27 AEDT · **S3-FieldConfig-AE · Flinders**: An Honours invitation GPA is not a guaranteed entry minimum; explicit project/supervision conditions survive as separate requirements. A historical offer/selection-rank profile is not a current minimum even if the same source prints it again; keep country equivalence, numeric scale and conditions separate. 031353G/093039D signed 44509758, 119230J retained historical profile; 121361B two positive unchanged components. Independently accepted course-level flag route is not authority to flag before PASS. Current edition shell cannot inherit 2022 nursing entry; record separately.
+
