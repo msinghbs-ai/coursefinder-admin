@@ -1,0 +1,201 @@
+file,use,screen,module_v743,operation,database_functions,lines,in_the_merge
+supabase/functions/_shared/,Shared code for reading registers and pages (11 files),Every page,Shared parts,Runs in the background,,,Stays
+supabase/functions/coverage-sweep/,"The main background worker (75 files): finds pages, reads fields, checks and writes","Data delivery, Reader workbench","UniFinder, UniRead",Runs in the background,,,Stays
+supabase/functions/ondemand-run/,Starts a run for the universities a person asks for,"Run now, Admit now",UniAdmit,Runs in the background,,,Stays
+supabase/functions/ondemand-crawl/,Captures a university's pages for a run,Run now,UniScout,Runs in the background,,,Stays
+supabase/functions/ondemand-reader-callback/,Receives results from the reader container,Run now,UniRead,Runs in the background,,,Stays
+supabase/functions/fee-schedule-etl/,Reads a university's yearly fee list,Reader workbench,"UniRead, UniWrite",Runs in the background,,,Stays
+supabase/functions/firecrawl-monitor-webhook/,Told when a watched page changes,Models & services,UniScout,Runs in the background,,,Stays
+supabase/functions/admin-evidence-access/,Opens a saved page or file,University pages & captures,UniTrace,Runs in the background,,,Stays
+supabase/functions/evidence-link-index/,Indexes the links on saved pages,University pages & captures,UniTrace,Runs in the background,,,Stays
+supabase/functions/evidence-storage-dedupe/,Removes identical copies of saved files,Platform health,UniTrace,Runs in the background,,,Stays
+supabase/functions/aer-source-upload/,Attaches an entry requirements PDF,Entry requirements,UniScout,Runs in the background,,,Stays
+supabase/functions/dot-intake/,Receives data packages from producers,Data delivery,UniScout,Runs in the background,,,Stays
+supabase/functions/worker-boost-bulk-ingest/,Bulk reading for the Boost queue,Platform health,UniRead,Runs in the background,,,Stays
+supabase/functions/admin-user-management/,"Invites, roles, resets and deletes. Accepts only the CourseFinder Admin's address",Users & roles,Access,Runs in the background,,,Stays
+supabase/functions/platform-environment-control/,Keys and connections for outside services,Go-live checklist,Settings,Runs in the background,,,Stays
+supabase/functions/layer2-provider-control/,Page service keys and switches,Models & services,Settings,Runs in the background,,,Stays
+supabase/functions/layer3-provider-control/,AI key and model checks,Models & services,Settings,Runs in the background,,,Stays
+supabase/functions/provider-asset-access/,Shows university logos,Providers; Portal,Catalogue,Runs in the background,,,Stays
+supabase/functions/provider-asset-upload/,Uploads a logo,Providers,Catalogue,Runs in the background,,,Stays
+supabase/functions/provider-contact-control/,Saves contacts,Provider contacts,Catalogue,Runs in the background,,,Stays
+supabase/functions/provider-contact-import/,Imports contacts from a file,Provider contacts,Catalogue,Runs in the background,,,Stays
+supabase/functions/provider-contact-discover-scheduled/,Looks for contacts on a schedule,Provider contacts,Catalogue,Runs in the background,,,Stays
+supabase/functions/provider-contact-enrich-apollo/,Fills contacts from Apollo,Provider contacts,Catalogue,Runs in the background,,,Stays
+supabase/functions/layer1-operations-control/,Run and schedule a register by hand,Registers,UniScout,Runs in the background,,,Stays
+supabase/functions/layer1-operations-scheduled/,Runs registers that are due,Registers,UniScout,Runs in the background,,,Stays
+supabase/functions/layer1-register-etl/,Loads a register file,Registers,UniScout,Runs in the background,,,Stays
+supabase/functions/layer1-declarative-runner/,"Reads any register from its settings, with no code for each country",Registers,UniScout,Runs in the background,,,Stays
+supabase/functions/layer1-ai-induction-mapper/,Suggests how a new register's columns map,Registers,UniScout,Runs in the background,,,Stays
+supabase/functions/layer1-provider-facts/,Provider facts from registers,Registers,UniScout,Runs in the background,,,Stays
+supabase/functions/layer1-au-cricos-facts/,Course facts from CRICOS,Registers,UniScout,Runs in the background,,,Stays
+supabase/functions/layer1-au-depth/,Courses and campuses from CRICOS,Registers,UniScout,Runs in the background,,,Stays
+supabase/functions/layer1-nz-live/,New Zealand's NZQA register,Registers,UniScout,Runs in the background,,,Stays
+supabase/functions/layer1-ca-live/,Canada's register of institutions,Registers,UniScout,Runs in the background,,,Stays
+supabase/functions/layer1-destination-geo-loader/,Population figures for Australian places,Destination data,Catalogue,Runs in the background,,,Stays
+supabase/functions/statistics-edition-discovery/,Finds new statistics editions,Rankings & statistics,Catalogue,Runs in the background,,,Stays
+supabase/functions/qilt-au-etl/,Loads QILT,Rankings & statistics,Catalogue,Runs in the background,,,Stays
+supabase/functions/prisms-au-etl/,Loads PRISMS,Rankings & statistics,Catalogue,Runs in the background,,,Stays
+supabase/functions/statcan-ca-psis-etl/,Loads Canadian student numbers,Rankings & statistics,Catalogue,Runs in the background,,,Stays
+supabase/functions/ranking-layer1-etl/,Loads THE and ARWU rankings,Rankings & statistics,Catalogue,Runs in the background,,,Stays
+supabase/functions/ranking-the-official-etl/,Older THE loader,Rankings & statistics,Catalogue,Runs in the background,,,Stays
+supabase/functions/ranking-qs-official-etl/,Loads a QS file,Rankings & statistics,Catalogue,Runs in the background,,,Stays
+supabase/functions/ranking-publisher-import/,Uploads a ranking file,Rankings & statistics,Catalogue,Runs in the background,,,Stays
+supabase/functions/ranking-publisher-control/,Checks and applies that file,Rankings & statistics,Catalogue,Runs in the background,,,Stays
+supabase/functions/ranking-evidence-export/,Exports ranking evidence,Rankings & statistics,Catalogue,Runs in the background,,,Stays
+supabase/functions/website-api-v2/,"Website feed, version 2 (frozen)",API usage,UniPublish,Runs in the background,,,Stays
+supabase/functions/website-api-v3/,"Website feed, version 3",API usage,UniPublish,Runs in the background,,,Stays
+supabase/functions/website-course-api/,Older website feed (frozen),API usage,UniPublish,Runs in the background,,,Stays
+supabase/functions/wix-course-api/,First website feed (frozen),API usage,UniPublish,Runs in the background,,,Stays
+supabase/functions/zoho-api-v2/,"Zoho feed, version 2 (frozen)",API usage,UniPublish,Runs in the background,,,Stays
+supabase/functions/zoho-api-v3/,"Zoho feed, version 3",API usage,UniPublish,Runs in the background,,,Stays
+supabase/functions/zoho-course-api/,Older Zoho feed (frozen),API usage,UniPublish,Runs in the background,,,Stays
+supabase/migrations/,"Database changes in order. Every function a screen calls is made here (1,028 files)",Every page,Database,Support,,,Stays
+supabase/migrations-archive/,"Older changes, kept for the record (1,862 files)",No screen,Database,Support,,,Stays
+supabase/migration-history/,"Copy of what was applied live (1,179 files)",No screen,Database,Support,,,Stays
+supabase/tests/,Database tests (220 files),No screen,Database,Support,,,Stays
+supabase/live-capture/,Copies of live objects not made by a migration (31 files),No screen,Database,Support,,,Stays
+supabase/held/,Database changes on hold (57 files),No screen,Database,Support,,,Stays
+cloudflare/reader-burst/src/,Starts and stops the reader container,"Run now, Data delivery",UniRead,Runs in the background,,,Stays
+cloudflare/reader-burst/container/,"The page reader itself: 20 operations for fees, starts, entry and page text","Run now, Data delivery",UniRead,Runs in the background,,,Stays
+cloudflare/reader-burst/test/,Tests of the reader (29 files),No screen,UniRead,Runs in the background,,,Stays
+cloudflare/model-gateway/,"The one gate for AI calls, with a daily limit",Models & services,UniFinder,Runs in the background,,,Stays
+cloudflare/engine-pilot-bridge/,Bridge used for engine trials,No screen,UniRead,Runs in the background,,,Stays
+scripts/,Tools behind those jobs (83 files),No screen,"Build, test and release",Support,,,Stays
+tests/,"Screen and rule tests, and their sample pages (3,591 files)",No screen,"Build, test and release",Support,,,Stays
+docs/,"Screen map, API and release documents",No screen,"Build, test and release",Support,,,Stays
+public/,Release history page and browser security headers,Release notes,App frame,Support,,,Stays
+index.html,The page the CourseFinder Admin opens,Every page,App frame,Support,,,Stays
+package.json,Libraries and commands for the CourseFinder Admin,No screen,"Build, test and release",Support,,,Stays
+vite.config.js,Build settings for the CourseFinder Admin,No screen,"Build, test and release",Support,,,Stays
+wrangler.jsonc,The Cloudflare Worker: coursefinder-pilot,No screen,"Build, test and release",Support,,,Stays
+supabase/functions/layer1-ca-ab-alis-degrees/,Canada: Alberta degrees,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-algonquin-catalogue/,Canada: Algonquin College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-bc-epbc-programs/,Canada: British Columbia programmes,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-boreal-programs/,Canada: Collège Boréal,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-cambrian-programs/,Canada: Cambrian College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-centennial-programs/,Canada: Centennial College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-conestoga-catalogue/,Canada: Conestoga College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-durham-programs/,Canada: Durham College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-fanshawe-pgwp/,"Canada: Fanshawe College, work permit eligibility",Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-fanshawe-programs/,Canada: Fanshawe College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-firstparty-catalogues/,Canada: Several colleges' own lists,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-fleming-programs/,Canada: Fleming College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-georgian-catalogue/,Canada: Georgian College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-lambton-programs/,Canada: Lambton College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-mb-programs/,Canada: Manitoba programmes,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-mohawk-catalogue/,Canada: Mohawk College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-niagara-catalogue/,Canada: Niagara College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-northern-programs/,Canada: Northern College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-ns-sk-programs/,Canada: Nova Scotia and Saskatchewan programmes,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-on-college-programs/,Canada: Ontario college programmes,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-provider-geography/,Canada: Locations of Canadian institutions,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-qc-university-programs/,Canada: Quebec university programmes,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-sault-programs/,Canada: Sault College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-seneca-catalogue/,Canada: Seneca Polytechnic,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-sheridan-programs/,Canada: Sheridan College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-sk-programs/,Canada: Saskatchewan programmes,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-stclair-programs/,Canada: St. Clair College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+supabase/functions/layer1-ca-stlawrence-programs/,Canada: St. Lawrence College,Registers,UniScout,Runs in the background,,,To be replaced by layer1-declarative-runner settings
+.github/workflows/admin-auth-email-templates-test.yml,Admin auth email templates integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/admin-boost-queue-test.yml,Admin boost queue integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/admin-reference-tables-test.yml,Admin reference tables integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/admission-decision-consolidation-test.yml,Admission decision consolidation integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/admission-single-queue-test.yml,Admission single queue integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-chunk-smoke.yml,AER matrix chunk smoke test (no admission),No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/aer-delivery-progress-test.yml,AER delivery progress integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-det-read.yml,AER deterministic entry reader,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/aer-discovery-campaign-test.yml,AER discovery campaign integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-discovery-spare-test.yml,AER discovery spare capacity integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-entry-inspect.yml,AER entry-matrix stored pages (read only),No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/aer-hand-bound-test.yml,AER shared page hand-bound integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-l4-drain.yml,AER Layer 4 triage and drain,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/aer-lock-agreement-test.yml,AER lock agreement integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-matrix-machine-test.yml,AER matrix machine admission integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-matrix-s741-test.yml,AER matrix S741 row rules integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-qualification-first-test.yml,AER qualification-first integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-quote-classify.yml,AER quote classes (read only),No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/aer-read-now-test.yml,AER read now integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-selector-fix-test.yml,AER selector fix integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-self-healing-test.yml,AER self-healing integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-source-management-test.yml,AER source management integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-source-recovery-test.yml,AER source recovery integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-supersession-settle-test.yml,AER corrected-read settle integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/aer-v3-replay.yml,AER v3 replay (no admission),No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/aer-validation-renew.yml,AER validation renewal,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/aer-weekly-report.yml,AER weekly report,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/alert-delivery-test.yml,Alert delivery lifecycle integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/api-field-dictionary-test.yml,API v3 field dictionary sync integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/api-v3-course-fields-test.yml,API v3 course fields integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/au-catalogue-export.yml,AU catalogue export,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/audience-inspect.yml,Audience inspect (read only),No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/auto-merge.yml,Auto-merge,No screen,"Build, test and release",Release,,,Stays
+.github/workflows/boost-cricos-provider-audit.yml,CRICOS provider reconciliation (read-only),No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/boost-fields-replay.yml,Boost multi-field replay (no admission),No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/boost-sentences-inspect.yml,Boost sentence inspection (read only),No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/cdesc-on-demand-test.yml,Course description on demand fixture,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/cloudflare-model-gateway-deploy.yml,Cloudflare model gateway deploy,No screen,"Build, test and release",Release,,,Stays
+.github/workflows/cloudflare-reader-benchmark.yml,Cloudflare reader benchmark,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/cloudflare-reader-deploy.yml,Cloudflare reader deploy,No screen,"Build, test and release",Release,,,Stays
+.github/workflows/cloudflare-reader-preflight.yml,Cloudflare reader preflight (read only),No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/component-register.yml,Component register,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/consumer-readback-uat.yml,Consumer read-back UAT,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/course-catalogue-columns-test.yml,Course Catalogue columns integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/course-descriptions-test.yml,Course descriptions fixture,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/course-field-readiness.yml,Course field readiness,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/coverage-sweep-deno-check.yml,Coverage-sweep type check,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/db-apply-migration.yml,Database apply migration,No screen,"Build, test and release",Release,,,Stays
+.github/workflows/db-archive-export.yml,Database archive export,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/db-baseline-rebuild-test.yml,Database baseline rebuild test,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/db-function-snapshot.yml,Database function snapshot,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/db-integration-test.yml,Database integration test (rolled back),No screen,"Build, test and release",Test,,,Stays
+.github/workflows/db-migration-dry-run.yml,Database migration dry run (rolled back),No screen,"Build, test and release",Release,,,Stays
+.github/workflows/db-migration-history-sync.yml,Migration history sync (read only),No screen,"Build, test and release",Release,,,Stays
+.github/workflows/db-migration-test.yml,Database migration test,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/db-schema-dump.yml,Database schema dump,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/deploy-edge-functions.yml,Deploy edge functions,No screen,"Build, test and release",Release,,,Stays
+.github/workflows/deploy-on-merge.yml,Deploy on merge,No screen,"Build, test and release",Release,,,Stays
+.github/workflows/deployed-uat.yml,StudySearch Deployed UAT,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/deployed-weekly.yml,Deployed weekly run,No screen,"Build, test and release",Release,,,Stays
+.github/workflows/destination-abs-shares-load.yml,Destination ABS shares load,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/destination-admin-ui-test.yml,Destination admin UI integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/destination-bulk-approve-test.yml,Destination bulk approve integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/destination-editions-test.yml,Destination editions importer and guard integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/destination-page-facts-static.yml,Destination page facts (static read),No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/destination-run-now.yml,Destination run now,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/destination-schema-pack-test.yml,Destination schema pack integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/edge-drift-check.yml,Edge drift check,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/elr-det-read.yml,English requirement sweep,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/english-refusal-test.yml,Refusal is not a try integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/english-requirements-test.yml,English requirements integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/fee-schedule-run.yml,Fee schedule run,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/firecrawl-monitor.yml,Firecrawl Monitor,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/fops03a-data-delivery-test.yml,Data delivery integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/golden-courses.yml,Golden courses,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/intake-progress-test.yml,Intake Automation Progress integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/intake-run-validate-test.yml,Intake Run and Validate integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/jobs-transient-retry-test.yml,Task runner transient retry integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/lane-funnels-test.yml,Lane funnels integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/layer1-html-table-probe.yml,Layer 1 HTML table probe,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/layer1-induction-wizard-test.yml,Layer 1 induction wizard integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/layer1-queue-run.yml,Layer 1 queue a source run,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/m2-4-ux-audit.yml,StudySearch Lightweight UX Audit,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/operations-load-speed-test.yml,Operations load speed integration,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/pilot-write-validator-harness.yml,Write validator harness (rolled back),No screen,"Build, test and release",Test,,,Stays
+.github/workflows/pim-build.yml,Pilot Frontend Build,No screen,"Build, test and release",Release,,,Stays
+.github/workflows/platform-watchdog.yml,Platform watchdog,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/process-results.yml,Process results,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/prod-parity.yml,Production parity tool,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/provider-description-integration.yml,Provider description isolated acceptance,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/reader-config-ops.yml,Reader configuration operations,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/release-currentness-deployed.yml,Release Currentness Deployed,No screen,"Build, test and release",Release,,,Stays
+.github/workflows/release-history-contract.yml,Release History Contract,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/sch-provider-coverage-evidence.yml,Scholarship provider coverage evidence,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/scheduled-runtime-health-contract.yml,Scheduled Tasks Runtime Health Contract,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/security-gates.yml,Security gates,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/structured-intake.yml,Structured intake,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/test-evidence-label.yml,Test evidence label,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/test-evidence.yml,Test evidence,No screen,"Build, test and release",Test,,,Stays
+.github/workflows/ui-review-screenshots.yml,UI review screenshots,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/untether-equivalence.yml,Untether equivalence,No screen,"Build, test and release",Run a job,,,Stays
+.github/workflows/untether-inventory.yml,Untether inventory,No screen,"Build, test and release",Run a job,,,Stays

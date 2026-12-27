@@ -18,7 +18,7 @@
 
 **Two things to keep in mind**
 - Its menu already follows v7.4.3 (Sources, Readers, Admission). StudySearch Admin takes this menu, not the other way round.
-- Viewers and Counsellors can open its Dashboard, Catalogue, Coverage and Guides today. After the merge, Counsellors use the Portal only.
+- A Counsellor who signs in here never sees the Admin: they get a second counsellor app (`src/ui-v1/CounsellorApp.jsx`). It repeats the Portal, except for its "Report an issue" form. After the merge Counsellors use the Portal only, the form moves there, and this app goes.
 
 Checked 28 Dec 2026, 07:21 AEDT against Pilot main `3509b3913`, the live database and the deployed user service. Not checked: the screens signed in.
 Signed: COORD-S1

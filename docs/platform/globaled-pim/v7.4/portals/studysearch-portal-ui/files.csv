@@ -1,0 +1,66 @@
+file,use,screen,module_v743,operation,database_functions,lines,in_the_merge
+portal/index.html,The page the browser opens,Every page,App frame,Support,,14,Stays
+portal/package.json,Libraries and build commands,No screen,"Build, test and release",Support,,23,Stays
+portal/vite.config.js,Build settings,No screen,"Build, test and release",Support,,9,Stays
+portal/wrangler.jsonc,The Cloudflare Worker: studysearch-portal,No screen,"Build, test and release",Support,,13,Stays
+portal/.env.example,Names of the public settings the build needs,No screen,"Build, test and release",Support,,4,Stays
+portal/.gitignore,Files left out of the repository,No screen,"Build, test and release",Support,,6,Stays
+portal/public/_headers,Browser security headers,No screen,"Build, test and release",Support,,19,Stays
+portal/public/brand/study-square-logo.png,Study Square logo,Every page,App frame,Support,,0,Stays
+portal/src/main.jsx,Starts the app,Every page,App frame,Support,,10,Stays
+portal/src/App.jsx,Sign-in state and which screen to show,Every page,App frame,View,,65,Stays
+portal/src/styles.css,All styles and colour themes,Every page,Shared parts,Support,,406,Stays
+portal/src/copy.js,"Words shown on screen, such as example searches",Every page,Shared parts,Support,,17,Stays
+portal/src/screens/Shell.jsx,"Menu, header, themes and footer",Every page,App frame,View,portal_saved_list_v1,171,Stays
+portal/src/screens/SignIn.jsx,Sign-in,Every page,App frame,View,,51,Stays
+portal/src/screens/SetPassword.jsx,Set a new password,Every page,App frame,Edit,,36,Stays
+portal/src/screens/BrandPanel.jsx,Side panel on the sign-in page,Every page,App frame,View,,33,Stays
+portal/src/screens/Dashboard.jsx,"Greeting, search, and where you left off",Dashboard,Counsellor,View,portal_activity_clear_v1 portal_timezones_v1,162,Stays
+portal/src/screens/Courses.jsx,"Course search, filters, cards and list",Courses,Counsellor,View,,387,Stays
+portal/src/screens/EntryRequirements.jsx,Entry requirements by student country,Entry Requirements,Counsellor,View,portal_study_levels_v1,162,Stays
+portal/src/screens/Saved.jsx,Course Comparison: saved courses side by side,Course Comparison,Counsellor,Edit,,179,Stays
+portal/src/screens/Proposals.jsx,"List of student proposals, mine or the team's",Proposals,Counsellor,View,,102,Stays
+portal/src/screens/ProposalEditor.jsx,"Build, edit and refresh a proposal",Proposals,Counsellor,Edit,,410,Stays
+portal/src/screens/ProposalSheet.jsx,"The student's sheet, for print or PDF",Proposals,Counsellor,View,,167,Stays
+portal/src/screens/Providers.jsx,Universities & Providers,Universities & Providers,Counsellor,View,,107,Stays
+portal/src/screens/Scholarships.jsx,Scholarships,Scholarships,Counsellor,View,,83,Stays
+portal/src/components/CourseDetails.jsx,"Course details: fees, starts, entry, scholarships","Courses, Course Comparison, Entry Requirements",Counsellor,View,portal_entry_matrix_v1,263,Stays
+portal/src/components/DetailDrawer.jsx,The side panel that holds course details,"Courses, Course Comparison, Entry Requirements",Counsellor,View,,59,Stays
+portal/src/components/CourseRow.jsx,One course in the list view,"Courses, Course Comparison, Entry Requirements",Counsellor,View,,35,Stays
+portal/src/components/CourseNotes.jsx,"Caution line under a fee, start date or link",Courses,Counsellor,View,,9,Stays
+portal/src/components/CompareDock.jsx,The compare bar at the foot of search,Course Comparison,Counsellor,View,,19,Stays
+portal/src/components/StudentStrip.jsx,The student's country and profile,Courses,Counsellor,Edit,,53,Stays
+portal/src/components/ProviderLogo.jsx,University logo,Every page,Shared parts,Support,,15,Stays
+portal/src/components/ExtLink.jsx,Links that open outside the Portal,Every page,Shared parts,Support,,12,Stays
+portal/src/components/ui.jsx,"Shared filters, chips and messages",Every page,Shared parts,Support,,135,Stays
+portal/src/lib/portal.jsx,"Portal settings, lists and personal choices",Every page,Shared parts,Support,portal_context_v1 portal_lookups_v1 portal_prefs_save_v1 portal_settings_v1,109,Stays
+portal/src/lib/roles.js,"Viewer or Counsellor access, and the greeting",Every page,App frame,Support,,35,Stays
+portal/src/lib/supabase.js,Connection to the database,Every page,Shared parts,Support,admin_read,26,Stays
+portal/src/lib/api.js,Calls to the database,Every page,Shared parts,Support,,28,Stays
+portal/src/lib/apiErrors.js,Database errors in plain words,Every page,Shared parts,Support,,26,Stays
+portal/src/lib/authErrors.js,Sign-in errors in plain words,Every page,App frame,Support,,25,Stays
+portal/src/lib/keyInfo.js,Checks the build's public key,Every page,Shared parts,Support,,18,Stays
+portal/src/lib/chunkReload.js,Reloads a tab left open during a release,Every page,Shared parts,Support,,56,Stays
+portal/src/lib/format.js,"Fees, dates and ""Not recorded""",Every page,Shared parts,Support,,101,Stays
+portal/src/lib/time.js,Time zone of the person or branch,Every page,Shared parts,Support,,65,Stays
+portal/src/lib/themes.js,Names of the colour themes,Every page,App frame,Support,,13,Stays
+portal/src/lib/logos.js,Loads university logos,Every page,Shared parts,Support,provider-asset-access,66,Stays
+portal/src/lib/markets.js,Puts India and Nepal first in country lists,Every page,Shared parts,Support,,13,Stays
+portal/src/lib/search.js,Prepares search results for the screen,Courses,Counsellor,Support,,95,Stays
+portal/src/lib/searchIndex.js,Loads the instant search index,Courses,Counsellor,Support,portal_search_index_v1 portal_search_index_version_v1,55,Stays
+portal/src/lib/searchCore.js,The instant word search,Courses,Counsellor,Support,,62,Stays
+portal/src/workers/searchIndex.worker.js,Runs that search in the background,Courses,Counsellor,Support,,19,Stays
+portal/src/lib/match.js,Orders results by how well they fit,Courses,Counsellor,Support,,41,Stays
+portal/src/lib/matchSignals.js,Country fit of each course,Courses,Counsellor,Support,portal_match_signals_v1,18,Stays
+portal/src/lib/courseDetail.js,Reads one course in full,Courses,Counsellor,Support,portal_course_detail_v1,47,Stays
+portal/src/lib/courseDetailFormat.js,Words and formats for course details,Courses,Counsellor,Support,,241,Stays
+portal/src/lib/courseNotes.js,Reads the caution notes,Courses,Counsellor,Support,,54,Stays
+portal/src/lib/courseNotesFormat.js,Words for the caution notes,Courses,Counsellor,Support,,55,Stays
+portal/src/lib/courseScholarships.js,Reads scholarships for a course,Courses,Counsellor,Support,portal_course_scholarships_v1,22,Stays
+portal/src/lib/courseScholarshipsFormat.js,Words for those scholarships,Courses,Counsellor,Support,,28,Stays
+portal/src/lib/intakeOptions.js,Start-date choices for scholarships,Scholarships,Counsellor,Support,,27,Stays
+portal/src/lib/saved.js,Saves and lists a person's courses,Course Comparison,Counsellor,Support,portal_saved_list_v1 portal_saved_set_v1,26,Stays
+portal/src/lib/compare.js,Remembers which courses are ticked to compare,Course Comparison,Counsellor,Support,,22,Stays
+portal/src/lib/basket.js,Courses picked for a new proposal,Proposals,Counsellor,Support,,28,Stays
+portal/src/lib/proposalApi.js,Reads and saves proposals,Proposals,Counsellor,Support,portal_proposal_get_v1 portal_proposal_list_v1 portal_proposal_refresh_v1 portal_proposal_save_v1,12,Stays
+portal/src/lib/proposals.js,"Proposal rules: changes, conflicts, wording",Proposals,Counsellor,Support,,248,Stays
