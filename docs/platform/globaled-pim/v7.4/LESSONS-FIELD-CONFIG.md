@@ -2372,3 +2372,5 @@ Signed: COORD-S1
 - 28 Dec 2026, 00:35 AEDT · S1-UniAdmit · **In a dry run, read the amounts, not only the counts.** Federation's list came back "82 rows, all matched by code", and 14 amounts were the semester price filed as the yearly price. Compare each amount with the row's own text before any apply into an empty slot.
 - 28 Dec 2026, 00:35 AEDT · S1-UniAdmit · **Check the university's control pages before planning a withdrawal.** One control page on hold stops every fee change at that university. `security.golden_specimen_recheck_held_v1` shows in about five minutes whether the hold is stale or real.
 - 28 Dec 2026, 00:35 AEDT · S1-UniAdmit · **A lower amount on a newer copy is often the domestic price.** All six Flinders "newer" fees were.
+
+28 Dec 2026, 00:52:13 AEDT · Flinders intake review: read the whole CRICOS-labelled international course card and its own 2027 label. Domestic and international dates may differ, and a dated fee-table entry by itself cannot settle which month the course starts. See FC-140, especially signed 524b6ca8 / 437925ce and guide 3d849576 / 29504b36.
