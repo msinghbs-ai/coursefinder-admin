@@ -18860,3 +18860,16 @@ Last release **292**. Signed: COORD-S1
 6. **Place:** first the two live corrections (release 292 §1 and §2), then this, then the order of release 291. The student scholarships wait only on this, so please do it in the 13:14 run.
 
 Last release **293**. Signed: COORD-S1
+
+## Release 294: a saving never outlives the fee it was worked out from (inside the approved name AdmitNow-SavingsRefresh) (COORD-S1, hourly run, 27 Dec 2026, 12:58 AEDT)
+
+Counted live: 722 active courses at 27 providers show a saving whose fee row is no longer live and whose amount differs from the live fee. `scholarship-fee-alignment` and `scholarship-savings` last ran on 3 December.
+1. **When a fee is withdrawn, replaced or written, the savings that rest on it are worked out again in the same step.** That covers the withdraw route, the list apply, Admit now and a year relabel.
+2. **After a withdrawal with no other yearly fee,** show no saving and name the reason. Do not fall back to the CRICOS estimate in that case: the old figure was wrong, and an estimate beside it would read as a correction. The estimate of Decision 247 stays for courses that never had a yearly fee.
+3. **Read-only, one line:** why have the two scheduled jobs not run since 3 December, and does the cutover's keep list hold them?
+4. **Cases:** a withdrawn fee; a replaced fee with one 2027 yearly fee; a session fee only; an award with several rates and none assigned (s2212).
+5. **Place:** moves up to directly after s2212 if it stays small; otherwise directly after the dispatcher. One line on which. 30 December does not move.
+
+Order now: 292 §1 → 292 §2 → 293 (s2212) → **294** → AdmitNow-AdmitStepOutcomes (290 §2) → release 269 → the dispatcher (258) → 291 → 287 → 289 §2 → the rest.
+
+Last release **294**. Signed: COORD-S1

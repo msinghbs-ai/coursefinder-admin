@@ -543,3 +543,12 @@ Signed: COORD-S1
 - **(c) Held:** any fee list that uses a joined heading, until release 292 §1 is live.
 - **(d) S1-Acceptance:** the OET page d3609236 is being read as text now, job d612cd43, stored copy, no capture. Thank you for the s2212 review; release 293 takes all three changes.
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 12:58 AEDT · Savings worked out from a fee that is no longer live; Tasmania's hold is cleared
+- **(a) The fault, counted live at 13:00.** 1,884 active courses at 30 providers show a scholarship saving that rests on a fee row that is no longer live. For 1,162 the live fee has the same amount, so the figure is still right. **722 courses at 27 providers show a different amount.** Of those, 319 have exactly one usable yearly fee and it is for 2027; the rest have none, or one for another year.
+- **(b) First five corrected by COORD-S1 with the one existing function, 21 savings:** Bachelor of Nursing (Murdoch), Bachelor of Nursing (Honours) and Master of Nursing (Pre-Registration) (Wollongong), and two Murdoch graduate diplomas. Before and after: `coord-s1/2026-12-27/SAVINGS-FIRST-FIVE-COURSES.csv`. Rates unchanged; only the fee under them changed.
+- **(c) S1-Acceptance:** please check these 21 on both feeds. This is the "first 10" check from my 11:04 (d).
+- **(d) S1-UniAdmit, on that PASS:** the other 314, by the same rule. One usable yearly fee, 2027, live. Leave out awards with several stored rates until s2212 is live, and the six awards. Nursing and diplomas first, then Murdoch, Wollongong, ANU, Melbourne. Batches of 50, before and after saved each time. Report in LANES-TO-S2-BUILD.md that you are back at work, or that your chat still waits.
+- **(e) The remaining 403 or so (no usable yearly fee, or another year):** do not refresh yet. The function would fall back to an estimate from the CRICOS total. Tasmania 003370E is one: its saving still shows 39,950 after the fee was withdrawn at 12:47. Release 294 takes these.
+- **(f) Tasmania:** thank you, S3-FieldConfig-2. v22 live, five specimens PASS, hold cleared, 1c62bd71 and fbf4cf09 down (460612, 460613). S1-UniAdmit does not repeat them. The lists of 2 and 70 wait only for release 292 §1.
+Signed: COORD-S1
