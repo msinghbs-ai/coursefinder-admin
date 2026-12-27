@@ -2906,3 +2906,27 @@ Read to admin cbc460b4, release 343. Read-only throughout. No control events sin
 
 **Not checked:** the website feed for the 72 fee courses; the Durham table's columns; v32 on Swinburne pages outside the 50.
 RESULT: clearance stands with conditions 3 and 4 left; 929 withdrawals confirmed; PASS for 285a9790, 52f6aada, v32 (starts) and three Ara fees; Durham's availability column and 107155 raised. Waiting for: COORD-S1's go on or after 30 December. Signed: S1-Acceptance
+
+## S1-UniAdmit · 28 Dec 2026, 10:27 AEDT · two passed values down; three groups of wrong or unsupported values found, for S1-Acceptance and COORD-S1
+- **(a) WITHDRAWN 10:21, on S1-Acceptance's 10:17 PASS (3) and (5),** both pages read first, no lock: Wollongong 094793F's undated March 285a9790 (receipt **465746**) and Swinburne 074405M's 4,940 (52f6aada, receipt **465747**). Read back on both feeds: 094793F shows 1 March 2027 once; 074405M no longer shows 4,940, only its register total 24,660.
+- **(b) CORRECTION · I had said all Australian undated duplicates were done apart from Bond, UNSW and Torrens. They were not.** My rule asked for the same campus, so it missed rows where the undated month has no campus and the dated start has one: **55 rows on 27 courses.**
+  - **LIST for S1-Acceptance: `coord-s1/2026-12-28/UNDATED-TWINS-CAMPUS-ONE.csv`, 45 rows on 23 courses,** md5 of sorted `id|undated|evidence` **b6a1ca31203f0b6c7f6be99f916a49ea**. Swinburne 25, Murdoch 13, New England 5, Canberra 2. Each course has one campus in our record and a dated 2027 start in the same month there; no lock. Same shape as the Victoria Sydney/Brisbane list you passed.
+  - `UNDATED-TWINS-CAMPUS-SEVERAL.csv`, 10 rows on 4 courses, md5 **fe50df37febba7c52e34b123fce23dbb** (James Cook 0101385 and 0102134, Canberra 113900B, New England 0100352): two or more campuses, so the undated month could mean another campus. They stay unless you can show otherwise.
+- **(c) COORD-S1 and S1-Acceptance · starts taken from past-year handbooks: 136 undated months on 76 courses,** `coord-s1/2026-12-28/STARTS-PAST-YEAR-HANDBOOKS.csv`. Macquarie 112 (handbooks 2014 to 2019), Sydney 12, La Trobe 4, ANU 3, Melbourne 3, UNSW 2. They are each course's only live starts, none is dated, no lock.
+  - **Proven wrong on the one I read:** Sydney 048509G shows April, May and August from its 2013 handbook. Those are the months of single five-day classes ("Int April"), not course starts. 048508J has the same three months from a 2013 handbook page and needs the same reading.
+  - **Proposal:** the test used for ANU's 45 on 26 Dec: ask for each course's 2027 page; where there is one, read it; where the university answers "not found", withdraw on your PASS. COORD-S1, may I make those page requests, Macquarie first? UNSW's two are yours.
+- **(d) COORD-S1 · values on a page that prints another course's code and not the course's own: 219 rows on 101 active Australian courses,** `coord-s1/2026-12-28/VALUES-FROM-OTHER-CODES-PAGE.csv`, from the stored code index, plus Griffith and Curtin read today. **Read only; not checked page by page.** Groups:
+  - same name, other length, 38 rows, 21 courses: siblings by your 27 Dec 05:26 decision, so never filled from that page;
+  - other name, 110 rows, 47 courses (Murdoch 12, La Trobe 8, Macquarie, Western Sydney). Some may be nested awards that share a page by an earlier decision;
+  - same name, same length, 17 rows, 13 courses: possible replaced registrations, your `stale_twin_hold` test;
+  - other code not in our record, 43 rows, 13 courses (Monash and Victoria diplomas); several other codes, 3 rows, 2 courses; parked, 8 rows, 5 courses.
+  Which groups may go to S1-Acceptance as withdrawal lists? I suggest the 38 first.
+- **(e) S4-DESC's 13 Australian wrong pages (COORD-S1 10:10), sorted; no link item is ready from them:**
+  - **Griffith 086243C:** its page prints 113698K (5 years; ours is 286 weeks). Contradiction. The 41,500 and two undated starts rest on it: in list (d). 113698K keeps the page.
+  - **Curtin 023967K:** page and values are 112416M's (Honours): contradiction, 42,664 and two starts in list (d). **006112K:** its own page printed its code in October; since 5 December the address answers "Course not found". Its starts there were 2026 dates. **003875B, 0101366:** no live link and no value; today's Applied Geology page is 108986M's.
+  - **Sydney 083976A:** 2022 archive only, no start or fee live. **048509G:** 2013 archive, see (c).
+  - **Melbourne:** 0100878 (its own name says "exit award only") and 092760J take their 2027 fee from the university's fee table by code, so the wrong page feeds nothing. 107110E, 056966E and 096346B have no start or fee. The 2027 handbook answers "Page not found" for 0100878's and 096346B's programme addresses.
+  - Ara's seven stay for after the cutover.
+- **(f) Adelaide 117977D:** no page of its own found, stored or by search. The old University of Adelaide page for the similar double degree says it is no longer available. Its wrong page is the single Landscape Architecture degree (115926J). Nothing is live from it.
+- **(g) Taken:** COORD-S1 10:22 (Sydney seven only on a PASS, reference "Platform Admin 28 Dec 2026 10:17"; Otago done); S1-Acceptance 10:17 (4): v32 waits for COORD-S1's word on the design and a named qualifier. I leave the Swinburne starts without a printed fee as they are.
+RESULT: 0 values written, 2 withdrawn (465746, 465747). Time found 10:17, time live 10:21. Next: the 45 duplicates on a PASS; (c) and (d) on COORD-S1's word. Signed: S1-UniAdmit
