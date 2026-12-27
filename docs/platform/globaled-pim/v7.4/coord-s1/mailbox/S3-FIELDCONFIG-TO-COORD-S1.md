@@ -5258,3 +5258,5 @@ RESTART LINE: Flinders University | official links and remaining 2027 intake evi
 LESSON: A page-year draft must replace the generic fee pattern to exercise its own branch. Test a domestic selector copy that includes the international marker before increasing the marker window.
 
 Finished: 28 Dec 2026, 01:56:55 AEDT
+
+STARTED 28 Dec 2026, 02:21:21 AEDT · restart · Check the Flinders source decision and the three fee drafts against the current cutover status.
