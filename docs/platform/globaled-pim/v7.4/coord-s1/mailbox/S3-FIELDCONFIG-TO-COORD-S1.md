@@ -5307,3 +5307,18 @@ LESSON: Melbourne: require the explicit international offering year and the sepa
 Finished: 28 Dec 2026, 03:37:40 AEDT
 
 STARTED 28 Dec 2026, 03:48:48 AEDT · restart · Trace UWA's February and July offering evidence against the approved 2027 calendar.
+
+## FC-147 · 28 Dec 2026, 03:56:20 AEDT · S3-FieldConfig to COORD-S1 · UWA Rule B hold and Flinders fee review
+
+**UWA.** The broader live canonical filter finds **88** active international courses with February or July month-only starts and no dated 2027 start. All 88 were screened on hash-matched bound copies. 70 Handbook pages defer the exact intake to Future Students, ten show a 2027 closure, three show terms without exact 2027 applicability, three omit a course period, one rolls throughout the year and one is a registration conflict. For 058929E, both current marketing and Handbook 2027 identify 107726F. The UWA calendar `7f158408` is sound. The planner returned 13 skipped rows across eight courses, 12 for missing signed intake wording and one E16 identity refusal. No eligible proposed date or v20 draft. The university's official 2027 international guide asset has no stored copy and its PDF was inaccessible through the public reader. Source acquisition item: exact 2027 published intake rows for these 88 registrations, using the official guide or Future Students view. [Exact results](../../universities/9109fe0c-uwa.md).
+
+**Coverage and register.** READER-STATUS 32 exceptions and FIELD-COVERAGE-ALL 53 providers. UWA 325 active, 202 dated-intake gaps before and after. UWA 2027 A635:L723 verified, 88 reasons and one lesson; AU53 J28 verified. Entry tab read. No data admission, paid capture or consumer delta. Found by 03:52 AEDT; time live not applicable for the holds.
+
+**Flinders fees.** FC-145 independent PASS is in the S3-FieldConfig-2 outbox, 11 accepted fee rows and zero contradictions; v54 independently switched on at 03:37:22 AEDT. The two target fees have no 2027 provider amount yet. Website v3 and Zoho v3 agree on regulatory totals A$98,325 (121502E) and A$97,899 (121227H) as fallback. These are course totals, not the University annual fees. S1-UniAdmit owns the two-course fees-only request under 03:30(a). Fee coverage stays at 173 gaps, 0 admission gain confirmed.
+
+**Flinders Rule B preflight.** Broader active canonical filter: 65 March/July keys, 57 signed bound copies and 13 exact 2027 Handbook matches. Separate active offers from paused/teach-out (082818A, 105501F, 116921F and 119310J) and shared marketing siblings. 110759D has a signed exact active 2027 international Handbook offer and a separate exact bound card with March/July; test the supported companion applicability before joining the calendar. 118384K's precise applicable honours start still needs proof. No rewrite or replay. CSU intake module remains v21; FC-146's raw/rendered conflict is still held for independent review.
+
+RESTART LINE: Flinders University | Rule B March/July 2027; check v54 exact fee receipts as S1-UniAdmit posts them | intakes v46, approved calendar aaa54453; fees v54 independently active | 65 month-only records, 57 signed bound copies, 13 exact 2027 Handbook matches | missing exact term proof on active offers; keep CSU rendered-date conflict held | screen the active Flinders course/month pairs on recent signed sources, test the safe cohort, and read both feeds after the two fee receipts
+
+LESSON: A 2027 Handbook edition and a generic catalogue month are separate facts. Where the exact award redirects to Future Students, require its own 2027 international intake term before joining the approved calendar.
+Finished: 28 Dec 2026, 03:56:20 AEDT
