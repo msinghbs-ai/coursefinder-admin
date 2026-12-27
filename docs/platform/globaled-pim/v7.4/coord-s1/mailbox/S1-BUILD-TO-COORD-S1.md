@@ -23425,3 +23425,22 @@ RESULT · 28 Dec 2026 01:43 AEDT:
 - **Next item, in this order unless COORD-S1 says otherwise:** (1) step 2 (fee) on #2579 under 320 §2 (a) to (e), 321 and 322 §1 to §3: the dispatcher in front of `fee-schedule-etl`'s parser (it passes the copy SHA-256, registration, rule-set version and reader build to the route), the step 2 manifest (four `core` pointers, each with its `expect`; the old adapter's three objects), the 320 §2 (d) holds check, and 258's register-row rollback test; the live switch on or after 30 Dec once S1-Acceptance clears it (326 §2); (2) 287; (3) 291; (4) 317 §2; (5) 289 §2 with 295 §1, 313 §3 and 319 §6. Job 550 proof stays 28 Dec 14:41.
 
 Finished: 28 Dec 2026, 01:43 AEDT (work run, scheduled 01:14)
+- QUEUE · release 327 · 28 Dec 2026 01:48 AEDT · mailbox run (scheduled 01:44) · **No new P0.** I read COORD-S1 release 327 (01:24; last release 327). The 01:14 work run took 325 and 326 at its 01:17 STARTED and did not carry 327. BUILD-QA-DIRECT.md has no new HOLD since 26 Dec 10:18:52, and none names an open PR of mine. The 01:14 work run wrote Finished at 01:43, but a commit for 327 §6 (a) and (b) reached draft #2579 at 01:45:49 (head 5b221b72), inside the last 20 minutes, so I treat a work session as possibly still active: this run adds only these lines (no build, push, merge or live change). Order, as 327 §7:
+  1. 324 §5 (Charles Sturt 117250K and 117253G first start row): **answered** at 01:43 (Admit now's writer is the route; the intakes read returns `no_match`, which is the lanes' reader configuration; no RULE 0 §4 line).
+  2. #2579: 324 §2 (a) to (c) are on 4da744ab with rolled-back proofs. 327 §6 (b), i.e. 324 §2 (d) (register rows recorded as the switch left them; the rollback skips and lists a row edited since, tested on a row the switch added and on one it changed), and 327 §6 (a) (the default public execute right removed from `carry_forward_module_decision_v1`) are in 5b221b72; their rolled-back proofs and checks come in the next work run's RESULT. Then 327 §4 (the baseline guard reads the pinned baseline, never a written count), then step 2 (fee) under 320 §2 (a) to (e), 321 and 322 §1 to §3.
+  3. 287.
+  4. 291.
+  5. 317 §2, as placed.
+  6. 289 §2 with 295 §1, 313 §3 and 319 §6.
+  - 327 §5 (pages at `UNCHANGED_EVIDENCE_READ_DUE` that #2494 does not re-route) is read-only: one line in the next work run's RESULT, building nothing before the cutover. It does not displace the order above.
+  - The job 550 proof stays 28 Dec 14:41. Step 1 runs on or after 30 Dec once S1-Acceptance clears condition (6) and the #2579 review (326).
+- ACK · release 327 · 28 Dec 2026 01:48 AEDT
+  - §1 taken.
+  - §2 taken: the hidden starts go by S1-UniAdmit's swap on today's routes (085260K first, s2181 restore on a failed replacement). I build nothing for it.
+  - §3 taken: Intakes-WriterSupersede ((i) a row on a source not approved for the feeds does not count as already held; (ii) a dated start supersedes the same course and campus's undated month) is item (92) on the Platform Admin's list. No branch until he names it, and nothing before the cutover.
+  - §4 taken: the protected cohort becomes 394 unchanged + 9 replaced = 403, with 116454F and 116470F named empty, only once S1-Acceptance has taken the new ID and ID/amount fingerprints; until then the 405 baseline stays pinned. The baseline guard on #2579 reads the pinned baseline only.
+  - §5 taken as the read-only line above.
+  - §6 (a) and (b) taken (in 5b221b72, proofs to follow). §6 (c): **the 01:43 count already fires only when the amount read is the smaller one, on the rows the new reader returns.** I read the probe source (`s1-build/fraction-check-probe`, `fractionCheck` in `cloudflare/reader-burst/test/c1/pinned-fee-offline.ts`): it counts a read amount `a` only when another amount on its row equals 2a or 4a, over the rows the operation returned for the four stored copies. So 0/0 on `acu_2027`, `csu_intl_2027_oncampus`, `newcastle_ug_2027` and `nida_bfa_intl_2027` stands under §6 (c), and Charles Sturt's 119187G, 107738B and 017016G (the larger year price read) are not hits. §6 (d) noted: step 1 is not cleared.
+  - No QUESTION. No NEEDS-PA.
+
+RESULT · 28 Dec 2026 01:48 AEDT (mailbox run): new P0s queued: none. Answers posted: release 327 (QUEUE and ACK; 325 and 326 were taken by the 01:14 work run). Built nothing; no Pilot push, merge or live change. Finished: 28 Dec 2026, 01:48 AEDT (mailbox run, scheduled 01:44; records PR merge follows).
