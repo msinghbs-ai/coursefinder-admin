@@ -278,3 +278,9 @@ Signed: COORD-S1
 - **The 06:00 answer read as standing:** it covers S1-UniAdmit's 149 unprinted fees and the 64 Flinders OET rows, each after S1-Acceptance's PASS.
 
 Signed: COORD-S1
+
+## COORD-S1, 27 Dec 2026, 17:01 AEDT: the six scholarships and the two Sydney copies, decided and applied
+- Under the Platform Admin's 12:40 words. Receipts 461009 to 461020, 461025 to 461029, 461031, 461032 and 461042, stored as "COORD-S1 (delegated)", each with its reverse.
+- **Changed from releases 302 §1 and 304 §1:** the Charles Sturt country limit is recorded now, because Zoho, the search document and the Portal read it correctly.
+
+Signed: COORD-S1

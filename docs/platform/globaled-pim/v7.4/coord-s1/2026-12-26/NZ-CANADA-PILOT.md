@@ -640,3 +640,13 @@ Signed: COORD-S1
 - Across the 51 numeric results: four `ROW_VERIFIED`, 44 `FIELD_ALREADY_FILLED` across 42 courses, and three `OFFICIAL_COURSE_BINDING_MISSING`. The three held pages are BSc (Honours) (shared official address), Artificial Intelligence & Digital Education PGDip and Geospatial Data Science PGDip. No other fees reach the proposed write scope.
 - The ten independently checked retained controls (CN0102, CN0114, CN0124, CN0128, CN0224, CN0234, CN0248, CN0256, CN0274 and CN0306) match the snapped amounts and 2027 international/120-point quotes. Rule 521 is provider-scoped and identifies the qualification URL. Rule 523 is provider-scoped and accepts the printed 120-point basis. Neither rule was edited.
 - Zero golden holds. Fees and intake mappings have no active pointer. COORD-S1's cutover order governs qualification, activation and scoped admission of the four. The three binding holds and Queensland release 296 §3 remain separate.
+
+## Step 21, Lethbridge and Fraser Valley: what the bound copies are (27 Dec 2026, 17:01 AEDT). Read only, nothing written
+- **Lethbridge: 40 copies read** (jobs 8095a517), two more than counted by address at 14:59. About a quarter print the same subject at a department address (Anthropology, History, Psychology, Physics, Geography). The rest are other programmes or general pages, and six are news stories or an events calendar (Chemistry shows a staff appointment; Bachelor of Arts and Science Music shows the events calendar). A newer copy of the course's own address is held for all 40.
+- **Fraser Valley: 23 copies read** (job 6a16462e). Most print the course's own programme at an older address, so they are mainly renames. Three clear faults: Business Administration shows Aviation, Communications shows Media Arts, Integrated Studies shows Spanish. Own-address copies are held for all 23; three are newer than the bound one.
+- **No harm live at either:** no fee, and no start or English score cites these copies.
+- **Lesson:** a different address is a reason to look, not a fault. Read the printed name before counting.
+
+**Next:** Capilano's 16 and MacEwan's 10, the same reading; then stop the binding check and return to fees and starts for the first Canadian university with a clean binding (Conestoga or Durham).
+
+Signed: COORD-S1
