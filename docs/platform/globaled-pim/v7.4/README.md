@@ -69,7 +69,7 @@ Report by provider, field and year. Distinguish course from offering counts. Com
 
 | Gate | Configurable within approved scope | Engine must enforce |
 |---|---|---|
-| Course identity (four steps for every country: [Course identity in every country](#course-identity-in-every-country)) | Title and main-heading selectors, suffixes, configured identifiers and matching order | Resolve one active course and offering. Exact unique title can qualify without a printed code where permitted. Conflicting, unknown or shared printed codes, ambiguous titles and different majors cannot fall back to title. |
+| Course identity (four steps for every country: [Course identity in every country](#course-identity-in-every-country)) | Title and main-heading selectors, suffixes, configured identifiers and matching order | Resolve one active course and offering. Exact unique title can qualify without a printed code where permitted. A code shared by several courses at the university proves nothing by itself; the next step (own code, then the exact unique name) is tried if nothing contradicts. Another course's code, a stated absence of the register code, ambiguous titles and different majors are contradictions and cannot fall back to title. |
 | Evidence and audience | Approved source roles, URL patterns, companion relationships, international markers and freshness limits | Enforce authorised hosts, provenance, retained hashes, scope, audience and visa exclusions. A URL parameter alone proves no audience. No implicit reuse across courses. |
 | Intakes and deadlines | Intake labels, date roles, application-round phrases, calendar references and allowed proof combinations | Require explicit offering, year, period, campus and stream applicability. Apply D11 and Rule B. Deadlines, orientation, rankings and fee years never establish commencement. |
 | Fees | Currency labels, schedule selectors, load, year and period vocabulary | Require identity, tuition role, currency, edition, amount and basis. Preserve first-year, annual, semester, whole-course and range semantics. No inferred conversion. |
@@ -125,12 +125,13 @@ Platform Admin, 28 Dec 2026, 06:09 and 06:48 AEDT. CRICOS is Australia's registe
 
 - **A contradiction beats any agreement:** another course's code on the page, another award or level, another major, a page for domestic students only, a past year. The page is refused.
 - **"No register code printed" is not a reason to refuse.** The next step is tried.
+- **A page that says the course has no register code is a contradiction** (for example "CRICOS code NO CRICOS", or "N/A" in the code column for the only offering). Steps 3 and 4 stop and the page is refused for that course (COORD-S1, 28 Dec 2026, release 339; found by S1-Acceptance on ANU 096442B and Southern Cross 022342G). A code that is simply absent is still not a reason to refuse.
 - **A code shared by several courses proves nothing by itself.** On 28 Dec 2026, 12 of 218 MTCU codes were on more than one active course at the same college; CRICOS and NZQA had none.
 - **A list, guide or index of many courses is never a course's own page.** It can still be the source of a value read from the course's own row.
 - **Identity proves which course a page is about, and nothing else.** Year, international audience, fee basis, amount and locks keep their own checks.
 - **State on 28 Dec 2026:** linking pages already uses steps 1 to 3. The course-page fee writer (`security.reader_job_admit_fees_v1`) still takes CRICOS only, and the D74 page route (`security.d74_container_rows_pages_v1`) serves Australia only. **Identity-EveryCountry** (release 337) brings both to this table after step 1 of the cutover. Until it is live, those values stay unwritten.
 
-**Acceptance:** a page with the exact title and no code fills its fee; a New Zealand page fills by NZQA number and a Canadian page by programme code or exact name, through the same function; a page printing another course's code, a title shared by two courses, and a domestic page are refused; no country, scheme or university is named in the function.
+**Acceptance:** a page with the exact title and no code fills its fee; a New Zealand page fills by NZQA number and a Canadian page by programme code or exact name, through the same function; a page printing another course's code, a page stating the course has no register code, a title shared by two courses, and a domestic page are refused; no country, scheme or university is named in the function.
 
 ## Architecture decisions
 
@@ -151,6 +152,7 @@ COORD-S1 takes the decisions this design needs and records them here (Platform A
 | A11 | 28 Dec | Step 1 of the cutover points ACU and NIDA only. Charles Sturt (on campus) and Newcastle (undergraduate) follow in the next step, with their own rule drafts | COORD-S1 | Sent as release 338 |
 | A12 | 28 Dec | Three portals become two: the CourseFinder Admin merges into StudySearch Admin (stakeholders and platform admins); the StudySearch Portal serves counsellors and subagents. The merged Admin takes the v7.4.3 menu, and pages are carried over, not rewritten ([portals](portals/README.md)) | Platform Admin, 06:56; menu, order and method by COORD-S1 | Recorded. Work starts after step 1 of the cutover |
 | A13 | 28 Dec | No Subagent or Partner Manager account is invited until subagents are limited to their own proposals in the database | COORD-S1, from the Platform Admin's decision of 30 Nov | In force |
+| A14 | 28 Dec | A page that states the course has no register code ("NO CRICOS", "N/A") contradicts the course and stops steps 3 and 4; an absent code does not. A code shared by several courses is not proof alone but is no contradiction (gate row aligned, Programme Control 07:16) | COORD-S1, on S1-Acceptance's 06:55 finding | Sent as release 339 |
 
 **Still the Platform Admin's:** a screen by name, the frozen website and Zoho API, an irreversible deletion, spend beyond the plans, a privacy or security change (including who may decide what), and anything only his own account can do.
 
