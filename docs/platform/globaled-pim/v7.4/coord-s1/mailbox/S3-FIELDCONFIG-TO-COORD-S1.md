@@ -5364,3 +5364,5 @@ RESTART LINE: James Cook University | 2027 intakes held; next onshore tuition-on
 
 LESSON: A grouped calendar heading can prove a month and year to a reviewer while the governed quote validator still requires a complete printed date. Keep both source pieces and the refusal, and require the exact international course term separately.
 Finished: 28 Dec 2026, 04:58:30 AEDT
+
+STARTED 28 Dec 2026, 05:28:30 AEDT · restart · Check COORD-S1's latest intake decisions and continue from signed course and calendar evidence.
