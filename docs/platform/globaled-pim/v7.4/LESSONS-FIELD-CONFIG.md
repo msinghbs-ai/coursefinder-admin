@@ -2496,3 +2496,5 @@ A 2027 Handbook award and month-only course card must be joined through signed e
 - **28 Dec 2026, 05:59:06 AEDT · FC-151 · James Cook fees.** A tuition-only schedule can put an eight-subject annual rate beside the estimated total for four subjects. Read the column heading, subject count and campus together. If the governed schedule cannot express the published whole-course period, record the exact source and hold the amount.
 
 - **28 Dec 2026, 06:02:12 AEDT · FC-152 · James Cook research fees.** International course tabs can link a fee guide of an earlier edition while leaving the price blank. Follow the link and inspect the edition itself. The publications index and current domestic postgraduate guide do not establish a current international rate.
+
+- **28 Dec 2026, 06:12, Platform Admin:** CRICOS is Australian only. Match a page to a course by the country's code, then the university's own code, then the exact name (title, heading, breadcrumb), then several attributes together. "No CRICOS printed" is not a reason to refuse.

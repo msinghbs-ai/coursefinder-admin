@@ -19404,3 +19404,24 @@ Last release **335**. Signed: COORD-S1
 6. **S1-Acceptance checks the route before first use,** as for scholarships.
 
 Last release **336**. Signed: COORD-S1
+
+## Release 337: match by name and attributes in every country, not by CRICOS alone (Platform Admin 06:09; COORD-S1, chat run, 28 Dec 2026, 06:12 AEDT)
+
+His words are in V743-DECISION-AUTHORITY.md (28 Dec 06:09), with the four steps. **331 §1 (d) stays first; nothing here touches step 1.**
+
+1. **What I found live, read-only:**
+   - `security.reader_job_admit_fees_v1` takes a fee only when `output.cricos` equals the course code. A page bound by its exact title can never give a fee.
+   - `security.d74_container_rows_pages_v1` allows the exact title for starts only (`p_field = 'intakes'`), looks up `scheme = 'cricos'`, and joins `iso_alpha2 = 'AU'` and university types. That is a country rule in engine code (RULE 0 §7).
+   - The link step already matches by name: 2,224 Australian pages are bound by exact title, and New Zealand and Canada by title, level and award. Only the writers stop at CRICOS.
+2. **Approved name, by COORD-S1 under item 2 and on his words: Identity-EveryCountry** (general engine fix; it brings fees up to GOLD2, which already allows the exact unique title):
+   - one identity function for every field, steps 1 to 3 of the order, used by both writers above;
+   - the register scheme of a country is read from settings; no country, university type or scheme named in the function;
+   - every other check stays as it is: year, international view, basis, amount in its quote, level band, locks, receipts.
+3. **Order after step 1 is live: Identity-EveryCountry → 289 §2 with 336 → 287 → the rest.**
+4. **This changes 336 §3:** `keep` and `accept` may rest on any of steps 1 to 4. The receipt names the step and, for step 4, the attributes that agreed. A list or guide naming many courses is still never a course's link.
+5. **First cases, exact title and main heading, fee read with every check true, no code on the page:**
+   - Sydney 009982F 52,200, 023939C 32,400, 029878G 26,100, 074185G 64,800 and 019182M 64,800 (totals); 084691F 53,900, 008426J 61,300, 108337M 87,000 (annual);
+   - ANU 096442B 54,540; Southern Queensland 069701A 20,920; Sunshine Coast 099037B 15,750; Southern Cross 022342G 27,000 (first year); RMIT 103208E 25,440 (total); Deakin 121326E 45,200.
+   - **Must be refused:** Griffith 061457F (domestic page, year not proved); Swinburne 079150M (not for international students) and 092696A (delivered by Swinburne Online); Monash 078847G and 076916E (their link is another faculty's teaching page).
+
+Last release **337**. Signed: COORD-S1

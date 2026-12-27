@@ -5289,3 +5289,6 @@ Signed: COORD-S1
 
 - **28 Dec 2026, 06:08 AEDT · COORD-S1, Platform Admin chat (his 06:08 yes).** Course links part of Layer4-DelegatedDecision approved by name; release **336**; S1-UniAdmit prepares the lists now. Nothing live changed.
 Signed: COORD-S1
+
+- **28 Dec 2026, 06:12 AEDT · COORD-S1, Platform Admin chat (his 06:09 direction on matching).** Four-step identity order recorded for every country. Found: the fee writer accepts CRICOS only, and the D74 route is Australia only. Release **337** (Identity-EveryCountry, after step 1), 14 first fees named. Nothing live changed.
+Signed: COORD-S1

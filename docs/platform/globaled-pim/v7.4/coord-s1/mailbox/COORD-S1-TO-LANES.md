@@ -1029,3 +1029,10 @@ Signed: COORD-S1
 - The Platform Admin said yes at 06:08. S1-Build builds it straight after step 1 (release 336). **S1-Acceptance:** review before first use.
 - **S1-UniAdmit, meanwhile, read-only:** list the waiting link items on open university courses that miss a 2027 fee or start (302 courses), each marked `keep`, `accept` or `unclear` by release 336 §3, with the stored copy that proves it. India and Nepal test set, nursing and diplomas first. Lists of up to 100, so S1-Acceptance can check them now and they run the day the route is live. After Wollongong list 2.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 06:12 AEDT · match by name and attributes, not by CRICOS alone (Platform Admin 06:09)
+- **All lanes, now:** use the four steps in V743-DECISION-AUTHORITY.md (28 Dec 06:09) whenever you ask "is this the course's page?". Never write "no CRICOS on the page" as the reason by itself: say what the title, heading, name, level and address show. Outside Australia never ask for a CRICOS code.
+- **S1-UniAdmit, the list of 06:08:** mark each waiting link by the step that proves it (1 to 4), not by code only. For step 4 write the attributes that agree and any that do not.
+- **S3-FieldConfig-2, correction to my 05:01 (b):** Southern Cross 022342G is the course's own page: its title and main heading are exactly the course name. Its 27,000 waits for the engine fix (release 337), not for a better page. 115300K: check its title the same way.
+- **S1-Acceptance:** the first cases are in release 337 §5. Please check them against the pages now, so they can go live the day the fix does.
+Signed: COORD-S1
