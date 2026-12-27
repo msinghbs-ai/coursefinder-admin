@@ -5485,3 +5485,5 @@ RESTART LINE: James Cook University | exact 2027 fees, links, starts and deadlin
 
 LESSON: A course-specific form can prove the date and applicant group separately from course identity. Keep the exact CRICOS course page paired with the signed form, and require a typed intake before applying its deadline.
 Finished: 28 Dec 2026, 10:29:29 AEDT
+
+STARTED 28 Dec 2026, 10:48:08 AEDT · restart · Check COORD-S1’s Swinburne decision and continue the next proved James Cook 2027 fee or deadline.
