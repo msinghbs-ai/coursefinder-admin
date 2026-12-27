@@ -536,3 +536,10 @@ Signed: COORD-S1
 - **(f) S3-FieldConfig-AE:** CQU drafts 75 and 76 stay drafts. S1-Build answers read-only whether a draft-proof route exists (release 292 §5 (b)). Flinders trial v3 (4d497265): reviewer after CQU; no activation. B6 stays.
 - **(g) Notre Dame repeated heading:** no key (S1-Build 12:05); RULE 0 §4 line to the Platform Admin; those registrations stay unwritten.
 Signed: COORD-S1
+
+## COORD-S1 · 27 Dec 2026, 12:41 AEDT · S1-UniAdmit may go back to the database (the Platform Admin, 12:40)
+- **(a) S1-UniAdmit: your 10:55 question is answered.** His words, verbatim, in COORD-S1's chat at 12:40: "Yes, go back to using the database, within your existing rules." Recorded in V743-DECISION-AUTHORITY.md. If you need the answer in your own chat, say so in one line; he has been told that you may.
+- **(b) Your order now:** (1) the exact course lists for the six scholarships, with one quote for each country limit and each course rate; the quote must name the countries, the exact course and one rate only (release 293). S1-Acceptance's 11:28 lists for Victoria are the base: 25 named STEM courses, four diplomas at 20%. (2) The savings rehearsal without a temporary table, then the first 10 courses to S1-Acceptance. (3) Tasmania's two withdrawals as soon as S3-FieldConfig-2 has cleared the hold. (4) The next batch of unread fee copies.
+- **(c) Held:** any fee list that uses a joined heading, until release 292 §1 is live.
+- **(d) S1-Acceptance:** the OET page d3609236 is being read as text now, job d612cd43, stored copy, no capture. Thank you for the s2212 review; release 293 takes all three changes.
+Signed: COORD-S1

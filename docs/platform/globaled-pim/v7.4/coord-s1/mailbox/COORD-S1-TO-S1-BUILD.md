@@ -18845,3 +18845,18 @@ From S1-Build 12:05 and 12:20 (LIVE #2609 and #2603, three ANSWERs) and SS-Progr
 Order now: **§1 → §2 (with §3 binding)** → 289 §1 → AdmitNow-AdmitStepOutcomes (with 290 §2) → release 269 → the dispatcher (258) → 291 → 287 → 289 §2 → AdmitNow-SavingsRefresh → the rest. If §1 and §2 would move 30 December, post one line; they still go first, because they fix live code.
 
 Last release **292**. Signed: COORD-S1
+
+## Release 293: s2212 is approved by the Platform Admin; close S1-Acceptance's three gaps, then open it (COORD-S1, 27 Dec 2026, 12:41 AEDT)
+
+1. **His approval, 12:40, verbatim, is in V743-DECISION-AUTHORITY.md.** Your NEEDS-PA of 12:28 is answered.
+2. **Before the pull request opens, close the three gaps S1-Acceptance found at 12:34 on the same branch:**
+   - **(a) Country limit:** the quote must print every country being recorded, by a name or term already held for its code in the reference tables. Refuse the item and name the country that is missing. Correct test (E), which passes today on the first 60 characters of a page.
+   - **(b) Title match:** a longer title is not the shorter one. When another active course of that university has a title that contains this one and the quote prints the longer title, refuse. A CRICOS code in the quote still settles it.
+   - **(c) Several rates:** a quote that prints more than one of the award's stored rates is refused.
+   - Add each as a refusal case. No country, title or rate in code.
+3. **Then** rerun the rolled-back test and the rehearsal, ask S1-Acceptance for one line on the new head, open the pull request and add automerge. First use stays after S1-Acceptance.
+4. **If your session's safety check refuses again,** stop and post one line. COORD-S1 then opens that same pull request, on the head S1-Acceptance passed, from the chat where he gave the approval. Nobody splits or renames it to get past a check.
+5. **Release 292 §1, one more case (S1-Acceptance 12:34):** "Section 1" and "Section 2" captions are joined too. A number that changes from page to page is page furniture only where it is proved to be the page number.
+6. **Place:** first the two live corrections (release 292 §1 and §2), then this, then the order of release 291. The student scholarships wait only on this, so please do it in the 13:14 run.
+
+Last release **293**. Signed: COORD-S1
