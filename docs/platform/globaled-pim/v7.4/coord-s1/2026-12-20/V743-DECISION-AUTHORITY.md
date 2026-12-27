@@ -329,3 +329,11 @@ Signed: COORD-S1
 ## Engine PR name approved by COORD-S1 under item 2 (28 Dec 2026, 02:55 AEDT)
 - **Cycle-AskedCoursesOnly:** a request for named courses plans, reads and evaluates those courses only, and a whole-university request skips a value that is already proved and unchanged. General engine fix; no screen, frozen API, deletion, privacy or security change; every check on a written value stays. Sent as release 329, for after step 1 of the cutover.
 Signed: COORD-S1
+
+## Decided by COORD-S1 under the 26 Dec 22:44 delegation (28 Dec 2026, 03:00 AEDT)
+| Item | Decision | Rule |
+|---|---|---|
+| (93) Sydney 098246A, 511500ea | Link the strategic-design page (prints the code; same fee as the other stream page; already bound) | 1 |
+| (93) Sydney 108334C, cd325f5c | Link the interaction-design page (prints the code) | 1 |
+| (93) Sydney 083646G, 5d936ce7 | Link the metabolic-health page (prints the code); the offering stays held | 1 |
+Signed: COORD-S1

@@ -30,7 +30,7 @@ One records PR with the `automerge` label, merged and read back. Update §Record
 ## Record (newest first)
 | When | Audit | Exact issue | Handed to |
 |---|---|---|---|
-| 28 Dec 02:58 | D | The missing values stop at the page link, not the settings; a one-course request checks the whole university | S1-UniAdmit, S1-Build, S3-FieldConfig |
+| 28 Dec 02:58 | D | Missing fees stop at the page (none held, or no amount on it), not the settings; 40 links to check and 37 own-page fees not live; a one-course request checks the whole university | S1-UniAdmit, S1-Build, S3-FieldConfig |
 | 27 Dec 23:05 | A | The fee step really moves four lists; a pointer by university would also switch lists nobody proved; the switch function refuses a second step (release 321) | S1-Build, S1-Acceptance, S2-Build-UI |
 | 27 Dec 21:50 | B | 27 of 41 open; causes per course in TEST-SET-LOCKED-41.csv | S3-FieldConfig, -AE, -EN, S1-Build 317, S1-Acceptance |
 | 27 Dec 21:50 | D | 87% of missing fees at 14 universities are courses whose code no held page prints | All lanes (AU-GAP-CAUSE.md) |

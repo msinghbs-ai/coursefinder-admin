@@ -33,11 +33,26 @@ Signed: COORD-S1
 | – **read, 2027, and not live** | **172** | Identity: 112 pages print another course's code, 44 print none, **16 print the course's own code** |
 
 The rest of the 2,772 were never read or have no stored text. Courses can sit on a list the page test does not see.
-- **By code:** the course's own code is on its linked page for 604, on another page we hold for 227, and on no page we hold for 3,430. Many universities do not print codes, so the last figure is a lead, not proof.
+- **By code: see the correction below. The first figures here (604, 227, 3,430) were wrong.**
 - **Starts, same test:** 2,888 missing with a page linked; 293 read and not live; a dated 2027 day printed and not read on 120. 67 of those are Curtin's, and the seven I read were an open-day banner (21 January), not a start. 518 print a month only, which needs an approved calendar (Melbourne 107, UWA 63, Flinders 48, James Cook 32).
 - **UniFinder:** 12 runs in all, on 26 December, at three universities (ACU, Sydney, Melbourne). 7 failed, 1 proposed nothing, 4 saved a draft, none is live. It never ran where a gap was measured.
 
 **So the settings are not the main loss. The page is.**
+
+### Correction (28 Dec 2026, 03:00 AEDT, COORD-S1)
+My first code test used a narrower reading of the page. Re-tested on the full page text, 4,049 courses with a CRICOS code and no 2027 fee:
+
+| Linked page | Courses |
+|---|---:|
+| No stored copy | 1,277 |
+| Prints the course's own code | 1,338 |
+| Prints only other codes | 291 |
+| Prints no code | 980 |
+| No text held | 163 |
+
+- **The 227 are mostly not wrong links.** 119 are another copy of the same address (all 49 of Notre Dame's), 42 are lists or guides, 26 are old years or archives. **24 are a different page and 16 have no link now: 40 to check.** File: OWN-CODE-COPIES-227-CORRECTED.csv, column `kind`.
+- **Read, 2027 and not live: 229, not 172.** 120 print only another course's code, 69 print none, **37 print the course's own code**, 3 have no text.
+- What stands: the page is the main loss (no copy, or no amount on the page), and UniFinder has barely run. "Wrong link" is a small part of it.
 
 ## Part 3: why we check far more than we fill
 - 72 runs in 72 h: 32,889 fee checks on 3,843 courses, **8.6 checks a course**; 24,916 (76%) already had the 2027 fee.

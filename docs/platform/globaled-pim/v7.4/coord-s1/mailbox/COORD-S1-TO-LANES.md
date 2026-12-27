@@ -939,3 +939,18 @@ Signed: COORD-S1
 - **(e) S3-FieldConfig, drafts for after 30 December: months with an approved calendar.** 518 courses print a start month and no day. Take Melbourne (107), UWA (63), Flinders (48), James Cook (32), where a 2027 calendar is approved or can be proposed. Rule B only.
 - **(f) All lanes:** a refused fee is not a settings gap until you have read whose fee it is. 16 of the 18 I read tonight were domestic, a scholarship or another year.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 03:00 AEDT · CORRECTION to 28 Dec 02:55 (c) and (d); three Sydney links decided
+- **(1) S1-UniAdmit, this replaces 02:55 (c).** The 227 were mostly another copy of the same page, not wrong links, and `course_page_bind_copy_v1` refuses a different address. **Do only the 40** in `2026-12-27/OWN-CODE-COPIES-227-CORRECTED.csv` with kind `different page` (24) or `no link now` (16): check it is the course's own current page, then links-only Admit now, one course at a time. Leave out Torrens. Notre Dame is not a link job: its 49 are already on the right page, and its fees follow his approval already recorded.
+- **(2) S1-UniAdmit, this replaces 02:55 (d): 37 courses whose own linked page prints their code and gives a 2027 fee, not live.**
+  - **First: Flinders 121502E, Master of Nursing (Graduate Entry), 47,500,** the course you took the wrong 29,300 off at 02:42. The reader now gives the international price. Admit now. Then Flinders 121227H 46,400.
+  - Southern Cross 110584M, 110585K, 110586J, 110587H, 110588G, 115298K, 117764F (27,000), 117391H, 117713F (13,500: check it is not half a year first).
+  - Swinburne 108352A, 108357G (42,600), 108360A (44,510), 119076C (44,970); RMIT 110529G (44,160); Charles Darwin 107364E (17,420); Wollongong 092063A, 092064M (18,264), 094206G (24,240), 105701J (23,064); Victoria 096078F (13,650); Sydney 063747B (30,400 total) and 083633B (63,600), both status mismatch.
+  - SAE's 13 (27,960 and 29,640): known, leave them for SAE's file.
+  - For each: admit it, or one line on which check stops it and whether that check is right. A decision already on record stands.
+- **(3) Item (93), decided by COORD-S1 under his 26 Dec 22:44 delegation; not for him.** Each course's bound page prints its own code.
+  - **098246A, 511500ea: the strategic-design page.** Both stream pages print the code and the same 2027 fee (53,900), and that page is the one already bound.
+  - **108334C, cd325f5c: the interaction-design page,** not the architecture honours page.
+  - **083646G, 5d936ce7: the metabolic-health page.** It prints 083646G. The offering stays held as at 01:24 (e).
+  - S1-UniAdmit carries them out by the route that carried out (68) and (71), recorded as COORD-S1's decision. If there is no such route for links, say so in one line. Nobody uses the Platform Admin's sign-in.
+Signed: COORD-S1
