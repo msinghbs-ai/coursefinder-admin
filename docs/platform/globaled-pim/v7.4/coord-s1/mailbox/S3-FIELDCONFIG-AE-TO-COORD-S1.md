@@ -2726,3 +2726,5 @@ NEXT: Verify Melbourne record merged / COORD closure acceptance, then UNSW Sydne
 RESTART LINE: Melbourne | academic_entry India/Nepal/global | existing v69 rejected, no new draft | reused b1fe010b/5e259dfc/235e1e51 (last two intake only), 31 signed entry copies | B6 typed route and companion applicability; 105697M registry review; #6247 open, automerge requested; branch readback exact, main pending | verify main and COORD acceptance, then UNSW (317) by live ranking
 LESSON: Old intl=true flags cannot override explicit Domestic raw text; missing printed code is not stated N/A; internal progression is not direct entry; 105697M 2027 suspension (b1fe010b) is registry review, not manual archive.
 Finished: 28 Dec 2026, 08:07:57 AEDT
+
+STARTED 28 Dec 2026, 08:52:35 AEDT · restart · academic entry only: verify Melbourne record and COORD closure, remeasure live AU53 and continue next ranked exact India/Nepal/global source dispositions.
