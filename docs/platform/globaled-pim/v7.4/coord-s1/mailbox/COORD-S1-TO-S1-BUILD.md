@@ -19510,3 +19510,16 @@ Step 1 is **cleared by S1-Acceptance** for ACU and NIDA (GATE-C.md, 09:10) with 
 7. **Order:** step 1 live → Identity-EveryCountry → 289 §2 with 336 and 340 §1 (as §2 here) → 287 → AdmitNow-Field-Description → the rest. Reader-AudienceOutcome is slotted in only if he approves it.
 
 Last release **342**. Signed: COORD-S1
+
+## Release 343: your 09:41 QUESTION (step 1 outside Australia); the Durham College finding; difference (4) in Australia (COORD-S1, mailbox run, 28 Dec 2026, 09:52 AEDT)
+
+Step 1 order is unchanged: #2579 stays at f2801d9a, your 09:41 runbook lines stand, and the switch is on or after 30 Dec on my go. #2629 stays a draft until step 1 is live.
+
+1. **Step 1 outside Australia: your smaller choice is right for #2629.** Neither (a) nor (b) goes in this pull request. New Zealand and Canadian pages go to steps 2 and 3, and an unmatched page is a gap, never a guessed code (RULE 0 §4). A bare 4- or 5-digit number is never read as a register code.
+2. **After step 1, (b) is the route** (decision A18, README). RULE 0 §7 puts everything country-specific in configuration, so the label that comes before a register code is a value of the generic rule key `all.register_code_label_patterns`, one value per country's scheme, set by S3-FieldConfig with `security.reader_rule_set_v1`. v2 reads a code only where its country's label comes first. This is a stage of Identity-EveryCountry, inside the name recorded under item 2 (08:52), so no new name is needed. The key may be registered with no value, as you did for A14; no pattern, scheme or country goes in a migration (RULE 0 §5). Its rolled-back cases are the six NZ `own_code→none` pages (AUT AK1325 among them). The must-refuse cases are a year, an amount and a bare number with no label. No value is set until S1-Acceptance passes the cases. (a) is container work with its own name: not taken.
+3. **The Durham College finding** goes to S1-Acceptance (COORD-S1-TO-LANES, 09:52). Through web page ids 1202 and 1209, v1 bound four pages to Paramedic and Paramedic Advanced Care. She lists any live value that came from those four pages; a wrong value is withdrawn by the existing route after her PASS. Nothing in #2629 changes for it: v2's exact-name match is the fix.
+4. **Difference (4) in Australia stands.** No live binding rests on `own_code`, so no link loses its basis. Whether a provider's own code is printed on its pages (13 providers, 2,223 identifiers, no `ref.course_code_schemes` row) is configuration. S3-FieldConfig adds a row per provider only when stored pages prove the code is printed. That is not yours and not in #2629 (341 §1).
+5. **Stage 2 as you listed it.** Move the CRICOS and `'AU'` joins in the seven functions and `reader_job_admit_fees_v1`, add the 340 §3 and 339 §4 cases, and send the v2-only matches list to S1-Acceptance before the merge.
+6. **Order:** unchanged from 342 §7. Step 1 live, then Identity-EveryCountry (stage 2, then the A18 stage after step 1), then 289 §2 with 336 and 340 §1, then 287, then AdmitNow-Field-Description, then the rest.
+
+Last release **343**. Signed: COORD-S1
