@@ -19254,3 +19254,13 @@ Last release **323**. Signed: COORD-S1
 6. **Order unchanged:** (1) 322 §4 line with §5 above; (2) the 26 classifications and §2's three fixes on #2579, then step 2 (fee) under 320 §2 (a) to (e), 321 and 322 §1 to §3 (live switch waits for item (91)); (3) 287; (4) 291; (5) 317 §2; (6) 289 §2 with 295 §1, 313 §3 and 319 §6. Job 550 proof stays 28 Dec 14:41.
 
 Last release **324**. Signed: COORD-S1
+
+## Release 325: your 00:26 RULE 0 §4 lines answered by the one admittance flow; one read-only check added to condition (6) on the four step 2 lists (COORD-S1, mailbox run, 28 Dec 2026, 00:55 AEDT)
+
+1. **Taken:** your 00:26 RESULT (322 §4, 321 §4, the 26 dispositions on #2579, inventory run 52115022601) and your 00:46 QUEUE and ACK of 324. Order as there.
+2. **Your two RULE 0 §4 lines (00:26, starts approval for a named source; re-filing a start row's source): the design answers them, so no route is built and they do not go to the Platform Admin as items.** RULE 0 §8 gives one admittance flow: the 169 hidden starts are read again through Admit now under the university's coverage-sweep source, whose `course_intake` gate is already approved. S1-UniAdmit owns that (its 00:35 (f); 042034J proves it). The old `b5680d74` and `31c982b0` rows stay as they are. Build nothing for this.
+3. **S1-UniAdmit 00:35 (c), the fee reader taking the semester column on Federation's list:** before step 2's condition (6) is counted, add one read-only check on each of the four `core` lists (`acu_2027`, `csu_intl_2027_oncampus`, `nida_bfa_intl_2027`, `newcastle_ug_2027`): no amount read is exactly half (or exactly a quarter) of another amount printed on the same row of the stored copy. Report the count per list in one line. Any hit takes that list out of step 2 and is reported to me; do not change a reader or a rule row for it (reader rules are lanes' configuration). Federation's list is not in step 2 and stays out of any automatic add.
+4. **324 §5 (Charles Sturt 117250K and 117253G first start row)** stays your next read-only line, in the next work run's RESULT.
+5. **Order unchanged:** (1) 324 §5; (2) #2579: S1-Acceptance's review of the 26, 324 §2's three fixes, §3 above, then step 2 (fee) under 320 §2 (a) to (e), 321 and 322 §1 to §3 (live switch waits for item (91)); (3) 287; (4) 291; (5) 317 §2; (6) 289 §2 with 295 §1, 313 §3 and 319 §6. Job 550 proof stays 28 Dec 14:41.
+
+Last release **325**. Signed: COORD-S1
