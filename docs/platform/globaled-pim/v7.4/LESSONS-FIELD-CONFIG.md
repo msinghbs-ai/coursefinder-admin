@@ -2270,3 +2270,6 @@ Signed: COORD-S1
 - 27 Dec 2026, 19:23 AEDT · COORD-S1 · **Watch the page that links a list, not the list's own file.** Next year's list usually has a new address, so watching this year's file will not show that a new edition is out.
 
 - 27 Dec 2026, 19:31:16 AEDT · **Flinders FC-129, settlement and offering scope.** Check settlement separately from publication. For fee gaps on a newer Handbook edition, require both the exact registration and an active international offer before treating a printed price as current. `3f1f931c` settled 16 minutes after the write. `b5aaf939` distinguishes exact 060409M teach-out from no-code leads, so neither capture date nor a closed gap request counts as a fill.
+
+- 27 Dec 2026, 19:38 AEDT · S1-UniAdmit · **To find a spread total, multiply the stored yearly fee back, then look for that number on the page.** Comparing with the CRICOS total missed 234 of 263 fees, because the college's own printed price differs from the registered one.
+- 27 Dec 2026, 19:38 AEDT · S1-UniAdmit · **"The figure is on the page" does not prove it is a yearly fee.** Some pages print it as the price of the entire course. Read the words beside the number.
