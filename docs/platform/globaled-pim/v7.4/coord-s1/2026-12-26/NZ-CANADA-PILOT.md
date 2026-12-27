@@ -809,3 +809,26 @@ Signed: COORD-S1
 - **Next:** Southern Institute of Technology, fifth step: the titles on its international fee page (ab81a888) against our active courses, and which of the 38 are open to international students.
 
 Signed: COORD-S1
+
+## Step 31 independent review · 28 Dec 2026, 08:42 AEDT · Southern Institute of Technology v2 HOLD
+
+The four original jobs were signed against mapping v1. Their intake patterns carry into v2 unchanged, but they do not establish v2's changed identity logic. The independent exact-v2 job `f146fcf3-c2fb-4393-b12d-b421eef3be25` re-read 48 stored candidate pages on confirmed build `ab625ae58695`. All 48 results matched stored hashes; 76 dates read. There was no capture, activation or admission.
+
+**Exact title screening:** 38 pages resolve to 36 unique active courses flagged open to international students, with 59 distinct candidate course/date pairs and zero active dated 2027 starts. The extra pages duplicate Bachelor and Master of Information Technology without adding dates. Nine dates on seven pages still need exact name/level or strand resolution. Enrolled Nursing matches two active registrations (5354 and 2889); Music Level 5 (3431) and Audio Engineering and Production Level 6 (3423) have international eligibility unset. Catalogue eligibility does not by itself prove that the signed dates apply to the international offering.
+
+Keep an explicit level when printed by the page. Only strip a trailing catalogue level when the signed page omits it and the resulting match is unique. Stripping all levels creates three avoidable ambiguities (Cookery, Music, Audio Engineering), including the Queenstown Cookery Level 4 page. Ten samples of the narrowly permitted fallback:
+
+| Signed page title | Exact catalogue title with level suffix | Stored copy |
+|---|---|---|
+| Master of Information Technology | Master of Information Technology (Level 9) | `08d26382` |
+| Graduate Diploma in Accounting | Graduate Diploma in Accounting (Level 7) | `185b8fcf` |
+| Graduate Diploma in Screen Arts (3D Animation) | Graduate Diploma in Screen Arts (3D Animation) (Level 7) | `1f97de86` |
+| Bachelor of Sport and Exercise | Bachelor of Sport and Exercise (Level 7) | `24afdb14` |
+| Graduate Diploma in Information Technology | Graduate Diploma in Information Technology (Level 7) | `2f12ffae` |
+| Bachelor of Information Technology | Bachelor of Information Technology (Level 7) | `3b0003c6` |
+| Postgraduate Certificate in Information Technology | Postgraduate Certificate in Information Technology (Level 8) | `3f34afc0` |
+| Bachelor of Nursing | Bachelor of Nursing (Level 7) | `5d0d130f` |
+| New Zealand Diploma in Wellness and Relaxation Massage | New Zealand Diploma in Wellness and Relaxation Massage (Level 5) | `6cb38591` |
+| Graduate Diploma in Contemporary Music | Graduate Diploma in Contemporary Music (Level 7) | `72bd3563` |
+
+**Remaining gates:** all 76 typed dates have `date_in_quote=false` and blank typed campus. Read-only PostgreSQL formatting proves the published quotes use both zero-padded and unpadded days: 44 Semester 1, 30 Semester 2, 2 Year 1, all 76 reproduced by the pair of date masks per label. Use `YYYY "Semester 1:" DD FMMonth` and `YYYY "Semester 1:" FMDD FMMonth`, with the same pair for Semester 2 and Year 1. Keep the inherited date formats for any existing valid shapes. No live date-format rule changed. Next prove the date-format rule through the guarded intake validator, match the campus (including Queenstown), confirm exact international offering, then qualify under the cutover order. The eight known wrong links remain with the separate NZ link list.
