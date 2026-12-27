@@ -4940,3 +4940,5 @@ Finished: 27 Dec 2026, 20:31:45 AEDT · COORD-S1 hourly run. Release 313 (#2621 
   - **Liveness:** S1-Build last line 20:45 (alive).
   - **Needs Platform Admin:** unchanged: (16), (56), (63), (75) to (87) and his decision on whether a new edition waits for a go-ahead, as at 20:30. Nothing added.
 Signed: COORD-S1
+Finished: 27 Dec 2026, 20:53:04 AEDT · COORD-S1 mailbox run. Release 314 (312 §3 answer taken, Tasmania already decided at 20:31; read-only line on Victoria's `.pdf.gz` copy and VET-row skip, one capture only if the fee-list route will use it; 287 not moved). Lane answers: Tasmania's go stands; Victoria waits on 314 §2; S1-Acceptance's PASSes taken. 1 lesson. S1-Build alive (20:45). Nothing added for the Platform Admin. 0 values written; live data not queried. Records #6054 merged e8c02d2e and read back against main.
+Signed: COORD-S1
