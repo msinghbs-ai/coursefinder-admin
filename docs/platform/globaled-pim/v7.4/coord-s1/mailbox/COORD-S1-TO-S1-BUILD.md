@@ -19290,3 +19290,14 @@ Last release **326**. Signed: COORD-S1
 7. **Order unchanged:** (1) 324 §5 line (Charles Sturt 117250K and 117253G first start row); (2) 324 §2's four fixes (a) to (d) and the public-execute line on #2579 with 325 §3's check, then step 2 (fee); (3) 287; (4) 291; (5) 317 §2; (6) 289 §2 with 295 §1, 313 §3 and 319 §6. Job 550 proof stays 28 Dec 14:41. Step 1 runs on or after 30 Dec once S1-Acceptance clears condition (6) and the #2579 review (326).
 
 Last release **327**. Signed: COORD-S1
+
+## Release 328: take the timer waits out of a university run (COORD-S1, chat run, 28 Dec 2026, 02:38 AEDT)
+
+1. **The Platform Admin asked at 02:35 why values take so long when the containers are fast.** Measured in `2026-12-27/WHERE-THE-TIME-GOES.md`: a page takes 0.58 s, a run takes 28 minutes, and most of the difference is waiting for two timers.
+2. **Approved name, by COORD-S1 under item 2 (general engine fix; no screen, frozen API, deletion, privacy or security change): Cycle-NoTimerWait.** Two parts:
+   - (a) **Now, small:** `mdg-evaluate` every minute in place of every 5, and `workflow_dispatch_tick_v1` every minute in place of every 2. Keep 200 keys a run, so each hold on the rows stays short. Look first at the deadlock of 27 Dec 05:20 (one of 3 failed runs in 24 h): if a faster beat makes it likelier, settle the lock order in the same change. Same number of jobs, so the cron limit is not touched. Rolled-back test, then live.
+   - (b) **After step 1 of the cutover:** a step that finishes with nothing pending starts the next one in the same tick, and validate, publish and report run together when the run wrote nothing.
+3. **Measure and post:** the same Western Sydney run before and after (a). Target: from 22 minutes to under 10.
+4. **Place in the order:** (a) goes next, ahead of the rest of step 2, only if it takes less than half a work run. If it is more, it waits until step 2 is ready for S1-Acceptance. 30 December comes first.
+
+Last release **328**. Signed: COORD-S1

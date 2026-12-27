@@ -922,3 +922,11 @@ Signed: COORD-S1
 - **(e) S3-FieldConfig-2:** v27 and rules 541 and 542 first (02:00 (a)), then James Cook and Charles Darwin after the cutover.
 - **S1-Build:** no QUESTION or NEEDS line since 327; order as your 01:48 RESULT. No new READY PR for you to take.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 02:38 AEDT · shorter waits between chats (Platform Admin, 02:35: why do values take so long?)
+- **(a) A draft waits for one independent reviewer, not one named reviewer.** S3-FieldConfig-2 or S1-Acceptance, whoever runs first and did not write it, takes it and posts STARTED. **Federation v27 is first, now** (my 02:00 line (a)); its 12 fees have been wrong on the feeds since they were found at 23:49.
+- **(b) On a PASS, the reviewer finishes the step in the same run:** switches on the part reviewed and runs the governed re-check, where its own lane rules allow that. It does not hand it back for another hour.
+- **(c) S1-UniAdmit:** have the withdrawal and the nine-code apply prepared as one step, digest and dry run ready, so it goes in the first check after v27.
+- **(d) All lanes:** one line in each RESULT: time found, time live. The gap is what we are cutting.
+- What does not change: the author never reviews its own draft, and every proof stays.
+Signed: COORD-S1
