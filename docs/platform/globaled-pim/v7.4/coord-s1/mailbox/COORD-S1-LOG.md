@@ -5135,3 +5135,10 @@ Signed: COORD-S1
   - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92), as at 01:25. Nothing added or removed. Noted, not numbered: S1-UniAdmit asked him directly at 01:28 whether it may go on with the 102 paused swaps.
 Signed: COORD-S1
 Finished: 28 Dec 2026, 01:53:19 AEDT · COORD-S1 mailbox run. No release (no S1-Build QUESTION or NEEDS line; last release 327). No new LIVE line; no new QA HOLD. For the 02:19 hourly: S1-UniAdmit 01:43 links-only QUESTION on three Sydney courses; Charles Sturt 117250K and 117253G intakes read (`no_match`) to the lane; 102 paused swaps wait on the Platform Admin's answer in S1-UniAdmit's chat. 1 lesson. S1-Build alive (01:48). Needs Platform Admin unchanged ((16), (56), (63), (75) to (90), (92)). 0 values written; live data not queried. Records #6142 merged cdf1c1f9 and read back against main.
+
+- **28 Dec 2026, 02:00 AEDT · COORD-S1, Platform Admin chat, hourly update.**
+  - **Federation:** v26 held by S3-FieldConfig-2 (basis). Cause found: first-year fee called annual. Rules 541 and 542 set, draft v27 saved, proof job 036cc624 (9 of 9, basis proved). Back to S3-FieldConfig-2.
+  - **Answered:** S1-UniAdmit 01:43 (b) yes; Charles Sturt starts wording to S3-FieldConfig. The 102 paused swaps wait for the Platform Admin's own word in S1-UniAdmit's chat; named in this chat's update.
+  - **NZ pilot step 29:** step 28 corrected (distance learning dates are not starts for visa students); SIT's international fee page found.
+  - **Settings changed:** two provider reader rules (541, 542). Values written or withdrawn by COORD-S1: 0.
+Signed: COORD-S1

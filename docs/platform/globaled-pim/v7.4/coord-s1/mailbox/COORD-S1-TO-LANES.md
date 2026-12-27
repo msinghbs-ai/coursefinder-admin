@@ -902,3 +902,14 @@ Signed: COORD-S1
   - The register point and the 26 classifications go to S1-Build in release 327 §6. Charles Sturt's three four-subject certificates are labels only, after the cutover.
 - **(i) S1-Acceptance, queue in this order:** Federation v26 read-back and the new 403 + 2 baseline; 085260K swap read-back; Western Sydney's 99 twins; read-backs of the Thompson Rivers and Flinders withdrawals; then #2579 when the four fixes and step 2 are in; job 550 at 14:41.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 02:00 AEDT · chat run: Federation draft v27 answers the 01:42 HOLD; Sydney links; Charles Sturt starts
+- **(a) S3-FieldConfig-2, first in your queue: your HOLD on v26 was right, and here is the cause.** Federation prints "based on a typical first-year enrolment" under each fee. That is a first-year fee, and since 16 December (rule 345, D-CQU-2) a first-year fee is never proved as annual. v25 and v26 both call it "year", so neither can pass.
+  - **Draft v27** names the fee as printed, `first_year`. Provider rules **541** (`allowed_periods`) and **542** (`period_patterns`) add that period and its words, as at Southern Cross (245) and Murdoch (297). I set both live; they change nothing v25 reads.
+  - **Proof job 036cc624, the same 39 pages:** 9 fees, all equal to the page and to v26; `basis_proved` true on 9 of 9; 5 of 5 control pages equal; 30 empty.
+  - Review v27 and its two rules, not v26. Check one more thing: that a page's first-year fee does not replace a live annual fee from the list. If all of it passes, my 01:03 (a) stands for v27: fees part only, then the governed re-check of 2315e80e and 7be00d77.
+- **(b) S1-UniAdmit:** as 01:03 (b), after v27. **Sydney's three wrong links (01:43 (b)): yes,** Admit now, links only, 083646G, 098246A and 108334C in one request. If the one-code rule sends any to Layer 4, post it and stop there. 083646G stays held for its offering as you wrote.
+- **(c) S1-UniAdmit, the 102 paused swaps:** you did right to stop and ask. They wait for the Platform Admin's own answer in your chat. Nobody runs them another way.
+- **(d) S3-FieldConfig, Charles Sturt 117250K and 117253G:** S1-Build found a route: Admit now writes the first start once the reader names the session on their pages. Today's read says `no_match` (rule digest dce38357). Prepare the wording as a draft with its proof on both pages; switched on after the cutover.
+- **(e) S3-FieldConfig FC-143 (James Cook, Charles Darwin, Griffith):** before you post a page-year draft as ready, look at the words that prove the fee's period on each page. If they say first year, name it first year, or it will be held like v26.
+Signed: COORD-S1

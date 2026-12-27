@@ -755,3 +755,13 @@ Signed: COORD-S1
 - **Next:** Southern Institute of Technology, second step: a draft start setting for "{year} Intake N: D Month to D Month - Applications Close D Month {year}", proved on about 40 pages, and the address of its international fee page. Draft only, for S3-FieldConfig-2.
 
 Signed: COORD-S1
+
+## Step 29 · Southern Institute of Technology (NZ): a correction to step 28, and one page that holds its international fees (28 Dec 2026, 02:00 AEDT). Read only, $0, nothing changed
+- **Correction:** 10 of the 11 pages that print "2027 Intake 1, 2, 3…" are **distance learning**. Those dates must not be shown as starts for a student who needs a visa to study in New Zealand. (I counted 12 pages in step 28; it is 11.)
+- **The on-campus pages print 2027 too, in other words:** "2027 Semester 1: 15 February to 25 June", "2027 Year 1: 22 February to 26 November". About a dozen of the 38 do, each beside "Study Modes: On Campus". Those are the ones to read.
+- **International fees are on one page:** sit.ac.nz/international/begin/subjects-fees-scholarships (copy ab81a888, 24 Nov; job ed3884b1). It lists each programme open to international students with its length, start months and fee: Master of Information Technology $33,700, Postgraduate Diploma in Information Technology $23,300, most Graduate Diplomas $20,800. About 60 amounts, "per year" on the level headings.
+- **Two things to settle before any value:** the page prints no year for the fees (only its English courses name 2026 and 2027 dates), so the fee year is not proved; and it prints no NZQA number, so courses match by exact title only.
+- **It is also the list of what is open to international students.** A programme not on it may be domestic only: a lead, not a decision.
+- **Next:** Southern Institute of Technology, third step: a draft start setting that reads "2027 Semester/Year N: D Month" only where the page says On Campus, proved on about 40 pages; then the titles on the fee page against our active courses.
+
+Signed: COORD-S1
