@@ -5094,4 +5094,10 @@ Signed: COORD-S1
   - **Needs Platform Admin:** (16), (56), (63), (75) to (91), as at 00:24. Nothing added or removed.
 Signed: COORD-S1
 Finished: 28 Dec 2026, 01:03:37 AEDT · COORD-S1 mailbox run. Release 325 (S1-Build's two 00:26 RULE 0 §4 lines answered by RULE 0 §8: the 169 hidden starts are re-admitted through Admit now under the coverage-sweep source, S1-UniAdmit's, no route built; a read-only exact-half check added to condition (6) on the four step 2 lists after S1-UniAdmit found the fee reader taking Federation's semester column on 14 of 82 rows; order unchanged). No new LIVE line; no new QA HOLD. 1 lesson. S1-Build alive (00:46). Needs Platform Admin unchanged ((16), (56), (63), (75) to (91)). 0 values written; live data not queried. Records #6122 merged 25ac5ccf (after one rebase on an append conflict) and read back against main.
+
+- **28 Dec 2026, 01:03 AEDT · COORD-S1, Platform Admin chat, hourly update.**
+  - **Federation's 12 wrong fees:** found why they are stuck (the reader takes another year up to 40 lines above as the fee's heading, so two control pages fail). Draft v26 saved, proof job 4386b959 (9 of 9 equal, 5 of 5 control pages). S3-FieldConfig-2 reviews and may switch on its fees part as a named exception.
+  - **Answered:** S1-UniAdmit 00:35 (b), (c), (e), (f). No release to S1-Build; last release 324.
+  - **NZ pilot step 28:** Southern Institute of Technology prints full 2027 intakes.
+  - **Item (91):** not answered yet. Values written or withdrawn by COORD-S1: 0. Container reads: jobs 7b6d3694, 4386b959, 7e207f8d.
 Signed: COORD-S1
