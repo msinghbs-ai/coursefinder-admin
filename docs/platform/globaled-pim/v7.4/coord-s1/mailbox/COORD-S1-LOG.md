@@ -4628,3 +4628,11 @@ Signed: COORD-S1
   - **Needs Platform Admin:** S1-UniAdmit's chat still waits for his one word in that chat (asked again 12:54). Unchanged: (16) Macquarie chooser HTML, low priority; (56) the blind-test sign-in; (75) raw IELTS stage; (76) Notre Dame repeated-heading tables; (77) Federation course-page IELTS form; hold: no reader build carrying the 12:14 `ondemand.ts` is confirmed until release 292 §2 is LIVE. No new PR names.
 Signed: COORD-S1
 Finished: 27 Dec 2026, 13:25:37 AEDT · COORD-S1 hourly run (release 295: three redirected Flinders links are cases for release 289 §2, read-only line on 077675J's own link; lane answers: OET scope rule, EN's 88 rows, 023592C starts withdrawn only on S1-Acceptance PASS, Flinders fees v48 to S3-FieldConfig-2, CQU 77/78 provider-only, 077675J to Layer 4; UNSW read: entry 307 (earlier 308, cause next run), India 44, Nepal none; 0 values written; no on-demand window; 3 lessons; S2-Build-UI silent noted once; records #5929 STARTED and #5931 merged c51b9da and read back against main)
+
+- **27 Dec 2026, 13:58 AEDT · COORD-S1 hourly update run (chat, 13:55).**
+  - **Withdrawn: 116 values at Flinders** (108 English rows, 8 starts), receipts 460672 to 460787, on S1-Acceptance's 13:42 verdict.
+  - **Savings:** the five courses republished; search documents hold the new figures. Release **296** adds the publish to 294.
+  - **Pilot step 18:** ten Okanagan copies are other pages; Conestoga and Durham none.
+  - **Lesson:** a corrected figure is not corrected until the feed shows it. Publish, then read the feed.
+  - **Needs Platform Admin:** S1-UniAdmit's own chat still waits for his word (13:24 (f)). Written this hour by the lanes: 2 Flinders fees.
+Signed: COORD-S1
