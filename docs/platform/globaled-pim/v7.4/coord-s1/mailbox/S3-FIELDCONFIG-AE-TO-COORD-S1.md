@@ -2507,3 +2507,4 @@ NEXT: Flinders academic entry — exact MD Layer4 route and changed own-source c
 RESTART LINE: Flinders University | academic entry (India/Nepal/global) | AER source v3 trial 4d497265 / CQU C6 drafts 75/76 | 798d62ea; MD 247e829a/cc7f6b7c, teach-out f7797625, 121227H 878e53db (existing signed jobs) | exact Layer4 source-conflict route, R292 §5(b) signed C6 proof, independent v3 review, B6 typed admission | take exact Layer4 route when posted; otherwise continue newest changed own-source scope for 287 intl gap courses, no repeated hashes; retain separate IN/NP/global reasons
 LESSON: Do not conflate a course-specific source edition conflict with provider-level source recovery; exact 2027 teach-out narrows entry applicability, not registry lifecycle.
 Finished: 27 Dec 2026, 14:02:02 AEDT
+STARTED 27 Dec 2026, 14:49:49 AEDT · restart · read current mandates, latest AE decisions, live status and exact academic-entry source/proof gaps
