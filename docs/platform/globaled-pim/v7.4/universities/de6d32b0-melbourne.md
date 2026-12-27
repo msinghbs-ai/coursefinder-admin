@@ -234,3 +234,37 @@ All five current exact entry pages print International student and their own cou
 | 085952D | Global: AQF7 cognate bachelor WAM 65% in appropriate subjects or equivalent; Humanities/Social Sciences, Law, Journalism examples; relevance case-by-case; 2027 start onward. | No published India-specific WAM conversion or institution/qualification scale; assess equivalent prior studies. Do not inherit global WAM as India percentage. | No published Nepal-specific WAM conversion or institution/qualification scale; assess equivalent prior studies. Do not inherit India or global WAM. | 4d49da51-0ecd-4dea-9ed1-dc1d67e83623 / SHA 74f5fb54462ef84ca047f508d4f8cbaf6467745ce2f92670eb166a180c54ffff / page_text 3393e4f1 / fields 756d6675; exact own CRICOS, intl=true |
 
 BLOCKER · class engine / B6: 5 exact signed international companion source proofs, 0 typed entry case route. Main lane owns canonical link/binding; no action on shared keys. Source/Layer4 reasons for remaining 405 stay in prior ledger. All pages stored and signed; no source withdrawal or receipt.
+
+## FC-146 · 28 Dec 2026, 03:32:14 AEDT · Melbourne Rule B, signed Southbank tests
+
+COORD-S1 02:55(e), post-cutover draft only. Live v67: 440 active courses, 280 dated-intake gaps. Screened 74 canonical courses with an undated March/July start and no dated 2027 start. The prior snapshot had 71 bindings. This pass found 72, and their checked bound fields reads were non-international. Found 21 signed exact international How to apply companions by the checked addresses. Signed stored text was available for 17; all four missing texts were read in b1fe010b. Sheet holds are individual at Melbourne 2027 A1205:O1278. Categories: Out of calendar scope 20 · Needs international source 14 · Stream scope 1 · Registration conflict 19 · Off calendar 5 · No scheduled intake 5 · Wrong edition 2 · Needs source 1 · Unproved year 1 · Tested draft 3 · Deadline only 3.
+
+Baseline `5e259dfc-7b45-44ad-a006-30b75ec25c64`, then unsaved draft `235e1e51-6f28-470f-acb3-e0d0eed8521b` on the same 12 exact stored copies, both complete 12/12 on ab625ae58695. Draft intake SHA-256 `c26fd523f9a786f9ccd575267d6fb543da4383d5b3668f504a8a1808c07dffbf`. The active approved calendar e41772bb supplies 1 March 2027 only where the same course's Southbank card prints March and its international application heading explicitly names the 2027 Start Year Intake.
+
+- 093586K · 1 March 2027, Rule B · companion `f7fb16d9-205e-4625-b1ee-c92a1ba91d61`, SHA-256 `fd14c1ec40ffc564e506d77b1d7443995b35958594ae0f5bceaf9ed7985ed2f7` · currently bound `539f470c-10ba-494c-8ae2-d2335d00f99b`
+- 093589G · 1 March 2027, Rule B · companion `fef8df83-d6ae-4e71-991e-ea08fba27131`, SHA-256 `31c7739bec49b161fe92fd2f4b43c18bffa7fb3a042fb123962700994a529eea` · currently bound `5691aa3e-2d07-4dc5-8a91-eb1a99c89dae`
+- 094860M · 1 March 2027, Rule B · companion `f876382f-066d-48c6-a24d-2925ef0cb8bb`, SHA-256 `e693637da47389ed7acaaaeaf9210c97f24f036c2f2bb77758a860ade9fc3ced` · currently bound `667d8f2f-1264-4f65-ae57-4ff9281d7526`
+- 094861K · 1 March 2027, Rule B · companion `8b9cd796-7fd5-4d40-a870-84497efb95a0`, SHA-256 `e6166c405f139cca670786fe2bdd7e79620b25b244b1474ff80add54ebf62035` · currently bound `9dd2946e-a025-4163-a618-058359ecf00f`
+
+The first three are within the 74, and 094861K Acting is an additional case. The active calendar scope guard returned no fault for all four. Retained positive 058838G, 26 July, matched exactly. Seven refusal cases stayed empty: 075490A (shared Music Theatre URL, 093585M), 072811B/093584A/093582C (February rather than March), 071999D/105697M (not open for a 2027 start), 023185G (stream-specific July restrictions). Results remain draft-only pending independent qualification and exact companion applicability. No canonical or consumer write.
+
+Append only these settings to active v67:
+
+```json
+{
+  "append": {
+    "patterns.intakes": {
+      "re": "(?:^|\\n)CRICOS code:[ \\t]*(?:093586K|093589G|094860M|094861K)\\b[\\s\\S]{0,170}?\\r?\\nMode \\(Location\\)\\r?\\nOn campus \\(Southbank\\)\\r?\\nIntake\\r?\\n(?<month>March)\\r?\\nKey dates(?=[\\s\\S]{0,750}?\\bFor international students Key dates\\b[\\s\\S]{0,780}?\\r?\\n{year}[ \\t]+Start[ \\t]+Year[ \\t]+Intake(?=\\r?\\n|$))",
+      "kind": "month"
+    },
+    "year_context": {
+      "source": "text",
+      "re": "(?:^|\\n)[ \\t]*{year}[ \\t]+Start[ \\t]+Year[ \\t]+Intake[ \\t]*(?=\\r?\\n|$)"
+    }
+  }
+}
+```
+
+Register read back: Melbourne 2027 A1205:O1280 and Field Configuration AU53 J15, entry tab checked. Keep the full case classifications in the register. No source captures.
+
+Lesson: Melbourne: require the explicit international offering year and the separately printed start month before using the approved calendar. A deadline that follows the proposed start cannot establish its year.
