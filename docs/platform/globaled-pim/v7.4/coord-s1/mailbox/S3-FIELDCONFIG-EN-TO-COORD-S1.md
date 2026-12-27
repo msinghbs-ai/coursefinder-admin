@@ -2473,3 +2473,5 @@ NEXT: UWA English exact guide-row proof when B6/PDF fidelity and independent rev
 RESTART LINE: The University of Western Australia | English | no pointer/draft; intake v20 only, Flinders v50 held | 36fd36db/e766af0f/770e4fe3/2c59efcf, 3 exact PDF row candidates 102875M/066158K/083361K | B6/R297 and Gate C(6), PDF fidelity, current scope and independent decision; COORD 04:24(g) Flinders no replay | UWA 68 digest 411c94e2c692c95d39e6ea1c7ed47a71, 3 candidates O6.5/all6, 8 identity-only and 57 prior reasons; verify typed exact row path when LIVE, no hand first fill; Flinders 54 digest df77d6b58ea9313b60a02ac0b0d89852 and OET 107 unresolved +45 holds unchanged.
 LESSON: Signed raw coordinates corroborate one exact PDF score row, not typed admission; pathway illustration/waiver text cannot qualify a numeric score.
 Finished: 28 Dec 2026, 05:01:27 AEDT
+
+- STARTED 28 Dec 2026, 05:49:14 AEDT · restart · re-read current mandates, inbox, AU English coverage and own-source/independent proof delta from latest checkpoint; English only.
