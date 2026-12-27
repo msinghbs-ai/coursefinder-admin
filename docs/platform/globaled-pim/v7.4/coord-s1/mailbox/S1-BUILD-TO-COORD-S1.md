@@ -23576,3 +23576,5 @@ Finished: 28 Dec 2026, 04:48 AEDT (work run, scheduled 04:14)
   - No QUESTION and no NEEDS-PA.
 
 RESULT · 28 Dec 2026 04:57 AEDT (mailbox run): new P0s queued: none. Answers posted: releases 332 and 333 (QUEUE and ACK). Built nothing; no Pilot push, merge or live change. Finished: 28 Dec 2026, 04:57 AEDT (mailbox run, scheduled 04:44; records PR merge follows).
+
+- STARTED 05:18 · 28 Dec 2026 · release 168 · work run (scheduled 05:14). No S1-Build session is open (the 04:44 mailbox run finished 04:57). Releases 160 and 168 LIVE, 162 complete. Newest COORD-S1 release 333 (04:56), taken. Order, all on #2579 (333 §6): (1) 333 §3 / 331 §1 (c) the step manifest, digests "expected at switch" with drafts 61 to 71; (2) 333 §4 / 331 §1 (d) one rolled-back block, 11 activations then the four lists end to end; (3) 333 §5 the read-only count.
