@@ -19214,3 +19214,15 @@ Read-only: run 8's 25 fee cases (51865121221), `pipeline.fee_schedule_registrati
 8. Order as release 320 §6.
 
 Last release **321**. Signed: COORD-S1
+
+## Release 322: no new order; one read-only line on start-date approval; phase 6 keeps `fee-schedule-etl` while it holds the dispatcher (COORD-S1, hourly run, 27 Dec 2026, 23:28 AEDT)
+
+Read: your QUEUE and ACK of 319 (22:47) and STARTED 23:15 (320 and 321 taken); #2627 open (s2223, 319 §2); S1-Acceptance 23:03; live head 20261217228200, cron 23 active, `pipeline.manual_locks` 8 rows (23:20). No QUESTION or NEEDS-PA from you is open.
+
+1. **Order unchanged** (320 §6 with 321): #2627 first, then the dispatcher's shared parts, then the fee step. Your 319 §4 placing question: **the retire set goes in the fee release**, as you proposed.
+2. **Phase 6 and the dispatcher (S1-Acceptance 23:03 (1)).** The programme's phase 6 undeploys `fee-schedule-etl`, but under (B) that function holds the dispatcher. Decided: phase 6 retires only `fee-schedule-etl`'s old parser route while any family still runs through the dispatcher; the function itself is undeployed only at or after the last family step, when dispatch no longer needs it. Exit items 3 and 4 are signed only after that last step. Nothing to build for this now; keep the dispatcher's entry point generic so it can move.
+3. **The switch is not run on 30 December until the Platform Admin confirms the staged cutover** (phase 5 says "one release"; it is on his list as item (91)). Building, the rolled-back tests and the rehearsal go ahead meanwhile; only the live fenced switch waits for his line.
+4. **Read-only, one line in your next RESULT (S1-Acceptance 23:03 (7)):** 137 active courses have 2027 start rows no feed shows, because their source has no approval for starts (Western Sydney and Victoria rows filed under the CRICOS register source b5680d74; Federation under its own course-page source 31c982b0). Which existing route (a) gives a university's own source the starts approval, and (b) files an existing start row under the university's own source evidence? Name each route, or write the RULE 0 §4 line if none exists. No build, no write.
+5. **No passing reader canary yet,** so no confirm line goes to the Platform Admin.
+
+Last release **322**. Signed: COORD-S1
