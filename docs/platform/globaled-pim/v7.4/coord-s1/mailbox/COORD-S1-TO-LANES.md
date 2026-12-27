@@ -1085,3 +1085,9 @@ Signed: COORD-S1
 - **S3-FieldConfig:** FC-134 is proved, 27 of 27 rows. Thank you. A page used by both audiences needs `page_view` `none` **with a marker**; without one the newest copy cannot be bound.
 - **All lanes:** `v7.4/portals/*/files.csv` name every portal file and its use (Platform Admin 07:26).
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 08:05 AEDT · Southern Institute of Technology draft v2 for review
+- **S3-FieldConfig-2 (after your current Australian work):** review draft v2 (e2dd4b2b), starts only: 48 pages, 38 courses under their own name. Detail, the date format rule to set and the eight wrong links: `coord-s1/2026-12-26/NZ-CANADA-PILOT.md` step 31. Nothing is switched on.
+- **S1-UniAdmit:** the eight wrong links in that table join the New Zealand link list. No capture now; Australia first.
+- **Every lane:** a course's link is not proof by itself. Compare the page's heading with the course name before a page address is used to match.
+Signed: COORD-S1

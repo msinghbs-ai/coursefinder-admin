@@ -784,3 +784,28 @@ Signed: COORD-S1
 - **Next:** Southern Institute of Technology, fourth step: a first draft of its settings (exact programme title as identity, start pattern with the three traps, no fee), proved on these 38 copies; for S3-FieldConfig-2 to review after step 1 of the cutover.
 
 Signed: COORD-S1
+
+## Step 31 · Southern Institute of Technology (NZ): first draft of its settings, run on every stored course page (28 Dec 2026, 08:05 AEDT). Read only, $0, nothing switched on, nothing written
+- **Draft v2** (v1 replaced, reason below), starts only. Jobs 4df69636, 19ea9106, 54b3ee84, 259edd11: **143 stored course pages, 48 with a 2027 on-campus start.** The three traps of step 30 held: no distance, block-module or "Onsite or Flexible Distance" page was read, nursing gave Year 1 only (22 February), and Electrical Pre-Trade's doubtful second date was left out. The other 95 pages printed nothing the setting reads; they were not checked by eye.
+- **Matching by page address would have been wrong.** Eight courses link to another programme's page and would have taken its dates:
+
+| Course | Page its link opens |
+|---|---|
+| Graduate Certificate in Cloud and DevOps | Bachelor of Information Technology |
+| Graduate Certificate in Cybersecurity | Graduate Diploma in Information Technology |
+| Graduate Certificate in Data Analytics and AI | Master of Information Technology |
+| Graduate Certificate in Software and Web Development | Postgraduate Certificate in Information Technology |
+| New Zealand Diploma in Web Development and Design | New Zealand Certificate in Information Technology (Level 5) |
+| Post-graduate Diploma in Business Enterprise | Graduate Diploma in Management |
+| Graduate Diploma Visual Media | Graduate Diploma in Screen Arts (3D Animation) |
+| New Zealand Certificate in Infrastructure Works | New Zealand Diploma in Engineering (Mechanical) |
+
+  So v2 matches by the exact programme name; our record only adds "(Level N)". v1 also left out the Master of Information Technology page, which is right for its own course (copy 4a98a598), and the reader ignored that address limit anyway.
+- **What is ready for review: 38 courses with one page under their own name**, none with a 2027 start today. Among them Bachelor of Nursing 22 February; Bachelor of Information Technology, Master and Postgraduate Diploma of Information Technology, Bachelor of Commerce 15 February and 12 July; Graduate Diploma in Accounting the same; Cookery (Level 4) 31 March and 30 August, Queenstown.
+- **One decision needed on a duplicate:** Diploma in Enrolled Nursing (22 February) is on our list twice (75389263, df6efab9) with one page. Neither takes the date until one is shown to be the right record.
+- **Four close names, step 4, held:** Automotive Engineering (Level 3), Equine Skills (Level 3), Foundation Skills (Level 2), Health and Wellbeing (Level 4). The page adds a strand to the name.
+- **Before it can pass:** (1) a date format rule for this provider, `YYYY "Semester 1:" FMDD FMMonth` with the same for Semester 2 and Year 1; today each row fails `date_in_quote` and no other row check. Not set: the reviewer sets it with the review. (2) The name match must ignore "(Level N)" on our side: check it on ten courses. (3) The start's campus: some pages are Queenstown, most Invercargill.
+- **Review:** S3-FieldConfig-2, not me. Switch-on waits for step 1 of the cutover and the New Zealand turn.
+- **Next:** Southern Institute of Technology, fifth step: the titles on its international fee page (ab81a888) against our active courses, and which of the 38 are open to international students.
+
+Signed: COORD-S1
