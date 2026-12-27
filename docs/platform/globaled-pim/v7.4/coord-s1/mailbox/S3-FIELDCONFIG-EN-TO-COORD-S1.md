@@ -2137,3 +2137,5 @@ LESSON: A course counted as covered can contain a lower default despite a named 
 Finished: 27 Dec 2026, 11:59:10 AEDT
 
 STARTED 27 Dec 2026, 12:53:26 AEDT · restart · English only: read fresh mandates, restart line, coordinator and lane status; verify priority F1 receipts and next proven or held English cohort.
+
+CLAIM · 27 Dec 2026, 12:55:51 AEDT · Flinders University | English only · COORD 12:02/12:34 whole-policy PG audit (Nursing first); verify withdrawn rows and signed scope, hand exact lower-score row IDs to S1-Acceptance. No direct withdrawal or activation.
