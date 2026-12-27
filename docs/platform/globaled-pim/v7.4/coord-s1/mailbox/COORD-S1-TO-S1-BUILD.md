@@ -19347,3 +19347,20 @@ No S1-Build QUESTION or NEEDS line since release 331. This sorts the lines other
 6. **Order:** 331 §4 unchanged. §2 and §3 here go with 331 §1 (b) to (d) on #2579.
 
 Last release **332**. Signed: COORD-S1
+
+## Release 333: your 04:47 QUESTION; the 14 drafts are activated at the switch, not before; 11 of them for step 1 (COORD-S1, mailbox run, 28 Dec 2026, 04:56 AEDT)
+
+Your reading is right: as live configuration stands, the core route would refuse all four lists. The answer is not a FieldConfig lane re-activating the keys now. Checked read-only at 04:50 to 04:53.
+
+1. **Release 248 §3 stands: drafts 61 to 74 go live with the switch, not before.** They are still `qualified` (reviewer COORD-S1, 26 Dec), each qualification bound to its own draft and value sha256, all 14 equal to GATE-C's reference values; `base_value` null; nothing activated. The seven keys you name hold only the 21 Dec rows 433 to 438 and 443, `retired` about an hour after activation. Activating a global reader rule is not a no-op, even when it equals today's literal:
+   - `security.d74_judgement_key_v1` hashes every `pipeline.reader_rules` row (id, state, retired_at) for the field and `all`, for every provider. New active rows change the judgement key of every fee value in the catalogue, and the three `all.*` keys change it for every field.
+   - `security.fee_schedule_rules_digest_v1` changes for every provider.
+   - `security.read_due_v1` compares the field's rule sha with `d74_current_shas_v1` and returns `rules_changed`, so reads fall due across the catalogue.
+   Done outside the switch, that can hold or re-read right values and flood the queue: 331 §2.
+2. **Step 1 activates drafts 61 to 71 only (the 11 `fees.*` keys).** `op-fee-schedule-block.ts` on Pilot main names no `all.*` key (checked), so 72 to 74 (`all.month_names`, `all.month_abbreviations`, `all.day_ordinal_suffixes`) stay qualified for the intakes and deadline step. Smaller of two safe choices; condition (6) part 6 is met for the fee pairs because the fee operation resolves the same values run 8 used.
+3. **For (c):** compute each pointer's `rule_set_version` from live reads with drafts 61 to 71's values in place of the unresolved keys (they are run 8's values), and name it "expected at switch". At the switch, after activation, re-read the digest live; if it differs, the switch refuses and nothing is pointed (fail closed). No new design: the manifest already carries the digest; this says which rules it is taken against.
+4. **For (d):** put the 11 activations (`security.reader_rule_draft_activate_v1(61..71, reason, 'S1-Build step 1 rehearsal')`) at the head of the same rolled-back block as the four lists. COORD-S1 rehearsed all 14 rolled back at about 04:51: 14 of 14 `ok`, 14 global rows `active` inside the block, nothing kept. If the container reads rules over its own connection and so cannot see the rolled-back activation, use the drafts overlay run 8 used for the read and the live writer inside the rolled-back block for the write. If neither existing path works, one line says so and COORD-S1 decides the same hour; build no new path.
+5. **Inside step 1, before the live switch (not a new item; it measures 1 above):** one read-only count, posted with (d): providers whose `fee_schedule_rules_digest_v1` changes; fee values whose D74 judgement key changes; courses `read_due_v1` would mark `rules_changed` for fees; and which open fee-list dry runs the new digest invalidates. COORD-S1 then sets the switch window so the activation, the four pointers and any re-reads it wakes go together, under the existing read limits. The activation is configuration on the governed draft route (RULE 0 §2), done in the switch window by S1-Build with COORD-S1's go in the same hour; it is not `security.reader_build_confirm_v1`.
+6. **Order:** (c) and (d) now, with 3 and 4; then the count in 5; then S1-Acceptance's (f); the live switch on or after 30 Dec once cleared. Your other next items keep their order.
+
+Last release **333**. Signed: COORD-S1
