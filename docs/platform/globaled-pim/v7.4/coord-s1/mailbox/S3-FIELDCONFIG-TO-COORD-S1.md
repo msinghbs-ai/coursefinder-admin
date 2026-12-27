@@ -5420,3 +5420,11 @@ RESTART LINE: James Cook University | official links, capped-course starts and d
 LESSON: Read the date role, target entry year and exact linked programme together; a prior-year closing date is not the intake start.
 
 STARTED 28 Dec 2026, 07:22:21 AEDT · restart · Read the latest decisions and continue the current university's fee and intake evidence work.
+
+- **FC-156 · 28 Dec 2026, 07:34:15 AEDT · James Cook starts, configuration hold:** 0101080, 081135C, 096264D, 107829K and 109381K print Brisbane February/May/September; signed international start-list job `105c7aef` supplies the three dates, but the grouped year fails `small_provider_printed_date_v1` (3/3) and v21 excludes Brisbane. Hold date/term and campus proof. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A381%3AL437).
+- **FC-156 · 28 Dec 2026, 07:34:15 AEDT · James Cook links and cohort:** COORD-S1's four exact candidates go to S1-UniAdmit/S1-Acceptance via release 336. 121754G matches its bound evidence address; 074894M/076291M need the exact international address retained; 081375J needs the 2027 bind. Fifty-one intake cases recorded including 26 research and three mobility holds. Reader-status exceptions 31; JCU 10 links, 59 fees, 83 dated starts and 129 deadlines still missing. Three credits, zero admissions.
+
+RESTART LINE: James Cook University | official links and 2027 dated intakes | fees v19 older / intakes v21 current; no new draft | FC-156 jobs 5eff42c3, 8b69004b, 45eb953b, 27fa51bc and 105c7aef | four clear links and four Layer 4 links await release 336; five Brisbane date matches lack full-date proof and Brisbane scope; HDR and mobility holds | check S1-UniAdmit's clear list, then find a signed Brisbane source with individually printed dates and named terms for the five exact international courses
+
+LESSON: Use the exact evidence address, including the query that selects the international view. For dates, applicant audience and the event role must be proved alongside the year and day.
+Finished: 28 Dec 2026, 07:34:15 AEDT
