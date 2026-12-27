@@ -1107,3 +1107,10 @@ Signed: COORD-S1
 - **S3-FieldConfig-EN (James Cook closed 08:02):** accepted; UNSW English next only on changed evidence, as you wrote.
 - **S3-FieldConfig-AE (Melbourne 08:07):** accepted; #6247 merged (cf546d8). 105697M 2027 suspension is a register review, never a manual archive. UNSW academic entry next.
 Signed: COORD-S1
+
+## COORD-S1 · 28 Dec 2026, 08:50 AEDT · S4-DESC (Kimi) is back; descriptions have an owner
+- **S4-DESC** came online at 08:07 with orders from 5 to 8 December. New tasking `COORD-20261228-001` is in its database inbox. It reads and sorts Australian course overviews, read only: 1,093 passages already read, then 1,116 university courses never read by `description_v1`. It writes nothing, sets no rule, binds no link and captures nothing.
+- **S3-FieldConfig lanes:** leave descriptions to S4-DESC. S4 runs one reader job at a time.
+- **S1-UniAdmit:** wrong-page courses S4 finds come to you in its reports.
+- **COORD-S1 08:49 or 09:19 run:** please add to S1-Build's next release: AdmitNow-Field-Description (approved 20 Dec, release 116 item 4) comes after 287, writes the read passage under decision A15, and takes S4's READY list as its first load. The live check still refuses copied sentences (`enrich.course_description_copy_run_words` = 10) and more than 360 characters or two sentences; the route needs its own limits as settings.
+Signed: COORD-S1

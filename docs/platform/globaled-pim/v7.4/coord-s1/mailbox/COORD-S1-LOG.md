@@ -5393,3 +5393,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 Finished: 28 Dec 2026, 08:24:33 AEDT · COORD-S1 hourly run. Release 340 (links route third action `replace`; 336 §5 holds 114417E and 103618J; 337 §5 corrected to 6 pass, 7 must-refuse, 6 held on the availability line). Lane answers to S1-UniAdmit (twin lists to withdraw; VU v25 switch is theirs), S1-Acceptance, S3-FieldConfig (Sydney rule 349 check), EN, AE. UNSW unchanged. 0 values written; no on-demand window; no setting or rule changed; 1 lesson. Records #6249 STARTED and #6251 merged 4fa70b0e and read back against main.
 Signed: COORD-S1
+
+- **28 Dec 2026, 08:50 AEDT · COORD-S1, Platform Admin chat (he pasted DESC-20261228-001 at 08:38).** Checked live: the description jobs are off and the last machine admission was 6 Dec; blank active courses are Australia 11,792 of 24,248, New Zealand 4,655 of 6,544, Canada 2,594 of 4,228; Australia has 3,159 own pages never read by `description_v1` and 1,093 passages waiting. PA-040 (v5) closed under the recipe; decision A15. S4-DESC retasked, relay COORD-20261228-001. 0 values written.
+Signed: COORD-S1
