@@ -2491,3 +2491,5 @@ Finished: 28 Dec 2026, 05:55:40 AEDT
 - STARTED 28 Dec 2026, 06:50:53 AEDT · restart · English only: review current mandates, COORD decisions, exact live gaps and newly changed own-source proof from the last restart line.
 
 CLAIM 28 Dec 2026, 06:54:06 AEDT · S3-FieldConfig-EN · UNSW Sydney · English only · applying COORD's 06:12 identity decision to current signed no-code gap copies, no activation or new capture.
+
+CLOSED 28 Dec 2026, 06:56:15 AEDT · UNSW Sydney · EN · COORD 06:27 accepted 11 inactive keys; 78 active item96. Four-step diagnostic 28/28 same-hash signed copies: 6 2026 Handbook, 1 duplicate title (108474B and 107253A both 104 weeks), 21 generic/contrary/ambiguous; 0 new step1–3 or safe step4, 0 numeric English. No rebind, no new C2 job, no EN pointer/draft. University record f19cc5ff; sheet UNSW 2027 L12 / AU53 H8 exact readback, metadata/neighbours unchanged. 610 active /392 scored /218 gaps. New CSU fields job a6218651 received four raw IELTS overall values, no bands in raw lowest_band; checking CSU locked cohort separately, no activation or admission.
