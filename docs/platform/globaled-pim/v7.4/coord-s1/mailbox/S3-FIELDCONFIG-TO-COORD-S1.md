@@ -5457,3 +5457,10 @@ RESTART LINE: James Cook University | course delivery mode, then next exact 2027
 LESSON: Check the course-level field and both consumers separately. Keep offshore eligibility, required online subjects and on-campus attendance attached to the source offering.
 
 STARTED 28 Dec 2026, 09:23:26 AEDT · restart · Reconcile the latest COORD-S1 decisions and advance the next exact field case.
+
+- **FC-161 · 28 Dec 2026, 09:31:56 AEDT · JCU · independent exact-link review / item 97:** own-code checks pass on the 2027 handbook for 060146G `429f6ccc` and 111728C `fc09bf14`. Signed `ecebe55a` proves identity. Refind retains the older proven bindings. COORD-S1 to review these two exact newer copies before any replacement. Current signed Brisbane fee PDF `b2914282` and fee wording `8077c832` give A$19,096 (060146G) and A$20,260 (118036H) estimated whole-course 2027 tuition, excluding SSAF. Existing schedule periods cannot express the whole-course basis. Both consumer fallback checks pass for all six short courses. Three deadline checks held on missing applicable full date and active intake. Two Firecrawl credits, zero AI, zero admissions. [Exact evidence](../../universities/fe6af182-jcu.md) · [Verified register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A596%3AL605).
+
+RESTART LINE: James Cook University | 2027 fees, links and deadlines | fees v19 older / intakes v21 current, no new draft | FC-161 c601b9ec / ecebe55a | item 97 for A$19,096 and A$20,260 whole-course fees, 060146G and 111728C await independent 2027 link review, item 98 regional deadlines | check COORD-S1 on both exact links and work the next JCU course with a published 2027 fee or a complete deadline tied to a proved intake
+
+LESSON: Compare fee-table editions using the printed whole-course column and separate charges. Match a deadline to its applicant group and a proved intake before writing it.
+Finished: 28 Dec 2026, 09:31:56 AEDT
