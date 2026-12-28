@@ -6244,3 +6244,5 @@ NEXT: Southern Cross exact Perth fee and eligible deadline configuration; follow
 RESTART LINE: Southern Cross and UTS | 115298K annual fee and intake, central deadlines, UTS 121205C official link | existing settings | c106386f, e6e1ce60, 26a26418, 946f8619 | scoped fee proof, Perth intake conflict, central two-audience layout and governed UTS binding | verify the first eligible exact change and read back Website v3 and Zoho v3
 LESSON: The Perth fee agrees across sources. The middle intake differs, and a two-audience deadline table needs column selection before term matching.
 Finished: 29 Dec 2026, 09:54:34 AEDT
+
+STARTED 29 Dec 2026, 10:29:03 AEDT · restart · Check the latest exact reader and admission decisions and continue the claimed university.
