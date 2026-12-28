@@ -1116,3 +1116,31 @@ Bounded review found 22 exact stored copies with a 2027 Research Term heading in
 ### 29 Dec 2026, 00:41:27 AEDT · S3-FieldConfig reader and register verification
 
 S1-Acceptance 00:01 PASS for 40 candidate starts on the 21 exact courses above. Saved-version job 4421e3e6-6585-499b-b3b0-9ed31cc51a3b, 25/25. Recovered same-hash comparator c69dc9e8 via page-text job 7a461f7e-c2eb-4119-a2bf-3290b9df47ab. Requalification 33/33 rows, zero contradictions; 25 same copy view checks. Governed receipt 469403 switched intakes from v43 to v46; fees use v43. Retired unused draft v45, v44 remains the separate unsupported year-context case. Exact-course Admit now ef0790f9-4423-4456-99b4-3a3d3c745552, reader run fa58a975. Last checked 169 dated out of 365, 196 gaps. Google register Curtin 2027 row 624 and AU53 I16:J16 read back.
+
+### 29 Dec 2026, 00:44:30 AEDT · Curtin intake admission readback
+
+40 dates across 21 first-fill courses, 169 → 190 dated, 196 → 175 gaps. Writer c5e1b4fd, 21 own-code, international-view, same-hash copies. Three samples visible on Website v3 and Zoho v3. Cycle `e51a98ca-7337-4801-8869-a939eae1747f`, signed writer job `c5e1b4fd-41d9-4bc1-9b22-6f4dc6243f33`. All 21 courses had zero dates in the before snapshot. No non-scope writes in this cycle. Consumer readback for 0100023 (1 January), 0100025 (1 July) and 098149B (1 July) shows each on Website v3 and Zoho v3. Google register Curtin 2027 row 624 and AU53 I16:J16 refreshed. Request ef0790f9 remains open in the controller. Keep its canonical gain verified and finish status reconciliation without replay.
+
+| CRICOS | New 2027 dates | Signed evidence | Canonical intake row(s) |
+|---|---|---|---|
+| 0100022 | 2027-01-01 / 2027-07-01 | `3b39cd8c-2748-47eb-a604-281622ec3f5a` | `0fb18933-1cda-4566-aa0e-5c48adfea57d`, `e6830b88-a300-4b40-b3ed-db0ece111db0` |
+| 0100023 | 2027-01-01 / 2027-07-01 | `ebc50cac-5a62-42a5-8d6f-8c50e9162321` | `476b060c-c16c-4950-8344-43c6c6a6dbef`, `588a6e40-cf9b-4862-9ab7-1d7a0b752b9e` |
+| 0100024 | 2027-01-01 / 2027-07-01 | `575533bf-9846-4685-bc48-0d33b72fb1ee` | `0bb179d0-e023-49bd-85e5-ce111a717d79`, `e2924200-4ded-411e-bc35-c7b8cd12a7a5` |
+| 0100025 | 2027-07-01 | `130ce35b-2a65-4da0-9d68-b1aa0017873a` | `979aac6c-d273-4e71-a027-204106a7bbf3` |
+| 0100026 | 2027-01-01 / 2027-07-01 | `39d44f94-8603-4c7a-a202-c49405bf7780` | `b380ac74-0fcc-4c53-b4bf-b45626ccd01f`, `35c60ff4-5fcb-4305-853e-01e15a735e07` |
+| 0100028 | 2027-01-01 / 2027-07-01 | `45faeb26-c99a-4722-8f00-2def327d7128` | `f206bc86-6b7f-4b09-a54b-f3565fdda0eb`, `2a5d9215-83df-4ccd-8a0f-50a16ff8d1c2` |
+| 0100029 | 2027-01-01 / 2027-07-01 | `c81eb610-cc54-42a8-8bf6-792e5ab64cfa` | `c00a0c0e-9423-4fa1-8f9a-5f296660b139`, `2204c790-aeec-488c-adc2-747069536eef` |
+| 0102163 | 2027-01-01 / 2027-07-01 | `b30edbb6-7458-48b6-9980-695a71e7148d` | `1da3e428-713d-4787-80fc-a6ef833f696e`, `43dba9d4-b540-4911-8f12-2a132ae5ca77` |
+| 061492C | 2027-01-01 / 2027-07-01 | `afb94bac-934d-4531-aaf7-f5d886f27758` | `a1688ef8-b510-45eb-a220-e47f63ff5d7a`, `65f3845f-ef0b-4840-9733-dac28063be6a` |
+| 061499G | 2027-01-01 / 2027-07-01 | `92030bd1-6f5c-468b-9854-660a1b93bf62` | `3ff0b3ad-de53-4a02-9b0b-2a26b3f5665d`, `3c7601e3-8749-4f31-8830-7b6833e7b506` |
+| 061518J | 2027-01-01 / 2027-07-01 | `d014ad60-e644-4ad8-9d64-6f9e00e20abb` | `d77ee851-127d-4a44-a0bb-becafee39f4b`, `5bb0162b-c093-4389-ba2f-ec712f032abc` |
+| 061522B | 2027-01-01 / 2027-07-01 | `700795eb-2a95-4224-9770-49c588344380` | `cac0f79c-72ed-48ca-899e-fcb43ff34638`, `a21c7a8f-ef19-49d3-beb0-8d5fd444ea38` |
+| 061531A | 2027-01-01 / 2027-07-01 | `94b13c9d-20f0-4b24-a9c1-3edaf63d8c53` | `ea3a4be9-8ddc-47ba-bb1b-c7243abb489d`, `4146522f-7614-4a83-b9d4-5c93158cd183` |
+| 061538E | 2027-01-01 / 2027-07-01 | `aeb9b7d7-0128-4365-9710-4d473786ebc8` | `61d67e50-d956-4e32-b032-9b9790b98434`, `5bab304a-44cf-46a7-9baf-8ba112657c5e` |
+| 065873B | 2027-01-01 / 2027-07-01 | `e7cd5dd3-209d-489e-b004-1c1ce4880063` | `3d16b613-6c11-44b9-9207-2b7c2c75706c`, `7d450bd9-5122-4b05-89f8-871fe98198a7` |
+| 072468A | 2027-01-01 / 2027-07-01 | `4234ba79-e2e0-4b6d-9348-74dfd7445fcf` | `bb6f46e1-477b-4460-9663-30a8e71278be`, `78216966-2dee-4b55-896c-1d035787030e` |
+| 074579M | 2027-01-01 / 2027-07-01 | `78139ebe-677d-4e31-b8b7-684c3b18de10` | `58b2fed3-96b7-4a91-b544-217eb2c4eef7`, `3ecce728-b585-4e1e-9703-80f3a7cd19a1` |
+| 087732M | 2027-01-01 / 2027-07-01 | `559ff282-f95f-4c92-8530-d62626d32997` | `1ebef03d-8494-4807-bda0-d7b2fc2e252b`, `e4fbf6b7-ca4b-4449-9a5a-d3af93f2ac93` |
+| 098149B | 2027-07-01 | `2afac001-8d29-448b-9ead-7252ea3cbf33` | `1c997030-049e-41c1-98e0-39f93f01fe2f` |
+| 107671E | 2027-01-01 / 2027-07-01 | `f6d5300a-af1f-46f9-bf04-317e6735f2d1` | `8565de13-4275-402e-8bd4-b7b3d8540946`, `d6566d27-9652-4c2b-bab2-6905e5476a53` |
+| 107686J | 2027-01-01 / 2027-07-01 | `6db001b2-d44b-4f04-a439-02ed4889ee93` | `50ae93da-99c4-46eb-abca-383136ef555a`, `1b9be207-23a9-4643-a9f9-26957a7609ad` |
