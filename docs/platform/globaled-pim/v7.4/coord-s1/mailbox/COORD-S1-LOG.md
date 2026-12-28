@@ -5954,3 +5954,5 @@ Signed: COORD-S1
   - **Reader canary:** none posted, so no confirm line.
   - **Needs Platform Admin:** unchanged from the 20:50 entry: (16), (56), (63), (75) to (90), (92) to (98), (99), (100), (104), (108). Nothing added: Dispatch-TargetIsolation is a general engine fix and COORD-S1's to name.
 Signed: COORD-S1
+- Finished (read back): 28 Dec 2026, 21:04:10 AEDT · COORD-S1 mailbox run (scheduled 20:49). Records #6444 merged as 4697600 and read back against main: release 366 (the only one, after 365), the 20:53 log entry and one lesson present once each; no conflict markers. One append conflict in LESSONS-FIELD-CONFIG.md (AE's Monash lines) was resolved keeping both. The entry and release are headed 20:53; this line has the real time. 0 values written; read-only live check only; no on-demand window, setting, rule, run start or capture.
+Signed: COORD-S1
