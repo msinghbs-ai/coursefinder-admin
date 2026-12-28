@@ -428,3 +428,9 @@ Signed: COORD-S1
 - **Closed scholarships:** the platform's own expiry step is kept and runs daily again (release 345 §2). The 29 now past their date come down only after S1-Acceptance's check.
 - **D74 country gate (#2629):** by register scheme, no list of countries (release 345 §1).
 Signed: COORD-S1
+
+## Decided by COORD-S1 (28 Dec 2026, 12:05 AEDT)
+- **24 closed scholarships off their courses** (Platform Admin 27 Dec 12:40 and 06:00; S1-Acceptance PASS 28 Dec 11:31; md5 of the ids d2a0577e5b5980c5f659a039a1ae6265). Receipts 466168 to 466185, each with its reverse. Five on HOLD untouched.
+- **La Trobe exit-only awards:** not offered directly, one decision for the class.
+- **Audience check before a fee or a start is written** (release 346 §1); **provider types in the proof gate become a setting** (346 §2).
+Signed: COORD-S1
