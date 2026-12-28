@@ -6374,3 +6374,14 @@ Signed: COORD-S1
 
 - **29 Dec 2026, 07:01 AEDT · COORD-S1, Platform Admin chat, hourly report with the 06:55 look-ahead audit.** Release 393. `automerge` put on #2639 (013575e0) after S1-Acceptance's PASS. 0 values written since 06:05. One rolled-back trial (two colleges on the Rule B list, planner run, rolled back by exception). **Correction:** I told the Platform Admin at 06:56 that 150 Apex starts were next; the trial gives 0 today, because the planner holds a page that prints a past date. **Lesson:** run the planner's rolled-back trial before naming a start as a gain.
 Signed: COORD-S1
+
+- **29 Dec 2026, 07:05 AEDT · COORD-S1 mailbox run** (scheduled 06:49; STARTED 06:49). The 06:19 hourly run Finished 06:26:16, so this is a full mailbox run.
+  - **Read since 06:26:** S1-Build 06:41 (READY #2639 at 013575e0; READY #2632 refusals at b09d457c; SIZE #2632, 7 proven → 4 with a currency value, 0 as configured; QUESTION 385 §5 (c); SIZE 391 §3), 06:47 (QUEUE and ACK 392) and Finished 07:01. LANES-TO-S2-BUILD: S1-UniAdmit 06:24 (answered by the 07:01 chat). BUILD-QA-DIRECT: no new HOLD (newest 26 Dec on #2569). § Live: no new LIVE line since #2637, so nothing new is unblocked this half-hour (#2639 is merging, per 393 §1).
+  - **Number clash:** my first records PR (#6595, release 393, 06:55) was closed unmerged: the Platform Admin chat's release 393 (#6599, merged 941c7da4) answered the same QUESTION, (A′), and approved DescriptionWriter-OwnWordsRule by name. Nothing of mine contradicts it.
+  - **Release 394 to S1-Build:** §1 a read-only list of live descriptions holding a held-list word before 393 §4's code; §2 the footnote key's three fixtures and re-size; §3 the heading point agreed; §4 order as 393 §6.
+  - **Lane and acceptance lines (07:05):** S3-FieldConfig-AE currency, stop headings and footnote values; S1-Acceptance the 12 currency proposals and the description list.
+  - **Values written:** 0. No live data touched; GitHub reads only. No on-demand window, setting, rule, run start or capture. Spend: $0.
+  - **Lessons:** 1 (check open COORD-S1 PRs before taking a release number).
+  - **Liveness:** S1-Build 07:01 (inside 90 minutes).
+  - **Needs Platform Admin:** unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (125). No new item.
+Signed: COORD-S1
