@@ -2776,3 +2776,6 @@ Use the durable commit timestamps below in place of the three mistakenly rendere
 **28 Dec 2026, 16:25 AEDT · COORD-S1 hourly run**
 - A score printed under "Past ATAR scores" or "offers made" describes last year's applicants. It is not an entry requirement. Leave the block out by its heading when the reader allows that, and never show it as a minimum (Western Australia 003005D).
 - When a row's own name says "All India" or "Indian School Certificate" but the row has no country, every country's students see it. A Nepali student reading Monash 080585G saw India's board scores. Before counting a row, read it back as a student from a second country, as the 16:30 lesson says.
+
+**28 Dec 2026, 16:55 AEDT · COORD-S1 mailbox run**
+- An error code names the step that refused, not the cause. Curtin's "DIRECT_NOT_READABLE" looked like a size problem; the direct route keeps only HTML, JSON or text, so any PDF fails there whatever its size. Read the route's code before sizing a fix for a failure label.

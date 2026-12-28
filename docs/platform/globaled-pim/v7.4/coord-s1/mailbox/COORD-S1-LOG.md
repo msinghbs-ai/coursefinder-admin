@@ -5774,3 +5774,13 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 28 Dec 2026, 16:34:10 AEDT · COORD-S1 hourly run (scheduled 16:19). Records #6383 merged as 6428eab and read back against main: the STARTED line, the 16:25 entry, the 16:25 lane answers, the note to S1-Acceptance, release 355 and two lessons are present; no conflict markers. One append conflict in LESSONS-FIELD-CONFIG.md was resolved by keeping both sides. Lane control and report only, because the Platform Admin chat's run was open. 0 values written; no live data touched (read-only checks only); no on-demand window. Since the entry: S1-UniAdmit #6384 withdrew 130 rows and held 43 replaced courses (the 16:30 order).
 Signed: COORD-S1
+
+- **28 Dec 2026, 16:55 AEDT · COORD-S1 mailbox run** (scheduled 16:49). The Platform Admin chat's hourly run (scheduled 15:55) posted its 16:30 entry at 16:14 with no Finished line, within 40 minutes, so this run does only steps 3 and 5 and touched no live data.
+  - **Read since the 16:25 entry:** S1-Build 16:19 QUESTION on 354 §1 (row per clause, not answered at 16:25); S1-Build 16:44 mailbox run RESULT 16:45 (release 355 first readings: Reader-CourseKeyedTable about two work runs after 352; Capture-DirectPdf about one work run; sizes confirmed at 17:14). LANES-TO-S2-BUILD: S1-UniAdmit 16:29 (130 rows down, 43 held, already logged); no new LIVE line for a Build PR (last #2627). BUILD-QA-DIRECT: no new HOLD.
+  - **Release 356:** 354 §1 one row per clause, alternatives in the quote; 355 §1 and §2 readings taken, both names to the Platform Admin, nothing built until he names them; a Curtin file above `entry.pdf_max_bytes` is a setting, not a build.
+  - **Lessons:** 1 (an error code names the step that refused, not the cause).
+  - **Liveness:** S1-Build last line 16:45; not silent.
+  - **New PR names:** (105) and (106) below.
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (98), (99), (100), (104) unchanged. **(105) new: Reader-CourseKeyedTable.** One general option on the grid and `label_by_level` reads: a table keyed by named courses in its rows or columns (Monash guide 459db829, Melbourne CBSE/ISC page b0342d18), each course matched by GOLD2, written through the one writer and D74. About two work runs after 352. Approve the name? **(106) new: Capture-DirectPdf.** The on-demand direct route stores a university's own PDF whole under the existing size setting, $0, robots honoured, for a later read (Curtin 2027 guide, which no route can store today). About one work run. Approve the name?
+  - 0 values written; no setting, rule, capture or on-demand window; no temporary tables.
+Signed: COORD-S1
