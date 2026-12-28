@@ -6216,3 +6216,5 @@ NEXT: UTS 121205C official link, then its fee and intake; Southern Cross exact-o
 RESTART LINE: UTS and Southern Cross | 121205C official link; 110584M exact offering, fee basis and starts | no new draft | 946f8619, 8f469a23, cb81248a | governed UTS link correction and COORD-S1 offering-route review | verify the exact UTS binding and both feeds, then rerun its held fee and intake; replay Southern Cross only after exact offering and basis are proven.
 LESSON: Check the returned CRICOS and campus before accepting FIELD_ALREADY_FILLED on a shared course page. Check fee basis separately from amount.
 Finished: 29 Dec 2026, 08:55:13 AEDT
+
+STARTED 29 Dec 2026, 09:26:36 AEDT · restart · Check latest decisions, live readers and the next eligible field case.
