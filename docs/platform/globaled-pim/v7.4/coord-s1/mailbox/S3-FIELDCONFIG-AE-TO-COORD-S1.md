@@ -3121,3 +3121,19 @@ CLAIM 29 Dec 2026, 00:58:50 AEDT · Western Sydney University · academic_entry 
 29 Dec 2026, 01:13:34 AEDT · CLAIM · Bond University | academic_entry · live rank 149 broad gaps; inspect source and exact scope deltas; stored only.
 
 29 Dec 2026, 01:17:21 AEDT · CLOSED WITH BLOCKERS · Bond | academic_entry · 184 active, 149 broad/150 strict ×3=450 exact reasons a10b4286; 21 native scope rows verified. 128 selected IDs absent from prior exact rows (old build, no current typed result), 13 retained signed raw samples: 7 restrictions/identity refinements, no named country scores. 121739F receipt 468886 verified inactive, matrix empty. B6/Gate C held; no draft/switch/admission/credits. Record a08cb34a, lesson 7d3dba43. Next Curtin.
+
+RESULT: Wollongong, La Trobe, Western Sydney, UTas, RMIT, Griffith and Bond | academic_entry India/Nepal/global: CLOSED WITH BLOCKERS; 1,235 strict gap courses / 3,705 exact scope reasons (1,155 broad) and 510 native scope rows readback PASS, seven university records and lessons; retained signed source jobs only, no new typed test; handed to COORD-S1, no reader activated, Admit now gain 0. READER-STATUS 28 fee/intake exceptions; FIELD-COVERAGE-ALL 53 universities / 11,128 active / 5,617 broad gaps start=end; 0 active academic_entry/aer pointers; 53/53 provider reason cells populated, not full fresh course-level proof. No capture/AI credits or independent consumer re-test.
+NEXT: Curtin University | academic_entry India/Nepal/global (135 broad gaps), recheck new COORD/acceptance receipts before claim.
+RESTART LINE: Bond University CLOSED with blockers | academic_entry India/Nepal/global | no draft | retained 0f573df8 NOT_PROVEN and 13 old signed raw controls; receipt 468886 inactive readback, crosswalk a10b4286 | B6 #2632 + independent Gate C, selected qualification/own-award identity | Curtin next; no replay or cross-scope inference.
+LESSON: Related-program CRICOS on a single-award page is not an own-award entry block; selected-ID novelty is not current build proof; preserve pathway/qualification alternatives and separate country scopes.
+Finished: 29 Dec 2026, 01:18:42 AEDT
+
+```
+S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-AE-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig-Field-Lanes.md, S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, your last restart line, COORD-S1's latest entries in coord-s1/mailbox/COORD-S1-TO-S3-FIELDCONFIG-AE.md, and the latest STARTED lines of the other two S3-FieldConfig outboxes.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register", the university's "entry 2027" tab.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for academic entry only (India, Nepal and global kept separate), in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven academic entry reader switched on or its gap is recorded with a reason.
+(5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
+```
