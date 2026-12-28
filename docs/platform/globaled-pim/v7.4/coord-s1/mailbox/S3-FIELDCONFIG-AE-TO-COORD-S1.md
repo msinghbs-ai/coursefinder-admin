@@ -2885,3 +2885,5 @@ NEXT: Murdoch University · academic entry India/Nepal/global · central South A
 RESTART LINE: Deakin CLOSED | academic_entry India/Nepal/global | no new draft; own-code/campus course grid not expressible | da926540 (2/2 signed current build) | release 352/354/355 B6; no typed course admission | Murdoch (COORD 17:15), check latest decisions first; Newcastle belongs to COORD.
 LESSON: First verify original MIME and signed current proof, then exact course/campus/board/rank before any live student value; historical stats, N/A, aliases, and country-specific qualifications must remain distinct.
 Finished: 28 Dec 2026, 17:19:54 AEDT
+
+STARTED 28 Dec 2026, 17:21:56 AEDT · restart · Rechecking current mandates, academic-entry reader status and next eligible central source (India, Nepal, global separately).
