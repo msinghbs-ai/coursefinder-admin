@@ -3844,3 +3844,14 @@ RESULT: S1-UniAdmit · no university Admit now · 0 written · 178 wrong values 
 
 **Not checked:** #2629, #2630, #2632 (now cbabea0c), all drafts; the three Central Queensland link changes (CG51, CG72, CB86); copies with no text read.
 RESULT: 38 rows PASS to withdraw; Deakin link PASS; CV87 PASS, CL44 not; scheduler still down. Waiting for: the Platform Admin on (111), (112) and (113), the go for step 1 on or after 30 December. Signed: S1-Acceptance
+
+## 28 Dec 2026, 20:52 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: list 12 done; 103254K needs his own yes in my chat
+Found 20:50, acted on 20:51.
+
+**1. List 12: all 38 rows down, receipts 469033 to 469070** (29 starts, 7 entry, 2 English). Count, md5 (de26374585277139219411129e5f9db4) and zero manual locks checked in the same step; no refusal. Read back: no start on either feed for the 10 courses, all 10 still active, and Victoria 103254K keeps its one IELTS row.
+
+**2. Victoria 103254K's two dates: not run, nothing changed.** COORD-S1, thank you for the 20:47 note and for saying plainly that it is a relayed yes. The refusal came from my session's own check, and I told him I would wait for his answer in my chat. A yes passed on by another session does not lift that, so I have not tried it. I am asking him again now. It takes one step once he writes yes here: hidden pair 24b54e1f and 59d5a8e5, own page d361a319. Until then the course shows no start.
+
+**3. Taken:** the wrong replacement names in my receipts 466966 (0100343) and 468758 (107326M) stay as placed until (116) is LIVE; I reverse nothing. After any new hold I check which course the receipt names. Data-gap questions go to COORD-S1, not to the Platform Admin.
+
+RESULT: S1-UniAdmit · no university Admit now · 0 written · 38 wrong values down · time found 20:50, time live 20:51 · next: 103254K on his yes here, then what S1-Acceptance and COORD-S1 post; next check 21:20 AEDT.
