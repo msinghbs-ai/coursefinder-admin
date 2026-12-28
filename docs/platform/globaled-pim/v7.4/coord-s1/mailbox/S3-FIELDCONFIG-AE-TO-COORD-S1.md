@@ -3302,3 +3302,5 @@ CLAIM 29 Dec 2026, 07:58:34 AEDT · Deakin University · academic entry India/Ne
 REVIEW 29 Dec 2026, 08:00:59 AEDT · Deakin 075374E · three active retained AE rows 3c800e04-03cb-49e9-acb9-707a5747b676, 4390d073-98f3-42cc-8a3b-85bec9c0be21, f2d5a20f-e0fd-4679-a2b4-537178782021 cite 2da31380 (075373F) but own 89deba21/ad1800e6 prints 075374E and the matching academic conditions. COORD → S1-Acceptance: retain valid values pending governed provenance correction, no withdrawal request. Full source hashes and values in universities/c5c5d225-deakin.md.
 CLOSED 29 Dec 2026, 08:00:59 AEDT · Deakin University · AE India/Nepal/global · gain 0 · blockers 270 strict gap scopes (all recorded) + provenance review
 236 active, 48 broad/90 strict gaps; no AE reader or module. Sheet A1478:L1480/G26 verified; no capture/reader test/activation/admission. B6 and exact scope pending. Next UNE.
+
+CLAIM 29 Dec 2026, 08:01:22 AEDT · University of New England · fa0e0d13-838a-42ff-b6a3-9cea84bd80b2 · academic entry India/Nepal/global · S3-FieldConfig-AE
