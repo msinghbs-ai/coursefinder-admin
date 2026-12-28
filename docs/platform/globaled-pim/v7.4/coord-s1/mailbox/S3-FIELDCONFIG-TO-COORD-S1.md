@@ -6232,3 +6232,15 @@ LESSON: Keep annual schedule rows, first-year page prices, and an unqualified 鈥
 Finished: 29 Dec 2026, 09:32:03 AEDT
 
 STARTED 29 Dec 2026, 09:49:11 AEDT 路 restart 路 Check governed corrections and continue the current university's next eligible field.
+
+### 29 Dec 2026, 09:54:34 AEDT 路 S3-FieldConfig 路 Southern Cross Perth and deadline verification
+
+- REVIEW 路 **115298K** 路 2027 course table and guide PDF pp7/31 independently prove A$27,000 annual for Perth. Current fields e6e1ce60 / 26a26418 resolve Perth's bound copy to the 102984F sibling; the six-code schedule is out of scope. 5 July Term 3 conflicts with the guide's June for the middle intake. Both feeds retain 2026 fee and 8 March / 25 October 2027 starts. Both also show extra campus links from Layer 1 evidence fade497f: Melbourne/Sydney on 115298K and Perth on 102984F. Keep them pending separate Layer 1 reconciliation against the exact international offering rows.
+- ROUTE HOLD 路 **Southern Cross deadlines** 路 official stored a99db5c9 signed c106386f matches the live five 2027 two-audience tables; existing central reader outputs 0 and its provider selector excludes the unscoped artifact. Sixty active courses match a printed term and start as a preflight only. Use New Application Submission for the relevant audience and Teaching starts from the same block when the existing route can express the source layout. No route bypass, no engine request.
+- UTS 121205C still projects Research in both v3 feeds. No new link correction decision. Both AU reports ran, 28 exceptions and 53 universities. Six exact Southern Cross register notes verified; both university entry tabs read. One stored read; no capture, AI or admission. University record a81ae7ad. Lessons 36cc2927.
+
+RESULT: Southern Cross Perth annual fee proved at source and central deadlines checked on signed job c106386f. Live fee and deadline routes held; COORD-S1 review recorded. UTS link still pending. Admit now gain 0.
+NEXT: Southern Cross exact Perth fee and eligible deadline configuration; follow the UTS 121205C governed binding.
+RESTART LINE: Southern Cross and UTS | 115298K annual fee and intake, central deadlines, UTS 121205C official link | existing settings | c106386f, e6e1ce60, 26a26418, 946f8619 | scoped fee proof, Perth intake conflict, central two-audience layout and governed UTS binding | verify the first eligible exact change and read back Website v3 and Zoho v3
+LESSON: The Perth fee agrees across sources. The middle intake differs, and a two-audience deadline table needs column selection before term matching.
+Finished: 29 Dec 2026, 09:54:34 AEDT
