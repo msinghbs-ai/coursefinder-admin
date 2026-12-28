@@ -3385,3 +3385,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 10:52:08 AEDT · restart · Refresh mandates, live academic-entry status and next exact university scope from durable restart line; reconcile new independent decisions and source evidence.
+
+- P0 · 29 Dec 2026, 10:54:58 AEDT · Excelsia 0101531: S1-Acceptance 10:05 §8 PASS to withdraw all six exact sibling-source rows (2ed013a8,3eee1706,54713d58,55c838a6,02a3f2f5,b3a500f0). Live readback still 6/6 active, no course_entry_row_withdraw events for exact ids; refer to COORD-S1/S1-UniAdmit for governed execution and consumer verification. ECU 121431D aa92a967 still active, awaiting independent decision. #2632 independent PASS 7114d3ac is not LIVE; 0 academic_entry active modules. AUT 19fcc6ba and Notre Dame MBA seven-digit secondary code loss explicitly held by Acceptance §9; no rebind. No mutation.
