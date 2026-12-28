@@ -723,3 +723,46 @@ Current signed text `65e6b387-7d78-4dc4-8520-76b020a86de6` checked 3/3 with matc
 [International Nursing course](https://www.uwa.edu.au/study/courses/bachelor-of-nursing-honours) · [2027 Nursing handbook](https://www.handbooks.uwa.edu.au/coursedetails?code=BH028) · [UWA Honours application timetable](https://www.uwa.edu.au/study/how-to-apply/undergraduate/honours) · [Exact BH022 handbook](https://www.handbooks.uwa.edu.au/coursedetails?code=BH022)
 
 12 stored reads estimated US$0.006, zero captures and zero admissions. Keep the whole-university 202-course worklist, use course-specific 2027 evidence before any broad field run.
+
+### 28 Dec 2026, 22:26:21 AEDT · UWA bulk stored intake read after dispatcher LIVE
+
+S1-Build posted `(112)` LIVE at 21:58 AEDT. All 162 linked/bound review courses still matched their registered source hashes and had no dated 2027 start at scope selection. Submitted active mapping v20 `fields_v1` with 120 distinct stored copies. Current signed reader `ab625ae58695`: `5acbe965-c309-48f8-9fff-167171345de0` completed 117/117 fresh, `4f39611a-cadc-44ab-957a-fc0c4dd79bf8` reused 3/3, all 120 hashes matched, no failures, 110 `no_match` and 10 `no_intake_pattern`. Zero candidate start rows and no Admit now submission. 325 active, 123 dated 2027 starts and 202 gaps before and after. Estimated US$0.0585 reader compute, no acquisition or AI. This covers the signed bound scope, not the distinct companion layouts.
+
+The same-hash stored text on 32 exact CRICOS marketing pages breaks down as 22 named-semester leads without an explicit 2027 pair, seven rolling, one trimester, one January, and one without a commencement block in the extracted window. Use the calendar’s 22 February and 19 July only once the same exact course and a 2027 international semester are proved. The semester route cannot cover the rolling, January or trimester cases. Earlier BH022 and Nursing exclusions/holds carry forward. Reconcile exact companion scope first, and test a changed mapping only with current evidence and the controls from the recipe.
+
+| CRICOS | Exact marketing evidence | Signed text job | Wording in stored result | Class |
+|---|---|---|---|---|
+| 003324M | `5ac782d4-0f02-4f77-b938-71abdfcfdc0d` | `18f846ba-0a40-4b37-9050-e890ad8efb2c` | By agreement with their supervisors, students may commence at any time throughout the year, except December | rolling |
+| 013801D | `ea345c48-154e-4f81-ae6c-5dd6e4d364cf` | `18f846ba-0a40-4b37-9050-e890ad8efb2c` | By agreement with their supervisors, students may commence at any time throughout the year, except December. | rolling |
+| 046894K | `3a9035eb-e06f-49f8-a36f-aea51eb12b8d` | `18f846ba-0a40-4b37-9050-e890ad8efb2c` | Trimester 1, 2, 3 | trimester |
+| 058202M | `c6971e88-b01d-474c-950c-9e6e1ceadf1e` | `25b51c5d-81b3-434c-967a-8577b3619bc7` | By agreement with their supervisors, students may commence at any time throughout the year except December. | rolling |
+| 058203K | `6c62648f-63b6-45f9-b09b-5070b34a49ca` | `25b51c5d-81b3-434c-967a-8577b3619bc7` | By agreement with their supervisors, students may commence at any time throughout the year, except December | rolling |
+| 059611G | `72e45374-d68e-4c92-963d-ecf24194f689` | `cba51047-fddc-4a32-b0d5-5d7d06841063` | By agreement with their supervisors, students may commence at any time throughout the year. | rolling |
+| 077500K | `533e2d89-3d3a-40e6-8e44-eda6f376c85a` | `25b51c5d-81b3-434c-967a-8577b3619bc7` | By agreement with their supervisors, students may commence at any time throughout the year, except December. | rolling |
+| 083361K | `908fb062-3ae0-4ca9-89b3-6182ad34c9fa` | `18f846ba-0a40-4b37-9050-e890ad8efb2c` | By agreement with their supervisors, students may commence at any time throughout the year, except December. | rolling |
+| 088010D | `7afae43d-7de1-40e9-a045-0f8a1084281f` | `18f846ba-0a40-4b37-9050-e890ad8efb2c` | January | January |
+| 102859M | `8a9f08b5-8382-465d-ba10-66366841a02a` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 102861F | `04e4efd6-d6db-4f4f-a110-236bc351da2d` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 102870E | `4e54b169-cb76-41ce-9cbe-e9d21b04eed7` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 102871D | `f15eb3f0-ce54-4d17-900b-d2277a793032` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 102873B | `5cbd512b-7a74-4b35-9ea8-db33749bbdd6` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 102874A | `d8a5b883-126e-47d6-89e3-6a5961d80e19` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 102875M | `9fbaeee9-55fc-47a5-9964-8732fceab905` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1, Semester 2 | semester |
+| 106473H | `38ee2bba-f886-46c5-af88-2afe3dd6226b` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 106474G | `0cd62969-2747-49e3-af4e-817ebb1acf18` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 107430M | `b75be156-c918-4538-a7b8-a787cd1bcbf4` | `05cf30a7-e38b-4dc3-8ac0-ce4721c37485` | Semester 1 | semester |
+| 107481M | `0842d0f5-b0d7-43dd-b9da-9241a464ac2a` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 107846J | `26340b9a-7e33-4719-b358-2044eefd9114` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 107847H | `1fb33b58-60e4-450e-8114-4c3d39b5baa9` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 108369C | `97f48d51-fc51-4835-a61d-0a444fe41e4e` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 108370K | `ed7fcff1-da34-46fc-a8a5-0f2a5428d898` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 109131F | `cdfbfe7f-9a35-42c3-8add-e034e1ac8be5` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | No commencement in excerpt | unscoped |
+| 114376J | `97018036-60a4-455d-8356-5eec3a279db7` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 114454M | `4d394509-b2c1-4aa4-ad89-25f26012790c` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1, Semester 2 | semester |
+| 114455K | `7c97db9e-4fc8-4356-b0b8-cb13fbab98db` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 114458G | `286aaf1c-b75d-4e93-97d4-6e190c979508` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 115386K | `472610b1-d235-4640-93a3-0fa8f4edcc71` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+| 116858H | `dc27afa5-4c0a-46b6-931f-01dd06378c38` | `05cf30a7-e38b-4dc3-8ac0-ce4721c37485` | Semester 1 | semester |
+| 117502F | `71e47469-cdb7-41ef-bceb-596449ab7cc7` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
+
+UWA 2027 row 726 and AU53 I28:J28 updated. Handover: exact semester leads retained for a source-backed recheck. No draft or switch. Proceed to the next assigned Flinders batch.
