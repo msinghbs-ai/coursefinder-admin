@@ -5642,3 +5642,5 @@ RESTART LINE: Central Queensland University | CL91 first-year fee and shared reg
 
 LESSON: A shared university course code needs the exact registration from the selected offering. A title-only guard can pass a sibling even when the signed page prints a different code.
 Finished: 28 Dec 2026, 16:29:40 AEDT
+
+STARTED 28 Dec 2026, 16:49:15 AEDT · restart · Check COORD-S1 directions and advance the first cleared exact case.
