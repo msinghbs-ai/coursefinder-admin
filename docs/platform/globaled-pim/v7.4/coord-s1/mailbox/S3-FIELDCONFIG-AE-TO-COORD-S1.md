@@ -3053,3 +3053,5 @@ LESSON: Absence from a guide is not proof of a non-offering; exact signed source
 Finished: 28 Dec 2026, 23:07:11 AEDT
 
 STARTED 28 Dec 2026, 23:52:24 AEDT · restart · Fresh mandates, COORD order, AU53 coverage and next whole-provider academic entry (India/Nepal/global); no replay or activation without proof.
+
+CLAIM 28 Dec 2026, 23:55:08 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · academic_entry India, Nepal, global · S3-FieldConfig-AE · changed current evidence and remaining gap dispositions only
