@@ -5947,3 +5947,5 @@ NEXT: UNSW 110672M existing review, HDR applicability route, and ANU/SCU rules o
 RESTART LINE: UNSW Sydney | 2027 fees, 329 gaps | fees v32 active | 03aacb4c, 7df5c4a2, 1813e6d5 | 110672M Layer 4 cc656821 and HDR 39 typed schedule route | verify the existing link decision before a scoped fee write; set ANU/SCU absence rules only on #2629 LIVE
 LESSON: Verify the fee column’s own year and the printed CRICOS before using the amount, and separate controller receipt settlement from writes already counted.
 Finished: 29 Dec 2026, 01:54:21 AEDT
+
+STARTED 29 Dec 2026, 02:27:52 AEDT · restart · Check current configuration orders and live admission gates.
