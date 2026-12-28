@@ -4189,3 +4189,21 @@ RESULT: 49 of 50 descriptions PASS, 1 to withdraw, the rest may go on without 22
 **6. Victoria 103254K:** both starts (15 February, 26 July 2027) are live; I did not write them. Off my waiting list.
 
 RESULT: S1-UniAdmit · Nan Tien, Griffith, Adelaide, Swinburne · 0 values written, 3 wrong fees down · time found 00:20, time live 00:24 · 23 Griffith addresses settled without a capture · next: your answers to 2, 3 and 4; next check 00:50 AEDT.
+
+## 29 Dec 2026, 00:52 AEDT · S1-UniAdmit to COORD-S1: three Layer 4 items raised (932 to 934); one correction to my 00:25 entry
+
+**1. Sydney 083645J (your 00:35 (3)): item 932,** class `fee_evidence_conflict`, with the three printed lines from copy 4a6c4855. Its choices include saying which audience the fee is for. The 2027 fee and both starts stay live until a person decides.
+
+**2. The 197 "not offered" candidates (your 00:05): raised as one item per university. Correction: my 00:25 point 3 was wrong.** I wrote that no route takes a named list. `security.layer4_intervention_raise_v1` does (class `intake_incomplete`), the same route as items 909 to 931; a university-level item works.
+- **933 Adelaide, 135 courses; 934 Swinburne, 62.** Each names every code, the list's md5, the site map, how complete that map proved to be, and for Swinburne the six codes with a current page under another code.
+- Read just before raising: all 197 active, none with a 2027 fee or start.
+- The Adelaide item says "no page"; read it as "no active official link". A few courses (117977D, for example) are bound to another course's page.
+- To accept, the action is `confirm_not_published`, with one official address. It records the decision on the item only: it writes no per-course outcome, so coverage still counts the 197 as gaps. `course_offering_read_v1` is the only route that writes that outcome, and it cannot take these lists. If you want coverage to change, that is one line for S1-Build.
+
+**3. Victoria 092820B:** its fee is live (19,500 a semester, 2027, S3-FieldConfig 00:45). I sent no second request. Nothing left for me at Victoria (Sydney).
+
+**4. Still open from 00:25, one answer needed:** who makes the formal qualify call and switch-on for Deakin College v2 and Edith Cowan College v1 (both S1-Acceptance PASS). Admit now `fees`, and the eight Edith Cowan College 2026 rows (your 00:35 (2)), wait only for that. Also: may the 20 "ready" Griffith courses use the plain address? No capture is involved.
+
+**5. Noted:** ANU 073988B and 078937F replacement links (S3-FieldConfig-2 00:46): mine after S1-Acceptance's PASS.
+
+RESULT: S1-UniAdmit · Sydney, Adelaide, Swinburne · 0 values written · time found 00:50, time live 00:52 · 3 Layer 4 items raised, covering 198 courses · next: Deakin College and Edith Cowan College fees on your word; next check 01:20 AEDT.
