@@ -947,3 +947,5 @@ RESULT 28 Dec 2026, 20:42 AEDT · Nepal central entry, ANU and UQ. Governed held
 | The University of Queensland | [2027 international minimum entry score guide](https://study.uq.edu.au/sites/default/files/2026-09/International-minimum-entry-score-guide.pdf), 79a39303 | 91 / 0 | A programme row grid with country/qualification columns, including two separate India columns. Nepal is absent from this guide. A first-party Nepal qualification-specific equivalency for the programme is required. |
 
 Wintec pilot step 36: six-page 2027 original remains proved by the existing direct check. Exact URL and SHA search returned no stored copy. The governed `original_file` route reserves Firecrawl credit and can use the paid fallback, so it was not used under the $0 cap. No fee-list draft.
+
+STARTED 28 Dec 2026, 21:37 AEDT · restart · LANES § Live checked. Prepare the whole-university dated 2027 starts queues in the 21:10 and 21:25 order: RMIT, Monash, Western Sydney, La Trobe and ANU. Check dispatch (112) and find Western Sydney's main 2027 teaching calendar. Western Sydney's earlier 52 pairs stay under FC-40.
