@@ -1076,3 +1076,10 @@ Fresh signed sources current build ab625ae58695, raw fields IELTS6.5/W6, typed E
 No 1–6 scale conversion, no all-band inference; require independent C6 and retained-component correction authority. 341/356 scored, 15 prior reasons; no change to link or other fields, no admission, no gain, no new reader draft/switch. No consumer check by EN.
 
 UTS 2027 L12 / Field Configuration AU53 H20 native readback [{"title":"UTS 2027","value":true,"neighbours_and_metadata":true,"len":6941},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":6683}]; visual not inspected.
+
+### 29 Dec 2026, 08:30:22 AEDT · UTS 121205C · identity passes; governed binding pending
+
+- On live #2629, `course_identity_outcome_v2` matches only 121205C by CRICOS at step 1 on signed copy dab42fe0, SHA b2a47c259b7b71f121bc4e4a8873db11eb0d897e667f54925f103cff449d41d4. Exact stored re-find again returns `would_rebind` to the Master of Design (Extension) URL.
+- Canonical URL remains blank, no pending Layer 4 item for 121205C, binding is still mismatch and public Website v3/Zoho v3 both still show the active Research URL e3716629. The separate 121204D item cf9c4706 is pending and genuine 030867M stays. The new D74 evaluation of signed fields job 946f8619 holds both A$42,409.92 first-year fee and 26 July 2027 Spring Session at `OFFICIAL_COURSE_BINDING_MISSING`. No eligible admission until the approved correction binds the exact source.
+- The three info-pack URLs also remain visible in both consumers. Rule 913 stays active; delegated clear pending. 071910G receipts 470349 and 470305 still show two withdrawn starts. No write in this pass.
+- Both AU reports ran (28 exceptions, 53 university coverage rows). UTS retains 61 link gaps, 97 fee gaps and 113 dated-intake gaps. Verified UTS 2027 G783/J14 and AU53 I20.
