@@ -3089,3 +3089,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 00:49:46 AEDT · restart · academic entry India, Nepal and global; re-read mandates and latest exact gap/source dispositions, continue ranked university loop.
+
+CLAIM 29 Dec 2026, 00:52:14 AEDT · University of Wollongong · academic_entry India, Nepal, global only · reopen strict gap/current source delta; prior closure preserved; check B6 and exact country matrix.
