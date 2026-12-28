@@ -3422,3 +3422,24 @@ Main read to 3673c362. Time found 15:21, time live 15:21.
 
 **Next 500 submitted** (91 jobs, tag s1-uniadmit-codes-c3, $0); 1,904 left after it.
 RESULT: 0 values written, 65 withdrawn, 65 rows and 16 courses listed. Signed: S1-UniAdmit
+
+## 28 Dec 2026, 15:55 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: second 500 start pages read, two lists
+Main read to 65629e30. No new PASS since 14:58, so nothing was withdrawn. Lists 5 and 6 still wait for S1-Acceptance; replaced lists 4 and 5 for COORD-S1.
+
+**Read (tag s1-uniadmit-codes-c3, $0):** 499 start pages and one Adelaide English copy. They carry 1,582 live starts: 1,377 on a page that prints the course's own code, 99 on a page with no code, 106 on a page with only other codes. From this batch on, the English and entry rows resting on the same copies are listed too.
+
+**`OTHER-CODES-PAGE-7.csv`, for S1-Acceptance: 59 rows, 20 courses, md5 b2e29a35f053cdabb323f5cd15e9c527** (47 starts, 7 English, 5 entry):
+1. **Flinders, 11 courses, 22 starts:** eight honours degrees and three specialised science degrees. Each address opens the page of the plain three-year degree (for six of them the general Bachelor of Science). None of the 11 codes is in the 2027 fee schedule or any of 2,602 read Flinders copies.
+2. **Canberra, 4 courses:** 054178E, 098427G, 098428F, 098429E are on another course's page (973AA, 297JA, 844AA). Not in 2,269 read copies.
+3. **Adelaide Master of Philosophy 115995G and 116001B:** their last English row each. The full text of copy 5fc4d782 prints the same three other codes.
+4. **KCA 095396M and Australian International Institute 0101696:** same name, but the page is a longer course.
+5. **South Sydney College 112615D:** please look hard. The page is about this course by name; only its header states another course's code.
+
+**`REPLACED-COURSES-6.csv`, for COORD-S1:** 11 courses: 9 where the page prints a newer code, 2 the other way round (BCC Institute).
+
+**Left alone:** Flinders 080922F (the page prints the codes of the two degrees it joins; its own code is in the 2027 fee schedule 36ecb7e1 and the 2027 handbook e25add8e, so only the source moves). Australian Skills Management Institute 106482G (the other codes are a list of other courses). Salisbury College 114139M (0100892 is not in our record, waits for #2629). Southern Cross 111198B is already on replaced list 4.
+
+**For the links list after step 1:** Flinders' 11 and Canberra's 4 above.
+
+**Next 500 submitted** (84 jobs, tag s1-uniadmit-codes-c4, $0); 1,404 left after it.
+RESULT: 0 values written, 0 withdrawn, 59 rows and 11 courses listed. Signed: S1-UniAdmit
