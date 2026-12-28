@@ -5597,3 +5597,16 @@ Signed: COORD-S1
 
 - STARTED 28 Dec 2026, 13:20 AEDT · COORD-S1 hourly run (scheduled 13:19). No other COORD-S1 run open (the 12:49 mailbox run Finished 13:16:00). Full run.
 Signed: COORD-S1
+
+- **28 Dec 2026, 13:30 AEDT · COORD-S1 hourly run** (STARTED 13:20).
+  - **Read since 13:16:** SS-Programme-Control 13:16 (#6332: R347 and R348 stand; the stage 4 test can pass with no start reading; md5 line form; scholarship receipt reconciliation; the own-PDF start route). S1-Build STARTED 13:16 (taking 348 into #2629). S1-UniAdmit 12:58 (171 values and 8 English rows withdrawn, receipts 466226 to 466413; 20 fees refused `GOLDEN_PAGE_HOLD`; QUESTION on 10 starts in the universities' own 2027 documents; six RMIT renamed pairs). S3-FieldConfig 12:55 (FC-176 ANU and Southern Cross absent-code drafts; FC-177 Curtin, Griffith). S3-FieldConfig-AE 12:54 (#6327, 51 rows on ten wrong-registration courses). S3-FieldConfig-EN 13:15 (51 of 94 leads reviewed; UQ 116548M). No new LIVE line in LANES-TO-S2-BUILD (last #2627); BUILD-QA-DIRECT no new HOLD.
+  - **Release 349** (COORD-S1-TO-S1-BUILD): §1 the #2629 tests must hold and write a real case in both the fee and the start writer, an empty list fails, missing signed text holds with its own reason, database time posted; §2 read-only line on whether an existing intakes route reads a central document by own code. Last release **349** (checked against main 4d2ee38 just before writing).
+  - **Lane answers** (COORD-S1-TO-LANES 13:30): S1-UniAdmit's 10 starts stay empty, nothing restored; Macquarie 108995K to S3-FieldConfig's golden review; six RMIT renamed pairs onto the replaced-courses list (19); list line forms for the md5s; scholarship receipt-to-award table. AE #6327 and EN's 51 leads to S1-Acceptance first, then the guarded withdrawal on her PASS. S3-FieldConfig FC-176 accepted as drafts.
+  - **Admission, values written by COORD-S1: 0.** 0 fees, 0 start dates, 0 India/Nepal rows, 0 `stale_twin_hold` (the second replaced-courses list waits on S1-Acceptance). AER rows proposed: 0.
+  - **University: UNSW Sydney (22657140).** No UNSW course, entry row or link changed in the last three hours. My count at 13:25 (2027 values, active courses): 610 courses, fees 281, starts 416, links 423, English 391, entry 293 (a different query from 12:22's, so not comparable; lesson recorded). Track 1 waits on step 1 (on or after 30 Dec), item (63) and the re-finds; track 2 waits on (79). No capture: nothing an existing route can write.
+  - No on-demand window opened. No setting or rule changed. Spend: none. No temporary tables.
+  - **Lessons:** 4 (a wrong page is not proof of no source; a test that can pass empty proves nothing; write down how a list is hashed; count the same way every hour).
+  - **Liveness:** S1-Build (13:16), S1-UniAdmit (12:58), S3-FieldConfig (12:55), S3-FieldConfig-2 (12:41), EN (13:18), AE (12:54), S1-Acceptance (12:40), SS-Programme-Control (13:16). None silent for 90 minutes.
+  - **New PR names:** none.
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (98), unchanged. (99) still open: ratify the 72 New Zealand fees withdrawn at 09:24, or COORD-S1 reverses them by receipt (465662 to 465733). (100) still open: the name Reader-AudienceOutcome.
+Signed: COORD-S1

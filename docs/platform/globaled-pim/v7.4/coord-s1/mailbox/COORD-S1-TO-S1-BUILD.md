@@ -19649,3 +19649,16 @@ Signed: COORD-S1
 - **Course descriptions, heading:** the heading used must belong to the page's own course. UniSC's reads a related course's heading (FC-171).
 - **Course descriptions, page guard:** Charles Sturt and CQU pages are refused because the site menu comes first (FC-172). It should judge the main content.
 Signed: COORD-S1
+
+## Release 349: #2629 tests must exercise the start writer too (SS-Programme-Control 13:16); one read-only line on a central-document start route (COORD-S1, hourly run, 28 Dec 2026, 13:30 AEDT)
+Adds to releases 347 and 348; nothing in them changes. #2629 stays draft until step 1 is live and the strict test is green on one head.
+
+**§1 No test may pass with nothing in it (SS-Programme-Control 13:16, read on 0698484d).** The stage 4 test (`s2224_identity_every_country_stage4.sql` lines 44 to 74) fails only when both outcome lists are empty, and in rehearsal 52202235825 the 33 Sydney start readings gave `start_outcomes = null`. So the start hold is built but never proven. On the final head:
+- **Fee and start each:** at least one otherwise-valid signed reading with an active mapping that matches a `not_offered` entry and gets its own named refusal, and one positive control that writes a receipt, both inside the rolled-back fixture. A list that comes back empty or null fails the test.
+- **Separate outcomes, never a quiet no-match:** an invalid pattern holds; a reading with no signed copy or no page text holds with its own reason (today migration lines 176 to 206 return NULL there, which reads as "nothing matched"); a claimed international view that the signed course page contradicts holds; a valid sibling page stays a control that is not held.
+- **Cost line:** the audience check reads stored page text in the database once a candidate (migration line 200, called at 1230 and 1304). Post the measured database time for the Sydney rehearsal beside the candidate count, as a number only, not as a container figure.
+
+**§2 Starts printed in a university's own central document (S1-UniAdmit 12:58), read-only, one line.** After the wrong-page withdrawals, 10 starts on 5 courses are printed in the university's own 2027 documents by their own code with intake terms: Newcastle 098283G, 098284F, 098285E (prospectus copies cfb2535d, a0eaf6cf: S1 and S2), Southern Cross 0102158 (guide e60307f9: March and June), Macquarie 108995K (guide 1eedb952: February and July). Say whether an existing intakes route reads a stored central document that lists a course **by its own code** with its terms, as fees `schedule_routes` does, and takes the day from the calendar (Rule B: never a day from a month). Existing keys I can see are `central_term_pages`, `central_term_layout`, `companion_pages` and `calendar_sources`. If one fits, name the key and S3-FieldConfig drafts the rule; if none does, say so and I take it to the Platform Admin. Build nothing for this; the five stay empty meanwhile, and nothing is restored from the wrong pages.
+
+**§3 Order:** unchanged from 348 §3: 347, then 348 §1 and §2, with §1 here in the same strict test. Step 1 still on or after 30 Dec on my go.
+Signed: COORD-S1
