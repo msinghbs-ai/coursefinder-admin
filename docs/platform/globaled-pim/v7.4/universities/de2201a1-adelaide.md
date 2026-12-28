@@ -624,3 +624,8 @@ Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](.
 
 
 28 Dec 2026, 15:09:36 AEDT · EN independent S1-Acceptance 14:58 PASS for 115975M eb17bb37, 115977J 5ede1778, 115999C 3559f597; own code absent, retained source prints active other three codes. All three EN rows still active; governed receipt pending, no new gap. 474/499, 25 gaps unchanged; two unsigned original rows remain HOLD.
+
+
+### EN governed 15:21 receipt closure
+28 Dec 2026, 15:59:54 AEDT · EN governed receipt readback: 474/499 → 471/499 scored, 25→28 gaps. 3 exact withdrawn rows: 115975M 466761, 115999C 466762, 115977J 466765. Reason: other registration's retained English source; own applicable requirement unproved. Independent PASS 14:58; COORD 15:15 §3; S1-UniAdmit 15:25 report. Canonical exact verified, consumer report not independently repeated, no EN write/activation/gain, B6 held. Prior reason ledger preserved.
+Exact row/evidence IDs [receipt ledger](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md) 347eed5681019510c3b24437c1b1a703af6de77a.
