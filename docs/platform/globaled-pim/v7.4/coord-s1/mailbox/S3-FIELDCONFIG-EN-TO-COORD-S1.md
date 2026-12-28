@@ -2963,3 +2963,8 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:27:57 AEDT · E
 CLOSED 28 Dec 2026, 13:28:04 AEDT · Deakin University (Deakin) · English · gain 0 · four exact withdrawal proposals; 7 gaps unchanged; Deakin 2027 L12 and Field Configuration AU53 H26 native readback; record 118ca18298872bb68ccc3bc59d8083df30160919
 
 CLAIM 28 Dec 2026, 13:28:15 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · english · S3-FieldConfig-EN · 7 gaps; three exact retained scope leads.
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:28:49 AEDT · EN P0 3 active retained IELTS6/all6 rows (0100518→117518J U00, 0100519→115038H P79, 121431D→107636H T58 international dual degree, 3.5 years). Each original signed page shows English Band 3 with IELTS6/no individual below6 for the printed other registration. Current selected hash-matching fields and alternatives repeat other CRICOS; no own code in successful signed exact-URL/course-linked/provider PDF search, no locks or English Layer4. Three independent exact withdrawal proposals; not current Band 3 proof for old/different registrations. No mutation pending PASS/receipt; 7 existing gaps unchanged; English off/B6; no new job/capture/gain. Record f3655823708e4f9a6bcdc4cfee724925defdf687; exact keys:
+- 0100518 379211d2-c83c-4bc5-8214-2a3a0ec076f2 86a6629a-0fbb-4e57-96ab-bd0fa49b3d01 withdrawal review
+- 0100519 501dbc46-41cf-4ffc-b095-9c5ac8b18339 9c1c36b3-b99d-4410-a909-fbf24cb5b052 withdrawal review
+- 121431D 1278c6f5-6548-4165-af93-f1d89910c8a0 4ba54682-12f3-4ed9-9ead-1221e0cfaf17 withdrawal review
