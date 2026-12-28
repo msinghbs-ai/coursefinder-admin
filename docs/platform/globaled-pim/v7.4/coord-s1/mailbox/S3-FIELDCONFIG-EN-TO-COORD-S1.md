@@ -2926,3 +2926,5 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:24:33 AEDT · E
 - 088785A 3a12a08a-6e9a-48d2-a5bf-b125bb6ea047 5eb65247-dcd8-447b-9696-d5524266fde7 withdrawal review
 - 098561A 52e4e69a-0447-487d-a78b-39d3b8b9b415 12ec78fd-07f6-43a8-a45a-6b0564d5e946 withdrawal review
 - 119171D 8b7a69da-de7d-40a7-adc4-ad088b5ed1df c565dc51-0f3d-4d7c-9e42-f69f78c76f42 STAY / correct evidence
+
+CLOSED 28 Dec 2026, 13:24:41 AEDT · RMIT University (RMIT) · English · gain 0 · 10 rows reviewed, 4 withdrawal proposals, 5 HOLD, 1 STAY/provenance; 9 gaps unchanged; RMIT 2027 L12 and Field Configuration AU53 H11 native readback; record 4fe6d212bc537805f9c633428c95294edc168892
