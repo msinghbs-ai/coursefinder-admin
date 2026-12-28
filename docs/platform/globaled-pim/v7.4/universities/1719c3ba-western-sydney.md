@@ -862,3 +862,8 @@ The exact slogan trial `e79906dd-ab9e-4500-87a9-379cbbfd544f` recovered seven se
 | 054066B | 9e592d98 | Interpreting and Translation at Western | Apply now to start your journey at Western | 380 |
 
 The implemented mapping chooses the first heading matching each configured pattern. `fallback=lead` instead selects text before the next heading, and `end` names a boundary without making it mandatory. No registered description key binds the first distinct body heading to the already verified own title. Rule 0 §4: configure that relationship and require a valid end boundary. Reject placeholder material and require the course-specific text to be separate from shared slogans. No provider draft, activation or admissions. On Western Sydney pages, anchor the overview to the verified course title and a named body boundary. The same slogan can appear under different courses, and first-heading fallback can return template text. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743146&range=A512).
+
+
+### EN governed receipt reconciliation (read-only)
+28 Dec 2026, 14:07:56 AEDT · EN governed receipt reconciliation: 294/305 → 292/303 scored, 11→11 gaps. 2 old codes suspended, not archived: 082919G→107229A (466636), 079923D→107742F (466637); current all active/scored. Existing reason ledger preserved; no EN writer/switch/gain. B6 held. Exact rows and lifecycle readback 5db084ba.
+Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet Western Sydney 2027 L12 / Field Configuration AU53 H27 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
