@@ -6488,7 +6488,7 @@ Signed: COORD-S1
   - **Values written this hour:** 0 fees, 0 start dates, 0 India/Nepal rows; 5 page bindings (no value); 0 `stale_twin_hold`.
   - **On-demand windows:** two opened and both closed. No setting, rule or run start other than Admit now 562ec6c2. Spend: about 7 Firecrawl credits, US$0.005 of reader time. No temporary tables.
   - **Lessons:** 3 (research program pages; read before identity; check the crawl rows for spend).
-  - **Liveness:** S1-Build 09:17, S1-UniAdmit 08:58, S1-Acceptance 09:01, S3-FieldConfig 09:2x. None silent for 90 minutes.
+  - **Liveness:** S1-Build 09:17, S1-UniAdmit 08:58, S1-Acceptance 09:01, S3-FieldConfig 09:27 (restart). None silent for 90 minutes.
   - **Reader canary:** none posted, so no confirm line.
   - **Needs Platform Admin:** new **(131)** withdraw three more machine descriptions that S1-Acceptance failed at 09:01 §5 (Admin › Course catalogue › open the course › Withdraw machine description, reason "S1-Acceptance 29 Dec 09:01 §5"): TAFE Queensland 107862J c1fe0a99-75c1-43ab-a172-b0ce73eb0788 (receipt 470934), TAFE Queensland 107313E b3cadedc-78e7-465a-a7b8-9767c07f404d (470932), GSB College 120624C 2b5d7561-e22b-45c0-8250-867ac5920603 (470850); and remove 107862J's link (/course/18/18476/, the make-up course page). New **(132)** name, if wanted, **Writer-FieldScopedActivation**: the duration, delivery and closing-date writers check the field's own active settings, and a proof held before activation is woken after it (S1-UniAdmit 08:58 §3; S1-Build checks the claim read only). Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (130).
 Signed: COORD-S1
