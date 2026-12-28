@@ -198,3 +198,20 @@ Sheet: Edith Cowan entry 2027 L1018:L1020; Field Configuration AU53 G36; Edith C
 
 ### 28 Dec 2026, 20:04:07 AEDT · EN 096859K independent lifecycle/identity review
 S1-Acceptance 19:26 §6 confirms 2026 own 92ca096c shows J88/096859K, two years, IELTS6.5/all6.0; current J88 page prints 119502A Master of Nursing Studies, two years. HOLD old course; likely replaced but do not hold lifecycle or transfer scores while old own link/copy exists. Current live old 902b744c active, null canonical URL, bound 92ca096c, 0 scored; newer 5ca992d1 active, correct own URL and bound 7de87277, already scored. Registry owner/COORD replaced-course list decision, no stale-twin action. 162/170 scored, 8 reasoned gaps, off. No new job, capture, switch or admission.
+
+### 29 Dec 2026, 04:58:55 AEDT · English exact gap delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 04:58:55 AEDT · EN ECU 162/170 scored, 8 reasoned exact gaps unchanged, zero new hash-matched signed exact-gap results since 28 Dec20:04. 105572B aacfae0b/abf421c7 own W88 Band2 refers to central a65d45f0 IELTS Academic 6/all6; typed companion absent. 096859K 92ca096c old China 2026 list, 119502A new J88 own scored, independent replaced-list hold remains. 121431D 7209d45d/6aa3a146 selects 107636H, approved 466564 withdrawal retained. Five other courses have no selected exact source. B6 OFF; zero new capture, reading, replay, activation or admission. Lesson: central band references need a typed exact companion and obsolete country editions do not transfer to renamed registrations.
+
+| CRICOS | Course UUID | selected evidence / signed fields job | Reason (COORD/UniScout and B6 S1-Build) |
+|---|---|---|---|
+| 0101900 | 371639c7-9582-4032-bb86-14194de73e4f | unbound / none | Unbound distinct Study Abroad registration and duration. |
+| 017465E | a69b4cd7-8383-4760-b312-fc23194e3962 | unbound / none | Unbound distinct Study Abroad registration and duration. |
+| 069931J | 817dbd7b-9624-411b-8311-0a31ea70a089 | unbound / none | C23 redirect; exact Advanced Diploma page not proved. |
+| 085258D | 685294ff-3a20-46d8-85ba-77512afe99c2 | unbound / none | Own URL 404; joint PhD ECU home agreement scope unproved. |
+| 085259C | 41375c7d-653d-4d4f-b219-a029a32824d9 | unbound / none | Own URL 404; joint PhD ECU host agreement scope unproved. |
+| 096859K | 902b744c-e80d-4b1b-94a3-3f58df37af57 | 92ca096c-62fb-4d5f-8732-476535655cd4 / abf421c7-7a21-4444-95c8-13d1fb2da78d | Historical 2026 J88 China list, own 2027 applicability unresolved; independent replaced-list hold. |
+| 105572B | 3540c535-7bd8-4a68-ae57-4dfd0c7d10bf | aacfae0b-30f8-44d4-923b-c949b029c977 / abf421c7-7a21-4444-95c8-13d1fb2da78d | Own Band2 pointer, central table not typed/bound to exact group. |
+| 121431D | 7bea87b8-8c8d-4697-9793-f8b89ad7948e | 7209d45d-e258-4ff8-8318-4a1e2f7c698a / 6aa3a146-f084-4885-8526-576e651967ba | Wrong CRICOS 107636H, governed withdrawal 466564; no own 2027 offer. |
+
+No canonical mutations or spend; existing independent qualification boundary maintained.
