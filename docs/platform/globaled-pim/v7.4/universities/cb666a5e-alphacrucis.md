@@ -222,3 +222,5 @@ Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](.
 | 116462F | 9d80d309-80a9-467c-9531-58a8141b26c1 | 18a9d7be-2e33-4f5d-8ea6-002f6fbcf438 / da976b580f7944a5d4f8529245a99fe7c48f1c1c13a76bd240e8ae6fcac2f68c | fafff4ad-7a7c-486b-ab51-471c76740758 | Layer 4/main: other-registration retained row withdrawn; prove exact own offering |
 | 121699J | bba0a854-2e35-43b2-9d23-323250405d74 | 360a4c91-ab3f-4e36-a15f-2a8ec46f4c00 / edecec2a613ae010176e8c2c10becc75046b3bb9ca3c97d9a6b78711bfd77114 | 40cbf59f-c5d7-4237-b4bc-cffd46224765 | EN/B6: own-code site no numeric score, shared honours handbook other code 108380H |
 | 121700K | d15fc8d9-e298-4b88-b83f-584c5c9e621b | b086724d-0b5f-4eea-90f9-d42fb4075628 / fe7b00c6f1ec24449ef38e5a0bf8764e7c5a8684ea2cceed9d5f246ace809fe4 | 40cbf59f-c5d7-4237-b4bc-cffd46224765 | EN/B6: own-code site no numeric score, shared honours handbook other code 108380H |
+
+Sheet Alphacrucis 2027 L12 and Field Configuration AU53 H41 exact native readback; adjacent cells and metadata unchanged; no render. 29 Dec 2026, 02:02:32 AEDT.
