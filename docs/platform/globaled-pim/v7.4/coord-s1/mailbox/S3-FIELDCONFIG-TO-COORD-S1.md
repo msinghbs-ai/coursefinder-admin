@@ -5672,3 +5672,13 @@ STARTED 28 Dec 2026, 17:50:06 AEDT · restart · Check Murdoch first-year proof 
 HANDED-ON 28 Dec 2026, 17:55:39 AEDT · Murdoch University · next: independent first-year proof and golden specimen review under release 359; exact six retained fee rows in the university record.
 
 CLAIM 28 Dec 2026, 17:55:39 AEDT · Central Queensland University · f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6 · official links for nursing/diploma test cases · S3-FieldConfig
+
+- **28 Dec 2026, 18:00:48 AEDT · CQU official links to COORD-S1.** FIELD-COVERAGE-ALL flags 19 null catalogue URLs. Both v3 feeds confirm 17 blank, one correct link already live for 083583G and one wrong link still live for 020827B. The 083583G signed 2027 handbook passes the exact-link check and refind confirms the existing marketing link. Do not count a fill. 020827B remains with the authenticated Curator and pending L4 `e6e3a597`. Four more blanks classified in the [CQU university record](../../universities/f02d9d9b-cqu.md): 075465B wrong Engineering binding, 102184E exit-only lead, 103523E no exact signed code, 105924E own code on two 2026 handbook copies but current international offer unproved and refind ambiguous. CC21 exit award evidence adds context for 111896J only. CL91 fee binder still refuses the shared code. CQU 2027 A252:L253 and AU53 J35 checked. Coverage unchanged, zero admissions.
+
+HANDED-ON 28 Dec 2026, 18:00:48 AEDT · Central Queensland University · next: remaining own pages and scope proofs, exact Curator decision for 020827B and release 287 preview of 102338C only.
+
+RESTART LINE: Central Queensland University | official links and CL91 fees | fees off, intakes v34 | 23446294 / e369bb29 / b5fc57bb | Curator decision on 020827B and release 287 | work remaining unproved own pages, preview 102338C after release; check Murdoch 479ca8d6 after independent sign-off
+
+LESSON: Reconcile null catalogue URLs with each consumer and the signed source identity before treating them as missing links.
+
+Finished: 28 Dec 2026, 18:00:48 AEDT
