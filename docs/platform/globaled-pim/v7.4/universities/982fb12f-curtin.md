@@ -1154,3 +1154,21 @@ S1-Acceptance 00:01 PASS for 40 candidate starts on the 21 exact courses above. 
 - Eight UG domestic-view contradictions: 003868A, 0100633, 064464E, 064468A, 095948F, 095951M, 102612A, 108991C; six HDR explicitly Australian/NZ: 043952G, 043959M, 043995G, 044005J, 092772E, 097862G. Selected-copy other_address 440269–440276 previously held; retain query-int alternate evidence, not canonical rebind.
 - Handover: COORD-S1/S1-Build section-audience guard and B6 typed AE route when LIVE; source owner smaller official PDF or approved document-size route (a9eac547 DOCUMENT_SIZE/422). No activation, admission, consumer proof or new spend; main/EN unchanged.
 - 29 Dec 2026, 01:28:32 AEDT · Curtin / academic entry (India, Nepal, global): selected evidence 26 changed SHAs, 14 explicit domestic/AU-NZ AE sections even though same exact CRICOS and current fields_v1 c5e1b4fd/ab625ae58695 mark intl=true (e.g. cb700ca6 / raw 0fe4f1b7). Treat audience at the criterion section, not page flag; keep earlier region=int copy distinct; no rebind/transfer. Four source-only clauses, eight generic/missing blocks; no typed output or new proof. 444-key exact scope crosswalk and 306 native reason rows verified; 135 broad /148 strict gaps, no active IN/NP matrix. No source-negative generalisation, no new capture/replay while gate not LIVE.
+
+
+### 29 Dec 2026, 03:54:37 AEDT · EN changed signed evidence recheck
+29 Dec 2026, 03:54:37 AEDT · EN Curtin 353/365 active scored, 12 reasoned gaps unchanged post-governed withdrawals. 11 recent signed fields results/10 distinct copies (c5e1b4fd, 403c5567), all raw IELTS and typed English null, signed text rechecked: 108991C/120916B/0100657/095948F/095949E other registration, interior design/shared NFD no exact code; 074577B own MBA explicitly personal statement assessment no course numeric. 4 no selected source; 8 selected current fields all raw null. Prior receipts 466582, 466767–71, 466405–12 unchanged; no self-withdrawal. English OFF/B6; 0 capture/admission/activation. Lesson: current page intl flag cannot establish exact registration or numeric criterion; nonnumeric assessment stays nonnumeric.
+| Code | Course ID | selected evidence | fields job | gap reason |
+|---|---|---|---|---|
+| 003890C | b06c9282-76b8-4390-8273-aec0fe9ba426 | c054673e-8a42-4948-a7e5-bafe14d641b4 | c5e1b4fd-41d9-4bc1-9b22-6f4dc6243f33 | Other registration 108991C; receipt 466770; no transfer. |
+| 006827G | 9e5fce8e-d46f-4881-ba08-a2252cad65f3 | none | none | Central inbound/exchange O6/all6 no exact registration scope. |
+| 023967K | a826c632-3f21-444b-b8e6-60141887762b | 5bb3142a-18f9-4a67-bd76-cfb37e5347e5 | c5e1b4fd-41d9-4bc1-9b22-6f4dc6243f33 | Signed interior design sibling/other registration; receipt 466405–466412, own scope unproved. |
+| 027250D | ab2600b3-c3ba-44be-89d1-8aceba748893 | none | none | Shared mobility, no exact registration selector. |
+| 051784G | 8a82e039-8a2b-4214-8a0d-a64b14debc4b | none | none | 2018 code only, fresh redirect to Gateway/ELB; no current own source. |
+| 068621J | b3a762c5-259b-43d7-8a49-3d972fed5498 | none | none | 2015 pharmacy archive, current Doctor 120916B different. |
+| 074577B | ead4e2eb-20d7-439c-8a03-4c12153ead3e | 06169f4d-531c-4171-ac0e-69fcee6cc437 | c5e1b4fd-41d9-4bc1-9b22-6f4dc6243f33 | Own MBA nonnumeric personal statement assessment; fresh raw null. |
+| 096304A | 0e571c54-5d77-44ba-93d4-f0e1803eaf69 | 7ef23a77-e3c6-421c-8723-9ab3003f44e7 | c5e1b4fd-41d9-4bc1-9b22-6f4dc6243f33 | Other registration 120916B; receipt 466767. |
+| 098138E | d9f2521c-5361-447d-9f28-7ddbcccd0a81 | 740b02c2-d4da-400e-8b2d-54e84dcee949 | c5e1b4fd-41d9-4bc1-9b22-6f4dc6243f33 | Other registration 0100657; receipt 466768. |
+| 103853J | 8263190a-4a0e-4b11-b8d9-ece842873b4a | 02efbbce-b6e1-4fe2-9693-c82cfde587c3 | c5e1b4fd-41d9-4bc1-9b22-6f4dc6243f33 | Other double awards 080702G/095948F; receipt 466771. |
+| 107684M | 0e7681ae-4b83-4286-88e7-ef0df6a5506e | 9e9a11fd-b296-4e36-859a-bd3c33939778 | c5e1b4fd-41d9-4bc1-9b22-6f4dc6243f33 | Other registration 095949E; own candidate HTTP 404; receipt 466582. |
+| 111311F | e50c6e72-fc8b-4d93-b9e0-dfcafd929630 | 15923553-ed88-4862-b1fa-a019241c338a | c5e1b4fd-41d9-4bc1-9b22-6f4dc6243f33 | No own CRICOS on shared NFD/mobility; no default. |
