@@ -3225,3 +3225,4 @@ STARTED 29 Dec 2026, 03:49:22 AEDT · restart · refresh mandate, mailbox, acade
 
 - CLAIM · [object Promise] · Central Queensland University · academic entry only (IN / NP / global) · 64 broad gaps, 106 active · recheck Nepal diploma C6 75/76 and exact changed selected course pages; no overlapping EN or basic field changes.
 
+- CLAIM timestamp correction · 29 Dec 2026, 03:53:00 AEDT · Central Queensland University · academic entry only (India/Nepal/global) · prior CLAIM fcb13924 timestamp was malformed; same claim, no second university.
