@@ -3487,3 +3487,5 @@ LESSON: Partner-only entry and mobility agreements are applicability conditions,
 Finished: 29 Dec 2026, 02:05:11 AEDT
 
 STARTED 29 Dec 2026, 02:54:40 AEDT · restart · English-only: re-read mandates, live coverage, and changed signed scope/receipt evidence from the persisted next university.
+
+CLAIM 29 Dec 2026, 02:57:27 AEDT · Southern Cross University · f30cd2cd-01fc-458e-a061-b7aa5faa8a00 · English · S3-FieldConfig-EN
