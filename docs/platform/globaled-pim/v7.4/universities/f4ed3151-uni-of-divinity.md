@@ -40,3 +40,14 @@ Sheet Uni of Divinity entry J35:L80 and A83:L88, main E6:L6/A88:C88, Field Confi
 26 Dec 2026, 17:12:28 AEDT · University of Divinity AE 17 active,16 broad/1 gap,12 strict/5 gap; 51 exact course/scope reasons checked; 27 native active,0 named/scoped matrix/AE pointer. No source/pin delta. Four domestic-only exact awards with current equivalent policy but typed scope B6; 089025M dual award 404/Layer4. Lesson: HDR qualification+thesis thresholds differ by degree, visa references and domestic-only rows are not national/global scope. Canary passed; B6 no-route.
 Native digest [{"n":27,"digest":"554cd8a31396182cf379d1ae02ee47ca","named":0}]; matrix (IN/NP/null) []; mapping state [{"provider_id":"f4ed3151-b81e-46d9-8a6c-d7e302ab63ae","module":"fees","active_version":5,"updated_at":"2026-12-06 04:01:08.342584+00"}]. 27 native rows 23 all+4 domestic, four domestic-only 011489A/075251E/077753M/080413E. HDR 75% award and PhD thesis75/MPhil70, 26/27 literal matches, retained scope/description exceptions. Fee v5 untouched.
 Sheet A89:L91, 36 cells, WRAP/TOP; main/index readback. No new reads, credits, mapping, test, receipt or admission. Next AU53 delta sweep complete; reopen on B6 LIVE or changed source/identity.
+
+### 29 Dec 2026, 05:05:40 AEDT · English exact gap delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 05:05:40 AEDT · EN University of Divinity 15/17 scored, two exact HDR gaps unchanged. Four fresh same-hash fields 3fcaacee on selected df80ed59 (037861E), b541e28e (077752A) and alternate 15de58ca/7bb7774b all exact code but IELTS null; two fresh older-build signed text 8dc3f0fb own pages contain no numeric English clause. Prior HDR Policy 8c3ae6ed effective 30 Sep2026 §5.1 names both, §5.3 O7/all6.5, PTE65/all58, TOEFL91 W25 L/R/S22; PDF raw null intl=false/no CRICOS. Keep HDR companion, not coursework. v7 draft held, B6 OFF; zero new capture/read, replay, activation or admission. Lesson: explicit policy award scope is source-ready but not a typed exact signed group.
+
+| CRICOS | Course UUID | selected evidence / signed fields job | Reason (COORD/UniScout and B6 S1-Build) |
+|---|---|---|---|
+| 037861E | 3892bdff-38be-48ec-b464-e30415b1f34d | df80ed59-ecbd-4330-8770-9e69f8a8a52e / 3fcaacee-0799-47bd-97dd-d7037f63b9b4 | Own PhD no IELTS; HDR policy explicit, typed exact companion binding unavailable. |
+| 077752A | 21d9566d-fd72-4782-b24b-a5ce9fd1aa7b | b541e28e-f463-4f65-8fd8-0be93221b142 / 3fcaacee-0799-47bd-97dd-d7037f63b9b4 | Own MPhil no IELTS; HDR policy explicit, typed exact companion binding unavailable. |
+
+No canonical mutations or spend; existing independent qualification boundary maintained.
