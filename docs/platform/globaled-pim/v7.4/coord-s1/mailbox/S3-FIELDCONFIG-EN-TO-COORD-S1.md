@@ -2953,3 +2953,9 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:26:40 AEDT · E
 CLOSED 28 Dec 2026, 13:26:48 AEDT · Curtin University · English · gain 0 · one exact withdrawal proposal; 7 gaps unchanged; Curtin 2027 L12 and Field Configuration AU53 H16 native readback; record ff09d66708b82bcb257e267db44b38832d0a6187
 
 CLAIM 28 Dec 2026, 13:27:00 AEDT · Deakin University (Deakin) · c5c5d225-3d4c-4e41-8275-78eddd261073 · english · S3-FieldConfig-EN · 7 gaps; four exact retained scope leads.
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:27:57 AEDT · EN P0 4 active PhD retained IELTS7/all6.5 rows (006249D, 006253G, 006262G, 006265D) cite one Arts A900 2027 international page printing solely 006239F, signed source 8ac566a6-e8d6-46fa-9236-45b3390aeb1f SHA 8abe740365d0b2775002db7d92ba95460b8e1c50bea7f3171938c30c35e17ef8 job 7cde1a5b-549a-4626-95be-ed31ebb92d90; selected 912c1348-7d33-464c-bce9-e2e37de362d0 same own page for other registration; all five catalogue registrations share URL/title/208 weeks. No own code in bounded signed URL/course/PDF search. Central English policy 77579c51-4454-41ab-959d-be42b5e479da signed b80d44f7-3943-47bf-836e-fb2020b3bae1 distinguishes multiple bands including graduate research, chosen course determines group. Independent withdrawal review of four rows, also check exact registration lifecycle/discipline; no course-wide inheritance. 7 reasoned gaps unchanged, English off/B6. No new job/capture/mutation/gain. Record 118ca18298872bb68ccc3bc59d8083df30160919; exact rows:
+- 006249D 0ab42d5e-8aa8-49f2-bdf1-10c5b0fb8261 8ac566a6-e8d6-46fa-9236-45b3390aeb1f withdrawal review
+- 006253G 7054bcf7-a674-42df-8226-a9587ff371d4 8ac566a6-e8d6-46fa-9236-45b3390aeb1f withdrawal review
+- 006262G fbb46707-94f2-42fa-92dc-728f446311ef 8ac566a6-e8d6-46fa-9236-45b3390aeb1f withdrawal review
+- 006265D 257c2c3e-a571-491d-8686-8b247ce22693 8ac566a6-e8d6-46fa-9236-45b3390aeb1f withdrawal review
