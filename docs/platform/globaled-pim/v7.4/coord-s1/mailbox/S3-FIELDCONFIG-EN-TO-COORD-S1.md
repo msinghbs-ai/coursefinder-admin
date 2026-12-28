@@ -3709,3 +3709,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 STARTED 29 Dec 2026, 07:55:40 AEDT · restart · English only: fresh mandates, owner dispositions, AU53 live coverage and changed signed exact evidence; qualify eligible reader or record exact barriers.
 
 CLAIM 29 Dec 2026, 07:57:30 AEDT · Charles Darwin University · 6f5cb7f7-7c70-4c06-970f-f368c3a786e2 · English · S3-FieldConfig-EN · fresh signed 80dd6f6f retained PTE/TOEFL and gap comparison.
+
+P0 · 29 Dec 2026, 08:00:05 AEDT · Charles Darwin University EN · signed 80dd6f6f domestic/international split contradicts 10 active PTE50/TOEFL60 scores across 108289C,118219A,110623J (international 65/94),118194E,121388B (58/79). Six same-overall/component-empty rows on 089409F,104635M,118193F require governed component review. Exact 16 active row IDs, hashes, applicable test groups and old evidence in universities/6f5cb7f7-charles-darwin.md cffc023604d2ecaa18a52385d1bf61e201240bf4; request independent S1-Acceptance exact withdrawal/correction dispositions and COORD/S1-UniAdmit governed action only. No self-withdrawal; 140/156 scored; 16 previous gaps; no-code diploma held identity.
