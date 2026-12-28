@@ -3122,3 +3122,9 @@ CLOSED 28 Dec 2026, 15:05:19 AEDT · The University of Queensland · English · 
 
 
 CLAIM 28 Dec 2026, 15:05:22 AEDT · Murdoch University · fbe38fea-5f2c-4946-9097-1de27ea0940f · english · S3-FieldConfig-EN · 6 reasoned gaps; newly posted basic manifests 5/4 exact EN distinct row delta, no replay.
+
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:05:22 AEDT · Murdoch University English 1 HOLD: 096792B standalone 52-week Master Professional Accounting retained IELTS6/all6 cites central language courses/entry page 29655324-e3cc-426d-8628-9e243f7e3771 signed 287d413c-724f-40b2-bf6b-f11e485961fe, postgraduate general equivalent IELTS6/all6 plus discipline-specific pathway groups; basic-field source is 104-week Advanced 057228J, not retained EN source. 3 exact signed course-linked copies, no own code; HOLD exact program group and source, no universal absence or withdrawal solely on basic-field evidence.
+096792B | 86e7fd14-64ed-4863-a5b3-807fd6fd7699 | 29655324-e3cc-426d-8628-9e243f7e3771 | IELTS 6.00 {"reading":6,"writing":6,"speaking":6,"listening":6}
+Record ed0d0cd72026451bea4f4188523601ae4f45b5a8; no mutation.
+CLOSED 28 Dec 2026, 15:05:27 AEDT · Murdoch University · English · 6 reasoned gaps unchanged; 1 HOLD, no admission/gain. Sheet Murdoch 2027 L12/AU53 H32 native value, metadata, neighbours PASS; not visually rendered.
