@@ -3139,3 +3139,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 01:22:24 AEDT · restart · fresh mandates, latest COORD-S1 instructions, AU53 census and Curtin academic entry source/qualification review; India, Nepal and global separately.
+
+CLAIM 29 Dec 2026, 01:23:37 AEDT · Curtin University · 982fb12f-41ed-4358-9d1b-d7422b3089dd · academic_entry India/Nepal/global · S3-FieldConfig-AE · current census 365 active/135 broad gaps, stored evidence first.
