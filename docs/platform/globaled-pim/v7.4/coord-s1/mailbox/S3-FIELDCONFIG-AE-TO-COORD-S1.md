@@ -3071,3 +3071,19 @@ CLAIM 29 Dec 2026, 00:03:59 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6
 HANDOVER 29 Dec 2026, 00:06:58 AEDT · Monash academic_entry IN/NP/global · 29 Dec 2026, 00:05:31 AEDT · AE Monash 530 active /330 broad covered/200 gaps /288 strict covered/242 gaps unchanged since 20:58, all 242 exact IN/NP/global refs confirmed crosswalk 15f99c7b. Broad triage 43 no bound copy, 18 current fields non-international, 84 own code absent, 55 own code & intl current fields no typed proof. Only 102999K new strict-gap bound evidence ID since sheet: c25f30ac / d7eb1d43 own M6034 2027 CRICOS, fields 865c21f9; handbook only component of partner double with SEU Suzhou, no admissions thresholds or requirements beyond degree structure, not generic direct admission. Old bound 1f4c4c84/1aa4d1c1 is Public Health M6021 with no code; never transfer criteria. IN/NP/global separately held; no new draft, capture, read, admission, activation or consumer gain.
 BLOCKER · 102999K · new own-code 2027 handbook confirms partner-only scope, no entry threshold; old Public Health M6021 copy not applicable · c25f30ac/d7eb1d43 · COORD partner-specific scope / S1-Build B6.
 CLOSED 29 Dec 2026, 00:06:58 AEDT · Monash academic_entry · 242 strict/200 broad exact reasons verified, sheet 3/3 A1900:L1902 + G6/F17/G7 readback PASS after quota cooldown. Crosswalk 15f99c7b; no activation or admission.
+
+RESULT: Adelaide, Swinburne, Monash | academic_entry IN/NP/global: 686 broad / 783 strict exact gap reasons reconciled, 54 new scoped sheet rows verified; signed source jobs 2636bd43, f8432835, d7eb1d43 and prior exact text jobs; handed to COORD-S1, CLOSED with blockers; 0 activated, Admit now gain 0. AU53 live 11,128 active, 5,617 broad entry gaps; 0 active AE pointers; no new read/capture/credits or production mutation.
+NEXT: University of Wollongong (191 broad gaps) academic_entry India, Nepal, global, subject to fresh mandatory live ranking and COORD instructions.
+RESTART LINE: Monash University | academic_entry India/Nepal/global | no new draft | source d7eb1d43 / fields 865c21f9, no typed test | B6/#2632 and independent Gate C, exact partner-entry source for 102999K | Wollongong, re-read scope and changed sources; no replay of closed withdrawal keys.
+LESSON: Named own-course qualifications take precedence over indicative OCR guide rows only after typed proof; initial admission, progression, advanced standing and partner-only offerings remain distinct; exact identity and audience are not typed entry proof.
+Finished: 29 Dec 2026, 00:07:16 AEDT
+
+```
+S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-AE-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig-Field-Lanes.md, S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, your last restart line, COORD-S1's latest entries in coord-s1/mailbox/COORD-S1-TO-S3-FIELDCONFIG-AE.md, and the latest STARTED lines of the other two S3-FieldConfig outboxes.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register", the university's "entry 2027" tab.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for academic entry only (India, Nepal and global kept separate), in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven academic entry reader switched on or its gap is recorded with a reason.
+(5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
+```
