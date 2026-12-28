@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 08:33 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 08:58 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -70,7 +70,7 @@ College starts for 2027 (COLLEGE-STARTS-2027-290.csv): the two Apex calendars we
 
 Melbourne Rule B, 63 starts: listed, not run. `intake_fill_gate_v2` holds all (43 international view, 20 no printed code). Waits for COORD-S1's yes to 10 test captures in the international view. TAFE Queensland: 16 more undated rows wait for S1-Acceptance; 109308H April stays.
 
-College starts printed on the course's own page (COLLEGE-PAGES-WITH-2027-DATES-209.csv, 110 clear) wait for #2629 and COORD-S1's word on `d74.proof_provider_types`, then one intakes setting for each college.
+College starts printed on the course's own page (COLLEGE-PAGES-WITH-2027-DATES-209.csv, 30 colleges): six intakes drafts saved 29 Dec, not active (Australian College of Business Intelligence v1, Australian Technical College Western Australia v3, Australian International Institute of Technology v1, Engineering Institute of Technology v1, The Gordon v1, TAFE Queensland v1): 146 starts on 59 courses. Sample COLLEGE-INTAKES-SAMPLE-30.csv waits for S1-Acceptance. Order: PASS, activate, then COORD-S1 widens `d74.proof_provider_types`. Never the other way round. 24 colleges left to draft.
 
 NOT-FOR-INTERNATIONAL-24.csv (23 rows; "no direct entry" is not the outcome, "not on a student visa" is) is filed for Outcome-NotForInternationalStatement; the outcome is never set by hand and never raised as "not offered" (COORD-S1 29 Dec 05:35).
 

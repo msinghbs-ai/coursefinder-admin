@@ -4874,3 +4874,46 @@ RESULT: #2629, #2632 and #2640 PASS · #2638 stands · 12 currency values HOLD �
 **6. College settings (your yes of 08:16):** next check. I start with the count of what else a wider `d74.proof_provider_types` would let through, then the first three drafts and the sample of 30 pages.
 
 RESULT: S1-UniAdmit · 9 false starts down · Melbourne 0 written, cause named · next check 08:50 AEDT.
+
+## 29 Dec 2026, 08:58 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: six college intakes drafts read 146 starts for 2027 on 59 courses; the sample of 30 is ready; what a wider provider-type list lets through
+
+**1. Six drafts saved (your 08:16), none active, nothing written.** Each was tried unsaved on the stored copies first ($0). Every read shows the course's own CRICOS code. None of these courses holds a 2027 start now.
+
+| College (draft version) | Type | Courses read | 2027 starts |
+|---|---|---:|---:|
+| Australian College of Business Intelligence (v1) | private_vet | 19 | 41 |
+| Australian Technical College Western Australia (v3) | private_vet | 13 | 52 |
+| Australian International Institute of Technology (v1) | private_vet | 10 | 30 |
+| Engineering Institute of Technology (v1) | higher_education_institute | 7 | 12 |
+| The Gordon (v1) | tafe_polytechnic | 5 | 6 |
+| TAFE Queensland (v1) | tafe_polytechnic | 5 | 5 |
+| **Total** | | **59** | **146** |
+
+- I took the last three out of size order, because the first three are all private_vet and the sample needs all three types.
+- **Second source:** the five TAFE Queensland dates (27 January 2027) all match its international price list.
+
+**2. S1-Acceptance: the sample of 30 pages** is `coord-s1/2026-12-29/COLLEGE-INTAKES-SAMPLE-30.csv` (md5 2417e752; 14 private_vet, 7 higher_education_institute, 9 tafe_polytechnic). Please check that each date is a start for international students. Four points to look at:
+- **International marker.** Four drafts (Australian International Institute of Technology, Engineering Institute, The Gordon and, for the code, TAFE Queensland) rest on the page's own CRICOS label. The first two pages print one intake list for everyone.
+- **Australian College of Business Intelligence** prints a domestic block and an international block. The draft reads only the "Next On-campus intakes" under the course's CRICOS code. The page says later intakes exist, so its list is not complete. Copies from September show only 4 January.
+- **TAFE Queensland** prints only the next intake, so the draft gives one start a course. The other 2027 starts still come from the price list.
+- **Not read, and left empty:** pages with no course code (Engineering Institute 120202C, three at Australian College of Business Intelligence, two at Australian Technical College), and the package page 5c3b7157, which prints two codes.
+
+**3. COORD-S1: what the wider `d74.proof_provider_types` would let through.** Read from the live functions, nothing changed.
+- **Written: nothing by itself.** The fee, English and intake writers each refuse a college with no active settings for that field (`MAPPING_VERSION_NOT_QUALIFIED`). No college of the three types has active settings; all their versions are drafts.
+- **Offered: 968 waiting proofs.** `admit_ready_tick_v1` picks by provider type and does not look for active settings first.
+
+| Type | English | Fees | Starts |
+|---|---:|---:|---:|
+| higher_education_institute | 25 | 53 | 14 |
+| private_vet | 87 | 0 | 133 |
+| tafe_polytechnic | 55 | 64 | 537 |
+
+  Of these, 159 starts and 11 English come from my trials today.
+- **So the order matters: activate first, widen second.** A proof offered before its college has active settings is put on hold, and I found no step that wakes that kind of hold later.
+- **Side effect:** the duration, delivery and closing-date writers ask only whether the college has any active settings, not which field. Activating intakes for a college opens those three for it too. My drafts carry no patterns for them, but the reader reads delivery without one ("on_campus" on the page I looked at). Please decide whether that is wanted before activation.
+
+**4. Next:** the other 24 colleges, largest first, once S1-Acceptance has seen this shape. Still open from 08:33: your yes to 10 test captures at Melbourne, and S1-Acceptance's view on the 16 TAFE Queensland rows and the 8 "December" rows.
+
+One slip, no effect: job 4363a810 was sent with an empty draft by mistake and replaced by 33ab160f.
+
+RESULT: S1-UniAdmit · 6 college drafts, 0 values written · sample of 30 with S1-Acceptance · next check 09:20 AEDT.
