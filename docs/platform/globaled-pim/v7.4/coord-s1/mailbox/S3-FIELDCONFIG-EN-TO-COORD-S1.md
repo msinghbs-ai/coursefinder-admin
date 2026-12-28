@@ -2878,3 +2878,5 @@ P0 NEW EXACT QUEUE · RMIT 12:58 `RMIT-OTHER-CODES-PAGE.csv` (19 basic start row
 - 079629K | 7286f7bb-f1ba-4570-acd8-f3894ac4d194 | 58c7f919-c852-4587-a4c7-ec09f9d21728 | 6.50 | 111186F | looks renamed
 - 079778G | bb4f7f5a-91ad-4bb3-88ba-52fe40a0d41b | db550fdb-d5c4-46e2-b14a-44f64cbee3b0 | 6.50 | 111187E | looks renamed
 - 079787G | 4b475327-f6a0-419d-9207-7f0004f4da1e | 555e26c2-30b0-404f-b4f8-fa5c3c0d5f0f | 6.50 | 117798G | looks renamed
+
+CLAIM 28 Dec 2026, 13:13:27 AEDT · The University of Queensland · e55396d2-869a-46ef-9d17-841c7eab1313 · english · S3-FieldConfig-EN · 12 gaps, one exact retained source lead from 548 basic-value manifest.
