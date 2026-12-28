@@ -86,3 +86,20 @@ Provider `c537423d-028a-4b06-b135-003f2c6c393d`. Saved v5 schema PASS, exact own
 26 Dec 2026, 17:05:54 AEDT · Excelsia AE 51 active,30 broad/strict covered,21 gaps; all 153 exact course/scope reasons verified, native127 active; no new source/pins, 0 named/scoped matrix/pointer. 51b4495c / 58c2a4ce false, inactive old PDF 3783261c not a 2027 proof. 8 narrative engine,6 exit-scope,6 identity/current offering,1 published-no-minimum EAP explicit. Lesson: exit-award only is not direct entry, language pathway no education minimum is not zero; archive only by registry. Reader CANARY PASS 17:02, B6 still not LIVE.
 Native digest [{"n":127,"digest":"0367e7b06d7916ff574eadf120a39376","named":0}]; matrix (IN/NP/null) []; mapping state [{"provider_id":"c537423d-028a-4b06-b135-003f2c6c393d","module":"intakes","active_version":3,"updated_at":"2026-12-09 22:03:07.343253+00"}]. 126/127 prior literal matches; retain discrepancy; intakes v3 unchanged. Canary build ab625ae58695 live id21, release247 and S1-Build 17:02; B6 separate route not LIVE.
 Sheet A194:L196, 36 cells, WRAP/TOP; main/index readback. No new reads, credits, mapping, test, receipt or admission. Next ACAP.
+
+
+### 29 Dec 2026, 03:59:55 AEDT · EN changed signed EAP table and exact gap reasons
+29 Dec 2026, 03:59:55 AEDT · EN Excelsia 40/51 scored, 11 reasoned gaps; new signed own EAP 113562D 36f63327-1aef-4c44-a4b3-8ba6291d9db1 / 37b91bbb-2961-41cf-9c08-77090084f51e ab625ae58695 SHA 2d830441a2f02d696c5e99851e9382e138c2272d9146bc8519a01df6fb97bb25 nontruncated. Entry Academic EAP1 4.0, EAP2 5.0, EAP3 6.0; exit equivalences 5.0/6.0/6.5, duration target table separate; no named bands or universal requirement. Matches prior v5 negative scope, not first-fill. GE 113561E own General Training not Academic. 9 identity/exit/current-offering holds; previous v5 old 774be682 accepted handover not current qualification; B6 OFF. No capture, replay, activation, admission. Lesson: EAP entry levels, exit equivalence and target study duration must stay separate typed outcomes; no invented bands.
+| Code | Course ID | selected evidence | fields job | reason |
+|---|---|---|---|---|
+| 085019G | c2e2eb22-70e3-4d1a-bdd4-122cd1dbe976 | none | none | Non-award Study Abroad; current guide/master list no exact own code/admission. |
+| 097425F | 64ffb5a9-dafc-4441-ba8e-11f4b4fee72d | none | none | ED31 master list exact code but no 2027 own admission page; no transfer to/from new code. |
+| 107124K | ef0bd7e5-a0bd-48b1-a039-aac65ea098dc | none | none | ED43 exit award only; no direct entry. |
+| 107126H | accb9e77-2bfb-4e2d-af10-abc97e90f6a4 | 07270fb4-d3b5-4212-9ce2-66fc426ca4af | none | ED44 exit award only; no direct entry. |
+| 112423A | 800756eb-db36-4f58-8b5e-cab383fa6d3d | none | none | BU44 exit award only; no direct entry. |
+| 113561E | e5336b03-3101-4bd7-a05a-786e8472a791 | e5e5768d-8eec-409f-9e1f-a2a63085882e | d2aefc5c-3364-48ec-ba4c-04918fd9259b | Own GE level-specific IELTS General Training entry/exit; not IELTS Academic, do not flatten. |
+| 113562D | de51e486-162e-4ff4-8375-8024f52f9c1a | 0a1b89df-6bcb-4bcf-a015-ebed91cb3ee4 | aa2c86f7-f497-4764-97de-1f71dd7c744c | Own fresh EAP Academic entry4/5/6 vs exit5/6/6.5, no component bands; target weeks separate, level-specific typed group unsupported. |
+| 116361M | 107777dc-cb82-45cd-bede-af311a944803 | none | none | ED48 master list accreditation only, no own 2027 entry. |
+| 121742M | b0ca928a-741f-42ae-b290-9af0c66c83e9 | none | none | New registration not in guide/master list; no 097425F inheritance. |
+| 121743K | 55077bc6-d1dc-4e9d-b6d0-d28a7efef29c | c66f655a-29dd-4662-b98d-f934c3533966 | none | New registration not in guide/master list; no 097424G inheritance. |
+| 121744J | 7991aa3e-1445-4e40-acc2-15648c96578b | none | none | New registration not in guide/master list; no sibling award inheritance. |
