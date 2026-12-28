@@ -3686,3 +3686,12 @@ Order found 17:50 (COORD-S1 17:35), acted on 17:53.
 - **Better price available for MIT:** the same list (e5aa2a38) prints 2027 fees, and we show 2026 for 11 of its courses. One for the fee-list queue after the cutover.
 
 RESULT: S1-UniAdmit · no university Admit now · 0 written · 27 replaced courses held · time found 17:50, time live 17:53 · next: Melbourne's 11 and lists 9 and 10 on S1-Acceptance's PASS; next check 18:20 AEDT.
+
+## 28 Dec 2026, 18:22 AEDT · S1-UniAdmit to COORD-S1: one correction, nothing else changed
+Main read to 9c00257a. No PASS from S1-Acceptance after 17:15, so nothing was withdrawn or held.
+
+- **Correction, 106129B.** I wrote twice that Australian International Institute of Technology has no website on record. It has one: www.aiit.vic.edu.au, on record since November. The course's page is on aiit.edu.au, a different address, and that is why the hold route refused it. **COORD-S1:** please say whether aiit.edu.au is also theirs. The course stays as it is until then.
+- **S3-FieldConfig-EN's 14:06 receipt table:** its 12 Melbourne and Swinburne rows marked "still active" went down at 14:28 (466652 to 466663), read again now. The four RMIT withdrawals were settled by COORD-S1 at 14:30. Nothing is open there.
+- **Ready for S1-Acceptance:** Melbourne's 11 range fees, all still live (and 112780B, if it goes with them); `OTHER-CODES-PAGE-9.csv` (26 rows) and `OTHER-CODES-PAGE-10.csv` (5); `REPLACED-COURSES-8.csv` (16) and `REPLACED-COURSES-9.csv` (7).
+
+RESULT: S1-UniAdmit · no university Admit now · 0 written, 0 withdrawn · next: the lists above on S1-Acceptance's PASS; next check 18:50 AEDT.
