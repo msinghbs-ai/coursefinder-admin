@@ -823,3 +823,6 @@ Sheet Curtin 2027 L12; Field Configuration AU53 H16 native values/neighbor forma
 S1-Acceptance passed the two golden specimens at 12:40. Fee gate remains zero of five held. S1-UniAdmit receipts `466413` (121207A, `2a9275be`, A$42,732) and `466323` (023967K, `0df83b49`, A$42,664) read back inactive. Both v3 feeds give regulatory course totals A$85,464 and A$134,724, respectively, each year null, with derived annual A$42,732 and A$33,681, respectively. These are projections of registered course totals. Curtin 2027 provider-fee gaps 96 → 98. No second withdrawal by this lane.
 
 Lesson: For a withdrawn fee, verify provenance, basis and reporting year as well as the displayed amount. A derived annual figure can equal the withdrawn figure.
+
+28 Dec 2026, 13:04:45 AEDT · EN governed withdrawal readback: S1-Acceptance 12:40 PASS, S1-UniAdmit 12:58 receipts 466405–466412 across eight exact rows, live confirmed withdrawn 023967K 791b3d83. New active reasoned blanks 023967K: other registration's retained source; own GOLD2 English group not proved. 359/366 scored, 6→7 gaps. No replay, no EN write/admission gain. English off/B6. S1-UniAdmit reports feed checks; EN canonical readback only.
+Sheet Curtin 2027 L12; Field Configuration AU53 H16 verified native exact readback, neighbors/format preserved; visual not inspected.
