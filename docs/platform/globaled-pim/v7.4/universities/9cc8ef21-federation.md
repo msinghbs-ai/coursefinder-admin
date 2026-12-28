@@ -572,3 +572,7 @@ Lesson: a provider-specific pattern for explicitly named bands can be safely rev
 ### EN governed receipt reconciliation (read-only)
 28 Dec 2026, 14:07:56 AEDT · EN governed receipt reconciliation: 159/171 → 157/169 scored, 12→12 gaps. 2 old codes suspended, not archived: 074009A→114519K (466638), 092108D→114539F (466639); current all active/scored. Existing reason ledger preserved; no EN writer/switch/gain. B6 held. Exact rows and lifecycle readback 5db084ba.
 Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet Federation 2027 L12 / Field Configuration AU53 H19 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
+
+
+### 28 Dec 2026, 16:00:46 AEDT · EN priority test-set exact recheck
+28 Dec 2026, 16:00:46 AEDT · EN · Priority test set 117557B remains blank following governed default withdrawal, 157/169 scored, 12 reasoned gaps. Existing active provider rules 781–783 verified, field proof 82e12940/ef8bf619 IELTS O7/R7/L7/S7/W6.5 from admission group, separate registration all7. No replay; exact prior test proof held for B6 module qualification/English admission enablement, no current pointer. Four other test set courses have active score rows, not new qualification. No EN write, new reader/capture/credit, switch or admission. Lesson: course admission and professional registration scores are separately scoped even on one page; preserve exact writing band.
