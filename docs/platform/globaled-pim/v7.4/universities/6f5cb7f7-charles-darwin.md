@@ -627,3 +627,8 @@ All 12 live active rows, 6 original page_text_v1 hashes match. Signed selected/a
 - 107552A: Other-code 118194E postgraduate PTE58/min50 and TOEFL79/writing21; own fee table historical only; distinct registration/length.
 
 No DB writes, switch, capture, reader job or consumer change; all existing eleven reasons remain; next independent review and B6.
+
+
+### EN governed receipt reconciliation (read-only)
+28 Dec 2026, 14:07:56 AEDT · EN governed receipt reconciliation: 145/156 → 140/156 scored, 11→16 gaps. 10 exact EN rows withdrawn by S1-UniAdmit after independent 13:53 PASS; 5 new reasoned blanks: 0101375, 0101689, 0102122, 097217C, 107552A (other-registration evidence; applicable own GOLD2 not proved). Receipts 466519, 466520, 466522, 466523, 466534, 466535, 466550, 466551, 466559, 466560. Still active: 053291A 47c2b19e HOLD; 053291A c82c1524 HOLD. Independent 097217C PASS changed earlier HOLD: PTE/TOEFL contradicted by teaching table. Existing reason ledger preserved; no EN writer/switch/gain. B6 held. Exact rows and lifecycle readback 5db084ba.
+Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet Charles Darwin 2027 L12 / Field Configuration AU53 H31 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
