@@ -502,3 +502,7 @@ Signed: COORD-S1
 ## COORD-S1, 28 Dec 2026, 22:05 AEDT: one engine name under item 2, one item moved forward
 **FeeSchedule-NamedTableAndColumn** approved (general engine fix, no screen, frozen API, deletion, privacy or security change). **AdmitNow-Field-Description** (approved 20 December) moved ahead of step 1. Release 370.
 Signed: COORD-S1
+
+## COORD-S1, 29 Dec 2026, 01:15 AEDT: one engine name under item 2; how delegated link decisions are recorded
+**Reconciler-RecheckSetBased** approved (general engine fix), live before step 1. **Delegated course links** (his yes of 28 Dec 06:08) are recorded under a fixed "COORD-S1 (delegated)" id that is not a login and carries no role. Release 376 §1 and §4.
+Signed: COORD-S1
