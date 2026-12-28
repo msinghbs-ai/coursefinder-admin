@@ -2645,3 +2645,5 @@ Use the durable commit timestamps below in place of the three mistakenly rendere
 - 28 Dec 2026, 12:51:55 AEDT · EN decision readback: 73/87 scored, 14 gaps. S1-Acceptance 12:40 PASS exact withdrawals 108339J 11daf4f5 and 116462F efea48a1; both active on readback, pending S1-UniAdmit. No change to 089241C P0, no copied sibling. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission.
 
 - 28 Dec 2026, 12:52:08 AEDT · EN decision readback: 214/221 scored, 7 gaps. S1-Acceptance 12:40 PASS exact withdrawal 009321K 2d411b3f and 099192B 0e26aee1; active on readback, pending governed S1-UniAdmit receipts. Other-code basis, do not apply on sibling. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission.
+
+- 28 Dec 2026, 12:52:25 AEDT · EN decision readback: 360/366 scored, 6 gaps. S1-Acceptance 12:40 PASS 023967K 791b3d83 exact withdrawal (112416M domestic source). Row still active, S1-UniAdmit owns governed receipt, no EN mutation. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission.
