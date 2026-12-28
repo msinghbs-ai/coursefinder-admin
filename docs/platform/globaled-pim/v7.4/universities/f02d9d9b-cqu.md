@@ -593,3 +593,16 @@ Lesson: A shared university course code needs the exact registration from the se
 ### AE 11 lead-in receipt reconciliation
 28 Dec 2026, 16:59:19 AEDT · AE lead-in withdrawal readback: COORD-S1 decision item 103, independent 16:09 PASS; 11 exact CQU rows inactive, no active all/international sibling; 102181H 466799; 083575G 466800; 097511G 466802; 083578D 466803; 084211E 466804; 0101879 466806; 088197K 466807; 084205C 466809; 095945J 466811; 0100976 466812; 095946G 466813. All courses remain active; distinct India/Nepal/global gaps; no new write, B6 release 354 exact clause route pending. Don't mistake removal of navigation/lead-in text for coverage gain.
 CQU entry G6 / AU53 G35 notes verified. New reasoned keys are B6, not no source; exact 2027 clauses already recorded for 083578D, 084211E and 088197K.
+
+### 28 Dec 2026, 17:58:38 AEDT · CQU official-link reconciliation and handbook exit evidence
+
+Checked all 19 active international courses flagged by `FIELD-COVERAGE-ALL.sql` for a null catalogue URL. Website v3 and Zoho v3 agree on every course: 17 return no official URL; the two below publish a link through an active `catalogue.course_links` record. The report remains at 19 because it counts `catalogue.courses.course_url`.
+
+| Registration | Active official link id | Both v3 feeds | Exact check |
+|---|---|---|---|
+| 083583G | `225a877f-ce34-4f45-88e0-541ac1a9db39` | CC31 Bachelor of Engineering (Honours) | Live refind returns already_proven on the bound marketing page `5a46d1f4`. The existing signed 2027 handbook copy `4d3cfdb0` / `23446294` prints 083583G. The handbook URL and title check passes. A first fill would duplicate the published link. |
+| 020827B | `097f531e-7199-429c-9066-9ef9cdb0f382` | Generic CL91 Bachelor of Nursing | Signed international and 2027 handbook copies print 102338C only. Curator removal remains due. Pending Layer 4 proposal `e6e3a597` targets the same wrong registration. The correct 102338C link is already live on both feeds. |
+
+CC21 handbook public structure identifies Bachelor of Teaching as an exit award of its Education courses. It does not print 111896J. Both feeds are blank for 111896J, and no stored signed CC21 copy was found. Preserve identity/lifecycle review and use the exit-only wording as a lead. The other six nursing/diploma test-case link decisions remain as recorded. CQU's CL91 binder still returns `code_on_several_course_pages`, and `cqu_intl_2027_guide` still has no printed-period or amount-header proof. Keep the exact 102338C fee preview for release 287. [CQU handbook CC31](https://handbook.cqu.edu.au/he/courses/view/CC31/HT1/2027) · [CQU handbook CC21 structure](https://handbook.cqu.edu.au/he/courses/structure?productVersionId=97)
+
+106 courses, 19 null catalogue URLs, 106 fee gaps and 31 intake gaps. No new read job, capture, course change or admission receipt.
