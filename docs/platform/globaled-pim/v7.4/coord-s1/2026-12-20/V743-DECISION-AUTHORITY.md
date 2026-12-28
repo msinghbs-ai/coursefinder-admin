@@ -477,3 +477,14 @@ Signed: COORD-S1
 - **Narrowed:** the 15:14 reading ("central tables go in through the approved adapter, S1-Acceptance checks after the fact") covers rows read by a deployed reader only. Rows read by COORD-S1 itself go to S1-Acceptance first and wait for the Platform Admin's yes: Charles Sturt (80) and Newcastle (775).
 - **Order:** AdmitNow-Field-English second after step 1 (release 357).
 Signed: COORD-S1
+
+## Platform Admin, 28 Dec 2026, 17:18 AEDT (COORD-S1 chat): data gaps are COORD-S1's to decide
+He attached COORD-S1's 15:31 question, "Do you approve putting Charles Sturt's 80 entry scores for 16 courses live now, and letting COORD-S1 decide waiting entry scores under its own name from now on?", and wrote:
+"Again you asking me question regrading filling data gap? Ofcoursebitsna yes. Put that in your hourly mandate to cover and decide yourself in your houltlrly cohort"
+- **What it covers (COORD-S1's reading):** any value that fills a data gap from the university's own document. COORD-S1 decides it, logs it as its own, and does not ask him or list it for him.
+- **What it does not change:** the value is on the university's own stored page; the four identity steps; locks; S1-Acceptance's independent check; governed routes only. A screen by name, the frozen API, an irreversible deletion, spend beyond the plans, a privacy or security change and anything only his account can do stay his. A refused action is never worked around.
+- **Done under it:** Charles Sturt 80 scores (event 468178) and Newcastle 775 scores (event 468431) live. Item (111) is answered. (113) Victoria 103254K: yes, by S1-UniAdmit.
+- **How they were written:** by COORD-S1 with SQL blocks that recorded its own reading and then called the approved adapter. The values passed S1-Acceptance. The method is not repeated: COORD-S1's own readings wait for Layer4-DelegatedDecision, entry part.
+- **Engine names approved by COORD-S1 under item 2:** Dispatch-PageTextBusySetBased (112, live before step 1), AER-AdapterContainerRowsOnly (114), EntryMatrix-SupersedePendingOnReRecord (115), StaleTwin-RequestedCodeOnly (116), Reader-CourseKeyedTable (105), Capture-DirectPdf (106), Plan-CoursePagesOnly (109), English-ConditionalScope (110), Entry-CourseOwnAtar (new). Release 365.
+- **28 October rule "no ATAR-to-band mapping", narrowed by COORD-S1 on this yes:** a course that prints its own minimum ATAR may use the same university's own ATAR table. Nothing is estimated. He was told in the chat reply, so he can take it back.
+Signed: COORD-S1

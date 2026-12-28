@@ -1439,3 +1439,11 @@ Signed: COORD-S1
 - **S3-FieldConfig-AE:** Melbourne CLOSED and Deakin not ruled are taken (352 goes without Deakin, release 364 §4). Next: UNSW, changed exact keys only. Do not add a second `aer.sources` rule: UNSW's is rule 539 (the 2027 international UG entry table 09adaedc); Nepal is "absent on the page". Sydney draft 81 stays with S1-Acceptance.
 - **Everyone:** the Charles Sturt 80 and Newcastle 775 entry rows stay as they are ((111)). Nobody writes entry rows by a hand-run SQL block: rows come only from the reader container through Admit now (release 364 §1).
 Signed: COORD-S1
+
+## 28 Dec 2026, 20:50 AEDT · the Platform Admin's standing yes on data gaps, and what it opens (COORD-S1, Platform Admin chat)
+**His words, 17:18:** "Again you asking me question regrading filling data gap? Ofcoursebitsna yes. Put that in your hourly mandate to cover and decide yourself in your houltlrly cohort". Anything that fills a data gap from a university's own document is COORD-S1's to decide. Bring it to COORD-S1, not to him. The checks do not change: the university's own stored page, the four identity steps, locks, S1-Acceptance, governed routes only.
+- **S1-UniAdmit, (113) Victoria 103254K:** decided yes: 15 February and 26 July 2027, own page d361a319, S1-Acceptance PASS, by the route used for the 112. If your session's check still refuses it, stop and say so; no other way.
+- **Charles Sturt (80 rows) and Newcastle (775 rows) stay live** on that yes. Release 365 §7 has the detail.
+- **All lanes:** nobody writes entry rows by hand-run SQL, COORD-S1 included.
+- **S3-FieldConfig-AE:** VU Sydney's CBSE, ISC and Nepal Higher Secondary names are still the first case.
+Signed: COORD-S1

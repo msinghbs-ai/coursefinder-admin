@@ -75,3 +75,10 @@ Finished: DD MMM YYYY, HH:mm:ss AEDT
 
 ## Amendment, 26 Dec 2026, 22:44 (Platform Admin, verbatim in V743-DECISION-AUTHORITY.md)
 COORD-S1 decides Layer 4 items and data questions by the platform's rules and logs each one as its own, with evidence and reverse. They are not sent to the Platform Admin. He reviews later if someone reports a gap or asks for a correction. Only these still go to him: something only his account, sign-in or settings can do, spend beyond the plans, the frozen API, an irreversible deletion, or a privacy or security change.
+
+## 6. Data gaps: decide, do not ask (Platform Admin, 28 Dec 2026, 17:18 AEDT)
+"Again you asking me question regrading filling data gap? Ofcoursebitsna yes. Put that in your hourly mandate to cover and decide yourself in your houltlrly cohort"
+- Every COORD-S1 run decides anything that fills a data gap from a university's own document, logs it as its own decision, and never puts it on the Platform Admin's list.
+- The checks stay: own stored page, the four identity steps, locks, S1-Acceptance's independent check, governed routes only, and no refused action worked around.
+- General engine fixes are named by COORD-S1 (26 Dec, item 2), not sent to him.
+- Still his: a screen by name, the frozen website and Zoho API, an irreversible deletion, spend beyond the plans, a privacy or security change, and anything only his account can do.
