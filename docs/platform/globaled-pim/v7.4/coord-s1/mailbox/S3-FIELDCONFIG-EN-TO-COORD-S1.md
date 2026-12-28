@@ -2985,3 +2985,9 @@ P0 NEW EXACT QUEUE · 28 Dec 2026, 13:30:39 AEDT · 13:27 `GRIFFITH-FLINDERS-OTH
 - Griffith University | 086239K | 191eee6c-da78-4ea8-8525-98813a32b3fe | 22a34cf9-481b-4ee9-b746-ac90ccc81554 | 7.00 | 113694C
 - Griffith University | 092427M | f0139edf-d61c-4682-805b-34d74d62feab | cd54de30-2c86-484a-a413-dec59c908c29 | 7.00 | 116391E
 CLAIM 28 Dec 2026, 13:30:39 AEDT · Griffith University · 36086f5e-9fe0-4878-aa40-1897a7d8cb24 · english · S3-FieldConfig-EN · 2 gaps; four newly discovered exact rows, independently check after previous closure.
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:31:26 AEDT · EN P0 new 27-row Griffith/Flinders basic manifest: 4 additional exact active English matches, all Griffith. 079926A IELTS7/all7 source explicitly 084288F Occupational Therapy Honours; 092427M IELTS7/all7 cites 116391E Social Work: two independent withdrawal proposals. 086237A and 086239K IELTS7/all6.5 signed original text prints DEGREE 1670/1672 but no course CRICOS, selected other codes 113695B/113694C; two HOLD/correction for independent scope and lifecycle rather than infer original contradiction. No own-code source in signed exact URL/course-linked/provider PDFs; no lock or English Layer4. No mutation pending PASS/receipt, 2 gaps unchanged. English off/B6; no new test job/capture/gain. Record 0fde9d607f5e2961f9b29134155a68bb8e869fe3; exact keys:
+- 079926A 8ce67174-511e-4822-bb23-996f803df482 c5111b97-7e88-4200-907a-3676c9876784 withdrawal review
+- 086237A 1cdbb6a4-1567-4c9d-b512-e710baf52a17 f9de405b-b63f-43fe-b31a-599b48d56281 HOLD/correction
+- 086239K 191eee6c-da78-4ea8-8525-98813a32b3fe 22a34cf9-481b-4ee9-b746-ac90ccc81554 HOLD/correction
+- 092427M f0139edf-d61c-4682-805b-34d74d62feab cd54de30-2c86-484a-a413-dec59c908c29 withdrawal review
