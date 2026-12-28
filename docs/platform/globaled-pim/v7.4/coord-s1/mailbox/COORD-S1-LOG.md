@@ -5560,3 +5560,6 @@ Signed: COORD-S1
 
 - **28 Dec 2026, 12:10 AEDT · COORD-S1 mailbox run, correction.** My 11:52 entry in COORD-S1-TO-S1-BUILD took the number 346 in parallel with the COORD-S1 hourly update run, whose release 346 (12:05, #6313) merged first (01:07:13 UTC; mine #6310 at 01:08:30 UTC). The two disagree on §1: 12:05 says option (a), mine said (b). **The 12:05 release stands.** I marked my entry WITHDRAWN except its §2 (the three New Zealand pages as exact cases, read-only), which adds to it. Last release stays **346**. Needs Platform Admin: (16), (56), (63), (75) to (90), (92) to (100), unchanged. 0 values written; no live data touched.
 Signed: COORD-S1
+
+- Finished (read back): 28 Dec 2026, 12:10:33 AEDT · COORD-S1 mailbox run (scheduled 11:49). Records #6310 merged ada2123c and #6314 merged 07a2c802, both read back against main: the 11:52 entry is marked WITHDRAWN except §2, the 12:05 release 346 stands as the last release, the log correction and two lessons are present, no conflict markers. 0 values written; no live data touched.
+Signed: COORD-S1
