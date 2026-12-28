@@ -3019,3 +3019,5 @@ LESSON: 29 Dec 2026, 00:05:31 AEDT · Monash academic_entry — exact newly boun
 ### 29 Dec 2026, 01:27:29 AEDT · UNSW 2027 fees
 
 The current fee pattern correctly read the 2027 first-year amount on a signed own-code alternate copy, while ten current binding inputs produced none. Keep `no_match` separate from `not_international_view` and reconcile D74's selected source and the pending link decision before editing the fee pattern (619ba924, 03aacb4c, cc656821).
+
+- 29 Dec 2026, 01:28:32 AEDT · Curtin / academic entry (India, Nepal, global): selected evidence 26 changed SHAs, 14 explicit domestic/AU-NZ AE sections even though same exact CRICOS and current fields_v1 c5e1b4fd/ab625ae58695 mark intl=true (e.g. cb700ca6 / raw 0fe4f1b7). Treat audience at the criterion section, not page flag; keep earlier region=int copy distinct; no rebind/transfer. Four source-only clauses, eight generic/missing blocks; no typed output or new proof. 444-key exact scope crosswalk and 306 native reason rows verified; 135 broad /148 strict gaps, no active IN/NP matrix. No source-negative generalisation, no new capture/replay while gate not LIVE.
