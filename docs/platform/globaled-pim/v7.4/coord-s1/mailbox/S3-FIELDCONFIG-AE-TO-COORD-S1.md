@@ -3329,3 +3329,5 @@ CLOSED · Edith Cowan University · academic entry (India/Nepal/global) · 29 De
 CLAIM · University of Southern Queensland · academic entry India/Nepal/global · 29 Dec 2026, 09:01:51 AEDT · after ECU CLOSED · 37 broad gaps; current #2629 identity rescan with stored copies, typed gate #2632 not live; separate country evidence/overrides; no replay of unchanged pages.
 
 CLOSED · University of Southern Queensland · academic entry India/Nepal/global · 29 Dec 2026, 09:04:31 AEDT · 65 active; 37 broad/39 strict gaps, 65/65 country gaps each; 195 reasoned scopes. Read-only #2629 scan 264 URLs, 250 signed, 2 title hits old no-admission 070616K/093874B (existing registry holds), 111905B exact signed current prerequisite control. No proof for new admissible rows or route: #2632/B6 and Reader-JsonRows hold. Sheet A275:L279/G44 verified. Record e2c55d3136f62042ee5e6f3f154350ce7e8f6e4e; lesson 98a88c8f720f02a6edc5a7d43056a724d2f69a39. Next James Cook University.
+
+CLAIM · James Cook University · academic entry India/Nepal/global · 29 Dec 2026, 09:04:54 AEDT · after UniSQ CLOSED · 35 broad gaps; #2629 identity and fresh exact selected source only; no switch before B6.
