@@ -1075,3 +1075,36 @@ Approved 2027 calendar `36217f39` / `cf76e279` lists 23 teaching periods. [Curti
 | 121383G | `5dc7a55c-ceeb-40c1-bf06-be2016fd369c` | `ef324299-b406-4981-867e-3bc301886b5b` | Semester 1, Semester 2 | Named period without 2027 on same term line |
 | 121384F | `e0d4f9e1-da62-4f0d-8bb4-9f7c7a863f28` | `ad88dbb7-db3a-43b0-8bdb-f8126233f652` | Semester 1, Semester 2 | Named period without 2027 on same term line |
 | 121385E | `67978779-469d-48cc-aa59-bc34fad61c02` | `c5260a10-f368-413a-bf2f-88d1bf8c56d3` | Semester 1, Semester 2 | Named period without 2027 on same term line |
+
+### 28 Dec 2026, 22:57:39 AEDT · S3-FieldConfig · Curtin draft v45, explicit 2027 research offering
+
+Fresh signed text `02ecf7ee-80bc-45b4-93da-f98b3279e280` covered the six remaining text gaps, 6/6 same-hash on `ab625ae58695`. One selected page for 120915C printed only 120916B and said “No intakes available”; keep it excluded. 105741A (Semester 1) and 118283D (four named periods) still need explicit 2027 commencement scope. Three Perth research pages print separate 2026 and 2027 groups. For 0100025 the 2027 group states Research Term 2 alone, although 2026 lists both.
+
+Saved **draft v45** from the switched-on cumulative v43 (fees and intakes). The narrow branch recognises an exact single-campus Perth offering selector with the target year directly before its own research term(s); both dates come from the approved calendar `36217f39-8e2f-490b-9eac-2293e2299e12` / `cf76e279`. v44's unyearmarked box remains a separate hold under release 232 §2. The branch does not infer a month or extend to mixed-campus cases. It changes the shared year context only for this printed block.
+
+- Signed proof job `294e9a59-f08a-412b-ba9a-8685ea564bf5`: 23/23, build and evidence hashes match. The governed proof selector returns **38 ROW_VERIFIED dates across 20 active courses**. All typed quotes include 2027; Research Term 1 uses 1 January, Research Term 2 uses 1 July. 0100025 and 098149B each produce July alone.
+- Controls: 110823A produces no intake; the 120915C selected copy identifies only 120916B and produces no candidate; 118503H retains both 15 February and 19 July as FIELD_ALREADY_FILLED. Its A$41,112 first-year fee also remains. No non-intake output change across 22 exact bulk comparators and the unchanged control fee agrees with the preceding preview.
+- For independent qualification: compare v45 to current v43 on this signed manifest, including the date scope and the 20 exact course IDs below; activate only through the governed route if accepted. Keep v44's non-overlapping hold open. No production change, admission or capture. 365 active, **169 dated / 196 missing**. 37 new stored reads across the text and two previews, estimated US$0.0185.
+
+| CRICOS | Course ID | Bound copy | Verified candidate dates |
+|---|---|---|---|
+| 0100025 | `f3a3efd3-a19f-4195-a686-7aab898cde33` | `130ce35b-2a65-4da0-9d68-b1aa0017873a` | Research Term 2: 2027-07-01 |
+| 098149B | `36a41381-b167-4a06-9b75-adf6ea075ebc` | `2afac001-8d29-448b-9ead-7252ea3cbf33` | Research Term 2: 2027-07-01 |
+| 0100026 | `62d303af-39b0-4cee-89f9-8d0f27a32f60` | `39d44f94-8603-4c7a-a202-c49405bf7780` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 0100022 | `7320f6a1-b951-4d0c-b8c3-59a010effdd6` | `3b39cd8c-2748-47eb-a604-281622ec3f5a` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 072468A | `3012c62a-ea26-4957-a7a7-bed264715a7c` | `4234ba79-e2e0-4b6d-9348-74dfd7445fcf` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 0100028 | `69a29a33-c171-4872-a240-fc64ed09d7dc` | `45faeb26-c99a-4722-8f00-2def327d7128` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 087732M | `2c8926c5-d6cf-4f62-90e7-94640fb5f72c` | `559ff282-f95f-4c92-8530-d62626d32997` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 0100024 | `d950ff08-fee3-4bf9-9188-2a415049f7b6` | `575533bf-9846-4685-bc48-0d33b72fb1ee` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 107686J | `18596713-e1f6-484b-b8a7-f99e07d9be5d` | `6db001b2-d44b-4f04-a439-02ed4889ee93` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 061522B | `473206fe-1d05-4a56-bb77-bf37edd42d11` | `700795eb-2a95-4224-9770-49c588344380` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 074579M | `bbafd538-1971-44bb-b1e4-8877a5242388` | `78139ebe-677d-4e31-b8b7-684c3b18de10` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 061499G | `248cdc94-dfc0-4fbb-a10f-97fd042cd2ed` | `92030bd1-6f5c-468b-9854-660a1b93bf62` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 061531A | `7deb1b3d-5cb3-4aea-b48e-bf4ef7b89288` | `94b13c9d-20f0-4b24-a9c1-3edaf63d8c53` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 061538E | `95186542-ba15-40cb-8b1f-3eafc9a31a61` | `aeb9b7d7-0128-4365-9710-4d473786ebc8` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 061492C | `0e5549ea-3fef-41f4-a36c-ba1dbcd58d52` | `afb94bac-934d-4531-aaf7-f5d886f27758` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 0102163 | `ce93909e-8eec-4dbf-9a8c-1306eddfd673` | `b30edbb6-7458-48b6-9980-695a71e7148d` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 0100029 | `0c02c5e1-eb0d-484c-8c0a-e24c6367e784` | `c81eb610-cc54-42a8-8bf6-792e5ab64cfa` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 061518J | `562a8716-9c24-4f2f-abe3-d98935fbf0fc` | `d014ad60-e644-4ad8-9d64-6f9e00e20abb` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 065873B | `d4278cae-cda2-46e7-acae-f36caac5cb2e` | `e7cd5dd3-209d-489e-b004-1c1ce4880063` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+| 107671E | `7a3de62b-cb87-45f0-b7ba-3f78e1b023d5` | `f6d5300a-af1f-46f9-bf04-317e6735f2d1` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
