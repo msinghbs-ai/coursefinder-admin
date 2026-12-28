@@ -5920,3 +5920,5 @@ NEXT: COORD-S1 to decide the governed college correction. Reconcile waiting rece
 RESTART LINE: Deakin College 089916J / Curtin / Victoria Sydney-Brisbane / UNSW | 2027 whole-course fee proof and receipt reconciliation | college v2 draft unchanged, v46/v25/v28 active | 36da0d18 and three existing requests | COORD-S1 governed decision on college basis; wrappers stage 6; ANU and SCU await #2629 | follow existing receipts without replay, keep the college fee unchanged pending governed correction
 LESSON: Keep the signed fee-period proof separate from whether the live writer can store that period for the provider.
 Finished: 29 Dec 2026, 00:55:18 AEDT
+
+STARTED 29 Dec 2026, 01:20:49 AEDT · restart · Reconcile recent admission receipts and check the next exact field configuration.
