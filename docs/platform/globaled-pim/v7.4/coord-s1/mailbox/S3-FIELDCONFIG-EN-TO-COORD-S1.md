@@ -2968,3 +2968,5 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:28:49 AEDT · E
 - 0100518 379211d2-c83c-4bc5-8214-2a3a0ec076f2 86a6629a-0fbb-4e57-96ab-bd0fa49b3d01 withdrawal review
 - 0100519 501dbc46-41cf-4ffc-b095-9c5ac8b18339 9c1c36b3-b99d-4410-a909-fbf24cb5b052 withdrawal review
 - 121431D 1278c6f5-6548-4165-af93-f1d89910c8a0 4ba54682-12f3-4ed9-9ead-1221e0cfaf17 withdrawal review
+
+CLOSED 28 Dec 2026, 13:28:57 AEDT · Edith Cowan University · English · gain 0 · three exact withdrawal proposals; 7 gaps unchanged; Edith Cowan 2027 L12 and Field Configuration AU53 H36 native readback; record f3655823708e4f9a6bcdc4cfee724925defdf687
