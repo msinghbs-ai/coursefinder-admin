@@ -3089,3 +3089,6 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:04:54 AEDT · S
 111198B | b69a9f28-6f01-4349-8d6e-5c8bd1f05700 | 6fdc61ac-2787-4ac3-9fd6-66fc405386e1 | IELTS 5.50 {}
 Record 3e1e9af86ae1f0d0b11e2659fc6d192d9159fcd3; no mutation.
 CLOSED 28 Dec 2026, 15:04:58 AEDT · Southern Cross University · English · 26 reasoned gaps unchanged; 1 independent withdrawal proposal, no admission/gain. Sheet Southern Cross 2027 L12/AU53 H24 native value, metadata, neighbours PASS; not visually rendered.
+
+
+CLAIM 28 Dec 2026, 15:05:01 AEDT · La Trobe University · 4f86e09a-557c-4544-a0a3-3eb5dc8468a9 · english · S3-FieldConfig-EN · 17 reasoned gaps; newly posted basic manifests 5/4 exact EN distinct row delta, no replay.
