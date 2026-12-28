@@ -3241,3 +3241,5 @@ LESSON: Use effective provider-country rule resolution, not global alone; preser
 Finished: 29 Dec 2026, 03:59:19 AEDT
 
 STARTED 29 Dec 2026, 04:55:14 AEDT · restart · read latest mandates, restart and live academic entry gates; recheck held university and proceed in lane order, India/Nepal/global separate.
+
+RULE SET 29 Dec 2026, 05:01:04 AEDT · COORD-S1 04:35 release 385 §5 / 03:35 release 381 §2(b) · JCU 288→810 stop=Course Code; Newcastle 302→811 skip=Admission to our undergraduate degree programs usually requires successful completion of a senior secondary school (full 235-char sentence rejected 22023, governed validator max 120; exact 114-char prefix matches five stored pages job a4b2a7c7, skip_text_contains). Torrens 286→812 three exact domestic_marker phrases on bfcb4e66/a49f83c6; no audience widening. All rule IDs active, old IDs retired, effective value readback exact and parser decoded expected roles. No module or admission switched, #2632 held. CQU remains handed-on, 75/76 drafts unchanged; this is the explicit COORD scoped configuration decision, not a concurrent claim. Currency proposals next (no fee row edits).
