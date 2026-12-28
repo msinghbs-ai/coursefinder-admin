@@ -3402,3 +3402,5 @@ PROGRESS 28 Dec 2026, 23:57:59 AEDT · Charles Sturt · 18/18 current signed exa
 CLOSED 28 Dec 2026, 23:58:51 AEDT · Charles Sturt University · English · 21/67 scored, 46 exact gaps; 19 B6 source-pair controls including 18 new current signed stored texts, job 1e515f49 DONE. v7 older; 0 gain, switch or typed admission. Full ledger 383566a5efb5ea4fad5d92eaca96fda3c749a928 and native CSU L12/AU53 H30 values metadata neighbours PASS; lesson 34494526c4b171463f370f65f0bb430dc25173da. Next Sydney English 34 gaps (Victoria 35 just closed prior cycle).
 
 CLAIM 28 Dec 2026, 23:59:05 AEDT · The University of Sydney · English only, 34 live gaps per mandated FIELD-COVERAGE-ALL; inspect changed signed own-code source/typed route, preserve old gap/withdrawal holds.
+
+CLOSED 29 Dec 2026, 00:01:17 AEDT · The University of Sydney · English 605/639, 34 exact gaps reasoned; no new exact signed source delta since 15:04, no current module, B6/372 holds. University record 52bbde8398641e96bcb279cb289a2321fcda27bc, two native English note cells L106/H6 verified, lesson 7cee53248066d7295f82518b665c73bb6f8bae30. No new capture/read/AI/activation/admission. Next CQU 33 gaps.
