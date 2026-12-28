@@ -55,3 +55,18 @@ Sheet: ACAP entry J35:L103 + A106:L118, ACAP 2027 E6:L6/A112:C112, Field Configu
 26 Dec 2026, 17:06:32 AEDT · ACAP AE 27 active,15 broad/strict covered,12 gaps; 81 exact scope dispositions verified; native33 active unchanged,0 named/IN NP global matrix/pointer. No registered source, no new source/pin delta. Six exact international narrative B6, six exact award/source Layer4. Lesson: preserve APAC 5.8/7 vs GPA5.5 scale not printed, Certificate IV vs Diploma, and conditional work/life and police/placement progression separate. Canary passed; no B6 writer.
 Native digest [{"n":33,"digest":"73b7069953af3daf5c99fed5eb7c17af","named":0}]; matrix (IN/NP/null) []; mapping state [{"provider_id":"ac672bf2-086b-4d9f-8aa6-6f3057f58a51","module":"intakes","active_version":3,"updated_at":"2026-12-07 03:09:51.797771+00"}]. Native 16 all +17 international, intake v3 unchanged. No current evidence delta, prior retained/source reasons still hold.
 Sheet A119:L121, 36 cells, WRAP/TOP; main/index readback. No new reads, credits, mapping, test, receipt or admission. Next USQ Sydney.
+
+### 29 Dec 2026, 05:01:26 AEDT · English exact gap delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 05:01:26 AEDT · EN ACAP 21/27 scored, six exact reasons unchanged. New same-hash selected 099076F fields 95571436 on 511f62b6 SHA 2590f35e077669656b3a849867cb747f468d2f5240f208ea36758fff1b74eab2 yields no own code/IELTS; latest signed raw 59d1dac8 c769bd8e2940 prints provider code only, no entry clause. Three prior redirects and three 404, directory 34112d2e lists adjacent awards but not six. Current qualification controls were two typed positives, not five. B6 OFF; no new read/capture/replay/activation/admission. Lesson: a URL resembling a former award can resolve to a directory; only exact current own registration and clause qualify.
+
+| CRICOS | Course UUID | selected evidence / signed fields job | Reason (COORD/UniScout and B6 S1-Build) |
+|---|---|---|---|
+| 099076F | b4ff7eba-4878-4602-9590-da037b6a4b7d | 511f62b6-390f-4339-8c07-fec96aaedecf / 95571436-78df-4a86-99fd-45a0a6504b1a | Applied Psychology directory redirect / current selected no own code or score. |
+| 113891J | dd573445-7f08-484d-9463-497358a42bc7 | unbound / none | Old exact URL 404; current directory MBA not Professional Accounting. |
+| 113892H | 9dd7b76d-68f8-4a21-93dc-1f7a90b241e5 | ad3936bc-d392-4e1c-9711-dae406027aad / f1366ce2-44c6-4b13-98d7-05e919b9d26e | Management redirect, no code/IELTS. |
+| 113893G | 2998efa8-9531-4fa6-afff-09b18159c712 | 73dfe53b-5bc6-47e3-b326-48d7b43e0707 / f1366ce2-44c6-4b13-98d7-05e919b9d26e | Management redirect, no code/IELTS. |
+| 121339M | 41f609c8-ddc1-449e-8e2a-a4308c24dc3c | unbound / none | 404; directory bachelor 121341F not diploma. |
+| 121340G | 1cf112bd-978c-4c61-9b55-42893a75caf5 | unbound / none | 404; directory bachelor 121341F not associate degree. |
+
+No canonical mutations or spend; existing independent qualification boundary maintained.
