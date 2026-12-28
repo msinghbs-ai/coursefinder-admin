@@ -3309,3 +3309,5 @@ REVIEW 29 Dec 2026, 08:04:00 AEDT · UNE 096384G · prior Question8 shared-page 
 CLOSED 29 Dec 2026, 08:04:00 AEDT · University of New England · academic entry India/Nepal/global · gain 0 · blockers 141 strict gaps reasoned + five-row identity review. 130 active, 46 broad/47 strict gaps. Active ae rules 278/497 but module OFF; B6 selected-companion route held. Sheet A809:L811/G29 verified. No new test/capture/draft/activation/admission. Next AUCD.
 
 CLAIM 29 Dec 2026, 08:04:35 AEDT · Australian University College of Divinity · 11e427cd-da7a-4f6f-b18a-99426b4d3b25 · academic entry India/Nepal/global · S3-FieldConfig-AE
+
+CLOSED 29 Dec 2026, 08:05:26 AEDT · Australian University College of Divinity · AE India/Nepal/global · gain 0 · blockers 123 exact gap scopes all recorded. 41 active, 41 broad/strict gaps, 41 selected signed sources unchanged, native/matrix/module 0. B6 typed award and course/site applicability, independent saved-case/writer gate; not canary hold. Sheet A166:L168/G52 verified. No new job/capture/draft/activation/admit. Next ECU.
