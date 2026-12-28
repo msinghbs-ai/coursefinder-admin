@@ -3763,3 +3763,5 @@ CLOSED 29 Dec 2026, 09:02:10 AEDT · Adelaide · English · 469/499, 30 prior ga
 CLAIM 29 Dec 2026, 09:02:13 AEDT · Southern Cross University · f30cd2cd-01fc-458e-a061-b7aa5faa8a00 · English · two newly signed current fields exact-group comparison.
 
 CLOSED 29 Dec 2026, 09:03:24 AEDT · Southern Cross · English · 126/142, 16 prior reasons unchanged; signed 8f469a23 two raw headlines, 6 already-scored offering comparisons, named table and alternatives; existing B6 component-only hold, no admission. Record 2c8805ba544dd10a6cf0d7a32bd0ecf36e182664; L12/H24 [{"title":"Southern Cross 2027","value":true,"neighbours_and_metadata":true,"len":11340},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":10343}]. No new draft/test/switch/capture/credit/gain.
+
+CLAIM 29 Dec 2026, 09:04:37 AEDT · RMIT University (RMIT) · 8e1adb6c-e069-43db-9584-bd054255e702 · English · new S1-Acceptance 110994D wrong bound page and retained local-only source scope.
