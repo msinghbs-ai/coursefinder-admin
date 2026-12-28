@@ -2757,3 +2757,5 @@ CLOSED 28 Dec 2026, 13:02:35 AEDT · La Trobe · English · gain 0 · 28 Dec 202
 CLAIM 28 Dec 2026, 13:02:39 AEDT · Monash · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · english · S3-FieldConfig-EN · new 12:58 governed withdrawal receipts 466405–466412; reconcile active gap reason only.
 
 CLOSED 28 Dec 2026, 13:02:53 AEDT · Monash · English · gain 0 · 28 Dec 2026, 13:02:39 AEDT · EN governed withdrawal readback: S1-Acceptance 12:40 PASS, S1-UniAdmit 12:58 receipts 466405–466412 across eight exact rows, live confirmed withdrawn 079581K 40f9fdf3, 079581K 6bad3de3. New active reasoned blanks 079581K: other registration's retained source; own GOLD2 English group not proved. 515/530 scored, 14→15 gaps. No replay, no EN write/admission gain. English off/B6. S1-UniAdmit reports feed checks; EN canonical readback only. · Monash 2027 J16; Field Configuration AU53 H7 native exact readback, record dd936fcc.
+
+CLAIM 28 Dec 2026, 13:04:16 AEDT · Alphacrucis · cb666a5e-3874-45b9-9e77-588cd9f750ab · english · S3-FieldConfig-EN · new 12:58 governed withdrawal receipts 466405–466412; reconcile active gap reason only.
