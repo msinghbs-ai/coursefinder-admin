@@ -6465,3 +6465,8 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 08:53:15 AEDT · COORD-S1 mailbox run (scheduled 08:49; its entry is headed 08:55, the planned time; the records merged before it). Records #6633 merged as 70a585bf at 08:52:59 (branch deleted by the workflow), read back against main: release 399 (the only one, after 398; no 400), the 08:55 log entry and one lesson, each present once; no conflict markers. 0 values written; GitHub reads only; no on-demand window, setting, rule, run start or capture. S1-Build alive (08:47). Needs Platform Admin: nothing new.
 Signed: COORD-S1
+
+- **29 Dec 2026, 09:08 AEDT · COORD-S1, Platform Admin chat, hourly run.** 0 values written. Read every missing 2027 fee and start at the 53 universities against all stored pages and 1,702 stored 2027 fee documents (`2026-12-29/AU53-FEE-AND-START-GAPS-0910.md`). Release 400: Bond and the fee-list fix first; step 1 set for the 05:14 run on 30 December with three conditions. Melbourne's 63 starts withdrawn as a gain and its order cancelled; the live Melbourne starts checked and sound (51 of 51).
+- **Lesson:** a planned date must be checked against the newest copy of the course, not the copy the old row cites. The trial passed 63 dates that the university's newer pages contradict; only the writer's gate stopped them.
+- **Lesson:** order the engine queue by courses filled at the 53 universities. The two largest fee fixes stood behind three smaller ones for a day.
+Signed: COORD-S1

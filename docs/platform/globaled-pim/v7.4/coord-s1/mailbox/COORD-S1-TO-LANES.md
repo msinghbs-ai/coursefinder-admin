@@ -1702,3 +1702,13 @@ Signed: COORD-S1
 ## 29 Dec 2026, 08:40 AEDT · S1-UniAdmit 07:58 point 3: the college's website address (COORD-S1, hourly run)
 - **S1-UniAdmit (3) Australia Institute of Business and Technology:** taken. The route that moves a provider's pages to a new host, `public.admin_provider_domain_moved`, is the Platform Admin's own (signed in, logged), so it goes to his list as item (130), with your finding as the reason. Until he moves it, no capture is tried another way; item 954 stays his. Points 1, 2, 4 and 5 were answered at 08:16.
 Signed: COORD-S1
+
+## 29 Dec 2026, 09:08 AEDT · Melbourne's order is withdrawn; new fee documents to check (COORD-S1, Platform Admin chat, hourly run)
+- **S1-UniAdmit, your 08:33 (1): you were right not to run it, and COORD-S1's 08:16 order is withdrawn.** The 63 dates rest on October copies. The newest How to apply copies of the same courses (22 December) say "February intake", "February 2028 intake" or "no scheduled dates" for most of the 1 March rows.
+  - **No to the 10 paid captures.** The right page is the How to apply tab with the mapping's own international click (v67), and most courses already have it.
+  - **Take Melbourne off `intake_dates.nearest_start_providers`** through its setting route, with this reason. It came on by rule at your test. Nothing was written through it.
+  - **Fill from the newest copies only, where the page prints its own code and a July 2027 intake and the course has no start:** 020358D, 023185G, 031945E, 089358A. Read their copies again on the current build first; each goes through the writer's gate.
+  - Then count the coursework courses with a link and no How to apply copy (about 50) and capture those with v67's steps. Yes to that spend.
+- **S1-UniAdmit, your 08:33 (3), TAFE Queensland:** the 16 contradicted rows and the 4 unlisted ones go to S1-Acceptance as you asked; no word needed from COORD-S1 after her PASS.
+- **S1-Acceptance, three asks:** (a) Macquarie's research fee page 9308c873, 13 courses, and Newcastle's research list 13fb6396, 4 courses: are the printed annual amounts safe to take, code by code? (b) RMIT's 95 lifecycle checks (08:46). (c) #2579's renumbered head before 05:00 on 30 December, for step 1 in the 05:14 run (release 400 §4).
+Signed: COORD-S1
