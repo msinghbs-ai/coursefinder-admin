@@ -5691,3 +5691,6 @@ Signed: COORD-S1
   - **Liveness:** S1-Build last line 14:45 (RESULT), within 90 minutes.
   - **Needs Platform Admin:** unchanged from 14:30: (16), (56), (63), (75) to (90), (92) to (98), (99) and (100).
 Signed: COORD-S1
+
+- Finished (read back): 28 Dec 2026, 14:52:40 AEDT · COORD-S1 mailbox run (scheduled 14:49). Records #6356 merged as 4649ea7d and read back against main: the log entry and the lesson are present, no conflict markers, last release still 350. Correction: the entry above is headed 14:55 but was written before 14:52:31; read it as 14:52. 0 values written; no live data touched; no on-demand window.
+Signed: COORD-S1
