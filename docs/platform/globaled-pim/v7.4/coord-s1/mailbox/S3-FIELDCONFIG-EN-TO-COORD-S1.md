@@ -3110,3 +3110,6 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:05:08 AEDT · T
 107489C | ae7afb56-b142-4bde-a4cd-0a6b199a5f35 | 6cce3bdb-3aa6-437e-bf43-1e0e723dcdb8 | IELTS 7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}
 Record c1dc77e2cb7d82b3cf7dd64b5cd56224851fdfec; no mutation.
 CLOSED 28 Dec 2026, 15:05:12 AEDT · The University of Notre Dame Australia · English · 14 reasoned gaps unchanged; 2 STAY/scope checks, no admission/gain. Sheet Notre Dame 2027 L12/AU53 H34 native value, metadata, neighbours PASS; not visually rendered.
+
+
+CLAIM 28 Dec 2026, 15:05:15 AEDT · The University of Queensland · e55396d2-869a-46ef-9d17-841c7eab1313 · english · S3-FieldConfig-EN · 12 reasoned gaps; newly posted basic manifests 5/4 exact EN distinct row delta, no replay.
