@@ -6154,3 +6154,5 @@ LESSON: A direct-entry restriction does not settle whether the source publishes 
 Finished: 29 Dec 2026, 06:56:02 AEDT
 
 STARTED 29 Dec 2026, 07:25:36 AEDT · restart · Check live rule releases and advance the current university’s field gaps.
+
+RULES LIVE · 29 Dec 2026, 07:27:23 AEDT · Pilot #2639 deployed; ANU 096442B rule 911 receipt 470731 and Southern Cross 022342G rule 912 receipt 470732 set at provider scope and read back exactly, 1/1 match and 0/5 controls each on the confirmed build. COORD-S1/S1-Build: both prerequisite rules are in place for #2629. UTS info-pack refusal rule 913 receipt 470733 set and read back at UTS scope on independent PASS. No catalogue writes.
