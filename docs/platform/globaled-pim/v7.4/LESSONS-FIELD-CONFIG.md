@@ -2971,3 +2971,10 @@ LESSON: 29 Dec 2026, 00:05:31 AEDT · Monash academic_entry — exact newly boun
 
 - 29 Dec 2026, 00:35 AEDT · COORD-S1 · A sentence-by-sentence check that passes a course description is not the same as a description. Before a bulk description write, read every passing text once for three kinds the proofs let through: a number broken by a space ("1. 7 year"), a pointer line ("See…", "please contact…", "see the School website"), and marketing that names nothing about the course ("Why not study a double degree at…"). An acceptance sweep can miss one (UNSW 000995G); a plain word search over the full texts found it in a minute.
 - 29 Dec 2026, 00:35 AEDT · COORD-S1 · The proofs function cannot be run over a whole country at once (it times out on the identity check); call it one university at a time. And `DUPLICATE_TEXT` holds a shared generic text only inside the same call, so the held courses are not "refused for good": a later call would write the same text again.
+
+### 29 Dec 2026, 00:41:27 AEDT · S3-FieldConfig reader and register verification
+
+- Curtin intakes, 4421e3e6 / 7a461f7e. A passed aggregate can contain unproved sample rows. Read the exact comparator copy, requalify the identical saved mapping and verify every verdict before switch-on.
+- UNSW intakes, 0c003b8d. A formal per-module requalification restores an unchanged active reader. Verify the live run gate and count later canonical receipts separately.
+- Sydney audience, 6b46f051 / receipt 469407. A bare audience word can describe one mode. Keep the denial attached to its explicit eligibility section and reject the automated negative when the same page prints an affirmative.
+- Victoria Sydney/Brisbane fees, 5377ee0d / activation 469338. Verify both the 2027 fee history and the primary tuition selection. For 092820B the former contains A$19,500 per semester and the latter still selects the registered whole-course total.
