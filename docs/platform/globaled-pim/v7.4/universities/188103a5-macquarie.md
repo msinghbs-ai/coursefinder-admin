@@ -1032,3 +1032,5 @@ Current exact gap manifest (same 84 original UUIDs; signed fields SHA matches se
 | 099617D | 477aaa05-92c9-44a7-89ca-ad6507eeeb47 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
 
 Sheet note pending readback.
+
+Sheet 28 Dec 2026, 22:52:32 AEDT: Macquarie 2027 L12 and Field Configuration AU53 H10 appended, both value/target metadata/adjacent ranges readback matched, WRAP preserved; native appearance not visually inspected. Lesson appended to English note and lessons.
