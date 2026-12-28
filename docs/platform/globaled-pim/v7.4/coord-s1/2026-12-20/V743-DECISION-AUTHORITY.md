@@ -434,3 +434,9 @@ Signed: COORD-S1
 - **La Trobe exit-only awards:** not offered directly, one decision for the class.
 - **Audience check before a fee or a start is written** (release 346 §1); **provider types in the proof gate become a setting** (346 §2).
 Signed: COORD-S1
+
+## Decided by COORD-S1 (28 Dec 2026, 12:30 AEDT)
+- **13 superseded registrations held** (`stale_twin_hold`, receipts 466190 to 466202; S1-Acceptance PASS 28 Dec 11:31 (4)). Where the newest copy prints no code, an older own copy printing only the new code is enough for a hold, never for an archive.
+- **#2629 identity fails closed** (release 347): matched, contradiction or ambiguity, or no proof; an empty identity is never matched; no scalar fallback.
+- **Golden fee specimens (Curtin, Griffith):** requalified by S3-FieldConfig under Q15 and checked by S1-Acceptance before any fee write there, withdrawals included.
+Signed: COORD-S1
