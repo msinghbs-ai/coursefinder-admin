@@ -2970,3 +2970,5 @@ LESSON: Recognition of Nepal HSEC is not a numerical course requirement; preserv
 Finished: 28 Dec 2026, 18:54:00 AEDT
 
 STARTED 28 Dec 2026, 19:48:36 AEDT · restart · Refresh mandate and COORD decisions, check exact changed academic-entry scopes and continue highest-priority source-first university; India, Nepal and global separate.
+
+CLAIM 28 Dec 2026, 19:51:07 AEDT · Deakin University (Deakin) · c5c5d225-3d4c-4e41-8275-78eddd261073 · academic entry India/Nepal/global · S3-FieldConfig-AE · COORD 18:53/19:30 release 361 §3 stored page-scope check first; no capture or admission.
