@@ -3416,3 +3416,5 @@ NEXT: Adelaide University, English—30 current gaps; read native register befor
 RESTART LINE: Central Queensland University | English | C6 drafts 77/78 wording PASS, unactivated; EN OFF; CSU older v7 | 3e42feef 7/7 DONE; 1e515f49 18/18 DONE | shared Sheets read quota; B6/354 §1 runs 2/3 → 357 §1 Federation first, exact C6 selected-group proof/independent qualification; CSU L4 a0d8a23b/85ff4ad1 | next Adelaide University 30 gaps, read Sheet then claim; recheck live rollout and changed evidence only
 LESSON: A current signed own-code course page plus central level/programme policy makes an exact source pair, not a typed English admission; retain named components, explicit alternatives and higher exceptions, and require independent C6 proof before switching on.
 Finished: 29 Dec 2026, 00:07:07 AEDT
+
+STARTED 29 Dec 2026, 00:45:44 AEDT · restart · English-only: fresh mandates, current cohort and source proof review; resume from latest persisted restart line.
