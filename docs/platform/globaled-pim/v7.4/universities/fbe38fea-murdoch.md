@@ -295,3 +295,14 @@ Exact active retained row/score and original evidence:
 096792B | 86e7fd14-64ed-4863-a5b3-807fd6fd7699 | 29655324-e3cc-426d-8628-9e243f7e3771 | IELTS 6.00 {"reading":6,"writing":6,"speaking":6,"listening":6}
 ```
 All original signed page-text results hash match and nontruncated. Bounded search counts do not prove universal absence. No typed English route, no source credit or canonical change.
+
+### 28 Dec 2026, 16:56:52 AEDT · Fees draft v34 and one held golden specimen
+
+Live coverage before and after the previews is 192 active courses, with 62 fee, 21 link and 39 intake gaps. Fees v24 are active on an older build. Intakes v33 are current. Draft v34 inherits v33 and keeps the course-page fee period as `first_year` with the provider-specific label pattern `first[[:space:]]+year[[:space:]]+fee[[:space:]]+\(international\)`. Active provider rule 297 permits that period. Draft save passed schema validation.
+
+Golden specimen `479ca8d6-5489-49a7-901f-eebc4d3a09b4` remains held on `f23671a9-e116-495c-ab8b-5eac8b760148`. Newer same-URL signed copy `ee28f29a-228b-4d62-9fce-69345a5a8ec7`, SHA-256 `389029d35a0d2575db1d552c148353cfc661a68c90a848af903c8d2522ba09d8`, prints B1393 / 103899F and 2027 international first-year A$44,040. Same amount as the control. Murdoch's own fee rules agree on the amount. [Course page](https://www.murdoch.edu.au/course/undergraduate/b1393) · [Official fee rules](https://cdn.murdoch.edu.au/mu-docs/default-source/published_published_files/Fee-Rules.pdf)
+
+- Baseline `962414a7-1ee1-4f98-a69a-b48552900314` returned `period=year` and `basis_proved=false`.
+- Draft jobs `c3a9809e-e37e-41cf-85f2-5c0aea29eee1` and `831f278e-6261-4729-80a4-72b601266415` read 8/8 stored pages each. Manifest requested `c769bd8e2940`; signed items report `ab625ae58695`. SHA matches 8/8 in the final test.
+- Five positives retain 2027 international amounts and exact registration: 103899F A$44,040, 0101800 A$37,800, 084943B A$36,720, 002985D A$44,040, 102593K A$20,400. Negative 103445C stays blank. M1274 conflict reads only 057228J at A$40,800, so 096792B is excluded. Sibling 0101258 stays A$39,600 and its intake output is unchanged. All seven fee outputs use `first_year`, pass audience, year, quote and allowed-period checks, and still report `basis_proved=false`.
+- **HOLD.** Independent qualification needs to resolve the first-year proof and verify the reported build before refreshing the specimen or writing. Website v3 and Zoho v3 still show 096792B A$38,940 and 102199J A$42,250, both 2026. Both show B1393 at A$44,040 for 2027 with the existing indicative annual label. No refresh, activation, withdrawal, admission or receipt. 17 stored reads, zero capture credits, zero AI, estimated US$0.0085 reader compute.
