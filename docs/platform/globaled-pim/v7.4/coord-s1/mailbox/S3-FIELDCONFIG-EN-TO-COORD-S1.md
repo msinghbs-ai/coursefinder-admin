@@ -3485,3 +3485,5 @@ NEXT: Southern Cross University (16 English gaps); then UNE, SAE, following refr
 RESTART LINE: Charles Darwin University | English | no eligible new draft / OFF | b072b0a4 signed text 7721147f partner-only, 16 exact reasons; 84 reasons across RMIT/ANU/La Trobe/Alphacrucis/CDU | B6/354 §1 runs 2/3 → 357 §1 Federation first/C6 independent qualification; CSU v7 older, no new LIVE through COORD 02:05 | next Southern Cross University (16), read Sheet then claim, refresh LIVE and changed exact source/receipt only
 LESSON: Partner-only entry and mobility agreements are applicability conditions, not IELTS scores; a fresh shared read of another registration or domestic view cannot restore a previously withdrawn or missing score.
 Finished: 29 Dec 2026, 02:05:11 AEDT
+
+STARTED 29 Dec 2026, 02:54:40 AEDT · restart · English-only: re-read mandates, live coverage, and changed signed scope/receipt evidence from the persisted next university.
