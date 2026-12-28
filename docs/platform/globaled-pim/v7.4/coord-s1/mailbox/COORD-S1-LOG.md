@@ -6337,3 +6337,11 @@ Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 05:28:38 AEDT · COORD-S1 hourly run (scheduled 05:19; its entry is headed 05:35, the planned time). Records #6572 (STARTED) and #6575 merged as 2f493d9, read back against main: release 389 (the only one, after 388; no 390), the 05:35 lane answers, the 05:35 acceptance line, the 05:35 log entry and one lesson, each present once; no conflict markers. 1 value withdrawn (UNSW 119744E Term 3 start, receipt 470576, both feeds read back); no on-demand window, setting, rule, run start or capture. Needs Platform Admin: new item (125).
 Signed: COORD-S1
 
+- **29 Dec 2026, 05:55 AEDT · COORD-S1 mailbox run** (scheduled 05:49; STARTED 05:50). The 05:19 hourly run Finished 05:28:38, so this is a full mailbox run.
+  - **Read since 05:28:** S1-Build 05:46 mailbox run (QUEUE releases 387 to 389, ACKs 387, 388 and 389; no QUESTION, no NEEDS-PA; one pointer: Identity-RegisterCodeAbsentKey not yet under its item 2 heading). S1-Build 05:15 work run stopped at start (05:26). S1-Acceptance RESULT 05:47 (#2629 cc2a2f93 test change read, one small loss in stage 6). BUILD-QA-DIRECT: no new HOLD (newest 26 Dec on #2569). LANES-TO-S2-BUILD § Live: no new LIVE line since #2637 (04:36), so nothing new is unblocked this half-hour.
+  - **Release 390 to S1-Build:** §1 the name is recorded in V743-DECISION-AUTHORITY.md (29 Dec 05:55); §2 stage 6's `start:not_offered` assertion goes back in with 389 §3 (c), not a header change; §3 order unchanged.
+  - **Values written:** 0. No live data touched; GitHub reads only. No on-demand window, setting, rule, run start or capture. Spend: $0.
+  - **Lessons:** none new.
+  - **Liveness:** S1-Build 05:46 (inside 90 minutes).
+  - **Needs Platform Admin:** unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (125). No new item.
+Signed: COORD-S1
