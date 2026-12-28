@@ -5671,3 +5671,6 @@ Signed: COORD-S1
     - (99) still open: ratify the 72 New Zealand fees withdrawn at 09:24, or COORD-S1 reverses them by receipt (465662 to 465733).
     - (100) still open: the name Reader-AudienceOutcome.
 Signed: COORD-S1
+
+- Finished (read back): 28 Dec 2026, 14:26:35 AEDT · COORD-S1 hourly run (scheduled 14:19). Records #6349 (STARTED) and #6350 merged as 4fa973fe and read back against main. Present: the 14:30 log entry, the 14:30 lane answers, the 14:30 note to S1-Acceptance and two lessons. No conflict markers; the last release is still 350. 0 values written; no live data touched; no on-demand window.
+Signed: COORD-S1
