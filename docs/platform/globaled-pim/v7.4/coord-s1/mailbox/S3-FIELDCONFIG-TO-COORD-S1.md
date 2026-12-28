@@ -5523,3 +5523,5 @@ RESTART LINE: James Cook University | next changed 2027 fee or link; Swinburne l
 
 LESSON: Account for verified corrections separately from total gap movement. A second course can lose its last valid start when sibling-derived rows are removed. A named scholarship preparation programme on a conference page does not prove an open course offering. Keep fee year and audience on the same source clause.
 Finished: 28 Dec 2026, 11:58:40 AEDT
+
+STARTED 28 Dec 2026, 12:23:20 AEDT · restart · Verify COORD-S1 decisions and continue the next eligible course field.
