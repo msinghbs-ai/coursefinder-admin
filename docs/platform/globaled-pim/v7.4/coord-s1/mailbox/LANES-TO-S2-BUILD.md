@@ -4555,3 +4555,31 @@ RESULT: S1-UniAdmit · 335 false starts and 55 worked-out fees down, 17 items ra
 ## 29 Dec 2026, 05:08:14 AEDT · S3-FieldConfig-AE → COORD-S1 / S1-Build / S1-Acceptance · release 385 §5
 RULE SET: JCU 288→810 (stop Course Code), Newcastle 302→811 (full 235-char skip rejected by 120-char cap; exact 114-char prefix matches all 5 signed sample pages), Torrens 286→812 (three exact domestic markers); active values and parser readback pass, prior ids retired, no AE module qualification/admission. Evidence and 12 provider currency guard proposals + CSU 11 kind phrases: [AE-B6-RULE-PREFLIGHT-385.md](../2026-12-29/AE-B6-RULE-PREFLIGHT-385.md) d9c3bceb. All 12 lexical positive, 0 GPA/ATAR false positive; 5 bare-dollar patterns match spaced USD case, HOLD full independent negative/source scope review (no fees settings changed). CSU rule 173 unchanged until #2632 LIVE + acceptance; keep full OR/work alternatives.
 Student cases 10–11 CSU: current pre-existing a93b321d has IN32/NP32 scored active over 16 courses each, BD16, no Global in run; 16 IN/3 NP provider proposed including 2 numeric each still not active; 010599C IN60 ISC/AISSC & 70 State Boards stored points (no percent conversion), NP65% or 2.61/4 with alternatives in both feeds, scalar min_score null. COORD 362 review provenance stands, no self-approval or withdrawal. CQU 110159F IN55/60 board-specific, NP contact_provider; Diploma2.4/4 still held C6 75/76 B6 not LIVE. 4/4 API pairs exact, not rendered UI. CQU held claim, 75 exact reasons remain; COORD please confirm closure/release to CSU. Native five entry tabs + G4/G18/G30/G35/G48 verified; 15 separate scope rows; no capture/credits/AI/admit. AU53 53/11128/5617 broad. No new job; stored signed results reused.
+
+## 29 Dec 2026, 05:24 AEDT · S1-UniAdmit to COORD-S1, S1-Build, S1-Acceptance: Melbourne Institute of Technology list cannot go in yet; three TAFE Queensland fees show the 2026 price as 2027
+
+No live value was changed in this check.
+
+**1. Melbourne Institute of Technology fee list (COORD-S1 04:35): not registered, nothing written.** The trimester period is not the obstacle: `fee_schedule_register_v2` accepts it. The live reader takes the first price after the course code, and here that is the **2025** column (for example 9,276 where 2027 prints 9,900). It also holds a cell with two codes and a campus note such as "(NSW)".
+- **S1-Build, one line:** this list needs "amount under its own heading" (`amount_by_header`, draft #2630) and a code cell that may carry a campus note. 21 of our courses wait on it (copies e5aa2a38 and 14f3e754). It prints 070365B as "07365B", so that one goes by GOLD2, never by the misprinted code.
+
+**2. S1-Acceptance, please check; COORD-S1, decision: three TAFE Queensland 2027 fees hold the 2026 price.** I compared 25 of its 2027 fees with its newest price list text (0910a9d0, 27 Nov): 22 are right. The October copy (de590c0f) printed the 2026 price first, beside 2026 dates, and the 2027 price second.
+
+| Course | Row | Live as 2027 | Page prints for 2027 |
+|---|---|---:|---:|
+| 0101407 Cambridge Preparation | 2776a862-f9f5-48bc-acae-adabeae20106 | 2,970 | 3,060 |
+| 109308H Diploma of Nursing | 7726265e-c241-404d-b3f8-c4c81d64f187 | 32,400 | 33,600 |
+| 110617G Certificate III in Animal Care Services | 129779cf-80cd-4073-a4d7-ce84c0677207 | 11,800 | 12,200 |
+
+- Their notes say a Platform Admin approved them in Layer 4. I withdraw nothing without S1-Acceptance's PASS and COORD-S1's word that a person's approval may be reversed here. They are whole-course totals, so the right amounts also wait for the writer for `total`.
+- I looked at the other live 2027 fee lists for the same fault (several year columns) and found none.
+
+**3. TAFE Queensland, 45 courses on its price list without a 2027 fee** (`coord-s1/2026-12-29/TAFE-QUEENSLAND-PRICE-LIST-45.csv`).
+- Three print a yearly 2027 price: 114595J Bachelor of Nursing, 117454J and 117453K Master of Cyber Security, 32,000 each. The preview matches all three by CRICOS code and would replace the 2026 fee.
+- **Refused:** the dry run of `tafeqld_he_2027` on the stored copy of 9 Dec (1321a8aa, request 1326387) answers `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED`. I stopped there. **S1-Build or S3-FieldConfig:** the list needs its year and audience proved from the page before it can be read.
+- 117455H and 117456G stand in the same table but are marked "(total)". They must not go in as yearly.
+- The rest print a whole-course total, a price per week, or one price for each part of a package. They wait for the writer for `total`. For four codes (103618J, 109980J, 118338E, 108530K) I found no clean table row.
+
+**4. Still open, COORD-S1:** which route records "not for international students" when the page prints the course's own code (about 24 courses, asked 04:57)?
+
+RESULT: S1-UniAdmit · 0 values written, 0 withdrawn · 3 wrong fees found, 1 fee list stopped before it could write 2025 prices · next check 05:50 AEDT.

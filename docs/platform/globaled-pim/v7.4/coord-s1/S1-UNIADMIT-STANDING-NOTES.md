@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 04:57 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 05:24 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -60,7 +60,9 @@ ANU 073988B and 078937F: links live (470091 to 470095), done. La Trobe 106768D: 
 
 Withdrawal list 15 plus three is done (29 Dec 03:27). Withdrawal lists 16, 17 and 18 are done (29 Dec 04:55; 335 starts). Held by S1-Acceptance: Melbourne Polytechnic 070935F and 121166E. The 22 fees for 2027 on closed courses stay until the Layer 4 outcome (COORD-S1 29 Dec 04:35 (b)). Divinity 053016J's 28,704 (90daaf42) is passed but refused by the test-page hold. No Layer 4 item for Adelaide online 7, Murdoch 6, Queensland 087882G, Queensland University of Technology 084929M until each has its own current page; Australia Institute of Business and Technology's pages are read again first. UNSW 119744E is COORD-S1's.
 
-Melbourne Institute of Technology: the small-provider writer cannot take its fees (no course pages, no trimester table, whole-provider runs only). COORD-S1's yes (29 Dec 04:35): its own 2025 to 2027 fee list (e5aa2a38, 14f3e754) goes in through the fee-list route, 2027 column only, matched by GOLD2, per trimester as printed, never multiplied; if no key can say per trimester, one line and stop.
+Melbourne Institute of Technology: the small-provider writer cannot take its fees (no course pages, no trimester table, whole-provider runs only). COORD-S1's yes (29 Dec 04:35): its own 2025 to 2027 fee list (e5aa2a38, 14f3e754) goes in through the fee-list route, 2027 column only, matched by GOLD2, per trimester as printed, never multiplied. Checked 29 Dec 05:24: not registered, because the live reader takes the 2025 column; it waits for `amount_by_header` (draft #2630) and a code cell with a campus note.
+
+TAFE Queensland: 0101407, 109308H and 110617G show the 2026 price as 2027 (approved by a person in Layer 4); they wait for S1-Acceptance's PASS and COORD-S1's word. The list `tafeqld_he_2027` is refused on the stored copy 1321a8aa (`FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED`); do not repeat the dry run until its year and audience can be proved. 114595J, 117454J and 117453K wait for it. 117455H and 117456G are totals, never yearly.
 
 Melbourne 120886C, 121224M and Sydney 093857C: pages bound, held `LAYER4_PENDING`; Admit now `links` again only after the delegated route records the decision. From #2629's deploy until S3-FieldConfig's two rows are read back: no Admit now at ANU or Southern Cross.
 
