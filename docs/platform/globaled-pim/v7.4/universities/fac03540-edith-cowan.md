@@ -172,3 +172,8 @@ Native digest 266 / 48443ba24928c478ca8e173e826b1467; 202 all + 4 international 
 | 0100518 | 379211d2-c83c-4bc5-8214-2a3a0ec076f2 | 86a6629a-0fbb-4e57-96ab-bd0fa49b3d01 / 55a468fd967f07620a633874f7daa9ad37f99a5ef12458e895131c6d3ce9f324 / e0ca23de-f75d-4e13-9910-887830c7d793 | 117518J | 3f729e56-d5b3-4dd9-9013-de76e5498b20 |
 | 0100519 | 501dbc46-41cf-4ffc-b095-9c5ac8b18339 | 9c1c36b3-b99d-4410-a909-fbf24cb5b052 / 2b888beefb2d22f1133dc3abf1860202e3fda992ae69c15f317faff7df2cb268 / e0ca23de-f75d-4e13-9910-887830c7d793 | 115038H | bfcca4fe-019c-497b-90c7-38b517ba3193 |
 | 121431D | 1278c6f5-6548-4165-af93-f1d89910c8a0 | 4ba54682-12f3-4ed9-9ead-1221e0cfaf17 / fc83819eaa81faf4da47f6eca6f1b04796662c28721c30a0685683aec1d3e88a / e0ca23de-f75d-4e13-9910-887830c7d793 | 107636H | 7209d45d-e258-4ff8-8318-4a1e2f7c698a |
+
+
+### EN governed receipt reconciliation (read-only)
+28 Dec 2026, 14:07:56 AEDT · EN governed receipt reconciliation: 165/172 → 162/172 scored, 7→10 gaps. 3 exact EN rows withdrawn by S1-UniAdmit after independent 13:53 PASS; 3 new reasoned blanks: 0100518, 0100519, 121431D (other-registration evidence; applicable own GOLD2 not proved). Receipts 466562, 466563, 466564. Existing reason ledger preserved; no EN writer/switch/gain. B6 held. Exact rows and lifecycle readback 5db084ba.
+Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet Edith Cowan 2027 L12 / Field Configuration AU53 H36 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
