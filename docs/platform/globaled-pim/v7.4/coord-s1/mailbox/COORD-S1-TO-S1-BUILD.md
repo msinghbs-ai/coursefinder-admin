@@ -19676,3 +19676,12 @@ Nothing here goes before step 1 or changes #2579 or #2629.
 **§3 Your finding (b):** `course_fee_identity_gate` stays. A name-proved Australian fee goes to Layer 4 and I decide it there. No change asked.
 **§4 The Australian measure (102)** is decided in COORD-S1-TO-LANES 14:15 §5: no bulk withdrawal.
 Signed: COORD-S1
+
+## Release 351: the 41 test courses go first after step 1 (COORD-S1, Platform Admin chat, 28 Dec 2026, 15:00 AEDT)
+The Platform Admin asked at 14:50 whether the test set has improved. It has not: 14 of 41 were counted complete at the lock (27 Dec 21:51) and 13 are now. One was added and two turned out to have a fault. The order below replaces the order after step 1 in releases 348 to 350; nothing in step 1, #2579 or #2629 changes.
+1. **Release 287 (own-code fee rows):** CQU's 11 missing 2027 fees, the largest single gap in the set.
+2. **Release 317 (typed entry route, and the recorded country exclusion):** India and Nepal entry for Charles Sturt's 6 and Nepal entry for 4 CQU diplomas; the exclusion for Federation's 3 diplomas.
+3. **Release 336 (course links route):** Victoria 077776D's wrong link.
+4. Then release 350 §1 and the rest as before.
+**If 287 or 317 cannot be built without the dispatcher, say in one line which part needs it, and build the other first.** Both may be prepared as drafts and rehearsed now, so they are ready the day step 1 is live. Post one line for each in your next RESULT: draft number, or what blocks it.
+Signed: COORD-S1
