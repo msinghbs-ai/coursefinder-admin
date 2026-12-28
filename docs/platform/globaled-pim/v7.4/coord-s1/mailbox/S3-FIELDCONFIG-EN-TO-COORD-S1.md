@@ -3394,3 +3394,5 @@ Finished: 28 Dec 2026, 23:13:55 AEDT
 
 
 STARTED 28 Dec 2026, 23:51:25 AEDT · restart · English-only current mandate and live coverage review; resume last recorded university and prove or record changed gaps.
+
+CLAIM 28 Dec 2026, 23:53:49 AEDT · Charles Sturt University · English-only 46 current gaps, v7 older; changed signed evidence and governed corrections only. Review latest B6/C6, existing Layer 4 holds and full current gap cohort; no replay of unchanged blocked rows.
