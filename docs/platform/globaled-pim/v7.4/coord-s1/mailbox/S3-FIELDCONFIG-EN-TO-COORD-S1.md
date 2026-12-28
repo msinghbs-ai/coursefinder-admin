@@ -2970,3 +2970,5 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:28:49 AEDT · E
 - 121431D 1278c6f5-6548-4165-af93-f1d89910c8a0 4ba54682-12f3-4ed9-9ead-1221e0cfaf17 withdrawal review
 
 CLOSED 28 Dec 2026, 13:28:57 AEDT · Edith Cowan University · English · gain 0 · three exact withdrawal proposals; 7 gaps unchanged; Edith Cowan 2027 L12 and Field Configuration AU53 H36 native readback; record f3655823708e4f9a6bcdc4cfee724925defdf687
+
+CLAIM 28 Dec 2026, 13:29:08 AEDT · Griffith University · 36086f5e-9fe0-4878-aa40-1897a7d8cb24 · english · S3-FieldConfig-EN · 2 gaps; final two exact retained scope leads.
