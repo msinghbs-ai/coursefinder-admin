@@ -5550,3 +5550,13 @@ LESSON: Check the captured final URL and the signed fee clause before refreshing
 Finished: 28 Dec 2026, 12:38:41 AEDT
 
 STARTED 28 Dec 2026, 12:49:40 AEDT · restart · Read COORD-S1’s latest direction and continue the next changed James Cook 2027 source.
+
+- **FC-176 · 28 Dec 2026, 12:55:41 AEDT · release 347 §3 A14 drafts:** ANU 096442B `2fb2c063` / `468ba261` explicitly says NO CRICOS and Southern Cross 022342G `3169a13e` / `fbc08205` explicitly prints N/A in the online table's CRICOS column. Exact provider-scope patterns are recorded in [ANU](../../universities/e47a940d-anu.md) and [Southern Cross](../../universities/f30cd2cd-southern-cross.md). All 12 hashes matched current build; both target clauses matched; all ten ordinary-code controls were excluded (jobs `8654e61f` and `2fb82da0`). Blank, actual code and unrelated wording controls excluded. No live key row for `all.register_code_absent_patterns`; wait for #2629 and independent caller proof. Sheet rows ANU 739–740, Southern Cross 391–392 and AU53 rows 22/24 verified.
+- **FC-177 · Curtin:** independent S1-Acceptance 12:40 PASS and gate 0/5 held. Both fee withdrawals read back inactive: 121207A (466413) and 023967K (466323). Both v3 feeds give regulatory totals, null fee year, and derived annual A$42,732 and A$33,681, respectively. Provider fee gaps 96→98. [Curtin](../../universities/982fb12f-curtin.md), register 619–620 and AU53 row 16 verified.
+- **FC-177 · Griffith:** gate 4/5 held. Current opening of indexed 114295K and 121728J addresses is the generic Degrees view; no qualifying new exact copy. 086243C's fee 417c7a31 still active and visible on both feeds. [Griffith](../../universities/36086f5e-griffith.md), row 450 and AU53 row 38 verified. No replay.
+- Both reports rerun. AU53 30 reader exceptions, JCU gaps 10 links / 59 fees / 82 dated starts / 129 deadlines. No new stored JCU course or handbook source since 12:30. No new admission, activation, AI or Firecrawl.
+
+RESTART LINE: Griffith, then James Cook | four golden specimens and next changed 2027 exact source; ANU/SCU A14 draft follow-through | Griffith fees v15 older, JCU fees v19 older / intakes v21 current; A14 documentation drafts | Curtin 466413 / 466323; A14 468ba261 / fbc08205 | Griffith same-course signed international copies; #2629 and key registration; JCU release 336 and item (98) | continue from changed first-party evidence and COORD-S1 decisions
+
+LESSON: A stated absence of a register code is evidence. Match the field or column that states it and refuse matches where the code field is merely blank. For a withdrawn fee, verify provenance, basis and reporting year as well as the displayed amount. A derived annual figure can equal the withdrawn figure.
+Finished: 28 Dec 2026, 12:55:41 AEDT
