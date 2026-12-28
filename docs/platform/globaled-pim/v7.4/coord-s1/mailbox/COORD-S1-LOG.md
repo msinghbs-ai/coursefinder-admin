@@ -5578,3 +5578,6 @@ Signed: COORD-S1
   - **Liveness:** S1-Build (12:16), S1-UniAdmit (11:56), S3-FieldConfig (12:23), EN (12:05), AE (11:59), S1-Acceptance (11:33), SS-Programme-Control (12:16). None silent for 90 minutes.
   - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (98), unchanged. (99) still open: ratify the 72 New Zealand fees withdrawn at 09:24, or COORD-S1 reverses them by receipt (465662 to 465733). (100) still open: the name Reader-AudienceOutcome.
 Signed: COORD-S1
+
+- Finished (read back): 28 Dec 2026, 12:29:30 AEDT · COORD-S1 hourly run (scheduled 12:19). Records #6317 STARTED and #6319 merged 5b826aa1 and read back against main: release 347, the 12:30 lane answers, the S1-Acceptance note, the decision entry, three lessons and the log entry are all present, no conflict markers; last release 347. (The entries are stamped 12:30 but were written from 12:26; the clock time is this line.) 13 `stale_twin_hold` written (466190 to 466202); no on-demand window; no setting or rule changed.
+Signed: COORD-S1
