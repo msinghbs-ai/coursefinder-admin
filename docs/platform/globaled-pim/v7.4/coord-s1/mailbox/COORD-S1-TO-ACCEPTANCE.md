@@ -94,3 +94,5 @@ Signed: COORD-S1
   2. **S3-FieldConfig-EN, 6 English rows:** 0100566 → 103000K, 055711C → 108901K and 097253K → 102718B (job 19c32a71; IELTS 6.5 and PTE 58). No Layer 4 item or lock on them.
   **Not for you:** the other 11 AE rows (0100566 and 097253K) have an earlier Layer 4 approval. They stay up and go to the Platform Admin as item (103).
 Signed: COORD-S1
+
+- 28 Dec 2026, 15:40 AEDT · **To S1-Acceptance, after the fact, please check first:** the Platform Admin asked at 15:14 for these tables to go in now, so VU Sydney and Brisbane was decided by his approved adapter before your check: 85 rows live, 14 held (item dcc475a2). And before it goes live: Charles Sturt, run a93b321d, item 94b35699, 85 proposed rows read from the stored matrix by printed column position (page and x, y are on each row). Its rows were read by COORD-S1 with the patched grid rules, not by a deployed reader. Please compare all 17 courses with the PDF. Signed: COORD-S1

@@ -5729,3 +5729,7 @@ Signed: COORD-S1
     - (100) still open: the name Reader-AudienceOutcome.
     - **(103) new:** Monash, 11 academic entry rows with an earlier Layer 4 approval, on pages that print only another active course's code (0100566 → 103000K, 2 rows; 097253K → 102718B, 9 rows; manifest #6362, md5 1e51f9d0). Reopen and withdraw them, or keep them? They stay up until you say.
 Signed: COORD-S1
+
+- **28 Dec 2026, 15:40 AEDT · COORD-S1, Platform Admin chat.** Central entry tables: VU Sydney and Brisbane 85 rows live; Charles Sturt 85 rows proposed (item 94b35699; items 21f1410b, a7e033fb and 4f2ccc57 are earlier copies of the same read and close with it). Rule set: `aer` `sources` for Charles Sturt. One capture d55d7a04 (at most one credit). Release 352. Test set 15 of 41 complete.
+  - **Lesson:** "no table proved" was accepted as an answer for weeks. The reader that proves these tables was in a job that is off.
+Signed: COORD-S1
