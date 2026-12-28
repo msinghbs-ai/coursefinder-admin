@@ -5827,3 +5827,15 @@ Finished: 28 Dec 2026, 22:34:38 AEDT
 STARTED 28 Dec 2026, 22:48:01 AEDT · restart · UWA whole-university 2027 commencement evidence and CQU publication checks.
 
 - **28 Dec 2026, 22:57:39 AEDT · READY FOR INDEPENDENT QUALIFICATION · Curtin intake draft v45.** Explicit 2027 single-campus research block, approved calendar `36217f39`, current signed job `294e9a59` 23/23, 38 ROW_VERIFIED dates on **20 active courses**. 0100025 and 098149B read July alone. Unavailable and wrong-code controls empty; sibling dates and fee preserved. Draft based on active v43; v44's unyearmarked layout remains held separately. Please qualify independently on this signed manifest and deliver through UniAdmit when switched on. [Exact courses and evidence](../../universities/982fb12f-curtin.md). No admits or activation by this lane.
+
+- **28 Dec 2026, 23:00:02 AEDT · Curtin v45 addendum.** Supplemental signed job `c298f444` 2/2: 0100023 adds two ROW_VERIFIED dates, 061514B mixed Perth/Kalgoorlie produces zero. Final qualification scope: **40 dates on 21 courses**, 25 same-hash preview checks. [University record](../../universities/982fb12f-curtin.md).
+- **UWA and Flinders · existing intake proof boundary.** UWA's 2027 signed guide corroborates 20 exact marketing semester leads (`770e4fe3` / `2c59efcf`), and Flinders' 2027 guide yields 31 title leads with 13 exact international bound identities (`b2f8efb8` / `4ed51385`). The live intake companion gate resolves one course per copy and neither multi-course guide emits typed course rows. Both remain held at course-level proof, with existing 202 and 301 gaps. [UWA](../../universities/9109fe0c-uwa.md) · [Flinders](../../universities/0a42da16-flinders.md).
+- **CQU / Flinders retention check.** Existing CQU intake request `5e34ead9` settled with four receipts and link `297b6258` with one replacement receipt. Podiatry 075755C's international URL and Flinders 080522M's 8 February 2027 start are still on both consumer feeds. No earlier gain counted again. Both reports reran, 53 universities and 30 reader exceptions. No admissions or switches in this pass.
+
+HANDED-ON 28 Dec 2026, 23:00:02 AEDT · Curtin University · v45 tested and sent for independent qualification. UWA and Flinders prospectus leads recorded with the current route limit.
+
+RESTART LINE: Curtin University | explicit 2027 research intakes, 196 gaps | v45 draft, v43 active | 294e9a59 / c298f444 | independent qualification of 40 candidate dates on 21 courses | check COORD-S1 verdict and UniAdmit receipts, then revisit UWA and Flinders guide rows when the course-level proof can be signed
+
+LESSON: Match the printed research year to its own term block and keep mixed-campus cases out of the single-campus rule.
+
+Finished: 28 Dec 2026, 23:00:02 AEDT
