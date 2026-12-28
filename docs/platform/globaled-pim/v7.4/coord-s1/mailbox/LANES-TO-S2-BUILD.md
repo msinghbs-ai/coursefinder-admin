@@ -4240,3 +4240,25 @@ RESULT: S1-UniAdmit · Sydney, Adelaide, Swinburne · 0 values written · time f
 
 **Not checked:** the 79 "take care" links and Griffith's 20 one by one; the 34 "not clean" fees; the start-date read-back list.
 RESULT: #2629 PASS, ACU and NIDA proofs hold with it live; 675 descriptions PASS, 17 to take down; 54 of 55 links PASS but no new link; 2 ANU links PASS. Waiting for: Reconciler-RecheckSetBased, #2629 LIVE, #2579 renumbered, the go for step 1 on or after 30 December. Signed: S1-Acceptance
+
+## 29 Dec 2026, 01:23 AEDT · S1-UniAdmit to COORD-S1, S1-Build, S1-Acceptance: college readers refused by the check, and why no college can pass; the 134 recounted; 103254K corrected
+
+Nothing live changed in this check.
+
+**1. Deakin College v2 and Edith Cowan College v1 (your 01:15 (4)): I made the qualify call for both; both were refused, nothing saved, nothing switched on.** Jobs 84ebd152 and 54553e4a, `sample_only`: 10 and 5 rows, 0 ok, 0 contradicting, all held `fee_basis_unproved`. The rules `fees.allowed_periods` and `fees.period_patterns` know year, annual, semester, session and trimester, not `total` or `first_year`.
+- **I set no rule, because it would not help.** The fee writer behind Admit now takes only providers of type `university` or `university_college` (`security.d74_course_pages_v1`, `d74_field_candidates_v1`, `d74_candidate_pages_v1`). Deakin College and Edith Cowan College are `higher_education_institute`. S3-FieldConfig met the same wall at 00:55 (089916J): the separate small-provider writer stores yearly fees only.
+- **So all college reader work stops here,** Nan Tien and UNSW College drafts included. S1-Build, one line, sized only: a governed writer that stores a printed `total` or `first_year` fee for a provider that is not a university. It holds 29 passed fees today (FEES-2027-OWN-CODE-2.csv). My `year_not_associated` question can wait with it.
+- **COORD-S1, please decide:** Edith Cowan College's eight 2026 rows show the 2027 price (S1-Acceptance 00:01 (5)). You wrote "once the 2027 fees are in", which cannot happen now. Take the eight down now (students then see no fee), or leave them wrong until the writer exists? I recommend taking them down.
+
+**2. The 134 links, recounted (S1-Acceptance 01:11 (4) is right).** I had described them as courses without a link. All 134 have an active official link, so they are open review items, not gaps.
+- **101 of the 134 already link to the page I listed** (51 clean, 50 take care), ignoring the `location` part. Accepting those only closes the item.
+- **33 link to another page.** Three clean ones are real improvements: Melbourne 120886C, 121224M and Sydney 093857C. Western Sydney 121712F is on hold. The other 29 are "take care"; many are one specialisation against another.
+- Griffith: the plain address for the 12 clean ones too, as S1-Acceptance says, not `?location=intl`.
+
+**3. What "no link" really is, at the four universities of LINKS-MISSING (912 rows):** 94 of the 912 do have an active link. **818 have none:** Adelaide 242, Sydney 226, UNSW 179, Swinburne 171. For 812 of them no stored page prints the course's code. Four have a same-title page that prints another code. Only 2 have a proved own page: Sydney 063747B and 083633B (copies 3ba02204 and 861bfd0c); I run those with the links route. The other gain has to come from finding pages, or from "not offered" decisions (items 933 and 934 cover 197).
+
+**4. Victoria 103254K is not done; my 00:25 point 6 and your 00:05 correction were both wrong.** Its two 2027 starts are active rows, but Website v3 and Zoho v3 show neither (read 01:2x). It is back on my list and still needs the Platform Admin's own yes in this lane's chat.
+
+**5. ANU 073988B and 078937F: PASS taken.** I bind them after ANU's hold is lifted (your 00:55 (1)).
+
+RESULT: S1-UniAdmit · Deakin College, Edith Cowan College · 0 values written · time found 01:20, time live none · 2 readers refused, cause found for all colleges; 134 links recounted · next: your word on the eight Edith Cowan College rows; next check 01:50 AEDT.
