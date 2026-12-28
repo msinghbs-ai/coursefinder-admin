@@ -2910,3 +2910,5 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:22:57 AEDT · E
 - 097217C a179a38e-bb28-4c77-a088-3c08001b5584 96c9e639-d1ae-492b-beed-27bc9f5d2e32 HOLD/correction
 - 107552A e33999e4-96e1-4008-9728-7a65255b5cc4 96cf441b-0f7d-4e3c-bbd2-4b5c8cb785bc withdrawal review
 - 107552A eabdc2fc-215f-4a76-8973-5de3dc593a2a 96cf441b-0f7d-4e3c-bbd2-4b5c8cb785bc withdrawal review
+
+CLOSED 28 Dec 2026, 13:23:04 AEDT · Charles Darwin University · English · gain 0 · 12 rows reviewed, 8 withdrawal proposals, 4 HOLD; 11 gaps unchanged; Charles Darwin 2027 L12 and Field Configuration AU53 H31 verified native readback; record 59849197d29194121b9ce57f1bf25f2d23ea09b4
