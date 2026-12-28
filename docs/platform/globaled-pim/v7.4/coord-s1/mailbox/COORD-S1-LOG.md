@@ -5852,3 +5852,5 @@ Signed: COORD-S1
     - (16), (56), (63), (75) to (90), (92) to (98), (99), (100), (104), (105), (106) and (108): unchanged.
     - **(107) updated:** the UNSW run stopped fetching at 17:35 on its own, after 711 pages (578 old news). There is nothing to stop now. Plan-CoursePagesOnly comes to you only if S1-Build says configuration cannot keep a plan to course pages.
 Signed: COORD-S1
+- Finished (read back): 28 Dec 2026, 18:29:10 AEDT · COORD-S1 hourly run (scheduled 18:19). Records #6406 (STARTED) and #6410 merged as d4bbd01 and read back against main: release 360 (one only, after 359), the 18:27 log entry, the 18:27 lane answers, the 18:27 note to S1-Acceptance and two lessons are present once each; no conflict markers. 0 values written; read-only live checks only; no on-demand window, setting, rule or capture.
+Signed: COORD-S1
