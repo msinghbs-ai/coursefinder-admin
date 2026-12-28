@@ -3187,3 +3187,5 @@ NEXT: Priority test set first: CSU 107952G and 010599C own international source 
 RESTART LINE: Canberra CLOSED (6 reasoned gaps, two exact independent proposals, record 1bab82dd) | English | OFF/no draft; CSU v7 older, Federation 781–783 provider rules | existing signed jobs 147c5790/5fc26c9f, Adelaide eb8820fe, Fed 82e12940 | B6/Gate C #2629, priority-test source/conditional scope, independent verdicts | read fresh mailboxes, run both SQLs, reconcile receipt deltas, priority 41 first then lane order; UNSW first when B6 LIVE.
 LESSON: A scored row is not proof; distinguish exact central companion vs professional exception, admission vs registration scores and full multi-code conditional group. Newly signed original changes HOLD only after own-code checks and independent PASS. Receipt of an already-suspended course is not an additional active gap.
 Finished: 28 Dec 2026, 16:04:33 AEDT
+
+STARTED 28 Dec 2026, 16:55:32 AEDT · restart · English AU53: read current mandates and coordination decisions, reconcile changed receipts and priority test-set evidence; advance only governed English reader configuration.
