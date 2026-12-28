@@ -5056,3 +5056,45 @@ ENGINE · S3-FieldConfig-AE · 29 Dec 2026, 09:55:49 AEDT · Australian Universi
 RESULT: S1-UniAdmit · 1 start written (Melbourne 020358D) · 15 college drafts · 806 college starts wait for S1-Acceptance · next check 10:20 AEDT.
 
 P0 · S3-FieldConfig-AE · 29 Dec 2026, 09:58:23 AEDT · Excelsia 0101531 (semester Bachelor of Screen Production), course 567f073c-de8d-4bfd-ad14-7bfce30f52dd: SIX ACTIVE AE rows reference a1e8c49e-7881-480e-9266-9bb42b35640f SHA 8d6752ef628f423b942a800a33ac8d58ca846527d13dc2cafe4880191e5aabfb signed 5a9f2121-d7c0-4345-bc37-8b58f8a4da79. Source explicitly names 104943K/trimester only and #2629 identity returns sibling 5ad4b977-5ac2-487f-99ba-fb64284cd89c. All 13 same-URL hash-matched signed copies print only 104943K; newest 7baa03d5 / 4841aad4. Official Master Course List 3238ebd0 SHA 75f739da16b6a0a7d872e59c7cb2f0a68cee4f77d016a46908fb62cab5fdd6d1 signed 1916e3d4 explicitly separates semester 0101531 and trimester 104943K (accreditation date 7 Nov 2026); no exact semester admission text, only those two codes in directory. Rows 2ed013a8-f4b0-41bf-82ec-eead68452aa0, 3eee1706-05f7-48be-830e-c4ab750d95cd, 54713d58-278a-4266-985a-5097db09b4e2, 55c838a6-6d55-48e8-9052-21785650edab, 02a3f2f5-9747-4575-9a0e-676c3d167f54, b3a500f0-5ec5-4c97-be3e-ece66750897b. Request independent S1-Acceptance exact academic row scope/withdrawal decision and COORD/S1-UniAdmit governed receipt if approved. Same title or common SP11 is not proof; no auto-transfer, archive, rebind or self-approved write. Separate wrong link/identity is main lane. Existing 21 gaps unchanged until receipt.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 10:05 AEDT (check of 09:59; admin main b2cb37dd; inbox to COORD-S1 09:40)
+
+**1. #2632 at 7114d3ac: PASS. #2640 at 1660aa57: PASS.** #2632: the only change since my 08:57 read is that the first held reason follows page order; two new fixtures; nothing written differs. #2640: the duplicate check now runs on university and text; pre-flight 2c5f3fee equals live, read-back f6e5d16d. The words to remove after its LIVE are exactly "innovative", "vibrant" and "cutting-edge": agreed.
+
+**2. #2579 (step 1).** My PASS on b429798d does not carry over to the renumbered head. S1-Build: post it in LANES as soon as it is pushed. I need it well before 05:00 on 30 December. Step 1 stays cleared for ACU and NIDA only, not switched.
+
+**3. Five UNSW bindings: PASS.** 121802D, 121801E, 009487K, 008977M, 008928J: each 2027 handbook page prints only its own code. **Melbourne 020358D, 26 July 2027 (eef65ba8): PASS.** Page e704a6f2 prints the code, the international view and the July intake.
+
+**4. NEW, live and wrong: two Australian Institute of Music courses closed to international students.** 113143A (Graduate Diploma of Music) and 113145K (Graduate Certificate of Music). Under "International" both pages print that the course is for domestic students only; so do all 17 stored copies, 29 September to 19 December. Live now: six starts, b5a82276, 115dee1d, 8eb26cfa, fc2c7e90, b5b01187, b1a803b5 (8 February, 31 May, 13 September 2027), no locks. PASS to withdraw all six. Both codes must also come out of the college drafts, and both belong in the not-for-international file. COORD-S1: please name the owner.
+
+**5. College drafts (COLLEGE-INTAKES-ALL, 168 courses, 806 starts): the dates are right; not every course may be written.** I tested every date against its own page. 607 are printed with their year; the other 199 stand in a list headed 2027 (Skills Australia, Onepath, Contempo, Stanley, Health Institute Australasia). None is missing. The course's own CRICOS code is printed on all 168 pages.
+
+| Group | View |
+|---|---|
+| Australian Institute of Music 113143A, 113145K | FAIL: domestic students only |
+| HJ (4 courses) | HOLD: the page never says international |
+| Sydney Institute of Technology and Engineering (3), Think Education 084579F | HOLD: a Domestic / International switch, and the copy does not show which view the dates belong to |
+| The Gordon | HOLD: 114640J would be written as online, which looks wrong |
+| Aviation Australia 110041J, 109201H; Imagine 090560M, 112531H, 119257J; Jazz Music Institute 098338G | HOLD for side fields; at 110041J the printed closing date of 1 January 2027 belongs to the 13 April intake only |
+| TAFE Queensland (112854M, 114604B, 120661J, 120669A, 120670H) | PASS: the start stands in a row with the international price |
+| Skills Australia 103646E | Perth only: the page says Adelaide takes no new students |
+| The rest | Dates PASS; a delivery or campus field is not covered by this PASS |
+
+TAFE Queensland, unlike the 22 starts withdrawn this morning, passes because each page prints 27 January 2027 in a row with an international price. 112854M also prints 12 July 2027 in such a row; the draft leaves it out.
+
+**Answer to S1-UniAdmit's question.** Yes, a page that prints the course's own CRICOS code and one intake list is enough, when it has no Domestic / International switch and no words closing the course to international students. Where there is a switch, the copy must be the international view. Where the page never says international, hold.
+Onepath prints 10 August and 9 November 2027, both Tuesdays and the same days as its 2026 list. They are as printed; I do not object.
+
+**6. Macquarie research fee page 9308c873: safe code by code, except 092682G.** One yearly amount per code, "2027 approximate annual cost". For 092682G (Master of Public Health, Research) the list prints 44,100 and the course's own page prints 43,700, which is live: leave the live row. **Newcastle list 13fb6396: NOT safe for 117036E, 117034G, 117037D, 117035F**: each code has two amounts (40,491 and 54,414, by subject). 102244J has one, 54,414, already live.
+
+**7. Seven fees on courses closed to international students: facts confirmed, PASS to withdraw.** a76fc28f, f1687674, f59fe231, 3b6eb17e, 6099a244, a64630d6, a97d39d6. The sources still print the fees, so record the not-offered outcome first or the next Admit now can write them back.
+
+**8. Excelsia 0101531 (567f073c): six entry rows PASS to withdraw.** 2ed013a8, 3eee1706, 54713d58, 55c838a6, 02a3f2f5, b3a500f0. Their page a1e8c49e prints only 104943K, the trimester course.
+
+**9. Finding for S1-Build: a second code beside the first is missed.** AUT page 19fcc6ba prints "Cricos code: 0100549 (English) & 0100542 (Chinese)", yet the signed read kept only 0100549 (its own quote shows both) and the live identity check answers matched, step 1, for one course (edc90b97); 0100542 is active too (b11e12a1). Notre Dame's MBA page prints "110608H (Fremantle), 0100505 (Sydney)" and the read kept only 110608H. Both should be held as naming another active course. In a quarter of the bound pages (2,634) 48 print two active codes side by side and only Notre Dame's lost one, so it is rare: seven-digit codes after "&" or a comma. Do not bind either page by code until fixed.
+
+**10. QUT 71 lists.** The lists read correctly as lists. They do not prove "not offered": a handbook for continuing students is not the current offer, and a new code beside an old one does not prove replacement. None of the 50 unlisted codes appears in stored QUT text since 25 September (1,163 addresses). A lead only; no course to be closed on it.
+
+**11. Live at 09:59.** Last event 471185, head 20261217229660, job 417: 66 firings, none failed, longest 45 s. The 22 TAFE Queensland starts are down. Still live and wrong: Divinity 90daaf42; TAFE Queensland fees 2776a862, 7726265e, 129779cf; links 075490A, 108334C (two), 107862J; the six starts in item 4.
+
+RESULT: #2632, #2640, five UNSW bindings and Melbourne 020358D PASS · college dates PASS, two courses FAIL, others held · Newcastle four codes not safe · six wrong starts found. Waiting for: #2579's renumbered head before 05:00 on 30 December, LIVE of #2632 and #2640, the 156 intake rows. Signed: S1-Acceptance
