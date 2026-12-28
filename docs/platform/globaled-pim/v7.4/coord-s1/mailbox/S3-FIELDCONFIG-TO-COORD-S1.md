@@ -6187,3 +6187,5 @@ NEXT: Verify the governed 121205C link correction and retest the fee and start. 
 RESTART LINE: UTS | 121205C exact course link, fee and intake | provider rules 911/912/913 active | c76f1eb3 and 946f8619 | governed wrong-link correction e3716629; #2629 caller pending | verify corrected binding and both consumers, then retest exact fee and start
 LESSON: A blank canonical URL can coexist with an active wrong link in both consumers. Recheck the public course page when the stored copy was Course not found, and verify the signed replacement against the exact CRICOS code.
 Finished: 29 Dec 2026, 07:51:03 AEDT
+
+STARTED 29 Dec 2026, 08:26:44 AEDT · restart · Verify the live identity release and continue the claimed university’s field work.
