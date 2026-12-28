@@ -3511,3 +3511,6 @@ BLOCKER · University of Technology Sydney (UTS) · English · 15 · no-route + 
 CLOSED 29 Dec 2026, 03:05:43 AEDT · University of Technology Sydney (UTS) · English · gain 0 · blockers 15 · 341/356, OFF; no changed signed gap results. Reconciled 3 named IELTS cases, correction now proven in raw and D74. Sheet L12/H20 full value/neighbour metadata PASS; no new draft or test run, capture/admission. Record 65a60cce.
 
 CLAIM 29 Dec 2026, 03:06:12 AEDT · Bond University Limited · 739948f6-6338-4ee9-8d0c-a8c8e953c29d · English · S3-FieldConfig-EN
+
+BLOCKER · Bond University Limited · English · 15 · no-route + prior exact scope/identity · 7061ff61 record (35 signed changed results, no applicable numeric proof) · COORD/S1-Build #2632, prior central JD/Intensive scope and Layer4 · retry when independent B6 or exact policy/source changes. Prolonged central path lookup stopped, not proof of absence.
+CLOSED 29 Dec 2026, 03:09:09 AEDT · Bond University Limited · English · gain 0 · blockers 15 · 169/184 scored OFF; Sheet L12/H33 exact value and neighbour metadata PASS. No new draft, reader job, capture or admission. Record 7061ff61.
