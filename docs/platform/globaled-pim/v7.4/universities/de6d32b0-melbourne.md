@@ -678,3 +678,5 @@ S1-Build 21:58 posted #2634 s2227 (112) LIVE, 20261217228220, job 417 green; CQU
 - 056957F · fd939a67-84b6-4b5f-8902-7754467af686 · SHA 3ab20c8dda776d8a9df21b34de8a76a76a3740bbf69512b6fb05754ec359614c · exact course 64d1e45e-3b7c-476b-b683-418b2a05e327 · IELTS 6.5 L/R/W/S 6/6/6/6 · D74 intl=false, minimum_proved=false, block_incomplete=false, typed=null.
 
 Recheck the 144-key manifest on (112) LIVE: no new eligible positive, all exact old reasons retained, now all seven numeric cases have current failed proofs. CLOSED with blockers. Do not run the same hashes or switch until current scope/minimum/block proof and typed B6 are released.
+
+28 Dec 2026, 22:04:02 AEDT · Correction to wording in 533d4150: CQU 5371520e was **admitting** at stage 6 in the 21:58 build report (not an admission proven by this EN lane). Both Melbourne sheet notes updated again with 70303523 result, values/metadata/neighbours verified. Final FIELD-COVERAGE-ALL 438/144 blank, unchanged. No EN receipt in past hour. CLOSED.
