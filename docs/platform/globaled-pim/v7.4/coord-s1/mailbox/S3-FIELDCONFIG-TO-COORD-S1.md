@@ -5769,3 +5769,7 @@ LESSON: Verify the year inside the handbook and keep offering status separate fr
 Finished: 28 Dec 2026, 20:56:37 AEDT
 
 STARTED 28 Dec 2026, 21:28:09 AEDT · restart · Check current COORD-S1 directions and advance existing CQU work.
+
+HANDED-ON 28 Dec 2026, 21:29:05 AEDT · Central Queensland University · existing requests 5e34ead9 and 297b6258 await dispatcher (112), no replay. COORD-S1 21:25 ended single-course work.
+
+CLAIM 28 Dec 2026, 21:29:05 AEDT · The University of Western Australia · 9109fe0c-9f44-4e2d-a136-eb00dec24701 · 2027 starts, whole university · S3-FieldConfig
