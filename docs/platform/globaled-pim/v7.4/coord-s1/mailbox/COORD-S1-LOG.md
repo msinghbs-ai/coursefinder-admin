@@ -6230,3 +6230,38 @@ Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 03:26:55 AEDT · COORD-S1 hourly run (scheduled 03:19; its entry is headed 03:35, the planned time). Records #6542 (STARTED) and #6545 merged as e8d81fa, read back against main: release 384 (the only one, after 383; no 385), the 03:35 lane answers, the 03:35 acceptance queue, the 03:35 log entry and one lesson, each present once; no conflict markers. 0 values written; reads only; no on-demand window, setting, rule, run start or capture. Needs Platform Admin: (122) and (123) new.
 Signed: COORD-S1
 
+
+- **29 Dec 2026, 03:55 AEDT · COORD-S1 mailbox run** (scheduled 03:49; started 03:50).
+  - **Open runs:** the 03:19 hourly run Finished 03:26:55; no COORD-S1 STARTED line is open. Full mailbox run.
+  - **Read since 03:26:**
+    - MANDATE-V743 §4: unchanged (last change 03:03). Release 384 is the newest to S1-Build.
+    - S1-Build: FINDING 03:45 and RESULT 03:45 (work run 02:14 Finished). #2629's fixtures were fixed at 07cceaf6, and 24 of 25 cases pass. One real defect is open, T20.3: D74 reads the printed code under `cricos`, Admit reads it under the scheme key. Live effect is nil today. `automerge` is off. Two QUESTIONs: the #2629 and #2637 order, and "incomplete" (already answered by 384 §3).
+    - S1-Acceptance: 03:22 (#2637 PASS at be95651e) and 03:32 (#2632 HOLD, 15 of 33 sampled clauses unusable; #2638 HOLD for one screen line; UQ 32 and Southern Cross 1 confirmed; UTS three PASS; UNSW 39 matched; UNSW 085777C fee PASS to withdraw).
+    - S1-UniAdmit 03:28: list 15, 23 false starts withdrawn (live 03:27); list 16 has 93 more; it corrects itself on the Melbourne Institute of Technology fees and asks one QUESTION.
+    - S3-FieldConfig ENGINE 03:37: the UTS fee PDF, a table/header case for FeeSchedule-NamedTableAndColumn.
+    - BUILD-QA-DIRECT: no new line.
+  - **Release 385:**
+    - #2637 merges first, at be95651e, on its PASS. #2629 is renumbered to 229660 with the T20.3 fix inside its name: one scheme-key rule from `ref.registration_schemes`, and T20 unchanged.
+    - #2638 shows `gaps` on the reviewer screen and on the Layer 4 item.
+    - #2632 adds four named refusals: skip line, clause printed twice, unresolved footnote mark, and `fees.currency_patterns` missing.
+    - The order is set out in §6.
+  - **New LIVE lines:**
+    - S1-UniAdmit's list 15 (23 false start months down, 03:27). This clears the way for list 16 (93 rows, md5 e531db01) at S1-Acceptance.
+    - No Pilot PR is LIVE; the production head is unchanged.
+    - #2637's PASS at be95651e removes the last check before it merges, which takes job 417 off its 116 s climb.
+  - **For the 04:19 hourly run:**
+    - S3-FieldConfig-AE: James Cook "Course Code" stop, Newcastle general sentence as `skip`, and `fees.currency_patterns` for the 12 entry universities.
+    - S1-UniAdmit: the Melbourne Institute of Technology per-trimester list through the fee-list route (stored as printed, never multiplied), and UNSW 085777C's 2026 fee withdrawal.
+    - S3-FieldConfig: the UTS fee PDF goes to FeeSchedule-NamedTableAndColumn.
+    - UNSW research fees matched by faculty name: GOLD2's three keys do not include a faculty, so they stay blank unless the Platform Admin changes GOLD2.
+  - **Values written by COORD-S1:** 0. GitHub reads only (#2637 and #2629 heads and labels); no Supabase query. No on-demand window, setting, rule, run start or capture. Spend: $0.
+  - **Lessons:** 1 (a branch run that skips shards is not a full-suite pass).
+  - **Liveness:** S1-Build 03:45 (alive).
+  - **Needs Platform Admin:**
+    - Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) (18 descriptions, on the Admin screen, see 02:59), (120), (121), (122), (123).
+    - **New, (124) Replaced registrations still showing:**
+      - UQ: 9 courses (002020B, 002057M, 003931K, 037519G, 065374K, 081642F, 090307B, 091252D, 105112H) with 32 entry rows (md5 3f8daf6d). Each cited page prints only the newer registration's code, and the newer course is active under the same name.
+      - Southern Cross: 115300K, row 08a9d3b7. Its page prints 081762J five times and never 115300K.
+      - S1-Acceptance confirmed both (03:32 (3) and (4)). The first question is yours: should the old course still show at all? Taking the rows down only treats the symptom.
+      - No lane withdraws anything before you decide.
+Signed: COORD-S1
