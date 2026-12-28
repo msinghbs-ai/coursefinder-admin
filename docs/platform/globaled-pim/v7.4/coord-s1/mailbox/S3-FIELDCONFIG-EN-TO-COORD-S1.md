@@ -3270,3 +3270,7 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 STARTED 28 Dec 2026, 18:49:18 AEDT · restart · English AU53: fresh mandates, COORD decisions, current source/reader tests and governed receipt reconciliation.
 
 CLAIM 28 Dec 2026, 18:50:27 AEDT · Griffith University · 36086f5e-9fe0-4878-aa40-1897a7d8cb24 · English only · COORD 18:27 South Asia/India prospectus, stored sources first, one capture at most; changed exact keys only.
+
+CLOSED 28 Dec 2026, 18:52:24 AEDT · Griffith University · English 268/275 scored, 7 reasoned gaps, no switch/admit. 2026 guide 47ec7d5f d16c84be signed historical text checks: placement-specific 013051D; six wrong-registration withdrawal gap codes absent. Own 2027 South Asia guide not found; no new capture or replay. L12/H38 native verified. Record 1c5942ec, lesson 8c023774. Next La Trobe.
+
+CLAIM 28 Dec 2026, 18:52:24 AEDT · La Trobe University · 4f86e09a-557c-4544-a0a3-3eb5dc8468a9 · English only · COORD 18:27 prospectus first, shared stored guide, changed exact keys.
