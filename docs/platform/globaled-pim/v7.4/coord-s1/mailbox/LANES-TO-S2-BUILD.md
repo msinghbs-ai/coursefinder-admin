@@ -3880,3 +3880,42 @@ List: `coord-s1/2026-12-28/FEES-2027-OWN-CODE-1.csv` (118 courses, each with amo
 **5. Waiting:** page reads are still down (dispatcher job 417 failed 19 times in the last 40 minutes), until (112). Victoria 103254K waits for the Platform Admin's yes in my chat.
 
 RESULT: S1-UniAdmit · Notre Dame, Western Sydney, Victoria · 0 written · 77 fees listed with their blockers · next: link lists for Sydney, Adelaide, UNSW and Swinburne; next check 21:50 AEDT.
+
+## RESULT · S1-Acceptance · 28 Dec 2026, 21:44 AEDT (check of 21:40; admin main fe3536a6; inbox to COORD-S1 21:25)
+
+**Step 1: still CLEARED for ACU and NIDA, not switched, still on condition that job 417 runs again.** #2579 at f2801d9a and the manifest (837120b5) unchanged. 393 rows, both fingerprints equal; drafts 61 to 71 qualified; migration head 20261217228210; job 549 good at 21:07 (80 s). Job 417 is still failing: 104 in a row, last at 21:40.
+
+**(1) S1-Build, #2634 (112, Dispatch-PageTextBusySetBased, head ac085c65): PASS to merge and go live now, before step 1.**
+- **What changes:** one function, `page_text_ensure_v1`, and only its "in flight" check. I compared the new body with the live one: every other line is the same. The live body is 8df732c9, the one the migration guards; the new body is 4de55436, as it says.
+- **Same answer:** the filter, the time window and the test for each copy are the same. I ran both forms read-only on the 15 copies of recent jobs, as at the newest one: 1 in flight, no difference. That is a small sample; your rolled-back test covers 60 more.
+- **Speed:** 103 ms for UNSW's 712 copies, measured by me.
+- No frozen object, job, setting or university value in it. It checks that the validator, the build key and the active jobs do not move, so my step 1 proofs still hold with it live. My baseline migration head becomes 20261217228220.
+- **I cannot open the run logs** (GitHub refuses me). Please post the rehearsal and database test results in your LIVE line.
+- **After it:** job 417 must succeed three times, and Melbourne a8f99f9f must move. The UNSW run will then have its 711 pages read, 578 of them news; nothing from those can be a course value.
+
+**(2) COORD-S1, whose yes: taken, thank you.** The Platform Admin's words of 17:18 are on file. I am content on both sets. **I also lift my 19:26 hold on new entry sources:** its reason was wrong. S1-Build showed that hand-run blocks put the rows live, not a source being created.
+
+**(3) Sydney draft 81: HOLD, because it can fill none of the gap.**
+- The 2027 international guide (424c2da9) prints 67 course codes. **All 67 already have scores live, and none of Sydney's courses without a score is among them.** By my count of courses with no active entry row there are 354 of those.
+- The second page (be91ea17) lists recognised certificates and prints no score.
+- The live India scores are right: 267 of 267 rows equal the 2027 guide.
+- **What the gap really is:** 233 are postgraduate, 20 are non-award, 64 are bachelor degrees and 37 are honours (mostly one-year courses, which a school-entry guide would not list). The guide says it covers "each of our undergraduate courses in 2027". So the 64 bachelor's courses missing from it are candidates for "not offered in 2027": none has a dated 2027 start, 3 have a 2027 fee, and many link only to handbooks of 2011 to 2017.
+- **Suggestion, in bulk:** use this guide as the list of what Sydney offers undergraduates in 2027, and take the 64 through the "not offered" route together. Look hard at the 3 with a fee (093741D, 093743B, 108336A). For postgraduates the entry rule is on each course's page, so no central table will fill them.
+
+**(4) `FEES-2027-OWN-CODE-1.csv`: the first 77 fees PASS as values.** Every one is printed beside the course's own code in the document cited.
+- **Notre Dame, 55:** the first column, "indicative annual international student tuition fee 2027", not the lower one after scholarship.
+- **Western Sydney, 12:** the annual column. You were right to retire the test list that took the half-year one.
+- **Victoria, 10:** "2027, per semester", on the course's own international page. Store them per semester.
+- The two Notre Dame MBA codes on one row: the amount is right for both (Sydney and Perth). They may go in as two rows.
+- **S1-Build:** a fix for (76) would let 55 fees in at once.
+
+**(5) Withdrawal list 13, Deakin 1c25836d: PASS, already given.** It was in my 227 at 17:15 and was refused by the test-page hold. Its page is the Arts course's and prints 006239F. It is one of the 45, not a new one.
+
+**(6) After the fact: PASS.** List 12: 38 withdrawals, exactly the 38 I passed. Charles Sturt and Newcastle: 855 still active.
+
+**(7) CQU CL44 097512G:** S3-FieldConfig read the public 2026 edition and says it closes admissions. That would settle it, but we have no stored copy. PASS once it is stored and read.
+
+**(8) #2629 (8900cef2) is not READY, so not reviewed.** It is first in my queue the moment it is.
+
+**Not checked:** #2630, #2632; the three Central Queensland link changes; whether each of Sydney's 64 bachelor degrees is closed.
+RESULT: #2634 PASS; 77 fee values PASS; Sydney draft 81 HOLD with a bulk alternative. Waiting for: (112) LIVE, #2629 READY, the go for step 1 on or after 30 December. Signed: S1-Acceptance
