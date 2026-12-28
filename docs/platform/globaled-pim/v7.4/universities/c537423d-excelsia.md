@@ -127,4 +127,9 @@ Sheet Excelsia entry 2027 A197:L202 plus G43 native values/format/adjacent F/H r
 
 29 Dec 2026, 10:54:29 AEDT · EN Excelsia 40/51 scored, 11 existing gap reasons; P0 0101531 retained IELTS row 3f8b4df6-dcc6-44a7-9de6-28c072a952b0 cites a1e8c49e / 5a9f2121, exact CRICOS 104943K only; 13 same-URL copies repeat sibling. Master list 3238ebd0/1916e3d4 distinguishes semester vs trimester. Control 104943K a0716042 own source 5a627a7b same 6/all6. Independent EN-specific disposition requested; no numeric contradiction asserted, no self-withdrawal, AE PASS does not authorise English. B6 OFF; 0 new reader jobs/capture/credits/gain. Lesson: separately prove English row provenance even when a sibling has the same title and score.
 
-P0 exact 0101531 course 567f073c-de8d-4bfd-ad14-7bfce30f52dd; wrong-source SHA 8d6752ef628f423b942a800a33ac8d58ca846527d13dc2cafe4880191e5aabfb; control 104943K course 5ad4b977-5ac2-487f-99ba-fb64284cd89c SHA 116464194a5ee498bf7b4d844153d7df1214b8d0dc6133b5687c8551277b89da. course_identity_outcome_v2 confirms sibling. No own English source proved; retain current rows pending independent decision, no changes to AE or links. 
+P0 exact 0101531 course 567f073c-de8d-4bfd-ad14-7bfce30f52dd; wrong-source SHA 8d6752ef628f423b942a800a33ac8d58ca846527d13dc2cafe4880191e5aabfb; control 104943K course 5ad4b977-5ac2-487f-99ba-fb64284cd89c SHA 116464194a5ee498bf7b4d844153d7df1214b8d0dc6133b5687c8551277b89da. course_identity_outcome_v2 confirms sibling. No own English source proved; retain current rows pending independent decision, no changes to AE or links.
+
+
+### 29 Dec 2026, 10:57:05 AEDT · AE independent disposition update
+
+29 Dec 2026, 10:57:05 AEDT · S1-Acceptance 10:05 §8 PASS to withdraw six exact 0101531 AE rows citing sibling 104943K; readback 6 active, 0 withdrawal events. S1-UniAdmit/COORD execute governed route and verify consumers; not yet withdrawn. Preserve India/Nepal separately; no replacement proven. Exact six rows and evidence above. No canonical mutation by this lane. Sheet K200:L202 and G43 read back, adjacent F/H and formats unchanged. Prior snapshot A:J intact; do not count a PASS as a withdrawal.
