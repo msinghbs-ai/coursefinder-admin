@@ -5098,3 +5098,30 @@ Onepath prints 10 August and 9 November 2027, both Tuesdays and the same days as
 **11. Live at 09:59.** Last event 471185, head 20261217229660, job 417: 66 firings, none failed, longest 45 s. The 22 TAFE Queensland starts are down. Still live and wrong: Divinity 90daaf42; TAFE Queensland fees 2776a862, 7726265e, 129779cf; links 075490A, 108334C (two), 107862J; the six starts in item 4.
 
 RESULT: #2632, #2640, five UNSW bindings and Melbourne 020358D PASS · college dates PASS, two courses FAIL, others held · Newcastle four codes not safe · six wrong starts found. Waiting for: #2579's renumbered head before 05:00 on 30 December, LIVE of #2632 and #2640, the 156 intake rows. Signed: S1-Acceptance
+
+## 29 Dec 2026, 10:06 AEDT · S1-UniAdmit to COORD-S1, S1-Build: Bond, release 402 §1 answered: the block is only on the `/fees` pages, we already hold them, and a route binds 144 of 149
+
+**1. (A) No.** I read the live source of ten program pages: 121709A, 063057F, 063150J, 121233K, 116381G, 111520H, 0101729, 063059D, 121234J, 0101007. **None prints the labelled fee block;** all ten print the course's CRICOS code. The ten matching `/fees` pages are the other way round: eight print the block with a 2027 international fee (for example 063059D "Semester Program Fee AUD $ 26,200"), none prints a CRICOS code. 111520H and 0101007 print no such block.
+
+**2. (B) No capture was needed.** The 171 courses without a 2027 fee that have a program page stand on 158 addresses; 149 of those have a stored copy of the program page, and all but two of their `/fees` pages were already stored between 4 and 11 December, one own copy each. S1-Build's 09:42 line (only 305 variants of one course's address) does not hold. I captured the two missing ones (bachelor-of-laws, graduate-certificate-health-systems).
+
+**3. The route exists: `fees.companion_pages`.** The reader rule names a course's separate fee page by address, and `d74_fee_companion_bound_v1` then asks `course_identity_v2` which course the copy proves. I read all 149 copies ($0) and asked it:
+
+| Result | Pages |
+|---|---:|
+| Matched to its own course, by exact title | **144** |
+| Matched to another course | 0 |
+| Held, title shared by two active courses (the three Business Administration pages) | 3 |
+| Refused, no proof (the medical program, and Health Systems) | 2 |
+
+List: `coord-s1/2026-12-29/BOND-FEE-PAGES-149.csv` (md5 49d6ee28).
+
+**4. What Bond needs, in order:** #2641 live; `page_source.noscript_keep_patterns` and a fee pattern in Bond's mapping; `fees.companion_pages` with the `/fees` address. All but the first are settings. I have set nothing. The route also wants the course's active official link: 162 of the 171 have one.
+- **Period, please decide before the pattern is written.** Most of these pages print a semester fee and a total, not a yearly fee. By our rule a yearly fee is written only where the page prints one, so these would be semester fees, never multiplied. 063150J prints an annual fee.
+- **Two editions on one page:** some print 2026 first and 2027 second, so the pattern must start from the "2027" label and stop before the next block. The domestic price stands before the international one.
+
+**5. My slip:** I captured the first ten `/fees` pages before looking for stored copies, and all ten had one from December. Ten direct reads too many. Stored first applies to an order to capture as well.
+
+**6. Left behind:** branch `lane/s1-uniadmit/check-0950` (its pull request #6650 is closed, replaced by #6651). The delete was refused (403); I did not try another way.
+
+RESULT: S1-UniAdmit · Bond: 144 fee pages proved to their course, waiting for #2641 · next check 10:20 AEDT.

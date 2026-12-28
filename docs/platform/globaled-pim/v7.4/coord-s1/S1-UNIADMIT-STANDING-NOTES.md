@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 09:56 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 10:06 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -69,6 +69,8 @@ Griffith 011433F, 044347J and 083392C: all starts down (29 Dec 07:21); their 202
 College starts for 2027 (COLLEGE-STARTS-2027-290.csv): the two Apex calendars were already approved on 2 Dec; their 150 rows wait for the planner rule S1-Build is sizing (release 393 §5) or for course pages that print 2027 dates. The higher education PDF marks some dates "Tentative Intake Date" by colour: look at the PDF page and say which (COORD-S1 07:01). Penfold 140 wait for a way to join a start list by title, and a fresh copy of its intake-dates page. Penfold 107473M, 111178F, 111180A "October" are down. Australian International Institute of Technology: all ten course pages print 11 January, 8 February and 8 March 2027 (30 starts, no writer yet); 8 "December" rows wait for S1-Acceptance. TAFE Queensland's price list prints 82 dated 2027 starts that are not live (TAFE-QUEENSLAND-STARTS-2027-127.csv); they wait for Intake-CentralDocumentByOwnCode. Rule B trials give 0 or 1 date everywhere but Melbourne, also after #2629 (tried 29 Dec); do not repeat.
 
 Melbourne Rule B, 63 starts: never run them; COORD-S1 withdrew the order (29 Dec 09:08), newer pages contradict the dates. Taking Melbourne off `intake_dates.nearest_start_providers` needs the Platform Admin's sign-in; not my route. 020358D is written (471158); 089358A waits for a "Winter" wording; 031945E and 023185G stay held (specialisations without a July intake). TAFE Queensland's undated rows are done; 109308H April stays.
+
+Bond: the 2027 fee block is only on `/program/<course>/fees`; 149 copies held, 144 matched to their own course by exact title (BOND-FEE-PAGES-149.csv). Never capture them again before mid January. Waits for #2641, then settings (`page_source.noscript_keep_patterns`, fee pattern, `fees.companion_pages`) and COORD-S1's word on semester fees.
 
 College starts printed on the course's own page: drafting is finished, 29 colleges, 168 courses, 806 starts for 2027, no draft active (list and third sample: COLLEGE-INTAKES-ALL.csv; first two samples: COLLEGE-INTAKES-SAMPLE-30.csv, COLLEGE-INTAKES-SAMPLE-2.csv). TAFE NSW not drafted (draft timetables, no code). Waits for S1-Acceptance's PASS and her answer whether the own CRICOS code is enough as international proof. Order: PASS, activate, then COORD-S1 widens `d74.proof_provider_types`, never the other way round. Side fields not clear, do not activate: The Gordon, Aviation Australia, Imagine, Jazz Music Institute. NOT-FOR-INTERNATIONAL-FEES-7.csv waits for S1-Acceptance. RMIT 110994D: no own page, removal with COORD-S1.
 
