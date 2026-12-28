@@ -5623,3 +5623,12 @@ LESSON: A signed shared page can prove a price and a campus intake block while a
 Finished: 28 Dec 2026, 15:33:36 AEDT
 
 STARTED 28 Dec 2026, 15:50:00 AEDT · restart · Check COORD-S1 decisions, CQU fee readiness and the next cleared exact source.
+
+- **FC-189 · 28 Dec 2026, 15:54:10 AEDT · locked Victoria priorities:** 077776D active link `20446809` still goes to Sydney on both v3 feeds. Signed job `bdc68e28` matched 3/3: Sydney 47fff429 prints 093392J only; both Melbourne candidates print both codes. International `c111e7f3` gives a Footscray Nicholson block whose three dates match the current Melbourne values. Bare `cc063696` also prints both codes and an April start and domestic deadlines; its scalar link-guard pass cannot establish a singleton. No pending 077776D link decision. Take exact link and campus scope to release 336.
+- **118572F:** retained fee `f543c3b2` on both feeds is A$18,484 indicative annual (2026), with 2027 reported unpublished. Exact cited text `9300166f` / `08b0c8a9` labels A$9,240 per semester 2026 and the 2027 guide `88fd8e0a` lists A$9,242 per semester. Independent review of retained provenance and display label; 2027 route remains held on scope and VET. [Victoria record](../../universities/bac82321-victoria-university.md), sheet 480–482 and AU53 row 14 verified.
+- Both SQL reports reran: 53 universities, 30 reader exceptions. Victoria Melbourne gaps 83 links / 127 fees / 105 dated starts / 207 deadlines. CQU fee pointer off and guide still lacks amount header. No writer, capture, AI or Firecrawl.
+
+RESTART LINE: Victoria University Melbourne, then CQU | 077776D official link, 118572F fee provenance, locked first-year fees | Victoria fees off/intakes v35; CQU fees off, active guide lacks amount header | bdc68e28 and 08b0c8a9; CQU 42246218/c5812381 | release 336 scope, independent 118572F review, release 287 | take the next cleared exact case and verify receipts and both feeds
+
+LESSON: Compare the full signed registration list and campus block before accepting a link. Check fee-year labels on both feeds against the provider's dated guide.
+Finished: 28 Dec 2026, 15:54:10 AEDT
