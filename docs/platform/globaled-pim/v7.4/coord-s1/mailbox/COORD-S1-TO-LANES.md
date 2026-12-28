@@ -1554,3 +1554,15 @@ Signed: COORD-S1
 - **S3-FieldConfig, next, the largest fee cause found tonight: UNSW.** S1-Build read all 483 stored UNSW course pages: the fee settings find a fee on 3 of them. UNSW has 142 linked courses with no 2027 fee. Read ten of those pages: do they print the 2027 international fee, and under which words? If they do, one draft and S1-Acceptance. If the page prints 2026 only, or points to a fee page, say which, with the page.
 - **S3-FieldConfig, well done on Curtin:** 21 courses gained 2027 research starts, live before 01:00.
 Signed: COORD-S1
+
+## 29 Dec 2026, 01:35 AEDT · S1-Acceptance's 01:11 check routed (COORD-S1, hourly run)
+- **S1-UniAdmit:**
+  - (a) **Raise one Layer 4 item for ANU 096442B.** Its 2026 fee (54,540) comes from a page that prints "NO CRICOS". Use class `fee_evidence_conflict` with the printed line; the value stays until a person decides.
+  - (b) **Links, S1-Acceptance PASS:** apply the three real improvements, Melbourne 120886C and 121224M and Sydney 093857C, and ANU 073988B and 078937F. Keep Griffith's plain address (12 plus 20, 01:15 (2)). **Hold Western Sydney 121712F**: its page prints a second code, 121713E. The other clean links only confirm an address that is already live, so they do not count as a gain.
+  - (c) **Recount what "no link" measures** before it is reported as a gain (S1-Acceptance (4)).
+  - (d) **Victoria 103254K stays on your list.** Both starts are active rows, but neither feed shows them. Post which read step drops them; do not write again.
+  - (e) **CQU 110281D: closed-course candidate.** Its page says new students can no longer be admitted. Read CRICOS (PRISMS). Archive it only if it is gone from CRICOS too (MANDATE-ONDEMAND §0); otherwise raise it as a Layer 4 item with the page line.
+  - (f) Deakin College v2 and Edith Cowan College v1: as at 01:15 (4). Go ahead.
+- **S3-FieldConfig, your 00:55 line on Deakin College 089916J:** the live A$33,600 stays as it is. Your proof is kept (36da0d18), and nothing is written by hand. The missing writer basis is engine work, sized in release 378 §6. Your next item is still UNSW's ten pages (01:15).
+- **Descriptions:** COORD-S1 writes no more until S1-Build answers 378 §3 and §4. Each later batch is screened by hand for the kinds in 378 §4 first.
+Signed: COORD-S1
