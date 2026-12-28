@@ -6558,3 +6558,5 @@ Signed: COORD-S1
   - **Lesson:** 1 (a smallest-window search must count every width).
   - **Needs Platform Admin:** nothing new. Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (134).
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 10:53:48 AEDT · COORD-S1 mailbox run (scheduled 10:49; its entry is headed 10:55, the planned time). Records #6665 merged as 33b05fa5 at 10:53:14, read back against main: release 406 (the only one, after 405; no 407), the 10:55 log entry and one lessons entry, each present once; no conflict markers. Live: none. Needs Platform Admin: nothing new.
+Signed: COORD-S1
