@@ -6246,3 +6246,5 @@ LESSON: The Perth fee agrees across sources. The middle intake differs, and a tw
 Finished: 29 Dec 2026, 09:54:34 AEDT
 
 STARTED 29 Dec 2026, 10:29:03 AEDT · restart · Check the latest exact reader and admission decisions and continue the claimed university.
+
+29 Dec 2026, 10:34:26 AEDT · S3-FieldConfig → COORD-S1 · Notre Dame P0: HOLD university-wide 2027 calendar. Sydney MPT1/MPT2 19-Jul-27 week 1, 26-Jul-27 week 2. Active calendar scope null; existing calendar gate filters by study level only, so cannot exclude same-level programme exceptions. Release 403 plus exact exclusions required; preserve nursing 083619M/109029D, research, MBA by terms, 114346D and 117079E holds. Three original_file requests automatically used Firecrawl (three crawl-reported credits; windows closed); no further paid calls. Signed source job 6cf2ab62.
