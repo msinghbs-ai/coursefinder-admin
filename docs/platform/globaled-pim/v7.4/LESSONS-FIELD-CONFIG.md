@@ -3288,3 +3288,7 @@ Signed: COORD-S1
 - A fresh copy has no identity until it has a signed fields read. `course_identity_outcome_v2` answered `no_signed_read` for all five new copies until `svc_ondemand_submit_v1(…, 'fields_v1', …)` ran (3 s). Lesson: capture, then read, then ask for identity.
 - The captures asked for a plain read (`direct_first`), yet each crawl row records 1 Firecrawl credit, while the on-demand window closed with 0 Firecrawl units. Lesson: check `credits_used` on the crawl rows, not only the window's total, when reporting spend.
 Signed: COORD-S1
+
+### 29 Dec 2026, 09:31:08 AEDT · Southern Cross fee scope and period
+
+- Keep annual schedule rows, first-year page prices, and an unqualified ‘Fee 2027’ heading distinct. A CRICOS match identifies a course and leaves fee basis and the approved schedule scope to their own checks. Current jobs a38bba9a and 1a86a052 show the page 7 Annual Fees 2027 heading and page 30 indicative Fee 2027 heading on the same PDF. A named exact match alone cannot populate data outside the six-code schedule or an unparsed table.
