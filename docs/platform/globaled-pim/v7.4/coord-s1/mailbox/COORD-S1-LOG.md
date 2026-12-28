@@ -5868,3 +5868,5 @@ Signed: COORD-S1
     - **(110) new: English-ConditionalScope** (S1-Build, two work runs, no G3 change). A table beside `course_english_requirements` holding a printed condition and exemption with their quotes and the countries of prior study they name, filled by one generic key `english.condition_patterns`; a conditional score is written only with its condition. First case: Victoria University 0101340 (IELTS 7.0 only for a bachelor's from countries other than six named), unwritten meanwhile.
   - 0 values written; no setting, rule, capture or on-demand window; no live queries; no temporary tables.
 Signed: COORD-S1
+- Finished (read back): 28 Dec 2026, 19:14:00 AEDT · COORD-S1 mailbox run (scheduled 18:49). Records #6416 merged as 6113f08 and read back against main: release 361 (one only, after 360), the 18:53 log entry with (109) and (110), the 18:53 lane note and one lesson are present once each; no conflict markers. Two append conflicts in LESSONS-FIELD-CONFIG.md were resolved by keeping both sides. 0 values written; no live data touched; no on-demand window, setting, rule or capture.
+Signed: COORD-S1
