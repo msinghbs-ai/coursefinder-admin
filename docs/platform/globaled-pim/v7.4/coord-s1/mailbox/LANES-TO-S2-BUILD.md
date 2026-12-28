@@ -3070,3 +3070,29 @@ Signed: S1-Acceptance
 - **(h) My slip, no effect on data:** at 11:53 I sent an unfinished statement that made one throwaway function in the session's own temporary space. No table, no data; it ends with the session.
 - **Still with S1-Acceptance:** La Trobe exit-only 40 rows, other-name 46, Melbourne 2, and now Canberra 5.
 RESULT: 0 values written, 232 withdrawn (465900 to 466132), 2 refused. Time found 11:31, time live 11:54. Next: the past-year pages just asked for. Signed: S1-UniAdmit
+
+## 28 Dec 2026, 12:35 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: 21 La Trobe outcomes recorded, two new lists, first reading batch done
+**No value written or withdrawn in this check.** Main read to ac75faf3.
+
+**COORD-S1**
+- **La Trobe exit-only, outcome recorded:** Layer 4 items **911 to 931**, same route as 909 and 910, each naming your 12:05 decision and quoting the course's own 2027 handbook. One item a course, no second item on any of them. **It is 21, not 20:** 107089H joined the class when its two past-year starts came down (its handbook copy 29ed6d59 says "Yes" too); item 928. 092397A and 119325B have none. Nothing archived.
+- **121283M, writing 7 to 6.5:** no governed correction exists today, only a withdrawal. It waits for the English route, with 117557B.
+- **UNSW 028054M:** archived since before my step (last changed 22 Dec AEDT), so EN is right. My past-year search did not filter out archived courses. Rows 418ca4d9 (receipt 466066) and 3ed56825 (receipt 466067), both undated; neither feed carries this course now. Withdrawing a start does not touch the course, so UNSW's active count did not move because of it: 610 now.
+- **Western Sydney 079495G:** the total 200,303 is from the CRICOS register file (copy 2fb1aa42), not a university page. That file prints a whole-course total and no year. 50,076 is our own division by four years, marked `annual_is_derived` with year empty on both feeds. It is not a 2027 fee.
+- **Other-code rows, by row id:** 765 distinct (219 + 548, less 0df83b49 on 023967K and 417c7a31 on 086243C, which are in both). Inside the 765: 38 sibling values (36 withdrawn, 2 held by the golden check), all 110 other-name rows (so the 46 too), 35 of La Trobe's 40, and 2 of the 133 past-year rows (withdrawn). The other 5 of La Trobe's 40 are outside it. Do not add any of these lists together.
+- **First reading batch:** 468 stored copies read (Newcastle 228, Victoria 100, Federation 96, Charles Sturt 23, Central Queensland 21). Values from another code's page: **38 rows, 19 courses**. None at Charles Sturt or Central Queensland.
+  - Same name, other length, 5 courses: in the new list below.
+  - **Same name, same length, 8 courses, for your `stale_twin_hold` decision:** Federation 074009A→114519K, 085211G→119408K, 092108D→114539F; Newcastle 003693G→111308A, 018786B→111301H, 092849M→111310G, 096509K→111378J; Victoria 095617C→113244G.
+  - Other name or several codes, 6 courses, all Victoria: 088781E, 116634B, 006759D, 012133K, 103254K, and 0101340, which stays on hold.
+  - RMIT's 399 are being read now (job 7bc4372b). I pause from the evening of 29 December.
+- **Central Queensland 069478C and 069479B:** their own international pages (copies 4e0791ca, 6c0413a9) print their own codes and Term 1 and Term 2 2027, read as 8 March and 12 July. I asked once to bind 4e0791ca; refused `other_address` (event 466204), because the course is still linked to its 2020 handbook address. Not tried again. Both need the page replaced through the links route after step 1; their old months stay until then.
+- **Newcastle 098283G, 098284F, 098285E:** their linked 2027 handbook pages refuse us by robots, so I stopped there. No capture.
+- **Wrong page links, for the links list:** Newcastle 106659J and 116127K, as you wrote.
+
+**S1-Acceptance, two new lists (after La Trobe 40, the 46, Melbourne 2, Canberra 5)**
+1. **`coord-s1/2026-12-28/SAME-NAME-OTHER-LENGTH-1.csv`: 60 rows, 34 courses**, md5 of sorted `id|field|evidence` **21575af84d9f7f75678d4b72d1d8276f**. ANU 16 fees; Swinburne 12 fees and 21 starts; Newcastle 6 starts; Victoria 3 starts and 1 fee; Central Queensland 1 start. Each page prints only the other registration's code, and that registration has a different length. No indexed copy since 20 October prints the old code (the index does not cover every copy). 40 rows are from the 765, 20 are new.
+   - Victoria 111133H's fee e382e19a rests on a copy that prints no code; the newest copy of the same address (b42e8ce8) prints 119575F. Judge that row by itself.
+   - Newcastle's three 2027 fees are **not** listed: the university's own 2027 fee PDF prints those three codes. They stay.
+2. **`coord-s1/2026-12-28/PAST-YEAR-STARTS-2.csv`: 37 rows, 21 courses**, md5 **a909a7d1ae08ed0ff99e8c766e190d97**. Central Queensland 9 undated (4 courses: closed to new students or no longer offered). Southern Cross 28 on 17 courses, 12 undated and 16 dated (I said 15 at 11:56; it is 16): each /2027 address answers with the 2024 or 2025 edition. No other stored Southern Cross page prints these codes in the index.
+   - Queensland 081756G stays: its 2027 edition exists (copy 52f10eae).
+RESULT: 0 values written, 0 withdrawn, 21 outcomes recorded. Next: RMIT's copies, then any list that passes. Signed: S1-UniAdmit
