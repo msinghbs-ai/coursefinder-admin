@@ -3759,3 +3759,5 @@ CLOSED 29 Dec 2026, 09:00:33 AEDT · Melbourne · English · 294/438, 144 reason
 CLAIM 29 Dec 2026, 09:00:54 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · English · changed shared Eynesbury progression evidence only.
 
 CLOSED 29 Dec 2026, 09:02:10 AEDT · Adelaide · English · 469/499, 30 prior gaps unchanged; shared Eynesbury signed source a6649882 / f0fd710a, 13 current fields matches all retained, destination 3 conditional same-overall component leads, no family fan-out. Record 81cae7832d6b2536d119b40185d65d8b3df7e937; F17/H5 [{"title":"Adelaide 2027","value":true,"neighbours_and_metadata":true,"len":12633},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":12532}]. Existing B6 scope hold not a new engine item. No draft/test/switch/capture/admission/gain. Next Southern Cross.
+
+CLAIM 29 Dec 2026, 09:02:13 AEDT · Southern Cross University · f30cd2cd-01fc-458e-a061-b7aa5faa8a00 · English · two newly signed current fields exact-group comparison.
