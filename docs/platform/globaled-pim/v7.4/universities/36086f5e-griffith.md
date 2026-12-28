@@ -381,3 +381,16 @@ Five current signed hash-matched copies (002436M, 002535G, 006423F, 0100240, 017
 28 Dec 2026, 12:04:30 AEDT · EN accepted independent withdrawal delta: 086243C; 1 exact English rows confirmed withdrawn after S1-Acceptance 11:31 PASS, governed S1-UniAdmit 11:54 receipts 466123–466132 across all 10. Reason: other registration's page, own GOLD2 score not proved; no replay. 274/276 scored, 1→2 gaps, +1 reasoned blanks; prior blanks unchanged. EN off/B6. UniAdmit reports all eight courses absent both feeds; not independently retested by EN.
 
 - 086243C | a2c1b99d-e50e-4b2e-9726-8f564160b84c | withdrawn | retained source f7f515e9-5618-4fa6-8e98-b0be5b4b48a6 | own registration evidence required, B6
+
+### FC-175 · 28 Dec 2026, 12:37:31 AEDT · one golden fee specimen recovered, four held
+
+COORD-S1 12:30 §2 and QUESTION 15. Current same-address jobs `36394590` / `2164948e` and equivalent selected-view jobs `f9ad6d08` / `a1218c35` signed exact hashes. The existing same-course guard accepted the 083738D international-view address; stored copy `8cf86f96` prints the exact CRICOS and 2027 international indicative annual A$48,500. Refresh 466219 and recheck 466220; live canary `2f7cfb4f` PASS, hold cleared. Fee amount and period preserved.
+
+| Specimen | Course | Current disposition |
+| --- | --- | --- |
+| 04070ab3 | 121728J | Original 5b0a274b prints A$37,500 but the more recent tested copies do not prove the international fee. Fresh selected-view capture da0bb113 stored domestic 7e32ad74. |
+| 17724a84 | 114295K | October 542e4035 read A$43,000, newest stored same address had no match. Fresh selected-view capture a65d7aae stored domestic daa5946e. |
+| 1b89becc | 086236B | Newer 94404f8e no match; f58b0c3b prints A$45,000 but active mapping gives not_international_view. |
+| a9a38189 | Research Study Abroad 9926 | 14979614 / 32ab7433 no match; current official selected address returns an unpopulated page. A$38,000 unproved for the hold. |
+
+The 086243C retained fee row `417c7a31` remains active and waits for the four holds and independent review. Both capture windows and child requests closed, one Firecrawl credit each, zero AI. No fee rows changed. Check the captured final URL and the signed fee clause before refreshing a specimen. An international request can redirect to a domestic page. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743168&range=A449).
