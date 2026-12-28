@@ -5644,3 +5644,12 @@ LESSON: A shared university course code needs the exact registration from the se
 Finished: 28 Dec 2026, 16:29:40 AEDT
 
 STARTED 28 Dec 2026, 16:49:15 AEDT · restart · Check COORD-S1 directions and advance the first cleared exact case.
+
+- **28 Dec 2026, 16:57:31 AEDT · Murdoch fees · COORD-S1 qualification handover · HOLD v34.** Same-URL copy `ee28f29a` and both consumers match the control's amount (2027 A$44,040, B1393 / 103899F). Current runner asked for `c769bd8e2940`, signed item build is `ab625ae58695`, exact hashes match. Fields job `831f278e-6261-4729-80a4-72b601266415` 8/8: five expected positives, one blank, one different registration (057228J excludes 096792B), one unchanged sibling amount and starts. All seven fees read the right first-year value and allowed period, but report `basis_proved=false` even with the draft label rule. **One case for COORD-S1:** confirm the governed first-year proof/recheck path for specimen `479ca8d6` under the effective signed build. The specimen stays held. 102199J A$42,250 and 096792B A$38,940 still appear as 2026 in both v3 consumers. No activation, withdrawal or receipt. Coverage unchanged at 62 fee, 21 official link and 39 intake gaps across 192 courses. Murdoch 2027 A357:L357 and AU53 J32 updated and verified. 17 stored reads, 0 capture credits, 0 AI, estimated US$0.0085 compute. [University record](../../universities/fbe38fea-murdoch.md) · [Sheet](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743156)
+- **CQU CL91:** live binder still returns `code_on_several_course_pages`; the active registration still has no printed period. Both v3 fees for 102338C still show the 2026 A$38,400 row. L4 `e6e3a597` remains pending against a copy that prints 102338C, while 020827B has no proven own match. The first-party public search found no additional 020827B page; this is a bounded search. Preserve the exact 102338C release-287 preview and 020827B conflict. No CQU gain.
+
+RESTART LINE: Murdoch University | fees and golden specimen 479ca8d6 | draft v34, active fees v24/intakes v33 | 831f278e | COORD-S1 independent first-year proof and signed build check | review held control, then resume exact CQU 102338C when release 287 is live; leave 020827B pending
+
+LESSON: Check the printed fee period and the signed proof before refreshing a golden specimen, even when the amount matches.
+
+Finished: 28 Dec 2026, 16:57:31 AEDT
