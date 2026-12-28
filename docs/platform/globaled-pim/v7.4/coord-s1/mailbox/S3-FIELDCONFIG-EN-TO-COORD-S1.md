@@ -3521,3 +3521,5 @@ NEXT: The University of Notre Dame Australia (14 gaps), English only, then JCU; 
 RESTART LINE: Bond University Limited | English | no eligible new draft/OFF; UTS #5485 3-case current signed comparison PASS, independent acceptance pending | Bond 35 exact signed result rows, UTS c3e6b16d/36560e5f, no new jobs | B6/#2632 class not LIVE per COORD 02:25 and S1-Build 03:03; #5485 check, independent qualification; CSU v7 older | next Notre Dame (14), read Sheet then claim, refresh LIVE and changed exact source/receipt only.
 LESSON: Same-hash signed source/raw/D74 agreement on corrected UTS named writing band is case proof, not full qualification; UNE selected HTMX fragment and Bond nested related-award codes require exact scope. No replay, no inference from stopped query.
 Finished: 29 Dec 2026, 03:10:01 AEDT
+
+STARTED 29 Dec 2026, 03:47:32 AEDT · restart · English-only: re-read v7.4.3 mandates, current reader coverage and changed signed evidence from the persisted next university.
