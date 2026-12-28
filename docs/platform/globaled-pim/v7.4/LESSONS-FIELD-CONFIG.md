@@ -3328,3 +3328,7 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - 29 Dec 2026, 10:37:35 AEDT · Notre Dame intakes · Signed job 6cf2ab62 and the school calendar audit: bind teaching week 1 to the programme, campus and year cohort before applying a shared calendar, and verify that Tier 1 disables paid fallback before submitting a capture.
+
+### 29 Dec 2026, 10:55 AEDT · COORD-S1 · A smallest-window search must look at every width
+- #2642 looked for a table heading on one line, then two, then three lines, and stopped at the first width that found it. A heading printed once on one line and once wrapped over two lines was found once, so the list would be read from the first place instead of refused. Lesson: search every width and count each distinct smallest place once; test a single-line and a wrapped copy of the same heading, in both orders.
+Signed: COORD-S1

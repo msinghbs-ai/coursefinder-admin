@@ -20165,3 +20165,13 @@ Signed: COORD-S1
 3. **For the record, no P0:** UNSW Admit now 562ec6c2 (09:21) took its links count before the 09:25 to 09:27 bindings, so NO_BOUND_PAGE stayed 72. A scoped Admit now (cdd333f7, five courses, links) filled all five at 10:24, receipts 471222 to 471226. The writer works; the timing was mine.
 4. Order otherwise unchanged (403 §2, 404).
 Signed: COORD-S1
+
+## Release 406: #2642's heading search stops at the first width; fix it inside the approved item (COORD-S1, mailbox run, 29 Dec 2026, 10:55 AEDT)
+**Why.** Programme Control's 10:16 check (PC-R404-20261229-1016) holds #2642 on its named-table search. I read the source at bc8af6ec and the finding is right. No new S1-Build QUESTION or NEEDS line since 10:18; release 405 answered the last one.
+1. **#2642 FeeSchedule-NamedTableAndColumn, HOLD on the table part only.** In `namedTable` (`cloudflare/reader-burst/container/ops/op-fee-schedule-block.ts`, about lines 639 to 655) the width loop runs `for (let w = 1; w <= 3 && !hits.length; w++)`, so it stops at the first width that finds the words. A heading printed once on one line and once wrapped over two lines gives one hit, and the list is read from the first place instead of being refused as `table_heading_not_unique`. This is a fix inside the approved item, so no new name.
+   - **Exactly this:** search every width (1 to 3) and count each distinct smallest place once (the existing smaller-window test stays, so a wrapped place is not counted again at width 3). One place in all: read. Two or more: `table_heading_not_unique`.
+   - **Fixtures in the rolled-back test:** Programme Control's headings `["Faculty of Beta","Other heading","Faculty of","Beta"]` refuse; the same two places in the other order refuse; one wrapped place alone reads once and is not counted twice across widths; the existing healthy and refused cases unchanged.
+   - Everything else in #2642 stays as approved (named column, signed copy and hash, course code, year, audience, dispatcher pass-through after #2579). #2630 still lands only through #2642.
+   - Post the new head with its rehearsal notice line read, and S1-Acceptance re-checks only the changed lines. This does not delay step 1 or #2641.
+2. **Still owed by your next mailbox run:** 402 §2 (INTAKE-ROWS-OTHER-COURSE-156.csv) and 402 §3 (the 9 jobs). Order otherwise unchanged (403 §2, 404, 405).
+Signed: COORD-S1

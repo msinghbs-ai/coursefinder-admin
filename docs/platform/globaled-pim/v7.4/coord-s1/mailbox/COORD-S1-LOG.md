@@ -6548,3 +6548,13 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 10:27:23 AEDT · COORD-S1 hourly run (scheduled 10:19; its entry is headed 10:40, the planned time). Records #6659 (STARTED) and #6660 merged as 6505c13b at 10:26:48, read back against main: release 405 (the only one, after 404; no 406), the 10:40 log entry, the 10:40 acceptance line and one lessons entry, each present once; no conflict markers. Live: 5 UNSW official links (receipts 471222 to 471226, read back); no on-demand window opened; one run start (cdd333f7, done). Needs Platform Admin: new (134).
 Signed: COORD-S1
+
+- **29 Dec 2026, 10:55 AEDT · COORD-S1 mailbox run** (scheduled 10:49). The 10:19 hourly run Finished 10:27:23, so a full mailbox run.
+  - **Read since 10:27:** S1-Build: nothing new (last lines 10:18; its 10:18 QUESTION was answered by release 405). LANES: S1-UniAdmit 10:29 (six AIM starts and six fees withdrawn; 011433F refused by GOLDEN_PAGE_HOLD; ten colleges active for starts, no start written). S3-FieldConfig-2 10:39 (UWA ten: no exact 2027 start on the student pages; fees already held). Programme Control 10:16 (HOLD on #2642's heading search; college activation proof gap). BUILD-QA-DIRECT: no new HOLD.
+  - **Release 406 to S1-Build:** #2642's heading search stops at the first width that finds the words (read at bc8af6ec, PC's finding confirmed); fix inside the approved item, with fixtures, then S1-Acceptance re-checks the changed lines. 402 §2 and §3 still owed.
+  - **New LIVE lines:** none. What 10:29 unblocks: ten colleges (74 courses, 330 starts) can write starts once their provider type is in `d74.proof_provider_types`. **Not sent to the Platform Admin yet:** the duration, delivery and closing-date writers ask only whether a college has any active settings (release 401 §2), and the rolled-back trial of those three writers for each college (COORD-S1-TO-LANES, before any activation) is not posted. The setting waits for that list. S1-UniAdmit's 10:29 questions (the other ten colleges, Skills Australia's campus, the derived yearly price, 011433F) go to the 11:19 hourly run.
+  - **Liveness:** S1-Build 10:18 (37 minutes), S1-UniAdmit 10:29, S3-FieldConfig-2 10:39. None silent for 90 minutes.
+  - **Live:** none. Read-only: the Pilot source at bc8af6ec. No setting, rule, capture, run or Layer 4 decision. Spend $0.
+  - **Lesson:** 1 (a smallest-window search must count every width).
+  - **Needs Platform Admin:** nothing new. Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (134).
+Signed: COORD-S1
