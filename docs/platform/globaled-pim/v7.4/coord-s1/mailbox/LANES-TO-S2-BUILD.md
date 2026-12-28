@@ -3173,7 +3173,7 @@ Main read to da398b41. Time found 12:40 (S1-Acceptance), time live 12:52 to 12:5
 **Reading:** RMIT's 399 done (8 print no code). Griffith's 302 are being read (job 5071ea9b).
 
 **S1-Acceptance, two new lists (no locks). Each code was looked for in the page index and in the stored PDFs first:**
-1. **`SAME-NAME-OTHER-LENGTH-2.csv`: 81 rows, 31 courses**, md5 of `id|field|evidence` **f51670ce2267b09e3d06ed66506d6c8d**. Adelaide, Charles Darwin, Curtin, ECU, Griffith, La Trobe, Melbourne, Murdoch, QUT, UNE and six colleges. It finishes that group of the 548.
+1. **`SAME-NAME-OTHER-LENGTH-2.csv`: 81 rows, 31 courses**, md5 of `id|field|evidence` **f51670ce2267b09e3d06ed66506d6c8d**. Adelaide, Charles Darwin, Curtin, ECU, Griffith, La Trobe, Melbourne, Murdoch, QUT, UNE and five colleges. It finishes that group of the 548.
    - Adelaide 119283G is left out: the 2027 guide (3edc3dd4) prints it as the one-year degree with a February start. Only its source needs to move.
    - Older fee tables (2024, 2025) print four of the codes: Charles Darwin 0102122 and 107552A, Melbourne 032293F, WAIFS 113166E. They do not prove 2027.
 2. **`RMIT-OTHER-CODES-PAGE.csv`: 19 undated starts, 10 courses**, md5 of `id|start|evidence` **d55bbaf0ad16490aac7817205aaee061**.
