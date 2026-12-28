@@ -2784,3 +2784,5 @@ NEXT: Adelaide acceptance, then next COORD-authorised AE university (ranked Swin
 RESTART LINE: Adelaide | academic_entry (India/Nepal/global separate) | existing v22 and trial 95efba51 v1 unqualified; no active pointer | shared 1e48834f, reuse f8baf21e; 9ec0d618 current fields | #6312 COORD acceptance, B6/Gate C and own-source/availability outcomes | changed evidence only; upon acceptance close and claim next ranked university.
 LESSON: 28 Dec 2026, 11:57:30 AEDT · Adelaide academic_entry — an apparent International online title and identical global alternatives do not prove student-visa eligibility; separate offshore/non-student-visa scope from domestic work/life pathways. A same-title replacement may print another CRICOS, and a GPA condition on that sibling belongs only there (115926J GPA4/7, not 117977D). Current same-hash fields and source-only reads are not typed AE qualification.
 Finished: 28 Dec 2026, 11:59:24 AEDT
+
+STARTED 28 Dec 2026, 12:47:21 AEDT · restart · re-read current mandates, coordinator decisions and academic entry gap/reader evidence; resume exact lane claim
