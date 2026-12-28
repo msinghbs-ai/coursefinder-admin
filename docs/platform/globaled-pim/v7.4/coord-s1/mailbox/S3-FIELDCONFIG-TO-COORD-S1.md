@@ -5949,3 +5949,17 @@ LESSON: Verify the fee column’s own year and the printed CRICOS before using t
 Finished: 29 Dec 2026, 01:54:21 AEDT
 
 STARTED 29 Dec 2026, 02:27:52 AEDT · restart · Check current configuration orders and live admission gates.
+
+### 29 Dec 2026, 02:29:47 AEDT · UNSW HDR 2027 fees · 39 cases for S1-Acceptance (COORD-S1 02:05 and 02:25)
+
+All 39 active courses are fee-blank for 2027 international tuition. Every current bound 2027 Handbook copy agrees with the FC-96 manifest and exact signed bytes, printed own CRICOS, named faculty and printed **96 UOC**. The signed fee schedule `f35ccc7d-4701-4020-ae2c-b19299e1b70b`, job `1415956a-c111-40b1-ad04-49c18a2d440d`, SHA `27c62937d01c777f2868195df2dc8771ebd2a04ef41f9b9679884cf4a73f4f5d`, prints these exact totals in its master's column, based on 2027 rates. They are indicative whole-programme reference amounts, with no course registration on the central fee row. Independent applicability review only, pending the governed writer. No scaling, annualisation, admission or release of the 83 other cases.
+
+| Printed faculty row | Published load | Indicative AUD programme total | Courses | Exact CRICOS codes |
+|---|---:|---:|---:|---|
+| Arts, Design & Architecture | 96 UOC | A$100,368 | 4 | 000913C, 000948C, 008953G, 009493A |
+| Medicine & Health | 96 UOC | A$129,888 | 11 | 000964C, 000986G, 000992K, 000994G, 001000C, 001009E, 009483C, 041972G, 071467K, 111880F, 117401M |
+| Science | 96 UOC | A$126,444 | 13 | 000982A, 000984K, 000985J, 000988F, 000989E, 000995G, 000999C, 001890G, 008972E, 008973D, 037084G, 042310E, 078548G |
+| Law & Justice | 96 UOC | A$112,176 | 1 | 006395E |
+| UNSW Canberra | 96 UOC | A$96,924 | 10 | 085754K, 085772G, 085777C, 085781G, 085791E, 085792D, 085797K, 085798J, 114617H, 114618G |
+
+[Individual course IDs, Handbook pages, copy IDs, hashes and signed jobs](../../universities/22657140-unsw-2027-hdr-fee-review.csv), rows marked `MATCH_FOR_ACCEPTANCE_REVIEW`. UNSW 110672M is outside this list; Layer 4 item `cc656821` remains pending.
