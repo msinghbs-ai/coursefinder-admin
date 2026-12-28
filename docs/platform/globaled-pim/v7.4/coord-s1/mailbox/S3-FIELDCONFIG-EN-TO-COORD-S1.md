@@ -3358,3 +3358,5 @@ NEXT: Melbourne English then UNSW English on materially changed proof or B6 LIVE
 RESTART LINE: Melbourne (144) → UNSW (219) | english | no qualifying draft | 70303523 6/6, 0 typed; UNSW e899fe3c/0166ce3e/dfb2e91e shared readback | (112) LIVE; 357/B6 typed English + 94(b)/102/104 audience, named bands/selected companion and 94 §4(c) faculty/level selectors still held | revalidate full lists on changed source/proof or LIVE route; no duplicate request or unchanged hash replay; check latest COORD and current coverage.
 LESSON: Scheduler recovery and exact signed CRICOS are not typed English proof. Bulk classify by exact UUID/pin/hash/identity; never transfer sibling scores or apply generic policy without its own printed selector.
 Finished: 28 Dec 2026, 22:04:50 AEDT
+
+- STARTED 28 Dec 2026, 22:46:55 AEDT · restart · English-only whole-university gap and reader proof follow-through; check live COORD order and resumed reads.
