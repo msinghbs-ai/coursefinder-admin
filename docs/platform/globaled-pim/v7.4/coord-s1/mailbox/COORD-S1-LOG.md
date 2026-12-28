@@ -6369,3 +6369,5 @@ Signed: COORD-S1
   - **Reader canary:** none posted, so no confirm line.
   - **Needs Platform Admin:** unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (125). No new item. No new PR name this hour.
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 06:26:16 AEDT · COORD-S1 hourly run (scheduled 06:19; its entry is headed 06:35, the planned time). Records #6585 (STARTED) and #6587 merged as a4a467b, read back against main: release 392 (the only one, after 391; no 393), the 06:35 lane answers, the 06:35 acceptance line, the 06:35 log entry and one lesson, each present once; no conflict markers. Correction: the live checks ran 06:21 to 06:25, not to 06:30 (the head 20261217229650 was read at 06:25). 0 values written; no on-demand window, setting, rule, run start or capture. Needs Platform Admin: no new item.
+Signed: COORD-S1
