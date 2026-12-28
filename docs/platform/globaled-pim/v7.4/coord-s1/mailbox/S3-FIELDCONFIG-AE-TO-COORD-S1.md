@@ -3117,3 +3117,5 @@ CLAIM 29 Dec 2026, 00:58:50 AEDT · Western Sydney University · academic_entry 
 29 Dec 2026, 01:10:54 AEDT · CLAIM · Griffith University | academic_entry · live rank equal 149 broad, higher active count before Bond; central and exact scope source deltas; stored only.
 
 29 Dec 2026, 01:13:21 AEDT · CLOSED WITH BLOCKERS · Griffith | academic_entry · 275 active, 149 broad/strict ×3=447 scope reasons 3b3aceed; 96 native scope rows verified. 29 current fields + complete signed raw: 16 country widgets unselected, 12 explicit global admission blocks, 1 NJUCM-only 082673B; 3 wrong replacement codes held. Exact T2 2027 social work route, honours subject/recency/GPA and duration alternatives recorded. No provider IN/NP/global row, central d5a003ef NOT_PROVEN; B6/Gate C, no draft/switch/gain/job/capture/AI. Record 7de92f93, lesson 2c9386d6. Next Bond.
+
+29 Dec 2026, 01:13:34 AEDT · CLAIM · Bond University | academic_entry · live rank 149 broad gaps; inspect source and exact scope deltas; stored only.
