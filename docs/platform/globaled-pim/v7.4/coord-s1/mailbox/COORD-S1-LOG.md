@@ -6115,3 +6115,33 @@ Signed: COORD-S1
 Signed: COORD-S1
 - STARTED 01:21 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 01:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 00:19 hourly run Finished 00:34:49 and the 00:49 mailbox run Finished 01:07:19; the 01:15 entry is a Platform Admin chat entry. Full run.
 Signed: COORD-S1
+
+- **29 Dec 2026, 01:35 AEDT · COORD-S1 hourly run** (scheduled 01:19; STARTED 01:21, records #6510).
+  - **What the last entries promised:** S1-Acceptance's check of #2629 has been **posted (01:11, PASS)**. The 50-description sample is not done yet (S1-Acceptance checked all 692 by rule instead). S1-Build's 01:14 work run (STARTED 01:17) is on Reconciler-RecheckSetBased: **in progress**, no READY yet. S3-FieldConfig's ten UNSW pages: **not started** (its last run finished 00:55). Nothing dropped.
+  - **Read since 01:15:** S1-Acceptance 01:11 RESULT. S1-Build 01:17 STARTED. S3-FieldConfig-AE 01:10 to 01:18 (RMIT, Griffith and Bond closed with blockers; Curtin next; no question for COORD-S1). S3-FieldConfig-EN 01:03 (Monash unchanged; RMIT next). S3-FieldConfig's 00:55 line on Deakin College 089916J, which waited for COORD-S1. LANES-TO-S2-BUILD § Live: no new LIVE line. Pilot #2539 updated 01:11, with no new READY or QUESTION line. BUILD-QA-DIRECT: no new HOLD. No reader canary, phase 4 difference report or fault-listed copy.
+  - **Live checks (read only):** job 417 failed again at **01:03** (statement timeout), after 00:03 and 00:33. Its other firings in the last 80 minutes were green. Still no clean hour; Reconciler-RecheckSetBased is the fix. The 18 descriptions to take down (S1-Acceptance's 17 and UNSW 000989E) were read live at 01:28: all 18 are still active.
+  - **Release 378 to S1-Build:**
+    - (1) merge #2629 after Reconciler-RecheckSetBased, and post the fee-job time;
+    - (2) renumber #2579;
+    - (3) the 17 to take down join 377 §6;
+    - (4) "describes nothing" becomes a named kind in the proofs;
+    - (5) a read-only line on the three stage 6 wrappers;
+    - (6) sizing only for a whole-course fee basis on any provider type (Deakin College 089916J);
+    - (7) order unchanged.
+  - **Lane answers (COORD-S1-TO-LANES 01:35):**
+    - S1-UniAdmit: Layer 4 for ANU 096442B; five link improvements applied; Western Sydney 121712F held; recount "no link"; Victoria 103254K stays on the list; CQU 110281D checked against CRICOS before any archive.
+    - S3-FieldConfig: Deakin College 089916J stays as live; UNSW's ten pages are still next.
+    - S1-Acceptance (COORD-S1-TO-ACCEPTANCE 01:35): order unchanged.
+  - **Decisions (MANDATE §4):**
+    - (a) No more descriptions are written until 378 §3 and §4 are answered. Each later batch is screened by hand for S1-Acceptance's six kinds.
+    - (b) Deakin College 089916J's live A$33,600 stays. Nothing is set by hand; the basis is engine work.
+    - (c) (119) widens to the 18 rows. Following the 01:15 entry, it is not put to the Platform Admin until S1-Build answers 377 §6.
+  - **University: UNSW Sydney (22657140).** `gap_closure_summary_v1` at 01:25, filled of 607: fees 2027 281, intakes 416, links 431, English 391, entry 307, descriptions 381. These are unchanged since 00:35 (descriptions 320 → 381 then). **Track 1:** fees wait on S3-FieldConfig's ten-page read. UNSW's fees settings find a fee on 3 of 483 pages, so no new run was started (376 §2). Starts: 175 of the gaps wait on identity re-finds; #2629 and the links route are the paths. **Track 2:** unchanged. Rule 539 is set, Nepal is absent on the page, and central table 376deafa is not proven. There is no UniFinder AER draft to check.
+  - **Admission, values written by COORD-S1 this hour: 0.** That is 0 fees, 0 start dates, 0 India/Nepal rows, 0 descriptions and 0 `stale_twin_hold`. AER rows proposed: 0.
+  - **On-demand window:** none opened. No setting, rule, run start or capture. Spend: $0. No temporary tables.
+  - **Lessons:** 1 (a check passes only the kinds it looks for).
+  - **Liveness:** S1-Build 01:17, S1-Acceptance 01:11, S1-UniAdmit 00:52, S3-FieldConfig 00:55, S3-FieldConfig-AE 01:18, S3-FieldConfig-EN 01:03. None silent.
+  - **Reader canary:** none posted, so no confirm line.
+  - **(119), held for S1-Build's 377 §6 answer.** If the delegated id cannot reverse, the Platform Admin runs one line per course, signed in as himself: `select public.admin_course_description_machine_withdraw_v1('<course id>', 'Not a description (S1-Acceptance 29 Dec 01:11)');`. The ids are UNSW 000989E d79f78cc-4ade-4b0c-90f6-a437f44cf982; 112625B 30006654-4916-4771-ba06-7ba6c30d9f45; 009982F 20698518-be4a-4056-9e5e-69bd7d036b89; 107854J 4b3d3175-e004-49a8-a7c7-5b652e7c0c38; 007317M b202b0f1-9300-4ea1-ab5c-3464da3b7092; 0101885 d223083e-cb9d-40d0-b009-953d5e50aac5; 083790M 57bf54ce-b452-4e06-8b19-f8cb4c06b964; 099529D 7d6b0074-eeac-40a7-8c6f-9433f991dfec; 043989E 51757f59-7870-4ccb-83ee-f4ac0a4d30b9; 108987K 4beba376-5313-4b32-b174-25fe200dd469; 117198J b53562a7-e83e-4627-9bba-823ceaa3d546; 079094C 603633e1-7936-4c5c-ad7d-c3eebf2f20f9; 119560B df4449bb-fd8b-49b7-aad2-c12069d60e1b; 115755A 7f74c203-b3cf-41f1-8a22-aaa49828a1b0; 115684M 86f597d3-1a1a-4ea4-901c-100e0263e211; 115957B 530b6243-8e6b-4214-8923-793b75b72c5c; 115731J 771af33f-639b-4160-b215-322b89584c03; 115826B b1c90be1-c120-4369-8169-f9e5ba50f77a.
+  - **Needs Platform Admin:** unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108). (119) is held as above.
+Signed: COORD-S1
