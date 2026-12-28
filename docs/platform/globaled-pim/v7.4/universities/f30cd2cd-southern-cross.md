@@ -705,3 +705,13 @@ Controls: 115098G, 120837A, 102984F, 110584M, 104631D. The key is not registered
 ### EN governed receipt reconciliation (read-only)
 28 Dec 2026, 14:07:56 AEDT · EN governed receipt reconciliation: 138/153 → 127/153 scored, 15→26 gaps. 11 exact EN rows withdrawn by S1-UniAdmit after independent 13:53 PASS; 11 new reasoned blanks: 016157C, 016179G, 019840D, 086031D, 086102E, 097605B, 104730A, 115093A, 115094M, 115141J, 115142H (other-registration evidence; applicable own GOLD2 not proved). Receipts 466531, 466533, 466536, 466537, 466538, 466539, 466543, 466548, 466549, 466552, 466553. Existing reason ledger preserved; no EN writer/switch/gain. B6 held. Exact rows and lifecycle readback 5db084ba.
 Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet Southern Cross 2027 L12 / Field Configuration AU53 H24 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
+
+
+
+### 28 Dec 2026, 15:04:54 AEDT · English manifest 5/replaced 4 cross-field scope review
+28 Dec 2026, 15:04:54 AEDT · EN manifest 5/replaced 4 · 1 independent withdrawal proposal, 127/153 scored, 26 reasoned gaps unchanged. 111198B Diploma IT original 6fdc61ac-2787-4ac3-9fd6-66fc405386e1 job 67c9bfb1-903d-4eef-bf90-4dad780300a0 full signed 2026 page only 111518B Melbourne (other active registration), IELTS5.5 overall. Both same title, no own code in 13 exact signed copies and 2 provider-linked signed PDFs. COORD 14:15 §5a independent withdrawal proposal, lifecycle separately, not automatic retirement or assertion of absence. Existing row still active. No EN writer/draft/activation/capture/admission/gain; B6 held.
+Exact active retained row/score and original evidence:
+```
+111198B | b69a9f28-6f01-4349-8d6e-5c8bd1f05700 | 6fdc61ac-2787-4ac3-9fd6-66fc405386e1 | IELTS 5.50 {}
+```
+All original signed page-text results hash match and nontruncated. Bounded search counts do not prove universal absence. No typed English route, no source credit or canonical change.
