@@ -850,3 +850,31 @@ All page_text e0ae509c; full digest match. Course structure, progression/placeme
 | 115569C | d7bfef28-b830-40bc-9dab-7e8859e98d87 | f92d2837-392e-4a86-914e-5308e2ee058a | 9cbb62d8b54f1eb4c9832e1f992e6cec712dc17733c03e20d13a95b5c95b3bbb | https://coursehandbook.mq.edu.au/2027/courses/C000416 | 2027 own award page gives course structure/inherent or onward articulation, not a first-entrant minimum. |
 
 §4f: 95 distinct gap keys revised with evidence (79 guide + 16 additional Handbook); 181 unchanged gap keys keep original recorded reasons. Entire 276 gap list reconciled to prior exact-key register and three scopes before writing. No new native first fill, partial add, replacement, withdrawal, or consumer receipt. No writer route, no draft, no switch-on; existing two historical matrix correction leads remain held. Sheet Macquarie entry 2027 A1788:L2073 — all 286 rows verified (285 rows for 95 keys × three scopes plus one status row), predecessor A1787:L1787 unchanged, G6 / Macquarie 2027 J6 / Field Configuration AU53 G10 verified exact append and original formats. Native WRAP/TOP new rows; no validation/chips/rich text overwritten; visual render not performed. Lesson: compare current 2027 exact CRICOS/guide table with July 2026 country chart, do not copy older IB values or assume a global degree requirement maps into India or Nepal. Hand-on COORD for A14/B6 typed current-build qualification only after cutover; no replay. Next Adelaide (272 gaps), after COORD acceptance; current signed-source or independent decision only.
+
+### EN 28 Dec changed-source close
+28 Dec 2026, 12:02:21 AEDT · Macquarie EN changed-evidence close: 306 active, 222 with active overall, 84 exact gap IDs match the original 21 Dec manifest (no added/removed). 1 linked gap 097293B, 83 no official URL, 23 selected bound. Shared ab625ae58695 job 5b569644-4efe-465f-980a-d6c6faa09228: 20 changed signed fields copies / 25 gap keys, all digest-matched, all intl=false; 3 O6.5/reading6 only, wrong/unverified identity/no complete group. One exact code only (097293B), but null IELTS and audience=false, same ELP placement scope as prior. 2027 signed handbook e0ae509c 38/38 hash matches and guide 1eedb952 signed 65ab79e7/aaeb0f20 hash match, zero literal overlap with 84 exact current codes; AE's 95 leads are separately scoped, not EN proof. COORD 11:30 start-specific 64 "not found" decision applies only to starts; cannot carry absence to English. 83 identity + 1 ELP scope still recorded; no current EN pointer, no qualified 8-case fixture, B6/Gate C held. No new read/capture, draft, switch, rebind/admission/withdrawal. No correction of 075265K without new full applicable group. Keep earlier 84 reason register.
+
+| Exact gap(s) | evidence | SHA | printed codes | IELTS typed | hold |
+|---|---|---|---|---|---|
+| 099563B | 0b782aac-994c-409e-ab15-f379be6f9944 | bbc663905d578e9f69f6248c841c6dd59822e34f21708057e321f594258e4c77 | none | O6.5 R6 | intl=false; partial/no own code |
+| 099550G | 10686632-2306-40e5-832c-0b5c4a725eb6 | 4dcbe3c329114be03c7bec8c0bb10dc29ec48df4152c1dee1c654ee8b7ea296c | 083810A | null | intl=false; identity/no score |
+| 099553D | 14cb951d-a587-473a-b383-1ac103412cee | 175ff646c016ae514fa8bae057cf51ab63d20437fc60073c10df55ed44756ab4 | none | null | intl=false; identity/no score |
+| 099524J | 1ae0cd16-4353-449a-a863-a60490a6f6c5 | 479d183d931acd7416aca093fa4e733fa0f46394ee17995ab0a364f12d4b24a6 | none | null | intl=false; identity/no score |
+| 027361G | 1e4239b9-a023-4312-bdf9-9f7a122e7e0a | abcec729d2f10612ac2c1e951a2f8873a94637a35c935400d742ff8f41bcfe27 | 001396M | null | intl=false; identity/no score |
+| 099517G | 1fff0ed6-8af6-4b1d-be09-0fe963080980 | 2f1498d8b0b084c621033d1a05148c69004842fc6eae8a7496495ead7d807f1b | none | O6.5 R6 | intl=false; partial/no own code |
+| 097293B | 86cb5657-d571-427c-ad24-548f26f85525 | 514fef35645213b8830277e2d3b2f3c3f86e32b1dfeea2c970a09f88c7b74fc7 | 097293B | null | intl=false; ELP scope |
+| 099518G | 940a304b-972f-4df0-9101-a536fd2da5ff | 7c3de2e5c31d7fb98de185f82a6284d4aeaa1b1fed8f20d1e3cfb6bc17e59f44 | 099515K | null | intl=false; identity/no score |
+| 099607F | 9cf7583d-8e8f-4891-95f2-2d4a87c83abf | d87c9312bc27a0af22ef4bbfc572135ddfba169b80ee7356f8263cf5811738a8 | none | O6.5 R6 | intl=false; partial/no own code |
+| 099528E | 9d59a94c-17c9-46da-8002-66c0d1a119cb | 077d4352e2b67f0e09cdedf1f97b1a0e1377cb5aa2d24b984c823d42a9e71d25 | 079306G | null | intl=false; identity/no score |
+| 037296G, 037297F, 088047B, 092514A, 094224F | b243549e-1f3b-4c8b-b602-6acd9a32799b | bcbe86e918176fa96f13433432a4aec25c35d81a0448e8f4b87cc4172d34c73b | none | null | intl=false; identity/no score |
+| 099587E | b603547b-0497-4c57-b0d5-659de9bbc674 | 5ebf33b560ea5393679186db7ea1ca2898b6f3fc4fd89a19f7738a1e2c5c4aa3 | none | null | intl=false; identity/no score |
+| 099560E | b698bfa0-9279-432a-9a10-967831d306b0 | d488b6d55c69fedaabd71fc4225e8bb55b565db9cfe532c64fc0d28e42e8bbb8 | none | null | intl=false; identity/no score |
+| 099535F | c2836924-ffb5-471d-9eea-e62869587787 | 8f586302df38fb521d1b32ec10c4f28447f7c20d5f0c704247f2ce3a3c361d3c | 116112F | null | intl=false; identity/no score |
+| 099609D | c60789bf-ed31-40c3-8995-b4bc43ecf6da | 3a35729381be56d3163356cc88414432bd6471f564b3d6668ebd5e0e7eecba3a | 099175C | null | intl=false; identity/no score |
+| 099569G | cf2f7d73-56c2-40ea-85ea-e485a0a78be5 | 36423fe16c30cebd31f067c54258c3c1bdc009516c6ff5374ee667cbdebf3295 | none | null | intl=false; identity/no score |
+| 099603K | e30834b9-040d-4b8a-9087-80cdbecc9e87 | f2ce6c509bd6243602dedecc0b7fb044a7a09a6bc2fdb9791ebbf4ae382ead3a | 099558K | null | intl=false; identity/no score |
+| 099527F | e3a711e2-f52c-4ec9-a45a-9d3f33424b5f | 02a0e4568a1bd7c9c3558bfe630559df10e9d4f86ba0923314f42c70d6152aaf | 047327M | null | intl=false; identity/no score |
+| 0101343, 099554C | e4c8a096-5db2-4311-8467-3bd4127e2d78 | 9ff0581a5dcfda2fd455539cd816e448cb2086b22a6561b0fafdefff5408f512 | none | null | intl=false; identity/no score |
+| 0100921 | f88df0ac-3792-4fad-ae45-22932e800bcb | a6d511879745851871a31e6ab483742942e6c417798dcea7bf7c96a7c779c9a5 | 0100139 | null | intl=false; identity/no score |
+
+Sheet Macquarie 2027 L12; Field Configuration AU53 H10 native readback, neighbors/formats/notes preserved; visual not inspected.
