@@ -431,3 +431,9 @@ Lesson: Compare the actual active module mapping and typed proof. Matching raw f
 ### EN governed receipt reconciliation (read-only)
 28 Dec 2026, 14:07:56 AEDT · EN governed receipt reconciliation: 274/276 → 268/276 scored, 2→8 gaps. 6 exact EN rows withdrawn by S1-UniAdmit after independent 13:53 PASS; 6 new reasoned blanks: 003428C, 079926A, 086237A, 086239K, 092427M, 093519K (other-registration evidence; applicable own GOLD2 not proved). Receipts 466521, 466528, 466529, 466566, 466567, 466586. Independent PASS changed earlier HOLD 086237A/086239K: cited 5y vs retained 5.5y; selected other code. Existing reason ledger preserved; no EN writer/switch/gain. B6 held. Exact rows and lifecycle readback 5db084ba.
 Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet Griffith 2027 L12 / Field Configuration AU53 H38 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
+
+
+
+### EN lifecycle readback
+28 Dec 2026, 15:08:56 AEDT · EN lifecycle reconciliation: 268/276; 8 gaps → 268/275; 7 gaps. 1 S1-UniAdmit approved holds 14:58/14:55 (old course suspended, not archived): 003428C→115630C (466687). All replacements active/scored; no EN fill or mutation. Existing reason ledger preserved, old suspended excluded from active measure. B6 held.
+[Exact receipts](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md), 3a08efd208dfa1085564e31eb0f09259d4f3684f. No independent feed re-test.
