@@ -2569,3 +2569,26 @@ CLOSED 28 Dec 2026, 10:57:52 AEDT · UNSW Sydney · english · gain 0 · blocker
 CLAIM 28 Dec 2026, 10:58:05 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · english · S3-FieldConfig-EN · changed shared 046262J 2027 handbook signed 29a3e610/7c1102e1; Layer4 910 and COORD wrong-link decisions, exact EN only.
 
 CLOSED 28 Dec 2026, 11:00:00 AEDT · The University of Melbourne · english · gain 0 · 127 blockers. New 29a3e610/7c1102e1 current-build signed reads c7db64d7 unchanged hash, 046262J exact 2027 own CRICOS, audience false and no typed/IELTS, mismatch remains; prior entry redirect 09984e80 not admission. 085950F intervention 910 awaiting_input. S4 wrong-page 5 keys all English blank already. 313/440 unchanged, EN off. Record 409196fe, lesson feedf36c; Google Sheet Melbourne O1101/O1163 and AU53 H15 exact native readback, neighbors/formats/notes preserved. Zero new jobs, credits, drafts, switches, canonical writes.
+
+PRIORITY TRIAGE 28 Dec 2026, 11:00:41 AEDT · COORD 10:40(d) 219-row fees/starts list: exact (course_code, evidence UUID) intersection with active English yields **25 active English rows on 18 active courses** (7 same-name/other-length, 1 same-name/same-length, 12 other-name, 1 parked, 1 several-other-code, 3 other-code-not-in-record). Evidence-only intersection would have wrongly included 5 own-code sibling rows; excluded. This is a read-only work queue, NOT independent PASS or withdrawal authorisation. UNSW three rows separately checked above; other cases to be read exact one university at a time (same-name/other-length priority requested by COORD; not all necessarily wrong). Preserve appropriate course-specific siblings; no bulk action.
+
+| University | course | manifest group | evidence | English row IDs | listed code |
+|---|---|---|---|---|---|
+| Alphacrucis College | 108339J | other name | c183b66e-6408-4dea-9823-73e45576621f | 11daf4f5-f325-42cb-9e0e-cc2bc1b0e1df | 108382F |
+| Alphacrucis College | 116462F | other name | 18a9d7be-2e33-4f5d-8ea6-002f6fbcf438 | efea48a1-d9bf-471a-b87c-98fbba108b8b | 080053B |
+| Curtin University | 023967K | other name | f902be7f-6f17-4ed9-b32e-e8ab421e7828 | 791b3d83-3ba4-4ce9-9eb5-405acda94523 | 112416M |
+| Griffith University | 086243C | same name, other length | f7f515e9-5618-4fa6-8e98-b0be5b4b48a6 | a2c1b99d-e50e-4b2e-9726-8f564160b84c | (none printed; same page address) |
+| La Trobe University | 095556M | same name, same length | 5e02b135-ef87-4082-a55a-c7d1b2e79436 | ee828145-60cd-440d-9cd4-7112a1c6f3f1 | 114827J |
+| Monash University | 079581K | other name | 131bf747-4240-4b04-bec7-98ff76a19317 | 40f9fdf3-2ea9-4b3d-a0dd-69ca4ff18d51, 6bad3de3-071b-4b83-93b6-e2ae46d9dd30 | 083682D |
+| Moore College | 111610F | several other codes | 92e7c584-463c-4e91-a135-a4161f13b585 | 06342fde-d03e-4ee6-bbb6-0dbb453ae1bc | 041656J 111611E 111612D |
+| University of Tasmania (UTas) | 009321K | parked | 18811cc3-6af0-41aa-a0d3-40e3c390a036 | 2d411b3f-fd87-43d2-ae64-25d8f676790a | 059006G |
+| University of Tasmania (UTas) | 099192B | other name | 255b1a91-0185-47a5-9ded-d618955f0fce | 0e26aee1-9871-4828-abee-a2c26496c0ee | 107736D |
+| University of Technology Sydney (UTS) | 121204D | other name | 8f5a658b-bf0e-44cd-8060-364ea58cba8b | 1b0af89f-93f0-4b6f-9413-b3281faaa8c6, 61f44259-ffa2-4ad1-aba7-f42cf7ce15d4, 8f190a94-ddff-4b91-b7ee-d26e7c2abe61 | 030867M |
+| University of Wollongong | 028395A | same name, other length | 0ea9df62-044e-44c8-98ae-284d328e6adb | b3f88152-820b-4ac3-bb2b-6431294e2e24 | 118535M |
+| University of Wollongong | 094208F | same name, other length | adc7a5ae-86a8-4570-bde6-4d1dc7b681f5 | 6aaee66c-4dd4-46b9-a344-4564fd0d22e7 | 094207G |
+| University of Wollongong | 094802K | same name, other length | 13b9a87b-621e-43f2-8772-16a50e84aa0a | 7f777fa5-f531-4d7a-87ed-3e8136670710 | 118537J |
+| University of Wollongong | 099636A | same name, other length | f464f118-180c-4aa6-9690-cde1ef6f38f6 | b5116059-24fb-4343-9dd6-834323c0b419 | 118192G |
+| University of Wollongong | 099678B | same name, other length | 42dfd5f1-60d8-4a19-858b-529d5e5dba54 | a7f182d6-f9ee-472e-ae77-3ec1f21df17f | 099679A |
+| University of Wollongong | 102894H | same name, other length | 9fd5371d-8806-4e20-b90e-83a994bfa0b0 | c25c7051-cb23-4ba8-ab07-d2a6d62b7bb7 | 118536K |
+| UNSW Sydney | 085468E | other name | c00cc1ea-7837-47c3-bac6-ed884d6507e3 | 1564614c-b52e-4e20-9d85-13c884b01098, 2a94c688-94ed-4b05-89fa-49756ffc1c09, 9364e93d-4657-4b2c-81c2-397a8adebe6e | 106822C |
+| Victoria University | 113574M | other code not in our record | 2e422ccd-57f7-4ac2-930a-701154625591 | 1afa6438-ab15-4ef4-88d0-54d61233bfc3, 24733d9f-7576-4d6e-b61d-0228dc923816, 393455f1-31fa-46e4-88d7-baefee81f427 | 111750E |
