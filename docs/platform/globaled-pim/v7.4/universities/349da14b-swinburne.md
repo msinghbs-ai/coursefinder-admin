@@ -543,3 +543,11 @@ COORD-S1 10:40 replaced the earlier shared-view instruction with the tested clic
 ### FC-167 · 28 Dec 2026, 11:36:12 AEDT · 121173F canonical and two-feed read-back
 
 Starts v33 is active and fees v28 is active. S1-UniAdmit bind event `465896` tied the exact course to copy `53a367e4` using signed job `90f678a1`. Canonical 1 March 2027 `971727c0` is active on that copy; 2 August `cb3a98d9` remains active. The 1 January row `1470e5f4` is withdrawn. Both Website v3 and Zoho v3 returned exactly those March and August 2027 start dates on the course. One restored dated start verified, zero admissions by this pass. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743110&range=A884).
+
+### FC-169 · 28 Dec 2026, 11:57:51 AEDT · why the dated-start gap rose from 223 to 224
+
+121173F remains correct: intake v33 activation `465895`, bind `465896`, Admit now job `2299f57e`, active March row `971727c0`, August retained. Both v3 feeds return precisely 1 March and 2 August 2027. Fees remain on v28.
+
+The independent change is **092705E**, Bachelor of Laws / Bachelor of Media and Communication, 260 weeks. S1-UniAdmit withdrew both of its dated 2027 rows, 1 March and 2 August, under receipts `466081` and `466091` after S1-Acceptance PASS 11:31 (3). The March restoration on 121173F did not add a newly covered course because its August row was already active. 092705E has zero dated starts and both v3 feeds return an empty intake list. Its [currently bound shared-title address](https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-media-and-communication/) prints sibling **119095M** (234 weeks) only. Current-build text job `8dfd2fdf-96c9-4574-b452-734e27c667ca` signed the bound `be260a94` and latest sampled `2231f25c` hashes, no own code on either. The live identity guard returned `printed_other_code`; the signed CRICOS index returned no alternative own-host copy for 092705E. Its canonical link is still present and is a separate link-review case for release 336. Preserve the active CRICOS registration. No capture, rebind or writer action by FieldConfig.
+
+Lesson: Account for verified corrections separately from total gap movement. A second course can lose its last valid start when sibling-derived rows are removed.
