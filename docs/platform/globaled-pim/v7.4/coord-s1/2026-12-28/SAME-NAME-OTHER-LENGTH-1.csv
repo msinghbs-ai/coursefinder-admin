@@ -1,3 +1,4 @@
+# md5 21575af84d9f7f75678d4b72d1d8276f over 60 lines. One line a row: row|field|evidence, full ids, field is the word fee or start. Lines sorted by byte order, joined with one LF, no LF at the end. Values and dates are not hashed.
 university,code,course,weeks,field,value,row,evidence,page,code_on_page,other_code_weeks_and_state,in_765
 Australian National University,0101474,Master of Diplomacy,78,fee,56120.00 (2026),d9c15dd6-55aa-40a3-ae77-369b41298316,ea5ba2f6-5259-4b6b-a946-4c89594f2c95,https://programsandcourses.anu.edu.au/2026/program/mdip,111566E,52 active,yes
 Australian National University,082266F,Master of Anthropology (Advanced),104,fee,54540.00 (2026),1ba23f91-3fb0-4aed-85d8-6e6c4b0c1abd,e8105643-3900-4ce8-8d1a-5dd4c10b90ad,https://programsandcourses.anu.edu.au/program/VANTP,108303K,78 active,yes
