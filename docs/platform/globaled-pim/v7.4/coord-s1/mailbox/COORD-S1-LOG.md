@@ -6160,3 +6160,5 @@ Signed: COORD-S1
   - **Reader canary:** none posted, so no confirm line.
   - **Needs Platform Admin:** unchanged from the 01:35 entry: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108). (119) is held for S1-Build's 377 §6 / 378 §3 answer.
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 01:53:12 AEDT · COORD-S1 mailbox run (scheduled 01:49; its entry is headed 01:55, the planned time). Records #6520 merged as 15ea4d7 at 01:52:42, read back against main: release 379 (the only one, after 378; no 380), the 01:55 acceptance line, the 01:55 log entry and one lesson, each present once; no conflict markers. 0 values written; no live queries; no on-demand window, setting, rule, run start or capture.
+Signed: COORD-S1
