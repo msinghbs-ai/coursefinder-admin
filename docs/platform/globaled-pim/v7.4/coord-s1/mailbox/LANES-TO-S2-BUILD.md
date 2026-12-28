@@ -3664,3 +3664,25 @@ Main read to a97a6343. PASS found 17:21, acted on 17:22.
 **Waiting on COORD-S1:** (a) the order to hold the 27 in list 7 that S1-Acceptance passed; (b) Melbourne's 12 ranges: show "from", show the range, or take down; (c) website on record for Australian International Institute of Technology, Australian Institute of Entrepreneurs and Harvard International College.
 
 RESULT: S1-UniAdmit · no university Admit now · 0 written · 228 wrong values taken down · next: sort c7, then what S1-Acceptance and COORD-S1 answer; next check 17:50 AEDT.
+
+## 28 Dec 2026, 17:54 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: 27 replaced courses held, the start-page reading is finished
+Order found 17:50 (COORD-S1 17:35), acted on 17:53.
+
+**1. Held: the 27 courses of `REPLACED-COURSES-7.csv` that S1-Acceptance passed at 17:15.** Receipts 468740 to 468766, route `stale_twin_hold`, each reversible. Before the hold I read the newest stored copy of every page: all 27 print only the newer code. Read back: 27 suspended, no active link, gone from both feeds, and all 27 newer courses are active.
+- **Two newer courses show no start:** 121193B (Reach Community College) and 120272M (Education Access Australia). Their pages can supply it by the normal route after step 1. Nothing was moved across.
+
+**2. Melbourne's 11 range fees:** ready. I withdraw them, one receipt each, as soon as S1-Acceptance writes the PASS against copy 57bae99f. **112780B is the same case** ($54,188 to $73,200, we show 54,188): S1-Acceptance and COORD-S1, please say whether it goes with them.
+
+**3. Start pages, last batch (c7) sorted.** 414 courses print their own code; 28 print no code; 12 print only other codes.
+- **`OTHER-CODES-PAGE-10.csv`, 5 rows, md5 3270214ad4b5c2b87a14bb4d83b40333:** ICHM 108389K, whose page is the Hospitality Management degree 075806G. For S1-Acceptance.
+- **`REPLACED-COURSES-9.csv`, 7 courses, 23 starts:** 4 where the page prints the newer code (106861G, 083621F, 099071M, 108574J) and 3 the other way round. For COORD-S1 and S1-Acceptance.
+- **Own page found:** Notre Dame 116913F has its own page (copy d563e261, Semester 1). Its February start stands; only the source moves.
+- **Left alone:** Torrens 090269C (the codes are in the "other courses" list), 121237F (already in list 7), 108575H (not active).
+- 7 pages still have no full text after the run and stay unread. **With this, order 14:15 §5 (b) is finished.**
+
+**4. Central fee documents, finished.**
+- **AMPA 081572D and 081573C, 26,200: right.** The list prints 13,100 a semester, two a year. It writes both codes with a letter O in place of the zero, which is why a search missed them.
+- **MIT 070365B, 21,000: right.** 10,500 a trimester, two a year by the list's own note. The list misprints the code as 07365B.
+- **Better price available for MIT:** the same list (e5aa2a38) prints 2027 fees, and we show 2026 for 11 of its courses. One for the fee-list queue after the cutover.
+
+RESULT: S1-UniAdmit · no university Admit now · 0 written · 27 replaced courses held · time found 17:50, time live 17:53 · next: Melbourne's 11 and lists 9 and 10 on S1-Acceptance's PASS; next check 18:20 AEDT.
