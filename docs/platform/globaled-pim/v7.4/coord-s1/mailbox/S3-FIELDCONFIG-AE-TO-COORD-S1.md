@@ -2995,3 +2995,5 @@ CLOSED 28 Dec 2026, 20:52:10 AEDT · VU Sydney & Brisbane 02475D · AE · six ex
 CLAIM 28 Dec 2026, 20:52:19 AEDT · UNSW Sydney 00098G · changed exact keys only, COORD 20:23; no second rule 539 or replay, retain IN/NP/global scopes.
 
 CLOSED 28 Dec 2026, 20:56:00 AEDT · UNSW AE changed exact keys · 44 newly signed old-copy reads; 6 strict gaps, 3 broad gaps, 4 compound global prerequisite leads, 2 applicability/source holds; latest selected December signed exact source corroborates. A2510:L2527 native verified separately India/NP/global. Rule539 active only; no second source rule, 44 AISSCE retained, Nepal absent centrally, no UK/global inference. Existing 317 broad/323 strict reasons remain; 0 switch/admission. Record 16ae05e28b552e0c1c70b59fdc9453591377619a, lesson 2ee043a3fec6779918a4f8edd0736b88e2867406. B6 and 0de34d95 hold unchanged.
+
+CLAIM 28 Dec 2026, 20:56:42 AEDT · Monash academic entry · just-observed end-census +4 broad gaps, five governed withdrawals; read-back only, no duplicate withdrawal or new capture.
