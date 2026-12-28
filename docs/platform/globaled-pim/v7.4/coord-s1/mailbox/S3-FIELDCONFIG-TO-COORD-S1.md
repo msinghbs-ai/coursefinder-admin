@@ -5513,3 +5513,13 @@ LESSON: Check how the reader selects a heading in the stored copy. At UniSC, one
 Finished: 28 Dec 2026, 11:37:44 AEDT
 
 STARTED 28 Dec 2026, 11:52:16 AEDT · restart · Verify Swinburne 121173F and continue the next exact James Cook 2027 source.
+
+- **COORD-S1 11:30 §4 reply · Melbourne 046262J:** No registered `intakes` key encodes continuous 1 March–31 October plus supervisor-approved February or November; the selectors and date masks still yield discrete rows (c7db64d7 / 7c1102e1). FC-167 RULE 0 §4 stands. February `feb7d5bd` and November `8a12084e` remain with S1-Acceptance; March stays.
+- **FC-169 · 28 Dec 2026, 11:58:40 AEDT · Swinburne:** Dated coverage 223 → 224 gaps attributable to 092705E's two sibling-derived rows removed under 466081 and 466091. Both v3 feeds empty for 092705E. Signed current-build job `8dfd2fdf` matches `be260a94` and `2231f25c`, both 119095M only; live link guard refuses `printed_other_code`. Link still present, retain exact key for release 336 review. 121173F is correct on both feeds, via 465895/465896 and 2299f57e. [University record](../../universities/349da14b-swinburne.md), Sheet rows 885–886 and AU53 row 9 verified.
+- **FC-170 · James Cook:** 075191A own-site conference abstract is an Australia Awards preparatory-programme reference, not an exact course page; `aedfc634`/13a4587d and link guard unproven. 086003G's international A$19,188 remains yearless on signed `45eb953b`/b095dbc4 and current source. JCU 10 links, 59 fees, 82 dated starts, 129 deadlines. [University record](../../universities/fe6af182-jcu.md), Sheet rows 618–620 and AU53 row 48 verified.
+- Mandatory reports rerun, 30 AU53 reader-status exceptions. UniSC description v32 still draft. No new canonical data, capture or Firecrawl credits by this lane.
+
+RESTART LINE: James Cook University | next changed 2027 fee or link; Swinburne link review; UniSC overview | JCU fees v19 older / intakes v21 current; Swinburne starts v33 active; UniSC description v32 draft | aedfc634 / 45eb953b; 8dfd2fdf; b23af92a | JCU item (98) and release 336; Swinburne 092705E exact link review; UniSC independent qualification and writer | take the next changed JCU first-party source and check COORD-S1 decisions
+
+LESSON: Account for verified corrections separately from total gap movement. A second course can lose its last valid start when sibling-derived rows are removed. A named scholarship preparation programme on a conference page does not prove an open course offering. Keep fee year and audience on the same source clause.
+Finished: 28 Dec 2026, 11:58:40 AEDT
