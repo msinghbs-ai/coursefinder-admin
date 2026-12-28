@@ -6070,3 +6070,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 28 Dec 2026, 23:52:58 AEDT · COORD-S1 mailbox run (scheduled 23:49; its entry is headed 23:55, the planned time; the work finished earlier). Records #6484 merged as 35a9e01 and read back against main: the 23:55 log entry and the 23:55 S1-Acceptance line present once each; no release 374; no conflict markers. 0 values written; no live queries; no on-demand window, setting, rule, run start or capture.
 Signed: COORD-S1
+
+- **29 Dec 2026, 00:05 AEDT · COORD-S1, Platform Admin chat, hourly report.** First 50 descriptions written through `admit_now_description_v1` (receipts 469281 to 469330, both feeds matched). 803 more ready, waiting for S1-Acceptance. Release 374: delegated course links route forward. **Correction for every COORD-S1 run:** (117) and (118) come off the Platform Admin's list. Course links are delegated to COORD-S1 (28 Dec 06:08), data gaps are COORD-S1's (28 Dec 17:18). Victoria 103254K's starts are live and also come off.
+Signed: COORD-S1
