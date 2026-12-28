@@ -552,3 +552,27 @@ AU53 live coverage 11,181 courses, 5,622 broad academic-entry gaps. 0/53 active 
 ### FC-172 · 28 Dec 2026, 12:29:50 AEDT · course-page guard and navigation
 
 No registered setting makes the page-type check inspect the title alone. CQU controls 003386G, 003401C, 0101879, 012078A, 052447E have own-course page titles and the generic Find a course menu early in signed text. Current signed `14cd8945-5161-400e-b5bd-c435219d8013` still returned not_course_page on all five with `description.html_scope=main` and metadata fallback off. Rule 0 §4: preserve the page-type guard and scope its input to course content. No draft or admission. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743162&range=A236).
+
+### FC-187 · 28 Dec 2026, 14:57:02 AEDT · Release 351 / 287 locked 11 fee cases
+
+Reconciled the locked 41 register to all eleven active CQU courses that have no 2027 international fee. Stored [2027 international guide](https://assets.cqu.edu.au/api/public/content/international-courses-and-fees-2027-1284947) `bc6e887b` and `3a812b78`, signed job `42246218`, print all eleven course-code rows. The complete copy `bc6e887b` carries the twin headers “1st term fee (A$)” and “1st year fee (A$)” and the 2027 full-time 24 credits per term, two-term note. Use the latter printed amount as first-year fee, without deriving it. Current stored text job `c5812381-d4c3-41fb-be08-7411c89bc1a6` completed 13/13, matching hashes, including own-course identity and nursing/online controls. The old amounts on nine course pages explicitly state 2026; two own pages have no first-year price in the signed field.
+
+| CRICOS | Own code | Term column | First-year column | Own page | Current disposition |
+|---|---|---:|---:|---|---|
+| 0100158 | CC41 | 14,500 | 29,000 | a68f86db | Evidence ready; release 287 |
+| 063667B | CG36 | 14,000 | 28,000 | 002bfdbe | Evidence ready; release 287 |
+| 075040E | CF36 | 15,000 | 30,000 | f86b8120 | Evidence ready; release 287 |
+| 083578D | CC46 | 16,000 | 32,000 | d23001fd | Evidence ready; release 287 |
+| 084198G | CC67 | 15,500 | 31,000 | 39752c65 | Online only; retain hold |
+| 084211E | CC35 | 15,550 | 31,000 | bac6c187 | Evidence ready; release 287 |
+| 084541J | CL87 | 14,000 | 28,000 | b55988d5 | Evidence ready; release 287 |
+| 088197K | CV81 | 15,500 | 31,000 | 7f83bc26 | Evidence ready; release 287 |
+| 102338C | CL91 | 15,000 | 31,000 | 59a48644 | Shared code; retain hold |
+| 107664D | CL83 | 15,000 | 30,000 | e4c7afa4 | Evidence ready; release 287 |
+| 117530B | CM83 | 15,500 | 31,000 | d3225605 | Evidence ready; release 287 |
+
+Nine onshore rows resolve to the exact registration with the existing database binder. CC67 resolves by course code but both guide and signed marketing evidence say Online; keep out of the onshore run. CL91 returns `code_on_several_course_pages`. Exact international 59a48644 prints only 102338C, while the separate bound domestic copy 5305ae84 prints neither course code. There are two active registrations behind the URL family (102338C and 020827B); the post-release strict own-code binder must prove which one the signed course evidence supports. No bypass or second-course transfer.
+
+Draft checks for release 287: CC35 and CL91 first-year amounts differ from twice the first-term figures; CC38's tilde must return no first-year fee; wrong-title CC41 returns `code_conflicts_bound_page`; CC42 remains out of scope. The active schedule registration has no amount header configured and no tested live route to select the printed first-year column for these own-code rows. Send these fixtures to COORD-S1; no schedule setting, activation, fee writer or capture. Confirm scope independently before release. CQU reports 106/106 missing 2027 fees.
+
+Lesson: Read the printed first-year column, not twice the first-term amount. Own-code binding still needs an exact offering check when a page address is shared or the guide lists online-only study.
