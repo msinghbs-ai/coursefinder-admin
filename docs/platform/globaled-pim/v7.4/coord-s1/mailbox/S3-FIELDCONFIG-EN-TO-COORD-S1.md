@@ -2769,3 +2769,60 @@ CLOSED 28 Dec 2026, 13:04:42 AEDT · Tasmania · English · gain 0 · 28 Dec 202
 CLAIM 28 Dec 2026, 13:04:45 AEDT · Curtin · 982fb12f-41ed-4358-9d1b-d7422b3089dd · english · S3-FieldConfig-EN · new 12:58 governed withdrawal receipts 466405–466412; reconcile active gap reason only.
 
 CLOSED 28 Dec 2026, 13:04:57 AEDT · Curtin · English · gain 0 · 28 Dec 2026, 13:04:45 AEDT · EN governed withdrawal readback: S1-Acceptance 12:40 PASS, S1-UniAdmit 12:58 receipts 466405–466412 across eight exact rows, live confirmed withdrawn 023967K 791b3d83. New active reasoned blanks 023967K: other registration's retained source; own GOLD2 English group not proved. 359/366 scored, 6→7 gaps. No replay, no EN write/admission gain. English off/B6. S1-UniAdmit reports feed checks; EN canonical readback only. · Curtin 2027 L12; Field Configuration AU53 H16 native exact readback, record 178b10ff.
+
+P0 EXACT QUEUE · 28 Dec 2026, 13:05:06 AEDT · 548-basic-row manifest ∩ active AU53 English: 54 exact UNREVIEWED rows remaining after 34 examined across four providers; not a withdrawal instruction, not counted as missing. Source exact-key queue (provider | CRICOS | English row UUID | evidence UUID | retained overall | printed other CRICOS | manifest reason); independently check signed own text, field groups, locks, same-URL copies even without entity_id before referral. English B6 unavailable; no mutation. Review next by fresh coverage and COORD orders.
+
+- Alphacrucis College | 108340E | bae5e8e3-0e21-4652-9bc5-bf30e2ad9bc7 | f91e5bdf-e85e-4c28-b21b-12462466fd06 | 6.50 | 108383E | other name
+- Charles Darwin University | 0101375 | 7aac3941-65ce-4638-9c10-27295ec844a1 | 55a1eec1-983c-4667-8f34-c542ed5c8b63 | 50.00 | 116458B | other name
+- Charles Darwin University | 0101375 | f478d3dd-0793-4a76-899d-3d5416987970 | 55a1eec1-983c-4667-8f34-c542ed5c8b63 | 60.00 | 116458B | other name
+- Charles Darwin University | 0101689 | 1332fa76-3689-4b17-9f3d-501ac6a2524f | 2fab4fdb-13b4-4ef0-83b4-81933f8a0e6f | 50.00 | 116336A | other name
+- Charles Darwin University | 0101689 | d67b5708-0fb4-4f4c-ad8c-6b965c47c6a2 | 2fab4fdb-13b4-4ef0-83b4-81933f8a0e6f | 60.00 | 116336A | other name
+- Charles Darwin University | 0102122 | 26dd64d6-ab2b-44ea-b3b2-a1e22f7c1236 | 509b4bcc-6696-4bf6-9162-2ac693382dac | 50.00 | 118544K | same name, other length
+- Charles Darwin University | 0102122 | c30e500b-b4d3-4a5e-aa02-da1eb300d4b9 | 509b4bcc-6696-4bf6-9162-2ac693382dac | 60.00 | 118544K | same name, other length
+- Charles Darwin University | 053291A | 47c2b19e-c1b3-4a65-bc8d-a023f0f403d9 | cca93169-e2b0-4df9-a722-7ecd8629ea40 | 58.00 | 116879C | other name
+- Charles Darwin University | 053291A | c82c1524-7451-4a6f-8272-516ad9a2b413 | cca93169-e2b0-4df9-a722-7ecd8629ea40 | 6.50 | 116879C | other name
+- Charles Darwin University | 097217C | 7ae9a96d-0cbe-44e1-b3a6-4d232321bf2c | 96c9e639-d1ae-492b-beed-27bc9f5d2e32 | 60.00 | 110623J | other name
+- Charles Darwin University | 097217C | a179a38e-bb28-4c77-a088-3c08001b5584 | 96c9e639-d1ae-492b-beed-27bc9f5d2e32 | 50.00 | 110623J | other name
+- Charles Darwin University | 107552A | e33999e4-96e1-4008-9728-7a65255b5cc4 | 96cf441b-0f7d-4e3c-bbd2-4b5c8cb785bc | 60.00 | 118194E | same name, other length
+- Charles Darwin University | 107552A | eabdc2fc-215f-4a76-8973-5de3dc593a2a | 96cf441b-0f7d-4e3c-bbd2-4b5c8cb785bc | 50.00 | 118194E | same name, other length
+- Curtin University | 107684M | 93995888-64b6-4666-bd99-9a14dcdda20e | f7fce636-b79f-477d-b36c-0f3229505bd2 | 7.00 | 095949E | other name
+- Deakin University (Deakin) | 006249D | 0ab42d5e-8aa8-49f2-bdf1-10c5b0fb8261 | 8ac566a6-e8d6-46fa-9236-45b3390aeb1f | 7.00 | 006239F | same name, same length
+- Deakin University (Deakin) | 006253G | 7054bcf7-a674-42df-8226-a9587ff371d4 | 8ac566a6-e8d6-46fa-9236-45b3390aeb1f | 7.00 | 006239F | same name, same length
+- Deakin University (Deakin) | 006262G | fbb46707-94f2-42fa-92dc-728f446311ef | 8ac566a6-e8d6-46fa-9236-45b3390aeb1f | 7.00 | 006239F | same name, same length
+- Deakin University (Deakin) | 006265D | 257c2c3e-a571-491d-8686-8b247ce22693 | 8ac566a6-e8d6-46fa-9236-45b3390aeb1f | 7.00 | 006239F | same name, same length
+- Edith Cowan University | 0100518 | 379211d2-c83c-4bc5-8214-2a3a0ec076f2 | 86a6629a-0fbb-4e57-96ab-bd0fa49b3d01 | 6.00 | 117518J | same name, same length
+- Edith Cowan University | 0100519 | 501dbc46-41cf-4ffc-b095-9c5ac8b18339 | 9c1c36b3-b99d-4410-a909-fbf24cb5b052 | 6.00 | 115038H | same name, same length
+- Edith Cowan University | 121431D | 1278c6f5-6548-4165-af93-f1d89910c8a0 | 4ba54682-12f3-4ed9-9ead-1221e0cfaf17 | 6.00 | 107636H | same name, other length
+- Griffith University | 003428C | 0c6567af-2cbc-48bc-8cfc-351cbeb47646 | 271815e0-5eef-40be-a561-71275457efe5 | 6.50 | 115630C | same name, same length
+- Griffith University | 093519K | 51419850-3dbe-44eb-88be-48f7e0956a9d | fd101433-70d2-4751-9140-2603a91fbd26 | 7.00 | 0100240 | same name, other length
+- La Trobe University | 062906M | 32deb46c-32c0-4762-a5cc-107a9551e332 | c9a951fd-c4a7-4780-b9b7-bf9d22c6ec97 | 6.50 | 120528C | same name, other length
+- La Trobe University | 069741D | 0f63d4d8-4977-4d0a-ba35-b1816fd88981 | b52d2263-cd24-4d1e-8afd-fd727df5e1f3 | 6.50 | 030972K | same name, other length
+- La Trobe University | 119510A | 6369579b-f7fb-4568-b25d-af933e5ff343 | ff92cf20-8953-4a0d-bf4c-5bc87a9254f5 | 6.50 | 037928B | same name, other length
+- RMIT University (RMIT) | 079786G | 95b45039-1c7d-4ade-8376-5d2428d08498 | 96fd8d2b-7aa8-49ec-afb9-bd7f00685d8b | 6.50 | 117799F | same name, same length
+- RMIT University (RMIT) | 088785A | 3a12a08a-6e9a-48d2-a5bf-b125bb6ea047 | 5eb65247-dcd8-447b-9696-d5524266fde7 | 6.50 | 006591A | other name
+- RMIT University (RMIT) | 098561A | 52e4e69a-0447-487d-a78b-39d3b8b9b415 | 12ec78fd-07f6-43a8-a45a-6b0564d5e946 | 5.50 | 114569M | other name
+- RMIT University (RMIT) | 119171D | 8b7a69da-de7d-40a7-adc4-ad088b5ed1df | c565dc51-0f3d-4d7c-9e42-f69f78c76f42 | 5.50 | 114569M | other name
+- SAE University College | 105479K | 12022463-244a-4eab-b9c1-c9313a68ae34 | a6e94038-8751-45c6-9da8-52f4b1a7d4a1 | 6.00 | 105480F 105481E | several codes
+- Southern Cross University | 016157C | 774ef49a-6e05-4825-8f42-5ebbf588bc71 | 988405aa-7541-4ecb-8ec3-9c7c8b6a31ee | 6.00 | 117755G 117759C | several codes
+- Southern Cross University | 016179G | ff225c9b-0606-4323-ae2f-813249cb6e3a | 5c74c23b-87a2-40b9-8238-1454fc24a83f | 6.50 | 079662J | other name
+- Southern Cross University | 019840D | 4f3212a8-331d-4b2f-9213-166f7a6b149c | b1432f8a-7c19-4233-a2f8-757a9c99e51a | 6.00 | 117765E | same name, same length
+- Southern Cross University | 086031D | 828946a2-a367-47a8-bbaa-d1f22d1a9db2 | b1432f8a-7c19-4233-a2f8-757a9c99e51a | 6.00 | 117765E | same name, same length
+- Southern Cross University | 086102E | 3f696229-ef76-4593-ba06-5ee14b690fec | b69c8ed8-d294-4edf-a4e0-4e6975bbaee4 | 6.00 | 111082C | same name, same length
+- Southern Cross University | 097605B | 4fd5117a-2993-49b3-8b7e-ef7597eee213 | 5838dbe8-9db7-4afe-ab81-85f7ee936d36 | 6.50 | 117757E | same name, same length
+- Southern Cross University | 104730A | 655c0a94-dbf2-4253-a030-b1efb16d8c31 | d4f8ba11-332e-4e9a-bca7-2c776ee4b476 | 6.00 | 117712G | same name, same length
+- Southern Cross University | 115093A | 774b9b69-5d0e-4061-8a5a-661320ceda4f | 8c0e3433-b316-42a3-a4c6-17c5d6a1971b | 6.00 | 117756F 117758D | several codes
+- Southern Cross University | 115094M | 2cb8e857-5390-48f1-83e5-e8e8e12fe31d | 5886819b-a1c8-494a-b4c7-e5d6765e2617 | 6.00 | 117766D 117767C | several codes
+- Southern Cross University | 115141J | 712eb5f1-7105-4f6e-ba42-83b39c5b4494 | 988405aa-7541-4ecb-8ec3-9c7c8b6a31ee | 6.00 | 117755G 117759C | several codes
+- Southern Cross University | 115142H | faeb463c-888b-4fdb-9ea3-2425cecf88be | 988405aa-7541-4ecb-8ec3-9c7c8b6a31ee | 6.00 | 117755G 117759C | several codes
+- Swinburne University of Technology | 063370G | 35d9239a-8239-42e9-aa21-5ca0f10cc821 | d7d9be6f-14ad-45cf-89d8-69a095d20a1a | 6.00 | 093355C | same name, same length
+- Swinburne University of Technology | 064187K | 00b2c7bf-8e14-48ee-a7b0-30baf574bb0e | c2cdde21-e74c-4a69-9cc4-7d95c6fc8df0 | 6.00 | 119364F | same name, other length
+- Swinburne University of Technology | 074406K | dec1b5cb-a95f-478a-b7e9-28d2396859d9 | e288e751-70ee-4f43-8714-d5db0a4f7ed4 | 6.50 | 107394K | other name
+- Swinburne University of Technology | 075585E | 271e9004-bf82-497a-b1bc-ea6ca120c51b | 599cb999-3241-45b4-a324-c7781306f078 | 6.50 | 102648M | same name, other length
+- Swinburne University of Technology | 079129G | 92319893-60d0-4d0b-8456-05501ac1366e | ef7d5045-03c8-4b72-8081-063e5c5a7d64 | 6.00 | 079130D | other name
+- Swinburne University of Technology | 087852C | b256c2af-9e69-454b-a10c-67d2593152bd | 3674c6fe-4918-4bf4-9761-9ba794b208af | 6.50 | 0100751 | other name
+- Swinburne University of Technology | 088408D | 3631a912-02c7-4d8d-ac4b-46990b738eec | 0a629230-dcc0-4d07-a0d8-241a9e545f7f | 6.50 | 095882G | same name, other length
+- Swinburne University of Technology | 092708B | ff72ad51-4e46-418a-b16c-55daa00682f9 | e581de03-dc96-4b9d-87ce-79aa9fc64155 | 6.50 | 102651E | same name, other length
+- Swinburne University of Technology | 095827D | a6da04e9-e258-4414-87f1-a48d1b22ed54 | b3e3a12e-908c-48cc-83f9-8d8a3b34a907 | 6.50 | 102654B | same name, other length
+- Swinburne University of Technology | 097341K | afae48a8-be39-4e29-a2d9-9d6f731a3118 | 599cb999-3241-45b4-a324-c7781306f078 | 6.50 | 102648M | same name, other length
+- Swinburne University of Technology | 113000E | f92935f1-7d99-4f89-9410-c8ab0dfde849 | 119aa98a-6bbf-47c8-ae4f-361328bdb837 | 6.50 | 097340M | other name
+- The University of Queensland | 116548M | 68fda47f-1576-4465-a166-cbfb0f9a1840 | 35e7642f-2d26-4a32-9e50-89f4c195895c | 7.00 | 116549K | other name
