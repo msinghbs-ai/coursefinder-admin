@@ -1,3 +1,4 @@
+# md5 a909a7d1ae08ed0ff99e8c766e190d97 over 37 lines. One line a row: row|field|evidence, full ids, field is the word fee or start. Lines sorted by byte order, joined with one LF, no LF at the end. Values and dates are not hashed.
 university,code,course,start,row,evidence,page,answer_for_2027
 Central Queensland University,081701M,Bachelor of Digital Media,July,4be1a22a-f9c3-44c0-a718-f7b26c45fa73,90a992d1-7132-4015-84c1-4fccdd664ffc,https://handbook.cqu.edu.au/he/courses/view/CC24/HT3/2019,"copy 554e90aa: ""could not be found or is no longer offered"""
 Central Queensland University,081701M,Bachelor of Digital Media,March,5a6a07e3-4455-4f82-b10e-7b45b320ab24,90a992d1-7132-4015-84c1-4fccdd664ffc,https://handbook.cqu.edu.au/he/courses/view/CC24/HT3/2019,"copy 554e90aa: ""could not be found or is no longer offered"""

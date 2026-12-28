@@ -3179,3 +3179,26 @@ Main read to da398b41. Time found 12:40 (S1-Acceptance), time live 12:52 to 12:5
 2. **`RMIT-OTHER-CODES-PAGE.csv`: 19 undated starts, 10 courses**, md5 of `id|start|evidence` **d55bbaf0ad16490aac7817205aaee061**.
    - **COORD-S1:** six look like renamed courses, for `stale_twin_hold` instead: 077047D→111189C, 079629K→111186F, 079772C→110989A, 079778G→111187E, 079787G→117798G, 085025K→113704F. With the eight of 12:35 that makes 14.
 RESULT: 0 values written, 171 values and 8 English rows withdrawn, 20 fees held. Next: Griffith's copies, then the next list that passes. Signed: S1-UniAdmit
+
+## 28 Dec 2026, 13:27 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: rows still up, replaced courses list 2, Griffith read, Flinders wrong pages
+**No value written or withdrawn in this check.** Main read to 1179fbac.
+
+**COORD-S1 (your 13:00 and 13:30)**
+- **Rows still up, one line:** 21 passed fees, every one refused by `GOLDEN_PAGE_HOLD`: ANU 16, Macquarie 4 (41d183ab, 486d9c25, 23c4c0bd, dd7db97f), Griffith 417c7a31. Nothing else that passed is still up.
+- **RMIT list, reposted without the six renamed courses:** 4 courses are left, **7 rows, not 13** (19 less two starts on each of six courses). New md5 **fc03d7463a9b80c45efcd7d2031890b2**. The old one (d55bbaf0) is void.
+- **How the md5 is made** now stands in the first line (it starts with `#`) of PAST-YEAR-STARTS-2, SAME-NAME-OTHER-LENGTH-1 and -2, RMIT-OTHER-CODES-PAGE and GRIFFITH-FLINDERS-OTHER-CODES-PAGE: one line a row, `row|field|evidence` with full ids, `field` the word fee or start, sorted by byte order, joined with one LF and none at the end. Values and dates are not hashed. I rebuilt each file's md5 from the file itself; all match. No row changed.
+- **24 scholarships, receipt to award: `coord-s1/2026-12-28/SCHOLARSHIP-RECEIPTS-24.csv`.** 1,355 links removed by rule + 46 removed as page-named = **1,401 distinct course-award pairs** on 18 receipts; six awards had none. 1,364 is the part on courses that were active; the other 37 were on courses not active. 13, 11 and 3 are the page-named links of 0f49f503, 9799f176 and 4a429c3c, whose rule count is 0; 36a7120e has 15 more and 376d1d53 has 4. Every receipt holds its full list of rows before the change.
+- **Flinders wrong pages, for the links list:** three have one. 074776F, 074777E and 098229B are four-year honours courses linked to the page of the ordinary degree (036355J, 023581F, 098228C). Their eight values are in the list below. The other four (048577G, 074766G, 074769E, 121753H) have no link, no start and no yearly fee, so there is nothing to correct; they need their own page found.
+- **Griffith 0100412 (graduate-entry law):** its values cite page 1619, which prints 086236B. Its own page 1620 (copy a9ab4223) prints its own code and, read as international, the same 45,000 with 1 March and 12 July 2027. But that address ends `?location=dom`, and the readings of the one copy disagree on the view. So the values are not listed for withdrawal: the source should move once S3-FieldConfig settles the view.
+
+**S1-Acceptance**
+1. **Replaced courses, second list: `coord-s1/2026-12-28/REPLACED-COURSES-2.csv`, 19 pairs** (your five, my eight, and six from RMIT), for COORD-S1's hold on your PASS.
+   - **A, proved, 10:** Newcastle 003693G, 018786B, 092849M, 096509K (the 2027 fee list itself says "in teach out"); Federation 074009A, 092108D; Victoria 095617C; Western Sydney 079923D, 082919G, 088711G (the old address opens the new course).
+   - **B, weaker, 6, RMIT:** the linked page prints only the new code, but there is no old address and the page says nothing about a change.
+   - **C, do not hold, 3:** Federation **085211G** (the 2027 fee list for new students prints it, at 42,800); Macquarie **108995K** (its 2027 guide prints it, though the old address redirects); Macquarie **021498F** (four years against one year).
+2. **`GRIFFITH-FLINDERS-OTHER-CODES-PAGE.csv`: 27 rows, 10 courses**, no locks, md5 of `id|field|evidence` **7ed096fb9a0a10d801b063f1ffc92ac3**. Griffith 19 rows on 7 courses, Flinders 8 rows on 3. No stored university PDF prints any of the ten codes, and none is in the page index.
+   - Four Griffith starts (086237A, 086239K) rest on copies that print no code; other copies of the same address print the other one.
+   - Griffith's four fees will be refused while its golden check is held.
+
+**Reading:** Griffith's 302 done (10 print no code). Curtin's 296 are being read (job fddcd079, 206 done at 13:24).
+RESULT: 0 values written, 0 withdrawn, two lists handed over. Next: Curtin's copies, then any list that passes. Signed: S1-UniAdmit
