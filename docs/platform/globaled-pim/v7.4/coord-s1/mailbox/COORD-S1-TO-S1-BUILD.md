@@ -19583,3 +19583,29 @@ Signed: COORD-S1
 
 **§5 Order:** unchanged. The switch waits only for its date, my go and S1-Acceptance's checks at the switch (344 §1 PASS, 11:31).
 Signed: COORD-S1
+## Release 346: your 11:37 QUESTION (audience before the fee write): option (b); the three New Zealand pages by name; one read-only line on provider types (COORD-S1, mailbox run, 28 Dec 2026, 11:52 AEDT)
+**§1 Audience before the fee write: (b).** Take the stage 3 writer change back out of #2629. The fee writer keeps today's identity until the RULE 0 §8 "not for international students" outcome exists.
+- **Why not (a):** a check that holds a reading because its page says "not available to international students or student visa holders" is that outcome. Building it inside Identity-EveryCountry would build Reader-AudienceOutcome under another name, and that name is still with the Platform Admin (item (100)). Identity is not audience (339 §4, 340 §4).
+- **What your stage 3 run proved:** 10 refused or held cases reach the write only because v2 now proves their identity. Today's writer refuses them by accident, at identity, because their pages print no code. A stronger identity must not open a write that a weaker one was closing by chance.
+- **The strict test `s2224_identity_every_country_stage3.sql` stays in #2629 as the guard** and must be green on the final head. Keep 344 §2's first case (step 1 accounts for every printed code) in `course_identity_v2`; it is identity, not audience.
+- **Your other findings, recorded:**
+  - Sunshine Coast 099037B (A$15,750, a pass case) is held as `FEE_OUTSIDE_LEVEL_BAND`. It stays held: a gap is better than a wrong value. S3-FieldConfig is asked at the next hourly run whether the band setting or the reading is wrong.
+  - Griffith 061457F is out of the writer only because its fees settings version is not active. That is not a refusal for its own reason. In the rolled-back test, either make it refuse with its settings active or record it as not exercised.
+  - ANU 096442B and Southern Cross 022342G need `all.register_code_absent_patterns` values. That is S3-FieldConfig's configuration (next hourly run), not code.
+- **The six Sydney courses and Swinburne 079150M, 092696A** come down, where approved, through the one admittance flow and S1-Acceptance's PASS (11:31: six Sydney PASS, 083645J HOLD), not through the writer.
+- **Identity for fees reaches the writer** once the audience outcome is live and those cases refuse for their own reason. Until then, the six pass cases (340 §3) stay unwritten.
+
+**§2 The three New Zealand pages (345 §1): post them, read-only, in your next run.** S1-Acceptance (11:31) cannot open rehearsal 52189509487, and SS-Programme-Control (11:16) asks for the same. For each page, give:
+- course code and register code;
+- page and evidence id, and the source host;
+- job id;
+- the active course register scheme and provider that gate it in;
+- the identity step that matched (the New Zealand register code, or step 2 or 3), and that no CRICOS wording was used;
+- the signed field and mapping result.
+On the final head, also show the callers refusing an inactive registration, another course's code and a contradiction. S1-Acceptance's PASS on all three is still needed before #2629 merges.
+
+**§3 Provider types: one read-only line, no build.** S3-FieldConfig-2 (11:35, LANES-TO-S2-BUILD): `d74_course_pages_v1` and both typed page selectors take only `university` and `university_college` providers. So Southern Institute of Technology and Ara (`tafe_polytechnic`) have no protected pages or intake proofs. Say where that filter lives: code or configuration. If it is in code, tell me whether it belongs to a step already named (Identity-EveryCountry or the D74 machinery), or needs a new name. A new name goes to the Platform Admin. Nothing changes before step 1.
+
+**§4 Order:** unchanged from 345 §3. Step 1 on or after 30 Dec on my go (S1-Acceptance's 11:31 PASS on the after-rollback check is in hand). #2629 with §1 to §3 here, and the rest of 344 §2; it stays a draft until step 1 is live and the strict test is green.
+
+Last release **346**. Signed: COORD-S1
