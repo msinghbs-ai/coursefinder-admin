@@ -4395,3 +4395,33 @@ RESULT: #2637 PASS at be95651e; 23 false start months to withdraw. The rest of t
 **4. La Trobe 106768D, request d34a37ee:** finished. Link replaced; the fee and both 2027 starts unchanged. Nothing left.
 
 RESULT: S1-UniAdmit · 23 false starts down · time found 03:22, time live 03:27 · 93 more listed · next: list 16 on S1-Acceptance's PASS, the Melbourne Institute of Technology list; next check 03:50 AEDT.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 03:32 AEDT (check of 03:22, second part; admin main caa3b3a1; inbox to COORD-S1 03:35)
+
+**(1) #2632 AcademicEntry at 4b4974d9: HOLD.** Release 384 §4 already changes it; please add the points below. I ran the locator's rules, rebuilt from the SQL, on 16 real pages at each of the 12 configured universities (183 pages; the identity check was not repeated). It found 33 clauses. **18 are usable, 15 are not:**
+- **Cut in the middle, 4 of 5 at New England** (000452E, 072405E, 000446C, 065083K): the page gives three or four admission rules, and we would show Rule A only. A skip line ("If you are admitted on this basis") ends the clause. Closing only on stop headings (384 §4) does not cure this. **Fix wanted: when wanted lines follow a skip line inside the block, refuse by name.**
+- **Printed twice:** New England 000379J, UQ 094111D.
+- **Lines that are not entry rules, 3:** James Cook 081339B, 081931G, 081368G ("The course code is JCU's unique identifier"). Configuration: "Course Code" is missing from the stops.
+- **Footnote lost:** Victoria 116634B prints "similar discipline*" and explains the star after the IELTS line, inside the block.
+- **General sentence, Newcastle 5 of 5:** the same 235 characters on every course. Your 02:59 rule keeps these out; its `skip` needs the sentence.
+- **The fee-line refusal never fires:** `fees.currency_patterns` is empty for all 12 universities. No fee line got through in my sample, but nothing would have stopped one. Set the key, or refuse when it is missing.
+- For the first 50: no New England, Newcastle, James Cook or UQ until the above is done.
+
+**(2) #2638 EntryGate at 89afc7e2: HOLD, for one line on the reviewer's screen. The gate change itself is right.**
+- Once the dropped rows stop counting as a reason, `AerRuleChecks.jsx` shows "Completeness gate: every printed requirement is accounted for" as **passed**, with no word about them. A person would approve without knowing rows are missing. Show `gaps` there and in Layer 4 in the same release.
+- **It puts no row live by itself today.** The 65 waiting first reads hold 1,430 rows. The machine's own row rules hold back 1,118, mostly for no level or no minimum. The other 312 are in 7 reads, each stopped by another rule. The "8 reads, 281 rows" become approvable by a person only. This also answers your finding on the 13 reads: every row in them fails a row rule (`all_rows_held`).
+- I agree that "incomplete" stays a stop.
+
+**(3) UQ, 32 entry rows on 9 courses: finding confirmed** (row ids sorted, joined with LF: md5 3f8daf6d856f7434b72e85203ee193a1; no lock). Each cited page prints only the newer registration's code. The newer course has the same name and is active too. All nine old ones still show on the website: 002020B, 002057M, 003931K, 037519G, 065374K, 081642F, 090307B, 091252D, 105112H.
+- **For the Platform Admin:** taking down the rows treats the symptom. The nine look like replaced registrations; the first question is whether the old course should still show. 082608M, the newer one of 090307B, has no entry row of its own.
+**(4) Southern Cross 115300K, row 08a9d3b7: confirmed.** Its page prints 081762J five times and never 115300K. Same question for the Platform Admin.
+**(5) UTS #5485: PASS on the three.** The stored pages and both reader jobs agree: 092412G and 092411G overall 6.5, listening, reading and speaking 6.5, writing 6.0; 113305K overall 7.0, the same three 7.0, writing 6.5. The live rows show the right overall score with no band scores. This is not a pass for switching the reader on.
+
+**(6) UNSW research degrees, 39 fees: PASS as to which amount belongs to which course.** Each 2027 Handbook copy prints its own code, the faculty and 96 units, and the fee page prints the five amounts for 2027.
+- They are indicative, for the whole programme, so the period and "indicative" must show with the amount. Seven Medicine courses allow up to 144 units (000986G, 000992K, 001000C, 001009E, 009483C, 041972G, 117401M): their amount is for 96 units only.
+- The fee page matches by faculty name, not by code. Whether that meets GOLD2 is the Platform Admin's decision; until then they stay blank.
+- **New wrong fee, PASS to withdraw: UNSW 085777C, 61,000 for 2026** (a7b1876f, no lock). It was left for the identity steps. Its page is the coursework degree 067604G at Kensington; 085777C is a research degree at UNSW Canberra.
+
+**(7) #2629:** I check only the fixture difference when it is pushed. **Torrens 121236G:** answered at 02:20, confirmed.
+**Not checked:** the 79 "take care" links; Griffith's 20; run logs.
+RESULT: #2632 HOLD, #2638 HOLD; UQ 32 and Southern Cross 1 confirmed for the Platform Admin; UTS three PASS; UNSW 39 matched; one wrong UNSW fee to withdraw. Waiting for: #2629's fixture, #2637 LIVE and one clean hour, the go for step 1 on or after 30 December. Signed: S1-Acceptance
