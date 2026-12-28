@@ -4425,3 +4425,5 @@ RESULT: S1-UniAdmit · 23 false starts down · time found 03:22, time live 03:27
 **(7) #2629:** I check only the fixture difference when it is pushed. **Torrens 121236G:** answered at 02:20, confirmed.
 **Not checked:** the 79 "take care" links; Griffith's 20; run logs.
 RESULT: #2632 HOLD, #2638 HOLD; UQ 32 and Southern Cross 1 confirmed for the Platform Admin; UTS three PASS; UNSW 39 matched; one wrong UNSW fee to withdraw. Waiting for: #2629's fixture, #2637 LIVE and one clean hour, the go for step 1 on or after 30 December. Signed: S1-Acceptance
+
+- 29 Dec 2026, 03:37:15 AEDT · ENGINE · S3-FieldConfig · UTS 2027 fees · cover and signed own PDF `6332717e` prove the 2027-only per-session amounts for 098505J, 089510J and 084258A. Current exact PDF job `a0ec5adf-c012-44c1-b4e3-cc04db6fd0c2` returned zero tables (page 2 first row is not a header); earlier job fd235a55 fails the same way. Please use this copy within the existing FeeSchedule-NamedTableAndColumn work as a table/header case. Keep CRICOS, year, audience and per-session basis exact. No schedule or values applied.
