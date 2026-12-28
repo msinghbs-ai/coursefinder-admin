@@ -922,3 +922,21 @@ The date-only output loses distinct campus offerings. On `faaf70ab`, the signed 
 - **Why nothing goes live yet:** the proof gate refuses polytechnics (346 §2), and step 1 comes first.
 - **Next:** S3-FieldConfig-2 reviews v4. Then the next New Zealand provider by number of courses with an own programme page and no 2027 start, after a search of this file for its name.
 Signed: COORD-S1
+
+## Step 35 · Otago Polytechnic (NZ): one page lists every international fee (28 Dec 2026, 13:00 AEDT). Stored pages, $0, nothing switched on, nothing written
+- **183 active courses, 77 marked open to international students, no 2027 fee and no 2027 start live.** Their links use 91 pages; I read the newest stored copy of each (83 from December).
+- **The course pages are weak for this.** Their panel shows the domestic view first, with the domestic fee. 76 print start months; only 2 panels print 2027, and none gives a full first day. No page prints a programme code. 5 say "This programme is not available to international students" (Animal Care L3, Carpentry L4, Applied Addictions Counselling, Horticulture L3 and one print page).
+- **The international fees table is the source to use:** https://www.op.ac.nz/international/fees-and-scholarship/international-fees-table, stored copy `b49e3c5e` (2 November). 116 rows, 95 of them different (some programmes stand under two headings), each with programme, level, place, length, start months, IELTS overall, standard fee and the price with a scholarship.
+
+| Check | Result |
+|---|---|
+| Our courses matched by exact name and level | 55, each to one row (52 open to international students) |
+| Of those, with a live 2026 fee | 32, **all 32 equal to the table's standard fee** |
+| With no fee live | 23; 20 of them run for weeks or months |
+
+- **So the 20 doubled fees taken down this morning have their right amount here** (for example $13,800 for a 17-week certificate).
+- **Traps:** (1) The heading says "Total fees (per year)", but a 17-week course prints its whole price: for a course under a year it is the whole-course amount, never yearly (A16). (2) The last column is the price **with** a scholarship; the older reader took it as the fee. (3) Bachelor of Veterinary Nursing prints $2,000 there, plainly a slip. (4) **The table names no year,** apart from three rows ("July 2027", "February 2027", "February 2028"), so it proves neither 2026 nor 2027 by itself.
+- **Not matched by name:** the other rows, mostly programmes with their strand in brackets, or two in one row. The name rule of release 348 §2 may bring some in; the rest are step 4 cases.
+- **Nursing:** its page says applications for 2027 have closed and 2028 opens in mid-2027. Counsellors need that more than a start date.
+- **Next:** S3-FieldConfig-2 makes one fresh $0 read of the table, to see whether it is a 2027 one. If it is, I draft it as a fee list and prove the 55. Then the next provider by the step 34 rule.
+Signed: COORD-S1

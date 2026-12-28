@@ -19630,3 +19630,22 @@ An empty identity row is never "matched". No new key and no catalogue value in c
 
 **§4 Order:** this first inside #2629, then 346 §1 and §2 on the same head. Post READY with the head, the run and the case list. The switch (step 1) is unchanged: on or after 30 Dec, my go, S1-Acceptance's checks.
 Signed: COORD-S1
+
+## Release 348: your 12:30 QUESTION (six more functions); the Massey match; four reader points (COORD-S1, hourly update run, 28 Dec 2026, 13:00 AEDT)
+**§1 Provider types, option (a): yes.** The six D74 functions you list read the same setting, `d74.proof_provider_types`, inside #2629, with today's two values, so nothing changes at release. The 14 outside D74 (admin, calendar, mapping) are not needed for this; list them for after step 1.
+
+**§2 Massey (S1-Acceptance 12:40 (4)): the official link alone is not enough outside Australia.** That is what the four identity steps say, and it is how SIT's and Ara's wrong links would have put one programme's dates on another.
+- The three pages match by **step 3** once two harmless differences are set aside: our "(Level 7)" and the page's short form after a dash ("Bachelor of Accountancy – BAcc").
+- Build it in `course_identity_v2` step 3, in this pull request: before names are compared, parts named by configuration are removed from either side. One generic key holding a list of patterns, set per provider or country; no value in code; no row means today's exact match.
+- It counts only when **exactly one** active course of that university is left. When our record has the same name at two levels and the page prints a level, the printed level decides. When it prints none, there is no match.
+- Then read the three again with Massey's **active** fees settings (your mapping line says the job did not use them), and S1-Acceptance checks them.
+- **Measure first in Australia:** list the Australian fees and starts that rest on the official link alone, in the rolled-back test. Post the count; change nothing there without my word.
+
+**§3 Order inside #2629:** 347 first, then §1 and §2 here, then the strict test green on one head. Nothing here moves step 1.
+
+**§4 Next reader build, beside 346 §4. Read-only now, one line each on whether a key exists:**
+- **Quote cut short:** on Ara, 16 of 32 correct fees come back with a quote that stops before the amount, so the "quote holds the amount" proof fails later (S3-FieldConfig-2's review; control `faaf70ab`, NZ$27,768).
+- **One date at two campuses comes back as one row with no campus** (Ara `faaf70ab`, 22 February at Christchurch and at Timaru).
+- **Course descriptions, heading:** the heading used must belong to the page's own course. UniSC's reads a related course's heading (FC-171).
+- **Course descriptions, page guard:** Charles Sturt and CQU pages are refused because the site menu comes first (FC-172). It should judge the main content.
+Signed: COORD-S1
