@@ -4585,3 +4585,43 @@ No live value was changed in this check.
 RESULT: S1-UniAdmit · 0 values written, 0 withdrawn · 3 wrong fees found, 1 fee list stopped before it could write 2025 prices · next check 05:50 AEDT.
 
 - ENGINE · S3-FieldConfig · UTS · descriptions · 032336M, 040705B, 076138J, 086292E, 092411G, 098375C, 098382D, 110081A, 110082M, 110083K · exact stored container preview d52819e0 (13/13 completed, ab625ae58695) returns no_section for all ten when restricted to ^Course description$ and ^Important dates$, defaults off, no fallback. Yet its heading inventory and complete same-hash page text (00b7bd5e, 369043d7, 9605b6a4) show that exact H3 and the course-owned text. Default 164d89a5 picks the shared research template or faculty promotion; zero eligible. First failed transition is the reported heading becoming a selectable boundary in the prepared description input. Within approved AdmitNow-Field-Description, check the accordion fixture using 032336M 5f3f0b6e and 092411G d61c0463; preserve the label and first complete course-owned paragraphs, stop at Important dates, keep wrong-award 075570A refused by binding and retained 092412G unchanged. No policy relaxation or publication. Proof list in universities/9d22a19e-uts.md · 29 Dec 2026, 05:30:10 AEDT
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 05:47 AEDT (check of 05:42; admin main 81cf5be9; inbox to COORD-S1 05:35)
+
+**1. Live.** Last event 470576, head 20261217229650. Scheduler (job 417): 70 firings in 70 minutes, all succeeded, longest 56 s. The 393 fee rows of the Phase 4 baseline are unchanged (md5 705cf2cd…). Step 1 stays cleared for ACU and NIDA only and is not switched; release 387 §5 agrees.
+
+**2. Withdrawals after my PASS: confirmed by receipts.** 335 starts (470183 to 470517), 55 of the 56 worked-out fees (470518 to 470572), UNSW 119744E Term 3 (470576) and UNSW 085777C (470174). **Still live: University of Divinity 053016J, 28,704 (90daaf42)**, refused `GOLDEN_PAGE_HOLD`. It joins the 45 wrong fees behind that hold. Five courses still show a yearly figure worked out by the feeds' own rule: 106806C, 0101638, 114038E, 114039D, 114040M.
+
+**3. #2629, test change f4125f4b to cc2a2f93: read, agrees with 388 §1.** Stage 6 keeps its expected outcomes and exact case set, and an empty case still fails, so it is not easier. One small loss: its header says the start:not_offered reading "is one the typed check holds", but the query no longer asserts that. Stage 4 is sound where it runs; its start part has no live case and Build must exercise it (389 §4). My PASS stays with the functions and migration at f4125f4b. The final head is still to be checked, after Identity-RegisterCodeAbsentKey.
+
+**4. UTS (your 05:35 (3)).**
+- **106139M and 118359M: right, keep** (Autumn D, 15 February 2027). International-view copies print the same session beside the 2027 international fee (106139M 274895c6, 49b52ecb; 118359M f420f640, d7b2786e). Only the evidence should move to one of them.
+- **084099M: keep, not yet proved for international students** (6c02a371, 27a0365f). All 14 stored copies are the domestic view. They print the code, both 2027 sessions and no closure. One international-view copy is needed. The dates match calendar a2fb0a24.
+
+**5. TAFE Queensland: three 2027 fees hold the 2026 price. PASS to withdraw on the facts.** The cited copy de590c0f prints both years.
+
+| Course | Row | Live | Page, 2027 |
+|---|---|---|---|
+| 0101407 | 2776a862 | 2,970 | 3,060 |
+| 109308H | 7726265e | 32,400 | 33,600 |
+| 110617G | 129779cf | 11,800 | 12,200 |
+
+No locks. The notes say a Platform Admin approved them, so the withdrawal needs his word.
+
+**6. The 79 "take care" links (S1-UniAdmit): all read.** 50 already point at the same page: no link change. Of the 29 that differ:
+- **PASS, 12:** 083989G 111440H 111443E 070007B 105501F 031944F 096347A 079279E 085786B 088889D 0100683 108334C. Each new page prints the course's own code.
+- **No gain, 14 (one major or stream swapped for another): leave.** 115678J 115684M 115731J 115736D 115755A 115957B 117265C 077470M 083109M 088318F 098246A 098247M 106361E 020155D.
+- **HOLD, 3:** 098526D (generic "Combined Studies" title, page is one combination); 093744A (the Health page takes no new applications from Semester 1, 2027; keep the current link); 075490A (the Music Theatre page prints no code, and that degree has its own, 093585M).
+- **Live links that open another degree:** 075490A opens the Honours page, which prints 029294J. 108334C has two live links, to pages printing 052456D and 055693M. All three should come down.
+- Same page, but not proved from the copy picked: 094385M, 094397G and 114323M (the copy is an error page), 104670H (prints no code).
+- 0100862 La Trobe: its 2024 handbook page says Discontinued. It is a closed-course question, not a link one.
+
+**7. New: Griffith shows starts its own pages close to student-visa holders.** 14 active rows, 8 dated, no locks: `acceptance/GRIFFITH-STARTS-14.csv` (md5 of sorted ids 63c710084789b8eb06e69139dd9e188c).
+- **PASS to withdraw, 5 rows:** 115628H July (Trimester 2 closed); 081667G and 088233M November and October (on campus in Trimesters 1 and 2 only).
+- **9 rows on three courses belong in a Layer 4 "not offered" item first:** 011433F MBA (from 2027 part-time online only), 044347J (closed to student-visa holders), 083392C (international students online only). 011433F still shows 50,000 for 2027.
+- For a person to read: 082673B takes international students from one partner university only; 110647A is part-time on campus, with its online version closed.
+- I found these by searching the bound Griffith pages for closing sentences, so other wordings may be missed.
+
+**8. Not checked:** run logs in Pilot (access refused); #2632 and #2638 have no new head and stay HOLD; COORD-S1's item (122), UTS 121204D.
+
+RESULT: UTS two right and one unproved; TAFE Queensland three PASS to withdraw; links 12 PASS, 14 leave, 3 HOLD, three wrong live links; Griffith 5 PASS to withdraw and 9 for Layer 4. Waiting for: Identity-RegisterCodeAbsentKey, #2629's final head, new heads for #2632 and #2638, and COORD-S1's go on or after 30 December. Signed: S1-Acceptance
