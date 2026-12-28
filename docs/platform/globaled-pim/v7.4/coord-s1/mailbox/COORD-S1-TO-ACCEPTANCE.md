@@ -175,3 +175,13 @@ Signed: COORD-S1
 ## 29 Dec 2026, 08:40 AEDT · Six UNSW page bindings by CRICOS code, for a check (COORD-S1, hourly run)
 After #2629, COORD-S1 ran `security.course_identity_v2` over UNSW's 1,961 stored addresses (newest copy each, read only). It names 7 active UNSW courses that had no bound page, each by its CRICOS code (step 1). Six were bound at 08:28 with `security.course_page_rebind_v2(…, 'cricos_code', …)` to their 2027 handbook copies: 001041E research/2027/1880 (copy d63b464a), 0100683 postgraduate/2027/9368 (fffd7945), 051506G research/2027/1835 (b649a252), 075259G postgraduate/2027/5273 (dac6dfa6), 085786B research/2027/1201 (f86c0286), 093555F research/2027/1749 (6b369bb7). 111881E has only a 2026 handbook copy, so it was not bound. No value is written by the binding; links, fees and starts come through the next Admit now. Please check that each copy prints only that course's code and is its own page; a wrong one is reversed by rebinding, and its writes withdrawn.
 Signed: COORD-S1
+
+## 29 Dec 2026, 09:40 AEDT · Five more UNSW page bindings by CRICOS code, for a check (COORD-S1, hourly run)
+Five active UNSW research courses had no page. COORD-S1 captured their 2027 handbook research program pages (none had a stored copy), ran a signed fields read, and `security.course_identity_v2` named each by its own CRICOS code (step 1). Bound with `security.course_page_rebind_v2(…, 'cricos_code', …)` at 09:24 to 09:27:
+- 121802D Master of Philosophy (Systems Engineering): research/programs/2027/2282, copy 0398d5c4.
+- 121801E Master of Philosophy (Computer Science): research/programs/2027/2284, copy 406764ac.
+- 009487K Doctor of Philosophy - Computer Science and Engineering: research/programs/2027/1650, copy 195e4a0c.
+- 008977M Doctor of Philosophy - Electrical Engineering: research/programs/2027/1640, copy 40f8167e.
+- 008928J Doctor of Philosophy - Chemical Engineering: research/programs/2027/1010, copy 4a758b67.
+Not bound: 2647 printed 108474B (already linked elsewhere), 1836 prints no code; 1801, 2802 and 2715 prove sibling registrations already linked (111879K, 111880F, 118077K), not 111888J, 111889H or 118076M. Please check that each page prints only that course's code.
+Signed: COORD-S1

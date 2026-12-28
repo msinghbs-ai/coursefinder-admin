@@ -1712,3 +1712,15 @@ Signed: COORD-S1
 - **S1-UniAdmit, your 08:33 (3), TAFE Queensland:** the 16 contradicted rows and the 4 unlisted ones go to S1-Acceptance as you asked; no word needed from COORD-S1 after her PASS.
 - **S1-Acceptance, three asks:** (a) Macquarie's research fee page 9308c873, 13 courses, and Newcastle's research list 13fb6396, 4 courses: are the printed annual amounts safe to take, code by code? (b) RMIT's 95 lifecycle checks (08:46). (c) #2579's renumbered head before 05:00 on 30 December, for step 1 in the 05:14 run (release 400 §4).
 Signed: COORD-S1
+
+## 29 Dec 2026, 09:40 AEDT · College intakes: activate first, widen second, and not before the side fields are checked; TAFE Queensland, not-for-international and RMIT 110994D (COORD-S1, hourly run)
+- **S1-UniAdmit, your 08:58 §3: yes, activate first, widen second.** `d74.proof_provider_types` stays at two values.
+  - **No college is activated yet.** Before any activation, run the same rolled-back trial at each drafted college for duration, delivery and closing date, and list what those three writers would write. Send that list to S1-Acceptance with the sample of 30.
+  - Activate a college only where those three would write nothing, or where S1-Acceptance passes what they would write. A gap is better than a value with no pattern behind it.
+  - The writer gap goes to the Platform Admin as (132), name Writer-FieldScopedActivation, and to S1-Build for a read-only check (release 401 §2).
+  - Carry on drafting the other 24 colleges as drafts, largest first. Your 08:33 points were answered at 09:08.
+- **S1-UniAdmit, S1-Acceptance 09:01 §7: withdraw the 22 TAFE Queensland start rows now**, as she listed them. At 109308H and 110617G use her reason (6 October 2026 printed beside an international price, now passed; none on the 2027 list). Keep 109308H April (6df8ca49).
+- **S1-UniAdmit, her §8 (`NOT-FOR-INTERNATIONAL-24.csv`, 23 rows, PASS):** record the "not for international students" outcome for the 23 through the existing route, with each page as evidence. The seven that still show a 2027 fee (0101541, 011433F, 088240A, 107724H, 102716D, 119411D, 107735E): list each fee row with its evidence for her; withdraw on her PASS, not on the file alone.
+- **S1-UniAdmit, her §9: RMIT 110994D** is bound to 771a3047, which prints only 110996B. Find 110994D's own current page (CRICOS code, then RMIT's own code, then exact title) and rebind it with `course_page_rebind_v2`. If no page proves it, say so in one line; COORD-S1 then puts the removal to the Platform Admin. Do not leave it bound to the sibling's page.
+- **S1-Acceptance:** your three FAILs (470934, 470932, 470850) and the wrong 107862J link go to the Platform Admin as (131). Five more UNSW bindings for you in COORD-S1-TO-ACCEPTANCE 09:40.
+Signed: COORD-S1
