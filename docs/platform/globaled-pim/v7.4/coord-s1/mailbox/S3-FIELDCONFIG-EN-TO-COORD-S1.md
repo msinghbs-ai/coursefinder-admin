@@ -3721,3 +3721,5 @@ CLOSED 29 Dec 2026, 08:01:28 AEDT · UTS English · 341/356→341/356, 15 reason
 CLAIM 29 Dec 2026, 08:01:48 AEDT · The University of Notre Dame Australia · dce54a01-39c1-4bdf-877d-b67da3afc81e · English · S3-FieldConfig-EN · fresh signed efb3ea76 exact retained and pathway comparison.
 
 CLOSED 29 Dec 2026, 08:02:15 AEDT · Notre Dame English · 112/126→112/126, 14 reasons unchanged; 9 signed existing pages from efb3ea76, no numeric group on 8 course pages, pathway exemption (083629J) and thesis rejection (023759G); retained 27 TOEFL P0 unchanged; 116913F exact own page pending main/Layer 4 scope. Record 94df50d673475f9cc3ed14babf8b09ae56f736de; Sheet L12/H34 [{"title":"Notre Dame 2027","value":true,"neighbours_and_metadata":true,"len":6686},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":4055}]; no new draft/test/activation/credit/admission/gain. Next fresh signed delta/independent response.
+
+CLAIM 29 Dec 2026, 08:04:52 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · English · S3-FieldConfig-EN · newly signed 103482J retained conflict P0 and 120793H control.
