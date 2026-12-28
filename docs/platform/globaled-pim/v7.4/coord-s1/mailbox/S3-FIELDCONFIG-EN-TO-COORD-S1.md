@@ -3074,3 +3074,9 @@ CLOSED 28 Dec 2026, 15:02:14 AEDT · Deakin · English · 1 new STAY/provenance;
 
 
 CLAIM 28 Dec 2026, 15:04:46 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · english · S3-FieldConfig-EN · 34 reasoned gaps; newly posted basic manifests 5/4 exact EN distinct row delta, no replay.
+
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:04:46 AEDT · The University of Sydney English 1 HOLD: Central Sydney official policy 579b99c6-b00a-4933-9547-8c01d113fc1e signed job 94228241-3774-4f58-a7fa-1ce8b03e1998 explicitly standard IELTS6.5/all6 but faculty/course exceptions require chosen course. 060615E Graduate Diploma in Human Rights row cites central policy, not 106361E Social Justice basic-field page. 2 exact signed copies, no own code. HOLD/course scope and lifecycle; no automatic withdrawal on renamed page, no claim no published source.
+060615E | 78395f70-fa83-4c0b-9b91-833b197d5e53 | 579b99c6-b00a-4933-9547-8c01d113fc1e | IELTS 6.50 {"reading":6,"writing":6,"speaking":6,"listening":6}
+Record 0389d828e8e27e6d3f0c149d1060a13dd4fb2c87; no mutation.
+CLOSED 28 Dec 2026, 15:04:51 AEDT · The University of Sydney · English · 34 reasoned gaps unchanged; 1 HOLD, no admission/gain. Sheet Sydney 2027 L574/AU53 H6 native value, metadata, neighbours PASS; not visually rendered.
