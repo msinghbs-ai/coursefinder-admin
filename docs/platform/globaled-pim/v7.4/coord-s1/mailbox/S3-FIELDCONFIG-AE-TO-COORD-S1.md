@@ -2922,3 +2922,5 @@ LESSON: A current signed provider-band mapping may prove 59 exact national quali
 Finished: 28 Dec 2026, 17:36:49 AEDT
 
 STARTED 28 Dec 2026, 17:51:38 AEDT · restart · Re-read mandates and latest COORD decisions; reconcile independent academic-entry receipts and continue next exact university scope.
+
+CLAIM 28 Dec 2026, 17:53:52 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · academic entry India/Nepal/Global · S3-FieldConfig-AE
