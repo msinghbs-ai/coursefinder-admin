@@ -27,3 +27,18 @@ Counted with the definitions of `FIELD-COVERAGE-ALL.sql` (53 Australian provider
 - **The fix is written: draft #2629 (Identity-EveryCountry) moves this gate.** It has not moved since 14:29 today.
 - Trials at Western Australia (0), Curtin (0) and Flinders (2) add little: their month-only rows stop on pages not read for intake wording or refused as not the course's own, so they need reading and links, not Rule B.
 Signed: COORD-S1
+
+## 28 Dec 2026, 21:21 AEDT (COORD-S1 hourly run)
+| Field | 21 Dec 14:57 | 28 Dec 21:00 | 28 Dec 21:21 | Last hour |
+|---|---|---|---|---|
+| Active courses | 11,384 | 11,128 | 11,128 | 0 |
+| All three basics | 4,878 | 5,188 (46.6%) | 5,188 (46.6%) | 0 |
+| Course link | 7,793 | 8,383 | 8,383 | 0 |
+| 2027 fee | 6,556 | 6,456 | 6,456 | 0 |
+| Dated 2027 start | 6,379 | 6,401 | 6,401 | 0 |
+| English score | 10,288 | 9,873 | 9,873 | 0 |
+| Entry row | 5,666 | 5,515 | 5,511 | -4 |
+| Description | 6,285 | 6,129 | 6,129 | 0 |
+
+**Flat.** The -4 is Monash's five wrong-registration entry rows taken down (S3-FieldConfig-AE, 20:58). Nothing filled because the page-reading dispatcher (job 417) failed all 29 firings this hour; (112) is in S1-Build's 21:14 work run. Largest entry gaps: Sydney 412, Melbourne 408, UNSW 317, Flinders 289, Macquarie 275, Adelaide 272.
+Signed: COORD-S1
