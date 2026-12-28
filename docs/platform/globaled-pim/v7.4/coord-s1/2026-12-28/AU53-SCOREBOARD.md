@@ -42,3 +42,5 @@ Signed: COORD-S1
 
 **Flat.** The -4 is Monash's five wrong-registration entry rows taken down (S3-FieldConfig-AE, 20:58). Nothing filled because the page-reading dispatcher (job 417) failed all 29 firings this hour; (112) is in S1-Build's 21:14 work run. Largest entry gaps: Sydney 412, Melbourne 408, UNSW 317, Flinders 289, Macquarie 275, Adelaide 272.
 Signed: COORD-S1
+
+- **28 Dec 21:57 (COORD-S1, Platform Admin chat):** basics 5,188 (0 this hour), link 8,383 (0), 2027 fee 6,456 (0), dated 2027 start 6,403 (+2, Victoria), English 9,873 (0), entry 5,511 (0). Ready and waiting on a writer: about 900 descriptions and 77 fees; about 73 starts on #2629.
