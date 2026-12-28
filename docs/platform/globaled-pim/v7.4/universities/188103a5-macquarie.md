@@ -895,3 +895,33 @@ COORD-S1 13:30 §4. Live Macquarie fees mapping v31 has five current fee specime
 | 083790M | c6e9309f | f7dccd52 | A$48,900 | A$46,300 | Unheld |
 
 108995K is a separate registration from the A$48,900 golden specimen 083790M. Its retained A$48,900 fee row `dd7db97f` uses `b4271f19`, and current signed `436bc969-a083-410f-812d-36d4b4309112` prints **120162F**, not 108995K. The guide's exact 108995K row prints A$46,300. Send to S1-Acceptance for source reconciliation before any specimen refresh, correction or withdrawal. All fee and specimen states remain as found. No capture, Firecrawl or AI. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743112&range=A604%3AL610).
+
+### FC-182 · 28 Dec 2026, 13:48:35 AEDT · four retained fee rows and research schedule candidates
+
+COORD-S1 13:30. The four retained fee rows and the golden specimens are different records. Macquarie fees v31, two of five live specimens held (31065c08 and 3f166c9b). All four retained rows remain active. Signed current-build job `0c836e6b-9748-4e81-bff3-84a80aa541c2` verifies the four retained source identities and the [research fees table](https://www.mq.edu.au/research/phd-and-research-degrees/how-to-apply/fees-and-costs) on `9308c873-3814-4caf-9417-6b41a809f49f`. No row or golden specimen changed.
+
+| Retained course | Fee row | Retained amount | Signed source prints | Own 2027 evidence |
+|---|---|---:|---|---|
+| 021498F | 41d183ab | A$46,100 | 113700K | No exact row in signed onshore guide |
+| 083811M | 486d9c25 | A$42,800 | 099191C | Current 2027 handbook copy 1e346ca3 has the title and omits own code; exact link guard unproven. Text job 201b97a6. No exact row in guide. |
+| 092682G | 23c4c0bd | A$43,700 | 090596K | Research schedule prints A$44,100 approximate annual and A$22,050 commencement. Both feeds still show A$43,700 from provider-current. |
+| 108995K | dd7db97f | A$48,900 | 120162F | Guide 1eedb952 prints A$46,300, signed 820b1a80. |
+
+The research page prints 31 fee rows, 24 distinct CRICOS codes. Ten single-occurrence active registrations have no active 2027 international fee, three repeated-code groups have no fee, ten retained exact figures agree, and 092682G conflicts. Draft evidence scope for independent review: 2027 international, approximate annual full-time tuition column, exact CRICOS, exclude commencement column and the three repeated codes (027361G, 085031A, 085032M).
+
+| Unique CRICOS | Printed annual amount |
+|---|---:|
+| 001403F | A$44,300 |
+| 001404E | A$56,700 |
+| 021502D | A$41,400 |
+| 056664G | A$41,400 |
+| 056667E | A$44,300 |
+| 056670K | A$56,700 |
+| 064239C | A$56,700 |
+| 064241J | A$56,700 |
+| 070063E | A$50,600 |
+| 070064D | A$50,600 |
+
+No Macquarie fee schedule registration exists for this page. These are signed source candidates. No fee-schedule dry run or typed admission was attempted under the existing fee hold. S1-Acceptance and COORD-S1 to review the scope and the four retained rows before a governed action.
+
+Lesson: Distinguish an annual research fee from its commencement deposit. A repeated code in a fee table needs offering scope before the price can be applied.
