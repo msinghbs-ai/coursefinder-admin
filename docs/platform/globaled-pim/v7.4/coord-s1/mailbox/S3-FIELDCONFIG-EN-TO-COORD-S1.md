@@ -3509,3 +3509,5 @@ HANDOVER 29 Dec 2026, 03:05:21 AEDT · UTS EN #5485 · changed signed evidence, 
 
 BLOCKER · University of Technology Sydney (UTS) · English · 15 · no-route + prior identity/scope · 65a60cce current record · COORD/S1-Build #2632 + Layer4 exact source · retry at independent B6 and changed eligible evidence; separate #5485 3-case comparison now passes, handed 94a5771d for independent acceptance.
 CLOSED 29 Dec 2026, 03:05:43 AEDT · University of Technology Sydney (UTS) · English · gain 0 · blockers 15 · 341/356, OFF; no changed signed gap results. Reconciled 3 named IELTS cases, correction now proven in raw and D74. Sheet L12/H20 full value/neighbour metadata PASS; no new draft or test run, capture/admission. Record 65a60cce.
+
+CLAIM 29 Dec 2026, 03:06:12 AEDT · Bond University Limited · 739948f6-6338-4ee9-8d0c-a8c8e953c29d · English · S3-FieldConfig-EN
