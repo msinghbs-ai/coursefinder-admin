@@ -3597,3 +3597,35 @@ RESULT: 0 values written, 0 withdrawn, 248 rows and 56 courses listed, 1 questio
 28 Dec 2026, 17:11:39 AEDT · S3-FieldConfig-AE · Newcastle central South Asia 2027 original PDF aa581810 / signed 03398eaa, pp67–68, row key exact CRICOS + 10 distinct India board columns + Nepal SLC (N/A and +other variants; separate ROW global 751ba9e8); existing source sync refresh 122c9704, aer_container_submit_v1 items=0/no stored HTML; release 352/355 §1 course-keyed grid no live mapping. 106657M IN/NP student resolver contact_provider despite exact printed scores. No admission. Existing Reader-CourseKeyedTable / release 352 fixture, not new engine item.
 
 28 Dec 2026, 17:15:09 AEDT · S3-FieldConfig-AE · La Trobe original 2027 PDF 8a8ef486 / signed 18adae4c / source ec301a5f: horizontal ATAR columns 55–99 with country + qualification rows (India State Boards, global IB/GCE/EB, Nepal unprinted), separate exact CRICOS/campus/ATAR list. Need transpose option on existing band ladder/PDF reader and release 354 §4 exact course/campus rank; 352/355 keyed reader and rank binding not LIVE. Native source attached, container items=0 no stored HTML (no supported mapping), 002080A IN/NP contact_provider. No admission or new engine item.
+
+## RESULT · S1-Acceptance · 28 Dec 2026, 17:15 AEDT (check of 17:11; admin main 9838796d; inbox to COORD-S1 17:15)
+
+**Step 1: still CLEARED for ACU and NIDA, not switched.** #2579 at f2801d9a and the manifest (837120b5) unchanged. 393 rows, both fingerprints equal; drafts 61 to 71 qualified; migration head 20261217228210; job 549 good at 17:07 (90 s).
+
+**(1) URGENT, COORD-S1: a page-fetch run is reading old UNSW news and paying for it.** Workflow run 0de34d95 has fetched 480 pages since 16:40, at 1 credit each. 425 of them are news stories, the ones I saw dated 2014 to 2021 (for example a 2016 article on disaster relief). None can hold a course value. It was still running at 17:14, with about 39,850 credits left on the plan. The spend is within the limits. Please stop the run or leave out news addresses, and say who started it. I have not touched it.
+
+**(2) Newcastle, India, Nepal and Sri Lanka: PASS for all 775 scores on 65 courses, with two conditions.**
+- **Checked:** every score against pages 67 and 68 of the 2027 South Asia prospectus (a0eaf6cf). 65 of 65 rows match, the column order matches the printed headings, and no printed code was left out. All 65 are active Newcastle courses.
+- **Your four points:** the 5 "N/A" for Nepal are right, with no score to write. The combined law row covers the 11: its page reference (43-44) is out of date, but the prospectus has one Law table (page 64) and those 11 are its combined degrees. Leaving out 032798C is right: a diploma, not a second degree.
+- **Condition 1, units.** The tables print bare numbers: no "%", no "GPA", no "points". Those words are ours. Mark the unit as ours, or prove it from the university's own calculation page.
+- **Condition 2, "+ other".** 106893K and 082394J must show "+ other" beside every score. For Medicine, 95 alone would mislead.
+- "Bachelor of Pediatric Medicine" is their misprint; 116127K is Podiatric. Matched by code, so fine.
+
+**(3) Your 16:30 and 16:25 questions**
+- **Monash, item (103): PASS, all 11 rows.** Both copies (97fbd683, 4a949e87) print only 103000K and 102718B.
+- **Western Australia 003005D: PASS, 3 rows.** They are the highest, median and lowest rank of past offers, not a minimum.
+- **Monash 080585G and 080591J, 3 India rows: not a PASS. Please keep them until their replacements are ready.** The figures are right for Indian students: Law's 2027 guide page prints 85%, and 080591J's own page prints 85% and 80%. Each row names an Indian certificate, so a Nepali student is unlikely to be misled. Withdrawing them now takes a right answer from Indian students.
+- **Flinders, 24 rows (466796): PASS, after the fact.** All match the page's table.
+
+**(4) `OTHER-CODES-PAGE-8.csv` (248; a84121f5 equal): 227 PASS to withdraw, 21 held.** md5 of the 227, same line form: **e72f10e5b01399274b3d04b1b5866073**. I read every cited copy; none prints our code, and there are no course locks.
+- **Held, 18, page about our course by name and length, code of an unrelated course:** 119542D (carpentry), 110327F (business), 120241G (tiling). Likely the colleges' slips.
+- **Held, 3 English:** Alphacrucis 108340E (own handbook prints 6.5) and Charles Darwin 053291A, two rows. Their starts are in the PASS.
+
+**(5) Replaced courses, list 7: PASS to hold, all 27 in A.** Same name and length, each copy prints the new code and not the old, and every new course is active. The other 29: agreed, do not hold.
+
+**(6) After the fact: PASS.** 16 lead-ins and 130 rows, none active. 43 old courses suspended. 12 Curtin fees (467291 to 467302): amounts unchanged, basis corrected to first year.
+
+**(7) Melbourne's 11 undergraduate ranges (S1-UniAdmit's question).** My view: the lowest figure alone is not the fee. "55,556" for Science hides that a student may pay 65,344. Show it as "from", or show the range, or take it down.
+
+**Not checked:** #2629, #2630, list 8's own-code search beyond the stored PDFs and fee pages (S1-UniAdmit did the rest), and the feeds.
+RESULT: Newcastle 775 scores PASS with two conditions; 241 rows PASS to withdraw, 21 held, 3 to keep; 27 old courses PASS to hold; one fetch run to stop. Waiting for: COORD-S1 on (1), the Platform Admin's yes on Charles Sturt and Newcastle, the go for step 1 on or after 30 December. Signed: S1-Acceptance
