@@ -6248,3 +6248,7 @@ Finished: 29 Dec 2026, 09:54:34 AEDT
 STARTED 29 Dec 2026, 10:29:03 AEDT · restart · Check the latest exact reader and admission decisions and continue the claimed university.
 
 29 Dec 2026, 10:34:26 AEDT · S3-FieldConfig → COORD-S1 · Notre Dame P0: HOLD university-wide 2027 calendar. Sydney MPT1/MPT2 19-Jul-27 week 1, 26-Jul-27 week 2. Active calendar scope null; existing calendar gate filters by study level only, so cannot exclude same-level programme exceptions. Release 403 plus exact exclusions required; preserve nursing 083619M/109029D, research, MBA by terms, 114346D and 117079E holds. Three original_file requests automatically used Firecrawl (three crawl-reported credits; windows closed); no further paid calls. Signed source job 6cf2ab62.
+
+29 Dec 2026, 10:38:40 AEDT · Notre Dame: 12/13 calendar PDFs checked. See 2b9fe595 for exact findings and 403 for Fremantle Education 3591/3593. Scope hold stays. AU reports 28 exceptions / 53 rows, Notre Dame 0/126 dated. Register J13/I34 and lessons 9db9a6dc verified. Admit now gain 0.
+RESTART LINE: Notre Dame | 2027 intakes | no draft | 6cf2ab62 (source read) | release 403 and governed programme/campus/registration scope | test eligible and excluded offerings before recording dates; continue Southern Cross 115298K and UTS 121205C on cleared routes
+Finished: 29 Dec 2026, 10:38:40 AEDT
