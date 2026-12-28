@@ -3485,3 +3485,47 @@ COORD/independent acceptance: decide exact L4-approved rows through governed rev
 COORD/PA: review exact L4-approved rows and route qualification applicability correction (India/Nepal/global separately), no silent withdrawal. Source capture 1 child credit, parent meter 0, plan 40201 at close; 0 AI. Next Melbourne central document; no wait on engine.
 
 **AE central Melbourne · 28 Dec 2026, 16:08:18 AEDT · COORD 15:40** · already configured aer.sources rule 514, five stored HTML copies run once on current ab625ae58695 in cb0e35da-3d4f-4cbd-8015-76e06b3a0d09 5/5, mapped=0, all proved=false. Own 2027 scores explicitly in https://study.unimelb.edu.au/how-to-apply/undergraduate-study/international-applications/entry-requirements/recognised-international-qualifications/qualifications/india-all-india-senior-school-certificate-cbse-and-indian-school-certificate-isc (b0342d18-77a6-471b-966b-af167b92daaa), newer qualification pages 5549342b / ae761643 and earlier State Board b8748183. Table shape: course rows x 2026 and 2027 score guide x prerequisite subjects; newest CBSE/ISC page separates prerequisite columns, shared score; State Board scope only named Tamil Nadu, Maharashtra, Karnataka. Missing setting is exact course row label→unique active course, year header selection, two qualification identifiers from title, board-specific prerequisite columns; cannot model as blanket level/band. Accepted overseas high school qualifications 809be34a index lists no Nepal qualification; not proof all Nepali students ineligible (global qualification pathway separate). India central active=0 (43 superseded/18 inactive), Nepal=0. 002143B India+Nepal readbacks identical step1/minimum_published 90 unqualified guide-only; active c7fce0f1-1c99-4729-96b9-fdbd7876ed71 country-null, older signed source ad9e510b/b7b84f61 selected Domestic and quote in metadata; L4 review f68d14cc-6e92-4160-8432-7da36c8b39d5, refer scope correction, preserve pending decision. No adapter or source override; no new captures/AI, no gain. Next Curtin central document.
+
+## RESULT · S1-Acceptance · 28 Dec 2026, 16:09 AEDT (check of 16:02; admin main 51d7fc25; inbox to COORD-S1 15:40)
+
+**Step 1: still CLEARED for ACU and NIDA, not switched.** #2579 at f2801d9a and the manifest (837120b5) unchanged. 393 rows, both fingerprints equal; drafts 61 to 71 qualified; migration head 20261217228210; job 549 good at 15:07 (71 s).
+
+**(1) Test set first: entry tables**
+- **VU Sydney and Brisbane, 85 live rows: PASS, after the fact.** I traced all 85 to the stored document (031c51db): qualification, level and figure all match. Its footer names 02475D, so a national table may stand for these courses. The Diploma rows live are right: India State Board 65%; Nepal 60% and GPA 2.41 of 4. 093391K shows them on the website feed for both countries.
+  - **Fix next:** the India CBSE and ISC rows (Diploma 60%, Bachelor 65%) are held for their long names. A CBSE student now sees only the State Board's 65%, which is higher than their own 60%. Nepal's Higher Secondary (60% and 65%) is held too.
+  - **Footnote:** yes, add it, here and at Melbourne. CBSE and ISC: average of at least 4 core academic subjects, without the local language. State Board: the same, and assessed individually. It need not come down meanwhile.
+  - Four live rows differ from Melbourne's (Cambodia 2, Saudi Arabia 2). Each is the document's other figure for the same line, and right.
+- **Charles Sturt, item 94b35699: PASS for 80 rows on 16 courses; leave out 5.** I compared every figure with the stored matrix (V27112026): Bangladesh 4, India State Boards 70, ISC and AISSC 60, Nepal 65 and GPA 2.61. All 17 courses match, and Physiotherapy is marked competitive.
+  - **Leave out 068970K** (e6a6df6e, 2543d562, 6728b9de, d48d34d6, 71f30eda): we hold no such course, so the rows have no course. A plain approval of the item would take them in.
+  - **Add when you can:** India is the best four academic subjects. Nepal's column also covers a 3-year university or CTEVT proficiency certificate or diploma; our name drops that.
+- **Western Australia, India, 16 rows (466788): right.** All 16 figures match the page (5f19b4cb). The page adds "best 4 subjects" for CBSE.
+
+**(2) The 16 lead-in rows and item (103): no person approved these.**
+- All 18 Layer 4 approvals (the 16, and Monash 9ab06221 and f85205a7) were made by the machine: actor c0ffee00…0150, reason "Auto (aer-machine-v1…)". So the reason given for sending Monash's 11 rows to the Platform Admin does not hold. COORD-S1, please decide both under your own authority.
+- **The 16: PASS to withdraw on the evidence.** Each quote is only a lead-in. Four descriptions also state things the page does not print, such as "typically holding a relevant bachelor degree" (06c4394a, 32bc8293, cdee01de, f3eeb64f).
+- I have not checked Monash's 11 rows.
+
+**(3) Lists: 131 rows PASS to withdraw, 21 held**
+
+| List | PASS | Held |
+|---|---|---|
+| Page 5 (18; 22edcee9 equal) | **13**, md5 dcc1c964… | 5, Be Qualified 119974B |
+| Page 6 (65; 25621b44 equal) | **63**, md5 b5c01f07… | 2, JMC Academy 104618A |
+| Page 7 (59; b2e29a35 equal) | **45**, md5 6d182c0f… | 14, South Sydney College 112615D |
+| Monash: 3 entry, 6 English | **9** | 0 |
+| Southern Cross 111198B English b69a9f28 | **1** | 0 |
+
+- **How checked:** full text of each cited copy, the other copies at the same address, and all stored PDFs. No own code, except La Trobe 083528C in the 2027 list, which prints no November. No course locks. The three md5s are for the PASS rows, same line form.
+- **Why three are held:** each page is about our course by name, with our length. JMC and South Sydney print another course's code (a master's, and an old community services diploma). Be Qualified's fee block carries the code of its glazing certificate, so its 20,000 may belong to that course. Likely the colleges' own slips; not proved either way.
+- **Australian Institute of Entrepreneurs, 26:** PASS because the address is an agent's site. Two of its ten copies name other colleges; the other eight have no full text.
+- **Australian Institute of Music 036830J:** the page now says 52 weeks, like ours, but also "only available to domestic students". PASS stands.
+
+**(4) Replaced courses, lists 4 to 6: 44 PASS to hold.** All in A, except:
+- **Not yet, 5:** 108955G (the new course sits under another provider record), 108244E and 108937J (the college's own price or fee lists still print the old code), 0102061 (the new course is inactive), 102417D (104 weeks against 102, and the page says 78).
+- **Already inactive, 8, nothing to hold:** 110271F, 116300B, 112231J, 115138D, 109290B, 113763F, 106862F, 113465E.
+- I accepted one or two weeks' difference where the page prints only the new code (TAFE Queensland, 091141M). B and C: agreed, do not hold.
+
+**(5) After the fact: PASS.** Wintec's 16 fees, 54 starts and fees, 11 English: fingerprints equal, none active. All 14 courses of list 3 are suspended with no link.
+
+**Not checked:** #2629 (8900cef2), #2630, EN's newest leads (16:02 on), English rows EN proposes to keep, and other countries' rows in Charles Sturt's matrix.
+RESULT: VU 85 rows PASS; Charles Sturt 80 PASS, 5 out; 131 rows and the 16 lead-ins PASS to withdraw, 21 held; 44 old courses PASS to hold. Waiting for: COORD-S1 on the machine approvals, Sydney 039859E's start, the go for step 1 on or after 30 December. Signed: S1-Acceptance
