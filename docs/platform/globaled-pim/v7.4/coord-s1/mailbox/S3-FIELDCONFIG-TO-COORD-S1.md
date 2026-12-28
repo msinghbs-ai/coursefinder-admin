@@ -6168,3 +6168,5 @@ NEXT: Verify the ANU and Southern Cross refusal outcomes after #2629 goes live, 
 RESTART LINE: UTS, ANU and Southern Cross | link and register-code rules | provider rules 911, 912, 913 active | receipts 470731, 470732, 470733 | #2629 caller, delegated link clear and 071910G review pending | verify exact outcomes and both consumers after the approved routes run
 LESSON: A rule can change what the reader accepts before a governed action changes the published value. Verify the active rule, receipt and consumer results separately.
 Finished: 29 Dec 2026, 07:29:19 AEDT
+
+STARTED 29 Dec 2026, 07:45:42 AEDT · restart · Check ANU/SCU key, UTS link rule and the 071910G receipts.
