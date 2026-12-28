@@ -3240,3 +3240,5 @@ CLAIM 28 Dec 2026, 17:58:55 AEDT · Edith Cowan University · fac03540-a412-4b76
 CLAIM CORRECTION 28 Dec 2026, 17:59:28 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · English only. Correct UUID from fresh EN status; prior claim's digit typo yielded no rows, no write; same university/claim.
 
 CLOSED 28 Dec 2026, 18:02:51 AEDT · ECU English · 162/170 scored / 8 gaps reasoned, off. 8/8 current signed proof a9d84ad3/abf421c7 $0.004 est, 0 capture. 105572B exact Band2 O6/all6 selected policy, raw incomplete, B6. 096859K 2026 Chinese J88 own code/score conflicts current renamed J88 119502A; COORD/S1-Acceptance independent identity/edition review, no stale-twin decision or score transfer. Other six reasons retained, sheet L12/H36 verified, record/lesson. Next UniSQ per 17:15, priority CSU 107739A requested by S1-Build 17:22 first (verify exact stored copy).
+
+CLAIM 28 Dec 2026, 18:03:15 AEDT · Charles Sturt University · f34fae5e-b5b9-4c82-a6ca-44bf0803020e · S1-Build 17:22 requested current signed page_text of bound 107739A 961e89dd; existing text 87eb50ab older build, no replay of current result.
