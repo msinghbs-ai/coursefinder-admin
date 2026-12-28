@@ -3029,3 +3029,5 @@ LESSON: Dispatcher health is not typed entry proof. Use exact programme/qualific
 Finished: 28 Dec 2026, 22:04:37 AEDT
 
 STARTED 28 Dec 2026, 22:52:57 AEDT · restart · fresh mandate, COORD priorities, AU53 census and whole-university academic entry route/proof (India, Nepal, global separate)
+
+CLAIM 28 Dec 2026, 22:55:11 AEDT · Sydney academic_entry · COORD 22:05/22:25 superseding restart: draft81 HOLD; exactly 64 active bachelor (not honours) broad gaps absent from signed 2027 guide code list, 61 candidate review and three explicit fee exceptions excluded, own-page evidence per key to S1-Acceptance; no lifecycle/withdrawal/admission writes. Then Flinders whole 289.
