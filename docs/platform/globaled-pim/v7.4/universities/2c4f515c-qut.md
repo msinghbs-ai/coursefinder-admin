@@ -254,3 +254,34 @@ Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](.
 28 Dec 2026, 16:55:05 AEDT · AE central-source follow-up: QUT 294 active; mandatory broad 119 gaps; strict active all/international 172/294 (122 gaps), no named-country course or active provider matrix. Foundation 472debaa / diploma 4ac8c62f current stored objects are Microsoft sign-in markdown, signed job 9d9692b2 and table job 872ed452 proved no table. No recapture or bypass. Official international brochures https://www.qut.edu.au/study/international/brochures offers guide via request form; 2027 Year 12 guide is Australian curriculum only. International applying https://www.qut.edu.au/study/applying/international-applying points to preferred course; signed stored bca6d51d is older. Central ATAR thresholds Australian Year12 only; merit scholarship not admission. No eligible own 2027 offshore IN/NP table found in this pass; course-specific global clauses remain B6 route hold. India, Nepal, global separate; no source rule or course activation. COORD 16:30 VU Sydney alias mapping now priority.
 
 Sheet QUT entry 2027 L6 and Field Configuration AU53 G13 notes read back. Prior exact-key closure retained; no new capture/reader job or admission. CLOSED with source and B6 blockers, pending current official offshore guide or applicable exact course route.
+
+
+### 29 Dec 2026, 00:55:36 AEDT · S3-FieldConfig-EN · QUT 21/21 reason reconciliation and explicit empty control
+- Claim/current: 294 active, 273 scored, 21 English blanks; unchanged since governed receipt reconciliation 28 Dec 14:07. Active fees/intakes v16, no English pointer. Prior 15 reasons (11 exact identity/source holds; 3 no fixed numeric; 1 printed but typed incomplete 103173M); 6 independently withdrawn other-code registrations. Current 21 exact pins/hash-matching fields and page text checked. New signed gap delta on official host / linked entities since 14:07 = one page_text only; no fresh typed candidates. Prior multi-major four positive source copies 103173M are one registration, not 4 separate cases; 66121509 raw O7.5 L8 only, incomplete, not re-read unchanged. Preserve B6/357 and 94(a)/(d)/101 §1, no new rule/draft.
+- New full non-truncated signed `83cad911-81d9-4186-b0c2-60d4f097dc8d` on ab625ae58695, evidence `22c7803a-8b89-4152-a243-e8325bbd640c` SHA `b26034ed2d981958e92bd3bb6d12eaa8192d8dc76c21764d7bd3a8026bf62039`, 28 Dec 15:57:08 AEDT; https://www.qut.edu.au/courses/general-english-program-5-weeks. Own international course code 062077K, course entry statement: no specific entry requirements, placement test first day. IELTS below 5.0 is a description of intended learners, not a minimum; progression to EAP distinct. Current selected 8d121a44 old source, fields c5a6f7ab no raw IELTS; do not rebind or admit arbitrary score based on marketing. New signed input is not a fields proof or activation. No other delta.
+
+| CRICOS | Course UUID | selected artifact | reason |
+|---|---|---|---|
+| 0100530 | 163504bd-3cb5-49f8-82ca-f3e775eff369 | 64b75561-4b4d-44be-8b45-d42c023ff357 | Wrong/no exact registration on selected source; prior identity/Layer4 hold |
+| 0100531 | 2ad781ec-cf4d-409b-9aef-9ca14f5fecc8 | 257edb32-589d-4ba5-bd51-e2eb5b452971 | Wrong/no exact registration on selected source; prior identity/Layer4 hold |
+| 022138M | 21a3ad41-f524-4740-b028-8157bdcdc634 | none | Missing own selected source |
+| 056390G | bbcd243d-e968-47c0-a99f-67af88114290 | bfde3fb1-67be-4860-8753-abcc8c8b8481 | Governed other-code withdrawal; exact own current score unproved |
+| 062077K | addd1618-0a68-4283-85e7-616a4eb98d94 | 8d121a44-30fa-41ad-90d1-66238e652f20 | No fixed numeric (placement / partner-dependent) |
+| 077697C | 6957480d-397f-4b0f-9cd6-d5ea9d3d3cf1 | 4150f2d1-c396-44d6-9dd6-3045bc649b9e | Governed other-code withdrawal; exact own current score unproved |
+| 077698B | a4ce191c-88ac-46d1-9d82-15cd50a7fd4e | 85bac696-ed7e-41f6-b891-faee19fa6520 | Governed other-code withdrawal; exact own current score unproved |
+| 077699A | 2b49e59d-36a2-4d2e-be43-0e36be04a33b | 77a9ed1c-d449-4d21-9cdb-7c8e335c1e0a | Governed other-code withdrawal; exact own current score unproved |
+| 077700B | 48f8c13a-6cb2-42c8-b502-e35fcf4c0e15 | 59790998-f818-4300-b188-fc1f96f0b44f | Governed other-code withdrawal; exact own current score unproved |
+| 077701A | 8186f1eb-bc3c-40b7-9f91-081965e0377c | 47a16ada-b1ef-4865-8edd-cc0a1861b1ef | Governed other-code withdrawal; exact own current score unproved |
+| 094986G | e0c3ef63-0579-4ba1-b706-39d6fc93ff87 | none | Missing own selected source |
+| 096698M | 59449946-cbe1-4c0a-a287-5a5b769b23d9 | 6e432d98-6695-4ea3-ab0b-ec3adcca174a | No fixed numeric (placement / partner-dependent) |
+| 096699K | df294578-09f4-4598-b956-7ee8c5f88939 | 518c94f7-9c11-4df5-86d3-34b06b3b10bf | No fixed numeric (placement / partner-dependent) |
+| 103171B | 08472048-a939-4dea-858f-cc5e75048a57 | 6fa42495-5f97-4072-afbc-5e71bddc805e | Wrong/no exact registration on selected source; prior identity/Layer4 hold |
+| 103173M | 8f10037f-09b3-4817-a385-fb3e6dcc1bf6 | 6245d0a0-782c-427b-8478-d8a7cad8e20f | Multi-major 7.5 L/S8 R/W7 published; parent no numeric, typed incomplete |
+| 103174K | 7f796f1b-4005-45a1-9a32-0371c096626c | 8ffbb99e-976a-442e-8b24-fb43f16c32ff | Wrong/no exact registration on selected source; prior identity/Layer4 hold |
+| 114461A | 0cae1b3f-ba02-4ea0-bdb2-db3a2a6ecc12 | 94048f09-a5f0-4ccd-8f57-2c77b4dc0673 | Wrong/no exact registration on selected source; prior identity/Layer4 hold |
+| 114462M | f997ab54-5f3c-4835-8898-3bb937e9004d | c722f394-c710-4dc8-a353-cab84fcffe27 | Wrong/no exact registration on selected source; prior identity/Layer4 hold |
+| 114466G | 330c2fb7-eb9f-4471-ac64-909f909ed470 | 44e59a39-89ae-48d1-b20e-a831cb15a105 | Wrong/no exact registration on selected source; prior identity/Layer4 hold |
+| 114469D | e60c1f7e-ddd6-4b45-8d70-090bf8f62b05 | 890d0dda-eeec-4834-b003-0543e20e19b3 | Wrong/no exact registration on selected source; prior identity/Layer4 hold |
+| 114470M | a043bb49-906a-40bf-ae17-49f83ede8115 | 57712c00-6fb6-4587-b4bd-801068e5c1fa | Wrong/no exact registration on selected source; prior identity/Layer4 hold |
+
+- BLOCKER · QUT · English · 21 distinct gaps · 17 identity/withdrawal, 3 fixed-numeric not published/placement or partner scope, 1 typed proof incomplete · 83cad911/22c7803a, 66121509, receipt ledger 5db084ba · COORD/Layer4, S1-Build B6 · changed own source/scope/typed case gate only. No new EN jobs, capture, AI, credits, draft, qualification, activation, admission, gain or independent consumer check. Sheet QUT 2027 L12 and index H13 native readback verified exact, adjacent cells and formatting unchanged; no visual render. Reason ledger handed on, not switch-on success.
