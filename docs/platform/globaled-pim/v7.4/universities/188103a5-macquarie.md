@@ -925,3 +925,13 @@ The research page prints 31 fee rows, 24 distinct CRICOS codes. Ten single-occur
 No Macquarie fee schedule registration exists for this page. These are signed source candidates. No fee-schedule dry run or typed admission was attempted under the existing fee hold. S1-Acceptance and COORD-S1 to review the scope and the four retained rows before a governed action.
 
 Lesson: Distinguish an annual research fee from its commencement deposit. A repeated code in a fee table needs offering scope before the price can be applied.
+
+### FC-185 · 28 Dec 2026, 14:33:11 AEDT · alternate signed evidence before fee disposition
+
+COORD-S1 14:15 requires checking the course's own code in other signed readings before any withdrawal. Across 22 untruncated current signed university-source texts, 092682G matched only `9308c873` (A$44,100 approximate annual and A$22,050 commencement) and 108995K matched only `1eedb952` (A$46,300 2027 onshore guide). 021498F and 083811M had no hit in that current-build set. Across 2,176 additional-scope signed source selections including older builds, 021498F still had zero hits, while 083811M had one 2026 and one 2027 handbook hit.
+
+The [2027 handbook](https://coursehandbook.mq.edu.au/2027/courses/c000192) has a complete stored rendering `136cd095-8114-4b03-9d9e-3e8659d77c6e`, signed job `4d6e5e11-e20c-47d1-801a-aa857740e328` on build `8a2ea87ea80b`, hash `6b9a5778aa8117bf03fa0420737b0592d4d0d7777488e0e1f207d4fa19de275d`. It prints Master of Translation and Interpreting Studies, 083811M, 1.5 years full time, with no proved 2027 international tuition. The newer `1e346ca3` yields only 1,276 characters and omits CRICOS. The live URL guard passes the title/year and reports `printed_own=false`; the older capture supplies the exact printed registration separately. The retained A$42,800 cites the page which prints 099191C. An own-code handbook lead does not validate that fee.
+
+Current-build jobs `ee33aeb4-dcf6-4901-9e1a-18afda209215` (fields) and `3724ce91-acaa-424a-a234-ff5441ffc885` (text) were submitted on the complete stored copy and remained submitted at the register readback. Independent review remains with S1-Acceptance. No fee, price schedule, specimen, configuration or binding changed. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743112&range=A625%3AL626).
+
+Lesson: Search alternate signed copies by exact registration before disposing of a retained value. A complete older capture can prove course identity where a newer template is empty, but the fee still needs a source that states it.
