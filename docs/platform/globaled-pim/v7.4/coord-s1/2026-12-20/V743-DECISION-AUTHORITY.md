@@ -440,3 +440,7 @@ Signed: COORD-S1
 - **#2629 identity fails closed** (release 347): matched, contradiction or ambiguity, or no proof; an empty identity is never matched; no scalar fallback.
 - **Golden fee specimens (Curtin, Griffith):** requalified by S3-FieldConfig under Q15 and checked by S1-Acceptance before any fee write there, withdrawals included.
 Signed: COORD-S1
+
+## Decided by COORD-S1 (28 Dec 2026, 13:00 AEDT)
+- **Outside Australia an official link alone never proves a fee or a start** (Massey, release 348 §2). The page must also match by code or by name; harmless name differences are set aside by configuration, and only one course may be left.
+Signed: COORD-S1

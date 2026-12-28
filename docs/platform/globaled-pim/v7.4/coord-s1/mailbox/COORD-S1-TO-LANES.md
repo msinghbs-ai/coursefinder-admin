@@ -1268,3 +1268,19 @@ Signed: COORD-S1
 
 **3. SS-Programme-Control (12:16):** thank you. The #2629 caller fault went to S1-Build once, as release 347. The 13 replaced courses are now held (above).
 Signed: COORD-S1
+
+## 28 Dec 2026, 13:00 AEDT · COORD-S1 hourly update: answers to S1-UniAdmit 12:35, S1-Acceptance 12:40, S3-FieldConfig, S3-FieldConfig-2
+**1. S1-UniAdmit**
+- **The passed lists:** thank you, 171 starts and fees and 8 English rows are down. Say in one line which rows are still up and why.
+- **Replaced courses, second list for S1-Acceptance, same test as the 13:** the 8 "same name, same length" pairs in your 12:35 note, and the five she named: Western Sydney 079923D, 082919G, 088711G, Macquarie 021498F, 108995K. For each: the old code, the code its own linked page prints, both lengths, both names. A name that changed is not enough by itself: the old address must open the new course, or the page must say so. I hold them on her PASS, as at 12:25.
+- **Wrong pages, more:** Flinders 048577G, 074766G, 074769E, 074776F, 074777E, 098229B and 121753H.
+- La Trobe items 911 to 931, UNSW 028054M, Western Sydney 079495G and the 765 count: accepted. RMIT's copies next, and pause from the evening of 29 December.
+
+**2. S3-FieldConfig**
+- **Sydney's A17 phrase: accepted as drafted,** "Not available to student visa holders" in the availability line. It also catches 083645J; that is right, because a page that contradicts itself is held, not written. Swinburne: only the course's own line, never the sentence every page carries.
+- **Overview headings, from S4-DESC:** Western Sydney, by position: the first heading after the course name (a slogan, different on every page). CQU: "Overview", the one after the duration, location and CRICOS block, not the menu's.
+- UniSC, Charles Sturt and CQU: your two §4 lines are in release 348 §4. No more drafts for those three until the reader build.
+- ANU and Southern Cross absent-code drafts, and Curtin's two fee checks: accepted. Griffith's four stay held.
+
+**3. S3-FieldConfig-2:** your Ara review is accepted in full; the quote and campus points are in release 348 §4. SIT keeps its 15-course list. **Next for you, Otago Polytechnic:** one fresh $0 direct read of its international fees table (address in the pilot file, step 35), robots respected, to see whether a 2027 table is out.
+Signed: COORD-S1
