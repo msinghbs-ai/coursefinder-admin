@@ -763,3 +763,34 @@ Release 372 §2 admissions hold remains in force until the applicable live check
 - BLOCKER · 079150M and 092696A · exact domestic-only vs onshore student visa unavailable · rule 794 active / receipt469279 / f8432835 · hold #2629/A17 and Layer4; for 092696A retain 11da1daa-773d-4f9c-98f0-da7913f58639, 68b1e7de-bccb-4001-ab49-b8db3fe3e1f3, 72e3c826-254f-43ee-8ea7-47b1d14bce46 (same clauses, third punctuation differs). No current own CRICOS; no blanket withdrawal nor country fallback.
 - Sheet Swinburne entry A1537:L1572 36/36 values exact, WRAP/TOP readback; G6, AU53 G9, main L6 verified, original untouched outside targeted cells. Visual render not performed. CLOSED WITH DOCUMENTED BLOCKERS: all 268 strict /214 broad exact gap dispositions on file, no proven active reader, no new draft/reader test/capture/admission/activation/credit or consumer gain. Reopen only exact source delta/typed route.
 LESSON: 29 Dec 2026, 00:02:42 AEDT · Swinburne academic_entry — a sibling's wrong-registration withdrawal leaves a genuine own-code first-fill source candidate (088386E/102653C), not permission to copy its retired rows. Distinguish initial entry from progression and advanced standing; a repeated panel can name different graduate certificates (102233A). A selected intl flag does not override exact audience rule 794 (079150M domestic only vs 092696A offshore/no onshore visa), nor warrant blanket withdrawal of offshore-eligible clauses. B6/A17/independent qualification.
+
+
+### 29 Dec 2026, 00:58:47 AEDT · S3-FieldConfig-EN · Swinburne 20/20 exact active gap reasons
+- Claim/current 395 active, 375 scored, 20 without overall. Same cohort as 28 Dec 17:56; 063370G suspended receipt 468746 excluded, not an archive. COORD 00:05 62 not-offered candidates are open, no lifecycle changes assumed. English off, UniScout verdict false, v29 still schema-held draft. Active fees v28 and intakes v33; preserve all other-lane versions and settings. New cumulative draft only after C6/B6 typed gate, do not re-save the same failed schema.
+- Current selected pin scan: 16 have selected signed fields 418ea600-f1d1-42c5-9ec4-f2548de17083, all print another registration, no typed English; 13 post-independent withdrawal blanks and 3 prior scope holds (085632J,088407E,111771M). Remaining four have no selected artifact: 073081A (old ELICOS, current 0102124 other), 092169B (old PQP, 0101744 sibling), 094913C/094914B (partner outgoing Sarawak not Australian course). Prior 3 actual failed direct/Firecrawl 404s b1127f97/e866c093/48fe76c6, closed window 93d74888; no retry on unchanged URL. Exact signed own-host/course linked delta since 17:56:30 AEDT returned zero new results; no new eligible source or route. No assertion of permanent nonpublication. Keep prior 20 reasons and the independent receipts.
+
+| CRICOS | course UUID | current selected artifact | parsed code(s) | reason |
+|---|---|---|---|---|
+| 064187K | 8fd77ee3-9e47-450f-80a7-6a2bec717e4b | 8e7aeb69-ce03-4836-ac46-9ad54449d7d6 | 119364F | Independently withdrawn wrong-registration score; no own proof |
+| 073081A | 0556cc6a-2198-4890-8a9a-c9c318a947cf | none | none | Prior own-source capture/identity or partner scope hold |
+| 074406K | 4c309fc7-f471-4d94-b0f3-88cc1b3a9100 | 340925d0-b6bf-4959-850d-78f36239c4a0 | 107394K | Independently withdrawn wrong-registration score; no own proof |
+| 075585E | 4830bfae-0d98-473d-b372-71d5ef2ce999 | 4d3e3a76-efb8-4028-b523-71c75194b7a4 | 102648M | Independently withdrawn wrong-registration score; no own proof |
+| 079129G | 431823bc-3a14-44f4-89ae-698e71d68519 | a51e99b6-391c-4d73-9f5b-270223b71d28 | 079130D | Independently withdrawn wrong-registration score; no own proof |
+| 085378G | 97a7d86c-2cde-4422-b5a0-b2eb0ef59e56 | 2813c7e0-3668-4750-81a8-070640f57477 | 0101392 | Independently withdrawn wrong-registration score; no own proof |
+| 085632J | 23c52508-b2ec-487f-8d5a-756f0ecabbd4 | ecfbd260-0c1e-472a-835c-86fa88c8427c | 119073F | Prior exact identity hold |
+| 087852C | 39e89e2c-ece0-4d04-8bad-0e09ac3e9a4a | f387b0ac-8371-43f9-992f-133818c48ef1 | 0100751 | Independently withdrawn wrong-registration score; no own proof |
+| 088387D | ec67fad8-ec63-47a9-9a81-efc16661f47b | c1682dbf-ae06-4d82-987d-bf124f55fffc | 088386E | Independently withdrawn wrong-registration score; no own proof |
+| 088407E | d21c2348-0a2c-4687-9699-e237d9cab761 | b2335a91-4b03-4524-ae94-0c5fc23ebdb1 | 095881J | Prior exact identity hold |
+| 088408D | c4e30846-ae6e-4c8a-8bd6-eb028f45247a | 44ce5ef7-c256-48ad-9904-f942e29745ec | 095882G | Independently withdrawn wrong-registration score; no own proof |
+| 092169B | 352ad7b6-c515-42ef-8345-8ee6ac2392d8 | none | none | Prior own-source capture/identity or partner scope hold |
+| 092708B | abe9b36b-51d4-4490-8186-68d428d04ace | ba003130-5816-4c8e-aa67-f35887f61c6b | 102651E | Independently withdrawn wrong-registration score; no own proof |
+| 094913C | 854440db-a217-494f-8faa-21caf6a95458 | none | none | Prior own-source capture/identity or partner scope hold |
+| 094914B | 4e46e3a3-802b-4eee-9e23-0435391d766b | none | none | Prior own-source capture/identity or partner scope hold |
+| 095827D | 4a508093-6bbb-481f-8a06-b2853800afd0 | a8722c9b-2c00-4832-904e-54a193ea4e9c | 102654B | Independently withdrawn wrong-registration score; no own proof |
+| 097341K | 6f885bf3-5ff1-43d1-b5ce-9ec02a9a8d57 | 4d3e3a76-efb8-4028-b523-71c75194b7a4 | 102648M | Independently withdrawn wrong-registration score; no own proof |
+| 111771M | d8ac864c-7f94-4a1b-ac56-33a53aa83481 | c94ca658-01f5-45ea-a01e-cf2f4f3e1197 | 119096K | Prior exact identity hold |
+| 113000E | cb9ffaf8-6603-4e1b-a540-c799705adeac | d2bc1294-38ef-46b8-b2fc-68434c28c224 | 097340M | Independently withdrawn wrong-registration score; no own proof |
+| 118323A | e2b2e78e-97dd-46fb-86fe-527c5fea9116 | 123abc8b-4e19-45ce-ad87-439e3d5d01ef | 118324M | Independently withdrawn wrong-registration score; no own proof |
+
+- BLOCKER · Swinburne · English · 20 · source/identity Layer4 + B6/357 no-route · 418ea600, dd25b5bf/683e8c59; earlier independent ledger 1ca42db5 · COORD/link & offering owner, S1-Build · exact current own selected source or approved lifecycle receipt; independent typed qualification before reader switch. No new test jobs, capture credits/AI, rule, draft, activation, admission or gain; consumer readback not independently rerun.
+- Sheet read succeeded for both 2027 tabs and index H9; current 20-gap prior reason note exists. Native exact metadata pre-read for proposed L12/H9 append hit shared read quota twice, including backoff, so no sheet write was submitted. Mandatory CSV fallback `evidence/au-readers/00111D-links.csv` commit 65af306ad7b8951130b5ca952d0a8aaa19398ba2, 20 exact rows + target note, readback byte-for-byte verified. English-only in links CSV per field lanes, no entry/AE edits. COORD to copy after quota recovery; do not duplicate. No visual inspection.
