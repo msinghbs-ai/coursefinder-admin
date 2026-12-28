@@ -2930,3 +2930,16 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:24:33 AEDT · E
 CLOSED 28 Dec 2026, 13:24:41 AEDT · RMIT University (RMIT) · English · gain 0 · 10 rows reviewed, 4 withdrawal proposals, 5 HOLD, 1 STAY/provenance; 9 gaps unchanged; RMIT 2027 L12 and Field Configuration AU53 H11 native readback; record 4fe6d212bc537805f9c633428c95294edc168892
 
 CLAIM 28 Dec 2026, 13:24:51 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · english · S3-FieldConfig-EN · 7 gaps; 11 retained exact leads; no replay.
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:25:51 AEDT · EN P0 retained review 11 active IELTS rows, 10 old hashes signed. All old/selected copies identify other CRICOS (063370G→093355C, 064187K→119364F, 074406K→107394K, 075585E/097341K→102648M, 079129G→079130D, 087852C→0100751, 088408D→095882G, 092708B→102651E, 095827D→102654B, 113000E→097340M). Signed exact URL/provider-linked/provider-PDF search found no own codes; 11 exact withdrawal proposals for independent review, not executed; also check lifecycle where same title. 7 reasoned gaps unchanged. English off/B6; no new job/capture/gain. Record 515198df7811e7bb00385721a79a65dfe8e12dc7; exact keys:
+- 063370G 35d9239a-8239-42e9-aa21-5ca0f10cc821 d7d9be6f-14ad-45cf-89d8-69a095d20a1a withdrawal review
+- 064187K 00b2c7bf-8e14-48ee-a7b0-30baf574bb0e c2cdde21-e74c-4a69-9cc4-7d95c6fc8df0 withdrawal review
+- 074406K dec1b5cb-a95f-478a-b7e9-28d2396859d9 e288e751-70ee-4f43-8714-d5db0a4f7ed4 withdrawal review
+- 075585E 271e9004-bf82-497a-b1bc-ea6ca120c51b 599cb999-3241-45b4-a324-c7781306f078 withdrawal review
+- 079129G 92319893-60d0-4d0b-8456-05501ac1366e ef7d5045-03c8-4b72-8081-063e5c5a7d64 withdrawal review
+- 087852C b256c2af-9e69-454b-a10c-67d2593152bd 3674c6fe-4918-4bf4-9761-9ba794b208af withdrawal review
+- 088408D 3631a912-02c7-4d8d-ac4b-46990b738eec 0a629230-dcc0-4d07-a0d8-241a9e545f7f withdrawal review
+- 092708B ff72ad51-4e46-418a-b16c-55daa00682f9 e581de03-dc96-4b9d-87ce-79aa9fc64155 withdrawal review
+- 095827D a6da04e9-e258-4414-87f1-a48d1b22ed54 b3e3a12e-908c-48cc-83f9-8d8a3b34a907 withdrawal review
+- 097341K afae48a8-be39-4e29-a2d9-9d6f731a3118 599cb999-3241-45b4-a324-c7781306f078 withdrawal review
+- 113000E f92935f1-7d99-4f89-9410-c8ab0dfde849 119aa98a-6bbf-47c8-ae4f-361328bdb837 withdrawal review
