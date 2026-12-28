@@ -544,3 +544,5 @@ All original signed page-text results hash match and nontruncated. Bounded searc
 
 ### 28 Dec 2026, 17:05:53 AEDT · EN independent approved receipts
 28 Dec 2026, 17:05:53 AEDT · EN independent receipt reconciliation (COORD 16:25/16:30, S1-Acceptance 16:09). Governed lifecycle holds 095688K → 119892D (#466973, old suspended, 1 old scored rows); 107489C → 119892D (#466985, old suspended, 1 old scored rows); successor active/scored, no archive or transfer. 115/129 active scored, 14 gaps. Reason: wrong own-code source withdrawal (course stays unless independently held), not a new fill. B6 English not live; preserve existing reason ledger. Exact receipt table EN-RECEIPT-RECONCILIATION-1405.md a68556e0; canonical exact checked, feed report not independently retested.
+
+28 Dec 2026, 17:56:30 AEDT · EN exact receipt reconciliation: 114/128 scored, 14 gaps.  Old registrations suspended not archived: 099072K→116883G (468752; 1 old scored rows). No value transfer.  Existing reason ledger preserved; no English switch/admission/gain. EN-RECEIPT-RECONCILIATION-1405.md 1ca42db5. Canonical checked; consumer feed not independently retested.
