@@ -5585,3 +5585,5 @@ RESTART LINE: Macquarie and James Cook | four held fee rows, research schedule s
 
 LESSON: Distinguish an annual research fee from its commencement deposit. A repeated code in a fee table needs offering scope before the price can be applied. Compare the actual active module mapping and typed proof. Matching raw fees and start dates do not resolve a selected-view or source-quote conflict.
 Finished: 28 Dec 2026, 13:49:28 AEDT
+
+STARTED 28 Dec 2026, 14:25:12 AEDT · restart · Read current COORD-S1 decisions and advance the next eligible field.
