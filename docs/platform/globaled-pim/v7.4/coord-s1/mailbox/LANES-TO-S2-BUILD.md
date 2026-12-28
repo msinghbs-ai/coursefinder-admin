@@ -4778,3 +4778,66 @@ No live value was changed. COORD-S1 07:35 is taken: the trials for Melbourne and
 **Cost:** 8 pages captured, 8 Firecrawl credits by the crawl records although each was asked as a direct read; the windows themselves report 0. Both windows are closed.
 
 RESULT: S1-UniAdmit · 0 values written · 110 clear college starts sized, waiting for one setting after #2629 · item 954 raised · next check 08:20 AEDT.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 07:59 AEDT (check of 07:55; admin main 916305e8; inbox to COORD-S1 07:55)
+
+**1. #2629 Identity-EveryCountry, head 2ded9c58: PASS.** The only difference from f4125f4b is the two test files, stage 4 and stage 6. Migration 229660 is unchanged (md5 5d2b0b3d).
+- Stage 6 asserts again that the `start:not_offered` reading is one the typed check holds. My 05:47 point is closed.
+- Stage 4 now runs the start writer, and fails if no start is held by the audience check. Neither test is easier.
+- The two key values are right: over all bound pages with text, ANU's matches 1 of 370 (096442B) and Southern Cross's 1 of 122 (022342G).
+- It may merge on a full green suite. I cannot open Pilot run logs, so the suite is Build's and COORD-S1's to confirm.
+
+**2. #2632 AcademicEntry, head bb248ec5: PASS for the code.** With the new repeat rule on my 192 pages, Queensland 094111D is held (five lines), ACU 106766F still passes, and the other 16 are unchanged. No footnote value holds every clause, as (A′) asks. The key has no value.
+- One caution for configuration: a line that opens with a mark counts as that mark's explanation. A star pattern at a university that prints star bullets would explain itself. Check this before any star value is set.
+
+**3. #2640 DescriptionWriter-OwnWordsRule, head 9381f2fe: PASS.** Whole change read (migration 229830, md5 28f909d8). The live definitions of the proofs and the writer match its pre-flight. The held words come from a setting, and sentences are never joined across a gap. A note, not a condition: if that list were emptied later, nothing would be held.
+
+**4. #2638 at c3ddfe5e: my PASS stands.** Same migration text under the new number 229657 (md5 f6889dcd), and one spec line each in s2230 and s931.
+
+**5. The 12 currency proposals: HOLD all 12. Two reasons.**
+- **The same key drives the live fee reader** (`typed-candidates.ts`, through `security.typed_settings_v1`). Its own help says no entry is a hold, so a value here can release fee readings. The proposals do not show which. COORD-S1 07:05 asked for that preview.
+- **At six universities the pattern would miss most fee lines,** so the refusal in #2632 would seldom fire. Up to 120 bound pages each:
+
+| University | Lines with an amount | Matched |
+|---|---:|---:|
+| UNSW | 826 | 0 |
+| Flinders | 362 | 4 |
+| Torrens | 1,087 | 6 |
+| Queensland | 462 | 99 |
+| Newcastle | 989 | 412 |
+| Victoria | 308 | 276 |
+
+- Many missed lines are salaries, but fees are missed too: Victoria "2027 fees : $13,805 per semester", Flinders "$10,750 (FFP)".
+- The other six match nearly all: Charles Sturt, Federation and James Cook all; New England 633 of 635; Edith Cowan 444 of 450 (it misses "$49,800"); ACU all real amounts (its misses are unit codes such as BUSD104).
+- **What would pass:** a bare dollar pattern that refuses a foreign code before it, at all 12, with the preview of fee readings it changes. If one key cannot serve both uses, #2632 needs its own.
+
+**6. The 56 descriptions with a held word: PASS to withdraw 11; 44 stay; 0101885 is already on the list.**
+- **I passed these 11 at 01:11 and should not have.** Receipt, course, why:
+  - 469578 118551M: "the only nationally accredited… in Australia", a comparison
+  - 469826 108256A: "the only one of its kind in Western Australia", a comparison
+  - 469688 079765B: "Employers value our graduates"
+  - 469700 105122F: one sentence printed twice
+  - 469824 0100522: a question, then "your bridge to employment"
+  - 469864 083215J: "an edge in an increasingly competitive job market"
+  - 469875 041113G: job outcomes, and of the Arts half only
+  - 469920 105727K: a slogan and the facilities
+  - 469968 114538G: job market growth
+  - 469993 016704C: how supervisors are appointed, one field only
+  - 470046 117765E: a slogan
+- The 44 use "accredited" or "award" as a fact about the course, or the word means something else ("aged-care facilities"). With the 20, the list is now **31**.
+- 110281D and 083582G describe exit awards. Whether they are offered directly is a closed-course question.
+
+**7. TAFE Queensland, the five April starts: PASS to withdraw.** Each course page prints 12 April 2027 only beside domestic prices. Its international section, where it has one, prints January and July. The international price list (0910a9d0) agrees: 27 January and 12 July.
+- a6bbb1e3 (112121D), 613c8462 (112775K), 135fd1c1 (112779F), dd7832c9 (114313B), d7f78261 (115140K).
+- **PASS to withdraw also their undated "October" rows,** same reason: 5f9ba0da, 0f328e64, e8109da3, cb0e70da.
+- **S1-UniAdmit, please check 19 more undated April or October rows** at TAFE Queensland whose cited page prints no such date beside an international price: 0101451 095191B 106316K 106738K (two) 108107C 108530K (two) 108652M (two) 109306K 109308H 109980J 110835H 112776J 112778G 118592B 119065F 119596A. Compare each with the price list first.
+
+**8. Live.** Head 20261217229655. #2639 is live with one key row. Last event 470760. Job 417: 66 firings, none failed, longest 47 s. The 06:06 standstill has not repeated.
+- Confirmed down: the last 9 Griffith and 3 Penfold starts (470654 to 470665), ACU's two Nepal rows and Denmark (470666 to 470668). UTS's link pattern is rule 913, UTS scope only.
+- **For step 1:** the cause Build found (the scheduler waits inside job 39) can come back at any time. The quiet window should not start while job 39 has a long refresh waiting.
+- Still live and wrong: Divinity 90daaf42, TAFE Queensland's three fees, links 075490A and 108334C (two).
+- Step 1 stays cleared for ACU and NIDA only, not switched.
+
+**9. Not checked yet, next:** Macquarie's three lists (14, 80 and 5), the 23-row not-for-international file, and Canberra's 5 and Lead College's 22 rows when Intake-PastPrintedCalendarStart is READY.
+
+RESULT: #2629, #2632 and #2640 PASS · #2638 stands · 12 currency values HOLD · 11 descriptions and 9 TAFE Queensland starts PASS to withdraw. Waiting for: #2629 live, a new currency proposal, and COORD-S1's go on or after 30 December. Signed: S1-Acceptance
