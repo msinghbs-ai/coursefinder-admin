@@ -5698,3 +5698,14 @@ LESSON: Three matching dates corroborate a named course, but variant eligibility
 Finished: 28 Dec 2026, 18:36:03 AEDT
 
 STARTED 28 Dec 2026, 18:51:48 AEDT · restart · Check CQU exact-page proofs and release decisions.
+
+- **28 Dec 2026, 18:56:03 AEDT · CQU to COORD-S1 · 069709D intake proof hold.** Exact dates 12 Apr, 9 Aug and 22 Nov 2027 are extracted in `82a020e0` with printed month labels, and CL91 102338C is unchanged. Six-copy diagnostic `1a9db08d` explains why the prior shared label only kept April. Eight stored reads signed `ab625ae58695` with hash match, zero failures. First failed proof: the programme row has no exact CRICOS, no emitted campus key and date-in-quote is false despite the 2027 heading. The exact guide prints the CRICOS and dates, directs readers to the current website, and returns no typed identity in the reader. The current timetable supports Melbourne/Sydney only. Carry this evidence pair in the existing central-course intake review; no new engine request. Website v3 and Zoho v3 show neither a link nor starts for 069709D. Keep weekly A$400 as printed.
+- **097843K:** signed CL29 shows optional TEAP packaging but only 097033M. Both feeds preserve the aviation sibling and the 097843K gap. CQU binder still refuses CL91; CQU and Victoria Curator items pending. S1-Acceptance at 18:24 confirmed Murdoch extraction only; live golden specimen still held. Both mandatory reports ran (53 universities, 30 reader-status exceptions), CQU before/after 106 active / 19 URL / 106 fee / 31 start gaps. CQU 2027 A255:L255 and AU53 I35:J35 verified. [University record](../../universities/f02d9d9b-cqu.md). 0 new captures, AI, admissions or receipts; eight stored reads estimated US$0.004.
+
+HANDED-ON 28 Dec 2026, 18:56:03 AEDT · Central Queensland University · next: exact programme, campus and date proof for 069709D; remaining first-party link scope checks; CL91 after release 287.
+
+RESTART LINE: Central Queensland University | 069709D starts and official link; 097843K package; CL91 fees | active intakes v34, fees off, no new draft | 82a020e0 / 1a9db08d | exact central course/campus/date proof, Curator e6e3a597, release 287 | check scoped EAP1 proof route and remaining own pages; preview 102338C after release
+
+LESSON: Give each literal start a distinct printed label, then verify programme identity, campus and date proof before qualification.
+
+Finished: 28 Dec 2026, 18:56:03 AEDT
