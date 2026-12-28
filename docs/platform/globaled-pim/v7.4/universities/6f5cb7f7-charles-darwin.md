@@ -656,3 +656,5 @@ New signed candidate b072b0a4-d2dd-4d3d-95c4-8f61611a1893 SHA f5d12720299947bd75
 | 108258K | b96eaaaf-bd9f-4002-bcf4-8a6d529c5266 | 83d67c4d-8e96-41e0-94aa-f33c2f838ada / 6f7c3af61629229f14edac9b8c4a2d4fa4e1b668de517ad36c5e87ae806c0ebb | d86b5a8e-d93c-43de-aece-c02fe63994fe | Layer 4/main: prior APEX alternate exit/re-enrol/other code or source unresolved; own current international intake proof required |
 | 117203F | 4407078e-9412-4d8a-9958-f01add8e33da | a0e319f2-bf3e-44d3-a7f9-dece4e87b13e / 27a876e09656fb06e5db1b9f99df2a99be88611baca2385395e2ad33061a2651 | 3098a51d-7136-4df2-ac52-0a4e06fa2694 | Layer 4/EN: partner/home university mobility, level-specific requirements, no single numeric IELTS |
 | 117204E | 7326ac18-3062-4b40-9a90-15f169667d3a | 0a72b07d-f033-4c1e-a467-984e704022f6 / c8052cde0e0ebaf9823c10ee9baa8ae0580d5e0eb253e17b17346120f3fb8aaf | d86b5a8e-d93c-43de-aece-c02fe63994fe | Layer 4/EN: partner/home university mobility, level-specific requirements, no single numeric IELTS |
+
+Sheet Charles Darwin 2027 L12 and Field Configuration AU53 H31 exact native readback; neighbours and metadata unchanged, no render. 29 Dec 2026, 02:04:23 AEDT.
