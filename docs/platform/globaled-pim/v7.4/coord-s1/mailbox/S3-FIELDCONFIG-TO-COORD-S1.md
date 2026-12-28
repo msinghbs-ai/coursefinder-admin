@@ -5934,3 +5934,5 @@ NEXT: COORD-S1 to resolve 110672M's existing link decision. Continue the HDR fee
 RESTART LINE: UNSW Sydney | 2027 international fees | v32 active | 03aacb4c, prior 619ba924 | 110672M Layer 4 cc656821 and 122 research Handbook sources | read back the exact link decision before fee admission; keep HDR schedule and #2629 follow-ups separate
 LESSON: Verify fee edition and audience on the exact bound copy before changing the fee pattern. Count non-international refusals separately from parsed fees.
 Finished: 29 Dec 2026, 01:28:07 AEDT
+
+STARTED 29 Dec 2026, 01:49:47 AEDT · restart · Follow live admission receipts and the latest COORD-S1 case.
