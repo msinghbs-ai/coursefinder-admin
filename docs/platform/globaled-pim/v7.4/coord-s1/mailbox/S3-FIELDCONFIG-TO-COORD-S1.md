@@ -5601,3 +5601,11 @@ LESSON: Check the live typed writer gate even when Rule B and independent intake
 Finished: 28 Dec 2026, 14:43:36 AEDT
 
 STARTED 28 Dec 2026, 14:53:29 AEDT · restart · Check COORD-S1’s latest directions and advance the next eligible exact source.
+
+- **FC-187 · 28 Dec 2026, 14:57:43 AEDT · release 351 CQU fee handoff:** 11 locked rows signed on guide `bc6e887b` / `3a812b78` job `42246218`, 13/13 matching current course reads on `c5812381`. Nine onshore own-code binds match exactly in the read-only database binder. CL91 returns `code_on_several_course_pages`; exact 59a48644 names 102338C, other bound domestic copy names neither registration. CC67 is Online only even though its row lists A$31,000. The active guide registration has no amount header. Use the printed first-year column after release 287. CC35 and CL91 are non-doubling cases; CC38 tilde, CC42 and wrong-title CC41 are negative controls. [University record](../../universities/f02d9d9b-cqu.md), register 237–248 and AU53 row 35 verified. CQU 106/106 international 2027 fee gaps, no writer, capture, AI or Firecrawl.
+- Sydney 039859E still has only the withdrawn row; FC-186 typed outcome 1385 remains with Build. No new exact captured JCU source or independent Macquarie disposition found. Both reports reran: 53 universities, 30 reader-status exceptions.
+
+RESTART LINE: CQU 41-course test set, then James Cook and Macquarie | first-year fee column and exact own-code binding | CQU fee pointer off, active guide registration with no amount header; JCU v19/v21 | 42246218 guide / c5812381 stored course proofs | release 287, CL91 shared-code proof, CC67 online scope, Sydney typed check 1385 | take any cleared exact case and reverify writer receipts and both feeds
+
+LESSON: Read the printed first-year column, not twice the first-term amount. Own-code binding still needs an exact offering check when a page address is shared or the guide lists online-only study.
+Finished: 28 Dec 2026, 14:57:43 AEDT
