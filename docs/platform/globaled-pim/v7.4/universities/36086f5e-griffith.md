@@ -376,3 +376,8 @@ Retained evidence f7f515e9-5618-4fa6-8e98-b0be5b4b48a6 SHA 83aab0c11c0e1ff193b73
 ### FC-168 · 28 Dec 2026, 11:36:12 AEDT · overview reader disposition
 
 Five current signed hash-matched copies (002436M, 002535G, 006423F, 0100240, 017585G) contain the Highlights of studying text in signed page text, but the phrase does not occur in their heading inventories. `e1241389` with an anchored selector returns no_section 5/5. The current structural heading selector cannot extract that label's passage. No selector saved or admission. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743168&range=A448).
+
+### EN independent withdrawal — live gap reconciliation
+28 Dec 2026, 12:04:30 AEDT · EN accepted independent withdrawal delta: 086243C; 1 exact English rows confirmed withdrawn after S1-Acceptance 11:31 PASS, governed S1-UniAdmit 11:54 receipts 466123–466132 across all 10. Reason: other registration's page, own GOLD2 score not proved; no replay. 274/276 scored, 1→2 gaps, +1 reasoned blanks; prior blanks unchanged. EN off/B6. UniAdmit reports all eight courses absent both feeds; not independently retested by EN.
+
+- 086243C | a2c1b99d-e50e-4b2e-9726-8f564160b84c | withdrawn | retained source f7f515e9-5618-4fa6-8e98-b0be5b4b48a6 | own registration evidence required, B6
