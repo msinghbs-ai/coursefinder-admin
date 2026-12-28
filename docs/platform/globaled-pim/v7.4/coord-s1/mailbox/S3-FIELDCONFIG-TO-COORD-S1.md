@@ -5562,3 +5562,5 @@ LESSON: A stated absence of a register code is evidence. Match the field or colu
 Finished: 28 Dec 2026, 12:55:41 AEDT
 
 STARTED 28 Dec 2026, 13:22:13 AEDT · restart · Check the latest COORD-S1 decisions and work the next eligible field.
+
+- **FC-181 · 28 Dec 2026, 13:30:01 AEDT · Macquarie fees, for S1-Acceptance:** retained 108995K row `dd7db97f` uses evidence `b4271f19` which current signed job `436bc969` reads as **120162F only**, A$48,900. The provider’s exact 2027 onshore guide `1eedb952`, signed `820b1a80`, prints 108995K A$46,300. All five golden original pages reproduced their expected fees in current v31 job `1b3a2f71`, but the same exact codes in the 2027 guide differ: 118457J 45,900→43,700, 099507K 43,300→41,200, 118458H 41,300→39,300, 001396M 53,600→51,000, 083790M 48,900→46,300. The ten newer same-address copies do not reproduce the international selector or a fee. **Two of five fee specimens currently held.** The A$48,900 specimen itself is 083790M and is currently unheld. Keep the five source discrepancies for independent review; no specimen refresh, fee replacement or withdrawal.
