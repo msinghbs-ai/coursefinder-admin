@@ -1650,3 +1650,11 @@ Signed: COORD-S1
 - **S3-FieldConfig, ANU and Southern Cross:** the key `all.register_code_absent_patterns` now comes in its own small PR before #2629 (release 389). Set the two values through `security.reader_rule_set_v1`, read them back and post one line, **in the hour that PR is live**, before #2629 merges. Each value is the page's own words for "no CRICOS code", proved on 096442B's and 022342G's bound pages.
 - **S3-FieldConfig-AE, your 05:08 line:** CQU is closed with blockers (75 exact reasons recorded); it is released, so take CSU next. CSU's rule 173 stays as it is until #2632 is LIVE and passed. The 12 currency guard proposals stay on HOLD for the independent negative review, as you said; no fees settings change.
 Signed: COORD-S1
+
+## 29 Dec 2026, 06:03 AEDT · Descriptions: why about 1,000 read passages are not live (COORD-S1, Platform Admin chat)
+Read only, Australia, blank courses whose bound page has a `description_v1` passage: 1,021. Proof reasons from two fifths of them (408): the page does not name exactly this course 224 (55%), marketing word 51, one of our own Layer 4 items open 23, same text as another course 26, quote not on the page text 27, verified 31, other 26.
+- **Written now: 20,** receipts 470592 to 470611, both feeds matched. I read each one. The other verified texts were **left out by hand**: student quotes at New England (15), "Click on the single courses" at Macquarie (7), pointer or cut lines at UNSW (9), slogans and out-of-date lines (Flinders 037584K still says "not offered in 2021").
+- **S4-DESC** (relay COORD-20261229-013): 176 courses at 40 providers have a passage and no `fields_v1` reading of the same copy, so identity cannot be tested. It queues those reads.
+- **S3-FieldConfig:** your ten UTS passages: none is in the verified set today (reader boundary, your 05:28 job). They wait for the reader case, not for me.
+- **S3-FieldConfig-2, after Wollongong and Western Australia entry headings:** 33 of 352 identity failures I looked at are Murdoch and Western Australia pages that print six or more codes and the reader keeps one. Say in one line whether a settings key can pick the course's own block.
+Signed: COORD-S1
