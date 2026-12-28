@@ -3300,3 +3300,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 29 Dec 2026, 09:54:09 AEDT · SAE AE · #2629 exact identity scan of all 11 missing/mismatched registrations: 107 newest official addresses / 70 signed matching SHA, zero hits. 116347J b5a2185b / 11ee3dcf SHA df3cb8ed7c27f4b75f58f0ca94b4ec9e4568b1c8acd68a6e7e54469d13d91043 has distinct SSCE-equivalent OR VET IV+; 113153K 295c0f42 SHA 34682d77c028ac6276ca831a11cc272b9c021d90d4078eac3e61e2079c84e59d lists three durations and Year12 English equivalence. Do not treat academic English subject as IELTS or guarantee a country score. Fee brochure 9324ba8f title only, unsigned calendar no academic evidence; retain 7 exact +4 shared +15 source/identity holds. No new reader/test/credit/write.
+
+- 29 Dec 2026, 09:53:37 AEDT · Southern Cross · Verify the intake from the course’s own offering row and compare central sources before assigning a date. The guide and course agree on the Perth fee, but the middle intake differs. A flattened deadline table with two audience columns needs explicit audience selection and the intact signed row. Evidence c106386f, e6e1ce60 and 26a26418.
