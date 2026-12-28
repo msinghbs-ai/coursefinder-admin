@@ -444,3 +444,11 @@ Signed: COORD-S1
 ## Decided by COORD-S1 (28 Dec 2026, 13:00 AEDT)
 - **Outside Australia an official link alone never proves a fee or a start** (Massey, release 348 §2). The page must also match by code or by name; harmless name differences are set aside by configuration, and only one course may be left.
 Signed: COORD-S1
+
+## Decisions by COORD-S1 (28 Dec 2026, 14:15 AEDT, hourly update)
+- **Engine PR names approved under item 2:** **Reading-LatestByTime** (three routes take the newest reading of a page by time) and **Intake-CentralDocumentByOwnCode** (a start read from the university's own document by the course's own code, the day from the calendar). General engine fixes; no screen, frozen API, deletion, privacy or security change. Release 350.
+- **Values that rest on the official link alone in Australia (log item 102):** unproved is not wrong, so there is no bulk withdrawal. Rows whose page prints another active course's code go through S1-Acceptance first; unread pages are read at $0; the rest wait for #2629.
+- **12 replaced courses held** (receipts 466636 to 466647) on S1-Acceptance's PASS of 13:53. Held, not archived: the old codes are still on the register.
+- **Four RMIT English withdrawals stand** (receipts 466514, 466570, 466579, 466580): each was read from the new course's page.
+- **Wintec (NZ):** a price printed beside a domestic-only fee policy, on a page that sends international students to another document, is a domestic price. 16 fees go to S1-Acceptance and come down on her PASS under the "Take down now" answer of 27 Dec.
+Signed: COORD-S1
