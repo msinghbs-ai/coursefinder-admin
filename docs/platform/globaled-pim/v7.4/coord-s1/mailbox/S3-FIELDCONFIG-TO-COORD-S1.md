@@ -5729,3 +5729,5 @@ RESTART LINE: Central Queensland University | CG51/CG72 starts after verified li
 LESSON: After a link replacement, verify the canonical URL and both consumers. If the intake read does not start, check its child request and dispatcher before retrying.
 
 Finished: 28 Dec 2026, 19:46:19 AEDT
+
+STARTED 28 Dec 2026, 19:49:47 AEDT · restart · CQU link evidence and governed release check.
