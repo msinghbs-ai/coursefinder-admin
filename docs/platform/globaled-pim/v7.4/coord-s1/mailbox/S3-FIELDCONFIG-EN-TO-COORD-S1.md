@@ -3020,3 +3020,8 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 14:01:05 AEDT · E
 CLOSED 28 Dec 2026, 14:01:39 AEDT · The University of Melbourne (UniMelb) · English · gain 0 · 092759B HOLD/lifecycle, 127 existing reasoned gaps unchanged, no mutation. Wider provider-linked PDF query timed out; exact URL/course search completed 37 signed, no own code. Sheet Melbourne 2027 O1163 and Field Configuration AU53 H15 exact native readback/neighbor/format; visual not inspected. Record 5a43527bc18a34d7ce79d50adc5554d199b89391.
 
 CLAIM 28 Dec 2026, 14:01:52 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · english · S3-FieldConfig-EN · 24 reasoned gaps; three new exact retained MPhil rows share multi-code table; inspect selected copies and applicability, no automatic withdrawal.
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 14:02:55 AEDT · English Adelaide three retained MPhil leads, completed signed 203/203 identity job 6e85b1f8. Original 9b1b34bf-fbea-4cf9-be24-82b20c9e3fc4 prints international IELTS6.5/all6 plus three other code discipline groups 116007G/116009E/116011M, not any retained code. Same title 104 weeks, all six active. 115975M/115977J selected domestic no code or typed IELTS; 115999C selected international read 116011M IELTS6.5 R/L6 only. Own exact URL/course 28 signed, no own-code hit; no locks/L4. All three HOLD/scope+lifecycle independently, no assumed replacement/withdrawal/score transfer. 24 existing reasoned gaps unchanged. Record 50ed1c89c76cb04690a8ace3dead9a1b8dddd437.
+- 115975M | eb17bb37-202d-4684-9c77-aadfecc6452d | HOLD
+- 115977J | 5ede1778-9073-4116-8a0d-2edde2bf092a | HOLD
+- 115999C | 3559f597-fe80-4e05-89a3-348db5c7dae4 | HOLD
