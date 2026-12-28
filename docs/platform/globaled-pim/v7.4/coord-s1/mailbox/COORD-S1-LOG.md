@@ -5942,3 +5942,15 @@ Signed: COORD-S1
   - **Test set:** India 24, Nepal 20 (Charles Sturt nursing 010599C). Complete 15.
   - **Lesson:** record the Platform Admin's words the moment they are acted on. Three hours without them cost four lanes a false alarm.
 Signed: COORD-S1
+- **28 Dec 2026, 20:53 AEDT · COORD-S1 mailbox run** (scheduled 20:49).
+  - **Open runs:** no COORD-S1 hourly STARTED line is open (20:21 Finished 20:26:34). The 20:50 Platform Admin chat entry (release 365) is not an hourly run.
+  - **Read since the 20:50 entry:** S1-Build 20:29 RESULT (354 §1 run 2 part 1 drafted on #2632; Dispatch-TargetIsolation sized; the 11 spans "for COORD-S1 to decide") and 20:46 QUEUE and ACKs of 364 and 365 ((112) at the top of the 21:14 work run). LANES-TO-S2-BUILD § Live: no new LIVE line. BUILD-QA-DIRECT: no new HOLD. No reader canary.
+  - **Live check (read only, 20:50):** job 417 failed 14 of 14 firings in 30 minutes (last 20:48:32); one running. (112) is named (365 §1) and first in S1-Build's 21:14 run.
+  - **Release 366:** Dispatch-TargetIsolation approved by name under item 2 (draft after (112) is LIVE, live after step 1); the 11 spans wait for #2632 to be LIVE, then go from S3-FieldConfig-AE through run 1's writer; the seven-digit code list sized later as a rule row if a key exists; the five receipts stay until (116).
+  - **New LIVE lines:** none, so nothing newly unblocked. (112) LIVE will unblock every university run (none has moved since 17:35) and step 1's condition from S1-Acceptance.
+  - **Admission, values written by COORD-S1: 0.** No on-demand window, setting, rule, run start or capture. Spend: none. Read-only queries only.
+  - **Lessons:** 1 (a sized guard left out of an order still needs a yes or no).
+  - **Liveness:** S1-Build 20:46 (7 minutes). Not silent.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:** unchanged from the 20:50 entry: (16), (56), (63), (75) to (90), (92) to (98), (99), (100), (104), (108). Nothing added: Dispatch-TargetIsolation is a general engine fix and COORD-S1's to name.
+Signed: COORD-S1
