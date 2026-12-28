@@ -3015,3 +3015,5 @@ CLOSED 28 Dec 2026, 21:56:42 AEDT · Sydney academic_entry · bulk preflight coo
 CLAIM 28 Dec 2026, 21:57:16 AEDT · The University of Melbourne 00116K academic_entry · COORD bulk order after Sydney; 438 active /408 broad gaps; one whole-provider preflight of existing signed source, country and course scopes; no capture/replay during 112 hold.
 
 CLOSED 28 Dec 2026, 21:59:38 AEDT · Melbourne academic_entry · coord-s1/2026-12-28/S3-AE-MELBOURNE-BULK-COHORT-2159.csv (2f707ffe) 438 exact keys, 408 reasoned gaps (217 selected audience false,67 pin/source,123 identity/variant,1 older raw); 111 gaps have current exact-code raw-index leads, not scope proof. All 408 prior ledger refs. Zero native IN/NP rows, retain 7 GCE GB rows; no typed proof, B6/C6/112 remain. Sheet entry A1098, AU53 G15, main row 1283 verified. 0 gain, no credits. NEXT UNSW 317.
+
+CLAIM 28 Dec 2026, 22:00:01 AEDT · UNSW Sydney 00098G academic_entry · COORD bulk order after Melbourne; 610 active /317 broad gaps; one whole-provider preflight and existing central table proof, no capture/replay while 112 held.
