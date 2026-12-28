@@ -3100,3 +3100,6 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:05:01 AEDT · L
 119509E | 5c898b7d-e405-47e9-b060-1760d981c121 | 2060e30e-9ac0-4baf-9b60-4d5086dad578 | IELTS 6.50 {}
 Record 52a8bf4c4e954460f1fcba393e153b6c5b8b1519; no mutation.
 CLOSED 28 Dec 2026, 15:05:05 AEDT · La Trobe University · English · 17 reasoned gaps unchanged; 2 STAY/provenance + 1 HOLD, no admission/gain. Sheet La Trobe 2027 L12/AU53 H39 native value, metadata, neighbours PASS; not visually rendered.
+
+
+CLAIM 28 Dec 2026, 15:05:08 AEDT · The University of Notre Dame Australia · dce54a01-39c1-4bdf-877d-b67da3afc81e · english · S3-FieldConfig-EN · 14 reasoned gaps; newly posted basic manifests 5/4 exact EN distinct row delta, no replay.
