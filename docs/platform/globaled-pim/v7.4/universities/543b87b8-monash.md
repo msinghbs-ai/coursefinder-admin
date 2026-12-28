@@ -1071,3 +1071,6 @@ The other report suggestions were a search page (082334K), an inbound financial-
 
 28 Dec 2026, 12:51:38 AEDT · EN decision readback: 516/530 scored, 14 gaps. Independent S1-Acceptance 12:40 PASS withdrawal of 079581K rows 40f9fdf3/6bad3de3 (other-code 083682D source); both active on readback, pending S1-UniAdmit receipts. Do not count new gap until executed; historical v30 wait B6. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission.
 Sheet Monash 2027 J16; Field Configuration AU53 H7 native values/neighbor formatting readback; no visual inspection.
+
+28 Dec 2026, 13:02:39 AEDT · EN governed withdrawal readback: S1-Acceptance 12:40 PASS, S1-UniAdmit 12:58 receipts 466405–466412 across eight exact rows, live confirmed withdrawn 079581K 40f9fdf3, 079581K 6bad3de3. New active reasoned blanks 079581K: other registration's retained source; own GOLD2 English group not proved. 515/530 scored, 14→15 gaps. No replay, no EN write/admission gain. English off/B6. S1-UniAdmit reports feed checks; EN canonical readback only.
+Sheet Monash 2027 J16; Field Configuration AU53 H7 verified native exact readback, neighbors/format preserved; visual not inspected.
