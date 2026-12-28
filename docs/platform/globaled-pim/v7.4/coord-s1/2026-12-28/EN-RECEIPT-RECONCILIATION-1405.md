@@ -213,3 +213,26 @@ Lifecycle holds after 466687: 43 receipts total, three AU53. Two Notre Dame scor
 | 466997 | 111198B | 111518B | 0 | suspended | Superseded registration: the linked page prints only the current CRICOS code 111518B, same title. Held, not archived. |
 
 Initial required snapshots: 11,139 active; 9,885 scored; 1,254 gaps (previous 11,142/9,896/1,246; net −3 active, −11 scored, +8 gaps; concurrent; receipt evidence does not claim all underlying changes). 52 off, CSU v7 older; no current.
+
+## 28 Dec 2026, 17:56:14 AEDT · EN receipt reconciliation after 466942 / lifecycle after 466997
+COORD-S1 17:35, S1-Acceptance PASS 17:15 (3),(4), and list 7,27. New EN receipts: 7 total, 4 AU53 exact rows (3 outside scope), three distinct active courses now unscored. Reason: wrong course page, own code absent; preserve course and only withdraw exact approved rows. New lifecycle receipts: 38 total, 9 AU53; 5 old registrations had scored English, 4 lacked scores; suspended not archived, no score transfer. Current active 11,130; 9,877 scored; 1,253 gaps (prior 11,139/9,885/1,254; concurrent movement -9/-8/-1; reconciled −3 scored from withdrawals, −5 scored and −4 gaps from lifecycle). No EN admission or gain. 
+
+| receipt | university | CRICOS | row | evidence | row status | course status | remaining active scores |
+|---|---|---|---|---|---|---|---:|
+| 468261 | Victoria University | 088781E | 3ced131a-e987-4532-b2ce-8d0f8b249b12 | 3034f8ec-b803-4ccc-9602-5d977982267c | withdrawn | active | 0 |
+| 468378 | Victoria University | 012133K | cbbee774-3e89-42a6-83e8-4513e91b9109 | e08d63e5-182f-41eb-8511-c572d9c62b2d | withdrawn | active | 0 |
+| 468394 | Alphacrucis College | 099282M | d9439982-855b-4511-9db9-99e36cc0f75c | d6c31ddc-6055-4bd8-b595-049714d8dc45 | withdrawn | active | 0 |
+| 468410 | Victoria University | 088781E | e73f17cb-9be2-45f9-a42c-3e68f2d35224 | 3034f8ec-b803-4ccc-9602-5d977982267c | withdrawn | active | 0 |
+
+| receipt | university | old CRICOS | current CRICOS | old scored rows | state | evidence | SHA-256 |
+|---|---|---|---|---:|---|---|---|
+| 468740 | Murdoch University | 001572M | 079364G | 1 | suspended | ee380d52-a5ec-458a-b0a5-07b16fb9d9f9 | 4a7cdbf47ce035dd5d7fe58ae01e44655d6df2d5505fd246960cd76c4d282d86 |
+| 468741 | Victoria University | 006759D | 083310K | 1 | suspended | 590b8015-9855-4efe-8097-ed50f53dccae | e6383b04cbe6d730c85da6df520f710a71d0ae8c540db24354ed970c867204bf |
+| 468745 | Murdoch University | 050228K | 116844C | 1 | suspended | c1fffd79-409d-490e-bd91-bb36851e6b16 | ee0530003edc4d06a88432665a0d0cc3634a76ed6d0f05afeae5e7e508372738 |
+| 468746 | Swinburne University of Technology | 063370G | 093355C | 0 | suspended | dbc2ffb0-575b-484e-8a06-05aa4ca0a4c5 | 0e8c488299f6154f104cbbf96c9147fc714c0132c636d26dcb27613c68e8ceb1 |
+| 468747 | Murdoch University | 083416M | 108256A | 0 | suspended | 73646303-99ca-49fa-8ccc-f8086198d8d1 | e79cc6f43c9d7de930d840ca4229adf8aafa14d24f562eca29574e8427249b8e |
+| 468749 | Western Sydney University | 096605K | 111857E | 1 | suspended | 2f46d0b0-91d5-47eb-8378-ba665de61c29 | a3a7d674f3649e7d6a3479968a68df36ec64a53df1c49476596beb31c7f0c1dc |
+| 468752 | The University of Notre Dame Australia | 099072K | 116883G | 1 | suspended | df699740-14dc-433c-8cdc-3651059d82d5 | f6f520a6f9ebfd2fc209f93f1868fe91f59aa637c437faf9eb70032893fb7ff9 |
+| 468764 | Southern Cross University | 115093A | 117756F | 0 | suspended | 64372e6c-6ffe-47a6-9c10-fd9b99c76052 | 569fee5bcd660204e55cdfb325ba6dc9c49ded0249bac3885f70793b5b3489a7 |
+| 468765 | Southern Cross University | 115094M | 117766D | 0 | suspended | 108dd86f-7f7a-4ca8-b6b6-f70e7f34034c | f26f633532458f770c606a41a5498563349972e3d93f3ef8b33d1268999d4d32 |
+Canonical exact row/lifecycle checked; consumer feed not independently retested by EN. Next checkpoint EN 468410, lifecycle 468765 (AU53 maxima).
