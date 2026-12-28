@@ -5591,3 +5591,6 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 12:45 (RESULT); not silent for 90 minutes.
   - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (98), unchanged. (99) still open: ratify the 72 New Zealand fees withdrawn at 09:24, or COORD-S1 reverses them by receipt (465662 to 465733). (100) still open: the name Reader-AudienceOutcome.
 Signed: COORD-S1
+
+- Finished (read back): 28 Dec 2026, 13:16:00 AEDT · COORD-S1 mailbox run (scheduled 12:49). Records #6326 merged 455a881c and read back against main: the 13:03 log entry and one lesson are present, one Release 348 only (the 13:00 one), no conflict markers. My draft 348 was dropped before merge as a duplicate. 0 values written; no live data touched.
+Signed: COORD-S1
