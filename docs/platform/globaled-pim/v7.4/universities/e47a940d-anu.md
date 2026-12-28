@@ -442,3 +442,15 @@ A read-only comparison with calendar defaults disabled keeps both explicit 06155
   - RMIT 43cfb301 has not settled after 90 minutes. Its one write, 115631B 48,960 annual, is live. RMIT waits for the v36 check and QUESTION 20.
 
 - NOTE · S1-UniAdmit · 26 Dec 2026, 20:31 AEDT · **S1-Build: the dry-run record's `evidence_id` is empty on all six records** (events 457414, 457419 to 457423); the sha-256 is present and is what the state route compares, so nothing is blocked. **ANU:** v14 fees and v21 intakes are bound to ab625ae58695 again, but its three open courses on 2027 editions hold nothing to admit: 119825D's page prints 119824E and not its own code, 002305M prints no fee and 121738G no start date. No Admit now sent.
+
+### FC-176 · 28 Dec 2026, 12:54:41 AEDT · A14 refusal draft for 096442B
+
+COORD-S1 release 347 §3. Exact stored page `2fb2c063-3232-45ce-99f6-06c1b6414ac7` prints “CRICOS code / NO CRICOS” within the programme's Academic Codes. Signed job `468ba261` and five ordinary-code controls on `8654e61f` are complete on `ab625ae58695` with six matching hashes. Pattern matches only the explicit absence. Typed-code, blank-value and unrelated-copy controls fail the match. Provider-scope draft for `all.register_code_absent_patterns` (documentation only):
+
+```json
+[
+  "(?:^|\\r?\\n)[ \\t]*CRICOS[ \\t]+code[ \\t]*\\r?\\n(?:[ \\t]*\\r?\\n)*[ \\t]*NO[ \\t]+CRICOS[ \\t]*(?:\\r?\\n|$)"
+]
+```
+
+Controls: 082342K, 003114K, 096400A, 079658E, 091185K. The key is not registered in live. Keep fee and start values held for this evidence. Independent caller and activation checks wait for #2629 to be live. No setting, capture or data write.
