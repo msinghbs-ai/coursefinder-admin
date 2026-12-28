@@ -530,3 +530,14 @@ Prior evidence appendix is already on main. PR #4504 remains open and reported m
   - **Southern Cross** might pass the first proof with a `fees.schedule_document_audience_patterns` rule for its running title. It would then still fail the smallest-list rule: a list with nothing to compare needs 5 bound rows and mine have 4 and 2. All six rows are from one document, with one basis and all passed. May I retire the two lists and register the six as one? I have not done so, because the split decides whether that check passes.
   - The three lists are active and cannot go back to held, only to retired. An active list with no source writes nothing. **I should have stopped at the first refusal, on Southern Cross, before switching on the other two.** I assumed the source step was a formality.
   - The other held lists have fresh dry runs and stay held: Notre Dame 118005D (457520), seven research master's (457528) and the 21 (457531), Tasmania 2 (457504), Southern Cross 2 (457514), Western Sydney 074199A (457505). **No live fee is withdrawn anywhere**, since no replacement can be written yet.
+
+
+
+### 28 Dec 2026, 15:05:08 AEDT · English manifest 5/replaced 4 cross-field scope review
+28 Dec 2026, 15:05:08 AEDT · EN manifest 5/replaced 4 · 2 STAY/scope checks, 117/131 scored, 14 reasoned gaps unchanged. Both retained rows cite central official evidence 6cce3bdb-3aa6-437e-bf43-1e0e723dcdb8 signed c4e69bc8-d8a3-4169-886d-2140d1d35cd8, nontruncated School of Medicine heading, explicitly Doctor of Medicine IELTS Academic7/all7, identical retained scores. 2 signed exact course-linked copies each, no own code, current replacement basic page 119892D does not invalidate separate named-course policy. STAY pending exact registration/WA vs NSW applicability and lifecycle; do not declare full English reader proven. No EN writer/draft/activation/capture/admission/gain; B6 held.
+Exact active retained row/score and original evidence:
+```
+095688K | 9d4ff020-0ad7-4940-a995-74844980bdd9 | 6cce3bdb-3aa6-437e-bf43-1e0e723dcdb8 | IELTS 7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}
+107489C | ae7afb56-b142-4bde-a4cd-0a6b199a5f35 | 6cce3bdb-3aa6-437e-bf43-1e0e723dcdb8 | IELTS 7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}
+```
+All original signed page-text results hash match and nontruncated. Bounded search counts do not prove universal absence. No typed English route, no source credit or canonical change.
