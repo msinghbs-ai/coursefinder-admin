@@ -2689,3 +2689,5 @@ CLOSED 28 Dec 2026, 12:51:20 AEDT · La Trobe · English · gain 0 · 28 Dec 202
 CLAIM 28 Dec 2026, 12:51:23 AEDT · UTS · 9d22a19e-c3f7-4012-b738-17bc0b481e7f · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
 
 CLOSED 28 Dec 2026, 12:51:35 AEDT · UTS · English · gain 0 · 28 Dec 2026, 12:51:23 AEDT · EN decision readback: 341/356 scored, 15 gaps. S1-Acceptance 12:40 STAY 121204D rows 1b0af89f/61f44259/8f190a94. Own 2abe973c, jobs 096f00d0/250115f8: IELTS6.5 W6, TOEFL79 W21 (0–120), PTE58 W50. All three remain active; provenance and writing bands await governed English route; retain scores. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission. · UTS 2027 L12; Field Configuration AU53 H20 native readback; record b35a85de.
+
+CLAIM 28 Dec 2026, 12:51:38 AEDT · Monash · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
