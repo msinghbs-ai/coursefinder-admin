@@ -899,3 +899,9 @@ Central page evidence 03b3aae8-6a9d-42d8-b293-97883f49ea38 SHA f785d90c98fc366c4
 |103228A|1ca108c9-7814-4e1d-bc36-251285f79f0d|079595D|
 |103236A|c2ea86be-54ec-4508-b523-f72a6afec0e2|103234C|
 All four courses retained and active; four earlier contested withdrawals verified, COORD explicitly confirms no restore. No new English reader/draft/job/capture/admission/gain.
+
+### 28 Dec 2026, 21:42 AEDT · Whole-university dated 2027 start queue
+
+CLAIM · RMIT University (RMIT) · 2027 starts only · COORD-S1 28 Dec 21:10 §4 and 21:25. This is the new bulk-starts assignment after the previous FieldConfig close. Active courses 468, dated 2027 starts 240 → 240, linked with no date 113 and unlinked with no date 115. Older 2026 rows do not satisfy the 2027 gate. Governed 24-hour holds 0 → 0. Current intake version v34 has a passing module qualification on build `ab625ae58695`, job `357ecdc0-2d34-40d0-844a-c07a9f0f683a`.
+
+[Whole-course manifest](../coord-s1/2026-12-28/STARTS-2027-FIELDCONFIG-2-2137.csv). Linked queue: 91 require start wording review, 17 need another printed registration code checked, 4 need date and course identity proof checked, and 1 has a current month-only hint requiring its own term and calendar check. All 115 unlinked gaps are listed for official-link recovery. These are review states, with production proof, locks and Layer 4 still required. Group A cron 417 latest completed tick 21:40:33 AEDT failed with statement timeout; wait for (112) LIVE before submitting. No new reads, writes or credits.
