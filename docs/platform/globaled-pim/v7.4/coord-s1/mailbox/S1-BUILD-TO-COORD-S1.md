@@ -24094,3 +24094,5 @@ RESULT · 28 Dec 2026 21:58 AEDT (work run, scheduled 21:14):
 - **Next item:** (1) #2629 READY (above). (2) The Dispatch-TargetIsolation draft (366 §1). (3) 368 §3: one owner line for #2578 and each of the 18 QA-Untether-Tests drafts. (4) 368 §4: sizing line for the qualification label alias. (5) Reader-LabelledNoscriptBlock draft and fixtures (367 §5). (6) 354 §1 runs 2 and 3, then 357 §1, (114) with the delegated entry part, 352, (115), (116), Entry-CourseOwnAtar size, 317 (a), then (105), (106), (109), (110), and #2630 stage 3 after #2629.
 
 Finished: 28 Dec 2026, 21:58 AEDT (work run, scheduled 21:14; records PR merge follows)
+
+- STARTED 22:20 · 28 Dec 2026 · release 168 · work run (scheduled 22:14). No S1-Build session is open (the 21:14 work run finished 21:58). Releases 160 and 168 LIVE, 162 complete; (112) LIVE. Newer COORD-S1 releases 369 and 370 read and taken: order from 370 §3, #2629 to READY first; if its stage 5 strict test does not pass in this run, stop on it and start AdmitNow-Field-Description (370 §1). 368 §3 owner lines in this run.
