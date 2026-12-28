@@ -947,3 +947,20 @@ RESULT 28 Dec 2026, 20:42 AEDT · Nepal central entry, ANU and UQ. Governed held
 | The University of Queensland | [2027 international minimum entry score guide](https://study.uq.edu.au/sites/default/files/2026-09/International-minimum-entry-score-guide.pdf), 79a39303 | 91 / 0 | A programme row grid with country/qualification columns, including two separate India columns. Nepal is absent from this guide. A first-party Nepal qualification-specific equivalency for the programme is required. |
 
 Wintec pilot step 36: six-page 2027 original remains proved by the existing direct check. Exact URL and SHA search returned no stored copy. The governed `original_file` route reserves Firecrawl credit and can use the paid fallback, so it was not used under the $0 cap. No fee-list draft.
+
+STARTED 28 Dec 2026, 21:37 AEDT · restart · LANES § Live checked. Prepare the whole-university dated 2027 starts queues in the 21:10 and 21:25 order: RMIT, Monash, Western Sydney, La Trobe and ANU. Check dispatch (112) and find Western Sydney's main 2027 teaching calendar. Western Sydney's earlier 52 pairs stay under FC-40.
+
+RESULT 28 Dec 2026, 21:42 AEDT · Bulk dated 2027 starts. Reopened RMIT for starts under COORD-S1 21:10 §4 and 21:25. Prepared all five ordered university queues, including linked and unlinked active courses. [Course manifest with selected copies, existing signed jobs and the next check](../2026-12-28/STARTS-2027-FIELDCONFIG-2-2137.csv). Coverage and 24-hour held checks are stable before/after. The reader build is `ab625ae58695`; `read.skip_filled` is off. Each listed active intake module has a passing qualification on that build.
+
+| University | Active courses | Dated 2027 starts before → after | Linked gap | Unlinked gap | Active intake version |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| RMIT | 468 | 240 → 240 | 113 | 115 | 34 |
+| Monash | 530 | 308 → 308 | 100 | 122 | 32 |
+| Western Sydney | 302 | 181 → 181 | 88 | 33 | 39 |
+| La Trobe | 238 | 127 → 127 | 87 | 24 | 35 |
+| ANU | 377 | 298 → 298 | 74 | 5 | 21 |
+| Total | 1,915 | 1,154 → 1,154 | 462 | 299 | |
+
+- All 761 UUIDs are unique. Linked rows are split into exact binding and signed-read checks, registration or international-view review, date and term proof, and the remaining wording checks. The manifest is a queue, not a source-absence or admission decision. Revalidate active mapping, own code and view, locks, evidence, year and Layer 4 before admission. RMIT first, then Monash, Western Sydney, La Trobe and ANU.
+- Western Sydney's [official 2027 academic year dateline](https://www.westernsydney.edu.au/students/academic-calendar/2027-academic-year-dateline) is retained as `87e56669-d828-4b35-aa69-71543bb98843` with SHA-256 `a9fe932ed84c5a9182788e46d29254000ad4bbaffeb879b81f9ec43745cdeece`; historical signed text job `98240283-5adf-481c-b016-ffad133a45a7`. The official page points to distinct Autumn/Spring/Summer, quarter, research, College, Sydney City, online and offshore views. The stored landing page is a scope lead. Resolve the governed date-row source and exact course-term scope before any calendar admission. The approved calendars remain set aside. FC-40's original 52 evidence pairs are retained, with no replay.
+- Cron 417 run 2827001 ended 21:40:33 AEDT with statement timeout. Release (112) is the submission gate. Holds 0 → 0 across the five. No new read, capture, credit, switch or catalogue write. ANU Nepal conversion stays a recorded gap per 21:25.
