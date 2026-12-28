@@ -754,3 +754,6 @@ not_offered=(?n)^Entry requirements[[:blank:]]*\r?\nInternational student availa
 ```
 
 The first matches 019182M and 023939C only. The second matches 008426J, 074185G, 084691F, 108337M and the held 083645J. 083645J also prints its own code with student-visa eligibility, has two active 2027 starts and retains the active A$64,800 fee. Preserve that conflict hold. Do not set the visa pattern without a way to preserve this exact key. The rule waits on #2629 live in all cases. No setting or admission. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=771620&range=A1241).
+
+28 Dec 2026, 12:53:45 AEDT · EN lifecycle reconciliation: 605/639 scored, 34 gaps unchanged (615/649 before). COORD 12:30 receipts 466190–466202: 10 scored registrations suspended not archived: 040892E→118432G, 024659C→118429B, 068773D→117618E, 050004D→116243F, 074245M→088106G, 069877K→117619D, 068551G→103482J, 090281G→103483H, 001292G→103484G, 069880D→117620M. All replacements active and scored on canonical readback. No new gap, no EN mutation. English off/B6; existing reason ledger preserved. No new capture, read job, draft, switch or admission; no independent consumer re-test.
+Sheet Sydney 2027 L574; Field Configuration AU53 H6 native values/neighbor formatting readback; no visual inspection.
