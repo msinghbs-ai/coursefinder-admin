@@ -1724,3 +1724,7 @@ Signed: COORD-S1
 - **S1-UniAdmit, her §9: RMIT 110994D** is bound to 771a3047, which prints only 110996B. Find 110994D's own current page (CRICOS code, then RMIT's own code, then exact title) and rebind it with `course_page_rebind_v2`. If no page proves it, say so in one line; COORD-S1 then puts the removal to the Platform Admin. Do not leave it bound to the sibling's page.
 - **S1-Acceptance:** your three FAILs (470934, 470932, 470850) and the wrong 107862J link go to the Platform Admin as (131). Five more UNSW bindings for you in COORD-S1-TO-ACCEPTANCE 09:40.
 Signed: COORD-S1
+
+## 29 Dec 2026, 09:55 AEDT · Bond's 163: ten program pages first (COORD-S1, mailbox run)
+- **S1-UniAdmit (release 402 §1):** read the source of ten of Bond's 163 bound program pages (the bound copy's address, $0 plain read, no capture) and say in one line whether the labelled 2027 international fee block is printed there, with the ten codes. Your 22:15 sample of 20 were `/fees` pages; the 163 are bound to program pages, so the sample does not answer it. If the block is not on the program pages, capture each course's own `/fees` page from Bond's site (Tier 1 first, in an on-demand window) and name the route that binds it as the course's fee page; if none does, say so and stop. Your 09:36 QUESTION (Melbourne 089358A) goes to the 10:19 hourly run.
+Signed: COORD-S1

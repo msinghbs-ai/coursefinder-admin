@@ -3294,3 +3294,7 @@ Signed: COORD-S1
 ### 29 Dec 2026, 09:31:08 AEDT · Southern Cross fee scope and period
 
 - Keep annual schedule rows, first-year page prices, and an unqualified ‘Fee 2027’ heading distinct. A CRICOS match identifies a course and leaves fee basis and the approved schedule scope to their own checks. Current jobs a38bba9a and 1a86a052 show the page 7 Annual Fees 2027 heading and page 30 indicative Fee 2027 heading on the same PDF. A named exact match alone cannot populate data outside the six-code schedule or an unparsed table.
+
+### 29 Dec 2026, 09:55 AEDT · COORD-S1 · A sample of pages proves a yield only for the page type the courses are bound to
+- Bond's 163 were counted from a sample of 20 `/fees` pages (16 print the 2027 international fee in a block the reader drops). The 163 courses are bound to their program pages, and the only stored `/fees` copies are language variants of one address. So the reader fix alone may free none of the 163. Lesson: before a sample becomes a count, check that the sampled pages are the copies the courses are bound to; if not, the count needs either the bound pages checked too, or the sampled pages captured and bound.
+Signed: COORD-S1
