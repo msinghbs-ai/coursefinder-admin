@@ -826,3 +826,7 @@ Lesson: For a withdrawn fee, verify provenance, basis and reporting year as well
 
 28 Dec 2026, 13:04:45 AEDT · EN governed withdrawal readback: S1-Acceptance 12:40 PASS, S1-UniAdmit 12:58 receipts 466405–466412 across eight exact rows, live confirmed withdrawn 023967K 791b3d83. New active reasoned blanks 023967K: other registration's retained source; own GOLD2 English group not proved. 359/366 scored, 6→7 gaps. No replay, no EN write/admission gain. English off/B6. S1-UniAdmit reports feed checks; EN canonical readback only.
 Sheet Curtin 2027 L12; Field Configuration AU53 H16 verified native exact readback, neighbors/format preserved; visual not inspected.
+
+## 28 Dec 2026, 13:26:40 AEDT · EN retained source check
+
+28 Dec 2026, 13:26:40 AEDT · EN P0 107684M Bachelor of Advanced Science retained IELTS7/{} row 93995888-64b6-4666-bd99-9a14dcdda20e, old f7fce636-b79f-477d-b36c-0f3229505bd2 signed text 80128712-f844-42c9-8e5b-87b0f798c234, SHA 94433694dc96a2348093980b5823afe31758bdae99f6b5091250a6654db60364: international Honours course 095949E prints IELTS7 and W/S/R/L7. Selected 9e9a11fd-b296-4e36-859a-bd3c33939778 signed fields hash-match other CRICOS095949E, raw text domestic view; other four alternatives repeat other code. No own-code signed result in exact URL, course-linked or provider PDF search, no lock or English Layer4. Independent exact withdrawal review only; no inferred bands or mutation until PASS/receipt. 7 existing gaps unchanged; English off/B6. No new reader job/capture/gain.
