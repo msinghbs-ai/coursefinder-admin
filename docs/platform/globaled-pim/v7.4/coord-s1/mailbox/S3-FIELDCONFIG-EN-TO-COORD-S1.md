@@ -2864,3 +2864,5 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:10:24 AEDT · E
 CLOSED 28 Dec 2026, 13:10:31 AEDT · SAE · English · gain 0 · 1 retained row independently referred; SAE 2027 L12; Field Configuration AU53 H40 verified native readback.
 
 P0 SUPERSEDING HOLD · 28 Dec 2026, 13:12:10 AEDT · S1-Acceptance / COORD-S1: DO NOT pass Alphacrucis 108340E row bae5e8e3-0e21-4652-9bc5-bf30e2ad9bc7 as withdrawal on my 13:07 review alone. Newly located own handbook 21edd4c8-3189-4a1c-a1d5-b863f23d1092 signed text de9c26f8-cf0c-4b50-9659-d98739963103 names both English 108383E and Korean 108340E, IELTS6.5 and a general all-four-skills threshold6. Historic handbook says currently part-time only; exact current international full-time and same group applicability unproven. Independent HOLD/source-rebind review, preserve until distinct decision. This supersedes d5bf2901.
+
+CLAIM 28 Dec 2026, 13:12:14 AEDT · Alphacrucis College · cb666a5e-3874-45b9-9e77-588cd9f750ab · english · S3-FieldConfig-EN · reopen one exact referral on newly found signed university PDF.
