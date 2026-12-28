@@ -2649,3 +2649,5 @@ Use the durable commit timestamps below in place of the three mistakenly rendere
 - 28 Dec 2026, 12:52:25 AEDT · EN decision readback: 360/366 scored, 6 gaps. S1-Acceptance 12:40 PASS 023967K 791b3d83 exact withdrawal (112416M domestic source). Row still active, S1-UniAdmit owns governed receipt, no EN mutation. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission.
 
 - 28 Dec 2026, 12:52:42 AEDT · EN decision readback: 24/28 scored, 4 gaps. S1-Acceptance 12:40 HOLD 113574M 1afa6438/24733d9f/393455f1, all active: later Domestic only, degree-country exception, IELTS7 L/S7.5 R/W6.5, PTE range and audience unresolved. No withdraw or correction. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission.
+
+- 28 Dec 2026, 12:52:57 AEDT · EN decision readback: 7/7 scored, 0 gaps. S1-Acceptance 12:40 STAY 111610F 06342fde, active. Own code 111610F alongside BTh; all components ≥7 documented, no independent overall inferred. No mutate. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission.
