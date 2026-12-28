@@ -5696,3 +5696,5 @@ RESTART LINE: Central Queensland University | 069709D official link and 2027 int
 LESSON: Three matching dates corroborate a named course, but variant eligibility still depends on the exact registration, source role and campus. A weekly price stays weekly until an approved writer supports it.
 
 Finished: 28 Dec 2026, 18:36:03 AEDT
+
+STARTED 28 Dec 2026, 18:51:48 AEDT · restart · Check CQU exact-page proofs and release decisions.
