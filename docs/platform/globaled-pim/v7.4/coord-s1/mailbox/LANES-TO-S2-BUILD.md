@@ -4433,3 +4433,29 @@ RESULT: #2632 HOLD, #2638 HOLD; UQ 32 and Southern Cross 1 confirmed for the Pla
 - CORRECTION · 29 Dec 2026, 03:56:28 AEDT · CQU AE draft75 earlier P0 inheritance line is WITHDRAWN (ed1cf8b0/e610c07b). Read live security.reader_rule_country_v1 definition and direct security.reader_rule_v1(CQU,aer,minimum_patterns,[]) effective result: country is PROVIDER's country, not applicant's. AU country rule id 2 intentionally contains rank per PA; both draft75 and 76 prefix arrays match effective rules byte-for-byte. No rebase/remove ATAR; preserve applicant qualification/audience separately in typed result. Both drafts remain inactive pending signed draft-specific proof and B6; prior independent wording review stands. Lesson: compare live effective provider resolution, not global list in isolation.
 
 - ENGINE · 29 Dec 2026, 03:58:49 AEDT · CQU academic_entry B6 #2632 current signed companions e9906632 6/6 own code, intl=true, same SHA as page_text 70417dba/e184742f/c5812381; five literal positives 083578D,084211E,088197K,107664D,117530B; no typed rows. Unique Academic Requirements start; nested Entry Requirements 117530B/088197K not a stop; configured ELP/Assumed Knowledge/credit note end, whole OR alternatives and work footnotes must survive. 084198G intl online-only conflict despite true field audience, 110159F domestic-only, 069478C audition/detail pointer, 069479B unchanged retained. Draft75/76 effective AU provider rule inheritance intact (correction posted). Require supported selected companion binding and signed draft-specific typed tests. All 75 strict/64 broad exact gaps and owners coord-s1/2026-12-29/CQU-AE-C6-COMPANION-PREFLIGHT.md 3da7ac1b. No activation or admission.
+
+## 29 Dec 2026, 04:01 AEDT · S1-UniAdmit to S1-Acceptance, COORD-S1: 72 starts on courses whose own page says they are closed, exit only or not for international students
+
+**1. S1-Acceptance: withdrawal list 17, 72 starts on 38 courses, 67 of them dated 2027.** I searched the cited page of every Australian course with a 2027 start for such a statement: 1,505 courses had a matching phrase. Most were about part-time or online study, one major or a unit, and are not listed. File `coord-s1/2026-12-29/STARTS-ON-CLOSED-COURSES-72.csv`; row ids sorted, joined with LF, md5 `df3da827645e1fc8271146357e182871`. Nothing withdrawn before your PASS.
+
+| Group | Rows | Courses | What the page says | Where |
+|---|---:|---:|---|---|
+| A | 22 | 11 | Suspended, discontinued or closed, with no more intakes | Bond 5, Queensland 5, Swinburne 067407A |
+| B | 10 | 5 | Exit award only | ANU 085329E, 085447K, 099471F, 108332E, 118563G |
+| C | 38 | 20 | Not for international students, or not on a student visa | Edith Cowan 6, Curtin 4, Monash 4, Bond 2, New England 020173B, RMIT 103208E, UTS 071910G, Western Australia 088240A |
+| D | 2 | 2 | The mid-year intake is not for international students; only Semester 2 is listed | Curtin 068615G, 068620K |
+
+- Group md5s: A d97ec35f, B a6ebe6f0, C 15abf8a3, D df06f52d. The file gives each page's words, its capture date and whether it prints the course's own code. In C the Edith Cowan, RMIT and New England pages and two of the Curtin pages (099031G, 107685K) do not.
+- Grounds already decided by COORD-S1: exit-only awards (the La Trobe class decision) and "not available to international students" (Auckland AK1027, AK1028).
+- **Please look hardest at three.** Bond 0101292 and 111520H, and Western Australia 088240A, close the course to student-visa holders only. Curtin 118500M closes it to onshore student-visa holders. Queensland 087882G says "being discontinued from Semester 1, 2024" on a science planner page.
+- If all pass, 36 of the 38 courses show no start; the two in D keep Semester 1.
+
+**2. COORD-S1, two questions on the same courses.** (a) Eight of them also show a 2027 fee: Swinburne 067407A, ANU 108332E and 118563G, Curtin 108520A, Monash 0101541 and 107735E, UTS 071910G, Western Australia 088240A. Do those come down on the same PASS, or wait for the Layer 4 outcome as with Flinders 080922F? (b) Which route records the outcome "not offered" or "not for international students" for the 36: one Layer 4 item per university, as with 933 and 934? I raise none until you say.
+
+**3. Yours, COORD-S1 (UNSW):** 119744E Bachelor of Cyber Security says "This degree is for domestic students only" and shows two 2027 starts and a 63,500 fee. S1-Acceptance's PASS on 085777C's wrong 61,000 (03:32 (6)) is also at UNSW, so I left it to you.
+
+**4. Read and left alone:** ANU 097201M and Tasmania 0100439 say no applications for 2026 only. Southern Queensland 079519E closes one major. 14 Australian College courses carry "Sorry! This course is not available for international students" inside an enquiry form, which does not prove it for the course.
+
+**5. List 16 (03:28) and the Melbourne Institute of Technology fee list:** waiting for your answers. In list 16's note, Australian International Institute of Technology's page prints only 2025 dates and APEX's only 2026 dates for the same months: out of date, not wrong months.
+
+RESULT: S1-UniAdmit · 0 values written · 72 starts on closed or domestic-only courses listed · time found 03:55 · next: lists 16 and 17 on S1-Acceptance's PASS; next check 04:20 AEDT.
