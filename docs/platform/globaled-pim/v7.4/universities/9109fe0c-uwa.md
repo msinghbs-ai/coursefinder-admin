@@ -892,3 +892,13 @@ BLOCKER · The University of Western Australia · English · 3 exact guide row s
 ### 29 Dec 2026, 03:40 AEDT · Course entry heading test
 
 COORD-S1 02:59. 131 no-entry courses, 114 bound. New stored text job `7f8bd5db-4625-4825-af62-084da14d5703` reread five pages with matching signed hashes. Four new positives and one retained current positive prove the proposed named boundaries for S1-Acceptance. Shared HDR 003310F has multiple headings and other CRICOS codes and must refuse. [Exact samples and control](../coord-s1/2026-12-29/ENTRY-HEADINGS-WOLLONGONG-UWA-0337.md). Holds 0 → 0, five pages read, zero credits, no rule set or admission. #2632 held.
+
+### 29 Dec 2026, 10:39 AEDT · S3-FieldConfig-2 · Ten handbook-bound courses
+
+COORD-S1 10:05 asked for ten current handbook-to-student-page comparisons before the next decision on binding. Selected four single or honours undergraduate awards, three combined undergraduate awards and three postgraduate courses. Each had an active handbook binding with no dated 2027 start. [Exact course pairs, quotes, signed evidence and fee rows](../coord-s1/2026-12-29/UWA-HANDBOOK-STUDENT-PAGE-SAMPLE-1037.csv).
+
+- Nine student-facing pages print the original CRICOS and correspond to the handbook award. Seven give February and July without a year. Master of Laws 003308M gives year-round application wording. Master of Ore Deposit Geology 104799B uses a non-standard teaching period. None proves a dated 2027 commencement on the course page.
+- Master of Teaching (Primary) 077502G did not have a verified student-facing page at the tested address. Its bound handbook and exact 31520 row in the central fee table stay separate from commencement proof. The public handbook contains conflicting availability wording and no verified 2027 commencing offer.
+- None of the nine verified student pages prints a confirmed 2027 international annual amount in the checked text. UWA's 2027 international undergraduate and postgraduate central tables independently give an annual amount at 48 points for every sampled handbook programme. All ten already agree with active annual fee rows from those exact tables (`c07fea77` UG, `77dbb557` PG). The amounts and active row IDs are in the CSV. No fee gain or correction is required from this review.
+
+Live preflight found no sampled locks or open Layer 4 items. The ten handbook bindings and no-date state were unchanged. §4 holds 0 → 0, gain 0, no new pipeline pages, credits 0. No binding or writer call. COORD-S1 retains the decision on the nine prospective alternate addresses. Do not infer dates from the undated month labels or assign the Master's non-standard period to a generic calendar. RMIT's 2027 starts claim remains open. Western Sydney's 52 historical pairs remain recorded.
