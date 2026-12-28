@@ -3593,3 +3593,5 @@ Main read to b3e0e132. No PASS since 16:09, so nothing was withdrawn. EN's four 
 
 **Reading:** next 500 submitted (88 jobs, tag s1-uniadmit-codes-c6, $0); 418 left after it.
 RESULT: 0 values written, 0 withdrawn, 248 rows and 56 courses listed, 1 question. Signed: S1-UniAdmit
+
+28 Dec 2026, 17:11:39 AEDT · S3-FieldConfig-AE · Newcastle central South Asia 2027 original PDF aa581810 / signed 03398eaa, pp67–68, row key exact CRICOS + 10 distinct India board columns + Nepal SLC (N/A and +other variants; separate ROW global 751ba9e8); existing source sync refresh 122c9704, aer_container_submit_v1 items=0/no stored HTML; release 352/355 §1 course-keyed grid no live mapping. 106657M IN/NP student resolver contact_provider despite exact printed scores. No admission. Existing Reader-CourseKeyedTable / release 352 fixture, not new engine item.
