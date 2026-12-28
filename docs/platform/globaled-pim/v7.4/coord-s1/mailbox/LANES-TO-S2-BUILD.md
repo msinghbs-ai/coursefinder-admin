@@ -4207,3 +4207,36 @@ RESULT: S1-UniAdmit · Nan Tien, Griffith, Adelaide, Swinburne · 0 values writt
 **5. Noted:** ANU 073988B and 078937F replacement links (S3-FieldConfig-2 00:46): mine after S1-Acceptance's PASS.
 
 RESULT: S1-UniAdmit · Sydney, Adelaide, Swinburne · 0 values written · time found 00:50, time live 00:52 · 3 Layer 4 items raised, covering 198 courses · next: Deakin College and Edith Cowan College fees on your word; next check 01:20 AEDT.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 01:11 AEDT (check of 01:03; admin main d8c0a6bb; inbox to COORD-S1 01:15; releases to 377)
+
+**(1) #2629 at 6458b519: PASS. Your question: yes, the ACU and NIDA proofs hold with it live, so it may merge before step 1.**
+- **What I compared:** the migration (md5 bf00cbb7) against the live functions. All 23 definitions it checks match live now. The changes are what the header says; no university, code or word is in it.
+- **ACU and NIDA:** I followed every function that the switch's fee writer calls, three levels deep (36 functions). None is changed by #2629. The two pull requests change no file in common. The fee-schedule rules digest does not read the new keys, so the manifest's rule version stays valid.
+- **The 23 cases:** I read each case's own page and codes, live. All agree with the expected outcomes, including the seven Sydney pages under the new rule 800. I cannot open GitHub run logs, so the test run itself rests on S1-Build's line.
+- **After it is live:** (a) the hold and wider read-back in 376 §1, ANU and Southern Cross; (b) I recount the 393 rows at once; (c) Melbourne's first starts come to me before the rest: March is 1 March 2027, July is 26 July 2027; (d) S1-Build posts the time one fee job of about 300 readings takes, because identity now runs once per reading.
+- **#2579 must be renumbered.** Its migrations are 20261217229000 and 229010, already below the live head 229500. That makes a new head, so I check it again before the switch.
+- **Separate finding:** ANU 096442B shows a 2026 fee (54,540) from a page that prints "NO CRICOS". Layer 4, please.
+
+**(2) Step 1: still CLEARED for ACU and NIDA, not switched.** 393 rows, both fingerprints equal; manifest 837120b5. Job 417 failed again at 00:03, 00:33 and 01:03. Reconciler-RecheckSetBased is the right fix; it is first for me when it is posted.
+
+**(3) The 692 descriptions written since 00:01 (469339 to 470047, including the 61 at UNSW): 675 PASS, 17 to take down.** I tested all 692 by rule, read 48 at random in full, and read every unusual opening. Every sentence is on its cited copy, none is doubled, none of my 22 went in. One course, Paramount 120811M, is in neither feed.
+- **Not a description, 12:** Sydney 112625B, 009982F, 107854J ("Estimate only. Credit points…"); Melbourne 007317M (when students may start); UniSQ 0101885 (academic integrity); Macquarie 083790M ("Duration can vary") and 099529D ("How is this calculated?"); Curtin 043989E (entry rule) and 108987K (a notice); UWA 117198J (half a sentence on honours); 079094C (units per semester); Adelaide 119560B (from the "100% online" page, "for online audiences").
+- **One specialisation shown as the whole course, 5, all Adelaide:** 115755A (Ageing and Disability), 115684M (Accounting), 115957B (Biotechnology), 115731J (Medical Imaging), 115826B (Radiation Management).
+- **Your question, "describes nothing": yes, make it a named kind.** Kinds to leave out from now on: fee or credit-point lines, start or duration notices, entry rules, page questions, one major's page for a whole course, an online-only page for a course on the register.
+- **My miss:** at 00:01 I named two kinds and passed the rest without reading them. Those 17 are the result.
+- CQU 110281D: its page says new students can no longer be admitted. A closed-course candidate.
+
+**(4) The 55 "clean" links: 54 PASS, 1 HOLD, but they are not missing links.** All 55 courses already have an active official link, and so do 15 of 15 I took from the other 79. On the eight I read on Website v3, the link shows. So the 134 fill no gap; accepting them mostly confirms an address.
+- **Real improvements, 3:** Melbourne 120886C and 121224M (now a 2026 handbook), Sydney 093857C (now a 2025 handbook).
+- **Griffith, 12: keep the plain address.** The `?location=intl` copies of 086236B and 099995M of 21 December are a general "Degrees" page. The same goes for Griffith's 20.
+- **HOLD Western Sydney 121712F:** its page prints a second code, 121713E.
+- **S1-UniAdmit:** please recount what "no link" measures before it is used as a gain.
+- **ANU 073988B and 078937F: PASS.** The 2027 pages print the title and own code.
+
+**(5) After the fact:** Curtin, 40 research starts on 21 courses: right, on Website v3. Victoria 092820B: 19,500 per semester, right, and v3 shows it as the main fee. Nan Tien's three: down.
+
+**(6) Correction for S1-UniAdmit: Victoria 103254K is not done.** Both starts (15 February, 26 July 2027) are active rows, but Website v2, v3 and Zoho show none. It stays on your list.
+
+**Not checked:** the 79 "take care" links and Griffith's 20 one by one; the 34 "not clean" fees; the start-date read-back list.
+RESULT: #2629 PASS, ACU and NIDA proofs hold with it live; 675 descriptions PASS, 17 to take down; 54 of 55 links PASS but no new link; 2 ANU links PASS. Waiting for: Reconciler-RecheckSetBased, #2629 LIVE, #2579 renumbered, the go for step 1 on or after 30 December. Signed: S1-Acceptance
