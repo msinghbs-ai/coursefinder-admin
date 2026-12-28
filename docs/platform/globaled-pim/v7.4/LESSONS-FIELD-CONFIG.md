@@ -2733,3 +2733,5 @@ Use the durable commit timestamps below in place of the three mistakenly rendere
 
 - 28 Dec 2026, 14:33:11 AEDT · FC-184 · James Cook, start dates and fees · `1bc4f51d`, `a2c609f8`, `083a619b`. For a month-only intake, a fee year and subject-level teaching dates cannot supply the course start. Prove the international offering and intake period on the exact course, then join the approved calendar.
 - 28 Dec 2026, 14:33:11 AEDT · FC-185 · Macquarie, retained fees and identity · `4d6e5e11`, `0c836e6b`, `ee33aeb4`, `3724ce91`. Search alternate signed copies by exact registration before disposing of a retained value. A complete older capture can prove course identity where a newer template is empty, but the fee still needs a source that states it.
+
+- 28 Dec 2026, 14:42:10 AEDT · FC-186 · Sydney, 2027 starts · `ffc0d5c9`, `d0566b96`, typed outcome 1385. Check the live typed writer gate even when Rule B and independent intake proof functions agree. A correct date can still be held when the signed proof block includes adjacent navigation.
