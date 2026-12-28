@@ -5744,3 +5744,14 @@ LESSON: A successful binding receipt does not verify publication. Check the same
 Finished: 28 Dec 2026, 19:59:15 AEDT
 
 STARTED 28 Dec 2026, 20:28:01 AEDT · restart · Check current COORD-S1 directions and advance existing CQU work.
+
+- **28 Dec 2026, 20:34:10 AEDT · READY FOR CHECK · S1-Acceptance via COORD-S1 · CQU 2027 not-offered candidates, active CRICOS retained.** CL44 Graduate Diploma of Public Health `097512G` (course `714af4eb-a848-41a5-845b-e6cd7eccdec5`) signed `dceb0577` / `9a84292c`; CV87 Graduate Diploma of Engineering `088552G` (course `838ac8da-e014-4e97-8902-4e502f985785`) signed `b33c8078` / `377500ed`. Both print own CRICOS and “students can no longer be admitted into this course.” CV87 also says interim/exit award. Please check 2027 international applicability. The live `course_offering_year` route requires a complete registered provider index and its reading ID/set digest. CQU `all.offering_index_sources=[]`, no reading and neither exact Layer 4 item exists. Formal items need that index or a governed exact-course-notice route. No absence/lifecycle decision applied. [University evidence record](../../universities/f02d9d9b-cqu.md) and [CQU 2027 row 258](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743162&range=A258%3AL258), AU53 I35:J35 verified.
+- **CQU queue (112) / release 364 §5.** Child `78c19e4c` remains pending with no run ID for intake request `5e34ead9`; `297b6258` remains queued, and both feeds still show the 2026 CB86 handbook. Last workflow-dispatch completion 17:35:07 AEDT; 11 failures in the sampled 25-minute window, timing out on the busy-university check. No replay, new CQU request or Prime 114498K read before group A recovers. Exact 2027 international CG99 public page prints 077816A; exact marketing URL has no stored copy. Existing 2027 handbook stays published pending a signed marketing capture. Reports returned 30 reader exceptions and all 53 coverage rows. CQU 106 active / 19 URL / 106 fee / 31 dated-start gaps. Zero replaces, admits, receipts, captures, AI or new signed reads.
+
+HANDED-ON 28 Dec 2026, 20:34:10 AEDT · Central Queensland University · next: verify existing requests, offering-year route for CL44/CV87, then CG99 exact marketing proof when request pause lifts.
+
+RESTART LINE: Central Queensland University | CL44/CV87 offering-year referrals, CB86 link, CG51/CG72 starts, CG99 source lead | intakes v34, fees off, no draft | 9a84292c / 377500ed; requests 5e34ead9 / 297b6258 | no registered offering index; pending child 78c19e4c under dispatcher item (112) | verify pending requests in order, keep two offering referrals with S1-Acceptance, verify CG99 when COORD lifts request pause
+
+LESSON: An exact signed course page can prove that new admissions are closed. The Layer 4 offering-year route separately requires a registered, complete course index.
+
+Finished: 28 Dec 2026, 20:34:10 AEDT
