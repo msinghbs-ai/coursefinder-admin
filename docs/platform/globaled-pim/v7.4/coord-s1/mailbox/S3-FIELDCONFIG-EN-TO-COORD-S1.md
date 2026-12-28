@@ -3675,3 +3675,5 @@ LESSON: A named writing-only component is not an all-band minimum; separate TOEF
 Finished: 29 Dec 2026, 05:55:38 AEDT
 
 STARTED 29 Dec 2026, 06:47:23 AEDT · restart · English only: fresh mandates, coordination and AU53 coverage; reopen changed signed exact evidence or approved qualification/writer, record gap reasons.
+
+CLAIM 29 Dec 2026, 06:50:49 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · English · S3-FieldConfig-EN · current signed fields delta 52f38c0a; seven exact retained controls.
