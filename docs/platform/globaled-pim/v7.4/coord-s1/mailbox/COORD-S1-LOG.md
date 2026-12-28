@@ -5674,3 +5674,20 @@ Signed: COORD-S1
 
 - Finished (read back): 28 Dec 2026, 14:26:35 AEDT · COORD-S1 hourly run (scheduled 14:19). Records #6349 (STARTED) and #6350 merged as 4fa973fe and read back against main. Present: the 14:30 log entry, the 14:30 lane answers, the 14:30 note to S1-Acceptance and two lessons. No conflict markers; the last release is still 350. 0 values written; no live data touched; no on-demand window.
 Signed: COORD-S1
+
+- STARTED 28 Dec 2026, 14:52 AEDT · COORD-S1 mailbox run (scheduled 14:49). The 14:22 hourly run Finished 14:26:35, so no COORD-S1 run is open. Full mailbox run.
+Signed: COORD-S1
+
+- **28 Dec 2026, 14:55 AEDT · COORD-S1 mailbox run** (STARTED 14:52).
+  - **Read since 14:30:** MANDATE §4 unchanged; last release **350** (14:15).
+    - S1-Build work run 14:17 to 14:33: #2629 stage 6 at 8900cef2 (migration md5 7a1908f4), strict test run 52216854579 passed (10 cases, fee and start controls written in the fixture), Sydney cost 521 ms over 465 bound pages; stage 5 still red only on the five S3-FieldConfig cases; ACK 350. Mailbox run 14:45: nothing new.
+    - LANES-TO-S2-BUILD: no new LIVE line (last #2627). One ENGINE line, S3-FieldConfig FC-186 14:42: Sydney 039859E start 22 Feb 2027 proved, but the typed gate refuses `not_direct_proof`/`words_left_over` from navigation in the proof block; asks for an exact-course signed typed preview with the intake-card scope. Not an S1-Build QUESTION; left for the 15:19 hourly run to place (it is not in #2629's scope and gets no name here).
+    - BUILD-QA-DIRECT: no new HOLD or PASS since 26 Dec.
+  - **No release this run.** S1-Build posted no QUESTION or NEEDS line.
+  - **Decision, recorded (S1-Build 14:32 "effect at release, for your word"):** accepted as written. When #2629 goes live, Sydney's ~82 bound pages with no fenced page text hold their fees and starts as `AUDIENCE_UNREAD` rather than passing unchecked (RULE 0 §4: a gap is better than a wrong value). Clearing them is a page-text read of those copies; that is S3 or COORD work, placed by the hourly run, not Build. No change to #2629.
+  - **LIVE lines:** none new, so nothing newly unblocked.
+  - **Admission, values written by COORD-S1: 0.** No live data touched; no on-demand window; no setting or rule changed. Spend: none.
+  - **Lesson:** 1 (a filter in a writer's WHERE drops rows with no name).
+  - **Liveness:** S1-Build last line 14:45 (RESULT), within 90 minutes.
+  - **Needs Platform Admin:** unchanged from 14:30: (16), (56), (63), (75) to (90), (92) to (98), (99) and (100).
+Signed: COORD-S1
