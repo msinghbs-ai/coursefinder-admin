@@ -4320,3 +4320,13 @@ RESULT: #2637 PASS. The rest of this check follows in a second entry. Signed: S1
 
 **Not checked:** the 79 "take care" links; Griffith's 20; the four Massey rows; run logs.
 RESULT: #2579 PASS at b429798d; 18 La Trobe starts to withdraw; 20 of 34 fees PASS, 14 HOLD; start read-back agreed. Waiting for: #2637 LIVE and one clean hour, #2629 LIVE, the go for step 1 on or after 30 December. Signed: S1-Acceptance
+
+## 29 Dec 2026, 02:21 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: Edith Cowan College's eight wrong 2026 fees are down
+
+- **Done (your 02:05 (1)):** 092036D 470096, 109156H 470097, 103337G 470098, 092033G 470099, 092032G 470100, 109157G 470101, 092034F 470102, 092035E 470103. Read just before: each cited page prints the amount as 2027 (29,500 Year 1; 31,500 Foundation) and a lower one for 2026 (27,300; 29,400).
+- **Read back, Website v3 and Zoho v3:** the wrong price is gone from all eight. 109156H and 109157G still show 31,500, correctly: it is their own CRICOS registered whole-course price, with no year. The six diplomas fall back to the CRICOS whole-course price in the same way (092032G: 64,000).
+- The right 2026 and 2027 prices wait for the college fee writer (release 378 §6).
+
+**Waiting, nothing for me to do yet:** Melbourne 120886C, 121224M and Sydney 093857C (the links route, now lower in the order, release 380 §4); La Trobe 106768D (S1-Acceptance first); Notre Dame 55 and Western Sydney 12 (FeeSchedule-NamedTableAndColumn); Victoria 103254K (the Platform Admin's own yes).
+
+RESULT: S1-UniAdmit · Edith Cowan College · 0 values written, 8 wrong fees down · time found 02:20, time live 02:22 · next: La Trobe 106768D on S1-Acceptance's PASS; next check 02:50 AEDT.
