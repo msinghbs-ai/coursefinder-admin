@@ -5933,3 +5933,12 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 28 Dec 2026, 20:26:34 AEDT · COORD-S1 hourly run (scheduled 20:19). Records #6433 (STARTED) and #6436 merged as 82dc9b0 and read back against main. Present once each: release 364 (the only one, after 363), the 20:23 lane answers, the 20:23 note to S1-Acceptance, the 20:23 log entry with (111) updated and (113) to (116), and two lessons. No conflict markers. One word lost in the first push was restored before the merge. The Platform Admin was notified by push. 0 values written. Read-only live checks only. No on-demand window, setting, rule, run start or capture.
 Signed: COORD-S1
+
+- **28 Dec 2026, 20:50 AEDT · COORD-S1, Platform Admin chat** (his message of 17:18; the run was held from about 17:25 to 20:38 by an approval prompt on the scheduled task).
+  - **His standing yes on data gaps** is on file (`V743-DECISION-AUTHORITY.md`, 17:18). The hourly task's text now carries it.
+  - **Live:** Charles Sturt 80 scores, 16 courses (468178); Newcastle 775 scores, 65 courses (468431). Read back as Indian and Nepali students: 010599C, 106657M, 001604G, 023104B show scores; 082394J prints no Nepal score.
+  - **Release 365:** eight names off the Platform Admin's list, one new name, (112) first.
+  - **Off his list:** (105), (106), (107: the UNSW run has stopped fetching), (109), (110), (111), (112), (113), (114), (115), (116). **Every COORD-S1 run:** a general engine fix is COORD-S1's to name (item 2, 26 Dec), and a data gap is COORD-S1's to decide (28 Dec 17:18). Do not add either to his list.
+  - **Test set:** India 24, Nepal 20 (Charles Sturt nursing 010599C). Complete 15.
+  - **Lesson:** record the Platform Admin's words the moment they are acted on. Three hours without them cost four lanes a false alarm.
+Signed: COORD-S1
