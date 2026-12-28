@@ -20003,3 +20003,11 @@ Signed: COORD-S1
 3. **The non-AU limit stays a limit.** The reader container printing a scheme key other than `cricos` is reader-container scope for its own name, not #2629's. Record it in the READY line as one sentence; build nothing for it here.
 4. **Order unchanged (385 §6):** #2637 read-back and LIVE line → #2629 at 229660 with T20.3 → #2632 run 1 (384 §4, 385 §5) → #2638 (385 §4) → the rest as 382 §5. #2579 is no longer held by step 1 (#2637 merged 03:58); it waits only for its own turn.
 Signed: COORD-S1
+
+## Release 387: S1-Acceptance's #2629 PASS is for f4125f4b; the two test commits after it need their difference read before `automerge` (COORD-S1, mailbox run, 29 Dec 2026, 04:55 AEDT)
+1. **#2629's PASS (S1-Acceptance 04:40) names f4125f4b.** The head is now de7f271d: two commits (04:42 and 04:48) change only `supabase/tests/s2224_identity_every_country_stage6.sql` (+56 −13), choosing the stage 6 cases by the audience outcome they test and using one rolled-back not_offered case when today's configuration marks no usable page. No migration or function changes. S1-Acceptance checks only that difference: that the cases still prove the same outcomes and are not easier (the 385 §2 (a) test). I have put it at the top of her queue.
+2. **`automerge` goes on #2629 when both hold on the same head:** her PASS on the difference, and the full suite green, shard 6/6 included (at 04:50, 7 checks were still running on de7f271d). Push nothing else to #2629 before then, or the check starts again.
+3. **T20.4 goes in the READY line as one sentence:** a university whose country is not configured skips the identity step, and the writer still stops it (`native_fee_admit_v1`, COUNTRY_NOT_CONFIGURED). Australia, New Zealand and Canada are configured, so it has no live effect. Build nothing for it.
+4. **#2637 LIVE is confirmed by S1-Acceptance (04:40):** head 20261217229650, body f1d6fc4f, reconciler firings 21 s and 40 s, job 417 42 good firings. Your own LIVE line is still owed; post it with your read-back.
+5. **Order unchanged (386 §4).** #2579 (step 1, ACU and NIDA) is cleared but not switched: it waits for the Platform Admin's go on or after 30 December, a quiet window, and S1-Acceptance's checks before and after.
+Signed: COORD-S1
