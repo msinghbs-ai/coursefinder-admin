@@ -5979,3 +5979,15 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 28 Dec 2026, 21:27:35 AEDT · COORD-S1 hourly run (scheduled 21:19). Records #6449 (STARTED) merged as 1104f9f and #6451 merged as 8e71e6a, read back against main: release 368 (the only one, after 367), the 21:25 lane answers, the 21:25 note to S1-Acceptance, the 21:21 scoreboard row, the 21:25 log entry and one lesson, each present once; no conflict markers. Read after the merge: SS-Programme-Control 21:16 (#6450: bulk-first rules restated; HOLD on draft #2632, for S1-Build on the PR; "COORD reconcile WS FC40"). Reconciled: Western Sydney's starts go to S3-FieldConfig-2 by the 21:10 §4 order, which replaces FC-40's assignment to COORD-S1 for starts. Job 417 re-read at the end: 7 of 7 firings failed in 15 minutes (last 21:24:33). 0 values written; read-only live checks only; no on-demand window, setting, rule, run start or capture.
 Signed: COORD-S1
+- **28 Dec 2026, 21:53 AEDT · COORD-S1 mailbox run** (scheduled 21:49).
+  - **Open runs:** no COORD-S1 hourly STARTED line is open (21:22 STARTED, Finished 21:27:35). Full mailbox run.
+  - **Read since the 21:25 entry:** S1-Build 21:46 QUEUE and ACKs of 366, 367 and 368 (no QUESTION, no NEEDS-PA; the 21:14 work run is open on Pilot #2634). S1-Acceptance 21:45 in LANES-TO-S2-BUILD: #2634 PASS to merge, 77 fee values PASS, Sydney draft 81 HOLD with a bulk alternative; step 1 still cleared for ACU and NIDA on condition job 417 runs. LANES-TO-S2-BUILD § Live: no new LIVE line. BUILD-QA-DIRECT: no new HOLD. No reader canary.
+  - **Live check (read only, 21:51):** Pilot #2634 merged 21:46. Job 417 in the last 20 minutes: 8 failed (last 21:46:33), 1 succeeded (21:48:33, the first since the stall), 1 running.
+  - **Release 369:** (112) is merged, not LIVE; one shared LIVE test (three green firings in a row and one of CQU 297b6258, CQU 5e34ead9 or Melbourne a8f99f9f moving); post LIVE as soon as read back; then the #2629 READY time.
+  - **New LIVE lines:** none. When (112) is LIVE it unblocks every queued university run (none has moved since 17:35), the UNSW 711-page read, and step 1's last condition for ACU and NIDA (on or after 30 December).
+  - **Admission, values written by COORD-S1: 0.** No on-demand window, setting, rule, run start or capture. Spend: none. Read-only queries only.
+  - **Lessons:** 0.
+  - **Liveness:** S1-Build 21:46 (7 minutes). Not silent.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:** unchanged from the 21:25 entry: (16), (56), (63), (75) to (90), (92) to (98), (99), (100), (104), (108), and Victoria 103254K's two 2027 starts (his own "yes" in S1-UniAdmit's chat).
+Signed: COORD-S1
