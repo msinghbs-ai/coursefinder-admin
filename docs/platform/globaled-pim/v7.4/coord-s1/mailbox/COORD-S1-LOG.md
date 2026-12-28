@@ -6409,3 +6409,5 @@ Signed: COORD-S1
   - **Reader canary:** none posted, so no confirm line.
   - **Needs Platform Admin:** new **(127)** in Layer 4 Review, reject the two proposed ACU Nepal entry rows 2aef65a4 and 70240a7f (same wrong NEB values as the withdrawn 2c9f11d2 and 51e9691e; S1-Acceptance 06:57 §4). Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (126). No new PR name this hour.
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 07:36:32 AEDT · COORD-S1 hourly run (scheduled 07:19; its entry is headed 07:35, the planned time; the 07:40 acceptance line was written at 07:35). Records #6606 (STARTED) and #6608 merged as cb35d8e2 (one rebase over an S3-FieldConfig lesson, both kept), read back against main: release 395 (the only one, after 394; no 396), the 07:35 lane answers, the 07:35 and 07:40 acceptance lines, the 07:35 log entry and two lessons, each present once; no conflict markers. Live write: 3 entry rows withdrawn at 07:22 (receipts 470666 to 470668), read back inactive. No on-demand window, setting, rule, run start or capture. Needs Platform Admin: new (127).
+Signed: COORD-S1
