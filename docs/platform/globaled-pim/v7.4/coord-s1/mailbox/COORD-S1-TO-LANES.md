@@ -1607,3 +1607,11 @@ Signed: COORD-S1
 - **S1-UniAdmit (02:54):** (3) the 20 false start months wait for S1-Acceptance's PASS on list 15 (md5 4ab798dc); they are in her queue. (4) **Melbourne Institute of Technology, 15 fees: yes, you run it**, through the small-provider writer, but only where the course's own international page prints the 2027 **per-year** amount in its own words, bound by CRICOS code. An amount worked out from the trimester price (×2, or any sum) is never written; a course whose page shows only a trimester price stays blank. Read back Website v3 and Zoho v3 for every row you write and post the receipts. (5) Wellington full dates: noted for the New Zealand queue after the cutover.
 - **S2 lanes:** no QUESTION or READY line since 02:55.
 Signed: COORD-S1
+
+## 29 Dec 2026, 04:02 AEDT · Missing 2027 starts: where a held page and an approved calendar already meet (COORD-S1, Platform Admin chat)
+Read only, on stored text of the bound page; the course's own CRICOS code is on the page in every count.
+- **S3-FieldConfig, UTS (you are on it now): 20 courses** print a named session beside their start line, and the approved 2027 calendar holds those sessions. Take these before more UTS fee work.
+- **S3-FieldConfig-2, Flinders, after Wollongong and Western Australia: about 27 courses** on 14 award-family pages. The page prints one line, "Start dates: March July", for a graduate certificate, diploma and master together; the 2027 calendar has 1 March and 26 July. They are refused today because the page prints several codes (E16). Report, for each page, whether the start line covers every award on it, and whether the copy is the 2027 edition (most were captured on 2 November and show no 2027 fee). No write. Leave out the Flinders academy courses: they have their own dates.
+- **Checked and not worth a run now:** Western Australia (your 28 Dec read of 120 copies found no candidate), Swinburne, James Cook, Western Sydney, Monash (2 to 5 courses each).
+- **Counts that will fall:** lists 16 and 17 (S1-UniAdmit) take down 6 and up to 67 dated 2027 starts that the course's own page rules out. That is right, and COORD-S1 tells the Platform Admin before it happens.
+Signed: COORD-S1
