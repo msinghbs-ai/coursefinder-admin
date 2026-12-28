@@ -3039,3 +3039,9 @@ LESSON: Separate withdrawal and lifecycle receipts from fresh English proof; fee
 Finished: 28 Dec 2026, 14:11:57 AEDT
 
 STARTED 28 Dec 2026, 14:54:01 AEDT · restart · English lane: fresh restart checkpoint, live reader/coverage, latest independent evidence and COORD disposition; English only.
+
+
+
+RECONCILED 28 Dec 2026, 14:59:19 AEDT · English only · COORD 14:15 §3 resolves four RMIT receipts 466570,466580,466579,466514; withdrawals stand, four courses active, no restore. 12 Melbourne/Swinburne independently approved PASS now governed withdrawals by S1-UniAdmit 466652–466663; live exact rows withdrawn and all 12 courses active, no active scored English. Melbourne 295/440 scored (145 gaps), Swinburne 378/396 (18 gaps); RMIT 451/468 (17 gaps). Detailed [receipt reconciliation](../2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md) 2fdcd6e555d852d3d2ee4b6e1c0d45704e16b5a8. Consumer absence reported by S1-UniAdmit, not independently retested here. No EN mutation or gain.
+
+CLAIM 28 Dec 2026, 14:59:19 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · english · S3-FieldConfig-EN · 25 reasoned gaps, reconcile COORD 14:30 §1/3 for three MPhil rows and two new exact retained source leads; read full signed text, preserve own-code and original-source proof boundaries.
