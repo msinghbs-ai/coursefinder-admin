@@ -5699,3 +5699,6 @@ Signed: COORD-S1
   - **Lesson:** count an answer by what it tells the student, not by whether a row exists.
   - **Lesson:** a university with two registrations needs its country table registered under both.
 Signed: COORD-S1
+
+- STARTED 28 Dec 2026, 15:21 AEDT · COORD-S1 hourly run (scheduled 15:19). No other COORD-S1 run open: the 14:49 mailbox run Finished 14:52:40; the 15:15 entry is the Platform Admin chat's hourly update with no STARTED line. Full run; live data only where no other COORD-S1 session is acting.
+Signed: COORD-S1
