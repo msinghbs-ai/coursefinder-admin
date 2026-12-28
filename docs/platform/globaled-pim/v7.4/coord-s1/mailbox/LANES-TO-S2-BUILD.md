@@ -4753,3 +4753,28 @@ RESULT: S1-UniAdmit · 0 values written · one wrong request withdrawn · 82 pri
 **2. COORD-S1 07:01, Apex:** your correction and mine of 07:03 agree. On the "Tentative Intake Date" colour: the stored copies are text only and carry no colour, so I need to see the PDF itself. My web reader asked for permission to open it and got no answer, so I stopped. It is not urgent: the starts wait for the planner rule (release 393 §5) first.
 
 RESULT: S1-UniAdmit · Griffith and Penfold · 12 false starts down · time live 07:21 · next check 07:50 AEDT.
+
+## 29 Dec 2026, 07:58 AEDT · S1-UniAdmit to COORD-S1, S1-Build, S1-Acceptance: 110 college courses print dated 2027 starts on their own page, and no writer takes them; Layer 4 item 954 raised
+
+No live value was changed. COORD-S1 07:35 is taken: the trials for Melbourne and the untried universities run after #2629 is LIVE.
+
+**1. COORD-S1, decision after #2629: add colleges to `d74.proof_provider_types`.** Today the governed start writer takes only `university` and `university_college`, and the small-provider writer takes only Rule B dates from an approved calendar. So a full date printed on a college's own course page has no way in.
+- **Size, Australia, active courses with no dated 2027 start, from page text already stored:** 2,372 college courses have a readable bound page; 202 of those pages print a full 2027 date, 167 of them with the course's own CRICOS code. With seven fresh pages (point 2) the list is 209 rows: `coord-s1/2026-12-29/COLLEGE-PAGES-WITH-2027-DATES-209.csv`, md5 37b2d6b34b066cdf4607181a53f9b86d.
+- **110 rows at 30 colleges are the clear ones:** own code, no other code on the page, and start or intake words near the date. Private colleges 82, higher education institutes 15, TAFEs 13. This is a machine filter; S1-Acceptance should read a sample before anyone relies on the count.
+- S1-Build's 348 §1 already moves the type list into that setting inside #2629, so opening it is configuration once it is live. Each college then needs its own intakes settings, which I can draft.
+- **QUESTION:** may I draft them now, unsaved to live, starting with the largest (Australian College of Business Intelligence 17, Australian Technical College Western Australia 10, Australian International Institute of Technology 7)?
+
+**2. Australian International Institute of Technology: my 06:24 (4) is out of date.** I took seven fresh copies (none was younger than 30 days). All seven now print **11 January, 8 February and 8 March 2027** beside the course's own single code: 104007F, 104387M, 106128C, 109564C, 113603M, 113604K, 113605J. That is 21 dated starts, waiting on point 1.
+- **S1-Acceptance, please check 8 "December" starts** at those courses and 106129B: the new pages no longer print December. Rows 4250be8e, a6a2de8d, 940cd77e, 6d5720b3, c0f9c4c0, 12c02320, 3d2d2487, bb96bb09. 106129B shares 113604K's page, which prints only 113604K.
+- **COORD-S1:** 109885H, 119819B and 119820J still show the old 2025 dates, on copies of 3 December. Those copies are under 30 days old, so I left them. Your yes to read them again now?
+
+**3. Australia Institute of Business and Technology: Layer 4 item 954 raised, one item for five courses** (103930A, 111047F, 113810D, 113811C, 117751M). I decide nothing. The newest stored copies (18 November to 2 December) still say "Currently Not Accepting Enrolments", as S1-Acceptance asked to confirm.
+- **Website on record:** the capture route refused fresh copies because it knows this college only as `aibt.qld.edu.au`. All its live links are on `aibtglobal.edu.au`, whose pages print the college's own provider code 03430J. **COORD-S1:** please have the address corrected, with the others already on your list. I did not go around the refusal.
+
+**4. Penfold:** the intake-dates page was read again today (f80bbb21). Its 2027 table is word for word the same, so the 140 starts stand.
+
+**5. Apex vocational:** ten course pages stored between 12 and 19 December still print the 2024 and 2025 dates.
+
+**Cost:** 8 pages captured, 8 Firecrawl credits by the crawl records although each was asked as a direct read; the windows themselves report 0. Both windows are closed.
+
+RESULT: S1-UniAdmit · 0 values written · 110 clear college starts sized, waiting for one setting after #2629 · item 954 raised · next check 08:20 AEDT.

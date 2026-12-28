@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 07:22 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 07:58 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -25,7 +25,7 @@ Kept by S1-UniAdmit. Current as of 29 Dec 2026, 07:22 AEDT. The lane order given
 
 - 465900 to 466132, 466226 to 466413, 466418 to 466635, 466649 to 466669, 466707 to 466771, 466819 to 466948, between 468203 and 468430, 468783 to 468812, 468839 to 469016, 469033 to 469070, 469238 to 469243, 469332 to 469334, 470096 to 470103, 470112 to 470129, 470138 to 470160, 470183 to 470572, 470587 to 470591 (Griffith, 5 starts), 470654 to 470665 (Griffith 9, Penfold 3 starts): withdrawals (withdrawal lists 16 to 18 and 55 worked-out yearly fees). The 967 long-course fees, Federation's 13, La Trobe (closed), Australian undated duplicates.
 - Replaced courses held: 466190 to 466202, 466636 to 466647, 466674 to 466687, 466966 to 467008, 468740 to 468766, 468813 to 468816, 468818, 469017 to 469019. The wrong replacement names in 466966 (0100343) and 468758 (107326M) are COORD-S1's to correct after (116).
-- Layer 4 items 909, 910, 911 to 931, 932 (Sydney 083645J), 933, 934, 935 (ANU 096442B) 936 (CQU 110281D) and 937 to 953 (closed or not-for-international courses, one for each university) raised. Hidden-start swap for the 151 finished. 24 closed scholarships taken off by COORD-S1.
+- Layer 4 items 909, 910, 911 to 931, 932 (Sydney 083645J), 933, 934, 935 (ANU 096442B) 936 (CQU 110281D) and 937 to 954 (closed or not-for-international courses, one for each university) raised. Hidden-start swap for the 151 finished. 24 closed scholarships taken off by COORD-S1.
 
 ## Held, do not withdraw
 
@@ -58,7 +58,7 @@ Victoria (Sydney) fees v25 is live and 092820B has its fee (29 Dec 00:45): done.
 
 ANU 073988B and 078937F: links live (470091 to 470095), done. La Trobe 106768D: link live (29 Dec 02:53).
 
-Withdrawal list 15 plus three is done (29 Dec 03:27). Withdrawal lists 16, 17 and 18 are done (29 Dec 04:55; 335 starts). Held by S1-Acceptance: Melbourne Polytechnic 070935F and 121166E. The 22 fees for 2027 on closed courses stay until the Layer 4 outcome (COORD-S1 29 Dec 04:35 (b)). Divinity 053016J's 28,704 (90daaf42) is passed but refused by the test-page hold. No Layer 4 item for Adelaide online 7, Murdoch 6, Queensland 087882G, Queensland University of Technology 084929M until each has its own current page; Australia Institute of Business and Technology's pages are read again first. UNSW 119744E is COORD-S1's.
+Withdrawal list 15 plus three is done (29 Dec 03:27). Withdrawal lists 16, 17 and 18 are done (29 Dec 04:55; 335 starts). Held by S1-Acceptance: Melbourne Polytechnic 070935F and 121166E. The 22 fees for 2027 on closed courses stay until the Layer 4 outcome (COORD-S1 29 Dec 04:35 (b)). Divinity 053016J's 28,704 (90daaf42) is passed but refused by the test-page hold. No Layer 4 item for Adelaide online 7, Murdoch 6, Queensland 087882G, Queensland University of Technology 084929M until each has its own current page Australia Institute of Business and Technology's item is raised (954). UNSW 119744E is COORD-S1's.
 
 Melbourne Institute of Technology: the small-provider writer cannot take its fees (no course pages, no trimester table, whole-provider runs only). COORD-S1's yes (29 Dec 04:35): its own 2025 to 2027 fee list (e5aa2a38, 14f3e754) goes in through the fee-list route, 2027 column only, matched by GOLD2, per trimester as printed, never multiplied. Checked 29 Dec 05:24: not registered, because the live reader takes the 2025 column; it waits for `amount_by_header` (draft #2630) and a code cell with a campus note.
 
@@ -66,7 +66,9 @@ TAFE Queensland: 0101407, 109308H and 110617G show the 2026 price as 2027 (appro
 
 Griffith 011433F, 044347J and 083392C: all starts down (29 Dec 07:21); their 2027 fees wait with the 22 on closed courses; no "not offered" item for them.
 
-College starts for 2027 (COLLEGE-STARTS-2027-290.csv): the two Apex calendars were already approved on 2 Dec; their 150 rows wait for the planner rule S1-Build is sizing (release 393 §5) or for course pages that print 2027 dates. The higher education PDF marks some dates "Tentative Intake Date" by colour: look at the PDF page and say which (COORD-S1 07:01). Penfold 140 wait for a way to join a start list by title, and a fresh copy of its intake-dates page. Penfold 107473M, 111178F, 111180A "October" are down. Australian International Institute of Technology's 33 rest on 2025 dates. TAFE Queensland's price list prints 82 dated 2027 starts that are not live (TAFE-QUEENSLAND-STARTS-2027-127.csv); they wait for Intake-CentralDocumentByOwnCode. Rule B trials give 0 or 1 date at 18 Australian universities and colleges; do not repeat before #2629 is live.
+College starts for 2027 (COLLEGE-STARTS-2027-290.csv): the two Apex calendars were already approved on 2 Dec; their 150 rows wait for the planner rule S1-Build is sizing (release 393 §5) or for course pages that print 2027 dates. The higher education PDF marks some dates "Tentative Intake Date" by colour: look at the PDF page and say which (COORD-S1 07:01). Penfold 140 wait for a way to join a start list by title, and a fresh copy of its intake-dates page. Penfold 107473M, 111178F, 111180A "October" are down. Australian International Institute of Technology: seven course pages read on 29 Dec print 11 January, 8 February and 8 March 2027 (21 starts, no writer yet); 8 "December" rows wait for S1-Acceptance; 109885H, 119819B, 119820J wait for COORD-S1's yes to read again. TAFE Queensland's price list prints 82 dated 2027 starts that are not live (TAFE-QUEENSLAND-STARTS-2027-127.csv); they wait for Intake-CentralDocumentByOwnCode. Rule B trials give 0 or 1 date at 18 Australian universities and colleges; do not repeat before #2629 is live.
+
+College starts printed on the course's own page (COLLEGE-PAGES-WITH-2027-DATES-209.csv, 110 clear) wait for #2629 and COORD-S1's word on `d74.proof_provider_types`, then one intakes setting for each college.
 
 NOT-FOR-INTERNATIONAL-24.csv (23 rows; "no direct entry" is not the outcome, "not on a student visa" is) is filed for Outcome-NotForInternationalStatement; the outcome is never set by hand and never raised as "not offered" (COORD-S1 29 Dec 05:35).
 
