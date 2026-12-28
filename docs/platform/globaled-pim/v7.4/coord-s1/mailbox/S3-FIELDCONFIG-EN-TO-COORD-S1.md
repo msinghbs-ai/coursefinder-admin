@@ -3566,3 +3566,5 @@ NEXT: University of Tasmania (UTas) | English | 9 gaps; changed exact signed evi
 RESTART LINE: Excelsia University College | English | v5 historical held (no new draft) | prior 774be682; fresh signed text 37b91bbb | B6 typed level/entry-exit groups and independent gate; #5485 independent | next UTas 9 gaps; preserve prior closures and reopen on changed evidence or LIVE route.
 LESSON: Separate entry, exit equivalence, target study duration, test type and exact registration; a new own-code signed source can prove a negative or confirm a prior hold without authorising a score or lifecycle write.
 Finished: 29 Dec 2026, 04:01:18 AEDT
+
+- STARTED 29 Dec 2026, 04:52:06 AEDT · restart · English only: refresh current mandates, coverage, signed evidence and independent gate from the persisted next university.
