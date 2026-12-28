@@ -454,3 +454,8 @@ COORD-S1 release 347 §3. Exact stored page `2fb2c063-3232-45ce-99f6-06c1b6414ac
 ```
 
 Controls: 082342K, 003114K, 096400A, 079658E, 091185K. The key is not registered in live. Keep fee and start values held for this evidence. Independent caller and activation checks wait for #2629 to be live. No setting, capture or data write.
+
+
+### 28 Dec 2026, 20:42 AEDT · Nepal postgraduate conversion proof
+
+[ANU's own Nepal postgraduate page](https://study.anu.edu.au/apply/postgraduate-program-indicative-entry-requirements/nepal) uses a two-column ANU-GPA-to-local-GPA conversion table. Exact retained copy `70a4853a-9b50-4fe8-b2bf-333461ad38f5`, SHA-256 `9d64cb0506696f9264a0789bd66e00ab72104029476f28f5d8fbad4fa6815925`. Signed v3 job `58e0554b-4c4a-46ae-a236-04a28047332c` on `ab625ae58695` matches the hash and returned seven outline rows and zero proved values. A printed ANU 5.5/7.0 to local 2.5/4.0 is an equivalency. Admission needs the exact postgraduate programme's printed ANU GPA threshold first, then the corresponding ratio from this conversion table on its own 4-point scale. ANU's undergraduate indicative entry list yielded no Nepal qualification in this pass. India 22 active, Nepal 0 active. Capture, new reader jobs and candidate or catalogue writes zero.
