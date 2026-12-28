@@ -5805,3 +5805,7 @@ CLAIM 28 Dec 2026, 22:23:46 AEDT · The University of Western Australia · 2027 
 HANDED-ON 28 Dec 2026, 22:26:35 AEDT · The University of Western Australia · 120/120 signed, no starts. Exact companion leads require 2027 scope before admission.
 
 CLAIM 28 Dec 2026, 22:26:35 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · whole-university 2027 starts · S3-FieldConfig.
+
+HANDED-ON 28 Dec 2026, 22:31:07 AEDT · Flinders University · whole read finished and 080522M published. Pending exact commencement year/identity cohorts recorded.
+
+CLAIM 28 Dec 2026, 22:31:07 AEDT · Curtin University · 982fb12f-41ed-4358-9d1b-d7422b3089dd · whole-university 2027 intake starts · S3-FieldConfig.
