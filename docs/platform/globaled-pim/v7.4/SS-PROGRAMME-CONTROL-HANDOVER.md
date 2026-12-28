@@ -28,8 +28,15 @@ has expired; S1-Build alone integrates/deploys. Author lanes do not merge.
 S1-Acceptance independently owns Gate C, blind onboarding and exit verdict;
 PC monitors its proof and independently reviews other assigned cases and
 register reconciliation, without duplicating its tests or certifying its work.
-COORD directs releases and approves named general engine fixes only under
-26 Dec decision; screens, frozen API, deletion, security/privacy stay PA.
+COORD directs releases and approves named general engine fixes under
+26 Dec decision; PA 28 Dec 17:18 authorises COORD data-gap decisions in
+its own name; exact source, identity, locks, independent PASS, governed route,
+no refused action worked around. Screens, frozen API, irreversible deletion,
+security/privacy, beyond-cap spend and PA-account-only actions stay PA.
+PA 20:49–50 / R367 bulk first: whole university+field, single only locked41,
+cleanup only if no fill ready; wrong values still down; scoreboard now/last
+hour/since21 Dec, promised vs done/late, >4h unmoved owner/time. PC reviews
+owner counts, does not duplicate census/claims. COORD reconcile WS FC40.
 PA 26 Dec 22:44: COORD alone decides Layer 4/data questions by the five
 recorded rules, with evidence/reverse and its own delegated actor; route
 only after independent first-use proof, no impersonation or protected bypass.
@@ -71,15 +78,16 @@ MTCU); then printed own code, exact unique active name, then close name +
 non-contradictory code alone proves nothing; contradictory code/visa/year
 or variant refuses. A14: stated absence contradicts applicable registered
 offering; absent printed code does not. No active scheme starts at own code.
-Explicit audience denial beats intl_view=true. After step 1 LIVE:
-Identity-EveryCountry remains subject to strict proof; delegated links R336
+Explicit audience denial beats intl_view=true. R367 #2629 after112, conditional live before step1 only on Acceptance
+PASS and unchanged ACU/NIDA proofs, otherwise after same day; strict proof.
+After step1 LIVE delegated links R336
 as amended follow the newest R357–359 queue;
 R342 atomic replace/keep/accept via identity steps 1–3; no manual bind,
 step4 COORD; exit-only items 909/910 via exact independently reviewed class
 and governed decision, never archive by name alone. R344 bidirectional rollback
 and exact ACU refresh receipt equality: revised text Acceptance PASS 11:31,
 all unintended deltas stop; no switch before COORD go.
-R347–350 stand; #2629 draft until step1 LIVE and strict caller PASS.
+R347–350 stand except R367 #2629 order/conditional pre-step1 release.
 R349 both fee/start signed active-mapping refusal and positive receipt,
 separate invalid pattern/missing signed text/contradicted view reasons,
 no empty list, valid sibling; measured DB time separate from container.
@@ -98,33 +106,35 @@ B6 English → R352 incl R354§2/3 and R317(b) → 287 → 317(a) → 336 →
 R358–363: alternate current own-host clause copy only if its own signed
 printed CRICOS/unique active own code proves identity; exact-title bound only,
 normalise trailing slash, preserve used copy. B6 EN only on switched module;
-PA switch after qualification. #105,106,108–112 PA decisions pending:
-Reader-CourseKeyedTable, Capture-DirectPdf (container + setting range),
-Plan-CoursePagesOnly now PA109 (107 closed, one run, config unavailable),
-fee range108; English-ConditionalScope PA110 (two runs). No builds until named.
+PA switch after qualification. R365 names 105/106/109/110 approved (drafts after352), PA108 still held;
+112 approved immediate before step1. R366 TargetIsolation approved draft
+behind #2629, live after step1. R367 then Bond LabelledNoscriptBlock (draft,
+live after step1), 354 §1 runs2/3 →357→114/delegated→352→rest R365.
 R361 quote whole verbatim description, same-copy offsets, prefix ≤300 at last
-space; #2632 dc838174 draft rollback only, PC HOLD identity/audience/fragment
-contradiction and exact boundary/null-offset test proof. Deakin 398b42d6
-NOT ruled; exclude ruled 352 fixture, new name only via PA if needed. R359 Murdoch config
-proof fixed, v34/specimen held; no Build work. R360 UNSW fetch ended17:35; no stop/re-drive, Build read-only stall and config answer; 109 pending named PA approval, no fetch intervention. B6 use CSU4f036700; UniSQ111905B typed two-source same-code named IELTS pair review. R360/R362 reverse-direction list11 all fields on exact independent PASS,
+space; #2632 cbabea0 draft only, PC HOLD identity/audience/fragment, exact
+boundary/null-offset, and new reproduced ARIA control heading duplicated
+as plain heading importing out-of-panel text. Fix/test only changed head. Deakin 398b42d6
+NOT ruled; exclude ruled 352 fixture, COORD names any general fix if needed. R359 Murdoch config
+proof fixed, v34/specimen held; no Build work. R360 UNSW fetch ended17:35; no stop/re-drive, Build read-only stall and config answer; 109 now named, no fetch intervention. B6 use CSU4f036700; UniSQ111905B typed two-source same-code named IELTS pair review. R360/R362 reverse-direction list11 all fields on exact independent PASS,
 18 Paragon held, no course hold for still-registered reverse direction;
 list12 verify exact scope (12 starts+2 entry, not 14 starts for English Unlimited).
-R363: job417/group A stall is new S1-Acceptance condition before fee step1;
-Dispatch-PageTextBusySetBased PA112 pending name, no branch or supersede,
-no setting change; existing jobs recovery/receipts/both feeds. R362 §1/2
-read-only causality and exact requested-vs-receipt course proof, Build owns. 112780B included; 060219F fixed KEEP. 11 range scalar removals owner-reported
+R363–367 job417/group A stall condition: (112) approved/in progress,
+actual job417 success and existing UNSW/Melbourne/CQU progress, receipt and
+both feeds; no replay/supersede/settings. (116) requested-code-only approved;
+5 wrong current_course receipts stay placed until LIVE and COORD reverse. 112780B included; 060219F fixed KEEP. 11 range scalar removals owner-reported
 on PASS; PA108 replacement held, COORD clarify exact withdrawal authority. AE/EN UNSW only changed exact keys or supported B6; FC CQU existing queue. R353 use same entry_tables_v1
 container fallback, aer_container_submit_v1/D74, no old edge writer or change
 4,107 rows. R317(b) folds into grid; 317(a) country exclusion quote/ref only.
 R354 named dropped/missing gaps not full-stop; unfinished, noncurrent,
 changed, unlinked or duplicate rows stop, preserve identity qualifiers.
-PA 28 Dec 15:14/17 narrowed 17:15: approved central adapter after-fact
-review only for deployed reader rows; COORD self-read needs independent
-prior check and PA yes (CSU80, Newcastle775). R362 PA111: adapter approved
-855 with no human yes on record. Retain values pending explicit PA decision;
-S1-Acceptance 19:32 hold all NEW entry source creation/switch-on until R362§1
-answered; source/rule creation may trigger writer. No PC execution.
-No ATAR-to-band mapping: PA decision pending. Central-document
+PA111 resolved R365: actual PA17:18 yes CSU80 and delegated waiting entry;
+Newcastle775 COORD decision after independent values PASS. Both stay, prior
+manual SQL/adapter method never repeated. 114 container-only adapter +
+Layer4-DelegatedDecision entry part (real COORD actor, PASS, reverse);
+115 supersedes pending CSU94b35699 after LIVE; no hand close. Acceptance
+confirm extent of NEW entry source/switch hold, own reads wait new route.
+README A20 narrow ATAR exception: exact own printed minimum+quote and same
+university table only; no estimates, past offers, other university; size first. Central-document
 intake by own code after 287 (calendar only, conflicting terms hold).
 A15 own description after 287; generic reader fixes only; no switch before
 step1. Source correction, not withdrawal, where own signed applicable value
@@ -194,6 +204,30 @@ actual Melbourne finish time and existing next booking.
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
+
+### 28 Dec 2026 · 21:16 AEDT check · R364–367 / bulk-first correction, scheduler approval, independent #2632 HOLD
+
+**AU53 scoreboard (COORD 21:00, recorded 21:10; independently reconciled arithmetic with 21 Dec 14:57 baseline, not a live PC census).** [AU53-SCOREBOARD](coord-s1/2026-12-28/AU53-SCOREBOARD.md) / [baseline](evidence/2026-12-21-AU53-COURSE-COVERAGE-1457.md): active 11,384→11,128 (−256); all three basics 4,878→5,188 (+310; 42.9→46.6%); links 7,793→8,383 (+590; 68.5→75.3%); 2027 fees 6,556→6,456 (−100; 57.6→58.0%); dated 2027 starts 6,379→6,401 (+22; 56.0→57.5%); EN 10,288→9,873 (−415; 90.4→88.7%); entry 5,666→5,515 (−151; 49.8→49.6%); descriptions 6,285→6,129 (−156). The fee rate's increase masks a lower absolute count. Not comparable per-key retention/first fills: denominator and wrong-value corrections changed. No complete last-hour same-definition snapshot independently evidenced; do not invent it. Missing 2,745 links, 2,282 linked/no 2027 fee, 2,186 linked/no dated start; nine named universities 1,141 linked start gaps (sum independently checked); Bond 163 linked/no 2027 fee, owner sample 16/20 printed, not 163 proved. **PA 20:49–50 concern and R367 change prioritisation**: whole university + field first, single only locked41, cleanup only if no eligible fills, proven wrong still down, no cutover wait unrelated to exact proof, stalled drafts >4h owner/time. COORD hourly scoreboard now/last hour/since21 Dec, compare actual promised/done/late; PC independently reconciles, not a duplicate census or execution. Lane order per 21:10: FC UWA177/Flinders202/Curtin120 starts, FC2 RMIT113/Monash100/WS88/La Trobe87/ANU74, UniAdmit fees Notre Dame69/WS42/VU35 then links Sydney298/Adelaide253/UNSW187/Swinburne174 after step1, EN Melbourne144/UNSW219, AE central tables. **WS88 assignment overlaps FC2 20:42 declaration FC40 COORD retains WS 52 pairs**: COORD confirm exact field-specific handback and active admissions/claim before FC2 begins; do not duplicate or infer permission. Existing CQU requests remain with owner; no supersede.
+
+**Resume:** verified [#6435](https://github.com/msinghbs-ai/coursefinder-admin/pull/6435) merged 73f95eb12f14ed91548f9a467231b39b624de9db; H/O MD5 6f95cf17ca35ff1f0d233a6362ed1ac7 / cdc6debfa9e1d1c7b9528afaa3fdecbf reproduced at Admin main 6f430cbd. Prior finish 20:23:15. Mandates, handover, operating model, five mailboxes and changed owner evidence/authority/standing order read; phase/board/Gate C and other standing source docs unchanged since previous verified read. Open Admin/Pilot work checked, Pilot main unchanged 3509b391; no new PC claim or task. Existing :16 task active, this actual run started 21:16:52. 
+
+**Job417 P0 approved, now IN PROGRESS, not live.** R365(112) Dispatch-PageTextBusySetBased approved by COORD under PA26 Dec authority, ONLY this fix live before step1 until R367 conditional #2629 exception. Build 20:46 ACK and STARTED 21:14 booking (line labelled21:21) R365–367 taken; no result yet, no missed 2h milestone. Acceptance 20:38 independent 71 failures in a row since18:04; COORD20:50 14/14 last30m, last20:48:32; FC20:56 pending CQU existing child78c19e4c and request297b6258 with no run/publication receipt, both feeds old CB86 and month-only CG51/CG72. Prior measured 20-copy query3.34s vs proposed set-based712 copies96ms, estimated119s NOT a measured 711-copy baseline; retain exact set-equivalence test requirements, real deployed function/build digest, successive job417 successes, progress existing UNSW/Melbourne/CQU and full receipts/both feeds; DB durations apart from actual container runtime. No replay/setting change. R366 Dispatch-TargetIsolation approved draft, later live after step1; R367 moved behind #2629. Own target exception blocks, G2 labelled/ranged budget definition, timeout isolation flag; proof no group rollback/no target starvation or missed healthy sibling, no new cron. No actual change to settings by PC. S1-Acceptance Gate C still conditional cleared ACU/NIDA #2579 f2801d9a / manifest837120b5 / 393; 61–71 only, 72–74 held; job549 89s 20:07 not job417 benchmark. No step1 before 30 Dec quiet window/COORD go and scheduler recovery.
+
+**Highest-priority next #2629, not another draft behind cutover.** R367 supersedes R365/366 order: after112, #2629 exact 8900cef216e999a331e8c9b6f107169c42b34063 draft unchanged since14:29, stage5 strict caller test/rollback and rebase; owner COORD21:10 [scoreboard] 63 Melbourne Rule B candidate dates/57 courses all quality checks pass in rolled-back trial, live writer gate 62 held COURSE_IDENTITY_UNRESOLVED +1 INTERNATIONAL_VIEW_UNPROVED, 0 pass. 50/57 pages no CRICOS, 4 own, 3 other; existing identity matches40/50. Not 62 first fills or promised gain. Build add same 62 rolled-back fixtures and report eligible pass vs refused 2026/closed/domestic/conflict, maintain four identity steps incl exact same university and signed evidence. S1-Acceptance assigned READY PASS/HOLD and exact ACU/NIDA proof unaffected; only on PASS and unchanged protected proof may live before step1, otherwise same day after step1. Then COORD's existing qualification re-test AU then governed starts, exact retained receipts and Website/Zoho. W Australia0/Curtin0/Flinders2 trial not bulk readiness. Bond Reader-LabelledNoscriptBlock next reader draft behind #2629/TargetIsolation, live after step1; 16/20 sample not all163. R367 ask Build RESULT each unlock count plus go-live date; no invented deadline, no duplicate QA. 
+
+**New independent HOLD #2632 cbabea0cb6cb604b08b87c5836f828b5dedfa029 (draft, run2 part1).** Compare dc838174→cbabea0: 5 files, plain heading implementation, key registration no value, test K, specs. Independently executed exact fetched [op-accordion.ts](https://github.com/msinghbs-ai/coursefinder-pilot/blob/cbabea0cb6cb604b08b87c5836f828b5dedfa029/cloudflare/reader-burst/container/ops/op-accordion.ts) MD5 bdfc28340fd296dec2a364f4238aba88 and op-html.ts MD5 1cf351faa9fadd6c54bf99ab03d877c1 in local Node24.24.0, no DB. **New scope failure:** valid HTML fixture `<main><h3><button aria-controls="x">Entry requirements</button></h3><div id="x" role="region"><p>Own international clause.</p></div><p>Unrelated domestic clause.</p><h3>Later</h3><p>Other.</p></main>`. Pattern ^Entry requirements$. Key empty (off) → only matched ARIA sec0 exactly "Own international clause.", complete=true/unbacked=[]; h3 configured → matched sec0 plain heading body "Own international clause. Unrelated domestic clause." AND sec1 ARIA exact panel, complete=true/unbacked=[] (sec2 Later unmatched). The control heading is read a second time as an independent plain block, contaminating scope beyond the named panel despite valid spans. Fix S1-Build via COORD: exclude/deduplicate exact ARIA-control heading from plain enumeration (keep legitimate plain section + nested panel cases); prove no out-of-panel sibling text and one exact match, with configured/unconfigured, duplicate target and malformed/audience adversarial fixtures; preserve default output, offsets and existing AC1/G1–G4. Owner 20:29 reports 20 accordion tests and rollback run52265904994, test MD5 fb5234af3e66de329ad3fe1d8bdbde58 independently reproduced from file; no independent workflow-log proof obtained this check. Earlier s2226 writer migration unchanged; previous quote-boundary/null-offset and contradictory code/audience/fragment HOLD remains. #2633 separate QA draft, current 4e74ad38, no duplicate. R366: 11 exact typed spans await #2632 LIVE (107739A copy4f036700, 107952G Layer4 identity first), AE lane only; part2 signed /ops-v1 production dispatch absent, old aer_container_submit_v1 eaf2117b calls entry_tables_v1; no hand-run workaround. B6 stays held; no live effect from key alone, no release.
+
+**PA111 authority resolved; method remains defective, never repeat.** R364/R365 and [decision authority 17:18 / 20:46 / 20:49–50](coord-s1/2026-12-20/V743-DECISION-AUTHORITY.md) record actual PA yes to CSU80 and COORD deciding waiting entry scores under its own name; Newcastle not explicitly named but COORD took delegated decision after Acceptance17:15 values PASS. Both 80+775 stay live, events468178/468431; no new first-fill assertion. Build 20:24 independently traced two manually executed blocks as postgres in coord-s1-session; same-transaction adapter approvals rather than actual human actor, not deployed/container route. COORD explicitly acknowledges method/late documentation. R365 approves (114) AER-AdapterContainerRowsOnly + Layer4-DelegatedDecision entry part (only deployed reader container rows to adapter, own reading -> pending + actual COORD-S1 delegated actor/evidence/PASS/reverse, no impersonation or hand SQL); (115) EntryMatrix-SupersedePendingOnReRecord (older CSU94b35699 remains pending until LIVE, no manual close); (116) StaleTwin-RequestedCodeOnly. Acceptance20:38 requires exact both blocks rolled back ending pending and no live row. Owner S1-Acceptance confirm extent of 19:32 NEW source/switch-on hold now causal answer and PA yes recorded; no inference of lift, COORD own readings wait new delegated route. R365 also approves 105 Reader-CourseKeyedTable,106 Capture-DirectPdf,109 Plan-CoursePagesOnly,110 English-ConditionalScope (drafts after352) and Entry-CourseOwnAtar (size first, README A20 narrow exception: own printed minimum rank/quote + same university's own table, no past offers/estimate/other university; exact Flinders578c3850/UWA5f19b4cb fixtures, no general ATAR conversion). PA108 fee range remains held. R364 five mismatched current_course receipts466678/79/80,466966,468758 of248 since26 Dec; requested holds themselves correct per owner, not erroneous lifecycle changes. Keep five as placed; COORD repairs once116 LIVE via existing reverse with exact requested code, unique active same provider, real printed code, refused on missing/ambiguous; independent receipt names and both consumer proof. Seven-digit label-list issue separate, not cause; no repeated hold/scan.
+
+**Correction reconciliation — independent vs owner.** Acceptance20:38(6) after-action PASS 178 list11 inactive receipts468839–469016 + three list8 suspended with newer active469017–19; now 724+178=902 independently post-PASS inactive values and75+3=78 lifecycle confirmations, not first fills; 45 golden fee holds (Murdoch110546F still refused), 18 Paragon untouched. Acceptance admits earlier27 status-only review missed wrong replacement468758; retain five correction hold. List12 independent all38 source PASS (29 starts/7 entry/2EN, English Unlimited14 rows=12starts+2entry), COORD confirmed scope; UniAdmit20:52 reports all38 down 469033–469070, all10 courses active/no starts both feeds, VU IELTS survives. After-action independent receipt/field/consumer review still pending; do not add to independent902 total. Exact EN owner reconciliation 469033/34 row IDs match 103254K signed d361a319; PTE/TOEFL removed, IELTS6.5/all6 retained but wrong Sydney e7dd2fc7 source; 173/208 scored unchanged; correct own-source binding/receipt and B6 typed proof, no transfer to 103277C. AE Monash five list12 exact withdrawn keys, four active courses now blank (116953J/116957E/116958D/116962H), 196→200 broad gaps, strict242; AU53 broad gaps5613→5617, not lane write. 116957E wrong-code link owner correction; no duplicate. Both are canonical owner corroboration, not all-field independent consumer proof. Victoria two-date 103254K PA20:46 relayed YES, UniAdmit20:52 refused as not direct in own chat, no workaround; exact hidden pair24b54e1f/59d5a8e5 still unwritten; owner direct permission check + receipt/both feeds only. PA113 removed from COORD list but operational refusal remains.
+
+**One independent link replacement accepted, two still owner-only; CQU binding-only separate.** Acceptance20:38 Deakin006262G link PASS exact 85d1bdfc/468826/468828, old link inactive Arts006239F retained; prior owner both-feed proof retained, no first fill. Identified wrong 2026 Arts A$40,000 row1c25836d still visible both feeds, own exact 2027 A$46,600 signed152876b6 current build; FC queued qualification, new fee not live, count45 golden holds unchanged absent exact enumeration; specimen075456C 1ebbeec5 historical A$41,000 newer419253b8, current-build signed result missing; review after recovery, no bypass. CQU069478C/069479B receipts468834/35 owner-only, CB86 binding469025 still queue no publish. CV87 088552G PASS candidate (2024 exit-only), CL44 097512G NOT PASS old 2023; FC20:56 public exact 2026 own code closes admissions/no2027 intl; no signed current copy or complete registered offering index, not a decision or withdrawal; preserve A$35,760 2026 and active CRICOS, no archive; FC/COORD existing route after proof. 
+
+**New exact AE blocker and source limits.** VU Sydney/Brisbane 02475D separate from 00124K: owner decision198/signed6970a6dc/031c51db, six inactive single printed long qualification spans (CBSE/ISC India 65/60; Nepal HSC XI–XII 65/60; lengths94/103/93 over adapter90), eight exact resolver checks bachelor/diploma keep State Board and Nepal proficiency/GPAs. COORD/S1-Build size scoped exact alias with original quote/footnotes and qualification distinction; independent 6 positive + joined-label negatives, don't relax global90 or infer country; 85 retained/14 held, 28 courses/8 broad gaps. ANU own 70a4853a signed58e0554b 7 conversion rows/0 proved programme values, requires actual programme ANU GPA threshold then same scale; UQ79a39303 lacks Nepal column, no equivalence inferred. UNSW changed exact keys f470118a/d97cd9b1 44 newly signed old-copy reads, six strict/three broad gaps, four compound prerequisite leads and two audience/source holds, current Dec selected pins corroborate; 610 active owner AE vs 607 COORD gap_closure snapshots not comparable; no new rule, admission, IADP cap as score, or replay. Maintain rule539/44 AISSCE/Nepal absent centrally; no second source. Deakin NOT ruled conclusively excluded from352; no new engine scope. EN 11,128/9,873/1,255 unchanged, 52 OFF; AE no switched active module pointers; no new source or switch. 0 independently verified retained first fills this hour.
+
+**Next existing 22:16 AEDT:** Build (112) first actual deployment and succeeding job417 + CQU exact queues, then #2629 READY and acceptance of 62+1 exact tests and ACU/NIDA unchanged; read release367 RESULT unlock/date; #2632 local scope HOLD only re-check changed head, not prior static repeat. COORD confirm WS field claim, new entry-source hold extent, scope of owner aliases; S1-Acceptance after-check38, two CQU link receipts and actual published consumers, VU still requires direct permitted route. Bulk scoreboard comparable prior-hour actual not estimated. Preserve all other existing holds UNTETHER/G1–G4/D82/typed/consumer, #3831/#3832 14+1 historical #3836, AU53-36/#3840 Sydney132/23, UNSW00098G acknowledged, no new relay, 18,453 parked until #2271 and fingerprint fix deployed/stable. No SQL, new jobs/captures/spend, setting, production/register write, replay, Pilot release, new chat/agent/schedule.
+
+Signed: SS-Programme-Control
 
 ### 28 Dec 2026 · 20:16 AEDT check · R362–363 / group A P0, entry authority and correction reconciliation
 
