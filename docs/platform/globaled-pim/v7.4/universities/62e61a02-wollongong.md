@@ -682,3 +682,6 @@ Hash-matched current jobs `c6a725be` and `19878f68` ran on 0100309, 0100315, 010
 - 099636A | b5116059-24fb-4343-9dd6-834323c0b419 | withdrawn | retained source f464f118-180c-4aa6-9690-cde1ef6f38f6 | own registration evidence required, B6
 - 099678B | a7f182d6-f9ee-472e-ae77-3ec1f21df17f | withdrawn | retained source 42dfd5f1-60d8-4a19-858b-529d5e5dba54 | own registration evidence required, B6
 - 102894H | c25c7051-cb23-4ba8-ab07-d2a6d62b7bb7 | withdrawn | retained source 9fd5371d-8806-4e20-b90e-83a994bfa0b0 | own registration evidence required, B6
+
+### 28 Dec 2026, 20:05:52 AEDT · EN admitted-row withdrawal readback
+241/249 scored (was 242), 8 gaps (was 7), module off. Exact 117155J course 84e1a76e-ff0e-4156-bc11-b309ca11a393 active, zero scored after governed receipt 468847, row 6e85a687-9a09-4a71-9e9a-66bca0c0a528 withdrawn, old other-code source 0446f0db-3fbd-4fc3-aee5-8278b3ead715. S1-Acceptance PASS 19:32(5), COORD 18:27/19:30 release 281 §3; do not transfer 6.5/all6. Own current registration source + B6 required. Earlier seven reasons preserved; no lane mutation or consumer retest. Receipt reconciliation 6b60b59fbf1c84285c99d640783393916a1ca5d4.
