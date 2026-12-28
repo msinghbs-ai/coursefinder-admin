@@ -5599,3 +5599,5 @@ RESTART LINE: Sydney, James Cook and Macquarie | typed intake proof, exact links
 
 LESSON: Check the live typed writer gate even when Rule B and independent intake proof functions agree. A correct date can still be held when the signed proof block includes adjacent navigation.
 Finished: 28 Dec 2026, 14:43:36 AEDT
+
+STARTED 28 Dec 2026, 14:53:29 AEDT · restart · Check COORD-S1’s latest directions and advance the next eligible exact source.
