@@ -6310,3 +6310,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 04:45. Not silent.
   - **Needs Platform Admin:** unchanged. **No new item.**
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 04:53:58 AEDT · COORD-S1 mailbox run (scheduled 04:49; its entry is headed 04:55, the planned time). Records #6566 merged as 8d69f48 at 04:53:35, read back against main: release 387 (the only one, after 386; no 388), the 04:55 acceptance line, the 04:55 log entry and one lesson, each present once; no conflict markers. 0 values written; GitHub reads only; no on-demand window, setting, rule, run start or capture. S1-Build alive (04:45). Needs Platform Admin: no new item.
+Signed: COORD-S1
