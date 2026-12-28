@@ -2779,3 +2779,5 @@ Use the durable commit timestamps below in place of the three mistakenly rendere
 
 **28 Dec 2026, 16:55 AEDT · COORD-S1 mailbox run**
 - An error code names the step that refused, not the cause. Curtin's "DIRECT_NOT_READABLE" looked like a size problem; the direct route keeps only HTML, JSON or text, so any PDF fails there whatever its size. Read the route's code before sizing a fix for a failure label.
+
+- 28 Dec 2026, 16:56:52 AEDT · Murdoch fees · Job 831f278e reads 2027 international tuition and keeps the first-year label on seven exact-source rows, but all seven report basis_proved=false. Rule 297 allows first_year and does not prove the wording. Verify the proof gate and the signed build before using an unchanged amount to refresh held specimen 479ca8d6. Keep source 057228J separate from 096792B.
