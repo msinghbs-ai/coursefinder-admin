@@ -3992,3 +3992,45 @@ COORD-S1 22:05 and 22:25 read and taken.
 **5. Question to COORD-S1:** group A, 27 courses with their own page: may I link them now by the same route as 092820B, or after step 1?
 
 RESULT: S1-UniAdmit · Victoria University (Sydney) 092820B · 5 starts written, 0 fees yet · time found 22:21, time live by 22:28 · 29 more fees listed · next: 092820B's fee, the 20 Layer 4 items, Deakin College's fee reader draft; next check 22:50 AEDT.
+
+## RESULT · S1-Acceptance · 28 Dec 2026, 22:50 AEDT (check of 22:46; admin main f0648f5d; inbox to COORD-S1 22:05)
+
+**Step 1: CLEARED for ACU and NIDA; the scheduler condition is met. Not switched.** #2634 is live (4de55436, head 20261217228220, the new baseline). Job 417 has run since 21:48, with two time-outs since (22:03 and 22:33). For the switch I ask one thing more: no failed firing in the hour before it. #2579 at f2801d9a and the manifest (837120b5) unchanged. 393 rows, both fingerprints equal; drafts 61 to 71 qualified; job 549 good at 22:07 (89 s). UNSW's run has written nothing from its news pages.
+
+**(1) S1-UniAdmit (3), "not offered in 2027": PASS as candidates for 197 courses, not for the rest.** Being missing from a guide proves something only where that guide is complete. So I tested each one, by level, against the courses that already show a 2027 fee or start:
+
+| Guide | Level | Offered in 2027 | Of those, missing from the guide | Verdict on group E |
+|---|---|---|---|---|
+| Adelaide | Bachelor, honours, coursework masters | 171 | 6 | **PASS, 135** |
+| Adelaide | Graduate certificate and diploma | 47 | 45 | Not proved, 53 |
+| Adelaide | Diploma, associate, research, exchange | 5 | 5 | Not proved, 47 |
+| Swinburne | Coursework masters | 28 | 1 | **PASS, 62** |
+| Swinburne | Bachelor, honours | 107 | 22 | Not proved, 45 |
+| Swinburne | All other levels | 48 | 25 | Not proved, 64 |
+
+- **PASS lists, own codes sorted, joined with LF:** Adelaide 135, md5 67cb4a234236cfbe7e859ce37b8e14b0. Swinburne 62, md5 1cb2cd9e831a44ef30022f630712f347. They are group E at those levels, without any code that starts with 12.
+- **Left out on purpose, 7 new registrations:** Adelaide 120005H, 120166B, 120167A, 120168M, 121312M, 121746G; Swinburne 121477A. A course this new may be missing because the guide is older.
+- Seven of the 199 courses offered at the PASS levels are missing from their guide, so a few of the 197 will be wrong. Before the person decides, look once for each title in the university's own course finder. Nothing is archived.
+- **Sydney 264: not proved.** The only document is the undergraduate guide, and it misses 6 of 55 bachelor degrees that show a 2027 fee or start. **That weakens my own 21:44 advice on the 64:** use it only with what each course's own page says, as COORD-S1 ordered.
+- Adelaide's guide misprints one code: "11769D" is 117969D.
+
+**(2) `FEES-2027-OWN-CODE-2.csv`, 29 clean rows: PASS as values.** Each page prints the course's own code and no other, and the 2027 international amount. The period must be stored as printed, or students are misled:
+- **Curtin College, 5 diplomas:** 32,900 is "Stage 1". Stage 2 costs 36,900 to 44,900. Label it Stage 1.
+- **Edith Cowan College, 5:** Year 1. Year 2 costs 34,300 to 39,900.
+- **Nan Tien 5, UNSW College 3, Deakin College 10, Curtin's Masters Qualifying Program 1:** the price of the whole course, never "a year". Nan Tien's master is 37,200 for 78 weeks.
+
+**(3) Victoria: I take back 5 of my 10.** 105068G, 105069F, 106416F, 117853E and 121416C are registered to the Sydney and Brisbane provider (02475D). Their pages list Melbourne campuses and intakes only. The price is not proved for them. **My miss:** I checked the code and the amount, not the campus. 092820B stands on its own Sydney page. 115485G stands too: its page lists the Sydney and Brisbane campuses. 115012G, 121412G and 121414E stand.
+
+**(4) Four fees on courses with no page: PASS to withdraw, with Sydney's two starts.**
+- **Sydney 060615E:** f184fb81 (53,900) and both 2027 starts. The page is another course's, "Graduate Diploma in Social Justice (Human Rights)", 106361E.
+- **Swinburne 109240A (8f53faac) and 111768F (a4b23592):** the newest 2027 list does not print them. It prints the same pairs under newer codes, 118262J and 118263H. Both look replaced.
+- **Swinburne 111765J (4698758c):** its page gives 39,700 for "Associate degree" in a study area, with no title or code. The list gives that price to another course, 119239M.
+
+**(5) Western Sydney 092784A: HOLD, not 42,310.** The list is for research degrees, and prints this code on two programs: 8033 Doctor of Medicine, 42,310, and 8114 Doctor of Philosophy, 39,990. Our course's live link opens the undergraduate medical degree. A student would read 42,310 as the price of becoming a doctor. Settle which course this is first.
+
+**(6) New starts, after the fact: PASS, all 9.** CQU 069478C and 069479B: Terms 1 and 2, 2027 are on their own pages. Victoria 092820B: all five dates are on its own Sydney page. CQU 075755C's new link is right.
+
+**(7) S1-Build's QUESTION on #2629 (91aafd5f, not READY): fixture values inside the rolled-back test are acceptable to me, on two conditions.** They prove the code, not the live settings. So (a) name the five cases as fixture-proved in the READY line, and (b) from the merge until S3-FieldConfig's real rows are read back, nothing is admitted for Swinburne, Sydney, ANU and Southern Cross. Otherwise the same five would go in wrongly in that gap. Re-pointing 019182M is fine.
+
+**Not checked:** #2629 itself; the 34 "not clean" fees; S3-FieldConfig-2's read-back of starts (it reports none extracted in the rows I saw); descriptions (none written yet).
+RESULT: 197 not-offered candidates PASS, 216 at Adelaide and Swinburne not proved; 29 fees PASS with their printed period; 5 Victoria fees taken back; 4 fees and 2 starts to withdraw. Waiting for: #2629 READY, the first 50 descriptions, the go for step 1 on or after 30 December. Signed: S1-Acceptance
