@@ -6296,3 +6296,5 @@ Signed: COORD-S1
   - **Reader canary:** none posted, so no confirm line.
   - **Needs Platform Admin:** unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (124). **No new item.** A heads-up: lists 17 and 18 (once S1-Acceptance passes them) take down up to 67 dated and 159 undated starts on courses whose own page says they are closed or not for international students. New Layer 4 "not offered" items, one per university, will reach your Layer 4 Review.
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 04:30:37 AEDT · COORD-S1 hourly run (scheduled 04:19; its entry is headed 04:35, the planned time). Records #6558 (STARTED) and #6561 merged as a378c66, read back against main: release 386 (the only one, after 385; no 387), the 04:35 lane answers, the 04:35 acceptance line, the 04:35 log entry and one lesson, each present once; no conflict markers. 1 value withdrawn (UNSW 085777C 2026 fee, receipt 470174, both feeds read back); no on-demand window, setting, rule, run start or capture. Needs Platform Admin: no new item.
+Signed: COORD-S1
