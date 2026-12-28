@@ -2697,3 +2697,5 @@ CLOSED 28 Dec 2026, 12:51:51 AEDT · Monash · English · gain 0 · 28 Dec 2026,
 CLAIM 28 Dec 2026, 12:51:55 AEDT · Alphacrucis · cb666a5e-3874-45b9-9e77-588cd9f750ab · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
 
 CLOSED 28 Dec 2026, 12:52:05 AEDT · Alphacrucis · English · gain 0 · 28 Dec 2026, 12:51:55 AEDT · EN decision readback: 73/87 scored, 14 gaps. S1-Acceptance 12:40 PASS exact withdrawals 108339J 11daf4f5 and 116462F efea48a1; both active on readback, pending S1-UniAdmit. No change to 089241C P0, no copied sibling. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission. · Alphacrucis 2027 L12; Field Configuration AU53 H41 native readback; record 422f0230.
+
+CLAIM 28 Dec 2026, 12:52:08 AEDT · Tasmania · 719403bc-6957-4d21-af69-2b3b102df578 · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
