@@ -788,3 +788,5 @@ S1-Acceptance 20:38 (3) PASS, OTHER-CODES-PAGE-12.csv md5 de26374585277139219411
 | 118572F | 8891bef6-231f-4ba0-b49b-7bd15fc7c20c | 78d7e6e8-ff7b-48e4-a72c-15f5b0c0907e | abf5d952950d4260f8844861fbb55a8990a5a5bfe269d0c3f274074055ec158f | f75bbf0c-3bda-4202-81a2-441626090803 | 70298207b601b878527b7d2e2cde3ba75f7a60e0803c036694eee2bbef8e4fe3 | unchanged control O6 all5.5 | block; 6 {"reading":5.5,"writing":5.5,"speaking":5.5,"listening":5.5} | 811f929b-b5bf-411e-ac57-18af4b8aaa0d |
 
 COORD handover: v38 draft is current comparison-ready, not a new C6 version; 042907J is a retained conflicting mixed-band requirement and remains held; 103254K needs typed own-source re-read + governed shared-code binding/source correction (not an IELTS change). No admission request or receipts. B6 pending. Sheet readback follows.
+
+Sheet 28 Dec 2026, 23:01:48 AEDT: Victoria University 2027 L12 and Field Configuration AU53 H14 appended; exact values, target metadata (WRAP) and adjacent cells verified unchanged; sheet visual not inspected. Lesson included and appended to Lessons.
