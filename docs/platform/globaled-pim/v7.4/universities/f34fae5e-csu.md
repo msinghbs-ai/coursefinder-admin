@@ -185,3 +185,7 @@ Fresh job references 24 reads for 22 unique missing keys; 24 active gaps not rep
 ### FC-168 · 28 Dec 2026, 11:36:12 AEDT · overview reader disposition
 
 Five hash-matched signed copies in `46249d8d` and `2d117975`. 001257M, 007607A and 0101014 return not_course_page before heading selection, 0101018 has an own section, and 0101020 returns metadata only. Investigate the exact page-type guard input for the three and wait for S4-DESC's additional cases. No selector or admission. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743152&range=A354).
+
+### FC-172 · 28 Dec 2026, 12:29:50 AEDT · course-page guard and main scope
+
+No existing key changes the guard input to the title alone. The implementation checks title, H1 and the first 600 characters of prepared text. Stored signed text shows generic Find a course navigation in the five tested pages despite course-specific titles. With `description.html_scope=main` the existing guard stayed on and current hash-matched job `56592080-a718-4623-b578-b6662c421f7d` moved all five past `not_course_page`: 001257M, 007607A, 012006F yielded sections, 012005G too_short, 0101014 no_section. Confirm exact course scope and full proof before drafting; no setting or admission. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743152&range=A355).
