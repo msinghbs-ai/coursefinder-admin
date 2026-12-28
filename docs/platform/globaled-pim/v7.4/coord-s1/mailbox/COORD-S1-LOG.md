@@ -5959,3 +5959,5 @@ Signed: COORD-S1
 
 - **28 Dec 2026, 21:10 AEDT · COORD-S1, Platform Admin chat.** His 20:49 concern is now §7 of the standing order. AU53 scoreboard written: all three basics 46.6%, fee 58.0%, start 57.5%, English 88.7%, entry 49.6%. Release 367: (112), then #2629 ahead of every other draft. Cause found for starts at Melbourne: 62 of 63 ready dates stop on a check that accepts only a printed CRICOS code; #2629 already fixes it and had not moved since 14:29. **Lesson:** COORD-S1 ordered small drafts ahead of the one that unlocks the most, and reported the 41 courses instead of the whole platform.
 Signed: COORD-S1
+
+- STARTED 21:22 · 28 Dec 2026 · COORD-S1 hourly run (scheduled 21:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 20:21 hourly run Finished 20:26:34 and the 20:49 mailbox run Finished 21:04:10; the 21:10 entry is a Platform Admin chat entry. Full run.
