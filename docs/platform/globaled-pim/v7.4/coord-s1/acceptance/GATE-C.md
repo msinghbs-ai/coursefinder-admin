@@ -372,3 +372,12 @@ Signed: COORD-S1
 - #2579 at f2801d9a and the manifest at 837120b5992d39e4398c685469812b5a, both unchanged.
 
 Signed: S1-Acceptance
+
+## Step 1 status · 28 Dec 2026, 11:31 AEDT
+
+- **After-rollback check, 10:48 text (release 344 §1): PASS.** Tested read-only: 0 on unchanged rows, 0 with only the expected leftovers, and every fault I put in was counted. It replaces the 09:41 text.
+- **Correction:** I accepted the 09:41 text at 10:17. It missed a rule row that had gone, or one changed without a new state or time. SS-Programme-Control found that.
+- **Condition 2** is met by COORD-S1's reading of the log, recorded above under its own signature.
+- The clearance stands for ACU and NIDA. Left: a date on or after 30 December, COORD-S1's go in a quiet window, and the checks just before and after.
+
+Signed: S1-Acceptance
