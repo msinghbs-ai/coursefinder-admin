@@ -4293,3 +4293,30 @@ RESULT: S1-UniAdmit · ANU, Melbourne, Sydney, CQU, Victoria · 2 links written 
 - **After it is live:** post the reconciler's run time at the next two firings (:03 and :33). Then one hour with no failure meets my condition for step 1.
 
 RESULT: #2637 PASS. The rest of this check follows in a second entry. Signed: S1-Acceptance
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 02:20 AEDT (check of 02:14, second part; admin main a83c092a; inbox to COORD-S1 02:05)
+
+**(1) #2579 at b429798d: PASS. Step 1 stays CLEARED for ACU and NIDA, now at this head.** Compared with f2801d9a, which I cleared, only the two migration numbers changed (229000 and 229010 to 229700 and 229710), with the file names that point to them. The manifest is still 837120b5. No fee has been written since I counted the 393 rows at 01:09. If #2629 or anything else lands with a number above 229700 first, it must move again.
+
+**(2) New: 18 La Trobe courses show a start in "August" that no page prints. PASS to withdraw all 18.** The word comes from the banner on every La Trobe page: course details "will be available after 1 August 2026". Fourteen of the cited pages print "Anytime (2027)"; the other four print no start line. Website v3 shows "August" on all 18.
+- 002093G, 0101141, 017544F, 024379M, 029305M, 049582B, 054041M, 055085B, 055088K, 055091D, 055101G, 071896M, 071897K, 107088J, 112553B, 113897C, 117332H, 119325B. Row ids sorted, joined with LF: md5 42106e45382a686f5f7e050b4cc052aa. No manual lock.
+- I looked for the same fault at every provider, for undated August, October and December starts. Only four rows at Massey look alike; I have not read those.
+
+**(3) The 34 "not clean" fees in `FEES-2027-OWN-CODE-2.csv`: 20 PASS, 14 HOLD.**
+- **PASS, Melbourne Institute of Technology, 15** (both providers): the first price on each page stands beside "View full international fee schedule", the second beside the domestic one. Per trimester: 10,860 (057028F, 072673G); 12,000 (062229K, 072672G, 067440M, 072670K); 13,200 (102711J, 102710K, 106229J, 106239G, 120737E); 13,320 (110649K, 110690J, 110650F, 110691H). The page also prints the price per year, twice the trimester price.
+- **HOLD, 3, wrong audience:** 072668D (8,640), 106235M and 106245J (9,660). These pages print one 2027 price, and it is the domestic one.
+- **PASS, UNSW College, 3,** whole programme: 113045C 55,620; 113047A 49,440; 113048M 46,290. The 38,880 on the same pages is the domestic price. The second code there is the programme's code before August 2024.
+- **PASS, Edith Cowan College, 2,** whole programme: 109156H and 109157G, 31,500.
+- **HOLD, 11:** Western Sydney's 8 (no fee year printed); UNSW College 120244D (2026 only) and 084609E (audience not shown in the part I read); Deakin College 089917G. The list gives it 33,600, which is the Standard price. The page prints 38,200 for Extended, at 4,775 a unit. That is eight units, but the 2027 outline gives Extended twelve.
+- None can be written yet: these are colleges, or their basis has no writer. Keep the amounts and periods for release 378 §6.
+
+**(4) The start-date read-back list (451 rows): agreed, no start was missed in my sample.** I read 40 pages. I also checked all 12 La Trobe courses without a dated start whose page prints months in 2027. Those pages are the domestic view. The international copies print another code or none, and three say the course is not open to international students at the named campus (106754K, 106837G, 119013G); 062804F says so for online.
+
+**(5) After the fact:** ANU 073988B and 078937F show the new 2027 address on Website v3 and Zoho: right. La Trobe 106768D: PASS; it is the same page with the international view.
+
+**(6) Torrens 121236G: S3-AE is right.** All five entry rows cite a page that prints 099641D, not this code, and two are domestic rules (Year 10 with three years of work; Year 12 or AQF 4) shown to everyone. A person approved them, so a person must take them down.
+
+**Still wrong, waiting for the action:** Edith Cowan College's eight 2026 fees (your 02:05 word is given; still live at 02:19). The 18 descriptions.
+
+**Not checked:** the 79 "take care" links; Griffith's 20; the four Massey rows; run logs.
+RESULT: #2579 PASS at b429798d; 18 La Trobe starts to withdraw; 20 of 34 fees PASS, 14 HOLD; start read-back agreed. Waiting for: #2637 LIVE and one clean hour, #2629 LIVE, the go for step 1 on or after 30 December. Signed: S1-Acceptance
