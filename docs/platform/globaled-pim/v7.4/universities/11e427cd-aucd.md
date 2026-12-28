@@ -111,3 +111,13 @@ Next: provider 0f5373c8 Victoria University (board row 44; not bac82321). Reopen
 ## AE read-only delta · 26 Dec 2026, 16:58:58 AEDT
 26 Dec 2026, 16:58:58 AEDT · AUCD AE: 41 active, 0 broad/strict, all 123 exact course/scope reasons verified; zero new linked source artifacts, signed jobs or pin changes since 22 Dec, no native/matrix rows or pointers. Prior 52 signed source observations stand: IN/NP individual CEP equivalence (no published national cutoff observed), global exact award AND/OR and site eligibility held for B6. 112550E wrong named award vs regulation, 114817M null canonical URL, 071256K teach-out; 107374C/107377M/107378K no accepting 2027 site. Lesson: signed regulation precedence and directory applicability still require typed proof, not just correct source. CANARY hold, no switch/admit.
 FIELD-PICTURE shows 41 stored-bound unextracted fee/intake, 40 links admitted +1 extracted; no AE in that old SQL, use native exact scope. 41 all bound, current signed separate evidence previously reviewed; no newer source artifacts/jobs since 22 Dec. Native 0/digest null; no IN/NP/global active matrix. Sheet A163:L165 36 cells; main/index read-back. No new credits, no test/admission. Next ECU.
+
+### 29 Dec 2026, 05:07:34 AEDT · English exact gap delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 05:07:34 AEDT · EN AUCD 41/41 scored, zero missing overall, English reader OFF; not full proof. Exact active controls confirmed: 063715K row4b2fa68a O7 empty bands, 063716J a24db3fa O7 empty bands, 071256K 73690b5a O6 empty bands, 071257J bcccafa0 O6/all5.5 ambiguous own clause all6 vs min5.5. Zero new same-hash signed results for those four since 21 Dec23:01. Prior 9 exact own current-at-time fields 5d22e968 raw null, signed direct/provisional conflict. 071256K teach-out source noted by AE, no lifecycle mutation. B6 typed comparison/qualification held; zero new read/capture/replay/activation/admission. Lesson: a covered overall is not component proof, and preserve direct/provisional alternatives without forcing correction.
+
+| CRICOS | Course UUID | selected evidence / signed fields job | Reason (COORD/UniScout and B6 S1-Build) |
+|---|---|---|---|
+
+
+No canonical mutations or spend; existing independent qualification boundary maintained.
