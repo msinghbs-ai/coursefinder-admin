@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 28 Dec 2026, 22:59 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 00:24 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -12,7 +12,6 @@ Kept by S1-UniAdmit. Current as of 28 Dec 2026, 22:59 AEDT. The lane order given
 
 ## Waiting on the Platform Admin (asked; do not ask again every check)
 
-- Victoria 103254K: 15 February and 26 July 2027 (hidden pair 24b54e1f, 59d5a8e5; own page d361a319). Passed and ordered; run only on his own yes in the lane's chat, one course, usual guards.
 - New Zealand 72 fees (receipts 465662 to 465733): stay down unless he writes otherwise.
 
 ## Never touch
@@ -23,7 +22,7 @@ Kept by S1-UniAdmit. Current as of 28 Dec 2026, 22:59 AEDT. The lane order given
 
 ## Done, never again (receipts)
 
-- 465900 to 466132, 466226 to 466413, 466418 to 466635, 466649 to 466669, 466707 to 466771, 466819 to 466948, between 468203 and 468430, 468783 to 468812, 468839 to 469016, 469033 to 469070, 469238 to 469243: withdrawals. The 967 long-course fees, Federation's 13, La Trobe (closed), Australian undated duplicates.
+- 465900 to 466132, 466226 to 466413, 466418 to 466635, 466649 to 466669, 466707 to 466771, 466819 to 466948, between 468203 and 468430, 468783 to 468812, 468839 to 469016, 469033 to 469070, 469238 to 469243, 469332 to 469334: withdrawals. The 967 long-course fees, Federation's 13, La Trobe (closed), Australian undated duplicates.
 - Replaced courses held: 466190 to 466202, 466636 to 466647, 466674 to 466687, 466966 to 467008, 468740 to 468766, 468813 to 468816, 468818, 469017 to 469019. The wrong replacement names in 466966 (0100343) and 468758 (107326M) are COORD-S1's to correct after (116).
 - Layer 4 items 909, 910 and 911 to 931 raised. Hidden-start swap for the 151 finished. 24 closed scholarships taken off by COORD-S1.
 
@@ -50,13 +49,13 @@ Griffith 417c7a31, 8da0ff54, 13e31675, b59aaca2, 93bbffad, 9e07ef57; Macquarie 4
 
 Deakin College fees v2 and Edith Cowan College fees v1: ready. Nan Tien v3 (3 of 5 passed fees) and UNSW College v2 (none): wait for the `year_not_associated` answer from S1-Build; Nan Tien v1 and v2 superseded. UNSW College v1: wrong, never qualify. Curtin College: waits for a "Stage 1" period.
 
-Withdrawal list 14 (Nan Tien 072350D, 0100335, 082515E) waits for S1-Acceptance's PASS.
+Withdrawal list 14 (Nan Tien) is done. Deakin College v2 and Edith Cowan College v1 have S1-Acceptance's PASS; COORD-S1 is asked who makes the formal qualify call. Then: 8 Edith Cowan College rows shown under 2026; Deakin College 089916J needs its own row.
 
-The 134 link items: split into 55 clean and 79 take care (2026-12-28/LINK-ITEMS-134-CLEAN-OR-TAKE-CARE.csv); the Platform Admin decides, item (117). 16 of the 55 propose another address than the right page. 23 Griffith pages have no international copy: capture only on COORD-S1's word.
+The 134 link items: split into 55 clean and 79 take care (2026-12-28/LINK-ITEMS-134-CLEAN-OR-TAKE-CARE.csv); COORD-S1 decides through the delegated links route (release 374 §4): the 55 are accepted, to be recorded when it is live. 16 of the 55 propose another address than the right page. Griffith's 23 without an international copy: never capture again, the site always answers with its domestic view; the plain address passes (2026-12-29/GRIFFITH-23-PLAIN-ADDRESS.csv), COORD-S1 is asked.
 
 Victoria fees v25: COORD-S1 said yes at 23:35; after S1-Acceptance's PASS, S3-FieldConfig switches it on, then I run Admit now `fees` for Victoria.
 
-The 197 "not offered" candidates: looked up on 28 Dec in both course lists (NOT-OFFERED-197-COURSE-LIST-LOOKUP.csv); no exact title listed; wait for COORD-S1 on who raises them.
+The 197 "not offered" candidates: looked up on 28 Dec in both course lists (NOT-OFFERED-197-COURSE-LIST-LOOKUP.csv); no exact title listed. COORD-S1 wants them raised, but no route takes a named list (asked 29 Dec).
 
 ## Source moves only (the value is right)
 
