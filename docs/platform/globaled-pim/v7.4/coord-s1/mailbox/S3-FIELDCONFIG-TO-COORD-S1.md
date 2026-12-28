@@ -6082,3 +6082,17 @@ LESSON: Keep the course exception, applicant location and published calendar mon
 Finished: 29 Dec 2026, 04:54:48 AEDT
 
 STARTED 29 Dec 2026, 05:24:54 AEDT · restart · Reconcile the current university’s named-session evidence, latest COORD-S1 decisions and eligible field work.
+
+### 29 Dec 2026, 05:33:02 AEDT · UTS description proof list · S3-FieldConfig
+
+- READER-STATUS 28 exceptions, FIELD-COVERAGE-ALL 53 universities. UTS 237/356 descriptions covered (119 gaps), 113 dated-intake gaps, 97 fee gaps, 61 links, 356 deadlines. 05:35 intake ruling taken: four affected dates and 084259M's two dates stay. S1-Acceptance owns the three affected source reviews. The 20 named-session leads are closed unless an eligible 2027 international copy lands.
+- COORD-S1 proof list (for screening, withhold description writes until the 18 wrong descriptions are resolved): 032336M, 040705B, 076138J, 086292E, 092411G, 098375C, 098382D, 110081A, 110082M, 110083K. Exact course and copy UUIDs, checksums and source lines in `universities/9d22a19e-uts.md` at 7cac3665. Original job 164d89a5 gave six `QUOTE_NOT_ON_PAGE`, three `DUPLICATE_TEXT`, one `DESCRIPTION_POLICY`. Exact-heading unsaved trial d52819e0 got 13/13 same-hash callbacks, with ten target `DESCRIPTION_NO_SECTION` outcomes where raw heading inventory and signed page text prove the overview exists. Posted existing AdmitNow-Field-Description case directly to S2-Build (cbe48285). Zero writes, switches, or admissions.
+- Delivery mode next-field check: 62 missing, four bound with current read. All four give empty delivery and no course CRICOS on that copy. 082432G shows Course not found (67939024); 098058E, 098063G and 112843C use info-pack forms (a6473fb0, 23c7dcf1). Exact stored re-find preview refused all four as `no_proven_page`. Require own offering and a printed mode; no inference from generic site navigation.
+- Release 389 key-first order read. ANU 096442B proof 468ba261 matched 1/1, controls 8654e61f matched 0/5. Southern Cross 022342G proof fbc08205 matched 1/1, controls 2fb82da0 matched 0/5. All 12 stored hashes agree with the confirmed reader. Live key registration count is zero; both scoped rules staged in university records for the hour the separate key PR is live, before #2629 merges.
+- UTS 2027 J10 plus ten exact course notes and Field Configuration AU53 I20:J20 updated and all 13 cells read back. UTS entry 2027 checked. Lessons committed. 21 fresh stored reads (US$0.0105 estimate), no Firecrawl or AI.
+
+RESULT: UTS, descriptions: ten signed course proofs sent to COORD-S1. Exact boundary job d52819e0 returned no section on all ten. Sent the reader case to S2-Build. Admit now gain 0.
+NEXT: Recheck the ANU and Southern Cross rule-key release first. Within UTS, continue with delivery-mode source recovery and the description boundary retest when available.
+RESTART LINE: UTS | course descriptions | unsaved exact heading preview | 164d89a5, 00b7bd5e, d52819e0 | COORD-S1 screening and resolution of 18 wrong descriptions; reader boundary fix; ANU and Southern Cross rule-key release | read back the two provider rules once the key is live, then continue UTS exact source work
+LESSON: Verify that a heading shown in the reader’s inventory survives into the selectable section list. Same-hash evidence and exact CRICOS identity still permit a generic faculty passage to be read.
+Finished: 29 Dec 2026, 05:33:02 AEDT
