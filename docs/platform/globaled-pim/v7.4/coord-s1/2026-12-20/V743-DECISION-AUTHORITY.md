@@ -465,3 +465,10 @@ Signed: COORD-S1
 - **COORD-S1's reading:** central entry documents are captured once, mapped, read and written through the approved adapter without waiting for a lane's separate check first; S1-Acceptance checks after the fact. Applied to VU Sydney and Brisbane.
 - **Release 352** and the two-lane order of 15:40 carry it out.
 Signed: COORD-S1
+
+## COORD-S1 decisions, 28 Dec 2026, 16:30 AEDT
+- **16 lead-in entry rows withdrawn** (receipts 466799 to 466814): approved before only by the machine; S1-Acceptance PASS 16:09. Item (103), Monash's 11 rows, is decided the same way after S1-Acceptance's check and leaves the Platform Admin's list.
+- **Names approved (item 2):** EntryGate-ProvenRowsGoLive (takes in EntryGate-CourseNotHeld), Reader-QualificationColumn. The B6 entry route moves to first after step 1 (release 354).
+- **Western Australia (India, 16 rows) and Flinders (India and Nepal, 24 rows)** admitted by the approved adapter from stored copies.
+- **For the Platform Admin, one question:** his 28 October rule "no ATAR-to-band mapping" also stops a course that prints its own minimum ATAR from using the same university's own ATAR table for India and Nepal. Asked at 16:30; the rule stands until he answers.
+Signed: COORD-S1

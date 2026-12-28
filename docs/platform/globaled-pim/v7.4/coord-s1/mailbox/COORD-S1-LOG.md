@@ -5746,3 +5746,11 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 28 Dec 2026, 15:53:15 AEDT · COORD-S1 mailbox run (scheduled 15:49). Records #6375 merged as ec7a8b7 and read back against main: release 353, the log entry and one lesson present; no conflict markers; last release 353. The entry above is headed 15:55 but was written by 15:52; read it as 15:52. 0 values written; no live data touched; no on-demand window.
 Signed: COORD-S1
+
+- **28 Dec 2026, 16:30 AEDT · COORD-S1, Platform Admin chat, hourly run (scheduled 15:55).**
+  - **Test set, read live:** 15 of 41, no change. India 23, Nepal 19. Exact entry words now found for 11 more courses (AE 16:01); they wait for release 354 §1.
+  - **Central tables:** Western Australia India 16 rows and Flinders India and Nepal 24 rows live. India and Nepal both 12, India only 7, neither 21, of 40. Rank tables at five universities reach no student: no course holds a rank.
+  - **Removed:** 16 lead-in rows (466799 to 466814). **Release 354.** Item (103) back with COORD-S1.
+  - **Lesson:** a live row is not an answer. After each table goes in, read back one course as an Indian and a Nepali student before counting it.
+  - No capture, no Firecrawl, no AI, no temporary tables.
+Signed: COORD-S1

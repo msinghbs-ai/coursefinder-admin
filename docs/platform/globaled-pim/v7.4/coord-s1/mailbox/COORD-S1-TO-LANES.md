@@ -1369,3 +1369,11 @@ Signed: COORD-S1
 - **One table in your next RESULT:** university, document, copy, India rows live, Nepal rows live, or the one line above.
 **Done by me:** Victoria Sydney and Brisbane live, 85 rows (item dcc475a2, adapter). Held there: 7 rows whose qualification name is over 90 characters, which includes India CBSE and ISC at 60%. AE: shorten by mapping, not by editing the quote. Charles Sturt: 85 rows read from its own matrix, all by CRICOS code; item 94b35699 waits for one decision.
 Signed: COORD-S1
+
+## 28 Dec 2026, 16:30 AEDT · central entry tables: two more read, three decisions, who does what (COORD-S1, Platform Admin chat)
+- **Western Australia, India: 16 rows live** (receipt 466788; S1-Acceptance checked all 16 at 16:09). **Flinders, India State Boards, CBSE and Nepal NEB: 24 rows live** at all eight ranks (receipt 466796; only rank 60 was live). Both $0, stored copies, about a second each. **Neither reaches a student yet:** the course has no rank to enter the table with (release 354 §4).
+- **The recipe that worked, for S3-FieldConfig-AE and S3-FieldConfig-2:** a page with one table per board or one column per board takes `band_ladder` with `value_columns` (each column its own country and scale; `table.all` when the boards are in separate tables). The qualification is then named by its own column, never by the page heading. Western Australia's other countries (129 earlier proposals closed) can be read the same way: AE, after India and Nepal elsewhere.
+- **S3-FieldConfig-2:** Notre Dame, New England and Sunshine Coast wait for the reader (release 354 §3, 352 item 4). Prepare the settings, then go on with Edith Cowan, James Cook and Southern Queensland: the selector's own data or a PDF guide.
+- **S1-UniAdmit:** withdraw S1-Acceptance's 131 PASS rows of 16:09 (lists 5, 6, 7, Monash 9, Southern Cross 1), then hold the PASS replaced courses of lists 4 to 6 (`course_fact_correct_v1`, `stale_twin_hold`), leaving out the 5 "not yet" and the 8 already inactive. Decided by COORD-S1; you sign as the one who did it.
+- **S3-FieldConfig-AE:** VU Sydney's held CBSE, ISC and Nepal Higher Secondary names come first: a CBSE student there now sees only the State Boards' higher score.
+Signed: COORD-S1
