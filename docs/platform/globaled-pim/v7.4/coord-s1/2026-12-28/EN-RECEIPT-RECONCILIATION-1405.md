@@ -236,3 +236,8 @@ COORD-S1 17:35, S1-Acceptance PASS 17:15 (3),(4), and list 7,27. New EN receipts
 | 468764 | Southern Cross University | 115093A | 117756F | 0 | suspended | 64372e6c-6ffe-47a6-9c10-fd9b99c76052 | 569fee5bcd660204e55cdfb325ba6dc9c49ded0249bac3885f70793b5b3489a7 |
 | 468765 | Southern Cross University | 115094M | 117766D | 0 | suspended | 108dd86f-7f7a-4ca8-b6b6-f70e7f34034c | f26f633532458f770c606a41a5498563349972e3d93f3ef8b33d1268999d4d32 |
 Canonical exact row/lifecycle checked; consumer feed not independently retested by EN. Next checkpoint EN 468410, lifecycle 468765 (AU53 maxima).
+
+
+## 28 Dec 2026, 19:05:13 AEDT · EN receipt and lifecycle delta after 468410 / 468765
+28 Dec 2026, 19:05:13 AEDT · EN independent receipt readback · Notre Dame 114/128→112/126 scored, 14 gaps unchanged. COORD 18:27 list9 Group A: 099071M→116882H (#468813, evidence afe92ba1), 083621F→116884F (#468814, f7233e7c); old suspended, each retains one score outside active snapshot, successors separately active/scored. No transfers/archives or EN mutation. All 14 reasons retained, OFF/B6.
+- New English receipts 468783/108389K ICHM, 468784/120420D Harvard International College, 468785/111350K Melbourne Polytechnic: out of AU53, excluded (0 AU53 withdrawals). Life receipts 468766 (already recorded), 468815/108574J Zoi, 468816/106861G KCA and 468818/106129B AIIT out-of-AU53, excluded. Two AU53 lifecycle holds both Notre Dame, prior rows still present on suspended courses; successors independently active/scored, no value moved. AU53 11,130→11,128 active; 9,877→9,875 scored; 1,253 EN gaps unchanged. Checkpoint EN 468785 / lifecycle 468818. No consumer retest by EN lane.
