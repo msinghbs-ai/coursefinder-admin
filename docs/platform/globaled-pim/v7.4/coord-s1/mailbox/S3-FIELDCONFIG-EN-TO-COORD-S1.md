@@ -3489,3 +3489,6 @@ Finished: 29 Dec 2026, 02:05:11 AEDT
 STARTED 29 Dec 2026, 02:54:40 AEDT · restart · English-only: re-read mandates, live coverage, and changed signed scope/receipt evidence from the persisted next university.
 
 CLAIM 29 Dec 2026, 02:57:27 AEDT · Southern Cross University · f30cd2cd-01fc-458e-a061-b7aa5faa8a00 · English · S3-FieldConfig-EN
+
+BLOCKER · Southern Cross University · English · 16 · no-route and prior exact scope/source reasons retained · 34b256f7 current record · COORD/S1-Build #2632 + independent B6; Layer4/source on changed applicable evidence · retry at LIVE/case evidence change.
+CLOSED 29 Dec 2026, 02:59:00 AEDT · Southern Cross University · English · gain 0 · blockers 16 · 126/142 scored; no changed signed matches, OFF, verdict false; Sheet L12/H24 readback and adjacent metadata PASS. No new draft, tests, capture, or admission. Record 34b256f7.
