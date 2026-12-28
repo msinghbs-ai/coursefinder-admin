@@ -148,3 +148,24 @@ COORD-S1 14:15 §3 supersedes 13:30 hold-only order: four RMIT withdrawals stand
 | 466661 | 055846K | a11fcccd-15cd-490a-808a-319dbf0c2637 | 94d3e9d2-d9ba-44b0-a1f5-21e6650dd8b3 | active | withdrawn | 0 |
 | 466662 | 061210G | c67017ae-1316-42c9-913c-b0ce747b6e31 | 2460d017-0dc3-40b4-8ee9-551fa4742293 | active | withdrawn | 0 |
 | 466663 | 077764G | 53de2204-d745-47e9-85b4-048dd7dc1fc5 | 22c78b4e-b7ab-490b-924b-5e2c7092c3b2 | active | withdrawn | 0 |
+
+
+
+## 28 Dec 2026, 15:08:56 AEDT · 14 lifecycle receipts 466674–466687
+S1-Acceptance PASS 14:58 (4), COORD 14:55 hourly approval per event. S1-UniAdmit 15:05:41 executed 14 old courses held/suspended; 13 prior English gaps leave active denominator, one previously scored old course (Curtin 029345C) leaves denominator; 11 distinct replacement courses all active/scored. This is NOT an English fill and not a new row withdrawal. Two old course records (029345C and 003428C) retain course_url string despite suspended state; EN did not alter link; feeds not independently checked. 11,156/9,907/1,249 → 11,142/9,906/1,236. 
+| Receipt | Old CRICOS | Old state | Active scored EN rows | Replacement | New state | Active scored EN rows |
+|---|---|---|---:|---|---|---:|
+| 466674 | 089646D | suspended | 0 | 107114A | active | 1 |
+| 466675 | 029345C | suspended | 1 | 118499K | active | 1 |
+| 466676 | 093002F | suspended | 0 | 107556H | active | 1 |
+| 466677 | 0100519 | suspended | 0 | 115038H | active | 1 |
+| 466678 | 016157C | suspended | 0 | 117759C | active | 1 |
+| 466679 | 115141J | suspended | 0 | 117759C | active | 1 |
+| 466680 | 115142H | suspended | 0 | 117759C | active | 1 |
+| 466681 | 097605B | suspended | 0 | 117757E | active | 1 |
+| 466682 | 019840D | suspended | 0 | 117765E | active | 1 |
+| 466683 | 086031D | suspended | 0 | 117765E | active | 1 |
+| 466684 | 104730A | suspended | 0 | 117712G | active | 1 |
+| 466685 | 086102E | suspended | 0 | 111082C | active | 1 |
+| 466686 | 0100518 | suspended | 0 | 117518J | active | 1 |
+| 466687 | 003428C | suspended | 0 | 115630C | active | 1 |
