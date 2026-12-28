@@ -730,3 +730,5 @@ Exact row/evidence IDs [receipt ledger](../coord-s1/2026-12-28/EN-RECEIPT-RECONC
 
 ### 28 Dec 2026, 17:05:53 AEDT · EN independent approved receipts
 28 Dec 2026, 17:05:53 AEDT · EN independent receipt reconciliation (COORD 16:25/16:30, S1-Acceptance 16:09). Exact approved row withdrawals 085378G #466907 (a4fe6337, active, 0 active scored rows). Distinct active gaps 1. 375/396 active scored, 21 gaps. Reason: wrong own-code source withdrawal (course stays unless independently held), not a new fill. B6 English not live; preserve existing reason ledger. Exact receipt table EN-RECEIPT-RECONCILIATION-1405.md a68556e0; canonical exact checked, feed report not independently retested.
+
+28 Dec 2026, 17:56:30 AEDT · EN exact receipt reconciliation: 375/395 scored, 20 gaps.  Old registrations suspended not archived: 063370G→093355C (468746; 0 old scored rows). No value transfer.  Existing reason ledger preserved; no English switch/admission/gain. EN-RECEIPT-RECONCILIATION-1405.md 1ca42db5. Canonical checked; consumer feed not independently retested.
