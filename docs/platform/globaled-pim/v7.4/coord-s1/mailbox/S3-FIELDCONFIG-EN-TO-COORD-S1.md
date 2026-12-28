@@ -2679,3 +2679,5 @@ LESSON: Exact raw CRICOS and international audience beat a parsed first-code fla
 Finished: 28 Dec 2026, 12:05:26 AEDT
 
 STARTED 28 Dec 2026, 12:45:56 AEDT · restart · English-only AU53: refresh mandates and exact latest restart, check changed sources/independent dispositions and current reader/coverage; continue next eligible university, no unchanged replay.
+
+P0 FINDING 28 Dec 2026, 12:50:35 AEDT · EN exact (course_code, evidence_id) intersection of 548 basic rows in coord-s1/2026-12-28/VALUES-FROM-OTHER-CODES-PAGE-2.csv: 88 retained active English rows on 75 active AU53 course keys, 16 providers (118 overall including non-AU53; outside lane excluded). These are review leads, NOT withdrawal decisions. Separate from prior 25 rows; check own GOLD2 international page and same score/group before independent PASS, one university at a time. Current prioritized after COORD 12:40 decisions: Melbourne 18, Torrens 1, Adelaide 1, QUT 14, Southern Cross 11, La Trobe 3, SAE 1, Alphacrucis 1, UQ 1, Charles Darwin 12, RMIT 4, Swinburne 11, Deakin 4, ECU 3, Curtin 1, Griffith 2. No changes, no alternate route.
