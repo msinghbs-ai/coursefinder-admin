@@ -3377,3 +3377,7 @@ HANDED-ON 28 Dec 2026, 23:07:37 AEDT · Torrens University Australia · EN v13 c
 CLOSED 28 Dec 2026, 23:07:37 AEDT · Torrens English operationally (blocked, not technically complete). NEXT UWA English 68 scored gaps (fresh picture before proceeding).
 
 CLAIM 28 Dec 2026, 23:08:07 AEDT · S3-FieldConfig-EN · The University of Western Australia (9109fe0c-9f44-4e2d-a136-eb00dec24701) · 325 active, 257 scored, 68 gaps · whole-university English-only review of fresh current shared reads and 2027 international guide; prior 68 reasons not superseded without positive own course/audience; no duplicate captures.
+
+
+HANDED-ON 28 Dec 2026, 23:10:54 AEDT · UWA English · 3 NEW exact guide candidates: 102875M p44, 066158K p85, 083361K p98, IELTS 6.5 (6.0); guide 36fd36db / current signed text 770e4fe3 + PDF 2c59efcf (coordinates prove own title/code/IELTS column but typed tables=0; no writer). COORD → S1-Build 357/B6 and C6 exact multi-course source scope. 8 path diagram codes no score, remaining 57 no guide code occurrence. 68→68 overall gaps, 50 current selected signed null on 11 copies; 65 other reasons retained, exact all keys university record 37332fe8. Sheet UWA L12/AU53 H28 verified. No new draft or reader execution, capture, activation, admission, credits/gain. Retain v20 intakes.
+CLOSED 28 Dec 2026, 23:10:54 AEDT · UWA EN operationally with blockers (not module complete); next Flinders English 54 gaps from closing live picture. Reopen UWA when 357/B6/C6 live, exact guide row typed stage on three keys.
