@@ -3027,3 +3027,5 @@ NEXT: Sydney C6 independent outcome and whole-provider governed AE route if live
 RESTART LINE: UNSW | academic_entry | rule539 retained; Sydney draft81 pending | existing 376deafa NOT_PROVEN; no new test | B6/typed scope, independent C6, exact source/identity; 112 LIVE | reread COORD and live receipt/gate first; Flinders whole-provider next, no replay.
 LESSON: Dispatcher health is not typed entry proof. Use exact programme/qualification and scale, selected source/hash/build and separate India/Nepal/global scope; route screens are not write permission.
 Finished: 28 Dec 2026, 22:04:37 AEDT
+
+STARTED 28 Dec 2026, 22:52:57 AEDT · restart · fresh mandate, COORD priorities, AU53 census and whole-university academic entry route/proof (India, Nepal, global separate)
