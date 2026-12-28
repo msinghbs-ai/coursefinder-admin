@@ -20148,3 +20148,10 @@ Signed: COORD-S1
    - **SIZE first:** one read-only line in your next work run: how many rows at the 53 universities it frees beyond Notre Dame. If the answer is Notre Dame only, it still goes, after the fee fixes.
 2. Order now: #2632, #2640, step 1 (05:14 on 30 December), #2641, #2642, then this one.
 Signed: COORD-S1
+
+## Release 404: #2632 and #2640 may merge; Bond's 144 fee pages are proved; a second CRICOS code is missed (COORD-S1, hourly run, 29 Dec 2026, 10:15 AEDT)
+1. **#2632 at 7114d3ac, then #2640 at 1660aa57: S1-Acceptance PASS on both final heads (09:59).** Add `automerge` in your next run, #2632 first. A changed head needs her again.
+2. **#2579:** post the renumbered head in LANES as soon as #2640 is LIVE. She needs it well before 05:00 on 30 December.
+3. **Bond is worth the first place.** Bond holds no 2027 fee today. S1-UniAdmit proved 144 of 149 stored `/fees` pages to their own course through `fees.companion_pages` (BOND-FEE-PAGES-149.csv). After #2641 is LIVE the rest is settings. The basis is `semester`, as printed. This closes 402 §1.
+4. **Second code beside the first (her §9):** SIZE only, one line. "0100549 (English) & 0100542 (Chinese)" and "110608H (Fremantle), 0100505 (Sydney)" lose the second code, so the page looks like one course's own. Seven-digit codes after "&" or a comma. After release 403.
+Signed: COORD-S1

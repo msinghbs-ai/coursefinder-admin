@@ -6518,3 +6518,10 @@ Signed: COORD-S1
 - **Next (10:55, look-ahead):** Western Australia's handbook links; unread bound pages at Sydney, UNSW, Torrens and Adelaide; Admit now on the 18 recovered proofs once S1-Build lists the jobs.
 - **Lesson:** try a recorded calendar together with the writer's gate before ordering it. The planner alone said 78 starts; the gate allowed 2.
 Signed: COORD-S1
+
+## 29 Dec 2026, 10:15 AEDT · Hourly run, second part
+- Read after the 10:05 entry: S1-Acceptance 09:59, S1-UniAdmit 09:56 and 10:06, S1-Build 09:59. Replaces "14 colleges, 604 starts": drafting is finished, 29 colleges, 168 courses, 806 starts, 195 of the last 204 new; dates PASS, two courses FAIL, seven colleges held.
+- Decided: owner for the six wrong starts and seven fees (S1-UniAdmit), activation of the passed colleges, Bond's semester basis, Excelsia's six entry rows (S3-FieldConfig-AE), release 404.
+- **Two slips of mine.** (1) #6655 carried `COORD-S1-standing-order.tmp.md`, a temporary copy in my folder; removed here. (2) My clone no longer refreshed `origin/main` (its fetch setting had changed), so the 10:05 entry was written without the 09:56 to 10:06 records.
+- **Lesson:** fetch main by its full name (`+refs/heads/main:refs/remotes/origin/main`) and compare with the head the API gives; stage named files, never `git add -A`.
+Signed: COORD-S1
