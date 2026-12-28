@@ -6218,3 +6218,15 @@ LESSON: Check the returned CRICOS and campus before accepting FIELD_ALREADY_FILL
 Finished: 29 Dec 2026, 08:55:13 AEDT
 
 STARTED 29 Dec 2026, 09:26:36 AEDT · restart · Check latest decisions, live readers and the next eligible field case.
+
+### 29 Dec 2026, 09:32:03 AEDT · Southern Cross exact fee-period and schedule scope · S3-FieldConfig
+
+- Required live reports complete: 28 reader exceptions, 53 AU coverage rows. Southern Cross remains 142 active with 81 fee, 78 dated-start and 35 link gaps. UTS remains 356 active with 97 fee, 113 dated-start and 61 link gaps.
+- COORD-S1 REVIEW · SCU: `fee_schedule_bind_v1` matches each of the six named registrations exactly. New same-hash jobs a38bba9a / 1a86a052 distinguish page 7 Annual Fees 2027 (102984F and 115298K Perth, grouped A$27,000) from page 30 indicative Fee 2027 (110583A/110584M/110585K/110586J, grouped A$27,000, no annual heading). Exact course-page D74 quotes read first_year, while the existing 102984F and 110583A rows store indicative_annual. That is the confirmed basis conflict. Current reader produced zero typed PDF tables; active six-code schedule covers none of the six. Please review the exact grouped annual row and Perth registration separately for possible scope. Existing FeeSchedule-NamedTableAndColumn fixture posted to S2-Build, commit 6e61cd12. Keep all retained values.
+- UTS 121205C remains unbound to its own page. Website and Zoho still show Research, not Extension. Governed correction pending; no fee or start write. UTS and SCU entry tabs read; nine exact register notes verified. Southern Cross record aedf24c4 and lessons 1e11fbbf. Two fresh stored reads, estimated US$0.001; no captures, AI, switches or admissions.
+
+RESULT: Southern Cross fee-basis conflict traced. Current guide shows an annual Graduate Diploma row and a separately labelled indicative Bachelor row. Typed PDF parse held. UTS 121205C still shows the wrong link in both feeds. Admit now gain 0.
+NEXT: Validate Southern Cross’s exact Perth fee scope and follow the governed UTS link correction.
+RESTART LINE: UTS and Southern Cross | 121205C official link and Southern Cross 2027 fee scope | existing provider rules unchanged | a38bba9a, 1a86a052, 8f469a23, cb81248a | UTS governed link correction, independent fee scope, typed PDF table | verify binding and public feeds, then rerun the held fee or intake on the exact offering
+LESSON: Keep annual schedule rows, first-year page prices, and an unqualified ‘Fee 2027’ heading distinct. A CRICOS match identifies a course and leaves fee basis and the approved schedule scope to their own checks.
+Finished: 29 Dec 2026, 09:32:03 AEDT
