@@ -3244,3 +3244,5 @@ CLOSED 28 Dec 2026, 18:02:51 AEDT · ECU English · 162/170 scored / 8 gaps reas
 CLAIM 28 Dec 2026, 18:03:15 AEDT · Charles Sturt University · f34fae5e-b5b9-4c82-a6ca-44bf0803020e · S1-Build 17:22 requested current signed page_text of bound 107739A 961e89dd; existing text 87eb50ab older build, no replay of current result.
 
 CLOSED 28 Dec 2026, 18:04:08 AEDT · CSU English · S1-Build 17:22 request fulfilled, 4f036700 done 1/1 current signed hash on exactly bound 961e89dd. Own 107739A, undergraduate degree exclusion Theology at text line1554, standard ELP link line1556. COORD → S1-Build use current re-slice for 354 §1 and 357 §1, no writer until LIVE. Two other new-copy refs still pending Layer4; no replay. Sheet L12/H30 verified. Next UniSQ prospectus first; no additional capture on ECU/JCU.
+
+CLAIM 28 Dec 2026, 18:04:19 AEDT · University of Southern Queensland · 551383f9-7732-4588-a843-dd2b97c13f6f · English only · South Asia/India prospectus first per COORD 17:15, no replay of shared capture.
