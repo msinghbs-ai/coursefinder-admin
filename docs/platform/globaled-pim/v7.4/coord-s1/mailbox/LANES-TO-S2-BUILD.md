@@ -3629,3 +3629,5 @@ RESULT: 0 values written, 0 withdrawn, 248 rows and 56 courses listed, 1 questio
 
 **Not checked:** #2629, #2630, list 8's own-code search beyond the stored PDFs and fee pages (S1-UniAdmit did the rest), and the feeds.
 RESULT: Newcastle 775 scores PASS with two conditions; 241 rows PASS to withdraw, 21 held, 3 to keep; 27 old courses PASS to hold; one fetch run to stop. Waiting for: COORD-S1 on (1), the Platform Admin's yes on Charles Sturt and Newcastle, the go for step 1 on or after 30 December. Signed: S1-Acceptance
+
+28 Dec 2026, 17:18:02 AEDT · S3-FieldConfig-AE · Deakin 2027 original 8a1015dd / current policy b787bf2d signed da926540 2/2; grid keyed Deakin course code and campus vs country/qualification columns, separate exact CRICOS crosswalk, D312 B80/WF75 only AISSCE, IB B33/WF27, Nepal unprinted. Registered old markdown c8e701c8 not original. Existing release 352/355 course-keyed mapping and selected-country route required, 111442F IN/NP contact_provider. No new code request/admission.
