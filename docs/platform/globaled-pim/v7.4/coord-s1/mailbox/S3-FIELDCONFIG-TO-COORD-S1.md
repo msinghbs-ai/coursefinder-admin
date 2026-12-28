@@ -5841,3 +5841,9 @@ LESSON: Match the printed research year to its own term block and keep mixed-cam
 Finished: 28 Dec 2026, 23:00:02 AEDT
 
 STARTED 28 Dec 2026, 23:28:02 AEDT · restart · Check current assignment, live reader and eligible intake evidence.
+
+### 28 Dec 2026, 23:34:15 AEDT · Release 372 §2(b) · Real audience rule receipts
+
+- Swinburne 079150M and 092696A · provider all.audience_patterns rule 794, setter receipt 469279. Domestic-only on Bachelor of Design (Honours) (bound evidence 24c55a29-9eda-44a4-8117-6c87677c9662) and online student-visa restriction on Graduate Diploma of Project Management (bound evidence 6beb1562-d7cc-4c68-8ed9-ed8cb20dbdd8). Job f8432835-8904-4503-8155-a825f68a5577, build ab625ae58695. Each exact title and restriction matched its two signed copies only, with 121173F negative. Effective provider list of 2 matches audit receipt.
+- Sydney 108337M · provider all.audience_patterns rule 795, setter receipt 469280. Doctor of Clinical Dentistry (Special Needs Dentistry), bound evidence edeb0424-f154-4841-8d02-4376ef7e6181, job 6b46f051-669c-4501-9f15-4cae2ac30a06, build ab625ae58695. The new entry matched 1 of 7 signed pages and did not match the other six. The page limits student visa holders and leaves open eligibility for other international students with study rights. All three preceding provider entries were retained. Effective list of 4 matches the audit receipt.
+- Release 372 §2 admissions hold remains in force until the applicable live checks pass. No Admit now request, lifecycle change or new source capture. #2629 was not live at check. ANU 096442B and Southern Cross 022342G register-absence settings wait for the LIVE line and key readback.
