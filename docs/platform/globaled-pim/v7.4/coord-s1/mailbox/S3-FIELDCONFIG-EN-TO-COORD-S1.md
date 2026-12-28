@@ -3428,3 +3428,5 @@ STARTED 29 Dec 2026, 00:45:44 AEDT · restart · English-only: fresh mandates, c
 
 - RESULT 29 Dec 2026, 00:53:55 AEDT · ACU English: 126/149 scored, 23 reasoned gaps unchanged. New signed f83d60ae exact own 109295H c26d1e0e component-only corroborates all four retained tests; no overall, unbound/no URL. 109294J/120259H new own copies policy-only, no score, preserve selected older proof and conflicts, eleven 5ae0f025 raw/typed null. Existing named JSON/B6 P0 remains, no new qualification/draft/admit/switch/credit/gain. ACU L12/H42 append verified; 22230d7e2a5bbaec54f7f1f551f8bd912416abb2, lesson f0a03ce8f6cf90e2ef17fb6717f3fa6642554efd. Source/link follow-up 109295H c26d1e0e no score transfer.
 - HANDED-ON 29 Dec 2026, 00:53:55 AEDT · ACU · next: exact selected link source and independent B6 typed JSON, keep 23 reasons; QUT next eligible delta (21).
+
+- CLAIM 29 Dec 2026, 00:54:25 AEDT · Queensland University of Technology · 2c4f515c-c146-4e90-ba8a-294130aa1f40 · English · S3-FieldConfig-EN. Both QUT tabs and H13 read; current 21 gaps, exact changed-source reconciliation, preserve 103173M multi-major source group.
