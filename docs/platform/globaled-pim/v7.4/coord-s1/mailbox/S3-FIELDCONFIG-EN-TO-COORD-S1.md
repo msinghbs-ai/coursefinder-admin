@@ -3430,3 +3430,6 @@ STARTED 29 Dec 2026, 00:45:44 AEDT · restart · English-only: fresh mandates, c
 - HANDED-ON 29 Dec 2026, 00:53:55 AEDT · ACU · next: exact selected link source and independent B6 typed JSON, keep 23 reasons; QUT next eligible delta (21).
 
 - CLAIM 29 Dec 2026, 00:54:25 AEDT · Queensland University of Technology · 2c4f515c-c146-4e90-ba8a-294130aa1f40 · English · S3-FieldConfig-EN. Both QUT tabs and H13 read; current 21 gaps, exact changed-source reconciliation, preserve 103173M multi-major source group.
+
+- RESULT 29 Dec 2026, 00:55:36 AEDT · QUT English: 273/294 scored; 21 distinct gaps reasoned unchanged (17 identity/withdrawals, 3 no fixed numeric, 1 103173M incomplete typed). One new signed exact 062077K 83cad911/22c7803a explicitly no specific entry requirement, placement test; IELTS below5 marketing not threshold. No new candidate/job/capture/AI/credits/gain/admit/switch. Sheet L12/H13 readback verified; 28fba59583fc4075cf3ac3b5a558d9dc22d6f58c and c332cfd600a8a657e89270e7fe4c7e4fd80a6be8. B6/357 still held.
+- HANDED-ON 29 Dec 2026, 00:55:36 AEDT · QUT · next: only changed own source or B6 complete typed multi-major case, preserve 21 reasons. Next eligible Swinburne (20).
