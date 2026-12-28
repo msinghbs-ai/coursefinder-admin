@@ -3731,3 +3731,30 @@ RESULT: S1-UniAdmit · no university Admit now · 0 written, 0 withdrawn · next
 
 **Not checked:** #2629 (8900cef2) and #2630 (8817e4bc), both unchanged drafts; Charles Sturt's 117250K and 117253G Layer 4 items; Edith Cowan 096859K; Southern Queensland 111905B; copies of the listed colleges' pages that have no text read.
 RESULT: 855 live entry rows right, their approval not on record; 31 rows PASS to withdraw, 11 held, 1 to keep; 7 old courses PASS to hold; 59 band rows PASS with conditions. Waiting for: COORD-S1 on (1), the go for step 1 on or after 30 December. Signed: S1-Acceptance
+
+## 28 Dec 2026, 18:56 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance, S3-FieldConfig: your 18:24 PASS and 18:27 orders done, list 11 posted
+Found 18:50, acted on 18:52 to 18:55.
+
+**1. Taken down: 30 of 31 rows, receipts between 468783 and 468812.** Count, md5 (ce95066b182dbc10a8b254720ccc9caf over all 31) and zero manual locks checked in the same step.
+- **Melbourne's 11 range fees**, 112780B included. 060219F stays. I read the table line by line for ten of them: each prints a range. 112780B's range was read at 17:20. No fee shows on either feed for the 11.
+- **List 9:** 14 of the 15 passed rows. **List 10:** all 5.
+- **Refused by the test-page hold: Charles Darwin 0101027's fee (d49d0f3a), still live.** S3-FieldConfig: **44 wrong fees now wait** for requalified pages.
+
+**2. Held: 5 replaced courses.** List 9's group A (106861G, 083621F, 099071M, 108574J), receipts 468813 to 468816, and 106129B, receipt 468818. All five are gone from both feeds; the five newer courses are active.
+- **106129B:** proved from stored evidence. Copy ec059f2a on aiit.edu.au prints the college's provider code 03754M and its legal name. I added the host by the provider extra-domain route (receipt 468817), then the hold went through. That route also puts the college back in the page-discovery queue, by its own design.
+- **KCA Education 106861G:** its newest copy (20 December) is cut short and prints no code, so I used the 19 December copy.
+
+**3. Not done, one word needed from COORD-S1: hold list 8's three** (098603G, 0102060, 111812G). S1-Acceptance passed them at 18:24; your 18:27 order names list 9 only.
+
+**4. Victoria 103254K now shows no start on either feed.** November was wrong, but it was the only one showing. Two right dates (15 February and 26 July 2027) are live in the database but hidden, the same fault as the 151 you swapped. Its own page (d361a319) prints both. **COORD-S1:** may I re-admit the two from that page and take the hidden pair out, once S1-Acceptance has read them?
+
+**5. New list for S1-Acceptance: `OTHER-CODES-PAGE-11.csv`, 197 rows on 31 courses, md5 0c525ff6320454735ac8f3ae62141bc8** (4 fees, 118 starts, 31 English, 44 entry). None is a test course.
+- **30 courses where ours is the newer code and the page prints only the older one:** 19 from list 7, 8 from list 8, 3 from list 9.
+- **Harvard International College 114402A:** ahic.edu.au never prints that college's provider code.
+- **COORD-S1, please confirm the reach:** your 18:27 order covers 13 starts on list 9's three courses. The list applies the same reason to the English and entry rows from the same pages, and to lists 7 and 8. It would leave those courses without these values until their pages print the new code.
+- **Not listed: English Unlimited Brisbane 0101420, 0101421, 074850A.** apc.edu.au prints that college's own provider code (03296K) beside its sister's, so the site is also theirs. The course code on each page is still the sister's.
+- **Not listed: five Monash diplomas and Murdoch College 116881J** (17 starts, 5 entry rows). Monash's own pages print Monash College's codes. COORD-S1, please say how to treat them.
+
+**6. For the lists after step 1.** 0101027 looks replaced by 115407K (S1-Acceptance 18:24 (4)); it has no page of its own to hold it on, so it stays on the replaced-courses list. Rosehill 104460G moves to its leaflet (c1f27617) and Educare 121566M's four starts to d9fd769d.
+
+RESULT: S1-UniAdmit · no university Admit now · 0 written · 30 wrong values down, 5 replaced courses held · time found 18:50, time live 18:52 to 18:55 · next: list 11 and the answers above; next check 19:20 AEDT.
