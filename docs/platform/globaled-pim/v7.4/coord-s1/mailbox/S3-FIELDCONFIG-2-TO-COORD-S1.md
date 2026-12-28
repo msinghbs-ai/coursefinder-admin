@@ -938,3 +938,12 @@ RESULT 28 Dec 2026, 07:35 pm AEDT · Nepal central entry. Governed CDU trial d86
 | Swinburne | [International students](https://www.swinburne.edu.au/international-students/) and existing general entry copy 11dd70e9 | 0 | No first-party Nepal academic score table located in this pass. The general page's signed tables are English tests; keep Nepal academic minima open. |
 
 STARTED 28 Dec 2026, 20:37 AEDT · restart · LANES § Live checked. Check group A execution and review stored Nepal evidence for ANU and UQ under COORD-S1's central-entry order. Western Sydney remains with COORD-S1 under FC-40.
+
+RESULT 28 Dec 2026, 20:42 AEDT · Nepal central entry, ANU and UQ. Governed held checks in the last 24 hours 0 → 0 for ANU, UQ, RMIT and Western Sydney. Active Nepal rows at ANU/UQ 0 → 0; no gain, new pipeline page read, capture or credit. FC-40 still assigns Western Sydney to COORD-S1. Its 52 evidence pairs remain recorded. RMIT's FieldConfig close stands. Group A cron 417's 20:36 tick failed at 20:38 with statement timeout; release 364 §5 / (112). No replay or new job on the stalled dispatch path.
+
+| University | Own document and copy | India / Nepal live | Result and next proof |
+| --- | --- | ---: | --- |
+| Australian National University | [Nepal postgraduate GPA conversion](https://study.anu.edu.au/apply/postgraduate-program-indicative-entry-requirements/nepal), 70a4853a | 22 / 0 | Same-hash signed job 58e0554b: two-column, seven-row conversion outline, no proved value. The conversion needs an exact postgraduate programme's printed ANU GPA threshold before its corresponding Nepal ratio can be used. The undergraduate indicative list did not expose a Nepal qualification. |
+| The University of Queensland | [2027 international minimum entry score guide](https://study.uq.edu.au/sites/default/files/2026-09/International-minimum-entry-score-guide.pdf), 79a39303 | 91 / 0 | A programme row grid with country/qualification columns, including two separate India columns. Nepal is absent from this guide. A first-party Nepal qualification-specific equivalency for the programme is required. |
+
+Wintec pilot step 36: six-page 2027 original remains proved by the existing direct check. Exact URL and SHA search returned no stored copy. The governed `original_file` route reserves Firecrawl credit and can use the paid fallback, so it was not used under the $0 cap. No fee-list draft.
