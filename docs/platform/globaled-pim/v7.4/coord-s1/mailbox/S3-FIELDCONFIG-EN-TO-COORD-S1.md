@@ -3731,3 +3731,5 @@ CLOSED 29 Dec 2026, 08:05:20 AEDT · Sydney English · 605/639→605/639, 34 rea
 CLAIM 29 Dec 2026, 08:06:29 AEDT · Macquarie University · 188103a5-1aba-4f99-bd3e-0416659086d3 · English · S3-FieldConfig-EN · exact new signed 118456K control.
 
 CLOSED 29 Dec 2026, 08:06:29 AEDT · Macquarie University · English · 221/305, 84 prior gaps unchanged; 118456K 2026 handbook exact code but international_view=false, no numeric English in signed text; retained IELTS6.5 component-empty unchanged, not a first-fill or correction proof; current 2027 international group required. Record cbc7e2e9c62215ccce69d95f1dcbf76168cec26e, native sheet [{"title":"Macquarie 2027","value":true,"neighbours_and_metadata":true,"len":5334},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":5189}]. No self-correction, draft/test/switch/capture/credit/admission/gain.
+
+CLAIM 29 Dec 2026, 08:06:43 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · English · S3-FieldConfig-EN · exact new signed 115839H control.
