@@ -596,3 +596,5 @@ Shared job efb3ea76-be93-4c68-abfa-66cf772e320b, build ab625ae58695, nine signed
 | 055343M | efd06949-c219-472a-a095-51842fa8f8f9 / 1e0971d44fb1db09a19447f5eb46b25c33f7aa864924e94e87e89bdb6372a9c8 | Generic minimum policy reference only; retained central policy remains unchallenged |
 
 Prior 27 retained TOEFL P0 decisions unchanged; no new typed result or applicability proof; B6/#2632 and governed writer still required. No new capture/test/draft/switch/writer or admission. No consumer retest.
+
+Native Sheet Notre Dame 2027 L12 / Field Configuration AU53 H34 readback [{"title":"Notre Dame 2027","value":true,"neighbours_and_metadata":true,"len":6686},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":4055}], no visual inspection.
