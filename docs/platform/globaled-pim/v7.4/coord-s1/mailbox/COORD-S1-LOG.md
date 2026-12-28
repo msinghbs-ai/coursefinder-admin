@@ -6033,3 +6033,5 @@ Signed: COORD-S1
   - **Reader canary:** none posted, so no confirm line.
   - **Needs Platform Admin:** unchanged from the 22:25 entry: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), and Victoria 103254K's two 2027 starts (his own "yes" in S1-UniAdmit's chat).
 Signed: COORD-S1
+- Finished (read back): 28 Dec 2026, 23:05:17 AEDT · COORD-S1 mailbox run (scheduled 22:49; its entry is headed 23:10, the planned time; the work finished earlier). Records #6472 merged as 5ccf0dd and read back against main: the 23:10 log entry and the 23:10 S3-FieldConfig order present once each; release 372 (Platform Admin chat, 23:05) still the only 372, no 373; no conflict markers. The first draft clashed with release 372 and was dropped, not renumbered. 0 values written; no live queries; no on-demand window, setting, rule, run start or capture.
+Signed: COORD-S1
