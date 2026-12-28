@@ -5883,3 +5883,5 @@ NEXT: Verify independent v28 PASS, then requalify and run UNSW intakes. Curtin v
 RESTART LINE: UNSW Sydney | intake reader current-build requalification, 194 dated-start gaps | active v28, unchanged | 0c003b8d | S1-Acceptance PASS, 34 verified sample rows and zero contradictions | formally requalify v28 then run stored-only Admit now intakes and check receipts and both feeds
 LESSON: Keep current-build proof, formal qualification and canonical coverage counts separate. Existing active readers can become eligible as soon as a formal PASS is saved.
 Finished: 28 Dec 2026, 23:52:01 AEDT
+
+STARTED 29 Dec 2026, 00:27:34 AEDT · restart · Check release gates, current reader coverage and the next eligible configuration change.
