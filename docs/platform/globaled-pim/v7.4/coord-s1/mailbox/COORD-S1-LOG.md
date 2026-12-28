@@ -6272,3 +6272,5 @@ Signed: COORD-S1
   - **#2637 Reconciler-RecheckSetBased merged 03:58** at be95651e: release 385 §1 decided it, S1-Acceptance's PASS (03:24) and every check on that head were green, and I put `automerge` back. (My comment on the pull request says 04:01; the merge was 03:58.) The deploy run applied 20261217229650 and its history md5 matched the file. S1-Build keeps the read-back, the :03 and :33 run times and the LIVE line.
   - **Missing starts by cause** (Australian courses with a bound page and only an undated start row, latest planner decision; a course can count under more than one cause, and small providers are included): page names no calendar period 495; page not proved to be the course's own 274 refused and 50 unproven; no stored reading of the wording 252; year not printed 79 (Notre Dame). Leads handed over: UTS 20, Flinders about 27.
 Signed: COORD-S1
+- STARTED 04:23 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 04:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 03:49 mailbox run Finished 04:00:02; the 04:02 entry is a Platform Admin chat entry. Full run.
+Signed: COORD-S1
