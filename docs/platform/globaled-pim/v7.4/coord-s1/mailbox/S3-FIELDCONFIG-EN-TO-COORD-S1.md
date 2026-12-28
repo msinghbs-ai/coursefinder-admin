@@ -3342,3 +3342,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 28 Dec 2026, 21:47:04 AEDT · restart · English AU53 live mandates, changed exact sources and receipt reconciliation in priority order.
+
+CLAIM 28 Dec 2026, 21:50:07 AEDT · Melbourne (de6d32b0-f91b-4dd0-a3da-a542f1aba5f2) · English only · COORD 21:10 and 21:25 bulk-first; 438 active / 294 scored / 144 gaps. Read-only whole-university exact-key source/proof manifest now; 417 still failing; no new page reading/replay or switch before (112) LIVE and English gates.
