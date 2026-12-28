@@ -23,3 +23,14 @@ New linked 2027 Guidance Notes c93a739a-3b8b-4603-aea8-47672862da8f SHA f38838e8
 26 Dec 2026, 17:10:56 AEDT · AFTRS AE 2 active,0 broad/strict covered,2 gaps; all six exact scope reasons checked, no native/scoped matrix/pointer or new source/pin. 096795K 2027 MAS suspended, wrong Business binding, registry; 108903H exact 2027 same international academic degree/experience criteria, examples only, B6. Lesson: suspended separate award is not same as closed application/accepted cohort, illustrative equivalence examples not automatic. Canary passed; typed B6 and small cohort gate absent.
 Native digest [{"n":0,"digest":null,"named":0}]; matrix (IN/NP/null) []; mapping state []. No approved small-cohort exception; no replay of costly prior PDF redirect. Zero native rows, no sibling pointer.
 Sheet A44:L46, 36 cells, WRAP/TOP; main/index readback. No new reads, credits, mapping, test, receipt or admission. Next University of Divinity.
+
+### 29 Dec 2026, 05:06:14 AEDT · English exact gap delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 05:06:14 AEDT · EN AFTRS 0/2 scored, both exact gap reasons unchanged, zero new signed exact-gap results since 21 Dec23:41. Selected 096795K 2b8dc27c and 108903H 7b6fa05d raw 83cb24bf no exact codes, no fields result. Prior 096795K MAS suspended 2027 (distinct Business link); exact own Business 108903H LibGuide and central award policy IELTS Academic overall7 only, no named component minima. Prior 76380d62/cd243d47 5/5 reads, only two courses cannot meet five-positive gate. B6 overall-only typed policy and eligibility owner, no new capture/read/replay/draft/activation/admission. Lesson: overall-only source cannot be completed with invented bands; small-cohort exception needs independent decision.
+
+| CRICOS | Course UUID | selected evidence / signed fields job | Reason (COORD/UniScout and B6 S1-Build) |
+|---|---|---|---|
+| 096795K | 190d582d-bf99-430b-bb84-24c57e93814d | 2b8dc27c-628d-4656-9824-1b39477b347d / none | 2027 MAS suspended; wrong Business link; registry/eligibility owner. |
+| 108903H | ddd0902d-dd7a-4b05-bcb5-b6dbe4b15650 | 7b6fa05d-5c81-4691-9adb-3cd9a29ef557 / none | Distinct international Business award with overall7 only, no bands or supported partial route. |
+
+No canonical mutations or spend; existing independent qualification boundary maintained.
