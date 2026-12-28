@@ -3565,3 +3565,331 @@ Delta signed 0fa7e90b: 107690B exact four prior-degree alternatives match existi
 Lesson: Flinders AE · New International Course Guide 2027 e47a7b8b/b2f8efb8 cross-check 8 ATAR bands with 578c3850/8385cbd9: separate Indian SBSE/CBSE percentages and Nepal NEB points; join exact course title, registration, audience and prerequisites before using a band. Seven numeric uncovered UG candidates; 7 blank/bullet honours/VET direct-entry controls have no numeric band. Academy diploma ATAR40 is distinct from direct UG matrix. 111914A Step3 title-only link clearance gives no AE. Preserve domestic rank vs international required score, no inferred scale or sibling transfer; PDF fidelity + B6 typed proof held.
 
 RESTART LINE: Flinders University | academic entry India / Nepal / global | no active pointer, old v3 trial held | b2f8efb8, 8385cbd9 and own signed copies | B6/Gate C(6), cutover and exact guide position/identity; 292 strict reasons recorded | HANDED-ON for COORD review; next Macquarie on accepted close, no replay or inferred values.
+
+### 28 Dec 2026, 22:30:42 AEDT · S3-FieldConfig · Flinders whole-university 2027 starts after dispatcher recovery
+
+Baseline 477 active, 175 with a dated 2027 start and 302 gaps. 202 gap courses have canonical URLs; 200 have bound stored evidence. Preserved prior exact source holds from FC-148, removed confirmed wrong registration, and read 158 linked/bound gap courses on 146 copies. Active `fields_v1`, reader `ab625ae58695`: `4ed51385-f664-4b13-b218-0d5e1925c142` 145 new, `6aba7bd0-3bc8-4a3e-a2f0-947116c78a6b` one reused. 146 hash matches and zero failures. Six copies returned dates. Five are held: sitewide “International Course Guide 2027” supplies the false year for 002701K, 0101000 and 023592C (two copies), while one unproved-identity copy picks the tuition year. Official approved semester calendar `b663df1a` / `68c54107` has 1 March and 26 July. The planner skipped five rows (two refused, three E16 unproven) and did not date from general months.
+
+**080522M, Bachelor of Psychological Science (Honours): one signed dated start admitted.** [Own international course page](https://www.flinders.edu.au/study/courses/honours-bachelor-psychological-science) `5bc6c96e-ab30-4169-8fd1-cc3a04494285` explicitly identifies the first day of teaching as **8 February 2027**, independently read under same-hash text job `5710c42c`. Field job's exact identity, audience, target-year, literal date and quote checks passed. Typed gate true, scope fault null, no lock or prior withdrawal. Scoped governed writer admitted row `72edc616-ef32-4ba6-adc6-ac954afb53fa`, publication revision `1798457381914`, one acknowledged refresh. Both Website v3 and Zoho v3 show 8 February. The existing undated February entry is still visible. No change was made to that legacy row. **175 → 176 dated, 302 → 301 gaps**. No draft or activation. 145 fresh reads estimated US$0.0725, no capture or AI.
+
+Signed 2027 international prospectus `e47a7b8b` / `b2f8efb8` contains an intake column with S1/S2. The exact printed Nursing (Graduate Entry) row confirms S1, with no CRICOS on the row. This is a next exact source join for independent proof, without treating the menu's identical guide label as a dated course row. No whole-guide fanout.
+
+| First disposition | Courses |
+|---|---:|
+| No signed dated output | 151 |
+| Official URL missing | 100 |
+| Retained Registration conflict | 33 |
+| Held: year inferred from navigation/fee or identity unproved | 6 |
+| Retained Older edition | 2 |
+| No proved bound copy | 2 |
+| Retained Paused / teach-out hold | 2 |
+| Retained Academy calendar conflict | 2 |
+| Signed copy prints a different registration | 1 |
+| Admitted 8 February 2027 | 1 |
+| Retained Planner refused | 1 |
+| Retained Academy calendar and identity hold | 1 |
+
+| CRICOS | Course ID | Bound copy | Outcome or first hold |
+|---|---|---|---|
+| 002614J | `9d90d8c1-05d4-4bf0-b0c9-cfeba4bf83e1` | `02181e34-fc12-4bc0-9db9-e661c7029827` | Official URL missing |
+| 002644C | `30ead3b4-6bb9-46a4-ac63-c985ffa6f156` | `7ea2ad59-9b7d-4919-9dc4-9c680c925d5d` | No signed dated output |
+| 002701K | `ac81b836-74b4-47d4-9484-af3f6a3f9017` | `1b832506-a724-4dc5-9b8b-32aebcbdec06` | Held: year inferred from navigation/fee or identity unproved |
+| 003371D | `71bbd338-2eb8-41cf-808d-18a31e14cf07` | `7ea2ad59-9b7d-4919-9dc4-9c680c925d5d` | No signed dated output |
+| 006809K | `de58090e-ca45-46a1-9c02-48e1fb54dd81` | `9e0bce18-26d7-4fe6-9d8f-0ccabf0ea805` | No signed dated output |
+| 0100140 | `fa60b7ee-db8f-40cf-b36f-eecf5a0f0005` | — | Official URL missing |
+| 0100665 | `b8d337a0-999a-4bc8-acb4-a15af6d27a68` | `f2a239e1-73ee-40bc-8f9d-9c3acea73d4a` | No signed dated output |
+| 0100688 | `3c47bcc1-db1c-49a7-bcaf-0429568643db` | `88fa0156-aad2-45c2-a906-d5a89d71c947` | No signed dated output |
+| 0100689 | `9694a646-7bf7-4a9c-bb22-ba5de38e6b61` | `9183fb80-0dcf-4dfa-bdde-d4e2143d597c` | No signed dated output |
+| 0100838 | `13425f96-e8fd-4a24-a19f-c0545e3002f0` | `81a6873c-6e22-42f7-a6eb-126c5364f467` | No signed dated output |
+| 0101000 | `0b724883-5b02-4850-9801-58d400797f71` | `bf6fc5b6-6436-4a42-bb99-aeca4def2be7` | Held: year inferred from navigation/fee or identity unproved |
+| 0101527 | `4a1160ee-ae0c-4ef1-bfa5-da0b8324d588` | `94269111-ab9c-4e9c-9d54-d7f42e290658` | No signed dated output |
+| 0101593 | `3a428dee-e5a6-453f-807d-f230cafc02a6` | `be4c4183-5666-435e-a248-bd25c16cb081` | No signed dated output |
+| 0101988 | `aa90af9a-e61c-4f85-8b2e-41fd15e7f593` | `e4c3af09-fba0-4abd-aaf7-b4f73d3fcc22` | Retained Registration conflict |
+| 010609F | `46a5cfdc-e08c-4797-a876-9f77341d0176` | `fc9e3fb2-7894-4530-90d6-e95e2b12ef11` | No signed dated output |
+| 010651D | `f8ff9f56-9f8b-4686-8cdd-99f8a2d5312f` | `124442d9-4ce4-41ad-b9d5-9381aadbc14c` | Official URL missing |
+| 011329F | `324bd3b4-c9ac-4b31-a42d-4ef575244a34` | `8ac45eef-f95b-4aab-b2a3-c46501f122f1` | No signed dated output |
+| 011338E | `57b7c3f5-ccbd-40c1-9259-e6d577251517` | `fc9e3fb2-7894-4530-90d6-e95e2b12ef11` | No signed dated output |
+| 011339D | `977d568f-21c9-457f-8227-ccdd955bcddf` | `ad906c84-0d27-4841-9ffb-06bb471d28ce` | No signed dated output |
+| 011341K | `d5e593cb-89ca-4a59-a5f2-1ac849769bbb` | `f9079e60-e915-4305-8294-b8f8e6ca8ffe` | Held: year inferred from navigation/fee or identity unproved |
+| 011853G | `86864840-a2fa-4736-9b20-b358e21fb8ef` | `c84178e1-7b00-4148-968f-07e5e785fac8` | No signed dated output |
+| 011854G | `bab88088-c53f-41f7-8c1c-f13fab8908fc` | `1c13863c-cd98-4f82-aa72-464f697649ec` | No signed dated output |
+| 020070J | `d2d677be-7661-4a6c-ab46-b036a15fe8e5` | `2d0c8e2d-e0e4-4983-8e74-9ad0a3414911` | No signed dated output |
+| 020915B | `14b91340-13b9-400b-9c43-9761463c32c2` | `ec16f4db-facb-4926-b684-09b28f5c430e` | Retained Registration conflict |
+| 022482F | `ff06a0cc-2910-442e-9aa6-1b83e2df4b82` | `3099ff32-3f3e-4cbd-bebf-4866583bb0d0` | No signed dated output |
+| 023592C | `bcc0aebb-0c06-4408-a507-dc3d0f754376` | `f9079e60-e915-4305-8294-b8f8e6ca8ffe` | Held: year inferred from navigation/fee or identity unproved |
+| 024773A | `59842620-264b-41c9-81fc-d3249037dd6e` | `dfe6209a-0964-473c-8974-6b64b67e067b` | No signed dated output |
+| 024776J | `60b032a3-95af-4c01-82b8-8eac2012e422` | `b1d39716-0f4b-47d7-80ad-5eff0d6e58e1` | No signed dated output |
+| 031343J | `49f5930c-cce9-4595-9561-bef3bb932322` | — | Official URL missing |
+| 031353G | `0f4591fd-5ec3-46d4-bd8d-f17c68416066` | `c3be6a6c-1caa-498a-89c8-399aec543176` | No signed dated output |
+| 033057K | `73c79ca4-e5c0-498c-8d37-7939ec9d6522` | `aa05c582-0d01-4030-b703-86942f3c205e` | Official URL missing |
+| 037598D | `f6629a6c-5600-4d67-8a62-2837b4558de5` | `3fab4f9d-6d2d-4ea6-a87b-7eccf57f4aad` | Official URL missing |
+| 039989F | `5b71014d-f5b5-4f68-89c4-f6b7afde5840` | — | Official URL missing |
+| 039992M | `083fa0ce-e3be-4743-b35b-3c6c1269e7c6` | — | Official URL missing |
+| 043141J | `7dbc9086-2190-4832-bd31-39ace7cb0610` | — | Official URL missing |
+| 043144F | `58c425ce-320a-400e-b598-c89293c9e2c3` | `53a1366c-c831-482c-8849-c64049dc722e` | Official URL missing |
+| 043145E | `2a1acfb0-2dc5-4258-b119-3faafe6d2dff` | `5a0deb54-0ca6-492b-894c-86359eaf81c9` | No signed dated output |
+| 045234K | `63ef0be1-ce32-4e9a-84b2-08feebb5cfc7` | `76870b1b-d049-4ad4-962d-8de880e48bad` | Retained Registration conflict |
+| 047376B | `bbeaa827-a298-4c33-8014-eea1516281ff` | `8b824841-9eb8-4b10-9b0e-165003f14937` | Retained Registration conflict |
+| 047377A | `e7c16cc0-6b42-472d-8171-97b616aa9ce8` | `2ca62ffa-5338-44b2-a598-4f45db3d7d96` | Retained Registration conflict |
+| 048576G | `d91d484a-92dd-451b-bc98-7e45cd8aad00` | `04e3619d-3c5e-4e3c-9c18-411dad905746` | Official URL missing |
+| 048577G | `ff6d5c6b-0e0d-4c74-a662-9a89f6c2ebd9` | `2e53a69a-8d0c-43a5-8adf-cdb18dd55269` | Official URL missing |
+| 048585G | `56c6adf6-6673-4bc8-a9a7-0c35e5c9069a` | — | Official URL missing |
+| 051844M | `19780bee-14cf-4ce6-8afe-6cf84d65b539` | `e74346e7-14af-447a-a4fe-b6be582f65eb` | No signed dated output |
+| 051998D | `276fe72c-f725-4da7-bd90-c10ad5d77ace` | `1838c823-dc5f-410a-ae9d-708471d282d7` | No signed dated output |
+| 053047B | `3fa7b6b2-2f40-414e-b601-7e7949ae3afa` | `56e2378d-e039-44f7-b92d-6facb75b519c` | Official URL missing |
+| 054360G | `2136629d-d548-4c75-acf0-c6fd510b1d93` | `d9beaed7-5aa8-4a3b-9cb8-3b48df2518d3` | Official URL missing |
+| 055067D | `71f24bfe-f844-4c3f-a1de-8f8af3ef0723` | `7cf10e30-0076-48d7-8c5f-477cedf2fe28` | No signed dated output |
+| 057078G | `a0057e8b-9e2b-4831-8823-968193251dbd` | `bfb113e1-23cb-4102-9fa7-76d4c7b007a1` | Official URL missing |
+| 058296M | `b48c9cab-0674-48c0-846d-d28269f912e9` | `637cf8f3-9236-4554-a24b-c3091d8c08ed` | Official URL missing |
+| 058409G | `b835dbfa-e113-4d18-bad9-9defab8e4276` | `d2521596-374e-4d85-bd74-77a4c0708a92` | Official URL missing |
+| 058412A | `5f8da1a4-a744-4ee7-85ed-fe3d0c3a17cf` | `f5c8324d-de23-4484-9fec-d3b7e8dba339` | Official URL missing |
+| 058428D | `07471b78-3259-4569-923b-33168e166684` | `2b6ca8cb-203c-4465-92e8-df084d3cf49a` | Official URL missing |
+| 058779C | `ffcb9d38-c61e-4d00-a2ea-d9a496308dca` | `7923ee43-ccfb-4951-a9a1-be17fe8cab43` | Retained Older edition |
+| 058780K | `94478639-cdc6-4b52-9521-3b3f8c70bdf3` | `2ab1fb42-aea2-4cad-b62b-cbec7426604e` | No signed dated output |
+| 060409M | `1f2d19a0-0fe3-44df-a21b-71d2e8a78d02` | `6616ac3c-613b-4eaa-aece-3e1bae8bf07a` | No signed dated output |
+| 061666G | `8a244d6c-f159-4f3a-bd6e-d5873cf10b53` | `3868c0b0-6a56-414d-82d1-299b2c9ee592` | No signed dated output |
+| 062068M | `69b66fd2-79ff-489f-83c8-313034950f98` | `2357d9ae-bae4-4c82-aba5-a42fbced6e96` | Official URL missing |
+| 062120A | `54c253a8-aed9-4682-8e3a-69eba644ba3c` | — | Official URL missing |
+| 063687J | `b5812f30-95ae-4eb6-8585-12b2d55ac97c` | `bf522733-7b09-437f-a991-b719365d8358` | Official URL missing |
+| 063691B | `1c2413a6-d7c2-4855-8db2-bd804c4ee1ac` | `83c0552d-8024-41ab-96c5-3a63ae1a237d` | Held: year inferred from navigation/fee or identity unproved |
+| 065056B | `58d42727-db44-49bb-8b33-c12a46106ff1` | `c33b2343-9352-4683-a36a-1eebdd172105` | Official URL missing |
+| 071844A | `a23333e3-bbbd-4129-919b-20f3e64f4a4e` | — | Official URL missing |
+| 071845M | `93a6fbe6-1e9e-4247-8b6f-7e79098dfb9b` | — | Official URL missing |
+| 072249A | `e23332fd-1ccb-400a-b3c7-c77ecf270cb7` | `9d80d03a-5ade-488e-a56e-1294f6b96aa2` | Official URL missing |
+| 073349M | `620288c1-6678-459b-b3c7-c019deb192b3` | `4d56d4c1-4bc6-4343-89a0-6f3dcdee60b2` | Official URL missing |
+| 073616G | `345f7c42-f412-4671-bcce-668263a401d7` | `cf56ac80-abec-44aa-b9d7-c0de3d6908fd` | No signed dated output |
+| 073617G | `80fa1dbd-6115-4b4a-bb72-92933cd30be2` | `14aca7f0-5d9e-46c1-b178-85eec3bdb0c2` | No signed dated output |
+| 073817K | `5e1b87de-7584-43b3-997b-f85438a32e28` | `dc917c6c-36b7-4b71-8989-8858649befec` | No signed dated output |
+| 074761B | `3867647b-3ba9-4506-8dc3-7477465d4e52` | `2e1af92e-4b15-4223-9195-e3be8795b634` | Official URL missing |
+| 074762A | `dc3eb5cc-65cc-4599-b1df-c3bfd88a1c0c` | `e30f7902-99fa-4d8a-8a32-c04b15eb9775` | Official URL missing |
+| 074764K | `1771659c-f72f-4e8c-9b39-f9a52101f6f7` | — | Official URL missing |
+| 074766G | `bbbe511b-6d88-4695-9cbc-e54d577ad160` | `b41680f4-3082-461c-833f-637d01d163bb` | Official URL missing |
+| 074767G | `d23789d8-c507-492a-8656-1b1fef94e23f` | `79eba9db-4288-4fb9-b00e-5dcb0e8585a4` | Official URL missing |
+| 074769E | `3fd3ad11-9433-4255-9316-e442c27268aa` | `0c5123a0-9626-481b-bcc3-68044ef7de0b` | Official URL missing |
+| 074772K | `61913b95-4e86-4045-adc3-2efb4a6e6c02` | `4cdd3b3b-2127-46ec-8701-962b79e41d55` | No proved bound copy |
+| 074774G | `bfd17128-fe3a-4245-90f0-fc63770166b3` | `d5342add-84dd-4aaa-9950-e0f5c277860a` | Retained Registration conflict |
+| 074775G | `51411ffa-54ee-42e0-8da7-4293f8e07cff` | `ee57c225-9e8f-4784-891a-108ae817e0ed` | Retained Registration conflict |
+| 074776F | `3d31d9bf-efe0-4cc2-94a1-5df75c8ac163` | `018aeb17-ff31-4dd6-abae-29061c85c532` | Retained Registration conflict |
+| 074777E | `d06edfb1-5389-4e7f-bc8d-a10eba97c1ac` | `ad9f83e8-ef2c-4163-a89f-bd5321a20ae3` | Retained Registration conflict |
+| 074778D | `fb78cbc0-2c3c-4bf9-95fc-ac94024adfcb` | `11b492e7-e18c-4511-a795-0a03a3d19c5a` | Retained Registration conflict |
+| 074785E | `501995ae-8f01-456f-ae3e-4a53ea4e3791` | — | Official URL missing |
+| 074788B | `250ffc7a-463a-4f76-8b89-ff7ee84ad531` | — | Official URL missing |
+| 074789A | `c662a1ba-84fe-4fa1-ab8a-089fcfe7f588` | `e9198627-de20-4fc9-8118-e9fdc8b3315c` | Official URL missing |
+| 074796B | `d7f0c339-1b00-407f-8166-f21057801856` | `17cd6baa-9fd5-49ba-ba05-4b2d795d9888` | Official URL missing |
+| 074797A | `a5ec601c-c2a3-4bbf-80ad-6dfd45d94bcd` | `e903bbc7-cefc-44d6-9317-7ba84cabe7cf` | Official URL missing |
+| 074803G | `30bf1dce-09e2-48a0-9e90-f24cc174068f` | — | Official URL missing |
+| 074805F | `dfc8b56a-f650-4306-b22f-e09391c8786b` | `b71e783b-2fe9-47dc-8114-22ef4e70d3d1` | Official URL missing |
+| 074808C | `0dc8db5d-a200-4e78-9531-411327b84cad` | `4b2a23ee-5dc8-4c24-bc9b-bd5eab2ca057` | Official URL missing |
+| 074809B | `1cae9946-d9ff-4d4e-8f3d-e2804545ecd5` | `7e8d0b6c-edd6-4b23-b5c1-48ff77e19100` | Official URL missing |
+| 074815D | `3a263680-972c-4082-b138-cc66132980d5` | `259658ac-4382-4945-9d98-dd44c5e6ac26` | Official URL missing |
+| 074817B | `1d641dbd-d4ac-47ad-ae66-fed561709af9` | `1550da20-9293-44e3-b1b6-a83dbe404671` | Official URL missing |
+| 074829J | `cb2dfe89-d8f9-4f92-a00f-93ba40be34e4` | `6bc64c3d-cf58-490b-8527-5c0bc00b0800` | Official URL missing |
+| 074830E | `93a41fe9-1573-4abd-8980-2dc50b8e7358` | `f3f2b333-0008-4093-9ffc-3f2bc8c343b1` | Retained Registration conflict |
+| 075592F | `79046065-f6e3-4f04-9330-49de2906c699` | `18647a66-02f6-44aa-b9d0-5b0c1c04b594` | Retained Registration conflict |
+| 075595C | `8c71c8a8-34a8-4aa2-9db1-6e2394c671d3` | `3b02c6ac-0ef9-4d97-96e9-a336c45de5dd` | Retained Registration conflict |
+| 077361E | `b98e6849-e581-4c04-a80e-d54197ac81fa` | `32e9b224-766c-4502-aacc-c0644bca4d75` | No signed dated output |
+| 077675J | `d4c11e4b-579c-45d4-9ada-0d28a358c748` | `26842f7b-3b7f-41ce-a9c7-02290672e36c` | No signed dated output |
+| 079411F | `d5b3ac1c-98b3-4e62-87a9-ee00e22ce3ea` | — | Official URL missing |
+| 079412E | `6640a86c-1a0c-424c-9f4b-eb6eec54d156` | `9bb7f268-0f51-4b3f-93be-8e0a8ca51d6d` | Signed copy prints a different registration |
+| 079416A | `a80f6945-eeca-4c7e-a2b9-d7d27b88eb6e` | `43c1450e-f59e-4fb1-8cc8-cf887ed28e2f` | Official URL missing |
+| 079418K | `3309660c-89f8-44bd-bcf6-87277eaed84b` | `59f0e616-b9b5-4a8d-94b8-279f24f71438` | Retained Registration conflict |
+| 079419J | `88a388a2-433f-4ef4-8a96-ffae5b4f404a` | `8da297c1-b691-43ee-8801-c0975bc60ccb` | Retained Registration conflict |
+| 080522M | `fa58de6f-b0b4-4244-ab92-4e2eae7d0c70` | `5bc6c96e-ab30-4169-8fd1-cc3a04494285` | Admitted 8 February 2027 |
+| 080523K | `73e75d91-be87-43a5-a595-b6ac86974742` | `006bf95e-6a86-49cc-abd1-2c58c53aef1f` | Retained Registration conflict |
+| 080524J | `d4126970-d993-4c3c-b617-e6eae493ad19` | `006bf95e-6a86-49cc-abd1-2c58c53aef1f` | Retained Registration conflict |
+| 080922F | `fcfa6493-6e0e-4f75-8956-6b555c1755fb` | — | Official URL missing |
+| 082817B | `ed5a5139-c571-4cde-a93b-422d791c2827` | `7ef6944e-f776-468d-9929-cc15a73040c5` | Retained Registration conflict |
+| 082818A | `f5c62234-9f69-4754-9d69-38b271aadde0` | `7ef6944e-f776-468d-9929-cc15a73040c5` | Retained Paused / teach-out hold |
+| 083439D | `49c64220-6974-4ac6-a1c5-92b742ff6d14` | `2c9871e5-a9d8-4e0a-8f63-eb87d84f2e6b` | Retained Older edition |
+| 083452G | `038e21fe-33b4-4daf-a05e-8f8bf6ba64fc` | `8d0a8bb3-9e82-461e-95a5-88824f5a0e69` | Retained Registration conflict |
+| 083455D | `a1842b17-4505-47d7-9382-7c3ab202cea3` | `1a2f14b6-192e-4710-8c1d-6f6002f7c9c8` | Official URL missing |
+| 085900E | `8303d20b-72d6-4d70-afe8-5f7331f4f754` | `fc3fa5ff-387c-47df-a433-3066d5e52b9a` | Retained Registration conflict |
+| 085903B | `616a73a8-aa33-4ec4-8ae7-f462dd07fce3` | — | Official URL missing |
+| 086179F | `7b21f2fb-500f-41fe-8d13-4a902534b46b` | `b316f715-ec87-4b20-9d2e-4fdd6c8b1b6b` | Official URL missing |
+| 088511E | `f9545988-a015-4a76-a9c4-13083ae2b983` | `f190e2bf-9ad0-493a-90b1-4564c4da3867` | No signed dated output |
+| 088512D | `cb9e0fbd-4ebe-4fa0-b696-196e8cd44054` | `0eb720bb-8167-4c6c-8d8b-ffaaca7cf11f` | No signed dated output |
+| 088779K | `b2a05b20-f389-4c53-a119-532be89ddf44` | — | Official URL missing |
+| 088942D | `76d5f81a-d29d-480f-9a8b-ef94eee9155e` | — | Official URL missing |
+| 088943C | `7b99283a-7f1c-471e-a35a-1758b1dcc21d` | `bbe2591c-5748-4225-a1d5-1a9ace305fce` | Official URL missing |
+| 088948J | `b952d3f8-d9d1-4605-873e-5bb35e7fb8cb` | — | Official URL missing |
+| 088949G | `59acd3f8-3929-4205-927b-77da5ac72170` | — | Official URL missing |
+| 088952B | `abc9f601-76a1-4bf3-821f-96e3244f1700` | `ba147ba2-8985-4ae0-893a-e3fc3462112d` | No signed dated output |
+| 088953A | `04969a4e-450c-4722-b1fc-c8c10241c9dc` | `f6fdcd43-7433-4881-81f0-b51a7cdc266d` | No signed dated output |
+| 089663C | `1c88e7b6-52b0-4480-a714-f77381553795` | `5c0c8a51-4269-4d87-a169-5eb51a628832` | No signed dated output |
+| 089669G | `867ce4fc-4a51-467e-9393-e8fbc19bc1e1` | `d7dd742a-f3c1-460b-81d7-1ea4d62e69b3` | No signed dated output |
+| 089670D | `7a552ff5-a66f-4642-88c1-cf2b8e943b9d` | `60d13d80-afe5-46d0-95f4-1762d0c0fe3d` | No signed dated output |
+| 089677G | `fb787866-36e3-4956-a94b-2f4fe329d35f` | `4833e681-0b3d-42e4-8b3b-38951eeaa1b4` | No signed dated output |
+| 090294B | `8d1eda01-c614-4dae-bf16-f0207c954930` | `d4782104-8bf9-4446-b019-4948fc378395` | Official URL missing |
+| 090298J | `36451450-2997-4a88-a56e-f3ff34337894` | — | Official URL missing |
+| 090762A | `d49473fd-5a4d-4693-8db7-8166b9959325` | `cd5e0a74-3aaa-4cd3-b7a2-d68315e4bb21` | Official URL missing |
+| 091846M | `f0cff9dd-ced9-47e8-9ccc-d193ac83736b` | `68393c0b-b874-421a-85bc-f9f6ea3a8b9c` | No signed dated output |
+| 091849G | `70160fcc-e62d-40a9-9df4-cfa08fdbc06a` | `e604ebd9-8987-4f75-86d0-4d36fefc6685` | No signed dated output |
+| 093037F | `c60bce0b-35d3-47f3-b2fe-73ab6f20a783` | `fb145f2c-d82a-4e2e-a557-e1a4e406b936` | No signed dated output |
+| 093038E | `ec49e883-9768-420e-b491-9253e83cfbf2` | — | Official URL missing |
+| 093039D | `59123b05-1852-4ba9-9f6f-c2bdb20528c5` | `fbf8b2b7-f3c4-4c25-9b4f-139c868f8760` | No signed dated output |
+| 093041K | `f06fa291-7966-41bb-b2b5-954d866e0fed` | `5ae938a9-1eb7-46a0-8599-3a87965fde51` | Official URL missing |
+| 093524B | `125580a1-26d7-4fdc-a44e-4a7ad3c83c1d` | `56ee382c-124c-4981-be50-bd1baa66d639` | No signed dated output |
+| 094010J | `4f9775f1-856f-4cc9-b56a-b6fd71ac6b1a` | `e0ea691f-6ddd-4590-87f1-2d3733356093` | No signed dated output |
+| 094674B | `cc8161b8-077f-424a-a657-34d658964c7e` | `4b391a62-7283-4879-ac22-fdda0c43a878` | Official URL missing |
+| 094999C | `7689d69d-fdea-4525-9dae-3de7ff00210a` | `9d2dff1c-af8b-4cec-9ba2-007f108133ef` | No signed dated output |
+| 095000C | `8ad53e3a-35a9-40a2-ab61-71926a309af8` | — | Official URL missing |
+| 096844F | `1b57b44f-7b7e-4185-a60c-e81268d74f7b` | `180494a7-dd52-4f04-919c-ebb9a86d9ef2` | No signed dated output |
+| 096846D | `bc91b5d6-6cf7-44a9-9b39-e716150ea447` | `a74414c5-e7cf-4cbd-a685-77d23f5d2454` | Official URL missing |
+| 096847C | `27c2a2e1-f255-4de3-a6b4-e3443aa3d050` | `e8cba798-f234-4948-8df8-8f88eac282a0` | No signed dated output |
+| 096848B | `9db26103-e7ee-4980-b690-a71d6cb55c81` | `c64b35e0-cfba-4293-b5f7-dad8c1de8c13` | No signed dated output |
+| 096849A | `92f10639-dd44-406a-8f9f-92b7665f7ba4` | `6dbe5797-2fc9-4cd0-9ce4-e2038b0f3fa6` | No signed dated output |
+| 096852F | `5046fee7-e8df-44f6-9d8c-65999de8f6ff` | `a2e6f27e-802a-42dd-b9a4-9e8976c76f24` | No signed dated output |
+| 096854D | `4b048ace-ed58-42be-b583-a317facc2d2d` | `0ccc3068-4e27-4362-ac7e-45be9813f0bf` | No signed dated output |
+| 096855C | `bac943f1-067d-4487-8e47-e934581484a3` | `ef357731-d5ac-405e-980d-7b6eded1885d` | No signed dated output |
+| 096856B | `f855e4d8-d04c-4bee-9572-3c4a6aed4cc5` | `cf9bc3d9-ecf7-4b31-a4b1-5b7e1a42bcbf` | No signed dated output |
+| 098229B | `440a1187-c7bc-4b9d-b2b5-a70c33c9fcc1` | `c93419d9-b39a-4e12-af87-affb394b8c64` | Retained Registration conflict |
+| 098432K | `281254a6-2f9b-4a81-95d0-6e3f31252d3d` | `39927388-237d-42b6-8890-2bc9a3841e82` | No signed dated output |
+| 099208K | `aaa89c68-25b4-4d07-89fa-4b62120014e9` | `c2c796d9-767a-41eb-aa58-b14bbe0dbd17` | Retained Registration conflict |
+| 099436J | `c1e83c29-5812-4785-8a6f-c742b7db7d97` | `428b1462-13c5-42b2-84f7-dba79a656b03` | Official URL missing |
+| 102679D | `2ffbbf77-3fcc-4055-9d06-f873e632a738` | `43eef7eb-d062-4c4c-853d-a8206deb5d05` | No signed dated output |
+| 102683H | `64f18fc5-fe99-4782-a64f-ef7a2416854c` | `032640b1-5e12-48f0-85db-76b70a4eea00` | Retained Registration conflict |
+| 105115E | `3ff314d3-e51d-4f83-83ab-04a1461a178d` | `19b4e086-8e67-48f9-8a36-75e7df776bfc` | No signed dated output |
+| 105116D | `e467b13d-e32c-4043-8ea0-118dae2b603d` | `f6d84f63-08cb-4da1-a720-5f73de2082f5` | No signed dated output |
+| 105118B | `b255fac8-cddb-4757-b00f-2789ec2b7d0d` | `1f7fbf62-e0d7-476c-b047-9b74ca435fd9` | No signed dated output |
+| 105122F | `486ed99f-09f3-4ef5-9649-1dec1d9878d8` | `096f7cb3-769f-4d68-adeb-19bff8389155` | Retained Planner refused |
+| 105501F | `659dbdc5-711d-4128-b87e-0fc74e8bba51` | `bc71135a-f273-430f-b16a-c1fea033ee0c` | Official URL missing |
+| 106246H | `bb2cb227-0379-4554-8ca6-dc30ebb6d960` | `76d3b6d3-3583-453d-b2e7-d32cf3bda88c` | Official URL missing |
+| 106247G | `45533bd0-c9ab-407f-a05f-49328c04b158` | — | Official URL missing |
+| 106248F | `0208acbf-5ee1-4c68-8151-cbd0aa598474` | — | Official URL missing |
+| 106249E | `2300f1a6-bc73-4d65-ac1a-e57ff469c0d4` | — | Official URL missing |
+| 106250A | `01d0e49c-e37f-4bae-a504-56378f77d480` | `eb96be45-b020-4306-917a-383f2556cab6` | No signed dated output |
+| 106252K | `5bb7298a-2347-4d7c-a2cb-86855b1a63cf` | `afec6b2b-b8f0-4725-8f46-ab412e957631` | No signed dated output |
+| 106253J | `fc116130-5426-49fa-b486-035dc67a24fa` | `b750b929-c2d3-4496-87e8-d6e045d67e74` | No signed dated output |
+| 106254H | `4a2d05d0-f027-425b-a368-329938b05d4a` | `5221655f-e67a-4837-ab04-fec9cb1b8b5b` | No signed dated output |
+| 106255G | `6e65f965-5c9b-4a55-9247-ebb55c9cca89` | `56e2378d-e039-44f7-b92d-6facb75b519c` | Official URL missing |
+| 106263G | `f122eac2-f46f-47c1-9496-e2abe2e58839` | `dc976dc6-1067-4167-8f4f-ef695546d049` | No signed dated output |
+| 106265E | `3cafaead-f9db-42f3-acf3-b33a89f6acfb` | `84f40085-2d0c-4548-a99f-94c79b75f807` | No signed dated output |
+| 106266D | `be39c709-0f85-417a-81c1-3b7542db6331` | `83fceb5f-b594-4658-86cc-14725645d495` | No signed dated output |
+| 106267C | `70d148ac-530b-4511-8c10-0560c3fbdb4f` | `7da7d2aa-b068-4f3d-bddd-71df506072fb` | No signed dated output |
+| 106268B | `b9156a3a-752d-4438-8f1b-b3fb78330702` | `74266703-b874-46d8-b469-22cf485d4bcb` | No signed dated output |
+| 106269A | `627a00a2-3f92-471e-b656-5c553b0fca37` | `fcca784a-7e51-4879-9c5d-ff3eb536416e` | No signed dated output |
+| 106270H | `16550b37-ffac-46ef-9480-0e88eb2860e3` | `138db7d1-699a-4701-948f-e6f911041e90` | No signed dated output |
+| 106271G | `9b38d6a7-6e3a-4745-8c57-cc64810ea3d3` | `68f8f04e-2a52-4531-a0eb-c4a135502cab` | No signed dated output |
+| 106272F | `a1e54b29-e8ea-4951-9cb2-e0e4343c0dcd` | `7ea2ad59-9b7d-4919-9dc4-9c680c925d5d` | No signed dated output |
+| 106273E | `fef38507-50cd-49f2-9c0f-bc2b362fb18a` | `1b3997a7-e1a9-4c9d-875a-b7a581a161cf` | No signed dated output |
+| 106274D | `340468e5-c08a-4102-91a6-4328924c33b3` | `f94ac009-953c-4b97-94d5-5487958c85fa` | No signed dated output |
+| 106275C | `0ee34e63-6449-45c4-beb4-b33f2ba931a4` | `c06b0b52-93d1-483c-8bc3-62cdc0bee850` | No signed dated output |
+| 106276B | `2506f066-9c40-4ecf-ba04-759d4c342397` | `43e28dcf-cc6e-4fd7-9ca1-209cc07e1d76` | No signed dated output |
+| 106277A | `6cc69a36-667d-4fe9-a3cf-cb97b9899144` | `878eec9c-6317-47cb-82b5-8e015e0382a3` | Official URL missing |
+| 106278M | `6e2dae69-bfb4-4dc2-9991-e7b605be0df0` | `53ce7577-6540-4b94-ba05-5ae38e10f59b` | No signed dated output |
+| 106279K | `e1760367-ed5f-4292-93ab-644b37f73692` | `74266703-b874-46d8-b469-22cf485d4bcb` | No signed dated output |
+| 106280F | `18bf9574-a221-484d-b40f-e8a7b25a0c18` | `7a6fe36d-f125-4f7a-9fa8-fcb2e4e1008e` | No signed dated output |
+| 106281E | `b4f53638-212a-4ba5-9474-3431b4c041e3` | — | No proved bound copy |
+| 106282D | `e9e3dd12-c6f4-423e-8a7b-e35d1d6f7c27` | `7aff85f8-b9e4-48f5-b482-bcf4c8576464` | No signed dated output |
+| 106283C | `a3f5a9f3-25a6-495c-b63a-dfa3c71a5e6b` | `105a76d7-3921-4e58-a78b-81e78a11a09f` | No signed dated output |
+| 106284B | `714fa224-6b1e-4786-90b5-4c455010555e` | `7ea2ad59-9b7d-4919-9dc4-9c680c925d5d` | No signed dated output |
+| 106667J | `5e9744dc-c009-4d76-b14d-b0df81688dc7` | `fce8d0b5-4e86-4db6-be10-89b46895cab5` | Official URL missing |
+| 107188E | `3e46b7e6-a131-4858-8e2d-53a7a2f9a88d` | `a39f38e4-c279-43fe-a9b8-56a37b0825f8` | Official URL missing |
+| 107189D | `0e2e4c6a-ea89-42e8-a7ea-3bd5f45c7011` | `635bd5c7-ef67-46b5-911c-8b96e2c0e2dc` | No signed dated output |
+| 107190M | `cccd96d3-3494-4a12-8cb0-a704a86f4de0` | `752548c5-cb56-4edd-a14a-56413597aed6` | No signed dated output |
+| 107690B | `b9da4b5e-8cc1-4b5a-a037-778c4ef984e9` | `badd403b-2b96-4732-9efd-b551c8d08215` | No signed dated output |
+| 107693K | `ae25a63a-e4ea-44d6-8df3-b562c89eaa8f` | `129fc32f-cb51-4de8-b51a-c17af190a26f` | No signed dated output |
+| 107695H | `53d67036-708c-45ed-bc32-b24e49a53284` | `bb4c78f1-c3ae-4a97-bae1-1beddfa2b034` | No signed dated output |
+| 107766J | `63ea3886-55b4-4b3a-9b6e-ed26401362c5` | `76870b1b-d049-4ad4-962d-8de880e48bad` | Retained Registration conflict |
+| 107770B | `7de9ea6e-2fc9-4791-8d47-9c53d3c344c6` | `032640b1-5e12-48f0-85db-76b70a4eea00` | Retained Registration conflict |
+| 108812M | `26a8936f-05cd-4f38-8e3b-7104fddcb241` | `58b5337b-56d5-42a0-8f92-9253086aa3f8` | No signed dated output |
+| 109279H | `e3ba6b4c-bade-4ea8-a752-365461aab12c` | `2936c2a9-aa28-4e76-a0d9-4f7fd3476fe9` | No signed dated output |
+| 109280D | `3c1a72ea-09d9-455d-956e-c1cf0cc93fec` | `58e23bf3-aa0a-4cad-b174-b3cb974f5bea` | Retained Academy calendar conflict |
+| 109281C | `bf328dcc-4828-4349-a701-2281253fbd28` | `ba9dfdb6-fa33-40be-93dd-49df12e8fb38` | Retained Academy calendar conflict |
+| 109282B | `1cbf6e42-42de-43ff-a8fc-0776d50b00c4` | `5f8e9c32-2134-46d4-adb5-ce8b5b41e00a` | No signed dated output |
+| 109283A | `9a109aba-c123-4064-815c-72a57e8af0f0` | `200bd7fc-f743-46f9-b1cd-26c1d16d92b4` | Retained Academy calendar and identity hold |
+| 109330K | `06674054-935f-427e-8bcf-c21b632966eb` | `08a8d65a-9022-4adf-b6ed-41d7cc882f1b` | No signed dated output |
+| 109331J | `16967d4b-4615-4330-81a6-7917a0129cfa` | `cfcfba4f-bf39-431b-b00a-3ce054774836` | No signed dated output |
+| 109332H | `889474d0-f4b9-4782-888c-8d0b83cab5c8` | `cfcfba4f-bf39-431b-b00a-3ce054774836` | No signed dated output |
+| 109403J | `8be1ae1c-7dfc-4df5-b3cb-97c9ce2e6861` | `fa998a17-6c88-4d5a-882a-e57dad21d517` | Retained Registration conflict |
+| 109404H | `79532554-bff8-4107-811e-ed70153dc7a3` | `b2359b30-4cad-4b70-b9d5-6b4a3ffa8175` | Retained Registration conflict |
+| 109405G | `d3712244-d72d-482e-8b26-6d0ecaa0e178` | `b2359b30-4cad-4b70-b9d5-6b4a3ffa8175` | Retained Registration conflict |
+| 109406F | `ceb9e3e5-7d06-4b97-a794-aba60325c21c` | `b2359b30-4cad-4b70-b9d5-6b4a3ffa8175` | No signed dated output |
+| 110619E | `e216bd76-ae09-4d62-84a8-e30653ff10a8` | `814fbd6c-db40-47b2-829d-85f1751a56df` | Official URL missing |
+| 110621M | `213e0973-31d2-4e1c-a3a1-35c9bcbfee3d` | `a8e45dd9-7e5d-42a3-bb31-ee50ffaca184` | Retained Registration conflict |
+| 110622K | `903c5153-0672-42c3-b71f-8eb900cedb7e` | `a8e45dd9-7e5d-42a3-bb31-ee50ffaca184` | Retained Registration conflict |
+| 110754J | `8b6f9bc6-719f-43e7-b786-fefa5279185b` | `b7e8c449-a06c-431f-81c0-014029ad0002` | No signed dated output |
+| 110755H | `99a8c888-c806-46b3-97d6-446f86ccc867` | `da4e7360-b858-41fc-a97e-0eebdcf78262` | Official URL missing |
+| 110756G | `c30ced76-8f0a-42ff-b52f-6723e4fc6c01` | `69fc66a4-d78b-4190-8530-470135fd910d` | No signed dated output |
+| 110757F | `a2a67360-f46a-40aa-bddd-462cbaa15fe7` | `145356e9-fa9f-47d8-a602-e5500d59f52d` | Official URL missing |
+| 110758E | `f7a79447-5ec2-413c-930c-de2d25f27b74` | `61037c0b-2d90-4c64-ad64-bf4624e956a9` | No signed dated output |
+| 110759D | `9eedb853-7e33-4264-8619-338367ef1935` | `f5db6d9d-ee17-4441-9f3f-1f8179d0f389` | No signed dated output |
+| 111206G | `3a601b61-6d49-415f-aa77-9d0946122ac4` | `00397edc-2e3e-4684-93af-8291ec2d6505` | Official URL missing |
+| 111208E | `9611d82d-d66c-44a8-85b8-3dc98410909a` | `e2759e4a-6293-4b6a-b65d-4693fe24a4a8` | Official URL missing |
+| 111238K | `14d82b51-02f9-40b8-a8b6-a075cba3f6b3` | `b7efebec-3f58-4ff0-909a-00695341d252` | Retained Registration conflict |
+| 111239J | `9e1ae758-b04b-4c29-ad22-37c870577a1f` | `496252a2-10fa-414b-99cf-32be28b052cd` | Retained Registration conflict |
+| 111463A | `07d6c251-c66d-415a-be0f-87c9d9e765c9` | `3c6f768b-e5d0-41c2-adb6-36ea9690dbd2` | No signed dated output |
+| 111464M | `d810fcea-54a4-4dab-ae02-ccfbcf3ab34f` | `9ad189a4-2a5c-4169-90b5-97d8a2760e6e` | No signed dated output |
+| 111907M | `ad6ddd10-ea86-4fcc-811e-cd467fdec348` | `41e6f489-6b4d-4983-ae06-f5c427e02168` | No signed dated output |
+| 111913B | `2d792c2b-79b7-450b-95c4-9035455e0610` | — | Official URL missing |
+| 111914A | `5990e86d-6584-4323-9728-0622db0b4662` | `5b6971a5-0b02-4036-848c-15bdf9640df6` | Official URL missing |
+| 111915M | `23693058-c268-42f9-b085-2457a1d63ec4` | `2ba4de36-a08a-4b65-bb90-5008dd95e058` | Official URL missing |
+| 111916K | `fbfae5e5-8709-4100-b81d-cb445e7762fb` | `e1affa5b-cdc0-410c-af7b-e651e83811fb` | No signed dated output |
+| 111917J | `d65b7648-8fd9-4d1e-895a-e7603b3cac47` | `140dab1a-ba4f-443d-b6f0-29ef4509de42` | Official URL missing |
+| 113273B | `4a8b8766-18c4-4197-bf01-6866b15a3200` | `1ae87137-3792-4059-a37c-934b3b3b5162` | Official URL missing |
+| 113343D | `98dbb418-e1f0-4c0f-b213-9874b0c06b05` | `63185ed4-771c-472c-bd68-6535e2842b49` | No signed dated output |
+| 113436K | `3bdf5635-26d3-4259-8645-7855fa4f4e38` | `c432eea8-7b1b-4dd7-bfe2-3480911e34f3` | No signed dated output |
+| 113534H | `d48bba64-13f4-4f1d-9a36-5099f805aef4` | `f63094a6-5414-482b-bcc7-a07852dfd6c6` | No signed dated output |
+| 113538D | `df91d7f7-4726-4366-88df-8891e4ae06e6` | `fc9e3fb2-7894-4530-90d6-e95e2b12ef11` | No signed dated output |
+| 113539C | `e7569478-85d0-415c-b379-ffcb5f1d8654` | `fcca784a-7e51-4879-9c5d-ff3eb536416e` | No signed dated output |
+| 113546D | `8417dc18-f771-4465-975b-4834e2943646` | `7ea2ad59-9b7d-4919-9dc4-9c680c925d5d` | No signed dated output |
+| 113547C | `54d4f2db-efd6-477a-bc1d-e85cb8dffb41` | `14fc790e-f507-44e4-b404-bc0e67dc8ac2` | No signed dated output |
+| 113548B | `118be049-d914-4e76-adf7-b2dafb54a4aa` | `53ce7577-6540-4b94-ba05-5ae38e10f59b` | No signed dated output |
+| 113568J | `3856121c-8ad6-4f10-a1ec-a94d180f6299` | `b52f2e0c-9324-43e4-959d-ba7d582b4a4d` | No signed dated output |
+| 113569H | `c87cf22d-42be-463f-98c4-373e9f148100` | `74266703-b874-46d8-b469-22cf485d4bcb` | No signed dated output |
+| 113654M | `93308900-253a-44e6-ba12-c0e69db19807` | `fb95d912-1d77-4a01-89ce-d23fa35558f3` | No signed dated output |
+| 114010F | `e6280fef-e1aa-4bae-85ee-cecc2b941332` | — | Official URL missing |
+| 114011E | `ff202932-75e8-4d78-afa1-86de5670ab25` | — | Official URL missing |
+| 114012D | `4477509f-1951-4eb9-97f5-ac35307aecfc` | — | Official URL missing |
+| 114041K | `493d6919-1c19-45bf-bd71-e07d4efdc30e` | — | Official URL missing |
+| 114104M | `c30fca4b-8efb-4cc9-a8fa-b5127b0ee16e` | `1cb61d37-aa5c-4c8a-9914-9fc8bde4a23f` | No signed dated output |
+| 114105K | `f5423f39-252d-4d55-bb58-643f471d41d6` | `cead362d-9993-44c9-afa3-141c9b919403` | No signed dated output |
+| 114453A | `eb9dbd55-682c-4d15-aeaf-0e475dd666a5` | `dad00a7f-431f-485b-a7c2-c840d5ad1384` | No signed dated output |
+| 114940H | `2ebbf8d5-0b4b-430f-9f7b-1fe152549f04` | `ae8ecf88-793f-4e56-9a30-b8c02ae11c00` | No signed dated output |
+| 114941G | `fc27ce94-f39b-43d5-a68b-a4894af8c1f7` | `fb397e8e-0035-4fc5-9677-dbbdd75120a9` | No signed dated output |
+| 114942F | `5131a5d1-0a05-48a9-aa52-9ceef631b20d` | — | Official URL missing |
+| 115225E | `363ab66e-6a4d-4e80-acc2-880d6e96acfd` | `1a35af91-0e2c-4a31-b198-03610d7d98c7` | No signed dated output |
+| 115226D | `ce6ab896-e8c5-4495-b372-b8a2d6fc5c9c` | `74f67855-e7e9-43f0-9c7a-f3c5f07e1231` | No signed dated output |
+| 116629K | `0f12bea0-4a3e-406b-afa3-fe71a85d7630` | `97c30e58-f41e-40f5-8fd5-b83084a02364` | Official URL missing |
+| 116630F | `03836260-0782-43a8-a75a-4196546279ff` | `f5d3322c-fa70-47bb-87b7-f380d85e6c69` | No signed dated output |
+| 116631E | `c2c83c1b-cee6-4f7f-a3b0-a351d040a8e7` | `d3d581b4-3b34-4c36-9bd0-3739583231ac` | Official URL missing |
+| 116863M | `abcd3b0c-0fc8-43c2-90d2-addf2d54a161` | `ee3e9b93-ea12-40ac-ad76-42724d429ccb` | Held: year inferred from navigation/fee or identity unproved |
+| 116921F | `2e28e445-13c7-4fd4-9dc3-82049ca55ccb` | `06c9df7d-00df-42e4-aabc-7901a3397c30` | Retained Paused / teach-out hold |
+| 117735M | `15dced9f-f35e-43e2-a2af-bf6c7e6b3a4e` | `8900a6e7-61a4-417c-bf15-86a22c332e8d` | No signed dated output |
+| 118384K | `5b3edf4c-b9cc-4813-8a19-ef72d9e9009b` | `daa3c0b7-5750-4c80-935b-ed2fff3884ff` | No signed dated output |
+| 119231H | `ad5c8cd0-5553-4770-96b0-b4f279ccc124` | `48c5870b-a7f1-403e-a652-b73802c6296a` | No signed dated output |
+| 119309B | `c8c66b6c-a1fe-4182-97b9-2043174a5d15` | `7ba51cad-cc9f-4a30-a217-8fd76ffa46b3` | Official URL missing |
+| 119310J | `bfb2e7a1-6b77-4e6f-809b-f37695f425d5` | `e9d44400-4b46-451f-a3ae-4c7be4f9c089` | Official URL missing |
+| 119403D | `ebbf8022-780c-4377-a4f6-0da46768889f` | `0b0e3db4-4795-43c6-a414-72b7d7fa6967` | Retained Registration conflict |
+| 119623C | `df04b388-4ba9-4960-97db-643842f7515e` | `381d7e7b-cb5e-4596-83b9-6083e85c981a` | No signed dated output |
+| 119701E | `4960f49a-c6d2-484e-a219-ced78785c902` | `c791981e-623c-4cc6-81d9-709f0d51d55e` | No signed dated output |
+| 119703C | `a17a43ae-cefc-4b93-b1e9-5b145c1ab3e3` | `d79be7d0-64ae-4303-b9da-dcf1e1a3db53` | No signed dated output |
+| 119704B | `a3a642fd-bdf6-48e5-af10-d5109c916929` | `5e174dd6-acc4-4df1-a128-2ba590c07264` | Official URL missing |
+| 119715K | `49c58808-1dc8-4cc2-b767-a6bd1e38fddc` | `316798e9-4781-4458-9901-a1be37cfa53d` | No signed dated output |
+| 119716J | `57851cf6-cacf-47ed-bfd6-bf11d0ce52c6` | `04679c1f-9f2c-4411-9acb-620d5743b19e` | No signed dated output |
+| 119717H | `51414786-12fc-425a-90cd-cf6667996235` | `9091845f-c4f4-4567-8304-f44981ea46e1` | No signed dated output |
+| 119718G | `f9cbb1cf-9512-4de1-bb80-9ec9b4a1bcf5` | `764d804b-ea6e-444d-9330-6fd9007ec112` | No signed dated output |
+| 119719F | `e78cab2a-290b-4c26-a90e-ada13b5d2760` | `7197439f-00ad-417a-ae78-18d7fb02a891` | No signed dated output |
+| 119733H | `96ee9d6b-0d07-42d1-9ea3-b0e8e4931a88` | `90964116-b083-47f3-a287-84e5f3dd1b0c` | No signed dated output |
+| 119734G | `dc754c15-212d-4c06-9a71-648ee4aa9515` | `dd50cc69-7f14-4e2b-8cda-b6e401cadf38` | No signed dated output |
+| 119735F | `4200da89-f7a8-44ed-bbe5-2096cee09a2a` | `af16c844-e93c-496c-8c2a-070a404de0f8` | No signed dated output |
+| 119736E | `e621564f-9ee7-439b-b486-06825b4da06d` | `7233f3bf-1e37-4b61-a471-ea460a7bee68` | No signed dated output |
+| 119737D | `fc4fa191-f047-443f-8c87-351d20907e29` | `3e4a044d-bbef-4d7b-ba2d-ae9081c30a8b` | No signed dated output |
+| 119738C | `e71d0ff0-6335-4f19-8db7-e7c1acbbc465` | `c3f4c806-e408-4567-aeb3-be51fd4bb1b6` | No signed dated output |
+| 120164D | `cbe6dd18-8224-4480-ac7c-5c6664bef59b` | `de45bcbc-fdfb-4b08-aa5a-c7bca35eaa95` | No signed dated output |
+| 120165C | `a84049cd-3ea1-476c-9390-b4044d49e2b8` | `6c86efe2-2b49-43b9-9360-4ed255843d06` | No signed dated output |
+| 121083H | `1f401663-24ee-4292-804d-8ca2a41196fd` | `8834b5ab-7810-46c9-bb28-76cc12e6ae1e` | Official URL missing |
+| 121086E | `fa718247-064b-4ed8-b354-e1ae58d2c5b0` | `78c856c6-6214-42d0-9dda-6c6ef65f4b6f` | No signed dated output |
+| 121091H | `15199df2-b0e2-4438-8932-e6a18a29f4be` | `fdef35d2-59d0-468d-bc5c-31a3b269e805` | Official URL missing |
+| 121094E | `3c394974-e833-4825-a58e-fab65ba936ae` | `e29000b8-4482-4700-8fd0-617dadecbef4` | No signed dated output |
+| 121096C | `0b8afb8b-e67f-4913-8556-a69d7b2598d8` | `340433b1-81ea-45a6-9830-369100f30b31` | Official URL missing |
+| 121179M | `ff005358-f0b7-475e-abeb-f8d47c6e4fee` | `399f34c2-4303-444c-9de1-1014fef55e6e` | No signed dated output |
+| 121225K | `e640a320-37db-450f-a2cf-729721a072d0` | `f5f8c7b6-f432-4446-ad1b-7818c7ef2158` | No signed dated output |
+| 121226J | `c611ff30-62e7-4837-a913-309d98de2f0d` | `f16733ed-25e7-4866-8961-cf06d0f75383` | No signed dated output |
+| 121227H | `66c9b6a4-8fa3-4dbe-8e0d-4cb4659bce3f` | `f99f3653-963c-48a4-9368-b6aabbfdb0fa` | No signed dated output |
+| 121292K | `339fdfab-2366-422a-91f7-5a82b2cafbfd` | `4c9f378f-9c2e-49cf-8eb3-fb1eecddca1c` | No signed dated output |
+| 121359G | `6e845b31-fbfc-4f97-ab71-dcb37f429ffd` | `9fd1c882-0bdd-4efb-a6a1-70b2bd865eef` | No signed dated output |
+| 121501F | `de83f5d7-a793-449e-9bbd-130e7d07e05b` | `b5fb47e4-0c70-4a15-b69c-fcc32b4ef08b` | No signed dated output |
+| 121751K | `0b78be3b-df99-4811-8a27-a7fbc1b5ff8b` | — | Official URL missing |
+| 121752J | `80017812-5c4f-4ef6-89ba-b0b2de9dd161` | `09c600c0-f2aa-456e-be91-8f9c2fff946a` | No signed dated output |
+| 121753H | `d6cd6740-15e9-406e-9fc9-2350cc7255c6` | `5c34c2e2-8763-4a9e-9b85-dbd9b367f668` | Official URL missing |
