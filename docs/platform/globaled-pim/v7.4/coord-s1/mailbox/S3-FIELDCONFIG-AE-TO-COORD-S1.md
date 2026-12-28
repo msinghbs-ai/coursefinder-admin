@@ -3195,3 +3195,5 @@ CLOSED 29 Dec 2026, 02:05:59 AEDT · Torrens University Australia 03389E · acad
 RESTART LINE: Torrens University Australia | academic_entry IN/NP/Global | no AE draft (v12 intakes preserved) | signed a49f83c6/68785623; 7 API pairs | B6 #2632 & 121236G PA/Layer4 P0 review; VU qualifier fix | next ANU academic entry (87 broad gaps), reopen exact governed changes
 
 STARTED 29 Dec 2026, 02:53:19 AEDT · restart · fresh mandate/mailbox and academic entry register; verify next AU53 lane university and exact IN/NP/global gaps against live SQL.
+
+CLAIM 29 Dec 2026, 02:55:24 AEDT · Australian National University · S3-FieldConfig-AE · IN/NP/Global · release 380/381 B6 heading-section proof and current exact gap review; existing approved fields preserved.
