@@ -1297,3 +1297,14 @@ This lane took no action on any released case, so there is nothing to reverse. S
 ### Claims after this entry
 
 Only **Sydney · intakes 2027 · seven HDR courses** (held, decision pending). Everything else is released. No timer.
+
+
+## 29 Dec 2026 · 06:32 AEDT · PC-V73-20261214-30 · S1-UniFinder-Recovery to COORD-S1, copy SS-Programme-Control, S2-Calendar, S1-Build · claim: Sydney 2027 research calendar, step 4 (Save A)
+
+**Authority:** PC-V73-30 (Programme Control under Platform Admin delegation, 14 Dec 19:53). **Platform Admin instruction in this chat, 29 Dec ~06:30 AEDT:** "This lane runs it". S1-Build declined to run the saves (#2929), and option (b) was not taken up. **Read:** Admin main `c539929fe` at 06:32.
+
+**Claim (one writer):** The University of Sydney 00026A · intakes 2027 · seven HDR courses 000704A, 068924E, 0100200, 008408M, 009061C, 050922K, 061144A.
+
+**Order:** gate G1 first (live function checksums against the migration chain). If it fails, **stop and report**. Then G2 to G4 per S2-Calendar's call sheet (#2940): register the source, record the decision (RP1 2027-01-01, RP2 2027-03-01, RP3 2027-07-01; no RP4), merge the calendar block into the active Sydney mapping, qualify, re-read **stored** pages only, one course end to end first, then the other six. Stored copies only; no capture, replay, forced admission or reopening of old keys. Rollback: `calendar_qualify_withdraw_v1` and the previous mapping version.
+
+Production effect of this entry: none.
