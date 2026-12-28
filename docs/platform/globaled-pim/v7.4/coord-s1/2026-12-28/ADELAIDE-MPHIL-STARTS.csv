@@ -1,0 +1,12 @@
+# md5 5f26bb3f357a660b4596afcf4632af30 over 10 lines. One line a row: row|field|evidence, full ids, field is the word fee or start. Lines sorted by byte order, joined with one LF, no LF at the end. Values and dates are not hashed. Own code looked for in the full text of these copies and of the university's other stored research pages and PDFs: not found for any.
+university,code,course,field,value,row,evidence,codes_on_page
+Adelaide,115975M,Master of Philosophy,start,January,c3adcab4-bb3e-476f-ba1a-78f7bc45c239,5abb5720-df73-4798-a771-de4167813dc6,116009E 116007G 116011M
+Adelaide,115975M,Master of Philosophy,start,July,4401fc51-6cf0-4d27-b021-65ff887568f5,5abb5720-df73-4798-a771-de4167813dc6,116009E 116007G 116011M
+Adelaide,115977J,Master of Philosophy,start,January,64021df9-d87a-42a3-99c6-96f942681092,5abb5720-df73-4798-a771-de4167813dc6,116009E 116007G 116011M
+Adelaide,115977J,Master of Philosophy,start,July,626bf683-fe80-4a3b-963c-529c47af6709,5abb5720-df73-4798-a771-de4167813dc6,116009E 116007G 116011M
+Adelaide,115995G,Master of Philosophy,start,January,2d55a278-13b3-4d6c-81a2-66fbb46bbbaf,009d616f-1c7e-42a9-b13a-5c0724650167,116009E 116007G 116011M
+Adelaide,115995G,Master of Philosophy,start,July,f9983053-b130-40a2-8243-4d68ed28abfa,009d616f-1c7e-42a9-b13a-5c0724650167,116009E 116007G 116011M
+Adelaide,115999C,Master of Philosophy,start,January,821dffe7-015d-48a0-bc60-e10d23d9a7ff,9b1b34bf-fbea-4cf9-be24-82b20c9e3fc4,116009E 116007G 116011M
+Adelaide,115999C,Master of Philosophy,start,July,c3c3fbce-0ab3-4544-a8c8-13e0377e4147,9b1b34bf-fbea-4cf9-be24-82b20c9e3fc4,116009E 116007G 116011M
+Adelaide,116001B,Master of Philosophy,start,January,8c93ae18-f41c-4c37-bd7a-75a3199bed68,a678341c-97cc-486f-8851-72e8f1d44c37,116009E 116007G 116011M
+Adelaide,116001B,Master of Philosophy,start,July,129f36b2-0f44-416f-8334-ff099557839d,a678341c-97cc-486f-8851-72e8f1d44c37,116009E 116007G 116011M

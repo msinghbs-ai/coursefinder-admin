@@ -1,0 +1,21 @@
+university,old_code,old_name,old_weeks,code_on_page,its_name,its_weeks,group,proof
+Curtin,029345C,Bachelor of Agribusiness,156,118499K,Bachelor of Agribusiness,156,A,"c8143953, 19 Dec"
+Griffith,003428C,Bachelor of Commerce,156,115630C,Bachelor of Commerce,156,A,"170f88d3, 29 Sep (later copies print no code)"
+Edith Cowan,0100518,Bachelor of Arts,156,117518J,Bachelor of Arts,156,A,"3e4813c0, 21 Dec"
+Edith Cowan,0100519,Bachelor of Design,156,115038H,Bachelor of Design,156,A,"3d42b549, 20 Dec"
+Melbourne,089646D,Master of Entrepreneurship,52,107114A,Master of Entrepreneurship,52,A,"7323c9a8, 18 Dec; the 2027 fee table (c929065c) prints only the new code"
+Melbourne,093002F,Master of Teaching (Early Childhood and Primary),104,107556H,Master of Teaching (Early Childhood and Primary),104,A,"cad06c49, 19 Dec; the 2024 fee table prints the old code, the 2027 one only the new code"
+Southern Cross,016157C,Bachelor of Business,156,117759C,Bachelor of Business,156,A,"e3a3a9e6, 20 Dec (the page also prints 117755G, Accounting)"
+Southern Cross,115141J,Bachelor of Business,156,117759C,Bachelor of Business,156,A,same page
+Southern Cross,115142H,Bachelor of Business,156,117759C,Bachelor of Business,156,A,same page
+Southern Cross,019840D,Bachelor of Information Technology,156,117765E,Bachelor of Information Technology,156,A,"a7ae8a71, 20 Dec"
+Southern Cross,086031D,Bachelor of Information Technology,156,117765E,Bachelor of Information Technology,156,A,same page
+Southern Cross,086102E,Bachelor of Business in Hotel Management,156,111082C,Bachelor of Business in Hotel Management,156,A,"af2c3423, 20 Dec"
+Southern Cross,097605B,Master of Information Technology,104,117757E,Master of Information Technology,104,A,"039210b0, 20 Dec"
+Southern Cross,104730A,Bachelor of Science,156,117712G,Bachelor of Science,156,A,"8b35bbdc, 20 Dec"
+Curtin,003890C,Bachelor of Science (Physiotherapy),208,108991C,Bachelor of Science (Physiotherapy) (Honours),208,B name changed,"e6406cb1, 20 Dec"
+Swinburne,085378G,Bachelor of Education (Early Childhood),208,0101392,Bachelor of Education (Early Childhood Teaching),208,B name changed,"e2012cea, 19 Dec"
+Melbourne,121270E,Master of Agricultural Sciences,104,085097E,Master of Agricultural Sciences,104,C wrong way round,"ours is the NEWER code; the page (6cded8ff, 20 Dec) and the 2027 fee table still print the older one"
+Torrens,121236G,Bachelor of Health Science (Western Herbal Medicine),156,099641D,Bachelor of Health Science (Western Herbal Medicine),156,C wrong way round,"ours is the NEWER code; the page (b2bb747d, 17 Dec) still prints the older one"
+Deakin,075374E,Master of Applied Science,104,075373F,Master of Applied Science,104,C two courses,"075374E has its own page (health and disease, 89deba21) that prints its code"
+Curtin,050344F (archived),Master of Urban and Regional Planning,,121207A,Master of Urban and Regional Planning,,D link only,121207A is ours and active; its old page of record prints 050344F. Own page copy dc18d3f0. Links route after step 1
