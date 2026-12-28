@@ -766,3 +766,34 @@ The same-hash stored text on 32 exact CRICOS marketing pages breaks down as 22 n
 | 117502F | `71e47469-cdb7-41ef-bceb-596449ab7cc7` | `954bb301-dc81-4d49-a66f-77a8e2c29b9b` | Semester 1 | semester |
 
 UWA 2027 row 726 and AU53 I28:J28 updated. Handover: exact semester leads retained for a source-backed recheck. No draft or switch. Proceed to the next assigned Flinders batch.
+
+### 28 Dec 2026, 22:56:19 AEDT · S3-FieldConfig · UWA international guide corroboration for 22 exact marketing leads
+
+Guide `36fd36db-f95d-4c0e-b38c-c8248e30ab37`, current signed text `770e4fe3-68a5-4059-94d9-b625208a4b38` and signed PDF coordinates `2c59efcf-dae9-4762-bbc0-03e4e60daa7f`, matching stored hash `19fe5fcf3e8c7b1ba2b3d4527fd540a8e2ab53e6e4ff56f910efed5d15f54128`. The 2027 international edition provides exact CRICOS and the same-row intake month for 20 of the 22 distinct own-page semester leads. 18 are February-only and two are February/July. Three codes repeat consistently. The seven rolling, January and trimester cases from the earlier read stay outside this join. Retain any printed visa restrictions when enlarging the scope.
+
+Readiness: the signed PDF result has coordinates but **zero typed tables**, with an unparsed earlier page; the live intake companion check requires one proven course on the evidence copy. A multi-course guide and the exact marketing page form corroboration only on the current route. Keep guide source role as offering edition, marketing source as named semester, calendar `afa892a0` as date. Do not broaden the guide to a companion URL pattern or use its 2026 fee headings. **123 dated / 202 missing unchanged**. Zero new reads, admissions, activations or captures for UWA in this check.
+
+| CRICOS | Marketing copy | Stated term | Guide PDF page and month(s) |
+|---|---|---|---|
+| 102859M | `8a9f08b5-8382-465d-ba10-66366841a02a` | Semester 1 | 104: FEB |
+| 102861F | `04e4efd6-d6db-4f4f-a110-236bc351da2d` | Semester 1 | 105: FEB |
+| 102870E | `4e54b169-cb76-41ce-9cbe-e9d21b04eed7` | Semester 1 | 104: FEB |
+| 102871D | `f15eb3f0-ce54-4d17-900b-d2277a793032` | Semester 1 | 106: FEB |
+| 102873B | `5cbd512b-7a74-4b35-9ea8-db33749bbdd6` | Semester 1 | 104: FEB |
+| 102874A | `d8a5b883-126e-47d6-89e3-6a5961d80e19` | Semester 1 | 107: FEB |
+| 102875M | `9fbaeee9-55fc-47a5-9964-8732fceab905` | Semester 1, Semester 2 | 44: FEB, JUL |
+| 106473H | `38ee2bba-f886-46c5-af88-2afe3dd6226b` | Semester 1 | 107: FEB |
+| 106474G | `0cd62969-2747-49e3-af4e-817ebb1acf18` | Semester 1 | 70: FEB / 106: FEB |
+| 107430M | `b75be156-c918-4538-a7b8-a787cd1bcbf4` | Semester 1 | No aligned code in checked PDF coordinates |
+| 107481M | `0842d0f5-b0d7-43dd-b9da-9241a464ac2a` | Semester 1 | 70: FEB / 105: FEB |
+| 107846J | `26340b9a-7e33-4719-b358-2044eefd9114` | Semester 1 | 105: FEB |
+| 107847H | `1fb33b58-60e4-450e-8114-4c3d39b5baa9` | Semester 1 | 106: FEB |
+| 108369C | `97f48d51-fc51-4835-a61d-0a444fe41e4e` | Semester 1 | 70: FEB |
+| 108370K | `ed7fcff1-da34-46fc-a8a5-0f2a5428d898` | Semester 1 | 69: FEB |
+| 114376J | `97018036-60a4-455d-8356-5eec3a279db7` | Semester 1 | 107: FEB |
+| 114454M | `4d394509-b2c1-4aa4-ad89-25f26012790c` | Semester 1, Semester 2 | 104: FEB, JUL / 106: FEB, JUL |
+| 114455K | `7c97db9e-4fc8-4356-b0b8-cb13fbab98db` | Semester 1 | 70: FEB |
+| 114458G | `286aaf1c-b75d-4e93-97d4-6e190c979508` | Semester 1 | 70: FEB |
+| 115386K | `472610b1-d235-4640-93a3-0fa8f4edcc71` | Semester 1 | 69: FEB |
+| 116858H | `dc27afa5-4c0a-46b6-931f-01dd06378c38` | Semester 1 | No aligned code in checked PDF coordinates |
+| 117502F | `71e47469-cdb7-41ef-bceb-596449ab7cc7` | Semester 1 | 107: FEB |
