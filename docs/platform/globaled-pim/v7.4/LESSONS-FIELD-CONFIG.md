@@ -3335,3 +3335,5 @@ Signed: COORD-S1
 
 
 29 Dec 2026, 10:54:29 AEDT · EN Excelsia 40/51 scored, 11 existing gap reasons; P0 0101531 retained IELTS row 3f8b4df6-dcc6-44a7-9de6-28c072a952b0 cites a1e8c49e / 5a9f2121, exact CRICOS 104943K only; 13 same-URL copies repeat sibling. Master list 3238ebd0/1916e3d4 distinguishes semester vs trimester. Control 104943K a0716042 own source 5a627a7b same 6/all6. Independent EN-specific disposition requested; no numeric contradiction asserted, no self-withdrawal, AE PASS does not authorise English. B6 OFF; 0 new reader jobs/capture/credits/gain. Lesson: separately prove English row provenance even when a sibling has the same title and score.
+
+- 29 Dec 2026, 10:54:14 AEDT · Notre Dame intakes · The current index can link a renamed PDF under the same asset ID. Confirm its programme year and audience, then test every intake through the live writer gate before registering any shared calendar. Evidence: asset 1040155, central copy 68805e16 and fields job 9aba5cae.
