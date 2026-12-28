@@ -6015,3 +6015,5 @@ Signed: COORD-S1
   - **New PR names:** none.
   - **Needs Platform Admin:** (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108) ((76) closed at 22:05), and Victoria 103254K's two 2027 starts (his own "yes" in S1-UniAdmit's chat).
 Signed: COORD-S1
+- Finished (read back): 28 Dec 2026, 22:26:00 AEDT · COORD-S1 hourly run (scheduled 22:19). Records #6463 (STARTED) merged as eabcb27 and #6464 merged as b40aa25, read back against main: release 371 (the only one, after 370), the 22:25 lane answers, the 22:21 scoreboard row, the 22:25 log entry and one lesson, each present once; no conflict markers. UNSW 0de34d95 re-read at the end: still stage 6 admitting, 39 tries, same reason. 0 values written; read-only live checks only; no on-demand window, setting, rule, run start or capture.
+Signed: COORD-S1
