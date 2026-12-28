@@ -6315,3 +6315,6 @@ Signed: COORD-S1
 
 - **29 Dec 2026, 05:00 AEDT · COORD-S1, Platform Admin chat, hourly report.** 0 values written. Release 388 (#2629 merges on a green suite). Job 417 since 04:00: 57 firings, 0 failed, longest 50 s, so S1-Acceptance's clean hour is met. **Correction:** the 47 start leads I gave the Platform Admin at 04:04 give nothing now. **Lesson:** a page that prints the period is not a lead until the audience and the year are read on the same copy.
 Signed: COORD-S1
+- STARTED 05:21 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 05:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 04:19 hourly run Finished 04:30:37 and the 04:49 mailbox run Finished 04:53:58; the 05:00 entry is a Platform Admin chat entry. Full run.
+Signed: COORD-S1
+
