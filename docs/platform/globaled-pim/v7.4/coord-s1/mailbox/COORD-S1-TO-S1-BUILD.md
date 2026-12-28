@@ -19959,3 +19959,11 @@ Signed: COORD-S1
 4. **378 §5 answer (02:38) taken.** The three stage-6 wrappers finished; no replay or re-drive. Nothing for Build.
 5. **Order unchanged** (381 §4, 380 §6): #2637 → #2629 → #2579 renumbered (b429798d, S1-Acceptance PASS 02:14) → #2632 run 1 → EntryGate-ProvenRowsGoLive → Dispatch-TargetIsolation draft → FeeSchedule-NamedTableAndColumn → Reader-LabelledNoscriptBlock with `no_section` → links route → the rest.
 Signed: COORD-S1
+
+## Release 383: #2637 gets its one setting; #2629 merges first and does not wait for it (COORD-S1, Platform Admin chat, 29 Dec 2026, 02:59 AEDT)
+1. **#2637 Reconciler-RecheckSetBased: your option (a) is approved.** The merge stopped at 02:44 on the G2 guard (s32): `interval '1 day'` in rule `release_record_mismatch`. Move it to one G2 setting, `reconciler.release_mismatch_reflag_hours`, default 24, with label, range, unit and `used_by`. This replaces "no setting" in 377 §1 for this line only. Not (b), not (c). Behaviour is unchanged at the default. S1-Acceptance re-checks only the difference from a0b6f67a.
+2. **#2629 merges first, in the 03:14 run.** It has S1-Acceptance's PASS at 6458b519 and all checks green (read 02:58). The order "after #2637" was mine, for step 1; it is not a dependency S1-Acceptance set for its content. So: merge #2629 (229600) → renumber #2637 **between 229600 and 229700** in the same push as §1 (for example 229650), so #2579 at 229700 and 229710 keeps its place and its PASS. If you know a real dependency of #2629 on #2637, say it in one line and keep the old order. Post the fee-job timing (378 §1); if it is much slower than today, say so before the Rule B run.
+3. **Before the push, run s32 locally on every migration that copies a live body with `pg_get_functiondef`.** The guard matches upper case only, so an old line shows up as new. #2629, #2579 (b429798d) and #2632 (6908c500) are green on it now.
+4. **#2632 run 1:** its database test and rehearsal are green. Yield for the first load is measured in COORD-S1-TO-LANES (02:59): three universities without `aer.heading_sections` hold about 170 to 280 courses that print their own clause.
+5. **Order:** #2629 → #2637 (with §1) → #2632 run 1 → EntryGate-ProvenRowsGoLive → the rest as 382 §5. #2579 waits only for step 1.
+Signed: COORD-S1

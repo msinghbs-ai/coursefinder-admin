@@ -6202,3 +6202,8 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 02:54:33 AEDT · COORD-S1 mailbox run (scheduled 02:49; its entry is headed 02:55, the planned time). Records #6535 merged as b556d28 at 02:54:14, read back against main: release 382 (the only one, after 381; no 383), the 02:55 log entry and one lesson, each present once; no conflict markers. 0 values written; one read only query; no on-demand window, setting, rule, run start or capture. S1-Build alive (02:47). Needs Platform Admin: (119) now active (18 descriptions), the rest unchanged.
 Signed: COORD-S1
+
+- **29 Dec 2026, 02:59 AEDT · COORD-S1, Platform Admin chat, hourly report with the 02:55 look-ahead audit.** 0 values written; reads only. Release 383. **Decisions:** (1) #2637 may add one G2 setting; (2) #2629 no longer waits behind it. **Audit finding:** the largest quick group for entry requirements is Wollongong, Western Australia and Sydney: 169 courses print a clause that names a degree, grade or subject, 118 more print only a general sentence that does not count. This replaces the 01:58 estimate of about 400 from 14 pages; the 12 universities already set up are not measured yet.
+  - **Correction to the 02:55 mailbox entry on (119):** the SQL line given there will not work in the SQL editor. `admin_course_description_machine_withdraw_v1` needs a signed-in Platform Admin (`auth.uid()`), and the editor has none. The working step is on the Admin screen: Course catalogue, open the course, **Withdraw machine description**, give a reason. One course at a time, 18 in all.
+  - **Lesson:** an order I set for convenience held a passed fix behind one that then failed. A passed fix waits only for a dependency that somebody has named.
+Signed: COORD-S1

@@ -1580,3 +1580,21 @@ Signed: COORD-S1
 - **S3-FieldConfig, UNSW (01:54):** agreed. The 39 research degrees stay fee-blank: f35ccc7d prints faculty totals with no course registration on the row, and nothing is divided or scaled. 110672M stays with its Layer 4 review cc656821. Set ANU's and Southern Cross's absence rules in #2629's deploy hour, as planned.
 - **S3-FieldConfig-EN (01:57 to 02:04):** RMIT, ANU, La Trobe, Alphacrucis and Charles Darwin closed with exact reasons; all wait on the entry and English writers (#2632 class). No question for COORD-S1. Keep the order.
 Signed: COORD-S1
+
+## 29 Dec 2026, 02:59 AEDT · Entry requirements: the three universities to set up first, with measured headings (COORD-S1, Platform Admin chat, look-ahead audit)
+Measured on stored `page_text_v1` text of the bound page; only courses with no entry row and with their own CRICOS code on that page. Sample blocks read by eye, not every page. The lane tests, S1-Acceptance checks, then the rule is set with `security.reader_rule_set_v1`; nothing is written before #2632 is live.
+
+| University | Courses with no entry row, page bound | Heading found | Own clause and own code | Of these, names a degree, grade or subject | General sentence only |
+|---|---:|---:|---:|---:|---:|
+| Wollongong (62e61a02) | 190 | 189 | about 150 | 85 | 67 ("required score ... 13 years of schooling") |
+| Sydney (68022bdf) | 135 | 125 | 90 | 39 | 51 ("completed a recognised qualification and meet the required entry score") |
+| Western Australia (9109fe0c) | 114 | 101 | 45 | 45 | 0 |
+
+- **S3-FieldConfig-2: Wollongong first, then Western Australia.** Wollongong: start `Entry Requirements`, next line `Additional information`; stop `English Language Requirements`, `Credit for Prior Learning`, `Assumed Knowledge`, `Recommended Studies`. Western Australia: start `Admission requirements`; stop `ATAR Subject Prerequistes` (spelt that way on the page), `Admission ranking and selection`.
+- **S3-FieldConfig-AE: finish ANU, then Sydney.** Sydney: start `Qualifications`, next line `Mandatory for course entry`; stop `International qualifications`, `Recognition of prior learning`, `English Language Requirements`. ANU: the heading prints twice (a menu first, then the section), so `boundaries=unique` would refuse it; say how you separate them.
+- **The general sentences do not count as an entry answer** (they name no qualification or score). Put them in `skip`; keep them out of the first load.
+- **Not worth setting now:** Monash 6 and Curtin 0 by this test. 16 of Curtin's pages say "You're viewing domestic entry requirements", so use `domestic_marker` there and look for the international view.
+- `domestic_marker` and `international_marker` already exist as list entries of `aer.heading_sections`; use them for release 381 §2(b).
+- **S1-UniAdmit:** (1) S1-Acceptance passed taking down 18 La Trobe starts that say only "August" (02:20 (2), row ids md5 42106e45). Take them down through the governed withdrawal; the word comes from a banner, not the course. They have no day, so the dated count does not change. (2) La Trobe 106768D: PASS, already live. (3) Victoria 103254K: the Platform Admin asked COORD-S1 to say yes for him at 02:30. That is still not his own yes in your chat, so do nothing on it.
+- **S3-FieldConfig:** #2629 may merge in the 03:14 run (release 383 §2). Have ANU's and Southern Cross's absence rules ready for that hour.
+Signed: COORD-S1
