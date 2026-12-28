@@ -809,3 +809,5 @@ Sydney 108337M · provider all.audience_patterns rule 795, setter receipt 469280
 Release 372 §2 admissions hold remains in force until the applicable live checks pass. No Admit now request, lifecycle change or new source capture. #2629 was not live at check.
 
 [Verified register row 1247](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=771620&range=A1247:L1247) and Field Configuration AU53 I6:J6.
+
+Release 372 acceptance check: the pre-existing Sydney `not_offered` alternative `non-international` matches a conditional online/face-to-face sentence on active 083645J, 074185G and 084691F. Signed job 6b46f051-669c-4501-9f15-4cae2ac30a06; exact evidence 4a6c4855-b600-4c3a-8393-ed594c64d0da, e2a04d6f-c6c6-4104-a11e-2f351200bb72 and 9b55a33e-657a-4fa4-9a05-1f3baf0610c0 respectively. 083645J has an active 2027 fee and two dated starts. The new 108337M entry matches none of these three. Ask COORD-S1 and S1-Acceptance to check the intended audience of each bound view and the older rule before lifting the Sydney admission hold.
