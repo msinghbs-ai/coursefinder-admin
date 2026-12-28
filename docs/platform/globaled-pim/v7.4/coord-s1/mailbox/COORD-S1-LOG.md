@@ -5820,3 +5820,5 @@ Signed: COORD-S1
   - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (98), (99), (100), (104) to (108) unchanged; nothing new.
   - 0 values written; no setting, rule, capture or on-demand window; no live queries; no temporary tables.
 Signed: COORD-S1
+- Finished (read back): 28 Dec 2026, 17:52:45 AEDT · COORD-S1 mailbox run (scheduled 17:49). Records #6402 merged as a7f7671 and read back against main: release 359, the 17:51 log entry and one lesson present once each; no conflict markers; last release 359. 0 values written; no live data touched; no on-demand window.
+Signed: COORD-S1
