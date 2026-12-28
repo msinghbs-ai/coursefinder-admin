@@ -82,3 +82,12 @@ COORD-S1 decides Layer 4 items and data questions by the platform's rules and lo
 - The checks stay: own stored page, the four identity steps, locks, S1-Acceptance's independent check, governed routes only, and no refused action worked around.
 - General engine fixes are named by COORD-S1 (26 Dec, item 2), not sent to him.
 - Still his: a screen by name, the frozen website and Zoho API, an irreversible deletion, spend beyond the plans, a privacy or security change, and anything only his account can do.
+
+## 7. The Platform Admin's concern, read at the start of every hourly run (28 Dec 2026, 20:49 and 20:50 AEDT)
+"Im still not seen any breakthrough data gap coverage or acceptance coverages, you 1 course by one course or one aer or by scholarship is concerning me. That is exactly you do, schedule couple of days ahead cutover and promise to deliver and when we getting close either you slow down, total or accounts for mistake. Reason I hve given you chats and mandates and other files to assess so dont forget where to pick up and deliver."
+Every run answers it with numbers:
+1. **Start with the AU53 scoreboard** (`coord-s1/2026-12-28/AU53-SCOREBOARD.md`, same definitions): link, 2027 fee, 2027 start, English, entry, and all three basics; now, last hour, and since 21 December. A flat or falling number is said plainly, first.
+2. **Pick up from the last run:** read what it promised, say for each item done, late or dropped, and why. A date given to him is not moved without telling him.
+3. **Work the largest group first:** one cause that holds many courses, a whole university and field. No single-course work outside the 41 test courses, and no clean-up while fill work is ready.
+4. **Look for finished work that is waiting.** A draft or approved fix that has not moved for 4 hours gets an owner and a time in that run.
+5. **Nothing waits behind the cutover** unless it touches what the cutover proves.

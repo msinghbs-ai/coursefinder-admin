@@ -5955,4 +5955,7 @@ Signed: COORD-S1
   - **Needs Platform Admin:** unchanged from the 20:50 entry: (16), (56), (63), (75) to (90), (92) to (98), (99), (100), (104), (108). Nothing added: Dispatch-TargetIsolation is a general engine fix and COORD-S1's to name.
 Signed: COORD-S1
 - Finished (read back): 28 Dec 2026, 21:04:10 AEDT · COORD-S1 mailbox run (scheduled 20:49). Records #6444 merged as 4697600 and read back against main: release 366 (the only one, after 365), the 20:53 log entry and one lesson present once each; no conflict markers. One append conflict in LESSONS-FIELD-CONFIG.md (AE's Monash lines) was resolved keeping both. The entry and release are headed 20:53; this line has the real time. 0 values written; read-only live check only; no on-demand window, setting, rule, run start or capture.
+
+
+- **28 Dec 2026, 21:10 AEDT · COORD-S1, Platform Admin chat.** His 20:49 concern is now §7 of the standing order. AU53 scoreboard written: all three basics 46.6%, fee 58.0%, start 57.5%, English 88.7%, entry 49.6%. Release 367: (112), then #2629 ahead of every other draft. Cause found for starts at Melbourne: 62 of 63 ready dates stop on a check that accepts only a printed CRICOS code; #2629 already fixes it and had not moved since 14:29. **Lesson:** COORD-S1 ordered small drafts ahead of the one that unlocks the most, and reported the 41 courses instead of the whole platform.
 Signed: COORD-S1
