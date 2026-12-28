@@ -2854,3 +2854,5 @@ CLOSED · Griffith University · 28 Dec 2026, 17:05:44 AEDT · 28 Dec 2026, 17:0
 Curtin follow-up per 16:25: central official publication spread /page/52-53 still the same viewer shell; no smaller separate official 2027 country matrix located. Overseas qualifications page domestic, not applicable; per-course sources not central. No recapture of failed large PDF; release 355 §2.
 
 UWA response per 16:25: live key registry contains aer.heading_sections (stop= heading, requires start + stop + kind, 5+1 gated checks), but no UWA provider-specific active value; source 4cc47e06 historical block can be designed with stop=Past ATAR scores only in exact proper entry boundaries. B6 typed course route off, no 5 positive/1 refusal verified on UWA. Not switched/configured live. No global or other provider changes.
+
+CLAIM 28 Dec 2026, 17:05:54 AEDT · The University of Newcastle (UoN) · 1822b40a-8b13-44dc-8c37-106ae31bb447 · academic entry (India / Nepal / global) · S3-FieldConfig-AE · COORD 15:40 central document priority.
