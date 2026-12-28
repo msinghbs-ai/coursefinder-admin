@@ -3103,3 +3103,10 @@ CLOSED 28 Dec 2026, 15:05:05 AEDT · La Trobe University · English · 17 reason
 
 
 CLAIM 28 Dec 2026, 15:05:08 AEDT · The University of Notre Dame Australia · dce54a01-39c1-4bdf-877d-b67da3afc81e · english · S3-FieldConfig-EN · 14 reasoned gaps; newly posted basic manifests 5/4 exact EN distinct row delta, no replay.
+
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:05:08 AEDT · The University of Notre Dame Australia English 2 STAY/scope checks: Both retained rows cite central official evidence 6cce3bdb-3aa6-437e-bf43-1e0e723dcdb8 signed c4e69bc8-d8a3-4169-886d-2140d1d35cd8, nontruncated School of Medicine heading, explicitly Doctor of Medicine IELTS Academic7/all7, identical retained scores. 2 signed exact course-linked copies each, no own code, current replacement basic page 119892D does not invalidate separate named-course policy. STAY pending exact registration/WA vs NSW applicability and lifecycle; do not declare full English reader proven.
+095688K | 9d4ff020-0ad7-4940-a995-74844980bdd9 | 6cce3bdb-3aa6-437e-bf43-1e0e723dcdb8 | IELTS 7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}
+107489C | ae7afb56-b142-4bde-a4cd-0a6b199a5f35 | 6cce3bdb-3aa6-437e-bf43-1e0e723dcdb8 | IELTS 7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}
+Record c1dc77e2cb7d82b3cf7dd64b5cd56224851fdfec; no mutation.
+CLOSED 28 Dec 2026, 15:05:12 AEDT · The University of Notre Dame Australia · English · 14 reasoned gaps unchanged; 2 STAY/scope checks, no admission/gain. Sheet Notre Dame 2027 L12/AU53 H34 native value, metadata, neighbours PASS; not visually rendered.
