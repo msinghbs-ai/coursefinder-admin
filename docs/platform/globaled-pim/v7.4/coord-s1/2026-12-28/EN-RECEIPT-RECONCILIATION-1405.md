@@ -1,0 +1,130 @@
+# EN governed receipt reconciliation · 28 Dec 2026, 14:06:39 AEDT
+
+Read-only EN check of S1-Acceptance 13:53 §2 (English 92 PASS, 3 STAY, 3 HOLD from 98 exact reviewed keys; sorted ID md5 c6f9d55b432fe8b952ed4bca6d4f75b7). S1-UniAdmit receipts 466511–466590 at 13:58:18 AEDT, approved reference `S1-Acceptance PASS 28 Dec 2026 13:53 (2) English 92; COORD-S1 11:30 3`. 80 exact rows confirmed withdrawn, 69 distinct courses, 66 newly reasoned active gaps, 2 remain scored by other active row (QUT 120801B, UQ 116548M), 1 old registration suspended (079786G). No EN execution/replay. 8 Melbourne and 4 Swinburne PASS rows still active (shorter offering on same page without own code); 3 STAY and 3 HOLD active. Independent acceptance assigned different judgments on several initial EN HOLD/referral rows; acceptance explicitly PASSED Griffith 086237A/086239K and CDU 097217C. **Four RMIT renamed rows withdrawn against COORD 13:30 §3 hold-only instruction; no lifecycle PASS, old courses active; escalated P0.** No restore without COORD instruction. Feed/consumer check not independently run.
+
+AU53 pre/post `FIELD-COVERAGE-ALL.sql`: 11,168→11,156 active, 9,997→9,919 scored, 1,171→1,237 gaps. 12 fewer active old registrations (governed lifecycle dispositions below), 66 new active gaps from receipts. EN readers 52 off, CSU older v7, zero current; B6/Gate C not live. All nine newly reviewed exact keys remain active, no additional gap counted. This is reason-recording, not reader qualification or admissions.
+
+## Exact governed English receipts (row-level)
+| Provider | CRICOS | Exact English row | Evidence | Receipt | Active gap? / reason |
+|---|---|---|---|---|---|
+| SAE University College | 105479K | 12022463-244a-4eab-b9c1-c9313a68ae34 | a6e94038-8751-45c6-9da8-52f4b1a7d4a1 | 466518 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Queensland University of Technology | 056390G | 62ed06b1-6c2e-4590-a4f2-45cc17487b12 | befed015-a64b-42be-9315-2d1a80907742 | 466516 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Queensland University of Technology | 056390G | beda29ca-8f45-415e-a7c0-2ba90e6a7383 | befed015-a64b-42be-9315-2d1a80907742 | 466515 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Queensland University of Technology | 077697C | 40ae04df-2f3b-4550-9439-a8b21c6d0b54 | 15b74e3b-668f-4b33-81e8-61aebc39a58c | 466555 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Queensland University of Technology | 077697C | 7d0fa15d-bbe8-4171-b77c-4643bb922028 | 15b74e3b-668f-4b33-81e8-61aebc39a58c | 466554 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Queensland University of Technology | 077698B | 0e46a3b5-b794-4d99-9044-5ce3306a5d50 | 5f47bc9c-e5ea-4c13-ba93-dc6d2a07a4a3 | 466541 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Queensland University of Technology | 077698B | 85783d15-d9b6-487b-b24d-e5ce581ddacc | 5f47bc9c-e5ea-4c13-ba93-dc6d2a07a4a3 | 466542 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Queensland University of Technology | 077699A | 3dbb7ee8-8b93-46a8-b679-c699a0e1af4a | 1574e816-8619-4916-b866-129d9286bb38 | 466547 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Queensland University of Technology | 077699A | a3170e59-52a5-4d17-9f96-2b499a0d93c2 | 1574e816-8619-4916-b866-129d9286bb38 | 466546 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Queensland University of Technology | 077700B | 1fa062df-de72-406a-95ac-8b589172b282 | 6dffe03e-fc25-4137-834d-263cee5eb045 | 466557 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Queensland University of Technology | 077700B | bccfd417-65ac-41db-b108-bca3f77146bc | 6dffe03e-fc25-4137-834d-263cee5eb045 | 466558 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Queensland University of Technology | 077701A | c991c3bd-4fe8-4aad-acdf-b01afe6f9b34 | cc54621f-2b9b-405b-a95a-5c817128b35e | 466526 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Queensland University of Technology | 077701A | dc73ad61-0dd1-4d72-b814-f6e829c306e5 | cc54621f-2b9b-405b-a95a-5c817128b35e | 466525 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Queensland University of Technology | 120801B | 1e32742e-4ac3-46e7-9f51-d580345c2f4f | 1beb775c-9bbb-4376-849f-4329976cde85 | 466561 | no · Other active test remains; this row's value was rejected |
+| Swinburne University of Technology | 063370G | 35d9239a-8239-42e9-aa21-5ca0f10cc821 | d7d9be6f-14ad-45cf-89d8-69a095d20a1a | 466544 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Swinburne University of Technology | 064187K | 00b2c7bf-8e14-48ee-a7b0-30baf574bb0e | c2cdde21-e74c-4a69-9cc4-7d95c6fc8df0 | 466545 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Swinburne University of Technology | 074406K | dec1b5cb-a95f-478a-b7e9-28d2396859d9 | e288e751-70ee-4f43-8714-d5db0a4f7ed4 | 466527 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Swinburne University of Technology | 079129G | 92319893-60d0-4d0b-8456-05501ac1366e | ef7d5045-03c8-4b72-8081-063e5c5a7d64 | 466540 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Swinburne University of Technology | 087852C | b256c2af-9e69-454b-a10c-67d2593152bd | 3674c6fe-4918-4bf4-9761-9ba794b208af | 466532 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Swinburne University of Technology | 088408D | 3631a912-02c7-4d8d-ac4b-46990b738eec | 0a629230-dcc0-4d07-a0d8-241a9e545f7f | 466530 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Swinburne University of Technology | 113000E | f92935f1-7d99-4f89-9410-c8ab0dfde849 | 119aa98a-6bbf-47c8-ae4f-361328bdb837 | 466587 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Griffith University | 003428C | 0c6567af-2cbc-48bc-8cfc-351cbeb47646 | 271815e0-5eef-40be-a561-71275457efe5 | 466521 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Griffith University | 079926A | 8ce67174-511e-4822-bb23-996f803df482 | c5111b97-7e88-4200-907a-3676c9876784 | 466586 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Griffith University | 086237A | 1cdbb6a4-1567-4c9d-b512-e710baf52a17 | f9de405b-b63f-43fe-b31a-599b48d56281 | 466567 | yes · Independent PASS: cited no-code 5y vs retained 5.5y; selected other registration |
+| Griffith University | 086239K | 191eee6c-da78-4ea8-8525-98813a32b3fe | 22a34cf9-481b-4ee9-b746-ac90ccc81554 | 466566 | yes · Independent PASS: cited no-code 5y vs retained 5.5y; selected other registration |
+| Griffith University | 092427M | f0139edf-d61c-4682-805b-34d74d62feab | cd54de30-2c86-484a-a413-dec59c908c29 | 466529 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Griffith University | 093519K | 51419850-3dbe-44eb-88be-48f7e0956a9d | fd101433-70d2-4751-9140-2603a91fbd26 | 466528 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| La Trobe University | 062906M | 32deb46c-32c0-4762-a5cc-107a9551e332 | c9a951fd-c4a7-4780-b9b7-bf9d22c6ec97 | 466571 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| La Trobe University | 069741D | 0f63d4d8-4977-4d0a-ba35-b1816fd88981 | b52d2263-cd24-4d1e-8afd-fd727df5e1f3 | 466511 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Charles Darwin University | 0101375 | 7aac3941-65ce-4638-9c10-27295ec844a1 | 55a1eec1-983c-4667-8f34-c542ed5c8b63 | 466534 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Charles Darwin University | 0101375 | f478d3dd-0793-4a76-899d-3d5416987970 | 55a1eec1-983c-4667-8f34-c542ed5c8b63 | 466535 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Charles Darwin University | 0101689 | 1332fa76-3689-4b17-9f3d-501ac6a2524f | 2fab4fdb-13b4-4ef0-83b4-81933f8a0e6f | 466522 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Charles Darwin University | 0101689 | d67b5708-0fb4-4f4c-ad8c-6b965c47c6a2 | 2fab4fdb-13b4-4ef0-83b4-81933f8a0e6f | 466523 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Charles Darwin University | 0102122 | 26dd64d6-ab2b-44ea-b3b2-a1e22f7c1236 | 509b4bcc-6696-4bf6-9162-2ac693382dac | 466550 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Charles Darwin University | 0102122 | c30e500b-b4d3-4a5e-aa02-da1eb300d4b9 | 509b4bcc-6696-4bf6-9162-2ac693382dac | 466551 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Charles Darwin University | 097217C | 7ae9a96d-0cbe-44e1-b3a6-4d232321bf2c | 96c9e639-d1ae-492b-beed-27bc9f5d2e32 | 466520 | yes · Independent PASS: cited teaching page itself asks different test score |
+| Charles Darwin University | 097217C | a179a38e-bb28-4c77-a088-3c08001b5584 | 96c9e639-d1ae-492b-beed-27bc9f5d2e32 | 466519 | yes · Independent PASS: cited teaching page itself asks different test score |
+| Charles Darwin University | 107552A | e33999e4-96e1-4008-9728-7a65255b5cc4 | 96cf441b-0f7d-4e3c-bbd2-4b5c8cb785bc | 466560 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Charles Darwin University | 107552A | eabdc2fc-215f-4a76-8973-5de3dc593a2a | 96cf441b-0f7d-4e3c-bbd2-4b5c8cb785bc | 466559 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| RMIT University (RMIT) | 006593K | a63c2518-3fad-4200-a38d-e8e1a70e74f1 | 0f06cfaa-652e-43d6-95db-b19d7be59d02 | 466585 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| RMIT University (RMIT) | 056416B | e3741096-735f-48eb-8595-5e8f16ce2211 | dd49d465-d074-41e6-bf7a-869e6fc45ddf | 466588 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| RMIT University (RMIT) | 077047D | 99679c36-4fa3-4b18-b872-a547aeacdb67 | abf66fc6-0ffc-4545-857d-13f31b453728 | 466570 | yes · P0 ordering conflict — 13:30 §3 hold-only, 13:53 replacement NOT YET; now withdrawn, await COORD decision |
+| RMIT University (RMIT) | 079629K | 7286f7bb-f1ba-4570-acd8-f3894ac4d194 | 58c7f919-c852-4587-a4c7-ec09f9d21728 | 466580 | yes · P0 ordering conflict — 13:30 §3 hold-only, 13:53 replacement NOT YET; now withdrawn, await COORD decision |
+| RMIT University (RMIT) | 079778G | bb4f7f5a-91ad-4bb3-88ba-52fe40a0d41b | db550fdb-d5c4-46e2-b14a-44f64cbee3b0 | 466579 | yes · P0 ordering conflict — 13:30 §3 hold-only, 13:53 replacement NOT YET; now withdrawn, await COORD decision |
+| RMIT University (RMIT) | 079786G | 95b45039-1c7d-4ade-8376-5d2428d08498 | 96fd8d2b-7aa8-49ec-afb9-bd7f00685d8b | 466517 | no · Suspended old registration; no active gap |
+| RMIT University (RMIT) | 079787G | 4b475327-f6a0-419d-9207-7f0004f4da1e | 555e26c2-30b0-404f-b4f8-fa5c3c0d5f0f | 466514 | yes · P0 ordering conflict — 13:30 §3 hold-only, 13:53 replacement NOT YET; now withdrawn, await COORD decision |
+| RMIT University (RMIT) | 088785A | 3a12a08a-6e9a-48d2-a5bf-b125bb6ea047 | 5eb65247-dcd8-447b-9696-d5524266fde7 | 466581 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| RMIT University (RMIT) | 098561A | 52e4e69a-0447-487d-a78b-39d3b8b9b415 | 12ec78fd-07f6-43a8-a45a-6b0564d5e946 | 466589 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Curtin University | 107684M | 93995888-64b6-4666-bd99-9a14dcdda20e | f7fce636-b79f-477d-b36c-0f3229505bd2 | 466582 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Deakin University (Deakin) | 006249D | 0ab42d5e-8aa8-49f2-bdf1-10c5b0fb8261 | 8ac566a6-e8d6-46fa-9236-45b3390aeb1f | 466513 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Deakin University (Deakin) | 006253G | 7054bcf7-a674-42df-8226-a9587ff371d4 | 8ac566a6-e8d6-46fa-9236-45b3390aeb1f | 466512 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Deakin University (Deakin) | 006262G | fbb46707-94f2-42fa-92dc-728f446311ef | 8ac566a6-e8d6-46fa-9236-45b3390aeb1f | 466556 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Deakin University (Deakin) | 006265D | 257c2c3e-a571-491d-8686-8b247ce22693 | 8ac566a6-e8d6-46fa-9236-45b3390aeb1f | 466524 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Adelaide University | 117881A | 695ada3c-4356-46be-9aa3-acd5b20bebbf | e9983c53-d390-4d6f-9112-2d28ea34f590 | 466569 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| The University of Melbourne (UniMelb) | 006671A | eaed0e1b-1b1b-4e59-aa76-04ed715d7335 | 5c644ace-1de7-48d8-a1ee-5776a7ffcf43 | 466590 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| The University of Melbourne (UniMelb) | 032293F | b1abf0ad-9d59-47a0-8e9e-36bf8c092325 | e344fbf0-6618-4394-b064-29586510012f | 466576 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| The University of Melbourne (UniMelb) | 061213D | 03fe8d47-c5ff-48c4-a7d0-a41b0554ea14 | b1468261-1308-4d22-ae52-8dcc616e01a6 | 466573 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| The University of Melbourne (UniMelb) | 065142D | e94b7ca4-d76c-4533-9660-39a56feaf84c | 648e6296-3115-4fd2-b7cd-1ea4fe52de30 | 466584 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| The University of Melbourne (UniMelb) | 074683M | 2cdb84bf-bfa4-4fdc-b02f-cd0172f76fb0 | 22e869cd-385a-49fe-822f-068928588155 | 466583 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| The University of Melbourne (UniMelb) | 085430G | 29f584d1-9601-4f55-9b0e-b5887463f135 | b46f70e5-cb10-4498-96f6-4e4d181228eb | 466574 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| The University of Melbourne (UniMelb) | 089646D | 5699676f-f0da-4587-bd91-ffc053754762 | 52730f43-68bf-432d-88ce-86b6686c680f | 466577 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| The University of Melbourne (UniMelb) | 093002F | 6bc3f5ae-f41c-457d-b091-22c875bbb22f | 0215f90b-af72-4843-8aef-80689f733e90 | 466578 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| The University of Melbourne (UniMelb) | 093585M | 0bb5360f-67b9-4e4e-9383-0641e5bdbc8a | 2331db62-ceee-4f7b-a15a-c414021f5252 | 466572 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| The University of Melbourne (UniMelb) | 121270E | 924f92be-5a97-4b19-bba9-938c8978eb4d | 55043d3f-0a89-4341-b6b8-fa6aea3a63f3 | 466575 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| The University of Queensland | 116548M | 68fda47f-1576-4465-a166-cbfb0f9a1840 | 35e7642f-2d26-4a32-9e50-89f4c195895c | 466568 | no · Other active test remains; this row's value was rejected |
+| Southern Cross University | 016157C | 774ef49a-6e05-4825-8f42-5ebbf588bc71 | 988405aa-7541-4ecb-8ec3-9c7c8b6a31ee | 466553 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Southern Cross University | 016179G | ff225c9b-0606-4323-ae2f-813249cb6e3a | 5c74c23b-87a2-40b9-8238-1454fc24a83f | 466539 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Southern Cross University | 019840D | 4f3212a8-331d-4b2f-9213-166f7a6b149c | b1432f8a-7c19-4233-a2f8-757a9c99e51a | 466549 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Southern Cross University | 086031D | 828946a2-a367-47a8-bbaa-d1f22d1a9db2 | b1432f8a-7c19-4233-a2f8-757a9c99e51a | 466543 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Southern Cross University | 086102E | 3f696229-ef76-4593-ba06-5ee14b690fec | b69c8ed8-d294-4edf-a4e0-4e6975bbaee4 | 466536 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Southern Cross University | 097605B | 4fd5117a-2993-49b3-8b7e-ef7597eee213 | 5838dbe8-9db7-4afe-ab81-85f7ee936d36 | 466548 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Southern Cross University | 104730A | 655c0a94-dbf2-4253-a030-b1efb16d8c31 | d4f8ba11-332e-4e9a-bca7-2c776ee4b476 | 466537 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Southern Cross University | 115093A | 774b9b69-5d0e-4061-8a5a-661320ceda4f | 8c0e3433-b316-42a3-a4c6-17c5d6a1971b | 466533 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Southern Cross University | 115094M | 2cb8e857-5390-48f1-83e5-e8e8e12fe31d | 5886819b-a1c8-494a-b4c7-e5d6765e2617 | 466552 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Southern Cross University | 115141J | 712eb5f1-7105-4f6e-ba42-83b39c5b4494 | 988405aa-7541-4ecb-8ec3-9c7c8b6a31ee | 466531 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Southern Cross University | 115142H | faeb463c-888b-4fdb-9ea3-2425cecf88be | 988405aa-7541-4ecb-8ec3-9c7c8b6a31ee | 466538 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Edith Cowan University | 0100518 | 379211d2-c83c-4bc5-8214-2a3a0ec076f2 | 86a6629a-0fbb-4e57-96ab-bd0fa49b3d01 | 466563 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Edith Cowan University | 0100519 | 501dbc46-41cf-4ffc-b095-9c5ac8b18339 | 9c1c36b3-b99d-4410-a909-fbf24cb5b052 | 466562 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Edith Cowan University | 121431D | 1278c6f5-6548-4165-af93-f1d89910c8a0 | 4ba54682-12f3-4ed9-9ead-1221e0cfaf17 | 466564 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+| Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To | 121236G | e1d00f23-786e-4b64-842d-da4689572752 | 8b21166b-9273-44ed-827d-22c21049f8e7 | 466565 | yes · Other-registration evidence, own applicable GOLD2 group not proved |
+
+## 18 still active from the 98 (12 PASS pending, 3 STAY, 3 HOLD)
+| Provider | CRICOS | Exact row | Current independent disposition |
+|---|---|---|---|
+| The University of Melbourne (UniMelb) | 023203K | a3644735-fbfc-43f0-b6b2-0b19a2c0a48a | PASS: still active, no receipt, shorter offering without own code; awaiting S1-UniAdmit / COORD; no replay |
+| Charles Darwin University | 053291A | 47c2b19e-c1b3-4a65-bc8d-a023f0f403d9 | HOLD |
+| Charles Darwin University | 053291A | c82c1524-7451-4a6f-8272-516ad9a2b413 | HOLD |
+| The University of Melbourne (UniMelb) | 055846K | a11fcccd-15cd-490a-808a-319dbf0c2637 | PASS: still active, no receipt, shorter offering without own code; awaiting S1-UniAdmit / COORD; no replay |
+| The University of Melbourne (UniMelb) | 061196M | dc065fd1-a133-4ed0-8b27-f2f0078ff3bc | PASS: still active, no receipt, shorter offering without own code; awaiting S1-UniAdmit / COORD; no replay |
+| The University of Melbourne (UniMelb) | 061197K | 425a4da9-b47f-49f7-874d-b1f0eb17092e | PASS: still active, no receipt, shorter offering without own code; awaiting S1-UniAdmit / COORD; no replay |
+| The University of Melbourne (UniMelb) | 061208A | cd11fbc0-b0f3-4c14-940f-4ab3c62c8cda | PASS: still active, no receipt, shorter offering without own code; awaiting S1-UniAdmit / COORD; no replay |
+| The University of Melbourne (UniMelb) | 061210G | c67017ae-1316-42c9-913c-b0ce747b6e31 | PASS: still active, no receipt, shorter offering without own code; awaiting S1-UniAdmit / COORD; no replay |
+| Swinburne University of Technology | 075585E | 271e9004-bf82-497a-b1bc-ea6ca120c51b | PASS: still active, no receipt, shorter offering without own code; awaiting S1-UniAdmit / COORD; no replay |
+| The University of Melbourne (UniMelb) | 077764G | 53de2204-d745-47e9-85b4-048dd7dc1fc5 | PASS: still active, no receipt, shorter offering without own code; awaiting S1-UniAdmit / COORD; no replay |
+| The University of Melbourne (UniMelb) | 077766F | f191f626-70fd-4fd1-8fe7-796709227879 | PASS: still active, no receipt, shorter offering without own code; awaiting S1-UniAdmit / COORD; no replay |
+| Swinburne University of Technology | 092708B | ff72ad51-4e46-418a-b16c-55daa00682f9 | PASS: still active, no receipt, shorter offering without own code; awaiting S1-UniAdmit / COORD; no replay |
+| Swinburne University of Technology | 095827D | a6da04e9-e258-4414-87f1-a48d1b22ed54 | PASS: still active, no receipt, shorter offering without own code; awaiting S1-UniAdmit / COORD; no replay |
+| Swinburne University of Technology | 097341K | afae48a8-be39-4e29-a2d9-9d6f731a3118 | PASS: still active, no receipt, shorter offering without own code; awaiting S1-UniAdmit / COORD; no replay |
+| Alphacrucis College | 108340E | bae5e8e3-0e21-4652-9bc5-bf30e2ad9bc7 | HOLD |
+| RMIT University (RMIT) | 119171D | 8b7a69da-de7d-40a7-adc4-ad088b5ed1df | STAY/provenance |
+| La Trobe University | 119510A | 6369579b-f7fb-4568-b25d-af933e5ff343 | STAY/provenance |
+| Queensland University of Technology | 120801B | c9f59014-cb0c-43e2-8052-66d2c9563ad6 | STAY/provenance |
+
+## Lifecycle receipts 466636–466647 (not English score withdrawals)
+| Provider | Receipt | Old → current CRICOS | Readback |
+|---|---|---|---|
+| Western Sydney University | 466636 | 082919G → 107229A | old suspended, current active, scored true |
+| Western Sydney University | 466637 | 079923D → 107742F | old suspended, current active, scored true |
+| Federation University Australia | 466638 | 074009A → 114519K | old suspended, current active, scored true |
+| Federation University Australia | 466639 | 092108D → 114539F | old suspended, current active, scored true |
+| The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney | 466640 | 096509K → 111378J | old suspended, current active, scored true |
+| The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney | 466641 | 018786B → 111301H | old suspended, current active, scored true |
+| The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney | 466642 | 092849M → 111310G | old suspended, current active, scored true |
+| The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney | 466643 | 003693G → 111308A | old suspended, current active, scored true |
+| RMIT University (RMIT) | 466644 | 079786G → 117799F | old suspended, current active, scored true |
+| RMIT University (RMIT) | 466645 | 079772C → 110989A | old suspended, current active, scored true |
+| RMIT University (RMIT) | 466646 | 085025K → 113704F | old suspended, current active, scored true |
+| Victoria University | 466647 | 095617C → 113244G | old suspended, current active, scored true |
+
+## Next
+S1-Acceptance/COORD reconcile four RMIT order-conflict receipts; independently resolve 12 still-active approved IDs and provenance corrections. Record any new receipts, no replay. Await B6/Gate C live; highest eligible gap first UNSW, then fresh lane ordering.
