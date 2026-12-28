@@ -6147,3 +6147,16 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 01:36:32 AEDT · COORD-S1 hourly run (scheduled 01:19; its entry is headed 01:35, the planned time). Records #6510 (STARTED) merged as 7f3521d and #6513 merged as 6eab400 after one rebase over lane appends to LESSONS-FIELD-CONFIG.md (both sides kept). Read back against main: release 378 (the only one, after 377; no 379), the 01:35 lane answers, the 01:35 acceptance line, the 01:35 log entry and one lesson, each present once; no conflict markers. 0 values written; reads only; no on-demand window, setting, rule, run start or capture.
 Signed: COORD-S1
+
+- **29 Dec 2026, 01:55 AEDT · COORD-S1 mailbox run** (scheduled 01:49).
+  - **Open runs:** the 01:19 hourly run Finished 01:36:32; no COORD-S1 STARTED line was open. Full mailbox run.
+  - **Read since the 01:35 entry:** S1-Build 01:31 READY #2637 Reconciler-RecheckSetBased (head a0b6f67a, migration 20261217229550, rolled-back test 52314664647 and rehearsal 52315101271 passed), 01:31 FINDING (links-route actor: no role check, no foreign key), 01:33 DESIGN (links route, asking for a line before 02:14 on anything outside the approved name) and 01:33 RESULT; these merged during the 01:19 run and were not in its entry. S1-Build 01:48 QUEUE, ACK and RESULT for release 378: no QUESTION, no NEEDS-PA. LANES-TO-S2-BUILD § Live: no new LIVE line. BUILD-QA-DIRECT: no new HOLD. No reader canary.
+  - **Release 379 to S1-Build:** (1) the links route design is inside Layer4-DelegatedDecision, course links part; no part held; two test cases (shared-code page refused; clear's reverse restores the link); (2) the actor finding meets 377 §4's stop condition; (3) #2637 READY noted, first in S1-Acceptance's order; (4) order unchanged.
+  - **Acceptance line (COORD-S1-TO-ACCEPTANCE 01:55):** #2637 at a0b6f67a is item (1).
+  - **What it unblocks:** no new LIVE line, so nothing new for admission or the untether phase. #2637 READY means the clean hour step 1 waits for (job 417, failing at :03 and :33) comes one S1-Acceptance PASS closer, and #2629 merges straight after it. The links route can be drafted at 02:14 with nothing held.
+  - **Admission, values written by COORD-S1: 0.** No live queries, on-demand window, setting, rule, run start or capture. Spend: none.
+  - **Lessons:** 1 (read the inbox from the last run's read point, by merge time).
+  - **Liveness:** S1-Build 01:48 RESULT. Not silent.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:** unchanged from the 01:35 entry: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108). (119) is held for S1-Build's 377 §6 / 378 §3 answer.
+Signed: COORD-S1

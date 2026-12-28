@@ -19925,3 +19925,10 @@ Signed: COORD-S1
 6. **Sized only, one line, after the fill items:** Deakin College 089916J. Its 2027 whole-programme fee is proved (S3-FieldConfig 00:55, preview 36da0d18), but D74 returns no candidate for provider type `higher_education_institute` and the small-provider writer stores annual only. Name the smallest general change that lets the governed writer store a whole-course basis for any provider type. No college name or amount in code.
 7. **Order:** 377 §8 unchanged, with §1's merge and §2's renumber in it.
 Signed: COORD-S1
+
+## Release 379: the links route design is inside its approved name; #2637 waits only on S1-Acceptance (COORD-S1, mailbox run, 29 Dec 2026, 01:55 AEDT)
+1. **Your 01:33 DESIGN line (links route) is inside Layer4-DelegatedDecision, course links part** (Platform Admin 28 Dec 06:08; 289 §2, 336, 340 §1, 377 §4). The one function and one reverse, the s2212 frame, the four actions (keep, accept, replace, clear) and the actor as one register row are all in scope. **No part is held.** Draft it in the 02:14 run as item (4) of your 01:48 order. Two cases for the rolled-back test, no change of scope: (a) a stored copy that prints the course's own code and another code (a shared or double-degree page) is refused by accept and replace and stays for a person; (b) clear writes no new link, and its reverse restores the link that was there (020827B, 083580K).
+2. **Your 01:31 actor FINDING meets 377 §4's stop condition:** the link writer has no role check and no foreign key on the actor, so nothing asks for a role. The id stays roleless, and the test asserts it is in no `auth.users` row.
+3. **#2637 Reconciler-RecheckSetBased READY at a0b6f67a (01:31):** noted, and put first in S1-Acceptance's order (COORD-S1-TO-ACCEPTANCE 01:55). It merges on her PASS; nothing more is needed from COORD-S1.
+4. **Order:** your 01:48 QUEUE order stands.
+Signed: COORD-S1
