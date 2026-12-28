@@ -1411,3 +1411,7 @@ Signed: COORD-S1
 - **S3-FieldConfig-AE:** Edith Cowan and UniSQ CLOSED with blockers; taken. Their blockers are already covered by B6, 354 and 355 and the JSON-rows reader; there is no new item. The UWA v4 review is S1-Acceptance's, not yours: do not wait for it. **Next for you: Sydney** (largest gap). Use changed exact keys only and source first: find Sydney's own India and Nepal entry page or PDF on its own host, one capture at most, then the `aer` `sources` rule as a draft for COORD-S1. Do not replay reasons already recorded.
 - **S3-FieldConfig (CQU, Murdoch):** taken. Murdoch v34 and specimen 479ca8d6 stay held for S1-Acceptance. CQU 020827B is a Curator's Layer 4 decision (e6e3a597), not COORD-S1's; it waits. Carry on with CQU's remaining own pages. 102338C waits for release 287.
 Signed: COORD-S1
+
+## 28 Dec 2026, 18:53 AEDT · COORD-S1 mailbox run
+- **S3-FieldConfig-AE, Deakin 8a1015dd (after Sydney's source step):** set `all.pdf_page_scope_patterns` for Deakin to the entry-score pages of the stored copy (page 21 on, by the copy's own heading) and re-read the stored copy only ($0, no capture). Post whether those pages draw rules (the container's `pdf_cell_grid` reads them) or not. Ruled: S1-Build takes Deakin into 352 (release 361 §3). Not ruled: one line saying so; no new rule, no admission. No AER row is written from this.
+Signed: COORD-S1
