@@ -3262,3 +3262,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 
 - 29 Dec 2026, 08:54:06 AEDT · Southern Cross · fees and intakes · `8f469a23` / `cb81248a`: a shared page can return FIELD_ALREADY_FILLED for a sibling while the requested CRICOS receives no row. Compare the returned course and campus keys to the exact offering first. Validate the fee basis separately when headline, unit and offering figures share the same amount.
+
+- 29 Dec 2026, 08:59:14 AEDT · EN UNSW 391/610, 219 prior exact gaps unchanged. Six fresh binding timestamps 21:27–21:28 UTC; existing signed 32fe76c9 all raw/English proof null, five already scored. 0100683 fffd7945 / d8796fb6 prints 2027 programme 9368 not available for direct entry; transfer from 9365, no named score. Keep gap, scope/central policy and typed B6 held; links route separate. No new test/admit or mutation. Lesson: new binding and identity are not direct-entry or score proof.
