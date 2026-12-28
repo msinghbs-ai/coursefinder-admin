@@ -2663,3 +2663,5 @@ CLOSED 28 Dec 2026, 12:02:25 AEDT · Macquarie University · english · gain 0 �
 CLAIM 28 Dec 2026, 12:04:12 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · english · S3-FieldConfig-EN · accepted 11:31 withdrawal delta, reason-register reconciliation only.
 
 CLOSED 28 Dec 2026, 12:04:19 AEDT · UNSW Sydney · English · gain 0 by EN · 28 Dec 2026, 12:04:12 AEDT · EN accepted independent withdrawal delta: 085468E; 3 exact English rows confirmed withdrawn after S1-Acceptance 11:31 PASS, governed S1-UniAdmit 11:54 receipts 466123–466132 across all 10. Reason: other registration's page, own GOLD2 score not proved; no replay. 391/610 scored, 218→219 gaps, +1 reasoned blanks; prior blanks unchanged. EN off/B6. UniAdmit reports all eight courses absent both feeds; not independently retested by EN. · UNSW 2027 L12; Field Configuration AU53 H8 native exact readback verified, neighbor/format/notes preserved; visual not inspected.
+
+CLAIM 28 Dec 2026, 12:04:21 AEDT · University of Wollongong · 62e61a02-9fcb-4c5e-bb11-1c43bed6eee6 · english · S3-FieldConfig-EN · accepted 11:31 withdrawal delta, reason-register reconciliation only.
