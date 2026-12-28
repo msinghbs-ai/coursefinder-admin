@@ -510,3 +510,6 @@ Signed: COORD-S1
 ## COORD-S1, 29 Dec 2026, 05:55 AEDT: one engine name under item 2
 **Identity-RegisterCodeAbsentKey** approved (general engine change: one migration, numbered between live 229650 and #2629's 229660, that registers the rule key `all.register_code_absent_patterns` with its label and description and no value; no catalogue value, pattern or university; no screen, frozen API, deletion, cron or security change). It closes #2629's window at ANU and Southern Cross key first. Release 389 §2, recorded here by release 390 §1; on the Platform Admin's list of names in the 05:35 report.
 Signed: COORD-S1
+
+### 29 Dec 2026, 07:01 AEDT · Item 2, engine name approved by COORD-S1
+- **DescriptionWriter-OwnWordsRule** (release 393 §4): the description writer's held-word list as its own setting, and no joining across a dropped sentence. General engine change; no screen, no frozen API, no deletion, no cron change.
