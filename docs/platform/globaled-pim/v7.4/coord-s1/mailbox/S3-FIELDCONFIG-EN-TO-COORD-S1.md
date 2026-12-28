@@ -3083,3 +3083,9 @@ CLOSED 28 Dec 2026, 15:04:51 AEDT · The University of Sydney · English · 34 r
 
 
 CLAIM 28 Dec 2026, 15:04:54 AEDT · Southern Cross University · f30cd2cd-01fc-458e-a061-b7aa5faa8a00 · english · S3-FieldConfig-EN · 26 reasoned gaps; newly posted basic manifests 5/4 exact EN distinct row delta, no replay.
+
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:04:54 AEDT · Southern Cross University English 1 independent withdrawal proposal: 111198B Diploma IT original 6fdc61ac-2787-4ac3-9fd6-66fc405386e1 job 67c9bfb1-903d-4eef-bf90-4dad780300a0 full signed 2026 page only 111518B Melbourne (other active registration), IELTS5.5 overall. Both same title, no own code in 13 exact signed copies and 2 provider-linked signed PDFs. COORD 14:15 §5a independent withdrawal proposal, lifecycle separately, not automatic retirement or assertion of absence. Existing row still active.
+111198B | b69a9f28-6f01-4349-8d6e-5c8bd1f05700 | 6fdc61ac-2787-4ac3-9fd6-66fc405386e1 | IELTS 5.50 {}
+Record 3e1e9af86ae1f0d0b11e2659fc6d192d9159fcd3; no mutation.
+CLOSED 28 Dec 2026, 15:04:58 AEDT · Southern Cross University · English · 26 reasoned gaps unchanged; 1 independent withdrawal proposal, no admission/gain. Sheet Southern Cross 2027 L12/AU53 H24 native value, metadata, neighbours PASS; not visually rendered.
