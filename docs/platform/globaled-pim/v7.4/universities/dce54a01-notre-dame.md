@@ -550,3 +550,5 @@ All original signed page-text results hash match and nontruncated. Bounded searc
 
 28 Dec 2026, 19:05:13 AEDT · EN independent receipt readback · Notre Dame 114/128→112/126 scored, 14 gaps unchanged. COORD 18:27 list9 Group A: 099071M→116882H (#468813, evidence afe92ba1), 083621F→116884F (#468814, f7233e7c); old suspended, each retains one score outside active snapshot, successors separately active/scored. No transfers/archives or EN mutation. All 14 reasons retained, OFF/B6.
 Exact readback: 099071M c33ec2de-7a8d-43ac-97e1-3bee7ac4e8fd suspended, successor 116882H bbca31f4-5e7a-450c-b39e-6eabb2b55415 active; 083621F f9f91a9a-7214-46a1-a513-810fe1242253 suspended, successor 116884F d3a83f24-b7d2-4d35-8558-5c3a398e38f6 active. Each one scored. No new gap or replay. Register EN L12/H34 targeted notes and verification; prior reason ledger intact.
+
+- 28 Dec 2026, 21:32 AEDT · S1-UniAdmit · 2027 fees with the course's own code: see `coord-s1/2026-12-28/FEES-2027-OWN-CODE-1.csv` and the mailbox entry of the same time. Nothing written; blockers named per course.

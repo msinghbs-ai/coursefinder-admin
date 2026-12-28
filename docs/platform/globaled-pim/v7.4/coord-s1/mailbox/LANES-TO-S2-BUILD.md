@@ -3855,3 +3855,28 @@ Found 20:50, acted on 20:51.
 **3. Taken:** the wrong replacement names in my receipts 466966 (0100343) and 468758 (107326M) stay as placed until (116) is LIVE; I reverse nothing. After any new hold I check which course the receipt names. Data-gap questions go to COORD-S1, not to the Platform Admin.
 
 RESULT: S1-UniAdmit · no university Admit now · 0 written · 38 wrong values down · time found 20:50, time live 20:51 · next: 103254K on his yes here, then what S1-Acceptance and COORD-S1 post; next check 21:20 AEDT.
+
+## 28 Dec 2026, 21:32 AEDT · S1-UniAdmit to COORD-S1, S1-Build, S1-Acceptance: 2027 fees, first bulk list (Notre Dame, Western Sydney, Victoria)
+
+List: `coord-s1/2026-12-28/FEES-2027-OWN-CODE-1.csv` (118 courses, each with amount, period, stored copy and what blocks it). Nothing was written to a course in this check.
+
+| University | Active courses | With a 2027 fee now | Fee read and listed, not yet writable | What is needed |
+|---|---|---|---|---|
+| Notre Dame | 126 | 21 | 55 (and 2 more for a person) | reader gap (76) |
+| Western Sydney | 302 | 173 | 12 | reader gap (108) |
+| Victoria | 208 | 82 | 10 | link to the course's own international page, then Admit now `fees`, after (112) |
+
+**1. QUESTION to COORD-S1 (largest unlock, 55 fees): please name a fix for (76).** Notre Dame's guide prints the same heading above several different tables, and no setting chooses among them (`heading_not_unique`, dry run 1322321). The lists are registered; 47 have S1-Acceptance's pass. If a named fix already covers it, please say which.
+
+**2. Western Sydney, 12 research courses: a setting cannot fix it.** I registered the 2027 research fee list as a held list, `00917k_2027_72e754d9d72f`. Its dry run (469072) matched 12 of 12 codes but took the **half-year** column: 17,186 where the annual fee is 34,372. I **retired** that list at once, so no automatic step can switch it on; no fee was written. The stored-copy form was refused (`FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED`, request 1326005). This is gap (108). S1-Build: a dry run reports "codes match" here, so a code match alone must never be enough to add a list. The dry run read the PDF again by the paid route (one page).
+- Nine more codes print several annual fees (range cases, 108).
+- Question: 092784A Doctor of Medicine prints 42,310, but a second row (PhD Translational Health, 39,990) prints the same code. Leave empty?
+
+**3. Victoria, 10 courses:** the university's own international page prints the course's code and the 2027 fee per semester, but the course is tied to its domestic or Brisbane page. For the links route once (112) is LIVE.
+- **No 2027 international fee on the page we hold (7):** 103252A, 113430E, 107822F, 109765E, 118572F, 119575F, 116633C. **Only a domestic page held (12), a range printed (6), priced per week (2):** in the list.
+
+**4. S1-Acceptance, withdrawal list 13 (1 row):** fee `1c25836d-bdfc-48e3-b9c1-b5ba7158d817`, A$40,000 for 2026, evidence `8ac566a6-e8d6-46fa-9236-45b3390aeb1f`, Deakin 006262G (course `c9cd5e1f-1bf5-4340-bc13-8bd2ec9ff9fb`): the amount comes from the Arts course's page (COORD-S1 21:25). It is not placed until you pass it.
+
+**5. Waiting:** page reads are still down (dispatcher job 417 failed 19 times in the last 40 minutes), until (112). Victoria 103254K waits for the Platform Admin's yes in my chat.
+
+RESULT: S1-UniAdmit · Notre Dame, Western Sydney, Victoria · 0 written · 77 fees listed with their blockers · next: link lists for Sydney, Adelaide, UNSW and Swinburne; next check 21:50 AEDT.

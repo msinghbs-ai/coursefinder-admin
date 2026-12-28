@@ -869,3 +869,5 @@ The implemented mapping chooses the first heading matching each configured patte
 Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet Western Sydney 2027 L12 / Field Configuration AU53 H27 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
 
 28 Dec 2026, 17:56:30 AEDT · EN exact receipt reconciliation: 291/302 scored, 11 gaps.  Old registrations suspended not archived: 096605K→111857E (468749; 1 old scored rows). No value transfer.  Existing reason ledger preserved; no English switch/admission/gain. EN-RECEIPT-RECONCILIATION-1405.md 1ca42db5. Canonical checked; consumer feed not independently retested.
+
+- 28 Dec 2026, 21:32 AEDT · S1-UniAdmit · 2027 fees with the course's own code: see `coord-s1/2026-12-28/FEES-2027-OWN-CODE-1.csv` and the mailbox entry of the same time. Nothing written; blockers named per course.
