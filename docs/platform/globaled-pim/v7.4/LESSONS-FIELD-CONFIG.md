@@ -3195,3 +3195,5 @@ The current fee pattern correctly read the 2027 first-year amount on a signed ow
 ### 29 Dec 2026, 06:30:44 AEDT · UTS register reconciliation
 
 - Join the gap report to the register by both CRICOS and course UUID. Keep the canonical blank count separate from the review of wrong URLs that are still populated. UTS’s 61 blank links and the three published info-pack URLs are different work: 242 blank field reasons were matched to 119 exact course rows, while the three wrong populated URLs are on release 392's delegated clear list. The full description proof includes three pending Layer 4 cases and no eligible write.
+
+- 29 Dec 2026, 06:55 AEDT · COORD-S1 · **Ask for the size line before the code, and read its findings, not only its number.** Asked only how many descriptions a word-list change would free (about 120), S1-Build found that the writer never tests the claim list at all, so a ranking or accreditation claim could be written today. The finding mattered more than the yield: it became a correctness fix and a read-only count of what is already live.

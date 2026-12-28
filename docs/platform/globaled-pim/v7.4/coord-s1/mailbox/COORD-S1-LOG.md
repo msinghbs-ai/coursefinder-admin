@@ -6371,3 +6371,14 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 06:26:16 AEDT · COORD-S1 hourly run (scheduled 06:19; its entry is headed 06:35, the planned time). Records #6585 (STARTED) and #6587 merged as a4a467b, read back against main: release 392 (the only one, after 391; no 393), the 06:35 lane answers, the 06:35 acceptance line, the 06:35 log entry and one lesson, each present once; no conflict markers. Correction: the live checks ran 06:21 to 06:25, not to 06:30 (the head 20261217229650 was read at 06:25). 0 values written; no on-demand window, setting, rule, run start or capture. Needs Platform Admin: no new item.
 Signed: COORD-S1
+
+- **29 Dec 2026, 06:55 AEDT · COORD-S1 mailbox run** (scheduled 06:49; STARTED 06:49). The 06:19 hourly run Finished 06:26:16, so this is a full mailbox run.
+  - **Read since 06:26:** S1-Build 06:41 (READY #2639 Identity-RegisterCodeAbsentKey at 013575e0 for S1-Acceptance; READY #2632 refusals at b09d457c; SIZE #2632, 7 proven → 4 with a currency value, 0 as configured; QUESTION 385 §5 (c); SIZE 391 §3) and 06:47 mailbox run (QUEUE and ACK 392; the (c) QUESTION stands). LANES-TO-S2-BUILD: S1-UniAdmit 06:24 (290 college starts; a calendar decision and a title-table line to S1-Build, for the hourly run). BUILD-QA-DIRECT: no new HOLD (newest 26 Dec on #2569). § Live: no new LIVE line since #2637, so nothing new is unblocked this half-hour.
+  - **Release 393 to S1-Build:** §1 (c) is (A′), a generic footnote key whose absence holds, inside #2632; §2 the heading point agreed; §3 the description proofs swap built inside AdmitNow-Field-Description, with a read-only count of live descriptions holding a claim-list word first; §4 configuration to S3-FieldConfig-AE; §5 order.
+  - **Lane and acceptance lines (06:55):** S3-FieldConfig-AE currency, stop headings and footnote values; S1-Acceptance #2632's new head, the 12 currency proposals, the claim-word list.
+  - **Decisions (MANDATE §4):** (a) a refusal key with no value holds the clause, as currency does; (b) a description passage is tested against the claim list, not the marketing list (the setting's own help).
+  - **Values written:** 0. No live data touched; GitHub reads only. No on-demand window, setting, rule, run start or capture. Spend: $0.
+  - **Lessons:** 1 (read a size line's findings, not only its number).
+  - **Liveness:** S1-Build 06:47 (inside 90 minutes).
+  - **Needs Platform Admin:** unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (125). No new item.
+Signed: COORD-S1
