@@ -687,3 +687,14 @@ Both source jobs signed on `ab625ae58695`, both exact IDs match their own CRICOS
 Read-only follow-up to S1-Acceptance's 20:38 verdict. The public [2026 CL44 handbook](https://handbook.cqu.edu.au/he/courses/view/CL44/HT1/2026) displays Term 1 2026, prints CRICOS 097512G and explicitly closes new admissions. Its Term 1 and Term 2 2027 international sections show no availability. The 2026 international first-year A$35,760 and first-term A$17,880 are separately labelled. Preserve the historical fee. This copy resolves the public edition question. Production has no stored copy at the dated 2026 or current undated URL, so the signed capture/read and independent offering-year decision remain outstanding. Earlier signed `dceb0577` is the former 2023 edition only. CV87 088552G passed independent candidate review. The registered offering-year route still lacks the provider index and signed reading ID. Neither course's lifecycle or student-facing publication changed.
 
 Release 365 §1 approved dispatcher fix (112) for S1-Build. Latest 22 job-417 rows at check: 21 failed and one in progress. CQU `5e34ead9` still in read, child `78c19e4c` pending with no run. CB86 links-only `297b6258` still queued with zero receipts. Website v3 and Zoho v3 preserve the Podiatry 2026 URL and undated Music/Theatre months. CQU remains 106 courses, 19 official URL, 106 fee and 31 dated-intake gaps. No new CQU requests, captures or reader jobs during this check.
+
+### 28 Dec 2026, 21:58:32 AEDT · CQU Music and Theatre dates published after dispatcher recovery
+
+Pilot #2634 s2227 merged at 21:46:23 AEDT and migration `20261217228220` is present live. Cron job 417 recorded five consecutive successes in the latest sample. Earlier child `78c19e4c` acquired run `5371520e` at 21:48:34. Reader `18351c68` completed 89/89 with zero failures. Both exact course evidence hashes match; the write scope was limited to Music and Theatre. Cycle `df39012b-6f4a-441b-a2e8-6d3162f02b23` wrote four dated rows at 21:54:08 AEDT. [Dispatcher fix](https://github.com/msinghbs-ai/coursefinder-pilot/pull/2634)
+
+| CRICOS | Term 1 8 March 2027 | Term 2 12 July 2027 |
+|---|---|---|
+| 069478C | `d778f8d2-cc78-4757-a949-e6e54bc412aa` | `a74bb084-960a-4c67-a33d-2f2ebd504ccd` |
+| 069479B | `f09203ad-df27-4a7c-9d32-d288830b82c0` | `fb2b4dec-9e52-44c4-ad43-43a43b77520c` |
+
+All four canonical rows are active and both v3 consumers show the dates. Legacy month-only rows are still visible for reconciliation. CQU dated-start gap **31 → 29**, two courses gained. At verification the outer intake unit remains in read with zero aggregate receipts and its university run remains in admitting, despite the cycle closing and the four durable write rows. The CB86 Podiatry links unit `297b6258` is queued and both feeds still show the old handbook. Continue the existing requests in order. No new CQU request, replay, paid capture or fee gain.
