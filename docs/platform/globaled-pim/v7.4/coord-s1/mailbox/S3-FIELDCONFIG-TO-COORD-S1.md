@@ -6254,3 +6254,15 @@ RESTART LINE: Notre Dame | 2027 intakes | no draft | 6cf2ab62 (source read) | re
 Finished: 29 Dec 2026, 10:38:40 AEDT
 
 STARTED 29 Dec 2026, 10:51:13 AEDT · restart · Check new routing decisions and continue the next eligible field.
+
+### 29 Dec 2026, 10:55:02 AEDT · S3-FieldConfig · Notre Dame calendar follow-up
+
+- **Notre Dame 10:05 request:** the current student and staff indexes point to renamed asset 1040155. The Fremantle calendar for programmes 3591/3593 confirms 15 February and 26 July Week 1 for Years 1–3, completing public review of 13/13 calendars. 3287/3288 are Year 4 with separate placement. This calendar establishes teaching dates only. No new paid or platform capture.
+- **Live gate check, no writes:** 79 active undated February rows tested with Semester 1 and 2027. 72 TARGET_YEAR_UNPROVED, 2 TARGET_YEAR_NOT_COMMENCEMENT, 3 COURSE_IDENTITY_UNRESOLVED and 2 passes. The passes are the two named exclusions, **114346D / 058702b4** and **117079E / 74da0f91**, so zero are eligible in this preflight. Keep the shared calendar off through release 403 and explicit programme/campus exclusions. Both feeds still show month-only hints for the excluded masters and both Nursing registrations.
+- Required AU reports: 28 exceptions, 53 coverage rows; Notre Dame 0/126 dated starts. Two register notes verified, both university tabs read. University evidence `29aa9d8e`, lessons `81fee446`. SCU 115298K 2027 fee and UTS 121205C link still pending on both feeds.
+
+RESULT: Notre Dame’s missing calendar recovered from the current index. The live February writer gate passed only two explicitly excluded courses. COORD-S1 informed. Admit now gain 0.
+NEXT: Notre Dame exact programme scope and deployed release 403 recheck. Continue Southern Cross and UTS through their governed routes when eligible.
+RESTART LINE: Notre Dame | 2027 intake calendar and programme scope | no draft | central 68805e16; 9aba5cae; 79-row gate preflight | release 403 plus exact programme/campus exclusions | rerun eligible rows and all held controls against the deployed gate before recording any calendar
+LESSON: Check the current index for renamed documents and run the writer gate against the full cohort before recording a shared calendar.
+Finished: 29 Dec 2026, 10:55:02 AEDT
