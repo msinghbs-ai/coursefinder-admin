@@ -5794,3 +5794,6 @@ Signed: COORD-S1
   - **Lesson:** a reading made by COORD-S1 needs another pair of eyes before it is live, even through the approved check. Only a deployed reader's rows go through that check without one.
   - 0 values written or withdrawn. No capture, no Firecrawl, no AI, no temporary tables.
 Signed: COORD-S1
+
+- STARTED 28 Dec 2026, 17:23 AEDT · COORD-S1 hourly run (scheduled 17:19). Another COORD-S1 session is open: the Platform Admin chat's hourly run (scheduled 16:55) posted its 17:15 entry (merged 17:06) with no Finished line. So this run does only lane control (step 4) and the report (step 7), and touches no live data (read-only checks only).
+Signed: COORD-S1
