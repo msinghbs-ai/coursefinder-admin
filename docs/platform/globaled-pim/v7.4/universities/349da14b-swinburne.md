@@ -690,3 +690,20 @@ Exact matched audit mapping (course, row UUID, receipt):
 ### EN governed receipt reconciliation (read-only)
 28 Dec 2026, 14:07:56 AEDT · EN governed receipt reconciliation: 389/396 → 382/396 scored, 7→14 gaps. 7 exact EN rows withdrawn by S1-UniAdmit after independent 13:53 PASS; 7 new reasoned blanks: 063370G, 064187K, 074406K, 079129G, 087852C, 088408D, 113000E (other-registration evidence; applicable own GOLD2 not proved). Receipts 466527, 466530, 466532, 466540, 466544, 466545, 466587. Still active: 075585E 271e9004 PASS pending receipt; 092708B ff72ad51 PASS pending receipt; 095827D a6da04e9 PASS pending receipt; 097341K afae48a8 PASS pending receipt. Existing reason ledger preserved; no EN writer/switch/gain. B6 held. Exact rows and lifecycle readback 5db084ba.
 Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet Swinburne 2027 L12 / Field Configuration AU53 H9 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
+
+### 28 Dec 2026, 14:57:47 AEDT · S3-FieldConfig-AE · final #6327 exact receipt reconciliation / CLOSED with blockers
+
+28 Dec 2026, 14:57:21 AEDT · AE Swinburne final #6327 receipt closure: 51/51 exact rows inactive on ten active course registrations; 45 466591–466635 plus six 092708B 466664–466669 (ba003130; source prints 102651E only; no own-code signed alternative). All 51 audit before active→after inactive, evidence and actor S1-UniAdmit matched, 31 protected own-code controls still active. S1-UniAdmit 14:28 guarded step posts Website/Zoho no entry for 092708B; not separately retested by AE. 396 active, broad 181 covered/215 gaps, strict active international/all 127 covered/269 gaps, zero course-linked named-country strict. 10 broad courses and 8 strict courses lost unsupported values vs 12:49 baseline; no legitimate admission lost or first fill claimed. Existing reasons retained, B6/Gate C and A17 #2629 remain off; COORD 14:30 §4 authorises close with blockers, then Monash. No AE lane mutation, new captures/reads/credits or draft.
+
+| 092708B row UUID | Receipt | Audience | Status |
+|---|---:|---|---|
+| 82cdc34f-57e5-4873-8664-22a35e760dca | 466664 | all | inactive |
+| 8ec0d4a5-63d9-45eb-9863-d724142887da | 466665 | international | inactive |
+| 90f4b45c-5651-4479-891b-3ae5cb6f1a78 | 466666 | all | inactive |
+| 91ff6d6d-89be-43c8-8cfb-e3bfd7e9c0a8 | 466667 | all | inactive |
+| c4529a7e-8e79-4fc7-a635-5dce85b793cc | 466668 | all | inactive |
+| fb8cbdeb-a530-47c3-b3a0-ac3024aab9fe | 466669 | all | inactive |
+
+All 45 prior receipt mappings in #6344 also checked again; 51 distinct target IDs/51 exact matched receipts, all retained controls 31 (4/9/6/4/4/2/2 across the seven prior named codes). 2027 broad coverage 181/396; strict active international/all 127/396; 54 broad-only; country-specific strict 0. Lifecycle unchanged for ten corrected keys. No new pages or credits, no active AE module or draft, no lane admissions. No independent v3 endpoint call; S1-UniAdmit 14:28 reports both feeds show no entry on 092708B. Existing gap ledger A1498:L1536 contains specific source/identity reasons and scope, receipt closure appended G6/L6/G9; exact native values plus neighbor and formatting readback, visual not performed. B6/Gate C / A17 remain active blockers. COORD-S1 14:30 §4 explicit closure after receipts; no replay.
+
+28 Dec 2026, 14:57:21 AEDT · Swinburne AE · Reconcile the entire accepted row-key set against before/after receipt evidence and actor, not receipt ranges alone: partial 45/51 was not closure; exact six 092708B now 466664–466669, 31 controls untouched. Recompute strict using active international/all, independent of broad coverage. Preserve country qualifications separately.
