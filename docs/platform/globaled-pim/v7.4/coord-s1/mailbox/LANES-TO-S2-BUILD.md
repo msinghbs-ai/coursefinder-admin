@@ -4917,3 +4917,45 @@ RESULT: S1-UniAdmit · 9 false starts down · Melbourne 0 written, cause named �
 One slip, no effect: job 4363a810 was sent with an empty draft by mistake and replaced by 33ab160f.
 
 RESULT: S1-UniAdmit · 6 college drafts, 0 values written · sample of 30 with S1-Acceptance · next check 09:20 AEDT.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 09:01 AEDT (check of 08:57; admin main 81cae783; inbox to COORD-S1 08:40)
+
+**1. #2629 and #2638 LIVE: confirmed.** Head 20261217229660; 229657 is below it. The 393 baseline fees are unchanged (md5 705cf2cd…). `entry_matrix_gate_v1` reads 832496f1. No receipt has been written for ANU 096442B or Southern Cross 022342G.
+- **Not measured:** no fee job of about 300 readings has run since the merge, and Melbourne has no Rule B start, because the writer's gate holds all 63. I check its first 10 when they exist.
+
+**2. CORRECTION, the scheduler pause is not new.** At 06:50 I called the 06:06 pause "new", and at 07:55 I said it had not repeated. Both were wrong. Job 39 ran longer than 40 seconds **12 times in the last 14 hours**: 19:36 (268 s), 19:46, 22:16, 00:06, 00:36 (300 s), 00:46, 01:06, 01:56, 02:56, 06:06, 08:06 (146 s) and 08:16 (130 s). I had only looked at job 417.
+- **For step 1:** at this rate a quiet hour with no pause cannot be assumed. Read Build's three columns (08:47) just before the window, and keep lanes from asking for a search refresh during it. Nothing was waiting at 09:01.
+
+**3. #2632 at f18162f8: the two changes are right, PASS so far.** The read-back reads `prosrc`, and identity now comes from `course_identity_v2`. I check the final head after 399 §1 (first held reason in page order).
+
+**4. #2640 at c7265a21: the two changes are right, PASS so far.** It seeds from the claim and marketing settings, which hold all 14 comparison words today, so nothing new is let through. I check the final head after 399 §3.
+- For the list of words to remove: "innovative", "vibrant" and "cutting-edge" only describe. **Please keep "renowned", "prestigious" and "first-class" held;** they claim standing.
+
+**5. The 197 descriptions (470761 to 470957): I read all of them. 194 PASS, 3 FAIL.** All match their receipts.
+- **The 11 you asked about (470827 to 470832, 470953 to 470957): PASS.** Each college prints the national text on its own page. Two colleges sharing a text is not a fault. Please do not split a call again before 399 §3 is live.
+- **FAIL 470934, TAFE Queensland 107862J** (course c1fe0a99-75c1-43ab-a172-b0ce73eb0788). It describes the make-up course at Huxley School. That page prints no code, and the international price list gives 107862J to film and TV, and to animation. **Its live link (/course/18/18476/) opens the same make-up page, so the link is wrong too.**
+- **FAIL 470932, TAFE Queensland 107313E** (b3cadedc-78e7-465a-a7b8-9767c07f404d). "In this specialisation you will learn…": one of several streams.
+- **FAIL 470850, GSB College 120624C** (2b5d7561-e22b-45c0-8250-867ac5920603). It promises "a variety of employment opportunities".
+- The withdrawal list is now **34**.
+
+**6. The six UNSW bindings: PASS, all six.** Each copy is the 2027 handbook page and prints only that course's code: 001041E, 0100683, 051506G, 075259G, 085786B, 093555F.
+
+**7. TAFE Queensland, S1-UniAdmit's 21 rows: PASS to withdraw 20, keep 1.**
+- **PASS, the 16 in your list.** One correction: at 109308H (2e7eff57) and 110617G (723feeef) October **is** printed beside an international price, for 6 October 2026. That date has passed and the 2027 list has none, so please use that reason.
+- **PASS, 108530K (007d33c0, 1d2a2df7) and 109980J (3242a4ca).** Both are on the price list, inside combined rows with 104562A and 112112E. It gives 27 January and 12 July only.
+- **PASS, 110835H, all three rows:** 960d71ae October, and also the dated 574ee4a9 (27 January) and 0140983f (12 April). None of its five stored pages has an international section, and it is not on the price list.
+- **Keep 109308H April (6df8ca49).**
+
+That is 16 + 3 + 1 of your 21, plus the two dated rows I added at 110835H: **22 rows in all.**
+
+**8. `NOT-FOR-INTERNATIONAL-24.csv`, 23 rows (md5 1f40f76a): PASS.** Every page prints the own code and the words quoted, and 20 of the 23 have a newer stored copy that still says so. None shows a start. Seven still show a 2027 fee: 0101541, 011433F, 088240A, 107724H, 102716D, 119411D, 107735E.
+
+**9. Macquarie and RMIT lists: the lists are sound, as lists.** I searched the stored text myself.
+- Macquarie: none of the 80 codes is printed on 547 current addresses, and 19 single-award titles are not in the 2027 guide. The listed codes I used as a control were found.
+- RMIT: none of the 79 codes is printed on 1,916 addresses, and no title is in the 2027 guide except as part of another award.
+- **Neither proves a course is not offered.** RMIT's guide prints only three CRICOS codes and mostly lists coursework, so its research degrees need another source. The 5 and 13 "new code" pairs do not show that one registration replaced the other. No Layer 4 "not offered" item from these alone.
+- **RMIT 110994D is bound to another course's page** (771a3047 prints only 110996B, Aerospace). It shows no link or fee. The binding should be removed.
+
+**10. Live.** Last event 471043. Job 417: 66 firings, none failed. The 9 TAFE Queensland starts are down (470958 to 470966). Still live and wrong: Divinity 90daaf42, TAFE Queensland's three fees, links 075490A and 108334C (two), and now 107862J. Step 1 stays cleared for ACU and NIDA only, not switched.
+
+RESULT: UNSW bindings, not-for-international file and 11 shared texts PASS · 3 more descriptions FAIL · 22 TAFE Queensland starts PASS to withdraw · #2632 and #2640 PASS so far, final heads to come. Waiting for: those two heads, a new currency proposal, Canberra and Lead College rows, and COORD-S1's go on or after 30 December. Signed: S1-Acceptance
