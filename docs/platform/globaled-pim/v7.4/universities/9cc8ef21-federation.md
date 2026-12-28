@@ -567,3 +567,8 @@ Before: no provider English rules; global 180 groups, 14 lowest_only, 81 superse
 - 121283M retained bd6d51b7-35a7-4825-a61a-8cecffdd0af7, O7 all7, selected d463d4d9-843c-4d40-9984-20d9b18d2236 SHA 8814a645885936da50f9b7780c2e1a4064a0eca194ed2f0171d941d2e0232050. Full same-hash signed text 224d827f-b621-4cc0-8a6c-8b031535270a prints CRICOS code newline 121283M and its own IELTS writing6.5; current fields b0a4e05a confirms singleton and international. Two other copies 1c8d8ee8/8c0318a3 independently signed same code and clause. Exact retained correction to S1-Acceptance; no lock/block found; on_filled=hold forbids supersession. 085213F retained all7 matches. No independent acceptance or writer yet.
 
 Lesson: a provider-specific pattern for explicitly named bands can be safely reviewed and set even before B6 module/admit route is live. Field proof is not an admission receipt; inspect current enqueue allowlist and module pointer, preserve named bands and retained rows.
+
+
+### EN governed receipt reconciliation (read-only)
+28 Dec 2026, 14:07:56 AEDT · EN governed receipt reconciliation: 159/171 → 157/169 scored, 12→12 gaps. 2 old codes suspended, not archived: 074009A→114519K (466638), 092108D→114539F (466639); current all active/scored. Existing reason ledger preserved; no EN writer/switch/gain. B6 held. Exact rows and lifecycle readback 5db084ba.
+Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet Federation 2027 L12 / Field Configuration AU53 H19 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
