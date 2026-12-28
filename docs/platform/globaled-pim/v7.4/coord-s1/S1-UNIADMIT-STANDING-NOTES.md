@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 04:01 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 04:24 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -58,7 +58,7 @@ Victoria (Sydney) fees v25 is live and 092820B has its fee (29 Dec 00:45): done.
 
 ANU 073988B and 078937F: links live (470091 to 470095), done. La Trobe 106768D: link live (29 Dec 02:53).
 
-Withdrawal list 15 plus three is done (29 Dec 03:27). Withdrawal list 16 (93 starts the page rules out, md5 e531db01, groups A to E of 2026-12-29/STARTS-NOT-ON-THE-PAGE-108.csv) waits for S1-Acceptance's PASS; group F (15) waits for her ruling. Withdrawal list 17 (72 starts on 38 closed, exit-only or domestic-only courses, md5 df3da827, 2026-12-29/STARTS-ON-CLOSED-COURSES-72.csv) waits for her PASS; COORD-S1 is asked about the eight 2027 fees and the outcome route. UNSW 119744E and 085777C are COORD-S1's. Melbourne Institute of Technology: the small-provider writer cannot take its fees (no course pages, no trimester table, whole-provider runs only). COORD-S1 is asked whether its own 2025 to 2027 fee list (e5aa2a38, 14f3e754) may go in per trimester through the fee-list route.
+Withdrawal list 15 plus three is done (29 Dec 03:27). Withdrawal list 16 (93 starts the page rules out, md5 e531db01, groups A to E of 2026-12-29/STARTS-NOT-ON-THE-PAGE-108.csv) waits for S1-Acceptance's PASS; group F (15) waits for her ruling. Withdrawal list 17 (72 starts on 38 closed, exit-only or domestic-only courses, md5 df3da827, 2026-12-29/STARTS-ON-CLOSED-COURSES-72.csv) waits for her PASS; COORD-S1 is asked about the eight 2027 fees and the outcome route. UNSW 119744E and 085777C are COORD-S1's. Withdrawal list 18 (159 undated starts on 51 closed or not-for-international courses, md5 fc338929, 2026-12-29/CLOSED-COURSES-159-STARTS-22-FEES.csv) and two wrong 2027 fees (Divinity 053016J row 90daaf42, Murdoch College 111519A row b2137b35) wait for S1-Acceptance's PASS; the 22 fees for 2027 in the same file (md5 e9bbb9e0) wait for COORD-S1's answer too. Melbourne Institute of Technology: the small-provider writer cannot take its fees (no course pages, no trimester table, whole-provider runs only). COORD-S1 is asked whether its own 2025 to 2027 fee list (e5aa2a38, 14f3e754) may go in per trimester through the fee-list route.
 
 Melbourne 120886C, 121224M and Sydney 093857C: pages bound, held `LAYER4_PENDING`; Admit now `links` again only after the delegated route records the decision. From #2629's deploy until S3-FieldConfig's two rows are read back: no Admit now at ANU or Southern Cross.
 
