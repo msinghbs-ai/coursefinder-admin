@@ -868,3 +868,5 @@ RESULT 28 Dec 2026, 13:43 AEDT · Otago Polytechnic Step 35. The fresh direct pa
 STARTED 28 Dec 2026, 14:38 AEDT · restart · Wintec international fee flyer, COORD-S1 14:15.
 
 RESULT 28 Dec 2026, 14:38 AEDT · Wintec Step 36. One official PDF downloaded directly at $0 after checking robots. Title explicitly dates it 2027; page 6 confirms the tuition applies to 2027 starts. SHA-256 31c76136f399ae6389c2da907f106e7500fa3c44cad3478e3e156e6885bd703a. COORD-S1 has the result for its draft. No Supabase evidence ID: the governed original-file route can fall back to paid Firecrawl under a zero-credit instruction. Golden holds 0 → 0. Gain 0, one PDF (six pages), zero pipeline reads or credits. Western Sydney remains with COORD-S1 under FC-40.
+
+STARTED 28 Dec 2026, 15:35 AEDT · restart · COORD-S1 15:40 central entry work: Bond first, then the named queue. Check stored sources and governed reader admission.
