@@ -2765,3 +2765,5 @@ CLOSED 28 Dec 2026, 13:04:26 AEDT · Alphacrucis · English · gain 0 · 28 Dec 
 CLAIM 28 Dec 2026, 13:04:29 AEDT · Tasmania · 719403bc-6957-4d21-af69-2b3b102df578 · english · S3-FieldConfig-EN · new 12:58 governed withdrawal receipts 466405–466412; reconcile active gap reason only.
 
 CLOSED 28 Dec 2026, 13:04:42 AEDT · Tasmania · English · gain 0 · 28 Dec 2026, 13:04:29 AEDT · EN governed withdrawal readback: S1-Acceptance 12:40 PASS, S1-UniAdmit 12:58 receipts 466405–466412 across eight exact rows, live confirmed withdrawn 009321K 2d411b3f, 099192B 0e26aee1. New active reasoned blanks 009321K, 099192B: other registration's retained source; own GOLD2 English group not proved. 212/221 scored, 7→9 gaps. No replay, no EN write/admission gain. English off/B6. S1-UniAdmit reports feed checks; EN canonical readback only. · Tasmania 2027 L12; Field Configuration AU53 H12 native exact readback, record 1027cadd.
+
+CLAIM 28 Dec 2026, 13:04:45 AEDT · Curtin · 982fb12f-41ed-4358-9d1b-d7422b3089dd · english · S3-FieldConfig-EN · new 12:58 governed withdrawal receipts 466405–466412; reconcile active gap reason only.
