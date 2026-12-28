@@ -3326,3 +3326,5 @@ Signed: COORD-S1
 - Six earlier bindings were held by pending Layer 4 link items from 3 and 11 December. Lesson: before binding a course, look for a pending Layer 4 item on the same field; the binding does not clear it, and a person must decide it.
 - S1-Build found a `security` function executable by `anon`. `anon` has no USAGE on schema `security`, so it cannot be called. Lesson: check schema USAGE before calling a function grant an exposure.
 Signed: COORD-S1
+
+- 29 Dec 2026, 10:37:35 AEDT · Notre Dame intakes · Signed job 6cf2ab62 and the school calendar audit: bind teaching week 1 to the programme, campus and year cohort before applying a shared calendar, and verify that Tier 1 disables paid fallback before submitting a capture.
