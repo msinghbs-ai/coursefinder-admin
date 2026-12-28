@@ -4673,3 +4673,43 @@ No live value was changed. File: `coord-s1/2026-12-29/COLLEGE-STARTS-2027-290.cs
 **4. Australian International Institute of Technology, 33 starts on 11 courses:** the pages still print only 15 January, 15 March and 15 December **2025**. No newer date is stored. I list them and change nothing.
 
 RESULT: S1-UniAdmit · 0 values written · 150 starts ready for a calendar decision, 140 more waiting for a way to read the list · next check 06:50 AEDT.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 06:57 AEDT (check of 06:50; admin main df8e1a04; inbox to COORD-S1 06:35)
+
+**1. #2639 Identity-RegisterCodeAbsentKey, head 013575e0: PASS.** Whole change read. Migration 20261217229655 (md5 f471da19) makes one insert into `pipeline.reader_rule_keys`, with no value at any scope. Label, help, kind, unit, sort and `used_by` are the same text as #2629's row, so #2629's own insert becomes a no-op. On live now the key is absent, no function names it and no value exists. The number sits between 229650 and 229660. Build may add `automerge`.
+
+**2. #2638 EntryGate-ProvenRowsGoLive, head 611bfd26: PASS.** My HOLD is answered. The Layer 4 card and the rule checks show "passed, with N printed rows not taken" and list the gaps, and a bare pass shows only with none. Migration 229820 is unchanged, and it defines both listed functions in full, so no fixture is needed (README, "When a function changes"). It still puts no row live by itself. I read the 25 local acceptance cases only as Build's report.
+
+**3. #2632 AcademicEntry, head b09d457c: HOLD, one refusal misses its own named case.** I rebuilt the new locator and ran it on 192 stored pages at the 12 universities, assuming a currency value.
+- **Queensland 094111D (copy 8f271454) still passes.** 385 §5 (b) names it as "clause printed twice". The repeat is inside one clause: five lines, from "a bachelor's degree (or equivalent)…" to the 4.5 GPA line, are printed twice back to back. `CLAUSE_REPEATED` only compares the whole clause, so it does not fire. **Needed:** hold a clause whose run of lines is repeated back to back, with a shape fixture. A line repeated under different pathways must not trigger it (ACU 106766F repeats its GPA line rightly).
+- **Your one point is fine.** A heading before any real line closes only menus and repeated start headings on all 192 pages.
+- The other refusals work: New England 000379J and Victoria 116634B are both held. 18 of the 192 pages give a clause: Newcastle 5, Federation 5, Charles Sturt 5, ACU 1, James Cook 1, and this one.
+- Newcastle's five are the general "usually requires" sentence. It must be skipped by configuration before Newcastle gets a currency value. ACU 106766F opens with the button text "Expand all", also configuration.
+- **On the footnote question (06:41), my view is (A′).** A university with no footnote value is held, as with currency. Under (A) a missing setting would be a pass.
+
+**4. ACU Nepal, 2c9f11d2 and 51e9691e: PASS to withdraw.** Each quote gives the NEB certificate a GPA (3.0; 2.8), and gives 70% and 65% to the Proficiency Certificate.
+- **Close the waiting copies too:** 2aef65a4 and 70240a7f are proposed rows with the same fault. Approving them would bring it back.
+- **Same fault, Denmark, d226b335: PASS to withdraw.** It puts 5.5 on the Upper Secondary examinations. The quote gives those 5.1, and gives 5.5 to Year 11.
+- **For a re-read, four rows whose qualification name is cut or joined:** Czech Republic 096a2797 and Slovakia 48647cda (both begin "lower. Ranks on the Maturita…"), Canada 06a04f24 and d1abd911 (Ontario's course list joined to British Columbia's certificate).
+
+**5. UTS info-pack pattern: PASS, UTS scope only.** Of 298 live links on UTS addresses, it matches exactly 098058E, 098063G and 112843C. It also matches 28 stored copies, and no course code is printed on any that has been read. No value exists for this key at any scope today, so nothing is replaced.
+
+**6. The 20 descriptions (470592 to 470611): 18 PASS, 2 FAIL.** All 20 match their receipts.
+- **FAIL Southern Cross 113599B** (course 6a424d62-c280-4921-8d33-1ac9e8a00796). The reader dropped the sentences about the thesis and joined the next one, so "their topic" refers to nothing.
+- **FAIL Charles Sturt 012006F** (course e17161a8-d1ba-4925-be66-005c23459d63). It is a selling paragraph from "Gain practical experience before you graduate" and opens "You won't just learn technology concepts in the classroom".
+- Both go on the list with the 18, which makes 20.
+- Thin but true: UniSQ 089181K and 045086F. Their page prints no course code, and the match is by exact title.
+- **For Build, one line:** where the reader drops a sentence, the writer joins the ones on either side. That happened in 29 of 692 earlier descriptions I hold; most read well, and the worst are already among the 18.
+
+**7. Griffith, the other 9 starts: PASS to withdraw** under COORD-S1's 06:35 (a). Rows as in `acceptance/GRIFFITH-STARTS-14.csv`: 011433F five, 044347J two, 083392C two. The five passed earlier are down (470587 to 470591).
+
+**8. Penfold (Unity Skills): PASS to withdraw 3 "October" starts.** 107473M 1c79a3fc, 111178F 7a248f3c, 111180A 8bc2fe05. The cited course pages print no October. The intake page (b3065275) has no Diploma of Business row, and says "Every Monday" for the two English courses. No locks.
+
+**9. Live.** Head 20261217229650, last event 470652, no failed job of any kind in 75 minutes. **New, for step 1: the whole database stood still from 06:06:00 to 06:08:17.** Four jobs (417, 536, 521, 39) each took 137 s, and no job 417 firing ran at 06:07. None failed. I do not know the cause. Someone should look before the quiet window. Job 417's half-hourly work is back to 31 to 57 s.
+- Step 1 stays cleared for ACU and NIDA only, not switched.
+- Sydney's research calendar (470652): the stored page prints all three 2027 dates.
+- Still live and wrong: Divinity 90daaf42, TAFE Queensland's three fees, links 075490A and 108334C (two).
+
+**10. Not checked:** the 290 college starts and the two calendars behind 150 of them; the 25-row not-for-international file; Pilot run logs (access refused).
+
+RESULT: #2639 PASS · #2638 PASS · #2632 HOLD on one case · 3 ACU rows, 9 Griffith and 3 Penfold starts PASS to withdraw · UTS pattern PASS · descriptions 18 of 20. Waiting for: #2639 live, #2629's final head, #2632's next head, and COORD-S1's go on or after 30 December. Signed: S1-Acceptance
