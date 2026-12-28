@@ -44,3 +44,15 @@ Retained current-bound incomplete/score/component comparison leads (not automati
 26 Dec 2026, 17:07:08 AEDT · USQ Sydney 02225M AE 9 active,0 broad/strict,9 gaps; all 27 exact course/scope reasons checked; no native, registered source, scoped matrix or AE pointer, no new source/pins. Prior six parent mismatches, two other pages, one missing. New signed UniSQ 00244B JSON is NOT this separate provider. Prior partner site allowlist refusal/robot challenge, reported no new enrolments only three listed, no signed evidence; release247 Evidence-ApprovedAddress only SAE approved. Lesson: parent country matrix cannot be inherited by separately registered branch. Canary passed; B6/approved partner source/registry holds.
 Native digest [{"n":0,"digest":null,"named":0}]; matrix (IN/NP/null) []; mapping state [{"provider_id":"58238b5c-07df-4140-b90f-0280f925f0c7","module":"fees","active_version":9,"updated_at":"2026-12-07 21:23:15.350671+00"},{"provider_id":"58238b5c-07df-4140-b90f-0280f925f0c7","module":"intakes","active_version":9,"updated_at":"2026-12-07 21:23:15.350671+00"}]. Fees/intakes v9 untouched; 092894F has no bound evidence; 0100420/082459G/113364K listed in old public partner preview only.
 Sheet A64:L66, 36 cells, WRAP/TOP; main/index readback. No new reads, credits, mapping, test, receipt or admission. Next Victoria University Sydney/Brisbane.
+
+### 29 Dec 2026, 05:04:21 AEDT · English exact gap delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 05:04:21 AEDT · EN USQ Sydney 6/9 scored, three exact gaps unchanged; zero fresh signed exact gap results since 26 Dec13:53. 0100421 e09fd799/510b9c68 wrong parent degree raw O6, no own code or typed minimum; 082460D ad39b38c parent double-degree listing/no code; 092894F unbound, prior unrelated media. Partner public preview not signed, prior refusal/challenge not bypassed. B6 OFF; zero capture/read/replay/draft/activation/admission. Lesson: city partner registration and parent university award are separate identities; no general threshold inheritance or enrolment-status decision.
+
+| CRICOS | Course UUID | selected evidence / signed fields job | Reason (COORD/UniScout and B6 S1-Build) |
+|---|---|---|---|
+| 0100421 | cdc2f438-4343-4ff1-b58a-7d45633432eb | e09fd799-ffad-4fdc-acf6-d7a4ad057ce9 / 510b9c68-75f2-46db-b667-49057b6c1f94 | Wrong parent degree, no exact Sydney registration. |
+| 082460D | 9a83a325-fbf5-423c-bd6d-87e367af406e | ad39b38c-eacb-4fec-983b-c73d3ce9db29 / 510b9c68-75f2-46db-b667-49057b6c1f94 | Parent double-degree listing, no own Sydney code. |
+| 092894F | 0dc68431-e151-43de-a82d-d1aef952979c | unbound / none | Unbound unrelated media; partner authorised exact offering missing. |
+
+No canonical mutations or spend; existing independent qualification boundary maintained.
