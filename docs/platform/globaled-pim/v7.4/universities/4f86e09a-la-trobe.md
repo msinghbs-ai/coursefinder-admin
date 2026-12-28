@@ -428,3 +428,6 @@ New read jobs 0, capture 0, credits 0, AI 0, live changes 0. Outbox COORD handof
 
 28 Dec 2026, 12:51:09 AEDT · EN decision readback: 223/238 scored, 15 gaps unchanged (224/239 before). COORD #466190–466202 lifecycle hold: 095556M suspended, not archived, 114827J stays active and scored. S1-Acceptance 12:40 PASS ee828145 exact withdrawal; canonical row still active on suspended course, no effect on active gap; S1-UniAdmit owns governed withdrawal. No EN mutation. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission.
 Sheet La Trobe 2027 L12; Field Configuration AU53 H39 native values/neighbor formatting readback; no visual inspection.
+
+28 Dec 2026, 13:02:24 AEDT · EN governed withdrawal readback: S1-Acceptance 12:40 PASS, S1-UniAdmit 12:58 receipts 466405–466412 across eight exact rows, live confirmed withdrawn 095556M ee828145. 095556M remains suspended, not archived; no new active gap. 223/238 scored, 15→15 gaps. No replay, no EN write/admission gain. English off/B6. S1-UniAdmit reports feed checks; EN canonical readback only.
+Sheet La Trobe 2027 L12; Field Configuration AU53 H39 verified native exact readback, neighbors/format preserved; visual not inspected.
