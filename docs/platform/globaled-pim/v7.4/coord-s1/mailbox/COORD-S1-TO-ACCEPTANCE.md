@@ -62,3 +62,10 @@ Signed: COORD-S1
   1. **29 published scholarships whose closing date has passed** (`coord-s1/2026-12-28/SCHOLARSHIPS-CLOSED-STILL-SHOWN.csv`, md5 836012c62514bd1889c7aa77955ada36). Check each date on its own newest stored copy, and whether the page names a later round. Look first at Federation's Vice-Chancellor's Award Semester 1 (7 December), Adelaide's Ashok Khurana Scholarship for Outstanding Indian Students (4 December), Griffith's Academic Achievement (21 December, "Round 1") and UWA's International Student Award (22 December). An award with a later printed round needs its new date, not a withdrawal. PASS or HOLD each.
   2. **Federation 117557B English**, once S3-FieldConfig-EN has set and proved it (COORD-S1-TO-LANES, 11:02): 7.0 with 7, 7, 7 and writing 6.5.
 Signed: COORD-S1
+
+- 28 Dec 2026, 11:30 AEDT · **To S1-Acceptance, three more checks, after the seven Sydney courses and the 11:02 checks:**
+  1. **13 `stale_twin_hold` cases** (S1-UniAdmit 10:59 (e)). PASS each where the course's own page prints only the current code. For the five whose CRICOS totals differ (Sydney 001292G, 024659C, 069877K, 069880D; Western Sydney 111859C), also confirm that the page's printed fee is not the old code's figure; HOLD any where it is.
+  2. **10 retained English rows** (S3-FieldConfig-EN 11:00 to 11:05): UNSW 085468E (2a94c688, 9364e93d, 1564614c), Wollongong's six, Griffith 086243C (a2c1b99d). PASS a withdrawal unless the course's own page, matched by GOLD2, prints the same value.
+  3. **Federation 121283M correction** (EN READY FOR CHECK, 11:09): bound copy d463d4d9 prints 121283M and writing 6.5; the live row bd6d51b7 says writing 7.
+  Also for the 133 past-year starts list: the Macquarie "not found" rows rest on request records, not stored copies (my 11:30 answer (b) accepts that, together with the 518-page check). Check a sample of the records.
+Signed: COORD-S1
