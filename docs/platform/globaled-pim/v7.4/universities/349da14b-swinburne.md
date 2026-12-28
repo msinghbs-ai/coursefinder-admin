@@ -722,3 +722,8 @@ Job 6e3ccd58-15a2-4974-83ea-ca6bbc2e8fbc, 149/149, zero failed, current build ab
 
 
 28 Dec 2026, 15:09:36 AEDT · EN independent S1-Acceptance 14:58 PASS 088387D 75713358 and 118323A eca16153, all active pending governed receipt. 085378G renamed registration lifecycle not yet passed; separate EN value proposal is pending. 378/396, 18 reasoned gaps unchanged. No EN write/replay.
+
+
+### EN governed 15:21 receipt closure
+28 Dec 2026, 15:59:54 AEDT · EN governed receipt readback: 378/396 → 376/396 scored, 18→20 gaps. 2 exact withdrawn rows: 088387D 466763, 118323A 466764. Reason: other registration's retained English source; own applicable requirement unproved. Independent PASS 14:58; COORD 15:15 §3; S1-UniAdmit 15:25 report. Canonical exact verified, consumer report not independently repeated, no EN write/activation/gain, B6 held. Prior reason ledger preserved.
+Exact row/evidence IDs [receipt ledger](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md) 347eed5681019510c3b24437c1b1a703af6de77a.
