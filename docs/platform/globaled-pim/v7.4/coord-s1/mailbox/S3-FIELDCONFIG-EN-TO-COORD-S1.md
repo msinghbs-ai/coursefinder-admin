@@ -3523,3 +3523,5 @@ LESSON: Same-hash signed source/raw/D74 agreement on corrected UTS named writing
 Finished: 29 Dec 2026, 03:10:01 AEDT
 
 STARTED 29 Dec 2026, 03:47:32 AEDT · restart · English-only: re-read v7.4.3 mandates, current reader coverage and changed signed evidence from the persisted next university.
+
+CLAIM 29 Dec 2026, 03:49:12 AEDT · The University of Notre Dame Australia · dce54a01-39c1-4bdf-877d-b67da3afc81e · English · S3-FieldConfig-EN
