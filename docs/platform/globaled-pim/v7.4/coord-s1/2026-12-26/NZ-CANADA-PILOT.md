@@ -941,3 +941,21 @@ Signed: COORD-S1
 - **Fresh $0 direct check (28 Dec 2026, 13:43 AEDT, S3-FieldConfig-2, COORD-S1 13:00).** Reviewed the live first-party International fees table after checking robots rules. Its standard-fee header still reads “Total fees NZD (per year)” and the separate column reads “Scholarship applied”. Neither the heading nor the fee column gives a fee year. The only explicit year strings in the displayed table occur in the Intake column: February 2027 for Graduate Diploma in Infrastructure Asset Management and February 2028 for New Zealand Diploma in Enrolled Nursing. They do not date the prices. A 2027 price list is unproved at this address. Keep the November signed copy and hold the fee-list draft until a source explicitly dates the fees. One live page inspected after the robots check, zero pipeline reads, captures, credits or writes. Golden holds 0 → 0.
 - **Next:** S3-FieldConfig-2 makes one fresh $0 read of the table, to see whether it is a 2027 one. If it is, I draft it as a fee list and prove the 55. Then the next provider by the step 34 rule.
 Signed: COORD-S1
+
+## Step 36 · Waikato Institute of Technology, Wintec (NZ): the fees we show are the domestic price (28 Dec 2026, 14:15 AEDT). Stored pages, $0, nothing switched on, nothing written
+**Chosen by the step 34 rule:** 76 courses with their own stored page and no 2027 start. No settings exist for Wintec; an older reader wrote its fees on 20 November. Page text read for the 49 pages that had none (jobs b34b24d9, fa204f47), so all 76 courses are now readable.
+
+| What the "Course details" panel prints | Courses (of 76) |
+|---|---|
+| "Available for International Students. International Fee Guideline" | 58 |
+| Says nothing about international students | 18 (10 of them marked open to international by us; silence proves nothing, so no change) |
+| Start months in 2027 | 70 |
+| A full 2027 date anywhere on the page | 60 (50 of the 58) |
+
+- **Wrong values live:** all 16 active international fees (15 for 2027, one for 2026) are the panel's own price, such as "$9,561* per year" for Nursing. It stands beside "You may qualify for fee-free study under the Fees Free Policy", which is for domestic students, and international students are sent to a separate document. Two outside directories show about $29,000 to $29,800 a year for international nursing students and about $8,500 for domestic (a cross-check only, never a source). Animal Care is wrong twice: the page prints $6,439 and we show $12,878. List: `coord-s1/2026-12-28/WINTEC-DOMESTIC-FEES-16.csv`, sent to S1-Acceptance.
+- **Is it wider?** Active international yearly fees under $14,000 on degree courses, all New Zealand providers: Wintec 14, Otago 1 (a half-year certificate, right). So it is Wintec only.
+- **The right source:** https://www.wintec.ac.nz/international/files/intl-fees-flyer.pdf, linked from the pages. We hold no copy.
+- **Starts:** "Your first day" prints full dates. Only "Classes start the week of Monday 15 February 2027" is a start (7 courses). "Induction" (24 or more) is orientation, and "Whānau evening" is an event: neither is ever a start.
+- **Trap:** one page gives "Tuesday 7 July 2027", which is a Wednesday. A weekday that does not match its date is held.
+- **Next:** S3-FieldConfig-2 captures the flyer ($0). If it names 2027, I draft it as a fee list with a starts-only page setting, and prove the 58. Then the next provider by the step 34 rule (Manukau and Unitec, two records, 120 courses).
+Signed: COORD-S1

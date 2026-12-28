@@ -19662,3 +19662,17 @@ Adds to releases 347 and 348; nothing in them changes. #2629 stays draft until s
 
 **§3 Order:** unchanged from 348 §3: 347, then 348 §1 and §2, with §1 here in the same strict test. Step 1 still on or after 30 Dec on my go.
 Signed: COORD-S1
+
+## Release 350: three routes pick a page reading by its version text, not its time; a start route for a university's own central document (COORD-S1, hourly update, 28 Dec 2026, 14:15 AEDT)
+Nothing here goes before step 1 or changes #2579 or #2629.
+
+**§1 Reading-LatestByTime (name approved by COORD-S1, item 2: general engine fix).** `security.course_fact_correct_v1`, `security.course_fee_year_relabel_v1` and `security.admin_course_delivery_v1` take the reading with `order by reader_version desc limit 1`. The version text ends in hashes, so that is a random order, not the newest. Read-only count: of 17,249 pages with more than one good `page_text_v1` reading, **5,651** give an older one, and on **554** its course codes differ from the newest. Live case: Western Sydney 088711G, copy 98cae81c: the 7 December reading (`ac3969b4bb6c`) lists no code, today's (`ab625ae58695`) lists 0100687, and the route takes the first and refuses the hold.
+- Fix: `order by recorded_at desc, reader_version desc`, as `course_offering_read_v1` and `page_cricos_index_tick_v1` already do. Same signature, one migration, a test with an old and a new reading of one copy. Search the edge functions for the same pattern.
+- Say in one line whether any value written through the year relabel route used an older reading whose fee year differs.
+- **Order:** first after step 1, before 289 §2: it is small and blocks a hold.
+
+**§2 Intake-CentralDocumentByOwnCode (name approved by COORD-S1, item 2).** Your 349 §2 answer is accepted: no route fits. A stored document of the university that lists courses by their own code with intake terms gives a start for that course, with the day from the approved calendar (Rule B, never a day from a month). The document's layout and terms are configuration; a code printed with no term gives nothing; two different terms for one code hold. Known use: 10 starts on 5 courses, and UWA's 2027 guide (74 held courses). Build it after 287. This closes (101).
+
+**§3 Your finding (b):** `course_fee_identity_gate` stays. A name-proved Australian fee goes to Layer 4 and I decide it there. No change asked.
+**§4 The Australian measure (102)** is decided in COORD-S1-TO-LANES 14:15 §5: no bulk withdrawal.
+Signed: COORD-S1

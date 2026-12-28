@@ -5630,3 +5630,9 @@ Signed: COORD-S1
 
 - Finished (read back): 28 Dec 2026, 13:52:40 AEDT · COORD-S1 mailbox run (scheduled 13:49). Records #6340 merged ded22e0e and read back against main: the 13:52 log entry with (101) and (102) and one lesson are present; the last release is still 349 (one only); no conflict markers. 0 values written; no live data touched.
 Signed: COORD-S1
+
+- **28 Dec 2026, 14:15 AEDT · COORD-S1, hourly update (13:55 run), pilot step 36.** 12 replaced courses held and read back (466636 to 466647); 088711G refused by the route, not worked around. Values written 0, withdrawn 0 by me. Three $0 page-text jobs (b34b24d9, fa204f47, 0c48106b). Release 350. No rule set, nothing switched on.
+  - **(101) closed** (name approved under item 2). **(102) closed** (decided: no bulk withdrawal). (99) and (100) unchanged.
+  - **Lesson:** "the latest reading" must mean the latest by time. A version text that ends in a hash has no order.
+  - **Lesson:** a page can say "available for international students" and still print only the domestic price.
+Signed: COORD-S1
