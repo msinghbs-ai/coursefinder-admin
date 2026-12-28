@@ -937,3 +937,98 @@ Current-build jobs `ee33aeb4-dcf6-4901-9e1a-18afda209215` (fields) and `3724ce91
 Lesson: Search alternate signed copies by exact registration before disposing of a retained value. A complete older capture can prove course identity where a newer template is empty, but the fee still needs a source that states it.
 
 **28 Dec 2026, 14:42:10 AEDT readback.** Jobs `ee33aeb4` and `3724ce91` finished 1/1 each on `ab625ae58695` with matching `6b9a5778`. Signed text contains 083811M. Fields confirm exact code, fee null, no starts, international_view=false. No fee or start proof for the retained value. Estimated container compute US$0.001, zero capture, AI or admissions.
+
+
+### EN 28 Dec 2026, 22:52:06 AEDT · whole-university changed-evidence close
+28 Dec 2026, 22:52:06 AEDT · EN Macquarie whole-university delta: 305 active / 221 scored / 84 exact gap UUIDs all match original ledger. 1 linked, 23 bound flags (22 real pins), 32 unique gap rows with evidence incl mismatches; 25 signed current fields, 7 older/unsigned mismatches (generic, sibling or old edition; the prior signed text rejects role/identity). 10 selected fields wrong printed codes; only 097293B exact, intl=false/no IELTS; four partial O6.5/R6 are not own-applicable (one old build). 26 provider-host/entity artifacts with new signed reads since 12:53 (43 readings: 20 fields, 23 text); only gap-code hit 027361G on 9308c873 / 0c836e6b / SHA 688282d3e79f1f4df4907ad506a1b47cf299a719981dffa7353d2b4aa4c84949, exact three combined PhD/Master variants but annual/commencement FEES only; no IELTS/PTE/TOEFL. One older 097293B same-address alternative ec9d04e4 (Nov 19, unsigned) predates selected Dec 2; no new eligible current international source. 83 identity + 1 ELP scope (097293B); no EN pointer (fees/intakes v31), gate null, 357/B6 not LIVE. No new read/capture/draft/activation/writer/receipt or gain. Existing 84 reasons remain; reopen changed exact international source and typed gate. Lesson: a fee table's repeated exact CRICOS proves that table's scope only, not a combined award's English requirements.
+
+Current exact gap manifest (same 84 original UUIDs; signed fields SHA matches selected copy when listed; no replay):
+
+| CRICOS | course UUID | binding status | pin | SHA | fields job | reason |
+|---|---|---|---|---|---|---|
+| 0100917 | d777c8b9-b057-43d7-aa65-2553c3bb38d0 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 0100921 | 4e53fdbd-369b-4224-af4e-152d2699a4d2 | bound | f88df0ac-3792-4fad-ae45-22932e800bcb | a6d511879745851871a31e6ab483742942e6c417798dcea7bf7c96a7c779c9a5 | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 0100924 | f02290f8-5863-42e7-bdf7-8397b87bd188 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 0100927 | 28bde537-2cf3-4cd9-b079-0ec615644a1c | mismatch | 1f46824a-c833-4ee3-9c7a-1428ed943193 | c375d0869991cbc089b6ad4dfb07eaea52577cd0824f762e0f4bd247f28ee4a3 | c1f11888-f0b3-43d8-8209-b73ebe521c0d | Identity: own current international combination/mobility registration unproved |
+| 0100928 | fd12628f-96f2-4cff-8b73-b8d6bef1ce0f | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 0100931 | feb08db0-edd6-4e02-a762-9d8813b260bf | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 0101343 | 129bce62-d683-426b-b618-b0e4f5300e05 | bound | e4c8a096-5db2-4311-8467-3bd4127e2d78 | 9ff0581a5dcfda2fd455539cd816e448cb2086b22a6561b0fafdefff5408f512 | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 0101344 | 9dd067db-671b-4760-87c7-35ac9a555006 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 0101507 | a8f9f292-53f0-44c2-9786-affd0277cb64 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 0101508 | bd470960-c005-4ea6-b96a-a5b7403e674a | mismatch | c22c4e3f-75c6-4126-99fc-599d2f051407 | 4f505f0606c697515caf1952b07719d6f141a25bd697e501d6c978aec183db81 | c1f11888-f0b3-43d8-8209-b73ebe521c0d | Identity: own current international combination/mobility registration unproved |
+| 0101509 | 0d0f4029-66ad-4b32-bf26-d1abdbacb232 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 027361G | eff55969-f864-4324-b342-0fa306523261 | bound | 1e4239b9-a023-4312-bdf9-9f7a122e7e0a | abcec729d2f10612ac2c1e951a2f8873a94637a35c935400d742ff8f41bcfe27 | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 037296G | e93cdf24-d850-4228-ae33-56b52e2a5a62 | bound | b243549e-1f3b-4c8b-b602-6acd9a32799b | bcbe86e918176fa96f13433432a4aec25c35d81a0448e8f4b87cc4172d34c73b | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 037297F | d6d44bf1-0d24-4938-8296-0c653588e605 | bound | b243549e-1f3b-4c8b-b602-6acd9a32799b | bcbe86e918176fa96f13433432a4aec25c35d81a0448e8f4b87cc4172d34c73b | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 068544F | 0054d987-19a3-4207-91fc-5648e3e7ca8d | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 088047B | 625d1f5e-d43c-4ef0-b972-9a90a511dba4 | mismatch | b243549e-1f3b-4c8b-b602-6acd9a32799b | bcbe86e918176fa96f13433432a4aec25c35d81a0448e8f4b87cc4172d34c73b | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 092514A | 96fb9808-1fad-4684-9951-08292e3ed8ad | mismatch | b243549e-1f3b-4c8b-b602-6acd9a32799b | bcbe86e918176fa96f13433432a4aec25c35d81a0448e8f4b87cc4172d34c73b | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 094224F | 3e845a41-1389-4d5f-a366-ea73e89005a5 | mismatch | b243549e-1f3b-4c8b-b602-6acd9a32799b | bcbe86e918176fa96f13433432a4aec25c35d81a0448e8f4b87cc4172d34c73b | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 097293B | 85efe121-ce52-4e9f-917f-3af366d6480b | bound | 86cb5657-d571-427c-ad24-548f26f85525 | 514fef35645213b8830277e2d3b2f3c3f86e32b1dfeea2c970a09f88c7b74fc7 | 5b569644-4efe-465f-980a-d6c6faa09228 | ELP placement/alternative scope |
+| 099517G | dff5e0d9-3ad3-4bba-8472-e8c87bc3014e | bound | 1fff0ed6-8af6-4b1d-be09-0fe963080980 | 2f1498d8b0b084c621033d1a05148c69004842fc6eae8a7496495ead7d807f1b | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099518G | cd6207de-dfe2-4370-b755-dcbfef499a13 | bound | 940a304b-972f-4df0-9101-a536fd2da5ff | 7c3de2e5c31d7fb98de185f82a6284d4aeaa1b1fed8f20d1e3cfb6bc17e59f44 | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099519F | bb539b7c-a9e5-48f4-b92f-e11fd96218a4 | mismatch | f714222f-2336-4d5a-a79c-ea0c13edcff0 | 769e1703aee8a793523b639933445e5296322dbd30d0601c603ce5ef1fe2cc9d | c1f11888-f0b3-43d8-8209-b73ebe521c0d | Identity: own current international combination/mobility registration unproved |
+| 099523K | 453f0335-07d3-43ff-94fc-5b3efe2a6828 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099524J | 6fab52b1-3d02-48ed-a2b2-cfccdd804cce | bound | 1ae0cd16-4353-449a-a863-a60490a6f6c5 | 479d183d931acd7416aca093fa4e733fa0f46394ee17995ab0a364f12d4b24a6 | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099525G | e617d31f-a649-4e58-84f5-41e802558666 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099526G | 2c76b4b3-80b9-4083-834f-1ec36cb6ea01 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099527F | dd855e22-a70a-4010-a7bd-af9e65704790 | bound | e3a711e2-f52c-4ec9-a45a-9d3f33424b5f | 02a0e4568a1bd7c9c3558bfe630559df10e9d4f86ba0923314f42c70d6152aaf | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099528E | 500625c0-7469-42f2-942a-0775a866ad86 | bound | 9d59a94c-17c9-46da-8002-66c0d1a119cb | 077d4352e2b67f0e09cdedf1f97b1a0e1377cb5aa2d24b984c823d42a9e71d25 | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099532J | a46745d2-a27d-496d-a283-0a8bf49fce9e | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099534G | e7870a49-9011-42f0-a3d0-ef60144bfbb4 | mismatch | a4d34b42-e72b-4db5-a982-719df65eec25 | b61a9b6f57e685d4c81ab9113ad355923025cc3ce6ee45e62e955a42a90b1667 | c1f11888-f0b3-43d8-8209-b73ebe521c0d | Identity: own current international combination/mobility registration unproved |
+| 099535F | 720a1633-0fc5-404a-8550-638d8527113d | bound | c2836924-ffb5-471d-9eea-e62869587787 | 8f586302df38fb521d1b32ec10c4f28447f7c20d5f0c704247f2ce3a3c361d3c | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099536E | 04cd1c3d-cff0-4538-aa6c-10b7b5ad3aaa | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099539B | 6d75d136-aac8-4ed1-bb52-58cedbb4e119 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099541G | 8a0a0ef0-892c-4182-b967-6c191f7cd03f | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099542G | 85d6234d-d8fa-40f8-8724-db13c6178aaa | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099547B | 45cc2873-55ea-4581-bda0-142232ec12f8 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099548A | a856f132-5f7b-4e32-88d0-7cdfb888dc7e | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099549M | acf002c6-95ce-4085-ace9-5c27f230d244 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099550G | 1675a03f-f7d9-4f9d-8ff8-648f7989fc19 | bound | 10686632-2306-40e5-832c-0b5c4a725eb6 | 4dcbe3c329114be03c7bec8c0bb10dc29ec48df4152c1dee1c654ee8b7ea296c | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099551F | 8319e041-32ea-49eb-81b5-df1ba2413a6f | mismatch | 6b691824-a0b0-4db9-b12e-492ad7aebe61 | f4e26d1518519316cee37423e07ac8b4b9d52482ffb85002a77ec1d81466580d | — | Identity: own current international combination/mobility registration unproved |
+| 099552E | c90a36ec-0383-4666-b10d-b7861a2d762a | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099553D | bf2bf67e-a3e3-4a49-9e7b-3e885fc3c7f5 | bound | 14cb951d-a587-473a-b383-1ac103412cee | 175ff646c016ae514fa8bae057cf51ab63d20437fc60073c10df55ed44756ab4 | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099554C | 62b5b794-6011-47b4-939a-77979a58ab7d | bound | e4c8a096-5db2-4311-8467-3bd4127e2d78 | 9ff0581a5dcfda2fd455539cd816e448cb2086b22a6561b0fafdefff5408f512 | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099555B | 32431d94-4559-4eb6-8568-9361e336b41e | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099556A | 89953e0a-1bc3-4584-b738-5178d97daf50 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099560E | aff2c1ec-c8c0-48cd-a962-825d7548ba68 | bound | b698bfa0-9279-432a-9a10-967831d306b0 | d488b6d55c69fedaabd71fc4225e8bb55b565db9cfe532c64fc0d28e42e8bbb8 | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099561D | 0611b70a-6a39-4f51-89d7-19a67a749b7c | mismatch | e821ae2a-90c3-4901-aad9-65afec023e7a | bea565be46b3f52be8e5b3733abd9755f57b252c6939d4ececb9e9e96fde4bd6 | c1f11888-f0b3-43d8-8209-b73ebe521c0d | Identity: own current international combination/mobility registration unproved |
+| 099562C | bc981ca8-ead4-49b1-b726-21b28c13dadf | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099563B | 3831f79c-76d7-4d9b-8e64-daeddc5131af | bound | 0b782aac-994c-409e-ab15-f379be6f9944 | bbc663905d578e9f69f6248c841c6dd59822e34f21708057e321f594258e4c77 | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099564A | e2a672d6-e927-4dd1-b21e-a2289c0c311c | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099565M | 4ff673fe-0abb-4747-83d6-97f2b2edc6e1 | bound | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099566K | 1d72b41b-59de-4126-9c88-1a20c68cf528 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099567J | 032d05e7-73dd-46c4-ad12-3b19fe515fea | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099568G | cc5dd8cc-770c-48b4-a7d1-aa42b808cee0 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099569G | 5be441bf-3142-4afc-bdfc-9ecab3633e66 | bound | cf2f7d73-56c2-40ea-85ea-e485a0a78be5 | 36423fe16c30cebd31f067c54258c3c1bdc009516c6ff5374ee667cbdebf3295 | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099570C | 044ccaf0-79c1-448e-a3f6-37fa50a3e63f | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099571B | f1ac051a-3250-46d0-97a8-ada370161021 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099572A | 4f2937af-a1ae-4401-8d4e-16de2e00edf3 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099573M | 68b8a312-c3a0-4bbc-a807-16d96e75d6dd | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099574K | f6499abb-b7b3-44f7-9e8b-64ef2dc586df | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099575J | c00dab91-566e-4f83-8e3b-9799f0243676 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099576G | bf13f740-2be9-4f1b-87d3-cfccfdabf156 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099581M | d5949b4d-6e19-429c-8381-2ce4db74b80a | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099582K | ba06cee2-d68e-470e-a122-96054980ea5f | mismatch | 396e2330-835d-4ebd-b889-aeb2115f25b8 | aa8c86af292005ef962cb97ea2e3eb9ad68c1c3d9474751e6f326e23ff05e0b6 | c1f11888-f0b3-43d8-8209-b73ebe521c0d | Identity: own current international combination/mobility registration unproved |
+| 099583J | 4c25398e-dfea-4456-aece-c4d0bec2efd4 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099584G | 48e19362-78b3-44c5-b6c6-c2f90a0bad04 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099585G | 369257c6-786c-4cf6-91cd-4350f306c130 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099586F | 2ea20c41-b956-4758-8b10-e47c34003e3c | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099587E | 2bc57b3e-5be6-4eb7-b6d3-9962c6719a6b | bound | b603547b-0497-4c57-b0d5-659de9bbc674 | 5ebf33b560ea5393679186db7ea1ca2898b6f3fc4fd89a19f7738a1e2c5c4aa3 | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099588D | cfb4dea3-5fb8-460d-b0a2-8e8f85272874 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099591J | 058e513f-00f4-4e3d-9568-d5d68b3412dd | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099592G | 0b6510c7-ef6f-4ae8-ae44-63a1b0422e43 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099593G | db21a2c8-bd44-46b5-9258-8bec2a4c1bc9 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099594F | 35fb4713-09e9-4cb1-a935-8e8c867f9c5e | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099599A | dfdc9c15-e5b8-4a02-85bb-ad2c26620c98 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099603K | e3179c68-6d53-4bc3-855e-ff35056437cc | bound | e30834b9-040d-4b8a-9087-80cdbecc9e87 | f2ce6c509bd6243602dedecc0b7fb044a7a09a6bc2fdb9791ebbf4ae382ead3a | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099607F | c7a26bca-1799-4a55-8c66-ed44ea2da08d | bound | 9cf7583d-8e8f-4891-95f2-2d4a87c83abf | d87c9312bc27a0af22ef4bbfc572135ddfba169b80ee7356f8263cf5811738a8 | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099608E | a2d39ac5-354d-4e72-a085-3a71be913359 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099609D | be8a7ce7-c2d6-4613-a8cb-31143784e100 | bound | c60789bf-ed31-40c3-8995-b4bc43ecf6da | 3a35729381be56d3163356cc88414432bd6471f564b3d6668ebd5e0e7eecba3a | 5b569644-4efe-465f-980a-d6c6faa09228 | Identity: own current international combination/mobility registration unproved |
+| 099610M | 3ff0f4be-b0ef-4755-b8c2-f33a8ab17697 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099613G | 417823ee-db8e-43d9-8f90-39c1ddef7bf8 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099614G | ecd0621b-afdf-48d6-af55-f9f513999d61 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099616E | 169dc3c0-781e-4ac4-ae90-cb6e523db45c | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+| 099617D | 477aaa05-92c9-44a7-89ca-ad6507eeeb47 | mismatch | — | — | — | Identity: own current international combination/mobility registration unproved |
+
+Sheet note pending readback.
