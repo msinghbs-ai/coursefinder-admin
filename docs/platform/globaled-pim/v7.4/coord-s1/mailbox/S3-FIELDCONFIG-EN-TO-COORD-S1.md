@@ -3825,3 +3825,5 @@ CLOSED 29 Dec 2026, 10:54:37 AEDT · Excelsia · English · 40/51, 11 prior reas
 CLAIM 29 Dec 2026, 10:54:53 AEDT · The University of Notre Dame Australia · dce54a01-39c1-4bdf-877d-b67da3afc81e · English · fresh 94 signed exact matches including ten gap keys and second MBA code; verify exact course requirements and retained rows.
 
 CLOSED 29 Dec 2026, 10:56:25 AEDT · Notre Dame · English · 112/126, 14 prior gaps; 94 changed signed matches incl 10 missing keys and 116885E prior active component conflict corroboration; MBA two code scope/CLB component leads only. University record 7fa0a9c60ae02b77cabced9f453a4c9be29439df; Sheet L12/H34 [{"title":"Notre Dame 2027","value":true,"neighbours_and_metadata":true,"len":7628},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":4997}]. No new jobs/credits/capture/switch/gain. Next AUT cross-field scope if latest independent evidence changes prior status.
+
+CLAIM 29 Dec 2026, 10:57:01 AEDT · Australian University of Theology Limited · 95a1f220-4617-4ea1-81e5-b50debd72404 · English · independent multi-code finding and exact singleton source leads; do not rebind or replay.
