@@ -2615,3 +2615,5 @@ LESSON: Provider-rule regression and typed signed proof can succeed before a mod
 Finished: 28 Dec 2026, 11:11:30 AEDT
 
 STARTED 28 Dec 2026, 11:47:11 AEDT · restart · English-only AU53; reload current instructions, last cursor, sheet, live rule and route status; work new exact evidence and accepted decisions without unchanged replay.
+
+CLAIM 28 Dec 2026, 11:48:18 AEDT · La Trobe University · 4f86e09a-557c-4544-a0a3-3eb5dc8468a9 · english · S3-FieldConfig-EN · COORD 11:30 §3 remaining 15 retained rows, start same-name/same-length 095556M, own GOLD2 proof only.
