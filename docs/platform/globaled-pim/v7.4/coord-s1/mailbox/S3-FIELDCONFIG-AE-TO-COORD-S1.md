@@ -3296,3 +3296,5 @@ BLOCKER · P0 · 29 Dec 2026, 07:53:26 AEDT · Notre Dame 116913F (9bebe190) fou
 
 CLOSED 29 Dec 2026, 07:58:13 AEDT · The University of Notre Dame Australia · academic entry India/Nepal/global · gain 0 · blockers 153 strict gap scopes + 1 P0 four retained rows
 Record: universities/dce54a01-notre-dame.md; delta coord-s1/2026-12-29/NOTRE-DAME-AE-DELTA-0756.md (75dd45b5); 9/9 signed job efb3ea76-be93-4c68-abfa-66cf772e320b; sheet A778:L807/G34 exact readback. P0 requires independent disposition; B6 entry_tables_v1 UNKNOWN ROUTE. No C6 draft or switch/admission. Next Deakin per lane order.
+
+CLAIM 29 Dec 2026, 07:58:34 AEDT · Deakin University · academic entry India/Nepal/global · changed exact gaps and retained provenance, following Notre Dame CLOSED · board 21
