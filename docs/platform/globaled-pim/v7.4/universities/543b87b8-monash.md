@@ -1088,3 +1088,6 @@ Sheet Monash 2027 J16; Field Configuration AU53 H7 verified native exact readbac
 | 097253K | IELTS 6.50 | 9b2fbc4f-1b90-438f-a456-ad9b78968f85 | e3e7048c-d4a1-4bf6-8516-f2e56b74e71d |
 | 097253K | PTE 58.00 | 39070600-49e9-4e36-9da1-39ce2a13109d | e3e7048c-d4a1-4bf6-8516-f2e56b74e71d |
 No EN approval, writer or new gaps yet. Basic-field old/absent URL cases with central EN evidence not automatically invalidated; this proposal is only these six exact course-page sourced rows. No new signed job or capture.
+
+### AE independent receipt reconciliation
+055711C three exact wrong-registration entry rows confirmed inactive: 0809c406/466820, 391c5f8c/466850, 90545405/466896. Course active; no other international/all row remains. S1-Acceptance 16:09 PASS (3), S1-UniAdmit 16:29. Distinct three India-labelled country-null rows on 080585G/080591J still active and COORD 16:25 requires independent PASS; do not conflate. 11 earlier Layer4 wrong-code items not part of the three withdrawn.
