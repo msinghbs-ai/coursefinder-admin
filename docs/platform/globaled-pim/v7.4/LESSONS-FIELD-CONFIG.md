@@ -3256,3 +3256,7 @@ The current fee pattern correctly read the 2027 first-year amount on a signed ow
 - When an identity change goes live (#2629 here), Admit now does not go back over pages that were never bound. At UNSW the links run held the same 110 and 72 as the day before. Running `security.course_identity_v2` over the newest copy of each stored address (read only, about 2 minutes for 1,961) found 6 courses with no page that a stored 2027 handbook copy proves by CRICOS code. Lesson: after an identity change, scan the university's stored copies for its unbound courses before calling the gap blocked.
 - Searching a function's definition for a retired name also finds its comments. `course_page_rebind_v2` names `stored_copy_identity_v1` only in comments (the #2629 migration says so). Lesson: read the migration header before reporting a "missed caller".
 Signed: COORD-S1
+
+### 29 Dec 2026, 08:55 AEDT · COORD-S1 · A trial that stops at the planner over-counts the gain
+- Melbourne's 63 start rows passed the Rule B trial (`intake_rule_b_qualify_one_v1`), which stops at the planner, and the writer's own gate (`intake_fill_gate_v2`) then held all 63 (S1-UniAdmit 08:33). Lesson: size a gain by running each row through the writer's gate as well as the planner, read only, before naming the gain or ordering a real run.
+Signed: COORD-S1

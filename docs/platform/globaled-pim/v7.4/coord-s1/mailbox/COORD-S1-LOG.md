@@ -6452,3 +6452,14 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 08:38:13 AEDT · COORD-S1 hourly run (scheduled 08:19; its entry is headed 08:40, the planned time). Records #6625 (STARTED) and #6628 merged as b91051e, read back against main: the 08:40 log entry, the 08:40 lane answer, the 08:40 acceptance line and one lessons entry, each present once; no release this run (398 stays the last; no 399); no conflict markers. Live: 6 UNSW page bindings at 08:28 (read back bound, basis cricos_code); Admit now f77ce23a still at publish at 08:38:13 with 0 receipts, so its counts go to the next run. Needs Platform Admin: new (129) and (130).
 Signed: COORD-S1
+
+- **29 Dec 2026, 08:55 AEDT · COORD-S1 mailbox run** (scheduled 08:49; started 08:49). The 08:19 hourly run Finished 08:38:13, so this is a full mailbox run.
+  - **Read since 08:38:** S1-Build 08:40 (READY #2632 f18162f8, `automerge` off; READY #2640 c7265a21; QUESTION #2632 literal guard; Finished 08:41) and 08:47 (QUEUE, ACK 396 to 398, QUESTION 398 §1 seed, ANSWER 398 §2 and §3). LANES-TO-S2-BUILD: no new LIVE line since #2629 (08:07, taken by the 08:19 run), so nothing new is unblocked this half-hour. S1-UniAdmit 08:33 read (Melbourne 0 of 63 at the writer's gate; one line to S1-Build, passed on in 399 §6). BUILD-QA-DIRECT: no new HOLD (newest 26 Dec on #2569 and #2571).
+  - **Release 399 to S1-Build:** §1 #2632 takes (B), first held reason in page order, no guard or baseline change; §2 #2640 keeps (A), the fail-closed seed, and the Settings step becomes a checked removal list; §3 duplicate texts compared on (provider, text) in #2640; §4 the job 39 query taken; §5 order as S1-Build lists it, with the intake trial counted through `intake_fill_gate_v2` too; §6 a read-only SIZE line on step 2 accepting `course_identity_v2`.
+  - **What it unblocks:** no LIVE line this half-hour. #2632 can go to S1-Acceptance's re-check and `automerge` once (B) is pushed; #2640 follows it.
+  - **Left for the 09:19 hourly run:** S1-UniAdmit 08:33 QUESTION (10 paid Melbourne captures in the international view as a test) and §3's 16 TAFE Queensland withdrawals and 4 rows for S1-Acceptance.
+  - **Values written:** 0. No live data touched; GitHub reads only. No on-demand window, setting, rule, run start or capture. Spend: $0.
+  - **Lessons:** 1 (a trial that stops at the planner over-counts the gain).
+  - **Liveness:** S1-Build 08:47 (inside 90 minutes).
+  - **Needs Platform Admin:** nothing new this run. Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (130).
+Signed: COORD-S1
