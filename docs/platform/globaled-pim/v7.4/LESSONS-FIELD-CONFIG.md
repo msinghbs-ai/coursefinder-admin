@@ -3260,3 +3260,5 @@ Signed: COORD-S1
 ### 29 Dec 2026, 08:55 AEDT · COORD-S1 · A trial that stops at the planner over-counts the gain
 - Melbourne's 63 start rows passed the Rule B trial (`intake_rule_b_qualify_one_v1`), which stops at the planner, and the writer's own gate (`intake_fill_gate_v2`) then held all 63 (S1-UniAdmit 08:33). Lesson: size a gain by running each row through the writer's gate as well as the planner, read only, before naming the gain or ordering a real run.
 Signed: COORD-S1
+
+- 29 Dec 2026, 08:54:06 AEDT · Southern Cross · fees and intakes · `8f469a23` / `cb81248a`: a shared page can return FIELD_ALREADY_FILLED for a sibling while the requested CRICOS receives no row. Compare the returned course and campus keys to the exact offering first. Validate the fee basis separately when headline, unit and offering figures share the same amount.
