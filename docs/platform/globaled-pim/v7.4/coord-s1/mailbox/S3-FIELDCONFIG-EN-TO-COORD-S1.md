@@ -2943,3 +2943,5 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:25:51 AEDT · E
 - 095827D a6da04e9-e258-4414-87f1-a48d1b22ed54 b3e3a12e-908c-48cc-83f9-8d8a3b34a907 withdrawal review
 - 097341K afae48a8-be39-4e29-a2d9-9d6f731a3118 599cb999-3241-45b4-a324-c7781306f078 withdrawal review
 - 113000E f92935f1-7d99-4f89-9410-c8ab0dfde849 119aa98a-6bbf-47c8-ae4f-361328bdb837 withdrawal review
+
+CLOSED 28 Dec 2026, 13:25:58 AEDT · Swinburne University of Technology · English · gain 0 · 11 exact withdrawal proposals; 7 gaps unchanged; Swinburne 2027 L12 and Field Configuration AU53 H9 native readback; record 515198df7811e7bb00385721a79a65dfe8e12dc7
