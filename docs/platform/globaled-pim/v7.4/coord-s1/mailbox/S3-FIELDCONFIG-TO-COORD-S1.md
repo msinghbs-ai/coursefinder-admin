@@ -6045,3 +6045,5 @@ NEXT: UTS exact international coursework deadline scope and exceptions. Recheck 
 RESTART LINE: UTS | 2027 intakes and deadlines | v39 current; two marker variants rejected; domestic guard proposal only | fc3c6b8c, d00a17fd, ea425c2c, 369043d7 | COORD-S1 independent 084259M and guard review; 121204D Layer 4 pending | check exact coursework deadline scope and exceptions, then recheck decisions
 LESSON: Use the signed audience wording and the actual owner of a date. A domestic-only page can return an international flag, and an HDR enrolment calendar cannot establish a course offering.
 Finished: 29 Dec 2026, 04:06:21 AEDT
+
+STARTED 29 Dec 2026, 04:29:39 AEDT · restart · Check current COORD-S1 orders and the first eligible field configuration.
