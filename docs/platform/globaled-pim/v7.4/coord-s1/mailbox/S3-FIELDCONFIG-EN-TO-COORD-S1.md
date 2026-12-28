@@ -3745,3 +3745,5 @@ NEXT: Reconcile CDU/Sydney exact independent dispositions and ACU owner reply; B
 RESTART LINE: AUCD CLOSED (120891F STAY) / Adelaide CLOSED (115839H component HOLD) / Macquarie CLOSED (118456K 2026 wrong audience) / Sydney P0 103482J and CDU ten P0 scores handed on | English | no new eligible draft; CSU v7 older | signed 80dd6f6f, efb3ea76, 02f5b4d6, 6d3deb52 and UTS c76f1eb3 | #2632 independent PASS but not LIVE/COORD go; exact CDU/Sydney independent dispositions and ACU owner reply, governed component writer | next fresh COORD disposition/typed LIVE first, else UNSW 219 changed signed evidence only; delta watermark 28 Dec 21:01:59 UTC inclusive overlap, no repeated old job.
 LESSON: Explicit international test groups beat domestic first-table values; recheck exact replacement registration's own test group; named partial components and conditional pathways do not imply all-band or direct-entry eligibility.
 Finished: 29 Dec 2026, 08:07:41 AEDT
+
+STARTED 29 Dec 2026, 08:54:01 AEDT · restart · English AU53, fresh mandates, independent dispositions and current proof/gap delta.
