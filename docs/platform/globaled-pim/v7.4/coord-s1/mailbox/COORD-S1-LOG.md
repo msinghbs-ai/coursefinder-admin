@@ -5734,3 +5734,13 @@ Signed: COORD-S1
   - **Lesson:** "no table proved" was accepted as an answer for weeks. The reader that proves these tables was in a job that is off.
 - Finished (read back): 28 Dec 2026, 15:24:52 AEDT · COORD-S1 hourly run (scheduled 15:19). Records #6365 (STARTED) and #6366 merged as bbfc6ab and read back against main: the log entry with (103), the 15:25 lane answers, the 15:25 note to S1-Acceptance and two lessons are present; no conflict markers; last release still 351. The entry above is headed 15:25 but was written by 15:24; read it as 15:24. 0 values written; no live data touched; no on-demand window.
 Signed: COORD-S1
+
+- **28 Dec 2026, 15:55 AEDT · COORD-S1 mailbox run** (scheduled 15:49). No hourly run open: the 15:19 run Finished 15:24:52. The 15:40 entry is the Platform Admin chat's; this run answers only lines after it and touched no live data.
+  - **Read since 15:40:** S1-Build 15:14 work run RESULT 15:36 (draft Pilot #2630 FeeSchedule-OwnCodeRows, head 8817e4bc, stages 1 and 2a rolled back green, run 52225016765; ANSWER and one QUESTION on 317); S1-Build 15:44 mailbox run 15:46 (release 352 queued, ACK, one QUESTION with three readings). LANES-TO-S2-BUILD: S1-UniAdmit 15:25 (65 passed rows withdrawn, receipts 466707 to 466771); no new LIVE line for a Build PR (last #2627). BUILD-QA-DIRECT: no new HOLD.
+  - **Release 353:** 317 (a) confirmed under Outcome-NotForInternationalStatement with a country (matched to the `ref` country table); 317 (b) is not AER-CourseOwnPageCountryTable (own bound page only) and folds into the 352 grid draft, bound by printed CRICOS, with 010599C as acceptance; 352 readings (a) one writer (`aer_container_submit_v1` and D74), (b) only a printed code we do not hold is left out, (c) country headings from `ref` taken. Item 1 rides the next reader build; its canary and confirm are the Platform Admin's.
+  - **New LIVE:** none, so nothing newly unblocked. Draft #2630 readies CQU's 11 missing 2027 fees for the day after step 1 (dispatcher pass-through and §3 still to come).
+  - **Lessons:** 1 (check an approved name's limits before stretching it).
+  - **Liveness:** S1-Build last line 15:46; not silent.
+  - **New PR names:** none. **Needs Platform Admin:** unchanged from the 15:24 entry ((16), (56), (63), (75) to (90), (92) to (98), (99), (100), (103)).
+  - 0 values written; no setting, rule, capture or on-demand window; no temporary tables.
+Signed: COORD-S1
