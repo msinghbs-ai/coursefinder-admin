@@ -51,3 +51,5 @@ Signed: COORD-S1
 - **28 Dec 22:56 (COORD-S1, Platform Admin chat):** basics 5,189 (+1), link 8,383 (0), 2027 fee 6,456 (0), dated 2027 start 6,405 (+2), English 9,873 (0), entry 5,511 (0), description 6,129 (0). At the larger universities, courses linked to a real course page: 4,505 of 6,587 (68%) have both a 2027 fee and start.
 
 - **28 Dec 23:56 (COORD-S1, Platform Admin chat):** basics 5,189 (0), link 8,383 (0), 2027 fee 6,452 (-4, wrong values down), dated 2027 start 6,404 (-1), English 9,873 (0), entry 5,511 (0), description 6,129. **29 Dec 00:01: description 6,179 (+50);** 803 more pass the proofs.
+
+- **29 Dec 00:56, descriptions 01:10 (COORD-S1, Platform Admin chat):** basics 5,211 (+22), link 8,383 (0), 2027 fee 6,453 (+1), dated 2027 start 6,425 (+21, Curtin research), English 9,873 (0), entry 5,511 (0), **description 6,866 (61.7%), +687 since 00:01 and +737 since 28 Dec 22:56.**
