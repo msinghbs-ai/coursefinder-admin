@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 07:03 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 07:22 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -23,7 +23,7 @@ Kept by S1-UniAdmit. Current as of 29 Dec 2026, 07:03 AEDT. The lane order given
 
 ## Done, never again (receipts)
 
-- 465900 to 466132, 466226 to 466413, 466418 to 466635, 466649 to 466669, 466707 to 466771, 466819 to 466948, between 468203 and 468430, 468783 to 468812, 468839 to 469016, 469033 to 469070, 469238 to 469243, 469332 to 469334, 470096 to 470103, 470112 to 470129, 470138 to 470160, 470183 to 470572, 470587 to 470591 (Griffith, 5 starts): withdrawals (withdrawal lists 16 to 18 and 55 worked-out yearly fees). The 967 long-course fees, Federation's 13, La Trobe (closed), Australian undated duplicates.
+- 465900 to 466132, 466226 to 466413, 466418 to 466635, 466649 to 466669, 466707 to 466771, 466819 to 466948, between 468203 and 468430, 468783 to 468812, 468839 to 469016, 469033 to 469070, 469238 to 469243, 469332 to 469334, 470096 to 470103, 470112 to 470129, 470138 to 470160, 470183 to 470572, 470587 to 470591 (Griffith, 5 starts), 470654 to 470665 (Griffith 9, Penfold 3 starts): withdrawals (withdrawal lists 16 to 18 and 55 worked-out yearly fees). The 967 long-course fees, Federation's 13, La Trobe (closed), Australian undated duplicates.
 - Replaced courses held: 466190 to 466202, 466636 to 466647, 466674 to 466687, 466966 to 467008, 468740 to 468766, 468813 to 468816, 468818, 469017 to 469019. The wrong replacement names in 466966 (0100343) and 468758 (107326M) are COORD-S1's to correct after (116).
 - Layer 4 items 909, 910, 911 to 931, 932 (Sydney 083645J), 933, 934, 935 (ANU 096442B) 936 (CQU 110281D) and 937 to 953 (closed or not-for-international courses, one for each university) raised. Hidden-start swap for the 151 finished. 24 closed scholarships taken off by COORD-S1.
 
@@ -64,9 +64,9 @@ Melbourne Institute of Technology: the small-provider writer cannot take its fee
 
 TAFE Queensland: 0101407, 109308H and 110617G show the 2026 price as 2027 (approved by a person in Layer 4); S1-Acceptance passed the withdrawal (05:47); it waits for the Platform Admin's own word in the lane's chat (asked 29 Dec, 05:50 check; do not ask again every check). The list `tafeqld_he_2027` is refused on the stored copy 1321a8aa (`FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED`); do not repeat the dry run until its year and audience can be proved. 114595J, 117454J and 117453K wait for it. 117455H and 117456G are totals, never yearly.
 
-Griffith 011433F, 044347J and 083392C: 9 starts (GRIFFITH-STARTS-14.csv) wait for S1-Acceptance's PASS under COORD-S1 05:35 (a); no "not offered" item for them.
+Griffith 011433F, 044347J and 083392C: all starts down (29 Dec 07:21); their 2027 fees wait with the 22 on closed courses; no "not offered" item for them.
 
-College starts for 2027 (COLLEGE-STARTS-2027-290.csv): the two Apex calendars were already approved on 2 Dec; their 150 rows wait for course pages that print 2027 dates (the planner's own rule), no decision needed. Penfold 140 wait for a way to join a start list by title, and a fresh copy of its intake-dates page. Penfold 107473M, 111178F, 111180A "October" wait for S1-Acceptance. Australian International Institute of Technology's 33 rest on 2025 dates. TAFE Queensland's price list prints 82 dated 2027 starts that are not live (TAFE-QUEENSLAND-STARTS-2027-127.csv); they wait for Intake-CentralDocumentByOwnCode. Rule B trials give 0 or 1 date at 18 Australian universities and colleges; do not repeat before #2629 is live.
+College starts for 2027 (COLLEGE-STARTS-2027-290.csv): the two Apex calendars were already approved on 2 Dec; their 150 rows wait for the planner rule S1-Build is sizing (release 393 §5) or for course pages that print 2027 dates. The higher education PDF marks some dates "Tentative Intake Date" by colour: look at the PDF page and say which (COORD-S1 07:01). Penfold 140 wait for a way to join a start list by title, and a fresh copy of its intake-dates page. Penfold 107473M, 111178F, 111180A "October" are down. Australian International Institute of Technology's 33 rest on 2025 dates. TAFE Queensland's price list prints 82 dated 2027 starts that are not live (TAFE-QUEENSLAND-STARTS-2027-127.csv); they wait for Intake-CentralDocumentByOwnCode. Rule B trials give 0 or 1 date at 18 Australian universities and colleges; do not repeat before #2629 is live.
 
 NOT-FOR-INTERNATIONAL-24.csv (23 rows; "no direct entry" is not the outcome, "not on a student visa" is) is filed for Outcome-NotForInternationalStatement; the outcome is never set by hand and never raised as "not offered" (COORD-S1 29 Dec 05:35).
 
