@@ -814,3 +814,6 @@ COORD-S1 12:30 §2 and QUESTION 15. Current signed fee and text jobs `46d79454` 
 | 471475e6 | 050336F | fe07f11e → fb67e1d4 | A$47,652 | 466214 / 466215 | PASS, 1178bf64 |
 
 Both previous failures were READER_PROVENANCE_FAILED on older builds. Live read-back is zero held of five fee specimens. 121207A fee row `2a9275be` is still active; sent to S1-Acceptance for independent check before S1-UniAdmit acts. No withdrawal or admission in this lane. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743124&range=A618).
+
+28 Dec 2026, 12:52:25 AEDT · EN decision readback: 360/366 scored, 6 gaps. S1-Acceptance 12:40 PASS 023967K 791b3d83 exact withdrawal (112416M domestic source). Row still active, S1-UniAdmit owns governed receipt, no EN mutation. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission.
+Sheet Curtin 2027 L12; Field Configuration AU53 H16 native values/neighbor formatting readback; no visual inspection.
