@@ -6119,3 +6119,5 @@ NEXT: Check the ANU and Southern Cross rule-key release and COORD-S1’s three e
 RESTART LINE: UTS | official links, delivery, campus | UTS info-pack URL guard preview only | 4fa4bbb0 and 295-URL D74 comparator | COORD-S1 independent link review; handbook robots; identity key not live | check ANU/SCU key deployment first, then proceed on signed UTS source and exact decisions
 LESSON: A bound UTS page can still be an enquiry form. Check the captured page role and printed CRICOS against the consumer URL before relying on the binding.
 Finished: 29 Dec 2026, 05:52:13 AEDT
+
+STARTED 29 Dec 2026, 06:25:28 AEDT · restart · Verify the latest release gates and continue the current university’s evidence work.
