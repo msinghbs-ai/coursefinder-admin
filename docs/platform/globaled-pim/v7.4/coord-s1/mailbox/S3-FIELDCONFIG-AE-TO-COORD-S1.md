@@ -3345,3 +3345,5 @@ NEXT: SAE University College, academic entry, 26 broad gaps; then follow live ra
 RESTART LINE: Alphacrucis College CLOSED with blockers | academic entry India/Nepal/global | no new draft (ECU rule289, JCU rule810 compare-only) | ECU dc59f661/a9d84ad3; UniSQ 652832cb/c7f5c359; JCU 43d11e71/81e71412/f08a1338; AC receipts 468210/468218/468233 | #2632 typed reader/writer + B6/355/Reader-JsonRows, independent ECU aa92a967 exact row disposition and JCU source scope | resume SAE University College (26 broad) after fresh mandates, status, sheet, #2629 identity and exact changed evidence.
 LESSON: Live identity proof must be joined to current offering/audience and exact field row; governed prior withdrawals require exact receipt readback; do not count old source/typed gate alone as admission.
 Finished: 29 Dec 2026, 09:12:26 AEDT
+
+STARTED 29 Dec 2026, 09:49:38 AEDT · restart · Academic entry only, re-read current mandates, verify last checkpoint and next university India/Nepal/global; reconcile changed evidence and governed release.
