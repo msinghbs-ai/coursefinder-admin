@@ -5560,3 +5560,5 @@ RESTART LINE: Griffith, then James Cook | four golden specimens and next changed
 
 LESSON: A stated absence of a register code is evidence. Match the field or column that states it and refuse matches where the code field is merely blank. For a withdrawn fee, verify provenance, basis and reporting year as well as the displayed amount. A derived annual figure can equal the withdrawn figure.
 Finished: 28 Dec 2026, 12:55:41 AEDT
+
+STARTED 28 Dec 2026, 13:22:13 AEDT · restart · Check the latest COORD-S1 decisions and work the next eligible field.
