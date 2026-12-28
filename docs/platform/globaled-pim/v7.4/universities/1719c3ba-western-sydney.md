@@ -867,3 +867,5 @@ The implemented mapping chooses the first heading matching each configured patte
 ### EN governed receipt reconciliation (read-only)
 28 Dec 2026, 14:07:56 AEDT · EN governed receipt reconciliation: 294/305 → 292/303 scored, 11→11 gaps. 2 old codes suspended, not archived: 082919G→107229A (466636), 079923D→107742F (466637); current all active/scored. Existing reason ledger preserved; no EN writer/switch/gain. B6 held. Exact rows and lifecycle readback 5db084ba.
 Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet Western Sydney 2027 L12 / Field Configuration AU53 H27 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
+
+28 Dec 2026, 17:56:30 AEDT · EN exact receipt reconciliation: 291/302 scored, 11 gaps.  Old registrations suspended not archived: 096605K→111857E (468749; 1 old scored rows). No value transfer.  Existing reason ledger preserved; no English switch/admission/gain. EN-RECEIPT-RECONCILIATION-1405.md 1ca42db5. Canonical checked; consumer feed not independently retested.
