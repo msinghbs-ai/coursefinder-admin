@@ -541,3 +541,6 @@ Exact active retained row/score and original evidence:
 107489C | ae7afb56-b142-4bde-a4cd-0a6b199a5f35 | 6cce3bdb-3aa6-437e-bf43-1e0e723dcdb8 | IELTS 7.00 {"reading":7,"writing":7,"speaking":7,"listening":7}
 ```
 All original signed page-text results hash match and nontruncated. Bounded search counts do not prove universal absence. No typed English route, no source credit or canonical change.
+
+### 28 Dec 2026, 17:05:53 AEDT · EN independent approved receipts
+28 Dec 2026, 17:05:53 AEDT · EN independent receipt reconciliation (COORD 16:25/16:30, S1-Acceptance 16:09). Governed lifecycle holds 095688K → 119892D (#466973, old suspended, 1 old scored rows); 107489C → 119892D (#466985, old suspended, 1 old scored rows); successor active/scored, no archive or transfer. 115/129 active scored, 14 gaps. Reason: wrong own-code source withdrawal (course stays unless independently held), not a new fill. B6 English not live; preserve existing reason ledger. Exact receipt table EN-RECEIPT-RECONCILIATION-1405.md a68556e0; canonical exact checked, feed report not independently retested.
