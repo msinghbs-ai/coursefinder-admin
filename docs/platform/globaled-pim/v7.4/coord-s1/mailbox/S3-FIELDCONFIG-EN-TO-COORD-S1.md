@@ -2826,3 +2826,5 @@ P0 EXACT QUEUE · 28 Dec 2026, 13:05:06 AEDT · 548-basic-row manifest ∩ activ
 - Swinburne University of Technology | 097341K | afae48a8-be39-4e29-a2d9-9d6f731a3118 | 599cb999-3241-45b4-a324-c7781306f078 | 6.50 | 102648M | same name, other length
 - Swinburne University of Technology | 113000E | f92935f1-7d99-4f89-9410-c8ab0dfde849 | 119aa98a-6bbf-47c8-ae4f-361328bdb837 | 6.50 | 097340M | other name
 - The University of Queensland | 116548M | 68fda47f-1576-4465-a166-cbfb0f9a1840 | 35e7642f-2d26-4a32-9e50-89f4c195895c | 7.00 | 116549K | other name
+
+CLAIM 28 Dec 2026, 13:05:24 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · english · S3-FieldConfig-EN · follow-up exact URL source discovery, QUT showed null entity can hide signed own-code pages; verify 18 referrals before independent disposition.
