@@ -382,3 +382,22 @@ No canonical mutations or spend; existing independent qualification boundary mai
 189 active / 61 broad missing / 88 strict direct gaps; reduction by 3 suspended registrations, not admissions. 264/264 exact strict gap scope reasons; 567/567 course-country keys, matrix India/Nepal/global 0/0/0. Nine stored reads 9/9, no capture, estimated USD0.0045, no typed candidate, no draft or switch. 4 PG own-code global alternatives only (057228J, 079349G, 096880B, 108655H), 3 default Australia UG views (006942E, 095505M, 079326C), honours major referral 002985D and unrelated portal 003044G. Ledger [MURDOCH-AE-DELTA-0609.md](../coord-s1/2026-12-29/MURDOCH-AE-DELTA-0609.md) bfae0d0f has exact 88 keys, raw pin/hash/job and existing IN/NP/Global sheet row references. Native sheet appended A1323:L1352 and G32; 30/30 values and style verified, prior row and adjacent F/H unchanged. No visual rendering. Fees v24/intakes v33 unaffected. B6/Gate C: S1-Build/COORD, capture selected-country service unresolved. Operational closure, not technical completion.
 
 29 Dec 2026, 06:09:40 AEDT · Murdoch academic entry: current signed 9/9 stored reads 621d65ea-b848-4b1b-97ef-3139179e8b99 ab625ae58695. Four own-code postgraduate global alternatives re-confirmed, no country equivalence or typing; three selector views default Australia despite international audience; honours major-specific clause referral and unrelated Research Portal negative. A country name in a selector is not evidence of chosen country; require labelled payload after selection, not generic country list. B6 #2632 not live; preserve no-conversion boundary and prior 500 capture reason; no activation or admission.
+
+
+### 29 Dec 2026, 06:52:27 AEDT · English current signed text — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 06:52:27 AEDT · EN Murdoch 184/189 scored, five reasoned gaps unchanged. 621d65ea signed ab625ae58695 9/9 complete text: 057228J/079349G/096880B/108655H PG, 006942E/095505M/079326C UG, 002985D honours already scored O6/all6 from policy 29655324; current pages give generic English referral, no named numeric clause, not corroboration or replacement. Gap 003044G selected a918cef8 research portal confirms unrelated text and no own CRICOS. Other four gap reasons unchanged (003042K unbound; 106087G/121019E combined group not proved; 111334K generic clinical). No new typed English, draft, capture, read, gain, activation or admission. Lesson: a generic English referral and domestic schooling pathway cannot independently corroborate a retained numerical international threshold; do not inherit from adjacent award.
+
+| CRICOS | Evidence UUID / SHA256 |
+|---|---|
+| 057228J | e118a600-a89f-44c2-bb5d-222ae4fc016a / 49406cc0e3be5fdce969b750a35304b354e53f3a9af5500e1e683716aff190e1 |
+| 002985D | cf80af9c-73f3-4a08-8750-ecd1fe7bec11 / 19ec82817e17d3c25f9f34679606acfc315391e9b7dcff034eabb27cf699683b |
+| 096880B | cc7ea9d8-8f72-4e5c-b7e0-170ae2e8cd9e / b4e6f57e0c3e7ca3827978fef7788df21dfac5a93bded5c554e0920e4b296c09 |
+| 079326C | b684e358-7f51-4077-8d8a-dc1b3085fa3d / c5419356c7ff66e861be5781a4c3823b76abd95dee139859909d0af3865845fd |
+| 108655H | b32d4804-5faf-4568-b29a-9f492e6486be / 393c1155f1f1e5c10bed972eb5a1396f5024fb5537639c8a9bc9f9be77a213f0 |
+| 095505M | ae9b9898-557c-4987-b512-2b60739e9224 / 0a12b061b5e19c12835b135cdc6e01839de4d356211c27e1a0c026a89e50866b |
+| 003044G (selected, not printed) | a918cef8-fa96-4a5c-ae8c-96221c271c33 / e0bd3d09090601c0c3dcdd174de50d46e4c726e58513f2f546c00a10ccd0bc76 |
+| 006942E | 13c923ba-06ed-4668-baa1-c7fa480ceecf / c63ac048f686346cf5eaee583b25c52f4ea79c6486232ae912429afc9e5cb9d6 |
+| 079349G | 072c1b0f-ec25-4c94-935d-18ec2d6ff674 / 7d5c50e8fdfc175ba2a8674a7a24ca6535a63958e489d4b0960f3ef98a402626 |
+
+Native L12/H32 [{"title":"Murdoch 2027","value":true,"neighbours_and_metadata":true,"len":4741},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":3899}]; visual not inspected. No production changes.
