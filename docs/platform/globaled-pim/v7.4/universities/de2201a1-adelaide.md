@@ -654,3 +654,44 @@ Exact row/evidence IDs [receipt ledger](../coord-s1/2026-12-28/EN-RECEIPT-RECONC
 - BLOCKER · Adelaide · academic_entry · 4 apparent State Board inconsistencies and 119283G school/prior-tertiary scope conflict · current typed clause/board mapping proof B6; exact source ids above · S1-Build #2632 / COORD · do not transfer guide values or provider minimum; verify independently only after supported typed route.
 - CLOSED WITH DOCUMENTED BLOCKERS (gap register complete on current strict cohort, actual reader not activated; reopen when B6 or exact proof/identity changes). No new capture or reader test, draft, switch, production mutation, admission, credits or consumer gain.
 LESSON: 28 Dec 2026, 23:57:33 AEDT · Adelaide academic_entry — 2027 guide labelled country columns can differ from the exact named course-table State Board row; prefer exact course scope after independent typed proof. A one-year Honours listing with school-entry columns does not displace prior APAC qualification/GPA. Separate Nepal Note B; do not infer values from OCR or neighboring columns.
+
+
+### 29 Dec 2026, 00:50:56 AEDT · S3-FieldConfig-EN · Adelaide 30/30 exact current gap reconciliation
+- CLAIM; fresh mandatory SQLs: 11,128 active AU53, 9,873 with scored English, 1,255 without; 52 English module OFF, Charles Sturt v7 older/unqualified, zero current English module qualifications on intended build ab625ae58695. Adelaide 499 active / 469 scored / 30 blanks unchanged since 17:05; v23 English draft, v22 AE draft, fees/intakes v25 active unchanged. UniScout English verdict false. No writer/activation. COORD 00:05: 135 Adelaide not-offered candidates to be independently decided through governed group route, not archives; do not deduct from active courses.
+- Fresh all exact current gap pins and hash-matching signed fields/page-text, and bounded official-host/linked-entity signed gap delta since 28 Dec 17:05:53 AEDT: zero new results; earlier source recovery prior capture 6db7d637 → 5066aa2a/8a84cb11 selected Domestic redirect, not repeated. Existing current central 2027 guide `3edc3dd4-fdb6-485c-a1ac-fde7f0aca645` SHA `f90fd5342d789dcb52be3405d4a5f262033a995891723f2cacc22f9a1b58c60c`, signed non-truncated `2636bd43-c9bc-4619-a1c0-8142eb87e1b8` on c769bd8e2940, exact code search of all 30 blanks returned zero. Not a claim of source absence elsewhere. Previous 158 band-only keys and controls not replayed; existing B6/357 and C6 review pending. Current selected 115769F fields 9ec0d618 falsely reports own code + intl true; 5fbfb9cb Domestic; 117889D fields 0a5b8c21 and text 047fe790 Domestic, no IELTS; 6 other-code withdrawals independently approved per prior ledger, never restore on same copy. 115782J status bound with null selected evidence and canonical URL, not a usable source. All 30 exact reasons:
+
+| CRICOS | course UUID | selected evidence | disposition |
+|---|---|---|---|
+| 115767H | 225df9bd-52c4-484a-ad6a-9da119e47c94 | none | Layer 4: no selected own course source or URL |
+| 115768G | 43b8d3ff-46b2-4532-8c7c-714550972292 | none | Layer 4: no selected own course source or URL |
+| 115769F | 852ddab0-8936-442a-abbc-4ce5c367ad16 | 3cee0171-1672-492c-82b7-b7567ed33b48 | Layer 4: selected Domestic, no applicable IELTS |
+| 115770B | a46a27e9-3b03-41f9-b17b-d34c42bdd79f | none | Layer 4: no selected own course source or URL |
+| 115771A | 5a4d84ae-20b6-45ca-ac4b-f7b2ae62c074 | none | Layer 4: no selected own course source or URL |
+| 115772M | e2f44363-babd-4a15-ab58-74fbc6b5bd49 | none | Layer 4: no selected own course source or URL |
+| 115773K | 5fa93923-d8bd-413f-b852-0e7bca2bf80d | none | Layer 4: no selected own course source or URL |
+| 115774J | 7313d301-840f-4613-bbf6-c234f0c915c6 | none | Layer 4: no selected own course source or URL |
+| 115775H | cbd1fcaf-d2df-40ce-9a06-719424ce188e | none | Layer 4: no selected own course source or URL |
+| 115776G | 1be1adef-349b-40c4-856c-92a1b29b683b | none | Layer 4: no selected own course source or URL |
+| 115777F | af804f02-44b5-4341-a4b7-83ace43ce19c | none | Layer 4: no selected own course source or URL |
+| 115778E | f84ff3dd-8d7d-4f31-b3cb-591b48bf59cb | none | Layer 4: no selected own course source or URL |
+| 115779D | a21e06a8-69ed-4476-833c-c0ef44a23a17 | none | Layer 4: no selected own course source or URL |
+| 115782J | 2aaf007f-5a95-4ae7-b701-48791e873796 | none | Layer 4: bound status, no selected evidence or URL |
+| 115783H | 6aa6aa98-ac14-4ecf-a3c0-1643c6ae92a1 | none | Layer 4: no selected own course source or URL |
+| 115784G | 11730a0c-c5cf-491b-b7c0-7ad2cc16eb57 | none | Layer 4: no selected own course source or URL |
+| 115890E | bf16689d-74d1-49de-8f10-46db52aacb9d | none | Layer 4: no selected own course source or URL |
+| 115891D | e98b53d5-33e3-492e-bf72-37d527953505 | none | Layer 4: no selected own course source or URL |
+| 115970E | a10f7405-739c-4ac5-a3b1-e029311df916 | none | Layer 4: no selected own course source or URL |
+| 115971D | f9ea617a-3a94-4c84-957d-412513ae1d74 | none | Layer 4: no selected own course source or URL |
+| 115975M | 76abd5a4-f2e6-48e0-a4e4-ada593cf0565 | b5a65d45-23ad-48fa-9248-5a454e06ca69 | Layer 4: independently withdrawn other-registration score; no own selected proof |
+| 115977J | 178408cd-cf9a-4db7-983f-8640ec15faeb | b5a65d45-23ad-48fa-9248-5a454e06ca69 | Layer 4: independently withdrawn other-registration score; no own selected proof |
+| 115995G | 7628389b-d36e-4367-81fe-37878faf2aff | b5a65d45-23ad-48fa-9248-5a454e06ca69 | Layer 4: independently withdrawn other-registration score; no own selected proof |
+| 115996F | 49278685-3ba5-4ad1-a1eb-69fde3495e12 | none | Layer 4: no selected own course source or URL |
+| 115999C | 2d623884-ba22-4f60-8504-185c245f57e0 | 3a1ba016-f8c9-491a-af60-9ab8cec77eab | Layer 4: independently withdrawn other-registration score; no own selected proof |
+| 116001B | 47add005-2bd3-47cd-a126-b4b3d5c7f629 | b5a65d45-23ad-48fa-9248-5a454e06ca69 | Layer 4: independently withdrawn other-registration score; no own selected proof |
+| 117881A | 5150682d-08ac-40d4-8753-541f25dfc445 | 1ac51b8c-9f7c-41ac-92b3-40ac0eea215f | Layer 4: independently withdrawn other-registration score; no own selected proof |
+| 117889D | 22c2b0c1-742e-493f-8b47-dbb9ab0b8c19 | 90cc5eb2-15f2-4fc7-9091-081d5986b76f | Layer 4: selected Domestic, no applicable IELTS |
+| 119189E | e1522f16-9775-4377-b7aa-d9c10adb1b52 | none | Layer 4: no selected own course source or URL |
+| 121311A | 602291ae-b103-45ea-bbc5-7fae8c2512db | none | Layer 4: no selected own course source or URL |
+
+- BLOCKER · Adelaide · English · 22 missing own pins + 2 selected Domestic + 6 other-registration receipts = 30 distinct blank courses · layer4 · 5fbfb9cb/047fe790/0a5b8c21, receipt ledger a68556e0, 2636bd43 · COORD/main link and lifecycle owners · retry only new applicable own source or governed lifecycle decision. B6/357 no-route still applies to prior v23/draft, source-backed band-only keys and first-fill; independent qualification needed on current version, no duplicate test. No claim of missing values not published.
+- Sheet Adelaide 2027 F17 / AU53 H5 native read/write/readback exact value, format, notes and adjacent cells identical apart from appended English content; all 53 index English reasons populated. No visual render. No reader jobs/captures, Firecrawl/AI credits used 0, admission, activation, or data gain 0; no new feed verification. HANDED-ON with reason ledger refreshed, wait only changed source or live typed B6; next eligible delta ACU.
