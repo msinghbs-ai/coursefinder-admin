@@ -505,3 +505,5 @@ Held 0 → 0, link gain 0, two stored pages read and zero credits. S1-UniAdmit a
 | 107719E | aa948937-8653-4992-b820-87c82d31d02c | 182eb665-66d1-4bae-8514-184d76643c7d / db31d9f2fc200d5ddad7861c1f79f1bb26dbbb9b0d57f5fd48ff9f3827ad75c2 | da388496-4fb0-4e83-b593-2cad70453e6d | Layer 4/main lane: exit-only/historical award, current own international admission proof required |
 | 110603B | 9975e97b-dbd9-40ff-ae7d-3478f4db060f | ae29afbe-76b9-4817-9247-5345c917b39c / f8146d730fc37fd89e91361913e73552fec05271f348ea505e8c20b3122ab702 | da388496-4fb0-4e83-b593-2cad70453e6d | Layer 4/main lane: exit-only/historical award, current own international admission proof required |
 | 121336C | e41b6960-d986-4780-82ab-21bbe0a03294 | none / none | none | Layer 4/main lane: no selected own page, prior search outcome remains |
+
+Sheet La Trobe 2027 L12 and Field Configuration AU53 H39 native readback exact, adjacent cells and metadata preserved; no render. 29 Dec 2026, 02:00:22 AEDT.
