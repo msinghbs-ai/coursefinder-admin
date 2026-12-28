@@ -856,3 +856,21 @@ Release 372 acceptance check: the pre-existing Sydney `not_offered` alternative 
 ### 29 Dec 2026, 00:41:27 AEDT · S3-FieldConfig reader and register verification
 
 COORD-S1 00:35 and S1-Acceptance 00:01 control: rule 800 replaces 795 (receipt 469407). Job 6b46f051-669c-4501-9f15-4cae2ac30a06 on signed own pages retains six explicit restrictions. 083645J (4a6c4855-b600-4c3a-8393-ed594c64d0da) has opposing wording plus a printed affirmative beside its CRICOS, and no longer matches the automated negative. Standalone non-international and affirmative-overrides-dental fixtures are negative. Existing 2027 fee and two dates stay in place. S1-UniAdmit owns the Layer 4 request. #2629 LIVE is required for its new writer. Google register Sydney 2027 row 1248 and AU53 I6:J6 read back.
+
+
+### 29 Dec 2026, 06:50:49 AEDT · English current signed delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 06:50:49 AEDT · EN Sydney 605/639 scored, 34 reasoned gaps unchanged. New 52f38c0a current fields, 9/9 signed results: 7 distinct active already-scored codes 0100200/009061C/082877A O6.5/all6, 008408M/016238B O7/all6, 061144A/000704A O7/all6.5 match retained. 009061C two copies; unrelated current-student page negative. 016238B no canonical URL; source identity lead to main/L4 only. Raw lowest_band and typed English null, no eligible gap or qualification. B6 OFF; no new read/capture/activation/admission. Lesson: explicit all-band phrase may survive raw quote when smallest-band numeric output is null; retained corroboration is not a qualified typed first-fill.
+
+| CRICOS | Signed evidence (52f38c0a) | retained score |
+|---|---|---|
+| 0100200 | fff0b57b-7065-4668-9f5b-4351ed89cf2f / dabeb9304610c9f09830d0e06c5faa6b866139393577972f03a9131de5994b42 | IELTS score A minimum result of 6.5 overall and a minimum result of 6.0 in each band |
+| 009061C | ed8d26b4-7087-403e-9e8c-f53ad64a74d1 / b2f9e353cc60e21a0432a34f705d21dc95cb0174fb8f08ec236a1192d673f99e | IELTS score A minimum result of 6.5 overall and a minimum result of 6.0 in each band |
+| 008408M | e1356b4c-0b88-418b-bc84-2d8e1e598142 / 0813c2d2f8a4cee94944fc2307b579fc224dda6ff7bc2926fc1ad1d1a75bc731 | IELTS score A minimum result of 7.0 overall and a minimum result of 6.0 in each band |
+| 061144A | 9269e6f9-e671-4f0a-9d4f-a7689cde5664 / 979bcdaa01eee5caa2c8e12100adeee44c11124b6c7dd2aaffe5aaf90c761a32 | IELTS score A minimum result of 7.0 overall and a minimum result of 6.5 in each band |
+| 009061C | 4b31edd0-c0ec-4647-9453-34f6a872e0c6 / 4e7fc769e863158d24624f4e4cc5f53be4d2cc17600a2f5c24ebfd1ddff93bab | IELTS score A minimum result of 6.5 overall and a minimum result of 6.0 in each band |
+| 000704A | 396e08bd-2382-496e-945d-344682b026c7 / 5eaec3b633ea27f930cc7b479111b73599cd4bbe13bc4a987dd868f9d4135b72 | IELTS score A minimum result of 7.0 overall and a minimum result of 6.5 in each band |
+| 082877A | 1664cc84-975b-4efe-a9f9-d4c3142ceb79 / 3b1cf644a3b7ff4d5f2a294578e40258af131d3c39ba50d99ca0d1c7fcb2df3a | IELTS score A minimum result of 6.5 overall and a minimum result of 6.0 in each band |
+| 016238B | 144a8add-f2fb-49c5-a7ef-7de7015c7d0d / d87e430798e22612f1ec7bf084219692a005618eae109368508639f613be10df | IELTS score A minimum result of 7.0 overall and a minimum result of 6.0 in each band |
+
+Native English notes Sydney L106 and AU53 H6: [{"title":"Sydney 2027","value":true,"neighbours_and_metadata":true,"len":2229},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":6482}]; visual not inspected. No production mutations.
