@@ -743,3 +743,14 @@ Retained data evidence: 083645J 3079f969; other six 579b99c6. Record raw source 
 The preceding EN section/lesson date rendered as `[object Promise]` due to a timestamp formatting error. Its durable record time is **28 Dec 2026, 09:00:15 AEDT** (GitHub commit `e1a9227edbe1b718af50eb74481b95d3dc6a85c4`). Findings and dispositions unchanged. The register's exact lesson cell was corrected and read back without altering adjacent values or formatting.
 
 28 Dec 2026, 09:00:15 AEDT · Sydney — English: R340/FC-159 seven active keys all retained scored IELTS. Signed same-hash 6b46f051/d21844e7 (ab625ae58695) show 019182M/023939C no international, 008426J domestic-only plus other-rights ambiguity; 074185G/084691F/108337M/083645J no student visa, other study rights may be eligible. Raw higher thresholds conflict for 019182M/023939C (7/all6), 008426J (7/all6.5), 074185G (7.5/all6); 083645J same 7/all6.5; two null. All five numeric typed incomplete, international_view=true is not eligibility. Preserve seven retained rows pending COORD/independent exact scope and B6; 615/649 covered, 34 earlier gaps unchanged. Zero new reads, drafts, switches, admissions or withdrawals.
+
+### FC-173 · 28 Dec 2026, 12:29:50 AEDT · A17 proposed audience values, action held
+
+Read-only tests against seven bound, current, hash-matched signed copies in `6b46f051-669c-4501-9f15-4cae2ac30a06`. The patterns are scoped to Entry requirements and its International student availability heading. Candidate `all.audience_patterns` entries, for #2629 review:
+
+```text
+not_offered=(?n)^Entry requirements[[:blank:]]*\r?\nInternational student availability[[:blank:]]*\r?\nNot available to international students[.]?[[:blank:]]*\r?$
+not_offered=(?n)^Entry requirements[[:blank:]]*\r?\nInternational student availability[[:blank:]]*\r?\nNot available to student visa holders[.]?[[:blank:]]*\r?$
+```
+
+The first matches 019182M and 023939C only. The second matches 008426J, 074185G, 084691F, 108337M and the held 083645J. 083645J also prints its own code with student-visa eligibility, has two active 2027 starts and retains the active A$64,800 fee. Preserve that conflict hold. Do not set the visa pattern without a way to preserve this exact key. The rule waits on #2629 live in all cases. No setting or admission. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=771620&range=A1241).
