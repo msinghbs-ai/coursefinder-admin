@@ -3092,3 +3092,11 @@ CLOSED 28 Dec 2026, 15:04:58 AEDT · Southern Cross University · English · 26 
 
 
 CLAIM 28 Dec 2026, 15:05:01 AEDT · La Trobe University · 4f86e09a-557c-4544-a0a3-3eb5dc8468a9 · english · S3-FieldConfig-EN · 17 reasoned gaps; newly posted basic manifests 5/4 exact EN distinct row delta, no replay.
+
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:05:01 AEDT · La Trobe University English 2 STAY/provenance + 1 HOLD: 083528C official 2027 Sydney international JSON 917b392e-b870-41d6-9c88-f381fbc2a9fc signed 17df3273-3378-48e5-9502-d09b85022ce8 includes own CRICOS and engReq IELTS6.0/no band <6.0, same retained overall6, missing bands not inferred/written. 119509E original 2060e30e-9ac0-4baf-9b60-4d5086dad578 signed 18e60edd prints 0100864; own 15256a24-c1fa-4f8a-8b80-fd3bbe6d1b4a signed f999397f-0fc5-4f4b-b240-338c28f18fdf prints 119509E accelerated 2027, IELTS6.5/no band <6; same overall6.5, retain score, governed source correction and band proof only on B6. 116915D Graduate Diploma Cybersecurity retained central 1ab18d64-384e-405c-9690-dad972387d6f signed d25d1cc9 states postgraduate/HDR6.5/all6 with permitted higher course standards; basic fee source wrong master's code, English source not that page; 7 exact signed copies zero own code, HOLD course exception, not automatic withdrawal.
+083528C | 4dbf868c-51b4-4d55-a5b3-3771ec0ccbce | 1ab18d64-384e-405c-9690-dad972387d6f | IELTS 6.00 {}
+116915D | c198bfb5-d7e3-4bfc-a2d6-ebdceafcc048 | 1ab18d64-384e-405c-9690-dad972387d6f | IELTS 6.50 {"reading":6,"writing":6,"speaking":6,"listening":6}
+119509E | 5c898b7d-e405-47e9-b060-1760d981c121 | 2060e30e-9ac0-4baf-9b60-4d5086dad578 | IELTS 6.50 {}
+Record 52a8bf4c4e954460f1fcba393e153b6c5b8b1519; no mutation.
+CLOSED 28 Dec 2026, 15:05:05 AEDT · La Trobe University · English · 17 reasoned gaps unchanged; 2 STAY/provenance + 1 HOLD, no admission/gain. Sheet La Trobe 2027 L12/AU53 H39 native value, metadata, neighbours PASS; not visually rendered.
