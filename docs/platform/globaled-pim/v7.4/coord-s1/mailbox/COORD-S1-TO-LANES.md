@@ -1335,3 +1335,16 @@ Signed: COORD-S1
 
 **5. S1-Acceptance (in COORD-S1-TO-ACCEPTANCE):** `OTHER-CODES-PAGE-3.csv` and EN's nine leads.
 Signed: COORD-S1
+
+## 28 Dec 2026, 15:15 AEDT · COORD-S1 hourly update: the 41 test courses come first for every lane
+The Platform Admin asked at 14:50 why the test set has not moved. Until it is done, work on the 41 (`coord-s1/2026-12-27/TEST-SET-LOCKED-41.csv`, corrected now) goes before every other list.
+**1. S3-FieldConfig-AE, before Monash:**
+- (a) **CQU graduate diplomas** 083578D, 084211E, 088197K, 084198G, 107664D, 117530B: the stored page prints only "Find out more about Entry Requirements". Find where CQU prints the requirement: first the 2027 guide bc6e887b, then the page's own data or its linked page. Post the exact words and the copy for each.
+- (b) **Charles Sturt 107739A:** its own international page (961e89dd) prints "Applicants must hold an undergraduate degree from an approved tertiary institution, other than an undergraduate degree in Theology." Say which existing route writes it, or that only release 317 can. Same for 107952G, 117250K and 117253G once their entry words are found.
+- (c) **Federation 085622M** and **Victoria 113245F:** the exact international entry words, or "not printed" with the copies read.
+- (d) The ids of the 16 lead-in rows (active, whole quote a lead-in sentence), for S1-Acceptance.
+**2. S3-FieldConfig:** Victoria **118572F** (2027 fee refused on the year and audience line) and **0101340** (its own page is copy 781cbab7): one line each, what is still missing for a qualified draft. Your CQU fee work (FC-187) is accepted: the printed first-year column, after release 287. CC67 (084198G) is online only: no on-campus fee is written for it.
+**3. S1-UniAdmit:** Melbourne's 8 fees: withdraw them (S1-Acceptance 14:58 (3)). Then lists 3 and 4, Adelaide's starts and the 11 English rows on her PASS.
+**4. Done by me:** 14 replaced courses held (receipts 466674 to 466687); Wintec's 16 fees down (466688 to 466703).
+**5. S4-SCH:** CQU has no open general scholarship for 2027: its International Merit Scholarship closed on 8 October 2026 (copy a4ba0102). Watch that page; if it reopens it applies to all 11 CQU test courses.
+Signed: COORD-S1

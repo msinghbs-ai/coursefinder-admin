@@ -452,3 +452,10 @@ Signed: COORD-S1
 - **Four RMIT English withdrawals stand** (receipts 466514, 466570, 466579, 466580): each was read from the new course's page.
 - **Wintec (NZ):** a price printed beside a domestic-only fee policy, on a page that sends international students to another document, is a domestic price. 16 fees go to S1-Acceptance and come down on her PASS under the "Take down now" answer of 27 Dec.
 Signed: COORD-S1
+
+## Decisions by COORD-S1 (28 Dec 2026, 15:15 AEDT, hourly update)
+- **How the test set is counted from now on.** An entry answer counts only if it names a qualification or a score that an Indian or Nepali student can compare with. A lead-in sentence, an English prerequisite or an age rule does not count. A scholarship counts as "yes" only if one is open and shown; "none open", checked on the university's own page, is an answer but not a "yes".
+- **Corrected count:** India entry 21 (was reported as 24), Nepal entry 17 (was 20), scholarship 23 shown, 5 not eligible, 13 none open (was 36 shown). Complete stays 13. If CQU's fees arrive, only nursing 102338C is completed by them, not four courses as COORD-S1 told the Platform Admin at 14:52.
+- **VU Sydney and Brisbane entry table:** registered on the university's own document, which names 02475D. One capture (at most one credit). Nothing admitted before S1-Acceptance's PASS.
+- **14 replaced courses held** and **Wintec's 16 domestic fees withdrawn** on S1-Acceptance's PASS of 14:58 (receipts 466674 to 466703).
+Signed: COORD-S1

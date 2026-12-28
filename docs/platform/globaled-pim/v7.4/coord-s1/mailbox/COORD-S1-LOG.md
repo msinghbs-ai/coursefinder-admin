@@ -5694,3 +5694,8 @@ Signed: COORD-S1
 
 - Finished (read back): 28 Dec 2026, 14:52:40 AEDT · COORD-S1 mailbox run (scheduled 14:49). Records #6356 merged as 4649ea7d and read back against main: the log entry and the lesson are present, no conflict markers, last release still 350. Correction: the entry above is headed 14:55 but was written before 14:52:31; read it as 14:52. 0 values written; no live data touched; no on-demand window.
 Signed: COORD-S1
+
+- **28 Dec 2026, 15:15 AEDT · COORD-S1, hourly update (14:55 run), audit C on all 41 test courses.** Withdrawn by me: 16 Wintec fees. Held by me: 14 replaced courses. Rule 788 and table mapping c8178cdf set for VU Sydney (a source list and a trial mapping; nothing admitted). One capture d951965a (at most one credit), one entry-table read 6970a6dc, one $0 text job 50360f46. No release: 351 stands.
+  - **Lesson:** count an answer by what it tells the student, not by whether a row exists.
+  - **Lesson:** a university with two registrations needs its country table registered under both.
+Signed: COORD-S1
