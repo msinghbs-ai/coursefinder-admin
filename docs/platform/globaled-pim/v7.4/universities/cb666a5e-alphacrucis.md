@@ -196,3 +196,5 @@ Sheet Alphacrucis 2027 L12; Field Configuration AU53 H41 verified native exact r
 ### EN governed receipt reconciliation (read-only)
 28 Dec 2026, 14:07:56 AEDT · EN governed receipt reconciliation: 71/87 → 71/87 scored, 16→16 gaps. Still active: 108340E bae5e8e3 HOLD. Existing reason ledger preserved; no EN writer/switch/gain. B6 held. Exact rows and lifecycle readback 5db084ba.
 Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet Alphacrucis 2027 L12 / Field Configuration AU53 H41 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
+
+28 Dec 2026, 17:56:30 AEDT · EN exact receipt reconciliation: 70/87 scored, 17 gaps. Wrong-course source: 099282M; 1 withdrawn rows (468394) now 1 active blanks; own code absent on retained copy.   Existing reason ledger preserved; no English switch/admission/gain. EN-RECEIPT-RECONCILIATION-1405.md 1ca42db5. Canonical checked; consumer feed not independently retested.
