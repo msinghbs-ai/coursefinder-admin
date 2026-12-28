@@ -3451,3 +3451,5 @@ NEXT: RMIT University · English; 17 active blank keys; read its 2027/entry/inde
 RESTART LINE: Monash University | English | v30 saved 8/8 on c769bd8e2940, now rebase against active v32; English OFF | 8594f8f5 four current selected negatives; ACU f83d60ae / QUT 83cad911 | B6/354 §1 runs 2/3 → 357 §1 Federation first/C6 independent qualification; CSU v7 older | next RMIT University (17), read Sheet then claim, recheck LIVE and changed exact source/receipt only
 LESSON: Exact course, selected copy, edition, audience and printed test group are independent checks; a current signed read or a component-only requirement is not overall proof. Explicit placement/marketing wording remains empty. Record actual lifecycle receipts; do not replay.
 Finished: 29 Dec 2026, 01:03:05 AEDT
+
+STARTED 29 Dec 2026, 01:52:51 AEDT · restart · English-only: fresh mandates, live coverage and exact source/receipt delta from persisted restart line.
