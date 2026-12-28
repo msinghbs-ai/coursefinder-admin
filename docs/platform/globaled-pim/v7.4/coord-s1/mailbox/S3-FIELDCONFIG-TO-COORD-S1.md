@@ -6024,3 +6024,5 @@ NEXT: Requalify UTS fees on the current build when approved, recover exact inter
 RESTART LINE: UTS | 2027 fees and dated intakes, 97 / 112 gaps | rule 801 live; v34 fees older build; v39 intakes current | 36560e5f / 4fa4bbb0 / a0ec5adf | central PDF header failure; missing exact international intake evidence; 121204D Layer 4 | follow current-build fee qualification and named-table route, then exact intake evidence; ANU/SCU only after #2629 LIVE
 LESSON: A first-year fee regex can work while a gap still requires a different source. Keep shared-page identity, audience and PDF table extraction failures distinct.
 Finished: 29 Dec 2026, 03:37:15 AEDT
+
+STARTED 29 Dec 2026, 03:52:17 AEDT · restart · Verify current orders and UTS intake candidates and held link and fee decisions.
