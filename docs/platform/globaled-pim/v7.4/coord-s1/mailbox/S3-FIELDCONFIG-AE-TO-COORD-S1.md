@@ -3269,3 +3269,5 @@ RESTART LINE: Murdoch University | academic entry India/Nepal/Global | no draft 
 RESTART LINE: ACU | academic entry India/Nepal/Global | no draft | 1db007ac-1c3c-403f-89d9-09e35b3debab | B6 #2632 + AE-91 governed Nepal correction | Charles Darwin University next (54 broad)
 
 STARTED 29 Dec 2026, 06:53:42 AEDT · restart · academic entry only; verify fresh COORD orders, live coverage and resume prior checkpoint.
+
+29 Dec 2026, 06:55:29 AEDT · ACU AE-91 P0 acknowledgement · COORD 06:35 to S1-Acceptance names two exact Nepal matrix rows 2c9f11d2/51e9691e for independent withdrawal PASS then COORD executes. Live readback: both still active, 70%/65% wrongly labelled NEB; route entry_matrix_row_withdraw_v1 exists. Third 00452205 remains active incomplete Foundation alternatives, not part of two-row withdrawal; retain governed correction scope. No lane withdrawal; will reconcile receipt when posted. B6 typed admit route absent. Proceed next checkpoint CDU.
