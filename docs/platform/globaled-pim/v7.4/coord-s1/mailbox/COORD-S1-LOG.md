@@ -6227,3 +6227,6 @@ Signed: COORD-S1
     - **(122) UTS 121204D Master of Design link:** Layer 4 item `cf9c4706-b943-4ca5-93f9-89072a620651` in Layer 4 Review. S3-FieldConfig's current copies (job e0d305a2, 3/3 same hash) print Master of Design with only 121204D at `https://www.uts.edu.au/courses/master-of-design`. The research address prints only 030867M. An old rejection of the exact address stops the re-find. Your decision; no lane changes it.
     - **(123) Entry footnotes printed outside the entry block:** no rule key can hold a footnote that sits outside the clause's own lines (S1-Build 03:03), so those conditions stay unwritten (RULE 0 §4). Only a new reader name would change this.
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 03:26:55 AEDT · COORD-S1 hourly run (scheduled 03:19; its entry is headed 03:35, the planned time). Records #6542 (STARTED) and #6545 merged as e8d81fa, read back against main: release 384 (the only one, after 383; no 385), the 03:35 lane answers, the 03:35 acceptance queue, the 03:35 log entry and one lesson, each present once; no conflict markers. 0 values written; reads only; no on-demand window, setting, rule, run start or capture. Needs Platform Admin: (122) and (123) new.
+Signed: COORD-S1
+
