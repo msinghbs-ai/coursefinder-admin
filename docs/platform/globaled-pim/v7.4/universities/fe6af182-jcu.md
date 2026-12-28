@@ -966,3 +966,16 @@ Lesson: A named scholarship preparation programme on a conference page does not 
 ### FC-174 · 28 Dec 2026, 12:29:50 AEDT · 047821G source disposition
 
 Live catalogue remains an active 26-week registration with official URL null. Coverage row says bound at the [university’s research publications index](https://researchonline.jcu.edu.au/view/orgu/211100.html), but it has no evidence ID. The read-only governed refind returned `no_proven_page`. The [official 2026 domestic schedule](https://www.jcu.edu.au/students/fees-and-financial-support/domestic-postgraduate-fees-and-payment-options/2026-Domestic-PG-Tuition-Fees-table.pdf#page=11) prints the same internship name for a 12-credit subject HS4801, with no 2027 international offering or CRICOS course price. Preserve the registration and both gaps. 10 link, 59 fee, 82 dated-start, 129 deadline gaps of 129 active registrations; zero capture, Firecrawl, AI or admissions. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A621).
+
+### FC-179 · 28 Dec 2026, 13:27:17 AEDT · four pending shared-programme link reviews
+
+Both current signed jobs `ab68a9f6` and `6d69c830` returned 6/6 retained hashes including the two shared-page controls. The proposed MPhil page `8da306ba` prints 11 registrations and the proposed PhD page `101a4bbb` prints 12. Each exact handbook alternative has a single matching CRICOS and current 2027 edition. Exact link-guard readback was 4/4 pass. JCU’s MPhil listing links from its named registrations to the individual 2027 handbook pages. All four Layer 4 items remain pending. The current per-item accept and refusal checks return no decision rows. Do not approve the generic destination; give the exact links to the release 336 review and authorised bind/publish route.
+
+| CRICOS | Pending Layer 4 item | Exact destination | Signed evidence |
+| --- | --- | --- | --- |
+| 081358K | 7e151d72-9afd-451a-a42b-a1c5e414cf6a | [2027 handbook](https://handbook.jcu.edu.au/course/2027/110203?international) | 37ab7b4f-d243-4bd8-a9ea-49e9bbf7bf53 |
+| 081369G | b7d404b9-93ba-4425-bace-4b7667a18898 | [2027 handbook](https://handbook.jcu.edu.au/course/2027/110403?international) | bf0ec47f-8f5d-4e04-94aa-94e8f8db64cc |
+| 081370C | 1c5efd7e-8115-4fe6-9938-635841cecd95 | [2027 handbook](https://handbook.jcu.edu.au/course/2027/110303?international) | 834be2bd-05ca-46d0-8a85-e39f4fd6e276 |
+| 081389C | 44d6b948-3c51-42e2-9e0f-5c12923954f8 | [2027 handbook](https://handbook.jcu.edu.au/course/2027/110102?international) | 68014cdc-bdbb-491a-91eb-128bc3132857 |
+
+Link evidence establishes the course and its edition. It does not establish an in-scope fee, an onshore delivery mode or an exact start. No configuration or link writes, capture or spend. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A622).
