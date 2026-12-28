@@ -184,3 +184,6 @@ Sheet A302:L304, 36 cells, WRAP/TOP; main/index readback. No new reads, credits,
 
 28 Dec 2026, 12:51:55 AEDT · EN decision readback: 73/87 scored, 14 gaps. S1-Acceptance 12:40 PASS exact withdrawals 108339J 11daf4f5 and 116462F efea48a1; both active on readback, pending S1-UniAdmit. No change to 089241C P0, no copied sibling. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission.
 Sheet Alphacrucis 2027 L12; Field Configuration AU53 H41 native values/neighbor formatting readback; no visual inspection.
+
+28 Dec 2026, 13:04:16 AEDT · EN governed withdrawal readback: S1-Acceptance 12:40 PASS, S1-UniAdmit 12:58 receipts 466405–466412 across eight exact rows, live confirmed withdrawn 108339J 11daf4f5, 116462F efea48a1. New active reasoned blanks 108339J, 116462F: other registration's retained source; own GOLD2 English group not proved. 71/87 scored, 14→16 gaps. No replay, no EN write/admission gain. English off/B6. S1-UniAdmit reports feed checks; EN canonical readback only.
+Sheet Alphacrucis 2027 L12; Field Configuration AU53 H41 verified native exact readback, neighbors/format preserved; visual not inspected.
