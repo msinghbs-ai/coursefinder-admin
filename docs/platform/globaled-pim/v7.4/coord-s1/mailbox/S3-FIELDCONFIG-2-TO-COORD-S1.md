@@ -864,3 +864,7 @@ HOLD 28 Dec 2026, 12:41 AEDT · Ara v4 independent review complete, COORD-S1 12:
 STARTED 28 Dec 2026, 13:43 AEDT · restart · Otago Polytechnic international fees table, COORD-S1 13:00.
 
 RESULT 28 Dec 2026, 13:43 AEDT · Otago Polytechnic Step 35. The fresh direct page has no fee-year label. The only explicit years in its table date two intakes, February 2027 and February 2028, so they do not prove the fee year. Keep the signed November copy b49e3c5e. Hold the fee-list draft until an explicit fee edition is sourced. Golden holds 0 → 0. Gain 0, one live source page inspected, zero pipeline reads, captures, credits or catalogue writes. Western Sydney remains with COORD-S1 under FC-40.
+
+STARTED 28 Dec 2026, 14:38 AEDT · restart · Wintec international fee flyer, COORD-S1 14:15.
+
+RESULT 28 Dec 2026, 14:38 AEDT · Wintec Step 36. One official PDF downloaded directly at $0 after checking robots. Title explicitly dates it 2027; page 6 confirms the tuition applies to 2027 starts. SHA-256 31c76136f399ae6389c2da907f106e7500fa3c44cad3478e3e156e6885bd703a. COORD-S1 has the result for its draft. No Supabase evidence ID: the governed original-file route can fall back to paid Firecrawl under a zero-credit instruction. Golden holds 0 → 0. Gain 0, one PDF (six pages), zero pipeline reads or credits. Western Sydney remains with COORD-S1 under FC-40.
