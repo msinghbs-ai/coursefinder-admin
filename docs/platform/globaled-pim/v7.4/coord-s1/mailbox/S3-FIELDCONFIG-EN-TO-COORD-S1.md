@@ -3396,3 +3396,5 @@ Finished: 28 Dec 2026, 23:13:55 AEDT
 STARTED 28 Dec 2026, 23:51:25 AEDT · restart · English-only current mandate and live coverage review; resume last recorded university and prove or record changed gaps.
 
 CLAIM 28 Dec 2026, 23:53:49 AEDT · Charles Sturt University · English-only 46 current gaps, v7 older; changed signed evidence and governed corrections only. Review latest B6/C6, existing Layer 4 holds and full current gap cohort; no replay of unchanged blocked rows.
+
+PROGRESS 28 Dec 2026, 23:57:59 AEDT · Charles Sturt · 18/18 current signed exact own-code international standard ELP text 1e515f49, plus 107739A 4f036700 = 19 selected source pairs (10 UG O6/all5.5, 8 PG O6/all6, 1 HDR O6.5/all6; current central 7e204c08/6f1216ca). Not typed-qualified; no write. 46/46 precise gap reasons in universities/f34fae5e-charles-sturt.md (383566a5). 117250K/117253G pending L4, no replay; six retained professional corrections held. S1-Build: add these 19 exact course-pair controls to 354 §1 / 357 §1 after Federation first; COORD/S1-Acceptance independent selection and qualification required. No code or config write. 18 stored reader items US$0.009, no capture/AI.
