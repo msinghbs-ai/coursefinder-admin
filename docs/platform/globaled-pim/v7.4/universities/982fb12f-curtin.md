@@ -817,3 +817,9 @@ Both previous failures were READER_PROVENANCE_FAILED on older builds. Live read-
 
 28 Dec 2026, 12:52:25 AEDT · EN decision readback: 360/366 scored, 6 gaps. S1-Acceptance 12:40 PASS 023967K 791b3d83 exact withdrawal (112416M domestic source). Row still active, S1-UniAdmit owns governed receipt, no EN mutation. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission.
 Sheet Curtin 2027 L12; Field Configuration AU53 H16 native values/neighbor formatting readback; no visual inspection.
+
+### FC-177 · 28 Dec 2026, 12:54:41 AEDT · independent golden-gate and fee withdrawal read-back
+
+S1-Acceptance passed the two golden specimens at 12:40. Fee gate remains zero of five held. S1-UniAdmit receipts `466413` (121207A, `2a9275be`, A$42,732) and `466323` (023967K, `0df83b49`, A$42,664) read back inactive. Both v3 feeds give regulatory course totals A$85,464 and A$134,724, respectively, each year null, with derived annual A$42,732 and A$33,681, respectively. These are projections of registered course totals. Curtin 2027 provider-fee gaps 96 → 98. No second withdrawal by this lane.
+
+Lesson: For a withdrawn fee, verify provenance, basis and reporting year as well as the displayed amount. A derived annual figure can equal the withdrawn figure.
