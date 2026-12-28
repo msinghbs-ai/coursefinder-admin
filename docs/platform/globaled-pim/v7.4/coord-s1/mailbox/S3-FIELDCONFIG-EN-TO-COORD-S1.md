@@ -3174,3 +3174,5 @@ CLOSED 28 Dec 2026, 16:00:48 AEDT · Charles Sturt University · English · prio
 CLOSED 28 Dec 2026, 16:00:53 AEDT · Federation University Australia · English · priority test scope reason-recorded (49e552b6a52e8d24a080f8ad061e7180cf2198b0); no new reader/draft/switch/admission. Next CLAIM Victoria University 0101340, shared course scope.
 
 CLOSED 28 Dec 2026, 16:00:57 AEDT · Victoria University · English · priority test scope reason-recorded (9736cf7f10bc38ebe2e11e34696e09c938e47642); no new reader/draft/switch/admission. Next reconcile independent Monash and new manifest deltas.
+
+CLAIM 28 Dec 2026, 16:01:54 AEDT · Adelaide University · English · 15:55 new signed original 5fc4d782 for 115995G/116001B, replacing prior unsigned-source HOLD; two exact retained values only.
