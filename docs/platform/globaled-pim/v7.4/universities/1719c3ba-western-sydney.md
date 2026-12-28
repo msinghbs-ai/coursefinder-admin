@@ -843,3 +843,22 @@ Current candidate 130211 on 6909b2dd-6fcd-4d88-aaad-e5011a44f705; job 6af46e37-e
 
 28 Dec 2026, 12:54:00 AEDT · EN lifecycle reconciliation: 294/305 scored, 11 gaps unchanged (295/306 before). COORD 12:30 receipts 466190–466202: 111859C suspended not archived, 121432C active; both have active overall row. No new gap, no EN mutation. English off/B6; existing reason ledger preserved. No new capture, read job, draft, switch or admission; no independent consumer re-test.
 Sheet Western Sydney 2027 L12; Field Configuration AU53 H27 native values/neighbor formatting readback; no visual inspection.
+
+### FC-178 · 28 Dec 2026, 13:27:17 AEDT · distinguish a body overview from a page lead
+
+COORD-S1 13:00 §2. Eight exact stored copies read on current build `ab625ae58695`; both jobs signed all eight hashes. The lead-only trial `8fadf8e5-18ac-4574-9685-3824864f8c85` reported a section for every copy even though seven began with template placeholder text and the eighth was the academic-handbook negative. The heading inventory also repeats the course title directly after its H1. The desired anchor is the first **distinct**, course-body heading after the verified own title.
+
+The exact slogan trial `e79906dd-ab9e-4500-87a9-379cbbfd544f` recovered seven sections and returned no section on handbook control 041112G. Four returned a named heading boundary. Three did not. 057369G and 067904F use the same slogan and generic opening, so that text cannot itself establish programme identity.
+
+| CRICOS | Evidence | Selected heading | Named next heading | Characters |
+| --- | --- | --- | --- | ---: |
+| 028481C | bd8a8329 | Psychology at Western | Apply now to start your journey at Western | 1176 |
+| 041034F | 8bf42a3e | Create the future through design and technology | Ready to start your journey at Western? | 1023 |
+| 041113G | 6fde383b | Arts and Laws at Western | None | 1196 |
+| 042101C | 7b5dd86b | Make sense of who we are | Apply now to start your journey at Western | 494 |
+| 057369G | ebc18334 | Be the teacher they remember | None | 899 |
+| 067904F | e6296c56 | Be the teacher they remember | None | 1188 |
+| 041112G | d064decc | None | None | 0 |
+| 054066B | 9e592d98 | Interpreting and Translation at Western | Apply now to start your journey at Western | 380 |
+
+The implemented mapping chooses the first heading matching each configured pattern. `fallback=lead` instead selects text before the next heading, and `end` names a boundary without making it mandatory. No registered description key binds the first distinct body heading to the already verified own title. Rule 0 §4: configure that relationship and require a valid end boundary. Reject placeholder material and require the course-specific text to be separate from shared slogans. No provider draft, activation or admissions. On Western Sydney pages, anchor the overview to the verified course title and a named body boundary. The same slogan can appear under different courses, and first-heading fallback can return template text. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743146&range=A512).
