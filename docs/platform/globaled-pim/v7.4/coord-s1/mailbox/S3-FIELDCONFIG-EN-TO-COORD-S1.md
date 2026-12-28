@@ -2713,3 +2713,5 @@ CLOSED 28 Dec 2026, 12:52:54 AEDT · Victoria University Sydney/Brisbane · Engl
 CLAIM 28 Dec 2026, 12:52:57 AEDT · Moore College · a2a42020-d3ed-495d-8bb6-7418253260af · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
 
 CLOSED 28 Dec 2026, 12:53:07 AEDT · Moore College · English · gain 0 · 28 Dec 2026, 12:52:57 AEDT · EN decision readback: 7/7 scored, 0 gaps. S1-Acceptance 12:40 STAY 111610F 06342fde, active. Own code 111610F alongside BTh; all components ≥7 documented, no independent overall inferred. No mutate. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission. · Moore College 2027 L12; Field Configuration AU53 H53 native readback; record 6deea8a9.
+
+CLAIM 28 Dec 2026, 12:53:31 AEDT · Macquarie University · 188103a5-1aba-4f99-bd3e-0416659086d3 · english · S3-FieldConfig-EN · COORD 12:30 lifecycle reconciliation only.
