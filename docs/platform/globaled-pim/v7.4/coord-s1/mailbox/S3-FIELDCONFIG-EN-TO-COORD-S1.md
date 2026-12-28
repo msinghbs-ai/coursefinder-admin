@@ -2685,3 +2685,5 @@ P0 FINDING 28 Dec 2026, 12:50:35 AEDT · EN exact (course_code, evidence_id) int
 CLAIM 28 Dec 2026, 12:51:09 AEDT · La Trobe · 4f86e09a-557c-4544-a0a3-3eb5dc8468a9 · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
 
 CLOSED 28 Dec 2026, 12:51:20 AEDT · La Trobe · English · gain 0 · 28 Dec 2026, 12:51:09 AEDT · EN decision readback: 223/238 scored, 15 gaps unchanged (224/239 before). COORD #466190–466202 lifecycle hold: 095556M suspended, not archived, 114827J stays active and scored. S1-Acceptance 12:40 PASS ee828145 exact withdrawal; canonical row still active on suspended course, no effect on active gap; S1-UniAdmit owns governed withdrawal. No EN mutation. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission. · La Trobe 2027 L12; Field Configuration AU53 H39 native readback; record d6e442bc.
+
+CLAIM 28 Dec 2026, 12:51:23 AEDT · UTS · 9d22a19e-c3f7-4012-b738-17bc0b481e7f · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
