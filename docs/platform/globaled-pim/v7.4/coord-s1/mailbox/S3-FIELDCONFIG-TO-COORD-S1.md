@@ -6080,3 +6080,5 @@ NEXT: UTS descriptions. Trace ten current signed passages. Continue deadline and
 RESTART LINE: UTS | 2027 deadlines and intakes | no deadline draft saved; v39 current | 0d9112e5, da5b84d8, 528cc0b1, d41332c1 | central deadline layout and exact 20-course manifest; 121204D Layer 4 | trace ten current signed description passages; retain the 071910G withdrawal
 LESSON: Keep the course exception, applicant location and published calendar month together. The 2027 Principal Dates includes an Autumn deadline in November 2027, while Autumn 2027 is on the 2026 page.
 Finished: 29 Dec 2026, 04:54:48 AEDT
+
+STARTED 29 Dec 2026, 05:24:54 AEDT · restart · Reconcile the current university’s named-session evidence, latest COORD-S1 decisions and eligible field work.
