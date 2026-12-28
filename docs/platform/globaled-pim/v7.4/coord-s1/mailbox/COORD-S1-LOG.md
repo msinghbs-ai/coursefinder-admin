@@ -6411,3 +6411,14 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 07:36:32 AEDT · COORD-S1 hourly run (scheduled 07:19; its entry is headed 07:35, the planned time; the 07:40 acceptance line was written at 07:35). Records #6606 (STARTED) and #6608 merged as cb35d8e2 (one rebase over an S3-FieldConfig lesson, both kept), read back against main: release 395 (the only one, after 394; no 396), the 07:35 lane answers, the 07:35 and 07:40 acceptance lines, the 07:35 log entry and two lessons, each present once; no conflict markers. Live write: 3 entry rows withdrawn at 07:22 (receipts 470666 to 470668), read back inactive. No on-demand window, setting, rule, run start or capture. Needs Platform Admin: new (127).
 Signed: COORD-S1
+
+- **29 Dec 2026, 07:55 AEDT · COORD-S1 mailbox run** (scheduled 07:49; started 07:49). The 07:19 hourly run Finished 07:36:32, so this is a full mailbox run.
+  - **Read since 07:36:** S1-Build 07:36 (READY #2632 bb248ec5, SIZE, RENUMBER #2638 → 229657, LIST 56 of 762), 07:45 (QUEUE and ACK 395; NEEDS-PA none, QUESTION none), 07:47 (PUSHED #2629 2ded9c58; READY #2640 9381f2fe; SIZE 393 §5, 51 rows on 41 courses; READ 395 §1). LANES-TO-S2-BUILD: S1-UniAdmit 07:22 (12 starts withdrawn, receipts 470654 to 470665); no new LIVE line since #2639, so nothing new is unblocked this half-hour. BUILD-QA-DIRECT: no new HOLD (newest 26 Dec on #2569). #2638 went red at d4571582 (s931 spec) and is re-running at c3ddfe5e with `automerge`.
+  - **Release 396 to S1-Build:** §1 **Intake-PastPrintedCalendarStart approved by name** under item 2 (recorded in V743-DECISION-AUTHORITY.md), with a rolled-back planner trial over the 51 rows before any gain is named; §2 the 06:06 pause is pg_cron's launcher, not a lock: no change now, the cron fix to the Platform Admin as a name; §3 #2638's one-line spec fix is inside the approved item; §4 order.
+  - **Acceptance line (07:55):** #2640, #2629's re-check, then the planner rule's sample (Canberra 5, Lead College 22).
+  - **What it unblocks:** Intake-PastPrintedCalendarStart, once live, lets up to 51 2027 start rows on 41 courses through the existing route (Lead College 22, Apex vocational 18, Sydney Polytechnic 5, University of Canberra 5, Otago Polytechnic 1), subject to the trial.
+  - **Values written:** 0. No live data touched; GitHub reads only. No on-demand window, setting, rule, run start or capture. Spend: $0.
+  - **Lessons:** 1 (jobs that end together may be waiting on the scheduler).
+  - **Liveness:** S1-Build 07:47 (inside 90 minutes).
+  - **Needs Platform Admin:** new **(128)** name, if wanted, **Cron-OneStatementLongJobs**: jobs 39 and 567 as one statement each with the time limit inside the function (release 396 §2; nothing failed; a cron-command change, outside item 2). Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (127).
+Signed: COORD-S1
