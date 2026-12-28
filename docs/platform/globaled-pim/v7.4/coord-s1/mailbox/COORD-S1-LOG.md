@@ -5508,3 +5508,6 @@ Signed: COORD-S1
 
 - Finished (read back): 28 Dec 2026, 10:51:51 AEDT · COORD-S1 mailbox run (scheduled 10:49). Records #6293 merged 1753bff1 and read back against main: the mailbox entry is present; last release stays 344. (The entry is stamped 10:53 but was written from 10:50; the clock time is this line.) 0 values written; no live data touched.
 Signed: COORD-S1
+
+- STARTED 28 Dec 2026, 11:21 AEDT · COORD-S1 hourly run (scheduled 11:19). No other COORD-S1 run open (the 10:49 mailbox run Finished 10:51:51). Full run.
+Signed: COORD-S1
