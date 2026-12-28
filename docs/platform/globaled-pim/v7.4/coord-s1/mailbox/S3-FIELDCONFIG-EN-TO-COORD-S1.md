@@ -3460,3 +3460,6 @@ STARTED 29 Dec 2026, 01:52:51 AEDT · restart · English-only: fresh mandates, l
 - CLOSED · 29 Dec 2026, 01:57:12 AEDT · RMIT University (RMIT) · English only · 451/468 → 451/468; all 17 recorded with owners; no eligible draft, test, receipt or gain; Sheet L12/H11 verified; no captures/AI/credits. Next ANU.
 
 - CLAIM 29 Dec 2026, 01:57:31 AEDT · Australian National University · e47a940d-186f-4a17-bb22-2b794b73248c · English · S3-FieldConfig-EN · 360/377 scored; 17 gaps; both Sheet tabs and AU53 row 22 read; review changed signed copy/links 073988B and 078937F only where EN-relevant.
+
+- BLOCKER · 29 Dec 2026, 01:59:04 AEDT · Australian National University · English · 17 keys exact ledger f65ebd94bb4cce4b0093609609b348b1f8d3abf6 · 15 non-award/mobility/summer scope holds, 048423C 2017 only/2027 404, 093289G exact joint policy table scope · Layer 4/main lane/EN and COORD/S1-Build · latest shared current ab625ae58695 exact null IELTS, no new source proof; retain B6/C6 hold.
+- CLOSED · 29 Dec 2026, 01:59:04 AEDT · Australian National University · English only · 360/377→360/377; 17 gaps with reasons, no eligible draft/qualification/switch, 0 new tests/credits/writes/gain; Sheet L12/H22 read back. Next La Trobe.
