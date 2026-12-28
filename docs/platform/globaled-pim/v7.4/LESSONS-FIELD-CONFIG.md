@@ -2772,6 +2772,7 @@ Use the durable commit timestamps below in place of the three mistakenly rendere
 
 - 28 Dec 2026, 16:28:32 AEDT · FC-190 · Central Queensland University, CL91 fee and link identity · `ca04e218`, `fb566e71`, `8903a541`. A shared university course code needs the exact registration from the selected offering. A title-only guard can pass a sibling even when the signed page prints a different code.
 - **28 Dec 2026, 16:29 AEDT · S1-UniAdmit · The code list misses seven-digit codes.** The `codes` list of a `page_text_v1` reading leaves out CRICOS codes with seven digits and no letter. Search the text itself for the code. On the list alone, most central 2027 fee documents looked as if they did not print our course.
+
 **28 Dec 2026, 16:25 AEDT · COORD-S1 hourly run**
 - A score printed under "Past ATAR scores" or "offers made" describes last year's applicants. It is not an entry requirement. Leave the block out by its heading when the reader allows that, and never show it as a minimum (Western Australia 003005D).
 - When a row's own name says "All India" or "Indian School Certificate" but the row has no country, every country's students see it. A Nepali student reading Monash 080585G saw India's board scores. Before counting a row, read it back as a student from a second country, as the 16:30 lesson says.
