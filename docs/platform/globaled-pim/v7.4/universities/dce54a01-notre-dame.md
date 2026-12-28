@@ -578,3 +578,21 @@ Exact readback: 099071M c33ec2de-7a8d-43ac-97e1-3bee7ac4e8fd suspended, successo
 - Fresh 9/9 signed page_text proof job efb3ea76-be93-4c68-abfa-66cf772e320b, build ab625ae58695, 7.156s, est US$0.0045, 0 captures. 116913F four wrong-course retained academic rows against 055343M confirmed; full evidence/row IDs and strict per-country gap register: [NOTRE-DAME-AE-DELTA-0756](../coord-s1/2026-12-29/NOTRE-DAME-AE-DELTA-0756.md). P0 outbox a40960a9; no self-withdrawal. MBA 0100505 not a wrong-code case: raw CRICOS line includes both own and 110608H despite singleton structured extraction. Campus differences and repeated conflicting section held.
 - entry_tables_v1 still UNKNOWN ROUTE on current allowed connector; no candidate for country tiers, no C6 draft, activation, admission, or canonical writes. B6 #2632/#2638 not confirmed live; hand to COORD for independent P0 review; preserve all qualifications/alternatives.
 - Sheet Notre Dame entry 2027 A778:L807 and AU53 G34: 30 rows, exact values/format and previous row, F/H unchanged verified; no visual rendering. Gain 0. CLOSED with blockers 29 Dec 2026, 07:58:13 AEDT.
+
+
+### 29 Dec 2026, 08:02:15 AEDT · EN fresh signed source delta
+Shared job efb3ea76-be93-4c68-abfa-66cf772e320b, build ab625ae58695, nine signed exact stored copies. All eight course pages have no printed numeric English score group. Existing central policy decisions/reason ledger stand; no inference from generic policy reference. The ninth source is a repository thesis, not an admissions page. 112/126 scored, 14 prior reasoned gaps; no score change. Exact evidence review:
+
+| Printed CRICOS | Signed evidence UUID / SHA-256 | Finding |
+|---|---|---|
+| 083629J | 10386144-f728-4449-9a54-c47d521287c5 / 039fcad1bacb11dc63604ec8c6a7df1885f97925a3f1e39923c3e910d5e8a384 | Exact TPP page no numeric; existing central pathway proficiency exemption, no numeric value |
+| 049306M | 5ea3bb65-236e-460d-a3f1-5e3acac21d3e / b189c016940e0281fff8a1599a17e83b789f50f4579cea933a50e20f43dd79a6 | Generic minimum policy reference only; retained central policy remains unchallenged |
+| none | 8dbef923-794b-46a7-a3e7-cfafd11d9935 / 34f8155c7d5252bb3de93a50bb1614d540362e9dd483be4672fbab0d8e4f0031 | Research repository thesis, reject as course admission evidence for cross-institutional 023759G |
+| 110608H | 9a3da738-606a-4e4a-a604-828256429247 / e769df1517f6434250a65c8ba355cfa69833bd377130fc9f8046d91d6c381fdd | MBA course page no numeric; shared offering cannot infer different code applicability |
+| 116913F | d563e261-c9d8-4961-bdb4-028e1792f362 / d149e0f005a0123fca94b48e34b7220175375491dbc8a161131155083ab21039 | Own assured-pathway page; existing link points to 055343M; generic English policy reference cannot independently prove central course scope; main/Layer 4 exact binding |
+| 023751D | d99716c8-376f-49a7-9a1b-df6299810bc6 / ef8d8f8e8f207a6a30c0b068abc078759aec6266631859ce7cfe1bc1e385b413 | Generic minimum policy reference only; retained central policy remains unchallenged |
+| 040372G | e1a7036f-36d0-401d-9cba-8222626961f7 / 87643e6105b711adc1607b10daef7f3f53b25baf6a1751ebc7765345010b447e | Generic minimum policy reference only; retained central policy remains unchallenged |
+| 119892D | eb7fc545-35f5-4360-81e6-0acab41bb53e / 432800c4fe2acfe9ccad6af94ef6d8be636c8f621112972c427eae35c29a6bf7 | Certified proof required; no numeric group; central named policy remains |
+| 055343M | efd06949-c219-472a-a095-51842fa8f8f9 / 1e0971d44fb1db09a19447f5eb46b25c33f7aa864924e94e87e89bdb6372a9c8 | Generic minimum policy reference only; retained central policy remains unchallenged |
+
+Prior 27 retained TOEFL P0 decisions unchanged; no new typed result or applicability proof; B6/#2632 and governed writer still required. No new capture/test/draft/switch/writer or admission. No consumer retest.
