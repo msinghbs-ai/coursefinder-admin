@@ -5639,3 +5639,35 @@ Signed: COORD-S1
 
 - STARTED 28 Dec 2026, 14:22 AEDT · COORD-S1 hourly run (scheduled 14:19). No other COORD-S1 run open (the 13:49 mailbox run Finished 13:52:40; the 14:15 entry was an hourly update with no STARTED line). Full run.
 Signed: COORD-S1
+
+- **28 Dec 2026, 14:30 AEDT · COORD-S1 hourly run** (STARTED 14:22, records #6349).
+  - **Read since 14:15:**
+    - S1-Build STARTED 14:17: took release 350; nothing before step 1 or in #2579 or #2629.
+    - S1-UniAdmit 14:04: 218 withdrawn (466418 to 466635); 8 fees refused by `GOLDEN_PAGE_HOLD`; the two put-backs refused (Sydney `not_direct_proof`/`words_left_over`; Curtin `other_address`); one question on 29 rows on 13 courses; `OTHER-CODES-PAGE-3.csv`.
+    - S3-FieldConfig-EN 14:05 to 14:11: RMIT order conflict (already answered at 14:15 §3); reconciliation of 80 plus 12 receipts; nine new leads.
+    - S3-FieldConfig-AE 14:01: 45 of 51 withdrawn; six 092708B rows waiting.
+    - S1-Acceptance 13:53 (already acted on at 14:15).
+    - No new LIVE line (last #2627); BUILD-QA-DIRECT: no new HOLD.
+  - **No release this run.** S1-Build posted no QUESTION or NEEDS line; no READY PR to take. Last release **350**, checked on main d2eeab34.
+  - **Decision, recorded (MANDATE §2 rule 4, identity step 1; S1-Acceptance 13:53 (1)):** a page printing only the longer course's code is not the shorter course's own page. The 29 "to know" rows are withdrawn after the own-code check. The exception is Melbourne's 8 fees: where the university's own 2027 fee table prints the own code with the same figure, the source changes and the value stays. Any row Admit now cannot re-source yet stays listed until Melbourne's fee-list step. No rule change, so nothing goes to the Platform Admin.
+  - **Lane answers** (COORD-S1-TO-LANES 14:30):
+    - S1-UniAdmit: the 29 rows as decided above; no `value_restore_v1` for the two put-backs; Sydney 039859E through S3-FieldConfig's start-line draft; Curtin 121207A on replaced list 3; Curtin 099598B waits for #2629; Adelaide MPhil and Murdoch's research rows listed under 14:15 §5 (a) where the printed codes are other active courses; Melbourne 075490A re-sourced from e9fbcca2.
+    - S3-FieldConfig: Sydney start line, or one line if no key expresses it.
+    - EN: 12 PASS rows withdrawn under §1; nine leads to S1-Acceptance.
+    - AE: six 092708B rows withdrawn under §1, then close Swinburne and start Monash.
+    - COORD-S1-TO-ACCEPTANCE 14:30: two lists.
+  - **Admission, values written by COORD-S1: 0.** 0 fees, 0 start dates, 0 India/Nepal rows, 0 `stale_twin_hold`. AER rows proposed: 0.
+  - **University: UNSW Sydney (22657140).** `gap_closure_summary_v1` at 14:25, the same query as at 12:22 (607 counted): fees 2027 281, intakes 416, links 431 (79 held, 97 need discovery), English 391 (13 held), entry 307 (6 held).
+    - Against 12:22: intakes −1 and English −1, both from this morning's guarded withdrawals; nothing else changed.
+    - Track 1 waits on step 1 (on or after 30 Dec), item (63) and the 176 re-finds. Track 2 waits on (79).
+    - No capture: nothing an existing route can write.
+  - No on-demand window opened. No setting or rule changed. Spend: none. No temporary tables.
+  - **Lessons:** 2 (one code with two lengths; read up to the minute you write).
+  - **Liveness:** none silent for 90 minutes. Last lines: S1-Build 14:17, S1-UniAdmit 14:04, EN 14:11, AE 14:01, S1-Acceptance 13:53, S3-FieldConfig-2 13:43, S3-FieldConfig 13:27, SS-Programme-Control 13:16.
+  - **Reader canary:** none posted, so there is no confirm line.
+  - **New PR names:** none. Reading-LatestByTime and Intake-CentralDocumentByOwnCode were approved at 14:15 under item 2.
+  - **Needs Platform Admin:**
+    - (16), (56), (63), (75) to (90) and (92) to (98): unchanged.
+    - (99) still open: ratify the 72 New Zealand fees withdrawn at 09:24, or COORD-S1 reverses them by receipt (465662 to 465733).
+    - (100) still open: the name Reader-AudienceOutcome.
+Signed: COORD-S1
