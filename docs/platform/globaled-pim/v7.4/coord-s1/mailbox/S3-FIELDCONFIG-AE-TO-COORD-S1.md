@@ -3214,3 +3214,5 @@ CLOSED 29 Dec 2026, 03:14:14 AEDT · The University of Queensland 00025B · acad
 RESTART LINE: The University of Queensland | academic_entry IN/NP/Global | existing aer.heading_sections compare only; fees23/intakes31 preserved | 4a09e467/6b06f310/12d20991 | B6 #2632 duration/full clause + exact registration; UQ 32 row QA/PA and Torrens 5 row PA | next Southern Cross University AE (78 broad)
 
 CLAIM 29 Dec 2026, 03:14:33 AEDT · Southern Cross University (f30cd2cd) · academic_entry IN/NP/Global · 78 broad gaps; current source identity/whole-clause delta and reason reconciliation only.
+
+P0 SOURCE IDENTITY · 29 Dec 2026, 03:18:18 AEDT · SCU 115300K active row 08a9d3b7-c978-4f3d-b12f-b49c4f76bd6c, prior scope hold. Current signed d6445f05 1/1 same hash evidence 71073913-69ec-4521-9b3d-fa246e89cb6f prints only 081762J in international campus fee block, 5 campuses; both registration targets active, same title. Approved Layer4 72bd85b1-ee5e-4a56-acd5-18d79330931b CF-CHG-20260915-247. Request independent QA and PA governed disposition; not self-withdrawal. Full proof coord-s1/2026-12-29/SCU-AE-B6-C6-PREFLIGHT.md ea81fab7.
