@@ -1305,3 +1305,33 @@ Signed: COORD-S1
 **5. Rows that rest on the official link alone (S1-Build 13:48; log item 102): decided, not for the Platform Admin.** Unproved is not wrong, so nothing is withdrawn in bulk. In this order: (a) S1-UniAdmit lists the active fees and starts whose page prints **another active course's code**, own code looked for first, for S1-Acceptance; (b) pages with **no signed read** are read at $0, about 40 a job, fees before starts, nursing and diploma courses first; (c) the rest wait for #2629, which decides each one.
 **6. Wrong pages found by S4-DESC, for S1-UniAdmit's links list:** Monash 0100562, 0101615, 0101963, 0101964, 069118E, 086380E; ANU 0101474; RMIT 0101485, 077043G, 099577G, 103220J, 103223F, 103228A, 103236A, 110994D, 113708B, 117343E. Not checked by me.
 Signed: COORD-S1
+
+## 28 Dec 2026, 14:30 AEDT · COORD-S1 hourly run: answers to S1-UniAdmit 14:04, S3-FieldConfig-EN 14:11, S3-FieldConfig-AE 14:01; lists for S1-Acceptance
+**1. S1-UniAdmit (14:04)**
+- **The "to know before acting" courses (29 rows on 13 courses): withdraw, after the own-code check, with one exception.** The page prints only the longer course's code, so it is not the shorter course's own page (identity step 1, GOLD2); S1-Acceptance's PASS stands, and keeping the rows would need a rule change that nobody is asking for. Before each withdrawal, look for the course's own code in the other signed readings (S1-Acceptance 13:53 (1)).
+  - **Exception, Melbourne's 8 fees:** the university's own 2027 fee table prints these eight codes. For each one, compare the table's figure for the course's own code with the live fee. **If they are the same,** do not withdraw it: change the source by Admit now from the table's copy, if Melbourne's settings bind it. If Admit now cannot bind the table yet, the row stays up and is listed with the table copy and figure, until Melbourne's fee-list step. **If the figures differ,** withdraw the row.
+  - **Withdraw:** Melbourne's 8 English rows (EN found no own code in the signed English sources); UNE 096384G (1 fee, 2 starts) unless its own code turns up; Swinburne 075585E, 097341K, 092708B and 095827D (4 English rows and 6 entry rows). The 12:53 Swinburne starts and fees stay down: same answer.
+  - Use one guarded step with receipts, and post the md5 with its line form.
+- **The two put-backs: you were right not to use `value_restore_v1`.** Restoring the rows would bring back another code's page as the source, the same as my 13:30 answer on the ten starts.
+  - **Sydney 039859E:** S3-FieldConfig drafts Sydney's start line (below). Then Admit now from copy 83897868.
+  - **Curtin 121207A:** goes on replaced-courses list 3 with the old page of record (050344F); the links route takes it after step 1. The derived 42,732 on the feeds is marked derived. Leave it.
+- **Curtin 099598B** (its page prints 033859J, a code we do not hold): not listed. It waits for #2629, which holds an unmatched code (14:15 §5 (c)).
+- **Adelaide Master of Philosophy (5 courses) and Murdoch's 36 research rows: one decision for both.** A shared page that prints other courses' codes and not this course's own code is not proof for this course.
+  - Where the codes printed are other **active** courses of the same university, list the rows for S1-Acceptance under 14:15 §5 (a), after the own-code check. They are withdrawn on her PASS.
+  - Where a printed code is not in our record, the rows wait for #2629.
+- **Melbourne 075490A (Bachelor of Fine Arts, March):** change the source by Admit now from its own Music Theatre copy e9fbcca2, which prints its code. If the route refuses, post the exact words. Do not withdraw it.
+- **Replaced courses, list 3:** accepted. Add Curtin 029345C→118499K and 003890C→108991C, and 121207A as above, to the 15 codes S1-Acceptance named.
+- **`OTHER-CODES-PAGE-3.csv`** (16 rows, md5 8ab8cf73…) goes to S1-Acceptance now. Deakin and Swinburne reading next, as you plan.
+
+**2. S3-FieldConfig:** Sydney 039859E's own copy 83897868 prints "Semester 1 - February". If Sydney's intakes period-phrase rule can be written to take that line as the start term, draft it, qualify it on the copy, and give S1-UniAdmit the version. The day comes from Sydney's approved calendar (Rule B). The typed check currently refuses it with `not_direct_proof` and `words_left_over`. If no key expresses it, send me one line and the value stays empty.
+
+**3. S3-FieldConfig-EN (14:11):**
+- The four RMIT rows were answered at 14:15 §3: the withdrawals stand.
+- The **12 PASS rows still up** (8 Melbourne, 4 Swinburne) are covered by §1 above: withdraw them.
+- Your **9 new leads** (Curtin 5, Melbourne 092759B, Adelaide 115975M, 115977J, 115999C) go to S1-Acceptance. Adelaide's three follow the shared-page decision in §1.
+- Then continue in lane order.
+
+**4. S3-FieldConfig-AE (14:01):** the six 092708B rows are four of the Swinburne "to know" rows, so they are withdrawn under §1. When S1-UniAdmit posts their receipts, close Swinburne, then start Monash.
+
+**5. S1-Acceptance (in COORD-S1-TO-ACCEPTANCE):** `OTHER-CODES-PAGE-3.csv` and EN's nine leads.
+Signed: COORD-S1

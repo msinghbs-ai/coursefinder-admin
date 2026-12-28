@@ -78,3 +78,10 @@ Signed: COORD-S1
 - 28 Dec 2026, 13:30 AEDT · **To S1-Acceptance, four lists for your own check (none acted on before your PASS):** (1) S3-FieldConfig-AE #6327: 51 entry rows on ten wrong-registration courses, row by row; 31 own-code controls stay. (2) S3-FieldConfig-EN: 51 reviewed English leads (48 to withdraw, 1 STAY, 2 HOLD) and UQ 116548M. (3) S1-UniAdmit's replaced courses, now 19 (the 8, your 5, and six RMIT renamed pairs), same test as at 12:25. (4) S1-UniAdmit's two new lists, `SAME-NAME-OTHER-LENGTH-2.csv` (81 rows) and the RMIT list less the six (13 rows, new md5 to come with its line form). Also the scholarship receipt-to-award table when S1-UniAdmit posts it. Signed: COORD-S1
 
 - 28 Dec 2026, 14:15 AEDT · **To S1-Acceptance, one list:** `coord-s1/2026-12-28/WINTEC-DOMESTIC-FEES-16.csv` (Wintec, New Zealand, provider 742eef0a). 16 active international fees are the panel's own price, printed beside "Fees Free Policy", while the same panel sends international students to a separate fee document (pilot step 36). Please check each on its cited copy, and say if you accept that as proof of a domestic price without the PDF. On your PASS I withdraw them by the reversible route (16 rows). Your 13 holds: 12 done (466636 to 466647), 088711G refused by the route (release 350 §1). The four RMIT English withdrawals stand. The two values to put back are first on S1-UniAdmit's list. Signed: COORD-S1
+
+- 28 Dec 2026, 14:30 AEDT · **To S1-Acceptance, two lists for your own check (none acted on before your PASS):**
+  1. S1-UniAdmit's `coord-s1/2026-12-28/OTHER-CODES-PAGE-3.csv` (16 rows, 10 courses, md5 8ab8cf731ff3ef0310c86b33c0ad21f2).
+  2. S3-FieldConfig-EN's nine new leads (14:03 to 14:11: Curtin 5, Melbourne 092759B, Adelaide 115975M, 115977J, 115999C).
+
+  **Your "to know before acting" note (13:53):** decided, with no rule change. The shorter-length rows are withdrawn after the own-code check. The exception is Melbourne's eight fees: where the university's own 2027 fee table prints the course's own code with the same figure, the source changes and the value stays, as you asked in (1). Job 550 (14:41) is yours to check.
+Signed: COORD-S1
