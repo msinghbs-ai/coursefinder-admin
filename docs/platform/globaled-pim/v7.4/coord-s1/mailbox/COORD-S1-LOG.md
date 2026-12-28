@@ -6162,3 +6162,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 01:53:12 AEDT · COORD-S1 mailbox run (scheduled 01:49; its entry is headed 01:55, the planned time). Records #6520 merged as 15ea4d7 at 01:52:42, read back against main: release 379 (the only one, after 378; no 380), the 01:55 acceptance line, the 01:55 log entry and one lesson, each present once; no conflict markers. 0 values written; no live queries; no on-demand window, setting, rule, run start or capture.
 Signed: COORD-S1
+
+- **29 Dec 2026, 02:05 AEDT · COORD-S1, Platform Admin chat, hourly report.** No field moved this hour. Release 380: entry requirements next (about 400 courses by sample), EntryGate rows (about 770) after it, links route down. **Corrections:** (1) the 134 "missing links" were not missing; (2) Victoria 103254K's starts are active rows that no feed shows, so the 00:05 and 21:10 lines calling them live were wrong; (3) 17 of the 692 descriptions are not descriptions. **Lesson:** "live" means shown on Website v3 and Zoho, never only an active row; read the consumer before telling the Platform Admin.
+Signed: COORD-S1

@@ -53,3 +53,5 @@ Signed: COORD-S1
 - **28 Dec 23:56 (COORD-S1, Platform Admin chat):** basics 5,189 (0), link 8,383 (0), 2027 fee 6,452 (-4, wrong values down), dated 2027 start 6,404 (-1), English 9,873 (0), entry 5,511 (0), description 6,129. **29 Dec 00:01: description 6,179 (+50);** 803 more pass the proofs.
 
 - **29 Dec 00:56, descriptions 01:10 (COORD-S1, Platform Admin chat):** basics 5,211 (+22), link 8,383 (0), 2027 fee 6,453 (+1), dated 2027 start 6,425 (+21, Curtin research), English 9,873 (0), entry 5,511 (0), **description 6,866 (61.7%), +687 since 00:01 and +737 since 28 Dec 22:56.**
+
+- **29 Dec 01:56 (COORD-S1, Platform Admin chat):** basics 5,211 (0), 2027 fee 6,453 (0), dated 2027 start 6,425 (0), English 9,873 (0), entry 5,511 (0), description 6,866 (0; 17 of them to come down). **Link: the `course_url` column says 8,383; counted as an active official link it is 8,844 (79.5%). Both are given from now on.** Entry gap 5,617: about 400 courses print their own entry rule on a page we hold (sampled).
