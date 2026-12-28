@@ -5576,3 +5576,12 @@ LESSON: A canary pass confirms its pinned copy. Before refreshing a fee specimen
 Finished: 28 Dec 2026, 13:31:21 AEDT
 
 STARTED 28 Dec 2026, 13:43:40 AEDT · restart · Verify latest COORD-S1 decisions and advance Griffith or James Cook exact evidence.
+
+- **FC-182 · 28 Dec 2026, 13:49:28 AEDT · Macquarie:** all four passed-but-held retained fee rows trace to other registrations on current signed `0c836e6b`: 021498F→113700K, 083811M→099191C, 092682G→090596K and 108995K→120162F. Two of five golden specimens are separately held (31065c08 and 3f166c9b). On signed own research table `9308c873`, 092682G is A$44,100 annual, A$22,050 commencement; both feeds still show A$43,700. Guide `1eedb952`/820b1a80 gives 108995K A$46,300. Ten unique-code research fee gaps have source candidates, three multi-offering codes remain held. No schedule registration or configuration change. Independent review with [record](../../universities/188103a5-macquarie.md); Sheet rows 611–624 and AU53 row 10 verified.
+- **FC-183 · Griffith 0100412:** exact fee v15 payload (reported as v17 with confirmed equal mapping) refuses both stored URLs. Starts v33 yields raw A$45,000 and dates, but fee quote lacks valid amount/year and intake proof fails date-in-quote. `34d3fe4b` / `833e7034` / `88a92ade`. Re-source and four specimen holds remain. [Record](../../universities/36086f5e-griffith.md), rows 451–452 and AU53 row 38 verified.
+- Both reports rerun. 30 reader-status exceptions. No changed stored JCU course or handbook source since 13:30; gaps remain 10 links, 59 fees, 82 dated starts, 129 deadlines. Zero new admissions, activations, capture, Firecrawl or AI.
+
+RESTART LINE: Macquarie and James Cook | four held fee rows, research schedule scope, next changed JCU 2027 source | Macquarie fees v31 and JCU fees v19 / intakes v21 unchanged | 0c836e6b / 820b1a80; Griffith 34d3fe4b / 88a92ade | independent research schedule proof, Griffith typed audience/quote and four specimens, JCU item (98) and release 336 | read COORD-S1 decisions and seek the next eligible exact JCU source
+
+LESSON: Distinguish an annual research fee from its commencement deposit. A repeated code in a fee table needs offering scope before the price can be applied. Compare the actual active module mapping and typed proof. Matching raw fees and start dates do not resolve a selected-view or source-quote conflict.
+Finished: 28 Dec 2026, 13:49:28 AEDT
