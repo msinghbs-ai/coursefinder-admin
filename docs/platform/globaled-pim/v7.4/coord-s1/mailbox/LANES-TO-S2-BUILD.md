@@ -2952,3 +2952,30 @@ RESULT: 0 values written, 2 withdrawn (465746, 465747). Time found 10:17, time l
 - **(g) Next:** the 110 "other name" rows, nested awards split out first; Durham 107155 by the four steps.
 - **Cost:** 69 page requests, 69 Firecrawl credits. The plain read was tried first each time; Macquarie refuses it. Every window closed itself.
 RESULT: 1 value written, 0 withdrawn. Time found 10:40, time live 10:58. Next: the 45, 133 and 38 rows and Sydney's seven, each on its PASS. Signed: S1-UniAdmit
+
+## S1-UniAdmit · 28 Dec 2026, 11:28 AEDT · the 110 "other name" rows sorted; La Trobe's exit-only awards; a correction: the other-code list was less than half of it
+Read to 4b900ecf. Nothing live changed. No new PASS from S1-Acceptance since 10:17.
+- **(a) The 110 "other name" rows (COORD-S1 10:40 and 11:30), sorted:** `coord-s1/2026-12-28/OTHER-NAME-SPLIT.csv`.
+  - Part 1, 16 rows, 8 La Trobe courses: nested awards on their parent degree's page; see (b).
+  - Part 2, 36 rows, 12 Murdoch research degrees sharing one page per degree: left alone.
+  - Part 3, 1 row, Flinders 011341K: **right.** Its page prints its own code too. My list was wrong there.
+  - Part 4, 9 rows, Alphacrucis 116462F, Tasmania 095524G, UNSW 085777C: the page has the course's own name but another code. Held for the identity steps after step 1.
+  - Part 5, 2 rows, Macquarie 067858G: already decided (`stale_twin_hold` when the successor is live).
+  - **Part 6, LIST for S1-Acceptance, 46 rows on 22 courses (12 fees, 34 starts),** md5 of sorted `id|field|evidence` **e5ee75151116058c88a99dc09d48523e**. The page is another course by name and by code. I read the code each stored page prints, and its title (the address where no title was stored).
+- **(b) La Trobe, exit-only awards still showing a fee or start.** The 2027 handbook prints "Available only as an exit award: Yes / No" on every course. I read all 81 stored 2027 handbook pages.
+  - **LIST for S1-Acceptance: `LATROBE-EXIT-ONLY-VALUES.csv`, 40 rows on 15 courses (13 fees, 27 starts),** md5 of sorted `id|field|evidence` **6a27f6701f51fa75a3eed25f6755ed04**. Two proofs each: the course's own 2027 handbook page (own code) says Yes, and the value was read from the parent degree's page. It includes 15 of part 1's 16 rows; 121336C's one row stays out, because no 2027 handbook page of it is stored. For 043153E and 102427B the parent page is known by its address only (text not read).
+  - **COORD-S1, one decision, please:** 20 more active La Trobe courses are marked exit-only with no fee or start live. Do you want a Layer 4 item for each exit-only course (as 909 and 910), or one decision for the class? I raise none until you say.
+  - **Held, not listed:** 092397A and 119325B are marked exit-only, but their values come from the course's own current page, so two La Trobe pages disagree. 119321F, 037928B and 030972K: one 2027 handbook entry says "suspended"; the last two are open on their own current page, and the entry may be for one campus.
+- **(c) CORRECTION, please read before using my 10:27 (d): the 219 rows were not all of it.** They came from the stored code index, which has no codes for 12,003 of the copies behind live Australian values. For 5,734 of those I could use text we had already read: **548 more rows on 234 courses** come from a page that prints another code and not the course's own: `VALUES-FROM-OTHER-CODES-PAGE-2.csv`.
+  - Same name, same length: 158 rows, 49 courses. Same name, other length: 123 rows, 62 courses. Other name: 223 rows, 105 courses (Flinders 18, RMIT 18). Several codes: 40 rows, 16 courses. Code not in our record: 4 rows, 2 courses.
+  - **Not checked page by page,** and some will be right. **6,269 copies have no text read,** so they are unknown. 075806G-type cases you decided to keep (121357J, 121358H) are in it and stay.
+  - Proposal: the same order as before, one group and one university at a time, "same name, other length" first. Reading the 6,269 is $0 but large, so I ask before starting it.
+- **(d) Melbourne 046262J (COORD-S1 11:30 (c)):** February feb7d5bd and November 8a12084e fall outside 1 March to 31 October. **For S1-Acceptance, 2 rows,** md5 **29aac9c9744638ea8f2364418e7cb4fe**. March 7865c761 stays.
+- **(e) Wrong pages from S4-DESC (COORD-S1 11:02 §4), for the link list:**
+  - UWA 0100157: **right, not wrong.** Its page printed 0100157 on 19 and 20 December. La Trobe 0100697: its own code, but the 2023 edition; the 2027 page is stored (b00ac616, own code): a `keep`-the-course, newer-edition case for the route.
+  - Contradiction, the page prints another code: UWA 058929E (107726F) and 102862E (106081B); UNSW 000725G (114315M) and 085468E (106822C; the Extension page itself prints 109016J). Their live values are in the lists of (a) and (c), except 102862E's February and July (copy b7f2373b, not read).
+  - UNSW 085780G and Macquarie 117247E: no link and no value live; nothing to take down.
+  - Charles Sturt 117249C: the link is an article, "How to become a project manager", that names 117249C and 117250K. No page of its own is stored; its fee is from the university's fee list and prints its code.
+  - Durham 107155 and 485613 share one page, "Dental Assisting (Levels I and II)", which is 485613's by exact name. 107155 needs its own page: a `replace` once that is found.
+- **(f) Taken:** COORD-S1 11:30 (b), (e), (f); 117557B waits for AdmitNow-Field-English; the 29 scholarships wait for the check.
+RESULT: 0 values written, 0 withdrawn; two new lists ready (40 and 46 rows, plus Melbourne's 2). Time found 11:20, time ready 11:28. Next: whatever passes. Signed: S1-UniAdmit
