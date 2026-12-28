@@ -5922,3 +5922,15 @@ LESSON: Keep the signed fee-period proof separate from whether the live writer c
 Finished: 29 Dec 2026, 00:55:18 AEDT
 
 STARTED 29 Dec 2026, 01:20:49 AEDT · restart · Reconcile recent admission receipts and check the next exact field configuration.
+
+### 29 Dec 2026, 01:28:07 AEDT · UNSW fee review · COORD-S1 00:55 and 01:15
+
+- Job `619ba924-1301-416a-82bb-728eaed62fd1`: 483 successful item reads, 480 no_match, 2 read (116979K and 119744E, both already have a 2027 fee) and 1 not_international_view. Job `03aacb4c-0185-4779-8faa-691455ebe2d6`: 11 signed reads on current v32; 0 of 10 bound gap copies produce a current fee; one alternate produces A$55,500 first-year for 110672M. D74 proof reason OFFICIAL_COURSE_BINDING_MISSING. The live plain-URL check passes printed_own_code; evidence `ea66fa91-f79f-4468-af13-c1f290a57a87` is the same copy in pending official_course_url review `cc656821-56fd-445d-885a-5f2ab037ee98`. This is the exact next decision; no new item or configuration was written.
+- Of 142 linked fee gaps, 122 are research Handbook, 12 other Handbook, 4 UNSW study, 3 other bound and 1 unbound. The 30-day own-code marketing lookup found three courses with current-build signed marketing reads and only the above positive. Review the existing HDR schedule f35ccc7d and FC-96 separately. No new broad UNSW run. [Ten signed page decisions](../../universities/22657140-unsw.md); UNSW 2027 row 1238 and AU53 I8:J8 verified.
+- UNSW intake request `8867ba71-0284-4f1e-b12e-5e04b1c72e24` settled: 431 read, 0 failed, 0 written, 9 unchanged, 182 NO_INTAKE_ROW. Canonical intake count 416 of 610; remaining 194. Curtin and Victoria wrappers remain open; their prior canonical gains remain recorded. Both mandatory SQL reports ran, 28 exceptions and 53 coverage rows. No new admission, binding or capture. #2629 and its new rule key remain unavailable in production.
+
+RESULT: UNSW 2027 fees: v32 read 0/10 bound copies and 1/1 alternate; job 03aacb4c-0185-4779-8faa-691455ebe2d6; 110672M A$55,500 first year held for existing Layer 4 binding; Admit now gain 0. UNSW intake request settled, 0 new dates.
+NEXT: COORD-S1 to resolve 110672M's existing link decision. Continue the HDR fee-schedule review and check #2629 for the ANU/SCU rules.
+RESTART LINE: UNSW Sydney | 2027 international fees | v32 active | 03aacb4c, prior 619ba924 | 110672M Layer 4 cc656821 and 122 research Handbook sources | read back the exact link decision before fee admission; keep HDR schedule and #2629 follow-ups separate
+LESSON: Verify fee edition and audience on the exact bound copy before changing the fee pattern. Count non-international refusals separately from parsed fees.
+Finished: 29 Dec 2026, 01:28:07 AEDT
