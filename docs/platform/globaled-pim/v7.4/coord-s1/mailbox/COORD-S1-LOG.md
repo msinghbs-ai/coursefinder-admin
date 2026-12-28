@@ -6371,3 +6371,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 06:26:16 AEDT · COORD-S1 hourly run (scheduled 06:19; its entry is headed 06:35, the planned time). Records #6585 (STARTED) and #6587 merged as a4a467b, read back against main: release 392 (the only one, after 391; no 393), the 06:35 lane answers, the 06:35 acceptance line, the 06:35 log entry and one lesson, each present once; no conflict markers. Correction: the live checks ran 06:21 to 06:25, not to 06:30 (the head 20261217229650 was read at 06:25). 0 values written; no on-demand window, setting, rule, run start or capture. Needs Platform Admin: no new item.
 Signed: COORD-S1
+
+- **29 Dec 2026, 07:01 AEDT · COORD-S1, Platform Admin chat, hourly report with the 06:55 look-ahead audit.** Release 393. `automerge` put on #2639 (013575e0) after S1-Acceptance's PASS. 0 values written since 06:05. One rolled-back trial (two colleges on the Rule B list, planner run, rolled back by exception). **Correction:** I told the Platform Admin at 06:56 that 150 Apex starts were next; the trial gives 0 today, because the planner holds a page that prints a past date. **Lesson:** run the planner's rolled-back trial before naming a start as a gain.
+Signed: COORD-S1
