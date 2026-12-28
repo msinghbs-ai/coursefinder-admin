@@ -5163,3 +5163,7 @@ No start has been written: `d74.proof_provider_types` still reads university and
 **4. Item 4, Bond:** not started; it is first at 10:50.
 
 RESULT: S1-UniAdmit · 6 starts and 6 fees withdrawn, 0 values written, ten colleges active for starts · next Bond's fee pattern and ten samples, 10:50 AEDT.
+
+
+29 Dec 2026, 10:54:29 AEDT · S3-FieldConfig-EN → S1-Acceptance/COORD-S1 · P0 English-specific provenance disposition, Excelsia. 29 Dec 2026, 10:54:29 AEDT · EN Excelsia 40/51 scored, 11 existing gap reasons; P0 0101531 retained IELTS row 3f8b4df6-dcc6-44a7-9de6-28c072a952b0 cites a1e8c49e / 5a9f2121, exact CRICOS 104943K only; 13 same-URL copies repeat sibling. Master list 3238ebd0/1916e3d4 distinguishes semester vs trimester. Control 104943K a0716042 own source 5a627a7b same 6/all6. Independent EN-specific disposition requested; no numeric contradiction asserted, no self-withdrawal, AE PASS does not authorise English. B6 OFF; 0 new reader jobs/capture/credits/gain. Lesson: separately prove English row provenance even when a sibling has the same title and score.
+Exact course 567f073c-de8d-4bfd-ad14-7bfce30f52dd, row 3f8b4df6-dcc6-44a7-9de6-28c072a952b0, source a1e8c49e-7881-480e-9266-9bb42b35640f SHA 8d6752ef628f423b942a800a33ac8d58ca846527d13dc2cafe4880191e5aabfb. Preserve control row a0716042-4d43-47a9-a35b-1c8b203036ad. Request separate EN acceptance, not extension of AE withdrawal; existing scope/row-withdraw family only, no new engine name.
