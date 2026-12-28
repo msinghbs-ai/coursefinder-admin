@@ -2968,3 +2968,5 @@ NEXT: Melbourne academic entry (408 broad gaps), changed exact keys only, subjec
 RESTART LINE: Sydney HANDED-ON | academic entry India/Nepal/global | C6 provider aer.sources draft 81 (base null) | dae50fad-9a46-4d37-89ab-f8a1a9ead72c 1/1 signed (source-only), be91ea17 | COORD/S1-Acceptance independent C6 signed candidate proof + B6/354/355; UWA v4 independent, do not wait | Melbourne next largest gap 408, changed exact keys only/source first unless newer COORD order; no replay.
 LESSON: Recognition of Nepal HSEC is not a numerical course requirement; preserve the separate guide and exact scopes, need independent draft proof.
 Finished: 28 Dec 2026, 18:54:00 AEDT
+
+STARTED 28 Dec 2026, 19:48:36 AEDT · restart · Refresh mandate and COORD decisions, check exact changed academic-entry scopes and continue highest-priority source-first university; India, Nepal and global separate.
