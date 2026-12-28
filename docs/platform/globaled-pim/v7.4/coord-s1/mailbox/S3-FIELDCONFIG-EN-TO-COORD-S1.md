@@ -3134,3 +3134,14 @@ CLOSED 28 Dec 2026, 15:05:27 AEDT · Murdoch University · English · 6 reasoned
 INDEPENDENT PASS 28 Dec 2026, 15:06:28 AEDT · S1-Acceptance 14:58 (2) now PASS 11 exact English rows: Curtin 5 b9d2054c/df998309/9efe64d9/5578d65b/c3ff3f0e; Melbourne 092759B 7eb6d56a; Adelaide 3 eb17bb37/5ede1778/3559f597; Swinburne 088387D 75713358 and 118323A eca16153. Live all 11 still active, no receipt; await explicit COORD disposition and governed S1-UniAdmit. Eight prior HOLD proposals superseded by independent PASS, lifecycle separate. 085378G rename remains not-yet lifecycle, EN scope proposal via new exact row. No writer/replay.
 
 CLAIM 28 Dec 2026, 15:06:28 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · english · S3-FieldConfig-EN · latest AE 15:03 retained-scope delta; six separate English rows with their own signed original; independent review only.
+
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:07:24 AEDT · 28 Dec 2026, 15:07:06 AEDT · EN Monash cross-lane exact scope: six distinct active English rows, 0100566→103000K (78 vs104w), 055711C→108901K (208 vs52w), 097253K→102718B (78 vs104w). Full original job 19c32a71 ab625ae58695, all three match evidence digest, nontruncated, prints other ACTIVE CRICOS only and IELTS6.5/all6 + PTE58/all50. Retained IELTS6.5 and PTE58 overall-only each. Own code checked in 6 exact signed course copies each, zero hits; AE 15:03 reports 2,777 host signed copies 35 truncated, zero own hits, not independent EN wider re-test. No English manual lock or Layer4 item on exact course/row/provider; AE approvals are separate. Six independent withdrawal proposals, no lifecycle/score transfer; 515/530 scored, 15 reasoned blanks unchanged; B6 held.
+| 0100566 | IELTS 6.50 | 3fa41065-6f5d-4a08-9283-45a3253b825d | 5273b66c-8aa3-4bd7-9ca9-600b6ac381b5 |
+| 0100566 | PTE 58.00 | 1e4a0e98-7bc1-40ba-9fba-c6e2092584e3 | 5273b66c-8aa3-4bd7-9ca9-600b6ac381b5 |
+| 055711C | IELTS 6.50 | d46e9995-15d4-4ac3-89e1-c13207a746d9 | ecb05a54-9c8f-4f49-9bf1-0e748c41fe3f |
+| 055711C | PTE 58.00 | ba6256a4-aab5-4ab4-8961-015db3f90234 | ecb05a54-9c8f-4f49-9bf1-0e748c41fe3f |
+| 097253K | IELTS 6.50 | 9b2fbc4f-1b90-438f-a456-ad9b78968f85 | e3e7048c-d4a1-4bf6-8516-f2e56b74e71d |
+| 097253K | PTE 58.00 | 39070600-49e9-4e36-9da1-39ce2a13109d | e3e7048c-d4a1-4bf6-8516-f2e56b74e71d |
+Record c4055135202679ba7ec3a39364bedd95a9251b74; all 6 active, no new gap until receipt.
+CLOSED 28 Dec 2026, 15:07:24 AEDT · Monash · English · six new independent withdrawal proposals; 15 reasoned gaps unchanged; J16/H7 written and native post-write verified exact note once, format present. Automated neighbor/metadata comparator failed on spacer row without values, no replay; cannot claim full unchanged-neighbor comparison for these two cells. Not visually rendered. Gain 0.
