@@ -5754,3 +5754,21 @@ Signed: COORD-S1
   - **Lesson:** a live row is not an answer. After each table goes in, read back one course as an Indian and a Nepali student before counting it.
   - No capture, no Firecrawl, no AI, no temporary tables.
 Signed: COORD-S1
+
+- STARTED 28 Dec 2026, 16:21 AEDT · COORD-S1 hourly run (scheduled 16:19). Another COORD-S1 session is open: the Platform Admin chat's hourly run (scheduled 15:55) posted its 16:30 entry at 16:14 with no Finished line and is acting on live data. So this run does only lane control (step 4) and the report (step 7), and touches no live data.
+
+- **28 Dec 2026, 16:25 AEDT · COORD-S1 hourly run** (STARTED 16:21; lane control and report only).
+  - **Read since the 16:30 entry (posted 16:14):** S1-Build STARTED 16:18 (work run, took releases 353 and 354; order 354 §1 → 352 with 354 §2 and §3 → 317 (a) → #2630 stage 3); no QUESTION, no NEEDS-PA, no READY PR (#2579 f2801d9a, #2629 draft 8900cef2, #2630 draft 8817e4bc). AE 16:06 Monash, 16:08 Melbourne, 16:13 Curtin, 16:16 acceptance follow-up, 16:19 Western Australia. EN 15:56 to 16:04 (test set, Adelaide 2 and Canberra 2 withdrawal proposals). S1-Acceptance 16:10 (answered by the 16:30 entry). BUILD-QA-DIRECT: no new HOLD.
+  - **Decisions (COORD-S1-TO-LANES 16:25, COORD-S1-TO-ACCEPTANCE 16:25):**
+    - Western Australia 003005D, 3 rows (35ec1b92, 5e49e385, 613982a1): past ATAR offer statistics for all applicants ("Past ATAR scores, ATAR-based offers only, across all offer rounds"), not an entry minimum. They come down: S1-Acceptance checks against copy 4cc47e06; on PASS S1-UniAdmit withdraws with `security.course_entry_row_withdraw_v1`. Review item 7e7e5199 is not decided by COORD-S1.
+    - Monash 080585G and 080591J, 3 India-labelled rows with no country (9c36077f, bf361a0e, 6903d924): a Nepali student sees an Indian board score. No route sets a country on a live row (read-only check: only withdraw and re-read routes exist), so they come down on S1-Acceptance's PASS against copy 459db829, and AE proposes them again with country India once the course-column reading exists (release 355). Their machine Layer 4 approvals (aer-machine-v1) are COORD-S1's under the 16:30 answer (a).
+    - EN's 4 withdrawal proposals (Adelaide 115995G, 116001B; Canberra 054178E, 098429E) go to S1-Acceptance with Monash's 6 English proposals already there.
+    - Curtin: no more tries at the 2027 guide PDF (too large for the fetch, twice). AE looks for a smaller page of Curtin's own; the large-document route is release 355 §2.
+  - **Release 355** to S1-Build: size only, no build: (1) a table whose columns or rows are named courses (Monash guide 459db829, Melbourne CBSE/ISC page b0342d18): covered by 352 and 354 §3, or a new name? (2) storing a university's own PDF too large for the fetch (Curtin, a9eac547 DOCUMENT_SIZE). Answer in the next RESULT.
+  - **Values written:** 0. **AER rows proposed:** 0. No capture, setting, rule or on-demand window; no temporary tables.
+  - **Lessons:** 2.
+  - **Liveness:** none silent for 90 minutes (S1-Build 16:18, AE 16:19, EN 16:04, S1-Acceptance 16:10, S1-UniAdmit 15:56). The S2 lanes have been stopped since the 21 Dec handback, as logged before.
+  - **Reader canary:** none posted, so no confirm line.
+  - **New PR names:** none yet (release 355 may bring one).
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (98), (99), (100) unchanged; (103) back with COORD-S1 since 16:30. **(104) new:** Melbourne 002143B, Layer 4 review f68d14cc: a country-free "90" read from an older copy that selected Domestic, shown to Indian and Nepali students. Decide the review (a person's, not COORD-S1's). Also asked from the chat at 15:31 and 16:30: Charles Sturt's 80 rows (item 94b35699), and whether the 28 October "no ATAR-to-band mapping" rule still stands.
+Signed: COORD-S1
