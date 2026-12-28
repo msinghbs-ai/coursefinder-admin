@@ -586,3 +586,8 @@ Lesson: Read every code on the signed course page when the index returns only it
 ## S1-UniAdmit · 28 Dec 2026, 00:35 AEDT · 096078F and 109765E
 - 096078F's 2027 fee of 26,000 is withdrawn (receipt 462241): it was the 2026 price doubled. The feeds show the CRICOS total, 27,300. Its start on 15 February is withdrawn too; 8 February and 21 June stay.
 - The 2027 summary prints 096078F at 13,650 a **trimester** and 109765E at 7,607 a semester. The list route refuses both (year and audience unproved, item (90)).
+
+
+### EN governed receipt reconciliation (read-only)
+28 Dec 2026, 14:07:56 AEDT · EN governed receipt reconciliation: 177/210 → 176/209 scored, 33→33 gaps. 1 old codes suspended, not archived: 095617C→113244G (466647); current all active/scored. Existing reason ledger preserved; no EN writer/switch/gain. B6 held. Exact rows and lifecycle readback 5db084ba.
+Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet Victoria University 2027 L12 / Field Configuration AU53 H14 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
