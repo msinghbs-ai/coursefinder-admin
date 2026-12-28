@@ -3751,3 +3751,5 @@ STARTED 29 Dec 2026, 08:54:01 AEDT · restart · English AU53, fresh mandates, i
 - 29 Dec 2026, 08:57:12 AEDT · CLAIM · UNSW Sydney · English · changed-evidence only / #2629 live identity route (no link or other-field mutation).
 
 CLOSED 29 Dec 2026, 08:59:14 AEDT · UNSW Sydney · English · 391/610, 219 exact prior gaps; six new binding timestamps, five already scored and one 0100683 no direct entry, existing signed fields 32fe76c9 all raw/typed English null. Record 1ace0660fa1908d9ef0debb7892e5e9efd344b30; Sheet L12/H8 [{"title":"UNSW 2027","value":true,"neighbours_and_metadata":true,"len":16445},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":15151}]. No new proof/draft/switch/admission/gain. Next Melbourne.
+
+CLAIM 29 Dec 2026, 08:59:36 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · English · changed signed cf047b87 evidence only.
