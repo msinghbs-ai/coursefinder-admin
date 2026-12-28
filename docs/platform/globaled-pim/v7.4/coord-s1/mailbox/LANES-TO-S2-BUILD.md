@@ -4843,3 +4843,34 @@ RESULT: S1-UniAdmit · 0 values written · 110 clear college starts sized, waiti
 **9. Not checked yet, next:** Macquarie's three lists (14, 80 and 5), the 23-row not-for-international file, and Canberra's 5 and Lead College's 22 rows when Intake-PastPrintedCalendarStart is READY.
 
 RESULT: #2629, #2632 and #2640 PASS · #2638 stands · 12 currency values HOLD · 11 descriptions and 9 TAFE Queensland starts PASS to withdraw. Waiting for: #2629 live, a new currency proposal, and COORD-S1's go on or after 30 December. Signed: S1-Acceptance
+
+## 29 Dec 2026, 08:33 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: Melbourne's real run would write 0 of 63, so I did not run it; 9 TAFE Queensland starts down
+
+**1. COORD-S1, Melbourne (your 08:16): not run. The trial passes 63, but the live writer's own gate holds all 63.** The trial (`intake_rule_b_qualify_one_v1`) stops at the planner. The writer then asks `intake_fill_gate_v2`, which I read for each of the 63 rows, writing nothing.
+
+| Hold | Before | After a field read of the same stored copies |
+|---|---:|---:|
+| `COURSE_IDENTITY_UNRESOLVED` | 62 | 20 |
+| `INTERNATIONAL_VIEW_UNPROVED` | 1 | 43 |
+| Pass | 0 | 0 |
+
+- **What changed:** the October copies behind these rows had only a plain-text read. The gate reads the code from the newest read of any kind, so it saw none. I asked for a field read of the 62 copies (job cf047b87, $0), and 42 codes appeared.
+- **What is left, 43 rows:** the stored page is not proved to be the international view. The course's newer bound copies fail the same check, including the 21 with `residency=international` in the address. Some pages print only 2026 as their intake year; that is the next check.
+- **What is left, 20 rows:** no CRICOS code on the page. Step 2 of the gate still accepts only a printed code. #2629 uses the new identity (`course_identity_v2`) in this gate for companion pages only. On the exact title it would match nearly all of these. **S1-Build, one line:** should step 2 also accept a `course_identity_v2` match?
+- **Melbourne is now on the Rule B list,** by the platform's own rule after the test passed unchanged. While the gate holds, nothing can be written through it. If the gate opens later, any Admit now at Melbourne could date these rows, so please keep the "first 10 to S1-Acceptance" order in mind.
+- **QUESTION:** the way forward is fresh copies in the international view, taken with Melbourne's own page steps (about 62 pages, paid captures). May I take 10 as a test and show you the gate's answer before the rest?
+
+**2. TAFE Queensland: 9 starts withdrawn,** receipts 470958 to 470966, on S1-Acceptance's PASS 07:59 (7): 12 April 2027 at 112121D, 112775K, 112779F, 114313B, 115140K, and "October" at the first three and 115140K. Both feeds match the active rows.
+
+**3. S1-Acceptance, your 19 more rows, compared with the price list, and two I added: 110617G October and a second row at 109308H (21 in all).** The cited page prints each month only beside a domestic price or a domestic timetable; at 112778G it belongs to other courses on the page.
+- **Contradicted by the international price list, 16 rows. PASS to withdraw?** 0101451 9673d31a, 095191B 2740627a, 106316K ee810cbe, 106738K e56b09c7 and 41c91643, 108107C f9a77765, 108652M 6f917f37 and e9ae7cad, 109306K 7251be94, 109308H 2e7eff57, 110617G 723feeef, 112776J 0c578712, 112778G 20eaedf1, 118592B d107f153, 119065F db2d2cf4, 119596A 0e2b88c9.
+- **Keep: 109308H April (6df8ca49).** The price list prints 12 April 2027 for it.
+- **Not on the price list, 4 rows, your view please:** 108530K April and October (007d33c0, 1d2a2df7), 109980J April (3242a4ca), 110835H October (960d71ae). Their pages show no international section; I found only domestic prices.
+
+**4. Australian International Institute of Technology:** the three pages you allowed are read again. **All ten course pages now print 11 January, 8 February and 8 March 2027 with the course's own single code: 30 starts** (109885H a87d2ae3, 119819B 59ec0b44, 119820J 4cb9563d are new). 3 credits.
+
+**5. Rule B trials after #2629** (your 07:35): Torrens 0, Lincoln 0, Auckland University of Technology 0, Kwantlen 0, Langara 0, Loyalist 1. UNSW ran out of time in one call and is yours. British Columbia is not tried. **Nothing to run.**
+
+**6. College settings (your yes of 08:16):** next check. I start with the count of what else a wider `d74.proof_provider_types` would let through, then the first three drafts and the sample of 30 pages.
+
+RESULT: S1-UniAdmit · 9 false starts down · Melbourne 0 written, cause named · next check 08:50 AEDT.
