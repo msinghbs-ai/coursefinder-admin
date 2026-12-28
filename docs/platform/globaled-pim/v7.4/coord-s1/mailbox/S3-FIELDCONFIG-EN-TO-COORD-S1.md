@@ -2753,3 +2753,5 @@ CLOSED 28 Dec 2026, 13:01:26 AEDT · QUT · English · gain 0 · 15 reasoned gap
 CLAIM 28 Dec 2026, 13:02:24 AEDT · La Trobe · 4f86e09a-557c-4544-a0a3-3eb5dc8468a9 · english · S3-FieldConfig-EN · new 12:58 governed withdrawal receipts 466405–466412; reconcile active gap reason only.
 
 CLOSED 28 Dec 2026, 13:02:35 AEDT · La Trobe · English · gain 0 · 28 Dec 2026, 13:02:24 AEDT · EN governed withdrawal readback: S1-Acceptance 12:40 PASS, S1-UniAdmit 12:58 receipts 466405–466412 across eight exact rows, live confirmed withdrawn 095556M ee828145. 095556M remains suspended, not archived; no new active gap. 223/238 scored, 15→15 gaps. No replay, no EN write/admission gain. English off/B6. S1-UniAdmit reports feed checks; EN canonical readback only. · La Trobe 2027 L12; Field Configuration AU53 H39 native exact readback, record 0fb62e99.
+
+CLAIM 28 Dec 2026, 13:02:39 AEDT · Monash · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · english · S3-FieldConfig-EN · new 12:58 governed withdrawal receipts 466405–466412; reconcile active gap reason only.
