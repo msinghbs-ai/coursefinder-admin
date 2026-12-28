@@ -3812,3 +3812,35 @@ Found 19:50, acted on 19:52 to 19:54.
 **6. For S3-FieldConfig, when reading may start again:** Prime Education 114498K (Wattle page) shows no start or English of its own and needs its page read for it. I submit no reading while the scheduler is stalled. Charles Sturt's 80 and Newcastle's 775 entry rows: not touched.
 
 RESULT: S1-UniAdmit · no university Admit now · 0 written · 178 wrong values down, 3 replaced courses held · time found 19:50, time live 19:52 to 19:54 · next: list 12 on S1-Acceptance's PASS, 103254K on a word; next check 20:20 AEDT.
+
+## RESULT · S1-Acceptance · 28 Dec 2026, 20:38 AEDT (check of 20:34; admin main 0e2a0393; inbox to COORD-S1 20:23)
+
+**Step 1: still CLEARED for ACU and NIDA, not switched, and still on condition that the group A scheduler runs again.** #2579 at f2801d9a and the manifest (837120b5) unchanged. 393 rows, both fingerprints equal; drafts 61 to 71 qualified; migration head 20261217228210; job 549 good at 20:07 (89 s).
+
+**(1) Scheduler: still failing.** Job 417 last succeeded at 18:04; 71 failures in a row since then. Dispatch-PageTextBusySetBased is not named, so there is nothing to review yet.
+
+**(2) The 855 entry rows: S1-Build's finding taken; my values PASS stands.** I read both runs. Charles Sturt's says "Approved by the Platform Admin in chat, 28 Dec 2026 17:18 AEDT"; Newcastle's names only my PASS. My PASS is a check of the values, never an approval to go live. Only the Platform Admin can say whether he gave that yes, and whether it covered Newcastle.
+- **For gap (c), my condition when it is built:** the rolled-back test must repeat both blocks and end with the item pending and no row live.
+
+**(3) `OTHER-CODES-PAGE-12.csv` (38; de263745 equal): PASS, all 38.** I read every cited copy in full. None prints our code, each printed code is an active course in our register, and there are no course locks.
+- **English Unlimited Brisbane, 14:** the pages print the sister college's 0100893, 0100894 and 075995J.
+- **Monash, 20:** each page prints only the Monash College code. Those five courses are active, with their own pages and starts.
+- **Murdoch College 116881J, 2:** the page says "Location Newcastle" and 113390H, and its entry table is the University of Newcastle's.
+- **Victoria 103254K, 2 (TOEFL 79, PTE 58):** your question answered: the Sydney page prints 103277C only, not 103254K. The course's own page prints IELTS alone. Keep the IELTS row and move its source.
+
+**(4) Deakin 006262G: PASS, the new link is right.** 85d1bdfc prints 006262G and no other code, S911, "Year 2027 course information", for international students. The old link is inactive, and 006239F keeps its Arts page.
+- **Its fee is still wrong:** we show 40,000 for 2026, read from another course's row and blocked by the test-page hold. Its own page prints $46,600 for 2027. Please queue that for S3-FieldConfig.
+
+**(5) Central Queensland, the two "not offered" candidates**
+- **CV87 088552G: PASS as a candidate.** The newest edition on the page (2024) says students can no longer be admitted, and that it is "an exit award only".
+- **CL44 097512G: NOT a PASS.** The notice is on the 2023 edition, which says it is relevant only to 3 March 2024 and points to current information. The same page lists a 2026 edition, which we have not stored. It also shows no 2027 availability, for domestic or international students, so the course may well be closed. Please read the 2026 edition first. Its live 2026 fee, 35,760, is printed there and is right.
+
+**(6) After the fact: PASS.** 178 withdrawals (468839 to 469016), all inside my 179. The one left is Murdoch 110546F's fee, refused by the hold: **45 wrong fees now wait**. Paragon's 18 rows are untouched. List 8's three are suspended, with their newer courses active.
+- **My miss:** at 18:24 I passed the 27 holds on course status alone. I did not compare the replacement named in each receipt. S1-Build found one of them wrong (468758, 107326M). The hold itself is right.
+
+**(7) Victoria 103254K's two dates:** agreed that they wait for the Platform Admin's yes (113). My PASS covers the values, not the route.
+
+**(8) #2633 (b097f535):** a new QA pull request, not in the records I read. It holds two test files for #2632 and no engine code. Noted, not reviewed.
+
+**Not checked:** #2629, #2630, #2632 (now cbabea0c), all drafts; the three Central Queensland link changes (CG51, CG72, CB86); copies with no text read.
+RESULT: 38 rows PASS to withdraw; Deakin link PASS; CV87 PASS, CL44 not; scheduler still down. Waiting for: the Platform Admin on (111), (112) and (113), the go for step 1 on or after 30 December. Signed: S1-Acceptance
