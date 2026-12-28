@@ -606,3 +606,14 @@ Checked all 19 active international courses flagged by `FIELD-COVERAGE-ALL.sql` 
 CC21 handbook public structure identifies Bachelor of Teaching as an exit award of its Education courses. It does not print 111896J. Both feeds are blank for 111896J, and no stored signed CC21 copy was found. Preserve identity/lifecycle review and use the exit-only wording as a lead. The other six nursing/diploma test-case link decisions remain as recorded. CQU's CL91 binder still returns `code_on_several_course_pages`, and `cqu_intl_2027_guide` still has no printed-period or amount-header proof. Keep the exact 102338C fee preview for release 287. [CQU handbook CC31](https://handbook.cqu.edu.au/he/courses/view/CC31/HT1/2027) · [CQU handbook CC21 structure](https://handbook.cqu.edu.au/he/courses/structure?productVersionId=97)
 
 106 courses, 19 null catalogue URLs, 106 fee gaps and 31 intake gaps. No new read job, capture, course change or admission receipt.
+
+### 28 Dec 2026, 18:00:30 AEDT · Four CQU missing-link dispositions
+
+| CRICOS | Existing internal page | First-party candidate and why it remains held |
+|---|---|---|
+| 075465B | CC02 Engineering, bound without a signed copy | CL06 shows aviation, but signed `bfad2bb5` / `e369bb29` omits 075465B. CB83 application page has generic international application wording and omits the registration. Preserve the engineering mismatch for guarded rebind once an exact own source is found. |
+| 102184E | CL88 parent, marked mismatch | The [CL89 course structure](https://handbook.cqu.edu.au/he/courses/structure?productVersionId=15168) explicitly names an exit-only award. Dated stored copy `380e072a` / `b5fc57bb` does not prove 102184E. Registry/applicability review. |
+| 103523E | MEDS20009 unit page, marked mismatch | The [CH86 course structure](https://handbook.cqu.edu.au/he/courses/structure/CH86/2171/) proves a course title, and signed own handbook `7a94c4f1` / `e369bb29` omits 103523E. No exact international scope. |
+| 105924E | CL21, marked mismatch | [CM35 handbook](https://handbook.cqu.edu.au/he/courses/view/CM35) prints 105924E. Signed copies `e2cba079` / `b5fc57bb` and `ed42b142` / `e369bb29` show 2026 editions and no international availabilities in the rendered listings. Refind correctly returns ambiguous between the two matching copies. The current public CM35 handbook displays a 2024 international fee and lacks a proved 2027 international placement. Retain the blank official link for the 2027 workflow. |
+
+Source hashes match all five reviewed signed copies. All four remain blank in Website v3 and Zoho v3. No canonical link action, capture or new reader job.
