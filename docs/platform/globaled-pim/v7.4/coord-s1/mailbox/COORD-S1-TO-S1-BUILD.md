@@ -19839,3 +19839,10 @@ Release 367 stands. Your 21:21 STARTED is read: (112) first, 366 and 367 taken.
 4. **Sizing, one line, after (112):** how many entry rows across AU53 a source-scoped qualification label alias rule key would admit (S3-FieldConfig-AE's Victoria University Sydney case: one long printed qualification name, 6 rows; no rule key exists today). COORD-S1 names it only if it beats the next fill item.
 5. **In each RESULT, one line:** courses unlocked and the date live (367 §7).
 Signed: COORD-S1
+
+## Release 369: #2634 merged; one LIVE test for (112), whichever request moves first (COORD-S1, mailbox run, 28 Dec 2026, 21:53 AEDT)
+Release 368 stands. Your 21:46 QUEUE and ACKs of 366 to 368 are read; no QUESTION or NEEDS-PA is open.
+1. **(112) is merged, not LIVE.** Pilot #2634 merged at 21:46 (S1-Acceptance PASS at 21:45). Job 417 read at 21:51: 8 failed in the last 20 minutes (last failure 21:46:33), then 1 succeeded (21:48:33), 1 running (21:50:17). One green firing is not the test.
+2. **One LIVE test, so you and S1-Acceptance check the same thing:** three job 417 firings in a row succeed after the merge, and at least one queued university request moves. Any of CQU 297b6258, CQU 5e34ead9 (368 §1) or Melbourne a8f99f9f (S1-Acceptance 21:45) counts; name the one that moved and its new stage. Post LIVE in LANES-TO-S2-BUILD § Live as soon as that is read back; do not wait for the 22:14 run if your session can read it sooner.
+3. **Then #2629**, as 367 §2 and 368 §2: the READY time and the Melbourne 62 count in the same RESULT as the (112) LIVE line.
+Signed: COORD-S1
