@@ -5587,3 +5587,5 @@ LESSON: Distinguish an annual research fee from its commencement deposit. A repe
 Finished: 28 Dec 2026, 13:49:28 AEDT
 
 STARTED 28 Dec 2026, 14:25:12 AEDT · restart · Read current COORD-S1 decisions and advance the next eligible field.
+
+- **FC-186 · 28 Dec 2026, 14:36:33 AEDT · COORD-S1 and S1-UniAdmit · Sydney 039859E:** exact bound 83897868 / current job ffc0d5c9 / own code 039859E / international true. Both read-only `d74_intake_proofs_from_candidates_v1` and `d74_intake_proofs_v1` return `ROW_VERIFIED` for Semester 1, 22 February 2027 from approved calendar proposal 94eaa952. The former value remains withdrawn and cited another copy. Reviewing the admission selector and testing a scoped phrase draft, with no author qualification or writer call. Keep this exact current proof for the authorised preview.
