@@ -3268,3 +3268,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 28 Dec 2026, 18:49:18 AEDT · restart · English AU53: fresh mandates, COORD decisions, current source/reader tests and governed receipt reconciliation.
+
+CLAIM 28 Dec 2026, 18:50:27 AEDT · Griffith University · 36086f5e-9fe0-4878-aa40-1897a7d8cb24 · English only · COORD 18:27 South Asia/India prospectus, stored sources first, one capture at most; changed exact keys only.
