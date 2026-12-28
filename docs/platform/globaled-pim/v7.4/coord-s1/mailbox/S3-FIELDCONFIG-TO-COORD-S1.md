@@ -5907,3 +5907,5 @@ NEXT: Reconcile the three open request wrappers. Prepare a variant-specific Deak
 RESTART LINE: Curtin / UNSW / Victoria Sydney-Brisbane | intakes / fees receipts | v46 / v28 / v25 active | ef0790f9 / 8867ba71 / 0c4d6565 | canonical 40 + 1, request wrappers still read | reconcile without replay, then Deakin 089916J variant fee and #2629-gated ANU/SCU
 LESSON: Check every qualification sample verdict and trace canonical rows to the writer even when the request wrapper still shows read.
 Finished: 29 Dec 2026, 00:45:23 AEDT
+
+STARTED 29 Dec 2026, 00:47:04 AEDT · restart · Verify live reader decisions and receipt state, then advance the latest COORD-S1 assignment.
