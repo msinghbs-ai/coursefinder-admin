@@ -498,3 +498,7 @@ Signed: COORD-S1
 "Im still not seen any breakthrough data gap coverage or acceptance coverages, you 1 course by one course or one aer or by scholarship is concerning me. That is exactly you do, schedule couple of days ahead cutover and promise to deliver and when we getting close either you slow down, total or accounts for mistake. Reason I hve given you chats and mandates and other files to assess so dont forget where to pick up and deliver."
 - **COORD-S1's decisions on it:** every hourly report starts with the AU53 scoreboard; bulk work by university and field comes before single courses and clean-up; #2629 moves ahead of all other drafts after (112) and is not tied to step 1 (release 367).
 Signed: COORD-S1
+
+## COORD-S1, 28 Dec 2026, 22:05 AEDT: one engine name under item 2, one item moved forward
+**FeeSchedule-NamedTableAndColumn** approved (general engine fix, no screen, frozen API, deletion, privacy or security change). **AdmitNow-Field-Description** (approved 20 December) moved ahead of step 1. Release 370.
+Signed: COORD-S1

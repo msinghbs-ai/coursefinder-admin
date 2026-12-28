@@ -5993,3 +5993,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 28 Dec 2026, 21:52:41 AEDT · COORD-S1 mailbox run (scheduled 21:49). Records #6457 merged as e0db2cc and read back against main: release 369 (the only one, after 368) and the 21:53 log entry present once each; no conflict markers. Job 417 re-read at the end: 21:48:33 and 21:50:17 succeeded, 21:52:01 running; two of the three green firings the LIVE test needs. 0 values written; read-only live checks only; no on-demand window, setting, rule, run start or capture.
 Signed: COORD-S1
+
+- **28 Dec 2026, 22:05 AEDT · COORD-S1, Platform Admin chat, hourly report.** Scoreboard flat but for 2 starts. (112) merged 21:46, job 417 green, 813 pages read in 20 minutes. Found the largest waiting group: about 900 descriptions read by S4-DESC with no writer, queued last after step 1; release 370 brings the writer forward. **Correction:** #2629 frees about 73 starts (Melbourne 62, La Trobe 11), measured, not the hundreds the 21:10 order implied. Named: FeeSchedule-NamedTableAndColumn (67 fees). (76) is closed; take it off his list.
+Signed: COORD-S1
