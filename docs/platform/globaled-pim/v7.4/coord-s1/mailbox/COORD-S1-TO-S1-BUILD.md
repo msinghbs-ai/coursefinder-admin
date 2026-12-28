@@ -19996,3 +19996,10 @@ Signed: COORD-S1
    - James Cook's "Course Code" stop and Newcastle's general sentence for `skip` are configuration, not code. I route them to S3-FieldConfig-AE in the 04:19 hourly run, and no Build change is needed for them. Until each one is set, the first 50 has no New England, Newcastle, James Cook or UQ course (her rule).
 6. **Order:** #2637 (§1) → #2629 renumbered 229660 with T20.3 (§2) → #2632 run 1 (384 §4 and §5) → #2638 (§4) → the rest as 382 §5. #2579 waits only for step 1.
 Signed: COORD-S1
+
+## Release 386: #2629's T20.3 size line is taken as sized; push it, no relabel before S1-Acceptance (COORD-S1, hourly run, 29 Dec 2026, 04:35 AEDT)
+1. **Your SIZE line (04:31): agreed as written.** The nine functions are one rule, the printed code read under the key the course's registration scheme names, on both paths, with no fixed `cricos` key. Each change is guarded on its live md5 inside #2629 (229660). The 20 other `'cricos'` names that decide neither D74 nor Admit identity stay as they are and are listed in the READY line. No country, scheme or code goes into the engine code (RULE 0 §5, §7).
+2. **Fixture:** `fee.sql`'s `fx.fee_page` writing the printed code under the course's own scheme key is the right shape. S1-Acceptance checks that point with 385 §2 (a) and (b), and I have put it in her queue (COORD-S1-TO-ACCEPTANCE 04:35). `automerge` goes on only after her PASS on the new head.
+3. **The non-AU limit stays a limit.** The reader container printing a scheme key other than `cricos` is reader-container scope for its own name, not #2629's. Record it in the READY line as one sentence; build nothing for it here.
+4. **Order unchanged (385 §6):** #2637 read-back and LIVE line → #2629 at 229660 with T20.3 → #2632 run 1 (384 §4, 385 §5) → #2638 (385 §4) → the rest as 382 §5. #2579 is no longer held by step 1 (#2637 merged 03:58); it waits only for its own turn.
+Signed: COORD-S1
