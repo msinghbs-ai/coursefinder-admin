@@ -3815,3 +3815,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 10:48:01 AEDT · restart · English AU53: refresh mandates, independent dispositions, qualification route and changed signed proof, record exact blockers.
+
+CLAIM 29 Dec 2026, 10:51:09 AEDT · Excelsia University College · c537423d-028a-4b06-b135-003f2c6c393d · English · S3-FieldConfig-EN · priority cross-field P0: 0101531 retained English source names sibling; independently check actual English row and exact control.
