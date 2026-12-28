@@ -3465,3 +3465,6 @@ STARTED 29 Dec 2026, 01:52:51 AEDT · restart · English-only: fresh mandates, l
 - CLOSED · 29 Dec 2026, 01:59:04 AEDT · Australian National University · English only · 360/377→360/377; 17 gaps with reasons, no eligible draft/qualification/switch, 0 new tests/credits/writes/gain; Sheet L12/H22 read back. Next La Trobe.
 
 - CLAIM 29 Dec 2026, 01:59:21 AEDT · La Trobe University · 4f86e09a-557c-4544-a0a3-3eb5dc8468a9 · English · S3-FieldConfig-EN · 221/238, 17 gaps, read both university Sheet tabs/AU53 row 39; exact held-key delta only.
+
+- BLOCKER · 29 Dec 2026, 02:00:22 AEDT · La Trobe University · English · 17 exact reasons ce3e17ac39b8a0c9b1ff6150ac963e187312f059 · current da388496 all false international view/null score; 0101682 explicitly partner-only Sheffield Hallam one-year prior study (644d9870/53b9433e), not generic Band A. Other 16 prior exact holds retained incl 069741D combined/standalone HOLD. Layer 4/main lane and COORD/B6 · course-group proof + independent route required.
+- CLOSED · 29 Dec 2026, 02:00:22 AEDT · La Trobe University · English only · 221/238→221/238; 17 reasons, no new draft/test/activation/writer/gain; Sheet L12/H39 readback, no credits or capture. Next Alphacrucis.
