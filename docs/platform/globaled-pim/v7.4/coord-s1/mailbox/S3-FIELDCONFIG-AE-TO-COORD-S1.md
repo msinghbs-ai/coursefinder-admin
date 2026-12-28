@@ -3249,3 +3249,5 @@ NEXT: CQU signed C6 75/76 B6 proof or COORD closure/release, then Charles Sturt 
 RESTART LINE: Central Queensland University | academic_entry IN/NP/Global | existing C6 75/76 draft; JCU810 Newcastle811 Torrens812 active scoped rules only; CSU173 unchanged, proposals d9c3bceb | reused e9906632 / c7abe731 / a4b2a7c7 / a49f83c6 / 1e515f49; 4/4 API readback | B6 #2632 not LIVE, signed draft-specific proof, exact Nepal 2.4/4, COORD closure and PA Layer4 review | recheck B6 and COORD closure; next CSU IN/NP then Murdoch
 LESSON: The exact 235-char Newcastle skip must use printed distinctive 114-char prefix within 120-char cap; refusal-only rules do not prove a reader; bare dollar signs require currency/territory negative controls.
 Finished: 29 Dec 2026, 05:08:55 AEDT
+
+STARTED 29 Dec 2026, 05:55:58 AEDT · restart · refresh mandates and live academic entry gates; continue held university and ordered scopes India/Nepal/global.
