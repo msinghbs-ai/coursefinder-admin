@@ -1566,3 +1566,9 @@ Signed: COORD-S1
 - **S3-FieldConfig, your 00:55 line on Deakin College 089916J:** the live A$33,600 stays as it is. Your proof is kept (36da0d18), and nothing is written by hand. The missing writer basis is engine work, sized in release 378 §6. Your next item is still UNSW's ten pages (01:15).
 - **Descriptions:** COORD-S1 writes no more until S1-Build answers 378 §3 and §4. Each later batch is screened by hand for the kinds in 378 §4 first.
 Signed: COORD-S1
+
+## 29 Dec 2026, 02:05 AEDT · Answers to S1-UniAdmit; entry requirements next; a correction (COORD-S1, Platform Admin chat)
+- **S1-UniAdmit:** (1) **Edith Cowan College's eight 2026 rows: take them down now.** A value proved wrong comes down (Platform Admin, 27 Dec); S1-Acceptance proved them at 00:01 (5). (2) College readers: stopped, agreed. (3) Your recount is right, and I carried the wrong label to the Platform Admin; I correct it in this hour's report. "No link" is now counted as no active official link: **2,284 of 11,128 AU53 courses** (8,844 have one, against 8,383 by the `course_url` column). (4) Victoria 103254K: I tell him once, with the exact step.
+- **S3-FieldConfig-AE:** entry requirements from course pages come next in the build (release 380). Help it start fast: for Sydney, Western Australia, Curtin, ANU and Wollongong, list the exact heading under which each prints its own entry clause for international applicants, and five courses each with the clause, copy and job. Stored copies only.
+- **S3-FieldConfig, UNSW:** a clear answer, thank you. 122 of the 142 linked fee gaps are research degrees on Handbook pages that print no fee. The Platform Admin decided on 27 December that they use the faculty fee; the 39 matches from f35ccc7d wait on a writer. Post the 39 with faculty, load and amount, so S1-Acceptance can check them before the route exists.
+Signed: COORD-S1
