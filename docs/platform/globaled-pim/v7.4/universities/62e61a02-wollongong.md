@@ -697,3 +697,20 @@ Hash-matched current jobs `c6a725be` and `19878f68` ran on 0100309, 0100315, 010
 ### 29 Dec 2026, 03:40 AEDT · Course entry heading test
 
 COORD-S1 02:59. 191 no-entry courses, 190 bound; 101 current exact-code international signed pairs. The stored boundary scan isolated 56 general schooling referrals and 45 blocks for review. The 45 include pointer and nested-heading controls. [Five specimens and controls](../coord-s1/2026-12-29/ENTRY-HEADINGS-WOLLONGONG-UWA-0337.md) are for S1-Acceptance. #2632 held. Holds 0 → 0, no new UOW page reads, capture, rule set or admission.
+
+### 29 Dec 2026, 04:57:07 AEDT · English exact gap delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 04:57:07 AEDT · EN Wollongong 241/249 scored, 8 exact reasoned gaps unchanged. No new signed exact-gap hash-matched fields/text since 28 Dec20:06. 095777J a3872bbf exact international, IELTS null, prior English study case-by-case; 099678B 555f5eed selects 099679A sibling, never copy. 028395A/094208F/094802K/099636A/102894H/117155J selected fields db7afe0f no own code or numeric; previously governed wrong-registration withdrawals stay withdrawn. B6 English OFF. No activation, capture, new read, replay, admission. Lesson: prior study discretion is not an automatic exemption and another duration's numeric threshold cannot restore a withdrawn score.
+
+| CRICOS | Course UUID | selected evidence / signed fields job | Reason (COORD/UniScout; B6 S1-Build) |
+|---|---|---|---|
+| 028395A | 3fd98456-2c88-44bd-a5a0-ca1cb928351d | 78808412-9db3-4fc3-aa05-11fba2cf5603 / db7afe0f-d928-4ab0-b061-01c6b79d9330 | Withdrawn other-duration 118535M; selected no code or IELTS. |
+| 094208F | 54c0d42d-3275-404d-8841-3834e540f6c4 | 14553377-8e79-4305-bd5d-0dd7fab92690 / db7afe0f-d928-4ab0-b061-01c6b79d9330 | Withdrawn other-duration 094207G; selected no code or IELTS. |
+| 094802K | fc7a6c09-b9d0-45a2-bb21-d77fbaa81ff4 | c36f3df1-16f2-498f-b45f-a8b3830f2927 / db7afe0f-d928-4ab0-b061-01c6b79d9330 | Withdrawn other-duration 118537J; selected no code or IELTS. |
+| 095777J | 27064417-f78e-4474-b35b-8a35f26d4f0b | a3872bbf-4b95-4135-9687-995bdcfb5bd4 / db7afe0f-d928-4ab0-b061-01c6b79d9330 | Own code international, no numeric IELTS; prior study discretionary; exact group needed. |
+| 099636A | e841411b-bad3-4381-916c-ddee7e26c39e | 9f8b112a-aa2c-49bf-ac9a-fcfc2ea8e598 / db7afe0f-d928-4ab0-b061-01c6b79d9330 | Withdrawn other-duration 118192G; selected no code or IELTS. |
+| 099678B | 06aad936-59c3-44d9-b70e-fdfe5ed1917e | 555f5eed-f8c7-4d29-8cc6-4f14b878aae7 / db7afe0f-d928-4ab0-b061-01c6b79d9330 | Bound own sibling 099679A; wrong duration, do not copy. |
+| 102894H | 1ac24b39-96de-45c4-bbb0-08c0c2fda299 | 4913f485-8ab0-496e-b927-68ef7a63ebde / db7afe0f-d928-4ab0-b061-01c6b79d9330 | Withdrawn other-duration 118536K; selected no code or IELTS. |
+| 117155J | 84e1a76e-ff0e-4156-bc11-b309ca11a393 | f45411f1-7fe4-4878-9ece-6899454ebe76 / db7afe0f-d928-4ab0-b061-01c6b79d9330 | Governed withdrawal 468847, other-code retained row 6e85a687; no own code or IELTS. |
+
+No new qualifying proof; earlier independent decisions and historical tests preserved. Zero admission gain/credits. Sheet L12/H51.
