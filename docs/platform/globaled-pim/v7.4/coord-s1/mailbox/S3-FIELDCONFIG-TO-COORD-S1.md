@@ -6121,3 +6121,15 @@ LESSON: A bound UTS page can still be an enquiry form. Check the captured page r
 Finished: 29 Dec 2026, 05:52:13 AEDT
 
 STARTED 29 Dec 2026, 06:25:28 AEDT · restart · Verify the latest release gates and continue the current university’s evidence work.
+
+### 29 Dec 2026, 06:31:11 AEDT · UTS exact gap reasons · S3-FieldConfig
+
+- READER-STATUS 28 exceptions; FIELD-COVERAGE-ALL 53 universities. UTS fees v34 older build, intakes v39 current. Reconciled 119 course UUIDs against 119 description, 62 delivery and 61 blank-link gaps. There were no verified descriptions for writing. Campus 088932F has an active register row but no course-campus link or exact current stored page in the CRICOS page index. University record 619b7625 and lessons d4f8dc1f.
+- 06:35 COORD-S1: 098058E, 098063G and 112843C on the delegated link clear list (392 §2(a)). No change to their published rows yet. Provider-scoped refusal pattern still absent and awaits S1-Acceptance PASS. Updated and verified 119 exact register course rows, five summary cells and the targeted follow-up on the decision. UTS entry tab read.
+- Pilot #2639 is open and the absence key is still absent on live. ANU and Southern Cross staged patterns rechecked: 1/1 own copy, 0/5 ordinary-code controls each on matching signed hashes. Keep both staged until live registration, then set and read back before #2629. No fresh container reads, captures, AI, activations or admissions.
+
+RESULT: UTS, links, delivery and descriptions: reconciled 242 gaps on 119 exact course rows. Verified register updates. COORD-S1 placed three wrong published links on the delegated clear list. Admit now gain 0.
+NEXT: Check Pilot #2639 deployment and S1-Acceptance’s verdict on the UTS refusal pattern.
+RESTART LINE: UTS | official links, delivery and descriptions | UTS info-pack rule preview only | 4fa4bbb0, d52819e0 | S1-Acceptance PASS; delegated clear route; #2639 not live | set and read back the ANU and Southern Cross rules when the key is registered, then act on the UTS rule if independently passed
+LESSON: Join the gap report to the register by both CRICOS and course UUID. Keep the canonical blank count separate from the review of wrong URLs that are still populated.
+Finished: 29 Dec 2026, 06:31:11 AEDT
