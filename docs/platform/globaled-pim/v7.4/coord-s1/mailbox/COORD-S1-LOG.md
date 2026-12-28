@@ -5825,3 +5825,30 @@ Signed: COORD-S1
 
 - STARTED 28 Dec 2026, 18:21 AEDT · COORD-S1 hourly run (scheduled 18:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 17:49 mailbox run Finished 17:52:45; the Platform Admin chat's last entry (17:15, run scheduled 16:55) merged at 17:06, 75 minutes ago. Full run; live data only through read-only checks unless a route can write for the current university.
 Signed: COORD-S1
+
+- **28 Dec 2026, 18:27 AEDT · COORD-S1 hourly run** (STARTED 18:21, records #6406 and this PR; full run, no other COORD-S1 run open).
+  - **Read since the 17:51 entry:** S1-Build mailbox 17:45 (release 358 QUEUE and ACK, no new P0) and STARTED 18:16 (work run, 358 §2 and §4 first). No QUESTION, no NEEDS-PA, no READY PR, no canary. S1-UniAdmit 17:54 (27 replaced courses held, receipts 468740 to 468766; 112780B question; lists `OTHER-CODES-PAGE-10.csv` and `REPLACED-COURSES-9.csv`) and 18:22 (106129B host question; no PASS since 17:15). S3-FieldConfig 17:55 (Murdoch 5 of 5, v34 held) and 18:00 (CQU links classified, coverage unchanged). EN 17:57 to 18:08: Charles Sturt, James Cook, Edith Cowan and UniSQ CLOSED with reasons; 107739A re-slice 4f036700; UniSQ 111905B pair. AE 17:55 to 18:00: Edith Cowan and UniSQ CLOSED with blockers, gain 0. BUILD-QA-DIRECT: no new HOLD.
+  - **Release 360 to S1-Build:** (1) the UNSW run's fetch stage ended at 17:35. 711 copies (578 news, 6 course-like), no capture after 17:32; now `reading`, idle since 17:35; is that by design or stalled (read-only)? (2) Charles Sturt 107739A current re-slice 4f036700 for 354 §1 and 357 §1. (3) UniSQ 111905B two-source named-test pair as a B6 fixture, or a gap.
+  - **Decisions and lane answers (COORD-S1-TO-LANES 18:27):**
+    - 112780B goes with Melbourne's 11 ranges, on PASS.
+    - `REPLACED-COURSES-9.csv`: group A, hold the 4 older courses; group C, withdraw 13 starts on 3 newer courses, no hold; all on PASS.
+    - ICHM 108389K, 5 rows, down on PASS.
+    - 106129B: a host is the provider's own only when proved from stored evidence; then it is added through the existing route.
+    - EN: Edith Cowan 096859K to S1-Acceptance; next Griffith, La Trobe, Deakin.
+    - AE: next Sydney, source first.
+    - S3-FieldConfig: CQU 020827B is a Curator's Layer 4 item, not decided by COORD-S1.
+  - **COORD-S1-TO-ACCEPTANCE 18:27:** five checks, (a) to (e).
+  - **Admission, values written by COORD-S1: 0.** 0 fees, 0 start dates, 0 India/Nepal rows, 0 `stale_twin_hold`. AER rows proposed: 0.
+  - **University: UNSW Sydney (22657140).** `gap_closure_summary_v1` at 18:22, of 607: fees 2027 281, intakes 416, links 431 (79 held, 97 need discovery), English 391 (13 held), entry 307 (6 held). No change since 15:23.
+    - The validator's run brought only 6 course-like copies, so it opens no rebind for the 176 re-finds.
+    - Track 1 waits on step 1 (on or after 30 Dec), item (63) and the re-finds. Track 2 waits on (79).
+    - No capture: no existing route can write for UNSW now.
+  - No on-demand window opened. No setting or rule changed. Spend: none. No temporary tables. Read-only queries only.
+  - **Lessons:** 2 (read a run's step log before escalating its spend; for a replaced registration, the direction decides hold or withdraw).
+  - **Liveness:** none of the working lanes silent for 90 minutes. S1-Build 18:16, S1-UniAdmit 18:22, EN 18:08, S3-FieldConfig 18:00, AE 18:00. S1-Acceptance last 17:15 (73 minutes; four lists wait on it). The S2 lanes have been stopped since the 21 Dec handback, as logged before.
+  - **Reader canary:** none posted, so no confirm line.
+  - **New PR names:** none.
+  - **Needs Platform Admin:**
+    - (16), (56), (63), (75) to (90), (92) to (98), (99), (100), (104), (105), (106) and (108): unchanged.
+    - **(107) updated:** the UNSW run stopped fetching at 17:35 on its own, after 711 pages (578 old news). There is nothing to stop now. Plan-CoursePagesOnly comes to you only if S1-Build says configuration cannot keep a plan to course pages.
+Signed: COORD-S1
