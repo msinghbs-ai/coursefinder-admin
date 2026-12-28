@@ -23767,3 +23767,5 @@ RESULT · 28 Dec 2026 10:48 AEDT (work run, scheduled 10:14):
 - **Next item:** (1) the switch on or after 30 Dec on your go, after S1-Acceptance verifies the 10:48 check; (2) #2629: fee writer identity through v2, then the 340 §3, 339 §4 and 344 §2 cases; (3) after step 1: the A18 stage, 289 §2 with 336 and 340 §1, 287, the 342 §4 writer rule, AdmitNow-Field-Description, the rest.
 
 Finished: 28 Dec 2026, 10:48 AEDT (work run, scheduled 10:14)
+
+- STARTED 11:18 · 28 Dec 2026 · release 168 · work run (scheduled 11:14). No S1-Build session is open (the 10:17 work run finished 10:48). Releases 160 and 168 LIVE, 162 complete. Last RESULT (10:48) order: switch on or after 30 Dec on your go after S1-Acceptance verifies the 10:48 check; #2629 fee writer identity through v2 and the 340 §3, 339 §4, 344 §2 cases. Taking releases 344 and 345 (11:02: D74 gate option (a); 345 §2 read-only line on scholarship expiry).
