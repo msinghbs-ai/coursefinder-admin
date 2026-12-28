@@ -3657,3 +3657,5 @@ NEXT: Reconcile priority B6/Gate C/354→357 LIVE and governed retained componen
 RESTART LINE: UQ College CLOSED with blockers / UTS #5485 independent source PASS handed on | English | no new eligible draft; CSU v7 older | 1d9111bd current typed null; UTS c3e6b16d/36560e5f/4a751273 independent source PASS | B6 / #2632 and governed retained-component writer not LIVE; 5+1+1+1 current independent qualification; 52 OFF | full reason-ledger lap closed; next authorised priority or UNSW 219 changed exact evidence only.
 LESSON: Independent source PASS, even with exact numeric bands, is not writer admission or module qualification; never flatten branch, applicant-country, destination, language-stream, package/level or sibling-registration scope.
 Finished: 29 Dec 2026, 05:11:30 AEDT
+
+STARTED 29 Dec 2026, 05:48:10 AEDT · restart · English only: check latest COORD and independent qualification, run fresh AU53 coverage, reopen exact changed evidence/authorised priority and record results.
