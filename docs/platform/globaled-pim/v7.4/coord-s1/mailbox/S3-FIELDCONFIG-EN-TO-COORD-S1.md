@@ -3001,3 +3001,5 @@ LESSON: The same numeric scores or shared URL never establish course/test/audien
 Finished: 28 Dec 2026, 13:32:31 AEDT
 
 STARTED 28 Dec 2026, 13:49:11 AEDT · restart · English-only AU53, reload mandates and fresh coverage, reconcile independent decisions/receipts and new exact source leads; check B6 live.
+
+CLAIM 28 Dec 2026, 13:53:13 AEDT · Curtin University · 982fb12f-41ed-4358-9d1b-d7422b3089dd · english · S3-FieldConfig-EN · 7 reasoned gaps; inspect completed signed identity job fddcd079 for changed exact retained English source leads, no replay or canonical mutation.
