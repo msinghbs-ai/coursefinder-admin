@@ -6422,3 +6422,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 07:47 (inside 90 minutes).
   - **Needs Platform Admin:** new **(128)** name, if wanted, **Cron-OneStatementLongJobs**: jobs 39 and 567 as one statement each with the time limit inside the function (release 396 §2; nothing failed; a cron-command change, outside item 2). Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (127).
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 07:53:42 AEDT · COORD-S1 mailbox run (scheduled 07:49; its entry is headed 07:55, the planned time; the records merged before it). Records #6615 merged as 3d378294 at 07:53:08 (branch deleted by the workflow), read back against main: release 396 (the only one, after 395; no 397), the item 2 name Intake-PastPrintedCalendarStart in V743-DECISION-AUTHORITY.md, the 07:55 acceptance line, the 07:55 log entry and one lesson, each present once; no conflict markers. 0 values written; GitHub reads only; no on-demand window, setting, rule, run start or capture. S1-Build alive (07:47). Needs Platform Admin: new (128).
+Signed: COORD-S1
