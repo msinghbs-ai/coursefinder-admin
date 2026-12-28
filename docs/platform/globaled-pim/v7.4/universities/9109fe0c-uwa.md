@@ -701,3 +701,25 @@ The 162 linked courses with a bound source and no listed offering, wrong-code or
 | 121782C | `9c15e670-6dc6-44fa-a063-c1549bf88fd1` | — | — | — | — | Official URL missing |
 | 121783B | `49b1a10c-4e23-454b-9b8c-9e8df52cebd6` | — | — | — | — | Official URL missing |
 | 121784A | `8d849a4c-4f09-4396-8150-cf3cce12b712` | — | — | — | — | Official URL missing |
+
+### 28 Dec 2026, 21:58:32 AEDT · UWA companion intake screening after dispatcher recovery
+
+Both coverage reports ran. UWA remains 325 active, 123 with dated 2027 starts, 202 gaps (177 with official URLs). The approved calendar provides 22 February and 19 July 2027. Intake mapping v20 uses the course's own Handbook year marker. Previews kept the active mapping untouched.
+
+Stored fields preview `3215ef2e-4088-4ed8-abfb-de78b088431c` completed 9/9, 0 failed, all source SHA checks true, build `ab625ae58695`. Five own Future Students pages identify the correct CRICOS and display intake wordings below. The candidate patterns produced `no_intake_pattern` on all five. Four do not expose 2027 in the reader's year context; Nursing has a February label and 2026 application dates, which do not directly date the commencement. No qualifying draft or new dates.
+
+| CRICOS | Own stored source | Wording to retain for scope review |
+|---|---|---|
+| 0100157 | `0f36156b` | Starting dates Semester 1 and 2, Crawley. Earlier job `de9945dc` also sees the wording. |
+| 102863D | `3a0d2c31` | February and July. Exact 2027 international offering in BP011 handbook. |
+| 102864C | `ca9b5405` | February and July. Exact 2027 international offering in BP008 handbook. |
+| 102866A | `4c2dc69c` | February and July. Exact 2027 international offering in BP009 handbook. |
+| 119495F | `d05d0a74` | February / Semester 1. The course page's international application block is Crawley only. The 2027 BH028 handbook and named pre-enrolment pack corroborate the offering. The pack's document deadlines are separate from commencement. |
+
+Unavailable 058925J stayed blank. The infectious-diseases copy labelled for 058929E resolved only to 107726F and returned no starts. Published control 116871M retained 22 February and 19 July, verified in Website v3 and Zoho v3.
+
+Current signed text `65e6b387-7d78-4dc4-8520-76b020a86de6` checked 3/3 with matching hashes. For BH022, own handbook `2ecfee0b` prints 117198J and 2027. Central honours `206f6acb` prints both 2027 semesters under "Bachelor of Arts History and Curatorial Studies (Honours)" without CRICOS; the exact handbook award uses "Art". Keep the two date leads for exact scope review. The same rows print application deadlines, which must stay separate. Both v3 feeds show no starts for 117198J and an undated February for 119495F. No use of the sibling 116871M dates as proof.
+
+[International Nursing course](https://www.uwa.edu.au/study/courses/bachelor-of-nursing-honours) · [2027 Nursing handbook](https://www.handbooks.uwa.edu.au/coursedetails?code=BH028) · [UWA Honours application timetable](https://www.uwa.edu.au/study/how-to-apply/undergraduate/honours) · [Exact BH022 handbook](https://www.handbooks.uwa.edu.au/coursedetails?code=BH022)
+
+12 stored reads estimated US$0.006, zero captures and zero admissions. Keep the whole-university 202-course worklist, use course-specific 2027 evidence before any broad field run.
