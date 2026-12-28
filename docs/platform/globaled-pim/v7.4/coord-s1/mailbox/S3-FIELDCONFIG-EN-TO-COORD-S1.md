@@ -2978,3 +2978,10 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:29:48 AEDT · E
 - 093519K 51419850-3dbe-44eb-88be-48f7e0956a9d fd101433-70d2-4751-9140-2603a91fbd26 withdrawal review
 
 CLOSED 28 Dec 2026, 13:29:55 AEDT · Griffith University · English · gain 0 · two exact withdrawal proposals; 2 gaps unchanged; Griffith 2027 L12 and Field Configuration AU53 H38 native readback; record e18d0bab36ce63fefaa420a446c503eaad1b396b
+
+P0 NEW EXACT QUEUE · 28 Dec 2026, 13:30:39 AEDT · 13:27 `GRIFFITH-FLINDERS-OTHER-CODES-PAGE.csv` (27 basic rows) ∩ active English by code/evidence = four additional Griffith rows (no Flinders matches). No duplicate with earlier 94. Two originals print no code; independent scope review not withdrawal instruction.
+- Griffith University | 079926A | 8ce67174-511e-4822-bb23-996f803df482 | c5111b97-7e88-4200-907a-3676c9876784 | 7.00 | 084288F
+- Griffith University | 086237A | 1cdbb6a4-1567-4c9d-b512-e710baf52a17 | f9de405b-b63f-43fe-b31a-599b48d56281 | 7.00 | 113695B
+- Griffith University | 086239K | 191eee6c-da78-4ea8-8525-98813a32b3fe | 22a34cf9-481b-4ee9-b746-ac90ccc81554 | 7.00 | 113694C
+- Griffith University | 092427M | f0139edf-d61c-4682-805b-34d74d62feab | cd54de30-2c86-484a-a413-dec59c908c29 | 7.00 | 116391E
+CLAIM 28 Dec 2026, 13:30:39 AEDT · Griffith University · 36086f5e-9fe0-4878-aa40-1897a7d8cb24 · english · S3-FieldConfig-EN · 2 gaps; four newly discovered exact rows, independently check after previous closure.
