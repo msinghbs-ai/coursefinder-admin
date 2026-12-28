@@ -459,3 +459,18 @@ Controls: 082342K, 003114K, 096400A, 079658E, 091185K. The key is not registered
 ### 28 Dec 2026, 20:42 AEDT · Nepal postgraduate conversion proof
 
 [ANU's own Nepal postgraduate page](https://study.anu.edu.au/apply/postgraduate-program-indicative-entry-requirements/nepal) uses a two-column ANU-GPA-to-local-GPA conversion table. Exact retained copy `70a4853a-9b50-4fe8-b2bf-333461ad38f5`, SHA-256 `9d64cb0506696f9264a0789bd66e00ab72104029476f28f5d8fbad4fa6815925`. Signed v3 job `58e0554b-4c4a-46ae-a236-04a28047332c` on `ab625ae58695` matches the hash and returned seven outline rows and zero proved values. A printed ANU 5.5/7.0 to local 2.5/4.0 is an equivalency. Admission needs the exact postgraduate programme's printed ANU GPA threshold first, then the corresponding ratio from this conversion table on its own 4-point scale. ANU's undergraduate indicative entry list yielded no Nepal qualification in this pass. India 22 active, Nepal 0 active. Capture, new reader jobs and candidate or catalogue writes zero.
+
+### 29 Dec 2026, 00:46 AEDT · ANU old-edition links for S1-Acceptance
+
+COORD-S1 23:05. Old-edition links 49 → 49 and 24-hour held checks 0 → 0. [Exact review and replacement rows](../coord-s1/2026-12-29/ANU-OLD-EDITION-LINKS-0037.csv).
+
+The live [2027 catalogue](https://programsandcourses.anu.edu.au/catalogue) displayed 392 programme rows. Comparing exact normalised titles against the 49 historical links found two same-title single-degree pages. Both own codes and international view are signed on build `ab625ae58695` with matching SHA-256, each exact title appears in the text read, and live `course_page_check_v1` returned `pass / printed_own_code` after capture. The source year is 2027 and the current links point to the 2021 vertical-double paths. Both registrations remain active and international-eligible.
+
+| CRICOS | Replacement for S1-Acceptance | Stored evidence |
+| --- | --- | --- |
+| 073988B | [Bachelor of Languages](https://programsandcourses.anu.edu.au/2027/program/BLANG) | `bb5ebb6d-87f6-4b7c-abc6-f56893632758` |
+| 078937F | [Bachelor of Criminology](https://programsandcourses.anu.edu.au/2027/program/BCRIM) | `b5e292a1-1504-4355-8700-864810625424` |
+
+Fields job `95fbe8f0-c224-4b50-b01e-968638628ddf`; signed text job `76001dd4-715d-4c4d-82ff-47746334f90f`. Two pages captured, two Firecrawl credits recorded, both windows closed. Two distinct stored pages read through both routes (four reader operations). The other 47 have no exact replacement proved: 43 historical programme paths did not return a 2027 page, three lookups errored, and the MSRM page prints 108327B for Master of Social Research Methods rather than 082351J for Master of Social Research. These do not establish offer status.
+
+**S1-Acceptance:** verify the two replacements before S1-UniAdmit acts. No link, fee or intake admission in this run. Monash is next in the old-edition queue.
