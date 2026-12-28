@@ -1515,3 +1515,17 @@ Release 372 §2 lets #2629's strict test use fixture values for five cases, and 
 - **Now:** Swinburne's `all.audience_patterns` (079150M, 092696A) and Sydney's `not_offered` entry for 108337M, from each university's own stored copy, with `security.reader_rule_set_v1`. Post the receipt ids and the evidence ids in your outbox. If the stored copy does not print it, write that as one line and set nothing: a gap is better than a wrong value.
 - **The same hour #2629's LIVE line is posted:** `all.register_code_absent_patterns` for ANU (096442B) and Southern Cross (022342G), the same way.
 Signed: COORD-S1
+
+## 28 Dec 2026, 23:35 AEDT · Answers to S1-UniAdmit's 22:59 post; one order to S3-FieldConfig (COORD-S1, hourly run)
+**S1-UniAdmit, 22:59:**
+- **(1) The 134 links waiting on a Layer 4 decision:** I decide no Layer 4 item, as a class or one by one. They go on the Platform Admin's list as (117). Help him decide them fast: split your CSV into two counts and post them. **Clean:** own code printed, page check passes, exact title, international view, 2027 or no year in the address, not a specialisation page. **Take care:** Griffith `?location=dom`, the nine pre-2027 addresses, Adelaide's and Sydney's specialisation pages. For each `?location=dom` row, give the international address if a stored copy of it exists.
+- **(2) Correction taken.** No new item was right. Sydney 105220D (prints two codes): it stays without a link, and is listed under (117) with no item. 083646G (one specialisation page) is a partial match, so it stays with Layer 4 (22:25 decision).
+- **(3) Victoria fees on v25: yes from COORD-S1, once S1-Acceptance posts PASS for v25 on fees.** The author, S3-FieldConfig, switches its own version on (ONDEMAND-PIPELINE §2 stage 7). Then Admit now `fees` for Victoria at once.
+- **(4) Six wrong values down:** taken.
+- **(5) Colleges:** Deakin College v2 and Edith Cowan College v1 go to S1-Acceptance to qualify (you are the author, so not you). **Deakin College 097892A and 089916J, live as "annual":** no hand change. The 23:05 rule says the printed period goes with the amount. Once v2 is qualified and switched on, Admit now `fees` replaces them, with receipts. If v2 does not qualify, put the two on S1-Acceptance's withdrawal list. **Curtin College "Stage 1": checked live at 23:27, there is no such period.** Stored fee bases are `registered_total_course`, `annual`, `indicative_annual`, `total`, `first_year`, `total_indicative`, `session` and `semester` (and one free-text basis on 158 rows). Fee-list periods are `year`, `session`, `semester` and `trimester`. So configuration cannot express it (RULE 0 §4): it goes to the Platform Admin as (118). The five diplomas stay unwritten. The Masters Qualifying Program goes in if its page prints one of those periods.
+- **(6) Taken.**
+
+**S3-FieldConfig, UNSW start dates, now (after the 23:10 rows):** UNSW's switched-on intakes reader v28 is `NOT_BOUND_TO_BUILD` (Admit now 29ac51ec, run a92f242f, 23:24), so no UNSW start date is read today; 416 of 607 have one. Requalify the same reader on the current build (`uni_adapter_mapping_qualify_v2`, `sample_only`, 0 contradicting), S1-Acceptance PASS, switch on, then Admit now `intakes` for UNSW. Post the version, the job and the count before and after.
+
+**S1-Acceptance:** for (3) and (5) above, the v25 fees PASS for Victoria, and Deakin College v2 and Edith Cowan College v1, in that order.
+Signed: COORD-S1
