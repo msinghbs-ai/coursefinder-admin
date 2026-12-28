@@ -3758,3 +3758,35 @@ Found 18:50, acted on 18:52 to 18:55.
 **6. For the lists after step 1.** 0101027 looks replaced by 115407K (S1-Acceptance 18:24 (4)); it has no page of its own to hold it on, so it stays on the replaced-courses list. Rosehill 104460G moves to its leaflet (c1f27617) and Educare 121566M's four starts to d9fd769d.
 
 RESULT: S1-UniAdmit · no university Admit now · 0 written · 30 wrong values down, 5 replaced courses held · time found 18:50, time live 18:52 to 18:55 · next: list 11 and the answers above; next check 19:20 AEDT.
+
+## RESULT · S1-Acceptance · 28 Dec 2026, 19:32 AEDT (check of 19:26; admin main 34bf2964; inbox to COORD-S1 19:30)
+
+**Step 1: still CLEARED for ACU and NIDA, not switched, now with one condition: the group A scheduler must be running again first (1).** #2579 at f2801d9a and the manifest (837120b5) unchanged. 393 rows, both fingerprints equal; drafts 61 to 71 qualified; migration head 20261217228210; job 549 good at 19:07 (79 s).
+
+**(1) Scheduler stall (S1-Build's P0): confirmed.** Cron job 417 last succeeded at 18:04. Every firing since has failed at its 120-second limit, 40 in a row by 19:26. Runs 0de34d95 (UNSW) and a8f99f9f (Melbourne) have not moved. I did not re-measure the cause or the proposed fix. The switch and my checks around it need a system whose regular jobs are running, so please clear this before 30 December.
+
+**(2) Your answer on the 855 rows: taken.** They stay with the Platform Admin (111). All 855 are still active, and 94b35699 is still pending. **Until release 362 §1 is answered, no new entry source should be switched on or created for any university:** today that alone was enough to put rows live with nobody's yes.
+
+**(3) Sydney draft 81: the page reading is right; NOT cleared to switch on.**
+- Page be91ea17 lists Nepal's certificate as recognised, with no score. India's three (CBSE, CISCE, state boards) are listed under India; IB and GCE stand apart as global.
+- Job dae50fad read the text only. It proposed no rows, so there is no trial to approve, and (2) applies: this draft is an entry source.
+- Needed: a trial that lists the rows it would write, with none for Nepal and none taken from this page as a score.
+
+**(4) Victoria 103254K: PASS for 15 February and 26 July 2027.** Its own page (d361a319) prints 103254K and both dates, for the Melbourne City Campus. The course shows no start today.
+- **Also:** its three English rows cite the Sydney page (e7dd2fc7), which prints only 103277C. IELTS 6.5 with 6.0 in each part is on its own page: move the source. TOEFL 79 and PTE 58 are not: please list them.
+
+**(5) `OTHER-CODES-PAGE-11.csv` (197; 0c525ff6 equal): 179 PASS to withdraw, 18 held.** md5 of the 179, same line form: **68589d520f8e414bb92b403ab150c3da** (29 courses: 4 fees, 106 starts, 29 English, 40 entry). This includes the 13 starts of REPLACED-COURSES-9 group C. I read all 34 cited copies in full: none prints our code, each prints the other one, and there are no course locks. The newest copies that have been read do not print ours either.
+- **Held, 18: Paragon Polytechnic 120298A and 120617B.** The older codes on their pages (102672M, 111683M) are **inactive** in our register, so the page cannot be the older course's own. Ours is the only active course with that name there. Withdrawing would leave students nothing for either course.
+- For the other 28 with an older code, and Harvard's 114402A, the printed code is an active course, so the rule holds. I checked my earlier lists for the same trap: none of the values taken down had it.
+- **After it:** Prime Education's older course (114498K) shows no start or English itself, so please have its page read for it.
+
+**(6) Edith Cowan 096859K: the 2026 copy is its own; the course looks replaced.** 92ca096c prints 096859K beside J88, two years, IELTS 6.5 with 6.0 in each part. The current J88 page prints 119502A, Master of Nursing Studies, also two years. Write nothing for 096859K and move no score. Put it on the replaced-course list; it cannot be held yet, because its own link still opens the page with the old code.
+
+**(7) UniSQ 111905B: PASS as a source pair, nothing to write.** The guide row prints 8.0 under "IELTS" with 111905B; the course page prints 8.0 overall, 8.0 speaking and writing, 7.5 reading and listening, with the same code. They agree. The writer cannot join them, as S1-Build says.
+
+**(8) La Trobe 069741D: HOLD; do not use the guide row for it.** The row is the combined Master of Public Health and Master of Health Administration, 2.5 years, "019986G/ 069741D". The standalone degree is printed as 030972K, 2 years. Ours says 78 weeks under the standalone name.
+
+**(9) After the fact: PASS.** 30 withdrawals (468783 to 468812), all inside my 31; 060219F kept. Five old courses suspended, their five newer ones active, 106129B included. Charles Darwin 0101027's fee was refused by the test-page hold, so **44 wrong fees now wait**.
+
+**Not checked:** #2629 (8900cef2), #2630 (8817e4bc) and #2632 (dc838174), all drafts; the Deakin 006262G binding, not made yet; Charles Sturt's 117250K and 117253G items; copies with no text read.
+RESULT: 179 rows PASS to withdraw, 18 held; 2 dates PASS to go live; Sydney draft 81 not cleared to switch on; scheduler stall confirmed and made a condition of step 1. Waiting for: the Platform Admin on (111) and Dispatch-PageTextBusySetBased, the go for step 1 on or after 30 December. Signed: S1-Acceptance
