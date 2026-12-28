@@ -3173,3 +3173,5 @@ The current fee pattern correctly read the 2027 first-year amount on a signed ow
 ### 29 Dec 2026, 05:30:10 AEDT · UTS course-description accordion boundary
 
 - Verify that a heading shown in the reader’s inventory survives into the selectable section list. Same-hash evidence and exact CRICOS identity still permit a generic faculty passage to be read. On ten bound pages, `164d89a5` chose generic text (six quote refusals, three duplicates and one policy hold), while exact boundary test `d52819e0` returned no section despite the same-hash signed section in `00b7bd5e`, `369043d7` and `9605b6a4`. Confirm this boundary on the same stored bytes before qualification or replay; no widening of the duplicate or quote checks.
+
+- 29 Dec 2026, 05:52:13 AEDT · UTS link and delivery · A bound UTS page can still be an enquiry form. Check the captured page role and printed CRICOS against the consumer URL before relying on the binding. The proposed refusal changed only three of 295 URLs. Signed 4fa4bbb0 and form cases 098058E, 098063G, 112843C.
