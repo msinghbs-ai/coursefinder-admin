@@ -2811,3 +2811,6 @@ LESSON: 28 Dec 2026, 13:57:41 AEDT · Swinburne academic entry · Wrong cited re
 Finished: 28 Dec 2026, 14:01:38 AEDT
 
 STARTED 28 Dec 2026, 14:55:33 AEDT · restart · reconcile outstanding academic-entry disposition from latest checkpoint, then next university per lane order
+
+CLOSED 28 Dec 2026, 14:58:04 AEDT · Swinburne University of Technology · academic_entry India/Nepal/global · gain 0 · 215 broad / 269 strict reasoned gaps (181 broad, 127 strict retained; 0 named country) · COORD 14:30 §4; 51/51 exact inactive receipts 466591–466635 and 466664–466669; 31 active controls; #6360 record, register G6/L6/G9 readback. No new captures/credits/admit; B6/Gate C and A17 hold. S1-UniAdmit both consumers checked 092708B (no AE), no repeat.
+CLAIM 28 Dec 2026, 14:58:04 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · academic_entry India/Nepal/global · S3-FieldConfig-AE · COORD 14:30 §4, fresh 193 broad gaps / 530 active.
