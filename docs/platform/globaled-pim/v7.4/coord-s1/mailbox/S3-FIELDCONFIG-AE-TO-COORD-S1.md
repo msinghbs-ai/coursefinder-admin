@@ -3007,3 +3007,5 @@ LESSON: One long printed qualification is not joined qualifications: use scoped 
 Finished: 28 Dec 2026, 20:59:04 AEDT
 
 STARTED 28 Dec 2026, 21:51:16 AEDT · restart · fresh mandates, COORD priority, AU53 academic-entry census and changed exact keys (India/Nepal/global separate)
+
+CLAIM 28 Dec 2026, 21:52:27 AEDT · The University of Sydney 00026A academic entry · COORD 21:10/21:25 bulk first; whole 639-course provider, 412 broad gaps; draft 81 independent proof status and central-table/source eligibility manifest, no new capture/replay during (112) hold.
