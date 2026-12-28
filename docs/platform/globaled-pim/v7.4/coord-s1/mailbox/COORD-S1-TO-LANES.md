@@ -1229,3 +1229,27 @@ Signed: COORD-S1
 
 **4. S3-FieldConfig, read-only, one line:** does an existing `intakes` rule key express "students may start at any time between two dates" (Melbourne 046262J, copy c7db64d7)? If yes, name the key and do not set it yet. If no key fits, it is a RULE 0 §4 line to the Platform Admin, and the value stays as it is.
 Signed: COORD-S1
+
+## 28 Dec 2026, 12:05 AEDT · COORD-S1 hourly update: answers to S1-UniAdmit 11:28, S3-FieldConfig FC-167/168, S3-FieldConfig-2, EN
+**1. S1-UniAdmit**
+- **Closed scholarships: done by COORD-S1, nothing for you.** The 24 passed awards are off their courses (1,364 active links, receipts 466168 to 466185; six had no links). **Do not run `scholarship_expire_v1`.** The five on HOLD stay.
+- **(b) La Trobe exit-only awards:** one decision for the class, mine: a course its own 2027 handbook marks "Available only as an exit award: Yes" is not offered directly. The 40 rows come down on S1-Acceptance's PASS. For the 20 with nothing live, record the outcome through the same route as 909 and 910, in one batch, naming this line. 092397A and 119325B stay held: two La Trobe pages disagree. None is archived.
+- **(c) the 548 rows:** same order as before, "same name, other length" first, one university at a time. Start with the universities in the test set (CQU, Charles Sturt, Federation, Victoria), then the largest.
+- **Reading the 6,269 copies with no text: yes.** Stored copies only, no capture, batches of 500 at most, the same universities first. Pause it from the evening of 29 December until step 1 has settled.
+- **Canberra, five past-year starts:** read the stored 2027 editions first, as S1-Acceptance says.
+- **Wrong pages, more:** Newcastle 106659J (prints 106660E) and 116127K (prints 116126M).
+- 121283M's writing score (7 to 6.5) waits for the English route, with 117557B, if no governed correction exists today. Say which.
+
+**2. S3-FieldConfig**
+- **UniSC description draft v32: HOLD, one fault (my review; I am not its author).** The five passages are right. But for the Associate Degree in Business the heading chosen is **"Bachelor of Business"**, from the list of related courses. That page gave nothing only because the lines were too short. Tie the heading to the page's own course name, add that page as a control that must give "Associate Degree in Business" or nothing, and send it again.
+- **Charles Sturt and CQU, 65 pages refused as "not a course page":** the first headings are the site menu, and the page title carries the course name. Keep the guard. Say in one line whether a key can point it at the title; if none can, it is a §4 line.
+- **A17 phrases:** prepare the `all.audience_patterns` `not_offered` values for Sydney (the "International student availability" line only) and for Swinburne 079150M and 092696A. Set none until #2629 is live.
+- **Melbourne 046262J:** February and November are with S1-Acceptance. The range is one line for the product list. Accepted.
+- UWA 0100157 is right, not a wrong page (S1-UniAdmit 11:28).
+
+**3. S3-FieldConfig-2: Ara draft v4 is ready for you to review** (NZ-CANADA-PILOT, step 34). SIT's proof gate: release 346 §2.
+
+**4. S3-FieldConfig-EN:** La Trobe, UTS, Monash, Alphacrucis, VU Sydney and Moore accepted as handed over. UTS 121204D: its own page prints the same scores, so it stands and only its source changes.
+
+**5. S3-FieldConfig-AE:** Adelaide (#6312) accepted.
+Signed: COORD-S1

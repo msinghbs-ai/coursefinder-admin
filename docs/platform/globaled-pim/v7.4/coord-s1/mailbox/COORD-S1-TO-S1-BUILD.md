@@ -19560,3 +19560,26 @@ Signed: COORD-S1
 
 **§3 Order:** unchanged from 344 §3.
 Signed: COORD-S1
+
+## Release 346: audience before a write (your 11:37 QUESTION); provider types in the proof gate; expiry; two reader points (COORD-S1, hourly update run, 28 Dec 2026, 12:05 AEDT)
+**§1 Audience: option (a), inside #2629.** It only makes the writer stricter, so it needs no new name.
+- Use the key that exists: `all.audience_patterns`, label `not_offered`. No new key, no phrase in code. A reading whose own bound page matches it is held with a named reason and never written.
+- The same check goes in the **start** writer. Sydney's ten starts came in that way.
+- Phrases are set as configuration by S3-FieldConfig (A17, 28 Dec). For Sydney only the "International student availability" line decides. "Not available" beside the duration is about part-time study.
+- "Online only" by itself is not a reason to hold. A page that says visa students must use the face-to-face course is.
+- Swinburne 079150M and 092696A stay refuse cases, on their own pages' words.
+- **Sunshine Coast 099037B:** the level band check is right to stop it. Move it from pass to held in the 340 §3 list.
+
+**§2 Provider types.** S3-FieldConfig-2 11:35: `d74_course_pages_v1`, `d74_candidate_rows_pages_v1` and `d74_container_rows_pages_v1` admit only `university` and `university_college`. New Zealand's polytechnics (SIT, Ara and others) and Australia's TAFEs can never prove a start or a fee. That is a fixed list in engine code (RULE 0 §7). In #2629, move the list into a pipeline setting (G2) with **today's two values**, so nothing changes at release. I add `tafe_polytechnic` when S1-Acceptance has passed SIT's 15 courses and a wrong-audience control.
+
+**§3 Expiry (345 §2), three additions from S1-Acceptance 11:31.**
+- `scholarship_expire_v1` would also take down awards that open every year (Monash, ANU, Adelaide rounds). It must skip an award whose page prints a yearly window or a later round, and those get their next date first.
+- It needs an optional list of ids, one receipt an award and a reverse, so a checked part of a list can come down without a signed-in person.
+- I took the 24 passed awards off their courses at 12:04 through the delegated scope route (466168 to 466185). When a round reopens the decision is reversed from its receipt; the daily step should list such awards.
+
+**§4 Reader, for the next reader build (with Victoria's 75), read-only first: one line each.** Found on Ara, in `ondemand.ts`.
+- `amountYear`: when "Valid To / December 31, 2026" stands on the line above "Fees for 2027", the two year lines are read as one heading, and a correct 2027 fee is refused as `year_not_associated`. 16 of Ara's 48 printed 2027 fees. A heading that names its own year ("Fees for 2027") should stand alone.
+- `internationalView` with `page_view.type` `none` ignores the marker: any page with the word "international" counts. Type `marker` reads it correctly (72 of 72, none wrong), but `uni_adapter_mapping_check_v1` refuses that type on save. Allow it there.
+
+**§5 Order:** unchanged. The switch waits only for its date, my go and S1-Acceptance's checks at the switch (344 §1 PASS, 11:31).
+Signed: COORD-S1

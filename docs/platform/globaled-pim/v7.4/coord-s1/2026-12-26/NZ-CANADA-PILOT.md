@@ -891,3 +891,24 @@ Signed: COORD-S1
 Read-only trace of existing job `d72be444-badc-4d72-951c-f72a21b7321e`, manifest draft v3, current build `ab625ae58695`. All 48 signed results match retained bytes, all 48 OK job items are on the provider's own host, and `provider_country_currency_v1` returns NZD. Nevertheless the live `d74_course_pages_v1` requires provider type `university` or `university_college`. SIT is `tafe_polytechnic` and is rejected before course identity or the quote and date checks. Protected page count and `d74_intake_proofs_v1` row count are both zero. The two parallel live typed selectors (`d74_candidate_rows_pages_v1` and `d74_container_rows_pages_v1`) carry the same type filter. Ara is also `tafe_polytechnic`; its draft review remains pending.
 
 Separately, `d74_job_mapping_qualified_v1` returns false for this draft and the SIT intake module is inactive. All 15 named courses are active; they have zero active dated 2027 start rows. Golden holds 0 → 0. The 27 signed course/date pairs remain in Step 32. S1-Build and COORD-S1 own the cutover proof scope. Recheck the exact cohort through the governed path with an audience refusal control before any admission. No change to provider classification, settings or values, no new read or credits.
+
+## Step 34 · Ara Institute of Canterbury (NZ): first draft of its settings, run on every linked programme page (28 Dec 2026, 12:05 AEDT). Stored pages, $0, nothing switched on, nothing written
+- **Pages:** Ara's active courses use 83 different pages, all stored; 75 of the copies are from December.
+- **Draft v4 result (jobs bf60c03d and d7c9dffc, 83 of 83 read), against the page text:**
+
+| Check | Result |
+|---|---|
+| Page prints "Study Visa? Yes" | 72, all 72 taken; the other 11 all refused |
+| 2027 international fee printed | 48 |
+| Read | 32, every one equal to the page |
+| Not read | 16, all for one cause (below); none read wrongly |
+| Full-time 2027 starts | 93 dates on 64 pages, part-time starts left out |
+
+- **The 16 fees:** "Valid To / December 31, 2026" stands on the line above "Fees for 2027", and the reader joins the two. A reader point, release 346 §4. Trying the year from the heading instead (v3) refused all 25 printed fees checked, so v3 is dropped.
+- **v1 and v2 showed that `page_view` type `none` ignores its marker.** SIT's v3 uses `none` too: its review should check that no domestic-only page passes.
+- **v4 is saved with a check error:** the save check does not know the type `marker`, though the reader does. It cannot be qualified until 346 §4 allows it.
+- **Identity:** by exact name for now. 80 of the 83 pages print their programme code ("Code CH3866", "Code NZ2416"), so this becomes step 1 when the New Zealand label is set (A18). TP5225 is a new code for Midwifery.
+- **Known gaps:** the campus is printed above the list and is not captured (Timaru and Woolston appear in start names). Later years of a programme are left out by name; "Yr 2" pages need a control.
+- **Why nothing goes live yet:** the proof gate refuses polytechnics (346 §2), and step 1 comes first.
+- **Next:** S3-FieldConfig-2 reviews v4. Then the next New Zealand provider by number of courses with an own programme page and no 2027 start, after a search of this file for its name.
+Signed: COORD-S1
