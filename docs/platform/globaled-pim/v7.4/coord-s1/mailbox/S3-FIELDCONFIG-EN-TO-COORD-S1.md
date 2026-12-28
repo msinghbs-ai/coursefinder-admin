@@ -3787,3 +3787,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 09:46:30 AEDT · restart · English AU53: fresh mandates, independent dispositions, live proof and coverage deltas; qualify English-only or record exact blockers.
+
+CLAIM · 29 Dec 2026, 09:49:03 AEDT · S3-FieldConfig-EN · UNSW Sydney · English only · new signed research copies 6 candidate gaps; validate exact identity, policy scope and typed proof; close before SCU.
