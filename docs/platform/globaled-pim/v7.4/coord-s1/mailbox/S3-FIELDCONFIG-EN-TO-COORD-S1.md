@@ -3497,3 +3497,5 @@ CLAIM 29 Dec 2026, 02:59:16 AEDT · University of New England · fa0e0d13-838a-4
 
 BLOCKER · University of New England · English · 16 · no-route/companion + prior exact scope/lifecycle reasons · 3460cf94 current record, signed c277eb27/32557dbd · COORD/S1-Build #2632 and v40 gate 10/46, independent Layer4/lifecycle · retry on changed signed course/fragment binding or qualified current writer. 051776G offer still under review, 099083G Law vs Standard applicability hold.
 CLOSED 29 Dec 2026, 03:00:40 AEDT · University of New England · English · gain 0 · blockers 16 · 114/130 scored, OFF, 5 changed signed results no typed English; Sheet L12/H29 exact readback and adjacent metadata PASS. No new draft/test or capture. Record 3460cf94.
+
+CLAIM 29 Dec 2026, 03:00:56 AEDT · SAE University College · 141c895b-9fd5-4c10-9427-bf457593de37 · English · S3-FieldConfig-EN
