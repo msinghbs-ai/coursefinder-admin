@@ -3317,3 +3317,5 @@ NEXT: Edith Cowan University academic entry.
 RESTART LINE: Australian University College of Divinity | academic entry India/Nepal/global | no draft | existing signed evidence (last new test Notre Dame efb3ea76-be93-4c68-abfa-66cf772e320b) | B6 typed entry/selected companion/saved-case governed writer not LIVE; Notre Dame P0 and UNE/Deakin independent review pending | next Edith Cowan University (40 broad gaps), changed exact keys only; recheck COORD decisions first.
 LESSON: distinguish verified wrong-course data from matching values with wrong provenance; check literal raw CRICOS, country group and alternatives.
 Finished: 29 Dec 2026, 08:06:10 AEDT
+
+STARTED 29 Dec 2026, 08:55:23 AEDT · restart · academic entry lane, checking latest mandate and restart checkpoint, then exact scoped evidence and reader qualification
