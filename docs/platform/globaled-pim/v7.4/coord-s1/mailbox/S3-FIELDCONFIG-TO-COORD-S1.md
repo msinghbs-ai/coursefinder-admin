@@ -5767,3 +5767,5 @@ RESTART LINE: Central Queensland University | CB86 link and CG51/CG72 starts; CL
 LESSON: Verify the year inside the handbook and keep offering status separate from correctly sourced prior-year tuition.
 
 Finished: 28 Dec 2026, 20:56:37 AEDT
+
+STARTED 28 Dec 2026, 21:28:09 AEDT · restart · Check current COORD-S1 directions and advance existing CQU work.
