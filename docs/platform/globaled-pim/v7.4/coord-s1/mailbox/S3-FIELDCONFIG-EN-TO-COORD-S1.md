@@ -2894,3 +2894,5 @@ LESSON: Search provider-course-linked and exact-URL artifacts even with null ent
 Finished: 28 Dec 2026, 13:15:01 AEDT
 
 STARTED 28 Dec 2026, 13:18:28 AEDT · restart · English-only AU53; reload mandates and current exact restart, verify new dispositions and live coverage, continue next eligible university source integrity/readiness.
+
+CLAIM 28 Dec 2026, 13:21:06 AEDT · Charles Darwin University · 6f5cb7f7-7c70-4c06-970f-f368c3a786e2 · english · S3-FieldConfig-EN · 11 gaps; 12 exact retained scope leads for independent review, no replay.
