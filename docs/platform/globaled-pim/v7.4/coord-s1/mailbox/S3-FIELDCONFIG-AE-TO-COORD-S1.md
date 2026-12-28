@@ -2771,3 +2771,5 @@ NEXT: Adelaide University academic entry (272 gaps) on COORD acceptance; changed
 RESTART LINE: Macquarie | academic entry IN/NP/global | no draft | 65ab79e7/e0ae509c source-only reused; no typed test | COORD acceptance #6296 + B6/Gate C | close Macquarie on acceptance, then Adelaide; no unchanged replay.
 LESSON: 2027 guide IB differs from July 2026 (30 pairs); current exact course scope only, never convert to India/Nepal or use onward articulation as entry.
 Finished: 28 Dec 2026, 11:03:27 AEDT
+
+STARTED 28 Dec 2026, 11:51:04 AEDT · restart · checking fresh COORD orders, live academic-entry coverage and next current-source gap cohort (India / Nepal / global separate).
