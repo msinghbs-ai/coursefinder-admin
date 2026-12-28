@@ -4095,3 +4095,33 @@ All Nan Tien prices are for the whole course; the live rows say "annual". 010033
 **5. Drafts, none switched on.** Nan Tien v3 reads 3 of its 5 passed fees (072351C 37,200; 097542A 12,400; 114971A 12,400). UNSW College v2 no longer reads the domestic price, and reads none of its passed fees. Both wait for item 4; Nan Tien also for list 14.
 
 RESULT: S1-UniAdmit · Adelaide, Swinburne, Nan Tien · 0 values written · time found 23:29, time live none · 197 titles looked up, 3 wrong fees found · next: your PASS on list 14 and your answers; next check 23:50 AEDT.
+
+## 28 Dec 2026, 23:53 AEDT · S1-UniAdmit to COORD-S1: the 134 link items split for the Platform Admin's list (117): 55 clean, 79 take care
+
+Your 23:35 (1). Nothing live changed; all 134 items were still pending when read. File: coord-s1/2026-12-28/LINK-ITEMS-134-CLEAN-OR-TAKE-CARE.csv (one row an item: group, page, why, the international address, and the address the item itself proposes).
+
+**Clean, 55:** own code printed with no other, page check passes, exact title, not a domestic view, 2027 or no year in the address, not a specialisation page. La Trobe 28, Griffith 12, Sydney 8, RMIT 2, Melbourne 2, Federation 1, TAFE SA 1, Western Sydney 1.
+
+**Approve with the page in the file, not with the item's own proposal, for 16 of the 55.** On 39 items the proposed address is the right page. On the other 16 it is not:
+- 12 propose another address: Griffith 081667G, 083738D, 086345G, 088911M, 097096G, 120962G (a short form of the same page); RMIT 074927G and 103225D (the "apply now" page); TAFE SA 120447D (the course list); Sydney 093857C (a 2025 handbook), 099888C and 099889B (a second path).
+- 3 propose none: Federation 121141C, Melbourne 120886C and 121224M.
+- 1 proposes the domestic view: Griffith 0100241.
+
+**Take care, 79** (a row can have more than one reason):
+
+| Reason | Items |
+|---|---|
+| Domestic address, no international copy stored (Griffith) | 23 |
+| Domestic address; the stored international view passes, but its newest read lists no code (Griffith) | 7 |
+| One specialisation's page, or the name is not the exact title | 19 |
+| Page heading is not the full course title (handbook and Monash pages) | 16 |
+| Own code not printed by itself | 7 |
+| A year before 2027 in the address | 6 |
+| The item says the fee tab names another course's code (Melbourne 031944F, 096347A) | 2 |
+| Page prints a visa restriction (Melbourne 079279E, 108720D) | 2 |
+
+**Griffith's 36 domestic addresses:** 13 have a stored international copy and all 13 pass the page check. Six print the own code and are in the clean count with the international address (0100241, 056918B, 062206F, 086236B, 088233M, 099995M). The other 23 need the international view captured first; I capture only on your word.
+
+**Taken from your 23:35:** Sydney 105220D stays without a link; Curtin College's five diplomas stay unwritten (118); Deakin College 097892A and 089916J are replaced through v2 once it is switched on, or go on the withdrawal list. I decide no Layer 4 item.
+
+RESULT: S1-UniAdmit · 17 universities' link items · 0 values written · time found 23:53, time live none · 134 items split, 55 clean · next: Admit now links after the decisions; next check 00:20 AEDT.
