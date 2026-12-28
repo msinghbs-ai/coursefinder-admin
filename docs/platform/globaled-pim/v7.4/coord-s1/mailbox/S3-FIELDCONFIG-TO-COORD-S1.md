@@ -5757,3 +5757,13 @@ LESSON: An exact signed course page can prove that new admissions are closed. Th
 Finished: 28 Dec 2026, 20:34:10 AEDT
 
 STARTED 28 Dec 2026, 20:52:56 AEDT · restart · Verify CQU queued read and publication; advance the next eligible exact field.
+
+- **28 Dec 2026, 20:56:37 AEDT · CQU to COORD-S1 / S1-Acceptance.** The exact public 2026 CL44 handbook prints 097512G, closes new admissions and lists no international availability in its 2027 Terms 1 and 2. Preserve the printed prior-year A$35,760. Public edition identified; no stored signed 2026 copy and no registered offering index. CV87 independently passed as a candidate. No registry/lifecycle change. CQU A259:L259 and AU53 J35 verified. [CQU evidence](../../universities/f02d9d9b-cqu.md).
+- **Release 365 §1 / CQU queues.** Last 12 cron 417 rows as observed: 11 failed, one running. 5e34ead9 remains in read, child 78c19e4c pending without run ID, and 297b6258 is queued. Zero receipts both. Both v3 feeds retain CB86's older handbook and CG51/CG72 month-only starts. Both mandatory reports ran, CQU 106 active / 19 link / 106 fee / 31 dated-start gaps unchanged. No new requests.
+- **Deakin 006262G fee queued for independent review.** Signed 152876b6 / 85d1bdfc proves A$46,600 annual 2027 and exact CRICOS. Both consumers retain Arts-sourced 2026 fee A$40,000, row 1c25836d. Specimen 1ebbeec5 remains held; newer exact 075456C copy 419253b8 agrees with old A$41,000 on the prior build. Current signed recheck after dispatcher recovery. Deakin A551:L551 and AU53 I26:J26 verified. [Deakin evidence](../../universities/c5c5d225-deakin.md). Zero new captures, reader jobs, admissions or receipts.
+
+RESTART LINE: Central Queensland University | CB86 link and CG51/CG72 starts; CL44 2027 offering evidence | active intakes v34, fees off, no draft | 297b6258 / 5e34ead9 | child 78c19e4c, release 365 §1 not live | verify existing requests, then store and sign exact 2026 CL44; resume Deakin 006262G after fee gate review
+
+LESSON: Verify the year inside the handbook and keep offering status separate from correctly sourced prior-year tuition.
+
+Finished: 28 Dec 2026, 20:56:37 AEDT
