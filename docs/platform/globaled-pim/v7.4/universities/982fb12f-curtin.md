@@ -1108,3 +1108,7 @@ Saved **draft v45** from the switched-on cumulative v43 (fees and intakes). The 
 | 061518J | `562a8716-9c24-4f2f-abe3-d98935fbf0fc` | `d014ad60-e644-4ad8-9d64-6f9e00e20abb` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
 | 065873B | `d4278cae-cda2-46e7-acae-f36caac5cb2e` | `e7cd5dd3-209d-489e-b004-1c1ce4880063` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
 | 107671E | `7a3de62b-cb87-45f0-b7ba-3f78e1b023d5` | `f6d5300a-af1f-46f9-bf04-317e6735f2d1` | Research Term 1: 2027-01-01 / Research Term 2: 2027-07-01 |
+
+### 28 Dec 2026, 22:59:44 AEDT · Curtin v45 bulk boundary addendum
+
+Bounded review found 22 exact stored copies with a 2027 Research Term heading in the prior intake population. Supplemental current-build job `c298f444-0874-430e-9d13-782c44f3b108` is 2/2 same-hash: 0100023 (`894a4329-2ba9-40c0-ac9e-975a60003ac1`, copy `ebc50cac-5a62-42a5-8d6f-8c50e9162321`) adds two ROW_VERIFIED candidate dates, **1 January and 1 July 2027**. 061514B lists both Perth and Kalgoorlie and emits zero dates under the single-campus rule. **Final v45 test set: 25 same-hash checks, 40 verified candidate dates across 21 courses, and the same holdouts.** Coverage stays 169 dated / 196 missing until independent qualification and admission. No mapping content change. 39 stored reads across diagnostics and previews cost an estimated US$0.0195. Zero captures.
