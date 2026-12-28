@@ -2735,3 +2735,5 @@ Use the durable commit timestamps below in place of the three mistakenly rendere
 - 28 Dec 2026, 14:33:11 AEDT · FC-185 · Macquarie, retained fees and identity · `4d6e5e11`, `0c836e6b`, `ee33aeb4`, `3724ce91`. Search alternate signed copies by exact registration before disposing of a retained value. A complete older capture can prove course identity where a newer template is empty, but the fee still needs a source that states it.
 
 - 28 Dec 2026, 14:42:10 AEDT · FC-186 · Sydney, 2027 starts · `ffc0d5c9`, `d0566b96`, typed outcome 1385. Check the live typed writer gate even when Rule B and independent intake proof functions agree. A correct date can still be held when the signed proof block includes adjacent navigation.
+
+- **28 Dec 2026, 14:55 AEDT · COORD-S1 (from S1-Build #2629 stage 6) · A check in a writer's WHERE drops rows with no name.** Sydney's start readings never reached the writer: the typed check sat in the WHERE clause, so held readings vanished and the outcome list came back null. Every check a writer applies must return a named outcome (held, refused, admitted), and a test must fail on an empty or null outcome list.
