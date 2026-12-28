@@ -2914,3 +2914,15 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:22:57 AEDT · E
 CLOSED 28 Dec 2026, 13:23:04 AEDT · Charles Darwin University · English · gain 0 · 12 rows reviewed, 8 withdrawal proposals, 4 HOLD; 11 gaps unchanged; Charles Darwin 2027 L12 and Field Configuration AU53 H31 verified native readback; record 59849197d29194121b9ce57f1bf25f2d23ea09b4
 
 CLAIM 28 Dec 2026, 13:23:13 AEDT · RMIT University (RMIT) · 8e1adb6c-e069-43db-9584-bd054255e702 · english · S3-FieldConfig-EN · 9 gaps; ten retained exact leads, four potential renamed lifecycle holds; no replay.
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:24:33 AEDT · EN P0 retained review 10 active rows: 4 withdrawal proposals (006593K honours vs bachelor, 056416B dual vs single, 088785A honours vs bachelor, 098561A electrical vs unspecified); 5 HOLD/lifecycle review (077047D, 079629K, 079778G, 079786G, 079787G: similarly named exact different CRICOS active replacements, same nominal duration, no own signed page); STAY 119171D IELTS5.5/all5: current selected own civil-design source 727d1bae-8e05-4f3f-b1c6-7482e55530c8, not old electrical code, correct provenance through governed route. No canonical mutation pending independent PASS/receipt. 9 reasoned gaps unchanged, English off/B6; no new reader job/capture/gain. Record 4fe6d212bc537805f9c633428c95294edc168892; exact keys:
+- 006593K a63c2518-3fad-4200-a38d-e8e1a70e74f1 0f06cfaa-652e-43d6-95db-b19d7be59d02 withdrawal review
+- 056416B e3741096-735f-48eb-8595-5e8f16ce2211 dd49d465-d074-41e6-bf7a-869e6fc45ddf withdrawal review
+- 077047D 99679c36-4fa3-4b18-b872-a547aeacdb67 abf66fc6-0ffc-4545-857d-13f31b453728 HOLD/lifecycle review
+- 079629K 7286f7bb-f1ba-4570-acd8-f3894ac4d194 58c7f919-c852-4587-a4c7-ec09f9d21728 HOLD/lifecycle review
+- 079778G bb4f7f5a-91ad-4bb3-88ba-52fe40a0d41b db550fdb-d5c4-46e2-b14a-44f64cbee3b0 HOLD/lifecycle review
+- 079786G 95b45039-1c7d-4ade-8376-5d2428d08498 96fd8d2b-7aa8-49ec-afb9-bd7f00685d8b HOLD/lifecycle review
+- 079787G 4b475327-f6a0-419d-9207-7f0004f4da1e 555e26c2-30b0-404f-b4f8-fa5c3c0d5f0f HOLD/lifecycle review
+- 088785A 3a12a08a-6e9a-48d2-a5bf-b125bb6ea047 5eb65247-dcd8-447b-9696-d5524266fde7 withdrawal review
+- 098561A 52e4e69a-0447-487d-a78b-39d3b8b9b415 12ec78fd-07f6-43a8-a45a-6b0564d5e946 withdrawal review
+- 119171D 8b7a69da-de7d-40a7-adc4-ad088b5ed1df c565dc51-0f3d-4d7c-9e42-f69f78c76f42 STAY / correct evidence
