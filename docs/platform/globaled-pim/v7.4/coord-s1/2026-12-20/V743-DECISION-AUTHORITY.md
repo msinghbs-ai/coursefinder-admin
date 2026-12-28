@@ -506,3 +506,7 @@ Signed: COORD-S1
 ## COORD-S1, 29 Dec 2026, 01:15 AEDT: one engine name under item 2; how delegated link decisions are recorded
 **Reconciler-RecheckSetBased** approved (general engine fix), live before step 1. **Delegated course links** (his yes of 28 Dec 06:08) are recorded under a fixed "COORD-S1 (delegated)" id that is not a login and carries no role. Release 377 §1 and §4.
 Signed: COORD-S1
+
+## COORD-S1, 29 Dec 2026, 05:55 AEDT: one engine name under item 2
+**Identity-RegisterCodeAbsentKey** approved (general engine change: one migration, numbered between live 229650 and #2629's 229660, that registers the rule key `all.register_code_absent_patterns` with its label and description and no value; no catalogue value, pattern or university; no screen, frozen API, deletion, cron or security change). It closes #2629's window at ANU and Southern Cross key first. Release 389 §2, recorded here by release 390 §1; on the Platform Admin's list of names in the 05:35 report.
+Signed: COORD-S1
