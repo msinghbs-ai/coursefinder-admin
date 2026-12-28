@@ -3151,3 +3151,6 @@ CLOSED 29 Dec 2026, 01:31:40 AEDT · Federation University Australia · AE IN/NP
 RESTART LINE: Federation | AE IN/NP/global | no draft/pointer | retained df8c1e10/e1eb6125, 5 current wrong code, 4 older own | B6 #2632 LIVE + identity | UWA next
 
 CLAIM 29 Dec 2026, 01:31:53 AEDT · The University of Western Australia · academic entry only (India / Nepal / global); 131 broad gaps at restart; verify central source and selected exact gap register.
+
+CLOSED 29 Dec 2026, 01:34:22 AEDT · UWA · AE IN/NP/global · 325 active 131 broad /160 strict, 29 broad-only, 0 named course rows; IN16 active provider band only, Nepal/global 0. 480 scope reasons crosswalk 72cc017b; 87 exact native rows 1117–1203 + three notes verified; D28 strict 160 retained. Changed 102874A selected 4087bbc4/7f26397f current fields 5acbe965 own code, §6–7 alternatives and prerequisites; domestic ATAR90 and proposed IB/SAT/Gao Kao not active international, no automatic conversion. v4 ccfec735 85 provider rows from previous run (26 controls, 59 other-country), no target-country course proof. B6/354 typed band/subject binding not LIVE. No admission/switch/rebind/credit/capture. NEXT QUT.
+RESTART LINE: UWA | AE IN/NP/global | trial v4 source only, no pointer | retained ccfec735, 5acbe965/7f26397f | B6 #2632/354 band/subject binding + independent acceptance | QUT next
