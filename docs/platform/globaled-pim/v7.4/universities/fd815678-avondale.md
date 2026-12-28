@@ -95,3 +95,14 @@ Retained exceptions (do not withdraw/overwrite): three original literal mismatch
 26 Dec 2026, 17:09:02 AEDT · Avondale AE 21 active,17 broad/strict covered,4 gaps; all 63 exact scope reasons verified. 110 active+10 proposals,0 named/scoped matrix/AE pointer, no source/pin delta. Registered c2af5656/872ed452 no table; HE Appendix1 redirect unresolved,3 exact teaching qualification clauses B6,102843H Layer4 identity. 10 IB24 audience review and 3 literal discrepancies retained. Lesson: IB24 in AU/NZ heading not global, VET age18/LLN distinct from HE, teaching prerequisite subject conjunction exact. Canary passed; B6 not LIVE.
 Native digest [{"n":120,"digest":"fce79f72ccaae2785058acf31c8261b1","named":0}]; matrix (IN/NP/null) []; mapping state [{"provider_id":"fd815678-46ec-49f1-bcc4-ac9b5880d76c","module":"intakes","active_version":13,"updated_at":"2026-12-11 01:21:38.366376+00"}]. Native 80 all+9 domestic+21 international; 10 proposals on retained course. Prior 107/110 literal matches; retain all rows, intake v13 unchanged.
 Sheet A101:L103, 36 cells, WRAP/TOP; main/index readback. No new reads, credits, mapping, test, receipt or admission. Next NIDA.
+
+### 29 Dec 2026, 05:05:03 AEDT · English exact gap delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 05:05:03 AEDT · EN Avondale 19/21 scored, two exact reasoned gaps unchanged. Two newer signed relative to EN note: 38b6255a/b62553d2 exact 111574E nontruncated says the IELTS score required for the intended destination course OR alternatives; 80c5b2db/5acd308e 2025 brochure lists 111574E pathway and test names but explicitly course-dependent proficiency, no fixed score. Both historical c769bd8e2940, not current qualification. Central Uniprep fixed O6/all6 conflicts with destination rule; no blanket score. 102843H absent exact directory entry, unbound. B6 OFF; zero new capture/read/replay/draft/activation/admission. Lesson: destination-dependent pathway threshold is not a single fixed pathway score.
+
+| CRICOS | Course UUID | selected evidence / signed fields job | Reason (COORD/UniScout and B6 S1-Build) |
+|---|---|---|---|
+| 102843H | 17fbcddb-da4b-4286-a652-6c743b2020b4 | unbound / none | General English unbound, current directory lacks exact registration. |
+| 111574E | e474ca2d-2e49-41a4-b0c8-23b3bf6213dc | 4e2d2861-c0c1-4444-b39f-9aed12f326bf / ceb70f3e-f994-4307-b63e-6446592211b2 | Own destination-required IELTS or alternative, central fixed O6/all6 conflict; no typed exact group. |
+
+No canonical mutations or spend; existing independent qualification boundary maintained.
