@@ -5825,3 +5825,5 @@ LESSON: At Curtin, a month can contain several teaching-period dates. Require th
 Finished: 28 Dec 2026, 22:34:38 AEDT
 
 STARTED 28 Dec 2026, 22:48:01 AEDT · restart · UWA whole-university 2027 commencement evidence and CQU publication checks.
+
+- **28 Dec 2026, 22:57:39 AEDT · READY FOR INDEPENDENT QUALIFICATION · Curtin intake draft v45.** Explicit 2027 single-campus research block, approved calendar `36217f39`, current signed job `294e9a59` 23/23, 38 ROW_VERIFIED dates on **20 active courses**. 0100025 and 098149B read July alone. Unavailable and wrong-code controls empty; sibling dates and fee preserved. Draft based on active v43; v44's unyearmarked layout remains held separately. Please qualify independently on this signed manifest and deliver through UniAdmit when switched on. [Exact courses and evidence](../../universities/982fb12f-curtin.md). No admits or activation by this lane.
