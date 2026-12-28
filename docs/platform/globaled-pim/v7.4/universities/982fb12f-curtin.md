@@ -803,3 +803,14 @@ Sheet Curtin entry 2027 J1160:L1162, Curtin 2027 K6 and Field Configuration AU53
 
 ### EN 023967K retained scope review
 28 Dec 2026, 11:57:48 AEDT · Curtin EN 023967K Bachelor of Applied Science (Interior Architecture), 208 weeks, no course URL. Retained IELTS O6.5 no bands row 791b3d83-3ba4-4ce9-9eb5-405acda94523 from f902be7f-6f17-4ed9-b32e-e8ab421e7828 / dd235dbc887355528e11bfbe65b7a0c0a87e6e7682668a276313cd59ca946204 signed text f591482d (current ab625ae58695), explicitly 112416M BH-INARCH Honours, domestic entry view, IELTS O6.5/all6. Current bound 5bb3142a-18f9-4a67-bd76-cfb37e5347e5 / a166d3d418e9b6288b9503f7154aa6cbb448a5060b94ce45f9235ab32ff5a117 fields3023f90b no CRICOS/IELTS, intl=true but text42051937 domestic Bachelor of Interior Design, no printed score table from signed output. No exact own-code fields among provider linked copies, no exact lock/Layer4. Independent exact-row withdrawal review to Acceptance, no mutation. 360/366, 6 gaps, English off/B6.
+
+### FC-175 · 28 Dec 2026, 12:37:31 AEDT · golden fee specimens recovered
+
+COORD-S1 12:30 §2 and QUESTION 15. Current signed fee and text jobs `46d79454` and `9c9866b8` matched the exact copied hashes and independently proved the expected 2027 international first-year amounts. Only the specimen evidence pointers were refreshed through the governed maintenance route.
+
+| Specimen | CRICOS | Older copy → newer own copy | Expected preserved | Refresh / canary receipts | Current canary |
+| --- | --- | --- | ---: | --- | --- |
+| 403d421e | 064466C | f49bcdd7 → e092acd7 | A$49,654 | 466212 / 466213 | PASS, 6442fd2a |
+| 471475e6 | 050336F | fe07f11e → fb67e1d4 | A$47,652 | 466214 / 466215 | PASS, 1178bf64 |
+
+Both previous failures were READER_PROVENANCE_FAILED on older builds. Live read-back is zero held of five fee specimens. 121207A fee row `2a9275be` is still active; sent to S1-Acceptance for independent check before S1-UniAdmit acts. No withdrawal or admission in this lane. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743124&range=A618).
