@@ -5963,3 +5963,14 @@ All 39 active courses are fee-blank for 2027 international tuition. Every curren
 | UNSW Canberra | 96 UOC | A$96,924 | 10 | 085754K, 085772G, 085777C, 085781G, 085791E, 085792D, 085797K, 085798J, 114617H, 114618G |
 
 [Individual course IDs, Handbook pages, copy IDs, hashes and signed jobs](../../universities/22657140-unsw-2027-hdr-fee-review.csv), rows marked `MATCH_FOR_ACCEPTANCE_REVIEW`. UNSW 110672M is outside this list; Layer 4 item `cc656821` remains pending.
+
+### 29 Dec 2026, 02:32:19 AEDT · S3-FieldConfig closeout
+
+- Verified UNSW 2027 row 1240 and AU53 I8:J8. University record and lessons updated. READER-STATUS returned 28 exceptions; FIELD-COVERAGE-ALL returned 53 rows. UNSW fees remain 281 of 610, 329 gaps. All 39 reviewed HDR rows are still active and fee-blank.
+- The two rules for ANU 096442B and Southern Cross 022342G remain ready: their current bound target copies still match, and each five-page ordinary-code control set remains negative, 12 same-hash signed copies on ab625ae58695. #2629 remains open, and the live identity function and rule key are absent. No setting or run on either university.
+
+RESULT: UNSW HDR fees | 39 matched 96-UOC programmes posted for S1-Acceptance; signed schedule job 1415956a; 39 fee-blank, 0 admissions.
+NEXT: Check S1-Acceptance’s verdict and the governed HDR fee writer. Set the ANU and Southern Cross rules when #2629 is live.
+RESTART LINE: UNSW Sydney | 2027 HDR fees | 39 matched 96-UOC programmes, v32 active | 1415956a and FC-96 manifest | S1-Acceptance and governed writer; 110672M Layer 4 cc656821 pending | keep fee gaps open, set ANU/SCU absence rules only on #2629 LIVE
+LESSON: A faculty and load match establishes applicability for review. Preserve the amount as an indicative programme total until the governed writer can carry that basis.
+Finished: 29 Dec 2026, 02:32:19 AEDT
