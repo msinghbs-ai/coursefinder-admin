@@ -5666,3 +5666,9 @@ LESSON: Check where the proof engine puts its word boundary. A label ending in p
 Finished: 28 Dec 2026, 17:32:44 AEDT
 
 STARTED 28 Dec 2026, 17:50:06 AEDT · restart · Check Murdoch first-year proof and current CQU exact-key releases.
+
+- **28 Dec 2026, 17:55:39 AEDT · Murdoch University fees · Release 359 confirmed.** The first-year issue is expressible in configuration. The full golden panel now matches 5/5 with first-year proof passing, on the same mapping SHA and signed build as FC-191. Supplemental job `99285657-f870-4e17-a245-046230ca02b5` plus `cd224d6d`. The six refused fees remain active and visible in both v3 consumers. Their original signed sources and four current page families independently exclude the assigned CRICOS codes. Exact fee row, source and job IDs are in the [Murdoch university record](../../universities/fbe38fea-murdoch.md). Historical BI373 and MI273 did not provide current exact eligibility. Murdoch v34 and control 479ca8d6 stay held for S1-Acceptance. No activation, withdrawal or admission. Murdoch 2027 A359:L359 and AU53 I32:J32 verified. Eight stored reads, zero captures or AI, estimated US$0.004 compute. Both coverage reports reran, Murdoch remains 62 fees / 21 links / 39 starts missing across 192 courses.
+
+HANDED-ON 28 Dec 2026, 17:55:39 AEDT · Murdoch University · next: independent first-year proof and golden specimen review under release 359; exact six retained fee rows in the university record.
+
+CLAIM 28 Dec 2026, 17:55:39 AEDT · Central Queensland University · f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6 · official links for nursing/diploma test cases · S3-FieldConfig
