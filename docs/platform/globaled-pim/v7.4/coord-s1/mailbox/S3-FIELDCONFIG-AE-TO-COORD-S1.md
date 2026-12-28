@@ -3105,3 +3105,5 @@ CLOSED 29 Dec 2026, 00:58:42 AEDT · La Trobe academic_entry · 188 broad/strict
 CLAIM 29 Dec 2026, 00:58:50 AEDT · Western Sydney University · academic_entry India, Nepal, global only · reconcile exact current gaps and source deltas; no other lane fields.
 
 29 Dec 2026, 01:03:25 AEDT · CLOSED WITH BLOCKERS · Western Sydney University | academic_entry · 302 active, 175 strict gaps (173 broad) × 3 = 525 exact reasons; c9b321e2; 21 scope register rows verified. 7 signed stored copies (898b8dd8 / 3a93b385); no typed proof, no draft/switch/gain/credits. P0 six India rows still active GPA5/6 not published 50/55/60%, exact IDs in record; COORD/S1-Acceptance please route targeted correction only, not whole matrix. 079495G wrong-code selected source; 4 old notes inactive, both codes active; main lane owns exact source. Record 00fd40ec, lesson 1b99f533. Next UTas.
+
+29 Dec 2026, 01:03:41 AEDT · CLAIM · University of Tasmania (UTas) | academic_entry · live rank 154 broad gaps; current pins, existing India/Nepal/global reasons and central guide proof; stored only, no other module.
