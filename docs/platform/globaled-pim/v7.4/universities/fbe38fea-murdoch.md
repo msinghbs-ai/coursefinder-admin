@@ -333,3 +333,30 @@ The seven matching live 2027 amounts have stored basis `indicative_annual`; each
 Handoff on release 358 §3. Existing v34 and golden specimen `479ca8d6` stay held under the 17:35 COORD-S1 notice. No saved successor, fee change, specimen refresh, switch-on or admission. 192 active, 62 fee gaps, 21 official link gaps, 39 dated-start gaps. Eight stored reads, no capture/Firecrawl/AI, US$0.004 estimated reader compute. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743156&range=A358%3AL358).
 
 Lesson: Check where the proof engine puts its word boundary. A label ending in punctuation can fail an otherwise exact match, and a matching amount still needs the printed fee basis.
+
+### 28 Dec 2026, 17:54:42 AEDT · Release 358 §3 · Full fee-control panel and six retained rows
+
+Stored preview `99285657-f870-4e17-a245-046230ca02b5` completed 8/8, zero failures, exact evidence hashes, signed build `ab625ae58695`. It used the same isolated correction and mapping SHA `6d7be9c80a3bdcff1ac6680a439930fcee1ecd1aeb73197cacda723e4111ef9e` as `cd224d6d-9c29-4665-947a-774ff9eab441`. Every tested fee preserves the printed 2027 international first-year amount with `basis_proved=true`. The newer proposed B1393 replacement `ee28f29a` passed in `cd224d6d`. The pinned control also passes extraction in the new preview.
+
+| Golden control | Pinned copy | Printed CRICOS | 2027 expected and read | Live state |
+|---|---|---|---|---|
+| `479ca8d6` | `f23671a9` | 103899F | A$44,040 | Held |
+| `eb3ad53a` | `f2f7128c` | 119506H | A$40,800 | Open |
+| `989b0139` | `f4c4d37a` | 0101258 | A$39,600 | Open |
+| `993eb8d3` | `f50f95db` | 116231K | A$54,682 | Open |
+| `c344bd70` | `f5db6938` | 052860C | A$41,880 | Open |
+
+Six held annual 2026 fees verified active in the catalogue and identical in Website v3 and Zoho v3. Original page-text attestations match each source SHA. Each cited copy prints the other registration in its CRICOS field and omits the row's registration. Current signed reads of the four page families confirm the same other registrations. The four corresponding 2027 fees already exist against their own registrations.
+
+| Held CRICOS | Fee row id | Both v3 feeds | Original copy / signed text job | Printed CRICOS | Newer signed copy |
+|---|---|---|---|---|---|
+| 027663E | `8a1b0499-151f-447a-bb4c-ebdbdaa5a885` | A$44,560 | `7d7a4ac3` / `b36254c6` | 108655H | `170da314` |
+| 040026C | `9a9c9d93-1bf7-451f-96c0-b56b03952e51` | A$41,990 | `a843d159` / `70c74935` | 112644K | `c1d9fbb3` |
+| 079334C | `001ac3f3-2557-4b94-9bc5-b5dbd1ad628f` | A$41,990 | `a843d159` / `70c74935` | 112644K | `c1d9fbb3` |
+| 096792B | `cf766ae9-b605-47b2-8b0d-d647e0beb8ab` | A$38,940 | `444eed5d` / `c64b16dd` | 057228J | `65a9276d` |
+| 102199J | `73b0a057-9c2d-47c2-ae17-05e455e11a2d` | A$42,250 | `1cdfd960` / `70c74935` | 116844C | `c1fffd79` |
+| 108257M | `b455c181-0816-4dae-9ed8-1857f97abbc7` | A$41,990 | `a843d159` / `70c74935` | 112644K | `c1d9fbb3` |
+
+Two first-party historical records clarify scope. The 2024 international guide links 096792B to MI273. Today's M1273 course page directs international applicants to the Advanced programme, while the 2027 fee rules still list M1273 at A$40,800 per EFTSL. This leaves current eligibility and the MI273-to-M1273 identity join unresolved. The 2025–26 undergraduate guide links 102199J to BI373. The 2027 fee PDF search did not find either old code. These sources do not support admitting a 2027 fee for either registration. [Historical accounting guide](https://cdn-blob.murdoch.edu.au/mu-website/mu-docs/librariesprovider5/default-document-library/international-guide-2024.pdf#page=20) · [Current accounting page](https://www.murdoch.edu.au/course/postgraduate/m1273) · [2027 fee rules](https://cdn.murdoch.edu.au/mu-docs/default-source/published_published_files/fee-rules.pdf#page=32) · [Historical nursing guide](https://cdn-blob.murdoch.edu.au/mu-website/mu-docs/librariesprovider5/default-document-library/undergraduate-guide-2025-26.pdf#page=52)
+
+COORD-S1 independent review pending. Specimen 479ca8d6 and draft v34 stay held. There are 192 active courses, with 62 fee gaps, 21 link gaps and 39 intake gaps before and after. Eight stored reads, no captures or AI, estimated US$0.004 reader compute. No activation, withdrawal, admission or receipts.
