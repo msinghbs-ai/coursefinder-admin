@@ -3475,3 +3475,6 @@ STARTED 29 Dec 2026, 01:52:51 AEDT · restart · English-only: fresh mandates, l
 - CLOSED · 29 Dec 2026, 02:02:32 AEDT · Alphacrucis College · English only · 70/87→70/87; 17 reasons, no draft/test/switch/receipt/gain; Sheet L12/H41 verified; 0 credits and capture. Next Charles Darwin University.
 
 - CLAIM 29 Dec 2026, 02:03:03 AEDT · Charles Darwin University · 6f5cb7f7-7c70-4c06-970f-f368c3a786e2 · English · S3-FieldConfig-EN · 140/156, 16 gaps; both Sheet tabs/AU53 H31 read; lifecycle and signed delta only.
+
+- BLOCKER · 29 Dec 2026, 02:04:23 AEDT · Charles Darwin University · English · 16 exact reasons 0f8e36ad8b229a2d99e557b501b4f5135b593351 · new b072b0a4/7721147f own 117203F Sydney exchange partner-only, no numeric IELTS; 10 withdrawn rows verified unchanged, 053291A two retained HOLD. Layer 4/EN/main lane and COORD-B6 · current applicable source/group and independent qualification/writer LIVE.
+- CLOSED · 29 Dec 2026, 02:04:23 AEDT · Charles Darwin University · English · 140/156→140/156; 16 reasons, 0 new jobs/drafts/switches/captures/credits/admissions/gain; Sheet L12/H31 readback. Next Southern Cross University.
