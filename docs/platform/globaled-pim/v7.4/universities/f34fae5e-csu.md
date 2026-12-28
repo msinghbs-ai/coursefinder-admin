@@ -181,3 +181,7 @@ Fresh job references 24 reads for 22 unique missing keys; 24 active gaps not rep
 | 120704C | 936817c9-2867-4ca3-928a-d7084141dfcd | ed513558-05bb-44d6-a026-88e8170df44a | No IELTS label/typed proof; own-course/central policy scope or identity review; prior/marketing/subject pages not authoritative |
 
 28 Dec 2026, 07:00:32 AEDT · Register Charles Sturt 2027 L12 / Field Configuration AU53 H30 exact appended values verified; adjacent cells and all returned metadata unchanged. Final coverage unchanged 67/21/46; retained digest aa35b446446d5b19bd0a2b1bbf664787 / e7706a1c90bb32cfb0227fe99585d9fb identical. Website/Zoho no changed values to verify. No visual rendering. No fresh proof-supported draft, rule or activation. COORD review candidate, B6/Gate C and source scope remain.
+
+### FC-168 · 28 Dec 2026, 11:36:12 AEDT · overview reader disposition
+
+Five hash-matched signed copies in `46249d8d` and `2d117975`. 001257M, 007607A and 0101014 return not_course_page before heading selection, 0101018 has an own section, and 0101020 returns metadata only. Investigate the exact page-type guard input for the three and wait for S4-DESC's additional cases. No selector or admission. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743152&range=A354).
