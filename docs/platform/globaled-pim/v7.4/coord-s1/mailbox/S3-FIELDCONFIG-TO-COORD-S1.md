@@ -5525,3 +5525,12 @@ LESSON: Account for verified corrections separately from total gap movement. A s
 Finished: 28 Dec 2026, 11:58:40 AEDT
 
 STARTED 28 Dec 2026, 12:23:20 AEDT · restart · Verify COORD-S1 decisions and continue the next eligible course field.
+
+- **FC-175 · 28 Dec 2026, 12:33:11 AEDT · COORD-S1 12:30 §2, read-only before refresh.** Curtin's two and Griffith's first three checks failed provenance on older builds despite matching retained hashes. Griffith's other two failed the fee-year comparison. Current stored checks use Curtin `9c9866b8` / `46d79454` and Griffith `36394590` / `2164948e`.
+  - Curtin `403d421e`: older build 9ad4666be590; newest own same-URL `e092acd7` prints 064466C / 2027 international first year A$49,654.
+  - Curtin `471475e6`: older build c769bd8e2940; newest own same-URL `fb67e1d4` prints 050336F / 2027 international first year A$47,652.
+  - Griffith `04070ab3`: old provenance hold; current build can read A$37,500 on the original `5b0a274b` but newer stored `7c2dcacf` is not international.
+  - Griffith `17724a84`: old provenance hold and historical year_not_associated. Newest same-address `c803ee2c` supplies no match; October copy `542e4035` supplies the expected A$43,000, but needs current-source confirmation.
+  - Griffith `1b89becc`: old provenance and not_international_view; latest two same-address copies `4256f46f` / `82314c0c` have no match.
+  - Griffith `950e7d41`: field drift / year_not_associated; newest `b953387b` has no match, October `de39c4f8` supplies A$48,500 but needs current-source confirmation.
+  - Griffith `a9a38189`: field drift / year_not_associated; latest `14979614` and prior `32ab7433` have no match.
