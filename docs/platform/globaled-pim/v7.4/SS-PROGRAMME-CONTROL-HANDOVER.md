@@ -70,24 +70,26 @@ manifest 837120b5992d39e4398c685469812b5a, ACU 084317F exact four-state
 projection and receipt log independently confirmed (52173999398). Acceptance
 (f) conditional CLEAR 09:10, exact #2579 f2801d9a, COORD go on/after 30 Dec,
 quiet window, pre/post 393, actual receipts incl. separate refresh and both feeds.
-R386–388: #2637 LIVE independent 04:40 (migration229650, MD5
-f1d6fc4f, :03 20.5s/:33 40.1s, clean hour57 successful/max50s);
-actual >45s continuation / isolated DB/container proof separate.
-#2629 f4125f4b qualified T20/T06; de7f271d stage3 ANU096442B and
-SCU022342G refuse reaches write; COORD 05:05 STOP. cc2a2f93 stage4
-test-only push after freeze, stage4 start writer not exercised; no merge.
-COORD must choose exact head and no-window fence: key-first + two owner
-rule readbacks before merge (recommended), or authorised reversible
-configuration hold proven for both paths. Build/Acceptance exact full green
-stage3/4 both writers, live receipts/both feeds. Do not weaken or bypass.
-Then #2632 4b4974d9 four named refusals/heading stop; #2638 89afc7e2
-gaps screen+Layer4 and both function fixtures; remainder.
-#2579 b429798d byte-identical 229700/710 renumber PASS, draft; renumber
-again above any earlier merge; step1 on/after30 Dec only exact-head
-Acceptance, fresh quiet window, 393/fingerprints, COORD GO.
-Build 04:16 STARTED, latest result visible with clock-ahead stamps; next
-promise <=06:16 unless real finish/rebook verified. 05:15 duplicate run
-stopped by owner; PC no schedule actions.
+R389–391: #2637 LIVE independent f1d6fc4f, 70/70 job417 max56s;
+actual >45s continuation/isolated DB vs container proof separate.
+Key-first Identity-RegisterCodeAbsentKey approved and recorded; no value
+or reader until live. Build preflight/rehearsal/Acceptance PASS/full green,
+then FC exact ANU096442B/SCU022342G rule readbacks before #2629.
+R391 builds #2632 refusals concurrently; may merge first if cleared.
+COORD/Build reconcile migration ordering above actual live head, including
+key if not live, #2629 229660 and #2579 229700/710 if #2632 229800/810
+lands first; exact new-head qualification, never bypass key-first.
+#2629 cc2a2f93 full suite green but prior stage3/4 real failures, none of
+current heads approved to merge. Last push no-op key registration, exercise
+stage4 start AND fee writers and restore stage6 start:not_offered assertion.
+One independent exact READY diff from f4125f4b; full green, deployed
+MD5, all four-field receipts both consumers ANU/SC, 393 ACU/NIDA unchanged.
+#2632 4b4974d9 four refusals/heading stop and size, #2638 89afc7e2
+gaps screen+Layer4/both function fixtures; remainder under existing order.
+#2579 b429798d draft prior renumber PASS, renumber above actual live;
+step1 on/after30 Dec only exact head/Acceptance/quiet window/393/COORD GO.
+Build 06:17 STARTED scheduled06:14; check milestone by08:17 unless earlier
+promise/finish/rebook. Previous04:14 finished05:28, duplicate05:14 stopped.
 PA 28 Dec 06:08–09/06:48 / R335–339: COORD records matching/proof/order
 in README Architecture decisions; reserved PA scope unchanged. Configured
 country register code unique within university (AU CRICOS, NZQA, Ontario
@@ -171,7 +173,7 @@ A15/R377 #2635 deployed; first50 exact receipts469281–330, 49 PASS.
 692 further writes, Acceptance675 PASS/17 wrong, Paramount120811M neither
 feed. Hold exact18 corrective keys incl000989E; R378 all18 still active, stop ALL
 further description writes pending §3/4. R382 PA119 person-only rank6/auth.uid UI, all18 active, no impersonation;
-receipt/reverse/both feeds before resuming any description writes. 30 exclusions, duplicate
+receipt/reverse/both feeds still required for the eighteen corrections. COORD06:03 ends only its own pause after Build answer; 20 manually screened owner receipts470592–611 (8 AU) not independent first fills; no blanket reopening, PC no write. R391 marketing size only, rank held. 30 exclusions, duplicate
 holds, no large-university replay; ~20 small providers only under owner.
 Whole opening sentences ≤360 chars/≤2, exact own stored overview, no reword
 or cut; meta held. Lag/error/not_in_feed not full acceptance. #2636 QA draft
@@ -207,7 +209,7 @@ LT18 false starts receipts470112–129 both feeds blank, dated count unchanged.
 List15 20+3 withdrawals 470138–160 owner Zoho v3, Website+exact added3
 both feeds missing. Lists16–18 335 unique starts withdrawn receipts470183–517,
 145 courses both feeds owner; three Melbourne Poly held. UNSW119744E Term3
-separate COORD receipt/both feeds due. 56 calculated fees PASS,55 receipts
+receipt470576 both feeds sole15Feb2027 confirmed; no first fill. Griffith list14 PASS5 receipts470587–591 owner, 9 held; not-for-international is not not_offered. R241 approved not LIVE; 25 distinct scope rows, current applicable identity and independent exact receipts required. 56 calculated fees PASS,55 receipts
 470518–572, Divinity053016J GOLDEN_PAGE_HOLD; five derived feed figures
 need COORD contract proof. 22 closed fees separate, no inferred write. Deakin089916J stays held. PA120 VU requires personal authority;
 PA121 Torrens five authorised, receipts/both consumers due. UQ32/9 other-code
@@ -270,6 +272,22 @@ actual Melbourne finish time and existing next booking.
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
+
+### 29 Dec 2026 · 06:16 AEDT check · PC-R391-20261229-0616 · key-first approved, parallel B6, corrections reconciled and current owner proofs
+
+**Resume/authority.** Previous records-only [Admin #6573](https://github.com/msinghbs-ai/coursefinder-admin/pull/6573) merged d63c618ad25206a0756df1d98971579ed0d34689 at 05:24:12 AEDT; main MD5 independently rechecked 3426d2d2c7171b22a5ad42703e77237a / d6d07a7cb61c95e2d27c5dadd467af64. Evidence cut [dfb49650](https://github.com/msinghbs-ai/coursefinder-admin/commit/dfb49650dda25adfd6326bf53a6e773c97f1a28e) plus four later main commits: Build STARTED 06:17 and AE ACU closure/lesson/record. Both mandates, AOM, current checkpoint, five mailboxes, decision authority, relevant owner/QA/acceptance evidence and open claims checked. R389–391 supersede prior deploy order. 04:14 Build work finished 05:28, prior 05:14 duplicate stopped 05:26, mailbox ACK 05:46; no missed two-hour commitment. Actual new Build STARTED 06:17 (existing 06:14 booking), next two-hour milestone check by 08:17 unless earlier promised/finished. PC original hourly :16 enabled; obsolete duplicate confirmed paused; next hourly occurrence 07:16 AEDT. No new agent, task, production job, register transfer or duplicate UNSW relay.
+
+**R389–391 key-first APPROVED, not live; sequence risk.** COORD 05:35 adopts A and rejects B (rollback reinstates older active settings, not a hold and not a four-field fence). R390 records **Identity-RegisterCodeAbsentKey** under item 2, one migration registering all.register_code_absent_patterns label/description only, no value/readers/country/university catalogue. Build preflight/rehearsal/live-dry-run, non-author Acceptance PASS, full green governed automerge; no PR open at check. Key LIVE/readback → FC exact two rule values set/read back → #2629 registration no-op/removal, stage 3 refusal, stage 4 both fee/start writers exercised, restore missing stage 6 start:not_offered assertion (Acceptance 05:47; do not change header instead), one READY diff from f4125f4b. FC owner staged ANU096442B signed 468ba261 1/1, controls8654e61f 0/5; SCU022342G fbc08205 1/1, controls2fb82da0 0/5; key not live, no value proof. Current [Pilot #2629](https://github.com/msinghbs-ai/coursefinder-pilot/pull/2629) cc2a2f93 unchanged, full suite [52354628950](https://github.com/msinghbs-ai/coursefinder-pilot/actions/runs/52354628950) now green incl shards, dry-run/security/frontend; automerge skipped, actual standalone stage3 red and stage4 red retained; no approval of this head, no live release. Exact new-head independent PASS, full green incl stages, deployed MD5, all four-field receipts at ANU/SC from deploy to LIVE and both feeds, actual fee timing, 393 + ACU/NIDA unchanged; no weakening, run or replay.
+
+R391 explicitly enables #2632 refusals in parallel while key PR checks run, then #2629 last push, #2638; #2632 may merge first on own green + independent clearance. At cut #2632 4b4974d9 (229800/810) and #2638 89afc7e2 unchanged drafts. **COORD → S1-Build once:** reconcile migration ordering before any merge: if #2632 lands first, 229660 is below live 229810, as is the key-only migration if not yet live. R391 explicitly calls renumbering #2579 229700/710; confirm the key-only and #2629 sequence/numbers above actual live head as applicable, no collision or skipped migration; requalify exact renumbered head(s), preserve key-live/owner-readback before identity. If key already live, renumber #2629 only as applicable plus #2579. No implementation by PC. #2632 four refusal fixtures and sized original comparison, whole clause/identity/audience, first50 real receipts+both feeds; #2638 gaps screen/Layer4 and two functions. #2579 b429798d draft, only ACU/NIDA step1 on/after30 Dec COORD GO, exact head/manifest, quiet window, pre/post393/rollback/both feeds. Do not duplicate author claims.
+
+**Reconciler and corrected data (not fills).** S1-Acceptance 05:47: job417 70/70 successful over70min, max56s; #2637 LIVE MD5 f1d6fc4f retained, baseline393 digest705cf2cd unchanged. Compare prior57/max50s; actual isolated >45s continuation/retained work and DB vs container time still separate missing proof, no new measurement claimed. Prior 335 starts +55 fees now independently confirmed receipts, no new first fill. UNSW119744E Term3 row37613496 receipt470576 confirmed by Acceptance/COORD: both feeds only 15Feb2027 retained, 63500 unchanged; independent confirmation of earlier 085777C receipt470174. Griffith list14 independent unique sorted row-ID MD5 63c710084789b8eb06e69139dd9e188c (8 dated), PASS5 incl3 dated, owner receipts470587–591, both v3 feeds preserve other starts in three courses; 9 remaining held (011433F/044347J/083392C). COORD 05:35 explicitly “not for international” is not not_offered; UniAdmit asks Acceptance exact supported decision before withdrawal, no L4 alias or bypass. PC verified [NOT-FOR-INTERNATIONAL-24.csv](https://github.com/msinghbs-ai/coursefinder-admin/blob/dfb49650dda25adfd6326bf53a6e773c97f1a28e/docs/platform/globaled-pim/v7.4/coord-s1/acceptance/NOT-FOR-INTERNATIONAL-24.csv) 25 rows MD5 321d2bec89bc44519111de8a26667b57: 18 all-international, 5 visa-only, 2 direct-entry-only, not blanket absence; most old copies require applicable current source; R241 Outcome-NotForInternationalStatement approved not LIVE. Curtin108520A live withdrawal provenance cited wrong domestic f6a6c3f9; alternate b49c45d1 text no printed code. COORD/Acceptance revalidate own current signed applicable identity and exact withdrawal receipt/reversal decision, not infer or restore. Divinity053016J GOLDEN_PAGE_HOLD and five derived fee/consumer contract proofs remain held (no repeat alert).
+
+**Changed link/fee/description evidence and authority.** Acceptance 79 link comparisons: 50 same, 29 different (12 own-code PASS,14 same-award competing majors keep,3 HOLD 098526D/093744A/075490A). 075490A points at 029294J; 108334C shows 052456D/055693M; 3 wrong active links, no withdrawal route. 12 bindings pending Layer4, not fills. COORD first-use delegated link after #2629, exact receipt/reverse/both feeds; UNSW085786B/0100683 COORD, ANU070007B after rule values; four same-page proofs missing and LT0100862 discontinued not archive. MIT21 fee list waits #2630 amount_by_header and campus note, current reads2025 not2027 and code070365B typo, no registration or write. TAFE0101407/109308H/110617G replacement PASS awaits PA personal action confirmation requested once by UniAdmit; 114595J/117454J/117453K annual32000 refused year/audience request1326387, 117455H/117456G totals not annual, four lack clean row. Owner signed correct-year/audience proof, no re-run. R391§3 sizes marketing-word change only after B6, 51 of408 sampled failed in whole/part, ranking held; no code before COORD reads, no inferred yield. COORD 06:03 explicitly ends **own** pause after Build answer 378§3; 20 manually screened description writes owner receipts470592–611 both feeds, eight AU on 06:05 note. Owner evidence only, independent exact old/new/source/receipts and both consumers needed before accepted first fills; PA119 eighteen correction keys still need actual person-authorised correction and independent readback, cannot treat own pause ended as blanket reopening. Sample408/1021 reasons224 identity,51 marketing,23 L4,26 duplicate,27 quote,31 verified,26 other. S4-DESC owns 176 remaining field reads; PC no duplicate.
+
+**Owner-specific changes, no transfers to PC.** UTS ten signed description pages d52819e0 13/13 callback but exact H3 inventory never appears in selectable section (10 no_section); direct ENGINE 05:30; S1-Build boundary against same stored bytes, not widened quote/duplicate. UTS 106139M/118359M own international proof agrees Feb15 2027 (274895c6/49b52ecb, f420f640/d7b2786e): source pointer only; 084099M two dates still unproved under intl audience. UTS 098058E/098063G/112843C three info-pack/enquiry form links both feeds, owner signed b8e87f6b/db5e87db/70babec5, job4fa4bbb0, regex refusal affects only3/295 + seven controls, unsaved; COORD/owner independent exact correction route, not activate. UTS six HDR 18 component-empty rows with writing-only evidence00b7bd5e; distinguish TOEFL scales, no fabricated other minima, current governed B6 + 5+1+1+1 qualification. JCU40 old links18/22, 0100451 own intl2027 candidate dd0e91ab/e8dfe223/81e71412, refind retains prior2026 then scoped replacement held; Band P exact branch-column untyped, 031833B current binding six starts retained; zero gain. WS52/RMIT claims intact. AE CQU released by COORD 05:35; CSU closure63 exact gaps, 64/64 literal matrix and32/32 consumer pairs, 068972G/103012F country-null 65/60 separate from named IN/NP, consumer label QA; 022012C domestic clause inside intl title rule173 no wider audience, 107935H/107953F progression not direct, 120702E/120704C conjuncts retained. Murdoch closed with blockers189 active/61 broad/88 strict, 264 scope reasons and567 total,9 signed reads,4 global clauses held; selected-country payload not generic selector. ACU claimed06:10 then actual closure with blockers06:14:12, 149 active/57 broad/60 strict,180/180 scope and447/447 all,9 signed own reads job1db007ac; existing AE-91 P0 active rows2c9f11d2/51e9691e wrong NEB percent labels and00452205 incomplete Foundation alternatives. 073628D own Year11 vs provider TPP/diploma Grade XII NEB GPA2.8 OR separate Proficiency Certificate65%; governed course override/scale/alternative correction and independent consumer proof, no mutation or implicit inheritance. Next AE owner Charles Darwin54 broad per restart, no claim reassigned by PC.
+
+**Comparable result and next check.** 05:56 AU53 snapshot denominator11,128: basic complete5,203; links8,383; fees6,453; dated starts6,383; English9,873; AE5,511; desc6,866 all unchanged vs04:56. Eight later AU description owner writes not independently verified retained first fills; zero independently verified net new first fills this check, not zero owner activity. Preserve 132 comparisons/23 exclusions, AU53-36 #3840 Sydney00026A UNSW00098G handoff already received, historical14+1 #3831/#3832 vs#3836 freeze, UNTETHER-01 all holds/gates, D82/AER53/English/typed field/source/identity/locks, costs/settings/G1–G4, actual receipts both consumers, 18,453 parked until #2271 and field fingerprint fix deployed/rules stable. Next existing 07:16 AEDT: check key PR and #2632 exact heads/ordering/owner values, Build promise only once, new acceptance/receipts/scoreboard and claimed owner evidence. No PC SQL/captures/settings/paid calls/production write/register or Pilot release.
 
 ### 29 Dec 2026 · 05:16 AEDT check · PC-R388-20261229-0516 · reconciler LIVE, identity deploy fence and verified correction-list reconciliation
 
