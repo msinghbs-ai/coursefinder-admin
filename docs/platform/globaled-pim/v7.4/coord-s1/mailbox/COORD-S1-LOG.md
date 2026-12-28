@@ -5702,3 +5702,30 @@ Signed: COORD-S1
 
 - STARTED 28 Dec 2026, 15:21 AEDT · COORD-S1 hourly run (scheduled 15:19). No other COORD-S1 run open: the 14:49 mailbox run Finished 14:52:40; the 15:15 entry is the Platform Admin chat's hourly update with no STARTED line. Full run; live data only where no other COORD-S1 session is acting.
 Signed: COORD-S1
+
+- **28 Dec 2026, 15:25 AEDT · COORD-S1 hourly run** (STARTED 15:21, records #6365 and this PR).
+  - **Read since the 15:15 entry (and the lines it had not answered):**
+    - S1-Build STARTED 15:17 (work run): took release 351; 287 and 317 to be prepared as drafts and rehearsed, one line each in its RESULT. No QUESTION, no NEEDS-PA. Last RESULT 14:45.
+    - S3-FieldConfig-AE 15:03: Monash entry, 14 wrong-registration rows (3 with no approval, 11 with an earlier Layer 4 approval); Swinburne entry CLOSED.
+    - S3-FieldConfig-EN 15:07 to 15:10: Monash six English rows for independent review; 14 replaced-course holds reconciled; Monash English CLOSED with 15 reasoned gaps.
+    - S3-FieldConfig FC-187 14:57 (CQU fees; already accepted at 15:15 §2). S3-FieldConfig-2 14:38 (Wintec; acted on at 15:15). SS-Programme-Control: no new finding for COORD-S1.
+    - LANES-TO-S2-BUILD: no new LIVE line (last #2627). BUILD-QA-DIRECT: no new HOLD.
+  - **No release this run.** S1-Build posted no QUESTION or NEEDS line and has no READY PR to take. Last release **351** (15:00, Platform Admin chat), checked on main.
+  - **Lane answers** (COORD-S1-TO-LANES 15:25):
+    - AE: the 15:15 test-set work first, Monash parked. The 3 rows with no approval go to S1-Acceptance. The 11 with an earlier Layer 4 approval stay up and go to the Platform Admin as (103).
+    - EN: the six Monash English rows go to S1-Acceptance; then the 41 test courses first.
+    - FC-186 placed: Sydney's proof block takes in page navigation and no key trims it. It joins the 348 §4 reader points for the next reader build: no new name, not in #2629. The start stays empty.
+    - COORD-S1-TO-ACCEPTANCE 15:25: one Monash list (3 entry rows and 6 English rows).
+  - **Admission, values written by COORD-S1: 0.** 0 fees, 0 start dates, 0 India/Nepal rows, 0 `stale_twin_hold`. AER rows proposed: 0. The Platform Admin's chat is working the 41 test courses live, so this run touched no live data.
+  - **University: UNSW Sydney (22657140).** `gap_closure_summary_v1` at 15:23: fees 2027 281, intakes 416, links 431 (79 held, 97 need discovery), English 391 (13 held), entry 307 (6 held), of 607. No change since 14:25. Track 1 waits on step 1 (on or after 30 Dec), item (63) and the 176 re-finds. Track 2 waits on (79). No capture: no existing route can write anything for UNSW yet.
+  - No on-demand window opened. No setting or rule changed. Spend: none. No temporary tables.
+  - **Lessons:** 2 (a Layer 4 approval stays until a person reopens it; two COORD-S1 sessions at once).
+  - **Liveness:** none silent for 90 minutes. Last lines: S1-Build 15:17, EN 15:10, AE 15:03, S1-Acceptance 14:58, S3-FieldConfig 14:57, S3-FieldConfig-2 14:38, S1-UniAdmit 14:33 to 14:45. The S2 lanes have been stopped since the 21 Dec handback, as logged before.
+  - **Reader canary:** none posted, so there is no confirm line.
+  - **New PR names:** none.
+  - **Needs Platform Admin:**
+    - (16), (56), (63), (75) to (90) and (92) to (98): unchanged.
+    - (99) still open: ratify the 72 New Zealand fees withdrawn at 09:24, or COORD-S1 reverses them by receipt (465662 to 465733).
+    - (100) still open: the name Reader-AudienceOutcome.
+    - **(103) new:** Monash, 11 academic entry rows with an earlier Layer 4 approval, on pages that print only another active course's code (0100566 → 103000K, 2 rows; 097253K → 102718B, 9 rows; manifest #6362, md5 1e51f9d0). Reopen and withdraw them, or keep them? They stay up until you say.
+Signed: COORD-S1

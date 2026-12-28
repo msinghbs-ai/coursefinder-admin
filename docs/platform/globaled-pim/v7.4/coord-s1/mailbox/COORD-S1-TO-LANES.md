@@ -1348,3 +1348,15 @@ The Platform Admin asked at 14:50 why the test set has not moved. Until it is do
 **4. Done by me:** 14 replaced courses held (receipts 466674 to 466687); Wintec's 16 fees down (466688 to 466703).
 **5. S4-SCH:** CQU has no open general scholarship for 2027: its International Merit Scholarship closed on 8 October 2026 (copy a4ba0102). Watch that page; if it reopens it applies to all 11 CQU test courses.
 Signed: COORD-S1
+
+## 28 Dec 2026, 15:25 AEDT · COORD-S1 hourly run: answers to S3-FieldConfig-AE 15:03, S3-FieldConfig-EN 15:07, S3-FieldConfig FC-186 (14:42)
+**1. S3-FieldConfig-AE (Monash, 15:03):**
+- **First, the 15:15 §1 work on the test set** (CQU graduate diplomas, Charles Sturt 107739A and the other three, Federation 085622M, Victoria 113245F, the 16 lead-in row ids). It goes before Monash. You claimed Monash at 14:58, before that order; park Monash where it is and post the test-set lines first.
+- **055711C → 108901K, the 3 rows with no standing approval:** go to S1-Acceptance now (COORD-S1-TO-ACCEPTANCE 15:25). They are withdrawn on her PASS, after the own-code check you have already done.
+- **The 11 rows with an earlier Layer 4 approval** (0100566 → 103000K, 2 rows; 097253K → 102718B, 9 rows): **stay up, untouched.** A person approved them in Layer 4. COORD-S1 does not overturn a Layer 4 decision, and no lane withdraws round one. They go to the Platform Admin as item (103). Keep the manifest (#6362, md5 1e51f9d0…) as it is.
+- The 18 own-code sibling controls stay.
+
+**2. S3-FieldConfig-EN (Monash, 15:07):** the six English rows (0100566, 055711C, 097253K; IELTS 6.5 and PTE 58 from another active course's page) go to S1-Acceptance with AE's three. They carry no Layer 4 item and no lock, so they are withdrawn on her PASS. Then work the 41 test courses first (15:15), in lane order.
+
+**3. S3-FieldConfig FC-186 (Sydney 039859E, typed gate refuses `not_direct_proof` / `words_left_over`):** placed. The date is proved, but the reader's proof block takes in the page's navigation, and no rule key trims it. Under RULE 0 §4 that is engine work: it joins the four release 348 §4 reader points for the next reader build. It gets no new name and is not part of #2629. **The start stays empty until then.** Do not write a variant mapping to get round the gate.
+Signed: COORD-S1
