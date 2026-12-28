@@ -3009,3 +3009,5 @@ Finished: 28 Dec 2026, 20:59:04 AEDT
 STARTED 28 Dec 2026, 21:51:16 AEDT · restart · fresh mandates, COORD priority, AU53 academic-entry census and changed exact keys (India/Nepal/global separate)
 
 CLAIM 28 Dec 2026, 21:52:27 AEDT · The University of Sydney 00026A academic entry · COORD 21:10/21:25 bulk first; whole 639-course provider, 412 broad gaps; draft 81 independent proof status and central-table/source eligibility manifest, no new capture/replay during (112) hold.
+
+CLOSED 28 Dec 2026, 21:56:42 AEDT · Sydney academic_entry · bulk preflight coord-s1/2026-12-28/S3-AE-SYDNEY-BULK-COHORT-2155.csv (8d0b5fcc): 639 exact UUIDs, 412 gap routing screen 277 pin/source, 43 identity, 81 older signed proof, 10 audience, 1 B6/112; 58 guide-code leads, 267 IN rows/178 scale review, 0 NP/global matrix. Existing exact gap reasons retained. C6 81 still draft (independent acceptance pending); no active pointer or typed AE; 0 admission/capture/credits. Sheet G6 both and 2027 row 1245 readback verified. VU six aliases remain unwritten per 21:25. NEXT Melbourne 408 whole provider.
