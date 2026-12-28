@@ -1019,3 +1019,19 @@ Current build ab625ae58695. Page-text job `00b7bd5e-f6d9-47f4-b66a-80ec3a722013`
 | 110083K | `cd6e7226-009c-4f63-9a56-337b0ccf4622` | `4e5a4c38-119e-4973-8602-2067743e137d` / `ff9092d821f0e2136c8d59d030f76b67346df54b9d026a488956c16585423713` | `d41332c1-fa67-44c0-9157-7db24174adca` | `4da5e57d-83f2-4d4e-9629-6b97d6a61fae` O6.5 {}; `6994f7b0-96ee-4be3-9bb7-bb5de041fa0d` O58 {}; `dcbcfcf6-15bc-453f-9636-aecdf261b7bc` O79 {} |
 
 Owner COORD-S1 / S1-Build existing B6 retained correction and exact named-component/scale proof; independent C6 scope. No writer request or switch. 15 prior gap dispositions unchanged. No credit or AI.
+
+### 29 Dec 2026, 06:30:44 AEDT · UTS exact outstanding field reasons · S3-FieldConfig
+
+- AU reports: READER-STATUS 28 exceptions, FIELD-COVERAGE-ALL 53 universities. UTS: 356 active, 61 blank official links, 62 blank delivery modes, 119 blank descriptions, one campus gap, 97 fee gaps, 113 dated-intake gaps and 356 deadline gaps. Fees v34 older build and intakes v39 current. No catalogue, reader or consumer value written.
+- Reconciled the first three field gap sets to **119 exact course UUIDs** in the register (242 course-field gaps). Final native Drive read verified 119 next-action cells and five summary cells. Reason classes below are the first failed transition or review state, never a claim that a university does not publish the field.
+
+| Field | Course gaps | Reasons and next eligible action |
+|---|---:|---|
+| Official link | 61 | 59 current binding mismatches (including 121204D pending Layer 4 cf9c4706), one bound record still without a canonical URL, one unbound. Require own exact course source and governed link route. |
+| Delivery mode | 62 | 57 current binding mismatches, one unbound, four bound without eligible course proof. 082432G has Course not found; 098058E, 098063G, 112843C are info-pack forms. Same four have no delivery value in 4fa4bbb0. The two Foundation awards have City Campus in the CRICOS relation, which proves campus only. |
+| Description | 119 | Actual live description proof returns 61 NO_BOUND_PAGE, 24 IDENTITY_NOT_THIS_COURSE, 15 DUPLICATE_TEXT, 10 DESCRIPTION_NO_SECTION, 6 DESCRIPTION_POLICY, 3 LAYER4_PENDING and 0 ROW_VERIFIED. Three Layer 4 course codes: 080272B, 096873A, 118277B. The ten boundary cases stay with Build (d52819e0). |
+
+- No exact single-code, non-truncated, hash-matched current page in the stored CRICOS page index for 082432G, 082433G, 088932F, 098058E, 098063G or 112843C. For 088932F the active CRICOS course record is present (`44a99cb5`), but there is no course-to-campus relationship. Keep the missing campus distinct from course registration. Source-site capture refusals remain as previously recorded.
+- COORD-S1 06:35 / release 392 §2(a): three published info-pack URLs are wrong and are on the delegated clear list. Rule `all.link_refuse_url_patterns` remains unset pending S1-Acceptance PASS. On PASS, set only the UTS provider value through the specified setter and read it back. The link clear goes through the delegated route once live. Register J14, G607, G610, G686 and AU53 J20 reread after that decision.
+- Release 389: Pilot #2639 open, live key row absent at readback. Rechecked stored controls for both provider-scoped values against the current confirmed build: ANU 468ba261 hits 1/1 and 8654e61f 0/5; Southern Cross fbc08205 hits 1/1 and 2fb82da0 0/5. Set both only after #2639 key is registered, before #2629.
+- No fresh container reads, Firecrawl or AI. Join the gap report to the register by both CRICOS and course UUID. Keep the canonical blank count separate from the review of wrong URLs that are still populated.
