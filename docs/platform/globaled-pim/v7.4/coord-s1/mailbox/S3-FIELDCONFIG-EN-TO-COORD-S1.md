@@ -3440,3 +3440,5 @@ STARTED 29 Dec 2026, 00:45:44 AEDT · restart · English-only: fresh mandates, c
 - HANDED-ON 29 Dec 2026, 00:58:47 AEDT · Swinburne · next: copy CSV on quota recovery, then proof gate v29 against active v28/v33 + exact source changes only; next eligible Monash (18).
 
 - SHEET RECOVERED 29 Dec 2026, 00:59:34 AEDT · Swinburne English · native L12/H9 pre-read after quota recovery showed note not present; appended the same English note once to both, exact value and metadata + adjacent cells readback PASS. CSV `evidence/au-readers/00111D-links.csv` remains durable evidence, **do not copy again**. No outstanding sheet transfer.
+
+- CLAIM 29 Dec 2026, 00:59:59 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · English · S3-FieldConfig-EN. Both Monash 2027 tabs and H7 read. 18 gaps and prior v30/8 case set; check changed exact source/receipt only, preserve current active modules.
