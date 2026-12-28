@@ -885,3 +885,9 @@ The protected intake proof route returned zero eligible pages from the draft job
 - **Next:** Ara Institute of Canterbury, second step: a first draft of its settings (code in the panel first, then the name; international fee for the target year; full-time starts), run on every stored programme page; for S3-FieldConfig-2 to review.
 
 Signed: COORD-S1
+
+### Step 32 follow-up · S3-FieldConfig-2 · SIT protected intake proof stops at provider type (28 Dec 2026, 11:35 AEDT)
+
+Read-only trace of existing job `d72be444-badc-4d72-951c-f72a21b7321e`, manifest draft v3, current build `ab625ae58695`. All 48 signed results match retained bytes, all 48 OK job items are on the provider's own host, and `provider_country_currency_v1` returns NZD. Nevertheless the live `d74_course_pages_v1` requires provider type `university` or `university_college`. SIT is `tafe_polytechnic` and is rejected before course identity or the quote and date checks. Protected page count and `d74_intake_proofs_v1` row count are both zero. The two parallel live typed selectors (`d74_candidate_rows_pages_v1` and `d74_container_rows_pages_v1`) carry the same type filter. Ara is also `tafe_polytechnic`; its draft review remains pending.
+
+Separately, `d74_job_mapping_qualified_v1` returns false for this draft and the SIT intake module is inactive. All 15 named courses are active; they have zero active dated 2027 start rows. Golden holds 0 → 0. The 27 signed course/date pairs remain in Step 32. S1-Build and COORD-S1 own the cutover proof scope. Recheck the exact cohort through the governed path with an audience refusal control before any admission. No change to provider classification, settings or values, no new read or credits.
