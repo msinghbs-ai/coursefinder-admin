@@ -672,3 +672,13 @@ Signed full page text job 790ebb6d (8a2ea87ea80b) matches retained evidence byte
 ### FC-168 · 28 Dec 2026, 11:36:12 AEDT · overview reader disposition
 
 Hash-matched current jobs `c6a725be` and `19878f68` ran on 0100309, 0100315, 0100316, 0100652 and 016112E. All five show Overview in the heading inventory but both scoped description trials return no_section. A first heading match, even in main and with Careers as the end, does not extract the second Overview body from these copies. No selector saved or admission. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743194&range=A410).
+
+### EN independent withdrawal — live gap reconciliation
+28 Dec 2026, 12:04:21 AEDT · EN accepted independent withdrawal delta: 028395A, 094208F, 094802K, 099636A, 099678B, 102894H; 6 exact English rows confirmed withdrawn after S1-Acceptance 11:31 PASS, governed S1-UniAdmit 11:54 receipts 466123–466132 across all 10. Reason: other registration's page, own GOLD2 score not proved; no replay. 242/249 scored, 1→7 gaps, +6 reasoned blanks; prior blanks unchanged. EN off/B6. UniAdmit reports all eight courses absent both feeds; not independently retested by EN.
+
+- 028395A | b3f88152-820b-4ac3-bb2b-6431294e2e24 | withdrawn | retained source 0ea9df62-044e-44c8-98ae-284d328e6adb | own registration evidence required, B6
+- 094208F | 6aaee66c-4dd4-46b9-a344-4564fd0d22e7 | withdrawn | retained source adc7a5ae-86a8-4570-bde6-4d1dc7b681f5 | own registration evidence required, B6
+- 094802K | 7f777fa5-f531-4d7a-87ed-3e8136670710 | withdrawn | retained source 13b9a87b-621e-43f2-8772-16a50e84aa0a | own registration evidence required, B6
+- 099636A | b5116059-24fb-4343-9dd6-834323c0b419 | withdrawn | retained source f464f118-180c-4aa6-9690-cde1ef6f38f6 | own registration evidence required, B6
+- 099678B | a7f182d6-f9ee-472e-ae77-3ec1f21df17f | withdrawn | retained source 42dfd5f1-60d8-4a19-858b-529d5e5dba54 | own registration evidence required, B6
+- 102894H | c25c7051-cb23-4ba8-ab07-d2a6d62b7bb7 | withdrawn | retained source 9fd5371d-8806-4e20-b90e-83a994bfa0b0 | own registration evidence required, B6
