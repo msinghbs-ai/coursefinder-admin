@@ -552,3 +552,23 @@ All original signed page-text results hash match and nontruncated. Bounded searc
 Exact readback: 099071M c33ec2de-7a8d-43ac-97e1-3bee7ac4e8fd suspended, successor 116882H bbca31f4-5e7a-450c-b39e-6eabb2b55415 active; 083621F f9f91a9a-7214-46a1-a513-810fe1242253 suspended, successor 116884F d3a83f24-b7d2-4d35-8558-5c3a398e38f6 active. Each one scored. No new gap or replay. Register EN L12/H34 targeted notes and verification; prior reason ledger intact.
 
 - 28 Dec 2026, 21:32 AEDT · S1-UniAdmit · 2027 fees with the course's own code: see `coord-s1/2026-12-28/FEES-2027-OWN-CODE-1.csv` and the mailbox entry of the same time. Nothing written; blockers named per course.
+
+
+### 29 Dec 2026, 03:51:42 AEDT · EN bounded changed-evidence recheck
+29 Dec 2026, 03:51:42 AEDT · EN restart: Notre Dame 112/126 active scored, 14 exact reasoned gaps unchanged, no signed hash-matched fields/text delta since 28 Dec 19:05:13, UniScout English OFF. P0 exact 27 TOEFL retained rows all still active (14 O73, 13 O94); prior exact manifest/hand-over unchanged, no self-withdrawal. B6 #2632 draft/no typed writer LIVE; UTS #5485 independent queue only. No draft/test replay, switch, capture or admission. Lesson: preserve scoped exceptions/exemptions and separate mixed-scale TOEFL P0 corrections from score-count coverage.
+| Code | Course ID | selected evidence | signed text job | reason (existing evidence ledger) |
+|---|---|---|---|---|
+| 011385J | 8e1ab75d-c023-43bf-a56a-7f5552e658aa | none | none | Study abroad semester; no own-code or unique scope; guide capture failed. |
+| 011386G | e5ae252a-b1f3-4071-8c27-a17be1d9dbc2 | none | none | Study abroad year; no own-code or unique scope; guide capture failed. |
+| 017653A | a2143927-1aba-44bd-94ff-59569f3226ab | 46e14546-5094-4a19-9db7-523436f5be28 | 8798df15-30dc-4aa8-91c3-b2798313eadb | Diploma Theology own code, programme 2007; central UG O6/all6, partner CIS delivery and exact level join unproved. |
+| 023759G | cc5a318a-9590-4241-acab-46d915a1c599 | db683e8a-b07e-4333-9dca-c5e096b500cc | none | Cross-institutional UG; research article mismatch, exact admission group unproved. |
+| 035286C | 1d8da2cf-cd54-408f-9671-9dbe177ad001 | cb25857c-1fd8-4f55-87fd-284f59c0f951 | 8798df15-30dc-4aa8-91c3-b2798313eadb | 2024 own regulations no numeric; current 116885E different code, no transfer. |
+| 052527E | fff491ea-85e2-4d48-b25b-ebe48a9e64ab | 2c414737-e08b-48ae-9cfa-4836d72612e0 | 4bae91e0-a1ee-4491-b0a7-cc0ffbeceeea | Professional doctorate/coursework, Dean discretionary oral/written assessment; no numeric. |
+| 057673K | a453e8f0-20fd-4b80-9ba2-0842b68d317c | fbcd3aaa-4e0c-41f7-a18c-811a345c4ff1 | e656df96-30cc-4685-8cbe-f0ab540e38d2 | Own PhD research, central O7 W7 L/R/S6.5, rule unrelated 7/all7; typed scope join missing. |
+| 065272E | 657f91b8-612c-4124-9aaf-d079ea366983 | c0d26fd8-42e9-4dff-8baf-7741d246d658 | 4bae91e0-a1ee-4491-b0a7-cc0ffbeceeea | Own Master Health Sciences research, central O7 W7 L/R/S6.5 candidate; scope join missing. |
+| 073038D | f2c975b9-24a5-4789-aa4b-f073c355cc47 | 6306af7c-f80c-4bf9-bc65-ca03c336fdef | 4bae91e0-a1ee-4491-b0a7-cc0ffbeceeea | Nursing research 5116 vs coursework/thesis catalogue; Head of School assessment, no numeric. |
+| 074293C | f5e2942c-085e-43d7-a4ce-69f9bfcdfc23 | 55d7dc7d-e747-4d70-bb07-fa98ada29c55 | 4bae91e0-a1ee-4491-b0a7-cc0ffbeceeea | Old double-degree PDF international_view=false, no numeric; current exact offering unproved. |
+| 074300J | 20dc0559-deb0-4228-9588-9b815b95cc75 | 8ea24fdd-bd48-4b74-8ff3-93d318518ed8 | 4bae91e0-a1ee-4491-b0a7-cc0ffbeceeea | Health Sciences professional doctorate research/coursework; discretionary assessment, no numeric. |
+| 083626A | 43b4d87a-ff80-49bc-a6eb-bdc8e76059b1 | 909b9b14-88b8-41b9-b384-85f53741beb6 | db992d52-9dac-4dfe-ad03-313f3e9fedeb | Historical guide own Medicine/Surgery research; recent own page sign-in redirect; no current public exact page. |
+| 083629J | d59d81eb-7e9a-4936-a622-10b6dd6c6391 | 10386144-f728-4449-9a54-c47d521287c5 | e656df96-30cc-4685-8cbe-f0ab540e38d2 | TPP exact code, central expressly exempts pathway proficiency; no numeric; governed outcome pending. |
+| 116674E | be65f324-ea4e-4d30-bc4f-0fc7e41f7ce2 | 90b44401-0011-417a-a983-f4b817a11249 | 834342fa-f122-4861-9e87-a73af8f4866b | Programme 3584 named teacher exception O7.5 L/S8 R/W7; wrong generic all7; typed scope join missing. |
