@@ -5729,3 +5729,6 @@ Signed: COORD-S1
     - (100) still open: the name Reader-AudienceOutcome.
     - **(103) new:** Monash, 11 academic entry rows with an earlier Layer 4 approval, on pages that print only another active course's code (0100566 → 103000K, 2 rows; 097253K → 102718B, 9 rows; manifest #6362, md5 1e51f9d0). Reopen and withdraw them, or keep them? They stay up until you say.
 Signed: COORD-S1
+
+- Finished (read back): 28 Dec 2026, 15:24:52 AEDT · COORD-S1 hourly run (scheduled 15:19). Records #6365 (STARTED) and #6366 merged as bbfc6ab and read back against main: the log entry with (103), the 15:25 lane answers, the 15:25 note to S1-Acceptance and two lessons are present; no conflict markers; last release still 351. The entry above is headed 15:25 but was written by 15:24; read it as 15:24. 0 values written; no live data touched; no on-demand window.
+Signed: COORD-S1
