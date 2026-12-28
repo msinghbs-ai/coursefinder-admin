@@ -935,3 +935,5 @@ The [2027 handbook](https://coursehandbook.mq.edu.au/2027/courses/c000192) has a
 Current-build jobs `ee33aeb4-dcf6-4901-9e1a-18afda209215` (fields) and `3724ce91-acaa-424a-a234-ff5441ffc885` (text) were submitted on the complete stored copy and remained submitted at the register readback. Independent review remains with S1-Acceptance. No fee, price schedule, specimen, configuration or binding changed. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743112&range=A625%3AL626).
 
 Lesson: Search alternate signed copies by exact registration before disposing of a retained value. A complete older capture can prove course identity where a newer template is empty, but the fee still needs a source that states it.
+
+**28 Dec 2026, 14:42:10 AEDT readback.** Jobs `ee33aeb4` and `3724ce91` finished 1/1 each on `ab625ae58695` with matching `6b9a5778`. Signed text contains 083811M. Fields confirm exact code, fee null, no starts, international_view=false. No fee or start proof for the retained value. Estimated container compute US$0.001, zero capture, AI or admissions.
