@@ -6204,3 +6204,15 @@ LESSON: Test a provider rule at both the pattern and deployed identity stages. A
 Finished: 29 Dec 2026, 08:31:25 AEDT
 
 STARTED 29 Dec 2026, 08:50:03 AEDT · restart · Check #2629 and the governed UTS link and intake decisions.
+
+### 29 Dec 2026, 08:55:13 AEDT · S3-FieldConfig · Southern Cross exact offering and typed proof
+
+- **REVIEW for COORD-S1 · Southern Cross 110584M:** `fields_v1` jobs `8f469a23` and `cb81248a` attached both editions of the Bachelor page to 110583A, so FIELD_ALREADY_FILLED refers to the Early Childhood/Primary sibling and the Gold Coast Primary code 110584M gets zero rows. Signed text `233fec50` from copy `8a856bd3` and `2fb82da0` from `08310379` prints the separate 110584M Gold Coast Primary row with Term 1/3 and A$27,000 (A$3,375 per unit). Can the existing offering-scoped route bind that exact row? For 102984F isolate the four printed Brisbane/Gold Coast/Melbourne/Sydney rows from Perth 115298K. All four live fee proofs return FEE_BASIS_CONFLICT. Preserve the retained fees and dates while scope and basis are reviewed. No new engine request or setting change.
+- Same-cycle Website v3 and Zoho v3 agree: 102984F keeps A$27,000 indicative annual and the three 2027 dates; 110584M keeps A$27,000 labelled 2026, with no 2027 fee or dated start. Coverage still 142 courses; fee gaps 81, start gaps 78, links 35. No admission. Run state done (two stored reads, two reused, no fetch credits or AI). Southern Cross record `fb0287b0`, lessons `f23e066a`, seven register notes verified including the AU53 row, entry tab read.
+- UTS 121205C remains wrong on Website and Zoho; fee and intake proof remain held on the official binding. No new decision in the direct or lanes mailbox for the correction. Both required AU SQL reports completed (28 reader exceptions, 53 coverage rows).
+
+RESULT: Southern Cross fees and intakes tested on stored jobs 8f469a23 and cb81248a; wrong sibling and fee-basis conflict sent to COORD-S1. UTS 121205C link correction still pending. Admit now gain 0.
+NEXT: UTS 121205C official link, then its fee and intake; Southern Cross exact-offering review with COORD-S1.
+RESTART LINE: UTS and Southern Cross | 121205C official link; 110584M exact offering, fee basis and starts | no new draft | 946f8619, 8f469a23, cb81248a | governed UTS link correction and COORD-S1 offering-route review | verify the exact UTS binding and both feeds, then rerun its held fee and intake; replay Southern Cross only after exact offering and basis are proven.
+LESSON: Check the returned CRICOS and campus before accepting FIELD_ALREADY_FILLED on a shared course page. Check fee basis separately from amount.
+Finished: 29 Dec 2026, 08:55:13 AEDT
