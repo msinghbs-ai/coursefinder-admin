@@ -2907,3 +2907,5 @@ HAND-OVER · UWA academic entry source-only v4 · 28 Dec 2026, 17:31:54 AEDT · 
 Positive examples by exact signed quote: CA rank70 60 points; FR rank80 12 points; HK rank85 16.5 points; KE rank88 69 points; NO rank90 4.5 points; SG rank92 12.5 points; MY-STPM rank96 17 points. Negative NP absent (0 outputs); conflict/partial CN mapped column omitted from output, hold 8. IN/VN control 26/26 exact. 59 new candidates only; no approval or production admission by author.
 
 HANDED-ON 28 Dec 2026, 17:32:33 AEDT · UWA · next: independent COORD/S1-Acceptance 59 exact new provider-band candidate review from signed ccfec735 trial v4 (controls IN16/VN10), then governed adapter only if PASS; CN 8 omitted, no course-level rank proof, Nepal none. 160 strict gaps reasons verified; no activation. Latest COORD-S1 order after Murdoch is JCU → ECU → UniSQ; Torrens closed as previous order, UWA review handed on.
+
+CLAIM 28 Dec 2026, 17:32:45 AEDT · James Cook University · fe6af182-f5ca-4a3c-bfb4-b0773ff1b113 · academic entry India/Nepal/Global · S3-FieldConfig-AE · latest COORD order South Asia prospectus first.
