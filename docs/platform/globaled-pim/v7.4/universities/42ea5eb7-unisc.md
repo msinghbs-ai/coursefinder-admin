@@ -496,3 +496,17 @@ Controls: 056828D Study Abroad returned no section; 0100794's mismatched 2026 fe
 COORD-S1 12:05 hold reproduced. Under scoped `main` the trial with an explicit Associate Degree heading found 064623F’s own section to Location (196 characters). The same job `12a96d65-c433-4f16-b4fc-044a823ee5d6` kept all five original positive passages, refused a Study Abroad page and fee-schedule mismatch, and used current signed matching hashes. The main-scoped first-H1 approach `8b5f835c` fell into page metadata or the accessibility prelude, 0/8 body sections.
 
 Expanded current signed job `827e4fdc-294f-4d54-a625-6945216e80ff` reproduced a substantive wrong section on four of nine additional recognised courses: 0100647 selected Diploma in Criminology and Justice, 022806B and 026637D selected Bachelor of Arts / Business, and 022809K selected Bachelor of Business. Each returned 1169 characters with no Location boundary. Four more chose a sibling heading but stayed too short, and one had no match. The live start selector compares headings with configured patterns, without matching the selected heading to the course’s own title. A provider-wide title list is unsafe. Rule 0 §4: require the selected heading to resolve to the intended course and the expected body boundary; keep draft v32 held. No replacement draft or publication. Require the selected overview heading to match the page’s own course title. A related-course heading can return a long passage even when the original negative control returned nothing. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743138&range=A305).
+
+### 29 Dec 2026, 05:02:47 AEDT · English exact gap delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 05:02:47 AEDT · EN UniSC 143/148 scored, five reasoned gaps unchanged. Seven fresh same-hash signed raw results: exact own-code 026639B 2fd4f666/7130f06d and 056828D 4e0570b5/9882bd79 + fa491592/8d42f676 ab625ae58695 nontruncated, no IELTS or English requirement line; four 2024/2025 fee-list copies mention both codes but no entry clause. Prior policy 48ac4252 UG O6/all5.5 vs PG O6.5/all6; both levels on same codes, typed scope absent. 056829C 90723611 prints 056828D, 039195G unbound, 059941A partner page 050110B not own. B6 OFF; no new read/capture, replay, activation or admission. Lesson: same-code fee lists and raw current mobility pages do not prove which level's IELTS applies.
+
+| CRICOS | Course UUID | selected evidence / signed fields job | Reason (COORD/UniScout and B6 S1-Build) |
+|---|---|---|---|
+| 026639B | 526bd77f-97c3-43c3-9761-ab2720d9e6c3 | 81ff5a60-3147-4c42-9274-b6cfe1ece5f9 / a20f12b0-4ddd-42c6-9d9f-7eebff820600 | Own mobility 2fd4f666 no numeric clause, mixed UG/PG. |
+| 039195G | f1ea05d1-2989-4881-9c7c-fa78b60540bb | unbound / none | Unbound inbound exchange own code/level unresolved. |
+| 056828D | 8292990b-9df7-472d-a0fa-4b1549614087 | 298bf78d-1a6e-4f74-9cd9-bdcf057953da / a20f12b0-4ddd-42c6-9d9f-7eebff820600 | Own full-year mobility 4e0570b5/fa491592, no numeric; mixed levels. |
+| 056829C | a60b5399-d5df-4277-be31-128046183dd2 | 90723611-284d-4b88-9e74-7b3bebbbadad / none | Wrong full-year Study Abroad code 056828D on selected raw. |
+| 059941A | 098623ce-1001-42b8-8919-40b42a965f62 | unbound / none | Unbound EAP partner code 050110B is different registration. |
+
+No canonical mutations or spend; existing independent qualification boundary maintained.
