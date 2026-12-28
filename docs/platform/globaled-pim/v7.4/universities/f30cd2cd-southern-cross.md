@@ -670,3 +670,15 @@ Both Website and Zoho still show A$26,000 annual for 2026 on each course. Golden
 COORD-S1 07:25 supersedes the 06:36 exact-title determination above. **022342G is a must-refuse case for the current fee and course-link source.** The hash-matched signed bound copy `3169a13e`/`63a36a0f` prints the exact international table header “Location Teaching period Annual Fees CRICOS” and its online row “Online Term 1 $27,000 ($3,375 per unit) N/A”. The matching title does not override the explicit contradiction in the registration column under A14. Six newer signed copies at the same course address, including the 2027 edition `314f17c0` and latest stored copy `b6d94cae`, repeat this result and do not print 022342G.
 
 The older signed September copy `c6830f2f`/`fa5bab2e` distinguishes the modes: “Gold Coast Term 1, Term 3 $26,000 ($3,250 per unit) 022342G” versus “Online Term 1 $26,000 ($3,250 per unit) N/A”. That corroborates the existing 2026 fee lineage but cannot prove a 2027 Gold Coast offering. Live CRICOS 022342G is active. Website and Zoho still show the 2026 fee. S1-UniAdmit owns any further offering outcome from the university's own current source. No outcome, link, fee or registration was changed here. 115300K remains separately held because its course page shows 081762J. Fees v23 remains selected on the confirmed build; golden holds 0 → 0.
+
+### FC-176 · 28 Dec 2026, 12:54:41 AEDT · A14 refusal draft for 022342G
+
+COORD-S1 release 347 §3. Exact 2027 stored page `3169a13e-effa-4ebd-b82b-1dcd864aa0a9` prints “N/A” under the CRICOS column of its online fee row. Signed job `fbc08205` and five ordinary-code controls on `2fb82da0` are complete on `ab625ae58695` with six matching hashes. The match requires the CRICOS header and complete row, with N/A last. A real code, a blank code and the same row outside that header each fail the refusal pattern. Provider-scope draft for `all.register_code_absent_patterns` (documentation only):
+
+```json
+[
+  "(?:^|\\r?\\n)[ \\t]*Location[ \\t]+Teaching[ \\t]+period[ \\t]+Annual[ \\t]+Fees[ \\t]+CRICOS[ \\t]*\\r?\\n[ \\t]*Online[ \\t]+Term[ \\t]+[0-9]+[ \\t]+\\$[0-9,]+(?:\\.[0-9]{2})?[ \\t]+\\(\\$[0-9,.]+[ \\t]+per[ \\t]+unit\\)[ \\t]+N/A[ \\t]*(?:\\r?\\n|$)"
+]
+```
+
+Controls: 115098G, 120837A, 102984F, 110584M, 104631D. The key is not registered in live. Keep existing holds until #2629 and independent caller checks. No setting, capture or data write.
