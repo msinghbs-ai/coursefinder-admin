@@ -5609,3 +5609,5 @@ RESTART LINE: CQU 41-course test set, then James Cook and Macquarie | first-year
 
 LESSON: Read the printed first-year column, not twice the first-term amount. Own-code binding still needs an exact offering check when a page address is shared or the guide lists online-only study.
 Finished: 28 Dec 2026, 14:57:43 AEDT
+
+STARTED 28 Dec 2026, 15:27:23 AEDT · restart · Check current COORD-S1 decisions and advance the next eligible field.
