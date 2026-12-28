@@ -6098,3 +6098,24 @@ LESSON: Verify that a heading shown in the reader’s inventory survives into th
 Finished: 29 Dec 2026, 05:33:02 AEDT
 
 STARTED 29 Dec 2026, 05:45:21 AEDT · restart · Verify current UTS orders and trace signed descriptions.
+
+### 29 Dec 2026, 05:52:13 AEDT · UTS · delivery, campus and official link quality
+
+- Ran the AU reports, 28 reader exceptions and 53 universities. UTS 356 active, 61 canonical links blank, 62 delivery modes blank, one campus relationship blank; 119 descriptions, 113 dated intakes, 97 fees, 356 deadlines outstanding. Fees v34 older build, intakes v39 current. Reporting counts are before and after this lane (no catalogue writes).
+- **Three published official links are info-pack forms**, corroborated independently in Website v3 and Zoho v3. 098058E uses active link 5033eab9 and signed form b8e87f6b; 098063G uses 4789f2af and db5e87db; 112843C uses 4b9341ac and 70babec5. Signed page text names the matching info-pack form and prints zero CRICOS codes. Fields job 4fa4bbb0 read all three with zero delivery values and zero printed course codes. No corresponding pending course Layer 4 item was found in this check. Request COORD-S1's independent decision on existing published links. No withdrawal, substitute or rebind applied.
+- **Tested proposed UTS-only `all.link_refuse_url_patterns`** with one pattern `^https://(www[.])?uts[.]edu[.]au/forms/[^/?#]+-info-pack([/?#]|$)`. Effective UTS / global pattern was absent. Passed the actual `d74_link_page_refusal_v1` checker the live settings with this one addition (read-only). Changed three forms from no page-role refusal to `LINK_SEARCH_PAGE`; retained seven same-hash course-page controls (023607A, 084098A, 084259M, 084263D, 084270E, 091975B, 098167M). Full regression across 295 active course URLs changed **only** 098058E, 098063G and 112843C. Basic course-page check passes the three even without a caller-supplied basis; record the D74 role decision separately. Pending independent qualification and switch; this configuration was not set and does not itself correct any existing published row.
+- **Delivery baseline:** 57 mismatches, four bound copies without an eligible offering and one unbound course (082433G). Bound controls are the three forms above and 082432G (signed 67939024, Course not found, no own code or mode). UTS College explains it delivers the two Foundation awards on behalf of UTS, but its site is another provider in the current project host guard. The shared source is a lead only.
+- **Own 2027 Handbook probes:** C07136 f1a9b43b; C07137 7c33e514; C04448 68271b50; ordinary live-course control C04300 6548f020. All returned `ROBOTS_DISALLOWED`; zero pages, zero credits, window f0698f92 closed. The same refusal on the control does not establish that an award is absent. Kept historical handbook references separate.
+- **Campus 088932F:** Graduate Diploma in Quantitative Finance has an active CRICOS registration but no course-campus relation. Evidence 4339c772 signed d59cb7a4 is Course not found; the configured Graduate Diploma in Finance address is a mismatch. Both feeds return no campus. No campus borrowed from a sibling.
+- COORD-S1's description screening still owns the prior ten cases and the global wrong-description correction. Identity-RegisterCodeAbsentKey still absent on live 20261217229650; leave ANU 096442B and Southern Cross 022342G staged. UTS 121204D existing Layer 4 review cf9c4706 remains pending.
+- Verified native register updates (UTS 2027 J7, J9, J14 and G607, G610, G686; AU53 I20:J20) and read UTS entry. Reused signed evidence only. 0 new reads, 0 credits and 0 admissions.
+
+RULE PREVIEW · UTS · all.link_refuse_url_patterns · 295 current official URLs compared, only three info-pack forms changed · independent qualification requested.
+
+BLOCKER · UTS · official link · 098058E, 098063G, 112843C · live info-pack page-role conflict · existing row and evidence IDs above · COORD-S1 for independent correction.
+
+RESULT: UTS · three published info-pack URLs confirmed; provider guard affects 3/295 live URLs in preview; zero admissions.
+NEXT: Check the ANU and Southern Cross rule-key release and COORD-S1’s three existing link decisions.
+RESTART LINE: UTS | official links, delivery, campus | UTS info-pack URL guard preview only | 4fa4bbb0 and 295-URL D74 comparator | COORD-S1 independent link review; handbook robots; identity key not live | check ANU/SCU key deployment first, then proceed on signed UTS source and exact decisions
+LESSON: A bound UTS page can still be an enquiry form. Check the captured page role and printed CRICOS against the consumer URL before relying on the binding.
+Finished: 29 Dec 2026, 05:52:13 AEDT
