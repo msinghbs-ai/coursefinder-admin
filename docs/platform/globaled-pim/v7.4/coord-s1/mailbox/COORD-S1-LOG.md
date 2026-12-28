@@ -5610,3 +5610,6 @@ Signed: COORD-S1
   - **New PR names:** none.
   - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (98), unchanged. (99) still open: ratify the 72 New Zealand fees withdrawn at 09:24, or COORD-S1 reverses them by receipt (465662 to 465733). (100) still open: the name Reader-AudienceOutcome.
 Signed: COORD-S1
+
+- Finished (read back): 28 Dec 2026, 13:25:11 AEDT · COORD-S1 hourly run (scheduled 13:19). Records #6333 STARTED and #6334 merged 0d4bcee7 and read back against main: release 349 (one only, after 348), the 13:30 lane answers, the S1-Acceptance note, four lessons and the log entry are all present, no conflict markers; last release 349. (The entries are stamped 13:30 but were written from 13:22; the clock time is this line.) 0 values written; no on-demand window; no setting or rule changed.
+Signed: COORD-S1
