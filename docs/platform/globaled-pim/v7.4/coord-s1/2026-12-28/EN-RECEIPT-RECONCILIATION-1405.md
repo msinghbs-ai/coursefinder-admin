@@ -185,3 +185,31 @@ S1-Acceptance 14:58 (2) PASS, COORD 15:15 §3, S1-UniAdmit 15:25 reports actual 
 | 466769 | 029345C | df998309-9567-48b1-a28a-32fcb32cb671 | 877a6aa7-8f70-4fea-9832-8123cb8c2c62 | suspended | withdrawn | 0 |
 | 466770 | 003890C | b9d2054c-c571-40c0-b0ec-7e49bcfae66d | a56900f3-3174-4f95-9365-ddf8e3432c96 | active | withdrawn | 0 |
 | 466771 | 103853J | c3ff3f0e-46c9-43bd-a439-1bd48664e850 | 71fb6071-dba5-4af0-b077-ae222cb684b9 | active | withdrawn | 0 |
+
+## 28 Dec 2026, 17:04:53 AEDT · EN receipt reconciliation after 466771
+COORD-S1 16:25 and 16:30, S1-Acceptance PASS 16:09 (3), verified canonical exact row status. 19 new English withdrawal receipts of which 12 AU53 (seven other providers outside this lane). 8 distinct active courses now lack all active scored English, 1 suspended course is excluded; Monash pair of rows per course counted once. No new EN admission or gain. S1-UniAdmit's feed report is not independently retested here.
+
+| receipt | university | CRICOS | English row | evidence | row status | course status | remaining active scores |
+|---|---|---|---|---|---|---|---|
+| 466831 | Monash University | 0100566 | 1e4a0e98-7bc1-40ba-9fba-c6e2092584e3 | 5273b66c-8aa3-4bd7-9ca9-600b6ac381b5 | withdrawn | active | 0 |
+| 466849 | Monash University | 097253K | 39070600-49e9-4e36-9da1-39ce2a13109d | e3e7048c-d4a1-4bf6-8516-f2e56b74e71d | withdrawn | active | 0 |
+| 466856 | Monash University | 0100566 | 3fa41065-6f5d-4a08-9283-45a3253b825d | 5273b66c-8aa3-4bd7-9ca9-600b6ac381b5 | withdrawn | active | 0 |
+| 466861 | Adelaide University | 115995G | 57dfe982-c45b-4326-a7ac-0f31a94b4b08 | 5fc4d782-41b1-4aa3-8bee-87c208f6da5d | withdrawn | active | 0 |
+| 466888 | University of Canberra | 098429E | 862ca515-b89b-4751-b84a-79eae4830bce | 1755278a-45ba-4ca4-903b-a8c33a7c247b | withdrawn | active | 0 |
+| 466901 | Monash University | 097253K | 9b2fbc4f-1b90-438f-a456-ad9b78968f85 | e3e7048c-d4a1-4bf6-8516-f2e56b74e71d | withdrawn | active | 0 |
+| 466904 | Adelaide University | 116001B | a07ee0b1-c43e-444c-96ce-6cac56354ba3 | 5fc4d782-41b1-4aa3-8bee-87c208f6da5d | withdrawn | active | 0 |
+| 466907 | Swinburne University of Technology | 085378G | a4fe6337-2e43-46b3-9036-89accdb51cf9 | 12bef414-bbd5-4993-a0e4-93fc2a1d8c07 | withdrawn | active | 0 |
+| 466914 | Southern Cross University | 111198B | b69a9f28-6f01-4349-8d6e-5c8bd1f05700 | 6fdc61ac-2787-4ac3-9fd6-66fc405386e1 | withdrawn | suspended | 0 |
+| 466916 | Monash University | 055711C | ba6256a4-aab5-4ab4-8961-015db3f90234 | ecb05a54-9c8f-4f49-9bf1-0e748c41fe3f | withdrawn | active | 0 |
+| 466928 | Monash University | 055711C | d46e9995-15d4-4ac3-89e1-c13207a746d9 | ecb05a54-9c8f-4f49-9bf1-0e748c41fe3f | withdrawn | active | 0 |
+| 466942 | University of Canberra | 054178E | ecdd5c33-1fdb-4ebf-84f8-95d1f7f504f1 | 18665b58-c5a3-4948-b71e-24332705315a | withdrawn | active | 0 |
+
+Lifecycle holds after 466687: 43 receipts total, three AU53. Two Notre Dame scored old registrations suspended, 095688K and 107489C → 119892D (active, one scored English), one Southern Cross 111198B unscored now suspended → 111518B (active, one scored English); these are holds, not archives, no score transfer.
+
+| receipt | old | current | old scored rows | old status | reason |
+|---|---|---|---|---|---|
+| 466973 | 095688K | 119892D | 1 | suspended | Superseded registration: the linked page prints only the current CRICOS code 119892D, same title. Held, not archived. |
+| 466985 | 107489C | 119892D | 1 | suspended | Superseded registration: the linked page prints only the current CRICOS code 119892D, same title. Held, not archived. |
+| 466997 | 111198B | 111518B | 0 | suspended | Superseded registration: the linked page prints only the current CRICOS code 111518B, same title. Held, not archived. |
+
+Initial required snapshots: 11,139 active; 9,885 scored; 1,254 gaps (previous 11,142/9,896/1,246; net −3 active, −11 scored, +8 gaps; concurrent; receipt evidence does not claim all underlying changes). 52 off, CSU v7 older; no current.
