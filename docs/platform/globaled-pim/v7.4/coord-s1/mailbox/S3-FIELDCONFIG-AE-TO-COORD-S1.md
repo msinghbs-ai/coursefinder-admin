@@ -3005,3 +3005,5 @@ NEXT: VU Sydney scoped qualification alias proof on COORD/S1-Acceptance/S1-Build
 RESTART LINE: Monash | academic_entry | no draft | readback s2210 / 36432b1d / 17444614; VU decision198 and UNSW f470118a/d97cd9b1 | exact source alias + B6/typed writer held; no replay | check COORD first (VU alias), then Sydney81 and next changed exact keys by fresh coverage; preserve India/Nepal/global.
 LESSON: One long printed qualification is not joined qualifications: use scoped alias preserving source quote/footnotes, not a global length relaxation. A newly signed read of old bytes is not a new source; IADP cap is not entry score. Wrong-registration withdrawals create reasoned gaps, not retired courses.
 Finished: 28 Dec 2026, 20:59:04 AEDT
+
+STARTED 28 Dec 2026, 21:51:16 AEDT · restart · fresh mandates, COORD priority, AU53 academic-entry census and changed exact keys (India/Nepal/global separate)
