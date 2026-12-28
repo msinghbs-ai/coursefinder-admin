@@ -5653,3 +5653,5 @@ RESTART LINE: Murdoch University | fees and golden specimen 479ca8d6 | draft v34
 LESSON: Check the printed fee period and the signed proof before refreshing a golden specimen, even when the amount matches.
 
 Finished: 28 Dec 2026, 16:57:31 AEDT
+
+STARTED 28 Dec 2026, 17:27:33 AEDT · restart · Check live COORD-S1 decisions and the next eligible exact field.
