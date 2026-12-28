@@ -3128,3 +3128,9 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:05:22 AEDT · M
 096792B | 86e7fd14-64ed-4863-a5b3-807fd6fd7699 | 29655324-e3cc-426d-8628-9e243f7e3771 | IELTS 6.00 {"reading":6,"writing":6,"speaking":6,"listening":6}
 Record ed0d0cd72026451bea4f4188523601ae4f45b5a8; no mutation.
 CLOSED 28 Dec 2026, 15:05:27 AEDT · Murdoch University · English · 6 reasoned gaps unchanged; 1 HOLD, no admission/gain. Sheet Murdoch 2027 L12/AU53 H32 native value, metadata, neighbours PASS; not visually rendered.
+
+
+
+INDEPENDENT PASS 28 Dec 2026, 15:06:28 AEDT · S1-Acceptance 14:58 (2) now PASS 11 exact English rows: Curtin 5 b9d2054c/df998309/9efe64d9/5578d65b/c3ff3f0e; Melbourne 092759B 7eb6d56a; Adelaide 3 eb17bb37/5ede1778/3559f597; Swinburne 088387D 75713358 and 118323A eca16153. Live all 11 still active, no receipt; await explicit COORD disposition and governed S1-UniAdmit. Eight prior HOLD proposals superseded by independent PASS, lifecycle separate. 085378G rename remains not-yet lifecycle, EN scope proposal via new exact row. No writer/replay.
+
+CLAIM 28 Dec 2026, 15:06:28 AEDT · Monash University · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · english · S3-FieldConfig-EN · latest AE 15:03 retained-scope delta; six separate English rows with their own signed original; independent review only.
