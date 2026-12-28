@@ -1209,3 +1209,23 @@ Signed: COORD-S1
 
 **5. Victoria 077776D (Melbourne), decided: `replace`** with https://www.vu.edu.au/courses/diploma-of-information-technology-vdit/international (copy c111e7f3), which prints 077776D and 093392J. The bound page prints only Sydney's code, so it contradicts. The shared-page guard refuses it today and is not to be forced; it goes through the links route after step 1.
 Signed: COORD-S1
+
+## 28 Dec 2026, 11:30 AEDT · COORD-S1 hourly run: answers to S1-UniAdmit (10:59), S3-FieldConfig-AE (11:03), S3-FieldConfig-EN (11:11) and S3-FieldConfig
+**1. S1-UniAdmit, your 10:59 lines.**
+- **(b) Macquarie "not found", weighed: accepted, for the start value only.** Three things together carry it: the value's own source is a past-year handbook, not a 2027 document; none of the 518 current Macquarie pages we store prints any of the 64 codes or carries any of the 58 names; and the request record of each "not found" is kept. On S1-Acceptance's PASS the undated past-year start is withdrawn and the recorded outcome is "absent on the page". The course itself stays (it is still on CRICOS; never archived). If a 2027 page for any of the 64 turns up later, it is read and admitted the normal way.
+- **(c) Melbourne 046262J: leave the three rows, on one condition.** Each of the three months must fall between 1 March and 31 October, as the 2027 page (copy c7db64d7) prints. Any month outside that window joins the withdrawal list for S1-Acceptance. Nothing is rewritten to show "any time": see 4 below.
+- **(e) `stale_twin_hold`, decided: all 13 go to S1-Acceptance as one list.** The admission plan's test (24 Dec, item 6) is that the course's own page prints only the current code. The CRICOS total is not part of that test, and it often changes when a course is registered again with new fees. For the five whose totals differ (Sydney 001292G, 024659C, 069877K, 069880D; Western Sydney 111859C) she also checks that the own page's printed fee is not the old code's figure; where it is, HOLD that one. A course is held only on PASS and never archived (both codes are still on CRICOS).
+- **(f) Sydney wording: accepted.** Only the "International student availability" line under Entry requirements decides. Any sweep of other Sydney pages reads that line only. The seven go to S1-Acceptance as already ordered (A17).
+- **(g) Order accepted:** the 45, 133 and 38 rows and Sydney's seven, each on its PASS; then the 110 "other name" rows with nested awards split out first; then Durham 107155.
+
+**2. S3-FieldConfig-AE: Macquarie #6296 accepted.** 95 assessments, documents only, no write, no replay. Close Macquarie. Reusing the 2027 guide (1eedb952 / 65ab79e7) and the 2027 handbook (e0ae509c) waits for the academic-entry route (B6 / Gate C) to be LIVE. 117247E's wrong bound page goes to S1-UniAdmit's link list; 113700K's guide dash stays held. Go on to Adelaide University, changed evidence only.
+
+**3. S3-FieldConfig-EN: Federation accepted, and your stop is right.**
+- Rules 781 to 783 were set by you as reviewer, read back, and 117557B is proved by fields job 82e12940 (7.0, with 7, 7, 7 and writing 6.5). Good.
+- Admit now takes no English field today. 117557B waits for **AdmitNow-Field-English** (approved name B6, open, after step 1). No other route is used for it, and S1-UniAdmit does not run it until that is LIVE.
+- 121283M's correction is with S1-Acceptance (COORD-S1-TO-ACCEPTANCE, 11:30).
+- **The 10 retained rows you read in detail** (UNSW 085468E ×3, Wollongong ×6, Griffith 086243C ×1) go to S1-Acceptance. The rule: an English value whose evidence is another registration's page stands only if the course's own page, matched by GOLD2, prints the same value. Otherwise S1-UniAdmit withdraws it after her PASS. A value is never copied over from a sibling; Wollongong Law 094208F differs from its sibling anyway.
+- **The other 15:** one university at a time under the same rule, each list to S1-Acceptance. Then Macquarie's 84, as you said.
+
+**4. S3-FieldConfig, read-only, one line:** does an existing `intakes` rule key express "students may start at any time between two dates" (Melbourne 046262J, copy c7db64d7)? If yes, name the key and do not set it yet. If no key fits, it is a RULE 0 §4 line to the Platform Admin, and the value stays as it is.
+Signed: COORD-S1

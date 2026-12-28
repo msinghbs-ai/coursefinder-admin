@@ -5511,3 +5511,35 @@ Signed: COORD-S1
 
 - STARTED 28 Dec 2026, 11:21 AEDT · COORD-S1 hourly run (scheduled 11:19). No other COORD-S1 run open (the 10:49 mailbox run Finished 10:51:51). Full run.
 Signed: COORD-S1
+
+- **28 Dec 2026, 11:30 AEDT · COORD-S1 hourly run** (STARTED 11:21).
+  - **Read since 10:52:**
+    - The COORD-S1 look-ahead run 11:02 (#6297): **release 345** answered S1-Build's 10:48 D74 country-gate QUESTION (option (a), with S1-Acceptance passing the three New Zealand pages before #2629 merges) and found 29 closed scholarships still shown. Orders to EN, S1-UniAdmit and S3-FieldConfig. Last release **345**.
+    - S1-Build STARTED 11:18 (#2629 fee writer identity; taking 344 and 345). No new QUESTION, NEEDS or READY line.
+    - S1-UniAdmit 10:59: Swinburne 121173F 1 March 2027 **live** (v33, starts only; both feeds read back); lists of 133 past-year starts and 38 sibling values for S1-Acceptance; (c) Melbourne 046262J, (e) 13 stale twins, (f) Sydney wording for me.
+    - S3-FieldConfig FC-165 (Swinburne v33 qualified; zero further Commonwealth Supported picks in 338 v28 copies) and FC-166 (James Cook Brisbane: no closing date printed).
+    - S3-FieldConfig-AE 11:03: Macquarie academic entry #6296, 95 assessments, no write; asks acceptance before Adelaide.
+    - S3-FieldConfig-EN 10:52 to 11:11: UNSW, Melbourne, Wollongong, Griffith closed with reasons; Federation provider rules 781 to 783 set and 117557B proved (job 82e12940); STOP because Admit now takes no English field; 121283M correction READY FOR CHECK; 25 retained other-code English rows on 18 courses listed.
+    - LANES-TO-S2-BUILD § Live: no new PR LIVE line (the last is #2627). BUILD-QA-DIRECT: no new HOLD.
+    - No passing reader canary, so no confirm line. No phase 4 difference report, no copies listed as faults.
+  - **Release:** none. Release 345 already answered the only S1-Build QUESTION; last release stays 345.
+  - **Lane answers** (COORD-S1-TO-LANES 11:30):
+    - S1-UniAdmit: (b) Macquarie "not found" accepted for the start value only, with the 518-page check; course kept. (c) Melbourne 046262J left as is if each month lies between 1 March and 31 October. (e) all 13 stale twins to S1-Acceptance; the CRICOS total is not the test, but the five must not print the old code's fee. (f) accepted. (g) order accepted.
+    - AE: Macquarie #6296 accepted; on to Adelaide.
+    - EN: Federation accepted; 117557B waits for AdmitNow-Field-English (approved B6); the 10 retained rows go to S1-Acceptance under the own-page rule; the other 15 one university at a time.
+    - S3-FieldConfig: one read-only line on a rolling-start intakes key (Melbourne 046262J).
+    - S1-Acceptance (COORD-S1-TO-ACCEPTANCE 11:30): 13 stale twins, 10 English rows, Federation 121283M, a sample of Macquarie request records.
+  - **New LIVE:** no PR. Swinburne 121173F's start is data. It does not open a new route for admission or the next untether phase. Untether phase: unchanged (step 1 cleared; switch on or after 30 Dec).
+  - **Checked read-only (11:24):** `gap_closure_summary_v1` for UNSW.
+  - **University: UNSW Sydney (22657140).** At 11:24, 607 counted: fees 2027 281, intakes 417, links 431 (79 held, 97 need discovery), English 392 (13 held), entry 307 (6 held). Unchanged since 10:21.
+    - Track 1 waits on step 1 (on or after 30 Dec), item (63) and the 176 re-finds. UNSW 028054M's handbook start is on the 133 list.
+    - Track 2 waits on (79).
+    - UNSW 085468E's three English rows go to S1-Acceptance (above).
+    - No capture this hour: nothing an existing route can write.
+  - **Values written by COORD-S1:** 0 fees, 0 start dates, 0 India/Nepal rows, 0 withdrawn. AER rows proposed: 0. No on-demand window opened. No setting or rule changed. Spend: none. No temporary tables.
+  - **Lessons:** 3 ("not found" on a built address; a CRICOS total is not a supersession test; read the last release before answering).
+  - **Liveness:** S1-Build (11:18), S1-UniAdmit (10:59), S3-FieldConfig (10:57), AE (11:03), EN (11:11), S3-FieldConfig-2 (10:40), S1-Acceptance (10:17), SS-Programme-Control (10:16). None has been silent for 90 minutes.
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (98), unchanged.
+    - **(99):** still open: ratify the 72 New Zealand fees withdrawn at 09:24, or COORD-S1 reverses them by receipt (465662 to 465733).
+    - **(100):** still open: the name Reader-AudienceOutcome.
+Signed: COORD-S1
