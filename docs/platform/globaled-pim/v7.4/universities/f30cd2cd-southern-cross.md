@@ -789,3 +789,21 @@ Pilot #2639 LIVE, migration 20261217229655. Provider rule **912** by `security.r
 - **Fee basis:** both course families' typed reads select the indicative A$27,000 headline with its first-year wording. All four fee proofs return FEE_BASIS_CONFLICT. Reconcile the scoped fee basis separately before any replay. The page headline alone cannot establish the basis for a particular offering.
 - Exact text checks: five matching offering rows across the two 2027 copies. Perth and Secondary are wrong-registration controls; the other Gold Coast specialisation is a separate registration; repeated copies have the same selected courses and refusals. This proves the source rows and wrong routing, with no qualifying reader draft. Request COORD-S1 review of the existing exact-offering route before any binding change or replay. No configuration change or admission.
 - Coverage before and after (142 courses, unchanged in this read-only field run): 35 links, 81 fees, 78 starts, 142 deadlines, 16 English, 78 academic entry, 49 descriptions, 24 delivery mode and 8 campus gaps. Seven notes verified at Southern Cross 2027 J13:J15, J199, J207, J208 and Field Configuration AU53 J24. Entry tab read.
+
+### 29 Dec 2026, 09:03:24 AEDT · EN changed 2027 signed education tables
+
+29 Dec 2026, 09:03:24 AEDT · EN Southern Cross 126/142, 16 exact gaps unchanged. Shared current 8f469a23 fields: two own selected numeric headlines only, D74 incomplete, component null; signed 2027 1456c6e0 / 250c3bbf gives IELTS6.5/all6.5 with English-medium or test alternative; 8a856bd3 / 233fec50 gives 7.5 R/W7 L/S8 with exact alternatives and separate professional registration. Read six active named offering retained rows (102984F/115298K and 110583A/110584M/110585K/110586J): all same overall, component-empty, two different selected page groups, no sibling fan-out. B6 exact identity/group/typed component route required; no new reader, switch/admission, capture or gain. Lesson: headline-only raw proof cannot replace named table bands; preserve English-medium alternative and campus/registration distinct from professional registration.
+
+- GradDip copy `1456c6e0-b8c8-4455-a5e7-04a8302dea2c` SHA `570af421dea4dfe651ccb69dbe1173be7fb1a006956e7d8ecb2ca0a2ecc298c1`, text `250c3bbf-d760-43e7-81e9-f11d9fff489c`, fields `8f469a23-d52e-488f-911d-b4ad0af85409`. International applicant table O6.5 R/W/L/S6.5; 102984F multiple campuses, 115298K Perth. Printed English-medium prior qualification OR test; separate registration requirement may be higher.
+- Bachelor copy `8a856bd3-c904-4aab-a5f6-bef895de6513` SHA `439322f3ec6788179dc551ccf3b6de1ae3819898dd195796a715b00ed18fed66`, text `233fec50-623d-48ae-a848-8df22a7e9a80`, same fields job selects 110583A, not its three separate specialisations. Table O7.5 R/W7 L/S8; English-medium and approved programme alternatives; no unconditional IELTS-only rule.
+
+| CRICOS | Active EN row | O | Component | Prior EN evidence | Current bound evidence |
+|---|---|---|---|---|---|
+| 102984F | 236aee11-2c7b-4325-a2e5-768e79babb24 | 6.50 | {} | 4239dde8-e02d-49bf-8d90-e3aabf9fdfd4 | 07ee0368-85b8-4501-a753-c0e0991f44ea |
+| 110583A | 1b15c5b8-dd42-49aa-b2c1-db6efc6996dc | 7.50 | {} | 3621c72d-cc11-4e63-a0fe-9e0031b2619a | b147b762-f485-4f6a-ba57-3805bbf218c8 |
+| 110584M | 379b83d7-934c-48ed-bcba-7ff6d0936e16 | 7.50 | {} | 3621c72d-cc11-4e63-a0fe-9e0031b2619a | 08310379-5d69-491e-9076-341cf8d4a9f9 |
+| 110585K | 90258408-b882-4864-92b3-ae6158af76bd | 7.50 | {} | 3621c72d-cc11-4e63-a0fe-9e0031b2619a | b147b762-f485-4f6a-ba57-3805bbf218c8 |
+| 110586J | 3f004961-aa28-4650-871f-431eb7dbd29e | 7.50 | {} | 3621c72d-cc11-4e63-a0fe-9e0031b2619a | b147b762-f485-4f6a-ba57-3805bbf218c8 |
+| 115298K | c3119f11-2d7d-40e8-90cc-d605d9c596fb | 6.50 | {} | 4239dde8-e02d-49bf-8d90-e3aabf9fdfd4 | c46d1d52-8152-46b6-bc35-79a0f62a71fa |
+
+All six component-only leads are comparison, not qualification; new signed copies differ from current selected bound evidence. #2629 live does not authorise this English lane to amend links/other module rule. No canonical mutation, preserve existing 16 individually reasoned gap keys and B6.
