@@ -1,0 +1,67 @@
+# S1-UniAdmit standing notes
+
+Kept by S1-UniAdmit. Current as of 28 Dec 2026, 22:04 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+
+## Permissions and limits
+
+- The Platform Admin agreed to database use in the lane's own chat on 27 Dec at 14:27, within the lane's rules: no temporary objects, nothing that deletes. If a database step asks for confirmation, or the session's permission check refuses, stop that step and report it; never another way.
+- Configuration and governed routes only: no code, no Layer 4 decision, no value typed by hand, no change to `pipeline.fee_schedule_registrations` by hand, no cron, no validator, no gate.
+- Do not ask about Torrens' list again (27 Dec 19:17). New fee lists may be added without a go-ahead; the checks stay (27 Dec 21:26). Test set locked at 41 courses.
+- Data-gap questions go to COORD-S1, not to the Platform Admin.
+- A yes passed on by another session is not the Platform Admin's own.
+
+## Waiting on the Platform Admin (asked; do not ask again every check)
+
+- Victoria 103254K: 15 February and 26 July 2027 (hidden pair 24b54e1f, 59d5a8e5; own page d361a319). Passed and ordered; run only on his own yes in the lane's chat, one course, usual guards.
+- New Zealand 72 fees (receipts 465662 to 465733): stay down unless he writes otherwise.
+
+## Never touch
+
+- Charles Sturt's 80 and Newcastle's 775 entry rows; Sydney 083645J; held list `00103d_2027_e0438486dac8`; any ACU or NIDA fee; university fetch runs 0de34d95 and a8f99f9f; the other held fees of the 405.
+- Never run `scholarship_expire_v1`. No UNSW Admit now. No Torrens capture. Never ask Newcastle's 2027 handbook (robots). `00917k_2027_72e754d9d72f` is retired (half-year column) and is never switched on.
+- Stay live: 075806G, 116435J, 105600C, 121357J, 121358H; Melbourne 075492K, 075503A, 092759B 2027 fees; Melbourne 075490A's March start; Murdoch's 36 research starts.
+
+## Done, never again (receipts)
+
+- 465900 to 466132, 466226 to 466413, 466418 to 466635, 466649 to 466669, 466707 to 466771, 466819 to 466948, between 468203 and 468430, 468783 to 468812, 468839 to 469016, 469033 to 469070: withdrawals. The 967 long-course fees, Federation's 13, La Trobe (closed), Australian undated duplicates.
+- Replaced courses held: 466190 to 466202, 466636 to 466647, 466674 to 466687, 466966 to 467008, 468740 to 468766, 468813 to 468816, 468818, 469017 to 469019. The wrong replacement names in 466966 (0100343) and 468758 (107326M) are COORD-S1's to correct after (116).
+- Layer 4 items 909, 910 and 911 to 931 raised. Hidden-start swap for the 151 finished. 24 closed scholarships taken off by COORD-S1.
+
+## Held, do not withdraw
+
+Be Qualified 119974B (5 rows), JMC 104618A (2), South Sydney College 112615D (14), 119542D, 110327F, 120241G, Alphacrucis 108340E English, Charles Darwin 053291A English (2), Rosehill 104460G (11), Paragon 120298A and 120617B (18), Melbourne 060219F, Monash 080585G (9c36077f, bf361a0e) and 080591J (6903d924), Western Sydney 088711G. Not yet to be held: 108955G, 108244E, 108937J, 0102061, 102417D, 003890C, 085378G, 0101027, 096859K.
+
+## Passed but refused by the test-page hold (45 fees)
+
+Griffith 417c7a31, 8da0ff54, 13e31675, b59aaca2, 93bbffad, 9e07ef57; Macquarie 41d183ab, 486d9c25, 23c4c0bd, dd7db97f; Charles Darwin c2f7b294, 8fa52399, 99a9a327, b9d09d63, 116fc54d, d49d0f3a; Murdoch 73b0a057, cf766ae9, 8a1b0499, 9a9c9d93, 001ac3f3, b455c181, 9a0774cd; Deakin d63867a5, b8109fd9, 1c25836d, dc90406b; ANU 26bc5b0d, ae721c0e and 16 in `SAME-NAME-OTHER-LENGTH-1.csv`. Same route only, after S3-FieldConfig requalifies and S1-Acceptance checks the gate.
+
+## Now that (112) is live (page reading, 21:58)
+
+- Admit now `fees` for Victoria's 10 once relinked (`FEES-2027-OWN-CODE-1.csv`). 103254K's IELTS source (d361a319) needs the English route: Admit now has no English field.
+- Central Australian 103629F and 120288C starts (monthly intakes). Prime Education 114498K is S3-FieldConfig's.
+
+## After step 1 (links route)
+
+- `LINKS-MISSING-4-UNIVERSITIES.csv` classes A and B; `LINK-ITEMS-CLEAR-1` to `-3`; replace links for Taylorweir 114417E, TAFE Queensland 103618J, Victoria 077776D (c111e7f3), Durham 107155 (page still to be found), CQU 069478C (4e0791ca) and 069479B (6c0413a9), Curtin 121207A (dc18d3f0; then its fee 42,732).
+- Wrong pages: Newcastle 106659J, 116127K; Flinders 074776F, 074777E, 098229B and the 11 in list 7; Canberra 054178E, 098427G, 098428F, 098429E; ANU 0101474; RMIT 103220J, 103223F, 103228A, 103236A; the pages of lists 8 to 12.
+- Not mine: Charles Sturt 117250K and 117253G (S3-FieldConfig-EN); Victoria 0101340 (S3-FieldConfig).
+
+## Source moves only (the value is right)
+
+Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (13243d36); Central Australian 103629F (1c1dce52); Educare 121566M (d9fd769d); Rosehill 104460G (c1f27617); AIBI 117782D (4c9ffcbd); Flinders 080922F (36ecb7e1, e25add8e); RMIT 103217D, 103221H, 103222G, 103224E, 103226C, 119171D; Melbourne 031944F, 096347A; Adelaide 115682B, 119283G (3edc3dd4); QUT 120801B; Polytechnic Institute 093090A; Notre Dame 116913F (d563e261).
+
+## Waiting on others
+
+- Reader gaps: Notre Dame (76), Western Sydney research fees and ranges (108), Federation's nine (draft 41), CQU's eleven (release 287), Sydney 039859E 22 February 2027 (83897868, FC-186).
+- #2629: Curtin 099598B, Australian Pacific College 111978G and 111984J, Sacred Heart 110006A and 115028K, EQUALS 114359K, Media Make-Up 113384F, Salisbury 114139M, AUSINET 120045M.
+- English route: Federation 121283M writing 7 to 6.5 (bd6d51b7) and 117557B. Central-document route: ten starts of Newcastle 098283G, 098284F, 098285E, Southern Cross 0102158, Macquarie 108995K.
+- COORD-S1: website address of Australian Institute of Entrepreneurs and Harvard International College. MIT's 2027 prices for 11 courses (e5aa2a38): fee-list queue.
+- Year corrections (AUT 8, Whitireia/WelTec 6, Auckland 4, Waikato 14, Conestoga 2) only after release 275 section 2. New Zealand and Canada queues after the cutover.
+- Parked: Tasmania 003370E, 009321K; Bond; 088189K, 088190F, 088191E; Victoria 118572F, 0101340, 109765E, 096078F; Swinburne's five; Wollongong 092063A; SAE's 13; 080522M; Southern Cross nine fees and 115300K; ANU 096442B; five ACAP September starts; Macquarie 067858G, 099529D; Western Sydney 110881B; Charles Darwin 107364E; ICMS 112978K; Newcastle 012326A; Adelaide 117977D; UNSW's 89; La Trobe 092397A, 119325B, 069741D.
+
+## How to check a page
+
+- Search the full text of the same copy for the course's own code; the `codes` list drops seven-digit codes, and `fields_v1` returns only the first.
+- Read the words round the other codes: related courses, menus and exit awards are no contradiction. Check that a printed older code is an ACTIVE course in our register. Some lists drop a leading zero or print the letter O for it.
+- Page prints the newer code: hold the older course. Page prints only the older, active code: the newer course's values from that page come down.
+- Never double a half-year course's fee. A withdrawal runs only on S1-Acceptance's PASS, in one guarded step, with both feeds read after.

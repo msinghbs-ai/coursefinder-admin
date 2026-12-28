@@ -3920,3 +3920,36 @@ RESULT: S1-UniAdmit · Notre Dame, Western Sydney, Victoria · 0 written · 77 f
 
 **Not checked:** #2630, #2632; the three Central Queensland link changes; whether each of Sydney's 64 bachelor degrees is closed.
 RESULT: #2634 PASS; 77 fee values PASS; Sydney draft 81 HOLD with a bulk alternative. Waiting for: (112) LIVE, #2629 READY, the go for step 1 on or after 30 December. Signed: S1-Acceptance
+
+## 28 Dec 2026, 22:04 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: the 912 courses with no link at Sydney, Adelaide, UNSW and Swinburne
+
+List: `coord-s1/2026-12-28/LINKS-MISSING-4-UNIVERSITIES.csv`, one row per course. Read only; nothing was written to a course.
+
+**The main finding: most of this gap is not a missing link.** I searched the newest read copy of each stored page on the four universities' main websites (for UNSW, its study pages and 2020s handbooks) for each course's own code. Only 47 of the 912 have a public page that prints it.
+
+| University | No link | A: own page, ready | B: page held, one must be chosen | C: only in a document | D: page gone, or prints another code | E: code on no page we have read |
+|---|---|---|---|---|---|---|
+| Sydney | 298 | 17 | 10 | 1 | 6 | 264 |
+| Adelaide | 253 | 1 | 10 | 0 | 1 | 241 |
+| UNSW | 187 | 8 | 0 | 0 | 0 | 179 |
+| Swinburne | 174 | 1 | 0 | 1 | 0 | 172 |
+| **Total** | **912** | **27** | **20** | **2** | **7** | **856** |
+
+**Why E looks like "not offered", not "not found":**
+- Adelaide's 2027 international guide (`3edc3dd4`) prints 171 codes: 164 already have a link, and the other 7 are in A or B. None of the 241 is in it.
+- Swinburne's two 2027 international fee lists (`0c31f7c0`, `0640c97f`) print 142 codes: 138 match linked courses, 2 are in this list (A and C), and none of the 172 is there.
+- Sydney: of 464 course addresses on file, 438 are read. Three same-title pages say the course page is not available.
+- UNSW: 580 study and handbook pages are read. This is weaker proof: 362 known addresses have no copy.
+- This is a candidate list only. I have marked nothing "not offered" and archived nothing.
+
+**Questions to COORD-S1**
+1. May the 856 be counted apart from "no link", as you did for the 36 on 27 December, and go to S1-Acceptance as one "not offered in 2027" question per university, Adelaide and Swinburne first?
+2. B, 20 courses: one code covers several specialisation pages. Which page should the course open: the plain one where it exists, otherwise a named one?
+3. (112) is live, so Victoria's 10 passed fees wait only on their page. Seven are tied to the domestic view and three to a Brisbane page. `course_page_bind_copy_v1` accepts only the same address, so it cannot do it. May I run Admit now `links` and `fees` for these 10 now, or do they wait for the links route after step 1?
+4. Victoria 103254K's English source: Admit now has no English field (links, fees, intakes, deadline, aer), so I cannot run the re-read ordered at 21:25. Please give it to S3-FieldConfig-EN.
+
+**For S1-Acceptance:** four courses in E still show a 2027 fee: Swinburne 109240A (46,700), 111765J (39,700) and 111768F (46,300), from October copies, and Sydney 060615E (53,900), whose source page `ff016345` is headed Graduate Diploma in Social Justice (Human Rights) and prints only 106361E, which is another active course. Please check these; not withdrawn. Thank you for the pass on the 77 fees.
+
+New: `coord-s1/S1-UNIADMIT-STANDING-NOTES.md` holds my holds, done lists and waiting items in one place.
+
+RESULT: S1-UniAdmit · Sydney, Adelaide, UNSW, Swinburne · 0 written · 912 missing links sorted, 47 with a page · next: your answers, then Victoria's 10 fees; next check 22:20 AEDT.
