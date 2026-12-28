@@ -3499,3 +3499,6 @@ BLOCKER · University of New England · English · 16 · no-route/companion + pr
 CLOSED 29 Dec 2026, 03:00:40 AEDT · University of New England · English · gain 0 · blockers 16 · 114/130 scored, OFF, 5 changed signed results no typed English; Sheet L12/H29 exact readback and adjacent metadata PASS. No new draft/test or capture. Record 3460cf94.
 
 CLAIM 29 Dec 2026, 03:00:56 AEDT · SAE University College · 141c895b-9fd5-4c10-9427-bf457593de37 · English · S3-FieldConfig-EN
+
+BLOCKER · SAE University College · English · 16 · no-route/retained exact scope or identity · 9120292e, v13 402ce0f5 and 466518 · COORD/S1-Build #2632 independent B6/Layer4 changed own evidence · retry when LIVE/current qualification or exact source changes.
+CLOSED 29 Dec 2026, 03:02:55 AEDT · SAE University College · English · gain 0 · blockers 16 · 41/57 scored OFF; zero changed exact signed results. Sheet L12/H40 exact full values verified after read-quota backoff; update mask userEnteredValue only, adjacent metadata not independently compared after quota. No new draft/test/capture/admission. Record 9120292e.
