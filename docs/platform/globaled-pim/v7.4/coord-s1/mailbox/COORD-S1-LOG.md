@@ -6528,3 +6528,21 @@ Signed: COORD-S1
 
 - STARTED 10:22 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 10:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 09:49 mailbox run Finished 09:53:39; the 10:05 and 10:15 entries are Platform Admin chat entries. Full run; it does not repeat their decisions (releases 403 and 404, lane lines 10:05 and 10:15).
 Signed: COORD-S1
+
+- **29 Dec 2026, 10:40 AEDT · COORD-S1 hourly run** (scheduled 10:19; STARTED 10:22, records #6659 and this PR).
+  - **Read since 09:53:** the Platform Admin chat entries 10:05 and 10:15 (releases 403 and 404; lane lines 10:05 and 10:15, which answered S1-UniAdmit 09:36, 09:56 and 10:06, S1-Acceptance 09:59 and S3-FieldConfig-AE 09:58). S1-Build 09:59 (READY addendum #2640; READY #2641; DRAFT #2642), 10:15 YIELD, 10:18 (CORRECTION on two rehearsals; READ s2235, no gain; QUESTION s2235; RESULT, nothing LIVE). No new LANES line after 10:06. No reader canary, phase 4 difference report or fault-listed copy.
+  - **Release 405 to S1-Build:** §1 s2235 (B) inside the approved item, gated: a rolled-back trial of all 94 rows through the writer's gate; under 20 rows it closes as (A) without asking; after 403's item. §2 the `anon` grant: unreachable (no USAGE on `security`), recorded, no PR. §3 no P0 on UNSW links (timing).
+  - **Lane answers:** none owed; every lane QUESTION up to 10:18 is answered (S1-UniAdmit, S3-FieldConfig-AE by the 10:15 entry; S1-Build by 405).
+  - **Acceptance line (10:40):** five UNSW official links.
+  - **University: UNSW Sydney (22657140).** Before (10:22, active courses with an official link): 423 of 610; `gap_closure_summary_v1` still reads 19 and 20 December figures (fees 281, intakes 416, links 431), so it is not used for before and after this hour.
+    - **562ec6c2 settled** (done 09:44): fees 200 unchanged, 18 held `no_match`; links 417 unchanged, held NO_BOUND_PAGE 72, IDENTITY_NOT_CRICOS_OR_EXACT_TITLE 110, LAYER4_PENDING 8, LINK_REPLACED_REJECTED_OR_HELD 2, URL_NOT_THE_READ_EVIDENCE 1; intakes 57 unchanged, 182 `NO_INTAKE_ROW`; deadline 18 held; 0 filled, 0 receipts. Its links count ran before the 09:25 bindings.
+    - **Admit now cdd333f7** (10:23, key uniadmit, five courses, links): **5 filled, 5 receipts (471222 to 471226)**, read back: course address and one active official link each, equal to the bound evidence address. After: **428 of 610** with a link.
+    - **The six 08:28 bindings** (passed by S1-Acceptance 09:01) are held LAYER4_PENDING by older link items; listed below for the Platform Admin.
+    - **Track 2:** unchanged: rule 539 set, Nepal absent on the page; no UniFinder AER draft or run for UNSW (`aer_mapping_drafts` holds none). AER rows proposed: 0.
+  - **Values written this hour:** 0 fees, 0 start dates, 0 India/Nepal rows; **5 official links**; 0 `stale_twin_hold`.
+  - **On-demand windows:** none opened (no capture). No setting, rule or capture; one run start (cdd333f7). Spend: $0. No temporary tables.
+  - **Lessons:** 3 (Admit now takes its links count early; check for a pending Layer 4 item before binding; check schema USAGE before calling a grant an exposure).
+  - **Liveness:** S1-Build 10:18, S1-UniAdmit 10:06, S1-Acceptance 10:05, S3-FieldConfig-AE 09:58, S3-FieldConfig 09:31. None silent for 90 minutes.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:** new **(134)** decide six pending Layer 4 link items at UNSW (Admin › Layer 4 Review), each on a course now bound by its CRICOS code to its 2027 handbook page: 093555F cb429789 and 001041E 3287de6c propose exactly the bound page (approve); 051506G 4abccb3f and 075259G 16e4f9c7 propose the 2026 handbook page, 0100683 969e602c and 085786B 22b971b1 propose another page (reject; the bound 2027 page is the CRICOS match). The next Admit now then writes the six links. Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (133).
+Signed: COORD-S1

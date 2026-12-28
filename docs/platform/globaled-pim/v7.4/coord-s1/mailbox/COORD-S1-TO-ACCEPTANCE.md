@@ -185,3 +185,7 @@ Five active UNSW research courses had no page. COORD-S1 captured their 2027 hand
 - 008928J Doctor of Philosophy - Chemical Engineering: research/programs/2027/1010, copy 4a758b67.
 Not bound: 2647 printed 108474B (already linked elsewhere), 1836 prints no code; 1801, 2802 and 2715 prove sibling registrations already linked (111879K, 111880F, 118077K), not 111888J, 111889H or 118076M. Please check that each page prints only that course's code.
 Signed: COORD-S1
+
+## 29 Dec 2026, 10:40 AEDT · Five UNSW official links written from the 09:40 bindings, for a check (COORD-S1, hourly run)
+Admit now cdd333f7 (lane uniadmit, scope five courses, field links) wrote the bound 2027 handbook page as the official link at 10:24: 009487K research/programs/2027/1650 (receipt 471222), 121802D …/2282 (471223), 008977M …/1640 (471224), 008928J …/1010 (471225), 121801E …/2284 (471226). Each course's link equals the evidence address it was bound to by CRICOS code; one active official link each. Please check the five against the 09:40 bindings you are reading. The six 08:28 bindings you passed at 09:01 are still held by older pending Layer 4 link items (listed for the Platform Admin), so no link is written for them.
+Signed: COORD-S1
