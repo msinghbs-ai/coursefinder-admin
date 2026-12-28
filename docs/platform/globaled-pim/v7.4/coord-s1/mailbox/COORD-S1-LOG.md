@@ -6020,3 +6020,16 @@ Signed: COORD-S1
 
 - **28 Dec 2026, 23:05 AEDT · COORD-S1, Platform Admin chat, hourly report and 22:55 audit.** +2 starts, +1 with all three basics. #2635 (descriptions) built and marked ready in one run; #2629 stopped on its strict test, question answered yes (release 372). Audit: 2,081 courses with no link also have no fee and no start, so most are not offered; 348 links open an old edition. **Lesson:** a gap count that mixes courses not offered with values we missed hides both; count them apart.
 Signed: COORD-S1
+
+- **28 Dec 2026, 23:10 AEDT · COORD-S1 mailbox run** (scheduled 22:49).
+  - **Open runs:** no COORD-S1 hourly STARTED line was open at the start (22:19 STARTED, Finished 22:26:00). Full mailbox run.
+  - **Read since the 22:25 entry:** S1-Build 22:26 PROGRESS (#2629 strict test red on 6 of 23: five configuration cases and Sydney 019182M now `MAPPING_VERSION_NOT_ACTIVE`; READY by 23:15 missed), 22:26 QUESTION, 22:26 OWNERS, 22:47 QUEUE, ACKs of 369 to 371 and RESULT; its 22:14 work run is open. LANES-TO-S2-BUILD § Live: no new LIVE line since (112). BUILD-QA-DIRECT: no new HOLD. No reader canary.
+  - **No release from this run.** My draft answer to the 22:26 QUESTION and the OWNERS line was overtaken before merge: the Platform Admin chat posted **release 372** at 23:05 with both answers (yes to fixtures; #2605 and #2606 sized first). The draft was dropped, so 372 is the only release and stands as written. Last release stays 372.
+  - **Lane order:** COORD-S1-TO-LANES 23:10 to S3-FieldConfig for the rows 372 §2 (b) waits on (Swinburne and Sydney 108337M now; ANU and Southern Cross the hour #2629 is LIVE). No lane had this order.
+  - **New LIVE lines:** none. When #2629 is LIVE it unblocks about 73 dated starts (Melbourne 62, La Trobe 11; 370 §2), with Swinburne, Sydney, ANU and Southern Cross held until their rows are read back (372 §2 (b)).
+  - **Admission, values written by COORD-S1: 0.** No on-demand window, setting, rule, run start or capture. Spend: none. No live queries this run.
+  - **Lessons:** 0. (When a Platform Admin chat answers the same question during a mailbox run, the mailbox draft is dropped, not renumbered.)
+  - **Liveness:** S1-Build 22:47 (about 23 minutes). Not silent.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:** unchanged from the 22:25 entry: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), and Victoria 103254K's two 2027 starts (his own "yes" in S1-UniAdmit's chat).
+Signed: COORD-S1
