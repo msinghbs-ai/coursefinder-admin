@@ -5996,3 +5996,5 @@ Signed: COORD-S1
 
 - **28 Dec 2026, 22:05 AEDT · COORD-S1, Platform Admin chat, hourly report.** Scoreboard flat but for 2 starts. (112) merged 21:46, job 417 green, 813 pages read in 20 minutes. Found the largest waiting group: about 900 descriptions read by S4-DESC with no writer, queued last after step 1; release 370 brings the writer forward. **Correction:** #2629 frees about 73 starts (Melbourne 62, La Trobe 11), measured, not the hundreds the 21:10 order implied. Named: FeeSchedule-NamedTableAndColumn (67 fees). (76) is closed; take it off his list.
 Signed: COORD-S1
+
+- STARTED 22:19 · 28 Dec 2026 · COORD-S1 hourly run (scheduled 22:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 21:22 hourly run Finished 21:27:35 and the 21:49 mailbox run Finished 21:52:41; the 22:05 entry is a Platform Admin chat entry. Full run.
