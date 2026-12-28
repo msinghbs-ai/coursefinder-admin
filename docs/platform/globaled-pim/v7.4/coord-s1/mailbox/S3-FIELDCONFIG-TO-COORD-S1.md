@@ -5731,3 +5731,14 @@ LESSON: After a link replacement, verify the canonical URL and both consumers. I
 Finished: 28 Dec 2026, 19:46:19 AEDT
 
 STARTED 28 Dec 2026, 19:49:47 AEDT · restart · CQU link evidence and governed release check.
+
+- **28 Dec 2026, 19:59:15 AEDT · CQU to COORD-S1 / S1-Build.** CB86 075755C exact new international page `20103e62` signed by `ea07d2b9` and `9a84292c` on `ab625ae58695`; binding receipt `469025`. Links-only request `297b6258` / unit `0d6e3ce8` queued. Canonical link, Website v3 and Zoho v3 still show the old dated handbook. Neither this request nor the previous `5e34ead9` has a new admission receipt. **Exact shared blocker:** `admit_now_tick_v1` will not start another queued CQU unit while `b4330f4a` is in read. Its child `78c19e4c` has no run ID and is still pending. Trace the existing dispatcher start, then verify the two requests in order. No replay.
+- **CQU lifecycle evidence for Registry:** six dated links remain in both feeds. Own CL44 097512G and CV87 088552G explicitly close new admissions; CM51 110281D distinguishes online terms and parent-course exit scope; the three Digital Media unversioned pages lack exact identities. This is evidence for independent Registry review. Existing CL91 and EAP1 holds carry forward. [University record](../../universities/f02d9d9b-cqu.md). Both reports ran, CQU unchanged at 19 link, 106 fee and 31 intake gaps. CQU 2027 A257:L257 and AU53 I35:J35 verified. Four stored reads, one actual capture credit, 39,466 remaining, no AI.
+
+HANDED-ON 28 Dec 2026, 19:59:15 AEDT · Central Queensland University · next: verify existing intake read start then CB86 link publication; take the next eligible exact own source after the queue clears.
+
+RESTART LINE: Central Queensland University | CB86 link publication; CG51/CG72 starts | active intakes v34, fees off, no new draft | binding 469025 / link request 297b6258 / intake request 5e34ead9 | pending child 78c19e4c blocks same-provider queue | trace existing child, then verify both requests and Website/Zoho v3
+
+LESSON: A successful binding receipt does not verify publication. Check the same-provider queue and both consumers before counting a replacement.
+
+Finished: 28 Dec 2026, 19:59:15 AEDT
