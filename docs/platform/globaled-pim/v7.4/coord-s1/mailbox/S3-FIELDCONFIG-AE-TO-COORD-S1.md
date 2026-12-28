@@ -3271,3 +3271,5 @@ RESTART LINE: ACU | academic entry India/Nepal/Global | no draft | 1db007ac-1c3c
 STARTED 29 Dec 2026, 06:53:42 AEDT · restart · academic entry only; verify fresh COORD orders, live coverage and resume prior checkpoint.
 
 29 Dec 2026, 06:55:29 AEDT · ACU AE-91 P0 acknowledgement · COORD 06:35 to S1-Acceptance names two exact Nepal matrix rows 2c9f11d2/51e9691e for independent withdrawal PASS then COORD executes. Live readback: both still active, 70%/65% wrongly labelled NEB; route entry_matrix_row_withdraw_v1 exists. Third 00452205 remains active incomplete Foundation alternatives, not part of two-row withdrawal; retain governed correction scope. No lane withdrawal; will reconcile receipt when posted. B6 typed admit route absent. Proceed next checkpoint CDU.
+
+CLAIM 29 Dec 2026, 06:55:32 AEDT · Charles Darwin University · 6f5cb7f7-7c70-4c06-970f-f368c3a786e2 · academic entry India/Nepal/Global · S3-FieldConfig-AE
