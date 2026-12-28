@@ -2709,3 +2709,5 @@ CLOSED 28 Dec 2026, 12:52:39 AEDT · Curtin · English · gain 0 · 28 Dec 2026,
 CLAIM 28 Dec 2026, 12:52:42 AEDT · Victoria University Sydney/Brisbane · 0f5373c8-d724-4303-9267-739530a5ce53 · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
 
 CLOSED 28 Dec 2026, 12:52:54 AEDT · Victoria University Sydney/Brisbane · English · gain 0 · 28 Dec 2026, 12:52:42 AEDT · EN decision readback: 24/28 scored, 4 gaps. S1-Acceptance 12:40 HOLD 113574M 1afa6438/24733d9f/393455f1, all active: later Domestic only, degree-country exception, IELTS7 L/S7.5 R/W6.5, PTE range and audience unresolved. No withdraw or correction. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission. · VU Sydney Brisbane 2027 L12; Field Configuration AU53 H46 native readback; record 25dbaf58.
+
+CLAIM 28 Dec 2026, 12:52:57 AEDT · Moore College · a2a42020-d3ed-495d-8bb6-7418253260af · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
