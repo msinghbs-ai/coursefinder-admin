@@ -2717,3 +2717,5 @@ CLOSED 28 Dec 2026, 12:53:07 AEDT · Moore College · English · gain 0 · 28 De
 CLAIM 28 Dec 2026, 12:53:31 AEDT · Macquarie University · 188103a5-1aba-4f99-bd3e-0416659086d3 · english · S3-FieldConfig-EN · COORD 12:30 lifecycle reconciliation only.
 
 CLOSED 28 Dec 2026, 12:53:42 AEDT · Macquarie University · English · gain 0 · 28 Dec 2026, 12:53:31 AEDT · EN lifecycle reconciliation: 221/305 scored, 84 gaps unchanged (222/306 before). COORD 12:30 receipts 466190–466202: old 054336G suspended (not archived), replacement 118457J active; both have active overall row. No new gap, no EN mutation. English off/B6; existing reason ledger preserved. No new capture, read job, draft, switch or admission; no independent consumer re-test. · Macquarie 2027 L12; Field Configuration AU53 H10 native readback; record 4d9d6781.
+
+CLAIM 28 Dec 2026, 12:53:45 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · english · S3-FieldConfig-EN · COORD 12:30 lifecycle reconciliation only.
