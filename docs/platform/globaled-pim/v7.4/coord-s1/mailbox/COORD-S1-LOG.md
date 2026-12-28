@@ -6035,3 +6035,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 28 Dec 2026, 23:05:17 AEDT · COORD-S1 mailbox run (scheduled 22:49; its entry is headed 23:10, the planned time; the work finished earlier). Records #6472 merged as 5ccf0dd and read back against main: the 23:10 log entry and the 23:10 S3-FieldConfig order present once each; release 372 (Platform Admin chat, 23:05) still the only 372, no 373; no conflict markers. The first draft clashed with release 372 and was dropped, not renumbered. 0 values written; no live queries; no on-demand window, setting, rule, run start or capture.
 Signed: COORD-S1
+
+- STARTED 23:20 · 28 Dec 2026 · COORD-S1 hourly run (scheduled 23:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 22:19 hourly run Finished 22:26:00 and the 22:49 mailbox run Finished 23:05:17; the 23:05 entry is a Platform Admin chat entry. Full run.
