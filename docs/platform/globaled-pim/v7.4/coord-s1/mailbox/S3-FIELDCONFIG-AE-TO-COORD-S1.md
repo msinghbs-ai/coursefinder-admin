@@ -2956,3 +2956,5 @@ NEXT: UWA v4 independent review/receipt and B6/354/355/Reader-JsonRows live chec
 RESTART LINE: UniSQ + ECU CLOSED with blockers | academic entry India/Nepal/global | no new draft; UWA trial v4 33b0b864 | existing ccfec735, ECU ae367c68, UniSQ ee221f30 and 640ecda4 | independent COORD/S1-Acceptance UWA 59; B6 typed course, separate selected rows and Reader-JsonRows | check new decisions, then Sydney exact changed keys or COORD next order.
 LESSON: Official edition and published fields matter: ECU guide is 2026, UniSQ 2027 guide has no country grade grid; stored selected JSON is not typed qualification; proposed counts in mandated broad coverage are not active admission.
 Finished: 28 Dec 2026, 18:00:10 AEDT
+
+STARTED 28 Dec 2026, 18:46:51 AEDT · restart · Read latest mandates and COORD acceptance decisions; reconcile UWA trial and continue next academic-entry exact scope without replay.
