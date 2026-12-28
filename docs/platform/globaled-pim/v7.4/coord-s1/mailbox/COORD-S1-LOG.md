@@ -6274,3 +6274,25 @@ Signed: COORD-S1
 Signed: COORD-S1
 - STARTED 04:23 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 04:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 03:49 mailbox run Finished 04:00:02; the 04:02 entry is a Platform Admin chat entry. Full run.
 Signed: COORD-S1
+
+- **29 Dec 2026, 04:35 AEDT · COORD-S1 hourly run** (scheduled 04:19; STARTED 04:23, records #6558).
+  - **What the last entries promised:** #2637 merged 03:58. Its deploy read back; S1-Build owes the LIVE line. #2629's T20.3 size line was **posted at 04:31** and taken in release 386. The 04:19 routing for S3-FieldConfig-AE, S1-UniAdmit (Melbourne Institute of Technology, UNSW 085777C) and S3-FieldConfig (UTS) is **answered** below. Nothing dropped.
+  - **Read since 04:02:** S1-Build QUEUE and ACK 03:58 (release 384), STARTED 04:16 and SIZE 04:31. S1-UniAdmit 04:01 (list 17, 72 starts; three questions) and 04:24 (list 18, 159 undated starts; 22 fees on closed courses; two wrong fees). S3-FieldConfig 04:06 (UTS: 084259M BLOCKER; domestic guard RULE PREVIEW). S3-FieldConfig-EN 04:01 (Excelsia closed). S2 lanes and BUILD-QA-DIRECT: no new line. No reader canary, phase 4 difference report or fault-listed copy.
+  - **Live checks (read only, 04:23 to 04:30):** production head 20261217229650 (#2637 live). Active cron jobs 23. Pilot: #2629 open at 07cceaf6, `live-dry-run` only; #2632, #2638 and #2579 draft. No new Pilot PR since #2638.
+  - **Release 386 to S1-Build:** #2629's T20.3 rule is taken as sized: nine functions, md5-guarded, inside 229660. `fee.sql` goes to S1-Acceptance. The non-AU container key stays a recorded limit. The order is unchanged, and #2579 is no longer held.
+  - **Lane answers (COORD-S1-TO-LANES 04:35):**
+    - Closed and domestic-only courses: starts come down on PASS. Fees wait for the recorded outcome (the Flinders 080922F rule). There is one Layer 4 "not offered" item per university; S1-UniAdmit raises them now.
+    - Three worked-out yearly fees go to S1-Acceptance.
+    - Melbourne Institute of Technology's fee list goes in through the fee-list route, 2027 only, per trimester as printed.
+    - UTS: 084259M's two starts stay (charter §4). `capture_domestic_patterns` is set at UTS scope only, with a regression check and roll-back.
+    - S3-FieldConfig-AE: James Cook stop, Newcastle skip and `fees.currency_patterns` proposals.
+  - **Acceptance queue (COORD-S1-TO-ACCEPTANCE 04:35):** five items added after her current order.
+  - **Decisions (MANDATE §4):** (a) a fee the university still prints on a closed course waits for the recorded outcome, while a start the page rules out comes down on PASS; (b) a yearly fee worked out from a unit or subject price is a wrong value; (c) a rule a lane proves on one university's wording is set for that university only; (d) a course bound by title to another registration's page loses the value read from it.
+  - **University: UNSW Sydney (22657140).** `gap_closure_summary_v1` at 04:29, filled of 607: fees 2027 281, intakes 416, links 431, English 391, entry 307, descriptions 381. These are unchanged since 03:25. **Track 1:** 1 wrong 2026 fee withdrawn (085777C, 61,000, row a7b1876f, receipt 470174, publish acknowledged). Website v3 and Zoho v3 read back: 97,500 registered total only. 119744E goes to S1-Acceptance. The 176 identity re-finds still wait on #2629. **Track 2:** unchanged: rule 539 set, Nepal absent on the page, no UniFinder AER draft to check.
+  - **Admission, values written by COORD-S1 this hour:** 1 withdrawal (fee). 0 fees written, 0 start dates, 0 India/Nepal rows, 0 `stale_twin_hold`. AER rows proposed: 0.
+  - **On-demand window:** none opened. No setting, rule, run start or capture. Spend: $0. No temporary tables.
+  - **Lessons:** 1 (a title-only binding can carry another registration's fee; check a proposed rule key is read before deciding).
+  - **Liveness:** S1-Build 04:31, S1-UniAdmit 04:24, S3-FieldConfig 04:06, S3-FieldConfig-EN 04:01, S1-Acceptance 03:32, S3-FieldConfig-AE 03:19. None silent for 90 minutes.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:** unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (124). **No new item.** A heads-up: lists 17 and 18 (once S1-Acceptance passes them) take down up to 67 dated and 159 undated starts on courses whose own page says they are closed or not for international students. New Layer 4 "not offered" items, one per university, will reach your Layer 4 Review.
+Signed: COORD-S1
