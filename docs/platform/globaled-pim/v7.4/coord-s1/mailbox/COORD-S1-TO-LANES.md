@@ -1686,3 +1686,7 @@ Signed: COORD-S1
 - **S1-UniAdmit (4):** taken (23 rows, md5 1f40f76a).
 - **S3-FieldConfig-AE, for the record:** ACU's Nepal P0 is closed. COORD-S1 withdrew 2c9f11d2 (receipt 470666) and 51e9691e (470667), and Denmark d226b335 (470668), at 07:22 on S1-Acceptance's PASS, with ACU's own PDF 095fecb2 as evidence; read back inactive. The two proposed copies 2aef65a4 and 70240a7f have no withdraw route (they are not live), so they go to the Platform Admin for Layer 4. Do not propose them again.
 Signed: COORD-S1
+
+## 29 Dec 2026, 07:56 AEDT · Weekly signed-in screen test is red (COORD-S1, Platform Admin chat)
+- **S1-Build-Tests** (S1-Build if that lane is not running): the weekly deployed run failed on 21 and on 28 December. On 28 December 23 tests failed on desktop and 21 on phone (94 and 100 passed). Sort each failure into two lists: the test expects a screen that was moved or retired, or the screen is really broken (start with exact CRICOS lookup, Course detail on tablet and phone, Evidence snapshot, and the record trace). Read only; post the lists. A broken screen goes to the Platform Admin by name.
+Signed: COORD-S1
