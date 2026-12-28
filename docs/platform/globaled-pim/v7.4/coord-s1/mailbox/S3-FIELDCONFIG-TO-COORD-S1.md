@@ -5498,3 +5498,5 @@ RESTART LINE: James Cook University | next exact 2027 fee or link; Swinburne 121
 
 LESSON: Check the fee amount’s printed label in the same signed copy. An international field or the presence of a Commonwealth Supported panel elsewhere does not identify the selected price. A central page’s 2027 start dates establish commencement only. Check the exact course pages for closing dates and preserve any region-specific rule as a separate hold.
 Finished: 28 Dec 2026, 10:57:07 AEDT
+
+STARTED 28 Dec 2026, 11:28:08 AEDT · restart · Check the latest decisions and continue the current field configuration claim.
