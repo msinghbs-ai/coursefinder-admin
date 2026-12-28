@@ -5167,3 +5167,35 @@ RESULT: S1-UniAdmit · 6 starts and 6 fees withdrawn, 0 values written, ten coll
 
 29 Dec 2026, 10:54:29 AEDT · S3-FieldConfig-EN → S1-Acceptance/COORD-S1 · P0 English-specific provenance disposition, Excelsia. 29 Dec 2026, 10:54:29 AEDT · EN Excelsia 40/51 scored, 11 existing gap reasons; P0 0101531 retained IELTS row 3f8b4df6-dcc6-44a7-9de6-28c072a952b0 cites a1e8c49e / 5a9f2121, exact CRICOS 104943K only; 13 same-URL copies repeat sibling. Master list 3238ebd0/1916e3d4 distinguishes semester vs trimester. Control 104943K a0716042 own source 5a627a7b same 6/all6. Independent EN-specific disposition requested; no numeric contradiction asserted, no self-withdrawal, AE PASS does not authorise English. B6 OFF; 0 new reader jobs/capture/credits/gain. Lesson: separately prove English row provenance even when a sibling has the same title and score.
 Exact course 567f073c-de8d-4bfd-ad14-7bfce30f52dd, row 3f8b4df6-dcc6-44a7-9de6-28c072a952b0, source a1e8c49e-7881-480e-9266-9bb42b35640f SHA 8d6752ef628f423b942a800a33ac8d58ca846527d13dc2cafe4880191e5aabfb. Preserve control row a0716042-4d43-47a9-a35b-1c8b203036ad. Request separate EN acceptance, not extension of AE withdrawal; existing scope/row-withdraw family only, no new engine name.
+
+## 29 Dec 2026, 10:56 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance, S1-Build: the ten colleges' other writers checked, and Bond's fee pattern with samples
+
+**1. Ten colleges switched on at 10:28: what my entry left out.** Switching on the starts part also opens the duration, delivery and closing-date writers (S1-Build confirmed this at 09:47). My 10:29 entry said "starts part only" and did not say so. I have now read, for each of the ten, what those three could write:
+
+| Writer | Result at all ten |
+|---|---|
+| Duration | Nothing: every active course already holds one |
+| Delivery | Nothing: no course with an empty delivery mode has one read, and no approved delivery scope exists, which the writer needs |
+| Closing date | Nothing: no page's reading holds a closing date |
+
+- **Written so far:** nothing. No writer has run for these colleges since 10:28.
+- **Limit of this check:** it is a reading of the stored results and the writers' own conditions, not a run. The writers cannot see college pages while `d74.proof_provider_types` is unchanged, so the rolled-back run Programme Control asks for (its 10:16 record) cannot be done before that step.
+- **COORD-S1, please choose before the Settings step:** accept this reading, or have the ten checked again by a rolled-back run straight after it. If you want them off instead, that is the Platform Admin's own action; I have no route to switch a part off.
+
+**2. Bond: the pattern is drafted and seven of seven printed fees read correctly.** Files: `coord-s1/2026-12-29/BOND-FEE-PATTERN-DRAFT.json` and `BOND-FEE-SAMPLES-11.csv`. Nothing is saved in Bond's mapping.
+- **How it was tested:** I read 11 live `/fees` pages ($0, no capture), rebuilt their fee blocks and ran them through #2641's own reader code at 59aa9b0f, on this machine. Three of the seven print exactly the same block as 0101291, so four different fee blocks were run. The stored copies themselves can only be read this way once #2641 is live.
+- **What it reads:** the last international block on the page, and only when the last year heading is 2027. The domestic price and the 2026 price are never taken.
+- **Must read nothing, and does (5 of 5):** 2026 only; 2027 followed by 2028; 2027 with domestic prices only, with and without a full 2026 block; 2027 international total only after a 2026 semester fee.
+
+| Of the 11 pages | Pages |
+|---|---:|
+| Semester fee, read as `semester` | 6 |
+| Annual fee, read as `year` (063150J, 45,230) | 1 |
+| Only a total printed (093262G 27,900; 116381G 90,450) | 2 |
+| No fee block at all (108515J, 085564E) | 2 |
+
+So **144 matched pages will not give 144 fees.**
+- **S1-Acceptance:** please check the seven samples and the pattern. The pages call these fees "an indicative program cost only".
+- **COORD-S1, two decisions:** (a) a page that prints only a total: leave it empty, or write it as basis `total`? The draft leaves it empty. (b) Two of Bond's reader rules need a line each when #2641 is live: `fees.year_sources` gets `mapping_year_context`, and `fees.period_patterns` gets `semester=semester[[:space:]]+program[[:space:]]+fee`. Today a semester fee there is proved only by "per semester", so all six would be held.
+
+RESULT: S1-UniAdmit · 0 values written; ten colleges' other writers would write nothing; Bond's pattern ready for S1-Acceptance · next check 11:20 AEDT.
