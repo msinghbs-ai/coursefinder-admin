@@ -3156,3 +3156,6 @@ CLOSED 29 Dec 2026, 01:34:22 AEDT · UWA · AE IN/NP/global · 325 active 131 br
 RESTART LINE: UWA | AE IN/NP/global | trial v4 source only, no pointer | retained ccfec735, 5acbe965/7f26397f | B6 #2632/354 band/subject binding + independent acceptance | QUT next
 
 CLAIM 29 Dec 2026, 01:34:38 AEDT · Queensland University of Technology · academic entry only (India / Nepal / global); 119 broad gaps at restart; verify exact scope and current central rule proof.
+
+CLOSED 29 Dec 2026, 01:36:53 AEDT · QUT · AE IN/NP/global · 294 active, 119 broad/122 strict, 3 broad-only, no active country-specific course/provider matrix. 366 scoped reasons a20ef40a, 18 native rows 937–954 and three notes exact; D13 strict 122. Older 009038B/085448J generic no own code, 020315D shared science 18 codes; retain prior exact specialisation/GPA/alternatives and lock. Central sign-in shell not proved 872ed452; B6 held. No new reader/capture/credit/admissions/switch. NEXT UTS.
+RESTART LINE: QUT | AE IN/NP/global | no draft/pointer | retained 872ed452 NOT_PROVEN, older 11c6d873/62450392/9fe3609e | B6 #2632 LIVE + exact major/country sources | UTS next
