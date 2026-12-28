@@ -1141,3 +1141,11 @@ LESSON: 29 Dec 2026, 00:05:31 AEDT · Monash academic_entry — exact newly boun
 | 120134K | 4fc905b9-f51e-49dd-8c79-b2fa002f97d2 | 3cce7b81-d6b2-400d-9956-2286727bd181 | none | No exact own registration and numerical group |
 
 - BLOCKER · Monash · English · 18 current blanks (1 exact printed but typed proof held; 1 historic domestic edition; 1 professional registration only; 15 identity/withdrawal/other or no applicable proof) · 8594f8f5, 587d5e4e/70c479e2, ledger a68556e0 · COORD/link and S1-Build B6 · exact scope or source change, C6 v30 rebase against v32, independent complete typed proof. No new EN jobs/captures/credits/AI, draft, qualification, switch, admission, canonical mutation or gain. No independent consumer retest. Native Monash 2027 J16 / index H7 pre-read initially quota-limited; retry after backoff succeeded, expected values, adjacent cells and metadata exact. No visual render.
+
+### 29 Dec 2026, 01:38 AEDT · Older-edition course-link review
+
+COORD-S1 23:05. There are 26 active Monash links to editions up to 2025 in the live view before and after, and four links specifically to the 2026 edition, outside this review. The earlier 39 was the mailbox snapshot. [Exact review list](../coord-s1/2026-12-29/MONASH-OLD-EDITION-LINKS-0137.csv). Checked stored exact 2027 addresses, course-associated evidence and the current signed results, then the university’s [course finder](https://www.monash.edu/study/courses/find-a-course) and [handbook](https://handbook.monash.edu/). No replacement meets the four checks. Holds 0 → 0. No offer-status change, new reader job, capture, credit or catalogue write.
+
+- L6013 for 0100562 prints 112791K. S6006 for 0101963 prints 109386E. B6036 for 087954G prints 112899J. F2010 for 096444M prints 085345E.
+- 2027 Monash–Warwick 4105 prints 103506F, but `d894c50b` on job `7ba6e347` has `international_view=false`. The distinct 3547 page did not prove 103506F. Education variants D30022, D30062 and D30072 are unproved for the requested registration. The 2027 ENGP03 handbook entry is an area of study, with no proof of the E7003 award link.
+- 17 other registrations lack a proved current exact replacement in this pass. Missing or inaccessible lookup pages do not establish offer status.
