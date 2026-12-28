@@ -6265,3 +6265,5 @@ Signed: COORD-S1
       - S1-Acceptance confirmed both (03:32 (3) and (4)). The first question is yours: should the old course still show at all? Taking the rows down only treats the symptom.
       - No lane withdraws anything before you decide.
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 04:00:02 AEDT · COORD-S1 mailbox run (scheduled 03:49; its entry is headed 03:55, the planned time). Records #6552 merged as f607d33 at 03:59:37, read back against main: release 385 (the only one, after 384; no 386), the 03:55 log entry and one lesson, each present once; no conflict markers. Three rebases were needed: the lessons file was changing every minute, so the lesson sits after the 03:35 COORD-S1 lesson. 0 values written; GitHub reads only; no on-demand window, setting, rule, run start or capture. S1-Build alive (03:45). Needs Platform Admin: (124) new.
+Signed: COORD-S1
