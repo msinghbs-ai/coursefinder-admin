@@ -3236,3 +3236,5 @@ CLAIM 28 Dec 2026, 17:57:20 AEDT · James Cook University · fe6af182-f5ca-4a3c-
 CLOSED 28 Dec 2026, 17:58:29 AEDT · James Cook University · EN 116/129, 13 reasoned gaps, no switch or write. COORD 17:15 South Asia prospectus search: newest listed international 2026 only; prior AE capture 00f67fe6 failed, no replay. Signed policy 961d8709 B6 typed selected band pending, exact identity/intl controls; 2 no source. Record + sheet L12/H48 + lesson. Next Edith Cowan.
 
 CLAIM 28 Dec 2026, 17:58:55 AEDT · Edith Cowan University · fac03540-a412-4b76-a5ab-cd338d7760db · English only · COORD 17:15 South Asia/India prospectus; existing stored official evidence first, one own-host capture max.
+
+CLAIM CORRECTION 28 Dec 2026, 17:59:28 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · English only. Correct UUID from fresh EN status; prior claim's digit typo yielded no rows, no write; same university/claim.
