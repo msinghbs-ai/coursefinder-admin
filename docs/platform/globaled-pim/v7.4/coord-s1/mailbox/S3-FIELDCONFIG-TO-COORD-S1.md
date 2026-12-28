@@ -5511,3 +5511,5 @@ RESTART LINE: James Cook University | next exact 2027 fee or link; UniSC overvie
 
 LESSON: Check how the reader selects a heading in the stored copy. At UniSC, one anchored group preserved page order when separate patterns selected a related course’s heading.
 Finished: 28 Dec 2026, 11:37:44 AEDT
+
+STARTED 28 Dec 2026, 11:52:16 AEDT · restart · Verify Swinburne 121173F and continue the next exact James Cook 2027 source.
