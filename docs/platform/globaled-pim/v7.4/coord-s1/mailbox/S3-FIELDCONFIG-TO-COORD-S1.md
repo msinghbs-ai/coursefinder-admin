@@ -5755,3 +5755,5 @@ RESTART LINE: Central Queensland University | CL44/CV87 offering-year referrals,
 LESSON: An exact signed course page can prove that new admissions are closed. The Layer 4 offering-year route separately requires a registered, complete course index.
 
 Finished: 28 Dec 2026, 20:34:10 AEDT
+
+STARTED 28 Dec 2026, 20:52:56 AEDT · restart · Verify CQU queued read and publication; advance the next eligible exact field.
