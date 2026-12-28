@@ -395,3 +395,9 @@ Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](.
 ### 28 Dec 2026, 15:02:26 AEDT · EN second receipt reconciliation
 28 Dec 2026, 15:02:26 AEDT · EN second receipt reconciliation: 303→295/440 scored, 137→145 gaps. 077766F 466656, 061197K 466657, 061208A 466658, 023203K 466659, 061196M 466660, 055846K 466661, 061210G 466662, 077764G 466663 withdrawn by S1-UniAdmit under COORD 14:30 §1 and independent PASS 13:53. All courses active, zero active scored EN, wrong registration source and applicable own IELTS group not proved. B6 held; EN gain 0, no mutation or replay. S1-UniAdmit reports absent scores on both feeds; EN canonical readback only.
 Exact EN rows/receipts in [reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). These supersede prior pending-PASS state, not new English proof. No new claim or draft. No restore.
+
+
+
+### EN lifecycle readback
+28 Dec 2026, 15:08:56 AEDT · EN lifecycle reconciliation: 295/440; 145 gaps → 295/438; 143 gaps. 2 S1-UniAdmit approved holds 14:58/14:55 (old course suspended, not archived): 089646D→107114A (466674), 093002F→107556H (466676). All replacements active/scored; no EN fill or mutation. 092759B 7eb6d56a independent PASS 14:58, active pending exact EN receipt. Existing reason ledger preserved, old suspended excluded from active measure. B6 held.
+[Exact receipts](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md), 3a08efd208dfa1085564e31eb0f09259d4f3684f. No independent feed re-test.
