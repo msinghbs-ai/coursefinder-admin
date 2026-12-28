@@ -398,3 +398,12 @@ The 086243C retained fee row `417c7a31` remains active and waits for the four ho
 ### FC-177 · 28 Dec 2026, 12:54:41 AEDT · golden fee hold follow-through
 
 S1-Acceptance 12:40 confirmed one passed specimen and four held. The public index has first-party leads for 114295K 5755 (A$43,000) and 121728J 4213 (A$37,500), but the opened copies today returned the generic Degrees view, no exact course/fee. The two previously captured copies also resolved to domestic views; no recapture on that basis. 086236B and 060392D source/evidence holds remain. Fee row `417c7a31` for 086243C remains active at A$41,500, present in both v3 feeds. Wait for four valid exact specimens and review. No replay, capture or change.
+
+## 28 Dec 2026, 13:29:48 AEDT · EN P0 exact retained source review
+
+28 Dec 2026, 13:29:48 AEDT · EN P0 2 active retained IELTS rows: 003428C Bachelor of Commerce O6.5/all6 → other 115630C degree1684, 093519K Pharmacy (Honours) O7/all6.5 → other 0100240 degree1614. Original signed hash-match international text explicitly prints other CRICOS and the exact named IELTS group; selected fields hash-match but codes[] empty (not proof), one domestic alternative. No own-code signed result in bounded exact URL/course-linked/provider PDF search; no lock/English Layer4. Two independent withdrawal proposals, not executed. 2 existing gaps unchanged, English off/B6; no new reader job, capture or gain.
+
+| CRICOS | row | old evidence / SHA256 / signed text job | other registration | selected |
+|---|---|---|---|---|
+| 003428C | 0c6567af-2cbc-48bc-8cfc-351cbeb47646 | 271815e0-5eef-40be-a561-71275457efe5 / 2a839965bdac96eec0da4d68aab825051822a0fd796f9bfc01584375affbdac4 / 932157e4-8fac-41da-a26b-38e9b3ef7ac9 | 115630C | 068d7ff9-efc7-4561-9f7a-78ad72280b72 |
+| 093519K | 51419850-3dbe-44eb-88be-48f7e0956a9d | fd101433-70d2-4751-9140-2603a91fbd26 / 57d5779746c20523af9f8b2417ceb5ffbf328491cde8bdd07680e7e74a4d5766 / 0d1920db-2a96-46ad-b918-4a1c619d646f | 0100240 | 98d2cfb1-ad47-497c-9bc4-297765c50433 |
