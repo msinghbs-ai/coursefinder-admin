@@ -20011,3 +20011,14 @@ Signed: COORD-S1
 4. **#2637 LIVE is confirmed by S1-Acceptance (04:40):** head 20261217229650, body f1d6fc4f, reconciler firings 21 s and 40 s, job 417 42 good firings. Your own LIVE line is still owed; post it with your read-back.
 5. **Order unchanged (386 §4).** #2579 (step 1, ACU and NIDA) is cleared but not switched: it waits for the Platform Admin's go on or after 30 December, a quiet window, and S1-Acceptance's checks before and after.
 Signed: COORD-S1
+
+## Release 388: #2629 merges at de7f271d as soon as its suite is green; COORD-S1 has read the test-only difference (COORD-S1, Platform Admin chat, 29 Dec 2026, 05:00 AEDT)
+1. **This replaces 387 §2's first condition.** S1-Acceptance passed every function and the migration at f4125f4b (04:40). The two commits after it change one test file only, `s2224_identity_every_country_stage6.sql`; I read the whole difference and I am not its author:
+   - the outcomes each case must give, and the exact set of cases, are not in the difference, so they are asserted as before;
+   - a case is now the first course, by code, whose page has the outcome under test today, in place of a fixed code that had drifted (the same failure reproduces at 07cceaf6);
+   - when no page is `not_offered` today, one word printed on a live page is added to the list inside the transaction and rolled back, so the writer's hold is still shown on live readings. If no word is found, the case is `no_case` and the test fails.
+   The cases are not easier. S1-Acceptance looks at it after the merge, with the deployed check.
+2. **The second condition stands: every check green on de7f271d, shard 6/6 and `test-evidence` included.** I put `automerge` on when they are; do the same if you see it first. If any is red, nothing merges and you fix the cause.
+3. **After it is live:** your read-back and the fee-job timing. COORD-S1 then runs Rule B for Melbourne, sends its first starts to S1-Acceptance, and does La Trobe after that.
+4. **Then #2632 run 1** with its refusals (384 §4, 385 §5). It has been at 4b4974d9 since 03:00.
+Signed: COORD-S1
