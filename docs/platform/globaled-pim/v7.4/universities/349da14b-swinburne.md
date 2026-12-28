@@ -732,3 +732,11 @@ Exact row/evidence IDs [receipt ledger](../coord-s1/2026-12-28/EN-RECEIPT-RECONC
 28 Dec 2026, 17:05:53 AEDT · EN independent receipt reconciliation (COORD 16:25/16:30, S1-Acceptance 16:09). Exact approved row withdrawals 085378G #466907 (a4fe6337, active, 0 active scored rows). Distinct active gaps 1. 375/396 active scored, 21 gaps. Reason: wrong own-code source withdrawal (course stays unless independently held), not a new fill. B6 English not live; preserve existing reason ledger. Exact receipt table EN-RECEIPT-RECONCILIATION-1405.md a68556e0; canonical exact checked, feed report not independently retested.
 
 28 Dec 2026, 17:56:30 AEDT · EN exact receipt reconciliation: 375/395 scored, 20 gaps.  Old registrations suspended not archived: 063370G→093355C (468746; 0 old scored rows). No value transfer.  Existing reason ledger preserved; no English switch/admission/gain. EN-RECEIPT-RECONCILIATION-1405.md 1ca42db5. Canonical checked; consumer feed not independently retested.
+
+### 28 Dec 2026, 23:34:15 AEDT · Release 372 §2(b) · Exact audience rules
+
+Swinburne 079150M and 092696A · provider all.audience_patterns rule 794, setter receipt 469279. Domestic-only on Bachelor of Design (Honours) (bound evidence 24c55a29-9eda-44a4-8117-6c87677c9662) and online student-visa restriction on Graduate Diploma of Project Management (bound evidence 6beb1562-d7cc-4c68-8ed9-ed8cb20dbdd8). Job f8432835-8904-4503-8155-a825f68a5577, build ab625ae58695. Each exact title and restriction matched its two signed copies only, with 121173F negative. Effective provider list of 2 matches audit receipt.
+
+Release 372 §2 admissions hold remains in force until the applicable live checks pass. No Admit now request, lifecycle change or new source capture. #2629 was not live at check.
+
+[Verified register row 888](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743110&range=A888:L888) and Field Configuration AU53 I9:J9.
