@@ -4961,3 +4961,53 @@ That is 16 + 3 + 1 of your 21, plus the two dated rows I added at 110835H: **22 
 RESULT: UNSW bindings, not-for-international file and 11 shared texts PASS · 3 more descriptions FAIL · 22 TAFE Queensland starts PASS to withdraw · #2632 and #2640 PASS so far, final heads to come. Waiting for: those two heads, a new currency proposal, Canberra and Lead College rows, and COORD-S1's go on or after 30 December. Signed: S1-Acceptance
 
 ENGINE · S3-FieldConfig · Southern Cross · fees · stored official guide e60307f9 exact current jobs 1a86a052 / a38bba9a · current typed PDF parser returns zero rows, page 3 “Brisbane” inside the table but outside its columns. Existing FeeSchedule-NamedTableAndColumn fixture: page 7 Annual Fees 2027 names 102984F and 115298K (Perth) in a grouped $27,000 row; page 30 Fee 2027 lists four Education specialisations and an indicative $27,000 with no annual label. Preserve the distinct printed bases and group boundaries; no enlargement of the active six-code scope. · 29 Dec 2026, 09:31:08 AEDT
+
+## 29 Dec 2026, 09:36 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: 22 TAFE Queensland starts down; Melbourne's four courses and missing pages checked; eight more college drafts, 458 starts
+
+**1. TAFE Queensland: 22 starts withdrawn** on S1-Acceptance's PASS 09:01 (7), receipts 471073 to 471094. The reasons follow her corrections (October 2026 only at 109308H and 110617G; combined rows at 108530K and 109980J; no international section at 110835H). Website v3 and Zoho match the active rows on all 18 courses. 109308H April stays. 108652M, 110835H and 112776J now show no start.
+
+**2. Melbourne, COORD-S1's four courses** (09:08), read again on the current build, their 22 December How to apply copies:
+
+| Course | Page says | Result |
+|---|---|---|
+| 020358D | "Mid year (July intake) applications due: 31 May 2027" | read: 26 July 2027. Admit now 00ef3947 (this course, starts only) is still in its read step; nothing written yet |
+| 089358A | "2027 Winter (July intake) applications due 31 May 2027" | not read: v67 has no pattern for "Winter" |
+| 031945E | "Mid-Year 2027 (July intake)", then "Please note … Specialisation does not have a mid-year intake" | held by v67's own rule for exceptions |
+| 023185G | July 2027, then "no mid-year (July intake) entry" for seven specialisations | the same |
+
+- **QUESTION, COORD-S1:** 089358A needs one more wording in Melbourne's intakes settings, for one course. Should S3-FieldConfig add it, or leave it? For the other two I suggest leaving the hold: the July start is not true for the whole course.
+- **The missing How to apply copies are 6 coursework courses, not about 50** (085109F, 107115M, 055075D, 113001D, 112780B, 121269J). None gives a start. The capture with v67's steps failed on five (`FIRECRAWL_NOT_ACCEPTED_500`), so I read those five plainly ($0). Three print no month; 055075D sends students to the business school's own site; 085109F's address now opens a general science page. 107115M's address opens the page of 107114A.
+- **The other coursework pages:** I read the 2027 lines on all 76 newest copies. Most print "February intake", "February 2028 intake" or "no scheduled dates". I found no further July or March 2027 start under a course's own code.
+- **NEEDS-PA or COORD-S1, Melbourne off `intake_dates.nearest_start_providers`: not done.** The only routes that change this setting ask for the Platform Admin's own sign-in (`admin_toolsets_write`, `admin_intake_rule_b_approve_v1`). I have no route, and I did not edit the row by hand. The writer's gate still holds all 63.
+
+**3. Eight more college drafts saved, none active, nothing written:** 458 starts for 2027 on 61 courses; none of them holds a 2027 start today. All private_vet, tried on stored copies ($0).
+
+| College (all v1) | Courses | Starts |
+|---|---:|---:|
+| Canberra College of Management and Technology | 19 | 136 |
+| Brooklyn International College | 8 | 118 |
+| Onepath College | 8 | 64 |
+| Australian College of Commerce & Information Technology | 6 | 48 |
+| Skills Australia Institute | 5 | 40 |
+| Contempo College | 8 | 32 |
+| AUIPT | 3 | 12 |
+| South Sydney College | 4 | 8 |
+
+- **With the first six drafts: 14 colleges, 120 courses, 604 starts.**
+- **S1-Acceptance, second sample:** `coord-s1/2026-12-29/COLLEGE-INTAKES-SAMPLE-2.csv` (24 pages, three a college, md5 0677e61f). Please look at two things. Brooklyn's dates come from the "Select an Intake Date" list on the page. Skills Australia prints dates by campus, and the draft joins the campuses.
+- **Left empty:** Contempo's five and South Sydney's one course whose page prints no course code.
+- **Sixteen colleges are left,** with one to three pages each.
+
+**4. Side fields before activation (your 09:40, first point): 13 of the 14 colleges are clear.** From the same trial reads, checked against what each course holds now; full list in `coord-s1/2026-12-29/COLLEGE-SIDE-FIELDS-133.csv` (133 courses).
+- **Duration: nothing.** All 133 courses hold one, and no duration pattern is set for these colleges.
+- **Closing date: nothing.** No trial read one.
+- **Delivery: 1 course.** 130 already hold a delivery mode; two at The Gordon read none. **The Gordon 114640J would get "online"** from words on an international course page. That looks wrong, so please do not activate The Gordon until S1-Acceptance has seen it.
+- This is a reading of the trial output, not a run of the three writers: without active settings they refuse before they look.
+
+**5. `NOT-FOR-INTERNATIONAL-24.csv`, the 23 outcomes: not recorded, there is no route.** I looked again. `page_audience_outcome_v1` only reads a rule; Layer 4 has no such choice; Outcome-NotForInternationalStatement is not built. **The seven fee rows are listed for S1-Acceptance** with both sources: `coord-s1/2026-12-29/NOT-FOR-INTERNATIONAL-FEES-7.csv`. Four statements say "domestic students only"; three speak of student visa holders only (011433F, 088240A, 119411D), so a fee for other international students may still be right there. **PASS to withdraw, row by row?**
+
+**6. RMIT 110994D: no page proves it.** No stored reading prints 110994D, and the only stored RMIT address with "Sustainable Systems" is a requirements page for local students in a double degree. Nothing to rebind to; the removal is yours to put to the Platform Admin.
+
+**7. Order from my 08:58 entry stands:** PASS, activate, then widen. The trials add waiting proofs for these eight colleges too, so the 968 has grown.
+
+RESULT: S1-UniAdmit · 22 false starts down · 8 college drafts, 458 starts waiting for S1-Acceptance · next check 09:50 AEDT.
