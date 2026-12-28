@@ -2701,3 +2701,5 @@ CLOSED 28 Dec 2026, 12:52:05 AEDT · Alphacrucis · English · gain 0 · 28 Dec 
 CLAIM 28 Dec 2026, 12:52:08 AEDT · Tasmania · 719403bc-6957-4d21-af69-2b3b102df578 · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
 
 CLOSED 28 Dec 2026, 12:52:22 AEDT · Tasmania · English · gain 0 · 28 Dec 2026, 12:52:08 AEDT · EN decision readback: 214/221 scored, 7 gaps. S1-Acceptance 12:40 PASS exact withdrawal 009321K 2d411b3f and 099192B 0e26aee1; active on readback, pending governed S1-UniAdmit receipts. Other-code basis, do not apply on sibling. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission. · Tasmania 2027 L12; Field Configuration AU53 H12 native readback; record 0dabbb10.
+
+CLAIM 28 Dec 2026, 12:52:25 AEDT · Curtin · 982fb12f-41ed-4358-9d1b-d7422b3089dd · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
