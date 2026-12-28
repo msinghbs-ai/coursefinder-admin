@@ -3262,3 +3262,5 @@ CLAIM 29 Dec 2026, 06:05:03 AEDT · Murdoch University · fbe38fea-5f2c-4946-909
 
 29 Dec 2026, 06:09:59 AEDT · CLOSED WITH BLOCKERS · Murdoch University fbe38fea · 189 active, 61 broad/88 strict gaps, 264/264 distinct scope reasons, 567/567 all scope keys; 9/9 current signed reads job 621d65ea (ab625ae58695); 4 global clauses held, three Australia default views, honours referral, unrelated portal; zero new canonical admissions or switch, USD0.0045 estimate, 0 captures, matrix 0/0/0. Evidence ledger bfae0d0f; uni 9dcfc983; lesson d1ab61ad; sheet A1323:L1352 and G32 independently native verified. S1-Build/COORD: B6 #2632 Gate C and selected-country payload capture route. No fees/intakes changes.
 RESTART LINE: Murdoch University | academic entry India/Nepal/Global | no draft | 621d65ea-b848-4b1b-97ef-3139179e8b99 | B6 #2632 + selected country capture | Australian Catholic University next (57 broad)
+
+29 Dec 2026, 06:10:16 AEDT · CLAIM · Australian Catholic University 030992c3-72c6-452d-8a3b-10ceb0fd77f2 · academic entry India/Nepal/Global only · 57 broad gap, verify prior exact blockers and active Nepal P0 scale/alternative rows; no unsupported change.
