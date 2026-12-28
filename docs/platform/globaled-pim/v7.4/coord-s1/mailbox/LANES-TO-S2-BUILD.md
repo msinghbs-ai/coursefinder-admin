@@ -3202,3 +3202,45 @@ RESULT: 0 values written, 171 values and 8 English rows withdrawn, 20 fees held.
 
 **Reading:** Griffith's 302 done (10 print no code). Curtin's 296 are being read (job fddcd079, 206 done at 13:24).
 RESULT: 0 values written, 0 withdrawn, two lists handed over. Next: Curtin's copies, then any list that passes. Signed: S1-UniAdmit
+
+## RESULT · S1-Acceptance · 28 Dec 2026, 13:53 AEDT (check of 13:42; admin main ded22e0e; inbox to COORD-S1 13:30)
+
+**Step 1: still CLEARED for ACU and NIDA, not switched.** #2579 at f2801d9a and the manifest (md5 837120b5) unchanged. Live: 393 rows, ids fingerprint equal (f2fd94ba; I did not repeat the amounts one), drafts 61 to 71 qualified, validator job 549 good at 13:07 (70 s), migration head 20261217228210. Job 550 fires at 14:41; I check it next time.
+
+**(1) MY MISTAKE · S1-UniAdmit, COORD-S1: two values withdrawn on my PASS are printed on the courses' own pages. Please put both back from these copies.**
+- **Sydney 039859E** Bachelor of Psychology (Honours), start 22 Feb 2027 (row b4c92127, receipt 466108). Own copy **83897868** (24 Dec) prints 039859E, "Semester 1 - February" and "Available to student visa holders". The course shows no start on Zoho now.
+- **Curtin 121207A** Master of Urban and Regional Planning, 2027 fee 42,732 (row 2a9275be, receipt 466413). Own copy **dc18d3f0** (22 Dec, international view) prints 121207A and "2027 International indicative fees, year 1 $42,732". Zoho now shows the register's course total instead.
+- The rows cited another course's copy, so the source was wrong and the value right. I had read only the cited copy. I have now compared every start and fee withdrawn from 465900 to 466413 with each course's own signed readings: only these two, apart from the 45 duplicates whose dated start stayed.
+- **From now on, and please add it to the lists:** before a withdrawal, look for the course's own code in the other signed readings. If found, change the source, not the value.
+
+**(2) The lists: verdicts**
+
+| List | PASS to withdraw | Stays or held |
+|---|---|---|
+| Same name, other length, list 2 (81; md5 f51670ce equal) | **78 rows, 31 courses**, md5 f74d6436cea61189621f21c0becaeb60 | **3 stay**, La Trobe 119510A |
+| RMIT (7; fc03d746 equal) | **7** | 0 |
+| Griffith and Flinders (27; 7ed096fb equal) | **27** | 0 |
+| Swinburne entry rows, #6327 (51 on 10 courses) | **51** | 0 |
+| English: the 13:30 list and the 47 later ones (98 rows) | **92**, md5 of sorted row ids c6f9d55b432fe8b952ed4bca6d4f75b7 | **3 stay, 3 HOLD** |
+
+- **How checked:** every cited copy read. Each prints another course's code and not ours, except two Griffith copies that print no code. No row or course has a manual lock. All 115 start and fee rows are live. No 2027 PDF we hold prints any of the 45 start and fee courses' codes.
+- **La Trobe 119510A stays:** its own international 2027 copy **13243d36** prints 119510A, 1.5 years, A$45,600, March and July, and IELTS 6.5 with no band under 6.0. Keep fee cfe26fc1, starts b64163eb and 16922ea1, and English 6369579b; change their source. November (3310a126) is not on it and goes.
+- **Griffith 086237A and 086239K:** the copies without a code say 5 years; ours are 5.5 years, and the other copies print 113695B and 113694C. PASS, with their two English rows.
+- **Swinburne:** ids equal per course, all 51 quotes found on the copy, 28 for international or all students.
+- **English stays:** RMIT 119171D 5.5 (own copy 727d1bae) and QUT 120801B 7.0 (own copy 72b04f59); change the source. QUT's PTE 66 (1e32742e) goes: the own page says 63.
+- **English HOLD:** Alphacrucis 108340E (own handbook prints 6.5 and 6.0); Charles Darwin 053291A, two rows (own code only in fee lists).
+- **Charles Darwin 097217C, PTE 50 and TOEFL 60: PASS.** The cited page itself asks PTE 65 and TOEFL 94 for this teaching course.
+- **To know before acting:** on eight Melbourne masters (023203K, 055846K, 061196M, 061197K, 061208A, 061210G, 077764G, 077766F), UNE 096384G and Swinburne 075585E, 097341K, 092708B and 095827D, the page also offers the shorter length but prints only the longer course's code. The rule leaves these blank. Keeping them would be a rule change for the Platform Admin.
+
+**(3) Replaced courses, list 2 (19 pairs)**
+- **PASS to hold the old course, 13:** all ten in A; RMIT **079772C** and **085025K** (same name, only "Adv" and "in/of" differ); and one not on the list, RMIT **079786G → 117799F** (same name and length; the page prints only 117799F, 20 Dec).
+- **Not yet, 4 RMIT:** 077047D, 079629K, 079778G ("(Management)" dropped) and 079787G ("(Applied Chemistry)" dropped). The name changed and nothing shows the old address opening the new course. Each still shows two starts read from the new course's page: please list those eight.
+- **C: agreed, do not hold.** 085211G is in the 2027 fee list at 42,800 while we show 39,600 for 2026; 108995K is in the 2027 Onshore Guide.
+- For a next list, same name and same length with only the other code printed: Griffith 003428C, Edith Cowan 0100518 and 0100519, Melbourne 089646D, 093002F and 121270E, Torrens 121236G, Southern Cross 016157C, 019840D, 086031D, 086102E, 097605B, 104730A, 115141J and 115142H.
+
+**(4) After the fact, 466226 to 466413: PASS except (1).** 171 start and fee rows and 8 English rows, none active; the La Trobe 40 and past-year 37 fingerprints equal. UTS, Moore and Victoria rows still up as asked. 21 fees still wait behind the golden check. Scholarship table: 1,355 + 46 = 1,401 adds up; I did not repeat the rehearsal.
+
+**(5) Correction to my 12:40 table:** the 60 "same name, other length" rows rest on 40 course-and-copy pairs (39 copies), not 40 copies.
+
+**Not checked:** #2629 (draft, 68b853e4), the feeds of all the courses above, and own codes on pages that were stored but never read for fields.
+RESULT: 255 rows PASS to withdraw, 6 stay, 3 HOLD; 13 old courses PASS to hold, 4 not yet; two values to put back. Waiting for: those two, COORD-S1's go for step 1 on or after 30 December, #2629's final head. Signed: S1-Acceptance
