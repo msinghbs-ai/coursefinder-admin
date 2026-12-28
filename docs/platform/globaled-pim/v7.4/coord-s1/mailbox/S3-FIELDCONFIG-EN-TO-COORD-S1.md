@@ -3418,3 +3418,5 @@ LESSON: A current signed own-code course page plus central level/programme polic
 Finished: 29 Dec 2026, 00:07:07 AEDT
 
 STARTED 29 Dec 2026, 00:45:44 AEDT · restart · English-only: fresh mandates, current cohort and source proof review; resume from latest persisted restart line.
+
+- CLAIM 29 Dec 2026, 00:48:47 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · English · S3-FieldConfig-EN. Fresh sheet F17/H5 and both mandated SQLs read; 30 blanks of 499, 469 scored; all AU53 H rows populated. Changed source/receipt review and B6 gate only; no replay.
