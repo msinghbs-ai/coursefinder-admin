@@ -2989,3 +2989,5 @@ Finished: 28 Dec 2026, 20:06:40 AEDT
 STARTED 28 Dec 2026, 20:46:47 AEDT · restart · fresh COORD instructions, AU53 academic-entry census and next changed exact-key university, India/Nepal/global separately
 
 CLAIM 28 Dec 2026, 20:51:07 AEDT · VU Sydney & Brisbane · COORD 20:50 priority · exact six IN/NP inactive provider-matrix keys, read-only qualification-label diagnostic; no replay/capture/admission or global gate relaxation.
+
+CLOSED 28 Dec 2026, 20:52:10 AEDT · VU Sydney & Brisbane 02475D · AE · six exact inactive rows / 8 live resolver country checks; 90-char global length gate confirmed; propose source-specific exact label alias + footnotes (no existing key), not global relaxation. 85 retained / 14 held, 4 IN / 6 NP, 0 global matrix. 28/8 broad; no new runs or receipts. Sheet A151:L156/L6/AU53 G46 verified. Record 726b94cce02664f4097af298966f8566be4d1037; lesson 05b64cb566d7edebed67c17cbbba1b8098f7fa04. COORD/S1-Build request proof on the six exact cases, leave controls unchanged. Next UNSW changed exact keys only.
