@@ -3080,3 +3080,6 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:04:46 AEDT · T
 060615E | 78395f70-fa83-4c0b-9b91-833b197d5e53 | 579b99c6-b00a-4933-9547-8c01d113fc1e | IELTS 6.50 {"reading":6,"writing":6,"speaking":6,"listening":6}
 Record 0389d828e8e27e6d3f0c149d1060a13dd4fb2c87; no mutation.
 CLOSED 28 Dec 2026, 15:04:51 AEDT · The University of Sydney · English · 34 reasoned gaps unchanged; 1 HOLD, no admission/gain. Sheet Sydney 2027 L574/AU53 H6 native value, metadata, neighbours PASS; not visually rendered.
+
+
+CLAIM 28 Dec 2026, 15:04:54 AEDT · Southern Cross University · f30cd2cd-01fc-458e-a061-b7aa5faa8a00 · english · S3-FieldConfig-EN · 26 reasoned gaps; newly posted basic manifests 5/4 exact EN distinct row delta, no replay.
