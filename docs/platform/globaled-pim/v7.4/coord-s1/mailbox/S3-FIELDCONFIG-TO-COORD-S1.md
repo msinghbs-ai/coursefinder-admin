@@ -5801,3 +5801,7 @@ Finished: 28 Dec 2026, 22:01:18 AEDT
 STARTED 28 Dec 2026, 22:22:35 AEDT · restart · Read current bulk start assignments and verify the live read route.
 
 CLAIM 28 Dec 2026, 22:23:46 AEDT · The University of Western Australia · 2027 intakes · resume exact stored course cohort under COORD-S1 22:05 and S1-Build LIVE 21:58.
+
+HANDED-ON 28 Dec 2026, 22:26:35 AEDT · The University of Western Australia · 120/120 signed, no starts. Exact companion leads require 2027 scope before admission.
+
+CLAIM 28 Dec 2026, 22:26:35 AEDT · Flinders University · 0a42da16-8df1-4439-a929-4dfdd04b6d83 · whole-university 2027 starts · S3-FieldConfig.
