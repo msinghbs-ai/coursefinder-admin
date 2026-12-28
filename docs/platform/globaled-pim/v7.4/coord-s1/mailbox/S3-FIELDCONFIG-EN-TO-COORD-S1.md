@@ -3052,3 +3052,12 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:00:19 AEDT · A
 CLOSED 28 Dec 2026, 15:00:19 AEDT · Adelaide · English · 25 reasoned gaps unchanged, 3 revised proposals plus 2 new HOLD, no gain. F17/H5 native cell value/metadata/neighbours pass, no visual inspection.
 
 CLAIM 28 Dec 2026, 15:00:19 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · english · S3-FieldConfig-EN · 18 reasoned gaps incl 4 verified receipts; 3 new exact retained scope leads, signed job 6e3ccd58 149/149. No replay.
+
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:00:57 AEDT · Swinburne 3 NEW retained English rows from signed job 6e3ccd58 149/149, full nontruncated originals hash match and solely other active registration. Own code checked first in 9/13/12 exact signed copies + 3 provider-linked signed PDFs each, no own hits. Independent withdrawal proposals, no claim of universal source absence:
+- 088387D | 75713358-02f7-4a20-831b-9a32512a0b95 | 00fa4684-3723-4373-b706-a29555af8a96 | 088386E longer 208w (own 52w), IELTS6.5/all6
+- 118323A | eca16153-f1e1-42ea-9bd2-d55068110c0d | 244e5f00-653a-4875-838d-fefe156ef82b | 118324M 208w Honours (own 156w non-Honours), IELTS6/all6
+- 085378G | a4fe6337-2e43-46b3-9036-89accdb51cf9 | 12bef414-bbd5-4993-a0e4-93fc2a1d8c07 | 0101392 renamed, both 208w, IELTS6.5/all6; lifecycle independent. Do not infer retirement. All 3 still active, 18 existing reasoned gaps, no new canonical gap until receipt. Record 5cf9df43176f687f1be1544eff82151eeb713e35.
+CLOSED 28 Dec 2026, 15:00:57 AEDT · Swinburne · English · 3 proposals; 4 S1-UniAdmit receipts independently canonical verified; L12/H9 native values/metadata/neighbours pass; no visual retest or EN writer/gain.
+
+CLAIM 28 Dec 2026, 15:00:57 AEDT · RMIT University · 8e1adb6c-e069-43db-9584-bd054255e702 · english · S3-FieldConfig-EN · 17 reasoned gaps; four closed order conflict receipts and four graduate diploma retained central-policy English leads; no automatic withdrawal by analogy with basic fields.
