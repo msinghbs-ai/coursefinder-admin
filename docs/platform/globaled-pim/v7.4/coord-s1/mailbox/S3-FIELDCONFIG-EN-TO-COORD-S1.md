@@ -3755,3 +3755,5 @@ CLOSED 29 Dec 2026, 08:59:14 AEDT · UNSW Sydney · English · 391/610, 219 exac
 CLAIM 29 Dec 2026, 08:59:36 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · English · changed signed cf047b87 evidence only.
 
 CLOSED 29 Dec 2026, 09:00:33 AEDT · Melbourne · English · 294/438, 144 reasons unchanged; 43 signed copies/42 already scored, 40 same-overall component-empty leads (10 raw, 30 colon layout missed), all older capture and audience false; 3 other copies no score. Record cfd4270f11e36d942165c09de5fa6b790e50c450; Sheet L487/H15 [{"title":"Melbourne 2027","value":true,"neighbours_and_metadata":true,"len":7721},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":13265}]. Existing B6 / audience and minimum applicability hold, no new P0 score conflict or admission. Next Adelaide.
+
+CLAIM 29 Dec 2026, 09:00:54 AEDT · Adelaide University · de2201a1-69ee-40ff-b6aa-0e54e535e6c0 · English · changed shared Eynesbury progression evidence only.
