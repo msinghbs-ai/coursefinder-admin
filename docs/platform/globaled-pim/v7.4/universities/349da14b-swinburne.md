@@ -551,3 +551,14 @@ Starts v33 is active and fees v28 is active. S1-UniAdmit bind event `465896` tie
 The independent change is **092705E**, Bachelor of Laws / Bachelor of Media and Communication, 260 weeks. S1-UniAdmit withdrew both of its dated 2027 rows, 1 March and 2 August, under receipts `466081` and `466091` after S1-Acceptance PASS 11:31 (3). The March restoration on 121173F did not add a newly covered course because its August row was already active. 092705E has zero dated starts and both v3 feeds return an empty intake list. Its [currently bound shared-title address](https://www.swinburne.edu.au/course/undergraduate/bachelor-of-laws-bachelor-of-media-and-communication/) prints sibling **119095M** (234 weeks) only. Current-build text job `8dfd2fdf-96c9-4574-b452-734e27c667ca` signed the bound `be260a94` and latest sampled `2231f25c` hashes, no own code on either. The live identity guard returned `printed_other_code`; the signed CRICOS index returned no alternative own-host copy for 092705E. Its canonical link is still present and is a separate link-review case for release 336. Preserve the active CRICOS registration. No capture, rebind or writer action by FieldConfig.
 
 Lesson: Account for verified corrections separately from total gap movement. A second course can lose its last valid start when sibling-derived rows are removed.
+
+### FC-173 · 28 Dec 2026, 12:29:50 AEDT · A17 proposed audience values
+
+Signed current `f8432835-8904-4503-8155-a825f68a5577` matches all five retained hashes. Exact candidate entries for `all.audience_patterns` under #2629, prepared only:
+
+```text
+not_offered=(?n)^This course is only available for domestic students[.]?[[:blank:]]*\r?$
+not_offered=(?n)^Please note:[[:blank:]]+This online course is not available to on-shore international students holding a student visa[.]?[[:blank:]]*\r?$
+```
+
+The first matches only 079150M bound `24c55a29` and newer `4d0e23aa`. The second matches only 092696A bound `6beb1562` and newer `826f994b`. Control 121173F `53a367e4` contains the general online and visa policy but neither course-specific phrase. Do not set before #2629 is live. The 079150M and 092696A existing intake rows were not modified. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743110&range=A887).
