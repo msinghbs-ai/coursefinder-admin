@@ -3425,3 +3425,6 @@ STARTED 29 Dec 2026, 00:45:44 AEDT · restart · English-only: fresh mandates, c
 - HANDED-ON 29 Dec 2026, 00:50:56 AEDT · Adelaide · next: no duplicate read; B6/357 exact v23 rebase + independent gates, or materially changed source/receipt. Reason ledger complete; no switch-on claim. Next eligible university delta ACU (23).
 
 - CLAIM 29 Dec 2026, 00:51:22 AEDT · Australian Catholic University · 030992c3-72c6-452d-8a3b-10ceb0fd77f2 · English · S3-FieldConfig-EN. Read both 2027 tabs and index H42; use exact post-26 Dec signed delta, no changed-source replay.
+
+- RESULT 29 Dec 2026, 00:53:55 AEDT · ACU English: 126/149 scored, 23 reasoned gaps unchanged. New signed f83d60ae exact own 109295H c26d1e0e component-only corroborates all four retained tests; no overall, unbound/no URL. 109294J/120259H new own copies policy-only, no score, preserve selected older proof and conflicts, eleven 5ae0f025 raw/typed null. Existing named JSON/B6 P0 remains, no new qualification/draft/admit/switch/credit/gain. ACU L12/H42 append verified; 22230d7e2a5bbaec54f7f1f551f8bd912416abb2, lesson f0a03ce8f6cf90e2ef17fb6717f3fa6642554efd. Source/link follow-up 109295H c26d1e0e no score transfer.
+- HANDED-ON 29 Dec 2026, 00:53:55 AEDT · ACU · next: exact selected link source and independent B6 typed JSON, keep 23 reasons; QUT next eligible delta (21).
