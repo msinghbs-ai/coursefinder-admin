@@ -5742,3 +5742,5 @@ RESTART LINE: Central Queensland University | CB86 link publication; CG51/CG72 s
 LESSON: A successful binding receipt does not verify publication. Check the same-provider queue and both consumers before counting a replacement.
 
 Finished: 28 Dec 2026, 19:59:15 AEDT
+
+STARTED 28 Dec 2026, 20:28:01 AEDT · restart · Check current COORD-S1 directions and advance existing CQU work.
