@@ -2743,3 +2743,5 @@ CLAIM 28 Dec 2026, 12:57:45 AEDT · Adelaide University · de2201a1-69ee-40ff-b6
 READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 12:58:28 AEDT · Adelaide EN 117881A 695ada3c-4356-46be-9aa3-acd5b20bebbf, e9983c53-d390-4d6f-9112-2d28ea34f590 SHA 7de004eb7843b2207f36aac97b10c6d5839fd78b1dd0a2d6ec3e0ccc55b40f24. Other registration 117407E on old page and exact 2027 international companion, no typed or text own code among provider-linked evidence; no current lock, previous review superseded. Independent withdrawal review only. Record ccb90b566466f2f8dd0f451dd45f59f05195398e.
 
 CLOSED 28 Dec 2026, 12:58:44 AEDT · Adelaide · English · gain 0 · 24 reasoned blanks, 1 retained row handed to independent review. Adelaide 2027 F17; Field Configuration AU53 H5 native exact readback verified; visual not inspected.
+
+CLAIM 28 Dec 2026, 12:58:55 AEDT · Queensland University of Technology · 2c4f515c-c146-4e90-ba8a-294130aa1f40 · english · S3-FieldConfig-EN · 15 reasoned blanks and 14 exact retained row leads (7 courses).
