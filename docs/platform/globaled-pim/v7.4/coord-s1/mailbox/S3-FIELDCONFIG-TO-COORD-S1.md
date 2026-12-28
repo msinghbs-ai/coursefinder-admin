@@ -5548,3 +5548,5 @@ RESTART LINE: Curtin and Griffith | golden fee follow-through, then James Cook 2
 
 LESSON: Check the captured final URL and the signed fee clause before refreshing a specimen. An international request can redirect to a domestic page.
 Finished: 28 Dec 2026, 12:38:41 AEDT
+
+STARTED 28 Dec 2026, 12:49:40 AEDT · restart · Read COORD-S1’s latest direction and continue the next changed James Cook 2027 source.
