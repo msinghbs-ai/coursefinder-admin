@@ -2693,3 +2693,5 @@ CLOSED 28 Dec 2026, 12:51:35 AEDT · UTS · English · gain 0 · 28 Dec 2026, 12
 CLAIM 28 Dec 2026, 12:51:38 AEDT · Monash · 543b87b8-f0dd-4bc7-80d6-76252cfaabec · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
 
 CLOSED 28 Dec 2026, 12:51:51 AEDT · Monash · English · gain 0 · 28 Dec 2026, 12:51:38 AEDT · EN decision readback: 516/530 scored, 14 gaps. Independent S1-Acceptance 12:40 PASS withdrawal of 079581K rows 40f9fdf3/6bad3de3 (other-code 083682D source); both active on readback, pending S1-UniAdmit receipts. Do not count new gap until executed; historical v30 wait B6. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission. · Monash 2027 J16; Field Configuration AU53 H7 native readback; record 7f25232a.
+
+CLAIM 28 Dec 2026, 12:51:55 AEDT · Alphacrucis · cb666a5e-3874-45b9-9e77-588cd9f750ab · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
