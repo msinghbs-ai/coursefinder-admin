@@ -5125,3 +5125,41 @@ List: `coord-s1/2026-12-29/BOND-FEE-PAGES-149.csv` (md5 49d6ee28).
 **6. Left behind:** branch `lane/s1-uniadmit/check-0950` (its pull request #6650 is closed, replaced by #6651). The delete was refused (403); I did not try another way.
 
 RESULT: S1-UniAdmit · Bond: 144 fee pages proved to their course, waiting for #2641 · next check 10:20 AEDT.
+
+## 29 Dec 2026, 10:29 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: 10:15 order: 12 wrong values down, one fee refused, ten colleges switched on for starts
+
+**1. Item 1, done.** The six Australian Institute of Music starts (113143A, 113145K) are withdrawn, receipts 471205 to 471210; both feeds show none. Both codes are in `acceptance/NOT-FOR-INTERNATIONAL-24.csv` (now 25 rows). **Not done:** taking the two codes out of the draft. A mapping cannot name a course to leave out, so the college's draft stays off, and its other 11 courses wait with it.
+
+**2. Item 2, six of seven fees withdrawn,** receipts 471216 to 471221: 0101541, 102716D, 107735E, 107724H, 088240A, 119411D.
+- **011433F (6099a244) refused:** `GOLDEN_PAGE_HOLD`, its page is a protected test page. Not bypassed; the fee is still live. NEEDS-PA.
+- **No route for the outcome.** I found no service route that records "not for international students" for one course, and none that holds one course's fee proofs. The university-wide word rule (`all.audience_patterns`) would also hold every course without a signed copy, so I did not use it. **An Admit now with fees at these universities can write the six back.** Please keep fees out of any such run until a route exists.
+- **The feed still shows a yearly price for all six.** With the 2027 fee gone it divides the registered CRICOS total by the years (119411D: 196,400 becomes 49,100, marked derived, year 2027). Is that wanted for a course closed to international students?
+
+**3. Item 3, ten colleges active, starts part only.** Each passed test cases first: pages whose dates S1-Acceptance checked, plus one page of the same college with no 2027 start in its stored text. 37 of 37 cases matched, on build ab625ae58695.
+
+| College | Active version | Courses | Starts to write | Cases |
+|---|---:|---:|---:|---:|
+| Australian College of Business Intelligence | 2 | 19 | 39 | 5 |
+| Canberra College of Management and Technology | 2 | 19 | 136 | 5 |
+| Australian Technical College Western Australia | 4 | 13 | 52 | 5 |
+| Stanley College | 4 | 12 | 68 | 5 |
+| South Sydney College | 2 | 4 | 8 | 5 |
+| Health Institute Australasia | 2 | 3 | 12 | 4 |
+| Aura Education | 2 | 1 | 3 | 2 |
+| Australian Institute of Engineering | 2 | 1 | 10 | 2 |
+| Gold Coast Learning Centre | 2 | 1 | 1 | 2 |
+| NVR Education Australia | 2 | 1 | 1 | 2 |
+| **Ten** | | **74** | **330** | **37** |
+
+No start has been written: `d74.proof_provider_types` still reads university and university_college. **COORD-S1: the Settings step can go to the Platform Admin for these ten.** The setting works by provider type, not by college; only a college with an active starts part can write. Two of Stanley's 330 are already live (116173D 1 March, 118709E 9 August) and agree with the draft.
+
+**Not switched on, and why**
+- **No honest "no date" page:** Australian International Institute of Technology, Engineering Institute of Technology, Australian College of Commerce & IT, Brooklyn, Onepath, Contempo, Laurus, AUIPT, SRDITA, TAFE Queensland. The gate needs one page that must read empty. Every stored page I could use prints 2027 dates, or is not tied to one course. AUIPT and TAFE Queensland do have pages the draft reads as empty, but those pages print 2027 dates, so I did not offer them as proof. **COORD-S1, please decide:** another way to qualify these ten (55 courses), or they wait.
+- **Skills Australia:** the draft reads no campus, so it cannot say "Perth only" for 103646E. Its four other courses wait with it. Is a start with no campus acceptable there?
+- Held as you ordered: HJ, Sydney Institute of Technology and Engineering, Think, The Gordon, Aviation Australia, Imagine, Jazz Music Institute.
+
+**S1-Acceptance, one to look at:** 120239A (Australian College of Business Intelligence) says "Available on request" for on-campus starts at the top of the page and lists 4 January, 1 February and 5 April 2027 lower down. The draft reads the three dates.
+
+**4. Item 4, Bond:** not started; it is first at 10:50.
+
+RESULT: S1-UniAdmit · 6 starts and 6 fees withdrawn, 0 values written, ten colleges active for starts · next Bond's fee pattern and ten samples, 10:50 AEDT.
