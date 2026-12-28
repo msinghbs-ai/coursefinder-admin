@@ -1,0 +1,18 @@
+# md5 8ab8cf731ff3ef0310c86b33c0ad21f2 over 16 lines. One line a row: row|field|evidence, full ids, field is the word fee or start. Lines sorted by byte order, joined with one LF, no LF at the end. Values and dates are not hashed.
+university,code,field,value,row,evidence,code_on_page,note
+RMIT,077047D,start,February,e478354e-47c2-4547-9c69-d75977962c59,abf66fc6-0ffc-4545-857d-13f31b453728,111189C,"name changed, replaced-course hold not passed"
+RMIT,077047D,start,July,1af22dab-9b30-4335-9513-d476d6abe236,abf66fc6-0ffc-4545-857d-13f31b453728,111189C,as above
+RMIT,079629K,start,February,a2d4197f-97d8-419d-a60e-4dbd6ad6695c,58c7f919-c852-4587-a4c7-ec09f9d21728,111186F,as above
+RMIT,079629K,start,July,a5ec3da0-fe01-41bc-832f-a24bc0e2c814,58c7f919-c852-4587-a4c7-ec09f9d21728,111186F,as above
+RMIT,079778G,start,February,398d76ec-ef35-467c-93fb-83b3dd9e5e3d,db550fdb-d5c4-46e2-b14a-44f64cbee3b0,111187E,as above
+RMIT,079778G,start,July,8034abd7-0de1-49dc-9e94-a1076f61d421,db550fdb-d5c4-46e2-b14a-44f64cbee3b0,111187E,as above
+RMIT,079787G,start,February,e6d2c79d-7dbc-4523-abcb-e5523057b036,555e26c2-30b0-404f-b4f8-fa5c3c0d5f0f,117798G,as above
+RMIT,079787G,start,July,d2524436-bfb4-4dcf-8ac0-6f1047a32460,555e26c2-30b0-404f-b4f8-fa5c3c0d5f0f,117798G,as above
+Curtin,096304A,start,2027-02-15,046abebb-313a-4754-9ca3-bf02621f7d0d,dc7e409b-dca9-4275-8c04-0fea424e0364,120916B,208 weeks against 190
+Curtin,098138E,start,February,ab185204-bc80-4855-a9bf-f3b39936a304,48bfb258-1d6c-4399-a0af-0878211c4f7a,0100657,156 weeks against 104
+Curtin,098138E,start,July,e97a0aca-aaa2-4fad-bcac-287a8bf5f8d4,48bfb258-1d6c-4399-a0af-0878211c4f7a,0100657,156 weeks against 104
+Melbourne,075492K,start,February,57d02ae9-9577-431b-964b-fcdc1617ea9e,2b732622-37c2-4326-a177-375038dc2e22,075498D,"master page; own code IS in the 2027 fee table (c929065c), which prints no start"
+Melbourne,075503A,start,March,fe83e448-3031-415b-8818-b6c620155af3,0d5d631b-c357-4134-ae0a-4d63f5b59705,075494G,"master page; own code IS in the 2027 fee table, no start there"
+Melbourne,092759B,start,March,4702692f-8201-4a25-9585-a72453dff154,8aaa752c-356b-419e-b408-9c2fd17af06e,107111D,"104 weeks against 78; own code IS in the 2027 fee table, no start there"
+Adelaide,118891B,fee,55400.00 (2026),04188d81-cd32-4a7d-a93a-84a8de474fdf,3ecaa8ac-640c-4a9f-a7fc-0e9911102305,115753C,52 weeks against 208
+Adelaide,118891B,start,July,65c6a4b0-50f9-4b70-95f2-b6fe9dfaf598,3ecaa8ac-640c-4a9f-a7fc-0e9911102305,115753C,52 weeks against 208

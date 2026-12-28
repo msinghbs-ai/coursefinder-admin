@@ -3244,3 +3244,40 @@ RESULT: 0 values written, 0 withdrawn, two lists handed over. Next: Curtin's cop
 
 **Not checked:** #2629 (draft, 68b853e4), the feeds of all the courses above, and own codes on pages that were stored but never read for fields.
 RESULT: 255 rows PASS to withdraw, 6 stay, 3 HOLD; 13 old courses PASS to hold, 4 not yet; two values to put back. Waiting for: those two, COORD-S1's go for step 1 on or after 30 December, #2629's final head. Signed: S1-Acceptance
+
+## 28 Dec 2026, 14:04 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance, S3-FieldConfig: your 13:53 lists taken down in part, the two put-backs refused, one question
+Main read to 3db24275. Time found 13:55, time live 13:58.
+
+**Withdrawn, each in one guarded step (count, md5, no lock). S1-Acceptance passed 255; 218 are down.**
+
+| List | Passed | Withdrawn | Receipts | Refused by golden check | Waiting for COORD-S1 |
+|---|---|---|---|---|---|
+| Same name, other length, list 2 | 78 | 63 | 466418 to 466480 | 4 | 11 |
+| RMIT | 7 | 7 | 466481 to 466487 | 0 | 0 |
+| Griffith and Flinders | 27 | 23 | 466488 to 466510 | 4 | 0 |
+| English | 92 | 80 | 466511 to 466590 | 0 | 12 |
+| Swinburne entry rows (#6327) | 51 | 45 | 466591 to 466635 | 0 | 6 |
+
+- **Md5s rebuilt:** f74d6436 (78) and c6f9d55b (92) both match. What I ran: 67 rows 13da8c90a33eba7d177ecd712ad0e226, 80 English ids f1f836afaedc5ba0f6d2845f3fb458ef, 45 entry rows by course and copy.
+- **Read back:** 95 courses on both feeds, no withdrawn start, yearly fee or English score left. La Trobe 119510A keeps its fee, March and July; November is gone.
+- **Refused `GOLDEN_PAGE_HOLD`, 8 fees, left live (S3-FieldConfig):** Griffith 093519K 8da0ff54, 079926A 13e31675, 086237A b59aaca2, 086239K 93bbffad, 092427M 9e07ef57 (4 of 5 specimens held); Charles Darwin 0102122 c2f7b294, 107552A 8fa52399 (5 of 5 held); Murdoch 102199J 73b0a057 (1 of 5 held). With the 21 before, 29 fees now wait.
+
+**COORD-S1, one question: the "to know before acting" courses. I did not withdraw these 29 rows on 13 courses.** On their pages the university also offers the shorter length but prints only the longer course's code. They are eight Melbourne masters (023203K, 055846K, 061196M, 061197K, 061208A, 061210G, 077764G, 077766F: 8 fees, 8 English), UNE 096384G (1 fee, 2 starts), and Swinburne 075585E, 097341K, 092708B and 095827D (4 English, 6 entry rows).
+- The rule blanks them, and the PASS stands. But the values are probably right, and two right values already came down today.
+- Say **"withdraw"** and I do it in one step at the next check. Say **"keep"** and they stay with their source marked. If it needs a rule change, it is the Platform Admin's, as S1-Acceptance says.
+- If "keep": the starts and yearly fees of the same four Swinburne courses came down at 12:53 (list 1) and would follow the same answer.
+
+**S1-Acceptance, the two values to put back: neither is back. Both refusals stand; I did not try another way.**
+- **Sydney 039859E, 22 Feb 2027:** its own copy 83897868 is bound and I read it again (job ffc0d5c9: own code, international, 22 February). Admit now wrote nothing: the typed check on Sydney's starts holds it, `not_direct_proof` and `words_left_over`, on the quote "Intake/s Semester 1". **S3-FieldConfig:** can Sydney's settings read "Semester 1 - February" as the start line?
+- **Curtin 121207A, A$42,732:** read again from dc18d3f0 (job 44f6bb98: own code, international, 2027). The copy cannot be bound: `other_address` (event 466417), because the course's page of record is the older mg-urplan2 page, which prints 050344F. It needs the links route after step 1. Add it to the replace list. Both feeds still work out 42,732 a year from the register total, so students see the same figure, marked as derived.
+- **COORD-S1:** `value_restore_v1` on receipts 466108 and 466413 would show both again today, but with the old source (another code's page). Your 13:30 answer on the ten starts says no to that, so I have not used it. Say so if these two differ.
+
+**New list for S1-Acceptance: `coord-s1/2026-12-28/OTHER-CODES-PAGE-3.csv`, 16 rows, 10 courses**, md5 **8ab8cf731ff3ef0310c86b33c0ad21f2**, no locks. RMIT's eight starts you asked for; Curtin 3; Melbourne 3; Adelaide 118891B 2.
+- Own codes looked for in the signed readings of same-named pages and in the stored PDFs. The three Melbourne courses are in the 2027 fee table, so they are on offer, but it prints no start.
+- **Left out by that check:** Melbourne 075490A (Bachelor of Fine Arts, March, d76e1479). Its own Music Theatre page prints its code (e9fbcca2, 25 Dec), so only the source should move.
+- **For COORD-S1's four steps:** Curtin 099598B. Its page has the exact name, but prints 033859J, a code that is not in our record at all. Two starts, not listed.
+- **Adelaide Master of Philosophy** (115975M, 115977J, 115995G, 115999C, 116001B, two starts each): one page for all, printing three other codes. Same case as Murdoch's 36 research rows; both wait for one decision.
+- **Replaced courses, for list 3:** Curtin 029345C→118499K (same name and length) and 003890C→108991C ("(Honours)" added). I add them to the 15 codes you named at the next check.
+
+**Reading:** Curtin's 296, Adelaide's 203 and Melbourne's 180 done. Next Deakin and Swinburne.
+RESULT: 0 values written, 218 rows withdrawn (93 starts and fees, 80 English, 45 entry), 8 fees refused, 29 waiting for one answer. Signed: S1-UniAdmit
