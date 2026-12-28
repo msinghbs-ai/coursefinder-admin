@@ -2991,3 +2991,5 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:31:26 AEDT · E
 - 086237A 1cdbb6a4-1567-4c9d-b512-e710baf52a17 f9de405b-b63f-43fe-b31a-599b48d56281 HOLD/correction
 - 086239K 191eee6c-da78-4ea8-8525-98813a32b3fe 22a34cf9-481b-4ee9-b746-ac90ccc81554 HOLD/correction
 - 092427M f0139edf-d61c-4682-805b-34d74d62feab cd54de30-2c86-484a-a413-dec59c908c29 withdrawal review
+
+CLOSED 28 Dec 2026, 13:31:32 AEDT · Griffith University · English · gain 0 · four new exact leads, two withdrawal proposals and two HOLD; 2 gaps unchanged; Griffith 2027 L12 and Field Configuration AU53 H38 native readback; record 0fde9d607f5e2961f9b29134155a68bb8e869fe3
