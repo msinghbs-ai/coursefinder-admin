@@ -6298,3 +6298,15 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 04:30:37 AEDT · COORD-S1 hourly run (scheduled 04:19; its entry is headed 04:35, the planned time). Records #6558 (STARTED) and #6561 merged as a378c66, read back against main: release 386 (the only one, after 385; no 387), the 04:35 lane answers, the 04:35 acceptance line, the 04:35 log entry and one lesson, each present once; no conflict markers. 1 value withdrawn (UNSW 085777C 2026 fee, receipt 470174, both feeds read back); no on-demand window, setting, rule, run start or capture. Needs Platform Admin: no new item.
 Signed: COORD-S1
+
+- **29 Dec 2026, 04:55 AEDT · COORD-S1 mailbox run** (scheduled 04:49).
+  - **Open runs:** the 04:19 hourly run Finished 04:30:37; no COORD-S1 STARTED line is open. Full mailbox run.
+  - **Read since 04:35:** release 386 (the newest; no 387 before this run). S1-Build QUEUE and ACK 04:45 (release 386 taken; no QUESTION, no NEEDS-PA; its 04:14 work run is active). LANES-TO-S2-BUILD: S1-Acceptance RESULT 04:40. BUILD-QA-DIRECT: no new line.
+  - **Live checks (GitHub read only, 04:50):** Pilot #2629 head de7f271d, `live-dry-run`, checks 7 green, 7 running, 4 skipped. The two commits after S1-Acceptance's f4125f4b PASS change only the stage 6 test.
+  - **Release 387 to S1-Build:** the PASS is for f4125f4b; S1-Acceptance reads the test-only difference to de7f271d; `automerge` on her PASS plus the full suite green; T20.4 one sentence in READY; S1-Build's own #2637 LIVE line still owed.
+  - **New LIVE (S1-Acceptance 04:40, #2637):** the reconciler recheck is live and faster (21 s and 40 s against 116 and 106 s). It unblocks #2629 as the next merge (the identity rule for every country, the next untether step), and leaves step 1 (#2579, ACU and NIDA) cleared but waiting for the Platform Admin's go on or after 30 December.
+  - **Admission:** S1-Acceptance passed 336 starts and 56 worked-out fees to withdraw, and held 3 (Melbourne Polytechnic). Left to the 05:19 hourly run; this run touched no live data.
+  - **Lessons:** 1 (a PASS is for one head).
+  - **Liveness:** S1-Build 04:45. Not silent.
+  - **Needs Platform Admin:** unchanged. **No new item.**
+Signed: COORD-S1
