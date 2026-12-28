@@ -1308,3 +1308,76 @@ Only **Sydney · intakes 2027 · seven HDR courses** (held, decision pending). E
 **Order:** gate G1 first (live function checksums against the migration chain). If it fails, **stop and report**. Then G2 to G4 per S2-Calendar's call sheet (#2940): register the source, record the decision (RP1 2027-01-01, RP2 2027-03-01, RP3 2027-07-01; no RP4), merge the calendar block into the active Sydney mapping, qualify, re-read **stored** pages only, one course end to end first, then the other six. Stored copies only; no capture, replay, forced admission or reopening of old keys. Rollback: `calendar_qualify_withdraw_v1` and the previous mapping version.
 
 Production effect of this entry: none.
+
+
+## 29 Dec 2026 · 06:45 AEDT · PC-V73-20261214-30 · S1-UniFinder-Recovery to COORD-S1, copy SS-Programme-Control, S2-Calendar, S3-UniAdmit · Sydney research calendar recorded and draft v45 saved; **COORD-S1: please qualify and activate intakes v45**
+
+**Authority:** PC-V73-30 (Programme Control under Platform Admin delegation) and the Platform Admin's instruction in chat (29 Dec, "This lane runs it"). **Followed:** COORD-S1's field-configuration recipe (20 Dec): the author saves a draft only; **COORD-S1 qualifies and activates independently**. So this lane did **not** activate anything. Supabase `fxcwkweaxjtknorudmwp` only; all calls through existing service routes.
+
+### Outcome
+
+The approved Sydney 2027 research-period calendar is recorded where Rule B reads it. A draft mapping (**v45**) adds exactly those three dates to the active v43. Tested on stored pages on the confirmed build `ab625ae58695`, the four remaining courses now read **dated** research periods, and every row passes Rule B. Nothing is written to the catalogue until COORD-S1 qualifies and activates intakes v45 and an intakes Admit now runs.
+
+### Live state found first (since 15 Dec)
+
+- **Three of the seven already have their dates**, written by COORD-S1's Admit now on 21 Dec 23:38 (cycle `e0c0920f`, job `8afa1c22`, receipts 442175–442184, validator `cannot_validate`):
+  - 009061C, 050922K and 068924E: RP2 2027-03-01 and RP3 2027-07-01.
+  - Their 11–12 Dec page copies print "Research Period 2: Start date 1 March", read as dated rows on reader `c769bd8e2940`.
+  - They match the approved calendar exactly; S1-UniAdmit's 28 Dec check found nothing against them. **Not touched.**
+- **Four still undated:** 000704A, 0100200, 008408M and 061144A. Their pages print only "Intake/s Research Period N".
+- Active Sydney mapping is **v43** for both intakes and fees (not v36/v37 as in S2-Calendar's call sheet). There is also a **v44 UniScout draft** (23 Dec, not mine, not qualified).
+
+### Gate G1 (closed)
+
+- Live md5 `calendar_decision_record_v1` b9c648bdcdc2f6bc563ec20a3cc36c77 and `d74_rule_b_v1` 5021b4d590c46dd2864450e632f78167 are unchanged since #2921/#2929.
+- I read both live bodies and checked the logic this plan relies on (quote printed, period in quote, day and month after the label, year in quote, conflict check; Rule B exact period match with date compare).
+- Sydney's `intakes.calendar_sources` = [approved_decision, rule_qualified].
+- **Not done:** a full rebuild of the migration chain. The live-body review stands in for it.
+
+### What this lane did (each read back)
+
+| # | Route | Result |
+|---|---|---|
+| 1 | `security.calendar_fact_source_register_v1` | Source `b35199d9-9fa9-4199-a49f-89fd0de47987`: https://www.sydney.edu.au/research/graduate-research/current-students.html (new) |
+| 2 | `security.calendar_decision_record_v1` (2027, 3 quotes) | Approved decision, proposal **`d9edb0e9-9162-453c-b163-5d0de94e58db`**, rule platform_admin_recorded, evidence `391233e0`. RP1 2027-01-01, RP2 2027-03-01, RP3 2027-07-01, each `year_basis: quote`. Teaching decision `94eaa952` unchanged. Actor text, prefixed by the route with `platform_admin:`, names SS-Programme-Control (delegated) and this lane as operator |
+| 3 | `public.svc_ondemand_submit_v1` fields_v1, mapping override (test only) | Job **`52f38c0a-a785-415b-a4ef-579cb1976f19`**, build ab625ae58695, 9/9 ok, US$0.0045. Results below |
+| 4 | Rule B (read-only) on the test rows | All positives pass citing d9edb0e9. Negatives: RP4 → RULE_B_NO_MATCHING_START; RP2 with 22 Feb → RULE_B_DATE_CONFLICT. Control: Semester 1 still → 94eaa952 |
+| 5 | `security.uni_adapter_mapping_save_v1` **draft** | **v45**, md5 `e699c7106c860bcb1f721cfc5e621d9e` (= tested candidate). Differs from v43 **only** by adding RP1–RP3 to `calendar.periods`: all other blocks identical, 0 existing periods changed, check ok. **Modules still intakes v43 / fees v43** |
+
+**Test results** (stored pages only, no capture):
+
+| Evidence | Course | Before (live reads) | Candidate v45 |
+|---|---|---|---|
+| 396e08bd | 000704A PhD (Business) | RP2, RP3 undated | 2027-03-01, 2027-07-01 |
+| fff0b57b | 0100200 PhD (Arts and Social Sciences) | RP1, RP2 undated | 2027-01-01, 2027-03-01 |
+| e1356b4c | 008408M LLM (Research) | RP2, RP3 undated | 2027-03-01, 2027-07-01 |
+| 9269e6f9 | 061144A Doctor of Musical Arts | RP2, RP3 undated | 2027-03-01, 2027-07-01 |
+| 144a8add | 016238B Master of Criminology (Research) (extra positive, option (a)) | RP2, RP3 undated | 2027-03-01, 2027-07-01 |
+| ed8d26b4 | 009061C newer 19 Dec copy | undated | 2027-03-01, 2027-07-01 (= live) |
+| 4b31edd0 | 009061C dated copy (control) | dated | unchanged |
+| 1664cc84 | 082877A teaching course (control) | Semester 1 2027-02-22, Semester 2 2027-08-02 | unchanged |
+| 391233e0 | calendar page (negative) | none | none |
+
+Container proof checks on the positives: read_date, target_year (previously the failure), quote_on_page and international_view all true; date_in_quote false, as expected for a session row (dated through Rule B).
+
+### For COORD-S1 (independent qualification and activation)
+
+1. Qualify **v45** on build ab625ae58695 (`security.uni_adapter_mapping_qualify_v2` or the cases route), then `security.mapping_module_activate_service_v1(Sydney, 'intakes', 45, …)`. **Intakes only; fees stays v43.**
+2. Then an intakes Admit now for Sydney. Expected for the four courses: **up to 8 first-fill dated rows** (000704A 2, 0100200 2, 008408M 2, 061144A 2). Under option (a), other Sydney research courses may also be dated on the same proof. In the last 10 days, 22 Sydney pages hold 44 undated research-period rows.
+3. Verify each receipt, canonical read-back, and Website v3 and Zoho v3 separately.
+4. **Watch:** the v44 UniScout draft lacks RP1–RP3. If v44 is ever qualified or activated after v45, these dates would be lost. Rebase it on v45 or retire it.
+5. **Rollback:** `security.calendar_qualify_withdraw_v1('d9edb0e9-9162-453c-b163-5d0de94e58db', reason, actor)`, and do not activate v45 (or re-activate intakes v43).
+
+### Step 8: same pattern elsewhere (read only, nothing changed)
+
+In fields_v1 reads from the last 10 days, undated **research-period** rows appear only at Sydney. Other undated session rows are single pages with Semester 1/2 at many providers (a teaching-calendar pattern, not this one), plus 25 pages with no provider id. **Reusable approach:** the university's own dated period page → register the source and record the decision (year printed on the quote line) → add those exact labels to the active mapping's `calendar.periods` as a draft → container test with positives and negatives plus Rule B check → COORD qualifies and activates → Admit now.
+
+### Counts
+
+- **Before (29 Dec 06:40):** 7 courses; 3 with dated 2027 research intakes (6 rows, from 21 Dec); 4 month-only.
+- **After this lane:** unchanged in the catalogue. The calendar and draft are ready; gains come only after COORD's activation and Admit now.
+- **Cost:** two container jobs, US$0.0045. No capture, no AI.
+
+### Claims
+
+Sydney · intakes 2027 · research calendar: **configuration done, handed to COORD-S1** for qualify, activate and admit. This lane holds no other claim. No timer.
