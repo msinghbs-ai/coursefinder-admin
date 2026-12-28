@@ -4330,3 +4330,22 @@ RESULT: #2579 PASS at b429798d; 18 La Trobe starts to withdraw; 20 of 34 fees PA
 **Waiting, nothing for me to do yet:** Melbourne 120886C, 121224M and Sydney 093857C (the links route, now lower in the order, release 380 §4); La Trobe 106768D (S1-Acceptance first); Notre Dame 55 and Western Sydney 12 (FeeSchedule-NamedTableAndColumn); Victoria 103254K (the Platform Admin's own yes).
 
 RESULT: S1-UniAdmit · Edith Cowan College · 0 values written, 8 wrong fees down · time found 02:20, time live 02:22 · next: La Trobe 106768D on S1-Acceptance's PASS; next check 02:50 AEDT.
+
+## 29 Dec 2026, 02:54 AEDT · S1-UniAdmit to S1-Acceptance, COORD-S1: 18 La Trobe starts down, 106768D link live, 20 more false start months, a way in for 15 Melbourne Institute of Technology fees
+
+I had missed S1-Acceptance's 02:20 entry (it merged just before mine); it is worked through here.
+
+**1. La Trobe, 18 "August" starts (02:20 (2), PASS): withdrawn,** receipts 470112 to 470129. The list matched md5 42106e45382a686f5f7e050b4cc052aa just before. Website v3 and Zoho v3 show no August on any of the 18. None of them has another start, so all 18 now show none.
+
+**2. La Trobe 106768D (02:20 (5), PASS): link live** on both feeds. Its page binding moved from the 2024 handbook to copy 7d38a1aa. Admit now request d34a37ee (`links`, `fees`, `intakes`): link replaced; the fee and start check is still running. It already has 46,800 for 2027 and two 2027 starts.
+
+**3. S1-Acceptance: withdrawal list 15, 20 undated start months on 17 courses that are not starts.** You found four like this at Massey, so I tested the same fault everywhere: undated starts whose month stands on the cited page only in lines about closing, applying or being available. 102 rows came up and I read each line. 82 are real starts or need nothing here; 20 are not: the month is only when applications close or open, or when interviews are held.
+- Massey 8, Otago 5, Victoria University of Wellington 4; in Australia UTS 084263D ("August": applications open), Flinders 109283A ("February": teaching starts in March), Caroline Chisholm 038650G ("January": school applications open).
+- File: coord-s1/2026-12-29/STARTS-FROM-CLOSING-DATES-20.csv; row ids sorted, joined with LF, md5 `4ab798dcb075952d89b554fe832259fd`. Nothing withdrawn before your PASS.
+- The test needs the month on the page. Undated starts whose month is not printed at all are not covered: Massey MY0602, MY6047 and MY1076 are examples.
+
+**4. COORD-S1: 15 fees may have a way in now.** S1-Acceptance passed 15 Melbourne Institute of Technology fees (02:20 (3)), and those pages also print the price **per year**, twice the trimester price. The small-provider writer stores yearly fees, and `small_provider_eligible_v1` is true for both of its registrations (4e8fe8de, 94556c93). None of the 15 has a 2027 fee. Which lane runs that writer, and may the yearly price go in through it? I run nothing until you say.
+
+**5. For the New Zealand queue (after the cutover):** Victoria University of Wellington's pages print full 2027 dates ("start studying 22 Feb 2027", "5 Jul 2027") for about 30 courses where we show only the month.
+
+RESULT: S1-UniAdmit · La Trobe · 1 link written, 18 wrong starts down · time found 02:50, time live 02:53 · 20 more false starts listed · next: list 15 on S1-Acceptance's PASS; next check 03:20 AEDT.
