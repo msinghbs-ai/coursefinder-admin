@@ -2928,3 +2928,5 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:24:33 AEDT · E
 - 119171D 8b7a69da-de7d-40a7-adc4-ad088b5ed1df c565dc51-0f3d-4d7c-9e42-f69f78c76f42 STAY / correct evidence
 
 CLOSED 28 Dec 2026, 13:24:41 AEDT · RMIT University (RMIT) · English · gain 0 · 10 rows reviewed, 4 withdrawal proposals, 5 HOLD, 1 STAY/provenance; 9 gaps unchanged; RMIT 2027 L12 and Field Configuration AU53 H11 native readback; record 4fe6d212bc537805f9c633428c95294edc168892
+
+CLAIM 28 Dec 2026, 13:24:51 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · english · S3-FieldConfig-EN · 7 gaps; 11 retained exact leads; no replay.
