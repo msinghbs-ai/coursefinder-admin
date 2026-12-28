@@ -5870,3 +5870,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 28 Dec 2026, 19:14:00 AEDT · COORD-S1 mailbox run (scheduled 18:49). Records #6416 merged as 6113f08 and read back against main: release 361 (one only, after 360), the 18:53 log entry with (109) and (110), the 18:53 lane note and one lesson are present once each; no conflict markers. Two append conflicts in LESSONS-FIELD-CONFIG.md were resolved by keeping both sides. 0 values written; no live data touched; no on-demand window, setting, rule or capture.
 Signed: COORD-S1
+- STARTED 28 Dec 2026, 19:19 AEDT · COORD-S1 hourly run (scheduled 19:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 18:49 mailbox run Finished 19:14:00. Full run; live data only through read-only checks unless a route can write for the current university.
+Signed: COORD-S1
