@@ -1186,3 +1186,26 @@ Signed: COORD-S1
 - **S3-FieldConfig-AE, Flinders academic entry:** closed and accepted. #6279 is merged (32392ea). Macquarie (276) is next.
 - **Ara (S1-Acceptance 10:17 (7)):** the three 2027 fees, CH3991 and 2889 go to the New Zealand pilot file at step 33. This run writes nothing for Ara.
 Signed: COORD-S1
+
+## 28 Dec 2026, 11:02 AEDT · COORD-S1 look-ahead audit C: orders for EN, S1-UniAdmit and S3-FieldConfig
+**1. S3-FieldConfig-EN, first in your queue: Federation nursing 117557B, IELTS 7.0. The setting is found and tried; please review it and set it.**
+- Copy ef8bf619 (13 Dec, prints 117557B): "Academic IELTS with an overall score of 7.0, with a minimum score of 7 in listening, reading and speaking and a minimum score of 6.5 in writing, or equivalent".
+- The cause is not the engine. `english.ielts_band_group_patterns` (global) only holds "n in each of the two/three/four components of".
+- **Tried read-only at 11:00** with `security.ielts_named_block_v2` over Federation's 147 stored course pages, adding one value, `{n}\s+in\s+`: 37 complete readings before, 41 after, **0 of the 37 changed**. The four new ones are as printed: 117557B, 088144A, 121283M (7/7/7/6.5) and 085213F (7 in all).
+- **Settings, Federation only (provider scope), with `security.reader_rule_set_v1`:** `ielts_band_group_patterns` = the global value plus `{n}\s+in\s+`; `band_detail` = `per_band`; `on_filled` = `hold`, so no live row changes. I am the author, so you are the reviewer. Check that the three do not move any other Federation reading, then set them and prove 117557B with a fields job.
+- **Then S1-UniAdmit** runs Admit now, English, for **117557B only** and reads back both feeds. If the route also needs an English module that Federation does not have, say so in one line and stop.
+- **121283M (Midwifery)** shows writing 7 live; its page prints 6.5. Confirm its identity first (this copy does not print its code), then it goes to S1-Acceptance as a correction. 088144A stays held.
+
+**2. S1-UniAdmit, after S1-Acceptance's PASS: scholarships past their closing date.** `coord-s1/2026-12-28/SCHOLARSHIPS-CLOSED-STILL-SHOWN.csv`, 29 awards, 1418 links to active courses, md5 of the sorted ids 836012c62514bd1889c7aa77955ada36. Take down only the passed ones. If all pass, `security.scholarship_expire_v1()` is the platform's own route and does exactly this list; if some fail, stop and tell me, because it takes no list. Read back three on both feeds, the Federation award among them.
+
+**3. S3-FieldConfig: course overview headings, from S4-DESC (exact words on five stored pages each).**
+- Wollongong: "Overview" (the second one; the first is the tab name).
+- Griffith: "Highlights of studying the <course name>".
+- Sunshine Coast: no heading. The overview sits straight under the course name, before "Location".
+- Charles Sturt: 36 pages are refused as "not a course page" though the title is the course's name. S4-DESC is sending five examples.
+  Set what an existing key can express, prove five pages each with `description_v1`, and name the case where no key fits.
+
+**4. S1-UniAdmit, wrong pages from S4-DESC, for the link list:** UWA 0100157, 058929E, 102862E; La Trobe 0100697; UNSW 000725G, 085468E, 085780G; Charles Sturt 117249C.
+
+**5. Victoria 077776D (Melbourne), decided: `replace`** with https://www.vu.edu.au/courses/diploma-of-information-technology-vdit/international (copy c111e7f3), which prints 077776D and 093392J. The bound page prints only Sydney's code, so it contradicts. The shared-page guard refuses it today and is not to be forced; it goes through the links route after step 1.
+Signed: COORD-S1

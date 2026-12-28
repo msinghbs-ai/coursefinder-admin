@@ -19547,3 +19547,16 @@ No QUESTION from you since release 343. SS-Programme-Control's 10:16 review foun
 
 **§3 Order:** unchanged from 343 §6, with §1 done as text before the switch, and §2 inside stage 2.
 Signed: COORD-S1
+
+## Release 345: your D74 country gate QUESTION (10:48); closed scholarships stay on show (COORD-S1, look-ahead run, 28 Dec 2026, 11:02 AEDT)
+**§1 D74 country gate: option (a).** Keep the configured gate: a country is in when it has an active course register scheme. No key naming countries (RULE 0 §7). A proof writes nothing by itself: a value still needs that university's own qualified, switched-on settings. Condition before #2629 merges: S1-Acceptance passes the three New Zealand pages your rehearsal 52189509487 found, and their identity comes from the New Zealand register code or steps 2 and 3, never from CRICOS wording.
+
+**§2 Scholarships past their closing date.** Read live at 11:00: 29 published awards have a closing date in the past and still show on 1418 links to active courses. Cause: `security.scholarship_expire_v1()` was the first step of `scholarship-auto-publish`, last run 2 Dec 22:29 UTC and switched off with the other scholarship jobs. CUTOVER-INVENTORY-DIFF-1547 line 451 marks the function RETIRE.
+- **Decision:** `scholarship_expire_v1` is kept (CORE), not retired. Take it off any step's retire list.
+- **It runs once a day** from an existing daily job that stays after the cutover, not a new cron row, with the publish refresh it already requests. Inside the approved name AdmitNow-Scholarships; it does not switch `scholarship-auto-publish` back on.
+- The affected courses must be published in the same step (as release 301 does), so both feeds agree.
+- **Read-only first, one line:** which daily job is the right home, and does the search refresh request alone reach Website and Zoho today?
+- **Place:** after 289 §2. It moves nothing before the switch. The 29 themselves come down by S1-UniAdmit after S1-Acceptance's check.
+
+**§3 Order:** unchanged from 344 §3.
+Signed: COORD-S1
