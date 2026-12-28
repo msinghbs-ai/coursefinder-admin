@@ -6202,3 +6202,5 @@ NEXT: Follow the governed UTS 121205C link correction, then rerun its exact fee 
 RESTART LINE: UTS, ANU and Southern Cross | exact link and deployed identity | rules 911/912/913 active, #2629 verified | 468ba261, fbc08205, 946f8619 | UTS 121205C correction and Southern Cross offering-scope review | verify the exact binding and both consumers, then rerun the held fields
 LESSON: Test a provider rule at both the pattern and deployed identity stages. An ordinary-code pattern control can still be held by the identity gate when its page serves several active registrations.
 Finished: 29 Dec 2026, 08:31:25 AEDT
+
+STARTED 29 Dec 2026, 08:50:03 AEDT · restart · Check #2629 and the governed UTS link and intake decisions.
