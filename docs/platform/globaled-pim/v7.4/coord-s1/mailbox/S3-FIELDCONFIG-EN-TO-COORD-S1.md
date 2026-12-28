@@ -3172,3 +3172,5 @@ All 41 exact registrations read live: 35 have an active scored English test, six
 CLOSED 28 Dec 2026, 16:00:48 AEDT · Charles Sturt University · English · priority test scope reason-recorded (477e4bcbd97dea5d1cd81640e9d2191a7988807b); no new reader/draft/switch/admission. Next CLAIM Federation 117557B, pre-existing proof readback.
 
 CLOSED 28 Dec 2026, 16:00:53 AEDT · Federation University Australia · English · priority test scope reason-recorded (49e552b6a52e8d24a080f8ad061e7180cf2198b0); no new reader/draft/switch/admission. Next CLAIM Victoria University 0101340, shared course scope.
+
+CLOSED 28 Dec 2026, 16:00:57 AEDT · Victoria University · English · priority test scope reason-recorded (9736cf7f10bc38ebe2e11e34696e09c938e47642); no new reader/draft/switch/admission. Next reconcile independent Monash and new manifest deltas.
