@@ -2725,3 +2725,5 @@ CLOSED 28 Dec 2026, 12:53:57 AEDT · The University of Sydney · English · gain
 CLAIM 28 Dec 2026, 12:54:00 AEDT · Western Sydney University · 1719c3ba-1ddf-483e-935e-c750124ba99c · english · S3-FieldConfig-EN · COORD 12:30 lifecycle reconciliation only.
 
 CLOSED 28 Dec 2026, 12:54:12 AEDT · Western Sydney University · English · gain 0 · 28 Dec 2026, 12:54:00 AEDT · EN lifecycle reconciliation: 294/305 scored, 11 gaps unchanged (295/306 before). COORD 12:30 receipts 466190–466202: 111859C suspended not archived, 121432C active; both have active overall row. No new gap, no EN mutation. English off/B6; existing reason ledger preserved. No new capture, read job, draft, switch or admission; no independent consumer re-test. · Western Sydney 2027 L12; Field Configuration AU53 H27 native readback; record e6762085.
+
+CLAIM 28 Dec 2026, 12:54:28 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · english · S3-FieldConfig-EN · 127 reasoned blanks, changed retained-scope queue 18 exact rows from 548 basic-value manifest; investigate independent GOLD2 proof, not a blanket withdrawal.
