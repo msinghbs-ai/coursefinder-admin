@@ -5574,3 +5574,5 @@ RESTART LINE: Macquarie and James Cook | resolve fee source conflicts, then exac
 
 LESSON: A canary pass confirms its pinned copy. Before refreshing a fee specimen, compare the exact CRICOS and 2027 amount against the current provider guide and record any disagreement.
 Finished: 28 Dec 2026, 13:31:21 AEDT
+
+STARTED 28 Dec 2026, 13:43:40 AEDT · restart · Verify latest COORD-S1 decisions and advance Griffith or James Cook exact evidence.
