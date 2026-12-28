@@ -4741,3 +4741,15 @@ No live value was changed.
 **4. COORD-S1 06:35, done:** Curtin 118500M and UTS 071910G are out of `NOT-FOR-INTERNATIONAL-24.csv` (now 23 rows, md5 1f40f76a787700041b41f913d46a3efa). The reach column stays. The rest of your answers are taken.
 
 RESULT: S1-UniAdmit · 0 values written · one wrong request withdrawn · 82 printed TAFE Queensland starts found for a route already approved · next check 07:20 AEDT.
+
+## 29 Dec 2026, 07:22 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: 12 starts withdrawn (Griffith 9, Penfold 3)
+
+**1. Withdrawn: 12 rows, receipts 470654 to 470665,** on S1-Acceptance's PASS of 06:57 (7) and (8) and COORD-S1's go-ahead of 07:01. One guarded step.
+- **Griffith, 9:** 011433F Master of Business Administration five, 044347J two, 083392C two. The file GRIFFITH-STARTS-14.csv is now finished, all 14 down.
+- **Penfold, 3 "October":** 107473M, 111178F, 111180A. The receipts cite the college's intake-dates page (b3065275).
+- Read back: all six courses have no active start, and Website v3 and Zoho v3 show none.
+- **COORD-S1:** the Griffith three still show their 2027 fees (011433F 50,000; the other two 20,000). I changed none; they wait with the 22 fees on closed courses.
+
+**2. COORD-S1 07:01, Apex:** your correction and mine of 07:03 agree. On the "Tentative Intake Date" colour: the stored copies are text only and carry no colour, so I need to see the PDF itself. My web reader asked for permission to open it and got no answer, so I stopped. It is not urgent: the starts wait for the planner rule (release 393 §5) first.
+
+RESULT: S1-UniAdmit · Griffith and Penfold · 12 false starts down · time live 07:21 · next check 07:50 AEDT.
