@@ -3443,3 +3443,22 @@ Main read to 65629e30. No new PASS since 14:58, so nothing was withdrawn. Lists 
 
 **Next 500 submitted** (84 jobs, tag s1-uniadmit-codes-c4, $0); 1,404 left after it.
 RESULT: 0 values written, 0 withdrawn, 59 rows and 11 courses listed. Signed: S1-UniAdmit
+
+**AE locked-41 · 28 Dec 2026, 15:57:49 AEDT · 16 lead-in review (L4 HOLD; independent acceptance requested).** All 16 remain active; no manual entry locks or L4 block events, but each has matching approved course_entry_first_read review (thus no direct withdrawal). 11 CQU and 3 VU prior_qualification are navigation/conditional pathway intro, not a specific academic requirement; two VU general_note rows also contain only generic pathway navigation, review separately. Preserve all genuine siblings (113245F PTR 8c7cd948-2d34-446f-a7bc-46979081d42b). Exact row / review / evidence:
+- 0100976 prior_qualification d3f5af76-b1e4-41cf-a76f-acf3bec3a21a / ef87fe8a-c193-4fb1-ad06-e3e0661539cd / c8d7149f-c76b-471c-9fd2-1adc3afc04fb
+- 0101879 prior_qualification 5e8063ad-6f11-4cbf-857b-230deee7bb66 / 33e1a0bc-8023-4e91-9b12-dec3a421c970 / 8f678343-bf57-4632-aff0-7fc59916d59e
+- 083575G prior_qualification 06c4394a-704b-4de3-9018-02041d789f04 / ff299381-ca4d-4532-b34c-010ff105014b / b59a6609-75ee-448c-9fcb-d8a4b985f6f5
+- 083578D prior_qualification 2cc90f24-0917-40ba-821c-65c0f5e82368 / 0f8348a6-0f37-45ef-8abe-bd67a246770e / 024fdcbb-889a-4b29-8eca-df64f72e8225
+- 084205C prior_qualification b020c1fa-6f86-4d04-b3d1-97b95bc9db2f / f68d76fe-264b-4acc-9b52-a4ca6c1e1e75 / 7edccf52-6eb1-4656-8a8f-2673e3526177
+- 084211E prior_qualification 32bc8293-2bba-4b8a-a97f-6bb3342cdd6b / 5c01d557-dbaf-4338-9d7d-59277f639253 / 0d4f69e7-2c79-4637-98e0-225297ad0450
+- 088197K prior_qualification 6a62bc5f-5dad-4b3d-a9fb-adcf3670548b / dbbde6a7-bbb0-42fe-a739-51ba7fa31b56 / 504b070e-f3a5-46bb-a1dc-0120da7dd522
+- 095945J prior_qualification cdee01de-66e8-438e-93c4-baa156c26d91 / 7cbcac98-5af4-4a65-a284-0288999043f7 / 3610cfde-0862-45ff-a67b-e80c18348082
+- 095946G prior_qualification f3eeb64f-43a9-40d8-b10b-cca304533ea3 / 1ed17219-010d-4b4a-94c4-c5ce95001688 / 6489bcb1-c51f-4cd1-85b3-05d2ad652c98
+- 097511G prior_qualification 0e27b5b8-0dba-4417-adf2-e65c1267628b / 8280a257-6c36-49b2-8ab5-eaca6a790182 / abdd3815-2479-4928-b871-744ec7721267
+- 102181H prior_qualification 05838615-c9f4-4f3a-8d7d-f16de5737047 / cc1d214a-d0a3-455f-b62b-5bc3d0271b0f / 829dc0b7-cdde-4c91-8332-9e0ae469410e
+- 095618B prior_qualification c0bf640d-1347-45f4-a186-0a61cffc8404 / 4f4b64ab-26a1-4e5a-8318-6c2dff62ddb2 / c83e6693-7019-4081-82d8-66bb2dbdff90
+- 103256H general_note 0cb0ac61-f30b-48bf-bc6a-78022fb82042 / 52ea106d-3ace-4255-bec3-8eba48e9b7c6 / cdcb3999-fff9-429e-9877-96b4947bb322
+- 103521G general_note 72eb4d3a-b246-472c-90a6-876a6dd82ae0 / 0197c89f-6520-4520-a243-febc90074278 / 170dfce1-5668-47c4-89ad-d83c1be1d4ff
+- 113243H prior_qualification f495eead-c28c-4492-bdc7-11ec04ef26c6 / 8b2518db-b317-4315-a7c0-999c9b575776 / b85e5860-4102-4fe1-b9ff-685f27ccd8e3
+- 113245F prior_qualification 3772fc07-b6f3-42d6-bd99-78403fc258e6 / 37e96ba8-1ba4-45be-bc64-e761b154b113 / b2a8f52f-8f54-4e2d-b7bb-4b1cb1b57ae3
+COORD/independent acceptance: decide exact L4-approved rows through governed review. No row withdrawn. Three CQU diploma lead-ins are among the 16; do not count as entry coverage.
