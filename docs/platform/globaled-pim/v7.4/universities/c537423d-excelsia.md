@@ -103,3 +103,23 @@ Sheet A194:L196, 36 cells, WRAP/TOP; main/index readback. No new reads, credits,
 | 121742M | b0ca928a-741f-42ae-b290-9af0c66c83e9 | none | none | New registration not in guide/master list; no 097425F inheritance. |
 | 121743K | 55077bc6-d1dc-4e9d-b6d0-d28a7efef29c | c66f655a-29dd-4662-b98d-f934c3533966 | none | New registration not in guide/master list; no 097424G inheritance. |
 | 121744J | 7991aa3e-1445-4e40-acc2-15648c96578b | none | none | New registration not in guide/master list; no sibling award inheritance. |
+
+### 29 Dec 2026, 09:59:30 AEDT · AE exact evidence delta
+29 Dec 2026, 09:58:59 AEDT · AE Excelsia 30/51 covered, 21 broad/strict gaps unchanged (124 intl/all +3 domestic active, matrix0, OFF, 153 scope reasons). #2629 106 latest URLs/90 signed; 9 null/mismatch only central master list hits, no singleton new direct-entry source. Fresh current EAP 113562D 36f63327/37b91bbb SHA 2d830441a2f02d696c5e99851e9382e138c2272d9146bc8519a01df6fb97bb25 confirms explicitly no minimum education; separate destination requirements. P0 six active 0101531 AE rows source a1e8c49e exclusively 104943K; 13 same-URL copies repeat sibling; 3238ebd0 distinguishes semester and trimester. Independent scope/withdrawal decision requested, no change to active rows. Existing 8 B6+6 exit+6 identity+1 no-minimum, India/Nepal separate; 0 new jobs/credits/switch/admit/gain.
+
+106 latest own URLs/90 signed; 9 unbound/mismatch 085019G,097425F,107124K,107126H,112423A,116361M,121742M,121743K,121744J yielded only 3238ebd0 master-list hits, no exact new course page; exit/credit scope unchanged. 13 same-URL signed text copies (latest 7baa03d5 SHA 4830eb82134c93d049f16242935101a5519644a78c39407eca7d2240be003eeb / 4841aad4-5e15-4f3b-b137-ef5634e423b9) all print only 104943K; 0101531 found solely in latest central Master Course List 3238ebd0 SHA 75f739da16b6a0a7d872e59c7cb2f0a68cee4f77d016a46908fb62cab5fdd6d1 signed 1916e3d4. The central list shows accreditation date 7 Nov 2026, not a lifecycle decision. Original source a1e8c49e-7881-480e-9266-9bb42b35640f SHA 8d6752ef628f423b942a800a33ac8d58ca846527d13dc2cafe4880191e5aabfb signed 5a9f2121-d7c0-4345-bc37-8b58f8a4da79, identity returns sibling 5ad4b977-5ac2-487f-99ba-fb64284cd89c; target 567f073c-de8d-4bfd-ad14-7bfce30f52dd. Exact active rows: 
+
+| row ID | kind | scope | description |
+|---|---|---|---|
+| 2ed013a8-f4b0-41bf-82ec-eead68452aa0 | portfolio_interview | all | Submit a portfolio of two short examples with a written rationale demonstrating creative work, plus attend an interview discussing film/video interests and experience. |
+| 3eee1706-05f7-48be-830e-c4ab750d95cd | prior_qualification | international | Completion of the NSW Higher School Certificate or its interstate or overseas equivalent, or attainment of tertiary qualification, or satisfactory completion of at least one year’s full-time load in a tertiary course. |
+| 54713d58-278a-4266-985a-5097db09b4e2 | portfolio_interview | all | Applicants must attend an interview (Screen Production) as part of the application process to showcase their talents. |
+| 55c838a6-6d55-48e8-9052-21785650edab | prior_qualification | all | Applicants who do not have a NSW Higher School Certificate (or equivalent) or completed secondary education more than two years ago and have not undertaken VET or higher education since then can apply using work and life experience. |
+| 02a3f2f5-9747-4575-9a0e-676c3d167f54 | prior_qualification | international | Overseas students must have reached the age of 18 years by the commencement of their studies to be admitted. |
+| b3a500f0-5ec5-4c97-be3e-ece66750897b | prior_qualification | all | Applicants studying at an Australian high school completing the HSC are eligible to apply. |
+
+P0 independent review in LANES-TO-S2-BUILD commit 1762b7ad. No status mutation or receipt. No prior AE withdrawal since 26 Dec found. Intakes v3 unchanged. 
+
+29 Dec 2026, 09:59:30 AEDT · Excelsia AE · 0101531 six retained clauses cite sibling 104943K (a1e8c49e / 5a9f2121); 3238ebd0 / 1916e3d4 clearly distinguishes semester/trimester despite common SP11. A common title and accreditation list do not prove admissions scope. Independent exact withdrawal review, preserve active rows pending receipt. Current signed EAP 36f63327/37b91bbb explicitly confirms no educational minimum, not numeric zero or exemption from destination requirements.
+
+Sheet Excelsia entry 2027 A197:L202 plus G43 native values/format/adjacent F/H readback passed. No visual render. CLOSED with blockers; next ACAP.
