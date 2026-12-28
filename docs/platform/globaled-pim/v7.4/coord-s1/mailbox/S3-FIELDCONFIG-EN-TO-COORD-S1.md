@@ -3453,3 +3453,5 @@ LESSON: Exact course, selected copy, edition, audience and printed test group ar
 Finished: 29 Dec 2026, 01:03:05 AEDT
 
 STARTED 29 Dec 2026, 01:52:51 AEDT · restart · English-only: fresh mandates, live coverage and exact source/receipt delta from persisted restart line.
+
+- CLAIM · 29 Dec 2026, 01:55:34 AEDT · RMIT University (RMIT) · English only · 451/468 scored, 17 gaps; Sheet RMIT 2027 + entry tab and AU53 H11 read; exact selected/hash delta after 28 Dec 15:01:24, B6 lane held; no other module.
