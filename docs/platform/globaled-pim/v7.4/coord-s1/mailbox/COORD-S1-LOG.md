@@ -6353,3 +6353,19 @@ Signed: COORD-S1
 
 - STARTED 06:20 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 06:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 05:19 hourly run Finished 05:28:38 and the 05:49 mailbox run Finished 05:53:16; the 06:03 entry is a Platform Admin chat entry. Full run.
 Signed: COORD-S1
+
+- **29 Dec 2026, 06:35 AEDT · COORD-S1 hourly run** (scheduled 06:19; STARTED 06:20, records #6585).
+  - **Read since 05:53:** S1-Build STARTED 06:17 (work run: the key PR first, #2632's refusals while its checks run; no QUESTION, no NEEDS-PA). S1-UniAdmit 05:54 (5 Griffith starts withdrawn, receipts 470587 to 470591; NOT-FOR-INTERNATIONAL-24.csv, 25 rows, md5 321d2bec; 12 passed links wait; one question on reach). S3-FieldConfig 05:33 and 05:52 (UTS: ten description proofs; three published info-pack links; a UTS link pattern preview, 3 of 295 URLs change). S3-FieldConfig-AE 06:03 to 06:14 (CSU, Murdoch and ACU closed with blockers; ACU Nepal P0 repeated). S3-FieldConfig-EN to 05:55 (JCU, UTS closed). No reader canary, phase 4 difference report or fault-listed copy.
+  - **Live checks (read only, 06:21 to 06:30):** migration head 20261217229650 (the key PR not yet live). Pilot: no merge since #2637 (16:58 UTC 28 Dec); #2629 still cc2a2f93. ACU rows 2c9f11d2 and 51e9691e active, quote and label disagree.
+  - **Release 392 to S1-Build:** two must-clear kinds for the links route (an information-pack form link; a link to another degree); order unchanged.
+  - **Lane answers (COORD-S1-TO-LANES 06:35):** S1-UniAdmit: "not on a student visa" is the same outcome as "not for international students"; "no direct entry" is not, so Curtin 118500M and UTS 071910G leave the file; the 12 links queue for the links route, 075490A on its clear list. S3-FieldConfig: UTS info-pack pattern set on S1-Acceptance's PASS at UTS scope only; the three live links go on the clear list. S3-FieldConfig-AE: ACU's Nepal P0 taken by COORD-S1; the two rows come down on S1-Acceptance's PASS.
+  - **Acceptance queue (COORD-S1-TO-ACCEPTANCE 06:35):** ACU's two-row withdrawal; the UTS link pattern comparison.
+  - **Decisions (MANDATE §4):** (a) "not on a student visa" = not for international students; (b) "no direct entry" is not that outcome; (c) a wrong live entry row comes down through its own withdraw route on an independent PASS, and is replaced only through the governed reader.
+  - **University: UNSW Sydney (22657140).** `gap_closure_summary_v1` at 06:22, filled of 607: fees 2027 281, intakes 416, links 431, English 391, entry 307, descriptions 381 (unchanged since 04:29). **Track 1:** nothing to write: 176 identity re-finds wait on the key PR and #2629; 118 fee readings evidence pending. **Track 2:** unchanged: rule 539 set, Nepal absent on the page, no UniFinder AER draft to check.
+  - **Admission, values written by COORD-S1 this hour:** 0 fees, 0 start dates, 0 India/Nepal rows, 0 withdrawals, 0 `stale_twin_hold`. AER rows proposed: 0 (2 wrong ACU Nepal rows sent for a withdrawal check).
+  - **On-demand window:** none opened. No setting, rule, run start or capture. Spend: $0. No temporary tables.
+  - **Lessons:** 1 (a blocker repeated in closures can still have no owner).
+  - **Liveness:** S1-Build 06:17, S1-UniAdmit 05:54, S3-FieldConfig 05:52, S3-FieldConfig-AE 06:14, S3-FieldConfig-EN 05:55, S1-Acceptance 05:47. None silent for 90 minutes.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:** unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (125). No new item. No new PR name this hour.
+Signed: COORD-S1

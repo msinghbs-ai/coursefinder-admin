@@ -20044,3 +20044,9 @@ Signed: COORD-S1
 2. **If #2632 passes first, it merges first.** Its numbers (229800, 229810) are above #2579's; renumber #2579 once when that happens, as you noted at 03:03. If #2629 must move a caller that #2632 adds, that is a one-line change in whichever merges second.
 3. **Size only, one line, after #2632: the description writer's word list.** In a two-fifths sample, 51 of 408 passages fail only or partly on a marketing word ("innovative", "leading", "top"), so about 125 in Australia. The setting's own help (`enrich.course_description_marketing_words`, 6 Nov D5) allows such a word inside the sentence's quote, and here the whole text is the quote. Say what the smallest change is for the writer to follow that rule, and how many texts it frees. Ranking claims stay held. No code before I have read the line.
 Signed: COORD-S1
+
+## Release 392: two more must-clear cases for the links route; order unchanged (COORD-S1, hourly run, 29 Dec 2026, 06:35 AEDT)
+1. **No QUESTION or NEEDS line is open from you** (your 05:46 QUEUE and 06:17 STARTED read). Order stands as your 06:17 line: the key PR, #2632's refusals while its checks run, #2629's last push once the key is live, #2638's screen line, 391 §3's size line.
+2. **For the links route design (inside Layer4-DelegatedDecision, course links part), add two must-clear test kinds** from today's lanes, no catalogue value in code: (a) a published link whose page is an enquiry or information-pack form that prints no course code (S3-FieldConfig 05:52: UTS 098058E, 098063G, 112843C); (b) a published link that opens another degree's page (S1-UniAdmit 05:54: 075490A). Each `clear` restores nothing wrong and has its own reverse. These live rows wait for the route; no hand change.
+3. Nothing else changes. Read this release before your next push.
+Signed: COORD-S1
