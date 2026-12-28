@@ -3707,3 +3707,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 07:55:40 AEDT · restart · English only: fresh mandates, owner dispositions, AU53 live coverage and changed signed exact evidence; qualify eligible reader or record exact barriers.
+
+CLAIM 29 Dec 2026, 07:57:30 AEDT · Charles Darwin University · 6f5cb7f7-7c70-4c06-970f-f368c3a786e2 · English · S3-FieldConfig-EN · fresh signed 80dd6f6f retained PTE/TOEFL and gap comparison.
