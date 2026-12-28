@@ -2836,3 +2836,5 @@ LESSON: Historical admissions offer statistics are not minimum entry requirement
 Finished: 28 Dec 2026, 16:20:56 AEDT
 
 STARTED 28 Dec 2026, 16:49:48 AEDT · restart · re-read mandates, latest coordination and live AU53 baseline; continue academic entry only from recorded restart line; India, Nepal and global separate.
+
+CLAIM 28 Dec 2026, 16:52:42 AEDT · Queensland University of Technology · 2c4f515c-c146-4e90-ba8a-294130aa1f40 · academic entry (India / Nepal / global) · S3-FieldConfig-AE · central source follow-up, COORD 15:40; prior closure retained until exact proof.
