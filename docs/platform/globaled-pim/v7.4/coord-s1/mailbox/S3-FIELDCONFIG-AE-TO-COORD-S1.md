@@ -3298,3 +3298,7 @@ CLOSED 29 Dec 2026, 07:58:13 AEDT · The University of Notre Dame Australia · a
 Record: universities/dce54a01-notre-dame.md; delta coord-s1/2026-12-29/NOTRE-DAME-AE-DELTA-0756.md (75dd45b5); 9/9 signed job efb3ea76-be93-4c68-abfa-66cf772e320b; sheet A778:L807/G34 exact readback. P0 requires independent disposition; B6 entry_tables_v1 UNKNOWN ROUTE. No C6 draft or switch/admission. Next Deakin per lane order.
 
 CLAIM 29 Dec 2026, 07:58:34 AEDT · Deakin University · academic entry India/Nepal/global · changed exact gaps and retained provenance, following Notre Dame CLOSED · board 21
+
+REVIEW 29 Dec 2026, 08:00:59 AEDT · Deakin 075374E · three active retained AE rows 3c800e04-03cb-49e9-acb9-707a5747b676, 4390d073-98f3-42cc-8a3b-85bec9c0be21, f2d5a20f-e0fd-4679-a2b4-537178782021 cite 2da31380 (075373F) but own 89deba21/ad1800e6 prints 075374E and the matching academic conditions. COORD → S1-Acceptance: retain valid values pending governed provenance correction, no withdrawal request. Full source hashes and values in universities/c5c5d225-deakin.md.
+CLOSED 29 Dec 2026, 08:00:59 AEDT · Deakin University · AE India/Nepal/global · gain 0 · blockers 270 strict gap scopes (all recorded) + provenance review
+236 active, 48 broad/90 strict gaps; no AE reader or module. Sheet A1478:L1480/G26 verified; no capture/reader test/activation/admission. B6 and exact scope pending. Next UNE.
