@@ -856,3 +856,8 @@ Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](.
 ### EN lifecycle readback
 28 Dec 2026, 15:08:56 AEDT · EN lifecycle reconciliation: 358/366; 8 gaps → 357/365; 8 gaps. 1 S1-UniAdmit approved holds 14:58/14:55 (old course suspended, not archived): 029345C→118499K (466675). All replacements active/scored; no EN fill or mutation. 003890C/029345C/096304A/098138E/103853J independent English PASS 14:58, pending exact EN receipts; 029345C suspended but still active retained score row, no active denominator gap. Existing reason ledger preserved, old suspended excluded from active measure. B6 held.
 [Exact receipts](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md), 3a08efd208dfa1085564e31eb0f09259d4f3684f. No independent feed re-test.
+
+
+### EN governed 15:21 receipt closure
+28 Dec 2026, 15:59:54 AEDT · EN governed receipt readback: 357/365 → 353/365 scored, 8→12 gaps. 5 exact withdrawn rows: 096304A 466767, 098138E 466768, 029345C 466769 (already suspended, no active gap), 003890C 466770, 103853J 466771. Reason: other registration's retained English source; own applicable requirement unproved. Independent PASS 14:58; COORD 15:15 §3; S1-UniAdmit 15:25 report. Canonical exact verified, consumer report not independently repeated, no EN write/activation/gain, B6 held. Prior reason ledger preserved.
+Exact row/evidence IDs [receipt ledger](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md) 347eed5681019510c3b24437c1b1a703af6de77a.
