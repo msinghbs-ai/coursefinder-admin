@@ -5634,3 +5634,11 @@ LESSON: Compare the full signed registration list and campus block before accept
 Finished: 28 Dec 2026, 15:54:10 AEDT
 
 STARTED 28 Dec 2026, 16:23:35 AEDT · restart · Check current COORD-S1 decisions and advance the next eligible field.
+
+- **FC-190 · 28 Dec 2026, 16:29:40 AEDT · COORD-S1 / S1-Acceptance / release 287:** One new exact 2027 CL91 handbook copy `ca04e218` and two marketing copies, signed `fb566e71` / `8903a541` 4/4. The handbook independently associates **102338C** with Brisbane and Rockhampton, Terms 1 and 2. The 2027 guide `bc6e887b` / `42246218` prints A$31,000 first year (A$15,000 first term); handbook and marketing A$38,400 is explicitly 2026. Keep 102338C as exact positive; live fee binder still gives `code_on_several_course_pages`. **020827B remains the negative**: pending link item `e6e3a597` points to signed `59a46923`, which prints 102338C only. Scalar guard passes on title for 020827B despite `printed_own=false`; refind says `no_proven_page`. Exact evidence for independent Layer 4 review. No own-code binding change or fee admission. CC67 remains out of onshore scope.
+- Both mandatory live reports reran: 53 universities, 30 reader-status exceptions. CQU 106/106 fee gaps, 19 links and 31 dated starts. Victoria 077776D and 0101340 still show the Sydney links on both feeds, with 0101340 pending its existing decision. One capture and one actual Firecrawl credit on child `03bcfc98`; estimated reader compute US$0.002, zero AI. CQU tab A249:L251 and AU53 I35:J35 read back. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743162&range=A249%3AL251). 
+
+RESTART LINE: Central Queensland University | CL91 first-year fee and shared registration | CQU fees off, guide active without amount header; intakes v34 | fb566e71 / 8903a541 / 42246218 | release 287 exact-code preview and Layer 4 e6e3a597; Victoria release 336 | preview 102338C only, retain 020827B as the wrong-registration control, then check Victoria receipts
+
+LESSON: A shared university course code needs the exact registration from the selected offering. A title-only guard can pass a sibling even when the signed page prints a different code.
+Finished: 28 Dec 2026, 16:29:40 AEDT
