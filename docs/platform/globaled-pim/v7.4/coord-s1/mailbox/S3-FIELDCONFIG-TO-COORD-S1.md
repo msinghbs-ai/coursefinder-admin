@@ -5797,3 +5797,5 @@ RESTART LINE: The University of Western Australia | 2027 starts, 202 gaps and 17
 LESSON: A companion page must establish the exact course and applicable 2027 commencement before a term calendar can supply a date.
 
 Finished: 28 Dec 2026, 22:01:18 AEDT
+
+STARTED 28 Dec 2026, 22:22:35 AEDT · restart · Read current bulk start assignments and verify the live read route.
