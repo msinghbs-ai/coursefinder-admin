@@ -2935,3 +2935,5 @@ BLOCKER · Edith Cowan University · Global · 53 strict gap · no-route/layer4 
 Sheet: Edith Cowan entry 2027 L1018:L1020; Field Configuration AU53 G36; Edith Cowan 2027 J6: append notes only, readback values/formats and notes verified. Exact course rows retained. Next: UniSQ; ECU reopen only on changed route/source. No new credit or reader/admit request.
 
 CLOSED 28 Dec 2026, 17:55:53 AEDT · Edith Cowan University · academic entry India/Nepal/Global · gain 0 · blockers 3 scope groups (170/170/53; overlapping); current course reasons 510/510 · no qualifying current guide; prior selector failure; B6/354/355. Next UniSQ.
+
+CLAIM 28 Dec 2026, 17:56:07 AEDT · University of Southern Queensland · 551383f9-7732-4588-a843-dd2b97c13f6f · academic entry India/Nepal/Global · S3-FieldConfig-AE
