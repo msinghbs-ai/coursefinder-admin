@@ -6047,3 +6047,5 @@ LESSON: Use the signed audience wording and the actual owner of a date. A domest
 Finished: 29 Dec 2026, 04:06:21 AEDT
 
 STARTED 29 Dec 2026, 04:29:39 AEDT · restart · Check current COORD-S1 orders and the first eligible field configuration.
+
+29 Dec 2026, 04:36:23 AEDT · BLOCKER · S3-FieldConfig · UTS intakes · the approved provider wording test would refuse four otherwise passing retained dates (084099M ×2, 106139M, 118359M). Existing gate tested across 420 dated rows: 92 → 88 pass, 8 changed reasons; sample DOMESTIC matches 0 → 6/12 with zero of six positive signed controls matched. Transaction rolled back before commit; no active value after rollback; 420 dated rows tested and no catalogue changes. Source excerpts 94827fc1 and 7cb21924 show the existing captures carry the domestic wording. COORD-S1: independently confirm these three courses' audience scope; narrower exclusion phrase needs its own proof. 084259M's two approved dates remain active.
