@@ -3037,3 +3037,5 @@ NEXT: English — obtain COORD disposition of four RMIT conflicts, twelve indepe
 RESTART LINE: Adelaide CLOSED (last claimed university; 25 current reasoned gaps and 3 new MPhil HOLD) | English | OFF/no new draft | existing signed job 6e85b1f8 203/203; reconciliation 5db084ba; no open claim | B6/Gate C, COORD RMIT order conflict, 12 pending PASS, 9 new leads | rerun both SQLs, read fresh mailboxes and sheet, follow lane order and signed new cohorts; no replay.
 LESSON: Separate withdrawal and lifecycle receipts from fresh English proof; fee-table own-code confirms offering, not English score. Conflicting orders require COORD disposition before any replay or restore. Sheet native cell/format/notes/neighbor readback verified; not rendered visually.
 Finished: 28 Dec 2026, 14:11:57 AEDT
+
+STARTED 28 Dec 2026, 14:54:01 AEDT · restart · English lane: fresh restart checkpoint, live reader/coverage, latest independent evidence and COORD disposition; English only.
