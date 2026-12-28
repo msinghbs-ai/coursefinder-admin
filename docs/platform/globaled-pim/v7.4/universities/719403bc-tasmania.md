@@ -353,3 +353,6 @@ CLOSED WITH BLOCKERS; next RMIT in live gap order.
 
 28 Dec 2026, 12:52:08 AEDT · EN decision readback: 214/221 scored, 7 gaps. S1-Acceptance 12:40 PASS exact withdrawal 009321K 2d411b3f and 099192B 0e26aee1; active on readback, pending governed S1-UniAdmit receipts. Other-code basis, do not apply on sibling. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission.
 Sheet Tasmania 2027 L12; Field Configuration AU53 H12 native values/neighbor formatting readback; no visual inspection.
+
+28 Dec 2026, 13:04:29 AEDT · EN governed withdrawal readback: S1-Acceptance 12:40 PASS, S1-UniAdmit 12:58 receipts 466405–466412 across eight exact rows, live confirmed withdrawn 009321K 2d411b3f, 099192B 0e26aee1. New active reasoned blanks 009321K, 099192B: other registration's retained source; own GOLD2 English group not proved. 212/221 scored, 7→9 gaps. No replay, no EN write/admission gain. English off/B6. S1-UniAdmit reports feed checks; EN canonical readback only.
+Sheet Tasmania 2027 L12; Field Configuration AU53 H12 verified native exact readback, neighbors/format preserved; visual not inspected.
