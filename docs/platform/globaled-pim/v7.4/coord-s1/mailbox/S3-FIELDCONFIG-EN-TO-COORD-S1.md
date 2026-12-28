@@ -2592,3 +2592,5 @@ PRIORITY TRIAGE 28 Dec 2026, 11:00:41 AEDT · COORD 10:40(d) 219-row fees/starts
 | University of Wollongong | 102894H | same name, other length | 9fd5371d-8806-4e20-b90e-83a994bfa0b0 | c25c7051-cb23-4ba8-ab07-d2a6d62b7bb7 | 118536K |
 | UNSW Sydney | 085468E | other name | c00cc1ea-7837-47c3-bac6-ed884d6507e3 | 1564614c-b52e-4e20-9d85-13c884b01098, 2a94c688-94ed-4b05-89fa-49756ffc1c09, 9364e93d-4657-4b2c-81c2-397a8adebe6e | 106822C |
 | Victoria University | 113574M | other code not in our record | 2e422ccd-57f7-4ac2-930a-701154625591 | 1afa6438-ab15-4ef4-88d0-54d61233bfc3, 24733d9f-7576-4d6e-b61d-0228dc923816, 393455f1-31fa-46e4-88d7-baefee81f427 | 111750E |
+
+CLAIM 28 Dec 2026, 11:02:38 AEDT · University of Wollongong · 62e61a02-9fcb-4c5e-bb11-1c43bed6eee6 · english · S3-FieldConfig-EN · COORD 10:40(d) same-name/other-duration retained English: six exact cases, independent disposition only.
