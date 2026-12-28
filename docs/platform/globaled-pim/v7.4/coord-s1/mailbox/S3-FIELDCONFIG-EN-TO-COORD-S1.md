@@ -3170,3 +3170,5 @@ All 41 exact registrations read live: 35 have an active scored English test, six
 - Live admit_now_enqueue_v1 still rejects english; no new L5, no safe qualified C6 change, 0 admission gain. Six Monash English proposals referred per COORD 15:25 (await independent PASS, no replay). 11 governed English receipts 466761–466771 verified separately in canonical tables, 10 active blanks + one suspended old course; no new live write by EN.
 
 CLOSED 28 Dec 2026, 16:00:48 AEDT · Charles Sturt University · English · priority test scope reason-recorded (477e4bcbd97dea5d1cd81640e9d2191a7988807b); no new reader/draft/switch/admission. Next CLAIM Federation 117557B, pre-existing proof readback.
+
+CLOSED 28 Dec 2026, 16:00:53 AEDT · Federation University Australia · English · priority test scope reason-recorded (49e552b6a52e8d24a080f8ad061e7180cf2198b0); no new reader/draft/switch/admission. Next CLAIM Victoria University 0101340, shared course scope.
