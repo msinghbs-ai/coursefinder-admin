@@ -881,3 +881,17 @@ Sheet Macquarie 2027 L12; Field Configuration AU53 H10 native readback, neighbor
 
 28 Dec 2026, 12:53:31 AEDT · EN lifecycle reconciliation: 221/305 scored, 84 gaps unchanged (222/306 before). COORD 12:30 receipts 466190–466202: old 054336G suspended (not archived), replacement 118457J active; both have active overall row. No new gap, no EN mutation. English off/B6; existing reason ledger preserved. No new capture, read job, draft, switch or admission; no independent consumer re-test.
 Sheet Macquarie 2027 L12; Field Configuration AU53 H10 native values/neighbor formatting readback; no visual inspection.
+
+### FC-181 · 28 Dec 2026, 13:30:27 AEDT · golden fees and 108995K exact guide conflict
+
+COORD-S1 13:30 §4. Live Macquarie fees mapping v31 has five current fee specimens, two held. Current signed fields job `1b3a2f71-d805-41e8-a16a-9ce25c4fe30b` reproduced the original fee on all five pins, with matching hashes and international views. All ten more recent same-address copies returned no international view or fee. Current signed job `820b1a80-26d5-42a5-99f2-c41b67c1bba4` matched all 16 hashes, including 2027 Onshore International Student Guide `1eedb952`. Its exact rows differ on all five.
+
+| CRICOS | Golden specimen | Original page evidence | Page amount | Guide amount | Live specimen |
+| --- | --- | --- | ---: | ---: | --- |
+| 118457J | 31065c08 | f74e84f1 | A$45,900 | A$43,700 | Held |
+| 099507K | 3f166c9b | fdde8e12 | A$43,300 | A$41,200 | Held |
+| 118458H | 927801a3 | f468804d | A$41,300 | A$39,300 | Unheld |
+| 001396M | a6da6e4e | f60a474e | A$53,600 | A$51,000 | Unheld |
+| 083790M | c6e9309f | f7dccd52 | A$48,900 | A$46,300 | Unheld |
+
+108995K is a separate registration from the A$48,900 golden specimen 083790M. Its retained A$48,900 fee row `dd7db97f` uses `b4271f19`, and current signed `436bc969-a083-410f-812d-36d4b4309112` prints **120162F**, not 108995K. The guide's exact 108995K row prints A$46,300. Send to S1-Acceptance for source reconciliation before any specimen refresh, correction or withdrawal. All fee and specimen states remain as found. No capture, Firecrawl or AI. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743112&range=A604%3AL610).
