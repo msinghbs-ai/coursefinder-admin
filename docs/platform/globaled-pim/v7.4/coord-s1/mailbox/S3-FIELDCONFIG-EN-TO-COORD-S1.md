@@ -2705,3 +2705,5 @@ CLOSED 28 Dec 2026, 12:52:22 AEDT · Tasmania · English · gain 0 · 28 Dec 202
 CLAIM 28 Dec 2026, 12:52:25 AEDT · Curtin · 982fb12f-41ed-4358-9d1b-d7422b3089dd · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
 
 CLOSED 28 Dec 2026, 12:52:39 AEDT · Curtin · English · gain 0 · 28 Dec 2026, 12:52:25 AEDT · EN decision readback: 360/366 scored, 6 gaps. S1-Acceptance 12:40 PASS 023967K 791b3d83 exact withdrawal (112416M domestic source). Row still active, S1-UniAdmit owns governed receipt, no EN mutation. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission. · Curtin 2027 L12; Field Configuration AU53 H16 native readback; record 40b59a47.
+
+CLAIM 28 Dec 2026, 12:52:42 AEDT · Victoria University Sydney/Brisbane · 0f5373c8-d724-4303-9267-739530a5ce53 · english · S3-FieldConfig-EN · independent 12:40 disposition and lifecycle reconciliation only.
