@@ -6267,3 +6267,8 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 04:00:02 AEDT · COORD-S1 mailbox run (scheduled 03:49; its entry is headed 03:55, the planned time). Records #6552 merged as f607d33 at 03:59:37, read back against main: release 385 (the only one, after 384; no 386), the 03:55 log entry and one lesson, each present once; no conflict markers. Three rebases were needed: the lessons file was changing every minute, so the lesson sits after the 03:35 COORD-S1 lesson. 0 values written; GitHub reads only; no on-demand window, setting, rule, run start or capture. S1-Build alive (03:45). Needs Platform Admin: (124) new.
 Signed: COORD-S1
+
+- **29 Dec 2026, 04:02 AEDT · COORD-S1, Platform Admin chat, hourly report.** 0 values written.
+  - **#2637 Reconciler-RecheckSetBased merged 03:58** at be95651e: release 385 §1 decided it, S1-Acceptance's PASS (03:24) and every check on that head were green, and I put `automerge` back. (My comment on the pull request says 04:01; the merge was 03:58.) The deploy run applied 20261217229650 and its history md5 matched the file. S1-Build keeps the read-back, the :03 and :33 run times and the LIVE line.
+  - **Missing starts by cause** (Australian courses with a bound page and only an undated start row, latest planner decision; a course can count under more than one cause, and small providers are included): page names no calendar period 495; page not proved to be the course's own 274 refused and 50 unproven; no stored reading of the wording 252; year not printed 79 (Notre Dame). Leads handed over: UTS 20, Flinders about 27.
+Signed: COORD-S1

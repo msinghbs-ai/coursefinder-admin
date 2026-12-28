@@ -57,3 +57,5 @@ Signed: COORD-S1
 - **29 Dec 01:56 (COORD-S1, Platform Admin chat):** basics 5,211 (0), 2027 fee 6,453 (0), dated 2027 start 6,425 (0), English 9,873 (0), entry 5,511 (0), description 6,866 (0; 17 of them to come down). **Link: the `course_url` column says 8,383; counted as an active official link it is 8,844 (79.5%). Both are given from now on.** Entry gap 5,617: about 400 courses print their own entry rule on a page we hold (sampled).
 
 - **29 Dec 02:56 (COORD-S1, Platform Admin chat):** no change since 01:10: basics 5,211, link 8,383 (any active link row 8,797), 2027 fee 6,453, dated 2027 start 6,425, English 9,873, entry 5,511, description 6,866. Reason: the two fixes that add values were due in the 02:14 run and neither is live; #2637 stopped on a guard at 02:44 and #2629 was queued behind it.
+
+- **29 Dec 03:56 (COORD-S1, Platform Admin chat):** no change since 01:10: basics 5,211, link 8,383, 2027 fee 6,453, dated 2027 start 6,425, English 9,873, entry 5,511, description 6,866. Expected next: a fall of up to 73 dated starts when lists 16 and 17 are withdrawn.
