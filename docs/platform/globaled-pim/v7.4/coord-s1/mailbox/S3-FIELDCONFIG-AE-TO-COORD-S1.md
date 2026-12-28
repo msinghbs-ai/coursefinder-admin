@@ -2786,3 +2786,6 @@ LESSON: 28 Dec 2026, 11:57:30 AEDT · Adelaide academic_entry — an apparent In
 Finished: 28 Dec 2026, 11:59:24 AEDT
 
 STARTED 28 Dec 2026, 12:47:21 AEDT · restart · re-read current mandates, coordinator decisions and academic entry gap/reader evidence; resume exact lane claim
+
+CLOSED 28 Dec 2026, 12:49:21 AEDT · Adelaide University | academic_entry · COORD-S1 12:05 §5 accepted #6312 (merged); 272 broad/273 strict gaps reasoned, no switch/admission.
+CLAIM 28 Dec 2026, 12:49:21 AEDT · Swinburne University of Technology (349da14b-66b1-4c57-9dfd-6f9c36412432) | academic_entry India/Nepal/global · fresh FIELD-COVERAGE-ALL 205/396 broad gaps; next ranked after closed six; changed evidence/decisions only.
