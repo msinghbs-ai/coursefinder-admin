@@ -362,3 +362,17 @@ Two first-party historical records clarify scope. The 2024 international guide l
 COORD-S1 independent review pending. Specimen 479ca8d6 and draft v34 stay held. There are 192 active courses, with 62 fee gaps, 21 link gaps and 39 intake gaps before and after. Eight stored reads, no captures or AI, estimated US$0.004 reader compute. No activation, withdrawal, admission or receipts.
 
 28 Dec 2026, 17:56:30 AEDT · EN exact receipt reconciliation: 184/189 scored, 5 gaps.  Old registrations suspended not archived: 001572M→079364G (468740; 1 old scored rows); 050228K→116844C (468745; 1 old scored rows); 083416M→108256A (468747; 0 old scored rows). No value transfer.  Existing reason ledger preserved; no English switch/admission/gain. EN-RECEIPT-RECONCILIATION-1405.md 1ca42db5. Canonical checked; consumer feed not independently retested.
+
+### 29 Dec 2026, 05:01:58 AEDT · English exact gap delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 05:01:58 AEDT · EN Murdoch 184/189 scored, five exact gaps unchanged. Zero fresh signed exact gap results since 28 Dec17:56. 106087G b3df734d and 121019E 3c8e6e36 own codes, 45b8c0f9 raw IELTS null; old central M1325 and C1176/M1400 standalone thresholds not combined programmes. 003042K/003044G shared inbound registration proof absent, latter repository article a918cef8; 111334K generic veterinary page 5141afcc. No score copying after earlier lifecycle decisions. B6 OFF; no new read/capture/replay/activation/admission. Lesson: standalone postgraduate threshold cannot be inherited by a combined degree just because its name contains that award.
+
+| CRICOS | Course UUID | selected evidence / signed fields job | Reason (COORD/UniScout and B6 S1-Build) |
+|---|---|---|---|
+| 003042K | 69f7aa74-53ab-42a1-a848-83014974c034 | unbound / none | Unbound inbound mobility; distinct registration and entry proof missing. |
+| 003044G | 48d4e57c-da22-4f57-b1f1-2a9b117bdf3d | a918cef8-fa96-4a5c-ae8c-96221c271c33 / ff258d14-7480-497d-86d2-54bd754737d7 | Research article not own inbound code or clause. |
+| 106087G | 0b762007-f262-4f63-bd59-a64c0fa2ad16 | b3df734d-8d91-423e-ac8d-38a3ba9c1cbe / 45b8c0f9-3ae1-4237-84fe-32c9f1437ffa | Own B1400 combined, no IELTS; standalone M1325 not applicable by inference. |
+| 111334K | 6ee9fbe7-e49b-4fa2-bbb2-2572687de70b | 5141afcc-a693-442c-ba65-b9b71a5afb48 / badf3c89-2dc1-4304-860a-d63937f5e869 | Generic veterinary area not own Clinical Year, no code or score. |
+| 121019E | 503b8773-b56d-49ed-bcd5-052b885fec74 | 3c8e6e36-7c86-4227-a060-1df8de0a0482 / 45b8c0f9-3ae1-4237-84fe-32c9f1437ffa | Own B1421 combined, no IELTS; standalone policy not own group. |
+
+No canonical mutations or spend; existing independent qualification boundary maintained.
