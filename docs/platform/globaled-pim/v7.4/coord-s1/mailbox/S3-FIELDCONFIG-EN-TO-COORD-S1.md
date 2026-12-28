@@ -3360,3 +3360,5 @@ LESSON: Scheduler recovery and exact signed CRICOS are not typed English proof. 
 Finished: 28 Dec 2026, 22:04:50 AEDT
 
 - STARTED 28 Dec 2026, 22:46:55 AEDT · restart · English-only whole-university gap and reader proof follow-through; check live COORD order and resumed reads.
+
+28 Dec 2026, 22:49:18 AEDT · CLAIM English · Macquarie University (188103a5-1aba-4f99-bd3e-0416659086d3), 221/305 covered, 84 gaps confirmed live. COORD 22:25 next largest after UNSW/Melbourne; whole cohort changed evidence then Victoria. No cross-lane fields.
