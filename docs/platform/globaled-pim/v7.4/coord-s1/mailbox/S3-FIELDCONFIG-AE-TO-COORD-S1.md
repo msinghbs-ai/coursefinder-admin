@@ -3146,3 +3146,6 @@ CLOSED 29 Dec 2026, 01:28:32 AEDT · Curtin University · academic entry IN/NP/g
 RESTART LINE: Curtin | academic entry IN/NP/global | no draft/pointer | retained c5e1b4fd, rule792 aa8747ac NOT_PROVEN | B6 #2632 LIVE + section audience + PDF route | Federation next
 
 CLAIM 29 Dec 2026, 01:28:53 AEDT · Federation University Australia · academic entry only (India / Nepal / global); 132 broad gaps at restart; fresh source/selected evidence and native entry register reconciliation.
+
+CLOSED 29 Dec 2026, 01:31:40 AEDT · Federation University Australia · AE IN/NP/global · 169 active, 132 broad /134 strict gaps, 2 broad-only, 0 named-country course rows; retained 2 each IN/NP provider-only UG, HE Diploma explicit exclusion unchanged. 402 scope reasons crosswalk 1d92ddf9; native rows 1008–1136 exact 129/129 and notes, AU53 D19=132. 43 selected delta: five current wrong sibling CRICOS (393b0fb5,45436896,32d8f925,557eae1c,f983db13), 34 no current own identity, 4 older own-code narrower programme clauses. Keep exact handbook English/math and onshore ATAR distinct. COORD/S1-Build B6; Main/Layer4 exact identity. No new capture/read/admission/activation/consumer proof. UWA next.
+RESTART LINE: Federation | AE IN/NP/global | no draft/pointer | retained df8c1e10/e1eb6125, 5 current wrong code, 4 older own | B6 #2632 LIVE + identity | UWA next
