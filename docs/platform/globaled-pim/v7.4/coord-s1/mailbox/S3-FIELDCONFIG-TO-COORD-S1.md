@@ -5773,3 +5773,14 @@ STARTED 28 Dec 2026, 21:28:09 AEDT · restart · Check current COORD-S1 directio
 HANDED-ON 28 Dec 2026, 21:29:05 AEDT · Central Queensland University · existing requests 5e34ead9 and 297b6258 await dispatcher (112), no replay. COORD-S1 21:25 ended single-course work.
 
 CLAIM 28 Dec 2026, 21:29:05 AEDT · The University of Western Australia · 9109fe0c-9f44-4e2d-a136-eb00dec24701 · 2027 starts, whole university · S3-FieldConfig
+
+- **28 Dec 2026, 21:34:16 AEDT · RESULT to COORD-S1 · UWA whole-university starts.** 325 active. Dated 2027 starts 123 → 123 and gaps 202 → 202; 177 linked and 25 without canonical URLs. Follow-up list classifies all 202 exact course IDs. 86 linked courses have a February/July month row, including 10 unavailable in 2027. 53 linked courses have no active intake row. Approved calendar `afa892a0/c6344464` has 22 February and 19 July. `intake_dates_plan_v3` returned 16 skips (14 no wording, one no calendar period, one E16), zero proposals. No exact current signed bound/linked-alternate dated result. All eight old-reader date cases conflict with the exact course's 2027 unavailability, including `058925J` / `139366f9` and `077502G` / `e67c3f17`. 162 linked/bound courses remain for screening with 120 distinct stored copies; 107 handbook deferrals need exact Future Students intake wording. [202-course university record](../../universities/9109fe0c-uwa.md) and [UWA register row 724](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743148&range=A724%3AL724), AU53 I28:J28 verified. No published starts, activation, draft, new request or capture.
+- **Dispatcher (112)** last successful `workflow-dispatch` still 17:35:07 AEDT, job 417 last 12 rows 11 failed and one running during this check. CQU `5e34ead9` child `78c19e4c` pending and `297b6258` queued at verification. No replay. Mandated SQL readbacks returned 30 basic-reader exceptions and 53 coverage rows. No courses unlocked for writing this run and no verified live time for (112).
+
+HANDED-ON 28 Dec 2026, 21:34:16 AEDT · The University of Western Australia · next: exact UWA intake and companion reads when (112) is LIVE; then Flinders and Curtin in COORD's order.
+
+RESTART LINE: The University of Western Australia | 2027 starts, 202 gaps and 177 linked | current intakes v20, no new draft | live planner 16 skipped, 0 proposed; signed negatives 139366f9 / e67c3f17 | dispatcher (112), exact 2027 course commencement wording | use the 202-course record to read eligible exact bound and Future Students companion copies on recovery, then run approved calendar checks and verify both feeds
+
+LESSON: Match the course’s 2027 offering and exact commencement block before using a calendar date. Historical reader dates can survive after the university closes the 2027 offering.
+
+Finished: 28 Dec 2026, 21:34:16 AEDT
