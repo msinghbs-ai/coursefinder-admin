@@ -311,3 +311,25 @@ Golden specimen `479ca8d6-5489-49a7-901f-eebc4d3a09b4` remains held on `f23671a9
 28 Dec 2026, 17:25:55 AEDT · Murdoch AE (India / Nepal / Global separate): official regional/2027 guide search found 2024 international guide p35 with historical India minimum (including a state-board exclusion), not 2027 proof; 2026–27 undergraduate guide India occurs as exchange destination and Nepal absent; 2027 pathways guide is domestic-scope and higher-course exceptions remain. Current entry overview explicitly points to individual discipline requirements. No eligible original to capture; no replay of failed selector captures. Live matrix 0; trial 5bd06101 (not approved), source 232fc7e5 / 5305f165 (English-MOI, not academic); 192 active / 64 broad gaps / 91 strict international/all gaps, all 273 exact course-scope reasons verified in existing entry ledger. India and Nepal no current teaching-course selected-table signed proof; global no rule covering exact levels/overrides. B6/354 held. Zero capture, reader test, admission or switch-on; preserve all existing values. Reopen upon current international original or signed selected-country copy plus typed gate.
 
 BLOCKER · Murdoch University · academic entry IN/NP/global · 91 strict course gaps · engine/no-route · 5305f165 / 232fc7e5, prior signed selected payloads AE-86 · COORD → S1-Build · retry only after current own-site country-specific original or signed selector evidence and typed B6. Sheet L1322/G32/L356 notes verified. Operational closure with documented reasons, no technical switch-on.
+
+### FC-191 · 28 Dec 2026, 17:31:41 AEDT · Murdoch first-year basis (release 358 §3)
+
+Root cause: the existing proof wraps each period pattern in PostgreSQL word boundaries. The v34 draft pattern included the closing parenthesis, so the end-of-word check failed after punctuation. Replace the period label in an isolated copy of v34 with `first_year=first[[:space:]]+year[[:space:]]+fee[[:space:]]+\(international(?=\))`. The lookahead still requires the closing parenthesis. The equivalent PostgreSQL read-only check on seven signed fee quotes moved from 0/7 to 7/7. Domestic wording, an extended audience word, and a missing closing parenthesis all fail.
+
+Signed current build `ab625ae58695`, job `cd224d6d-9c29-4665-947a-774ff9eab441`: 8/8 exact hashes, 0 failed. All seven fee rows now pass `basis_proved`, with original amounts, audience and 2027 preserved. Five positives as in v34; 103445C stays empty; the conflict page prints 057228J only, outside the 096792B scope; 0101258 remains A$39,600 first-year in the candidate and every intake result is unchanged. The platform confirms the effective build, distinct from the older request label on job `831f278e`.
+
+The seven matching live 2027 amounts have stored basis `indicative_annual`; each cited signed source prints the first-year label. Website v3 and Zoho v3 independently confirm the current label on 103899F and 0101258. Independent basis review only, with all live rows retained:
+
+| CRICOS | Current fee row | Cited copy / signed text |
+|---|---|---|
+| 002985D | `00b1bcd9-c75c-4ac0-b152-1f0b82104469` | `1d711697` / `789b63a8` |
+| 0101258 | `128a1b75-5aa0-4003-8ea5-24c56788fed7` | `f4c4d37a` / `46081d2b` |
+| 0101800 | `37075cee-6c2a-4482-98be-8f5be2638b25` | `417117e4` / `46081d2b` |
+| 057228J | `15beef53-3644-4475-8898-cb216ff0c096` | `4e0003a7` / `789b63a8` |
+| 084943B | `360d75b6-6bc1-4d11-9a42-212bbffa5945` | `26914b04` / `46081d2b` |
+| 102593K | `9a42af52-2b84-4e92-a252-9509fe1398ea` | `5e5312d5` / `46081d2b` |
+| 103899F | `b29ea74d-6219-4ffe-a2c6-cd1b41ea5e25` | `f23671a9` / `789b63a8` |
+
+Handoff on release 358 §3. Existing v34 and golden specimen `479ca8d6` stay held under the 17:35 COORD-S1 notice. No saved successor, fee change, specimen refresh, switch-on or admission. 192 active, 62 fee gaps, 21 official link gaps, 39 dated-start gaps. Eight stored reads, no capture/Firecrawl/AI, US$0.004 estimated reader compute. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743156&range=A358%3AL358).
+
+Lesson: Check where the proof engine puts its word boundary. A label ending in punctuation can fail an otherwise exact match, and a matching amount still needs the printed fee basis.
