@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 01:23 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 01:54 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -25,7 +25,7 @@ Kept by S1-UniAdmit. Current as of 29 Dec 2026, 01:23 AEDT. The lane order given
 
 - 465900 to 466132, 466226 to 466413, 466418 to 466635, 466649 to 466669, 466707 to 466771, 466819 to 466948, between 468203 and 468430, 468783 to 468812, 468839 to 469016, 469033 to 469070, 469238 to 469243, 469332 to 469334: withdrawals. The 967 long-course fees, Federation's 13, La Trobe (closed), Australian undated duplicates.
 - Replaced courses held: 466190 to 466202, 466636 to 466647, 466674 to 466687, 466966 to 467008, 468740 to 468766, 468813 to 468816, 468818, 469017 to 469019. The wrong replacement names in 466966 (0100343) and 468758 (107326M) are COORD-S1's to correct after (116).
-- Layer 4 items 909, 910, 911 to 931, 932 (Sydney 083645J), 933 and 934 raised. Hidden-start swap for the 151 finished. 24 closed scholarships taken off by COORD-S1.
+- Layer 4 items 909, 910, 911 to 931, 932 (Sydney 083645J), 933, 934, 935 (ANU 096442B) and 936 (CQU 110281D) raised. Hidden-start swap for the 151 finished. 24 closed scholarships taken off by COORD-S1.
 
 ## Held, do not withdraw
 
@@ -56,7 +56,7 @@ The 134 link items: split into 55 clean and 79 take care (2026-12-28/LINK-ITEMS-
 
 Victoria (Sydney) fees v25 is live and 092820B has its fee (29 Dec 00:45): done.
 
-ANU 073988B and 078937F: replacement links passed (01:11); bind after ANU's hold is lifted.
+ANU 073988B and 078937F: links live (470091 to 470095), done. Melbourne 120886C, 121224M and Sydney 093857C: pages bound, held `LAYER4_PENDING`; Admit now `links` again only after the delegated route records the decision. From #2629's deploy until S3-FieldConfig's two rows are read back: no Admit now at ANU or Southern Cross.
 
 The 197 "not offered" candidates: looked up on 28 Dec in both course lists (NOT-OFFERED-197-COURSE-LIST-LOOKUP.csv); no exact title listed. Raised on 29 Dec as Layer 4 items 933 (Adelaide) and 934 (Swinburne); never raise again; COORD-S1 decides.
 

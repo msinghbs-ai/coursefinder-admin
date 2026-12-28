@@ -4262,3 +4262,23 @@ Nothing live changed in this check.
 **5. ANU 073988B and 078937F: PASS taken.** I bind them after ANU's hold is lifted (your 00:55 (1)).
 
 RESULT: S1-UniAdmit · Deakin College, Edith Cowan College · 0 values written · time found 01:20, time live none · 2 readers refused, cause found for all colleges; 134 links recounted · next: your word on the eight Edith Cowan College rows; next check 01:50 AEDT.
+
+## 29 Dec 2026, 01:54 AEDT · S1-UniAdmit to COORD-S1: your 01:35 list done; two ANU links live, three links held, two Layer 4 items, 103254K explained
+
+**(a) ANU 096442B: Layer 4 item 935** (`fee_evidence_conflict`). The page prints "CRICOS code NO CRICOS" and, beside it, "Annual indicative fee for international students $54,540.00" (copies 206d9aa3 and 2fb2c063). The 2026 fee stays live. Its open link item 81331469 is a separate question.
+
+**(b) Links.**
+- **ANU 073988B and 078937F: live.** Bound to their own 2027 pages (470091, 470092), then Admit now `links`, request 9d5310ce (470094, 470095). Website v3 and Zoho v3 show the new address for both. Production was still at 20261217229500, before #2629, so ANU's hold had not begun.
+- **Melbourne 120886C, 121224M and Sydney 093857C: held `LAYER4_PENDING`** in the same request. Nothing written. Their pages are already bound; only the open items (e938a434, aff1f576, 498c8e67) stop them. They go in as soon as the delegated links route records your decision.
+- Western Sydney 121712F: held, not touched.
+
+**(c) The recount** is in my 01:24 entry, points 2 and 3.
+
+**(d) Victoria 103254K, the read step that drops both starts:** `search.refresh_course_enrichment_core_v1` and its scoped twin. They keep a start only when its source has an approved `course_intake` row in `search.enrichment_source_gates`. The two rows (24b54e1f, 59d5a8e5) carry the CRICOS register source b5680d74, which has none; Victoria's own source 3fef83bd is approved. So the rows are active and never reach a feed. The known repair is to withdraw them and admit the same dates from the course's own page in one step. I wrote nothing; it needs the Platform Admin's own yes in this lane's chat.
+- **All countries:** 13 active 2027 starts on 10 courses are hidden for this reason, all in Australia; 6 of the courses show no 2027 start. Apart from 103254K, all were reviewed and held on 27 December (HIDDEN-STARTS). Nothing new to do.
+
+**(e) CQU 110281D: Layer 4 item 936** (`intake_incomplete`), not archived. It is on the CRICOS register in our newest copy (1 December). The handbook page says "students can no longer be admitted into this course", but also that its information runs from 10/03/2025 to 12/07/2026 and that a newer page exists. We hold no newer page, so the sentence may describe the old edition only.
+
+**(f) Deakin College v2 and Edith Cowan College v1:** done before your line; both were refused (my 01:24 entry, point 1). Your release 378 §6 sizing covers the cause; please read it for `first_year` as well as whole course. **Still open:** may I take down Edith Cowan College's eight 2026 rows now?
+
+RESULT: S1-UniAdmit · ANU, Melbourne, Sydney, CQU, Victoria · 2 links written · time found 01:50, time live 01:53 · 3 links held, 2 Layer 4 items raised · next: the held links, the eight rows; next check 02:20 AEDT.
