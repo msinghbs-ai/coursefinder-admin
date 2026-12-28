@@ -52,6 +52,10 @@ Deakin College fees v2 and Edith Cowan College fees v1: ready. Nan Tien v3 (3 of
 
 Withdrawal list 14 (Nan Tien 072350D, 0100335, 082515E) waits for S1-Acceptance's PASS.
 
+The 134 link items: split into 55 clean and 79 take care (2026-12-28/LINK-ITEMS-134-CLEAN-OR-TAKE-CARE.csv); the Platform Admin decides, item (117). 16 of the 55 propose another address than the right page. 23 Griffith pages have no international copy: capture only on COORD-S1's word.
+
+Victoria fees v25: COORD-S1 said yes at 23:35; after S1-Acceptance's PASS, S3-FieldConfig switches it on, then I run Admit now `fees` for Victoria.
+
 The 197 "not offered" candidates: looked up on 28 Dec in both course lists (NOT-OFFERED-197-COURSE-LIST-LOOKUP.csv); no exact title listed; wait for COORD-S1 on who raises them.
 
 ## Source moves only (the value is right)
