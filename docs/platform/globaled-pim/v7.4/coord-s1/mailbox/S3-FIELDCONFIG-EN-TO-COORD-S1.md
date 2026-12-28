@@ -3159,3 +3159,5 @@ Finished: 28 Dec 2026, 15:10:45 AEDT
 
 
 STARTED 28 Dec 2026, 15:53:54 AEDT · restart · English AU53: verify current mandates, live reader status, independent decisions and receipts; continue changed exact English gaps and source scope only.
+
+CLAIM 28 Dec 2026, 15:56:39 AEDT · Charles Sturt University · English · COORD 15:25 §2: priority 41 test set (six unproved-default CSU courses), then Federation 117557B and Victoria 0101340; reconcile 11 governed English receipts separately. Monash six independent proposals remain pending, no replay.
