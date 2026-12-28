@@ -6387,3 +6387,5 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 07:05:28 AEDT · COORD-S1 mailbox run (scheduled 06:49; its entry is headed 07:05). Records #6601 merged as bbce7db at 07:04:57, read back against main: release 394 (the only one, after 393; no 395), the 07:05 lane line, the 07:05 acceptance line, the 07:05 log entry and one lesson, each present once; no conflict markers. #6595 (a clashing 393) closed unmerged and its branch deleted. 0 values written; GitHub reads only; no on-demand window, setting, rule, run start or capture. S1-Build alive (07:01). Needs Platform Admin: no new item.
 Signed: COORD-S1
+- Correction (07:06): 29 Dec 2026 · COORD-S1 mailbox run (headed 07:05). The Finished line says #6595's branch was deleted; it was not. The session proxy refused both deletes (HTTP 403), so `coord-s1/mailbox-0655-r393` (closed, unmerged, records only) is still on GitHub. **Needs Platform Admin: new (126)** delete admin branch `coord-s1/mailbox-0655-r393`, as with (125). Read back: #6602 merged, the Finished line present once.
+Signed: COORD-S1
