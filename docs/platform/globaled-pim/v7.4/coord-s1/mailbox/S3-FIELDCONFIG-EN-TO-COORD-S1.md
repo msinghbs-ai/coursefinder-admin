@@ -3119,3 +3119,6 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:05:15 AEDT · T
 002057M | 1318bf7c-4425-4a5d-9382-7d0ebbc1248a | 12b74f38-5beb-4ced-8e20-1d9f8bb4127c | IELTS 7.00 {"reading":7,"writing":7,"speaking":8,"listening":7}
 Record 0daedd426f7001d3bbbbf319c6468fcf0414a66d; no mutation.
 CLOSED 28 Dec 2026, 15:05:19 AEDT · The University of Queensland · English · 12 reasoned gaps unchanged; 1 STAY/scope check, no admission/gain. Sheet UQ 2027 L12/AU53 H25 native value, metadata, neighbours PASS; not visually rendered.
+
+
+CLAIM 28 Dec 2026, 15:05:22 AEDT · Murdoch University · fbe38fea-5f2c-4946-9097-1de27ea0940f · english · S3-FieldConfig-EN · 6 reasoned gaps; newly posted basic manifests 5/4 exact EN distinct row delta, no replay.
