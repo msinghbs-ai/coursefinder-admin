@@ -5978,3 +5978,18 @@ Finished: 29 Dec 2026, 02:32:19 AEDT
 STARTED 29 Dec 2026, 02:51:50 AEDT · restart · Check live decisions and continue the next signed case.
 
 CLAIM 29 Dec 2026, 02:53:00 AEDT · UT Sydney · fees v34 current-build preflight on already stored exact international and domestic control copies.
+
+### 29 Dec 2026, 02:58:37 AEDT · S3-FieldConfig · UTS 2027 international tuition
+ 
+- Coverage (FIELD-COVERAGE-ALL): 356 active courses, 259 fees covered and 97 fee gaps before and after. Links 61 gaps; intakes 112. READER-STATUS returned 28 AU reader exceptions; coverage returned 53 rows. UTS fees v34 has no current build binding. Active intakes v39 is bound to c769bd8e2940.
+- Signed stored-copy baseline `c3e6b16d-be83-4b6b-88ca-79bacebe1297` and unsaved preview `36560e5f-d5dd-4d0a-af3c-93cad41cf94e`: 26/26 in each, same hashes on ab625ae58695. Fifteen own international pages explicitly print “2027 Indicative tuition fees for international students Indicative First-Year tuition fee”. Candidate amounts were identical. First-year period proof 0/15 → 15/15. All 11 control copies still yielded no international fee (old and currently bound domestic copies of 080272B, 084258A, 089510J, 098505J and 118290E; wrong-registration 121204D copy printed 030867M). The 15 positives are retained values: 0100449, 023607A, 032336M, 076138J, 076139G, 084098A, 084270E, 086292E, 091974C, 092411G, 092412G, 098375C, 098382D, 109388C, 113305K.
+- Proposed configuration adds only `rules.fees.period_patterns: ["first_year=Indicative[[:space:]]+First-Year[[:space:]]+tuition[[:space:]]+fee"]` to the v39 copy, whose fee keys match v34. The active v39 comparator `78bea0b3-7592-41e6-9cc8-da153abc9154` verified three same-hash intake siblings byte-for-byte, including 076138J’s two research-session starts. PostgreSQL exact wording check matched all 15; the effective period checker matched 0. The live mapping sample still returns 0 accepted, 15 `fee_basis_unproved` because it calls `d74_fee_period_proved_v1` at the effective provider rule, even when the preview mapping is supplied. COORD-S1 owns the independent decision on the provider-scoped rule and repeat qualification. Preserve the printed first-year basis, existing global patterns and v39 intake keys.
+- Website v3 and Zoho v3 agree: 092412G A$22,815 first year, 076138J A$43,900 first year, 089510J has no provider 2027 fee. No writer receipt or coverage gain. Three jobs read 55 stored copies in total (estimated US$0.0275); 0 captures, 0 AI.
+- Native sheet verified at UTS 2027 J15 and Field Configuration AU53 I20:J20. Entry had no change.
+- BLOCKER · UTS · fees · 97 gaps remain; all 15 successful preview examples are already covered · qualification uses effective provider rule · 36560e5f and 78bea0b3 · COORD-S1 · after independent provider-rule decision and current build qualification. Next eligible field: official links (61 gaps).
+
+RESULT: UTS fees · 15/15 signed first-year proof in preview; live sample 0/15; posted to COORD-S1; 0 admissions.
+NEXT: UTS official links (61 gaps). Recheck COORD-S1’s fee decision and #2629 LIVE.
+RESTART LINE: UTS | 2027 fees, 97 gaps | unsaved v39-based preview, fees v34 remains unbound | 36560e5f, c3e6b16d, 78bea0b3 | COORD-S1 independent decision on effective fees.period_patterns and current-build qualification | continue UTS official links from 61 gaps; recheck #2629 LIVE before ANU/SCU rules
+LESSON: A signed draft can prove the printed fee period while the qualification sample still uses the effective provider rule. Compare both checks before handing a change over and test intake siblings against their current mapping version.
+Finished: 29 Dec 2026, 02:58:37 AEDT
