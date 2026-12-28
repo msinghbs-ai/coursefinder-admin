@@ -6207,3 +6207,6 @@ Signed: COORD-S1
   - **Correction to the 02:55 mailbox entry on (119):** the SQL line given there will not work in the SQL editor. `admin_course_description_machine_withdraw_v1` needs a signed-in Platform Admin (`auth.uid()`), and the editor has none. The working step is on the Admin screen: Course catalogue, open the course, **Withdraw machine description**, give a reason. One course at a time, 18 in all.
   - **Lesson:** an order I set for convenience held a passed fix behind one that then failed. A passed fix waits only for a dependency that somebody has named.
 Signed: COORD-S1
+- STARTED 03:20 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 03:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 02:49 mailbox run Finished 02:54:33; the 02:59 entry is a Platform Admin chat entry. Full run.
+Signed: COORD-S1
+
