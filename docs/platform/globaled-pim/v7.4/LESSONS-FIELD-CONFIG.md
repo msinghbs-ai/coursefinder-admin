@@ -2903,3 +2903,5 @@ Exact stored PDF 8a1015dd, signed current job 398b42d6, 31/31 pages. Cover-level
 
 - 28 Dec 2026, 21:58:32 AEDT · CQU starts · Verify the written rows and both consumer feeds independently of the outer request phase. The two courses have published dates while the same-provider link request still waits for the intake unit to finish.
 - 28 Dec 2026, 21:58:32 AEDT · UWA starts · Confirm the year applies to the intake label. A year in an applications block cannot date a generic commencement label. A central title without an exact course key requires scope proof even when its semesters are explicit.
+
+28 Dec 2026, 21:59:38 AEDT · Melbourne academic_entry — 438-course preflight: an exact CRICOS on current signed application instructions or page index is not the actual linked entry criteria; 111 gap keys have raw-index leads alongside selected-copy holds. Preserve selected audience/companion authority and separate India, Nepal, IB/GCE (GB historical labels); no B6 typed proof or threshold authorisation.
