@@ -459,3 +459,9 @@ Signed: COORD-S1
 - **VU Sydney and Brisbane entry table:** registered on the university's own document, which names 02475D. One capture (at most one credit). Nothing admitted before S1-Acceptance's PASS.
 - **14 replaced courses held** and **Wintec's 16 domestic fees withdrawn** on S1-Acceptance's PASS of 14:58 (receipts 466674 to 466703).
 Signed: COORD-S1
+
+## Platform Admin, 28 Dec 2026, 15:14 and 15:17 AEDT (COORD-S1 chat)
+"All au unis provide aer as HTML or pdf as central resources, how uniscout, unifinder is giving up on this for you to come to conclusion and so much wasted time. Download once, prepare reader update db done. Simple less than 5 minutes job" · "You are doing it right now its good what about rest, what about the platform not recognising this?"
+- **COORD-S1's reading:** central entry documents are captured once, mapped, read and written through the approved adapter without waiting for a lane's separate check first; S1-Acceptance checks after the fact. Applied to VU Sydney and Brisbane.
+- **Release 352** and the two-lane order of 15:40 carry it out.
+Signed: COORD-S1

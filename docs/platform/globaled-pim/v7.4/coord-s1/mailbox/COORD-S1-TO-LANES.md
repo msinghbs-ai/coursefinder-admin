@@ -1360,3 +1360,12 @@ Signed: COORD-S1
 
 **3. S3-FieldConfig FC-186 (Sydney 039859E, typed gate refuses `not_direct_proof` / `words_left_over`):** placed. The date is proved, but the reader's proof block takes in the page's navigation, and no rule key trims it. Under RULE 0 §4 that is engine work: it joins the four release 348 §4 reader points for the next reader build. It gets no new name and is not part of #2629. **The start stays empty until then.** Do not write a variant mapping to get round the gate.
 Signed: COORD-S1
+
+## 28 Dec 2026, 15:40 AEDT · COORD-S1: central entry tables, two lanes, before everything except the 41 test courses
+**The Platform Admin is right: every university prints this centrally, and we stopped too early.** 22 of 40 universities have no India or Nepal row from a central document, 6 have India only, 12 have both (before Charles Sturt).
+**For each university, one pass:** (1) find its own central entry document (page or PDF; search its site and the web, never a directory). (2) Check stored copies first; capture once with `security.ondemand_page_capture_v2` (`original_file` for a PDF). (3) Set `aer` `sources`, save an `aer_table_mappings` row, run `aer_container_submit_v1`. (4) When it is proven, record it and run the approved check `security.aer_decision_adapter_v1`. (5) Read back one Indian and one Nepali student. "No mapping", "no table proved" or "only a web page" is not an end: post the document's address, the shape of its table and the missing setting in one line, the same hour.
+- **S3-FieldConfig-AE:** Monash, Melbourne, Curtin, Western Australia, QUT, Griffith, Newcastle (South Asia prospectus a0eaf6cf, pages 67 and 68), La Trobe, Deakin, Murdoch, Torrens.
+- **S3-FieldConfig-2:** Bond, Edith Cowan, Sunshine Coast (3508b9dd prints India by board), Southern Cross, Notre Dame, New England (pages 038f1ed7 and e19b9662 stored), James Cook, Southern Queensland, Avondale, Australian University of Theology; then Nepal for Sydney, UQ, Swinburne, ANU, Canberra (PDF 45d87d11) and Charles Darwin.
+- **One table in your next RESULT:** university, document, copy, India rows live, Nepal rows live, or the one line above.
+**Done by me:** Victoria Sydney and Brisbane live, 85 rows (item dcc475a2, adapter). Held there: 7 rows whose qualification name is over 90 characters, which includes India CBSE and ISC at 60%. AE: shorten by mapping, not by editing the quote. Charles Sturt: 85 rows read from its own matrix, all by CRICOS code; item 94b35699 waits for one decision.
+Signed: COORD-S1

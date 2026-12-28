@@ -1,0 +1,54 @@
+--- a/supabase/functions/coverage-sweep/pdf-grid.ts	2026-12-28 15:17:54.999223841 +1100
++++ b/supabase/functions/coverage-sweep/pdf-grid.ts	2026-12-28 15:19:32.429225440 +1100
+@@ -109,14 +109,17 @@
+   const base = median(over.map((i) => i.y));
+   const rotated = over.length >= 3 && over.filter((i) => Math.abs(i.y - base) <= 0.5).length >= 0.7 * over.length
+                   && over.filter((i) => i.w > 1.5 * median(width)).length >= 0.3 * over.length;
+-  const rot: PdfItem[] = [];
++  const rot: PdfItem[] = [], headItems = new Set<PdfItem>();
+   for (const it of above) {
+     if (it.x + it.w < startX - tol) { labelItems.push(it); continue }
+     if (!over.includes(it)) continue;  // paragraph text (longer than five columns) and title type (taller than one and a half lines) are not headings
+     let k: number;
+     if (rotated) {
+-      if (Math.abs(it.y - base) <= 0.5) { rot.push(it); continue }
++      if (Math.abs(it.y - base) <= 0.5) { rot.push(it); headItems.add(it); continue }
+       // not on the headings' baseline: the wrapped end of a cell in the first row ("105 (27-L/S," over its TOEFL cell) joins that cell; anything else holds
++      // the wrapped end of a rotated heading: it stands on the same line across the page as a heading piece and after its end along the heading
++      const hp = over.find((o) => o !== it && Math.abs(o.y - base) <= 0.5 && Math.abs(o.x - it.x) <= 0.5 && it.y >= o.y + o.w - 0.5 && it.y - (o.y + o.w) <= 2 * H);
++      if (hp) { rot.push({ ...it, x: it.x + 0.01 }); headItems.add(it); continue }
+       const k0 = colOf(it.x, it.w), first = data.reduce((a, b) => (b.y > a.y ? b : a));
+       if (k0 >= 0 && it.y - first.y <= 2.5 * H) { const m = cellOf.get(first)!; m.set(k0, [it, ...(m.get(k0) || [])]); continue }
+       throw Error(`page ${pg.p}: "${it.s.slice(0, 50)}" is above the table but neither a heading nor part of its first row`);
+@@ -134,8 +137,14 @@
+     const xs2 = [...rot].sort((a, b) => a.x - b.x), groups2: PdfItem[][] = [];
+     const split = Math.max(1.4 * H, 0.45 * Math.min(...width));
+     for (const it of xs2) { const g = groups2[groups2.length - 1]; if (g && it.x - g[g.length - 1].x <= split) g.push(it); else groups2.push([it]) }
+-    if (groups2.length !== span.length) throw Error(`page ${pg.p}: ${groups2.length} rotated headings for ${span.length} value columns`);
+-    groups2.forEach((g, i) => byCol[i].push(...g));
++    if (groups2.length === span.length) groups2.forEach((g, i) => byCol[i].push(...g));
++    else {
++      // another count (a label-side heading with no value column, or a heading whose lines stand wider apart): each heading line is in the column whose
++      // left edge it follows (the left edge its values share, up to the next column's); a line left of every value column is a label heading.
++      // A column left without a heading still holds the page (missing, below)
++      const edge = span.map((q) => median(data.flatMap((l) => l.items.filter((it) => isVal(it) && it.x >= q.lo && it.x < q.hi).map((it) => it.x))));
++      for (const it of xs2) { let k = -1; for (let a = 0; a < edge.length; a++) if (it.x >= edge[a]) k = a; if (k < 0) labelItems.push(it); else byCol[k].push(it) }
++    }
+   }
+   const heads = byCol.map((items) => clean((rotated ? [...items].sort((a, b) => a.x - b.x).map((i) => i.s) : lines(items, H).map((l) => l.items.map((i) => i.s).join(" "))).join(" ")));
+   const missing = heads.map((h, i) => h ? -1 : i).filter((i) => i >= 0);
+@@ -169,10 +178,14 @@
+   const dataItems = new Set(data.flatMap((d) => d.items));
+   for (const it of its) {
+     if (dataItems.has(it) || it.x < startX - tol || it.y > top + 2.5 * H || it.y < bottom - 2.5 * H) continue;
++    if (rotated && headItems.has(it)) continue;  // a rotated heading that starts close above the first row is a heading, not part of a cell
+     if (data.some((d) => [...cellOf.get(d)!.values()].some((v) => v.includes(it)))) continue;
+     const near = [...data].sort((a, b) => Math.abs(a.y - it.y) - Math.abs(b.y - it.y));
+     const d1 = Math.abs(near[0].y - it.y), d2 = near[1] ? Math.abs(near[1].y - it.y) : Infinity;
+     if (d1 > 0.75 * gap) continue;  // not part of a row (a footnote or a heading)
++    // a wrapped word equally near two rows, in a column that prints no number in any row (months of intake), cannot move a score: it is left out
++    const kw = colOf(it.x, it.w);
++    if (d2 - d1 < 0.2 * gap && kw >= 0 && !data.some((d) => (cellOf.get(d)!.get(kw) || []).some((v) => /\d/.test(v.s)))) continue;
+     if (d2 - d1 < 0.2 * gap) throw Error(`page ${pg.p}: "${it.s.slice(0, 50)}" is as near one row as the next`);
+     const k = colOf(it.x, it.w);
+     if (k < 0) throw Error(`page ${pg.p}: "${it.s.slice(0, 50)}" lies outside every value column`);
