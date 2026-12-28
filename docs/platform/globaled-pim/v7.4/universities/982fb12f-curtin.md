@@ -861,3 +861,217 @@ Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](.
 ### EN governed 15:21 receipt closure
 28 Dec 2026, 15:59:54 AEDT · EN governed receipt readback: 357/365 → 353/365 scored, 8→12 gaps. 5 exact withdrawn rows: 096304A 466767, 098138E 466768, 029345C 466769 (already suspended, no active gap), 003890C 466770, 103853J 466771. Reason: other registration's retained English source; own applicable requirement unproved. Independent PASS 14:58; COORD 15:15 §3; S1-UniAdmit 15:25 report. Canonical exact verified, consumer report not independently repeated, no EN write/activation/gain, B6 held. Prior reason ledger preserved.
 Exact row/evidence IDs [receipt ledger](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md) 347eed5681019510c3b24437c1b1a703af6de77a.
+
+### 28 Dec 2026, 22:33:58 AEDT · S3-FieldConfig · Curtin whole-university 2027 starts after dispatcher recovery
+
+365 active, 169 with dated starts, 196 gaps. Of these, 120 have official URLs and bound copies. Three exact signed texts print another registration and stayed out. Remaining 117 courses use 115 distinct copies. On active mapping, fields job `ca489188-e92b-48d7-a535-fedc86bf4c4a` completed 115/115, zero failed, all same-hash on confirmed build `ab625ae58695`, all `no_intake_pattern` and no candidate starts. The planner returned no proposed rows. **169 → 169 dated, 196 → 196 gaps.** No intake writes, draft switch, captures or AI. Estimated reader US$0.0575. Prior draft v44 and release 232 §2 Reader-CalendarYearContext remain the documented follow-up for the no-year Intake box. The current active mapping was used for this read; v44 was not replayed or activated.
+
+Approved 2027 calendar `36217f39` / `cf76e279` lists 23 teaching periods. [Curtin academic calendar](https://www.curtin.edu.au/students/essentials/academic-calendar/) gives Semester 1 15 February, Semester 2 19 July, Research Terms 1 January and 1 July. The linked gap cohort alone has 57 undated January entries and 65 July entries. January has four other distinct dates and July two other distinct dates besides the Research Term dates. Do not date either month without the programme’s own period and level. Signed text checked on 109 distinct read copies. Exact course scopes are retained below: five course copies say “No intakes available”; preserve the active catalogue records pending offering review. 98 course records have a named period without 2027 on the term line. Eight have signed text but no standalone term found in this bounded check; six lack same-hash complete text.
+
+| First evidence action | Courses |
+|---|---:|
+| Named period without 2027 on same term line | 98 |
+| Official URL missing | 76 |
+| No standalone period in signed text check | 8 |
+| No same-hash complete page text | 6 |
+| Source says no intakes available | 5 |
+| Signed copy prints a different registration | 3 |
+
+| CRICOS | Course ID | Bound evidence | Stored named-period wording | Disposition |
+|---|---|---|---|---|
+| 003779B | `fd168387-5445-40b1-8015-d8b1916a5445` | `78843f15-e97b-427d-b7bf-16857992ec6d` | — | Official URL missing |
+| 003875B | `0416fb88-e175-4aaf-973f-3c5469a7be03` | `72d17245-8e1d-4f56-abc9-2cc23b31cfd5` | — | Official URL missing |
+| 003887J | `eb4e1a37-a3ab-4f18-a2c2-0bd3d2c0e254` | — | — | Official URL missing |
+| 003890C | `b06c9282-76b8-4390-8273-aec0fe9ba426` | `c054673e-8a42-4948-a7e5-bafe14d641b4` | — | Official URL missing |
+| 003896G | `0c821eef-ebc2-4559-b533-09d1e21fd1fc` | `ff79504f-8202-4e3c-bcc9-9325c66ec8da` | — | No standalone period in signed text check |
+| 003903C | `aef0c41c-c39c-4c84-b2b6-4ddaea3225ee` | — | — | Official URL missing |
+| 006092J | `e267d307-bb52-40db-9436-68cb5dab3c45` | `9eff5aa9-fa3f-423d-9b14-d697fb40bea8` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 006093G | `3e6dcf57-8767-4397-8a81-c3a8dcf82ac2` | `9367c97f-e714-4cd5-ab9f-5e84086cef90` | — | Official URL missing |
+| 006095F | `8addc362-7de2-4a89-87a2-b9bae447b362` | `78d6b21c-4bbd-4ff6-9b52-dd4f694b9094` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 006112K | `00de58f6-2d8d-4791-9bc7-ca3a5063bb8e` | `a377a8f4-5dbe-4dc3-a386-dbbbcc9110b5` | — | No standalone period in signed text check |
+| 006827G | `9e5fce8e-d46f-4881-ba08-a2252cad65f3` | — | — | Official URL missing |
+| 0100022 | `7320f6a1-b951-4d0c-b8c3-59a010effdd6` | `3b39cd8c-2748-47eb-a604-281622ec3f5a` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 0100023 | `894a4329-2ba9-40c0-ac9e-975a60003ac1` | `ebc50cac-5a62-42a5-8d6f-8c50e9162321` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 0100024 | `d950ff08-fee3-4bf9-9188-2a415049f7b6` | `575533bf-9846-4685-bc48-0d33b72fb1ee` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 0100025 | `f3a3efd3-a19f-4195-a686-7aab898cde33` | `130ce35b-2a65-4da0-9d68-b1aa0017873a` | — | No same-hash complete page text |
+| 0100026 | `62d303af-39b0-4cee-89f9-8d0f27a32f60` | `39d44f94-8603-4c7a-a202-c49405bf7780` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 0100027 | `6e776ac2-de4d-453c-87b9-581a5ac960f3` | `7f86ccb6-38a1-4a76-9314-b9ea4da01d29` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 0100028 | `69a29a33-c171-4872-a240-fc64ed09d7dc` | `45faeb26-c99a-4722-8f00-2def327d7128` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 0100029 | `0c02c5e1-eb0d-484c-8c0a-e24c6367e784` | `c81eb610-cc54-42a8-8bf6-792e5ab64cfa` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 0100030 | `d32f9ac1-df03-48e2-bfbe-527824eb3f86` | `e41fab33-adc5-42c4-8103-e4a9fbfe0334` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 0100482 | `1efffe79-f4e9-471c-87fd-4a9e2205655a` | `c2697231-f991-4c96-8c22-5d9207bde1ae` | — | Official URL missing |
+| 0100585 | `b3feb4bb-a9f9-46ad-baa9-5fd78e2bdd04` | `477d8dad-7b40-4db2-86b6-9056966254df` | — | Official URL missing |
+| 0100978 | `7c85b4fe-8390-4913-90c9-f220a944e753` | `51896746-5026-4ad2-9010-7ce2cb028050` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 0101365 | `52f33b9c-28ca-4b5f-b394-439be3a57189` | — | — | Official URL missing |
+| 0101366 | `4a9d6e3d-3151-41e2-b312-1250b83df356` | `29018556-0827-487d-8aeb-10b8ea605ed6` | — | Official URL missing |
+| 0101367 | `7a34912c-2561-4546-9211-2cf43c12bb67` | — | — | Official URL missing |
+| 0101368 | `446d8d9e-a92b-4eec-b2d0-8d6919930eee` | `cb78e91c-5bed-4a20-aae3-e0ed05519db0` | — | Official URL missing |
+| 0102163 | `ce93909e-8eec-4dbf-9a8c-1306eddfd673` | `b30edbb6-7458-48b6-9980-695a71e7148d` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 018029F | `6113490f-ddbc-45b1-9982-4b79818ce964` | — | — | Official URL missing |
+| 023967K | `a826c632-3f21-444b-b8e6-60141887762b` | `5bb3142a-18f9-4a67-bd76-cfb37e5347e5` | — | Official URL missing |
+| 023971C | `77a6d4df-2065-4b28-9119-cf92e6fdf029` | `2b44922c-926c-4956-942a-bf23ec40fe92` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 023972B | `9bae463e-3e3b-4fc2-bb07-8297229dcf19` | `cbf677c6-c8b8-4b93-98c0-edcee0ef33b6` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 027250D | `ab2600b3-c3ba-44be-89d1-8aceba748893` | — | — | Official URL missing |
+| 030948K | `e4e3ccd8-0fdb-428d-8cbd-808be8531561` | `8ee34cd7-e351-49cf-b29a-0297cc7ed6c7` | — | Official URL missing |
+| 030949J | `7f663290-2db7-44ce-8f51-ad50918c392e` | `86ff707c-97ce-452b-828a-d8ef3817a495` | — | Official URL missing |
+| 032988G | `fc1b3bac-c90b-4b40-82f5-ea221a0955e0` | `6c021fd4-20ed-4731-9567-bb1b1a0f6d0e` | — | Official URL missing |
+| 041794K | `91f64fe8-7cd7-4f9f-a4e2-6f7a1fb6d363` | `5351a87b-a936-4cc8-ac98-af61c5ce0bfe` | — | No standalone period in signed text check |
+| 041930G | `e1f2b043-f220-4381-8263-560496f174da` | `21f2dc82-7b8b-4acf-a778-aed71880935f` | Trimester 1 | Named period without 2027 on same term line |
+| 043932M | `44e823d2-2bc0-4107-9277-a0cf12909da6` | `62c2b1b2-6742-4255-8aac-0fa3da730c39` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043949B | `4e0406e1-26e4-424a-b0b1-23d6ab6442f1` | `a846b785-6fc3-426b-a64e-231054e0339a` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043950J | `236132b5-ac87-477c-bb9d-290edfd39788` | `61f380d1-3227-474f-8c5d-e1ceeabcfbb2` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043951G | `8da41bcb-661c-46c4-8339-c353801032cb` | `1ea79554-0d33-40f8-82d0-3ad9ee4e221c` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043952G | `ddcb934d-6436-449a-9e71-fdbb58feedd0` | `a7014cda-4794-464a-af65-64e410de3743` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043954E | `26907b4e-5284-41fe-b8f3-811f69a98376` | `257bd4b7-e781-43cc-be8a-136f1a92a117` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043955D | `860942c2-4068-4378-9d94-f74c9ac3cd4a` | `9367c97f-e714-4cd5-ab9f-5e84086cef90` | — | Official URL missing |
+| 043956C | `d847dcb4-22a1-42b2-8642-9e172bcc4d00` | `ca391423-7fff-45a1-9b94-f88a504fc7f4` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043957B | `27f4b69f-e9db-4250-838d-1ad6d4fc6441` | `13621a2e-02ab-4725-ad7e-4e8454a5aa0e` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043958A | `28508db4-135e-4b34-b490-e6cbb98a7cca` | `a85d120d-15a9-40ea-aafa-a74be453db3d` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043959M | `90307e9d-3623-4e17-a610-d5b9b220356b` | `c786e51f-b063-4141-8587-f0dc5c1ed429` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043960G | `980b4704-ea9b-41a8-8a5e-6b22a1d723f8` | `c6ffee83-da23-469b-a57b-9f0f25a38da1` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043962E | `a5220622-feaa-4d36-9a66-5b1cfeb59b4f` | `7fb4a027-9361-41fb-b00a-b0796ef681e3` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043964C | `4f0eca7e-1c97-40d5-9aa9-86141e2ff0d8` | `92ccb690-6b7f-45fc-b4bf-aba537e84c3d` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043965B | `e711d238-93f6-40cf-a8bd-13169451f8ec` | `941dc006-eac2-4d35-83d6-362410ebcd13` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043967M | `1c9a5e74-025d-44f2-ae10-45957f9e2f06` | `eb425720-8fa7-467a-b369-ea2e98755b0b` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043968K | `85fe0e12-3791-4568-8f00-c03c0eeca084` | `7e593476-c936-4b41-b726-0d3905ee8be5` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043971D | `f9972da2-2c60-4638-aa11-e518f7307ce0` | `50455c86-a891-4fac-9085-472d57318cf4` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043987G | `7483efa3-d7f0-4425-990d-dcd94bdb1168` | `63af37d9-7efd-4c71-86da-3813a9a0f180` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043988F | `89015de1-9b19-48a7-bceb-29e13ac954c3` | `dfaaf18b-9917-4cec-9654-18994561292c` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043989E | `51757f59-7870-4ccb-83ee-f4ac0a4d30b9` | `26402544-732b-4b25-b3c7-4bb0328f58ac` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043990A | `e4b8f8fb-b0d7-4b62-9848-06abb170fb6d` | `8bf5ea9f-89ee-418a-95c4-d5e8bb059cab` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043991M | `84643a7a-cb0c-4807-9e31-6614985cd7dd` | `8c9ab85b-a8c6-4337-acc7-5d3c44045bf3` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043993J | `a04bdea5-3cb8-46dc-a879-a0c9ec27818f` | `9367c97f-e714-4cd5-ab9f-5e84086cef90` | — | Official URL missing |
+| 043994G | `a231945d-6d9b-4862-969f-7bf4e6443ded` | `ee5b6eed-ea28-4238-bbd1-768c754d319b` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043995G | `1954980d-21bd-4f97-8d72-98cfae77eb0b` | `e80d8b2d-a5a3-4b48-93d5-39b33372d2a7` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043996F | `f6bafbe3-1070-4eb7-87fe-a57acb8b229d` | `57af9b6a-477a-4684-a9cf-82a3717f6e9e` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043997E | `e9ef5aba-7931-4542-9052-3bd914f70524` | `51122a53-0ba0-41ae-9d1d-288358e18987` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043998D | `c1c025c1-ad77-45ac-9627-df4d3dee9d8a` | `49612b15-78d7-42f4-93e2-5c12d326f729` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 043999C | `933e58b5-f3fc-48d9-85af-1f7e7120c4d7` | `9b603574-e500-45e2-b3f2-371caa679329` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 044001B | `34c0c80f-0496-4625-ab0b-63c681bb1d2c` | `3c66d3e5-96f7-4bd5-abfb-df313400388e` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 044003M | `81f58327-3e3d-40b4-9c72-aff907135017` | `0100c7f9-7381-4069-86ad-f48cd692dd3b` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 044005J | `484e2e99-8b18-4bea-91b9-15b3f3629e23` | `cb245f55-4c1b-4b25-8a3e-daae6cc13eaf` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 044636M | `390044e4-debb-4efb-971b-f0ce92fca86d` | `5ca75b94-ac2d-4d63-b296-6fc438b6a7ed` | — | Official URL missing |
+| 046654D | `8a238ca3-92cd-414c-8208-5097dafbcc7b` | — | — | Official URL missing |
+| 046656B | `ca4c2fc2-2346-42dc-b4d9-08d3d19dc4bc` | `12538977-71a4-4777-b9a2-32591e9cf0b7` | — | Official URL missing |
+| 048085E | `ba267d3b-d0a9-436c-85f8-fd00ee00656d` | `129cd4b2-5ffd-4025-92dc-eb697ec84ed3` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 049883M | `b8befccb-0782-4395-96cf-1a473ddcdc51` | — | — | Official URL missing |
+| 049886G | `4addd8ff-77f1-476d-9275-6d66eb5425c0` | `5b3752de-8db6-40cd-95c7-50da83b51d25` | — | Official URL missing |
+| 050345E | `4d3cd6d0-7e8e-4623-be6b-327ce1efc3db` | — | — | Official URL missing |
+| 050585M | `583f6877-6649-4c65-b0d6-f12f71a22850` | `2c9dc402-3340-46e5-816b-c0be0550d7d3` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 050586K | `51cb8e53-a2a5-4e3f-a4da-5ead8c44456d` | `7683074b-bdc3-4330-8737-3f19f31364f5` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 050587J | `9b2935b5-c7b4-4feb-b152-c6ee50c3de8d` | `c603d361-62a5-45ec-82e6-7eb08b2a7ff5` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 051619J | `cb59911d-c606-49eb-b224-02ff1843e1bd` | — | — | Official URL missing |
+| 051622C | `3083f186-d2b1-4902-a9fe-32ac53f543d4` | — | — | Official URL missing |
+| 051784G | `8a82e039-8a2b-4214-8a0d-a64b14debc4b` | — | — | Official URL missing |
+| 056083G | `a0d726f9-bf7f-493c-9430-e96caa0208ca` | `11fd52f4-d4b7-4ddd-b9a1-02ca56a119f1` | — | Official URL missing |
+| 058470B | `79d278cf-57b9-45e3-b484-e1bfb8bcb10e` | `1bde5e9e-a082-49f1-aa54-edced55f6918` | — | Official URL missing |
+| 061489J | `a37783f4-ec0e-417c-9a3f-121211cce148` | `1ab36d5d-b0c6-4ca7-899a-c75ae878d78d` | — | Official URL missing |
+| 061491D | `382e8494-448f-4680-baf6-fb17386ef658` | `87ca43e7-cdef-44b8-b6d9-af8d33d1c314` | Full Year - Honours, Semester 2, Trimester 1 | Named period without 2027 on same term line |
+| 061492C | `0e5549ea-3fef-41f4-a36c-ba1dbcd58d52` | `afb94bac-934d-4531-aaf7-f5d886f27758` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 061495M | `a33be6fd-9a87-4e0e-a1c0-b07264304f60` | `f9b691ef-62f0-41a2-b4f3-3ab509d021c9` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 061496K | `b59a5183-360d-45b0-b060-57bc54123d07` | `1095a02c-bc2f-4d5c-bd63-d27a42ad602f` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 061497J | `68917f16-fbb1-41e9-b566-09c9b28c4311` | `15172e75-2cdf-4a0e-a38d-c0bfcbd4b188` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 061498G | `954cc2ff-7dff-4c1b-ad7f-5b143b040920` | `91f164d6-a8f7-4d39-b914-2dc3ae5205bf` | — | Official URL missing |
+| 061499G | `248cdc94-dfc0-4fbb-a10f-97fd042cd2ed` | `92030bd1-6f5c-468b-9854-660a1b93bf62` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 061500G | `82591ea1-09ee-4423-a529-b2f393f6ffd8` | `0bb51389-5254-4fab-9ccc-67159c79f5ed` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 061503E | `a72447e2-bcc7-47da-b88d-d5fc5b59eae1` | `6fcf97a0-11e3-4da2-9b84-5de99cc665f1` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 061504D | `a83f2bcd-e67a-45c9-a6b3-c0d987527e3f` | `a1190959-59bf-421d-a869-760bb0fd7e21` | Research Term 2 | Named period without 2027 on same term line |
+| 061508M | `bc6e3db7-f318-4c9d-8041-60674976fbc3` | — | — | Official URL missing |
+| 061509K | `c2e2c16c-ced5-4a65-a6c1-54863349ccca` | `67f52361-3723-40b8-b961-6442d6dfc53a` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 061514B | `1cd52bab-93b7-495f-a457-405bee190dfc` | `1198dd12-4ab0-4d99-b106-d0bb35dba48c` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 061517K | `575fcc3d-6f66-4e4f-a062-063796532778` | `48d643de-0baf-4948-a39e-3023290ffffb` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 061518J | `562a8716-9c24-4f2f-abe3-d98935fbf0fc` | `d014ad60-e644-4ad8-9d64-6f9e00e20abb` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 061522B | `473206fe-1d05-4a56-bb77-bf37edd42d11` | `700795eb-2a95-4224-9770-49c588344380` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 061531A | `7deb1b3d-5cb3-4aea-b48e-bf4ef7b89288` | `94b13c9d-20f0-4b24-a9c1-3edaf63d8c53` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 061535G | `aeff242c-63ae-4b5c-9790-97b3fb3975fe` | `bf9ed252-5112-4fa2-b493-c43daeaf812b` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 061538E | `95186542-ba15-40cb-8b1f-3eafc9a31a61` | `aeb9b7d7-0128-4365-9710-4d473786ebc8` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 061542J | `e90433f1-9e21-4519-922d-fe09027bccfb` | — | — | Official URL missing |
+| 061543G | `538c6163-bc08-4ef8-868a-b38ca0fdfc4f` | `e76fe8d9-0d1d-415f-a83a-ac44b7cd516f` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 061545F | `8177114f-b56d-46d8-9556-adc474ace0be` | `b70179a0-fd86-4f91-af5e-da9e3f8fea3c` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 065873B | `d4278cae-cda2-46e7-acae-f36caac5cb2e` | `e7cd5dd3-209d-489e-b004-1c1ce4880063` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 065874A | `ce844bc6-1c69-4c05-b7d0-952271592324` | `a20f4735-668b-4a4c-9f78-2c1fc89d77d5` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 068621J | `b3a762c5-259b-43d7-8a49-3d972fed5498` | — | — | Official URL missing |
+| 072468A | `3012c62a-ea26-4957-a7a7-bed264715a7c` | `4234ba79-e2e0-4b6d-9348-74dfd7445fcf` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 072469M | `2ca036bd-e1f5-4ab3-8e5a-b746d342327a` | `29234290-fd05-4f50-8818-49787569a539` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 074579M | `bbafd538-1971-44bb-b1e4-8877a5242388` | `78139ebe-677d-4e31-b8b7-684c3b18de10` | — | No same-hash complete page text |
+| 074660G | `9db178c3-dcb4-4813-895c-08bf07ba4333` | `83410f8c-7598-4e54-9e8e-e1e7bb30a9d3` | — | Official URL missing |
+| 074661F | `a286f836-5461-41b3-a1e9-540baf7712fd` | `506887ad-5882-4cde-b609-31df0b3048e1` | — | Official URL missing |
+| 074662E | `2b01b39b-5ac2-4df7-8135-f3a19859825a` | `bfecbc9b-83c0-46c4-adc9-39bae5030e27` | — | Official URL missing |
+| 079264A | `4a980295-c058-476d-97fc-65840b24e823` | `2d779c84-7c32-47e5-a0db-d35f9575fcb4` | — | No standalone period in signed text check |
+| 080702G | `8eb08d9f-db62-4ca9-aafa-6ac81dccd4c9` | `426de90d-805c-41b2-a152-01e1503d5d8e` | Semester 1, Semester 2 | Named period without 2027 on same term line |
+| 084800F | `846f0c92-cac1-40ee-8f37-b785925061c0` | — | — | Official URL missing |
+| 085112M | `5fa8dd56-5ab3-48bb-ad35-9a03f9f216d7` | `48520bc1-42d4-4310-8def-3eb173790f5b` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 087732M | `2c8926c5-d6cf-4f62-90e7-94640fb5f72c` | `559ff282-f95f-4c92-8530-d62626d32997` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 088117D | `d9dddb1f-4537-4525-8bc1-0052e7c052df` | `fc83af9c-2fd8-4d14-b20d-a3c97c00f8c7` | — | Official URL missing |
+| 092772E | `3273da12-34f0-4428-8a31-c38ce4895805` | `bc73ca5c-2619-46be-b016-4b47bc70c27e` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 094637G | `d16d6f6d-5746-42d9-9b7e-a911e24f084d` | — | — | Official URL missing |
+| 096303B | `f2732ab1-217d-4eae-bc83-13241b237dc6` | `f122d5b9-ad66-460d-aaa3-e38841720234` | — | No standalone period in signed text check |
+| 096304A | `0e571c54-5d77-44ba-93d4-f0e1803eaf69` | `7ef23a77-e3c6-421c-8723-9ab3003f44e7` | — | Signed copy prints a different registration |
+| 096307J | `bc32b12b-23ce-48bc-acb0-ed4fce8c854a` | — | — | Official URL missing |
+| 096501G | `dc097559-0f46-4823-ab23-95b81a4350cd` | `35ab5906-bff3-49e2-b6a5-3bfa451ebd73` | — | Official URL missing |
+| 096502F | `dea3c50b-24f8-47ec-be66-9fa11d3a673a` | `eb552396-d715-4323-b527-a5a534cb3d97` | — | No standalone period in signed text check |
+| 096503E | `4e5e40ff-93db-4c19-a81d-60f8637cf4b3` | `eb552396-d715-4323-b527-a5a534cb3d97` | — | No standalone period in signed text check |
+| 096504D | `5be679fc-0b6b-495e-89d7-fd07f7621404` | `eb552396-d715-4323-b527-a5a534cb3d97` | — | No standalone period in signed text check |
+| 097862G | `e33f3b6c-916e-4851-96df-f9a7b1872066` | `c8b336c1-8f55-4c2f-bec1-869559c3f114` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 097867B | `6ce52df1-7268-4b7c-a7c7-35a5b77e0588` | `d746b803-4fe3-4263-b0bd-ab8979eb1f49` | — | Official URL missing |
+| 098138E | `d9f2521c-5361-447d-9f28-7ddbcccd0a81` | `740b02c2-d4da-400e-8b2d-54e84dcee949` | — | Official URL missing |
+| 098149B | `36a41381-b167-4a06-9b75-adf6ea075ebc` | `2afac001-8d29-448b-9ead-7252ea3cbf33` | Research Term 2 / Semester 1 / Semester 2 | Named period without 2027 on same term line |
+| 098315D | `a5e77ffa-5896-4e0b-afd3-5955395a07b0` | — | — | Official URL missing |
+| 102740D | `59b89ace-c130-45db-b86b-46dbf20aa832` | — | — | Official URL missing |
+| 102741C | `b08d71ca-b2b8-4e37-b96b-9d949a15b3c8` | `2cec1b7c-5b2a-43b7-80a2-95ea60a26c5a` | No intakes available | Source says no intakes available |
+| 103293C | `d3406c15-01f2-4f11-95ed-4734f3c63e7c` | — | — | Official URL missing |
+| 103848F | `efdbdf14-2237-48f5-a7c2-7bbc2c14795c` | `e7cffcb9-9f46-4626-98fa-5deb6a3ce50d` | — | Official URL missing |
+| 103849E | `3e59bd8f-cc87-4db2-8d30-ba9491f11052` | — | — | Official URL missing |
+| 103850A | `38a617a0-d56a-493e-ba99-99c4eafea7d0` | `ccdb72df-4812-436b-9f4a-3ae1c1ee21e9` | No intakes available | Source says no intakes available |
+| 103853J | `8263190a-4a0e-4b11-b8d9-ece842873b4a` | `02efbbce-b6e1-4fe2-9693-c82cfde587c3` | — | Signed copy prints a different registration |
+| 103854H | `98cea640-3505-4da9-8eeb-319327b8a3cd` | — | — | Official URL missing |
+| 105741A | `f191c634-0615-47b1-9f77-a54eee6b6bae` | `dea8c549-4e99-40b8-978e-349b118ade85` | — | No same-hash complete page text |
+| 107619J | `fa6ab0b4-9ea3-4fa1-83a0-13da97b1e047` | `0680c931-eeab-4b02-af6c-ea6a7bf5d166` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 107620E | `1c41eea4-ddd1-4067-91f0-21480c3a44e1` | — | — | Official URL missing |
+| 107622C | `e95203e8-fa77-48d0-bc33-24d4fb4587ef` | `0923cd36-d7be-48fa-9341-dd34ae3ffc0a` | — | Official URL missing |
+| 107623B | `fd0f3e48-6aee-42fd-8a92-7e575262a12d` | `47fc1766-8cbe-4ba9-a6fa-8441407b243e` | — | Official URL missing |
+| 107624A | `74241b3d-a9d2-4707-af04-927ec7495c50` | `9630f94b-ec09-4221-9070-932aa106ac09` | — | Official URL missing |
+| 107628H | `b739b630-5f58-470e-9012-3a24d3cafaf9` | `63234118-5ab8-448a-9ec0-06b1a20067c3` | Trimester 1 / Trimester 2 | Named period without 2027 on same term line |
+| 107666B | `7290b55c-8d6c-48dd-8633-492a3f73ca76` | `f1ee2c94-e066-42b7-a845-79f30162c7d0` | — | Official URL missing |
+| 107667A | `ecf938fa-b887-4f85-9bf8-93b39c60170d` | `ace7f480-8620-49bf-9e7d-085999c6d7df` | No intakes available | Source says no intakes available |
+| 107668M | `3cc54154-a39c-46bf-8c8d-d89f90e08495` | — | — | Official URL missing |
+| 107670F | `4a2c7a4b-4fa8-4fd0-a44d-48e4ceb76f05` | `74fc0a6f-66fb-48c8-8faf-4ba03d607421` | — | Official URL missing |
+| 107671E | `7a3de62b-cb87-45f0-b7ba-3f78e1b023d5` | `f6d5300a-af1f-46f9-bf04-317e6735f2d1` | — | No same-hash complete page text |
+| 107672D | `aead1d6a-452f-4745-adad-dad812921d46` | `45f12207-d4df-42ae-8b75-748c4888fc4f` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 107675A | `0c4b046a-7d9c-4e59-a2b5-6414d8fedd6e` | `92a6afbf-361f-41ae-8cfc-5589d6077e62` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 107678J | `73cbdec8-8cfc-47e7-942f-022e0bd902d2` | `18dd3605-dbd4-44cb-b296-64ab7f6f3a35` | — | Official URL missing |
+| 107683A | `f38561f7-0f7e-46f7-9e12-65e3ac32dc23` | — | — | Official URL missing |
+| 107684M | `0e7681ae-4b83-4286-88e7-ef0df6a5506e` | `9e9a11fd-b296-4e36-859a-bd3c33939778` | — | Signed copy prints a different registration |
+| 107686J | `18596713-e1f6-484b-b8a7-f99e07d9be5d` | `6db001b2-d44b-4f04-a439-02ed4889ee93` | Research Term 1 / Research Term 2 | Named period without 2027 on same term line |
+| 108519E | `cfffafb3-9225-49a7-bdcb-4eea605208c8` | `beaff78c-c8ee-4228-9ee5-9914e589e763` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 108521M | `fbafe6ec-ea6f-4a01-b105-30d23044ae78` | — | — | Official URL missing |
+| 108525G | `fe876426-bdf9-416b-a834-8511b1daf37c` | — | — | Official URL missing |
+| 108987K | `4beba376-5313-4b32-b174-25fe200dd469` | `17519849-da79-4a30-b83f-f237f48ca5aa` | No intakes available | Source says no intakes available |
+| 110734B | `30998037-1aeb-4823-88dd-6e63499555f2` | `ae757c31-8c6d-4381-8584-f5c7b6b4d98e` | — | Official URL missing |
+| 110823A | `dcb03c6d-1242-4095-9652-6e97ac954106` | `01d4e99b-9971-464e-a08c-ddd7e915e52f` | No intakes available | Source says no intakes available |
+| 110824M | `4264de34-f80d-4f5e-b095-1326edd89ade` | `cfdf40d2-3bbc-4765-a3ac-85f989b8f91d` | Trimester 1 / Trimester 2 | Named period without 2027 on same term line |
+| 110825K | `3bb2e000-3eba-4610-a4c9-da3ccd022558` | `cfa9d1bb-a729-44fe-90d3-bc16bcf65159` | — | Official URL missing |
+| 111195E | `9e1264c4-8582-448a-9601-415c28159bf6` | `35488af6-4aea-4e05-8984-7ff86f5ea2fe` | — | Official URL missing |
+| 111311F | `e50c6e72-fc8b-4d93-b9e0-dfcafd929630` | `15923553-ed88-4862-b1fa-a019241c338a` | — | Official URL missing |
+| 111434F | `f2ba1a4f-34fc-4751-a408-cb0f60f9bc93` | — | — | Official URL missing |
+| 112417K | `9ce00c5d-b0da-4bc8-b9d3-50a3faf49194` | `0cd5fec2-2a0a-456f-85ce-1a7062498f7c` | — | Official URL missing |
+| 113653A | `ed18e9cb-59a4-45cd-a2df-e40895a290bb` | — | — | Official URL missing |
+| 114120M | `b70fb51e-48c6-451d-a28c-73875f720d4a` | `5cb1f6fa-3212-40b6-80c4-77574d373586` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 114121K | `b2b35101-8091-4ecd-8208-578cf4863275` | `796f3af0-df2c-4f8e-9bbc-bae4a72f53e8` | Research Term 2 | Named period without 2027 on same term line |
+| 114122J | `f5a95d73-339f-4106-91a3-9999c58fe55b` | `7f8eebbb-47ff-40f2-8a71-9014a32578f4` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 114123H | `42163e50-afb1-4e3e-b4c4-9e3e5bbc7694` | `9f838991-7435-490d-8a81-668685eb4177` | — | Official URL missing |
+| 114385H | `ea31ac2e-c4ad-497a-9715-7b076c9504e8` | `611e2d07-d6ce-42b0-855b-cd539a0e95d9` | — | Official URL missing |
+| 114386G | `a1b91ee1-3e7b-4b35-85f5-c6a30ee390cc` | — | — | Official URL missing |
+| 114704J | `5ee9c765-87d3-4279-a0c2-9b8c243a46d1` | `f068028c-f115-45e0-bf55-bdec0fbfdfcf` | Research Term 2 | Named period without 2027 on same term line |
+| 114705H | `7ff00dca-bbd1-41c3-8184-7a98c218176c` | `3dc7cdb9-9e10-4d76-8426-d00cba79cb34` | Research Term 1, Research Term 2 | Named period without 2027 on same term line |
+| 116201E | `78b000e2-e4db-4765-a14e-f3f4f33a3823` | `67350499-db40-4821-83de-6266214a71e4` | — | Official URL missing |
+| 118283D | `a175dac2-baae-453b-baba-0bd0429e77a9` | `2531e7a8-a9d8-42e6-a032-229ce65c56bd` | — | No same-hash complete page text |
+| 118499K | `6e76862c-488a-4e2e-a9be-b2a9f98ff767` | `6779c03e-096d-49a7-9c10-26a4bae34a08` | Semester 1, Semester 2 | Named period without 2027 on same term line |
+| 120915C | `903b9b93-9f10-4995-a0be-137f2675d2a8` | `ad204fdd-1c01-4e10-b24d-370797df15ee` | — | No same-hash complete page text |
+| 120916B | `835855d2-e77b-4998-9467-2cdab2571c2c` | `8ae22805-d0ce-4857-a08a-b6919c7d3db0` | Semester 1 | Named period without 2027 on same term line |
+| 120917A | `ac1588ca-3b9a-4312-897a-2c9eb6e558dd` | `39840815-e469-4509-9d0c-b4157f14690a` | — | Official URL missing |
+| 121209K | `85594d01-8e2c-4de4-81de-32bfe72af87f` | `a00d93cf-5108-4a3b-a41f-d59f0eb52d2d` | Semester 1, Semester 2 | Named period without 2027 on same term line |
+| 121215A | `fff39130-349c-4420-ac5c-0b7b09a1fac7` | `907a1578-4f45-4a3f-b8fa-c579a64752e0` | Semester 1, Semester 2 | Named period without 2027 on same term line |
+| 121383G | `5dc7a55c-ceeb-40c1-bf06-be2016fd369c` | `ef324299-b406-4981-867e-3bc301886b5b` | Semester 1, Semester 2 | Named period without 2027 on same term line |
+| 121384F | `e0d4f9e1-da62-4f0d-8bb4-9f7c7a863f28` | `ad88dbb7-db3a-43b0-8bdb-f8126233f652` | Semester 1, Semester 2 | Named period without 2027 on same term line |
+| 121385E | `67978779-469d-48cc-aa59-bc34fad61c02` | `c5260a10-f368-413a-bf2f-88d1bf8c56d3` | Semester 1, Semester 2 | Named period without 2027 on same term line |
