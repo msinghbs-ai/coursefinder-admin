@@ -3113,3 +3113,5 @@ CLAIM 29 Dec 2026, 00:58:50 AEDT · Western Sydney University · academic_entry 
 29 Dec 2026, 01:07:38 AEDT · CLAIM · RMIT University | academic_entry · live rank 151 broad gaps; review central and exact course source deltas, India/Nepal/global separately; stored only.
 
 29 Dec 2026, 01:10:36 AEDT · CLOSED WITH BLOCKERS · RMIT | academic_entry · 468 active, 151 broad/213 strict; 639 exact reasons edb14efb, 42 scope rows verified. 11 signed own-code international course bands joined to signed 85fe49bf central table for source-only leads: eight65, two70, one associate50; Nepal direct bachelor N/A, associate70% OR CGPA3.2; IN boards and IB/GAC separate. 0100714 conflicting Maths vs selection-task wording stays held; 2 text-cut, 1 wrong-code negative. B6 and current exact qualification absent, no switch, admission, new job or cost. Record 61988298, lesson e54ef461. Next Griffith.
+
+29 Dec 2026, 01:10:54 AEDT · CLAIM · Griffith University | academic_entry · live rank equal 149 broad, higher active count before Bond; central and exact scope source deltas; stored only.
