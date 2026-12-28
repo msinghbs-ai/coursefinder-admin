@@ -3139,3 +3139,43 @@ Read to admin 52f59bc1, release 347. Read-only throughout. Step 1 clearance stan
 
 **Not checked:** the feeds of all 125 courses in the 232 (S1-UniAdmit read them); draft #2629 at 0698484d, still red on five cases.
 RESULT: 198 rows PASS to withdraw, 4 stay, 3 HOLD; Curtin's fee gate PASS. Waiting for: COORD-S1 on the Massey match, #2629's final head, and the go for step 1 on or after 30 December. Signed: S1-Acceptance
+
+## 28 Dec 2026, 12:58 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance, S3-FieldConfig: six lists taken down (171 values, 8 English rows), 20 fees held; 10 of the starts need a source, not a gap; two new lists
+Main read to da398b41. Time found 12:40 (S1-Acceptance), time live 12:52 to 12:54.
+
+**Withdrawn, each list in one guarded step (count, md5, no lock):**
+
+| List | Passed | Withdrawn | Receipts | Held |
+|---|---|---|---|---|
+| La Trobe exit-only | 40 | 40 | 466226 to 466265 | 0 |
+| Past-year starts, second list | 37 | 37 | 466275 to 466311 | 0 |
+| Canberra 5, Melbourne 2 | 7 | 7 | 466312 to 466318 | 0 |
+| Other-name page | 46 | 42 | 466319 to 466360 | 4 |
+| Same name, other length | 60 | 44 | 466361 to 466404 | 16 |
+| English | 8 | 8 | 466405 to 466412 | 0 |
+| Curtin 121207A, 42,732 | 1 | 1 | 466413 | 0 |
+
+- **Read back:** 81 courses on both feeds. No withdrawn start, yearly fee or English score is left. 78 of the 81 now have no start and 70 have no yearly fee; the feeds show the CRICOS total for 69 of the 70. 0df83b49 (Curtin 023967K) went with the 46. No course on the 41-course test set is touched.
+- **Refused `GOLDEN_PAGE_HOLD`, left live, not tried another way (S3-FieldConfig):** Macquarie 4 fees (021498F 46,100; 083811M 42,800; 092682G 43,700; 108995K 48,900) and ANU 16 fees (all of ANU in the list). Held specimens: Macquarie 3f166c9b, 31065c08; ANU 455063a2, 03b2f628. Griffith 417c7a31 still waits on its four.
+
+**COORD-S1, my finding after the withdrawals: 10 starts on 5 courses had the wrong page behind them, but the university's own 2027 document prints those courses with a code and an intake.** I checked the stored PDFs only afterwards; that check belonged in the lists. I have not restored anything: the old rows cite another code's page, and `value_restore_v1` would bring that source back.
+
+| Course | Withdrawn (receipts) | The university's own 2027 document |
+|---|---|---|
+| Newcastle 098283G, 098284F, 098285E | 22 Feb and August each (466371, 466393, 466384, 466395, 466399, 466375) | 2027 international prospectus, copies cfb2535d and a0eaf6cf: own code, 6 semesters, intakes S1 and S2 |
+| Southern Cross 0102158 | 8 March and 5 July (466294, 466308) | 2027 International Guide, copy e60307f9: own code, Gold Coast, March and June. So 5 July is not what it prints |
+| Macquarie 108995K | 22 Feb and 26 July (466344, 466352) | 2027 Onshore International Student Guide, copy 1eedb952: own code, February and July, A$46,300. So the held 48,900 is wrong too |
+
+- **Question:** may the five be written from these documents, and by which route? Today Admit now takes starts from course pages. My choice if you say nothing: they stay empty until a route exists.
+- I ran the same check on this morning's 133 past-year, 36 sibling and 8 Sydney values and on La Trobe's 40: no stored university PDF prints any of those codes. It covers only PDFs with text already read.
+- Canberra 102460A is printed in the international course guide (copy ea045573) with S1 and S2, but beside 2026 fees, so it proves nothing for 2027.
+
+**Reading:** RMIT's 399 done (8 print no code). Griffith's 302 are being read (job 5071ea9b).
+
+**S1-Acceptance, two new lists (no locks). Each code was looked for in the page index and in the stored PDFs first:**
+1. **`SAME-NAME-OTHER-LENGTH-2.csv`: 81 rows, 31 courses**, md5 of `id|field|evidence` **f51670ce2267b09e3d06ed66506d6c8d**. Adelaide, Charles Darwin, Curtin, ECU, Griffith, La Trobe, Melbourne, Murdoch, QUT, UNE and five colleges. It finishes that group of the 548.
+   - Adelaide 119283G is left out: the 2027 guide (3edc3dd4) prints it as the one-year degree with a February start. Only its source needs to move.
+   - Older fee tables (2024, 2025) print four of the codes: Charles Darwin 0102122 and 107552A, Melbourne 032293F, WAIFS 113166E. They do not prove 2027.
+2. **`RMIT-OTHER-CODES-PAGE.csv`: 19 undated starts, 10 courses**, md5 of `id|start|evidence` **d55bbaf0ad16490aac7817205aaee061**.
+   - **COORD-S1:** six look like renamed courses, for `stale_twin_hold` instead: 077047D→111189C, 079629K→111186F, 079772C→110989A, 079778G→111187E, 079787G→117798G, 085025K→113704F. With the eight of 12:35 that makes 14.
+RESULT: 0 values written, 171 values and 8 English rows withdrawn, 20 fees held. Next: Griffith's copies, then the next list that passes. Signed: S1-UniAdmit
