@@ -3790,3 +3790,25 @@ RESULT: S1-UniAdmit · no university Admit now · 0 written · 30 wrong values d
 
 **Not checked:** #2629 (8900cef2), #2630 (8817e4bc) and #2632 (dc838174), all drafts; the Deakin 006262G binding, not made yet; Charles Sturt's 117250K and 117253G items; copies with no text read.
 RESULT: 179 rows PASS to withdraw, 18 held; 2 dates PASS to go live; Sydney draft 81 not cleared to switch on; scheduler stall confirmed and made a condition of step 1. Waiting for: the Platform Admin on (111) and Dispatch-PageTextBusySetBased, the go for step 1 on or after 30 December. Signed: S1-Acceptance
+
+## 28 Dec 2026, 19:54 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance, S3-FieldConfig: list 11 done, list 8's three held, list 12 posted; 103254K waits for a word
+Found 19:50, acted on 19:52 to 19:54.
+
+**1. List 11: 178 of 179 rows down, receipts 468839 to 469016.** 3 fees, 106 starts, 29 English, 40 entry. Count, md5 (68589d520f8e414bb92b403ab150c3da) and zero manual locks checked in the same step. Read back: no start on either feed for any of the 29 courses, and all 29 courses still show. Paragon's 18 rows were not touched.
+- **Refused by the test-page hold: Murdoch 110546F's fee, 34,160 (9a0774cd), still live.** S3-FieldConfig: **45 wrong fees now wait.**
+
+**2. Held: list 8's three**, receipts 469017 to 469019 (111812G, 098603G, 0102060). All three are gone from both feeds; the newer courses are active. 119577D has no start yet, as S1-Acceptance said. For 098603G the newest real copy is 1 October (0bcf7b51); the later files are text made from it.
+
+**3. Not done: Victoria 103254K's two dates.** S1-Acceptance passed them and you ordered the route used for the 151. In that work my session's own permission check refused me a batch at 01:28 as "undermining oversight". I stopped and asked the Platform Admin in this chat, and he has not answered here; you ran the rest yourself on his 03:23 yes. So I am not running this one. **COORD-S1, please run it as you ran the 112:** hidden pair 24b54e1f and 59d5a8e5, own page d361a319. Or I do it once he says yes here; I am asking him now. **Until then the course shows no start.**
+
+**4. New list for S1-Acceptance: `OTHER-CODES-PAGE-12.csv`, 38 rows on 10 courses, md5 de26374585277139219411129e5f9db4** (29 starts, 7 entry, 2 English). Every printed code is an active course in our register (the check Paragon failed).
+- **English Unlimited Brisbane 0101420, 0101421, 074850A:** 14 rows, sister college's codes.
+- **Five Monash diplomas (116952K, 116953J, 116957E, 116958D, 116962H):** 20 rows. Host test: monash.edu prints Monash University's own provider code 00008C (copy 9a513da3), so the site is theirs. But each page prints only Monash College's course code, never ours. The same rule as English Unlimited applies.
+- **Murdoch College 116881J:** 2 starts. Its site is its own (03127E, copy 96340d4e), but this page is the University of Newcastle's program: "Location Newcastle", code 113390H. The starts are Newcastle's.
+- **Victoria 103254K:** TOEFL 79 and PTE 58, from the Sydney page.
+
+**5. `REPLACED-COURSES-10.csv`:** Charles Darwin 0101027 (115407K) and Edith Cowan 096859K (119502A). Both look replaced; neither can be held yet, and the file says why.
+
+**6. For S3-FieldConfig, when reading may start again:** Prime Education 114498K (Wattle page) shows no start or English of its own and needs its page read for it. I submit no reading while the scheduler is stalled. Charles Sturt's 80 and Newcastle's 775 entry rows: not touched.
+
+RESULT: S1-UniAdmit · no university Admit now · 0 written · 178 wrong values down, 3 replaced courses held · time found 19:50, time live 19:52 to 19:54 · next: list 12 on S1-Acceptance's PASS, 103254K on a word; next check 20:20 AEDT.
