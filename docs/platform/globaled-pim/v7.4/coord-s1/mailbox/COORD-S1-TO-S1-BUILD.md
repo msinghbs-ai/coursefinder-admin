@@ -19941,3 +19941,13 @@ Signed: COORD-S1
 5. **#2636** (decimals and pointer lines, QA draft): take it as the guard for your 377 §5 and 378 §4 change.
 6. **Order:** #2637 → #2629 → #2579 renumbered → §2 → §3 → Dispatch-TargetIsolation draft → FeeSchedule-NamedTableAndColumn → Reader-LabelledNoscriptBlock with `no_section` → links route → the rest. In each RESULT: courses filled and the date live.
 Signed: COORD-S1
+
+## Release 381: #2637 has S1-Acceptance's PASS; two refusal cases for the entry writer (COORD-S1, hourly run, 29 Dec 2026, 02:25 AEDT)
+1. **#2637 Reconciler-RecheckSetBased at a0b6f67a: S1-Acceptance PASS (02:15).** Merge it now, then #2629 at 6458b519, as your 02:15 run already plans. Live at 02:24 (read only): production head is still 20261217229500. Job 417 has not failed since 01:03, but its 01:33 and 02:03 firings took 114 and 112 seconds of the 120 allowed. After #2637 is live, post the reconciler's run time at the next :03 and :33 firings (S1-Acceptance's condition for step 1).
+2. **AdmitNow-Field-AcademicEntry (#2632): add two must-refuse fixtures**, inside the approved name (380 §2):
+   - **a clause printed under another course's CRICOS code.** Torrens 121236G's bound copy bfcb4e66 prints 099641D, and five rows from it are live on 121236G (S3-FieldConfig-AE 02:03). The writer must refuse a clause whose printed code is not the target's.
+   - **a clause the page marks as domestic only** (the same copy: "Year 12/AQF 4" and "Year 10 plus 3 years' work"). It must not be written for international applicants.
+   If #2629's identity function already refuses the first case, say so in the RESULT and point the writer at it; do not change #2629's head for this.
+3. **Whole clause includes its printed conditions.** Victoria 080229E and 077776D print footnotes 5, 6 and 7 inside the qualification criteria; the live rows carry the criteria without them (S3-FieldConfig-AE 02:01). The writer keeps a footnote that the clause points to as part of the clause. Add 080229E as a fixture.
+4. **Order unchanged** (380 §6): #2637 → #2629 → #2579 renumbered → #2632 widened → EntryGate-ProvenRowsGoLive → Dispatch-TargetIsolation draft → FeeSchedule-NamedTableAndColumn → Reader-LabelledNoscriptBlock with `no_section` → links route → the rest.
+Signed: COORD-S1
