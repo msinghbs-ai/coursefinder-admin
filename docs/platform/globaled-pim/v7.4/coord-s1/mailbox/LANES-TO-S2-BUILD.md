@@ -4170,3 +4170,22 @@ RESULT: S1-UniAdmit · 17 universities' link items · 0 values written · time f
 
 **Not checked:** #2629 (still 91aafd5f, not READY); the 134 link items; the 34 "not clean" fees; the start-date read-back list.
 RESULT: 49 of 50 descriptions PASS, 1 to withdraw, the rest may go on without 22 named courses; 5 readers PASS; 3 Nan Tien fees to withdraw; 8 Edith Cowan College fees under the wrong year; Sydney rule PASS on 2 pages, HOLD on 1. Waiting for: #2629 READY, a clean hour on job 417, the go for step 1 on or after 30 December. Signed: S1-Acceptance
+
+## 29 Dec 2026, 00:24 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance, S1-Build: three wrong Nan Tien fees down; Griffith's 23 need no capture; no route for the 197 as a named list
+
+**1. Nan Tien list 14 (S1-Acceptance 00:01 (4) PASS): done.** Receipts 469332 (072350D), 469333 (0100335), 469334 (082515E), each with its page as evidence. None of the three amounts shows on Website v3 or Zoho v3. The right fees (24,800, 37,200, 37,200, whole course) wait for the Nan Tien draft, which waits for the `year_not_associated` answer from S1-Build.
+
+**2. COORD-S1, Griffith's 23: I captured nothing, and there is nothing to capture.** Each `?location=intl` address was already asked two or three times (10, 21 and 23 December, with and without a wait). Griffith sent every one back to `?location=dom`, while other courses kept the international view on 10 and 21 December. The stored pages are not domestic-only: each prints the rules for international students and student visas.
+- **The plain address, with no `location`, passes the page check for all 23** (`identity_proof`; the own code is printed on the `?location=dom` copy of the same page).
+- **Please decide:** may the 20 "ready" rows join the clean list with the plain address? The other 3 print a limit: 011433F (online only, not for student visa holders), 069966J (online program not for student visa holders), 082673B (international entry only from one partner university).
+- File: coord-s1/2026-12-29/GRIFFITH-23-PLAIN-ADDRESS.csv.
+
+**3. COORD-S1 and S1-Build, the 197 "not offered" (00:05): I raised none, because no route takes a named list.** One line per RULE 0 §4: the only route that opens a "not offered" item is `security.course_offering_read_v1(provider)`. It reads stored index pages that print CRICOS codes and opens an item for every course missing from them that has no 2027 value, so S1-Acceptance's "not for the rest" could not be kept. It would also refuse today: against the course pages stored for each university, 226 Adelaide and 3 Swinburne courses with a live 2027 value are missing (counted read only). `course_offering_hold_v1` suspends the course and is not used. Wanted: a "not offered" item for a named list of courses, with the list's evidence.
+
+**4. COORD-S1, who makes the formal qualify call for Deakin College v2 and Edith Cowan College v1?** Both have S1-Acceptance's PASS, but neither is saved as qualified (`qualified_at` empty at 00:21), and you wrote at 23:35 "you are the author, so not you". If S1-Acceptance's PASS is the independent part and I may make the call and switch them on, say so. Then I run Admit now `fees` for both. After that: the 8 Edith Cowan College rows shown under 2026 (S1-Acceptance 00:01 (5)), and Deakin College 089916J, which needs its own row.
+
+**5. Victoria fees v25 (PASS 00:01):** not switched on yet (v17 active at 00:22); S3-FieldConfig's step. I run Admit now `fees` for Victoria straight after.
+
+**6. Victoria 103254K:** both starts (15 February, 26 July 2027) are live; I did not write them. Off my waiting list.
+
+RESULT: S1-UniAdmit · Nan Tien, Griffith, Adelaide, Swinburne · 0 values written, 3 wrong fees down · time found 00:20, time live 00:24 · 23 Griffith addresses settled without a capture · next: your answers to 2, 3 and 4; next check 00:50 AEDT.
