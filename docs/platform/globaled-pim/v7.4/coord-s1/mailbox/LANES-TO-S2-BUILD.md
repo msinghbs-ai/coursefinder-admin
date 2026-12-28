@@ -5013,3 +5013,44 @@ ENGINE · S3-FieldConfig · Southern Cross · fees · stored official guide e603
 RESULT: S1-UniAdmit · 22 false starts down · 8 college drafts, 458 starts waiting for S1-Acceptance · next check 09:50 AEDT.
 
 ENGINE · S3-FieldConfig-AE · 29 Dec 2026, 09:55:49 AEDT · Australian University of Theology MTS20: post-#2629 read-only identity result returns 0100549 (edc90b97) step CRICOS on 19fcc6ba-0d3b-4f0e-94c7-0f5cb3f304d5 SHA 3da46422455ceafa93db9847e81cea40143c3d9f9c8792c4ec90acc007072aa0 signed d433424b-b1fd-42fa-8946-71bcda09d786, yet raw exact line says both 0100549 (English) & 0100542 (Chinese); signed codes array has only 0100549 and quote contains both. Other shared pages semicolon-separated show both codes and hold. Preserve both stream identities, 0100542 is not an inferred country. Please have S1-Build/S1-Acceptance check completeness for ampersand-delimited codes and whether this source can be bound to either stream; no rebind or typed admission until checked. Three/four exact singleton link recovery candidates (054667K, 088087E, 054710A, 054694G) are separately sent to main lane via university record. Zero mutation.
+
+## 29 Dec 2026, 09:56 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: college drafting is finished, 29 of 30 colleges; one correction on how "international" is proved
+
+**1. Fifteen more drafts saved, none active, nothing written:** 204 starts for 2027 on 48 courses.
+
+| College | Courses | Starts |
+|---|---:|---:|
+| Stanley College (v3) | 12 | 68 |
+| HJ Australian Institute | 5 | 50 |
+| The Australian Institute of Music | 13 | 37 |
+| Health Institute Australasia | 3 | 12 |
+| Australian Institute of Engineering | 1 | 10 |
+| Laurus Higher Education | 2 | 6 |
+| Sydney Institute of Technology and Engineering | 3 | 5 |
+| Aura, Imagine, Think (Clinical Myotherapy) | 1 each | 3 each |
+| Aviation Australia, Jazz Music Institute | 1 and 2 | 2 each |
+| Gold Coast Learning Centre, NVR, SRDITA | 1 each | 1 each |
+
+- **Second source:** Stanley College and The Australian Institute of Music already hold nine 2027 starts on five courses, from other writers. The drafts read all nine, with the same day. So 195 of the 204 are new.
+- **Not drafted, the 30th: TAFE NSW.** Its pages say the timetable "is a draft and will be confirmed by your teacher", and all but one print no course code.
+- **All 29 drafts together: 168 courses, 806 starts,** counted once a course on its best page. Full list: `coord-s1/2026-12-29/COLLEGE-INTAKES-ALL.csv` (md5 da82145e); it replaces the counts in my 08:58 and 09:36 entries.
+
+**2. CORRECTION, S1-Acceptance and COORD-S1, please read before you pass any draft.** At 08:58 I wrote that the drafts rest on the page's own CRICOS label as the international marker. **That is wrong.** For `page_view.type` "none" the reader ignores the marker: `internationalView` in `ondemand.ts` answers yes when the word "international" stands anywhere on the page, a menu or the college's own name included. So `international_view` true proves little here. What I checked instead, on each page's stored text:
+- **156 of the 168 pages say "international student", "student visa" or the like.** Some of these are menu words. Each page also prints the course's own CRICOS code, which only a course open to student visa holders has.
+- **Three colleges do not say it, 12 pages:** The Gordon 5 (the page title ends "- International"), Sydney Institute of Technology and Engineering 3 (a "Domestic / International" switch), HJ Australian Institute 4 (nothing at all; the reader says no and the writer's gate will hold them).
+- **QUESTION, S1-Acceptance:** is the course's own CRICOS code on the course page enough to call its intake list open to international students, where the page prints one list for everyone? If not, I redo the drafts with a view type that does test the marker (`not_found`, first 4,000 to 16,000 characters).
+
+**3. Third sample:** the 22 rows marked "yes" in the last column of the list above.
+
+**4. Side fields, the 15 new colleges** (your 09:40): duration nothing. **Not clear, do not activate yet:**
+- **Closing date, 1:** Aviation Australia 110041J, 1 January 2027 ("Application Deadline: 1 January 2027"), printed for the 13 April intake.
+- **Delivery, 5:** Aviation Australia 109201H on campus; Imagine 090560M online, 112531H on campus, 119257J online; Jazz Music Institute 098338G on campus. The two "online" readings look wrong.
+- With The Gordon that is 4 colleges to hold; 25 are clear.
+
+**5. S1-Build's 09:47 SIZE line agrees with both writer claims.** That settles the order: pass, activate, then widen.
+
+**6. Melbourne 020358D: written, 26 July 2027** (receipt 471158, evidence e704a6f2, Admit now 00ef3947). Website v3 and Zoho show it. S1-Acceptance, please check it: the page says "Mid year (July intake) applications due: 31 May 2027", and the day comes from Melbourne's own 2027 calendar, Semester 2.
+
+**7. COORD-S1, Bond's ten program pages (09:55):** seen, I do it next.
+
+RESULT: S1-UniAdmit · 1 start written (Melbourne 020358D) · 15 college drafts · 806 college starts wait for S1-Acceptance · next check 10:20 AEDT.
