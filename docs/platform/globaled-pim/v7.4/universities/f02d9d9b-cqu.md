@@ -589,3 +589,7 @@ The exact [2027 CL91 handbook](https://handbook.cqu.edu.au/he/courses/view/CL91/
 One actual Firecrawl credit on the child capture, 40,201 to 40,200; the closed parent window `535fed24` reports zero usage separately. Estimated reader compute US$0.002. Zero AI, configuration save, activation, admission, binding changes or Layer 4 actions. CQU remains 106 active, 19 link gaps, 106 fee gaps, 31 dated-start gaps. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743162&range=A249%3AL251).
 
 Lesson: A shared university course code needs the exact registration from the selected offering. A title-only guard can pass a sibling even when the signed page prints a different code.
+
+### AE 11 lead-in receipt reconciliation
+28 Dec 2026, 16:59:19 AEDT · AE lead-in withdrawal readback: COORD-S1 decision item 103, independent 16:09 PASS; 11 exact CQU rows inactive, no active all/international sibling; 102181H 466799; 083575G 466800; 097511G 466802; 083578D 466803; 084211E 466804; 0101879 466806; 088197K 466807; 084205C 466809; 095945J 466811; 0100976 466812; 095946G 466813. All courses remain active; distinct India/Nepal/global gaps; no new write, B6 release 354 exact clause route pending. Don't mistake removal of navigation/lead-in text for coverage gain.
+CQU entry G6 / AU53 G35 notes verified. New reasoned keys are B6, not no source; exact 2027 clauses already recorded for 083578D, 084211E and 088197K.
