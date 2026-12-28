@@ -2896,3 +2896,17 @@ Finished: 28 Dec 2026, 13:15:01 AEDT
 STARTED 28 Dec 2026, 13:18:28 AEDT · restart · English-only AU53; reload mandates and current exact restart, verify new dispositions and live coverage, continue next eligible university source integrity/readiness.
 
 CLAIM 28 Dec 2026, 13:21:06 AEDT · Charles Darwin University · 6f5cb7f7-7c70-4c06-970f-f368c3a786e2 · english · S3-FieldConfig-EN · 11 gaps; 12 exact retained scope leads for independent review, no replay.
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:22:57 AEDT · EN retained review 12 rows / 6 keys: 8 withdrawal proposals (0101375, 0101689, 0102122, 107552A; other registration, domestic/incorrect test group or same overall without applicability), 4 HOLD/correction (053291A current own fee code/HDR all-applicant scope, 097217C historic own teaching IELTS7/all7). Exact rows, signed source/hash and proposed disposition in university record. No withdrawal or admission before independent PASS and governed receipt. 11 existing reasoned gaps unchanged; English off/B6. No new reader job/capture or gain. Record 59849197d29194121b9ce57f1bf25f2d23ea09b4; exact keys:
+- 0101375 7aac3941-65ce-4638-9c10-27295ec844a1 55a1eec1-983c-4667-8f34-c542ed5c8b63 withdrawal review
+- 0101375 f478d3dd-0793-4a76-899d-3d5416987970 55a1eec1-983c-4667-8f34-c542ed5c8b63 withdrawal review
+- 0101689 1332fa76-3689-4b17-9f3d-501ac6a2524f 2fab4fdb-13b4-4ef0-83b4-81933f8a0e6f withdrawal review
+- 0101689 d67b5708-0fb4-4f4c-ad8c-6b965c47c6a2 2fab4fdb-13b4-4ef0-83b4-81933f8a0e6f withdrawal review
+- 0102122 26dd64d6-ab2b-44ea-b3b2-a1e22f7c1236 509b4bcc-6696-4bf6-9162-2ac693382dac withdrawal review
+- 0102122 c30e500b-b4d3-4a5e-aa02-da1eb300d4b9 509b4bcc-6696-4bf6-9162-2ac693382dac withdrawal review
+- 053291A 47c2b19e-c1b3-4a65-bc8d-a023f0f403d9 cca93169-e2b0-4df9-a722-7ecd8629ea40 HOLD/correction
+- 053291A c82c1524-7451-4a6f-8272-516ad9a2b413 cca93169-e2b0-4df9-a722-7ecd8629ea40 HOLD/correction
+- 097217C 7ae9a96d-0cbe-44e1-b3a6-4d232321bf2c 96c9e639-d1ae-492b-beed-27bc9f5d2e32 HOLD/correction
+- 097217C a179a38e-bb28-4c77-a088-3c08001b5584 96c9e639-d1ae-492b-beed-27bc9f5d2e32 HOLD/correction
+- 107552A e33999e4-96e1-4008-9728-7a65255b5cc4 96cf441b-0f7d-4e3c-bbd2-4b5c8cb785bc withdrawal review
+- 107552A eabdc2fc-215f-4a76-8973-5de3dc593a2a 96cf441b-0f7d-4e3c-bbd2-4b5c8cb785bc withdrawal review
