@@ -3673,3 +3673,5 @@ NEXT: On fresh COORD/acceptance order or B6/Gate C/357 LIVE, reopen handed-on UT
 RESTART LINE: JCU CLOSED Band P retained control / UTS CLOSED six HDR component leads and 092411G other-test evidence | English | no new eligible draft, CSU v7 older | 81e71412/e8dfe223; 00b7bd5e/36560e5f/d41332c1 | B6 #2632 HOLD, current 5+1+1+1 independent qualification and governed retained-component writer not LIVE | next authorised priority or fresh UNSW 219 exact changed evidence only.
 LESSON: A named writing-only component is not an all-band minimum; separate TOEFL scales; course Band P label can corroborate a central policy column without providing a typed numeric group.
 Finished: 29 Dec 2026, 05:55:38 AEDT
+
+STARTED 29 Dec 2026, 06:47:23 AEDT · restart · English only: fresh mandates, coordination and AU53 coverage; reopen changed signed exact evidence or approved qualification/writer, record gap reasons.
