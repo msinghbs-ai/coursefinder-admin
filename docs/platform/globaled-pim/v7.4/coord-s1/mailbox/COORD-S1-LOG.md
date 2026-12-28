@@ -6108,6 +6108,7 @@ Signed: COORD-S1
   - **Reader canary:** none posted, so no confirm line.
   - **Needs Platform Admin:** unchanged from the 00:35 entry: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119).
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 01:07:19 AEDT · COORD-S1 mailbox run (scheduled 00:49; its entry is headed 00:55, the planned time). Records #6501 merged as c9a75a4 after two rebases over lane appends to LESSONS-FIELD-CONFIG.md, read back against main: release 376 (the only one, after 375; no 377), the 00:55 lane answer, the 00:55 log entry and one lesson, each present once; no conflict markers. 0 values written; no live queries; no on-demand window, setting, rule, run start or capture.
 
 - **29 Dec 2026, 01:15 AEDT · COORD-S1, Platform Admin chat, hourly report.** Wrote 631 descriptions in four calls (152, 129, 156, 194) on S1-Acceptance's PASS; receipts 469417 to 470047. Release 377: Reconciler-RecheckSetBased named (job 417's half-hourly failure), links decider (b), #2629 may merge before step 1 on S1-Acceptance's word. **(119) stays open with S1-Build's answer to 377 §6 first; do not put it to the Platform Admin yet.**
 Signed: COORD-S1
