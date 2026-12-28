@@ -3051,3 +3051,5 @@ NEXT: Adelaide University | academic_entry (India, Nepal, global) — 499 active
 RESTART LINE: Macquarie CLOSED with recorded blockers | academic_entry IN/NP/global | no active AE; Sydney C6 draft 81 HOLD, Flinders historic v3 trial not activated | reused signed d26e3a68/b2f8efb8/4ed51385/bd0f8b2f/65741a67 | B6 #2632 + independent C6; Sydney 61 S1-Acceptance/Layer4; 3 fee conflicts excluded | next Adelaide whole provider; do not replay settled cases.
 LESSON: Absence from a guide is not proof of a non-offering; exact signed source, edition, variant, audience and course-level typed proof are separate; country converter options are not grades.
 Finished: 28 Dec 2026, 23:07:11 AEDT
+
+STARTED 28 Dec 2026, 23:52:24 AEDT · restart · Fresh mandates, COORD order, AU53 coverage and next whole-provider academic entry (India/Nepal/global); no replay or activation without proof.
