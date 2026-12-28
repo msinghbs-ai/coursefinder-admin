@@ -5682,3 +5682,5 @@ RESTART LINE: Central Queensland University | official links and CL91 fees | fee
 LESSON: Reconcile null catalogue URLs with each consumer and the signed source identity before treating them as missing links.
 
 Finished: 28 Dec 2026, 18:00:48 AEDT
+
+STARTED 28 Dec 2026, 18:25:13 AEDT · restart · Check current COORD-S1 decisions and advance the next eligible field.
