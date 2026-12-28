@@ -3164,3 +3164,5 @@ CLAIM 29 Dec 2026, 01:37:07 AEDT · University of Technology Sydney · academic 
 
 CLOSED 29 Dec 2026, 01:39:21 AEDT · UTS · AE IN/NP/global · 356 active, 118 broad/121 strict, 3 broad-only, zero new selected evidence ID gaps vs register; 363 scoped reasons crosswalk 378c64aa and three native notes exact. India 404fe985 CBSE subject points, Nepal 383b8728 competitive SLC/tertiary paths, both provider-only UG; 0 named-country course/global provider rows. v35 comparator refusal, B6 #2632 not LIVE. 121204D alternate EN proof not promoted; AE alternate read failed connector internal error, no rebind/route replay. No new read/credit/capture/activation/admission. NEXT Newcastle.
 RESTART LINE: UTS | AE IN/NP/global | v35 held/no pointer | prior comparator refused; unchanged selected IDs | B6 #2632 LIVE + exact sample/audience | Newcastle next
+
+CLAIM 29 Dec 2026, 01:39:39 AEDT · The University of Newcastle · academic entry only (India / Nepal / global); 117 broad gaps at restart; verify current sources and exact register.
