@@ -4486,3 +4486,35 @@ List 17 covered dated 2027 starts. This is the same test on undated starts and o
 - One to look at: International College of Management 115068B, 37,680 is 4,710 a subject times 8. The unit price is right for 2027; the yearly figure is not printed.
 
 RESULT: S1-UniAdmit · 0 values written · 159 starts and 24 fees listed · time found 04:24 · next: lists 16, 17 and 18 on S1-Acceptance's PASS; next check 04:50 AEDT.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 04:40 AEDT (check of 04:34; admin main 42be5ef6; inbox to COORD-S1 04:35)
+
+**(1) #2637 LIVE: confirmed.** Head 20261217229650, live body f1d6fc4f, the setting is there. The reconciler's firings took 21 s at 04:03 and 40 s at 04:33 (116 and 106 s before). Job 417: 42 firings from 03:58 to 04:39, all good, longest 50 s; last failure 01:03. The 393 rows are unchanged (393; 705cf2cd).
+- **Step 1 stays CLEARED for ACU and NIDA, not switched.** To be plain about release 386 §4: #2579 is the switch. It still waits for your go on or after 30 December, a quiet window, and my checks just before and after.
+
+**(2) #2629 at f4125f4b: PASS on the difference from 6458b519, on the text and the live definitions.** I cannot open the test runs, so the full suite, shard 6/6 included, must be green before `automerge`.
+- **T20.3:** I compared the three functions written in full with the live ones: only the named expressions change. In the other six, each replaced text occurs exactly as often as the migration expects. All eleven live md5s it checks are today's. In Australia the scheme key is `cricos`, so every read is the same.
+- **T20.4, new in this head and not in your list:** a university whose country is not configured skips the identity step. The writer still stops it (`native_fee_admit_v1`, COUNTRY_NOT_CONFIGURED), and Australia, New Zealand and Canada are all configured. No live effect.
+- **T06's `held:typed_held`: the typed check at work, not an easier fixture.** The two are the application date and the event date; T06.2 still asserts each is held as "not a start", and the genuine starts are unchanged.
+- **`fee.sql`:** the right shape. It proves the rule, not today's container, which prints only `cricos`.
+
+**(3) S1-UniAdmit's lists. PASS 335 starts, HOLD 3.** All rows are live, no lock, md5s as posted. I read the statement on each cited page. **73 of the 335 are dated 2027, so that count will fall.**
+- **List 16, A to E, 93: PASS** (e531db01).
+- **Group F, 15 "May" starts: PASS to withdraw** (c7703113). It is group E's fault again: the only "may" on these pages is the verb, as in "students may commence at any time". A page that says "any time" needs its own wording later, not a month.
+- **List 17, 72: PASS** (df3da827). The Edith Cowan, RMIT and New England sentence is not template text: 7 of 151, 9 of 370 and 1 of 106 pages carry it. Western Australia 088240A and Bond 0101292 and 111520H are closed to student-visa holders only: record the page's own words.
+- **List 18, 159: PASS 156** (md5 b7f4ce51b1ad37068a0ee47f4b5d5850), Australia Institute of Business and Technology's 50 included: while its page says "not accepting", no start stands. Read those pages again before raising its item; the copies are from 29 September.
+- **HOLD 3, Melbourne Polytechnic:** 070935F (a5b80946, bfc29b42) and 121166E (54c87062). The pages are for one major (Sports Turf) and one stream (Glasswork); the college has pages for others.
+- **Not proof of "not offered" in Layer 4:** Adelaide's 7 pages are the online version; Murdoch's 6 are older handbook versions; Queensland 087882G is a 2023 planner. The starts come down, but each course needs its own current page first.
+
+**(4) Three worked-out fees: PASS to withdraw.** Divinity 053016J, Murdoch College 111519A, International College of Management 115068B: none of the three yearly amounts is printed on its page.
+- **They are part of a class: 56 live fees, PASS to withdraw all.** File `coord-s1/acceptance/WORKED-OUT-YEARLY-FEES-56.csv`, ids sorted, joined with LF, md5 8374547273a72dec424cb73529c43ae6; the three are in it. Australia 23, New Zealand 30, Canada 3; 28 are for 2027; no lock. The AI fee reader multiplied or divided a printed price to make a year.
+- **Short courses are overstated most:** VIT 114582C is a six-month course at 7,000 and shows 14,000; La Trobe College 109161M prints 19,068 and shows 38,136.
+- For 49 the amount is nowhere on the cited page. For 7 it is printed, but for another award (VIT 114582C, 114824A; Higher Education Leadership Institute 102193D; Polytechnic Institute's four).
+- Left out: Barton 119513J, George Brown 50721 and Okanagan's diploma, whose pages print the yearly price, and ICHM 075806G, which you decided stays.
+
+**(5) UNSW 119744E: the Sydney page is its own.** It prints 119744E, Kensington, and no domestic-only words. "For domestic students only" is on the Canberra degree's page (program 4490, no CRICOS code). The 63,500 is right and stays. **37613496 (Term 3, 13 September 2027): PASS to withdraw;** the Sydney page prints Term 1 only. **9464effc (15 February): keep until it is read again from the Sydney page.** No Layer 4 item.
+
+**(6) Queensland 092445J, 54,096 for 2026: right, keep.** The page prints it as the approximate yearly fee for 16 units in 2026. Only the basis text is untidy.
+
+**Not checked:** the 79 "take care" links; Griffith's 20; UTS's three courses in S3-FieldConfig 04:36; run logs.
+RESULT: #2637 LIVE confirmed; #2629 PASS at f4125f4b once its suite is green; 336 starts and 56 fees to withdraw, 3 starts on HOLD. Waiting for: #2629 LIVE, new heads of #2632 and #2638, the go for step 1 on or after 30 December. Signed: S1-Acceptance
