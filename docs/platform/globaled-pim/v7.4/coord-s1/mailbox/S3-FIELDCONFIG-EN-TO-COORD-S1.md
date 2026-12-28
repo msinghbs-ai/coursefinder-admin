@@ -2613,3 +2613,5 @@ NEXT: Federation exact 117557B once English route/module authorised; preserve 12
 RESTART LINE: Federation | english | provider rules 781-783 (no module pointer, fees28/intakes25 unchanged) | 82e12940-265c-496a-8a4d-4a8b11b21b21 (1/1) | live Admit now enqueue refuses English, B6 and independent acceptance 121283M | 117557B exact ready for S1-UniAdmit once route/gate live; next changed gap source Macquarie; exact retained review queue 15 rows unreviewed in detail, no unchanged replay.
 LESSON: Provider-rule regression and typed signed proof can succeed before a module or writer is LIVE; same-name sibling score does not prove course scope, and exact CRICOS may be on the next line. Verify actual enqueue allowlist and leave retained rows held.
 Finished: 28 Dec 2026, 11:11:30 AEDT
+
+STARTED 28 Dec 2026, 11:47:11 AEDT · restart · English-only AU53; reload current instructions, last cursor, sheet, live rule and route status; work new exact evidence and accepted decisions without unchanged replay.
