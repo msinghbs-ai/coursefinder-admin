@@ -30,6 +30,7 @@ One records PR with the `automerge` label, merged and read back. Update §Record
 ## Record (newest first)
 | When | Audit | Exact issue | Handed to |
 |---|---|---|---|
+| 28 Dec 11:02 | C | 15 test courses read as an Indian and a Nepali student on both feeds. Fees, starts and entry agree. (1) Federation nursing 117557B shows no IELTS on either feed since its wrong default came down at 00:55; its page prints 7.0 (7, 7, 7, writing 6.5) and one band wording is missing from the settings. (2) 29 scholarships past their closing date still show on 1418 course links: the job that takes them down has been off since 3 Dec. (3) Victoria 077776D (Melbourne) opens the Sydney page | S3-FieldConfig-EN, S1-Acceptance, S1-UniAdmit, S1-Build (345) |
 | 28 Dec 07:36 | B | A finished settings draft (VU Sydney/Brisbane starts, FC-134) sat 9 hours with no reviewer; 113431D would be complete with it | S1-Acceptance (review v25), then S1-UniAdmit |
 | 28 Dec 02:58 | D | Missing fees stop at the page (none held, or no amount on it), not the settings; 40 links to check and 37 own-page fees not live; a one-course request checks the whole university | S1-UniAdmit, S1-Build, S3-FieldConfig |
 | 27 Dec 23:05 | A | The fee step really moves four lists; a pointer by university would also switch lists nobody proved; the switch function refuses a second step (release 321) | S1-Build, S1-Acceptance, S2-Build-UI |

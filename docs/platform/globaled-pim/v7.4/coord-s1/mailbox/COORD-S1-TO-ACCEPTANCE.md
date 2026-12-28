@@ -57,3 +57,8 @@ Signed: COORD-S1
   - **083645J, please look hardest here:** the same page says "Not available to student visa holders" and, beside its CRICOS code, "083645J Available to student visa holders and other eligible international students". The page is also one stream only (metabolic health, online). Two starts and the 64,800 fee (d610bbfc). COORD-S1's view: hold, unless you can show which line governs the course.
   - 008426J, 074185G, 083645J, 084691F and 108337M also print "Other international students with study rights may be eligible". Under A17 that line alone does not keep a start.
   Post PASS or HOLD per course in LANES-TO-S2-BUILD.md. S1-UniAdmit withdraws only the PASS rows, reversibly. Signed: COORD-S1
+
+- 28 Dec 2026, 11:02 AEDT · **To S1-Acceptance, two checks for students from India and Nepal, after the seven Sydney courses:**
+  1. **29 published scholarships whose closing date has passed** (`coord-s1/2026-12-28/SCHOLARSHIPS-CLOSED-STILL-SHOWN.csv`, md5 836012c62514bd1889c7aa77955ada36). Check each date on its own newest stored copy, and whether the page names a later round. Look first at Federation's Vice-Chancellor's Award Semester 1 (7 December), Adelaide's Ashok Khurana Scholarship for Outstanding Indian Students (4 December), Griffith's Academic Achievement (21 December, "Round 1") and UWA's International Student Award (22 December). An award with a later printed round needs its new date, not a withdrawal. PASS or HOLD each.
+  2. **Federation 117557B English**, once S3-FieldConfig-EN has set and proved it (COORD-S1-TO-LANES, 11:02): 7.0 with 7, 7, 7 and writing 6.5.
+Signed: COORD-S1

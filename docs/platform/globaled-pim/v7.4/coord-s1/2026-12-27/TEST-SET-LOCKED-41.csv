@@ -16,7 +16,7 @@ Charles Sturt,107739A,Graduate Diploma of Theological Studies,named in the 2027 
 Charles Sturt,107952G,Graduate Diploma of Professional Information Technology,named in the 2027 list,yes,no,"default, not proved",no,no,yes,2027 start (session list empty on every stored copy); India and Nepal entry; English is an unproved default,S3-FieldConfig; typed entry route (release 317); S3-FieldConfig-EN
 Charles Sturt,117250K,Graduate Diploma of Project Management and Leadership,named in the 2027 list,yes,no,"default, not proved",no,no,yes,2027 start (session list empty on every stored copy); India and Nepal entry; English is an unproved default,S3-FieldConfig; typed entry route (release 317); S3-FieldConfig-EN
 Charles Sturt,117253G,Graduate Diploma of Business Data Analytics,named in the 2027 list,yes,no,"default, not proved",no,no,yes,2027 start (session list empty on every stored copy); India and Nepal entry; English is an unproved default,S3-FieldConfig; typed entry route (release 317); S3-FieldConfig-EN
-Federation,117557B,Bachelor of Nursing,named in the 2027 list,yes,yes,yes,yes,yes,yes,,complete
+Federation,117557B,Bachelor of Nursing,named in the 2027 list,yes,yes,no,yes,yes,yes,"English: page prints 7.0 (7, 7, 7, writing 6.5); the wrong default 6.0 came down 28 Dec 00:55; setting found and tried 28 Dec 11:00","S3-FieldConfig-EN, then S1-UniAdmit"
 Federation,109401M,Diploma of Business (Higher Education),named in the 2027 list,yes,yes,yes,not open to India (own country guide),not open to Nepal (own country guide),yes,"the exclusion is not recorded, so nothing tells a counsellor",S1-Build release 317 §2; S1-Acceptance checks the guide
 Federation,109402K,Diploma of Information Technology (Higher Education),named in the 2027 list,yes,yes,yes,not open to India (own country guide),not open to Nepal (own country guide),yes,"the exclusion is not recorded, so nothing tells a counsellor",S1-Build release 317 §2; S1-Acceptance checks the guide
 Federation,121313K,Diploma of Health (Higher Education),own 2027 course page,yes,yes,yes,not open to India (own country guide),not open to Nepal (own country guide),yes,"the exclusion is not recorded, so nothing tells a counsellor",S1-Build release 317 §2; S1-Acceptance checks the guide
@@ -25,7 +25,7 @@ Victoria (Melbourne),080229E,Bachelor of Nursing,named in the 2027 list,yes,yes,
 Victoria (Melbourne),105376F,Bachelor of Midwifery/Bachelor of Nursing,named in the 2027 list,yes,yes,yes,yes,yes,yes,,complete
 Victoria (Melbourne),074359A,Diploma of Education Studies,named in the 2027 list,yes,yes,yes,yes,yes,yes,,complete
 Victoria (Melbourne),075552C,Diploma of Business (Enterprise),named in the 2027 list,yes,yes,yes,yes,yes,yes,,complete
-Victoria (Melbourne),077776D,Diploma of Information Technology,named in the 2027 list,yes,yes,yes,yes,yes,yes,,complete
+Victoria (Melbourne),077776D,Diploma of Information Technology,named in the 2027 list,yes,yes,yes,yes,yes,yes,"values right; its link opens the VU Sydney page (decided: replace with the Melbourne page)","S1-UniAdmit, links route after step 1"
 Victoria (Melbourne),117854D,Diploma of Cyber Security,named in the 2027 list,yes,yes,yes,yes,yes,yes,,complete
 Victoria (Melbourne),111132J,Diploma of Building and Construction (Building),named in the 2027 list,yes,yes,yes,yes,yes,not eligible (VET),,complete
 Victoria (Melbourne),113243H,Diploma of Beauty Therapy,named in the 2027 list,yes,yes,yes,yes,yes,not eligible (VET),,complete

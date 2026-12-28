@@ -422,3 +422,9 @@ The question he answered: "Do you want me to take down those two Otago Polytechn
 - **Not covered by this yes:** the engine name Reader-AudienceOutcome. It was not in the question, so it stays on his list.
 - **S4-SCH** restarted read-only (relays COORD-20261228-003 and 005).
 Signed: COORD-S1
+
+## Decided by COORD-S1 under the 26 Dec 22:44 delegation (28 Dec 2026, 11:02 AEDT)
+- **Victoria 077776D (Melbourne):** `replace` its link with the Melbourne page that prints its own code. Through the links route only, after step 1.
+- **Closed scholarships:** the platform's own expiry step is kept and runs daily again (release 345 §2). The 29 now past their date come down only after S1-Acceptance's check.
+- **D74 country gate (#2629):** by register scheme, no list of countries (release 345 §1).
+Signed: COORD-S1
