@@ -629,3 +629,9 @@ Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](.
 ### EN governed 15:21 receipt closure
 28 Dec 2026, 15:59:54 AEDT · EN governed receipt readback: 474/499 → 471/499 scored, 25→28 gaps. 3 exact withdrawn rows: 115975M 466761, 115999C 466762, 115977J 466765. Reason: other registration's retained English source; own applicable requirement unproved. Independent PASS 14:58; COORD 15:15 §3; S1-UniAdmit 15:25 report. Canonical exact verified, consumer report not independently repeated, no EN write/activation/gain, B6 held. Prior reason ledger preserved.
 Exact row/evidence IDs [receipt ledger](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md) 347eed5681019510c3b24437c1b1a703af6de77a.
+
+
+### EN source HOLD lifted for independent review (not write permission)
+28 Dec 2026, 16:02:44 AEDT · EN Adelaide prior HOLD superseded: 115995G (57dfe982) and 116001B (a07ee0b1) active IELTS6.5 overall only. Original 5fc4d782-41b1-4aa3-8bee-87c208f6da5d now signed full nontruncated job eb8820fe-b9b3-45fa-b76d-8fbd20e4d622 build ab625ae58695 hash af4295bd6ce0ffa8b92264a993717a8cd2e7862b7837d26d5271db1283879bc9. Own CRICOS zero; prints other active 116007G/116009E/116011M; IELTS6.5 all6. Each 11 exact signed course/URL/provider-linked PDF copies, zero own-code hits and no truncation; no English course/row/provider lock or L4 review. 2 exact independent withdrawal proposals per COORD 14:30; no score transfer or lifecycle decision. 471/499 scored, 28 gaps unchanged pending actual receipt. S1-UniAdmit manifest 7 confirms same signed source; no new EN read/capture/write.
+- 115995G · 57dfe982-c45b-4326-a7ac-0f31a94b4b08 · 5fc4d782-41b1-4aa3-8bee-87c208f6da5d
+- 116001B · a07ee0b1-c43e-444c-96ce-6cac56354ba3 · 5fc4d782-41b1-4aa3-8bee-87c208f6da5d
