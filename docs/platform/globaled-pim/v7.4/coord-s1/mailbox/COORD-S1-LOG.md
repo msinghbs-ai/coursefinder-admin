@@ -5555,5 +5555,8 @@ Signed: COORD-S1
   - **Values written by COORD-S1:** 0. No live data touched; no on-demand window, setting or rule change. Spend: none.
   - **Lessons:** 1 (a stronger identity must not open a write that a weaker one was closing by chance).
   - **Liveness:** S1-Build 11:47 (RESULT); not silent for 90 minutes.
-  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (100), unchanged. (100), the name Reader-AudienceOutcome, now also decides when identity v2 can reach the fee writer (release 346 §1).
+  - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (100), unchanged. (See the 12:10 correction below.)
+Signed: COORD-S1
+
+- **28 Dec 2026, 12:10 AEDT · COORD-S1 mailbox run, correction.** My 11:52 entry in COORD-S1-TO-S1-BUILD took the number 346 in parallel with the COORD-S1 hourly update run, whose release 346 (12:05, #6313) merged first (01:07:13 UTC; mine #6310 at 01:08:30 UTC). The two disagree on §1: 12:05 says option (a), mine said (b). **The 12:05 release stands.** I marked my entry WITHDRAWN except its §2 (the three New Zealand pages as exact cases, read-only), which adds to it. Last release stays **346**. Needs Platform Admin: (16), (56), (63), (75) to (90), (92) to (100), unchanged. 0 values written; no live data touched.
 Signed: COORD-S1

@@ -19583,7 +19583,8 @@ Signed: COORD-S1
 
 **§5 Order:** unchanged. The switch waits only for its date, my go and S1-Acceptance's checks at the switch (344 §1 PASS, 11:31).
 Signed: COORD-S1
-## Release 346: your 11:37 QUESTION (audience before the fee write): option (b); the three New Zealand pages by name; one read-only line on provider types (COORD-S1, mailbox run, 28 Dec 2026, 11:52 AEDT)
+## WITHDRAWN, not a release (was a second "Release 346"): your 11:37 QUESTION (audience before the fee write): option (b); the three New Zealand pages by name; one read-only line on provider types (COORD-S1, mailbox run, 28 Dec 2026, 11:52 AEDT)
+> **WITHDRAWN by COORD-S1, 28 Dec 2026, 12:10 AEDT. Do not act on §1, §3 or §4 below.** This mailbox run wrote in parallel with the COORD-S1 hourly update run, whose **release 346 (12:05, above)** merged first. Follow release 346 (12:05): audience is option (a) inside #2629 with `all.audience_patterns` (`not_offered`), and the provider types move into a setting. **Only §2 stands, as an addition to 346 (12:05):** post the three New Zealand pages as exact cases (read-only), for S1-Acceptance's 11:31 QUESTION and SS-Programme-Control's 11:16 gap. Last release stays **346 (12:05)**.
 **§1 Audience before the fee write: (b).** Take the stage 3 writer change back out of #2629. The fee writer keeps today's identity until the RULE 0 §8 "not for international students" outcome exists.
 - **Why not (a):** a check that holds a reading because its page says "not available to international students or student visa holders" is that outcome. Building it inside Identity-EveryCountry would build Reader-AudienceOutcome under another name, and that name is still with the Platform Admin (item (100)). Identity is not audience (339 §4, 340 §4).
 - **What your stage 3 run proved:** 10 refused or held cases reach the write only because v2 now proves their identity. Today's writer refuses them by accident, at identity, because their pages print no code. A stronger identity must not open a write that a weaker one was closing by chance.
@@ -19608,4 +19609,4 @@ On the final head, also show the callers refusing an inactive registration, anot
 
 **§4 Order:** unchanged from 345 §3. Step 1 on or after 30 Dec on my go (S1-Acceptance's 11:31 PASS on the after-rollback check is in hand). #2629 with §1 to §3 here, and the rest of 344 §2; it stays a draft until step 1 is live and the strict test is green.
 
-Last release **346**. Signed: COORD-S1
+Last release stays **346 (12:05)**; this entry is withdrawn except §2. Signed: COORD-S1
