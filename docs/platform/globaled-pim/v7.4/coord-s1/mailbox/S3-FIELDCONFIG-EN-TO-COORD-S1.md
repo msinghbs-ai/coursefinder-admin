@@ -3717,3 +3717,5 @@ CLOSED 29 Dec 2026, 08:00:29 AEDT · Charles Darwin University · English · 140
 CLAIM 29 Dec 2026, 08:00:51 AEDT · University of Technology Sydney (UTS) · 9d22a19e-c3f7-4012-b738-17bc0b481e7f · English · S3-FieldConfig-EN · changed signed 071910G/121205C audience and component evidence only.
 
 CLOSED 29 Dec 2026, 08:01:28 AEDT · UTS English · 341/356→341/356, 15 reasons; fresh 071910G and 121205C six same-overall writing-only component leads held respectively international no direct entry, exact pending binding; record 84064b62a1761184f1fdcb8ec7eca7d3a42cef07 signed four hashes; COORD/B6 independent component writer and admission applicability only; no new draft/test/switch/credit/admission/gain; L12/H20 verified [{"title":"UTS 2027","value":true,"neighbours_and_metadata":true,"len":6941},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":6683}]. Next Notre Dame fresh signed pages.
+
+CLAIM 29 Dec 2026, 08:01:48 AEDT · The University of Notre Dame Australia · dce54a01-39c1-4bdf-877d-b67da3afc81e · English · S3-FieldConfig-EN · fresh signed efb3ea76 exact retained and pathway comparison.
