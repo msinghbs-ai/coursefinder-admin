@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 00:52 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 01:23 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -12,6 +12,7 @@ Kept by S1-UniAdmit. Current as of 29 Dec 2026, 00:52 AEDT. The lane order given
 
 ## Waiting on the Platform Admin (asked; do not ask again every check)
 
+- Victoria 103254K: 15 February and 26 July 2027 (hidden pair 24b54e1f, 59d5a8e5; own page d361a319). The rows are active but neither feed shows them. Passed and ordered; run only on his own yes in the lane's chat, one course, usual guards.
 - New Zealand 72 fees (receipts 465662 to 465733): stay down unless he writes otherwise.
 
 ## Never touch
@@ -49,13 +50,13 @@ Griffith 417c7a31, 8da0ff54, 13e31675, b59aaca2, 93bbffad, 9e07ef57; Macquarie 4
 
 Deakin College fees v2 and Edith Cowan College fees v1: ready. Nan Tien v3 (3 of 5 passed fees) and UNSW College v2 (none): wait for the `year_not_associated` answer from S1-Build; Nan Tien v1 and v2 superseded. UNSW College v1: wrong, never qualify. Curtin College: waits for a "Stage 1" period.
 
-Withdrawal list 14 (Nan Tien) is done. Deakin College v2 and Edith Cowan College v1 have S1-Acceptance's PASS; COORD-S1 is asked who makes the formal qualify call. Then: 8 Edith Cowan College rows shown under 2026; Deakin College 089916J needs its own row.
+Withdrawal list 14 (Nan Tien) is done. Deakin College v2 and Edith Cowan College v1 have S1-Acceptance's PASS; The qualify call was made on 29 Dec 01:2x and refused both (`fee_basis_unproved`). No college can pass: Admit now's fee writer takes only `university` and `university_college`. College readers stop until S1-Build has a writer for `total` and `first_year`. Then: 8 Edith Cowan College rows shown under 2026; Deakin College 089916J needs its own row.
 
-The 134 link items: split into 55 clean and 79 take care (2026-12-28/LINK-ITEMS-134-CLEAN-OR-TAKE-CARE.csv); COORD-S1 decides through the delegated links route (release 374 §4): the 55 are accepted, to be recorded when it is live. 16 of the 55 propose another address than the right page. Griffith's 23 without an international copy: never capture again, the site always answers with its domestic view; the plain address passes (2026-12-29/GRIFFITH-23-PLAIN-ADDRESS.csv), COORD-S1 is asked.
+The 134 link items: split into 55 clean and 79 take care (2026-12-28/LINK-ITEMS-134-CLEAN-OR-TAKE-CARE.csv); COORD-S1 decides through the delegated links route (release 374 §4): the 55 are accepted, to be recorded when it is live. 16 of the 55 propose another address than the right page. All 134 already have an active official link (101 to the same page), so they are review items, not gaps. True gaps at Adelaide, Sydney, UNSW and Swinburne: 818, of which 2 have a proved own page (Sydney 063747B, 083633B). Griffith's 23 without an international copy: never capture again, the site always answers with its domestic view; the plain address passes (2026-12-29/GRIFFITH-23-PLAIN-ADDRESS.csv), COORD-S1 said yes for 20 (29 Dec 01:15); three with a limit stay out. Use the plain address for the 12 clean Griffith items too.
 
 Victoria (Sydney) fees v25 is live and 092820B has its fee (29 Dec 00:45): done.
 
-ANU 073988B and 078937F: replacement links after S1-Acceptance's PASS.
+ANU 073988B and 078937F: replacement links passed (01:11); bind after ANU's hold is lifted.
 
 The 197 "not offered" candidates: looked up on 28 Dec in both course lists (NOT-OFFERED-197-COURSE-LIST-LOOKUP.csv); no exact title listed. Raised on 29 Dec as Layer 4 items 933 (Adelaide) and 934 (Swinburne); never raise again; COORD-S1 decides.
 
