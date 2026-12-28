@@ -5931,3 +5931,5 @@ Signed: COORD-S1
     - **(115) new name: EntryMatrix-SupersedePendingOnReRecord.** Recording a run again supersedes its pending item instead of leaving it orphaned (Charles Sturt 94b35699). One migration and a rolled-back test.
     - **(116) new name: StaleTwin-RequestedCodeOnly.** The replaced-course hold uses only the code it is given, refuses when that code is not printed or matches more than one course, and checks the old code against the page text. Fixes 5 wrong receipts' "current course" field. One migration and a rolled-back test.
 Signed: COORD-S1
+- Finished (read back): 28 Dec 2026, 20:26:34 AEDT · COORD-S1 hourly run (scheduled 20:19). Records #6433 (STARTED) and #6436 merged as 82dc9b0 and read back against main. Present once each: release 364 (the only one, after 363), the 20:23 lane answers, the 20:23 note to S1-Acceptance, the 20:23 log entry with (111) updated and (113) to (116), and two lessons. No conflict markers. One word lost in the first push was restored before the merge. The Platform Admin was notified by push. 0 values written. Read-only live checks only. No on-demand window, setting, rule, run start or capture.
+Signed: COORD-S1
