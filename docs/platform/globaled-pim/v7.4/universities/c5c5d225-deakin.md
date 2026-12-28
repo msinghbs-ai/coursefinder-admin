@@ -285,3 +285,8 @@ No manual locks or current English Layer4 rows. All originals and selected field
 - 006253G · 7054bcf7-a674-42df-8226-a9587ff371d4 · 8ac566a6-e8d6-46fa-9236-45b3390aeb1f · withdrawal review
 - 006262G · fbb46707-94f2-42fa-92dc-728f446311ef · 8ac566a6-e8d6-46fa-9236-45b3390aeb1f · withdrawal review
 - 006265D · 257c2c3e-a571-491d-8686-8b247ce22693 · 8ac566a6-e8d6-46fa-9236-45b3390aeb1f · withdrawal review
+
+
+### EN governed receipt reconciliation (read-only)
+28 Dec 2026, 14:07:56 AEDT · EN governed receipt reconciliation: 229/236 → 225/236 scored, 7→11 gaps. 4 exact EN rows withdrawn by S1-UniAdmit after independent 13:53 PASS; 4 new reasoned blanks: 006249D, 006253G, 006262G, 006265D (other-registration evidence; applicable own GOLD2 not proved). Receipts 466512, 466513, 466524, 466556. Existing reason ledger preserved; no EN writer/switch/gain. B6 held. Exact rows and lifecycle readback 5db084ba.
+Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet Deakin 2027 L12 / Field Configuration AU53 H26 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
