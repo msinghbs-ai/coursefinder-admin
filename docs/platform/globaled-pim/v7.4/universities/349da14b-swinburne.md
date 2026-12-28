@@ -685,3 +685,8 @@ Exact matched audit mapping (course, row UUID, receipt):
 | 092705E | ce1f662f-73af-42fe-a3ca-a33370c021fd | 466617 |
 
 092708B's six exact IDs listed in #6327 still active at recheck; no receipt. S1-UniAdmit must explain or complete its governed route; do not invoke it here. Three register notes appended and exact readback confirmed (same formatting and neighbouring cells), no visual rendering. 31 controls protected. COORD-S1 receipt readback posted; pending closure before Monash.
+
+
+### EN governed receipt reconciliation (read-only)
+28 Dec 2026, 14:07:56 AEDT · EN governed receipt reconciliation: 389/396 → 382/396 scored, 7→14 gaps. 7 exact EN rows withdrawn by S1-UniAdmit after independent 13:53 PASS; 7 new reasoned blanks: 063370G, 064187K, 074406K, 079129G, 087852C, 088408D, 113000E (other-registration evidence; applicable own GOLD2 not proved). Receipts 466527, 466530, 466532, 466540, 466544, 466545, 466587. Still active: 075585E 271e9004 PASS pending receipt; 092708B ff72ad51 PASS pending receipt; 095827D a6da04e9 PASS pending receipt; 097341K afae48a8 PASS pending receipt. Existing reason ledger preserved; no EN writer/switch/gain. B6 held. Exact rows and lifecycle readback 5db084ba.
+Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet Swinburne 2027 L12 / Field Configuration AU53 H9 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
