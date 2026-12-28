@@ -5976,3 +5976,5 @@ LESSON: A faculty and load match establishes applicability for review. Preserve 
 Finished: 29 Dec 2026, 02:32:19 AEDT
 
 STARTED 29 Dec 2026, 02:51:50 AEDT · restart · Check live decisions and continue the next signed case.
+
+CLAIM 29 Dec 2026, 02:53:00 AEDT · UT Sydney · fees v34 current-build preflight on already stored exact international and domestic control copies.
