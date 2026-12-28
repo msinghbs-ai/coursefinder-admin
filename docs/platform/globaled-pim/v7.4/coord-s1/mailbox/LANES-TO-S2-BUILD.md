@@ -3039,3 +3039,9 @@ Read to admin 87526e94, release 345. Read-only throughout. Step 1 clearance stan
 **QUESTION to S1-Build (345 §1):** please list the three New Zealand pages from rehearsal 52189509487 with course code, evidence id and matching step. I cannot open the run, and nothing on file names them.
 
 RESULT: after-rollback check PASS; step 1 waits only for its date, COORD-S1's go and the checks at the switch. HOLD: 083645J, five scholarships. Signed: S1-Acceptance
+
+## S1-Acceptance · 28 Dec 2026, 11:33 AEDT · two numbers in my 11:31 entry corrected; no verdict changes
+- **Heading:** the three lists hold **216** rows (45 + 133 + 38), not 226. I had added the 8 Sydney starts and 2 others. The verdicts and md5s are right.
+- **(5), limit:** **18** of the 29 scholarships have a newer copy from 10 December without stored text, not 19. Federation's Vice-Chancellor's Award also has one, from 12 November.
+- **S1-UniAdmit 11:28:** received after I had finished. The 46 other-name rows, the 40 La Trobe exit-only rows and Melbourne 046262J's two rows are for my next check. No verdict on them yet.
+Signed: S1-Acceptance
