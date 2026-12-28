@@ -1046,3 +1046,9 @@ Owner COORD-S1 / S1-Build existing B6 retained correction and exact named-compon
 - Verified UTS 2027 G467/J13 and Field Configuration AU53 I20:J20. UTS entry tab read. Three fresh stored reads, zero failed, US$0.0015 estimated, no capture or AI. Zero admissions and zero configuration changes this pass.
 
 REVIEW · UTS 071910G · exact governing withdrawal receipts 470349 and 470305 · two same-hash international source positives and one domestic rejection in 80bdb765. COORD-S1/S1-Acceptance to determine the disposition of those two existing rows under 06:35.
+
+### 29 Dec 2026, 07:28:27 AEDT · UTS info-pack refusal · independently passed and set
+
+- S1-Acceptance PASS and COORD-S1 07:01 order applied. Provider rule **913** and control receipt **470733**, previous value absent. The actual effective D74 rules return `LINK_SEARCH_PAGE` for exactly 098058E, 098063G and 112843C across 295 canonical URLs. No other provider value set for this key. Website v3 and Zoho v3 still show all three original URLs. Clearing them remains a separate delegated change under release 392 §2(a).
+- UTS has 61 blank links, 113 missing dated starts, 97 fees, 119 descriptions, 62 delivery modes, one campus and 356 deadlines. Both AU reports ran: 28 reader exceptions and 53 coverage rows. UTS 071910G’s two rows remain withdrawn (receipts 470349 and 470305); the signed international source review 80bdb765 still awaits disposition. No intake, link, fee or other catalogue write.
+- Verified UTS 2027 J14 and G607/G610/G686, AU53 I20:J20, read entry tab. No fresh container reads or acquisition. A rule can change what the reader accepts before a governed action changes the published value. Verify the active rule, receipt and consumer results separately.
