@@ -3304,3 +3304,6 @@ CLOSED 29 Dec 2026, 08:00:59 AEDT · Deakin University · AE India/Nepal/global 
 236 active, 48 broad/90 strict gaps; no AE reader or module. Sheet A1478:L1480/G26 verified; no capture/reader test/activation/admission. B6 and exact scope pending. Next UNE.
 
 CLAIM 29 Dec 2026, 08:01:22 AEDT · University of New England · fa0e0d13-838a-42ff-b6a3-9cea84bd80b2 · academic entry India/Nepal/global · S3-FieldConfig-AE
+
+REVIEW 29 Dec 2026, 08:04:00 AEDT · UNE 096384G · prior Question8 shared-page five retained rows 6d44c6b2-c526-4c60-a318-b1a71ada049b, 7e230038-ec74-4be3-2ca07ad7cd04, 5752f607-b749-48a6-a1f6-bfa61e75c127, 649f04c9-30ea-4ebe-b31a-32aee42cfa5e, 66b9a753-6327-46f7-8ede-f72b893083db. Signed source 1854d888/4e26a487 and current 2092c37d/ab72c847 both print 012207G only; bounded same-URL copies five signed, none own. COORD → S1-Acceptance/Layer4: exact row and lifecycle disposition, no self withdrawal. Full hashes in universities/fa0e0d13-une.md.
+CLOSED 29 Dec 2026, 08:04:00 AEDT · University of New England · academic entry India/Nepal/global · gain 0 · blockers 141 strict gaps reasoned + five-row identity review. 130 active, 46 broad/47 strict gaps. Active ae rules 278/497 but module OFF; B6 selected-companion route held. Sheet A809:L811/G29 verified. No new test/capture/draft/activation/admission. Next AUCD.
