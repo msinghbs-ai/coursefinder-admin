@@ -2822,3 +2822,5 @@ NEXT: Monash, academic entry only — pending independent verdict, verify receip
 RESTART LINE: Monash | academic entry India / Nepal / global | no AE draft or active pointer | existing signed job c2d5aef0-4fd9-4e7b-a1ab-06711f9adea2 | S1-Acceptance review 14 exact retained rows, COORD explicit Layer4 approval decision for 11, B6 | read independent verdict and exact receipts if authorised; preserve 18 siblings; close with reason ledger then next lane-ranked university
 LESSON: Lesson: Monash academic entry — a course's own CRICOS must be searched in the entire signed text and other signed copies before withdrawal; same-title/length variants and historical Layer4 approvals require distinct review, never treat 2021 own-code handbook as current 2027 admission evidence. Job c2d5aef0; 14 row manifest for independent review.
 Finished: 28 Dec 2026, 15:03:54 AEDT
+
+STARTED 28 Dec 2026, 15:54:01 AEDT · restart · re-read mandates, current AE claim and independent evidence/admission decisions; work the current academic-entry university and reason ledger
