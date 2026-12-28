@@ -3392,3 +3392,5 @@ CLAIM 29 Dec 2026, 10:55:15 AEDT · USQ - Sydney Education Centre · 58238b5c-07
 
 - BLOCKER · USQ Sydney · AE · 9 each IN/NP/Global · layer4 · six newly selected older no-code parent copies 5a46553d/eda7612f/aaf4d85e/c60678fa/d9c24d2e/8893ef76, latest signed 6 same URLs no Sydney; 2 mismatch,1 unbound, branch artifacts 0, prior refused/challenge · COORD/registry/main lane · approved Sydney source + exact eligibility; B6 afterwards. Three exact title returns not campus proof. No source replay.
 CLOSED 29 Dec 2026, 10:57:49 AEDT · USQ Sydney · AE India/Nepal/Global · 9 broad/strict gaps, 27 exact reasons verified · gain 0 · record 24d4fa7453de8fd9ec4b840e17a02bc93102e8d7 · sheet A67:L69/G47, Excelsia P0 K200:L202/G43 verified. No switch/read/capture/admit; next Victoria University Sydney/Brisbane.
+
+CLAIM 29 Dec 2026, 10:58:06 AEDT · Victoria University (Sydney and Brisbane) · 0f5373c8-d724-4303-9267-739530a5ce53 · academic entry India/Nepal/global · S3-FieldConfig-AE · 8 broad gaps; central alias/footnote and changed selected identity only.
