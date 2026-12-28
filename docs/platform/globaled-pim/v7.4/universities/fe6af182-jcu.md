@@ -989,3 +989,5 @@ Existing stored query-variant evidence `4502669a-eda7-4ec3-aa1f-c0d1dd342615` ha
 Both live reports reran. AU53 reader exceptions 30. James Cook 129 active, 10 links, 59 fees, 82 dated starts, 129 deadlines missing. Fee v19 is older build and intake v21 current. Zero admission, activation, capture, Firecrawl or AI. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A626%3AL627).
 
 Lesson: For a month-only intake, a fee year and subject-level teaching dates cannot supply the course start. Prove the international offering and intake period on the exact course, then join the approved calendar.
+
+**28 Dec 2026, 14:42:10 AEDT readback.** Both current jobs finished 1/1, exact matching hash `004e5f6396`. Signed fields on `4502669a` reproduce international_view=false, fee null, both 13 September candidates with month-only quotes and `date_in_quote=false`. Both holds stand. Estimated container compute US$0.001, zero capture, AI or admissions.
