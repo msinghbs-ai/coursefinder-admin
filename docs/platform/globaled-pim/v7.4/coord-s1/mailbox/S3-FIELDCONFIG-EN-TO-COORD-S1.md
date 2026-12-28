@@ -3113,3 +3113,9 @@ CLOSED 28 Dec 2026, 15:05:12 AEDT · The University of Notre Dame Australia · E
 
 
 CLAIM 28 Dec 2026, 15:05:15 AEDT · The University of Queensland · e55396d2-869a-46ef-9d17-841c7eab1313 · english · S3-FieldConfig-EN · 12 reasoned gaps; newly posted basic manifests 5/4 exact EN distinct row delta, no replay.
+
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:05:15 AEDT · The University of Queensland English 1 STAY/scope check: 002057M Master Speech Pathology Studies original official policy 12b74f38-5beb-4ced-8e20-1d9f8bb4127c signed 463b7bd2-2dbe-4aef-983a-c144fb1d3e33, explicitly named program IELTS overall7, R/W/L7, S8 matching retained exact row. 16 exact signed course copies no own CRICOS; other 104w basic page 111199A does not invalidate separate named-program table; STAY, verify registration/program scope on B6, no automatic withdrawal.
+002057M | 1318bf7c-4425-4a5d-9382-7d0ebbc1248a | 12b74f38-5beb-4ced-8e20-1d9f8bb4127c | IELTS 7.00 {"reading":7,"writing":7,"speaking":8,"listening":7}
+Record 0daedd426f7001d3bbbbf319c6468fcf0414a66d; no mutation.
+CLOSED 28 Dec 2026, 15:05:19 AEDT · The University of Queensland · English · 12 reasoned gaps unchanged; 1 STAY/scope check, no admission/gain. Sheet UQ 2027 L12/AU53 H25 native value, metadata, neighbours PASS; not visually rendered.
