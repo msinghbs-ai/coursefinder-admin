@@ -5627,3 +5627,6 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 13:49 (RESULT); not silent for 90 minutes.
   - **Needs Platform Admin:** (16), (56), (63), (75) to (90), (92) to (98), unchanged. (99) still open: ratify the 72 New Zealand fees withdrawn at 09:24, or COORD-S1 reverses them by receipt (465662 to 465733). (100) still open: the name Reader-AudienceOutcome. **(101) new:** an engine route for starts printed in a university's own central document by course code (S1-Build 13:48, 349 §2). 10 starts on 5 courses wait on it. **(102) new:** the Australian rows that rest on the official link alone or have a contradiction (about 1,500 fees and 12,800 starts, S1-Build 13:48). Withdraw them, hold them, or leave them until #2629 re-reads them? Any withdrawal is bulk.
 Signed: COORD-S1
+
+- Finished (read back): 28 Dec 2026, 13:52:40 AEDT · COORD-S1 mailbox run (scheduled 13:49). Records #6340 merged ded22e0e and read back against main: the 13:52 log entry with (101) and (102) and one lesson are present; the last release is still 349 (one only); no conflict markers. 0 values written; no live data touched.
+Signed: COORD-S1
