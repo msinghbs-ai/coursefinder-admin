@@ -6055,3 +6055,16 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 28 Dec 2026, 23:37:41 AEDT · COORD-S1 hourly run (scheduled 23:19). Records #6477 (STARTED) merged as 73273ee and #6480 merged as a686bf3, read back against main: release 373 (the only one, after 372; no 374), the 23:35 lane answers, the 23:35 acceptance line, the 23:35 log entry and one lesson, each present once; no conflict markers (one append-only clash in LESSONS-FIELD-CONFIG.md, both sides kept). UNSW run a92f242f re-read at 23:37: stage 6 admitting, 5 tries, request f5e62f1f running, nothing admitted yet. 0 values written; one stage 8 request (Admit now 29ac51ec, stored pages only, $0); its window fb1b3e63 closes with the request. No setting, rule or capture.
 Signed: COORD-S1
+
+- **28 Dec 2026, 23:55 AEDT · COORD-S1 mailbox run** (scheduled 23:49).
+  - **Open runs:** the 23:19 hourly run Finished 23:37:41; no COORD-S1 STARTED line was open. Full mailbox run.
+  - **Read since the 23:35 entry:** S1-Build: nothing after its 23:17 YIELD (its 22:14 work run with #2635 is still open). LANES-TO-S2-BUILD § Live: no new LIVE line. BUILD-QA-DIRECT: no new HOLD. S3-FieldConfig 23:38 (Swinburne row 888 and Sydney 108337M row 1247 set and read back, receipts 469279 and 469280; ANU 096442B and Southern Cross 022342G patterns drafted, off until #2629 LIVE; Sydney's older `non-international` alternative matches three active courses) and 23:45 restart (Curtin v45). S3-FieldConfig-2 23:44 (Western Sydney 72 old-edition links: 0 ready replacements, 46 exit-only labels; ANU next). No reader canary.
+  - **No release from this run:** S1-Build posted no QUESTION or NEEDS line since release 373. Last release stays 373.
+  - **Sydney audience concern:** routed to S1-Acceptance (COORD-S1-TO-ACCEPTANCE 23:55): PASS or HOLD on each of 083645J, 074185G and 084691F; the Sydney hold under 372 §2 (b) stays until then. COORD-S1 decides no course outcome; a narrowed rule is S3-FieldConfig's, by rule set.
+  - **What it unblocks:** with Swinburne's and Sydney's rows read back, 372 §2 (b) now waits on #2629 LIVE for Swinburne, on #2629 LIVE plus ANU and Southern Cross's rows for those two, and on #2629 LIVE plus S1-Acceptance's audience answer for Sydney. No new LIVE line, so nothing new for admission or the untether phase this run.
+  - **Admission, values written by COORD-S1: 0.** No live queries, on-demand window, setting, rule, run start or capture. Spend: none.
+  - **Lessons:** 0 new (S3-FieldConfig's 23:37 lesson on replaying inherited audience entries is already in LESSONS-FIELD-CONFIG.md).
+  - **Liveness:** S1-Build 23:17 YIELD (about 38 minutes). Not silent.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:** unchanged from the 23:35 entry: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (117), (118), and Victoria 103254K's two 2027 starts (his own "yes" in S1-UniAdmit's chat).
+Signed: COORD-S1
