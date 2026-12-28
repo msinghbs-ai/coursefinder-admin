@@ -2920,3 +2920,5 @@ NEXT: Check independent UWA v4 review/receipt (no repeat without changed proof),
 RESTART LINE: James Cook CLOSED | academic entry IN/NP/global; UWA HANDED-ON | trial v4 33b0b864 | ccfec735 | COORD/S1-Acceptance 59 source bands; B6/354/355 and JCU original capture refusal | check UWA independent decision then Edith Cowan → UniSQ, own-host one capture max per university.
 LESSON: A current signed provider-band mapping may prove 59 exact national qualification/rank pairs while omitting an explicitly mapped column; never equate proven=true to complete coverage or a course minimum. A prior-year international guide is a format fixture, not target-year authority; do not bypass robots.
 Finished: 28 Dec 2026, 17:36:49 AEDT
+
+STARTED 28 Dec 2026, 17:51:38 AEDT · restart · Re-read mandates and latest COORD decisions; reconcile independent academic-entry receipts and continue next exact university scope.
