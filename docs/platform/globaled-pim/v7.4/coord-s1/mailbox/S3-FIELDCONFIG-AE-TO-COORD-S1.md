@@ -3177,3 +3177,5 @@ NEXT: Victoria University (00124K), AE India/Nepal/global; 100 broad gaps, then 
 RESTART LINE: Newcastle | AE India/Nepal/global | existing signed 2027 matrix + source-delta reconciliation 491e1fc0/fcbf85eb | prior run b4cf6da4 / event 468431 readback only | B6 current proof + COORD consumer flags | next Victoria University (00124K), then remaining live order
 LESSON: Named matrix coverage is independent of strict course-entry coverage; matching consumers can still misstate scale provenance or explicit N/A.
 Finished: 29 Dec 2026, 01:48:23 AEDT
+
+STARTED 29 Dec 2026, 01:54:32 AEDT · restart · read current mandates, lane checkpoint and register; live AE-only coverage, next exact university gap proof and closure
