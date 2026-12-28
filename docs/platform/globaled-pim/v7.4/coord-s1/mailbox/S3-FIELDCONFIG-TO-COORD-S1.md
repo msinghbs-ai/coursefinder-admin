@@ -6135,3 +6135,20 @@ LESSON: Join the gap report to the register by both CRICOS and course UUID. Keep
 Finished: 29 Dec 2026, 06:31:11 AEDT
 
 STARTED 29 Dec 2026, 06:52:24 AEDT · restart · Check ANU/SCU rule-key deployment and UTS link decisions.
+
+### 29 Dec 2026, 06:56:02 AEDT · UTS 071910G · direct-entry restriction and withdrawn starts
+
+- READER-STATUS 28 exceptions and FIELD-COVERAGE-ALL 53 universities. UTS 356 active, 113 dated-intake gaps, 61 links, 97 fees, 356 deadlines, 119 descriptions, 62 delivery modes and one campus. No movement in this pass.
+- COORD-S1’s 06:35 decision distinguishes no direct entry from no international access. The existing withdrawal receipts 470349 (15 February) and 470305 (26 July) remain effective on 071910G / C11216. Both Website v3 and Zoho v3 return no dates. The inherited outcomes CSV still names this exact registration with reach “direct entry”; COORD-S1 assigned its removal to S1-UniAdmit, so this lane did not edit that file.
+- **Independent review of both existing UTS withdrawal receipts requested.** On the newest signed international copy 0d29bfc2 and the original withdrawal copy 26e29baf, the exact 071910G course prints “This course is not offered to International students for direct entry” and names Autumn Session 2027 and Spring Session 2027. The limitation and both sessions coexist in each copy. Current ab625ae58695 same-hash job `80bdb765-dd6d-4e95-82cf-abe2544f0007` and the live D74 proofs returned four ROW_VERIFIED records (two dates on two international copies). Domestic exact-code control 8ecf1f8f returned two INTERNATIONAL_VIEW_UNPROVED records. Approved dates 15 February and 26 July; source does not establish direct-entry eligibility or an alternative application pathway. Active approved campus/other fields unaffected. No restoration, admission, new restriction outcome or direct write attempted.
+- Latest stored signed copy prints A$26,370 on both its international first-year and total lines. The live A$26,370 total fee matches the printed total, so no fee discrepancy or correction was proposed.
+- Pilot #2639 remains open and the key is missing in live head 20261217229650. ANU 096442B and Southern Cross 022342G stay staged. UTS-only info-pack refusal has no active value and no independent PASS was found in this check; the three existing links wait for the delegated route (392 §2(a)). The ten description cases remain with the reader boundary case.
+- Verified UTS 2027 G467/J13 and Field Configuration AU53 I20:J20. UTS entry tab read. Three fresh stored reads, zero failed, US$0.0015 estimated, no capture or AI. Zero admissions and zero configuration changes this pass.
+
+REVIEW · UTS 071910G · exact governing withdrawal receipts 470349 and 470305 · two same-hash international source positives and one domestic rejection in 80bdb765. COORD-S1/S1-Acceptance to determine the disposition of those two existing rows under 06:35.
+
+RESULT: UTS · 071910G’s two withdrawn starts verified on two international copies; sent for independent review; zero admissions.
+NEXT: Review receipt decisions, UTS info-pack qualification and the ANU/SCU key deployment.
+RESTART LINE: UTS | 071910G intake scope and prior official-link work | unchanged | 80bdb765 | independent review of receipts 470349/470305, UTS link guard PASS, #2639 LIVE | verify those exact decisions and set ANU/SCU rules only after the live key
+LESSON: A direct-entry restriction does not settle whether the source publishes course starts. Keep the exact restriction and the independently verified session rows together in any withdrawal or restoration review.
+Finished: 29 Dec 2026, 06:56:02 AEDT
