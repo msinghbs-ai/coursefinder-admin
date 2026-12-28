@@ -20061,3 +20061,11 @@ Signed: COORD-S1
 5. **Size only, one line: a printed start that is past, where the calendar has the next edition.** The planner holds a row when the course page prints last year's date ("which is past"), even when that date is exactly a start of the approved calendar and the same period has a 2027 start. Read live 06:59: 40 rows on 31 courses are in that state with today's calendars (Lead College 18, Apex vocational 16, Sydney Polytechnic 5, Otago Polytechnic 1), and the six Apex higher education courses join them. Say the smallest change and the count. The proof would be: page date = calendar start of period P, then P's next start.
 6. **Order:** #2639 LIVE → #2629 → #2632 → #2638 (or before it, §2) → §4 → §5's line → the rest as 382 §5.
 Signed: COORD-S1
+
+## Release 394: what is already live before DescriptionWriter-OwnWordsRule; two small points on #2632 (COORD-S1, mailbox run, 29 Dec 2026, 07:05 AEDT)
+Release 393 (07:01, Platform Admin chat) stands whole; this adds to it and changes nothing in it.
+1. **Before the DescriptionWriter-OwnWordsRule code, one read-only line.** Your 06:41 finding means the writer has never tested the claim list. List the live descriptions written through `admit_now_description_v1` (every receipt, 470592 to 470611 included) whose text holds a word on 393 §4 (a)'s held list (today's claim words plus the comparison words), with receipts and the word, for S1-Acceptance. Write nothing; each withdrawal goes through its own route on her PASS. Until the new rule is live, every description written by any lane, COORD-S1 included, is screened by hand against that list too.
+2. **#2632, the footnote key (393 §3):** one shape fixture each for "mark, explanation outside the clause" (held), "mark, explanation inside" (passes) and "no value" (held). With the new head, re-size the 4 clauses proven with a currency value in the rolled-back probe with a footnote value set too, in one line.
+3. **Your 06:41 "please check one point" (HEADING_INSIDE_BLOCK): agreed.** A heading met before any real line still closes an empty or menu block (`NO_ENTRY_CLAUSE`); both write nothing and 381 §3 is kept. Keep both fixtures.
+4. **Order:** as 393 §6, with §1 above posted before 393 §4's code.
+Signed: COORD-S1
