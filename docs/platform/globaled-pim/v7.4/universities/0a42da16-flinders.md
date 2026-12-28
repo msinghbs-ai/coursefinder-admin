@@ -3893,3 +3893,41 @@ Signed 2027 international prospectus `e47a7b8b` / `b2f8efb8` contains an intake 
 | 121751K | `0b78be3b-df99-4811-8a27-a7fbc1b5ff8b` | — | Official URL missing |
 | 121752J | `80017812-5c4f-4ef6-89ba-b0b2de9dd161` | `09c600c0-f2aa-456e-be91-8f9c2fff946a` | No signed dated output |
 | 121753H | `d6cd6740-15e9-406e-9fc9-2350cc7255c6` | `5c34c2e2-8763-4a9e-9b85-dbd9b367f668` | Official URL missing |
+
+### 28 Dec 2026, 22:56:19 AEDT · S3-FieldConfig · Flinders international guide intake leads
+
+Stored 2027 international guide `e47a7b8b-2b3a-4d3e-b5cc-270056509ac0`, current signed whole guide text `b2f8efb8-658d-4ad5-82f7-b8e88ff2b4d0`, matching SHA `efeff19f4f319a8df13f4f3a07dd2ed33ae617d1c7703488f0e2aad1edab555f`. Screening of the signed degree tables identified 152 recognisable title/intake rows. Across 301 dated-start gaps, 31 unique guide titles match one active international catalogue title. The existing bound-course jobs `4ed51385` / `6aba7bd0` separately establish exact international CRICOS for 13. Six selected copies print another code, eight lack exact signed proof in those jobs, and four lack the official link. Two rows include S3; the semester calendar cannot date that third period. The guide is flattened HTML text from a PDF, its rows do not print course CRICOS, and the current candidate path requires a single course bound on the evidence copy. Keep these as evidence leads, with exceptions and campus preserved. No repeat of the bulk job, capture, activation or admission. **176 dated / 301 missing unchanged.** 080522M's 8 February 2027 still shows in both Website v3 and Zoho v3.
+
+| CRICOS | 2027 guide title | Intake | Location as printed | Existing bound evidence disposition |
+|---|---|---|---|---|
+| 031353G | Bachelor of Business (Honours) | S1/S2 | BP | Exact international CRICOS |
+| 011853G | Bachelor of Commerce (Honours) | S1/S2 | BP | Exact signed proof not found in those jobs |
+| 121094E | Bachelor of Occupational Therapy (Honours) | S1 | BP, C | Exact international CRICOS |
+| 121083H | Bachelor of Physiotherapy (Honours) | S1 | BP, C | Official link missing |
+| 048576G | Bachelor of Archaeology (Honours) | S1 | BP | Official link missing |
+| 093039D | Bachelor of Criminology (Honours) | S1 | BP | Exact international CRICOS |
+| 002701K | Bachelor of Nursing (Graduate Entry) | S1 | BP | Exact international CRICOS |
+| 011329F | Bachelor of Science (Honours) | S1/S2 | BP | Exact international CRICOS |
+| 011854G | Bachelor of Arts (Honours) | S1 | BP | Exact international CRICOS |
+| 116921F | Master of Applied Business Analytics | S1/S2/S3 | C | Exact signed proof not found in those jobs |
+| 107690B | Master of Business Administration Future Business | S1/S2/S3 | C | Exact international CRICOS |
+| 011341K | Master of Health Administration | S1/S2 | C | Other CRICOS 023592C |
+| 109403J | Master of Virtual Production | S1/S2 | BP | Exact signed proof not found in those jobs |
+| 106282D | Master of Arts (Research) | S1/S2 | BP | Exact international CRICOS |
+| 106275C | Master of Arts (Education) | S1/S2 | BP | Other CRICOS 073347B |
+| 106283C | Master of Science (Research) | S1/S2 | BP | Other CRICOS 106271G |
+| 106274D | Master of Arts (Government) | S1/S2 | BP | Other CRICOS 106254H |
+| 107766J | Master of International Relations | S1/S2 | C | Exact signed proof not found in those jobs |
+| 102683H | Master of Public Policy | S1/S2 | C | Exact signed proof not found in those jobs |
+| 105501F | Master of Clinical Exercise Physiology | S1 | BP | Official link missing |
+| 060409M | Master of Clinical Rehabilitation | S1/S2 | BP | Exact signed proof not found in those jobs |
+| 111238K | Master of Sustainable Development | S1/S2 | BP | Exact signed proof not found in those jobs |
+| 110622K | Master of Geospatial Information Systems | S1/S2 | BP | Exact signed proof not found in those jobs |
+| 106273E | Master of Arts (Criminology) | S1/S2 | BP | Other CRICOS 106253J |
+| 020070J | Master of Laws (Research) | S1/S2 | BP | Exact international CRICOS |
+| 120164D | Master of Public Health / Master of Clinical Epidemiology | S1/S2 | BP | Exact international CRICOS |
+| 077675J | Doctor of Medicine | S1 | BP, DA | Exact international CRICOS |
+| 051844M | Master of Psychology (Clinical) | S1 | BP | Exact international CRICOS |
+| 106276B | Master of Arts (Psychology) | S1/S2 | BP | Other CRICOS 073347B |
+| 022482F | Master of Arts (Social Science) | S1/S2 | BP | Exact international CRICOS |
+| 106277A | Master of Arts (Social Work) | S1/S2 | BP | Official link missing |
