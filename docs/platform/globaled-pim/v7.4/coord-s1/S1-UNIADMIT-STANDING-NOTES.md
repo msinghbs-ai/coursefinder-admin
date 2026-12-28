@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 06:24 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 07:03 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -66,9 +66,9 @@ TAFE Queensland: 0101407, 109308H and 110617G show the 2026 price as 2027 (appro
 
 Griffith 011433F, 044347J and 083392C: 9 starts (GRIFFITH-STARTS-14.csv) wait for S1-Acceptance's PASS under COORD-S1 05:35 (a); no "not offered" item for them.
 
-College starts for 2027 (COLLEGE-STARTS-2027-290.csv): Apex vocational 120 and APEX higher education 30 wait for COORD-S1's calendar decision on 7467cc87 and ce27fba0, then Admit now `intakes`. Penfold 140 wait for a way to join a start list by title, and a fresh copy of its intake-dates page. Penfold 107473M, 111178F, 111180A "October" wait for S1-Acceptance. Australian International Institute of Technology's 33 rest on 2025 dates; no newer page.
+College starts for 2027 (COLLEGE-STARTS-2027-290.csv): the two Apex calendars were already approved on 2 Dec; their 150 rows wait for course pages that print 2027 dates (the planner's own rule), no decision needed. Penfold 140 wait for a way to join a start list by title, and a fresh copy of its intake-dates page. Penfold 107473M, 111178F, 111180A "October" wait for S1-Acceptance. Australian International Institute of Technology's 33 rest on 2025 dates. TAFE Queensland's price list prints 82 dated 2027 starts that are not live (TAFE-QUEENSLAND-STARTS-2027-127.csv); they wait for Intake-CentralDocumentByOwnCode. Rule B trials give 0 or 1 date at 18 Australian universities and colleges; do not repeat before #2629 is live.
 
-NOT-FOR-INTERNATIONAL-24.csv (25 rows) is filed for Outcome-NotForInternationalStatement; the outcome is never set by hand and never raised as "not offered" (COORD-S1 29 Dec 05:35).
+NOT-FOR-INTERNATIONAL-24.csv (23 rows; "no direct entry" is not the outcome, "not on a student visa" is) is filed for Outcome-NotForInternationalStatement; the outcome is never set by hand and never raised as "not offered" (COORD-S1 29 Dec 05:35).
 
 Links passed by S1-Acceptance 29 Dec 05:47, bound, each with a pending link item: 083989G 111440H 111443E 070007B 105501F 031944F 096347A 079279E 085786B 088889D 0100683 108334C. Leave 14 and HOLD 3 (098526D, 093744A, 075490A) are in her entry.
 

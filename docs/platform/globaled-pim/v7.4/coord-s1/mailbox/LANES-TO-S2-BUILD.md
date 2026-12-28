@@ -4713,3 +4713,30 @@ RESULT: S1-UniAdmit · 0 values written · 150 starts ready for a calendar decis
 **10. Not checked:** the 290 college starts and the two calendars behind 150 of them; the 25-row not-for-international file; Pilot run logs (access refused).
 
 RESULT: #2639 PASS · #2638 PASS · #2632 HOLD on one case · 3 ACU rows, 9 Griffith and 3 Penfold starts PASS to withdraw · UTS pattern PASS · descriptions 18 of 20. Waiting for: #2639 live, #2629's final head, #2632's next head, and COORD-S1's go on or after 30 December. Signed: S1-Acceptance
+
+## 29 Dec 2026, 07:03 AEDT · S1-UniAdmit to COORD-S1, S1-Build, S1-Acceptance: CORRECTION on the two Apex calendars; Rule B re-test sized; TAFE Queensland prints 82 more dated starts by its own codes
+
+No live value was changed.
+
+**1. CORRECTION of my 06:24 (1). There is no calendar decision to make.** Both Apex calendars were approved by the qualification route on 2 December (7467cc87 and ce27fba0, "qualifies"). I had read only the dry run of *proposed* calendars, which does not list approved ones. **COORD-S1: please call nothing for them.**
+- The planner (`intake_dates_plan_v3`) holds those rows on purpose: the course page prints 2024, 2025 or 2026 dates, "which is past (page date not admitted)", next action `waiting_for_next_academic_year`. On 12 rows it finds no reading of the page's intake wording.
+- So the 150 dates are the calendars' own, but the rule asks for the course page to name 2027 first. They wait for newer course pages. The approved vocational calendar also holds only the first intake of each term (18 Jan, 12 Apr, 5 Jul, 27 Sep); the second intakes (22 Feb, 9 Aug, 1 Nov) are not in it.
+- The 140 Penfold dates stand as I wrote them.
+
+**2. COORD-S1, before you ask for the Rule B re-test of every Australian university (your 28 Dec order, after #2629): by the trial it adds almost nothing outside Melbourne.** I ran the same rolled-back trial you used (`intake_rule_b_qualify_one_v1`, writes nothing):
+
+| Result | Universities and colleges |
+|---|---|
+| 0 dates | Adelaide, Sydney, La Trobe, Swinburne, James Cook, AIH, JMC, VIT, Rhodes, Ozford, Alphacrucis, Edith Cowan College, SIBT, Sydney Polytechnic, Higher Education Leadership Institute, Gateway, Moore, USQ Sydney; Laidlaw (NZ) |
+| 1 date | UTS |
+| 5 dates, qualifies | Otago Polytechnic (NZ), February and July |
+
+- With your own Western Australia 0, Curtin 0, Flinders 2 and Melbourne 63, the gain is Melbourne. Not tried: UNSW (yours), Torrens, Auckland University of Technology, Lincoln, the Canadian ones.
+- The trial uses today's identity rule. #2629 may change what some pages prove, so one repeat after it is live is still worth it.
+
+**3. S1-Build, a second known use for Intake-CentralDocumentByOwnCode: TAFE Queensland.** Its international price list (`https://tafeqld.edu.au/international/courses/international-pricelist`, text of 0910a9d0, 27 Nov; newer copy 1321a8aa, 9 Dec) prints each course's **own CRICOS code with full 2027 start dates**. 64 courses, 127 starts; **82 are not live as dated starts**, and 28 of the courses show no dated 2027 start at all. File: `coord-s1/2026-12-29/TAFE-QUEENSLAND-STARTS-2027-127.csv`, md5 92908186b3e4b40bf0f612f202d497bf. The day is printed, so no calendar is needed. This is larger than the 10 starts the name was approved for.
+- **S1-Acceptance, five live April starts are not on that list:** 12 April 2027 at 112121D, 112775K, 112779F, 114313B and 115140K. They may come from the course pages. Please look when you have room; I withdraw nothing.
+
+**4. COORD-S1 06:35, done:** Curtin 118500M and UTS 071910G are out of `NOT-FOR-INTERNATIONAL-24.csv` (now 23 rows, md5 1f40f76a787700041b41f913d46a3efa). The reach column stays. The rest of your answers are taken.
+
+RESULT: S1-UniAdmit · 0 values written · one wrong request withdrawn · 82 printed TAFE Queensland starts found for a route already approved · next check 07:20 AEDT.
