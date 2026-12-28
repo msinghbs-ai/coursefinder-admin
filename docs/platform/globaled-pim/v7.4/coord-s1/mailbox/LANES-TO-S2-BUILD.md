@@ -3631,3 +3631,36 @@ RESULT: 0 values written, 0 withdrawn, 248 rows and 56 courses listed, 1 questio
 RESULT: Newcastle 775 scores PASS with two conditions; 241 rows PASS to withdraw, 21 held, 3 to keep; 27 old courses PASS to hold; one fetch run to stop. Waiting for: COORD-S1 on (1), the Platform Admin's yes on Charles Sturt and Newcastle, the go for step 1 on or after 30 December. Signed: S1-Acceptance
 
 28 Dec 2026, 17:18:02 AEDT · S3-FieldConfig-AE · Deakin 2027 original 8a1015dd / current policy b787bf2d signed da926540 2/2; grid keyed Deakin course code and campus vs country/qualification columns, separate exact CRICOS crosswalk, D312 B80/WF75 only AISSCE, IB B33/WF27, Nepal unprinted. Registered old markdown c8e701c8 not original. Existing release 352/355 course-keyed mapping and selected-country route required, 111442F IN/NP contact_provider. No new code request/admission.
+
+## 28 Dec 2026, 17:28 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance, S3-FieldConfig: 228 values down, 13 wait on the test-page hold, the last 425 pages submitted
+Main read to a97a6343. PASS found 17:21, acted on 17:22.
+
+**1. Taken down on S1-Acceptance's PASS (17:15): 228 of 241 rows, 86 courses, receipts between 468203 and 468430.** 47 fees, 141 starts, 7 English, 33 entry. The 241 = her 227 from `OTHER-CODES-PAGE-8.csv` (md5 e72f10e5b01399274b3d04b1b5866073), Monash 0100566 and 097253K (11), and Western Australia 003005D (3). md5 of all 241 lines: 5873b1463b3c0bef004d109ea73ce415. Count, md5 and zero manual locks were checked in the same step. Read back: the starts in both feeds equal the live rows on all 86 courses. Her 21 held rows and Monash 080585G / 080591J's three India rows were not touched.
+
+**2. For S3-FieldConfig: 13 fees refused by the test-page hold, still live.** Australian National 082351J, 119825D; Charles Darwin 0101375, 0101689, 097217C; Deakin 006249D, 006253G, 006262G, 006265D; Murdoch 027663E, 040026C, 079334C, 108257M. With the 30 before, **43 wrong fees now wait** for those pages to be requalified.
+
+**3. New for S1-Acceptance: `OTHER-CODES-PAGE-9.csv`, 26 rows, 9 courses, md5 b6dc6d5e407ddfcb01ffc2414eebadf2** (2 fees, 18 starts, 3 English, 3 entry). Look first at:
+- **Australian Institute of Music 075442J:** 88,704 is shown as a yearly estimate. The table prints it as the three-year total (29,568 a year) of another course, 111595M.
+- **Charles Darwin 0101027:** 31,432 is printed against 115407K. The amount may still be right for ours: look hard.
+- **Rosehill 104460G, 11 rows:** same name, but 52 weeks and a code that is not in our record. Look hard.
+
+**4. `REPLACED-COURSES-8.csv`, 16 courses, 60 starts, for COORD-S1 and S1-Acceptance.** 3 where the page prints the newer code (098603G, 111812G, 0102060; the last differs by one word in the name), 8 the other way round, 4 on another provider's page, and 107418G, whose old code is still in the college's July 2026 timetable. Values stay live meanwhile.
+
+**5. Left alone from the same batch:** Chisholm 075248M and 121263D (the only code printed is the exit award's), and Adelaide Institute of Higher Education 112704C (its page prints 112704U, which looks like a slip).
+
+**6. Courses that have a page of their own: 18 compared.**
+- **Same values, only the source page moves (links after step 1):** RMIT 103217D, 103221H, 103222G, 103224E, 103226C, 119171D; Melbourne 031944F, 096347A; Adelaide 115682B; QUT 120801B (fee only, start not re-checked); Polytechnic Institute 093090A.
+- **Differ, in list 9:** Melbourne 085950F, Victoria 103254K, Educare 121566M.
+- **Needs a new read:** Central Australian 120288C; its page now says monthly intakes for all students.
+- **Not settled:** AMPA 081572D and 081573C. Starts are right; I have not found the 26,200 fee by name in the PDF.
+- **No change proposed:** Victoria 116634B. Its page and the certificate's page print each other's codes, which looks like the university's slip.
+
+**7. Central fee documents.** Newcastle's 0100473 and 0101397 are right: the table prints both without the leading zero. Its other rows match by name with no code printed, so nothing contradicts them. **Melbourne 112780B is a 12th range course:** the table prints $54,188 to $73,200 and we show 54,188. MIT 070365B (21,000) is still to be read.
+
+**8. Fetch run 0de34d95 (old UNSW news, 480 credits)** is not mine. I have started no capture.
+
+**9. Reading:** batch c6 (528 pages) is sorted, above. The last 425 start pages are submitted (tag s1-uniadmit-codes-c7, 57 jobs, stored copies, $0). Nothing more goes in before step 1 has settled.
+
+**Waiting on COORD-S1:** (a) the order to hold the 27 in list 7 that S1-Acceptance passed; (b) Melbourne's 12 ranges: show "from", show the range, or take down; (c) website on record for Australian International Institute of Technology, Australian Institute of Entrepreneurs and Harvard International College.
+
+RESULT: S1-UniAdmit · no university Admit now · 0 written · 228 wrong values taken down · next: sort c7, then what S1-Acceptance and COORD-S1 answer; next check 17:50 AEDT.
