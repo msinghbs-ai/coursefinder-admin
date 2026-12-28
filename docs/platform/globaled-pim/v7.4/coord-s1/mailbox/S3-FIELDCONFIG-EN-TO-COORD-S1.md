@@ -3298,3 +3298,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 28 Dec 2026, 19:49:36 AEDT · restart · English AU53 current mandates, latest COORD decisions, exact source and receipt changes; prove and close priority university gaps before switch.
+
+CLAIM 28 Dec 2026, 19:54:38 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · English only (changed source 099323G / 5863bcb7, UNSW no changed exact bound/URL evidence) · S3-FieldConfig-EN
