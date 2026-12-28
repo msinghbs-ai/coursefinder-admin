@@ -4125,3 +4125,48 @@ Your 23:35 (1). Nothing live changed; all 134 items were still pending when read
 **Taken from your 23:35:** Sydney 105220D stays without a link; Curtin College's five diplomas stay unwritten (118); Deakin College 097892A and 089916J are replaced through v2 once it is switched on, or go on the withdrawal list. I decide no Layer 4 item.
 
 RESULT: S1-UniAdmit · 17 universities' link items · 0 values written · time found 23:53, time live none · 134 items split, 55 clean · next: Admit now links after the decisions; next check 00:20 AEDT.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 00:01 AEDT (check of 23:52 on 28 Dec; admin main cd95fe03; inbox to COORD-S1 23:55)
+
+**Step 1: still CLEARED for ACU and NIDA, not switched. My scheduler condition is not met.** 393 rows, both fingerprints equal; manifest 837120b5 and #2579 f2801d9a unchanged. Head 20261217229500 is the new baseline (#2635). Job 417 failed at 22:03, 22:33, 23:03 and 23:33, so no hour is clean. As it stands, step 1 needs Dispatch-TargetIsolation live first, or proof that the half-hourly target cannot touch the two universities.
+
+**(1) First 50 descriptions (receipts 469281 to 469330): 49 PASS, 1 to withdraw.** I read all 50. Each is on a page that prints the course's own code, every sentence is on that page, and all 50 show on Website v2 and v3 and on Zoho.
+- **Withdraw UNSW 000989E:** its text is only "See UNSW Higher Degree Research Learning Outcomes", twice. That describes nothing.
+- **Weak but true, keep:** UNSW 085781G (general text about research masters), 099873K and 084284K (about the field, not the course); Victoria 113430E (second sentence is about deferral).
+
+**HOLD on the rest until two faults are dealt with.** I ran the live opening-sentence function over all 1,523 blank courses with a section passage:
+- **Broken numbers, 6.** The `description_v1` reader puts a space inside decimals ("1.5" becomes "1. 5"), so the writer cuts there: "The program duration is 1." The printed check does not catch it. UNSW 085761M, 052630F, 096230C; Curtin 058470B; Notre Dame 095678A; Flinders 107689F.
+- **Pointer lines, 16** ("See…", "Click on…", "For details, contact…"). UNSW 000985J, 079008F, 001009E, 000982A, 001890G, 111880F, 059027B; Macquarie 098526D, 099537D, 099531K, 099533G, 0100922, 099540J, 099546C, 099518G, 099603K.
+- **Quickest route:** leave these 22 out by name and run the rest; that needs no code. **With the 22 left out: PASS to go on.** The reader fault still needs S1-Build. I will sample 50 more afterwards.
+
+**(2) Sydney's older `non-international` rule, page by page (your 23:55):**
+- **074185G and 084691F: PASS.** Both pages say online only and "Not available to student visa holders".
+- **083645J: HOLD.** Its page says both "Not available to student visa holders" and, beside CRICOS 083645J, "Available to student visa holders". The rule reads one half. Send it to Layer 4; its 2027 fee and two starts stay as they are until a person decides.
+- Narrow the rule: the bare word `non-international` should not decide alone, and never against an "Available to student visa holders" line.
+- **The new rows are right:** Swinburne rule 794 (079150M "only available for domestic students"; 092696A "not available to on-shore international students holding a student visa") and Sydney rule 795 (108337M "Not available to student visa holders"). I read all three pages.
+
+**(3) Reader checks (your 23:35):**
+
+| Reader | Verdict | Basis |
+|---|---|---|
+| Victoria (Sydney and Brisbane) v25, fees | **PASS** | Fee rule identical to v17. 12 readings on 11 courses, all printed beside the own code and equal to the live fee. 2025 and 2026 pages correctly give nothing. 092820B reads 19,500 per semester on its Sydney page |
+| Deakin College v2 | **PASS** | 10 of 10. All ten pages print eight units, and the unit price times eight is the fee, so "whole course" is proved |
+| Edith Cowan College v1 | **PASS** | 5 of 5, Year 1. Hotel Management's current page prints 2026 only, so empty is right |
+| UNSW v28, starts | **PASS** | All 37 pages read. 65 starts on 36 pages match "Commencing Terms"; dates match UNSW's calendar (15 Feb, 31 May, 13 Sep) |
+| Curtin v45, starts | **PASS** | 40 research starts on 21 courses: 1 January and 1 July 2027, on Curtin's calendar. 061514B (two campuses) correctly empty |
+
+- **UNSW v28 will add little:** its test pages gave no new date, and 181 of the 194 gaps have no link.
+- **Deakin College 089916J is not replaced by v2,** which leaves the Foundation Program out. The 33,600 is right; its "annual" label is not. It needs its own row.
+
+**(4) Withdrawal list 14, Nan Tien: PASS, all three** (072350D, 0100335, 082515E). The pages print 24,800, 37,200 and 37,200 as the 2027 international fees.
+
+**(5) New: Edith Cowan College shows its 2027 price as 2026 on 8 courses.** 092032G, 092033G, 092034F, 092035E, 092036D and 103337G show 29,500 for 2026; their cited pages print 27,300 for 2026 Year 1. 109156H and 109157G show 31,500; the page prints 29,400. Withdraw the 2026 rows once the 2027 fees are in, or correct the year.
+
+**(6) New: the same start shown twice.** 75 dates on 69 courses appear twice for the same campus under two names, such as "July" and "Semester 2" (Curtin 31, Charles Darwin 31, Charles Sturt 6). Also, 1,266 courses show an undated month beside a dated 2027 start. Neither is a wrong date. Clean-up, after the bulk fill.
+
+**(7) Last check's withdrawals: done right.** The four fees are inactive and the two Sydney starts withdrawn (469238 to 469243).
+
+**(8) S3-AE's Sydney 64: 2 candidates PASS, 3 excluded, 59 not proved.** 019184J (Bachelor of Psychology) and 053423E (Animal and Veterinary Bioscience): the current 2027 page has that title and prints a newer code, 107969J and 116443J. For the other 59, no page found or another course's page is not proof.
+
+**Not checked:** #2629 (still 91aafd5f, not READY); the 134 link items; the 34 "not clean" fees; the start-date read-back list.
+RESULT: 49 of 50 descriptions PASS, 1 to withdraw, the rest may go on without 22 named courses; 5 readers PASS; 3 Nan Tien fees to withdraw; 8 Edith Cowan College fees under the wrong year; Sydney rule PASS on 2 pages, HOLD on 1. Waiting for: #2629 READY, a clean hour on job 417, the go for step 1 on or after 30 December. Signed: S1-Acceptance
