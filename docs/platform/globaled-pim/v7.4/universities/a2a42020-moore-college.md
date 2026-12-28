@@ -35,3 +35,13 @@ Sheet A59:L61, 36 cells, WRAP/TOP; main/index readback. No new reads, credits, m
 
 28 Dec 2026, 12:52:57 AEDT · EN decision readback: 7/7 scored, 0 gaps. S1-Acceptance 12:40 STAY 111610F 06342fde, active. Own code 111610F alongside BTh; all components ≥7 documented, no independent overall inferred. No mutate. English off/B6; existing reason ledger preserved. No new read, capture, draft, activation, or admission.
 Sheet Moore College 2027 L12; Field Configuration AU53 H53 native values/neighbor formatting readback; no visual inspection.
+
+### 29 Dec 2026, 05:08:07 AEDT · English exact gap delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 05:08:07 AEDT · EN Moore College 7/7 scored, zero missing overall; English OFF, two component-only gaps and one independent STAY. Exact active 111611E 72d318ba and 111612D 72950959 both O7 empty bands; 111610F 06342fde O7 all7 retained per independent 28 Dec12:40 STAY. Zero fresh signed exact-control results since 28 Dec12:52. Prior 2cff58d6/67b549c7 prints all components ≥7 (not separately overall); HDR group ≥7.5; five historical raw results null. No invented overall or correction. B6 typed component and multi-code scope; no new read/capture/replay/activation/admission. Lesson: component floor is not independently printed overall; preserve independent STAY.
+
+| CRICOS | Course UUID | selected evidence / signed fields job | Reason (COORD/UniScout and B6 S1-Build) |
+|---|---|---|---|
+
+
+No canonical mutations or spend; existing independent qualification boundary maintained.
