@@ -1074,3 +1074,17 @@ Sheet Monash 2027 J16; Field Configuration AU53 H7 native values/neighbor format
 
 28 Dec 2026, 13:02:39 AEDT · EN governed withdrawal readback: S1-Acceptance 12:40 PASS, S1-UniAdmit 12:58 receipts 466405–466412 across eight exact rows, live confirmed withdrawn 079581K 40f9fdf3, 079581K 6bad3de3. New active reasoned blanks 079581K: other registration's retained source; own GOLD2 English group not proved. 515/530 scored, 14→15 gaps. No replay, no EN write/admission gain. English off/B6. S1-UniAdmit reports feed checks; EN canonical readback only.
 Sheet Monash 2027 J16; Field Configuration AU53 H7 verified native exact readback, neighbors/format preserved; visual not inspected.
+
+
+
+### 28 Dec 2026, 15:07:06 AEDT · EN Monash six exact retained source leads
+28 Dec 2026, 15:07:06 AEDT · EN Monash cross-lane exact scope: six distinct active English rows, 0100566→103000K (78 vs104w), 055711C→108901K (208 vs52w), 097253K→102718B (78 vs104w). Full original job 19c32a71 ab625ae58695, all three match evidence digest, nontruncated, prints other ACTIVE CRICOS only and IELTS6.5/all6 + PTE58/all50. Retained IELTS6.5 and PTE58 overall-only each. Own code checked in 6 exact signed course copies each, zero hits; AE 15:03 reports 2,777 host signed copies 35 truncated, zero own hits, not independent EN wider re-test. No English manual lock or Layer4 item on exact course/row/provider; AE approvals are separate. Six independent withdrawal proposals, no lifecycle/score transfer; 515/530 scored, 15 reasoned blanks unchanged; B6 held.
+| CRICOS | Test overall | Exact EN row UUID | Original evidence |
+|---|---|---|---|
+| 0100566 | IELTS 6.50 | 3fa41065-6f5d-4a08-9283-45a3253b825d | 5273b66c-8aa3-4bd7-9ca9-600b6ac381b5 |
+| 0100566 | PTE 58.00 | 1e4a0e98-7bc1-40ba-9fba-c6e2092584e3 | 5273b66c-8aa3-4bd7-9ca9-600b6ac381b5 |
+| 055711C | IELTS 6.50 | d46e9995-15d4-4ac3-89e1-c13207a746d9 | ecb05a54-9c8f-4f49-9bf1-0e748c41fe3f |
+| 055711C | PTE 58.00 | ba6256a4-aab5-4ab4-8961-015db3f90234 | ecb05a54-9c8f-4f49-9bf1-0e748c41fe3f |
+| 097253K | IELTS 6.50 | 9b2fbc4f-1b90-438f-a456-ad9b78968f85 | e3e7048c-d4a1-4bf6-8516-f2e56b74e71d |
+| 097253K | PTE 58.00 | 39070600-49e9-4e36-9da1-39ce2a13109d | e3e7048c-d4a1-4bf6-8516-f2e56b74e71d |
+No EN approval, writer or new gaps yet. Basic-field old/absent URL cases with central EN evidence not automatically invalidated; this proposal is only these six exact course-page sourced rows. No new signed job or capture.
