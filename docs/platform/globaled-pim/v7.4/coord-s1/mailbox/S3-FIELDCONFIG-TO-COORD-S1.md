@@ -6189,3 +6189,16 @@ LESSON: A blank canonical URL can coexist with an active wrong link in both cons
 Finished: 29 Dec 2026, 07:51:03 AEDT
 
 STARTED 29 Dec 2026, 08:26:44 AEDT · restart · Verify the live identity release and continue the claimed university’s field work.
+
+### 29 Dec 2026, 08:31:25 AEDT · Post-#2629 exact identity verification · S3-FieldConfig
+
+- Live migration 20261217229660. ANU 096442B / 2fb2c063 and Southern Cross 022342G / 3169a13e both `register_code_absent_stated`, zero identity matches. Rules 911/912/913 active. ANU controls 5/5 matched; SCU 3/5 matched, two independent shared-page holds. Both targets’ 2026 fees stayed active. No write or new admission.
+- REVIEW · Southern Cross shared offering controls · 102984F and 110584M hold `contradiction_other_active_code` on 07ee0368 and 08310379. The 102984F in-use /2027/ copy 1456c6e0 also holds; 102984F appears on four campuses and 115298K appears on Perth. The 110584M page lists four separate specialisations. Preserve the 102984F A$27,000 and three dates pending offering-specific review. 110584M has no 2027 fee or dated starts. Exact manifests signed at 6e45a2a2, 250c3bbf, 2fb82da0. COORD-S1 review before replay. No setting change.
+- UTS 121205C exact CRICOS identity now matched, guarded re-find preview `would_rebind` to dab42fe0; canonical URL blank, Website and Zoho v3 still show Research link e3716629. Fee A$42,409.92 first year and 26 July 2027 Spring both `OFFICIAL_COURSE_BINDING_MISSING` in live D74 rerun 946f8619. The delegated info-pack clear and 071910G intake reviews also remain open. No write.
+- 28 reader exceptions, 53 AU coverage rows. UTS 61 link, 97 fee and 113 dated-intake gaps. Nine exact register notes verified in UTS, ANU, Southern Cross and AU53; all three entry tabs read. University notes 3fa31f52, 54dc1b5f, df31618a; lessons 245ae19a. No new reader jobs, captures or AI.
+
+RESULT: Pilot #2629 verified live. ANU 096442B and Southern Cross 022342G correctly refuse. UTS 121205C passes exact identity while its fee and start remain held at the official binding. Admit now gain 0.
+NEXT: Follow the governed UTS 121205C link correction, then rerun its exact fee and intake. Review Southern Cross’s shared offering controls with COORD-S1.
+RESTART LINE: UTS, ANU and Southern Cross | exact link and deployed identity | rules 911/912/913 active, #2629 verified | 468ba261, fbc08205, 946f8619 | UTS 121205C correction and Southern Cross offering-scope review | verify the exact binding and both consumers, then rerun the held fields
+LESSON: Test a provider rule at both the pattern and deployed identity stages. An ordinary-code pattern control can still be held by the identity gate when its page serves several active registrations.
+Finished: 29 Dec 2026, 08:31:25 AEDT
