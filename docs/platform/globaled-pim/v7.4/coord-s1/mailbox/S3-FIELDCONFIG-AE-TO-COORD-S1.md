@@ -2834,3 +2834,5 @@ NEXT: QUT academic entry central source (COORD 15:40), then Griffith, Newcastle 
 RESTART LINE: UWA | academic_entry (entry) | v17 prior draft held; v3 provider India source 16/16 | e6776e65-aac9-4fb1-bc16-21853f025d6d / receipt 466788 | exact course band + best-four footnotes, Nepal/global separate; 003005D 3 historical-offer rows await independent COORD decision; B6 course route not live | QUT central source next.
 LESSON: Historical admissions offer statistics are not minimum entry requirements; preserve country, qualification, scope, edition, scale and best-four/rounding rules; machine L4 approval is not manual review.
 Finished: 28 Dec 2026, 16:20:56 AEDT
+
+STARTED 28 Dec 2026, 16:49:48 AEDT · restart · re-read mandates, latest coordination and live AU53 baseline; continue academic entry only from recorded restart line; India, Nepal and global separate.
