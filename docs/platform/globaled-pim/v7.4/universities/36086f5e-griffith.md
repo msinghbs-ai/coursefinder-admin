@@ -407,3 +407,16 @@ S1-Acceptance 12:40 confirmed one passed specimen and four held. The public inde
 |---|---|---|---|---|
 | 003428C | 0c6567af-2cbc-48bc-8cfc-351cbeb47646 | 271815e0-5eef-40be-a561-71275457efe5 / 2a839965bdac96eec0da4d68aab825051822a0fd796f9bfc01584375affbdac4 / 932157e4-8fac-41da-a26b-38e9b3ef7ac9 | 115630C | 068d7ff9-efc7-4561-9f7a-78ad72280b72 |
 | 093519K | 51419850-3dbe-44eb-88be-48f7e0956a9d | fd101433-70d2-4751-9140-2603a91fbd26 / 57d5779746c20523af9f8b2417ceb5ffbf328491cde8bdd07680e7e74a4d5766 / 0d1920db-2a96-46ad-b918-4a1c619d646f | 0100240 | 98d2cfb1-ad47-497c-9bc4-297765c50433 |
+
+## 28 Dec 2026, 13:31:26 AEDT · EN P0 additional Griffith/Flinders manifest review
+
+28 Dec 2026, 13:31:26 AEDT · EN P0 new 27-row Griffith/Flinders basic manifest: 4 additional exact active English matches, all Griffith. 079926A IELTS7/all7 source explicitly 084288F Occupational Therapy Honours; 092427M IELTS7/all7 cites 116391E Social Work: two independent withdrawal proposals. 086237A and 086239K IELTS7/all6.5 signed original text prints DEGREE 1670/1672 but no course CRICOS, selected other codes 113695B/113694C; two HOLD/correction for independent scope and lifecycle rather than infer original contradiction. No own-code source in signed exact URL/course-linked/provider PDFs; no lock or English Layer4. No mutation pending PASS/receipt, 2 gaps unchanged. English off/B6; no new test job/capture/gain.
+
+| CRICOS | row | retained | old evidence / SHA256 / signed text job | other CRICOS | selected | disposition proposal |
+|---|---|---|---|---|---|---|
+| 079926A | 8ce67174-511e-4822-bb23-996f803df482 | 7.00 {"reading":7,"writing":7,"speaking":7,"listening":7} | c5111b97-7e88-4200-907a-3676c9876784 / 50a2f06b906646e6921ccaa04985103a4a6c152b5b6cc26c7ccf10320f407320 / 5071ea9b-388b-4473-a69b-adcb87e2f99f | 084288F | a8333ea1-b860-4247-86d7-6018a403d856 | withdrawal review |
+| 086237A | 1cdbb6a4-1567-4c9d-b512-e710baf52a17 | 7.00 {"reading":6.5,"writing":6.5,"speaking":6.5,"listening":6.5} | f9de405b-b63f-43fe-b31a-599b48d56281 / 246ef0f7694cc0620adada47565c58cf3b8f9dbfb89636dd962f89ea93f34758 / 1d623733-c599-42e5-bc56-2595f6e0643b | 113695B | 59c42a36-1b7f-4e7b-a4bd-7d0d2eeaa888 | HOLD/correction |
+| 086239K | 191eee6c-da78-4ea8-8525-98813a32b3fe | 7.00 {"reading":6.5,"writing":6.5,"speaking":6.5,"listening":6.5} | 22a34cf9-481b-4ee9-b746-ac90ccc81554 / c689f71fd7a3915ebe044109a97b01bcd98544709e88de9289aba8f53928c381 / 1d623733-c599-42e5-bc56-2595f6e0643b | 113694C | cf4e05f9-4b31-4318-ad08-0bf14d3139c3 | HOLD/correction |
+| 092427M | f0139edf-d61c-4682-805b-34d74d62feab | 7.00 {"reading":7,"writing":7,"speaking":7,"listening":7} | cd54de30-2c86-484a-a413-dec59c908c29 / c69616d2c7bc943e09cb9f6a3846912ecc604613af8ed5e546945407e8a3953b / 5071ea9b-388b-4473-a69b-adcb87e2f99f | 116391E | 456226c5-1ba0-4e88-925a-09ea05ef7f54 | withdrawal review |
+
+All four original signed text hashes and selected typed hashes match. For 086237A/086239K exact original did not print a registration; adjacent independently signed other-code copies establish a source-risk lead but not direct contradiction. Hold for exact independent determination, do not infer a lifecycle decision from duplicate name or another URL. 079926A/092427M original prints another registration explicitly and selected codes[] empty; same score is not proof.
