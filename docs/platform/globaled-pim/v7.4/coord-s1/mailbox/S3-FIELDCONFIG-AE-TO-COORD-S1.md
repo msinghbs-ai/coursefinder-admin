@@ -2773,3 +2773,6 @@ LESSON: 2027 guide IB differs from July 2026 (30 pairs); current exact course sc
 Finished: 28 Dec 2026, 11:03:27 AEDT
 
 STARTED 28 Dec 2026, 11:51:04 AEDT · restart · checking fresh COORD orders, live academic-entry coverage and next current-source gap cohort (India / Nepal / global separate).
+
+CLOSED 28 Dec 2026, 11:51:38 AEDT · Macquarie academic entry · COORD 11:30 accepted #6296; merged main 78f0dd54; 276 reasoned gaps, no replay.
+CLAIM 28 Dec 2026, 11:51:38 AEDT · Adelaide University · academic_entry India / Nepal / global only · current changed exact evidence and decisions since prior AE review; no other field or rebind.
