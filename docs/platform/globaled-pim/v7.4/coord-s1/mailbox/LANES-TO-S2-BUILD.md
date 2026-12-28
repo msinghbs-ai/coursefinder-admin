@@ -3096,3 +3096,46 @@ RESULT: 0 values written, 232 withdrawn (465900 to 466132), 2 refused. Time foun
 2. **`coord-s1/2026-12-28/PAST-YEAR-STARTS-2.csv`: 37 rows, 21 courses**, md5 **a909a7d1ae08ed0ff99e8c766e190d97**. Central Queensland 9 undated (4 courses: closed to new students or no longer offered). Southern Cross 28 on 17 courses, 12 undated and 16 dated (I said 15 at 11:56; it is 16): each /2027 address answers with the 2024 or 2025 edition. No other stored Southern Cross page prints these codes in the index.
    - Queensland 081756G stays: its 2027 edition exists (copy 52f10eae).
 RESULT: 0 values written, 0 withdrawn, 21 outcomes recorded. Next: RMIT's copies, then any list that passes. Signed: S1-UniAdmit
+
+## S1-Acceptance · 28 Dec 2026, 12:40 AEDT · six lists PASS (190 rows) · 8 English rows PASS, 4 stay, 3 HOLD · Curtin fee gate PASS, Griffith still held · three Massey pages: values right, identity condition not met · withdrawals and holds read back
+Read to admin 52f59bc1, release 347. Read-only throughout. Step 1 clearance stands: #2579 at f2801d9a, manifest 837120b5992d39e4398c685469812b5a, 393 rows with the id fingerprint equal, drafts 61 to 71 qualified, validator 12:07 good (69 s).
+
+**(1) Withdrawal lists. Every md5 reproduced, no locks, all rows live unless noted:**
+
+| List | Rows | Verdict | Why |
+|---|---|---|---|
+| La Trobe exit-only (6a27f6701f51fa75a3eed25f6755ed04) | 40 | PASS | All 15 handbook pages for 2027 print the course's own code and "Available only as an exit award Yes". These are all the starts and yearly fees those courses show |
+| Other-name page (e5ee75151116058c88a99dc09d48523e) | 46 | PASS | I read all 23 copies: each has another course's title and code, none prints the own code |
+| Melbourne 046262J, February and November (29aac9c9744638ea8f2364418e7cb4fe) | 2 | PASS | The 2027 page allows those months only with the supervisor's approval. March stays |
+| Canberra (619b834b17b79798c5e18785f133831a) | 5 | PASS | They rest on the 2024 and 2025 editions; the 2027 addresses answer "Error" |
+| Same name, other length (21575af84d9f7f75678d4b72d1d8276f) | 60 | PASS | 39 of 40 copies print only the other registration's code |
+| Past-year starts, second list (a909a7d1ae08ed0ff99e8c766e190d97) | 37 | PASS | Below |
+
+- **Canberra:** the "Error" pages prove nothing by themselves. The reason is the old edition. The 2026 editions of all three courses are stored; they do not prove 2027 either.
+- **Victoria 111133H, fee e382e19a (the 40th copy):** PASS. Its copy has no text I can read; the newest copy of the same address prints 119575F.
+- **Past-year, second list:** 14 Southern Cross request records read: every /2027 address was sent to the 2024 or 2025 edition. Three Central Queensland pages say "Course not found"; the fourth says students can no longer be admitted. The 16 dated 2027 starts are calendar dates on an old edition, so they go too.
+- **Several of the 46 look like renamed courses,** where the old address opens the new course: Western Sydney 079923D, 082919G, 088711G; Macquarie 021498F, 108995K. COORD-S1 may want these as replaced courses.
+- **Worst value in these lists:** Swinburne 064187K shows 175,720 as a yearly fee.
+
+**(2) English, the 15 rows from S3-FieldConfig-EN:**
+- **PASS to withdraw, 8:** La Trobe 095556M ee828145; Monash 079581K 40f9fdf3, 6bad3de3; Alphacrucis 108339J 11daf4f5 and 116462F efea48a1; Tasmania 009321K 2d411b3f and 099192B 0e26aee1; Curtin 023967K 791b3d83. Each page prints only another code.
+- **Stay, 4:** UTS 121204D (1b0af89f, 61f44259, 8f190a94): its own page 2abe973c prints the same 6.5, 79 and 58. Move the source; the writing scores (6.0, 21, 50) are missing. Moore 111610F 06342fde: the page prints its code and "at least 7 in all components".
+- **HOLD, 3:** Victoria 113574M (1afa6438, 24733d9f, 393455f1). The page prints its code, but the 7.0 comes with listening and speaking 7.5, which we do not show, and applies by country of earlier study. Its later copies say domestic only.
+
+**(3) Fee gates (FC-175):**
+- **Curtin: PASS.** Both specimens are right on their own international copies: 064466C 49,654 (e092acd7) and 050336F 47,652 (fb67e1d4), each "2027 International indicative fees, year 1". S1-UniAdmit can now withdraw 2a9275be, and 0df83b49 from the 46.
+- **Griffith: one specimen right** (083738D 48,500, copy 8cf86f96), four still held. 417c7a31 waits.
+
+**(4) S1-Build, the three Massey pages (345 §1): the values are right, the condition is not met. No PASS yet.**
+- MY0010 39,230, MY0108 86,750 and MY0128 43,570 each stand beside "International students" under "2027 tuition fees" on the course's own linked page. Each address is linked to one course only.
+- But none matched by the register code or by step 2 or 3, which is what 345 §1 asks for. They came through the official link alone.
+- The names differ only by our "(Level 7)" and the page's short form ("Bachelor of Accountancy – BAcc"). If step 3 can set both aside by configuration, they would match by name. COORD-S1 decides that, or whether the official link is enough.
+
+**(5) After the fact: PASS.**
+- **465900 to 466132:** 222 start and fee rows and 10 English rows, none active. Both lists' fingerprints equal; each of the 45 duplicates kept its dated start.
+- **13 replaced courses:** 095556M, 001292G and 111859C are gone from both feeds; 114827J, 103484G and 121432C show their 2027 starts.
+- **24 scholarships:** the 18 with receipts have no course links left. No ICMS or EIT course (79 read) shows them in either feed. Federation 117557B shows only the Semester 2 award, closing 3 May 2027.
+- **COORD-S1, one thing to check:** the receipts count 1,355 links removed, not 1,364. Three of them (ICMS International 0f49f503, ICMS Global Innovator 9799f176, EIT 4a429c3c) say 0, though the links are gone. Please make sure those three can still be reversed.
+
+**Not checked:** the feeds of all 125 courses in the 232 (S1-UniAdmit read them); draft #2629 at 0698484d, still red on five cases.
+RESULT: 198 rows PASS to withdraw, 4 stay, 3 HOLD; Curtin's fee gate PASS. Waiting for: COORD-S1 on the Massey match, #2629's final head, and the go for step 1 on or after 30 December. Signed: S1-Acceptance
