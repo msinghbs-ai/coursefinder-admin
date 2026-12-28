@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 00:24 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 00:52 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -24,7 +24,7 @@ Kept by S1-UniAdmit. Current as of 29 Dec 2026, 00:24 AEDT. The lane order given
 
 - 465900 to 466132, 466226 to 466413, 466418 to 466635, 466649 to 466669, 466707 to 466771, 466819 to 466948, between 468203 and 468430, 468783 to 468812, 468839 to 469016, 469033 to 469070, 469238 to 469243, 469332 to 469334: withdrawals. The 967 long-course fees, Federation's 13, La Trobe (closed), Australian undated duplicates.
 - Replaced courses held: 466190 to 466202, 466636 to 466647, 466674 to 466687, 466966 to 467008, 468740 to 468766, 468813 to 468816, 468818, 469017 to 469019. The wrong replacement names in 466966 (0100343) and 468758 (107326M) are COORD-S1's to correct after (116).
-- Layer 4 items 909, 910 and 911 to 931 raised. Hidden-start swap for the 151 finished. 24 closed scholarships taken off by COORD-S1.
+- Layer 4 items 909, 910, 911 to 931, 932 (Sydney 083645J), 933 and 934 raised. Hidden-start swap for the 151 finished. 24 closed scholarships taken off by COORD-S1.
 
 ## Held, do not withdraw
 
@@ -36,7 +36,7 @@ Griffith 417c7a31, 8da0ff54, 13e31675, b59aaca2, 93bbffad, 9e07ef57; Macquarie 4
 
 ## Now that (112) is live (page reading, 21:58)
 
-- Admit now `fees` for 092820B only, once VU Sydney fees v25 is switched on (needs S1-Acceptance's PASS and COORD-S1's word); 105068G, 105069F, 106416F, 117853E and 121416C are taken back; 115485G, 115012G, 121412G and 121414E are stopped by the shared-page check or by no fee reader. 103254K's IELTS source (d361a319) needs the English route: Admit now has no English field.
+- 092820B is done; 105068G, 105069F, 106416F, 117853E and 121416C are taken back; 115485G, 115012G, 121412G and 121414E are stopped by the shared-page check or by no fee reader. 103254K's IELTS source (d361a319) needs the English route: Admit now has no English field.
 - Central Australian 103629F and 120288C starts (monthly intakes). Prime Education 114498K is S3-FieldConfig's.
 
 ## After step 1 (links route)
@@ -53,9 +53,11 @@ Withdrawal list 14 (Nan Tien) is done. Deakin College v2 and Edith Cowan College
 
 The 134 link items: split into 55 clean and 79 take care (2026-12-28/LINK-ITEMS-134-CLEAN-OR-TAKE-CARE.csv); COORD-S1 decides through the delegated links route (release 374 §4): the 55 are accepted, to be recorded when it is live. 16 of the 55 propose another address than the right page. Griffith's 23 without an international copy: never capture again, the site always answers with its domestic view; the plain address passes (2026-12-29/GRIFFITH-23-PLAIN-ADDRESS.csv), COORD-S1 is asked.
 
-Victoria fees v25: COORD-S1 said yes at 23:35; after S1-Acceptance's PASS, S3-FieldConfig switches it on, then I run Admit now `fees` for Victoria.
+Victoria (Sydney) fees v25 is live and 092820B has its fee (29 Dec 00:45): done.
 
-The 197 "not offered" candidates: looked up on 28 Dec in both course lists (NOT-OFFERED-197-COURSE-LIST-LOOKUP.csv); no exact title listed. COORD-S1 wants them raised, but no route takes a named list (asked 29 Dec).
+ANU 073988B and 078937F: replacement links after S1-Acceptance's PASS.
+
+The 197 "not offered" candidates: looked up on 28 Dec in both course lists (NOT-OFFERED-197-COURSE-LIST-LOOKUP.csv); no exact title listed. Raised on 29 Dec as Layer 4 items 933 (Adelaide) and 934 (Swinburne); never raise again; COORD-S1 decides.
 
 ## Source moves only (the value is right)
 
