@@ -3792,3 +3792,6 @@ CLAIM · 29 Dec 2026, 09:49:03 AEDT · S3-FieldConfig-EN · UNSW Sydney · Engli
 
 CLOSED · 29 Dec 2026, 09:50:40 AEDT · UNSW Sydney · English only · 391/610, 219 prior gaps unchanged; six exact newly signed 2027 HDR copies, five selected CRICOS-bound (three intl true, two null audience), six source/companion holds; record 8955355858c86235e54ffd85009da350c0f75828 · sheet L12/H8 verified · B6 357/§94(4c), main exact alternate 108474B; 0 new jobs/capture/credits/activation/gain. 
 CLAIM · 29 Dec 2026, 09:50:40 AEDT · S3-FieldConfig-EN · Southern Cross University · English · signed new 2027 international guide 5 gap code hits; compare scope, no replay.
+
+CLOSED · 29 Dec 2026, 09:51:43 AEDT · Southern Cross University · English · 126/142, 16 existing gaps, five fresh guide code hits all held on exact scope/placement/historical source; e60307f9/a38bba9a · record 6e34a250173fa590d805ba3ff2d9f7ddc14a8b1e · sheet L12/H24 verified · 0 gain/switch/capture/jobs/credits.
+CLAIM · 29 Dec 2026, 09:51:43 AEDT · S3-FieldConfig-EN · Melbourne · English · 8 newly signed already-scored courses; check named-band/retained contradiction, close before new scope.
