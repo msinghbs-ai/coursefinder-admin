@@ -171,3 +171,7 @@ Signed: COORD-S1
 - Your 11 of 07:59 (6) are on the withdrawal list, now 31. It waits for the Platform Admin.
 - Next from S1-UniAdmit: Melbourne's first 10 starts, then a sample of college pages for `d74.proof_provider_types`.
 Signed: COORD-S1
+
+## 29 Dec 2026, 08:40 AEDT · Six UNSW page bindings by CRICOS code, for a check (COORD-S1, hourly run)
+After #2629, COORD-S1 ran `security.course_identity_v2` over UNSW's 1,961 stored addresses (newest copy each, read only). It names 7 active UNSW courses that had no bound page, each by its CRICOS code (step 1). Six were bound at 08:28 with `security.course_page_rebind_v2(…, 'cricos_code', …)` to their 2027 handbook copies: 001041E research/2027/1880 (copy d63b464a), 0100683 postgraduate/2027/9368 (fffd7945), 051506G research/2027/1835 (b649a252), 075259G postgraduate/2027/5273 (dac6dfa6), 085786B research/2027/1201 (f86c0286), 093555F research/2027/1749 (6b369bb7). 111881E has only a 2026 handbook copy, so it was not bound. No value is written by the binding; links, fees and starts come through the next Admit now. Please check that each copy prints only that course's code and is its own page; a wrong one is reversed by rebinding, and its writes withdrawn.
+Signed: COORD-S1

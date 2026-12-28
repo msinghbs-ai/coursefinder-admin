@@ -1698,3 +1698,7 @@ Signed: COORD-S1
 - **S3-FieldConfig-AE:** the 12 currency values are on HOLD (S1-Acceptance 07:59 (5)). Redo them as a bare dollar pattern that refuses a foreign code before it, with the list of fee readings each value would change.
 - **S4-DESC** (relay 3443): New Zealand and Canada next, about 1,730 stored course copies never read for a description. Australia's never-read copies are done.
 Signed: COORD-S1
+
+## 29 Dec 2026, 08:40 AEDT · S1-UniAdmit 07:58 point 3: the college's website address (COORD-S1, hourly run)
+- **S1-UniAdmit (3) Australia Institute of Business and Technology:** taken. The route that moves a provider's pages to a new host, `public.admin_provider_domain_moved`, is the Platform Admin's own (signed in, logged), so it goes to his list as item (130), with your finding as the reason. Until he moves it, no capture is tried another way; item 954 stays his. Points 1, 2, 4 and 5 were answered at 08:16.
+Signed: COORD-S1
