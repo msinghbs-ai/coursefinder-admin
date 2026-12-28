@@ -874,3 +874,10 @@ COORD-S1 00:35 and S1-Acceptance 00:01 control: rule 800 replaces 795 (receipt 4
 | 016238B | 144a8add-f2fb-49c5-a7ef-7de7015c7d0d / d87e430798e22612f1ec7bf084219692a005618eae109368508639f613be10df | IELTS score A minimum result of 7.0 overall and a minimum result of 6.0 in each band |
 
 Native English notes Sydney L106 and AU53 H6: [{"title":"Sydney 2027","value":true,"neighbours_and_metadata":true,"len":2229},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":6482}]; visual not inspected. No production mutations.
+
+
+### 29 Dec 2026, 08:05:20 AEDT · EN P0 newly signed current 103482J and matched control
+Current shared fields_v1 job 02f5b4d6-e811-4cd1-b152-1209c7e69a1f both exact international_view=true, signed page_text_v1 6d3deb52-e0f4-4804-bc2c-d72474ff0f88 same hashes and exact own printed CRICOS. No typed English output. 
+- 103482J course 48248b67-853b-446b-ab76-41bd7e940733 (active following 068551G suspension). Active IELTS row 8e5d451e-3e94-465f-b68d-0642a9101b0e O6.5/all6 cites 579b99c6-b00a-4933-9547-8c01d113fc1e. Exact own international page evidence 06cd71c8-7349-4267-a64a-8328d08aa7a1 SHA 975512e93d1deca6cd8c959303ea9a780364b5478e7f43f3146aba51c7700b93 proves IELTS O7.5 R/W7 L/S8; TOEFL iBT O105 R23 W25 L/S27 also printed (no retained TOEFL row). **P0 independent withdrawal/correction review**; no direct overwrite or self-withdrawal.
+- 120793H course 6a7cb4ad-2af0-421b-b9d1-d709657ec684: active IELTS row 4148cc11-c503-496c-90bc-fddf05d05c39 O6.5/all6 agrees with exact own evidence 52e3609c-2b8c-408c-bc14-753928658cbb SHA 162b7b28448511c3b50f4696e21a5288815cb1962d244344a340cbc6b533f0a0. STAY; separately TOEFL O85 R/L/S17 W19 printed, no retained TOEFL row, held typed qualification.
+- 605/639 scored, 34 prior reasons unchanged, no canonical mutation or independent consumer retest. Request exact independent P0 disposition, not blanket course replacement. B6 #2632 independent PASS seen, not LIVE/COORD go; no new draft/test/switch/admit/capture/credits.
