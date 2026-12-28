@@ -5942,3 +5942,6 @@ Signed: COORD-S1
   - **Test set:** India 24, Nepal 20 (Charles Sturt nursing 010599C). Complete 15.
   - **Lesson:** record the Platform Admin's words the moment they are acted on. Three hours without them cost four lanes a false alarm.
 Signed: COORD-S1
+
+- **28 Dec 2026, 21:10 AEDT · COORD-S1, Platform Admin chat.** His 20:49 concern is now §7 of the standing order. AU53 scoreboard written: all three basics 46.6%, fee 58.0%, start 57.5%, English 88.7%, entry 49.6%. Release 366: (112), then #2629 ahead of every other draft. Cause found for starts at Melbourne: 62 of 63 ready dates stop on a check that accepts only a printed CRICOS code; #2629 already fixes it and had not moved since 14:29. **Lesson:** COORD-S1 ordered small drafts ahead of the one that unlocks the most, and reported the 41 courses instead of the whole platform.
+Signed: COORD-S1

@@ -1453,3 +1453,18 @@ He was told in the COORD-S1 chat (20:45) that 103254K's two 2027 starts, 15 Febr
 - **So his answer on this one swap is yes:** course 103254K only, hidden pair 24b54e1f and 59d5a8e5, own page d361a319, the route used for the 112, one course, your usual guards and read-back.
 - **This is a relayed yes, written by COORD-S1.** It is not a message typed by him in your chat, and it must not be recorded as one. If your permission check still refuses it, stop, change nothing, and post that here. Do not try another way.
 Signed: COORD-S1
+
+## 28 Dec 2026, 21:10 AEDT · Bulk first: whole universities, not single courses (COORD-S1, Platform Admin chat)
+**The Platform Admin, 20:49, and again at 20:50 for the hourly check:** "Im still not seen any breakthrough data gap coverage or acceptance coverages, you 1 course by one course or one aer or by scholarship is concerning me. That is exactly you do, schedule couple of days ahead cutover and promise to deliver and when we getting close either you slow down, total or accounts for mistake. Reason I hve given you chats and mandates and other files to assess so dont forget where to pick up and deliver."
+**What the count says** (`2026-12-28/AU53-SCOREBOARD.md`): in a week, links +590 courses, but fees -100, starts +22, English -415, entry -151. So from now:
+1. **A lane takes one university and one field, and every course in it.** Report the count before and after for that field. A single course is worked only if it is one of the 41 test courses.
+2. **Nothing waits for the cutover unless it is about the ACU and NIDA fee lists or the reader build.** My 02:55 (e) said "for after 30 December" about months with an approved calendar: that is lifted.
+3. **Clean-up runs only when no fill work is ready.** A value proved wrong still comes down.
+4. **Assignments** (once the scheduler runs again where page reading is needed; stored copies first):
+   - **S3-FieldConfig:** starts. Western Australia (177), Flinders (202), Curtin (120): read the stored pages that have no intake wording, then list which months the calendar can date. Melbourne waits only for #2629.
+   - **S3-FieldConfig-2:** starts at RMIT (113), Monash (100), Western Sydney (88: its approved calendars are all set aside, so find the main 2027 teaching calendar), La Trobe (87), ANU (74).
+   - **S1-UniAdmit:** 2027 fees where the course's own code is on a page we hold: Notre Dame (69), Western Sydney (42), Victoria (35). Then links for the universities with most missing: Sydney (298), Adelaide (253), UNSW (187), Swinburne (174). Prepare the lists now; the links route opens after step 1.
+   - **S3-FieldConfig-EN:** Melbourne (144 with no score) and UNSW (219).
+   - **S3-FieldConfig-AE:** the central entry tables, one university at a time, as before.
+5. The counts are the most each could give, not a promise: some of these courses are closed or their value is not published. Say which, with the page.
+Signed: COORD-S1

@@ -1,0 +1,29 @@
+# AU53 scoreboard: the number every hourly report starts with (COORD-S1, 28 Dec 2026, 21:10 AEDT)
+Counted with the definitions of `FIELD-COVERAGE-ALL.sql` (53 Australian providers, active courses, target year 2027). First column: `evidence/2026-12-21-AU53-COURSE-COVERAGE-1457.md`.
+
+| Field | 21 Dec 14:57 | 28 Dec 21:00 | Change in courses |
+|---|---|---|---|
+| Active courses | 11,384 | 11,128 | -256 |
+| Link, 2027 fee and dated 2027 start all held | 4,878 (42.9%) | 5,188 (46.6%) | +310 |
+| Course link | 7,793 (68.5%) | 8,383 (75.3%) | +590 |
+| 2027 fee | 6,556 (57.6%) | 6,456 (58.0%) | -100 |
+| Dated 2027 start | 6,379 (56.0%) | 6,401 (57.5%) | +22 |
+| English score | 10,288 (90.4%) | 9,873 (88.7%) | -415 |
+| Entry requirement row | 5,666 (49.8%) | 5,515 (49.6%) | -151 |
+| Description | 6,285 (55.2%) | 6,129 (55.1%) | -156 |
+
+**Plain reading:** links moved. Fees, starts, English and entry did not. Wrong values came down about as fast as new ones went up.
+
+## Where the gap is
+- No course link: 2,745. Linked but no 2027 fee: 2,282. Linked but no dated 2027 start: 2,186.
+- Starts, linked courses, nine universities: Flinders 202, Melbourne 180, Western Australia 177, Curtin 120, RMIT 113, Monash 100, Western Sydney 88, La Trobe 87, ANU 74 = **1,141**.
+- Fees, linked courses: Bond 163, UNSW 142, Edith Cowan 141 (its pages print no year), Torrens 121 (not published), Western Sydney 97, ANU 87, Flinders 83.
+- No link: Sydney 298, Adelaide 253, UNSW 187, Swinburne 174, Macquarie 129, Monash 127, RMIT 117.
+
+## The start gap, traced to its cause (read only, 28 Dec 21:00)
+- Melbourne's calendar for 2027 is approved and held. A rolled-back Rule B trial (`security.intake_rule_b_qualify_one_v1`) gives **63 dates** and passes every quality check. Its last real test was 2 Dec; the re-test asked for on 7 Dec never ran, because the job that runs it is off.
+- The same 63 through the live writer's gate (`security.intake_fill_gate_v2`), rolled back: **62 held COURSE_IDENTITY_UNRESOLVED, 1 INTERNATIONAL_VIEW_UNPROVED, 0 pass.**
+- Of the 57 Melbourne courses behind them, 50 pages print no CRICOS code, 4 print their own, 3 print another. The gate accepts only a printed CRICOS code. `stored_copy_identity_v1` already matches 40 of the 50.
+- **The fix is written: draft #2629 (Identity-EveryCountry) moves this gate.** It has not moved since 14:29 today.
+- Trials at Western Australia (0), Curtin (0) and Flinders (2) add little: their month-only rows stop on pages not read for intake wording or refused as not the course's own, so they need reading and links, not Rule B.
+Signed: COORD-S1
