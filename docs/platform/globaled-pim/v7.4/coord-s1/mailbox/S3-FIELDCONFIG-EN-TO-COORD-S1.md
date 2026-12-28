@@ -3494,3 +3494,6 @@ BLOCKER · Southern Cross University · English · 16 · no-route and prior exac
 CLOSED 29 Dec 2026, 02:59:00 AEDT · Southern Cross University · English · gain 0 · blockers 16 · 126/142 scored; no changed signed matches, OFF, verdict false; Sheet L12/H24 readback and adjacent metadata PASS. No new draft, tests, capture, or admission. Record 34b256f7.
 
 CLAIM 29 Dec 2026, 02:59:16 AEDT · University of New England · fa0e0d13-838a-42ff-b6a3-9cea84bd80b2 · English · S3-FieldConfig-EN
+
+BLOCKER · University of New England · English · 16 · no-route/companion + prior exact scope/lifecycle reasons · 3460cf94 current record, signed c277eb27/32557dbd · COORD/S1-Build #2632 and v40 gate 10/46, independent Layer4/lifecycle · retry on changed signed course/fragment binding or qualified current writer. 051776G offer still under review, 099083G Law vs Standard applicability hold.
+CLOSED 29 Dec 2026, 03:00:40 AEDT · University of New England · English · gain 0 · blockers 16 · 114/130 scored, OFF, 5 changed signed results no typed English; Sheet L12/H29 exact readback and adjacent metadata PASS. No new draft/test or capture. Record 3460cf94.
