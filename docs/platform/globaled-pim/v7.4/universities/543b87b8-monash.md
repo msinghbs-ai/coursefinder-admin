@@ -1113,3 +1113,31 @@ Sheet Monash entry 2027 A1888:L1899, Monash 2027 F17, AU53 G7 native readback ve
 LESSON: 29 Dec 2026, 00:05:31 AEDT · Monash academic_entry — exact newly bound 2027 own CRICOS in a handbook resolves identity, not entry. M6034 102999K explicitly partner-only with SEU; 48cp degree structure is not an entry qualification, and historical Public Health M6021 source cannot be used. Seek partner-specific eligibility without applying generic score; B6 independent typed proof.
 
 - 29 Dec 2026, 00:06:58 AEDT · Native verification after quota cooldown PASS: A1900:L1902 3/3 values exact, all WRAP/TOP; G6, AU53 G7 and main F17 summary exact. No visual render. CLOSED WITH DOCUMENTED BLOCKERS, 242 strict /200 broad gaps all existing exact scope refs + one changed exact source. Reader not activated; reopen on typed route or exact changed proof.
+
+
+### 29 Dec 2026, 01:02:32 AEDT · S3-FieldConfig-EN · Monash 18/18 exact gap reasons, new current-build diagnostic results
+- Claim/current 530 active, 512 scored, 18 blanks unchanged since 28 Dec 17:05. English off, UniScout English verdict false; active fees/intakes v32 (not previous v29); v30 remains draft, previous 6043b983 saved 8/8 on c769bd8e2940 only. Retain v27/28/30 and other lanes' versions; subsequent cumulative English rebase must use current live v32 shared non-English settings, not qualified-but-inactive v34. No gate override, no self-qualification or repeated old fixture. B6/354 runs 2/3 → 357 Federation first remain queued according to latest S1-Build result 00:56. Prior eight selected band-only keys and twelve disputed retained rows held; no new first-fill.
+- Fresh selected-pin/hash reads and exact own-host/course-linked signed result delta since 17:05 returned four current signed shared fields on 8594f8f5-8abe-427c-9e01-cd592760d8f8, build ab625ae58695, all selected, raw/typed English null. 083826D 86d66b3f own/intl flag, professional registration only in prior signed exact text; 089709E 71c61ffd own code but 2020 handbook international flag false; 116957E 5e17167f prints College 043633M, 116961J 4ba371d5 prints College 0100159. Current reading is a negative diagnostic, not newly eligible source. 088889D prior current selected 5b9d7e22 exact Clayton code and O7/all6.5, no URL/index and D74 130255 quote/minimum fails; no new variant, preserve exact typed hold. No score transfer from other-code/old sources. Four exact independently approved other-code blanks remain (079581K,0100566,055711C,097253K); actual receipts prior ledger a68556e0.
+
+| CRICOS | course UUID | selected artifact | parsed CRICOS | reason |
+|---|---|---|---|---|
+| 0100566 | c34f85fe-e6b1-4194-9d20-ac7a3223c0f3 | 97fbd683-5d1a-4a17-a86d-2db6bb1fee9b | 103000K | Independently withdrawn other-registration source, no own proof |
+| 055711C | 14de7aea-977f-48c3-9f6a-5042c9f1c062 | 376a22d2-232b-4961-9840-0c6358fe4780 | 108901K | Independently withdrawn other-registration source, no own proof |
+| 079581K | 44247f8a-e5bf-4551-807d-d3747338756a | 3ceda96e-68ca-40ea-92a9-3a8039ec2a0d | none | Independently withdrawn other-registration source, no own proof |
+| 083826D | 1e580588-9f7c-4988-b5e6-a740ff42e11c | 86d66b3f-bd9d-4160-8b2d-583e532be74e | 083826D | Professional registration only/no numeric admission proof |
+| 084708B | 481e7df0-01ff-4045-9721-1a6691ef39df | 9ca57a34-d22e-4176-a5d3-eaf56f2bc91e | none | No exact own registration and numerical group |
+| 088889D | 62630f26-5404-49f1-8984-2a72f04b73c0 | 5b9d7e22-92e7-4bd6-95cd-db57916df13d | 088889D | Printed own Clayton O7/all6.5; quote/minimum proof fails; no canonical URL/index |
+| 089709E | 13d72e72-03cd-4831-a45a-91b116356fa4 | 71c61ffd-7328-4c8a-b966-212fc68086f8 | 089709E | 2020 Domestic handbook; no current international English proof |
+| 097253K | 63469501-857a-4e4d-a500-1ae312614f02 | 4a949e87-c982-46a6-9aa4-b505d549981b | 102718B | Independently withdrawn other-registration source, no own proof |
+| 116952K | 58022cb4-9714-4307-9a96-162c8f944791 | 22e562fe-e88f-4c78-b1c6-68012c3616de | 061625F | Other-registration/College page, not own applicability |
+| 116953J | 9046fa81-7d98-4894-840d-77727c3beb58 | 6e284ec8-1fbf-41eb-a0d0-3961cca3e521 | 045084G | Other-registration/College page, not own applicability |
+| 116957E | 1b425c32-65db-415d-bb43-68e608c25be9 | 5e17167f-1112-4ab4-8bf6-b896f3cc27ba | 043633M | Other-registration/College page, not own applicability |
+| 116958D | 925c3612-74a8-472f-8cfd-bf37190f359f | ba98ac69-94f2-4174-8e70-91c296847a1d | 043634K | Other-registration/College page, not own applicability |
+| 116961J | 27644758-2f8d-4960-826a-794d91644058 | 4ba371d5-3739-49ff-8dea-e78c507b08ce | 0100159 | Other-registration/College page, not own applicability |
+| 116962H | 88e61a38-fa91-46bd-b8a4-2710c36b8a42 | 0500efb5-ad9f-4d2f-80d2-ba716477e156 | 086068B | Other-registration/College page, not own applicability |
+| 117657J | c08efe43-701e-4170-b722-3685df5fe677 | ede7da16-cf60-4807-a9dc-2719e0af9172 | none | No exact own registration and numerical group |
+| 120132A | f4ef07fc-2d4c-4696-82ce-c1278c4a6551 | 38e2273c-fb96-42d1-96a1-d45dba35d6a7 | none | No exact own registration and numerical group |
+| 120133M | d3e96682-ed8b-429f-9dda-875a5bccdefc | 0f50043f-56dd-4fb3-baa2-b62ba9965bb2 | 085536J | Other-registration/College page, not own applicability |
+| 120134K | 4fc905b9-f51e-49dd-8c79-b2fa002f97d2 | 3cce7b81-d6b2-400d-9956-2286727bd181 | none | No exact own registration and numerical group |
+
+- BLOCKER · Monash · English · 18 current blanks (1 exact printed but typed proof held; 1 historic domestic edition; 1 professional registration only; 15 identity/withdrawal/other or no applicable proof) · 8594f8f5, 587d5e4e/70c479e2, ledger a68556e0 · COORD/link and S1-Build B6 · exact scope or source change, C6 v30 rebase against v32, independent complete typed proof. No new EN jobs/captures/credits/AI, draft, qualification, switch, admission, canonical mutation or gain. No independent consumer retest. Native Monash 2027 J16 / index H7 pre-read initially quota-limited; retry after backoff succeeded, expected values, adjacent cells and metadata exact. No visual render.
