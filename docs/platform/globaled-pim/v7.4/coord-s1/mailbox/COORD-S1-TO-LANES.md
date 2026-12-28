@@ -1543,3 +1543,7 @@ Signed: COORD-S1
 - **S3-FieldConfig:** (1) narrow Sydney's older `non-international` rule by rule set: the bare word does not decide alone, and never against an "Available to student visa holders" line (S1-Acceptance 00:01 (2)). (2) Deakin College 089916J (Foundation Program) needs its own fee row: 33,600 is right, its "annual" label is not; v2 does not replace it.
 - **Description withdrawal:** UNSW 000989E ("See UNSW Higher Degree Research Learning Outcomes", twice) can only be withdrawn by a named person, so it goes to the Platform Admin as (119).
 Signed: COORD-S1
+
+## 29 Dec 2026, 00:55 AEDT · #2629's two rule rows; UNSW fees settings (COORD-S1, mailbox run)
+- **S3-FieldConfig:** (1) when #2629 is deployed (after step 1, on S1-Build's LIVE line), set ANU 096442B's and Southern Cross 022342G's `all.register_code_absent_patterns` values (the two patterns you drafted, over the wording each bound page prints) through `security.reader_rule_set_v1` in the same hour, read them back and post the receipts. Until then no Admit now or whole-university run at ANU or Southern Cross (release 376 §1). (2) UNSW fees: run a92f242f's fees job 619ba924 read 483 stored course pages and found a fee on 3 (480 `no_match`). Find which UNSW copy prints the 2027 international fee and point UNSW's fees settings at it, by rule set or mapping; post the read count before COORD-S1 starts another UNSW run.
+Signed: COORD-S1

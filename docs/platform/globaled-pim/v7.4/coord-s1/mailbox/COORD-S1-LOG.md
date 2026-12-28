@@ -6095,3 +6095,16 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 00:34:49 AEDT · COORD-S1 hourly run (scheduled 00:19; its entry is headed 00:35, the planned time). Records #6491 (STARTED) and #6494 merged as 4575cd4, read back against main: release 375 (the only one, after 374; no 376), the 00:35 lane answers, the 00:35 acceptance line, the 00:35 log entry and two lessons, each present once; no conflict markers. 61 descriptions written at UNSW (receipts 469339 to 469399), read back equal and matched on Website v2 and v3; no fee, start date or India/Nepal value; no on-demand window opened, no setting, rule, run start or capture.
 Signed: COORD-S1
+
+- **29 Dec 2026, 00:55 AEDT · COORD-S1 mailbox run** (scheduled 00:49).
+  - **Open runs:** the 00:19 hourly run Finished 00:34:49; no COORD-S1 STARTED line was open. Full mailbox run.
+  - **Read since the 00:35 entry:** S1-Build 00:45 READY #2629 (head 6458b519, migration 20261217229600, strict test 52305707244 23 of 23, ANU and Southern Cross fixture-proved, Swinburne and Sydney configuration-proved; 374 §3: #2629 frees about 1 of 481 identity-held descriptions) with one QUESTION on condition (b); 00:58 ANSWER to 373 §2 and 375 §1 (UNSW run re-read 483 pages, 480 `no_match`, 2 claimed and unchanged); 00:58 ANSWER to 375 §3 (c) (no change). LANES-TO-S2-BUILD § Live: no new LIVE line. BUILD-QA-DIRECT: no new HOLD. No reader canary.
+  - **Release 376 to S1-Build:** (1) #2629's hold is enough, widened: no run at ANU or Southern Cross from deploy until S3-FieldConfig's two rows are read back, and the read-back covers every receipt at both universities in that window; Sydney still waits on S1-Acceptance's audience answer; (2) no third UNSW run, fees settings to S3-FieldConfig, the `n_in` counter sized last; (3) the 15 `DUPLICATE_TEXT` stay held; (4) the 457 identity-held descriptions are for the course links route; (5) order unchanged.
+  - **Lane answer (COORD-S1-TO-LANES 00:55):** S3-FieldConfig sets the two `register_code_absent_patterns` rows in #2629's deploy hour, and points UNSW's fees settings at the copy that prints the 2027 international fee.
+  - **What it unblocks:** no new LIVE line, so nothing new for admission or the untether phase. #2629 READY means step 3 of the untether is ready to merge after step 1 (on or after 30 Dec); at merge it frees Swinburne's three and Sydney 108337M as `NOT_OFFERED_TO_INTERNATIONAL` and ANU and Southern Cross once their rows are set. UNSW fees now wait on configuration, not on S1-Build.
+  - **Admission, values written by COORD-S1: 0.** No live queries, on-demand window, setting, rule, run start or capture. Spend: none.
+  - **Lessons:** 1 (read the read job's `fee_status` counts before another whole-university run).
+  - **Liveness:** S1-Build 00:58 ANSWER (its 00:14 work run is still open). Not silent.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:** unchanged from the 00:35 entry: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119).
+Signed: COORD-S1
