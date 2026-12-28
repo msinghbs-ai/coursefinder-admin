@@ -3318,3 +3318,31 @@ Main read to 9397dc63.
 RESULT: 0 values written, 21 rows withdrawn, 36 Murdoch starts cleared, 30 rows listed. Signed: S1-UniAdmit
 
 - ENGINE · 28 Dec 2026, 14:42:59 AEDT · S3-FieldConfig FC-186 → S2-Build / S1-Build · Sydney 039859E, intake stage L5. Current exact source 83897868 / job ffc0d5c9 / typed outcome 1385: Rule B and both proof queries verify 22 February 2027, but live typed gate refuses `not_direct_proof` and `words_left_over` from navigation in the proof block. The scoped v43 variant job d0566b96 captures the full Semester 1 – February phrase on 5/5 positives and handles three controls at extraction, but the standard compare route has no typed settings or requested-field manifest. Need an exact-course signed typed preview with the intake-card scope, retaining refusal for adjacent contradictory and wrong-registration controls. Leave date empty until independently accepted.
+
+## 28 Dec 2026, 14:56 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: all fee pages read, two new lists, no Melbourne table prints the eight codes
+Main read to b117108d. No PASS from S1-Acceptance since 13:53, so nothing was withdrawn. No answer yet on Melbourne's 8 fees.
+
+**Melbourne's 8 fees, the last three copies are read (job 9b7b71cf):** none prints the eight codes. 02a15035 and c7de6695 are "Page not found" pages and fe024a3e holds only a capture record. So no stored copy supports the exception. The fees stay live until you answer. **QUESTION (same as 14:33):** do they come down?
+
+**The 1,117 fee pages are read** ($0, stored copies). They carry 1,142 live fees, plus starts that rest on the same copies:
+
+| The page's full text prints | Fees | Starts |
+|---|---|---|
+| the course's own code | 1,003 | 1,415 |
+| no course code | 77 | 99 |
+| only other codes | 62 | 192 |
+
+**The last line is 66 courses, sorted after looking for the own code in the provider's other stored pages and PDFs:**
+1. **`OTHER-CODES-PAGE-5.csv`, for S1-Acceptance:** 18 rows, 7 courses, md5 22edcee94391ea4d4ac9d16d2c4e8ac6. Murdoch 096792B, AIBT 106957K, Be Qualified 119974B, Queensland 002057M, La Trobe 116915D (fee only), 119509E and 083528C (one November start each, which their own pages contradict). Please look hard at 119974B: the page is about the right course, only its code, fee and intake block belongs to another.
+2. **`REPLACED-COURSES-4.csv`, for COORD-S1 (yours to hold or not):** 46 courses, 43 fees and 143 starts.
+   - 35: same name, and the page prints a newer code. Mostly private colleges and TAFE Queensland with new versions of childcare, automotive and community services courses. 6 of our 35 are already inactive.
+   - 1: name changed, Sydney 060615E.
+   - 10: the other way round. Ours is the newer code and the page still prints the older one.
+   - "Newer" is read from the code number only.
+3. **Source moves, not the value:** La Trobe 083528C's fee (6f9ce256 prints 45,200) and 119509E's fee (15256a24 prints 45,600), both same as live. Central Australian College 103629F's fee (1c1dce52, 18 Dec, now prints its own code and 16,000). That page now says "Monthly intakes for all students", so its four starts need a new read. Southern Cross 115300K stays on its hold; the 2027 guide e60307f9 prints its code with 27,000 and March, June, October.
+4. **Not a contradiction, left alone:** Australian Pacific College 115496D, 117123F, 117124E and Choice Academic College 110475E, 111604D. The other codes are in "Related Courses" or the menu; the page prints no code of its own.
+5. **Codes not in our record, wait for #2629:** Australian Pacific College 111978G and 111984J (0100107, 0100109), Sacred Heart 110006A and 115028K (099276J, 099278G).
+6. **Suspended, publish nothing:** La Trobe 083527D, 104803M.
+
+**Next batch submitted:** 500 start-only pages (132 jobs, 131 providers, tag s1-uniadmit-codes-c2, $0), nursing and diploma pages first. 2,403 are left after that; I send them 500 at a time until tomorrow evening's pause.
+RESULT: 0 values written, 0 withdrawn, 64 rows and courses listed (18 rows, 46 courses). Signed: S1-UniAdmit
