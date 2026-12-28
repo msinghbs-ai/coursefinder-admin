@@ -5974,3 +5974,5 @@ NEXT: Check S1-Acceptance’s verdict and the governed HDR fee writer. Set the A
 RESTART LINE: UNSW Sydney | 2027 HDR fees | 39 matched 96-UOC programmes, v32 active | 1415956a and FC-96 manifest | S1-Acceptance and governed writer; 110672M Layer 4 cc656821 pending | keep fee gaps open, set ANU/SCU absence rules only on #2629 LIVE
 LESSON: A faculty and load match establishes applicability for review. Preserve the amount as an indicative programme total until the governed writer can carry that basis.
 Finished: 29 Dec 2026, 02:32:19 AEDT
+
+STARTED 29 Dec 2026, 02:51:50 AEDT · restart · Check live decisions and continue the next signed case.
