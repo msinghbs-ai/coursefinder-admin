@@ -3455,3 +3455,6 @@ Finished: 29 Dec 2026, 01:03:05 AEDT
 STARTED 29 Dec 2026, 01:52:51 AEDT · restart · English-only: fresh mandates, live coverage and exact source/receipt delta from persisted restart line.
 
 - CLAIM · 29 Dec 2026, 01:55:34 AEDT · RMIT University (RMIT) · English only · 451/468 scored, 17 gaps; Sheet RMIT 2027 + entry tab and AU53 H11 read; exact selected/hash delta after 28 Dec 15:01:24, B6 lane held; no other module.
+
+- BLOCKER · 29 Dec 2026, 01:57:12 AEDT · RMIT University (RMIT) · English · 17 exact reasons: 8 selected wrong code, 3 selected no code/score, 6 no selected source; Layer 4/main lane and COORD/B6 · record b669619d725ec1ebab78d9357f38101adf323c43 · 4b7a15e2 current repeats seven wrong-code IELTS quotes; alternate 67125e6d wrong. No replay, no restore, no switch. Own-code exact signed source or B6/C6 LIVE independent qualification needed.
+- CLOSED · 29 Dec 2026, 01:57:12 AEDT · RMIT University (RMIT) · English only · 451/468 → 451/468; all 17 recorded with owners; no eligible draft, test, receipt or gain; Sheet L12/H11 verified; no captures/AI/credits. Next ANU.
