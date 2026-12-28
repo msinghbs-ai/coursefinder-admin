@@ -3189,3 +3189,5 @@ LESSON: A scored row is not proof; distinguish exact central companion vs profes
 Finished: 28 Dec 2026, 16:04:33 AEDT
 
 STARTED 28 Dec 2026, 16:55:32 AEDT · restart · English AU53: read current mandates and coordination decisions, reconcile changed receipts and priority test-set evidence; advance only governed English reader configuration.
+
+CLAIM 28 Dec 2026, 16:57:33 AEDT · Charles Sturt University · EN only · priority 41 exact test set, current source recovery and release 354 gate; no concurrent field claims.
