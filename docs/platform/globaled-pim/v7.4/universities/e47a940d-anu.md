@@ -511,3 +511,7 @@ Sheet ANU 2027 L12 and Field Configuration AU53 H22 native readback exact, neigh
 ### 29 Dec 2026, 07:28:27 AEDT · ANU 096442B · register-code absence rule set
 
 Pilot #2639 LIVE, migration 20261217229655. Provider rule **911** by `security.reader_rule_set_v1`, control receipt **470731**, exact active value read back, previous value absent. The bound copy `2fb2c063` and signed proof `468ba261` match the page’s explicit CRICOS code / NO CRICOS heading once; five ordinary-code controls `8654e61f` match zero. All hashes current. No canonical admission. Retain active A$54,540 2026 fee 6d3cdb8b and the existing Layer 4 disposition. The #2629 caller still needs to go live. Verified ANU 2027 G587 and AU53 I22.
+
+### 29 Dec 2026, 08:30:22 AEDT · ANU 096442B · #2629 live verification
+
+Bound copy 2fb2c063 with rule 911/receipt 470731 now returns `hold: register_code_absent_stated` in live `course_identity_outcome_v2`; the identity result has zero rows. All five ordinary-code controls from 8654e61f still match through the same function: 003114K, 079658E, 082342K, 091185K and 096400A. Existing fee 6d3cdb8b A$54,540 for 2026 remains active. Verified native notes in ANU 2027 G587 and Field Configuration AU53 I22. No catalogue write.
