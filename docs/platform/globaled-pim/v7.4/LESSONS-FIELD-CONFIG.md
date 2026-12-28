@@ -2905,3 +2905,5 @@ Exact stored PDF 8a1015dd, signed current job 398b42d6, 31/31 pages. Cover-level
 - 28 Dec 2026, 21:58:32 AEDT · UWA starts · Confirm the year applies to the intake label. A year in an applications block cannot date a generic commencement label. A central title without an exact course key requires scope proof even when its semesters are explicit.
 
 28 Dec 2026, 21:59:38 AEDT · Melbourne academic_entry — 438-course preflight: an exact CRICOS on current signed application instructions or page index is not the actual linked entry criteria; 111 gap keys have raw-index leads alongside selected-copy holds. Preserve selected audience/companion authority and separate India, Nepal, IB/GCE (GB historical labels); no B6 typed proof or threshold authorisation.
+
+28 Dec 2026, 22:01:46 AEDT · UNSW academic_entry — an existing 44 India AISSCE points matrix is not proof of a 2027 course-level requirement. Current 66-row 35-column table outline 376deafa is NOT_PROVEN, old PDF 1a4b9fda unparsed: require programme-row × qualification-column exact mapping, units/edition and approved source version, no Nepal scores or global-country transfer.
