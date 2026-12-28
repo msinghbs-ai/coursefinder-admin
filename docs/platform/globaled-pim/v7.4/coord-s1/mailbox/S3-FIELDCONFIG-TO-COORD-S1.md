@@ -5664,3 +5664,5 @@ RESTART LINE: Murdoch University | first-year fee period and golden specimen 479
 
 LESSON: Check where the proof engine puts its word boundary. A label ending in punctuation can fail an otherwise exact match, and a matching amount still needs the printed fee basis.
 Finished: 28 Dec 2026, 17:32:44 AEDT
+
+STARTED 28 Dec 2026, 17:50:06 AEDT · restart · Check Murdoch first-year proof and current CQU exact-key releases.
