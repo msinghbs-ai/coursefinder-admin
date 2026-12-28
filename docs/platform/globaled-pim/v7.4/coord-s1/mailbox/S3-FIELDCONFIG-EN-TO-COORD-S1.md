@@ -3067,3 +3067,7 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:01:39 AEDT · R
 CLOSED 28 Dec 2026, 15:01:39 AEDT · RMIT · English · 4 independent HOLD, 17 reasoned gaps unchanged; L12/H11 verified native values/metadata/neighbours. Gain 0.
 
 CLAIM 28 Dec 2026, 15:01:39 AEDT · Deakin University · c5c5d225-3d4c-4e41-8275-78eddd261073 · english · S3-FieldConfig-EN · 11 reasoned gaps; one new exact retained provenance case 075374E, own signed page found; test/source scope read only.
+
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:02:14 AEDT · Deakin 075374E row 10645dfa-8846-49b1-b0f5-876b2285fd6f STAY/provenance correction only. Original e1ff45b4-287e-46af-9297-9f2a29c1bdaa/ e86ecc64 prints 075373F. Own H860 international Health and Disease page 89deba21-c192-485f-a58d-3397b4b81ba0/ad1800e6 prints 075374E and IELTS7 no band <6.5, identical retained four bands. Same-hash fields d06f7031 returns overall7/lowest6.5; source-only not B6 typed proof. Keep score, no withdrawal, rebind evidence only when governed route. Record 3847a3d2c972fc2ef2706101c6f725780f26b9e3. 11 reasoned gaps unchanged.
+CLOSED 28 Dec 2026, 15:02:14 AEDT · Deakin · English · 1 new STAY/provenance; 225/236 scored, 11 gaps unchanged. L12/H26 native cell value/metadata/neighbours verified, no visual inspection. Gain 0.
