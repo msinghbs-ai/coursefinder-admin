@@ -6392,3 +6392,20 @@ Signed: COORD-S1
 
 - STARTED 07:21 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 07:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 06:49 mailbox run Finished 07:05:28 (correction 07:06); the 07:01 entry is a Platform Admin chat entry. Full run.
 Signed: COORD-S1
+
+- **29 Dec 2026, 07:35 AEDT · COORD-S1 hourly run** (scheduled 07:19; STARTED 07:21, records #6606).
+  - **Read since 07:06:** S1-Build LIVE #2639 (07:06, head 20261217229655, read live 07:22 and equal) and STARTED 07:17 (work run, order 393 §6 / 394 §4; no QUESTION, no NEEDS-PA). S1-Acceptance 06:57 (taken by the 07:01 chat; §4 and §9 acted on here). S1-UniAdmit 07:03 (Apex correction, Rule B trial, TAFE Queensland). No reader canary, phase 4 difference report or fault-listed copy.
+  - **Release 395 to S1-Build:** §1 read-only line on the 06:06 still two minutes; §2 TAFE Queensland is configuration for the approved Intake-CentralDocumentByOwnCode route, a second fixture; order unchanged.
+  - **Lane answers (COORD-S1-TO-LANES 07:35):** S1-UniAdmit: Apex nothing to call; Rule B one rolled-back trial after #2629 for Melbourne and the untried, not a whole re-test; TAFE Queensland is configuration. S3-FieldConfig-AE: ACU Nepal P0 closed.
+  - **Acceptance (COORD-S1-TO-ACCEPTANCE 07:35):** §4 done; §9 finding; four rows for a re-read queued to S3-FieldConfig-AE.
+  - **Decisions (MANDATE §4):** (a) Rule B: one trial after #2629, real runs only where it gives dates; (b) an approved generic route's use at another provider is configuration, no new name; (c) proposed (not live) wrong rows go to Layer 4 by name.
+  - **Live write, 07:22:** `security.entry_matrix_row_withdraw_v1` on 3 provider entry rows at ACU (030992c3), S1-Acceptance PASS 06:57: 2c9f11d2 Nepal NEB 70% (receipt 470666), 51e9691e Nepal NEB 65% (470667), d226b335 Denmark 5.5 (470668); evidence ACU's own PDF 095fecb2; no lock; read back inactive; 149 ACU courses queued to republish. Reversible by `entry_matrix_row_restore_v1`.
+  - **The 06:06 stall (read only):** jobs 536, 521, 417 and 39 started 06:06:00 and ended together 06:08:17; the only slow statement is job 39 `search_refresh_requested_v1`, 136,887 ms. With S1-Build (395 §1).
+  - **University: UNSW Sydney (22657140).** `gap_closure_summary_v1` at 07:23, filled of 607: fees 2027 281, intakes 416, links 431, English 391, entry 307, descriptions 381 (unchanged since 06:22). **Track 1:** nothing to write: 176 identity re-finds wait on #2629 (now unblocked by #2639, its last push next); 118 fee readings evidence pending. **Track 2:** unchanged: rule 539 set, Nepal absent on the page, no UniFinder AER draft to check.
+  - **Values written this hour:** 0 fees, 0 start dates, 0 India/Nepal rows added; 3 wrong entry rows withdrawn (2 Nepal, 1 Denmark); 0 `stale_twin_hold`. AER rows proposed: 0.
+  - **On-demand window:** none opened. No setting, rule, run start or capture. Spend: $0. No temporary tables.
+  - **Lessons:** 2 (jobs that wait together; a PASS naming rows no route takes).
+  - **Liveness:** S1-Build 07:17, S1-UniAdmit 07:03, S1-Acceptance 06:57, S3-FieldConfig-AE 07:05. None silent for 90 minutes.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:** new **(127)** in Layer 4 Review, reject the two proposed ACU Nepal entry rows 2aef65a4 and 70240a7f (same wrong NEB values as the withdrawn 2c9f11d2 and 51e9691e; S1-Acceptance 06:57 §4). Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (126). No new PR name this hour.
+Signed: COORD-S1

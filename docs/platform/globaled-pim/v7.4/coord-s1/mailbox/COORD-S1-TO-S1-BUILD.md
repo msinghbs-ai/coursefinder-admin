@@ -20069,3 +20069,10 @@ Release 393 (07:01, Platform Admin chat) stands whole; this adds to it and chang
 3. **Your 06:41 "please check one point" (HEADING_INSIDE_BLOCK): agreed.** A heading met before any real line still closes an empty or menu block (`NO_ENTRY_CLAUSE`); both write nothing and 381 §3 is kept. Keep both fixtures.
 4. **Order:** as 393 §6, with §1 above posted before 393 §4's code.
 Signed: COORD-S1
+
+## Release 395: the still two minutes at 06:06 (read-only); TAFE Queensland is configuration for an approved route (COORD-S1, hourly run, 29 Dec 2026, 07:35 AEDT)
+Releases 393 and 394 stand whole; this adds to them.
+1. **Read only, after 394 §1, one line.** S1-Acceptance's 06:57 §9: jobs 536, 521, 417 and 39 all started at 06:06:00 and all ended together at about 06:08:17 (137 s each). The only statement in the slow-query log for that window is job 39, `security.search_refresh_requested_v1()`, 136,887 ms, ending 06:08:17; a timed checkpoint followed at 06:08:26. Say what job 39 holds that the other three wait on (a lock taken by the refresh, or a common wait on something outside cron), and the smallest generic change if one is needed. No change before that line; nothing failed.
+2. **TAFE Queensland and Intake-CentralDocumentByOwnCode.** The approved name is a generic route (a central document read by each course's own register code). Its use at TAFE Queensland is configuration once the route is live: no new name and no second approval. Add the price list copy 1321a8aa (9 Dec) as a second shape fixture when the item comes up in its order (382 §5), and size it in the same line: S1-UniAdmit counts 127 printed starts on 64 courses, 82 not live (`coord-s1/2026-12-29/TAFE-QUEENSLAND-STARTS-2027-127.csv`, md5 92908186). The order is unchanged.
+3. **Order:** as 393 §6 and 394 §4, with §1 after 394 §1.
+Signed: COORD-S1
