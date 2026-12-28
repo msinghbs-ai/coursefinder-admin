@@ -2987,3 +2987,5 @@ RESTART LINE: Melbourne CLOSED with recorded blockers (Deakin scope diagnostic C
 Finished: 28 Dec 2026, 20:06:40 AEDT
 
 STARTED 28 Dec 2026, 20:46:47 AEDT · restart · fresh COORD instructions, AU53 academic-entry census and next changed exact-key university, India/Nepal/global separately
+
+CLAIM 28 Dec 2026, 20:51:07 AEDT · VU Sydney & Brisbane · COORD 20:50 priority · exact six IN/NP inactive provider-matrix keys, read-only qualification-label diagnostic; no replay/capture/admission or global gate relaxation.
