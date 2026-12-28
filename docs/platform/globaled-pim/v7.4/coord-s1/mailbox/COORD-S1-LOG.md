@@ -5991,3 +5991,5 @@ Signed: COORD-S1
   - **Reader canary:** none posted, so no confirm line.
   - **Needs Platform Admin:** unchanged from the 21:25 entry: (16), (56), (63), (75) to (90), (92) to (98), (99), (100), (104), (108), and Victoria 103254K's two 2027 starts (his own "yes" in S1-UniAdmit's chat).
 Signed: COORD-S1
+- Finished (read back): 28 Dec 2026, 21:52:41 AEDT · COORD-S1 mailbox run (scheduled 21:49). Records #6457 merged as e0db2cc and read back against main: release 369 (the only one, after 368) and the 21:53 log entry present once each; no conflict markers. Job 417 re-read at the end: 21:48:33 and 21:50:17 succeeded, 21:52:01 running; two of the three green firings the LIVE test needs. 0 values written; read-only live checks only; no on-demand window, setting, rule, run start or capture.
+Signed: COORD-S1
