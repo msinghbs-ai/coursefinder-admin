@@ -5847,3 +5847,25 @@ STARTED 28 Dec 2026, 23:28:02 AEDT · restart · Check current assignment, live 
 - Swinburne 079150M and 092696A · provider all.audience_patterns rule 794, setter receipt 469279. Domestic-only on Bachelor of Design (Honours) (bound evidence 24c55a29-9eda-44a4-8117-6c87677c9662) and online student-visa restriction on Graduate Diploma of Project Management (bound evidence 6beb1562-d7cc-4c68-8ed9-ed8cb20dbdd8). Job f8432835-8904-4503-8155-a825f68a5577, build ab625ae58695. Each exact title and restriction matched its two signed copies only, with 121173F negative. Effective provider list of 2 matches audit receipt.
 - Sydney 108337M · provider all.audience_patterns rule 795, setter receipt 469280. Doctor of Clinical Dentistry (Special Needs Dentistry), bound evidence edeb0424-f154-4841-8d02-4376ef7e6181, job 6b46f051-669c-4501-9f15-4cae2ac30a06, build ab625ae58695. The new entry matched 1 of 7 signed pages and did not match the other six. The page limits student visa holders and leaves open eligibility for other international students with study rights. All three preceding provider entries were retained. Effective list of 4 matches the audit receipt.
 - Release 372 §2 admissions hold remains in force until the applicable live checks pass. No Admit now request, lifecycle change or new source capture. #2629 was not live at check. ANU 096442B and Southern Cross 022342G register-absence settings wait for the LIVE line and key readback.
+
+### 28 Dec 2026, 23:38:12 AEDT · Release 372 §2(b) preflight and handover
+
+- **Sydney acceptance concern.** Release 372 acceptance check: the pre-existing Sydney `not_offered` alternative `non-international` matches a conditional online/face-to-face sentence on active 083645J, 074185G and 084691F. Signed job 6b46f051-669c-4501-9f15-4cae2ac30a06; exact evidence 4a6c4855-b600-4c3a-8393-ed594c64d0da, e2a04d6f-c6c6-4104-a11e-2f351200bb72 and 9b55a33e-657a-4fa4-9a05-1f3baf0610c0 respectively. 083645J has an active 2027 fee and two dated starts. The new 108337M entry matches none of these three. Ask COORD-S1 and S1-Acceptance to check the intended audience of each bound view and the older rule before lifting the Sydney admission hold.
+- **ANU 096442B, draft only.** Its signed own copy `2fb2c063-3232-45ce-99f6-06c1b6414ac7`, job `468ba261-aaba-4b0f-8fa2-50a7e0bf9fe5`, prints two occurrences of the heading `CRICOS code` and value `NO CRICOS`.
+- **Southern Cross 022342G, draft only.** Its signed own copy `3169a13e-effa-4ebd-b82b-1dcd864aa0a9`, job `fbc08205-bbbf-44cc-bead-6a3ca94b991b`, places `N/A` in the CRICOS column for its own 2027 Online Term 1 row. Both patterns match their exact signed copies. SQL controls substituting a different header or a printed code match neither pattern. #2629's live function and registered key are absent. Keep both proposals off until #2629 LIVE.
+
+```text
+ANU
+\ABachelor of Asia-Pacific Affairs - ANU[[:blank:]]*\r?\n.*?\nCRICOS code[[:blank:]]*\r?\nNO CRICOS[[:blank:]]*(?:\r?\n|\Z)
+Southern Cross
+\ABachelor of Legal and Justice Studies - 2027 - SCU[[:blank:]]*\r?\n.*?\nLocation[[:blank:]]+Teaching period[[:blank:]]+Annual Fees[[:blank:]]+CRICOS[[:blank:]]*\r?\nOnline[[:blank:]]+Term 1[[:blank:]]+\$[0-9,]+[[:blank:]]+\(\$[0-9,]+ per unit\)[[:blank:]]+N/A[[:blank:]]*(?:\r?\n|\Z)
+```
+
+- **Reports:** READER-STATUS returned 30 exceptions and FIELD-COVERAGE-ALL returned 53 universities. Curtin remains 169 of 365 courses with dated 2027 starts, 196 gaps. Draft v45 (40 candidate starts on 21 courses) still awaits independent qualification. No new admission or capture by this lane.
+- **Verified records:** [Swinburne 2027 row 888](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743110&range=A888:L888), [Sydney 2027 row 1247](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=771620&range=A1247:L1247), AU53 I9:J9 and I6:J6, and LESSONS-FIELD-CONFIG.md. The Sydney legacy-rule finding was read back in both sheet entries.
+
+RESULT: Swinburne and Sydney, international audience: three exact restrictions saved and read back; jobs f8432835 and 6b46f051; receipts 469279 and 469280 posted to COORD-S1; Admit now gain 0.
+NEXT: ANU 096442B and Southern Cross 022342G, register-code absence after #2629 LIVE; Sydney independent audience check and Curtin v45 qualification.
+RESTART LINE: ANU 096442B / Southern Cross 022342G | register-code absence | exact patterns prepared | 468ba261 / fbc08205 | #2629 LIVE and rule-key readback | set ANU then Southern Cross, verify both receipts, keep Sydney legacy audience control for independent acceptance, recheck Curtin v45 qualification
+LESSON: Require the exact course title and printed audience or CRICOS field, and replay inherited audience entries on the same signed controls.
+Finished: 28 Dec 2026, 23:38:12 AEDT
