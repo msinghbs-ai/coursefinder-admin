@@ -3391,3 +3391,6 @@ NEXT: Charles Sturt University · English · 46 scored gaps, older v7 existing p
 RESTART LINE: Flinders University | English | v50 historic draft (fees54/intakes46 current; no English module) | shared 4ed51385/be061061/2b330592/deac298b | R297 / 357 B6/C6 strict test scope, UWA 3 exact guide rows waiting typed PDF, Victoria v38 independent approval, Torrens v13 wrong-code/doctoral gates | next Charles Sturt University (46 gaps; existing older English v7) fresh whole-university delta; reopen handed-on when LIVE
 LESSON: Exact guide PDF coordinates establish source applicability, not a typed receipt; preserve same code/title/score column and independent scope controls. Related codes and historical pauses are not direct admission proofs.
 Finished: 28 Dec 2026, 23:13:55 AEDT
+
+
+STARTED 28 Dec 2026, 23:51:25 AEDT · restart · English-only current mandate and live coverage review; resume last recorded university and prove or record changed gaps.
