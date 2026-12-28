@@ -3570,3 +3570,5 @@ Finished: 29 Dec 2026, 04:01:18 AEDT
 - STARTED 29 Dec 2026, 04:52:06 AEDT · restart · English only: refresh current mandates, coverage, signed evidence and independent gate from the persisted next university.
 
 CLAIM [object Promise] · University of Tasmania (UTas) · 719403bc-6957-4d21-af69-2b3b102df578 · english · S3-FieldConfig-EN · recheck 9 exact remaining scored gaps and changed signed evidence only.
+
+CLAIM 29 Dec 2026, 04:55:46 AEDT · University of Tasmania (UTas) · 719403bc-6957-4d21-af69-2b3b102df578 · english · S3-FieldConfig-EN · corrected timestamp of immediately preceding claim; 9 exact keys, signed delta checked.
