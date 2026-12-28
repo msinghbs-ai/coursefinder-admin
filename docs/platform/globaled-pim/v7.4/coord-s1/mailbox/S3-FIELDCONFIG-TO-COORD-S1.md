@@ -6096,3 +6096,5 @@ NEXT: Recheck the ANU and Southern Cross rule-key release first. Within UTS, con
 RESTART LINE: UTS | course descriptions | unsaved exact heading preview | 164d89a5, 00b7bd5e, d52819e0 | COORD-S1 screening and resolution of 18 wrong descriptions; reader boundary fix; ANU and Southern Cross rule-key release | read back the two provider rules once the key is live, then continue UTS exact source work
 LESSON: Verify that a heading shown in the reader’s inventory survives into the selectable section list. Same-hash evidence and exact CRICOS identity still permit a generic faculty passage to be read.
 Finished: 29 Dec 2026, 05:33:02 AEDT
+
+STARTED 29 Dec 2026, 05:45:21 AEDT · restart · Verify current UTS orders and trace signed descriptions.
