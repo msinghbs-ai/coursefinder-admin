@@ -3061,3 +3061,9 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:00:57 AEDT · S
 CLOSED 28 Dec 2026, 15:00:57 AEDT · Swinburne · English · 3 proposals; 4 S1-UniAdmit receipts independently canonical verified; L12/H9 native values/metadata/neighbours pass; no visual retest or EN writer/gain.
 
 CLAIM 28 Dec 2026, 15:00:57 AEDT · RMIT University · 8e1adb6c-e069-43db-9584-bd054255e702 · english · S3-FieldConfig-EN · 17 reasoned gaps; four closed order conflict receipts and four graduate diploma retained central-policy English leads; no automatic withdrawal by analogy with basic fields.
+
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 15:01:39 AEDT · RMIT four new retained English rows 103220J 5a04fe0d-19c5-4a0b-8f9d-03fabfe88e44; 103223F 6bd6c287-ae32-43ec-9c6c-1c8b1eb94117; 103228A 1ca108c9-7814-4e1d-bc36-251285f79f0d; 103236A c2ea86be-54ec-4508-b523-f72a6afec0e2. All cite central EN evidence 03b3aae8-6a9d-42d8-b293-97883f49ea38 full signed job 64d7fb9e (multiple postgraduate levels 6.5/7/7.5/8/8, explicit exact chosen course requirement). Masters basic-field URLs other code; EN retained source is central guide not the other-code page. 16/16/17/16 signed exact copies and 1 provider PDF each zero own-code hits. HOLD/source scope, no automatic withdrawal; seek exact chosen course group. All still active, 17 gaps unchanged. Record 23f286ad0dabd9727a87562daf04f71819e4ccf4. Four RMIT conflict receipts resolved by COORD: no restore.
+CLOSED 28 Dec 2026, 15:01:39 AEDT · RMIT · English · 4 independent HOLD, 17 reasoned gaps unchanged; L12/H11 verified native values/metadata/neighbours. Gain 0.
+
+CLAIM 28 Dec 2026, 15:01:39 AEDT · Deakin University · c5c5d225-3d4c-4e41-8275-78eddd261073 · english · S3-FieldConfig-EN · 11 reasoned gaps; one new exact retained provenance case 075374E, own signed page found; test/source scope read only.
