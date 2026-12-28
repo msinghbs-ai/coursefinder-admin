@@ -5611,3 +5611,6 @@ LESSON: Read the printed first-year column, not twice the first-term amount. Own
 Finished: 28 Dec 2026, 14:57:43 AEDT
 
 STARTED 28 Dec 2026, 15:27:23 AEDT · restart · Check current COORD-S1 decisions and advance the next eligible field.
+
+- **FC-188 · 28 Dec 2026, 15:31:57 AEDT · locked 41, Victoria 118572F:** A$9,242 per semester is proved on the 2027 guide row 88fd8e0a/02a6b7a3, but its edition/audience note sits outside the fee headings; schedule v2 refuses `FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED` and separately has `skip_vet=true`. Current signed course copies 78d7e6e8 and f75bbf0c still give no 2027 fee. A qualified draft needs governed document-level 2027 international scope plus an exact VET inclusion and the original semester basis.
+- **FC-188 · Victoria 0101340:** current 781cbab7 / 811f929b / a3c3d6fd independently proves A$16,900 per semester for 2027 and four Melbourne starts, but its header prints 0101340 and 113431D. The exact shared link returns `shared_page`, refind returns `no_proven_page`, and pending Layer 4 item 5d0ae876 has no decision. Needs independent approval of the exact Melbourne course/campus section and governed binding before testing admission. Both feeds still serve the old Sydney link; no write.
