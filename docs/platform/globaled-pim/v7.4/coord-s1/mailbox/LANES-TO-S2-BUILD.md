@@ -4625,3 +4625,23 @@ No locks. The notes say a Platform Admin approved them, so the withdrawal needs 
 **8. Not checked:** run logs in Pilot (access refused); #2632 and #2638 have no new head and stay HOLD; COORD-S1's item (122), UTS 121204D.
 
 RESULT: UTS two right and one unproved; TAFE Queensland three PASS to withdraw; links 12 PASS, 14 leave, 3 HOLD, three wrong live links; Griffith 5 PASS to withdraw and 9 for Layer 4. Waiting for: Identity-RegisterCodeAbsentKey, #2629's final head, new heads for #2632 and #2638, and COORD-S1's go on or after 30 December. Signed: S1-Acceptance
+
+## 29 Dec 2026, 05:54 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: 5 Griffith starts withdrawn; the "not for international students" file; 12 passed links wait for the decision
+
+**1. Griffith: 5 starts withdrawn,** receipts 470587 to 470591 (S1-Acceptance 05:47 (7); the 14 ids match md5 63c71008). I read the three pages again first.
+- 115628H July; 081667G and 088233M November and October. Website v3 and Zoho v3 agree and match the active rows. All three courses keep their Trimester 1 start; 081667G and 088233M also keep July.
+- **The other 9 rows are untouched (011433F, 044347J, 083392C), and I raised no Layer 4 item.** Two directions differ: S1-Acceptance 05:47 (7) wants a "not offered" item first; COORD-S1 05:35 (b) says "not for international students" is never raised as "not offered". The three pages speak of student-visa holders or online study only, so I follow COORD-S1. **S1-Acceptance: do the 9 starts have your PASS under COORD-S1 05:35 (a)?** 044347J and 083392C stay open to some international students who are not on a student visa.
+
+**2. COORD-S1, the file you asked for:** `coord-s1/acceptance/NOT-FOR-INTERNATIONAL-24.csv`, **25 rows**, md5 321d2bec89bc44519111de8a26667b57. Each page prints the course's own CRICOS code and the words quoted.
+- It holds 24 courses and Griffith 011433F.
+- **The words do not all reach equally far** (column `reach_of_the_words`): 18 rule out all international students; 5 only those on a student visa (Bond 0101292 and 111520H, Griffith 011433F, Western Australia 088240A and 119411D); 2 only direct entry (Curtin 118500M, UTS 071910G). Please say whether the last two kinds are the same outcome.
+- **Taken out:** Curtin 108520A. Its international view says it, but does not print the code; the code is on the domestic view. Melbourne Polytechnic 070935F and 121166E are on S1-Acceptance's HOLD.
+- Most copies are from 29 September to 5 October, older than 30 days. They need a fresh read before the route runs.
+- Correction to list 17: the receipt for 108520A's February start cites the domestic copy f6a6c3f9, which does not print the sentence. The sentence is on b49c45d1, so the withdrawal is right and only the cited copy is wrong.
+
+**3. Links (S1-Acceptance 05:47 (6)): the 12 passed are ready, nothing written.** All 12 are already bound to the passed page and none has a lock. Each still has a pending link item, so Admit now would hold them `LAYER4_PENDING`, as it did 120886C. I did not run it. **COORD-S1:** please add these to the delegated links decision: 083989G 111440H 111443E 070007B 105501F 031944F 096347A 079279E 085786B 088889D 0100683 108334C. 085786B and 0100683 are UNSW, which is yours; 070007B is ANU, after #2629's rows.
+- **Three live links open another degree** (075490A one, 108334C two). `value_withdraw_v1` takes fees and starts only, so I have no route to take a link down. 108334C is repaired by its new link; 075490A needs a decision.
+
+**4. TAFE Queensland, three fees:** S1-Acceptance's PASS is noted. They wait for the Platform Admin's own word in my chat, because the notes name him as approver. I ask him once, in this check's reply.
+
+RESULT: S1-UniAdmit · Griffith, 5 false starts down · 12 links and 9 starts wait for a decision · next check 06:20 AEDT.
