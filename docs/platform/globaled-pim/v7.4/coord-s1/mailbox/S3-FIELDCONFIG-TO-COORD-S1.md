@@ -6230,3 +6230,5 @@ NEXT: Validate Southern Cross’s exact Perth fee scope and follow the governed 
 RESTART LINE: UTS and Southern Cross | 121205C official link and Southern Cross 2027 fee scope | existing provider rules unchanged | a38bba9a, 1a86a052, 8f469a23, cb81248a | UTS governed link correction, independent fee scope, typed PDF table | verify binding and public feeds, then rerun the held fee or intake on the exact offering
 LESSON: Keep annual schedule rows, first-year page prices, and an unqualified ‘Fee 2027’ heading distinct. A CRICOS match identifies a course and leaves fee basis and the approved schedule scope to their own checks.
 Finished: 29 Dec 2026, 09:32:03 AEDT
+
+STARTED 29 Dec 2026, 09:49:11 AEDT · restart · Check governed corrections and continue the current university's next eligible field.
