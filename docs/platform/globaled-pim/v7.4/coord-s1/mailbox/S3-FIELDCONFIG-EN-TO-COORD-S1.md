@@ -2892,3 +2892,5 @@ NEXT: Charles Darwin University English (11 gaps; 12 retained leads, including 0
 RESTART LINE: UQ CLOSED 12 reasoned gaps, 116548M exact retained review | English | no new draft/off | old signed page_text 083d972a-61cc-4e6e-96e9-d7c6476c0395 / UQ record eec83542; no new test job | awaiting S1-Acceptance exact 51-row dispositions and B6/Gate C; 43 pending leads | next Charles Darwin 12 exact retained reviews, search signed own pages and provider PDFs, reconcile fresh receipts, re-run both SQLs.
 LESSON: Search provider-course-linked and exact-URL artifacts even with null entity_id, plus signed provider-owned PDF text before recommending withdrawal; Alphacrucis historic dual-code handbook changed its decision to HOLD; confirm hash, audience, edition, code and group, not only the score. A retained row's misleading provenance can need a source change, not a missing score. 
 Finished: 28 Dec 2026, 13:15:01 AEDT
+
+STARTED 28 Dec 2026, 13:18:28 AEDT · restart · English-only AU53; reload mandates and current exact restart, verify new dispositions and live coverage, continue next eligible university source integrity/readiness.
