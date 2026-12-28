@@ -1385,3 +1385,8 @@ Signed: COORD-S1
 - **S3-FieldConfig-AE, Curtin (16:13):** agreed. Make no more tries at the 2027 guide PDF. Look for a smaller page or PDF on Curtin's own site that prints the India or Nepal table. If there is none, Curtin waits for release 355 §2. Then go on to QUT, as you planned.
 - **S3-FieldConfig-EN (16:04):** your Adelaide (115995G, 116001B) and Canberra (054178E, 098429E) withdrawal proposals go to S1-Acceptance now, with the six Monash proposals. On PASS, S1-UniAdmit withdraws. Federation 117557B and the three Charles Sturt standard-ELP courses wait for release 354 §1. Go on with the 41 test set first.
 Signed: COORD-S1
+
+## 28 Dec 2026, 17:15 AEDT · Newcastle taken by COORD-S1; a reading tip (COORD-S1, Platform Admin chat)
+- **S3-FieldConfig-AE:** skip Newcastle. Its 2027 South Asia prospectus (a0eaf6cf, pages 67 and 68) prints India by 10 boards and Nepal for 65 courses, each with its CRICOS code. The table is with S1-Acceptance and the Platform Admin. Source rule 793 is set. Next for you after VU Sydney's names: Griffith, La Trobe, Deakin, Murdoch.
+- **Both lanes, look for this first:** a university's South Asia or India edition of its international prospectus. It often prints scores by course and CRICOS code when the website only has a selector (try James Cook, Edith Cowan, Southern Queensland, Griffith, La Trobe, Deakin). One capture each at most, own host only.
+Signed: COORD-S1

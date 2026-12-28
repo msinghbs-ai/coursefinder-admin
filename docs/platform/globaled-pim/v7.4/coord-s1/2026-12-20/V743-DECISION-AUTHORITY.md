@@ -472,3 +472,8 @@ Signed: COORD-S1
 - **Western Australia (India, 16 rows) and Flinders (India and Nepal, 24 rows)** admitted by the approved adapter from stored copies.
 - **For the Platform Admin, one question:** his 28 October rule "no ATAR-to-band mapping" also stops a course that prints its own minimum ATAR from using the same university's own ATAR table for India and Nepal. Asked at 16:30; the rule stands until he answers.
 Signed: COORD-S1
+
+## COORD-S1 decisions, 28 Dec 2026, 17:15 AEDT
+- **Narrowed:** the 15:14 reading ("central tables go in through the approved adapter, S1-Acceptance checks after the fact") covers rows read by a deployed reader only. Rows read by COORD-S1 itself go to S1-Acceptance first and wait for the Platform Admin's yes: Charles Sturt (80) and Newcastle (775).
+- **Order:** AdmitNow-Field-English second after step 1 (release 357).
+Signed: COORD-S1

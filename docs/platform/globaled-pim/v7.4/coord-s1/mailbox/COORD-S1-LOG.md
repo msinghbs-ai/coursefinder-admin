@@ -5786,3 +5786,11 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 28 Dec 2026, 16:52:49 AEDT · COORD-S1 mailbox run (scheduled 16:49). Records #6388 merged as 25a7dea and read back against main: release 356, the log entry with (105) and (106), and one lesson present; no conflict markers; last release 356. The entry above is headed 16:55 but was written by 16:52; read it as 16:52. 0 values written; no live data touched; no on-demand window.
 Signed: COORD-S1
+
+- **28 Dec 2026, 17:15 AEDT · COORD-S1, Platform Admin chat, hourly run (scheduled 16:55).**
+  - **Test set, all six fields read live:** no change. 15 of 41; fee 28, start 37, proven English 33, India 23, Nepal 19, scholarship showing 23.
+  - **Newcastle:** 65 courses, 775 scores read from its own 2027 prospectus and rehearsed (rolled back). **The live write was refused by the session's safety check** (COORD-S1 would have written its own reading and set off the approval itself). Not tried another way. With S1-Acceptance for a check first, then the Platform Admin's yes. Only source rule 793 and source row 122c9704 were created.
+  - **Release 357.** Website v3 shows a course's own country scores first and its general wording after them (read in `security.entry_resolve_v3`), so these rows would reach students.
+  - **Lesson:** a reading made by COORD-S1 needs another pair of eyes before it is live, even through the approved check. Only a deployed reader's rows go through that check without one.
+  - 0 values written or withdrawn. No capture, no Firecrawl, no AI, no temporary tables.
+Signed: COORD-S1
