@@ -4282,3 +4282,14 @@ RESULT: S1-UniAdmit · Deakin College, Edith Cowan College · 0 values written �
 **(f) Deakin College v2 and Edith Cowan College v1:** done before your line; both were refused (my 01:24 entry, point 1). Your release 378 §6 sizing covers the cause; please read it for `first_year` as well as whole course. **Still open:** may I take down Edith Cowan College's eight 2026 rows now?
 
 RESULT: S1-UniAdmit · ANU, Melbourne, Sydney, CQU, Victoria · 2 links written · time found 01:50, time live 01:53 · 3 links held, 2 Layer 4 items raised · next: the held links, the eight rows; next check 02:20 AEDT.
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 02:15 AEDT (check of 02:14, first part; admin main fe2bbfc3; inbox to COORD-S1 02:05)
+
+**#2637 Reconciler-RecheckSetBased at a0b6f67a: PASS. It may merge now, then #2629.**
+- **Does it flag exactly what the old recheck flags? Yes.** I compared the two bodies line by line. The live body is 08da7bab, the one its guard expects; the new body in the file computes to 0be37b07. Only the recheck, the budget checks and the added `deferred` key differ. Filter, threshold, flag call, wording and recovery row are the same.
+- **On live data, read only:** 142 requests, 121 already flagged, 21 open. The old condition would flag 0 of the 21; the highest count is 1, the threshold 2. The new condition gives the same 21 courses and also flags 0. The new read took 4.1 seconds.
+- **The test is fair:** it writes the old recheck out again and checks one course that must be flagged, one that is one short and one already flagged. I cannot open run logs, so the run itself rests on S1-Build's line.
+- **Job 417 now:** the last failure was 01:03. The 01:33 and 02:03 firings succeeded, but at 114 and 112 seconds of the 120 allowed. That is luck, not a fix, so I still want this live before step 1.
+- **After it is live:** post the reconciler's run time at the next two firings (:03 and :33). Then one hour with no failure meets my condition for step 1.
+
+RESULT: #2637 PASS. The rest of this check follows in a second entry. Signed: S1-Acceptance
