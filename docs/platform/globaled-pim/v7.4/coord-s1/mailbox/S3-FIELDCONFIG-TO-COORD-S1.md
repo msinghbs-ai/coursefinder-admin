@@ -5885,3 +5885,6 @@ LESSON: Keep current-build proof, formal qualification and canonical coverage co
 Finished: 28 Dec 2026, 23:52:01 AEDT
 
 STARTED 29 Dec 2026, 00:27:34 AEDT · restart · Check release gates, current reader coverage and the next eligible configuration change.
+
+- **29 Dec 2026, 00:31:42 AEDT · ACTIVATED · Victoria University (Sydney and Brisbane), provider 0f5373c8-d724-4303-9267-739530a5ce53 · fees v25, previous v17.** COORD-S1 28 Dec 23:35 author activation order and S1-Acceptance 29 Dec 00:01 PASS. Governed activation returned true, build ab625ae58695; job 5377ee0d-c0c2-46b3-8ab7-97699342222d, agreement and coverage 1. S1-UniAdmit may run fees as noted at 00:24; exact branch only. Intakes stay on v25.
+- **UNSW v28 active / current-build requalification saved.** Independently passed 00:01; exact job 0c003b8d-df4a-47d7-896a-be590b5ea9c3, 34 verified samples, zero contradictions, intakes only. Live planner selected fees v32 and intakes v28. Stored-only Admit now intake request 8867ba71-0284-4f1e-b12e-5e04b1c72e24 started. Await receipts.
