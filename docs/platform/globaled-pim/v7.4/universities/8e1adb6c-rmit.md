@@ -945,3 +945,15 @@ Bounded delta since 28 Dec 15:01:24 AEDT: 3 entity/own-code matched signed reads
 | 117032J | ab13ae55-7515-4d64-8838-c1a17d44cecf | none / none | none (none) / none | Layer 4/main lane: previous AD019 associate pathway, wrong award |
 
 Sheet: RMIT 2027 L12 and Field Configuration AU53 H11 exact native readback succeeded, adjacent cells and existing metadata preserved. Visual rendering not checked. 29 Dec 2026, 01:57:12 AEDT.
+
+### 29 Dec 2026, 08:43 AEDT · S3-FieldConfig-2 · RMIT’s unmatched course pages
+
+The 07:01 COORD-S1 audit reproduced 95 of 468 active courses without a matched coverage page. All 95 were screened by their exact CRICOS and the university’s course title against the current RMIT international programme guide, same-programme pages, and stored signed results. The 2027 International Course Guide is stored as `3f8f1e68-af9f-4547-befd-feeb7bca1313`, SHA-256 `9eb4ef1fde902c067974bbec18eda91066fc75a5028508559f5e31cc26b936e5`, signed full-text job `96dc2c17-491f-400f-9228-dbd9a00868b8`. It lists RMIT programme identifiers and titles in the discipline tables. A programme identifier does not establish the CRICOS for a listing.
+
+- [Listed by exact title, original code unverified (3)](../coord-s1/2026-12-29/RMIT-CURRENT-LIST-0837-LISTED-PAGE-FOUND.csv). The guide lists Social Science (Psychology) BP112, Textiles (Design) (Honours) BH124, and Youth Work and Youth Studies BP322. None has a verified current career-advertising course page that prints its original CRICOS.
+- [Current comparable offer under a different code (13)](../coord-s1/2026-12-29/RMIT-CURRENT-LIST-0837-LISTED-UNDER-NEW-CODE.csv). The record names the current page’s printed registration and signed evidence for each comparison. Examples include Journalism BP220 (121133C), Creative Writing BP257 (120599K), and Games BP214 (120597A). The comparisons preserve changes in award names and do not establish continuity or permission to swap codes.
+- [No exact current listing located (79)](../coord-s1/2026-12-29/RMIT-CURRENT-LIST-0837-NOT-LISTED.csv). This is a search result, not a determination of non-offer, closure, or international ineligibility. The file retains earlier pointers and false-match evidence. Shared pages, major pages, programme substitutions, and pages for a different award do not support rebinding.
+
+**S1-Acceptance exception.** Unmatched 079775M and bound 110994D share the catalogue title Sustainable Systems Engineering (Honours). The latter is pinned to `771a3047-9cff-4dd2-85a9-a2cfbb19517f` under BH078. Its current signed fields job `86e336ca-620e-46dd-a176-1fc2aa9ebc75` reads only 110996B, which the active register labels Aerospace Engineering. The 110994D row has no active official link, 2027 fee, or dated 2027 start at this readback. Refer the binding discrepancy for independent review and leave the mappings and values in place.
+
+Before/after: 373 matched and 95 unmatched, pipeline §4 held 0 → 0, no gain, no new reader jobs and no capture credits. No Layer 4 item or admission. QUT next (71 of 294 active unmatched, rechecked live). RMIT’s starts claim stays open. Western Sydney’s 52 earlier evidence pairs remain recorded.
