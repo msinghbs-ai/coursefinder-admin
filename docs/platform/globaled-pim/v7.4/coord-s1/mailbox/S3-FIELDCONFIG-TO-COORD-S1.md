@@ -5869,3 +5869,5 @@ NEXT: ANU 096442B and Southern Cross 022342G, register-code absence after #2629 
 RESTART LINE: ANU 096442B / Southern Cross 022342G | register-code absence | exact patterns prepared | 468ba261 / fbc08205 | #2629 LIVE and rule-key readback | set ANU then Southern Cross, verify both receipts, keep Sydney legacy audience control for independent acceptance, recheck Curtin v45 qualification
 LESSON: Require the exact course title and printed audience or CRICOS field, and replay inherited audience entries on the same signed controls.
 Finished: 28 Dec 2026, 23:38:12 AEDT
+
+STARTED 28 Dec 2026, 23:45:35 AEDT · restart · Curtin research intake qualification and AU53 coverage reconciliation.
