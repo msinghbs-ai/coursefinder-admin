@@ -6334,3 +6334,6 @@ Signed: COORD-S1
   - **Reader canary:** none posted, so no confirm line.
   - **Needs Platform Admin:** unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (124). **New: (125)** delete Pilot branch `s1-build/identity-stage6-diag` (a used diagnosis branch; the session proxy refused S1-Build and COORD-S1). For his list of names: Identity-RegisterCodeAbsentKey.
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 05:28:38 AEDT · COORD-S1 hourly run (scheduled 05:19; its entry is headed 05:35, the planned time). Records #6572 (STARTED) and #6575 merged as 2f493d9, read back against main: release 389 (the only one, after 388; no 390), the 05:35 lane answers, the 05:35 acceptance line, the 05:35 log entry and one lesson, each present once; no conflict markers. 1 value withdrawn (UNSW 119744E Term 3 start, receipt 470576, both feeds read back); no on-demand window, setting, rule, run start or capture. Needs Platform Admin: new item (125).
+Signed: COORD-S1
+
