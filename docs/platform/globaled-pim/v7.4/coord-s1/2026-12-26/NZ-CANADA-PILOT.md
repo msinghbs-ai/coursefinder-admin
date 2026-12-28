@@ -904,6 +904,16 @@ Separately, `d74_job_mapping_qualified_v1` returns false for this draft and the 
 | Not read | 16, all for one cause (below); none read wrongly |
 | Full-time 2027 starts | 93 dates on 64 pages, part-time starts left out |
 
+### Independent review · S3-FieldConfig-2 · 28 Dec 2026, 12:41 AEDT
+
+**HOLD v4.** The two completed jobs `bf60c03d` and `d7c9dffc` carry the exact v4 manifest digest `492405953fdc00ad7a1352ed170c53b84de72bc35e0d38b5caeacf1752444e18`. All 83 distinct result and page-text copies matched the retained hash. The 72 pages marked international agree exactly with the signed Study Visa Yes marker, and all 11 remaining pages were marked false. Four of the 11 still emit eight raw dates, so the 101 raw dates on 68 pages reduce to 93 dates on 64 marker-positive pages before identity, campus and other admission checks. Keep the four as refusal controls: `0ef9fe4f`, `25ba35cf`, `42826b51`, `5ef52743`.
+
+All 32 extracted fees equal their signed 2027 international amounts. The other 16 of 48 printed fees contain the preceding 2026 Valid To line, matching the reported miss. Of the 32 extracted fees, 16 carry the 2027 heading and the exact amount together in their returned quote. The other 16 truncate the amount from that quote, even though the signed page contains it. Use `faaf70ab` (NZ$27,768) as a quote-length control. Keep `a9ecb457` (TP5225) out of CH3991's identity scope.
+
+The date-only output loses distinct campus offerings. On `faaf70ab`, the signed page prints 22 February 2027 separately for Christchurch and Timaru, while the reader gives one campus-less row. Five other signed copies show a returned date shared across campus labels: `5a379fd4`, `b0e72fac`, `d302d5d5`, `df048a9e`, `e14aa0f7`. Prove campus-specific keys and the part-time refusal using `df048a9e` before proceeding. The save check still rejects `page_view.type=marker`, and the guarded proof returned zero pages for both jobs. No qualification, switch-on or admission. Golden holds 0 → 0. No new read or credits.
+
+**SIT v3 audience control.** Its `none` view reports international true on all 48 results, including Graduate Diploma in Accounting (`185b8fcf`, two dates), Postgraduate Certificate in IT (`3f34afc0`, one) and Hairdressing (`47fbaf8c`, one). None is on SIT's named international list. Retain the 15-course allowlist and treat the reader flag as insufficient to establish international eligibility.
+
 - **The 16 fees:** "Valid To / December 31, 2026" stands on the line above "Fees for 2027", and the reader joins the two. A reader point, release 346 §4. Trying the year from the heading instead (v3) refused all 25 printed fees checked, so v3 is dropped.
 - **v1 and v2 showed that `page_view` type `none` ignores its marker.** SIT's v3 uses `none` too: its review should check that no domestic-only page passes.
 - **v4 is saved with a check error:** the save check does not know the type `marker`, though the reader does. It cannot be qualified until 346 §4 allows it.
