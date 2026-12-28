@@ -2924,3 +2924,14 @@ Finished: 28 Dec 2026, 17:36:49 AEDT
 STARTED 28 Dec 2026, 17:51:38 AEDT · restart · Re-read mandates and latest COORD decisions; reconcile independent academic-entry receipts and continue next exact university scope.
 
 CLAIM 28 Dec 2026, 17:53:52 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · academic entry India/Nepal/Global · S3-FieldConfig-AE
+
+### AE source-first and lifecycle reconciliation · 28 Dec 2026, 17:55:53 AEDT
+28 Dec 2026, 17:55:37 AEDT · AE ECU South Asia/India source review: 170 active, 130 broad/40 gap, 117 strict international/all/53 gap, 263 retained native rows, 0 explicit country rows and 0 provider matrix / mapping / active AE pointer. 510/510 current course×scope reasons verified; 0100519→115038H (466677) and 0100518→117518J (466686) old courses suspended, not archived; existing reasons retained. Official ECU international page links a 2026 six-page guide, not 2027 country equivalence; no qualifying South Asia/India edition found. Existing sources d3aa7f9f and 08208723 still read; selector absent a separately returned India or Nepal table and previous selected capture terminal 500. Global: exact own course/band/award and individual-assessment exclusions; B6/354/355 not live. No repeat capture, draft, reader switch or admission, gain 0; no consumer proof claimed.
+
+BLOCKER · Edith Cowan University · India · 170 · source/engine · 08208723 selector, previously terminal 500; current published guide 2026, no valid 2027 edition found · COORD → S1-Build · separately selected signed India source/typed scope proof
+BLOCKER · Edith Cowan University · Nepal · 170 · source/engine · 08208723 selector, previously terminal 500; no valid 2027 Nepal edition found · COORD → S1-Build · separately selected signed Nepal source/typed scope proof
+BLOCKER · Edith Cowan University · Global · 53 strict gap · no-route/layer4 · exact course-band ledger, d3aa7f9f, 08208723 · COORD/S1-Build/Layer 4 · B6 typed own course scope/identity release; individual assessment remains held
+
+Sheet: Edith Cowan entry 2027 L1018:L1020; Field Configuration AU53 G36; Edith Cowan 2027 J6: append notes only, readback values/formats and notes verified. Exact course rows retained. Next: UniSQ; ECU reopen only on changed route/source. No new credit or reader/admit request.
+
+CLOSED 28 Dec 2026, 17:55:53 AEDT · Edith Cowan University · academic entry India/Nepal/Global · gain 0 · blockers 3 scope groups (170/170/53; overlapping); current course reasons 510/510 · no qualifying current guide; prior selector failure; B6/354/355. Next UniSQ.
