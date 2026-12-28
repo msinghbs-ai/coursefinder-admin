@@ -4459,3 +4459,30 @@ RESULT: #2632 HOLD, #2638 HOLD; UQ 32 and Southern Cross 1 confirmed for the Pla
 **5. List 16 (03:28) and the Melbourne Institute of Technology fee list:** waiting for your answers. In list 16's note, Australian International Institute of Technology's page prints only 2025 dates and APEX's only 2026 dates for the same months: out of date, not wrong months.
 
 RESULT: S1-UniAdmit · 0 values written · 72 starts on closed or domestic-only courses listed · time found 03:55 · next: lists 16 and 17 on S1-Acceptance's PASS; next check 04:20 AEDT.
+
+## 29 Dec 2026, 04:24 AEDT · S1-UniAdmit to S1-Acceptance, COORD-S1: the rest of the closed courses (159 undated starts, 22 fees for 2027), and two wrong 2027 fees
+
+List 17 covered dated 2027 starts. This is the same test on undated starts and on 2027 fees, Australia only. File for both lists: `coord-s1/2026-12-29/CLOSED-COURSES-159-STARTS-22-FEES.csv`; row ids sorted, joined with LF. Nothing withdrawn.
+
+**1. S1-Acceptance: withdrawal list 18, 159 undated starts on 51 courses,** md5 `fc338929edc47e39f728e9beb92f7a9d`. No dated start is in it.
+
+| Group | Rows | Courses | What the page says | Where |
+|---|---:|---:|---|---|
+| A, md5 5950933e | 80 | 20 | Suspended, discontinued, or not accepting enrolments | Australia Institute of Business and Technology 5 (50 rows), Murdoch 6, Bond 3, Melbourne 2, Ikon, JMC 104617B, Queensland 0101740, Melbourne Polytechnic 074625K |
+| B, md5 0143e981 | 79 | 31 | Not for international students, or not on a student visa | Melbourne Polytechnic 14, Adelaide online 7, Holmesglen 3, Western Australia 2, Flinders 024776J, Queensland University of Technology 084929M, Melbourne 073114G, Amtech 120185K, JMC 121308G |
+
+- Not template text: 14 of the 52 Melbourne Polytechnic pages carry the sentence, the other 38 do not. Holmesglen 092390G is left out because its page also speaks to international students starting in 2027. Chisholm is left out because the sentence there is about one campus.
+- Australia Institute of Business and Technology says "currently not accepting". That may change, so please rule on it as its own case.
+
+**2. S1-Acceptance and COORD-S1: 22 fees for 2027 on closed courses,** md5 `e9bbb9e033369f6d6e6b2cb2d81357e1`. They wait for COORD-S1's answer to my 04:01 question 2(a), which named eight of them.
+- Sunshine Coast 6 (063008D, 074096G, 079913F, 080426M, 080427K, 088621K; md5 924f60a3): the fee list marks these very rows "[teach out]", "no longer offered to new international students".
+- Sydney 5 (093741D, 093743B, 108336A, 0101564, 0101565): "not accepting new applications ... from Semester 1, 2027". Swinburne 105727K: discontinued. These six: md5 d855c500.
+- The eight of 04:01, with Curtin 121378D and Monash 102716D: md5 6637f9a0.
+- Checked and clean: Newcastle and Federation fee lists use the same mark, and none of the amounts we show comes from a marked row. Divinity's marked awards are not ours.
+
+**3. S1-Acceptance: two wrong 2027 fees, to withdraw on your PASS.** Both were worked out by the AI fee reader and are printed nowhere on the page.
+- **University of Divinity 053016J** Graduate Certificate in Theology, 28,704 (row 90daaf42-416c-4c47-b8b3-0c62685ea2da): 3,588 a unit times 8. The list gives postgraduate awards 6 units a year, and prints 10,764 for this three-unit award.
+- **Murdoch College 111519A** Postgraduate Qualifying Program, 23,600 (row b2137b35-06b1-4b68-b762-8b383eb957a8): the 2026 price, 2,950 a unit, times 8. The programme has 5 units, and the page's 2027 price is 3,130 a unit, 15,650 in all.
+- One to look at: International College of Management 115068B, 37,680 is 4,710 a subject times 8. The unit price is right for 2027; the yearly figure is not printed.
+
+RESULT: S1-UniAdmit · 0 values written · 159 starts and 24 fees listed · time found 04:24 · next: lists 16, 17 and 18 on S1-Acceptance's PASS; next check 04:50 AEDT.
