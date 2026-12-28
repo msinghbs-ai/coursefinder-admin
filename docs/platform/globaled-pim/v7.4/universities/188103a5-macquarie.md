@@ -878,3 +878,6 @@ All page_text e0ae509c; full digest match. Course structure, progression/placeme
 | 0100921 | f88df0ac-3792-4fad-ae45-22932e800bcb | a6d511879745851871a31e6ab483742942e6c417798dcea7bf7c96a7c779c9a5 | 0100139 | null | intl=false; identity/no score |
 
 Sheet Macquarie 2027 L12; Field Configuration AU53 H10 native readback, neighbors/formats/notes preserved; visual not inspected.
+
+28 Dec 2026, 12:53:31 AEDT · EN lifecycle reconciliation: 221/305 scored, 84 gaps unchanged (222/306 before). COORD 12:30 receipts 466190–466202: old 054336G suspended (not archived), replacement 118457J active; both have active overall row. No new gap, no EN mutation. English off/B6; existing reason ledger preserved. No new capture, read job, draft, switch or admission; no independent consumer re-test.
+Sheet Macquarie 2027 L12; Field Configuration AU53 H10 native values/neighbor formatting readback; no visual inspection.
