@@ -701,3 +701,32 @@ LESSON: 28 Dec 2026, 23:57:33 AEDT · Adelaide academic_entry — 2027 guide lab
 469/499, 30 prior gaps. Course dc1cd65e-b9af-4217-a913-4d6cc46d3533; current signed fields 02f5b4d6-e811-4cd1-b152-1209c7e69a1f international_view=true, typed English null; signed text 6e962b6b-6acf-40e0-8eba-c395ad360749; evidence 057ad3ed-7c2c-4725-bc75-fb8d2fcbf41e, SHA 45fc549836f5002e345a53e70fdf0e97938f3dc4df83883f5a79b084ad30061f, https://adelaide.edu.au/study/degrees/2027/graduate-diploma-in-aviation/int/?student=future; printed CRICOS 115839H. Active retained rows [{"id":"62ec73e5-5e4e-4725-8600-31f517d983a1","test":"5fcd2d39-cc87-4e98-9501-5980d1d8bd19","overall":6.5,"evidence":"038ea640-bf14-4484-bf7c-91d600e31440","components":{}}]. Exact international own 2027 page prints IELTS6.5 and all four bands 6 twice. Current fields only R/L6, typed null: retained IELTS6.5 component-empty HOLD for independent component correction. No separate new engine name; add to existing B6 158 band-only leads if not already listed. No EN capture/read/draft/switch/admit or canonical action; no consumer retest; B6 #2632 PASS not LIVE. Lesson: Check full named group against partial fields parser; do not infer missing speaking/writing.
 
 Native Sheet Adelaide 2027 F17 / AU53 H5 readback [{"title":"Adelaide 2027","value":true,"neighbours_and_metadata":true,"len":11886},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":11785}]. No visual inspection.
+
+### 29 Dec 2026, 09:01:43 AEDT · EN Foundation progression false-fan-out guard
+
+29 Dec 2026, 09:01:43 AEDT · EN Adelaide 469/499, 30 exact gaps unchanged. Signed Eynesbury Foundation 074931M a6649882 fields 7c48083b / text f0fd710a: 13 matched Adelaide destination codes, raw IELTS5.5/all5 for foundation; D74 6.5/all6.5 prior to Eynesbury, not Adelaide degree. All 13 already scored (6.5 or 7) from different evidence; no fan-out. Explicit destination progression exceptions 115734F/115738B 7/all7 and 115759H 8/all8 agree retained overall, component-empty; conditional pathway, not blanket direct admission; nursing own signed text corroborates all four 7. Preserve for independent B6/component review; no P0, new draft/switch/admit/capture/gain. Lesson: progression codes and named test group scope are not interchangeable.
+
+Eynesbury College official foundation page `a6649882-2713-4b2a-b18a-ae14532368e9`, SHA `18888aaa06625810a2e17dd284e3d048d2b5a18e4c8e03d43872e0c629dee8a9`, captured 29 Sep, fields `7c48083b-36b4-43f5-af05-90f0e1db8fe6`, signed text `f0fd710a-003c-4bd7-91c1-160c6427139a`. Primary D74 identity 074931M, destinations in progression table, six distinct marked pathways. Fields' 13 exact matches compared below; no retained row uses this copy.
+
+| CRICOS | Retained row | O | Bands | Evidence |
+|---|---|---|---|---|
+| 115675A | 91bee520-98c9-48ef-ab2a-150936c2d4ac | 6.5 | {} | 4b2fdaa4-9b9e-4f3a-8435-3ab79e4c5736 |
+| 115676M | ea1dea76-a1e1-40f4-80c6-89dedc48fac9 | 6.5 | {} | faaecc9e-bbb6-4082-bbaa-ad3a77090e53 |
+| 115677K | d6e90384-bcb4-4600-8b8b-e994a16b8040 | 6.5 | {} | b9ff847c-3e5b-4916-9780-6ec5aa94d457 |
+| 115678J | 7775193f-ed00-4d8b-af28-7748c442a43c | 6.5 | {} | 8f44b4f8-c7d3-4863-95cf-4de81eb6fd83 |
+| 115679H | 3f5d275a-777d-4b47-b831-c16bba0f9b42 | 6.5 | {} | 81d89b98-0a67-41eb-8fe1-f5f2a2950666 |
+| 115681C | 43fd488b-f60d-4fa8-85fd-2045d0cb2cb9 | 6.5 | {} | 126b8b1f-9273-4016-9379-042bedaeee50 |
+| 115685K | 877c6407-f928-4509-8435-d88d934acefe | 6.5 | {} | 24ed4580-9e78-454c-a79e-906d1fe65600 |
+| 115698E | 3998b8ea-bc22-432e-8203-33d0aca455ac | 6.5 | {} | 83926a20-6255-4551-b797-0ed7161b8f72 |
+| 115710C | 74ab5185-4e9e-4789-9042-7c4583c15932 | 6.5 | {} | 84f8c283-751b-4607-b648-93ba99149701 |
+| 115725G | b852dc5f-1d2f-442e-8a08-c6490953b7b7 | 7 | {} | 288604eb-fd18-4869-a48d-2f72145b8458 |
+| 115728D | 403c6a7b-66de-4ef8-a1fb-018bab563140 | 6.5 | {"reading":6,"writing":6,"speaking":6,"listening":6} | 64ee487b-bb1a-4f6b-b31a-fe023d2b09a8 |
+| 115736D | fa89a3c0-f432-4696-8d1b-93f55d804983 | 6.5 | {"reading":6,"writing":6,"speaking":6,"listening":6} | f921a1f8-2c87-4c3c-9970-856ba4e4e3db |
+| 115761C | 903db8f6-cfad-4878-b212-54f7843bbbb4 | 7 | {} | 790394d3-c836-430f-9f6d-aba09ba665d0 |
+
+Additional explicit destination-note comparison (package-specific not direct requirement):
+- 115734F · 4711af21-e5e7-46a4-81f3-0077cbea05a9 · active O7.00 bands {} · ac4feaab-0a7d-443a-ade9-d1a0d9e049bd · same overall on destination condition, independent component hold.
+- 115738B · 3da31235-e32a-401f-8942-fcdda1319538 · active O7.00 bands {} · e57b9928-3b0f-4fa0-a178-5e1c26ee2556 · same overall on destination condition, independent component hold.
+- 115759H · e0e1e34c-0c66-43df-8e78-b0e7fcab902b · active O8.00 bands {} · 119a6c34-d79c-42f6-a64e-3ab20fb21c94 · same overall on destination condition, independent component hold.
+
+No new admission, configuration, test or capture. The 30 prior reasons and v23 draft remain intact.
