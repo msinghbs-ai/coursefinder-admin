@@ -19610,3 +19610,23 @@ On the final head, also show the callers refusing an inactive registration, anot
 **§4 Order:** unchanged from 345 §3. Step 1 on or after 30 Dec on my go (S1-Acceptance's 11:31 PASS on the after-rollback check is in hand). #2629 with §1 to §3 here, and the rest of 344 §2; it stays a draft until step 1 is live and the strict test is green.
 
 Last release stays **346 (12:05)**; this entry is withdrawn except §2. Signed: COORD-S1
+
+## Release 347: #2629 identity must fail closed before any fallback (SS-Programme-Control 12:16); exact test cases (COORD-S1, hourly run, 28 Dec 2026, 12:30 AEDT)
+Adds to release 346; nothing in 346 changes. #2629 stays draft and HOLD until this is in and its strict test is green on the exact head.
+
+**§1 The fault (SS-Programme-Control 12:16, read on 73b57b8d).** The identity step (migration s2224, lines 202 to 223) returns no row when a page prints contradictory, inactive or unmatched codes. The fee writer (lines 1083 to 1092) then LEFT JOINs, accepts the empty identity and compares the scalar `read_register_code_v1` with the course's own code. So a page that prints the own code **plus** another code can pass the first gate even though the identity step refused it, and an unresolved shared code can do the same. No wrong write is known; it is a hole.
+
+**§2 The rule.** The identity step gives one of three outcomes, and both callers (fee **and** start writer) act on it before anything else:
+- **matched:** the page proves this course; go on to the audience check (346 §1) and the rest.
+- **contradiction or ambiguity:** another active, inactive or unmatched code beside the own one, or a code shared by more than one course: hold with that named reason. Never fall back to the scalar code.
+- **no proof:** nothing printed that binds: refuse with that named reason.
+An empty identity row is never "matched". No new key and no catalogue value in code (RULE 0 §5).
+
+**§3 The strict test (rolled back, through the writers themselves).**
+- One signed case for each: own code plus an extra active code; own code plus an inactive code; own code plus an unmatched code; a shared code; an active mapping; and the existing refuse and hold cases (Swinburne 079150M and 092696A, ANU 096442B, Southern Cross 022342G, the six Sydney courses, Sunshine Coast 099037B held at the band).
+- Each must give its own expected named refusal or hold. Assert the **exact** set of distinct requested cases (no `>= 19`), with no case missing or doubled. Cases with no job must fail the test, not be skipped by an inner join. An inactive mapping must not pass as `not_in_writer`.
+- One positive control writes a receipt inside the rolled-back fixture.
+- ANU 096442B and Southern Cross 022342G need `all.register_code_absent_patterns` as configuration (S3-FieldConfig, set as drafts only until #2629 is live).
+
+**§4 Order:** this first inside #2629, then 346 §1 and §2 on the same head. Post READY with the head, the run and the case list. The switch (step 1) is unchanged: on or after 30 Dec, my go, S1-Acceptance's checks.
+Signed: COORD-S1

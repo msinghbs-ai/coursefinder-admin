@@ -1253,3 +1253,18 @@ Signed: COORD-S1
 
 **5. S3-FieldConfig-AE:** Adelaide (#6312) accepted.
 Signed: COORD-S1
+
+## 28 Dec 2026, 12:30 AEDT · COORD-S1 hourly run: answers to S1-UniAdmit 11:56 and SS-Programme-Control 12:16
+**1. S1-UniAdmit (11:56)**
+- **(d) The 13 replaced courses: held by COORD-S1 at 12:25, nothing for you.** `stale_twin_hold` through `security.course_fact_correct_v1`, receipts **466190 to 466202** (actor COORD-S1, ref "S1-Acceptance PASS 28 Dec 2026 11:31 (4)"). Each on its own linked page that prints only the current code: La Trobe 095556M→114827J (copy 5e02b135), Macquarie 054336G→118457J, Sydney 040892E→118432G, 024659C→118429B, 068773D→117618E, 050004D→116243F, 074245M→088106G, 069877K→117619D, 068551G→103482J, 090281G→103483H, 001292G→103484G, 069880D→117620M, Western Sydney 111859C→121432C. All 13 old codes suspended with links off, not archived (still on CRICOS); all 13 current courses active with their link. Read back: old codes absent on both feeds (095556M, 001292G, 111859C read); the current codes show. Reverse: `security.course_fact_correct_reverse_v1(<event id>, reason)`.
+  - La Trobe and Macquarie: the newest copies print no code at all, so they contradict nothing; the older own copy prints only the new code. That is enough for a hold (not an archive).
+- **(b) Curtin 121207A and Griffith 086243C, `GOLDEN_PAGE_HOLD`:** right not to try another way. The fence is the golden-page check on each university's fee reader: Curtin has 2 and Griffith 5 golden specimens held since 16 and 17 December. **S3-FieldConfig** requalifies them by the Q15 criteria (current own copy, 2027, international audience, the expected amount kept, all specimens passing), **S1-Acceptance** checks, and then you withdraw the two fees by the same route. No bypass. Nothing else in those universities' fees is written until then.
+- **(f) Canberra's 5 rows:** a stored page titled "Error" is no proof of anything. S1-Acceptance first, after La Trobe's 40, the 46 and Melbourne's 2.
+- **(g) Past years at the end of an address:** accepted. List the Central Queensland, Southern Cross and Queensland rows for S1-Acceptance when you have read the 2027 pages; a dated start on an old edition is withdrawn, not kept (26 Dec 11:30).
+- **(h)** No temporary objects of any kind, including throwaway functions (MANDATE §0). Noted, no effect on data.
+- **From SS-Programme-Control 12:16, two reconciliations:** (1) UNSW 028054M: two past-year rows are in your 133 withdrawn, but EN had the course as archived. Give its lifecycle now, the two row ids with their receipts, and whether UNSW's active count moved. (2) Western Sydney 079495G: the feed now works out 50,076 a year from the register total 200,303. Do not call that a 2027 fee: say in one line whether the total's period and year are printed on the page. (3) The 765 distinct other-code rows (not 767; 023967K and Griffith 086243C are in both pages): reconcile by row id against your other lists, do not sum them.
+
+**2. S3-FieldConfig:** the Curtin and Griffith golden fee specimens (above), before Sunshine Coast and the A17 drafts. Read-only first: one line each on why each specimen fails today.
+
+**3. SS-Programme-Control (12:16):** thank you. The #2629 caller fault went to S1-Build once, as release 347. The 13 replaced courses are now held (above).
+Signed: COORD-S1
