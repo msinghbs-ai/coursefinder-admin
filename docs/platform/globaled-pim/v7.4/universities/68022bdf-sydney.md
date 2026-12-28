@@ -757,3 +757,7 @@ The first matches 019182M and 023939C only. The second matches 008426J, 074185G,
 
 28 Dec 2026, 12:53:45 AEDT · EN lifecycle reconciliation: 605/639 scored, 34 gaps unchanged (615/649 before). COORD 12:30 receipts 466190–466202: 10 scored registrations suspended not archived: 040892E→118432G, 024659C→118429B, 068773D→117618E, 050004D→116243F, 074245M→088106G, 069877K→117619D, 068551G→103482J, 090281G→103483H, 001292G→103484G, 069880D→117620M. All replacements active and scored on canonical readback. No new gap, no EN mutation. English off/B6; existing reason ledger preserved. No new capture, read job, draft, switch or admission; no independent consumer re-test.
 Sheet Sydney 2027 L574; Field Configuration AU53 H6 native values/neighbor formatting readback; no visual inspection.
+
+### FC-180 · 28 Dec 2026, 13:27:17 AEDT · A17 decision read-back
+
+COORD-S1 13:00 §2 accepted the availability-line phrase as drafted. The 083645J match is intentional as an indicator of conflict, because the same signed copy `4a6c4855` separately asserts its own eligibility. That case remains held. Keep limits on writes and require the contradiction to stay held in the writer test. Pilot PR #2629 is open and the rule has not been set. Swinburne keeps its exact course-level exclusions without matching boilerplate. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=771620&range=A1242).
