@@ -2959,3 +2959,5 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:27:57 AEDT · E
 - 006253G 7054bcf7-a674-42df-8226-a9587ff371d4 8ac566a6-e8d6-46fa-9236-45b3390aeb1f withdrawal review
 - 006262G fbb46707-94f2-42fa-92dc-728f446311ef 8ac566a6-e8d6-46fa-9236-45b3390aeb1f withdrawal review
 - 006265D 257c2c3e-a571-491d-8686-8b247ce22693 8ac566a6-e8d6-46fa-9236-45b3390aeb1f withdrawal review
+
+CLOSED 28 Dec 2026, 13:28:04 AEDT · Deakin University (Deakin) · English · gain 0 · four exact withdrawal proposals; 7 gaps unchanged; Deakin 2027 L12 and Field Configuration AU53 H26 native readback; record 118ca18298872bb68ccc3bc59d8083df30160919
