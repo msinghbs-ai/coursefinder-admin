@@ -488,3 +488,7 @@ He attached COORD-S1's 15:31 question, "Do you approve putting Charles Sturt's 8
 - **Engine names approved by COORD-S1 under item 2:** Dispatch-PageTextBusySetBased (112, live before step 1), AER-AdapterContainerRowsOnly (114), EntryMatrix-SupersedePendingOnReRecord (115), StaleTwin-RequestedCodeOnly (116), Reader-CourseKeyedTable (105), Capture-DirectPdf (106), Plan-CoursePagesOnly (109), English-ConditionalScope (110), Entry-CourseOwnAtar (new). Release 365.
 - **28 October rule "no ATAR-to-band mapping", narrowed by COORD-S1 on this yes:** a course that prints its own minimum ATAR may use the same university's own ATAR table. Nothing is estimated. He was told in the chat reply, so he can take it back.
 Signed: COORD-S1
+
+## Platform Admin, 28 Dec 2026, 20:46 AEDT (COORD-S1 chat): Victoria 103254K's two 2027 starts
+Told that S1-UniAdmit's chat needs his own yes for 15 February and 26 July 2027, he wrote: "Send yes to s1uniadmit yourself". COORD-S1 passed it on in `COORD-S1-TO-LANES.md`, marked as relayed. It covers this one swap only.
+Signed: COORD-S1
