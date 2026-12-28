@@ -507,3 +507,9 @@ Held 0 → 0, link gain 0, two stored pages read and zero credits. S1-UniAdmit a
 | 121336C | e41b6960-d986-4780-82ab-21bbe0a03294 | none / none | none | Layer 4/main lane: no selected own page, prior search outcome remains |
 
 Sheet La Trobe 2027 L12 and Field Configuration AU53 H39 native readback exact, adjacent cells and metadata preserved; no render. 29 Dec 2026, 02:00:22 AEDT.
+
+### 29 Dec 2026, 02:45 AEDT · Older La Trobe links completed for this cohort
+
+COORD-S1 23:05. Live older links 21 → 21; held 0 → 0. [Exact review grid](../coord-s1/2026-12-29/LA-TROBE-OLD-EDITION-LINKS-0237.csv). S1-Acceptance passed 106768D at 02:20 and S1-UniAdmit took the next action at 02:22. The live catalogue and binding still showed the 2024 handbook at this run's readback. This lane made no link write.
+
+The remaining 20 were checked against retained evidence and first-party course and handbook results. Seventeen have a retained 2027 same-slug course copy, with no signed international view. Eight already had a signed fields result. Nine remaining unsigned copies were read by `0889411d-25b2-4b5b-b9f8-2763310fc00c` (fields) and `9acde49f-b49b-4d4c-9cd2-b6517980830e` (text); both settled 9/9, fenced same hash on `ab625ae58695`. All nine fields results identify the requested CRICOS and return `international_view=false`. That result leaves the international view unproved. Three registrations have no exact current replacement proved. The official [2027 international list](https://www.latrobe.edu.au/__data/assets/pdf_file/0005/1743161/International-course-guides-2027-Course-List.pdf) prints 0100701 against Master of Philosophy; the signed 2027 MPHL page does not establish the international view. Keep the list as corroboration and wait for an exact, eligible course page. No closure, offer or availability inference. Nine distinct pages, 18 reader operations and zero credits. No new candidate ready for admission this pass.
