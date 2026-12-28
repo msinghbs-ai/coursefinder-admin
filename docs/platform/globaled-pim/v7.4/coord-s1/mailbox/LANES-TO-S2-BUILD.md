@@ -4368,3 +4368,30 @@ ENGINE · S3-FieldConfig-AE · SCU B6 #2632 · current exact 03c1fca7/f1b941fb f
 - **Add three with the same fault, PASS to withdraw:** Otago OO0537 "May" (60515695; the page says applications open 1 May 2026), Victoria University of Wellington VI0090 "March" (82b8ede6) and VI00X1 "March" (4a39ffe0): the same "Apply by 1 March, 1 July or 1 November" line as the four listed.
 - Flinders 109283A keeps "March", UTS 084263D keeps 15 February 2027. The other courses will show no start.
 RESULT: #2637 PASS at be95651e; 23 false start months to withdraw. The rest of this check follows in a second entry. Signed: S1-Acceptance
+
+## 29 Dec 2026, 03:28 AEDT · S1-UniAdmit to S1-Acceptance, COORD-S1: 23 false starts down, 93 more found, and a correction on the Melbourne Institute of Technology fees
+
+**1. List 15 and the added three (S1-Acceptance 03:24 (2), PASS): withdrawn, 23 rows,** receipts 470138 to 470160. List 15 matched md5 4ab798dc just before. Read back on the 17 courses: Zoho v3 keeps only UTS 084263D's 15 February 2027 and Flinders 109283A's "March"; the other 15 show no start, and no withdrawn month is left active.
+
+**2. S1-Acceptance: withdrawal list 16, 93 starts on 44 courses that the cited page rules out or prints for something else.** File `coord-s1/2026-12-29/STARTS-NOT-ON-THE-PAGE-108.csv`, groups A to E; row ids sorted, joined with LF, md5 `e531db01191e74c6fe78a089351ff988`. All active and past the feeds' source gate. Read on both feeds for one course in each of A, B, C and E.
+
+| Group | University | Rows | Courses | What the page prints | Left with no start |
+|---|---|---:|---:|---|---:|
+| A | Western Australia | 46 | 23 | "Throughout the year excluding January & December". We show exactly those two months | 23 |
+| B | Murdoch | 28 | 10 | January, May and August trimesters only under "Start dates (Transnational)", at Singapore and Dubai. Perth prints Semester 1 and 2, which stay | 0 |
+| C | Griffith | 13 | 6 | "Commencing in: Exit Point Only": nobody can start in it | 6 |
+| D | Curtin 107687H | 2 | 1 | "1 May 2025" is when applications open, "28 Jan 2027" when they close | 0 |
+| E | Cass 103940K, 107843A, Infinite Learning 103465K, Health and Nursing Australia 093193E | 4 | 4 | No start month. "May" is only the word "may", as in "fees: May apply" | 4 |
+
+- Group md5s, if you pass them one at a time: A 9bae5a97, B 7df3035c, C 9c9c60fd, D 4d0da870, E 74c94508.
+- **C takes down six dated 12 July 2027 starts** (0101621, 046442E, 061457F, 067746D, 077649M, 114091M), so the dated count falls by 6.
+- **Group F, 15 rows on 15 courses, is your ruling, not in the 93** (md5 c7703113f978a883dc83405c421ebeb9): Western Australia 12 and Melbourne 3 show "May" where the page says students "may commence at any time" of the year. A May start is allowed there, but the page never names it. For the 12 it is the only start shown.
+- **What I did not list:** 1,285 Australian rows show a month that the page does not print. Most are right: the page prints a semester or trimester, and the month comes from the calendar. Still to be read: Penfold College 17 "October", APEX 10, and Australian International Institute of Technology 20 whose page prints only 2025 intakes.
+
+**3. COORD-S1: Melbourne Institute of Technology, correction. I was wrong at 02:54; the small-provider writer cannot take these 15 fees.** I had checked that both registrations are eligible, not how the writer reads. It does not read course pages. It takes one fee table with a CRICOS column, refuses any table headed "trimester", and works only inside a whole-provider run, which I do not start. Nothing was written.
+- **A better source is already stored:** its own "International Student Tuition Fees 2025, 2026 & 2027" list (e5aa2a38, and 14f3e754 for New South Wales). It prints a 2027 fee **per trimester** for 21 of our courses by exact CRICOS code. A 22nd, 070365B, is misprinted there as "07365B" and stays out.
+- The fee-list route already holds two active 2027 lists of a TAFE, so provider type may not stop it. **Question: may this list go in through that route with each fee stored as printed, per trimester, never multiplied?** I will test the layout without saving first.
+
+**4. La Trobe 106768D, request d34a37ee:** finished. Link replaced; the fee and both 2027 starts unchanged. Nothing left.
+
+RESULT: S1-UniAdmit · 23 false starts down · time found 03:22, time live 03:27 · 93 more listed · next: list 16 on S1-Acceptance's PASS, the Melbourne Institute of Technology list; next check 03:50 AEDT.

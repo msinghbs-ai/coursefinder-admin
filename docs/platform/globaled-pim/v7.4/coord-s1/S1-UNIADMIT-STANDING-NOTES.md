@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 02:54 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 03:28 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -23,7 +23,7 @@ Kept by S1-UniAdmit. Current as of 29 Dec 2026, 02:54 AEDT. The lane order given
 
 ## Done, never again (receipts)
 
-- 465900 to 466132, 466226 to 466413, 466418 to 466635, 466649 to 466669, 466707 to 466771, 466819 to 466948, between 468203 and 468430, 468783 to 468812, 468839 to 469016, 469033 to 469070, 469238 to 469243, 469332 to 469334, 470096 to 470103, 470112 to 470129: withdrawals. The 967 long-course fees, Federation's 13, La Trobe (closed), Australian undated duplicates.
+- 465900 to 466132, 466226 to 466413, 466418 to 466635, 466649 to 466669, 466707 to 466771, 466819 to 466948, between 468203 and 468430, 468783 to 468812, 468839 to 469016, 469033 to 469070, 469238 to 469243, 469332 to 469334, 470096 to 470103, 470112 to 470129, 470138 to 470160: withdrawals. The 967 long-course fees, Federation's 13, La Trobe (closed), Australian undated duplicates.
 - Replaced courses held: 466190 to 466202, 466636 to 466647, 466674 to 466687, 466966 to 467008, 468740 to 468766, 468813 to 468816, 468818, 469017 to 469019. The wrong replacement names in 466966 (0100343) and 468758 (107326M) are COORD-S1's to correct after (116).
 - Layer 4 items 909, 910, 911 to 931, 932 (Sydney 083645J), 933, 934, 935 (ANU 096442B) and 936 (CQU 110281D) raised. Hidden-start swap for the 151 finished. 24 closed scholarships taken off by COORD-S1.
 
@@ -58,7 +58,7 @@ Victoria (Sydney) fees v25 is live and 092820B has its fee (29 Dec 00:45): done.
 
 ANU 073988B and 078937F: links live (470091 to 470095), done. La Trobe 106768D: link live (29 Dec 02:53).
 
-Withdrawal list 15 (20 start months taken from closing dates) waits for S1-Acceptance's PASS. Melbourne Institute of Technology's 15 yearly fees: COORD-S1 is asked which lane runs the small-provider writer.
+Withdrawal list 15 plus three is done (29 Dec 03:27). Withdrawal list 16 (93 starts the page rules out, md5 e531db01, groups A to E of 2026-12-29/STARTS-NOT-ON-THE-PAGE-108.csv) waits for S1-Acceptance's PASS; group F (15) waits for her ruling. Melbourne Institute of Technology: the small-provider writer cannot take its fees (no course pages, no trimester table, whole-provider runs only). COORD-S1 is asked whether its own 2025 to 2027 fee list (e5aa2a38, 14f3e754) may go in per trimester through the fee-list route.
 
 Melbourne 120886C, 121224M and Sydney 093857C: pages bound, held `LAYER4_PENDING`; Admit now `links` again only after the delegated route records the decision. From #2629's deploy until S3-FieldConfig's two rows are read back: no Admit now at ANU or Southern Cross.
 
