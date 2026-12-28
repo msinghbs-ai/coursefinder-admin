@@ -3224,3 +3224,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 28 Dec 2026, 17:51:02 AEDT · restart · English AU53: current mandates and mailbox, priority 41 changed evidence, independently approved receipt reconciliation and next governed reader configuration.
+
+CLAIM 28 Dec 2026, 17:52:47 AEDT · Charles Sturt University · f34fae5e-b5b9-4c82-a6ca-44bf0803020e · English only; COORD-S1 17:35 exact newer-copy rebind 117250K / 117253G, verify governed binding and reconcile EN receipts.
