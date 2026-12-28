@@ -3251,3 +3251,5 @@ LESSON: The exact 235-char Newcastle skip must use printed distinctive 114-char 
 Finished: 29 Dec 2026, 05:08:55 AEDT
 
 STARTED 29 Dec 2026, 05:55:58 AEDT · restart · refresh mandates and live academic entry gates; continue held university and ordered scopes India/Nepal/global.
+
+CLAIM 29 Dec 2026, 05:58:00 AEDT · Charles Sturt University · f34fae5e-b5b9-4c82-a6ca-44bf0803020e · academic_entry India/Nepal/Global · S3-FieldConfig-AE · COORD 05:35 released CQU; 63 broad gaps, rule 173 remains unchanged until B6 LIVE and independent PASS.
