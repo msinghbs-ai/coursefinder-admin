@@ -2985,3 +2985,5 @@ RECONCILIATION COMPLETED 28 Dec 2026, 20:06:40 AEDT · Google Sheet quota recove
 
 RESTART LINE: Melbourne CLOSED with recorded blockers (Deakin scope diagnostic CLOSED; Bond/SCU governed corrections reconciled) | academic_entry India/Nepal/global | Sydney C6 draft 81 awaiting independent check; no new AE draft/active pointer | Deakin 398b42d6; Melbourne 02614530 shared | B6 typed/course/qualification gates, Deakin no registered page-scope key/mostly unruled, Group A stall; no replay | next UNSW 317 broad gaps, changed exact keys only or COORD new P0; return Sydney C6 only on new independent evidence.
 Finished: 28 Dec 2026, 20:06:40 AEDT
+
+STARTED 28 Dec 2026, 20:46:47 AEDT · restart · fresh COORD instructions, AU53 academic-entry census and next changed exact-key university, India/Nepal/global separately
