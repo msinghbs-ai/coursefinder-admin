@@ -6133,3 +6133,5 @@ NEXT: Check Pilot #2639 deployment and S1-Acceptance’s verdict on the UTS refu
 RESTART LINE: UTS | official links, delivery and descriptions | UTS info-pack rule preview only | 4fa4bbb0, d52819e0 | S1-Acceptance PASS; delegated clear route; #2639 not live | set and read back the ANU and Southern Cross rules when the key is registered, then act on the UTS rule if independently passed
 LESSON: Join the gap report to the register by both CRICOS and course UUID. Keep the canonical blank count separate from the review of wrong URLs that are still populated.
 Finished: 29 Dec 2026, 06:31:11 AEDT
+
+STARTED 29 Dec 2026, 06:52:24 AEDT · restart · Check ANU/SCU rule-key deployment and UTS link decisions.
