@@ -769,3 +769,13 @@ The active v43 exact course page `83897868-5fe2-4db8-a50b-1ccda5a55530` names CR
 Isolated v43 variant on `d0566b96-7dee-495a-8db4-d102e77bdbea` extended only the existing Semester 1 session regex with the literal February suffix. Build `ab625ae58695`, 8/8 matching stored reads and 0 failed. Five positive controls 039859E, 000705M, 006430G, 008405C and 0100199 capture the complete phrase and keep the original calendar dates. 039863J stays empty, 019182M remains a conflict (raw dates, no own code and holds for its audience), and 061790D keeps its four research dates. The supported scoped compare job supplies no typed settings, manifest or typed result on any item. The raw match therefore cannot qualify the typed writer. Do not widen the accepted words to hide navigation or a possible exception. Submit the exact copy and residual as an intake proof-scope case. No saved version, activation, admission or restored row. Estimated container compute US$0.004, zero capture or AI. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=771620&range=A1243%3AL1244).
 
 Lesson: Check the live typed writer gate even when Rule B and independent intake proof functions agree. A correct date can still be held when the signed proof block includes adjacent navigation.
+
+
+
+### 28 Dec 2026, 15:04:46 AEDT · English manifest 5/replaced 4 cross-field scope review
+28 Dec 2026, 15:04:46 AEDT · EN manifest 5/replaced 4 · 1 HOLD, 605/639 scored, 34 reasoned gaps unchanged. Central Sydney official policy 579b99c6-b00a-4933-9547-8c01d113fc1e signed job 94228241-3774-4f58-a7fa-1ce8b03e1998 explicitly standard IELTS6.5/all6 but faculty/course exceptions require chosen course. 060615E Graduate Diploma in Human Rights row cites central policy, not 106361E Social Justice basic-field page. 2 exact signed copies, no own code. HOLD/course scope and lifecycle; no automatic withdrawal on renamed page, no claim no published source. No EN writer/draft/activation/capture/admission/gain; B6 held.
+Exact active retained row/score and original evidence:
+```
+060615E | 78395f70-fa83-4c0b-9b91-833b197d5e53 | 579b99c6-b00a-4933-9547-8c01d113fc1e | IELTS 6.50 {"reading":6,"writing":6,"speaking":6,"listening":6}
+```
+All original signed page-text results hash match and nontruncated. Bounded search counts do not prove universal absence. No typed English route, no source credit or canonical change.
