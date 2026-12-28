@@ -801,3 +801,11 @@ All original signed page-text results hash match and nontruncated. Bounded searc
 
 ### AE review — 28 Dec 2026, 22:59:57 AEDT · Sydney · academic_entry — 64 active bachelor gaps absent from signed guide 424c2da9/d26e3a68; exact manifest coord-s1/2026-12-28/S3-AE-SYDNEY-2027-BACHELOR-OFFER-REVIEW-2300.csv (be672adc). 61 REVIEW CANDIDATES only: 1 Health stream closure (093744A 2dccf5b7; shared CRICOS, not parent), 20 signed other CRICOS, 2 signed no exact code, 2 signed unavailable address, 3 archive-only, 33 no current signed source. Exclude 093741D, 093743B, 108336A due to existing 2027 international fees and signed own-code pages. Absence is a lead, not non-offering proof. No catalogue status or entry value change, no self-approval, 412 gaps remain. S1-Acceptance: independently check exact sources and send to Layer 4; 36 candidates lack a usable current signed own-page observation (33 source recovery, 3 archive only). India/Nepal/global distinct ledger reasons unchanged; C6 draft 81 held and B6 unavailable.
 Sheet: Sydney entry 2027 G6 and Field Configuration AU53 G6 note; Sydney 2027 A1246:L1246 read back. 0 new job, 0 capture/credits, 0 gain. C6 81 still HOLD, 233 postgraduate gaps remain B6; CLOSED for documented offering-review handover, not delivery complete.
+
+### 28 Dec 2026, 23:34:15 AEDT · Release 372 §2(b) · Exact audience rule
+
+Sydney 108337M · provider all.audience_patterns rule 795, setter receipt 469280. Doctor of Clinical Dentistry (Special Needs Dentistry), bound evidence edeb0424-f154-4841-8d02-4376ef7e6181, job 6b46f051-669c-4501-9f15-4cae2ac30a06, build ab625ae58695. The new entry matched 1 of 7 signed pages and did not match the other six. The page limits student visa holders and leaves open eligibility for other international students with study rights. All three preceding provider entries were retained. Effective list of 4 matches the audit receipt.
+
+Release 372 §2 admissions hold remains in force until the applicable live checks pass. No Admit now request, lifecycle change or new source capture. #2629 was not live at check.
+
+[Verified register row 1247](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=771620&range=A1247:L1247) and Field Configuration AU53 I6:J6.
