@@ -6062,3 +6062,5 @@ NEXT: UTS, 2027 intakes: reconcile COORD-S1’s 20 named-session leads against e
 RESTART LINE: UTS | 2027 intakes and deadlines | v39 current, provider audience trial rolled back | 62c0e7d9, 94827fc1, 7cb21924 | exact 20-course evidence manifest and independent scope review; 121204D Layer 4 pending | check exact international named-session copies and offshore deadline exceptions
 LESSON: Whole-page domestic fee and study-mode wording can also be on a retained course’s stored source. Recheck the live gate against all retained dates before saving the provider rule.
 Finished: 29 Dec 2026, 04:40:57 AEDT
+
+STARTED 29 Dec 2026, 04:44:46 AEDT · restart · Check live decisions and verify UTS international coursework deadline scope.
