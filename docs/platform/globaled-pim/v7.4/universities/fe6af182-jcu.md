@@ -979,3 +979,13 @@ Both current signed jobs `ab68a9f6` and `6d69c830` returned 6/6 retained hashes 
 | 081389C | 44d6b948-3c51-42e2-9e0f-5c12923954f8 | [2027 handbook](https://handbook.jcu.edu.au/course/2027/110102?international) | 68014cdc-bdbb-491a-91eb-128bc3132857 |
 
 Link evidence establishes the course and its edition. It does not establish an in-scope fee, an onshore delivery mode or an exact start. No configuration or link writes, capture or spend. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A622).
+
+### FC-184 · 28 Dec 2026, 14:33:11 AEDT · 121754G alternative stored copy and release 336 readback
+
+The only current-reader result associated with a course still lacking active dated 2027 starts is Master of Environment 121754G. On bound copy `62cd4921`, build `ab625ae58695`, job `1bc4f51d-b089-418c-a868-84eb364181df` emits 13 September for Cairns and Townsville. Both rows have `date_in_quote=false` and `international_view=false`. Their year clause comes from the tuition card. The [university's current international course page](https://www.jcu.edu.au/courses/master-of-environment?international) prints September by campus and two conflicting price periods for A$45,712: 2027 whole-course estimate in the card and annual in the fee section. The [Australian calendar](https://www.jcu.edu.au/students/academic-calendars/academic-calendars-2027/2027-calendars-and-important-dates) names the campus calendars, but the course-level evidence does not select a 2027 commencement term. The subject handbook's teaching periods do not select the award's intake. Keep both gaps.
+
+Existing stored query-variant evidence `4502669a-eda7-4ec3-aa1f-c0d1dd342615` had no result on the current build. Submitted `a2c609f8-8cc8-4126-bc95-526da352432c` (fields) and `083a619b-007a-48f7-a65a-fcb0bba2b208` (signed text). Both remained submitted at the register readback. No new capture or duplicate submission. Layer 4 direct readback shows four FC-179 rows still pending and zero decisions. Four separate link cases remain with release 336 and the authorised owners.
+
+Both live reports reran. AU53 reader exceptions 30. James Cook 129 active, 10 links, 59 fees, 82 dated starts, 129 deadlines missing. Fee v19 is older build and intake v21 current. Zero admission, activation, capture, Firecrawl or AI. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743188&range=A626%3AL627).
+
+Lesson: For a month-only intake, a fee year and subject-level teaching dates cannot supply the course start. Prove the international offering and intake period on the exact course, then join the approved calendar.
