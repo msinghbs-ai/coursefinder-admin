@@ -3389,3 +3389,36 @@ Own code checked first: 2,777 signed Monash-host full text copies, 35 flagged tr
 - 055711C → 108901K · 0809c406-9725-4f98-b816-5fdb4ea7089d, 391c5f8c-067e-4287-84ae-338783f37854, 90545405-dd8a-49d5-a6e6-f1b4d2c949f3 · 3 independent withdrawal candidates; two prior L4 superseded
 - 097253K → 102718B · 3abf799e-9cf9-43c5-adf2-e35daaa4c500, 7685261d-a82d-4c5f-af94-88270679bf83, 7895700e-bf94-4f92-abf9-7b0d2a850923, 93a80326-f62d-4098-a76d-0ba2ae2c62f9, c5cdaf67-3894-4933-8355-0875d3101b00, d2be41a0-4530-42ec-8d23-ebcf0f5bd724, d84b4b74-9afd-4f42-aea7-1f7978d0faac, e1536dcb-a87e-4ea7-bc3a-8644cd7fd41e, ff550e6a-8681-453d-8a37-51aca8e85545 · HOLD prior Layer4 approved first-read; independent explicit decision required
 No locks/block events at row/course/provider; historical approved reviews 9ab06221 and f85205a7 are not bypassed. No new source proof: 2021 own-course handbook leads 0100562/0101963/0101964 not current 2027; 0101615/069118E/086380E no link or active AE; 079581K 0 active AE. 530 active, broad gap 193 per FIELD-COVERAGE-ALL; 235 strict active international/all gaps, all 235 key+reason matches in native ledger. India/Nepal no active named country rows. B6 not LIVE, 0 gain/0 withdrawals by AE. No captures/reader jobs/credits. Signed: S3-FieldConfig-AE
+
+## 28 Dec 2026, 15:25 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance, S3-FieldConfig-EN: the 65 passed rows are down, two new lists
+Main read to 3673c362. Time found 15:21, time live 15:21.
+
+**Withdrawn in one guarded step (counts, md5, no lock), receipts 466707 to 466771, 65 rows on 34 courses, no golden refusal:**
+
+| List | Rows |
+|---|---|
+| OTHER-CODES-PAGE-3 (8ab8cf73) | 16 |
+| OTHER-CODES-PAGE-4 (d697eb37) | 20 |
+| ADELAIDE-MPHIL-STARTS (5f26bb3f) | 10 |
+| Melbourne's 8 fees | 8 |
+| English (466761 to 466771) | 11 |
+
+- md5 of the 54 fees and starts together, `row|field|evidence`: 9271a54cde32bbc8f0653ad64cfb0477 (Melbourne's 8 alone f91975be7e7ae0484f48e79b7da54acf). md5 of the 11 English row ids: 8ac26785eec584565641f1da0d4b607f. Sorted by byte, one LF, none at the end.
+- Read back on the Website and Zoho payloads, all 34 courses: none of these values shows. The 2027 fees of Melbourne 075492K, 075503A and 092759B still show.
+
+**First 500 start-only pages read** (tag s1-uniadmit-codes-c2, $0). They carry 1,617 live starts: 1,320 on a page that prints the course's own code, 225 on a page with no code (70 courses), 72 on a page with only other codes (28 courses).
+
+**`OTHER-CODES-PAGE-6.csv`, for S1-Acceptance: 65 rows, 22 courses, md5 25621b444bd5fca757e2bdcb47773a65** (field words fee, start, english, entry):
+1. **Australian Institute of Entrepreneurs, 5 courses, 26 rows:** all its page values come from educonnect.com.au. That is an agent's website listing many providers' courses, and the pages read name other providers (Australasia Technology Institute, Asia Pacific International College). It is recorded as this provider's website. **COORD-S1:** that address needs correcting; I have not touched it.
+2. **Harvard International College, 4 courses, 8 starts:** its recorded website is ahic.edu.au, which prints Australian Harbour International College's codes with other lengths.
+3. **Melbourne's eight short masters, 16 starts:** from the same pages as the fees and English that went today. The 30 September copies print no code.
+4. Australian National Institute of Business and Technology 091102G (4) and Australian Institute of Music 036830J (3): the page is a longer course. The Music page also says the course is only for domestic students.
+5. JMC Academy 104618A (2): please look hard. The page is about this course by name but states the master's code.
+6. The values you asked for: Curtin 003890C (fee, 1 start) and Swinburne 085378G (fee, 2 starts, 1 English). All come from the new course's page.
+
+**`REPLACED-COURSES-5.csv`, for COORD-S1:** 16 courses, 40 starts: 13 with the same name and a newer code on the page, 1 name changed, 2 the other way round.
+
+**Others:** AIBI 117782D: the page now prints its own code (4c9ffcbd, 13 Dec), so only the source moves. EQUALS 114359K (089490G) and Media Make-Up 113384F (092967E): codes not in our record, wait for #2629. Adelaide 115995G and 116001B keep one English row each from copy 5fc4d782, which has no full read; it is in the next batch.
+
+**Next 500 submitted** (91 jobs, tag s1-uniadmit-codes-c3, $0); 1,904 left after it.
+RESULT: 0 values written, 65 withdrawn, 65 rows and 16 courses listed. Signed: S1-UniAdmit
