@@ -3747,3 +3747,5 @@ LESSON: Explicit international test groups beat domestic first-table values; rec
 Finished: 29 Dec 2026, 08:07:41 AEDT
 
 STARTED 29 Dec 2026, 08:54:01 AEDT · restart · English AU53, fresh mandates, independent dispositions and current proof/gap delta.
+
+- 29 Dec 2026, 08:57:12 AEDT · CLAIM · UNSW Sydney · English · changed-evidence only / #2629 live identity route (no link or other-field mutation).
