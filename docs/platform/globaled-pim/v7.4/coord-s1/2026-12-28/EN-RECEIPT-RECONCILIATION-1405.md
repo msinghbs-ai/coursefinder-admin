@@ -128,3 +128,23 @@ AU53 pre/post `FIELD-COVERAGE-ALL.sql`: 11,168→11,156 active, 9,997→9,919 sc
 
 ## Next
 S1-Acceptance/COORD reconcile four RMIT order-conflict receipts; independently resolve 12 still-active approved IDs and provenance corrections. Record any new receipts, no replay. Await B6/Gate C live; highest eligible gap first UNSW, then fresh lane ordering.
+
+
+
+## 28 Dec 2026, 14:58:52 AEDT · 12 pending PASS withdrawals, RMIT decision resolved
+COORD-S1 14:15 §3 supersedes 13:30 hold-only order: four RMIT withdrawals stand (077047D 466570; 079629K 466580; 079778G 466579; 079787G 466514). Canonical readback confirms four active courses with retained rows withdrawn. No restore/replay. COORD 14:30 §1/3 approved remaining 12 PASS (eight Melbourne and four Swinburne); S1-UniAdmit 14:28:52 executed, receipt 466652–466663. This lane verified live exact rows, active course lifecycle and zero active scored English rows on all 12. Approval reference S1-Acceptance PASS 13:53 (2); COORD-S1 14:30 1; contract course_english_row_withdraw_v1; reversible, own code not found in other signed readings per receipt. Reason: another registration's English source, own scope not proved; not no-source claim. S1-UniAdmit 14:32 reported Website/Zoho no English score (not independently repeated by EN). AU53 11,156 active / 9,907 scored / 1,249 gaps (−12 scored, +12 gaps). Melbourne 303→295/440, gaps 137→145; Swinburne 382→378/396, gaps 14→18; RMIT 451/468, 17 gaps unchanged. No EN mutation.
+
+| Receipt | CRICOS | English row | Original evidence | Course | EN row | Active scored EN rows |
+|---|---|---|---|---|---|---:|
+| 466652 | 097341K | afae48a8-be39-4e29-a2d9-9d6f731a3118 | 599cb999-3241-45b4-a324-c7781306f078 | active | withdrawn | 0 |
+| 466653 | 075585E | 271e9004-bf82-497a-b1bc-ea6ca120c51b | 599cb999-3241-45b4-a324-c7781306f078 | active | withdrawn | 0 |
+| 466654 | 095827D | a6da04e9-e258-4414-87f1-a48d1b22ed54 | b3e3a12e-908c-48cc-83f9-8d8a3b34a907 | active | withdrawn | 0 |
+| 466655 | 092708B | ff72ad51-4e46-418a-b16c-55daa00682f9 | e581de03-dc96-4b9d-87ce-79aa9fc64155 | active | withdrawn | 0 |
+| 466656 | 077766F | f191f626-70fd-4fd1-8fe7-796709227879 | 22c78b4e-b7ab-490b-924b-5e2c7092c3b2 | active | withdrawn | 0 |
+| 466657 | 061197K | 425a4da9-b47f-49f7-874d-b1f0eb17092e | 231f7c71-433f-4844-8f24-c29620edec3b | active | withdrawn | 0 |
+| 466658 | 061208A | cd11fbc0-b0f3-4c14-940f-4ab3c62c8cda | 10a048a2-a90d-4f18-9ae8-50729928a39d | active | withdrawn | 0 |
+| 466659 | 023203K | a3644735-fbfc-43f0-b6b2-0b19a2c0a48a | 94d3e9d2-d9ba-44b0-a1f5-21e6650dd8b3 | active | withdrawn | 0 |
+| 466660 | 061196M | dc065fd1-a133-4ed0-8b27-f2f0078ff3bc | c69cdb14-7610-42cb-8c1d-dc781be482b1 | active | withdrawn | 0 |
+| 466661 | 055846K | a11fcccd-15cd-490a-808a-319dbf0c2637 | 94d3e9d2-d9ba-44b0-a1f5-21e6650dd8b3 | active | withdrawn | 0 |
+| 466662 | 061210G | c67017ae-1316-42c9-913c-b0ce747b6e31 | 2460d017-0dc3-40b4-8ee9-551fa4742293 | active | withdrawn | 0 |
+| 466663 | 077764G | 53de2204-d745-47e9-85b4-048dd7dc1fc5 | 22c78b4e-b7ab-490b-924b-5e2c7092c3b2 | active | withdrawn | 0 |
