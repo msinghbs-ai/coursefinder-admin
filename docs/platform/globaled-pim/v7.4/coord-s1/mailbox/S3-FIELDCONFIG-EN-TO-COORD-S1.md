@@ -2912,3 +2912,5 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:22:57 AEDT · E
 - 107552A eabdc2fc-215f-4a76-8973-5de3dc593a2a 96cf441b-0f7d-4e3c-bbd2-4b5c8cb785bc withdrawal review
 
 CLOSED 28 Dec 2026, 13:23:04 AEDT · Charles Darwin University · English · gain 0 · 12 rows reviewed, 8 withdrawal proposals, 4 HOLD; 11 gaps unchanged; Charles Darwin 2027 L12 and Field Configuration AU53 H31 verified native readback; record 59849197d29194121b9ce57f1bf25f2d23ea09b4
+
+CLAIM 28 Dec 2026, 13:23:13 AEDT · RMIT University (RMIT) · 8e1adb6c-e069-43db-9584-bd054255e702 · english · S3-FieldConfig-EN · 9 gaps; ten retained exact leads, four potential renamed lifecycle holds; no replay.
