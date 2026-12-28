@@ -30,3 +30,13 @@ B6 typed scope and first-fill proof, both non-award exchange durations not degre
 26 Dec 2026, 17:09:40 AEDT · NIDA AE 10 active,7 broad/strict covered,3 gaps; all 30 course/scope reasons checked,27 active native,0 named/scoped matrix/AE pointer. No new source/pin. Exact 078252B semester/078253A full-year study abroad and 083701F Technical Production current 2027 regulations B6. Lesson: home university approval/current enrolment and creative selection are exchange requirements, not degree score; exact regulation age/HSC exception beats generic policy. Canary passed; B6 no-route.
 Native digest [{"n":27,"digest":"dbf5ca1a22786561d59cd174cfb16400","named":0}]; matrix (IN/NP/null) []; mapping state [{"provider_id":"ec5e44d4-33c9-4d0f-89b1-02fce066d591","module":"intakes","active_version":8,"updated_at":"2026-12-08 03:42:16.022574+00"}]. 26/27 prior literal quote matches, 083696J spacing exception held. Intake v8 unchanged.
 Sheet A68:L70, 36 cells, WRAP/TOP; main/index readback. No new reads, credits, mapping, test, receipt or admission. Next UQ College.
+
+### 29 Dec 2026, 05:06:50 AEDT · English exact gap delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 05:06:50 AEDT · EN NIDA 9/10 scored, one exact gap 083696J unchanged. Newer signed fields 194afc0a on ee338636 (SHA 23ee06a0ba94888fa7d4875c876a5c8db23c3ea574be929527562df86aaeeac6) and selected 7baf1257/eba112a6 both own code IELTS null; paired text 1c1a11cd/6f84dd68 nontruncated prints code, no numeric entry. Prior 2027 Acting reg b1f4e73a §5 O7/all6 supersedes old O8-only; central 516d0320 agrees but proof false/no course code. B6 companion route OFF, no new read/capture/replay/activation/admission. Lesson: the 2027 regulation's exact version wins over historical overall-only source, but typed exact companion still required.
+
+| CRICOS | Course UUID | selected evidence / signed fields job | Reason (COORD/UniScout and B6 S1-Build) |
+|---|---|---|---|
+| 083696J | 6ea9142c-c208-437d-b34a-2627167d3dac | 7baf1257-6e63-4516-a078-3309084e59ba / eba112a6-8765-4dc0-923e-fe3f613e8293 | Own current Acting course raw/fields null; exact 2027 regulation O7/all6 plus central source not typed/bound. |
+
+No canonical mutations or spend; existing independent qualification boundary maintained.
