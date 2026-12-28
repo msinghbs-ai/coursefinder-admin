@@ -2677,3 +2677,5 @@ NEXT: Torrens (70 gaps) English changed evidence/decision only; if higher-priori
 RESTART LINE: Griffith CLOSED with 2 reasoned blanks (previous 1 + 086243C governed withdrawal) | English | no new draft, off | prior 11:31 PASS / receipts 466123–466132; Macquarie shared 5b569644 | waiting on independent 15 retained-row dispatch, B6/Gate C & exact own sources | next Torrens 70 changed evidence, or higher-ranked material change.
 LESSON: Exact raw CRICOS and international audience beat a parsed first-code flag: own-source UTS value matches can be retained, while VU's dual-code Domestic-only current page and Moore's component-only wording must get independent scope/overall decisions, not blanket withdrawal. Record verified withdrawals as newly reasoned gaps, not admission gain.
 Finished: 28 Dec 2026, 12:05:26 AEDT
+
+STARTED 28 Dec 2026, 12:45:56 AEDT · restart · English-only AU53: refresh mandates and exact latest restart, check changed sources/independent dispositions and current reader/coverage; continue next eligible university, no unchanged replay.
