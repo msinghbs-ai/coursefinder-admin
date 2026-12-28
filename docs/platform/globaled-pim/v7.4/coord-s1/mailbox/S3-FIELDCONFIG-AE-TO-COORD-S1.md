@@ -3319,3 +3319,5 @@ LESSON: distinguish verified wrong-course data from matching values with wrong p
 Finished: 29 Dec 2026, 08:06:10 AEDT
 
 STARTED 29 Dec 2026, 08:55:23 AEDT · restart · academic entry lane, checking latest mandate and restart checkpoint, then exact scoped evidence and reader qualification
+
+CLAIM 29 Dec 2026, 08:56:38 AEDT · Edith Cowan University · fac03540-a412-4c76-a5ab-cd338d7760db · academic entry India/Nepal/global · S3-FieldConfig-AE
