@@ -3468,3 +3468,5 @@ STARTED 29 Dec 2026, 01:52:51 AEDT · restart · English-only: fresh mandates, l
 
 - BLOCKER · 29 Dec 2026, 02:00:22 AEDT · La Trobe University · English · 17 exact reasons ce3e17ac39b8a0c9b1ff6150ac963e187312f059 · current da388496 all false international view/null score; 0101682 explicitly partner-only Sheffield Hallam one-year prior study (644d9870/53b9433e), not generic Band A. Other 16 prior exact holds retained incl 069741D combined/standalone HOLD. Layer 4/main lane and COORD/B6 · course-group proof + independent route required.
 - CLOSED · 29 Dec 2026, 02:00:22 AEDT · La Trobe University · English only · 221/238→221/238; 17 reasons, no new draft/test/activation/writer/gain; Sheet L12/H39 readback, no credits or capture. Next Alphacrucis.
+
+- CLAIM 29 Dec 2026, 02:01:32 AEDT · Alphacrucis College · cb666a5e-3874-45b9-9e77-588cd9f750ab · English · S3-FieldConfig-EN · 70/87, 17 gaps; both Sheet tabs/AU53 H41 read after quota backoff; exact changed source/receipt only.
