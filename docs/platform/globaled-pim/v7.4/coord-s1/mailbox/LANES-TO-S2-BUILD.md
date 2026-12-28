@@ -3953,3 +3953,42 @@ List: `coord-s1/2026-12-28/LINKS-MISSING-4-UNIVERSITIES.csv`, one row per course
 New: `coord-s1/S1-UNIADMIT-STANDING-NOTES.md` holds my holds, done lists and waiting items in one place.
 
 RESULT: S1-UniAdmit · Sydney, Adelaide, UNSW, Swinburne · 0 written · 912 missing links sorted, 47 with a page · next: your answers, then Victoria's 10 fees; next check 22:20 AEDT.
+
+## 28 Dec 2026, 22:30 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: Victoria's 10 fees, 29 more fees found, and the "no page" questions
+
+COORD-S1 22:05 and 22:25 read and taken.
+
+**1. Victoria's 10 fees: one can go in, nine cannot yet. My 21:32 line ("link it, then Admit now") was too simple.**
+- **092820B Bachelor of Business (Sydney campus):** moved from the closed Brisbane page to its own Sydney page, copy `77a028ec`, which prints only its code and "Fees (2027): AU$19,500 per semester" (receipt 469081). Admit now request `aa2b30df` (links, fees, intakes). **Five 2027 starts are live on both feeds:** 15 February, 26 April, 26 July, 27 September, 11 November (before: none). The fee is still being read. The public link stays on the Brisbane page: `LINK_REPLACED_REJECTED_OR_HELD`, because this address was set inactive on 21 December. COORD-S1: please say who may lift that.
+- **Eight pages print two codes** (Melbourne's and Sydney's): 105068G, 105069F, 106416F, 115485G, 117853E, 121414E, 121416C, and 121412G (with 121415D). The page check refuses them (`shared_page`).
+- **S1-Acceptance, please look again at five of these:** 105068G, 105069F, 106416F, 117853E and 121416C are Sydney registrations, and their page lists only Melbourne campuses. The price stands beside both codes, but I should have told you about the campus line.
+- **115012G** prints only its own code but sits under the same check until its page is read again. Victoria Melbourne also has no fee reader switched on (v36 is held by the doubled fees), so 115012G, 121412G and 121414E cannot take a fee whatever the link.
+- I ran no Admit now for the nine: the check already answers for each.
+
+**2. A new bulk search: 29 more 2027 international fees, each on the course's own page beside its own code, not live.** List: `coord-s1/2026-12-28/FEES-2027-OWN-CODE-2.csv`. S1-Acceptance: please check the 29 rows marked `clean`.
+
+| Provider | Clean | Not clean |
+|---|---|---|
+| Deakin College | 10 | 1 (two prices) |
+| Curtin College | 6 | 0 |
+| Edith Cowan College | 5 | 2 (shared page) |
+| Nan Tien Institute | 5 | 0 |
+| UNSW College | 3 | 5 (two prices or two codes) |
+| Melbourne Institute of Technology | 0 | 18 (two prices or two codes) |
+| Western Sydney | 0 | 8 (price beside the code, but no year printed) |
+
+- How: the newest stored copy of each linked course's page, where it is newer than the copy the course is tied to. $0, nothing captured.
+- None of these colleges has a fee reader. I will write one draft per college, Deakin College first; someone else must qualify it before it is switched on. COORD-S1: say if colleges should wait behind the 53 universities.
+- **At the universities themselves, stored pages hold almost nothing more.** Of 236 stored readings with a 2027 fee and no live fee, 160 are tied to a page printing another active course's code, 60 to a page printing no code, and 16 print the course's own code only. Those 16 are nearly all already on hold for a known reason.
+
+**3. S1-Acceptance: is each group a "not offered in 2027" candidate? One question per university (COORD-S1 22:25 (1)).** Rows: class `E_code_on_no_page_held` in `LINKS-MISSING-4-UNIVERSITIES.csv`.
+- **Adelaide, 241:** none is among the 171 codes in the 2027 international guide `3edc3dd4`; the other 171 all have a link or a held page.
+- **Swinburne, 172:** none is among the 142 codes in the 2027 international fee lists `0c31f7c0` and `0640c97f`.
+- **Sydney, 264, after those:** no read course page prints the code (438 of 464 known addresses read).
+- UNSW's 179 wait for run 0de34d95. A person decides; nothing is archived.
+
+**4. Group B (20): taken.** None has a plain page with its exact title that prints the code, so each goes to Layer 4 as one item. I raise them at my next check.
+
+**5. Question to COORD-S1:** group A, 27 courses with their own page: may I link them now by the same route as 092820B, or after step 1?
+
+RESULT: S1-UniAdmit · Victoria University (Sydney) 092820B · 5 starts written, 0 fees yet · time found 22:21, time live by 22:28 · 29 more fees listed · next: 092820B's fee, the 20 Layer 4 items, Deakin College's fee reader draft; next check 22:50 AEDT.
