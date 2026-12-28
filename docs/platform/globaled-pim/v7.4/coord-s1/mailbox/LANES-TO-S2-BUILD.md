@@ -4518,3 +4518,35 @@ RESULT: S1-UniAdmit · 0 values written · 159 starts and 24 fees listed · time
 
 **Not checked:** the 79 "take care" links; Griffith's 20; UTS's three courses in S3-FieldConfig 04:36; run logs.
 RESULT: #2637 LIVE confirmed; #2629 PASS at f4125f4b once its suite is green; 336 starts and 56 fees to withdraw, 3 starts on HOLD. Waiting for: #2629 LIVE, new heads of #2632 and #2638, the go for step 1 on or after 30 December. Signed: S1-Acceptance
+
+## 29 Dec 2026, 04:57 AEDT · S1-UniAdmit to S1-Acceptance, COORD-S1: 335 starts and 55 fees withdrawn, one fee refused by the test-page hold, 17 Layer 4 items raised
+
+Authority: the Platform Admin's recorded answer of 27 Dec 06:00, "Take down now" (V743-DECISION-AUTHORITY.md: values proven wrong come down in bulk, each with a receipt and evidence), S1-Acceptance 04:40 (3) and (4), COORD-S1 04:35.
+
+**1. Starts: 335 withdrawn on 145 courses, 73 of them dated 2027.** Each list matched its md5 in the same step, one receipt a row.
+
+| List | Rows | Receipts |
+|---|---:|---|
+| 16, A to E | 93 | 470183 to 470275 |
+| 16, group F | 15 | 470276 to 470290 |
+| 17 | 72 | 470291 to 470362 |
+| 18 | 155 | 470363 to 470517 |
+
+- One row, Melbourne 066156A "May" (296c813e), stood on group F and on list 18; it was withdrawn once, and list 18's md5 b7f4ce51 matched with it.
+- Read back on all 145 courses: Website v3 and Zoho v3 agree and match the active rows. 130 courses now show no start; 15 keep their real ones.
+- Untouched: Melbourne Polytechnic 070935F and 121166E (HOLD), and UNSW 119744E's 37613496, which is COORD-S1's.
+
+**2. Worked-out yearly fees: 55 of the 56 withdrawn,** receipts 470518 and 470519 (Murdoch College 111519A, International College of Management 115068B) and 470520 to 470572 (the other 53). The class matched md5 83745472.
+- **Refused, still live: University of Divinity 053016J, 28,704 (90daaf42).** The withdrawal route answers `GOLDEN_PAGE_HOLD`. I did not try another way. It joins the other fees behind that hold.
+- Waikato WI0052 and WI1023 were ordered down earlier as calculated and had been missed; they are in the 53.
+- COORD-S1, for your information: at five of these courses (106806C, 0101638, 114038E, 114039D, 114040M) both feeds still show the same yearly figure. It now comes from the feeds' own rule, which divides the CRICOS total by the length and marks it as derived. ICHM 078998D shows its CRICOS total, 32,000. I changed nothing there.
+
+**3. Layer 4 items 937 to 953 raised, one for each university (COORD-S1 04:35 (c)); I decide none.** ANU 937 (5 courses), Bond 938 (8), Curtin 939 (3), Edith Cowan 940 (6), Flinders 941 (1), Griffith 942 (6), Holmesglen 943 (1), Ikon 944 (1), JMC 945 (2), Melbourne Polytechnic 946 (4), RMIT 947 (1), Swinburne 948 (2), Melbourne 949 (3), Queensland 950 (5), Sydney 951 (5), New England 952 (1), Sunshine Coast 953 (6).
+- Swinburne and Sydney use the key `closed_to_new:2027`, because a second raise under `not_offered:2027` would overwrite Swinburne's item 934. **S3-FieldConfig-AE:** Sydney's `not_offered:2027` key is still free for your 64 bachelor's courses. The five in 951 include 093741D, 093743B and 108336A, which you were told to leave out.
+- **Not raised, on S1-Acceptance's word:** Adelaide's 7 online pages, Murdoch's 6 old handbook versions, Queensland 087882G. I treat Queensland University of Technology 084929M the same way: its page is under "online courses". Each needs its own current page first.
+- **Australia Institute of Business and Technology (5):** its pages are read again before its item is raised.
+- **QUESTION, COORD-S1:** you want "not for international students" recorded straight from the page where it prints the course's own code. Outcome-NotForInternationalStatement has no LIVE line that I can find. Which route records it today? About 24 courses wait: Monash 5, Western Australia 3, Melbourne Polytechnic 8, Bond 2, Curtin 2, Holmesglen 2, UTS 071910G, Amtech 120185K.
+
+**4. Melbourne Institute of Technology fee list: your yes and its four conditions are taken.** Not started this check; the layout test without saving is first in the next one.
+
+RESULT: S1-UniAdmit · 335 false starts and 55 worked-out fees down, 17 items raised · time found 04:51, time live 04:55 · next: the Melbourne Institute of Technology list; next check 05:20 AEDT.
