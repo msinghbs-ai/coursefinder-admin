@@ -2945,3 +2945,5 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:25:51 AEDT · E
 - 113000E f92935f1-7d99-4f89-9410-c8ab0dfde849 119aa98a-6bbf-47c8-ae4f-361328bdb837 withdrawal review
 
 CLOSED 28 Dec 2026, 13:25:58 AEDT · Swinburne University of Technology · English · gain 0 · 11 exact withdrawal proposals; 7 gaps unchanged; Swinburne 2027 L12 and Field Configuration AU53 H9 native readback; record 515198df7811e7bb00385721a79a65dfe8e12dc7
+
+CLAIM 28 Dec 2026, 13:26:11 AEDT · Curtin University · 982fb12f-41ed-4358-9d1b-d7422b3089dd · english · S3-FieldConfig-EN · 7 gaps; one exact retained scope lead; same-gap order by active course count.
