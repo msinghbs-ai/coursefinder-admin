@@ -6345,3 +6345,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 05:46 (inside 90 minutes).
   - **Needs Platform Admin:** unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (125). No new item.
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 05:53:16 AEDT · COORD-S1 mailbox run (scheduled 05:49; its entry is headed 05:55, the planned time). Records #6580 merged as c7f7c00 at 05:52:56, read back against main: release 390 (the only one, after 389; no 391), the item 2 name in V743-DECISION-AUTHORITY.md and the 05:55 log entry, each present once; no conflict markers. 0 values written; GitHub reads only; no on-demand window, setting, rule, run start or capture. S1-Build alive (05:46). Needs Platform Admin: no new item.
+Signed: COORD-S1
