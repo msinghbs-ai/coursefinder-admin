@@ -2978,3 +2978,5 @@ LESSON: 29 Dec 2026, 00:05:31 AEDT · Monash academic_entry — exact newly boun
 - UNSW intakes, 0c003b8d. A formal per-module requalification restores an unchanged active reader. Verify the live run gate and count later canonical receipts separately.
 - Sydney audience, 6b46f051 / receipt 469407. A bare audience word can describe one mode. Keep the denial attached to its explicit eligibility section and reject the automated negative when the same page prints an affirmative.
 - Victoria Sydney/Brisbane fees, 5377ee0d / activation 469338. Verify both the 2027 fee history and the primary tuition selection. For 092820B the former contains A$19,500 per semester and the latter still selects the registered whole-course total.
+
+- 29 Dec 2026, 00:50:56 AEDT · Adelaide · English — signed non-truncated 2027 guide 3edc3dd4/2636bd43 names none of 30 current blank registrations; use exact applicability, not common guide thresholds. 115782J has bound status with null selected copy; COORD 00:05 candidate lifecycle group is not a receipt. Next time check exact selected evidence and governed lifecycle before subtracting or restoring scores; do not replay unchanged hashes.
