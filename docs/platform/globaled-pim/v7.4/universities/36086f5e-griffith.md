@@ -394,3 +394,7 @@ COORD-S1 12:30 §2 and QUESTION 15. Current same-address jobs `36394590` / `2164
 | a9a38189 | Research Study Abroad 9926 | 14979614 / 32ab7433 no match; current official selected address returns an unpopulated page. A$38,000 unproved for the hold. |
 
 The 086243C retained fee row `417c7a31` remains active and waits for the four holds and independent review. Both capture windows and child requests closed, one Firecrawl credit each, zero AI. No fee rows changed. Check the captured final URL and the signed fee clause before refreshing a specimen. An international request can redirect to a domestic page. [Register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit#gid=743168&range=A449).
+
+### FC-177 · 28 Dec 2026, 12:54:41 AEDT · golden fee hold follow-through
+
+S1-Acceptance 12:40 confirmed one passed specimen and four held. The public index has first-party leads for 114295K 5755 (A$43,000) and 121728J 4213 (A$37,500), but the opened copies today returned the generic Degrees view, no exact course/fee. The two previously captured copies also resolved to domestic views; no recapture on that basis. 086236B and 060392D source/evidence holds remain. Fee row `417c7a31` for 086243C remains active at A$41,500, present in both v3 feeds. Wait for four valid exact specimens and review. No replay, capture or change.
