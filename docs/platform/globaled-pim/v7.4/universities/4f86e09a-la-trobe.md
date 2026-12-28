@@ -436,3 +436,8 @@ Sheet La Trobe 2027 L12; Field Configuration AU53 H39 verified native exact read
   - 062906M | 32deb46c-32c0-4762-a5cc-107a9551e332 | c9a951fd-c4a7-4780-b9b7-bf9d22c6ec97 SHA 765f65c2dc02a8908deb97536f2d81ea0e8133fc0e65127fe24f7b0c3afc9805 | selected 63c80607-3f5d-4ba6-b720-55c16836e497
   - 069741D | 0f63d4d8-4977-4d0a-ba35-b1816fd88981 | b52d2263-cd24-4d1e-8afd-fd727df5e1f3 SHA b9e36a0a44e3b79a41d227deac58a8b9ee302de9c21ef2e67ba63bbfea58195b | selected ab67af78-cb11-4220-992a-3c5361a6aa92
   - 119510A | 6369579b-f7fb-4568-b25d-af933e5ff343 | ff92cf20-8953-4a0d-bf4c-5bc87a9254f5 SHA a7e98a6edb46cf6064e5a3dac571d9bd484d2da7debac84a90c2f49583f94e62 | selected 033749fd-1622-419d-ba93-83b21e7cb312
+
+
+### EN governed receipt reconciliation (read-only)
+28 Dec 2026, 14:07:56 AEDT · EN governed receipt reconciliation: 223/238 → 221/238 scored, 15→17 gaps. 2 exact EN rows withdrawn by S1-UniAdmit after independent 13:53 PASS; 2 new reasoned blanks: 062906M, 069741D (other-registration evidence; applicable own GOLD2 not proved). Receipts 466511, 466571. Still active: 119510A 6369579b STAY/provenance. Existing reason ledger preserved; no EN writer/switch/gain. B6 held. Exact rows and lifecycle readback 5db084ba.
+Exact row-level reasons, approvals and receipts in [EN receipt reconciliation](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md). Sheet La Trobe 2027 L12 / Field Configuration AU53 H39 native values, adjacent cells, formats and notes verified; no change outside English. No independent consumer re-test; no EN mutation.
