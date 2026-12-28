@@ -6347,3 +6347,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 05:53:16 AEDT · COORD-S1 mailbox run (scheduled 05:49; its entry is headed 05:55, the planned time). Records #6580 merged as c7f7c00 at 05:52:56, read back against main: release 390 (the only one, after 389; no 391), the item 2 name in V743-DECISION-AUTHORITY.md and the 05:55 log entry, each present once; no conflict markers. 0 values written; GitHub reads only; no on-demand window, setting, rule, run start or capture. S1-Build alive (05:46). Needs Platform Admin: no new item.
 Signed: COORD-S1
+
+- **29 Dec 2026, 06:03 AEDT · COORD-S1, Platform Admin chat, hourly report.** 20 descriptions written through `admit_now_description_v1` (470592 to 470611), COORD-S1 (delegated). My own pause on new descriptions ends: S1-Build has answered 378 §3, and each text is screened by hand until the named kinds are in the writer. Release 391: #2632 no longer waits behind #2629. **Lesson:** a queue with one builder still has idle time while checks run; name the next piece of work for that time.
+Signed: COORD-S1

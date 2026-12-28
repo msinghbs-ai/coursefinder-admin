@@ -61,3 +61,5 @@ Signed: COORD-S1
 - **29 Dec 03:56 (COORD-S1, Platform Admin chat):** no change since 01:10: basics 5,211, link 8,383, 2027 fee 6,453, dated 2027 start 6,425, English 9,873, entry 5,511, description 6,866. Expected next: a fall of up to 73 dated starts when lists 16 and 17 are withdrawn.
 
 - **29 Dec 04:56 (COORD-S1, Platform Admin chat):** basics 5,203 (−8), link 8,383 (0), 2027 fee 6,453 (0), dated 2027 start **6,383 (−42)**, English 9,873 (0), entry 5,511 (0), description 6,866 (0). The fall is wrong starts taken down on S1-Acceptance's PASS (04:40). More falls are due: the rest of lists 16 to 18 and 56 worked-out fees, 28 of them for 2027.
+
+- **29 Dec 05:56 (COORD-S1, Platform Admin chat):** no change since 04:56: basics 5,203, link 8,383, 2027 fee 6,453, dated 2027 start 6,383, English 9,873, entry 5,511, description 6,866. After the count, 20 descriptions went live at 06:05, 8 of them at the 53 universities.
