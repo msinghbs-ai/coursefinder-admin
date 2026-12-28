@@ -3473,3 +3473,5 @@ STARTED 29 Dec 2026, 01:52:51 AEDT · restart · English-only: fresh mandates, l
 
 - BLOCKER · 29 Dec 2026, 02:02:32 AEDT · Alphacrucis College · English · 17 exact reasons 14dabfb25f41a06923a8b35e89e853caabb6cd6d · no changed signed key since 17:56:30; withdraw receipts stand, 108340E HOLD and 089241C retained correction gate stand. Layer 4/EN/main/COORD-B6 · exact language-stream and course scope plus independent C6/writer LIVE.
 - CLOSED · 29 Dec 2026, 02:02:32 AEDT · Alphacrucis College · English only · 70/87→70/87; 17 reasons, no draft/test/switch/receipt/gain; Sheet L12/H41 verified; 0 credits and capture. Next Charles Darwin University.
+
+- CLAIM 29 Dec 2026, 02:03:03 AEDT · Charles Darwin University · 6f5cb7f7-7c70-4c06-970f-f368c3a786e2 · English · S3-FieldConfig-EN · 140/156, 16 gaps; both Sheet tabs/AU53 H31 read; lifecycle and signed delta only.
