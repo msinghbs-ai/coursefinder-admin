@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 09:36 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 09:55 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -70,7 +70,7 @@ College starts for 2027 (COLLEGE-STARTS-2027-290.csv): the two Apex calendars we
 
 Melbourne Rule B, 63 starts: never run them; COORD-S1 withdrew the order (29 Dec 09:08), newer pages contradict the dates. Taking Melbourne off `intake_dates.nearest_start_providers` needs the Platform Admin's sign-in; not my route. 089358A waits for a "Winter" wording; 031945E and 023185G stay held (specialisations without a July intake). TAFE Queensland's undated rows are done; 109308H April stays.
 
-College starts printed on the course's own page (COLLEGE-PAGES-WITH-2027-DATES-209.csv, 30 colleges): six intakes drafts saved 29 Dec, not active (Australian College of Business Intelligence v1, Australian Technical College Western Australia v3, Australian International Institute of Technology v1, Engineering Institute of Technology v1, The Gordon v1, TAFE Queensland v1): 146 starts on 59 courses. Eight more saved 09:40, all v1 (Canberra College of Management and Technology, Brooklyn International College, Onepath, Australian College of Commerce & Information Technology, Skills Australia Institute, Contempo, AUIPT, South Sydney College): 458 starts on 61 courses. Samples COLLEGE-INTAKES-SAMPLE-30.csv and COLLEGE-INTAKES-SAMPLE-2.csv wait for S1-Acceptance. Order: PASS, activate, then COORD-S1 widens `d74.proof_provider_types`. Never the other way round. 16 colleges left to draft. Side fields: 13 of 14 clear; The Gordon waits (one false "online" delivery). NOT-FOR-INTERNATIONAL-FEES-7.csv waits for S1-Acceptance. RMIT 110994D: no own page, removal with COORD-S1.
+College starts printed on the course's own page: drafting is finished, 29 colleges, 168 courses, 806 starts for 2027, no draft active (list and third sample: COLLEGE-INTAKES-ALL.csv; first two samples: COLLEGE-INTAKES-SAMPLE-30.csv, COLLEGE-INTAKES-SAMPLE-2.csv). TAFE NSW not drafted (draft timetables, no code). Waits for S1-Acceptance's PASS and her answer whether the own CRICOS code is enough as international proof. Order: PASS, activate, then COORD-S1 widens `d74.proof_provider_types`, never the other way round. Side fields not clear, do not activate: The Gordon, Aviation Australia, Imagine, Jazz Music Institute. NOT-FOR-INTERNATIONAL-FEES-7.csv waits for S1-Acceptance. RMIT 110994D: no own page, removal with COORD-S1.
 
 NOT-FOR-INTERNATIONAL-24.csv (23 rows; "no direct entry" is not the outcome, "not on a student visa" is) is filed for Outcome-NotForInternationalStatement; the outcome is never set by hand and never raised as "not offered" (COORD-S1 29 Dec 05:35).
 
