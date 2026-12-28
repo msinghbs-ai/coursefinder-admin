@@ -2958,3 +2958,5 @@ LESSON: Official edition and published fields matter: ECU guide is 2026, UniSQ 2
 Finished: 28 Dec 2026, 18:00:10 AEDT
 
 STARTED 28 Dec 2026, 18:46:51 AEDT · restart · Read latest mandates and COORD acceptance decisions; reconcile UWA trial and continue next academic-entry exact scope without replay.
+
+CLAIM 28 Dec 2026, 18:47:58 AEDT · The University of Sydney · 68022bdf-43e8-44b3-ac14-e9eed9f71e83 · academic entry India/Nepal/Global · S3-FieldConfig-AE · COORD 18:27 source-first/C6 draft, changed exact only
