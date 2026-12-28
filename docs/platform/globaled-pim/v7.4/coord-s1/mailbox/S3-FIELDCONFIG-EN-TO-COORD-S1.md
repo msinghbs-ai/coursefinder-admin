@@ -3274,3 +3274,7 @@ CLAIM 28 Dec 2026, 18:50:27 AEDT · Griffith University · 36086f5e-9fe0-4878-aa
 CLOSED 28 Dec 2026, 18:52:24 AEDT · Griffith University · English 268/275 scored, 7 reasoned gaps, no switch/admit. 2026 guide 47ec7d5f d16c84be signed historical text checks: placement-specific 013051D; six wrong-registration withdrawal gap codes absent. Own 2027 South Asia guide not found; no new capture or replay. L12/H38 native verified. Record 1c5942ec, lesson 8c023774. Next La Trobe.
 
 CLAIM 28 Dec 2026, 18:52:24 AEDT · La Trobe University · 4f86e09a-557c-4544-a0a3-3eb5dc8468a9 · English only · COORD 18:27 prospectus first, shared stored guide, changed exact keys.
+
+CLOSED 28 Dec 2026, 18:57:38 AEDT · La Trobe EN 221/238 scored, 17 gaps reasoned, OFF; record 0a650d87, lesson f1526d81, sheet L12/H39 value+metadata+neighbors PASS. New 069741D exact-code combined MPH/MHA 2.5y guide vs standalone MHA 78w discrepancy — COORD/S1 acceptance offering review, don't reuse in fees/intakes. 0101682 central AQF5 positive candidate with course-specific override guard; current policy exact signed read 5a6cf72c done 1/1 US$0.0005. Four mobility conditional; no admission/switch/capture. 
+
+CLAIM 28 Dec 2026, 18:57:38 AEDT · Deakin EN only · 2027 India/South Asia prospectus stored shared evidence first, exact gaps and current sheet; at most one approved-own-host capture if necessary.
