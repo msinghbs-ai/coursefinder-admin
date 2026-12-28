@@ -5823,3 +5823,5 @@ RESTART LINE: Curtin University | whole 2027 intake field, 196 gaps and 120 link
 LESSON: At Curtin, a month can contain several teaching-period dates. Require the course’s own named period and signed 2027 scope before joining the approved calendar.
 
 Finished: 28 Dec 2026, 22:34:38 AEDT
+
+STARTED 28 Dec 2026, 22:48:01 AEDT · restart · UWA whole-university 2027 commencement evidence and CQU publication checks.
