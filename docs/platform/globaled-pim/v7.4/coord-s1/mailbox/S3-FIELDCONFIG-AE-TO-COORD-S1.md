@@ -2763,3 +2763,11 @@ STARTED 28 Dec 2026, 10:53:32 AEDT · restart · verify last academic-entry reco
 
 CLOSED 28 Dec 2026, 10:55:14 AEDT · Flinders academic entry · COORD-S1 10:40 accepted #6279 (32392ea); 477 active, 188 broad / 185 strict retained, 289/292 gaps accounted; no replay.
 CLAIM 28 Dec 2026, 10:55:14 AEDT · Macquarie University · academic entry India / Nepal / global only · reopen current-source delta following COORD-S1 10:40; no link rebind, no unchanged replay.
+
+HANDED-ON 28 Dec 2026, 11:03:27 AEDT · Macquarie University · academic entry only · #6296 (docs-only cumulative; sheet A1788:L2073 verified 286/286; 3 notes) · 95 revised gap keys: 79 exact 2027 guide (78 global source leads, one dash), 16 additional current own-identity Handbook only; 30 IB edition differences (e.g. 099147G 25→37) · 276/276 separately reasoned; 306 active / 30 broad+strict · no draft, typed test, switch, canonical write or gain; IN/NP named course rows 0. Reuse guide 1eedb952/65ab79e7 and exact own 2027 e0ae509c after B6/Gate C LIVE; no rebind/replay; COORD acceptance requested before Adelaide.
+BLOCKER · Macquarie academic entry · current 2027 guide exact-code minima/alternatives and country scopes cannot be admitted through available current typed route (B6/Gate C not LIVE), 117247E wrong bound page and 113700K guide dash separately held — COORD/S1-Build; no write.
+RESULT: Macquarie academic entry — 95 evidence assessments; #6296 handed to COORD-S1; source signed jobs 65ab79e7/e0ae509c reused, no typed test; 0 Admit now gain.
+NEXT: Adelaide University academic entry (272 gaps) on COORD acceptance; changed evidence only.
+RESTART LINE: Macquarie | academic entry IN/NP/global | no draft | 65ab79e7/e0ae509c source-only reused; no typed test | COORD acceptance #6296 + B6/Gate C | close Macquarie on acceptance, then Adelaide; no unchanged replay.
+LESSON: 2027 guide IB differs from July 2026 (30 pairs); current exact course scope only, never convert to India/Nepal or use onward articulation as entry.
+Finished: 28 Dec 2026, 11:03:27 AEDT
