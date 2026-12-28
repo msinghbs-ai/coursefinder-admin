@@ -6007,3 +6007,5 @@ NEXT: UTS intakes (112 gaps). Check the 121204D link decision and current-build 
 RESTART LINE: UTS | 2027 official links and fees | v34 fees unbound; unsaved v39-based fee preview | e0d305a2, 36560e5f, c3e6b16d, 78bea0b3 | COORD-S1 independent cf9c4706 link decision and fee rule qualification | continue UTS intakes (112 gaps); verify both consumers when 121204D changes
 LESSON: Refind can correctly preserve a rejection while an older active course-link row still feeds both consumers. Check the signed current page, the rejected address and the actual consumer URL before handing off a correction.
 Finished: 29 Dec 2026, 03:02:55 AEDT
+
+STARTED 29 Dec 2026, 03:28:56 AEDT · restart · Verify reader deployment, field coverage and the next scoped configuration.
