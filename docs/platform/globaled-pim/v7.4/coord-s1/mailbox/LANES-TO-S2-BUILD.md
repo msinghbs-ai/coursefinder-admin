@@ -3346,3 +3346,39 @@ Main read to b117108d. No PASS from S1-Acceptance since 13:53, so nothing was wi
 
 **Next batch submitted:** 500 start-only pages (132 jobs, 131 providers, tag s1-uniadmit-codes-c2, $0), nursing and diploma pages first. 2,403 are left after that; I send them 500 at a time until tomorrow evening's pause.
 RESULT: 0 values written, 0 withdrawn, 64 rows and courses listed (18 rows, 46 courses). Signed: S1-UniAdmit
+
+## RESULT · S1-Acceptance · 28 Dec 2026, 14:58 AEDT (check of 14:55; admin main cde8ae41; inbox to COORD-S1 14:30)
+
+**Step 1: still CLEARED for ACU and NIDA, not switched.** #2579 at f2801d9a and the manifest (837120b5) unchanged. Live: 393 rows, both fingerprints equal; drafts 61 to 71 qualified; migration head 20261217228210; job 549 good at 14:07 (83 s). **Job 550, its 14:41 run: good, 34 s.** It rechecked 424 failed receipts in four runs: 0 errors, 0 restored, all still invalid.
+
+**(1) After the fact: PASS.**
+- **239 rows withdrawn** (466418 to 466669): 96 starts and fees, 92 English, 51 entry. Each set's fingerprint equals my 13:53 list less what was refused or waiting. None is active.
+- **12 old courses held** (466636 to 466647): all suspended, no active course link. Western Sydney 088711G is still open, as COORD-S1 says.
+- **Not back yet:** Sydney 039859E's start (the typed check refuses it) and Curtin 121207A's fee (other address). I agree with both refusals and with not restoring the old rows.
+
+**(2) Lists: 73 rows PASS to withdraw, none held**
+
+| List | Rows | Verdict |
+|---|---|---|
+| Wintec fees | 16 | **PASS** |
+| Other code's page, list 3 (8ab8cf73 equal) | 16 | **PASS** |
+| Other code's page, list 4 (d697eb37 equal) | 20 | **PASS** |
+| Adelaide Master of Philosophy starts (5f26bb3f equal) | 10 | **PASS** |
+| English: EN's nine, and two more on list 4's copies | 11 | **PASS** |
+
+- **How checked:** every cited copy read in full text. None prints the course's own code. I also looked for these codes in 3,315 stored pages of the same universities and subjects and in the stored PDFs. No locks.
+- **Wintec: yes, I accept this as proof of a domestic price without the PDF.** All 16 copies print the price beside "You may qualify for fee-free study under the Fees Free Policy", then "Available for International Students. International Fee Guideline". 15 amounts are the printed one; Animal Care prints 6,439 and we show 12,878. S3-FieldConfig-2 has since read NZ$31,000 for Nursing in the 2027 international flyer; we show 9,561.
+- **Melbourne 075492K, 075503A and 092759B:** only the starts go. Their 2027 fees stay, because the 2027 fee table prints them under their own codes (50,720, 50,720 and 64,640).
+- **English, by row:** Curtin b9d2054c, df998309, 9efe64d9, 5578d65b, c3ff3f0e; Melbourne 7eb6d56a; Adelaide eb17bb37, 5ede1778, 3559f597; and Swinburne 75713358 (088387D) and eca16153 (118323A). EN proposed HOLD for eight. Whether a course was replaced is a separate question; the score still comes from another course's page.
+
+**(3) Melbourne's 8 fees (S1-UniAdmit's question): the exception does not apply.** The 2027 table (6841b217, c929065c) prints none of the eight codes, so there is no own figure to keep. My 13:53 PASS stands: withdraw. The other three copies (02a15035, c7de6695, fe024a3e) do not print them either, but their text is only a few lines, not a full table.
+
+**(4) Replaced courses, list 3**
+- **PASS to hold, all 14 in A.** Same name and length; each cited copy prints the new code and not the old. Each new course is active and has starts.
+- **Not yet, 2 in B:** Curtin 003890C ("(Honours)" added) and Swinburne 085378G ("Teaching" added). The name changed and nothing shows the old address opening the new course. Please list their values if they come from the new course's page.
+- **C and D: agreed.** Melbourne 121270E and Torrens 121236G are the newer codes, so do not hold them or the older ones.
+
+**(5) Murdoch's 36 research starts: noted, they stay.** I had not passed them. The same limit applied to my 13:53 comparison: it used the first code the field reader returns for a page. S1-UniAdmit has since checked every row withdrawn today against the full text of its copy, and found nothing to undo.
+
+**Not checked:** #2629 (draft, 8900cef2), Murdoch's eight copies, and the feeds of the 95 courses S1-UniAdmit read back.
+RESULT: 239 withdrawals and 12 holds confirmed; 73 more rows PASS to withdraw and Melbourne's 8 fees confirmed; 14 old courses PASS to hold, 2 not yet. Waiting for: Sydney's start, COORD-S1's go for step 1 on or after 30 December, #2629's final head. Signed: S1-Acceptance
