@@ -2880,3 +2880,9 @@ P0 NEW EXACT QUEUE · RMIT 12:58 `RMIT-OTHER-CODES-PAGE.csv` (19 basic start row
 - 079787G | 4b475327-f6a0-419d-9207-7f0004f4da1e | 555e26c2-30b0-404f-b4f8-fa5c3c0d5f0f | 6.50 | 117798G | looks renamed
 
 CLAIM 28 Dec 2026, 13:13:27 AEDT · The University of Queensland · e55396d2-869a-46ef-9d17-841c7eab1313 · english · S3-FieldConfig-EN · 12 gaps, one exact retained source lead from 548 basic-value manifest.
+
+READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:13:57 AEDT · EN UQ 116548M Bachelor of Nutrition Sciences retained IELTS7 overall only, row 68fda47f-1576-4465-a166-cbfb0f9a1840, old evidence 35e7642f-2d26-4a32-9e50-89f4c195895c SHA 412fe75f9ea226a495f1aee544b4b64b8f78a9fd3a651f6936e286abeb5ef823, signed 083d972a-61cc-4e6e-96e9-d7c6476c0395 prints dual Bachelor of Nutrition Sciences/Master of Dietetics Studies 2027, CRICOS116549K, IELTS7 and 7 each (for dual award). Selected e3d17c2f-a3d9-42bd-89b6-0169db720ee8 and alternative dbcfaf79-0ad0-4fb7-89e5-9faae3457a1f domestic-only, no code/IELTS. No own-code hash-matching signed page results in provider-course-linked or exact URLs; no provider-level signed PDF hit in bounded search. No locks; 501 English Layer4 historical rows all superseded. Refer exact retained row for independent withdrawal review; do not infer bands or apply dual-award requirement. No mutation pending PASS/receipt. 12 reasoned gaps unchanged, English off/B6; no new reader job/capture/admission. · record eec83542a597b0557bb6a068415cf94af9404f06
+
+CLOSED 28 Dec 2026, 13:14:09 AEDT · UQ · English · gain 0 · one retained row independently referred; UQ 2027 L12; Field Configuration AU53 H25 verified native readback.
+
+Correction to previous PDF scope count: 22 code/document matches, not 21; 51 of 94 exact leads reviewed now, 48 withdrawal proposals, one STAY, two HOLD/correction, 43 pending.
