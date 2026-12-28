@@ -629,3 +629,59 @@ REGISTER: Swinburne entry 2027 G6, course 2027 L6, Field Configuration AU53 G9 u
 BLOCKER · Swinburne · AE · 51 independently accepted wrong-source rows, current all active · S1-UniAdmit #2602 guarded exact receipt / retain 31 controls · no replay. B6/Gate C still not LIVE; no academic entry pointer. Handed to COORD-S1 28 Dec 2026, 13:57:20 AEDT · S3.
 
 Lesson: 28 Dec 2026, 13:57:41 AEDT · Swinburne academic entry · Wrong cited registration is not itself proof that a value is unavailable: search the target code in the other signed course and central guide/prospectus/PDF readings first, and correct source instead of withdrawing a supported value. For #6327 the hash-matched latest signed search found zero hits for ten own codes, including 61-artifact bounded subset (101 readings, two raw PDF text readings not absence proof); 51 independent PASS, keep 31 controls and verify exact guarded receipts. India/Nepal/global separate.
+
+### 28 Dec 2026, 14:01:07 AEDT · AE · Partial guarded execution readback
+
+28 Dec 2026, 14:00:44 AEDT · AE execution readback (S1-UniAdmit, not this lane): 45/51 exact #6327 IDs now inactive, audit 466591–466635, all 45 exact active→inactive and same evidence/actor. 6/51 092708B remain active (ba003130), no receipt observed yet; wait for S1-UniAdmit reason/remaining disposition; never replay. Current 396 active, broad 182 covered/214 gaps, strict 133 covered/263 gaps, named-country linked international/all 0. Actual count supersedes earlier forecast. 31 controls protected. No admit gain/B6 switch. #6343 merged.
+
+Exact matched audit mapping (course, row UUID, receipt):
+
+| Course | Exact row | Receipt |
+|---|---|---:|
+| 063370G | 7c5f65ac-55e9-4dc2-bfb3-e927f7203fe7 | 466607 |
+| 063370G | 9b496d80-d0b9-4880-b797-1843dab37cb9 | 466608 |
+| 063370G | b41b4dac-05b7-463f-bc52-7fdf0f4a69e4 | 466609 |
+| 063370G | eeefaae7-1699-4303-80ca-62775971fc5f | 466610 |
+| 088383G | 20c0ba99-227d-4d2d-a314-799d09ee59fc | 466591 |
+| 088383G | 290fe799-7cd0-4579-a958-7441a2705f81 | 466592 |
+| 088383G | 443d3bb8-6a3c-4cd4-8408-1d7e53fc3eeb | 466593 |
+| 088383G | ab82dc6a-aebf-4e9a-bef7-e82abd25413b | 466594 |
+| 088383G | ce3300c3-b180-4ca0-8da8-190e5ac58442 | 466595 |
+| 088387D | 34234bfb-07fc-4058-8851-ce1badc82844 | 466618 |
+| 088387D | 4e100ad7-4947-44c9-8d4a-f068926e9791 | 466619 |
+| 088387D | 4e7d7f95-0ffe-4206-a1ab-3d5d07129896 | 466620 |
+| 088387D | 4fb7fa0b-430d-4405-a957-0b3d1446a0c9 | 466621 |
+| 088387D | 87e4c022-e3e5-4ac5-b0b3-74d54a6f6ac6 | 466622 |
+| 088387D | a198a153-3f22-46f6-9a6c-5799133109da | 466623 |
+| 088387D | a5076666-ed10-49a3-bb67-a065c2542c30 | 466624 |
+| 088387D | ca6ec216-6bb0-45c9-b01b-439f89cff56c | 466625 |
+| 088387D | cad8367a-a924-4453-85a4-dfbba4bc67fa | 466626 |
+| 088387D | e3d42044-9575-4da8-b677-8fe99a68c07c | 466627 |
+| 088387D | fee9217c-8ce2-486f-8561-21c4384efd28 | 466628 |
+| 088397B | 0722a882-93ec-4e48-8022-a0415ba2248e | 466629 |
+| 088397B | 399d1a11-9e5a-4e6a-8eec-41e74697e3cc | 466630 |
+| 088397B | a27c39a3-5368-4ab5-96ba-fbeeef60db82 | 466631 |
+| 088397B | d733487b-98d9-4ef4-8006-97a50d06fc8a | 466632 |
+| 088398A | 0879675a-d4fa-4b39-8eed-93807385fcef | 466633 |
+| 088398A | 6e8b6134-d4f5-4a88-b5ad-704fe37f7436 | 466634 |
+| 088398A | dd88fc74-2b67-494e-9e00-22247e803974 | 466635 |
+| 088404G | 141fbd93-a9cc-459d-8737-c69dc6467dce | 466611 |
+| 088404G | 786320d8-2f11-40a6-bba1-f1ddd3503a04 | 466612 |
+| 088404G | ccc715a5-4d7e-4714-aacb-65563ea732a6 | 466613 |
+| 088404G | ef08a555-b28b-46a8-b0f4-c576d7d1bcd3 | 466614 |
+| 088404G | ff369e88-20c5-434c-9298-0c8142ef6ddf | 466615 |
+| 088408D | 1ff6eaa6-b415-4c23-ba7e-25cf7577474b | 466596 |
+| 088408D | 41a8852d-85ba-4150-9589-dabef1f53858 | 466597 |
+| 088408D | 46542d6f-aa72-4d4c-8ebc-c01d52dc6476 | 466598 |
+| 088408D | c9209d48-0e6b-4995-b7b2-a7a7958e7f94 | 466599 |
+| 088408D | f6d21b9b-f574-4a1a-a0e7-db7caf80f516 | 466600 |
+| 092697M | 05e0d4fd-3a98-4960-89f9-59d37dace7b4 | 466601 |
+| 092697M | 4963c45e-ece8-449b-b353-b993d6b1ca20 | 466602 |
+| 092697M | 7ada5260-f435-4f5d-8208-69503138b8cd | 466603 |
+| 092697M | 91ebc830-a0d4-4a5c-91a8-9fa6ac97101a | 466604 |
+| 092697M | c4bc5a4f-5667-4771-a37b-262efcc3a82f | 466605 |
+| 092697M | cb7b5f61-c571-45ca-a42f-1d5f3dc92fe1 | 466606 |
+| 092705E | 4c96915a-ad10-4706-9dd1-865ab73324cf | 466616 |
+| 092705E | ce1f662f-73af-42fe-a3ca-a33370c021fd | 466617 |
+
+092708B's six exact IDs listed in #6327 still active at recheck; no receipt. S1-UniAdmit must explain or complete its governed route; do not invoke it here. Three register notes appended and exact readback confirmed (same formatting and neighbouring cells), no visual rendering. 31 controls protected. COORD-S1 receipt readback posted; pending closure before Monash.
