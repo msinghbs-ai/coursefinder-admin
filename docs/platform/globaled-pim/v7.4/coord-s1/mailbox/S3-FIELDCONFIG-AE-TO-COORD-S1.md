@@ -3267,3 +3267,5 @@ RESTART LINE: Murdoch University | academic entry India/Nepal/Global | no draft 
 
 29 Dec 2026, 06:14:12 AEDT · CLOSED WITH BLOCKERS · ACU 030992c3 academic entry, 149 active /57 broad /60 strict, 180/180 exact scope reasons and 447/447 all scope keys; 9/9 selected own singleton source reads 1db007ac; 11 unselected shared source copies not used; 8 no selected. P0 AE-91 remains live: 2c9f11d2/51e9691e wrongly label NEB 70%/65%, 00452205 Foundation incomplete alternatives. 073628D own current signed Year11 clause and central diploma/TPP Grade XII need governed course override + scope review. COORD/S1-Build exact correction, S1-Acceptance consumer review. Evidence dfb49650; university 956e9ed7; lesson f03ebdf1; sheet A895:L927/G42 native verified. No capture or canonical write; 0 admission gain.
 RESTART LINE: ACU | academic entry India/Nepal/Global | no draft | 1db007ac-1c3c-403f-89d9-09e35b3debab | B6 #2632 + AE-91 governed Nepal correction | Charles Darwin University next (54 broad)
+
+STARTED 29 Dec 2026, 06:53:42 AEDT · restart · academic entry only; verify fresh COORD orders, live coverage and resume prior checkpoint.
