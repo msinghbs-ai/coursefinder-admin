@@ -121,3 +121,6 @@ FIELD-PICTURE shows 41 stored-bound unextracted fee/intake, 40 links admitted +1
 
 
 No canonical mutations or spend; existing independent qualification boundary maintained.
+
+### 29 Dec 2026, 08:05:26 AEDT · AE · current AUCD scope delta
+41 active / 41 broad and strict academic-entry gaps; zero native retained active international/all or provider matrix rows, no active AE rule or module. All 41 selected evidence IDs have signed page_text results; none new in bounded delta window; existing 123 exact India/Nepal/global gap scopes verified. Prior 52 signed source observations, CEP individual equivalence instead of national cutoff, 112550E wrong award heading versus own regulation, 114817M bound source/null link, 071256K teach-out and 107374C/107377M/107378K no accepting site remain reasoned; no generic minima or inferred lifecycle change. B6 typed course-bound award/alternative and applicability, saved case and writer gate remain; canary PASS prior (not a canary hold). No new test/capture/draft/activation/admission. Sheet AUCD entry 2027 A166:L168 and AU53 G52 native readback exact values/formats, adjacent F/H and previous row preserved; not visually rendered. Gain 0. Next ECU.
