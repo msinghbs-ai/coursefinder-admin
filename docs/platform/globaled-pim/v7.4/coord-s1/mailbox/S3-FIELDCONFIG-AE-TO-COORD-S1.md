@@ -3239,3 +3239,5 @@ NEXT: CQU held C6/B6 & closure decision; CSU academic entry once released, then 
 RESTART LINE: Central Queensland University | academic_entry (India/Nepal/global) | existing C6 75/76 unchanged, no AE mapping | e9906632 6/6 signed, all own/intl, typed null | B6 #2632 not LIVE, draft-aware proof/companion binding, Nepal Diploma 2.4/4 scope, Layer4/registry | recheck live gates & COORD closure; next CSU IN/NP when CQU released, then Murdoch
 LESSON: Use effective provider-country rule resolution, not global alone; preserve nested entry heading/complete clause and separate applicant-country scope.
 Finished: 29 Dec 2026, 03:59:19 AEDT
+
+STARTED 29 Dec 2026, 04:55:14 AEDT · restart · read latest mandates, restart and live academic entry gates; recheck held university and proceed in lane order, India/Nepal/global separate.
