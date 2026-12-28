@@ -715,3 +715,9 @@ Exact active retained row/score and original evidence:
 111198B | b69a9f28-6f01-4349-8d6e-5c8bd1f05700 | 6fdc61ac-2787-4ac3-9fd6-66fc405386e1 | IELTS 5.50 {}
 ```
 All original signed page-text results hash match and nontruncated. Bounded search counts do not prove universal absence. No typed English route, no source credit or canonical change.
+
+
+
+### EN lifecycle readback
+28 Dec 2026, 15:08:56 AEDT · EN lifecycle reconciliation: 127/153; 26 gaps → 127/145; 18 gaps. 8 S1-UniAdmit approved holds 14:58/14:55 (old course suspended, not archived): 016157C→117759C (466678), 115141J→117759C (466679), 115142H→117759C (466680), 097605B→117757E (466681), 019840D→117765E (466682), 086031D→117765E (466683), 104730A→117712G (466684), 086102E→111082C (466685). All replacements active/scored; no EN fill or mutation. Existing reason ledger preserved, old suspended excluded from active measure. B6 held.
+[Exact receipts](../coord-s1/2026-12-28/EN-RECEIPT-RECONCILIATION-1405.md), 3a08efd208dfa1085564e31eb0f09259d4f3684f. No independent feed re-test.
