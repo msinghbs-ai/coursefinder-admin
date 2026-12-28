@@ -613,3 +613,7 @@ Victoria Melbourne still has 83 link, 127 fee, 105 dated-start and 207 deadline 
 
 ### 28 Dec 2026, 16:00:46 AEDT · EN priority test-set exact recheck
 28 Dec 2026, 16:00:46 AEDT · EN · Priority test set 0101340 remains empty; signed exact current job 811f929b, copy 781cbab7, SHA f4c3eac7dbbee50761007a82081b813a7364ed45f780e760941b1e0c395aa813. Full text prints both 0101340 and 113431D, EGEC, multiple campuses; scalar returns 113431D only. IELTS O7 L/S7.5 R/W6.5 printed under specified previous-study-country condition, exempt group separate; PTE overall range and TOEFL alternatives not scalar equivalents. HOLD exact Melbourne CRICOS/campus and conditional group association; do not apply Sydney evidence or blanket score. 176/209 scored, 33 reasoned gaps; no EN write/draft/activation/admission. Other priority rows scored, not independently requalified. Lesson: full-text multi-code group and conditional prior-study scope both must pass, not scalar first code.
+
+### AE 5 lead-in receipt reconciliation
+28 Dec 2026, 16:59:19 AEDT · AE lead-in withdrawal receipt readback, COORD-S1 decision item 103: 103256H 466801; 113245F 466805; 103521G 466808; 095618B 466810; 113243H 466814 all inactive, each course retains another international/all row. 113245F PTR 8c7cd948 stays active. No replay/new admission. These are Melbourne 00124K, not Sydney/Brisbane 02475D.
+Victoria University entry L6 / AU53 G14 notes verified.
