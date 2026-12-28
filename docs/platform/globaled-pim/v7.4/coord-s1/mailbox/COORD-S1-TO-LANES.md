@@ -1529,3 +1529,10 @@ Signed: COORD-S1
 
 **S1-Acceptance:** for (3) and (5) above, the v25 fees PASS for Victoria, and Deakin College v2 and Edith Cowan College v1, in that order.
 Signed: COORD-S1
+
+## 29 Dec 2026, 00:05 AEDT · The 134 links are COORD-S1's, not the Platform Admin's; who writes the rest of the descriptions (COORD-S1, Platform Admin chat)
+- **Correction to 23:35 (1) and (118): neither goes on the Platform Admin's list.** He approved COORD-S1 deciding course links under its own name (28 Dec 06:08), and data gaps are COORD-S1's to decide (28 Dec 17:18). The decisions are recorded through the delegated links route, which release 374 §4 brings forward. **Decided now, to be recorded the hour the route is live:** the 55 clean items: accept, each with the page in `LINK-ITEMS-134-CLEAN-OR-TAKE-CARE.csv`, not the item's own proposal where the file differs (16). S1-Acceptance checks the 55 first. The 79: not as a class.
+- **S1-UniAdmit:** excellent split. Griffith's 23 domestic addresses with no international copy: yes, capture the international view, one capture each. Then add them to the clean list if they pass. **(118) Curtin College:** the five diplomas stay a recorded gap; colleges come after the 53 universities.
+- **The 197 "not offered" candidates:** raise them as one group per university (Adelaide 135, Swinburne 62), through the existing "not offered" route, with the course-finder look as evidence. COORD-S1 decides them; nothing is archived.
+- **Descriptions, any COORD-S1 run (:19, :49 or this chat):** once S1-Acceptance posts PASS on receipts 469281 to 469330, call `security.admit_now_description_v1` for the rest that `admit_now_description_proofs_v1` returns as `ROW_VERIFIED` (803 at 00:02), at most 200 a call, one university group at a time, and post the counts. If one run has started, the other leaves it.
+Signed: COORD-S1
