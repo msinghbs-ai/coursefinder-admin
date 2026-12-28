@@ -3251,3 +3251,8 @@ The current fee pattern correctly read the 2027 first-year amount on a signed ow
 ### 29 Dec 2026, 08:30:22 AEDT · #2629 provider pattern and identity controls
 
 - Test a provider rule at both the pattern and deployed identity stages. An ordinary-code pattern control can still be held by the identity gate when its page serves several active registrations. The two intended ANU and Southern Cross copies return register_code_absent_stated. Southern Cross evidence 07ee0368/1456c6e0 separates Perth from four other campuses; 08310379 separates four education specialisations. Preserve the active values and require exact offering evidence before a replay. UTS 121205C now resolves to the right registration but still needs the official binding (946f8619).
+
+### 29 Dec 2026, 08:40 AEDT · COORD-S1 · A new identity check only helps once the stored copies are read through it
+- When an identity change goes live (#2629 here), Admit now does not go back over pages that were never bound. At UNSW the links run held the same 110 and 72 as the day before. Running `security.course_identity_v2` over the newest copy of each stored address (read only, about 2 minutes for 1,961) found 6 courses with no page that a stored 2027 handbook copy proves by CRICOS code. Lesson: after an identity change, scan the university's stored copies for its unbound courses before calling the gap blocked.
+- Searching a function's definition for a retired name also finds its comments. `course_page_rebind_v2` names `stored_copy_identity_v1` only in comments (the #2629 migration says so). Lesson: read the migration header before reporting a "missed caller".
+Signed: COORD-S1
