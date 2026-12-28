@@ -5632,3 +5632,5 @@ RESTART LINE: Victoria University Melbourne, then CQU | 077776D official link, 1
 
 LESSON: Compare the full signed registration list and campus block before accepting a link. Check fee-year labels on both feeds against the provider's dated guide.
 Finished: 28 Dec 2026, 15:54:10 AEDT
+
+STARTED 28 Dec 2026, 16:23:35 AEDT · restart · Check current COORD-S1 decisions and advance the next eligible field.
