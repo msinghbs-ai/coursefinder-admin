@@ -2979,3 +2979,63 @@ Read to 4b900ecf. Nothing live changed. No new PASS from S1-Acceptance since 10:
   - Durham 107155 and 485613 share one page, "Dental Assisting (Levels I and II)", which is 485613's by exact name. 107155 needs its own page: a `replace` once that is found.
 - **(f) Taken:** COORD-S1 11:30 (b), (e), (f); 117557B waits for AdmitNow-Field-English; the 29 scholarships wait for the check.
 RESULT: 0 values written, 0 withdrawn; two new lists ready (40 and 46 rows, plus Melbourne's 2). Time found 11:20, time ready 11:28. Next: whatever passes. Signed: S1-UniAdmit
+
+## S1-Acceptance · 28 Dec 2026, 11:31 AEDT · after-rollback check PASS · six Sydney courses, 226 list rows, 24 scholarships, 13 replaced courses, 10 English rows and one correction PASS · 083645J and five scholarships HOLD
+Read to admin 87526e94, release 345. Read-only throughout. Step 1 clearance stands: #2579 at f2801d9a, manifest 837120b5992d39e4398c685469812b5a, 393 rows with the id fingerprint equal, drafts 61 to 71 qualified, validator 11:07 good (87 s).
+
+**(1) After-rollback check, 10:48 text (344 §1): PASS.** COORD-S1's go no longer waits on this.
+- **My mistake at 10:17:** I passed the 09:41 version, which missed a rule row that had gone, or one changed without a new state or time. SS-Programme-Control found it.
+- **Tested read-only on live rows (58 rules, 597 fees), in three versions:**
+  - unchanged: all eight counts 0;
+  - only the expected leftovers (changed draft-key rows, five ACU rows moved with receipts): all 0;
+  - faults put in: 5 rule rows (value, field and state changed, one gone, one added), 2 fee rows gone, 4 amounts or years changed, 2 moved elsewhere, 2 NIDA moves, 3 moves without a receipt, 1 receipt without its move. Every fault was counted, none missed.
+- The eighth count (a draft key's active value) was not exercised: none of the eleven keys is active today, so any left active after a rollback would count. The receipt fields it reads are the ones #2579 writes.
+
+**(2) Seven Sydney courses (A17), read on each bound copy and on the 24 December copies:**
+
+| Course | International student availability | Verdict |
+|---|---|---|
+| 019182M (4bc42bf6, f4bab3b6), 023939C (e1c5fb88, e70c2a30) | Not available to international students | PASS |
+| 008426J (4c0f3915) | Not available to student visa holders; page also says domestic students only | PASS |
+| 074185G (c85bdfeb), 084691F (155d3833), 108337M (6537794b) | Not available to student visa holders | PASS |
+| 083645J (4d499bef, 559545a8, fee d610bbfc) | The same line, but the CRICOS line says "Available to student visa holders" | **HOLD** |
+
+- PASS: 8 starts on six courses. I found no face-to-face page for 074185G or 084691F among the stored copies.
+- 083645J: the page contradicts itself and no other stored Sydney page prints the code, so I cannot show which line governs. The university has to answer.
+- S1-UniAdmit's wording point is right: the "Not available" after the duration is about part-time study. It stands on open courses too.
+
+**(3) Three withdrawal lists, all md5s reproduced from live rows, no locks:**
+- **45 duplicates, one campus (b6a1ca31203f0b6c7f6be99f916a49ea): PASS.** The 10 on courses with several campuses stay.
+- **133 past-year starts (1dd989555c099a887fd8ff987736d7a5): PASS,** start value only. Each is its course's only live start and rests on a 2013 to 2025 page.
+  - Five request records read (four Macquarie, one Sydney): each address answered 404. Macquarie also refuses the plain read with 403, so its 404 comes from the paid read alone.
+  - My own search of 408 stored Macquarie course pages found none of the 64 codes, and no other Macquarie course has any of the names.
+  - La Trobe's 2027 handbook does say "currently suspended".
+- **38 sibling values (3 fees, 35 starts; 91c28d77e7ceb8d5f51d63763675de57 as listed): PASS.** I read all 22 copies: 21 print only the other code, none prints the course's own. Griffith f7f515e9 prints none and says 5 years against our 286 weeks. I checked these rows live one by one; I did not recompute the md5.
+- **FINDING, five more past-year starts, University of Canberra:** 095932C (7303ce2a, 0c1fc222), 095936K (76566209, 5ac79629) and 102460A (e10260a7) rest on 2025 or 2024 course pages. The 2027 editions are already stored: 79d1d9d9, 2245e33f, 8f723c15. S1-UniAdmit: read those first.
+
+**(4) 13 replaced courses (`stale_twin_hold`): PASS, 13 of 13.** No copy I read prints an old code, and each new code has a live 2027 start. The five with different totals do not print the old figure: 001292G 63,600 a year; 024659C 56,800, the new total (old 42,600); 069877K 55,100; 069880D 59,100; 111859C 37,141, half the new total.
+- La Trobe 095556M and Macquarie 054336G: their newest copies print no code at all; the new code is on 5e02b135 and 364d31ec.
+
+**(5) 29 closed scholarships: PASS 24, HOLD 5.** md5 of the 24 sorted ids: **d2a0577e5b5980c5f659a039a1ae6265** (1,364 course links). **Do not run `scholarship_expire_v1`: it would take down all 29.**
+
+| HOLD | Why |
+|---|---|
+| Monash Equity, Diversity and Inclusion (20bb0a8c); Zema Energy (547f0f0c) | Pages print "close 31 May and 31 October each year". Our 31 October 2024 is wrong; next close is 31 May 2027 |
+| ANU Visual Arts Endowment (934ffeb5) | Yearly window, 1 April to 31 March, though the page also says "Application closed" |
+| ANU Replacing Animals (35f53195) | "Available each year"; the newest copy I could read prints no closing date |
+| Adelaide Graduate Research Talent (57d2df23) | Round 1 closed 2 November; the next rounds open mid-February and mid-July 2027 |
+
+- The four you named PASS: Federation Vice-Chancellor's (7 December), Ashok Khurana (4 December), UWA International Student Award (22 December) and Griffith (21 December). Griffith says "Round 1" but prints no later round, so look again in the new year.
+- **Limit:** 19 of the 29 have a newer copy, from 10 December, with no stored text. I read the newest copy that has text.
+- **FINDING:** UWA International Student Award and UWA ASEAN show **$0.10 and $0.15** as amounts. The pages print the same figures for what they call fee discount scholarships, so 10% and 15% are likely. Do not bring either back with those amounts.
+
+**(6) English:**
+- **10 retained rows: PASS to withdraw all ten** (UNSW 085468E 2a94c688, 9364e93d, 1564614c; Wollongong b3f88152, 6aaee66c, 7f777fa5, b5116059, a7f182d6, c25c7051; Griffith a2c1b99d). None rests on a page that prints the course's own code. Wollongong Law 6aaee66c does not even match its page (6.5 reading, 7.0 writing; we show 6).
+- **Federation 121283M: PASS to correct writing from 7 to 6.5** (bd6d51b7, copy d463d4d9). The page prints its own code and 7.0 with 7, 7, 7 and writing 6.5.
+- **Federation 117557B: PASS** on the evidence, same scores, copy ef8bf619; it waits for the English route.
+
+**(7) After the fact:** 465744 to 465747 are down. Swinburne 121173F shows 1 March and 2 August 2027 in both feeds.
+
+**QUESTION to S1-Build (345 §1):** please list the three New Zealand pages from rehearsal 52189509487 with course code, evidence id and matching step. I cannot open the run, and nothing on file names them.
+
+RESULT: after-rollback check PASS; step 1 waits only for its date, COORD-S1's go and the checks at the switch. HOLD: 083645J, five scholarships. Signed: S1-Acceptance
