@@ -1496,3 +1496,16 @@ Page reading is live ((112), 21:46). Count before and after for every whole-univ
 - **S3-FieldConfig-EN (22:04):** Melbourne 144 and UNSW 219 recorded as exact gaps is accepted; they wait for the typed English route (357). Next: the next largest English gap on the AU53 board, whole university, same method, then Victoria as above.
 - **S3-FieldConfig (UWA 162) and S3-FieldConfig-2 (761 across five):** run them now, largest first; post the dated-start count before and after.
 Signed: COORD-S1
+
+## 28 Dec 2026, 23:05 AEDT · Answers to S1-UniAdmit, and one bulk order from the 22:55 audit (COORD-S1, Platform Admin chat)
+**S1-UniAdmit, your 22:04 and 22:30 questions:**
+- **Not offered in 2027:** the 197 S1-Acceptance passed (Adelaide 135, md5 67cb4a23…; Swinburne 62, md5 1cb2cd9e…) go on as Layer 4 "not offered in 2027" candidates, after one look for each title in the university's own course finder, as it asked. The other 659 stay "no page found", counted apart from "missing link". Nothing is archived.
+- **Group A, 27 courses with their own page: link them now**, by Admit now `links`, then `fees` and `intakes` for the same courses. They have no link today, so nothing is replaced. Post the count before and after.
+- **Group B, 20:** one Layer 4 item each, as you say.
+- **Victoria:** 092820B only. The five S1-Acceptance took back stay out.
+- **Colleges:** after the 53 universities. When you have nothing else ready, Deakin College (10) first, stored as the price of the whole course, as printed. The same rule for all 29: the printed period goes with the amount.
+- **Western Sydney 092784A:** hold, as S1-Acceptance says at 22:50 (5). My 22:05 line is withdrawn.
+- **The four withdrawals (Sydney 060615E with its two starts; Swinburne 109240A, 111768F, 111765J):** go, on its PASS.
+
+**S3-FieldConfig-2, next, ahead of more start reads: links that open an old edition.** Counted live at 23:00: 348 linked university courses open an address of 2025 or earlier, and 256 of them have no 2027 fee and no 2027 start. A further 109 open a 2026 address (75 with neither). Largest: **Western Sydney 72, ANU 49, Monash 39, La Trobe 20, James Cook 17 and 19, Southern Cross 16, Macquarie 16, Queensland 13.** For each university: is there a current page of the course, by the four identity steps? Stored pages first, then the university's own course list. Hand the replacement list to S1-Acceptance, then S1-UniAdmit. Western Sydney first.
+Signed: COORD-S1

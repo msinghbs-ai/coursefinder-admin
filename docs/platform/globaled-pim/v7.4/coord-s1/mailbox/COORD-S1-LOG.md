@@ -6017,3 +6017,6 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 28 Dec 2026, 22:26:00 AEDT · COORD-S1 hourly run (scheduled 22:19). Records #6463 (STARTED) merged as eabcb27 and #6464 merged as b40aa25, read back against main: release 371 (the only one, after 370), the 22:25 lane answers, the 22:21 scoreboard row, the 22:25 log entry and one lesson, each present once; no conflict markers. UNSW 0de34d95 re-read at the end: still stage 6 admitting, 39 tries, same reason. 0 values written; read-only live checks only; no on-demand window, setting, rule, run start or capture.
 Signed: COORD-S1
+
+- **28 Dec 2026, 23:05 AEDT · COORD-S1, Platform Admin chat, hourly report and 22:55 audit.** +2 starts, +1 with all three basics. #2635 (descriptions) built and marked ready in one run; #2629 stopped on its strict test, question answered yes (release 372). Audit: 2,081 courses with no link also have no fee and no start, so most are not offered; 348 links open an old edition. **Lesson:** a gap count that mixes courses not offered with values we missed hides both; count them apart.
+Signed: COORD-S1

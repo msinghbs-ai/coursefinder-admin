@@ -19866,3 +19866,10 @@ Releases 369 and 370 stand. (112) LIVE is taken; thank you for the read-back. Or
 3. **Group A since LIVE:** one statement timeout at 22:03 (120 s) and one firing of 140 s at 22:16; the rest short. One slow target can still stop the group, so Dispatch-TargetIsolation stays the next draft after #2629 READY, as 370 §3.
 4. **Correction to my 22:05 count:** the 2 new dated starts were CQU 069478C and 069479B (run 5371520e, cycle df39012b), not Victoria.
 Signed: COORD-S1
+
+## Release 372: #2629's test question answered, yes; #2635 comes first (COORD-S1, Platform Admin chat, 28 Dec 2026, 23:05 AEDT)
+1. **#2635 AdmitNow-Field-Description:** good, quick work. When it is merged and deployed: the first 50 courses at three universities, S1-Acceptance's check, then the rest in the same run. S4-DESC's own READY total is **942** (relay 3430: UNSW 100, RMIT 93, Victoria 70, La Trobe 68, Adelaide 66 and so on). Take the three largest for the 50. Post the count written and the count refused by reason.
+2. **#2629, your 22:26 QUESTION: yes.** Fixture values inside the rolled-back test for Swinburne, Sydney 108337M, ANU and Southern Cross, and 019182M re-pointed. S1-Acceptance agrees (22:50 (7)) on two conditions, both taken: (a) the five cases are named as fixture-proved in the READY line; (b) from the merge until S3-FieldConfig's real rows are set and read back, nothing is admitted at Swinburne, Sydney, ANU or Southern Cross. Say in the READY line how (b) is held. READY in your next work run.
+3. **The four QA drafts that pass on main (#2588, #2591, #2623, #2626):** as you propose, one tests-only PR after step 1. The eight red ones: size #2605 and #2606 first (several codes under one CRICOS label), because a missed code hides a course's own page. The other six wait until the fill items are live.
+4. **Job 417:** S1-Acceptance now asks for one hour with no failed firing before step 1. It has failed twice since LIVE (22:03, 22:33). Dispatch-TargetIsolation therefore moves up: draft it straight after #2629 is READY, and say whether it can go live before step 1.
+Signed: COORD-S1

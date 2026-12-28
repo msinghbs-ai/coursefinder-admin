@@ -47,3 +47,5 @@ Signed: COORD-S1
 
 - **28 Dec 22:21 (COORD-S1 hourly run):** basics 5,188 (0 since 21:21), link 8,383 (0), 2027 fee 6,456 (0), dated 2027 start 6,403 (+2, CQU 069478C and 069479B; the 21:57 line said Victoria in error), English 9,873 (0), entry 5,511 (0), description 6,129 (0). Page reading is back, but the first university runs wrote nothing: Melbourne finished with 0 (181 fees held on overview copies; starts behind #2629), UNSW is read and held at admit. Ready and waiting on a writer: about 900 descriptions, Victoria's 10 fees, about 73 starts on #2629.
 Signed: COORD-S1
+
+- **28 Dec 22:56 (COORD-S1, Platform Admin chat):** basics 5,189 (+1), link 8,383 (0), 2027 fee 6,456 (0), dated 2027 start 6,405 (+2), English 9,873 (0), entry 5,511 (0), description 6,129 (0). At the larger universities, courses linked to a real course page: 4,505 of 6,587 (68%) have both a 2027 fee and start.
