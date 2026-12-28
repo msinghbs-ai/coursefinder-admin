@@ -3211,3 +3211,7 @@ The current fee pattern correctly read the 2027 first-year amount on a signed ow
 - 29 Dec 2026, 07:05 AEDT · COORD-S1 · **Check open COORD-S1 pull requests, not only main, before taking a release number.** This mailbox run wrote release 393 at 06:55 while the Platform Admin chat session was writing its own 393 (#6599, 07:01). Mine could not merge and was closed unmerged (#6595); its useful parts went out as 394 after reading 393. A number is taken when a COORD-S1 branch holds it, not when it reaches main.
 
 29 Dec 2026, 07:05:47 AEDT · AE UniSC: a new signed result on a selected mismatch may be an older multi-course 2025 fee list; 110 code occurrences cannot establish course entry, eligibility or 2027 title equivalence. Check retained source vs selected source independently; preserve raw country distinctions and avoid repeat identical reads.
+
+### 29 Dec 2026, 07:28:27 AEDT · ANU, Southern Cross and UTS · rule deployment and consumer read-back
+
+- A rule can change what the reader accepts before a governed action changes the published value. Verify the active rule, receipt and consumer results separately. ANU rule 911/470731 and Southern Cross rule 912/470732 are provider-scoped prerequisites for #2629. UTS 913/470733 refuses three info-pack URLs in D74 while both feeds still show them until the delegated clear. Evidence: 468ba261, fbc08205 and 4fa4bbb0; live setter and effective-value readbacks.
