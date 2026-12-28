@@ -5936,3 +5936,14 @@ LESSON: Verify fee edition and audience on the exact bound copy before changing 
 Finished: 29 Dec 2026, 01:28:07 AEDT
 
 STARTED 29 Dec 2026, 01:49:47 AEDT · restart · Follow live admission receipts and the latest COORD-S1 case.
+
+### 29 Dec 2026, 01:54:21 AEDT · S3-FieldConfig · Settled receipts and UNSW fee-source result
+- **Release 378 §5:** the existing UNSW, Victoria Sydney/Brisbane and Curtin child runs reached stage 10 at 01:24:00, 01:32:02 and 01:46:00 AEDT. Wrappers settled at 0, 1 and 40 receipts respectively. The job-417 statement timeout recurred at 01:03 for 120 seconds in the write-outcomes count; no verified Reconciler-RecheckSetBased LIVE at this check, so settlement cannot be attributed to it. No replay or re-drive. Curtin: 40 fills, 40 EVIDENCE_AMBIGUOUS holds, 46 out of scope, 0 failures. Victoria: 1 first fill from 26 reads, zero failures. UNSW: 431 reads, nine unchanged, 182 NO_INTAKE_ROW, zero writes. Three Curtin course samples and Victoria 092820B's A$19,500 semester history read back in Website v3 and Zoho v3.
+- **UNSW fees:** on v32, 14/14 same-hash in `7df5c4a2` / `1813e6d5` (12 new, two reused), zero new own-code amounts. Both positives are already-live fees for different registrations 110660D and 121398M. Guide cover 2027, amount column 2026. 110672M's current exact copy still awaits Layer 4 `cc656821`. The existing HDR 39 matches remain fee-blank. One line: f35ccc7d stores indicative faculty-and-load totals at 96/192 UOC, with no row-level registration and no whole-course schedule registration on that source. Keep all 39 for independent applicability and a permitted writer. [Exact UNSW record](../../universities/22657140-unsw.md).
+- Both mandatory reports ran, 28 reader exceptions and all 53 coverage rows. UNSW 2027 A1239:L1239, Curtin A626:L626, Victoria Sydney/Brisbane A115:L115 and AU53 I:J rows 8, 16, 46 updated. Zero new admissions or captures. #2629 registered key still absent on the live read. Deakin College basis stays held as COORD-S1 directed.
+
+RESULT: Curtin 40 receipts, Victoria 1, UNSW 0, all existing requests settled. UNSW fee job 7df5c4a2 and reuse 1813e6d5 delivered no new own-course candidate. Posted to COORD-S1.
+NEXT: UNSW 110672M existing review, HDR applicability route, and ANU/SCU rules once #2629 is live.
+RESTART LINE: UNSW Sydney | 2027 fees, 329 gaps | fees v32 active | 03aacb4c, 7df5c4a2, 1813e6d5 | 110672M Layer 4 cc656821 and HDR 39 typed schedule route | verify the existing link decision before a scoped fee write; set ANU/SCU absence rules only on #2629 LIVE
+LESSON: Verify the fee column’s own year and the printed CRICOS before using the amount, and separate controller receipt settlement from writes already counted.
+Finished: 29 Dec 2026, 01:54:21 AEDT
