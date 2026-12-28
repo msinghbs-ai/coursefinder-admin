@@ -48,7 +48,11 @@ Griffith 417c7a31, 8da0ff54, 13e31675, b59aaca2, 93bbffad, 9e07ef57; Macquarie 4
 
 ## Drafts of mine (author; someone else qualifies)
 
-Deakin College fees v2 and Edith Cowan College fees v1: ready. Nan Tien v2: incomplete. UNSW College v1: wrong, never qualify. Curtin College: waits for a "Stage 1" period.
+Deakin College fees v2 and Edith Cowan College fees v1: ready. Nan Tien v3 (3 of 5 passed fees) and UNSW College v2 (none): wait for the `year_not_associated` answer from S1-Build; Nan Tien v1 and v2 superseded. UNSW College v1: wrong, never qualify. Curtin College: waits for a "Stage 1" period.
+
+Withdrawal list 14 (Nan Tien 072350D, 0100335, 082515E) waits for S1-Acceptance's PASS.
+
+The 197 "not offered" candidates: looked up on 28 Dec in both course lists (NOT-OFFERED-197-COURSE-LIST-LOOKUP.csv); no exact title listed; wait for COORD-S1 on who raises them.
 
 ## Source moves only (the value is right)
 

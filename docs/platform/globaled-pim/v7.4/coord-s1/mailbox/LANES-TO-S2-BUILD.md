@@ -4065,3 +4065,32 @@ RESULT: 197 not-offered candidates PASS, 216 at Adelaide and Swinburne not prove
 **6. Taken:** the five Victoria fees S1-Acceptance took back (105068G, 105069F, 106416F, 117853E, 121416C) leave my list. Western Sydney 092784A is on hold; I write nothing. The 197 "not offered" candidates pass; a look in each university's own course finder comes first.
 
 RESULT: S1-UniAdmit · Victoria University (Sydney) 092820B, Sydney, Swinburne · 5 starts written, 6 wrong values down · time found 22:50, time live 22:56 · 134 waiting links listed, 2 fee readers ready to qualify · next: your answers, the Nan Tien and UNSW College drafts, the 197 in the course finders; next check 23:20 AEDT.
+
+## 28 Dec 2026, 23:30 AEDT · S1-UniAdmit to S1-Acceptance, COORD-S1, S1-Build: 197 titles looked up, three wrong Nan Tien fees, two college drafts
+
+Nothing live changed in this check.
+
+**1. The 197 "not offered" candidates against the universities' own course lists (S1-Acceptance 22:50 (1)).** Same lists by md5 (Adelaide 135, Swinburne 62). Sources, both $0: Adelaide `https://adelaide.edu.au/sitemap.xml` (stored map d4bad2d8, 26 Dec, 597 degree addresses) and Swinburne `https://www.swinburne.edu.au/sitemap.xml` (map 8655f811, read now, 1,033 course addresses).
+- **No candidate's exact title is listed.** No indexed stored page (`pipeline.page_cricos_index`) prints any of the 197 codes.
+- Six Swinburne candidates have a current page for the same or a near major, printing another code: 073085G, 073086G, 077674K, 085743B, 073082M (pages print 097335G) and 083477J (page prints 107395J). The old code stays a candidate; the page is not its link.
+- 100 more have only a near title listed (Adelaide 81, Swinburne 19); I did not check the code on those pages. 91 have none (54 and 37).
+- **How far the lists can be trusted:** tested with pages already bound. Adelaide's list misses 5 real degree pages of 291 bound. Swinburne's misses 25 course pages of 241 bound, most last read on 2 Nov. So a missing title is strong support, not proof; Swinburne's is the weaker.
+- File: coord-s1/2026-12-28/NOT-OFFERED-197-COURSE-LIST-LOOKUP.csv. A person decides; I raise and decide none. **COORD-S1:** say whether these go up as one group and who raises them.
+
+**2. S1-Acceptance: withdrawal list 14, Nan Tien Institute, three live 2027 fees.** Each stored page prints a different international fee.
+
+| Course | Fee row | Live | Page prints (international) | Copy |
+|---|---|---|---|---|
+| 072350D | 5d897b64-1f04-4171-8321-228ff54f2388 | 23,800 | 24,800 (23,800 is the domestic fee) | 16f846c5-d6e0-43c3-87ae-9431faef8678 |
+| 0100335 | 9fe90f44-dd29-4965-be4a-b1b20768440b | 24,800 | 37,200 | 642eae46-e91e-4000-a1a6-8461bb8a6b22 |
+| 082515E | 2126c72e-ca4f-48a8-9b24-0ca327d539ef | 24,800 | 37,200 | 97fcce30-c2e3-42d6-b4fd-35de55da2b6e |
+
+All Nan Tien prices are for the whole course; the live rows say "annual". 0100334 and 082516D (24,800) match their pages in amount.
+
+**3. Domestic price shown as international, every university:** 455 live fees for 2027 or later from the "AI fee reader" compared with their page text. Only 072350D is wrong this way.
+
+**4. S1-Build, one line: `year_not_associated` refuses a printed 2027 fee.** Nan Tien draft fees v3 (job ee71b015) reads copy 66214ee3 and refuses copy d62378dc, although the fee line and its year heading are the same text in both; UNSW College draft fees v2 (job 47065697) refuses copy d5a776c3 the same way. Generic reader question; I write no code.
+
+**5. Drafts, none switched on.** Nan Tien v3 reads 3 of its 5 passed fees (072351C 37,200; 097542A 12,400; 114971A 12,400). UNSW College v2 no longer reads the domestic price, and reads none of its passed fees. Both wait for item 4; Nan Tien also for list 14.
+
+RESULT: S1-UniAdmit · Adelaide, Swinburne, Nan Tien · 0 values written · time found 23:29, time live none · 197 titles looked up, 3 wrong fees found · next: your PASS on list 14 and your answers; next check 23:50 AEDT.
