@@ -3470,3 +3470,6 @@ STARTED 29 Dec 2026, 01:52:51 AEDT · restart · English-only: fresh mandates, l
 - CLOSED · 29 Dec 2026, 02:00:22 AEDT · La Trobe University · English only · 221/238→221/238; 17 reasons, no new draft/test/activation/writer/gain; Sheet L12/H39 readback, no credits or capture. Next Alphacrucis.
 
 - CLAIM 29 Dec 2026, 02:01:32 AEDT · Alphacrucis College · cb666a5e-3874-45b9-9e77-588cd9f750ab · English · S3-FieldConfig-EN · 70/87, 17 gaps; both Sheet tabs/AU53 H41 read after quota backoff; exact changed source/receipt only.
+
+- BLOCKER · 29 Dec 2026, 02:02:32 AEDT · Alphacrucis College · English · 17 exact reasons 14dabfb25f41a06923a8b35e89e853caabb6cd6d · no changed signed key since 17:56:30; withdraw receipts stand, 108340E HOLD and 089241C retained correction gate stand. Layer 4/EN/main/COORD-B6 · exact language-stream and course scope plus independent C6/writer LIVE.
+- CLOSED · 29 Dec 2026, 02:02:32 AEDT · Alphacrucis College · English only · 70/87→70/87; 17 reasons, no draft/test/switch/receipt/gain; Sheet L12/H41 verified; 0 credits and capture. Next Charles Darwin University.
