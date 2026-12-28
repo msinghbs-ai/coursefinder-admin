@@ -169,3 +169,19 @@ S1-Acceptance PASS 14:58 (4), COORD 14:55 hourly approval per event. S1-UniAdmit
 | 466685 | 086102E | suspended | 0 | 111082C | active | 1 |
 | 466686 | 0100518 | suspended | 0 | 117518J | active | 1 |
 | 466687 | 003428C | suspended | 0 | 115630C | active | 1 |
+
+## 28 Dec 2026, 15:59:54 AEDT · English governed 11-row receipt delta (COORD 15:15 §3)
+S1-Acceptance 14:58 (2) PASS, COORD 15:15 §3, S1-UniAdmit 15:25 reports actual 15:21 withdrawal. Read-only exact canonical join verifies 11/11 status withdrawn, zero scored active English for each. 10 are active courses with new reasoned blanks; Curtin 029345C already suspended (466675), no extra active gap. No new course suspension receipt after 466687. 11,142 active, 9,896 scored, 1,246 gaps, from 11,142/9,906/1,236. S1-UniAdmit reports both consumer payloads confirmed; not independently retested by EN. No write or replay.
+| Receipt | CRICOS | Row | Evidence | Course state | Row state | Active scores |
+|---|---|---|---|---|---|---:|
+| 466761 | 115975M | eb17bb37-202d-4684-9c77-aadfecc6452d | 9b1b34bf-fbea-4cf9-be24-82b20c9e3fc4 | active | withdrawn | 0 |
+| 466762 | 115999C | 3559f597-fe80-4e05-89a3-348db5c7dae4 | 9b1b34bf-fbea-4cf9-be24-82b20c9e3fc4 | active | withdrawn | 0 |
+| 466763 | 088387D | 75713358-02f7-4a20-831b-9a32512a0b95 | 00fa4684-3723-4373-b706-a29555af8a96 | active | withdrawn | 0 |
+| 466764 | 118323A | eca16153-f1e1-42ea-9bd2-d55068110c0d | 244e5f00-653a-4875-838d-fefe156ef82b | active | withdrawn | 0 |
+| 466765 | 115977J | 5ede1778-9073-4116-8a0d-2edde2bf092a | 9b1b34bf-fbea-4cf9-be24-82b20c9e3fc4 | active | withdrawn | 0 |
+| 466766 | 092759B | 7eb6d56a-66ca-4c69-902b-00806456afa5 | 8aaa752c-356b-419e-b408-9c2fd17af06e | active | withdrawn | 0 |
+| 466767 | 096304A | 9efe64d9-7d07-41ce-b8f2-b60733161043 | dc7e409b-dca9-4275-8c04-0fea424e0364 | active | withdrawn | 0 |
+| 466768 | 098138E | 5578d65b-f1cd-4a76-a9bc-6f3463f0065a | 48bfb258-1d6c-4399-a0af-0878211c4f7a | active | withdrawn | 0 |
+| 466769 | 029345C | df998309-9567-48b1-a28a-32fcb32cb671 | 877a6aa7-8f70-4fea-9832-8123cb8c2c62 | suspended | withdrawn | 0 |
+| 466770 | 003890C | b9d2054c-c571-40c0-b0ec-7e49bcfae66d | a56900f3-3174-4f95-9365-ddf8e3432c96 | active | withdrawn | 0 |
+| 466771 | 103853J | c3ff3f0e-46c9-43bd-a439-1bd48664e850 | 71fb6071-dba5-4af0-b077-ae222cb684b9 | active | withdrawn | 0 |
