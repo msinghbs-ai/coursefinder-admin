@@ -6507,3 +6507,14 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 09:53:39 AEDT · COORD-S1 mailbox run (scheduled 09:49; its entry is headed 09:55, the planned time; the records merged before it). Records #6648 merged as 89658201 at 09:53:14 (branch deleted by the workflow), read back against main: release 402 (the only one, after 401; no 403), the 09:55 lane line, the 09:55 log entry and one lesson, each present once; no conflict markers. 0 values written; GitHub reads only; no on-demand window, setting, rule, run start or capture. S1-Build alive (09:48). Needs Platform Admin: new (133); (132) updated.
 Signed: COORD-S1
+
+## 29 Dec 2026, 10:05 AEDT · Hourly run (scheduled 09:55, Platform Admin chat)
+- **Scoreboard (53 Australian universities, 11,128 courses, 09:56):** basics 5,204 (+1), link 8,383, 2027 fee 6,453, dated 2027 start 6,381 (+1), English 9,873, entry 5,511, description 6,876.
+- **Promises:** college start dates, drafted for 14 colleges (120 courses, 604 starts), waiting for S1-Acceptance's samples; the Melbourne check gave one start (020358D); both fee fixes drafted (#2641, #2642); Bond's 163 not proved yet (402 §1); S4-DESC has not answered relay 3443.
+- **Largest group worked:** missing starts. Notre Dame has none dated. Cause: no 2027 calendar recorded, and the gate refuses on unrelated years printed on the page (release 403). The calendar was tried rolled back only and not recorded, because it would also date courses with their own school calendars.
+- **Checked and not a gain:** 168 Adelaide courses with "no stored reading" are old decisions; those courses already hold 2027 starts from the newer pages.
+- **Live writes:** 0. One reader job on stored copies (9aba5cae, 154 pages). No setting, rule, capture or run start.
+- **Settings only the Platform Admin can save, once ready:** add the college types to "D74 page proofs: provider types read" after S1-Acceptance passes the samples and the colleges are active.
+- **Next (10:55, look-ahead):** Western Australia's handbook links; unread bound pages at Sydney, UNSW, Torrens and Adelaide; Admit now on the 18 recovered proofs once S1-Build lists the jobs.
+- **Lesson:** try a recorded calendar together with the writer's gate before ordering it. The planner alone said 78 starts; the gate allowed 2.
+Signed: COORD-S1

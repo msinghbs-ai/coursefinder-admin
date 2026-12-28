@@ -521,3 +521,7 @@ Signed: COORD-S1
 
 ### 29 Dec 2026, 07:56 AEDT · Item 2, engine names approved by COORD-S1
 - **Validator-OnDemandReceipts** and **Trace-OnDemandWrites** (release 397 §1 and §2). General engine changes; no frozen API, no deletion, no cron change.
+
+### 29 Dec 2026, 10:05 AEDT · Item 2, engine name approved by COORD-S1
+- **IntakeGate-YearBesideStartWords** (release 403 §1). The intake gate stops refusing a start because of an unrelated year elsewhere on the page. It proves nothing new; a different year beside the start wording still refuses. No frozen API, no deletion, no cron change. S1-Acceptance tests it before it merges.
+Signed: COORD-S1

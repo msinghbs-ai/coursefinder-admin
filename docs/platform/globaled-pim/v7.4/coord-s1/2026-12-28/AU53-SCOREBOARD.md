@@ -69,3 +69,5 @@ Signed: COORD-S1
 - **29 Dec 08:15 (COORD-S1, Platform Admin chat):** basics 5,203 (0), link 8,383 (0), 2027 fee 6,453 (0), dated 2027 start 6,380 (−3, wrong starts taken down), English 9,873 (0), entry 5,511 (0), description 6,876 (+1). Outside the 53: 196 more descriptions at Australian colleges (all Australia 13,347 of 24,131 courses). 144 of the 197 show on Website v3 and Zoho; 53 are at colleges that are not in either feed.
 
 - **29 Dec 09:05 (COORD-S1, Platform Admin chat):** no change since 08:15: basics 5,203, link 8,383, 2027 fee 6,453, dated 2027 start 6,380, English 9,873, entry 5,511, description 6,876. 984 courses lack only the 2027 fee and 899 only the dated start.
+
+- **29 Dec 09:56 (COORD-S1, Platform Admin chat):** basics 5,204 (+1), link 8,383 (0), 2027 fee 6,453 (0), dated 2027 start 6,381 (+1), English 9,873 (0), entry 5,511 (0), description 6,876 (0).
