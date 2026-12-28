@@ -5839,3 +5839,5 @@ RESTART LINE: Curtin University | explicit 2027 research intakes, 196 gaps | v45
 LESSON: Match the printed research year to its own term block and keep mixed-campus cases out of the single-campus rule.
 
 Finished: 28 Dec 2026, 23:00:02 AEDT
+
+STARTED 28 Dec 2026, 23:28:02 AEDT · restart · Check current assignment, live reader and eligible intake evidence.
