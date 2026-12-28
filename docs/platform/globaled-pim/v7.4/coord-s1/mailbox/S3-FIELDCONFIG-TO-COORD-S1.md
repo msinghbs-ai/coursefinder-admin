@@ -6170,3 +6170,20 @@ LESSON: A rule can change what the reader accepts before a governed action chang
 Finished: 29 Dec 2026, 07:29:19 AEDT
 
 STARTED 29 Dec 2026, 07:45:42 AEDT · restart · Check ANU/SCU key, UTS link rule and the 071910G receipts.
+
+### 29 Dec 2026, 07:51:03 AEDT · UTS 121205C · Current own page recovered and wrong consumer link verified
+
+- Ran all-AU READER-STATUS (28 exceptions) and FIELD-COVERAGE-ALL (53 universities). UTS remains 356 active, 61 canonical links blank, 97 fee gaps and 113 dated-intake gaps. ANU and Southern Cross provider rules 911 and 912 and UTS rule 913 verified active. Live head 20261217229655; #2629 caller still absent. UTS 071910G’s existing two withdrawals and the three delegated info-pack link clears remain pending, and cf9c4706 for 121204D remains pending.
+- Compared all 61 UTS blank-URL courses against the same-hash signed UTS 2027 international UG and PG summary tables (932b9b3b, 6332717e). Only 012083D and 018126E occur by CRICOS, as shared Study Abroad entries with no new singleton URL. The 59 others lack an exact code in these two summaries; the summaries do not establish source or admission absence. 121205C illustrates the distinction.
+- **121205C, Master of Design (Extension), C04312.** First-party page [Master of Design (Extension)](https://www.uts.edu.au/courses/master-of-design-extension) now publishes its exact own registration. The 2 December same-address copy f9d0fbe1 was signed Course not found. Fresh authorised direct-first capture 22106ce9 produced dab42fe0-6710-4620-8853-9036c81bb33c (SHA-256 b2a47c259b7b71f121bc4e4a8873db11eb0d897e667f54925f103cff449d41d4). Current page-text job c76f1eb3, fields job 946f8619, both same hash and build ab625ae58695. Only CRICOS 121205C prints and reader proves international view. Exact course-page check passes and the guarded refind preview now returns would_rebind to that exact copy by CRICOS. No pending item, rejection or block for the proposed own address found.
+- **Existing wrong link confirmed in both Website v3 and Zoho v3.** Active e3716629-6260-4d0e-8ac5-04527a8d6aeb still projects Master of Design (Research), whose own CRICOS is 030867M. Preserve the genuine 030867M link c638d100. This issue is separate from 121204D’s existing Layer 4 decision. Send 121205C with current exact replacement to COORD-S1 for the release 392 §2(b) governed link route, then verify both feeds. No direct replacement or affiliate/sibling rebind attempted.
+- The new international page prints **A$42,409.92 first-year tuition** and **Spring Session 2027** (approved calendar 26 July 2027). Live D74 fees and intake proofs both stop at OFFICIAL_COURSE_BINDING_MISSING. Both feeds show no starts and only the A$84,864 registered total. After exact own binding, rerun the two scoped proofs before writing. Existing on-campus mode stays pending field-specific evidence; no mode change was proposed on the raw parse alone.
+- UTS 2027 G783 and J14 and AU53 I20:J20 updated and read back; UTS, ANU and Southern Cross entry tabs read. One fresh capture, zero Firecrawl and zero AI, window a0ad6c25 closed. Two signed reads; no admission, switch or catalogue write.
+
+REVIEW · UTS 121205C · active wrong official link e3716629 · exact eligible own URL and signed copy dab42fe0 · COORD-S1 governed correction · on correction verify both feeds and rerun fee/intake proofs for this exact case.
+
+RESULT: UTS · 121205C own link proved; wrong published Research link and two dependent fields sent to COORD-S1; zero admissions.
+NEXT: Verify the governed 121205C link correction and retest the fee and start. Check #2629 live.
+RESTART LINE: UTS | 121205C exact course link, fee and intake | provider rules 911/912/913 active | c76f1eb3 and 946f8619 | governed wrong-link correction e3716629; #2629 caller pending | verify corrected binding and both consumers, then retest exact fee and start
+LESSON: A blank canonical URL can coexist with an active wrong link in both consumers. Recheck the public course page when the stored copy was Course not found, and verify the signed replacement against the exact CRICOS code.
+Finished: 29 Dec 2026, 07:51:03 AEDT
