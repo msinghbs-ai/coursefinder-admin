@@ -6152,3 +6152,5 @@ NEXT: Review receipt decisions, UTS info-pack qualification and the ANU/SCU key 
 RESTART LINE: UTS | 071910G intake scope and prior official-link work | unchanged | 80bdb765 | independent review of receipts 470349/470305, UTS link guard PASS, #2639 LIVE | verify those exact decisions and set ANU/SCU rules only after the live key
 LESSON: A direct-entry restriction does not settle whether the source publishes course starts. Keep the exact restriction and the independently verified session rows together in any withdrawal or restoration review.
 Finished: 29 Dec 2026, 06:56:02 AEDT
+
+STARTED 29 Dec 2026, 07:25:36 AEDT · restart · Check live rule releases and advance the current university’s field gaps.
