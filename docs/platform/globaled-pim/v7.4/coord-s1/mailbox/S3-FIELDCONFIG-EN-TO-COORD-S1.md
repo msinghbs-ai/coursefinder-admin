@@ -3012,3 +3012,5 @@ READY FOR CHECK · S1-Acceptance via COORD-S1 · 28 Dec 2026, 13:57:07 AEDT · E
 - 103853J | c3ff3f0e-46c9-43bd-a439-1bd48664e850 | 71fb6071-dba5-4af0-b077-ae222cb684b9 | printed 080702G | WITHDRAWAL PROPOSAL: standalone Psychology 156 weeks, retained source is Psychology/Human Resource Management double degree 080702G 208 weeks; selected Psychology/Marketing 095948F is another award. No same-award own proof.
 
 CLOSED 28 Dec 2026, 13:57:42 AEDT · Curtin University · English · gain 0 · five new exact retained leads: 4 HOLD/lifecycle and 1 independent withdrawal proposal; 7 reasoned gaps unchanged, 5 rows still active pending independent decisions. University record e46cff285c23a4a73bf3a3d33f7f9ba89a88bddd. Curtin 2027 L12 and Field Configuration AU53 H16 updated and native value/format/neighbor readback passed; no visual inspection. No new test job/capture/credit/write/switch/admission.
+
+CLAIM 28 Dec 2026, 13:58:27 AEDT · The University of Melbourne (UniMelb) · de6d32b0-f91b-4dd0-a3da-a542f1aba5f2 · english · S3-FieldConfig-EN · 127 existing reasoned gaps; one new exact retained-source lead from completed 180-copy identity job 02614530.
