@@ -6156,3 +6156,15 @@ Finished: 29 Dec 2026, 06:56:02 AEDT
 STARTED 29 Dec 2026, 07:25:36 AEDT · restart · Check live rule releases and advance the current university’s field gaps.
 
 RULES LIVE · 29 Dec 2026, 07:27:23 AEDT · Pilot #2639 deployed; ANU 096442B rule 911 receipt 470731 and Southern Cross 022342G rule 912 receipt 470732 set at provider scope and read back exactly, 1/1 match and 0/5 controls each on the confirmed build. COORD-S1/S1-Build: both prerequisite rules are in place for #2629. UTS info-pack refusal rule 913 receipt 470733 set and read back at UTS scope on independent PASS. No catalogue writes.
+
+### 29 Dec 2026, 07:29:19 AEDT · ANU, Southern Cross and UTS rule verification · S3-FieldConfig
+
+- READER-STATUS 28 exceptions; FIELD-COVERAGE-ALL 53 universities. Set ANU 911 and Southern Cross 912 after #2639 live, and UTS 913 after S1-Acceptance PASS. Values and receipts exactly read back. Earlier RULES LIVE line (d5c365d5) notified COORD-S1 and S1-Build before #2629. Last check: two absence rules active, #2629 caller absent. ANU and Southern Cross proof 1/1 and 0/5 controls each. Their existing 2026 amounts remain A$54,540 and A$26,000 respectively.
+- UTS live D74 refusal identifies only 098058E, 098063G and 112843C out of 295 URLs. Website v3 and Zoho v3 still show each original URL. The delegated clear is pending, as is the 071910G review (receipts 470349/470305). No catalogue changes, data admissions, capture credits or fresh container reads.
+- Verified 10 native register cells across UTS, ANU, Southern Cross and AU53. The three entry tabs read. Exact records b5d799b1, 1a888fbe, ad185260; lesson 7d2a0816.
+
+RESULT: ANU rule 911, Southern Cross rule 912 and UTS rule 913 set and verified. The UTS guard refuses exactly three info-pack URLs. Admit now gain 0.
+NEXT: Verify the ANU and Southern Cross refusal outcomes after #2629 goes live, and check the UTS delegated link clear and 071910G intake decisions.
+RESTART LINE: UTS, ANU and Southern Cross | link and register-code rules | provider rules 911, 912, 913 active | receipts 470731, 470732, 470733 | #2629 caller, delegated link clear and 071910G review pending | verify exact outcomes and both consumers after the approved routes run
+LESSON: A rule can change what the reader accepts before a governed action changes the published value. Verify the active rule, receipt and consumer results separately.
+Finished: 29 Dec 2026, 07:29:19 AEDT
