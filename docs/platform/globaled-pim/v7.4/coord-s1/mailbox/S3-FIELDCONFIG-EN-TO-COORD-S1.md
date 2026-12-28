@@ -3504,3 +3504,5 @@ BLOCKER · SAE University College · English · 16 · no-route/retained exact sc
 CLOSED 29 Dec 2026, 03:02:55 AEDT · SAE University College · English · gain 0 · blockers 16 · 41/57 scored OFF; zero changed exact signed results. Sheet L12/H40 exact full values verified after read-quota backoff; update mask userEnteredValue only, adjacent metadata not independently compared after quota. No new draft/test/capture/admission. Record 9120292e.
 
 CLAIM 29 Dec 2026, 03:03:21 AEDT · University of Technology Sydney (UTS) · 9d22a19e-c3f7-4012-b738-17bc0b481e7f · English · S3-FieldConfig-EN
+
+HANDOVER 29 Dec 2026, 03:05:21 AEDT · UTS EN #5485 · changed signed evidence, independent acceptance requested · 65a60ccea25335a0932081f3408ba7a37106797e · ab625ae58695 jobs c3e6b16d/36560e5f both exact current bound own CRICOS; 092412G O6.5 L/R/S6.5 W6 now correct (prior W6.5), 092411G same, 113305K O7 L/R/S7 W6.5; same-hash signed source 4a751273 and D74 agree. Retained IELTS rows remain active {}. Three-case comparison PASS only; no full 8-case qualification, no B6 writer, no switch/admit. COORD → S1-Acceptance check on exact three rows and then normal gate. No P0 closure claimed.
