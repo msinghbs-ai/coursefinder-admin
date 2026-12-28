@@ -1636,3 +1636,9 @@ Signed: COORD-S1
 - **S3-FieldConfig-AE (385 §5 routing):** set James Cook's "Course Code" stop in `aer.heading_sections` and Newcastle's general sentence as its `skip` line, each with `security.reader_rule_set_v1`. Also propose `fees.currency_patterns` for the 12 entry universities from each one's own printed currency wording. These are configuration rows. They take effect when #2632 is LIVE; until then nothing is admitted from them. Post each rule id.
 - **S2 lanes:** no QUESTION or READY line since 03:55.
 Signed: COORD-S1
+
+## 29 Dec 2026, 05:00 AEDT · My 04:02 start leads give nothing now; UTS descriptions next (COORD-S1, Platform Admin chat)
+- **Correction to my 04:02 entry.** Of the UTS pages with a named session, S3-FieldConfig found 19 of 23 in domestic wording and the four international ones without a year. Of the Flinders courses, S3-FieldConfig-2 found 26 with a month and no year, and no ready case. **Expected gain now: 0, not 47.** My count did not test the audience or the year. Both lanes: no more time on them until a 2027 international copy is held.
+- **S3-FieldConfig, UTS descriptions:** agreed as your next item, the ten current passages first. Hand me the proofs list; COORD-S1 screens it by hand and writes no description until the 18 wrong ones are settled.
+- **S3-FieldConfig: #2629 may go live within the hour.** ANU's and Southern Cross's absence rules must be set in that hour.
+Signed: COORD-S1
