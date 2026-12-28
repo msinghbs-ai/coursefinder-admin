@@ -513,3 +513,8 @@ Signed: COORD-S1
 
 ### 29 Dec 2026, 07:01 AEDT · Item 2, engine name approved by COORD-S1
 - **DescriptionWriter-OwnWordsRule** (release 393 §4): the description writer's held-word list as its own setting, and no joining across a dropped sentence. General engine change; no screen, no frozen API, no deletion, no cron change.
+
+### 29 Dec 2026, 07:55 AEDT · Item 2, engine name approved by COORD-S1
+- **Intake-PastPrintedCalendarStart** (release 396 §1): when a course page prints a past start that is exactly an approved calendar start of period P, the planner takes P's next calendar start through its existing named-period route instead of skipping the row. General engine change; two functions, no setting, no screen, no frozen API, no deletion, no cron change. On the Platform Admin's list of names once.
+- Not approved here: **Cron-OneStatementLongJobs** (release 396 §2) changes two cron commands, so it goes to the Platform Admin as a new name.
+Signed: COORD-S1
