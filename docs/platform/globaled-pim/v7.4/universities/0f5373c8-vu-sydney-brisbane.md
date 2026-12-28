@@ -214,3 +214,16 @@ Sheet G6 and AU53 G46 notes verified, native value/format unchanged. CLOSED with
   - Nepal Higher Secondary Certificate/ School Leaving Certificate Examination (Grade XI and Grade XII) · 65% · v1 c8178cdf; 93 chars; Bachelor courses · df40f5bf-eb2a-4560-a83c-889d07e39893
   - Nepal Higher Secondary Certificate/ School Leaving Certificate Examination (Grade XI and Grade XII) · 60% · v1 c8178cdf; 93 chars; Diploma · e52ae40b-08f5-4c3a-97a9-96303068ecb2
 - Fresh step4 read-only checks: 093391K/093392J both diploma (IN State Board 65%, NP Proficiency/Intermediate 60% + GPA 2.41/4); 092820B/093390M both bachelor (IN State Board 70%, NP Proficiency/Intermediate 65% + GPA 2.8/4). Missing CBSE/ISC/HSC XI+XII on all applicable controls. These are resolver contract checks, not independent Website/Zoho verification. No new container job, credits, rule, mapping, switch, writer or replay. Global gate 90 unchanged; preserve State Board footnote 6 and IN footnote 5. COORD/S1-Build request scoped alias + quote and footnote preservation; keep separate global scales. Native Sheet A151:L156, main L6 and AU53 G46 note readback verified (URL formatting intentionally not copied). CLOSED with exact reason; 28 active / 8 broad gaps unchanged.
+
+### 29 Dec 2026, 05:03:48 AEDT · English exact gap delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 05:03:48 AEDT · EN VU Sydney/Brisbane 24/28 scored, four exact gaps unchanged. New same-hash fields 02991125 ab625ae58695 on fc35d328 SHA 2a73e013f59ed98c1d0e7ef0486b266544a8af0018fafb776927e5379a52df05 raw O7 L/S7.5 R/W6.5 and numeric D74 passes, identity selects 121414E; paired older complete signed text 534e49b8 explicitly BOTH 121414E/121416C and degree-country exception (not all applicants), campus tabs Melbourne/Sydney/Brisbane. No typed registration/branch group; not a first-fill or override. Three other old registrations no exact current source; independent 113574M retained HOLD unchanged. B6 OFF; zero capture/read/replay/activation/admission. Lesson: true international flag and good numerical proof do not establish branch-specific applicability or remove degree-country exceptions.
+
+| CRICOS | Course UUID | selected evidence / signed fields job | Reason (COORD/UniScout and B6 S1-Build) |
+|---|---|---|---|
+| 096222C | 4075980a-f947-48fa-ba06-1fddd8a44bdb | unbound / none | Unbound old Diploma Business Studies, no own registration. |
+| 096938M | d0dc5074-8fc7-4289-ad02-918ebd11d03c | unbound / none | Unbound old Diploma IT Studies, no own registration. |
+| 106418D | 68c38421-8cea-4f0e-951b-ad2f0e0918b9 | f1abb462-dff7-4f9d-ba50-03db7da66da4 / 5377ee0d-c0c2-46b3-8ab7-97699342222d | Generic selected evidence, no own code or IELTS. |
+| 121416C | 36f8c9c3-97d0-4169-8a18-99acfe490475 | fc35d328-c62a-4b02-95e8-aa0b8550de03 / 02991125-c4dd-40fe-956f-d3b7f9f26cbf | Dual CRICOS header, reader chooses 121414E; degree-country conditional and no branch-specific typed proof. |
+
+No canonical mutations or spend; existing independent qualification boundary maintained.
