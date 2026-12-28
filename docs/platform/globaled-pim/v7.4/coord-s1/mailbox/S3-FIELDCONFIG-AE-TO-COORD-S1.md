@@ -3207,3 +3207,5 @@ CLOSED 29 Dec 2026, 03:07:08 AEDT · University of Canberra academic_entry India
 RESTART LINE: University of Canberra | academic_entry IN/NP/Global | C6 diagnostic rejected; v13 fees/intakes preserved | 842f524e/1611105c | B6 #2632 whole clause + separate prerequisite/conditional scope; Torrens PA | next University of Queensland AE (79 broad)
 
 CLAIM 29 Dec 2026, 03:07:27 AEDT · The University of Queensland (e55396d2) · academic_entry IN/NP/Global · existing C6 rule B6 proof and scope review, next 79 broad gaps.
+
+P0 SOURCE IDENTITY · 29 Dec 2026, 03:11:16 AEDT · UQ AE: current signed page_text job 12d20991 9/9 confirms 32 active entry rows on 9 targets reference source carrying only another CRICOS, 24 rows in 5 approved Layer4 reviews and 8 in 4 superseded reviews. Possible predecessor/sibling equivalence is NOT authority. Independent QA + PA Layer4 correction decision required; no self-withdrawal. Exact row/review/evidence/hash ledger [coord-s1/2026-12-29/UQ-AE-P0-SOURCE-IDENTITY.md](../2026-12-29/UQ-AE-P0-SOURCE-IDENTITY.md). No expansion/activation. Please route to QA and PA; 9 courses not assumed safe.
