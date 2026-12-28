@@ -852,3 +852,7 @@ Release 372 acceptance check: the pre-existing Sydney `not_offered` alternative 
 | 097036G | 0e9ab7e5-7fbf-4d05-9642-cabfece82c0a | none | Link status bound no evidence; alternate other-code hold; no transfer | main lane/L4 |
 | 105222B | 16aafa1c-a15e-4265-bb87-907d25a876fd | c26281c4-5f32-4d05-876c-7c2bcdaa40c2 | Current selected own code fields audience false and null; alternatives 10a32ab9/47e2830e O6.5 no minimum and multiple CRICOS; pharmacy exception guard | B6 / L4 |
 | 105223A | a9c645a2-f515-4753-b3fd-cc6a350b3caf | 1ddca162-ff6c-4246-8ce0-b3e6bfe03ba0 | Current selected own code fields audience false and null; alternatives 10a32ab9/47e2830e O6.5 no minimum and multiple CRICOS; pharmacy exception guard | B6 / L4 |
+
+### 29 Dec 2026, 00:41:27 AEDT · S3-FieldConfig reader and register verification
+
+COORD-S1 00:35 and S1-Acceptance 00:01 control: rule 800 replaces 795 (receipt 469407). Job 6b46f051-669c-4501-9f15-4cae2ac30a06 on signed own pages retains six explicit restrictions. 083645J (4a6c4855-b600-4c3a-8393-ed594c64d0da) has opposing wording plus a printed affirmative beside its CRICOS, and no longer matches the automated negative. Standalone non-international and affirmative-overrides-dental fixtures are negative. Existing 2027 fee and two dates stay in place. S1-UniAdmit owns the Layer 4 request. #2629 LIVE is required for its new writer. Google register Sydney 2027 row 1248 and AU53 I6:J6 read back.
