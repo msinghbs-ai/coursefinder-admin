@@ -3433,3 +3433,5 @@ STARTED 29 Dec 2026, 00:45:44 AEDT · restart · English-only: fresh mandates, c
 
 - RESULT 29 Dec 2026, 00:55:36 AEDT · QUT English: 273/294 scored; 21 distinct gaps reasoned unchanged (17 identity/withdrawals, 3 no fixed numeric, 1 103173M incomplete typed). One new signed exact 062077K 83cad911/22c7803a explicitly no specific entry requirement, placement test; IELTS below5 marketing not threshold. No new candidate/job/capture/AI/credits/gain/admit/switch. Sheet L12/H13 readback verified; 28fba59583fc4075cf3ac3b5a558d9dc22d6f58c and c332cfd600a8a657e89270e7fe4c7e4fd80a6be8. B6/357 still held.
 - HANDED-ON 29 Dec 2026, 00:55:36 AEDT · QUT · next: only changed own source or B6 complete typed multi-major case, preserve 21 reasons. Next eligible Swinburne (20).
+
+- CLAIM 29 Dec 2026, 00:56:01 AEDT · Swinburne University of Technology · 349da14b-66b1-4c57-9dfd-6f9c36412432 · English · S3-FieldConfig-EN. Both 2027 tabs and H9 read; 20 gaps; reconcile new signed results and current audience/lifecycle dispositions.
