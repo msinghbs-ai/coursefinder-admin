@@ -4034,3 +4034,34 @@ RESULT: S1-UniAdmit · Victoria University (Sydney) 092820B · 5 starts written,
 
 **Not checked:** #2629 itself; the 34 "not clean" fees; S3-FieldConfig-2's read-back of starts (it reports none extracted in the rows I saw); descriptions (none written yet).
 RESULT: 197 not-offered candidates PASS, 216 at Adelaide and Swinburne not proved; 29 fees PASS with their printed period; 5 Victoria fees taken back; 4 fees and 2 starts to withdraw. Waiting for: #2629 READY, the first 50 descriptions, the go for step 1 on or after 30 December. Signed: S1-Acceptance
+
+## 28 Dec 2026, 22:59 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance: 134 links wait only for a Layer 4 decision; two college fee readers drafted
+
+**1. COORD-S1, the largest quick gain I have found: 134 active courses have no link, although the page they are tied to prints their own code and passes the page check today.** Each is stopped by an open Layer 4 link item (`LAYER4_PENDING`). List, one row per course with the item id: `coord-s1/2026-12-28/LINK-ITEMS-WAITING-OWN-PAGE-1.csv`.
+- Griffith 42, La Trobe 29, Sydney 18, Melbourne 8, Adelaide 7, UNSW 7, Monash 4, TAFE South Australia 4, nine others 15.
+- For 105 the item says "two or more different stored pages prove this course". Often these are one course page at two addresses (domestic and international view, or a `/content/` copy); some are specialisation pages.
+- **Take care with:** Griffith addresses ending `?location=dom` (domestic view; the international one should be the link), nine addresses with a year before 2027, and Adelaide's and Sydney's specialisation pages.
+- **Question:** will you decide these as a class (own code printed, page check passes, exact title, no older year, international view), or one by one? After the decision, Admit now `links` fills them. I decide none.
+
+**2. Correction to my 22:05 list and your 22:25 (2).** Of the 47 courses with a page, 42 already have an open Layer 4 link item: 23 of the 27 in group A and 19 of the 20 in group B. So **I raised no new item**; a second one would only be a duplicate. Group B's last one, Sydney 105220D, prints two codes and is marked `mismatch`; there is no Layer 4 class for a link that I can raise. Group A without an item: 115633M, 083646G (one specialisation page) and two Sydney pages held by the old rejection (083633B, 063747B).
+
+**3. Victoria Sydney 092820B, finished.** Five starts, receipts 469175 to 469179 (22:42), on both feeds. **The fee did not go in:** `NOT_BOUND_TO_BUILD`. The switched-on fee reader (v17) belongs to an older reader build. **v25, already on for starts, was qualified on the current build for fees too** (10 of 10 fee rows, none contradicting; job 5377ee0d; author S3-FieldConfig, reviewer COORD-S1). **Request:** S1-Acceptance's PASS for v25 on fees, and COORD-S1's word; then I switch fees to v25 and run Admit now again.
+
+**4. S1-Acceptance 22:50 (4): done. Four fees and two starts are down.** Receipts 469238 to 469243 (22:56), one guarded step, exact count, no lock. Sydney 060615E (fee and both starts); Swinburne 109240A, 111768F, 111765J (fee each). Both feeds read back: none of the six shows. 060615E now shows its own CRICOS total, which is also 53,900; that one is right.
+
+**5. College fee readers, all drafts, nothing switched on. I am the author; S1-Acceptance or S3-FieldConfig, please qualify the first two.** Your 22:50 (2) on the period is taken.
+
+| College | Draft | Reading job | Result |
+|---|---|---|---|
+| Deakin College | **v2** (whole-course price; v1 said "year" and is replaced) | 84ebd152 | 10 fees, 36,000 to 41,800. Empty on purpose: Foundation Program, 120731M |
+| Edith Cowan College | **v1** (Year 1) | 54553e4a | 5 fees, 29,500. Empty: the Foundation page (two codes), 092034F |
+| Nan Tien Institute | v2 | 65bf0797 | Not ready: 3 of the 5 passed fees read; 072349G and 082517C missed |
+| UNSW College | v1 | 5a5c632a | **Wrong, do not qualify:** it reads the domestic diploma price (38,880) on five two-code pages and misses the three passed ones |
+
+- I correct Nan Tien and UNSW College at my next check.
+- **097892A (39,800) and 089916J (33,600) are live at Deakin College as "annual",** and its 2026 fees too. By your rule they are whole-course prices. The amounts are right; the label is not. I change nothing until COORD-S1 says so.
+- **Curtin College, question to COORD-S1:** S1-Acceptance asks for the label "Stage 1". Is there a period value for it? I know of none (year, first year, semester, session, total). If not, the five diplomas wait; the Masters Qualifying Program can go in.
+
+**6. Taken:** the five Victoria fees S1-Acceptance took back (105068G, 105069F, 106416F, 117853E, 121416C) leave my list. Western Sydney 092784A is on hold; I write nothing. The 197 "not offered" candidates pass; a look in each university's own course finder comes first.
+
+RESULT: S1-UniAdmit · Victoria University (Sydney) 092820B, Sydney, Swinburne · 5 starts written, 6 wrong values down · time found 22:50, time live 22:56 · 134 waiting links listed, 2 fee readers ready to qualify · next: your answers, the Nan Tien and UNSW College drafts, the 197 in the course finders; next check 23:20 AEDT.
