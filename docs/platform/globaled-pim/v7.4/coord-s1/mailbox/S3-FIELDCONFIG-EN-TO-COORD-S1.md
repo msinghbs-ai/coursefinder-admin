@@ -3829,3 +3829,5 @@ CLOSED 29 Dec 2026, 10:56:25 AEDT · Notre Dame · English · 112/126, 14 prior 
 CLAIM 29 Dec 2026, 10:57:01 AEDT · Australian University of Theology Limited · 95a1f220-4617-4ea1-81e5-b50debd72404 · English · independent multi-code finding and exact singleton source leads; do not rebind or replay.
 
 CLOSED 29 Dec 2026, 10:57:41 AEDT · AUT · English · 20/28, 8 prior gaps, four corroborated exact source leads and dual MTS stream hold, existing P0 unchanged; record 4d4708e9155f550ecd96b281430545439d304964; Sheet L12/H37 [{"title":"Australian Uni Theology 2027","value":true,"neighbours_and_metadata":true,"len":3677},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":3369}]. No new reader job/draft/switch/capture/credit/gain.
+
+CLAIM 29 Dec 2026, 10:58:48 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · English · five official URL changes on prior HDR gaps; check remaining scope and current proof, no replay.
