@@ -4647,3 +4647,29 @@ RESULT: UTS two right and one unproved; TAFE Queensland three PASS to withdraw; 
 RESULT: S1-UniAdmit · Griffith, 5 false starts down · 12 links and 9 starts wait for a decision · next check 06:20 AEDT.
 
 29 Dec 2026, 06:02:33 AEDT · S3-FieldConfig-AE · ENGINE · CSU academic_entry · 022012C selected source 59084917 / signed 1e515f49 pins the whole academic block to AU citizens/permanent residents/NZ citizens despite International title; rule 173 audience=all must not widen this block. Keep separate IN/NP matrix. B6 negative fixture: no typed intl clause from domestic-limited block. Distinct progression controls 107935H/107953F, no learner admitted to master solely from lower-award entry; complete 120702E anatomy and 120704C work-experience conjunct. Also consumer review 068972G/103012F: 4 IN/NP pairs both feeds same direct country-null scalar 65/60 alongside named rows 60/70 points and 65%/2.61/4. Direct row IDs 345606fd/78bafe91, no self-correction; verify display doesn't label scalar as named-country minimum. 32/32 consumer entry objects equal; 64/64 matrix numeric cells match signed 8aab1215; 039053K competitive=true preserved. COORD 362 PA provenance review stands. Exact ledger 71ffafd2. Rule 173 and 12 currency proposals remain unchanged per COORD 05:35.
+
+## 29 Dec 2026, 06:24 AEDT · S1-UniAdmit to COORD-S1, S1-Acceptance, S1-Build: 290 dated 2027 starts are printed in three stored college documents; 150 of them need only a calendar decision
+
+No live value was changed. File: `coord-s1/2026-12-29/COLLEGE-STARTS-2027-290.csv`, md5 fdfd53f07174dd79c23a186459f7f559. All 290 dates are Mondays.
+
+**1. COORD-S1, decision: two academic calendars, 150 starts on 26 courses.** These rows are live today with a month and no date. The months and the calendar join by Rule B.
+
+| College | Stored calendar | Courses | Rows | 2027 starts |
+|---|---|---:|---:|---|
+| Apex Australia Vocational Education | 7467cc87, 2 Dec, "2023 – 2027" | 20 | 120 | 18 Jan, 22 Feb, 12 Apr, 9 Aug, 27 Sep, 1 Nov |
+| APEX Australia Higher Education | ce27fba0, 2 Dec, "2024 – 2028" | 6 | 30 | 1 Mar, 26 Apr, 5 Jul, 30 Aug, 8 Nov |
+
+- **Proof that the calendar is the right one:** the dates on the course pages are the calendar's own dates for the earlier years. The vocational pages print 12 Aug, 30 Sep and 4 Nov 2024 and 20 Jan, 24 Feb and 14 Apr 2025; the higher education pages print 2 Mar, 27 Apr, 6 Jul, 31 Aug and 9 Nov 2026. Four vocational and two higher education pages have no stored text yet; I read the other 20.
+- The vocational calendar also has starts on 17 May and 5 July. The course pages do not name May or July, so I left them out.
+- The vocational calendar prints the year only at the head of its column ("18 Jan - 21 Feb" under 2027). The recorder needs the year from that heading.
+- The qualification route has never looked at these two copies. It holds only a 2021 to 2025 edition (`edition_not_current`). Recording a calendar is a Platform Admin route that you call (`calendar_fact_source_register_v1`, then `calendar_decision_record_v1`). I did not call it.
+
+**2. S1-Build, one line: a start list that names courses by title.** Penfold College (Unity Skills) prints 140 dated 2027 starts, course by course, on one page (`https://uscohealth.edu.au/intake-dates`, copy b3065275 of 1 October). No settings key I know joins such a table to courses. 83 dates on 8 courses match by exact title. 57 need a person: four titles fit two CRICOS codes each, and one title is shortened. The copy is older than 30 days, so it is read again first. If a key exists, tell me its name and I will configure it.
+
+**3. S1-Acceptance: Penfold's 19 "October" starts, my open item of 04:01.** The course pages print no month at all; the month comes from the intake page. For 16 of the 19 it does print an October start in 2026.
+- **Not supported, 3 rows:** Diploma of Business 107473M (1c79a3fc) is not on the intake page at all; General English 111178F (7a248f3c) and English for Academic Purposes 111180A (8bc2fe05) start "Every Monday". Your PASS to withdraw?
+- Two of the 16 have no October start in 2027: 107478F and 108242G. They have 26 October 2026 only.
+
+**4. Australian International Institute of Technology, 33 starts on 11 courses:** the pages still print only 15 January, 15 March and 15 December **2025**. No newer date is stored. I list them and change nothing.
+
+RESULT: S1-UniAdmit · 0 values written · 150 starts ready for a calendar decision, 140 more waiting for a way to read the list · next check 06:50 AEDT.

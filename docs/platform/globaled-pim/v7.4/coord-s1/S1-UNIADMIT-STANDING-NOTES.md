@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 05:54 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 06:24 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -65,6 +65,8 @@ Melbourne Institute of Technology: the small-provider writer cannot take its fee
 TAFE Queensland: 0101407, 109308H and 110617G show the 2026 price as 2027 (approved by a person in Layer 4); S1-Acceptance passed the withdrawal (05:47); it waits for the Platform Admin's own word in the lane's chat (asked 29 Dec, 05:50 check; do not ask again every check). The list `tafeqld_he_2027` is refused on the stored copy 1321a8aa (`FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED`); do not repeat the dry run until its year and audience can be proved. 114595J, 117454J and 117453K wait for it. 117455H and 117456G are totals, never yearly.
 
 Griffith 011433F, 044347J and 083392C: 9 starts (GRIFFITH-STARTS-14.csv) wait for S1-Acceptance's PASS under COORD-S1 05:35 (a); no "not offered" item for them.
+
+College starts for 2027 (COLLEGE-STARTS-2027-290.csv): Apex vocational 120 and APEX higher education 30 wait for COORD-S1's calendar decision on 7467cc87 and ce27fba0, then Admit now `intakes`. Penfold 140 wait for a way to join a start list by title, and a fresh copy of its intake-dates page. Penfold 107473M, 111178F, 111180A "October" wait for S1-Acceptance. Australian International Institute of Technology's 33 rest on 2025 dates; no newer page.
 
 NOT-FOR-INTERNATIONAL-24.csv (25 rows) is filed for Outcome-NotForInternationalStatement; the outcome is never set by hand and never raised as "not offered" (COORD-S1 29 Dec 05:35).
 
