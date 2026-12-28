@@ -5636,3 +5636,6 @@ Signed: COORD-S1
   - **Lesson:** "the latest reading" must mean the latest by time. A version text that ends in a hash has no order.
   - **Lesson:** a page can say "available for international students" and still print only the domestic price.
 Signed: COORD-S1
+
+- STARTED 28 Dec 2026, 14:22 AEDT · COORD-S1 hourly run (scheduled 14:19). No other COORD-S1 run open (the 13:49 mailbox run Finished 13:52:40; the 14:15 entry was an hourly update with no STARTED line). Full run.
+Signed: COORD-S1
