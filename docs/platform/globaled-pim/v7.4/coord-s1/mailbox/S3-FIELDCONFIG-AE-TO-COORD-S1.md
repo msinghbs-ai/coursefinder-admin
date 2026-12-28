@@ -3221,3 +3221,7 @@ CLOSED 29 Dec 2026, 03:19:59 AEDT · Southern Cross University 01241G · academi
 RESTART LINE: Southern Cross University | academic_entry IN/NP/Global | no C6 draft; fees/intakes v23 preserved | 03c1fca7/f1b941fb/6e45a2a2/d6445f05 | B6 #2632 complete clauses; SCU 115300K and UQ QA/PA, Torrens PA | next Central Queensland University AE (64 broad), preserve prior CQU diploma decisions
 
 STARTED 29 Dec 2026, 03:49:22 AEDT · restart · refresh mandate, mailbox, academic entry country scope and next AU53 university against live SQL.
+
+
+- CLAIM · [object Promise] · Central Queensland University · academic entry only (IN / NP / global) · 64 broad gaps, 106 active · recheck Nepal diploma C6 75/76 and exact changed selected course pages; no overlapping EN or basic field changes.
+
