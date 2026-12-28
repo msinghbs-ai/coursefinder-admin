@@ -3156,3 +3156,6 @@ NEXT: Fresh next restart — reconcile 11 PASS and subsequent governed receipts/
 RESTART LINE: Monash CLOSED (last claimed university; 15 reasoned gaps, 6 new exact IELTS/PTE independent withdrawal proposals; record c4055135202679ba7ec3a39364bedd95a9251b74) | English | OFF/no draft | existing signed job 19c32a71, no new test | B6/Gate C #2629, 11 PASS pending receipts, other exact proposals/scope holds | rerun both SQLs, reconcile governed receipt/lifecycle deltas, read fresh mailboxes and sheet, reopen in lane order; UNSW first when B6 LIVE; no replay.
 LESSON: Full signed text must prove own registration/group, not first-code scalar or other field's link; unproved source is not wrong. Separate governed withdrawal, lifecycle and retained provenance; only actual typed admission is gain. Native spreadsheet blank spacer comparison issue disclosed.
 Finished: 28 Dec 2026, 15:10:45 AEDT
+
+
+STARTED 28 Dec 2026, 15:53:54 AEDT · restart · English AU53: verify current mandates, live reader status, independent decisions and receipts; continue changed exact English gaps and source scope only.
