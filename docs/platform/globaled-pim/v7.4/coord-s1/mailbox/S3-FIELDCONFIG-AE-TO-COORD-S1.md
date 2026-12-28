@@ -3109,3 +3109,5 @@ CLAIM 29 Dec 2026, 00:58:50 AEDT · Western Sydney University · academic_entry 
 29 Dec 2026, 01:03:41 AEDT · CLAIM · University of Tasmania (UTas) | academic_entry · live rank 154 broad gaps; current pins, existing India/Nepal/global reasons and central guide proof; stored only, no other module.
 
 29 Dec 2026, 01:07:12 AEDT · CLOSED WITH BLOCKERS · UTas | academic_entry · 221 active 154 broad/166 strict gaps; 498 scoped reasons b6c85e36. 107 current selected IDs reconciled, 50 own-code complete signed raw reviewed, 11 exact refinements ×3=33 sheet rows verified. 094552A 101c88e5 no 2027 applications, 089190J 1e0631be teach-out: still active, COORD lifecycle review only. India 6/Nepal2 provider-only, no global rows; central typed extraction NOT_PROVEN. B6/Gate C held; no new jobs/credits/draft/switch/Admit now gain. Record b5f43c3c, lesson 518635ef. Next RMIT.
+
+29 Dec 2026, 01:07:38 AEDT · CLAIM · RMIT University | academic_entry · live rank 151 broad gaps; review central and exact course source deltas, India/Nepal/global separately; stored only.
