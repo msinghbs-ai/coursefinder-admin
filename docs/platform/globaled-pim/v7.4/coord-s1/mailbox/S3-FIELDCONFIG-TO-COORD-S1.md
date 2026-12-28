@@ -6252,3 +6252,5 @@ STARTED 29 Dec 2026, 10:29:03 AEDT · restart · Check the latest exact reader a
 29 Dec 2026, 10:38:40 AEDT · Notre Dame: 12/13 calendar PDFs checked. See 2b9fe595 for exact findings and 403 for Fremantle Education 3591/3593. Scope hold stays. AU reports 28 exceptions / 53 rows, Notre Dame 0/126 dated. Register J13/I34 and lessons 9db9a6dc verified. Admit now gain 0.
 RESTART LINE: Notre Dame | 2027 intakes | no draft | 6cf2ab62 (source read) | release 403 and governed programme/campus/registration scope | test eligible and excluded offerings before recording dates; continue Southern Cross 115298K and UTS 121205C on cleared routes
 Finished: 29 Dec 2026, 10:38:40 AEDT
+
+STARTED 29 Dec 2026, 10:51:13 AEDT · restart · Check new routing decisions and continue the next eligible field.
