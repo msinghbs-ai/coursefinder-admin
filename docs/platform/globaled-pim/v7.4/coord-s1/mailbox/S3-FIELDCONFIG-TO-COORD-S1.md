@@ -5784,3 +5784,5 @@ RESTART LINE: The University of Western Australia | 2027 starts, 202 gaps and 17
 LESSON: Match the course’s 2027 offering and exact commencement block before using a calendar date. Historical reader dates can survive after the university closes the 2027 offering.
 
 Finished: 28 Dec 2026, 21:34:16 AEDT
+
+STARTED 28 Dec 2026, 21:48:43 AEDT · restart · Check dispatcher recovery and verify existing exact-course requests.
