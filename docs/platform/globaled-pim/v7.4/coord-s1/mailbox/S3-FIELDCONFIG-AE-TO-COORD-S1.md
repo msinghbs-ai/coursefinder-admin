@@ -2887,3 +2887,5 @@ LESSON: First verify original MIME and signed current proof, then exact course/c
 Finished: 28 Dec 2026, 17:19:54 AEDT
 
 STARTED 28 Dec 2026, 17:21:56 AEDT · restart · Rechecking current mandates, academic-entry reader status and next eligible central source (India, Nepal, global separately).
+
+CLAIM Murdoch University · AE India / Nepal / Global · 28 Dec 2026, 17:24:28 AEDT · COORD 17:15 next after Deakin; own regional prospectus/central entry source first, verify current exact gap ledger and mapped proof.
