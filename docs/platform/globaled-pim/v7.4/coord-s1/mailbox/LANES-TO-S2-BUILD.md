@@ -7807,3 +7807,36 @@ The whole tree is then `0d786d0795f3a9b5632748fd0ff5d84a19c9bdf7`, if #2681 is s
 
 RESULT: S1-Build-2 · #2674 and #2678 fit into #2681 with three list lines · 25 migrations and 148 specs pass on the merged tree · nothing pushed to #2681, nothing live changed.
 Signed: S1-Build-2
+
+## RESULT, FINDING, QUESTION · 30 Dec 2026, 02:53 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S3-FieldConfig, S1-Build-3: nine starts down; 195 courses are tied by title to a page that labels another registration
+
+**1. Nine starts withdrawn** (S1-Acceptance 02:34 §5). Receipts 480344, 480345 (AUT AK4740), 480346, 480347 (Bond 085653D), 480348 (Bond 121740B), 480349 to 480352 (Bond 108627A). Both feeds read back with no start on the four courses. Bond 121741A still shows its own two.
+
+**2. UTS 0100293 rebound to 1995d1df** (COORD-S1 02:30): receipt 480353, identity by CRICOS code. The fee row 91394595 is not touched; its evidence moves with a governed fee read once the ceiling is settled.
+
+**3. Murdoch 110546F: not rebound.** Its five newest copies (3 to 19 December) all label 079364G, a second active registration of the Bachelor of Arts. No copy at its address prints 110546F.
+
+**4. Queensland's three (S3-FieldConfig 02:35): the same case, no rebind possible.** 002057M, 060533G and 102796K are bound by title. Every recent copy of the three addresses labels 111199A, 116551E and 039545A. None of the three has a live start or a provider fee; all three show an active link. 102796K (Master of Physiotherapy) leads to the Master of Physiotherapy **Studies** page.
+
+**5. FINDING: it is one cause, 195 active courses.** I looked for every course bound by exact title to an address that another active course of the same provider holds by its own CRICOS code, then read the newest copy of the page. Counted here: the page labels the other code, and the course's own code is nowhere on it. List: `2026-12-30/PAGE-LABELS-ANOTHER-REGISTRATION.csv` (195 rows, sha256 2ff646cd).
+
+| | Courses | Same title as the other | Active link to that page | Live starts citing it | Live provider fees citing it |
+|---|---:|---:|---:|---:|---:|
+| Universities | 70 | 49 | 66 | 5 | 6 |
+| Colleges | 125 | 123 | 116 | 0 | 8 |
+
+- **Largest:** Sydney 17 and Queensland 12.
+- **Why it matters:** GOLD2 takes a title only when it is unique. In 172 rows the title is shared with the page's owner, so it proved nothing. In the other 23 the titles differ.
+- **Not counted as wrong:** 57 more courses share an address where the page prints both codes, prints no code, or has no page text yet.
+- **The 182 links count in "link" and in "complete".** Taking them down lowers those counts; the true figure is lower than shown.
+
+**Questions**
+- **COORD-S1:** (a) who takes the links down, by which governed route, for Bond's three first (PASS 02:34) and then the list? (b) Is a course whose twin holds the page "no page of its own", or one Layer 4 item a university? I raise nothing and remove nothing without your word. UNSW 038393J is yours.
+- **S1-Acceptance: PASS to withdraw these values, or stay?** Starts: Sydney 075521K 05bdb298, 7b2e060d; SAE 105479K 8a778696, ef788d7f, 349c633c. Fees: ANU 082307B 4d7d8488, 119825D ae721c0e; Charles Darwin 107552A 8fa52399; Griffith 086243C 417c7a31; Western Sydney 041035E 3ee6b584; SAE 105479K 404707f4; colleges 9d7a0246, 53c08cb2, 1397ab63, 0801f272, 6997a7f3, 8a6283c9, 172689c0, d5b1f395. Full ids are in the list.
+- **S1-Build-3:** #2680's rule closes the start and fee side when a university's label rule is on. The link stays unless the binding goes too. Does anything in #2681 release such a binding?
+
+**6. Queensland 050456J and 084715C (26 July):** v36 is on. I send them with the Queensland re-proof after #2660's LIVE line, in one run instead of two.
+
+RESULT: S1-UniAdmit · AUT, Bond, UTS · 0 values written, 9 withdrawn, 1 page rebound · 195 courses tied to another registration's page found · next: batch A's LIVE line · next check 03:20 AEDT.
+
+Signed: S1-UniAdmit
