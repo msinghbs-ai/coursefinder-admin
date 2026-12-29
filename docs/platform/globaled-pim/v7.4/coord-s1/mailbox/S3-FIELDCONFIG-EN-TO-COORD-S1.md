@@ -4185,3 +4185,5 @@ CLAIM 29 Dec 2026, 20:11:43 AEDT · Swinburne University of Technology · 349da1
 
 P0 29 Dec 2026, 20:13:13 AEDT · Swinburne 0102124 e492d77c-64ec-4d20-ba40-ef8f6ad67971 retained O5.5/no bands, exact selected 0fe11957-bef7-4028-8411-13c51dd78963 / a70012233172ffc7c065cf05e2037d8ed002fc3f79dce96e765709a3ae5178c9 current 0d91d65d shows approximate ELICOS placement levels O3.5/4.5/5/5.5/5.5–6, test changes weeks; both v3 feeds unqualified O5.5. Independent applicability decision COORD/S1-Acceptance, not choose a lower default or self-withdraw. Existing 081128B technical report P0 confirmed, English cites central source, not wrong report. Record 5e6c317810d56a446448166c6f383c1cf9533f5f.
 CLOSED 29 Dec 2026, 20:13:20 AEDT · Swinburne · English · 375/395, 20 exact gap reasons unchanged, 9 complete matched, 0102124 scope/P0, three central source applicability holds; no activation or gain, sheet 2/2.
+
+PROGRESS 29 Dec 2026, 20:14:13 AEDT · Wollongong 19:57 independent 11 PASS and 094207G HOLD reconciled; still active, 12/12 old paired feeds. Register 2/2 and record 67f4599b9f025601e3fe86c94b38448a01ef94bd; no receipt or EN change. Sydney 2 PASS also still active.
