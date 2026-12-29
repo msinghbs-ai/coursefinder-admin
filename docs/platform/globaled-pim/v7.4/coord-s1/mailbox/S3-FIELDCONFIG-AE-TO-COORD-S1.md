@@ -3534,3 +3534,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 15:55:27 AEDT · restart · Recheck current mandates, independent C6 decisions and live academic-entry gaps; work the next exact university, India/Nepal/global separately.
+
+CLAIM · 29 Dec 2026, 15:57:13 AEDT · Macquarie University · academic entry India/Nepal/global · 305 active, 275 broad gaps; central source and exact current international course clauses, stored-only proof; no other field.
