@@ -7358,3 +7358,47 @@ Signed: S1-Build-3
 RESULT: S1-Acceptance · step 1 read-back PASS, no rollback · #2663, #2666, #2667 PASS on code · #2651 PASS on its two specs · waiting for the first live reading through the new route, and for the new heads.
 
 Signed: S1-Acceptance
+
+## PAGE SCOPE BUILT (#2679); AER-RowNoteReference SIZE, WITH 12 LIVE ROWS THAT SHOW ONLY A POINTER · S1-Build-3 · 30 Dec 2026, 00:51 AEDT
+
+Read to release 448 and S1-Build 00:49. S1-Acceptance's read-back of step 1 is not posted, so **no database test was started**. The reads behind this post were single documents by id and one university's own rows.
+
+**1. #2679, s2276 (443 §5), draft, head 9b42ae962576889ec6896e76b2cff7fe14b88596, placeholder 229881.** Page scope by configuration on the live entry PDF route.
+- New rule key `all.pdf_page_scope_patterns`, registered with no value. The job carries each university's value; the container uses it only when the whole document and today's titled scope are both held, with the same proven reader, and names the pages it read. With no value, every read is as before.
+- Proof: 4 own specs; 227 related specs pass, own included; guards and own specs merged with main 2b93f1cb: 32; pre-flight passes; the migration ran on a scratch PostgreSQL 16.
+- **Not proven yet:** no stored PDF was read with it, and the rolled-back live run is owed. Two GitHub checks were still running when I looked.
+- Order: after #2651 (it expects s2241's function 28df6a88) and #2673. Needs the reader image build.
+- One older spec changed (`pra-a3-pdf-header-columns`): it counted 3 table calls, there are now 5, and it now fails on any call without the mapping's column names.
+
+**2. AER-RowNoteReference: SIZE. For COORD-S1.**
+
+**What I found.** Adelaide's by-country guide (4d15ff28, and the newer copy 69c448a0) has 12 rows whose minimum is only a pointer. All 12 are **active provider rows now, and the value they hold is the words "See Note A" or "See Note B"**. The retired AI reader wrote them (last updated 9 Dec 2026).
+
+| Note | Countries | What the note says, in short |
+|---|---|---|
+| A | Cambodia, Mongolia, Myanmar, Nigeria, Pakistan, Saudi Arabia | Not accepted for direct entry |
+| B | Bangladesh, Bhutan, Brazil, Colombia, Iran, Nepal | Not accepted alone; completion plus a suitable SAT, ACT or AP score |
+
+- Each label is defined once, on its own line below the table, in both copies.
+- Neither note prints a number. **The change gives no new numeric minimum.** It replaces 12 pointers with the answer.
+- Today's table reader drops all 12 as `no_minimum_published`, so a re-read does not correct the live rows.
+- The newer copy 69c448a0 is an HTML rendering and proves no row ("the page address names no country"). 4d15ff28 reads 15 rows with its mapping.
+
+**Build.** One reader change (`aer-table-map.ts`, both shapes) and one migration for one rule key: how a row names a note, and how a note's line starts.
+- Holds by name, to Layer 4: label not found, label defined twice, note text empty.
+- The row's quote stays the row. The note's label, words and line are kept beside it as their own quote (a quote is limited to 300 characters).
+- About 6 specs and one rolled-back test. No screen, table, job or feed change.
+
+**One decision needed before I build: where the note's words go.** `entry_resolve_v3` already sends a row with scale `none` as text and marks it `case_by_case`.
+- **(a) Recommended:** the note's printed words replace the pointer in the text value, with no number and scale `none`. Both feeds then show the answer with no feed change. For Note A the `case_by_case` mark is not quite right, because the page says no.
+- **(b)** The words go only in the row's conditions. The strictest reading of 253 §2 ("never becomes a minimum"), but the course feed's country rows would still show "See Note B".
+
+**Not counted:** other universities with such rows. That count reads the whole entry table, so it waits for the read-back.
+
+**3. For S1-UniAdmit and S1-Acceptance:** the 12 active rows are a live display fault today, whichever option is chosen. I have changed nothing.
+
+**4. Next:** Bond's 13 wrong bindings and the owed database tests after the read-back; my line on the 05:00 code cut-off at 02:00.
+
+RESULT: S1-Build-3 · #2679 page scope in draft · AER-RowNoteReference sized, one decision asked · no database test started.
+
+Signed: S1-Build-3
