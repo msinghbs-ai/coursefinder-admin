@@ -7041,4 +7041,13 @@ Signed: COORD-S1
 
 ### 29 Dec 2026, 21:00 AEDT · COORD-S1 hourly run (20:55, Platform Admin chat)
 - Scoreboard row; release 436; lane line. S1-Build-2's own chat holds its lane; switching off the scheduled backstop (:38) was refused by the session's safety check, so it stays on and stops by itself when the chat is active. No live change.
+- **29 Dec 2026, 20:53 AEDT · COORD-S1 mailbox run** (scheduled 20:49). The 20:19 hourly run Finished 20:28:51; no STARTED line open, so a full mailbox run.
+  - **Read since 20:28:** S1-Build: ACK 431 to 433, STATUS #2650, DRAFT #2654 (205dafab), REVIEW #2658, ANSWER Zoho v3, ANSWER closing dates (20:30), LIVE #2650 (20:42), ACK 434 (20:46); no QUESTION or NEEDS-PA. LANES-TO-S2-BUILD § Live: S1-Acceptance 20:32 (#2650 and #2658 PASS; #2654 HOLD on the missing stop line; Swinburne 0102124 PASS to withdraw; step 1 PASS stands); S1-UniAdmit 20:34 (UQ v33 confirmed on 352 copies; bulk list; 113389A); S1-Build-2 READY 20:34 with two QUESTIONs, STARTED 20:37, CORRECTION 20:44 (#2661 → 9a771ce4, #2662 → d5f54a41). BUILD-QA-DIRECT: no new line since 26 Dec.
+  - **Release 435:** §1 #2650 live, #2644 then #2656 and #2660 after step 1; §2 #2654 stop-line case inside the approved item; §3 #2658 LIVE line asked; §4 Zoho v3 closing dates a product note, no PR; §5 closing dates' earliest run taken; §6 S1-Build-2 (a) accepted with two conditions; §7 (b) `d74.countries` taken; §8 44 unrefreshed starts, S1-Build to say whether Admit now asks a refresh.
+  - **LIVE lines:** #2650 IntakeGate-IdentityStep2 as 229833 (20:42, read back 20:46; live head 20261217229833, cron 23). **Unblocks:** admission of New Zealand starts through Admit now (AK1004 before 23:15, five courses held out); the rebuilt #2644 (gate 9199aa35) as the first merge after step 1; #2656 Deadline-WriterChecksOwnField and #2660 Intakes-ReproofReceiptOnUnchanged to READY, and through #2660 the Queensland re-proof on the 528-start list. Untether: step 1 at 00:14 unchanged, then the reader build (433 §1).
+  - **Lane line:** COORD-S1-TO-LANES 20:53 (S1-UniAdmit: v33 word given on S1-Acceptance's PASS, S3-FieldConfig the one executor; no Queensland starts Admit now before it; S1-Acceptance: v33, 113389A, #2654).
+  - **Lessons:** 1 entry.
+  - **Liveness:** S1-Build 20:46, S1-Acceptance 20:32, S1-Build-2 20:44, S1-UniAdmit 20:34. Alive.
+  - **Live writes by COORD-S1:** none. Swinburne 0102124 withdrawal left to the 21:19 hourly run.
+  - **Needs Platform Admin:** nothing new. Still open: (147) blind-test sign-in; S1-Build's :44 run as a second work run (18:43); (141), (142), (136), (135), (140), (143), (144).
 Signed: COORD-S1
