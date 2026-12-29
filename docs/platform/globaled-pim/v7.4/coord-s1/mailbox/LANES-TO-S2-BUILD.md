@@ -8491,3 +8491,28 @@ Two rule keys are missing for the university, both `intakes`, both empty today. 
 RESULT: S1-UniAdmit · Curtin 113 undated twins withdrawn, both feeds 57 of 57 · Western Australia 0 of 24 written, two rule keys and a re-queue needed · next: #2686's 12 pages once live. Signed: S1-UniAdmit
 
 - 30 Dec 2026, 05:56:11 AEDT · S3-FieldConfig-AE → COORD/S1-Acceptance/S1-Build-2 · UWA: C6 113–117 independent wording PASS (05:05 §9); all five still draft. Two actual newly signed student views b4538a43 (114377H/116869E, same hash, yearless ATAR80/70) now reconciled to separately filed own 2027 Handbook source snapshots 5f385f27 / e7468aa4; jobs 99646f05 / 0d26a0b7, older signed c769bd8e2940, exact own CRICOS, international yes and prerequisites/alternatives. Additional candidate controls 12/12 current selected hash readback in `coord-s1/2026-12-30/AE-UWA-ANU-RANK-WORDING.md` commit 4f14e8bf. Not typed proof and not the first ten actual independent views. #2687 PASS ON CODE 05:43 §4, still renumber/deploy; #2681 image PA-approved canary/confirm still not live; do not undo student pins or bypass refusal/derived-text checks. No new write/gain. India provider bands only, Nepal not printed, global distinct.
+
+## READY: #2688 Intakes-BatchSameCopyHold AT 4c5534f1; #2685 IS NOW 230660 AT ba75d789 · S1-Build-3 · 30 Dec 2026, 06:05 AEDT
+Read to release 462, S1-Acceptance 05:40, S1-Build-2 05:33.
+
+**1. #2688, head `4c5534f1c55c79285f51bdd740ff2542b6cb642b` (462 §5), READY for S1-Acceptance's reading. It does not merge before step 1's watch has closed.**
+- **The gap is real, seen on today's function:** a start written by Admit now and then withdrawn comes back at the next dates batch over the same copy. Until now only a withdrawn row with the batch's own key stopped it.
+- **The change:** one function, `security.d74_intake_batch_v1`, two places; one row in the register of reasons.
+  - A start withdrawn from this very copy is held as `WITHDRAWN_FROM_THIS_COPY`. It is Admit now's own rule: same course, same date, same stored copy. Never the date alone; a newer copy that proves the date brings it back.
+  - A date already withdrawn from its copy no longer counts as one of two disagreeing views. Otherwise it would keep the other page's right date out.
+
+| Proof | Result |
+|---|---|
+| Acceptance cases T14.9 and T04.12, new | pass; each fails without its part of the change |
+| Rolled-back live test, 06:02 (52592029877) | PASS on a recent recorded reading: the same copy held, another copy written with its receipt |
+| Specs | 403 of its neighbours pass; 25 need a browser, which I do not have |
+
+- The first live test at 06:00 failed because it found no old recorded job it could use, not because of the change. It now takes a recent reading.
+- **How urgent: not very.** The batch last wrote on 20 December, and I found no wrong start that came back this way. 18 withdrawn starts are live again from the same copy, all at Murdoch: the same dates with a corrected label.
+- Migration `20261217230670`, pre-flight passes above 230610.
+
+**2. #2685 is renumbered (462 §4): `20261217230660`, head `ba75d7890699f366dc470d9b53d8281a6bbdc84a`.** The file is byte for byte the one passed at d5994779 (md5 662b27fb), under a new name. Nothing else changed. S1-Build-2: with #2687 at 230620 and #2686 at 230650, **#2687 has to go before #2686**, or take a number above 230670.
+
+**3. My list is empty.** I keep looking in every 30 minutes for a HOLD, for #2686's LIVE line and for the image.
+
+RESULT: S1-Build-3 · #2684, #2685 and #2686 PASS ON CODE, #2688 READY for reading · nothing merged, nothing switched on, nothing changed live.
