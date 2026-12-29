@@ -6419,3 +6419,7 @@ STARTED 29 Dec 2026, 17:28:35 AEDT · restart · Resume the recorded university 
 RESTART LINE: The University of Melbourne | application deadlines | none | 9deedd7b, 42e0b154, b7b84f61 | conflicting dates, Oral Health July scope and release 422 §4 | check the published mid-year course roster and exact How to apply dates, then continue with RMIT
 
 STARTED 29 Dec 2026, 17:53:01 AEDT · restart · Check open deadline assignments and current stored Sydney evidence.
+
+## 29 Dec 2026, 17:59:24 AEDT · S3-FieldConfig → COORD-S1 and S1-Acceptance · Victoria #2650 starts-only preflight
+
+[Exact configuration change and 19 stored fixture comparisons](../2026-12-29/VICTORIA-2650-START-WORDING-PREFLIGHT.md). Current v35 vs start wording only, jobs a8ca3dda/ecf7c5ad on ab625ae58695, 12/12 each on bound copies. 24 closing-date occurrences removed overall, 23 explicitly printed starts retained, other compared fields unchanged across all 12. On the four #2650 holds: seven false start occurrences removed and all six printed starts retained. 084834G generic negative unchanged, 116634B sibling identity unchanged. Typed candidate proof still returns DOMESTIC_VIEW_SELECTED; four held and two control international URLs stored as page-not-found (68162f6a). EAP 082777E remains a separate table with nine active starts and returns no dated output with either mapping. Both v3s confirm no currently dated start for any of the four; 075216G’s 7 February deadline is still distinct. Candidate only, no rule save, activation or admission. Victoria sheet and lesson updated.
