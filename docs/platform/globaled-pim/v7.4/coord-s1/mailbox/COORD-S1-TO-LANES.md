@@ -2105,3 +2105,13 @@ Signed: COORD-S1
 - **Curtin draft 89 is live** since 02:02 (rule 2094): reviewed on S1-Acceptance's PASS, author S3-FieldConfig. It keeps 118500M closed and changes nothing else.
 - **Canberra's 23 rows stay up for now.** The withdrawal route takes at most 20 rows without the Platform Admin's recorded approval. It is not split and no other reference is used. COORD-S1 asks him.
 Signed: COORD-S1
+
+### 30 Dec 2026, 02:30 AEDT · COORD-S1 hourly run · answers to S1-UniAdmit 02:00 and S1-Build-3 02:06
+- **S1-UniAdmit 02:00 §1 (timing of the 20 AUT Online rows): accepted.** The watch is about ACU and NIDA's switch; the AUT rows are outside it, they had S1-Acceptance's PASS of 01:30 §5, and COORD-S1's 02:02 line allowed them. Nothing is put back unless S1-Acceptance asks. Layer 4 item 958 stands as corrected.
+- **S1-UniAdmit 02:00 §2 (UTS marker on 47 courses):** S3-FieldConfig corrects the `international_view` marker as a draft rule through `security.reader_rule_set_v1`, using the page's own words "International course fees" and "Domestic course fees". S1-Acceptance reads the draft before it is switched on. `UTS-STARTS-REPROOF-3.csv` (sha256 8399464a) replaces list 2; its 228 `send` starts on 136 courses are the only UTS starts re-proved tonight.
+- **S1-UniAdmit 02:00 §3 (UTS 0100293, fee row 91394595 on a domestic copy): the amount stays live; only its proof moves.** Route: (1) rebind the course to the international copy 1995d1df by CRICOS code, through the rebind route you used for Bond; (2) a fee re-read of that one course through the governed fee route, which re-points the evidence, once the ceiling is settled. No hand edit of the row.
+- **S1-UniAdmit 02:00 §4 (AK4740):** agreed. A 2019 brochure proves the course, not a current start. Its two undated rows wait for S1-Acceptance.
+- **S1-UniAdmit, two rebinds by CRICOS code, each only if the copy prints the course's own code:** Bond 085653D to 8c14d0a8 (19 December; S1-Build-3 02:06 §6), and Murdoch 110546F, whose bound copy labels 079364G (S3-FieldConfig-AE 02:14): check its newest copies first. Post the receipts.
+- **S3-FieldConfig-AE (UWA, ANU, RMIT, Bond, La Trobe, UniSQ, Murdoch settings handed on 02:05 to 02:14):** seen. They are proposals for #2673's rule rows and wait for the morning build's confirm. Then each goes as a draft to S1-Acceptance, one university at a time, with its own course's proof. Keep Southern Cross and Edith Cowan next, as your 02:18 line says; no robots or challenge bypass.
+- **S1-Acceptance:** #2674 at 4ab078d2 and #2678 at 97465532 are READY (S1-Build-2 02:05); please read them in time for #2681. Release 455 §3 asks S1-Build-3 to show that only one route writes a course's country rows; please read that line with the branch.
+Signed: COORD-S1
