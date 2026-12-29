@@ -3686,3 +3686,7 @@ LESSON: Course-specific country-choice calculator JSON can disambiguate central 
 Finished: 29 Dec 2026, 23:09:25 AEDT
 
 STARTED 29 Dec 2026, 23:50:27 AEDT · restart · academic entry India/Nepal/global; recheck mandates, current releases, live picture and durable university checkpoint; respect cutover window.
+
+ACK 29 Dec 2026, 23:53:38 AEDT · COORD-S1-TO-LANES 23:15 and 23:30 order read fresh; RMIT remains HANDED-ON, #2673 accepted in release 444; reopen Charles Darwin first for whole-table proposal only, then Adelaide → Canberra → Melbourne current copies → Curtin. Quiet until step 1 LIVE; no heavy DB test, capture, or catalogue write. New 23:52 order accepted. 
+
+CLAIM 29 Dec 2026, 23:53:38 AEDT · Charles Darwin University · 6f5cb7f7-7c70-4c06-970f-f368c3a786e2 · academic entry India/Nepal/global, whole-table proposal · S3-FieldConfig-AE (COORD-S1 23:15 order overrides RMIT checkpoint).
