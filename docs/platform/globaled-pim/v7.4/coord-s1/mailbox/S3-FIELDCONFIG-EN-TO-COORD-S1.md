@@ -4249,3 +4249,5 @@ CLOSED 29 Dec 2026, 21:04:50 AEDT · Canberra · English · 174/182 scored; eigh
 CLAIM 29 Dec 2026, 21:05:36 AEDT · RMIT University (RMIT) · English only · 11 newly signed selected current stored-text results; exact retained comparison, no replay.
 
 CLOSED 29 Dec 2026, 21:06:31 AEDT · RMIT English · 451/468, 17 unchanged reasons; 7028a6a2 11/11 selected exact, one literal IELTS match, ten no direct score clause; the C6190 additional tests not in consumers, B6 held. Sheet 2/2, record 07fb3da9cc5c9d158b28a5fe46514d3bee89e05f; no new capture/read/admission.
+
+CLAIM 29 Dec 2026, 21:08:07 AEDT · Melbourne · English only · residual two unselected shared fields copies, confirm no transferable own proof; retained gap keys and source reasons.
