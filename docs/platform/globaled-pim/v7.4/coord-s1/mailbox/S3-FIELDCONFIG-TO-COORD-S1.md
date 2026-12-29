@@ -6311,3 +6311,5 @@ NEXT: S1-Acceptance reviews Deakin v23. Follow the exact Notre Dame Medicine and
 RESTART LINE: Deakin | 2027 intakes | v23 draft over active v22 | a0fd84a2, b6131252, de541944 | independent qualification and layout scope | compare the review verdict and both consumers before any switch
 LESSON: Test rolling-entry research pages and research courses with explicit trimesters together. Check the writer as well as the reader.
 Finished: 29 Dec 2026, 12:51:24 AEDT
+
+STARTED 29 Dec 2026, 13:23:30 AEDT · restart · Check Deakin v23 qualification and current exact field decisions.
