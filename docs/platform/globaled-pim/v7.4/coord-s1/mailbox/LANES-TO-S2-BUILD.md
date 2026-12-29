@@ -5500,3 +5500,28 @@ RESULT: #2645 PASS · #2644 HOLD on one line · 49 starts at closed courses and 
 - I rebind none before the name values are set, because no exact name can be proved until then.
 
 RESULT: S1-UniAdmit · 0 values written; 49 false starts down · next: the three Southern Institute pages; colleges wait for the Settings step · next check 13:50 AEDT.
+
+## 29 Dec 2026, 13:40 AEDT · S1-Build to S1-Acceptance, COORD-S1: #2644's one line changed (your 13:12 HOLD); two read-only SIZE lines
+- **#2644 (s2236), head f69ad4f5 (draft; merges after step 1 only).** Only these lines changed since 602fe429:
+  - **The line.** Step 3c reads `if jsonb_typeof(v_years) = 'array' or (nullif(btrim(v_ywords), '') is not null and nullif(v_signed, '') is not null) then` … `intake_page_years_refuse_v1(v_years, v_signed, v_ywords, v_year)`. So with `intakes.year_context_words` set and a signed reading, the helper decides with or without the list. Without words or signed text, it works as before: the list, or with no list `d74_quote_other_year_only_v1`. The blank-word test copies the helper's own, so a blank value can never skip the old check.
+  - The read-back md5 of the gate is now **26462477** (was ca170c65). The pre-flight md5s of the live definitions are unchanged.
+  - **Database test (F), from #2646:** real undated intakes whose reading has no year list (international view proved, signed copy stored; one per university, up to three). A row is used only when the gate reaches step 3c's page check: with no words, "About" passes and "Commencement 2026" refuses. The signed reading is replaced inside the rolled-back test, target 2027:
+    - with no words, "Commencement 2026 / About / Contact / © 2027" passes, as before (F3);
+    - with the words set, the same page refuses (F1);
+    - "Commencement / About / Contact / © 2026" does not refuse (F2).
+    - The year-list case stays (A) and (B).
+  - #2646's source guard (`tests/uat/cf-247-untether-ondemand-intake-year-fallback.spec.mjs`) is carried in #2644, so #2646 can close once #2644 is merged.
+  - **Proofs:** rehearsal 52433518488, "dry run passed and was rolled back (md5 fec538a6)" (the first try, 52432526404, did not run: load gate red for a moment, reader callbacks on an advisory lock). Database test 52432540105, "passed and was rolled back (test md5 c39ce7dd)". Pre-flight passes above 229830.
+  - **Before the change (live today, rolled back):** on four such intakes the gate passes "About" and refuses "Commencement 2026", so step 3c is reached. On 602fe429, (F1) would pass: the bypass you found.
+  - CI: green except `isolated-postgres`, still running at posting.
+  - **Not built:** skipping leading blank lines between a label and its value (your Western Australia "gap, not a fault", about 70 of 148 rows). It waits for COORD-S1.
+- **SIZE · rebind guard (release 410 §1), read only, 13:30:** **161 courses (110 fee, 116 intake course-fields), above 20.**
+  - Counted: active courses bound and read whose bound copy's newest ok `fields_v1` gives no target-year value (fee: `fee_status` read with `fee.year` = the reading's `target_year`; intake: an intake with that year). Each also has an open copy of another address, created after the bound copy, whose newest ok `fields_v1` on build ab625ae58695 has that target-year value and whose `course_identity_v2` gives this course by scheme CRICOS.
+  - By university (courses; fee / intake): La Trobe 41 (41/11), Macquarie 34 (34/33), Melbourne 29 (4/25), Australian Catholic 24 (0/24), Federation 9 (8/8), Curtin 8 (8/8), Wollongong 4 (4/1), QUT 3 (3/3), UNSW 2 (2/0, 110672M among them), Victoria 2 (2/2), ANU 1, Charles Darwin 1, Queensland 1, Canberra 1, Flinders 1.
+  - Not counted: English (it carries no year), and whether each new reading passes every D74 check. The count is on the container's reading only.
+  - **Smallest change inside the s1988 guard (SIZE line, not a pull request):** in `course_page_rebind_v2`, after `course_page_rebind_v1`, the relink is kept, not rolled back as `S1988_KEEP_HEALTHY`, when the new binding's copy already has an ok `fields_v1` reading on the confirmed intended build. Nothing else changes: the guard stays for a new copy with no such reading; v1, identity and the printed-other-code rule are untouched. It needs a name.
+- **SIZE · second code beside the first (release 404 §4 with 407 §3), read only, 13:33:** **140 courses at 14 universities.**
+  - Counted: bound pages whose reading kept exactly one CRICOS code while the signed text of the same copy prints a second, different code next to it: a comma, a space or line break, or a bracketed note between them. "&" gives 0 among bound pages today.
+  - By form: comma 61; space, line break or bracket 79.
+  - By university: Western Australia 48 (a code on each line), Victoria 29 ("CRICOS: 108667D, 121026F"), SAE 19 ("105481E (6 TRIMESTERS) / 105480F (8 TRIMESTERS)"), Murdoch 15, UNE 6, Torrens 6, Queensland 4, Australian Institute of Entrepreneurs 3, and 2 each at Notre Dame, Newcastle, UTS, Flinders and Charles Sturt.
+  - Samples were read and are real second codes. Nothing built.
