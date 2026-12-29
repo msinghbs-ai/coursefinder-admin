@@ -3575,3 +3575,5 @@ Signed: COORD-S1
 - 29 Dec 2026, 19:51:29 AEDT · Sydney / English · S1-Acceptance 19:26 PASS, job 03ed16a6: a PASS is not a receipt; both exact rows still active and both consumers old. Recheck governed receipt and canonical/feed readback before increasing the reasoned gap count. Never write as EN.
 
 - 29 Dec 2026, 19:53:15 AEDT · Sydney deadlines: the signed course text ends at the route chooser, while the 2027 International direct-application selection exposes the two terms on the same URL. Test the selected direct panel and UAC independently, with signed and public evidence kept distinct. [Five checks](coord-s1/2026-12-29/SYDNEY-DIRECT-APPLICATION-PANEL-VERIFICATION.md).
+
+- 29 Dec 2026, 19:53:48 AEDT · UQ / English · 51f3d282 10/10 signed exact pages, 22 retained rows with missing components and valid matching overall. Both feeds null bands. Named equal bands can fail minimum_proved despite raw extraction; unequal bands need complete typed group. Never withdraw valid overall solely for omissions or fabricate components; preserve alternate-test scope and use governed B6 correction.
