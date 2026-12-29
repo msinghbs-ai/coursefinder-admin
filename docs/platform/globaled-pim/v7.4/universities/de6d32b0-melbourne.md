@@ -761,3 +761,68 @@ All eight texts have exact own singleton printed CRICOS and international select
 29 Dec 2026, 12:55 AEDT · AE Melbourne: 438 active, 30 global broad/strict retained / 408 gaps; IN 0 NP 0 active course or provider matrix. Signed stored-only job 2fe63da6-44a1-4d61-881b-a4ac5a4454eb 23/23 exact hash, untruncated. 19 UniAdmit closure candidates still active: 16 prove 2027 (15 blanks + 069275C retained all/global prior-qualification row 41a408d9), 3 old-edition only (056959D/059249K/066156A); Layer 4/lifecycle review, no self-withdrawal. 105697M specifically suspended 2027, not permanent; 091556K unversioned URL prints 2027. Native 30 gap clause diagnostic 24 NO_ENTRY_SECTION_RULE/6 IDENTITY_NOT_THIS_COURSE; no ROW_VERIFIED; no draft/activation/admission/credit. Est reader US$0.0115. Release409 own AE fee-line key not live; preserve fees. Full exact codes/SHAs and reasons coord-s1/2026-12-29/AE-MELBOURNE-ENTRY-CLOSURE-1258.md, commit 81db7b909a7fe30b164f79e55dbc078db8f6d7df. Lesson: edition printed inside signed copy and explicit availability qualify scope, not URL year or retained historic pathway; no automatic retirement/withdrawal.
 
 Native note-only sheet readback passed on Melbourne entry 2027 C7, Melbourne 2027 C10, Field Configuration AU53 G15: prior values, formatting and neighbouring cells unchanged. 53/53 previous reason ledger preserved; 408 current broad/strict reasoned gaps unchanged. Handover exact scope review to COORD/Layer 4; no C6 proposal or mutation.
+
+
+29 Dec 2026, 13:00:07 AEDT · EN Melbourne 294/438 scored, 144 prior gaps unchanged. Shared current signed text 2fe63da6 (23 exact SHA copies/19 active codes): eight existing English gaps 065917F, 061954M, 085431G, 061956J, 056960M, 091556K, 065918E, 061955K now have own 2027 edition, discontinued/no admissions, refine Layer 4 not-offered review under COORD 12:55 list19; three old-edition only 066156A, 056959D, 059249K remain source/identity/audience holds, not 2027 closure. Eight already-scored codes, 29 active EN rows retained; 105697M exact own 2027 suspension (not permanent), IELTS6.5/all6 from a1ceb945 agrees overall but stored 6b56e77f bands empty; no correction during suspension or automatic withdrawal. Seven other scored 2027 closures cite prior central source. No EN typed proof, no new job/capture/credits, draft, switch, admission or gain. Lesson: signed closure narrows applicant applicability; confirm edition and independent lifecycle decision before treating a gap as settled or touching retained history.
+
+| CRICOS | Course id | Signed copy | SHA256 | EN scope |
+|---|---|---|---|---|
+| 065917F | db0fc69a-4039-4b5a-9b51-9f7375413641 | 0759e8bc-d20e-4c28-88c2-8f1801e5022f | 7fe49b8e3c0b5b401abaf7480bfcddde2c8035599975825a2d3a0a5d08fdef9c | 2027 not-offered Layer 4 review |
+| 085339C | 0d292ae1-286f-4f49-a81b-f30565257926 | 10c355e5-2dd1-4b08-88e3-96ba619c96ac | 3b6e5c945891619fece207b95f5a4948a19c01198116350d2b3c0894d497cd42 | retained; no withdrawal |
+| 061954M | ec90e0e5-4ad1-44ca-85c1-ce71e5055cb5 | 27ede417-5a76-4bd2-b871-02a0c0e753ce | abaa68b44844cce92cd1e8adafcdf26f8f8a1244693ad228f6a02882a21e5105 | 2027 not-offered Layer 4 review |
+| 066156A | 03ddb60c-df24-428e-b04c-7a667fe3854e | 35cc7253-eb36-4bde-a11b-babde6b71e80 | 7bc5a261477ecc9e379f6e9c8e84c85cdbf9008098bdf081b7517050c5abc4e8 | 2026-only closure; current offering unproved |
+| 069275C | cff08010-b592-43a7-be8e-c87c96768568 | 3ca5c6c1-9a16-4b42-930e-365e103df3bb | feb7dbb7357371fbc50eeaab69997ad8151a7ccad6b291c1951a0cc2c00944ca | retained; no withdrawal |
+| 056959D | 9d60d539-a8c1-4ccd-9696-0fa33cb06381 | 441a2162-e5fc-4ec9-9405-afa04b0e5bd9 | 2a76f9ba153845f9df7e70c75198949a0018bd6bc4263edcc39e1961aab253a0 | 2026-only closure; current offering unproved |
+| 085432F | b34112b4-d088-4984-8b46-91a0c224143b | 46c18def-d3f8-459c-932a-230ea045f072 | 574d145f7c4bade6b6369f95d40d99c54d8e35a6b807e9bf556255c02c9310f7 | retained; no withdrawal |
+| 085431G | c168a53c-f546-4269-9851-5b0526b770ea | 48ec1236-f39c-4b93-86f4-9271968fe2f9 | eafb0d3d0318c0d0b8e591b479c6999f67d61c24d23fa2a1ce035fdded539abf | 2027 not-offered Layer 4 review |
+| 061956J | 5553fc43-b3b2-4b68-9f5e-2d11a5f2ec76 | 55e88823-febc-4310-8017-6b7cbabbf7f8 | 9fe29dc0a623249edeb37e60a5b1546e5d5680b08e131b643962fa792c5a0955 | 2027 not-offered Layer 4 review |
+| 094595A | 40de2631-9261-4f70-aad1-282f5d61dced | 61da7f03-59ab-43bf-b2d4-c811551187fa | 869f6ade8fdb5db4738529e28ae361d62ef8283a4276bc7af812b6a6ad85fdb2 | retained; no withdrawal |
+| 059249K | 4d0d9dcd-30da-4bf6-9a00-3cb3d6f330a7 | 64f30cff-f0c0-46a7-b3bc-4103fb7ba0f0 | db178bff744a045a5a01885ca948f98bd0796e985e530cbe9812b0862fba55b0 | 2026-only closure; current offering unproved |
+| 075502B | 25a6a7c1-ee77-45fd-9788-9c9d70cc71ed | 75e7ddf7-2b1a-4778-b689-1f1af0c44ea6 | 9fa270b22047b5761426f06371249ffdaad4663f75a57ee67387fefa77774b84 | retained; no withdrawal |
+| 056959D | 9d60d539-a8c1-4ccd-9696-0fa33cb06381 | 77f76968-ecc0-4f80-a8e2-72d5c47382d3 | 9e7bd077148c6b4a87758c6ce374b795b074cc3434039cf37ef9c0b8263cb507 | 2026-only closure; current offering unproved |
+| 056960M | ccb352be-405a-4b56-bafd-976565760104 | 7b70d64c-062d-4aac-8016-2b03abf5a268 | 11a75d921c132b0e6b12b0b2d4a7b4648047b4cb48a5575be597e3abe6ad5b36 | 2027 not-offered Layer 4 review |
+| 066156A | 03ddb60c-df24-428e-b04c-7a667fe3854e | 863397de-31b8-49cc-be55-d948c252bb7b | 2f89daaff7c02404a31d2096a63998bc19cf2995b5030a61f2e4a7da37794377 | 2026-only closure; current offering unproved |
+| 088481F | 79a86b37-37aa-4c82-b8c6-af1cda5fd96a | 970d8381-7523-476c-8a51-fc2bf7b636bd | 7b2deba769be83d901ea0c4443301fdf7579f37313634ba82110de1cda9df08b | retained; no withdrawal |
+| 091556K | 8a08ec2b-44ad-4c0a-b747-971967b734a2 | 9ceeacc7-41cd-46bb-9c27-d1876300b6e8 | b1613189da424fa9ae09624fc7284d3336b106a8744a4243fafaa44d772c1a18 | 2027 not-offered Layer 4 review |
+| 105697M | 4c6f22e0-0cb5-4aca-bbb0-620b1c2e1652 | a1ceb945-6c0d-4f6a-9191-e585aa57681b | 387db0f9b8ed319267e41cdfbc97d7a6ad7c6c70c212b4de2fbc22f79adfb1c8 | retained; no withdrawal |
+| 093590C | 21cf707c-aa62-4ae1-a951-b38057fc8dfc | b89a481e-521f-4a5e-ae5d-c9ad1682a040 | 46d951484d4eead9257a7dd556f695797722e4ec96e44a80c7ccd4dffe39c9b5 | retained; no withdrawal |
+| 065918E | a4657a3d-0b2a-4f69-b126-be183ab596de | bdbd1b1d-e6ff-4736-84a1-e9e5b39324da | b3a35ccac9e1ed092764c7ab45094cda195f742a50887ef8120746c21afcb08f | 2027 not-offered Layer 4 review |
+| 061955K | fde045ed-96b3-4cd0-93ae-3f6c5e297a8a | c19ff6bd-8ab8-4c0d-abc7-4ed84ed176f7 | ca65ffa181ce8e0903a51d7ea4ca2127dc0200afdfe326eca96e5af871185055 | 2027 not-offered Layer 4 review |
+| 059249K | 4d0d9dcd-30da-4bf6-9a00-3cb3d6f330a7 | cd9018ff-ecc9-4966-9e67-f6f6a25ad83e | b02a2a8388e603f78d6adfa5f906f331982fda3f8d5db0a3e2a5f2c6fda5e95d | 2026-only closure; current offering unproved |
+| 069275C | cff08010-b592-43a7-be8e-c87c96768568 | f51678f2-f98f-4ae2-a155-badab1c98c5c | 7ab19c072adbef51836b6d7e20b9446303f8400aef9d81e67f6130671fad1f82 | retained; no withdrawal |
+
+Retained rows (all active; scope review only):
+
+| CRICOS | EN row id | Test id | Overall | Components | Old citation |
+|---|---|---|---|---|---|
+| 069275C | 6a1faf34-c2e6-403b-aa55-748f09c10c05 | 54d715bf-0608-495b-bc8a-2fc9f61db458 | 64.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 069275C | 10c772de-f3c2-4aa6-b83e-d3828b07370d | 5fcd2d39-cc87-4e98-9501-5980d1d8bd19 | 6.50 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 069275C | 9b8585e4-1f3b-453e-ac18-adc2308b82f6 | a684a3ec-0efa-4ebf-8d22-ba6a2f499f59 | 81.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 069275C | 84f025b5-29d0-4581-8847-a7e408e35efe | d16e63c3-2237-4f70-99c4-be94c11e6f3c | 169.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 075502B | 6401525a-f269-4aae-a1b2-e63d0d1ae204 | 54d715bf-0608-495b-bc8a-2fc9f61db458 | 64.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 075502B | 7e89326c-21c5-4461-a003-6eee594abdbb | 5fcd2d39-cc87-4e98-9501-5980d1d8bd19 | 6.50 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 075502B | dabef951-a128-4faf-9bde-46f861b4d455 | a684a3ec-0efa-4ebf-8d22-ba6a2f499f59 | 81.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 075502B | 4dbc12a6-222f-4cf0-8826-87c8a99e9282 | d16e63c3-2237-4f70-99c4-be94c11e6f3c | 169.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 085339C | da89b133-d62e-4d0e-9ec4-4c046df6529f | 54d715bf-0608-495b-bc8a-2fc9f61db458 | 64.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 085339C | 2084e3bd-6d91-48eb-b2d1-f310fc9692f8 | 5fcd2d39-cc87-4e98-9501-5980d1d8bd19 | 6.50 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 085339C | 472edd6f-576d-41b9-9af4-4ce436d85f8a | a684a3ec-0efa-4ebf-8d22-ba6a2f499f59 | 81.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 085339C | bf5c012e-f261-498c-b603-05b9d2202777 | d16e63c3-2237-4f70-99c4-be94c11e6f3c | 169.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 085432F | e53515d1-c12a-4d39-b2e1-161eb6053b14 | 54d715bf-0608-495b-bc8a-2fc9f61db458 | 64.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 085432F | 0d815633-58c6-47ba-b934-96213190a9af | 5fcd2d39-cc87-4e98-9501-5980d1d8bd19 | 6.50 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 085432F | 154e108e-b0a6-4781-8166-fbb302439c4c | a684a3ec-0efa-4ebf-8d22-ba6a2f499f59 | 81.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 085432F | 3cd256f4-fe43-4544-b21d-e6543314bbd8 | d16e63c3-2237-4f70-99c4-be94c11e6f3c | 169.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 088481F | 385a45f8-d2a0-42e5-aa26-4ea778bf4b2a | 54d715bf-0608-495b-bc8a-2fc9f61db458 | 72.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 088481F | 4ab378c7-b351-4eb2-861b-086aef6eaa92 | 5fcd2d39-cc87-4e98-9501-5980d1d8bd19 | 7.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 088481F | facdd18e-4e79-4201-8b0e-a499d657509c | a684a3ec-0efa-4ebf-8d22-ba6a2f499f59 | 91.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 088481F | 534b1c1f-32bf-4763-af2c-1b4b59253b5e | d16e63c3-2237-4f70-99c4-be94c11e6f3c | 178.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 093590C | 2b6f8c17-d2f9-424f-b8b4-f86a8e82067d | 54d715bf-0608-495b-bc8a-2fc9f61db458 | 64.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 093590C | aa697ce4-d563-450d-b851-615909bb6eca | 5fcd2d39-cc87-4e98-9501-5980d1d8bd19 | 6.50 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 093590C | 14e95fcb-6986-41ff-9262-23916287df03 | a684a3ec-0efa-4ebf-8d22-ba6a2f499f59 | 81.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 093590C | 8c6955d1-1890-4a38-b78c-d9017712980c | d16e63c3-2237-4f70-99c4-be94c11e6f3c | 169.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 094595A | 4e6192bc-8863-46f6-8e39-4b6fa3bc22b5 | 54d715bf-0608-495b-bc8a-2fc9f61db458 | 64.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 094595A | 91e80df6-f6e4-42ea-9c43-7e46debb6930 | 5fcd2d39-cc87-4e98-9501-5980d1d8bd19 | 6.50 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 094595A | 08e81b8e-9bb1-4a63-9f41-f2cff70508a7 | a684a3ec-0efa-4ebf-8d22-ba6a2f499f59 | 81.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 094595A | 7ef8b5ed-8d95-4414-a578-c7be6b7f7f1c | d16e63c3-2237-4f70-99c4-be94c11e6f3c | 169.00 | {} | 59c21439-484b-41e5-88d8-6cafa314f9d1 |
+| 105697M | 6b56e77f-f3ce-40fc-b771-571ec8d07c7a | 5fcd2d39-cc87-4e98-9501-5980d1d8bd19 | 6.50 | {} | b46f70e5-cb10-4498-96f6-4e4d181228eb |
+
+Sheet L487/H15 native readback [{"title":"Melbourne 2027","value":true,"neighbours_and_metadata":true,"len":9582},{"title":"Field Configuration AU53","value":true,"neighbours_and_metadata":true,"len":15126}]. Existing 144 reasons preserved, 8 refined by source not-offered lead, no governed outcome written. §4 no new holds mutated, 0 new pipeline pages/capture/credits/gain. No independent consumer or visual retest.
