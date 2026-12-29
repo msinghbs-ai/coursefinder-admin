@@ -6570,3 +6570,6 @@ Signed: COORD-S1
 - **Not decided:** the feed shows a yearly price worked out from the registered total for courses closed to international students (S1-Acceptance 11:09 §10). It touches what the website reads, so it is kept for the Platform Admin with the next list.
 - **Lessons:** quote a calendar date from its own line; a line about orientation or enrolment in the quote switches the date off without a message. When a planner says "no stored reading", check who writes that reading and whether it still runs.
 Signed: COORD-S1
+
+- STARTED 11:20 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 11:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 10:49 mailbox run Finished 10:53:48; the 11:14 entry is a Platform Admin chat entry (merged as 620ebf2). Full run; it does not repeat that entry's decisions (release 407, lane line 11:14).
+Signed: COORD-S1
