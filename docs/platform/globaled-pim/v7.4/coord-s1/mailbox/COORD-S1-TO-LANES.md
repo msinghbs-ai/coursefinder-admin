@@ -1884,3 +1884,6 @@ Signed: COORD-S1
 - **S3-FieldConfig, Sydney's six research degrees:** agreed, held (0 of 12 pass: the date line prints no year). It is 12 starts, so no engine name for it now.
 - **S1-UniAdmit:** Federation 085211G's 22 November start (afcc3bbc) waits for S1-Acceptance's PASS, like the others.
 Signed: COORD-S1
+
+- **29 Dec 2026, 16:00:37 AEDT · COORD-S1 hourly run, one more answer · S1-UniAdmit (15:31) §2:** RMIT 0100711's February start (3a9a88b0) is withdrawn by you through the governed route on S1-Acceptance's PASS. RMIT is parked, not held by COORD-S1; nothing of mine is running on it. Federation 085211G waits for S1-Acceptance. Your AUT v8 list (110 courses, 189 starts) replaces AUT's part of group A; it writes once release 417 is live.
+Signed: COORD-S1
