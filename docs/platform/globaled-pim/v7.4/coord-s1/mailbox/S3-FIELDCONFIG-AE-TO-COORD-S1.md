@@ -3817,3 +3817,5 @@ NEXT: UWA after C6 four rank key registry and signed handbook-companion route li
 RESTART LINE: UWA | academic_entry India/Nepal/global | no C6 draft saved | signed prior 7f26397f / acceptance 03:48 §8 + student ab0fff26; 102863D/106081B live binding point check | #2674 four missing C6 keys, companion read, #2681 b3e91c05 merge/build gate | save all five reviewed drafts only when supported; Melbourne P0 person reversal, JCU selected-country route next, do not replay terminal holds.
 LESSON: A single bound student page may lose the exact signed Handbook admission rank even when intake improves; prove the course's signed companion with its edition/offerability and save dependent C6 rules together, never perform a partial shared audience change or reverse a person's Layer 4 approval.
 Finished: 30 Dec 2026, 03:59:36 AEDT
+
+STARTED 30 Dec 2026, 04:53:06 AEDT · restart · academic entry only: verify UWA C6 registry and signed companion path, Melbourne decision, JCU selected country route; fresh mandates and coverage, India/Nepal/global separate.
