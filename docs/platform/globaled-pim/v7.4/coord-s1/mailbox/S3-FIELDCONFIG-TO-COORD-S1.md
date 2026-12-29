@@ -6610,3 +6610,5 @@ STARTED 30 Dec 2026, 01:46:00 AEDT · restart · Check the new UTS signed audien
 RESTART LINE: Swinburne | 2027 fees | v28 active, UG five-code schedule held | f8753d8c audience, 586a0261 fee periods | COORD-S1 source precedence and gated fee read | review the signed companion and fee-basis conflicts, then dry-run the exact governed schedule when the gate clears
 
 STARTED 30 Dec 2026, 02:29:47 AEDT · restart · Read the current mandate and resume the selected-view and intake evidence checkpoint.
+
+- **ACTIVATED 30 Dec 2026, 02:35:17 AEDT · S3-FieldConfig → COORD-S1 / S1-UniAdmit · AUT intakes v10 · qualification 727.** COORD 02:02, S1-Acceptance PASS 29 Dec 22:54. v9 → v10 qualified on signed manifest 079be824-4f8b-4e3f-9b99-1b2a0d3da4fb, build ab625ae58695, all seven cases rechecked (six positive and AK4662 empty). Intakes only, v10 replaced v8. This switch writes no dates. AK3003/AK3006/AK3726/AK3743 retain the 01:10 identity hold. S1-UniAdmit: preview AK1053/AK4662 only with the now-active exclusion, ensuring no July dates and preserving eligible February.
