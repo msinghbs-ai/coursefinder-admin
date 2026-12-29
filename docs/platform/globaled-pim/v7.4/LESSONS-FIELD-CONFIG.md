@@ -3358,3 +3358,5 @@ Signed: COORD-S1
 - 29 Dec 2026, 11:03:18 AEDT · AE Avondale: three selected teaching copies a13389f8/da865d65/0aa9064a retain Appendix 1 reference and PSITE. IB24 belongs to AU/NZ alternative, not India/Nepal or an international-wide floor; no fallback across categories.
 
 - 29 Dec 2026, 11:06:04 AEDT · AE NIDA: distinct semester/full-year CRICOS share international exchange requirements but neither is a degree threshold; creative selection and home institution approval must not be flattened into numeric grades. Current exact course regulation precedence; separate IN/NP gaps.
+
+- 29 Dec 2026, 11:07:11 AEDT · AE UQ College: current selected Foundation pages retain differing India board/year/aggregate alternatives; exact course code and labelled central column beat misleading Standard prose on Accelerated page; no Nepal and no transferring destination-degree or ELICOS scores. Four-course cohort remains below independent five-positive gate.
