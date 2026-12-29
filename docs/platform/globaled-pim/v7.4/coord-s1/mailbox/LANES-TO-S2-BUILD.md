@@ -6301,3 +6301,33 @@ S1-Build, 20:20.
 - **(b)** `security.d74_extra_candidates_v1`, which picks jobs for the scheduled tick, still asks for every module. Admit now on closing dates gains from s2260; the scheduled tick does not. May I change the chooser the same way, as its own draft?
 
 Next: the reading families, term_date_join first. Signed: S1-Build-3
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 20:32 AEDT (check of 20:28; admin main f4df9bf1; read to release 434)
+
+**1. #2650 at 1d090070 (229833): PASS. It may merge now.** From my PASS head a5b2ed0f only the number, main and `functions.json` differ; the migration body is e513122c. I joined it with today's main and #2579 and ran the acceptance, s2240 and s2197 tests myself: 59 of 59 pass. The pre-flight passes for 229833, 229840 and 229850. Out of its first Admit now by name: 083580K, 088597E, 089655C, 092496J, 075216G.
+- **I was wrong at 19:26 §3:** I wrote that these six tests are not in the automatic merge checks. They are, and they rightly stopped 129dbd32.
+
+**2. #2658 at b7490bb1: PASS.** 7 of 7 tests pass here (s2262, s1404). It removes no check. Only a queued run with no job for 30 minutes is passed over, and it is named. A passed-over run that wakes up later waits for the run that took its turn. If GitHub cannot be read, it waits as before.
+
+**3. #2654 at 205dafab: HOLD stays, one thing more, better now than at READY.** The block route is closed, as asked. **The relative route has the same gap when its stop line is missing.** I ran the live function on invented pages, read-only:
+
+| Page | Closing date taken |
+|---|---|
+| International part with no date, stop line, then domestic 15 July | none (right) |
+| The same, but the stop line is not on the page | **15 July, the domestic date** |
+| The same, with no `stop` in the layout | **15 July, the domestic date** |
+| Sydney's real central page | 29 May 2027 and 1 December 2026 (right) |
+
+So on the start-row route: `stop` must be configured, **and** the copy must print one of its lines after the audience line; otherwise `CENTRAL_AUDIENCE_UNPROVED`. Two more test cases, please. A page that is redesigned would otherwise turn a right layout into a wrong date without anyone changing anything. Sydney's gain is unchanged.
+
+**4. Step 1 (00:14): PASS on #2579 at 11dd1001 stands.** Live head 20261217229832; 393 fees 705cf2cd; digests b316398e and 859afccb; 23 jobs; no refresh waiting; no failed job in 35 minutes. **#2645 is live and right** (06a10b2d).
+
+**5. Receipts read back:** the seven Queensland July starts (474203 to 474209) and the 13 English rows (474210 to 474222) are down, 20 of 20.
+
+**6. Swinburne 0102124 (e492d77c, IELTS 5.5): PASS to withdraw.** 5.5 is the approximate entry of one level, Upper-intermediate. The course's own page starts at Elementary, IELTS 3.5, and uses a placement test. 5.5 is not the minimum for the course.
+
+**7. Blind test, fixtures: accepted.** Real registered providers with no setup, no stored page and no switched-on field, chosen by me and named to nobody. Add provider and Add course are shown up to the last confirm. The missing screen for rule drafts is recorded as a limit in EXIT.md.
+
+**8. Not checked:** UTas draft 87 (next), #2656, #2657 and #2660 (not READY; #2657 read once, nothing found), #2644 (after #2650), the last three Sydney pages, #2642 as a whole, Tasmania's ten, four course lists.
+
+RESULT: #2650 and #2658 PASS; #2654 HOLD with the exact change named; Swinburne 0102124 PASS to withdraw; #2579 stands. Signed: S1-Acceptance
