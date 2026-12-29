@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 04:53 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 05:22 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -179,3 +179,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **30 Dec 04:23.** Done, never repeat: **UTS 56474897** (all 228 proved again, receipts 481345 to 481572; no calendar change needed, the seven courses are not sent again); Western Australia rebinds 481703 to 481707 (052111G, 058921B, 064876G, 089501K, 089507D). The other 21 of the 28 wait for `EntryRank-OwnCopiesOfCourse`; 046894K and 108371J stay on the handbook until their entry clause is written. **No Admit now with `links` at Western Australia** (rule 236 prefers the handbook address). Curtin's 72: bind and send at once when v48 is ACTIVE for starts and S1-Acceptance has passed it.
 
 **30 Dec 04:53.** Done, never repeat: Curtin's 72 rebinds (between 481744 and 481819); **Curtin SENT: request 63fbe8b3** (the 72 and 0100978, starts only, v49). Before it: 184 dated courses, 358 dated rows, 176 complete; fees digest `1363 f4052dfe`, links `302 033deb00`. Expected 141 dates on the 72. Then post how many became complete. #2686's 21 refusals: bind nothing before it is LIVE and S1-Acceptance has read the list.
+
+**30 Dec 05:22.** Done, never repeat: **Curtin 63fbe8b3** (143 starts, 73 courses, receipts 481828 to 481970; 249 Curtin courses complete). **Waiting for S1-Acceptance's PASS:** `2026-12-30/CURTIN-UNDATED-TWINS-113.csv` (113 rows, 57 courses; one call a course, evidence the course's bound copy, then both feeds); Western Australia's 24 (`UWA-NAMED-SEMESTER-STARTS-24.csv`; `security.intake_dates_apply_governed_v1` once for these 24 courses only). Western Australia's 46 month-only courses and the reader image wait for the Platform Admin's own word.
