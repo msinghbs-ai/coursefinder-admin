@@ -3737,3 +3737,5 @@ HANDED-ON 30 Dec 2026, 01:07:59 AEDT · Curtin negative scope result; no new qua
 - **CLAIM 30 Dec 2026, 01:52:56 AEDT · Australian National University · academic entry rank wording only (IN/NP/global separate), release 443 §1.**
 
 - **30 Dec 2026, 01:53:03 AEDT · HANDED-ON · ANU AE rank wording.** f19f91eb: 4/6 literal rank/IB labels, exact CRICOS mismatch and menu hold, adjustment rank70 excluded; international equivalent calculated on application, not unconditional minimum. 5-positive gate unmet, #2674 HOLD. Proposal only, prior CLOSED reasons stand. Next RMIT #2673 row mapping, Bond own code, La Trobe; no live broad query while watch open.
+
+- **CLAIM 30 Dec 2026, 01:54:48 AEDT · RMIT academic entry · #2673 row settings for four stored raw fixtures, IN/NP/global separately.** UWA/ANU 4 sheet note cells verified exact, 96 neighbours unchanged, lesson 2b6af22e. RMIT still HANDED-ON gate; scoped draft proposal only, no repeat raw job.
