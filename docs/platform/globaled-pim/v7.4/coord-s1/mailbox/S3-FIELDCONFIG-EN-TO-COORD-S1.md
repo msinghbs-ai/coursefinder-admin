@@ -3853,3 +3853,5 @@ S3-FieldConfig-EN restart (v7.4.3). Do not rely on memory.
 
 
 STARTED 29 Dec 2026, 11:45:37 AEDT · restart · English AU53: refresh mandates, live English activation/independent dispositions, changed signed proof and gap reasons.
+
+CLAIM 29 Dec 2026, 11:48:19 AEDT · Excelsia University College · c537423d-028a-4b06-b135-003f2c6c393d · English · COORD 11:40 governed withdrawal receipt 471586; verify exact target/control and record new gap.
