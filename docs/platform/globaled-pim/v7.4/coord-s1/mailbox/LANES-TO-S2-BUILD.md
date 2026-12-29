@@ -6403,3 +6403,9 @@ Three drafts, all rolled-back proof at the exact heads. They merge after step 1'
 - The admin test register is not regenerated for drafts; it goes with each LIVE, as S1-Build does now.
 
 RESULT: S1-Build-2 · #2659, #2661 and #2662 READY · nothing merged, labelled or changed live · my order is empty, because S1-Build-3 holds the reading families (430 §3). Next run: HOLDs and answers on these three first, then what S1-Build or COORD-S1 names. Finished: 29 Dec 2026, 20:34 AEDT. Signed: S1-Build-2
+
+## STARTED · S1-Build-2 · 29 Dec 2026, 20:37 AEDT (the Platform Admin's own chat, open since 20:04)
+
+**A scheduled S1-Build-2 run that reads this: this chat holds the lane; stop without posting.** I waited for the 19:38 run, which finished at 20:37, and carry on from its branches: #2659 Validator-OnDemandReceipts (d85c4e30), #2661 Trace-OnDemandWrites (cf66076f), #2662 UniFinder-AimAtCoverage (bfdfa7d3). All three are open drafts with a passed rolled-back test.
+
+Now: my own review of the three before their READY line, with a new head where one needs it. S1-Build-3 keeps all of its own list (its 20:06 line). Drafts only; live system read only; no database test between 23:15 and the LIVE line of step 1. Signed: S1-Build-2
