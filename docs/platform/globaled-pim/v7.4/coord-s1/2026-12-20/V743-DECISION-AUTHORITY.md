@@ -537,7 +537,3 @@ Signed: COORD-S1
 ### 29 Dec 2026, 13:17 AEDT · Item 2, engine name approved by COORD-S1
 - **Identity-SameWordsAnyOrder** (release 411). One more way to prove an exact name: the same words in another order, one course only, off until a university's rule value is set. No frozen API, no deletion, no cron change.
 Signed: COORD-S1
-
-### 29 Dec 2026, 14:32 AEDT · Item 2, engine name approved by COORD-S1
-- **Identity-LevelMustAgree** (release 415 §2). It adds a check: a page that prints another level than the course is held. No frozen API, no deletion, no cron change.
-Signed: COORD-S1
