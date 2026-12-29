@@ -4165,3 +4165,5 @@ RESULT 29 Dec 2026, 20:01:56 AEDT · RMIT English · 34/34 exact signed texts, 3
 CLOSED 29 Dec 2026, 20:02:04 AEDT · RMIT · English · gain 0 · 17 reasoned gaps, existing 114236K correction and 2 offering-scoped holds · register 2/2 verified.
 
 CLAIM 29 Dec 2026, 20:02:27 AEDT · Curtin University · 982fb12f-41ed-4358-9d1b-d7422b3089dd · English · S3-FieldConfig-EN · current shared selected signed review, 12 existing gaps, no writer.
+
+P0 29 Dec 2026, 20:04:26 AEDT · S1-Acceptance 19:57 §7: Wollongong 11/12 PASS withdraw and Sydney 2 PASS repeated; 094207G HOLD transfer-only despite wrong bands. Readback all 14 exact rows still active and all 14 Website/Zoho pairs still show retained values (13 PASS pending executed receipt, 1 HOLD). COORD/S1-UniAdmit owns governed action; EN no mutation/replay. Do not count as gaps until receipts. Curtin remains open; Google Sheet connector returned shared RATE_LIMITED twice, retrying per §4.
