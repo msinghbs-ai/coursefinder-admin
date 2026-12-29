@@ -6869,3 +6869,14 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 16:53:17 AEDT · COORD-S1 mailbox run (scheduled 16:49). Records #6757 merged as b5c02491 at 16:53:10, read back against main: release 421 (the only one after 420; no 422), the 16:51 lane line, the 16:51 log entry, the item-2 record (Reader-DateFormatQuotedLiteral) and one lessons entry, each present once; no conflict markers. Live: none. Needs Platform Admin: nothing new.
 Signed: COORD-S1
+
+## 29 Dec 2026, 17:02 AEDT · Hourly run (scheduled 16:55, Platform Admin chat), and his 17:00 question
+- **His words, 17:00:** "How are going to finish by tomm if design v7.4.3 is not fully finished and validated."
+- **Answer given:** v7.4.3 does not finish on 30 December. That day is step 1, one reading family at two universities. None of the five exit criteria is signed. Filling data does not need the design finished; what holds the ready fixes is step 1's place in the order.
+- **Decision:** step 1 moves from 05:14 to 00:14 on 30 December (release 422 §1), inside his approval of 28 December ("on 30 December, once S1-Acceptance clears it"), same three conditions, 05:14 as the fallback.
+- **Promises:** New Zealand repairs drafted (done, #2649 and #2650, 16:40); UNSW has its PASS on the code and on all 117 fees, with two conditions, one met (done); two more current lists (done, UNSW 174 and Swinburne 171, with Adelaide 241).
+- **Correction:** COORD-S1 reported the "not listed" counts at 15:10 and 16:05 as if most of those gaps could not be filled. S1-Acceptance's sample does not support that.
+- **Found:** application deadlines, 5,940 courses, held since 23 December because a comparison was not run again on the new reader build, and configured at one university only.
+- **Live writes by COORD-S1:** none.
+- **Lesson:** the hourly table must carry every course field, or an empty one stays unseen.
+Signed: COORD-S1
