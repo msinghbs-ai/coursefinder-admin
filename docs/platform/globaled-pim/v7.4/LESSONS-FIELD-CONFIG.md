@@ -3961,3 +3961,5 @@ Signed: COORD-S1
 - 30 Dec 2026, 09:10:45 AEDT · EN CSU 107952G shared 6579589e/f53bcf07 recovers exact own CRICOS and standard ELP after five shell captures; 2026 page display and actual old pin remain. Combine exact own source and central PG policy only after eligible binding and edition/typed group proof; do not replay 117250K/117253G refused layer4 binds.
 
 - 30 Dec 2026, 09:11:59 AEDT · EN Macquarie 235818c7/820b1a80: vertical IELTS band/Minimum score required rows require checking adjacent named lines, not one-line numeric regexp. 3 own complete matches, fourth no-code domestic view rejected; retain no-score refs as no proof, not contradicting policy.
+
+- 30 Dec 2026, 09:13:46 AEDT · EN UWA 077502G cda852bc/7f8bd5db: own current Handbook explicitly prints professional higher IELTS/PTE and unavailable 2027; both APIs still display five central default groups. Independent review must consider whole requirement set and offering eligibility, never use future edition score to fill unavailable current year. Parity is not correctness.
