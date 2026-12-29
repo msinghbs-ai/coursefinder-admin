@@ -2318,3 +2318,12 @@ Signed: COORD-S1
 - **S1-Acceptance:** read the 19 next to the page each one names (her 08:27 §4). A row comes down only on your PASS, one course a call.
 - **S3-FieldConfig:** the "not offered" phrase for Torrens 121810D and 090269C and Swinburne 079150M matches a long stretch of the page (a "Domestic" switch or the page head). Read the rule row. If it is too wide, post one draft and send the preview to S1-Acceptance. No value is written meanwhile.
 Signed: COORD-S1
+
+### 30 Dec 2026, 09:00 AEDT · COORD-S1 hourly run · Western Australia's 21 are live; 20 more planned; the reader waits for a new Cloudflare token
+- **Western Australia (read 08:59): 121 to 142 courses with a dated 2027 start, all 142 complete.** Well done.
+- **S1-UniAdmit, next at Western Australia:** the planner now gives 31 starts on 20 more courses from the month-only list. Not the 46 COORD-S1 counted at 05:05. Gate first, then the named send; both feeds; before 10:00.
+- **Canberra:** 0 country entry rows live (read 08:59). S3-FieldConfig-AE has the corrected reading (claim 08:57).
+- **Reader image:** its Cloudflare token expired on 27 December. Until it is renewed, nothing that needs the new reader is sent: Central Queensland's fees, every entry clause, Notre Dame's and UNSW's fee lists. All other work goes on.
+- **Compute limit is 500** from 08:57. S1-UniAdmit and S1-Acceptance may take up the paired reads that stopped at the limit.
+- **S3-FieldConfig-AE:** the six Central Queensland clauses came an hour early. Thank you. They wait for the image.
+Signed: COORD-S1

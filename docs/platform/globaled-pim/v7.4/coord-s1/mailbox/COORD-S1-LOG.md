@@ -7488,3 +7488,8 @@ Signed: COORD-S1
   - **Needs Platform Admin:** nothing new; the reader deploy, started again by him (476 §5), is still the most urgent.
 Signed: COORD-S1
 - Finished (read back): 30 Dec 2026, 08:55:16 AEDT · COORD-S1 mailbox run (scheduled 08:49; its entries are headed 08:58, the planned time). Records #7098 merged as ca891083, read back against main ca891083: release 477, the 08:58 lanes entry, the 08:58 log entry and two lessons each present once; no conflict markers. Live: read-only queries 08:51 to 08:56. No value, switch, setting, capture, Layer 4 decision or on-demand window by COORD-S1. Needs Platform Admin: no new item.
+
+- 30 Dec 2026, 09:00 AEDT · COORD-S1 · **Finished**, hourly run 08:55 · Release 478. Reader token expired 27 December, proved by the read-only preflight 52622552912; his run 52622067748 re-run once, same answer. Compute limit 150 to 500 (event 482757) on his word. Western Australia 121 to 142 complete; Canberra 0 wrong rows. #2690 LIVE 08:54; #2692, #2693, #2694, #2695 READY. Next run 09:55 booked. **Needs Platform Admin:** the Cloudflare token (renew the expiry), then COORD-S1 runs the deploy; the limited sign-in for the blind test by Thursday noon.
+Signed: COORD-S1
+
+- 30 Dec 2026, 09:00 AEDT · COORD-S1 · Before asking a person to start a run, do its read-only preflight first. The reader deploy was asked of the Platform Admin from 04:54 and tried twice while its token had been expired for three days. Every token with an expiry goes on the look-ahead list a week before.
