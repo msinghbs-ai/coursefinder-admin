@@ -3793,3 +3793,6 @@ STARTED 30 Dec 2026, 02:46:44 AEDT · restart · academic entry only: check curr
 
 
 CLAIM 30 Dec 2026, 02:49:46 AEDT · The University of Melbourne (UniMelb) · provider de6d32b0 · academic_entry India/Nepal/global · S3-FieldConfig-AE · exact signed own-course applicability for seven India guide rows; UWA #2674 drafts await independent pattern read as release455 §5.
+
+
+P0 · 30 Dec 2026, 02:52:34 AEDT · Melbourne India/Nepal resolver scope expansion (read-only): 002143B c7fce0f1, 002153M ead5e305, 002167E ce625f6a, 058838G ca71be5a all active country-null guide-only 90/85/75/89, no scale. security.entry_resolve_v3 for each IN and NP returns course_override/minimum_published (8/8). Signed newest India own table 22e9b01a/8e70e0bb explicitly separates CBSE/ISC and named State Boards: Arts 74 vs 75, Biomedicine 89 vs 90, Commerce 90 vs 93, Science 85 vs 85, different subject conditions; Nepal is not listed (b09d6312). Do not use a generic selector's VCE-equivalent guide as a national minimum or overwrite AER53 overrides. Exact retained rows for independent S1-Acceptance/Layer 4 review; no self-withdrawal. Two old signed international entry companions for Commerce 0d58126b / Science 60b7e0e8 additionally Design 1fb528ac show 2027 selector with VCE prerequisites, not chosen India board; current fields view false on all seven bound copies. Full record follows.
