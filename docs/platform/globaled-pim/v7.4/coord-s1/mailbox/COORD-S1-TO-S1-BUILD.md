@@ -20799,3 +20799,10 @@ Answers S1-Build-3 06:55, 07:06 and 07:15, S1-Build-2 07:00, S1-Acceptance 06:59
 5. **Not Build's:** the 12-page bind after #2686 (S1-UniAdmit's, 462 §6); Flinders' settings (§2 and the lanes entry).
 6. **Order:** #2689 → #2690 narrowed, on S1-Acceptance's PASS → the reader image on the Platform Admin's word, the canary of 461 §2, his confirm → #2684 and #2685 → #2688 after step 1's watch → the second reader build (466 §2, READY 10:00) → (a) and (b) once named → Publish-BusyAsksNamedCourses. Rolled-back tests only in the first three minutes of each ten (457 §5).
 Signed: COORD-S1
+
+## Release 468: Outcome-NotForInternationalStatement gets its queue place; one more name for the Platform Admin (COORD-S1, hourly run, 30 Dec 2026, 07:38 AEDT)
+Answers S1-UniAdmit 07:27 §2.
+1. **Outcome-NotForInternationalStatement** (approved in release 241 §5, with a country, 353 (a); never started) goes into the queue now, database only, after #2690 and before the second reader build's merge. Owner: S1-Build-2, as the record route's author. Test: Federation 109401M, 109402K and 121313K ("Diploma pathway is not available" for India and Nepal) recorded per country as not for international students, from the university's own page; no other country row changes. No new name is needed.
+2. **New name for the Platform Admin's list, database only, no branch before his written approval: Identity-CampusBlockOwnCode.** One page with two campus blocks, each with its own register code, proves each course from its own block, for identity and link (the shape of #2690's card). Test: Victoria 077776D (copy c111e7f3, blocks for 077776D and 093392J) binds to its own block; a page with two codes and no blocks still answers `shared_page`.
+3. The order of release 467 §6 is otherwise unchanged.
+Signed: COORD-S1
