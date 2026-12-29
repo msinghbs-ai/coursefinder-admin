@@ -3490,3 +3490,5 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 ```
 
 STARTED 29 Dec 2026, 13:54:31 AEDT · restart · Re-read mandates and latest decisions; verify AE scope, then next university by live gap order.
+
+CLAIM 29 Dec 2026, 13:56:10 AEDT · UNSW Sydney · 22657140-1cb0-4fa7-91df-90518ea8b35b · academic entry IN/NP/global · S3-FieldConfig-AE · 317 broad gap: exact central matrix and layout stop-heading proof on current signed copies; #2645 independently PASS but not LIVE; no fee rules change.
