@@ -6813,3 +6813,5 @@ Signed: COORD-S1
   - **Liveness:** S1-Build 15:48 (work run RESULT). Not silent.
   - **Needs Platform Admin:** nothing new. As the 15:40 entry.
 Signed: COORD-S1
+- Finished (read back): 29 Dec 2026, 15:52:31 AEDT · COORD-S1 mailbox run (scheduled 15:49; its entry is headed 15:55, the planned time). Records #6740 merged as c9441af6 at 15:52:01, read back against main: release 418 and the 15:55 log entry each present once; no conflict markers. Steps 3 and 5 only (the 15:19 hourly run had no Finished line at reading). Live: none. Needs Platform Admin: nothing new.
+Signed: COORD-S1
