@@ -857,3 +857,9 @@ Sheet L487/H15 native readback [{"title":"Melbourne 2027","value":true,"neighbou
 
 - Melbourne starts v68 (run 13, event 473656) retired. Its mining label does not alter the v67 reader. Signed control `ad14db35` contains an application due date, with no new dated start.
 - Melbourne entry v69 (run 16, event 473657) retired. The percentage pattern names the guide edition, and signed copy `428f8d65` has separate IB scores rather than a common entry minimum. No native active entry pointer.
+
+### 29 Dec 2026, 19:01:16 AEDT · S3-FieldConfig · Eight July deadline readbacks
+
+29 Dec 2026, 19:01:16 AEDT · Melbourne, release 427 verification. All eight named July deadlines are ROW_VERIFIED on compared job 34095e52 (19/19 equal), but its manifest v67 fails the active fees v59 module check; intakes v67 matches. No eligible active or qualified mapping version in the current register matches both module digests. All eight remain blank in catalogue, Website v3 and Zoho v3. 379/438 deadline gaps before and after, 0 new admissions. Preserve prior acceptance and return exact job/mapping gate to COORD-S1 and S1-UniAdmit.
+
+[Exact proof and hold by course](../coord-s1/2026-12-29/SYDNEY-RELEASE-429-RECEIPT-PREFLIGHT.md#melbourne--independent-readback-of-the-eight-authorised-july-keys). Melbourne 2027 A9 and Field Configuration AU53 I15 updated.
