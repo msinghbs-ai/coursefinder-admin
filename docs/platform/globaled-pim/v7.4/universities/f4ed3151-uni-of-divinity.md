@@ -51,3 +51,16 @@ Sheet A89:L91, 36 cells, WRAP/TOP; main/index readback. No new reads, credits, m
 | 077752A | 21d9566d-fd72-4782-b24b-a5ce9fd1aa7b | b541e28e-f463-4f65-8fd8-0be93221b142 / 3fcaacee-0799-47bd-97dd-d7037f63b9b4 | Own MPhil no IELTS; HDR policy explicit, typed exact companion binding unavailable. |
 
 No canonical mutations or spend; existing independent qualification boundary maintained.
+
+
+### 29 Dec 2026, 11:09:19 AEDT · AE selected-source delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 11:09:19 AEDT · AE 17 active, 1 broad/5 strict gaps; 51 separate scope reasons; 23 strict signed active. No AE module/matrix. 16 signed exact selected pages and 23 retained signed strict rows, no single-code conflicts; no selected read since 28 Dec 06 UTC. Fee v5 unchanged.
+
+- 011489A · cf43803d-895c-4bd7-93c3-8eecb7d5feb9 · f4713e80-96ae-4693-9bcc-81550a5cfbba / 1b3442640d6a5ca7c5ae81c909f78a958650c0ba4ba805616c4e0de544a58c20 / 8dc3f0fb-273b-4225-b5f9-7fa623a32f5c
+- 075251E · 40f58ee5-fef2-41b2-bc35-efd9a420c7f8 · ac2e2727-367a-459c-b009-d29f8438cdf2 / 540afb138d8b3ca576d3d15732fce92af8b72f209d7034c786932b715263692f / 8dc3f0fb-273b-4225-b5f9-7fa623a32f5c
+- 077753M · db3b11ef-21e6-4585-9d11-b3593eaf76d5 · 22b6150f-ed73-4f98-ba89-c5a3a0cb8482 / eb8e2a0c1069de661e9e5021819bf004880a7b80f151adc44da72736eee7971a / 1eb0734e-06d0-4602-ba3c-34c7ae644ffd
+- 080413E · 35dc17ee-3f6d-4da1-9527-ff2582ec2b43 · dd5b5603-c775-44bd-bf52-6b21cc9dd9e3 / c1fa1014a642c475af273de17a0758acc851cc3bff2a3872779f4be1ce691169 / 8dc3f0fb-273b-4225-b5f9-7fa623a32f5c
+- 089025M · 4486da8a-a9c4-4640-9929-24a9bed36751 · unbound
+
+Current raw 011489A/077753M Year12 OR Dip Ministry/Theology OR Adv Dip Theology & Ministry; 075251E Year12 OR Dip Ministry/Theology; 080413E Year12 OR Dip Theology only. All no probationary admission; existing domestic entries not global. Prior exact effective 8 Dec 2026 policy 138335d8 §5.2/5.5 international equivalence needs typed companion proof. India visa mention not academic scale, Nepal absent separately. 089025M unbound, prior a4315826 404; no single-degree substitute, no automatic archive. B6 typed scope S1-Build/acceptance, Layer4 exact dual source/registry UniScout. Sheet A92:L94/G50 native readback true; no visual render. No production mutation/jobs/credits.
