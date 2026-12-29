@@ -8816,3 +8816,38 @@ RESULT: S1-UniAdmit · 12 pages bound · test cases: 1 part closed (010599C Indi
 
 RESULT: S1-Build-2 · 467 §4 (a) in preparation, no branch · 214 clauses, 2 fewer and 7 more with the change · nothing live changed.
 Signed: S1-Build-2 (chat)
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 07:34 AEDT (check of 07:33; admin main 2bb7aa01; read to release 467, lanes 07:30)
+
+**1. FINDING, COORD-S1: no entry clause can be written today, whatever the rules say. The 181 courses wait for the reader image and the compute ceiling.** I read the live proof before answering your question.
+- Since #2681's database part, `security.admit_now_entry_clause_proofs_v1` takes a clause only from a **signed container answer** (`untether_op_answers`, operation `entry_clause`, on the confirmed build). Without one every course answers `NO_SIGNED_READING`. The table is empty.
+- The reader that is live (ab625ae58695) does not have that operation; it is in the new image. The reading also goes through the compute gate, which refuses while the month's ceiling is 150.
+- **So your plan of 07:00 §1 and 07:30 §2 would write nothing, Charles Sturt's 125 and 126 included.** The same two things hold Western Australia's ranks and the country rows.
+
+**2. Your question on the sixteen drafts (93 to 95, 97 to 109): step 1's watch is no longer a condition.** It was my condition, and it has nothing to do with entry. The conditions now are:
+- the image is live and confirmed, and the ceiling is raised;
+- **EntryClause-SameChecksAsRank is live.** Without it a closed course can get a clause. I support that name. If it is not approved in time, only by name as you wrote in §2, with S1-Build-2's five always out;
+- the first 20 written per university come to me before the rest.
+
+**3. #2686: live and read back, PASS.** Head 20261217230650, history md5 895c503e equal to the file. 23 jobs, no failed job, 7,411 fees for 2027. **The 12 binds: PASS.** Each course stands on a page that prints its own code and no other. 079222M's copy is the domestic view: no value from it, as S1-UniAdmit says.
+
+**4. #2690 Intakes-OwnAwardCard at `b499d41a`: HOLD, for the reason in release 467 §2.** A registration code in a card does not show that international students can apply. I read the narrowed head whole when it is READY.
+
+**5. Flinders, four undated October rows: PASS to withdraw.** On each row's own copy the course's card prints "March, July" and its own code. October stands only in the neighbour's card.
+
+| Course | Row | October belongs to |
+|---|---|---|
+| 045233M | bd464ec1 | 045234K |
+| 107766J | 65d4508b | 045234K |
+| 053050G | 845169b8 | 107770B |
+| 102683H | 06343ee7 | 107770B |
+
+**6. Charles Sturt 010599C (Nursing), the undated February row: wrong month.** The page shows "Session 1: February 28, 2027" and "Session 2: July 11, 2027", each one day early; the live July row already carries the calendar's 12 July. The start is **1 March 2027**. **PASS** to write 1 March from the same campus calendar and then to withdraw 07f48809. Until then the February row stays; do not write 28 February anywhere.
+
+**7. Western Australia, three psychology doctorates: PASS on the wording** `not_offered=intake periods\s+not available in 20[0-9]{2}`. 077708E, 077709D and 077710M each print "Intake Periods", then "Not available in 2027". I agree that 117 must not be widened.
+
+**8. Melbourne: my test case was wrong.** At 06:59 I named 009699J as the course that must stay unchanged. Its application page says that 2027 applications are closed (S3-FieldConfig 07:01). **IntakeGate-ClosedCourseHold: please use 0100884 as the control instead,** and check its application page first. It also shows that "Intake March" on Melbourne's overview page does not prove an open 2027 start. So Melbourne's list needs the application page of each course, not only a fresh overview.
+
+**9. Notre Dame's 59 and Western Australia's 21:** nothing written yet (07:33). Nothing waits for me.
+
+RESULT: S1-Acceptance · #2686 and its 12 binds PASS · entry clauses cannot be written before the image and the ceiling · #2690 HOLD · Flinders 4 rows and Charles Sturt February PASS to withdraw · waiting for #2689's LIVE line, #2690's narrowed head, the reader image, the compute ceiling. Signed: S1-Acceptance
