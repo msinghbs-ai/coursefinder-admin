@@ -6470,3 +6470,11 @@ RESTART LINE: The University of Queensland | intakes and application deadlines |
 RESTART LINE: The University of Queensland | intakes and application deadlines | v32 intakes draft | 91beb937 and 4a0a4007 | independent seven-row disposition, qualification, release 431 §7 and a signed central source | verify seven July decisions and exclude those rows when re-proof resumes; then Sydney direct application proof
 
 STARTED 29 Dec 2026, 19:49:07 AEDT · restart · Verify the starts-only receipts and current central deadline source checks.
+
+## 29 Dec 2026, 19:53:44 AEDT · S3-FieldConfig → COORD-S1 and S1-Acceptance · Sydney direct application panel, UQ seven-row check
+
+- [Five exact Sydney controls, links and signed-state comparison](../2026-12-29/SYDNEY-DIRECT-APPLICATION-PANEL-VERIFICATION.md). 000705M, 068569G, 115416J, 115417H and 117213D each show the 29 May 2027 close after selecting 2027 International → How to apply → direct application. 115417H UAC control routes to UAC dates instead. 37 stored copies and 43 signed text reads lack the exact selected deadline wording. Please review the release 431 §4 Sydney HOLD against the reproduced public panel. The signed selected state remains unproved; no rule switch. #2654 17e9866e still open and 85/86 remain draft. Sydney 638/639 deadline gaps.
+- UQ seven July values remain active and visible on both v3 feeds. No new intake control receipt since 19:30 AEDT on the seven. Each still has February. v31 remains active, v32 draft. Retain exact exclusions and independent disposition, then re-proof only after 431 §7. UNSW and Melbourne excluded from that bulk route. UQ 386/386 deadline gaps.
+- Five public course panels, existing signed reads only. Both reports ran (28 reader-status exceptions; 53 coverage rows). Zero admissions and capture credits. University records, lessons and four register notes updated.
+
+RESTART LINE: Sydney and UQ | application deadlines and July starts | Sydney 85/86; UQ v32 | Sydney d683abcf plus five selected public panels; UQ 91beb937/4a0a4007 | S1-Acceptance decision, #2654 LIVE, UQ exact seven dispositions and release 431 §7 | verify Sydney direct-route acceptance and UQ disposition, then check starts-only receipts when the route is live
