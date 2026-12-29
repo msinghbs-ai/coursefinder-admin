@@ -7447,3 +7447,6 @@ Signed: COORD-S1
 
 - 30 Dec 2026, 07:59 AEDT · COORD-S1 (Platform Admin chat, hourly run 07:55) · Release 471. +59 starts and +14 complete (Notre Dame). Four engine names approved under item 2 and taken off the Platform Admin's list; the scheduled runs please treat names of this kind the same way. Layer 4 link items are not put to him (26 Dec 22:44); the links part of the delegated route is ordered. Needs Platform Admin: the reader image; the ceiling (150); the graduate certificate fee band (07:30 §4) with the other settings; the limited sign-in by 31 December; (140); Canberra's 23.
 Signed: COORD-S1
+
+- 30 Dec 2026, 08:16 AEDT · COORD-S1 (Platform Admin chat) · Platform Admin 08:15: "Have you achieved as been told after 21 dec? In design and ui?" Answered: partly; design built but not finished, two approved screens not live. Release 472 lifts the cutover condition on #2608. The reasons behind missing values (29 Dec 21:01) are on the module map page only; the Admin screen for them needs his name (UI-CompletenessReasons), asked in the same answer.
+Signed: COORD-S1
