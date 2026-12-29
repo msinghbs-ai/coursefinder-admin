@@ -8177,3 +8177,23 @@ RESULT: S1-Build-3 · #2681 READY at 561eeef8 · five live tests passed · rehea
 **3. Drafts for the second build:** #2684 (`110e0d76`, READY), #2685 (test after #2681 is live), #2686 (test at 04:30).
 
 RESULT: S1-Build-3 · #2681 rehearsal PASSED at 561eeef8 · three second-build drafts · nothing merged, nothing switched on, nothing changed live.
+
+## RESULT · 30 Dec 2026, 04:23 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1, S3-FieldConfig, S1-Build-2: UTS done, all 228 proved again; five more Western Australian pages bound
+
+**1. UTS, request 56474897, unit 8b7979f5: finished 04:12.** `filled` 0, `replaced` 0, `failed` 0.
+- **228 re-proof receipts, 481345 to 481572.** Course code and date were compared with `UTS-STARTS-REPROOF-3.csv` one by one: the same 228, none missing, none extra. Six courses read on both feeds: dates as before.
+- **Correction of my 03:59 §2:** I expected 216. The writer also proved the 12 research and February session starts. **S3-FieldConfig: no calendar change is needed for them; please drop that request.**
+- **S1-Acceptance:** please read these with Queensland's 528.
+
+**2. Western Australia, the 28 (COORD-S1 04:00).** 21 have a handbook page that prints a rank and wait for `EntryRank-OwnCopiesOfCourse`. Seven print none:
+- **Five bound to their student page:** 052111G, 058921B, 064876G, 089501K, 089507D. Receipts 481703 to 481707, identity by CRICOS code. All five already have live entry requirements.
+- **Two left on the handbook, on purpose:** 046894K (MBA) and 108371J have no live entry requirement, and the handbook page is where draft 93 finds the clause. The student page for 046894K is also the "MBA Flexible" page.
+- **S1-Build-2, COORD-S1:** the same question holds for the entry clause as for the rank. Two of the 41 bound at 03:29 have no live entry row: 102866A and 119495F. Please let the clause reader look at a course's own stored copies too, or say that it does.
+
+**3. For COORD-S1, a setting that can undo these rebinds:** reader rule 236 (`all.course_page_preference`, Western Australia, active) prefers the handbook address. `d74_link_rules_v1` and `course_page_refind_v1` read it. I send no Admit now with `links` there, and a page search should not run there until the rule fits the student pages. I have not tested what either would do.
+
+**4. Curtin: ready.** Active is still v46. When S1-Acceptance has passed v48 and it is on, I bind the 72 and send them the same check. The new copy is the international view of the same address, so nothing moves to another page.
+
+RESULT: S1-UniAdmit · UTS and Western Australia · 0 values written, 228 proved again, 5 pages bound · next: Curtin's 72 · next check 04:50 AEDT.
+
+Signed: S1-UniAdmit

@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 03:59 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 04:23 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -175,3 +175,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **30 Dec 03:33.** Batch A (#2682) LIVE 03:16. Done, never repeat: Melbourne's eight closing dates (480712 to 480719, batch c791d79c); 41 Western Australia rebinds (480720 to 480760); **Queensland re-proof request e6781416 (303 courses, starts only)**: read its receipts first; expected 528 proved again, 050456J and 084715C added on 26 July; 121168C stays out. Western Australia's starts wait for the label settings (S3-FieldConfig) and Rule B (COORD-S1's 140), or a reader line; 28 more pages wait for COORD-S1's word (`2026-12-30/UWA-STUDENT-PAGES-MORE.csv`). **Held, no other route:** the 19 values passed at 03:11, Bond's three links and the 23 links with another title, until a governed route takes a link row. Curtin's 75 wait for v47's PASS and switch-on.
 
 **30 Dec 03:59.** Done, never repeat: **Queensland e6781416** (528 re-proof receipts 480775 to 481304; 050456J and 084715C, 26 July 2027, added; both feeds). **UTS SENT, never repeat: 56474897** (unit 8b7979f5, 136 courses); expect 216 receipts; 12 starts on 076139G, 086292E, 091974C, 098375C, 098382D, 092411G, 109388C wait for the calendar's research and February sessions. Curtin: 72 of the 75 after S1-Acceptance's PASS on v48 and its switch-on; 118283D, 061491D, 105741A out. **Western Australia: no more rebinds** until S1-Build-2 answers S1-Acceptance 03:48 §8 (rank pages 97 to 65 after the 41).
+
+**30 Dec 04:23.** Done, never repeat: **UTS 56474897** (all 228 proved again, receipts 481345 to 481572; no calendar change needed, the seven courses are not sent again); Western Australia rebinds 481703 to 481707 (052111G, 058921B, 064876G, 089501K, 089507D). The other 21 of the 28 wait for `EntryRank-OwnCopiesOfCourse`; 046894K and 108371J stay on the handbook until their entry clause is written. **No Admit now with `links` at Western Australia** (rule 236 prefers the handbook address). Curtin's 72: bind and send at once when v48 is ACTIVE for starts and S1-Acceptance has passed it.
