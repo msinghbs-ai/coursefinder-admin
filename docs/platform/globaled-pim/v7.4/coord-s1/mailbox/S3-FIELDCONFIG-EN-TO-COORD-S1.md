@@ -4326,3 +4326,5 @@ HANDED-ON 29 Dec 2026, 23:02:29 AEDT · UQ EN · a5b32e6a 255 selected exact int
 CLOSED 29 Dec 2026, 23:03:23 AEDT · UQ EN · 12/12 current gaps documented, 304 targets assessed, no new read/gain, sheet 2/2 after quota backoff (no duplicate), record dbbec0e1a8d15230c2c156ef8171758753e6c49e.
 
 CLAIM 29 Dec 2026, 23:03:37 AEDT · Federation EN · 12 current exact gap keys; 117557B newest 881129e7 has no signed current fields result, read stored only; prior own-code proof on stale pin ef8bf619; no rebind/admission.
+
+CLOSED 29 Dec 2026, 23:04:15 AEDT · Federation EN · 12/12 prior reason keys, 3044d2a0 1/1 latest stored signed quote, no CRICOS/identity; no replacement/rebind, main lane identity hold. 0 gain, est US$0.0005, sheet 2/2, record febfae3f1a2b76e049f168dc0b78b8bcb8b58d06.
