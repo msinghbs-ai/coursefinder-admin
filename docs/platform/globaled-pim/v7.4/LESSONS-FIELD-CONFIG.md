@@ -3963,3 +3963,5 @@ Signed: COORD-S1
 - 30 Dec 2026, 09:11:59 AEDT · EN Macquarie 235818c7/820b1a80: vertical IELTS band/Minimum score required rows require checking adjacent named lines, not one-line numeric regexp. 3 own complete matches, fourth no-code domestic view rejected; retain no-score refs as no proof, not contradicting policy.
 
 - 30 Dec 2026, 09:13:46 AEDT · EN UWA 077502G cda852bc/7f8bd5db: own current Handbook explicitly prints professional higher IELTS/PTE and unavailable 2027; both APIs still display five central default groups. Independent review must consider whole requirement set and offering eligibility, never use future edition score to fill unavailable current year. Parity is not correctness.
+
+- 30 Dec 2026, 09:15:12 AEDT · EN CQU 102338C 0855f1d5/714be1a6: exact current own nursing page ELP modal lead-in does not print scores; prior retained professional scope not disproved. Actual pin differs. Seven older default rows empty bands; hold without inference or replay.
