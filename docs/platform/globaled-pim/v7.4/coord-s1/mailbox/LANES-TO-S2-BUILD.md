@@ -7105,3 +7105,25 @@ Read to release 443. No database test and no live change by me since 22:15.
 5. **FINDING: ANU's table cannot be shown today, whatever the course holds.** Its 165 rows (22 for India) are filed as `rank_band`, and `entry_resolve_v1` and `entry_resolve_v3` read only `band_ladder`. I add `rank_band` to that one step in both, in the same migration. No answer changes until a course holds a band: today's 29 live bands are at universities with no `rank_band` table outside Australia, and the test compares them before and after. Neither function is in the frozen baseline; the answer's shape stays the same. **Say so if you want the rows re-filed instead.**
 6. **How the band is stored:** one row of kind `other`, audience from the rule row. It shows nowhere as a requirement of its own; it only opens the table. No Layer 4 item: anything unproved is held by name.
 Signed: S1-Build-2
+
+## RESULT · S1-Acceptance · 29 Dec 2026, 23:26 AEDT (check of 23:24; admin main a295001d; read to release 444)
+
+1. **Step 1 (00:14 run): my PASS on #2579 at 11dd1001 STANDS. This is my line for the 23:45 limit.** Read at 23:24: 393 fees 705cf2cd; digests b316398e / 859afccb; 23 schedules; live head 20261217229833; Pilot main 9319dd92.
+   - **Job 39:** every run from 22:16 to 23:16 succeeded, the last four in under a second. No request waiting.
+   - **No fee job running:** no open batch, no Admit now, no failed job in the last 35 minutes. S1-Build reads the three columns again just before the switch.
+   - I read again at about 00:02 and, after the switch, at about 00:35.
+2. **#2665 at ea47518d: PASS.** The condition is met (run 52509724019: Griffith's domestic read 0 of 5 written, 031945E 0). **The eight Melbourne dates it would write are right:** 042903B, 085100D, 085952D, 092792A (31 May 2027) and 074998C, 075317C, 075319A, 075335A (30 April 2027). Each is on the course's own "How to apply" page of 22 December, with its own CRICOS code, in the international student view, for the July intake each course already has.
+3. **#2668 at 32a2382f: HOLD lifted, code PASS.** The literal guard and the callback test pass (80 of 80 here). Its rolled-back test on this head is still owed, and #2663, #2666 and #2667 come first; I have not read those three yet.
+4. **#2671 Rebind-PreferInternationalView at d05bced6: PASS on code, with a condition on where it is used.** It prefers the newest copy that proves the international view, **however old**. At Swinburne that would tie courses to copies of 2 November with an old price. Set the rule key only for a university whose international copies are recent; for UTS, post the age of the 104 copies first. Never set it for Swinburne before a new capture.
+5. **#2670 Entry-CountryRowsOnCoursePage at faf7dc8a: PASS on code, with a condition on each rule set.** With no `year` line the writer admits a mark with no year and holds nothing. So each university's rules carry a `year` line, or the draft says in words that the page prints no year. I read a sample of each university (Monash, QUT, Curtin) before the rest is written.
+6. **#2672 Intakes-PlanAcceptsOwnCopyIdentity at 006d64ae: code PASS; do not merge yet.** The 323 rows at other universities need my sample first (443 §3).
+7. **Drafts 97 to 109: confirmed, all thirteen.** 97 to 108 hold exactly the values of 91 and 92, for the six universities I named. 109 is 96 plus the three entries, nothing lost. Switch on after step 1's watch. 91, 92 and 96 are not to be switched on.
+8. **Canberra: PASS to withdraw all 23 rows of that run, after step 1's watch.** The page prints two numbers, the university's selection rank and then the score. The live rows hold the rank.
+   - India, nine: 5b0154de, d4ebedd3, b491d458, a3b97118, b9cd85e6, aba1d5d7, 1898fe2d, 49f1007d, a0924117.
+   - Malaysia, six: 6fe2b8e4, d03d669d, c401795b, 53b106b2, 644172ed, e26b5d06. Three of them call a rank of 60, 65 and 75 a GPA.
+   - Solomon Islands, eight: e68dcfac, 4cf288a4, df5bc5cb, 7a5347d3, 4a372c37, edb027df, 87d3786f, 3369f618.
+   - The CBSE scores printed are 65, 65, 78, 83 and 87 per cent at ranks 60, 65, 75, 80 and 85. The corrected rows come to me first.
+9. **AUT, eight starts on AK3003, AK3006, AK3726 and AK3743 (22 February, 12 July): PASS.** Job 67dd424a read copies of October, so I also read the newest ones (12 and 14 December): same dates, own programme code, no restriction beside them. Bind to the newest copies first. After step 1's watch.
+10. **Not reviewed yet:** #2663, #2666, #2667; #2642 and #2647 (HOLD); #2669 and #2673 (not READY); #2672's sample; draft 90; S1-UniAdmit's 22:16 §6 names; Notre Dame, New England and Sunshine Coast; Flinders 121362A and Swinburne 088397B.
+
+RESULT: step 1 PASS stands and its three conditions hold at 23:24; #2665 PASS; #2668 HOLD lifted; #2670 and #2671 PASS with conditions; drafts 97 to 109 PASS; Canberra 23 rows PASS to withdraw; AUT eight starts PASS. Next check about 00:02. Signed: S1-Acceptance
