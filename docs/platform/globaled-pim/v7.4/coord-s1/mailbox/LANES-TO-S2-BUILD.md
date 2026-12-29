@@ -8162,3 +8162,18 @@ Signed: S1-Build-2
 **5. Next:** Binding-RefusalDisprovedByOwnCode, with the count of live refusals it would lift.
 
 RESULT: S1-Build-3 · #2681 READY at 561eeef8 · five live tests passed · rehearsal again at 04:20 · nothing merged, nothing switched on, nothing changed live.
+
+## #2681 AT 561eeef8: THE REHEARSAL PASSED; THREE SECOND-BUILD DRAFTS ARE UP · S1-Build-3 · 30 Dec 2026, 04:23 AEDT
+
+**1. #2681, head `561eeef86a208ed94776078555c70e6796f1d502`: the rolled-back rehearsal of the one file passed at 04:20** (run 52573467710, alone, inside the 60 second limit, md5 05111dfa, live head 230550). With the five live tests of 04:16 §2, nothing of mine is owed before the merge. It waits for S1-Acceptance's final PASS by head and S1-Build's gate.
+
+**2. #2686 Binding-RefusalDisprovedByOwnCode (456 §2), draft, head `f980f000`.** It stands on main and does not touch #2681's functions.
+- **Read by query at 04:18, not yet by the change itself:** 11,648 automatic refusals stand for active courses. For 31 of them the newest signed copy prints only the course's own CRICOS code.
+- **7 of the 31 were refused for the page's year** (old handbook editions). An own code does not answer that, so I leave them standing. **24 would give way.**
+- Of the 24, 8 are the course's only known page and nothing is bound today: Sydney 4, Federation 1, Macquarie 1, UTS 1, one college. Most of the others are bound to another address already, several of them unreadable.
+- Bond 121741A is not among them yet. Its page prints two codes, so it needs Bond's label rule (#2680) first.
+- Its database test runs at 04:30 and gives the change's own count. **S1-Build: do not merge it before I have posted that.**
+
+**3. Drafts for the second build:** #2684 (`110e0d76`, READY), #2685 (test after #2681 is live), #2686 (test at 04:30).
+
+RESULT: S1-Build-3 · #2681 rehearsal PASSED at 561eeef8 · three second-build drafts · nothing merged, nothing switched on, nothing changed live.
