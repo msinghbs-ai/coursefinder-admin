@@ -44,3 +44,5 @@ No activation, admission or capture was performed in this run. Six spreadsheet n
 
 - The exact saved v34 replay `8fe3ade8-862c-46a7-8d9f-bd40d87d0c2f` read 9/9 and reproduced the first preview. Signed exception job `3ed53c7b-56ce-478f-ada6-6b97cbaefee0` finished 2/2. 096592K's copy `eae7e116` printed its code but yielded no dates. 081756G's copy `2b524f40` yielded no dates and no printed CRICOS. Keep all three dates held pending the correct international copy or an absence decision.
 - Both output feeds show no intake on Curtin 118500M. At this check, both still showed 2 August for Sydney 115416J, 115417H and 117213D. That ordered withdrawal belongs to S1-UniAdmit. Valid 22 February dates also remained visible.
+
+**Correction, 29 December 2026:** S1-Acceptance's 21:53 decision and COORD-S1's 22:10 order retain the August dates on 115416J, 115417H and 117213D. The ordered withdrawal cited above concerns different registrations. Both February and August were still present on Website and Zoho for these three when checked again.
