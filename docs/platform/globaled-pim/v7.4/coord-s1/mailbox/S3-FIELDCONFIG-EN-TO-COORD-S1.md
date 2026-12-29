@@ -4245,3 +4245,5 @@ Three exact current selected own-CRICOS nontruncated signed copies, shared field
 - Unchanged control 114240C selected current signed exact IELTS6.5/no band below6 (both consumers match). Negative 054178E wrong registration copy continues empty both consumers. No new crawl/AI; four stored container reads estimated US$0.002. 
 
 CLOSED 29 Dec 2026, 21:04:50 AEDT · Canberra · English · 174/182 scored; eight exact reasoned gaps unchanged; nine retained test rows independent P0 in three courses; c2f1c7a4 4/4 signed; 0 admission, no switch, no capture/AI; Sheet 2/2 and neighbours readback; record 26f8da65e95a11b27164dc68020c2d73dcbcb255. Next residual newest stored evidence, then reconcile independent verdicts.
+
+CLAIM 29 Dec 2026, 21:05:36 AEDT · RMIT University (RMIT) · English only · 11 newly signed selected current stored-text results; exact retained comparison, no replay.
