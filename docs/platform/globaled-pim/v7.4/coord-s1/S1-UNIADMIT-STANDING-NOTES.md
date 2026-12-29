@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 13:25 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 14:14 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -111,3 +111,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **29 Dec 12:56.** List 19's 36 first-group courses are raised: items 949, 950 and 941 extended, 955 (Western Australia), 956 (Newcastle), 957 (Central Queensland) new; never raise again. Raising under the same key replaces an item's text, so keep the old courses in it. Their fees stay until the outcome (COORD-S1 12:55); the 49 starts come down only on S1-Acceptance's PASS. The second group (4) waits for her reading.
 
 **29 Dec 13:25.** Done, never repeat: 49 starts at closed courses, receipts 472417 to 472465. La Trobe 119510A's two months stay (S1-Acceptance 13:12). ANU 097201M's two starts stay; look again in January. Melbourne 105697M's 2027 fee 50746036: passed, but held under COORD-S1's 12:55 line; asked. New Zealand, once COORD-S1 has set the name values: named Admit now lists for fees and dated starts at Auckland, Otago, Massey, Canterbury, Waikato, AUT, Lincoln and Victoria (Wellington), after the 154 college starts. Leave out Southern Institute of Technology 3014, 3244, 2935, 2754, 2249, Canterbury CN0641, Wellington VI004P and Raukawa 4423, 112637. Page text asked for: job 232c61d6 (copies bb44a525, 5777cf04, f0c63410, 28d639c1, a525dc0e, d7d0efae). Ara CH3995 is right.
+
+**29 Dec 14:14.** COORD-S1 13:40: 105697M's fee stays until item 949's outcome; the Melbourne second links wait for (141), RMIT 103226C for (142); no second RMIT Admit now while his run is open. La Trobe 119510A: never rebind to `/courses/data/…` (a data file, not a page). Waiting for S1-Acceptance: list 20 (`NEWEST-PAGE-PRINTS-ANOTHER-CODE-20.csv`, groups A and B) and five starts of 083580K and 067858G. New Zealand names: S1-Acceptance PASS 14:08 except Crown, Kiwidotcom, Pacific International; COORD-S1 sets them. Then rebind Southern Institute 3244 (a525dc0e), 2754 (d7d0efae), 2935 (28d639c1). Leave out as well: Otago Master of Arts, Auckland Postgraduate Certificate in Arts, Ara Graduate Diploma in Hotel Management, Servilles hairdressing Level 3, Raukawa Poutuarongo Whakaakoranga, and any page that prints another level.
