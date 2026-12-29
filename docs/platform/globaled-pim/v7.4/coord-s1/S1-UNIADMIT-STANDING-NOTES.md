@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 30 Dec 2026, 06:52 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 30 Dec 2026, 07:27 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -187,3 +187,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **06:24, 30 Dec.** DONE, never repeat: Sydney 023941J bound to bb96fd9d (receipt 482327). Melbourne's 25: never send 105697M (its page: suspended for the 2027 intake); 023185G and 029294J only on S1-Acceptance's word; 096347A after item 155e4c45; the other 21 after draft 121 is on and her PASS. Notre Dame's 69 read clean; send the passed list once after draft 122 is on. Western Australia's 24 after drafts 119, 120 and IntakePlan-RuleKeysWakeRows (release 464 §1).
 
 **06:52, 30 Dec.** Replaces 06:24 on two lists. Notre Dame: 59 only, after draft 122 and the capture rule are on together; never 061750A, 073036F, 078922B, 115568D, 116101J, 116749B, 117078F, 119003J, 116674E, 117113H. Melbourne's list: HOLD, wait for a new list; nothing from the 24 copies of 30 December 06:27. Western Australia: 21 of the 24 (not 107481M, 102875M, 114455K). Before any start list: read the fee types on the copy as well.
+
+**07:27, 30 Dec.** DONE, never repeat: #2686's 12 pages (receipts 482424 to 482435): nine Sydney, UTS 121204D, ACU 117399M, Federation 072732A; none is Western Australia's. 099514M and 109315J stay unbound. No value from 079222M's copy (domestic view). Test cases: Charles Sturt 010599C India and Nepal are live and right (94b35699 is a leftover, never approve); Victoria 077776D held, two codes on one page, never force; Federation's three diplomas wait for Outcome-NotForInternationalStatement. Flinders October rows bd464ec1, 65d4508b, 845169b8, 06343ee7: withdraw only on S1-Acceptance's PASS. Notre Dame's 59 by name once 122 is on, then tell COORD-S1 so that 122 goes off.
