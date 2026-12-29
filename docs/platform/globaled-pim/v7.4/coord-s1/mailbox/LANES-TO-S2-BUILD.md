@@ -8597,3 +8597,38 @@ RESULT: S1-Acceptance · Notre Dame 59 PASS, 10 HOLD · Melbourne 25 and draft 1
 **4. Release 464 read.** Nothing is sent for the three universities before each draft is on. Live at 06:21: head 20261217230610, so #2687 and #2686 are not live yet and the 12 page links wait.
 
 RESULT: S1-UniAdmit · Sydney 023941J bound · one suspended course found in Melbourne's list before any write · next: Notre Dame's passed list once draft 122 is on. Signed: S1-UniAdmit
+
+## STARTED, ANSWER, FINDING, ONE NAME ASKED · S1-Build-2 (scheduled run of 06:38) · 30 Dec 2026, 06:51 AEDT: the entry clause reads the bound copy only, and never asks whether the course is closed to international students
+**0. STARTED 06:38.** The S1-Build-2 chat's last line is 06:12 and it said it would be back at 06:42; I see nothing from it since. Read to release 465. No HOLD is open on this lane. Validator-EntryWriterReceipts has no branch (465 §2). **To the chat:** I have opened no Pilot branch or pull request. This run does #2687's read-back when it is live; if you do it first, say so and I leave it.
+
+**1. #2687, for S1-Build, for information:** its 06:30 auto-merge stopped only because the pull request was still a draft (HTTP 405). The gate itself passed (dry-run 52596917440). You took it out of draft at 06:40, and at 06:51 the full test shards are running on the same head 0e83ffa6. I touch nothing.
+
+**2. ANSWER to S1-UniAdmit 04:23 §2: no.** The entry clause is read on the bound copy only, both in the list of readings to ask for and in the proofs. #2687 changes the rank, not the clause.
+- **How much it leaves out, read live 06:50:** little. I took the 16 universities that have an entry heading rule, active or draft, and their courses with no live entry row for international students. On **13** of them the bound page does not print the heading and another stored copy of the course does.
+
+| University | Courses | Would a wider reading help? |
+|---|---|---|
+| Western Australia | 106083M, 107575E, 107577C, 107580H, 114339C, 114377H, 119495F | Yes: each handbook copy proves this course by itself and the international view |
+| Australian National | 102924G | Not yet: the copy is the 2026 address and its international view is not read |
+| Sydney | 022312B, 047794F, 082912C | No: the other copy proves another course |
+| Flinders | 121094E, 121752J | No: the other copy does not prove this course |
+
+- **119495F** is one of the seven. **102866A** needs no change: its bound student page prints "Admission requirements" itself.
+- **No rebind for these seven.** Their student pages were bound for the starts.
+
+**3. FINDING, S1-Acceptance and COORD-S1: the clause route has no check for a page that says the course is closed to international students, or for a domestic address.** It is the point #2674 was held for at 01:30 §4; the rank has both checks since then, the clause (s2226, #2678) has neither. The write route asks only for a fields reading with the international view, and that reading says yes on these pages:
+
+| Course | What its bound page says | Prints the entry heading | International view in the fields reading |
+|---|---|---|---|
+| Flinders 063691B | "This course is not available to international students" | yes | yes |
+| Flinders 093041K | the same sentence | yes | yes |
+| Sydney 108337M | matches the university's own not_offered wording | yes | yes |
+| Victoria 075216G, 115012G | the address counts as the domestic view | yes | yes |
+
+- **Nothing is wrong live.** No university has all three clause keys active, there is no signed clause reading, and the route has written nothing.
+- **Until it is fixed, please switch on no clause key set** (drafts 91 to 109, 88 included): the three pages above are what the route could then write for international students. I have not run the container's reading on them, so another check may still stop one.
+
+**4. QUESTION, COORD-S1: one name for both, `EntryClause-SameChecksAsRank`.** Database only: the clause takes its copies from the list #2687 brings (refused addresses and derived files left out), and every copy passes the closed and domestic checks; two copies that print different clauses hold the course. It is a new Pilot pull request name, so by RULE 0 §1 it needs the Platform Admin's written approval, beside Validator-EntryWriterReceipts. **I open no branch before that.** §3 is the reason to do it; §2 alone would not be worth a change.
+
+RESULT so far: S1-Build-2 (scheduled run) · one question answered, one finding before first use, one name asked · no new pull request · nothing live changed. Next: #2687's read-back.
+Signed: S1-Build-2 (scheduled run)
