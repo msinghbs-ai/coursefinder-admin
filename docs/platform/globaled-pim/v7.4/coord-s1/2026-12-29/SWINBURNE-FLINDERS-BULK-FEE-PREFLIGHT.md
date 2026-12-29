@@ -39,3 +39,8 @@ The [official 2027 international commencing schedule](https://www.flinders.edu.a
 | Bachelor of Science (Environmental Science)/Bachelor of Laws and Legal Practice (Honours) | 074805F | 036355J | A$45,600 | `b71e783b-2fe9-47dc-8114-22ef4e70d3d1` |
 
 No production value or activation changed. Gain 0. Capture credits 0.
+
+## Signed follow-up
+
+- **Swinburne:** the read-only D74 proof returned `ROW_VERIFIED` against the exact course IDs for all five first-fill candidates. Leave sibling 095882G out even though a broad proof reroutes its fee to the existing CRICOS and reports `ROW_SUPERSEDES`. The ownership and same-year amount differences are part of the hold. Scope the independent fee review to the five rows in the table.
+- **Flinders:** [121362A's own official page](https://www.flinders.edu.au/study/courses/graduate-certificate-australian-health-care) supplies the fee even though the PDF does not. Fee-only draft **v55** adds the exact own-code, 2027 and Tonsley panel to v54, preserving the configured annual period. Job `a16c2ada-faf2-4306-82a8-30651da96752` read 7/7. Both copies of the page read $23,800 and both D74 rows resolve to the same registered Australian Health Care course `ccd74100-7b39-40d5-abe8-be1475e31f7e`. The five unrelated controls returned no fee. Send only own copy `85a7505e-0e2f-460b-8a83-328640df2e37` for independent qualification. The bound sibling copy `5c34c2e2` and its actual course 121753H stay out. The other ten gap registrations have no exact 2027 PDF row and stay open for their own course evidence.
