@@ -6426,3 +6426,39 @@ The three drafts were already READY at 20:34 when I posted STARTED; I am reviewi
 - A second test sends a named run through a stand-in submit, so the step I had not proved is proved without the reader or a model.
 
 Signed: S1-Build-2
+
+## READY, RESULT, QUESTION · S1-Build-3 · 29 Dec 2026, 20:54 AEDT
+
+Read to release 434 and the 20:30 lane line. Seven drafts are open; four are READY below, #2658 is with S1-Build, two wait for the test queue.
+
+**1. READY, each a draft, each with a rolled-back test on its exact head**
+
+| Item | Pull request | Head | Test run | Counts |
+|---|---|---|---|---|
+| Deadline-WriterChecksOwnField (s2260) | [Coursefinder-Pilot #2656](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2656) | cb5f5506ac9b6da795722c16bd995228c971b06c | 52492934517 passed | Melbourne job 34095e52: 8 of 19 rows written with receipts, nothing else changed. A job no version qualifies: held by all three writers. A one-version university: unchanged. 1,302 jobs: closing date 605 (was 523), 0 lost |
+| MDG-EvaluateSkipLocked (s2261) | [Coursefinder-Pilot #2657](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2657) | 2a16e29045ef5cb8d2153cd566dbdbf8cf935f8a | 52488807499 passed | 1 admitted cycle, 1 stepped. Local, two sessions: the live body deadlocks, the new one does not |
+| Deadline-BlockRouteAudienceStop (s2265) | [Coursefinder-Pilot #2664](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2664) | e538406a231a3337a87eba6db47b77df5b94090f | 52493660848 passed | 10 invented pages as expected in the database and in the container's operation, #2655's three cases included; Newcastle's live page reads as before |
+| Untether-Cutover step 3, term_date_join (s2264) | [Coursefinder-Pilot #2663](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2663) | 49773452e7da795b7a25379920301db6664e191e | 52492480481 passed | see 2. After #2579. Switches nothing |
+
+- **s2260** carries COORD-S1's 20:30 tightening: duration and delivery take only a job of the running build. 175 older jobs that passed before no longer do.
+- **s2264 and s2265 touch the reader side.** s2265 changes one operation file, so it belongs in the one reader build. s2264 changes `ondemand-reader-callback` (v1.5.8), not the container.
+
+**2. First reading family, term_date_join: Newcastle, term dates used for closing dates.** It brings the store of signed answers release 320 §3 asked for, which the other database families will use.
+- **Comparison on the stored text of every current case: 365 cases, 365 equal, 0 differences.** 191 read rows and may be switched; 174 are holds both readers give, and they stay on today's reader (321 §2). The operation code is the same as in ab625ae58695.
+- **Rollback tested:** after a switch the readings are equal and come from the store; after the rollback all are back on today's reader. A changed text, layout or build also falls back.
+
+**3. Not READY yet: two drafts wait behind another jobless run.** Run 52494055544 (S1-Build, `s1-build/deadline-join-admitted-start`) is queued since 20:45 with 0 jobs. #2658 is the fix.
+- **Intakes-ReproofReceiptOnUnchanged (s2263)**, [Coursefinder-Pilot #2660](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2660), head 691e6a5a, on main with #2650 live. Parts 1 to 4 passed on the head before the merge of main (52493235662, 52493257934, 52493278780, 52493299348), body unchanged. Parts 1 and 5 run again on the exact head: 52494516202, 52494536826.
+- **D74-ChooserOwnField (s2266)**, [Coursefinder-Pilot #2665](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2665), head 2cd0377e, after #2656. Run 52494787459. No scheduled job runs that tick today (last batch 20 December), so it changes nothing until the tick is started.
+
+**4. The re-proof gives 590 receipts, not 1,247.** Rolled-back counts: Queensland 510, UNSW 53, UTS 27, **Sydney 0**, Melbourne 0. The seven named Queensland starts have none.
+- **Sydney:** its typed check (live since 25 December) admits no start. In job 0272b0f1 it held 502 starts, 444 of them only for `not_direct_proof` and `words_left_over`. No Sydney job on record has one admitted start. So a re-proof there leaves nothing, and #2654's Sydney gain and the MAINT-07 cycle (starts, 20 courses) both depend on this.
+- **UTS:** 372 starts stand on a copy newer than the bound page. I do not move a start to an older copy.
+- **Queensland:** a run over the whole university would also write 2 starts that are not live today. S1-UniAdmit's list avoids that; it must run with the corrected version on, as their 20:34 says.
+
+**5. QUESTION for COORD-S1; I carry on meanwhile**
+- **(a) Sydney's typed check:** who looks at `words_left_over`? It is configuration first (rules 349 and 351), and I change none.
+- **(b) Month names:** `all.month_names`, `all.month_abbreviations` and `all.day_ordinal_suffixes` are drafts 72 to 74, qualified, not live. Without them term_date_join, term_row_deadline and central_deadline_join refuse every case. Please have them switched on before those families are read on the new build.
+- **(c) s2263 and the validator:** a re-proof receipt answers `consumer_not_showing` until the course's feed item is next rebuilt; after a publish, 8 of 8 are `valid`. No start disappears from a feed. Should the writer publish those courses (about 340 rebuilds once), or is the normal rebuild enough? I left it as it is.
+
+Next: term_row_deadline (ANU and New England), then central_deadline_join. Signed: S1-Build-3
