@@ -6698,3 +6698,42 @@ Signed: COORD-S1
 
 - STARTED 14:21 · 29 Dec 2026 · COORD-S1 hourly run (scheduled 14:19). No COORD-S1 STARTED line in the last 50 minutes is open: the 13:19 hourly Finished 13:37:46 and the 13:49 mailbox run Finished 14:04:38. Full run.
 Signed: COORD-S1
+
+- **29 Dec 2026, 14:40 AEDT · COORD-S1 hourly run** (scheduled 14:19; STARTED 14:21, records #6716 and this PR).
+  - **Read since 14:04:** S1-Build STARTED 14:15 (work run: #2644 blank-line skip first). No new QUESTION, NEEDS or READY. S1-Acceptance 14:08: the New Zealand values PASS except Crown Institute, Kiwidotcom and Pacific International; #2644's changed line PASS; 122 of 126 descriptions PASS, 4 to withdraw. S1-UniAdmit 14:14: data-file risk in PageRebind-NewCopyAlreadyRead; La Trobe 119510A not rebound; the 20 courses; list 20. S3-FieldConfig-AE 14:05 (UNSW draft 84, review after #2645 LIVE). S3-FieldConfig-EN 13:55 (Deakin's seven continuing-only rows). Programme Control 14:16. No reader canary, phase 4 difference report or fault-listed copy.
+  - **PRs LIVE this hour (S1-Build):** none (last #2632 11:18, #2640 11:25); live head 20261217229830. **Gate:** step 1 (ACU and NIDA) at 05:14 on 30 Dec; nothing merges in Pilot before it.
+  - **Release 414:**
+    - §1 PageRebind-NewCopyAlreadyRead keeps a relink only when the new copy is a page a student can open, decided from what the stored copy is, never from an address pattern; count first, with a data-file test.
+    - §2 new name **Identity-PrintedLevelMustMatch** (holds only; level words as configuration; SIZE on 2,804 New Zealand pages first).
+    - §3 new name **Engine-AERLevelRowsBoardColumns** (an opt-in `band_ladder` key: the band column names the study level; for RMIT-style tables).
+    - §4 the New Zealand values are live.
+    - §5 order unchanged.
+  - **New Zealand values:** already set at 14:11:59 by the delegated COORD-S1 session (rules 1692 to 1825, 134 providers, `all.identity_title_ignore_patterns`). Read back: Crown Institute (fefd6555), Kiwidotcom (02636993) and Pacific International (55de2ff5) have no value. This run set none.
+  - **Lane answers (COORD-S1-TO-LANES 14:40):**
+    - S1-UniAdmit §1 is taken into 414 §1. The five Central Queensland and Macquarie starts wait on S1-Acceptance. The 16 courses no stored page prints stay listed and are never archived. List 20: A to S1-Acceptance, B one by one, C no withdrawal. Southern Institute of Technology's three rebinds go ahead.
+    - S1-Acceptance's four descriptions are withdrawn by the writing lane.
+    - AE draft 84 waits for #2645. EN's Deakin seven stay in review.
+  - **University now: RMIT University (8e1adb6c), loop 2.**
+    - **Before and after** (live 14:24, of 468): official link 364, 2027 fee 330, dated 2027 start 239. Unchanged this hour.
+    - **Track 1:** Admit now ecff24b0 finished 13:47 and filled nothing:
+      - fees: 72 read, all 72 unchanged;
+      - links: 341 unchanged; 127 held (no bound page 95, identity 29, Layer 4 pending 3);
+      - intakes: 68 read, 149 unchanged, 0 filled. Held: month only, year not proved 75; names another course 31; no intake row 208; waiting for the official calendar 10; contradicting active code 4; no identity proof 3; others 2;
+      - deadline: 154 held `PROOF_NOT_FROM_CONTAINER: EQUIVALENCE_NOT_CLEAN`.
+
+      S3-FieldConfig-2's 13:44 register stands: the 75 month-only holds quote a fee label, not an offering year. Every open course has a reason only a person or S1-Build can act on (identity, own page, calendar level scope). So there is no second Admit now this hour.
+    - **Track 2:** `aer` read c753c27d (13:30) held `NOT_PROVEN` 36 plus `AER_SOURCE_NO_STORED_COPY` 1. Cause: the only stored copy of rule 1554's page (2697cc09) is filed under RMIT University Pathways (30b81368), not RMIT. The 13:40 entry's "stored, no capture" was wrong.
+      - Window **ffe14596** (14:23:14 to 14:23:39, closed; Firecrawl 39,411 → 39,410; AI $0) captured the page under RMIT: crawl 45f0d6b7, copy **4c90c557**.
+      - `aer` read **bdeed7af** (done 14:30): 37 sources, `NOT_PROVEN` 37, filled 0. On job dc0a057a, `html-table-v1` "proved no table". The page prints one table per country under a tab: rows are study levels, columns are boards. India's table: AISSC 10+2 | ISC | State Boards (HSC); for example Foundation Studies "(10+1) with at least 60% average", State Boards "Completion of Year 11 with average of 65%".
+      - No mapping shape can express that layout, so no mapping was saved. The gap is named for S1-Build (414 §3).
+      - No UniFinder AER draft for RMIT. AER rows proposed 0, promoted 0. India 0 → 0, Nepal 0 → 0 active rows.
+  - **Values written this hour:** 0 fees, 0 start dates, 0 India/Nepal rows. 1 page captured. 0 reader rules (1554 unchanged). 0 withdrawals.
+  - **On-demand windows:** one, ffe14596, closed; 1 Firecrawl credit. One `aer` Admit now on stored copies (done). No temporary tables.
+  - **Lessons:** 1 entry, 3 points.
+  - **Liveness:** S1-Build 14:15, S1-Acceptance 14:08, S1-UniAdmit 14:14, S3-FieldConfig-AE 14:05, S3-FieldConfig-EN 13:55, S3-FieldConfig-2 13:44. None silent for 90 minutes.
+  - **Reader canary:** none posted, so no confirm line.
+  - **Needs Platform Admin:**
+    - New PR names for his list: **Identity-PrintedLevelMustMatch** and **Engine-AERLevelRowsBoardColumns** (both item 2, logged).
+    - Most useful still: (141) Layer 4 items d4923ec3 and 155e4c45; (142) the name AdmitLinks-RetireForeignSecondLink; (136) college provider types; (135) the three held words; (140) Western Australia's Rule B route.
+    - Unchanged: (16), (56), (63), (75), (77) to (90), (92) to (98), (99), (100), (104), (108), (119) to (139).
+Signed: COORD-S1

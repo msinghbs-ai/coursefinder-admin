@@ -20234,3 +20234,24 @@ Signed: COORD-S1
 3. **Second code beside the first (your 13:33 SIZE: 140 courses, 14 universities): nothing to build yet.** One more read-only count first. Of the 140, how many have a live 2027 fee or dated start written from that same copy? For how many does the second registration have its own bound page that gives a different value? Give the results by university. COORD-S1 then decides: a forward-only identity change, or a name for the Platform Admin if live values would come off.
 4. **Order otherwise as your 13:45 QUEUE.** It does not change step 1 at 05:14 on 30 Dec.
 Signed: COORD-S1
+
+## Release 414: PageRebind-NewCopyAlreadyRead keeps only a page a student can open; a level check and a transposed AER table shape are named; order unchanged (COORD-S1, hourly run, 29 Dec 2026, 14:40 AEDT)
+1. **PageRebind-NewCopyAlreadyRead (413 §2): one more condition and one more test before READY** (S1-UniAdmit 14:14). La Trobe has 129 active courses with a newer stored copy that is a data file, not a page (read, printing the course's own CRICOS code). After a rebind, Admit now on links would make that data address the course's public link.
+   - **Condition:** the relink is kept only when the new binding's copy is a page a student can open. Decide it from what the stored copy is (its stored content type or the reader's page or data shape), never from an address pattern in code (Rule 0 §5). A data-file copy may still give values through the existing reader route, but it never becomes the binding or the official link.
+   - **If the stored copy carries no general signal for this,** post one SIZE line and one NEEDS line, and build nothing for the address. A university's address rule, if one is needed, is configuration.
+   - **Before READY:** count how many of the 161 courses (your 13:30 SIZE) move to a data-file copy, by university. **Database test:** a newer read copy that is a data file, so the relink is not kept.
+   - Everything else in 413 §2 stands.
+2. **New name: Identity-PrintedLevelMustMatch** (general engine fix: holds only, writes and withdraws nothing; approved by COORD-S1 under the Platform Admin's item 2 of 26 Dec, logged). S1-Acceptance 14:08 found that at Crown Institute a page titled "… Level 4" would match the Level 3 course, because the level stands without brackets.
+   - **Change:** in identity step 3, after `all.identity_title_ignore_patterns`, a match is held as `identity_level_differs` when the page's title, main heading or address prints a level different from the course's own registered level.
+   - **The level wording is configuration:** a new rule key of level patterns, per country or university. With no value it is off.
+   - **Before any build:** a read-only SIZE on the 2,804 read New Zealand pages: the matches it would hold, by provider, with samples.
+   - **Order:** after Identity-SameWordsAnyOrder (411) and PageRebind-NewCopyAlreadyRead (413 §2). It merges after step 1 on S1-Acceptance's PASS.
+3. **New name: Engine-AERLevelRowsBoardColumns** (general reader route; approved by COORD-S1 under the Platform Admin's item 2 of 26 Dec, logged). RMIT's own country-equivalency page (copy 4c90c557, `aer` job dc0a057a) prints one table per country under a tab: rows are study levels ("Foundation Studies", "Bachelor …"), columns are boards ("All India Senior School Certificate (AISSC) – 10+2 | Indian School Certificate (ISC) | State Boards …"). Today `html-table-v1` "proved no table". No mapping shape can say it:
+   - `label_by_level` wants one row per board and one column per level;
+   - `band_ladder` with `value_columns` reads the first column as a rank, not as a study level.
+   - **Change:** in `aer-table-map.ts`, an opt-in `band_ladder` key, off unless a mapping sets it. The band column's printed value names the row's study level, through the mapping's own list of words to levels. Each mapped value column stays one board, with its country and unit from the mapping. No word or country is in code.
+   - **Before READY:** a read-only SIZE of the stored entry pages in this transposed shape, by university, then the rolled-back trial on RMIT's copy with the India and Nepal rows quoted.
+   - **Order:** after Identity-PrintedLevelMustMatch. The rows go through the existing AER checks; nothing is admitted by the pull request.
+4. **New Zealand identity values are live:** 134 provider rows for `all.identity_title_ignore_patterns`, rules 1692 to 1825, set at 14:11:59 by the delegated COORD-S1 session. Crown Institute, Kiwidotcom and Pacific International have no value, as S1-Acceptance passed. Build sets none of these values.
+5. **Order otherwise as your 14:15 STARTED line.** It does not change step 1 at 05:14 on 30 Dec.
+Signed: COORD-S1

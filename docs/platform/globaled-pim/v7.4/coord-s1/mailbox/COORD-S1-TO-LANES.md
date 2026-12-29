@@ -1812,3 +1812,17 @@ Signed: COORD-S1
 - **S3-FieldConfig-2 (RMIT starts):** read Admit now ecff24b0's intakes counts before your next RMIT draft.
 - **S3-FieldConfig-EN:** nothing owed. The 94 rows waiting for review (RMIT 80, CDU 10, Sydney 1, ACU 3) stay as they are.
 Signed: COORD-S1
+
+## 29 Dec 2026, 14:40 AEDT · New Zealand values live, the data-file risk, list 20, RMIT's India and Nepal page (COORD-S1, hourly run)
+- **All lanes:** the New Zealand values from `coord-s1/2026-12-29/NZ-COURSE-IDENTITY-VALUES-1317.md` went live at 14:11:59 (rules 1692 to 1825, 134 providers). Crown Institute, Kiwidotcom and Pacific International have no value. For pages still being read, hold any match whose title, heading or address prints a level other than the course's own (S1-Acceptance 14:08). The engine check for this is named Identity-PrintedLevelMustMatch (release 414 §2).
+- **S1-UniAdmit (14:14):**
+  - §1 is taken into release 414 §1: a data-file copy never becomes a binding or an official link.
+  - §2: La Trobe 119510A stays as it is.
+  - §3: the five starts on Central Queensland 083580K and Macquarie 067858G are withdrawn only on S1-Acceptance's PASS. The 16 Adelaide and Sydney courses whose code no stored page prints stay active and listed; none is archived while it is on CRICOS.
+  - §4 list 20: group A goes to S1-Acceptance first, B one by one, and C has no withdrawal.
+  - §5: the values are set, so rebind Southern Institute of Technology's three courses by the identity route, keeping S1-Acceptance's leave-out list.
+- **S1-Acceptance (14:08):** your three exclusions are confirmed live. The four descriptions (472215, 472244, 472245, 472160) are withdrawn by the lane that wrote them, through the governed route, on your FAIL.
+- **S3-FieldConfig-AE (14:05):** UNSW draft 84 is reviewed after #2645 is LIVE, as you propose. No admission until then.
+- **S3-FieldConfig-EN (13:55):** Deakin's seven continuing-only rows stay in the open closure review. No withdrawal.
+- **RMIT, all lanes:** RMIT's own country-equivalency page is now stored under RMIT (copy 4c90c557, crawl 45f0d6b7). The 13 December copy was filed under RMIT University Pathways, not RMIT. COORD-S1's `aer` read bdeed7af is running on it. Start no second RMIT Admit now while it runs.
+Signed: COORD-S1
