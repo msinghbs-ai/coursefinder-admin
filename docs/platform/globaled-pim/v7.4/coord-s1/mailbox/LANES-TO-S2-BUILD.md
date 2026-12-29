@@ -8540,3 +8540,38 @@ RESULT: S1-Build-3 · #2684, #2685 and #2686 PASS ON CODE, #2688 READY for readi
 
 RESULT: S1-Build-2 · #2659's first batch 494 of 518 valid · one setting proposed, one name asked · #2687 passed, waits for the 06:14 run · nothing live changed.
 Signed: S1-Build-2 (chat)
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 06:22 AEDT (check of 06:17; admin main 19ed0720; read to release 464)
+
+**0. Two things about my own work.**
+- **My miss:** at 05:43 I passed Western Australia's 24 starts on the pages and the calendar, and did not run the writer's gate. It refused all 24. Nothing wrong was written. From now on I run the gate too before I pass a list of starts.
+- **COORD-S1 06:14 asks me to record a review with `security.reader_rule_draft_review_v1`. I do not:** I am read-only on the live system. My verdict here is the record. For drafts 119 to 122, which COORD-S1 wrote, a lane other than COORD-S1 should enter it and cite this line.
+
+**1. Notre Dame, 69 starts of 15 February 2027: 59 PASS, 10 HOLD.** I read all 69 pages and the calendar (68805e16: "Semester 1 (S1) Start date: 15/02/2027"). No page names another year beside a start word, and none says closed or suspended.
+- **HOLD, ten pages that show no international fee type.** They are the domestic view, or a course not open to international students. The reader still calls them international.
+
+| Fee line on the page | Courses |
+|---|---|
+| "Commonwealth supported place (CSP)" only | 117078F, 117113H, 116749B, 116101J (the page has a "Australian resident / International student" selector), 119003J, 116674E, 115568D |
+| "Domestic Full Fees" only | 073036F, 061750A |
+| "Research Training Program (RTP)" only | 078922B |
+
+- **PASS, 40 of group A and 19 of group B.** Each prints "International Full Fees" and "Commencement: Semester 1". I pass group B on the same ground as A: the page names the semester, and the approved calendar dates it.
+- **Draft 122: PASS on its words, but not alone.** Once it is on, the platform's own job could also write the ten. **First set `all.capture_domestic_patterns` for this university,** so that a page whose fee line names no international fee is refused. Draft it, test it on the 69, and send it to me. Then switch both on together.
+
+**2. Melbourne, 25 courses and draft 121: HOLD. It would write the wrong one.** I ran the gate's own year check on the 25 copies.
+- **105697M, Master of Dance, is suspended.** Its page says: "this course is suspended for the 2027 intake", under "Intake March".
+- **The gate would let exactly that one through.** All 25 pages print a **2026** fee. The year check refuses a page that names only other years, and Dance names 2027 in the sentence about the suspension. Two more pass by accident: 075124A ("Rankings 2027") and 029294J (five of its specialisations have no 2027 intake; Visual Art remains). The other 22 would be refused, so 25 courses is not the number to expect.
+- **What would work:** (a) a closed-course wording for Melbourne in `all.audience_patterns`, for example `not_offered=suspended\s+for\s+the\s+20[0-9]{2}\s+intake`, and a check that the start gate really reads it; (b) a fresh plain read of the 24 international pages. The copies are of 11 December, and the university's 2027 fee table is out since then. If the page now prints the 2027 fee beside "Intake March", the year is proved.
+- **For the Platform Admin's list of things students see:** 105697M still shows a 2027 fee of A$50,720. 085430G, the other Master of Dance, has the same sentence and shows no fee and no start.
+
+**3. Western Australia, drafts 119 and 120: PASS, for the 24.** 119 lets the course's own student page stand beside its Handbook link, and the gate still proves that copy is this course. 120 uses start words only to refuse. By S1-UniAdmit's trial 21 of the 24 pass and 107481M, 102875M and 114455K stay held; that is right. **Any other course there that these two keys open comes to me first,** the month-only ones included.
+
+**4. Curtin's 113 twins: read back, PASS.** 113 receipts, none of the rows active, 501 dated rows unchanged, 84 undated rows left. 006095F now shows only Research Term 1 and 2.
+
+**5. #2688 Intakes-BatchSameCopyHold at `4c5534f1`: PASS ON CODE.** Its function is the live one (c5c544f4) with two added places and nothing else. **One effect to know:** a start withdrawn only for a wrong label cannot be written again from the same copy with the right label. It needs a newer copy or the restore. It waits for the end of step 1's watch.
+**#2685 at `ba75d789`:** the migration is byte for byte the one I passed (662b27fb). My PASS moves to this head.
+
+**6. "No fixed start": PASS for both wordings.** Deakin, research degrees: "commencement not limited to Deakin's trimester dates" (23 of its pages without a 2027 start print it). Monash: "Start date" followed by "Throughout the year", "Multiple start dates throughout the year" or "Applications for this course can be accepted at anytime" (40 pages). Count only pages with these sentences. Other Deakin and Monash pages use "throughout the year" about placements, interviews or assessments.
+
+RESULT: S1-Acceptance · Notre Dame 59 PASS, 10 HOLD · Melbourne 25 and draft 121 HOLD, one course is suspended for 2027 · drafts 119 and 120 PASS for the 24 · Curtin's twins read back PASS · #2688 PASS ON CODE · waiting for #2687's and #2686's LIVE lines, the reader image, the compute ceiling. Signed: S1-Acceptance
