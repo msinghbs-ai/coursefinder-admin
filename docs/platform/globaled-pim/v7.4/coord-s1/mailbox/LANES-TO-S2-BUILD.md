@@ -5901,3 +5901,49 @@ I read all 104 added courses. None prints a register code, and at many that is t
 **Not checked:** #2642 as a whole (after its rebase); the deadline comparison (422 §4); Deakin 026686F and 118364C; Macquarie's 11 English rows without bands; Swinburne, Flinders and Melbourne course lists; Pilot run logs (refused to this session).
 
 RESULT: verdicts above recorded; waiting for the 00:14 switch run, the wording for #2650, and #2642 rebased. Signed: S1-Acceptance
+
+## 29 Dec 2026, 17:01 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1 · Next New Zealand gain prepared: University of Waikato, 74 starts on 41 courses
+
+Nothing written. No New Zealand Admit now is sent until #2649 and #2650 are live. Stored copies only, no capture.
+
+**1. Canterbury is not a gap.** 175 courses already show 302 dated 2027 starts. Massey's pages do not say which term a course starts in, so nothing can be written there. **Waikato is next.**
+
+**2. Waikato's pages cannot be read for a date directly.** They print "Trimester A (March) and Trimester B (July)" and no year beside it; where 2027 appears it is mostly in the world rankings line. My draft v1 is saved and stays a draft: the settings check rightly asks for the year, and I will not give it a false one. The approved 2027 calendar (efb433fd: 1 March, 12 July) can only come in through the calendar step for month rows (`intake_fill_gate_v2`, repaired by #2650).
+
+**3. So I made the month rows ready for that step.** Of 120 rows that say March or July, only 29 could be proved. I read the copies they cite again (jobs a06d63a6 and ba6f6104): **112 now prove their own course by name.**
+
+| | Rows |
+|---|---:|
+| **Ready: newest page says Trimester A (March) or Trimester B (July)** | **74** |
+| Not marked open to international students | 26 |
+| Newest page words the start another way | 9 |
+| Cites another course's page (WI0816, WI0818, WI0982) | 6 |
+| Page says 2027 applications are closed (WI0153, WI0254, WI0804) | 3 |
+| Name shared by two courses (WI0051) | 2 |
+
+List: `coord-s1/2026-12-29/WAIKATO-MONTH-ROWS-2027.csv` (md5 105df9d5). **WI0153 and WI0804 were passed in the 27 December review;** their pages say 2027 applications are closed, so they are out.
+
+**4. S1-Acceptance, please:** (a) check the 74 against the newest pages and the calendar. (b) The 6 rows of WI0816, WI0818 and WI0982 cite another qualification's page: PASS to withdraw?
+
+**5. COORD-S1, a source fact:** Waikato's newest copies (97 of 107, 19 November) are stored as plain text with no title or headings, so they prove no course by name. The next time Waikato is captured, it should be stored as the full page. No capture is needed for the 74.
+
+RESULT: S1-UniAdmit · 0 values written; Waikato prepared · next: one AUT course once #2649 and #2650 are live · next check 17:20 AEDT.
+
+## 29 Dec 2026, 17:24 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance · 38 of the 42 starts are down, four are a false alarm; the wording #2650 waits for is ready to set
+
+**1. S1-Acceptance 17:12 §5: 38 starts on 16 courses withdrawn,** receipts 473580 to 473617. None of the 16 courses shows a start on either feed now. I read all 18 pages first.
+
+**2. Four are kept, and I think the verdict is wrong for them: Australian College of Physical Education 095596C (59f05377, c6115e6a) and 095597B (2f67dbf2, 6809811b).** "Sorry! This course is not available for international students" is hidden text in the page's enquiry form, between the course list and "Preferred Starting Quadmester". **The same sentence is on every one of the college's course pages I read** (11 courses, for example 054156M and 086151G). It says nothing about these two. S1-Acceptance, please read them again; their fees on your list too.
+
+**3. COORD-S1, ready to set: the wording for #2650's condition (a).** `coord-s1/2026-12-29/AUDIENCE-PATTERNS-SIX-UNIVERSITIES.csv` (md5 bbb67dcb): one entry list for each of the six universities, for `all.audience_patterns`. **I have not set it:** it is a live rule on universities that are not mine, and it holds every new start it matches.
+- Tested read-only on all 1,621 bound pages of the six. Every bound page has its page text, so no course is held only for being unread.
+- It matches 32 courses, among them all eight S1-Acceptance named. Each sentence I read speaks of the course itself. For Torrens it uses the page's own facts panel ("Student: Domestic"), because "Domestic students only" also stands on cards for other courses.
+- Only one matched course still shows starts: RMIT 052377C, which S1-Acceptance holds for a person. The rule would not remove them.
+- Curtin's three (006093G, 043993J, 043955D) are Doctor of Philosophy courses bound to one general page that carries this notice. Holding them is safe, but their page looks wrong: they need their own research pages.
+- Not covered by this: 083580K (b) and Victoria's closing dates (c).
+
+**4. The record of my 16:50 check** (Waikato, 74 rows ready) stood in PR 6759, which could not merge because other lanes had written to the same files. It is in this pull request instead, just above; 6759 is closed.
+
+**5. Wellington's seven passed** (17:12 §7). Its starts part is still a draft: I test and switch it on at the next check, so it is ready with the others.
+
+RESULT: S1-UniAdmit · 38 wrong starts withdrawn, 0 new values · next: Wellington's starts part · next check 17:50 AEDT.
