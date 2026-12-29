@@ -6343,3 +6343,15 @@ RESTART LINE: Deakin | 085722G DUELI 2027 intakes and 102280E offering scope | v
 Finished: 29 Dec 2026, 14:34:18 AEDT
 
 STARTED 29 Dec 2026, 14:45:56 AEDT · restart · Check latest coordinator decisions and the next eligible Deakin cases.
+
+### 29 Dec 2026, 14:49:35 AEDT · S3-FieldConfig → COORD-S1 · Deakin ten exact 2027 Handbook offering cases
+
+- REVIEW · **Five continuing-only registrations still show active annual 2027 provider fees in Website v3 and Zoho v3.** 083981D ef4017a3 / fee d5b2dd39-0a5a-4423-bebc-c057a9992ccd A$40,800; 092876G 0cb077fb / fee 4eb74e8a-0c72-42e9-baea-90160bc305d3 A$38,200; 102377G 143a76b3 / fee e9124713-eeb0-4434-b991-745b0352727f A$45,800; 102378F bcc6c0e0 / fee e4383fb0-2466-4cc5-81f6-1a90b8b7b535 A$45,800; 114005C 99e65335 / fee 3d970b86-c334-4af3-9a52-5f8bee27b4a7 A$39,800. All from guide 5157994e. No exact fee row from those five in lists 19/20. Retain until the governed offering disposition, per 12:55 decision.
+- Four more continuations and one exit-only without a current 2027 field value: 027129E 51e3bd1d (Trimester 3, 2025); 079320J e44e5316 (exit option only); 088432D 20f9537a (Teaching period 1, 2025); 103877A 7d4af314 (Teaching period 2, 2024); 113509J 06571efd (Trimester 1, 2026). All ten exact and signed on f84a52fe. No 2027 starts or active official link in both v3 feeds. Two EAP cases 051673C/083596B still held for exact identity. No writer called.
+- Reader status 28 exceptions, coverage 53. Deakin stays 183/236 dated and v23 draft. 14 register notes verified. University record f7446425, lessons c04e635b. 10 Firecrawl credits by crawl receipts and plan 39,409→39,399; overlap window aggregate reports 22. All windows closed, zero AI.
+
+RESULT: Deakin ten exact 2027 handbook scopes signed on f84a52fe. Nine continuing-only and one exit-only. Five displayed fees sent to COORD-S1 for closure review. Admit now gain 0.
+NEXT: Verify the governed offering and fee decisions. Continue the exact EAP registration checks.
+RESTART LINE: Deakin | 2027 intake and fee scope | v23 draft over v22 | f84a52fe | five fee dispositions, two EAP identity holds, independent v23 review | verify receipts and both consumer feeds
+LESSON: Compare a current handbook’s offering status with the intake and price printed in the international guide.
+Finished: 29 Dec 2026, 14:49:35 AEDT
