@@ -60,3 +60,7 @@ Zero capture credits. These container tests cost an estimated US$0.0145. No with
 ## Release 431 follow-up
 
 29 Dec 2026, 19:34:33 AEDT. COORD-S1 confirmed at 19:30 that an unchanged start currently returns no new re-proof receipt. Bulk re-proof waits for Intakes-ReproofReceiptOnUnchanged (431 §7). Queensland and Sydney precede UTS once live. UNSW and Melbourne need different evidence and have no bulk re-proof order. The seven exact UQ July cases stay outside that operation. Sydney central drafts stay inactive until #2654 is live and the direct application hold is independently resolved.
+
+## 29 December follow-up · v33 replaces the v32 proposal
+
+29 Dec 2026, 20:34:18 AEDT. Governed July withdrawals 474203–474209 verified in catalogue and both feeds. February remains visible for the seven courses. A broader signed panel check found eight seven-digit registrations where v32 drops both valid terms. Refer to the [v33 tested successor and the new 113389A February case](UQ-INTAKE-V33-NUMERIC-CRICOS-PREFLIGHT.md). Keep v32 off. The eight are retained by v33; the seven domestic July dates are still excluded. v33 remains a draft for independent qualification.
