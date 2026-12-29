@@ -4233,3 +4233,5 @@ P0 29 Dec 2026, 21:00:00 AEDT · EN UTas · three exact current selected 2027 In
 - 102253H 0c0859c1-78ee-4fe0-b460-61632d718c1d; retained PTE 7ec8936b-e83b-4920-8fc8-9d7b028f4787 63.00/{} cite 9f68bc37-c559-421f-b5f2-dfbbf885529e; IELTS 06a257d2-0ea7-4a6b-9327-9ee9374aa979 7.00/{"reading":7,"writing":7,"speaking":7,"listening":7} cite 9f68bc37-c559-421f-b5f2-dfbbf885529e; own selected bb43c9ba-1d2a-43d8-bb0a-5f7f055995b7 SHA 81834726dbbadffaa8124f54c168281b2d94ec900a98b4738177b9c5e1e56545, job 315c9d87-63a0-49ed-bda3-baf455bafbc2; W6.5 vs old7 conditional
 
 CLOSED 29 Dec 2026, 21:00:30 AEDT · UTas · English · 9 exact gap reasons; 43 current signed texts/19 PTE component holds/3 band P0 +1 exact group scope hold; 22/22 consumer parity, none treated as admission; record 0f2ce1025268646e64b3e95187aceea816b36bd4, sheet 2/2; gain 0.
+
+CLAIM 29 Dec 2026, 21:00:48 AEDT · University of Canberra · 0e1532b8-de30-4761-87fe-460684608633 · English · S3-FieldConfig-EN · 8 gaps, 117 shared signed current fields results; check duplicate/no-code and retained group fidelity.
