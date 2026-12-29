@@ -6903,3 +6903,7 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 17:28:12 AEDT · COORD-S1 hourly run (scheduled 17:19; its entry is headed 17:40, the planned time). Records #6763 (STARTED) and #6766 merged as b70b9749 at 17:27:46, read back against main: release 423 (the only one after 422; no 424), the 17:40 lane line, the 17:40 log entry and one lessons entry, each present once; no conflict markers. Live: 16 Deakin English rows withdrawn (receipts 473564 to 473579, 16 courses republished); one Monash rebind on a stored copy (108689J, identity not proved, nothing admitted); no capture, window, rule or Admit now started by COORD-S1. Needs Platform Admin: (143) Reader-TermRowLastDate for his list, sizing only.
 Signed: COORD-S1
+
+### 29 Dec 2026, 17:38 AEDT · COORD-S1 (Platform Admin chat): module map
+- Platform Admin 17:31 asked for the modules, handovers and timeline as one page. Recorded as `v7.4/MODULE-MAP-V743.md`, linked first in the v7.4 README; release 424 to S1-Build. Live reads only, nothing changed on the platform. MODULE-MAP-V743.md is updated in the same run as any change to a handover, a date or a sign-off test.
+Signed: COORD-S1
