@@ -1,6 +1,6 @@
 # v7.4.3 module map: modules, handovers, tools, database and containers
 
-COORD-S1, 29 December 2026, 17:38 AEDT. Platform Admin, 17:31: "I need the timeline finishh all the 7.4.3.design modules, their handover,connectivity properly, between each other documented."
+COORD-S1, 29 December 2026, 17:39 AEDT, updated 18:05. Platform Admin, 17:31: "I need the timeline finishh all the 7.4.3.design modules, their handover,connectivity properly, between each other documented."
 
 Read from the design files and the live system between 17:33 and 17:40; course counts are the 53 Australian universities at 16:56. The state of a module is what the live system shows, not what the design planned. This file is the record; the Platform Admin's page "v7.4.3 module map" shows the same content. COORD-S1 updates both together when a handover, a date or a sign-off test changes.
 
@@ -8,9 +8,9 @@ Read from the design files and the live system between 17:33 and 17:40; course c
 
 | From | To | State | Why |
 |---|---|---|---|
-| UniScout | UniFinder | Partly | Copies arrive, but the automatic drafter is idle |
+| UniScout | UniFinder | Partly | It drafts from an old gap list, and no draft has been used |
 | UniFinder | UniRead | Holds | Switched-on rules reach the reader |
-| UniRead | UniAdmit | Australia only | New Zealand, Canada and deadlines stop here |
+| UniRead | UniAdmit | Australia only | New Zealand and Canada stop here |
 | UniAdmit | UniGovern | Holds | Allowed or refused, with a reason |
 | UniGovern | UniWrite | Holds | One write, one receipt |
 | UniWrite | UniValidate | Does not hold | 95% of recent receipts cannot be checked |
@@ -43,9 +43,9 @@ Layer numbers are the older names, kept only so the two can be matched. Layer 1 
 - **Passes on:** A draft setup, then a checked and switched-on version, to UniRead
 - **Runs in:** Reader container route `unifinder_v1` and the model gateway (Cloudflare)
 - **Writes:** `pipeline.unifinder_runs`, `reader_rules` (477 rows), `uni_adapter_mapping_versions`
-- **Last 7 days:** 12 runs, 4 drafts saved, about one US cent spent. Last run 26 December.
-- **Missing:** The automatic drafter is idle. The lanes write almost every setup by hand.
-- **Owner:** COORD-S1 (use it), S1-Build (fix failures)
+- **Last 7 days:** 15 runs, 6 drafts saved, under two US cents. Run again today at 17:59: three universities in under a minute.
+- **Missing:** It chooses from a gap list last updated on 20 December, whose largest group is 37, so it cannot be aimed at the real gaps. None of its drafts has been checked or used.
+- **Owner:** S3-FieldConfig (check the drafts), S1-Build (aim it)
 
 ### UniRead (Works)
 
@@ -70,7 +70,7 @@ Layer numbers are the older names, kept only so the two can be matched. Layer 1 
 - **Runs in:** Edge function `ondemand-run`; `admit_now_*` and `reader_job_admit_*_governed_v2`; job `admit-now` every minute
 - **Writes:** `pipeline.admit_now_requests`, `admit_now_units`, `university_runs`
 - **Last 7 days:** 176 requests; 181 university runs finished, 20 failed
-- **Missing:** Assumes Australia when no country is given, so New Zealand writes nothing. Application deadlines are shut out by a missing comparison.
+- **Missing:** Assumes Australia when no country is given, so New Zealand writes nothing. Application deadlines wait for a new join.
 - **Owner:** S1-Build
 
 ### UniGovern (Works)
@@ -146,8 +146,8 @@ Layer numbers are the older names, kept only so the two can be matched. Layer 1 
 | Tuition fees | 34, all Australia | `fields_v1`, `pdf_tables`, and `fee-schedule-etl` for lists | `course_fees` | Fee lists still use the old reader until each step |
 | English scores | 1 | `fields_v1` | `course_english_requirements` | Most scores came through earlier routes |
 | Scholarships | 1 | `page_text_v1` and the scholarship route | `scholarship.scholarships` | Decisions made by hand or delegated |
-| Entry requirements | 0 | `entry_tables_v1`, `pdf_tables` | `course_entry_requirements`, `provider_entry_matrix` | Table reader not available on demand; matters most for India and Nepal |
-| Application deadline | 0, draft | `fields_v1` | `course_intakes` | Shut by the missing comparison |
+| Entry requirements | 0 | `entry_tables_v1`, `pdf_tables` | `course_entry_requirements`, `provider_entry_matrix` | Table reader drafted, waits for the reader build; matters most for India and Nepal |
+| Application deadline | 0, draft | `fields_v1` | `course_intakes` | Needs the join to the proved start |
 | Description | 0, draft | `description_v1` with AI | `catalogue.courses` | Written on demand, then not checked |
 | Course link | 0, draft | `page_text_v1` | `courses`, `course_links` | 2,279 courses still without one |
 | Duration, delivery | 0, draft | Register and `fields_v1` | `catalogue.courses` | No separate check |
@@ -159,12 +159,12 @@ Layer numbers are the older names, kept only so the two can be matched. Layer 1 
 |---|---|---|
 | UniValidate cannot check what we now write | 972 unchecked receipts this morning, 1,552 now. The fix was approved at 07:56 and sat behind other work. | S1-Build. Moved to first build work after step 1 (release 424). |
 | Nothing waits for the check | A value is public before UniValidate answers. No approved fix covers this handover. | COORD-S1 to decide the rule once UniValidate works; S1-Build then sizes it. |
-| UniFinder’s automatic drafter has been idle since 26 December | 12 runs and 4 drafts in total, on a budget of US$2 a day. That is why setups are made one by one. | COORD-S1 runs it on the largest gaps; S1-Build explains the 7 failed runs (release 424). |
+| UniFinder works, but its drafts go nowhere | COORD-S1 ran it at 17:59: three universities, two new drafts, half a US cent. It chooses from a gap list last updated on 20 December, and none of its 6 drafts has been checked or used. | S3-FieldConfig checks the drafts (18:05 lane line); S1-Build sizes aiming it at live gaps (release 426). |
 | English, entry and scholarships are barely in the modules | English and scholarships are switched on at one provider each. Entry is switched on at none. | S3-FieldConfig-EN, S3-FieldConfig-AE, S1-Build. Needs the entry table reader first. |
 | UniTrace misses on-demand writes | You cannot open a course and see how a value filled this week got there. | S1-Build, straight after UniValidate. |
 | New Zealand stops at UniAdmit, and Canada has no setup at all | 2 New Zealand providers are switched on for start dates. Canada has none for any field. | Fixes #2649 (passed) and #2650 (on hold for wording). Canada follows; no date yet. |
-| Application deadlines cannot be written | 5,940 of 6,277 university courses with a 2027 start show no deadline. The comparison the gate asks for does not exist for the running reader. | S1-Build answers tonight at 18:44. |
-| 29 approved engine fixes had not been started at 15:51 | Of 39 named fixes, 3 are live inside other changes. They include the entry table reader and both fixes above. | S1-Build. A date for each is part of tonight’s list. |
+| Application deadlines cannot be written | 5,940 of 6,277 university courses with a 2027 start show no deadline. The missing comparison was run at 17:57: 23 jobs, no differences. The real block is that the reader wants the term printed again on each course page, although we already hold the course’s proved start. | S1-Build drafts a join to the proved start (release 426). It covers up to about 1,470 starts at six universities, before exceptions. |
+| 29 approved engine fixes had not been started at 15:51 | Of 39 named fixes, 3 are live inside other changes. The entry table reader has been drafted since (#2651, 17:43). | S1-Build. A date for each is part of tonight’s list. |
 | Two of the 34 design checks are not booked | MAINT-07 (two unattended cycles) and GATE-06 (an independent check on the live system) have no test file, because they must be run live. The other 32 are named in test files; I did not re-run them. | S1-Build defines the cycle; S1-Acceptance runs the live check (release 424). |
 | A background job has collided three times since 17:10 | `mdg-evaluate` failed at 17:10, 17:20 and 17:30 with two runs locking each other. Later runs passed. | S1-Build to fix or explain (release 424). |
 
@@ -174,7 +174,7 @@ Updated from S1-Build's dated list (release 422), due 18:44 on 29 December.
 
 | When | Kind of date | What |
 |---|---|---|
-| Tonight, 18:44 | Due | S1-Build’s dated list for every remaining reading step, and its answer on deadlines. |
+| Tonight, 18:44 | Due | S1-Build’s dated list for every remaining reading step. |
 | Wednesday 30 Dec, 00:14 | Agreed; fallback 05:14 | Step 1: the first new reading operation goes live for four fee lists (ACU, Charles Sturt on-campus, NIDA, Newcastle undergraduate). |
 | Wednesday 30 Dec | Estimate | The ready fixes go in one at a time: about 90 fees, UNSW research fees (117), then New Zealand once #2650’s wording is passed. |
 | 30 to 31 December | Estimate | UniValidate and UniTrace fixes. Then the one new reader build: Bond, the entry table reader and the date format. That build may need your confirmation. |
