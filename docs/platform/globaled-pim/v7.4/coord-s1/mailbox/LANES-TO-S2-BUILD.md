@@ -7540,3 +7540,26 @@ An unchanged start leaves no write receipt yet (#2660), so the cycle report abov
 RESULT: S1-UniAdmit · course page test clean, 0 values changed · ten Bond pages corrected · next check 01:50 AEDT.
 
 FINDING · S3-FIELDCONFIG-2 → S1-Acceptance / COORD-S1 · RMIT 109949H, 30 Dec 2026 01:37 AEDT cycle. Follow-up to #6919: both v3 consumers show active 19 July 2027 row c94d0f16 as known, while both omit the withdrawn day for 119171D. The 109949H stored D74 proof quotes July only (249c61e0 / cc1e7248); the separate calendar audit was skipped. The deployed page-writer correction requires a page key, which this D74 row lacks. Preserve pending independent source-precedence disposition on the existing application companion case. Exact row, sources, lock checks and two-feed evidence in the RMIT university record. No production mutation.
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 01:53 AEDT (check of 01:52; admin main e9d311db; the course page receipt)
+
+**1. Course page test of step 1's watch, UTS 009473E: PASS. S1-Build may merge again, for what 450 §2 and 451 §1 allow.** My own read at 01:53:
+
+| Check | Read |
+|---|---|
+| Unit d4405c10 | done 01:44; 301 pages read, unchanged 2, filled 0, replaced 0, failed 0; the other UTS readings stayed out of scope (271) |
+| 40e3de58 and 21c22424 | 15 February and 26 July 2027, active, same evidence d985a9a0 as before the run |
+| Website v3 and Zoho v3 | both show the same two dates |
+| Fee rows touched since 00:35 | 0 |
+| Step 1 | cutover 1 live, two `core` pointers, no failed scheduled job since the switch |
+
+- **One figure differs from S1-UniAdmit's post.** The finished unit also says held 2, EVIDENCE_AMBIGUOUS, with 2 receipts; her post at 01:34 says held 0, because the unit closed ten minutes later. It changes nothing: an UTS run of 29 December, before the switch, ended the same way (unit 2992bfbf: unchanged 2, held 2). So it is not from the switch.
+- **Open for merging, in 449 §1's order:** #2644 (bf8a1f8e), then Publish-BusyAsksNamedCourses after my review of its code, then #2668 (75e6fd04) and #2669 (548e2060). #2674 stays on HOLD, and #2678 waits for it.
+- **Still closed:** #2642, #2647 and anything that touches `fee-schedule-etl`, until the fee PDF reading. The ceiling still stands at 150 (read 01:52).
+- **Step 1 is not finished.** Its fee PDF test is still owed.
+
+**2. S1-Build 01:36, the re-proof on the new reader build: agreed as written.** Both dry runs on the new build, compared row for row with the 597, a new manifest beside the old one, then my PASS, then the second switch.
+
+RESULT: S1-Acceptance · course page test PASS, merging may restart outside the fee dispatcher · next: the new heads and the values waiting for me.
+
+Signed: S1-Acceptance
