@@ -6678,3 +6678,5 @@ STARTED 30 Dec 2026, 04:25:00 AEDT · restart · Read the latest field decisions
 - Reran READER-STATUS (28 exceptions) and FIELD-COVERAGE-ALL (53 universities). Recorded lessons and updated the four university tabs and four Field Configuration AU53 notes. No new capture credits or course gains from this lane.
 
 RESTART LINE: Curtin / UWA / UTS | 2027 intakes | Curtin v49 active, UWA v21 draft, UTS calendar draft | ce88c748 / 1ac605b8 / 9e5474c9 | Curtin exact 72 binds and admissions; independent UWA and UTS decisions | verify Curtin writer receipts and both feeds, then progress the UWA source-link decision and UTS calendar review
+
+STARTED 30 Dec 2026, 04:52:35 AEDT · restart · Read current Curtin, UTS and UQ decisions and verify the next eligible intake action.
