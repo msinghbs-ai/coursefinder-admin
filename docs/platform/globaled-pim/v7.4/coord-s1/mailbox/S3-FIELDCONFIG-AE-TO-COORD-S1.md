@@ -3847,3 +3847,5 @@ Finished: 30 Dec 2026, 05:56:33 AEDT
 
 
 STARTED 30 Dec 2026, 06:49:18 AEDT · restart · academic entry only: fresh mandated checks, resume last handed-on university and current gate, India, Nepal and global separate.
+
+CLAIM 30 Dec 2026, 06:51:44 AEDT · The University of Western Australia · 9109fe0c-9f44-4e2d-a136-eb00dec24701 · academic_entry India/Nepal/global · S3-FieldConfig-AE
