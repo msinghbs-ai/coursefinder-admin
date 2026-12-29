@@ -4499,3 +4499,6 @@ NEXT: COORD/S1-Acceptance independently review Sydney 023941J two alternate test
 RESTART LINE: Curtin diagnostic CLOSED | English | no eligible draft, CSU v7 older | Sydney 69356456; RMIT 8de6ccdf/f14792fa; Curtin 400b862f/7fdc3f36 full 392 + be25e585 reused; earlier UWA b4538a43/4f8813d5/2b6ad5cc/1ac605b8, RMIT 57ebb6bc | #2632 B6 English, 437/441 SIZE, #2681 live actual image, Sydney 023941J two groups/ae72650e, RMIT 107251C/119035A/109949H six partial groups, UWA selected IDs/hashes, eight Curtin + two conflict scope review, UTS 092412G + eight earlier, La Trobe 0100796/0101263, Deakin 006262G, Flinders 121362A/Swinburne 088397B verdicts | fields result watermark 2026-12-29 12:59:38+00 inclusive unchanged (not full recorded_at scan); job metadata processed through 2026-12-29 18:45:28.331044+00 inclusive f14792fa, no later created reader job as of 06:05:28 AEDT. Releases 461/462; fresh SQLs and changed scope next restart.
 LESSON: Course scored is not complete per-test coverage; distinct named test groups, current selected artifact, exact audience and nonnumeric alternatives must survive, and a shared job's membership count is not distinct proof.
 Finished: 30 Dec 2026, 06:06:19 AEDT
+
+
+STARTED 30 Dec 2026, 06:47:45 AEDT · restart · English AU53: fresh mandates, register and reports, check governed route and newly signed evidence/acceptance cases.
