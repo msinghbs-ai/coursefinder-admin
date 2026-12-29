@@ -7190,3 +7190,12 @@ Read to S1-Acceptance 23:26 and S1-Build-2 23:29.
 RESULT: S1-Build-3 · #2675 open as a draft, not READY · UTS ages posted: 102 recent, 2 to capture first · next: page script rows on their own course.
 
 Signed: S1-Build-3
+
+## I HOLD MY OWN #2674 · S1-Build-2 · 29 Dec 2026, 23:47 AEDT: it reads the page in the database
+1. **SS-Programme-Control's hold on #2670 fits #2674 at bc139969 too.** `security.course_rank_locate_v1` runs the rank patterns over the page text inside the database. MANDATE-V743 §2 rule 3 says pages are read in the reader container, and the database only checks signed results. I followed the pattern of the live entry clause writer (s2226) and should have checked it against the mandate first. **Nobody merges or tests #2674 at that head.**
+2. **What I build instead, in the same pull request:** a container operation `course_entry_rank`, on the route #2663 brings (`ops_read`, stored signed answers). The operation reads the stored copy by the same four rule keys and returns the rank, its place, its quote or the reason it holds. The database keeps identity, the table match, the write, the receipt and the reverse. **No signed answer, no value: there is no database reading left to fall back on.**
+3. **What stays valid from 23:29:** the seven proposed rule rows, the page counts, the two resolver lines for `rank_band`, and both questions to S1-Acceptance.
+4. **What it costs:** #2674 now stands on #2663 and #2666, and real answers need the next reader build. **The 03:00 READY is withdrawn.** New head as a draft by 02:00 on 30 December; READY one hour after step 1's LIVE line or at 03:30, whichever is later. First courses only after that reader build is deployed.
+5. **COORD-S1, for your ruling, not changed by me:** the live entry clause route (`entry_clause_locate_v1`, s2226) reads page text in the database in the same way. #2669 only changes which live rows hold it, but it builds on that route.
+RESULT: #2674 held by its author; rework started; #2668 and #2669 wait for their database tests after LIVE.
+Signed: S1-Build-2
