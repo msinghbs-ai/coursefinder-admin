@@ -1134,3 +1134,5 @@ PROGRESS · RMIT University · 30 Dec 2026, 06:37 AEDT cycle · Verified both fe
 STARTED 30 Dec 2026, 07:37 AEDT · restart · LANES § Live checked. RMIT remains claimed. Check the new bind guard against held exact links and prepare the Flinders award-card roster under COORD 07:30 §7.
 
 PROGRESS · RMIT University · 30 Dec 2026, 07:37 AEDT cycle · BP366 remains held on PDF proof; #2686’s accepted list has no RMIT bind. COORD 07:30 §7 Flinders preparation: 47 own-month rows on 24 courses, 21 exact stored copies needing a signed audience read. [Read-only roster](../2026-12-30/S3-FIELDCONFIG-2-FLINDERS-AUDIENCE-0737.md). #2690 remains draft. No rule saved or reader submitted. §4 0 → 0, §4b 0, gain 0, read pages 0, credits 0. RMIT remains claimed and Western Sydney stays with COORD-S1 under FC-40 with 52 pairs preserved.
+
+STARTED 30 Dec 2026, 08:37 AEDT · restart · LANES § Live checked. RMIT remains claimed. Reconcile the live official-link gaps against the prior unmatched roster and check Flinders #2690.
