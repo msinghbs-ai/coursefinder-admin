@@ -30,3 +30,18 @@ Active v43 jobs `49256d65-3a32-4510-ac2e-aa2087f47760` (11 fresh) and `65e6cb9b-
 ## 30 Dec 2026, 06:48:07 AEDT · Explicit-date wording rehearsal
 
 The first anchored pattern test `88985375` kept all controls but added no dates because its date matches lacked the named year capture. The second test `d25b7d5a-b576-4f51-93c1-b69dff27a025` included the existing signed 2027 international heading before the “Research intakes” section, passed 13/13 reads, and added 1 March and 1 July for 000685K and 003519M only. The live D74 gate holds all four as `DATE_NOT_IN_QUOTE` because the quote has no year and the provider only allows `year_sources=["quote"]`. The read-only `d74_year_source_v2` test verified all four with the mapping's existing 2027 heading (`mapping_year_context`); the date helper also matches the exact day-month on each quote. The two existing 082877A semester rows remained `FIELD_ALREADY_FILLED`. Do not switch the unqualified regex or the broader year-source key. Review the exact combined case first.
+
+## 30 Dec 2026, 07:42:05 AEDT · v48 exact intake-year and conflicting period test for S1-Acceptance
+
+COORD-S1 07:30 §3 and S1-Acceptance 06:59 §5. Saved draft v48 on v47 and the current v43 fee/intake base. The year-context regex is `International\s+students,\s*{year}\s+entry`. The Research Period 1 branch suppresses the narrow case where the intake box names periods 1 and 2, while the separate Research intakes section prints 1 March and 1 July as periods 2 and 3. It leaves both 2027 endpoints available to the existing proof rules on non-conflicting layouts. Active modules retain v43.
+
+`75ec760d-4315-4781-9370-41ace44ba585` (reader `ab625ae58695`) completed 26/26, all hashes matching, including the same 16 bound copies from `c4830e4c`. The two changed bound copies relative to that job are:
+
+| CRICOS | Signed copy and SHA-256 | v45 reference | v48 output |
+| --- | --- | --- | --- |
+| 003519M | `63bdf6d4-cdf4-482f-a6e7-35ba535c1239` / `2892c2b937de868f8edda9f097dec3fcbd1d5e8446cc0bfb27e0bfa8db5103d7` | None | 2027-03-01, 2027-07-01 |
+| 0100200 | `75f8a4e9-1756-41be-88e9-aee618cfb4b2` / `2da206ac848819c282cf0cef402d8c5a62b7aa776582f29dcd8bef05399dc275` | 2027-01-01, 2027-03-01 | 2027-03-01 |
+
+003519M's changes were already present in v47. Against the freshest v47 trial where the same copy was read, and v45 for the remaining copies, the only two differences were both copies of 0100200: `75f8a4e9` (bound) and `fff0b57b` (other signed copy). Both now return only 1 March 2027, D74 `ROW_VERIFIED`. January and July return no row for 0100200. 000703B, 061790D and 086400F keep their legitimate January dates. For 003519M the two retained candidates remain `ROW_VERIFIED`.
+
+This appendix replaces the earlier all-dates hold for 0100200 to the extent of S1-Acceptance's March-only decision. 016238B and 019178G still require their own official links before dates can be written. 019182M and 023939C need exact-title identity or Layer 4; 083632C's pin prints sibling 107886A. These are reader results and the independent-review packet for the 16 bound copies. Provider-wide qualification, switch-on and admission have not taken place. No acquisition.
