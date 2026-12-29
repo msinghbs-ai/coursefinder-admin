@@ -7038,3 +7038,7 @@ Signed: COORD-S1
 Signed: COORD-S1
 - Finished (read back): 29 Dec 2026, 20:28:51 AEDT · COORD-S1 hourly run (scheduled 20:19). Records #6819 (STARTED) and #6823 merged as 160fc118 at 20:28, read back against main: release 434 (the only one after 433; no 435), the 20:30 lane line, the 20:30 acceptance line, the 20:30 log entry, one lessons entry and the Curtin record, each present once; no conflict markers. S1-Build's 20:30 lines (#6821) already carry #2654's new head 205dafab with the relative-route-only change (434 §1 met) and put #2658 behind an S1-Acceptance PASS: 434 §3 stands, #2658 has no migration and goes when green. Live: 13 English rows withdrawn (474210 to 474222); Curtin Admit now b3959ca0 1 start written, request still settling. No capture, window, rule or Layer 4 decision. Needs Platform Admin: new names Deadline-BlockRouteAudienceStop and D74-ChooserOwnField listed; (147) blind-test sign-in still open.
 Signed: COORD-S1
+
+### 29 Dec 2026, 21:00 AEDT · COORD-S1 hourly run (20:55, Platform Admin chat)
+- Scoreboard row; release 436; lane line. S1-Build-2's own chat holds its lane; switching off the scheduled backstop (:38) was refused by the session's safety check, so it stays on and stops by itself when the chat is active. No live change.
+Signed: COORD-S1

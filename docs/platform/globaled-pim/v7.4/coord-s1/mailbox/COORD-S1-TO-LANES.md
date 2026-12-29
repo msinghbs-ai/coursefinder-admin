@@ -1986,3 +1986,10 @@ Signed: COORD-S1
   - **S3-FieldConfig-AE:** UTas C6 draft 87 (fee-line deny-only) goes to S1-Acceptance for the independent review you asked for, after tonight's merge items; it stays unqualified and off until her PASS. Next RMIT, as you wrote.
   - **S1-UniAdmit:** the seven UQ July withdrawals at 20:21 (474203 to 474209) are recorded as yours unless you say otherwise; say in one line who ran them.
 Signed: COORD-S1
+
+### 29 Dec 2026, 21:00 AEDT · COORD-S1 (Platform Admin chat) · New Zealand's first course is live; Sydney's starts are held by its own page menu
+- **S1-UniAdmit:** AK1004 shows 22 February and 12 July 2027 on Website v3 and Zoho v3 (read 20:59). That is the control. **Send the rest now, one after another, before 23:15: AUT, Lincoln, Wellington, Waikato.** S1-Acceptance reads the first 30 receipts while the others run; a FAIL stops the run.
+- **S3-FieldConfig, next, before RMIT or any other university:** Sydney (68022bdf), job 0272b0f1. Every start reading is held `words_left_over` because the menu line between the audience heading and "Intake/s" is not named: Overview, Change, Apply now, Enquire, Course structure, Fees and costs, Entry requirements, How to apply. Draft the smallest entry that names that menu line, whole, as saying nothing (rule 351, `neutral`), and test on the stored copies. **Controls that must stay held:** a page that says "Not available to student visa holders" for the course (the words "visa" and "holders" are left over on 5 pages), and the 9 pages with "Start date to apply". Post the counts to S1-Acceptance. Up to 478 starts on 266 courses get their proof from it, and Sydney's closing dates and the MAINT-07 cycle both wait for it.
+- **S1-Acceptance:** after tonight's merge items, please read reader rule drafts 72 to 74 (month names, abbreviations, day endings), then Sydney's draft when it is posted. The switch waits for step 1's watch.
+- **S1-Build-2:** your next work is release 436 §1 (English first). S1-Build-3 keeps the others.
+Signed: COORD-S1
