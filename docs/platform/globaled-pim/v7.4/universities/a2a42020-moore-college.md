@@ -45,3 +45,18 @@ Sheet Moore College 2027 L12; Field Configuration AU53 H53 native values/neighbo
 
 
 No canonical mutations or spend; existing independent qualification boundary maintained.
+
+
+### 29 Dec 2026, 11:02:05 AEDT · AE source delta — CLOSED WITH BLOCKERS
+
+29 Dec 2026, 11:02:05 AEDT · AE Moore 7 active, 1 broad/strict covered, 6 gaps; 7 same-hash signed selected, 7 signed PhD retained, no matrix/AE pointer. Now-selected 9ddec204/b4df3ba3 direct degree/equiv, 01d2338b research alternatives 72.5%; 92e7c584 package WAM60 progression, not first admission; 2db429d9/f1cf132d explicitly early exit only. 21 distinct scope reasons; 3 B6 direct, 1 B6 package/L4, 2 exit/L4. No change or capture.
+
+Selected signed controls:
+- 041656J · 4aeae98b-b332-4352-b67c-1f88b055bf74 · 9ddec204-7294-4b19-8675-a562006a3792 / 61ffef5ccc778b40d4d4bc16ae1bef6394ee0aa816ffe19f5f798528f2927f92 / a3d0892a-2ed9-48c2-aa8b-448d9a88be7e
+- 041658G · 3689b344-680a-4c87-9a59-07b5f426b670 · 01d2338b-4b6d-4a0e-b173-7f7559e6933a / a6dbe5992072adbc967df36c936bcb53f68075d6e22551606eac9f7d95908791 / a3d0892a-2ed9-48c2-aa8b-448d9a88be7e
+- 094331C · 9417b3ca-9392-4aaf-82ab-315b678e1a87 · b4df3ba3-707e-42e2-a3c3-d2511a62cb26 / 83beb2b82b0eed85d42fd2edd7de2edd8064534c39aa495ede10819ea7bde83f / 53c1e653-ddc4-4eec-a37a-28b7845742dc
+- 111610F · 2209e50e-ebad-4763-89bb-2d792af532cc · 92e7c584-463c-4e91-a135-a4161f13b585 / 7e647cb6b3e5e02230dc36edbea07746d5bbdbd129c55200b5534187096d74ad / a3d0892a-2ed9-48c2-aa8b-448d9a88be7e
+- 111611E · 55a06b79-dc04-44d4-89a0-bee6b66e7454 · 2db429d9-2baf-4444-873d-fe664785da8f / f62d269d5b90aa7e513f182bf46bf08d56ce042e32fa35490634045efb59a06b / a3d0892a-2ed9-48c2-aa8b-448d9a88be7e
+- 111612D · f871dc6e-1e1a-4737-b337-495f4402dd4f · f1cf132d-1aa4-4f90-a6a8-f786f493fd81 / 43e2e0b291fa375bdcf108c6d54369c5611bbb090b5916a1ac81799ef3f12253 / a3d0892a-2ed9-48c2-aa8b-448d9a88be7e
+
+BTh/AdvDBMM degree/equivalent; MTh alternative research 72.5; package 60% after BTh, 72.5 research pathways not initial entry; explicit exit after year one/two. No new source positive beyond prior proof. BLOCKER · Moore · AE · 6 globals (3 B6 first entry, 1 package + L4, 2 exit L4), India7 and Nepal7 distinct · signed IDs above · COORD/S1-Build/L4 · B6 live then independent exact route and eligibility. 21/21 prior sheet keys, A62:L64/G53 native readback true; no visual render. No draft/activation/admission/credits.
