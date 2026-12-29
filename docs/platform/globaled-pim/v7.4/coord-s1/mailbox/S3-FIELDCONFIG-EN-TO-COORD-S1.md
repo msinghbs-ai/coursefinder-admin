@@ -4253,3 +4253,5 @@ CLOSED 29 Dec 2026, 21:06:31 AEDT · RMIT English · 451/468, 17 unchanged reaso
 CLAIM 29 Dec 2026, 21:08:07 AEDT · Melbourne · English only · residual two unselected shared fields copies, confirm no transferable own proof; retained gap keys and source reasons.
 
 CLOSED 29 Dec 2026, 21:08:52 AEDT · Melbourne English 294/438, all 144 exact prior keys present; b944c9dd two own alternate copies international_view=false, no score; Sheet 2/2, record 31b8538a1ff601b8f793e1a6e276eaecdf8fa935. No new admission/switch or spend.
+
+CLAIM 29 Dec 2026, 21:09:18 AEDT · University of the Sunshine Coast · English · two selected signed entity/URL exact copies without printed CRICOS, investigate numeric scope; five existing reason keys.
