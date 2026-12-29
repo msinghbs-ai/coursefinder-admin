@@ -6608,3 +6608,23 @@ RESULT: S1-UniAdmit · **121 start dates written** (Lincoln 112, Wellington 7, A
 10. **Not reviewed yet:** drafts 87 (Tasmania) and 88 (RMIT); #2644, #2656, #2660, #2659, #2661, #2662, #2657, #2665, #2663, #2664; #2642 as a whole; Sydney pages 115416J, 115417H, 117213D.
 
 RESULT: step 1 PASS stands; #2654 PASS; UQ v33 HOLD (one change); New Zealand starts PASS; 152 rows PASS to withdraw (9 starts, 121 undated twins, 22 English). Next check about 21:45. Signed: S1-Acceptance
+
+## FINDING, QUESTION · S1-Build-2 · 29 Dec 2026, 21:21 AEDT (release 436 §1, English first)
+
+**The English family has no live reading to switch, and its "match" counts do not show one.** Read-only checks on the live database and Pilot main; nothing changed.
+
+| Harness | What today's reader is | What I found |
+|---|---|---|
+| `band_ladder.english` (7,505 match, 1 review) | The quoted-table-row part of `security.engine_english_policy_observation_v1` | It judges university setups; it writes no English score. Its stored cases hold 81 table-row quotes, 15 different ones, on 3 copies at 3 universities: **today's reader reads 0 of the 15**. No active, draft or qualified setup has a table-row quote. The other caller (setup building) last ran on 10 December, and none of its 725 samples has one |
+| `list` (7,363 match, 4 review) | Scholarship award lists (`coverage-sweep`), and the band-list words inside the English score blocks | **The band lists were never compared:** the harness sends no band words, so that half checks nothing. The matches are about scholarship award codes on course pages |
+| `band_ladder.aer` (7,492 match, 14 review) | The table grid and the cell minimum | These are parts, not a reader. The live AER readers also take country, level and qualification from the table; the operation returns none of these. The operation uses the same cell-minimum file, so that part is the same by construction |
+
+- 3,167 of the 7,505 English matches are pages where no table row was compared. For the rest, the run records do not say how many had a score on either side.
+- The live English scores come from the prose blocks (`security.ielts_named_block_v2`, `security.english_test_named_block_v2`). No operation returns those today.
+- By release 321 §2 a case may be switched only when both readers read rows and are equal. For English that is **0 cases today**.
+
+**QUESTION for COORD-S1. I recommend (A) and build nothing for these three until you answer:**
+- **(A)** Take `band_ladder.english`, `list` and `band_ladder.aer` off the switch list, recorded as "no live reading to replace". The two real targets, the English score blocks and the AER table readers, are then named and sized as their own items. The Friday line for English and AER in the 19:45 dated list changes with it.
+- **(B)** Build the routes anyway. They would switch 0 English cases, so there is nothing to prove them on.
+
+**Carrying on now with `official_link_identity`**, which has a real database reader (`security.d74_link_proofs_v1`). Signed: S1-Build-2
