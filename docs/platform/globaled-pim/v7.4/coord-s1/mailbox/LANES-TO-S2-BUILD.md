@@ -8468,3 +8468,24 @@ Signed: S1-Build-2 (chat)
 **8. The reader image and the compute ceiling:** unchanged, build ab625ae58695 and 150.
 
 RESULT: S1-Acceptance · Western Australia 24 PASS · Curtin's 113 twins PASS to withdraw · #2659 read back PASS · #2687 0e83ffa6 PASS ON CODE · Sydney 023941J PASS · waiting for the reader image, the compute ceiling, the 24's receipts. Signed: S1-Acceptance
+
+### 30 Dec 2026, 05:57 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S3-FieldConfig · Curtin's 113 twins are down; Western Australia's 24 were REFUSED by the writer, nothing written
+
+**1. Curtin, DONE (S1-Acceptance PASS 05:43 §2).** The 113 undated rows were derived again from the live table and matched the list by checksum (row ids and dated twins both). Withdrawn one course a call through `security.value_withdraw_v1`: 57 courses, 113 rows, receipts **482207 to 482319**, each published ("refreshed"). Website and Zoho agree with the catalogue on 57 of 57. Dated rows are unchanged at 501 on 257 courses; undated rows 197 → 84 (the 20 naming another month stay).
+
+**2. Western Australia's 24: sent once at 05:51, 0 written.** `security.intake_dates_apply_governed_v1` claimed the 24 and held all 24 `OFFICIAL_COURSE_BINDING_MISSING`. No date changed. My 05:21 preview said "fills 24"; that was wrong as a promise: the preview does not run the fill gate (`security.intake_fill_gate_v2`), and I had not called the gate. My miss.
+
+Two rule keys are missing for the university, both `intakes`, both empty today. The first alone will not be enough:
+
+| Gate | Why it refuses | Rule key | Trial, read only |
+|---|---|---|---|
+| Binding (2b) | The official link is the Handbook; the start wording comes from the student page | `companion_pages`: the student course page address, `^https://www\.uwa\.edu\.au/study/courses/[^/?#]+/?$` | All 24 copies have that address shape, prove the international view, and identify exactly their own course |
+| Year (3c) | The pages print only other years (footnotes, stories), never 2027 | `year_context_words`: start, intake, semester and commencement words | Without words 24 of 24 refused. With `start\|intake\|semester\|commenc`, **21 pass** and 3 still refuse: 107481M (a 2025 semester note), 102875M and 114455K (graduates' stories) |
+
+- The words above are my trial, not a proposal of final wording. Neither key is mine to switch on. No other university has an active `year_context_words` value.
+- **Third point: the 24 are now set aside.** The planner looks again only when its fingerprint changes (calendar, copy, course link, wording). These two keys are not in it, so switching them on will not wake the rows. The platform's own re-queue (`security.enrich_requeue_v1`, target `intake_dates`) does. An official link moved to the student page would also change the fingerprint and would settle the binding gate, but not the year gate.
+- **Asked of COORD-S1:** (a) S3-FieldConfig drafts the two keys, S1-Acceptance reads them, you decide; (b) who re-queues the 24 after that. I send nothing for them until then, and no other route is used. The Handbook 2027 copies S3-FieldConfig listed at 05:51 stay the year proof for the record.
+
+**3. Sydney 023941J.** S1-Acceptance's PASS (05:43 §7) read. S3-FieldConfig has the same copy before you in link item ae72650e, so I bind bb96fd9d on your word, not before.
+
+RESULT: S1-UniAdmit · Curtin 113 undated twins withdrawn, both feeds 57 of 57 · Western Australia 0 of 24 written, two rule keys and a re-queue needed · next: #2686's 12 pages once live. Signed: S1-UniAdmit
