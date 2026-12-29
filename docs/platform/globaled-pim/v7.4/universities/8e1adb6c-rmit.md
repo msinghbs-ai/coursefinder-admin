@@ -1130,3 +1130,23 @@ Of 138 courses without a current international fee, 43 are bound and 95 lack a b
 - **120992A, Bachelor of Digital Design.** The signed [2027 onshore tuition schedule](https://www.rmit.edu.au/content/dam/rmit/documents/staff-site/servicesandtools/finance/2027-inton-fees.pdf), copy `aa83815e-3ce5-4a18-916f-bc417d9e2d7b` / text job `08f846ae-9d33-44d9-a03e-daa72b4948a4`, confirms BP366 A$48,000 annual. The published A$149,760 is a separate course total. Existing registration `00122a_2027_2b4879626b35` stays held and scoped to this one code. **080227G** remains a student-visa eligibility case. Its 2027 full fee appears in the domestic panel. No switch, package apply or reader replay.
 
 S1-Build posted #2650 LIVE at 20:46. Rechecked the already-signed 119171D application page through the selected governed proof route on live head `20261217229833`. The 8 February, 19 July and undated February rows still answer `OFFICIAL_COURSE_BINDING_MISSING`. The identity expansion does not establish an eligible application companion binding. Earlier conflicting July remains out. §4 held 0 → 0 and §4b receipts 0. No newly submitted reader pages, credits, bindings or canonical changes. Western Sydney remains with COORD-S1 under FC-40 and all 52 pairs are retained.
+
+
+### 29 Dec 2026, 21:06:31 AEDT · English selected signed delta — CLOSED with reasons
+29 Dec 2026, 21:06:31 AEDT · EN RMIT 451/468 scored, 17 exact existing gap course/pins all present unchanged. New shared job 7028a6a2 11/11 selected exact own-code nontruncated; eight BH012 honours plans and two BP320 teaching plans no direct IELTS phrase (retain earlier applicable central/course requirements, do not infer); 119171D C6190 direct IELTS5.5/all5 matches retained both APIs; PTE42/no band below36, TOEFL iBT50 R5/L5/S14/W15, C1 162/all154 printed but absent from both consumers; B6 named tests and group admission needed. 11/11 both API parity. No new read/capture/AI/draft/switch/receipt/gain, exact English gaps remain reasoned. Lesson: exact plan subpage may omit the group; use applicable parent/central policy, never assume an empty plan invalidates an existing score.
+
+| CRICOS | course ID | selected evidence | signed SHA256 | result |
+|---|---|---|---|---|
+| 116298B | 4ab5e6c1-32af-44c4-a3fc-9326f593cf09 | 00d0fa42-c75e-4ed1-a672-971d22a694a1 | 9bd79a2b475c08a0a7b10f2b2dfb460b082e01d0562032e295175c593025e586 | No direct IELTS phrase, retain |
+| 0101488 | 2146a332-53e7-4023-bfc2-d60ac23b7069 | 53d9d380-2b6d-43d8-90c9-e32eaa25548d | 33d6ccf0c9fe8d66a208cc63b1032103ed78ccb4441c85ef149840c42359ee5b | No direct IELTS phrase, retain |
+| 113709A | 564cb407-97d8-4d52-9158-cdc8f7deb382 | 556ac7ee-3efa-465d-8809-7f92d33dc58a | b4661c9960fb822a409e6b29c61b18b9bc634660d6fc5085a95af1457a06c44a | No direct IELTS phrase, retain |
+| 121139H | b694f878-b49c-4b06-8dc9-468a58fbe1a5 | 6215a99b-a3cc-4573-9db0-798c5d422b4f | 9ef07cccb0521042988ba63398116ec09994aeea1f3281e3276bae44e35c0d84 | No direct IELTS phrase, retain |
+| 0101489 | 2acd559e-ed27-40f3-bf4c-65fd7aa9528e | 62a90d25-afa6-48b8-920a-973b1d30c9ac | c834e5f9672218c49ddcb49d605d4d1ce923c7a6af62a05362dcd0f6bb734bf3 | No direct IELTS phrase, retain |
+| 0101486 | 3b509963-3c5e-4eaf-9281-fced4182653f | 647b749e-5fc4-4739-8e34-e4262b6144c0 | f318cd90fc73d081f5da181a0bcd67d47455b80ac421cee6711289c9f9e9d911 | No direct IELTS phrase, retain |
+| 119171D | 545ae69f-1734-4fef-9180-0ad13637e8d6 | 727d1bae-8e05-4f3f-b1c6-7482e55530c8 | 036a1cecc6a76dc22e57fdaa4ceadb42038eff536ccab70d31c289139cf4a52c | IELTS literal match; three additional tests absent |
+| 0101487 | b943b87c-3442-4128-b674-d8498453aef8 | 7559cf29-ef39-4f48-8d37-dd93e261c47f | 6bb6349c73310417a572c4bd44224435ce74fe430b2a8af2b758b7ed95d64064 | No direct IELTS phrase, retain |
+| 121140D | f4e7312b-9ac9-40d3-807e-16074ef4d8b7 | a03593fc-957a-4021-a1ad-b1530e60372d | 89db3b8b3209b371160fb5826f3ab967b48aa9e7c454b000bb5c20d532aa4adb | No direct IELTS phrase, retain |
+| 121138J | fcd52532-f249-4eae-a11d-a81ac43ebe73 | e0862369-157c-413c-8515-e1317075c7e5 | a029acef06b20dc22db8304125562beb902d116912d1530bb8f66192d646b07d | No direct IELTS phrase, retain |
+| 0101490 | 9a23d16b-9dc4-4870-a3a8-b08545bb38c4 | f1ed3db6-d935-41be-9ded-6c9c7111cf41 | a2565e7c7d30f7a8b6d6abf450beabe0f9763339ca13f6f56eacc740301a71a1 | No direct IELTS phrase, retain |
+
+Sheet L12/H11 values and metadata, 3 neighbouring cells readback exact; no visual render. No change to 17 stable reasons.
