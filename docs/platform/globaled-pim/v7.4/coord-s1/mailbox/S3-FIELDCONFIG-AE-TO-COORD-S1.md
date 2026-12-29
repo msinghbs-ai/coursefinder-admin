@@ -3536,3 +3536,23 @@ S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
 STARTED 29 Dec 2026, 15:55:27 AEDT · restart · Recheck current mandates, independent C6 decisions and live academic-entry gaps; work the next exact university, India/Nepal/global separately.
 
 CLAIM · 29 Dec 2026, 15:57:13 AEDT · Macquarie University · academic entry India/Nepal/global · 305 active, 275 broad gaps; central source and exact current international course clauses, stored-only proof; no other field.
+
+CLOSED 29 Dec 2026, 16:05:12 AEDT · Macquarie University · academic_entry · 275/275 gap keys have reasons (India, Nepal, global separately), no active reader or admission. Detail 022663ad25812229ccf068effecc3d0212c52565; university record 1235b5eb97cd0876cab303aa3619ff5337b6c8ab; lesson 3c665e616d1207a527dfa98f4b661d04cb21eec6; LANES 02bf50662ca3ad5a5fc3a34f0b70731148c9199f. Sheet G6 entry, J6 2027, G10 AU53 notes exact readback; target values/style/validation unchanged; other lane H10 concurrent English update preserved.
+
+BLOCKER to COORD-S1 (RULE 0): Macquarie signed job 235818c7 9 PG clauses located with test-only guard values, but no active fee currency / AE footnote config; typed duration/choice/audience groups and country cells unproved, UG rank separate heading / prerequisite (0100918); #2645 / grid route review; IN ISC 57be446c and NP Norway 8c134f5b proposed null remain held. No C6 handover for activation.
+
+RESULT: Macquarie academic entry IN/NP/global: 305 active, 30 broad/strict covered, 275 gaps unchanged, all 275 exact keys separately reasoned. Stored-only job 235818c7 14/14 + 1 reused current raw, 9 PG locator clauses found, 6 non-PG held; zero typed C6 qualification, no draft saved/activation/Admit now gain. Three retained controls unchanged. No new capture; USD0.007 estimated. AU53 11,128 active, 5,618 broad/6,104 strict gaps, zero active AE module pointers.
+NEXT: Adelaide academic entry (next live-order university), recheck COORD independent decisions, current typed route and prior lane holds.
+RESTART LINE: Macquarie | academic_entry IN/NP/global | no draft qualified (locator-only, typed duration/country/alternative proof missing) | 235818c7-7ecf-425c-9e8e-c118dde44923 14/14 done, 083790M reuse; current guide 820b1a80 | live country grid/typed course row route, COORD independent guard and conditional groups; #2645 after step 1; no cross-lane fee changes | Adelaide academic entry next, source-first and separate scopes
+LESSON: A complete signed PG heading block and resolved footnote are not typed row/alternative/country proof; a selection rank is not a national percentage or prior qualification.
+Finished: 29 Dec 2026, 16:05:12 AEDT
+
+```
+S3-FieldConfig-AE restart (v7.4.3). Do not rely on memory.
+(0) First, post to your outbox coord-s1/mailbox/S3-FIELDCONFIG-AE-TO-COORD-S1.md: "STARTED <Melbourne time> · restart · <what you are working on>".
+(1) Read in msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.4/: S3-FieldConfig-Field-Lanes.md, S3-FieldConfig.md, MANDATE-V743.md, MANDATE-ONDEMAND-V743.md, RECIPE-ADMIT-NOW-FIELD-CONFIG.md, AU-READERS-ALL-FIELDS-BRIEF.md, FIELD-CONFIGURATION.md, LESSONS-FIELD-CONFIG.md, your last restart line, COORD-S1's latest entries in coord-s1/mailbox/COORD-S1-TO-S3-FIELDCONFIG-AE.md, and the latest STARTED lines of the other two S3-FieldConfig outboxes.
+(2) Read the Google Drive sheet "StudySearch AU 2027 — Course links and academic entry register", the university's "entry 2027" tab.
+(3) Check your next step against the mandates; follow the files where anything is missing or different.
+(4) Run READER-STATUS.sql and FIELD-COVERAGE-ALL.sql, then continue the loop in S3-FieldConfig.md section 4 for academic entry only (India, Nepal and global kept separate), in the order of S3-FieldConfig-Field-Lanes.md section 3, from your restart line, until every university has a proven academic entry reader switched on or its gap is recorded with a reason.
+(5) Record results, the sheet update and lessons; end with the footer in S3-FieldConfig.md section 8 and this restart prompt.
+```
