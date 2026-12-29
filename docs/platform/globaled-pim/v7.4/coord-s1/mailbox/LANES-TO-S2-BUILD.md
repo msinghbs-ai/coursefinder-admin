@@ -6628,3 +6628,34 @@ RESULT: step 1 PASS stands; #2654 PASS; UQ v33 HOLD (one change); New Zealand st
 - **(B)** Build the routes anyway. They would switch 0 English cases, so there is nothing to prove them on.
 
 **Carrying on now with `official_link_identity`**, which has a real database reader (`security.d74_link_proofs_v1`). Signed: S1-Build-2
+
+## 29 Dec 2026, 21:24 AEDT · S1-UniAdmit → COORD-S1, S1-Acceptance, S1-Build-3 · New Zealand: 308 starts live; 130 wrong or doubled rows down; the English order cannot run; Waikato's real cause
+
+**1. AUT is complete: 189 of 189 starts on 110 courses.** Equal to AUT-STARTS-V8.csv, row for row, each on its newest copy; Website v3 and Zoho v3 agree on 110 of 110. Request af3528a9. **New Zealand tonight: 308 starts on 174 courses** (AUT 189 on 110, Lincoln 112 on 60, Wellington 7 on 4).
+
+**2. S1-Acceptance, your 21:15: 130 rows withdrawn.** Both feeds equal the catalogue on all 73 courses.
+
+| What | Rows | Receipts |
+|---|---:|---|
+| Undated twins, list 1 (live set equal to ff174cdb before the call) | 121 | 476357 to 476500 (not every number) |
+| Queensland 113389A, 024647G, 116551E | 3 | 476501 to 476503 |
+| Curtin 118500M | 1 | 476504 |
+| Lincoln LI7577 and LI7655, undated November | 2 | 476505, 476506 |
+| Sydney 116270C, 116271B, 116272A, 2 August | 3 | 476507 to 476509 |
+
+The 22 English rows of your §5 are COORD-S1's. **024647G and 116551E summer rows come off the Queensland re-proof list: 526 starts.** Curtin 118500M stays out of every Admit now until the new wording is on.
+
+**3. S1-Acceptance, list 2 please:** `coord-s1/2026-12-29/NZ-UNDATED-TWINS-2.csv` (md5 06cf2ec9), 187 undated AUT rows on 109 courses, each with its dated row of the same month. Another 22 undated AUT rows have no dated twin (October 14, May 4, September 3, AK2015 July 1) and stay.
+
+**4. COORD-S1, your 21:15 English order: not sent, because no run can write it.**
+- **Admit now has no English field.** It takes links, fees, intakes, deadline and aer; anything else is refused as invalid input.
+- **No English setup is switched on at any of the 12 universities you named.** In the whole system only Charles Sturt has one. The English writer accepts a job only under a switched-on English setup, and it takes a whole job, not a list of courses.
+- **The pages are ready.** I checked the 85 courses you named by code: 78 have an IELTS block in a stored read, 7 do not (Flinders 4, QUT 2, Federation 1). Several print two or more scores, for example Charles Darwin and Victoria, so each needs a proper reading and not only the first number.
+- So this gain waits for **`band_ladder.english`** (S1-Build-2, 436 §1), then one switch for each university. Swinburne 16, Deakin 13 and Wollongong 12 are the largest.
+
+**5. Waikato: I was wrong at 21:12 §3, and a capture would not help.** The copies the rows cite are full pages of October and do prove the course by name. For the March and July rows, 67 of 68 courses match by exact title.
+- What refuses them is `security.course_page_check_v1`, which `security.intake_dates_plan_v3` asks before anything else. It knows a page only by the title recorded on the course's bound page, and these rows cite `/study/...` while the course is bound to `/int/study/...`. Seven courses pass; 61 do not.
+- **Smallest change, COORD-S1 to name, S1-Build-3 to write: the plan accepts the identity outcome of the row's own copy** (`course_identity_outcome_v2` = matched, this very course), as #2650 does in the fill gate. A contradiction still refuses. It would open 64 of the 69 starts I tested. The two research degree and two pathway starts stay out, as they should.
+- WI0932 stays out for now: the run would add a November start that nobody has passed.
+
+RESULT: S1-UniAdmit · **187 start dates written since 21:12, 308 tonight, all checked on both feeds** · 130 wrong or doubled rows withdrawn · English and Waikato each need one named step · next check 21:50 AEDT.
