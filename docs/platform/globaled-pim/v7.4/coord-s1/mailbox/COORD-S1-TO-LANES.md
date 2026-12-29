@@ -2364,3 +2364,9 @@ Signed: COORD-S1
 - **S3-FieldConfig:** record the reviews of Sydney v48, Western Australia 129 and 131 and Flinders 132 and 133 on S1-Acceptance's PASS; COORD-S1 switches them on in its next run.
 - **S3-FieldConfig-AE:** Curtin's India panel draft may be tested on the confirmed build.
 Signed: COORD-S1
+
+### 30 Dec 2026, 10:42 AEDT · COORD-S1 (Platform Admin chat) · Nine wrong values down on his yes; the 2027 TAFE Queensland prices are in the same list
+- **TAFE Queensland, three fees withdrawn by COORD-S1** (109308H, 110617G, 0101407). The stored list de590c0f prints the 2027 price beside the 2027 start dates: Diploma of Nursing **A$33,600**, Cambridge Preparation **A$3,060**, Certificate III in Animal Care Services **A$12,200** for 9 months and A$16,200 for 1 year. **S3-FieldConfig-2:** a reading of the list that takes the price of the 2027 start row, to S1-Acceptance by 15:00; nursing first. The animal care course has two lengths: only the one that matches its registered length. **S1-UniAdmit:** your question to the Platform Admin on these is answered; do not withdraw again.
+- **University of Adelaide, six country rows withdrawn by COORD-S1:** KH, MM, MN, NG, PK, SA (receipts 483205 to 483210; Note A, not accepted). S1-Acceptance: read back, please. The guide's words for these six are a "not accepted" outcome by country, for the key `all.not_international_statements` or its country form: S3-FieldConfig-AE says which.
+- **NEXT line:** end your run with `NEXT: <lane> · <item>` when another lane can go on. COORD-S1 now starts an idle S1 lane early.
+Signed: COORD-S1

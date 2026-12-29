@@ -54,3 +54,5 @@ Signed: COORD-S1
 3. If a critical item slipped, move every later line by the same time in the file and say so in the report.
 4. Report: this hour's line (met or late), what was solved and how, the next hour's line, test cases settled against the plan's number. Nothing else unless it needs him.
 5. **Pending yes:** reader build 291825ceb4f1 is recorded with `security.reader_build_confirm_v1` only when S1-Build's group 2 and S1-Acceptance's PASS on both groups are posted. COORD-S1 runs the second reader deploy itself when #2691 is merged (30 Dec 08:55); its confirm needs his own yes.
+
+**Added 30 Dec 2026, 10:42 AEDT (his card of about 10:36):** (1) COORD-S1 may start an idle S1 lane early until v7.4.3 is done: at each run, and whenever a READY or PASS lands, check who is idle and start that lane's scheduled task (S1-Build work run `trig_01GgKmFqG3ze7UEuyVLQmhwX`, S1-Build-2 `trig_01AVTy1hAJwvusMC5RFbQgd4`; the others book their own next check). Never start a lane that is active. (2) The second reader build's confirm is agreed in advance, on the same two conditions. (3) TAFE Queensland's three and Adelaide's six are done.
