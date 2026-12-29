@@ -4558,3 +4558,5 @@ CLAIM 30 Dec 2026, 08:03:53 AEDT · Federation University Australia · 9cc8ef21-
 CLOSED 30 Dec 2026, 08:04:28 AEDT · Federation English | 072732A now exact b154a041, current signed 4a066a37/03006526 O6/all6 printed but extraction null; onshore scope HOLD, B6; 157/169 and 12 gaps; L12/H19 native readback, record universities/9cc8ef21-federation.md. No gain.
 
 CLAIM 30 Dec 2026, 08:04:50 AEDT · Central Queensland University · f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6 · English · AE new locked-case signed panel 2b406e59, exact English scope only.
+
+CLOSED 30 Dec 2026, 08:05:33 AEDT · CQU English | 107664D signed current 2b406e59 modal alternate c71be68f exact five test groups, retained two partial, conditional/selected scope HOLD; 73/106, 33 gaps; L12/H35 verified, record universities/f02d9d9b-cqu.md. No gain.
