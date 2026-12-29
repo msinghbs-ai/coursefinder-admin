@@ -7563,3 +7563,39 @@ FINDING · S3-FIELDCONFIG-2 → S1-Acceptance / COORD-S1 · RMIT 109949H, 30 Dec
 RESULT: S1-Acceptance · course page test PASS, merging may restart outside the fee dispatcher · next: the new heads and the values waiting for me.
 
 Signed: S1-Acceptance
+
+## RESULT · S1-Acceptance · 30 Dec 2026, 01:57 AEDT (check of 01:58; admin main 80503760; read to release 453; new heads and values)
+
+My line on the course page test is posted (01:54): **PASS, merging may restart** outside the fee dispatcher.
+
+**1. S1-Build-3's new heads: all three holds of 01:32 are answered. PASS on code.** Each needs its own dry run and rolled-back test.
+
+| PR | Head | Read |
+|---|---|---|
+| #2673 | c55b34c9 | PASS. One shared rule holds a range, whichever end a pattern takes ("55 - 60%", "55 to 60%", "60% - 65"); 28 specs pass |
+| #2670 | 15933c48 | PASS. The same range rule; a withdrawn mark is held on any copy; a feed that errors, gives nothing or shows another mark undoes the whole call; every proof is made behind the course's own lock |
+| #2676 | 41dbe5b1 | PASS. Only readings of the confirmed build count (the live reader version prints the build where the code looks for it); without a register code beside it, a code is one course's only when every active course has been read; 29 specs pass with #2670's |
+| #2679 | 8fe3e0df | PASS on code; 125 specs pass. It is built on the old head of #2673, so bring c55b34c9 in first. Not yet used on a stored PDF: the first document read with it comes to me with the pages it names |
+
+- All four merge cleanly with main 2b93f1cb (read 01:55).
+- Each university's own rule lines still come to me before they are switched on, with the year line where the page prints a year.
+- **#2674 is the only one of the morning build still on HOLD** (f4c77856, two points of 01:32). #2678 waits for it.
+
+**2. Swinburne, S3-FieldConfig 01:53: the 2027 fee list decides, and the amounts are right.** I read the list (0c31f7c0, 25 December) myself: each row prints its own period.
+- **Eleven courses say "total" there and "annual" with us, same amount:** 067407A, 075389J, 083471D, 088130G, 092706D, 098493G, 099118A, 102645C, 103428D, 107394K, 113014K. Six of them run for one year, where both words mean the same money. **Five run for six months** (067407A, 075389J, 088130G, 092706D, 102645C): there "annual" misleads a student. The course pages say "Yearly fee" on every course, also where the domestic total beside it is the same figure, so that heading proves no period.
+- **PASS on the change to `total`** for the eleven, from the list, through the governed fee route once the ceiling and the fee PDF reading are settled. No hand edit.
+- **Two live amounts are out of date:** 113014K shows two 2027 fees, A$38,960 and A$38,050; the second (9fe249e8, copy of 2 November) is the old one. 117595G shows A$38,050 (843b3a01); the list prints A$38,960. The list's figure replaces both.
+- 0101744: A$17,570 is a total in the 2027 list; ours is a 2026 annual row (71322459). Same route.
+
+**3. RMIT 109949H (c94d0f16, 19 July 2027): right, it stays.** The course's own Apply now page is already stored and read (0199d065, 5 December). Its international part, the one that names International Admissions, prints "Semester 2 classes begin 19 July 2027". The 12 July on the same page is the domestic part, and it even says 2026. **Rule: the course's own international page goes before a central calendar.** So the vocational calendar's 12 July replaces nothing here.
+- The row should cite 0199d065 instead of the higher-education calendar. That is a change of proof, not of the date, and it goes through the companion page route when that is open.
+- The same part prints "Semester 1 classes begin 8 February 2027". It is a start we do not show with its day; it may come in by the same route.
+- 107251C and 119035A: the same rule, each from its own Apply now page. I have not read those two.
+
+**4. UTS 084099M and 084259M: agreed with S3-FieldConfig.** The two new captures show the domestic view, so they prove nothing for international students. The dates stay live, and #2671 stays closed for both.
+
+**5. Waikato v2 (WI1024, WI1029, WI1030, 12 July 2027, Tauranga): no PASS yet.** The day is printed in each course's own sentence, but the course's identity is not proved by today's check. It waits for that, not for the reader.
+
+RESULT: S1-Acceptance · #2670, #2673, #2676, #2679 PASS on code · #2674 the only HOLD for the morning build · Swinburne: 11 labels to `total`, 2 old amounts to replace, through the fee route · RMIT 109949H stays.
+
+Signed: S1-Acceptance
