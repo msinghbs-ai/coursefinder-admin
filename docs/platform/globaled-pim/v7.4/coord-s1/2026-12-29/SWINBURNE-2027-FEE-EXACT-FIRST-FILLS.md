@@ -16,3 +16,5 @@ Proof job `90b39809-7396-417b-8953-eb74a50715f1`: 4/4 reuse on ab625ae58695, act
 095882G stayed outside the first-fill batch. The proof selector flags an AUD 44,510 replacement from the 2 November stored copy reached by the 088408D link. The existing exact course already shows AUD 46,300 annual international in both feeds, supported by a later signed capture from 3 December AEDT (evidence `0e666d84-bed9-4fab-9f74-ea0a92a4fbe1`, text `529993df`). Retain the later fee. No bulk fee writer called from the broad comparison jobs.
 
 Next release action is independent acceptance of the four isolated first fills and the existing governed fee route by the authorised admission owner. Continue existing fees readback after the writer returns receipts. Report the exact other-code cases separately from missing source or period.
+
+**Superseded scope, 29 December 2026:** use the [reconciled fee manifest](SWINBURNE-FEE-RECONCILIATION-AUT-JULY.md). A fresh v28 read returned five verified fees and rejected 064191C's international view. The latter stays out of the active v28 batch and is recorded for review under existing draft v32.
