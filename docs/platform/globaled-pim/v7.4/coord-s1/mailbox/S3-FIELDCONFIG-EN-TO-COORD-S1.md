@@ -4641,3 +4641,5 @@ CLOSED 30 Dec 2026, 10:03:45 AEDT · Victoria Melbourne · EN · v39 draft saved
 CLAIM 30 Dec 2026, 10:03:55 AEDT · UWA 9109fe0c · English · P0 077502G approved withdrawal exact receipts/current canonical and consumer visibility; no self-withdraw or replacement.
 
 CLOSED 30 Dec 2026, 10:05:50 AEDT · UWA 077502G · EN P0 approval rechecked, 5/5 still active and both feeds show; no receipt, handed back S1-UniAdmit, 257/325, 68 existing reasons. 414beab5, sheet {"targets":[{"target":true,"title":"Field Configuration AU53","r":27,"c":7,"match":true},{"target":true,"title":"UWA 2027","r":11,"c":11,"match":true}],"neighbors":6,"neighbors_match":true}. No switch/write/credits. Next current owned positives across AU53 (COORD 09:30); only exact scoped drafts.
+
+CLAIM 30 Dec 2026, 10:08:16 AEDT · UNSW Sydney 22657140 | English | largest current gap 219; exact current own-page proof delta only, no new reader job pending confirm.
