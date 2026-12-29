@@ -159,3 +159,26 @@ Both consumers return derived register annual amounts for 0100753 (A$45,600), 10
 | 097340M | Total A$26,000 | 2027 total A$26,000 | Unchanged control |
 
 067407A (six months) is representative. Its own [live course page](https://www.swinburne.edu.au/course/postgraduate/graduate-certificate-of-professional-accounting/) labels A$25,180 yearly while the official 2027 schedule prints A$25,180 total. Stored PDF text job `6c13a985` corroborates the exact row and suffix. Request an independent source-precedence decision for the eleven same-amount rows and review the two distinct discrepancies before changing any active value. Keep the 097340M control. Swinburne 2027 tuition coverage stayed 170/395; no value admitted.
+
+## 30 Dec 2026, 02:39:27 AEDT · Swinburne approved postgraduate dry-run scope
+
+Independent decision S1-Acceptance 01:57 §2 and COORD-S1 02:02. Supply only the 13 correction courses below to the governed 2027 postgraduate dry run, with 097340M as the retained read-only control. Check the registered exact PDF (signed 586a0261) and its international audience companion (signed f8753d8c). The live registration `swinburne_pg_2027` still defaults to annual and has no audience companion attached. Require row-specific total proof before applying. In particular, hold a preview that keeps 113014K's A$38,050 duplicate, returns 117595G's old A$38,050, treats 0101744 as a year relabel, or changes the 097340M control. The five undergraduate document amounts are separate and their registration remains held.
+
+| CRICOS | Expected after governed correction | Current active international tuition source rows |
+|---|---|---|
+| 067407A | 2027 total A$25,180 | 2027 annual 25180.00 (`1f15703f-f1ac-47cc-9d99-998d4020f511`) |
+| 075389J | 2027 total A$25,180 | 2027 annual 25180.00 (`63be4242-f467-4c93-bd5f-e3655a460ee9`) |
+| 083471D | 2027 total A$45,910 | 2027 annual 45910.00 (`09e97e48-c071-4aed-9d96-781c0b4ee2ea`) |
+| 088130G | 2027 total A$22,380 | 2027 annual 22380.00 (`851328c4-9c9f-4846-b0dc-2e1e48bd6785`) |
+| 092706D | 2027 total A$25,180 | 2027 annual 25180.00 (`dbea6643-a1c7-4121-a6c4-d66978c8682d`) |
+| 098493G | 2027 total A$46,990 | 2027 annual 46990.00 (`87629c55-6101-4563-b131-5dcf06eecf45`) |
+| 099118A | 2027 total A$46,990 | 2027 annual 46990.00 (`4ea94c24-83ba-4467-883d-47600fb0d335`) |
+| 102645C | 2027 total A$20,150 | 2027 annual 20150.00 (`b3e59c66-d6f3-4a15-ab32-4e0dae3394de`) |
+| 103428D | 2027 total A$49,320 | 2027 annual 49320.00 (`ef757bc7-e7f9-44b0-85c7-ed441da3503f`) |
+| 107394K | 2027 total A$49,320 | 2027 annual 49320.00 (`95bf8049-64b8-42da-bfdf-303a369b1e97`) |
+| 113014K | 2027 total A$38,960 | 2027 annual 38960.00 (`3c929a11-6ba4-4c87-8920-197db712d389`); 2027 annual 38050.00 (`9fe249e8-896d-42c3-b184-a935d821d0e8`) |
+| 117595G | 2027 total A$38,960 | 2027 annual 38050.00 (`843b3a01-a960-454a-8778-b79d3872e1a3`) |
+| 0101744 | 2027 total A$17,570 | 2026 annual 17570.00 (`71322459-2c4f-41ec-b10e-7f655e71e63c`) |
+| 097340M | unchanged control | 2027 total 26000.00 (`b3f07751-9751-42d6-87fd-d190dd7034ab`) |
+
+Live monthly limit still US$150. Release 450/452 requires the saved ceiling and fee PDF watch before the dry run. This section prepares the exact scope. It makes no schedule, mapping or value change.
