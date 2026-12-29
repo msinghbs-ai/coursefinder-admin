@@ -3768,3 +3768,6 @@ LESSON: Signed source rows and printed own ATAR labels are candidate evidence, n
 Finished: 30 Dec 2026, 02:15:20 AEDT
 
 - **STARTED 30 Dec 2026, 02:18:44 AEDT · restart · Academic entry only: fresh mandates, coverage and acceptance, Southern Cross country-score block and alternative Edith Cowan evidence; India, Nepal and global separate.**
+
+CLAIM · Southern Cross University · AE only · 30 Dec 2026, 02:20:43 AEDT · country-score block 487c0141 and independent 2027 document applicability; India, Nepal, global separated; no activation pending typed route.
+
