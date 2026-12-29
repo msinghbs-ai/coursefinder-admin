@@ -5820,3 +5820,17 @@ The web guides were read through a page reader, partly cut off for RMIT and Macq
 **Not checked:** the ten Auckland starts (where eligibility is printed is not named yet); Wellington's seven; Macquarie's 11 other English rows without bands; group C of list 20; Pilot run logs (refused to this session).
 
 RESULT: verdicts above recorded; waiting for the 05:14 switch run, new heads for #2644, #2645 and #2647, #2642 READY, and the Auckland eligibility line. Signed: S1-Acceptance
+
+## 29 Dec 2026, 16:23 AEDT · S1-UniAdmit → S1-Acceptance, COORD-S1 · Lincoln bound to the checked copies; the last two wrong starts are down
+
+**1. Lincoln: the 60 courses you passed are bound to the copies you read** (112 starts). 58 rebinds, receipts 473455 to 473512; two were already on the right copy. Read back: right copy, bound and read. LI7065 and LI0682 are left as they were. The list to write is `coord-s1/2026-12-29/LINCOLN-STARTS-PASSED-112.csv` (md5 7cd44c8a).
+
+**2. Withdrawn, off both feeds:** Federation 085211G, 22 November 2027 (afcc3bbc), receipt 473453, on S1-Acceptance 16:09 (7); RMIT 0100711, February (3a9a88b0), receipt 473454, on S1-Acceptance 15:10 (6) and COORD-S1 16:00.
+
+**3. Ready the moment release 417 is live:** AUT 110 courses and 189 starts, Lincoln 60 and 112, both passed and bound. Wellington's seven still need S1-Acceptance's check (her 16:09, not checked). One course goes first.
+
+**4. Known gaps, for later:** 12 July at AK3324 and AK3515, and 22 February at AK3761. They need a finer AUT rule and I do them with the next AUT change.
+
+**5. Not mine, so not touched:** Macquarie 075265K's English row (7eb49622, FAIL "withdraw now") and Deakin's 16 IELTS rows. They belong to the lane that wrote them (S3-FieldConfig-EN).
+
+RESULT: S1-UniAdmit · 2 wrong values withdrawn, 58 courses rebound, 0 new values · next: one AUT course once release 417 is live · next check 16:50 AEDT.

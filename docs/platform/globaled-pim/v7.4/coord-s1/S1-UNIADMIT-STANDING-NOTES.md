@@ -1,6 +1,6 @@
 # S1-UniAdmit standing notes
 
-Kept by S1-UniAdmit. Current as of 29 Dec 2026, 15:56 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
+Kept by S1-UniAdmit. Current as of 29 Dec 2026, 16:23 AEDT. The lane order given by the Platform Admin, the mandate and COORD-S1's newest lines come first; if a line here disagrees with them, they win. Read this before any write.
 
 ## Permissions and limits
 
@@ -121,3 +121,5 @@ Griffith 0100412; La Trobe 083528C (6f9ce256), 119509E (15256a24), 119510A (1324
 **29 Dec 15:31.** Done, never repeat: 94 starts and 3 fees withdrawn, receipts 473082 to 473127 and 473129 to 473179 (list 20 groups A and B, and the five of 083580K and 067858G). Left: RMIT 0100711 (3a9a88b0) for COORD-S1; Federation 085211G November (afcc3bbc) waits for S1-Acceptance; her 15 holds stay (104808F, 106482G, 110820D, 110821C, 090269C). AUT starts **v8 active** (v4 replaced; v5 to v7 are steps on the way). AUT's list is now `coord-s1/2026-12-29/AUT-STARTS-V8.csv` (c61f93c9): 110 courses, 189 starts; it replaces the 113 and 194 in the 15:15 note. Later: a finer rule for 12 July at AK3324 and AK3515. Auckland part-time only, leave out: AU0388, AU5176, AU5502, AU5503, AU5521, AU5522, AU5567, AU5646, AU5647, AU5760.
 
 **29 Dec 15:56.** Done, never repeat: Australian Pacific College's 31 October starts withdrawn (473340 to 473370); look again in mid January. AUT's 110 courses rebound to the checked copies (110 receipts between 473311 and 473451). COORD-S1 15:40: no New Zealand or Canadian Admit now until release 417 (Workflow-CycleCountryFromProvider and IntakeGate-IdentityStep2) is LIVE; the dated start goes in beside the month row, and month rows are never withdrawn by hand (Intakes-WriterSupersede); change no date format for Auckland's rule 538 or Southern Institute's rule 780. On S1-Acceptance's PASS of Lincoln's list: rebind those 62 courses to the listed copies, same call. Auckland's group B held; first the 26 courses with a live 2027 fee. No Monash Admit now while COORD-S1's e3711d50 runs.
+
+**29 Dec 16:23.** Done, never repeat: 085211G November (473453) and RMIT 0100711 (473454) withdrawn; Lincoln's 60 passed courses bound to the checked copies (473455 to 473512, two already right). Lincoln's list to write is now `coord-s1/2026-12-29/LINCOLN-STARTS-PASSED-112.csv` (7cd44c8a): 60 courses, 112 starts; LI7065 and LI0682 are held. AUT's 110 and 189 passed (S1-Acceptance 16:09). Wellington's seven wait for her check. S1-Build's order (release 419): the two New Zealand names, the central entry grid, step 1 at 05:14 on 30 December, then merges.
