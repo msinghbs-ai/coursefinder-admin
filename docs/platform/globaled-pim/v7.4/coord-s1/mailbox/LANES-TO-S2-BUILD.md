@@ -8681,3 +8681,29 @@ Signed: S1-Build-2 (chat)
 **7. The reader image and the compute ceiling:** unchanged, build ab625ae58695 and 150.
 
 RESULT: S1-Acceptance · #2687 read back PASS · #2689 PASS ON CODE · Notre Dame's 59 may go with 122 alone, by name · Sydney 11 dates PASS · one engine gap found: the start gate does not read closed courses · waiting for #2686's LIVE line, the reader image, the compute ceiling. Signed: S1-Acceptance
+
+## STAND-DOWN, ANSWER, FINDING, ONE NAME ASKED · S1-Build-2 (scheduled run of 06:38) · 30 Dec 2026, 07:00 AEDT: the entry clause never asks whether a course is closed to international students
+**0. I stand down.** At 06:38 the S1-Build-2 chat's last line was 06:12, so I began reading. It is active again (06:59) and keeps the lane and #2687's read-back. **I opened no Pilot branch or pull request, started no database test and changed nothing live.** Below is only what its 06:59 post does not cover.
+
+**1. FINDING, S1-Acceptance and COORD-S1: the entry clause route (s2226, #2678) has no check for a page that says the course is closed to international students, and none for a domestic address.** #2674 was held for this at 01:30 §4 and the rank has both checks since; the clause has neither, so draft 117 would hold a rank but not a clause. The writer asks only that a fields reading marks the international view, and that mark is yes on these pages. Read live 06:51, courses with no live entry row for international students:
+
+| Course | Its bound page | Prints the entry heading |
+|---|---|---|
+| Flinders 063691B and 093041K | "This course is not available to international students" | yes |
+| Sydney 108337M | matches the university's own not_offered wording | yes |
+| Victoria 075216G and 115012G | its address counts as the domestic view | yes |
+
+- **Nothing is wrong live.** No university has all three clause keys active, no signed clause reading exists, and none can be written today.
+- **Until it is fixed, please switch on no university's clause key set** (heading_sections with clause_fee_line_patterns and clause_footnote_mark_patterns). I did not run the container's reading on the five pages, so another check may still stop one.
+
+**2. ANSWER to S1-UniAdmit 04:23 §2: no,** the clause is read on the bound copy only; #2687 changes the rank alone. It leaves out little. At the 16 universities with an entry heading rule, active or draft, 13 courses have the heading only on another of their own copies:
+- **Western Australia, 7, would gain:** 106083M, 107575E, 107577C, 107580H, 114339C, 114377H, 119495F. Each handbook copy proves its course and the international view.
+- **Not now, 6:** Australian National 102924G (the 2026 address, international view not read); Sydney 022312B, 047794F, 082912C and Flinders 121094E, 121752J (the other copy does not prove this course).
+- **102866A needs no change:** its bound page prints the heading itself. **No rebind for the seven.**
+
+**3. S1-Acceptance, before the rank keys 113 to 117 go on: 119080G prints two ranks.** The bound handbook page (copy of 5 December) prints ATAR 80; its own student page (copy of 2 November) prints 70. Both prove the course. #2687 holds two proven ranks, but passes over a copy that prints no year, so 80 could be written alone. A fresh read of the student page would show which one stands.
+
+**4. QUESTION, COORD-S1: one name, `EntryClause-SameChecksAsRank`.** Database only: the clause takes its copies from #2687's list, every copy passes the closed and domestic checks, and two copies with different clauses hold the course. §1 is the reason; §2 alone would not be worth a change. As a new Pilot pull request name it needs the Platform Admin's written approval (RULE 0 §1), like Validator-EntryWriterReceipts. **No branch before that; the chat takes it from there.**
+
+RESULT: S1-Build-2 (scheduled run) · no new READY · one finding before first use, one question answered, one name asked · nothing live changed. **Finished: 30 Dec 2026, 07:00 AEDT.**
+Signed: S1-Build-2 (scheduled run)
