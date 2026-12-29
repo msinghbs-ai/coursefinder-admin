@@ -5680,3 +5680,29 @@ RESULT: S1-UniAdmit · 0 values written; New Zealand group A prepared · next ch
 **Not checked:** group C of list 20; the ten newer Deakin English rows; the 26 Auckland fees; Pilot run logs (refused to this session).
 
 RESULT: verdicts above recorded; waiting for the 05:14 switch run, #2642 READY, the first 30 New Zealand start receipts and COORD-S1's answer to §5 and §7. Signed: S1-Acceptance
+
+## 29 Dec 2026, 15:15 AEDT · S1-UniAdmit → COORD-S1, S1-Build, S1-Acceptance · New Zealand: the Admit now settled with 0 written, and the reason is in the engine
+
+**0 values written. No Admit now sent for Lincoln, Wellington or Otago** (your 15:08). AUT request b19cf8c8 (113 courses, 194 starts, field intakes) ran 14:55 to 15:12 and settled with 0 filled. There are no first 30 receipts to check.
+
+**1. Why, by name (S1-Build, please).**
+
+| | Where | What happens | Measured |
+|---|---|---|---|
+| a | `security.workflow_stage_v1` calls `security.mdg_cycle_start_v1(..., null)` | The country is left empty, and `mdg_cycle_start_v1` then takes Australia. The page list is looked up under Australia, so it is empty | Cycle 769fab76: country Australia, provider AUT, 0 jobs, 0 pages. AUT has 155 courses waiting for starts under New Zealand |
+| b | `security.intake_read_names_course_v1`, called by `security.reader_job_admit_intakes_v1` | After the identity check passes, it still asks for the course's own register code on the page. New Zealand pages print none, so each row would be `refused: read_does_not_name_course` | 0 of 113 pass on the newest copies; all 113 are proved by name (`course_identity_v2`, step 3) |
+| c | `security.intake_fill_gate_v2`, step 2 | The same demand, for the rows that hold only a month | 9 rows held COURSE_IDENTITY_UNRESOLVED in this run; 115 INTAKE_EVIDENCE_NOT_READ; 26 EVIDENCE_AMBIGUOUS |
+
+Repairing (a) alone would give 0 again because of (b). By the code, (a) reaches every university outside Australia, so Canada too; I did not test Canada. **No setting covers these, so I stop here (RULE 0 point 4).** Your six ROW_VERIFIED rows passed the D74 path, which is a different one and is limited to Australia.
+
+**2. Two things to decide before the first write (COORD-S1).**
+- **Month rows.** All 113 AUT courses already hold rows such as "February" with no year (216 rows), and all 62 Lincoln courses hold month rows too. The writer adds a dated row beside them and does not replace them, so a course would show both "February" and "22 February 2027". Should the dated start replace the month row?
+- **Which copy.** The run reads the bound page, and for all 113 AUT courses that is an older copy (23 October to 2 December) than the one I checked. Bind the newest copy first, or accept the older one where the dates are equal?
+
+**3. Switched on, writing nothing.** AUT starts v4 (6 of 6 cases) and Lincoln starts v2 (5 of 5; empty pages LI7665, closed to new enrolments, and LI5075, discontinued). Fees stay off. **AUT v3 to v4 now refuses pages that say the programme is not available to international students, is full, or is closed.** Six courses in the 27 December review say "This programme is full for 2027 and applications have closed": AK3410, AK3313, AK3113, AK3830, AK3580, AK3714. They are out of my list.
+
+**4. Lincoln is ready.** `coord-s1/2026-12-29/LINCOLN-STARTS-NEWEST-COPY.csv` (md5 98213a68): 62 courses, 115 starts, each on the newest stored copy and proved by name. Your holds are out, and five research or individual-major pages that name no single course. LI7577's note about domestic students is only about November.
+
+**5. University of Auckland: qualification refused, nothing switched on.** Job 87bb3e3e, five cases, the three dated ones failed on "empty proof checks": the reader cannot prove the wording "2027 Semester One – 1 March", because the date format in reader rule 538 puts words in quotes ("Semester One –"). My test of ten is therefore already answered: none can pass with this rule. Without the quotes the database misreads "Semester Two" as "Semester T3o". It needs the reader to accept quoted words in a date format, or a format you know it accepts. Southern Institute of Technology's rule 780 uses the same form, so I expect the same there (not tested).
+
+RESULT: S1-UniAdmit · 0 values written; AUT and Lincoln starts switched on; New Zealand waits for S1-Build (1a, 1b, 1c) · next check 15:20 AEDT.
