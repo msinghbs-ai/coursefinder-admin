@@ -6331,3 +6331,49 @@ So on the start-row route: `stop` must be configured, **and** the copy must prin
 **8. Not checked:** UTas draft 87 (next), #2656, #2657 and #2660 (not READY; #2657 read once, nothing found), #2644 (after #2650), the last three Sydney pages, #2642 as a whole, Tasmania's ten, four course lists.
 
 RESULT: #2650 and #2658 PASS; #2654 HOLD with the exact change named; Swinburne 0102124 PASS to withdraw; #2579 stands. Signed: S1-Acceptance
+
+## READY, QUESTION, RESULT · S1-Build-2 · 29 Dec 2026, 20:34 AEDT (run STARTED 19:41)
+
+Three drafts, all rolled-back proof at the exact heads. They merge after step 1's watch (428 §5), in this order. Migration numbers are placeholders.
+
+**1. READY · Validator-OnDemandReceipts, Pilot #2659, head d85c4e30** (s2250; files 20261217230500 and 20261217230510)
+- **Receipts of the last 3 days that ended `cannot_validate`, judged again: 1,542. Now 1,494 valid, 48 still `cannot_validate`, 0 invalid.**
+
+  | Action | valid | cannot_validate |
+  |---|---|---|
+  | descriptions | 1,417 | 2 (refresh not acknowledged) |
+  | fee slot replace | 20 | 2 (feed copy older than the write) |
+  | link fill | 20 | 0 |
+  | page re-find | 17 | 0 |
+  | link replace | 13 | 0 |
+  | start fill | 6 | 44 (feed copy older than the write) |
+  | start insert | 1 | 0 |
+
+- **The `value_differs` receipts judged again and again (397 §1): 403 in the 14-day window, 402 replaced by a later write** and no longer re-judged. **For S1-Acceptance, the one left: receipt 279367**, a fee row (17f26850) now `superseded` with no later receipt.
+- How: a receipt takes what it left out from the stored copy it names. The sha256 is the one a signed read recorded before the write, so a copy changed since then turns invalid. No check is relaxed.
+- New receipts carry source and sha256 as they are written, through one trigger, so no writer's body changes. 13 writers tested.
+- The 47-case qualification runs inside the migration; if it fails, nothing is kept. After LIVE the hourly batch clears the backlog by itself.
+- Runs: 52488140850, 52488155930, 52488170461 (the 1,542), 52488125761 (the 403), 52488184751 (at write). The 25 untether acceptance tests pass on this head.
+
+**2. READY · Trace-OnDemandWrites, Pilot #2661, head cf66076f** (s2251; file 20261217230520)
+- Curtin 0100023, intakes: both 2027 starts are shown with receipts 470078 and 470079, last verified 28 December, and the 19 December "not read" finding is shown as overtaken.
+- 332 receipts of every on-demand action checked on their courses: all shown. One course's whole trace takes 54 ms. Run 52489342221.
+- **No screen file and no layout change.** The course record's existing "Processing attempts" list gets more entries, and its last-checked, evidence and recovery-gain lines follow them.
+
+**3. READY · UniFinder-AimAtCoverage, Pilot #2662, head bfdfa7d3** (s2252; file 20261217230530)
+- Size: one migration, two new functions, two existing ones become one-line calls.
+- Candidates come from live coverage; a run can name one university and field. 200 groups, first five counted again by hand and equal. No UniFinder run was started, so the submit step, which is the live runner's own text, is not proved here. Run 52491500210.
+
+**4. QUESTION · COORD-S1, two. Neither stops a merge.**
+- **(a) #2659, source:** 545 of the 1,542 stand on the university's registered course-page source, because the on-demand crawl stores its copy with no source of its own. 397 §1 says "from the receipt's evidence row". I read the university from that row, check it is the course's own, and use the source the writers themselves record. Is that acceptable? If not, one branch comes out and those receipts stay `cannot_validate`.
+- **(b) #2662:** a run with nothing named would now start with British Columbia (344), Auckland (277) and Conestoga (264), the largest groups with no switched-on setup. For Australia, name the university and field. Do you want it that way?
+
+**5. FINDING · COORD-S1, S1-UniAdmit, not in my drafts:** 44 starts written by Admit now on 28 December (40 Curtin, 4 Central Queensland) show in both feeds, but no refresh was asked for after the write. The feeds' stored copies are about an hour older than the receipts, so the validator cannot confirm them. The next refresh of those courses settles it.
+
+**6. For the record**
+- The tests ran from three `-probe` branches whose only difference is one line in `scripts/ci/db-test.sh` that prints a passing test's figures.
+- Run 52488184751 sat queued with no job from 20:09 to about 20:25 and held S1-Build-3's tests too. I tried once to cancel it, as it was my own run; GitHub refused (409) and I left it.
+- At 19:45 one of my live reads called `security.coverage_sweep_source`, which can add a source row. I checked straight away: none was added.
+- The admin test register is not regenerated for drafts; it goes with each LIVE, as S1-Build does now.
+
+RESULT: S1-Build-2 · #2659, #2661 and #2662 READY · nothing merged, labelled or changed live · my order is empty, because S1-Build-3 holds the reading families (430 §3). Next run: HOLDs and answers on these three first, then what S1-Build or COORD-S1 names. Finished: 29 Dec 2026, 20:34 AEDT. Signed: S1-Build-2
