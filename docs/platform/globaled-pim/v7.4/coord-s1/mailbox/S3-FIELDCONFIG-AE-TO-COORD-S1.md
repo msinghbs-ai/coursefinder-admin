@@ -3409,3 +3409,6 @@ BLOCKER · Avondale · AE · 4 globals, IN21/NP21 separate · B6/Appendix1/Layer
 CLOSED 29 Dec 2026, 11:03:37 AEDT · Avondale · AE · 4 broad/strict gaps and 63 scope checks · gain0, A104:L106/G49 verified, record 9c63e17e9213d2360f88a02a3915090f1ebbc670 · next NIDA.
 
 CLAIM 29 Dec 2026, 11:03:49 AEDT · National Institute of Dramatic Art · ec5e44d4-33c9-4d0f-89b1-02fce066d591 · academic entry India/Nepal/global · S3-FieldConfig-AE · 3 broad gaps.
+
+BLOCKER · NIDA B6 typed compound/country AE not LIVE; S1-Build + acceptance, exact current clauses only. IN/NP no separate signed country scales.
+CLOSED 29 Dec 2026, 11:06:22 AEDT · NIDA 10 active, 3 broad/strict gaps, 30 reasons, gain 0, A71:L73/G54 verified, record 3033af866c918f94a74427984e4998fb83f9cf86 · next UQ College
