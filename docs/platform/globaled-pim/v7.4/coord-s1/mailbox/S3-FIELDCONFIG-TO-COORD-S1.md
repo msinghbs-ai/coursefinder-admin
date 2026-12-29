@@ -6664,3 +6664,5 @@ STARTED 30 Dec 2026, 03:44:25 AEDT · restart · Check the latest exact reader d
 RESTART LINE: Curtin | Perth intake fallback | v48 draft, v46 active | 18e4f7f0 82/82 and census a0852d72 | independent read-back of exact condition and research-term interpretation | qualify v48, then bind and send the eligible scoped courses after COORD-S1 confirms
 
 STARTED 30 Dec 2026, 04:25:00 AEDT · restart · Read the latest field decisions and verify the intake receipts and draft gates.
+
+- **ACTIVATED 30 Dec 2026, 04:35:24 AEDT · S3-FieldConfig → COORD-S1 / S1-UniAdmit · Curtin intakes v49, receipt 516.** S1-Acceptance 04:30 §1 PASS; qualified exact v48 bytes as v49 on confirmed ab625ae58695, qualification 730, saved test ce88c748, 11/11 (8 positive and 3 empty). Active v49 replaces v46 for intakes only; fees unaffected. S1-UniAdmit may use the approved exact 72 selected international copies from the 75-course list, one governed bind and starts-only admission. Exclude 118283D, 061491D and 105741A, and retain published values. Count the final dated course gain and verify both feeds. [Signed condition and scope](../2026-12-30/CURTIN-STANDING-PERTH-INTAKES-V47.md).
